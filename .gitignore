@@ -1,0 +1,8 @@
+# Ignore the pycache directory
+__pycache__/
+# Ignore log files
+*.log
+# Ignore the db file if you have one
+*.db
+# Ignore all .pyc files (compiled python files)
+*.pyc

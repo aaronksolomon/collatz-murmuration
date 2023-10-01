@@ -1,0 +1,46 @@
+#!/bin/bash
+ 
+# Import environment variables if needed here: .rc files not loaded.
+
+# Directory to write to
+CLP="USER_HOME/Desktop/Collatz_Project"
+
+# Define the full path to the Python interpreter and the command
+PYTHON_PATH="/usr/bin/python3"
+CMD="$CLP/GPTOutputConverter/src/gpt_converter.py"
+
+# Get the content of the clipboard
+content=$(pbpaste)
+
+# Old logic for basing the filename on the first line has been removed
+# ...
+
+# Use a standard base filename
+base_filename="gpt_conv_out"  # Removed the '$' from your original script
+
+# Generate the initial filename with a timestamp
+timestamp=$(date +"%Y%m%d%H%M%S")
+filename="$CLP/textGPT/${base_filename}_${timestamp}.txt"
+
+# Counter increment ensures filename uniqueness, safeguarding against automation and future changes.
+counter=1
+while [ -f "$filename" ]; do
+  filename="$CLP/textGPT/${base_filename}_${timestamp}_${counter}.txt"
+  counter=$((counter + 1))
+done
+
+# Save the content to the file
+echo "$content" > "$filename"
+
+# Run the converter function and capture any errors and standard output to logs
+"$PYTHON_PATH" "$CMD" --type simple --overwrite "$filename" > "$CLP/output.log" 2>> "$CLP/error.log"
+
+# Read the processed content from the file
+processed_content=$(<"$filename")
+
+# Write the processed content back to the clipboard using pbcopy
+echo "$processed_content" | pbcopy
+
+# Display a message indicating that the processed content has been copied to the clipboard
+echo "Processed content copied to clipboard."
+
