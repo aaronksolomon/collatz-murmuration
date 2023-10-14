@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Plot</title>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+<body>
+    <div id="plot-div"></div>
+
+    <script type="text/javascript">
+        var graphs = {{ graphJSON | safe }};
+        Plotly.newPlot('plot-div', graphs);
+    </script>
+</body>
+</html>

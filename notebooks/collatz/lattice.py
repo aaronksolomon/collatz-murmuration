@@ -94,28 +94,28 @@ class GenGraph:
 
         
     def calc_curvature(self, pos1, pos2, K=1):
-    """
-    Calculate the curvature between two nodes.
+        """
+        Calculate the curvature between two nodes.
     
-    Parameters:
-        pos1 (tuple): Position tuple (x, y) of the first node.
-        pos2 (tuple): Position tuple (x, y) of the second node.
-        K (float): Curvature constant.
+        Parameters:
+            pos1 (tuple): Position tuple (x, y) of the first node.
+            pos2 (tuple): Position tuple (x, y) of the second node.
+            K (float): Curvature constant.
         
-    Returns:
-        A float representing the curvature. 0 for straight lines.
-    """
-    x1, y1 = pos1
-    x2, y2 = pos2
-    
-    if x1 == x2:  # in the same lambda layer
-        cyc_dist = abs(y1 - y2)
-        dx = LAMBDA_LAYER_SEPARATION
-        rad = dx / (K * cyc_dist)
-        return rad
-    else:
-        return 0  # Transition edges should be straight
+        Returns:
+            A float representing the curvature. 0 for straight lines.
+        """
+        x1, y1 = pos1
+        x2, y2 = pos2
         
+        if x1 == x2:  # in the same lambda layer
+            cyc_dist = abs(y1 - y2)
+            dx = LAMBDA_LAYER_SEPARATION
+            rad = dx / (K * cyc_dist)
+            return rad
+        else:
+            return 0  # Transition edges should be straight
+            
 
     def calc_node_position(self, n_value, tau_value):
         """
@@ -195,7 +195,7 @@ class LambdaLattice:
         if even(tau_value): # even tau_value
             return (n_value + 1, (3 * tau_value + 3 * 3 ** n_value + 1) // 2), False
         else:  # odd tau_value
-            return (n_value + 1, (3 * tau_value + 1) // 2), True. # collatz-like
+            return (n_value + 1, (3 * tau_value + 1) // 2), True # collatz-like
     
     @staticmethod
     def lambda_cyclic_transform(n_value, tau_value):
