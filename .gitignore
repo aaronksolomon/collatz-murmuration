@@ -1,3 +1,6 @@
+# Ignore Spyder stuff:
+.spyproject/
+
 # Ignore the pycache directory
 __pycache__/
 
@@ -9,3 +12,5 @@ __pycache__/
 
 # Ignore all .pyc files (compiled python files)
 *.pyc
+
+.DS_store
