@@ -1,6 +1,9 @@
 # Ignore Spyder stuff:
 .spyproject/
 
+# Jupyter stuff
+.ipynb_checkpoints/
+
 # Ignore the pycache directory
 __pycache__/
 
