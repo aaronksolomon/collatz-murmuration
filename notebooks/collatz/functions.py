@@ -37,6 +37,9 @@ def collatz_function(alpha, beta):
 def coll1(x):
     return 3 * x + 1
 
+def coll2(x):
+    return (3 * x + 1) // 2
+
 # associated function, apply coll1 n times.
 def colln(a, n):
     v = a
@@ -114,7 +117,19 @@ def collseq(x, n=-1, count=False, evens=False):
         return seq, div
     else:
         return seq
-        
+
+def collseq2(x, n=-1):
+    seq = [x]
+    while (n > 0 or n < 0) and (x > 1):
+        if odd(x):
+            x = coll2(x)
+        else:
+            x = x // 2
+            
+        seq.append(x)            
+        n -= 1
+    
+    return seq
 #%%rev_coll(x) calculate a sequence that leads to x, choosing 3x + 1 branch when possible
 def rev_coll(x, n):
     s = [x]

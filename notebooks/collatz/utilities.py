@@ -18,6 +18,7 @@ Python 3 definitions for 3x-1 problem and sequencing
 import time
 import numpy as np
 import math as math
+import random as rand
 
 #%% this is like the range object, but for floats. it's a linear scale. dim is
 # number of items in scale.
@@ -261,4 +262,7 @@ def list_to_file(my_list, filename):
         for element in my_list:
             # Convert the element to a string and write it to the file followed by a newline
             f.write(str(element) + '\n')
-            
+
+
+
+
