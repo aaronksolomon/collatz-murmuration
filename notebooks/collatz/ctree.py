@@ -11,6 +11,7 @@ from collatz.color import ColInt
 from collatz.console import console
 from collatz.utilities import wait, tri, even
 from rich.style import Style
+from IPython.display import HTML, display
 
 
 class DuplicateNodeError(Exception):
@@ -325,15 +326,12 @@ class Ctree():
 
             if n > 1:
                 if not tri(x):
-                    if even(x):
-                        if tri(x - 1):
-                            # This is the case where we have a branch
-                            # x-1 is a multiple of three.
-                            # x must also be even.
-                            stack.append(((x - 1) // 3, n - 1, x))
-                        stack.append((2 * x, n - 1, x))  # put even value on second so it pops first
-                    else:  # x is odd
-                        stack.append((2 * x, n - 1, x))
+                    if tri(2 * x - 1):
+                        # This is the case where we have a branch
+                        # 2x-1 is a multiple of three.
+                        stack.append(((2 * x - 1) // 3, n - 1, x))
+                    stack.append((2 * x, n - 1, x))  # put even value on second so it pops first
+                    
                         
                     
     def subtree(self, *args, **kwargs):
@@ -559,12 +557,13 @@ class Ctree():
      
                 
     def show(self, 
-             colors=True, 
+             colors=True,             
              max_depth=None, 
              delay=0, 
              highlight=None, 
              highlight_func=None, 
-             augment_func=None):
+             augment_func=None,
+             odd_even=False):
         """Pretty print the Collatz tree with colors, depth, and delay settings.
 
         Args:
@@ -576,11 +575,46 @@ class Ctree():
                 with underlining.
             augment_func: if given this function is called on a each node as it is 
                 encountered and the result is displayed in the tree following the node value.
+            odd_even: if True, show odd and even pattern by highlighting evens
 
         Note:
             The 'colors' parameter is only effective if the 'rich' library is installed, as it is used for color rendering.
         """
+        def convert_style_to_css(style):
+            css_styles = []
         
+            # Handle text color
+            if hasattr(style, 'color') and style.color:
+                css_styles.append(f"color: {style.color[0]};")
+        
+            # Handle background color
+            if hasattr(style, 'bgcolor') and style.bgcolor:
+                css_styles.append(f"background-color: {style.bgcolor};")
+        
+            # Handle bold text
+            if hasattr(style, 'bold') and style.bold:
+                css_styles.append("font-weight: bold;")
+        
+            # Handle underline
+            if hasattr(style, 'underline') and style.underline:
+                css_styles.append("text-decoration: underline;")
+        
+            return ' '.join(css_styles)
+
+
+        def display_html(pre, info_text, style):
+            # Convert 'style' to CSS
+            css_style = convert_style_to_css(style)
+            
+            pre_replaced = pre.replace(' ', '&nbsp;')
+        
+            # Create HTML with CSS styling
+            html_content = f"<pre style='display: inline; font-family: monospace; color: white;'>{pre_replaced}</pre>" \
+                           f"<span style='{css_style}'>{info_text}</span>"
+
+            display(HTML(html_content))
+
+            
         def should_display(node):
             if node.val == self.rootval:
                 return True  # always display the root
@@ -610,6 +644,14 @@ class Ctree():
                 
             if highlight and val in highlight:
                 style = Style(bold=True, bgcolor=color, color="#000000")
+            elif odd_even:
+                if even(val):
+                    style = Style(bold=True, color="white")
+                    val = 0
+                else:
+                    style = Style(color="#606060")
+                    val = 1
+                    
             elif colors:
                 style = Style(color=color)                
             else:
@@ -623,16 +665,16 @@ class Ctree():
                 pre = pre[:self._MAXLINE] + ".."
                 
             if augment_func:
-                info_line = f"{str(val)}: {augment_func(node)}"
+                info_text = f"{str(val)}: {augment_func(node)}"
             else:
-                info_line = str(val)
-                
-            console.out(pre, end="")
-            console.out(info_line, style=style)
+                info_text = str(val)
+            
+            #console.out(pre, end="")
+            #console.out(info_line, style=style)
+            display_html(pre, info_text, style)
             wait(delay)
             
-    def render(self):
-        
+    def render(self):   
         return RenderTree(self.root, style=ContStyle())
 
     

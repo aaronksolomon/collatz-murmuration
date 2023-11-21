@@ -137,8 +137,13 @@ def indices(lst, v):
     """
     return [idx for idx, element in enumerate(lst) if element == v]
 
+
+def parity_seq(seq):
+    """
+    The parity sequence derived from sequence of integers in list form. Gives the parity of each element of seq.
+    """
+    return [0 if even(x) else 1 for x in seq]
     
-#%% range functions
 def filtered_range(base_range, exclusion):
     """
     Parameters
@@ -175,10 +180,25 @@ def log3(x, offset=0):
     else:
         return np.sign(x-offset) * math.log(abs(x - offset)) / math.log(3)
     
-
 #%% helper function for accessing binaries
 def binp(x):
     return bin(x)[2:]
+
+def int_to_bin_seq(x):
+    """
+    return the binary representation of integer x as a list
+    """
+    return [int(bit) for bit in binp(x)]
+    
+def bin_seq_to_int(seq):
+    """
+    convert a binary list to an integer using standard power of two expansion. 
+    The right most bit is the least significant.
+    """
+    return int("".join(map(str, seq)), 2)
+
+def bin_seq_to_str(seq):
+    return "".join(map(str, seq))
     
 #%% helper functions for mapping onto lists and arrays
 def lmap(f, l):
