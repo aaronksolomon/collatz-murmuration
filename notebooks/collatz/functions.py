@@ -120,16 +120,21 @@ def collseq(x, n=-1, count=False, evens=False):
 
 def collseq2(x, n=-1):
     seq = [x]
-    while (n > 0 or n < 0) and (x > 1):
+    while (n > 0 or n < 0):
         if odd(x):
             x = coll2(x)
         else:
             x = x // 2
+
+        if x in seq:
+            return seq
             
-        seq.append(x)            
+        seq.append(x)
         n -= 1
     
     return seq
+
+
 #%%rev_coll(x) calculate a sequence that leads to x, choosing 3x + 1 branch when possible
 def rev_coll(x, n):
     s = [x]

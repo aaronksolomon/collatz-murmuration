@@ -24,8 +24,6 @@ from bokeh.layouts import gridplot
 from bokeh.models import ColumnDataSource
 
 
-
-
 def plot_list(data):
     """
     Plot a list of numbers using matplotlib.

@@ -19,6 +19,8 @@ import time
 import numpy as np
 import math as math
 import random as rand
+import json
+import bisect
 
 #%% this is like the range object, but for floats. it's a linear scale. dim is
 # number of items in scale.
@@ -60,7 +62,15 @@ def divn(x, n, count=False):
 def div2(x, count=False):
     return divn(x, 2, count)
     
-        
+
+def even_frac(f):
+    assert odd(f.denominator)
+    return f.numerator % 2 == 0
+
+def odd_frac(f):
+    assert odd(f.denominator)
+    return f.numerator % 2 != 0
+    
 def even(x):
     return x % 2 == 0
 
@@ -138,11 +148,36 @@ def indices(lst, v):
     return [idx for idx, element in enumerate(lst) if element == v]
 
 
+def insert_unique(sorted_list, element):
+    """
+    Inserts an element into a sorted list while maintaining the list's sorted order,
+    only if the element is not already in the list.
+
+    Args:
+    sorted_list (list): A list that is already sorted.
+    element (int/float/str): The element to be inserted into the sorted list.
+
+    Returns:
+    bool: True if the element was inserted, False if it was already present.
+    """
+    insert_position = bisect.bisect_left(sorted_list, element)
+    if insert_position == len(sorted_list) or sorted_list[insert_position] != element:
+        sorted_list.insert(insert_position, element)
+        return True
+    return False
+
+
 def parity_seq(seq):
     """
     The parity sequence derived from sequence of integers in list form. Gives the parity of each element of seq.
     """
     return [0 if even(x) else 1 for x in seq]
+
+def parity_seq_frac(seq):
+    """
+    The parity sequence derived from sequence of Fractions in list form. Gives the fractional parity of each element of seq.
+    """
+    return [0 if even_frac(x) else 1 for x in seq]
     
 def filtered_range(base_range, exclusion):
     """
@@ -283,6 +318,8 @@ def list_to_file(my_list, filename):
             # Convert the element to a string and write it to the file followed by a newline
             f.write(str(element) + '\n')
 
-
+def data_to_json_file(data, filename):    
+    with open(filename, 'w') as f:
+        json.dump(data, f, indent=4)
 
 
