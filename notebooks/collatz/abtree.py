@@ -30,7 +30,10 @@ class Partition:
         self.b = b
 
     def __str__(self):
-        return f"({self.a}, {self.b})"
+        coeff = f"{self.a}" if self.a != 1 else ""
+        coset = f"+{self.b}" if self.b != 0 else ""
+        
+        return f"{coeff}Z{coset}"
     
     def __contains__(self, x):
         """
@@ -127,7 +130,7 @@ class Partition:
         :return: A tuple of two new Partition instances representing the Sn and Sr transformations
         """
         # Check if a is odd or even
-        if self.is_L0():
+        if not self.is_L1():
             raise ValueError("Split transformation can only be applied to partitions with odd 'a' value.")
 
         # Applying Sn and Sr transformations
@@ -155,7 +158,7 @@ class Partition:
         if even(self.b):
             return Partition(self.a // 2, self.b // 2)
         else:
-            return Partition(3 * self.a, 3 * self.b + 1)
+            return Partition(3 * self.a // 2, (3 * self.b + 1) // 2)  # updated this transform to use the coll2 format
             
     def lambda_transition_transform(self, alpha=3, beta=1):
         # this is the transform that transitions to the next higher lambda layer

@@ -8,6 +8,7 @@ Python 3 definitions for 3x-1 problem and sequencing
 #Python 3 definitions for 3x-1 problem and sequencing
 
 from collatz.utilities import even, odd, tri, binp, wait, lmap, Point, Scale, amap, div2
+from collatz.color import ColInt
 import random as rand
 import collatz.ctree
 import colorsys as cs
@@ -37,8 +38,15 @@ def collatz_function(alpha, beta):
 def coll1(x):
     return 3 * x + 1
 
+# alternate definition using / 2:
 def coll2(x):
-    return (3 * x + 1) // 2
+    if odd(x):
+        return (3 * x + 1) // 2
+    else:
+        return x // 2
+
+#def invcoll(x):
+#    assert
 
 # associated function, apply coll1 n times.
 def colln(a, n):
@@ -96,12 +104,14 @@ def collfn_e(x, n):
     return sequence
 
 
-#%% collseq(x, n) calculate n steps of the collatz sequence of x 
-#   (odds only, unless evens are specified). n specifies the number of odds. 
-#   if n is not specified then full sequence is calculated. 
-#   if count is True then even divisions are tracked and returned in a separte array.
-
 def collseq(x, n=-1, count=False, evens=False):
+    """
+    collseq(x, n) calculate n steps of the collatz sequence of x 
+    (odds only, unless evens are specified). n specifies the number of odds. 
+    if n is not specified then full sequence is calculated. 
+    if count is True then even divisions are tracked and returned in a separte array.
+    """
+
     seq = [x]
     div = []
     while (n > 0 or n < 0) and (x > 1):
@@ -119,6 +129,12 @@ def collseq(x, n=-1, count=False, evens=False):
         return seq
 
 def collseq2(x, n=-1):
+    """
+    collseq2(x, n) calculate n steps of the collatz sequence of x 
+    using the map coll2: (3x+1)//2. 
+    n specifies the number of iterations 
+    if n is not specified then full sequence is calculated until a repeated value is found.
+    """
     seq = [x]
     while (n > 0 or n < 0):
         if odd(x):
@@ -182,19 +198,27 @@ def rev_coll_l_h(x, n, d):
             return p + t2, c2
 
 
+def parity_three_ext(x):
+    """
+    Find the next three extensions of x in the collatz tree as a triple.
+    If x is red then there is no extension, so None is returned.
+    """
 
+    if odd(x):
+        if ColInt.isred(x):
+            return None
+        elif ColInt.iswhite(x): 
+            start = x 
+        else:  # x is therefore black:
+            start = 2 * x  # shift 2 so there is an inverse
+    else:  # x even
+        if ColInt.isblue(x):
+            start = 2 * x # shift 2 so there is an inverse
+            
+    return (start - 1 // 3)
+    
         
-# #%% collatz_fast(x) same as above, but don't save results, just return length of series.
-# # not really faster..
-# def collatz_fast(x):
-#     c = 0
-#     x = collapse_bin(x)
-#     while x > 1:   
-#         x = 3 * x + 1 
-#         while x % 2 == 0:                
-#             x //= 2 
-#         c += 1
-#     return c
+
 
 #%% by3(x) multiply x by three and print binary
 # p1(x) add one to x print binary
@@ -678,7 +702,20 @@ def plot_bin(x):
     b = binp(x)
     for i, bit in enumerate(b):
         print(i, bit)
-        
+
+def graded_color_range(lo, hi, count):
+    l = int(lo, 16)
+    h = int(hi, 16)
+    span = h - l
+    interval = span // count
+    colorlist = []
+    for i in range(l, h, interval):
+        pattern = hex(i)[2:] # first two character of string are '0x'
+        p_len = len(pattern)
+        if p_len < 6:
+            pattern += '0'*(6 - p_len)
+        colorlist += ['#'+ pattern]   
+    return colorlist
 #%% hls_lin_color_seq(hue_scale, light_scale, sat_scale)
 # generate a sequence of colors using the hls model,
 # where hue, light and sat scales are linear scales.
@@ -756,16 +793,15 @@ def hue_color_gradient(n, l, s):
 #         return [x] + collatz(3*x+1)
 #%% graded_color_range(lo, hi, count)
 #similar to greyscale_color_range, but generates all colors in sequence.
-def graded_color_range(lo, hi, count):
-    l = int(lo, 16)
-    h = int(hi, 16)
-    span = h - l
-    interval = span // count
-    colorlist = []
-    for i in range(l, h, interval):
-        pattern = hex(i)[2:] # first two character of string are '0x'
-        p_len = len(pattern)
-        if p_len < 6:
-            pattern += '0'*(6 - p_len)
-        colorlist += ['#'+ pattern]   
-    return colorlist
+# #%% collatz_fast(x) same as above, but don't save results, just return length of series.
+# # not really faster..
+# def collatz_fast(x):
+#     c = 0
+#     x = collapse_bin(x)
+#     while x > 1:   
+#         x = 3 * x + 1 
+#         while x % 2 == 0:                
+#             x //= 2 
+#         c += 1
+#     return c
+

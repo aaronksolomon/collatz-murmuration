@@ -10,7 +10,7 @@ Created on Thu Jul 20 07:25:49 2023
 # -*- coding: utf-8 -*-
 """
 Created on Sun Aug 15 17:34:03 2021
-Python 3 definitions for 3x-1 problem and sequencing
+Python 3 definitions for 3x+1 problem and sequencing
 @author: phapman
 """
 #Python 3 definitions for 3x-1 problem and sequencing

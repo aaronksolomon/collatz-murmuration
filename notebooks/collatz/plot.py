@@ -22,7 +22,7 @@ from collatz.utilities import binp
 from bokeh.plotting import figure as figure_b, show as show_b
 from bokeh.layouts import gridplot
 from bokeh.models import ColumnDataSource
-
+import numpy as np
 
 def plot_list(data):
     """
@@ -225,8 +225,45 @@ def plot_rectangle(ax, x_start, x_end, y_start, y_end, color):
     ax.add_patch(rectangle)
 
 
-# Example usage:
-# fig, ax = plt.subplots()
-# bin_graph(ax, 5, 0)
-# plt.show()
+
+def plot_bin_seq_b(sequences):
+    """Create a Bokeh plot to visualize the sequences."""
+    # Calculate the length of the longest sequence
+    max_length = len(sequences[-1])
+    
+    # Flatten the sequences into a single list for plotting
+    values = []
+    for seq in sequences:
+        # Repeat the sequence to match the length of the longest sequence
+        repeated_seq = seq * (max_length // len(seq))
+        values.extend(repeated_seq)
+
+    # Create a grid for plotting
+    x_coords = []
+    y_coords = []
+    for i, seq in enumerate(sequences):
+        for j in range(max_length):
+            x_coords.append(j + 0.5)  # Center the square in the cell
+            y_coords.append(-i - 0.5)  # Negative to stack sequences vertically
+
+    # Map values to colors
+    colors = ["black" if val == 0 else "grey" for val in values]
+
+    # Create Bokeh plot
+    plot = figure_b(width=1000, height=500, title="Binary Sequence Visualization",
+                  x_axis_location="above")
+    
+    source = ColumnDataSource(data=dict(x=x_coords, y=y_coords, value=values, color=colors))
+    
+    plot.rect(x="x", y="y", width=1, height=1, source=source, color="color", line_color=None)
+
+    # Adjust grid and axis
+    plot.grid.grid_line_color = None
+    plot.axis.axis_line_color = "black"
+    plot.axis.major_label_text_font_size = "10pt"
+    plot.axis.major_tick_line_color = "black"
+    
+    
+    show_b(plot)
+
 

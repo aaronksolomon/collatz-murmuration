@@ -34,14 +34,14 @@ class ColInt:
     # Define color mappings based on mod 9 (used if a number is even).
     MOD9_COLORS = {
         0: RED,
-        1: REDGREEN,
-        2: BLUE,
+        1: BLUE,
+        2: BLUEGREEN,
         3: RED,
-        4: DEEPGREEN,
-        5: BLUE,
+        4: BLUE,
+        5: REDGREEN,
         6: RED,
-        7: BLUEGREEN,
-        8: BLUE
+        7: BLUE,
+        8: DEEPGREEN
     }
     
     # Define color mappings for mod 6 (used if a number is odd).
@@ -50,16 +50,17 @@ class ColInt:
     MOD6_COLORS = {
         1: BLACK,
         3: RED,
-        5: WHITE,}
+        5: WHITE
+    }
 
     # Define modset, the collections of modular representations for each color type
     MODSET9 = {
-        GREEN:      frozenset({1, 4, 7}),
-        AQUAMARINE: frozenset({2, 4, 5, 7, 8}),
-        BLUE:       frozenset({2, 5, 8}),
-        REDGREEN:   frozenset({1}),
-        DEEPGREEN:  frozenset({4}),
-        BLUEGREEN:  frozenset({7})
+        GREEN:      frozenset({2, 5, 8}),
+        AQUAMARINE: frozenset({1, 2, 4, 7, 8}),
+        BLUE:       frozenset({1, 4, 7}),
+        BLUEGREEN:  frozenset({2}),
+        REDGREEN:   frozenset({5}),
+        DEEPGREEN:  frozenset({8})
     }    
     
     MODSET6 = {
