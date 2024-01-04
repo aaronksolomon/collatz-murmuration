@@ -1,19 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Created on Thu Jul 20 07:25:49 2023
+Created on Sun Aug 15 17:00 2021
+Python code for the 3x+1 problem and sequencing
 
-@author: phapman
-"""
+MIT License. See License file
 
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
+@author: Aaron Solomon phapman
 """
-Created on Sun Aug 15 17:34:03 2021
-Python 3 definitions for 3x+1 problem and sequencing
-@author: phapman
-"""
-#Python 3 definitions for 3x-1 problem and sequencing
 
 import time
 import numpy as np
@@ -21,22 +15,6 @@ import math as math
 import random as rand
 import json
 import bisect
-
-#%% this is like the range object, but for floats. it's a linear scale. dim is
-# number of items in scale.
-class Scale:
-    def __init__(self, lo, hi, dim):
-        self.hi = hi
-        self.lo = lo
-        self.dim = dim
-    def lin(self):
-        return np.linspace(self.lo, self.hi, self.dim)
-        
-#%%
-class Point:
-    def __init__(self, x, y):
-        self.x = x
-        self.y = y
     
 #%% divisible and odd/even, other arithmetic helper functions
 def divisible_count(n, p):
@@ -72,13 +50,19 @@ def odd_frac(f):
     return f.numerator % 2 != 0
     
 def even(x):
-    return x % 2 == 0
+    return x & 1 == 0
 
 def odd(x):
-    return x % 2 != 0
+    return x & 1 == 1
+
+def mpz_even(x):
+    return not x.bit_test(0)
+
+def mpz_odd(x):
+    return x.bit_test(0)
 
 def parity(x):
-    return x % 2
+    return x & 1
 
 def parity2(a, b):
     return (a % 2, b % 2)
@@ -112,9 +96,7 @@ def isPow3(x):
             return False
     return True
 
-
 #%% operations on numerical sequences given as lists:
-
 def delta(value_list):
     """
     Calculate the differences between consecutive values in a list.
@@ -166,18 +148,6 @@ def insert_unique(sorted_list, element):
         return True
     return False
 
-
-def parity_seq(seq):
-    """
-    The parity sequence derived from sequence of integers in list form. Gives the parity of each element of seq.
-    """
-    return [0 if even(x) else 1 for x in seq]
-
-def parity_seq_frac(seq):
-    """
-    The parity sequence derived from sequence of Fractions in list form. Gives the fractional parity of each element of seq.
-    """
-    return [0 if even_frac(x) else 1 for x in seq]
     
 def filtered_range(base_range, exclusion):
     """
@@ -218,22 +188,6 @@ def log3(x, offset=0):
 #%% helper function for accessing binaries
 def binp(x):
     return bin(x)[2:]
-
-def int_to_bin_seq(x):
-    """
-    return the binary representation of integer x as a list
-    """
-    return [int(bit) for bit in binp(x)]
-    
-def bin_seq_to_int(seq):
-    """
-    convert a binary list to an integer using standard power of two expansion. 
-    The right most bit is the least significant.
-    """
-    return int("".join(map(str, seq)), 2)
-
-def bin_seq_to_str(seq):
-    return "".join(map(str, seq))
     
 #%% helper functions for mapping onto lists and arrays
 def lmap(f, l):

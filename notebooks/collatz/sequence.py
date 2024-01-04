@@ -12,16 +12,61 @@ Binary odd/even Sequence functions
 
 import random
 import numpy as np
-from collatz.utilities import binp
+from collatz.utilities import binp, even
+
+from gmpy2 import mpz
+
 #from collatz.fractions import 
 
-def bin_sequence_to_str(seq):
+def parity_seq(seq):
+    """
+    The parity sequence derived from sequence of integers in list form. Gives the parity of each element of seq.
+    """
+    return [0 if even(x) else 1 for x in seq]
+
+def parity_seq_mpz(seq):
+    """
+    The parity sequence derived from sequence of integers in list form. Gives the parity of each element of seq.
+    expects integers are mpz
+    """
+    return [1 if x.bit_test(0) else 0 for x in seq]
+
+def parity_seq_frac(seq):
+    """
+    The parity sequence derived from sequence of Fractions in list form. Gives the fractional parity of each element of seq.
+    """
+    return [0 if even_frac(x) else 1 for x in seq]
+    
+def parity_ratio(b):
+    """
+    for a parity sequence b, the fraction of 1's in the sequence:
+    sum(s)/len(s)
+    """
+    return sum(s)/len(s)
+
+def int_seq_parity_ratio(s):
+    """
+    for an integer sequence s, calculate the parity sequence, then fraction of 1's in the parity sequence:
+    sum(b)/len(b) where b = parity_seq(s)
+    """
+    b = parity_seq(s)
+    return sum(b)/len(b)
+    
+def int_to_bin_seq(x):
+    """
+    return the binary representation of integer x as a list
+    """
+    return [int(bit) for bit in binp(x)]
+    
+def bin_seq_to_int(seq):
+    """
+    convert a binary list to an integer using standard power of two expansion. 
+    The right most bit is the least significant.
+    """
+    return int("".join(map(str, seq)), 2)
+
+def bin_seq_to_str(seq):
     return "".join(map(str, seq))
-
-def int_to_bin_sequence(x):
-    bin_string = binp(x)
-    return [int(bit) for bit in bin_string]
-
 
 def str_to_nparray(bin_str):
     """
@@ -142,6 +187,31 @@ def generate_unique_sequences(n, u):
     
     return sorted_unique_sequences
 
+def cyclic_shift(seq, shift):
+    """Perform a rightward cyclic shift on a sequence."""
+    n = len(seq)
+    return seq[-shift % n:] + seq[:-shift % n]
+
+def find_shift(seq1, seq2):
+    """
+    Find the minimum rightward cyclic shift of seq2 to match seq1.
+
+    Parameters:
+    seq1 (list): The first binary sequence.
+    seq2 (list): The second binary sequence to be shifted.
+
+    Returns:
+    int or None: The number of shifts required to match seq1, or None if no match is found.
+    """
+    if len(seq1) != len(seq2):
+        return None
+
+    for shifts in range(len(seq1)):
+        if cyclic_shift(seq2, shifts) == seq1:
+            return shifts
+
+    return None
+    
 def find_repeat_seq(sequence):
     """
     Finds the repeating prefix in a binary sequence, allowing for incomplete termination.

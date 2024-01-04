@@ -40,6 +40,19 @@ class Partition:
         if x = an+b for some n then x is in this partition coset aZ + b
         """
         return x % self.a == self.b
+
+    def __lt__(self, other):
+        if self.a < other.a:
+            return True
+        elif self.a == other.a and self.b < other.b:
+            return True
+        else:
+            return False
+
+    def __eq__(self, other):
+        return self.a == other.a and self.b == other.b
+        
+        
         
     @property
     def pair(self):

@@ -10,6 +10,9 @@ __pycache__/
 # Ignore log files
 *.log
 
+# Ignore json files
+*.json
+
 # Ignore the db file if you have one
 *.db
 

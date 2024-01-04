@@ -8,9 +8,10 @@ This module provides functions for plotting Collatz-related data using matplotli
 
 Available functions:
 - plot_list(data): Plots a list of numbers using matplotlib.
+-
 
 @author: Aaron Solomon
-Created: Fri Aug  4 20:10:47 2023
+Created: Fri Aug 4 20:10:47 2023
 License: MIT (see LICENSE.txt for details)
 
 
@@ -23,6 +24,8 @@ from bokeh.plotting import figure as figure_b, show as show_b
 from bokeh.layouts import gridplot
 from bokeh.models import ColumnDataSource
 import numpy as np
+
+BOKEH_PLOT_DIR = "bokeh_plots"
 
 def plot_list(data):
     """
@@ -47,74 +50,145 @@ def plot_list(data):
 
     # Display the plot
     plt.show()
-    
-		
-# def plot_list_b(data_lists, plot_width=900, plot_height=600):
-#     """
-#     Plot multiple lists of numbers using Bokeh.
 
-#     Args:
-#         data_lists (list of lists): A list containing multiple lists of numbers to be plotted.
 
-#     Returns:
-#         None
-#     """
-#     # Creating a figure object
-#     p = figure_b(title="List of Numbers", x_axis_label='Index', y_axis_label='Value', plot_width=plot_width, plot_height=plot_height)
-
-#     # List of colors to be used for plotting
-#     colors = ['red', 'green', 'blue', 'orange', 'purple', 'brown', 'pink', 'gray', 'cyan', 'magenta']
-
-#     # Looping through the lists of data and plotting them
-#     for i, data in enumerate(data_lists):
-#         # Generating x-axis values based on the index of the list
-#         x = range(len(data))
-
-#         # Plotting the data
-#         p.line(x, data, legend_label=f"Values {i}", line_width=2, color=colors[i % len(colors)])
-#         p.circle(x, data, legend_label=f"Values {i}", fill_color=None, line_color=colors[i % len(colors)])
-
-#     # Display the plot
-#     show_b(p)
-    
-
-def plot_list_b(data_lists, highlight=None, width=900, height=600, circles=False):
+def plot_html_b(plot, name="Plot", temp=True):
     """
-    Plot multiple lists of numbers using Bokeh with highlighted values.
+    Custom html generation and save function for Bokeh plots.
+
+    Args:
+    plot: (bokeh.plotting.figure.Figure): The Bokeh plot to be generated and saved.
+    name: the name of the plot
+    temp: if true, save the file to a temporary filename
+
+    Creates an HTML file for the plot and opens it in a new browser tab.
+    """
+    # Generate a unique filename with a timestamp
+    if temp:
+        file_path = os.path.join(os.getcwd(), BOKEH_PLOT_DIR, "temp_plot.html")
+    else:
+        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+        filename = f"{name}_{timestamp}.html"
+        file_path = os.path.join(os.getcwd(), BOKEH_PLOT_DIR, filename)
+    
+    #set custom jinja2 template for plot (changinge background color):
+    template = template = """
+    {% block resources %}
+        <style>
+            html, body {
+                background-color: #070707;
+                box-sizing: border-box;
+                display: flow-root;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+        </style>
+        {{ bokeh_css if bokeh_css }} {# Bokeh CSS resources #}
+        {{ bokeh_js if bokeh_js }}   {# Bokeh JS resources #}
+    {% endblock %}
+    """
+      
+    save(plot, file_path, template=template, title=name)
+    
+    # Open the HTML in a new browser tab
+    webbrowser.open('file://' + os.path.realpath(file_path))
+
+
+def plot_list_b(data_lists, highlight=None, width=900, height=600, circles=False, legend=True, fig=None, x_range_name=None, y_range_name=None, show=True):
+    """
+    Plot multiple lists of numbers using Bokeh with highlighted values and improved legend handling.
 
     Args:
         data_lists (list of lists): A list containing multiple lists of numbers to be plotted.
         highlight (list of lists): A list of lists containing values to be highlighted for each corresponding data list.
+        width (int): Width of the plot.
+        height (int): Height of the plot.
+        circles (bool): Whether to display circles on the plot points.
+        legend (bool): Whether to display the legend.
+        fig (bokeh.plotting.figure): An optional Bokeh figure object to plot on. If None, a new figure will be created.
+        x_range_name (str): Optional name of the x-range to use from the figure's extra_x_ranges.
+        y_range_name (str): Optional name of the y-range to use from the figure's extra_y_ranges.
 
     Returns:
-        None
+        bokeh.plotting.figure: The figure object with the plots.
     """
-    # Creating a figure object
-    p = figure_b(title="List of Numbers", x_axis_label='Index', y_axis_label='Value', width=width, height=height)
+    # Use existing figure if provided, else create a new one
+    if fig is None:
+        p = figure_b(title="Serial Data Plot", x_axis_label='Index', y_axis_label='Value', width=width, height=height)
+    else:
+        p = fig
 
-    # List of colors to be used for plotting
-    colors = ['red', 'green', 'blue', 'orange', 'purple', 'brown', 'pink', 'gray', 'cyan', 'magenta']
+    # List of colors for plotting
+    colors = ['red', 'blue', 'orange', 'purple', 'brown', 'pink', 'gray', 'cyan', 'magenta']
 
+    x_range_name = x_range_name if x_range_name else 'default'
+    y_range_name = y_range_name if y_range_name else 'default'
+    
     # Looping through the lists of data and plotting them
     for i, data in enumerate(data_lists):
-        # Generating x-axis values based on the index of the list
         x = list(range(len(data)))
-
-        # Plotting the data
-        p.line(x, data, legend_label=f"Values {i}", line_width=1, color=colors[i % len(colors)])
+        # Specify x and y range names if provided
+        p.line(x, data, legend_label=f"Values {i}", line_width=1, color=colors[i % len(colors)], 
+               x_range_name=x_range_name, 
+               y_range_name=y_range_name)
         if circles:
-            p.circle(x, data, legend_label=f"Values {i}", fill_color=None, line_color=colors[i % len(colors)])
+            p.circle(x, data, legend_label=f"Values {i}", fill_color=None, line_color=colors[i % len(colors)], 
+                     x_range_name=x_range_name, 
+                     y_range_name=y_range_name)
 
         # Highlighting values
         if highlight and len(highlight) > i:
             for value in highlight[i]:
                 if value in data:
                     index = data.index(value)
-                    p.circle(index, value, size=8, fill_color="yellow", line_color="red", legend_label=f"Highlight {i}")
+                    p.circle(index, value, size=8, fill_color="yellow", line_color="red", legend_label=f"Highlight {i}",
+                             x_range_name=x_range_name, 
+                             y_range_name=y_range_name)
 
-    # Display the plot
-    show_b(p)
+    # Adjusting legend
+    if legend and i > 0: # only display if more than 1 data sequence to display.
+        p.legend.location = "top_left"
+    else:
+        p.legend.visible = False
 
+    if show:
+        show_b(p)
+        
+    # Return the figure object to allow further customization or rendering
+    return p
+
+def plot_histogram(values):
+    """
+    Plots a histogram where each unique value in 'values' has its own bin and automatically
+    calculates the bar width based on the smallest difference between unique values.
+
+    Parameters:
+    values (list): A list of numerical values.
+
+    Returns:
+    None: The function creates and displays a histogram plot.
+    """
+    # Finding unique values and their frequencies
+    unique_values = sorted(set(values))
+    frequencies = [values.count(value) for value in unique_values]
+
+    # Calculate the minimum gap between consecutive unique values
+    min_gap = min((b - a) for a, b in zip(unique_values[:-1], unique_values[1:]))
+    
+    # Calculate bar width as a bit less than the minimum gap to prevent bars from touching
+    bar_width = min_gap * 0.9 if min_gap else 1  # Handle the case where there's only one unique value
+
+    # Plotting the histogram
+    plt.figure(figsize=(10, 6))
+    plt.bar(unique_values, frequencies, width=bar_width, align='center', alpha=0.7)
+    plt.xlabel('Unique Values')
+    plt.ylabel('Frequency')
+    plt.title('Histogram of Unique Values')
+    #plt.xticks(unique_values)  # This ensures each unique value has its own tick on the x-axis
+    plt.show()
+
+    print(unique_values)
 
 def plot_points_b(points_list, line_width=1, circles=False):
     """
