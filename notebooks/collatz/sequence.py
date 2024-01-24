@@ -14,10 +14,43 @@ import random
 import numpy as np
 from collatz.utilities import binp, even
 
+from itertools import combinations
+
 from gmpy2 import mpz
 
-#from collatz.fractions import 
 
+def f_image(f, s):
+    """
+    The image of f on s.
+    returns list f applied element-wise to s.
+    """
+    return [f(x) for x in s]
+    
+
+def f_image_array(f, a):
+    """
+    Apply the function f element-wise to array a.
+    """
+    v_f = np.vectorize(f)
+    return v_f(a)
+
+    
+def repeat_map(init, f, n):
+    """
+    Apply f repeatedly n times, starting with init. 
+    Return the accumulated result as a numpy array.
+    """
+    init = np.asarray(init)  # Ensure init is a NumPy array
+    v = np.zeros((n, len(init)))
+    v[0] = init
+    
+    for i in range(1, n):
+        for j in range(len(init)):
+            v[i, j] = f(v[i - 1, j])
+    
+    return v
+
+    
 def parity_seq(seq):
     """
     The parity sequence derived from sequence of integers in list form. Gives the parity of each element of seq.
@@ -40,9 +73,9 @@ def parity_seq_frac(seq):
 def parity_ratio(b):
     """
     for a parity sequence b, the fraction of 1's in the sequence:
-    sum(s)/len(s)
+    sum(b)/len(b)
     """
-    return sum(s)/len(s)
+    return sum(b)/len(b)
 
 def int_seq_parity_ratio(s):
     """
@@ -68,7 +101,7 @@ def bin_seq_to_int(seq):
 def bin_seq_to_str(seq):
     return "".join(map(str, seq))
 
-def str_to_nparray(bin_str):
+def str_to_array(bin_str):
     """
     Convert a binary string to its equivalent NumPy array representation.
     
@@ -81,6 +114,25 @@ def str_to_nparray(bin_str):
     # Use list comprehension to convert each character to an integer
     # and then convert the list to a NumPy array
     return np.array([int(bit) for bit in bin_str], dtype=int)
+
+def array_to_str(arr):
+    """
+    Convert a NumPy array (or arrays in a 2D array) to its equivalent binary string representation.
+
+    Args:
+    - arr (np.array): The NumPy array to convert. Can be 1D or 2D.
+
+    Returns:
+    - str or List[str]: The binary string representation of the array. If the input is 2D, returns a list of strings.
+    """
+    if arr.ndim == 1:
+        # Convert 1D array to string
+        return ''.join(str(bit) for bit in arr)
+    elif arr.ndim == 2:
+        # Convert each row in 2D array to string and return list of strings
+        return [''.join(str(bit) for bit in row) for row in arr]
+    else:
+        raise ValueError("Input array must be 1D or 2D")
 
 def int_to_nparray(int_val, n):
     """

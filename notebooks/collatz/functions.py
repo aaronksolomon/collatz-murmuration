@@ -28,9 +28,9 @@ def collatz_function(alpha, beta):
     """
     def f(x):
         if even(x):
-            return x // 2
+            return x >> 1
         else:
-            return (alpha * x + beta) // 2
+            return (alpha * x + beta) >> 1
     
     return f
 
@@ -63,9 +63,9 @@ def coll1(x):
 # alternate definition using / 2:
 def coll2(x):
     if odd(x):
-        return (3 * x + 1) // 2
+        return (x + (x << 1) + 1) >> 1
     else:
-        return x // 2
+        return x >> 1
 
 def collinv2(x):
     assert ColInt.isgreen(x)

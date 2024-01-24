@@ -51,9 +51,14 @@ class Partition:
 
     def __eq__(self, other):
         return self.a == other.a and self.b == other.b
-        
-        
-        
+
+
+    def __add__(self, other):
+        return Partition(self.a + other.a, self.b + other.b)
+
+    def __sub__(self, other):
+        return Partition(self.a - other.a, self.b - other.b)
+                        
     @property
     def pair(self):
         return (self.a, self.b)

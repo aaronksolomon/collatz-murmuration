@@ -22,10 +22,16 @@ from matplotlib.patches import Rectangle
 from collatz.utilities import binp
 from bokeh.plotting import figure as figure_b, show as show_b
 from bokeh.layouts import gridplot
-from bokeh.models import ColumnDataSource
+from bokeh.models import ColumnDataSource, Span
+from bokeh.io import save
+from bokeh.embed import file_html
 import numpy as np
+import os
+from datetime import datetime
+import webbrowser
 
 BOKEH_PLOT_DIR = "bokeh_plots"
+IMAGE_DIR = "data_images"
 
 def plot_list(data):
     """
@@ -41,15 +47,21 @@ def plot_list(data):
     x = range(len(data))
 
     # Plotting the data
-    plt.plot(x, data)
+    with plt.style.context({'figure.facecolor': 'black', 
+                        'axes.facecolor': 'black', 
+                        'axes.labelcolor': 'white', 
+                        'xtick.color': 'white', 
+                        'ytick.color': 'white', 
+                        'axes.edgecolor': 'white'}):
+        plt.plot(x, data)
+    
+        # Adding labels and title
+        plt.xlabel('Index')
+        plt.ylabel('Value')
+        plt.title('List of Numbers')
 
-    # Adding labels and title
-    plt.xlabel('Index')
-    plt.ylabel('Value')
-    plt.title('List of Numbers')
-
-    # Display the plot
-    plt.show()
+        # Display the plot
+        plt.show()
 
 
 def plot_html_b(plot, name="Plot", temp=True):
@@ -89,13 +101,57 @@ def plot_html_b(plot, name="Plot", temp=True):
     {% endblock %}
     """
       
-    save(plot, file_path, template=template, title=name)
-    
+    html_data = file_html(plot, template=template, title=name)
+
+    # Write the HTML data to the file
+    with open(file_path, 'w') as file:
+        file.write(html_data)
+        
     # Open the HTML in a new browser tab
     webbrowser.open('file://' + os.path.realpath(file_path))
 
 
-def plot_list_b(data_lists, highlight=None, width=900, height=600, circles=False, legend=True, fig=None, x_range_name=None, y_range_name=None, show=True):
+def embed_image_open(image_path, file_url):
+    """
+    Embeds an image in an HTML file and saves it to a specified path.
+
+    Parameters:
+    image_path (str): Path to the image file.
+    file_url (str): File path where the HTML file will be saved.
+    """
+    # HTML template with an image tag
+    html_template = f"""
+    <!DOCTYPE html>
+    <style>
+            html, body {
+                background-color: #070707;
+                box-sizing: border-box;
+                display: flow-root;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+    </style>
+    <html>
+    <head>
+    <title>Image Display</title>
+    </head>
+    <body>
+    <img src="{image_path}" alt="Image">
+    </body>
+    </html>
+    """
+
+    # Write the HTML to a file
+    with open(file_url, 'w') as file:
+        file.write(html_template)
+
+    # Open the file in the default web browser
+    webbrowser.open('file://' + os.path.realpath(file_url))
+
+
+def plot_list_b(data_lists, highlight=None, width=900, height=600, circles=False, 
+                legend=False, fig=None, x_range_name=None, y_range_name=None, show=True, temp=True, inline=True):
     """
     Plot multiple lists of numbers using Bokeh with highlighted values and improved legend handling.
 
@@ -152,11 +208,124 @@ def plot_list_b(data_lists, highlight=None, width=900, height=600, circles=False
     else:
         p.legend.visible = False
 
+    #plot specifications
+    p.background_fill_color = "#070707"  # Use a hex color code
+    p.border_fill_color = "#070707"  # Black color for the surrounding area
+    p.grid.grid_line_color = None
+    p.axis.axis_line_color = "white"
+    p.axis.major_label_text_font_size = "10pt"
+    p.xaxis.major_label_text_color = "white"
+    p.yaxis.major_label_text_color = "white"
+    p.axis.major_tick_line_color = "white"
+    p.xaxis.axis_label_text_color = "white"
+    p.yaxis.axis_label_text_color = "white"
+    p.title.text_color = "white"
+
+
     if show:
-        show_b(p)
+        if inline:
+            show_b(p)
+        else:
+            plot_html_b(p, name="Serial Data Plot", temp=temp)
         
     # Return the figure object to allow further customization or rendering
     return p
+
+
+def plot_xy_data_b(data_lists, highlight=None, width=900, height=600, circles=False, 
+                   legend=False, fig=None, x_range_name=None, y_range_name=None, show=True, temp=True, inline=True):
+    """
+    Plot multiple lists of (x, y) data points using Bokeh, with highlighted values and improved legend handling.
+
+    Args:
+        data_lists (list of lists of tuples): A list containing multiple lists of (x, y) tuples to be plotted.
+        highlight (list of tuples): A list containing tuples to be highlighted for each corresponding data list.
+        width, height, circles, legend, fig, x_range_name, y_range_name, show, temp, inline: Same as in plot_list_b.
+
+    Returns:
+        bokeh.plotting.figure: The figure object with the plots.
+    """
+    # Use existing figure if provided, else create a new one
+    if fig is None:
+        p = figure_b(title="XY Data Plot", x_axis_label='X', y_axis_label='Y', width=width, height=height)
+    else:
+        p = fig
+
+    # List of colors for plotting
+    colors = ['red', 'blue', 'orange', 'purple', 'brown', 'pink', 'gray', 'cyan', 'magenta']
+
+    x_range_name = x_range_name if x_range_name else 'default'
+    y_range_name = y_range_name if y_range_name else 'default'
+    
+    # Looping through the lists of data and plotting them
+    for i, data in enumerate(data_lists):
+        x, y = zip(*data) # Unpack (x, y) points
+        # Specify x and y range names if provided
+        p.line(x, y, legend_label=f"Data {i}", line_width=1, color=colors[i % len(colors)],
+               x_range_name=x_range_name, 
+               y_range_name=y_range_name)
+        if circles:
+            p.circle(x, y, legend_label=f"Data {i}", fill_color=None, line_color=colors[i % len(colors)],
+                     x_range_name=x_range_name, 
+                     y_range_name=y_range_name)
+
+        # Highlighting values
+        if highlight and len(highlight) > i:
+            for point in highlight[i]:
+                if point in data:
+                    p.circle(point[0], point[1], size=8, fill_color="yellow", line_color="red", legend_label=f"Highlight {i}",
+                             x_range_name=x_range_name, 
+                             y_range_name=y_range_name)
+
+    # Adjusting legend
+    if legend and i > 0: # only display if more than 1 data sequence to display.
+        p.legend.location = "top_left"
+    else:
+        p.legend.visible = False
+
+    #plot specifications
+    p.background_fill_color = "#070707"  # Use a hex color code
+    p.border_fill_color = "#070707"  # Black color for the surrounding area
+    p.grid.grid_line_color = None
+    p.axis.axis_line_color = "white"
+    p.axis.major_label_text_font_size = "10pt"
+    p.xaxis.major_label_text_color = "white"
+    p.yaxis.major_label_text_color = "white"
+    p.axis.major_tick_line_color = "white"
+    p.xaxis.axis_label_text_color = "white"
+    p.yaxis.axis_label_text_color = "white"
+    p.title.text_color = "white"
+
+    if show:
+        if inline:
+            show_b(p)
+        else:
+            plot_html_b(p, name="Serial Data Plot", temp=temp)
+
+    return p
+
+
+def plot_rule_line(y_val, fig=None, color='white', line_width=1):
+    """
+    Add a horizontal rule line at y_val to an existing Bokeh plot or create a new plot.
+
+    Parameters:
+    y_val (float): The y-coordinate for the rule line.
+    fig (bokeh.plotting.figure.Figure, optional): An existing Bokeh figure to add the rule line to. Defaults to None.
+    color (str, optional): The color of the rule line. Defaults to 'white'.
+
+    Returns:
+    bokeh.plotting.figure.Figure: The figure with the rule line added.
+    """
+    # Create a new figure if none is provided
+    if fig is None:
+        fig = figure()
+
+    # Create and add the horizontal rule line
+    rule_line = Span(location=y_val, dimension='width', line_color=color, line_width=line_width)
+    fig.add_layout(rule_line)
+
+    return fig
 
 def plot_histogram(values):
     """
