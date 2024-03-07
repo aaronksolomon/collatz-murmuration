@@ -12,11 +12,14 @@ Binary odd/even Sequence functions
 
 import random
 import numpy as np
-from collatz.utilities import binp, even
+from collatz.math import binp, even
 
 from itertools import combinations
+from collections import Counter
 
 from gmpy2 import mpz
+
+from typing import Callable, List, Tuple, Any, Iterable
 
 
 def f_image(f, s):
@@ -34,6 +37,15 @@ def f_image_array(f, a):
     v_f = np.vectorize(f)
     return v_f(a)
 
+def f_image_mpz(f, s):
+    """
+    The image of f on s.
+    
+    expects f to operate on mpz, s to be list of mpz
+    returns list of mpz.
+    """
+    return [f(x) for x in s]
+
     
 def repeat_map(init, f, n):
     """
@@ -49,6 +61,57 @@ def repeat_map(init, f, n):
             v[i, j] = f(v[i - 1, j])
     
     return v
+
+def seq_count_sort(seq):
+    """
+    Sorts and counts elements in a sequence (typically parity ratios or 1-ratios) by increasing order of ratio
+
+    Parameters:
+    List: ratios: unsorted ratio sequence
+
+    Returns:
+    List[Tuple[float, int]]: Sorted list of (ratio, count) pairs.
+    """
+    seq_count = Counter(seq)
+    return sorted(seq_count.items(), key=lambda x: (x[0], -x[1]))
+
+
+def generate_parity_seqs(start: Iterable, transform: Callable[[List[mpz]], List[mpz]], iterations: int, 
+                              timing: bool = False) -> Tuple[List[List[int]], List[mpz]]:
+    """
+    Apply a collatz-like parity function to a starting iterable sequence for a given number of iterations
+    and collate the parity results, always returning the parity sequences and the final evaluated sequence.
+    This function expects to work with mpz integers, and the transform function should also take type mpz.
+
+    Args:
+    start (Iterable): The starting sequence, can be a range, list, or any iterable of integers.
+    transform (Callable): The transformation function to apply to the sequence.
+    iterations (int): The number of times to apply the transformation.
+    timing (bool, optional): Flag to measure and print execution time. Defaults to False.
+
+    Returns:
+    Tuple[List[List[int]], List[mpz]]: A tuple of the parity sequences and the final sequence.
+    """
+
+    current_values = [mpz(x) for x in start]
+    parity_sequences = []
+
+    timer_start = None
+    if timing:
+        from timeit import default_timer as timer
+        timer_start = timer()
+
+    for _ in range(iterations):
+        parity_sequence = parity_seq_mpz(current_values)        
+        parity_sequences.append(parity_sequence)        
+        current_values = f_image_mpz(transform, current_values)
+        
+        if timing:
+            print(f"Elapsed time: {timer() - timer_start:.2f} seconds")
+            timer_start = timer()
+
+    return parity_sequences, current_values
+
 
     
 def parity_seq(seq):
@@ -70,7 +133,7 @@ def parity_seq_frac(seq):
     """
     return [0 if even_frac(x) else 1 for x in seq]
     
-def parity_ratio(b):
+def one_ratio(b):
     """
     for a parity sequence b, the fraction of 1's in the sequence:
     sum(b)/len(b)

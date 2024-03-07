@@ -40,8 +40,8 @@ class Timer:
         current_time = time.time() # do this first on principle, even though following will be fast.
 
         if timer_id in self.timers and self.timers[timer_id]['state'] == 'running':
-            print(f"Warning: Timer {timer_id} is already running.")
-            return
+            print("Running timer reset and restarted.")
+            self.reset(timer_id)
 
         self.timers[timer_id] = {'start_time': current_time, 'state': 'running'}
         if timer_id not in self.elapsed_times:
@@ -62,7 +62,7 @@ class Timer:
             return 0
 
         if self.timers[timer_id]['state'] != 'running':
-            print(f"Warning: Timer {timer_id} is already stopped.")
+            print(f"Timer {timer_id} is already stopped.")
             return self.elapsed_times[timer_id]
         
         elapsed = current_time - self.timers[timer_id]['start_time']
@@ -110,6 +110,13 @@ class Timer:
             return elapsed
         else:
             return 0
+
+    def end(self, timer_id=1):
+        """
+        stop the timer, print the total elapsed time and reset the timer.
+        """
+
+        print(f"Elapsed time: {self.reset(timer_id)}")
 
 
 

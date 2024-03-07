@@ -7,7 +7,8 @@ Python 3 definitions for 3x-1 problem and sequencing
 """
 #Python 3 definitions for 3x-1 problem and sequencing
 
-from collatz.utilities import even, odd, tri, binp, wait, lmap, amap, div2, mpz_odd
+from collatz.math import even, odd, tri, binp, div2, mpz_odd
+from collatz.utilities import wait, lmap, amap
 from collatz.color import ColInt
 import random as rand
 import collatz.ctree
@@ -20,20 +21,37 @@ from rich.table import Table
 from collatz.console import console
 
 
-def collatz_function(alpha, beta):
+def collatz_function(m, k):
     """
     return a collatz like function of the form:
-    f(x) = alpha * x + beta if x odd
+    f(x) = m * x + k if x odd
          = x // 2 if x even
+    also returns the coefficient function which governs the action of f
+    on the coefficient a of a partition aZ + b and ignores the action of beta.
     """
     def f(x):
         if even(x):
             return x >> 1
         else:
-            return (alpha * x + beta) >> 1
+            return (m * x + k) >> 1
     
     return f
 
+def collatz_coeff_function(m, k):
+    def f_coeff(a_coeff, b_value):
+        if even(b_value):
+            return a_coeff >> 1
+        else:
+            return (m * a_coeff) >> 1
+
+    return f_coeff
+
+def generate_iterates(f, x, n):
+    result = []
+    for i in range(n + 1):
+        result.append(x)
+        x = f(x)
+        
 def collatz_function_mpz(alpha, beta):
     """
     return a collatz like function of the form:

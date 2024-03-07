@@ -19,7 +19,7 @@ License: MIT (see LICENSE.txt for details)
 
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
-from collatz.utilities import binp
+from collatz.math import binp
 from bokeh.plotting import figure as figure_b, show as show_b
 from bokeh.layouts import gridplot
 from bokeh.models import ColumnDataSource, Span
@@ -29,9 +29,17 @@ import numpy as np
 import os
 from datetime import datetime
 import webbrowser
+from PIL import Image
+
+from typing import List, Optional
+from bokeh.models import ColumnDataSource, Range1d, LinearAxis
 
 BOKEH_PLOT_DIR = "bokeh_plots"
 IMAGE_DIR = "data_images"
+
+# basic settings for macbook air and 28 inch screen
+MAX_VIEW_HEIGHT = 960
+MAX_VIEW_WIDTH = 1900
 
 def plot_list(data):
     """
@@ -110,10 +118,78 @@ def plot_html_b(plot, name="Plot", temp=True):
     # Open the HTML in a new browser tab
     webbrowser.open('file://' + os.path.realpath(file_path))
 
-
-def embed_image_open(image_path, file_url):
+def plot_image_b(image_path, x_start, x_range, y_range):
     """
-    Embeds an image in an HTML file and saves it to a specified path.
+    Plots an image using Bokeh with specified x and y axis ranges.
+
+    Args:
+        image_path (str): Path to the image file.
+        x_start (int or float): The actual starting value of the x-axis.
+        x_range (tuple): The range of the x-axis in the plot (start, end).
+        y_range (tuple): The range of the y-axis in the plot (start, end).
+    """
+    # Load and convert the image to a NumPy array
+    with Image.open(image_path) as img:
+        my_image = np.array(img)
+
+    # Convert the image data to a format that Bokeh can work with
+    source = ColumnDataSource(data=dict(image=[my_image]))
+
+    # Create a new plot
+    p = figure(x_range=x_range, y_range=y_range)
+
+    # Add the image glyph
+    p.image(image='image', x=0, y=0, dw=x_range[1]-x_range[0], dh=y_range[1]-y_range[0], source=source)
+
+    # Customizing the x-axis label
+    p.xaxis.axis_label = f"X-axis starting from {x_start}"
+
+    # Display the plot
+    show_b(p)
+    
+def generate_parity_image(parity_seq_list, name="parity_image", temp=True):
+    """
+    Generate a grayscale image from binary data with 1s as grey and 0s as black.
+    Open this image using the embed_image_open function which relies on webbrowser.
+
+    Parameters:
+    binary_data (list): The binary data to be converted into an image.
+    width (int): The width of the image.
+    height (int): The height of the image.
+
+    Returns:
+    Image: The generated grayscale image.
+    """
+    # Convert binary data to a NumPy array and reshape it to the desired size
+    parity_array = np.array(parity_seq_list)
+
+    # Map 1s to grey (128) and 0s to black (0)
+    parity_array = np.where(parity_array == 1, 128, 0).astype(np.uint8)
+
+    # Create an image from the array
+    image = Image.fromarray(parity_array, 'L')
+
+       
+    if temp:
+        image_path = os.path.join(os.getcwd(), IMAGE_DIR, "temp_image.png")
+        url_path = os.path.join(os.getcwd(), IMAGE_DIR, "temp_image.html")
+    else:
+        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+        image_name = f"{name}_{timestamp}.png"
+        url_name = f"{name}_{timestamp}.html"
+        image_path = os.path.join(os.getcwd(), IMAGE_DIR, image_name)
+        url_path = os.path.join(os.getcwd(), IMAGE_DIR, url_name)
+
+    
+    image.save(image_path)
+
+    embed_image_open(image_path, url_path)
+    
+
+def embed_image_open(image_path, file_url, open_page=True):
+    """
+    Embeds an image in an HTML file, saves it to a specified path,
+    and then opens the file using the webbrowser module.
 
     Parameters:
     image_path (str): Path to the image file.
@@ -123,14 +199,14 @@ def embed_image_open(image_path, file_url):
     html_template = f"""
     <!DOCTYPE html>
     <style>
-            html, body {
+            html, body {{
                 background-color: #070707;
                 box-sizing: border-box;
                 display: flow-root;
                 height: 100%;
                 margin: 0;
                 padding: 0;
-            }
+            }}
     </style>
     <html>
     <head>
@@ -146,10 +222,93 @@ def embed_image_open(image_path, file_url):
     with open(file_url, 'w') as file:
         file.write(html_template)
 
-    # Open the file in the default web browser
-    webbrowser.open('file://' + os.path.realpath(file_url))
+    if open_page:
+        # Open the file in the default web browser
+        webbrowser.open('file://' + os.path.realpath(file_url))
 
+def plot_bin_seq_b(sequences: List[List[int]], 
+                   ratios: Optional[List[float]] = None, 
+                   height: int = MAX_VIEW_HEIGHT, 
+                   width: int = MAX_VIEW_WIDTH, 
+                   max_square: bool = False) -> figure_b:
+    """
+    Create a Bokeh plot to visualize binary sequences. Uses plot_html_b to display the plot.
 
+    Parameters:
+    sequences (List[List[int]]): List of binary sequences to be visualized. 
+        These are expected to all have the same length.
+    ratios (Optional[List[float]]): List of ratios to overlay on the plot.
+    height (int): Height of the plot.
+    width (int): Width of the plot.
+    max_square (bool): Adjust plot dimensions to maintain aspect ratio.
+
+    Returns:
+    figure: A Bokeh figure object representing the binary sequence plot.
+    """
+    import math
+
+    n = len(sequences)
+    seq_length = len(sequences[0])
+
+    values, x_coords, y_coords = [], [], []
+    for i, row_seq in enumerate(sequences):
+        values.extend(row_seq)
+        x_coords.extend([j + 0.5 for j in range(len(row_seq))])
+        y_coords.extend([i + 0.5] * len(row_seq))
+
+    colors = ["black" if val == 0 else "grey" for val in values]
+
+    if max_square:
+        hw_ratio = n / seq_length
+        hw_ratio_max = MAX_VIEW_HEIGHT / MAX_VIEW_WIDTH
+        if hw_ratio > hw_ratio_max:
+            plot_height = MAX_VIEW_HEIGHT
+            plot_width = math.floor(MAX_VIEW_HEIGHT / hw_ratio)
+        else:
+            plot_height = math.floor(MAX_VIEW_WIDTH * hw_ratio)
+            plot_width = MAX_VIEW_WIDTH
+    else:
+        plot_height = height
+        plot_width = width
+
+    plot = figure_b(width=plot_width, height=plot_height, title="Binary Sequence Visualization",
+                  x_axis_location="above")
+
+    plot.background_fill_color = "#070707"  # Use a hex color code
+    plot.border_fill_color = "#070707"  # Black color for the surrounding area
+    
+    source = ColumnDataSource(data=dict(x=x_coords, y=y_coords, value=values, color=colors))
+    
+    plot.rect(x="x", y="y", width=1, height=1, source=source, color="color", line_color=None)
+
+    # Adjust grid and axis
+    plot.grid.grid_line_color = None
+    plot.axis.axis_line_color = "white"
+    plot.axis.major_label_text_font_size = "10pt"
+    plot.axis.major_tick_line_color = "white"
+    plot.y_range.start = n + 1  # Setting start above the maximum y value
+    plot.y_range.end = 0  # Setting end to 0
+
+    # plot ratio overlay
+    if ratios:
+        # Define the range for the secondary y-axis (0 to 10)
+        secondary_y_range = Range1d(start=0, end=1)
+
+        # Add the secondary y-axis to the figure, on the right side
+        plot.add_layout(LinearAxis(y_range_name="ratio_axis", axis_label="Ratio"), 'right')
+
+        # Assign the secondary y-range to the figure
+        plot.extra_y_ranges = {"ratio_axis": secondary_y_range}
+        plot_list_b([ratios], fig=plot, y_range_name="ratio_axis", show=False)
+
+        # Plot a horizontal white line at y = alpha = 0.63092975 on the extra y-axis
+        alpha = 0.63092975
+        plot.line([0, max_length], [alpha, alpha], color="white", y_range_name="ratio_axis")
+
+    plot_html_b(plot)
+
+    return plot
+    
 def plot_list_b(data_lists, highlight=None, width=900, height=600, circles=False, 
                 legend=False, fig=None, x_range_name=None, y_range_name=None, show=True, temp=True, inline=True):
     """
@@ -303,6 +462,9 @@ def plot_xy_data_b(data_lists, highlight=None, width=900, height=600, circles=Fa
             plot_html_b(p, name="Serial Data Plot", temp=temp)
 
     return p
+
+
+
 
 
 def plot_rule_line(y_val, fig=None, color='white', line_width=1):
@@ -468,45 +630,5 @@ def plot_rectangle(ax, x_start, x_end, y_start, y_end, color):
     ax.add_patch(rectangle)
 
 
-
-def plot_bin_seq_b(sequences):
-    """Create a Bokeh plot to visualize the sequences."""
-    # Calculate the length of the longest sequence
-    max_length = len(sequences[-1])
-    
-    # Flatten the sequences into a single list for plotting
-    values = []
-    for seq in sequences:
-        # Repeat the sequence to match the length of the longest sequence
-        repeated_seq = seq * (max_length // len(seq))
-        values.extend(repeated_seq)
-
-    # Create a grid for plotting
-    x_coords = []
-    y_coords = []
-    for i, seq in enumerate(sequences):
-        for j in range(max_length):
-            x_coords.append(j + 0.5)  # Center the square in the cell
-            y_coords.append(-i - 0.5)  # Negative to stack sequences vertically
-
-    # Map values to colors
-    colors = ["black" if val == 0 else "grey" for val in values]
-
-    # Create Bokeh plot
-    plot = figure_b(width=1000, height=500, title="Binary Sequence Visualization",
-                  x_axis_location="above")
-    
-    source = ColumnDataSource(data=dict(x=x_coords, y=y_coords, value=values, color=colors))
-    
-    plot.rect(x="x", y="y", width=1, height=1, source=source, color="color", line_color=None)
-
-    # Adjust grid and axis
-    plot.grid.grid_line_color = None
-    plot.axis.axis_line_color = "black"
-    plot.axis.major_label_text_font_size = "10pt"
-    plot.axis.major_tick_line_color = "black"
-    
-    
-    show_b(plot)
 
 

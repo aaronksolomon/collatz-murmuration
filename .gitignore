@@ -4,6 +4,12 @@
 # Jupyter stuff
 .ipynb_checkpoints/
 
+# don't store data
+notebooks/data/
+
+# mac stuff
+*.DS_Store
+
 # Ignore the pycache directory
 __pycache__/
 
@@ -19,4 +25,3 @@ __pycache__/
 # Ignore all .pyc files (compiled python files)
 *.pyc
 
-.DS_store

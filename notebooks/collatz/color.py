@@ -7,7 +7,7 @@ a system for identifying a labeling integers with a "collatz color"
 @author: phapman
 """
 
-from collatz.utilities import mod9, mod6, even, tri
+from collatz.math import mod9, mod6, even, tri
 from collatz.console import console
 
      
