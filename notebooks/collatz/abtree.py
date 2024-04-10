@@ -12,10 +12,9 @@ from anytree import AsciiStyle, ContStyle
 import networkx as nx
 import matplotlib.pyplot as plt
 import math as mt
-from collatz.parition import Coset
+from collatz.partition import Coset
 
 #from anytree.iterators import PreOrderIter
-
 
 class ABnode(Node):
     def __init__(self, coset, parent=None, children=None):

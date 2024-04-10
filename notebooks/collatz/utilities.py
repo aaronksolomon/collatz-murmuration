@@ -71,8 +71,6 @@ def filtered_range(base_range, exclusion):
         exclusion returns True.
     """
     return (x for x in base_range if not exclusion(x))
-
-
     
 #%% helper functions for mapping onto lists and arrays
 def lmap(f, l):

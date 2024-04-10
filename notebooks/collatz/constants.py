@@ -13,6 +13,6 @@ Created: Tuesday January 16, 2024 9:50 AM
 License: MIT (see LICENSE.txt for details)
 """
 
-from collatz.math import log3
+from collatz.math_utils import log3
 
 theta = log3(2)

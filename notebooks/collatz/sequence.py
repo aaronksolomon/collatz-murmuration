@@ -12,30 +12,31 @@ Binary odd/even Sequence functions
 
 import random
 import numpy as np
-from collatz.math import binp, even
-
+from collatz.math_utils import binp, even, even_frac
 from itertools import combinations
 from collections import Counter
 
-from gmpy2 import mpz
-
-from typing import Callable, List, Tuple, Any, Iterable
-
-
+import platform
+import sys
+if platform.system() == 'Darwin':  # macOS
+    try:
+        from gmpy2 import mpz
+        # gmpy2 available, can use gmpy2 specific funcrtions
+    
+    except ImportError:
+        print("gmpy2 not installed, falling back to alternative implementations.")
+        # Implement or import alternative functions
+else:
+    # Non-macOS platform, assuming iPad or others
+    # Implement or import alternative functions
+    print("gmpy2 not available.")
+    
 def f_image(f, s):
     """
     The image of f on s.
     returns list f applied element-wise to s.
     """
     return [f(x) for x in s]
-    
-
-def f_image_array(f, a):
-    """
-    Apply the function f element-wise to array a.
-    """
-    v_f = np.vectorize(f)
-    return v_f(a)
 
 def f_image_mpz(f, s):
     """
@@ -45,8 +46,51 @@ def f_image_mpz(f, s):
     returns list of mpz.
     """
     return [f(x) for x in s]
-
     
+def f_image_array(f, a):
+    """
+    Apply the function f element-wise to array a.
+    """
+    v_f = np.vectorize(f)
+    return v_f(a)
+
+def parity_seq(seq):
+    """
+    The parity sequence derived from sequence of integers in list form. Gives the parity of each element of seq.
+    """
+    return [0 if even(x) else 1 for x in seq]
+
+def parity_seq_mpz(seq):
+    """
+    The parity sequence derived from sequence of integers in list form. Gives the parity of each element of seq.
+    expects integers are mpz
+    """
+    return [1 if x.bit_test(0) else 0 for x in seq]
+
+def parity_seq_frac(seq):
+    """
+    The parity sequence derived from sequence of Fractions in list form. Gives the fractional parity of each element of seq.
+    """
+    return [0 if even_frac(x) else 1 for x in seq]
+
+def one_ratio(b):
+    """
+    for a parity sequence b, the fraction of 1's in the sequence:
+    sum(b)/len(b)
+    """
+    return sum(b)/len(b)
+
+def int_seq_parity_ratio(s):
+    """
+    for an integer sequence s, calculate the parity sequence, then fraction of 1's in the parity sequence:
+    sum(b)/len(b) where b = parity_seq(s)
+    """
+    b = parity_seq(s)
+    return sum(b)/len(b)
+
+def seq_one_ratio_mpz(seq):
+    return one_ratio(parity_seq_mpz(seq))
+
 def repeat_map(init, f, n):
     """
     Apply f repeatedly n times, starting with init. 
@@ -76,8 +120,8 @@ def seq_count_sort(seq):
     return sorted(seq_count.items(), key=lambda x: (x[0], -x[1]))
 
 
-def generate_parity_seqs(start: Iterable, transform: Callable[[List[mpz]], List[mpz]], iterations: int, 
-                              timing: bool = False) -> Tuple[List[List[int]], List[mpz]]:
+    
+def generate_parity_seqs(start, transform, iterations):
     """
     Apply a collatz-like parity function to a starting iterable sequence for a given number of iterations
     and collate the parity results, always returning the parity sequences and the final evaluated sequence.
@@ -96,57 +140,12 @@ def generate_parity_seqs(start: Iterable, transform: Callable[[List[mpz]], List[
     current_values = [mpz(x) for x in start]
     parity_sequences = []
 
-    timer_start = None
-    if timing:
-        from timeit import default_timer as timer
-        timer_start = timer()
-
     for _ in range(iterations):
         parity_sequence = parity_seq_mpz(current_values)        
         parity_sequences.append(parity_sequence)        
         current_values = f_image_mpz(transform, current_values)
-        
-        if timing:
-            print(f"Elapsed time: {timer() - timer_start:.2f} seconds")
-            timer_start = timer()
 
     return parity_sequences, current_values
-
-
-    
-def parity_seq(seq):
-    """
-    The parity sequence derived from sequence of integers in list form. Gives the parity of each element of seq.
-    """
-    return [0 if even(x) else 1 for x in seq]
-
-def parity_seq_mpz(seq):
-    """
-    The parity sequence derived from sequence of integers in list form. Gives the parity of each element of seq.
-    expects integers are mpz
-    """
-    return [1 if x.bit_test(0) else 0 for x in seq]
-
-def parity_seq_frac(seq):
-    """
-    The parity sequence derived from sequence of Fractions in list form. Gives the fractional parity of each element of seq.
-    """
-    return [0 if even_frac(x) else 1 for x in seq]
-    
-def one_ratio(b):
-    """
-    for a parity sequence b, the fraction of 1's in the sequence:
-    sum(b)/len(b)
-    """
-    return sum(b)/len(b)
-
-def int_seq_parity_ratio(s):
-    """
-    for an integer sequence s, calculate the parity sequence, then fraction of 1's in the parity sequence:
-    sum(b)/len(b) where b = parity_seq(s)
-    """
-    b = parity_seq(s)
-    return sum(b)/len(b)
     
 def int_to_bin_seq(x):
     """
@@ -329,11 +328,11 @@ def find_shift(seq1, seq2):
     
 def find_repeat_seq(sequence):
     """
-    Finds the repeating prefix in a binary sequence, allowing for incomplete termination.
+    Finds the repeating prefix in a sequence, allowing for incomplete termination.
     (Exact match not required)
 
     Args:
-    sequence (list): A list of integers (0 or 1) representing the binary sequence.
+    sequence (list): A list representing the sequence.
 
     Returns:
     list: The repeating prefix if found, otherwise an empty list.
@@ -358,7 +357,7 @@ def find_repeat_array(seq):
     must be an exact match
     
     Parameters:
-    - S (array like): The binary sequence as an np array
+    - S (array like): The sequence as an np array
     
     Returns:
     - a tuple: array, {True, False}: The repeated subsequence (may be empty) and True or False depending on whether there is a non-empty subsequence.

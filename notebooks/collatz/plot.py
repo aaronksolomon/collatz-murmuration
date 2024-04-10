@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-
 Collatz Plotting Module (plot.py)
 
 This module provides functions for plotting Collatz-related data using matplotlib.
@@ -13,13 +12,11 @@ Available functions:
 @author: Aaron Solomon
 Created: Fri Aug 4 20:10:47 2023
 License: MIT (see LICENSE.txt for details)
-
-
 """
 
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
-from collatz.math import binp
+from collatz.math_utils import binp, log10
 from bokeh.plotting import figure as figure_b, show as show_b
 from bokeh.layouts import gridplot
 from bokeh.models import ColumnDataSource, Span
@@ -310,7 +307,7 @@ def plot_bin_seq_b(sequences: List[List[int]],
     return plot
     
 def plot_list_b(data_lists, highlight=None, width=900, height=600, circles=False, 
-                legend=False, fig=None, x_range_name=None, y_range_name=None, show=True, temp=True, inline=True):
+                legend=False, fig=None, x_range_name=None, y_range_name=None, show=True, temp=True, inline=True, axis_type="linear"):
     """
     Plot multiple lists of numbers using Bokeh with highlighted values and improved legend handling.
 
@@ -324,13 +321,15 @@ def plot_list_b(data_lists, highlight=None, width=900, height=600, circles=False
         fig (bokeh.plotting.figure): An optional Bokeh figure object to plot on. If None, a new figure will be created.
         x_range_name (str): Optional name of the x-range to use from the figure's extra_x_ranges.
         y_range_name (str): Optional name of the y-range to use from the figure's extra_y_ranges.
+        log_base: Optional if true, plot should be on log scale (log base ten applied to each value)
 
     Returns:
         bokeh.plotting.figure: The figure object with the plots.
     """
+        
     # Use existing figure if provided, else create a new one
     if fig is None:
-        p = figure_b(title="Serial Data Plot", x_axis_label='Index', y_axis_label='Value', width=width, height=height)
+        p = figure_b(title="Serial Data Plot", x_axis_label='Index', y_axis_label='Value', y_axis_type=axis_type, width=width, height=height)
     else:
         p = fig
 
@@ -463,10 +462,6 @@ def plot_xy_data_b(data_lists, highlight=None, width=900, height=600, circles=Fa
 
     return p
 
-
-
-
-
 def plot_rule_line(y_val, fig=None, color='white', line_width=1):
     """
     Add a horizontal rule line at y_val to an existing Bokeh plot or create a new plot.
@@ -481,7 +476,7 @@ def plot_rule_line(y_val, fig=None, color='white', line_width=1):
     """
     # Create a new figure if none is provided
     if fig is None:
-        fig = figure()
+        fig = figure_b()
 
     # Create and add the horizontal rule line
     rule_line = Span(location=y_val, dimension='width', line_color=color, line_width=line_width)

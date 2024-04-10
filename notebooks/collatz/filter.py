@@ -7,7 +7,7 @@ Created on Wed Aug  9 18:26:49 2023
 """
 
 from collatz.color import ColInt
-from collatz.utilities import odd
+from collatz.math_utils import odd
 
 class Filter:
     @staticmethod

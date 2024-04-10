@@ -23,11 +23,14 @@ Created: Sunday 28 January 2024 17:20
 License: MIT (see LICENSE.txt for details)
 """
 
-from collatz.math import odd, even, parity, parity2, log2
+from collatz.math_utils import odd, even, parity, parity2, log2
 from collatz.functions import collatz_function
 import re
 import json
+from pathlib import Path
 from math import ceil
+from sympy import symbols, Piecewise, Integer, Q, ask, Symbol, Eq
+
 
 class Coset:
     def __init__(self, m, a):
@@ -240,7 +243,6 @@ class Coset:
         q values. The default reset_layer is the (3,_) layer (with k = 1) however this can be set to other
         layers such as k = 2, k = 3
         
-        
         if cyclics is true then the transformation within the cyclic layer are also recorded
         
         elements are add until C(x) reaches a cycle and then cycle_count additionional tuples
@@ -249,7 +251,7 @@ class Coset:
         and x is the collatz value. this is the coset sequence of x given a.
         
         """
-        C, _ = collatz_function(alpha, beta)
+        C = collatz_function(alpha, beta)
         
         q_last = None
         q = x // a
@@ -299,10 +301,12 @@ class PowerCoset(Coset):
         :param _exponent: The exponent to which the base is raised for 'm'.
         :param _a: The integer to define the affine coset along with 'm'.
         """
-        if p < 0:
-            raise ValueError("Exponent must be non-negative")
-        if even(m):
-            raise ValueError("Base must be odd")
+        # if not (isinstance(p, Symbol) or p.is_Symbol):
+        #     if p < 0:
+        #         raise ValueError("Exponent must be non-negative")
+        # if not (isinstance(m, Symbol) or m.is_Symbol):
+        #     if even(m):
+        #         raise ValueError("Base must be odd")
         self._modulus = m ** p
         super().__init__(self._modulus, a)
         self._base = m
@@ -391,6 +395,41 @@ class PowerCoset(Coset):
         """
         return PowerCoset(self.base, self.exponent, self.affine_constant), PowerCoset(self.base, self.exponent, self.modulus + self.affine_constant)
 
+# the following to be added to a version 2.0 of collatz in a new container: coset.py which will just have powercoset and this class.
+# class PowerCosetSymbolic(PowerCoset):
+#     """
+#     Extension of PowerCoset to use symbolic algebra via sympy.
+#     Handles symbolic expressions for base, exponent, and affine constant.
+#     """
+#     def __init__(self, m, p, a):
+#         # Convert numeric inputs to sympy integers
+#         m, p, a = map(lambda x: Integer(x) if isinstance(x, int) else x, [m, p, a])
+#         super().__init__(m, p, a)  # Initialize the base class with symbolic arguments
+        
+#     @property
+#     def parity(self):
+#         """
+#         Overload the parity property to use symbolic sympy logic
+#         """
+#         return 1 if Q.odd(self.a) else 0
+
+#     def affine_transform(self, k):
+#         """
+#         Symbolically apply the affine piecewise linear parity transform.
+#         """
+#         # Ensure k is a sympy symbol/expression
+#         k = Integer(k) if isinstance(k, int) else k
+        
+#         # Determine transformations based on parity, which is now symbolic and might be undetermined
+#         odd_transform = PowerCosetSymbolic(self._base, self._exponent + 1, (self._base * self._affine_constant + k) //  2)  # cannot use >> symbolically
+#         even_transform = PowerCosetSymbolic(self._base, self._exponent, self._affine_constant // 2)
+        
+#         # Since the parity is not always determinate, we consider the piecewise expression.
+#         # We would need more context on how to apply these conditions symbolically, as direct parity checking is complex with symbols.
+#         # For a more detailed approach, conditions based on the problem's context would be needed.
+        
+#         # Piecewise selection of odd or even transform based on parity of coset.
+#         return Piecewise((even_transform, Eq(self.parity(), 0)), (odd_transform, True))
 
 def coset_region_map(a, b, n):
     """
@@ -530,11 +569,14 @@ def fill_coset_table(coset_table):
     return filled_table
         
 def save_coset_seqlist(coset_seq_list, filename):
+    current_dir = Path.cwd()
+    file_path = current_dir / filename
+    
     coset_seq_dict = {'base': coset_seq_list[0][0].base, 'coset_pair_lists': []}
     for coset_seq in coset_seq_list:
         seq_pair_list = [(coset.exponent, coset.affine_constant) for coset in coset_seq]
         coset_seq_dict['coset_pair_lists'].append(seq_pair_list)
-    with open(filename, 'w') as f:   
+    with open(file_path, 'w') as f:   
         json.dump(coset_seq_dict, f, indent=4)
 
 def load_coset_seqlist(filename):
@@ -544,8 +586,16 @@ def load_coset_seqlist(filename):
     :param filename: The name of the file to read from.
     :return: A Python dictionary representing the deserialized JSON data.
     """
-    with open(filename, 'r') as f:
-        coset_seq_dict = json.load(f)
+    current_dir = Path.cwd()
+    file_path = current_dir / filename
+    
+    try:
+        with open(file_path, 'r') as f:
+            coset_seq_dict = json.load(f)
+    except FileNotFoundError:
+        print(f"File {filename} not found. If you're using iCloud or another cloud service, "
+              f"make sure the file is downloaded and available locally.")
+        raise
 
     base = coset_seq_dict['base']
     coset_pair_lists = coset_seq_dict['coset_pair_lists']

@@ -8,9 +8,8 @@ Ctree is a class of trees based on anytree to explore collatz trees
 
 from anytree import Node, RenderTree, ContStyle, PreOrderIter, PostOrderIter, LevelOrderIter, LevelOrderGroupIter, ZigZagGroupIter
 from collatz.color import ColInt
-from collatz.console import console
 from collatz.utilities import wait
-from collatz.math import tri, even
+from collatz.math_utils import tri, even
 from rich.style import Style
 from IPython.display import HTML, display
 
@@ -98,8 +97,6 @@ class Cnode(Node):
         child_node.parent = self
     
         return child_node  # Optionally return the child node for further operations
-
-
 
 
 class Ctree():
@@ -670,8 +667,6 @@ class Ctree():
             else:
                 info_text = str(val)
             
-            #console.out(pre, end="")
-            #console.out(info_line, style=style)
             display_html(pre, info_text, style)
             wait(delay)
             

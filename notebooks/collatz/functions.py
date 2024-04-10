@@ -7,7 +7,7 @@ Python 3 definitions for 3x-1 problem and sequencing
 """
 #Python 3 definitions for 3x-1 problem and sequencing
 
-from collatz.math import even, odd, tri, binp, div2, mpz_odd
+from collatz.math_utils import even, odd, tri, binp, div2, mpz_odd, mpz_even
 from collatz.utilities import wait, lmap, amap
 from collatz.color import ColInt
 import random as rand
@@ -15,10 +15,22 @@ import collatz.ctree
 import colorsys as cs
 import numpy as np
 import math as mt
+import platform
+import sys
+if platform.system() == 'Darwin':  # macOS
+    try:
+        from gmpy2 import mpq
+        # gmpy2 available, can use gmpy2 specific funcrtions
+    
+    except ImportError:
+        print("gmpy2 not installed, falling back to alternative implementations.")
+        # Implement or import alternative functions
+else:
+    # Non-macOS platform, assuming iPad or others
+    # Implement or import alternative functions
+    print("gmpy2 not available.")
 import matplotlib.pyplot as plt
-#from sortedcontainers import SortedDict
 from rich.table import Table
-from collatz.console import console
 
 
 def collatz_function(m, k):
@@ -27,7 +39,7 @@ def collatz_function(m, k):
     f(x) = m * x + k if x odd
          = x // 2 if x even
     also returns the coefficient function which governs the action of f
-    on the coefficient a of a partition aZ + b and ignores the action of beta.
+    on the coefficient a of a partition aZ + b and ignores the action of k.
     """
     def f(x):
         if even(x):
@@ -37,6 +49,42 @@ def collatz_function(m, k):
     
     return f
 
+def collatz_function_mpz(m, k):
+    """
+    return a collatz like function of the form:
+    f(x) = m * x + k if x odd
+         = x // 2 if x even
+    uses mpz faster operations
+    """
+    def f(x):
+        if mpz_odd(x):
+            return (m * x + k) >> 1        
+        else:
+            return x >> 1
+    
+    return f
+
+def collatz_q_function(m, k):
+    """
+    Extended build an extended collatz function for rationals with odd denominator.
+
+    Parameters:
+    - x: mpq object representing the rational number p/q.
+    - factor: mpq object for a change in the multipliciative value to another value other than three.
+
+    Returns:
+    - New rational number after applying the Collatz operation.
+    """
+    def f_q(x):     
+        half = mpq(1, 2)
+        
+        # Apply the Collatz-like rule
+        if mpz_even(x.numerator):
+            return x * half
+        else:
+            return (m * x + k) * half
+    return f_q
+    
 def collatz_coeff_function(m, k):
     def f_coeff(a_coeff, b_value):
         if even(b_value):
@@ -47,25 +95,61 @@ def collatz_coeff_function(m, k):
     return f_coeff
 
 def generate_iterates(f, x, n):
-    result = []
+    """
+    Generate iterates of a function f, starting from an initial value x, for n iterations.
+    If a cycle is detected (a repeated value is found), the iteration stops early, returning
+    the list of iterates up to the first repeat inclusive, and a flag indicating a cycle was found.
+    
+    Args:
+    f (function): A function that takes a single argument and returns a value.
+    x (int/float): The initial value to start iterating from.
+    n (int): The maximum number of iterations to perform.
+    
+    Returns:
+    tuple: A pair where the first element is the list of iterates, and the second element is a
+           boolean indicating whether a cycle was detected.
+    """
+    iterates = []
+    seen = set()
+    
     for i in range(n + 1):
-        result.append(x)
+        if x in seen:
+            return iterates, True  # Cycle detected, return current result and True
+        seen.add(x)
+        iterates.append(x)
         x = f(x)
         
-def collatz_function_mpz(alpha, beta):
+    return iterates, False  # No cycle detected, return full list of iterates and False
+
+def generate_iterates_np(f, x, n):
     """
-    return a collatz like function of the form:
-    f(x) = alpha * x + beta if x odd
-         = x // 2 if x even
-    uses mpz faster operations
-    """
-    def f(x):
-        if mpz_odd(x):
-            return (alpha * x + beta) >> 1        
-        else:
-            return x >> 1
+    Generate iterates of a function f using numpy arrays, starting from an initial value x,
+    for n iterations. Detects and returns any cycles found within the iterations.
     
-    return f
+    Args:
+        f (function): A function that takes a single argument and returns a value.
+        x (int/float): The initial value to start iterating from.
+        n (int): The maximum number of iterations to perform.
+    
+    Returns:
+        tuple: A pair of numpy arrays. The first array contains all iterates, and the second
+               array contains the cyclic part of the iterates, if any.
+    """
+    iterates = np.empty(n + 1, dtype=object)  # Preallocate space for efficiency
+    iterates[0] = x
+    seen = {x: 0}  # Use a dict to map seen values to their indices
+    
+    for i in range(1, n + 1):
+        x = f(x)
+        if x in seen:
+            cycle_start = seen[x]
+            return iterates[:i], iterates[cycle_start:i]  # Return up to i, and the cycle
+        seen[x] = i
+        if i < n + 1:
+            iterates[i] = x
+            
+    return iterates, np.array([])  # No cycle detected, return all iterates and an empty array for cycle
+
 
 def c3_1_mpz(x):
     """ the normal collatz function with speed ups """
@@ -312,7 +396,7 @@ def collatz_bin_print(x):
         padding = " " * (max_x_length - len(binary) - len(step))
         table.add_row(f"{step}{padding}", binary)
     
-    console.print(table)
+    print(table)
 
     
 #%% collatz_bin_long (as above but print longer calcs)
@@ -575,24 +659,24 @@ def save_seq(seq, filename):
     i = 0
     with open(filename,'w') as f:
     	while i<l:
-        		line = str(i) + ',' + str(seq[i])
-        		f.write(str(line))
-        		print(line)
-        		i += 1
+            line = str(i) + ',' + str(seq[i])
+            f.write(str(line))
+            print(line)
+            i += 1
 
 #%% save a set of sequences to cvs form. 
 #Each row is a sequence        
 def save_seq_set(seq_set, filename):
-        n = len(seq_set)
-        i = 0
-        with open(filename,'w') as f:
-        		while i<n:
-                		s = seq_set[i]
-                		line = str(s)
-                		line = line[1:len(line)-1] + '\n'
-                		f.write(line)
-                		print(line)
-                		i += 1        
+    n = len(seq_set)
+    i = 0
+    with open(filename,'w') as f:
+        while i<n:
+            s = seq_set[i]
+            line = str(s)
+            line = line[1:len(line)-1] + '\n'
+            f.write(line)
+            print(line)
+            i += 1        
                         
                         
 #%%   plotting a set of numerical sequences                     

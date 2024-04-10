@@ -7,9 +7,7 @@ a system for identifying a labeling integers with a "collatz color"
 @author: phapman
 """
 
-from collatz.math import mod9, mod6, even, tri
-from collatz.console import console
-
+from collatz.math_utils import mod9, mod6, even, tri
      
 class UnknownColorError(Exception):
     def __init__(self, color):
@@ -167,7 +165,7 @@ class ColInt:
     
     @classmethod
     def display(cls, val):
-        console.print(cls.pair(val), style=cls.hex_color(val))        
+        print(cls.pair(val), style=cls.hex_color(val))        
     
         
 
