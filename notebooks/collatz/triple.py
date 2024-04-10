@@ -5,7 +5,7 @@ Created on Thu Aug 24 19:57:40 2023
 
 @author: phapman
 """
-from collatz.utilities import even, odd, parity
+from collatz.utils import even, odd, parity
 
 def triple_val(triple):
     a, b, n = triple

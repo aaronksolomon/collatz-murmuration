@@ -6,7 +6,7 @@ Created on Wed Aug 16 18:40:18 2023
 @author: phapman
 """
 
-from collatz.utilities import odd, even, mod3
+from collatz.utils import odd, even, mod3
 import networkx as nx
 import matplotlib.pyplot as plt
 

@@ -31,7 +31,6 @@ from pathlib import Path
 from math import ceil
 from sympy import symbols, Piecewise, Integer, Q, ask, Symbol, Eq
 
-
 class Coset:
     def __init__(self, m, a):
         """

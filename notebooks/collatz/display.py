@@ -9,7 +9,7 @@ Created on Wed Aug  9 19:12:38 2023
 from collections.abc import Iterable
 from collatz.console import console
 from rich.style import Style
-from collatz.utilities import lmap, binp
+from collatz.utils import lmap, binp
 
 def highlight_display(obj, criterion, *args, **kwargs):
     """
