@@ -16,7 +16,8 @@ License: MIT (see LICENSE.txt for details)
 #import pandas as pd
 import json
 from IPython.display import display, HTML
-
+from collatz.math_utils import binp
+from collatz.utils import lmap
 
 def prl(elements, format_str="", font_size="10px", color="white"):
     """
@@ -151,46 +152,29 @@ def save_to_json_file(data, filename):
     with open(filename, 'w') as f:
         json.dump(data, f, indent=4)
 
-        
-
-        
-# def print_tabular(data, format_str=""):
-#     """
-#     Print tabular list data with numbers aligned in neat columns.
-#     A quick simple function with low overhead and no parameters.
-#     wraps output. format_str is applied to each output
-
-#     Parameters:
-#     data (list of lists): The tabular data, where each inner list is a row.
-
-#     Returns:
-#     None: This function prints the formatted data to the console.
-#     """
-#     # Determine the maximum width needed for each column
-#     column_widths = [max(len(format(item, format_str)) for item in column) for column in zip(*data)]
-
-#     for row in data:
-#         # Print each row with the specified column widths
-#         print(" ".join(f"{item:<{width}{format_str}}" for item, width in zip(row, column_widths)))
+# print a list one line at a time
+def lprint(l):
+    for e in l:
+        print(e)
 
 
-
-# leaving out pandas for now as it is high overhead
-
-# def print_tabular_pd(data, width=100):
-#     """
-#     uses pandas to creat a dataframe of data which should be a list of lists 
-#     """
-#     pd.options.display.width = width
-#     df = pd.DataFrame(data)
-#     print(df)
-    
-    
-    
-
-# Example usage
-# data = [
-#     [1, 2, 3, 4],
-#     [1, 100, 200, 300]
-# ]
-# print_tabular(data)
+# neatly print binary data
+def bprint(*args, col=False):
+    if len(args) == 0:
+        raise TypeError("bprint requires at least one argument.")        
+    if type(args[0]) == list and len(args) > 1:  
+        for a in args:
+            bprint(a, col=False)
+    elif type(args[0]) == list and len(args) == 1:
+        if col:
+            lprint(lmap(binp, args[0]))
+        else:
+            print(lmap(binp, args[0]))
+    elif len(args) > 1:
+        l = list(args)
+        if col: 
+            lprint(lmap(binp, l))
+        else:
+            print(lmap(binp, l))
+    else:
+        print(binp(args[0]))

@@ -6,9 +6,11 @@ Created on Wed Aug 16 18:40:18 2023
 @author: phapman
 """
 
-from collatz.utilities import odd, even, mod3
+from collatz.math_utils import odd, even, mod3
 import networkx as nx
 import matplotlib.pyplot as plt
+
+# ** NOTE ** this remains unimplemented in version 2.0 may wish to continue in some form using PowerCosets
 
 EDGE_COLOR = {
     'Cyclic-Collatz': 'red',
@@ -184,8 +186,8 @@ class LambdaLattice:
         """Initialize the LambdaLattice."""
         self.layers = []  # List of layers, each layer is a list of LambdaExtents
         self.nodes = {}  # Nodes organized by their n-value and Tau values
-        self.start_n = none  # Start n-value
-        self.end_n = none  # End n-value
+        self.start_n = None  # Start n-value
+        self.end_n = None  # End n-value
 
     @staticmethod
     def lambda_transition_transform(n_value, tau_value):
