@@ -12,9 +12,10 @@ from anytree import AsciiStyle, ContStyle
 import networkx as nx
 import matplotlib.pyplot as plt
 import math as mt
-from collatz.partition import Coset
+from collatz.coset import _Coset as Coset #stub, this class is not used below.
 
 #from anytree.iterators import PreOrderIter
+#this code is depricated and no longer works in v2.0 to regain functionality, new PowerCoset class would need to be factored in.
 
 class ABnode(Node):
     def __init__(self, coset, parent=None, children=None):
