@@ -119,8 +119,6 @@ def seq_count_sort(seq):
     seq_count = Counter(seq)
     return sorted(seq_count.items(), key=lambda x: (x[0], -x[1]))
 
-
-    
 def generate_parity_seqs(start, transform, iterations):
     """
     Apply a collatz-like parity function to a starting iterable sequence for a given number of iterations

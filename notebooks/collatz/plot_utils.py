@@ -27,9 +27,21 @@ import os
 from datetime import datetime
 import webbrowser
 from PIL import Image
+import colorsys
 
 from typing import List, Optional
 from bokeh.models import ColumnDataSource, Range1d, LinearAxis
+from bokeh.palettes import all_palettes
+from bokeh.palettes import Viridis256, Inferno256, Magma256, Plasma256, Cividis256, Turbo256
+
+extended_palettes = {
+    'Viridis256': Viridis256,
+    'Inferno256': Inferno256,
+    'Magma256': Magma256,
+    'Plasma256': Plasma256,
+    'Cividis256': Cividis256,
+    'Turbo256': Turbo256
+}
 
 BOKEH_PLOT_DIR = "bokeh_plots"
 IMAGE_DIR = "data_images"
@@ -37,6 +49,38 @@ IMAGE_DIR = "data_images"
 # basic settings for macbook air and 28 inch screen
 MAX_VIEW_HEIGHT = 960
 MAX_VIEW_WIDTH = 1900
+
+def adjust_brightness(color, min_brightness=0.5, add_saturation=0):
+    """
+    Adjusts the brightness of the given RGB color while maintaining the hue and ensuring
+    that the new color has at least min_brightness as it's value
+
+    Parameters:
+        color (str): The color to invert in hex format (e.g., '#RRGGBB').
+        min_brightness (float): The minimum brightness to ensure the color does not become too dark.
+        
+    Returns:
+        str: The inverted color in hex format.
+    """
+    # Extract the red, green, and blue components from the hex color string
+    r = int(color[1:3], 16) / 255.0  # Convert 'RR' to an integer and normalize
+    g = int(color[3:5], 16) / 255.0  # Convert 'GG' to an integer and normalize
+    b = int(color[5:7], 16) / 255.0  # Convert 'BB' to an integer and normalize
+    
+    # Convert the RGB color to HSV
+    h, s, v = colorsys.rgb_to_hsv(r, g, b)
+    
+    # adjust the brightness (value) component
+    new_v = 1.0 - v if v < min_brightness else v
+    
+    # adjust the saturation to ensure better visibility
+    adjusted_s = min(1.0, s + add_saturation)
+    
+    # Convert the HSV color back to RGB
+    r_inv, g_inv, b_inv = colorsys.hsv_to_rgb(h, adjusted_s, new_v)
+    
+    # Convert the RGB values back to a hex string
+    return f"#{int(r_inv * 255):02x}{int(g_inv * 255):02x}{int(b_inv * 255):02x}"
 
 def plot_list(data):
     """
@@ -307,12 +351,15 @@ def plot_bin_seq_b(sequences: List[List[int]],
     return plot
     
 def plot_list_b(data_lists, highlight=None, width=900, height=600, circles=False, 
-                legend=False, fig=None, x_range_name=None, y_range_name=None, show=True, temp=True, inline=True, axis_type="linear"):
+                legend=False, fig=None, x_range_name=None, y_range_name=None, 
+                show=True, temp=True, inline=True, scale="linear",
+                numcolors=0, palette='Turbo256'):
     """
     Plot multiple lists of numbers using Bokeh with highlighted values and improved legend handling.
 
     Args:
-        data_lists (list of lists): A list containing multiple lists of numbers to be plotted.
+        data_lists (list of lists): A list containing multiple lists of numbers to be plotted. 
+            If data_lists is 1 dimensional, then this list is used as the data.
         highlight (list of lists): A list of lists containing values to be highlighted for each corresponding data list.
         width (int): Width of the plot.
         height (int): Height of the plot.
@@ -322,6 +369,8 @@ def plot_list_b(data_lists, highlight=None, width=900, height=600, circles=False
         x_range_name (str): Optional name of the x-range to use from the figure's extra_x_ranges.
         y_range_name (str): Optional name of the y-range to use from the figure's extra_y_ranges.
         log_base: Optional if true, plot should be on log scale (log base ten applied to each value)
+        numcolors (int): Number of colors to use.
+        palette (str): Name of the Bokeh palette to use.
 
     Returns:
         bokeh.plotting.figure: The figure object with the plots.
@@ -329,25 +378,40 @@ def plot_list_b(data_lists, highlight=None, width=900, height=600, circles=False
         
     # Use existing figure if provided, else create a new one
     if fig is None:
-        p = figure_b(title="Serial Data Plot", x_axis_label='Index', y_axis_label='Value', y_axis_type=axis_type, width=width, height=height)
+        p = figure_b(title="Serial Data Plot", x_axis_label='Index', y_axis_label='Value', y_axis_type=scale, width=width, height=height)
     else:
         p = fig
 
-    # List of colors for plotting
-    colors = ['red', 'blue', 'orange', 'purple', 'brown', 'pink', 'gray', 'cyan', 'magenta']
-
     x_range_name = x_range_name if x_range_name else 'default'
     y_range_name = y_range_name if y_range_name else 'default'
+    
+    # Check for 1-Dimensional list:
+    if data_lists == []:
+        data_lists = [[]]
+    if not isinstance(data_lists[0], List):
+        data_lists = [data_lists]
+
+    data_set_count = len(data_lists)
+    if numcolors == 0:
+        numcolors = data_set_count if data_set_count > 2 else 3
+
+    if palette in extended_palettes:
+        all_colors = extended_palettes[palette]
+        step = len(all_colors) // numcolors
+        colors = [adjust_brightness(all_colors[i * step]) for i in range(numcolors)]
+    else:
+        raise ValueError(f"Palette '{palette}' not found in extended palettes.")
     
     # Looping through the lists of data and plotting them
     for i, data in enumerate(data_lists):
         x = list(range(len(data)))
         # Specify x and y range names if provided
-        p.line(x, data, legend_label=f"Values {i}", line_width=1, color=colors[i % len(colors)], 
+        color = colors[i % len(colors)]
+        p.line(x, data, legend_label=f"Values {i}", line_width=1, color=color, 
                x_range_name=x_range_name, 
                y_range_name=y_range_name)
         if circles:
-            p.circle(x, data, legend_label=f"Values {i}", fill_color=None, line_color=colors[i % len(colors)], 
+            p.circle(x, data, legend_label=f"Values {i}", fill_color=None, line_color=color, 
                      x_range_name=x_range_name, 
                      y_range_name=y_range_name)
 
