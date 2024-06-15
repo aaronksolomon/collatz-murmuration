@@ -7,8 +7,8 @@ Ctree is a class of trees based on anytree to explore collatz trees
 """
 
 from anytree import Node, RenderTree, ContStyle, PreOrderIter, PostOrderIter, LevelOrderIter, LevelOrderGroupIter, ZigZagGroupIter
-from collatz.color import ColInt
-from collatz.utils import wait
+from collatz.colorint import ColInt
+from collatz.coll_utils import wait
 from collatz.math_utils import tri, even, odd
 from rich.style import Style
 from IPython.display import HTML, display

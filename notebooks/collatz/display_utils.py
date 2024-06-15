@@ -17,7 +17,7 @@ License: MIT (see LICENSE.txt for details)
 import json
 from IPython.display import display, HTML
 from collatz.math_utils import binp
-from collatz.utils import lmap
+from collatz.coll_utils import lmap
 
 def prl(elements, format_str="", font_size="10px", color="white"):
     """

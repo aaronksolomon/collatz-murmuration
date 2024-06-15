@@ -8,8 +8,8 @@ Python 3 definitions for 3x-1 problem and sequencing
 #Python 3 definitions for 3x-1 problem and sequencing
 
 from collatz.math_utils import even, odd, tri, binp, div2, mpz_odd, mpz_even
-from collatz.utils import wait, lmap, amap
-from collatz.color import ColInt
+from collatz.coll_utils import wait, lmap, amap
+from collatz.colorint import ColInt
 import random as rand
 import collatz.ctree
 import colorsys as cs
