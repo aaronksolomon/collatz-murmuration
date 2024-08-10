@@ -119,7 +119,7 @@ def seq_count_sort(seq):
     seq_count = Counter(seq)
     return sorted(seq_count.items(), key=lambda x: (x[0], -x[1]))
 
-def generate_parity_seqs(start, transform, iterations):
+def generate_parity_seqs(start, transform, iterations, use_mpz=True):
     """
     Apply a collatz-like parity function to a starting iterable sequence for a given number of iterations
     and collate the parity results, always returning the parity sequences and the final evaluated sequence.
@@ -129,19 +129,28 @@ def generate_parity_seqs(start, transform, iterations):
     start (Iterable): The starting sequence, can be a range, list, or any iterable of integers.
     transform (Callable): The transformation function to apply to the sequence.
     iterations (int): The number of times to apply the transformation.
-    timing (bool, optional): Flag to measure and print execution time. Defaults to False.
+    use_mpz (bool, optional): Flag to set whether mpz type ints will be used. This is the default.
 
     Returns:
     Tuple[List[List[int]], List[mpz]]: A tuple of the parity sequences and the final sequence.
     """
 
-    current_values = [mpz(x) for x in start]
+    if use_mpz:
+        current_values = [mpz(x) for x in start]
+    else:
+        current_values = [x for x in start]
     parity_sequences = []
 
-    for _ in range(iterations):
-        parity_sequence = parity_seq_mpz(current_values)        
-        parity_sequences.append(parity_sequence)        
-        current_values = f_image_mpz(transform, current_values)
+    if use_mpz:
+        for _ in range(iterations):
+            parity_sequence = parity_seq_mpz(current_values)        
+            parity_sequences.append(parity_sequence)        
+            current_values = f_image_mpz(transform, current_values)
+    else:
+        for _ in range(iterations):
+            parity_sequence = parity_seq(current_values)        
+            parity_sequences.append(parity_sequence)        
+            current_values = f_image(transform, current_values)
 
     return parity_sequences, current_values
     
