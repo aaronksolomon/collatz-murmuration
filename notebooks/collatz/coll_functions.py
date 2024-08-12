@@ -214,7 +214,7 @@ def colln(a, n):
         n -= 1
     return v
 
-#%% The collatz function. Defined only on odd values of x. Reduces even values by repeated division by 2. If count is True, then the number of divisions by 2 is also returned-- call this the 2-divisor of collf(x)
+# The collatz function. Defined only on odd values of x. Reduces even values by repeated division by 2. If count is True, then the number of divisions by 2 is also returned-- call this the 2-divisor of collf(x)
 def collf(x, count=False):
     if x == 1:
         if count:
@@ -230,7 +230,7 @@ def collf(x, count=False):
         else: 
             return x
 
-#%% collfe(x) collatz function including even valued results:
+# collfe(x) collatz function including even valued results:
     
 def collf_e(x):
     if odd(x):
@@ -239,7 +239,7 @@ def collf_e(x):
         return x // 2
 
     
-#%% The nth collatz function. Applying the collatz function n times.
+# The nth collatz function. Applying the collatz function n times.
 def collfn(x, n, div=False):
     dv = []
     while n > 0:
@@ -252,7 +252,7 @@ def collfn(x, n, div=False):
         return x
 
 
-#%% collfn_e(x): same as collfn, operate on evens also:
+# collfn_e(x): same as collfn, operate on evens also:
 
 def collfn_e(x, n):
     sequence = [x]
@@ -309,7 +309,7 @@ def collseq2(x, n=-1):
     return seq
 
 
-#%%rev_coll(x) calculate a sequence that leads to x, choosing 3x + 1 branch when possible
+# rev_coll(x) calculate a sequence that leads to x, choosing 3x + 1 branch when possible
 def rev_coll(x, n):
     s = [x]
     #oddOK = isEven(x) # after an odd there must be an even.
@@ -376,7 +376,7 @@ def coll_tree_ext(x):
     return (collinv2(x), collinv2(x*4), collinv2(x*16))
     
         
-#%% by3(x) multiply x by three and print binary
+# by3(x) multiply x by three and print binary
 # p1(x) add one to x print binary
 def by3(x):
     b3x = binp(3 * x)
@@ -404,7 +404,7 @@ def p1(x):
     b = bin(x + 1)
     print (b)
     
-#%% print collatz sequence as binary numbers. 
+# print collatz sequence as binary numbers. 
 def collatz_bin_print(x):
     """
     Print the Collatz sequence as binary numbers with proper formatting.
@@ -720,19 +720,6 @@ def seq_plot(seq_set, colorlist):
         s = np.array(seq_set[i])
         x = np.array(range(len(s)))
         ax.plot(x, s, label=str(i), marker='.', color=colorlist[i % color_count])
-    
-
-# plotting a set of numerical sequence using standard color palette ranging through
-#   spectrum                 
-def seq_plot_std(seq_set):
-    fig, ax = plt.subplots()
-    l = len(seq_set)
-    cl = hue_color_gradient(l, 0.3, 0.8)
-    for i in range(l):
-        s = np.array(seq_set[i])
-        
-        x = np.array(range(len(s)))
-        ax.plot(x, s, label=str(i), color=cl[i])  
         
 # tailn(lst,n): nth tail of a list
 def tailn(lst, n):
