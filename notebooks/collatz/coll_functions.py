@@ -7,7 +7,7 @@ Python 3 definitions for 3x-1 problem and sequencing
 """
 #Python 3 definitions for 3x-1 problem and sequencing
 
-from collatz.math_utils import even, odd, tri, binp, div2, mpz_odd, mpz_even
+from collatz.math_utils import even, odd, tri, binp, div2, mpz_odd, mpz_even, are_relatively_prime
 from collatz.coll_utils import wait, lmap, amap
 from collatz.colorint import ColInt
 import random as rand
@@ -93,6 +93,39 @@ def collatz_coeff_function(m, k):
             return (m * a_coeff) >> 1
 
     return f_coeff
+
+def general_coll_map(d, m_vals, r_vals):
+    """
+    Generates a function T(x) for a generalized 3x+1 mapping.
+    
+    Parameters:
+    d (int): Modulus value.
+    m_vals (list of int): List of multipliers m_i for each i mod d.
+    r_vals (list of int): List of corresponding values r_i for each i mod d.
+    
+    Returns:
+    function: A function T(x) which maps x based on the provided m_vals and r_vals.
+    """
+    
+    # Check if m_vals and r_vals are of length d
+    if len(m_vals) != d or len(r_vals) != d:
+        raise ValueError("The lengths of m_vals and r_vals must both be equal to d.")
+    
+    # Check if all multipliers are relatively prime to d
+    if not are_relatively_prime(m_vals, d):
+        raise ValueError("Multipliers m_vals are not relatively prime to d.")
+    
+    # Check that r_i = i * m_i (mod d)
+    for i in range(d):
+        if r_vals[i] % d != (i * m_vals[i]) % d:
+            raise ValueError(f"r_vals[{i}] does not satisfy r_i = i * m_i (mod d)")
+    
+    # Define the function T(x)
+    def T(x):
+        i = x % d
+        return (m_vals[i] * x - r_vals[i]) // d
+    
+    return T
 
 def generate_iterates(f, x, n):
     """
@@ -399,7 +432,7 @@ def collatz_bin_print(x):
     print(table)
 
     
-#%% collatz_bin_long (as above but print longer calcs)
+## collatz_bin_long (as above but print longer calcs)
 def collatz_bin_long(x, p):
     mx = x
     zl = [0]
@@ -447,7 +480,7 @@ def collatz_bin_long(x, p):
         print(n, offset, b[2:])  
   #  return np.array(seq) not needed to return
 
-#%% collatz_next_bin
+## collatz_next_bin
 def collatz_next_bin(x):
     x = int(x, 2)
     s = [x, 2*x, 0, 0, 0]
@@ -470,7 +503,7 @@ def collatz_next_bin(x):
         b = bin(x)[2:]
         print(' ' * offset[i], b)
         
-#%% sampled collatz sequence for very long sequences
+## sampled collatz sequence for very long sequences
 def collatz_sample(x, freq):
     seq=[x]
     count = 1
@@ -484,7 +517,7 @@ def collatz_sample(x, freq):
         count += 1
     return np.array(seq)
 
-#%% for long collatz sequences, just calculate the length, max vaule, and index of max value.
+# for long collatz sequences, just calculate the length, max vaule, and index of max value.
 # return as atuple (length, xmax, max_index)
 def collatz_len_max(x):
     length = 1
@@ -501,7 +534,7 @@ def collatz_len_max(x):
         length += 1
     return (length, xmax, max_index)
 
-#%% test a number x for collatz termination runtime is number of iterations,
+## test a number x for collatz termination runtime is number of iterations,
 def collatz_term_test(x, print_interval, runtime):
      count = 0
      xmax = x
@@ -521,14 +554,14 @@ def collatz_term_test(x, print_interval, runtime):
      print('stoptime =', count,'x =', int(x), 'xmax = ', int(xmax))
 
 
-#%% collatz_map(seq) map collatz function onto a sequence, also applying f to each result.
+# collatz_map(seq) map collatz function onto a sequence, also applying f to each result.
 def collatz_f_map(f, seq):
     return list(map(lambda x: amap(f, collatz(x)), seq))
 
 def collatz_f_map_sample(f, seq, freq):
     return list(map(lambda x: amap(f, collatz_sample(x, freq)), seq))
 
-#%% find the longest collatz sequences between x and y.
+# find the longest collatz sequences between x and y.
 def find_longest(x,y):
     x_max = []
     l_max = 0
@@ -543,7 +576,7 @@ def find_longest(x,y):
         x += 1
     return x_max            
     
-#%% collatz_long_explore(lo, hi) explore longest sequences in binary form, at each binary interval 
+# collatz_long_explore(lo, hi) explore longest sequences in binary form, at each binary interval 
 # between 2**lo and 2**hi
 def collatz_long_explore(lo, hi):
     x = lo
@@ -557,7 +590,7 @@ def collatz_long_explore(lo, hi):
         x += 1
     return r
     
-#%% find_longest
+# find_longest
 #find longest collatz sequence from a sequence set of integers
 def find_collatz_longest(seq):
     max_len = 0
@@ -571,7 +604,7 @@ def find_collatz_longest(seq):
     #print ('max=', max_len)
     return s_longest
 
-#%% do the same thing as the last function but calculate the average length of the
+# do the same thing as the last function but calculate the average length of the
 #sequences. Prints out the maximum length, the mean, the x value that generated 
 #the longest and the ratio of the starting number with the highest value of that 
 #sequence. returns the x value with longest sequence.
@@ -593,7 +626,7 @@ def rand_avg_length(low, high, n):
     print ('x_max/x ratio =', max(collatz(x_longest))/x_longest)
     return x_longest
 
-#%% generate a set of the maximal lengths of collatz sequences by rand selection over a sequence of 
+# generate a set of the maximal lengths of collatz sequences by rand selection over a sequence of 
 # values of the lengths of the input binary strings. rand sample is size n.
 def maximal_collatz_set(seq, n):
     mx = []
@@ -603,11 +636,11 @@ def maximal_collatz_set(seq, n):
         mx += [s]
     return mx
         
-#%% convert a sequence to binary
+# convert a sequence to binary
 def bin_seq(x):
     return lmap(lambda y: bin(y)[2:], x)
     
-#%% generate a rand set of n collatz sequences 
+# generate a rand set of n collatz sequences 
 #generated by rand choice between high and low values   
 def rand_seq_set(low, high, n):
     seq = []
@@ -622,7 +655,7 @@ def rand_collatz_set(low, high ,n):
     seq = amap(collatz, s)
     return seq
 
-#%% iterated_seq_set(low, high) generate a set of collatz sequences between
+# iterated_seq_set(low, high) generate a set of collatz sequences between
 # low and high 
 def iterated_seq_set(low, high):
     all_seq = []
@@ -633,7 +666,7 @@ def iterated_seq_set(low, high):
 
 
  	
-#%% rand_max_seq_set
+# rand_max_seq_set
 #generate a rand set of m maximal length collatz sequences in range low, high
 #using rand_find_longest n
 # def rand_max_seq_set(low, high, n, m):
@@ -643,7 +676,7 @@ def iterated_seq_set(low, high):
 #         return [find_longest(low, high, n)] + rand_max_seq_set(low, high, n, m-1)
         
         
-#%% rand sequence generators
+# rand sequence generators
 # generate a sequence of rand numbers where numbers increase by a base raised sequential powers
 # in a given range r
 def rand_power_seq(base, r):
@@ -653,7 +686,7 @@ def rand_power_seq(base, r):
        s += [x]
     return s
             
-#%% save a sequence to a file 1 number per line, indexed in CSV form
+# save a sequence to a file 1 number per line, indexed in CSV form
 def save_seq(seq, filename):
     l = len(seq)
     i = 0
@@ -664,7 +697,7 @@ def save_seq(seq, filename):
             print(line)
             i += 1
 
-#%% save a set of sequences to cvs form. 
+# save a set of sequences to cvs form. 
 #Each row is a sequence        
 def save_seq_set(seq_set, filename):
     n = len(seq_set)
@@ -679,7 +712,7 @@ def save_seq_set(seq_set, filename):
             i += 1        
                         
                         
-#%%   plotting a set of numerical sequences                     
+# plotting a set of numerical sequences                     
 def seq_plot(seq_set, colorlist):
     fig, ax = plt.subplots()
     color_count = len(colorlist)
@@ -689,7 +722,7 @@ def seq_plot(seq_set, colorlist):
         ax.plot(x, s, label=str(i), marker='.', color=colorlist[i % color_count])
     
 
-#%% plotting a set of numerical sequence using standard color palette ranging through
+# plotting a set of numerical sequence using standard color palette ranging through
 #   spectrum                 
 def seq_plot_std(seq_set):
     fig, ax = plt.subplots()
@@ -701,227 +734,10 @@ def seq_plot_std(seq_set):
         x = np.array(range(len(s)))
         ax.plot(x, s, label=str(i), color=cl[i])  
         
-#%% tailn(lst,n): nth tail of a list
+# tailn(lst,n): nth tail of a list
 def tailn(lst, n):
     l = len(lst)
     if l < n:
         return lst
     else:
         return lst[l-n:l]
-
-        
-
-#%% depricated stuff
-
-#%% max_seq: Take a random starting point to generate collatz sequences, between 1 and 
-#K, then take the max of that sequence, add one, and do it again with that as 
-#the new starting number. Keep doing that n times. Return the starting values 
-#of the sequences.    
-# def max_seq(n,k):
-#     seed = random.randint(1,k)
-#     x = seed
-#     x_seq = []
-#     while n > 0:
-#         seq = collatz(x)
-#         x_seq += [x]
-#         x = max(seq)+1
-#         n -= 1
-#     return x_seq
-#%% 
-# def iter1(n):
-#     c_seq = []
-#     while n > 0:
-#         seed = rand.randint(1,100000)
-#         print('seed=',seed)
-#         x = seed
-#         c = 0
-#         l_seq = []
-#         m_seq = []
-#         x_seq = []
-#         while True:
-#             seq = collatz(x)
-#             l = len(seq)
-#             m = max(seq)
-#             l_seq+=[l]
-#             m_seq+=[m]
-#             x_seq+=[x]
-#             if l == 1:
-#                 break
-#             i = rand.randint(1,l-1)
-#             x = seq[i]
-#             c += 1
-#         n -= 1
-#         print('x', x_seq)
-#         print('l:',l_seq)
-#         print('m:', m_seq)      
-#         c_seq += [c]
-#     print('counts:', c_seq)
-#%% recursive collatz
-# def collatz(x):
-#     if (x == 1):
-#         return [x]
-#     elif x%2 == 0:
-#         return [x] + collatz(x // 2) 
-#     else:
-#         return [x] + collatz(3*x+1)
-#%% graded_color_range(lo, hi, count)
-#similar to greyscale_color_range, but generates all colors in sequence.
-# #%% collatz_fast(x) same as above, but don't save results, just return length of series.
-# # not really faster..
-# def collatz_fast(x):
-#     c = 0
-#     x = collapse_bin(x)
-#     while x > 1:   
-#         x = 3 * x + 1 
-#         while x % 2 == 0:                
-#             x //= 2 
-#         c += 1
-#     return c
-
-#%% coll_length_sort(lo, hi)
-# sort collatz sequences by length data structure is a SortedDict
-# each key is a length, and associated with it is i list by all the values which have 
-# a collatz sequence of that length. 
-# def coll_length_sort(lo, hi):
-#     sd = SortedDict()
-#     for x in range(lo, hi):
-#         l = len(collseq(x))  #use odd collatz length as evens are simply recognized.
-#         if l in sd:
-#             sd[l]=sd[l]+[x]
-#         else:
-#             sd[l]=[x]
-#     return sd
-    
-#%% coll_sd_print(sd)
-# helper function to display result generated by coll_length_sort
-# def coll_sd_print(sd):
-#     for l in sd:
-#         print(l)
-#         for x in sd[l]:
-#             if odd(x):
-#                 print(x, ' ', binp(x))
-#                 wait(0.15)
-
-# #%% bin_graph(x)
-# # display a number in binary as a sequence of black rectangles for 1s, white space for 0s
-# # y is the y height of the plot
-# def bin_graph(ax, x, y):
-#     #fig, ax = plt.subplots()
-#     b = binp(x)
-#     for i, bit in enumerate(b):    
-#         p1 = Point(i, y)
-#         p2 = Point(i+1, y+1)
-#         if bit == '0':
-#             color = 'white'
-#         else:
-#             color = 'black'
-#         plot_rectangle(ax, p1, p2, color)
-
-#%% greyscale_color_range(lo, hi, count)
-#lo is hex start value in form 'xx' and hi is end value in form 'yy'
-#lo is converted to a color as '#xxxxxx' and hi as '#yyyyyy' (greyscales)
-#count is number of colors to generate, evenly spaced between lo and hi
-#starting with lo. (note that hi may not be included and hi is the brighter/lighter color)
-#a list of hex colors as strings is returned
-# def greyscale_color_range(lo, hi, count):
-#     l = int(lo, 16)
-#     h = int(hi, 16)
-#     span = h-l
-#     interval = span // count
-#     colorlist = []
-#     for i in range(l, h, interval):
-#         if i < 16:
-#             pattern = '0' + hex(i)[2:]
-#         else:
-#             pattern = hex(i)[2:]
-#         colorlist += ['#'+ 3*pattern]
-#     return colorlist
-
-#%% plot_rectangle(ax, p1, p2, c)  
-# # plot a rectangle with given color c on axes ax where p1 and p2 are opposite corner points 
-# # of the rectangle
-# def plot_rectangle(ax, p1, p2, c):
-#     y = [p1.y, p1.y, p2.y, p2.y] # bottom,  bottom,  top,    top
-#     x = [p1.x, p2.x, p2.x, p1.x] # left,    right,   right,  left 
-#     ax.fill(x, y, color=c)
-    
-# #%% plot_color_seq(color_list)
-# # plot a list of colors as horizontal color bars between [0,1] on x-axis
-# def plot_color_seq(color_list):
-#     fig, ax = plt.subplots()
-#     for i, color in enumerate(color_list):    
-#         p1 = Point(0, i)
-#         p2 = Point(1, i+1)
-#         plot_rectangle(ax, p1, p2, color)
-
-# #
-# def plot_bin(x):
-#     b = binp(x)
-#     for i, bit in enumerate(b):
-#         print(i, bit)
-
-# def graded_color_range(lo, hi, count):
-#     l = int(lo, 16)
-#     h = int(hi, 16)
-#     span = h - l
-#     interval = span // count
-#     colorlist = []
-#     for i in range(l, h, interval):
-#         pattern = hex(i)[2:] # first two character of string are '0x'
-#         p_len = len(pattern)
-#         if p_len < 6:
-#             pattern += '0'*(6 - p_len)
-#         colorlist += ['#'+ pattern]   
-#     return colorlist
-# #%% hls_lin_color_seq(hue_scale, light_scale, sat_scale)
-# # generate a sequence of colors using the hls model,
-# # where hue, light and sat scales are linear scales.
-# # Hue changes mostly slowly.
-# # lightness next is gradually increased while saturation cycles most rapidly
-# def hls_lin_color_seq(hue_scale, light_scale, sat_scale):
-#     colorlist = []
-#     hue = hue_scale.lin() 
-#     light = light_scale.lin()
-#     sat = sat_scale.lin()
-#     for h in hue:
-#         for l in light:
-#             for s in sat:
-#                 c = cs.hls_to_rgb(h,l,s)
-#                 colorlist += [c] 
-#     return colorlist
-       
-   
-# #%% hue_color_gradient(l, s)
-# def hue_color_gradient(n, l, s):
-#     return hls_lin_color_seq(Scale(0, 1, n), Scale(l, l, 1), Scale(s, s, 1))
-
-#%% collatz_ext_bin_print
-# input is an integer can be of form 0b___
-# def collatz_ext_bin_print(x):
-#     tab = 10
-#     while x % 2 == 0:
-#         x //= 2  #remove any trailing zeros
-#     while x > 1:
-#         s = [x, 2*x, 0, 0, 0]    
-#         s[2] = 3*x
-#         s[3] = s[2] + 1
-#         s[4] = s[3]
-#         c = 0
-#         while s[4] % 2 == 0:
-#             s[4] = s[4] // 2
-#         c += 1
-#     b = lmap(bin, s)
-#     l = lmap(len, b)  
-#     d1 = l[2]-l[1]+1  
-#     d2 = l[3]-l[1]+1 
-#     offset = [tab, tab-1, tab-d1, -d2, o-d2]
-#     for i, x in enumerate(s):
-#         b = bin(x)[2:]
-#         print(' ' * offset[i], b)
-
-# #%% coll_bin_graph(x)
-# def coll_bin_graph(x):
-#     s = collseq(x)
-#     fig, ax = plt.subplots()
-#     for i, val in enumerate(s):
-#         bin_graph(ax, val, i)

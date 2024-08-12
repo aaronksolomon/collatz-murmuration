@@ -1,0 +1,10 @@
+anytree
+bokeh
+gmpy2
+ipython
+matplotlib
+networkx
+numpy
+Pillow
+rich
+sympy
