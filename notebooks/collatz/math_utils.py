@@ -14,18 +14,24 @@ Created: Sunday 25 February 16:00 2024
 License: MIT (see LICENSE.txt for details)
 """
 
-import time
 import numpy as np
 import math as math
 import random as rand
+from functools import reduce
 
-#%% divisible and odd/even, other arithmetic helper functions
+
+# divisible and odd/even, other arithmetic helper functions
 def divisible_count(n, p):
     i = 0
     while n % p == 0:
         n /= p
         i += 1
     return i
+
+def are_relatively_prime(vals, d):
+    """Check if vals (should be nonzero) are relatively prime to d."""
+    product_m = reduce(lambda x, y: x * y, vals)
+    return math.gcd(product_m, d) == 1
 
 # helper function to remove iteratively divide a number by n
 # if count=True returns the tuple of the reduced number and the number of times divided.
