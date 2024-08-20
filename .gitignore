@@ -25,3 +25,5 @@ __pycache__/
 # Ignore all .pyc files (compiled python files)
 *.pyc
 
+# Ingnore all .vscode files
+.vscode

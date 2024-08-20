@@ -454,7 +454,7 @@ class PowerCosetSymbolic:
         return PowerCosetSymbolic(new_coset_list)
 
     
-    def convert_to_latex(self, conditional_coset):
+    def convert_to_latex(self):
             """
             Converts a PowerCosetSymbolic to a LaTeX string suitable for Markdown display.
             """
