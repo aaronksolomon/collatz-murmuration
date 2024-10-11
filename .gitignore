@@ -26,4 +26,4 @@ __pycache__/
 *.pyc
 
 # Ingnore all .vscode files
-.vscode
+.vscode/
