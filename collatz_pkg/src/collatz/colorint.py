@@ -8,6 +8,7 @@ a system for identifying a labeling integers with a "collatz color"
 """
 
 from collatz.math_utils import mod9, mod6, even, tri
+from IPython.display import display, HTML
      
 class UnknownColorError(Exception):
     def __init__(self, color):
@@ -162,10 +163,10 @@ class ColInt:
     def isbluegreen(cls, val):
         return mod9(val) in cls.MODSET9[cls.BLUEGREEN]
     
-    
     @classmethod
     def display(cls, val):
-        print(cls.pair(val), style=cls.hex_color(val))        
+        color = cls.hex_color(val)
+        display(HTML(f'<span style="color:{color};">{cls.pair(val)}</span>'))
     
         
 
