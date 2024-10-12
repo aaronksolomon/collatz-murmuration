@@ -49,6 +49,45 @@ def collatz_function(m, k):
     
     return f
 
+def inv_collatz_map(m: int, k: int):
+    """
+    Returns a function which gives the two branches of the inverse Collatz map for a given x.
+    The first branch is always 2x (even case),
+    and the second branch is (2x - k) / m if (2x - k) is divisible by m.
+
+    Parameters:
+    - m (int): An odd integer (coefficient of x in the odd branch).
+    - k (int): An odd integer (constant added in the odd branch).
+
+    Returns:
+    - function that takes an integer and returns a tuple:
+        Tuple containing the two possible values from the inverse map:
+        * branch1: 2x (even case)
+        * branch2: (2x - k) / m if divisible by m, otherwise None.
+
+    Example:
+    >>> canonical_inv = inv_collatz_map(3, 1)
+    >>> canonical_inv(5)
+    (10, 3)
+    """
+
+    def inv_map(x):
+        # First branch (even case)
+        branch1 = 2 * x
+        
+        # Second branch (odd case)
+        numerator = 2 * x - k
+        if numerator % m == 0:
+            branch2 = numerator // m
+        else:
+            branch2 = None  # No valid inverse for the odd branch
+
+        return branch1, branch2
+    
+    return inv_map
+
+
+
 def collatz_function_mpz(m, k):
     """
     return a collatz like function of the form:
