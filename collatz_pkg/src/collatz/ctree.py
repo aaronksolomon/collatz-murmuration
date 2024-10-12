@@ -10,6 +10,7 @@ from anytree import Node, RenderTree, ContStyle, PreOrderIter, PostOrderIter, Le
 from collatz.colorint import ColInt
 from collatz.coll_utils import wait
 from collatz.math_utils import tri, even, odd
+from collatz.coll_functions import inv_collatz_map
 from rich.style import Style
 from IPython.display import HTML, display
 
@@ -124,10 +125,12 @@ class Ctree():
                 - args[0] (int): The value of the root node.
                 - args[1] (int, optional): The maximum depth of the tree (default is 10).
                 - args[2] (function, optional): The filter used to filter values to be added to the tree.
+                - args[3] (function, optional): The inverse Collatz map function (default is standard 3x+1 map).
 
             **kwargs: Keyword arguments.
                 - depth (int): The maximum depth of the tree (overrides the second argument from *args).
                 - _filter (function): The filter used to filter values to be added to the tree (overrides the third argument from *args).
+                - inverse_collatz_map (function): A custom inverse Collatz map function (overrides the fourth argument from *args).
 
         Raises:
             TypeError: If the root node value is not an integer.
@@ -136,9 +139,10 @@ class Ctree():
         self._nodes = {}
         self._min = float('inf')
         self._max = float('-inf')
+        self._default_inverse_map = inv_collatz_map(3, 1)
         max_depth = 0
         _filter = self._default_test
-        
+        inverse_map = self._default_inverse_map  # Default to 3x+1 inverse
 
         if args:
             root_val = args[0]
@@ -149,16 +153,22 @@ class Ctree():
             if len(args) > 2:
                 _filter = args[2]
 
+            if len(args) > 3:
+                m, k = args[3]  # this should be the m, k pair
+
             if 'depth' in kwargs:
                 max_depth = kwargs['depth']
 
             if '_filter' in kwargs:
                 _filter = kwargs['_filter']
 
+            if 'mk_pair' in kwargs:
+                m, k  = kwargs['mk_pair']
+
             if max_depth == 0:
                 max_depth = self._DEFAULT_DEPTH
 
-            self._buildtree(root_val, max_depth, _filter)
+            self._buildtree(root_val, max_depth, _filter, m, k)
 
     def __getitem__(self, val):
         """Get the Cnode object with the given value using the index operator.
@@ -195,11 +205,9 @@ class Ctree():
         else:
             return False
         
-
     def __iter__(self):
         return PreOrderIter(self.root)
 
-        
     @property
     def size(self):
         """Get the number of nodes in the tree.
@@ -294,7 +302,7 @@ class Ctree():
             return newnode
         
     
-    def _buildtree(self, x, n, _filter):
+    def _buildtree(self, x, n, _filter, m, k):
         """Build a Collatz tree starting at a given value x and following the specified filter.
 
         The tree always starts at x, even if x does not pass the filter.
@@ -304,6 +312,7 @@ class Ctree():
             n (int): The maximum depth of the tree.
             _filter (function): The filter function used to filter values to be added to the tree.
         """
+        inverse_map = inv_collatz_map(m, k)
         stack = [(x, n, None)]
 
         while stack:
@@ -323,15 +332,18 @@ class Ctree():
                 self._create_node(x, parentval)
 
             if n > 1:
-                if not tri(x):
-                    if tri(2 * x - 1):
-                        # This is the case where we have a branch
-                        # 2x-1 is a multiple of three.
-                        stack.append(((2 * x - 1) // 3, n - 1, x))
-                    stack.append((2 * x, n - 1, x))  # put even value on second so it pops first
-                    
-                        
-                    
+                if x % m != 0:  # can ignore multiples of m, as these will never branch (assuming k not zero)
+                    branch1, branch2 = inverse_map(x)
+                    if branch2:
+                        stack.append((branch2, n - 1, x))
+                    stack.append((branch1, n - 1, x))
+                # if not tri(x):
+                #     if tri(2 * x - 1):
+                #         # This is the case where we have a branch
+                #         # 2x-1 is a multiple of three.
+                #         stack.append(((2 * x - 1) // 3, n - 1, x))
+                #     stack.append((2 * x, n - 1, x))  # put even value on second so it pops first
+                     
     def subtree(self, *args, **kwargs):
         """Build a new subtree from the original tree starting on a specified value, meeting a filter.
 
