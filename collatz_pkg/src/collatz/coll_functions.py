@@ -11,7 +11,6 @@ from collatz.math_utils import even, odd, tri, binp, div2, mpz_odd, mpz_even, ar
 from collatz.coll_utils import wait, lmap, amap
 from collatz.colorint import ColInt
 import random as rand
-import collatz.ctree
 import colorsys as cs
 import numpy as np
 import math as mt
