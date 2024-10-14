@@ -52,8 +52,8 @@ class Cnode(Node):
         See online documentation for other properties and API of Node class.
     """
     def __init__(self, val, parent=None, depth=None):
-        if not isinstance(val, int):
-            raise TypeError("Node values must be of type int")
+        #if not isinstance(val, int):
+        #    raise TypeError("Node values must be of type int")
 
         super().__init__(val, parent=parent)
 
@@ -65,7 +65,7 @@ class Cnode(Node):
     @property
     def color(self):
         """Get the color of the node based on its value."""
-        return ColInt.color(self.val)
+        return ColInt.color(self.val) if isinstance(self.val, int) else None
 
     def iscolor(self, color):
         """Check if the node's value represents the specified color.
@@ -76,7 +76,7 @@ class Cnode(Node):
         Returns:
             bool: True if the node's value represents the specified color, False otherwise.
         """
-        return ColInt.iscolor(self.val, color)
+        return ColInt.iscolor(self.val, color) if isinstance(self.val, int) else None
     
     def add_child(self, child_node):
         """Adds a child node to this node.
@@ -266,11 +266,13 @@ class Ctree():
             ParentNotFoundError: If the specified parent node does not exist in the tree.
             DuplicateRootError: If attempting to create a root node with no parent when the root node already exists.
         """
-        if not isinstance(val, int):
-            raise ValueError(f"int expected. {val} received.")
+        #if not isinstance(val, int):
+        #    raise ValueError(f"int expected. {val} received.")
+        # allowing not integer values to be special -- a character for loops.
             
         if val in self._nodes:
             raise DuplicateNodeError(val)
+        
 
         if parentval is None:
             
@@ -293,10 +295,11 @@ class Ctree():
             self._nodes[val] = newnode
             
             # Update min and max values
-            if val < self._min:
-                self._min = val
-            if val > self._max:
-                self._max = val
+            if isinstance(val, int):
+                if val < self._min:
+                    self._min = val
+                if val > self._max:
+                    self._max = val
 
 
             return newnode
@@ -325,6 +328,12 @@ class Ctree():
                 # don't add any values after this node 
                 # if it is not the root and does not meet the filter
                 continue
+
+            # handle duplicate node (cycle) here
+            if x in self._nodes:
+                print(f"cycle detected at: {x}")
+                self._create_node(f"c{x}", parentval)
+                continue # don't add this terminating value to the stack.
 
             if not parentval or _filter(x_node):
                 # always create the root node if no parent
@@ -637,14 +646,17 @@ class Ctree():
                 continue  # Skip nodes deeper than max_depth
 
             # Determine the style for this node
-            color = ColInt.hex_color(val)
+            if isinstance(val, int):
+                color = ColInt.hex_color(val)
             
             if highlight_func and highlight_func(node):
                 style = Style(underline=True)
             if highlight and val in highlight:
                 style = Style(bold=True, bgcolor=color, color="#000000")
             elif odd_even:
-                if even(val):
+                if isinstance(val, str):
+                    val = 'c'
+                elif even(val):
                     style = Style(bold=True, color="white")
                     val = 0
                 else:
