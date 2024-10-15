@@ -82,13 +82,34 @@ def amap(f, a):
 def first(l):
     return l[0]
     
-#%% identity function id, other helper functions
+# identity function id
 id = lambda x: x
     
 def wait(x):
     time.sleep(x)
     
-          
+# file operations:
+def save_list_to_file(my_list, filename):
+    """
+    Writes each element of a list to a file, one element per line.
+    
+    Parameters:
+        my_list (list): The list of elements to write to the file.
+        filename (str): The name of the file to which the list will be written.
+        
+    Returns:
+        None
+    """
+    # Open the file in write mode
+    with open(filename, 'w') as f:
+        # Iterate through each element in the list
+        for element in my_list:
+            # Convert the element to a string and write it to the file followed by a newline
+            f.write(str(element) + '\n')
+
+def save_to_json_file(data, filename):    
+    with open(filename, 'w') as f:
+        json.dump(data, f, indent=4)
 
       
 
