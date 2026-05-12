@@ -86,7 +86,6 @@ def inv_collatz_map(m: int, k: int):
     return inv_map
 
 
-
 def collatz_function_mpz(m, k):
     """
     return a collatz like function of the form:

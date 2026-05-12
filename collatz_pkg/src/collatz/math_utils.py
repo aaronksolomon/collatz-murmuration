@@ -104,7 +104,7 @@ def isPow3(x):
             return False
     return True
 
-#%% operations on numerical sequences given as lists:
+## operations on numerical sequences given as lists:
 def delta(value_list):
     """
     Calculate the differences between consecutive values in a list.
@@ -118,7 +118,7 @@ def delta(value_list):
     differences = [value_list[i+1] - value_list[i] for i in range(len(value_list)-1)]
     return differences
 
-#%% log base 10 and base 2 for ease
+## log base 10 and base 2 for ease
 def log10(x):
     return math.log(x, 10)
  
@@ -135,11 +135,11 @@ def log3(x, offset=0):
     else:
         return np.sign(x-offset) * math.log(abs(x - offset)) / math.log(3)
     
-#%% helper function for accessing binaries
+## helper function for accessing binaries
 def binp(x):
     return bin(x)[2:]
 
-#%% base3(x) return a number in base threee format (0,1,2) are digits
+## base3(x) return a number in base threee format (0,1,2) are digits
 def base3(x):
     p = 0
     r = ''
@@ -158,7 +158,7 @@ def base3(x):
         p -= 1
     return r
 
-#%% prime factorization
+## prime factorization
 def primefactors(n):
     #even number divisible 
     f = []
