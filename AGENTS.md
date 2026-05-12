@@ -29,7 +29,8 @@ Project guidance for code agents working in this repository.
 ## Workflow
 
 - This is a single-contributor research project.
-- Use a lightweight direct-to-main convention; no release process or PR ceremony is required unless the user asks.
+- Use a lightweight direct-to-main convention; no release process, PR ceremony, or long-lived version branch workflow is required unless the user asks.
+- Use simple `x.y` versions only as reference labels for research milestones.
 - Default commands:
 
 ```bash
@@ -41,6 +42,7 @@ uv run ruff format .
 
 - Do not move or rewrite notebooks until their reusable code and test cases have been inventoried.
 - Do not remove generated-looking files unless the user has approved the cleanup or the file is newly created by the agent.
+- Keep PDFs local and untracked unless the user explicitly says a specific file is safe to commit.
 - Do not use destructive git operations without explicit user approval.
 
 ## Documentation

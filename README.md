@@ -62,7 +62,8 @@ uv run python tools/notebook_inventory.py --format csv
 ## Workflow
 
 This is a single-contributor research project. Use lightweight direct-to-main work; no release
-process or PR ceremony is required unless that changes later.
+process, PR ceremony, or long-lived version branch workflow is required unless that changes later.
+Simple `x.y` version numbers may be used as reference labels for research milestones.
 
 Before large rewrites:
 
@@ -70,6 +71,7 @@ Before large rewrites:
 - Add focused tests for behavior that should survive the rewrite.
 - Keep notebooks readable and reproducible, but move reusable logic into package modules.
 - Do not strip, move, or archive notebooks until their useful code and examples have been inventoried.
+- Keep copyrighted PDFs local and untracked.
 
 ## License
 

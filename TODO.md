@@ -12,7 +12,10 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [ ] Triage untracked references, docs, PDFs, and notebooks before adding ignore rules that would hide them.
 - [x] Add repo-local `AGENTS.md` with concise project rules for future agent work.
 - [x] Update `.gitignore` for generated artifacts, notebook checkpoints, logs, temporary HTML, build output, and egg metadata.
-- [ ] Decide whether the checked-in PDFs are source references to keep under `docs/references/` or local artifacts to ignore.
+- [x] Keep PDFs local and untracked because they may be copyrighted.
+- [ ] Move modernization work from `version-2.1` to `main` after preserving the remaining dirty worktree.
+- [ ] Drop version branches after confirming their commits are preserved on `main` or by tags/reference labels.
+- [ ] Use simple `x.y` version labels only for research milestone reference, not release ceremony.
 
 ## Priority: P0 uv Project Foundation
 
@@ -87,6 +90,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [x] Add a short development workflow section with the standard `uv` commands.
 - [x] Add a testing section that explains default tests and focused lint checks.
 - [x] Document the lightweight single-contributor direct-to-main workflow.
+- [x] Document simple `x.y` version labels as research references rather than releases.
 
 ## Priority: P2 Tooling
 
@@ -116,6 +120,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [ ] Remove temporary Bokeh and image HTML outputs from version control.
 - [ ] Remove duplicate notebook checkpoints from version control.
 - [ ] Normalize file and directory names that contain spaces once imports and references are stable.
+- [ ] Ensure local PDFs are ignored and remove any tracked PDFs only with explicit approval.
 
 ## Open Decisions
 
