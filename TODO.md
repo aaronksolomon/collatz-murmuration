@@ -8,16 +8,17 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [ ] Review the existing dirty worktree and decide what should be committed, archived, or folded into the migration.
 - [x] Make an early planning/scaffold commit that excludes pre-existing exploratory changes.
 - [ ] Triage pre-existing tracked edits in `collatz_pkg/src/collatz` before rewriting those modules.
-- [ ] Triage pre-existing modified notebooks before stripping outputs, moving notebooks, or rewriting imports.
+- [x] Promote operational `v2.0` versions of differing active research notebooks into `notebooks/`.
+- [ ] Triage remaining active notebooks before stripping outputs, moving notebooks, or rewriting imports.
 - [ ] Triage untracked references, docs, PDFs, and notebooks before adding ignore rules that would hide them.
 - [x] Preserve the old `v2.0` operational notebook/code state under `archive/version-2.0-snapshot/`.
 - [ ] Review `archive/version-2.0-snapshot/` for research results, examples, and tests to port into current modules/docs.
 - [x] Add repo-local `AGENTS.md` with concise project rules for future agent work.
 - [x] Update `.gitignore` for generated artifacts, notebook checkpoints, logs, temporary HTML, build output, and egg metadata.
 - [x] Keep PDFs local and untracked because they may be copyrighted.
-- [ ] Move modernization work from `version-2.1` to `main` after preserving the remaining dirty worktree.
-- [ ] Drop version branches after confirming their commits are preserved on `main` or by tags/reference labels.
-- [ ] Use simple `x.y` version labels only for research milestone reference, not release ceremony.
+- [x] Move modernization work from `version-2.1` to `main` after preserving the remaining dirty worktree.
+- [x] Drop version branches after confirming their commits are preserved on `main` or by tags/reference labels.
+- [x] Use simple `x.y` version labels only for research milestone reference, not release ceremony.
 
 ## Priority: P0 uv Project Foundation
 

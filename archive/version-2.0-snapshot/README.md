@@ -21,4 +21,6 @@ Current status:
 - `PowerCosetSymbolic` is already present on `main`.
 - `inv_collatz_map(m, k)` is already present on `main`.
 - `Ctree` on `main` has the newer generalized `m,k` inverse-map support and single-HTML display behavior.
-- The archived notebooks remain useful as research history and extraction candidates.
+- Operational `v2.0` versions of differing active notebooks were promoted back into `notebooks/`.
+- Promoted active notebooks were removed from this archive to avoid duplicate sources of truth.
+- Remaining archived notebooks/files are either unique to `v2.0`, generated/support material, or pending review.
