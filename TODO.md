@@ -1,0 +1,117 @@
+# TODO
+
+Active modernization plan for the Collatz project. Keep this file simple, reorderable, and focused on concrete next work.
+
+## Priority: P0 Workspace Safety
+
+- [ ] Preserve current uncommitted work before any large reorganization.
+- [ ] Review the existing dirty worktree and decide what should be committed, archived, or folded into the migration.
+- [ ] Make an early planning/scaffold commit that excludes pre-existing exploratory changes.
+- [ ] Triage pre-existing tracked edits in `collatz_pkg/src/collatz` before rewriting those modules.
+- [ ] Triage pre-existing modified notebooks before stripping outputs, moving notebooks, or rewriting imports.
+- [ ] Triage untracked references, docs, PDFs, and notebooks before adding ignore rules that would hide them.
+- [ ] Add repo-local `AGENTS.md` with concise project rules for future agent work.
+- [ ] Update `.gitignore` for generated artifacts, notebook checkpoints, logs, temporary HTML, build output, and egg metadata.
+- [ ] Decide whether the checked-in PDFs are source references to keep under `docs/references/` or local artifacts to ignore.
+
+## Priority: P0 uv Project Foundation
+
+- [ ] Replace root `requirements.txt` and `collatz_pkg/setup.py` with a root `pyproject.toml`.
+- [ ] Use a simple `uv` workflow with `uv sync --dev`, `uv run pytest`, `uv run ruff check .`, and `uv run ruff format .`.
+- [ ] Pin Python to `>=3.12,<3.13`.
+- [ ] Add runtime dependencies only where they are actually needed.
+- [ ] Move notebook-heavy and visualization dependencies into optional groups.
+- [ ] Add development dependencies for `pytest`, `ruff`, `mypy`, `ipykernel`, `nbformat`, and `nbclient`.
+- [ ] Generate and commit `uv.lock` after dependency choices settle.
+
+## Priority: P0 Package Layout
+
+- [ ] Move `collatz_pkg/src/collatz` to root `src/collatz`.
+- [ ] Remove duplicate package metadata and stale `.egg-info` directories.
+- [ ] Keep temporary import compatibility only where needed to avoid breaking active notebooks during migration.
+- [ ] Establish clear module boundaries for core maps, sequence utilities, parity utilities, cosets, trees, plotting, display, and IO.
+- [ ] Keep pure math modules independent of IPython, Bokeh, Matplotlib, Rich, and notebook runtime behavior.
+
+## Priority: P0 Initial Test Suite
+
+- [ ] Create a root `tests/` directory.
+- [ ] Add focused tests for `math_utils` parity, division, base conversion, logs, and factorization behavior.
+- [ ] Add tests for `collatz_function`, `inv_collatz_map`, `generate_iterates`, and cycle detection.
+- [ ] Add tests for parity sequence helpers and binary sequence conversion helpers.
+- [ ] Add smoke/regression tests for stable coset transforms before rewriting coset internals.
+- [ ] Convert useful notebook test cells into pytest tests instead of keeping assertions only in notebooks.
+- [ ] Mark heavyweight optional dependency tests explicitly so the default suite stays fast.
+
+## Priority: P1 Core Rewrite
+
+- [ ] Split `coll_functions.py` into smaller modules by concern.
+- [ ] Split `coset.py` into pure data models, symbolic transforms, persistence helpers, and notebook display helpers.
+- [ ] Replace print-on-import optional dependency fallbacks with explicit optional dependency checks.
+- [ ] Remove unused imports, dead helper functions, and notebook-only side effects from importable modules.
+- [ ] Replace broad procedural helpers with small typed functions where behavior is stable.
+- [ ] Use dataclasses for stable value objects such as cosets and transform results.
+- [ ] Replace bare `assert` input validation in library code with clear exceptions.
+- [ ] Add docstrings only where the mathematical contract is not obvious from the function name and tests.
+
+## Priority: P1 Notebook Inventory
+
+- [ ] Generate an inventory of all notebooks with path, purpose, imports, output status, and candidate migration status.
+- [ ] Categorize notebooks as `active`, `converted`, `archive`, or `remove`.
+- [ ] Identify duplicated experiments across parity ratio, sequence parity, symbolic coset, partition layer, and cycle notebooks.
+- [ ] Identify notebooks that depend on stale imports such as `collatz.output` or `collatz.plot`.
+- [ ] Identify notebooks containing reusable functions that should become package code.
+- [ ] Identify notebooks that are essentially tests and should become pytest files.
+
+## Priority: P1 Notebook Cleanup
+
+- [ ] Strip notebook outputs and execution counts unless output is intentionally part of documentation.
+- [ ] Add a short purpose markdown cell to each retained active notebook.
+- [ ] Replace copied helper functions in notebooks with imports from `src/collatz`.
+- [ ] Keep active notebooks concise: setup, experiment, result, and next question.
+- [ ] Move old exploratory notebooks to `notebooks/archive/` after useful code and tests are extracted.
+- [ ] Keep converted notebooks as lightweight examples rather than source-of-truth implementations.
+
+## Priority: P1 Documentation
+
+- [ ] Rewrite `README.md` around the new setup, test workflow, notebook workflow, and repository map.
+- [ ] Document the difference between library code, experiments, references, generated artifacts, and archived material.
+- [ ] Move GPT/math conversations into a consistent `docs/notes/` or `docs/archive/` structure.
+- [ ] Add a short development workflow section with the standard `uv` commands.
+- [ ] Add a testing section that explains default tests, optional tests, and notebook smoke tests.
+
+## Priority: P2 Tooling
+
+- [ ] Add `tools/notebook_inventory.py` to summarize notebook metadata and migration status.
+- [ ] Add `tools/clean_notebooks.py` for output stripping and reproducibility cleanup.
+- [ ] Add a small Makefile or task runner only if it remains simpler than direct `uv` commands.
+- [ ] Consider pre-commit later, after the initial reorganization is stable.
+
+## Priority: P2 Visualization and Apps
+
+- [ ] Decide whether `GraphViewer` should become part of the main package, a documented example, or an archived experiment.
+- [ ] Move plotting helpers behind optional dependencies.
+- [ ] Separate pure graph/tree construction from display-specific rendering.
+- [ ] Add tests for graph/tree data construction without requiring browser or notebook rendering.
+
+## Priority: P2 GPT Output Converter
+
+- [ ] Decide whether `GPTOutputConverter` belongs in this repo long term.
+- [ ] If retained, move it under `src/` or `tools/` with a small CLI and pytest coverage.
+- [ ] Replace ad hoc converter tests with real pytest tests.
+- [ ] Remove debug prints from converter CLI behavior.
+
+## Priority: P3 Cleanup Candidates
+
+- [ ] Remove stale Spyder project files if no longer useful.
+- [ ] Remove generated logs from version control after confirming no useful data is present.
+- [ ] Remove temporary Bokeh and image HTML outputs from version control.
+- [ ] Remove duplicate notebook checkpoints from version control.
+- [ ] Normalize file and directory names that contain spaces once imports and references are stable.
+
+## Open Decisions
+
+- [ ] Choose final package name: keep `collatz` or use a more specific project name.
+- [ ] Choose whether notebooks should remain first-class research artifacts or become examples only.
+- [ ] Choose how much backward compatibility to preserve for old notebooks.
+- [ ] Choose whether optional math dependencies such as `gmpy2`, `sympy`, `scipy`, and `z3` should be installed by default or in extras.
+- [ ] Choose whether this repo should contain only Collatz work or also adjacent utilities like GPT conversion.

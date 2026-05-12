@@ -3,27 +3,42 @@
 
 # Jupyter stuff
 .ipynb_checkpoints/
+**/.ipynb_checkpoints/
 
-# don't store data
-notebooks/data/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
 
 # mac stuff
+.DS_Store
 *.DS_Store
 
-# Ignore the pycache directory
-__pycache__/
-
-# Ignore log files
+# Logs and generated output
 *.log
+output.log
+error.log
+notebooks/bokeh_plots/
+notebooks/data_images/
+*.tmp
+*.temp
 
-# Ignore json files
-*.json
-
-# Ignore the db file if you have one
+# Local data and databases
+notebooks/data/
 *.db
 
-# Ignore all .pyc files (compiled python files)
-*.pyc
-
-# Ingnore all .vscode files
+# Local editor settings
 .vscode/
+settings.json
