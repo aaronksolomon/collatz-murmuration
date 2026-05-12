@@ -142,7 +142,7 @@ class Ctree():
         self._default_inverse_map = inv_collatz_map(3, 1)
         max_depth = 0
         _filter = self._default_test
-        inverse_map = self._default_inverse_map  # Default to 3x+1 inverse
+        m, k = kwargs.get('mk_pair', (3, 1))
 
         if args:
             root_val = args[0]
@@ -164,6 +164,9 @@ class Ctree():
 
             if 'mk_pair' in kwargs:
                 m, k  = kwargs['mk_pair']
+
+            if _filter is None:
+                _filter = self._default_test
 
             if max_depth == 0:
                 max_depth = self._DEFAULT_DEPTH
@@ -440,7 +443,7 @@ class Ctree():
         if iterator not in valid_iterators:
             raise ValueError(f"Invalid iterator. Valid values are {valid_iterators}.")
 
-        traversal = iterator(self.root, _filter=_filter, stop=stop, maxlevel=maxlevel)
+        traversal = iterator(self.root, filter_=_filter, stop=stop, maxlevel=maxlevel)
 
         node_list = traversal
           

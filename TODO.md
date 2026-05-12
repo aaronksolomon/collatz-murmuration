@@ -10,6 +10,8 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [ ] Triage pre-existing tracked edits in `collatz_pkg/src/collatz` before rewriting those modules.
 - [ ] Triage pre-existing modified notebooks before stripping outputs, moving notebooks, or rewriting imports.
 - [ ] Triage untracked references, docs, PDFs, and notebooks before adding ignore rules that would hide them.
+- [x] Preserve the old `v2.0` operational notebook/code state under `archive/version-2.0-snapshot/`.
+- [ ] Review `archive/version-2.0-snapshot/` for research results, examples, and tests to port into current modules/docs.
 - [x] Add repo-local `AGENTS.md` with concise project rules for future agent work.
 - [x] Update `.gitignore` for generated artifacts, notebook checkpoints, logs, temporary HTML, build output, and egg metadata.
 - [x] Keep PDFs local and untracked because they may be copyrighted.
@@ -43,6 +45,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [x] Add tests for `collatz_function`, `inv_collatz_map`, `generate_iterates`, and cycle detection.
 - [x] Add tests for parity sequence helpers and binary sequence conversion helpers.
 - [ ] Add smoke/regression tests for stable coset transforms before rewriting coset internals.
+- [x] Add regression tests for `PowerCosetSymbolic`, generalized `Ctree`, and `inv_collatz_map`-backed tree construction.
 - [ ] Convert useful notebook test cells into pytest tests instead of keeping assertions only in notebooks.
 - [ ] Mark heavyweight optional dependency tests explicitly so the default suite stays fast.
 
