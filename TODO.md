@@ -69,6 +69,8 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 
 - [ ] Strip notebook outputs and execution counts unless output is intentionally part of documentation.
 - [ ] Add a short purpose markdown cell to each retained active notebook.
+- [ ] Add a standard header markdown cell to each retained notebook explaining what it does, why it exists, key inputs, key outputs, and current status.
+- [ ] Link each retained notebook to related package modules, tests, and standalone docs where available.
 - [ ] Replace copied helper functions in notebooks with imports from `src/collatz`.
 - [ ] Keep active notebooks concise: setup, experiment, result, and next question.
 - [ ] Move old exploratory notebooks to `notebooks/archive/` after useful code and tests are extracted.
@@ -78,6 +80,9 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 
 - [x] Rewrite `README.md` around the new setup, test workflow, notebook workflow, and repository map.
 - [ ] Document the difference between library code, experiments, references, generated artifacts, and archived material.
+- [ ] Create standalone markdown docs in `docs/` explaining the main code modules and how they fit together.
+- [ ] Create standalone markdown docs in `docs/` summarizing major research threads, results, conjectures, and open questions.
+- [ ] Create notebook companion docs in `docs/` for important notebook groups such as sequence parity, parity ratios, symbolic cosets, cycles, trees, and partition layers.
 - [ ] Move GPT/math conversations into a consistent `docs/notes/` or `docs/archive/` structure.
 - [x] Add a short development workflow section with the standard `uv` commands.
 - [x] Add a testing section that explains default tests and focused lint checks.
