@@ -6,23 +6,24 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 
 - [ ] Preserve current uncommitted work before any large reorganization.
 - [ ] Review the existing dirty worktree and decide what should be committed, archived, or folded into the migration.
-- [ ] Make an early planning/scaffold commit that excludes pre-existing exploratory changes.
+- [x] Make an early planning/scaffold commit that excludes pre-existing exploratory changes.
 - [ ] Triage pre-existing tracked edits in `collatz_pkg/src/collatz` before rewriting those modules.
 - [ ] Triage pre-existing modified notebooks before stripping outputs, moving notebooks, or rewriting imports.
 - [ ] Triage untracked references, docs, PDFs, and notebooks before adding ignore rules that would hide them.
-- [ ] Add repo-local `AGENTS.md` with concise project rules for future agent work.
-- [ ] Update `.gitignore` for generated artifacts, notebook checkpoints, logs, temporary HTML, build output, and egg metadata.
+- [x] Add repo-local `AGENTS.md` with concise project rules for future agent work.
+- [x] Update `.gitignore` for generated artifacts, notebook checkpoints, logs, temporary HTML, build output, and egg metadata.
 - [ ] Decide whether the checked-in PDFs are source references to keep under `docs/references/` or local artifacts to ignore.
 
 ## Priority: P0 uv Project Foundation
 
-- [ ] Replace root `requirements.txt` and `collatz_pkg/setup.py` with a root `pyproject.toml`.
-- [ ] Use a simple `uv` workflow with `uv sync --dev`, `uv run pytest`, `uv run ruff check .`, and `uv run ruff format .`.
-- [ ] Pin Python to `>=3.12,<3.13`.
+- [x] Add a root `pyproject.toml` while temporarily pointing at the existing `collatz_pkg/src` layout.
+- [x] Use a simple `uv` workflow with `uv sync --dev`, `uv run pytest`, `uv run ruff check .`, and `uv run ruff format .`.
+- [x] Pin Python to `>=3.12,<3.13`.
 - [ ] Add runtime dependencies only where they are actually needed.
 - [ ] Move notebook-heavy and visualization dependencies into optional groups.
-- [ ] Add development dependencies for `pytest`, `ruff`, `mypy`, `ipykernel`, `nbformat`, and `nbclient`.
-- [ ] Generate and commit `uv.lock` after dependency choices settle.
+- [x] Add development dependencies for `pytest`, `ruff`, `mypy`, `ipykernel`, `nbformat`, and `nbclient`.
+- [ ] Replace root `requirements.txt` and `collatz_pkg/setup.py` after the package move is complete.
+- [ ] Commit `uv.lock` once the first test-suite commit is ready.
 
 ## Priority: P0 Package Layout
 
@@ -34,10 +35,10 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 
 ## Priority: P0 Initial Test Suite
 
-- [ ] Create a root `tests/` directory.
-- [ ] Add focused tests for `math_utils` parity, division, base conversion, logs, and factorization behavior.
-- [ ] Add tests for `collatz_function`, `inv_collatz_map`, `generate_iterates`, and cycle detection.
-- [ ] Add tests for parity sequence helpers and binary sequence conversion helpers.
+- [x] Create a root `tests/` directory.
+- [x] Add focused tests for `math_utils` parity, division, base conversion, logs, and factorization behavior.
+- [x] Add tests for `collatz_function`, `inv_collatz_map`, `generate_iterates`, and cycle detection.
+- [x] Add tests for parity sequence helpers and binary sequence conversion helpers.
 - [ ] Add smoke/regression tests for stable coset transforms before rewriting coset internals.
 - [ ] Convert useful notebook test cells into pytest tests instead of keeping assertions only in notebooks.
 - [ ] Mark heavyweight optional dependency tests explicitly so the default suite stays fast.
@@ -78,6 +79,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [ ] Move GPT/math conversations into a consistent `docs/notes/` or `docs/archive/` structure.
 - [ ] Add a short development workflow section with the standard `uv` commands.
 - [ ] Add a testing section that explains default tests, optional tests, and notebook smoke tests.
+- [ ] Document the lightweight single-contributor direct-to-main workflow.
 
 ## Priority: P2 Tooling
 

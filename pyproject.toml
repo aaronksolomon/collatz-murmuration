@@ -10,6 +10,8 @@ authors = [
 ]
 dependencies = [
     "anytree>=2.9",
+    "ipython>=8.0",
+    "matplotlib>=3.8",
     "numpy>=1.26",
     "rich>=13.6",
     "sympy>=1.12",
@@ -25,7 +27,6 @@ math = [
 ]
 notebooks = [
     "ipykernel>=6.29",
-    "ipython>=8.0",
     "jupyter>=1.0",
     "nbclient>=0.10",
     "nbformat>=5.10",
@@ -33,7 +34,6 @@ notebooks = [
 viz = [
     "bokeh>=3.0",
     "flask>=3.0",
-    "matplotlib>=3.8",
     "networkx>=3.1",
     "pillow>=10.0",
     "plotly>=5.17",

@@ -28,6 +28,8 @@ Project guidance for code agents working in this repository.
 
 ## Workflow
 
+- This is a single-contributor research project.
+- Use a lightweight direct-to-main convention; no release process or PR ceremony is required unless the user asks.
 - Default commands:
 
 ```bash
