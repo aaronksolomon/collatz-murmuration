@@ -56,7 +56,9 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 
 ## Priority: P1 Notebook Inventory
 
-- [ ] Generate an inventory of all notebooks with path, purpose, imports, output status, and candidate migration status.
+- [x] Add a read-only notebook inventory tool with imports, outputs, size, and candidate migration status.
+- [ ] Generate and review a committed notebook inventory report.
+- [ ] Add notebook purpose metadata after manual review.
 - [ ] Categorize notebooks as `active`, `converted`, `archive`, or `remove`.
 - [ ] Identify duplicated experiments across parity ratio, sequence parity, symbolic coset, partition layer, and cycle notebooks.
 - [ ] Identify notebooks that depend on stale imports such as `collatz.output` or `collatz.plot`.
@@ -83,7 +85,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 
 ## Priority: P2 Tooling
 
-- [ ] Add `tools/notebook_inventory.py` to summarize notebook metadata and migration status.
+- [x] Add `tools/notebook_inventory.py` to summarize notebook metadata and migration status.
 - [ ] Add `tools/clean_notebooks.py` for output stripping and reproducibility cleanup.
 - [ ] Add a small Makefile or task runner only if it remains simpler than direct `uv` commands.
 - [ ] Consider pre-commit later, after the initial reorganization is stable.
