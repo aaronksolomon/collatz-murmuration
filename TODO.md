@@ -76,12 +76,12 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 
 ## Priority: P1 Documentation
 
-- [ ] Rewrite `README.md` around the new setup, test workflow, notebook workflow, and repository map.
+- [x] Rewrite `README.md` around the new setup, test workflow, notebook workflow, and repository map.
 - [ ] Document the difference between library code, experiments, references, generated artifacts, and archived material.
 - [ ] Move GPT/math conversations into a consistent `docs/notes/` or `docs/archive/` structure.
-- [ ] Add a short development workflow section with the standard `uv` commands.
-- [ ] Add a testing section that explains default tests, optional tests, and notebook smoke tests.
-- [ ] Document the lightweight single-contributor direct-to-main workflow.
+- [x] Add a short development workflow section with the standard `uv` commands.
+- [x] Add a testing section that explains default tests and focused lint checks.
+- [x] Document the lightweight single-contributor direct-to-main workflow.
 
 ## Priority: P2 Tooling
 
