@@ -48,6 +48,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [ ] Add smoke/regression tests for stable coset transforms before rewriting coset internals.
 - [x] Add regression tests for `PowerCosetSymbolic`, generalized `Ctree`, and `inv_collatz_map`-backed tree construction.
 - [ ] Convert useful notebook test cells into pytest tests instead of keeping assertions only in notebooks.
+- [x] Convert stable cycle notebook formulas for parity-vector affine maps, denominators, numerators, AB block construction, and reverse residual sums into pytest-covered package code.
 - [ ] Mark heavyweight optional dependency tests explicitly so the default suite stays fast.
 
 ## Priority: P1 Core Rewrite
@@ -66,6 +67,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [x] Add a read-only notebook inventory tool with imports, outputs, size, and candidate migration status.
 - [ ] Generate and review a committed notebook inventory report.
 - [ ] Add notebook purpose metadata after manual review.
+- [x] Add standard purpose/status headers to retained cycle notebooks.
 - [ ] Categorize notebooks as `active`, `converted`, `archive`, or `remove`.
 - [ ] Identify duplicated experiments across parity ratio, sequence parity, symbolic coset, partition layer, and cycle notebooks.
 - [ ] Identify notebooks that depend on stale imports such as `collatz.output` or `collatz.plot`.
@@ -78,6 +80,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [ ] Add a short purpose markdown cell to each retained active notebook.
 - [ ] Add a standard header markdown cell to each retained notebook explaining what it does, why it exists, key inputs, key outputs, and current status.
 - [ ] Link each retained notebook to related package modules, tests, and standalone docs where available.
+- [x] Link cycle notebooks to `collatz.cycles`, `tests/test_cycles.py`, and cycle research documentation.
 - [ ] Replace copied helper functions in notebooks with imports from `src/collatz`.
 - [ ] Keep active notebooks concise: setup, experiment, result, and next question.
 - [ ] Move old exploratory notebooks to `notebooks/archive/` after useful code and tests are extracted.
@@ -90,6 +93,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [ ] Create standalone markdown docs in `docs/` explaining the main code modules and how they fit together.
 - [ ] Create standalone markdown docs in `docs/` summarizing major research threads, results, conjectures, and open questions.
 - [ ] Create notebook companion docs in `docs/` for important notebook groups such as sequence parity, parity ratios, symbolic cosets, cycles, trees, and partition layers.
+- [x] Create a cycle companion note in `docs/research/cycles.md` covering active notebooks, tested routines, and current cycle-length framing.
 - [ ] Move GPT/math conversations into a consistent `docs/notes/` or `docs/archive/` structure.
 - [x] Add a short development workflow section with the standard `uv` commands.
 - [x] Add a testing section that explains default tests and focused lint checks.
