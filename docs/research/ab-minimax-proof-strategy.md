@@ -259,6 +259,181 @@ cycle lower-bound application.
 The approximate theorem may be enough to extend the numerical observation into
 a rigorous cycle exclusion range.
 
+## Programmatic Rho Directions
+
+The rho function may be the right object for turning the AB observation into a
+local or constructive proof. Informally, rho is the numerator contribution
+coming from a parity vector. If the denominator is fixed by `(n,u)`, then
+understanding how rho changes under local changes to the bit pattern should
+explain how cycle coordinates move.
+
+The basic experiment should start with the AB candidate and measure what
+happens when we perturb it.
+
+## Rho Experiment 1: Single-Bit Flips
+
+For a fixed `(n,u)`, take the AB vector `b_AB`.
+
+Single-bit flips do not preserve `u`, so they answer a slightly different
+question:
+
+```text
+what is the directional effect of changing a local parity bit on rho and on the
+coordinate minimum?
+```
+
+Programmatically:
+
+- compute all cyclic coordinate rho values for `b_AB`;
+- flip one bit at a time;
+- recompute the rho vector and solved cycle coordinates;
+- record the change in `min_i x_i`, the changed coordinate locations, and the
+  changed rho terms;
+- classify flips by local context, such as `010 -> 000`, `010 -> 011`,
+  `110 -> 100`, or `110 -> 111`.
+
+This may reveal which local patterns are "stable" in the AB construction and
+which perturbations immediately lower some coordinate.
+
+## Rho Experiment 2: Swap Flips Preserving `u`
+
+The more important experiment preserves the odd-step count. Replace a `1` by
+`0` and a `0` by `1`:
+
+```text
+b_i = 1, b_j = 0  ->  b_i = 0, b_j = 1.
+```
+
+This keeps `(n,u)` fixed, so the denominator remains unchanged. Any change in
+the cycle coordinates is therefore a numerator/rho effect.
+
+Programmatically:
+
+- start from `b_AB`;
+- enumerate all `1 -> 0` and `0 -> 1` swaps for small `n`;
+- compute
+
+```math
+\Delta \rho_k = \rho_k(b') - \rho_k(b_{AB})
+```
+
+for every cyclic coordinate `k`;
+- identify whether every nontrivial swap creates at least one coordinate with
+  `rho_k(b') < min_rho_AB`;
+- group swaps by distance moved and by local AB block context.
+
+Candidate lemma:
+
+```text
+Every swap away from the balanced AB word creates some cyclic starting position
+whose rho numerator is below the AB minimum rho numerator.
+```
+
+If true, this is nearly the desired max-min proof.
+
+## Rho Experiment 3: Local Block Moves
+
+Instead of arbitrary bit swaps, compare AB block words. Move one `B` block
+through nearby `A` blocks:
+
+```text
+... B A A ...  ->  ... A B A ...
+... A B A ...  ->  ... A A B ...
+```
+
+This preserves both length and odd count because `A=10` and `B=110` are fixed
+blocks.
+
+Programmatically:
+
+- represent the candidate as a cyclic word over `{A,B}`;
+- compute the expanded bit vector;
+- move a `B` block one position left or right;
+- compare the rho vector before and after the move;
+- search for monotonicity as `B` blocks become more evenly distributed.
+
+This is likely cleaner than raw bit flips because it respects the AB model.
+
+Candidate local exchange lemma:
+
+```text
+If two adjacent gaps between B blocks differ by more than one, moving a B from
+the smaller gap toward the larger gap cannot decrease the minimum rho value.
+```
+
+Equivalently, an imbalance-reducing exchange should move the sequence toward
+the AB-balanced word while weakly improving the minimum coordinate.
+
+## Rho Experiment 4: Small Pattern Catalogue
+
+Small patterns should be studied exhaustively before trying to prove the global
+statement. Build a catalogue for all cyclic binary patterns up to a modest
+length, grouped by `(n,u)` and by local motif.
+
+For each pattern record:
+
+- parity vector;
+- AB block parse if one exists;
+- cyclic rho vector;
+- coordinate vector from the sparse linear solve;
+- `min_rho`, `argmin_rho`, `min_x`, and `argmin_x`;
+- local motifs around the minimizing coordinate;
+- distance from the balanced AB word.
+
+Useful questions:
+
+- Does the minimizing coordinate always sit near the largest gap or strongest
+  imbalance?
+- Do all non-AB winners fail only because they are rotations/repetitions of an
+  AB word?
+- Are there ties, and if so are they explained by cyclic symmetry or repeated
+  subwords?
+- Is the AB word a strict local maximum under all `u`-preserving swaps, or only
+  a global upper-bound witness?
+
+## Rho Experiment 5: Symbolic Delta Formulas
+
+For a swap or block move, derive the exact change in rho. If a `1` moves from
+position `i` to position `j`, then the affected terms should be expressible as
+a finite sum of powers of `2` and `3`.
+
+Target calculation:
+
+```math
+\Delta \rho_k =
+\sum_{\ell \in S(k,i,j)} \pm 2^{a_\ell}3^{c_\ell}.
+```
+
+The goal is to factor this into a sign-controlled expression. A useful outcome
+would be an inequality such as:
+
+```text
+moving an odd step from an overfull region into an underfull region increases
+the smallest affected rho value, while the reverse move decreases some rho
+value.
+```
+
+This is where the older rho notebooks may help, because they already isolate
+minimum and maximum residual behavior:
+
+```text
+r_min_f(u) = 3^u - 2^u
+r_max_f(n,u) = r_min_f(u) * 2^(n-u)
+```
+
+## Programmatic Deliverables
+
+- Add a pure `rho_vector(parity_vector)` helper that returns all cyclic rho
+  numerators, with tests against `cycle_value` and sparse solves.
+- Add `single_bit_flip_table(...)` for exploratory notebooks.
+- Add `swap_flip_table(...)` for fixed `(n,u)` comparisons.
+- Add `ab_block_move_table(...)` for local exchange experiments over `{A,B}`
+  words.
+- Add a small exhaustive report for all feasible `(n,u)` up to a chosen bound,
+  marking whether AB is a local maximum, global maximum, or tied maximum.
+- Use the report to identify the exact local lemma that has no small
+  counterexamples.
+
 ## Immediate Work Items
 
 - Extract the brute-force max-min checker from `sparse_cycle.ipynb` into tested
