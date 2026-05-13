@@ -7,7 +7,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [ ] Preserve current uncommitted work before any large reorganization.
 - [ ] Review the existing dirty worktree and decide what should be committed, archived, or folded into the migration.
 - [x] Make an early planning/scaffold commit that excludes pre-existing exploratory changes.
-- [ ] Triage pre-existing tracked edits in `collatz_pkg/src/collatz` before rewriting those modules.
+- [x] Triage pre-existing tracked edits in package modules before rewriting those modules.
 - [x] Promote operational `v2.0` versions of differing active research notebooks into `notebooks/`.
 - [ ] Triage remaining active notebooks before stripping outputs, moving notebooks, or rewriting imports.
 - [ ] Triage untracked references, docs, PDFs, and notebooks before adding ignore rules that would hide them.
@@ -22,19 +22,19 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 
 ## Priority: P0 uv Project Foundation
 
-- [x] Add a root `pyproject.toml` while temporarily pointing at the existing `collatz_pkg/src` layout.
-- [x] Use a simple `uv` workflow with `uv sync --dev`, `uv run pytest`, `uv run ruff check .`, and `uv run ruff format .`.
+- [x] Add a root `pyproject.toml`.
+- [x] Use a simple `uv` workflow with `uv sync --dev`, `uv run pytest`, and focused `uv run ruff` checks for modernized files.
 - [x] Pin Python to `>=3.12,<3.13`.
 - [ ] Add runtime dependencies only where they are actually needed.
 - [ ] Move notebook-heavy and visualization dependencies into optional groups.
 - [x] Add development dependencies for `pytest`, `ruff`, `mypy`, `ipykernel`, `nbformat`, and `nbclient`.
-- [ ] Replace root `requirements.txt` and `collatz_pkg/setup.py` after the package move is complete.
+- [x] Replace root `requirements.txt` and old package-local `setup.py` with root uv project metadata.
 - [ ] Commit `uv.lock` once the first test-suite commit is ready.
 
 ## Priority: P0 Package Layout
 
-- [ ] Move `collatz_pkg/src/collatz` to root `src/collatz`.
-- [ ] Remove duplicate package metadata and stale `.egg-info` directories.
+- [x] Move package code to root `collatz`.
+- [x] Remove duplicate package metadata and stale `.egg-info` directories.
 - [ ] Keep temporary import compatibility only where needed to avoid breaking active notebooks during migration.
 - [ ] Establish clear module boundaries for core maps, sequence utilities, parity utilities, cosets, trees, plotting, display, and IO.
 - [ ] Keep pure math modules independent of IPython, Bokeh, Matplotlib, Rich, and notebook runtime behavior.
@@ -81,7 +81,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [ ] Add a standard header markdown cell to each retained notebook explaining what it does, why it exists, key inputs, key outputs, and current status.
 - [ ] Link each retained notebook to related package modules, tests, and standalone docs where available.
 - [x] Link cycle notebooks to `collatz.cycles`, `tests/test_cycles.py`, and cycle research documentation.
-- [ ] Replace copied helper functions in notebooks with imports from `src/collatz`.
+- [ ] Replace copied helper functions in notebooks with imports from `collatz`.
 - [ ] Keep active notebooks concise: setup, experiment, result, and next question.
 - [ ] Move old exploratory notebooks to `notebooks/archive/` after useful code and tests are extracted.
 - [ ] Keep converted notebooks as lightweight examples rather than source-of-truth implementations.
@@ -117,7 +117,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 ## Priority: P2 GPT Output Converter
 
 - [ ] Decide whether `GPTOutputConverter` belongs in this repo long term.
-- [ ] If retained, move it under `src/` or `tools/` with a small CLI and pytest coverage.
+- [ ] If retained, move it under `collatz/` or `tools/` with a small CLI and pytest coverage.
 - [ ] Replace ad hoc converter tests with real pytest tests.
 - [ ] Remove debug prints from converter CLI behavior.
 

@@ -1,5 +1,5 @@
 [project]
-name = "collatz-project"
+name = "collatz"
 version = "0.1.0"
 description = "Computational experiments and reusable tools for Collatz and generalized Collatz dynamics."
 readme = "README.md"
@@ -52,13 +52,14 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
-where = ["collatz_pkg/src"]
+where = ["."]
+include = ["collatz*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 python_files = ["test_*.py"]
 addopts = "-ra -q"
-pythonpath = ["collatz_pkg/src"]
+pythonpath = ["."]
 markers = [
     "optional: tests that require optional dependencies or heavyweight local setup",
 ]
@@ -81,7 +82,7 @@ mccabe.max-complexity = 10
 
 [tool.mypy]
 python_version = "3.12"
-mypy_path = "collatz_pkg/src"
+mypy_path = "."
 ignore_missing_imports = true
 warn_unused_configs = true
 warn_return_any = true

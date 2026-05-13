@@ -8,16 +8,13 @@ current migration plan lives in `TODO.md`.
 
 ## Current Layout
 
-- `collatz_pkg/src/collatz/`: current importable package location during migration.
+- `collatz/`: importable package.
 - `tests/`: pytest regression tests extracted from stable low-level behavior.
 - `notebooks/`: exploratory and research notebooks.
 - `tools/`: small maintenance tools for inventory and cleanup.
 - `docs/`: notes, references, and archived research material.
 - `GPTOutputConverter/`: legacy utility pending triage.
 - `GraphViewer/`: legacy visualization experiment pending triage.
-
-The target layout is a root `src/collatz/` package, but the package has not been moved yet so that
-existing notebook work can be preserved and tested first.
 
 ## Setup
 
@@ -36,13 +33,13 @@ uv run pytest
 Run focused linting for the modernized files:
 
 ```bash
-uv run ruff check tests tools
+uv run ruff check tests tools collatz/cycles.py
 ```
 
 Format modernized Python files:
 
 ```bash
-uv run ruff format tests tools
+uv run ruff format tests tools collatz/cycles.py
 ```
 
 ## Notebook Inventory

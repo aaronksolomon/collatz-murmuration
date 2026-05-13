@@ -1,7 +1,0 @@
-anytree==2.9.0
-Flask==3.0.0
-matplotlib==3.8.0
-networkx==3.1
-numpy==1.26.0
-plotly==5.17.0
-rich==13.6.0

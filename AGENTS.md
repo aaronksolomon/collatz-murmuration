@@ -11,7 +11,7 @@ Project guidance for code agents working in this repository.
 ## Project Direction
 
 - Modernize toward a simple `uv` managed Python project.
-- Prefer a root `src/` layout and root `tests/` layout.
+- Prefer a simple root `collatz/` package layout and root `tests/` layout.
 - Keep notebooks as research artifacts, not the source of truth for reusable code.
 - Move stable reusable logic into importable modules with focused tests.
 - Keep exploratory notebooks concise, reproducible, and free of copied library code.
@@ -36,8 +36,8 @@ Project guidance for code agents working in this repository.
 ```bash
 uv sync --dev
 uv run pytest
-uv run ruff check .
-uv run ruff format .
+uv run ruff check tests tools collatz/cycles.py
+uv run ruff format tests tools collatz/cycles.py
 ```
 
 - Do not move or rewrite notebooks until their reusable code and test cases have been inventoried.
