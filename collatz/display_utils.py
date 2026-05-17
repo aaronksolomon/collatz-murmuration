@@ -13,11 +13,11 @@ Created: Thursday January 18, 2024 8:48pm PST
 License: MIT (see LICENSE.txt for details)
 """
 
-#import pandas as pd
-import json
-from IPython.display import display, HTML
-from collatz.math_utils import binp
+from IPython.display import HTML, display
+
 from collatz.coll_utils import lmap
+from collatz.math_utils import binp
+
 
 def prl(elements, format_str="", font_size="10px", color="white"):
     """
@@ -138,8 +138,8 @@ def lprint(l):
 # neatly print binary data
 def bprint(*args, col=False):
     if len(args) == 0:
-        raise TypeError("bprint requires at least one argument.")        
-    if type(args[0]) == list and len(args) > 1:  
+        raise TypeError("bprint requires at least one argument.")
+    if type(args[0]) == list and len(args) > 1:
         for a in args:
             bprint(a, col=False)
     elif type(args[0]) == list and len(args) == 1:
@@ -149,9 +149,63 @@ def bprint(*args, col=False):
             print(lmap(binp, args[0]))
     elif len(args) > 1:
         l = list(args)
-        if col: 
+        if col:
             lprint(lmap(binp, l))
         else:
             print(lmap(binp, l))
     else:
         print(binp(args[0]))
+
+
+def block_gallery_frame(patterns: dict[str, str]):
+    """Return a display table for labeled `A/B` block patterns."""
+    import pandas as pd
+
+    from collatz.cycle_analysis import block_pattern_frame, is_ab_candidate
+    from collatz.cycles import a_run_lengths_between_b_blocks
+
+    rows = []
+    for label, pattern in patterns.items():
+        frame = block_pattern_frame(pattern.count("A"), pattern.count("B")).set_index("block_pattern")
+        parity = tuple(int(bit) for bit in frame.loc[pattern, "parity"])
+        is_ab = is_ab_candidate(parity)
+        rows.append({
+            "label": label,
+            "display_label": f"{label} (AB)" if is_ab else label,
+            "is_ab": is_ab,
+            "blocks": pattern,
+            "bits": frame.loc[pattern, "parity"],
+            "a_runs_between_b": a_run_lengths_between_b_blocks(pattern),
+            "min_x": frame.loc[pattern, "min_boundary_x"],
+        })
+    return pd.DataFrame(rows)
+
+
+def style_ab_rows(frame, *, flag_column: str = "is_ab"):
+    """Bold rows flagged as the AB candidate in notebook display tables."""
+    if flag_column not in frame:
+        return frame
+
+    def _row_style(row):
+        style = "font-weight: bold;" if bool(row[flag_column]) else ""
+        return [style] * len(row)
+
+    return frame.style.apply(_row_style, axis=1)
+
+
+# ── Cycle coordinate bokeh plots — re-exported from plot_utils ────────────────
+# Cycle plot functions live in collatz.plot_utils.  These re-exports keep
+# any existing imports working.
+
+from collatz.plot_utils import (  # noqa: F401, E402
+    CYCLE_AXIS_COLOR,
+    CYCLE_DARK_BG,
+    CYCLE_GAP_COLOR,
+    CYCLE_LINE_COLOR,
+    CYCLE_MAX_COLOR,
+    CYCLE_MIN_COLOR,
+    apply_cycle_dark_theme,
+    plot_cycle_profile,
+    plot_cycle_sawtooth,
+    plot_x_with_rho,
+)

@@ -689,5 +689,341 @@ def plot_rectangle(ax, x_start, x_end, y_start, y_end, color):
     ax.add_patch(rectangle)
 
 
+# ── Cycle coordinate bokeh plots ──────────────────────────────────────────────
+
+CYCLE_DARK_BG = "#070707"
+CYCLE_AXIS_COLOR = "white"
+CYCLE_LINE_COLOR = "#7ec8e3"
+CYCLE_MIN_COLOR = "#e06c75"
+CYCLE_MAX_COLOR = "#98c379"
+CYCLE_GAP_COLOR = "#e5c07b"
 
 
+def apply_cycle_dark_theme(p):
+    """Apply the standard dark background theme to a Bokeh figure."""
+    p.background_fill_color = CYCLE_DARK_BG
+    p.border_fill_color = CYCLE_DARK_BG
+    p.grid.grid_line_color = "#2a2a2a"
+    p.axis.axis_line_color = CYCLE_AXIS_COLOR
+    p.axis.major_label_text_color = CYCLE_AXIS_COLOR
+    p.axis.major_tick_line_color = CYCLE_AXIS_COLOR
+    p.axis.axis_label_text_color = CYCLE_AXIS_COLOR
+    p.title.text_color = CYCLE_AXIS_COLOR
+    p.title.text_font_size = "10pt"
+    return p
+
+
+def plot_cycle_profile(seq, *, label=None, width=800, height=260):
+    """Return a dark-themed Bokeh figure of rational cycle coordinates x_k.
+
+    Min coordinate is marked red and max green.
+    """
+    from collatz.cycles import canonical_parity_vector, cycle_coordinate_vector
+
+    b = canonical_parity_vector(seq)
+    xs = cycle_coordinate_vector(b)
+    ys = [float(x) for x in xs]
+    n = len(b)
+    min_i = ys.index(min(ys))
+    max_i = ys.index(max(ys))
+    subtitle = f"min@{min_i}  max@{max_i}"
+
+    p = figure_b(
+        title=f"{label or ''.join(str(x) for x in b)}  |  {subtitle}",
+        x_axis_label="cyclic coordinate index",
+        y_axis_label="x_k(b)",
+        width=width, height=height, tools="pan,wheel_zoom,reset",
+    )
+    apply_cycle_dark_theme(p)
+    p.line(list(range(n)), ys, line_width=1.5, color=CYCLE_LINE_COLOR)
+    p.scatter([min_i], [ys[min_i]], size=10, color=CYCLE_MIN_COLOR, legend_label="min")
+    p.scatter([max_i], [ys[max_i]], size=10, color=CYCLE_MAX_COLOR, legend_label="max")
+    _place_legend_right(p)
+    return p
+
+
+def plot_x_with_rho(seq, *, label=None, width=700, height=260):
+    """Return a Bokeh figure of x_k with rho_k in the hover tool.
+
+    Integer coordinates are marked with gold diamonds.
+    """
+    from bokeh.models import ColumnDataSource, HoverTool
+
+    from collatz.cycles import (
+        canonical_parity_vector, cycle_coordinate_vector,
+        cyclic_denominator, rho_vector,
+    )
+
+    b = canonical_parity_vector(seq)
+    D = cyclic_denominator(b)
+    rhos = list(rho_vector(b))
+    xs_frac = cycle_coordinate_vector(b)
+    xs_float = [float(x) for x in xs_frac]
+    n = len(b)
+    min_i = xs_float.index(min(xs_float))
+    max_i = xs_float.index(max(xs_float))
+    is_integer = [x.denominator == 1 for x in xs_frac]
+
+    source = ColumnDataSource(dict(
+        k=list(range(n)), x_float=xs_float,
+        x_label=[str(x) for x in xs_frac], rho=rhos,
+        is_int=["yes" if v else "no" for v in is_integer],
+    ))
+    p = figure_b(
+        title=f"{label or ''.join(str(x) for x in b)}  |  D={D}",
+        x_axis_label="k (cyclic position)", y_axis_label="x_k = ρ_k / D",
+        width=width, height=height, tools="pan,wheel_zoom,reset",
+    )
+    apply_cycle_dark_theme(p)
+    p.add_tools(HoverTool(tooltips=[
+        ("k", "@k"), ("ρ_k", "@rho"), ("x_k", "@x_label"), ("integer?", "@is_int"),
+    ]))
+    p.line("k", "x_float", source=source, line_width=1.5, color=CYCLE_LINE_COLOR)
+    p.scatter("k", "x_float", source=source, size=7, color=CYCLE_LINE_COLOR, alpha=0.7)
+    p.scatter([min_i], [xs_float[min_i]], size=12, color=CYCLE_MIN_COLOR, legend_label="min x")
+    p.scatter([max_i], [xs_float[max_i]], size=12, color=CYCLE_MAX_COLOR, legend_label="max x")
+    int_ks = [i for i, v in enumerate(is_integer) if v]
+    if int_ks:
+        p.scatter(int_ks, [xs_float[i] for i in int_ks],
+                  size=14, color="gold", marker="diamond", legend_label="integer x")
+    _place_legend_right(p)
+    return p
+
+
+def plot_cycle_sawtooth(b_ab, b_swapped=None, *, label_ab="AB word", label_sw="Swapped",
+                        width=700, height=220):
+    """Gridplot comparing the AB word sawtooth profile with an optional swapped word.
+
+    Consecutive-zero positions in the swapped word are marked with triangles.
+    """
+    from fractions import Fraction
+
+    from collatz.cycles import cyclic_denominator, rho_vector
+
+    def _panel(b, label):
+        n = len(b)
+        D = cyclic_denominator(b)
+        xs = [float(Fraction(r, D)) for r in rho_vector(b)]
+        ki_min = min(range(n), key=lambda k: xs[k])
+        ki_max = max(range(n), key=lambda k: xs[k])
+        gap_ks = [k for k in range(n) if b[k] == 0 and b[(k + 1) % n] == 0]
+        p = figure_b(title=label, x_axis_label="rotation k", y_axis_label="x_k",
+                     width=width, height=height)
+        apply_cycle_dark_theme(p)
+        p.line(list(range(n)), xs, color=CYCLE_LINE_COLOR, line_width=1.5)
+        p.scatter([ki_min], [xs[ki_min]], color=CYCLE_MIN_COLOR, size=10,
+                  legend_label=f"min={xs[ki_min]:.3f}")
+        p.scatter([ki_max], [xs[ki_max]], color=CYCLE_MAX_COLOR, size=10,
+                  legend_label=f"max={xs[ki_max]:.3f}")
+        if gap_ks:
+            p.scatter(gap_ks, [xs[k] for k in gap_ks], color=CYCLE_GAP_COLOR,
+                      size=9, marker="triangle", legend_label="00-gap")
+        _place_legend_right(p)
+        return p
+
+    panels = [_panel(b_ab, label_ab)]
+    if b_swapped is not None:
+        panels.append(_panel(b_swapped, label_sw))
+    return gridplot([[p] for p in panels], merge_tools=False)
+
+
+
+CYCLE_SERIES_DASHES = ["solid", "dashed", "dotted", "dotdash", "dashdot"]
+
+
+def cycle_series_colors(count):
+    """Return colorblind-friendlier ordered colors for multi-series cycle plots."""
+    if count <= 1:
+        return [Cividis256[180]]
+    indices = [round(35 + i * 185 / (count - 1)) for i in range(count)]
+    return [adjust_brightness(Cividis256[index], min_brightness=0.55) for index in indices]
+
+
+def _place_legend_right(p):
+    """Move a Bokeh legend out of the data area to the right."""
+    if p.legend:
+        legend = p.legend[0]
+        legend.label_text_color = CYCLE_AXIS_COLOR
+        legend.background_fill_color = CYCLE_DARK_BG
+        legend.border_line_color = "#444"
+        legend.location = "top_left"
+        p.add_layout(legend, "right")
+    return p
+
+
+def plot_profile_overlays(
+    words,
+    *,
+    orientation,
+    title,
+    width=1050,
+    height=420,
+    highlight_labels=None,
+):
+    """Show Bokeh cycle-coordinate overlays for named words."""
+    from collatz.cycle_analysis import distinguished_rotations
+    from collatz.cycles import cycle_coordinate_vector
+
+    p = figure_b(title=title, x_axis_label="cyclic step", y_axis_label="x coordinate", width=width, height=height)
+    apply_cycle_dark_theme(p)
+    colors = cycle_series_colors(len(words))
+    highlight_labels = set(highlight_labels or [])
+    for index, (label, word) in enumerate(words.items()):
+        rotated = distinguished_rotations(word)[orientation]
+        values = [float(x) for x in cycle_coordinate_vector(rotated)]
+        xs = list(range(len(values)))
+        is_highlight = label in highlight_labels
+        p.line(
+            xs,
+            values,
+            line_width=4 if is_highlight else 2,
+            color="#f5c04a" if is_highlight else colors[index],
+            line_dash="solid" if is_highlight else CYCLE_SERIES_DASHES[index % len(CYCLE_SERIES_DASHES)],
+            legend_label=f"{label} (winner)" if is_highlight else label,
+        )
+        p.scatter(xs, values, size=7 if is_highlight else 5, color="#f5c04a" if is_highlight else colors[index], alpha=0.9 if is_highlight else 0.8)
+    _place_legend_right(p)
+    show_b(p)
+    return p
+
+
+def plot_boundary_sequences(words, *, width=560, height=380):
+    """Show Bokeh rho traces at `01` and `10` boundaries."""
+    from collatz.cycle_analysis import boundary_height_frame
+
+    colors = cycle_series_colors(len(words))
+    panels = []
+    for boundary, title in [("01", "rho at 01 boundaries"), ("10", "rho at 10 boundaries")]:
+        p = figure_b(title=title, x_axis_label="boundary order", y_axis_label="rho", width=width, height=height)
+        apply_cycle_dark_theme(p)
+        for index, (label, word) in enumerate(words.items()):
+            frame = boundary_height_frame(word)
+            subset = frame[frame["boundary"] == boundary].reset_index(drop=True)
+            xs = list(subset.index)
+            ys = list(subset["rho"])
+            p.line(xs, ys, line_width=2, color=colors[index], line_dash=CYCLE_SERIES_DASHES[index % len(CYCLE_SERIES_DASHES)], legend_label=label)
+            p.scatter(xs, ys, size=5, color=colors[index], alpha=0.8)
+        _place_legend_right(p)
+        panels.append(p)
+    grid = gridplot([panels], merge_tools=False)
+    show_b(grid)
+    return grid
+
+
+def plot_block_bit_gallery(patterns, frame, *, width=950, height=360):
+    """Render labeled `A/B` parity words as a Bokeh binary grid."""
+    indexed = frame.set_index("label")
+    labels = list(patterns)
+    words = [indexed.loc[label, "bits"] for label in labels]
+    x_values, y_values, colors = [], [], []
+    for row, word in enumerate(words):
+        for column, bit in enumerate(word):
+            x_values.append(column + 0.5)
+            y_values.append(row + 0.5)
+            colors.append("#d9d9d9" if bit == "1" else "#111111")
+    p = figure_b(title="Medium-size A/B parity words", width=width, height=height, x_axis_location="above")
+    apply_cycle_dark_theme(p)
+    p.rect(x=x_values, y=y_values, width=1, height=1, color=colors, line_color="#333333")
+    p.y_range.start = len(labels)
+    p.y_range.end = 0
+    p.yaxis.ticker = [index + 0.5 for index in range(len(labels))]
+    p.yaxis.major_label_overrides = {
+        index + 0.5: f"{indexed.loc[label, 'display_label'] if 'display_label' in indexed else label}: {patterns[label]}"
+        for index, label in enumerate(labels)
+    }
+    p.grid.grid_line_color = None
+    p.xaxis.axis_label = "bit index"
+    show_b(p)
+    return p
+
+
+def plot_gallery_profiles(patterns, frame, orientation, *, highlight_labels=None, width=1900, height=760):
+    """Show Bokeh gallery overlays from a shared display frame."""
+    indexed = frame.set_index("label")
+    words = {
+        (indexed.loc[label, "display_label"] if "display_label" in indexed else label): tuple(
+            map(int, indexed.loc[label, "bits"])
+        )
+        for label in patterns
+    }
+    highlighted = [
+        indexed.loc[label, "display_label"] if "display_label" in indexed else label
+        for label in (highlight_labels or [])
+    ]
+    return plot_profile_overlays(
+        words,
+        orientation=orientation,
+        title=f"Medium-size A/B profiles, {orientation.replace('_', ' ')}",
+        width=width,
+        height=height,
+        highlight_labels=highlighted,
+    )
+
+
+def plot_class_scatter(frame, *, x, y, title, x_label, y_label, class_colors=None, width=900, height=420):
+    """Show a dark-themed Bokeh scatter grouped by `class`."""
+    p = figure_b(title=title, x_axis_label=x_label, y_axis_label=y_label, width=width, height=height)
+    apply_cycle_dark_theme(p)
+    classes = list(frame["class"].drop_duplicates())
+    fallback_colors = cycle_series_colors(len(classes))
+    for index, cls in enumerate(classes):
+        subset = frame[frame["class"] == cls]
+        color = class_colors.get(cls, fallback_colors[index]) if class_colors else fallback_colors[index]
+        p.scatter(subset[x], subset[y], size=8, alpha=0.8, color=color, legend_label=cls)
+    _place_legend_right(p)
+    show_b(p)
+    return p
+
+
+def plot_dual_sequence_panels(series, *, left_title, right_title, left_label, right_label, width=780, height=545):
+    """Show paired Bokeh line panels from named `(left, right)` sequences."""
+    colors = cycle_series_colors(len(series))
+    panels = []
+    for panel_index, (title, axis_label) in enumerate([(left_title, left_label), (right_title, right_label)]):
+        p = figure_b(title=title, x_axis_label="index", y_axis_label=axis_label, width=width, height=height)
+        apply_cycle_dark_theme(p)
+        for index, (label, pair) in enumerate(series.items()):
+            values = pair[panel_index]
+            xs = list(range(len(values)))
+            p.line(xs, values, line_width=2, color=colors[index], line_dash=CYCLE_SERIES_DASHES[index % len(CYCLE_SERIES_DASHES)], legend_label=label)
+            p.scatter(xs, values, size=5, color=colors[index], alpha=0.8)
+        _place_legend_right(p)
+        panels.append(p)
+    grid = gridplot([panels], merge_tools=False)
+    show_b(grid)
+    return grid
+
+
+def plot_group_scatter(frame, *, group_cols, x, y, title, x_label, y_label, width=900, height=420):
+    """Show a scatter with one series per grouped row family."""
+    groups = list(frame.groupby(group_cols))
+    colors = cycle_series_colors(len(groups))
+    p = figure_b(title=title, x_axis_label=x_label, y_axis_label=y_label, width=width, height=height)
+    apply_cycle_dark_theme(p)
+    for index, (key, subset) in enumerate(groups):
+        key_tuple = key if isinstance(key, tuple) else (key,)
+        label = ", ".join(f"{col}={value}" for col, value in zip(group_cols, key_tuple, strict=True))
+        p.scatter([float(value) for value in subset[x]], subset[y], size=8, color=colors[index], legend_label=label)
+    _place_legend_right(p)
+    show_b(p)
+    return p
+
+
+def plot_row_minimax(frame, *, width=900, height=420):
+    """Show small-row minimax values on a log scale."""
+    values = [float(value) for value in frame["M_x"]]
+    p = figure_b(
+        title="Small-row minimax values in the positive-denominator regime",
+        x_axis_label="n",
+        y_axis_label="M(n,u)",
+        y_axis_type="log",
+        width=width,
+        height=height,
+    )
+    apply_cycle_dark_theme(p)
+    color = cycle_series_colors(1)[0]
+    p.line(frame["n"], values, line_width=2, color=color, legend_label="row minimax M(n,u)")
+    p.scatter(frame["n"], values, size=7, color=color)
+    _place_legend_right(p)
+    show_b(p)
+    return p
