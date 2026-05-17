@@ -92,7 +92,7 @@ Then the cycle equations become
 A_b x = b,
 ```
 
-where
+where the right-hand side vector is the parity vector `b` itself, and
 
 ```math
 A_b =
@@ -217,24 +217,64 @@ The same cycle condition can be written without the matrix. Composing the steps
 for a fixed parity vector gives an affine map
 
 ```math
-x \mapsto \frac{3^u x + r(b)}{2^n},
+x \mapsto \frac{3^u x + \rho(b)}{2^n},
 ```
 
-where `r(b)` is the accumulated contribution of the odd steps.
+where `rho(b)` is the accumulated contribution of the odd steps. Older notes
+used `r(b)` for this numerator; this note uses `rho(b)` to separate the cyclic
+numerator from the reverse-residual convention developed in the rho-function
+notebooks.
 
-A cycle candidate must satisfy
+Reindexing from `(b_1,\ldots,b_n)` to `(b_0,\ldots,b_{n-1})` to match the
+implementation convention, the cyclic numerator is
 
 ```math
-x = \frac{3^u x + r(b)}{2^n}.
+\rho(b)
+  =
+  \sum_{i=0}^{n-1}
+    b_i\,2^i\,3^{\sum_{j=i+1}^{n-1}b_j}.
+```
+
+This formula is directly implemented by `collatz.cycles.cyclic_numerator` and
+verified in `tests/test_cycles.py`. A cycle candidate must satisfy
+
+```math
+x = \frac{3^u x + \rho(b)}{2^n}.
 ```
 
 Equivalently,
 
 ```math
-x = \frac{r(b)}{2^n - 3^u}.
+x = \frac{\rho(b)}{2^n - 3^u}.
 ```
 
 This is the scalar form of the same denominator obstruction.
+
+## Cyclic Rho Coordinates
+
+The scalar fixed-point formula above computes the coordinate associated with
+one chosen starting position. For the whole rational cycle, rotate the parity
+vector. Define
+
+```math
+\rho_k(b) = \rho(\operatorname{rot}_k(b)).
+```
+
+Then the corresponding coordinate is
+
+```math
+x_k(b) = \frac{\rho_k(b)}{2^n - 3^u}.
+```
+
+For fixed `(n,u)`, the denominator is independent of the parity ordering and
+of the rotation. Therefore, when `2^n - 3^u > 0`, comparing minimum cycle
+coordinates is equivalent to comparing minimum cyclic rho values:
+
+```math
+\min_k x_k(b)
+  =
+\frac{\min_k \rho_k(b)}{2^n - 3^u}.
+```
 
 ## Integer Cycle Criterion
 
@@ -276,13 +316,26 @@ replace this numerical observation with a theorem showing that the proposed
 structured parity vector really maximizes the minimum coordinate, or at least
 gives a rigorous upper bound on it.
 
+In rho notation, the exact AB minimax hypothesis is:
+
+```math
+\min_k \rho_k(b)
+  \leq
+\min_k \rho_k(b_{AB})
+```
+
+for every parity vector `b` with the same length `n` and odd-step count `u`.
+This is stronger than strictly needed for cycle exclusion; a computable upper
+bound near the AB value may be sufficient.
+
 ## Proof Obligations
 
 The argument should be separated into independently checkable claims:
 
 - prove the determinant formula, with a fixed sign convention;
 - prove the affine fixed-point formula agrees with the matrix system;
-- characterize the numerator `r(b)` and its dependence on the parity vector;
+- characterize the numerator `rho(b)` and its dependence on the parity vector;
+- prove that cyclic rotations give the coordinate vector through `rho_k(b)`;
 - prove the parity-consistency conditions for rational and integer solutions;
 - prove or bound the max-min claim for the structured AB parity vectors;
 - connect the resulting minimum-coordinate bound to the verified computational

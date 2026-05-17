@@ -50,3 +50,37 @@ uv run ruff format tests tools collatz/cycles.py
 - Track migration work in `TODO.md`.
 - Keep root docs concise and actionable.
 - Use `docs/` for notes, references, and archived design material.
+
+## Math Notation in Markdown (`docs/research/`)
+
+Research notes use `$...$` for inline math and fenced ` ```math ``` ` blocks for display math (renders in VS Code via Markdown Preview Enhanced and on GitHub).
+
+**Conventions for inline math:**
+
+- Greek letters: `$\rho$`, `$\rho_k(b)$`, `$\rho_{\min}$` — always use `\rho`, never bare `rho`
+- Minimum/maximum as operators (with index): `$\min_k \rho_k(b)$`, `$\max_b \min_k$`
+- Minimum/maximum as quantities: `$\rho_{\min}$`, `$x_{\min}$`, `$\rho_{\min,\text{AB}}$`
+- Multi-letter subscripts: wrap in braces and `\text{}` — e.g., `$Q_{\text{odd}}$`, `$b_{\text{AB}}$`
+- Exponentiation: `$2^n - 3^u$` (LaTeX `^`), not `2**n` or `2^{**}n`
+- Sums: `$\sum_i b_i$`, not `sum_i b_i`
+
+**Code references stay as backtick code spans** (not math):
+- Function names: `` `cyclic_numerator` ``, `` `cycle_coordinate_vector(b)` ``
+- Module paths: `` `collatz.cycles` ``
+- File paths: `` `cycles.md` ``, `` `notebooks/nb cycles/sparse_cycle.ipynb` ``
+
+The script `tools/repair_math.py` automates these fixes on `docs/research/*.md`.
+
+## Notebooks and Plots
+
+- Keep notebook cells focused on the mathematical sequence of the argument:
+  definitions, selected computations, resulting tables, plots, and conclusions.
+- Move reusable display formatting, table construction, plotting scaffolding, and
+  background helper code into importable modules such as `collatz.display_utils`
+  and `collatz.plot_utils`.
+- Prefer Bokeh for notebook plots when interaction or multi-series comparison is
+  useful, and keep new research plots consistent with the existing dark cycle
+  plot style.
+- Use colorblind-safer encodings for multi-series plots: do not rely on
+  red/green separation alone; combine a perceptually ordered palette with line
+  dashes, marker differences, or direct labels where helpful.
