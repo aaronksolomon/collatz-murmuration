@@ -701,8 +701,6 @@ def iterated_seq_set(low, high):
         all_seq += [seq]
     return all_seq
 
-
- 	
 # rand_max_seq_set
 #generate a rand set of m maximal length collatz sequences in range low, high
 #using rand_find_longest n
