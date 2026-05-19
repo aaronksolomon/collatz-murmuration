@@ -328,7 +328,63 @@ necklaces rather than raw words. Useful summaries:
 This may connect the matrix notebooks, symbolic cosets, AB minimax, and
 negative-cycle exploration into one finite search framework.
 
-### 3. Generalize to Odd-Multiplier Maps
+### 3. Local Obstruction Profiles
+
+The cokernel obstruction can be probed prime-by-prime. For a fixed row
+$(n,u)$, set
+
+```math
+D = 2^n - 3^u.
+```
+
+Instead of recording only whether $D \mid \rho_k(b)$, record
+
+```math
+g(b)=\gcd(D,\rho_k(b)).
+```
+
+This is independent of the rotation index $k$. Indeed, the cyclic recurrence
+has the form
+
+```math
+\rho_{k+1} = \frac{b_kD - c_k\rho_k}{2},
+\qquad c_k\in\{-1,-3\}.
+```
+
+Modulo $D$, this is multiplication by either $1/2$ or $3/2$ up to sign. Since
+$D$ is odd and not divisible by `3`, this multiplication is by a unit modulo
+$D$, so $\gcd(D,\rho_k)$ is unchanged by rotation.
+
+Thus the useful local profile is the missing denominator
+
+```math
+\frac{|D|}{g(b)}.
+```
+
+Words with large $g(b)$ are not cycles unless the missing denominator is `1`,
+but they are natural near misses. In generalized `3x+d` systems, the same word
+becomes integral when the offset $d$ absorbs the missing denominator, so these
+profiles may connect the ordinary `3x+1` obstruction to primitive cycles in
+`3x+d` maps.
+
+The exploratory tool is `tools/probe_cycle_obstructions.py`. A first
+primitive-necklace probe found:
+
+- row `(15,9)`, $D=5\cdot2617$: `56` of `333` primitive necklaces absorb the
+  factor `5`; none absorb `2617`;
+- row `(18,11)`, $D=11\cdot7727$: `162` of `1768` primitive necklaces absorb
+  the factor `11`; none absorb `7727`;
+- row `(20,12)`, $D=5\cdot59\cdot1753$: `1418` of `6288` primitive necklaces
+  have nontrivial obstruction gcd, and two primitive necklaces absorb `1753`,
+  leaving missing denominator `295`;
+- row `(22,13)`, $D=2599981$ prime: all `22610` primitive necklaces have gcd
+  `1`.
+
+The immediate research question is whether large absorbed factors are explained
+by simple congruence classes of necklaces, or whether they correlate with the
+balanced/mechanical structures already appearing in the AB minimax work.
+
+### 4. Generalize to Odd-Multiplier Maps
 
 For generalized maps with odd multiplier $m$, the expected analogue uses
 diagonal entries `-1` and `-m`, with the same cyclic `2` coupling. The proof
