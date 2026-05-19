@@ -478,6 +478,60 @@ Thus a finite `3x+1` prefix can be viewed as a shadow of a true cycle in a nearb
 `3x+d` system, with the missing denominator specifying the offset needed to close
 the word.
 
+### Generalized Cycle Classification Criterion
+
+For fixed odd multiplier `m` and odd offset `d`, the same argument gives an
+exact admissibility filter. Let
+
+```math
+D_m(b)=2^n-m^u,\qquad \rho_m(b)=\rho_m,
+```
+
+and define
+
+```math
+d_{\min}(b;m)=\frac{|D_m(b)|}{\gcd(|D_m(b)|,\rho_m(b))}.
+```
+
+Then `d_min(b;m) | d` is necessary and sufficient for the rooted rational cycle
+coordinate
+
+```math
+x=\frac{d\,\rho_m(b)}{D_m(b)}
+```
+
+to be integral. After this exact divisor test, the remaining admissibility
+checks are parity correctness, sign, and primitivity. Thus the precise
+classification statement is:
+
+> Primitive cycles of the accelerated `mx+d` map are exactly the primitive
+> parity necklaces `b` such that `d_min(b;m) | d`, whose integral coordinates
+> have the requested parity pattern and sign.
+
+The tool `tools/classify_generalized_cycles.py` probes this statement by
+comparing the divisor criterion with direct coordinate integrality. First small
+checks found no failures of the criterion:
+
+- `3x+1` through length `12`: the known zero, positive, and negative cycles;
+- `3x+5` through length `15`: includes the positive `11010` / `01011` cycle
+  `(23,37,58,29,46)` and other small admissible cycles whose `d_min` divides
+  `5`;
+- `3x+7`, `5x+1`, `5x+3`, and `5x+5` through length `12`: no divisor-criterion
+  failures, with admissible cycles exactly where the filter and parity/sign
+  checks predict.
+
+This is a theorem-level filter, not yet a no-large-cycles theorem. A stronger
+extended-Collatz claim would need to show that, for fixed `(m,d)`, no primitive
+necklaces beyond a listed finite set pass the divisor, parity, and sign tests.
+The random-residue heuristic predicts rarity on generic rows, with expected
+scale roughly
+
+```math
+\frac{1}{n}\binom{n}{u}\frac{\gcd(D_m(b),d)}{|D_m(b)|},
+```
+
+but exceptional near-collisions $2^n\approx m^u$ remain the hard cases.
+
 ### Denominator Gap as the Crux
 
 The quotient theorem isolates why $2^n-3^u$ is central. For fixed `(n,u)`,
