@@ -79,10 +79,9 @@ Known primitive integer cycles should be treated as the baseline exceptions:
 Longer repetitions of these cycles give longer words but not new primitive
 cycles.
 
-## Smith Normal Form Observation
+## Smith Normal Form Theorem
 
-The most promising matrix invariant is the Smith normal form of $A_b$.
-Experiments suggest
+The sparse cyclic matrix has a simple Smith normal form:
 
 ```math
 \operatorname{SNF}(A_b)
@@ -90,10 +89,9 @@ Experiments suggest
   \operatorname{diag}(1,\ldots,1, |2^n - 3^u|)
 ```
 
-for every nonempty parity word, with the $n=1$ matrix interpreted as
-$[c_1+2]$.
+for every nonempty parity word, with the $n=1$ matrix interpreted as $[c_1+2]$.
 
-If true, the cokernel is cyclic:
+Consequently the cokernel is cyclic:
 
 ```math
 \mathbb{Z}^n / A_b\mathbb{Z}^n
@@ -101,40 +99,84 @@ If true, the cokernel is cyclic:
   \mathbb{Z}/|2^n - 3^u|\mathbb{Z}.
 ```
 
-This would explain why the integer obstruction collapses to the familiar
-single cyclic denominator obstruction. The $\rho$ divisibility criterion is then
-the scalar presentation of the same lattice-membership condition.
+This explains why the integer obstruction collapses to the familiar single
+cyclic denominator obstruction. The $\rho$ divisibility criterion is then the
+scalar presentation of the same lattice-membership condition.
 
-Scratch check:
+### Proof
 
-- exhaustive for all nonzero parity words through length `11`;
-- random samples of `50` words each at lengths `12`, `16`, `20`, `24`, and `32`;
-- after adding library helpers, deterministic random checks also passed for
-  `8` samples each at lengths `40`, `64`, `96`, `128`, and `160`, plus
-  `5` samples at length `256` and `3` samples at length `512`;
-- no counterexample to `diag(1,...,1, |D|)`.
+We use the determinant-divisor characterization of Smith normal form. Let
+$\Delta_k(A_b)$ be the gcd of all $k\times k$ minors, with
+$\Delta_0(A_b)=1$. If the Smith invariant factors are
+$d_1,\ldots,d_n$, then
 
-The generic SymPy Smith normal form implementation hit recursion-depth or
-runtime limits around length `1024` in this dense-matrix representation. That
-looks like an implementation-scale issue rather than mathematical evidence
-against the pattern. Longer experiments should either raise the recursion limit
-for ad hoc checks or, better, use a proof-oriented determinantal-divisor
-certificate that exploits the sparse cyclic form.
+```math
+\Delta_k(A_b) = d_1\cdots d_k.
+```
 
-A faster certificate is now implemented. Deleting row `r` and column `s` gives
-a codimension-one minor with absolute value
+First, the determinant has only two nonzero permutation terms. One term chooses
+all diagonal entries and contributes $\prod_i c_i = (-1)^n3^u$. The other
+chooses all cyclic superdiagonal/wraparound entries and contributes
+$(-1)^{n-1}2^n$. Hence
+
+```math
+|\det A_b| = |2^n - 3^u|.
+```
+
+This gives $\Delta_n(A_b)=|2^n-3^u|$.
+
+It remains to show $\Delta_{n-1}(A_b)=1$. Delete row $r$ and column $s$.
+In the remaining graph of allowed nonzero entries, every row has at most one
+superdiagonal edge and one diagonal edge. Since one row and one column have been
+removed from the original directed cycle, any nonzero perfect matching is forced:
+starting at column $s$, follow the cyclic superdiagonal chain until row $r$ is
+reached, and use diagonal entries everywhere else. Therefore each
+codimension-one minor has absolute value
 
 ```math
 2^a3^b,
 ```
 
-where $a=(r-s)\bmod n$ and $b$ is the number of odd diagonal entries left
-outside the forced superdiagonal chain. This avoids building a dense matrix or
-running Smith normal form. The principal cofactor gives an odd minor, and
-deleting any odd row together with the following column gives a minor not
-divisible by `3`; for the all-zero word there is already a unit principal
-cofactor. Since every codimension-one minor has only prime factors `2` and `3`,
-these two witnesses force the codimension-one determinantal divisor to be `1`.
+where $a=(r-s)\bmod n$ counts the forced `2` entries and $b$ counts the odd
+diagonal entries left outside that forced chain.
+
+Now choose two cofactors. A principal cofactor, say deleting row and column `0`,
+has $a=0$, so it is odd. If the word has some odd row $r$ with $b_r=1$, delete
+row $r$ and column $r+1$ modulo $n$. The forced chain has length $n-1$ and
+passes through every remaining row, so $b=0$; that cofactor is a power of `2`
+and is not divisible by `3`. Thus the gcd of all codimension-one minors is
+divisible by neither `2` nor `3`. Since every codimension-one minor has no prime
+factors other than `2` and `3`, the gcd is `1`.
+
+If the word is all zeros, a principal cofactor already has value `1`, so again
+$\Delta_{n-1}(A_b)=1$.
+
+Therefore
+
+```math
+d_1\cdots d_{n-1} = \Delta_{n-1}(A_b)=1,
+```
+
+so $d_1=\cdots=d_{n-1}=1$. Since the product of all invariant factors is
+$|\det A_b|$, the final invariant factor is $|2^n-3^u|$. This proves the Smith
+normal form and the cyclic cokernel statement.
+
+## Computational Checks
+
+The theorem was first found experimentally:
+
+- exhaustive Smith normal form checks for all nonzero parity words through
+  length `11`;
+- random samples of `50` words each at lengths `12`, `16`, `20`, `24`, and `32`;
+- deterministic random Smith normal form checks for `8` samples each at lengths
+  `40`, `64`, `96`, `128`, and `160`, plus `5` samples at length `256` and
+  `3` samples at length `512`;
+- no counterexample to `diag(1,...,1, |D|)`.
+
+The generic SymPy Smith normal form implementation hit recursion-depth or
+runtime limits around length `1024` in this dense-matrix representation. The
+cofactor certificate above is the better large-scale check because it avoids
+dense Smith normal form and uses the sparse cyclic proof directly.
 
 Deterministic random checks of the fast certificate passed:
 
@@ -149,31 +191,9 @@ The known negative `-17` cycle has parity word
 
 ## Open Pathways
 
-### 1. Prove the Smith Form
+### 1. Identify the RHS Class Explicitly
 
-Show that all invariant factors except the last are `1`. Equivalently, prove
-that the determinantal divisors below the full determinant are trivial. A direct
-proof by row/column operations may be possible because the matrix uses only
-`-1`, `-3`, and `2`, with `gcd(2,3)=1`.
-
-The first quick check shows that a single unit $(n-1)\times(n-1)$ minor does not
-always exist, but the gcd of the codimension-one minors is `1` in tested cases.
-That points toward a determinantal-divisor proof rather than a single universal
-minor.
-
-The fast cofactor-exponent formula above is essentially this proof, modulo
-writing out the forced-matching argument cleanly.
-
-Expected payoff:
-
-- a clean theorem for the matrix family;
-- a rigorous bridge from `A_b x = b` to the cyclic denominator formulation;
-- better language for why the matrix formulation is not merely numerical
-  linear algebra.
-
-### 2. Identify the RHS Class Explicitly
-
-If the cokernel is cyclic, then the right-hand side vector $b$ has one residue
+Since the cokernel is cyclic, the right-hand side vector $b$ has one residue
 class modulo $D = 2^n - 3^u$. The practical question is to write that class
 directly and show it is exactly one of the $\rho_k(b)$ divisibility tests.
 
@@ -185,7 +205,7 @@ Expected payoff:
 - a way to compare different rotations as the same cokernel obstruction in
   different coordinates.
 
-### 3. Primitive Cycle Classification
+### 2. Primitive Cycle Classification
 
 Rephrase the cycle problem as:
 
@@ -204,7 +224,7 @@ This is not easier by default, but it is a clean target. It separates:
 - parity correctness, an additional congruence condition;
 - positivity or negativity, an ordering/sign condition.
 
-### 4. Search for Matrix Structure by Necklace Class
+### 3. Search for Matrix Structure by Necklace Class
 
 Because rotations conjugate the cyclic system, experiments should work on
 necklaces rather than raw words. Useful summaries:
