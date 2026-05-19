@@ -439,6 +439,45 @@ Example generated maps were written locally to `tmp/obstruction_maps/` for rows
 from the necklace ordering and a sparse obstruction band governed by denominator
 factorization.
 
+### Prefix Realization Versus Generalized Cycles
+
+Finite parity-prefix realization and cyclic closure are different constraints.
+Every length-`n` parity word is realized by an integer residue class modulo
+`2^n`, while cyclic closure asks whether the same word vanishes in the quotient
+`$\mathbb{Z}/(2^n-3^u)\mathbb{Z}$`.
+
+The offset parameter in `3x+d` connects these viewpoints. For a word `b`, write
+
+```math
+D=2^n-3^u,\qquad \rho=\rho(b),\qquad g=\gcd(|D|,\rho).
+```
+
+Then
+
+```math
+d_{\min}=\frac{|D|}{g}
+```
+
+is the least positive odd offset factor that makes the rooted cycle coordinate
+integral for the same word in a `3x+d` system. The tool
+`tools/compare_prefix_to_generalized_cycle.py` computes this comparison.
+
+For the center sequence behind
+`notebooks/data_images/parity_3x1_regular_neighborhood_6000x1000.png`, the
+designed prefix is `11010` repeated nine times. In ordinary `3x+1`, this is a
+finite prefix realized by the seed `89159193430934285044835947`, after which the
+orbit eventually reaches the stable `{1,2}` cycle. As a cyclic word,
+`(11010)^9` has missing denominator `5`; in the `3x+5` map it closes to the
+positive cycle
+
+```text
+23 -> 37 -> 58 -> 29 -> 46 -> 23.
+```
+
+Thus a finite `3x+1` prefix can be viewed as a shadow of a true cycle in a nearby
+`3x+d` system, with the missing denominator specifying the offset needed to close
+the word.
+
 ### Denominator Gap as the Crux
 
 The quotient theorem isolates why $2^n-3^u$ is central. For fixed `(n,u)`,
