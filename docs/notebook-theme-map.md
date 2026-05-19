@@ -113,7 +113,9 @@ experiments.
   `notebooks/nb sequence parity/sequence_parity1.ipynb` cell `11`: the ordinary
   `3x+1` map around
   `x = 89159193430934285044835947`, with `spread=6000` and `depth=1000`.
-  The center column starts with the parity word `11010` repeated nine times.
+  The center column starts with the parity word `11010` repeated nine times,
+  then eventually reaches the stable `{1,2}` orbit (`2` at step `618`, `1` at
+  step `619`).
   A regenerated candidate matches the saved image pixel-for-pixel. The nearby
   `5x+1` call has the same dimensions but a more random-looking image and does
   not match. The old `temp_image.*` names were renamed so future temporary
