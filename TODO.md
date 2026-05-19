@@ -100,6 +100,22 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [x] Document the lightweight single-contributor direct-to-main workflow.
 - [x] Document simple `x.y` version labels as research references rather than releases.
 
+## Priority: P1 Research Exploration
+
+- [ ] Prioritize the row-guided generalized-cycle program: scan promising
+  `(m,n,u)` rows where `|2^n-m^u|` is small or factor-rich, compare
+  `d_min(b;m)` hit rates against random-residue baselines, and use rare
+  low-offset `mx+d` cycles to probe structured near misses.
+- [ ] Build structured hit tables for rare generalized cycles, including `m`,
+  `(n,u)`, `D`, factorization, `rho`, `gcd(D,rho)`, `d_min`, parity word,
+  coordinates, sign, height, and simple run/AB summaries.
+- [ ] Revisit the `Q_odd` denominator-persistence thread after the row-guided
+  generalized-cycle scanner has produced enough examples to compare.
+- [ ] Revisit the AB minimax/cycle-bound program using the newer cyclic
+  quotient, `gcd(D,rho)`, and generalized `mx+d` near-miss data; check whether
+  AB-balanced words correlate with unusually small `d_min` or absorbed
+  denominator factors.
+
 ## Priority: P2 Tooling
 
 - [x] Add `tools/notebook_inventory.py` to summarize notebook metadata and migration status.

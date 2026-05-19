@@ -562,6 +562,29 @@ phenomena. The practical search direction is therefore exhaustive or guided
 necklace scans near promising `(n,u)` rows, not uniform random words at large
 length.
 
+The row-guided version is `tools/probe_generalized_cycle_rows.py`. It first
+ranks positive-denominator rows by the random exact-hit pressure
+
+```math
+\log_2\left(\frac{\binom{n}{u}/n}{|2^n-m^u|}\right),
+```
+
+subject to a configurable word-count cap, then exactly scans selected rows for
+primitive low-offset hits. The first bounded probes show why this is a better
+priority order than blind long-word sampling:
+
+- for `m=3`, `14 <= n <= 30`, `max_words=2_000_000`, and `d_min <= 101`, the
+  ranked rows include `(24,15)`, where the scan finds the length-`24`,
+  offset-`13` positive cycle;
+- for `m=5`, `14 <= n <= 28`, the ranked rows include `(21,9)`, where the scan
+  finds offset-`9` positive cycles, and `(24,10)`, where it finds offset-`87`
+  positive cycles.
+
+The current ranking is intentionally simple. A next refinement is to combine
+exact-hit pressure with denominator factorization, since low `d_min` events
+depend on absorbing large factors of $D_m(n,u)$ rather than only on exact
+closure.
+
 ### Denominator Gap as the Crux
 
 The quotient theorem isolates why $2^n-3^u$ is central. For fixed `(n,u)`,
