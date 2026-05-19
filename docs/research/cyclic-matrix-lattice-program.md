@@ -384,6 +384,16 @@ The immediate research question is whether large absorbed factors are explained
 by simple congruence classes of necklaces, or whether they correlate with the
 balanced/mechanical structures already appearing in the AB minimax work.
 
+A compact scan of near-critical positive-denominator rows through length `26`
+supports the modular-noise interpretation: prime-denominator rows such as
+`(19,11)`, `(21,13)`, and `(22,13)` showed no nontrivial gcd absorption, while
+composite-denominator rows showed sporadic large absorbed factors. Examples:
+`(20,12)` absorbed `1753` with missing denominator `295`, `(23,14)` absorbed
+`45641` with missing denominator `79`, `(24,15)` absorbed `186793` with missing
+denominator `13`, and `(26,16)` absorbed `103271` with missing denominator
+`233`. These events look governed primarily by the arithmetic of
+$2^n-3^u$, not by an obvious finite structural class of necklaces.
+
 ### 4. Generalize to Odd-Multiplier Maps
 
 For generalized maps with odd multiplier $m$, the expected analogue uses

@@ -13,7 +13,13 @@ from time import perf_counter
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from collatz.cycles import all_words_with_u, canonical_parity_vector, cycle_denominator, rho_vector
+from collatz.cycles import (
+    all_words_with_u,
+    canonical_parity_vector,
+    cycle_denominator,
+    max_one_count_positive_denom,
+    rho_vector,
+)
 
 
 @dataclass(frozen=True)
@@ -150,6 +156,62 @@ def summarize_row(n: int, u: int, *, top: int, primitive_only: bool) -> None:  #
         )
 
 
+def best_row_hit(n: int, u: int, *, primitive_only: bool) -> tuple[int, int, int, int, str]:
+    """Return compact obstruction data for one row."""
+    denominator = abs(cycle_denominator((1,) * u + (0,) * (n - u)))
+    seen: set[tuple[int, ...]] = set()
+    necklace_count = 0
+    nontrivial_count = 0
+    best_gcd = 0
+    best_missing = denominator
+    best_word = ""
+
+    for word in all_words_with_u(n, u):
+        canonical = canonical_parity_vector(word)
+        if canonical in seen:
+            continue
+        seen.add(canonical)
+        if primitive_only and primitive_period(canonical) != n:
+            continue
+
+        necklace_count += 1
+        row_gcd = gcd(denominator, abs(rho_vector(canonical)[0]))
+        if row_gcd > 1:
+            nontrivial_count += 1
+        missing = denominator // row_gcd
+        if (row_gcd, -missing) > (best_gcd, -best_missing):
+            best_gcd = row_gcd
+            best_missing = missing
+            best_word = as_word(canonical)
+
+    return necklace_count, nontrivial_count, best_gcd, best_missing, best_word
+
+
+def scan_positive_rows(n_min: int, n_max: int, *, primitive_only: bool) -> None:
+    """Scan max-positive-denominator rows and print their strongest near misses."""
+    print("\nnear-critical positive-denominator row scan")
+    print("n  u   necklaces  nontriv%  best_gcd  missing   D factors")
+    for n in range(n_min, n_max + 1):
+        start = perf_counter()
+        u = max_one_count_positive_denom(n)
+        if u <= 0 or u > n or cycle_denominator((1,) * u + (0,) * (n - u)) <= 0:
+            continue
+        denominator = abs(cycle_denominator((1,) * u + (0,) * (n - u)))
+        necklace_count, nontrivial_count, best_gcd, best_missing, best_word = best_row_hit(
+            n,
+            u,
+            primitive_only=primitive_only,
+        )
+        if necklace_count == 0:
+            continue
+        nontrivial_pct = 100 * nontrivial_count / necklace_count
+        print(
+            f"{n:<2} {u:<3} {necklace_count:<10} {nontrivial_pct:>7.2f}  "
+            f"{best_gcd:<9} {best_missing:<9} {factor_string(denominator)} "
+            f"word={best_word} time={perf_counter() - start:.2f}s"
+        )
+
+
 def parse_row(row: str) -> tuple[int, int]:
     try:
         n_text, u_text = row.split(",", maxsplit=1)
@@ -168,7 +230,22 @@ def main() -> None:
     )
     parser.add_argument("--top", type=int, default=8)
     parser.add_argument("--primitive-only", action="store_true")
+    parser.add_argument(
+        "--scan-positive",
+        metavar=("N_MIN", "N_MAX"),
+        nargs=2,
+        type=int,
+        help="Scan rows using the largest u with positive denominator.",
+    )
     args = parser.parse_args()
+
+    if args.scan_positive:
+        scan_positive_rows(
+            args.scan_positive[0],
+            args.scan_positive[1],
+            primitive_only=args.primitive_only,
+        )
+        return
 
     rows = args.row or [(15, 9), (18, 11), (20, 12), (22, 13)]
     for n, u in rows:
