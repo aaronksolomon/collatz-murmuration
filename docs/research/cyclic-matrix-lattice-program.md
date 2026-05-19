@@ -394,6 +394,71 @@ denominator `13`, and `(26,16)` absorbed `103271` with missing denominator
 `233`. These events look governed primarily by the arithmetic of
 $2^n-3^u$, not by an obvious finite structural class of necklaces.
 
+The random cyclic-group baseline makes this sharper. If $\rho(b)$ behaved like
+a random element of $\mathbb{Z}/D\mathbb{Z}$, then for every divisor $q\mid D$
+
+```math
+\Pr(q\mid \rho(b)) = \frac{1}{q}.
+```
+
+Thus a row with `N` primitive necklaces should have about `N/q` words absorbing
+the divisor `q`. First checks fit this baseline closely:
+
+- `(20,12)`: for `q=5`, observed `1332` versus expected `1257.6`; for `q=59`,
+  observed `109` versus expected `106.6`; for `q=1753`, observed `2` versus
+  expected `3.6`;
+- `(23,14)`: for `q=79`, observed `453` versus expected `449.7`; for
+  `q=45641`, observed `2` versus expected `0.8`;
+- `(24,15)`: for `q=13`, observed `4185` versus expected `4190.5`; for
+  `q=186793`, observed `1` versus expected `0.3`.
+
+At this scale, the data looks much closer to random residue behavior in
+$\mathbb{Z}/D\mathbb{Z}$ than to a hidden structural classifier.
+
+### Denominator Gap as the Crux
+
+The quotient theorem isolates why $2^n-3^u$ is central. For fixed `(n,u)`,
+there are about
+
+```math
+\frac{1}{n}\binom{n}{u}
+```
+
+primitive necklaces. Under the random-residue model, the expected number of
+integral hits in the row is approximately
+
+```math
+\frac{1}{n}\binom{n}{u}\frac{1}{|2^n-3^u|}.
+```
+
+Near the Collatz critical slope
+
+```math
+\frac{u}{n}\approx \frac{1}{\log_2 3},
+```
+
+the entropy of the row is about
+
+```math
+H_2(1/\log_2 3)\approx 0.9499555.
+```
+
+So a generic denominator of size comparable to $2^n$ overwhelms the number of
+necklaces by a factor near $2^{0.050044n}$. Only rows where
+$2^n-3^u$ is anomalously small can compete with the row count. This is exactly
+the continued-fraction / linear-forms-in-logarithms difficulty: the hard
+arithmetic is not the abstract quotient group, which is just cyclic, but the
+volatile size and factorization of the modulus
+
+```math
+D(n,u)=2^n-3^u.
+```
+
+In this framing, Collatz asks for more than random behavior: it asks that the
+specific Collatz residues $\rho(b)$ avoid `0` in these cyclic quotients for all
+positive primitive necklaces except the known cycle, even at the exceptional
+near-collision denominators where the random expected count is largest.
+
 ### 4. Generalize to Odd-Multiplier Maps
 
 For generalized maps with odd multiplier $m$, the expected analogue uses

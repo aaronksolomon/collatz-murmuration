@@ -37,26 +37,51 @@ class ObstructionHit:
 
 def factor_string(value: int) -> str:
     """Return a compact prime factorization string."""
-    if value == 1:
+    factorization = prime_factorization(value)
+    if not factorization:
         return "1"
 
+    factors = []
+    for prime, exponent in factorization:
+        if exponent == 1:
+            factors.append(str(prime))
+        else:
+            factors.append(f"{prime}^{exponent}")
+    return " * ".join(factors)
+
+
+def prime_factorization(value: int) -> tuple[tuple[int, int], ...]:
+    """Return the prime factorization of a positive integer."""
+    if value == 1:
+        return ()
+
     remaining = value
-    factors: list[str] = []
+    factors: list[tuple[int, int]] = []
     prime = 2
     while prime * prime <= remaining:
         exponent = 0
         while remaining % prime == 0:
             remaining //= prime
             exponent += 1
-        if exponent == 1:
-            factors.append(str(prime))
-        elif exponent > 1:
-            factors.append(f"{prime}^{exponent}")
+        if exponent:
+            factors.append((prime, exponent))
         prime += 1 if prime == 2 else 2
 
     if remaining > 1:
-        factors.append(str(remaining))
-    return " * ".join(factors)
+        factors.append((remaining, 1))
+    return tuple(factors)
+
+
+def divisors(value: int) -> tuple[int, ...]:
+    """Return all positive divisors of value."""
+    result = [1]
+    for prime, exponent in prime_factorization(value):
+        current = tuple(result)
+        factor = 1
+        for _ in range(exponent):
+            factor *= prime
+            result.extend(divisor * factor for divisor in current)
+    return tuple(sorted(result))
 
 
 def as_word(word: tuple[int, ...]) -> str:
@@ -148,6 +173,26 @@ def summarize_row(n: int, u: int, *, top: int, primitive_only: bool) -> None:  #
     print("  largest gcd values:")
     for value, count in sorted(gcd_values.items(), reverse=True)[:8]:
         print(f"    gcd={value:<12} count={count:<8} missing={denominator // value}")
+    print("  random Z/DZ divisor baseline:")
+    divisor_rows = []
+    for divisor in divisors(denominator):
+        if divisor == 1:
+            continue
+        observed = sum(count for value, count in gcd_values.items() if value % divisor == 0)
+        if observed == 0:
+            continue
+        expected = primitive_count / divisor
+        ratio = observed / expected if expected else 0
+        divisor_rows.append((divisor, observed, expected, ratio))
+    for divisor, observed, expected, ratio in sorted(
+        divisor_rows,
+        key=lambda row: (row[0], row[3]),
+        reverse=True,
+    )[:8]:
+        print(
+            f"    q={divisor:<12} observed={observed:<6} "
+            f"expected={expected:>8.3f} ratio={ratio:>7.2f}"
+        )
     print("  top near misses:")
     for _, _, _, _, hit in sorted(best_heap, reverse=True):
         print(
