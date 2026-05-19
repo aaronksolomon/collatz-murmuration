@@ -1,0 +1,225 @@
+# Theoretical Overview Map
+
+This note gives a high-level map of the current Collatz research threads in this
+repository. It is meant as orientation rather than a proof note: where the
+recent matrix/SNF work sits, what it clarifies, and which analogies to larger
+Diophantine problems seem technically grounded.
+
+## Central Tension
+
+The accelerated Collatz map has a simple presentation, but the integer problem
+combines three difficult layers:
+
+- symbolic dynamics of parity words;
+- divisibility in moving cyclic quotients;
+- height control for integer orbits.
+
+For a fixed cyclic parity word `b` of length `n` and odd count `u`, the rational
+cycle exists automatically. The integer problem asks whether the rational cycle
+coordinate lands in the integer lattice with the right parity and sign.
+
+The recent sparse-matrix formulation makes this precise. The cyclic matrix
+`A_b` has cokernel
+
+```math
+\mathbb{Z}^n/A_b\mathbb{Z}^n
+  \cong
+  \mathbb{Z}/|2^n-3^u|\mathbb{Z}.
+```
+
+Thus, for fixed `b`, integrality is a single cyclic obstruction:
+
+```math
+2^n-3^u \mid \rho_k(b).
+```
+
+This is a simplification of the obstruction space, not a solution of the
+integer problem. The difficult object is the interaction between the moving
+denominator
+
+```math
+D(n,u)=2^n-3^u
+```
+
+and the special Collatz residue family $\rho_k(b)$.
+
+## What the SNF Work Gives
+
+The Smith normal form result says that the matrix side is not hiding many
+independent lattice obstructions. For each parity word, the full integer-lattice
+obstruction collapses to one residue in a cyclic group.
+
+This gives useful structure:
+
+- rational existence and integer integrality are cleanly separated;
+- rotations are naturally handled by the cyclic quotient;
+- local prime-factor obstruction profiles can be measured by
+  $\gcd(D,\rho)$;
+- generalized `mx+d` cycle searches become exact divisor tests.
+
+The same framework extends to odd multiplier `m` with denominator
+
+```math
+D_m(n,u)=2^n-m^u.
+```
+
+For a parity word `b`, define
+
+```math
+d_{\min}(b;m)
+  =
+  \frac{|2^n-m^u|}{\gcd(|2^n-m^u|,\rho_m(b))}.
+```
+
+Then the word closes integrally in an `mx+d` map exactly when
+`d_min(b;m) | d`, after which parity correctness, sign, and primitivity remain
+to be checked.
+
+This turns generalized-map cycles into a precise experimental probe: words with
+small `d_min` are near misses for ordinary closure and actual cycles in nearby
+`mx+d` systems.
+
+## Where the Crux Remains
+
+The quotient group is simple:
+
+```math
+\mathbb{Z}/D\mathbb{Z}.
+```
+
+The hard part is that `D` moves with `(n,u)`, can be anomalously small near
+
+```math
+\frac{u}{n}\approx \frac{1}{\log_2 3},
+```
+
+and has volatile factorization. Under a random-residue model, a row has expected
+cycle-hit scale roughly
+
+```math
+\frac{1}{n}\binom{n}{u}\frac{1}{|2^n-3^u|}.
+```
+
+This makes most rows sparse, but exceptional near-collisions between powers of
+`2` and powers of `3` are exactly where the heuristic is weakest. In this sense,
+Collatz lives at the interface between symbolic dynamics and exponential
+Diophantine arithmetic.
+
+The recent experiments support this view:
+
+- prime-denominator rows behave like random residue spaces with almost no
+  absorbed obstruction;
+- composite-denominator rows show sporadic large absorbed factors;
+- long low-offset `mx+d` cycles exist, but blind random sampling at larger
+  lengths finds essentially nothing.
+
+## Comparison With Other Integer Problems
+
+Collatz resembles several large-number Diophantine problems in shape, though not
+necessarily in available machinery.
+
+### Odd Perfect Numbers
+
+Odd perfect numbers have a simple statement, many modular and valuation
+constraints, huge lower bounds, and no final contradiction. The analogy is the
+accumulation of local restrictions without a known global obstruction.
+
+### Fermat's Last Theorem
+
+Fermat's theorem shows that a simple integer equation may require a lift to a
+much richer structure before rigidity appears. The caution for Collatz is that
+no comparable lifted object is currently known. A useful lift would need to
+turn parity words, cyclic quotients, and $\rho$ residues into an object with
+strong invariants rather than just new language.
+
+### Catalan, Pillai, and S-Unit Problems
+
+These are closer to the denominator side. Collatz repeatedly encounters
+quantities of the form
+
+```math
+2^n-3^u.
+```
+
+Results on perfect-power gaps, S-unit equations, and linear forms in logarithms
+control related exponential Diophantine phenomena. They explain why exact or
+near power collisions are rare, but they do not directly control the
+exponentially many Collatz residues $\rho(b)$.
+
+### `abc`-Type Heuristics
+
+The `abc` viewpoint is morally nearby because it concerns additive relations
+among numbers with constrained prime factors. It reinforces the idea that
+$2^n-3^u$ should usually be arithmetically large and complicated. But a direct
+Collatz application would still have to handle the structured residue family,
+not only the denominator size.
+
+## Three Worlds
+
+### Rational Odd Space
+
+In $Q_{\text{odd}}$, every parity word has a rational cycle solution. This
+makes the space much more explorable: denominator persistence, rational cycles,
+and realized parity patterns can be studied without immediately confronting
+integer lattice membership.
+
+A plausible research direction is to ask which denominator factors are realized
+by rational cycles and how those factors persist under iteration.
+
+### Real Dynamics
+
+Over $\mathbb{R}$, piecewise-affine maps and generalized `ax+b` systems can
+be studied with attractor, invariant-set, and symbolic-dynamics tools. This
+world supplies language for stability, basins, and periodic orbit structure.
+
+The limitation is that real attractor theory usually ignores the divisibility
+and height constraints that define the integer problem.
+
+### Integer Dynamics
+
+Over $\mathbb{Z}$, symbolic dynamics must pass through a moving arithmetic
+filter. This is the hostile interface:
+
+```text
+parity word -> rational affine cycle -> cyclic quotient obstruction -> integer orbit
+```
+
+The current matrix/SNF result clarifies the interface but does not remove it.
+
+## Candidate Bridges
+
+Several abstractions look worth keeping in view because they produce finite
+experiments:
+
+- **Cyclic quotient characters.** Treat $\rho$ as evaluation of a cokernel
+  character. This is already concrete and implemented.
+- **Obstruction profiles.** Study $\gcd(D,\rho)$ across necklaces and compare
+  with random elements of $\mathbb{Z}/D\mathbb{Z}$.
+- **Generalized `mx+d` closure.** Use `d_min(b;m)` to turn near misses into real
+  cycles in nearby maps.
+- **Transfer or zeta-style counts.** Count parity words weighted by drift,
+  denominator, and obstruction strength.
+- **Local-to-global modular covers.** Test whether congruence data modulo many
+  primes or powers can produce an obstruction stronger than the single cyclic
+  residue.
+
+The standard for speculative bridges should be concrete: define the finite
+object, define the invariant, and show that it distinguishes known examples or
+improves an existing search.
+
+## Current Practical Program
+
+The most grounded path is:
+
+1. Use the cyclic matrix theorem as infrastructure.
+2. Treat $\mathbb{Z}/D\mathbb{Z}$ as the exact obstruction space for fixed
+   words.
+3. Measure how $\rho(b)$ is distributed inside this space by row `(n,u)`.
+4. Track exceptional rows where `D` is small or highly factorable.
+5. Use generalized `mx+d` cycles to understand near misses and rare closures.
+6. Look for any invariant that beats the random-residue model.
+
+This does not yet look like a Langlands-type program. The lesson from modern
+Diophantine geometry is still useful: if Collatz is tractable by large
+machinery, the missing object is probably not the integer recurrence itself but
+a richer structure that makes the `D` and $\rho$ interaction rigid.

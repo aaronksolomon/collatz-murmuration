@@ -20,6 +20,10 @@ named results, and status summaries should be reflected here.
 - `cyclic-matrix-lattice-program.md` records the sparse cyclic matrix /
   integer-lattice formulation of cycle candidates, including the Smith normal
   form observation and possible experiment paths.
+- `theoretical-overview-map.md` gives a high-level map of the current
+  obstruction picture: symbolic dynamics, cyclic quotients, denominator
+  arithmetic, generalized `mx+d` probes, and analogies with larger
+  Diophantine problems.
 
 ## Parked Extensions
 
