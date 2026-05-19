@@ -532,6 +532,36 @@ scale roughly
 
 but exceptional near-collisions $2^n\approx m^u$ remain the hard cases.
 
+The same criterion can be inverted into a search for rare long cycles in nearby
+`mx+d` systems. Instead of fixing `d`, scan primitive necklaces and keep words
+whose minimal closing offset
+
+```math
+d_{\min}(b;m)=\frac{|2^n-m^u|}{\gcd(|2^n-m^u|,\rho_m(b))}
+```
+
+is small. The tool `tools/search_generalized_cycle_hits.py` does this and then
+verifies integrality, parity correctness, sign, and primitivity directly.
+
+First exhaustive low-offset scans found nontrivial long primitive positive
+cycles:
+
+- for `m=3`, through length `24` with `d_min <= 101`, the longest hits were at
+  length `24`, including offset `13` for word
+  `000011110011111101101101`;
+- for `m=5`, through length `22` with `d_min <= 101`, the longest hits were at
+  length `21`, including offset `9` for word
+  `000101001000110010111`;
+- for `m=7`, through length `20` with `d_min <= 101`, the longest hit was at
+  length `18`, offset `19`, for word `000000001100011011`.
+
+A blind random check of `50_000` primitive length-`64` words for `m=3` and
+`d_min <= 101` found no positive hits. This is useful negative evidence: long
+low-offset cycles appear to be structured rare events, not dense random
+phenomena. The practical search direction is therefore exhaustive or guided
+necklace scans near promising `(n,u)` rows, not uniform random words at large
+length.
+
 ### Denominator Gap as the Crux
 
 The quotient theorem isolates why $2^n-3^u$ is central. For fixed `(n,u)`,
