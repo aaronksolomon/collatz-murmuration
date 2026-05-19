@@ -188,6 +188,69 @@ so $d_1=\cdots=d_{n-1}=1$. Since the product of all invariant factors is
 $|\det A_b|$, the final invariant factor is $|2^n-3^u|$. This proves the Smith
 normal form and the cyclic cokernel statement.
 
+## Explicit Cokernel Character
+
+The Smith theorem proves that the cokernel is cyclic, but it does not choose a
+preferred quotient map. A concrete map is available from the adjugate.
+
+Let
+
+```math
+D_b = \det A_b = \pm(2^n - 3^u).
+```
+
+For any row $w_i$ of $\operatorname{adj}(A_b)$,
+
+```math
+w_i A_b = D_b e_i^T,
+```
+
+so
+
+```math
+w_i A_b \equiv 0 \pmod {D_b}.
+```
+
+Thus $w_i$ defines a cokernel character
+
+```math
+\phi_i(y) = w_i y \pmod {D_b}.
+```
+
+Because the cokernel has order $|D_b|$, a row whose entries have gcd `1` gives
+a generator of the cyclic quotient. The codimension-one minor argument above
+explains why such primitive rows exist.
+
+For the Collatz right-hand side $b$, Cramer's rule gives
+
+```math
+x_i = \frac{w_i b}{D_b}.
+```
+
+But the cyclic numerator formula gives the same coordinate as
+
+```math
+x_i = \frac{\rho_i(b)}{2^n - 3^u},
+```
+
+up to the sign convention used for $D_b$. Therefore the explicit cokernel
+character is not a new obstruction: evaluating it on the right-hand side is the
+cyclic numerator in matrix form. The condition
+
+```math
+\phi_i(b)=0
+```
+
+is the lattice version of
+
+```math
+2^n - 3^u \mid \rho_i(b).
+```
+
+Writing the exact row formula for $w_i$ is useful bookkeeping, but the content
+is constructive rather than conceptually new: adjugate rows are the desired
+quotient maps, and their values on $b$ are the already-known cyclic numerators.
+
 ## Computational Checks
 
 The theorem was first found experimentally:
@@ -218,21 +281,7 @@ The known negative `-17` cycle has parity word
 
 ## Open Pathways
 
-### 1. Identify the RHS Class Explicitly
-
-Since the cokernel is cyclic, the right-hand side vector $b$ has one residue
-class modulo $D = 2^n - 3^u$. The practical question is to write that class
-directly and show it is exactly one of the $\rho_k(b)$ divisibility tests.
-
-Expected payoff:
-
-- a precise dictionary between matrix lattice membership and
-  `D | rho_k(b)`;
-- possible shortcuts for integrality testing;
-- a way to compare different rotations as the same cokernel obstruction in
-  different coordinates.
-
-### 2. Primitive Cycle Classification
+### 1. Primitive Cycle Classification
 
 Rephrase the cycle problem as:
 
@@ -251,7 +300,7 @@ This is not easier by default, but it is a clean target. It separates:
 - parity correctness, an additional congruence condition;
 - positivity or negativity, an ordering/sign condition.
 
-### 3. Search for Matrix Structure by Necklace Class
+### 2. Search for Matrix Structure by Necklace Class
 
 Because rotations conjugate the cyclic system, experiments should work on
 necklaces rather than raw words. Useful summaries:
@@ -265,6 +314,44 @@ necklaces rather than raw words. Useful summaries:
 
 This may connect the matrix notebooks, symbolic cosets, AB minimax, and
 negative-cycle exploration into one finite search framework.
+
+### 3. Generalize to Odd-Multiplier Maps
+
+For generalized maps with odd multiplier $m$, the expected analogue uses
+diagonal entries `-1` and `-m`, with the same cyclic `2` coupling. The proof
+would have three explicit steps:
+
+1. Show the determinant has only two full-cycle terms:
+
+   ```math
+   |\det A_{b,m}| = |2^n - m^u|.
+   ```
+
+2. Show every codimension-one minor has the forced-chain form
+
+   ```math
+   2^a m^c,
+   ```
+
+   where $a$ counts forced cyclic `2` entries and $c$ counts odd-multiplier
+   diagonal entries left outside the chain.
+
+3. Since $\gcd(2,m)=1$, choose a principal cofactor to avoid `2`, and if the
+   word has an odd-multiplier row, delete that row and the following column to
+   avoid `m`. The all-zero word again has a unit principal cofactor.
+
+These steps would give $\Delta_{n-1}=1$ and hence
+
+```math
+\operatorname{SNF}(A_{b,m})
+  =
+  \operatorname{diag}(1,\ldots,1, |2^n-m^u|).
+```
+
+This is not written as a proved theorem here only because the note is scoped to
+the `3x+1` matrix. The remaining work is to write the three steps above with
+$m$ replacing `3` throughout; if they check out as expected, this gives a
+uniform lattice formulation for the generalized `mx+k` notebooks.
 
 ## Relation to Current Notes
 
