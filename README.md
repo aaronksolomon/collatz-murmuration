@@ -56,6 +56,18 @@ CSV output is available for sorting or spreadsheet review:
 uv run python tools/notebook_inventory.py --format csv
 ```
 
+The current reviewed summary is committed at `docs/notebook-inventory.md`.
+
+## Research Notes
+
+The active written map for cycle-related work is `docs/research/README.md`.
+Current source-of-truth results include:
+
+- the AB minimax theorem in `docs/research/ab-minimax-proof.md`;
+- the finite cycle-length bound in `docs/research/cycle-length-bound-proof.md`;
+- parked Hercher and near-neutral bridge explorations in `docs/research/hercher.md`,
+  `docs/research/hercher2.md`, and `docs/research/near-neutral-trajectories.md`.
+
 ## Workflow
 
 This is a single-contributor research project. Use lightweight direct-to-main work; no release

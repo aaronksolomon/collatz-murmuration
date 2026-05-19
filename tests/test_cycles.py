@@ -10,11 +10,14 @@ from collatz.cycles import (
     affine_for_parity_vector,
     all_block_patterns,
     all_words_with_u,
+    block_pattern_from_gap_lengths,
     boundary_run_pairs,
     canonical_block_pattern,
     canonical_parity_vector,
     cycle_coordinate_vector,
     cycle_denominator,
+    cycle_linear_system_matrix,
+    cycle_matrix_smith_invariant_factors,
     cycle_value,
     cyclic_block_rotations,
     cyclic_denominator,
@@ -24,7 +27,9 @@ from collatz.cycles import (
     cyclic_rotations,
     denominator_binomial_terms,
     denominator_via_binomial_expansion,
+    expected_cycle_matrix_smith_invariant_factors,
     has_consecutive_zeros,
+    has_expected_cycle_matrix_smith_form,
     is_integral_cycle_candidate,
     local_context,
     max_boundary_indices,
@@ -35,6 +40,7 @@ from collatz.cycles import (
     min_rho,
     one_count,
     one_run_lengths_between_zeros,
+    predecessor_gap_transfer,
     reverse_residue_sum,
     reverse_residue_terms,
     rho_vector,
@@ -121,6 +127,36 @@ def test_cycle_coordinate_vector_uses_rho_over_shared_denominator() -> None:
     )
 
 
+def test_cycle_linear_system_matrix_matches_known_small_cases() -> None:
+    assert cycle_linear_system_matrix((1, 0)).tolist() == [[-3, 2], [2, -1]]
+    assert cycle_linear_system_matrix((1,)).tolist() == [[-1]]
+    assert cycle_linear_system_matrix((0,)).tolist() == [[1]]
+
+
+def test_cycle_matrix_smith_form_matches_cyclic_denominator_examples() -> None:
+    examples = (
+        (1, 0),
+        (1, 0, 0),
+        (1, 1, 0),
+        (1, 1, 0, 1, 0),
+        (1, 1, 1, 1, 0, 1, 1, 1, 0, 0, 0),
+    )
+
+    for parity_vector in examples:
+        assert cycle_matrix_smith_invariant_factors(
+            parity_vector
+        ) == expected_cycle_matrix_smith_invariant_factors(parity_vector)
+        assert has_expected_cycle_matrix_smith_form(parity_vector)
+
+
+def test_cycle_matrix_smith_form_exhaustive_small_words() -> None:
+    from itertools import product
+
+    for length in range(1, 8):
+        for parity_vector in product((0, 1), repeat=length):
+            assert has_expected_cycle_matrix_smith_form(parity_vector)
+
+
 def test_negative_denominator_reverses_coordinate_ordering() -> None:
     parity_vector = (1, 0, 1)
 
@@ -185,6 +221,13 @@ def test_ab_block_pattern_uses_canonical_cyclic_representation() -> None:
 def test_a_run_lengths_between_b_blocks_measure_block_spacing() -> None:
     assert a_run_lengths_between_b_blocks("BABAA") == (1, 2)
     assert a_run_lengths_between_b_blocks("AAAA") == ()
+
+
+def test_gap_length_helpers_preserve_rooted_gap_order() -> None:
+    gaps = (2, 5, 4)
+
+    assert block_pattern_from_gap_lengths(gaps) == "BAABAAAAABAAAA"
+    assert predecessor_gap_transfer(gaps, 1) == (3, 4, 4)
 
 
 def test_block_pattern_helpers_use_necklace_convention() -> None:

@@ -726,7 +726,7 @@ def plot_cycle_profile(seq, *, label=None, width=800, height=260):
     n = len(b)
     min_i = ys.index(min(ys))
     max_i = ys.index(max(ys))
-    subtitle = f"min@{min_i}  max@{max_i}"
+    subtitle = f"min@{min_i}={ys[min_i]:.2f}  max@{max_i}={ys[max_i]:.2f}"
 
     p = figure_b(
         title=f"{label or ''.join(str(x) for x in b)}  |  {subtitle}",
@@ -736,8 +736,20 @@ def plot_cycle_profile(seq, *, label=None, width=800, height=260):
     )
     apply_cycle_dark_theme(p)
     p.line(list(range(n)), ys, line_width=1.5, color=CYCLE_LINE_COLOR)
-    p.scatter([min_i], [ys[min_i]], size=10, color=CYCLE_MIN_COLOR, legend_label="min")
-    p.scatter([max_i], [ys[max_i]], size=10, color=CYCLE_MAX_COLOR, legend_label="max")
+    p.scatter(
+        [min_i],
+        [ys[min_i]],
+        size=10,
+        color=CYCLE_MIN_COLOR,
+        legend_label=f"min x={ys[min_i]:.2f}",
+    )
+    p.scatter(
+        [max_i],
+        [ys[max_i]],
+        size=10,
+        color=CYCLE_MAX_COLOR,
+        legend_label=f"max x={ys[max_i]:.2f}",
+    )
     _place_legend_right(p)
     return p
 
@@ -837,6 +849,60 @@ def cycle_series_colors(count):
         return [Cividis256[180]]
     indices = [round(35 + i * 185 / (count - 1)) for i in range(count)]
     return [adjust_brightness(Cividis256[index], min_brightness=0.55) for index in indices]
+
+
+def plot_gap_predecessor_profiles(gap_lengths, *, label=None, width=800, height=320):
+    """Plot rooted predecessor arc sums against the count-only ceiling profile."""
+    from collatz.cycle_analysis import (
+        ceiling_arc_rotation_indices,
+        gap_ceiling_profile,
+        gap_predecessor_arc_sums,
+    )
+
+    gaps = tuple(gap_lengths)
+    if not gaps:
+        raise ValueError("gap_lengths must not be empty")
+
+    arc_lengths = list(range(1, len(gaps)))
+    profile = gap_ceiling_profile(sum(gaps), len(gaps))
+    ceiling_roots = set(ceiling_arc_rotation_indices(gaps))
+    colors = cycle_series_colors(len(gaps))
+
+    p = figure_b(
+        title=label or f"predecessor arc sums for gaps={gaps}",
+        x_axis_label="proper arc length ell",
+        y_axis_label="preceding A-count",
+        width=width,
+        height=height,
+        tools="pan,wheel_zoom,reset",
+    )
+    apply_cycle_dark_theme(p)
+
+    for root in range(len(gaps)):
+        is_ceiling_root = root in ceiling_roots
+        p.line(
+            arc_lengths,
+            gap_predecessor_arc_sums(gaps, root),
+            color=CYCLE_GAP_COLOR if is_ceiling_root else colors[root],
+            line_width=3 if is_ceiling_root else 1.5,
+            line_dash=(
+                "solid"
+                if is_ceiling_root
+                else CYCLE_SERIES_DASHES[root % len(CYCLE_SERIES_DASHES)]
+            ),
+            legend_label=f"root {root}" + (" (ceiling root)" if is_ceiling_root else ""),
+        )
+
+    p.line(
+        arc_lengths,
+        profile,
+        color="white",
+        line_width=2,
+        line_dash="dashed",
+        legend_label="ceiling profile",
+    )
+    _place_legend_right(p)
+    return p
 
 
 def _place_legend_right(p):

@@ -65,7 +65,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 ## Priority: P1 Notebook Inventory
 
 - [x] Add a read-only notebook inventory tool with imports, outputs, size, and candidate migration status.
-- [ ] Generate and review a committed notebook inventory report.
+- [x] Generate and review a committed notebook inventory report.
 - [ ] Add notebook purpose metadata after manual review.
 - [x] Add standard purpose/status headers to retained cycle notebooks.
 - [ ] Categorize notebooks as `active`, `converted`, `archive`, or `remove`.

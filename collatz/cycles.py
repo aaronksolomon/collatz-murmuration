@@ -123,6 +123,53 @@ def cycle_denominator(
     return 2 ** len(bits) - multiplier ** one_count(bits)
 
 
+def cycle_linear_system_matrix(parity_vector: ParityVector):
+    """Return the sparse cyclic matrix ``A_b`` for a proposed cycle.
+
+    The matrix encodes ``c_i*x_i + 2*x_{i+1} = b_i`` with cyclic indexing and
+    ``c_i = -2*b_i - 1``. For length one, the diagonal and wraparound entries
+    occupy the same matrix position and are added.
+    """
+    bits = _validate_parity_vector(parity_vector)
+
+    from sympy import zeros
+
+    size = len(bits)
+    matrix = zeros(size)
+    for row, bit in enumerate(bits):
+        matrix[row, row] += -2 * bit - 1
+        matrix[row, (row + 1) % size] += 2
+    return matrix
+
+
+def cycle_matrix_smith_invariant_factors(parity_vector: ParityVector) -> tuple[int, ...]:
+    """Return absolute Smith invariant factors for ``A_b``."""
+    from sympy import ZZ
+    from sympy.matrices.normalforms import smith_normal_form
+
+    smith_matrix = smith_normal_form(cycle_linear_system_matrix(parity_vector), domain=ZZ)
+    return tuple(
+        abs(int(smith_matrix[index, index]))
+        for index in range(smith_matrix.rows)
+        if smith_matrix[index, index] != 0
+    )
+
+
+def expected_cycle_matrix_smith_invariant_factors(parity_vector: ParityVector) -> tuple[int, ...]:
+    """Return the conjectured cyclic-cokernel Smith factors for ``A_b``."""
+    bits = _validate_parity_vector(parity_vector)
+    determinant = abs(cycle_denominator(bits))
+    return (1,) * (len(bits) - 1) + (determinant,)
+
+
+def has_expected_cycle_matrix_smith_form(parity_vector: ParityVector) -> bool:
+    """Return whether ``A_b`` has Smith form ``diag(1,...,1, |D|)``."""
+    return (
+        cycle_matrix_smith_invariant_factors(parity_vector)
+        == expected_cycle_matrix_smith_invariant_factors(parity_vector)
+    )
+
+
 def cyclic_denominator_from_counts(
     length: int,
     odd_steps: int,
@@ -461,6 +508,37 @@ def a_run_lengths_between_b_blocks(block_pattern: str) -> tuple[int, ...]:
     for start, end in zip(b_indices, b_indices[1:] + b_indices[:1], strict=True):
         lengths.append((end - start - 1) % len(block_pattern))
     return tuple(lengths)
+
+
+def block_pattern_from_gap_lengths(gap_lengths: Sequence[int]) -> str:
+    """Return the rooted `A/B` word encoded by cyclic `A`-gap lengths."""
+    gaps = tuple(gap_lengths)
+    if not gaps:
+        raise ValueError("gap_lengths must not be empty")
+    if any(gap < 0 for gap in gaps):
+        raise ValueError("gap_lengths must be non-negative")
+    return "".join("B" + "A" * gap for gap in gaps)
+
+
+def predecessor_gap_transfer(
+    gap_lengths: Sequence[int],
+    source_index: int,
+) -> tuple[int, ...]:
+    """Move one `A` from gap `i` to its cyclic predecessor gap `i-1`."""
+    gaps = tuple(gap_lengths)
+    if not gaps:
+        raise ValueError("gap_lengths must not be empty")
+    if any(gap < 0 for gap in gaps):
+        raise ValueError("gap_lengths must be non-negative")
+    if not 0 <= source_index < len(gaps):
+        raise IndexError("source_index is outside the gap vector")
+    if gaps[source_index] == 0:
+        raise ValueError("source gap must contain at least one A")
+
+    updated = list(gaps)
+    updated[source_index] -= 1
+    updated[(source_index - 1) % len(updated)] += 1
+    return tuple(updated)
 
 
 def cyclic_block_rotations(block_pattern: str) -> tuple[str, ...]:

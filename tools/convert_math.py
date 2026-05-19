@@ -1,5 +1,4 @@
 import re
-import sys
 
 
 def convert(path, start_line=0):
@@ -30,4 +29,4 @@ base = 'USER_HOME/Desktop/Projects/collatz/docs/research'
 # cycles.md: preserve lines 1-40 (Active Notebooks + Tested Package Routines)
 convert(f'{base}/cycles.md', start_line=40)
 # ab-minimax: all inline backticks are math
-convert(f'{base}/ab-minimax-proof-strategy.md', start_line=0)
+convert(f'{base}/ab-minimax-development-notes.md', start_line=0)

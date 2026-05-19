@@ -113,4 +113,4 @@ def process_file(path, start_line=0):
 
 
 process_file(f'{BASE}/cycles.md', start_line=40)
-process_file(f'{BASE}/ab-minimax-proof-strategy.md', start_line=0)
+process_file(f'{BASE}/ab-minimax-development-notes.md', start_line=0)

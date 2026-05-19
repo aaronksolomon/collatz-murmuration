@@ -193,6 +193,31 @@ def style_ab_rows(frame, *, flag_column: str = "is_ab"):
     return frame.style.apply(_row_style, axis=1)
 
 
+def style_research_table(frame, *, hide_index: bool = True, min_width_px: int = 120):
+    """Return a notebook-friendly table with readable research column headers."""
+    styler = frame.style.set_table_styles(
+        [
+            {
+                "selector": "th",
+                "props": [
+                    ("min-width", f"{min_width_px}px"),
+                    ("white-space", "nowrap"),
+                    ("text-align", "left"),
+                ],
+            },
+            {
+                "selector": "td",
+                "props": [
+                    ("min-width", f"{min_width_px}px"),
+                    ("white-space", "nowrap"),
+                    ("text-align", "left"),
+                ],
+            },
+        ]
+    )
+    return styler.hide(axis="index") if hide_index else styler
+
+
 # ── Cycle coordinate bokeh plots — re-exported from plot_utils ────────────────
 # Cycle plot functions live in collatz.plot_utils.  These re-exports keep
 # any existing imports working.
