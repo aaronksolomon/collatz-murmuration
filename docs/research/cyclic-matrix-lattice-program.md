@@ -394,6 +394,17 @@ denominator `13`, and `(26,16)` absorbed `103271` with missing denominator
 `233`. These events look governed primarily by the arithmetic of
 $2^n-3^u$, not by an obvious finite structural class of necklaces.
 
+The same scan now records the random expected-hit scale
+
+```math
+E_{\text{row}}\approx \frac{N}{|D|},
+```
+
+where `N` is the number of primitive necklaces in the row. Through length `26`,
+even the near-critical rows still have expected hit count well below `1`; for
+example `(24,15)` has `N/|D| \approx 0.0224`, while `(26,16)` has
+`N/|D| \approx 0.0085`.
+
 The random cyclic-group baseline makes this sharper. If $\rho(b)$ behaved like
 a random element of $\mathbb{Z}/D\mathbb{Z}$, then for every divisor $q\mid D$
 
@@ -414,6 +425,19 @@ the divisor `q`. First checks fit this baseline closely:
 
 At this scale, the data looks much closer to random residue behavior in
 $\mathbb{Z}/D\mathbb{Z}$ than to a hidden structural classifier.
+
+The renderer `tools/render_obstruction_map.py` makes the visual version of this
+experiment. It sorts primitive necklaces by obstruction strength, renders their
+parity words as a black/white matrix, and appends a grayscale side band for
+
+```math
+\frac{\log_2\gcd(D,\rho)}{\log_2 D}.
+```
+
+Example generated maps were written locally to `tmp/obstruction_maps/` for rows
+`(20,12)` and `(24,15)`. They show the expected mixture: visible block structure
+from the necklace ordering and a sparse obstruction band governed by denominator
+factorization.
 
 ### Denominator Gap as the Crux
 

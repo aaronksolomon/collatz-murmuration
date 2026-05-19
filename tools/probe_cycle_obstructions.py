@@ -7,7 +7,7 @@ import heapq
 import sys
 from collections import Counter
 from dataclasses import dataclass
-from math import gcd
+from math import gcd, log2
 from pathlib import Path
 from time import perf_counter
 
@@ -235,7 +235,7 @@ def best_row_hit(n: int, u: int, *, primitive_only: bool) -> tuple[int, int, int
 def scan_positive_rows(n_min: int, n_max: int, *, primitive_only: bool) -> None:
     """Scan max-positive-denominator rows and print their strongest near misses."""
     print("\nnear-critical positive-denominator row scan")
-    print("n  u   necklaces  nontriv%  best_gcd  missing   D factors")
+    print("n  u   necklaces  E[hits]  n-log2D  nontriv%  best_gcd  missing   D factors")
     for n in range(n_min, n_max + 1):
         start = perf_counter()
         u = max_one_count_positive_denom(n)
@@ -250,8 +250,11 @@ def scan_positive_rows(n_min: int, n_max: int, *, primitive_only: bool) -> None:
         if necklace_count == 0:
             continue
         nontrivial_pct = 100 * nontrivial_count / necklace_count
+        expected_hits = necklace_count / denominator
+        denominator_gap_bits = n - log2(denominator)
         print(
-            f"{n:<2} {u:<3} {necklace_count:<10} {nontrivial_pct:>7.2f}  "
+            f"{n:<2} {u:<3} {necklace_count:<10} {expected_hits:>7.4f}  "
+            f"{denominator_gap_bits:>7.3f}  {nontrivial_pct:>7.2f}  "
             f"{best_gcd:<9} {best_missing:<9} {factor_string(denominator)} "
             f"word={best_word} time={perf_counter() - start:.2f}s"
         )
