@@ -1,0 +1,66 @@
+# Research Notes
+
+This directory holds the current written source of truth for the cycle-related
+research threads.  Notebooks remain research artifacts, but reusable formulas,
+named results, and status summaries should be reflected here.
+
+## Cycle Program
+
+- `cycles.md` gives the rational-cycle framework, integer criterion, package
+  routine map, and current cycle-length status.
+- `ab-minimax-proof.md` contains the current proof of the AB minimax theorem.
+- `ab-minimax-development-notes.md` preserves the exploratory route, proof
+  attempts, and supporting observations behind the theorem.
+- `cycle-length-bound-proof.md` gives the concise finite-range proof through
+  $114{,}208{,}327{,}603$ under the current $2^{71}$ verification threshold.
+- `cycle-length-bound-standalone.md` is a more paper-like version of that
+  finite-range result.
+- `cycle-length-bounds-reference.md` preserves the longer computational and
+  continued-fraction development notes.
+- `cyclic-matrix-lattice-program.md` records the sparse cyclic matrix /
+  integer-lattice formulation of cycle candidates, including the Smith normal
+  form observation and possible experiment paths.
+
+## Parked Extensions
+
+- `hercher.md` summarizes why Hercher-style integer admissibility is stronger
+  than the direct AB envelope, and records why a naive Hercher + rational
+  minimax hybrid is not enough.
+- `hercher2.md` studies extra-zero distance from the AB boundary and records
+  why long descent structure alone only gives constant-factor penalties unless
+  stronger discrepancy information is available.
+- `near-neutral-trajectories.md` studies near-neutral integer windows and
+  bridge-range ideas.  The current status is exploratory: centered range is
+  explanatory, but the exact reciprocal-prefix functional is more forgiving,
+  and the arithmetic exclusion step remains the main obstacle.
+- `../notebook-theme-map.md` records the side interest in realized
+  power-collision denominators: prime divisibility of $2^m - 3^u$ is elementary,
+  but the rational-cycle question is which collisions are realized by
+  $Q_{\text{odd}}$ cycles and survive denominator reduction. The inverse
+  version asks whether, given an odd prime $p \ne 3$, one can find or bound a
+  rational orbit/cycle whose reduced eventual-cycle denominator is divisible by
+  $p$.
+- The same notebook map also flags a broader rational boundedness search:
+  whether every $x \in Q_{\text{odd}}$ has a bounded/eventually periodic
+  iterate orbit. This may be more algebraic than the integer problem, but it is
+  still a strong speculative global claim.
+- `speculative-geometry-idea-space.md` condenses the old Claude / GPT geometry
+  conversation into a practical map of possible finite experiments: modular
+  gluing, AB skeletons, matrix-product encodings, symbolic counts, and rational
+  denominator persistence.
+
+## Archive
+
+- `archive/` contains older linear-system and letter-form notes retained for
+  context.
+- `archive/speculative-geometry-convo-archive/` contains the original spread-out
+  Claude / GPT conversation files that were condensed into
+  `speculative-geometry-idea-space.md`.
+- Local PDFs are references and should remain untracked unless explicitly
+  approved for version control.
+
+## Speculative Material
+
+`speculative-geometry-idea-space.md` is the working reference for speculative
+geometry ideas. Treat it as an experiment queue and vocabulary map, not as an
+active theorem pipeline comparable to the cycle-minimax or finite-bound work.

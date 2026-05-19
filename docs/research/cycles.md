@@ -168,6 +168,10 @@ For current minimax work, this viewpoint is most useful conceptually:
 - it emphasizes that the object being compared is the full solved coordinate
   vector $x = A_b^{-1} b$, not an arbitrary step sequence.
 
+The companion note `cyclic-matrix-lattice-program.md` treats the same sparse
+operator family as an integer-lattice object and records the Smith normal form
+experiment suggesting a cyclic cokernel of order $|2^n - 3^u|$.
+
 The matrix form does not by itself simplify the AB comparison.  Entrywise
 information about $A_b^{-1}b$ still depends on the cyclic order of the $-1$
 and $-3$ diagonal entries, and when written out it becomes the same weighted
@@ -328,11 +332,11 @@ the clumped root $1^u0^{n-u}$ and the absolute numerator floor
 ```
 
 Therefore the clumped necklace $1^u0^{n-u}$ realizes the worst possible
-$\min_k \rho_k$ in each fixed $(n,u)$ row.  The AB conjecture concerns the other
-endpoint: the balanced arrangement conjecturally realizes the largest possible
-floor.  This observation is more useful as orientation than as a proof step,
-but it makes the geometry of the search space concrete: total clumping gives
-the lowest trough, while the AB construction appears to distribute the same
+$\min_k \rho_k$ in each fixed $(n,u)$ row.  The AB theorem identifies the other
+endpoint: on the AB-admissible rows, the balanced arrangement realizes the
+largest possible floor.  This observation is more useful as orientation than as
+a proof step, but it makes the geometry of the search space concrete: total
+clumping gives the lowest trough, while the AB construction distributes the same
 one-count as evenly as possible.
 
 Do not confuse this absolute floor with the cyclic denominator
@@ -342,9 +346,10 @@ word $1010...$ when $n=2u$; that word is just a repeated traversal of the
 known $\{1,2\}$ cycle.
 
 The opposite endpoint is also useful orientation. The clumped necklace gives
-the absolute worst row minimum, while the AB construction is the conjectured
-best row minimum. The proof strategy for that claim now lives in
-`ab-minimax-proof-strategy.md`.
+the absolute worst row minimum, while the AB construction gives the best row
+minimum on the AB-admissible rows. The formal theorem lives in
+`ab-minimax-proof.md`; the exploratory route remains in
+`ab-minimax-development-notes.md`.
 
 ## Rho-to-Coordinate Map and Integer Criterion
 
@@ -399,30 +404,45 @@ on the minimum coordinate:
 ```
 
 If this bound is below the verified convergence threshold (all integers up
-to approximately $2^68$ are known to reach ${1, 2}$), then no new positive
+to approximately $2^71$ are known to reach ${1, 2}$), then no new positive
 integer cycle with parameters $(n, u)$ can exist.
 
 ## Research Map
 
-The current cycle program splits cleanly into two companion problems:
+The current cycle program now has three companion documents:
 
-- `ab-minimax-proof-strategy.md` studies **H1**, the open claim that the
-  balanced AB necklace maximizes the fixed-row minimum.
-- `cycle-length-bounds.md` studies **Lemma M**, denominator near-misses,
-  milestone computations, and the AB upper bound needed for the cycle-length
-  application.
+- `ab-minimax-proof.md` proves the AB-row minimax theorem; the companion
+  `ab-minimax-development-notes.md` keeps the exploratory route and supporting
+  lemmas.
+- `cycle-length-bound-proof.md` proves the finite AB upper bound used for the
+  cycle-length application.
+- `cycle-length-bounds-reference.md` preserves the longer exploratory and
+  computational note around Lemma M, denominator near-misses, milestones, and
+  older asymptotic routes.
 
-The computational evidence for H1 is strong but not yet a proof: exhaustive
-checks cover the tested positive-denominator rows through $n=14$, while $n=15$
-currently contributes swap evidence rather than an exhaustive row proof.
+The older computational evidence for H1 is now only a regression check on the
+proved AB-row theorem: exhaustive checks cover the tested positive-denominator
+rows through $n=14$, while $n=15$ currently contributes swap evidence rather
+than an exhaustive row proof.  The finite cycle-length argument is now closed by
+bounding the already-identified AB value
+
+```math
+M(n,u(n))
+  =
+\frac{\rho_{\min,\text{AB}}(n,u(n))}{D(n,u(n))}
+```
+
+through the range needed to compare with the verified $2^{71}$ threshold.  The
+proof in `cycle-length-bound-proof.md` uses a direct AB envelope and an exact
+continued-fraction certificate for the top-row ratio $n/u(n)$.
 
 ## Conditional Implication for Integer Cycles
 
-Fix a range of lengths $n<n^*$ and let $T=2^{68}$. If the following hold
+Fix a range of lengths $n<n^*$ and let $T=2^{71}$. If the following hold
 throughout that range:
 
-1. **H1 (AB minimax).** The balanced AB word maximizes $\min_k \rho_k(b)$ at
-   the relevant fixed row.
+1. **AB-row minimax theorem.** The balanced AB word maximizes
+   $\min_k \rho_k(b)$ at the relevant fixed row.
 2. **Lemma M.** $M(n,u)$ is strictly increasing in $u$.
 3. **AB bound.** The AB minimum satisfies
    $x_{\min,\text{AB}}(n,u(n))\le T$.
@@ -433,7 +453,7 @@ then no positive integer Collatz cycle other than $\{1,2\}$ can have a length
 in that range.
 
 **Proof sketch.** Let a proposed cycle have length $n$, parity word $b$, and
-feasible odd-step count $u'$. H1 and Lemma M give
+feasible odd-step count $u'$. The AB-row theorem and Lemma M give
 
 ```math
 \min_k x_k(b)
@@ -448,35 +468,62 @@ x_{\min,\text{AB}}(n,u(n)).
 By the AB bound, some coordinate is at most $T$. By H3, that coordinate reaches
 $\{1,2\}$, contradicting membership in a different cycle.
 
-Current evidence suggests a candidate threshold near
-$n^*\approx3\times10^{10}$, but that threshold is not yet a theorem. It still
-depends on completing the AB-bound argument described in
-`cycle-length-bounds.md`.
+The older smooth near-quadratic fit suggested a threshold near
+$3\times10^{10}$, but the proved direct envelope is stronger: it keeps the AB
+maximum below $2^{71}$ through
+
+```math
+n\le 114{,}208{,}327{,}603.
+```
+
+The next upper semiconvergent of $\log_2 3$ is
+$114{,}208{,}327{,}604/72{,}057{,}431{,}991$, where the same direct envelope
+already exceeds the $2^{71}$ threshold.
 
 ### Component status
 
 | Component | Status | Detail |
 |---|---|---|
-| H1 AB minimax | Open | Exhaustive evidence through tested rows up to $n=14$; separate swap evidence at $n=15$ |
-| Lemma M | Proved | Full proof in `cycle-length-bounds.md` |
-| AB bound through a target range | Open | Exact and fast-bound computations support a near-quadratic model |
-| H3 numerical verification | Current | Oliveira e Silva verified all positive integers through approximately $2^{68}$ |
+| H1 / AB minimax | Proved | Full proof in `ab-minimax-proof.md`; older computations now serve as regression checks |
+| Lemma M | Proved | Restated in `cycle-length-bound-proof.md`; development in `cycle-length-bounds-reference.md` |
+| AB bound through a target range | Proved | `cycle-length-bound-proof.md` proves $M(n,u(n))<2^{71}$ through $n=114{,}208{,}327{,}603$ |
+| H3 numerical verification | Current | Barina verified all positive integers below $2^{71}$ |
 
 ### Relationship to existing bounds
 
-The best unconditional lower bound on cycle length is from Simons and de
+The historical unconditional lower bound on cycle length is from Simons and de
 Weger (2005): any non-trivial positive integer Collatz cycle must have length
 greater than $17,087,915$, proved using Baker's theorem on linear forms in
-logarithms. This is entirely independent of the AB minimax approach.
+logarithms. Hercher's later integer-cycle analysis is stronger for the current
+numerical regime.  He proves that every nontrivial cycle has at least $92$ local
+minima, and that verification through $3\cdot 2^{69}$ suffices to force
+$K>1.375\cdot 10^{11}$ odd members.  Since the current verified range reaches
+$2^{71}$, that hypothesis is now met; with $u=K$ and
+$n/u>\log_2 3$, any nontrivial integer cycle must therefore satisfy
 
-The two approaches are complementary:
+```math
+n>\log_2(3)\cdot 1.375\cdot 10^{11}
+  \approx
+2.17932343849\cdot 10^{11}.
+```
+
+The methods remain complementary, but the comparison is now asymmetric:
 
 - **Simons–de Weger**: no short cycles (length must exceed 17 million).
-- **AB minimax (conditional)**: any cycle has a small element — but that
-  element has been numerically verified to reach $\{1, 2\}$.
+- **Hercher + current verification**: integer-cycle admissibility already
+  forces more than $1.375\cdot 10^{11}$ odd steps, hence total length above
+  $2.179\cdot 10^{11}$.
+- **AB minimax (conditional)**: the unrestricted rational-word extremal theorem
+  proves a clean rowwise floor bound, but its current direct envelope only
+  excludes lengths through $114{,}208{,}327{,}603$.
 
-Together, if both were complete, they would require that any new cycle has
-both enormous length and an enormous smallest element.
+Thus the AB theorem is currently more valuable as structural input than as the
+best available integer-cycle bound.  To regain numerical force, the next step is
+to combine AB rowwise extremality with the integer-admissibility constraints
+summarized in `hercher.md`, rather than optimizing over all rational parity
+words.  The first focused probes of that hybrid direction are now also recorded
+there; they clarify the interaction, but they do not yet expose enough leverage
+to justify treating it as an active path to substantially stronger bounds.
 
 ## References
 
@@ -528,7 +575,7 @@ This is the primary reference for the rational-cycle framework.  Key results:
 
   for any l.  This is Baker's theorem on linear forms in logarithms applied to
   the pair (log 2, log 3).  It gives a general polynomial lower bound on D and
-  underpins the denominator-control strategy in `cycle-length-bounds.md`.
+  underpins the denominator-control strategy in `cycle-length-bounds-reference.md`.
   Note: at convergent milestones D is anomalously small — those are precisely the
   exceptional cases where the Baker bound is (nearly) tight.
 
@@ -548,6 +595,12 @@ computational bounds for m-cycles of the 3n+1 problem," *Acta Arithmetica*
 117 (2005), 51–70.  Any non-trivial positive integer Collatz cycle has length
 greater than 17,087,915 (Baker's theorem, unconditional).
 
-**[Oliveira e Silva 2021]** T. Oliveira e Silva, "Empirical verification of
-the 3x+1 and related conjectures," 2021.  All positive integers up to 2^68
-verified to reach {1, 2}.
+**[Hercher 2023]** C. Hercher, "There are no Collatz m-Cycles with
+$m\le 91$," *Journal of Integer Sequences* 26 (2023), Article 23.3.5.
+Proves every nontrivial cycle has at least $92$ local minima and shows that
+verification through $3\cdot 2^{69}$ suffices to force
+$K>1.375\cdot 10^{11}$ odd members.
+
+**[Barina 2025]** D. Barina, "Convergence verification of the Collatz
+problem," 2025.  All positive integers below $2^{71}$ verified to reach
+$\{1,2\}$.
