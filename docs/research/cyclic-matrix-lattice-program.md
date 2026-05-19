@@ -293,6 +293,19 @@ with the correct parity pattern and sign.
 Then prove that the only primitive solutions are the known positive and
 negative cycles listed above.
 
+The reproducible classifier is `tools/classify_primitive_cycles.py`. A first
+necklace sweep through length `26` found only the known primitive integral
+parity-correct cycles:
+
+- `0`, the zero fixed point;
+- `1`, the negative fixed point `-1`;
+- `01`, the positive cycle `(2, 1)`;
+- `011`, the negative cycle `(-10, -5, -7)`;
+- `00011110111`, a rotation of the known negative `-17` cycle.
+
+No primitive integral parity-correct cycles appeared at lengths `4` through
+`10` or `12` through `26`.
+
 This is not easier by default, but it is a clean target. It separates:
 
 - rational existence, automatic for every word;
