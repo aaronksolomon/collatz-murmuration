@@ -121,6 +121,28 @@ against the pattern. Longer experiments should either raise the recursion limit
 for ad hoc checks or, better, use a proof-oriented determinantal-divisor
 certificate that exploits the sparse cyclic form.
 
+A faster certificate is now implemented. Deleting row `r` and column `s` gives
+a codimension-one minor with absolute value
+
+```math
+2^a3^b,
+```
+
+where $a=(r-s)\bmod n$ and $b$ is the number of odd diagonal entries left
+outside the forced superdiagonal chain. This avoids building a dense matrix or
+running Smith normal form. The principal cofactor gives an odd minor, and
+deleting any odd row together with the following column gives a minor not
+divisible by `3`; for the all-zero word there is already a unit principal
+cofactor. Since every codimension-one minor has only prime factors `2` and `3`,
+these two witnesses force the codimension-one determinantal divisor to be `1`.
+
+Deterministic random checks of the fast certificate passed:
+
+- `100` samples at length `1_000`;
+- `100` samples at length `10_000`;
+- `20` samples at length `100_000`;
+- `3` samples at length `1_000_000`.
+
 The known negative `-17` cycle has parity word
 `11110111000`, denominator $D = 2^{11} - 3^7 = -139$, and observed Smith form
 `diag(1,1,1,1,1,1,1,1,1,1,139)`.
@@ -138,6 +160,9 @@ The first quick check shows that a single unit $(n-1)\times(n-1)$ minor does not
 always exist, but the gcd of the codimension-one minors is `1` in tested cases.
 That points toward a determinantal-divisor proof rather than a single universal
 minor.
+
+The fast cofactor-exponent formula above is essentially this proof, modulo
+writing out the forced-matching argument cleanly.
 
 Expected payoff:
 
@@ -204,6 +229,9 @@ research object in its own right.
 The reusable helpers live in `collatz.cycles`:
 
 - `cycle_linear_system_matrix`;
+- `cycle_linear_system_cofactor_factor_exponents`;
+- `cycle_linear_system_cofactor_abs`;
 - `cycle_matrix_smith_invariant_factors`;
 - `expected_cycle_matrix_smith_invariant_factors`;
-- `has_expected_cycle_matrix_smith_form`.
+- `has_expected_cycle_matrix_smith_form`;
+- `has_expected_cycle_matrix_smith_form_fast`.

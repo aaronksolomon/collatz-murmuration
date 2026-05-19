@@ -155,6 +155,45 @@ def cycle_matrix_smith_invariant_factors(parity_vector: ParityVector) -> tuple[i
     )
 
 
+def cycle_linear_system_cofactor_factor_exponents(
+    parity_vector: ParityVector,
+    deleted_row: int,
+    deleted_column: int,
+) -> tuple[int, int]:
+    """Return ``(a, b)`` where ``|minor| = 2**a * 3**b``.
+
+    The minor is obtained from ``A_b`` by deleting one row and one column.
+    """
+    bits = _validate_parity_vector(parity_vector)
+    size = len(bits)
+    if not 0 <= deleted_row < size:
+        raise IndexError("deleted_row is outside the matrix")
+    if not 0 <= deleted_column < size:
+        raise IndexError("deleted_column is outside the matrix")
+
+    two_exponent = (deleted_row - deleted_column) % size
+    three_exponent = sum(bits) - bits[deleted_row]
+    for offset_index in range(two_exponent):
+        row = (deleted_column + offset_index) % size
+        three_exponent -= bits[row]
+
+    return two_exponent, three_exponent
+
+
+def cycle_linear_system_cofactor_abs(
+    parity_vector: ParityVector,
+    deleted_row: int,
+    deleted_column: int,
+) -> int:
+    """Return the absolute determinant after deleting one row and column."""
+    two_exponent, three_exponent = cycle_linear_system_cofactor_factor_exponents(
+        parity_vector,
+        deleted_row,
+        deleted_column,
+    )
+    return 2**two_exponent * 3**three_exponent
+
+
 def expected_cycle_matrix_smith_invariant_factors(parity_vector: ParityVector) -> tuple[int, ...]:
     """Return the conjectured cyclic-cokernel Smith factors for ``A_b``."""
     bits = _validate_parity_vector(parity_vector)
@@ -168,6 +207,28 @@ def has_expected_cycle_matrix_smith_form(parity_vector: ParityVector) -> bool:
         cycle_matrix_smith_invariant_factors(parity_vector)
         == expected_cycle_matrix_smith_invariant_factors(parity_vector)
     )
+
+
+def has_expected_cycle_matrix_smith_form_fast(parity_vector: ParityVector) -> bool:
+    """Return whether the sparse matrix has the expected Smith form.
+
+    This uses the codimension-one minor formula instead of computing Smith
+    normal form. The principal cofactor is odd, and either the all-zero word has
+    a unit cofactor or deleting an odd row with the following column gives a
+    cofactor not divisible by 3. Since every cofactor has form ``2**a * 3**b``,
+    the codimension-one determinantal divisor is 1.
+    """
+    bits = _validate_parity_vector(parity_vector)
+    if cycle_linear_system_cofactor_factor_exponents(bits, 0, 0)[0] != 0:
+        return False
+
+    try:
+        odd_row = bits.index(1)
+    except ValueError:
+        return cycle_linear_system_cofactor_abs(bits, 0, 0) == 1
+
+    following_column = (odd_row + 1) % len(bits)
+    return cycle_linear_system_cofactor_factor_exponents(bits, odd_row, following_column)[1] == 0
 
 
 def cyclic_denominator_from_counts(

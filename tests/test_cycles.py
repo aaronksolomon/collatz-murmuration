@@ -16,6 +16,8 @@ from collatz.cycles import (
     canonical_parity_vector,
     cycle_coordinate_vector,
     cycle_denominator,
+    cycle_linear_system_cofactor_abs,
+    cycle_linear_system_cofactor_factor_exponents,
     cycle_linear_system_matrix,
     cycle_matrix_smith_invariant_factors,
     cycle_value,
@@ -30,6 +32,7 @@ from collatz.cycles import (
     expected_cycle_matrix_smith_invariant_factors,
     has_consecutive_zeros,
     has_expected_cycle_matrix_smith_form,
+    has_expected_cycle_matrix_smith_form_fast,
     is_integral_cycle_candidate,
     local_context,
     max_boundary_indices,
@@ -147,6 +150,31 @@ def test_cycle_matrix_smith_form_matches_cyclic_denominator_examples() -> None:
             parity_vector
         ) == expected_cycle_matrix_smith_invariant_factors(parity_vector)
         assert has_expected_cycle_matrix_smith_form(parity_vector)
+        assert has_expected_cycle_matrix_smith_form_fast(parity_vector)
+
+
+def test_cycle_linear_system_cofactor_formula_matches_direct_minors() -> None:
+    from itertools import product
+
+    for length in range(1, 7):
+        for parity_vector in product((0, 1), repeat=length):
+            matrix = cycle_linear_system_matrix(parity_vector)
+            for deleted_row in range(length):
+                rows = [row for row in range(length) if row != deleted_row]
+                for deleted_column in range(length):
+                    columns = [column for column in range(length) if column != deleted_column]
+                    direct_minor = abs(int(matrix.extract(rows, columns).det()))
+                    two_exp, three_exp = cycle_linear_system_cofactor_factor_exponents(
+                        parity_vector,
+                        deleted_row,
+                        deleted_column,
+                    )
+                    assert direct_minor == 2**two_exp * 3**three_exp
+                    assert direct_minor == cycle_linear_system_cofactor_abs(
+                        parity_vector,
+                        deleted_row,
+                        deleted_column,
+                    )
 
 
 def test_cycle_matrix_smith_form_exhaustive_small_words() -> None:
@@ -155,6 +183,7 @@ def test_cycle_matrix_smith_form_exhaustive_small_words() -> None:
     for length in range(1, 8):
         for parity_vector in product((0, 1), repeat=length):
             assert has_expected_cycle_matrix_smith_form(parity_vector)
+            assert has_expected_cycle_matrix_smith_form_fast(parity_vector)
 
 
 def test_negative_denominator_reverses_coordinate_ordering() -> None:
