@@ -103,6 +103,33 @@ This explains why the integer obstruction collapses to the familiar single
 cyclic denominator obstruction. The $\rho$ divisibility criterion is then the
 scalar presentation of the same lattice-membership condition.
 
+### Role of the Result
+
+This theorem should be treated as an infrastructure lemma, not as a new cycle
+exclusion by itself. It does not add a stronger obstruction than the existing
+condition
+
+```math
+D \mid \rho_k(b).
+```
+
+Instead, it shows that this condition is the complete integer-lattice
+obstruction for the cyclic matrix system. The rational solution exists for every
+word; integrality is a single cyclic residue condition; parity correctness,
+sign, and primitivity remain separate constraints.
+
+This is useful because it gives a compact algebraic container for later work:
+
+- it makes the matrix formulation equivalent to one cyclic denominator
+  obstruction, rather than an uncontrolled system of many equations;
+- it separates integrality from parity correctness and sign constraints;
+- it gives a natural way to compare rotations and necklace classes through a
+  cyclic quotient;
+- it should generalize cleanly to odd-multiplier `mx+k` systems with denominator
+  $2^n-m^u$;
+- it may provide a reusable lattice language for symbolic-coset, generalized-map,
+  and rational-cycle searches.
+
 ### Proof
 
 We use the determinant-divisor characterization of Smith normal form. Let
