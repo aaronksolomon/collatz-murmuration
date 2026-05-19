@@ -16,20 +16,15 @@ from collatz.math_utils import binp, even, even_frac
 from itertools import combinations
 from collections import Counter
 
-import platform
-import sys
-if platform.system() == 'Darwin':  # macOS
+
+def _gmpy2_mpz():
     try:
         from gmpy2 import mpz
-        # gmpy2 available, can use gmpy2 specific funcrtions
-    
-    except ImportError:
-        print("gmpy2 not installed, falling back to alternative implementations.")
-        # Implement or import alternative functions
-else:
-    # Non-macOS platform, assuming iPad or others
-    # Implement or import alternative functions
-    print("gmpy2 not available.")
+    except ImportError as exc:
+        raise ImportError(
+            "generate_parity_seqs(..., use_mpz=True) requires optional dependency 'gmpy2'."
+        ) from exc
+    return mpz
     
 def f_image(f, s):
     """
@@ -136,6 +131,7 @@ def generate_parity_seqs(start, transform, iterations, use_mpz=True):
     """
 
     if use_mpz:
+        mpz = _gmpy2_mpz()
         current_values = [mpz(x) for x in start]
     else:
         current_values = [x for x in start]
@@ -414,5 +410,4 @@ def to_canonical(bin_array):
     canonical_array = int_to_nparray(canonical_int, n)
 
     return (canonical_int, canonical_array)
-
 

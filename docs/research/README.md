@@ -6,6 +6,8 @@ named results, and status summaries should be reflected here.
 
 ## Cycle Program
 
+- `priorities.md` tracks the active research queue separately from repository
+  modernization tasks in `TODO.md`.
 - `cycles.md` gives the rational-cycle framework, integer criterion, package
   routine map, and current cycle-length status.
 - `ab-minimax-proof.md` contains the current proof of the AB minimax theorem.

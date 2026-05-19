@@ -1,5 +1,17 @@
+import importlib
+
 import pytest
+
+import collatz.coll_functions as coll_functions
 from collatz.coll_functions import collatz_function, generate_iterates, inv_collatz_map
+
+
+def test_coll_functions_import_is_silent(capsys: pytest.CaptureFixture[str]) -> None:
+    importlib.reload(coll_functions)
+
+    captured = capsys.readouterr()
+    assert captured.out == ""
+    assert captured.err == ""
 
 
 def test_collatz_function_halves_even_values_and_applies_odd_branch() -> None:

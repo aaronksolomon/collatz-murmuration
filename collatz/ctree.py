@@ -11,8 +11,22 @@ from collatz.colorint import ColInt
 from collatz.coll_utils import wait
 from collatz.math_utils import tri, even, odd
 from collatz.coll_functions import inv_collatz_map
-from rich.style import Style
-from IPython.display import HTML, display
+
+
+def _rich_style():
+    try:
+        from rich.style import Style
+    except ImportError as exc:
+        raise ImportError("Ctree.show requires optional dependency 'rich'.") from exc
+    return Style
+
+
+def _ipython_display():
+    try:
+        from IPython.display import HTML, display
+    except ImportError as exc:
+        raise ImportError("Ctree.show requires optional dependency 'IPython'.") from exc
+    return display, HTML
 
 
 class DuplicateNodeError(Exception):
@@ -598,6 +612,8 @@ class Ctree():
                 encountered and the result is displayed in the tree following the node value.
             odd_even: if True, show odd and even pattern by highlighting evens
         """
+        Style = _rich_style()
+        display, HTML = _ipython_display()
         
         def convert_style_to_css(style):
             """Convert a style object to a CSS string."""

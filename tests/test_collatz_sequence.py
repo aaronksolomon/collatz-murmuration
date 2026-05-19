@@ -1,4 +1,8 @@
+import importlib
+
 import numpy as np
+
+import collatz.coll_sequence as coll_sequence
 from collatz.coll_sequence import (
     array_to_str,
     bin_seq_to_int,
@@ -16,6 +20,14 @@ from collatz.coll_sequence import (
     str_to_array,
     to_canonical,
 )
+
+
+def test_coll_sequence_import_is_silent(capsys) -> None:
+    importlib.reload(coll_sequence)
+
+    captured = capsys.readouterr()
+    assert captured.out == ""
+    assert captured.err == ""
 
 
 def test_parity_sequence_and_ratio_helpers() -> None:

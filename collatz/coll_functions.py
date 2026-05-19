@@ -14,22 +14,30 @@ import random as rand
 import colorsys as cs
 import numpy as np
 import math as mt
-import platform
-import sys
-if platform.system() == 'Darwin':  # macOS
+
+
+def _gmpy2_mpq():
     try:
         from gmpy2 import mpq
-        # gmpy2 available, can use gmpy2 specific funcrtions
-    
-    except ImportError:
-        print("gmpy2 not installed, falling back to alternative implementations.")
-        # Implement or import alternative functions
-else:
-    # Non-macOS platform, assuming iPad or others
-    # Implement or import alternative functions
-    print("gmpy2 not available.")
-import matplotlib.pyplot as plt
-from rich.table import Table
+    except ImportError as exc:
+        raise ImportError("collatz_q_function requires optional dependency 'gmpy2'.") from exc
+    return mpq
+
+
+def _rich_table():
+    try:
+        from rich.table import Table
+    except ImportError as exc:
+        raise ImportError("collatz_bin_print requires optional dependency 'rich'.") from exc
+    return Table
+
+
+def _matplotlib_pyplot():
+    try:
+        import matplotlib.pyplot as plt
+    except ImportError as exc:
+        raise ImportError("seq_plot requires optional dependency 'matplotlib'.") from exc
+    return plt
 
 
 def collatz_function(m, k):
@@ -112,6 +120,8 @@ def collatz_q_function(m, k):
     Returns:
     - New rational number after applying the Collatz operation.
     """
+    mpq = _gmpy2_mpq()
+
     def f_q(x):     
         half = mpq(1, 2)
         
@@ -455,6 +465,7 @@ def collatz_bin_print(x):
     seq = collseq(x)
     max_x = max(seq)
     max_x_length = len(bin(max_x)) + len(str(len(seq)))
+    Table = _rich_table()
     
     table = Table(title="Collatz Sequence as Binary")
     table.add_column("Step", justify="right", style="cyan")
@@ -749,6 +760,7 @@ def save_seq_set(seq_set, filename):
                         
 # plotting a set of numerical sequences                     
 def seq_plot(seq_set, colorlist):
+    plt = _matplotlib_pyplot()
     fig, ax = plt.subplots()
     color_count = len(colorlist)
     for i in range(len(seq_set)):

@@ -16,6 +16,9 @@ current migration plan lives in `TODO.md`.
 - `GPTOutputConverter/`: legacy utility pending triage.
 - `GraphViewer/`: legacy visualization experiment pending triage.
 
+See `docs/repository-materials.md` for how library code, experiments,
+references, generated artifacts, and archived material are separated.
+
 ## Setup
 
 Install dependencies with `uv`:

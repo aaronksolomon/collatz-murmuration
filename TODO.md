@@ -55,7 +55,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 
 - [ ] Split `coll_functions.py` into smaller modules by concern.
 - [ ] Split `coset.py` into pure data models, symbolic transforms, persistence helpers, and notebook display helpers.
-- [ ] Replace print-on-import optional dependency fallbacks with explicit optional dependency checks.
+- [x] Replace print-on-import optional dependency fallbacks with explicit optional dependency checks.
 - [ ] Remove unused imports, dead helper functions, and notebook-only side effects from importable modules.
 - [ ] Replace broad procedural helpers with small typed functions where behavior is stable.
 - [ ] Use dataclasses for stable value objects such as cosets and transform results.
@@ -89,7 +89,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 ## Priority: P1 Documentation
 
 - [x] Rewrite `README.md` around the new setup, test workflow, notebook workflow, and repository map.
-- [ ] Document the difference between library code, experiments, references, generated artifacts, and archived material.
+- [x] Document the difference between library code, experiments, references, generated artifacts, and archived material.
 - [ ] Create standalone markdown docs in `docs/` explaining the main code modules and how they fit together.
 - [ ] Create standalone markdown docs in `docs/` summarizing major research threads, results, conjectures, and open questions.
 - [ ] Create notebook companion docs in `docs/` for important notebook groups such as sequence parity, parity ratios, symbolic cosets, cycles, trees, and partition layers.
@@ -100,39 +100,29 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [x] Document the lightweight single-contributor direct-to-main workflow.
 - [x] Document simple `x.y` version labels as research references rather than releases.
 
-## Priority: P1 Research Exploration
+## Research Priorities
 
-- [ ] Prioritize the row-guided generalized-cycle program: scan promising
-  `(m,n,u)` rows where `|2^n-m^u|` is small or factor-rich, compare
-  `d_min(b;m)` hit rates against random-residue baselines, and use rare
-  low-offset `mx+d` cycles to probe structured near misses.
-- [ ] Build structured hit tables for rare generalized cycles, including `m`,
-  `(n,u)`, `D`, factorization, `rho`, `gcd(D,rho)`, `d_min`, parity word,
-  coordinates, sign, height, and simple run/AB summaries.
-- [ ] Revisit the `Q_odd` denominator-persistence thread after the row-guided
-  generalized-cycle scanner has produced enough examples to compare.
-- [ ] Revisit the AB minimax/cycle-bound program using the newer cyclic
-  quotient, `gcd(D,rho)`, and generalized `mx+d` near-miss data; check whether
-  AB-balanced words correlate with unusually small `d_min` or absorbed
-  denominator factors.
+Active mathematical experiment sequencing lives in
+`docs/research/priorities.md`. Keep this TODO focused on repository structure,
+workspace safety, documentation, testing, tooling, and cleanup.
 
 ## Priority: P2 Tooling
 
 - [x] Add `tools/notebook_inventory.py` to summarize notebook metadata and migration status.
-- [ ] Add `tools/clean_notebooks.py` for output stripping and reproducibility cleanup.
+- [x] Add `tools/clean_notebooks.py` for output stripping and reproducibility cleanup.
 - [ ] Add a small Makefile or task runner only if it remains simpler than direct `uv` commands.
 - [ ] Consider pre-commit later, after the initial reorganization is stable.
 
 ## Priority: P2 Visualization and Apps
 
-- [ ] Decide whether `GraphViewer` should become part of the main package, a documented example, or an archived experiment.
+- [x] Decide whether `GraphViewer` should become part of the main package, a documented example, or an archived experiment: archive as a legacy experiment unless future work proves it has reusable graph-viewer logic.
 - [ ] Move plotting helpers behind optional dependencies.
 - [ ] Separate pure graph/tree construction from display-specific rendering.
 - [ ] Add tests for graph/tree data construction without requiring browser or notebook rendering.
 
 ## Priority: P2 GPT Output Converter
 
-- [ ] Decide whether `GPTOutputConverter` belongs in this repo long term.
+- [x] Decide whether `GPTOutputConverter` belongs in this repo long term: retain only the useful math-delimiter conversion as repo tooling under `tools/`.
 - [ ] If retained, move it under `collatz/` or `tools/` with a small CLI and pytest coverage.
 - [ ] Replace ad hoc converter tests with real pytest tests.
 - [ ] Remove debug prints from converter CLI behavior.

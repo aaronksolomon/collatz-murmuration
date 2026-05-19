@@ -34,9 +34,18 @@ from pathlib import Path
 from math import ceil
 import sympy as sp
 from sympy import Eq, And, Mod, Piecewise, Integer, Poly, Symbol, Q, Expr, Tuple, Rational
-from IPython.display import display, Markdown
 from dataclasses import dataclass, field
 from typing import List
+
+
+def _ipython_markdown_display():
+    try:
+        from IPython.display import Markdown, display
+    except ImportError as exc:
+        raise ImportError(
+            "PowerCosetSymbolic.display requires optional dependency 'IPython'."
+        ) from exc
+    return display, Markdown
 
 class _Coset:
     def __init__(self, m, a):
@@ -492,6 +501,7 @@ class PowerCosetSymbolic:
         if latex:
             return latex_output
         else:
+            display, Markdown = _ipython_markdown_display()
             display(Markdown(f"$$ {latex_output} $$"))
 
 def iterate_poly_symbolic(m, k, v):

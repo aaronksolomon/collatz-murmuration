@@ -8,7 +8,14 @@ a system for identifying a labeling integers with a "collatz color"
 """
 
 from collatz.math_utils import mod9, mod6, even, tri
-from IPython.display import display, HTML
+
+
+def _ipython_display():
+    try:
+        from IPython.display import HTML, display
+    except ImportError as exc:
+        raise ImportError("ColInt.display requires optional dependency 'IPython'.") from exc
+    return display, HTML
      
 class UnknownColorError(Exception):
     def __init__(self, color):
@@ -166,8 +173,8 @@ class ColInt:
     @classmethod
     def display(cls, val):
         color = cls.hex_color(val)
+        display, HTML = _ipython_display()
         display(HTML(f'<span style="color:{color};">{cls.pair(val)}</span>'))
     
         
-
 

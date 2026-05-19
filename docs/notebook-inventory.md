@@ -76,7 +76,7 @@ be used for triage before moving, stripping, or rewriting notebook artifacts.
 | `notebooks/nb symbolic cosets/symbolic transforms.ipynb` | 353 | 77 | 13 | extract-tests |
 | `notebooks/Miscellaneous unrelated/woodcut.ipynb` | 349 | 19 | 11 | review-remove-or-archive |
 | `notebooks/nb partition layers/partition layers4.ipynb` | 328 | 104 | 72 | review-for-extraction |
-| `notebooks/nb parity ratios/parity_ratios1.ipynb` | 322 | 67 | 33 | review-for-extraction |
+| `notebooks/nb parity ratios/parity_ratios1.ipynb` | 322 | 68 | 33 | review-for-extraction |
 | `notebooks/nb rho functions/r_func2.ipynb` | 320 | 57 | 44 | extract-tests |
 | `notebooks/unique binary sequences.ipynb` | 315 | 48 | 44 | review-for-extraction |
 | `notebooks/nb cycles/ab_minimax_proof_first_attempt.ipynb` | 309 | 34 | 8 | review-for-extraction |
@@ -93,6 +93,12 @@ be used for triage before moving, stripping, or rewriting notebook artifacts.
 - `cycle_bound_proof_gaps.ipynb` and `cycle_length_bound.ipynb` are candidates
   for conversion into lightweight companion notebooks now that the formal docs
   exist.
+- The `notebooks/nb parity ratios/` group now has purpose/status headers.
+  `parity_ratios1.ipynb` is the primary large-dataset extraction source,
+  `parity_ratios4.ipynb` is the compact positive baseline,
+  `parity_ratios5.ipynb` is the negative-neighborhood variant, and
+  `parity_ratios2.ipynb`, `parity_ratios3.ipynb`, and `rats_explore_ipad.ipynb`
+  are archive candidates after checking for unique examples.
 - `notebooks/Miscellaneous unrelated/woodcut.ipynb` is the only current
   `review-remove-or-archive` candidate.
 - Notebook cleanup should preserve outputs only where they are intentionally

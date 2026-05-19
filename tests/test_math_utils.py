@@ -1,6 +1,7 @@
 import math
 
 import pytest
+
 from collatz.math_utils import (
     are_relatively_prime,
     base3,
