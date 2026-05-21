@@ -27,11 +27,11 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [x] Add a root `pyproject.toml`.
 - [x] Use a simple `uv` workflow with `uv sync --dev`, `uv run pytest`, and focused `uv run ruff` checks for modernized files.
 - [x] Pin Python to `>=3.12,<3.13`.
-- [ ] Add runtime dependencies only where they are actually needed.
-- [ ] Move notebook-heavy and visualization dependencies into optional groups.
+- [x] Add runtime dependencies only where they are actually needed.
+- [x] Move notebook-heavy and visualization dependencies into optional groups.
 - [x] Add development dependencies for `pytest`, `ruff`, `mypy`, `ipykernel`, `nbformat`, and `nbclient`.
 - [x] Replace root `requirements.txt` and old package-local `setup.py` with root uv project metadata.
-- [ ] Commit `uv.lock` once the first test-suite commit is ready.
+- [x] Commit `uv.lock` once the first test-suite commit is ready.
 
 ## Priority: P0 Package Layout
 

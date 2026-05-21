@@ -13,10 +13,18 @@ Created: Thursday January 18, 2024 8:48pm PST
 License: MIT (see LICENSE.txt for details)
 """
 
-from IPython.display import HTML, display
-
 from collatz.coll_utils import lmap
 from collatz.math_utils import binp
+
+
+def _ipython_display():
+    try:
+        from IPython.display import HTML, display
+    except ImportError as exc:
+        raise ImportError(
+            "HTML display helpers require optional dependency 'IPython'."
+        ) from exc
+    return display, HTML
 
 
 def prl(elements, format_str="", font_size="10px", color="white"):
@@ -43,7 +51,7 @@ def prl(elements, format_str="", font_size="10px", color="white"):
     # Close the div tag
     html_output += "</div>"
     
-    # Display the HTML
+    display, HTML = _ipython_display()
     display(HTML(html_output))
 
 def prll(element_list, format_str_lst=[], font_size="10px", color="white"):
@@ -74,10 +82,9 @@ def prll(element_list, format_str_lst=[], font_size="10px", color="white"):
         # Join the formatted elements and add them to the HTML string, each list on a new line
         html_output += " ".join(formatted_elements) + "<br>"
     
-    # Close the pre and div tags
     html_output += "</pre></div>"
-    
-    # Display the HTML
+
+    display, HTML = _ipython_display()
     display(HTML(html_output))
     
 def print_tabular(data, format_str=""):
@@ -125,7 +132,7 @@ def print_tabular_html(data, format_str="", font_size="9px", color="white"):
     
     html_output += "</table>"
     
-    # Display the HTML
+    display, HTML = _ipython_display()
     display(HTML(html_output))
 
 
@@ -218,19 +225,31 @@ def style_research_table(frame, *, hide_index: bool = True, min_width_px: int = 
     return styler.hide(axis="index") if hide_index else styler
 
 
-# ── Cycle coordinate bokeh plots — re-exported from plot_utils ────────────────
-# Cycle plot functions live in collatz.plot_utils.  These re-exports keep
-# any existing imports working.
+_PLOT_UTIL_EXPORTS = {
+    "CYCLE_AXIS_COLOR",
+    "CYCLE_DARK_BG",
+    "CYCLE_GAP_COLOR",
+    "CYCLE_LINE_COLOR",
+    "CYCLE_MAX_COLOR",
+    "CYCLE_MIN_COLOR",
+    "apply_cycle_dark_theme",
+    "plot_cycle_profile",
+    "plot_cycle_sawtooth",
+    "plot_x_with_rho",
+}
 
-from collatz.plot_utils import (  # noqa: F401, E402
-    CYCLE_AXIS_COLOR,
-    CYCLE_DARK_BG,
-    CYCLE_GAP_COLOR,
-    CYCLE_LINE_COLOR,
-    CYCLE_MAX_COLOR,
-    CYCLE_MIN_COLOR,
-    apply_cycle_dark_theme,
-    plot_cycle_profile,
-    plot_cycle_sawtooth,
-    plot_x_with_rho,
-)
+
+def __getattr__(name: str):
+    """Lazily preserve old plot helper imports without requiring viz deps."""
+    if name not in _PLOT_UTIL_EXPORTS:
+        raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+
+    try:
+        from collatz import plot_utils
+    except ImportError as exc:
+        raise ImportError(
+            f"{name} requires optional visualization dependencies; install with "
+            "`uv sync --dev --extra viz`."
+        ) from exc
+
+    return getattr(plot_utils, name)

@@ -26,6 +26,12 @@ Install dependencies with `uv`:
 uv sync --dev
 ```
 
+Notebook, display, and plotting dependencies are optional:
+
+```bash
+uv sync --dev --extra notebooks --extra display --extra viz
+```
+
 Run the default test suite:
 
 ```bash
@@ -35,13 +41,13 @@ uv run pytest
 Run focused linting for the modernized files:
 
 ```bash
-uv run ruff check tests tools collatz/cycles.py
+uv run ruff check tests tools collatz/cycles.py collatz/maps.py
 ```
 
 Format modernized Python files:
 
 ```bash
-uv run ruff format tests tools collatz/cycles.py
+uv run ruff format tests tools collatz/cycles.py collatz/maps.py
 ```
 
 ## Notebook Inventory

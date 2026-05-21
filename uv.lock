@@ -277,17 +277,18 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "anytree" },
-    { name = "ipython" },
-    { name = "matplotlib" },
     { name = "numpy" },
-    { name = "rich" },
+    { name = "pandas" },
     { name = "sympy" },
 ]
 
 [package.optional-dependencies]
+display = [
+    { name = "ipython" },
+    { name = "rich" },
+]
 math = [
     { name = "gmpy2" },
-    { name = "pandas" },
     { name = "scipy" },
     { name = "sortedcontainers" },
     { name = "z3-solver" },
@@ -301,6 +302,7 @@ notebooks = [
 viz = [
     { name = "bokeh" },
     { name = "flask" },
+    { name = "matplotlib" },
     { name = "networkx" },
     { name = "pillow" },
     { name = "plotly" },
@@ -308,7 +310,10 @@ viz = [
 
 [package.dev-dependencies]
 dev = [
+    { name = "ipykernel" },
     { name = "mypy" },
+    { name = "nbclient" },
+    { name = "nbformat" },
     { name = "pytest" },
     { name = "pytest-cov" },
     { name = "ruff" },
@@ -321,27 +326,30 @@ requires-dist = [
     { name = "flask", marker = "extra == 'viz'", specifier = ">=3.0" },
     { name = "gmpy2", marker = "extra == 'math'", specifier = ">=2.1" },
     { name = "ipykernel", marker = "extra == 'notebooks'", specifier = ">=6.29" },
-    { name = "ipython", specifier = ">=8.0" },
+    { name = "ipython", marker = "extra == 'display'", specifier = ">=8.0" },
     { name = "jupyter", marker = "extra == 'notebooks'", specifier = ">=1.0" },
-    { name = "matplotlib", specifier = ">=3.8" },
+    { name = "matplotlib", marker = "extra == 'viz'", specifier = ">=3.8" },
     { name = "nbclient", marker = "extra == 'notebooks'", specifier = ">=0.10" },
     { name = "nbformat", marker = "extra == 'notebooks'", specifier = ">=5.10" },
     { name = "networkx", marker = "extra == 'viz'", specifier = ">=3.1" },
     { name = "numpy", specifier = ">=1.26" },
-    { name = "pandas", marker = "extra == 'math'", specifier = ">=2.0" },
+    { name = "pandas", specifier = ">=2.0" },
     { name = "pillow", marker = "extra == 'viz'", specifier = ">=10.0" },
     { name = "plotly", marker = "extra == 'viz'", specifier = ">=5.17" },
-    { name = "rich", specifier = ">=13.6" },
+    { name = "rich", marker = "extra == 'display'", specifier = ">=13.6" },
     { name = "scipy", marker = "extra == 'math'", specifier = ">=1.11" },
     { name = "sortedcontainers", marker = "extra == 'math'", specifier = ">=2.4" },
     { name = "sympy", specifier = ">=1.12" },
     { name = "z3-solver", marker = "extra == 'math'", specifier = ">=4.12" },
 ]
-provides-extras = ["math", "notebooks", "viz"]
+provides-extras = ["display", "math", "notebooks", "viz"]
 
 [package.metadata.requires-dev]
 dev = [
+    { name = "ipykernel", specifier = ">=6.29" },
     { name = "mypy", specifier = ">=1.14" },
+    { name = "nbclient", specifier = ">=0.10" },
+    { name = "nbformat", specifier = ">=5.10" },
     { name = "pytest", specifier = ">=9.0" },
     { name = "pytest-cov", specifier = ">=6.0" },
     { name = "ruff", specifier = ">=0.9" },
