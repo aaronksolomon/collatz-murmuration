@@ -87,6 +87,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [ ] Link each retained notebook to related package modules, tests, and standalone docs where available.
 - [x] Link cycle notebooks to `collatz.cycles`, `tests/test_cycles.py`, and cycle research documentation.
 - [ ] Replace copied helper functions in notebooks with imports from `collatz`.
+- [ ] Modernize notebook imports by group using `docs/notebook-import-modernization.md`.
 - [ ] Keep active notebooks concise: setup, experiment, result, and next question.
 - [ ] Move old exploratory notebooks to `notebooks/archive/` after useful code and tests are extracted.
 - [ ] Keep converted notebooks as lightweight examples rather than source-of-truth implementations.
@@ -98,6 +99,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [ ] Create standalone markdown docs in `docs/` explaining the main code modules and how they fit together.
 - [x] Create standalone markdown docs in `docs/` summarizing major research threads, results, conjectures, and open questions.
 - [ ] Create notebook companion docs in `docs/` for important notebook groups such as sequence parity, parity ratios, symbolic cosets, cycles, trees, and partition layers.
+- [x] Create a notebook import modernization plan.
 - [x] Create a cycle companion note in `docs/research/cycles.md` covering active notebooks, tested routines, and current cycle-length framing.
 - [ ] Move GPT/math conversations into a consistent `docs/notes/` or `docs/archive/` structure.
 - [x] Decide whether `tmp/ab-minimax-insights.md` should be promoted to

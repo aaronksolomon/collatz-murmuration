@@ -10,6 +10,14 @@ Python 3 definitions for 3x-1 problem and sequencing
 from collatz.math_utils import even, odd, tri, binp, div2, mpz_odd, mpz_even, are_relatively_prime
 from collatz.coll_utils import wait, lmap, amap
 from collatz.colorint import ColInt
+from collatz.maps import (
+    accelerated_collatz_sequence,
+    accelerated_collatz_step,
+    collatz_function,
+    generate_iterates,
+    general_coll_map,
+    inv_collatz_map,
+)
 import random as rand
 import colorsys as cs
 import numpy as np
@@ -38,60 +46,6 @@ def _matplotlib_pyplot():
     except ImportError as exc:
         raise ImportError("seq_plot requires optional dependency 'matplotlib'.") from exc
     return plt
-
-
-def collatz_function(m, k):
-    """
-    return a collatz like function of the form:
-    f(x) = m * x + k if x odd
-         = x // 2 if x even
-    also returns the coefficient function which governs the action of f
-    on the coefficient a of a partition aZ + b and ignores the action of k.
-    """
-    def f(x):
-        if even(x):
-            return x >> 1
-        else:
-            return (m * x + k) >> 1
-    
-    return f
-
-def inv_collatz_map(m: int, k: int):
-    """
-    Returns a function which gives the two branches of the inverse Collatz map for a given x.
-    The first branch is always 2x (even case),
-    and the second branch is (2x - k) / m if (2x - k) is divisible by m.
-
-    Parameters:
-    - m (int): An odd integer (coefficient of x in the odd branch).
-    - k (int): An odd integer (constant added in the odd branch).
-
-    Returns:
-    - function that takes an integer and returns a tuple:
-        Tuple containing the two possible values from the inverse map:
-        * branch1: 2x (even case)
-        * branch2: (2x - k) / m if divisible by m, otherwise None.
-
-    Example:
-    >>> canonical_inv = inv_collatz_map(3, 1)
-    >>> canonical_inv(5)
-    (10, 3)
-    """
-
-    def inv_map(x):
-        # First branch (even case)
-        branch1 = 2 * x
-        
-        # Second branch (odd case)
-        numerator = 2 * x - k
-        if numerator % m == 0:
-            branch2 = numerator // m
-        else:
-            branch2 = None  # No valid inverse for the odd branch
-
-        return branch1, branch2
-    
-    return inv_map
 
 
 def collatz_function_mpz(m, k):
@@ -141,66 +95,6 @@ def collatz_coeff_function(m, k):
 
     return f_coeff
 
-def general_coll_map(d, m_vals, r_vals):
-    """
-    Generates a function T(x) for a generalized 3x+1 mapping.
-    
-    Parameters:
-    d (int): Modulus value.
-    m_vals (list of int): List of multipliers m_i for each i mod d.
-    r_vals (list of int): List of corresponding values r_i for each i mod d.
-    
-    Returns:
-    function: A function T(x) which maps x based on the provided m_vals and r_vals.
-    """
-    
-    # Check if m_vals and r_vals are of length d
-    if len(m_vals) != d or len(r_vals) != d:
-        raise ValueError("The lengths of m_vals and r_vals must both be equal to d.")
-    
-    # Check if all multipliers are relatively prime to d
-    if not are_relatively_prime(m_vals, d):
-        raise ValueError("Multipliers m_vals are not relatively prime to d.")
-    
-    # Check that r_i = i * m_i (mod d)
-    for i in range(d):
-        if r_vals[i] % d != (i * m_vals[i]) % d:
-            raise ValueError(f"r_vals[{i}] does not satisfy r_i = i * m_i (mod d)")
-    
-    # Define the function T(x)
-    def T(x):
-        i = x % d
-        return (m_vals[i] * x - r_vals[i]) // d
-    
-    return T
-
-def generate_iterates(f, x, n):
-    """
-    Generate iterates of a function f, starting from an initial value x, for n iterations.
-    If a cycle is detected (a repeated value is found), the iteration stops early, returning
-    the list of iterates up to the first repeat inclusive, and a flag indicating a cycle was found.
-    
-    Args:
-    f (function): A function that takes a single argument and returns a value.
-    x (int/float): The initial value to start iterating from.
-    n (int): The maximum number of iterations to perform.
-    
-    Returns:
-    tuple: A pair where the first element is the list of iterates, and the second element is a
-           boolean indicating whether a cycle was detected.
-    """
-    iterates = []
-    seen = set()
-    
-    for i in range(n + 1):
-        if x in seen:
-            return iterates, True  # Cycle detected, return current result and True
-        seen.add(x)
-        iterates.append(x)
-        x = f(x)
-        
-    return iterates, False  # No cycle detected, return full list of iterates and False
-
 def generate_iterates_np(f, x, n):
     """
     Generate iterates of a function f using numpy arrays, starting from an initial value x,
@@ -242,12 +136,8 @@ def c3_1_mpz(x):
 def coll1(x):
     return 3 * x + 1
 
-# alternate definition using / 2:
-def coll2(x):
-    if odd(x):
-        return (x + (x << 1) + 1) >> 1
-    else:
-        return x >> 1
+# Backward-compatible names used by older notebooks.
+coll2 = accelerated_collatz_step
 
 def collinv2(x):
     assert ColInt.isgreen(x)
@@ -333,27 +223,7 @@ def collseq(x, n=-1, count=False, evens=False):
     else:
         return seq
 
-def collseq2(x, n=-1):
-    """
-    collseq2(x, n) calculate n steps of the collatz sequence of x 
-    using the map coll2: (3x+1)//2. 
-    n specifies the number of iterations 
-    if n is not specified then full sequence is calculated until a repeated value is found.
-    """
-    seq = [x]
-    while (n > 0 or n < 0):
-        if odd(x):
-            x = coll2(x)
-        else:
-            x = x // 2
-
-        if x in seq:
-            return seq
-            
-        seq.append(x)
-        n -= 1
-    
-    return seq
+collseq2 = accelerated_collatz_sequence
 
 
 # rev_coll(x) calculate a sequence that leads to x, choosing 3x + 1 branch when possible

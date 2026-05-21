@@ -10,7 +10,7 @@ from anytree import Node, RenderTree, ContStyle, PreOrderIter, PostOrderIter, Le
 from collatz.colorint import ColInt
 from collatz.coll_utils import wait
 from collatz.math_utils import tri, even, odd
-from collatz.coll_functions import inv_collatz_map
+from collatz.maps import inv_collatz_map
 
 
 def _rich_style():

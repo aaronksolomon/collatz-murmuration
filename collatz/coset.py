@@ -27,7 +27,7 @@ License: MIT (see LICENSE.txt for details)
 
 import types
 from collatz.math_utils import odd, even, parity, parity2, log2
-from collatz.coll_functions import collatz_function
+from collatz.maps import collatz_function
 import re
 import json
 from pathlib import Path
