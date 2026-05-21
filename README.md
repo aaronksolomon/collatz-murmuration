@@ -13,7 +13,6 @@ current migration plan lives in `TODO.md`.
 - `notebooks/`: exploratory and research notebooks.
 - `tools/`: small maintenance tools for inventory and cleanup.
 - `docs/`: notes, references, and archived research material.
-- `GPTOutputConverter/`: legacy utility pending triage.
 - `GraphViewer/`: legacy visualization experiment pending triage.
 
 See `docs/repository-materials.md` for how library code, experiments,

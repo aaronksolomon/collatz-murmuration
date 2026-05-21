@@ -1,15 +1,19 @@
 """Probe promising fixed rows for rare generalized mx+d cycle closures."""
+# ruff: noqa: E402
 
 from __future__ import annotations
 
 import argparse
-import sys
 from dataclasses import dataclass
 from math import comb, log2
-from pathlib import Path
 from time import perf_counter
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+try:
+    from tools._bootstrap import ensure_project_root_on_path
+except ModuleNotFoundError:
+    from _bootstrap import ensure_project_root_on_path
+
+ensure_project_root_on_path()
 
 from collatz.cycles import all_words_with_u, canonical_parity_vector, cycle_denominator
 from tools.probe_cycle_obstructions import factor_string, primitive_period

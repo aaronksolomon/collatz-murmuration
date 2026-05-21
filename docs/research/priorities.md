@@ -53,6 +53,9 @@ Expected artifacts:
   cycle denominators.
 - [ ] Look for reusable examples from rational notebooks before extending the
   search.
+- [ ] Track the broader rational boundedness question separately: whether every
+  $x \in Q_{\text{odd}}$ has a bounded or eventually periodic accelerated
+  orbit.
 
 Related notes:
 
@@ -66,6 +69,9 @@ Related notes:
   quotient, `gcd(D,rho)`, and generalized `mx+d` near-miss data.
 - [ ] Check whether AB-balanced words correlate with unusually small `d_min`
   or absorbed denominator factors.
+- [ ] Fold `ab-minimax-cross-session-insights.md` into
+  `ab-minimax-development-notes.md` where useful, especially the
+  ballot-condition and BA-to-AB transfer observations.
 - [ ] Keep theorem/proof edits in standalone research notes, not notebooks.
 
 Related notes:

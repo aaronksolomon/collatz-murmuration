@@ -8,11 +8,16 @@ named results, and status summaries should be reflected here.
 
 - `priorities.md` tracks the active research queue separately from repository
   modernization tasks in `TODO.md`.
+- `thread-map.md` summarizes the durable research themes extracted from the
+  notebook inventory and points to the current source notes.
 - `cycles.md` gives the rational-cycle framework, integer criterion, package
   routine map, and current cycle-length status.
 - `ab-minimax-proof.md` contains the current proof of the AB minimax theorem.
 - `ab-minimax-development-notes.md` preserves the exploratory route, proof
   attempts, and supporting observations behind the theorem.
+- `ab-minimax-cross-session-insights.md` preserves newer proof observations
+  promoted from `tmp/`, including ballot-condition and BA-to-AB transfer ideas
+  that may be folded into the development notes later.
 - `cycle-length-bound-proof.md` gives the concise finite-range proof through
   $114{,}208{,}327{,}603$ under the current $2^{71}$ verification threshold.
 - `cycle-length-bound-standalone.md` is a more paper-like version of that
@@ -59,6 +64,8 @@ named results, and status summaries should be reflected here.
 
 - `archive/` contains older linear-system and letter-form notes retained for
   context.
+- `archive/research-doc-reorg-plan-2026-05.md` preserves an older plan for
+  reorganizing the cycle, AB minimax, and cycle-length-bound research notes.
 - `archive/speculative-geometry-convo-archive/` contains the original spread-out
   Claude / GPT conversation files that were condensed into
   `speculative-geometry-idea-space.md`.

@@ -1,14 +1,18 @@
 """Classify primitive integral cycles by parity necklace."""
+# ruff: noqa: E402
 
 from __future__ import annotations
 
 import argparse
-import sys
 from collections.abc import Iterator
-from pathlib import Path
 from time import perf_counter
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+try:
+    from tools._bootstrap import ensure_project_root_on_path
+except ModuleNotFoundError:
+    from _bootstrap import ensure_project_root_on_path
+
+ensure_project_root_on_path()
 
 from collatz.cycles import cycle_denominator, cyclic_numerator
 

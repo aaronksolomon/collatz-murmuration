@@ -1,18 +1,22 @@
 """Search for long primitive parity cycles in low-offset mx+d systems."""
+# ruff: noqa: E402
 
 from __future__ import annotations
 
 import argparse
 import heapq
 import random
-import sys
 from dataclasses import dataclass
 from fractions import Fraction
 from math import gcd
-from pathlib import Path
 from time import perf_counter
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+try:
+    from tools._bootstrap import ensure_project_root_on_path
+except ModuleNotFoundError:
+    from _bootstrap import ensure_project_root_on_path
+
+ensure_project_root_on_path()
 
 from collatz.cycles import cycle_coordinate_vector, cycle_denominator, cyclic_numerator
 from tools.classify_primitive_cycles import binary_necklaces, is_primitive_word

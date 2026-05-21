@@ -11,6 +11,8 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [x] Promote operational `v2.0` versions of differing active research notebooks into `notebooks/`.
 - [ ] Triage remaining active notebooks before stripping outputs, moving notebooks, or rewriting imports.
 - [ ] Triage untracked references, docs, PDFs, and notebooks before adding ignore rules that would hide them.
+- [x] Triage current `tmp/` contents; promote useful research notes/artifacts,
+  archive intentional records, and leave only ephemeral scratch output there.
 - [x] Preserve the old `v2.0` operational notebook/code state under `archive/version-2.0-snapshot/`.
 - [ ] Review `archive/version-2.0-snapshot/` for research results, examples, and tests to port into current modules/docs.
 - [x] Add repo-local `AGENTS.md` with concise project rules for future agent work.
@@ -57,6 +59,9 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [ ] Split `coset.py` into pure data models, symbolic transforms, persistence helpers, and notebook display helpers.
 - [x] Replace print-on-import optional dependency fallbacks with explicit optional dependency checks.
 - [ ] Remove unused imports, dead helper functions, and notebook-only side effects from importable modules.
+- [ ] Replace duplicated direct-execution import bootstraps in tools with
+  console scripts or another packaging-aware entrypoint once the tool CLI
+  surface is stable.
 - [ ] Replace broad procedural helpers with small typed functions where behavior is stable.
 - [ ] Use dataclasses for stable value objects such as cosets and transform results.
 - [ ] Replace bare `assert` input validation in library code with clear exceptions.
@@ -91,10 +96,12 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [x] Rewrite `README.md` around the new setup, test workflow, notebook workflow, and repository map.
 - [x] Document the difference between library code, experiments, references, generated artifacts, and archived material.
 - [ ] Create standalone markdown docs in `docs/` explaining the main code modules and how they fit together.
-- [ ] Create standalone markdown docs in `docs/` summarizing major research threads, results, conjectures, and open questions.
+- [x] Create standalone markdown docs in `docs/` summarizing major research threads, results, conjectures, and open questions.
 - [ ] Create notebook companion docs in `docs/` for important notebook groups such as sequence parity, parity ratios, symbolic cosets, cycles, trees, and partition layers.
 - [x] Create a cycle companion note in `docs/research/cycles.md` covering active notebooks, tested routines, and current cycle-length framing.
 - [ ] Move GPT/math conversations into a consistent `docs/notes/` or `docs/archive/` structure.
+- [x] Decide whether `tmp/ab-minimax-insights.md` should be promoted to
+  `docs/research/` or folded into existing AB minimax notes.
 - [x] Add a short development workflow section with the standard `uv` commands.
 - [x] Add a testing section that explains default tests and focused lint checks.
 - [x] Document the lightweight single-contributor direct-to-main workflow.
@@ -118,14 +125,12 @@ workspace safety, documentation, testing, tooling, and cleanup.
 - [x] Decide whether `GraphViewer` should become part of the main package, a documented example, or an archived experiment: archive as a legacy experiment unless future work proves it has reusable graph-viewer logic.
 - [ ] Move plotting helpers behind optional dependencies.
 - [ ] Separate pure graph/tree construction from display-specific rendering.
-- [ ] Add tests for graph/tree data construction without requiring browser or notebook rendering.
+- [x] Add tests for graph/tree data construction without requiring browser or notebook rendering.
 
 ## Priority: P2 GPT Output Converter
 
-- [x] Decide whether `GPTOutputConverter` belongs in this repo long term: retain only the useful math-delimiter conversion as repo tooling under `tools/`.
-- [ ] If retained, move it under `collatz/` or `tools/` with a small CLI and pytest coverage.
-- [ ] Replace ad hoc converter tests with real pytest tests.
-- [ ] Remove debug prints from converter CLI behavior.
+- [x] Decide whether `GPTOutputConverter` belongs in this repo long term: no, it is dead code for this project.
+- [x] Remove the legacy `GPTOutputConverter/` utility and its Spyder project files.
 
 ## Priority: P3 Cleanup Candidates
 

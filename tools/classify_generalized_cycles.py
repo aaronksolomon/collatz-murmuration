@@ -1,14 +1,18 @@
 """Classify primitive cycles in accelerated mx+d maps by parity necklace."""
+# ruff: noqa: E402
 
 from __future__ import annotations
 
 import argparse
-import sys
 from fractions import Fraction
 from math import gcd
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+try:
+    from tools._bootstrap import ensure_project_root_on_path
+except ModuleNotFoundError:
+    from _bootstrap import ensure_project_root_on_path
+
+ensure_project_root_on_path()
 
 from collatz.cycles import cycle_coordinate_vector, cycle_denominator, cyclic_numerator
 from tools.classify_primitive_cycles import binary_necklaces, is_primitive_word

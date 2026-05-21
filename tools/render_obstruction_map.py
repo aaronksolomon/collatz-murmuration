@@ -1,13 +1,18 @@
 """Render parity-necklace obstruction maps for fixed cycle rows."""
+# ruff: noqa: E402
 
 from __future__ import annotations
 
 import argparse
-import sys
 from math import gcd, log2
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+try:
+    from tools._bootstrap import ensure_project_root_on_path
+except ModuleNotFoundError:
+    from _bootstrap import ensure_project_root_on_path
+
+ensure_project_root_on_path()
 
 import matplotlib.pyplot as plt
 import numpy as np
