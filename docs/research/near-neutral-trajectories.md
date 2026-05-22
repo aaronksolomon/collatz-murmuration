@@ -68,6 +68,254 @@ having $41$ ones among $65$ bits.  The first lesson is therefore modest but
 useful: near-neutrality itself does **not** visibly force an exotic run
 distribution in this small probe.  It mainly selects one-heavy windows.
 
+## Pairwise Near-Return Survey
+
+The first probe above fixes a near-neutral row and then looks for realized
+integer windows in that row. A complementary survey starts from integer
+excursions and asks which long windows numerically come closest to closing.
+
+The first version is implemented by `tools/survey_integer_near_cycles.py`.
+For an odd seed $s$, it follows the accelerated `3x+1` trajectory until the
+first step below $s$. That step stops the excursion, but candidate endpoints
+stay in the above-seed core so the small tail near the trivial cycle does not
+control the result. The below-seed cutoff also keeps start shells separate:
+after a trajectory drops below $s$, its later path is already part of a lower
+starting echelon rather than new evidence from the shell containing $s$.
+
+For two excursion values $x_i$ and $x_j$, with $j-i\ge32$, define
+
+```math
+g(i,j)=|x_j-x_i|,
+```
+
+```math
+r(i,j)=\frac{g(i,j)}{\min(x_i,x_j)},
+```
+
+and exploratory closeness scores
+
+```math
+B(i,j)=-\log_2 r(i,j),
+```
+
+```math
+Q(i,j)=B(i,j)+\log_2(j-i).
+```
+
+The raw gap $g$ keeps the literal pairwise-distance question visible. $B$
+removes the scale bias. $Q$ adds a logarithmic length bonus so a comparably
+close longer return outranks a short coincidence. This is not yet a
+theorem-level functional; it is a candidate-ranking rule.
+
+The initial survey deduplicates repeated windows reached from different seeds,
+reports the sign of $2^n-3^u$, and cyclicizes retained parity words for a
+same-row comparison with the AB word when that AB row exists. The reported AB
+ratio is the observed minimum reciprocal-prefix weight divided by the AB value
+in the same row, so it matches the same-row minimum-coordinate ratio.
+
+### Exhaustive `10`-To-`15` Bit Seeds
+
+The first scan covered all `16128` odd seeds in the `10` through `15` bit
+ranges. The leading window is worth retaining even though its cyclic denominator
+is negative: it is the longest and closest upward near return seen by the first
+ranking.
+
+| seed | pair | gap | relative gap | $(n,u)$ | $D$ sign | $Q$ bits | AB ratio | class |
+|---:|---|---:|---:|---|---|---:|---:|---|
+| $10087$ | $15131:15167$ | $36$ | $0.00238$ | $(84,53)$ | negative | $15.108$ | - | `has_00` |
+| $703$ | $4511:4465$ | $46$ | $0.01030$ | $(65,41)$ | positive | $12.623$ | $0.278$ | `has_00` |
+| $13503$ | $21631:21392$ | $239$ | $0.01117$ | $(65,41)$ | positive | $12.506$ | $0.508$ | `has_00` |
+| $7963$ | $20159:19936$ | $223$ | $0.01119$ | $(65,41)$ | positive | $12.505$ | $0.539$ | `has_00` |
+| $4255$ | $14363:14204$ | $159$ | $0.01119$ | $(65,41)$ | positive | $12.503$ | $0.273$ | `has_00` |
+
+The positive-denominator leaders lock onto the near-critical row $(65,41)$.
+They are visibly non-AB after cyclicization: they contain `00`, and the best
+same-row AB rotations differ by about $18$ to $28$ bits among the leading
+length-$65$ candidates. Their AB floor ratios range from roughly $0.23$ to
+$0.54$ in the first page of results.
+
+### Larger Seed Spot Check
+
+A deterministic random sample of `2000` odd seeds from the `20` through `24`
+bit ranges showed the same positive-denominator pattern. Its first five ranked
+windows were again length-$65$, odd-count-$41$ windows.
+
+| seed | pair | relative gap | $Q$ bits | AB ratio | AB Hamming |
+|---:|---|---:|---:|---:|---:|
+| $1669567$ | $3756527:3713716$ | $0.01153$ | $12.461$ | $0.388$ | $24$ |
+| $10723839$ | $16085759:15902425$ | $0.01153$ | $12.461$ | $0.270$ | $24$ |
+| $13945711$ | $47066777:46530343$ | $0.01153$ | $12.461$ | $0.236$ | $26$ |
+| $9346047$ | $47314367:46775110$ | $0.01153$ | $12.461$ | $0.366$ | $24$ |
+| $11627879$ | $39244094:38796815$ | $0.01153$ | $12.461$ | $0.187$ | $26$ |
+
+The next visible sampled families include row $(46,29)$ on the positive side
+and row $(38,24)$ on the negative side. The sign split is useful: this metric
+is studying long near returns in integer dynamics first, with positive-cycle
+filtering available as a narrower follow-up.
+
+A focused exhaustive scan of the `262144` odd `20`-bit seeds sharpened that
+picture. Its leading unique windows were all row $(84,53)$ negative-denominator
+near returns, including:
+
+| seed | pair | gap | relative gap | $Q$ bits |
+|---:|---|---:|---:|---:|
+| $687871$ | $37651871:37730578$ | $78707$ | $0.00209$ | $15.294$ |
+| $728831$ | $9339583:9359108$ | $19525$ | $0.00209$ | $15.294$ |
+| $665215$ | $9720767:9741089$ | $20322$ | $0.00209$ | $15.294$ |
+
+This part has real row-level predictability. The small multiplicative return
+error is
+
+| row | $u\log_2 3-n$ | $|2^n-3^u|/2^n$ |
+|---|---:|---:|
+| $(84,53)$ | $+0.00301$ | $0.00209$ |
+| $(65,41)$ | $-0.01654$ | $0.01140$ |
+| $(46,29)$ | $-0.03609$ | $0.02470$ |
+| $(38,24)$ | $+0.03910$ | $0.02747$ |
+
+So larger starts do not merely make arbitrary long near returns appear. They
+give more chances to realize words in row families whose power gap already
+predicts a small endpoint return error. The word-level problem then begins
+after row selection: which realized integer windows in a promising row keep a
+good endpoint gap while also retaining enough cyclic floor to matter against
+AB?
+
+### Reading
+
+This gives a concrete lower-end benchmark for an AB-style envelope argument:
+integer windows that come numerically close to closing do not immediately look
+AB-optimal after cyclicization. The first positive-denominator leaders are worse
+than AB by factors of roughly $2$ to $5$ in minimum cyclic floor, while the
+negative-denominator length-$84$ outlier shows that the closest long excursion
+return need not sit on the positive-cycle side at all.
+
+That benchmark is empirical and local. It does not replace the integer
+divisibility condition for a true cycle, and a low AB ratio is the easy end of
+the AB comparison. The harder statistic runs in the opposite direction: at a
+fixed positive row, among realized long windows whose endpoint gap remains
+competitive, record the **largest** cyclic AB-floor ratio. That row profile
+would say how close actual near-cycle candidates can stay to the AB envelope
+while also behaving like near returns.
+
+This distinction matters for the cycle-bound program. The examples below show
+that long positive near returns can be far from AB, but they do not yet give a
+concrete replacement for the worst AB floor used with the verified-range bound.
+To pressure that proof path, the survey must keep the adversarial top floor in
+view at each row rather than retaining only the numerically closest or
+lowest-floor examples.
+
+The tool now has a cheap targeted mode for that pass. `--row N,U` checks every
+realized excursion window in the requested row instead of filtering only the
+best unrestricted pair, and `--workers` splits seed chunks across processes.
+A first `50000`-seed `30`-bit probe with row $(149,94)$ and positive denominator
+filter already found positive windows with relative gap about $0.00942$ and AB
+ratios about $0.066$ to $0.164$. That is a better next stress test than
+collecting many more unrestricted $(65,41)$ examples.
+
+The next row-ladder probe pushed to larger seed shells:
+
+- `10,000,000` sampled `40`-bit seeds found one positive row $(317,200)$
+  window, several positive row $(233,147)$ windows, and no row $(401,253)$ or
+  $(485,306)$ windows in the mixed positive target scan;
+- a separate `5,000,000` sampled `40`-bit positive scan of rows $(401,253)$ and
+  $(485,306)$ also found no retained windows;
+- on the negative side, row $(168,106)$ appears easily and a separate
+  `5,000,000` sampled `40`-bit scan of row $(252,159)$ found four windows.
+
+Thus the current quick-probe frontier is row $(317,200)$ on the positive side
+and row $(252,159)$ on the negative side. Better power-gap rows exist farther
+out, especially positive rows $(401,253)$ and $(485,306)$, but the sampled
+above-seed excursion supply becomes the bottleneck before the row arithmetic
+does.
+
+### AB-First Row Profiles
+
+The first adversarial check reran positive rows with the target-row scanner
+ranked by AB floor ratio rather than endpoint-return score. This still records
+the return quality of the retained high-floor window. AB-first scans should run
+one target row at a time so a more common shorter row does not hide a rarer
+longer row from the same seed.
+
+| row | seed shell | seeds | matched seed excursions | best-return leader AB ratio | AB-first leader AB ratio | leader relative gap |
+|---|---|---:|---:|---:|---:|---:|
+| $(65,41)$ | exact `20` bit | $262144$ | $629$ | $0.501$ | $0.598$ | $0.01152$ |
+| $(149,94)$ | sampled `30` bit | $2000000$ | $90$ | $0.237$ | $0.354$ | $0.00942$ |
+| $(233,147)$ | sampled `40` bit | $10000000$ | $15$ | $0.161$ | $0.199$ | $0.00731$ |
+| $(317,200)$ | sampled `40` bit | $10000000$ | $1$ | $0.060$ | $0.060$ | $0.00521$ |
+
+The first three rows show why the AB-first statistic is needed. On a fixed row,
+the retained windows have nearly the same row-level return gap at the precision
+shown, yet AB-first ranking finds a materially higher cyclic floor than the
+best-return leader. Low-floor near returns alone therefore overstate the
+empirical penalty against AB.
+
+The same table still points in a useful direction. The observed high-floor
+frontier falls from about $0.60$ at row $(65,41)$ to about $0.20$ at row
+$(233,147)$ in these shells, and the only row $(317,200)$ candidate found is
+far lower. That is not yet a length law: the longer-row sample is supply-limited
+and the row $(317,200)$ entry is a single witness. The next profile should
+separate candidate count from the AB frontier before assigning the falloff to
+integer admissibility itself.
+
+The scanner now has `--profile` for that separation. In AB-first mode the
+profile sample is the highest-floor retained target-row window from each
+matched seed excursion, not only the bounded top table printed afterward. The
+profile also reports the number of seed excursions whose above-seed core is
+long enough to host the target row at all.
+
+| row | shell | matched seed excursions | AB ratio q50 | AB ratio q90 | AB ratio max |
+|---|---|---:|---:|---:|---:|
+| $(65,41)$ | exact `20` bit | $629$ | $0.345$ | $0.484$ | $0.598$ |
+| $(149,94)$ | sampled `30` bit, $2000000$ | $90$ | $0.176$ | $0.269$ | $0.354$ |
+| $(233,147)$ | first sampled `40`-bit shell, $10000000$ | $15$ | $0.143$ | $0.174$ | $0.199$ |
+| $(233,147)$ | four sampled `40`-bit shells, $40000000$ total | $42$ | $0.137$ | $0.199$ | $0.275$ |
+
+The row $(233,147)$ replication matters. Three additional independent
+`10,000,000`-seed `40`-bit shells gave $10$, $8$, and $9$ matched excursions;
+their maxima were $0.275$, $0.226$, and $0.165$. Thus the single-shell
+$0.199$ frontier is not stable, but the replicated row-$233$ distribution is
+still below the row-$(149,94)$ profile at the median, $90\%$ quantile, and
+maximum in the samples above.
+
+The next positive frontier row has not reached that profile regime. After the
+original one-hit `40`-bit shell for row $(317,200)$, three more independent
+`10,000,000`-seed `40`-bit shells and one `10,000,000`-seed `50`-bit shell
+found no additional matched seed excursions. The immediate weakness is no
+longer the AB statistic there; it is the above-seed excursion supply used by
+this survey. The supply counter makes that precise in the first comparison:
+the first row-$(233,147)$ shell had $15$ above-seed excursions long enough to
+host the target row and $15$ matches, the original row-$(317,200)$ shell had
+$1$ eligible excursion and $1$ match, and a fresh row-$(317,200)$ shell had
+neither.
+
+There is a separate fixed-floor experiment available through `--floor-bits`.
+That keeps large trajectory tails above $2^k$ after a seed drops below its own
+starting value. It may help study long row windows at a controlled value scale,
+but it changes the sample from a start-shell excursion survey to a fixed-core
+trajectory-window survey. It should be compared separately rather than used to
+inflate the above-seed supply statistic. A first side check with `40`-bit
+starts and a $2^{30}$ floor found $32$ row-$(317,200)$ matches with AB-ratio
+median about $0.089$ and maximum about $0.187$; under the same side-check
+rule row $(233,147)$ had $643$ matches, median about $0.115$, and maximum
+about $0.315$.
+
+### Row-Level Question
+
+The row ladder has predictive value for search. Rows with small
+$|2^n-3^u|/2^n$ are the first place to look for long near returns, and their
+sign separates the positive-cycle side from the closest negative examples seen
+so far. That is weaker than a row exclusion rule. For a realized integer window,
+the endpoint mismatch combines the multiplicative row error with the additive
+cyclic numerator contribution, so an unfavorable multiplicative row can still
+be partly corrected by word placement and starting scale.
+
+The theoretical question worth keeping attached to this experiment is therefore
+specific: can the affine return-error formula, together with extremal bounds on
+the additive term available from the AB or cyclic quotient program, rule out
+some rows as long near-cycle candidates at the scales relevant to the
+verified-range bound? If not, row targeting remains a probability-guided search
+strategy rather than a theorem-level speedup.
+
 ## Scaling Heuristic
 
 The row $(65,41)$ is small, but the limiting run law is not specific to that
@@ -626,7 +874,7 @@ classification.
 
 The arithmetic samples show no surprise in the positive direction:
 
-- in row $(22,13)$, every one of the $22611$ necklaces had
+- in row $(22,13)$, every one of the $22610$ necklaces had
   $\gcd(D,\rho_0,\rho_1,\ldots)=1$;
 - in row $(65,41)$, the AB word also had gcd $1$, and among $300$ random
   necklaces, $272$ had gcd $1$, $15$ had gcd $29$, $13$ had gcd $19$, and one
@@ -661,3 +909,405 @@ actually appear?}
 If that class does not rapidly collapse toward a tractable language as $R$ is
 lowered, the $10^{14}$ route is probably not viable without a new arithmetic
 idea.
+
+## Near-Cycle Reading After The Integer Survey
+
+The integer near-return survey adds a useful standalone picture even if it does
+not yet improve the AB finite bound.
+
+1. Long pairwise near returns organize first by Diophantine rows where
+   $|2^n-3^u|/2^n$ is small. The integer trajectory problem is then to ask
+   which promising rows are actually supplied by large excursion windows.
+2. Positive and negative denominator rows behave as distinct frontiers. The
+   close row $(84,53)$ is a strong negative-side witness, while the positive
+   ladder currently reaches rows $(65,41)$, $(149,94)$, $(233,147)$, and a
+   sparse row $(317,200)$ witness.
+3. On a fixed target row, good retained windows have return gaps that are nearly
+   row-determined at the visible precision. The AB-floor variation is therefore
+   a second coordinate, not a proxy for return closeness.
+4. For longer positive rows in the above-seed survey, excursion supply becomes
+   the first scarcity. Row $(317,200)$ is currently too sparse for a stable
+   AB-floor profile under that start-shell rule.
+
+The same work clarifies the AB-facing negative result. Marginal word-frequency
+constraints are too weak for a new AB + $2^{71}$ cycle bound. Long runs or
+positive extra-zero density can be absorbed by larger balanced block alphabets,
+and large centered range does not automatically impose enough loss on the exact
+reciprocal-prefix functional. A useful replacement statement would have to
+force a **weighted** drop in that functional.
+
+That points to a practical next experiment. Build controlled defect families
+around mechanical / AB words and measure which drop patterns actually lower
+minimum reciprocal-prefix weight:
+
+- uncompensated long zero-runs;
+- compensated long blocks with immediate recovery;
+- delayed recovery after a drop;
+- distributed smaller descents;
+- cyclic-root dependence of the resulting loss.
+
+The output should be a small weighted-loss calculus for defects: which local
+actions are harmless, which are expensive, and whether separated losses combine
+in a usable way. That survivor geometry is the right class to pass to arithmetic
+tests on $\rho$ modulo $D$.
+
+## Weighted Defect Pilot Around AB
+
+The first controlled pass is implemented by
+`tools/probe_weighted_drop_defects.py`.  It perturbs the AB word in a fixed row
+and keeps the exact weighted loss
+
+```math
+\log_2\frac{W_{\min,\mathrm{AB}}}{W_{\min}(b)}
+```
+
+next to centered range.  The first experiment surfaces a distinction that the
+range pilot missed.
+
+### Single and stacked local defects
+
+One arbitrary one-zero swap away from AB is a small weighted event even when it
+creates visible outer defects.  Exhaustive scans through row $(485,306)$ and a
+sample at row $(4096,2584)$ gave:
+
+| row | one-swap mode | max weighted loss | max centered range |
+|---|---|---:|---:|
+| $(65,41)$ | exhaustive | $1.408$ | $3.146$ |
+| $(149,94)$ | exhaustive | $1.505$ | $3.159$ |
+| $(233,147)$ | exhaustive | $1.533$ | $3.163$ |
+| $(485,306)$ | exhaustive | $1.560$ | $3.167$ |
+| $(4096,2584)$ | $12000$ sampled swaps | $1.578$ | $3.167$ |
+
+The leading one-swap examples are local short-span transports.  Empirically
+their weighted scale approaches a bit less than $\log_2 3$ on these rows; that
+is a candidate local scale, not yet a proved bound.
+
+Randomly stacking swaps is also much less damaging than centered range suggests.
+At row $(485,306)$:
+
+| random swap depth | median weighted loss | max sampled weighted loss | median centered range |
+|---:|---:|---:|---:|
+| $2$ | $0.991$ | $2.861$ | $4.693$ |
+| $4$ | $1.499$ | $4.027$ | $6.065$ |
+| $8$ | $2.057$ | $4.623$ | $7.824$ |
+
+Directed local search finds the expensive part of the space.  A local beam
+search with swap span at most $8$ on row $(485,306)$ reached:
+
+| beam depth | max weighted loss | leading shape |
+|---:|---:|---|
+| $4$ | $4.347$ | long local zero and one runs |
+| $8$ | $5.608$ | an $0^8 1^{14}$-type defect block |
+| $12$ | $5.796$ | an $0^9 1^{15}$-type defect block |
+
+The same depth-$8$ clustered pattern grows with row scale:
+
+| row | depth-$8$ local-beam max weighted loss |
+|---|---:|
+| $(65,41)$ | $3.258$ |
+| $(149,94)$ | $4.323$ |
+| $(233,147)$ | $4.851$ |
+| $(485,306)$ | $5.608$ |
+
+This is the first useful positive signal for Program A.  The weighted
+functional does distinguish coherent delayed recovery from scattered mild
+defects.  In particular, the row-$(485,306)$ local beam already exceeds the
+rough $4.433$-bit loss scale relevant to the $10^{12}$ target.
+
+### One giant drop saturates
+
+The next construction sorts one cyclic AB segment into a zero block followed by
+its one-block recovery.  That creates an explicit delayed-recovery defect while
+preserving the row.  Its centered range keeps growing with segment length, but
+its weighted loss plateaus:
+
+| row | segment length | max weighted loss | max centered range |
+|---|---:|---:|---:|
+| $(485,306)$ | $12$ | $3.837$ | $5.676$ |
+| $(485,306)$ | $24$ | $5.992$ | $10.356$ |
+| $(485,306)$ | $48$ | $6.203$ | $19.131$ |
+| $(485,306)$ | $96$ | $6.204$ | $36.676$ |
+| $(485,306)$ | $192$ | $6.204$ | $72.356$ |
+| $(4096,2584)$ | $24$ | $8.105$ | $10.358$ |
+| $(4096,2584)$ | $48$ | $9.510$ | $19.134$ |
+| $(4096,2584)$ | $96$ | $9.515$ | $36.686$ |
+| $(4096,2584)$ | $192$ | $9.515$ | $72.376$ |
+
+This is a sharp warning.  A single extremely long drop is not enough to make
+weighted loss track centered range.  Once the best cyclic root can sit outside
+the costly region, extending that region's internal excursion barely changes
+the minimum reciprocal-prefix weight.
+
+Even repeated copies do not add loss automatically.  Sorting evenly spaced
+length-$48$ segments gave:
+
+| row | sorted segment count | max weighted loss |
+|---|---:|---:|
+| $(485,306)$ | $1$ | $6.203$ |
+| $(485,306)$ | $2$ | $5.646$ |
+| $(485,306)$ | $4$ | $4.801$ |
+| $(485,306)$ | $8$ | $3.755$ |
+| $(4096,2584)$ | $1$ | $9.510$ |
+| $(4096,2584)$ | $2$ | $8.394$ |
+| $(4096,2584)$ | $4$ | $7.337$ |
+| $(4096,2584)$ | $8$ | $6.309$ |
+
+These repeated blocks add local recovery mass as well as descents, so they make
+the worst root less bad.  Raw defect count, maximum run length, and centered
+range are all insufficient summaries.
+
+### Next metric
+
+The next practical statistic should be rooted and weighted.  For every cyclic
+root, record how long reciprocal-prefix mass remains suppressed before recovery
+and then minimize that profile over roots.  The experiment to run after this
+pilot is therefore:
+
+1. extract rooted weighted prefix profiles for the AB word, the expensive
+   clustered delayed-recovery words, and the cheap repeated-block words;
+2. compress those profiles into a coverage or delayed-recovery statistic that
+   predicts $W_{\min}$ better than centered range;
+3. compare that statistic against high-floor positive near-return survivors in
+   rows $(65,41)$, $(149,94)$, and $(233,147)$ before asking for a theorem.
+
+The theorem-facing question has sharpened: can integer-cycle admissibility force
+weighted delayed recovery at **every** root that could carry a high floor, not
+merely some large descent somewhere in the cyclic word?
+
+## Rooted Weighted-Recovery Target
+
+The next Program A object should stay rooted and AB-anchored.  For a cyclic word
+$b$ and a chosen root $r$, write
+
+```math
+P_{r,j}
+  =
+\frac{3^{\sum_{i<j} b_{r+i}}}{2^j},
+```
+
+and let a one at rooted step $j$ contribute
+
+```math
+c_r(j)
+  =
+\mathbf{1}_{b_{r+j}=1}P_{r,j+1}^{-1}.
+```
+
+Then
+
+```math
+C_r(h)=\sum_{0\le j<h} c_r(j),
+\qquad
+W_r=C_r(n),
+\qquad
+W_{\min}(b)=\min_r W_r.
+```
+
+The existing minimum-weight diagnostic is $W_{\min}$.  The new question is how
+the minimum root reaches its weight relative to AB.  Let
+
+```math
+W_{\text{AB}}=W_{\min}(b_{\text{AB}})
+```
+
+in the same row.  The first recovery-time panel uses absolute AB mass levels
+
+```math
+T_r(q)
+  =
+\min\{h:C_r(h)\ge qW_{\text{AB}}\},
+```
+
+with `n + 1` meaning that the rooted profile never reaches the target in one
+cycle.  The first implementation tracks $q=0.01$, $0.05$, and $0.10$.
+
+The second panel compares prefix profiles directly.  At a documented AB floor
+root, let $C_{\text{AB}}(h)$ be the AB cumulative mass.  For a candidate
+minimum root define
+
+```math
+\delta_r(h)
+  =
+\frac{[C_{\text{AB}}(h)-C_r(h)]_+}{W_{\text{AB}}}.
+```
+
+The pilot stores both
+
+```math
+\max_h \delta_r(h)
+```
+
+and the normalized area
+
+```math
+\frac{1}{n}\sum_{h=1}^n \delta_r(h).
+```
+
+These quantities are implemented experimentally in
+`tools/probe_weighted_recovery_profiles.py`, with reusable contribution and
+all-root weight helpers in `collatz.bridge_analysis`.
+
+Relative cumulative shares are still useful as shape diagnostics, but they are
+not the primary recovery statistic.  A low-total root can appear to recover
+quickly after normalizing by its own failed total.  AB-anchored mass thresholds
+avoid that first trap.
+
+### First AB-Anchored Comparison
+
+The AB-anchored panel behaves as desired on the controlled counterexamples:
+
+- on row $(485,306)$ a single sorted length-$48$ delayed-recovery block does
+  not reach $5\%$ of $W_{\text{AB}}$ in one cycle and has AB-deficiency area
+  about $0.4905$;
+- four evenly spaced copies of that block remain bad but are milder: the
+  AB-deficiency area falls to about $0.4760$ and the exact weighted loss falls
+  from about $6.203$ bits to about $4.801$ bits;
+- at rows $(65,41)$, $(149,94)$, and $(233,147)$ the single sorted
+  length-$24$ block crosses from a delayed $10\%$ AB recovery threshold to
+  failing even the $5\%$ threshold as row scale grows.
+
+The same panel can reconstruct full survivor words from the retained AB-ranked
+near-return report seeds.  For the first retained tables:
+
+| retained survivor table | loss q50 | AB $T(0.10)$ q50 | deficiency area q50 |
+|---|---:|---:|---:|
+| row $(65,41)$ above-seed | $0.847$ | $7$ | $0.223$ |
+| row $(149,94)$ above-seed | $1.997$ | $34$ | $0.361$ |
+| row $(233,147)$ first above-seed shell | $2.810$ | $195$ | $0.426$ |
+| row $(233,147)$ fixed $2^{30}$ floor side table | $2.051$ | $63$ | $0.366$ |
+
+The row-$(233,147)$ above-seed replications include stronger individual
+witnesses.  Several retained windows fail to reach $10\%$ of
+$W_{\text{AB}}$ within the row, and a few fail the $5\%$ threshold too.
+The fixed-floor row-$(233,147)$ side table is materially milder, so sampling
+rule and candidate supply still matter before this becomes a row law.
+
+### Current Reading
+
+This is a better Program A target than centered range:
+
+1. it uses the exact reciprocal-prefix terms behind the AB floor;
+2. it distinguishes absolute failure to accumulate AB-scale mass from a
+   profile that only looks fast after self-normalization;
+3. it compares controlled defects with realized positive near-return survivors
+   in the same language.
+
+It is not yet a theorem-ready invariant.  Prefix-deficiency depth contains some
+of the final floor loss by construction, and the current panel only profiles a
+minimum-weight root.  The next stress tests should therefore ask:
+
+- whether a small vector of AB-anchored recovery times predicts exact weighted
+  loss on broader defect families without simply restating the objective;
+- whether root-exposure versions of these metrics explain why rerooting makes
+  repeated sorted blocks cheaper;
+- whether the strongest high-floor integer near-return survivors remain
+  unusually slow in AB-anchored recovery once larger row samples are available.
+
+The first stress check supports the first item but narrows it.  On random
+depth-$8$ AB swap defects, Pearson correlation with exact weighted loss was:
+
+| row | AB $T(0.10)$ | centered range | deficiency depth | deficiency area |
+|---|---:|---:|---:|---:|
+| $(65,41)$ | $0.358$ | $0.703$ | $0.978$ | $0.894$ |
+| $(149,94)$ | $0.642$ | $0.632$ | $0.970$ | $0.886$ |
+| $(233,147)$ | $0.712$ | $0.607$ | $0.966$ | $0.888$ |
+| $(485,306)$ | $0.755$ | $0.586$ | $0.966$ | $0.887$ |
+
+Thus one AB-anchored recovery time becomes a better coarse discriminator than
+centered range on the longer sampled rows.  Deficiency depth is much stronger
+numerically but partly tautological: at full horizon it sees the final AB
+weight deficit.  Deficiency area is more informative about duration, but it
+still carries the final deficit.  The next nontrivial compression should keep
+AB-anchored times or discounted early AB-mass profiles in view.
+
+The first root-exposure check is also a caution.  In row $(485,306)$, measuring
+which roots miss the AB $5\%$ and $10\%$ mass thresholds at the AB horizons
+does not explain the repeated-block discount by itself:
+
+| word | exact loss | all-root $5\%$ exposure | all-root $10\%$ exposure | floor-root exposure |
+|---|---:|---:|---:|---:|
+| AB | $0$ | $0$ | $0$ | $0$ |
+| one sorted length-$48$ block | $6.203$ | $0.087$ | $0.074$ | $1$ |
+| four sorted length-$48$ blocks | $4.801$ | $0.332$ | $0.283$ | $1$ |
+
+Here "floor-root exposure" restricts to roots within a factor $2$ of the
+minimum rooted weight.  Repeating the sorted blocks exposes more roots while
+making the worst floor less bad.  Any root-coverage statistic therefore needs a
+depth or mass scale, not only a count of slow roots.
+
+### Survivor-class tractability check
+
+The next probe asks the sharper Step-6 question directly.  The tool
+`tools/probe_weighted_survivor_classes.py` filters fixed-row words by exact
+weighted loss from the AB floor and optionally requires their minimum-weight
+root to reach the AB $5\%$ and $10\%$ prefix-mass thresholds no later than AB.
+It then reports two layers of structure:
+
+1. outside the AB band: cyclic Hamming distance from AB, zero-defect mass,
+   long-one-defect mass, and coarse run class;
+2. inside the AB band: cyclic gap discrepancy for the $A$-gap necklace.
+
+This is a tractability test, not a count for the long rows.  Exact rows enumerate
+necklaces.  Larger rows compare ambient fixed-weight samples, random AB-band
+necklaces, and AB-local swap samples as different importance probes.
+
+The exact small-row staircase does not show durable collapse into the AB band.
+At the tight $0.1$-bit weighted-loss budget:
+
+| row | exact necklaces | survivors | retained classes |
+|---|---:|---:|---|
+| $(15,9)$ | $335$ | $1$ | AB only |
+| $(18,11)$ | $1768$ | $7$ | $3$ AB, $3$ with `00`, $1$ long-one-run |
+| $(20,12)$ | $6310$ | $3$ | $2$ AB, $1$ with `00` |
+| $(22,13)$ | $22610$ | $11$ | $4$ AB, $7$ with `00` |
+
+The first non-AB tight survivors are not exotic: they are nearby exchange
+defects with small zero and long-one defect mass.  At these rows AB reaches the
+chosen $5\%$ and $10\%$ mass levels within one or two rooted terms, so the
+early-mass filter is effectively inert; these exact counts test weighted-floor
+geometry more than the recovery-time compression.
+
+The sampled larger rows separate the two structural failures.  Ambient
+fixed-weight samples that pass a moderate weighted-loss filter remain far
+outside AB.  More importantly, even after restricting the sample **to** the AB
+band, low weighted loss does not force the upper mechanical AB arrangement:
+
+| AB-band sample | tight budget | retained / $1200$ | retained AB distance | retained gap discrepancy |
+|---|---:|---:|---|---|
+| row $(65,41)$ | $0.1$ bits | $7$ | $4/6/8$ | $2/2/3$ |
+| row $(149,94)$ | $0.25$ bits | $5$ | $26/30/42$ | $3/4/6$ |
+| row $(233,147)$ | $0.5$ bits | $28$ | $58/72/88$ | $5/7/10$ |
+
+Each range is minimum / median / maximum over the retained sampled necklaces.
+The AB-timed $T(0.10)$ filter is nontrivial on the longer AB-band samples:
+for the rows $(149,94)$ and $(233,147)$ rows above it keeps only $1$ and $2$
+words respectively at those budgets.  But those retained words are still not
+close to the distinguished AB word in cyclic Hamming distance or gap
+discrepancy.  Shallow AB-swap samples reinforce the outside-band point: depth
+$4$ supplies low-loss `00` survivors at all three longer rows.
+
+The practical conclusion is negative but useful.  The first weighted-loss and
+AB-anchored early-mass filters do **not** make the survivor class rapidly
+collapse to a tiny AB/mechanical language at the rows now testable.  They still
+help measure loss and delayed recovery.  For a cycle-bound route, the next
+constraint must be sharper than this minimum-root floor-plus-early-mass panel,
+or it must bring arithmetic into the filtering step before expecting a
+tractable survivor family.
+
+### Parking summary
+
+This thread produced three useful outputs before parking the first AB-facing
+survivor-collapse program:
+
+1. Integer near returns organize first by Diophantine row supply and sign, not
+   by immediate resemblance to the fixed-row AB extremizer.
+2. The exact reciprocal-prefix functional matters: centered range and raw
+   defect counts can badly misread rerooted weighted loss.
+3. The first weighted-loss / early-mass survivor filters do not yield the small
+   AB or mechanical class needed for a direct arithmetic exclusion step.
+
+The tools and diagnostics remain available as comparison coordinates.  The
+active question now broadens to the sequence-structure survey in
+`sequence-structure-survey.md`: compare local-minimum blocks, row supply,
+weighted profiles, residues, rational cycles, and generalized-map controls
+before choosing another narrow proof target.
