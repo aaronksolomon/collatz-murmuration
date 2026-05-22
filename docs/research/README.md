@@ -27,23 +27,40 @@ named results, and status summaries should be reflected here.
 - `cyclic-matrix-lattice-program.md` records the sparse cyclic matrix /
   integer-lattice formulation of cycle candidates, including the Smith normal
   form observation and possible experiment paths.
+- `generalized-cycle-row-guided-hits.md` records the first reviewed
+  cross-multiplier row-guided `mx+d` hit survey and the factor-absorption
+  follow-up questions it exposes.
 - `theoretical-overview-map.md` gives a high-level map of the current
   obstruction picture: symbolic dynamics, cyclic quotients, denominator
   arithmetic, generalized `mx+d` probes, and analogies with larger
   Diophantine problems.
+- `analytic-residue-bridge.md` records the first analytic / adelic detour for
+  the cyclic numerator residue problem and narrows it to primewise residue
+  distribution on structured high-floor word families.
+- `analytic-embedding-literature-map.md` preserves the broader search mine
+  behind that detour: direct Collatz-adjacent references, non-Collatz analytic
+  ambient spaces for finite cyclic residues, and an intuitive ranking for later
+  exploration.
+- `sequence-structure-survey.md` is the current broadened exploration frame:
+  compare local-minimum blocks, row supply, rational floor geometry, weighted
+  profiles, residues, and generalized-map contrasts before starting another
+  narrow bound path.
+- `cross-family-sequence-panel.md` records the first shared panel artifact,
+  starter commands, and the analytic-residue handoff from the broadened survey.
 
 ## Parked Extensions
 
 - `hercher.md` summarizes why Hercher-style integer admissibility is stronger
-  than the direct AB envelope, and records why a naive Hercher + rational
-  minimax hybrid is not enough.
+  than the direct AB envelope, records why a naive Hercher + rational minimax
+  hybrid is not enough, and keeps open the narrower question of whether rational
+  block contrasts can feed back into an integer m-cycle admissibility test.
 - `hercher2.md` studies extra-zero distance from the AB boundary and records
   why long descent structure alone only gives constant-factor penalties unless
   stronger discrepancy information is available.
-- `near-neutral-trajectories.md` studies near-neutral integer windows and
-  bridge-range ideas.  The current status is exploratory: centered range is
-  explanatory, but the exact reciprocal-prefix functional is more forgiving,
-  and the arithmetic exclusion step remains the main obstacle.
+- `near-neutral-trajectories.md` studies near-neutral integer windows,
+  pairwise integer near returns, bridge-range ideas, and the weighted AB defect
+  pilot. It now records the negative survivor-collapse test that parks the first
+  AB weighted-loss route as an active bound program.
 - `../notebook-theme-map.md` records the side interest in realized
   power-collision denominators: prime divisibility of $2^m - 3^u$ is elementary,
   but the rational-cycle question is which collisions are realized by

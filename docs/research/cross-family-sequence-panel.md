@@ -1,0 +1,112 @@
+# Cross-Family Sequence Panel
+
+## Purpose
+
+This note records the first panel artifact for the broadened sequence-structure
+survey.  The panel is deliberately word-level: every family contributes parity
+words with provenance, and the shared summary keeps row, block, weighted-floor,
+and residue fields beside one another before another narrow theorem target is
+chosen.
+
+The first builder is:
+
+- `tools/sequence_structure_panel.py`
+
+It currently joins:
+
+- promoted rational controls, including the ordinary `11010` bridge word;
+- the same `11010` parity word as a generalized `3x+5` integral bridge;
+- AB / upper-mechanical fixed-row controls;
+- random fixed-row ordinary Collatz words;
+- exact primitive small-row necklaces;
+- low-offset generalized `mx+d` row-guided hits;
+- reconstructed integer near-return words from retained survey reports.
+
+## Starter Commands
+
+The small default panel avoids large scans:
+
+```bash
+uv run python tools/sequence_structure_panel.py
+```
+
+The first integer-facing panel should add retained above-seed reports rather
+than rerun the long scans:
+
+```bash
+uv run python tools/sequence_structure_panel.py \
+  --ab-row 65,41 \
+  --ab-row 149,94 \
+  --sample-row 65,41 \
+  --sample-row 149,94 \
+  --near-return-case '65,41=tmp/integer_near_cycles/profile_row_65_41_20bit_ab.md' \
+  --near-return-case '149,94=tmp/integer_near_cycles/profile_row_149_94_30bit_ab.md' \
+  --generalized-row 5:7,3 \
+  --top 2
+```
+
+The report files under `tmp/integer_near_cycles/` are retained working outputs,
+not a committed research dataset.  The panel reconstructs full words from the
+printed seed rows with the same row-target near-return rule used by the survey.
+
+## Shared Fields
+
+The compact terminal table currently records:
+
+| lens | fields |
+|---|---|
+| identity | family, source, map parameters, truncated parity word |
+| row | $(n,u)$ and denominator factor or bit-size label |
+| block | local-minimum count, extra-zero count, run-pair alphabet |
+| floor | minimum rational cycle coordinate, AB-floor ratio, weighted loss |
+| residue | absorbed denominator gcd and remaining denominator |
+| trajectory | near-return score and relative endpoint gap when present |
+
+The first builder leaves richer columns such as full run-pair profiles, exact
+cyclic numerator vectors, primewise residue statistics, and Hercher reciprocal
+loads for follow-up tools or exports when a comparison actually needs them.
+
+## Initial Reading
+
+The panel already separates several roles that were easy to blur:
+
+1. Rational controls demonstrate that parity-word closure over
+   $Q_{\text{odd}}$ is ambient geometry, not integer admissibility.
+2. The ordinary `11010` word and its generalized `3x+5` bridge version make the
+   offset/divisibility distinction visible on one word.
+3. Exact small rows show a full local block/floor ordering cheaply.
+4. The first reconstructed integer near-return witnesses sit beside same-row AB
+   controls with visible extra-zero and run-pair differences rather than only a
+   scalar AB ratio.
+5. The `m=5`, `(7,3)` generalized hit row supplies positive closures in a nearby
+   system instead of only ordinary `3x+1` non-hits.
+
+That is enough to justify the panel as the next comparison surface, but not yet
+enough to promote a single statistic.  The next pass should compare cohorts,
+not only hand-picked rows:
+
+- integer near-return survivors versus random fixed-row words on rows
+  $(65,41)$ and $(149,94)$;
+- exact ordinary rows small enough to enumerate;
+- all low-offset hits in the small `m=5` rows `(5,2)` and `(7,3)`;
+- the factor-rich scaled generalized row `(14,6)` only after the small baseline
+  is in hand.
+
+## Analytic Residue Handoff
+
+The panel fields make the next analytic pilot concrete.  After one structured
+ordinary word family is selected from the panel, choose one prime-power factor
+$p^a\mid D$ and compare
+
+```math
+\rho_k(b)\pmod{p^a}
+```
+
+for that family against same-row fixed-weight controls.  The first statistic
+should be finite and explicit: zero-hit rate, absorbed denominator factors, and
+nontrivial Fourier coefficients of the residue pushforward.  Torus or broader
+adelic language should explain that finite comparison rather than precede it.
+
+The first exact fixed-row probe for that handoff is now
+`tools/probe_residue_families.py`; its initial calibration is recorded in
+`analytic-residue-bridge.md`.
