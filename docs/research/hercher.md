@@ -338,6 +338,42 @@ The reasonable stopping position is:
    that provably destroys near-critical balanced families rather than merely
    perturbing them.
 
+## Open Rational-To-M-Cycle Question
+
+The broadened sequence-structure survey should keep one Hercher-facing question
+open without overstating it.
+
+The rational $Q_{\text{odd}}$ class is useful because every parity word has a
+rational cycle coordinate.  It exposes fixed-row extremals, block alphabets,
+weighted floor profiles, and residue data without first satisfying positive
+integer admissibility.  That freedom is also why the Hercher / Simons force is
+lost there: m-cycle bounds exploit local-minimum blocks together with
+positive-integer order, reciprocal estimates above a verified threshold,
+congruences, and residue restrictions.
+
+The open question is not whether a broad rational theorem directly improves an
+integer m-cycle bound.  That is unlikely without restoring the missing
+admissibility hypotheses.  The narrower useful question is:
+
+> Does the rational class reveal a block-coordinate extremal statement, a
+> residue contrast, or a negative control that sharpens a concrete
+> Hercher-style integer admissibility computation once carried back to
+> positive m-cycles?
+
+Examples that would count:
+
+1. a rational floor or reciprocal inequality stated in the same
+   $(k_i,\ell_i)$ block variables used by the m-cycle arguments;
+2. a rational counterfamily showing that a tempting statistic cannot constrain
+   cycles without an integer congruence hypothesis;
+3. a structured block family whose $\rho$ residues are already visibly hostile
+   to divisibility before a row-scale m-cycle estimate is attempted;
+4. a generalized `mx+d` contrast that separates balanced symbolic block
+   geometry from the special `3x+1` integer obstruction.
+
+Until one of those appears, the rational and Hercher threads should be compared
+in survey tables rather than forced into a premature hybrid bound.
+
 ## References
 
 - C. Hercher, "There are no Collatz m-Cycles with m <= 91," *Journal of Integer

@@ -110,6 +110,9 @@ The recent experiments support this view:
 - prime-denominator rows behave like random residue spaces with almost no
   absorbed obstruction;
 - composite-denominator rows show sporadic large absorbed factors;
+- the first cross-multiplier row-guided scan isolates the `m=5`,
+  $(n,u)=(7,3)$ row as a small-denominator closure-rich case and points to its
+  factor-rich scaled row $(14,6)$ as a sharper absorption test;
 - long low-offset `mx+d` cycles exist, but blind random sampling at larger
   lengths finds essentially nothing.
 
@@ -186,6 +189,33 @@ parity word -> rational affine cycle -> cyclic quotient obstruction -> integer o
 
 The current matrix/SNF result clarifies the interface but does not remove it.
 
+## Integer And Rational Sequence Structure
+
+The first AB weighted-survivor program adds a practical warning to the
+three-world picture.  The rational fixed-row problem can have a sharp extremal
+word without producing a small class of integer-relevant near-extremal words.
+The AB minimax theorem is still a real rational-cycle theorem, but the first
+weighted-loss and minimum-root early-mass filters did not collapse sampled
+survivors into an AB / upper-mechanical language.
+
+The next active survey therefore compares several sequence coordinate systems
+instead of extending one rational frontier:
+
+- local-minimum blocks $(k_i,\ell_i)$ and m-cycle statistics;
+- Diophantine row data and integer trajectory row supply;
+- cyclic floors and weighted reciprocal-prefix diagnostics;
+- cyclic residues and divisibility when a rational word is filtered back toward
+  an integer orbit;
+- generalized-map and $Q_{\text{odd}}$ contrasts.
+
+This has a direct relation to the Hercher / Simons line.  Their bounds stay in
+the positive-integer class, where local minima, verified-range thresholds,
+reciprocal block estimates, and congruence information still constrain the
+objects.  In $Q_{\text{odd}}$, every parity word has a rational cycle
+coordinate, so many integer exclusions have been relaxed away.  Rational data
+may still help by giving block-coordinate extremals, residue contrasts, or
+negative controls, but it is not itself an m-cycle admissibility theorem.
+
 ## Candidate Bridges
 
 Several abstractions look worth keeping in view because they produce finite
@@ -209,15 +239,21 @@ improves an existing search.
 
 ## Current Practical Program
 
-The most grounded path is:
+The most grounded path is now staged:
 
-1. Use the cyclic matrix theorem as infrastructure.
-2. Treat $\mathbb{Z}/D\mathbb{Z}$ as the exact obstruction space for fixed
-   words.
-3. Measure how $\rho(b)$ is distributed inside this space by row `(n,u)`.
-4. Track exceptional rows where `D` is small or highly factorable.
-5. Use generalized `mx+d` cycles to understand near misses and rare closures.
-6. Look for any invariant that beats the random-residue model.
+1. Use the cyclic matrix theorem and AB minimax theorem as infrastructure and
+   rational baselines.
+2. Run the cross-family sequence survey in
+   `sequence-structure-survey.md`, keeping integer, rational, and generalized
+   samples labeled separately.
+3. Treat $\mathbb{Z}/D\mathbb{Z}$ as the exact obstruction space when the
+   survey returns to integer admissibility for fixed words.
+4. Measure how $\rho(b)$ is distributed inside this space by row `(n,u)` and
+   by structured block family, not only in unrestricted samples.
+5. Track exceptional rows where `D` is small or highly factorable.
+6. Use generalized `mx+d` cycles to understand near misses and rare closures.
+7. Narrow back to a bound target only after a statistic survives the rational /
+   integer / generalized contrasts and interacts with admissibility.
 
 This does not yet look like a Langlands-type program. The lesson from modern
 Diophantine geometry is still useful: if Collatz is tractable by large

@@ -585,6 +585,12 @@ exact-hit pressure with denominator factorization, since low `d_min` events
 depend on absorbing large factors of $D_m(n,u)$ rather than only on exact
 closure.
 
+The first reviewed cross-multiplier row survey and structured small-row hit
+table are now summarized in `generalized-cycle-row-guided-hits.md`. That note
+records the exceptional `m=5`, `(n,u)=(7,3)` row and the next factor-rich
+`(14,6)` comparison row without turning this lattice-program note into a scan
+log.
+
 ### Denominator Gap as the Crux
 
 The quotient theorem isolates why $2^n-3^u$ is central. For fixed `(n,u)`,
