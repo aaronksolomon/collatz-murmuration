@@ -38,8 +38,8 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [x] Move package code to root `collatz`.
 - [x] Remove duplicate package metadata and stale `.egg-info` directories.
 - [ ] Keep temporary import compatibility only where needed to avoid breaking active notebooks during migration.
-- [ ] Establish clear module boundaries for core maps, sequence utilities, parity utilities, cosets, trees, plotting, display, and IO.
-- [ ] Keep pure math modules independent of IPython, Bokeh, Matplotlib, Rich, and notebook runtime behavior.
+- [x] Establish clear module boundaries for core maps, sequence utilities, parity utilities, cosets, trees, plotting, display, and IO.
+- [x] Keep pure math modules independent of IPython, Bokeh, Matplotlib, Rich, and notebook runtime behavior.
 
 ## Priority: P0 Initial Test Suite
 
@@ -47,7 +47,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [x] Add focused tests for `math_utils` parity, division, base conversion, logs, and factorization behavior.
 - [x] Add tests for `collatz_function`, `inv_collatz_map`, `generate_iterates`, and cycle detection.
 - [x] Add tests for parity sequence helpers and binary sequence conversion helpers.
-- [ ] Add smoke/regression tests for stable coset transforms before rewriting coset internals.
+- [x] Add smoke/regression tests for stable coset transforms before rewriting coset internals.
 - [x] Add regression tests for `PowerCosetSymbolic`, generalized `Ctree`, and `inv_collatz_map`-backed tree construction.
 - [ ] Convert useful notebook test cells into pytest tests instead of keeping assertions only in notebooks.
 - [x] Convert stable cycle notebook formulas for parity-vector affine maps, denominators, numerators, AB block construction, and reverse residual sums into pytest-covered package code.
@@ -96,7 +96,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 
 - [x] Rewrite `README.md` around the new setup, test workflow, notebook workflow, and repository map.
 - [x] Document the difference between library code, experiments, references, generated artifacts, and archived material.
-- [ ] Create standalone markdown docs in `docs/` explaining the main code modules and how they fit together.
+- [x] Create standalone markdown docs in `docs/` explaining the main code modules and how they fit together.
 - [x] Create standalone markdown docs in `docs/` summarizing major research threads, results, conjectures, and open questions.
 - [ ] Create notebook companion docs in `docs/` for important notebook groups such as sequence parity, parity ratios, symbolic cosets, cycles, trees, and partition layers.
 - [x] Create a notebook import modernization plan.

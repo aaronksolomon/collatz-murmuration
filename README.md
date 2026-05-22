@@ -17,6 +17,8 @@ current migration plan lives in `TODO.md`.
 
 See `docs/repository-materials.md` for how library code, experiments,
 references, generated artifacts, and archived material are separated.
+See `docs/module-boundaries.md` for the current package-boundary map and split
+targets.
 
 ## Setup
 
