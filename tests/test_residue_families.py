@@ -1,6 +1,10 @@
+import random
+
 from tools.probe_residue_families import (
     fixed_row_words,
     largest_fourier_coefficient,
+    quantiles_10_50_90,
+    sample_residue_baseline,
     summarize_family,
 )
 
@@ -26,3 +30,49 @@ def test_family_summary_counts_canonical_root_zero_hits() -> None:
     assert summary.zero_hits == 0
     assert summary.absorbed_count == 0
     assert summary.distinct_residues == 2
+
+
+def test_baseline_quantiles_are_attached_to_family_summary() -> None:
+    words = fixed_row_words(5, 3, primitive_only=False)
+    summary = summarize_family(
+        "row",
+        words,
+        denominator=5,
+        modulus=5,
+        baseline_summaries=((0, 1), (1, 2), (3, 2), (2, 3), (4, 4)),
+    )
+
+    assert summary.baseline_zero_quantiles == (0, 2, 3)
+    assert summary.baseline_distinct_quantiles == (1, 2, 3)
+
+
+def test_quantiles_reject_empty_samples() -> None:
+    assert quantiles_10_50_90(()) is None
+
+
+def test_sample_residue_baseline_handles_edge_sizes() -> None:
+    rng = random.Random(1)
+
+    assert sample_residue_baseline((0, 1), sample_size=0, samples=3, rng=rng) == ()
+    assert sample_residue_baseline((0, 1), sample_size=3, samples=3, rng=rng) == ()
+    assert sample_residue_baseline((0, 1, 0), sample_size=3, samples=2, rng=rng) == (
+        (2, 2),
+        (2, 2),
+    )
+
+
+def test_sample_residue_baseline_is_deterministic_for_seed() -> None:
+    left = sample_residue_baseline(
+        (0, 1, 2, 0, 3),
+        sample_size=2,
+        samples=5,
+        rng=random.Random(7),
+    )
+    right = sample_residue_baseline(
+        (0, 1, 2, 0, 3),
+        sample_size=2,
+        samples=5,
+        rng=random.Random(7),
+    )
+
+    assert left == right

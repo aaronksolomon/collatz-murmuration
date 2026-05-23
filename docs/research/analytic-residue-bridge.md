@@ -205,21 +205,27 @@ shows the `2617` divisor absorbed more often than the random divisor baseline
 in the full exact row.  The first family table gives two canonical-root zero
 hits among `335` necklaces and one of those hits inside the tiny high-floor /
 AB-admissible side.  That is a lead, but the modulus is much larger than the
-row sample and the structured families there have only a few words, so large
-Fourier coefficients are easy to produce and should not be read as a
-macroscopic bias yet.
+row sample and the structured families there have only a few words.  The
+size-matched baseline now makes the caution sharper: under the default
+complement baseline, samples of size `3` or `4` usually have no zero hits, so
+the structured hit is visible, but a single hit in such a tiny family is still
+not a stable macroscopic bias.
 
 The row $(18,11)$ modulo `11` is the better calibration check.  The full exact
 primitive row has zero-hit rate close to `1/11` and a small largest nontrivial
 Fourier coefficient.  The same table reports no zero hits among the first
-high-floor or AB-admissible subfamilies.  That separation is worth repeating on
-other rows, but the immediate lesson is methodological: the pilot must print
-family sizes and residue support before spectral language is interpreted.
+high-floor or AB-admissible subfamilies.  With size-matched baselines, those
+zeros sit below the random same-row median, while `long_one_run` stays close to
+baseline.  That separation is worth repeating on other rows, but the immediate
+lesson is methodological: the pilot must print family sizes, residue support,
+and same-size calibration before spectral language is interpreted.
 
 Next refinements:
 
-1. compare one structured family against a size-matched random fixed-row
-   baseline, not only the full fixed-row cohort;
+1. use the new size-matched baseline columns in
+   `tools/probe_residue_families.py` before interpreting small structured
+   families; the first baseline samples same-size subsets from the fixed-row
+   necklace universe and reports `zero hits` and residue-support quantiles;
 2. support several cyclic roots or the full residue vector once the canonical
    root statistic is stable;
 3. revisit larger moduli only when the family is large enough or a transfer

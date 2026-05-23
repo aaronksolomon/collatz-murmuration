@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import cmath
+import random
 from collections import Counter
 from dataclasses import dataclass
 from math import gcd, tau
@@ -38,6 +39,8 @@ class ResidueFamilySummary:
     distinct_residues: int
     largest_fourier_frequency: int | None
     largest_fourier_magnitude: float | None
+    baseline_zero_quantiles: tuple[int, int, int] | None = None
+    baseline_distinct_quantiles: tuple[int, int, int] | None = None
 
 
 def parse_row(text: str) -> tuple[int, int]:
@@ -101,27 +104,69 @@ def largest_fourier_coefficient(
     return best_frequency, best_magnitude
 
 
+def quantiles_10_50_90(values: tuple[int, ...]) -> tuple[int, int, int] | None:
+    """Return nearest-rank 10/50/90 percentiles for integer samples."""
+    if not values:
+        return None
+    ordered = sorted(values)
+    last_index = len(ordered) - 1
+    return (
+        ordered[int(0.10 * last_index)],
+        ordered[int(0.50 * last_index)],
+        ordered[int(0.90 * last_index)],
+    )
+
+
+def sample_residue_baseline(
+    residue_pool: tuple[int, ...],
+    *,
+    sample_size: int,
+    samples: int,
+    rng: random.Random,
+) -> tuple[tuple[int, int], ...]:
+    """Sample same-size residue summaries from a fixed-row baseline pool."""
+    if sample_size < 0:
+        raise ValueError("sample_size must be non-negative")
+    if samples < 0:
+        raise ValueError("samples must be non-negative")
+    if sample_size == 0 or samples == 0 or sample_size > len(residue_pool):
+        return ()
+
+    indices = range(len(residue_pool))
+    summaries = []
+    for _ in range(samples):
+        sampled = [residue_pool[index] for index in rng.sample(indices, sample_size)]
+        summaries.append((sum(residue == 0 for residue in sampled), len(set(sampled))))
+    return tuple(summaries)
+
+
 def summarize_family(
     label: str,
     words: tuple[tuple[int, ...], ...],
     *,
     denominator: int,
     modulus: int,
+    baseline_summaries: tuple[tuple[int, int], ...] = (),
 ) -> ResidueFamilySummary:
     """Return finite residue statistics for one family."""
     residues = residues_at_root(words, modulus=modulus)
     frequency, magnitude = largest_fourier_coefficient(residues, modulus=modulus)
+    zero_quantiles = quantiles_10_50_90(tuple(zero_hits for zero_hits, _ in baseline_summaries))
+    distinct_quantiles = quantiles_10_50_90(
+        tuple(distinct_residues for _, distinct_residues in baseline_summaries)
+    )
     return ResidueFamilySummary(
         label=label,
         count=len(words),
         zero_hits=sum(residue == 0 for residue in residues),
         absorbed_count=sum(
-            gcd(denominator, abs(rho_vector(word)[0])) % modulus == 0
-            for word in words
+            gcd(denominator, abs(rho_vector(word)[0])) % modulus == 0 for word in words
         ),
         distinct_residues=len(set(residues)),
         largest_fourier_frequency=frequency,
         largest_fourier_magnitude=magnitude,
+        baseline_zero_quantiles=zero_quantiles,
+        baseline_distinct_quantiles=distinct_quantiles,
     )
 
 
@@ -155,6 +200,14 @@ def format_fourier(summary: ResidueFamilySummary) -> str:
     return f"t={summary.largest_fourier_frequency}; {summary.largest_fourier_magnitude:.3f}"
 
 
+def format_quantiles(quantiles: tuple[int, int, int] | None) -> str:
+    """Format 10/50/90 baseline quantiles."""
+    if quantiles is None:
+        return "-"
+    low, median, high = quantiles
+    return f"{low}/{median}/{high}"
+
+
 def print_summaries(
     summaries: tuple[ResidueFamilySummary, ...],
     *,
@@ -162,6 +215,8 @@ def print_summaries(
     odd_steps: int,
     denominator: int,
     modulus: int,
+    baseline_samples: int,
+    baseline_source: str,
 ) -> None:
     """Print one residue pilot table."""
     print("# Fixed-Row Residue Family Pilot")
@@ -170,19 +225,28 @@ def print_summaries(
         f"row ({length},{odd_steps}) D={denominator} factors={factor_string(denominator)} "
         f"modulus={modulus}"
     )
-    print("| family | words | zero hits | zero rate | absorbed q | residues | max Fourier |")
-    print("|---|---:|---:|---:|---:|---:|---|")
+    print(
+        "| family | words | zero hits | baseline zero q10/50/90 | zero rate | "
+        "root0 absorbed q | residues | baseline residues q10/50/90 | max Fourier |"
+    )
+    print("|---|---:|---:|---:|---:|---:|---:|---:|---|")
     for summary in summaries:
         zero_rate = summary.zero_hits / summary.count if summary.count else 0
         print(
             f"| {summary.label} | {summary.count} | {summary.zero_hits} | "
+            f"{format_quantiles(summary.baseline_zero_quantiles)} | "
             f"{zero_rate:.3%} | {summary.absorbed_count} | {summary.distinct_residues} | "
+            f"{format_quantiles(summary.baseline_distinct_quantiles)} | "
             f"{format_fourier(summary)} |"
         )
     print()
     print("Notes:")
     print("- Residues use the canonical parity-necklace root.")
-    print("- `absorbed q` counts words whose canonical-root gcd with D contains the modulus.")
+    print(
+        f"- Baselines use {baseline_samples} same-size random subsets from the "
+        f"`{baseline_source}` fixed-row necklace universe when that pool is large enough."
+    )
+    print("- `root0 absorbed q` counts words whose canonical-root gcd with D contains the modulus.")
     print("- Fourier magnitudes are normalized nontrivial coefficients on Z/qZ.")
 
 
@@ -192,6 +256,26 @@ def validate_args(args: argparse.Namespace) -> None:
         raise SystemExit("--modulus must be greater than 1")
     if args.minimum_ab_ratio < 0:
         raise SystemExit("--minimum-ab-ratio must be non-negative")
+    if args.baseline_samples < 0:
+        raise SystemExit("--baseline-samples must be non-negative")
+
+
+def baseline_pool(
+    *,
+    all_words: tuple[tuple[int, ...], ...],
+    family_words: tuple[tuple[int, ...], ...],
+    modulus: int,
+    source: str,
+) -> tuple[int, ...]:
+    """Return residues for the same-row baseline universe."""
+    if source == "all":
+        pool_words = all_words
+    elif source == "complement":
+        family_set = set(family_words)
+        pool_words = tuple(word for word in all_words if word not in family_set)
+    else:
+        raise ValueError(f"unknown baseline source: {source}")
+    return residues_at_root(pool_words, modulus=modulus)
 
 
 def main() -> None:
@@ -200,6 +284,9 @@ def main() -> None:
     parser.add_argument("--modulus", type=int, default=2617)
     parser.add_argument("--minimum-ab-ratio", type=float, default=0.9)
     parser.add_argument("--primitive-only", action="store_true")
+    parser.add_argument("--baseline-samples", type=int, default=200)
+    parser.add_argument("--baseline-source", choices=("complement", "all"), default="complement")
+    parser.add_argument("--seed", type=int, default=20260523)
     args = parser.parse_args()
     validate_args(args)
 
@@ -211,24 +298,51 @@ def main() -> None:
 
     families = (
         ("all", words),
-        (f"AB floor >= {args.minimum_ab_ratio:g}", high_floor_words(
-            words,
-            minimum_ab_ratio=args.minimum_ab_ratio,
-        )),
+        (
+            f"AB floor >= {args.minimum_ab_ratio:g}",
+            high_floor_words(
+                words,
+                minimum_ab_ratio=args.minimum_ab_ratio,
+            ),
+        ),
         ("ab_admissible", structural_words(words, label="ab_admissible")),
         ("has_00", structural_words(words, label="has_00")),
         ("long_one_run", structural_words(words, label="long_one_run")),
     )
-    summaries = tuple(
-        summarize_family(label, family_words, denominator=denominator, modulus=args.modulus)
-        for label, family_words in families
-    )
+    rng = random.Random(args.seed)
+    summaries = []
+    for label, family_words in families:
+        baseline_summaries = ()
+        if label != "all":
+            pool = baseline_pool(
+                all_words=words,
+                family_words=family_words,
+                modulus=args.modulus,
+                source=args.baseline_source,
+            )
+            baseline_summaries = sample_residue_baseline(
+                pool,
+                sample_size=len(family_words),
+                samples=args.baseline_samples,
+                rng=rng,
+            )
+        summaries.append(
+            summarize_family(
+                label,
+                family_words,
+                denominator=denominator,
+                modulus=args.modulus,
+                baseline_summaries=baseline_summaries,
+            )
+        )
     print_summaries(
-        summaries,
+        tuple(summaries),
         length=length,
         odd_steps=odd_steps,
         denominator=denominator,
         modulus=args.modulus,
+        baseline_samples=args.baseline_samples,
+        baseline_source=args.baseline_source,
     )
 
 
