@@ -910,6 +910,48 @@ If that class does not rapidly collapse toward a tractable language as $R$ is
 lowered, the $10^{14}$ route is probably not viable without a new arithmetic
 idea.
 
+### Step 7a: high floor versus cokernel absorption
+
+The first direct compatibility probe is now `tools/probe_floor_cokernel.py`.
+It buckets fixed-row words by AB-floor ratio and measures how much of the cyclic
+cokernel denominator is absorbed:
+
+```math
+g(b)=\gcd(D(n,u),\rho_0(b)),
+\qquad
+\text{missing}(b)=D/g(b).
+```
+
+The rooted gcd is enough because cyclic rotations multiply $\rho_k$ by units
+modulo the odd denominator, so the gcd is rotation-invariant.
+
+Exact primitive rows through the small composite-denominator tests give a
+tentative but not decisive signal:
+
+- row $(18,11)$: all `1768` primitive necklaces have `162` nontrivial
+  absorptions, but the `15` words with floor ratio at least `0.9` have none;
+- row $(23,14)$: all `35530` primitive necklaces have `455` nontrivial
+  absorptions, but the `49` words with floor ratio at least `0.9` have none;
+- row $(20,12)$: the high-floor bucket loses the large `1753` absorption seen
+  in the full row, but still has one small `5` absorption among the top words;
+- row $(24,15)$: the high-floor bucket retains only the small factor `13`, not
+  the rare large `186793` absorption visible in the full row.
+
+A sampled larger-row check is consistent with caution rather than proof:
+random fixed-row samples on $(65,41)$, $(149,94)$, and $(233,147)$ show no exact
+hits, and the highest-floor samples mostly have no better absorption than the
+ambient row.  This is the right shape for a cycle-length-facing probe, but the
+current evidence is only a lead:
+
+```math
+\text{high floor}
+\quad\text{may be incompatible with large cokernel absorption,}
+```
+
+not yet a theorem.  The next useful version should condition much closer to the
+dangerous-row floor threshold and compare against same-size high-floor baselines
+rather than raw fixed-row samples.
+
 ## Near-Cycle Reading After The Integer Survey
 
 The integer near-return survey adds a useful standalone picture even if it does

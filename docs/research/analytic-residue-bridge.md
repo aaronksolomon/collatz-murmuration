@@ -226,6 +226,20 @@ full-vector hits modulo the tested factor.  That should not be assumed in
 larger rows, but it means the first lead is not merely a bad choice of cyclic
 root.
 
+A small completeness pass over modest factors on the next exact rows mostly
+reinforces the diagnostic reading:
+
+- row $(20,12)$ modulo `59`: the full row is close to the `1/59` rate, while
+  the `AB floor >= 0.9` bucket has no hits among `2` words;
+- row $(23,14)$ modulo `79`: the full row is close to the `1/79` rate, while
+  both `AB floor >= 0.9` and `ab_admissible` have no hits;
+- row $(24,15)$ modulo `13`: the high-floor buckets behave close to the
+  same-size baseline, with two hits among `19` high-floor words.
+
+These tables are useful as calibration, but the broader lesson is negative for
+a generic residue program: small-factor residue statistics mostly look like
+random cyclic-group behavior unless a much sharper word class is imposed.
+
 Next refinements:
 
 1. use the new size-matched baseline columns in
