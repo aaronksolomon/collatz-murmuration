@@ -30,6 +30,7 @@ build/
 *.log
 output.log
 error.log
+tmp/
 notebooks/bokeh_plots/
 notebooks/data_images/
 *.tmp
