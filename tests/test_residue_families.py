@@ -1,5 +1,7 @@
 import random
+from math import gcd
 
+from collatz.cycles import rho_vector
 from tools.probe_residue_families import (
     fixed_row_words,
     largest_fourier_coefficient,
@@ -29,7 +31,25 @@ def test_family_summary_counts_canonical_root_zero_hits() -> None:
     assert summary.count == 2
     assert summary.zero_hits == 0
     assert summary.absorbed_count == 0
+    assert summary.any_root_zero_hits == 0
+    assert summary.all_root_zero_hits == 0
+    assert summary.full_absorbed_count == 0
     assert summary.distinct_residues == 2
+
+
+def test_family_summary_tracks_full_cyclic_root_absorption() -> None:
+    words = fixed_row_words(6, 3, primitive_only=False)
+    summary = summarize_family("row", words, denominator=7, modulus=7)
+
+    expected_any = sum(any(root % 7 == 0 for root in rho_vector(word)) for word in words)
+    expected_all = sum(all(root % 7 == 0 for root in rho_vector(word)) for word in words)
+    expected_full_absorbed = sum(
+        gcd(7, *(abs(root) for root in rho_vector(word))) % 7 == 0 for word in words
+    )
+
+    assert summary.any_root_zero_hits == expected_any
+    assert summary.all_root_zero_hits == expected_all
+    assert summary.full_absorbed_count == expected_full_absorbed
 
 
 def test_baseline_quantiles_are_attached_to_family_summary() -> None:

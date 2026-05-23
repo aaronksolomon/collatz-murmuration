@@ -220,14 +220,22 @@ baseline.  That separation is worth repeating on other rows, but the immediate
 lesson is methodological: the pilot must print family sizes, residue support,
 and same-size calibration before spectral language is interpreted.
 
+The first cyclic-root expansion did not separate `root0`, `any root`, and
+`all roots` on these two rows: the local hits that appear are already
+full-vector hits modulo the tested factor.  That should not be assumed in
+larger rows, but it means the first lead is not merely a bad choice of cyclic
+root.
+
 Next refinements:
 
 1. use the new size-matched baseline columns in
    `tools/probe_residue_families.py` before interpreting small structured
    families; the first baseline samples same-size subsets from the fixed-row
    necklace universe and reports `zero hits` and residue-support quantiles;
-2. support several cyclic roots or the full residue vector once the canonical
-   root statistic is stable;
+2. interpret the new cyclic-root columns separately: `zero hits` and
+   `root0 absorbed q` are canonical-root diagnostics, `any root 0` detects a
+   weaker local contact with the residue obstruction, and `all roots 0` /
+   `full absorbed q` is the actual full-vector local requirement;
 3. revisit larger moduli only when the family is large enough or a transfer
    description replaces brute empirical Fourier scans.
 

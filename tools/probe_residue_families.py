@@ -36,6 +36,9 @@ class ResidueFamilySummary:
     count: int
     zero_hits: int
     absorbed_count: int
+    any_root_zero_hits: int
+    all_root_zero_hits: int
+    full_absorbed_count: int
     distinct_residues: int
     largest_fourier_frequency: int | None
     largest_fourier_magnitude: float | None
@@ -149,7 +152,8 @@ def summarize_family(
     baseline_summaries: tuple[tuple[int, int], ...] = (),
 ) -> ResidueFamilySummary:
     """Return finite residue statistics for one family."""
-    residues = residues_at_root(words, modulus=modulus)
+    root_vectors = tuple(rho_vector(word) for word in words)
+    residues = tuple(root_vector[0] % modulus for root_vector in root_vectors)
     frequency, magnitude = largest_fourier_coefficient(residues, modulus=modulus)
     zero_quantiles = quantiles_10_50_90(tuple(zero_hits for zero_hits, _ in baseline_summaries))
     distinct_quantiles = quantiles_10_50_90(
@@ -160,7 +164,17 @@ def summarize_family(
         count=len(words),
         zero_hits=sum(residue == 0 for residue in residues),
         absorbed_count=sum(
-            gcd(denominator, abs(rho_vector(word)[0])) % modulus == 0 for word in words
+            gcd(denominator, abs(root_vector[0])) % modulus == 0 for root_vector in root_vectors
+        ),
+        any_root_zero_hits=sum(
+            any(root % modulus == 0 for root in root_vector) for root_vector in root_vectors
+        ),
+        all_root_zero_hits=sum(
+            all(root % modulus == 0 for root in root_vector) for root_vector in root_vectors
+        ),
+        full_absorbed_count=sum(
+            gcd(denominator, *(abs(root) for root in root_vector)) % modulus == 0
+            for root_vector in root_vectors
         ),
         distinct_residues=len(set(residues)),
         largest_fourier_frequency=frequency,
@@ -227,15 +241,18 @@ def print_summaries(
     )
     print(
         "| family | words | zero hits | baseline zero q10/50/90 | zero rate | "
-        "root0 absorbed q | residues | baseline residues q10/50/90 | max Fourier |"
+        "root0 absorbed q | any root 0 | all roots 0 | full absorbed q | "
+        "residues | baseline residues q10/50/90 | max Fourier |"
     )
-    print("|---|---:|---:|---:|---:|---:|---:|---:|---|")
+    print("|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|")
     for summary in summaries:
         zero_rate = summary.zero_hits / summary.count if summary.count else 0
         print(
             f"| {summary.label} | {summary.count} | {summary.zero_hits} | "
             f"{format_quantiles(summary.baseline_zero_quantiles)} | "
-            f"{zero_rate:.3%} | {summary.absorbed_count} | {summary.distinct_residues} | "
+            f"{zero_rate:.3%} | {summary.absorbed_count} | "
+            f"{summary.any_root_zero_hits} | {summary.all_root_zero_hits} | "
+            f"{summary.full_absorbed_count} | {summary.distinct_residues} | "
             f"{format_quantiles(summary.baseline_distinct_quantiles)} | "
             f"{format_fourier(summary)} |"
         )
@@ -247,6 +264,7 @@ def print_summaries(
         f"`{baseline_source}` fixed-row necklace universe when that pool is large enough."
     )
     print("- `root0 absorbed q` counts words whose canonical-root gcd with D contains the modulus.")
+    print("- `full absorbed q` requires the modulus in the gcd of D and every cyclic numerator.")
     print("- Fourier magnitudes are normalized nontrivial coefficients on Z/qZ.")
 
 
