@@ -1018,6 +1018,27 @@ does, however, validate the frontier-score diagnostic: if a future search finds
 large absorption and high floor together, it should stand out sharply from these
 near-return cohorts.
 
+The first explicit search probe is `tools/search_cycle_frontier.py`.  It keeps
+the same combined floor/cokernel metrics but changes the search question from
+ambient ranking to bounded-loss discovery:
+
+```math
+\text{within floor ratio } \ge 2^{-R},\text{ how much of }D\text{ can be absorbed?}
+```
+
+The first small runs used random fixed-row words, AB-shell mutations, and a
+pressure-ranked mutation beam.  On row $(233,147)$, random sampling found
+`gcd=5` at floor `0.323`, while an `8`-swap AB shell found the same absorption
+at floor `0.711`.  On row $(317,200)$, random sampling found `gcd=2593` only at
+floor `0.061`; the AB shell found `gcd=6791` at floor `0.139`, and the beam
+found `gcd=2593` at floor `0.295`.
+
+This is not yet a positive cycle signal, but it is a better search protocol:
+protect floor by a loss cap, then hunt absorption inside that shell.  The next
+version should target factors of $D$ directly rather than waiting for random
+absorption, because scalar pressure alone can still reward low-floor factor
+hits too strongly.
+
 ## Near-Cycle Reading After The Integer Survey
 
 The integer near-return survey adds a useful standalone picture even if it does
