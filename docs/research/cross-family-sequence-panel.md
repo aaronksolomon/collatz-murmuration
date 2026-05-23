@@ -39,9 +39,11 @@ uv run python tools/sequence_structure_panel.py \
   --ab-row 149,94 \
   --sample-row 65,41 \
   --sample-row 149,94 \
+  --samples-per-row 100 \
   --near-return-case '65,41=tmp/integer_near_cycles/profile_row_65_41_20bit_ab.md' \
   --near-return-case '149,94=tmp/integer_near_cycles/profile_row_149_94_30bit_ab.md' \
   --generalized-row 5:7,3 \
+  --cohort-only \
   --top 2
 ```
 
@@ -61,6 +63,10 @@ The compact terminal table currently records:
 | floor | minimum rational cycle coordinate, AB-floor ratio, weighted loss |
 | residue | absorbed denominator gcd and remaining denominator |
 | trajectory | near-return score and relative endpoint gap when present |
+
+The builder now prints a cohort summary before the word-level drill-down.  Use
+`--cohort-only` for larger random-sample runs where the cohort medians are the
+research object and individual sampled words would drown out the comparison.
 
 The first builder leaves richer columns such as full run-pair profiles, exact
 cyclic numerator vectors, primewise residue statistics, and Hercher reciprocal
@@ -91,6 +97,18 @@ not only hand-picked rows:
 - all low-offset hits in the small `m=5` rows `(5,2)` and `(7,3)`;
 - the factor-rich scaled generalized row `(14,6)` only after the small baseline
   is in hand.
+
+The first `100`-sample cohort run on rows $(65,41)$ and $(149,94)$ gives a
+clearer provisional read:
+
+- integer near-return witnesses sit well above random fixed-row medians in
+  AB-floor ratio and below them in weighted-loss bits;
+- they remain far below the AB control, so they are not simply mechanical-word
+  copies;
+- their log-walk range is narrower than the random median on both rows;
+- they do not show denominator absorption in these retained top witnesses, so
+  the sequence-structure lead still has to pass through a separate finite
+  residue filter.
 
 ## Analytic Residue Handoff
 

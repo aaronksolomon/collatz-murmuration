@@ -9,6 +9,7 @@ from dataclasses import dataclass
 from fractions import Fraction
 from math import gcd, log2
 from pathlib import Path
+from statistics import median
 from typing import Iterable
 
 try:
@@ -75,6 +76,26 @@ class SequenceSummary:
     integral: bool
     return_score: float | None
     relative_gap: float | None
+
+
+@dataclass(frozen=True)
+class CohortSummary:
+    """Grouped sequence metrics for one map, row, and family."""
+
+    family: str
+    multiplier: int
+    offset: int
+    length: int
+    odd_steps: int
+    count: int
+    local_minima: tuple[float, float, float]
+    extra_zeros: tuple[float, float, float]
+    ab_floor_ratio: tuple[float, float, float] | None
+    weighted_loss_bits: tuple[float, float, float] | None
+    log_range_bits: tuple[float, float, float] | None
+    absorbed_bits: tuple[float, float, float]
+    missing_denominator_bits: tuple[float, float, float]
+    return_score: tuple[float, float, float] | None
 
 
 def parse_row(text: str) -> tuple[int, int]:
@@ -359,9 +380,110 @@ def format_pairs(pairs: tuple[tuple[int, int], ...], *, limit: int = 5) -> str:
     return text + (",..." if len(pairs) > limit else "")
 
 
-def print_markdown_panel(summaries: list[SequenceSummary]) -> None:
+def range_summary(values: Iterable[float | int | None]) -> tuple[float, float, float] | None:
+    """Return min/median/max for present numeric values."""
+    present = sorted(float(value) for value in values if value is not None)
+    if not present:
+        return None
+    return present[0], float(median(present)), present[-1]
+
+
+def summarize_cohorts(summaries: Iterable[SequenceSummary]) -> list[CohortSummary]:
+    """Group panel rows by map, fixed row, and family."""
+    groups: dict[tuple[int, int, int, int, str], list[SequenceSummary]] = {}
+    for summary in summaries:
+        key = (
+            summary.multiplier,
+            summary.offset,
+            summary.length,
+            summary.odd_steps,
+            summary.family,
+        )
+        groups.setdefault(key, []).append(summary)
+
+    cohorts = []
+    for (multiplier, offset, length, odd_steps, family), group in sorted(groups.items()):
+        local_minima = range_summary(summary.local_minima for summary in group)
+        extra_zeros = range_summary(summary.extra_zeros for summary in group)
+        absorbed_bits = range_summary(
+            log2(summary.residue_gcd) if summary.residue_gcd > 0 else 0 for summary in group
+        )
+        missing_bits = range_summary(summary.missing_denominator.bit_length() for summary in group)
+        if (
+            local_minima is None
+            or extra_zeros is None
+            or absorbed_bits is None
+            or missing_bits is None
+        ):
+            raise RuntimeError("cohort with no numeric summaries")
+        cohorts.append(
+            CohortSummary(
+                family=family,
+                multiplier=multiplier,
+                offset=offset,
+                length=length,
+                odd_steps=odd_steps,
+                count=len(group),
+                local_minima=local_minima,
+                extra_zeros=extra_zeros,
+                ab_floor_ratio=range_summary(summary.ab_floor_ratio for summary in group),
+                weighted_loss_bits=range_summary(summary.weighted_loss_bits for summary in group),
+                log_range_bits=range_summary(summary.log_range_bits for summary in group),
+                absorbed_bits=absorbed_bits,
+                missing_denominator_bits=missing_bits,
+                return_score=range_summary(summary.return_score for summary in group),
+            )
+        )
+    return cohorts
+
+
+def format_range(values: tuple[float, float, float] | None, digits: int = 2) -> str:
+    """Return compact min/median/max display."""
+    if values is None:
+        return "-"
+    low, center, high = values
+    return f"{low:.{digits}f}/{center:.{digits}f}/{high:.{digits}f}"
+
+
+def print_cohort_panel(summaries: list[SequenceSummary]) -> None:
+    """Print grouped cohort summaries before the word-level drill-down."""
+    cohorts = summarize_cohorts(summaries)
+    print("## Cohort Summary")
+    print()
+    print(
+        "| family | map | row | count | blocks min/med/max | +0 min/med/max | "
+        "AB floor min/med/max | loss bits min/med/max | range bits min/med/max | "
+        "absorbed bits min/med/max | missing bits min/med/max | return min/med/max |"
+    )
+    print("|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|")
+    for cohort in cohorts:
+        print(
+            f"| {cohort.family} | {cohort.multiplier}x+{cohort.offset} | "
+            f"({cohort.length},{cohort.odd_steps}) | {cohort.count} | "
+            f"{format_range(cohort.local_minima)} | {format_range(cohort.extra_zeros)} | "
+            f"{format_range(cohort.ab_floor_ratio, digits=3)} | "
+            f"{format_range(cohort.weighted_loss_bits, digits=3)} | "
+            f"{format_range(cohort.log_range_bits, digits=3)} | "
+            f"{format_range(cohort.absorbed_bits)} | "
+            f"{format_range(cohort.missing_denominator_bits)} | "
+            f"{format_range(cohort.return_score, digits=3)} |"
+        )
+    print()
+
+
+def print_markdown_panel(
+    summaries: list[SequenceSummary],
+    *,
+    cohort_only: bool,
+) -> None:
     """Print a compact markdown comparison table."""
     print("# Cross-Family Sequence Structure Panel")
+    print()
+    print_cohort_panel(summaries)
+    if cohort_only:
+        return
+
+    print("## Word-Level Drill-Down")
     print()
     print(
         "| family | source | map | row | D factors | blocks | alphabet | "
@@ -420,6 +542,7 @@ def main() -> None:
     parser.add_argument("--seed", type=int, default=20260522)
     parser.add_argument("--max-offset", type=int, default=101)
     parser.add_argument("--top", type=int, default=5)
+    parser.add_argument("--cohort-only", action="store_true")
     args = parser.parse_args()
     validate_args(args)
 
@@ -442,29 +565,19 @@ def main() -> None:
         *near_return_candidates(args.near_return_case or (), top=args.top),
     ]
     summaries = [summarize_candidate(candidate) for candidate in candidates]
-    print_markdown_panel(summaries)
+    print_markdown_panel(summaries, cohort_only=args.cohort_only)
     print()
     print("Panel size", len(summaries))
     print(
         "Rows",
-        sorted(
-            {
-                (summary.multiplier, summary.length, summary.odd_steps)
-                for summary in summaries
-            }
-        ),
+        sorted({(summary.multiplier, summary.length, summary.odd_steps) for summary in summaries}),
     )
     ordinary_rows = {
-        (summary.length, summary.odd_steps)
-        for summary in summaries
-        if summary.multiplier == 3
+        (summary.length, summary.odd_steps) for summary in summaries if summary.multiplier == 3
     }
     print(
         "Ordinary row denominators",
-        {
-            row: cyclic_denominator_from_counts(*row)
-            for row in sorted(ordinary_rows)
-        },
+        {row: cyclic_denominator_from_counts(*row) for row in sorted(ordinary_rows)},
     )
 
 

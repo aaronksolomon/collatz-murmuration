@@ -6,6 +6,7 @@ from tools.sequence_structure_panel import (
     primitive_necklaces,
     promoted_control_candidates,
     summarize_candidate,
+    summarize_cohorts,
 )
 
 
@@ -64,3 +65,25 @@ def test_promoted_bridge_controls_keep_offset_specific_metrics() -> None:
     assert bridge.integral
     assert bridge.min_coordinate == Fraction(23)
     assert bridge.ab_floor_ratio is None
+
+
+def test_cohort_summary_groups_by_map_row_and_family() -> None:
+    summaries = [
+        summarize_candidate(SequenceCandidate(family="sample", source="a", word=(1, 1, 0, 1, 0))),
+        summarize_candidate(SequenceCandidate(family="sample", source="b", word=(1, 0, 1, 1, 0))),
+        summarize_candidate(
+            SequenceCandidate(family="generalized", source="c", word=(0, 0, 0, 1, 1), multiplier=5)
+        ),
+    ]
+
+    cohorts = summarize_cohorts(summaries)
+    sample = next(cohort for cohort in cohorts if cohort.family == "sample")
+    generalized = next(cohort for cohort in cohorts if cohort.family == "generalized")
+
+    assert sample.count == 2
+    assert sample.multiplier == 3
+    assert sample.local_minima == (2, 2, 2)
+    assert sample.ab_floor_ratio is not None
+    assert tuple(round(value, 12) for value in sample.ab_floor_ratio) == (1, 1, 1)
+    assert generalized.multiplier == 5
+    assert generalized.ab_floor_ratio is None
