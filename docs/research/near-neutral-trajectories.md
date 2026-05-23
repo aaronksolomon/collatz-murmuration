@@ -952,6 +952,40 @@ not yet a theorem.  The next useful version should condition much closer to the
 dangerous-row floor threshold and compare against same-size high-floor baselines
 rather than raw fixed-row samples.
 
+The follow-up tool is `tools/probe_cycle_candidate_frontier.py`.  It keeps
+several candidate selectors side by side instead of using one hard floor
+cutoff:
+
+- top floor;
+- top cokernel absorption;
+- top combined pressure score;
+- large-factor absorbers;
+- Pareto frontier for floor, absorption, and pressure.
+
+This is a better search target because a possible dangerous cycle would have to
+survive a tradeoff, not merely look good on one axis.  The first frontier run
+sharpens the compatibility signal:
+
+- rows $(18,11)$ and $(23,14)$: top-floor and top-absorption lists are
+  disjoint;
+- row $(20,12)$: the Pareto frontier contains both an AB-like high-floor word
+  and a `1753`-absorbing word, but they are different words;
+- row $(24,15)$: the unique large-factor absorber has floor ratio about
+  `0.411`, far below the top-floor fringe;
+- sampled rows $(65,41)$ and $(149,94)$: the same pattern persists, with
+  pressure mostly following absorption.
+
+The sharper working reading is:
+
+```math
+\text{large cokernel absorption and near-AB floor are usually competing objectives.}
+```
+
+Old aggregate residue scans are not the right artifact to revisit for this
+question.  The valuable retroactive pass is to re-score retained candidate words
+from integer near-return tables, generalized `mx+d` hit tables, and obstruction
+top lists on these frontier axes.
+
 ## Near-Cycle Reading After The Integer Survey
 
 The integer near-return survey adds a useful standalone picture even if it does
