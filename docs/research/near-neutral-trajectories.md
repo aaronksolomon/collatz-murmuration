@@ -986,6 +986,38 @@ question.  The valuable retroactive pass is to re-score retained candidate words
 from integer near-return tables, generalized `mx+d` hit tables, and obstruction
 top lists on these frontier axes.
 
+The integer near-return retroactive pass is now reproducible through
+`tools/rescore_integer_near_cycle_frontiers.py`.  The old reports only stored
+truncated word text, but they stored enough endpoint data to replay the exact
+trajectory windows from `(seed, endpoint values)` or `(seed, endpoint indices)`.
+The deduplicated row totals from the first rescore are:
+
+| row | retained windows | floor range | absorbed-bit range | max gcd |
+|---|---:|---:|---:|---:|
+| $(65,41)$ | `38` | `0.376/0.516/0.598` | `0.00/0.00/4.86` | `29` |
+| $(149,94)$ | `94` | `0.066/0.180/0.354` | `0.00/0.00/8.42` | `343` |
+| $(233,147)$ | `80` | `0.038/0.163/0.315` | `0.00/0.00/2.32` | `5` |
+| $(317,200)$ | `31` | `0.046/0.095/0.187` | `0.00/0.00/0.00` | `1` |
+
+This weakens the case for integer near-return mining as a cokernel frontier.
+The best AB-ranked `(65,41)` windows have no absorption at all; the weighted
+variant finds `gcd=29`, but at lower floor and no better than the same-row
+random baseline.  The `(149,94)` `gcd=343` hit is visible, but it is also within
+the random same-size baseline envelope.  The larger positive rows are worse:
+row $(233,147)$ only absorbs the factor `5`, and row $(317,200)$ absorbs
+nothing in the retained windows.
+
+The updated interpretation is:
+
+```math
+\text{near integer return selects Diophantine row closeness, not cokernel compatibility.}
+```
+
+So the retroactive pass does not produce a new cycle-length obstruction.  It
+does, however, validate the frontier-score diagnostic: if a future search finds
+large absorption and high floor together, it should stand out sharply from these
+near-return cohorts.
+
 ## Near-Cycle Reading After The Integer Survey
 
 The integer near-return survey adds a useful standalone picture even if it does
