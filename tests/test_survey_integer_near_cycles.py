@@ -61,8 +61,9 @@ def test_summary_return_rank_prefers_return_bits() -> None:
 def test_large_sampled_scan_avoids_huge_range_length() -> None:
     rng = __import__("random").Random(1)
 
-    seeds = seeds_for_scan(BitScan(60, 90, samples=5), odd_only=True, rng=rng)
+    seeds = seeds_for_scan(BitScan(60, 90, samples=200), odd_only=True, rng=rng)
 
-    assert len(seeds) == 5
+    assert len(seeds) == 200
     assert all(seed & 1 for seed in seeds)
     assert all(1 << 59 <= seed < 1 << 90 for seed in seeds)
+    assert max(seed.bit_length() for seed in seeds) > 80

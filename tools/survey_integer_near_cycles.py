@@ -157,11 +157,9 @@ def seeds_for_scan(scan: BitScan, *, odd_only: bool, rng: random.Random) -> list
         return rng.sample(candidates, sample_count)
 
     samples = set()
-    width = scan.max_bits - scan.min_bits + 1
     while len(samples) < scan.samples:
-        value = lower + rng.getrandbits(width)
-        if value >= upper:
-            continue
+        bit_length = rng.randint(scan.min_bits, scan.max_bits)
+        value = (1 << (bit_length - 1)) | rng.getrandbits(bit_length - 1)
         if odd_only:
             value |= 1
         samples.add(value)

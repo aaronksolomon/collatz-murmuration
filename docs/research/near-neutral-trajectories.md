@@ -1327,6 +1327,24 @@ starts between `60` and `90` bits with `max_steps=80000` and found no eligible
 windows in rows $(24727,15601)$ or $(75235,47468)$.  In fact, no sampled
 trajectory stayed above the floor long enough to expose those target rows.
 
+The first trajectory-mining beam is `tools/beam_search_row_supply.py`.  It does
+not optimize words directly.  It optimizes integer seeds for survival above a
+floor, prefix progress toward target rows, and only then pure return quality if
+a full target-row window is actually present.  This is a deliberately small
+version of the "search for supplied structure in $Z$" program.
+
+Two smoke probes set expectations:
+
+| target rows | seed bits | floor | best survival | best target progress | full target hit |
+|---|---:|---:|---:|---:|---:|
+| $(317,200)$ | `41:52` | `2^40` | `193` | `0.609` | `0` |
+| $(24727,15601)$, $(75235,47468)$ | `61:90` | `2^60` | `473` | `0.019` | `0` |
+
+This does not prove scarcity, but it is a useful calibration.  For the
+16-bit-capable rows, the first bottleneck is not return quality among supplied
+windows; it is reaching even a few percent of the shorter target row before the
+trajectory drops below the floor.
+
 The target is therefore sharper than "find a `16`-bit near return."  Such
 returns exist constructively in sufficiently close rows by taking large parity
 cylinder lifts.  The hard integer-dynamics question is **supply**: can natural
