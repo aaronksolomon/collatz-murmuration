@@ -45,6 +45,11 @@ class ReverseState:
         return -log2(gap)
 
     @property
+    def scale_drift_bits(self) -> float:
+        """Return absolute log2 scale drift between current start and terminal."""
+        return abs(log2(self.current) - log2(self.terminal))
+
+    @property
     def word(self) -> tuple[int, ...]:
         """Return the forward parity word for this reverse path."""
         return tuple(reversed(self.reverse_bits))
@@ -64,13 +69,12 @@ class StateScore:
         """Return descending sort coordinates for beam retention."""
         hit = 1.0 if self.hit_row is not None else 0.0
         q_bits = self.state.return_bits if self.hit_row is not None else -1.0
-        scale_drift = abs(log2(self.state.current) - log2(self.state.terminal))
         return (
             hit,
             q_bits,
             self.best_progress,
+            -self.state.scale_drift_bits,
             -self.best_prefix_error,
-            -scale_drift,
         )
 
 
@@ -210,6 +214,7 @@ def backward_beam_search(
     max_depth: int,
     beam_size: int,
     terminals: tuple[int, ...] = (),
+    max_scale_drift_bits: float | None = None,
     rng: random.Random,
 ) -> list[StateScore]:
     """Run constrained reverse-tree beam search."""
@@ -231,6 +236,11 @@ def backward_beam_search(
             for child in reverse_children(score.state):
                 if child.min_value < floor:
                     continue
+                if (
+                    max_scale_drift_bits is not None
+                    and child.scale_drift_bits > max_scale_drift_bits
+                ):
+                    continue
                 if not any(target_feasible(child, row) for row in target_rows):
                     continue
                 candidates.append(score_state(child, target_rows))
@@ -249,6 +259,7 @@ def print_round(depth: int, beam: list[StateScore]) -> None:
     print(
         f"depth {depth}: current_bits={log2(best.state.current):.1f} "
         f"terminal_bits={log2(best.state.terminal):.1f} "
+        f"scale_drift={best.state.scale_drift_bits:.3f} "
         f"odd={best.state.odd_steps} progress={best.best_progress:.4f} "
         f"prefix_error={best.best_prefix_error:.5f} Q={best.state.return_bits:.3f} "
         f"hit={hit}"
@@ -258,15 +269,19 @@ def print_round(depth: int, beam: list[StateScore]) -> None:
 def print_results(beam: list[StateScore], *, top: int) -> None:
     """Print final reverse states."""
     print()
-    print("| start | end | depth | u | progress | prefix error | Q bits | hit row | min bits |")
-    print("|---:|---:|---:|---:|---:|---:|---:|---:|---:|")
+    print(
+        "| start | end | depth | u | progress | prefix error | scale drift | "
+        "Q bits | hit row | min bits |"
+    )
+    print("|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|")
     for score in beam[:top]:
         state = score.state
         hit = "-" if score.hit_row is None else f"({score.hit_row[0]},{score.hit_row[1]})"
         print(
             f"| {state.current} | {state.terminal} | {state.depth} | {state.odd_steps} | "
             f"{score.best_progress:.4f} | {score.best_prefix_error:.5f} | "
-            f"{state.return_bits:.3f} | {hit} | {log2(state.min_value):.1f} |"
+            f"{state.scale_drift_bits:.3f} | {state.return_bits:.3f} | {hit} | "
+            f"{log2(state.min_value):.1f} |"
         )
 
 
@@ -278,6 +293,11 @@ def main() -> None:
     parser.add_argument("--terminal-count", type=int, default=128)
     parser.add_argument("--floor-bits", type=int, default=60)
     parser.add_argument("--max-depth", type=int, default=1000)
+    parser.add_argument(
+        "--max-scale-drift-bits",
+        type=float,
+        help="Prune reverse paths once |log2(start)-log2(terminal)| exceeds this value.",
+    )
     parser.add_argument("--beam-size", type=int, default=128)
     parser.add_argument("--top", type=int, default=20)
     parser.add_argument("--random-seed", type=int, default=20260531)
@@ -297,6 +317,7 @@ def main() -> None:
     print(f"terminal_count: {args.terminal_count}")
     print(f"floor_bits: {args.floor_bits}")
     print(f"max_depth: {args.max_depth}")
+    print(f"max_scale_drift_bits: {args.max_scale_drift_bits}")
     print()
     beam = backward_beam_search(
         target_rows=tuple(args.row),
@@ -307,6 +328,7 @@ def main() -> None:
         max_depth=args.max_depth,
         beam_size=args.beam_size,
         terminals=tuple(args.terminal),
+        max_scale_drift_bits=args.max_scale_drift_bits,
         rng=random.Random(args.random_seed),
     )
     print_results(beam, top=args.top)

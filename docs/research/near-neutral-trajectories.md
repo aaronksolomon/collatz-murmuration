@@ -1371,6 +1371,37 @@ had very negative return quality despite decent row-ratio tracking.  Thus the
 next reverse constraint has to couple row-ratio survival with endpoint scale,
 not merely grow long preimage branches.
 
+`tools/backward_tree_row_supply.py` now supports that explicit coupling with
+`--max-scale-drift-bits`, pruning paths once
+$|\log_2 x_{\text{start}}-\log_2 x_{\text{end}}|$ exceeds a budget.  This is a
+prefix constraint, so it is stronger than only requiring a final near return.
+Calibration on the known $(317,200)$ endpoint shows that the saved lower-row
+near-return path needs a nontrivial allowance: budgets `2` and `4` bits prune
+it, while `8` bits preserves the full depth-`317`, $u=200$, $Q_{\log}=7.584$
+path.  This `8`-bit number is a lower-row calibration only; larger rows may
+well need larger transient scale excursions.
+
+Applying the same scale-control idea to random terminal roots gives a sharper
+negative result:
+
+| target rows | scale-drift budget | best depth | best progress | comment |
+|---|---:|---:|---:|---|
+| $(317,200)$ | `8` bits | `93` | `0.293` | far below full row |
+| $(24727,15601)$ / $(75235,47468)$ | `8` bits | `123` | `0.0050` | very early stop |
+| $(24727,15601)$ / $(75235,47468)$ | `16` bits | `214` | `0.0087` | drift budget mostly converts into depth |
+| $(24727,15601)$ / $(75235,47468)$ | `32` bits | `467` | `0.0189` | still far below target |
+| $(24727,15601)$ / $(75235,47468)$ | `64` bits | `894` | `0.0362` | scale separation dominates |
+| $(24727,15601)$ / $(75235,47468)$ | `128` bits | `1844` | `0.0746` | still far below target |
+
+This suggests the reverse-tree bottleneck is not just "can we grow long
+branches?"  We can.  The constrained question is whether we can grow long
+near-critical branches while keeping endpoint scale close enough to support a
+near return.  Under the current simple beam, scale-controlled random terminals
+fall off extremely early unless the drift budget is allowed to become enormous.
+At larger budgets the best depth grows, but the reported $Q_{\log}$ is roughly
+the negative scale separation; the search is buying row progress by losing the
+near-return condition.
+
 The target is therefore sharper than "find a `16`-bit near return."  Such
 returns exist constructively in sufficiently close rows by taking large parity
 cylinder lifts.  The hard integer-dynamics question is **supply**: can natural

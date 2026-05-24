@@ -71,6 +71,7 @@ def test_score_state_detects_row_hit() -> None:
 
     assert score.hit_row == (5, 3)
     assert score.state.return_bits > 3
+    assert score.state.scale_drift_bits < 0.2
 
 
 def test_backward_beam_search_finds_small_row_hit() -> None:
@@ -86,6 +87,22 @@ def test_backward_beam_search_finds_small_row_hit() -> None:
     )
 
     assert any(score.hit_row == (5, 3) for score in beam)
+
+
+def test_backward_beam_search_respects_scale_drift_bound() -> None:
+    beam = backward_beam_search(
+        target_rows=((5, 3),),
+        terminal_count=8,
+        min_bits=4,
+        max_bits=6,
+        floor_bits=0,
+        max_depth=5,
+        beam_size=16,
+        max_scale_drift_bits=1.0,
+        rng=random.Random(1),
+    )
+
+    assert all(score.state.scale_drift_bits <= 1.0 for score in beam)
 
 
 def test_initial_states_include_explicit_terminals() -> None:
