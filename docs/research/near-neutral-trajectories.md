@@ -1039,6 +1039,48 @@ version should target factors of $D$ directly rather than waiting for random
 absorption, because scalar pressure alone can still reward low-floor factor
 hits too strongly.
 
+The factor-targeted follow-up is `tools/profile_rho_absorption_shells.py`.  It
+asks a narrower question inside each floor shell: for a fixed factor $q\mid D$,
+how often does the rooted numerator satisfy $\rho\equiv 0\pmod q$?  This
+separates two effects that were conflated in the scalar frontier score:
+
+1. whether a structured shell makes factor absorption more likely; and
+2. whether it simply keeps the same rare absorption events at a much higher
+   floor.
+
+The first larger calibration keeps positional samples rather than canonical
+necklaces, because canonicalization is too expensive at rows of length
+`401`--`485` for broad shell profiling.
+
+| row | factor $q$ | source | cap | retained | hits | rate/random | best hit floor |
+|---:|---:|---|---:|---:|---:|---:|---:|
+| $(401,253)$ | `53` | random | $4$ bits | `2415` | `44` | `0.97` | `0.186` |
+| $(401,253)$ | `53` | AB shell, `4` swaps | $1$ bit | `1070` | `23` | `1.14` | `0.820` |
+| $(401,253)$ | `53` | AB shell, `8` swaps | $4$ bits | `4994` | `96` | `1.02` | `0.475` |
+| $(485,306)$ | `929` | random | $4$ bits | `6607` | `6` | `0.84` | `0.103` |
+| $(485,306)$ | `929` | AB shell, `4` swaps | $1$ bit | `4216` | `4` | `0.88` | `0.623` |
+| $(485,306)$ | `929` | AB shell, `8` swaps | $1$ bit | `743` | `1` | `1.25` | `0.603` |
+| $(485,306)$ | `929` | AB shell, `12` swaps | $2$ bits | `5034` | `8` | `1.48` | `0.391` |
+
+The interpretation is mostly negative for a direct residue-bias program.  The
+observed $\rho\bmod q$ distributions are close to uniform; at $20{,}000$ samples
+for row $(485,306)$, the full-residue counts cover all `929` classes in the
+large shells and the hit rates are within ordinary sampling noise of `1/q`.
+The signal that survives is different: AB-local shells are materially better at
+finding **high-floor** representatives of rare factor hits.  For example, the
+row $(485,306)$ random hit for `929` appears at floor `0.103`, while the best
+AB-shell hits in the same run appear around floors `0.603` and `0.623`.
+
+So the current best reading is:
+
+```math
+\text{AB-local search preserves floor while sampling nearly random } \rho\bmod q.
+```
+
+That is still useful for search, because cycle candidates require both high
+floor and absorption.  But it weakens the hope that AB-like structure alone
+creates a strong modular bias in $\rho$ against chosen factors of $D$.
+
 ## Near-Cycle Reading After The Integer Survey
 
 The integer near-return survey adds a useful standalone picture even if it does
