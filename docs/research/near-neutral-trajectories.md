@@ -1200,6 +1200,27 @@ For cycle-length bounding, that suggests a possible two-filter picture:
 The current integer probes hit the first condition and sometimes the row-level
 near-return quality, but not the last two together.
 
+The direct parity-cylinder carry-back probe is
+`tools/profile_parity_cylinders.py`.  For a finite word $b$, it computes the
+unique residue class modulo $2^n$ that realizes that exact parity word, then
+compares that integer cylinder with the rational fixed point $\rho(b)/D(n,u)$.
+This is the right concrete test because every finite word is realizable by
+some integer, but usually only in a very remote residue class.
+
+The first two searched Pareto witnesses show the issue clearly:
+
+| row | witness | rational fixed point scale | nearest cylinder start scale | relative endpoint gap |
+|---:|---|---:|---:|---:|
+| $(233,147)$ | AB-shell `gcd=5`, floor `0.782` | about `2^12` | `229` bits | `0.00731325` |
+| $(317,200)$ | AB-shell `gcd=2593`, floor `0.381` | about `2^12` | `317` bits | `0.00521204` |
+
+So the good rational word witnesses are integer-realizable, but their realizing
+integer cylinders are nowhere near the rational fixed point.  The resulting
+integer segment has a near-return gap essentially controlled by the row
+multiplier $3^u/2^n$, not by closeness to the rational cycle point.  This
+explains why integer near-return mining recovers the row-quality signal but
+does not automatically recover the high-floor/cokernel Pareto signal.
+
 ## Near-Cycle Reading After The Integer Survey
 
 The integer near-return survey adds a useful standalone picture even if it does
