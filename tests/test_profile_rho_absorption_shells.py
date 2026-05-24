@@ -2,6 +2,7 @@ import pytest
 
 from tools.probe_floor_cokernel import exact_necklaces, floor_cokernel_records
 from tools.profile_rho_absorption_shells import (
+    binomial_z_score,
     filter_floor_cap,
     normalize_factors,
     residue_mod,
@@ -40,6 +41,12 @@ def test_unique_words_can_retain_positional_samples() -> None:
     assert len(words) == 2
 
 
+def test_binomial_z_score_is_signed_against_random_baseline() -> None:
+    assert binomial_z_score(observed=10, trials=100, probability=0.1) == 0
+    assert binomial_z_score(observed=13, trials=100, probability=0.1) > 0
+    assert binomial_z_score(observed=7, trials=100, probability=0.1) < 0
+
+
 def test_filter_floor_cap_keeps_high_floor_records() -> None:
     records = floor_cokernel_records(
         exact_necklaces(8, 5, primitive_only=True),
@@ -64,3 +71,4 @@ def test_summarize_factor_reports_hits() -> None:
     assert summary.factor == 13
     assert summary.unique == len(records)
     assert summary.hit_count == sum(1 for record in records if residue_mod(record.word, 13) == 0)
+    assert summary.expected_hits == pytest.approx(len(records) / 13)

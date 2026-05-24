@@ -1102,6 +1102,27 @@ absorber if one exists, and the rare large-factor absorber.  This makes small
 rows useful as calibration data, but not as evidence that high floor predicts
 large cokernel absorption.
 
+The profiler now reports the binomial z-score for zero hits against the
+random-residue baseline.  This gives a concrete reading of "little bias":
+effect sizes near `0` mean the observed count is within ordinary fluctuation of
+`N/q`.  In the exact small-row calibration, the small-prime channels are mostly
+well under `|z|=1`, with the largest small-prime drift around `z=2.35` for
+row $(20,12)$ modulo `5`.  The rare large-factor rate ratios look larger, but
+their expected counts are often below `1`, so their z-scores remain modest
+(`1.38` for row $(23,14)$ modulo `45641`, `1.31` for row $(24,15)$ modulo
+`186793`).
+
+The larger sampled row $(485,306)$ modulo `929` gives the same practical
+answer.  With `20,000` random samples and `20,000` samples in each AB shell,
+all observed hit z-scores stayed between about `-0.90` and `1.11`.  In the same
+run, the best random factor hit had floor `0.103`, while AB-shell hits reached
+floors `0.603` and `0.623`.  So "little bias" currently means:
+
+```math
+\text{modular hit counts stay at noise-level, while floor conditioning changes
+candidate quality by large factors.}
+```
+
 ## Near-Cycle Reading After The Integer Survey
 
 The integer near-return survey adds a useful standalone picture even if it does

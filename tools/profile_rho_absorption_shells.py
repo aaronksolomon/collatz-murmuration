@@ -45,8 +45,10 @@ class ShellFactorSummary:
     unique: int
     floor_range: tuple[float, float, float]
     hit_count: int
+    expected_hits: float
     hit_rate: float
     random_hit_rate: float
+    hit_z_score: float
     residue_count: int
     most_common_residue_share: float
     best_hit: FloorCokernelRecord | None
@@ -77,6 +79,14 @@ def normalize_factors(denominator: int, requested: tuple[int, ...]) -> tuple[int
     if invalid:
         raise SystemExit(f"target factors must divide D; invalid: {invalid}")
     return tuple(dict.fromkeys(factors))
+
+
+def binomial_z_score(*, observed: int, trials: int, probability: float) -> float:
+    """Return signed binomial normal-score for an observed hit count."""
+    variance = trials * probability * (1.0 - probability)
+    if variance <= 0:
+        return 0.0
+    return (observed - trials * probability) / variance**0.5
 
 
 def unique_words(
@@ -131,6 +141,7 @@ def summarize_factor(
     residue_records = tuple((residue_mod(record.word, factor), record) for record in records)
     residues = Counter(residue for residue, _record in residue_records)
     hits = tuple(record for residue, record in residue_records if residue == 0)
+    random_hit_rate = 1 / factor
     best_hit = (
         max(hits, key=lambda record: (record.floor_ratio, record.absorbed_bits)) if hits else None
     )
@@ -141,8 +152,14 @@ def summarize_factor(
         unique=len(records),
         floor_range=range_summary(record.floor_ratio for record in records),
         hit_count=len(hits),
+        expected_hits=len(records) * random_hit_rate,
         hit_rate=len(hits) / len(records),
-        random_hit_rate=1 / factor,
+        random_hit_rate=random_hit_rate,
+        hit_z_score=binomial_z_score(
+            observed=len(hits),
+            trials=len(records),
+            probability=random_hit_rate,
+        ),
         residue_count=len(residues),
         most_common_residue_share=residues.most_common(1)[0][1] / len(records),
         best_hit=best_hit,
@@ -206,16 +223,18 @@ def print_summaries(
     print(f"elapsed {elapsed_seconds:.3f}s")
     print(
         "| source | q | generated | retained in cap | floor min/med/max | "
-        "hits | hit rate | random 1/q | rate / random | residues | max residue share | best hit |"
+        "hits | expected | hit z | hit rate | random 1/q | rate / random | "
+        "residues | max residue share | best hit |"
     )
-    print("|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|")
+    print("|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|")
     for summary in summaries:
         ratio = summary.hit_rate / summary.random_hit_rate if summary.random_hit_rate else 0.0
         floor_low, floor_mid, floor_high = summary.floor_range
         print(
             f"| {summary.source} | {summary.factor} | {summary.generated} | {summary.unique} | "
             f"{floor_low:.3f}/{floor_mid:.3f}/{floor_high:.3f} | "
-            f"{summary.hit_count} | {summary.hit_rate:.6g} | "
+            f"{summary.hit_count} | {summary.expected_hits:.2f} | "
+            f"{summary.hit_z_score:.2f} | {summary.hit_rate:.6g} | "
             f"{summary.random_hit_rate:.6g} | {ratio:.2f} | "
             f"{summary.residue_count} | {summary.most_common_residue_share:.3f} | "
             f"{word_display(summary.best_hit)} |"
