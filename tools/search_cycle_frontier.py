@@ -18,8 +18,13 @@ except ModuleNotFoundError:
 
 ensure_project_root_on_path()
 
-from collatz.bridge_analysis import minimum_reciprocal_prefix_weight
-from collatz.cycles import canonical_parity_vector, cycle_denominator, uniform_ab_parity_vector
+from collatz.bridge_analysis import centered_log_walk_range, minimum_reciprocal_prefix_weight
+from collatz.cycles import (
+    boundary_run_pairs,
+    canonical_parity_vector,
+    cycle_denominator,
+    uniform_ab_parity_vector,
+)
 from tools.probe_cycle_candidate_frontier import pareto_frontier, pressure_score
 from tools.probe_cycle_obstructions import factor_string
 from tools.probe_floor_cokernel import (
@@ -151,22 +156,53 @@ def frontier_pool(
     *,
     denominator_bits: float,
     limit: int,
+    floor_caps: tuple[float, ...] = (),
 ) -> tuple[FloorCokernelRecord, ...]:
     """Return a bounded candidate pool likely to contain useful Pareto points."""
     if len(records) <= limit:
         return records
-    selected = set(
-        retain_top_records(records, limit=limit, denominator_bits=denominator_bits)
-        + tuple(sorted(records, key=lambda record: record.floor_ratio, reverse=True)[:limit])
-        + tuple(
+    selected = set(retain_top_records(records, limit=limit, denominator_bits=denominator_bits))
+    selected.update(sorted(records, key=lambda record: record.floor_ratio, reverse=True)[:limit])
+    selected.update(
+        sorted(
+            records,
+            key=lambda record: (record.absorbed_bits, record.floor_ratio),
+            reverse=True,
+        )[:limit]
+    )
+    for cap in floor_caps:
+        floor_threshold = 2.0 ** (-cap)
+        retained = tuple(record for record in records if record.floor_ratio >= floor_threshold)
+        selected.update(
             sorted(
-                records,
+                retained,
                 key=lambda record: (record.absorbed_bits, record.floor_ratio),
                 reverse=True,
             )[:limit]
         )
-    )
     return tuple(selected)
+
+
+def run_pair_summary(word: tuple[int, ...], *, limit: int = 4) -> str:
+    """Return compact local-minimum block summary."""
+    pairs = boundary_run_pairs(word)
+    if not pairs:
+        return "-"
+    alphabet = sorted(set(pairs))
+    text = ",".join(f"{ones}:{zeros}" for ones, zeros in alphabet[:limit])
+    return text + (",..." if len(alphabet) > limit else "")
+
+
+def study_summary(record: FloorCokernelRecord) -> str:
+    """Return compact sequence-structure fields for studying a candidate."""
+    pairs = boundary_run_pairs(record.word)
+    extra_zeros = (len(record.word) - sum(record.word)) - len(pairs)
+    return (
+        f"blocks={len(pairs)} "
+        f"+0={extra_zeros} "
+        f"range={centered_log_walk_range(record.word):.2f} "
+        f"alphabet={run_pair_summary(record.word)}"
+    )
 
 
 def floor_cap_summaries(
@@ -238,6 +274,7 @@ def summarize_stream(
         records,
         denominator_bits=denominator_bits,
         limit=max(pareto_limit * 20, 100),
+        floor_caps=floor_caps,
     )
     pareto = pareto_frontier(pareto_candidates, denominator_bits=denominator_bits)
     return StreamResult(
@@ -358,6 +395,7 @@ def format_record(record: FloorCokernelRecord | None, *, denominator_bits: float
         f"abs={record.absorbed_bits:.2f} "
         f"gcd={record.absorbed_gcd} "
         f"pressure={pressure_score(record, denominator_bits=denominator_bits):.2f} "
+        f"{study_summary(record)} "
         f"word=`{word}`"
     )
 

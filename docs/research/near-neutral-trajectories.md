@@ -1123,6 +1123,30 @@ floors `0.603` and `0.623`.  So "little bias" currently means:
 candidate quality by large factors.}
 ```
 
+The active search refinement is therefore cap-aware Pareto harvesting.  Instead
+of relying only on global pressure, `tools/search_cycle_frontier.py` now forces
+the Pareto candidate pool to retain the best absorber under each explicit
+floor-loss cap.  This is a small but important change: the objects we want to
+study are not necessarily global top-floor or global top-absorption words; they
+are the few witnesses that survive a chosen bounded-loss regime.
+
+A quick row-$(317,200)$ calibration illustrates the point.  With `8,000`
+random samples, `8,000` AB-shell samples, and a small beam:
+
+| stream | best nontrivial floor/gcd | structure |
+|---|---:|---|
+| random | floor `0.061`, `gcd=2593` | `69` blocks, `+0=48`, range `19.01` |
+| AB shell | floor `0.422`, `gcd=2593` | `108` blocks, `+0=9`, range `6.12` |
+| AB shell | floor `0.158`, `gcd=6791` | `108` blocks, `+0=9`, range `7.82` |
+| beam | floor `0.180`, `gcd=6791` | `106` blocks, `+0=11`, range `7.78` |
+
+This is not a stronger residue-bias signal.  It is a better way to collect
+study objects: AB-local candidates can carry the same or better factor
+absorption as random candidates while staying much closer to the mechanical
+floor geometry.  The current frontier to inspect is the tiny set of cap-aware
+Pareto witnesses, especially repeated factor hits such as `2593` and `6791`
+across AB-shell and beam streams.
+
 ## Near-Cycle Reading After The Integer Survey
 
 The integer near-return survey adds a useful standalone picture even if it does
