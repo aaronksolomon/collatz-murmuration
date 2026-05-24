@@ -1449,6 +1449,35 @@ without endpoint-scale control is too weak, while endpoint-scale control is a
 genuine integer-dynamical constraint not currently expressed by the rational
 row/cokernel diagnostics.
 
+The more useful first-step profiler is
+`tools/profile_hercher_integer_windows.py`.  It starts from actual replayed
+integer windows and measures them in Hercher-adjacent coordinates:
+
+- block variables $(m,K,L)$ through cyclic run pairs $(k_i,\ell_i)$;
+- maximum odd-run and zero-run lengths;
+- actual reciprocal load over the integer iterates;
+- rational reciprocal load from the associated $Q_{\text{odd}}$ cycle profile;
+- affine residual $\rho(b)-D(n,u)x$ and residual scale
+  $|\rho-Dx|/2^n$;
+- $Q_{\log}$, floor ratio, and cokernel absorption.
+
+On the current positive near-return reports, the profile is much more aligned
+with the Hercher question than the row-level table:
+
+| cohort | row | $Q_{\log}$ | $m$ range | max $k_i$ | max $\ell_i$ | residual$/2^n$ bits | floor |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| row-65 retained windows | $(65,41)$ | `6.439` | `14/16/20` | `4/6/11` | `2/3/5` | `13.2/14.7/17.4` | `0.376/0.550/0.598` |
+| row-233 retained windows | $(233,147)$ | `7.095` | `48/56/64` | `6/10/24` | `3/5/8` | `24.7/35.1/39.7` | `0.038/0.143/0.315` |
+| row-317 retained windows | $(317,200)$ | `7.584` | `68/73/85` | `8/10/18` | `3/5/8` | `23.9/29.7/36.5` | `0.046/0.096/0.187` |
+
+This is the first genuinely Hercher-shaped signal in the recent integer data.
+The supplied positive near-return windows have $m$ well below `92`, even where
+the AB row itself would have enough local minima.  That does not apply Hercher's
+cycle theorem to near returns, but it shows why a row-level $Q_{\text{odd}}$
+view is too permissive: natural integer near returns are supplied by block
+structures that look inadmissible as nontrivial closed-cycle patterns before
+the deeper residue computation even begins.
+
 The target is therefore sharper than "find a `16`-bit near return."  Such
 returns exist constructively in sufficiently close rows by taking large parity
 cylinder lifts.  The hard integer-dynamics question is **supply**: can natural
