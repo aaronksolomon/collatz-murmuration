@@ -151,9 +151,21 @@ def seeds_for_scan(scan: BitScan, *, odd_only: bool, rng: random.Random) -> list
         step = 2 if odd_only else 1
         return range(start, upper, step)
 
-    candidates = range(lower | 1, upper, 2) if odd_only else range(lower, upper)
-    sample_count = min(scan.samples, len(candidates))
-    return rng.sample(candidates, sample_count)
+    if scan.max_bits < 60:
+        candidates = range(lower | 1, upper, 2) if odd_only else range(lower, upper)
+        sample_count = min(scan.samples, len(candidates))
+        return rng.sample(candidates, sample_count)
+
+    samples = set()
+    width = scan.max_bits - scan.min_bits + 1
+    while len(samples) < scan.samples:
+        value = lower + rng.getrandbits(width)
+        if value >= upper:
+            continue
+        if odd_only:
+            value |= 1
+        samples.add(value)
+    return list(samples)
 
 
 def summarize_seed(
@@ -259,6 +271,13 @@ def target_pair_key(near_return: PairwiseNearReturn, word: tuple[int, ...], rank
             -near_return.separation,
             near_return.left_index,
         )
+    if rank_by == "return":
+        return (
+            -near_return.return_bits,
+            near_return.distance,
+            -near_return.separation,
+            near_return.left_index,
+        )
     if rank_by == "ab":
         return (
             -ab_rank_value(word),
@@ -280,6 +299,13 @@ def ranking_key(row: NearReturnSummary, rank_by: str):
         return (
             row.near_return.distance,
             row.near_return.relative_distance,
+            -row.near_return.separation,
+            row.seed,
+        )
+    if rank_by == "return":
+        return (
+            -row.near_return.return_bits,
+            row.near_return.distance,
             -row.near_return.separation,
             row.seed,
         )
@@ -600,7 +626,11 @@ def main() -> None:
     parser.add_argument("--include-even", action="store_true")
     parser.add_argument("--positive-denominator-only", action="store_true")
     parser.add_argument("--random-seed", type=int, default=20260521)
-    parser.add_argument("--rank-by", choices=["weighted", "absolute", "ab"], default="weighted")
+    parser.add_argument(
+        "--rank-by",
+        choices=["weighted", "absolute", "return", "ab"],
+        default="weighted",
+    )
     parser.add_argument("--row", action="append", type=parse_row)
     parser.add_argument("--workers", type=int, default=1)
     parser.add_argument("--chunk-size", type=int, default=50_000)

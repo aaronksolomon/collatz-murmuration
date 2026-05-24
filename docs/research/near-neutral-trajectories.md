@@ -1278,6 +1278,62 @@ This reinforces the current picture: integer near-return windows are supplied
 rarely, their realized starts are far from the rational fixed point, and the
 supplied words do not yet combine high floor with cokernel absorption.
 
+## Sixteen-Bit Return Target
+
+The pure integer near-return quality target is now
+
+```math
+Q_{\log}(x,b)
+=-\log_2\left(\frac{|T_b(x)-x|}{\min(x,T_b(x))}\right).
+```
+
+The existing reports can be rescored directly with
+`tools/summarize_integer_return_quality.py`.  On all saved integer near-return
+reports through the first return-ranked hunt, the summary is:
+
+| records | $Q_{\log} \ge 16$ hits | best $Q_{\log}$ | best row |
+|---:|---:|---:|---:|
+| `272` | `0` | `7.584` | $(317,200)$ |
+
+The return-ranked scan
+`hunt_16bit_rows_317_401_485_40_52_1m_seed_20260528.md` also found only the
+known $(317,200)$ row plateau.  The best relative gap is about `0.00521204`,
+which is not a special word-level improvement; it is essentially the
+large-lift row quality for $(317,200)$.
+
+This exposes an important distinction.  For a positive row and a fixed parity
+cylinder, large lifts satisfy
+
+```math
+\frac{|T_b(x)-x|}{\min(x,T_b(x))}
+\longrightarrow
+\frac{D/2^n}{1-D/2^n}.
+```
+
+So `16` return bits are **row-level possible** once the positive row is close
+enough to $2^n \approx 3^u$.  The tool `tools/scan_near_critical_rows.py`
+computes this without huge integer powers.  Up to `100000` odd steps, the first
+rows near the target are:
+
+| row | asymptotic return bits |
+|---:|---:|
+| $(24727,15601)$ | `15.746` |
+| $(75235,47468)$ | `16.481` |
+| $(125743,79335)$ | `18.058` |
+
+A small feasibility scan,
+`hunt_16bit_rows_24727_75235_60_90_20k_seed_20260529.md`, sampled `20000`
+starts between `60` and `90` bits with `max_steps=80000` and found no eligible
+windows in rows $(24727,15601)$ or $(75235,47468)$.  In fact, no sampled
+trajectory stayed above the floor long enough to expose those target rows.
+
+The target is therefore sharper than "find a `16`-bit near return."  Such
+returns exist constructively in sufficiently close rows by taking large parity
+cylinder lifts.  The hard integer-dynamics question is **supply**: can natural
+integer excursions expose those very long near-critical rows at any tractable
+scale, and if so do the supplied words have additional floor or cokernel
+structure?
+
 ## Near-Cycle Reading After The Integer Survey
 
 The integer near-return survey adds a useful standalone picture even if it does
