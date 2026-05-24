@@ -1345,6 +1345,32 @@ This does not prove scarcity, but it is a useful calibration.  For the
 windows; it is reaching even a few percent of the shorter target row before the
 trajectory drops below the floor.
 
+The next reverse-direction prototype is `tools/backward_tree_row_supply.py`.
+It follows the same accelerated inverse convention used by `collatz.ctree` and
+the tree notebooks: every node has the even preimage $2x$, and has the odd
+preimage $(2x-1)/3$ only when integral.  The relevant notebook cluster is:
+`notebooks/nb trees/*`, `notebooks/coll_extension.ipynb`,
+`notebooks/branch_point_explore.ipynb`, and the AB graph/tree notebooks.  Those
+are mostly display/tree exploration artifacts; the new tool keeps only the
+search kernel and records row progress.
+
+Reverse calibration separates two facts:
+
+| probe | terminal policy | result |
+|---|---|---|
+| $(317,200)$, random terminals `41:52`, floor `2^40` | sampled terminal roots | beam died at depth `284`, before full row supply |
+| $(317,200)$, known terminal `55375214159`, floor `2^30` | saved endpoint supplied | reconstructed depth `317`, `u=200`, $Q_{\log}=7.584$ |
+| $(24727,15601)$ / $(75235,47468)$, random terminals `61:90`, floor `2^60` | sampled terminal roots | reached depth `2000`, progress `0.0809`, no hit |
+
+The known-terminal result is important: the reverse beam can preserve an actual
+integer near-return path when the right endpoint is present.  The random-root
+results show a different bottleneck.  Reverse search can maintain above-floor
+paths much longer than forward mutation, but unless endpoint scale is controlled
+it tends to let the start drift far away from the terminal; the long-row probe
+had very negative return quality despite decent row-ratio tracking.  Thus the
+next reverse constraint has to couple row-ratio survival with endpoint scale,
+not merely grow long preimage branches.
+
 The target is therefore sharper than "find a `16`-bit near return."  Such
 returns exist constructively in sufficiently close rows by taking large parity
 cylinder lifts.  The hard integer-dynamics question is **supply**: can natural
