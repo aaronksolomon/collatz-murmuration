@@ -1261,6 +1261,23 @@ is integer-realizable; it always is.  It should decompose integer supply into:
 \text{cokernel absorption}.
 ```
 
+`tools/decompose_integer_row_supply.py` now implements this decomposition for
+saved integer near-return reports.  It reports report-level row supply
+(`matched seed excursions / seeds`), then for usable windows prints relative
+near-return gap, AB floor, absorbed bits, start scale, rational fixed-point
+scale, and cylinder distance from $\rho/D$.
+
+First pass on the current positive-row reports:
+
+| row | report | supply rate | floor min/med/max | max gcd | start bits | fixed-point bits | cylinder gap bits |
+|---:|---|---:|---:|---:|---:|---:|---:|
+| $(233,147)$ | `profile_row_233_147_40bit_ab_seed_20260523.md` | `8e-07` | `0.083/0.147/0.226` | `5` | `40.0/43.5/46.0` | `9.3/11.1/12.6` | `39.6/43.1/46.0` |
+| $(317,200)$ | `profile_row_317_200_40bit_floor30_ab_seed_20260526.md` | `3.2e-06` | `0.046/0.096/0.187` | `1` | `32.0/38.0/44.0` | `9.9/13.9/18.8` | `31.5/37.3/43.1` |
+
+This reinforces the current picture: integer near-return windows are supplied
+rarely, their realized starts are far from the rational fixed point, and the
+supplied words do not yet combine high floor with cokernel absorption.
+
 ## Near-Cycle Reading After The Integer Survey
 
 The integer near-return survey adds a useful standalone picture even if it does
