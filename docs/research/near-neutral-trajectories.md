@@ -1402,6 +1402,53 @@ At larger budgets the best depth grows, but the reported $Q_{\log}$ is roughly
 the negative scale separation; the search is buying row progress by losing the
 near-return condition.
 
+### M-cycle / $Q_{\text{odd}}$ bridge probes
+
+The first direct bridge probe is `tools/probe_mcycle_qodd_bridge.py`.  It does
+not implement Hercher's full residue-class computation.  It records the
+quantities already available in this project side by side: $Q_{\text{odd}}$
+row potential, AB envelope scale, AB local-minimum count, Hercher's coarse
+thresholds, normalized reciprocal load on computable rows, and cokernel
+absorption.
+
+The row-level comparison is clarifying:
+
+| row | asymptotic $Q_{\log}$ | AB envelope bits | AB local minima | $m\ge92$ | $K>1.375\cdot10^{11}$ |
+|---:|---:|---:|---:|---:|---:|
+| $(317,200)$ | `7.584` | `13.647` | `117` | `1` | `0` |
+| $(24727,15601)$ | `15.746` | `28.091` | `9126` | `1` | `0` |
+| $(75235,47468)$ | `16.481` | `30.431` | `27767` | `1` | `0` |
+| $(217976794617,137528045312)$ | `40.017` | `75.433` | `80448749305` | `1` | `1` |
+
+So the coarse local-minimum threshold is already satisfied by rows much smaller
+than the Hercher/Barina odd-count threshold.  The strong m-cycle exclusion is
+not visible in $m\ge92$ alone, nor in Q-row near-return potential.  It lives in
+the deeper integer-admissibility and residue computation.
+
+Exact small-row reciprocal-load contrasts reinforce the same point.  With load
+cap `2/3`, primitive-necklace survivors remain numerous and retain a high
+fraction of the AB floor:
+
+| row | primitive necklaces | AB load | cap survivors | best cap floor | best cap gcd bits |
+|---:|---:|---:|---:|---:|---:|
+| $(8,5)$ | `7` | `0.771` | `4` | `0.812` | `0.000` |
+| $(10,6)$ | `20` | `0.805` | `18` | `0.823` | `0.000` |
+| $(15,9)$ | `333` | `0.805` | `324` | `0.824` | `2.322` |
+
+This is a weak filter by itself.  It captures a Hercher-facing tension between
+floor and reciprocal load, but not anything close to the full integer-cycle
+admissibility obstruction.
+
+The exact reverse-tree panel `tools/exact_reverse_tree_scale_panel.py` gives a
+small non-beam control for the endpoint-scale invariant.  Enumerating the
+accelerated reverse tree from terminal `17` through depth `18` shows that
+row-balanced reverse states appear, but their endpoint scale drift is already
+several bits even at these small depths; the reported $Q_{\log}$ mostly tracks
+that drift.  This supports the same conclusion as the beam probes: row balance
+without endpoint-scale control is too weak, while endpoint-scale control is a
+genuine integer-dynamical constraint not currently expressed by the rational
+row/cokernel diagnostics.
+
 The target is therefore sharper than "find a `16`-bit near return."  Such
 returns exist constructively in sufficiently close rows by taking large parity
 cylinder lifts.  The hard integer-dynamics question is **supply**: can natural
