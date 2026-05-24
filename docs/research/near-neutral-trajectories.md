@@ -1081,6 +1081,27 @@ That is still useful for search, because cycle candidates require both high
 floor and absorption.  But it weakens the hope that AB-like structure alone
 creates a strong modular bias in $\rho$ against chosen factors of $D$.
 
+Small exact rows give the same warning in a cleaner setting.  Running
+`tools/profile_rho_absorption_shells.py --exact --primitive-only` over complete
+primitive necklace spaces for rows $(18,11)$, $(20,12)$, $(23,14)$, and
+$(24,15)$ shows that small-prime factor hits are almost exactly at the random
+rate inside high-floor shells.  The large factors are rarer and sometimes
+overrepresented in the finite table, but they are not top-floor phenomena:
+
+| row | large factor | exact large-factor hits | best large-factor floor | top-floor overlap |
+|---:|---:|---:|---:|---:|
+| $(18,11)$ | `7727` | `0` | - | none |
+| $(20,12)$ | `1753` | `2` | `0.543` | no top-12 overlap |
+| $(23,14)$ | `45641` | `2` | `0.558` | no top-12 overlap |
+| $(24,15)$ | `186793` | `1` | `0.411` | no top-12 overlap |
+
+The complete frontier tables sharpen the same point.  In these rows the
+top-floor set and top-absorption set are usually disjoint, while the Pareto set
+keeps only a few witnesses: the AB-like top-floor word, a high-floor small-prime
+absorber if one exists, and the rare large-factor absorber.  This makes small
+rows useful as calibration data, but not as evidence that high floor predicts
+large cokernel absorption.
+
 ## Near-Cycle Reading After The Integer Survey
 
 The integer near-return survey adds a useful standalone picture even if it does

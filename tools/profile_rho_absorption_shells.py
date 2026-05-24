@@ -27,6 +27,7 @@ from tools.probe_cycle_obstructions import factor_string, prime_factorization
 from tools.probe_floor_cokernel import (
     FloorCokernelRecord,
     as_word,
+    exact_necklaces,
     floor_cokernel_records,
     parse_row,
     sampled_fixed_row_words,
@@ -235,6 +236,13 @@ def profile_row(length: int, odd_steps: int, args: argparse.Namespace, rng: rand
     summaries = []
 
     streams = []
+    if args.exact:
+        streams.append(
+            (
+                "primitive necklaces" if args.primitive_only else "necklaces",
+                exact_necklaces(length, odd_steps, primitive_only=args.primitive_only),
+            )
+        )
     if args.random_samples:
         streams.append(
             (
@@ -319,6 +327,8 @@ def main() -> None:
     parser.add_argument("--floor-cap-bits", action="append", type=float)
     parser.add_argument("--seed", type=int, default=20260523)
     parser.add_argument("--unique", action="store_true")
+    parser.add_argument("--exact", action="store_true")
+    parser.add_argument("--primitive-only", action="store_true")
     args = parser.parse_args()
     validate_args(args)
 
