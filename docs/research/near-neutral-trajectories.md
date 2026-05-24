@@ -1147,6 +1147,22 @@ floor geometry.  The current frontier to inspect is the tiny set of cap-aware
 Pareto witnesses, especially repeated factor hits such as `2593` and `6791`
 across AB-shell and beam streams.
 
+The next local test is `tools/profile_pareto_neighborhoods.py`.  It discovers a
+high-floor factor witness, then profiles all one-swap neighbors and sampled
+multi-swap neighborhoods.  On row $(317,200)$ the two main factors behave as
+sparse hits inside a structured high-floor basin, not as broad modular clusters:
+
+| factor | witness floor | one-swap hits / expected | one-swap best hit floor | sampled multi-swap behavior |
+|---:|---:|---:|---:|---|
+| `2593` | `0.634` | `6 / 9.02`, `z=-1.01` | `0.683` | `2`-swap `11 / 7.71`, `z=1.18`; `3`-swap `5 / 7.71`, `z=-0.98` |
+| `6791` | `0.532` | `3 / 3.45`, `z=-0.24` | `0.509` | `2`-swap `4 / 2.95`, `z=0.61`; `3`-swap `2 / 2.95`, `z=-0.55` |
+
+This clarifies the current positive signal.  The factor condition itself still
+looks random at local scale, but nearby hits can retain floor ratios around
+`0.5`--`0.68`.  So the object worth studying is not a residue-rich cluster; it
+is a mechanical neighborhood in which rare random-looking hits, when they occur,
+are geometrically much better conditioned than ambient fixed-row hits.
+
 ## Near-Cycle Reading After The Integer Survey
 
 The integer near-return survey adds a useful standalone picture even if it does
