@@ -128,3 +128,52 @@ adelic language should explain that finite comparison rather than precede it.
 The first exact fixed-row probe for that handoff is now
 `tools/probe_residue_families.py`; its initial calibration is recorded in
 `analytic-residue-bridge.md`.
+
+## Generalized Factor Handoff
+
+The panel now has a companion profiler for the generalized-cycle side:
+
+- `tools/profile_generalized_factor_absorption.py`
+
+The panel is still the right broad comparison surface.  It shows ordinary
+integer near-return witnesses, random fixed-row controls, exact small rows, and
+nearby `mx+d` cycle hits in one block/floor/residue table.  The generalized
+factor profiler is narrower: it enumerates one fixed `mx+d` row, computes
+rooted $\rho_m(b)$, records
+
+```math
+d_{\min}(b;m)
+  =
+  \frac{D_m(n,u)}
+       {\gcd(D_m(n,u),\rho_m(b))},
+```
+
+and then checks which low $d_{\min}$ words actually realize parity-correct
+positive cycles.
+
+The first combined command for the cross-family surface with the factor-rich
+row included is:
+
+```bash
+uv run python tools/sequence_structure_panel.py \
+  --ab-row 65,41 \
+  --sample-row 65,41 \
+  --samples-per-row 25 \
+  --exact-row 8,5 \
+  --generalized-row 5:7,3 \
+  --generalized-row 5:14,6 \
+  --max-offset 101 \
+  --top 8 \
+  --cohort-only
+```
+
+The retained working output is
+`tmp/cross_family_sequence_panel_with_m5_14_6_20260524.md`.
+
+This run usefully separates roles:
+
+- the sequence panel places `5x+d` witnesses beside ordinary row controls;
+- the factor profiler decides whether the `5x+d` witnesses arise from
+  recognizable denominator-factor absorption;
+- the ordinary integer near-cycle obstruction remains outside the generalized
+  row closure mechanism.

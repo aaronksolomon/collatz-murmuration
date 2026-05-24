@@ -108,11 +108,59 @@ The useful conclusion is procedural rather than theorem-level:
 3. measure absorbed denominator factors, not just whether a low-offset cycle
    exists.
 
+## Factor-Absorption Profile: $m=5$, $(14,6)$
+
+The first reproducible profiler for the factor-rich scaled row is:
+
+```bash
+uv run python tools/profile_generalized_factor_absorption.py \
+  --multiplier 5 \
+  --row 14,6 \
+  --top 16
+```
+
+The retained working report is
+`tmp/generalized_factor_absorption_m5_14_6_20260524.md`.
+
+For this row,
+
+```math
+D_5(14,6)=2^{14}-5^6=759=3\cdot 11\cdot 23.
+```
+
+Across the `212` primitive necklaces, rooted prime-factor absorption is close
+to the uniform residue baseline:
+
+| factor | hits $\rho_5=0$ mod factor | rate | random rate |
+|---:|---:|---:|---:|
+| $3$ | 70 | 0.330 | 0.333 |
+| $11$ | 16 | 0.075 | 0.091 |
+| $23$ | 8 | 0.038 | 0.043 |
+
+The missing-offset buckets are more structured:
+
+| $d_{\min}$ | count | verified positive hits | absorbed factor |
+|---:|---:|---:|---|
+| 11 | 1 | 1 | $3\cdot23$ |
+| 23 | 5 | 5 | $3\cdot11$ |
+| 33 | 7 | 7 | $23$ |
+| 69 | 11 | 11 | $11$ |
+| 253 | 64 | 0 | $3$ |
+| 759 | 124 | 0 | none |
+
+The useful read is mixed.  Factor absorption itself looks mostly random at the
+prime level, so there is no immediate sign of a special block law selecting
+$\rho_5\equiv0$ modulo `11` or `23`.  But once enough denominator is absorbed
+to put $d_{\min}\le101$, every word in those low-offset buckets realizes as a
+positive parity-correct `5x+d` cycle in this row.  The row therefore remains a
+good generalized comparison object, while also warning that factor-rich
+closures may be denominator arithmetic before they are visible block structure.
+
 ## Next Questions
 
-- On the $m=5$, $(14,6)$ row, do the $d_{\min}=11$ and $d_{\min}=23$ hits
-  cluster by run structure, AB-like block summaries, or residue class of
-  $\rho_m$?
+- On the $m=5$, $(14,6)$ row, do the $d_{\min}=11$ and $d_{\min}=23$ words
+  differ from same-row controls under a finer run-pair or necklace-neighborhood
+  statistic than the first block summaries?
 - Across top-ranked rows, does the empirical distribution of
   $\gcd(D_m,\rho_m)$ track a random residue baseline once denominator
   factorization is fixed?
