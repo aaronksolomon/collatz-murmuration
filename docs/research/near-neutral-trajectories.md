@@ -1163,6 +1163,43 @@ looks random at local scale, but nearby hits can retain floor ratios around
 is a mechanical neighborhood in which rare random-looking hits, when they occur,
 are geometrically much better conditioned than ambient fixed-row hits.
 
+`tools/catalog_pareto_witnesses.py` now collects those witnesses into a common
+table and can append replayed integer near-return windows from saved reports.
+This gives the first direct carry-back comparison between the rational word
+frontier and actual integer windows.
+
+The first catalog pass on rows $(233,147)$ and $(317,200)$ used `8,000` random
+samples, `8,000` AB-shell samples, a small beam, and the saved integer reports
+`profile_row_233_147_40bit_ab_seed_20260523.md` and
+`profile_row_317_200_40bit_floor30_ab_seed_20260526.md`.  The contrast is
+sharp:
+
+| row | source | best floor with absorption | max gcd | typical shape |
+|---:|---|---:|---:|---|
+| $(233,147)$ | searched AB shell | `0.742` | `5` | `81` blocks, `+0=5`, range `4.65` |
+| $(233,147)$ | integer windows | `0.138` with `gcd=5`; best floor `0.226` has no absorption | `5` | about `50`--`62` blocks, `+0=24`--`36`, range up to `20.03` |
+| $(317,200)$ | searched AB shell | `0.352` | `2593` | `108` blocks, `+0=9`, range `6.33` |
+| $(317,200)$ | searched random | `0.089` | `6791` | `72` blocks, `+0=45`, range `14.03` |
+| $(317,200)$ | integer windows | none with nontrivial absorption in this report; best floor `0.187` has `gcd=1` | `1` | about `68`--`85` blocks, `+0=32`--`49`, range `9.25`--`19.25` |
+
+This is useful negative carry-back evidence.  Integer near-return mining is
+currently selecting row closeness and actual trajectory supply, but it is not
+landing in the high-floor sparse-absorber template found by direct word search.
+For cycle-length bounding, that suggests a possible two-filter picture:
+
+```math
+\text{dangerous cycle word}
+\Rightarrow
+\text{near-neutral row}
+\cap
+\text{high-floor mechanical geometry}
+\cap
+\text{rare cokernel absorption.}
+```
+
+The current integer probes hit the first condition and sometimes the row-level
+near-return quality, but not the last two together.
+
 ## Near-Cycle Reading After The Integer Survey
 
 The integer near-return survey adds a useful standalone picture even if it does
