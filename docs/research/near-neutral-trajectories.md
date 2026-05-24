@@ -1221,6 +1221,46 @@ multiplier $3^u/2^n$, not by closeness to the rational cycle point.  This
 explains why integer near-return mining recovers the row-quality signal but
 does not automatically recover the high-floor/cokernel Pareto signal.
 
+### Notebook-Mining Check: Parity, Rho, and Cosets
+
+A quick scan of the older parity and rho notebooks shows that this carry-back
+picture was present in earlier form, but under a different emphasis:
+
+- `notebooks/nb parity ratios/parity_ratios*.ipynb` empirically studies the
+  first $2^n$ parity cylinders.  The core observation is the expected binomial
+  count profile by one-ratio: over a complete layer modulo $2^n$, finite parity
+  words are supplied exactly as cylinder classes, so row supply at fixed length
+  starts from a binomial / parity-cylinder baseline.
+- `notebooks/nb sequence parity/sequence_parity*.ipynb` visualizes local blocks
+  of integer starts and their parity sequences.  This is the older visual form
+  of the same statement: nearby starts organize into regular parity-cylinder
+  neighborhoods, even though longer trajectory behavior looks noisy.
+- `notebooks/nb rho functions/r_func2.ipynb` studies the noncyclic endpoint
+  equation `2^n*x_f - 3^u*x_s = r`.  The stable residual-sum convention has
+  partly moved into `collatz.cycles.reverse_residue_terms` and
+  `reverse_residue_sum`, but the Diophantine endpoint helpers remain
+  notebook-local.  This is directly relevant to row-supply decomposition,
+  because it separates endpoint near-return arithmetic from cyclic
+  $D\mid\rho$ absorption.
+- `notebooks/nb symbolic cosets/*.ipynb` packages parity cylinders as affine
+  coset expansions.  That is the older symbolic-coset version of
+  `tools/profile_parity_cylinders.py`: every finite word is reachable in
+  $\mathbb Z$, but the realizing residue class modulo $2^n$ can be far from
+  the rational fixed point.
+
+The recovered lesson is that priority 4 should not ask whether a searched word
+is integer-realizable; it always is.  It should decompose integer supply into:
+
+```math
+\text{row frequency}
+\quad+\quad
+\text{cylinder location relative to }\rho/D
+\quad+\quad
+\text{floor geometry}
+\quad+\quad
+\text{cokernel absorption}.
+```
+
 ## Near-Cycle Reading After The Integer Survey
 
 The integer near-return survey adds a useful standalone picture even if it does
