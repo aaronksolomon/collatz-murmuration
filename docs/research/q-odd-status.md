@@ -101,6 +101,46 @@ The remaining plausible uses of $Q_{\text{odd}}$ are therefore bounded:
 - as a language for residual formulas that can be carried back to integer
   trajectory windows.
 
+## Matrix Bridge To Hercher / Simons
+
+One restart thread is still worth preserving.  The bit-level cyclic matrix and
+the Hercher / Simons rise-fall matrix systems are not competing ideas; they are
+matrix formulations in different coordinates.
+
+The bit-level system gives the relaxed normal form:
+
+```text
+fixed parity word -> cyclic quotient -> one residue modulo D
+```
+
+The Hercher / Simons systems compress the word into rise and fall blocks around
+local minima:
+
+```math
+1^{k_1}0^{\ell_1}\cdots 1^{k_m}0^{\ell_m}.
+```
+
+That coarser coordinate system keeps the positive-integer m-cycle data that
+$Q_{\text{odd}}$ releases: local minima, reciprocal descent estimates,
+verified lower thresholds, sign/positivity, and congruence constraints.
+
+The possible bridge is to rewrite the residual and cyclic quotient quantities
+in these block variables:
+
+```math
+\rho(b)-D(n,u)x,
+\qquad
+\gcd(D(n,u),\rho(b)),
+\qquad
+D(n,u)\mid \rho_k(b).
+```
+
+If this route has value, it is likely because a run-block matrix constraint and
+the bit-level cyclic quotient are jointly restrictive.  The SNF result says
+there is no hidden high-rank bit-level lattice obstruction; the Hercher /
+Simons work suggests that the lost information is instead in the integer-native
+block inequalities.
+
 ## Practical Status
 
 This thread should be considered **parked as the main cycle-bound route**.

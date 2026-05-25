@@ -252,6 +252,10 @@ experiments:
   with random elements of $\mathbb{Z}/D\mathbb{Z}$.
 - **Generalized `mx+d` closure.** Use `d_min(b;m)` to turn near misses into real
   cycles in nearby maps.
+- **Run-block matrix bridge.** Compare the bit-level cyclic quotient normal
+  form with the Hercher / Simons rise-fall matrix systems.  The possible
+  object is a block-variable expression for $\rho-Dx$, $\gcd(D,\rho)$, or
+  $D\mid\rho_k$ that retains the integer-native local-minimum inequalities.
 - **Transfer or zeta-style counts.** Count parity words weighted by drift,
   denominator, and obstruction strength.
 - **Local-to-global modular covers.** Test whether congruence data modulo many
