@@ -41,6 +41,10 @@ named results, and status summaries should be reflected here.
 - `hercher-qodd-bridge-directions.md` records corrected follow-up directions
   for connecting $Q_{\text{odd}}$ / cyclic quotient coordinates to
   Hercher--Simons rise/fall block systems.
+- `hercher-local-minimum-affine-program.md` records the next Hercher-facing
+  direction after parking denominator-absorption statistics: study the
+  local-minimum affine system with integer, positivity, ordering, and
+  size-forcing constraints.
 - `integer-admissibility-defect-program.md` records the broader defect
   program around local-minimum count $m$, descent defect $L-m$, and the
   question of whether integer admissibility pushes words away from the

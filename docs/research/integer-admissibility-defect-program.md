@@ -20,6 +20,13 @@ near-equidistributed schedules.  Positive integer dynamics must survive extra
 arithmetic and order constraints, and those constraints may penalize too much
 local alternation.
 
+Current status: this direction is now parked as a primary route.  The first
+defect-stratified Hercher block panel sharpened the negative evidence: defect,
+absorption, residual quality, and AB-nearness do not currently combine into a
+theorem-ready survivor class.  The next active Hercher-facing direction is the
+local-minimum affine system in
+`hercher-local-minimum-affine-program.md`.
+
 ## Two Spaces
 
 The useful contrast is:

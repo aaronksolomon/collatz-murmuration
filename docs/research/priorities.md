@@ -21,12 +21,13 @@ Current working order:
 2. Treat $Q_{\text{odd}}$, $\mathbb{Z}/D\mathbb{Z}$, and generalized `mx+d`
    rows as infrastructure and negative controls, not as the active
    cycle-length-bound route.
-3. Keep only bounded follow-up probes: exact residue checks, denominator
-   persistence examples, and small generalized comparison rows that clarify a
-   specific question.
-4. Return to Hercher / Simons-style integer admissibility, or to a genuinely new
-   analytic embedding, only if it provides a concrete integer-facing statistic
-   stronger than the relaxed rational model.
+3. Park denominator-absorption, AB-nearness, and defect-bucket statistics as a
+   primary route.  The latest panels sharpened the negative conclusion rather
+   than exposing a survivor class.
+4. Return to Hercher / Simons-style integer admissibility through the
+   local-minimum affine system: integer variables, order constraints,
+   positivity, spacing, reciprocal-load pressure, and verified-threshold
+   size forcing.
 5. Use this pause to cleanly index reports, tools, and parked conclusions so a
    later restart does not rediscover the same negative findings.
 
@@ -38,6 +39,9 @@ Rationale:
 - The comparison surface was useful, but it mostly sharpened a negative
   conclusion: rational closure, floor, and simple denominator absorption do not
   explain integer admissibility.
+- The defect-stratified Hercher block panel is also a negative-control result:
+  it did not produce a clean low-defect exclusion, and the best absorption and
+  best residual witnesses usually remain different words.
 - The analytic opening is still concrete only when it explains a finite object.
   Torus, cyclotomic, solenoidal, transfer-operator, or adelic language should
   first clarify a specific residue or trajectory statistic, not replace it with
@@ -63,10 +67,14 @@ Rationale:
 - [ ] Keep the Hercher / Simons leverage question open: ask whether rational
   block extremals, rational negative controls, or residue contrasts suggest a
   concrete integer m-cycle admissibility test.
-- [ ] Test the local-minimum defect frame from
+- [x] Test the local-minimum defect frame from
   `integer-admissibility-defect-program.md`: stratify exact and sampled rows by
   $L-m$ and ask whether absorption, residual distance, or Hercher-facing block
   constraints first push candidates away from the maximal-alternation boundary.
+- [ ] Move the active Hercher question to
+  `hercher-local-minimum-affine-program.md`: construct the local-minimum affine
+  system and study the integer feasible region rather than quotient absorption
+  statistics.
 
 Expected artifacts:
 
@@ -91,7 +99,10 @@ Current reading:
 - the current answer is mostly negative: $Q_{\text{odd}}$ gives clean rational
   coordinates and exact residue tests, but the observed integer constraints
   appear to live in the carry-back from rational coordinates to positive
-  integer trajectory cylinders.
+  integer trajectory cylinders;
+- the next route should stop asking for better $\gcd(D,\rho)$ statistics and
+  instead ask whether the local-minimum affine system imposes size, ordering,
+  spacing, or feasibility constraints when $m$ is large.
 
 ## P1 Integer Near-Return Survey
 

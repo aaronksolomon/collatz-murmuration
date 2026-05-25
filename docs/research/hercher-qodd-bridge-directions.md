@@ -235,6 +235,19 @@ Questions:
 This continues the generalized-cycle work as a contrast laboratory, not as
 direct evidence for ordinary Collatz cycles.
 
+## Current Status
+
+The quotient-facing directions in this note have now served mainly as negative
+controls.  The defect-stratified panel and earlier floor/absorption/frontier
+work sharpened the same conclusion: $D$, $\rho$, $\gcd(D,\rho)$, AB-nearness,
+and coarse defect buckets do not currently expose a theorem-ready integer
+admissibility class.
+
+The active Hercher-facing direction is therefore no longer another residue or
+absorption panel.  It is the local-minimum affine system with integer
+inequalities and size-forcing constraints, recorded in
+`hercher-local-minimum-affine-program.md`.
+
 ## Suggested Order
 
 1. Add block-root residual rows to `tools/profile_run_block_bridge.py`.
