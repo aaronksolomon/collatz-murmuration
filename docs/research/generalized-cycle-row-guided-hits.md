@@ -156,6 +156,40 @@ positive parity-correct `5x+d` cycle in this row.  The row therefore remains a
 good generalized comparison object, while also warning that factor-rich
 closures may be denominator arithmetic before they are visible block structure.
 
+## One-Swap Neighborhood Check
+
+The next local-stability probe is:
+
+```bash
+uv run python tools/profile_generalized_factor_neighborhoods.py \
+  --multiplier 5 \
+  --row 14,6 \
+  --max-offset 101
+```
+
+The retained working report is
+`tmp/generalized_factor_neighborhoods_m5_14_6_20260524.md`.
+
+It compares the `24` low-offset words against their fixed-row one-swap
+neighborhood.  The result is sharp:
+
+| set | count | $d_{\min}\le101$ | verified positive hits | $d_{\min}$ buckets |
+|---|---:|---:|---:|---|
+| full row | 212 | 24 | 24 | 11, 23, 33, 69, 253, 759 |
+| low-offset focus | 24 | 24 | 24 | 11, 23, 33, 69 |
+| one-swap neighborhood outside focus | 188 | 0 | 0 | 253, 759 |
+
+The low-offset set is internally connected under some one-swap moves
+(`50` undirected focus-focus edges), but every one-swap edge leaving it loses
+the `11` and `23` absorption and falls to the high missing-offset complement.
+For this row, low-offset closure is therefore not a broad local basin.  It is a
+thin arithmetic subgraph inside the fixed-weight necklace graph.
+
+This is a more interesting negative result than the prime-level baseline.  It
+says there may be structure in how the absorbing words sit together, but the
+structure is not a smooth neighborhood phenomenon that simple local mutation
+will exploit.
+
 ## Next Questions
 
 - On the $m=5$, $(14,6)$ row, do the $d_{\min}=11$ and $d_{\min}=23$ words
