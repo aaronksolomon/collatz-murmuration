@@ -9,10 +9,14 @@ import pandas as pd
 
 from collatz.cycle_analysis import as_word, is_ab_candidate, structural_class
 from collatz.cycles import (
+    CycleAffine,
+    affine_for_parity_vector,
     all_words_with_u,
     boundary_run_pairs,
     canonical_parity_vector,
     cycle_coordinate_vector,
+    cycle_denominator,
+    cyclic_numerator,
     one_count,
 )
 
@@ -43,10 +47,7 @@ def positive_compositions(total: int, parts: int):
         raise ValueError("parts must be between 1 and total")
     for cuts in combinations(range(1, total), parts - 1):
         boundaries = (0, *cuts, total)
-        yield tuple(
-            boundaries[index + 1] - boundaries[index]
-            for index in range(parts)
-        )
+        yield tuple(boundaries[index + 1] - boundaries[index] for index in range(parts))
 
 
 def run_pair_words_with_block_count(length: int, odd_steps: int, block_count: int):
@@ -92,6 +93,128 @@ def run_pair_profile(parity_vector) -> tuple[tuple[int, int], ...]:
     return tuple(sorted(boundary_run_pairs(parity_vector), reverse=True))
 
 
+def run_pair_affine(
+    one_run: int,
+    zero_run: int,
+    *,
+    multiplier: int = 3,
+    offset: int = 1,
+) -> CycleAffine:
+    """Return the affine map for one rise/fall block ``1^k 0^ell``."""
+    return affine_for_parity_vector(
+        parity_from_run_pairs(((one_run, zero_run),)),
+        multiplier=multiplier,
+        offset=offset,
+    )
+
+
+def compose_cycle_affines(affines: tuple[CycleAffine, ...]) -> CycleAffine:
+    """Compose affine maps represented as ``(a*x+b)/d`` from left to right."""
+    if not affines:
+        raise ValueError("affines must not be empty")
+
+    coefficient = 1
+    additive = 0
+    denominator = 1
+    for affine in affines:
+        coefficient = affine.coefficient * coefficient
+        additive = affine.coefficient * additive + affine.offset * denominator
+        denominator *= affine.denominator
+    return CycleAffine(
+        coefficient=coefficient,
+        offset=additive,
+        denominator=denominator,
+    )
+
+
+def run_pair_cycle_affine(
+    run_pairs,
+    *,
+    multiplier: int = 3,
+    offset: int = 1,
+) -> CycleAffine:
+    """Return the full-cycle affine map from rise/fall run pairs."""
+    pairs = tuple(run_pairs)
+    if not pairs:
+        raise ValueError("run_pairs must not be empty")
+    return compose_cycle_affines(
+        tuple(
+            run_pair_affine(
+                one_run,
+                zero_run,
+                multiplier=multiplier,
+                offset=offset,
+            )
+            for one_run, zero_run in pairs
+        )
+    )
+
+
+def run_pair_offset_terms(
+    run_pairs,
+    *,
+    multiplier: int = 3,
+    offset: int = 1,
+) -> tuple[int, ...]:
+    """Return each block's contribution to the full-cycle numerator.
+
+    For block maps ``f_i(x)=(a_i*x+b_i)/d_i``, the contribution of block ``i``
+    to the composed numerator is
+    ``b_i * prod_{j<i} d_j * prod_{j>i} a_j``.
+    """
+    block_affines = tuple(
+        run_pair_affine(
+            one_run,
+            zero_run,
+            multiplier=multiplier,
+            offset=offset,
+        )
+        for one_run, zero_run in tuple(run_pairs)
+    )
+    if not block_affines:
+        raise ValueError("run_pairs must not be empty")
+
+    prefix_denominators = [1]
+    for affine in block_affines[:-1]:
+        prefix_denominators.append(prefix_denominators[-1] * affine.denominator)
+
+    suffix_coefficients = [1] * len(block_affines)
+    product = 1
+    for index in range(len(block_affines) - 1, -1, -1):
+        suffix_coefficients[index] = product
+        product *= block_affines[index].coefficient
+
+    return tuple(
+        affine.offset * prefix_denominator * suffix_coefficient
+        for affine, prefix_denominator, suffix_coefficient in zip(
+            block_affines,
+            prefix_denominators,
+            suffix_coefficients,
+            strict=True,
+        )
+    )
+
+
+def validate_run_pair_affine_bridge(
+    run_pairs,
+    *,
+    multiplier: int = 3,
+    offset: int = 1,
+) -> bool:
+    """Return whether the run-pair affine map matches the bit-level map."""
+    pairs = tuple(run_pairs)
+    word = parity_from_run_pairs(pairs)
+    bit_affine = affine_for_parity_vector(word, multiplier=multiplier, offset=offset)
+    block_affine = run_pair_cycle_affine(pairs, multiplier=multiplier, offset=offset)
+    return (
+        bit_affine == block_affine
+        and block_affine.offset == cyclic_numerator(word, multiplier=multiplier, offset=offset)
+        and block_affine.fixed_point_denominator == cycle_denominator(word, multiplier=multiplier)
+        and sum(run_pair_offset_terms(pairs, multiplier=multiplier, offset=offset))
+        == block_affine.offset
+    )
+
+
 def odd_reciprocal_sum(parity_vector) -> Fraction:
     """Return the reciprocal sum over odd cycle coordinates."""
     bits = canonical_parity_vector(parity_vector)
@@ -114,10 +237,7 @@ def normalized_odd_reciprocal_load(parity_vector) -> Fraction:
 
 def row_reciprocal_load_frame(length: int, odd_steps: int) -> pd.DataFrame:
     """Return one exact diagnostic row per parity necklace in a fixed row."""
-    necklaces = {
-        canonical_parity_vector(word)
-        for word in all_words_with_u(length, odd_steps)
-    }
+    necklaces = {canonical_parity_vector(word) for word in all_words_with_u(length, odd_steps)}
     rows = []
     for necklace in necklaces:
         coordinates = cycle_coordinate_vector(necklace)

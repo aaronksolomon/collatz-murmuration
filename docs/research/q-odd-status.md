@@ -141,6 +141,29 @@ there is no hidden high-rank bit-level lattice obstruction; the Hercher /
 Simons work suggests that the lost information is instead in the integer-native
 block inequalities.
 
+The first setup tool is `tools/profile_run_block_bridge.py`.  It composes the
+block maps
+
+```math
+1^{k_i}0^{\ell_i}
+```
+
+between local minima and verifies that the block-level affine map reproduces
+the bit-level cycle map
+
+```math
+x\mapsto \frac{3^u x+\rho(b)}{2^n}.
+```
+
+It also decomposes $\rho(b)$ into one contribution per rise/fall block.  The
+first exact row `(20,12)` confirms the bridge and gives a warning: high rational
+floor does not simply vanish at larger local-minimum count.  The best exact
+floor in that row occurs near `m=7/8`, not at the smallest `m`.  A sampled
+dangerous row `(317,200)` shows many high-`m` random words, but their AB-relative
+floor remains low.  So this bridge is correctly aimed at Hercher-style
+integer block inequalities and residual realization, not at a simple
+"large `m` implies low rational floor" rule.
+
 ## Practical Status
 
 This thread should be considered **parked as the main cycle-bound route**.
