@@ -257,3 +257,8 @@ possibility that
 
 becomes overdetermined when all three are expressed in the same run-block
 coordinate system.
+
+A broader companion framing is recorded in
+`integer-admissibility-defect-program.md`, which treats the descent defect
+$L-m$ as the simplest axis for measuring distance from maximal rational
+alternation.

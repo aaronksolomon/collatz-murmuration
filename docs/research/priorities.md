@@ -63,6 +63,10 @@ Rationale:
 - [ ] Keep the Hercher / Simons leverage question open: ask whether rational
   block extremals, rational negative controls, or residue contrasts suggest a
   concrete integer m-cycle admissibility test.
+- [ ] Test the local-minimum defect frame from
+  `integer-admissibility-defect-program.md`: stratify exact and sampled rows by
+  $L-m$ and ask whether absorption, residual distance, or Hercher-facing block
+  constraints first push candidates away from the maximal-alternation boundary.
 
 Expected artifacts:
 
