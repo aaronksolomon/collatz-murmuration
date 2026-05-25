@@ -43,6 +43,9 @@ uv run ruff format tests tools collatz/cycles.py
 - Do not move or rewrite notebooks until their reusable code and test cases have been inventoried.
 - Do not remove generated-looking files unless the user has approved the cleanup or the file is newly created by the agent.
 - Keep PDFs local and untracked unless the user explicitly says a specific file is safe to commit.
+- Use `working_data/` for persistent local research outputs that should remain
+  untracked, `data/` for small reviewed datasets or summaries that should be
+  preserved with the repo, and `tmp/` only for disposable scratch.
 - Do not use destructive git operations without explicit user approval.
 
 ## Documentation

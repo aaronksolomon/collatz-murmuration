@@ -31,6 +31,8 @@ build/
 output.log
 error.log
 tmp/
+working_data/*
+!working_data/README.md
 notebooks/bokeh_plots/
 notebooks/data_images/
 *.tmp

@@ -93,6 +93,17 @@ named results, and status summaries should be reflected here.
 - Local PDFs are references and should remain untracked unless explicitly
   approved for version control.
 
+## Data Outputs
+
+- `../../working_data/` is the persistent local output area for search reports,
+  large tables, exploratory plots, and repeated seed sweeps that should survive
+  across sessions but remain untracked.
+- `../../data/` is the tracked curated-data area for small reviewed summaries
+  that docs or tests should preserve with the repository.
+- `../../tmp/` remains disposable scratch.  Promote useful results from `tmp/`
+  to `working_data/` during active evaluation, and from `working_data/` to
+  `data/` only after they are small, reviewed, and documented.
+
 ## Speculative Material
 
 `speculative-geometry-idea-space.md` is the working reference for speculative
