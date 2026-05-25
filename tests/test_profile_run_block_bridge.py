@@ -16,6 +16,10 @@ def test_block_bridge_record_matches_known_small_word() -> None:
     assert record.absorbed_gcd == 1
     assert record.bridge_ok
     assert sum(record.offset_terms) == record.rho
+    assert record.fixed_point_bits == 2
+    assert record.cylinder_start_bits == 4
+    assert round(record.cylinder_gap_bits, 3) == 2.678
+    assert record.residual_density_bits == 0
 
 
 def test_select_words_can_sample_or_enumerate() -> None:

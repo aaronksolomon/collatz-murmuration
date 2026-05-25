@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import random
 from dataclasses import dataclass
+from fractions import Fraction
 from math import gcd, log2
 from time import perf_counter
 
@@ -31,6 +32,7 @@ from tools.probe_floor_cokernel import (
     parse_row,
     sampled_fixed_row_words,
 )
+from tools.profile_parity_cylinders import profile_cylinder
 
 
 @dataclass(frozen=True)
@@ -47,6 +49,10 @@ class BlockBridgeRecord:
     absorbed_gcd: int
     floor_ratio: float
     offset_terms: tuple[int, ...]
+    fixed_point_bits: float
+    cylinder_start_bits: int
+    cylinder_gap_bits: float
+    residual_density_bits: float
     bridge_ok: bool
 
     @property
@@ -67,6 +73,7 @@ def block_bridge_record(
     *,
     denominator: int,
     ab_weight: float,
+    cylinder_radius: int = 3,
 ) -> BlockBridgeRecord:
     """Return bit/SNF and run-block bridge fields for one word."""
     run_pairs = boundary_run_pairs(word)
@@ -75,6 +82,9 @@ def block_bridge_record(
     block_word = parity_from_run_pairs(run_pairs)
     affine = run_pair_cycle_affine(run_pairs)
     terms = run_pair_offset_terms(run_pairs)
+    cylinder = profile_cylinder(block_word, radius=cylinder_radius)
+    residual = abs(affine.offset - denominator * cylinder.best_start)
+    residual_density = Fraction(residual, affine.denominator)
     return BlockBridgeRecord(
         word=block_word,
         run_pairs=run_pairs,
@@ -86,8 +96,21 @@ def block_bridge_record(
         absorbed_gcd=gcd(abs(denominator), affine.offset),
         floor_ratio=minimum_reciprocal_prefix_weight(block_word) / ab_weight,
         offset_terms=terms,
+        fixed_point_bits=cylinder.fixed_point_bits,
+        cylinder_start_bits=cylinder.start_bits,
+        cylinder_gap_bits=log2_fraction(cylinder.fixed_gap_to_cylinder),
+        residual_density_bits=log2_fraction(residual_density),
         bridge_ok=validate_run_pair_affine_bridge(run_pairs),
     )
+
+
+def log2_fraction(value: Fraction) -> float:
+    """Return an approximate base-2 logarithm of an absolute rational value."""
+    if value < 0:
+        value = -value
+    if value == 0:
+        return float("-inf")
+    return log2(value.numerator) - log2(value.denominator)
 
 
 def select_words(
@@ -125,6 +148,8 @@ def print_record(record: BlockBridgeRecord, *, word_limit: int) -> None:
         f"{log2(record.missing_denominator):.2f} | "
         f"{record.max_one_run}/{record.max_zero_run} | "
         f"{record.largest_block_term_share:.3f} | {record.bridge_ok} | "
+        f"{record.fixed_point_bits:.1f}/{record.cylinder_start_bits}/"
+        f"{record.cylinder_gap_bits:.1f}/{record.residual_density_bits:.2f} | "
         f"`{terms}` | `{word}` |"
     )
 
@@ -154,9 +179,9 @@ def print_profile(
     print()
     print(
         "| m | floor | gcd/missing | missing bits | max runs | "
-        "max term share | ok | term bits | word |"
+        "max term share | ok | fixed/start/gap/resid bits | term bits | word |"
     )
-    print("|---:|---:|---|---:|---|---:|---|---|---|")
+    print("|---:|---:|---|---:|---|---:|---|---:|---|---|")
     best_by_m: dict[int, BlockBridgeRecord] = {}
     for record in records:
         current = best_by_m.get(record.local_minima)
@@ -170,9 +195,9 @@ def print_profile(
     print()
     print(
         "| m | floor | gcd/missing | missing bits | max runs | "
-        "max term share | ok | term bits | word |"
+        "max term share | ok | fixed/start/gap/resid bits | term bits | word |"
     )
-    print("|---:|---:|---|---:|---|---:|---|---|---|")
+    print("|---:|---:|---|---:|---|---:|---|---:|---|---|")
     for record in sorted(records, key=lambda item: item.floor_ratio, reverse=True)[:top]:
         print_record(record, word_limit=64)
 
@@ -184,12 +209,15 @@ def main() -> None:
     parser.add_argument("--seed", type=int, default=20260524)
     parser.add_argument("--top", type=int, default=12)
     parser.add_argument("--primitive-only", action="store_true", default=True)
+    parser.add_argument("--cylinder-radius", type=int, default=3)
     args = parser.parse_args()
 
     if args.samples < 0:
         raise SystemExit("--samples must be non-negative")
     if args.top <= 0:
         raise SystemExit("--top must be positive")
+    if args.cylinder_radius < 0:
+        raise SystemExit("--cylinder-radius must be non-negative")
 
     length, odd_steps = args.row
     denominator = cycle_denominator((1,) * odd_steps + (0,) * (length - odd_steps))
@@ -210,7 +238,14 @@ def main() -> None:
         record
         for word in words
         if primitive_period(word) == len(word)
-        for record in (block_bridge_record(word, denominator=denominator, ab_weight=ab_weight),)
+        for record in (
+            block_bridge_record(
+                word,
+                denominator=denominator,
+                ab_weight=ab_weight,
+                cylinder_radius=args.cylinder_radius,
+            ),
+        )
     )
     if not records:
         raise SystemExit("no records generated")

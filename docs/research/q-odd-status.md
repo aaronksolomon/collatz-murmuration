@@ -164,6 +164,22 @@ floor remains low.  So this bridge is correctly aimed at Hercher-style
 integer block inequalities and residual realization, not at a simple
 "large `m` implies low rational floor" rule.
 
+The same tool now reports parity-cylinder carry-back fields beside the block
+decomposition: fixed-point bit scale, nearest realizing cylinder start scale,
+cylinder gap, and residual scale
+
+```math
+\log_2 \frac{|\rho(b)-D(n,u)x|}{2^n}.
+```
+
+On sampled row `(317,200)`, the typical pattern is stark: rational fixed points
+sit near tens of bits, while the nearest integer starts realizing the same
+parity word sit near the full `317`-bit cylinder scale.  The residual density
+after dividing by `2^n` remains around the denominator scale.  This is the
+block-coordinate version of the earlier carry-back finding: finite words are
+always integer-realizable, but usually very far from their rational fixed
+points.
+
 ## Practical Status
 
 This thread should be considered **parked as the main cycle-bound route**.
