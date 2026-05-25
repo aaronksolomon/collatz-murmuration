@@ -238,6 +238,11 @@ residual fields; see
 [`hercher-qodd-bridge-directions.md`](hercher-qodd-bridge-directions.md) and
 `tools/profile_run_block_bridge.py`.
 
+The first dedicated panel is now `tools/profile_hercher_defect_admissibility.py`.
+It groups fixed-row words by defect $r=L-m$ while retaining Hercher block fields
+$(k_i,\ell_i)$, max run lengths, block log-drift range, optional reciprocal
+load, $\gcd(D,\rho)$, and parity-cylinder residual density.
+
 ## Primary Experiments
 
 ### 1. Maximal-Boundary Absorption
@@ -295,6 +300,14 @@ different `+0` counts and absorption behavior; see
 [`near-neutral-trajectories.md`](near-neutral-trajectories.md#step-7a-high-floor-versus-cokernel-absorption).
 This remains the cleanest new experiment in the note.
 
+First panel read: exact rows $(18,11)$, $(20,12)$, $(23,14)$, and $(24,15)$ do
+not show a simple low-defect absorption exclusion.  Small factors occur even at
+$r=0$, while the largest available denominator factor in rows $(20,12)$,
+$(23,14)$, and $(24,15)$ appears at intermediate defect.  Sampled larger rows
+are mostly negative: $(233,147)$ only shows the factor `5` across sampled
+defects, and $(317,200)$ shows a known `2593` absorption in one sampled
+intermediate-defect bucket but otherwise no absorption.
+
 ### 3. Residual Gap By Defect
 
 For each word, compute a nearest realizing parity-cylinder start $x$ and
@@ -326,6 +339,12 @@ also records residual scale together with $(m,K,L)$ block data; see
 [`near-neutral-trajectories.md`](near-neutral-trajectories.md)
 and `tools/profile_hercher_integer_windows.py`.  The open refinement is to
 aggregate residual quality by fixed defect $r$.
+
+First panel read: best residual records and best absorption records are usually
+different words.  In the exact rows, the best residual quality typically occurs
+away from $r=0$ and often with little or no absorption.  In sampled larger rows,
+residual quality varies across defect buckets but does not yet expose a clean
+low-defect obstruction.
 
 ### 4. Constraint-Layer Collapse
 
