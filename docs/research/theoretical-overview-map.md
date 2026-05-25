@@ -189,6 +189,31 @@ parity word -> rational affine cycle -> cyclic quotient obstruction -> integer o
 
 The current matrix/SNF result clarifies the interface but does not remove it.
 
+## Current Status Of The Q-Odd Route
+
+The recent experiments make the role of $Q_{\text{odd}}$ sharper.  It is the
+right ambient space for exact rational coordinates and the right source of the
+cyclic quotient normal form, but it is too relaxed to impose the missing
+integer-cycle constraints by itself.
+
+The current status note is `q-odd-status.md`.  Its practical conclusion is:
+
+- $Q_{\text{odd}}$ closure explains the rational fixed point
+  $\rho(b)/D(n,u)$ for every parity word;
+- the Smith normal form result reduces fixed-word integrality to one finite
+  residue condition in $\mathbb{Z}/D\mathbb{Z}$;
+- first-pass floor, block, and residue probes do not show a statistic strong
+  enough to bound integer cycle lengths;
+- the remaining obstruction is the residual geometry of integer realization:
+  which integer cylinders can approach the rational point closely enough, and
+  why the positive-integer m-cycle constraints are much stronger than the
+  rational ambient model.
+
+So $Q_{\text{odd}}$ is now best treated as infrastructure and a negative-control
+space.  A future cycle-bound push should start from integer admissibility,
+Hercher / Simons-style block constraints, or a new external analytic object,
+then use the cyclic quotient only where it gives exact coordinates.
+
 ## Integer And Rational Sequence Structure
 
 The first AB weighted-survivor program adds a practical warning to the

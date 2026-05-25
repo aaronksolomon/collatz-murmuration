@@ -237,6 +237,30 @@ The broadened scope should remain falsifiable.
 - Narrow back to a proof target only when one coordinate system produces a
   restriction that survives these contrasts.
 
+## Current Outcome
+
+The first comparison cycle has mostly done its pruning job.
+
+- The cross-family panel showed that rational $Q_{\text{odd}}$ coordinates,
+  integer near-return windows, and generalized-map closures should not be pooled
+  as one sample.  They expose different relaxations of the integer problem.
+- High rational floor, weighted-loss quality, and cokernel absorption did not
+  line up strongly enough to define a small integer-facing survivor class.
+- Integer near returns are better explained first by row quality and trajectory
+  supply than by rational fixed-point extremality.
+- The `m=5`, `(14,6)` generalized comparison row shows a thin low-offset
+  absorption subgraph, but prime-level absorption still looks close to a random
+  residue baseline.
+- Hercher / Simons-style leverage remains outside the relaxed rational model:
+  it depends on positive integer order, local-minimum block constraints,
+  verified thresholds, and congruence data that $Q_{\text{odd}}$ has already
+  erased.
+
+So the sequence survey has not produced a new cycle-length-bound target.  Its
+main value is a clearer map of what failed: broad rational closure and direct
+residue probing are too weak unless an additional integer-admissibility
+principle is supplied.
+
 ## Immediate Artifacts
 
 The first pass should produce:

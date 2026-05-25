@@ -34,6 +34,10 @@ named results, and status summaries should be reflected here.
   obstruction picture: symbolic dynamics, cyclic quotients, denominator
   arithmetic, generalized `mx+d` probes, and analogies with larger
   Diophantine problems.
+- `q-odd-status.md` records the current conclusion that $Q_{\text{odd}}$ and
+  the $\mathbb{Z}/D\mathbb{Z}$ normal form are useful infrastructure and
+  negative controls, but are parked as the main route to a stronger
+  cycle-length bound.
 - `analytic-residue-bridge.md` records the first analytic / adelic detour for
   the cyclic numerator residue problem and narrows it to primewise residue
   distribution on structured high-floor word families.

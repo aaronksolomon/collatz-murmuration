@@ -1,0 +1,110 @@
+# Q-Odd And Cyclic Quotient Status
+
+## Current Reading
+
+The recent work makes $Q_{\text{odd}}$ and the cyclic quotient picture useful
+as infrastructure, but weak as the active route to a stronger integer
+cycle-length bound.
+
+For a cyclic parity word $b$ of length $n$ and odd count $u$, the rational
+cycle coordinate is
+
+```math
+x_k(b)=\frac{\rho_k(b)}{D(n,u)},
+\qquad
+D(n,u)=2^n-3^u.
+```
+
+The sparse cyclic matrix / Smith normal form result says the lattice
+obstruction is cyclic:
+
+```math
+\mathbb{Z}^n/A_b\mathbb{Z}^n
+  \cong
+  \mathbb{Z}/|D(n,u)|\mathbb{Z}.
+```
+
+Thus the integer cycle condition for a fixed word is exactly the finite
+divisibility condition
+
+```math
+D(n,u)\mid \rho_k(b),
+```
+
+with rotations living in the same cyclic quotient.  This is a clean normal
+form.  It collapses the obstruction space, but it does not by itself explain
+why integer cycles are absent.
+
+## What Was Learned
+
+The main novelty is not a new bound.  It is a sharper separation of roles.
+
+1. **Rational closure is too permissive.** Every parity word has a rational
+   cycle point in $Q_{\text{odd}}$.  Many integer-hostile words therefore look
+   perfectly natural in the rational ambient space.
+2. **The quotient is simple, but $\rho$ is still wild.** The obstruction group
+   is just $\mathbb{Z}/D\mathbb{Z}$, yet the special residue family
+   $\rho_k(b)$ does not become visibly rigid under the first block, floor, or
+   high-floor filters.
+3. **High rational floor and cokernel absorption compete more than they align.**
+   Exact rows, sampled rows, and Pareto probes did not show that near-AB floor
+   reliably predicts large $\gcd(D,\rho)$.
+4. **Integer near-return windows are mostly row-supplied.** Good integer
+   near-returns are strongly controlled by the row quality
+   $|2^n-3^u|$, but the supplied words do not automatically carry high rational
+   floor or large denominator absorption.
+5. **Hercher / Simons force lives in the integer class.** The first
+   Hercher-adjacent profiler suggests that positive integer near-return
+   windows have block coordinates that are meaningful from the m-cycle side.
+   That signal is not visible from $Q_{\text{odd}}$ closure alone.
+6. **Generalized `mx+d` cycles are useful controls.** In the factor-rich
+   `5x+d` row $(14,6)$, prime-level absorption is close to a random residue
+   baseline, but the low-offset words form a thin one-swap subgraph.  This is a
+   good comparison object, not direct evidence for an ordinary `3x+1` bound.
+
+## Negative Findings To Preserve
+
+The current evidence argues against several tempting active programs:
+
+- direct probing of unrestricted residues in $\mathbb{Z}/D\mathbb{Z}$ as a
+  cycle-length limiter;
+- treating high $Q_{\text{odd}}$ floor as a proxy for integer admissibility;
+- expecting AB-like rational extremality to collapse the integer survivor
+  space without an additional arithmetic constraint;
+- using local mutation around low-offset generalized closures as a broad search
+  strategy.
+
+These are useful negative controls.  They tell us where not to spend the next
+long search cycle.
+
+## What Remains Open
+
+The important unresolved object is the **residual geometry of integer
+realization**.  If an integer trajectory supplies a start value $x$ for word
+$b$, the affine return residual is
+
+```math
+T_b(x)-x
+  =
+  \frac{\rho(b)-D(n,u)x}{2^n}.
+```
+
+The rational fixed point $\rho(b)/D(n,u)$ exists automatically, but integer
+dynamics restricts which cylinders and start values can come close to it.  That
+restriction is not yet understood from the $Q_{\text{odd}}$ side.
+
+The remaining plausible uses of $Q_{\text{odd}}$ are therefore bounded:
+
+- as a normal form for exact finite residue questions;
+- as a negative-control space for candidate integer statistics;
+- as a source of small exact rows and generalized-map comparison examples;
+- as a language for residual formulas that can be carried back to integer
+  trajectory windows.
+
+## Practical Status
+
+This thread should be considered **parked as the main cycle-bound route**.
+Future work should start from integer admissibility, Hercher / Simons-style
+block constraints, or a new external analytic object.  The $Q_{\text{odd}}$
+machinery should be reused when it supplies exact coordinates or a clean
+comparison, not widened into another broad residue search.

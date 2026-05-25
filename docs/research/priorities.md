@@ -16,35 +16,32 @@ broader, but it should stay empirical and comparable rather than diffuse.
 
 Current working order:
 
-1. Build the cross-family sequence panel before promoting another narrow proof
-   target.
-2. Use the panel to choose a small analytic residue pilot for cyclic numerators:
-   one row, one prime-power factor of $D$, and one structured word family
-   compared against fixed-row controls.
-3. Mine the rational and $\rho$ notebooks for denominator-persistence examples,
-   residual identities, and regression cases that can feed the panel or the
-   residue pilot.
-4. Keep row-guided generalized `mx+d` hit tables as the positive comparison
-   laboratory for denominator absorption and near-miss structure.
-5. Return to Hercher / Simons-style integer admissibility only when a block,
-   residue, or trajectory statistic survives the rational / integer /
-   generalized contrasts strongly enough to carry back into the positive
-   integer m-cycle setting.
+1. Preserve the current $Q_{\text{odd}}$ / cyclic quotient findings in concise
+   docs before another long search cycle.
+2. Treat $Q_{\text{odd}}$, $\mathbb{Z}/D\mathbb{Z}$, and generalized `mx+d`
+   rows as infrastructure and negative controls, not as the active
+   cycle-length-bound route.
+3. Keep only bounded follow-up probes: exact residue checks, denominator
+   persistence examples, and small generalized comparison rows that clarify a
+   specific question.
+4. Return to Hercher / Simons-style integer admissibility, or to a genuinely new
+   analytic embedding, only if it provides a concrete integer-facing statistic
+   stronger than the relaxed rational model.
+5. Use this pause to cleanly index reports, tools, and parked conclusions so a
+   later restart does not rediscover the same negative findings.
 
 Rationale:
 
 - AB minimax remains useful infrastructure: it gives a rational fixed-row
   extremal baseline, exact weighted-floor diagnostics, and a boundary word
   family to compare against.
-- The next useful object is a comparison surface joining integer trajectories,
-  rational fixed-row geometry, exact small rows, and generalized closures.  A
-  statistic that is only sharp inside one relaxed family is not yet a bound
-  target.
-- The analytic opening is concrete only after the cyclic residue object is
-  fixed.  Torus, cyclotomic, solenoidal, transfer-operator, or adelic language
-  should first explain a finite question about
-  $\rho_k(b)\pmod{p^a}$ on a structured word family, not replace that question
-  with a broad analogy.
+- The comparison surface was useful, but it mostly sharpened a negative
+  conclusion: rational closure, floor, and simple denominator absorption do not
+  explain integer admissibility.
+- The analytic opening is still concrete only when it explains a finite object.
+  Torus, cyclotomic, solenoidal, transfer-operator, or adelic language should
+  first clarify a specific residue or trajectory statistic, not replace it with
+  a broad analogy.
 - Notebook mining should promote formulas, examples, and new questions rather
   than postpone research behind bulk cleanup.  The rational / $\rho$ notebooks
   are the first mine because denominator persistence and residual formulas
@@ -57,10 +54,10 @@ Rationale:
 - [x] Build a shared comparison panel for integer near-return windows, random
   fixed-row rational necklaces, balanced-block controls, exact small rows, and
   selected generalized `mx+d` hits or near misses.
-- [ ] Put local-minimum block summaries next to row, weighted-floor, and residue
+- [x] Put local-minimum block summaries next to row, weighted-floor, and residue
   summaries on that panel: $m$, $L-m$, run-pair profiles, block alphabets,
   $(n,u)$, $D$, weighted loss, and $\gcd(D,\rho)$ where feasible.
-- [ ] Test which statistics separate realized integer windows from broad
+- [x] Test which statistics separate realized integer windows from broad
   $Q_{\text{odd}}$ parity-word geometry before promoting another narrow proof
   target.
 - [ ] Keep the Hercher / Simons leverage question open: ask whether rational
@@ -86,7 +83,11 @@ Current reading:
   thresholds, and congruence or residue restrictions remain available;
 - the broader survey should expose where rational $Q_{\text{odd}}$ geometry is
   informative and where it is only a negative control because integer
-  admissibility has been relaxed away.
+  admissibility has been relaxed away;
+- the current answer is mostly negative: $Q_{\text{odd}}$ gives clean rational
+  coordinates and exact residue tests, but the observed integer constraints
+  appear to live in the carry-back from rational coordinates to positive
+  integer trajectory cylinders.
 
 ## P1 Integer Near-Return Survey
 
@@ -156,11 +157,11 @@ Current reading:
 
 - [x] Run an initial bounded scan of promising `(m,n,u)` rows where
   `|2^n-m^u|` is small or factor-rich.
-- [ ] Compare `d_min(b;m)` hit rates against random-residue baselines.
-- [ ] Use rare low-offset `mx+d` cycles to probe structured near misses.
+- [x] Compare `d_min(b;m)` hit rates against random-residue baselines.
+- [x] Use rare low-offset `mx+d` cycles to probe structured near misses.
 - [x] Record the first reviewed examples needed to choose follow-up row
   families.
-- [ ] Extend the comparison around the `m=5`, `(7,3)` and `(14,6)` rows with
+- [x] Extend the comparison around the `m=5`, `(7,3)` and `(14,6)` rows with
   prime-denominator controls.
 
 Expected artifacts:
@@ -176,6 +177,17 @@ Related current tools:
 - `tools/search_generalized_cycle_hits.py`
 - `tools/classify_generalized_cycles.py`
 - `tools/probe_cycle_obstructions.py`
+- `tools/profile_generalized_factor_absorption.py`
+- `tools/profile_generalized_factor_neighborhoods.py`
+
+Current reading:
+
+- the `m=5`, `(14,6)` row shows prime-level absorption close to random
+  baselines;
+- its low-offset words form a thin one-swap subgraph rather than a broad local
+  search basin;
+- generalized rows remain useful comparison laboratories, but not evidence that
+  direct $Q_{\text{odd}}$ residue probing will bound ordinary cycles.
 
 ## P1 Structured Hit Tables
 
@@ -194,9 +206,11 @@ Expected artifacts:
 - small reproducible smoke examples in tests if table-building logic becomes
   reusable package behavior.
 
-## P2 `Q_odd` Denominator Persistence
+## P2 $Q_{\text{odd}}$ Denominator Persistence
 
-- [ ] Revisit the `Q_odd` denominator-persistence thread after the
+- [x] Record the current status of the $Q_{\text{odd}}$ route as infrastructure
+  and negative control rather than the active cycle-bound path.
+- [ ] Revisit the $Q_{\text{odd}}$ denominator-persistence thread after the
   row-guided generalized-cycle scanner has produced enough examples to compare.
 - [ ] Separate elementary prime divisibility of `2^n - 3^u` from the
   Collatz-specific question of which factors survive in reduced rational
