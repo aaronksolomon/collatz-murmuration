@@ -180,6 +180,12 @@ block-coordinate version of the earlier carry-back finding: finite words are
 always integer-realizable, but usually very far from their rational fixed
 points.
 
+The follow-up queue for this bridge is now separated into
+`hercher-qodd-bridge-directions.md`.  The immediate emphasis there is
+block-root residual profiling, primewise block-term cancellation, rational
+Hercher-style reciprocal loads, and comparison with explicit local-minimum
+matrix invariants.
+
 ## Practical Status
 
 This thread should be considered **parked as the main cycle-bound route**.

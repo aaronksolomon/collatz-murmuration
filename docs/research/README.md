@@ -38,6 +38,9 @@ named results, and status summaries should be reflected here.
   the $\mathbb{Z}/D\mathbb{Z}$ normal form are useful infrastructure and
   negative controls, but are parked as the main route to a stronger
   cycle-length bound.
+- `hercher-qodd-bridge-directions.md` records corrected follow-up directions
+  for connecting $Q_{\text{odd}}$ / cyclic quotient coordinates to
+  Hercher--Simons rise/fall block systems.
 - `analytic-residue-bridge.md` records the first analytic / adelic detour for
   the cyclic numerator residue problem and narrows it to primewise residue
   distribution on structured high-floor word families.
