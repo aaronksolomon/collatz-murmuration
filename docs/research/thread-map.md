@@ -218,6 +218,33 @@ Extraction direction:
   modules;
 - keep generated image artifacts only when they are curated evidence.
 
+## Torus-Based Exploration: ×2 And ×3 Dynamics
+
+Core question: embed Collatz trajectories into the joint $\times 2, \times 3$
+dynamics on the 2D torus $(\mathbb{R}/\mathbb{Z})^2$ via
+$N \mapsto (\{\log_2 N\}, \{\log_3 N\})$ and use torus geometry:
+Furstenberg-type rigidity, winding structure, and Fourier analysis on the torus
+as possible ways to expose organization invisible in the scalar return-quality
+picture.
+
+Current written source:
+
+- `torus-directions.md`
+
+Key connections:
+
+- near-return integer witnesses are the primary data for empirical torus plots;
+- `5x+1` verified closed orbits are finite closed point sets on the analogous
+  torus and are the first concrete objects for visual inspection;
+- the continuous torus Fourier question is the real-analytic version of the
+  discrete residue question in `analytic-residue-bridge.md`;
+- the AB word's extremal status may have a torus interpretation as a
+  low-discrepancy curve in the Weyl sense.
+
+Status: not yet started; all work is prospective. The suggested first artifact
+is a small notebook plotting torus paths for the top near-return witnesses
+alongside a random baseline and the AB word at the same row.
+
 ## External Bounds And Reference Material
 
 Core question: connect local cycle-obstruction work to the literature on

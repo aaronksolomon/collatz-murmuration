@@ -45,6 +45,10 @@ named results, and status summaries should be reflected here.
   behind that detour: direct Collatz-adjacent references, non-Collatz analytic
   ambient spaces for finite cyclic residues, and an intuitive ranking for later
   exploration.
+- `torus-directions.md` records a prospective visual/analytic direction using
+  $(\{\log_2 N\},\{\log_3 N\})$ torus coordinates as an empirical comparison
+  surface for near-return witnesses, generalized cycles, and residue/Fourier
+  questions.
 - `sequence-structure-survey.md` is the current broadened exploration frame:
   compare local-minimum blocks, row supply, rational floor geometry, weighted
   profiles, residues, and generalized-map contrasts before starting another
