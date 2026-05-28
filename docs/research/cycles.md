@@ -351,6 +351,53 @@ minimum on the AB-admissible rows. The formal theorem lives in
 `ab-minimax-proof.md`; the exploratory route remains in
 `ab-minimax-development-notes.md`.
 
+This endpoint language overlaps the circuit / high-cycle terminology in the
+cycle literature.  Steiner's circuit result excludes positive-integer circuits
+apart from the trivial cycle, and Knight's high-cycle result excludes
+positive-integer high cycles; the high-cycle parity word is the balanced
+Christoffel word.  Knight's open preprint is available at
+<https://hal.science/hal-04261183/file/main.pdf>.  The shifted-rho cascade note
+`rho-dyadic-affine-cascade.md` should be read as numerator-side structure and a
+local-root explanation, not as a replacement for the established cyclic
+extremal results.
+
+The promising new bridge is local rather than endpoint-level.  For an adjacent
+bit swap, all but one cyclic root obey the rooted adjacent-swap formula; the
+single root where the swapped pair crosses the rotation boundary receives a
+large opposite correction.  Therefore the change in the cyclic minimum is
+
+```math
+\rho_{\min}(b')-\rho_{\min}(b)
+=
+\min_s\bigl((\rho_s(b)-\rho_{\min}(b))+\Delta_s\bigr),
+```
+
+where $\Delta_s=\rho_s(b')-\rho_s(b)$.  This root-switch formula is recorded in
+`rho-dyadic-affine-cascade.md`.  It is a useful way to analyze why local rooted
+monotonicity leads toward balanced words but does not directly prove cyclic
+monotonicity.
+
+The current proof-search conjecture is local-to-global: every non-Christoffel
+necklace in a fixed row should have an adjacent swap that strictly increases
+$\rho_{\min}$, while the Christoffel / high-cycle necklace has no improving
+adjacent swap.  In gap language, adjacent swaps transfer one zero between
+neighboring one-gaps; the endpoint requires recursive gap balance, not only
+first-level equality of the gap sizes.
+
+The global endpoint itself has a simpler centered-walk proof.  If $z=n-u$ and
+$g_i$ are the zero gaps between consecutive one bits, then some cyclic root has
+all prefix zero-counts bounded by $\lfloor tz/u\rfloor$.  This gives
+
+```math
+\rho_{\min}(b)
+\le
+\sum_{t=0}^{u-1}2^{t+\lfloor tz/u\rfloor}3^{u-1-t},
+```
+
+with equality for the lower mechanical / Christoffel gap word.  Thus the local
+root-switch program is a stronger ascent statement, not the shortest proof of
+the fixed-row high endpoint.
+
 ## Rho-to-Coordinate Map and Integer Criterion
 
 ### Direct computation

@@ -1,0 +1,3239 @@
+# Rho Local Ladder Proof Work
+
+Date: 2026-05-26
+
+This note extracts the local-ladder proof search from
+`rho-dyadic-affine-cascade.md`.  The dyadic cascade remains the provenance for
+the shifted-rho recursion; this file is the working proof surface for the
+gap-necklace ascent theorem.
+
+## Problem
+
+Fix a row with $u$ one bits and $z=n-u$ zero gaps.  Encode a cyclic parity word
+by a cyclic gap vector
+
+```math
+g=(g_0,\ldots,g_{u-1}),\qquad g_i\ge0,\qquad \sum_i g_i=z.
+```
+
+For a rooted gap vector define
+
+```math
+\Phi(g)
+=
+\sum_{t=0}^{u-1}
+2^{t+\sum_{h=0}^{t-1}g_h}3^{u-1-t}.
+```
+
+For the necklace define
+
+```math
+F_i(g)=\Phi(g_i,g_{i+1},\ldots,g_{i-1}),
+\qquad
+R(g)=\min_i F_i(g).
+```
+
+The local ladder conjecture is:
+
+```math
+g\text{ nonbalanced}
+\quad\Longrightarrow\quad
+\exists\text{ adjacent unit transfer }\tau
+\text{ with }
+R(\tau g)>R(g).
+```
+
+The expected unique local endpoint is the balanced mechanical / Christoffel
+gap necklace.
+
+## Proven Endpoint Context
+
+The fixed-row global endpoint has a separate centered-walk proof.  Define
+
+```math
+S_0=0,\qquad
+S_{k+1}=S_k+g_k-\frac{z}{u}.
+```
+
+Choosing a root $r$ with $S_r=\max S$ gives
+
+```math
+\sum_{h=0}^{t-1}g_{r+h}\le \left\lfloor\frac{tz}{u}\right\rfloor
+```
+
+for every $1\le t<u$.  Since $\Phi$ is increasing in every prefix sum,
+
+```math
+R(g)
+\le
+H(u,z)
+=
+\sum_{t=0}^{u-1}
+2^{t+\lfloor tz/u\rfloor}3^{u-1-t}.
+```
+
+The lower mechanical gap word attains equality.  This proves the global
+fixed-row high endpoint, but it does not prove the local adjacent-transfer
+ascent.
+
+## Oriented Transfer Lemma
+
+Let
+
+```math
+B=3^{u-1},\qquad A_i(g)=F_i(g)-B.
+```
+
+If $g_q>0$ and one transfers a unit from $g_q$ to the previous gap $g_{q-1}$,
+then the rooted values change as follows:
+
+```math
+F_q(g')=B+\frac{F_q(g)-B}{2},
+```
+
+while every $F_i(g')$ with $i\ne q$ strictly increases.
+
+Therefore this oriented move strictly increases $R(g)$ if and only if
+
+```math
+F_q(g)>2R(g)-B,
+```
+
+equivalently
+
+```math
+A_q(g)>2\min_i A_i(g).
+```
+
+Thus the local ladder conjecture reduces to the slack-existence lemma:
+
+```math
+g\text{ nonbalanced}
+\quad\Longrightarrow\quad
+\exists q\text{ with }g_q>0
+\text{ and }A_q(g)>2\min_i A_i(g).
+```
+
+This avoids the earlier arbitrary-transfer root-switch problem: only the
+chosen root can decrease.
+
+For the centered-walk witnesses used below, admissibility is automatic in
+nontrivial rows.  If $z>0$ and $q\in\arg\min S$, then
+$S_{q+1}\ge S_q$, so
+
+```math
+g_q-\frac{z}{u}\ge0.
+```
+
+Since $g_q$ is an integer and $z/u>0$, this gives $g_q>0$.  The transfer from
+$g_q$ to $g_{q-1}$ is therefore legal.  Degenerate rows with $z=0$ are already
+balanced and do not enter the local-ascent problem.
+
+## Adjacent-Root Recurrence
+
+The rooted values satisfy
+
+```math
+3F_i(g)-2^{g_i+1}F_{i+1}(g)=3^u-2^{u+z}.
+```
+
+Equivalently, with $D=2^{u+z}-3^u$,
+
+```math
+2^{g_i+1}F_{i+1}(g)=3F_i(g)+D.
+```
+
+A possible contrapositive proof target is:
+
+```math
+\left(
+A_q(g)\le2\min_i A_i(g)
+\text{ for every }q\text{ with }g_q>0
+\right)
+\quad\Longrightarrow\quad
+g\text{ is cyclically balanced}.
+```
+
+This recurrence may be useful for propagating low-slack inequalities around
+the cycle.
+
+## Centered-Walk Slack Target
+
+The strongest current proof target is centered-walk separation.  Choose
+
+```math
+q\in\arg\min S,\qquad r\in\arg\max S.
+```
+
+Then for every $1\le t<u$,
+
+```math
+\sum_{h=0}^{t-1}g_{q+h}
+=\frac{tz}{u}+S_{q+t}-S_q
+\ge \frac{tz}{u},
+```
+
+and
+
+```math
+\sum_{h=0}^{t-1}g_{r+h}
+=\frac{tz}{u}+S_{r+t}-S_r
+\le \frac{tz}{u}.
+```
+
+By integrality,
+
+```math
+P_q(t)\ge\left\lceil\frac{tz}{u}\right\rceil,
+\qquad
+P_r(t)\le\left\lfloor\frac{tz}{u}\right\rfloor.
+```
+
+The strengthened centered-walk separation should be read existentially, or
+with optimized plateau choices.  The strongest useful form is:
+
+```math
+g\text{ nonbalanced}
+\quad\Longrightarrow\quad
+\exists q\in\arg\min S,\ \exists r\in\arg\max S
+\text{ such that }
+A_q(g)>2A_r(g).
+```
+
+Since $\min_i A_i(g)\le A_r(g)$, this implies the oriented-transfer slack
+condition.
+
+When $\arg\min S$ or $\arg\max S$ has several points, arbitrary choices can
+fail even when another extremal pair succeeds.  A useful tie-breaking is
+
+```math
+q\in\arg\max_{i:S_i=\min S} A_i,
+\qquad
+r\in\arg\min_{i:S_i=\max S} A_i.
+```
+
+For example, in row $(u,z)=(6,6)$ with
+
+```text
+g=(0,1,1,2,1,1),
+```
+
+some extremal pairs have $A_q/A_r<2$, while another extremal pair has
+$A_q/A_r>2$.  Any proof of the strengthened centered-walk separation must use
+an existence statement or this optimized plateau choice.
+
+## Primitive Rows
+
+If $\gcd(u,z)=1$, then $tz/u$ is nonintegral for every $1\le t<u$, hence
+
+```math
+\left\lceil\frac{tz}{u}\right\rceil
+=
+\left\lfloor\frac{tz}{u}\right\rfloor+1.
+```
+
+Thus every nonconstant term of $A_q$ is at least twice the corresponding term
+of $A_r$, so
+
+```math
+A_q\ge2A_r.
+```
+
+Equality forces all $q$-root prefix sums to equal the upper mechanical envelope
+and all $r$-root prefix sums to equal the lower mechanical envelope.  By the
+standard finite balanced-word characterization, this is exactly the balanced
+mechanical necklace.
+
+Therefore, in primitive rows:
+
+```math
+g\text{ nonbalanced}
+\quad\Longrightarrow\quad
+A_q>2A_r\ge2\min_i A_i,
+```
+
+and the oriented transfer from $g_q$ to $g_{q-1}$ strictly increases $R(g)$.
+
+## Nonprimitive Obstruction
+
+The remaining problem is when $d=\gcd(u,z)>1$.  For lengths
+
+```math
+t=mU,\qquad U=\frac{u}{d},\qquad Z=\frac{z}{d},
+```
+
+the number $tz/u$ is an integer, so
+
+```math
+\left\lceil\frac{tz}{u}\right\rceil
+=
+\left\lfloor\frac{tz}{u}\right\rfloor.
+```
+
+At these resonant lengths, the centered-walk comparison does not automatically
+double the corresponding terms.  This is meaningful, not coincidental: those
+lengths are exactly the period-scale lengths of the repeated mechanical
+quotient row.  A nonprimitive balanced necklace is a repetition of a primitive
+balanced quotient, and the integer lengths are where that quotient structure
+can hide equality.
+
+An early sufficient framing was: surplus on nonresonant terms should compensate
+for resonant losses.  This is too narrow as a theorem statement because the
+all-resonant case $U=1$ has no nonresonant terms.  The correct object is the
+full $\Delta$ profile, where losses are exactly the zero returns and surplus
+is any $\Delta_t\ge2$, resonant or not.  Exact checks support the stronger
+inequality
+
+```math
+A_{\min S}>2A_{\max S}
+```
+
+for nonbalanced nonprimitive rows, but this is not yet proved.
+
+A useful exact expansion isolates the obstruction.  For a chosen extremal pair
+$q\in\arg\min S$, $r\in\arg\max S$, define
+
+```math
+\Delta_t=P_q(t)-P_r(t).
+```
+
+Then
+
+```math
+A_q-2A_r
+=
+\sum_{t=1}^{u-1}
+2^t3^{u-1-t}2^{P_r(t)}
+\left(2^{\Delta_t}-2\right).
+```
+
+The centered-walk identities give
+
+```math
+\Delta_t=(S_{q+t}-S_q)+(S_r-S_{r+t})\ge0.
+```
+
+For nonresonant $t$, integrality forces $\Delta_t\ge1$, so the corresponding
+summand is nonnegative.  It is strictly positive exactly when
+$\Delta_t\ge2$.  At resonant lengths $t=mU$, a negative term can occur only
+when $\Delta_t=0$.
+
+This negative case is rigid.  Since both summands in
+
+```math
+\Delta_t=(S_{q+t}-S_q)+(S_r-S_{r+t})
+```
+
+are nonnegative, $\Delta_t=0$ means
+
+```math
+S_{q+t}=S_q,\qquad S_{r+t}=S_r.
+```
+
+Thus a resonant loss occurs only when both the minimum and maximum centered
+levels recur after an exact quotient-block length.  The nonresonant part gives
+a useful sufficient lower bound:
+
+```math
+\sum_{t:\,U\nmid t}
+2^t3^{u-1-t}2^{P_r(t)}
+\left(2^{\Delta_t}-2\right)
+>
+\sum_{m=1}^{d-1}
+2^{mU}3^{u-1-mU}2^{P_r(mU)}
+\left(2-2^{\Delta_{mU}}\right)_+.
+```
+
+but this inequality is not the final proof target in all-resonant or
+resonant-surplus cases.  The final target is the full weighted profile
+$\sum_t W_t(2^{\Delta_t}-2)>0$.
+
+Reviewer suggestions converged on two likely proof routes:
+
+- **Equality rigidity.**  Show that if the nonresonant surplus does not beat
+  the resonant losses, then almost every nonresonant envelope comparison must
+  be tight.  Tightness across residues modulo $U$ should force each
+  quotient-length block to be mechanically balanced.  The remaining resonant
+  equalities then force the block-sum necklace to be balanced, hence the whole
+  gap necklace is balanced.
+- **Pairing / excursion charging.**  Pair each resonant loss at $mU$ with the
+  nearby nonresonant lengths $mU+s$, $1\le s<U$.  Since $\gcd(U,Z)=1$, these
+  neighboring lengths recover the primitive ceiling/floor gap.  A local
+  inequality over each quotient excursion would imply the global sum.
+- **Extremal plateau choice.**  If $\arg\min S$ or $\arg\max S$ has several
+  points, choose
+
+```math
+q\in\arg\max_{i:S_i=\min S} A_i,
+\qquad
+r\in\arg\min_{i:S_i=\max S} A_i.
+```
+
+  This choice should minimize resonant damage.  A contradiction proof can then
+  assume even this best extremal pair fails, forcing equality across all
+  plateau choices.
+- **Period-lift lemma.**  First prove the exact repeated case $g=h^d$.
+  Resonant terms then contribute a common rooted offset, while nonresonant
+  terms are repeated primitive contributions.  The only expected failure is the
+  excluded case where $h$ is primitive balanced and $g$ is therefore balanced.
+
+The most dangerous possible counterexamples should be near resonant lifts of a
+primitive balanced quotient word: internally balanced quotient blocks with one
+or two transfers between blocks.  An especially sharp test family is a
+concatenation of length-$U$ balanced blocks of mass $Z$ in different cyclic
+phases.  These phase-shifted quotient blocks preserve many resonant equalities
+while potentially breaking global balance.  Random lumpy compositions are
+unlikely to be sharp because they create large nonresonant surplus.
+
+There is also a possible direct route that avoids the stronger centered-walk
+comparison.  The local ladder only needs
+
+```math
+\exists q\text{ with }g_q>0\text{ and }A_q>2\min_i A_i.
+```
+
+Thus one can try the contrapositive recurrence squeeze:
+
+```math
+\left(
+A_q\le2\min_i A_i
+\text{ for every }q\text{ with }g_q>0
+\right)
+\quad\Longrightarrow\quad
+g\text{ is balanced}.
+```
+
+The adjacent-root recurrence
+
+```math
+2^{g_i+1}F_{i+1}=3F_i+D
+```
+
+may propagate this narrow-band condition around large local imbalances.  This
+route is weaker than the centered-walk theorem and should remain a parallel
+backup if the weighted excursion proof becomes too rigid.
+
+## Evidence
+
+Current exact checks support:
+
+- the oriented-transfer lemma;
+- the slack condition $A_q>2\min_i A_i$ for some positive gap root;
+- the centered-walk witness choice with $q\in\arg\min S$;
+- the stronger $A_{\min S}>2A_{\max S}$ comparison across tested primitive and
+  nonprimitive rows.
+
+Rows checked include:
+
+```text
+(6,6), (7,5), (8,6), (9,6), (9,7), (10,8),
+(11,7), (12,5), (12,6), (12,8), (13,8)
+```
+
+Single-defect tests near mechanical necklaces at larger lengths also support
+the same picture, with ratios approaching but staying above the required
+threshold.
+
+## Next Proof Targets
+
+Reviewer input converged on equality rigidity before global charging.  The
+next proof should work with the full difference profile
+
+```math
+\Delta_t=P_q(t)-P_r(t)
+=(S_{q+t}-S_q)+(S_r-S_{r+t})\ge0.
+```
+
+The target inequality is
+
+```math
+A_q-2A_r
+=
+\sum_{t=1}^{u-1}
+W_t(2^{\Delta_t}-2)>0,
+\qquad
+W_t=2^t3^{u-1-t}2^{P_r(t)}.
+```
+
+Losses occur only where $\Delta_t=0$, neutral terms where $\Delta_t=1$, and
+surplus where $\Delta_t\ge2$.  Resonant lengths are the only automatic source
+of $\Delta_t=0$, but the all-resonant case $U=1$ shows that a proof cannot rely
+only on nonresonant lengths paying resonant losses; positive resonant terms
+with $\Delta_t\ge2$ may also matter.
+
+Two rigidity facts are now available.
+
+**Zero-return structural lemma.**  If $\Delta_t\le1$ for every $1\le t<u$,
+then $g$ is cyclically balanced.  The proof is recorded below.
+
+**Tight-corridor lemma.**  If a resonant loss occurs at $mU$ and
+$\Delta_{mU+s}=1$ for every $1\le s<U$, then the quotient corridor after
+$q+mU$ is upper mechanical and the quotient corridor after $r+mU$ is lower
+mechanical:
+
+```math
+P_q(mU+s)=mZ+\left\lceil\frac{sZ}{U}\right\rceil,
+\qquad
+P_r(mU+s)=mZ+\left\lfloor\frac{sZ}{U}\right\rfloor.
+```
+
+Indeed, $\Delta_{mU}=0$ and the centered-walk bounds force
+$P_q(mU)=P_r(mU)=mZ$.  For $1\le s<U$, coprimality
+$\gcd(U,Z)=1$ makes $sZ/U$ nonintegral, so
+
+```math
+P_q(mU+s)\ge mZ+\left\lceil\frac{sZ}{U}\right\rceil,
+\qquad
+P_r(mU+s)\le mZ+\left\lfloor\frac{sZ}{U}\right\rfloor,
+```
+
+and the assumption $\Delta_{mU+s}=1$ forces equality in both bounds.
+
+The zero positions are therefore localized and rigid:
+
+- $\Delta_t=0$ can occur only when $U\mid t$.
+- At such a length, both extremal levels recur:
+  $S_{q+t}=S_q$ and $S_{r+t}=S_r$.
+- If no immediate surplus appears in the following quotient corridor, then
+  that corridor is forced to be exactly mechanical from both roots.
+
+This is the useful interpretation of a minimal bad profile.  It must be a
+chain of resonant returns between the same minimum and maximum levels, with
+long neutral mechanical corridors and sparse surplus defects.  The only
+remaining question is weighted: can the sparse surplus defects ever be light
+enough to fail to pay the resonant zero losses?  Computation says no, and the
+examples suggest that any tight failure attempt becomes increasingly periodic.
+
+The remaining proof agenda is now narrower:
+
+1. **Minimal bad profile reduction.**  The zero-free case is settled by the
+   lemma below.  A hypothetical failure must contain at least one zero-return
+   loss and at least one surplus term, and must satisfy the weighted
+   cancellation inequality
+
+```math
+\sum_{\Delta_t\ge2}W_t(2^{\Delta_t}-2)
+\le
+\sum_{\Delta_t=0}W_t.
+```
+
+2. **Zero-return chain charging.**  Consecutive zero returns split the
+   comparison into exact-average excursions.  Prove a global chain inequality,
+   not a per-zero or per-corridor inequality: either the aggregate
+   $\Delta_t\ge2$ surplus pays the zero losses, or the chain is a primitive
+   mechanical equality interval.
+3. **Phase rigidity.**  If every quotient corridor forced by the previous
+   lemma is mechanical and resonant equalities persist, prove the block phases
+   must align.  Then $g$ is a repeated primitive balanced quotient word, hence
+   balanced.
+4. **Resonant charging after rigidity.**  Only after equality cases are
+   classified, prove a local weighted inequality charging any remaining
+   resonant loss to nearby $\Delta_t\ge2$ surplus.  The explicit weight ratio
+
+```math
+\frac{W_{t+1}}{W_t}=\frac{2}{3}2^{g_{r+t}}
+```
+
+   is the likely local control.
+5. **Period-lift sanity lemma.**  Prove the exact repeated case $g=h^d$ as a
+   base check: primitive balanced $h$ gives the excluded balanced lift, while
+   primitive nonbalanced $h$ should carry primitive strict surplus into the
+   lift.
+
+Stress tests should focus on:
+
+- all-resonant rows $U=1$, such as alternating `(0,2)^k` and one-defect
+  variants;
+- repeated near-worst patterns such as `(0,0,1,1)^k`;
+- phase-shifted primitive balanced quotient blocks;
+- single-transfer perturbations of repeated balanced quotient words.
+
+The first targeted phase-shift enumeration found no counterexample.  Worst
+phase-shifted balanced-block families had $A_q/A_r$ just above `2`, confirming
+that they are sharp tests rather than random lumpy compositions:
+
+```text
+U=3, Z=2, d=3: worst ratio about 2.204
+U=5, Z=3, d=3: worst ratio about 2.107
+U=5, Z=2, d=4: worst ratio about 2.084
+U=7, Z=4, d=3: worst ratio about 2.069
+U=8, Z=5, d=3: worst ratio about 2.068
+```
+
+An exact check on rows
+
+```text
+(6,6), (8,6), (10,8), (12,6), (12,8), (13,8)
+```
+
+found no nonbalanced case with a failing extremal pair whose whole
+$\Delta$-profile stayed in `{0,1}`.  This supports the structural lemma:
+
+```math
+\Delta_t\in\{0,1\}\text{ for all }t
+\quad\Longrightarrow\quad
+g\text{ is balanced}
+```
+
+or at least the weaker form needed after best extremal-pair tie breaking.
+
+This structural lemma now has a short centered-walk proof.  Suppose
+$q\in\arg\min S$, $r\in\arg\max S$, and $\Delta_t\le1$ for every
+$1\le t<u$.  Normalize $\min S=0$ and write $H=\max S$.  Put
+$a=r-q\pmod u$.  Since $t$ ranges over `1` through `u-1`, the indices
+$k=q+t$ range over all $k\ne q$.  The inequality
+
+```math
+\Delta_t
+=S_{q+t}-S_q+S_r-S_{r+t}
+=S_k+H-S_{k+a}
+\le1
+```
+
+therefore gives
+
+```math
+S_{k+a}\ge S_k+H-1
+\qquad(k\ne q).
+```
+
+Iterating around any cycle of the shift $k\mapsto k+a$ shows first that
+$H\le1$.  If $H=1$, then the same inequality says
+$S_{k+a}\ge S_k$ for every $k\ne q$.  On the shift orbit containing $q$, the
+edge out of $q$ is the only edge not constrained, but the final constrained
+edge back into $q$ would require the previous value to be at most $S_q=0$.
+Since the orbit also contains $r=q+a$ with value $H=1$, this is impossible.
+Thus $H<1$.
+
+For any fixed interval length $t$,
+
+```math
+P_i(t)-\frac{tz}{u}=S_{i+t}-S_i.
+```
+
+All such centered interval sums lie in an interval of width at most
+$2H<2$.  Their pairwise differences are integers, so every same-length cyclic
+interval-sum spread is at most `1`.  Hence $g$ is cyclically balanced.
+
+Consequently, every nonbalanced necklace and every extremal pair must have at
+least one surplus length with $\Delta_t\ge2$.  The remaining weighted problem
+is to prove that these surplus lengths dominate any zero-return losses unless
+the equality-rigidity mechanism forces the balanced case.
+
+This gives the first useful minimal-bad-profile reduction.
+
+**Zero-free profile lemma.**  Fix any extremal pair $q\in\arg\min S$,
+$r\in\arg\max S$.  If $\Delta_t\ge1$ for every $1\le t<u$ and $g$ is
+nonbalanced, then
+
+```math
+A_q-2A_r>0.
+```
+
+Indeed, every term in
+
+```math
+A_q-2A_r
+=
+\sum_{t=1}^{u-1}
+W_t(2^{\Delta_t}-2)
+```
+
+is nonnegative when $\Delta_t\ge1$.  If all terms were neutral, then
+$\Delta_t=1$ for every $t$, and the zero-return structural lemma would force
+$g$ to be balanced.  Therefore a nonbalanced zero-free profile has at least one
+$\Delta_t\ge2$, hence at least one strictly positive term.
+
+Thus any genuine counterexample to the optimized centered-walk slack theorem
+must have both:
+
+```math
+\exists t_0:\Delta_{t_0}=0,
+\qquad
+\exists t_1:\Delta_{t_1}\ge2.
+```
+
+Equivalently, a minimal bad profile is not merely "nearly balanced"; it is a
+weighted cancellation problem between zero-return losses and sparse surplus.
+The failure inequality would have to be
+
+```math
+\sum_{t:\Delta_t\ge2} W_t(2^{\Delta_t}-2)
+\le
+\sum_{t:\Delta_t=0} W_t.
+```
+
+Large surplus values $\Delta_t\ge3$ are expensive in this inequality, so the
+sharp profiles should have mostly $\Delta_t=1$, some $\Delta_t=0$, and only
+small $\Delta_t=2$ surplus, placed where the weights are least favorable.
+
+Recent exact enumeration supports this compression picture.  Among the
+closest-to-failure profiles in selected rows, zero-free examples are always
+settled by the lemma above and often have exactly one $\Delta=2$ term:
+
+```text
+(8,6):  g=(0,1,1,0,1,1,1,1)
+        Delta histogram {1: 6, 2: 1}, ratio 2.201
+(10,8): g=(0,1,1,1,0,1,1,1,1,1)
+        Delta histogram {1: 8, 2: 1}, ratio 2.146
+(15,9): g=(0,1,0,1,0,1,1,0,1,1,0,1,0,1,1)
+        Delta histogram {1: 13, 2: 1}, ratio 2.102
+```
+
+The true hard examples all contain zero returns.  The recurring sharp pattern
+is a periodic or near-periodic zero/surplus chain:
+
+```text
+(6,6):  g=(0,2,0,2,0,2)
+        Delta histogram {0: 2, 2: 3}, ratio 2.335
+(12,6): g=(0,0,1,1,0,0,1,1,0,0,1,1)
+        Delta histogram {0: 2, 1: 6, 2: 3}, ratio 2.132
+(16,8): g=(0,0,1,1,0,0,1,1,0,0,1,1,0,0,1,1)
+        Delta histogram {0: 3, 1: 8, 2: 4}, ratio 2.099
+```
+
+So the next target can be narrowed: prove a zero-return chain inequality, and
+only then handle phase rigidity/equality cases.  No-zero minimal bad profiles
+are eliminated.
+
+The all-resonant alternating family gives a useful calibration.  For mean
+$Z=z/u$ and gap pattern `(0, 2Z)^k`, every length is resonant, and the
+$\Delta$-profile alternates between zero returns and large surplus:
+
+```text
+Z=1: Delta counts {0: k-1, 2: k}; A_q/A_r tends toward about 2.20
+Z=2: Delta counts {0: k-1, 4: k}; A_q/A_r tends toward 7
+Z=3: Delta counts {0: k-1, 6: k}; A_q/A_r tends toward about 26.2
+Z=4: Delta counts {0: k-1, 8: k}; A_q/A_r tends toward 103
+```
+
+Thus even without nonresonant terms, recurring zero losses can be paid by
+surplus terms inside the same resonant excursion.  This reinforces that the
+next lemma should be an excursion inequality for the whole $\Delta$ profile,
+not only a nonresonant charging argument.
+
+A too-local version of this charging is false.  Splitting the contribution at
+consecutive zero returns of $\Delta_t$ can produce negative pieces even when
+the full sum is positive.  For example, in the all-resonant row with
+
+```text
+g=(0,2,0,2,0,2)
+```
+
+one best extremal pair has contribution sequence
+
+```text
+t:        1    2     3    4     5
+Delta:    2    0     2    0     2
+contrib: 324 -432  576 -768  1024
+partial: 324 -108  468 -300   724
+```
+
+The zero losses are not paid by the immediately preceding local piece; they
+are paid by the aggregate drift of the whole excursion profile.  Therefore the
+next weighted lemma should be global over a zero-return chain, or should group
+several neighboring excursions at once.  A per-zero or per-corridor inequality
+would be too strong without additional hypotheses.
+
+The next formal target is therefore:
+
+**Zero-return chain lemma candidate.**  Extend the profile by
+$\Delta_0=\Delta_u=0$.  Let
+
+```math
+0=t_0<t_1<\cdots<t_\ell=u
+```
+
+be the complete list of zero returns.  If $g$ is nonbalanced and
+$q,r$ are plateau-optimized extremal roots, then the full chain contribution
+
+```math
+\sum_{j=0}^{\ell-1}
+\sum_{t=t_j+1}^{t_{j+1}-1}
+W_t(2^{\Delta_t}-2)
+-
+\sum_{j=1}^{\ell-1}W_{t_j}
+```
+
+is positive.  If equality can occur in the relaxed inequality, then every
+open interval between zero returns is a tight mechanical corridor and the
+resonant return phases align, forcing $g$ to be cyclically balanced.
+
+This formulation matches the evidence better than local charging: the zero
+returns are treated as one coupled chain, while equality is routed into phase
+rigidity instead of requiring every individual loss to be paid nearby.
+
+## Closure Attempt and Remaining Crux
+
+The minimal-bad-profile reduction closes all profiles without zero returns,
+but it does not by itself close the zero-return case.  The tempting local
+closure would be:
+
+> between consecutive zero returns, the positive interior contribution pays
+> the terminal zero loss.
+
+This is false.  A small exact example is row $(u,z)=(6,6)$ with
+
+```text
+g=(0,1,1,2,0,2), q=1, r=4.
+```
+
+For this extremal pair,
+
+```text
+t:        1    2    3    4    5
+Delta:    1    0    2    1    2
+contrib:  0  -432  576    0 1024
+```
+
+The first zero return at $t=2$ has only a neutral predecessor in its local
+zero interval, so the loss is paid by later surplus.  This confirms that any
+valid proof must be cyclic/global over the whole zero-return chain.
+
+What is now proved:
+
+1. Primitive rows are closed by termwise ceiling/floor separation.
+2. In every row, the oriented-transfer reduction is exact.
+3. The centered-walk comparison reduces the nonprimitive obstruction to
+   proving
+
+```math
+\sum_{t=1}^{u-1}W_t(2^{\Delta_t}-2)>0.
+```
+
+4. If $\Delta_t\le1$ for all $t$, then $g$ is balanced.
+5. If $\Delta_t\ge1$ for all $t$ and $g$ is nonbalanced, then the weighted
+   sum is strictly positive.
+
+Thus the only unclosed case is precise:
+
+```math
+\Delta_t=0\text{ at one or more resonant lengths,}
+\qquad
+\Delta_s\ge2\text{ at one or more other lengths.}
+```
+
+The needed final lemma is the zero-return chain lemma above.  A proof should
+not try to charge each zero locally.  The viable route is:
+
+1. Shift the extremal pair to each zero return.  Since $\Delta_a=0$ implies
+   $q+a$ is again a minimum-level root and $r+a$ is again a maximum-level root,
+   plateau optimization gives
+
+```math
+A_q\ge A_{q+a},\qquad A_r\le A_{r+a}.
+```
+
+   Therefore a hypothetical failure propagates to every zero-return shift:
+
+```math
+A_{q+a}-2A_{r+a}\le A_q-2A_r\le0.
+```
+
+2. Sum or average these propagated failure inequalities over the complete
+   zero-return set.  This should make late surplus that pays earlier losses
+   visible, avoiding the false local interval claim.
+3. The only way the averaged inequality can avoid a strictly positive surplus
+   term is for every shifted zero interval to be tight.  By the tight-corridor
+   lemma, all quotient corridors are mechanical.
+4. Mechanical corridors plus repeated resonant returns force phase alignment.
+   Then $g$ is a repeated primitive mechanical quotient word, hence cyclically
+   balanced, contradicting the nonbalanced hypothesis.
+
+This is now the single remaining technical point.  The next section gives the
+checked averaging identity for step 2.  What remains unproved is the
+tail-window rigidity lemma that converts the family of shifted inequalities
+into mechanical corridors and phase alignment.
+
+## Exact Zero-Shift Tail Identity
+
+Independent review sharpened the vague averaging step into an exact identity.
+Let
+
+```math
+c_t=W_t(2^{\Delta_t}-2),
+\qquad
+W_t=2^t3^{u-1-t}2^{P_r(t)}
+```
+
+for $1\le t<u$, and extend cyclically by setting
+
+```math
+\Delta_{t+u}=\Delta_t,
+\qquad
+W_{t+u}=\lambda W_t,
+\qquad
+c_{t+u}=\lambda c_t,
+\qquad
+\lambda=\frac{2^{u+z}}{3^u}.
+```
+
+Also set $\Delta_0=0$ and $W_0=3^{u-1}$, so
+
+```math
+c_0=-3^{u-1}.
+```
+
+If $a$ is a zero return, $\Delta_a=0$, then the shifted pair
+$(q+a,r+a)$ has a rotated $\Delta$-profile.  The weights are not merely
+rotated; wraparound multiplies them by $\lambda$.  The exact identity is
+
+```math
+A_{q+a}-2A_{r+a}
+=
+\frac{3^{u-1}}{W_a}
+\sum_{s=a+1}^{a+u-1} c_s^{\mathrm{ext}},
+```
+
+where $c_s^{\mathrm{ext}}$ denotes the scaled periodic extension above.
+
+Equivalently, for $0<a<u$ with $\Delta_a=0$,
+
+```math
+\frac{W_a}{3^{u-1}}\,(A_{q+a}-2A_{r+a})
+=
+\sum_{t=a+1}^{u-1}c_t
++\lambda c_0
++\lambda\sum_{t=1}^{a-1}c_t.
+```
+
+Since $\lambda c_0=-\lambda3^{u-1}$, this is the missing boundary term in the
+local charging attempt.  A zero-return shift sees a full cyclic tail window,
+with the omitted full-cycle zero loss re-entering after wraparound.  This
+explains why losses can be paid later in the profile and why local corridor
+charging is too strong.
+
+The plateau-optimized failure propagation now has a precise form.  If the
+optimized pair failed,
+
+```math
+A_q-2A_r\le0,
+```
+
+then for every zero return $a$,
+
+```math
+A_q\ge A_{q+a},
+\qquad
+A_r\le A_{r+a},
+```
+
+so
+
+```math
+A_{q+a}-2A_{r+a}\le A_q-2A_r\le0.
+```
+
+The tail identity converts this into a family of nonpositive extended-tail
+inequalities, one for each common zero return.  The final averaging lemma can
+therefore be stated more sharply:
+
+> If every zero-return extended tail window is nonpositive for a
+> plateau-optimized extremal pair, then every zero corridor is tight
+> mechanical; the tight corridors force phase alignment; hence $g$ is
+> cyclically balanced.
+
+This is stronger and more concrete than the earlier chain-contribution
+wording.  It is also the correct place to use the row regime
+$\lambda>1$, i.e. $2^{u+z}>3^u$, when the statement is specialized to positive
+cycle-coordinate rows.
+
+The tail windows have a useful local recurrence.  Work in the extended
+periodic sequence, and let $a<b$ be consecutive zero returns.  Put
+
+```math
+N_{a,b}=\sum_{t=a+1}^{b-1}c_t^{\mathrm{ext}}\ge0,
+\qquad
+T_a=\sum_{s=a+1}^{a+u-1}c_s^{\mathrm{ext}}.
+```
+
+Since $c_a=-W_a$ and $c_b=-W_b$ at zero returns,
+
+```math
+T_b-T_a
+=
+(\lambda-1)N_{a,b}-\lambda W_a+W_b.
+```
+
+The endpoint weights also have a closed form.  If $L=b-a$, then both the
+minimum and maximum centered levels recur, so
+
+```math
+P_r(b)-P_r(a)=\frac{Lz}{u}
+```
+
+and therefore
+
+```math
+W_b
+=
+\left(\frac{2^{1+z/u}}{3}\right)^L W_a
+=
+\lambda^{L/u}W_a.
+```
+
+For $\lambda>1$ and $0<L<u$, this gives
+
+```math
+T_b-T_a
+=
+(\lambda-1)N_{a,b}
+-
+\left(\lambda-\lambda^{L/u}\right)W_a.
+```
+
+Thus an interval raises the zero-tail window exactly when its interior surplus
+exceeds the threshold
+
+```math
+N_{a,b}>
+\frac{\lambda-\lambda^{L/u}}{\lambda-1}\,W_a.
+```
+
+This recurrence is the clearest current explanation of the sharp examples.
+Local charging fails because an interval may fall below this threshold, but
+the next intervals can overpay.  A hypothetical failure in which every
+zero-return tail window is nonpositive would force a maximal tail window to
+have no outgoing interval with excess surplus.  The corrected rigidity target
+is global:
+
+> Any below-threshold interval must be compensated by a later/complementary
+> above-threshold interval in the same zero-return chain.  If such compensation
+> is impossible, then all intervals are neutral/tight and phase rigidity forces
+> the balanced necklace.
+
+This is not yet a proof, but it replaces the vague averaging problem with a
+specific cyclic balance statement.
+
+Small exact checks first suggested that below-threshold intervals might always
+be neutral tight corridors.  That was too optimistic.  The corrected picture
+is subtler: below-threshold intervals can have a small one-defect surplus, but
+then the rest of the zero-return chain must overpay.  The local recurrence is
+therefore a balance law, not a local rigidity theorem by itself.
+
+This first appeared characterizable as a finite excursion extremal problem.
+For a zero-to-zero interval of length $L=b-a$ and mass
+
+```math
+M=\frac{Lz}{u}\in\mathbb{Z},
+```
+
+write local prefixes
+
+```math
+R_s=P_r(a+s)-P_r(a),
+\qquad
+Q_s=P_q(a+s)-P_q(a),
+\qquad
+\delta_s=Q_s-R_s.
+```
+
+The constraints are:
+
+```math
+R_0=Q_0=0,\qquad R_L=Q_L=M,
+```
+
+```math
+R_s,Q_s\text{ nondecreasing integers},
+\qquad
+\delta_s\ge1\quad(1\le s<L),
+```
+
+and the centered-walk envelope gives
+
+```math
+R_s\le\left\lfloor\frac{sM}{L}\right\rfloor,
+\qquad
+Q_s\ge\left\lceil\frac{sM}{L}\right\rceil.
+```
+
+After dividing by $W_a$, the interior contribution is
+
+```math
+n(R,Q)=
+\sum_{s=1}^{L-1}
+\left(\frac23\right)^s2^{R_s}(2^{\delta_s}-2).
+```
+
+The threshold is
+
+```math
+\theta_{L,u,z}
+=
+\frac{\lambda-\lambda^{L/u}}{\lambda-1}.
+```
+
+The tempting interval rigidity lemma was the finite inequality:
+
+```math
+\left(\exists s:\delta_s\ge2\right)
+\quad\Longrightarrow\quad
+n(R,Q)>\theta_{L,u,z}.
+```
+
+If no such $s$ exists, then $\delta_s=1$ throughout the open interval and the
+envelope bounds force
+
+```math
+R_s=\left\lfloor\frac{sM}{L}\right\rfloor,
+\qquad
+Q_s=\left\lceil\frac{sM}{L}\right\rceil,
+```
+
+so the interval is exactly a tight mechanical corridor.
+
+This local finite lemma is false in full generality.  The relaxation is too
+local: a below-threshold zero interval can occur inside a valid necklace, but
+the complementary zero interval then overpays.
+
+A concrete counterexample occurs in row $(u,z)=(10,10)$:
+
+```text
+g=(0,0,0,1,1,1,4,0,0,3), q=3, r=7
+Delta = (0,1,2,0,4,4,4,6,5,4,0)
+```
+
+The first zero interval has $(L,M)=(3,3)$ and pattern
+
+```text
+delta = (0,1,2,0).
+```
+
+Its interior contribution is below threshold:
+
+```text
+n/theta = 0.968
+```
+
+but the complementary interval has pattern
+
+```text
+delta = (0,4,4,4,6,5,4,0)
+```
+
+and overpays heavily:
+
+```text
+n/theta = 113.99.
+```
+
+Thus the finite excursion problem is still useful, but only as a local
+component in a global zero-chain argument.  Exact minimization over the finite
+problem explains the sharp local deficits.  Typical one-defect minimizers are:
+
+```text
+(L,M)=(2,2): delta = (0,2,0), ratio n/theta = 1.603
+(L,M)=(3,2): delta = (0,1,2,0), ratio n/theta = 1.098
+(L,M)=(3,3): delta = (0,1,2,0), ratio n/theta = 0.968
+(L,M)=(5,3): delta = (0,1,1,1,2,0), ratio n/theta = 1.155
+(L,M)=(10,6): delta = (0,1,1,1,1,1,2,1,1,1,0), ratio n/theta = 2.002
+```
+
+The corrected proof target is therefore global again:
+
+> Below-threshold one-defect zero intervals are allowed, but they force a
+> complementary or later zero interval with larger surplus.  A complete
+> zero-return chain cannot have all extended-tail windows nonpositive unless
+> every interval is neutral/tight, in which case phase rigidity forces the
+> balanced necklace.
+
+This is a more accurate characterization of the final crux.  The local
+excursion extremal identifies possible deficits; the zero-shift tail identity
+must show that these deficits cannot persist around the whole cyclic chain.
+
+## Independent Review Questions
+
+The last delicate balance was sent for independent proof-shape review with
+naive prompts focused on the zero-return chain after the exact zero-shift tail
+identity, without assuming the current route is best.
+
+Useful questions for reviewers:
+
+- Can the family of extended-tail inequalities at zero returns be summed,
+  dualized, or turned into a cyclic maximum principle?
+- Is there a clean classification of below-threshold zero intervals and their
+  forced complementary overpayment?
+- Does the centered-walk geometry imply a conservation law for local deficits
+  and later surplus?
+- Can the final result be proved through a recurrence or narrow-band argument
+  on the rooted values $A_i$ instead of the stronger centered-walk comparison?
+- Are there hidden assumptions in plateau optimization, zero-return shifting,
+  or the row regime $\lambda>1$?
+
+The target is not to re-establish the earlier reductions.  The target is to
+understand why a complete zero-return chain cannot keep every extended-tail
+window nonpositive unless all intervals are neutral/tight and the necklace is
+balanced.
+
+## Review Board Synthesis
+
+The review board converged on a sharper object than raw tail signs.  For each
+zero return $a$, define the normalized zero-tail height
+
+```math
+x_a=\frac{T_a}{W_a}.
+```
+
+The exact zero-shift tail identity gives
+
+```math
+A_{q+a}-2A_{r+a}
+=
+3^{u-1}x_a.
+```
+
+Therefore, if the plateau-optimized pair failed, plateau optimization gives
+not merely $T_a\le0$, but the stronger maximum-principle condition
+
+```math
+x_a\le x_0\le0
+```
+
+for every zero return $a$.  This is likely the correct final formulation.
+
+For consecutive zero returns $a<b$, set
+
+```math
+\alpha_{a,b}=\lambda^{(b-a)/u}=\frac{W_b}{W_a},
+\qquad
+n_{a,b}=\frac{N_{a,b}}{W_a}.
+```
+
+The local recurrence becomes the normalized affine map
+
+```math
+x_b
+=
+\frac{x_a+(\lambda-1)n_{a,b}-(\lambda-\alpha_{a,b})}
+       {\alpha_{a,b}},
+```
+
+or equivalently
+
+```math
+(\lambda-1)n_{a,b}
+=
+\alpha_{a,b}x_b-x_a+\lambda-\alpha_{a,b}.
+```
+
+The threshold condition is therefore
+
+```math
+n_{a,b}
+\le
+\frac{\lambda-\alpha_{a,b}}{\lambda-1}
+\quad\Longleftrightarrow\quad
+\alpha_{a,b}x_b\le x_a.
+```
+
+At a normalized maximum $x_a=x_0\le0$, avoiding an increase in normalized tail
+height imposes the stricter bound
+
+```math
+n_{a,b}
+\le
+\frac{\lambda-\alpha_{a,b}+(\alpha_{a,b}-1)x_a}{\lambda-1}
+\le
+\frac{\lambda-\alpha_{a,b}}{\lambda-1}.
+```
+
+The negative correction term is important.  It may be exactly what absorbs the
+one-defect intervals that beat the purely local threshold.
+
+It is useful to subtract the threshold and define the interval excess
+
+```math
+e_{a,b}
+=
+n_{a,b}
+-
+\frac{\lambda-\alpha_{a,b}}{\lambda-1}.
+```
+
+Then the recurrence collapses to
+
+```math
+\alpha_{a,b}x_b-x_a=(\lambda-1)e_{a,b}.
+```
+
+This is the clean balance law.  Negative $e_{a,b}$ is a below-threshold local
+deficit; positive $e_{a,b}$ is overpayment.  A plateau-optimized bad profile
+would require a cyclic sequence of zero returns with all $x_a\le x_0\le0$.
+Starting from a normalized maximum, the first interval must have negative
+excess unless it is degenerate/tight.  Any later recovery toward the maximum
+requires positive excess.  The remaining proof is to show that the centered
+walk geometry forces such recovery to overshoot the normalized maximum unless
+all intervals are neutral/tight.
+
+Equivalently, set
+
+```math
+y_a=-x_a.
+```
+
+A plateau-optimized bad profile would make $y_0\ge0$ a global minimum over the
+zero returns.  The balance law becomes
+
+```math
+y_a-\alpha_{a,b}y_b=(\lambda-1)e_{a,b}.
+```
+
+Thus a below-threshold interval $e_{a,b}<0$ increases the normalized deficit
+after scaling, while an overpaying interval $e_{a,b}>0$ is needed to return
+toward the minimum.  This is the cyclic deficit dynamics that must be ruled
+out.
+
+The maximum principle is stronger than raw deficit dynamics.  Write
+
+```math
+s_a=x_0-x_a\ge0.
+```
+
+For a consecutive interval $a<b$,
+
+```math
+(\lambda-1)e_{a,b}
+=
+(\alpha_{a,b}-1)x_0+s_a-\alpha_{a,b}s_b.
+```
+
+Since a bad profile has $x_0\le0$, positive excess can only occur by spending
+previously accumulated slack.  In particular, if an interval leaves a
+normalized maximum and does not increase normalized height, then
+
+```math
+e_{a,b}
+\le
+\frac{(\alpha_{a,b}-1)x_a}{\lambda-1}
+\le0.
+```
+
+This is stricter than being merely below the local threshold.  If $x_a<0$, the
+interval must lie strictly below threshold.  Many local deficit examples seen
+in positive data are therefore not admissible as the first move from a
+hypothetical bad maximum.
+
+The local finite excursion problem gives a useful necessary condition for a
+bad interval leaving the minimum.  Let
+
+```math
+m_{L,M}
+=
+\min n(R,Q)
+```
+
+over zero-to-zero excursions of length $L$ and mass $M$ with at least one
+surplus height $\delta_s\ge2$.  If an interval of type $(L,M)$ leaves a
+nonpositive normalized maximum $x_a\le0$ without increasing $x$, then
+
+```math
+m_{L,M}
+\le
+\frac{\lambda-\alpha}{\lambda-1}
++\frac{\alpha-1}{\lambda-1}x_a
+\le
+\frac{\lambda-\alpha}{\lambda-1}.
+```
+
+So when $m_{L,M}$ is larger than the unnormalized threshold, that interval type
+cannot occur at all in a bad chain.  The only locally dangerous intervals are
+those whose one-defect minimum lies at or below threshold; they can occur only
+when $x_a$ is close enough to zero.  This explains why the false local
+excursion lemma still gives strong pruning.
+
+Equivalently, an interval of type $(L,M)$ can leave a bad maximum only if
+
+```math
+x_a
+\ge
+\frac{(\lambda-1)m_{L,M}-(\lambda-\alpha)}
+     {\alpha-1}.
+```
+
+Thus each interval type imposes a lower bound on how negative the normalized
+maximum can be.  This is the finite local admissibility test for deficit
+corridors in a hypothetical bad chain.
+
+The local minimizer itself is simple.  Since every interior term
+
+```math
+\left(\frac23\right)^s2^{R_s}(2^{\delta_s}-2)
+```
+
+is nonnegative, the cheapest non-tight interval has exactly one surplus height
+$\delta_k=2$ and all other interior heights equal to `1`.  For each possible
+surplus location $k$, the least feasible $R_k$ is
+
+```math
+R_k^{\min}
+=
+\max\left(
+0,\,
+\left\lceil\frac{(k-1)M}{L}\right\rceil-1,\,
+\left\lceil\frac{kM}{L}\right\rceil-2
+\right),
+```
+
+provided
+
+```math
+R_k^{\min}\le\left\lfloor\frac{kM}{L}\right\rfloor,
+\qquad
+R_k^{\min}+2\le M.
+```
+
+Thus
+
+```math
+m_{L,M}
+=
+\min_k
+2\left(\frac23\right)^k2^{R_k^{\min}}.
+```
+
+This formula explains the repeated one-defect minimizers seen in experiments.
+For a fixed rational slope $M/L$, the minimizing location stabilizes quickly
+under integer dilation of $(L,M)$; for example:
+
+```text
+M/L = 1:    k=2, R_k=0, m=8/9       after L>=3
+M/L = 2/3:  k=4, R_k=1, m=64/81     after one dilation
+M/L = 3/5:  k=6, R_k=2, m=512/729   after one dilation
+```
+
+So the remaining global issue is not mysterious local optimization.  It is the
+cyclic placement of cheap one-defect deficits and the forced complementary
+overpayments.
+
+There is also a telescoping form.  Order the zero returns
+
+```math
+0=a_0<a_1<\cdots<a_{\ell-1}<u,
+\qquad
+a_\ell=u,
+```
+
+and set
+
+```math
+\beta_j=\frac{W_{a_j}}{W_0}
+=\lambda^{a_j/u}.
+```
+
+Multiplying
+
+```math
+\alpha_jx_{j+1}-x_j=(\lambda-1)e_j
+```
+
+by $\beta_j$ gives
+
+```math
+\beta_{j+1}x_{j+1}-\beta_jx_j
+=
+(\lambda-1)\beta_je_j.
+```
+
+Summing around the full chain, with $\beta_\ell=\lambda$ and
+$x_\ell=x_0$, yields
+
+```math
+x_0=\sum_{j=0}^{\ell-1}\beta_je_j.
+```
+
+Thus the target positivity is equivalent to positivity of the weighted excess
+over the complete zero-return chain.  Local deficits $e_j<0$ are allowed, but
+the weighted chain excess must be positive unless the necklace is balanced.
+This is the cleanest current statement of the final theorem.
+
+Exact scans of positive-$\lambda$ rows support the normalized formulation.
+The smallest observed $x_0$ values remain positive and occur at the same sharp
+near-mechanical profiles:
+
+```text
+(6,6):   min x_0 = 2.979,  g=(0,2,0,2,0,2)
+(8,6):   min x_0 = 1.580,  g=(0,1,1,0,1,1,1,1)
+(10,8):  min x_0 = 2.107,  g=(0,1,1,1,0,1,1,1,1,1)
+(10,10): min x_0 = 8.182,  g=(0,2,0,2,0,2,0,2,0,2)
+(12,8):  min x_0 = 1.445,  g=(0,1,0,1,1,1,0,1,0,1,1,1)
+(15,9):  min x_0 = 1.110,  g=(0,1,0,1,0,1,1,0,1,0,1,1,0,1,1)
+```
+
+So a counterexample would need not merely a delicate cancellation, but a
+complete reversal of the observed normalized excess sign.
+
+Negative-excess intervals in actual chains are structured.  In tested rows
+they appear as short neutral or one-defect corridors such as
+
+```text
+(0,0), (0,1,0), (0,1,1,0), (0,1,2,0), (0,1,1,1,1,0)
+```
+
+and are followed by a complementary interval with much larger positive excess.
+For example:
+
+```text
+(10,10):
+  deficit interval   (0,1,2,0),          e = -0.029
+  recovery interval  (0,4,4,4,6,5,4,0),  e = 69.220
+
+(12,8):
+  deficit interval   (0,1,1,0),              e = -0.810
+  recovery interval  (0,4,4,5,6,6,5,4,4,0), e = 55.269
+
+(15,9):
+  deficit interval   (0,1,1,1,1,0),              e = -0.684
+  recovery interval  (0,3,3,4,4,4,4,4,3,3,0),   e = 28.232
+```
+
+This supports the current view: the last lemma is not local positivity, but
+global weighted-excess positivity over the full zero-return chain.
+
+There is also older visual evidence for this fixed-row geometry.  The relevant
+notebook lineage appears to be:
+
+- `notebooks/rationals.ipynb` and `notebooks/rationals{1-2}.ipynb`: older
+  rational-cycle `plot_list_b` traces, likely the original visual source for
+  fixed-row rational coordinate profiles before the current cycle notebooks.
+- `notebooks/nb cycles/sparse_cycle.ipynb`: older fixed-row cyclic-system
+  plots and exhaustive row tables, especially `show_cycle_n(n,u)`,
+  `show_cycle_seq(seq)`, and the brute-force max-min check for fixed `(n,u)`.
+- `notebooks/nb cycles/ab_minimax_explore.ipynb`: `plot_x_with_rho`,
+  `plot_cycle_profile`, and `plot_profile_overlays` compare fixed-row
+  $\rho/D$ coordinate profiles in canonical, min-first, and max-first
+  orientations.
+- `notebooks/nb cycles/ab_minimax_proof_first_attempt.ipynb`:
+  `plot_cycle_sawtooth` compares the AB/mechanical profile against a swapped
+  competitor and marks consecutive-zero defects.
+- `notebooks/nb cycles/ab_minimax_theorem.ipynb`: fixed-row profile overlays
+  for AB winners, clumped words, and unbalanced competitors.
+
+These plots are not proof, but they likely visualize the same phenomenon now
+captured algebraically: fixed-row $\rho/D$ profiles have a rigid mechanical
+high endpoint, and unbalanced competitors show structured sawtooth deficits
+rather than random variation.
+
+There is an equivalent prefix-barrier formulation.  Let
+
+```math
+C=\sum_{t=1}^{u-1}c_t=A_q-2A_r,
+\qquad
+P_{a-1}=\sum_{t=1}^{a-1}c_t.
+```
+
+For $0<a<u$ with $\Delta_a=0$,
+
+```math
+T_a
+=
+C+(\lambda-1)P_{a-1}+W_a-\lambda W_0.
+```
+
+Thus the bad-profile hypothesis says that the contribution prefix path remains
+below a moving exponential barrier at every zero return.  This is the same
+information as the normalized affine recurrence, but it may be more convenient
+for a cyclic maximum-principle proof.
+
+The strongest current proof route is now:
+
+1. Assume a plateau-optimized bad profile, so $x_0$ is a nonpositive maximum
+   over zero returns.
+2. Use the finite local admissibility test above to classify intervals that can
+   leave such a maximum without creating a larger $x$.
+3. Show any admissible below-threshold one-defect interval strictly lowers $x$
+   and creates geometric/prefix-barrier debt in the paired centered walks.
+4. Prove the chain can recover that debt only through an overpaying interval
+   that would raise some normalized tail above $x_0$, unless every interval is
+   neutral/tight.
+5. In the neutral/tight equality case, mechanical corridors propagate and
+   phase alignment forces the cyclically balanced necklace.
+
+The best backup route is the adjacent-root recurrence
+
+```math
+2^{g_i+1}F_{i+1}=3F_i+D.
+```
+
+Iterating this recurrence across a zero-to-zero interval should give the same
+affine contraction in rooted-value language.  That may prove the original local
+ladder theorem without proving the full centered-walk separation theorem.
+
+## Sorted $\rho_{\min}$ Landscape
+
+The user's older visual memory suggests another useful diagnostic: for a fixed
+row, sort every gap necklace by $\rho_{\min}$ and inspect the resulting
+profile.  A fresh local script,
+`working_data/rho_sorted_necklace_explore.py`, generates exact plots and
+summaries in `working_data/rho_sorted_necklaces/`.
+
+The first pass over rows
+
+```text
+(u,z)=(6,6),(8,6),(10,8),(10,10),(12,8),(15,9)
+```
+
+shows a very clean organizing principle.  Sorted $\rho_{\min}$ is strongly
+stratified by the cyclic interval discrepancy
+
+```math
+\max_{\ell}\left(\max_i\sum_{h=0}^{\ell-1}g_{i+h}
+-\min_i\sum_{h=0}^{\ell-1}g_{i+h}\right).
+```
+
+Low $\rho_{\min}$ ranks are dominated by high-discrepancy necklaces, while the
+top tail is dominated by discrepancy $2$ and recursively near-mechanical
+perturbations.  The endpoint is the unique balanced mechanical necklace, and
+the final jump to it is large in every checked row.
+
+For example, in row $(u,z)=(10,10)$ there are $9252$ necklaces.  The balanced
+endpoint is
+
+```text
+(1,1,1,1,1,1,1,1,1,1)
+```
+
+with $\rho_{\min}=989527$.  The next necklace has discrepancy $2$,
+
+```text
+(0,2,1,1,1,1,1,1,1,1),
+```
+
+with $\rho_{\min}=858455$, leaving a final gap of $131072$.  The top ranks are
+almost entirely small recursive perturbations of the endpoint, such as
+alternating sparse $0,2$ defects inside a background of $1$ gaps.
+
+In row $(u,z)=(15,9)$, the balanced endpoint has period $5$,
+
+```text
+(0,1,0,1,1,0,1,0,1,1,0,1,0,1,1),
+```
+
+and the top tail is again organized by small discrepancy before larger
+discrepancy classes enter lower in the ranking.
+
+This suggests a global proof strategy slightly different from the zero-return
+local charging attempt:
+
+1. Treat cyclic interval discrepancy as a filtration of the fixed row.
+2. Prove adjacent transfers can strictly reduce the first offending
+   discrepancy level while increasing $\rho_{\min}$.
+3. Use the centered-walk and zero-return analysis only to handle the root
+   switch inside one discrepancy level.
+
+This may be the structural reason the local ladder is true: $\rho_{\min}$ is
+not merely selecting a favorable local zero transfer; it appears to rank
+necklaces by a recursive balancedness order, with weighted terms breaking ties
+inside each discrepancy band.
+
+A quick de-risking check shows the scalar discrepancy filtration is too coarse
+but still meaningful.  In exact rows
+
+```text
+(u,z)=(6,6),(8,6),(10,8),(10,10),(12,8)
+```
+
+every nonbalanced necklace had a $\rho_{\min}$-improving adjacent transfer that
+did not increase maximum cyclic interval discrepancy.  However, many necklaces
+did not have an improving transfer that immediately lowered the maximum
+discrepancy.  Testing the full interval-discrepancy profile
+
+```math
+\left(
+\max_i\sum_{h=0}^{\ell-1}g_{i+h}
+-\min_i\sum_{h=0}^{\ell-1}g_{i+h}
+\right)_{\ell=1}^{u-1}
+```
+
+also leaves repeated/quotient-pattern exceptions, such as
+
+```text
+(0,0,0,0,5,0,0,0,0,5)
+```
+
+in row $(u,z)=(10,10)$.  This is not a failure of local ascent; it says the
+right proof must account for resonant repeated structure before the
+discrepancy profile strictly descends.  That matches the zero-return
+obstruction: nonprimitive rows can hold a discrepancy band while moving mass
+around the quotient profile, and the weighted terms must break that tie.
+
+Slack margins reinforce this split.  For each exact checked row above, compute
+
+```math
+\max_{q:g_q>0}\left(A_q-2\min_i A_i\right)
+```
+
+for every nonbalanced necklace and group by maximum cyclic interval
+discrepancy.  The smallest margins always occurred in discrepancy-$2$
+necklaces.  Higher discrepancy bands had substantially larger margins.  For
+example:
+
+```text
+row (u,z)=(10,10):
+  discrepancy 2:  min best slack = 161044
+  discrepancy 3:  min best slack = 1136884
+  discrepancy 4:  min best slack = 1177204
+
+row (u,z)=(15,9):
+  discrepancy 2:  min best slack = 5308416
+  discrepancy 3:  min best slack = 45573064
+  discrepancy 4:  min best slack = 69444856
+```
+
+This suggests a useful proof split:
+
+1. Prove a coarse large-discrepancy slack lemma, perhaps using any
+   $\Delta_t\ge3$ surplus to dominate zero-return losses.
+2. Reduce the sharp case to discrepancy-$2$ necklaces, where the structure is
+   near-mechanical and resonant/recursive.
+3. In that sharp layer, use quotient decimation, phase alignment, or the
+   normalized zero-tail maximum principle.
+
+## Resonant Decimation Reformulation
+
+A second useful sharpening is to decimate by the resonant quotient.  Write
+
+```math
+u=dU,\qquad z=dZ,\qquad t=mU+s,\quad 0\le s<U.
+```
+
+Losses occur only in the residue class $s=0$.  The resonant part is
+
+```math
+\sum_{m=1}^{d-1}
+2^{mU}3^{u-1-mU}2^{P_r(mU)}
+(2^{\Delta_{mU}}-2).
+```
+
+This is a lower-dimensional comparison on the quotient block-sum sequence
+
+```math
+C_j=\sum_{h=0}^{U-1}g_{q+jU+h}.
+```
+
+The remaining zero-return proof may therefore split into two levels:
+
+1. If the quotient block-sum profile is nonbalanced, the resonant skeleton
+   exposes the outer imbalance, but it does not always pay for itself termwise.
+   Initial checks found nonbalanced block-sum profiles with nonpositive
+   resonant-only contribution, so the proof still has to include the
+   nonresonant residue classes or the extended-tail inequalities.
+2. If the quotient block sums are balanced, then any nonpositive total must
+   force all nonresonant residue classes to be tight.  Tightness gives
+   primitive mechanical corridors inside the blocks.  Failure plus tightness,
+   not corridor tightness alone, should then force the block phases to align.
+   Aligned primitive mechanical blocks make $g$ cyclically balanced.
+
+This decimation view guards against a hidden false step: zero returns are not
+automatically a subgroup or periodic orbit.  They are common returns of the
+chosen minimum and maximum levels.  Any averaging proof should use the actual
+zero-return set or the quotient block-sum structure, not assume periodicity
+unless phase rigidity has already supplied it.
+
+## All-Tight Baseline and the Surplus Gap
+
+Review status: the next sections are useful as a proof-search extension, not a
+closed proof.  The all-tight baseline, non-resonant non-negativity, corrected
+quotient warning, gap-difference formulation, antisymmetry subcase, and
+zero-return weight exactness are solid enough to keep as lemmas or lemma
+targets.  The single-surplus, area, and integer-closure sections should remain
+marked as exploratory until the stated open implications are verified by
+exact enumeration and then proved.
+
+The telescoping identity
+
+```math
+x_0 = \sum_{j=0}^{\ell-1}\beta_j e_j
+```
+
+can be decomposed as
+
+```math
+x_0
+=
+-\sum_{j=1}^{\ell-1}\beta_j
++\sum_{j=0}^{\ell-1}\beta_j n_j,
+```
+
+where the first term is the **all-tight baseline** and the second is the
+**weighted interior contribution**.  The baseline formula
+
+```math
+x_0^{\text{all-tight}}
+=
+-\sum_{j=1}^{\ell-1}\beta_j
+```
+
+is exact: when every zero-to-zero interval is tight ($n_j=0$ for all $j$),
+the telescoping collapses to this value.  The derivation uses
+$\beta_j\alpha_j=\beta_{j+1}$, so
+
+```math
+\sum_{j=0}^{\ell-1}\beta_j\theta_j
+=
+\frac{1}{\lambda-1}\sum_{j=0}^{\ell-1}(\lambda\beta_j-\beta_{j+1})
+=
+\frac{\lambda\beta_0-\beta_\ell+(\lambda-1)\sum_{j=1}^{\ell-1}\beta_j}{\lambda-1}
+=\sum_{j=1}^{\ell-1}\beta_j,
+```
+
+where $\beta_0=1$ and $\beta_\ell=\lambda$.  Thus
+
+```math
+x_0 = -\sum_{j=1}^{\ell-1}\beta_j + \sum_{j=0}^{\ell-1}\beta_j n_j.
+```
+
+The all-tight baseline is strongly negative: it equals minus the sum of the
+intermediate zero-return weight ratios $\beta_j>1$ for $j\ge1$.  The
+all-tight case never occurs for nonbalanced $g$, because the zero-return
+structural lemma (Item 4) shows that all-tight profiles ($\Delta_t\in\{0,1\}$
+for all $t$) force $g$ to be balanced.
+
+Therefore for every nonbalanced $g$ the chain has at least one non-tight
+interval with $n_k>0$, and
+
+```math
+x_0 > x_0^{\text{all-tight}} = -\sum_{j=1}^{\ell-1}\beta_j.
+```
+
+The final positivity target is thus equivalent to the **surplus gap inequality**
+
+```math
+\sum_{j=0}^{\ell-1}\beta_j n_j > \sum_{j=1}^{\ell-1}\beta_j.
+```
+
+The left side is the weighted interior surplus over the whole zero-return
+chain; the right side is the weight of the intermediate zero-return nodes.
+A proof must show this inequality holds for every nonbalanced necklace.
+
+## Non-Resonant Non-Negativity
+
+A structural separation that is useful but not by itself sufficient: for
+non-resonant lengths $t$ with $U\nmid t$, the quotient gcd condition
+$\gcd(U,Z)=1$ forces $tZ/U$ to be nonintegral, hence
+
+```math
+\left\lceil\frac{tZ}{U}\right\rceil - \left\lfloor\frac{tZ}{U}\right\rfloor = 1
+```
+
+and therefore $\Delta_t\ge1$.  Every non-resonant term in
+
+```math
+A_q - 2A_r = \sum_{t=1}^{u-1} W_t(2^{\Delta_t}-2)
+```
+
+satisfies $W_t(2^{\Delta_t}-2)\ge0$.  The only source of negative
+contributions is the zero returns at resonant lengths $t=mU$.
+
+Consequently,
+
+```math
+A_q - 2A_r \ge \sum_{m=1}^{d-1}W_{mU}(2^{\Delta_{mU}}-2).
+```
+
+This bound is not tight enough to close the proof because the resonant-only
+sum can be negative.  But it isolates the difficulty cleanly: every proof
+attempt only needs to deal with zero returns at resonant lengths; the
+non-resonant sum can only help.
+
+## Constant-Plateau Admissibility
+
+If the plateau-optimized bad-profile hypothesis makes $x_{a_j}=x_0$ for
+every zero return (a constant-height plateau), then the recurrence
+
+```math
+\alpha_j x_{j+1} - x_j = (\lambda-1)e_j
+```
+
+with $x_{j+1}=x_j=x_0$ gives
+
+```math
+e_j = \frac{(\alpha_j-1)x_0}{\lambda-1}
+```
+
+for every $j$.  Since $e_j = n_j - \theta_j$, this forces
+
+```math
+n_j = \theta_j + \frac{(\alpha_j-1)x_0}{\lambda-1}
+   = \frac{(\lambda-\alpha_j)+(\alpha_j-1)x_0}{\lambda-1}.
+```
+
+For $n_j\ge0$ (non-negative interior contribution), the constraint is
+
+```math
+x_0 \ge -\frac{\lambda-\alpha_j}{\alpha_j-1}
+```
+
+for every $j$.  An earlier draft said the binding constraint comes from the
+shortest interval; that was backwards.  Since
+
+```math
+\frac{\lambda-\alpha}{\alpha-1}
+```
+
+is decreasing for $1<\alpha<\lambda$, the lower bound
+
+```math
+-\frac{\lambda-\alpha}{\alpha-1}
+```
+
+is increasing in $\alpha$.  Thus the binding constraint comes from the
+longest zero-return interval, i.e. the largest $\alpha_j=\lambda^{L_j/u}$,
+not the shortest one:
+
+```math
+x_0
+\ge
+\max_j\left(
+-\frac{\lambda-\alpha_j}{\alpha_j-1}
+\right).
+```
+
+This is a finite negative bound on how low the normalized maximum can be
+in a bad constant-plateau profile.  For this value to be achievable, every
+interval in the chain must have a specific interior surplus profile determined
+by $x_0$.  The constant-plateau scenario is self-consistent (the telescoping
+gives $x_0=x_0$ trivially), but the constraint $n_j\ge0$ together with the
+interval minimizer bound may eliminate most admissible chains.
+
+## Correction: Inductive Quotient Closure Does Not Apply
+
+*Note: an earlier draft of this section claimed $\gcd(d,Z)=1$ forces
+$\Delta_{mU}\ge1$ for $1\le m\le d-1$.  That claim is false and is retracted
+here.*
+
+The error: at a resonant length $t=mU$, the fine-scale centered-walk mean
+is $mU\cdot z/u = mZ$, which is always an integer (since $d=\gcd(u,z)$
+divides $z$, so $Z=z/d$ is an integer, and $mZ$ is an integer for every
+$m$).  The ceiling/floor bound therefore gives only $P_q(mU)\ge mZ$ and
+$P_r(mU)\le mZ$, hence $\Delta_{mU}\ge0$, NOT $\ge1$.  The quantity $mZ/d$
+is not the fine-scale mean at position $mU$; it equals $m\cdot z/u \cdot
+(1/d)$, which is unrelated to the ceiling/floor separation.  No primitive
+quotient condition eliminates zero returns at the fine scale, because the
+fine-scale mean is always integer at resonant positions regardless of
+$\gcd(d,Z)$.
+
+The non-resonant non-negativity section above remains correct: for
+non-resonant $t$ with $U\nmid t$, the mean $tz/u = tZ/U$ is nonintegral
+(since $\gcd(U,Z)=1$ and $U\nmid t$), so $\Delta_t\ge1$ and the term
+$W_t(2^{\Delta_t}-2)\ge0$.  The zero-return obstruction is entirely
+confined to resonant lengths.
+
+## Corridor Duality for $\ell=2$
+
+When there is exactly one interior zero return ($\ell=2$, zero returns at
+$a_0=0$, $a_1$, $a_2=u$), the surplus gap inequality is
+
+```math
+n_0 + \beta_1 n_1 > \beta_1.
+```
+
+The double-minimum scenario would require both intervals to achieve their
+local excursion minimum simultaneously.  For certain configurations of
+$q$ and $r$, the two intervals share gap values, and having the first
+interval at its minimum forces the second interval to have additional zero
+returns, contradicting $\ell=2$.
+
+**Corridor overlap identity.**  Take $q=0$ and $r=a_1$ (the max-level root
+at the interior zero return position).  The r-corridor of interval 0 uses
+positions $r,r+1,\ldots,r+a_1-1=a_1,a_1+1,\ldots,2a_1-1$.  The q-corridor
+of interval 1 uses positions $q+a_1,q+a_1+1,\ldots=a_1,a_1+1,\ldots,u-1$.
+For $a_1\le u/2$, the r-corridor of interval 0 is entirely contained in
+the q-corridor of interval 1, so for $s=1,\ldots,a_1$,
+
+```math
+Q_s^{(1)}
+=
+P_q(a_1+s)-P_q(a_1)
+=
+\sum_{i=0}^{s-1}g_{a_1+i}
+=
+R_s^{(0)}.
+```
+
+**Zero-return forcing.**  If the r-corridor of interval 0 has a leading
+zero ($R_1^{(0)}=0$, i.e.\ $g_{a_1}=0$), then $Q_1^{(1)}=0$.  Since
+$R_s^{(1)}\ge0$, this gives $\delta_1^{(1)}=Q_1^{(1)}-R_1^{(1)}\le0$, so
+$\Delta_{a_1+1}=0$: an additional zero return appears at $t=a_1+1$,
+contradicting $\ell=2$.
+
+More generally, if $R_k^{(0)}=0$ for $k=1,\ldots,s$ (leading zeros in the
+r-corridor of interval 0), then $\Delta_{a_1+1}=\cdots=\Delta_{a_1+s}=0$,
+creating $s$ additional interior zero returns.  Therefore:
+
+> For $\ell=2$ with $q=0$, $r=a_1$, and $a_1\le u/2$:
+> the r-corridor of interval 0 must satisfy $R_1^{(0)}\ge1$, i.e.\ $g_{a_1}\ge1$.
+
+**Consequence for the minimum contribution.**  The excursion minimum for
+interval 0 is
+
+```math
+m_{L_0,M_0}
+=
+\min_k 2\left(\tfrac23\right)^k 2^{R_k^{\min}},
+```
+
+and the minimizer requires $R_k^{\min}$ as small as feasible.  The
+constraint $g_{a_1}\ge1$ forces $R_1^{(0)}\ge1$, so
+
+```math
+R_k^{\min}\ge1
+\quad\text{for the minimizing position }k.
+```
+
+Hence $m_{L_0,M_0}\ge4(2/3)^k$ instead of $2(2/3)^k$: the forced
+positive-gap floor at the overlap doubles the minimum contribution.
+
+This already excludes the smallest-possible double-minimum values for the
+$r=a_1$ configuration.  Whether the resulting lower bound on $n_0+\beta_1n_1$
+exceeds $\beta_1$ for all valid $(L_0,M_0,L_1,M_1)$ is a finite check
+for each row, but the structural reason is clear: the zero-return constraint
+propagates through the corridor overlap to lift the first interval's
+minimum contribution.
+
+**Open sub-question.**  The above argument applies when $r=a_1$ and
+$a_1\le u/2$.  For other positions of $r$ relative to $a_1$, the corridor
+overlap may be partial or absent.  The general $\ell=2$ closure requires
+either extending the overlap argument to all $(q,r,a_1)$ configurations,
+or using plateau optimization to restrict to the $r=a_1$ case (since the
+max-level root is often at the zero return position for the optimal pair),
+or invoking the constant-plateau admissibility constraint to bound $n_0$
+from below regardless of overlap.
+
+## Gap Difference Reformulation
+
+The whole problem has a clean restatement in terms of the **gap difference
+sequence**.  Fix an extremal pair $q,r$ and define
+
+```math
+h_i = g_{q+i}-g_{r+i},
+\qquad
+H_t = \sum_{i=0}^{t-1}h_i = \Delta_t = P_q(t)-P_r(t).
+```
+
+The sequence $H$ is a non-negative integer path from $0$ to $0$ over $u$
+steps: $H_0=H_u=0$, $H_t\ge0$ (from $q=\arg\min S$, $r=\arg\max S$), and
+$\sum_i h_i=0$.  Zero returns are exactly $\{t:H_t=0\}$.  The target
+inequality is
+
+```math
+A_q-2A_r
+=
+\sum_{t=1}^{u-1}W_t(2^{H_t}-2)>0,
+```
+
+a weighted positivity statement about the excursion $H$.  The weight
+$W_t=2^t3^{u-1-t}2^{P_r(t)}$ grows with $t$ (for positive-$\lambda$ rows)
+and depends on the r-corridor through $P_r(t)$, but $H$ encodes the only
+combinatorial structure.
+
+The zero-return structural lemma is exactly the assertion that if $H_t\le1$
+for all $t$, then $H\equiv0$ (balanced) or $g$ is balanced.  The zero-free
+profile lemma is the assertion that if $H_t\ge1$ for all $t$ and $g$ is
+nonbalanced then the weighted sum is positive.  The remaining case is
+$H$ a non-negative excursion touching $0$ at some interior points and
+reaching $\ge2$ at others.
+
+## Antisymmetry Closure for $r=q+a_1$
+
+Suppose the extremal pair satisfies $r\equiv q+a_1\pmod u$.  Then for every
+$i$,
+
+```math
+h_{i+a_1}=g_{q+i+a_1}-g_{r+i+a_1}=g_{r+i}-g_{q+2a_1+i}.
+```
+
+If additionally $u=2a_1$ (symmetric ℓ=2), then $g_{r+i}=g_{q+a_1+i}$ and
+
+```math
+h_{i+a_1}=g_{r+i}-g_{r+a_1+i}=-h_i.
+```
+
+The sequence $h$ is anti-periodic: $h_{i+a_1}=-h_i$.  Summing,
+
+```math
+H_{a_1+s}=H_{a_1}+\sum_{i=a_1}^{a_1+s-1}h_i
+=H_{a_1}-\sum_{i=0}^{s-1}h_i
+=H_{a_1}-H_s.
+```
+
+If the zero return at $a_1$ holds ($H_{a_1}=0$), then
+
+```math
+H_{a_1+s}=-H_s\quad\text{for all }s=0,\ldots,a_1.
+```
+
+Since $H_t\ge0$ always, $H_{a_1+s}=-H_s\ge0$ forces $H_s\le0$.  Combined
+with $H_s\ge0$: $H_s=0$ for all $s=0,\ldots,a_1$, and hence $H_t=0$ for all
+$t=0,\ldots,u$.
+
+Therefore $h_i=0$ for all $i$: $g_{q+i}=g_{r+i}$ for all $i$.  Since
+$r=q+a_1$, this forces the gap sequence to be periodic with period $a_1$.
+A periodic gap sequence with period $a_1=u/2$ means $S_{k+a_1}=S_k$ for
+all $k$, so every root $q$ and $q+a_1$ have the same centered walk value,
+hence $\min S=\max S$, i.e.\ $S$ is constant and $g$ is cyclically balanced.
+
+**Corollary.**  For any extremal pair with $r=q+a_1\pmod u$ and
+$u=2a_1$, the ℓ=2 zero-return assumption forces $g$ to be balanced.
+Equivalently: for a nonbalanced necklace with a symmetric ℓ=2
+configuration ($u=2a_1$), no plateau-optimized extremal pair can satisfy
+$r-q\equiv a_1\pmod u$ while having exactly one interior zero return.
+
+This eliminates a whole class of ℓ=2 configurations.  Any valid ℓ=2 extremal
+pair for a nonbalanced necklace must have $r-q\not\equiv a_1\pmod u$.
+Combined with the corridor-overlap forcing, this means the r-root and
+q-root are in different positions relative to the single interior zero
+return, and the corridor asymmetry ensures the gap difference $H$ has
+a richer structure than the minimal double-excursion picture allows.
+
+## Weight Exactness at Zero Returns
+
+The weights $W_t = 2^t 3^{u-1-t} 2^{P_r(t)}$ depend on the r-corridor
+through $P_r(t)$.  Since $r=\arg\max S$, the centered-walk bound gives
+
+```math
+P_r(t)
+=
+\frac{tZ}{U}+(S_{r+t}-S_r)
+\le
+\frac{tZ}{U},
+```
+
+because $S_{r+t}\le S_r=\max S$.  Therefore
+
+```math
+W_t \le 2^{t+tZ/U}3^{u-1-t} = \lambda^{t/u}\cdot3^{u-1},
+```
+
+with equality iff $S_{r+t}=S_r$, i.e.\ the r-corridor returns to its maximum.
+
+At a zero return $t=a_j$: $H_{a_j}=0$ forces $P_q(a_j)=P_r(a_j)$.  Since
+$P_q(a_j)\ge\lceil a_j Z/U\rceil=a_j Z/U$ (integer, as $U\mid a_j$ at resonant
+lengths) and $P_r(a_j)\le a_j Z/U$, equality is forced:
+$P_r(a_j)=a_j Z/U$.  Therefore
+
+```math
+W_{a_j} = \lambda^{a_j/u}\cdot3^{u-1} = \beta_j W_0
+```
+
+exactly.  Zero-return weights are geometric with no corridor deviation.
+
+At any position $t_0$ with $H_{t_0}\ge2$, the maximum-root bound gives
+
+```math
+P_r(t_0)\le\left\lfloor\frac{t_0Z}{U}\right\rfloor
+```
+
+and therefore
+
+```math
+W_{t_0}\le
+2^{t_0+\lfloor t_0Z/U\rfloor}3^{u-1-t_0}.
+```
+
+For nonresonant $t_0$, this upper bound is strictly below
+$\lambda^{t_0/u}W_0$; for resonant $t_0$ it equals
+$\lambda^{t_0/u}W_0$ exactly when the r-corridor returns to the maximum level.
+The surplus condition $H_{t_0}\ge2$ forces
+$P_q(t_0)\ge P_r(t_0)+2$.  The actual weight can be above or below a given
+zero-return weight depending on the relative positions and on where
+$P_r(t_0)$ sits below its envelope.
+
+**Key consequence.**  The loss at a zero return $a_j$ is exactly
+$W_{a_j}=\beta_j W_0$.  The gain at a surplus position $t_0$ is
+$W_{t_0}(2^{H_{t_0}}-2)$.  For the gain to exceed the loss:
+
+```math
+W_{t_0}(2^{H_{t_0}}-2) > \beta_j W_0
+\quad\Longleftrightarrow\quad
+P_r(t_0)+t_0+\log_2(2^{H_{t_0}}-2)
+>
+a_j\left(1+\frac{Z}{U}\right).
+```
+
+For $t_0>a_j$ and r-corridor near the mechanical floor ($P_r(t_0)\approx
+t_0 Z/U$ from below): $W_{t_0}\approx\lambda^{t_0/u}W_0>\lambda^{a_j/u}W_0
+=W_{a_j}$, so the gain exceeds the loss for any $H_{t_0}\ge2$.  For
+$t_0=a_j$ this is a zero return, not a surplus position.
+
+For $t_0<a_j$ (surplus before the zero return): $\lambda^{t_0/u}<
+\lambda^{a_j/u}$, so $W_{t_0}\le W_{a_j}$ and a single surplus term
+may not dominate.  In this case the loss can only be covered globally
+by multiple surplus terms.
+
+This asymmetry is consistent with the observation that near-worst profiles
+have the surplus term AFTER the last zero return (the single recovery
+interval in the zero-chain data).  The below-threshold intervals appear
+BEFORE or between zero returns, and the single above-threshold recovery
+appears at the end.
+
+**Open implication.**  A formal proof might proceed: in the plateau-optimized
+bad-profile assumption, the only surplus must appear before zero returns
+(since after the last zero return the r-weight grows geometrically and a
+single term with $H_t\ge2$ would suffice).  Plateau optimization then forces
+a structural contradiction: the surplus before a zero return must create
+a zero return at its "reflection" position (via the antisymmetry or
+corridor-overlap mechanism), making the assumed $\ell$ value impossible.
+
+## Single-Interval Surplus and Last-Interval Dominance
+
+Suppose a nonbalanced necklace has all but the last interval tight.  The tight
+intervals have $\delta_s^{(j)}=1$ for all interior $s$, giving $n_j=0$ for
+$j=0,\ldots,\ell-2$.  By the zero-return structural lemma, if the last
+interval were also tight ($n_{\ell-1}=0$), then $g$ would be balanced.
+Hence for nonbalanced $g$ the last interval must be non-tight: some
+$\delta_s^{(\ell-1)}\ge2$.  The surplus gap inequality reduces to
+
+```math
+\beta_{\ell-1}n_{\ell-1}>\sum_{j=1}^{\ell-2}\beta_j.
+```
+
+Since $\beta_j<\beta_{\ell-1}$ for all $j<\ell-1$ (as $\lambda>1$ and
+$a_j<a_{\ell-1}$), the right side satisfies
+
+```math
+\sum_{j=1}^{\ell-2}\beta_j<(\ell-2)\beta_{\ell-1},
+```
+
+so the condition simplifies to $n_{\ell-1}>\ell-2$.  The minimum non-tight
+contribution is $m_{L_{\ell-1},M_{\ell-1}}$.  The condition $m_{L,M}>\ell-2$
+holds whenever the last interval is long enough (large $L$, large $M$), since
+$m_{L,M}$ grows with $L$.
+
+**When does this fail?**  The condition can fail for short last intervals with
+many preceding zero returns, specifically when $m_{L_{\ell-1},M_{\ell-1}}\le
+\ell-2$.  The document's minimizer table gives $m\approx 8/9$ for $(L,M)=(3,3)$,
+so for $\ell-2\ge1$ (two or more zero returns before the last interval) this
+minimum is already insufficient.  However: if all preceding intervals are
+tight, the total $\ell-1$ zero returns must come from resonant lengths
+$a_j=m_jU$ with BOTH centered-walk extremes returning simultaneously.  For
+all preceding intervals tight, the non-resonant Christoffel constraints force
+each block of $U$ positions to be mechanically determined.  The forced
+mechanical structure makes the LAST interval contain ALL the internal
+nonbalance of the necklace, so $n_{\ell-1}$ is not at its global minimum
+$m_{L_{\ell-1},M_{\ell-1}}$ but at a value determined by how much imbalance
+is concentrated there.
+
+**Conservation bound.**  The total imbalance is fixed by the gap sequence.  If
+$\ell-1$ intervals carry zero surplus, the entire imbalance surplus is in the
+last interval.  Formally: for a necklace with tight mechanical flanks, the
+last-interval corridor prefix sums are constrained by the boundary conditions
+(zero returns) and the mechanical flanks to deviate from the mechanical floor
+by an amount determined by the global imbalance.  This deviation gives a lower
+bound on $n_{\ell-1}$ that grows with the number of preceding zero returns
+$\ell-1$.  Whether this conservation-forced lower bound always exceeds $\ell-2$
+is the final quantitative question for the single-surplus case.
+
+The all-tight-flanks scenario is the EXTREMAL case; any mixture of non-tight
+intervals in the flanks only adds more surplus and makes the inequality
+easier to satisfy.  The genuine crux is thus the single non-tight last
+interval case with maximum mechanical constraint on all preceding intervals.
+
+## Conservation Bound Obstruction for Large $\ell$
+
+The conservation bound argument in the single-surplus case encounters a
+quantitative obstruction for large $\ell$.  In the maximum-zero-return case
+($\ell - 1 = d - 1$, zero returns at $a_j = jU$), every interval has
+$(L_j, M_j) = (U, Z)$.  The minimum non-tight contribution for an interval
+of this type is $m_{U,Z}$, which is bounded above by $8/9$ from the one-defect
+minimizer table (e.g., $(L,M) = (3,2)$ gives $m=8/9$).  For $\ell - 1 \ge 2$
+(i.e., $d \ge 3$) this minimum is already below $\ell - 2 \ge 1$, so the
+conservation argument — which needs $n_{\ell-1} > \ell - 2$ — cannot be
+closed by appealing to the interval minimum alone.
+
+**What the tight-flank structure does not control**: the r-corridor of the
+last interval is NOT forced by the tight preceding intervals.  The tight
+conditions constrain $g_{q+i}$ vs $g_{r+i}$ only at the ±1 positions at
+interval endpoints; the interior of the last interval is free.  So
+$R_s^{(\ell-1)}$ (the r-corridor prefix sum in the last interval) can be as
+small as 0, and the one-defect minimizer $m_{U,Z}$ may be genuinely
+achievable.
+
+**Potential rescue via extremal pair shift**: Introducing a non-tight last
+interval modifies the gap sequence, which changes the centered walk $S$.  The
+new extremal pair $(q', r')$ may differ from the assumed $(q, r)$.  If the
+tight-flank + non-tight-last configuration always forces a shift in the
+extremal pair such that the new pair no longer has the full $\ell-1$ preceding
+zero returns, then the assumed single-surplus configuration is self-defeating:
+fixing $(q,r)$ and assuming all flanks tight forces the extremal pair to be
+invalid after modification.  This direction requires checking whether the
+last-interval surplus, while not increasing $n_{\ell-1}$ enough by itself,
+necessarily creates a surplus somewhere in the preceding structure when the
+correct extremal pair is used.
+
+**Summary**: The simple conservation bound (tight flanks concentrate all
+nonbalance into $n_{\ell-1}$, which must then exceed $\ell-2$) fails
+quantitatively for $\ell \ge 3$ when the minimum interval contribution
+$m_{U,Z} < \ell - 2$.  The remaining gap is whether tight-flank configurations
+with many zero returns are consistent with the assumed extremal pair for
+nonbalanced necklaces, or whether extremal pair shift always distributes the
+surplus across multiple intervals and avoids the single-surplus scenario at
+high $\ell$.
+
+## Total Area and Weight Asymmetry in the Last Interval
+
+A complementary approach uses the TOTAL AREA $V = \sum_{t=1}^{u-1} H_t$,
+which factors cleanly in the single-surplus case.
+
+For tight preceding intervals ($H_t = 1$ for $t \in (a_j, a_{j+1})$, $j <
+\ell-1$), the area contributed by the tight portion is
+$\sum_{j=0}^{\ell-2}(L_j-1) = a_{\ell-1} - (\ell-1)$.  The last interval
+contributes $V_{\text{last}} = \sum_{t=a_{\ell-1}+1}^{u-1} H_t$.  For
+all-tight last interval: $V_{\text{last}}^{\text{tight}} = L_{\ell-1}-1$.
+For non-tight (nonbalanced): $V_{\text{last}} = (L_{\ell-1}-1) + E$ where
+$E = \sum_{t : H_t \ge 2}(H_t-1) \ge 1$ is the excess area above 1.
+
+The key weight asymmetry: $n_{\ell-1}$ is NOT simply proportional to $E$.
+The weight $W_t/W_{a_{\ell-1}} = (2/3)^{t-a_{\ell-1}} \cdot 2^{R_t-R_{a_{\ell-1}}}$
+DECREASES with $t$ in the absence of r-corridor growth, and the term
+$2^{H_t}-2$ is superlinear in $H_t$.  A single position with $H_t = k$ gives
+$(2^k-2)$ contribution, growing faster than $k-1$.
+
+This superlinearity is favorable: if the excess area $E$ is concentrated at
+one high-$H$ position rather than spread at height 2, the contribution to
+$n_{\ell-1}$ is larger for the same excess.  Specifically, a single
+position with $H_t = k$ gives $2^k - 2 \ge 2(k-1)$ for $k \ge 2$.  So if
+the conservation forces $E \ge \ell-1$ (total excess area at least $\ell-1$),
+then the nonlinear factor is large enough in unweighted terms.  To turn this
+into a proof for $n_{\ell-1}$ one still needs a valid lower bound on the
+normalized weights
+
+```math
+\left(\frac23\right)^s2^{R_s}.
+```
+
+Those weights can be substantially below `1` when the surplus sits late in an
+interval with little r-corridor growth, so the area argument is not currently a
+proof.
+
+**The missing link**: Does the tight-flank structure force $E \ge \ell-1$?
+This would require showing that the concentrated imbalance of a nonbalanced
+necklace with $\ell-1$ tight preceding zero returns stores at least $\ell-1$
+units of excess area in the last interval.  Intuitively: each preceding zero
+return "costs" one unit of imbalance that must be repaid in the last interval.
+But formalizing this requires a direct connection between the zero-return count
+and the necklace imbalance, which is the remaining open quantitative step.
+
+## Integer Closure Obstruction for Tight-Flank Configurations
+
+A direct search for tight-flank single-surplus examples with integer gaps
+exposes an additional obstruction beyond the area bound.
+
+**Setup**: fix a row $(u, z)$ with $d = \gcd(u,z) \ge 3$ and seek a nonbalanced
+integer necklace $g$ with $\ell - 1 = 2$ interior zero returns at $a_1 = U$
+and $a_2 = 2U$, with the first two intervals tight ($H_t = 1$ for $t$ in the
+interior of intervals 0 and 1) and the last interval non-tight.
+
+The tight structure fixes the gap difference sequence $h$ in the first two
+intervals: $h_{a_j} = 1$, $h_{a_{j+1}-1} = -1$, and $h_i = 0$ for interior
+$i \in (a_j, a_{j+1}-1)$.  For the last interval: $\sum_{i=a_2}^{u-1}h_i = 0$
+with $H_t \ge 1$ in the interior and at least one $H_t \ge 2$.
+
+**Cyclic closure constraint**: $g$ is a cyclic sequence of non-negative
+integers summing to $z$.  With $q = \arg\min S$ and $r = \arg\max S$, the
+tight conditions translate to specific equalities $g_{q+i} = g_{r+i} \pm 1$
+or $g_{q+i} = g_{r+i}$ at each position.  The cyclic constraint
+$g_{q+u} = g_q$ (necklace closure) then links all values via a chain of
+the forced equalities.  The chain must close modulo the integer constraint.
+
+**Observed obstruction in small examples**: for $(u,z) = (6,4)$ (so $d=2,
+U=3, Z=2$, $\ell-1=1$ maximum), attempts to construct a nonbalanced integer
+necklace with a tight first interval and a non-tight second interval
+(reaching $H_t = 2$) all yield fractional gap sums.  Concretely: the cyclic
+closure gives $6g_0 = z + \text{const}$, and the tight-flank $h$-values fix
+the const to a non-multiple of the number of terms.  The integer constraint
+is violated.
+
+For $(u=9, z=6)$ ($d=3, U=3, Z=2$, $\ell-1=2$ maximum zero returns): a
+similar attempt to place tight first two intervals and a non-tight third
+interval leads to $9g_0 = z + k$ for some integer $k$ determined by the
+$h$-values in the last interval.  For the non-tight option giving $H$ height
+2 once (option $h_6=1, h_7=1, h_8=-2$), the closure gives $9g_0 = z+2$, so
+$g_0 = (z+2)/9$.  For $z=6$: $g_0 = 8/9$.  Non-integer.  For option
+$h_6=2, h_7=-1, h_8=-1$: closure gives $9g_0 = z+1$, $g_0 = 7/9$.
+Non-integer.
+
+**Pattern**: the tight-flank $h$-structure, combined with cyclic closure,
+forces the leading gap $g_{q}$ to satisfy $u \cdot g_q = z + C$ where $C$
+is determined by the total signed area of the $h$-sequence.  For integer
+$g_q$: need $u \mid (z+C)$.  The tight intervals contribute a fixed $C_{\text{tight}}$
+determined by $\ell-1$ and the interval lengths.  The last interval's
+$h$-values must adjust $C$ to make $z + C$ a multiple of $u$.
+
+For the minimum-height surplus (one position at $H_t = 2$): the last
+interval contributes a specific $C_{\text{last}}$ that, combined with
+$C_{\text{tight}}$, typically does not hit a multiple of $u$ for the small
+rows tested.
+
+**Implication**: the integer-gap constraint may generically exclude
+tight-flank single-surplus configurations, not because the surplus gap
+inequality fails, but because such necklaces with integer gaps simply do
+not exist.  This would reduce the proof to: showing that nonbalanced integer
+necklaces must have at least one non-tight preceding interval, which then
+contributes additional surplus to the left side of the inequality.
+
+**Open**: verify whether the integer obstruction holds generally, or only
+for specific $(u,z)$ values.  The closure condition $u \mid (z + C)$ has a
+modular character: it might fail for infinitely many rows but hold for the
+specific rows where long zero-return chains are relevant.  A systematic
+check across all rows with $d \ge 3$ would clarify whether tight-flank
+configurations exist for nonbalanced integer necklaces, or whether they are
+always obstructed.
+
+## Exact Zero-Chain Shape Probe
+
+The integer-closure obstruction above is too broad as stated.  A focused exact
+probe in `working_data/rho_zero_chain_probe.py` classifies the optimized
+centered-walk extremal pair by the zero-return excursion shape:
+
+- `zero_free`: no interior zero return;
+- `single_last`: exactly one non-tight zero-return interval, and it is the last
+  interval in the normalized tail order;
+- `multi`: at least two non-tight zero-return intervals.
+
+For the exact rows
+
+```text
+(u,z)=(6,6),(8,6),(10,8),(10,10),(12,8),(15,9),
+```
+
+the optimized profiles had no `single_first` or `single_middle` cases.  Every
+single non-tight zero-return profile was `single_last`.  This supports the
+tail-window direction: plateau optimization appears to push a lone recovery
+surplus to the final interval.
+
+However, `single_last` profiles do exist with integer gaps, so integer closure
+does not generally exclude them.  Examples in row $(u,z)=(10,10)$ include
+
+```text
+g=(0,1,1,1,1,2,0,1,1,2),
+H-intervals = 111;21112,
+```
+
+and
+
+```text
+g=(0,1,1,1,1,2,0,2,0,2),
+H-intervals = 1;1;21212.
+```
+
+Thus the integer-closure idea should be narrowed: it may exclude some
+maximal-zero-return or minimum-height model configurations, but it cannot be
+used as a general obstruction to tight-flank single-surplus chains.
+
+The more important observation is that the smallest margins in the checked
+zero-return rows usually occur in `multi` profiles, not `single_last` profiles:
+
+```text
+row (6,6):   single_last min margin 1168,   multi min margin 724
+row (10,10): single_last min margin 282880, multi min margin 161044
+row (12,8):  single_last min margin 333792, multi min margin 256032
+row (15,9):  single_last min margin 21730560, multi min margin 20673672
+```
+
+Rows $(8,6)$ and $(10,8)$ had no optimized `single_last` zero-return profiles;
+their zero-return cases were `multi`.
+
+This reorients the next proof target.  The single-surplus analysis is useful
+for explaining why a lone recovery interval is benign under plateau
+optimization, but the genuine sharp regime is the repeated multi-excursion
+chain.  The canonical examples are the alternating patterns
+
+```text
+(0,2,0,2,\ldots,0,2),
+```
+
+whose $H$-intervals are all `2`.  These have many zero returns and many equal
+small surplus intervals.  A proof should therefore focus on weighted
+positivity for repeated low-height excursions, with `single_last` treated as a
+controlled side case rather than the central obstruction.
+
+Grouping optimized `multi` profiles by their $H$-interval signatures reinforces
+the repeated-block picture.  The lowest-margin multi signatures in exact rows
+were:
+
+```text
+(6,6):   2;2;2
+(8,6):   212;212
+(10,8):  2112;2112
+(10,10): 2;2;2;2;2
+(12,8):  11211;11211
+(15,9):  1211;122111221, then 1221;1221;1221
+```
+
+So the next viable theoretical target is not arbitrary multi-excursion
+control.  It is a period-lift / repeated-block inequality: if a primitive
+excursion block has positive surplus margin, then its repeated lift should
+retain enough margin to pay the additional resonant zero-return losses.  This
+is exactly where the normalized product recurrence suggested by reviewers may
+be cleaner than the raw $W_t$ sum.
+
+## Exact Period-Lift Formula
+
+The repeated-block target has an exact normalized form.  Define
+
+```math
+a_i(g)=\frac{A_i(g)}{3^{u-1}}
+=
+\sum_{t=1}^{u-1}\left(\frac23\right)^t2^{P_i(t)}.
+```
+
+If $g=h^d$ is a $d$-fold repetition of a primitive block $h$ of length $U$ and
+zero sum $Z$, set
+
+```math
+\lambda_0=\frac{2^{U+Z}}{3^U},
+\qquad
+G=1+\lambda_0+\cdots+\lambda_0^{d-1}.
+```
+
+Then for corresponding roots inside the repeated block,
+
+```math
+a_i(g)=G\,a_i(h)+(G-1).
+```
+
+Indeed, the terms with length $kU+s$ factor as $\lambda_0^k$ times the
+within-block contribution for $1\le s<U$, while the resonant block-boundary
+terms contribute $\lambda_0+\cdots+\lambda_0^{d-1}=G-1$.
+
+Consequently,
+
+```math
+a_q(g)-2a_r(g)
+=
+G\left(a_q(h)-2a_r(h)\right)-(G-1).
+```
+
+A repeated block therefore preserves the local-ladder slack whenever
+
+```math
+a_q(h)-2a_r(h)>\frac{G-1}{G}.
+```
+
+This is a sharper statement than "primitive strict surplus lifts": the lift
+penalty $(G-1)/G$ approaches `1` as the number of repetitions or the block
+multiplier grows.
+
+Exact checks on the hard repeated examples support this formulation:
+
+```text
+h=(0,2), d=5:
+  (G-1)/G = 134800/141361 ~= 0.954
+  best block a_q-2a_r = 4/3
+  lifted normalized margin ~= 8.182
+
+h=(0,1,1,0,2), d=2:
+  (G-1)/G = 512/755 ~= 0.678
+  best block a_q-2a_r = 236/81
+  lifted normalized margin ~= 6.945
+
+h=(0,0,1,1,1), d=3:
+  (G-1)/G = 127744/186793 ~= 0.684
+  best block a_q-2a_r = 56/27
+  lifted normalized margin ~= 4.398
+```
+
+This lemma closes the exact periodic multi-excursion families once the
+primitive block has enough normalized slack.  It does not by itself close
+near-periodic chains such as the lowest row $(15,9)$ multi example
+`1211;122111221`, but it isolates the periodic core and gives a likely
+perturbative route: prove the periodic lift, then control near-periodic
+defects as bounded deformations of the periodic core.
+
+## Positive-Block Slack Target
+
+The period-lift formula reduces exact repeated chains to a primitive block
+inequality.  Since
+
+```math
+0 < \frac{G-1}{G} < 1
+```
+
+whenever the block multiplier $\lambda_0>1$, it would be enough to prove the
+stronger primitive statement
+
+```math
+a_q(h)-2a_r(h)>1
+```
+
+for every nonbalanced positive-multiplier primitive block, with $q,r$ chosen
+by the same plateau optimization used in the local-ladder proof.
+
+A targeted exact scan using `optimized_normalized_slack` in
+`working_data/rho_zero_chain_probe.py` found no counterexample in 83
+positive-multiplier rows with manageable exact enumeration.  The smallest
+observed primitive slacks were:
+
+```text
+(u,z)=(6,4):   32/27    ~= 1.185185, gaps (0,1,0,1,1,1)
+(u,z)=(10,6):  256/243  ~= 1.053498, gaps (0,1,0,1,0,1,1,0,1,1)
+(u,z)=(15,9):  65536/59049 ~= 1.109858,
+                gaps (0,1,0,1,0,1,1,0,1,0,1,1,0,1,1)
+```
+
+The row $(15,9)$ case is especially useful as a boundary model: it is a
+low-height almost-mechanical chain, but it still clears the lift threshold
+by a visible exact amount.  If the primitive slack target is true, then all
+exact repeated positive blocks are closed immediately by the period-lift
+identity.
+
+The near-periodic perturbation picture needs one correction.  A single
+adjacent transfer near the repeated core $(0,0,1,1,1)^3$ can lower the
+normalized margin slightly:
+
+```text
+periodic core (0,0,1,1,1)^3:
+  normalized margin = 7011320/1594323 ~= 4.397679,
+  signature 1221;1221;1221
+
+one-transfer defect:
+  gaps (0,0,1,1,0,1,0,1,1,1,0,0,1,1,1),
+  normalized margin = 6891224/1594323 ~= 4.322351,
+  signature 1211;122111221
+```
+
+So the perturbative lemma should not claim every defect increases margin.
+The viable version is a boundary-defect recovery statement: permitted
+near-periodic defects may shift surplus between adjacent excursions and can
+lower the periodic-core margin, but the loss is bounded by the larger recovery
+interval they create.  This matches the exact interval decomposition, where
+the defect example has one small first excess and one large recovery excess
+rather than three equal periodic excesses.
+
+The hard case is therefore now split into three cleaner subtargets:
+
+1. **Primitive positive-block slack.**  Prove $a_q(h)-2a_r(h)>1$ for every
+   nonbalanced positive-multiplier primitive block.
+2. **Exact period lifts.**  Use the identity above to close repeated
+   multi-excursion chains.
+3. **Near-periodic recovery.**  Bound defect losses by the recovery interval
+   forced elsewhere in the zero-return chain.
+
+The primitive target also has a very concrete zero-free face.  If the
+optimized height profile
+
+```math
+H_t=P_q(t)-P_r(t)
+```
+
+has no interior zero return, then $H_t\ge 1$ for $1\le t<u$ and
+
+```math
+a_q-2a_r
+=
+\sum_{t=1}^{u-1}
+\left(\frac23\right)^t2^{P_r(t)}
+\left(2^{H_t}-2\right).
+```
+
+Thus every $H_t=1$ term vanishes and every $H_t\ge 2$ term is positive.
+The smallest primitive slacks found so far are exactly the one-surplus cases:
+
+```text
+g=(0,1,0,1,1,1):
+  H=11211, surplus at t=3, P_r(t)=1,
+  contribution = 2 * (2/3)^3 * 2 = 32/27.
+
+g=(0,1,0,1,0,1,1,0,1,1):
+  H=111121111, surplus at t=5, P_r(t)=2,
+  contribution = 2 * (2/3)^5 * 4 = 256/243.
+
+g=(0,1,0,1,0,1,1,0,1,0,1,1,0,1,1):
+  H=11111111121111, surplus at t=10, P_r(t)=5,
+  contribution = 2 * (2/3)^10 * 32 = 65536/59049.
+```
+
+So the zero-free part of the primitive-block lemma reduces to a weighted
+first-surplus lower bound.  In the sharp one-surplus case, the needed
+inequality is simply
+
+```math
+2\left(\frac23\right)^t2^{P_r(t)}>1.
+```
+
+This is now a discrete first-passage statement about the centered walk from
+the maximum root $r$ to the minimum root $q$: positive multiplier and
+nonbalanced closure must force the first height surplus to occur with enough
+accumulated zero weight.  This looks substantially easier than the original
+zero-chain formulation and should be attacked separately from the
+near-periodic recovery case.
+
+## Zero-Free One-Surplus Reduction
+
+The first-surplus statement above was still too strong in general: there are
+zero-free profiles whose first surplus contribution is only $8/9$ or $64/81$.
+Those are not near the boundary, because they necessarily have other surplus
+terms later.  The near-boundary zero-free profiles are instead the
+one-surplus profiles.
+
+In the one-surplus case, the height profile has $H_s=2$ at a single time $s$
+and $H_t=1$ for all other interior times.  The exact scans show the following
+rigid pattern whenever this is the sharp $H_s=2$ case:
+
+```math
+P_r(s)+1=\frac{s z}{u}.
+```
+
+Equivalently, the lone surplus time is resonant for the row slope $z/u$.  Then
+the entire zero-free slack is one term:
+
+```math
+a_q-2a_r
+=
+2\left(\frac23\right)^s2^{P_r(s)}
+=
+\left(\frac{2^{1+z/u}}{3}\right)^s.
+```
+
+The positive-multiplier condition for the primitive block is exactly
+
+```math
+\frac{2^{1+z/u}}{3}>1.
+```
+
+So the one-surplus zero-free branch closes once the resonance identity
+$P_r(s)+1=sz/u$ is proved.
+
+The exact one-surplus checks support this strongly.  In all checked
+positive-multiplier one-surplus profiles with $H_s=2$, the identity held
+exactly.  The smallest examples were:
+
+```text
+(u,z)=(10,6), s=5, P_r(s)=2:
+  slack = (2^(1+6/10)/3)^5 = 256/243.
+
+(u,z)=(6,4), s=3, P_r(s)=1:
+  slack = (2^(1+4/6)/3)^3 = 32/27.
+
+(u,z)=(9,6), s=6, P_r(s)=3:
+  slack = (2^(1+6/9)/3)^6 = 1024/729.
+```
+
+The apparent exceptions in the scan all had a single surplus height $H_s>2$,
+mostly very short rows such as $u=2$; their single term is already much larger
+than one and is harmless.
+
+This gives a sharper proof path for the zero-free branch:
+
+1. If the zero-free profile has exactly one surplus and that surplus has
+   height $2$, prove the resonance identity above; positivity then follows
+   immediately.
+2. If the one surplus has height $>2$, the single contribution is already
+   large.  This can be handled by the same min/max prefix inequalities with
+   extra height to spare.
+3. If the zero-free profile has at least two surplus times, the first surplus
+   contribution can be below one, but the combined surplus terms appear to
+   have a comfortable lower bound.  The smallest checked total in this class
+   was $56/27$, from $H=1221$.
+
+The remaining zero-free technical point is therefore no longer the original
+weighted sum.  It is the combinatorial rigidity of a positive zero-free bridge
+with exactly one height surplus: why must that surplus sit at a resonant time
+and satisfy $P_r(s)+1=sz/u$?
+
+There is a plausible direct proof.  Rotate so $r=0$ and write
+$m=q-r\pmod u$.  Put
+
+```math
+d_i=g_{i+m}-g_i,
+\qquad
+H_t=\sum_{i=0}^{t-1}d_i.
+```
+
+In the one-surplus $H_s=2$ case, away from endpoint degeneracies the height
+path has $H_t=1$ except at $s$, so the difference sequence is
+
+```math
+d_0=1,\qquad d_{s-1}=1,\qquad d_s=-1,\qquad d_{u-1}=-1,
+```
+
+with all other $d_i=0$.  More invariantly, including endpoint overlaps, this
+is
+
+```math
+d_i=\mathbf{1}_{i=0}-\mathbf{1}_{i=u-1}
+    +\mathbf{1}_{i=s-1}-\mathbf{1}_{i=s}.
+```
+
+Since $d_i=g_{i+m}-g_i$ is a coboundary for the cyclic shift by $m$, its sum
+on every shift orbit must be zero.  If $c=\gcd(u,m)$, the shift orbits are
+residue classes modulo $c$.  The two positive atoms are in residues $0$ and
+$s-1$, while the two negative atoms are in residues $s$ and $-1$.
+Orbit-balance forces $s\equiv0\pmod c$.
+
+The same coboundary identity, weighted by the cyclic index, gives
+
+```math
+\sum_i i\,d_i \equiv -m z \pmod u.
+```
+
+For the one-surplus atom pattern the left side is congruent to $0$ modulo
+$u$, hence $m z\equiv0\pmod u$.  Writing $u=c u'$ and $m=c m'$ with
+$\gcd(m',u')=1$, this gives $u'\mid z$.  Since $c\mid s$, it follows that
+
+```math
+\frac{s z}{u}\in\mathbb{Z}.
+```
+
+Now let
+
+```math
+D_s=uP_r(s)-s z.
+```
+
+The maximum-root condition gives $D_s\le0$, while the minimum-root condition
+at $q$ and $H_s=2$ gives $D_s+2u\ge0$.  Since $sz/u$ is integral,
+$D_s/u$ is an integer, so only
+
+```math
+D_s\in\{0,-u,-2u\}
+```
+
+is possible.  The desired resonance identity is exactly the middle case
+$D_s=-u$.
+
+The stronger experimental fact is that $D_s=-u$ holds for all checked
+extremal one-surplus $H_s=2$ pairs, not merely for the plateau-optimized pair.
+So the endpoint alternatives are likely excluded by the coboundary equation
+itself.  The likely argument is:
+
+- solve $g_{i+m}-g_i=d_i$ on each residue class modulo $c=\gcd(u,m)$;
+- orbit-balance gives $c\mid s$ and $u/c\mid z$ as above;
+- the interval $[0,s)$ contains the same number of sites in each shift orbit,
+  so the free orbit constants contribute exactly $(s/u)z$ to $P_r(s)$;
+- the sparse particular solution for the atom pattern contributes exactly
+  `-1` on that interval.
+
+This would give directly
+
+```math
+P_r(s)=\frac{s z}{u}-1,
+```
+
+and hence $D_s=-u$, closing the one-surplus zero-free case without any
+plateau comparison.  Endpoint variants such as $s=u-1$, where the atom pattern
+has a `-2` endpoint instead of two separate negative atoms, should be checked
+in the same coboundary calculation but appear to obey the same identity.
+
+This calculation can be made precise as a standalone coboundary lemma.
+
+**Sparse coboundary interval lemma.**  Let $u\ge2$, $1\le s<u$, and
+$1\le m<u$.  Let
+
+```math
+d_i=\mathbf{1}_{i=0}-\mathbf{1}_{i=u-1}
+    +\mathbf{1}_{i=s-1}-\mathbf{1}_{i=s}
+```
+
+on $\mathbb{Z}/u\mathbb{Z}$.  If an integer vector $g$ satisfies
+
+```math
+g_{i+m}-g_i=d_i
+```
+
+for every $i$, then
+
+```math
+\sum_{i=0}^{s-1}g_i
+=
+\frac{s}{u}\sum_{i=0}^{u-1}g_i-1.
+```
+
+Proof sketch.  Put $c=\gcd(u,m)$.  Existence of $g$ implies that $d$ sums to
+zero on every shift orbit, hence $c\mid s$.  Therefore the interval
+$[0,s)$ contains exactly $s/c$ sites from each of the $c$ orbits.  Adding a
+constant on any orbit changes the interval sum by the same fraction $s/u$ of
+the total sum, so the displayed difference is independent of orbit constants.
+It remains to check one particular solution.  Set one site of each orbit to
+zero and define the remaining values recursively by $g_{i+m}-g_i=d_i$.
+Telescoping the four atoms in $d$ over the $c$ orbits gives interval excess
+`-1`.  This proves the identity; an exhaustive symbolic check of this
+telescoping for all $(u,m,s)$ with orbit-balanced $d$ found no exceptions.
+
+Applying the lemma with $r=0$ gives
+
+```math
+P_r(s)=\frac{s z}{u}-1,
+```
+
+which proves the resonance identity and closes the one-surplus zero-free
+$H_s=2$ branch.
+
+The one-surplus $H_s>2$ branch appears to be only a short-row degeneracy in
+the optimized positive-multiplier data.  In the checked exact rows, it occurs
+only for $u=2$; the smallest contribution is already
+
+```math
+\left(\frac23\right)(2^3-2)=4.
+```
+
+Thus it is far from the threshold.  For the proof, this case can be separated
+early: if the single surplus has height at least $3$, the extra factor
+$2^{H_s}-2$ supplies enough margin under the same min/max prefix inequalities;
+the exact $u=2$ classification may be the cleanest way to dispose of the
+only optimized examples.
+
+## Zero-Free Multi-Surplus Reduction
+
+The remaining zero-free profiles have at least two surplus times.  Exact
+enumeration suggests that this branch is also comfortably away from the unit
+threshold.  In checked positive-multiplier rows:
+
+- every multi-surplus zero-free profile had at least one individual surplus
+  term greater than `1`;
+- even the first two surplus terms, in time order, had sum greater than `1`;
+- the smallest first-two-surplus sum was $40/27$.
+
+The smallest total multi-surplus zero-free slacks were:
+
+```text
+H=1221, row (u,z)=(5,3):
+  terms 8/9 + 32/27 = 56/27.
+
+H=22, row (u,z)=(3,2):
+  terms 4/3 + 8/9 = 20/9.
+
+H=1121211, row (u,z)=(8,5):
+  terms 32/27 + 256/243 = 544/243.
+```
+
+The first-two-surplus lower bound is the clean target:
+
+```math
+T_{a_1}+T_{a_2}>1,
+\qquad
+T_t=\left(\frac23\right)^t2^{P_r(t)}(2^{H_t}-2),
+```
+
+where $a_1<a_2$ are the first two times with $H_t\ge2$.  If proved, it closes
+the entire zero-free multi-surplus branch without needing to understand the
+later tail.
+
+This appears to be another finite first-passage statement.  Before $a_1$,
+the height path is exactly $H_t=1$.  If $T_{a_1}$ is small, then the first
+surplus occurs early with low accumulated zero weight; but the path must stay
+above zero and return to one after that surplus, forcing a second surplus soon
+enough, with enough weight, to push $T_{a_1}+T_{a_2}$ above one.  The worst
+observed local pattern is consecutive low surpluses with terms
+
+```math
+\frac89+\frac{16}{27}=\frac{40}{27}.
+```
+
+So the zero-free proof is now reduced to two local combinatorial estimates:
+
+1. one-surplus resonance via the sparse coboundary lemma;
+2. first-two-surplus lower bound for multi-surplus paths.
+
+An independent review in `tmp/rho-ladder-review-2026-05-27.md` suggested a
+possible shortcut: perhaps the minimum primitive slack in a positive row is
+exactly the block multiplier
+
+```math
+\lambda=\frac{2^{u+z}}{3^u}.
+```
+
+Exact checks show this is not correct as stated.  For example:
+
+```text
+row (u,z)=(5,3):
+  lambda = 256/243,
+  minimum optimized slack = 56/27.
+
+row (u,z)=(10,6):
+  lambda = 65536/59049,
+  minimum optimized slack = 256/243.
+
+row (u,z)=(6,4):
+  lambda = 1024/729,
+  minimum optimized slack = 32/27.
+```
+
+So the multiplier conjecture does not shorten the proof directly.  The useful
+takeaway from the review is instead qualitative: the near-boundary rows are
+Beatty/Christoffel-like and the zero-free one-surplus cases are the sharp
+primitive obstruction.
+
+A larger random stress test of the multi-surplus formulation also supports the
+cleaner target above.  Across 14,973 zero-free multi-surplus samples in larger
+positive rows, no profile had all surplus terms at or below `1`.  The smallest
+observed maximum individual surplus term was
+
+```math
+\frac{1024}{729}>1.
+```
+
+Thus the multi-surplus branch may admit the still simpler estimate:
+
+> If a zero-free profile has at least two surplus times, then some surplus
+> term $T_t$ is already greater than `1`.
+
+This would close the multi-surplus case immediately and is stronger than the
+first-two-surplus sum bound.  The first-two bound remains a backup because it
+has a visible local minimum $40/27$ and may be easier to prove by a
+first-passage argument.
+
+The data has an even cleaner formulation.  Since
+
+```math
+2^{H_t}-2\ge 2^{H_t-1}\qquad(H_t\ge2),
+```
+
+a surplus term is greater than `1` whenever
+
+```math
+P_r(t)+H_t-1\ge \frac{t z}{u}.
+```
+
+Using $H_t=P_q(t)-P_r(t)$, this is simply
+
+```math
+P_q(t)-1\ge \frac{t z}{u}.
+```
+
+Therefore the zero-free branch would be closed by the following **heavy
+surplus lemma**:
+
+> If $H_t>0$ for all $1\le t<u$ and $H$ has at least one surplus time
+> $H_t\ge2$, then some surplus time satisfies
+> $P_q(t)-1\ge tz/u$.
+
+Indeed, at such a time,
+
+```math
+T_t
+=
+\left(\frac23\right)^t2^{P_r(t)}(2^{H_t}-2)
+\ge
+\left(\frac23\right)^t2^{P_q(t)-1}
+\ge
+\left(\frac{2^{1+z/u}}{3}\right)^t
+>1.
+```
+
+An exact scan of 80,720 zero-free surplus profiles found no counterexample to
+this heavy-surplus lemma.  The one-surplus $H_s=2$ case proves it with
+equality by the sparse coboundary identity above:
+
+```math
+P_q(s)-1=P_r(s)+1=\frac{s z}{u}.
+```
+
+So the zero-free proof can now be phrased as one combinatorial statement:
+some surplus of the positive bridge must be heavy in the $q$-prefix sense.  The
+one-surplus case is essentially proved by coboundary rigidity; the remaining
+multi-surplus case is to show that if several surplus heights occur, at least
+one of their $q$-prefixes reaches this same heavy threshold.
+
+The heavy-surplus lemma has a useful centered-walk reduction.  Define
+
+```math
+A_t=uP_q(t)-tz,\qquad B_t=uP_r(t)-tz.
+```
+
+Because $q$ is a centered-walk minimum and $r$ is a centered-walk maximum,
+
+```math
+A_t\ge0,\qquad B_t\le0,
+\qquad A_t-B_t=uH_t.
+```
+
+The heavy condition is simply
+
+```math
+A_t\ge u
+```
+
+at some surplus time $H_t\ge2$.
+
+First, nonbalance forces the $q$-path to reach this height somewhere.  If
+$A_t<u$ for every $1\le t<u$, then
+
+```math
+0\le uP_q(t)-tz<u,
+```
+
+so $P_q(t)=\lceil tz/u\rceil$ for every $t$.  Thus the $q$-rotation is the
+upper mechanical gap word
+
+```math
+g_{q+t}=\left\lceil\frac{(t+1)z}{u}\right\rceil
+       -\left\lceil\frac{t z}{u}\right\rceil,
+```
+
+hence the necklace is balanced.  Therefore every nonbalanced zero-free profile
+has some time with $A_t\ge u$.
+
+If such a time also has $H_t\ge2$, the heavy-surplus lemma is proved.  The
+only remaining case is:
+
+```math
+A_t\ge u,\qquad H_t=1.
+```
+
+Then $B_t=A_t-uH_t\le0$ gives $A_t=u$ and $B_t=0$.  So this exceptional time
+is simultaneously:
+
+- an exact one-row lift of the $q$ path above its minimum; and
+- a return of the $r$ path to its maximum plateau.
+
+Exact scans found no case where all times with $A_t\ge u$ are of this plateau
+type and no heavy surplus exists.  The remaining proof target is therefore a
+plateau-excursion lemma:
+
+> In a positive zero-free bridge, if the $q$-path reaches level $u$ only at
+> times with $H_t=1$ (equivalently simultaneous $r$-maximum returns), then some
+> intervening excursion contains a surplus time with $A_t\ge u$.
+
+This is narrower than the original heavy-surplus lemma.  It is purely a
+statement about the two centered prefix paths $A,B$ and the positive bridge
+$H=(A-B)/u$; it no longer involves the exponential weights.
+
+## Conditional Value For Collatz
+
+It is worth keeping perspective on what this theorem would and would not
+prove.  The local ladder theorem is a fixed-row numerator-geometry statement.
+It says that, within a row, nonbalanced gap necklaces admit local moves that
+increase the cyclic numerator minimum, and that the balanced
+Christoffel/Sturmian necklace is the unique local endpoint for this ascent.
+
+That would be meaningful, but limited:
+
+- It does **not** prove boundedness or rule out integer cycles by itself.
+- It does **not** control the denominator
+  $D(n,u)=2^n-3^u$ except through fixed-row comparison.
+- It does **not** make divisibility likely or unlikely on its own.
+
+The integer cycle condition is the arithmetic condition
+
+```math
+\rho_k(b)=x_kD(n,u)
+```
+
+for a suitable cyclic root $k$ and positive integer $x_k$; equivalently
+$D(n,u)\mid\rho_k(b)$.  The local ladder theorem only organizes the numerator
+side of this equation.  It says where large cyclic numerators live and how
+they are approached by local balancing moves.  The hard integer question is
+whether those structured numerator values are ever absorbed by the denominator.
+
+This interacts naturally with the dyadic/Haar analysis in
+`rho-dyadic-affine-cascade.md`.  That thread says that rooted $\rho$ values
+have a dyadic affine cascade structure:
+
+- layer means are stable after normalization;
+- typical branches contract;
+- high moments and right tails are carried by rare zero-heavy histories;
+- Haar/Walsh recurrences are exact and native to the construction.
+
+Together, the two pictures suggest the following conditional understanding of
+$\rho$:
+
+1. **Distributional side.**  The dyadic cascade explains why large rooted
+   numerator values are rare, tail-driven, and non-Gaussian.  It gives a
+   probabilistic/recursive model for where numerator mass lives.
+2. **Cyclic fixed-row side.**  The local ladder theorem would explain which
+   cyclic gap structures maximize the minimum numerator under rotations:
+   recursively balanced Christoffel/Sturmian necklaces.
+3. **Integer side.**  A Collatz cycle needs the numerator geometry to coincide
+   with denominator divisibility, $D\mid\rho_k$.  This is an arithmetic
+   absorption problem layered on top of the numerator geometry.
+
+So the theorem is worth proving if the goal is structural understanding of
+$\rho$: it would give a precise fixed-row extremal geometry for the lesser
+understood numerator.  It should not be oversold as a direct attack on the
+integer problem, but it may still give information about the integer condition
+because $D\mid\rho_k$ is a condition on this same structured numerator, not an
+external random label.  The next useful bridge after proving it would be to
+ask:
+
+- how often do the Christoffel/high-numerator neighborhoods satisfy
+  $D\mid\rho_k$ or have unusually large $\gcd(D,\rho_k)$?
+- does the dyadic tail structure correlate with denominator absorption, or
+  does it give a model in which absorption can be estimated or bounded?
+- do local ladder moves preserve, destroy, or randomize residue classes
+  modulo $D$?
+
+This gives a concrete research split.  The local ladder theorem can close the
+geometric/numerator half.  The integer Collatz obstruction then becomes a
+residue-distribution problem over the structured high-$\rho$ region, not a
+vague interaction between dynamics and size.
+
+There are at least three channels where $\rho$ structure could feed back into
+the integer condition:
+
+1. **Recurrence modulo $D$.**  The rotation recurrence and the dyadic affine
+   recursion can be reduced modulo $D$.  This may reveal invariant sublattices,
+   forbidden residue classes, or residue mixing rates for $\rho_k \bmod D$.
+2. **Local move residues.**  Adjacent gap transfers change rooted numerators by
+   explicit signed monomials such as $2^a3^r$, plus one boundary shock.  Along
+   a local-ladder ascent path, the residues of $\rho_{\min}$ do not move
+   arbitrarily; they follow a structured walk modulo $D$.
+3. **Extremal-region filtering.**  If high $\rho_{\min}$ words concentrate near
+   Christoffel/Sturmian necklaces, then the integer condition can be tested on
+   a much smaller structured family and its low-radius perturbations.  Large
+   numerator size alone does not imply divisibility, but structural
+   concentration may make absorption either visibly rare or visibly organized.
+
+This is the main reason the local ladder theorem remains interesting even if
+its direct dynamical consequence is limited: it may turn $D\mid\rho$ from a
+global search over words into a residue problem on recursively balanced
+numerator structures and their controlled defects.
+
+## Assuming The Theorem: Arithmetic Absorption Target
+
+If the local ladder theorem is assumed true, the highest-value next target is
+not another size estimate for $\rho_{\min}$.  The theorem already organizes
+where fixed-row numerator height lives: near the balanced
+Christoffel/Sturmian endpoint and its controlled local defects.  The immediate
+Collatz-facing question is therefore:
+
+```math
+D(n,u)\mid \rho_k(b)
+```
+
+or, more flexibly, how large $\gcd(D(n,u),\rho_k(b))$ can be inside the
+structured high-$\rho_{\min}$ region.
+
+This is an arithmetic absorption problem.  For each fixed row $(n,u)$:
+
+1. factor $D=2^n-3^u$;
+2. compare residues $\rho_k(b)\bmod q$ for prime factors $q\mid D$ over:
+   all primitive necklaces, top-floor/high-$\rho_{\min}$ necklaces, and
+   low-radius AB/Christoffel perturbation shells;
+3. separate primitive necklaces from imprimitive repeats, since repeated
+   lower-period words can create large apparent absorption that is not evidence
+   for a new primitive integer cycle;
+4. ask whether denominator absorption is enriched, depleted, or essentially
+   random inside the theorem's high-numerator region.
+
+Initial small-row probes suggest the cleanest formulation is factor-by-factor:
+
+- Small factors behave close to random residue classes even in high-floor
+  neighborhoods.  For example, in primitive row $(18,11)$ with
+  $D=11\cdot7727$, the hit rate modulo $11$ is about $1/11$ across exact,
+  random, and AB-shell samples.
+- Large factors are often absent from primitive high-floor neighborhoods at
+  this scale.  In primitive rows $(15,9)$ and $(18,11)$, the large factors
+  $2617$ and $7727$ do not divide any rooted cyclic numerator found in the
+  exact primitive necklace universe.  In row $(20,12)$, the large factor
+  $1753$ appears only away from the top floor in exact primitive data.
+- Imprimitive repeats can dominate unfiltered shell statistics.  In rows
+  $(15,9)$ and $(20,12)$, a period-lifted AB word gives a very high
+  $\gcd(D,\rho)$ signal.  This is useful structurally but must be excluded
+  when looking for primitive integer-cycle evidence.
+
+So the best conditional research target is a **structured denominator
+absorption profile**:
+
+```math
+b \mapsto \left(\frac{\rho_{\min}(b)}{\rho_{\min,\text{AB}}},
+                 \gcd(D(n,u),\rho_{\min}(b))\right)
+```
+
+computed over primitive necklaces and local-ladder shells.  A negative result
+would still be meaningful: it would say that numerator extremality and
+denominator divisibility are largely orthogonal, even after the numerator
+geometry is understood.  A positive result would be stronger: it would expose
+a new arithmetic channel where local balancing structure constrains residues
+modulo factors of $D$.

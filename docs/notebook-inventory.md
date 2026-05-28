@@ -11,17 +11,17 @@ be used for triage before moving, stripping, or rewriting notebook artifacts.
 
 ## Summary
 
-- Notebook count: 76
-- Structurally readable as notebook JSON: 76
+- Notebook count: 77
+- Structurally readable as notebook JSON: 77
 - Stale imports detected by the inventory tool: none
-- Missing notebook cell ids: 1374 cells.  This is a future normalization task;
+- Missing notebook cell ids: 1274 cells.  This is a future normalization task;
   notebooks were not rewritten in this pass.
 
 ## Suggested Status Counts
 
 | Suggested status | Count |
 |---|---:|
-| active-review | 28 |
+| active-review | 29 |
 | archive | 3 |
 | extract-tests | 23 |
 | review-for-extraction | 21 |
@@ -31,8 +31,8 @@ be used for triage before moving, stripping, or rewriting notebook artifacts.
 
 | Import root | Count |
 |---|---:|
-| collatz | 268 |
-| bokeh | 77 |
+| collatz | 267 |
+| bokeh | 76 |
 | numpy | 44 |
 | math | 42 |
 | scipy | 38 |
@@ -40,7 +40,7 @@ be used for triage before moving, stripping, or rewriting notebook artifacts.
 | random | 28 |
 | sympy | 26 |
 | matplotlib | 20 |
-| fractions | 18 |
+| fractions | 19 |
 | gmpy2 | 16 |
 | pandas | 11 |
 | itertools | 10 |
@@ -62,7 +62,6 @@ be used for triage before moving, stripping, or rewriting notebook artifacts.
 | `notebooks/nb lattices/lattice_explore.ipynb` | 540 | 37 | 10 | review-for-extraction |
 | `notebooks/nb partition layers/partition layers1.ipynb` | 527 | 105 | 74 | extract-tests |
 | `notebooks/nb testing/Testlab.ipynb` | 525 | 39 | 21 | review-for-extraction |
-| `notebooks/nb symbolic cosets/symbolic transforms ipad.ipynb` | 520 | 115 | 86 | extract-tests |
 | `notebooks/rationals{1-2}.ipynb` | 423 | 63 | 46 | extract-tests |
 | `notebooks/nb sequence parity/sequence_parity1.ipynb` | 415 | 104 | 8 | extract-tests |
 | `notebooks/nb sequence parity/sequence_numbers_ipad2.ipynb` | 412 | 108 | 21 | review-for-extraction |
@@ -90,6 +89,9 @@ be used for triage before moving, stripping, or rewriting notebook artifacts.
 - `ab_minimax_explore.ipynb` is the largest active notebook and should not be
   further expanded; new proof or experiment work should go into focused docs,
   helper modules, or smaller notebooks.
+- `notebooks/nb symbolic cosets/symbolic transforms ipad.ipynb` was retired
+  after extracting its unique fixed-position parity-cylinder material to
+  `notebooks/nb symbolic cosets/symbolic fixed cylinder conditions.ipynb`.
 - `cycle_bound_proof_gaps.ipynb` and `cycle_length_bound.ipynb` are candidates
   for conversion into lightweight companion notebooks now that the formal docs
   exist.

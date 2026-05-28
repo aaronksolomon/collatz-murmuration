@@ -116,6 +116,21 @@ The recent experiments support this view:
 - long low-offset `mx+d` cycles exist, but blind random sampling at larger
   lengths finds essentially nothing.
 
+The shifted-rho dyadic affine cascade adds one more clarified layer: much of
+the rooted numerator landscape can be studied before the denominator is
+restored.  On a fixed row $(n,u)$, the shifted coordinate
+$(2^{n+3}-\rho)/3^u$ is an affine reparameterization of rooted $\rho$, giving
+rooted adjacent-swap monotonicity and explicit rooted extrema.  This is
+numerator-side structure, not a divisibility result; the open bridge is how it
+interacts with cyclic roots $\min_k \rho_k(b)$ and the moving denominator
+$D(n,u)$.
+
+For the cyclic extremal endpoints, existing Collatz literature should be
+treated as the baseline: the low one-block side is the circuit side, and the
+high balanced side is the high-cycle / Christoffel side.  Knight's high-cycle
+paper is available as a HAL preprint at
+<https://hal.science/hal-04261183/file/main.pdf>.
+
 ## Comparison With Other Integer Problems
 
 Collatz resembles several large-number Diophantine problems in shape, though not
@@ -250,6 +265,25 @@ experiments:
   character. This is already concrete and implemented.
 - **Obstruction profiles.** Study $\gcd(D,\rho)$ across necklaces and compare
   with random elements of $\mathbb{Z}/D\mathbb{Z}$.
+- **Shifted-rho cascade.** Use the dyadic affine recursion for
+  $(2^{n+3}-\rho)/3^u$ as a numerator-side model, then condition back to fixed
+  rows where it is exactly equivalent to rooted $\rho$ order.
+- **Cyclic-root switching.** Rooted swap monotonicity does not directly control
+  $\min_k \rho_k(b)$ because the minimizing rotation can change.  Track local
+  swaps at the level of the full $\rho$ vector.  The current root-switch
+  formula reduces each adjacent swap to a gap-plus-shock calculation:
+  $\rho_{\min}(b')-\rho_{\min}(b)=\min_s((\rho_s(b)-\rho_{\min}(b))+\Delta_s)$.
+  The exceptional shock occurs only at the rotation where the swapped adjacent
+  pair crosses the root boundary.  Current experiments suggest the stronger
+  local-to-global route: every non-Christoffel necklace has an improving
+  adjacent swap for $\rho_{\min}$, so repeated improvement flows to the
+  Christoffel / high-cycle necklace.
+- **Floor-envelope endpoint.** The fixed-row high endpoint does not require
+  the local-switch proof.  In zero-gap coordinates, a centered-walk cut gives a
+  root with prefix counts at most $\lfloor tz/u\rfloor$, yielding the sharp
+  envelope
+  $\rho_{\min}\le\sum_t2^{t+\lfloor tz/u\rfloor}3^{u-1-t}$, attained by the
+  lower mechanical / Christoffel gap word.
 - **Generalized `mx+d` closure.** Use `d_min(b;m)` to turn near misses into real
   cycles in nearby maps.
 - **Run-block matrix bridge.** Compare the bit-level cyclic quotient normal

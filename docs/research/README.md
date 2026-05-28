@@ -66,6 +66,17 @@ named results, and status summaries should be reflected here.
   narrow bound path.
 - `cross-family-sequence-panel.md` records the first shared panel artifact,
   starter commands, and the analytic-residue handoff from the broadened survey.
+- `symbolic-power-coset-mining.md` records what to preserve from the symbolic
+  power-coset notebooks before the Hercher local-minimum affine restart:
+  parity-cylinder expansion, generalized `T_{m,k}` formulas, and small
+  congruence-condition examples.
+- `rho-dyadic-affine-cascade.md` records the shifted-rho dyadic affine
+  cascade extracted from the rational notebooks, the fixed-row pullback to
+  rooted $\rho$ extrema, and the relevant random-affine / cascade / Haar-Walsh
+  literature context.
+- `rho-local-ladder-proof-work.md` extracts the current local-ladder proof
+  search from the dyadic cascade thread: oriented transfers, centered-walk
+  slack, primitive-row proof, and the remaining nonprimitive obstruction.
 
 ## Parked Extensions
 

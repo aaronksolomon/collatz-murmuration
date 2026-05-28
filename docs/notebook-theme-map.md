@@ -15,6 +15,11 @@ extract, archive, or leave as research artifacts.
 - `notebooks/nb gcd searching/neural_net_search.ipynb`: heavyweight
   TensorFlow experiment asking whether parity vectors predict large
   `gcd(tilde_rho(v), z)` values. Keep optional and outside default tests.
+- `notebooks/nb rho functions/rho_dyadic_word_recursion.ipynb`: focused
+  preservation of the old rational-notebook observation that the shifted
+  coordinate $(2^{n+3} - \rho)/3^u$ has an exact two-branch dyadic recursion
+  over leading-one binary word layers. Use it as a bridge to, not a replacement
+  for, the modern $\rho/D$ cycle-coordinate plots.
 
 ## Rational and Extended Cycle Space
 
@@ -23,7 +28,10 @@ extract, archive, or leave as research artifacts.
   sums, searches for bounded/eventually periodic rational orbits, denominator
   factorization, and the small primality/Mersenne-prime probe near the end.
 - `notebooks/rationals{1-2}.ipynb`: smaller snapshot of the same rational-cycle
-  thread. Candidate archive after comparison with `rationals.ipynb`.
+  thread. Its dyadic shifted-rho recurrence has been extracted to
+  `notebooks/nb rho functions/rho_dyadic_word_recursion.ipynb`; remaining
+  rational-cycle material still needs comparison with `rationals.ipynb` before
+  archive decisions.
 - `notebooks/fractional multiplier.ipynb` and
   `notebooks/fractional multiplier2.ipynb`: rational odd-step multiplier
   experiments. Consolidate before further work.
@@ -87,8 +95,11 @@ experiments.
 
 - `notebooks/nb symbolic cosets/PCS affine ordering.ipynb`: symbolic affine
   ordering and Latin-square-like index patterns.
-- `notebooks/nb symbolic cosets/symbolic transforms.ipynb` and
-  `symbolic transforms ipad.ipynb`: older symbolic transform explorations.
+- `notebooks/nb symbolic cosets/symbolic transforms.ipynb`: older symbolic
+  transform exploration retained for provenance.
+- `notebooks/nb symbolic cosets/symbolic fixed cylinder conditions.ipynb`:
+  extracted replacement for the unique fixed-position parity-cylinder material
+  from the retired iPad-era symbolic transform notebook.
 - `notebooks/nb symbolic cosets/symbolic iterate expressions.ipynb`: symbolic
   iterate-expression notes including generalized-map references.
 - `notebooks/nb symbolic cosets/cycles from symbolic.ipynb`: already annotated

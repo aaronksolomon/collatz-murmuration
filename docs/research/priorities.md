@@ -10,46 +10,60 @@ into package modules, tests, or focused research notes.
 
 ## Current Ranking And Session Policy
 
-The first AB-facing weighted-survivor collapse program has been tested enough to
-park it as the active route to a stronger cycle bound.  The open direction is
-broader, but it should stay empirical and comparable rather than diffuse.
+The local-ladder proof search has produced a sharp and apparently true
+structural conjecture about fixed-row $\rho_{\min}$ geometry, but its immediate
+use is not yet clear enough to justify more proof effort.  Treat it as a
+parked conjectural theorem and spend the next research cycle on directions that
+connect more directly to trajectory behavior, especially $Q_{\text{odd}}$
+boundedness and prefix recurrences.
 
 Current working order:
 
-1. Preserve the current $Q_{\text{odd}}$ / cyclic quotient findings in concise
-   docs before another long search cycle.
-2. Treat $Q_{\text{odd}}$, $\mathbb{Z}/D\mathbb{Z}$, and generalized `mx+d`
-   rows as infrastructure and negative controls, not as the active
-   cycle-length-bound route.
-3. Park denominator-absorption, AB-nearness, and defect-bucket statistics as a
-   primary route.  The latest panels sharpened the negative conclusion rather
-   than exposing a survivor class.
-4. Return to Hercher / Simons-style integer admissibility through the
-   local-minimum affine system: integer variables, order constraints,
-   positivity, spacing, reciprocal-load pressure, and verified-threshold
-   size forcing.
-5. Use this pause to cleanly index reports, tools, and parked conclusions so a
-   later restart does not rediscover the same negative findings.
+1. **Rho recurrence and $Q_{\text{odd}}$ boundedness.**  Push the prefix
+   recurrence
+   $x_n=(3^{u_n}/2^n)x_0+\rho(b_1,\ldots,b_n)/2^n$ and the dyadic/Haar
+   cascade analysis of $\rho$.  The target is a normalized forcing or
+   Lyapunov-style picture for boundedness/non-growth in $Q_{\text{odd}}$, not
+   another integer-cycle residue scan.
+2. **Symbolic power cosets as algebraic support.**  Use the PCS notebooks and
+   `symbolic-power-coset-mining.md` to clarify admissible parity cylinders,
+   affine semigroup/coset structure, and symbolic constraints on prefix
+   recurrences.  Keep this supporting and formula-driven unless it exposes a
+   concrete boundedness or admissibility invariant.
+3. **Hercher / Simons augmented conditions and m-cycle structure.**  Revisit
+   Hercher-facing work only after the recurrence language is sharpened, or when
+   a concrete affine/local-minimum condition can be tested.  The useful target
+   remains integer admissibility: order, positivity, spacing, reciprocal-load
+   pressure, and verified-threshold size forcing.
+4. **Generalized `mx+d` extensions.**  Use generalized maps as comparison
+   laboratories to separate Collatz-specific features from generic affine
+   recurrence/coset behavior.  This is valuable, but secondary until the
+   ordinary `$3x+1$` recurrence picture is cleaner.
+5. **Blue Aly / torus mapping project.**  Keep this as a visualization and
+   geometric-intuition track for near returns, recurrence drift, and residue
+   behavior.  Promote it only if it yields a specific statistic or invariant.
+6. **Local ladder theorem.**  Park as a strong conjectural description of
+   fixed-row cyclic $\rho_{\min}$ geometry.  Do not spend more proof-search
+   effort until it has a clearer role in one of the higher-ranked tracks.
 
 Rationale:
 
-- AB minimax remains useful infrastructure: it gives a rational fixed-row
-  extremal baseline, exact weighted-floor diagnostics, and a boundary word
-  family to compare against.
-- The comparison surface was useful, but it mostly sharpened a negative
-  conclusion: rational closure, floor, and simple denominator absorption do not
-  explain integer admissibility.
-- The defect-stratified Hercher block panel is also a negative-control result:
-  it did not produce a clean low-defect exclusion, and the best absorption and
-  best residual witnesses usually remain different words.
-- The analytic opening is still concrete only when it explains a finite object.
-  Torus, cyclotomic, solenoidal, transfer-operator, or adelic language should
-  first clarify a specific residue or trajectory statistic, not replace it with
-  a broad analogy.
-- Notebook mining should promote formulas, examples, and new questions rather
-  than postpone research behind bulk cleanup.  The rational / $\rho$ notebooks
-  are the first mine because denominator persistence and residual formulas
-  already touch the cyclic quotient and analytic-residue threads.
+- The dyadic/rho recurrence work is the thread most directly connected to
+  noncyclic trajectory behavior.  For cycles, $D=2^n-3^u$ and divisibility
+  appear after imposing $x_n=x_0$; for general $Q_{\text{odd}}$ trajectories,
+  the central object is the affine prefix forcing term $\rho/2^n$.
+- Denominator absorption and $D\mid\rho$ remain useful for integer-cycle
+  questions, but they are not the right main target for boundedness of
+  nonperiodic $Q_{\text{odd}}$ trajectories.
+- PCS/power-coset work is worth preserving because it may supply the algebraic
+  language for admissible prefixes and affine cylinders, but it should feed the
+  recurrence program rather than become a separate cleanup sink.
+- Hercher / Simons, generalized `mx+d`, and torus directions are still
+  valuable comparison routes, but they should be activated by concrete
+  recurrence, admissibility, or near-return questions.
+- AB minimax and local ladder remain useful infrastructure for fixed-row cyclic
+  numerator geometry.  They should not drive the next cycle of work unless a
+  boundedness or integer-admissibility use appears.
 
 ## P1 Sequence Structure Survey
 
@@ -295,9 +309,11 @@ Related notes:
 
 ## P2 Notebook Direction Mining
 
-- [ ] Mine the less-explored partition-layer, sequence-parity, tree, older
-  symbolic-transform, and rational notebooks for research directions that have
+- [x] Mine the symbolic power-coset notebooks for research directions that have
   not yet been represented in the active thread map.
+- [ ] Mine the less-explored partition-layer, sequence-parity, tree, and
+  rational notebooks for research directions that have not yet been represented
+  in the active thread map.
 - [ ] Promote only concrete questions, stable formulas, or reproducible
   examples; leave notebook-only exploratory sprawl out of the research queue.
 
@@ -306,3 +322,4 @@ Related notes:
 - `docs/notebook-theme-map.md`
 - `docs/notebook-inventory.md`
 - `docs/research/thread-map.md`
+- `docs/research/symbolic-power-coset-mining.md`

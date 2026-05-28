@@ -31,6 +31,10 @@ Project guidance for code agents working in this repository.
 - This is a single-contributor research project.
 - Use a lightweight direct-to-main convention; no release process, PR ceremony, or long-lived version branch workflow is required unless the user asks.
 - Use simple `x.y` versions only as reference labels for research milestones.
+- When delegating exploratory math, proof, or research review to subagents,
+  keep prompts naive and open-ended by default.  Do not preload the agent with
+  the current favored proof route, expected answer, or suspected obstruction
+  unless the task explicitly requires critique of that specific route.
 - Default commands:
 
 ```bash

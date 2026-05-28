@@ -7,10 +7,10 @@ guide documentation and extraction work.
 
 ## Active Sequence Structure Survey
 
-Core question: after the first AB weighted-survivor collapse test failed, which
-coordinates actually reveal compression, rigidity, or recurrence across integer
-trajectory windows, rational $Q_{\text{odd}}$ cycles, and generalized
-near-miss families?
+Core question: after the AB weighted-survivor collapse program and the
+local-ladder proof search both reached useful but limited stopping points, what
+recurrence structure can speak directly to noncyclic trajectory behavior,
+especially boundedness or non-growth in $Q_{\text{odd}}$?
 
 Current written source:
 
@@ -31,8 +31,13 @@ Current comparison lenses:
 
 Immediate artifact:
 
-- build one labeled cross-family panel before starting another narrow frontier
-  search.
+- start a clean `rho` recurrence / $Q_{\text{odd}}$ boundedness note that uses
+  the prefix affine form
+  $x_n=(3^{u_n}/2^n)x_0+\rho(b_1,\ldots,b_n)/2^n$;
+- use symbolic power-coset formulas as support for admissible prefixes and
+  affine cylinders;
+- keep Hercher, generalized `mx+d`, and torus maps as comparison tracks until
+  the recurrence target identifies a concrete statistic.
 
 ## Cycle Obstructions And AB Minimax
 
@@ -42,6 +47,8 @@ arithmetic to rule out positive integer cycles.
 Current written sources:
 
 - `cycles.md`
+- `rho-dyadic-affine-cascade.md`
+- `rho-local-ladder-proof-work.md`
 - `ab-minimax-proof.md`
 - `ab-minimax-development-notes.md`
 - `ab-minimax-cross-session-insights.md`
@@ -65,8 +72,15 @@ Extraction direction:
 - keep theorem statements and proof status in standalone docs;
 - keep exact formulas and stable row computations in tested package code;
 - treat notebooks as provenance and examples, not as the source of truth;
+- use the shifted-rho dyadic cascade as numerator-side structure: its
+  fixed-row pullback gives rooted $\rho$ extrema and swap monotonicity, while
+  denominator-sensitive divisibility remains separate;
+- track the local-ladder proof separately in `rho-local-ladder-proof-work.md`,
+  but treat it as parked: a strong conjectural description of fixed-row cyclic
+  $\rho_{\min}$ geometry whose proof should resume only after a clearer use
+  appears;
 - keep AB as a rational fixed-row extremal baseline while the active
-  exploratory target broadens beyond AB survivor collapse.
+  exploratory target shifts to recurrence-driven $Q_{\text{odd}}$ boundedness.
 
 Current empirical bridge:
 
@@ -101,10 +115,22 @@ $Q_{\text{odd}}$ and related rational extensions, especially eventual
 periodicity, denominator persistence, and realized factors of
 $2^n - 3^u$.
 
+Current priority:
+
+- push the prefix recurrence
+  $x_n=(3^{u_n}/2^n)x_0+\rho(b_1,\ldots,b_n)/2^n$ and normalized forcing
+  variables derived from the dyadic/Haar $\rho$ cascade;
+- distinguish this boundedness/non-growth thread from the cyclic condition
+  $D\mid\rho$, which only appears after imposing $x_n=x_0$;
+- look for Lyapunov-style quantities, tail suppression, admissibility
+  restrictions, or recurrence normalizations that could rule out unbounded
+  $Q_{\text{odd}}$ trajectories or sharply localize bad branches.
+
 Notebook sources:
 
 - `notebooks/rationals.ipynb`
 - `notebooks/rationals{1-2}.ipynb`
+- `notebooks/nb rho functions/rho_dyadic_word_recursion.ipynb`
 - `notebooks/fractional multiplier.ipynb`
 - `notebooks/fractional multiplier2.ipynb`
 - `notebooks/nb cycles/reverse_noncyclic_rational.ipynb`
@@ -113,6 +139,9 @@ Open themes:
 
 - distinguish elementary prime divisibility from denominator factors that
   survive in reduced rational cycles;
+- preserve the dyadic word-recursion view of shifted rho coordinates as a
+  generator/diagnostic, while keeping the denominator-normalized $\rho/D$
+  cycle coordinate separate;
 - track the broader bounded/eventually periodic orbit question for
   $Q_{\text{odd}}$ separately from integer-cycle exclusion.
 
@@ -188,6 +217,13 @@ Extraction direction:
   and persistence helpers;
 - convert stable symbolic formulas into small typed functions with regression
   tests.
+
+Current mining note:
+
+- `symbolic-power-coset-mining.md` records the useful subset of the symbolic
+  power-coset notebooks: parity-cylinder expansion, generalized
+  `T_{m,k}` iterate polynomials, small congruence-condition examples, and the
+  limited Hercher-facing role of this machinery.
 
 ## Trees, Branches, And Parity Structure
 
