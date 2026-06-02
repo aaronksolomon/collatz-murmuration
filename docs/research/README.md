@@ -30,6 +30,9 @@ named results, and status summaries should be reflected here.
 - `generalized-cycle-row-guided-hits.md` records the first reviewed
   cross-multiplier row-guided `mx+d` hit survey and the factor-absorption
   follow-up questions it exposes.
+- `3xq-cycle-fiber-map-primitive-small.md` records the exact primitive-word
+  map to least `3x+q` offset fibers for `n <= 12`, with a Bokeh HTML view and
+  a first Hercher-generalization read.
 - `theoretical-overview-map.md` gives a high-level map of the current
   obstruction picture: symbolic dynamics, cyclic quotients, denominator
   arithmetic, generalized `mx+d` probes, and analogies with larger
@@ -38,6 +41,13 @@ named results, and status summaries should be reflected here.
   the $\mathbb{Z}/D\mathbb{Z}$ normal form are useful infrastructure and
   negative controls, but are parked as the main route to a stronger
   cycle-length bound.
+- `qodd-boundedness-recurrence.md` records the sharper noncyclic boundedness
+  reformulation: after powers of $3$ are stripped from the denominator,
+  $Q_{\text{odd}}$ decomposes into fixed-denominator numerator fibers
+  `p -> p/2` or `(3p+q)/2`, with parity-cylinder and block recurrences as the
+  main experimental handles.  Its current conclusion is negative for direct
+  boundedness: the rational problem is not easier than integer Collatz, so the
+  useful residue is the exact fiber/block language it supplies.
 - `hercher-qodd-bridge-directions.md` records corrected follow-up directions
   for connecting $Q_{\text{odd}}$ / cyclic quotient coordinates to
   Hercher--Simons rise/fall block systems.
@@ -70,13 +80,41 @@ named results, and status summaries should be reflected here.
   power-coset notebooks before the Hercher local-minimum affine restart:
   parity-cylinder expansion, generalized `T_{m,k}` formulas, and small
   congruence-condition examples.
-- `rho-dyadic-affine-cascade.md` records the shifted-rho dyadic affine
-  cascade extracted from the rational notebooks, the fixed-row pullback to
-  rooted $\rho$ extrema, and the relevant random-affine / cascade / Haar-Walsh
-  literature context.
+- `rho-dyadic-affine-cascade.md` records the shifted-$\rho$ dyadic affine
+  cascade extracted from the rational notebooks, the compact recurrence
+  overview, and the relevant random-affine / cascade / Haar-Walsh literature
+  context.
+- `rho-fixed-row-cascade-analysis.md` records the active recurrence-side
+  analysis split out from the cascade overview: exact product-tail comparison,
+  fixed-row moment DP, near-critical row scans, and the Hercher-facing
+  high-frontier effective-diffuseness target.  Under the local-ladder working
+  assumption, adversarial searches currently support the conservative theorem
+  target $R\ge 0.90 \Rightarrow E/m\ge 0.80$, where $E$ is the inverse-Simpson
+  effective Hercher block count; fixed small top-$k$ concentration bounds are
+  rejected.
 - `rho-local-ladder-proof-work.md` extracts the current local-ladder proof
   search from the dyadic cascade thread: oriented transfers, centered-walk
-  slack, primitive-row proof, and the remaining nonprimitive obstruction.
+  slack, primitive-row proof, and the remaining nonprimitive obstruction.  The
+  theorem is now treated as a working conjecture for the Hercher-$\rho$ bridge;
+  proof closure should resume if that bridge proves useful.
+- Knight's 2026 "Collatz high cycles do not exist" result should be kept in
+  mind as nearby literature for the high-$\rho$ / balanced-word layer: it
+  identifies rational high-cycle parity vectors with upper Christoffel words
+  and proves those rational high cycles are not integer cycles.  The current
+  project-local bridge should therefore focus on the intermediate admissibility
+  diagnostics around $\rho_{\min}$ frontiers, block-term concentration, and
+  integer near-return windows rather than claiming novelty for the balanced
+  high-cycle structure itself.
+- `knight-high-cycle-bridge.md` records the detailed mapping from Knight's
+  high-cycle notation into the repository's $\rho/(2^n-3^u)$ coordinates and
+  lists the next Christoffel-distance, reverse-root, and Hercher-block overlay
+  experiments.
+- `rho-divisibility-tree-probe.md` records the first exact small-row placement
+  test for $D\mid\rho$ and $\gcd(D,\rho)$ inside the fixed-row $\rho_{\min}$
+  ascent landscape.  The current result is negative: primitive exact hits are
+  absent in the checked positive rows, and partial absorption is broadly
+  distributed rather than concentrated near the Christoffel/high-$\rho$
+  frontier.
 
 ## Parked Extensions
 
@@ -100,8 +138,9 @@ named results, and status summaries should be reflected here.
   $p$.
 - The same notebook map also flags a broader rational boundedness search:
   whether every $x \in Q_{\text{odd}}$ has a bounded/eventually periodic
-  iterate orbit. This may be more algebraic than the integer problem, but it is
-  still a strong speculative global claim.
+  iterate orbit.  The current fiber reduction makes this a harder extension of
+  integer Collatz rather than a simpler route, so it is parked except for
+  reusable parity-cylinder and block-recurrence formulas.
 - `speculative-geometry-idea-space.md` condenses the old Claude / GPT geometry
   conversation into a practical map of possible finite experiments: modular
   gluing, AB skeletons, matrix-product encodings, symbolic counts, and rational

@@ -5,16 +5,103 @@ tools, and research notes. The detailed notebook-by-notebook triage remains in
 `../notebook-theme-map.md`; this note records the durable themes that should
 guide documentation and extraction work.
 
-## Active Sequence Structure Survey
+## Active $\rho$ Recurrence / Haar Cascade
 
-Core question: after the AB weighted-survivor collapse program and the
-local-ladder proof search both reached useful but limited stopping points, what
-recurrence structure can speak directly to noncyclic trajectory behavior,
-especially boundedness or non-growth in $Q_{\text{odd}}$?
+Core question: what can be proved about the shifted $\rho$ recurrence itself,
+before denominator divisibility and integer admissibility are reintroduced?
+
+Current framing:
+
+```text
+rho is the structured object;
+D | rho and realized integer near-returns behave like a sparse residue overlay.
+```
+
+The active route is therefore to push the dyadic affine cascade, Haar/Walsh
+recurrences, and row-conditioned moment theory as far as possible.  Hercher /
+Knight and integer-admissibility probes are retained as negative controls and
+future overlay questions, not the main signal search.
+
+Current written source:
+
+- `rho-dyadic-affine-cascade.md`
+- `rho-fixed-row-cascade-analysis.md`
+- `rho-divisibility-tree-probe.md`
+- `qodd-boundedness-recurrence.md`
+- `knight-high-cycle-bridge.md`
+- `hercher-local-minimum-affine-program.md`
+
+Current tool/package surface:
+
+- `collatz.rho_cascade`
+- `tools/probe_rho_divisibility_tree.py`
+- `tools/probe_rho_integer_tree.py`
+- `tools/probe_knight_near_frontier.py`
+- `tools/probe_hercher_local_affine.py`
+
+Current recurrence-side read:
+
+- the shifted coordinate $F=(2^{n+3}-\rho)/3^u$ has exact two-branch affine
+  recursion;
+- the mean-normalized layer $G_k=F_k/(4/3)^k$ is an exact dyadic martingale by
+  pair averaging;
+- typical branch paths contract because the random multiplier has
+  $E[\log A]<0$, while the layer mean is carried by rare zero-heavy histories;
+- fixed-row conditioning can now be computed by dynamic programming over
+  one-count, giving exact moments without enumerating all words;
+- assuming local ladder, the current Hercher-facing high-frontier probe gives a
+  conservative effective-diffuseness theorem target: for
+  $R=\rho_{\min}/\rho_{\min,\text{AB}}\ge 0.90$, the normalized effective
+  Hercher block count $E/m$ appears bounded below by $0.80$.  Adversarial
+  `min-eff` searches through rows up to `(240,151)` have not broken this
+  constant; fixed small top-$k$ concentration bounds are rejected.
+
+Current integer-admissibility read:
+
+- `rho-divisibility-tree-probe.md` and `probe_rho_integer_tree.py` indicate that
+  $\rho$ geometry organizes numerator height, but $D\mid\rho$ and near-return
+  integer placement mostly behave as a denominator/residue overlay;
+- `tools/probe_generalized_fiber_divisibility.py` extends this to generalized
+  odd-multiplier maps: every word has an exact least offset
+  $q_0=|2^n-m^u|/\gcd(|2^n-m^u|,\rho_m)$, but low $q_0$ is not consistently
+  predicted by the current $\rho$-height, block-diffuseness, local-minimum, or
+  run statistics;
+- the available Hercher/Knight panels show weak, conditional signals at best,
+  probably from complex coupling between word shape and residue classes;
+- $Q_{\text{odd}}$ boundedness is parked as a negative/clarifying route:
+  fixed-denominator fibers are exact `3x+q` numerator systems, not an easier
+  ambient boundedness problem.
+
+Immediate artifact:
+
+- keep `rho-dyadic-affine-cascade.md` as the compact recurrence overview;
+- use `rho-fixed-row-cascade-analysis.md` for exact martingale tail
+  comparisons, fixed-row moment DP, high-frontier effective-diffuseness probes,
+  and row-conditioned follow-up;
+- use `collatz.rho_cascade` for reproducible recurrence computations;
+- leave integer admissibility as a future overlay: ask later whether the
+  residue layer is provably equidistributed or independent enough over
+  structured word classes;
+- if the effective-diffuseness theorem is assumed true, the best application is
+  not direct divisibility.  First test whether Hercher local-minimum affine
+  inequalities improve when high-$R$ words must satisfy $E/m\ge 0.80$; if not,
+  record the result as a structural $\rho$ theorem with limited cycle leverage.
+
+## Parked Hercher-$\rho$ Integer-Admissibility Bridge
+
+Core question: can the numerator structure learned from the $\rho$ cascade and
+the local-ladder conjecture become useful after translating it into
+Hercher / Simons integer-admissibility coordinates?
 
 Current written source:
 
 - `sequence-structure-survey.md`
+- `qodd-boundedness-recurrence.md`
+- `rho-dyadic-affine-cascade.md`
+- `rho-local-ladder-proof-work.md`
+- `hercher-local-minimum-affine-program.md`
+- `knight-high-cycle-bridge.md`
+- `rho-divisibility-tree-probe.md`
 
 Current comparison lenses:
 
@@ -29,15 +116,77 @@ Current comparison lenses:
 - generalized `mx+d` and $Q_{\text{odd}}$ contrasts that show which structure
   persists after integer admissibility is relaxed.
 
-Immediate artifact:
+Parked artifact:
 
-- start a clean `rho` recurrence / $Q_{\text{odd}}$ boundedness note that uses
-  the prefix affine form
-  $x_n=(3^{u_n}/2^n)x_0+\rho(b_1,\ldots,b_n)/2^n$;
-- use symbolic power-coset formulas as support for admissible prefixes and
-  affine cylinders;
-- keep Hercher, generalized `mx+d`, and torus maps as comparison tracks until
-  the recurrence target identifies a concrete statistic.
+- use `tools/profile_hercher_rho_bridge.py` and
+  `tools/probe_hercher_rho_admissibility.py` as the first Hercher-$\rho$
+  bridge experiments under the local-ladder working conjecture;
+- decompose $\rho$ and $\rho_{\min}$ by rise/fall blocks and compare arbitrary
+  fixed-row words, local-ladder/high-$\rho$ neighborhoods, and
+  Hercher-admissible/integer-realized profiles;
+- ask whether symbolic $\rho$ tails and extremal structure survive the
+  integer-admissibility filters or are systematically suppressed.
+
+Current read: row $(65,41)$ integer windows can still overlap the sampled
+high-$\rho_{\min}$ block frontier, while the saved rows $(149,94)$, $(233,147)$,
+and especially $(317,200)$ move downward.  The latest percentile probe suggests
+that $m$ alone is not the suppressing coordinate; block-term concentration and
+long-run placement are better suspects.  But the signals are weak and
+search-family dependent.  This is no longer the active route unless a novel
+metric or a negative/equidistribution theorem becomes the target.
+
+Literature guardrail: Knight's 2026 high-cycle paper already identifies the
+rational high-cycle parity vector with an upper Christoffel word and proves
+those high cycles are not integer cycles.  The detailed local mapping is in
+`knight-high-cycle-bridge.md`.  Treat this as confirming that the
+balanced/high-$\rho$ layer is known structural territory.  The live question is
+whether actual integer near-return windows show a measurable departure from the
+fixed-row high-$\rho$ frontier after conditioning on local-minimum block data.
+
+### Possible Hercher Analogue With Diffusion
+
+The intended generalization is **not** to `3x+q` or broader `mx+q` maps.
+Hercher's force comes from staying inside the positive-integer cycle regime and
+using primitive local-minimum cycle word/block structure to derive
+integer-admissibility restrictions by mechanisms independent of $\rho$.  The
+analogous question for the current project is whether primitive word diffusion
+supplies another integer-admissibility restriction:
+
+```text
+primitive word / local-minimum block structure
+  + positive integer cycle constraints
+  => required diffusion or forbidden concentration.
+```
+
+Equivalently, look for a contrapositive theorem:
+
+```text
+too much concentration in rise/fall block contributions
+  => no positive integer cycle word.
+```
+
+The natural coordinates are Hercher-native, not rational-fiber-native:
+local-minimum count $m$, rise/fall blocks $(k_i,\ell_i)$, reciprocal descent
+loads, top-block contribution shares, inverse-Simpson effective block count
+$E/m$, maximum run concentration, and positivity/order constraints at the
+local minima.  A first experiment should filter to primitive rooted word
+classes, apply increasingly Hercher-like necessary conditions, and ask whether
+low diffusion is eliminated.  If yes, the theorem target is a Hercher-style
+integer restriction.  If no, diffusion remains a structural $\rho$ statistic
+with limited integer-cycle leverage.
+
+Latest divisibility-tree read: `rho-divisibility-tree-probe.md` places
+$\gcd(D,\rho)$ inside exact small-row $\rho_{\min}$ ascent graphs.  It finds no
+nontrivial primitive exact hits through the checked rows and shows partial
+absorption broadly distributed by rank/depth.  This supports the current split:
+the $\rho$ ladder organizes numerator height, while divisibility still needs a
+different residue mechanism.
+
+Important clarification: this concerns cyclic closure $D\mid\rho$ in the
+ordinary integer fiber.  It does not contradict the $Q_{\text{odd}}$ recurrence
+fact that every finite word is realized by infinitely many integer numerators
+inside every stable denominator fiber.  Finite parity-cylinder realization and
+cyclic fixed-point integrality are different conditions.
 
 ## Cycle Obstructions And AB Minimax
 
@@ -72,15 +221,16 @@ Extraction direction:
 - keep theorem statements and proof status in standalone docs;
 - keep exact formulas and stable row computations in tested package code;
 - treat notebooks as provenance and examples, not as the source of truth;
-- use the shifted-rho dyadic cascade as numerator-side structure: its
+- use the shifted-$\rho$ dyadic cascade as numerator-side structure: its
   fixed-row pullback gives rooted $\rho$ extrema and swap monotonicity, while
   denominator-sensitive divisibility remains separate;
 - track the local-ladder proof separately in `rho-local-ladder-proof-work.md`,
   but treat it as parked: a strong conjectural description of fixed-row cyclic
   $\rho_{\min}$ geometry whose proof should resume only after a clearer use
   appears;
-- keep AB as a rational fixed-row extremal baseline while the active
-  exploratory target shifts to recurrence-driven $Q_{\text{odd}}$ boundedness.
+- keep AB and the local-ladder conjecture as rational fixed-row extremal
+  baselines while the active exploratory target shifts back to the shifted
+  $\rho$ recurrence / Haar cascade itself.
 
 Current empirical bridge:
 
@@ -115,16 +265,16 @@ $Q_{\text{odd}}$ and related rational extensions, especially eventual
 periodicity, denominator persistence, and realized factors of
 $2^n - 3^u$.
 
-Current priority:
+Current status:
 
-- push the prefix recurrence
-  $x_n=(3^{u_n}/2^n)x_0+\rho(b_1,\ldots,b_n)/2^n$ and normalized forcing
-  variables derived from the dyadic/Haar $\rho$ cascade;
-- distinguish this boundedness/non-growth thread from the cyclic condition
-  $D\mid\rho$, which only appears after imposing $x_n=x_0$;
-- look for Lyapunov-style quantities, tail suppression, admissibility
-  restrictions, or recurrence normalizations that could rule out unbounded
-  $Q_{\text{odd}}$ trajectories or sharply localize bad branches.
+- direct $Q_{\text{odd}}$ boundedness is parked as a negative/clarifying
+  route: after the denominator's $3$-part is exhausted, each orbit lies in a
+  fixed denominator fiber with numerator map `p -> p/2` or `(3p+q)/2`;
+- use `qodd-boundedness-recurrence.md` as the reference reformulation: after the
+  denominator transient, generalized `3x+q` fibers are exact numerator
+  systems, not an easier rational relaxation;
+- reuse this only as background for parity-cylinder, residual, and block
+  recurrence formulas in the Hercher-$\rho$ bridge.
 
 Notebook sources:
 
@@ -139,11 +289,12 @@ Open themes:
 
 - distinguish elementary prime divisibility from denominator factors that
   survive in reduced rational cycles;
-- preserve the dyadic word-recursion view of shifted rho coordinates as a
+- preserve the dyadic word-recursion view of shifted $\rho$ coordinates as a
   generator/diagnostic, while keeping the denominator-normalized $\rho/D$
   cycle coordinate separate;
 - track the broader bounded/eventually periodic orbit question for
-  $Q_{\text{odd}}$ separately from integer-cycle exclusion.
+  $Q_{\text{odd}}$ as a parked, harder-than-integer extension rather than the
+  next active route.
 
 ## Generalized `mx+d` Near Misses
 
@@ -155,12 +306,15 @@ Current written sources:
 
 - `cyclic-matrix-lattice-program.md`
 - `generalized-cycle-row-guided-hits.md`
+- `3xq-cycle-fiber-map-primitive-small.md`
 
 Current tool surface:
 
+- `tools/map_3xq_cycle_fibers.py`
 - `tools/search_generalized_cycle_hits.py`
 - `tools/classify_generalized_cycles.py`
 - `tools/probe_generalized_cycle_rows.py`
+- `tools/probe_generalized_fiber_divisibility.py`
 - `tools/compare_prefix_to_generalized_cycle.py`
 
 Reviewed starting point:
@@ -169,6 +323,13 @@ Reviewed starting point:
   row because $5^3=2^7-3$ and several necklaces absorb its denominator;
 - the scaled `m=5`, `(14,6)` row is the next factor-rich comparison row, while
   prime-denominator rows are useful controls.
+- the least-offset fiber formula recovers known `3x-1` cycles as $q_0=1$
+  controls, but the first exact rows show low-offset divisibility remains a
+  sparse arithmetic overlay rather than a stable word-shape signal.
+- the primitive `3x+q` map removes repeated traversals such as `1010=(10)^2`
+  and `111=(1)^3`; up to `n=12`, primitive positive $q_0=1$ hits occur only
+  at the expected `q=-1` lengths `1`, `3`, `11` and the ordinary `q=1`
+  length `2`.
 
 Research priority:
 

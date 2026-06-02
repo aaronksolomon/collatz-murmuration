@@ -61,6 +61,32 @@ The main novelty is not a new bound.  It is a sharper separation of roles.
    `5x+d` row $(14,6)$, prime-level absorption is close to a random residue
    baseline, but the low-offset words form a thin one-swap subgraph.  This is a
    good comparison object, not direct evidence for an ordinary `3x+1` bound.
+7. **Low-offset fibers do not track the current word-geometry statistics.**
+   For the generalized accelerated map with odd multiplier $m$ and offset $q$,
+   a cyclic word $b$ closes at
+
+```math
+x
+=
+\frac{q\rho_m(b)}{2^n-m^u}.
+```
+
+   Therefore the least positive offset fiber admitting that word is
+
+```math
+q_0(b;m)
+=
+\frac{|2^n-m^u|}
+       {\gcd(|2^n-m^u|,\rho_m(b))}.
+```
+
+   The first exact rows and controls in
+   `tools/probe_generalized_fiber_divisibility.py` recover the known `3x-1`
+   cycles as $q_0=1$ cases, but show weak, row-dependent, and sign-changing
+   correlations between absorbed denominator bits and the current structural
+   features: $\rho_{\min}$ ratio, effective block diffuseness, local-minimum
+   count, and max runs.  Some small rows have coincidences where low $q_0$
+   aligns with high-$R$ structure, but nearby rows break the pattern.
 
 ## Negative Findings To Preserve
 
@@ -73,6 +99,8 @@ The current evidence argues against several tempting active programs:
   space without an additional arithmetic constraint;
 - using local mutation around low-offset generalized closures as a broad search
   strategy.
+- treating generalized low-$q_0$ fibers as structurally predictable from
+  $\rho$-height, Hercher block diffuseness, or simple run statistics alone.
 
 These are useful negative controls.  They tell us where not to spend the next
 long search cycle.
@@ -193,3 +221,29 @@ Future work should start from integer admissibility, Hercher / Simons-style
 block constraints, or a new external analytic object.  The $Q_{\text{odd}}$
 machinery should be reused when it supplies exact coordinates or a clean
 comparison, not widened into another broad residue search.
+
+The noncyclic boundedness follow-up in `qodd-boundedness-recurrence.md` makes
+this conclusion sharper.  Reduced $Q_{\text{odd}}$ trajectories lose only
+powers of $3$ from their denominators; after that finite transient, each orbit
+is a fixed-denominator numerator system
+
+```text
+p -> p/2
+p -> (3p+q)/2.
+```
+
+Thus rational boundedness is not an easier enlargement of the integer problem.
+It is a family of integer-offset Collatz problems containing the ordinary
+`q=1` fiber.  The useful remaining content is the exact language it gives for
+parity cylinders, residuals, and block recurrences.  For integer-admissibility
+overlays, the useful translation is the Hercher-$\rho$ bridge: carry $\rho$
+structure, including the local-ladder conjecture when useful, into
+integer-native rise/fall block constraints.
+
+The generalized fiber-divisibility probe sharpens the same conclusion.  For
+fixed $(m,n,u)$, every word has an exactly computable least offset $q_0$, so
+generalized `mx+q` cycles are easy to generate as controls.  The hard reverse
+problem is fixed $q$: which words have $q_0\mid q$?  Current evidence says that
+this is still a denominator-residue problem, not a consequence of the known
+$\rho$ recurrence geometry.  Keep these probes as negative controls and
+comparison examples unless a new residue/equidistribution statistic appears.

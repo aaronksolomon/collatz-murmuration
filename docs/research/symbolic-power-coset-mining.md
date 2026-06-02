@@ -110,6 +110,35 @@ These are useful as generalized-map controls, not as ordinary Collatz evidence.
 Fold them into the generalized `mx+d` stream only after each example is
 reproduced by a small deterministic helper or test.
 
+The current generalized fiber-divisibility normalization is:
+
+```math
+T_{m,q}^b(x)
+=
+\frac{m^u x+q\rho_m(b)}{2^n},
+\qquad
+x
+=
+\frac{q\rho_m(b)}{2^n-m^u}.
+```
+
+For a fixed word and multiplier, the least positive offset fiber admitting the
+cycle is therefore
+
+```math
+q_0(b;m)
+=
+\frac{|2^n-m^u|}
+       {\gcd(|2^n-m^u|,\rho_m(b))}.
+```
+
+`tools/probe_generalized_fiber_divisibility.py` uses this as a compact
+comparison panel across `m=3,5,7` rows.  The early read is negative for a
+simple symbolic-ordering explanation: low $q_0$ fibers are sparse and only
+weakly related to $\rho_{\min}$ height, effective block diffuseness, or simple
+run statistics.  This makes the PCS tables useful mainly as exact affine
+coordinate systems and provenance for generalized controls.
+
 ### Fixed-Cylinder Conditions
 
 The retired iPad symbolic-transform notebook contained one useful thread that

@@ -10,60 +10,133 @@ into package modules, tests, or focused research notes.
 
 ## Current Ranking And Session Policy
 
-The local-ladder proof search has produced a sharp and apparently true
-structural conjecture about fixed-row $\rho_{\min}$ geometry, but its immediate
-use is not yet clear enough to justify more proof effort.  Treat it as a
-parked conjectural theorem and spend the next research cycle on directions that
-connect more directly to trajectory behavior, especially $Q_{\text{odd}}$
-boundedness and prefix recurrences.
+The $Q_{\text{odd}}$ boundedness push produced a useful negative result:
+after powers of $3$ are stripped from the denominator, every orbit lies in a
+fixed odd-denominator numerator fiber `p -> p/2` or `(3p+q)/2`.  This makes
+the rational boundedness problem at least as hard as ordinary integer Collatz
+and does not provide a more tractable ambient space.
+
+The Hercher / Knight / integer-admissibility probes are also mostly negative as
+signal searches.  They indicate that word geometry strongly structures
+$\rho$, but $D\mid\rho$ and realized integer near-returns behave like a sparse
+denominator-residue overlay.  Weak correlations exist, but not a robust route.
+
+The active priority is therefore back to the shifted-$\rho$ recurrence itself:
+the dyadic affine cascade, Haar/Walsh recurrences, multiplicative-cascade
+tail behavior, and fixed-row moment dynamic programs.  This is the one current
+thread that lands in independently studied mathematics and gives direct
+structural information about $\rho$.
+
+Recent update: assuming local ladder, the Hercher-facing high-frontier probe has
+produced a concrete theorem target rather than another broad signal search.  For
+$R=\rho_{\min}/\rho_{\min,\text{AB}}\ge 0.90$, adversarial `min-eff` searches
+support the conservative bound $E/m\ge 0.80$, where $E$ is the effective
+Hercher block count.  This is best treated as a recurrence-side structural
+statement with possible later Hercher-cycle use; fixed small top-$k$
+concentration bounds have been rejected.
+
+Assuming this theorem for exploration, the first application should be a narrow
+Hercher-local-minimum affine test: ask whether the effective block spread
+improves any residual or reciprocal-load inequality for high-$R$ candidates.
+Do not treat it as a direct $D\mid\rho$ or boundedness tool without that
+intermediate leverage.
+
+First application result: the high-$R$ / $E/m\ge0.80$ condition strongly
+separates reciprocal load and block spread from random fixed-row words, but it
+does not visibly improve residual density, missing denominator bits, or
+denominator absorption.  Its value remains structural unless a specific
+Hercher/Simons inequality can use the load-spread constraint.
+
+Clarification for a possible Hercher analogue: the interesting generalization
+is not to `mx+q` maps.  It is to search, inside the positive-integer primitive
+local-minimum cycle setting, for a second Hercher-style admissibility
+restriction where diffusion or block-spread is forced by local-minimum
+structure, positivity, ordering, and reciprocal/load inequalities.  Treat this
+as a future targeted integer-admissibility experiment over primitive rooted
+word classes.
+
+Generalized fiber check: `tools/probe_generalized_fiber_divisibility.py`
+extends the same question to odd multipliers $m$ and offsets $q$.  For each
+word, the least admitting offset is
+$q_0=|2^n-m^u|/\gcd(|2^n-m^u|,\rho_m)$.  Exact small rows recover the known
+`3x-1` cycles as $q_0=1$ controls, but low $q_0$ is not consistently predicted
+by $\rho_{\min}$ ratio, effective block diffuseness, local-minimum count, or
+simple run features.  This strengthens the current policy: use generalized
+`mx+q` as a comparison laboratory, not as an active structure-to-divisibility
+route.
 
 Current working order:
 
-1. **Rho recurrence and $Q_{\text{odd}}$ boundedness.**  Push the prefix
-   recurrence
-   $x_n=(3^{u_n}/2^n)x_0+\rho(b_1,\ldots,b_n)/2^n$ and the dyadic/Haar
-   cascade analysis of $\rho$.  The target is a normalized forcing or
-   Lyapunov-style picture for boundedness/non-growth in $Q_{\text{odd}}$, not
-   another integer-cycle residue scan.
-2. **Symbolic power cosets as algebraic support.**  Use the PCS notebooks and
+1. **Shifted-$\rho$ dyadic recurrence / Haar cascade.**  Formalize the exact
+   affine recursion, martingale normalization, Haar/Walsh scale recurrences,
+   tail mechanism, and fixed-row moment dynamic programs.  Keep the compact
+   recurrence overview in `rho-dyadic-affine-cascade.md` and the active
+   row-conditioned analysis in `rho-fixed-row-cascade-analysis.md`, including
+   the high-frontier effective-diffuseness theorem target.  Treat this as the
+   main source of new structural information about $\rho$.
+2. **Negative integer-admissibility overlay.**  Frame the Hercher / Knight /
+   divisibility probes as evidence that word shape does not strongly condition
+   $D\mid\rho$.  A future useful target is a negative/equidistribution theorem
+   for $\rho\bmod D$ over structured word classes, not another broad signal
+   hunt.
+3. **Block-level residual and cycle-condition sharpening.**  Study
+   $\rho(b)-D(n,u)x$, $D\mid\rho$, parity-cylinder distance, reciprocal-load
+   pressure, local-minimum count, and rise/fall spacing in the same tables.
+   Keep this parked unless it is driven by a concrete metric or negative
+   theorem.
+4. **Symbolic power cosets as algebraic support.**  Use the PCS notebooks and
    `symbolic-power-coset-mining.md` to clarify admissible parity cylinders,
    affine semigroup/coset structure, and symbolic constraints on prefix
    recurrences.  Keep this supporting and formula-driven unless it exposes a
-   concrete boundedness or admissibility invariant.
-3. **Hercher / Simons augmented conditions and m-cycle structure.**  Revisit
-   Hercher-facing work only after the recurrence language is sharpened, or when
-   a concrete affine/local-minimum condition can be tested.  The useful target
-   remains integer admissibility: order, positivity, spacing, reciprocal-load
-   pressure, and verified-threshold size forcing.
-4. **Generalized `mx+d` extensions.**  Use generalized maps as comparison
+   concrete admissibility invariant.
+5. **Generalized `mx+d` extensions.**  Use generalized maps as comparison
    laboratories to separate Collatz-specific features from generic affine
-   recurrence/coset behavior.  This is valuable, but secondary until the
-   ordinary `$3x+1$` recurrence picture is cleaner.
-5. **Blue Aly / torus mapping project.**  Keep this as a visualization and
+   recurrence/coset behavior.  The new $Q_{\text{odd}}$ fiber result makes
+   stable denominator fibers literal `3x+q` systems, but this remains a
+   comparison/control track unless it feeds the Hercher-$\rho$ bridge or a
+   genuinely new residue/equidistribution statistic.
+6. **Blue Aly / torus mapping project.**  Keep this as a visualization and
    geometric-intuition track for near returns, recurrence drift, and residue
    behavior.  Promote it only if it yields a specific statistic or invariant.
-6. **Local ladder theorem.**  Park as a strong conjectural description of
-   fixed-row cyclic $\rho_{\min}$ geometry.  Do not spend more proof-search
-   effort until it has a clearer role in one of the higher-ranked tracks.
+7. **Direct $Q_{\text{odd}}$ boundedness.**  Park as a negative/clarifying
+   result.  Reuse the fixed-fiber recurrences and denominator facts as
+   background, but do not widen this into another main proof search.
+8. **Local ladder proof closure.**  Park proof effort unless a recurrence-side
+   or integer-admissibility use appears.  If it does, return to the proof with
+   a clearer payoff.
 
 Rationale:
 
-- The dyadic/rho recurrence work is the thread most directly connected to
-  noncyclic trajectory behavior.  For cycles, $D=2^n-3^u$ and divisibility
-  appear after imposing $x_n=x_0$; for general $Q_{\text{odd}}$ trajectories,
-  the central object is the affine prefix forcing term $\rho/2^n$.
+- The dyadic/$\rho$ recurrence work gives real numerator structure: martingale
+  normalization, tail behavior, rooted forcing recurrences, and fixed-row
+  extremal geometry.  It should now be developed directly before asking what
+  survives integer admissibility.
+- Direct $Q_{\text{odd}}$ boundedness is not a simpler ambient problem.  It
+  decomposes into fixed odd-denominator `3x+q` numerator systems and contains
+  ordinary Collatz as the $q=1$ fiber.
 - Denominator absorption and $D\mid\rho$ remain useful for integer-cycle
-  questions, but they are not the right main target for boundedness of
-  nonperiodic $Q_{\text{odd}}$ trajectories.
+  questions, but current evidence says they are not well predicted by word
+  shape alone.
 - PCS/power-coset work is worth preserving because it may supply the algebraic
   language for admissible prefixes and affine cylinders, but it should feed the
-  recurrence program rather than become a separate cleanup sink.
+  Hercher-$\rho$ bridge rather than become a separate cleanup sink.
 - Hercher / Simons, generalized `mx+d`, and torus directions are still
   valuable comparison routes, but they should be activated by concrete
-  recurrence, admissibility, or near-return questions.
+  admissibility, block-residual, or near-return questions.
 - AB minimax and local ladder remain useful infrastructure for fixed-row cyclic
   numerator geometry.  They should not drive the next cycle of work unless a
   boundedness or integer-admissibility use appears.
+- Knight's high-cycle result marks the balanced/Christoffel high-rational-cycle
+  layer as known nearby literature.  Use it as a calibration point for the
+  Hercher-$\rho$ bridge: the possible value here is not rediscovering the high
+  cycle, but asking how $\rho_{\min}$ frontiers, block-term concentration, and
+  positive-integer near-return windows diverge from that rational frontier.
+- The first exact small-row divisibility-tree probe is negative for a direct
+  ladder-to-integrality route: $\gcd(D,\rho)$ is broadly distributed through the
+  $\rho_{\min}$ ascent landscape, and primitive exact hits are absent in the
+  checked positive rows.  Treat this as evidence that any future progress on
+  $D\mid\rho$ needs residue/distribution machinery for structured weighted
+  sums, not only a sharper fixed-row numerator ordering.
 
 ## P1 Sequence Structure Survey
 
@@ -78,17 +151,19 @@ Rationale:
 - [x] Test which statistics separate realized integer windows from broad
   $Q_{\text{odd}}$ parity-word geometry before promoting another narrow proof
   target.
-- [ ] Keep the Hercher / Simons leverage question open: ask whether rational
+- [x] Keep the Hercher / Simons leverage question open: ask whether rational
   block extremals, rational negative controls, or residue contrasts suggest a
-  concrete integer m-cycle admissibility test.
+  concrete integer m-cycle admissibility test.  Current answer: weak/noisy
+  signal only; park as integer-admissibility overlay.
 - [x] Test the local-minimum defect frame from
   `integer-admissibility-defect-program.md`: stratify exact and sampled rows by
   $L-m$ and ask whether absorption, residual distance, or Hercher-facing block
   constraints first push candidates away from the maximal-alternation boundary.
-- [ ] Move the active Hercher question to
+- [x] Move the Hercher admissibility question to
   `hercher-local-minimum-affine-program.md`: construct the local-minimum affine
   system and study the integer feasible region rather than quotient absorption
-  statistics.
+  statistics.  The first affine-system probe exists; active effort now shifts
+  back to the shifted-$\rho$ recurrence.
 
 Expected artifacts:
 
@@ -217,6 +292,9 @@ Current reading:
   search basin;
 - generalized rows remain useful comparison laboratories, but not evidence that
   direct $Q_{\text{odd}}$ residue probing will bound ordinary cycles.
+- the new least-offset fiber probe gives the clean formula
+  $q_0=|2^n-m^u|/\gcd(|2^n-m^u|,\rho_m)$ and indicates that low-offset
+  divisibility is still noisy relative to current word-shape features.
 
 ## P1 Structured Hit Tables
 

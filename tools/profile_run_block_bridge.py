@@ -18,8 +18,9 @@ except ModuleNotFoundError:
 ensure_project_root_on_path()
 
 from collatz.bridge_analysis import minimum_reciprocal_prefix_weight
-from collatz.cycles import boundary_run_pairs, cycle_denominator, uniform_ab_parity_vector
+from collatz.cycles import boundary_run_pairs, cycle_denominator, min_rho, uniform_ab_parity_vector
 from collatz.hercher_analysis import (
+    normalized_odd_reciprocal_load,
     parity_from_run_pairs,
     run_pair_cycle_affine,
     run_pair_offset_terms,
@@ -46,8 +47,11 @@ class BlockBridgeRecord:
     max_zero_run: int
     denominator: int
     rho: int
+    min_rho: int
+    min_rho_ratio: float
     absorbed_gcd: int
     floor_ratio: float
+    reciprocal_load: float
     offset_terms: tuple[int, ...]
     fixed_point_bits: float
     cylinder_start_bits: int
@@ -73,6 +77,7 @@ def block_bridge_record(
     *,
     denominator: int,
     ab_weight: float,
+    ab_min_rho: int,
     cylinder_radius: int = 3,
 ) -> BlockBridgeRecord:
     """Return bit/SNF and run-block bridge fields for one word."""
@@ -85,6 +90,7 @@ def block_bridge_record(
     cylinder = profile_cylinder(block_word, radius=cylinder_radius)
     residual = abs(affine.offset - denominator * cylinder.best_start)
     residual_density = Fraction(residual, affine.denominator)
+    minimum_rho = min_rho(block_word)
     return BlockBridgeRecord(
         word=block_word,
         run_pairs=run_pairs,
@@ -93,8 +99,11 @@ def block_bridge_record(
         max_zero_run=max(zeros for _ones, zeros in run_pairs),
         denominator=denominator,
         rho=affine.offset,
+        min_rho=minimum_rho,
+        min_rho_ratio=minimum_rho / ab_min_rho,
         absorbed_gcd=gcd(abs(denominator), affine.offset),
         floor_ratio=minimum_reciprocal_prefix_weight(block_word) / ab_weight,
+        reciprocal_load=float(normalized_odd_reciprocal_load(block_word)),
         offset_terms=terms,
         fixed_point_bits=cylinder.fixed_point_bits,
         cylinder_start_bits=cylinder.start_bits,
@@ -144,6 +153,7 @@ def print_record(record: BlockBridgeRecord, *, word_limit: int) -> None:
         terms += ",..."
     print(
         f"| {record.local_minima} | {record.floor_ratio:.3f} | "
+        f"{record.min_rho_ratio:.3f} | {record.reciprocal_load:.3f} | "
         f"{record.absorbed_gcd}/{record.missing_denominator} | "
         f"{log2(record.missing_denominator):.2f} | "
         f"{record.max_one_run}/{record.max_zero_run} | "
@@ -178,10 +188,10 @@ def print_profile(
     print("## Best Floor By Block Count")
     print()
     print(
-        "| m | floor | gcd/missing | missing bits | max runs | "
+        "| m | floor | rho-min/AB | load | gcd/missing | missing bits | max runs | "
         "max term share | ok | fixed/start/gap/resid bits | term bits | word |"
     )
-    print("|---:|---:|---|---:|---|---:|---|---:|---|---|")
+    print("|---:|---:|---:|---:|---|---:|---|---:|---|---|---|---|")
     best_by_m: dict[int, BlockBridgeRecord] = {}
     for record in records:
         current = best_by_m.get(record.local_minima)
@@ -194,10 +204,10 @@ def print_profile(
     print("## Top Floor Records")
     print()
     print(
-        "| m | floor | gcd/missing | missing bits | max runs | "
+        "| m | floor | rho-min/AB | load | gcd/missing | missing bits | max runs | "
         "max term share | ok | fixed/start/gap/resid bits | term bits | word |"
     )
-    print("|---:|---:|---|---:|---|---:|---|---:|---|---|")
+    print("|---:|---:|---:|---:|---|---:|---|---:|---|---|---|---|")
     for record in sorted(records, key=lambda item: item.floor_ratio, reverse=True)[:top]:
         print_record(record, word_limit=64)
 
@@ -225,6 +235,7 @@ def main() -> None:
         raise SystemExit("row must have positive cycle denominator")
     ab_word = uniform_ab_parity_vector(length, odd_steps)
     ab_weight = minimum_reciprocal_prefix_weight(ab_word)
+    ab_min_rho = min_rho(ab_word)
     source, words = select_words(
         length=length,
         odd_steps=odd_steps,
@@ -243,6 +254,7 @@ def main() -> None:
                 word,
                 denominator=denominator,
                 ab_weight=ab_weight,
+                ab_min_rho=ab_min_rho,
                 cylinder_radius=args.cylinder_radius,
             ),
         )

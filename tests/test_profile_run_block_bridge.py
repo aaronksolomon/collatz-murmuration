@@ -1,3 +1,5 @@
+from math import isclose
+
 from tools.profile_run_block_bridge import block_bridge_record, select_words
 
 
@@ -6,12 +8,16 @@ def test_block_bridge_record_matches_known_small_word() -> None:
         (1, 1, 0, 1, 0),
         denominator=5,
         ab_weight=1,
+        ab_min_rho=23,
     )
 
     assert record.word == (1, 1, 0, 1, 0)
     assert record.run_pairs == ((2, 1), (1, 1))
     assert record.local_minima == 2
     assert record.rho == 23
+    assert record.min_rho == 23
+    assert record.min_rho_ratio == 1
+    assert isclose(record.reciprocal_load, 0.8049083566324946)
     assert record.denominator == 5
     assert record.absorbed_gcd == 1
     assert record.bridge_ok

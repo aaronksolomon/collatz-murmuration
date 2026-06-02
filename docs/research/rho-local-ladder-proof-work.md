@@ -46,6 +46,85 @@ R(\tau g)>R(g).
 The expected unique local endpoint is the balanced mechanical / Christoffel
 gap necklace.
 
+## Imported Rooted Setup
+
+This section holds the local-ladder material split out from
+`rho-dyadic-affine-cascade.md`.
+
+For a rooted word, an adjacent `01 -> 10` swap at positions $i,i+1$ changes the
+rooted numerator by
+
+```math
+\rho(\cdots 10\cdots)-\rho(\cdots 01\cdots)
+=-2^i3^r,
+```
+
+where $r$ is the number of one bits strictly to the right of the swapped block.
+Thus moving a one bit left across a zero strictly decreases rooted $\rho$;
+moving a one bit right strictly increases rooted $\rho$.
+
+For leading-one words in a fixed row $(n,u)$, the rooted numerator extrema are
+
+```math
+\rho_{\min}(n,u)=3^u-2^u,
+```
+
+attained by
+
+```text
+1^u0^{n-u},
+```
+
+and
+
+```math
+\rho_{\max}(n,u)
+=3^{u-1}+2^{n-u+1}(3^{u-1}-2^{u-1}),
+```
+
+attained by
+
+```text
+1\,0^{n-u}1^{u-1}.
+```
+
+For cycle coordinates, the relevant object is the rotation vector
+
+```math
+\rho_\bullet(b)
+=
+\bigl(\rho_0(b),\ldots,\rho_{n-1}(b)\bigr),
+```
+
+and the cyclic height statistic
+
+```math
+\rho_{\min}(b)=\min_s\rho_s(b).
+```
+
+For local swaps, all non-crossing roots obey the rooted adjacent-swap rule.
+There is exactly one exceptional root where the swapped adjacent pair crosses
+the root boundary.  This is the root-switch source and the reason rooted
+monotonicity does not immediately prove cyclic local ascent.
+
+The full $\rho$ vector has a cheap rotation recurrence.  Let
+$R=\rho(b_0,\ldots,b_{n-1})$ and $u=\sum_i b_i$.  If the first bit is zero,
+
+```math
+\rho(b_1,\ldots,b_{n-1},b_0)=\frac{R}{2}.
+```
+
+If the first bit is one,
+
+```math
+\rho(b_1,\ldots,b_{n-1},b_0)
+=
+\frac32\bigl(R-3^{u-1}\bigr)+2^{n-1}.
+```
+
+This recurrence is the computational bridge from rooted monotonicity to the
+gap-necklace local-ladder conjecture below.
+
 ## Proven Endpoint Context
 
 The fixed-row global endpoint has a separate centered-walk proof.  Define
