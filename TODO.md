@@ -81,6 +81,7 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 
 ## Priority: P1 Notebook Cleanup
 
+- [x] Add headers, modernize obvious imports, and strip outputs from the retained tree and AB-tree exploration notebooks.
 - [ ] Strip notebook outputs and execution counts unless output is intentionally part of documentation.
 - [ ] Add a short purpose markdown cell to each retained active notebook.
 - [ ] Add a standard header markdown cell to each retained notebook explaining what it does, why it exists, key inputs, key outputs, and current status.

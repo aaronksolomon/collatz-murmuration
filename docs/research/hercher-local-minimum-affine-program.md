@@ -523,3 +523,352 @@ frontier and are not always extremely term-distributed or term-concentrated.
 The reliable signal so far is conditional rather than absolute: once a window
 has a long-rise / concentrated-term profile, its floor is ordinary among
 similar fixed-row peers.
+
+## Local-Affine Pressure And Diffusion
+
+The next probe moved the diffusion question fully into local-minimum affine
+coordinates.  For each block profile $(k_i,\ell_i)$, the tool
+`tools/probe_hercher_affine_pressure.py` builds the actual local system
+
+```math
+x_{i+1}
+=
+\frac{3^{k_i}x_i+c_i}{2^{k_i+\ell_i}},
+```
+
+then scores the rational local-minimum profile by Hercher-facing quantities:
+
+- local-minimum reciprocal load
+  $\min_i x_i\cdot m^{-1}\sum_i 1/x_i$;
+- local profile spread $\max_i x_i/\min_i x_i$;
+- number of expansion blocks $3^{k_i}>2^{k_i+\ell_i}$;
+- largest local congruence modulus $2^{k_i+\ell_i}$;
+- additive pressure
+  $\sum_i c_i/2^{k_i+\ell_i}$ normalized by $\min_i x_i$;
+- effective spread of the composed additive block terms, recorded as inverse
+  Simpson $E/m$ and largest term share.
+
+This should be read as a Hercher-space diagnostic, not as another
+$D\mid\rho$ or $\rho/D$ test.  The additive terms are the offsets in the
+local-minimum recurrence.  They are related to the composed cyclic numerator,
+but the question being asked is local:
+
+```text
+does additive forcing spread make the m-variable local-minimum profile more
+or less useful for Hercher-style size / reciprocal-load pressure?
+```
+
+The first sampled rows give a consistent answer.  Diffuse additive forcing
+regularizes the local-minimum profile:
+
+```text
+row (40,25), high-m diffuse:
+  median local load       0.545
+  median x spread         5.265
+  median additive pressure 0.635
+
+row (40,25), high-m concentrated:
+  median local load       0.235
+  median x spread         24.563
+  median additive pressure 2.226
+```
+
+```text
+row (65,41), high-m diffuse:
+  median local load       0.399
+  median x spread         13.070
+  median additive pressure 0.042
+
+row (65,41), high-m concentrated:
+  median local load       0.167
+  median x spread         78.405
+  median additive pressure 0.131
+```
+
+```text
+row (80,50), high-m diffuse:
+  median local load       0.342
+  median x spread         23.493
+  median additive pressure 2.448
+
+row (80,50), high-m concentrated:
+  median local load       0.144
+  median x spread         166.569
+  median additive pressure 7.690
+```
+
+This is not the hoped-for direct Hercher leverage.  If the intended lower-bound
+argument needs large additive pressure or a spiky local profile to force scale,
+then diffusion weakens that naive pressure.  Diffusion makes the profile
+flatter, raises reciprocal-load regularity, and removes the extreme local
+spikes.  In that sense the first result is a partial negative for using
+diffusion as an additive reducer.
+
+The likely reason is the same mechanism seen in the shifted-$\rho$ Haar /
+exponential-random-walk picture.  Concentrated block terms are rare-path,
+large-deviation events: a few long rise-heavy or badly placed blocks carry a
+large share of the additive mass.  Those events produce low effective
+diffusion, huge local profile spread, and high additive pressure.  Diffuse
+profiles are closer to the typical balanced region of the word process, where
+many moderate blocks share the forcing and the local minima stay more even.
+
+So the structural information was probably being aimed at the wrong inequality.
+The useful implication is not
+
+```text
+diffusion => stronger additive pressure.
+```
+
+The data instead says
+
+```text
+diffusion => regular local-minimum profile,
+concentration => spiky profile with larger additive pressure.
+```
+
+The next theorem target must therefore choose which side Hercher actually uses.
+
+- If Hercher/Simons pressure comes from reciprocal sums, ordering, and many
+  comparable local minima, then diffusion may still help: it creates a stable
+  averaging regime where local estimates are less vulnerable to one exceptional
+  block.
+- If the available lower bound comes from large local additive forcing or
+  profile spikes, then diffusion is the wrong lever and the concentrated
+  profiles are the relevant obstruction class.
+
+The right follow-up is to reconnect this local-affine table with the original
+word discovery in the Haar cascade:
+
+```text
+Haar / exponential random walk
+  => identifies typical diffuse words and rare concentrated branches;
+
+local-minimum affine pressure
+  => tests which branch type strengthens Hercher-native inequalities;
+
+integer admissibility
+  => asks whether the branch type selected by Hercher pressure can also satisfy
+     local congruences, positivity, ordering, and global closure.
+```
+
+Until that last inequality is identified, the result should be treated as a
+clarifying negative control rather than proof progress: diffusion is real
+structure, but it does not automatically become Hercher admissibility pressure.
+
+## Integer Supply Caution And Tree Pivot
+
+The obvious next experiment is to ask whether actual integer trajectories
+supply diffuse or concentrated word profiles.  The helper
+`tools/probe_integer_diffusion_supply.py` ranks saved integer near-return
+windows against sampled fixed-row word baselines and against narrower peers
+with comparable $m$ and max run lengths.
+
+This must be interpreted cautiously.  A near-return window is not a hypothetical
+cycle.  It is only evidence about which finite parity words are supplied by
+ordinary positive integer trajectories under a particular search protocol.  It
+cannot prove that a true integer cycle, assumed not to exist, would be diffuse
+or concentrated.
+
+The first AB-targeted reports show a strong diffuse bias in smaller rows:
+
+```text
+row (65,41), AB-targeted saved windows:
+  median E/m percentile        0.968
+  median top-share percentile  0.037
+  median peer E/m percentile   0.966
+  median peer top percentile   0.049
+```
+
+```text
+row (149,94), AB-targeted saved windows:
+  median E/m percentile        0.933
+  median top-share percentile  0.048
+  median peer E/m percentile   0.946
+  median peer top percentile   0.055
+```
+
+But the signal weakens and becomes search-dependent:
+
+```text
+row (233,147), AB-targeted saved windows:
+  median E/m percentile        0.710
+  median top-share percentile  0.300
+  lowest supplied E/m          0.038
+```
+
+```text
+row (149,94), less AB-targeted positive-row scan:
+  median E/m percentile        0.700
+  median top-share percentile  0.345
+  lowest supplied E/m          0.082
+```
+
+So the current supply read is mixed:
+
+```text
+AB-targeted near-return searches can strongly select diffuse words,
+but ordinary positive-row scans can supply very concentrated words too.
+```
+
+This is exactly why near-cycle experiments are not enough.  They measure
+finite-window supply, not cycle admissibility.  The more appropriate next
+object is a reverse-tree / prefix-admissibility experiment:
+
+```text
+target row or block profile
+  -> enumerate or beam-search positive reverse-tree prefixes
+  -> score prefix word diffusion and local-affine pressure
+  -> compare survival/supply of diffuse vs concentrated prefixes
+```
+
+The repo already has the right starting surface:
+
+- `tools/backward_tree_row_supply.py` for constrained reverse-tree beam search;
+- `tools/beam_search_row_supply.py` for forward seed supply to target rows;
+- `tools/decompose_integer_row_supply.py` for separating row supply from word
+  quality;
+- `tools/exact_reverse_tree_scale_panel.py` for exact small reverse-tree scale
+  panels;
+- legacy notebooks `notebooks/coll_extension.ipynb` and
+  `notebooks/nb trees/*` for older reverse-tree and tree-construction
+  experiments.
+
+This is a better way to reconnect word diffusion to integer structure.  It
+does not ask whether a non-existent cycle is observed.  It asks whether the
+integer tree preferentially supplies, suppresses, or neutrally carries diffuse
+prefixes under row and positivity constraints.  If diffusion is useful for a
+Hercher-style argument, it should appear as a prefix-supply or prefix-scarcity
+phenomenon before exact cycle closure is imposed.
+
+## Reverse-Tree Diffusion Supply Result
+
+The exact prefix version of that experiment now exists in
+`tools/probe_reverse_tree_diffusion_supply.py`.  It enumerates positive
+reverse-tree prefixes from one or more terminal values, scores the forward word
+by the same local-affine diffusion fields, and ranks the supplied prefixes
+against same-row fixed-word baselines.  It also ranks against peers with
+similar $m$ and max run lengths.
+
+The result is a useful negative control:
+
+```text
+positive reverse-tree prefix admissibility does not force diffusion.
+```
+
+For terminal `17`, depth up to `18`, floor `5`, the lowest-diffusion supplied
+prefixes were extreme even relative to same-row word baselines:
+
+```text
+row (17,5): E/m 0.221, top share 0.950,
+            E/m percentile 0.006, peer E/m percentile 0.014;
+
+row (18,6): E/m 0.231, top share 0.928,
+            E/m percentile 0.037, peer E/m percentile 0.043;
+
+row (17,6): E/m 0.237, top share 0.917,
+            E/m percentile 0.010, peer E/m percentile 0.015.
+```
+
+The terminal `1` control gives the same qualitative behavior.  Low-diffusion
+prefixes are naturally supplied by the positive reverse tree, usually through
+long zero-run / sparse-odd structure.  This separates the phenomena:
+
+```text
+AB-targeted near-return windows can be diffuse,
+but the positive integer tree itself carries concentrated prefixes.
+```
+
+Therefore diffusion, high or low, should not be described as a direct
+conditioner of cycle limits.  It is a real word statistic and sometimes a
+search-protocol statistic, but it is not by itself an integer-prefix
+admissibility obstruction.  Any Hercher use would need extra hypotheses, such
+as bounded run lengths, high local-minimum count, reciprocal-load constraints,
+scale-drift windows, or modular compatibility.
+
+## Integer-Supply Cross-Domain Program
+
+The integer-supply, adversarial AB-floor, tailored reverse-tree, and
+cross-domain survey work has moved to
+`docs/research/integer-supply-cross-domain-program.md`.  That thread is related
+to the Hercher local-minimum affine program, but it now uses integer trajectory
+supply as the outer filter and compares supplied words across several domains:
+
+- AB floor / reciprocal-prefix mass;
+- Hercher local-minimum affine quantities;
+- $\rho$ / Haar / dyadic cascade quantities;
+- endpoint return quality and reverse-tree supply;
+- modular color context.
+
+The Hercher-facing takeaway is currently:
+
+```text
+integer-supplied near-critical words have suppressed AB floor and poor
+reciprocal-prefix mass placement, but this is an experimental supply fact,
+not yet a theorem about hypothetical cycles.
+```
+
+The most recent cross-domain survey on row $(317,200)$ found that supplied
+terminals are not high-floor outliers even relative to a crude random fixed-row
+baseline:
+
+```text
+AB floor top:
+  AB       1.000
+  random   0.345
+  supplied 0.173
+
+weighted loss top:
+  AB       0.000
+  random   4.980
+  supplied 4.706
+
+AB deficit area top:
+  AB       0.000
+  random   0.481
+  supplied 0.482
+```
+
+This keeps integer supply attractive as a search filter, but the current data
+does not yet supply a clean Hercher-style proof lever.  The next search
+direction belongs in the cross-domain note: build more diverse forward terminal
+supply and search anchored local neighborhoods around supplied words.
+
+## Colored / Modular Tree Direction
+
+The older colored-tree work is relevant to that last point.  The modules
+`collatz.colorint` and `collatz.ctree` define a reverse-tree view where integer
+nodes are colored by small modular residue classes:
+
+- odd values use residue classes modulo `6`;
+- even values use residue classes modulo `9`;
+- `Ctree` nodes expose `.color`, `.iscolor(...)`, and filter/highlight hooks;
+- `Filter.color(...)` can build modular-color subtrees.
+
+The associated notebooks are `notebooks/coll_extension.ipynb` and
+`notebooks/nb trees/*`, plus the AB graph/tree notebooks.  This material has
+not yet been folded into the new reverse-state probes, but it points to a more
+promising class of Hercher-facing tests:
+
+```text
+reverse-tree prefix supply
+  + modular color / residue transitions
+  + row and local-minimum block statistics
+  => search for integer-native conditioners of Hercher bounds.
+```
+
+This is likely more relevant than diffusion alone.  Diffusion measures how
+word mass is spread; color/modular structure measures which integer residue
+classes the tree actually supplies and how branches can continue.  A useful
+next probe would take the exact reverse states from
+`tools/probe_reverse_tree_diffusion_supply.py`, attach `ColInt.color` sequences
+and transition counts, then ask whether color patterns correlate with:
+
+- survival under floor / scale-drift constraints;
+- high or low diffusion;
+- local reciprocal-load pressure;
+- long-run concentration;
+- target-row supply.
+
+If a Hercher-style bound can be improved computationally, this modular tree
+layer is a better candidate for the missing integer-native structure than
+diffusion by itself.

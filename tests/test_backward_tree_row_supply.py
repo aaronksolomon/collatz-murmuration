@@ -6,6 +6,7 @@ from tools.backward_tree_row_supply import (
     forward_endpoint,
     initial_states,
     progress_error,
+    remaining_odd_pressure,
     reverse_children,
     score_state,
     target_feasible,
@@ -57,6 +58,19 @@ def test_progress_error_uses_partial_ratio() -> None:
     assert progress_error(state, (8, 5)) == (0.5, abs(3 / 4 - 5 / 8))
 
 
+def test_remaining_odd_pressure_tracks_late_density_need() -> None:
+    state = ReverseState(
+        current=1,
+        terminal=1,
+        depth=4,
+        odd_steps=2,
+        min_value=1,
+        reverse_bits=(1, 0, 1, 0),
+    )
+
+    assert remaining_odd_pressure(state, (8, 5)) == 3 / 4
+
+
 def test_score_state_detects_row_hit() -> None:
     state = ReverseState(
         current=19,
@@ -70,6 +84,7 @@ def test_score_state_detects_row_hit() -> None:
     score = score_state(state, ((5, 3),))
 
     assert score.hit_row == (5, 3)
+    assert score.best_remaining_odd_pressure == 0.0
     assert score.state.return_bits > 3
     assert score.state.scale_drift_bits < 0.2
 

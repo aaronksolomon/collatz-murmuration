@@ -26,6 +26,7 @@ Current written source:
 
 - `rho-dyadic-affine-cascade.md`
 - `rho-fixed-row-cascade-analysis.md`
+- `integer-supply-cross-domain-program.md`
 - `rho-divisibility-tree-probe.md`
 - `qodd-boundedness-recurrence.md`
 - `knight-high-cycle-bridge.md`
@@ -71,6 +72,12 @@ Current integer-admissibility read:
 - $Q_{\text{odd}}$ boundedness is parked as a negative/clarifying route:
   fixed-denominator fibers are exact `3x+q` numerator systems, not an easier
   ambient boundedness problem.
+- `integer-supply-cross-domain-program.md` is the active way to keep the
+  sparse overlay organized: use actual integer-supplied words as the outer
+  filter, then score them across $\rho$/Haar mass, AB floor, Hercher local-minimum
+  fields, endpoint return, reverse-tree supply, and modular context.  The
+  current $(317,200)$ survey shows supplied words below the random fixed-row
+  high-floor tail, with high weighted-loss and AB-prefix-deficit signatures.
 
 Immediate artifact:
 
@@ -82,6 +89,9 @@ Immediate artifact:
 - leave integer admissibility as a future overlay: ask later whether the
   residue layer is provably equidistributed or independent enough over
   structured word classes;
+- use `tools/supply_cross_domain_survey.py` and
+  `tools/tailored_trace_reverse_probe.py` to maintain the current
+  integer-supply dashboard and saved-terminal replay workflow;
 - if the effective-diffuseness theorem is assumed true, the best application is
   not direct divisibility.  First test whether Hercher local-minimum affine
   inequalities improve when high-$R$ words must satisfy $E/m\ge 0.80$; if not,

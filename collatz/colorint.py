@@ -129,10 +129,10 @@ class ColInt:
             raise UnknownColorError(color)
         
         if even(val):
-            return mod6(val) in cls.MODSET6[color]
+            return mod9(val) in cls.MODSET9.get(color, frozenset())
         
         else:
-            return mod9(val) in cls.MODSET9[color]
+            return mod6(val) in cls.MODSET6.get(color, frozenset())
     
     @classmethod
     def isred(cls, val):
@@ -177,4 +177,3 @@ class ColInt:
         display(HTML(f'<span style="color:{color};">{cls.pair(val)}</span>'))
     
         
-

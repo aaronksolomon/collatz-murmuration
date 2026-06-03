@@ -62,10 +62,11 @@ class StateScore:
     state: ReverseState
     best_progress: float
     best_prefix_error: float
+    best_remaining_odd_pressure: float
     hit_row: tuple[int, int] | None
 
     @property
-    def sort_key(self) -> tuple[float, float, float, float, float]:
+    def sort_key(self) -> tuple[float, float, float, float, float, float]:
         """Return descending sort coordinates for beam retention."""
         hit = 1.0 if self.hit_row is not None else 0.0
         q_bits = self.state.return_bits if self.hit_row is not None else -1.0
@@ -73,6 +74,7 @@ class StateScore:
             hit,
             q_bits,
             self.best_progress,
+            -self.best_remaining_odd_pressure,
             -self.state.scale_drift_bits,
             -self.best_prefix_error,
         )
@@ -135,24 +137,38 @@ def progress_error(state: ReverseState, row: tuple[int, int]) -> tuple[float, fl
     return state.depth / length, abs(state.odd_steps / state.depth - odd_steps / length)
 
 
+def remaining_odd_pressure(state: ReverseState, row: tuple[int, int]) -> float:
+    """Return odd share still needed to complete a feasible target row."""
+    length, odd_steps = row
+    remaining_depth = length - state.depth
+    remaining_odds = odd_steps - state.odd_steps
+    if remaining_depth == 0:
+        return 0.0
+    return remaining_odds / remaining_depth
+
+
 def score_state(state: ReverseState, target_rows: tuple[tuple[int, int], ...]) -> StateScore:
     """Score one reverse state against target rows."""
     best_progress = 0.0
     best_error = 1.0
+    best_pressure = 1.0
     hit_row = None
     for row in target_rows:
         if not target_feasible(state, row):
             continue
         progress, error = progress_error(state, row)
-        if (progress, -error) > (best_progress, -best_error):
+        pressure = remaining_odd_pressure(state, row)
+        if (progress, -pressure, -error) > (best_progress, -best_pressure, -best_error):
             best_progress = progress
             best_error = error
+            best_pressure = pressure
         if state.depth == row[0] and state.odd_steps == row[1]:
             hit_row = row
     return StateScore(
         state=state,
         best_progress=best_progress,
         best_prefix_error=best_error,
+        best_remaining_odd_pressure=best_pressure,
         hit_row=hit_row,
     )
 
@@ -215,6 +231,7 @@ def backward_beam_search(
     beam_size: int,
     terminals: tuple[int, ...] = (),
     max_scale_drift_bits: float | None = None,
+    verbose: bool = True,
     rng: random.Random,
 ) -> list[StateScore]:
     """Run constrained reverse-tree beam search."""
@@ -229,7 +246,8 @@ def backward_beam_search(
     )
     scores = [score_state(state, target_rows) for state in states]
     beam = dedupe_top(scores, limit=beam_size)
-    print_round(0, beam)
+    if verbose:
+        print_round(0, beam)
     for depth in range(1, max_depth + 1):
         candidates = []
         for score in beam:
@@ -247,7 +265,9 @@ def backward_beam_search(
         if not candidates:
             break
         beam = dedupe_top(candidates, limit=beam_size)
-        if depth == 1 or depth == max_depth or depth % max(1, max_depth // 10) == 0:
+        if verbose and (
+            depth == 1 or depth == max_depth or depth % max(1, max_depth // 10) == 0
+        ):
             print_round(depth, beam)
     return beam
 
@@ -261,7 +281,9 @@ def print_round(depth: int, beam: list[StateScore]) -> None:
         f"terminal_bits={log2(best.state.terminal):.1f} "
         f"scale_drift={best.state.scale_drift_bits:.3f} "
         f"odd={best.state.odd_steps} progress={best.best_progress:.4f} "
-        f"prefix_error={best.best_prefix_error:.5f} Q={best.state.return_bits:.3f} "
+        f"prefix_error={best.best_prefix_error:.5f} "
+        f"odd_pressure={best.best_remaining_odd_pressure:.3f} "
+        f"Q={best.state.return_bits:.3f} "
         f"hit={hit}"
     )
 
@@ -271,16 +293,17 @@ def print_results(beam: list[StateScore], *, top: int) -> None:
     print()
     print(
         "| start | end | depth | u | progress | prefix error | scale drift | "
-        "Q bits | hit row | min bits |"
+        "odd pressure | Q bits | hit row | min bits |"
     )
-    print("|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|")
+    print("|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|")
     for score in beam[:top]:
         state = score.state
         hit = "-" if score.hit_row is None else f"({score.hit_row[0]},{score.hit_row[1]})"
         print(
             f"| {state.current} | {state.terminal} | {state.depth} | {state.odd_steps} | "
             f"{score.best_progress:.4f} | {score.best_prefix_error:.5f} | "
-            f"{state.scale_drift_bits:.3f} | {state.return_bits:.3f} | {hit} | "
+            f"{state.scale_drift_bits:.3f} | {score.best_remaining_odd_pressure:.3f} | "
+            f"{state.return_bits:.3f} | {hit} | "
             f"{log2(state.min_value):.1f} |"
         )
 

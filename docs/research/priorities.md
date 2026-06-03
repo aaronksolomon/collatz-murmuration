@@ -47,6 +47,15 @@ does not visibly improve residual density, missing denominator bits, or
 denominator absorption.  Its value remains structural unless a specific
 Hercher/Simons inequality can use the load-spread constraint.
 
+Integer-supply update: the current session split a new related thread into
+`integer-supply-cross-domain-program.md`.  That program uses actual
+integer-supplied words as the outer filter, then surveys them across $\rho$/Haar
+mass, AB floor, Hercher local-minimum fields, endpoint return, reverse-tree
+supply, and modular context.  The first $(317,200)$ dashboard shows supplied
+terminals below the random fixed-row high-floor tail, with high weighted loss
+and high AB-prefix deficit.  This is useful for organizing search, but it is
+not yet a Hercher-style proof lever.
+
 Clarification for a possible Hercher analogue: the interesting generalization
 is not to `mx+q` maps.  It is to search, inside the positive-integer primitive
 local-minimum cycle setting, for a second Hercher-style admissibility
@@ -79,29 +88,35 @@ Current working order:
    $D\mid\rho$.  A future useful target is a negative/equidistribution theorem
    for $\rho\bmod D$ over structured word classes, not another broad signal
    hunt.
-3. **Block-level residual and cycle-condition sharpening.**  Study
+3. **Integer-supply cross-domain dashboard.**  Maintain saved forward terminal
+   supply and survey supplied words against AB, random fixed-row baselines,
+   $\rho$/Haar mass, Hercher quantities, and modular context.  The immediate
+   practical search direction is more diverse forward terminal supply plus
+   anchored local neighborhoods around supplied words, not wider global
+   reverse beams.
+4. **Block-level residual and cycle-condition sharpening.**  Study
    $\rho(b)-D(n,u)x$, $D\mid\rho$, parity-cylinder distance, reciprocal-load
    pressure, local-minimum count, and rise/fall spacing in the same tables.
    Keep this parked unless it is driven by a concrete metric or negative
    theorem.
-4. **Symbolic power cosets as algebraic support.**  Use the PCS notebooks and
+5. **Symbolic power cosets as algebraic support.**  Use the PCS notebooks and
    `symbolic-power-coset-mining.md` to clarify admissible parity cylinders,
    affine semigroup/coset structure, and symbolic constraints on prefix
    recurrences.  Keep this supporting and formula-driven unless it exposes a
    concrete admissibility invariant.
-5. **Generalized `mx+d` extensions.**  Use generalized maps as comparison
+6. **Generalized `mx+d` extensions.**  Use generalized maps as comparison
    laboratories to separate Collatz-specific features from generic affine
    recurrence/coset behavior.  The new $Q_{\text{odd}}$ fiber result makes
    stable denominator fibers literal `3x+q` systems, but this remains a
    comparison/control track unless it feeds the Hercher-$\rho$ bridge or a
    genuinely new residue/equidistribution statistic.
-6. **Blue Aly / torus mapping project.**  Keep this as a visualization and
+7. **Blue Aly / torus mapping project.**  Keep this as a visualization and
    geometric-intuition track for near returns, recurrence drift, and residue
    behavior.  Promote it only if it yields a specific statistic or invariant.
-7. **Direct $Q_{\text{odd}}$ boundedness.**  Park as a negative/clarifying
+8. **Direct $Q_{\text{odd}}$ boundedness.**  Park as a negative/clarifying
    result.  Reuse the fixed-fiber recurrences and denominator facts as
    background, but do not widen this into another main proof search.
-8. **Local ladder proof closure.**  Park proof effort unless a recurrence-side
+9. **Local ladder proof closure.**  Park proof effort unless a recurrence-side
    or integer-admissibility use appears.  If it does, return to the proof with
    a clearer payoff.
 
