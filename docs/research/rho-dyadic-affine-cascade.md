@@ -352,6 +352,93 @@ The pair detail is
 Thus Haar / Walsh analysis is native to this object.  Ordinary Fourier plots
 are useful diagnostics, but the exact structure is dyadic.
 
+### Walsh Scale-Energy Closed Forms
+
+**Low block.**  Since $W_0 = [5]$ (a single element), iterating
+$W_{k+1}^{\text{low}} = (8/3)W_k$ gives immediately
+
+```math
+W_k^{\text{low}}[0] = 5\left(\frac{8}{3}\right)^k.
+```
+
+This is just $2^k E[F_k] = 2^k \cdot 5(4/3)^k = 5(8/3)^k$: the $j=0$ Walsh
+coefficient equals the layer sum, which grows as $(8/3)^k$.
+
+**High block ($j=0$ component).**  Because $W_k[0] = 5(8/3)^k$, the
+$j=0$ component of the high-block recurrence evaluates at each step as
+
+```math
+W_{k+1}^{\text{high}}[0]
+=\frac43\cdot 5\left(\frac{8}{3}\right)^k+\frac23\cdot 2^k.
+```
+
+Shifting the index gives the closed form for $k\ge1$:
+
+```math
+W_k^{\text{high}}[0]
+=\frac{20}{3}\left(\frac{8}{3}\right)^{k-1}+\frac{2^k}{3}.
+```
+
+Verification: $k=1$ gives $20/3+2/3=22/3$, which equals $F(0)-F(1)=31/3-3
+=22/3$ (the first Haar detail coefficient). $\checkmark$
+
+**High-to-low ratio.**  Dividing by $W_k^{\text{low}}[0]=5(8/3)^k$:
+
+```math
+\frac{W_k^{\text{high}}[0]}{W_k^{\text{low}}[0]}
+=\frac12+\frac{1}{15}\left(\frac34\right)^k
+\;\longrightarrow\;\frac12.
+```
+
+The first Haar detail coefficient, normalized by the layer sum, converges to
+$1/2$ from above.  This is the statement that the cascade becomes
+asymptotically self-similar at scale: detail energy equals half the low energy
+per coefficient in the large-depth limit.
+
+**Haar detail coefficient and scale energy.**  With the mean-normalized
+variable $G_k = F_k/(4/3)^k$, define the Haar detail at depth $k$ as
+
+```math
+h_k(a)=\frac{G_{k+1}(a0)-G_{k+1}(a1)}{2}=\frac12 G_k(a)+c_k,
+\quad c_k=\frac{1}{3(4/3)^{k+1}}.
+```
+
+Since $E[G_k]=5$ and $c_k\to 0$, the expected detail is $E[h_k]=5/2+c_k\to5/2$.
+The Haar detail variance (over the uniform layer distribution) is
+
+```math
+\operatorname{Var}(h_k)=\frac14\operatorname{Var}(G_k)=\frac{V_k}{4},
+```
+
+where $V_k=\operatorname{Var}(G_k)\sim(5/4)^k$ grows as the layer variance.
+Therefore the **per-element Haar detail energy at depth $k$** is
+
+```math
+E[h_k^2]=\frac{V_k+25}{4}+5c_k+c_k^2.
+```
+
+For large $k$ the $c_k$ terms vanish and
+
+```math
+E[h_k^2]\;\sim\;\frac{V_k+25}{4}.
+```
+
+The variance term $V_k\sim(5/4)^k$ eventually dominates the constant $25$,
+so scale energy grows without bound at the rate $(5/4)^k / 4$ per element.
+This matches the moment-growth formula $\lambda_2=5/4$: the scale energy at
+depth $k$ grows at the same rate as the layer variance.
+
+**Summary of growth rates.**
+
+| Quantity | Growth rate |
+|---|---|
+| Layer mean $E[F_k]$ | $(4/3)^k$ |
+| Layer sum $W_k^{\text{low}}[0]$ | $(8/3)^k$ |
+| Layer variance $V_k$ | $(5/4)^k$ |
+| Per-element Haar detail energy $E[h_k^2]$ | $(5/4)^k/4$ |
+| Mean-subtracted layer energy $2^k V_k$ | $(5/2)^k$ |
+| Total layer energy $2^k E[F_k^2]$ | $25(32/9)^k$ (mean dominates) |
+
 ## Fixed-Row Pullback To Rho
 
 The strongest Collatz-side bridge is fixed-row conditioning.  When $(n,u)$ is

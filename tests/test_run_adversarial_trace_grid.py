@@ -1,4 +1,8 @@
-from tools.run_adversarial_trace_grid import TracePool, summarize_pool
+import argparse
+
+import pytest
+
+from tools.run_adversarial_trace_grid import TracePool, parse_m_band, summarize_pool
 
 
 class DummyModular:
@@ -46,3 +50,33 @@ def test_summarize_pool_applies_nested_m_filters_to_same_candidates() -> None:
     assert all_summary.floor_top == 0.9
     assert filtered_summary.matched == 2
     assert filtered_summary.floor_top == 0.7
+
+
+def test_summarize_pool_labels_closed_m_band() -> None:
+    pool = TracePool(
+        row=(10, 6),
+        seen=3,
+        eligible=3,
+        candidates=(
+            DummyCandidate(0.9, 2),
+            DummyCandidate(0.7, 4),
+            DummyCandidate(0.5, 6),
+        ),
+    )
+
+    summary = summarize_pool(
+        pool,
+        min_local_minima=3,
+        max_local_minima=5,
+        min_return_bits=None,
+    )
+
+    assert summary.label == "m=3-5"
+    assert summary.matched == 1
+    assert summary.floor_top == 0.7
+
+
+def test_parse_m_band_rejects_bad_ranges() -> None:
+    assert parse_m_band("60:70") == (60, 70)
+    with pytest.raises(argparse.ArgumentTypeError):
+        parse_m_band("70:60")

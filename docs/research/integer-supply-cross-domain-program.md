@@ -260,6 +260,42 @@ thin return-conditioned slice whose reciprocal-prefix mass is poorly placed
 compared with AB, and whose cyclic $\rho$ extrema are also below the random upper
 tail.
 
+## Supplied AB-Floor Trend
+
+The current saved grid and tailored-search data can be aggregated by
+`tools/supply_floor_trend.py`.  The best observed supplied floors by row are:
+
+```text
+row (65,41):   top 0.591, Q bits 6.439;
+row (149,94):  top 0.400, Q bits 6.730;
+row (233,147): top 0.188, Q bits 7.095;
+row (317,200): top 0.176, Q bits 7.584;
+row (400,251): top 0.078, Q bits -1.813;
+row (402,253): top 0.053, Q bits -0.009.
+```
+
+A crude log-linear fit over all current best rows gives:
+
+```text
+log(top) = -0.028 - 0.00725 n,
+half-life about 95.6 rows.
+```
+
+Restricting to rows with positive or unknown return quality gives the less
+steep provisional fit:
+
+```text
+log(top) = -0.214 - 0.00522 n,
+half-life about 132.7 rows.
+```
+
+This trendline is not proof-grade.  The data are produced by heterogeneous
+search settings, and the positive-return fit has only four strong points.
+Still, it is an attractive target: if best integer-supplied AB floor decays
+with row length even roughly exponentially, then a Hercher-style cycle-length
+bound could aim for an explicit supplied-floor ceiling rather than trying to
+classify all symbolic fixed-row words.
+
 ## Current Read
 
 The current data shape is:
@@ -285,6 +321,106 @@ It is:
    not just exact row and endpoint return.
 ```
 
+The immediate mass-placement mechanism experiment is:
+
+```text
+for each supplied terminal cohort and row:
+  compare supplied words, random fixed-row words, and high-floor symbolic words
+  by:
+    - AB floor;
+    - weighted loss and AB-prefix deficit area;
+    - early reciprocal-mass shares;
+    - cyclic rho minimum/spread;
+    - Hercher load, local-minimum count, and effective block ratio;
+  then test whether raising AB floor requires moving into a mass-placement
+  tail that integer supply systematically undersupplies.
+```
+
+The hard mechanism question is whether this mass-placement deficit is caused
+by trajectory survival/return constraints, local-minimum positivity/order
+constraints, or a residue/modular compatibility layer.  Current data favors
+survival/return-conditioned mass placement over modularity.
+
+## Background Probe Queue
+
+Longer probes can be launched through `tools/probe_job_queue.py`.  The queue is
+SQLite-backed, writes logs under `working_data/probe_job_logs/`, and is intended
+for set-and-forget overnight runs:
+
+```bash
+uv run python tools/probe_job_queue.py submit \
+  --name beam-317-200 \
+  --cmd "uv run python tools/beam_mass_supply_search.py --row 317,200 --rounds 64 --beam-size 512"
+
+uv run python tools/probe_job_queue.py list
+uv run python tools/probe_job_queue.py show 1
+uv run python tools/probe_job_queue.py tail 1
+```
+
+Generic probes get completion reporting when they print one of:
+
+```text
+PROGRESS current/total
+progress=12.5
+12.5%
+```
+
+This keeps the platform deliberately small: a persisted job table, detached
+subprocesses, logs, runtime, exit status, cancellation, and optional progress
+parsing.  Probe-specific checkpointing and CSV writing remain inside each probe.
+
+## Trajectory Structure Classification
+
+The current best factorization of integer trajectory-window supply is:
+
+```text
+integer trajectory supply
+  = survival to length n
+  x row event: odd count u
+  x run event: local-minimum count m
+  x placement event: AB floor / cascade mass profile
+  x endpoint event: near return / closure quality.
+```
+
+The overnight `mtail_*` probes indicate that the first large drop is explained
+well by the row event alone.  For the near-critical rows studied here,
+`u/n \approx 0.63`, and
+
+```text
+D(u/n || 1/2) \approx 0.034.
+```
+
+The observed supplied-window rate across positive rows fits:
+
+```text
+log(match/seed) = 2.999 - 0.03530 n,
+half-life about 19.6 rows.
+```
+
+This slope is essentially the Bernoulli row large-deviation cost.  Survival
+does decline, but much more slowly than exact-row supply.  Conditional on row
+supply, the observed local-minimum bands are close to the random fixed-row
+cyclic run-count baseline, using
+
+```math
+P(M=k \mid n,u)
+  = \frac{n}{k}
+    \frac{\binom{u-1}{k-1}\binom{n-u-1}{k-1}}{\binom{n}{u}}.
+```
+
+Thus the clean current model is:
+
+```text
+1. exact near-critical row supply is a parity large-deviation event;
+2. supplied m is roughly random-fixed-row typical, not AB-like;
+3. AB/high-floor structure requires an additional placement tail;
+4. near-return/cycle closure is a further endpoint tail.
+```
+
+The reusable classifier is `tools/trajectory_structure_classifier.py`; the
+current report is written to
+`working_data/trajectory_structure_classification_mtail_current.md`.
+
 ## Artifacts
 
 Tools:
@@ -294,6 +430,10 @@ Tools:
 - `tools/backward_tree_row_supply.py`
 - `tools/tailored_trace_reverse_probe.py`
 - `tools/supply_cross_domain_survey.py`
+- `tools/supply_floor_trend.py`
+- `tools/beam_mass_supply_search.py`
+- `tools/probe_job_queue.py`
+- `tools/trajectory_structure_classifier.py`
 
 Notebooks and saved working data:
 
@@ -301,6 +441,7 @@ Notebooks and saved working data:
 - `working_data/forward_terminals_317_200_120k_seed20270603.csv`
 - `working_data/tailored_trace_reverse_317_200_replay_beam32768.csv`
 - `working_data/supply_cross_domain_survey_317_200_seed20270603.md`
+- `working_data/supply_floor_trend_current.md`
 
 Related notes:
 

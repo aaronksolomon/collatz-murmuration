@@ -23,6 +23,19 @@ from tools.adversarial_trace_floor import TraceFloorCandidate, candidate_for_win
 from tools.survey_integer_near_cycles import BitScan, parse_bit_scan, parse_row, seeds_for_scan
 
 
+def parse_m_band(text: str) -> tuple[int, int]:
+    """Parse a local-minimum band as MIN:MAX, inclusive."""
+    try:
+        left, right = text.split(":", 1)
+        minimum = int(left)
+        maximum = int(right)
+    except ValueError as exc:
+        raise argparse.ArgumentTypeError("m bands must look like MIN:MAX") from exc
+    if minimum < 0 or maximum < minimum:
+        raise argparse.ArgumentTypeError("m band must satisfy 0 <= MIN <= MAX")
+    return minimum, maximum
+
+
 @dataclass(frozen=True)
 class GridJob:
     """One row adversarial scan job."""
@@ -67,9 +80,11 @@ class GridSummary:
     def label(self) -> str:
         """Return compact filter label."""
         parts = []
-        if self.min_local_minima is not None:
+        if self.min_local_minima is not None and self.max_local_minima is not None:
+            parts.append(f"m={self.min_local_minima}-{self.max_local_minima}")
+        elif self.min_local_minima is not None:
             parts.append(f"m>={self.min_local_minima}")
-        if self.max_local_minima is not None:
+        elif self.max_local_minima is not None:
             parts.append(f"m<={self.max_local_minima}")
         if self.min_return_bits is not None:
             parts.append(f"Q>={self.min_return_bits:g}")
@@ -112,6 +127,7 @@ def summarize_pool(
     )
     floor_profile = tuple(candidate.ab_floor_ratio for candidate in candidates)
     top = max(candidates, key=candidate_key) if candidates else None
+
     def average(values: tuple[float, ...]) -> float | None:
         if not values:
             return None
@@ -138,15 +154,9 @@ def summarize_pool(
         avg_m=average(tuple(float(candidate.local_minima) for candidate in candidates)),
         avg_return_bits=average(tuple(candidate.return_bits for candidate in candidates)),
         avg_floor=average(floor_profile),
-        avg_green_share=average(
-            tuple(candidate.modular.green_share for candidate in candidates)
-        ),
-        avg_black_share=average(
-            tuple(candidate.modular.black_share for candidate in candidates)
-        ),
-        avg_white_share=average(
-            tuple(candidate.modular.white_share for candidate in candidates)
-        ),
+        avg_green_share=average(tuple(candidate.modular.green_share for candidate in candidates)),
+        avg_black_share=average(tuple(candidate.modular.black_share for candidate in candidates)),
+        avg_white_share=average(tuple(candidate.modular.white_share for candidate in candidates)),
     )
 
 
@@ -356,6 +366,7 @@ def main() -> None:
     parser.add_argument("--scan", action="append", type=parse_bit_scan)
     parser.add_argument("--row", action="append", type=parse_row)
     parser.add_argument("--min-m", action="append", type=int, default=[])
+    parser.add_argument("--m-band", action="append", type=parse_m_band, default=[])
     parser.add_argument("--no-unfiltered", action="store_true")
     parser.add_argument("--min-return-bits", type=float)
     parser.add_argument("--max-steps", type=int, default=2_000)
@@ -371,10 +382,11 @@ def main() -> None:
 
     rows = tuple(args.row or ((65, 41),))
     scans = tuple(args.scan or (BitScan(20, 24, samples=5_000),))
-    min_filters: list[int | None] = []
+    filters: list[tuple[int | None, int | None]] = []
     if not args.no_unfiltered:
-        min_filters.append(None)
-    min_filters.extend(args.min_m)
+        filters.append((None, None))
+    filters.extend((min_m, None) for min_m in args.min_m)
+    filters.extend(args.m_band)
     jobs = [
         GridJob(
             row=row,
@@ -387,21 +399,27 @@ def main() -> None:
         for row_index, row in enumerate(rows)
     ]
 
+    pools_list: list[TracePool] = []
     if args.workers == 1:
-        pools = tuple(run_job(job) for job in jobs)
+        for index, job in enumerate(jobs, start=1):
+            pools_list.append(run_job(job))
+            print(f"PROGRESS {index}/{len(jobs)}", flush=True)
     else:
         with ProcessPoolExecutor(max_workers=args.workers) as executor:
-            pools = tuple(executor.map(run_job, jobs))
+            for index, pool in enumerate(executor.map(run_job, jobs), start=1):
+                pools_list.append(pool)
+                print(f"PROGRESS {index}/{len(jobs)}", flush=True)
+    pools = tuple(pools_list)
 
     summaries = tuple(
         summarize_pool(
             pool,
             min_local_minima=min_m,
-            max_local_minima=None,
+            max_local_minima=max_m,
             min_return_bits=args.min_return_bits,
         )
         for pool in pools
-        for min_m in min_filters
+        for min_m, max_m in filters
     )
 
     print_report(summaries)
