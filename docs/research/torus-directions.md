@@ -1,5 +1,10 @@
 # Torus-Based Exploration: ×2 and ×3 Dynamics
 
+The analytic content of the torus program — the exact cycle closure equation,
+the exponential squeeze on trajectory values, and the new $\Xi$ and $\theta$
+coordinates — is now developed in `torus-cycle-closure-equation.md`.  This note
+retains the embedding setup, Furstenberg context, and visual exploration targets.
+
 ## Core Idea
 
 For any positive integer $N$ in a Collatz orbit, map it to the 2D torus

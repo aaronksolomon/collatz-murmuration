@@ -57,6 +57,39 @@ The AB line is therefore parked as an active bound-improvement program unless a
 new integer-admissibility principle or a much sharper survivor constraint
 appears.
 
+## Latest AB-Neighborhood Refinement
+
+The later AB-neighborhood pass narrowed the negative result.  The issue is not
+that weighted coordinates are useless; it is that they do not collapse the
+survivor class by themselves.
+
+Inside small weight-preserving Hamming shells around AB, some rows have
+structured positive residuals for $\operatorname{floor}(b)L_k(b)-L_k(AB)$.
+Those residual-positive words are low weighted-loss, low AB-prefix-deficit
+survivors.  They retain most of the AB floor and improve selected early
+candidate-correction shares.
+
+The attempted simple classifiers failed:
+
+- raw Hamming distance is too coarse;
+- direct rooted transport is not sufficient;
+- local arc profile alone is meaningful but under-compresses the family.
+
+The best compact coordinate found so far is global: low-$\rho$ rank
+displacement relative to AB.  The current local-global model is:
+
+```text
+residual-positive move
+  = low-loss AB-neighborhood survivor
+  + favorable low-rho displacement pattern
+  + local arc profile explaining how the displacement is created.
+```
+
+This parks the naive Lemma-D weighted-move route as a direct theorem attempt.
+It remains useful as a diagnostic for the integer-tree cylinder program,
+because it identifies what a dangerous symbolic low-loss completion must
+preserve and which low-$\rho$ coordinates it must move.
+
 ## Coordinate Systems To Compare
 
 The next search should compare several coordinate systems on the same objects.

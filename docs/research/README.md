@@ -59,6 +59,17 @@ named results, and status summaries should be reflected here.
   program around local-minimum count $m$, descent defect $L-m$, and the
   question of whether integer admissibility pushes words away from the
   maximal-alternation boundary.
+- `trajectory-structure-supply.md` records the broad integer trajectory-window
+  supply model: row large-deviation cost, fixed-row-like $m$ supply, AB floor /
+  Haar-loss placement tails, and endpoint return as a later filter.
+- `integer-tree-cylinder-program.md` records the focused integer-supply /
+  cylinder / tail-cap program.  Its latest appends include the entry-scale
+  counter spikes, the triangular residue counter that reaches row `(317,184)`,
+  the symbolic correction-distribution refresh, the coupled scale/cap frontier,
+  and the cylinder-conditioned scale/cap replay.  Current read: named cylinders
+  are useful supply strata but not a standalone symbolic-tail mechanism; the
+  main proof-facing route is now recurrence-backed scale/cap certification plus
+  a finite-minimum/integrality cutoff.
 - `analytic-residue-bridge.md` records the first analytic / adelic detour for
   the cyclic numerator residue problem and narrows it to primewise residue
   distribution on structured high-floor word families.
@@ -128,7 +139,8 @@ named results, and status summaries should be reflected here.
 - `near-neutral-trajectories.md` studies near-neutral integer windows,
   pairwise integer near returns, bridge-range ideas, and the weighted AB defect
   pilot. It now records the negative survivor-collapse test that parks the first
-  AB weighted-loss route as an active bound program.
+  AB weighted-loss route as an active bound program; the newer AB-neighborhood
+  weighting refinement is tracked in `integer-tree-cylinder-program.md`.
 - `../notebook-theme-map.md` records the side interest in realized
   power-collision denominators: prime divisibility of $2^m - 3^u$ is elementary,
   but the rational-cycle question is which collisions are realized by

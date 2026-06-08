@@ -9,6 +9,7 @@ import random
 from concurrent.futures import ProcessPoolExecutor
 from dataclasses import dataclass
 from pathlib import Path
+from typing import Iterable
 
 try:
     from tools._bootstrap import ensure_project_root_on_path
@@ -41,11 +42,9 @@ class GridJob:
     """One row adversarial scan job."""
 
     row: tuple[int, int]
-    scans: tuple[BitScan, ...]
+    seeds: range | tuple[int, ...]
     max_steps: int
     floor_bits: int | None
-    odd_only: bool
-    seed: int
 
 
 @dataclass(frozen=True)
@@ -110,6 +109,34 @@ class TracePool:
     candidates: tuple[TraceFloorCandidate, ...]
 
 
+def chunked(values: range | list[int], size: int) -> Iterable[range | tuple[int, ...]]:
+    """Yield bounded chunks without materializing exhaustive seed ranges."""
+    if size <= 0:
+        raise ValueError("chunk size must be positive")
+    if isinstance(values, range):
+        for start_index in range(0, len(values), size):
+            end_index = min(start_index + size, len(values))
+            yield values[start_index:end_index]
+        return
+
+    for start_index in range(0, len(values), size):
+        yield tuple(values[start_index : start_index + size])
+
+
+def merge_pool(existing: TracePool | None, update: TracePool) -> TracePool:
+    """Merge one completed chunk into a row pool."""
+    if existing is None:
+        return update
+    if existing.row != update.row:
+        raise ValueError("cannot merge pools for different rows")
+    return TracePool(
+        row=existing.row,
+        seen=existing.seen + update.seen,
+        eligible=existing.eligible + update.eligible,
+        candidates=(*existing.candidates, *update.candidates),
+    )
+
+
 def summarize_pool(
     pool: TracePool,
     *,
@@ -161,37 +188,35 @@ def summarize_pool(
 
 
 def run_job(job: GridJob) -> TracePool:
-    """Run one row pool job."""
-    rng = random.Random(job.seed)
+    """Run one row/seed-chunk pool job."""
     ab_word = uniform_ab_parity_vector(*job.row)
     ab_weight = minimum_reciprocal_prefix_weight(ab_word)
     stop_below = (1 << job.floor_bits) if job.floor_bits is not None else None
     seen = 0
     eligible = 0
     candidates: list[TraceFloorCandidate] = []
-    for scan in job.scans:
-        for seed in seeds_for_scan(scan, odd_only=job.odd_only, rng=rng):
-            seen += 1
-            values, _returned = accelerated_integer_excursion(
-                seed,
-                max_steps=job.max_steps,
-                stop_below=stop_below,
+    for seed in job.seeds:
+        seen += 1
+        values, _returned = accelerated_integer_excursion(
+            seed,
+            max_steps=job.max_steps,
+            stop_below=stop_below,
+        )
+        length, _odd_steps = job.row
+        if len(values) <= length:
+            continue
+        eligible += 1
+        for left_index in range(len(values) - length):
+            candidate = candidate_for_window(
+                seed=seed,
+                values=values,
+                left_index=left_index,
+                row=job.row,
+                ab_word=ab_word,
+                ab_weight=ab_weight,
             )
-            length, _odd_steps = job.row
-            if len(values) <= length:
-                continue
-            eligible += 1
-            for left_index in range(len(values) - length):
-                candidate = candidate_for_window(
-                    seed=seed,
-                    values=values,
-                    left_index=left_index,
-                    row=job.row,
-                    ab_word=ab_word,
-                    ab_weight=ab_weight,
-                )
-                if candidate is not None:
-                    candidates.append(candidate)
+            if candidate is not None:
+                candidates.append(candidate)
     return TracePool(
         row=job.row,
         seen=seen,
@@ -269,6 +294,26 @@ def write_csv(path: Path, summaries: tuple[GridSummary, ...]) -> None:
                     optional_float(summary.avg_white_share),
                 )
             )
+        handle.flush()
+
+
+def summaries_for_pools(
+    pools: Iterable[TracePool],
+    filters: Iterable[tuple[int | None, int | None]],
+    *,
+    min_return_bits: float | None,
+) -> tuple[GridSummary, ...]:
+    """Return summaries for the current row pools and filters."""
+    return tuple(
+        summarize_pool(
+            pool,
+            min_local_minima=min_m,
+            max_local_minima=max_m,
+            min_return_bits=min_return_bits,
+        )
+        for pool in pools
+        for min_m, max_m in filters
+    )
 
 
 def plot_grid(path: Path, summaries: tuple[GridSummary, ...]) -> None:
@@ -356,9 +401,39 @@ def validate_args(args: argparse.Namespace) -> None:
         raise SystemExit("--max-steps must be positive")
     if args.top <= 0:
         raise SystemExit("--top must be positive")
+    if args.chunk_size <= 0:
+        raise SystemExit("--chunk-size must be positive")
     for value in args.min_m:
         if value < 0:
             raise SystemExit("--min-m values must be non-negative")
+
+
+def build_jobs(
+    *,
+    rows: tuple[tuple[int, int], ...],
+    scans: tuple[BitScan, ...],
+    max_steps: int,
+    floor_bits: int | None,
+    odd_only: bool,
+    seed: int,
+    chunk_size: int,
+) -> tuple[GridJob, ...]:
+    """Build row/seed-chunk jobs with deterministic sampled seed supply."""
+    jobs: list[GridJob] = []
+    for row_index, row in enumerate(rows):
+        rng = random.Random(seed + row_index * 10_000)
+        for scan in scans:
+            seed_values = seeds_for_scan(scan, odd_only=odd_only, rng=rng)
+            for seed_chunk in chunked(seed_values, chunk_size):
+                jobs.append(
+                    GridJob(
+                        row=row,
+                        seeds=seed_chunk,
+                        max_steps=max_steps,
+                        floor_bits=floor_bits,
+                    )
+                )
+    return tuple(jobs)
 
 
 def main() -> None:
@@ -373,6 +448,7 @@ def main() -> None:
     parser.add_argument("--floor-bits", type=int)
     parser.add_argument("--top", type=int, default=10)
     parser.add_argument("--workers", type=int, default=1)
+    parser.add_argument("--chunk-size", type=int, default=50_000)
     parser.add_argument("--include-even", action="store_true")
     parser.add_argument("--seed", type=int, default=20260603)
     parser.add_argument("--csv", type=Path)
@@ -387,39 +463,51 @@ def main() -> None:
         filters.append((None, None))
     filters.extend((min_m, None) for min_m in args.min_m)
     filters.extend(args.m_band)
-    jobs = [
-        GridJob(
-            row=row,
-            scans=scans,
-            max_steps=args.max_steps,
-            floor_bits=args.floor_bits,
-            odd_only=not args.include_even,
-            seed=args.seed + row_index * 10_000,
-        )
-        for row_index, row in enumerate(rows)
-    ]
+    jobs = build_jobs(
+        rows=rows,
+        scans=scans,
+        max_steps=args.max_steps,
+        floor_bits=args.floor_bits,
+        odd_only=not args.include_even,
+        seed=args.seed,
+        chunk_size=args.chunk_size,
+    )
 
-    pools_list: list[TracePool] = []
+    pools_by_row: dict[tuple[int, int], TracePool] = {}
     if args.workers == 1:
         for index, job in enumerate(jobs, start=1):
-            pools_list.append(run_job(job))
+            pool = run_job(job)
+            pools_by_row[pool.row] = merge_pool(pools_by_row.get(pool.row), pool)
+            if args.csv:
+                write_csv(
+                    args.csv,
+                    summaries_for_pools(
+                        pools_by_row.values(),
+                        filters,
+                        min_return_bits=args.min_return_bits,
+                    ),
+                )
             print(f"PROGRESS {index}/{len(jobs)}", flush=True)
     else:
         with ProcessPoolExecutor(max_workers=args.workers) as executor:
             for index, pool in enumerate(executor.map(run_job, jobs), start=1):
-                pools_list.append(pool)
+                pools_by_row[pool.row] = merge_pool(pools_by_row.get(pool.row), pool)
+                if args.csv:
+                    write_csv(
+                        args.csv,
+                        summaries_for_pools(
+                            pools_by_row.values(),
+                            filters,
+                            min_return_bits=args.min_return_bits,
+                        ),
+                    )
                 print(f"PROGRESS {index}/{len(jobs)}", flush=True)
-    pools = tuple(pools_list)
+    pools = tuple(pools_by_row[row] for row in rows if row in pools_by_row)
 
-    summaries = tuple(
-        summarize_pool(
-            pool,
-            min_local_minima=min_m,
-            max_local_minima=max_m,
-            min_return_bits=args.min_return_bits,
-        )
-        for pool in pools
-        for min_m, max_m in filters
+    summaries = summaries_for_pools(
+        pools,
+        filters,
+        min_return_bits=args.min_return_bits,
     )
 
     print_report(summaries)

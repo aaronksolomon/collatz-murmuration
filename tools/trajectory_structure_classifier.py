@@ -35,8 +35,8 @@ class GridSummaryRow:
 
     @property
     def is_unfiltered(self) -> bool:
-        """Return whether this is the unfiltered row summary."""
-        return self.label == "unfiltered"
+        """Return whether this is a row-level summary rather than an m-band."""
+        return self.label == "unfiltered" or self.label.startswith("Q>=")
 
 
 @dataclass(frozen=True)
@@ -270,9 +270,10 @@ def read_grid_csv(path: Path) -> tuple[GridSummaryRow, ...]:
 
 def m_band_upper(label: str) -> int:
     """Return a sortable upper m-band endpoint."""
-    if not label.startswith("m="):
+    first_part = label.split(",", maxsplit=1)[0]
+    if not first_part.startswith("m="):
         return -1
-    _left, right = label.removeprefix("m=").split("-", 1)
+    _left, right = first_part.removeprefix("m=").split("-", 1)
     return int(right)
 
 

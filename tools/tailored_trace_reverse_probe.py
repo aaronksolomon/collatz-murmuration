@@ -17,7 +17,7 @@ except ModuleNotFoundError:
 ensure_project_root_on_path()
 
 from collatz.bridge_analysis import minimum_reciprocal_prefix_weight
-from collatz.cycles import uniform_ab_parity_vector
+from collatz.cycles import parity_vector_to_int, uniform_ab_parity_vector
 from collatz.maps import accelerated_collatz_step
 from tools.adversarial_trace_floor import (
     TraceFloorCandidate,
@@ -137,6 +137,8 @@ def write_forward_csv(path: Path, candidates: tuple[TraceFloorCandidate, ...]) -
             (
                 "length",
                 "odd_steps",
+                "word_length",
+                "word_int",
                 "start",
                 "terminal",
                 "floor",
@@ -151,6 +153,8 @@ def write_forward_csv(path: Path, candidates: tuple[TraceFloorCandidate, ...]) -
                 (
                     candidate.row[0],
                     candidate.row[1],
+                    len(candidate.word),
+                    parity_vector_to_int(candidate.word),
                     candidate.near_return.left_value,
                     candidate.near_return.right_value,
                     optional_float(candidate.ab_floor_ratio),

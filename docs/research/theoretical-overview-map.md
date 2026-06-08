@@ -238,6 +238,26 @@ The AB minimax theorem is still a real rational-cycle theorem, but the first
 weighted-loss and minimum-root early-mass filters did not collapse sampled
 survivors into an AB / upper-mechanical language.
 
+The later AB-neighborhood weighting pass sharpens this warning.  In small
+weight-preserving Hamming shells around AB, residual-positive rearrangements
+are real and structured: they are low weighted-loss, low-prefix-deficit
+survivors.  But the separating coordinate is not raw Hamming distance, direct
+rooted transport, or local arc profile alone.  The compact global signal is
+low-$\rho$ rank displacement.  This makes the weighted-move work a useful
+local diagnostic for rooted word/cylinder structure, not a standalone
+cycle-bound route.
+
+The latest integer-cylinder work adds the closure-scale version of the same
+warning.  Named Haar-rooted cylinders are useful empirical supply strata, but
+they are not a unique symbolic mechanism for the low-loss/high-floor tail:
+root-visible matched controls can support comparable dangerous tails.  The
+more robust obstruction is recurrence-backed scale/cap structure.  Sampled
+dangerous cohorts have small candidate minimum scale and only a few bits of
+profile slack, so imposing even a modest gap from rational candidate scale
+collapses the available $\Xi/R$ correction budget.  This points to a
+candidate-minimum/profile-slack envelope plus finite-integrality cutoff as the
+current bridge from rational fixed-row geometry back toward integer cycles.
+
 The next active survey therefore compares several sequence coordinate systems
 instead of extending one rational frontier:
 

@@ -21,11 +21,14 @@ signal searches.  They indicate that word geometry strongly structures
 $\rho$, but $D\mid\rho$ and realized integer near-returns behave like a sparse
 denominator-residue overlay.  Weak correlations exist, but not a robust route.
 
-The active priority is therefore back to the shifted-$\rho$ recurrence itself:
-the dyadic affine cascade, Haar/Walsh recurrences, multiplicative-cascade
-tail behavior, and fixed-row moment dynamic programs.  This is the one current
-thread that lands in independently studied mathematics and gives direct
-structural information about $\rho$.
+The active priority has split into two useful tracks.  The shifted-$\rho$
+recurrence remains the clean numerator-structure track: dyadic affine cascade,
+Haar/Walsh recurrences, multiplicative-cascade tail behavior, and fixed-row
+moment dynamic programs.  In parallel, integer-supply and generalized `mx+q`
+work should be treated as active structure-mining, not only as comparison
+controls.  The repeated negative result is narrower: direct
+$D\mid\rho$ / $\rho\bmod D$ signal hunting mostly dissolves into residue
+complexity.
 
 Recent update: assuming local ladder, the Hercher-facing high-frontier probe has
 produced a concrete theorem target rather than another broad signal search.  For
@@ -47,14 +50,39 @@ does not visibly improve residual density, missing denominator bits, or
 denominator absorption.  Its value remains structural unless a specific
 Hercher/Simons inequality can use the load-spread constraint.
 
-Integer-supply update: the current session split a new related thread into
-`integer-supply-cross-domain-program.md`.  That program uses actual
-integer-supplied words as the outer filter, then surveys them across $\rho$/Haar
-mass, AB floor, Hercher local-minimum fields, endpoint return, reverse-tree
-supply, and modular context.  The first $(317,200)$ dashboard shows supplied
-terminals below the random fixed-row high-floor tail, with high weighted loss
-and high AB-prefix deficit.  This is useful for organizing search, but it is
-not yet a Hercher-style proof lever.
+Integer-supply update: the broad supply thread now lives in
+`trajectory-structure-supply.md`, with the focused theorem candidate in
+`integer-tree-cylinder-program.md`.  The current read is stronger than a
+generic dashboard result: row supply matches the near-critical parity
+large-deviation slope, conditional $m$ is mostly fixed-row-like, high AB floor
+is a low-Haar-loss placement tail, and endpoint return is weakly coupled to
+floor/loss.  A naive outgoing-prefix continuation model failed, but
+two-sided Haar-rooted cylinders show large integer-vs-symbolic lift.  The
+active question is whether these integer-favored cylinders suppress the
+low-loss/high-floor completion tail.
+
+Latest integer-cylinder update: the simple named-cylinder tail channel has
+been narrowed.  Raw visible cylinder bits do not create a proof-sized symbolic
+low-loss/high-floor tail, and root-visible matched controls can carry as much
+dangerous tail as the named cylinders.  The robust signal is instead the
+recurrence-backed scale/cap obstruction: dangerous high-floor/low-loss cohorts
+have small candidate minimum scale, only about `2.2--2.4` bits of profile
+slack in sampled frontiers, and $\Xi/R$ caps near `0.02` after an `+8` bit
+scale gap.  The active proof-facing target is therefore a certified
+candidate-minimum/profile-slack envelope plus a finite-minimum/integrality
+cutoff; triangular residue and cylinders are supporting supply strata.
+
+AB-neighborhood weighting update: the direct Lemma-D-style attempt to control
+floor-weighted Lorenz prefixes by local AB moves has been sharpened and should
+not be treated as a simple positive route.  Small Hamming shells around AB have
+structured positive residuals: the winners are low weighted-loss,
+low-deficit-area survivors that preserve most of the AB floor while shifting a
+few early low-$\rho$ coordinates.  Plain Hamming distance, direct rooted
+transport, and local arc profiles do not separate the residual-positive class
+alone.  The best compact read is local-global: classify the AB move locally,
+but bound its effect through low-$\rho$ rank displacement.  This parks the
+naive weighted-move lemma as a direct proof path and makes it supporting
+evidence for the rooted-word / cylinder-supply program.
 
 Clarification for a possible Hercher analogue: the interesting generalization
 is not to `mx+q` maps.  It is to search, inside the positive-integer primitive
@@ -65,58 +93,72 @@ as a future targeted integer-admissibility experiment over primitive rooted
 word classes.
 
 Generalized fiber check: `tools/probe_generalized_fiber_divisibility.py`
-extends the same question to odd multipliers $m$ and offsets $q$.  For each
-word, the least admitting offset is
-$q_0=|2^n-m^u|/\gcd(|2^n-m^u|,\rho_m)$.  Exact small rows recover the known
-`3x-1` cycles as $q_0=1$ controls, but low $q_0$ is not consistently predicted
-by $\rho_{\min}$ ratio, effective block diffuseness, local-minimum count, or
-simple run features.  This strengthens the current policy: use generalized
-`mx+q` as a comparison laboratory, not as an active structure-to-divisibility
-route.
+extends the same least-offset question to odd multipliers $m$ and offsets $q$.
+For each word,
+$q_0=|2^n-m^u|/\gcd(|2^n-m^u|,\rho_m)$ is the least admitting offset.  Exact
+small rows recover the known `3x-1` cycles as $q_0=1$ controls, and factor-rich
+rows such as the `m=5` family give structured low-offset subgraphs.  Low
+$q_0$ is not consistently predicted by the current $\rho_{\min}$, block
+diffuseness, local-minimum, or run statistics, so this is not a solved
+structure-to-divisibility route.  But it remains valuable as generalized
+Collatz structure in its own right, especially when combined with integer
+supply and `Q_{\text{odd}}` fiber pictures.
 
 Current working order:
 
-1. **Shifted-$\rho$ dyadic recurrence / Haar cascade.**  Formalize the exact
+1. **Tail/cap certification with integer-supply strata.**  Keep
+   `integer-tree-cylinder-program.md` as the active theorem candidate, but do
+   not treat named cylinders as the main symbolic mechanism.  The immediate
+   target is a certified scale/cap optimizer for high-floor / low-loss fixed-row
+   words, maximizing candidate minimum and profile slack.  Pair a successful
+   envelope with finite minimum/integrality checks.  Use triangular residue
+   counters and Haar-root-visible cylinders to test whether actual integer
+   supply reaches the certified dangerous strata.
+2. **Shifted-$\rho$ dyadic recurrence / Haar cascade.**  Formalize the exact
    affine recursion, martingale normalization, Haar/Walsh scale recurrences,
    tail mechanism, and fixed-row moment dynamic programs.  Keep the compact
    recurrence overview in `rho-dyadic-affine-cascade.md` and the active
    row-conditioned analysis in `rho-fixed-row-cascade-analysis.md`, including
    the high-frontier effective-diffuseness theorem target.  Treat this as the
    main source of new structural information about $\rho$.
-2. **Negative integer-admissibility overlay.**  Frame the Hercher / Knight /
+3. **Negative integer-admissibility overlay.**  Frame the Hercher / Knight /
    divisibility probes as evidence that word shape does not strongly condition
    $D\mid\rho$.  A future useful target is a negative/equidistribution theorem
    for $\rho\bmod D$ over structured word classes, not another broad signal
    hunt.
-3. **Integer-supply cross-domain dashboard.**  Maintain saved forward terminal
+4. **Integer-supply cross-domain dashboard.**  Maintain saved forward terminal
    supply and survey supplied words against AB, random fixed-row baselines,
    $\rho$/Haar mass, Hercher quantities, and modular context.  The immediate
-   practical search direction is more diverse forward terminal supply plus
-   anchored local neighborhoods around supplied words, not wider global
-   reverse beams.
-4. **Block-level residual and cycle-condition sharpening.**  Study
+   practical search direction is now in service of the cylinder program:
+   diverse forward terminal supply, rooted-cylinder atlases, cumulative
+   concentration tables, and conditional low-loss extension tails.
+5. **Block-level residual and cycle-condition sharpening.**  Study
    $\rho(b)-D(n,u)x$, $D\mid\rho$, parity-cylinder distance, reciprocal-load
    pressure, local-minimum count, and rise/fall spacing in the same tables.
    Keep this parked unless it is driven by a concrete metric or negative
    theorem.
-5. **Symbolic power cosets as algebraic support.**  Use the PCS notebooks and
+6. **Symbolic power cosets as algebraic support.**  Use the PCS notebooks and
    `symbolic-power-coset-mining.md` to clarify admissible parity cylinders,
    affine semigroup/coset structure, and symbolic constraints on prefix
    recurrences.  Keep this supporting and formula-driven unless it exposes a
    concrete admissibility invariant.
-6. **Generalized `mx+d` extensions.**  Use generalized maps as comparison
-   laboratories to separate Collatz-specific features from generic affine
-   recurrence/coset behavior.  The new $Q_{\text{odd}}$ fiber result makes
-   stable denominator fibers literal `3x+q` systems, but this remains a
-   comparison/control track unless it feeds the Hercher-$\rho$ bridge or a
-   genuinely new residue/equidistribution statistic.
-7. **Blue Aly / torus mapping project.**  Keep this as a visualization and
-   geometric-intuition track for near returns, recurrence drift, and residue
-   behavior.  Promote it only if it yields a specific statistic or invariant.
-8. **Direct $Q_{\text{odd}}$ boundedness.**  Park as a negative/clarifying
+7. **Generalized `mx+d` extensions.**  Use generalized maps both as comparison
+   laboratories and as a legitimate generalized-Collatz project.  The new
+   $Q_{\text{odd}}$ fiber result makes stable denominator fibers literal
+   `3x+q` systems, and recent `mx+q` rasters show a mixture of chaotic residue
+   texture and regular islands worth preserving.
+8. **Torus cycle closure equation.**  Promote from visualization track to a
+   concrete analytic thread.  The cycle condition telescopes to an exact torus
+   equation $\sum_{j:\text{odd}} \log_2(1+1/(3N_j)) = \log_2(2^n/3^u)$; its
+   right side is $\approx D/(3^u\ln 2)$ for near-critical rows, giving an
+   exponential squeeze on both the peak and minimum trajectory values for any
+   cycle.  Active next steps: add $\Xi$, $R$, and torus address $\theta(b)$
+   columns to the cross-domain dashboard; run Experiments 1--3 in
+   `torus-cycle-closure-equation.md`.
+9. **Direct $Q_{\text{odd}}$ boundedness.**  Park as a negative/clarifying
    result.  Reuse the fixed-fiber recurrences and denominator facts as
    background, but do not widen this into another main proof search.
-9. **Local ladder proof closure.**  Park proof effort unless a recurrence-side
+10. **Local ladder proof closure.**  Park proof effort unless a recurrence-side
    or integer-admissibility use appears.  If it does, return to the proof with
    a clearer payoff.
 

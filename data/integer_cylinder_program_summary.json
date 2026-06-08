@@ -1,0 +1,311 @@
+{
+  "approaches": [
+    {
+      "next_use": "keep as baseline only",
+      "route": "raw two-sided residue supply",
+      "status": "negative control",
+      "what_it_tested": "Does the cylinder have more algebraic root residues?"
+    },
+    {
+      "next_use": "condition all future comparisons this way",
+      "route": "same-cylinder integer bias",
+      "status": "positive",
+      "what_it_tested": "Given the same rooted cylinder, do integer completions differ?"
+    },
+    {
+      "next_use": "use lower bound as one feature, not whole model",
+      "route": "finite-window lower bound",
+      "status": "partial / insufficient",
+      "what_it_tested": "Does prefix visibility alone explain the lift?"
+    },
+    {
+      "next_use": "build modular DP / automaton counts",
+      "route": "entry-scale sieve",
+      "status": "strong positive",
+      "what_it_tested": "Is first visible parity-cylinder entry at seed scale?"
+    },
+    {
+      "next_use": "combine after supply mechanism is modeled",
+      "route": "correction budget",
+      "status": "parallel filter",
+      "what_it_tested": "Can supplied windows provide enough Xi/R for closure?"
+    }
+  ],
+  "correction_budget": [
+    {
+      "floor_top": 0.8521,
+      "matched": 112417,
+      "n": 65,
+      "row": "(65,41)",
+      "top_xi_r": 0.08488
+    },
+    {
+      "floor_top": 0.4764,
+      "matched": 3402,
+      "n": 149,
+      "row": "(149,94)",
+      "top_xi_r": 0.09971
+    },
+    {
+      "floor_top": 0.1884,
+      "matched": 95,
+      "n": 233,
+      "row": "(233,147)",
+      "top_xi_r": 0.0002605
+    },
+    {
+      "floor_top": 0.1235,
+      "matched": 3,
+      "n": 317,
+      "row": "(317,200)",
+      "top_xi_r": 3.852e-06
+    }
+  ],
+  "cylinder_lift": [
+    {
+      "incoming_ones": 1,
+      "label": "190 loss<=3 top",
+      "lift": 2016.6,
+      "row": "(317,190)",
+      "supply": 243
+    },
+    {
+      "incoming_ones": 2,
+      "label": "190 all top",
+      "lift": 1435.0,
+      "row": "(317,190)",
+      "supply": 81
+    },
+    {
+      "incoming_ones": 1,
+      "label": "190 floor>=0.1",
+      "lift": 1272.2,
+      "row": "(317,190)",
+      "supply": 243
+    },
+    {
+      "incoming_ones": 2,
+      "label": "190 loss<=3 2nd",
+      "lift": 1232.4,
+      "row": "(317,190)",
+      "supply": 81
+    },
+    {
+      "incoming_ones": 1,
+      "label": "184 loss<=3.5",
+      "lift": 1058.7,
+      "row": "(317,184)",
+      "supply": 243
+    },
+    {
+      "incoming_ones": 2,
+      "label": "184 all top",
+      "lift": 561.7,
+      "row": "(317,184)",
+      "supply": 81
+    },
+    {
+      "incoming_ones": 1,
+      "label": "184 loss<=3",
+      "lift": 529.2,
+      "row": "(317,184)",
+      "supply": 243
+    },
+    {
+      "incoming_ones": 2,
+      "label": "184 floor>=0.15",
+      "lift": 305.5,
+      "row": "(317,184)",
+      "supply": 81
+    }
+  ],
+  "entry_scale": [
+    {
+      "full": "001000 -> 1110011000",
+      "integer": 43.84,
+      "integer_q90": 45.08,
+      "offset": 316.1,
+      "offset_q90": 316.8,
+      "rooted": 316.0,
+      "rooted_q90": 316.9,
+      "spec": "184 A"
+    },
+    {
+      "full": "110000 -> 1111000001",
+      "integer": 64.51,
+      "integer_q90": 71.03,
+      "offset": 316.2,
+      "offset_q90": 316.9,
+      "rooted": 316.4,
+      "rooted_q90": 316.9,
+      "spec": "184 B"
+    },
+    {
+      "full": "010000 -> 1101011111",
+      "integer": 67.77,
+      "integer_q90": 88.3,
+      "offset": 316.1,
+      "offset_q90": 316.8,
+      "rooted": 315.9,
+      "rooted_q90": 316.8,
+      "spec": "184 C"
+    },
+    {
+      "full": "011000 -> 1111010101",
+      "integer": 53.48,
+      "integer_q90": 56.27,
+      "offset": 316.1,
+      "offset_q90": 316.9,
+      "rooted": 316.0,
+      "rooted_q90": 316.9,
+      "spec": "184 D"
+    },
+    {
+      "full": "100000 -> 1100101010",
+      "integer": 43.57,
+      "integer_q90": 47.55,
+      "offset": 315.8,
+      "offset_q90": 316.8,
+      "rooted": 315.9,
+      "rooted_q90": 316.8,
+      "spec": "190 A"
+    },
+    {
+      "full": "101000 -> 1011100001",
+      "integer": 55.46,
+      "integer_q90": 61.12,
+      "offset": 315.8,
+      "offset_q90": 316.9,
+      "rooted": 315.9,
+      "rooted_q90": 316.9,
+      "spec": "190 B"
+    },
+    {
+      "full": "011000 -> 1111000101",
+      "integer": 38.31,
+      "integer_q90": 41.93,
+      "offset": 315.9,
+      "offset_q90": 316.9,
+      "rooted": 316.3,
+      "rooted_q90": 316.9,
+      "spec": "190 C"
+    }
+  ],
+  "same_cylinder": [
+    {
+      "int_floor15": 0.0,
+      "int_loss3": 0.7917,
+      "int_n": 24,
+      "spec": "184 010000->1101011111",
+      "sym_floor15": 0.004881,
+      "sym_loss3": 0.0178,
+      "sym_n": 3483
+    },
+    {
+      "int_floor15": 1.0,
+      "int_loss3": 1.0,
+      "int_n": 36,
+      "spec": "184 011000->1111010101",
+      "sym_floor15": 0.08333,
+      "sym_loss3": 0.2552,
+      "sym_n": 192
+    },
+    {
+      "int_floor15": 0.0,
+      "int_loss3": 0.75,
+      "int_n": 12,
+      "spec": "190 100000->1100101010",
+      "sym_floor15": 0.01482,
+      "sym_loss3": 0.03325,
+      "sym_n": 2767
+    },
+    {
+      "int_floor15": 0.0,
+      "int_loss3": 1.0,
+      "int_n": 11,
+      "spec": "190 011000->1111000101",
+      "sym_floor15": 0.08943,
+      "sym_loss3": 0.1724,
+      "sym_n": 615
+    },
+    {
+      "int_floor15": 0.0,
+      "int_loss3": 0.0,
+      "int_n": 29,
+      "spec": "184 110000->1111000001",
+      "sym_floor15": 0.0,
+      "sym_loss3": 0.0,
+      "sym_n": 278
+    },
+    {
+      "int_floor15": 0.0,
+      "int_loss3": 0.0,
+      "int_n": 16,
+      "spec": "190 101000->1011100001",
+      "sym_floor15": 0.0,
+      "sym_loss3": 0.0,
+      "sym_n": 283
+    }
+  ],
+  "source_reports": [
+    "working_data/two_sided_cylinder_lift_317_184_H6_30k_seed20260605.md",
+    "working_data/two_sided_cylinder_lift_317_190_H6_50k_seed20260605.md",
+    "working_data/cylinder_residue_supply_h6_named_1k_controls_seed20260605.md",
+    "working_data/cylinder_integer_bias_danger_317_184_30k_seed202606062.md",
+    "working_data/cylinder_integer_bias_danger_317_190_50k_seed202606063.md",
+    "working_data/cylinder_visibility_bias_317_184_floor12_30k_sym2k_seed202606062.md",
+    "working_data/cylinder_visibility_bias_317_190_floor12_50k_sym2k_seed202606063.md",
+    "working_data/correction_budget_bounds_panel_65_401_50k_seed20260606.md",
+    "working_data/supply_floor_trend_current.md"
+  ],
+  "supply_floor": [
+    {
+      "m": 16,
+      "matched": 1081,
+      "n": 65,
+      "q90": 0.441,
+      "row": "(65,41)",
+      "top": 0.591
+    },
+    {
+      "m": 33,
+      "matched": 6011,
+      "n": 149,
+      "q90": 0.239,
+      "row": "(149,94)",
+      "top": 0.4
+    },
+    {
+      "m": 53,
+      "matched": 213,
+      "n": 233,
+      "q90": 0.174,
+      "row": "(233,147)",
+      "top": 0.188
+    },
+    {
+      "m": 70,
+      "matched": 12,
+      "n": 317,
+      "q90": null,
+      "row": "(317,200)",
+      "top": 0.176
+    },
+    {
+      "m": 98,
+      "matched": 18,
+      "n": 400,
+      "q90": 0.076,
+      "row": "(400,251)",
+      "top": 0.078
+    },
+    {
+      "m": 88,
+      "matched": 1,
+      "n": 402,
+      "q90": 0.053,
+      "row": "(402,253)",
+      "top": 0.053
+    }
+  ]
+}

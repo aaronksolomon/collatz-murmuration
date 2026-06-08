@@ -3,6 +3,7 @@ from pathlib import Path
 import pytest
 
 from tools.trajectory_structure_classifier import (
+    GridSummaryRow,
     binary_kl_half,
     collect_structures,
     cyclic_run_band_probability,
@@ -18,7 +19,33 @@ def test_binary_kl_half_is_zero_at_half() -> None:
 
 def test_m_band_upper_parses_closed_band() -> None:
     assert m_band_upper("m=80-99") == 99
+    assert m_band_upper("m=80-99,Q>=2") == 99
     assert m_band_upper("unfiltered") == -1
+
+
+def test_return_filter_is_row_level_summary() -> None:
+    row = GridSummaryRow(
+        source_file="demo.csv",
+        row=(10, 6),
+        label="Q>=2",
+        min_m=None,
+        max_m=None,
+        seen=100,
+        eligible=50,
+        matched=5,
+        floor_q50=None,
+        floor_q90=None,
+        floor_top=None,
+        top_m=None,
+        top_return_bits=None,
+        avg_m=None,
+        avg_floor=None,
+        avg_green_share=None,
+        avg_black_share=None,
+        avg_white_share=None,
+    )
+
+    assert row.is_unfiltered
 
 
 def test_cyclic_run_count_probability_matches_small_case() -> None:

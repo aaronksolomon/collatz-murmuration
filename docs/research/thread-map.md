@@ -31,6 +31,8 @@ Current written source:
 - `qodd-boundedness-recurrence.md`
 - `knight-high-cycle-bridge.md`
 - `hercher-local-minimum-affine-program.md`
+- `trajectory-structure-supply.md`
+- `integer-tree-cylinder-program.md`
 
 Current tool/package surface:
 
@@ -92,10 +94,37 @@ Immediate artifact:
 - use `tools/supply_cross_domain_survey.py` and
   `tools/tailored_trace_reverse_probe.py` to maintain the current
   integer-supply dashboard and saved-terminal replay workflow;
+- use `trajectory-structure-supply.md` for the broad row / $m$ / floor / return
+  factorization, and `integer-tree-cylinder-program.md` for the focused
+  Haar-rooted two-sided cylinder mechanism;
 - if the effective-diffuseness theorem is assumed true, the best application is
   not direct divisibility.  First test whether Hercher local-minimum affine
   inequalities improve when high-$R$ words must satisfy $E/m\ge 0.80$; if not,
   record the result as a structural $\rho$ theorem with limited cycle leverage.
+
+Latest integer-tree read: broad probes suggest row supply is first-order
+Bernoulli large deviation, conditional $m$ is mostly fixed-row-like, high floor
+is a low-Haar-loss placement tail, and endpoint return is weakly coupled to
+floor/loss.  A naive one-sided prefix-continuation model failed.  Two-sided
+Haar-rooted cylinders still show real integer-vs-symbolic lift, but the
+latest cylinder-conditioned scale/cap replay says named cylinder bits are not a
+standalone symbolic-tail mechanism: root-visible matched controls can carry
+comparable dangerous tails.  The active theorem target has shifted to the
+recurrence-backed scale/cap frontier: certify that high-floor / low-loss words
+have small candidate minimum and small profile slack, then combine that with a
+finite-minimum/integrality cutoff.  Triangular residue counters and
+root-visible cylinders remain supply-side strata for checking whether integer
+windows reach the dangerous classes.
+
+Latest AB-neighborhood read: a direct weighted-move/Lemma-D route was tested
+inside small AB Hamming shells.  AB is not a literal local maximizer of
+floor-weighted Lorenz prefixes in all reachable rows; structured local
+rearrangements can produce small positive residuals.  The positive witnesses
+are low weighted-loss, low prefix-deficit survivors, but neither direct
+transport nor a compact local arc profile is enough to classify them.  The
+compressive global coordinate is low-$\rho$ rank displacement.  This turns the
+weighted-move pass into a diagnostic and local model for the cylinder program,
+not a standalone proof path.
 
 ## Parked Hercher-$\rho$ Integer-Admissibility Bridge
 
@@ -308,9 +337,12 @@ Open themes:
 
 ## Generalized `mx+d` Near Misses
 
-Core question: use generalized accelerated maps to find rare low-offset cycles
-and structured near misses that may illuminate denominator obstructions in the
-ordinary `3x+1` case.
+Core question: use generalized accelerated maps to find rare low-offset cycles,
+structured near misses, and regular islands in the broader `mx+q` / `Q_{\text{odd}}`
+fiber space.  This is no longer only a control track for ordinary `3x+1`.
+The direct $D\mid\rho$ route has produced many negative and residue-chaotic
+results, but generalized `mx+q` still appears to have durable finite
+structure worth studying on its own terms.
 
 Current written sources:
 
@@ -321,11 +353,14 @@ Current written sources:
 Current tool surface:
 
 - `tools/map_3xq_cycle_fibers.py`
+- `tools/render_mxq_signed_log_raster.py`
+- `tools/probe_low_q_mxq_random.py`
 - `tools/search_generalized_cycle_hits.py`
 - `tools/classify_generalized_cycles.py`
 - `tools/probe_generalized_cycle_rows.py`
 - `tools/probe_generalized_fiber_divisibility.py`
 - `tools/compare_prefix_to_generalized_cycle.py`
+- `tools/probe_latin_affine_ordering.py`
 
 Reviewed starting point:
 
@@ -340,11 +375,81 @@ Reviewed starting point:
   and `111=(1)^3`; up to `n=12`, primitive positive $q_0=1$ hits occur only
   at the expected `q=-1` lengths `1`, `3`, `11` and the ordinary `q=1`
   length `2`.
+- recent `mx+q` signed-log rasters of the general $Q_{\text{odd}}$-fiber
+  picture are visually mixed: much of the space looks residue-chaotic, but
+  there are regular islands.  Preserve these raster-backed observations and
+  their exact point data instead of reducing them to a yes/no divisibility
+  search.
+- working conjecture to formalize: for a fixed low-offset regime there exists
+  a threshold $q^*$ such that offsets $q<q^*$ admit no primitive cycles longer
+  than the known length-`11` family.  The quantifiers still need to be pinned
+  down: multiplier set, sign convention, primitive/rooted convention, and
+  whether the claim is about all positive offsets below $q^*$ or a specific
+  `3x+q`/`mx+q` slice.
+- calibration: in the positive `3x+q` convention, an exact primitive-necklace
+  scan through length `24` with odd `q<11` found only short hits at lengths
+  `2`, `3`, `4`, and `5`; a broader `q<=101` scan already finds longer hits
+  at `q=11` and `q=25`, so the strict threshold and convention matter.
+- saved raster calibration: the exact point table behind
+  `working_data/mxq_signed_log_raster/mxq_signed_log_points_n_le_18_m_le_25.csv.gz`
+  has `13` positive points with `q<=25` and length `n>11`.  The remembered
+  `q=25` point is the `m=3`, `n=16` hit; length-`14` low-offset hits also
+  occur at `q=11` and `q=23`.  Across all odd `m<=25` in this saved range, the
+  first positive long-cycle offset is `q=9` at `m=13`, `n=12`, so an all-`m`
+  bounded statement must currently use a stricter threshold than the fixed
+  `3x+q` calibration.
+- row-guided random calibration: `probe_low_q_mxq_random.py` ranks rows by
+  small-offset random-residue pressure, samples primitive fixed-row words, and
+  verifies hits exactly.  A first `m<=99`, `n<=99`, `q<=25`, `20<=n` run sampled
+  `2,470,266` words in the top `500` rows and found two positive longer hits,
+  both in `m=5`: `(n,u,q)=(21,9,9)` and `(20,8,17)`.  Exact row checks show each
+  of those two rows has exactly one primitive-necklace positive hit with
+  `q<=25`, moving the current sampled frontier to `q^*=18` and length `21`.
+  Exact full-row averages are `mean(log2 q)=16.14` for `(21,9)` and `17.75`
+  for `(20,8)`, while the next-lowest sampled non-hit row in that run only
+  reached sampled `q=61`.
+- focused `m=5` follow-up: exact enumeration of every eligible `m=5`, `n<=24`,
+  `q<=25` row checked `376471` primitive necklaces and found `23` positive
+  hits.  The only hits beyond length `14` are the two new rows
+  `(n,u,q)=(21,9,9)` and `(20,8,17)`.  A farther `m=5`, `25<=n<=99`,
+  `q<=25` random pass over the top `500` rows sampled `9990238` primitive
+  words and found no positive hits; its lowest sampled minimum was `q=219`.
+- intermediate-offset `m=5` calibration: raising the exact window to `q<300`
+  through `n<=24` finds `200` positive hits in `35` rows and moves the exact
+  frontier to length `24`: `(24,10)` at `q=87,249`, `(24,9)` at `q=131`, and
+  `(24,8)` at `q=267`.  A `25<=n<=99`, `q<300` random pass over the top `500`
+  `m=5` rows sampled `4995259` primitive words and found no positive hits; its
+  lowest sampled minimum was `q=643`.
+- broad `m=5,7`, `q<=999` calibration: a `25<=n<=100` random pass over the top
+  `1000` pressure-ranked rows sampled `9990082` primitive words and found one
+  positive hit, at `m=5`, `(n,u,q)=(26,10,563)`.  Exact row verification checks
+  `204248` primitive necklaces and finds four positive hits, all at `q=563`.
+  Matched exact short catalogues through `n<=24`, `q<=999` give `547` positive
+  hits for `m=5` and `133` for `m=7`; both reach length `24`, but the sampled
+  length-`26` frontier remains an `m=5` phenomenon.
+- equalized distribution calibration: `survey_mxq_q_distributions.py` captured
+  all sampled `q_abs` values for top-`200` pressure-ranked rows of
+  `m=3,5,7`, with `5991524` primitive-word samples retained in
+  `working_data/low_q_mxq_random/q_distribution_m3_m5_m7_n25_100_q999_rows200_samples10000_seed20260605.csv.gz`.
+  In this aggregate sample, `m=3` has the lower low tail and the only
+  `q<=999` samples; the `m=5` frontier therefore looks row-bucket-specific
+  rather than a broad sampled-distribution shift.  Plotting notebook:
+  `notebooks/nb cycles/q_distribution_m3_m5_m7.ipynb`.
+- `latin-affine-ordering.md` adds a finite two-adic parameter-space view:
+  the Latin-square pattern in symbolic cosets is the parity-cylinder map of
+  $2^d-1$ under `T_{m,k}`; diagonal structure reduces to suffix orbits for
+  fixed seeds under `T_{k+2\delta,k}`.  This is directly relevant to generalized
+  `mx+q` parameter organization.
 
 Research priority:
 
-- build structured hit tables with random-residue baselines before drawing
-  conclusions about apparent structure.
+- build structured hit tables and raster-backed summaries with random-residue
+  baselines before drawing conclusions about apparent structure;
+- turn the bounded-low-offset/no-long-cycle conjecture into a reproducible
+  scan target with explicit parameters;
+- keep regular islands even when prime-level factor absorption looks random:
+  the useful object may be the finite parameter geometry, not a single
+  $\gcd(D_m,\rho_m)$ predictor.
 
 ## Analytic Residue Bridge
 
@@ -425,32 +530,68 @@ Extraction direction:
   modules;
 - keep generated image artifacts only when they are curated evidence.
 
-## Torus-Based Exploration: ×2 And ×3 Dynamics
+## Torus Cycle Closure Equation
 
-Core question: embed Collatz trajectories into the joint $\times 2, \times 3$
-dynamics on the 2D torus $(\mathbb{R}/\mathbb{Z})^2$ via
-$N \mapsto (\{\log_2 N\}, \{\log_3 N\})$ and use torus geometry:
-Furstenberg-type rigidity, winding structure, and Fourier analysis on the torus
-as possible ways to expose organization invisible in the scalar return-quality
-picture.
+Core question: reformulate the Collatz integer cycle condition as an exact
+equation on the log-2 / log-3 torus, derive its quantitative consequences for
+near-critical rows, and use the resulting coordinates as new entries in the
+cross-domain survey.
 
-Current written source:
+The embedding $N \mapsto (\{\log_2 N\}, \{\log_3 N\})$ gives a skew product:
+both steps rotate the $y$-coordinate by $\beta = 1-\log_3 2$; only odd steps
+advance the $x$-coordinate by $\alpha = \log_2 3 - 1$.  The key analytic
+content comes from the `+1` additive corrections rather than the pure
+multiplicative structure.
 
-- `torus-directions.md`
+The cycle identity $\prod_{j:\text{odd}} (3N_j+1)/N_j = 2^n$ (exact
+product-telescoping) factors into a pure-multiplicative term $3^u$ and
+additive corrections, giving the **torus closure equation**:
+
+```math
+\sum_{j:\text{odd}} \log_2\!\left(1 + \frac{1}{3N_j}\right)
+  = \log_2\!\left(1 + \frac{D}{3^u}\right),
+\qquad D = 2^n - 3^u.
+```
+
+For near-critical rows with small $D$, the right side is $\approx D/(3^u\ln 2)$.
+The left side is bounded by $u/(3 N_{\min} \ln 2)$ from above and
+$1/(3 N_{\max} \ln 2)$ from below, giving an exponential squeeze on both the
+minimum and maximum trajectory values that any cycle in this row must contain.
+
+Two new coordinates produced by this construction:
+
+- $\Xi(b, N_0)$: the computable left side for any trajectory window; measures
+  how close the window is to torus cycle closure independently of $Q$ bits and
+  AB floor;
+- $\theta(b) = \{\log_2(\rho(b)/D)\}$: the torus address of the candidate cycle
+  starting point $x_0 = \rho(b)/D$; reduces to $\{\log_2 x_0\}$ for exact
+  integer cycles.
+
+Current written sources:
+
+- `torus-cycle-closure-equation.md` (primary; contains derivation, squeeze,
+  AB floor connection, and three concrete experiments)
+- `torus-directions.md` (embedding setup and visual exploration targets)
+- `analytic-residue-bridge.md` (complementary finite-arithmetic side)
 
 Key connections:
 
-- near-return integer witnesses are the primary data for empirical torus plots;
-- `5x+1` verified closed orbits are finite closed point sets on the analogous
-  torus and are the first concrete objects for visual inspection;
-- the continuous torus Fourier question is the real-analytic version of the
-  discrete residue question in `analytic-residue-bridge.md`;
-- the AB word's extremal status may have a torus interpretation as a
-  low-discrepancy curve in the Weyl sense.
+- the $\Xi$ coordinate is a new column for `tools/supply_cross_domain_survey.py`
+  and the `integer-supply-cross-domain-program.md` dashboard;
+- the torus address $\theta(b)$ places AB words and integer-supplied words in a
+  common geometric frame for comparison;
+- the exponential squeeze gives trajectory-value lower bounds as a function of
+  $D$, linking Diophantine approximation quality directly to cycle feasibility;
+- the continuous torus Fourier question from `torus-directions.md` is the
+  spectral version of this same structure; the closure equation is the
+  time-domain statement;
+- `5x+1` verified closed orbits can be used to calibrate the $\Xi$ vs $R$ gap
+  (they satisfy $\Xi = R$ exactly by definition).
 
-Status: not yet started; all work is prospective. The suggested first artifact
-is a small notebook plotting torus paths for the top near-return witnesses
-alongside a random baseline and the AB word at the same row.
+Current status: derivation complete; experiments not yet run.  Active next
+steps are Experiments 1--3 in `torus-cycle-closure-equation.md`:
+$\Xi/R$ on saved terminals, $\theta(b)$ distribution, and peak-value squeeze
+verification.
 
 ## External Bounds And Reference Material
 

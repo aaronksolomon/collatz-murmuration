@@ -463,17 +463,23 @@ def parallel_top_summaries(
     matched = 0
     profile = RowProfile(target_row_eligible_seeds=0, ab_floor_ratios=[], relative_distances=[])
     summaries: dict[tuple[int, int, tuple[int, ...]], NearReturnSummary] = {}
-    tasks = seed_chunk_tasks(
-        scans,
-        chunk_size=chunk_size,
-        odd_only=odd_only,
-        config=config,
-        rng=rng,
+    tasks = tuple(
+        seed_chunk_tasks(
+            scans,
+            chunk_size=chunk_size,
+            odd_only=odd_only,
+            config=config,
+            rng=rng,
+        )
     )
+    total_chunks = len(tasks)
     with ProcessPoolExecutor(max_workers=workers) as executor:
-        for chunk_seen, chunk_matched, rows, chunk_profile in executor.map(
-            scan_seed_chunk,
-            tasks,
+        for chunk_index, (chunk_seen, chunk_matched, rows, chunk_profile) in enumerate(
+            executor.map(
+                scan_seed_chunk,
+                tasks,
+            ),
+            start=1,
         ):
             seen += chunk_seen
             matched += chunk_matched
@@ -485,6 +491,7 @@ def parallel_top_summaries(
                     rank_by=config.rank_by,
                     limit=config.top * 4,
                 )
+            print(f"PROGRESS {chunk_index}/{total_chunks}", flush=True)
     ranked = sorted(summaries.values(), key=lambda row: ranking_key(row, config.rank_by))
     return seen, matched, ranked[: config.top], profile
 
