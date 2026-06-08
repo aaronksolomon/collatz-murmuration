@@ -33,6 +33,7 @@ from collatz.cycles import (
     has_consecutive_zeros,
     has_expected_cycle_matrix_smith_form,
     has_expected_cycle_matrix_smith_form_fast,
+    int_to_parity_vector,
     is_integral_cycle_candidate,
     local_context,
     max_boundary_indices,
@@ -43,6 +44,7 @@ from collatz.cycles import (
     min_rho,
     one_count,
     one_run_lengths_between_zeros,
+    parity_vector_to_int,
     predecessor_gap_transfer,
     reverse_residue_sum,
     reverse_residue_terms,
@@ -107,6 +109,13 @@ def test_cyclic_rotations_and_canonical_parity_vector_use_necklace_convention() 
     assert canonical_parity_vector(parity_vector) == (1, 1, 0, 1, 0)
     assert rotate_parity_vector(parity_vector, 2) == (1, 1, 0, 1, 0)
     assert rotate_parity_vector(parity_vector, 7) == (1, 1, 0, 1, 0)
+
+
+def test_parity_vector_integer_label_round_trips_with_length() -> None:
+    assert parity_vector_to_int((1, 0, 1)) == 5
+    assert parity_vector_to_int((0, 0, 1, 0, 1)) == 5
+    assert int_to_parity_vector(5, 3) == (1, 0, 1)
+    assert int_to_parity_vector(5, 5) == (0, 0, 1, 0, 1)
 
 
 def test_rho_vector_matches_cyclic_numerators_and_min_is_rotation_invariant() -> None:

@@ -332,6 +332,26 @@ def rotate_parity_vector(parity_vector: ParityVector, shift: int) -> tuple[int, 
     return bits[normalized_shift:] + bits[:normalized_shift]
 
 
+def parity_vector_to_int(parity_vector: ParityVector) -> int:
+    """Return the fixed-width binary integer label for a parity vector."""
+    bits = _validate_parity_vector(parity_vector)
+    value = 0
+    for bit in bits:
+        value = (value << 1) | bit
+    return value
+
+
+def int_to_parity_vector(value: int, length: int) -> tuple[int, ...]:
+    """Return the fixed-width parity vector encoded by ``value``."""
+    if value < 0:
+        raise ValueError("value must be nonnegative")
+    if length <= 0:
+        raise ValueError("length must be positive")
+    if value >= 2**length:
+        raise ValueError("value does not fit in length bits")
+    return tuple((value >> shift) & 1 for shift in range(length - 1, -1, -1))
+
+
 def canonical_parity_vector(parity_vector: ParityVector) -> tuple[int, ...]:
     """Return the lexicographically largest cyclic rotation of a parity vector."""
     return max(cyclic_rotations(parity_vector))
