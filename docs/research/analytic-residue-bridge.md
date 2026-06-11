@@ -240,6 +240,69 @@ These tables are useful as calibration, but the broader lesson is negative for
 a generic residue program: small-factor residue statistics mostly look like
 random cyclic-group behavior unless a much sharper word class is imposed.
 
+## Calibrated Residue-Spectrum Pass
+
+The follow-up spectrum probe is `tools/probe_residue_spectrum.py`.  It adds
+same-size baselines, expected zero / near-zero hit counts, binomial z-scores,
+Fourier coefficients, and entropy normalized both by the modulus and by the
+sample-capacity support.  The companion formal bridge probe is
+`tools/probe_torus_residue_bridge.py`, which places full-denominator lattice
+distance, prime-factor residue distance, torus address, formal candidate
+$\Xi/R$, AB floor, and weighted loss on the same records.
+
+The small-to-medium exact necklace pass checked:
+
+- $(8,5)$ modulo `13`;
+- $(15,9)$ modulo `5` and `2617`;
+- $(18,11)$ modulo `11` and `7727`;
+- $(20,12)$ modulo `59` and `1753`;
+- $(23,14)$ modulo `79`;
+- $(24,15)$ modulo `13`.
+
+The clean control rows are strongly random-looking at the full-row level:
+
+```text
+(18,11) mod 11:  162 / 1768 zero hits, close to 1/11;
+(23,14) mod 79:  453 / 35530 zero hits, expected 449.75, z = 0.15;
+(24,15) mod 13:  4185 / 54484 zero hits, close to 1/13.
+```
+
+The only visible positive signals are tiny-family local anomalies:
+
+```text
+(15,9) mod 2617:
+  high-floor:     1 / 3 zero hits, same-size baseline 0/0/0;
+  ab_admissible:  1 / 4 zero hits, same-size baseline 0/0/0.
+
+(20,12) mod 1753:
+  high-floor:     2 / 4 zero hits, same-size baseline 0/0/0;
+  ab_admissible:  2 / 10 zero hits, same-size baseline 0/0/0.
+```
+
+These hits produce large naive binomial z-scores because the target probability
+is $1/q$, but that is not enough to treat them as a stable route.  The
+same-size baselines are the safer interpretation: small structured families can
+produce visible local hits, but the signal does not persist cleanly across the
+next exact rows.  The support-normalized entropy column also sharpens the
+large-modulus read; for example, $(15,9)$ modulo `2617` has entropy
+`0.736/0.996`, meaning sparse support relative to the full modulus but nearly
+maximal entropy for the available sample capacity.
+
+The torus/residue bridge reports add one more negative separation.  The closest
+full-denominator lattice misses are usually not local factor hits:
+
+```text
+(20,12): best distance 13 / 517135, gcd(D,rho)=1;
+(23,14): best distance 5 / 3605639, gcd(D,rho)=1;
+(24,15): best distance 16 / 2428309, gcd(D,rho)=1.
+```
+
+Current conclusion: broad fixed-row residues are a useful random-control layer,
+not an active proof route.  The direction should be revisited only if a sharper
+family definition makes the tiny local anomalies persist, or if a transfer
+operator can replace broad empirical scanning with a theorem-shaped
+equidistribution statement.
+
 Next refinements:
 
 1. use the new size-matched baseline columns in
