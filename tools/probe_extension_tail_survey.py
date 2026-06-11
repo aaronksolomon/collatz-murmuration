@@ -79,6 +79,42 @@ class SurveyStats:
     loss3_floor15_rate: float
 
 
+@dataclass
+class SurveyCounts:
+    """Mutable counters used while scoring one survey arm."""
+
+    root_min: int = 0
+    canonical: int = 0
+    loss2: int = 0
+    loss25: int = 0
+    loss3: int = 0
+    loss35: int = 0
+    floor10: int = 0
+    floor15: int = 0
+    floor20: int = 0
+    loss3_floor15: int = 0
+
+    def update(
+        self,
+        *,
+        is_root_min: bool,
+        is_canonical: bool,
+        weighted_loss_bits: float,
+        floor_ratio: float,
+    ) -> None:
+        """Update counters from one sampled completion."""
+        self.root_min += int(is_root_min)
+        self.canonical += int(is_canonical)
+        self.loss2 += int(weighted_loss_bits <= 2.0)
+        self.loss25 += int(weighted_loss_bits <= 2.5)
+        self.loss3 += int(weighted_loss_bits <= 3.0)
+        self.loss35 += int(weighted_loss_bits <= 3.5)
+        self.floor10 += int(floor_ratio >= 0.10)
+        self.floor15 += int(floor_ratio >= 0.15)
+        self.floor20 += int(floor_ratio >= 0.20)
+        self.loss3_floor15 += int(weighted_loss_bits <= 3.0 and floor_ratio >= 0.15)
+
+
 def random_symbolic_spec(
     row: tuple[int, int],
     *,
@@ -122,38 +158,23 @@ def score_arm(
     spec = arm.spec
     ab_word = uniform_ab_parity_vector(*spec.row)
     ab_weight, ab_prefixes = ab_profile_context(ab_word)
-    root_min = canonical = loss2 = loss25 = loss3 = loss35 = 0
-    floor10 = floor15 = floor20 = loss3_floor15 = 0
+    counts = SurveyCounts()
     for i in range(samples):
         word = random_completion(spec, rng=rng)
         profile = profile_word(word, ab_weight=ab_weight, ab_prefixes=ab_prefixes)
         rooted = rotate(word, profile.minimum_root)
         is_root_min = profile.minimum_root == 0
-        floor_ratio = minimum_reciprocal_prefix_weight(word) / ab_weight
-        wl = profile.weighted_loss_bits
-        if is_root_min:
-            root_min += 1
-        if (
+        is_canonical = (
             rooted[: len(spec.outgoing)] == spec.outgoing
             and rooted[-len(spec.incoming) :] == spec.incoming
-        ):
-            canonical += 1
-        if wl <= 2.0:
-            loss2 += 1
-        if wl <= 2.5:
-            loss25 += 1
-        if wl <= 3.0:
-            loss3 += 1
-        if wl <= 3.5:
-            loss35 += 1
-        if floor_ratio >= 0.10:
-            floor10 += 1
-        if floor_ratio >= 0.15:
-            floor15 += 1
-        if floor_ratio >= 0.20:
-            floor20 += 1
-        if wl <= 3.0 and floor_ratio >= 0.15:
-            loss3_floor15 += 1
+        )
+        floor_ratio = minimum_reciprocal_prefix_weight(word) / ab_weight
+        counts.update(
+            is_root_min=is_root_min,
+            is_canonical=is_canonical,
+            weighted_loss_bits=profile.weighted_loss_bits,
+            floor_ratio=floor_ratio,
+        )
         completed = global_offset + i + 1
         if completed % progress_interval == 0:
             print(f"PROGRESS {completed}/{global_total}", flush=True)
@@ -165,16 +186,16 @@ def score_arm(
     return SurveyStats(
         arm=arm,
         samples=samples,
-        root_min_rate=root_min / samples,
-        canonical_rate=canonical / samples,
-        loss2_rate=loss2 / samples,
-        loss25_rate=loss25 / samples,
-        loss3_rate=loss3 / samples,
-        loss35_rate=loss35 / samples,
-        floor10_rate=floor10 / samples,
-        floor15_rate=floor15 / samples,
-        floor20_rate=floor20 / samples,
-        loss3_floor15_rate=loss3_floor15 / samples,
+        root_min_rate=counts.root_min / samples,
+        canonical_rate=counts.canonical / samples,
+        loss2_rate=counts.loss2 / samples,
+        loss25_rate=counts.loss25 / samples,
+        loss3_rate=counts.loss3 / samples,
+        loss35_rate=counts.loss35 / samples,
+        floor10_rate=counts.floor10 / samples,
+        floor15_rate=counts.floor15 / samples,
+        floor20_rate=counts.floor20 / samples,
+        loss3_floor15_rate=counts.loss3_floor15 / samples,
     )
 
 
@@ -192,9 +213,7 @@ def build_arms(
     for spec in named_specs:
         arms.append(SurveyArm(_ARM_NAMED, 0, spec.label, spec))
         for k in range(matched_controls):
-            control = random_matched_spec(
-                spec, rng=rng, label=f"{spec.label} matched-{k + 1}"
-            )
+            control = random_matched_spec(spec, rng=rng, label=f"{spec.label} matched-{k + 1}")
             arms.append(SurveyArm(_ARM_MATCHED, k + 1, spec.label, control))
         for k in range(random_baselines):
             baseline = random_symbolic_spec(

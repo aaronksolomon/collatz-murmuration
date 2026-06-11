@@ -45,6 +45,18 @@ def test_correction_distribution_metrics_returns_sorted_shares() -> None:
     assert 1 <= low_1_1 <= low_1_5 <= low_2
 
 
+def test_correction_distribution_metrics_handles_large_rows() -> None:
+    word = uniform_ab_parity_vector(1024, 640)
+
+    min_bits, top1, top5, top13, low_1_1, low_1_5, low_2 = correction_distribution_metrics(
+        word
+    )
+
+    assert min_bits > 0
+    assert 0 < top1 <= top5 <= top13 <= 1
+    assert 1 <= low_1_1 <= low_1_5 <= low_2
+
+
 def test_build_summary_adds_floor_loss_intersections() -> None:
     summary = build_summary(
         row=(10, 6),

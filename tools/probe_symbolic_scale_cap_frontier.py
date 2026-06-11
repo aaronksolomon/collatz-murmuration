@@ -7,7 +7,7 @@ import argparse
 import contextlib
 import random
 from dataclasses import dataclass
-from math import log2
+from math import log, log1p, log2
 from pathlib import Path
 from typing import Iterable
 
@@ -29,6 +29,9 @@ from collatz.cycles import cycle_denominator, parity_vector_to_int, uniform_ab_p
 from tools.probe_symbolic_floor_structure import random_fixed_row_word
 from tools.probe_weighted_recovery_profiles import ab_profile_context, profile_word
 from tools.survey_integer_near_cycles import parse_row
+
+_LOG_2 = log(2.0)
+_LOG2_THREE = log2(3.0)
 
 
 @dataclass(frozen=True)
@@ -111,11 +114,11 @@ def correction_distribution_metrics(
     log_denominator = log2(denominator)
     candidate_min_bits = min(log2(rho) - log_denominator for rho in rhos)
     minimum = min(rhos)
-    low_count_1_1 = sum(rho <= 1.1 * minimum for rho in rhos)
-    low_count_1_5 = sum(rho <= 1.5 * minimum for rho in rhos)
-    low_count_2 = sum(rho <= 2.0 * minimum for rho in rhos)
+    low_count_1_1 = sum(10 * rho <= 11 * minimum for rho in rhos)
+    low_count_1_5 = sum(2 * rho <= 3 * minimum for rho in rhos)
+    low_count_2 = sum(rho <= 2 * minimum for rho in rhos)
     corrections = tuple(
-        log2(1.0 + denominator / (3.0 * rho))
+        _log2_one_plus_pow2(log_denominator - _LOG2_THREE - log2(rho))
         for bit, rho in zip(word, rhos, strict=True)
         if bit == 1
     )
@@ -130,6 +133,15 @@ def correction_distribution_metrics(
         low_count_1_5,
         low_count_2,
     )
+
+
+def _log2_one_plus_pow2(exponent: float) -> float:
+    """Return log2(1 + 2**exponent) without large-int float conversion."""
+    if exponent < -54.0:
+        return 2.0**exponent / _LOG_2
+    if exponent > 54.0:
+        return exponent + log1p(2.0 ** (-exponent)) / _LOG_2
+    return log1p(2.0**exponent) / _LOG_2
 
 
 def score_word(

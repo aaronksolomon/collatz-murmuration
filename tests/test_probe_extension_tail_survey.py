@@ -2,11 +2,11 @@ from random import Random
 
 from tools.probe_cylinder_extension_tail import CylinderSpec, named_h6_specs
 from tools.probe_extension_tail_survey import (
-    SurveyArm,
-    SurveyStats,
     _ARM_MATCHED,
     _ARM_NAMED,
     _ARM_RANDOM,
+    SurveyArm,
+    SurveyStats,
     build_arms,
     format_stat_row,
     random_symbolic_spec,
