@@ -4323,6 +4323,330 @@ rare symbolic word has both high floor and large candidate minimum / large
 profile slack, then the coupled correction channel is only diagnostic and the
 program must fall back to exact residue/integrality supply.
 
+## Log: Exact Scale/Cap Certification Baseline (2026-06-08)
+
+Implemented `tools/probe_scale_cap_exact_frontier.py` as the first
+certification scaffold for the coupled scale/cap question.  It exhaustively
+enumerates small fixed rows, reuses the existing scale/cap scoring from
+`tools/probe_symbolic_scale_cap_frontier.py`, and reports exact maxima plus
+Pareto frontiers for:
+
+```text
+candidate minimum bits
+profile slack bits
+profile correction cap after imposed +g scale bits
+```
+
+Reports:
+
+- `working_data/scale_cap_exact_frontier_rows_le250k_20260608.md`
+- `working_data/scale_cap_exact_frontier_high_floor_rows_le250k_20260608.md`
+- `working_data/scale_cap_exact_frontier_relative_rows_le250k_20260608.md`
+
+The first exact check is mostly a calibration warning.  The large-row sampled
+threshold `floor>=0.2` is not row-comparable at these small rows.  For example,
+in row $(20,12)$, all `125970` words pass `floor>=0.2`, and `124690` pass
+`floor>=0.25`.  Small-row exact work therefore needs either genuinely high
+absolute thresholds or row-relative top-floor cohorts.
+
+Once the high-floor tail is actually selected, the exact frontier points in
+the same direction as the sampled large-row probe.  In row $(20,12)$:
+
+| cohort | count | max candidate-min bits | max profile slack bits | max cap at +8 bits |
+|---|---:|---:|---:|---:|
+| all | `125970` | `2.2016` | `1.5684` | `0.012508` |
+| `floor>=0.8` | `1330` | `2.2016` | `0.43798` | `0.0055358` |
+| `floor>=0.9` | `55` | `2.2016` | `0.21261` | `0.0047354` |
+| `floor>=0.95` | `5` | `2.2016` | `0.12029` | `0.0044419` |
+| top floor `0.01` | `1270` | `2.2016` | `0.40182` | `0.005407` |
+| top floor `0.05` | `6300` | `2.2016` | `0.59223` | `0.0061603` |
+
+The exact small-row read is:
+
+1. High-floor filtering strongly reduces profile slack, even when the best
+   candidate minimum remains the AB-like word.
+2. Row-relative top-floor cohorts are the right small-row analogue of the
+   large-row dangerous tail.
+3. The `+8` scale-gap profile cap is already below `0.01` in these exact
+   high-floor rows, lower than the sampled large-row `~0.02` because the
+   selected small-row high-floor tail is much closer to the AB extremizer.
+
+This is not yet the desired branch-and-bound theorem.  It is the exact
+baseline needed to build one: the next tool should preserve these summaries
+while replacing full word enumeration by a certified recurrence over partial
+rows, floor/loss bounds, and cached rooted profiles.
+
+## Log: Exact Scale/Cap AB Witness Audit (2026-06-08)
+
+Implemented `tools/probe_scale_cap_ab_witness_audit.py` to inspect whether the
+exact scale/cap frontier witnesses are genuinely AB-neighborhood objects.  The
+audit keeps the exact scorer fixed and adds cyclic AB diagnostics:
+
+```text
+minimum cyclic Hamming distance to AB
+AB-weighted mismatch cost over cyclic AB alignments
+Hamming count at the best weighted alignment
+local-minimum / max-one-run / max-zero-run deltas
+```
+
+Report:
+
+- `working_data/scale_cap_ab_witness_audit_rows_le250k_20260608.md`
+
+The weighted mismatch cost is a weighted-Hamming analogue: mismatched positions
+are charged by the AB-rooted one-potential at that position, normalized by the
+AB reciprocal-prefix weight.  This captures both removing a high-leverage AB
+one and inserting a one into a high-leverage zero slot.
+
+Main read from the exact rows:
+
+1. The high-floor Pareto witnesses are AB-local.  In row $(20,12)$, the
+   `floor>=0.9` cohort has only two Pareto witnesses: the AB necklace itself
+   and a Hamming-`2`, weighted-cost `0.13239` rearrangement with unchanged
+   local-minimum and run maxima.  The `floor>=0.8` Pareto edge extends through
+   Hamming `4` and `6`, still mostly with zero run-stat deltas.
+2. The same pattern appears in $(16,9)$ and $(16,10)`: `floor>=0.9` and
+   top-floor `1%` witnesses are Hamming `0` or `2` from AB, with weighted costs
+   around `0.12--0.17`.
+3. Large profile slack is available only by leaving the high-floor edge.  In
+   row $(20,12)$, the all-row best-slack witness has floor `0.2789`, loss
+   `1.842`, and run deltas `-3/3/3`; it is not a dangerous high-floor witness.
+   The top-floor `5%` best-slack witness is farther out at Hamming `8` and
+   weighted cost about `0.54`, with floor `0.721`.
+
+So the exact small-row evidence now separates two regimes:
+
+```text
+high floor / low loss / Pareto candidate-min edge
+  -> AB-local, small weighted moves, nearly unchanged run profile
+
+larger profile slack
+  -> lower floor, larger weighted displacement, run-profile drift
+```
+
+This makes the next certified optimizer more focused.  A useful branch-and-bound
+prototype should first certify the AB-local high-floor edge using weighted
+move cost and run-profile state, then only broaden to full-row search if that
+local envelope fails to explain the Pareto frontier.
+
+## Log: Weighted AB-Local Scale/Cap Optimizer (2026-06-08)
+
+Implemented `tools/probe_scale_cap_ab_local_optimizer.py` as the first
+weighted AB-local branch-and-bound prototype.  For each cyclic AB alignment, it
+enumerates balanced `1->0` / `0->1` move subsets under:
+
+```text
+swap count <= S
+AB-weighted mismatch cost <= W
+```
+
+The position-subset generation is pruned by weighted cost, deduplicated across
+cyclic AB rotations, scored by the existing scale/cap scorer, and compared to
+the exact full-row frontier when the row is small enough.
+
+Reports:
+
+- `working_data/scale_cap_ab_local_optimizer_rows_le250k_w020_s2_20260608.md`
+- `working_data/scale_cap_ab_local_optimizer_rows_le250k_w035_s3_20260608.md`
+- `working_data/scale_cap_ab_local_optimizer_rows_le250k_w060_s4_20260608.md`
+- `working_data/scale_cap_ab_local_optimizer_rows_23_24_w020_s2_noexact_20260608.md`
+- `working_data/scale_cap_ab_local_optimizer_rows_23_24_w035_s3_stream_noexact_20260608.md`
+
+Budget ladder read:
+
+1. `W=0.20`, `S=2` is already enough to certify the strict high-floor edge in
+   exact rows.  In row $(20,12)$ it searches only `661` local words out of
+   `125970`, but exactly recovers candidate-minimum, profile-slack, and
+   `+8` cap optima for `floor>=0.9`, `floor>=0.95`, and their low-loss
+   intersections.  It misses the looser `floor>=0.8` slack optimum by
+   `0.068862` bits.
+2. `W=0.35`, `S=3` is enough to certify the `floor>=0.8` edge in the exact
+   rows.  In row $(20,12)$ it searches `16959` local words and recovers exact
+   optima for `all`, `floor>=0.8`, `floor>=0.9`, `floor>=0.95`, and top-floor
+   `1%`.  It still misses the wider top-floor `5%` and `10%` slack optima by
+   about `0.036` and `0.048` bits respectively.
+3. `W=0.60`, `S=4` is mostly a sanity check at these sizes: it covers nearly
+   the entire row, e.g. `125768/125970` words in $(20,12)$, and therefore
+   reproduces the exact frontier but is too broad to be a useful proof model.
+4. The tight local-only run beyond exact enumeration remains practical.  For
+   rows $(23,14)$ and $(24,15)$ with `W=0.20`, `S=2`, the local balls have
+   `13080` and `10941` unique words.  Their local `floor>=0.9` slack optima are
+   `0.37599` and `0.29357` bits, with `+8` caps `0.0052392` and `0.0048314`.
+   These are not global certificates, but they extend the AB-local high-floor
+   pattern one step beyond exact enumeration.
+
+The local optimizer now streams candidates directly into cohort accumulators,
+with row-relative local top-floor cohorts built by a first streaming pass when
+exact enumeration is disabled.  This allowed the previously aborted broader
+larger-row run (`W=0.35`, `S=3`) to complete:
+
+1. Row $(23,14)$: `263657` unique local words out of `817190` possible words.
+   The local candidate-minimum optimum is still the AB necklace itself
+   (`2.5886` bits, Hamming/weighted distance `0/0`).  The best local
+   `floor>=0.9` slack witness has slack `0.37599` bits and is only
+   Hamming/weighted distance `4/0.1894` from AB; the `floor>=0.95` slack
+   witness is distance `2/0.1305`.
+2. Row $(24,15)$: `272678` unique local words out of `1307504` possible words.
+   The local candidate-minimum optimum is again the AB necklace (`4.617` bits,
+   distance `0/0`).  The best local `floor>=0.9` slack witness has slack
+   `0.29357` bits at distance `2/0.08604`; `floor>=0.95` has slack `0.22827`
+   bits at distance `2/0.1307`.
+
+This is now the most concrete bridge from exact small-row evidence to a
+certified optimizer.  The next proof-facing improvement is not a wider brute
+local ball, but a certificate/pruning layer: exploit AB-weighted move cost and
+run-profile state to prove that the AB necklace and a small family of local
+move types dominate the high-floor candidate-minimum edge, while treating
+lower-floor slack improvements as a separate, less dangerous regime.
+
+## Log: AB-Local Move/Run Certificate Probe (2026-06-09)
+
+Implemented `tools/probe_scale_cap_ab_move_certificate.py` to turn the local
+optimizer output into a certificate-facing diagnostic.  For each weighted
+AB-local ball, it records:
+
+```text
+best AB-necklace candidate minimum
+best non-AB candidate minimum
+AB lead over the best non-AB competitor
+best profile-slack witness
+coarse move/run signature: H, weighted-cost band, dm, d1, d0
+```
+
+where `dm`, `d1`, and `d0` are deltas from the AB necklace in local-minimum
+count, maximum one-run, and maximum zero-run.
+
+Reports:
+
+- `working_data/scale_cap_ab_move_certificate_rows_le250k_w035_s3_20260609.md`
+- `working_data/scale_cap_ab_move_certificate_rows_23_24_w035_s3_20260609.md`
+
+Main read:
+
+1. The candidate-minimum edge remains AB-dominated in every checked high-floor
+   local cohort.  In exact row $(20,12)$ with `W=0.35`, `S=3`,
+   `floor>=0.9` has best AB candidate minimum `2.2016` bits versus best non-AB
+   `2.1199`, an AB lead of `0.081766` bits.  The best non-AB candidate class
+   is a Hamming-`2` move with signature
+   `dm=-1, d1=+1, d0=+1`.
+2. The same pattern survives beyond exact enumeration.  In row $(23,14)$,
+   `floor>=0.9` has AB lead `0.042519` bits; in row $(24,15)$ it has AB lead
+   `0.05169` bits.  The best non-AB candidate class is again Hamming `2`,
+   small weighted cost, and `dm=-1, d1=+1, d0=+1`.
+3. Strict high-floor slack improvements are local but not candidate-edge
+   threats.  For $(23,14)$, the `floor>=0.9` slack winner has signature
+   `H=4, W<=0.2, dm=+0, d1=+0, d0=+0`; `floor>=0.95` has
+   `H=2, W<=0.15, dm=+0, d1=+0, d0=+0`.  For $(24,15)$,
+   `floor>=0.9` has `H=2, W<=0.1, dm=+0, d1=+0, d0=+0`.
+   Thus the strict high-floor slack channel mostly rearranges the one-run
+   profile without changing the coarse run extrema.
+4. The large slack regime is visibly separate.  In the all-row cohorts of
+   $(23,14)$ and $(24,15)$, best slack comes from Hamming-`6`,
+   `W<=0.35` signatures such as `dm=-3, d1=+5, d0=+3`, with much lower floor.
+   This supports treating lower-floor slack as a different branch, not as the
+   dangerous high-floor candidate-minimum edge.
+
+The next proof-facing target is now sharper: formalize a local move deficit
+bound showing that Hamming-`2` non-AB competitors with
+`dm=-1, d1=+1, d0=+1` lose candidate-minimum scale against AB by a positive
+margin in the high-floor regime, then extend to the small Hamming-`4` /
+run-extrema-preserving slack classes.
+
+## Log: Falsifiable AB-Local Deficit Claim (2026-06-09)
+
+Implemented `tools/probe_scale_cap_ab_deficit_claim.py` to turn the move/run
+diagnostic into a pass/fail theorem candidate.  For a row, weighted local ball
+`B_{S,W}`, and checked cohort $C$, define the candidate-edge deficit:
+
+```math
+\Delta_C
+= M_{\text{AB}}
+- \max\{M(b): b\in B_{S,W}\cap C,\ H(b,\text{AB})>0\},
+```
+
+where $M(b)$ is the candidate-minimum bit scale and $M_{\text{AB}}$ is the best
+AB-rotation candidate-minimum scale in the same cohort.  The falsifiable
+version tested here is:
+
+```text
+local ball: W=0.35, S=3
+checked cohorts: floor>=0.9, floor>=0.95
+candidate claim: Delta_C >= 0.04 bits, unless no non-AB competitor exists
+nearest non-AB signature: H=2, W-band <= 0.2, dm=-1, d1=+1, d0=+1
+strict slack claim: best slack has H <= 4, W-band <= 0.25, dm=d1=d0=0
+```
+
+Reports:
+
+- `working_data/scale_cap_ab_deficit_claim_rows_le250k_w035_s3_margin004_20260609.md`
+- `working_data/scale_cap_ab_deficit_claim_rows_23_24_w035_s3_margin004_20260609.md`
+
+Result: all checked rows pass.  The exact-size calibration rows pass with
+positive room; the weakest exact-row lead is row $(16,9)$ at `0.053766` bits.
+The larger rows are tighter but still pass: row $(23,14)$ has
+`floor>=0.9` and `floor>=0.95` lead `0.042519` bits, and row $(24,15)$ has
+lead `0.05169` bits in both checked cohorts.
+
+This is intentionally not tautological.  The test suite includes the looser
+`floor>=0.8` cohort on row $(8,5)$ as a negative control: the candidate edge
+still passes, but the slack separation claim fails because the best slack
+witness changes coarse run state.  That is the desired behavior.  The claim is
+now sharp enough to falsify on new rows or wider local balls, and narrow enough
+to aim at an analytic local-move inequality.
+
+Higher-row test:
+
+- `working_data/scale_cap_ab_deficit_claim_row_27_17_w035_s3_margin004_20260609.md`
+- `working_data/scale_cap_ab_deficit_claim_row_32_20_w035_s3_margin004_20260609.md`
+
+The fixed `0.04` bit margin is too strong.  Row $(27,17)$ still passes the
+candidate claim narrowly, with lead `0.040323` bits in both `floor>=0.9` and
+`floor>=0.95`, but `floor>=0.9` fails the strict slack-separation add-on:
+the best slack witness has signature `H=4, W<=0.2, dm=+0, d1=+1, d0=+0`.
+Row $(32,20)$ falsifies the fixed-margin candidate claim outright:
+`floor>=0.9` and `floor>=0.95` both have AB lead `0.039594` bits.  The
+structural part survives, however: the nearest non-AB candidate remains
+`H=2, W<=0.1, dm=-1, d1=+1, d0=+1`, and the best strict high-floor slack
+witness preserves coarse run state.
+
+The revised theorem target should therefore not assert a row-independent
+`0.04` bit gap.  The viable statement is qualitative or row-scaled: inside the
+strict high-floor AB-local ball, AB remains the candidate-minimum maximizer,
+and the closest competitor is the canonical Hamming-`2` merge/split class
+`dm=-1, d1=+1, d0=+1`, with a positive deficit that may decay slowly with row
+size.
+
+Follow-up row-scaling probe:
+
+- `working_data/scale_cap_ab_h2_deficit_scaling_rows_27_32_w035_20260609.md`
+- `working_data/scale_cap_ab_h2_deficit_scaling_row_80_50_w035_20260609.md`
+
+Implemented `tools/probe_scale_cap_ab_h2_deficit_scaling.py` to isolate the
+canonical Hamming-`2` competitor class.  The probe exhausts unique one-swap
+AB-local words under a weighted-cost cap, classifies AB rotations by exact
+necklace membership, and compares the best non-AB Hamming-`2`
+candidate-minimum scale against the best AB rotation in the high-floor cohorts.
+The early rows support a row-scaled gap rather than an absolute gap:
+
+```text
+row (27,17): lead = 0.040323 bits, lead*n = 1.08872
+row (32,20): lead = 0.039594 bits, lead*n = 1.26702
+row (80,50): lead = 0.018208 bits, lead*n = 1.45666
+```
+
+In all three rows, both `floor>=0.9` and `floor>=0.95` have the same nearest
+Hamming-`2` signature, `dm=-1, d1=+1, d0=+1`.  This makes the next theorem
+target more concrete: prove a positive Hamming-`2` first-variation deficit,
+likely of order $1/n$, and only then ask whether Hamming-`4` and higher
+local moves can be reduced to iterated Hamming-`2` losses or excluded by the
+high-floor filter.
+
+Longer row-scaling jobs launched from this state:
+
+- `working_data/scale_cap_ab_h2_deficit_scaling_row_1024_640_w035_20260609.md`
+- `working_data/scale_cap_ab_h2_deficit_scaling_row_1024_646_w035_20260609.md`
+- `working_data/scale_cap_ab_h2_deficit_scaling_row_1024_646_w060_20260609.md`
+
 ## Log: Tail Pathway And Secondary Channels (2026-06-07)
 
 The recent pattern is informative: many probes are negative in isolation, but
@@ -4650,6 +4974,11 @@ entry-scale / residue / correction-budget / conditioned-tail sequence.
 | Triangular residue bits | `working_data/triangular_residue_state_growth_20_12_seedless_20260607.md`; `working_data/triangular_residue_state_growth_24_14_seedless_20260607.md`; `working_data/triangular_residue_state_growth_317_184_smallcaps_seedless_20260607.md`; `working_data/triangular_residue_state_growth_317_184_midcaps_seedless_20260607.md` | First exact counter to reach `(317,184)` low-entry supply: cap bits `20` gives `4` starts and cap bits `24` gives `608` starts.  This remains the live exact supply edge. |
 | Symbolic correction-distribution refresh | `working_data/symbolic_floor_correction_frontier_317_184_20k_seed20260607.md`; `working_data/symbolic_floor_correction_frontier_317_190_20k_seed20260607.md`; `working_data/symbolic_floor_correction_frontier_317_200_20k_seed20260607.md`; `working_data/symbolic_floor_correction_frontier_401_252_20k_seed20260607.md` | High-floor / low-loss symbolic cohorts have diffuse candidate correction load, with top-1 around `0.03--0.04` and top-5 around `0.12--0.18`; total candidate $\Xi/R$ is identically `1`, so the useful statement is distributional. |
 | Coupled scale/cap frontier | `working_data/symbolic_scale_cap_frontier_317_184_20k_seed20260607.md`; `working_data/symbolic_scale_cap_frontier_317_190_20k_seed20260607.md`; `working_data/symbolic_scale_cap_frontier_317_200_20k_seed20260607.md`; `working_data/symbolic_scale_cap_frontier_401_252_20k_seed20260607.md` | Dangerous `floor>=0.2 & loss<=2.5` cohorts have only about `2.2--2.4` bits of profile slack; an imposed `+8` bit scale gap drives the profile correction cap to about `0.02` of closure. |
+| Exact scale/cap baseline | `working_data/scale_cap_exact_frontier_rows_le250k_20260608.md`; `working_data/scale_cap_exact_frontier_high_floor_rows_le250k_20260608.md`; `working_data/scale_cap_exact_frontier_relative_rows_le250k_20260608.md` | Exhaustive rows up to `125970` words show fixed `floor>=0.2` is not selective at small row, but high-floor and row-relative top-floor cohorts sharply reduce profile slack; in row $(20,12)$, `floor>=0.9` leaves only `0.21261` profile slack bits and cap at `+8` bits about `0.0047354`. |
+| Exact scale/cap AB witness audit | `working_data/scale_cap_ab_witness_audit_rows_le250k_20260608.md` | High-floor Pareto witnesses in exact rows are cyclically AB-local: for $(20,12)$, `floor>=0.9` has only the AB necklace and one Hamming-`2`, weighted-cost `0.13239` rearrangement; larger profile slack appears only after lowering floor and changing run profile. |
+| Weighted AB-local optimizer | `working_data/scale_cap_ab_local_optimizer_rows_le250k_w020_s2_20260608.md`; `working_data/scale_cap_ab_local_optimizer_rows_le250k_w035_s3_20260608.md`; `working_data/scale_cap_ab_local_optimizer_rows_le250k_w060_s4_20260608.md`; `working_data/scale_cap_ab_local_optimizer_rows_23_24_w020_s2_noexact_20260608.md`; `working_data/scale_cap_ab_local_optimizer_rows_23_24_w035_s3_stream_noexact_20260608.md` | A tight weighted AB ball (`W=0.20`, `S=2`) already recovers exact strict high-floor optima; an intermediate ball (`W=0.35`, `S=3`) recovers the exact `floor>=0.8` edge in checked rows while remaining much smaller than full enumeration.  Streaming makes the same intermediate ball practical on rows $(23,14)$ and $(24,15)$; in both, the local candidate-minimum optimum remains the AB necklace while high-floor slack improvements stay at Hamming distance `2--4` from AB. |
+| AB-local move/run certificate | `working_data/scale_cap_ab_move_certificate_rows_le250k_w035_s3_20260609.md`; `working_data/scale_cap_ab_move_certificate_rows_23_24_w035_s3_20260609.md` | High-floor candidate-minimum optima are AB-dominated in checked local balls.  The best non-AB candidate class is Hamming `2` with `dm=-1, d1=+1, d0=+1`; strict high-floor slack winners instead preserve coarse run extrema, while all-row slack uses larger run-drift signatures. |
+| AB-local deficit claim | `working_data/scale_cap_ab_deficit_claim_rows_le250k_w035_s3_margin004_20260609.md`; `working_data/scale_cap_ab_deficit_claim_rows_23_24_w035_s3_margin004_20260609.md`; `working_data/scale_cap_ab_deficit_claim_row_27_17_w035_s3_margin004_20260609.md`; `working_data/scale_cap_ab_deficit_claim_row_32_20_w035_s3_margin004_20260609.md` | The strict-high-floor fixed `0.04` bit margin passes through rows $(23,14)$ and $(24,15)$, narrowly passes row $(27,17)$, and is falsified at row $(32,20)$ with lead `0.039594`.  The structural statement survives: AB remains the candidate-minimum winner in checked cohorts, and the nearest non-AB candidate has Hamming-`2` `dm=-1, d1=+1, d0=+1` signature. |
 | Cylinder-conditioned scale/cap replay | `working_data/cylinder_scale_cap_tail_named_2k_controls_seed20260607.md`; `working_data/cylinder_scale_cap_tail_317_190_10k_controls_seed20260607.md`; `working_data/cylinder_scale_cap_tail_317_190_5k_rootvisible_controls_seed20260607.md` | Visible named cylinder bits are not a standalone symbolic-tail mechanism.  Haar-root-visible cylinders do enrich the dangerous tail, but root-visible controls can match or exceed named cylinders.  Scale/cap collapse survives the fair rooted comparison. |
 
 Current consolidated direction after these reports:

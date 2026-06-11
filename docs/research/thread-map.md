@@ -33,6 +33,7 @@ Current written source:
 - `hercher-local-minimum-affine-program.md`
 - `trajectory-structure-supply.md`
 - `integer-tree-cylinder-program.md`
+- `ab-h2-deficit-proof-sequence.md`
 
 Current tool/package surface:
 
@@ -122,9 +123,148 @@ floor-weighted Lorenz prefixes in all reachable rows; structured local
 rearrangements can produce small positive residuals.  The positive witnesses
 are low weighted-loss, low prefix-deficit survivors, but neither direct
 transport nor a compact local arc profile is enough to classify them.  The
-compressive global coordinate is low-$\rho$ rank displacement.  This turns the
-weighted-move pass into a diagnostic and local model for the cylinder program,
-not a standalone proof path.
+compressive global coordinate is low-$\rho$ rank displacement.  The newer
+scale/cap-local pass sharpens this into a proof-facing candidate edge: high
+floor Hamming-`2` competitors appear to lose candidate-minimum scale against AB
+by order $1/n$.  The active proof scaffold is
+`ab-h2-deficit-proof-sequence.md`, which reduces the statement to a two-impulse
+cyclic $\rho$ recurrence and a positive Green-kernel inequality.
+
+## Candidate Explorations From Formal-Cycle Geometry
+
+These are high-level candidate explorations distilled from a 2026-06-08 GPT-5.5
+conversation about possible Fermat-proof-structure analogies.  They are
+blue-sky in motivation but finite and testable in the repository's current
+language.  The source conversation has been archived as
+`archive/2026-06-08-gpt5.5-search-ideas-convo.md`.
+
+The shared framing is:
+
+```text
+do not only search for integer trajectories;
+search for structure in the failure of formal rational cycles to land on integers.
+```
+
+### Primewise Residue Spectra And Transfer Operators
+
+Core question: for fixed row $(n,u)$ and factors $q^a\mid D(n,u)$, how does the
+pushforward of structured parity-word families under
+$b\mapsto \rho(b)\bmod q^a$ differ from random residue behavior?
+
+Existing base:
+
+- `cyclic-matrix-lattice-program.md` proves the fixed-word integer obstruction
+  is a single cyclic quotient condition;
+- `analytic-residue-bridge.md` frames primewise residue distribution and finite
+  Fourier coefficients;
+- `rho-divisibility-tree-probe.md` and `tools/probe_residue_families.py` give
+  first negative/generic calibration tables.
+
+Initial artifact: `tools/probe_residue_spectrum.py` reports entropy, near-zero
+mass, Fourier coefficients, and same-size baselines for selectable word
+families.  A stronger next step is a finite automaton or transfer operator that
+counts local constraints without enumerating every word.
+
+Payoff criterion: either find a structured residue bias surviving calibration,
+or build enough evidence for a negative/equidistribution theorem over broad
+fixed-row classes.
+
+### Mutation-Graph Obstruction Landscapes
+
+Core question: on the fixed-row necklace graph where adjacent unequal cyclic
+bits are swapped, does
+
+```math
+\delta(b)=\operatorname{dist}(\rho(b),D(n,u)\mathbb Z)
+```
+
+look random, or does it form valleys, clusters, or barriers tied to
+Christoffel/AB distance, weighted loss, or local-minimum blocks?
+
+Existing base:
+
+- `rho-divisibility-tree-probe.md` already places $\gcd(D,\rho)$ in a
+  fixed-row $\rho_{\min}$ ascent graph;
+- `rho-local-ladder-proof-work.md` and `rho-fixed-row-cascade-analysis.md`
+  describe the numerator-side local-ladder geometry;
+- the AB-neighborhood sections of `integer-tree-cylinder-program.md` show that
+  local moves can expose structured low-loss survivors.
+
+First useful artifact: for exact small rows, compute connected components and
+local minima of $\delta$ on the mutation graph, then compare low-$\delta$
+records with floor, weighted loss, Christoffel distance, and residue factors.
+
+Payoff criterion: low-obstruction words are not isolated random accidents, or
+their randomness becomes a useful negative control.
+
+### Torus-Plus-Finite Obstruction Dashboard
+
+Core question: can the real closure equation and the finite residue obstruction
+be measured on the same records?
+
+Existing base:
+
+- `torus-cycle-closure-equation.md` gives the Archimedean closure coordinate
+  $\Xi=R$ and torus address $\theta(b)$;
+- `analytic-residue-bridge.md` gives the finite obstruction side
+  $D\mid\rho(b)$ and primewise residues;
+- `integer-supply-cross-domain-program.md` and
+  `tools/supply_cross_domain_survey.py` already aggregate AB floor, Haar loss,
+  Hercher fields, and integer-supply provenance.
+
+Initial artifact: `tools/probe_torus_residue_bridge.py` prototypes a
+formal-cycle table with candidate $\Xi/R$, torus address, $\delta/|D|$,
+$\rho\bmod q^a$, AB floor, weighted loss, and source family.  The formal
+candidate $\Xi/R$ column is expected to be `1`; actual integer-window $\Xi/R$
+should be attached later through the existing integer trajectory probes.
+
+Payoff criterion: identify whether near-residue hits also satisfy the real
+closure correction geometry, or show that the two conditions are mostly
+orthogonal.
+
+### Negative Residue-Randomness Theorem Target
+
+Core question: can the repeated negative signal be turned into a theorem-shaped
+statement: structured word classes that look dangerous for numerator height are
+still residue-random modulo most factors of $D(n,u)$?
+
+Existing base:
+
+- `analytic-residue-bridge.md` records small-factor rows behaving close to
+  random cyclic-group baselines;
+- `rho-divisibility-tree-probe.md` shows partial absorption broadly distributed
+  rather than concentrated at the high-$\rho$ frontier;
+- `theoretical-overview-map.md` frames the denominator/residue layer as a
+  sparse overlay on top of numerator geometry.
+
+First useful artifact: formalize null models and calibration columns for
+residue probes: exact fixed-row baseline, necklace baseline, size-matched
+family baseline, and factor-size correction.
+
+Payoff criterion: retire broad denominator-absorption hunting as a main proof
+route, while preserving sharp exceptions as named follow-ups.
+
+### Generalized `mx+q` Residue Comparison Lab
+
+Core question: is ordinary Collatz at $m=3$ exceptional or typical when the
+same formal-cycle residue spectra are measured across odd multipliers?
+
+Existing base:
+
+- `generalized-cycle-row-guided-hits.md` and
+  `3xq-cycle-fiber-map-primitive-small.md` record generalized closure/fiber
+  experiments;
+- `tools/probe_generalized_fiber_divisibility.py` computes least admitting
+  offsets for odd-multiplier maps;
+- `theoretical-overview-map.md` explains the generalized denominator
+  $2^n-m^u$ and least-offset interpretation.
+
+First useful artifact: run the residue-spectrum and local-obstruction summaries
+for selected odd multipliers and compare entropy, zero-hit rates, factor
+absorption, and known cycle-rich rows.
+
+Payoff criterion: either identify an $m=3$-specific obstruction signature or
+use cross-$m$ universality as a negative control for Collatz-specific claims.
 
 ## Parked Hercher-$\rho$ Integer-Admissibility Bridge
 

@@ -110,10 +110,36 @@ Current working order:
    `integer-tree-cylinder-program.md` as the active theorem candidate, but do
    not treat named cylinders as the main symbolic mechanism.  The immediate
    target is a certified scale/cap optimizer for high-floor / low-loss fixed-row
-   words, maximizing candidate minimum and profile slack.  Pair a successful
-   envelope with finite minimum/integrality checks.  Use triangular residue
-   counters and Haar-root-visible cylinders to test whether actual integer
-   supply reaches the certified dangerous strata.
+   words, maximizing candidate minimum and profile slack.  The exact small-row
+   baseline is now `tools/probe_scale_cap_exact_frontier.py`; use its
+   row-relative top-floor cohorts as calibration for the branch-and-bound
+   version.  The AB witness audit now shows exact high-floor Pareto witnesses
+   staying in small weighted AB neighborhoods, so begin with a weighted
+   AB-local optimizer before broadening to full-row search.  The streaming
+   local optimizer in `tools/probe_scale_cap_ab_local_optimizer.py` now reaches
+   moderate weighted balls beyond exact enumeration.  Next, sharpen it into a
+   certificate/pruning layer: prove or falsify that AB-weighted move cost plus
+   run-profile state controls the high-floor candidate-minimum edge, while
+   lower-floor slack improvements remain a separate regime.  The first
+   move/run certificate probe, `tools/probe_scale_cap_ab_move_certificate.py`,
+   supports the sharper target: high-floor candidate-minimum winners are AB,
+   the best non-AB competitor is consistently a Hamming-`2`
+   `dm=-1, d1=+1, d0=+1` class, and strict high-floor slack winners usually
+   preserve coarse run extrema.  The falsifiable version in
+   `tools/probe_scale_cap_ab_deficit_claim.py` falsifies the fixed `0.04` bit
+   margin at row $(32,20)$ while preserving the qualitative structure: AB
+   still wins candidate-minimum in the checked high-floor cohorts, and the
+   nearest non-AB competitor is the same Hamming-`2`
+   `dm=-1, d1=+1, d0=+1` class.  Next, derive an analytic local-move deficit
+   inequality for that competitor class, but state it as positive or
+   row-scaled rather than as a fixed absolute `0.04` bit margin.  The focused
+   Hamming-`2` scaling probe,
+   `tools/probe_scale_cap_ab_h2_deficit_scaling.py`, now reports `lead*n`,
+   `lead*u`, and `lead*m`; early rows $(27,17)$, $(32,20)$, and $(80,50)$
+   point toward a $1/n$-scale deficit with the same merge/split signature.
+   Then pair the resulting envelope with finite minimum/integrality checks.
+   Use triangular residue counters and Haar-root-visible cylinders to test
+   whether actual integer supply reaches the certified dangerous strata.
 2. **Shifted-$\rho$ dyadic recurrence / Haar cascade.**  Formalize the exact
    affine recursion, martingale normalization, Haar/Walsh scale recurrences,
    tail mechanism, and fixed-row moment dynamic programs.  Keep the compact
@@ -121,6 +147,36 @@ Current working order:
    row-conditioned analysis in `rho-fixed-row-cascade-analysis.md`, including
    the high-frontier effective-diffuseness theorem target.  Treat this as the
    main source of new structural information about $\rho$.
+
+   **New sub-direction: cascade characteristic function to modular density.**
+   The moment DP and the modular DP (`probe_rho_modular_dp.py`) share the same
+   right-to-left recurrence.  The moment DP outputs $\mathbb E[\rho^r]$; the
+   modular DP outputs $\Pr(D\mid\rho)$.  The bridge is the characteristic
+   function:
+   $$\Pr(D\mid\rho) = \frac{1}{D}\sum_{k=0}^{D-1}\hat\mu(k/D), \qquad
+     \hat\mu(\xi) = \mathbb E[e^{2\pi i \xi\rho}].$$
+   The cascade factorizes $\hat\mu(\xi)$ as a product over bit positions.
+   A literature review (2026-06-08) found no prior work doing this for the
+   Collatz parity cascade specifically.  Active questions: (a) does the product
+   formula give a tractable closed form for small rows; (b) does it explain the
+   zero-candidate rows by showing $\hat\mu(k/D) = -1/(D-1)$ for all
+   $k \ne 0$; (c) can it bound or predict $\Pr(D\mid\rho)$ for rows outside
+   the modular DP's feasible range.  See
+   `docs/research/collatz-literature-survey.md` §7 for context.
+
+   **CF probe survey results (2026-06-08):** Five probe families across 14
+   rows ($D$ up to 500 K) all failed to find a generic spectral signal:
+   Gaussian/moment approximation gives $1/D$ regardless of row class;
+   subgroup coset structure does not explain $|\hat\mu|$; cascade-generator
+   orbits carry no elevated CF mass; $\text{rms}\times\sqrt{D}$ and peak
+   phase are unstructured and do not separate zero from open rows.  One exact
+   positive result: for $n=2u$ rows, arithmetic-progression singletons
+   $\{a,a+2,\ldots,a+2(u-1)\}$ satisfy $\rho_\text{AP}(a)=2^a\cdot D
+   \equiv 0\pmod{D}$, which fully explains the elevated singleton-subclass
+   density.  The obstruction in zero rows is not detectable by any aggregate
+   spectral statistic tried.  If revisited, the natural next step is a direct
+   algebraic identity forcing $\sum_k\hat\mu(k/D)=0$ for zero rows.
+   Full survey: `docs/research/rho-cf-spectrum-probe-survey.md`.
 3. **Negative integer-admissibility overlay.**  Frame the Hercher / Knight /
    divisibility probes as evidence that word shape does not strongly condition
    $D\mid\rho$.  A future useful target is a negative/equidistribution theorem
