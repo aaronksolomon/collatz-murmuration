@@ -59,9 +59,7 @@ def ab_one_transfer_patterns(row: tuple[int, int]) -> frozenset[str]:
             continue
         patterns.add(
             canonical_block_pattern(
-                block_pattern_from_gap_lengths(
-                    predecessor_gap_transfer(base_gaps, source_index)
-                )
+                block_pattern_from_gap_lengths(predecessor_gap_transfer(base_gaps, source_index))
             )
         )
     return frozenset(patterns)
@@ -163,9 +161,7 @@ def main() -> None:
         for row in args.rows
     )
     handle_context = (
-        args.output.open("w", encoding="utf-8")
-        if args.output
-        else contextlib.nullcontext()
+        args.output.open("w", encoding="utf-8") if args.output else contextlib.nullcontext()
     )
     with handle_context as handle:
         print_report(rows, handle or sys.stdout)

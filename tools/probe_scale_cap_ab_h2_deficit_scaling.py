@@ -200,8 +200,7 @@ def run_h2_scaling(
             accumulator.update(candidate, record)
         if output is not None and progress_every > 0 and count % progress_every == 0:
             print(
-                f"PROGRESS row={n},{u} h2_local={count} "
-                f"profiles={len(profile_cap_cache)}",
+                f"PROGRESS row={n},{u} h2_local={count} profiles={len(profile_cap_cache)}",
                 file=output,
                 flush=True,
             )

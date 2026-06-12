@@ -63,9 +63,7 @@ def transported_cleanup_certificate() -> AffineIdentityCertificate:
     new_arc = run_block(1, S - 1, a_power(K + 1, run_block(R - 1, 1)))
     old_arc = run_block(1, S, a_power(K, run_block(R, 1)))
     lhs = sp.simplify(new_arc - old_arc)
-    expected = sp.Pow(2, -S) * (
-        16 - 9 * sp.Pow(sp.Rational(3, 4), K)
-    ) / 8
+    expected = sp.Pow(2, -S) * (16 - 9 * sp.Pow(sp.Rational(3, 4), K)) / 8
     return AffineIdentityCertificate(
         name="transported zero defect",
         constraints="r >= 2, s >= 2, k >= 0",
@@ -92,10 +90,7 @@ def h2_tail_transfer_certificate() -> AffineIdentityCertificate:
 
 def h2_b_first_split_certificate() -> AffineIdentityCertificate:
     """Return the B-first tail mixed-split identity."""
-    lhs = sp.simplify(
-        run_block(2, 1, run_block(R - 1, S))
-        - run_block(1, 1, run_block(R, S))
-    )
+    lhs = sp.simplify(run_block(2, 1, run_block(R - 1, S)) - run_block(1, 1, run_block(R, S)))
     expected = sp.Rational(3, 8) * (1 - sp.Pow(2, -S))
     return AffineIdentityCertificate(
         name="H2 B-first mixed split",
@@ -208,9 +203,7 @@ def main() -> None:
     args = parser.parse_args()
 
     handle_context = (
-        args.output.open("w", encoding="utf-8")
-        if args.output
-        else contextlib.nullcontext()
+        args.output.open("w", encoding="utf-8") if args.output else contextlib.nullcontext()
     )
     with handle_context as handle:
         print_report(handle or sys.stdout)

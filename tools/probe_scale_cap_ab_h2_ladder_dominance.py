@@ -215,8 +215,7 @@ def run_ladder_dominance(
                 word=split_word,
                 record=record,
                 covered=_is_adjacent_covered(split_word, ab_word),
-                gain_bits=record.candidate_min_bits
-                - best_uncovered.record.candidate_min_bits,
+                gain_bits=record.candidate_min_bits - best_uncovered.record.candidate_min_bits,
                 target_window=target_window,
                 uncovered_window=uncovered_window,
                 comparator_window=comparator_window,
@@ -260,18 +259,12 @@ def print_report(rows: tuple[LadderDominanceRow, ...], output: TextIO) -> None:
     print("|---|---:|---:|---:|---:|---:|---:|---:|---|---|", file=output)
     for row in rows:
         covered_bits = (
-            None
-            if row.best_covered is None
-            else row.best_covered.record.candidate_min_bits
+            None if row.best_covered is None else row.best_covered.record.candidate_min_bits
         )
         uncovered_bits = (
-            None
-            if row.best_uncovered is None
-            else row.best_uncovered.record.candidate_min_bits
+            None if row.best_uncovered is None else row.best_uncovered.record.candidate_min_bits
         )
-        split_gain = (
-            None if row.split_comparator is None else row.split_comparator.gain_bits
-        )
+        split_gain = None if row.split_comparator is None else row.split_comparator.gain_bits
         covered_gap = (
             None
             if covered_bits is None or uncovered_bits is None
@@ -315,9 +308,7 @@ def main() -> None:
         for row in args.rows
     )
     handle_context = (
-        args.output.open("w", encoding="utf-8")
-        if args.output
-        else contextlib.nullcontext()
+        args.output.open("w", encoding="utf-8") if args.output else contextlib.nullcontext()
     )
     with handle_context as handle:
         print_report(rows, output=handle or sys.stdout)

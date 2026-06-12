@@ -408,12 +408,12 @@ def residual_green_factor(
         tail_length=diagnostic.remove_arc.length,
         tail_ones=diagnostic.remove_arc.one_count,
         tail_transfer=tail_transfer,
-        rho_min_over_2n=ab_min / (2.0**audit.row[0]),
+        rho_min_over_2n=ab_min / (2.0 ** audit.row[0]),
         rho_factor=rho_factor,
         rho_over_bridge=rho_factor / bridge_transfer,
         dominance_ratio=abs(diagnostic.negative_term) / diagnostic.positive_term,
         row_scaled_deficit=(
-            audit.row[0] * tail_transfer * 9.0 * (2.0**audit.row[0]) / (16.0 * ab_min)
+            audit.row[0] * tail_transfer * 9.0 * (2.0 ** audit.row[0]) / (16.0 * ab_min)
         ),
     )
 
@@ -504,8 +504,7 @@ def render_markdown(
                     "",
                     "Tail transfer form:",
                     "",
-                    "| tail L | tail ones | tail K | rho_min/2^n | "
-                    "factorized rel def*n |",
+                    "| tail L | tail ones | tail K | rho_min/2^n | factorized rel def*n |",
                     "| ---: | ---: | ---: | ---: | ---: |",
                     "| "
                     f"{factor.tail_length} | "

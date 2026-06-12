@@ -125,6 +125,11 @@ numerator-side structure, not a divisibility result; the open bridge is how it
 interacts with cyclic roots $\min_k \rho_k(b)$ and the moving denominator
 $D(n,u)$.
 
+The Hamming-`2` AB-local work is the first proof-facing cyclic version of that
+bridge: `ab-h2-large-row-deficit-proof.md` uses exact two-impulse Green
+factorization, AB-well slack, and finite local templates to explain the
+observed $1/n$ candidate-minimum loss near the balanced word.
+
 For the cyclic extremal endpoints, existing Collatz literature should be
 treated as the baseline: the low one-block side is the circuit side, and the
 high balanced side is the high-cycle / Christoffel side.  Knight's high-cycle

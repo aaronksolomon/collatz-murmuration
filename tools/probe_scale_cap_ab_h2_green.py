@@ -111,10 +111,7 @@ def two_impulse_recurrence_valid(
     for index, (ab_bit, h2_bit) in enumerate(zip(ab_word, h2_word, strict=True)):
         coefficient = 1 + 2 * h2_bit
         sigma = h2_bit - ab_bit
-        rhs_numerator = (
-            coefficient * deltas[index]
-            + sigma * (2 * ab_rhos[index] + denominator)
-        )
+        rhs_numerator = coefficient * deltas[index] + sigma * (2 * ab_rhos[index] + denominator)
         if rhs_numerator != 2 * deltas[(index + 1) % len(ab_word)]:
             return False
     return True
@@ -314,9 +311,7 @@ def main() -> None:
 
     rows = tuple(parse_row(row) for row in args.rows)
     handle_context = (
-        args.output.open("w", encoding="utf-8")
-        if args.output
-        else contextlib.nullcontext()
+        args.output.open("w", encoding="utf-8") if args.output else contextlib.nullcontext()
     )
     with handle_context as handle:
         output = handle or None

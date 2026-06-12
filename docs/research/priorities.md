@@ -137,6 +137,11 @@ Current working order:
    `tools/probe_scale_cap_ab_h2_deficit_scaling.py`, now reports `lead*n`,
    `lead*u`, and `lead*m`; early rows $(27,17)$, $(32,20)$, and $(80,50)$
    point toward a $1/n$-scale deficit with the same merge/split signature.
+   The concise proof-facing H2 artifact is now
+   `docs/research/ab-h2-large-row-deficit-proof.md`: the analytic large-row
+   envelope is organized by the two-impulse Green factorization, zero-slack
+   product monotonicity, positive-slack tail templates, and an explicit
+   template-cover audit with no near-edge uncovered cases in the checked rows.
    Then pair the resulting envelope with finite minimum/integrality checks.
    Use triangular residue counters and Haar-root-visible cylinders to test
    whether actual integer supply reaches the certified dangerous strata.

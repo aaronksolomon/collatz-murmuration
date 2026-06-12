@@ -199,12 +199,8 @@ class RoutingAccumulator:
             )
         )
         route_counts = _route_counts(sorted_witnesses)
-        non_adjacent = tuple(
-            witness for witness in sorted_witnesses if witness.route != "adjacent"
-        )
-        unresolved = tuple(
-            witness for witness in sorted_witnesses if witness.route == "unresolved"
-        )
+        non_adjacent = tuple(witness for witness in sorted_witnesses if witness.route != "adjacent")
+        unresolved = tuple(witness for witness in sorted_witnesses if witness.route == "unresolved")
         return RoutingCohort(
             label=self.spec.label,
             count=self.count,
@@ -237,10 +233,7 @@ def _route_counts(witnesses: tuple[RouteWitness, ...]) -> tuple[tuple[str, int, 
         )
     return tuple(
         sorted(
-            (
-                (route, count, best_lead[route])
-                for route, count in counts.items()
-            ),
+            ((route, count, best_lead[route]) for route, count in counts.items()),
             key=lambda item: (item[2], item[0]),
         )
     )
@@ -257,9 +250,7 @@ def _ab_one_transfer_patterns(row: tuple[int, int]) -> frozenset[str]:
             continue
         patterns.add(
             canonical_block_pattern(
-                block_pattern_from_gap_lengths(
-                    predecessor_gap_transfer(base_gaps, source_index)
-                )
+                block_pattern_from_gap_lengths(predecessor_gap_transfer(base_gaps, source_index))
             )
         )
     return frozenset(patterns)
@@ -462,11 +453,7 @@ def _split_route(
     )
     adjacent_covered = _is_adjacent_covered(split_word, ab_word)
     gain = split_record.candidate_min_bits - item.record.candidate_min_bits
-    if (
-        gain > 0
-        and split_in_shell
-        and adjacent_covered
-    ):
+    if gain > 0 and split_in_shell and adjacent_covered:
         route = "split-to-adjacent"
     else:
         route = "unresolved"
@@ -560,10 +547,7 @@ def _cleanup_route(
                 record=current_record,
                 distance=current_distance,
             )
-            current_lead = (
-                best_ab.record.candidate_min_bits
-                - current_record.candidate_min_bits
-            )
+            current_lead = best_ab.record.candidate_min_bits - current_record.candidate_min_bits
             template = _classify_item_template(
                 row=row,
                 item=current_item,
@@ -588,8 +572,7 @@ def _cleanup_route(
                 return (
                     "cleanup-to-adjacent",
                     steps,
-                    current_record.candidate_min_bits
-                    - item.record.candidate_min_bits,
+                    current_record.candidate_min_bits - item.record.candidate_min_bits,
                     template,
                     endpoint,
                 )
@@ -600,8 +583,7 @@ def _cleanup_route(
                 return (
                     "cleanup-to-ab-one-transfer",
                     steps,
-                    current_record.candidate_min_bits
-                    - item.record.candidate_min_bits,
+                    current_record.candidate_min_bits - item.record.candidate_min_bits,
                     template,
                     None,
                 )
@@ -838,8 +820,7 @@ def print_report(rows: tuple[RoutingRow, ...], output: TextIO) -> None:
             print(file=output)
             print(f"### {cohort.label}", file=output)
             print(
-                f"selected: {cohort.count:,}; AB: {cohort.ab_count:,}; "
-                f"H2: {cohort.h2_count:,}",
+                f"selected: {cohort.count:,}; AB: {cohort.ab_count:,}; H2: {cohort.h2_count:,}",
                 file=output,
             )
             print(file=output)
@@ -883,9 +864,7 @@ def main() -> None:
         for row in args.rows
     )
     handle_context = (
-        args.output.open("w", encoding="utf-8")
-        if args.output
-        else contextlib.nullcontext()
+        args.output.open("w", encoding="utf-8") if args.output else contextlib.nullcontext()
     )
     with handle_context as handle:
         print_report(rows, output=handle or sys.stdout)

@@ -43,9 +43,9 @@ A_q(g)>2\min_i A_i(g).
 
 This is the root-switch slack needed to prove an ascent step.
 
-2. **Green AB-well slack.**  In `ab-h2-deficit-proof-sequence.md`, a Hamming-`2`
-   comparison is proof-friendly when the comparison coordinate is an AB minimum
-   well:
+2. **Green AB-well slack.**  In `ab-h2-large-row-deficit-proof.md`, a
+   Hamming-`2` comparison is proof-friendly when the comparison coordinate is
+   an AB minimum well:
 
 ```math
 \rho_s(A)=\rho_{\min}(A).
@@ -95,15 +95,17 @@ not scale.
 
 ### Quantitative first shell
 
-`ab-h2-deficit-proof-sequence.md` gives the first genuinely quantitative
+`ab-h2-large-row-deficit-proof.md` gives the first genuinely quantitative
 near-AB shell:
 
-- certified adjacent Hamming-`2` endpoints have a
-  $2^{-\Lambda_0}/(96n\log 2)$ deficit under bounded $\Lambda$;
-- $A/B$ one-transfer endpoints have the stronger
-  $2^{-\Lambda_0}/(8n\log 2)$ bound;
-- routing probes verify that checked high-floor Hamming-`2` maximizers route to
-  these certified endpoints.
+- exact two-impulse comparisons factor into a bridge coefficient, a tail
+  transfer product, and AB-well slack;
+- zero-slack templates are separated from the `100` edge by product
+  monotonicity and explicit primitive ratios;
+- the stable positive-slack templates `1`, `101`, large-row `1011`, and
+  primitive `101100` are separated by closed algebraic inequalities;
+- the remaining theorem hygiene is a finite template-cover normal form plus a
+  finite small-block audit boundary.
 
 This is a real theorem shape.  It is the model for Hamming-`4`, Hamming-`6`,
 and other finite shells.
@@ -294,9 +296,10 @@ or whether a different finite shell is the real obstruction.
 
 The theorem path should be staged:
 
-1. Close H2 fully with the certified adjacent endpoint theorem.
+1. Close H2 fully by stating the template-cover normal form and finite
+   small-block audit boundary as a clean theorem.
 2. Prove a finite-shell H4 envelope by decomposing words into certified H2
-   endpoints plus interaction terms.
+   templates plus interaction terms.
 3. Add a localization lemma showing high-floor / low-loss words must lie in a
    bounded AB-weighted local ball.
 4. Prove a conditional slack envelope inside that ball.

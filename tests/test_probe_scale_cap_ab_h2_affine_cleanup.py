@@ -41,10 +41,9 @@ def test_transported_cleanup_gain_has_positive_lower_bound_factor() -> None:
 
     assert certificate.expected.free_symbols == {S, K}
     assert sp.simplify(certificate.residual) == 0
-    assert sp.simplify(
-        residual
-        - 9 * sp.Pow(2, -2 * K - S - 3) * (sp.Pow(4, K) - sp.Pow(3, K))
-    ) == 0
+    assert (
+        sp.simplify(residual - 9 * sp.Pow(2, -2 * K - S - 3) * (sp.Pow(4, K) - sp.Pow(3, K))) == 0
+    )
 
 
 def test_h2_tail_transfer_gain_and_intermediate_margin_are_exact() -> None:
@@ -54,10 +53,10 @@ def test_h2_tail_transfer_gain_and_intermediate_margin_are_exact() -> None:
 
     assert certificate.expected == sp.Pow(2, -S - 2) * (sp.Pow(2, S) - 2)
     assert sp.simplify(certificate.residual) == 0
-    assert sp.simplify(
-        margin_at_one
-        - sp.Pow(2, -2 * R - S) * (sp.Pow(6, R) - 3 * sp.Pow(4, R)) / 3
-    ) == 0
+    assert (
+        sp.simplify(margin_at_one - sp.Pow(2, -2 * R - S) * (sp.Pow(6, R) - 3 * sp.Pow(4, R)) / 3)
+        == 0
+    )
     assert margin.has(R, S)
 
 

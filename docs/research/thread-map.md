@@ -33,7 +33,7 @@ Current written source:
 - `hercher-local-minimum-affine-program.md`
 - `trajectory-structure-supply.md`
 - `integer-tree-cylinder-program.md`
-- `ab-h2-deficit-proof-sequence.md`
+- `ab-h2-large-row-deficit-proof.md`
 
 Current tool/package surface:
 
@@ -126,9 +126,11 @@ transport nor a compact local arc profile is enough to classify them.  The
 compressive global coordinate is low-$\rho$ rank displacement.  The newer
 scale/cap-local pass sharpens this into a proof-facing candidate edge: high
 floor Hamming-`2` competitors appear to lose candidate-minimum scale against AB
-by order $1/n$.  The active proof scaffold is
-`ab-h2-deficit-proof-sequence.md`, which reduces the statement to a two-impulse
-cyclic $\rho$ recurrence and a positive Green-kernel inequality.
+by order $1/n$.  The proof-facing note is
+`ab-h2-large-row-deficit-proof.md`: the large-row analytic envelope now reduces
+to finite local templates in the two-impulse cyclic $\rho$ recurrence and
+positive Green-kernel coordinates.  The long derivation record is archived at
+`archive/ab-h2-deficit-proof-sequence.md`.
 
 ## Candidate Explorations From Formal-Cycle Geometry
 

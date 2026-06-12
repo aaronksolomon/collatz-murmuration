@@ -82,7 +82,7 @@ def _adjacent_k_witness(
     witness: TemplateWitness,
 ) -> AdjacentKWitness:
     lambda_bits = row[0] - row[1] * _LOG2_THREE
-    k_transfer = 2.0 ** witness.diagnostic.remove_arc.log2_transfer
+    k_transfer = 2.0**witness.diagnostic.remove_arc.log2_transfer
     return AdjacentKWitness(
         row=row,
         cohort=witness.cohort,
@@ -196,9 +196,7 @@ def main() -> None:
         for row in args.rows
     )
     handle_context = (
-        args.output.open("w", encoding="utf-8")
-        if args.output
-        else contextlib.nullcontext()
+        args.output.open("w", encoding="utf-8") if args.output else contextlib.nullcontext()
     )
     with handle_context as handle:
         print_report(rows, output=handle or sys.stdout)

@@ -13,6 +13,7 @@ import sympy as sp
 X = sp.Symbol("x", positive=True)
 D = sp.Symbol("D", positive=True)
 G = sp.Symbol("g", positive=True)
+T = sp.Symbol("t", positive=True)
 
 
 @dataclass(frozen=True)
@@ -70,6 +71,23 @@ class BitTransitionCertificate:
     @property
     def verified(self) -> bool:
         return sp.simplify(self.increment - self.expected_increment) == 0
+
+
+@dataclass(frozen=True)
+class ProductTransitionCertificate:
+    """Product monotonicity when one bit moves from active tail to bridge."""
+
+    bit: int
+    transfer: sp.Expr
+    new_gap: sp.Expr
+    old_product: sp.Expr
+    new_product: sp.Expr
+    product_increment: sp.Expr
+    expected_product_increment: sp.Expr
+
+    @property
+    def verified(self) -> bool:
+        return sp.simplify(self.product_increment - self.expected_product_increment) == 0
 
 
 def rho_step(bit: int, value: sp.Expr = X) -> sp.Expr:
@@ -168,6 +186,34 @@ def bit_transition_certificates() -> tuple[BitTransitionCertificate, ...]:
     """Return bit-level recursive positivity certificates."""
 
     return (bit_transition_certificate(0), bit_transition_certificate(1))
+
+
+def product_transition_certificate(bit: int) -> ProductTransitionCertificate:
+    """Return product monotonicity for moving one bit from tail to bridge."""
+
+    transfer_value, offset = affine_coefficients((bit,))
+    new_gap = sp.factor(
+        sp.simplify(transfer_value * G + offset + sp.Rational(1, 2) - transfer_value / 2)
+    )
+    old_product = T * G
+    new_product = sp.factor(sp.simplify((T / transfer_value) * new_gap))
+    product_increment = sp.factor(sp.simplify(new_product - old_product))
+    expected = sp.factor(sp.simplify(T / (4 * transfer_value)))
+    return ProductTransitionCertificate(
+        bit=bit,
+        transfer=transfer_value,
+        new_gap=new_gap,
+        old_product=old_product,
+        new_product=new_product,
+        product_increment=product_increment,
+        expected_product_increment=expected,
+    )
+
+
+def product_transition_certificates() -> tuple[ProductTransitionCertificate, ...]:
+    """Return bit-level product monotonicity certificates."""
+
+    return (product_transition_certificate(0), product_transition_certificate(1))
 
 
 def residual_bridge_certificate() -> ResidualBridgeCertificate:
@@ -328,6 +374,31 @@ def print_report(output: TextIO) -> None:
     print(
         "Thus any forward residual bridge has positive local impulse gap; "
         "AB-block structure is only needed for the tail-transfer lower bound.",
+        file=output,
+    )
+    print(file=output)
+    print("Zero-slack product monotonicity:", file=output)
+    print(file=output)
+    print(
+        "| moved bit | bit transfer | new gap | old product | new product | increment | verified |",
+        file=output,
+    )
+    print("|---:|---:|---:|---:|---:|---:|---|", file=output)
+    for transition in product_transition_certificates():
+        print(
+            f"| {transition.bit} | `{sp.latex(transition.transfer)}` | "
+            f"`{sp.latex(transition.new_gap)}` | "
+            f"`{sp.latex(transition.old_product)}` | "
+            f"`{sp.latex(transition.new_product)}` | "
+            f"`{sp.latex(transition.product_increment)}` | "
+            f"{'yes' if transition.verified else 'no'} |",
+            file=output,
+        )
+    print(file=output)
+    print(
+        "Thus, along a fixed factorized active arc, extending the bridge by "
+        "one bit while shortening the tail strictly increases "
+        "`tail_transfer * bridge_gap_coefficient`.",
         file=output,
     )
 

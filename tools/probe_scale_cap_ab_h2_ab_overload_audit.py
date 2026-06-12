@@ -133,8 +133,7 @@ def ceiling_root_audits(gaps: tuple[int, ...]) -> tuple[CeilingRootAudit, ...]:
     for root in ceiling_arc_rotation_indices(gaps):
         arc_sums = gap_predecessor_arc_sums(gaps, root)
         differences = tuple(
-            observed - required
-            for observed, required in zip(arc_sums, profile, strict=True)
+            observed - required for observed, required in zip(arc_sums, profile, strict=True)
         )
         audits.append(
             CeilingRootAudit(
@@ -159,9 +158,7 @@ def _cohort_result(
     *,
     short_ell: int,
 ) -> AbOverloadCohort:
-    selected = tuple(
-        witness for witness in witnesses if spec.predicate(witness.record)
-    )
+    selected = tuple(witness for witness in witnesses if spec.predicate(witness.record))
     return AbOverloadCohort(
         label=spec.label,
         count=len(selected),
@@ -173,16 +170,13 @@ def _cohort_result(
         longest_overload=max(
             selected,
             key=lambda witness: (
-                -1
-                if witness.first_strict_ell is None
-                else witness.first_strict_ell,
+                -1 if witness.first_strict_ell is None else witness.first_strict_ell,
                 _candidate_key(witness.record),
             ),
             default=None,
         ),
         short_overload_count=sum(
-            witness.first_strict_ell is not None
-            and witness.first_strict_ell <= short_ell
+            witness.first_strict_ell is not None and witness.first_strict_ell <= short_ell
             for witness in selected
         ),
     )
@@ -274,10 +268,7 @@ def run_ab_overload_audit(
         lambda_bits=row[0] - row[1] * _LOG2_THREE,
         base_gaps=base_gaps,
         witnesses=witness_tuple,
-        cohorts=tuple(
-            _cohort_result(spec, witness_tuple, short_ell=short_ell)
-            for spec in specs
-        ),
+        cohorts=tuple(_cohort_result(spec, witness_tuple, short_ell=short_ell) for spec in specs),
         short_ell=short_ell,
     )
 
@@ -314,8 +305,7 @@ def _root_text(witness: AbOverloadWitness | None) -> str:
     if witness is None:
         return "-"
     return ", ".join(
-        f"{audit.root}:{_fmt(audit.first_strict_ell)}"
-        for audit in witness.root_audits
+        f"{audit.root}:{_fmt(audit.first_strict_ell)}" for audit in witness.root_audits
     )
 
 
@@ -381,8 +371,7 @@ def print_report(rows: tuple[AbOverloadRow, ...], output: TextIO, *, top: int) -
         print("|---:|---:|---:|---:|---:|---|---|---|", file=output)
         for rank, witness in enumerate(row.witnesses[:top], start=1):
             print(
-                f"| {rank} "
-                + _witness_summary(witness, row.row[0]),
+                f"| {rank} " + _witness_summary(witness, row.row[0]),
                 file=output,
             )
 
@@ -423,9 +412,7 @@ def main() -> None:
         for row in rows
     )
     handle_context = (
-        args.output.open("w", encoding="utf-8")
-        if args.output
-        else contextlib.nullcontext()
+        args.output.open("w", encoding="utf-8") if args.output else contextlib.nullcontext()
     )
     with handle_context as handle:
         print_report(results, output=handle or sys.stdout, top=args.top)

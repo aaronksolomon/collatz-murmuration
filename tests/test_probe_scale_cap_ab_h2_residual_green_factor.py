@@ -7,11 +7,13 @@ import sympy as sp
 from tools.probe_scale_cap_ab_h2_residual_green_factor import (
     D,
     G,
+    T,
     X,
     bit_transition_certificates,
     block_transition_certificates,
     impulse_gap_for_block_word,
     print_report,
+    product_transition_certificates,
     residual_bridge_certificate,
     rho_step,
     transfer,
@@ -48,6 +50,7 @@ def test_residual_bridge_report_mentions_green_dominance() -> None:
     assert "local impulse gap" in text
     assert "Recursive AB-block bridge certificate" in text
     assert "stronger bit-level certificate" in text
+    assert "Zero-slack product monotonicity" in text
 
 
 def test_ab_block_transitions_preserve_positive_impulse_gap() -> None:
@@ -84,3 +87,16 @@ def test_bit_transitions_preserve_positive_impulse_gap() -> None:
     assert transitions[1].transfer == sp.Rational(3, 2)
     assert transitions[1].increment == sp.Rational(1, 4)
     assert sp.simplify(transitions[1].recurrence - (3 * G / 2 + sp.Rational(1, 4))) == 0
+
+
+def test_product_transition_extending_bridge_increases_zero_slack_margin() -> None:
+    transitions = {
+        certificate.bit: certificate for certificate in product_transition_certificates()
+    }
+
+    assert set(transitions) == {0, 1}
+    assert all(certificate.verified for certificate in transitions.values())
+    assert transitions[0].product_increment == T / 2
+    assert transitions[1].product_increment == T / 6
+    assert sp.simplify(transitions[0].new_product - (T * G + T / 2)) == 0
+    assert sp.simplify(transitions[1].new_product - (T * G + T / 6)) == 0

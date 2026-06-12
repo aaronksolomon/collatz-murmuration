@@ -70,11 +70,10 @@ named results, and status summaries should be reflected here.
   are useful supply strata but not a standalone symbolic-tail mechanism; the
   main proof-facing route is now recurrence-backed scale/cap certification plus
   a finite-minimum/integrality cutoff.
-- `ab-h2-deficit-proof-sequence.md` is the current proof scaffold for the
-  row-scaled AB-local Hamming-`2` candidate-minimum deficit: reduce fixed-row
-  swaps to an exact two-impulse $\rho$ recurrence, invert it with a positive
-  cyclic Green kernel, and use AB mechanical product bounds to target a
-  $c/n$ gap.
+- `ab-h2-large-row-deficit-proof.md` is the concise proof-facing note for the
+  row-scaled AB-local Hamming-`2` candidate-minimum deficit.  It records the
+  current large-row template envelope, the finite small-block audit boundary,
+  and the Green-kernel / AB-well coordinates that make the result tractable.
 - `analytic-residue-bridge.md` records the first analytic / adelic detour for
   the cyclic numerator residue problem and narrows it to primewise residue
   distribution on structured high-floor word families.
@@ -172,6 +171,8 @@ named results, and status summaries should be reflected here.
 - `archive/2026-06-08-gpt5.5-search-ideas-convo.md` preserves the GPT-5.5
   conversation behind the formal-cycle geometry candidate explorations now
   promoted to `thread-map.md`.
+- `archive/ab-h2-deficit-proof-sequence.md` preserves the long Hamming-`2`
+  proof-search sequence behind the concise large-row proof note.
 - `archive/speculative-geometry-convo-archive/` contains the original spread-out
   Claude / GPT conversation files that were condensed into
   `speculative-geometry-idea-space.md`.

@@ -2,16 +2,28 @@
 
 Date: 2026-06-09
 
-Status: proof scaffold with proved adjacent Green-kernel template, proved
-bounded-$\Lambda$ adjacent transfer-product bound, and certificate-based
-routing probes.  This note records a clean algebraic route toward the
-row-scaled AB-local Hamming-`2` candidate-deficit statement exposed by
-`tools/probe_scale_cap_ab_h2_deficit_scaling.py`.  Independent review on
-2026-06-09 found that the attempted one-defect $A/B$ closure was too broad:
-the first strict ceiling violation need not occur at $\ell=1$.  The active
-remaining task is the edge-alignment/dominance theorem: prove that every
-dangerous Hamming-`2` shell maximizer routes to an exact adjacent AB alignment
-or to the bounded-$\Lambda$ $A/B$ one-transfer endpoint.
+Status: historical proof-search record, archived 2026-06-12.  This file is
+intentionally long and exploratory.  The proof-facing entry point is now
+`../ab-h2-large-row-deficit-proof.md`; this archived sequence is retained for
+provenance of probes, failed routes, and detailed algebraic derivations.
+
+At the time of archival, the large-row Hamming-`2` envelope was essentially
+closed, with an explicit finite-small-block audit boundary.  The active proof
+surface had become the AB-local Green geometry: exact two-impulse $\rho$
+recurrence, positive cyclic Green kernel, active bridge/tail factorization,
+zero-slack product monotonicity, and positive-slack tail/non-tail templates.
+The remaining work was no longer an analytic large-row obstruction.  It was
+theorem hygiene:
+
+1. state the template-cover normal form cleanly;
+2. choose a bounded-$\Lambda$ and density strip, hence an explicit finite
+   $A/B$ block cutoff;
+3. either verify rows below that cutoff by exact audit or replace the finite
+   bucket with special small-block lemmas.
+
+The current falsifiable audit is
+`tools/probe_scale_cap_ab_h2_template_cover_audit.py`; the current report is
+`working_data/scale_cap_ab_h2_template_cover_audit_20260612.md`.
 
 ## Scope
 
@@ -38,6 +50,40 @@ merge/split class.
 This is a localization lemma, not a cycle-exclusion theorem.  Its expected
 use is to certify the symbolic high-floor candidate edge before integrality,
 profile-cap, and residue filters are reintroduced.
+
+## Current Large-Row Statement
+
+Let $(n,u)$ be a positive-denominator row in a fixed closed density strip, and
+write
+
+```math
+\Lambda=n-u\log_2 3\le \Lambda_0.
+```
+
+Let $A$ be the upper mechanical AB word, with AB block counts $(a,b)$ in the
+notation of `ab-minimax-proof.md`.  For every exact Hamming-`2` residual word
+whose active certificate is covered by the template-cover normal form, the
+combined active margin is separated from the `100` edge unless the word is the
+edge itself.  The separated classes are:
+
+1. zero-slack `100` tail lifts;
+2. zero-slack primitive `1100` corridors;
+3. zero-slack bridge extensions, by product monotonicity;
+4. tail-empty positive-slack arcs `1`, `101`, and large-row `1011`;
+5. the primitive non-tail `101100` branch.
+
+The large-row `1011` estimate is explicit.  If $R_0=2^{-\Lambda_0}$, the
+branch is dominated by the edge whenever
+
+```math
+R_0(5b+39)>75.
+```
+
+Thus, for fixed $\Lambda_0$, all sufficiently large AB block counts are covered
+by the algebraic template lemmas.  Rows below the corresponding finite cutoff
+are a finite verification problem.  The current exact template-cover audit
+finds no near-edge uncovered certificates in the checked rows through
+$(40,25)$ with the calibration cutoff used in the report.
 
 ## Explicit Hamming-2 Statement
 
@@ -1430,6 +1476,915 @@ local impulse gap; the AB-block structure is only needed for the separate
 tail-transfer lower bound and for the combinatorial pinning of which trough is
 being compared.
 
+The tail-transfer lower bound is actually not a new analytic obstruction.  Let
+$p$ be the removed AB one, $q$ the inserted H2 one, and let
+$I=[p+1,s)$ be the tail arc used at a comparison trough $s$.  Since $p\notin I$,
+the deleted one never lowers the tail transfer.  The only changed site that can
+lie in $I$ is $q$; if $q\in I$, its factor changes from `1/2` to `3/2`, so the
+tail transfer is multiplied by `3`.  Hence
+
+```math
+K_B(I)\ge K_A(I).
+```
+
+The proof of the adjacent transfer-product bound lower-bounds $K_A(I)$ for an
+arbitrary AB bit arc by trimming incomplete endpoint blocks and applying
+mechanical block balance.  Therefore the same product bound holds for residual
+tails:
+
+```math
+K_{\text{tail}}
+=K_B(p+1,s)
+\ge
+\frac{2^{-\Lambda}}{24}.
+```
+
+Equivalently, if the tail arc has length $L$ and $a$ one-bits, then
+
+```math
+L-a\log_2 3-\Lambda\le \log_2 24.
+```
+
+The probe `tools/probe_scale_cap_ab_h2_residual_tail_audit.py` audits this
+corollary on true residual signature-best events.  For rows
+$(12,7)$, $(16,10)$, $(20,12)$, $(23,14)$, $(27,17)$, $(32,20)$, and
+$(40,25)$, every residual signature-best tail is comfortably above the bound:
+the minimum observed `K/bound` is about `9.988721`, and the maximum observed
+tail excess is about `1.264663`, far below $\log_2 24\approx4.584963$.  For the
+tight row $(27,17)$ and the candidate-edge signature
+`delta=3`, first-of-`B`, `B->A`, `o2/z1`, the tail is `L=15`, `a=9`, with
+`K=0.600677` and `K/bound=14.983082`.
+
+The next pinning question must be asked at word level, not signature level,
+because one exact-H2 word can have multiple AB alignments.  The probe
+`tools/probe_scale_cap_ab_h2_residual_pinning_audit.py` groups true residuals
+by word and checks whether every word tied for the residual edge has at least
+one pinned alignment with:
+
+- signature `delta=3`, first-of-`B`, `B->A`, `o2/z1`;
+- zero AB-well slack;
+- short bridge `L=3`, one one-bit, transfer `3/8`;
+- local ratio $\rho/K>1$.
+
+This edge-pinning test holds in the current checked rows:
+
+| row | residual words | best lead$\cdot n$ | best words | best pinned | first unpinned lead$\cdot n$ | gap$\cdot n$ |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| $(12,7)$ | `120` | `3.66465` | `12` | `12` | `4.95442` | `1.28977` |
+| $(16,10)$ | `256` | `3.65795` | `16` | `16` | `4.52424` | `0.866296` |
+| $(20,12)$ | `360` | `4.33408` | `20` | `20` | `8.29633` | `3.96225` |
+| $(23,14)$ | `1564` | `3.02478` | `23` | `23` | `5.06561` | `2.04083` |
+| $(27,17)$ | `2268` | `3.36194` | `27` | `27` | `4.30597` | `0.944032` |
+| $(32,20)$ | `1344` | `3.70364` | `32` | `32` | `5.00729` | `1.30365` |
+| $(40,25)$ | `2200` | `3.76971` | `40` | `40` | `5.08306` | `1.31335` |
+| $(64,40)$ | `5824` | `4.01462` | `64` | `64` | `5.39258` | `1.37796` |
+
+This does **not** say every residual word is pinned.  Lower residual words can
+be unpinned.  The observed statement is sharper and more useful: the residual
+maximizers, and only a small shell just below them in a few rows, carry the
+pinned Green bridge.  The proof target should therefore be an edge-pinning
+theorem with a separate exclusion for the first unpinned residual signatures.
+
+The first unpinned residuals are not random failures of the Green picture.  The
+probe `tools/probe_scale_cap_ab_h2_unpinned_residual_audit.py` inspects their
+best explanatory alignments and separates three mechanisms:
+
+| row | first unpinned lead$\cdot n$ | gap$\cdot n$ | mechanism | bridge bits | recursive bridge lower coefficient | slack$\cdot n$ |
+| --- | ---: | ---: | --- | --- | ---: | ---: |
+| $(12,7)$ | `4.95442` | `1.28977` | positive-slack tail-zero | `11010101100` | `9563/8192` | `14.7132` |
+| $(16,10)$ | `4.52424` | `0.866296` | positive-slack tail-zero | `110101101101010` | `268185/131072` | `20.815` |
+| $(20,12)$ | `8.29633` | `3.96225` | long zero-slack bridge | `110100` | `193/256` | `0` |
+| $(23,14)$ | `5.06561` | `2.04083` | slack long bridge | `101100` | `217/256` | `1.00195` |
+| $(27,17)$ | `4.30597` | `0.944032` | long zero-slack bridge | `1100` | `43/64` | `0` |
+| $(32,20)$ | `5.00729` | `1.30365` | long zero-slack bridge | `1100` | `43/64` | `0` |
+| $(40,25)$ | `5.08306` | `1.31335` | long zero-slack bridge | `1100` | `43/64` | `0` |
+| $(64,40)$ | `5.39258` | `1.37796` | long zero-slack bridge | `1100` | `43/64` | `0` |
+
+Here the displayed coefficient is the bridge-only recursive lower coefficient
+from the older audit, not necessarily the active-set coefficient of the final
+comparison.  It is still useful as a monotonicity diagnostic because it is
+computed from the bridge bits alone.  The active-set certificate below
+recomputes the exact coefficient using the actual AB endpoint numerators; for
+example, the `1100` secondary bridge has active coefficient `27/32` in rows
+$(27,17)$, $(32,20)$, $(40,25)$, and $(64,40)$, while this bridge-only
+diagnostic reports `43/64`.
+
+The underlying local impulse gap is
+
+```math
+\left(\rho_{\text{removed}}+\frac D2\right)
+-K_{\text{bridge}}
+\left(\rho_{\text{inserted}}+\frac D2\right).
+```
+
+The pinned edge bridge has active coefficient `9/16`.  The long-bridge
+first-unpinned classes have bridge-only lower coefficients at least `43/64`,
+and the active coefficients checked below are larger.  Once such a bridge is
+known to compare at an AB trough, it satisfies a stronger Green-margin
+inequality with the same tail product bound.  The positive-slack tail-zero
+classes are different: the H2 minimizer is the inserted site itself and the AB
+coordinate at that site is well above the AB minimum, so they should be
+excluded by AB-well slack rather than by short-bridge pinning.  This suggests a
+clean two-part secondary lemma:
+
+1. any unpinned residual in the edge shell has either positive AB-well slack of
+   row-scaled size bounded below, or a forward bridge with local coefficient at
+   least `43/64`;
+2. both alternatives give an absolute row-scaled deficit larger than the edge
+   constant after applying the residual tail-transfer corollary.
+
+A targeted higher-row stress check avoids full exact-H2 enumeration by directly
+scoring the stabilized pinned-edge family and the stabilized first-unpinned
+`1100` family on the same density line.  In the default AB rotation for
+$(80,50)$ and above, the `1100` family is the exact-H2 event obtained by
+deleting the first-of-`B` at site `0` and inserting at site `n-4`; it has
+signature `delta=4`, first-of-`B`, `A->B`, `o2/z1`, zero AB slack, bridge
+`1100`, bridge-only lower coefficient `43/64`, and tail `1010`.  The targeted
+comparison is:
+
+| row | pinned edge lead$\cdot n$ | `1100` lead$\cdot n$ | gap$\cdot n$ |
+| --- | ---: | ---: | ---: |
+| $(80,50)$ | `4.19741` | `5.63117` | `1.43376` |
+| $(96,60)$ | `4.38991` | `5.88469` | `1.49478` |
+| $(112,70)$ | `4.59032` | `6.14987` | `1.55955` |
+| $(128,80)$ | `4.79769` | `6.42503` | `1.62734` |
+| $(160,100)$ | `5.23128` | `7.00172` | `1.77044` |
+| $(256,160)$ | `6.66321` | `8.91126` | `2.24805` |
+
+Thus the first unpinned mechanism appears to stabilize as a simple secondary
+family rather than becoming more complex near the edge.  More complicated
+unpinned bridges should still exist deeper in the residual set, but the current
+evidence points to increasing row-scaled separation from the pinned residual
+edge, not to a new edge threat.
+
+### Unified Active-Set Green-Margin Certificate
+
+The cleaner reorientation is to treat pinning and unpinning as active-set
+labels, not as separate proof primitives.  Fix an exact-H2 alignment event with
+removed AB one $p$, inserted H2 one $q$, and active H2 minimizer $s$.  Let
+
+```math
+K_{\text{bridge}}=K_B(q+1,p+1),
+\qquad
+K_{\text{tail}}=K_B(p+1,s),
+```
+
+where arcs are cyclic and the event is ordered so that the insert-to-minimizer
+arc factorizes through the removed site:
+
+```math
+K_B(q+1,s)=K_{\text{bridge}}K_{\text{tail}}.
+```
+
+Define the active bridge coefficient
+
+```math
+g_{p,q}
+=
+\frac{
+\left(\rho_p(A)+\frac D2\right)
+-K_{\text{bridge}}\left(\rho_q(A)+\frac D2\right)}
+{D}.
+```
+
+Then the exact Green formula gives
+
+```math
+\frac{\rho_{\min}(A)-\rho_s(B)}{\rho_{\min}(A)}
+=
+\frac{K_{\text{tail}}2^n}{\rho_{\min}(A)}g_{p,q}
+-
+\frac{\rho_s(A)-\rho_{\min}(A)}{\rho_{\min}(A)}.
+```
+
+The second term is precisely the AB-well slack at the active H2 minimizer.
+Thus the certified relative deficit is:
+
+```math
+\mathcal{G}(B;p,q,s)
+=
+\frac{K_{\text{tail}}2^n}{\rho_{\min}(A)}g_{p,q}
+-
+\operatorname{slack}_A(s).
+```
+
+This is an identity whenever the active arc factorization holds.  It is not a
+new numerical heuristic; it is the Green representation with the shared tail
+factored out.  The proof problem becomes:
+
+1. combinatorially supply a factorized active event for every residual word in
+   the candidate shell;
+2. prove the edge envelope is attained by the `100` bridge with zero slack and
+   active coefficient `9/16`;
+3. prove every other active bridge/slack class has certified row-scaled lead
+   separated from the edge.
+
+The audit `tools/probe_scale_cap_ab_h2_green_margin_audit.py` checks this
+certificate directly.  On residual-defect words in rows $(12,7)$, $(16,10)$,
+$(20,12)$, $(23,14)$, $(27,17)$, $(32,20)$, $(40,25)$, and $(64,40)$ it
+certifies every word exactly: `120/120`, `256/256`, `360/360`, `1564/1564`,
+`2268/2268`, `1344/1344`, `2200/2200`, and `5824/5824`, with maximum
+row-scaled error below `8e-15`.  The bridge-class envelope in
+`working_data/scale_cap_ab_h2_green_margin_audit_20260611.md` shows the
+structure that the proof should target:
+
+| row | edge bridge | edge lead$\cdot n$ | first secondary bridge | first secondary lead$\cdot n$ | active coefficient | slack$\cdot n$ |
+| --- | --- | ---: | --- | ---: | ---: | ---: |
+| $(12,7)$ | `100` | `3.66465` | `11010101100` | `4.95442` | `7515/4096` | `14.7132` |
+| $(16,10)$ | `100` | `3.65795` | `110101101101010` | `4.52424` | `235417/65536` | `20.815` |
+| $(20,12)$ | `100` | `4.33408` | `110100` | `8.29633` | `129/128` | `0` |
+| $(23,14)$ | `100` | `3.02478` | `101100` | `5.06561` | `153/128` | `1.00195` |
+| $(27,17)$ | `100` | `3.36194` | `1100` | `4.30597` | `27/32` | `0` |
+| $(32,20)$ | `100` | `3.70364` | `1100` | `5.00729` | `27/32` | `0` |
+| $(40,25)$ | `100` | `3.76971` | `1100` | `5.08306` | `27/32` | `0` |
+| $(64,40)$ | `100` | `4.01462` | `1100` | `5.39258` | `27/32` | `0` |
+
+This unifies the earlier casework.  The pinned residual edge is simply the
+minimal active-set certificate.  The first unpinned mechanisms are either
+zero-slack certificates with larger bridge coefficient or positive-slack
+certificates whose large bridge impulse still leaves a larger row-scaled lead.
+The proof should now aim at this envelope statement, with pinning used only as
+a convenient local description of the edge class.
+
+The follow-up audit `tools/probe_scale_cap_ab_h2_active_envelope_audit.py`
+records the exact combined numerator margin
+
+```math
+K_{\text{tail}}2^n g_{p,q}
+-
+\left(\rho_s(A)-\rho_{\min}(A)\right)
+```
+
+and the active cyclic order for each selected word.  On the same rows through
+$(64,40)$, every residual word has the same selected active order:
+
+```text
+insert+1 -> remove+1 -> min.
+```
+
+Thus the factorization condition is not merely true for the residual edge; it
+holds throughout the checked residual set under the best active certificate.
+This is a sharper proof target than expected.  The candidate combinatorial
+lemma can be phrased as an active-predecessor statement: for each residual word
+in the candidate shell, some AB alignment places the active H2 minimizer
+downstream of the removed site, after the inserted impulse has already reached
+the removed-site successor.  The report
+`working_data/scale_cap_ab_h2_active_envelope_audit_20260611.md` then orders
+the resulting combined-margin envelope by bridge class.
+
+### Open-Bridge Exclusion Lemma
+
+There is a direct algebraic reason for the active order.  Set
+
+```math
+P_j=\rho_j(A)+\frac D2.
+```
+
+For either bit value, the shifted AB recurrence has the common forcing form
+
+```math
+P_{j+1}
+=
+\frac{1+2A_j}{2}P_j
++
+\frac D4.
+```
+
+Fix an H2 alignment with removed one $p$ and inserted one $q$.  Let
+$\delta_j=\rho_j(B)-\rho_j(A)$.  Suppose a candidate comparison site $s$ lies
+on the open bridge arc from $q+1$ to $p+1$, before the removed-site successor
+is reached.  The two-impulse Green formula factors as
+
+```math
+\delta_s
+=
+\frac{K_B(q+1,s)}{1-\mu}
+\left[
+P_q
+-
+K_B(p+1,q+1)P_p
+\right].
+```
+
+Let $C=K_A(p+1,q)=K_B(p+1,q)$ on the unchanged interior arc.  Since $A_p=1$
+and $A_q=0$ while $B_q=1$,
+
+```math
+P_q
+>
+C\left(\frac32 P_p\right)
+=
+K_B(p+1,q+1)P_p,
+```
+
+where the strict inequality is exactly the accumulated $D/4$ forcing from the
+shifted recurrence.  Therefore $\delta_s>0$ throughout the open bridge arc.
+Such a site has
+
+```math
+\rho_s(B)>\rho_s(A)\ge\rho_{\min}(A),
+```
+
+so it cannot be the active minimum of a word whose candidate minimum is below
+AB.  This proves the open-bridge exclusion: if an H2 alignment has a coordinate
+below the aligned AB minimum, its active minimizer cannot occur before the
+removed-site successor is reached.  The only endpoint convention is that the
+excluded arc is open at $p+1$, while $s=p+1$ is allowed and gives an empty
+tail.  Therefore every below-AB active minimizer lies on the factorized tail
+side, and the active order is
+
+```text
+insert+1 -> remove+1 -> min.
+```
+
+The remaining nontrivial proof step is the bridge-envelope ordering of the
+combined margin, not the existence of the active factorization.
+
+The active-envelope report now also records edge-normalized margins.  If $E$
+is the edge certificate margin
+
+```math
+E=K_{\text{edge}}2^n\frac{9}{16},
+```
+
+then every active certificate has normalized combined margin
+
+```math
+\frac{
+K_{\text{tail}}2^n g_{p,q}
+-
+\left(\rho_s(A)-\rho_{\min}(A)\right)}
+{E}
+=
+\frac{K_{\text{tail}}}{K_{\text{edge}}}
+\cdot
+\frac{g_{p,q}}{9/16}
+-
+\frac{\rho_s(A)-\rho_{\min}(A)}{E}.
+```
+
+For zero-slack classes the final term vanishes, so the envelope comparison is
+only a rational product comparison.  In the stabilized rows $(32,20)$ through
+$(64,40)$ the first zero-slack ratios are:
+
+| bridge | margin/edge |
+| --- | ---: |
+| `1100` | `4/3` |
+| `110100` | `43/24` |
+| `101100` | `17/9` |
+| `1101010` | `451/216` |
+| `1101100` | `172/81` |
+
+The zero-slack ordering has a useful monotonicity principle.  Let $g$ be the
+active bridge coefficient and $K_{\text{tail}}$ the remaining tail transfer.
+If one bit with transfer $k\in\{1/2,3/2\}$ is moved from the front of the tail
+into the end of the bridge, then the bit-level bridge recurrence is
+
+```math
+g' = kg+\frac14,
+\qquad
+K'_{\text{tail}}=\frac{K_{\text{tail}}}{k}.
+```
+
+Consequently
+
+```math
+K'_{\text{tail}}g'
+-
+K_{\text{tail}}g
+=
+\frac{K_{\text{tail}}}{4k}
+>0.
+```
+
+This identity is certified symbolically in
+`tools/probe_scale_cap_ab_h2_residual_green_factor.py` and recorded in
+`working_data/scale_cap_ab_h2_residual_green_factor_20260611.md`.  It proves
+that, within a fixed factorized active arc, extending the bridge while
+shortening the tail strictly increases the zero-slack product.  Thus the
+zero-slack envelope is not a free list of bridges: after quotienting by this
+extension monotonicity, the remaining task is to compare primitive active
+corridors.  The checked primitive frontier is `100` at ratio `1`, followed by
+`1100` at ratio `4/3` in the stabilized rows.  Row $(27,17)$ is a transitional
+version of the same pattern: its `1100` secondary bridge has margin ratio
+`81/64`, still separated from the edge.  The
+positive-slack classes are different but now quantitatively isolated: their
+impulse ratio is large and AB slack eats part of it.  The report now records a
+separate slack split for each row.  The minimum positive-slack margin remains
+strictly above the edge in every checked row:
+
+The zero-slack primitive comparison can be sharpened.  Define the edge
+certificate to be the zero-slack `100` corridor with minimal tail product
+$K_{\text{edge}}$.  Any other zero-slack `100` certificate has the same bridge
+coefficient and a no smaller tail product by definition of the edge.  Any
+longer zero-slack corridor can be shortened until it reaches a primitive
+corridor, and the product-transition identity above shows that every shortening
+strictly decreases $K_{\text{tail}}g$.  Thus only primitive corridors need be
+compared.
+
+The first primitive competitor is `1100`, with
+
+```math
+g_{1100}=\frac{27}{32},
+\qquad
+g_{100}=\frac9{16}.
+```
+
+The local phase calculation gives the following exact tail ratios relative to
+the edge tail:
+
+| `1100` phase | $K_{\text{tail}}/K_{\text{edge}}$ | margin/edge |
+| --- | ---: | ---: |
+| `first-of-B/A->B/o2/z1` | `8/9` | `4/3` |
+| `first-of-B/B->B/o3/z1` | `27/32` | `81/64` |
+
+Both are strictly above `1`, and all longer zero-slack corridors are larger by
+product monotonicity.  The new test
+`test_zero_slack_1100_primitive_is_uniformly_separated` pins these two
+primitive phases in representative rows.  This closes the zero-slack envelope
+provided the local primitive-corridor classification is stated as part of the
+H2 normal form: after quotienting by bridge extension, the only zero-slack
+primitive corridors are `100` and `1100` with the two phases above.
+
+| row | zero-slack records | positive-slack records | min positive margin/edge | impulse/edge at min | slack/edge at min | min positive tail | min positive signature |
+| --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| $(12,7)$ | `36` | `84` | `1.30453` | `7.73148` | `6.42695` | empty | `right-adjacent/singleton/A->B/o1/z1` |
+| $(16,10)$ | `128` | `128` | `1.21451` | `10.0916` | `8.8771` | empty | `right-adjacent/second-of-B/B->B/o1/z0` |
+| $(20,12)$ | `280` | `80` | `2.3828` | `9.55276` | `7.16996` | empty | `right-adjacent/singleton/A->B/o1/z1` |
+| $(23,14)$ | `598` | `966` | `1.625` | `2.125` | `0.5` | `10101101011010` | `6/first-of-B/B->A/o2/z1` |
+| $(27,17)$ | `1026` | `1242` | `1.33454` | `20.1503` | `18.8157` | empty | `right-adjacent/second-of-B/B->B/o1/z0` |
+| $(32,20)$ | `1056` | `288` | `2.73067` | `19.6062` | `16.8755` | empty | `right-adjacent/second-of-B/B->B/o1/z0` |
+| $(40,25)$ | `1800` | `400` | `3.43151` | `24.0042` | `20.5727` | empty | `right-adjacent/second-of-B/B->B/o1/z0` |
+| $(64,40)$ | `5184` | `640` | `5.32763` | `35.9032` | `30.5756` | empty | `right-adjacent/second-of-B/B->B/o1/z0` |
+
+This is another hidden structure.  The positive-slack threat is usually a
+tail-empty event $s=p+1$: the bridge impulse is very large, and the AB-well
+slack is also large, but the remaining certified margin is still separated
+from the edge.  Row $(23,14)$ has a different small positive-slack secondary
+with ratio `13/8`, still well above the edge.  Thus the remaining envelope
+theorem should split into:
+
+1. a zero-slack bridge-word product ordering, where `100` is the unique
+   minimum active bridge;
+2. a positive-slack debit bound, showing the AB-well slack cannot consume
+   enough of the larger impulse to fall below the `100` edge margin.
+
+This is also the point where the local-ladder work can be used narrowly.  The
+needed statement is not the full word-space local ladder.  It is an AB-trough
+envelope statement: among zero-slack trough comparisons, the product
+$K_{\text{tail}}g_{p,q}$ is minimized by the short `100` bridge; among
+positive-slack comparisons, the AB-well debit is bounded by the same local
+trough order and cannot overtake the larger bridge impulse.
+
+The positive-slack debit has a useful exact cancellation in the hardest
+subcase.  Suppose the active site is tail-empty and right-adjacent:
+
+```math
+q=s=p+1.
+```
+
+Then $K_{\text{tail}}=1$ and the bridge transfer around the rest of the cycle
+is
+
+```math
+K_{\text{bridge}}
+=
+\frac{3^{u-1}}{2^{n-1}}.
+```
+
+Using $\rho_q(A)=(3\rho_p(A)+D)/2$, the combined numerator margin becomes
+
+```math
+2^n g_{p,q}
+-
+\left(\rho_q(A)-\rho_{\min}(A)\right)
+=
+\rho_{\min}(A)
+-
+\frac{\rho_p(A)+3^{u-1}}{2}.
+```
+
+Thus the apparently delicate impulse-minus-slack cancellation is equivalent to
+the local AB trough excess
+
+```math
+2\rho_{\min}(A)-\rho_p(A)-3^{u-1}.
+```
+
+The probe `tools/probe_scale_cap_ab_h2_positive_slack_debit_audit.py` verifies
+this identity exactly for every tail-empty right-adjacent positive-slack record
+in the checked rows.  It covers `12`, `32`, `20`, `69`, `135`, `64`, `80`, and
+`128` records respectively in rows $(12,7)$ through $(64,40)$.  In every row
+except $(23,14)$, the minimum positive-slack record is in this cancellation
+family; row $(23,14)$ instead has the nonempty-tail `101100` class with exact
+margin ratio `13/8`.
+
+The positive-slack proof target is therefore sharper than before:
+
+1. prove the tail-empty right-adjacent trough excess stays above the edge
+   margin whenever this family is the positive-slack minimum;
+2. prove all remaining positive-slack records have a larger non-tail cushion,
+   with the checked edge represented by the `101100` ratio `13/8`.
+
+A follow-up phase audit shows that the apparent low-row exceptions should not
+be treated as disposable finite noise.  The probe
+`tools/probe_scale_cap_ab_h2_positive_slack_phase_audit.py` records the first
+distinct positive-slack local templates by combined active margin in
+`working_data/scale_cap_ab_h2_positive_slack_phase_audit_20260611.md`.  The
+picture is:
+
+| row | first positive template | tail-empty right-adjacent? | margin/edge | local arc |
+| --- | --- | ---: | ---: | --- |
+| $(12,7)$ | `right-adjacent/singleton/A->B/o1/z1` | yes | `317/243` | `min->p = 101` |
+| $(20,12)$ | `right-adjacent/singleton/A->B/o1/z1` | yes | `197639/82944` | `min->p = 101` |
+| $(23,14)$ | `6/first-of-B/B->A/o2/z1` | no | `13/8` | bridge `101100` |
+| $(24,14)$ | `6/singleton/A->A/o1/z2` | no | `11125/5832` | `min->p = 101`, bridge `101100`, tail `0` |
+| $(27,17)$ | `right-adjacent/second-of-B/B->B/o1/z0` | yes | `186793/139968` | `min->p = 1011` |
+| $(32,20)$ | `right-adjacent/second-of-B/B->B/o1/z0` | yes | `115964299/42467328` | `min->p = 1` |
+| $(40,24)$ | `right-adjacent/singleton/A->B/o1/z1` | yes | `335491991447/86973087744` | `min->p = 101` |
+
+Thus the exception language should be replaced by a local-template theorem.
+There are at least two canonical positive-slack branches:
+
+1. **tail-empty right-adjacent branches**, where the exact cancellation above
+   always applies and the remaining proof is a local trough-excess lower bound
+   for the observed phase of the removed one;
+2. **short non-tail primitive branches**, led in the audit by `101100`, where
+   the active bridge/tail product is compact and the slack term is much smaller.
+
+This is a better route than enumerating low rows.  The small rows are useful
+because they expose the branches cleanly: they tell us what the template split
+has to prove for large rows and for other mechanical densities.
+
+The tail-empty branches can be made algebraic by tracking the AB arc from the
+AB trough to the removed one.  Let $W$ be this arc, and define
+
+```math
+P_j=\rho_j(A)+\frac D2.
+```
+
+If
+
+```math
+P_p=K_WP_{\min}+C_WD,
+```
+
+then the cancellation margin
+
+```math
+M_W
+=
+\rho_{\min}(A)-\frac{\rho_p(A)+3^{u-1}}2
+```
+
+is a linear expression in $2^nS(a,b)$, $2^n$, and $3^u$.  The helper
+`tail_empty_arc_formula` in
+`tools/probe_scale_cap_ab_h2_positive_slack_phase_audit.py` symbolically
+certifies the currently relevant arcs:
+
+| arc $W$ | $K_W$ | $C_W$ | $M_W$ |
+| --- | ---: | ---: | --- |
+| `1` | `3/2` | `1/4` | $\frac16\,2^nS(a,b)$ |
+| `101` | `9/8` | `13/16` | $\frac7{24}\,2^nS(a,b)+\frac18\,3^u$ |
+| `1011` | `27/16` | `47/32` | $\frac5{48}\,2^nS(a,b)-\frac34\,2^n+\frac{11}{16}\,3^u$ |
+
+This explains the observed difficulty ordering.  The singleton arc `101` is
+easier than the immediate `1` arc because it has a larger $S(a,b)$ coefficient
+and an additional positive $3^u$ term.  The shifted `1011` arc is genuinely
+near-neutral: its negative $2^n$ term must be offset by both $S(a,b)$ and the
+ratio $3^u/2^n$ being close to `1`.  That is exactly the row $(27,17)$ behavior.
+
+The resulting positive-slack lemma map is now:
+
+1. **Immediate branch `1`:** already reduced below to
+   $M_W=2^nS(a,b)/6$.  It closes from the first three $S(a,b)$ summands once
+   the edge-transfer bound $K_{\text{edge}}\le3/4$ is proved.
+2. **Singleton branch `101`:** the formula
+   $M_W=\frac7{24}2^nS(a,b)+\frac18 3^u$ is stronger.  Under the same
+   $K_{\text{edge}}\le3/4$ bound it closes immediately in the $b\ge4$ strip
+   from the same first-three-summand lower bound.  Small-$b$ rows are finite
+   in any bounded-$\Lambda$ large-row theorem.
+3. **Shifted near-neutral branch `1011`:** this is the real remaining
+   tail-empty difficulty.  It needs a condition tying active occurrence of the
+   `1011` phase to a sufficiently large $S(a,b)$ and sufficiently large
+   $R=3^u/2^n$.
+4. **Primitive non-tail branch `101100`:** the checked leader has ratio
+   `13/8` in rows $(23,14)$ and $(27,17)$, and the scaled singleton row
+   $(24,14)$ has the same primitive bridge with tail `0` at ratio
+   `11125/5832`.  This should be treated by a primitive bridge/tail product
+   lemma rather than by the tail-empty cancellation formula.
+
+### Edge-Tail Bound
+
+The needed coarse edge-transfer bound is clean.  In the `100` edge certificate
+the removed one is the first bit of a `B=110` block, and the edge tail from
+the removed-site successor to the AB trough starts with the remaining `10` of
+that block.  Therefore
+
+```math
+K_{\text{edge}}
+=
+\frac34\,K_{\text{pred}},
+```
+
+where $K_{\text{pred}}$ is the transfer product of a whole predecessor
+$A/B$-block arc ending at the AB trough.  The arc may be empty, in which case
+$K_{\text{pred}}=1$.
+
+Use the boundary notation from `ab-minimax-proof.md`.  The upper mechanical
+AB trough has predecessor block sums
+
+```math
+A_{\ell}=\left\lceil\frac{\ell a}{b}\right\rceil,
+\qquad
+1\le \ell<b,
+```
+
+so any $\ell$-block predecessor product at the trough has the form
+
+```math
+K_{\ell}
+=
+\left(\frac98\right)^\ell
+\left(\frac34\right)^{A_{\ell}}.
+```
+
+Since the row has positive denominator,
+
+```math
+R
+=
+\left(\frac98\right)^b\left(\frac34\right)^a
+=
+\frac{3^u}{2^n}
+<1.
+```
+
+Because $A_{\ell}\ge \ell a/b$ and $0<3/4<1$,
+
+```math
+K_{\ell}
+\le
+\left[
+\left(\frac98\right)
+\left(\frac34\right)^{a/b}
+\right]^\ell
+=
+R^{\ell/b}
+<1.
+```
+
+Thus every proper predecessor block product into the AB trough is strictly
+less than `1`, while the empty product is `1`.  Hence the edge tail satisfies
+
+```math
+K_{\text{edge}}\le\frac34.
+```
+
+This is exactly the coarse bound needed below.
+
+There is a partial proof for the stable tail-empty subcase.  Use the boundary
+formula from `ab-minimax-proof.md` for the upper mechanical $A/B$ trough.  With
+AB block counts $(a,b)$, write
+
+```math
+S(a,b)
+=
+\sum_{\ell=1}^{b-1}
+\left(\frac98\right)^\ell
+\left(\frac34\right)^{\lceil \ell a/b\rceil}.
+```
+
+The trough numerator is
+
+```math
+\rho_{\min}(A)
+=
+\frac D3
++
+\frac23\,2^n\left(1+S(a,b)\right).
+```
+
+If the right-adjacent tail-empty deletion is the second bit of the `B` block
+immediately following the AB trough, then $\rho_p(A)=(3\rho_{\min}(A)+D)/2$.
+Substituting into the debit identity gives the exact simplification
+
+```math
+\rho_{\min}(A)
+-
+\frac{\rho_p(A)+3^{u-1}}2
+=
+\frac{2^n}{6}S(a,b).
+```
+
+Thus this stable debit family beats the `100` edge whenever
+
+```math
+S(a,b)
+>
+\frac{27}{8}K_{\text{edge}},
+```
+
+where $E=K_{\text{edge}}2^n(9/16)$ is the edge margin.  By the edge-tail bound
+$K_{\text{edge}}\le3/4$.  In the mechanical density range $a/b\le1/2$ and
+$b\ge4$, the first three summands give:
+
+```math
+S(a,b)
+\ge
+\frac{27}{32}
++
+\frac{243}{256}
++
+\frac{6561}{8192}
+=
+\frac{21249}{8192}
+>
+\frac{81}{32}
+\ge
+\frac{27}{8}K_{\text{edge}}.
+```
+
+This closes the main stable positive-slack cancellation family in the large-row
+strip where $b\ge4$.  The singleton tail-empty branch `101` is easier:
+
+```math
+M_{101}
+=
+\frac7{24}2^nS(a,b)+\frac18 3^u
+\ge
+\frac7{24}2^nS(a,b)
+>
+\frac{7}{24}\frac{81}{32}2^n
+>
+\frac{27}{64}2^n
+\ge
+E.
+```
+
+Thus the immediate branch `1` and singleton branch `101` are both closed by
+the same edge-tail bound and the same first-three-summand estimate.  The
+shifted near-neutral branch `1011` is also a large-row theorem once
+$\Lambda$ is bounded.  Write
+
+```math
+R=\frac{3^u}{2^n}=2^{-\Lambda},
+\qquad
+R\ge R_0>0.
+```
+
+For each summand of $S(a,b)$, the ceiling bound
+$\lceil\ell a/b\rceil\le \ell a/b+1$ gives
+
+```math
+\left(\frac98\right)^\ell
+\left(\frac34\right)^{\lceil\ell a/b\rceil}
+\ge
+\frac34
+\left[
+\left(\frac98\right)
+\left(\frac34\right)^{a/b}
+\right]^\ell
+=
+\frac34 R^{\ell/b}
+\ge
+\frac34 R.
+```
+
+Therefore
+
+```math
+S(a,b)\ge \frac34(b-1)R_0.
+```
+
+For the `1011` branch,
+
+```math
+M_{1011}
+=
+2^n
+\left(
+\frac5{48}S(a,b)-\frac34+\frac{11}{16}R
+\right).
+```
+
+Using $E\le(27/64)2^n$, it is enough that
+
+```math
+\frac5{48}S(a,b)-\frac34+\frac{11}{16}R
+>
+\frac{27}{64}.
+```
+
+The lower bound above gives the explicit sufficient condition
+
+```math
+R_0(5b+39)>75.
+```
+
+Thus for every fixed denominator-defect bound $\Lambda\le\Lambda_0$, the
+`1011` branch is excluded from the edge envelope whenever
+
+```math
+b>
+\frac{75\cdot 2^{\Lambda_0}-39}{5}.
+```
+
+If a density strip is fixed around the Collatz slope, then $b$ grows linearly
+with $n$ under bounded $\Lambda$, so the remaining `1011` cases are a finite
+small-row set.  The checked finite rows already include the observed
+transitional case $(27,17)$, where the exact margin ratio is
+`186793/139968>1`.
+
+The primitive non-tail `101100` branch has a separate exact certificate in the
+first-of-`B`, `B->A` phase.  Its bridge coefficient is
+
+```math
+g_{101100}=\frac{153}{128},
+```
+
+while the edge bridge coefficient is $g_{100}=9/16$.  In this phase the active
+tail is the same tail as the `100` edge certificate and the AB-well slack is
+exactly half the edge margin.  Therefore
+
+```math
+\frac{
+K_{\text{edge}}2^n g_{101100}-E/2
+}{E}
+=
+\frac{153/128}{9/16}-\frac12
+=
+\frac{13}{8}.
+```
+
+This explains the exact `13/8` ratios in rows $(23,14)$ and $(27,17)`.  The
+other observed `101100` phase, such as row $(24,14)$ with a singleton
+`A->A` context and tail `0`, lies away from the bounded-$\Lambda$ large-row
+regime; for any fixed $\Lambda_0$ it contributes only to the finite small-row
+audit.
+
+At this point the positive-slack envelope is closed for all large rows in a
+fixed bounded-$\Lambda$ density strip, modulo the finite small-row verification
+specified by the theorem constants.  What remains for a completely uniform
+exact-H2 theorem is to replace that finite audit by explicit small-$b$ case
+lemmas, if desired.
+
+The earlier "exception" language should therefore be read as template
+language: singleton right-shifts are the `101` tail-empty branch, shifted
+near-neutral cases are the `1011` branch, and the first non-tail branch is the
+primitive `101100` certificate above.
+
+### Template-Cover Normal Form
+
+The combinatorial hygiene target can now be stated as a template-cover lemma.
+After selecting the best active Green certificate for each residual exact-H2
+word, every near-edge certificate should be one of:
+
+1. `zero-edge-100`, the edge certificate itself;
+2. `zero-100-tail-lift`, the same `100` bridge with a larger tail product;
+3. `zero-primitive-1100`, the only primitive zero-slack competitor;
+4. `zero-extension`, a longer zero-slack bridge reduced by product
+   monotonicity;
+5. `positive-tail-empty-*`, a tail-empty right-adjacent cancellation branch;
+6. `positive-primitive-101100`, the first non-tail primitive branch;
+7. `finite-small-b-positive`, a finite small-$b$ positive branch outside the
+   large-row template theorem.
+
+The audit `tools/probe_scale_cap_ab_h2_template_cover_audit.py` makes this
+normal form falsifiable.  With near-edge defined as margin/edge `< 2`, the
+current report
+`working_data/scale_cap_ab_h2_template_cover_audit_20260612.md` finds no
+near-edge uncovered records in the checked rows:
+
+| row | records | min nonedge ratio | min nonedge template | near-edge uncovered |
+| --- | ---: | ---: | --- | ---: |
+| $(12,7)$ | `120` | `317/243` | `positive-tail-empty-101` | `0` |
+| $(16,10)$ | `256` | `787/648` | `positive-tail-empty-1` | `0` |
+| $(20,12)$ | `360` | `43/24` | `zero-extension` | `0` |
+| $(23,14)$ | `1564` | `32/27` | `zero-100-tail-lift` | `0` |
+| $(24,14)$ | `1296` | `32/27` | `zero-100-tail-lift` | `0` |
+| $(27,17)$ | `2268` | `256/243` | `zero-100-tail-lift` | `0` |
+| $(32,20)$ | `1344` | `4/3` | `zero-primitive-1100` | `0` |
+| $(40,24)$ | `1680` | `43/24` | `zero-extension` | `0` |
+| $(40,25)$ | `2200` | `4/3` | `zero-primitive-1100` | `0` |
+
+The finite-small-$b$ bucket is not a proof substitute for large rows.  It marks
+exactly the residual positive branches that are outside the large-row template
+list but occur only below the explicit $b$ threshold used by the bounded
+$\Lambda$ `1011` argument.  In the audited rows these are:
+
+| row | finite-small-$b$ records | leading finite branch |
+| --- | ---: | --- |
+| $(12,7)$ | `48` | `10110100`, `101010`, `1010110100`, `101101010` |
+| $(23,14)$ | `23` | `1101010` |
+| $(27,17)$ | `27` | `1101010` |
+
+For a large-row H2 theorem this is enough: choose the finite threshold from
+the `1011` inequality, verify rows below it directly, and use the template
+lemmas above for all larger rows.  For a completely uniform exact-H2 theorem,
+the finite-small-$b$ bucket should eventually be replaced by explicit
+small-$b$ lemmas.
+
 More explicitly, if $s$ is the comparison trough and
 $K_{\text{tail}}=K_B(p+1,s)$ is the tail transfer from the removed site to
 that trough, the exact Green formula gives
@@ -1454,8 +2409,8 @@ Thus any residual word in this pinned signature satisfies
 \frac{9K_{\text{tail}}2^n}{16\rho_{\min}(A)}.
 ```
 
-Using the existing crude bound $\rho_{\min}(A)\le n2^n$ and the adjacent
-transfer-product lower bound $K_{\text{tail}}\ge 2^{-\Lambda}/24$ would give
+Using the existing crude bound $\rho_{\min}(A)\le n2^n$ and the residual
+tail-transfer corollary gives
 
 ```math
 M(A)-M(B)
@@ -1463,18 +2418,21 @@ M(A)-M(B)
 \frac{3\,2^{-\Lambda_0}}{128n\log 2}
 ```
 
-for bounded $\Lambda\le\Lambda_0$, once the residual bridge and tail-transfer
-hypotheses are proved.  The remaining work is therefore combinatorial rather
-than analytic: prove that every candidate-edge true residual either has this
-`delta=3`, first-of-`B`, `B->A`, `o2/z1` Green bridge, or lies in a signature
-with a larger already-certified deficit.
+for bounded $\Lambda\le\Lambda_0$, once the residual bridge is pinned to the
+comparison trough.  In the unified language this is the explicit edge-class
+constant for the `100` active bridge.  The remaining residual work is therefore
+combinatorial/envelope work rather than analytic: prove that every
+candidate-edge true residual admits a factorized active-set certificate, and
+that the certified envelope is minimized by this `100` bridge while every
+other bridge/slack class has a larger row-scaled lead.
 
 The corrected proof target is therefore the edge/shell statement:
 
 > a candidate-edge maximizer in the strict high-floor shell has its two defects
 > in one local corridor, hence one of the three certified comparators applies;
-> residual-defect exact-H2 words are excluded from the edge shell by a
-> profile-score bound.
+> or it is a true residual word whose active-set Green certificate lies on the
+> `100` edge bridge.  All other residual active-set certificates are excluded
+> from the edge shell by the bridge-class envelope.
 
 This returns the H2 theorem to the shell/edge formulation rather than the
 overstrong full exact-H2 cleanup theorem.

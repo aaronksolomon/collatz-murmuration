@@ -54,10 +54,7 @@ class TemplateWitness:
 
     @property
     def lead_bits(self) -> float:
-        return (
-            self.best_ab.record.candidate_min_bits
-            - self.item.record.candidate_min_bits
-        )
+        return self.best_ab.record.candidate_min_bits - self.item.record.candidate_min_bits
 
 
 @dataclass(frozen=True)
@@ -303,10 +300,7 @@ def _template_counts(
         )
     return tuple(
         sorted(
-            (
-                (template, count, best_lead[template])
-                for template, count in counts.items()
-            ),
+            ((template, count, best_lead[template]) for template, count in counts.items()),
             key=lambda item: (item[2], item[0]),
         )
     )
@@ -426,8 +420,7 @@ def print_report(rows: tuple[TemplateRow, ...], output: TextIO) -> None:
             print(file=output)
             print(f"### {cohort.label}", file=output)
             print(
-                f"selected: {cohort.count:,}; AB: {cohort.ab_count:,}; "
-                f"H2: {cohort.h2_count:,}",
+                f"selected: {cohort.count:,}; AB: {cohort.ab_count:,}; H2: {cohort.h2_count:,}",
                 file=output,
             )
             print(file=output)
@@ -492,9 +485,7 @@ def main() -> None:
         for row in args.rows
     )
     handle_context = (
-        args.output.open("w", encoding="utf-8")
-        if args.output
-        else contextlib.nullcontext()
+        args.output.open("w", encoding="utf-8") if args.output else contextlib.nullcontext()
     )
     with handle_context as handle:
         print_report(rows, output=handle or sys.stdout)
