@@ -74,6 +74,21 @@ named results, and status summaries should be reflected here.
   row-scaled AB-local Hamming-`2` candidate-minimum deficit.  It records the
   current large-row template envelope, the finite small-block audit boundary,
   and the Green-kernel / AB-well coordinates that make the result tractable.
+- `ab-green-floor-loss-program.md` is the standalone review-facing program note
+  for the AB Green floor-loss direction.  It gives the Collatz cycle context,
+  the observed row-scaled AB floor-loss signal, the recurrence / Green-kernel
+  and H2 foundations, the move beyond Hamming distance, and the main open
+  integer-contact challenge.
+- `h2-algebraic-formalization-program.md` records the algebraic formulation
+  program behind the H2 mechanics: cyclic word modules, AB necklaces, Green
+  kernels, defect transport, and structural word-algebra literature directions.
+- `supplied-floor-bound-scenarios.md` records the first best-case cycle-bound
+  implications of the observed integer-supplied AB-floor trend, including
+  constant-ceiling sensitivity, exponential-floor scenarios, and the active
+  long-running row-floor scans.
+- `step3-integer-supply-spike.md` is the active append-style log for the
+  integer-contact spike: falsifiable supplied-floor hypotheses, word-preserved
+  probes, and the route toward a theorem-capable Step 3 invariant.
 - `analytic-residue-bridge.md` records the first analytic / adelic detour for
   the cyclic numerator residue problem and narrows it to primewise residue
   distribution on structured high-floor word families.

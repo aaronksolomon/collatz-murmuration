@@ -325,7 +325,7 @@ def optional_float(value: float | None) -> str:
 
 
 def write_csv(path: Path, candidates: tuple[TraceFloorCandidate, ...]) -> None:
-    """Write recovered candidates to CSV."""
+    """Write recovered candidates to a word-preserving CSV."""
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="") as handle:
         writer = csv.writer(handle)
@@ -333,6 +333,8 @@ def write_csv(path: Path, candidates: tuple[TraceFloorCandidate, ...]) -> None:
             (
                 "length",
                 "odd_steps",
+                "word_length",
+                "word_int",
                 "start",
                 "terminal",
                 "floor",
@@ -343,6 +345,7 @@ def write_csv(path: Path, candidates: tuple[TraceFloorCandidate, ...]) -> None:
                 "green_share",
                 "black_share",
                 "white_share",
+                "word",
             )
         )
         for candidate in candidates:
@@ -350,6 +353,8 @@ def write_csv(path: Path, candidates: tuple[TraceFloorCandidate, ...]) -> None:
                 (
                     candidate.row[0],
                     candidate.row[1],
+                    len(candidate.word),
+                    parity_vector_to_int(candidate.word),
                     candidate.near_return.left_value,
                     candidate.near_return.right_value,
                     optional_float(candidate.ab_floor_ratio),
@@ -360,6 +365,7 @@ def write_csv(path: Path, candidates: tuple[TraceFloorCandidate, ...]) -> None:
                     optional_float(candidate.modular.green_share),
                     optional_float(candidate.modular.black_share),
                     optional_float(candidate.modular.white_share),
+                    word_to_text(candidate.word),
                 )
             )
 

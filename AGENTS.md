@@ -50,6 +50,13 @@ uv run ruff format tests tools collatz/cycles.py
 - Use `working_data/` for persistent local research outputs that should remain
   untracked, `data/` for small reviewed datasets or summaries that should be
   preserved with the repo, and `tmp/` only for disposable scratch.
+- Long-running research jobs should stream progress.  Prefer tools that accept
+  a progress option such as `--progress-every`; redirect both stdout and stderr
+  to a `working_data/*.log` file and write durable outputs to `working_data/`.
+  For detached jobs, use `screen -dmS NAME /bin/zsh SCRIPT` and record the
+  session name, command, log path, output path, and status-check command in the
+  relevant research note.  Avoid silent detached jobs unless the tool cannot
+  reasonably report progress.
 - Do not use destructive git operations without explicit user approval.
 
 ## Documentation
