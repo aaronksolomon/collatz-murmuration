@@ -64,6 +64,10 @@ uv run ruff format tests tools collatz/cycles.py
 - Track migration work in `TODO.md`.
 - Keep root docs concise and actionable.
 - Use `docs/` for notes, references, and archived design material.
+- For research probes that produce plots or data displays, save visuals under
+  `working_data/` when feasible and link the image paths from the relevant
+  working note or research doc.  Prefer compact visual summaries alongside
+  numeric tables when they make a signal easier to audit later.
 
 ## Math Notation in Markdown (`docs/research/`)
 

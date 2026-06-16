@@ -7,6 +7,12 @@ problem space, the observed AB floor-loss phenomenon, the current foundational
 results, and the main open challenge: connecting the symbolic AB/Green
 machinery to actual large-row integer supply.
 
+Update: the current theorem-facing successor for the integer-contact step is
+`step3-closure-cocycle-proof-sequence.md`.  It refines the integer-contact
+challenge into a rooted comparison between the fixed-coordinate orbit
+$X_j(w)$, the cylinder-residue orbit $R_j(w)$, and the normalized base-lift
+closure error $K_j(w)$.
+
 ## Executive Summary
 
 The Collatz cycle problem can be separated into three layers:

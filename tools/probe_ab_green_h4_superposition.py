@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import csv
 import random
+import sys
 from dataclasses import dataclass
 from fractions import Fraction
 from math import log2
@@ -18,7 +19,7 @@ except ModuleNotFoundError:
 
 ensure_project_root_on_path()
 
-from collatz.ab_green import cocycle_defect, cyclic_cocycle_profile
+from collatz.ab_green import cyclic_cocycle_profile
 from collatz.cycles import parity_vector_to_int, uniform_ab_parity_vector
 from tools.survey_integer_near_cycles import parse_row
 
@@ -65,15 +66,31 @@ def profile_loss_bits(values: tuple[Fraction, ...], ab_floor: Fraction) -> tuple
     return fraction_log2(ab_floor) - fraction_log2(floor), index
 
 
-def h2_response(ab_word: tuple[int, ...], *, removed: int, inserted: int) -> H2Response:
+def h2_response(
+    ab_word: tuple[int, ...],
+    *,
+    removed: int,
+    inserted: int,
+    reference_profile: tuple[Fraction, ...] | None = None,
+) -> H2Response:
     """Return exact H2 response for one legal one-zero swap."""
+    if reference_profile is None:
+        reference_profile = cyclic_cocycle_profile(ab_word).fixed_points
     bits = list(ab_word)
     bits[removed] = 0
     bits[inserted] = 1
+    profile = cyclic_cocycle_profile(tuple(bits)).fixed_points
     return H2Response(
         removed=removed,
         inserted=inserted,
-        response=cocycle_defect(tuple(bits), ab_word),
+        response=tuple(
+            value - reference_value
+            for value, reference_value in zip(
+                profile,
+                reference_profile,
+                strict=True,
+            )
+        ),
     )
 
 
@@ -99,6 +116,8 @@ def sampled_h4_records(
     row: tuple[int, int],
     samples: int,
     seed: int,
+    progress_every: int = 0,
+    response_cache_limit: int | None = None,
 ) -> tuple[H4Record, ...]:
     """Sample H4 moves and compare exact vs H2-superposed lower envelope."""
     rng = random.Random(seed)
@@ -109,16 +128,24 @@ def sampled_h4_records(
     zeros = tuple(index for index, bit in enumerate(ab_word) if bit == 0)
     response_cache: dict[tuple[int, int], H2Response] = {}
     records = []
-    for _ in range(samples):
+    for sample_index in range(1, samples + 1):
         removed_a, removed_b = rng.sample(ones, 2)
         inserted_a, inserted_b = rng.sample(zeros, 2)
-        first = response_cache.setdefault(
-            (removed_a, inserted_a),
-            h2_response(ab_word, removed=removed_a, inserted=inserted_a),
+        first = cached_h2_response(
+            response_cache,
+            ab_word,
+            removed=removed_a,
+            inserted=inserted_a,
+            reference_profile=ab_profile,
+            cache_limit=response_cache_limit,
         )
-        second = response_cache.setdefault(
-            (removed_b, inserted_b),
-            h2_response(ab_word, removed=removed_b, inserted=inserted_b),
+        second = cached_h2_response(
+            response_cache,
+            ab_word,
+            removed=removed_b,
+            inserted=inserted_b,
+            reference_profile=ab_profile,
+            cache_limit=response_cache_limit,
         )
         word = h4_word(
             ab_word,
@@ -159,7 +186,45 @@ def sampled_h4_records(
                 response_linf_log2=fraction_log2(linf) if linf else float("-inf"),
             )
         )
+        if progress_every and sample_index % progress_every == 0:
+            print(
+                f"progress row={row[0]},{row[1]} samples={sample_index}/{samples} "
+                f"h2_cache={len(response_cache)}",
+                file=sys.stderr,
+                flush=True,
+            )
     return tuple(records)
+
+
+def cached_h2_response(
+    cache: dict[tuple[int, int], H2Response],
+    ab_word: tuple[int, ...],
+    *,
+    removed: int,
+    inserted: int,
+    reference_profile: tuple[Fraction, ...],
+    cache_limit: int | None,
+) -> H2Response:
+    """Return an H2 response with optional bounded caching."""
+    key = (removed, inserted)
+    if cache_limit == 0:
+        return h2_response(
+            ab_word,
+            removed=removed,
+            inserted=inserted,
+            reference_profile=reference_profile,
+        )
+    if key in cache:
+        return cache[key]
+    response = h2_response(
+        ab_word,
+        removed=removed,
+        inserted=inserted,
+        reference_profile=reference_profile,
+    )
+    if cache_limit is None or len(cache) < cache_limit:
+        cache[key] = response
+    return response
 
 
 def write_csv(path: Path, records: tuple[H4Record, ...]) -> None:
@@ -251,12 +316,29 @@ def main() -> None:
     parser.add_argument("--row", type=parse_row, default=(317, 200))
     parser.add_argument("--samples", type=int, default=1000)
     parser.add_argument("--seed", type=int, default=20260615)
+    parser.add_argument("--progress-every", type=int, default=0)
+    parser.add_argument(
+        "--response-cache-limit",
+        type=int,
+        default=None,
+        help="maximum H2 response vectors to cache; use 0 to disable caching",
+    )
     parser.add_argument("--csv", type=Path)
     args = parser.parse_args()
     if args.samples <= 0:
         raise SystemExit("--samples must be positive")
+    if args.progress_every < 0:
+        raise SystemExit("--progress-every must be nonnegative")
+    if args.response_cache_limit is not None and args.response_cache_limit < 0:
+        raise SystemExit("--response-cache-limit must be nonnegative")
 
-    records = sampled_h4_records(row=args.row, samples=args.samples, seed=args.seed)
+    records = sampled_h4_records(
+        row=args.row,
+        samples=args.samples,
+        seed=args.seed,
+        progress_every=args.progress_every,
+        response_cache_limit=args.response_cache_limit,
+    )
     print_report(records)
     if args.csv is not None:
         write_csv(args.csv, records)

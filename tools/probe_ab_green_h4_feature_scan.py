@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import sys
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from fractions import Fraction
@@ -21,8 +22,8 @@ ensure_project_root_on_path()
 from collatz.ab_green import cyclic_cocycle_profile
 from collatz.cycles import uniform_ab_parity_vector
 from tools.probe_ab_green_h4_superposition import (
+    cached_h2_response,
     fraction_log2,
-    h2_response,
     h4_word,
     profile_loss_bits,
 )
@@ -133,6 +134,8 @@ def scan_features(
     row: tuple[int, int],
     high_error: float,
     well_radius: int,
+    progress_every: int = 0,
+    response_cache_limit: int | None = None,
 ) -> tuple[FeatureRecord, ...]:
     """Compute candidate missing features for H4 interactions."""
     ab_word = uniform_ab_parity_vector(*row)
@@ -141,14 +144,22 @@ def scan_features(
     length = row[0]
     response_cache = {}
     features = []
-    for record in records:
-        first = response_cache.setdefault(
-            (record.removed_a, record.inserted_a),
-            h2_response(ab_word, removed=record.removed_a, inserted=record.inserted_a),
+    for record_index, record in enumerate(records, start=1):
+        first = cached_h2_response(
+            response_cache,
+            ab_word,
+            removed=record.removed_a,
+            inserted=record.inserted_a,
+            reference_profile=ab_profile,
+            cache_limit=response_cache_limit,
         )
-        second = response_cache.setdefault(
-            (record.removed_b, record.inserted_b),
-            h2_response(ab_word, removed=record.removed_b, inserted=record.inserted_b),
+        second = cached_h2_response(
+            response_cache,
+            ab_word,
+            removed=record.removed_b,
+            inserted=record.inserted_b,
+            reference_profile=ab_profile,
+            cache_limit=response_cache_limit,
         )
         word = h4_word(
             ab_word,
@@ -232,6 +243,13 @@ def scan_features(
                 residual_linf_log2=fraction_log2(residual_linf),
             )
         )
+        if progress_every and record_index % progress_every == 0:
+            print(
+                f"progress row={row[0]},{row[1]} records={record_index}/{len(records)} "
+                f"h2_cache={len(response_cache)}",
+                file=sys.stderr,
+                flush=True,
+            )
     return tuple(features)
 
 
@@ -375,18 +393,31 @@ def main() -> None:
     parser.add_argument("--h4-csv", type=Path, required=True)
     parser.add_argument("--high-error", type=float, default=1.0)
     parser.add_argument("--well-radius", type=int, default=4)
+    parser.add_argument("--progress-every", type=int, default=0)
+    parser.add_argument(
+        "--response-cache-limit",
+        type=int,
+        default=None,
+        help="maximum H2 response vectors to cache; use 0 to disable caching",
+    )
     parser.add_argument("--csv", type=Path)
     args = parser.parse_args()
     if args.high_error <= 0:
         raise SystemExit("--high-error must be positive")
     if args.well_radius < 0:
         raise SystemExit("--well-radius must be nonnegative")
+    if args.progress_every < 0:
+        raise SystemExit("--progress-every must be nonnegative")
+    if args.response_cache_limit is not None and args.response_cache_limit < 0:
+        raise SystemExit("--response-cache-limit must be nonnegative")
 
     records = scan_features(
         read_h4(args.h4_csv),
         row=args.row,
         high_error=args.high_error,
         well_radius=args.well_radius,
+        progress_every=args.progress_every,
+        response_cache_limit=args.response_cache_limit,
     )
     print_report(records)
     if args.csv is not None:
