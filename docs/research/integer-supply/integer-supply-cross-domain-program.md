@@ -10,7 +10,7 @@ coordinate systems:
 - endpoint return quality and reverse-tree supply;
 - modular color data as weak context.
 
-It was split from `hercher-local-minimum-affine-program.md` because the work
+It was split from `../hercher/hercher-local-minimum-affine-program.md` because the work
 has become a related but broader search program rather than a purely
 Hercher-affine note.
 

@@ -24,16 +24,16 @@ future overlay questions, not the main signal search.
 
 Current written source:
 
-- `rho-dyadic-affine-cascade.md`
-- `rho-fixed-row-cascade-analysis.md`
-- `integer-supply-cross-domain-program.md`
-- `rho-divisibility-tree-probe.md`
-- `qodd-boundedness-recurrence.md`
-- `knight-high-cycle-bridge.md`
-- `hercher-local-minimum-affine-program.md`
-- `trajectory-structure-supply.md`
-- `integer-tree-cylinder-program.md`
-- `ab-h2-large-row-deficit-proof.md`
+- `rho-cascade/rho-dyadic-affine-cascade.md`
+- `rho-cascade/rho-fixed-row-cascade-analysis.md`
+- `integer-supply/integer-supply-cross-domain-program.md`
+- `rho-cascade/rho-divisibility-tree-probe.md`
+- `generalized-cycles/qodd-boundedness-recurrence.md`
+- `hercher/knight-high-cycle-bridge.md`
+- `hercher/hercher-local-minimum-affine-program.md`
+- `integer-supply/trajectory-structure-supply.md`
+- `integer-supply/integer-tree-cylinder-program.md`
+- `ab-minimax/ab-h2-large-row-deficit-proof.md`
 
 Current tool/package surface:
 
@@ -62,7 +62,7 @@ Current recurrence-side read:
 
 Current integer-admissibility read:
 
-- `rho-divisibility-tree-probe.md` and `probe_rho_integer_tree.py` indicate that
+- `rho-cascade/rho-divisibility-tree-probe.md` and `probe_rho_integer_tree.py` indicate that
   $\rho$ geometry organizes numerator height, but $D\mid\rho$ and near-return
   integer placement mostly behave as a denominator/residue overlay;
 - `tools/probe_generalized_fiber_divisibility.py` extends this to generalized
@@ -75,7 +75,7 @@ Current integer-admissibility read:
 - $Q_{\text{odd}}$ boundedness is parked as a negative/clarifying route:
   fixed-denominator fibers are exact `3x+q` numerator systems, not an easier
   ambient boundedness problem.
-- `integer-supply-cross-domain-program.md` is the active way to keep the
+- `integer-supply/integer-supply-cross-domain-program.md` is the active way to keep the
   sparse overlay organized: use actual integer-supplied words as the outer
   filter, then score them across $\rho$/Haar mass, AB floor, Hercher local-minimum
   fields, endpoint return, reverse-tree supply, and modular context.  The
@@ -84,8 +84,8 @@ Current integer-admissibility read:
 
 Immediate artifact:
 
-- keep `rho-dyadic-affine-cascade.md` as the compact recurrence overview;
-- use `rho-fixed-row-cascade-analysis.md` for exact martingale tail
+- keep `rho-cascade/rho-dyadic-affine-cascade.md` as the compact recurrence overview;
+- use `rho-cascade/rho-fixed-row-cascade-analysis.md` for exact martingale tail
   comparisons, fixed-row moment DP, high-frontier effective-diffuseness probes,
   and row-conditioned follow-up;
 - use `collatz.rho_cascade` for reproducible recurrence computations;
@@ -95,8 +95,8 @@ Immediate artifact:
 - use `tools/supply_cross_domain_survey.py` and
   `tools/tailored_trace_reverse_probe.py` to maintain the current
   integer-supply dashboard and saved-terminal replay workflow;
-- use `trajectory-structure-supply.md` for the broad row / $m$ / floor / return
-  factorization, and `integer-tree-cylinder-program.md` for the focused
+- use `integer-supply/trajectory-structure-supply.md` for the broad row / $m$ / floor / return
+  factorization, and `integer-supply/integer-tree-cylinder-program.md` for the focused
   Haar-rooted two-sided cylinder mechanism;
 - if the effective-diffuseness theorem is assumed true, the best application is
   not direct divisibility.  First test whether Hercher local-minimum affine
@@ -127,7 +127,7 @@ compressive global coordinate is low-$\rho$ rank displacement.  The newer
 scale/cap-local pass sharpens this into a proof-facing candidate edge: high
 floor Hamming-`2` competitors appear to lose candidate-minimum scale against AB
 by order $1/n$.  The proof-facing note is
-`ab-h2-large-row-deficit-proof.md`: the large-row analytic envelope now reduces
+`ab-minimax/ab-h2-large-row-deficit-proof.md`: the large-row analytic envelope now reduces
 to finite local templates in the two-impulse cyclic $\rho$ recurrence and
 positive Green-kernel coordinates.  The long derivation record is archived at
 `archive/ab-h2-deficit-proof-sequence.md`.
@@ -155,11 +155,11 @@ $b\mapsto \rho(b)\bmod q^a$ differ from random residue behavior?
 
 Existing base:
 
-- `cyclic-matrix-lattice-program.md` proves the fixed-word integer obstruction
+- `cycle-bounds/cyclic-matrix-lattice-program.md` proves the fixed-word integer obstruction
   is a single cyclic quotient condition;
-- `analytic-residue-bridge.md` frames primewise residue distribution and finite
+- `torus-analytic/analytic-residue-bridge.md` frames primewise residue distribution and finite
   Fourier coefficients;
-- `rho-divisibility-tree-probe.md` and `tools/probe_residue_families.py` give
+- `rho-cascade/rho-divisibility-tree-probe.md` and `tools/probe_residue_families.py` give
   first negative/generic calibration tables.
 
 Initial artifact: `tools/probe_residue_spectrum.py` reports entropy, near-zero
@@ -185,11 +185,11 @@ Christoffel/AB distance, weighted loss, or local-minimum blocks?
 
 Existing base:
 
-- `rho-divisibility-tree-probe.md` already places $\gcd(D,\rho)$ in a
+- `rho-cascade/rho-divisibility-tree-probe.md` already places $\gcd(D,\rho)$ in a
   fixed-row $\rho_{\min}$ ascent graph;
-- `rho-local-ladder-proof-work.md` and `rho-fixed-row-cascade-analysis.md`
+- `rho-cascade/rho-local-ladder-proof-work.md` and `rho-cascade/rho-fixed-row-cascade-analysis.md`
   describe the numerator-side local-ladder geometry;
-- the AB-neighborhood sections of `integer-tree-cylinder-program.md` show that
+- the AB-neighborhood sections of `integer-supply/integer-tree-cylinder-program.md` show that
   local moves can expose structured low-loss survivors.
 
 First useful artifact: for exact small rows, compute connected components and
@@ -206,11 +206,11 @@ be measured on the same records?
 
 Existing base:
 
-- `torus-cycle-closure-equation.md` gives the Archimedean closure coordinate
+- `torus-analytic/torus-cycle-closure-equation.md` gives the Archimedean closure coordinate
   $\Xi=R$ and torus address $\theta(b)$;
-- `analytic-residue-bridge.md` gives the finite obstruction side
+- `torus-analytic/analytic-residue-bridge.md` gives the finite obstruction side
   $D\mid\rho(b)$ and primewise residues;
-- `integer-supply-cross-domain-program.md` and
+- `integer-supply/integer-supply-cross-domain-program.md` and
   `tools/supply_cross_domain_survey.py` already aggregate AB floor, Haar loss,
   Hercher fields, and integer-supply provenance.
 
@@ -232,9 +232,9 @@ still residue-random modulo most factors of $D(n,u)$?
 
 Existing base:
 
-- `analytic-residue-bridge.md` records small-factor rows behaving close to
+- `torus-analytic/analytic-residue-bridge.md` records small-factor rows behaving close to
   random cyclic-group baselines;
-- `rho-divisibility-tree-probe.md` shows partial absorption broadly distributed
+- `rho-cascade/rho-divisibility-tree-probe.md` shows partial absorption broadly distributed
   rather than concentrated at the high-$\rho$ frontier;
 - `theoretical-overview-map.md` frames the denominator/residue layer as a
   sparse overlay on top of numerator geometry.
@@ -253,8 +253,8 @@ same formal-cycle residue spectra are measured across odd multipliers?
 
 Existing base:
 
-- `generalized-cycle-row-guided-hits.md` and
-  `3xq-cycle-fiber-map-primitive-small.md` record generalized closure/fiber
+- `generalized-cycles/generalized-cycle-row-guided-hits.md` and
+  `generalized-cycles/3xq-cycle-fiber-map-primitive-small.md` record generalized closure/fiber
   experiments;
 - `tools/probe_generalized_fiber_divisibility.py` computes least admitting
   offsets for odd-multiplier maps;
@@ -276,13 +276,13 @@ Hercher / Simons integer-admissibility coordinates?
 
 Current written source:
 
-- `sequence-structure-survey.md`
-- `qodd-boundedness-recurrence.md`
-- `rho-dyadic-affine-cascade.md`
-- `rho-local-ladder-proof-work.md`
-- `hercher-local-minimum-affine-program.md`
-- `knight-high-cycle-bridge.md`
-- `rho-divisibility-tree-probe.md`
+- `surveys/sequence-structure-survey.md`
+- `generalized-cycles/qodd-boundedness-recurrence.md`
+- `rho-cascade/rho-dyadic-affine-cascade.md`
+- `rho-cascade/rho-local-ladder-proof-work.md`
+- `hercher/hercher-local-minimum-affine-program.md`
+- `hercher/knight-high-cycle-bridge.md`
+- `rho-cascade/rho-divisibility-tree-probe.md`
 
 Current comparison lenses:
 
@@ -319,7 +319,7 @@ metric or a negative/equidistribution theorem becomes the target.
 Literature guardrail: Knight's 2026 high-cycle paper already identifies the
 rational high-cycle parity vector with an upper Christoffel word and proves
 those high cycles are not integer cycles.  The detailed local mapping is in
-`knight-high-cycle-bridge.md`.  Treat this as confirming that the
+`hercher/knight-high-cycle-bridge.md`.  Treat this as confirming that the
 balanced/high-$\rho$ layer is known structural territory.  The live question is
 whether actual integer near-return windows show a measurable departure from the
 fixed-row high-$\rho$ frontier after conditioning on local-minimum block data.
@@ -356,7 +356,7 @@ low diffusion is eliminated.  If yes, the theorem target is a Hercher-style
 integer restriction.  If no, diffusion remains a structural $\rho$ statistic
 with limited integer-cycle leverage.
 
-Latest divisibility-tree read: `rho-divisibility-tree-probe.md` places
+Latest divisibility-tree read: `rho-cascade/rho-divisibility-tree-probe.md` places
 $\gcd(D,\rho)$ inside exact small-row $\rho_{\min}$ ascent graphs.  It finds no
 nontrivial primitive exact hits through the checked rows and shows partial
 absorption broadly distributed by rank/depth.  This supports the current split:
@@ -376,14 +376,14 @@ arithmetic to rule out positive integer cycles.
 
 Current written sources:
 
-- `cycles.md`
-- `rho-dyadic-affine-cascade.md`
-- `rho-local-ladder-proof-work.md`
-- `ab-minimax-proof.md`
-- `ab-minimax-development-notes.md`
-- `ab-minimax-cross-session-insights.md`
-- `cycle-length-bound-proof.md`
-- `cycle-length-bounds-reference.md`
+- `cycle-bounds/cycles.md`
+- `rho-cascade/rho-dyadic-affine-cascade.md`
+- `rho-cascade/rho-local-ladder-proof-work.md`
+- `ab-minimax/ab-minimax-proof.md`
+- `ab-minimax/ab-minimax-development-notes.md`
+- `ab-minimax/ab-minimax-cross-session-insights.md`
+- `cycle-bounds/cycle-length-bound-proof.md`
+- `cycle-bounds/cycle-length-bounds-reference.md`
 
 Package and tool surface:
 
@@ -405,7 +405,7 @@ Extraction direction:
 - use the shifted-$\rho$ dyadic cascade as numerator-side structure: its
   fixed-row pullback gives rooted $\rho$ extrema and swap monotonicity, while
   denominator-sensitive divisibility remains separate;
-- track the local-ladder proof separately in `rho-local-ladder-proof-work.md`,
+- track the local-ladder proof separately in `rho-cascade/rho-local-ladder-proof-work.md`,
   but treat it as parked: a strong conjectural description of fixed-row cyclic
   $\rho_{\min}$ geometry whose proof should resume only after a clearer use
   appears;
@@ -415,7 +415,7 @@ Extraction direction:
 
 Current empirical bridge:
 
-- `near-neutral-trajectories.md` now records an integer near-return survey that
+- `surveys/near-neutral-trajectories.md` now records an integer near-return survey that
   starts from above-seed excursions and measures long windows which nearly close
   in endpoint distance;
 - the first positive row-ladder examples fall well below the same-row AB floor,
@@ -451,7 +451,7 @@ Current status:
 - direct $Q_{\text{odd}}$ boundedness is parked as a negative/clarifying
   route: after the denominator's $3$-part is exhausted, each orbit lies in a
   fixed denominator fiber with numerator map `p -> p/2` or `(3p+q)/2`;
-- use `qodd-boundedness-recurrence.md` as the reference reformulation: after the
+- use `generalized-cycles/qodd-boundedness-recurrence.md` as the reference reformulation: after the
   denominator transient, generalized `3x+q` fibers are exact numerator
   systems, not an easier rational relaxation;
 - reuse this only as background for parity-cylinder, residual, and block
@@ -488,9 +488,9 @@ structure worth studying on its own terms.
 
 Current written sources:
 
-- `cyclic-matrix-lattice-program.md`
-- `generalized-cycle-row-guided-hits.md`
-- `3xq-cycle-fiber-map-primitive-small.md`
+- `cycle-bounds/cyclic-matrix-lattice-program.md`
+- `generalized-cycles/generalized-cycle-row-guided-hits.md`
+- `generalized-cycles/3xq-cycle-fiber-map-primitive-small.md`
 
 Current tool surface:
 
@@ -577,7 +577,7 @@ Reviewed starting point:
   `q<=999` samples; the `m=5` frontier therefore looks row-bucket-specific
   rather than a broad sampled-distribution shift.  Plotting notebook:
   `notebooks/nb cycles/q_distribution_m3_m5_m7.ipynb`.
-- `latin-affine-ordering.md` adds a finite two-adic parameter-space view:
+- `generalized-cycles/latin-affine-ordering.md` adds a finite two-adic parameter-space view:
   the Latin-square pattern in symbolic cosets is the parity-cylinder map of
   $2^d-1$ under `T_{m,k}`; diagonal structure reduces to suffix orbits for
   fixed seeds under `T_{k+2\delta,k}`.  This is directly relevant to generalized
@@ -601,8 +601,8 @@ $D=2^n-3^u$.
 
 Current written source:
 
-- `analytic-residue-bridge.md`
-- `analytic-embedding-literature-map.md`
+- `torus-analytic/analytic-residue-bridge.md`
+- `torus-analytic/analytic-embedding-literature-map.md`
 
 Practical first target:
 
@@ -615,7 +615,7 @@ Current status:
 
 - the broad literature mine is parked for later;
 - the active practical work is back on weighted drops and high-floor survivor
-  structure in `near-neutral-trajectories.md`.
+  structure in `surveys/near-neutral-trajectories.md`.
 
 ## Symbolic Cosets And Partition Layers
 
@@ -638,7 +638,7 @@ Extraction direction:
 
 Current mining note:
 
-- `symbolic-power-coset-mining.md` records the useful subset of the symbolic
+- `generalized-cycles/symbolic-power-coset-mining.md` records the useful subset of the symbolic
   power-coset notebooks: parity-cylinder expansion, generalized
   `T_{m,k}` iterate polynomials, small congruence-condition examples, and the
   limited Hercher-facing role of this machinery.
@@ -711,27 +711,27 @@ Two new coordinates produced by this construction:
 
 Current written sources:
 
-- `torus-cycle-closure-equation.md` (primary; contains derivation, squeeze,
+- `torus-analytic/torus-cycle-closure-equation.md` (primary; contains derivation, squeeze,
   AB floor connection, and three concrete experiments)
-- `torus-directions.md` (embedding setup and visual exploration targets)
-- `analytic-residue-bridge.md` (complementary finite-arithmetic side)
+- `torus-analytic/torus-directions.md` (embedding setup and visual exploration targets)
+- `torus-analytic/analytic-residue-bridge.md` (complementary finite-arithmetic side)
 
 Key connections:
 
 - the $\Xi$ coordinate is a new column for `tools/supply_cross_domain_survey.py`
-  and the `integer-supply-cross-domain-program.md` dashboard;
+  and the `integer-supply/integer-supply-cross-domain-program.md` dashboard;
 - the torus address $\theta(b)$ places AB words and integer-supplied words in a
   common geometric frame for comparison;
 - the exponential squeeze gives trajectory-value lower bounds as a function of
   $D$, linking Diophantine approximation quality directly to cycle feasibility;
-- the continuous torus Fourier question from `torus-directions.md` is the
+- the continuous torus Fourier question from `torus-analytic/torus-directions.md` is the
   spectral version of this same structure; the closure equation is the
   time-domain statement;
 - `5x+1` verified closed orbits can be used to calibrate the $\Xi$ vs $R$ gap
   (they satisfy $\Xi = R$ exactly by definition).
 
 Current status: derivation complete; experiments not yet run.  Active next
-steps are Experiments 1--3 in `torus-cycle-closure-equation.md`:
+steps are Experiments 1--3 in `torus-analytic/torus-cycle-closure-equation.md`:
 $\Xi/R$ on saved terminals, $\theta(b)$ distribution, and peak-value squeeze
 verification.
 
@@ -742,9 +742,9 @@ verified ranges, cycle-member lower bounds, and Hercher-style arguments.
 
 Current written sources:
 
-- `hercher.md`
-- `hercher2.md`
-- `sequence-structure-survey.md`
+- `hercher/hercher.md`
+- `hercher/hercher2.md`
+- `surveys/sequence-structure-survey.md`
 
 Open bridge question:
 

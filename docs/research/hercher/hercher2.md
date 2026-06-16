@@ -344,6 +344,6 @@ reciprocal-load program:
   minimax enough by itself.
 
 A separate empirical check on actual near-neutral integer trajectory windows is
-recorded in `near-neutral-trajectories.md`.  Its first conclusion points the
+recorded in `../surveys/near-neutral-trajectories.md`.  Its first conclusion points the
 same way: marginal long-run frequencies are much weaker than a genuine theorem
 about cumulative log-walk discrepancy.

@@ -4,7 +4,7 @@ This note collects the exploratory route, supporting lemmas, and discarded
 approaches around the AB minimax problem. The formal theorem is now written
 separately in `ab-minimax-proof.md`. The foundational rational-cycle
 framework (Q[[2]] domain, uniqueness of rational cycles, $\rho$ formula, integer
-criterion) is established in Lagarias (1990); see `cycles.md` § References.
+criterion) is established in Lagarias (1990); see `../cycle-bounds/cycles.md` § References.
 
 ## Goal
 
@@ -1677,8 +1677,8 @@ throughout the positive-denominator rows with $z\le u<2z$.
 ## Relation to the Bounding Problem
 
 The monotonicity lemma, convergent-milestone computations, and candidate
-cycle-length threshold now live in `cycle-length-bound-proof.md`, with the older
-reference material preserved in `cycle-length-bounds-reference.md`. They matter for the
+cycle-length threshold now live in `../cycle-bounds/cycle-length-bound-proof.md`, with the older
+reference material preserved in `../cycle-bounds/cycle-length-bounds-reference.md`. They matter for the
 eventual application of the AB-row theorem, but they are logically downstream
 from the minimax theorem itself.
 

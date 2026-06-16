@@ -132,7 +132,7 @@ $D(n,u) > 0$,*
 \min_k x_k(b_{\mathrm{AB}}) = \max_b \min_k x_k(b).
 ```
 
-The proof (given in full in `ab-minimax-proof.md`) proceeds in two stages.
+The proof (given in full in `../ab-minimax/ab-minimax-proof.md`) proceeds in two stages.
 First, any parity word with a double-zero run or a one-run of length at least
 three admits a count-preserving local move that strictly raises its minimum
 coordinate.  Repeating such moves shows every row maximizer must be a cyclic
@@ -450,7 +450,7 @@ The results are therefore complementary but not numerically symmetric:
 The present theorem is therefore best viewed as a clean structural consequence
 of the AB minimax theorem, not as the current strongest integer-cycle exclusion.
 To improve the state of the art, the AB method would need to be combined with
-the integer-admissibility restrictions summarized in `hercher.md`.
+the integer-admissibility restrictions summarized in `../hercher/hercher.md`.
 
 ### 5.3. The role of the AB theorem
 
@@ -493,7 +493,7 @@ words," *Theoretical Computer Science* 429 (2012), 265–272.  The
 consecutive-conjugate theorem for Christoffel words used in the proof of the
 AB minimax theorem.
 
-**[AB Minimax Theorem]** Proved in `ab-minimax-proof.md` (this project).
+**[AB Minimax Theorem]** Proved in `../ab-minimax/ab-minimax-proof.md` (this project).
 
 **[Lemma M, numerical certificates]** Developed and verified in
 `cycle-length-bounds-reference.md` and `collatz/cycle_bounds.py` (this

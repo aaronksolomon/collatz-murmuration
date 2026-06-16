@@ -43,7 +43,7 @@ A_q(g)>2\min_i A_i(g).
 
 This is the root-switch slack needed to prove an ascent step.
 
-2. **Green AB-well slack.**  In `ab-h2-large-row-deficit-proof.md`, a
+2. **Green AB-well slack.**  In `../ab-minimax/ab-h2-large-row-deficit-proof.md`, a
    Hamming-`2` comparison is proof-friendly when the comparison coordinate is
    an AB minimum well:
 
@@ -74,7 +74,7 @@ treat them as interchangeable.
 
 ### Global endpoint
 
-`ab-minimax-proof.md` proves that the AB / balanced mechanical necklace is the
+`../ab-minimax/ab-minimax-proof.md` proves that the AB / balanced mechanical necklace is the
 fixed-row maximizer of
 
 ```math
@@ -95,7 +95,7 @@ not scale.
 
 ### Quantitative first shell
 
-`ab-h2-large-row-deficit-proof.md` gives the first genuinely quantitative
+`../ab-minimax/ab-h2-large-row-deficit-proof.md` gives the first genuinely quantitative
 near-AB shell:
 
 - exact two-impulse comparisons factor into a bridge coefficient, a tail
@@ -112,7 +112,7 @@ and other finite shells.
 
 ### Empirical high-floor slack separation
 
-`integer-tree-cylinder-program.md` and the AB-local optimizer probes show a
+`../integer-supply/integer-tree-cylinder-program.md` and the AB-local optimizer probes show a
 consistent separation:
 
 ```text

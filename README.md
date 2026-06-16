@@ -70,13 +70,16 @@ The current reviewed summary is committed at `docs/notebook-inventory.md`.
 
 ## Research Notes
 
-The active written map for cycle-related work is `docs/research/README.md`.
-Current source-of-truth results include:
+`docs/research/README.md` is the indexed source of truth for all cycle-related
+research notes. `docs/research/thread-map.md` gives the high-level map of
+active and parked threads with current status summaries. `docs/research/priorities.md`
+tracks the active mathematical experiment queue.
 
-- the AB minimax theorem in `docs/research/ab-minimax-proof.md`;
-- the finite cycle-length bound in `docs/research/cycle-length-bound-proof.md`;
-- parked Hercher and near-neutral bridge explorations in `docs/research/hercher.md`,
-  `docs/research/hercher2.md`, and `docs/research/near-neutral-trajectories.md`.
+Completed theorem notes: `docs/research/ab-minimax/ab-minimax-proof.md` (AB minimax),
+`docs/research/cycle-bounds/cycle-length-bound-proof.md` (finite cycle-length bound), and
+`docs/research/ab-minimax/ab-h2-large-row-deficit-proof.md` (Hamming-2 large-row deficit).
+Active proof-sequence work lives in `docs/research/step3-closure-cocycle-proof-sequence.md`
+and `docs/research/integer-supply/integer-tree-cylinder-program.md`.
 
 ## Workflow
 

@@ -51,8 +51,8 @@ denominator absorption.  Its value remains structural unless a specific
 Hercher/Simons inequality can use the load-spread constraint.
 
 Integer-supply update: the broad supply thread now lives in
-`trajectory-structure-supply.md`, with the focused theorem candidate in
-`integer-tree-cylinder-program.md`.  The current read is stronger than a
+`integer-supply/trajectory-structure-supply.md`, with the focused theorem candidate in
+`integer-supply/integer-tree-cylinder-program.md`.  The current read is stronger than a
 generic dashboard result: row supply matches the near-critical parity
 large-deviation slope, conditional $m$ is mostly fixed-row-like, high AB floor
 is a low-Haar-loss placement tail, and endpoint return is weakly coupled to
@@ -71,6 +71,14 @@ slack in sampled frontiers, and $\Xi/R$ caps near `0.02` after an `+8` bit
 scale gap.  The active proof-facing target is therefore a certified
 candidate-minimum/profile-slack envelope plus a finite-minimum/integrality
 cutoff; triangular residue and cylinders are supporting supply strata.
+
+Step 3 closure-cocycle update: the integer-contact thread has a sharper
+proof-sequence successor in `step3-closure-cocycle-proof-sequence.md`.  The
+central variables are now the fixed-coordinate orbit $X_j(w)$, the
+cylinder-residue orbit $R_j(w)$, the carry/source cocycle $\kappa_j$, and the
+normalized base-lift closure error $K_j(w)$.  For this thread, prioritize the
+foundational lemma sequence and restricted AB-perturbation barrier before
+returning to broad data scans.
 
 AB-neighborhood weighting update: the direct Lemma-D-style attempt to control
 floor-weighted Lorenz prefixes by local AB moves has been sharpened and should
@@ -107,7 +115,7 @@ supply and `Q_{\text{odd}}` fiber pictures.
 Current working order:
 
 1. **Tail/cap certification with integer-supply strata.**  Keep
-   `integer-tree-cylinder-program.md` as the active theorem candidate, but do
+   `integer-supply/integer-tree-cylinder-program.md` as the active theorem candidate, but do
    not treat named cylinders as the main symbolic mechanism.  The immediate
    target is a certified scale/cap optimizer for high-floor / low-loss fixed-row
    words, maximizing candidate minimum and profile slack.  The exact small-row
@@ -148,8 +156,8 @@ Current working order:
 2. **Shifted-$\rho$ dyadic recurrence / Haar cascade.**  Formalize the exact
    affine recursion, martingale normalization, Haar/Walsh scale recurrences,
    tail mechanism, and fixed-row moment dynamic programs.  Keep the compact
-   recurrence overview in `rho-dyadic-affine-cascade.md` and the active
-   row-conditioned analysis in `rho-fixed-row-cascade-analysis.md`, including
+   recurrence overview in `rho-cascade/rho-dyadic-affine-cascade.md` and the active
+   row-conditioned analysis in `rho-cascade/rho-fixed-row-cascade-analysis.md`, including
    the high-frontier effective-diffuseness theorem target.  Treat this as the
    main source of new structural information about $\rho$.
 
@@ -199,7 +207,7 @@ Current working order:
    Keep this parked unless it is driven by a concrete metric or negative
    theorem.
 6. **Symbolic power cosets as algebraic support.**  Use the PCS notebooks and
-   `symbolic-power-coset-mining.md` to clarify admissible parity cylinders,
+   `generalized-cycles/symbolic-power-coset-mining.md` to clarify admissible parity cylinders,
    affine semigroup/coset structure, and symbolic constraints on prefix
    recurrences.  Keep this supporting and formula-driven unless it exposes a
    concrete admissibility invariant.
@@ -215,7 +223,7 @@ Current working order:
    exponential squeeze on both the peak and minimum trajectory values for any
    cycle.  Active next steps: add $\Xi$, $R$, and torus address $\theta(b)$
    columns to the cross-domain dashboard; run Experiments 1--3 in
-   `torus-cycle-closure-equation.md`.
+   `torus-analytic/torus-cycle-closure-equation.md`.
 9. **Direct $Q_{\text{odd}}$ boundedness.**  Park as a negative/clarifying
    result.  Reuse the fixed-fiber recurrences and denominator facts as
    background, but do not widen this into another main proof search.
@@ -274,11 +282,11 @@ Rationale:
   concrete integer m-cycle admissibility test.  Current answer: weak/noisy
   signal only; park as integer-admissibility overlay.
 - [x] Test the local-minimum defect frame from
-  `integer-admissibility-defect-program.md`: stratify exact and sampled rows by
+  `hercher/integer-admissibility-defect-program.md`: stratify exact and sampled rows by
   $L-m$ and ask whether absorption, residual distance, or Hercher-facing block
   constraints first push candidates away from the maximal-alternation boundary.
 - [x] Move the Hercher admissibility question to
-  `hercher-local-minimum-affine-program.md`: construct the local-minimum affine
+  `hercher/hercher-local-minimum-affine-program.md`: construct the local-minimum affine
   system and study the integer feasible region rather than quotient absorption
   statistics.  The first affine-system probe exists; active effort now shifts
   back to the shifted-$\rho$ recurrence.
@@ -435,16 +443,22 @@ Expected artifacts:
 
 - [x] Record the current status of the $Q_{\text{odd}}$ route as infrastructure
   and negative control rather than the active cycle-bound path.
-- [ ] Revisit the $Q_{\text{odd}}$ denominator-persistence thread after the
+- [x] Revisit the $Q_{\text{odd}}$ denominator-persistence thread after the
   row-guided generalized-cycle scanner has produced enough examples to compare.
-- [ ] Separate elementary prime divisibility of `2^n - 3^u` from the
+  **Parked:** generalized `mx+q` scan now has enough structure; the
+  denominator-persistence thread remains a negative/clarifying route per the
+  current session policy.
+- [x] Separate elementary prime divisibility of `2^n - 3^u` from the
   Collatz-specific question of which factors survive in reduced rational
-  cycle denominators.
+  cycle denominators.  **Done:** separation is recorded in
+  `generalized-cycles/qodd-boundedness-recurrence.md` and `theoretical-overview-map.md`.
 - [ ] Look for reusable examples from rational notebooks before extending the
   search.
-- [ ] Track the broader rational boundedness question separately: whether every
+- [x] Track the broader rational boundedness question separately: whether every
   $x \in Q_{\text{odd}}$ has a bounded or eventually periodic accelerated
-  orbit.
+  orbit.  **Parked:** `generalized-cycles/qodd-boundedness-recurrence.md` concludes this is at
+  least as hard as integer Collatz; reuse only the fixed-fiber recurrence
+  formulas.
 
 Related notes:
 
@@ -454,26 +468,32 @@ Related notes:
 
 ## P2 AB Minimax and Cycle-Bound Follow-Up
 
-- [ ] Treat the AB minimax theorem, finite bound, and exact tools as preserved
+- [x] Treat the AB minimax theorem, finite bound, and exact tools as preserved
   infrastructure while the active exploratory target broadens to sequence
-  structure and integer admissibility.
+  structure and integer admissibility.  **Current posture.**
 - [ ] Revisit the AB minimax/cycle-bound program only after newer cyclic
   quotient, $\gcd(D,\rho)$, generalized `mx+d`, or m-cycle block evidence
   exposes a sharper admissible class.
 - [ ] Feed the integer near-return row profiles into that revisit: compare AB
   floor ratios at fixed positive rows against the verified-range scale rather
   than reading only the easiest low-floor examples.
-- [ ] Treat the current word-frequency route as a negative result unless a
+- [x] Treat the current word-frequency route as a negative result unless a
   stronger weighted-drop or arithmetic survivor-class statement replaces it.
-- [ ] Treat minimum-root weighted loss plus the first AB-timed early-mass
+  **Done:** survivor-class tractability test is negative; collapse program
+  parked per `surveys/near-neutral-trajectories.md` and `priorities.md` session policy.
+- [x] Treat minimum-root weighted loss plus the first AB-timed early-mass
   filters as diagnostics, not a survivor-class collapse theorem, unless a
-  sharper constraint changes the sampled AB-band behavior.
-- [ ] Check whether AB-balanced words correlate with unusually small `d_min`
-  or absorbed denominator factors.
-- [ ] Fold `ab-minimax-cross-session-insights.md` into
-  `ab-minimax-development-notes.md` where useful, especially the
+  sharper constraint changes the sampled AB-band behavior.  **Done:** confirmed
+  negative at reachable scales.
+- [x] Check whether AB-balanced words correlate with unusually small `d_min`
+  or absorbed denominator factors.  **Done:** low $q_0$ is not consistently
+  predicted by current $\rho_{\min}$, block diffuseness, local-minimum, or
+  run statistics per `rho-cascade/rho-divisibility-tree-probe.md`.
+- [ ] Fold `ab-minimax/ab-minimax-cross-session-insights.md` into
+  `ab-minimax/ab-minimax-development-notes.md` where useful, especially the
   ballot-condition and BA-to-AB transfer observations.
-- [ ] Keep theorem/proof edits in standalone research notes, not notebooks.
+- [x] Keep theorem/proof edits in standalone research notes, not notebooks.
+  **Current practice.**
 
 Related notes:
 

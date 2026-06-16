@@ -159,7 +159,7 @@ docs/research/
 Important files:
 
 ```text
-docs/research/cycles.md
+docs/research/cycle-bounds/cycles.md
 docs/research/cycle-linear-system-letter.md
 docs/research/cycle-linear-system-letter-corrections.md
 docs/research/cycle-linear-system-math.md

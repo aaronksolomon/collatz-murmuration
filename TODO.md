@@ -110,6 +110,43 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 - [x] Document the lightweight single-contributor direct-to-main workflow.
 - [x] Document simple `x.y` version labels as research references rather than releases.
 
+## Priority: P1 Research Doc Consistency and Reorganization
+
+Audit and initial reorganization completed 2026-06-16.
+
+### Phase 1 — Completed
+
+- [x] Audit all research docs for cross-reference consistency and missing index entries.
+- [x] Update root `README.md` Research Notes section.
+- [x] Add 10 previously unindexed docs to `docs/research/README.md`.
+- [x] Mark completed/parked items in `priorities.md` P2/P3 sections.
+- [x] Align `theoretical-overview-map.md` "Current Practical Program" with `priorities.md`.
+
+### Phase 2 — Subfolder reorganization (mostly complete)
+
+Topic subfolders created under `docs/research/`, each with a `README.md`:
+`ab-minimax/`, `cycle-bounds/`, `integer-supply/`, `rho-cascade/`, `hercher/`,
+`generalized-cycles/`, `torus-analytic/`, `surveys/`. Navigation files
+(`README.md`, `thread-map.md`, `priorities.md`) stay at root. All clean docs
+moved; cross-references updated.
+
+**Remaining deferred moves** — the following files are at `docs/research/` root
+because they were dirty or untracked at reorganization time.  Move them to
+their target folders (listed) once committed/clean:
+
+- [ ] `step3-integer-supply-spike.md` → `integer-supply/`
+- [ ] `step3-closure-cocycle-proof-sequence.md` → `integer-supply/`
+- [ ] `step3-algebraic-formulation-spike.md` → `integer-supply/`
+- [ ] `step3-algebraic-literature-scan.md` → `integer-supply/`
+- [ ] `step3-integer-supply-summary.md` → `integer-supply/`
+- [ ] `ab-green-floor-loss-program.md` → `ab-minimax/`
+- [ ] `theoretical-overview-map.md` → `surveys/`
+
+After each move: update cross-references with the same pattern used in Phase 2
+(bare `filename.md` → `subfolder/filename.md` in nav files; `../subfolder/filename.md`
+in cross-subfolder docs), add the new subfolder path to `docs/research/README.md`
+index, and remove the "Deferred" note from the relevant subfolder `README.md`.
+
 ## Research Priorities
 
 Active mathematical experiment sequencing lives in

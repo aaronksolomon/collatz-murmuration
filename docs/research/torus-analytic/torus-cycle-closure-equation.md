@@ -226,7 +226,7 @@ torus and AB floor geometry need to address jointly.
 ### Integer-Supply Cross-Domain Program
 
 The $\Xi$ coordinate is a new column for the cross-domain dashboard in
-`integer-supply-cross-domain-program.md`.  For saved forward terminals at row
+`../integer-supply/integer-supply-cross-domain-program.md`.  For saved forward terminals at row
 $(317,200)$, computing $\Xi$ alongside the existing AB floor, weighted loss,
 Hercher fields, and Q bits would show whether near-return windows that score
 well on Q bits are near or far from the closure equation $\Xi = R$.

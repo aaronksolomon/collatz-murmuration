@@ -1,0 +1,33 @@
+# Rho Cascade
+
+Shifted-$\rho$ dyadic affine cascade, Haar/Walsh recurrences, local-ladder
+conjecture, and modular divisibility probes.
+
+## Contents
+
+- `rho-dyadic-affine-cascade.md` — compact overview: shifted coordinate
+  $(2^{n+3}-\rho)/3^u$, exact two-branch affine recursion, mean-normalized
+  martingale normalization $G_k$, and Haar/Walsh recurrences.
+- `rho-fixed-row-cascade-analysis.md` — active row-conditioned analysis:
+  exact product-tail comparison, fixed-row moment DP, near-critical row scans,
+  and the high-frontier effective-diffuseness theorem target
+  ($R\ge0.90 \Rightarrow E/m\ge0.80$).
+- `rho-local-ladder-proof-work.md` — local-ladder proof search: oriented
+  transfers, centered-walk slack, primitive-row proof, and remaining
+  nonprimitive obstruction.  Treated as a working conjecture; proof closure
+  deferred.
+- `local-ladder-plain-english.md` — non-technical summary of the local ladder
+  conjecture: what $\rho$ is, why it matters, and what the conjecture says
+  about fixed-row cyclic $\rho_{\min}$ geometry.
+- `unified-ladder-slack-characterization.md` — envelope theorem (2026-06-10):
+  global local-ladder order, finite-shell deficit templates near AB, and
+  conditional slack bounds for the high-floor region.
+- `rho-divisibility-tree-probe.md` — exact small-row placement test for
+  $D\mid\rho$ and $\gcd(D,\rho)$ inside the fixed-row $\rho_{\min}$ ascent
+  landscape.  Result: negative for direct ladder-to-integrality route.
+- `rho-cf-spectrum-probe-survey.md` — probe series for the cascade
+  characteristic function to modular density bridge.  Negative except the
+  AP-singleton exact formula for $n=2u$ rows.
+- `rho-modular-cycle-obstruction.md` — 2026-06-08 review of DP probes around
+  the cyclic numerator $\rho$ program: surviving probes, corrections, and
+  small-row checks.

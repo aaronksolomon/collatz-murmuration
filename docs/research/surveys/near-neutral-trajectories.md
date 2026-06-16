@@ -378,7 +378,7 @@ Representative values are:
 | $10\%$ | $28.57\%$ |
 | $25\%$ | $50\%$ |
 
-The earlier constrained-minimax experiments in `hercher2.md` already suggest
+The earlier constrained-minimax experiments in `../hercher/hercher2.md` already suggest
 that even $25\%$--$50\%$ extra-zero density is only a constant-factor effect
 unless one also controls how those longer descents are distributed and paired.
 
@@ -421,7 +421,7 @@ A statement such as
 ```
 
 does not by itself force large oscillation.  The reason is the same balanced
-block hierarchy already seen in `hercher2.md`: long one-runs and long zero-runs
+block hierarchy already seen in `../hercher/hercher2.md`: long one-runs and long zero-runs
 can be paired in locally near-critical proportions.
 
 For a block $1^k0^\ell$, the large-scale multiplicative increment in base-$2$

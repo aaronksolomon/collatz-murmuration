@@ -127,7 +127,7 @@ adelic language should explain that finite comparison rather than precede it.
 
 The first exact fixed-row probe for that handoff is now
 `tools/probe_residue_families.py`; its initial calibration is recorded in
-`analytic-residue-bridge.md`.
+`../torus-analytic/analytic-residue-bridge.md`.
 
 ## Generalized Factor Handoff
 

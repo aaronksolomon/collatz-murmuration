@@ -26,7 +26,7 @@ correction-budget measurements remain in the integer-window probes, especially
 
 This review depends on the following existing sources:
 
-- [cycles.md](cycles.md) establishes the cyclic numerator convention used by
+- [../cycle-bounds/cycles.md](../cycle-bounds/cycles.md) establishes the cyclic numerator convention used by
   `collatz.cycles.cyclic_numerator`, the denominator $D=2^n-3^u$, and the
   candidate coordinate identity $x(b)=\rho(b)/D$.
 - [rho-dyadic-affine-cascade.md](rho-dyadic-affine-cascade.md) establishes the
@@ -36,7 +36,7 @@ This review depends on the following existing sources:
   contains the active fixed-row cascade/moment analysis.  The moment probe in
   this note is a small exact-DP implementation check, not a new theory of
   fixed-row moments.
-- [torus-cycle-closure-equation.md](torus-cycle-closure-equation.md) establishes
+- [../torus-analytic/torus-cycle-closure-equation.md](../torus-analytic/torus-cycle-closure-equation.md) establishes
   the torus closure equation and the distinction between actual trajectory
   $\Xi/R$ and formal candidate-cycle coordinates.
 - `tests/test_correction_budget.py` records the package-level guard that
@@ -143,7 +143,7 @@ Tool: [tools/probe_rho_tail_structure.py](../../tools/probe_rho_tail_structure.p
 This probe measures cumulative bands $\rho \le K D$ for
 `K in {1, 2, 5, 10}` and compares their AB floor ratio to the whole row.
 The interpretation uses the established candidate-coordinate identity
-$x_0=\rho/D$ from `cycles.md` and `torus-cycle-closure-equation.md`: low
+$x_0=\rho/D$ from `../cycle-bounds/cycles.md` and `../torus-analytic/torus-cycle-closure-equation.md`: low
 $\rho/D$ means the formal candidate coordinate at the chosen root is near unit
 scale.  It does not mean symbolic $\Xi/R$ is varying.
 
@@ -177,5 +177,5 @@ Related documents:
 
 - [rho-dyadic-affine-cascade.md](rho-dyadic-affine-cascade.md)
 - [rho-fixed-row-cascade-analysis.md](rho-fixed-row-cascade-analysis.md)
-- [torus-cycle-closure-equation.md](torus-cycle-closure-equation.md)
-- [integer-tree-cylinder-program.md](integer-tree-cylinder-program.md)
+- [../torus-analytic/torus-cycle-closure-equation.md](../torus-analytic/torus-cycle-closure-equation.md)
+- [../integer-supply/integer-tree-cylinder-program.md](../integer-supply/integer-tree-cylinder-program.md)

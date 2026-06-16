@@ -6,9 +6,9 @@ relative to the literature.  It is a living map, not a bibliography.  New
 searches should update it before starting a new proof or probe direction.
 
 A narrower analytic-embedding search map lives in
-[analytic-embedding-literature-map.md](analytic-embedding-literature-map.md).
+[../torus-analytic/analytic-embedding-literature-map.md](../torus-analytic/analytic-embedding-literature-map.md).
 Cycle-bound infrastructure lives in
-[cycle-length-bounds-reference.md](cycle-length-bounds-reference.md).
+[../cycle-bounds/cycle-length-bounds-reference.md](../cycle-bounds/cycle-length-bounds-reference.md).
 
 ---
 
@@ -66,7 +66,7 @@ computable threshold for each $m$.
 **Hercher (arXiv:2201.00406, revised 2023)**: extends Simons–de Weger to
 $m \le 91$.  The paper also develops local-minimum block estimates
 (the Hercher admissibility framework used in this repo's
-[hercher-local-minimum-affine-program.md](hercher-local-minimum-affine-program.md)).
+[../hercher/hercher-local-minimum-affine-program.md](../hercher/hercher-local-minimum-affine-program.md)).
 
 **2-adic obstruction (arXiv:2601.12772, 2026)**: shows the divisibility
 predicate $(2^n-3^u) \mid C$ is not Presburger-definable, placing a structural
@@ -156,8 +156,8 @@ as an object of study in its own right.  The closest references are:
   DPs with explicit state `(ones_seen, partial_ρ)`.
 
 **What the repo has developed** (in
-[rho-dyadic-affine-cascade.md](rho-dyadic-affine-cascade.md) and
-[rho-fixed-row-cascade-analysis.md](rho-fixed-row-cascade-analysis.md)):
+[../rho-cascade/rho-dyadic-affine-cascade.md](../rho-cascade/rho-dyadic-affine-cascade.md) and
+[../rho-cascade/rho-fixed-row-cascade-analysis.md](../rho-cascade/rho-fixed-row-cascade-analysis.md)):
 - Exact dyadic affine recursion for $F$ and martingale normalization $G$.
 - Closed-form variance and centered-moment recurrences.
 - Haar/Walsh scale energy decomposition.
@@ -209,10 +209,10 @@ modular divisibility question.  See priorities item 2 for active next steps.
 | Tao probabilistic descent | Established (Tao 2020) | Orthogonal context |
 | Modular Collatz graph / residue mod $N$ | Partial (modular graph papers) | Extends to exact per-row DP |
 | Right-to-left modular DP, exact per-row counts | **Not found** | `probe_rho_modular_dp.py` |
-| $F$/$G$ dyadic affine cascade and martingale | **Not found** | `rho-dyadic-affine-cascade.md` |
+| $F$/$G$ dyadic affine cascade and martingale | **Not found** | `../rho-cascade/rho-dyadic-affine-cascade.md` |
 | Exact fixed-row moment DP for $\rho$ | **Not found** | `probe_rho_cascade_moments.py` |
 | Cascade characteristic function → $\Pr(D \mid \rho)$ | **Not found** | Open direction (§7) |
-| Haar/Walsh scale decomposition of $\rho$ | **Not found** | `rho-fixed-row-cascade-analysis.md` |
+| Haar/Walsh scale decomposition of $\rho$ | **Not found** | `../rho-cascade/rho-fixed-row-cascade-analysis.md` |
 
 ---
 
@@ -233,10 +233,10 @@ Simons de Weger m-cycles Baker bound 3x+1
 
 ## Related Local Documents
 
-- [analytic-embedding-literature-map.md](analytic-embedding-literature-map.md) — analytic frameworks for ℤ/Dℤ
-- [analytic-residue-bridge.md](analytic-residue-bridge.md) — focused residue bridge experiment
-- [rho-dyadic-affine-cascade.md](rho-dyadic-affine-cascade.md) — cascade recurrence and F/G structure
-- [rho-fixed-row-cascade-analysis.md](rho-fixed-row-cascade-analysis.md) — fixed-row moment analysis
-- [torus-cycle-closure-equation.md](torus-cycle-closure-equation.md) — torus closure and Xi framework
-- [cycle-length-bounds-reference.md](cycle-length-bounds-reference.md) — AB minimax and Hercher bounds
-- [rho-modular-cycle-obstruction.md](rho-modular-cycle-obstruction.md) — modular DP probe review
+- [../torus-analytic/analytic-embedding-literature-map.md](../torus-analytic/analytic-embedding-literature-map.md) — analytic frameworks for ℤ/Dℤ
+- [../torus-analytic/analytic-residue-bridge.md](../torus-analytic/analytic-residue-bridge.md) — focused residue bridge experiment
+- [../rho-cascade/rho-dyadic-affine-cascade.md](../rho-cascade/rho-dyadic-affine-cascade.md) — cascade recurrence and F/G structure
+- [../rho-cascade/rho-fixed-row-cascade-analysis.md](../rho-cascade/rho-fixed-row-cascade-analysis.md) — fixed-row moment analysis
+- [../torus-analytic/torus-cycle-closure-equation.md](../torus-analytic/torus-cycle-closure-equation.md) — torus closure and Xi framework
+- [../cycle-bounds/cycle-length-bounds-reference.md](../cycle-bounds/cycle-length-bounds-reference.md) — AB minimax and Hercher bounds
+- [../rho-cascade/rho-modular-cycle-obstruction.md](../rho-cascade/rho-modular-cycle-obstruction.md) — modular DP probe review

@@ -2610,7 +2610,7 @@ and CSV partials, tracking the maximum residual by local signature.
 
 ## Weighted Coordinates For AB Neighborhood Moves
 
-The earlier weighted-defect work in `near-neutral-trajectories.md` applies
+The earlier weighted-defect work in `../surveys/near-neutral-trajectories.md` applies
 directly here.  Plain Hamming distance, raw run defects, and centered range are
 not the right coordinates because the AB floor is a rooted exponential
 functional.  The current AB-neighborhood probe now records the older

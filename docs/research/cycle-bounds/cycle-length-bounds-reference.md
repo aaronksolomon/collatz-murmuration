@@ -5,8 +5,8 @@ largest possible minimum coordinate after the AB-row minimax theorem is applied.
 The companion notes are:
 
 - `cycles.md` for the rational-cycle framework and the global conditional implication;
-- `ab-minimax-proof.md` for the AB-row minimax theorem;
-- `ab-minimax-development-notes.md` for the exploratory path and supporting lemmas.
+- `../ab-minimax/ab-minimax-proof.md` for the AB-row minimax theorem;
+- `../ab-minimax/ab-minimax-development-notes.md` for the exploratory path and supporting lemmas.
 
 ## Overview
 
@@ -84,7 +84,7 @@ the theorem. $\square$
 ## Direct AB Envelope
 
 The canonical AB bit word is the lower mechanical representative corresponding
-to the upper mechanical $A/B$ block arrangement in `ab-minimax-proof.md`; its
+to the upper mechanical $A/B$ block arrangement in `../ab-minimax/ab-minimax-proof.md`; its
 one positions are
 
 ```math
@@ -364,7 +364,7 @@ logarithms.
 as a "fast canonical-root upper bound" on the grounds that $k^*=0$ — the claim
 that the canonical AB rotation achieves $\rho_{\min,\text{AB}}$ — was only
 experimentally observed and not proved.  Lemma A2-bal in
-`ab-minimax-development-notes.md` now closes that gap: using the Perrin–Restivo
+`../ab-minimax/ab-minimax-development-notes.md` now closes that gap: using the Perrin–Restivo
 consecutive-conjugate theorem and the `BA → AB` swap identity, it proves that
 the upper mechanical root uniquely minimizes the interior suffix-product sum $S$
 among conjugates, which is exactly $k^*=0$ in the positive-denominator regime.
@@ -470,7 +470,7 @@ so $M(n,u(n)) \approx n^2/C$ for some constant $C \approx 3$.
 Factor 2 is the new and open part.  It requires understanding why the minimizing
 AB rotation produces $\rho_{\min,\text{AB}} \approx Cn \cdot 2^n$.  The
 mechanism is now clearer than before: Lemma A2-bal (in
-`ab-minimax-development-notes.md`) proves that the minimizing rotation of the
+`../ab-minimax/ab-minimax-development-notes.md`) proves that the minimizing rotation of the
 canonical AB word is the upper mechanical representative of the Christoffel
 conjugate class.  That rotation has a fixed local context (`0101101` in the
 tested cases), and its $\rho$ value is a sum of terms $2^j \cdot 3^{c_j}$ over
@@ -695,7 +695,7 @@ sufficient for the downstream threshold estimate.
 
 3. **Fast canonical-root computation.**
    Compute $\rho_0/D$ for the canonical AB word.  Lemma A2-bal (in
-   `ab-minimax-development-notes.md`) proves $k^*=0$ in the positive-denominator
+   `../ab-minimax/ab-minimax-development-notes.md`) proves $k^*=0$ in the positive-denominator
    regime, so this gives the exact AB minimum there, not merely an upper bound.
 
 4. **Competitor-root theory.**

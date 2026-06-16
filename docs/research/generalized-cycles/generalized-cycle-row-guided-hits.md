@@ -2,7 +2,7 @@
 
 This note promotes the first reviewed row-guided `mx+d` scan out of `tmp/`.
 The theorem-level divisor filter and the motivating cyclic quotient picture stay
-in `cyclic-matrix-lattice-program.md`; this note records the experiment result
+in `../cycle-bounds/cyclic-matrix-lattice-program.md`; this note records the experiment result
 that now looks worth iterating on.
 
 ## Question
@@ -111,7 +111,7 @@ These examples separate two effects:
 The promoted scratch run also included a blind baseline: `2000` random primitive
 words for $m=5$, lengths through $64$, and `d_min <= 201` produced no hits.
 That baseline is small, but it agrees with the larger negative random check
-already recorded for `m=3` in `cyclic-matrix-lattice-program.md`.
+already recorded for `m=3` in `../cycle-bounds/cyclic-matrix-lattice-program.md`.
 
 The useful conclusion is procedural rather than theorem-level:
 

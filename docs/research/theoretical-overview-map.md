@@ -327,23 +327,50 @@ improves an existing search.
 
 ## Current Practical Program
 
-The most grounded path is now staged:
+The active working order is maintained in `priorities.md`; the summary below
+reflects the current ranking as of 2026-06-16.
 
-1. Use the cyclic matrix theorem and AB minimax theorem as infrastructure and
-   rational baselines.
-2. Run the cross-family sequence survey in
-   `sequence-structure-survey.md`, keeping integer, rational, and generalized
-   samples labeled separately.
-3. Treat $\mathbb{Z}/D\mathbb{Z}$ as the exact obstruction space when the
-   survey returns to integer admissibility for fixed words.
-4. Measure how $\rho(b)$ is distributed inside this space by row `(n,u)` and
-   by structured block family, not only in unrestricted samples.
-5. Track exceptional rows where `D` is small or highly factorable.
-6. Use generalized `mx+d` cycles to understand near misses and rare closures.
-7. Narrow back to a bound target only after a statistic survives the rational /
-   integer / generalized contrasts and interacts with admissibility.
+1. **Tail/cap certification with integer-supply strata.**  Use
+   `integer-tree-cylinder-program.md` as the active theorem candidate.  The
+   immediate target is a certified scale/cap optimizer for high-floor /
+   low-loss fixed-row words.  Pair the resulting envelope with finite
+   minimum/integrality checks.  Use triangular residue counters and
+   Haar-root-visible cylinders as supply-side strata.
+2. **Shifted-$\rho$ dyadic recurrence / Haar cascade.**  Formalize the exact
+   affine recursion, martingale normalization, Haar/Walsh scale recurrences,
+   and fixed-row moment dynamic programs.  The characteristic-function-to-
+   modular-density bridge ($\Pr(D\mid\rho)$ via $\hat\mu$) is an active
+   sub-direction; CF probe results are negative so far except the AP-singleton
+   exact formula.
+3. **Step 3 closure-cocycle proof sequence.**  The integer-contact thread has
+   a sharper proof-sequence successor in `step3-closure-cocycle-proof-sequence.md`.
+   Prioritize the foundational lemma sequence and AB-perturbation barrier
+   before returning to broad data scans.
+4. **Torus cycle closure equation.**  Promote from visualization track to
+   concrete analytic thread.  Add $\Xi$, $R$, and torus address $\theta(b)$
+   columns to the cross-domain dashboard; run Experiments 1–3 in
+   `torus-cycle-closure-equation.md`.
+5. **Negative integer-admissibility overlay.**  Frame Hercher / Knight /
+   divisibility probes as evidence that word shape does not strongly condition
+   $D\mid\rho$.  A useful future target is a negative/equidistribution theorem
+   for $\rho\bmod D$ over structured word classes.
+6. **Integer-supply cross-domain dashboard.**  Maintain the scored
+   forward-terminal dashboard in `integer-supply-cross-domain-program.md`;
+   use it in service of the cylinder program.
+7. **Block-level residual and cycle-condition sharpening.**  Parked unless
+   driven by a concrete metric or negative theorem.
+8. **Symbolic power cosets as algebraic support.**  Supporting and
+   formula-driven; feed the Hercher-$\rho$ bridge rather than a separate
+   cleanup sink.
+9. **Generalized `mx+d` extensions.**  Active structure-mining and legitimate
+   generalized-Collatz project.  Use `generalized-cycle-row-guided-hits.md`
+   and related tools.
+10. **Direct $Q_{\text{odd}}$ boundedness.**  Parked as a negative/clarifying
+    result.  Reuse fixed-fiber recurrences and denominator facts as background
+    only.
 
-This does not yet look like a Langlands-type program. The lesson from modern
-Diophantine geometry is still useful: if Collatz is tractable by large
-machinery, the missing object is probably not the integer recurrence itself but
-a richer structure that makes the `D` and $\rho$ interaction rigid.
+The cyclic matrix theorem and AB minimax theorem remain infrastructure and
+rational baselines throughout.  The lesson from modern Diophantine geometry
+still applies: if Collatz is tractable by large machinery, the missing object
+is probably not the integer recurrence itself but a richer structure that makes
+the `D` and $\rho$ interaction rigid.

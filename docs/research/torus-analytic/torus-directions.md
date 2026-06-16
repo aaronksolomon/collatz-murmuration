@@ -84,7 +84,7 @@ The torus viewpoint gives a concrete null hypothesis:
    $(\{\log_2 x\}, \{\log_5 x\})$, these are honest finite closed point sets
    with polygonal paths if consecutive points are joined. Plotting them may
    show whether certain parity words have visible geometry, complementing the
-   arithmetic picture in `generalized-cycle-row-guided-hits.md`.
+   arithmetic picture in `../generalized-cycles/generalized-cycle-row-guided-hits.md`.
 
 4. **Winding structure.** Count how many times a trajectory winds around each
    torus direction before dropping below its seed. Near-cycle candidates
@@ -123,13 +123,13 @@ The torus viewpoint gives a concrete null hypothesis:
 - `analytic-residue-bridge.md`: the finite residue question ($\rho_0(b) \bmod p^a$)
   is the arithmetic shadow of the continuous torus Fourier question. Both ask
   whether structured word classes exhibit frequency bias.
-- `generalized-cycle-row-guided-hits.md`: the `5x+1` closed orbits are the
+- `../generalized-cycles/generalized-cycle-row-guided-hits.md`: the `5x+1` closed orbits are the
   concrete examples for the closed-point-set exploration (point 3 above).
-- `sequence-structure-survey.md`: torus displacement as a 2D return statistic
+- `../surveys/sequence-structure-survey.md`: torus displacement as a 2D return statistic
   is a candidate coordinate for the cross-family comparison panel.
-- `near-neutral-trajectories.md`: the integer near-return witnesses are the
+- `../surveys/near-neutral-trajectories.md`: the integer near-return witnesses are the
   primary data source for the empirical torus plots.
-- `ab-minimax-proof.md`: the AB word's extremal status may have a torus
+- `../ab-minimax/ab-minimax-proof.md`: the AB word's extremal status may have a torus
   interpretation via low-discrepancy curves (point 7 above).
 
 ## Difficulty Note

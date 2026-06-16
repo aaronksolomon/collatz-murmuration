@@ -348,8 +348,8 @@ known $\{1,2\}$ cycle.
 The opposite endpoint is also useful orientation. The clumped necklace gives
 the absolute worst row minimum, while the AB construction gives the best row
 minimum on the AB-admissible rows. The formal theorem lives in
-`ab-minimax-proof.md`; the exploratory route remains in
-`ab-minimax-development-notes.md`.
+`../ab-minimax/ab-minimax-proof.md`; the exploratory route remains in
+`../ab-minimax/ab-minimax-development-notes.md`.
 
 This endpoint language overlaps the circuit / high-cycle terminology in the
 cycle literature.  Steiner's circuit result excludes positive-integer circuits
@@ -357,7 +357,7 @@ apart from the trivial cycle, and Knight's high-cycle result excludes
 positive-integer high cycles; the high-cycle parity word is the balanced
 Christoffel word.  Knight's open preprint is available at
 <https://hal.science/hal-04261183/file/main.pdf>.  The shifted-rho cascade note
-`rho-dyadic-affine-cascade.md` should be read as numerator-side structure and a
+`../rho-cascade/rho-dyadic-affine-cascade.md` should be read as numerator-side structure and a
 local-root explanation, not as a replacement for the established cyclic
 extremal results.
 
@@ -373,7 +373,7 @@ large opposite correction.  Therefore the change in the cyclic minimum is
 ```
 
 where $\Delta_s=\rho_s(b')-\rho_s(b)$.  This root-switch formula is recorded in
-`rho-dyadic-affine-cascade.md`.  It is a useful way to analyze why local rooted
+`../rho-cascade/rho-dyadic-affine-cascade.md`.  It is a useful way to analyze why local rooted
 monotonicity leads toward balanced words but does not directly prove cyclic
 monotonicity.
 
@@ -458,8 +458,8 @@ integer cycle with parameters $(n, u)$ can exist.
 
 The current cycle program now has three companion documents:
 
-- `ab-minimax-proof.md` proves the AB-row minimax theorem; the companion
-  `ab-minimax-development-notes.md` keeps the exploratory route and supporting
+- `../ab-minimax/ab-minimax-proof.md` proves the AB-row minimax theorem; the companion
+  `../ab-minimax/ab-minimax-development-notes.md` keeps the exploratory route and supporting
   lemmas.
 - `cycle-length-bound-proof.md` proves the finite AB upper bound used for the
   cycle-length application.
@@ -531,7 +531,7 @@ already exceeds the $2^{71}$ threshold.
 
 | Component | Status | Detail |
 |---|---|---|
-| H1 / AB minimax | Proved | Full proof in `ab-minimax-proof.md`; older computations now serve as regression checks |
+| H1 / AB minimax | Proved | Full proof in `../ab-minimax/ab-minimax-proof.md`; older computations now serve as regression checks |
 | Lemma M | Proved | Restated in `cycle-length-bound-proof.md`; development in `cycle-length-bounds-reference.md` |
 | AB bound through a target range | Proved | `cycle-length-bound-proof.md` proves $M(n,u(n))<2^{71}$ through $n=114{,}208{,}327{,}603$ |
 | H3 numerical verification | Current | Barina verified all positive integers below $2^{71}$ |
@@ -567,7 +567,7 @@ The methods remain complementary, but the comparison is now asymmetric:
 Thus the AB theorem is currently more valuable as structural input than as the
 best available integer-cycle bound.  To regain numerical force, the next step is
 to combine AB rowwise extremality with the integer-admissibility constraints
-summarized in `hercher.md`, rather than optimizing over all rational parity
+summarized in `../hercher/hercher.md`, rather than optimizing over all rational parity
 words.  The first focused probes of that hybrid direction are now also recorded
 there; they clarify the interaction, but they do not yet expose enough leverage
 to justify treating it as an active path to substantially stronger bounds.

@@ -32,7 +32,7 @@ For the broader strategic context see:
 
 A Collatz cycle must traverse a parity word $b \in \{0,1\}^n$ with exactly $u$
 ones that satisfies the torus closure equation $\Xi(b) = R(n,u)$ (see
-[torus-cycle-closure-equation.md](torus-cycle-closure-equation.md) for the
+[../torus-analytic/torus-cycle-closure-equation.md](../torus-analytic/torus-cycle-closure-equation.md) for the
 exact statement).  The correction sum $\Xi$ is large only when the trajectory
 visits small odd values; those small-visit words also have high AB floor and low
 Haar weighted loss.
@@ -156,7 +156,7 @@ key functions are `run_profile_minimum_cap`, `run_profile_max_fraction`, and
 `row_min_odd_cap`.
 
 See [integer-tree-cylinder-program.md § Candidate Lemmas / Lemma C and D](integer-tree-cylinder-program.md#candidate-lemmas)
-and [torus-cycle-closure-equation.md](torus-cycle-closure-equation.md).
+and [../torus-analytic/torus-cycle-closure-equation.md](../torus-analytic/torus-cycle-closure-equation.md).
 
 ---
 
@@ -291,15 +291,15 @@ These threads inform the cylinder program but are not the main proof path:
 
 | Thread | Doc | Status |
 |---|---|---|
-| AB minimax cycle bound | [ab-minimax-proof.md](ab-minimax-proof.md) | Stable infrastructure; parked unless floor mechanism is understood first |
-| Rho dyadic affine cascade | [rho-dyadic-affine-cascade.md](rho-dyadic-affine-cascade.md) | Active rank-2 thread; may supply martingale/tail machinery for Lemma D |
-| Hercher local minimum affine | [hercher-local-minimum-affine-program.md](hercher-local-minimum-affine-program.md) | First affine probe done; load-spread separates from random but doesn't improve residual density alone |
-| Torus cycle closure equation | [torus-cycle-closure-equation.md](torus-cycle-closure-equation.md) | Now active; provides the Xi = R target and exponential squeeze language |
-| Latin affine ordering | [latin-affine-ordering.md](latin-affine-ordering.md) | New; affine structure of Haar-rooted cylinders for algebraic classification |
+| AB minimax cycle bound | [../ab-minimax/ab-minimax-proof.md](../ab-minimax/ab-minimax-proof.md) | Stable infrastructure; parked unless floor mechanism is understood first |
+| Rho dyadic affine cascade | [../rho-cascade/rho-dyadic-affine-cascade.md](../rho-cascade/rho-dyadic-affine-cascade.md) | Active rank-2 thread; may supply martingale/tail machinery for Lemma D |
+| Hercher local minimum affine | [../hercher/hercher-local-minimum-affine-program.md](../hercher/hercher-local-minimum-affine-program.md) | First affine probe done; load-spread separates from random but doesn't improve residual density alone |
+| Torus cycle closure equation | [../torus-analytic/torus-cycle-closure-equation.md](../torus-analytic/torus-cycle-closure-equation.md) | Now active; provides the Xi = R target and exponential squeeze language |
+| Latin affine ordering | [../generalized-cycles/latin-affine-ordering.md](../generalized-cycles/latin-affine-ordering.md) | New; affine structure of Haar-rooted cylinders for algebraic classification |
 | Integer supply cross-domain | [integer-supply-cross-domain-program.md](integer-supply-cross-domain-program.md) | Supporting dashboard; feeds cylinder atlas and cumulative concentration tables |
-| Generalized mx+q cycles | [generalized-cycle-row-guided-hits.md](generalized-cycle-row-guided-hits.md) | Comparison laboratory; m=5 (7,3) key finding in tmp/row_guided_hits/ |
-| Torus directions | [torus-directions.md](torus-directions.md) | Speculative geometric support; feeds torus closure equation framing |
-| Analytic residue bridge | [analytic-residue-bridge.md](analytic-residue-bridge.md) | Parked unless integer-admissibility work exposes a concrete residue distribution question |
+| Generalized mx+q cycles | [../generalized-cycles/generalized-cycle-row-guided-hits.md](../generalized-cycles/generalized-cycle-row-guided-hits.md) | Comparison laboratory; m=5 (7,3) key finding in tmp/row_guided_hits/ |
+| Torus directions | [../torus-analytic/torus-directions.md](../torus-analytic/torus-directions.md) | Speculative geometric support; feeds torus closure equation framing |
+| Analytic residue bridge | [../torus-analytic/analytic-residue-bridge.md](../torus-analytic/analytic-residue-bridge.md) | Parked unless integer-admissibility work exposes a concrete residue distribution question |
 
 ---
 

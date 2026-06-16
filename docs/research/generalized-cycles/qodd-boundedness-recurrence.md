@@ -158,7 +158,7 @@ In particular:
   the fiber;
 - **ordinary integer cycle closure:** $q=1$, so $D(n,u)=2^n-3^u\mid\rho(b)$.
 
-The divisibility-tree probes in `rho-divisibility-tree-probe.md` concern only
+The divisibility-tree probes in `../rho-cascade/rho-divisibility-tree-probe.md` concern only
 the last, cyclic, $q=1$ closure condition.  They do not contradict the
 parity-cylinder fact that all finite words are realized along integer
 numerator orbits.

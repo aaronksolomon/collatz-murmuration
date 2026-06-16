@@ -238,7 +238,7 @@ records the deviations from the maximal-alternation boundary.
 Status: most raw fields already exist in current tools, but not yet as a
 dedicated defect-stratified panel.  The cross-family panel records $m$, $L-m$,
 block alphabets, floor, and residue fields; see
-[`cross-family-sequence-panel.md`](cross-family-sequence-panel.md) and
+[`../surveys/cross-family-sequence-panel.md`](../surveys/cross-family-sequence-panel.md) and
 `tools/sequence_structure_panel.py`.  The run-block bridge records block
 variables, $\rho$, $\gcd(D,\rho)$, block offset terms, and parity-cylinder
 residual fields; see
@@ -274,7 +274,7 @@ Status: partially done, but mostly through AB / high-floor representatives
 rather than the full defect-zero boundary.  The existing floor-versus-cokernel
 and frontier probes found that high floor and large denominator absorption are
 usually competing objectives; see
-[`near-neutral-trajectories.md`](near-neutral-trajectories.md#step-7a-high-floor-versus-cokernel-absorption),
+[`../surveys/near-neutral-trajectories.md`](../surveys/near-neutral-trajectories.md#step-7a-high-floor-versus-cokernel-absorption),
 `tools/probe_floor_cokernel.py`, and `tools/probe_cycle_candidate_frontier.py`.
 The missing piece is a deliberately complete or sampled no-`00` boundary
 survey stratified by the rise-run composition $(k_i)$.
@@ -304,7 +304,7 @@ but it does not bucket by fixed $r=L-m$ and estimate the best absorption in
 each bucket.  The closest existing result is the row $(233,147)$ and
 $(317,200)$ catalog, where AB-shell witnesses and integer windows have visibly
 different `+0` counts and absorption behavior; see
-[`near-neutral-trajectories.md`](near-neutral-trajectories.md#step-7a-high-floor-versus-cokernel-absorption).
+[`../surveys/near-neutral-trajectories.md`](../surveys/near-neutral-trajectories.md#step-7a-high-floor-versus-cokernel-absorption).
 This remains the cleanest new experiment in the note.
 
 First panel read: exact rows $(18,11)$, $(20,12)$, $(23,14)$, and $(24,15)$ do
@@ -340,10 +340,10 @@ Status: the residual machinery exists and has already produced a negative
 carry-back finding, but not defect-bucketed statistics.  The parity-cylinder
 probe showed that strong rational witnesses can be integer-realizable only in
 remote residue classes, far from their rational fixed points; see
-[`near-neutral-trajectories.md`](near-neutral-trajectories.md#notebook-mining-check-parity-rho-and-cosets)
+[`../surveys/near-neutral-trajectories.md`](../surveys/near-neutral-trajectories.md#notebook-mining-check-parity-rho-and-cosets)
 and `tools/profile_parity_cylinders.py`.  The Hercher integer-window profiler
 also records residual scale together with $(m,K,L)$ block data; see
-[`near-neutral-trajectories.md`](near-neutral-trajectories.md)
+[`../surveys/near-neutral-trajectories.md`](../surveys/near-neutral-trajectories.md)
 and `tools/profile_hercher_integer_windows.py`.  The open refinement is to
 aggregate residual quality by fixed defect $r$.
 
@@ -372,8 +372,8 @@ Status: conceptually started, not completed as a layer-by-layer collapse
 table.  The sequence-structure survey already frames the comparison across
 integer windows, random fixed-row rational words, AB controls, exact small
 rows, and generalized `mx+d` hits; see
-[`sequence-structure-survey.md`](sequence-structure-survey.md) and
-[`cross-family-sequence-panel.md`](cross-family-sequence-panel.md).  The
+[`../surveys/sequence-structure-survey.md`](../surveys/sequence-structure-survey.md) and
+[`../surveys/cross-family-sequence-panel.md`](../surveys/cross-family-sequence-panel.md).  The
 current reading is mostly negative: $Q_{\text{odd}}$ and simple residue
 filters are too permissive, while actual integer near-return supply lands in
 different block regions.  What remains open is an explicit table of
@@ -395,7 +395,7 @@ Status: adjacent AB-defect work exists, but this exact low-defect
 rise/fall-block classification has not been done.  Earlier AB perturbation
 studies measured weighted loss, recovery, and local defect behavior around the
 mechanical word; see
-[`near-neutral-trajectories.md`](near-neutral-trajectories.md#weighted-defect-pilot-around-ab)
+[`../surveys/near-neutral-trajectories.md`](../surveys/near-neutral-trajectories.md#weighted-defect-pilot-around-ab)
 and `tools/probe_weighted_drop_defects.py`.  Those results should be treated
 as background only: they are AB-relative weighted-floor diagnostics, not a
 classification of sparse excess-descent profiles by absorption and residual

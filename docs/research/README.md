@@ -4,65 +4,90 @@ This directory holds the current written source of truth for the cycle-related
 research threads.  Notebooks remain research artifacts, but reusable formulas,
 named results, and status summaries should be reflected here.
 
+## Folder Structure
+
+Navigation and index files stay at this root level:
+`README.md` (this file), `thread-map.md`, `priorities.md`.
+
+Topic subfolders (each has its own `README.md`):
+
+| Folder | Topic |
+|---|---|
+| `ab-minimax/` | AB minimax theorem, H2 neighborhood proofs, algebraic formalization |
+| `cycle-bounds/` | Core cycle framework, integer criterion, finite cycle-length bounds |
+| `integer-supply/` | Integer supply programs, step3 closure-cocycle sequence, cylinder/tail-cap |
+| `rho-cascade/` | Shifted-$\rho$ dyadic cascade, Haar recurrences, local-ladder conjecture |
+| `hercher/` | Hercher admissibility, local-minimum affine systems, Knight bridge |
+| `generalized-cycles/` | Generalized $mx+q$ cycles, $Q_{\text{odd}}$, symbolic cosets |
+| `torus-analytic/` | Torus cycle closure equation, analytic/adelic residue bridge |
+| `surveys/` | Literature surveys, broad structural comparisons, exploration notes |
+| `archive/` | Older notes retained for context |
+
+Files currently at root pending commit (intended for `integer-supply/` or
+`ab-minimax/`): `step3-integer-supply-spike.md`, `step3-closure-cocycle-proof-sequence.md`,
+`step3-algebraic-formulation-spike.md`, `step3-algebraic-literature-scan.md`,
+`step3-integer-supply-summary.md`, `ab-green-floor-loss-program.md`,
+`theoretical-overview-map.md`.
+
 ## Cycle Program
 
 - `priorities.md` tracks the active research queue separately from repository
   modernization tasks in `TODO.md`.
 - `thread-map.md` summarizes the durable research themes extracted from the
   notebook inventory and points to the current source notes.
-- `cycles.md` gives the rational-cycle framework, integer criterion, package
+- `cycle-bounds/cycles.md` gives the rational-cycle framework, integer criterion, package
   routine map, and current cycle-length status.
-- `ab-minimax-proof.md` contains the current proof of the AB minimax theorem.
-- `ab-minimax-development-notes.md` preserves the exploratory route, proof
+- `ab-minimax/ab-minimax-proof.md` contains the current proof of the AB minimax theorem.
+- `ab-minimax/ab-minimax-development-notes.md` preserves the exploratory route, proof
   attempts, and supporting observations behind the theorem.
-- `ab-minimax-cross-session-insights.md` preserves newer proof observations
+- `ab-minimax/ab-minimax-cross-session-insights.md` preserves newer proof observations
   promoted from `tmp/`, including ballot-condition and BA-to-AB transfer ideas
   that may be folded into the development notes later.
-- `cycle-length-bound-proof.md` gives the concise finite-range proof through
+- `cycle-bounds/cycle-length-bound-proof.md` gives the concise finite-range proof through
   $114{,}208{,}327{,}603$ under the current $2^{71}$ verification threshold.
-- `cycle-length-bound-standalone.md` is a more paper-like version of that
+- `cycle-bounds/cycle-length-bound-standalone.md` is a more paper-like version of that
   finite-range result.
-- `cycle-length-bounds-reference.md` preserves the longer computational and
+- `cycle-bounds/cycle-length-bounds-reference.md` preserves the longer computational and
   continued-fraction development notes.
-- `cyclic-matrix-lattice-program.md` records the sparse cyclic matrix /
+- `cycle-bounds/cyclic-matrix-lattice-program.md` records the sparse cyclic matrix /
   integer-lattice formulation of cycle candidates, including the Smith normal
   form observation and possible experiment paths.
-- `generalized-cycle-row-guided-hits.md` records the first reviewed
+- `generalized-cycles/generalized-cycle-row-guided-hits.md` records the first reviewed
   cross-multiplier row-guided `mx+d` hit survey and the factor-absorption
   follow-up questions it exposes.
-- `3xq-cycle-fiber-map-primitive-small.md` records the exact primitive-word
+- `generalized-cycles/3xq-cycle-fiber-map-primitive-small.md` records the exact primitive-word
   map to least `3x+q` offset fibers for `n <= 12`, with a Bokeh HTML view and
   a first Hercher-generalization read.
 - `theoretical-overview-map.md` gives a high-level map of the current
   obstruction picture: symbolic dynamics, cyclic quotients, denominator
   arithmetic, generalized `mx+d` probes, and analogies with larger
   Diophantine problems.
-- `q-odd-status.md` records the current conclusion that $Q_{\text{odd}}$ and
+- `generalized-cycles/q-odd-status.md` records the current conclusion that $Q_{\text{odd}}$ and
   the $\mathbb{Z}/D\mathbb{Z}$ normal form are useful infrastructure and
   negative controls, but are parked as the main route to a stronger
   cycle-length bound.
-- `qodd-boundedness-recurrence.md` records the sharper noncyclic boundedness
+- `generalized-cycles/qodd-boundedness-recurrence.md` records the sharper noncyclic boundedness
   reformulation: after powers of $3$ are stripped from the denominator,
   $Q_{\text{odd}}$ decomposes into fixed-denominator numerator fibers
   `p -> p/2` or `(3p+q)/2`, with parity-cylinder and block recurrences as the
   main experimental handles.  Its current conclusion is negative for direct
   boundedness: the rational problem is not easier than integer Collatz, so the
   useful residue is the exact fiber/block language it supplies.
-- `hercher-qodd-bridge-directions.md` records corrected follow-up directions
+- `hercher/hercher-qodd-bridge-directions.md` records corrected follow-up directions
   for connecting $Q_{\text{odd}}$ / cyclic quotient coordinates to
   Hercher--Simons rise/fall block systems.
-- `hercher-local-minimum-affine-program.md` records the next Hercher-facing
+- `hercher/hercher-local-minimum-affine-program.md` records the next Hercher-facing
   direction after parking denominator-absorption statistics: study the
   local-minimum affine system with integer, positivity, ordering, and
   size-forcing constraints.
-- `integer-admissibility-defect-program.md` records the broader defect
+- `hercher/integer-admissibility-defect-program.md` records the broader defect
   program around local-minimum count $m$, descent defect $L-m$, and the
   question of whether integer admissibility pushes words away from the
   maximal-alternation boundary.
-- `trajectory-structure-supply.md` records the broad integer trajectory-window
+- `integer-supply/trajectory-structure-supply.md` records the broad integer trajectory-window
   supply model: row large-deviation cost, fixed-row-like $m$ supply, AB floor /
   Haar-loss placement tails, and endpoint return as a later filter.
-- `integer-tree-cylinder-program.md` records the focused integer-supply /
+- `integer-supply/integer-tree-cylinder-program.md` records the focused integer-supply /
   cylinder / tail-cap program.  Its latest appends include the entry-scale
   counter spikes, the triangular residue counter that reaches row `(317,184)`,
   the symbolic correction-distribution refresh, the coupled scale/cap frontier,
@@ -70,7 +95,17 @@ named results, and status summaries should be reflected here.
   are useful supply strata but not a standalone symbolic-tail mechanism; the
   main proof-facing route is now recurrence-backed scale/cap certification plus
   a finite-minimum/integrality cutoff.
-- `ab-h2-large-row-deficit-proof.md` is the concise proof-facing note for the
+- `integer-supply/integer-supply-cross-domain-program.md` records the thread that uses actual
+  integer trajectory supply as the outer filter, then scores supplied words
+  across AB floor / reciprocal-prefix mass, Hercher local-minimum affine
+  quantities, $\rho$ / Haar / cascade quantities, endpoint return quality, and
+  modular context.  Split from `hercher/hercher-local-minimum-affine-program.md` when
+  the work became a broader multi-coordinate scoring program.
+- `integer-supply/cylinder-program-session-summary.md` is the 2026-06-08 session-state
+  catch-up document for the integer cylinder program: key empirical findings,
+  falsifications, and open search directions with recommended next experiments.
+  Backed by the longer working logs in `working_data/`.
+- `ab-minimax/ab-h2-large-row-deficit-proof.md` is the concise proof-facing note for the
   row-scaled AB-local Hamming-`2` candidate-minimum deficit.  It records the
   current large-row template envelope, the finite small-block audit boundary,
   and the Green-kernel / AB-well coordinates that make the result tractable.
@@ -79,42 +114,64 @@ named results, and status summaries should be reflected here.
   the observed row-scaled AB floor-loss signal, the recurrence / Green-kernel
   and H2 foundations, the move beyond Hamming distance, and the main open
   integer-contact challenge.
-- `h2-algebraic-formalization-program.md` records the algebraic formulation
+- `surveys/gpt55-ideas-6-15-2026.md` is the 2026-06-15 AB/Green exploration backlog:
+  a ranked list of algebra and probe directions for theorem-capable AB/Green
+  floor-loss machinery, focused on an exact AB-centered cocycle/Green spike on
+  row $(317,200)$ using retained supplied frontier words.
+- `ab-minimax/h2-algebraic-formalization-program.md` records the algebraic formulation
   program behind the H2 mechanics: cyclic word modules, AB necklaces, Green
   kernels, defect transport, and structural word-algebra literature directions.
-- `supplied-floor-bound-scenarios.md` records the first best-case cycle-bound
+- `integer-supply/supplied-floor-bound-scenarios.md` records the first best-case cycle-bound
   implications of the observed integer-supplied AB-floor trend, including
   constant-ceiling sensitivity, exponential-floor scenarios, and the active
   long-running row-floor scans.
 - `step3-integer-supply-spike.md` is the active append-style log for the
   integer-contact spike: falsifiable supplied-floor hypotheses, word-preserved
   probes, and the route toward a theorem-capable Step 3 invariant.
-- `analytic-residue-bridge.md` records the first analytic / adelic detour for
+- `step3-closure-cocycle-proof-sequence.md` is the current theorem-facing
+  successor to the Step 3 spike.  It defines the fixed-coordinate orbit,
+  cylinder-residue orbit, carry/source cocycle, normalized closure error
+  $K_j$, and the foundational lemma sequence for low-entry near-return.
+- `torus-analytic/analytic-residue-bridge.md` records the first analytic / adelic detour for
   the cyclic numerator residue problem and narrows it to primewise residue
   distribution on structured high-floor word families.
-- `analytic-embedding-literature-map.md` preserves the broader search mine
+- `torus-analytic/analytic-embedding-literature-map.md` preserves the broader search mine
   behind that detour: direct Collatz-adjacent references, non-Collatz analytic
   ambient spaces for finite cyclic residues, and an intuitive ranking for later
   exploration.
-- `torus-directions.md` records a prospective visual/analytic direction using
+- `surveys/collatz-literature-survey.md` is the living literature map for the active
+  research directions in this repo: where each thread sits relative to known
+  results, what references are most relevant, and where to look before starting
+  a new proof or probe direction.  A narrower analytic-embedding search map
+  lives in `torus-analytic/analytic-embedding-literature-map.md`.
+- `torus-analytic/torus-directions.md` records a prospective visual/analytic direction using
   $(\{\log_2 N\},\{\log_3 N\})$ torus coordinates as an empirical comparison
   surface for near-return witnesses, generalized cycles, and residue/Fourier
   questions.
-- `sequence-structure-survey.md` is the current broadened exploration frame:
+- `torus-analytic/torus-cycle-closure-equation.md` develops the reformulation of the Collatz
+  integer cycle condition as an exact equation on the log-2 / log-3 torus.  It
+  derives the exponential squeeze on minimum and maximum trajectory values for
+  any cycle in a near-critical row, introduces the $\Xi$ closure coordinate and
+  torus address $\theta(b)$, and lists three concrete experiments not yet run.
+- `surveys/sequence-structure-survey.md` is the current broadened exploration frame:
   compare local-minimum blocks, row supply, rational floor geometry, weighted
   profiles, residues, and generalized-map contrasts before starting another
   narrow bound path.
-- `cross-family-sequence-panel.md` records the first shared panel artifact,
+- `surveys/cross-family-sequence-panel.md` records the first shared panel artifact,
   starter commands, and the analytic-residue handoff from the broadened survey.
-- `symbolic-power-coset-mining.md` records what to preserve from the symbolic
+- `generalized-cycles/symbolic-power-coset-mining.md` records what to preserve from the symbolic
   power-coset notebooks before the Hercher local-minimum affine restart:
   parity-cylinder expansion, generalized `T_{m,k}` formulas, and small
   congruence-condition examples.
-- `rho-dyadic-affine-cascade.md` records the shifted-$\rho$ dyadic affine
+- `generalized-cycles/latin-affine-ordering.md` records the Latin-square pattern in symbolic
+  cosets: the parity-cylinder map of $2^d-1$ under $T_{m,k}$ and the diagonal
+  reduction to suffix orbits for fixed seeds.  Directly relevant to generalized
+  `mx+q` parameter organization and the two-adic parameter-space view.
+- `rho-cascade/rho-dyadic-affine-cascade.md` records the shifted-$\rho$ dyadic affine
   cascade extracted from the rational notebooks, the compact recurrence
   overview, and the relevant random-affine / cascade / Haar-Walsh literature
   context.
-- `rho-fixed-row-cascade-analysis.md` records the active recurrence-side
+- `rho-cascade/rho-fixed-row-cascade-analysis.md` records the active recurrence-side
   analysis split out from the cascade overview: exact product-tail comparison,
   fixed-row moment DP, near-critical row scans, and the Hercher-facing
   high-frontier effective-diffuseness target.  Under the local-ladder working
@@ -122,11 +179,30 @@ named results, and status summaries should be reflected here.
   target $R\ge 0.90 \Rightarrow E/m\ge 0.80$, where $E$ is the inverse-Simpson
   effective Hercher block count; fixed small top-$k$ concentration bounds are
   rejected.
-- `rho-local-ladder-proof-work.md` extracts the current local-ladder proof
+- `rho-cascade/rho-cf-spectrum-probe-survey.md` records the probe series exploring the
+  bridge between the cascade characteristic function $\hat\mu(\xi)$ and modular
+  divisibility $\Pr(D\mid\rho)$.  All results are negative or
+  boundary-setting except the AP-singleton theorem (exact formula for $n=2u$
+  rows).  Full survey of five probe families across 14 rows; no generic spectral
+  signal was found.
+- `rho-cascade/rho-modular-cycle-obstruction.md` records the 2026-06-08 review of
+  Claude-generated DP probes around the cyclic numerator $\rho$ program: which
+  probes survived review, which claims were corrected, and which exact small-row
+  checks are worth keeping.
+- `rho-cascade/rho-local-ladder-proof-work.md` extracts the current local-ladder proof
   search from the dyadic cascade thread: oriented transfers, centered-walk
   slack, primitive-row proof, and the remaining nonprimitive obstruction.  The
   theorem is now treated as a working conjecture for the Hercher-$\rho$ bridge;
   proof closure should resume if that bridge proves useful.
+- `rho-cascade/local-ladder-plain-english.md` is a non-technical summary of the local
+  ladder conjecture: what $\rho$ is, why it matters, and what the conjecture
+  says about fixed-row cyclic $\rho_{\min}$ geometry.  Intended as orientation
+  for the broader ladder/cascade thread.
+- `rho-cascade/unified-ladder-slack-characterization.md` is a reoriented exploration note
+  (2026-06-10) for the envelope theorem: combining global local-ladder order,
+  finite-shell deficit templates near AB, and conditional slack bounds for the
+  high-floor region.  The original "whole word space characterization" target
+  was narrowed; the useful version is an envelope combining the three pieces.
 - Knight's 2026 "Collatz high cycles do not exist" result should be kept in
   mind as nearby literature for the high-$\rho$ / balanced-word layer: it
   identifies rational high-cycle parity vectors with upper Christoffel words
@@ -135,11 +211,11 @@ named results, and status summaries should be reflected here.
   diagnostics around $\rho_{\min}$ frontiers, block-term concentration, and
   integer near-return windows rather than claiming novelty for the balanced
   high-cycle structure itself.
-- `knight-high-cycle-bridge.md` records the detailed mapping from Knight's
+- `hercher/knight-high-cycle-bridge.md` records the detailed mapping from Knight's
   high-cycle notation into the repository's $\rho/(2^n-3^u)$ coordinates and
   lists the next Christoffel-distance, reverse-root, and Hercher-block overlay
   experiments.
-- `rho-divisibility-tree-probe.md` records the first exact small-row placement
+- `rho-cascade/rho-divisibility-tree-probe.md` records the first exact small-row placement
   test for $D\mid\rho$ and $\gcd(D,\rho)$ inside the fixed-row $\rho_{\min}$
   ascent landscape.  The current result is negative: primitive exact hits are
   absent in the checked positive rows, and partial absorption is broadly
@@ -148,18 +224,18 @@ named results, and status summaries should be reflected here.
 
 ## Parked Extensions
 
-- `hercher.md` summarizes why Hercher-style integer admissibility is stronger
+- `hercher/hercher.md` summarizes why Hercher-style integer admissibility is stronger
   than the direct AB envelope, records why a naive Hercher + rational minimax
   hybrid is not enough, and keeps open the narrower question of whether rational
   block contrasts can feed back into an integer m-cycle admissibility test.
-- `hercher2.md` studies extra-zero distance from the AB boundary and records
+- `hercher/hercher2.md` studies extra-zero distance from the AB boundary and records
   why long descent structure alone only gives constant-factor penalties unless
   stronger discrepancy information is available.
-- `near-neutral-trajectories.md` studies near-neutral integer windows,
+- `surveys/near-neutral-trajectories.md` studies near-neutral integer windows,
   pairwise integer near returns, bridge-range ideas, and the weighted AB defect
   pilot. It now records the negative survivor-collapse test that parks the first
   AB weighted-loss route as an active bound program; the newer AB-neighborhood
-  weighting refinement is tracked in `integer-tree-cylinder-program.md`.
+  weighting refinement is tracked in `integer-supply/integer-tree-cylinder-program.md`.
 - `../notebook-theme-map.md` records the side interest in realized
   power-collision denominators: prime divisibility of $2^m - 3^u$ is elementary,
   but the rational-cycle question is which collisions are realized by
@@ -172,7 +248,7 @@ named results, and status summaries should be reflected here.
   iterate orbit.  The current fiber reduction makes this a harder extension of
   integer Collatz rather than a simpler route, so it is parked except for
   reusable parity-cylinder and block-recurrence formulas.
-- `speculative-geometry-idea-space.md` condenses the old Claude / GPT geometry
+- `surveys/speculative-geometry-idea-space.md` condenses the old Claude / GPT geometry
   conversation into a practical map of possible finite experiments: modular
   gluing, AB skeletons, matrix-product encodings, symbolic counts, and rational
   denominator persistence.
@@ -190,7 +266,7 @@ named results, and status summaries should be reflected here.
   proof-search sequence behind the concise large-row proof note.
 - `archive/speculative-geometry-convo-archive/` contains the original spread-out
   Claude / GPT conversation files that were condensed into
-  `speculative-geometry-idea-space.md`.
+  `surveys/speculative-geometry-idea-space.md`.
 - Local PDFs are references and should remain untracked unless explicitly
   approved for version control.
 
@@ -207,6 +283,6 @@ named results, and status summaries should be reflected here.
 
 ## Speculative Material
 
-`speculative-geometry-idea-space.md` is the working reference for speculative
+`surveys/speculative-geometry-idea-space.md` is the working reference for speculative
 geometry ideas. Treat it as an experiment queue and vocabulary map, not as an
 active theorem pipeline comparable to the cycle-minimax or finite-bound work.

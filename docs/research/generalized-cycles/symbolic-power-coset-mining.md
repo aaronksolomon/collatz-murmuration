@@ -219,7 +219,7 @@ block-root realization.
 
 ## Connection To Active Streams
 
-For `hercher-local-minimum-affine-program.md`, symbolic cosets can help build
+For `../hercher/hercher-local-minimum-affine-program.md`, symbolic cosets can help build
 or verify local block transition congruences.  They should not delay the main
 matrix/inequality implementation.
 
@@ -230,7 +230,7 @@ For `generalized-cycle-row-guided-hits.md`, the polynomial-condition notebooks
 provide small `T_{m,k}` examples and a possible solver for parameterized
 low-offset closures.
 
-For `cyclic-matrix-lattice-program.md`, the symbolic branch tables are another
+For `../cycle-bounds/cyclic-matrix-lattice-program.md`, the symbolic branch tables are another
 coordinate system for the same affine maps.  They are useful only if they
 expose ordering or congruence data not visible from the current bit-level
 matrix.

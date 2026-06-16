@@ -284,7 +284,7 @@ Use these search phrases when the analytic program becomes active again:
 
 - `analytic-residue-bridge.md` narrows this map to the first concrete residue
   experiment.
-- `near-neutral-trajectories.md` identifies the weighted-loss survivor problem
+- `../surveys/near-neutral-trajectories.md` identifies the weighted-loss survivor problem
   that should precede a serious analytic bridge.
-- `cyclic-matrix-lattice-program.md` records an orthogonal integral-lattice
+- `../cycle-bounds/cyclic-matrix-lattice-program.md` records an orthogonal integral-lattice
   view of the same cyclic candidate space.

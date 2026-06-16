@@ -54,7 +54,7 @@ The proof has three parts:
 
 We use two results proved elsewhere in this project.
 
-1. **AB minimax theorem** (`ab-minimax-proof.md`). On every row in the strip
+1. **AB minimax theorem** (`../ab-minimax/ab-minimax-proof.md`). On every row in the strip
 
    ```math
    v\le u<2v,
