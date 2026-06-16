@@ -132,6 +132,55 @@ to finite local templates in the two-impulse cyclic $\rho$ recurrence and
 positive Green-kernel coordinates.  The long derivation record is archived at
 `archive/ab-h2-deficit-proof-sequence.md`.
 
+## Step 3 Closure-Cocycle / Integer-Itinerary Bridge
+
+Core question: can the integer-contact gap be turned into a theorem strong
+enough to lower the cycle floor bound?
+
+Current framing:
+
+```text
+low base entry
+  <=> zero high triangular address tail
+  <=> high suffix is an integer parity itinerary of q_B
+
+AB-like high-floor / low-Green geometry
+  => thick high triangular address tail
+```
+
+Current written source:
+
+- `step3-closure-cocycle-proof-sequence.md`
+- `step3-closure-cocycle-probe-log.md`
+- `step3-integer-itinerary-ab-mismatch-spike.md`
+- `step3-integer-supply-summary.md`
+- `step3-algebraic-formulation-spike.md`
+
+Current tool surface:
+
+- `tools/probe_closure_entry_barrier.py`
+- `tools/probe_closure_entry_certificate.py`
+- `tools/summarize_closure_entry_frontier.py`
+- `tools/probe_low_entry_language_certificate.py`
+
+Current read:
+
+- the base-residue reduction and $K_j$ endpoint identity are exact;
+- low-entry near-return lives in the upper-left of the $(e_j,c_j)$ plane;
+- AB-like high-floor samples stay at row-scale entry and have high triangular
+  address-bit certificates;
+- exact forced low-entry language has low floor and poor return quality in the
+  tested rows;
+- H2/H4/swap-depth labels are only audit families, not theorem coordinates.
+
+Immediate artifact:
+
+- prove the triangular itinerary equivalence cleanly;
+- then attack the contrapositive bridge
+  $$\ell_j=0\ (B\le j<n-C)\Rightarrow F_A(w)<f\ \text{or}\ G_A(w)>g;$$
+- use targeted probes to identify whether the damage mechanism is parity
+  fluctuation, prefix-mass displacement, quotient-scale behavior, or a mixture.
+
 ## Candidate Explorations From Formal-Cycle Geometry
 
 These are high-level candidate explorations distilled from a 2026-06-08 GPT-5.5

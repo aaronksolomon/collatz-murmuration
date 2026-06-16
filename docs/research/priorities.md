@@ -80,6 +80,15 @@ normalized base-lift closure error $K_j(w)$.  For this thread, prioritize the
 foundational lemma sequence and restricted AB-perturbation barrier before
 returning to broad data scans.
 
+Latest Step 3 update: the entry barrier has been sharpened again into
+triangular address bits and integer-itinerary suffixes.  Low base entry is
+equivalent to a zero high-address tail, hence to the high suffix being an
+ordinary integer parity itinerary of a derived triangular quotient $q_B$.  The
+current hard bridge is recorded in
+`step3-integer-itinerary-ab-mismatch-spike.md`: prove that a long
+integer-itinerary suffix forces lower-envelope / Green damage.  Treat H2/H4
+only as audit families, not theorem coordinates.
+
 AB-neighborhood weighting update: the direct Lemma-D-style attempt to control
 floor-weighted Lorenz prefixes by local AB moves has been sharpened and should
 not be treated as a simple positive route.  Small Hamming shells around AB have
@@ -114,7 +123,16 @@ supply and `Q_{\text{odd}}` fiber pictures.
 
 Current working order:
 
-1. **Tail/cap certification with integer-supply strata.**  Keep
+1. **Step 3 integer-itinerary / AB-mismatch bridge.**  Work from
+   `step3-closure-cocycle-proof-sequence.md`,
+   `step3-closure-cocycle-probe-log.md`, and
+   `step3-integer-itinerary-ab-mismatch-spike.md`.  The immediate target is
+   the contrapositive bridge:
+   $$\ell_j=0\ (B\le j<n-C)\Rightarrow F_A(w)<f\ \text{or}\ G_A(w)>g.$$
+   First prove the exact triangular itinerary equivalence cleanly, then probe
+   which deterministic diagnostic drives the damage: parity-fluctuation,
+   prefix-mass displacement, quotient-scale behavior, or a mixture.
+2. **Tail/cap certification with integer-supply strata.**  Keep
    `integer-supply/integer-tree-cylinder-program.md` as the active theorem candidate, but do
    not treat named cylinders as the main symbolic mechanism.  The immediate
    target is a certified scale/cap optimizer for high-floor / low-loss fixed-row
@@ -153,7 +171,7 @@ Current working order:
    Then pair the resulting envelope with finite minimum/integrality checks.
    Use triangular residue counters and Haar-root-visible cylinders to test
    whether actual integer supply reaches the certified dangerous strata.
-2. **Shifted-$\rho$ dyadic recurrence / Haar cascade.**  Formalize the exact
+3. **Shifted-$\rho$ dyadic recurrence / Haar cascade.**  Formalize the exact
    affine recursion, martingale normalization, Haar/Walsh scale recurrences,
    tail mechanism, and fixed-row moment dynamic programs.  Keep the compact
    recurrence overview in `rho-cascade/rho-dyadic-affine-cascade.md` and the active
@@ -190,33 +208,33 @@ Current working order:
    spectral statistic tried.  If revisited, the natural next step is a direct
    algebraic identity forcing $\sum_k\hat\mu(k/D)=0$ for zero rows.
    Full survey: `docs/research/rho-cf-spectrum-probe-survey.md`.
-3. **Negative integer-admissibility overlay.**  Frame the Hercher / Knight /
+4. **Negative integer-admissibility overlay.**  Frame the Hercher / Knight /
    divisibility probes as evidence that word shape does not strongly condition
    $D\mid\rho$.  A future useful target is a negative/equidistribution theorem
    for $\rho\bmod D$ over structured word classes, not another broad signal
    hunt.
-4. **Integer-supply cross-domain dashboard.**  Maintain saved forward terminal
+5. **Integer-supply cross-domain dashboard.**  Maintain saved forward terminal
    supply and survey supplied words against AB, random fixed-row baselines,
    $\rho$/Haar mass, Hercher quantities, and modular context.  The immediate
    practical search direction is now in service of the cylinder program:
    diverse forward terminal supply, rooted-cylinder atlases, cumulative
    concentration tables, and conditional low-loss extension tails.
-5. **Block-level residual and cycle-condition sharpening.**  Study
+6. **Block-level residual and cycle-condition sharpening.**  Study
    $\rho(b)-D(n,u)x$, $D\mid\rho$, parity-cylinder distance, reciprocal-load
    pressure, local-minimum count, and rise/fall spacing in the same tables.
    Keep this parked unless it is driven by a concrete metric or negative
    theorem.
-6. **Symbolic power cosets as algebraic support.**  Use the PCS notebooks and
+7. **Symbolic power cosets as algebraic support.**  Use the PCS notebooks and
    `generalized-cycles/symbolic-power-coset-mining.md` to clarify admissible parity cylinders,
    affine semigroup/coset structure, and symbolic constraints on prefix
    recurrences.  Keep this supporting and formula-driven unless it exposes a
    concrete admissibility invariant.
-7. **Generalized `mx+d` extensions.**  Use generalized maps both as comparison
+8. **Generalized `mx+d` extensions.**  Use generalized maps both as comparison
    laboratories and as a legitimate generalized-Collatz project.  The new
    $Q_{\text{odd}}$ fiber result makes stable denominator fibers literal
    `3x+q` systems, and recent `mx+q` rasters show a mixture of chaotic residue
    texture and regular islands worth preserving.
-8. **Torus cycle closure equation.**  Promote from visualization track to a
+9. **Torus cycle closure equation.**  Promote from visualization track to a
    concrete analytic thread.  The cycle condition telescopes to an exact torus
    equation $\sum_{j:\text{odd}} \log_2(1+1/(3N_j)) = \log_2(2^n/3^u)$; its
    right side is $\approx D/(3^u\ln 2)$ for near-critical rows, giving an

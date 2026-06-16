@@ -23,11 +23,14 @@ Topic subfolders (each has its own `README.md`):
 | `surveys/` | Literature surveys, broad structural comparisons, exploration notes |
 | `archive/` | Older notes retained for context |
 
-Files currently at root pending commit (intended for `integer-supply/` or
-`ab-minimax/`): `step3-integer-supply-spike.md`, `step3-closure-cocycle-proof-sequence.md`,
-`step3-algebraic-formulation-spike.md`, `step3-algebraic-literature-scan.md`,
-`step3-integer-supply-summary.md`, `ab-green-floor-loss-program.md`,
-`theoretical-overview-map.md`.
+Files currently at root pending cleanup/move (intended for `integer-supply/`,
+`ab-minimax/`, or `surveys/`): `step3-integer-supply-spike.md`,
+`step3-integer-supply-summary.md`, `step3-algebraic-formulation-spike.md`,
+`step3-algebraic-literature-scan.md`,
+`step3-closure-cocycle-proof-sequence.md`,
+`step3-closure-cocycle-probe-log.md`,
+`step3-integer-itinerary-ab-mismatch-spike.md`,
+`ab-green-floor-loss-program.md`, `theoretical-overview-map.md`.
 
 ## Cycle Program
 
@@ -132,6 +135,13 @@ Files currently at root pending commit (intended for `integer-supply/` or
   successor to the Step 3 spike.  It defines the fixed-coordinate orbit,
   cylinder-residue orbit, carry/source cocycle, normalized closure error
   $K_j$, and the foundational lemma sequence for low-entry near-return.
+- `step3-closure-cocycle-probe-log.md` is the append-style empirical log for
+  the closure-cocycle / entry-barrier thread.  It records falsification gates,
+  entry-barrier probes, triangular-address certificates, and sequential reads.
+- `step3-integer-itinerary-ab-mismatch-spike.md` isolates the current hard
+  bridge inside Step 3: proving that a long high suffix that is an integer
+  itinerary of the triangular quotient is incompatible with AB-like
+  lower-envelope geometry.
 - `torus-analytic/analytic-residue-bridge.md` records the first analytic / adelic detour for
   the cyclic numerator residue problem and narrows it to primewise residue
   distribution on structured high-floor word families.

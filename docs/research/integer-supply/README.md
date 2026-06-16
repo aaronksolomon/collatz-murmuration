@@ -23,14 +23,21 @@ Step 3 closure-cocycle proof sequence.
 
 ## Deferred (currently dirty / untracked)
 
-The following files live at `docs/research/` root until committed; intended
-destination is this folder:
+The following active Step 3 WIP files currently live at `docs/research/` root
+until the next cleanup/move pass; intended destination is this folder:
 
-- `step3-integer-supply-spike.md` (dirty) — active append-style log for the
+- `step3-integer-supply-spike.md` — active append-style log for the
   integer-contact spike.
-- `step3-closure-cocycle-proof-sequence.md` (untracked) — theorem-facing
+- `step3-integer-supply-summary.md` — checkpoint summary through the
+  integer-supply / Green / phase frontier.
+- `step3-algebraic-formulation-spike.md` — derivation log leading to the
+  closure-cocycle formulation.
+- `step3-algebraic-literature-scan.md` — broader symbolic dynamics /
+  cocycle / Diophantine approximation context.
+- `step3-closure-cocycle-proof-sequence.md` — theorem-facing
   successor: fixed-coordinate orbit, cylinder-residue orbit, carry/source
   cocycle, and foundational lemma sequence.
-- `step3-algebraic-formulation-spike.md` (untracked)
-- `step3-algebraic-literature-scan.md` (untracked)
-- `step3-integer-supply-summary.md` (untracked)
+- `step3-closure-cocycle-probe-log.md` — append-style empirical log for
+  closure-cocycle / entry-barrier hypothesis tests.
+- `step3-integer-itinerary-ab-mismatch-spike.md` — current hard bridge:
+  long integer-itinerary suffixes versus AB-like lower-envelope geometry.
