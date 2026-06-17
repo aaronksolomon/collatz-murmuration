@@ -153,6 +153,7 @@ Current written source:
 - `step3-closure-cocycle-proof-sequence.md`
 - `step3-closure-cocycle-probe-log.md`
 - `step3-integer-itinerary-ab-mismatch-spike.md`
+- `step3-scale-transfer-working-log.md`
 - `step3-integer-supply-summary.md`
 - `step3-algebraic-formulation-spike.md`
 
@@ -162,6 +163,9 @@ Current tool surface:
 - `tools/probe_closure_entry_certificate.py`
 - `tools/summarize_closure_entry_frontier.py`
 - `tools/probe_low_entry_language_certificate.py`
+- `tools/probe_integer_itinerary_shadow_phase.py`
+- `tools/analyze_shadow_phase_separation.py`
+- `tools/certify_integer_itinerary_shadow_identity.py`
 
 Current read:
 
@@ -171,15 +175,89 @@ Current read:
   address-bit certificates;
 - exact forced low-entry language has low floor and poor return quality in the
   tested rows;
-- H2/H4/swap-depth labels are only audit families, not theorem coordinates.
+- H2/H4/swap-depth labels are only audit families, not theorem coordinates;
+- the current bridge uses the affine suffix form
+  $X_{B+t}=P_tX_B+H_t$ and the shadow-basin scale
+  $(R_H+\operatorname{edge}_n)/X_B$;
+- the existing AB $C/n$ work should be reused only through centered
+  active-well stability, $G_A^-=O(1/n)$, rather than through generic H2 shell
+  classification;
+- the current centered probes show a stronger route: forced low-entry records
+  are far outside the $G_A^-=O(1/n)$ cell because a word near-trough lands on a
+  high AB-ridge phase.
 
 Immediate artifact:
 
-- prove the triangular itinerary equivalence cleanly;
-- then attack the contrapositive bridge
-  $$\ell_j=0\ (B\le j<n-C)\Rightarrow F_A(w)<f\ \text{or}\ G_A(w)>g;$$
-- use targeted probes to identify whether the damage mechanism is parity
-  fluctuation, prefix-mass displacement, quotient-scale behavior, or a mixture.
+- finish promoting the triangular itinerary and affine suffix identities to
+  clean lemmas;
+- attack the direct centered-envelope damage lemma
+
+  ```math
+  \ell_j=0\ (B\le j<n-C)
+  \Rightarrow G_A^-(w)\gg 1/n;
+  ```
+
+- prove or falsify the current sufficient witness condition
+
+  ```math
+  h_A(j)\ge a_0m_A,\qquad h_w(j)\le a_1m_A,\qquad a_0>a_1;
+  ```
+
+- keep scale transfer, $X_B\gg R_H+\operatorname{edge}_n$, as the fallback
+  mechanism for proving the low word-height part of that witness.
+
+## Finite-Stopping / No-Divergence Shadow Analogue
+
+Core question: can the same AB-shadow language help rule out divergent
+integer trajectories, not only large cycles?
+
+Current framing:
+
+```text
+cycle route:
+  exact return / low-entry closure is the bottleneck
+
+no-divergence route:
+  find a positive-denominator prefix whose affine shadow already descends
+```
+
+For a trajectory prefix with word $w$ and row $(n,u)$,
+
+```math
+T_w(x)=\frac{3^u x+\rho(w)}{2^n}.
+```
+
+When $D(n,u)=2^n-3^u>0$, this prefix is a descent certificate exactly when
+
+```math
+x>\frac{\rho(w)}{D(n,u)}.
+```
+
+The AB minimax theorem gives a row-wise worst-case shadow threshold
+$\rho(w)/D(n,u)\le M_{\text{AB}}(n,u)$ for positive-denominator rows.  A
+finite-stopping theorem would follow from a uniform prefix-selection statement:
+every sufficiently large integer trajectory eventually realizes a
+positive-denominator prefix with $M_{\text{AB}}(n,u)<x$ or, more strongly,
+below a verified finite stopping threshold.
+
+Current read:
+
+- this is structurally plausible because it avoids exact denominator
+  divisibility and near-return closure;
+- it is not a corollary of the Step 3 cycle program, because arbitrary
+  trajectories are not constrained by cycle-supplied low-entry windows;
+- the hard point is proving that every large trajectory enters a useful
+  positive-denominator prefix regime soon enough.
+
+Immediate artifact:
+
+- build a replay probe over large starts that records the first
+  positive-denominator descent prefix, the corresponding AB threshold, and the
+  margin $x-\rho(w)/D(n,u)$;
+- compare actual trajectory prefixes against row-wise AB shadows and
+  fixed-row random/AB baselines;
+- keep this as an exploration thread unless the data shows a uniform
+  prefix-selection pattern.
 
 ## Candidate Explorations From Formal-Cycle Geometry
 

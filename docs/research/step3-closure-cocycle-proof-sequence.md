@@ -41,6 +41,10 @@ Primary source trail:
 - `step3-integer-itinerary-ab-mismatch-spike.md`: active proof spike for the
   hard bridge between long integer-itinerary suffixes and AB-like
   lower-envelope damage.
+- `step3-scale-transfer-working-log.md`: fresh append-style log for the
+  current scale-transfer phase: converting dangerous-cell floor/Green
+  constraints into $X_B\gg R_H+\operatorname{edge}_n$ and centered
+  $G_A^-=O(1/n)$ tests.
 - `step3-integer-supply-summary.md`: coherent historical summary of the Step 3
   spike through the integer-supply / Green / phase frontier.
 - `step3-algebraic-formulation-spike.md`: derivation log for the algebraic
@@ -651,7 +655,7 @@ This avoids treating Hamming distance as structural.  H2 remains useful only
 because it is a small enumerable source family where address-bit certificates
 can be audited exactly.
 
-## Triangular Address Recurrence
+## Triangular Address Recurrence And Itinerary Lemma
 
 This is the cleaner algebraic object behind the entry barrier.
 
@@ -717,14 +721,36 @@ This is the triangular transducer:
 (w_j, q_j, s_j) -> ell_j -> q_{j+1}.
 ```
 
-The important low-entry simplification is what happens above the cap.  If
-$R<2^B$, then
+### Lemma D: Exact High-Suffix Itinerary Equivalence
+
+For $B<n$, the following are equivalent for the rooted parity-cylinder
+residue $R$:
 
 ```math
-\ell_j=0\qquad (j\ge B).
+R<2^B;
 ```
 
-Therefore, for $j\ge B$,
+```math
+\ell_j=0\qquad (B\le j<n);
+```
+
+and
+
+```math
+q_{j+1}=C_{w_j}(q_j)\qquad (B\le j<n).
+```
+
+Equivalently, the high suffix $w_B,\ldots,w_{n-1}$ is the ordinary
+accelerated parity itinerary of the integer $q_B$.
+
+Proof.  Since
+
+```math
+R=\sum_{t=0}^{n-1}\ell_t2^t,\qquad \ell_t\in\{0,1\},
+```
+
+the inequality $R<2^B$ is equivalent to $\ell_t=0$ for every $t\ge B$.
+Substituting $\ell_j=0$ into the triangular quotient update gives
 
 ```math
 q_{j+1}
@@ -733,22 +759,32 @@ q_{j+1}
 =C_{w_j}(q_j).
 ```
 
-So low-entry is equivalent to saying:
+Conversely, if $q_{j+1}=C_{w_j}(q_j)$ in the triangular update, then
 
-```text
-after the first B address bits, the remaining suffix of w is the actual
-accelerated parity itinerary of the integer q_B.
+```math
+(1+2w_j)3^{s_j}\ell_j=0.
 ```
 
-Equivalently, every high-index parity check must match:
+Since $(1+2w_j)3^{s_j}>0$ and $\ell_j\in\{0,1\}$, this forces
+$\ell_j=0$.  Thus the recurrence equality on the high suffix is equivalent to
+vanishing high address bits, hence to $R<2^B$.
+
+The parity interpretation follows because the address-bit rule is
+
+```math
+\ell_j\equiv w_j-q_j\pmod 2.
+```
+
+Therefore $\ell_j=0$ exactly says
 
 ```math
 q_j\equiv w_j\pmod 2
-\qquad (j\ge B).
+\qquad (B\le j<n),
 ```
 
-A high address bit $\ell_h=1$ is exactly the first or later failure of this
-integer-itinerary condition:
+so $C_{w_j}(q_j)$ is an integer at every high-suffix step and the suffix word
+is an actual integer itinerary of $q_B$.  A high address bit $\ell_h=1$ is
+exactly a suffix parity mismatch:
 
 ```math
 q_h\not\equiv w_h\pmod 2.
@@ -764,7 +800,7 @@ integer parity itinerary for the triangular quotient q_B.
 Or, in certificate form:
 
 ```math
-F_A(w)\ge f,\quad G_A(w)\le g
+F_A(w)\ge f,\quad G_A^-(w)\le c/n
 \quad\Longrightarrow\quad
 \exists h\ge n-C\ \text{such that}\ q_h\not\equiv w_h\pmod 2.
 ```
@@ -815,7 +851,7 @@ lower-envelope damage:
 ```math
 \ell_j=0\ (B\le j<n-C)
 \quad\Longrightarrow\quad
-F_A(w)<f\quad\text{or}\quad G_A(w)>g.
+F_A(w)<f\quad\text{or}\quad G_A^-(w)>c/n.
 ```
 
 This is attractive because it does not require classifying all AB-like
@@ -1245,3 +1281,62 @@ normalized base-lift return error.
 Its weakness is equally clear: the hard theorem is now a cancellation theorem
 for $\kappa$ under AB-like lower-envelope constraints.  That may be tractable
 by rigidity of AB-near words, or it may require a counting theorem.
+
+## 2026-06-17 Update: Centered-Envelope Layer
+
+The integer-itinerary bridge has now been sharpened beyond the generic
+closure-cocycle cancellation framing.  Low entry gives a long suffix that is
+an ordinary integer itinerary.  On that suffix the fixed-coordinate profile has
+the exact affine form
+
+```math
+X_{B+t}=P_tX_B+H_t.
+```
+
+The deterministic localization criterion is:
+
+```math
+\varepsilon_H=
+\frac{R_H+\operatorname{edge}_n}{X_B},
+\qquad
+R_H=\max_t H_t-\min_t H_t.
+```
+
+If $\varepsilon_H$ is small, active wells lie near the shadow-minimum basin of
+$P_t$.  The scale-transfer lemma remains a fallback localization mechanism:
+
+```math
+F_A(w)\ge f,\qquad G_A^-(w)\le c/n
+\quad\Longrightarrow\quad
+X_B\gg R_H+\operatorname{edge}_n.
+```
+
+However, the current primary route is now more direct.  The centered probes
+show forced low-entry records lying far outside the AB-stability cell
+$G_A^-=O(1/n)$.  The theorem-facing target is:
+
+```math
+\ell_j=0\ (B\le j<n-C)
+\quad\Longrightarrow\quad
+G_A^-(w)\gg 1/n.
+```
+
+A clean sufficient condition is a single centered witness:
+
+```math
+h_A(j)\ge a_0m_A,\qquad
+h_w(j)\le a_1m_A,\qquad
+a_0>a_1.
+```
+
+Then $G_A^-(w)\ge a_0-a_1$, which is much stronger than the $C/n$ AB-stability
+threshold.  The next proof challenge is therefore the word-near-trough step:
+show that the forced integer-itinerary suffix places some low word coordinate
+near a high AB ridge phase.  If that direct witness route fails, return to the
+scale-transfer lemma to obtain the same low word-coordinate witness through
+shadow-basin localization.
+
+The AB minimax / Green work supplies the correct $C/n$ scale for active-well
+stability, but the Step 3 proof should stay in the coordinates
+$X_j(w),m(w),W(w),G_A^-(w),P_t,H_t,X_B$, and centered height profiles
+$h_w,h_A$.  H2/H4 remain audit families, not theorem coordinates.

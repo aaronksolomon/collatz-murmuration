@@ -89,6 +89,60 @@ current hard bridge is recorded in
 integer-itinerary suffix forces lower-envelope / Green damage.  Treat H2/H4
 only as audit families, not theorem coordinates.
 
+Centered-envelope update: the bridge has narrowed to the exact suffix-affine
+coordinate
+
+```math
+X_{B+t}=P_tX_B+H_t.
+```
+
+The centered probes then produced a fortunate simplification.  The active
+theorem target is no longer scale transfer as the first step; it is direct
+centered AB-envelope damage:
+
+```math
+\ell_j=0\ (B\le j<n-C)
+\quad\Longrightarrow\quad
+G_A^-(w)\gg 1/n.
+```
+
+The working sufficient condition is a one-coordinate witness:
+
+```math
+h_A(j)\ge a_0m_A,\qquad h_w(j)\le a_1m_A,\qquad a_0>a_1.
+```
+
+Empirically, forced low-entry records place a word near-trough on a high AB
+ridge phase.  Scale transfer, $X_B\gg R_H+\operatorname{edge}_n$, remains the
+fallback mechanism for producing such a witness if the direct argument stalls.
+The existing AB $C/n$ work should be followed only through centered
+active-well stability and Green/slack coordinates.  Avoid importing generic
+H2-shell complexity into the Step 3 theorem statement.
+
+Possible unbounded-trajectory extension: the same AB-shadow machinery may have
+a finite-stopping analogue distinct from the cycle closure argument.  For a
+finite trajectory word $w$,
+
+```math
+T_w(x)=\frac{3^u x+\rho(w)}{2^n}
+```
+
+gives descent whenever $D(n,u)=2^n-3^u>0$ and
+
+```math
+x>\frac{\rho(w)}{D(n,u)}.
+```
+
+Thus a proof that every sufficiently large integer trajectory is eventually
+shadowed by a positive-denominator prefix whose fixed-point threshold is no
+larger than the AB envelope, with that envelope below a verified finite
+stopping front, would rule out divergent orbits.  This is not currently the
+main Step 3 path: it replaces exact low-entry / near-return closure by a
+uniform prefix-selection theorem for arbitrary trajectories.  Keep it as a
+separate exploration thread unless a probe shows that actual long trajectory
+prefixes reliably enter row regimes where the AB threshold is small compared
+with the starting value.
+
 AB-neighborhood weighting update: the direct Lemma-D-style attempt to control
 floor-weighted Lorenz prefixes by local AB moves has been sharpened and should
 not be treated as a simple positive route.  Small Hamming shells around AB have
@@ -126,12 +180,23 @@ Current working order:
 1. **Step 3 integer-itinerary / AB-mismatch bridge.**  Work from
    `step3-closure-cocycle-proof-sequence.md`,
    `step3-closure-cocycle-probe-log.md`, and
-   `step3-integer-itinerary-ab-mismatch-spike.md`.  The immediate target is
-   the contrapositive bridge:
-   $$\ell_j=0\ (B\le j<n-C)\Rightarrow F_A(w)<f\ \text{or}\ G_A(w)>g.$$
-   First prove the exact triangular itinerary equivalence cleanly, then probe
-   which deterministic diagnostic drives the damage: parity-fluctuation,
-   prefix-mass displacement, quotient-scale behavior, or a mixture.
+   `step3-integer-itinerary-ab-mismatch-spike.md`, with new append work in
+   `step3-scale-transfer-working-log.md`.  The immediate target is direct
+   centered AB-envelope damage:
+
+   ```math
+   \ell_j=0\ (B\le j<n-C)
+   \Rightarrow G_A^-(w)\gg 1/n.
+   ```
+
+   The working subtarget is the word-near-trough witness on a high AB ridge:
+
+   ```math
+   h_A(j)\ge a_0m_A,\qquad h_w(j)\le a_1m_A,\qquad a_0>a_1.
+   ```
+
+   Scale transfer remains a fallback route for proving the low word-height
+   part of the witness.
 2. **Tail/cap certification with integer-supply strata.**  Keep
    `integer-supply/integer-tree-cylinder-program.md` as the active theorem candidate, but do
    not treat named cylinders as the main symbolic mechanism.  The immediate
@@ -213,7 +278,17 @@ Current working order:
    $D\mid\rho$.  A future useful target is a negative/equidistribution theorem
    for $\rho\bmod D$ over structured word classes, not another broad signal
    hunt.
-5. **Integer-supply cross-domain dashboard.**  Maintain saved forward terminal
+5. **Finite-stopping / no-divergence shadow analogue.**  Keep this as a
+   low-priority but potentially high-leverage cousin of Step 3.  The theorem
+   shape is: above a verified threshold $X_0$, every trajectory has some
+   positive-denominator prefix $w$ with $\rho(w)/D(n,u)<x$, hence
+   $T_w(x)<x$.  AB minimax can supply a row-wise worst-case fixed-point
+   threshold, but the missing bridge is a uniform prefix-selection result for
+   arbitrary trajectories rather than cycle-supplied near-return windows.  A
+   first probe should replay many large starts and record the first
+   positive-denominator descent prefix, its row, AB threshold, and margin
+   against the start value.
+6. **Integer-supply cross-domain dashboard.**  Maintain saved forward terminal
    supply and survey supplied words against AB, random fixed-row baselines,
    $\rho$/Haar mass, Hercher quantities, and modular context.  The immediate
    practical search direction is now in service of the cylinder program:

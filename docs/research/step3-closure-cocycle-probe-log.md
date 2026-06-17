@@ -743,3 +743,1050 @@ long high suffix integer itinerary
 The proof path should try to show that the ordinary integer branch recurrence
 on the high suffix imposes enough prefix-mass displacement to lower the
 AB-normalized floor.
+
+## 2026-06-16: Integer-Itinerary Damage Diagnostics
+
+Purpose: after the triangular equivalence, test which deterministic mechanism
+is visible inside the exact forced low-entry / integer-itinerary language.
+The new probe is `tools/probe_integer_itinerary_diagnostics.py`.  It reuses the
+exact low-entry scorer and adds:
+
+- medium-arc suffix odd-count discrepancy;
+- suffix-prefix excess;
+- quotient-scale spread along the forced integer itinerary;
+- existing AB floor, Green loss, and prefix-mass displacement scores.
+
+### Row $(145,91)$, $B=20$, $C=24$
+
+Command:
+
+```bash
+uv run python tools/probe_integer_itinerary_diagnostics.py \
+  --row 145,91 \
+  --cap-bits 20 \
+  --suffix-stop-deficit 24 \
+  --min-arc-length 16 \
+  --output working_data/integer_itinerary_diagnostics_row145_91_B20_C24_minarc16.csv
+```
+
+Output:
+
+- `working_data/integer_itinerary_diagnostics_row145_91_B20_C24_minarc16.csv`
+
+Result:
+
+| diagnostic | q50/q90/q99/top |
+|---|---:|
+| floor | `0.203/0.237/0.289/0.312` |
+| return bits | `0.508/0.509/0.511/0.519` |
+| Green loss bits | `2.303/3.302/4.347/4.512` |
+| mass delay | `0.367/0.408/0.425/0.426` |
+| max arc density error | `0.261/0.315/0.315/0.378` |
+| max arc sigma error | `1.189/1.339/1.429/1.510` |
+| quotient spread bits | `11.451/12.716/14.961/14.961` |
+
+Selected records:
+
+| selected record | start | floor | Q | Green | delay | arc sigma | q spread |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| top floor | `655871` | `0.312` | `0.508` | `1.681` | `0.259` | `1.109` | `9.131` |
+| top Q | `212639` | `0.099` | `0.519` | `3.343` | `0.408` | `1.510` | `13.129` |
+| top danger | `979065` | `0.289` | `0.508` | `1.792` | `0.310` | `1.013` | `7.549` |
+
+### Row $(89,56)$, $B=20$, $C=16$
+
+Command:
+
+```bash
+uv run python tools/probe_integer_itinerary_diagnostics.py \
+  --row 89,56 \
+  --cap-bits 20 \
+  --suffix-stop-deficit 16 \
+  --min-arc-length 12 \
+  --output working_data/integer_itinerary_diagnostics_row89_56_B20_C16_minarc12.csv
+```
+
+Output:
+
+- `working_data/integer_itinerary_diagnostics_row89_56_B20_C16_minarc12.csv`
+
+Result:
+
+| diagnostic | q50/q90/q99/top |
+|---|---:|
+| floor | `0.220/0.358/0.469/0.505` |
+| return bits | `2.453/2.470/2.911/3.404` |
+| Green loss bits | `2.183/2.820/3.399/3.571` |
+| mass delay | `0.369/0.409/0.429/0.433` |
+| max arc density error | `0.287/0.371/0.415/0.552` |
+| max arc sigma error | `1.025/1.337/1.629/2.017` |
+| quotient spread bits | `6.905/9.395/12.226/15.055` |
+
+Selected records:
+
+| selected record | start | floor | Q | Green | delay | arc sigma | q spread |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| top floor | `247387` | `0.505` | `2.453` | `0.986` | `0.261` | `0.661` | `4.869` |
+| top Q | `1263` | `0.174` | `3.404` | `2.524` | `0.386` | `1.146` | `9.124` |
+| top danger | `1042287` | `0.470` | `2.452` | `1.088` | `0.266` | `0.605` | `3.961` |
+
+Read:
+
+```text
+The parity-fluctuation signal exists but is not a clean standalone separator.
+The durable damage package is: lower floor, positive Green loss, delayed
+reciprocal-prefix mass, and large quotient-scale variation along the forced
+integer itinerary.
+```
+
+Proof implication:
+
+```text
+Lemma 2 should probably be attacked as a mixed prefix-mass / quotient-scale
+inequality.  Parity fluctuation remains useful as a local diagnostic, but H2
+and raw arc discrepancy are not theorem coordinates.
+```
+
+### Pressure-Gate Reruns
+
+The diagnostic probe was extended with configurable pressure gates.  The goal
+is to search directly for records that keep high floor while simultaneously
+keeping Green loss, mass delay, and quotient spread small.
+
+Commands:
+
+```bash
+uv run python tools/probe_integer_itinerary_diagnostics.py \
+  --row 89,56 \
+  --cap-bits 20 \
+  --suffix-stop-deficit 16 \
+  --min-arc-length 12 \
+  --floor-gate 0.5 \
+  --green-gate 1.0 \
+  --mass-delay-gate 0.27 \
+  --quotient-spread-gate 5.0 \
+  --output working_data/integer_itinerary_pressure_row89_56_B20_C16.csv
+
+uv run python tools/probe_integer_itinerary_diagnostics.py \
+  --row 89,56 \
+  --cap-bits 20 \
+  --suffix-stop-deficit 16 \
+  --min-arc-length 12 \
+  --floor-gate 0.55 \
+  --green-gate 1.0 \
+  --mass-delay-gate 0.27 \
+  --quotient-spread-gate 5.0 \
+  --output working_data/integer_itinerary_pressure_row89_56_B20_C16_floor055.csv
+
+uv run python tools/probe_integer_itinerary_diagnostics.py \
+  --row 145,91 \
+  --cap-bits 20 \
+  --suffix-stop-deficit 24 \
+  --min-arc-length 16 \
+  --floor-gate 0.3 \
+  --green-gate 1.0 \
+  --mass-delay-gate 0.27 \
+  --quotient-spread-gate 5.0 \
+  --output working_data/integer_itinerary_pressure_row145_91_B20_C24.csv
+```
+
+Additional calibration outputs:
+
+- `working_data/integer_itinerary_pressure_row89_56_B18_C16.csv`
+- `working_data/integer_itinerary_pressure_row145_91_B18_C24.csv`
+
+Result:
+
+| row | cap | floor gate | Green gate | mass-delay gate | quotient-spread gate | all-gate survivors | best all-gate record |
+|---:|---:|---:|---:|---:|---:|---:|---|
+| $(89,56)$ | `20` | `0.50` | `1.0` | `0.27` | `5.0` | `1` | floor `0.505`, Green `0.986`, delay `0.261`, spread `4.869` |
+| $(89,56)$ | `20` | `0.55` | `1.0` | `0.27` | `5.0` | `0` | - |
+| $(89,56)$ | `18` | `0.50` | `1.0` | `0.27` | `5.0` | `1` | same top-floor edge |
+| $(145,91)$ | `20` | `0.30` | `1.0` | `0.27` | `5.0` | `0` | - |
+| $(145,91)$ | `18` | `0.30` | `1.0` | `0.27` | `5.0` | `0` | - |
+
+Read:
+
+```text
+There is one small-row edge survivor at (89,56), but it is just barely above
+floor 0.50 and disappears at floor 0.55.  In the longer row (145,91), even the
+much weaker floor gate 0.30 has no all-gate survivors.
+```
+
+Proof implication:
+
+```text
+The bridge should be formulated with row-dependent or finite-front constants.
+The likely large-row theorem is not "every forced suffix has huge parity
+fluctuation"; it is "forced suffixes cannot stay in the joint high-floor,
+low-Green, low-mass-delay, low-quotient-spread cell."
+```
+
+### Decomposition Analyzer
+
+`tools/analyze_integer_itinerary_decomposition.py` was added to test proposed
+two-stage implications over saved diagnostic CSVs without rerunning exact
+enumeration.
+
+Candidate decomposition:
+
+```text
+low quotient spread -> mass delay -> floor/Green damage.
+```
+
+Runs:
+
+```bash
+uv run python tools/analyze_integer_itinerary_decomposition.py \
+  working_data/integer_itinerary_diagnostics_row89_56_B20_C16_minarc12.csv \
+  --quotient-spread-gate 5.0 \
+  --mass-delay-gate 0.27 \
+  --floor-gate 0.5 \
+  --green-gate 1.0
+
+uv run python tools/analyze_integer_itinerary_decomposition.py \
+  working_data/integer_itinerary_diagnostics_row89_56_B20_C16_minarc12.csv \
+  --quotient-spread-gate 5.0 \
+  --mass-delay-gate 0.27 \
+  --floor-gate 0.55 \
+  --green-gate 1.0
+
+uv run python tools/analyze_integer_itinerary_decomposition.py \
+  working_data/integer_itinerary_diagnostics_row145_91_B20_C24_minarc16.csv \
+  --quotient-spread-gate 5.0 \
+  --mass-delay-gate 0.27 \
+  --floor-gate 0.3 \
+  --green-gate 1.0
+```
+
+Results:
+
+| dataset | implication | antecedent | counterexamples | best counterexample |
+|---|---|---:|---:|---|
+| $(89,56)$, floor gate `0.50` | low quotient spread $\Rightarrow$ high mass delay | `301` | `44` | floor `0.505`, Green `0.986`, delay `0.261`, spread `4.869` |
+| $(89,56)$, floor gate `0.50` | low mass delay $\Rightarrow$ floor/Green damage | `106` | `1` | same edge survivor |
+| $(89,56)$, floor gate `0.55` | low mass delay $\Rightarrow$ floor/Green damage | `106` | `0` | - |
+| $(145,91)$, floor gate `0.30` | low quotient spread $\Rightarrow$ high mass delay | `0` | `0` | - |
+| $(145,91)$, floor gate `0.30` | low mass delay $\Rightarrow$ floor/Green damage | `2` | `0` | - |
+
+Additional quotient-spread sweep:
+
+| dataset | quotient spread gate | low-spread antecedent | low-delay counterexamples |
+|---|---:|---:|---:|
+| $(89,56)$ | `4.0` | `35` | `1` |
+| $(145,91)$ | `8.0` | `23` | `0` |
+| $(145,91)$ | `10.0` | `85` | `2` |
+
+Read:
+
+```text
+The naive first sublemma is too strong in small rows: low quotient spread does
+not by itself force mass delay at (89,56).  The second sublemma is more stable:
+low mass delay forces floor/Green damage once the floor gate is above the
+small-row edge, and it already holds in the longer row under a much weaker
+floor gate.
+```
+
+Working theorem shape:
+
+```text
+For large rows, prove the joint implication:
+
+forced integer-itinerary suffix
+  + low quotient spread
+  + low mass delay
+  -> floor/Green damage.
+
+Then separately test whether "low quotient spread -> mass delay" emerges as a
+large-row simplification rather than a universal finite-row fact.
+```
+
+### Higher-Row And Parity-Gate Check
+
+The next pressure run tested whether small-row complexity disappears at a
+larger row and whether parity fluctuation might become a usable simplification.
+
+Commands:
+
+```bash
+uv run python tools/probe_integer_itinerary_diagnostics.py \
+  --row 233,147 \
+  --cap-bits 20 \
+  --suffix-stop-deficit 32 \
+  --min-arc-length 24 \
+  --floor-gate 0.2 \
+  --green-gate 1.0 \
+  --mass-delay-gate 0.27 \
+  --quotient-spread-gate 8.0 \
+  --output working_data/integer_itinerary_diagnostics_row233_147_B20_C32_minarc24.csv
+
+uv run python tools/probe_integer_itinerary_diagnostics.py \
+  --row 233,147 \
+  --cap-bits 22 \
+  --suffix-stop-deficit 32 \
+  --min-arc-length 24 \
+  --floor-gate 0.2 \
+  --green-gate 1.0 \
+  --mass-delay-gate 0.27 \
+  --quotient-spread-gate 8.0 \
+  --progress-every 1000000 \
+  --output working_data/integer_itinerary_diagnostics_row233_147_B22_C32_minarc24.csv
+```
+
+Outputs:
+
+- `working_data/integer_itinerary_diagnostics_row233_147_B20_C32_minarc24.csv`
+- `working_data/integer_itinerary_diagnostics_row233_147_B22_C32_minarc24.csv`
+
+Result:
+
+| row | cap | starts | matches | floor top | Green q50/top | mass-delay q50/top | quotient-spread min/top |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| $(233,147)$ | `20` | `1,048,575` | `0` | - | - | - | - |
+| $(233,147)$ | `22` | `4,194,303` | `4` | `0.074` | `3.799/3.800` | `0.449/0.468` | `9.847/16.886` |
+
+The decomposition analyzer was also extended with a parity arc-sigma gate.
+
+Representative runs:
+
+```bash
+uv run python tools/analyze_integer_itinerary_decomposition.py \
+  working_data/integer_itinerary_diagnostics_row233_147_B22_C32_minarc24.csv \
+  --quotient-spread-gate 10.0 \
+  --mass-delay-gate 0.3 \
+  --floor-gate 0.2 \
+  --green-gate 1.0 \
+  --parity-sigma-gate 1.2
+
+uv run python tools/analyze_integer_itinerary_decomposition.py \
+  working_data/integer_itinerary_diagnostics_row89_56_B20_C16_minarc12.csv \
+  working_data/integer_itinerary_diagnostics_row145_91_B20_C24_minarc16.csv \
+  working_data/integer_itinerary_diagnostics_row233_147_B22_C32_minarc24.csv \
+  --quotient-spread-gate 5.0 \
+  --mass-delay-gate 0.27 \
+  --floor-gate 0.55 \
+  --green-gate 1.0 \
+  --parity-sigma-gate 1.0
+```
+
+Read:
+
+```text
+At (233,147), the forced suffix language is nearly empty at cap 22 and has no
+high-floor survivors.  In the combined data, low parity fluctuation has no
+counterexamples to floor/Green damage under the tested gates.
+```
+
+This is the first evidence that parity may become a simplifying coordinate at
+larger rows, even though it was too weak as a standalone explanation in the
+small-row mechanism read.
+
+### Row $(233,147)$, Cap $B=24$
+
+The cap was raised to get a larger high-row sample.
+
+Command:
+
+```bash
+uv run python tools/probe_integer_itinerary_diagnostics.py \
+  --row 233,147 \
+  --cap-bits 24 \
+  --suffix-stop-deficit 32 \
+  --min-arc-length 24 \
+  --floor-gate 0.2 \
+  --green-gate 1.0 \
+  --mass-delay-gate 0.3 \
+  --quotient-spread-gate 10.0 \
+  --progress-every 2000000 \
+  --output working_data/integer_itinerary_diagnostics_row233_147_B24_C32_minarc24.csv
+```
+
+Output:
+
+- `working_data/integer_itinerary_diagnostics_row233_147_B24_C32_minarc24.csv`
+
+Result:
+
+| starts | matched | floor q50/q90/top | Green q50/q90/top | mass-delay q50/q90/top | arc-sigma q50/q90/top | quotient-spread q50/q90/top |
+|---:|---:|---:|---:|---:|---:|---:|
+| `16,777,215` | `62` | `0.088/0.175/0.186` | `3.505/3.924/3.987` | `0.451/0.460/0.470` | `1.306/1.618/1.638` | `13.492/16.886/21.677` |
+
+Selected records:
+
+| selected record | start | floor | Q | Green | delay | arc sigma | q spread |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| top floor | `14934241` | `0.186` | `7.095` | `2.425` | `0.392` | `1.271` | `12.696` |
+| top Q | `6899327` | `0.072` | `7.104` | `3.797` | `0.449` | `1.638` | `16.886` |
+| top danger | `11298998` | `0.177` | `7.096` | `2.499` | `0.417` | `0.819` | `8.543` |
+
+Pressure gates had zero high-floor survivors even at floor gate `0.20`.
+
+Parity analyzer:
+
+```bash
+uv run python tools/analyze_integer_itinerary_decomposition.py \
+  working_data/integer_itinerary_diagnostics_row233_147_B24_C32_minarc24.csv \
+  --quotient-spread-gate 10.0 \
+  --mass-delay-gate 0.3 \
+  --floor-gate 0.2 \
+  --green-gate 1.0 \
+  --parity-sigma-gate 1.2
+
+uv run python tools/analyze_integer_itinerary_decomposition.py \
+  working_data/integer_itinerary_diagnostics_row233_147_B24_C32_minarc24.csv \
+  --quotient-spread-gate 10.0 \
+  --mass-delay-gate 0.3 \
+  --floor-gate 0.15 \
+  --green-gate 1.5 \
+  --parity-sigma-gate 1.0
+```
+
+Read:
+
+```text
+Both parity-gated analyses have zero counterexamples to
+"low parity fluctuation -> floor/Green damage."  The top danger record has
+low arc-sigma 0.819, but it already has floor 0.177 and Green loss 2.499.
+```
+
+Mechanism update:
+
+```text
+The simplest proof target is now a parity-phase dichotomy.
+
+large suffix fluctuation:
+  direct AB balance / Green damage
+
+low suffix fluctuation:
+  balanced word, but the forced integer itinerary selects the wrong phase;
+  wrong phase creates Green/floor damage.
+```
+
+### Phase Proxy: Active-Well Displacement
+
+To make "wrong phase" measurable, `tools/probe_integer_itinerary_diagnostics.py`
+was updated to record `green_well_distance_fraction`: the normalized cyclic
+distance between the word's active lower-envelope wells and the AB active
+wells.
+
+Command:
+
+```bash
+uv run python tools/probe_integer_itinerary_diagnostics.py \
+  --row 233,147 \
+  --cap-bits 24 \
+  --suffix-stop-deficit 32 \
+  --min-arc-length 24 \
+  --floor-gate 0.2 \
+  --green-gate 1.0 \
+  --mass-delay-gate 0.3 \
+  --quotient-spread-gate 10.0 \
+  --progress-every 4000000 \
+  --output working_data/integer_itinerary_phase_row233_147_B24_C32_minarc24.csv
+```
+
+Output:
+
+- `working_data/integer_itinerary_phase_row233_147_B24_C32_minarc24.csv`
+
+Result:
+
+| starts | matched | floor q50/q90/top | Green loss q50/q90/top | well distance q50/q90/top | arc sigma q50/q90/top |
+|---:|---:|---:|---:|---:|---:|
+| `16,777,215` | `62` | `0.088/0.175/0.186` | `3.505/3.924/3.987` | `0.414/0.481/0.489` | `1.306/1.618/1.638` |
+
+Selected records:
+
+| selected record | floor | Green | well distance | delay | arc sigma | q spread |
+|---|---:|---:|---:|---:|---:|---:|
+| top floor | `0.186` | `2.425` | `0.433` | `0.392` | `1.271` | `12.696` |
+| top Q | `0.072` | `3.797` | `0.266` | `0.449` | `1.638` | `16.886` |
+| top danger | `0.177` | `2.499` | `0.481` | `0.417` | `0.819` | `8.543` |
+
+Analyzer runs:
+
+```bash
+uv run python tools/analyze_integer_itinerary_decomposition.py \
+  working_data/integer_itinerary_phase_row233_147_B24_C32_minarc24.csv \
+  --quotient-spread-gate 10.0 \
+  --mass-delay-gate 0.3 \
+  --floor-gate 0.2 \
+  --green-gate 1.0 \
+  --well-distance-gate 0.1 \
+  --parity-sigma-gate 1.2
+
+uv run python tools/analyze_integer_itinerary_decomposition.py \
+  working_data/integer_itinerary_phase_row233_147_B24_C32_minarc24.csv \
+  --quotient-spread-gate 10.0 \
+  --mass-delay-gate 0.3 \
+  --floor-gate 0.15 \
+  --green-gate 1.5 \
+  --well-distance-gate 0.1 \
+  --parity-sigma-gate 1.0
+```
+
+Both runs had zero counterexamples to:
+
+```text
+low parity fluctuation -> phase/floor/Green damage.
+```
+
+Read:
+
+```text
+The low-fluctuation records are balanced but phase-displaced.  The active wells
+are typically 0.4--0.5 cycles away from AB wells, which is exactly the wrong
+phase mechanism predicted by the algebraic bridge.
+```
+
+### Mechanical Phase-Lock Probe
+
+`tools/probe_integer_itinerary_phase_lock.py` was added to compare each forced
+suffix against the finite mechanical phase family of the row slope.  This tests
+whether the algebra should use exact mechanical suffixes or a coarser balanced
+strip.
+
+Command:
+
+```bash
+uv run python tools/probe_integer_itinerary_phase_lock.py \
+  --row 233,147 \
+  --cap-bits 24 \
+  --suffix-stop-deficit 32 \
+  --progress-every 4000000 \
+  --output working_data/integer_itinerary_phase_lock_row233_147_B24_C32.csv
+```
+
+Output:
+
+- `working_data/integer_itinerary_phase_lock_row233_147_B24_C32.csv`
+
+Result:
+
+| records | nearest mechanical Hamming q50/q90/top | AB suffix Hamming q50/q90/top | mechanical phase distance q50/q90/top | residue distance bits | well distance q50/q90/top |
+|---:|---:|---:|---:|---:|---:|
+| `62` | `72/76/77` | `82.5/90/98` | `0.294/0.464/0.498` | `175/175/175` | `0.414/0.481/0.489` |
+
+After adding discrepancy-strip center metrics:
+
+| records | suffix strip range q50/q90/top | strip-center distance q50/q90/top | well distance q50/q90/top |
+|---:|---:|---:|---:|
+| `62` | `8.513/10.652/13.674` | `0.239/0.453/0.494` | `0.414/0.481/0.489` |
+
+Joining this CSV to the parity diagnostics by start value gives:
+
+| arc-sigma gate | count | strip-center distance min/q50/top | well-distance min/q50/top | top floor |
+|---:|---:|---:|---:|---:|
+| `1.0` | `11` | `0.094/0.309/0.464` | `0.442/0.472/0.489` | `0.177` |
+| `1.2` | `27` | `0.041/0.247/0.491` | `0.193/0.451/0.489` | `0.177` |
+| `1.4` | `46` | `0.026/0.247/0.494` | `0.142/0.442/0.489` | `0.186` |
+
+Selected records:
+
+| selected | floor | Green | well dist | phase dist | nearest H | AB H |
+|---|---:|---:|---:|---:|---:|---:|
+| top floor | `0.186` | `2.425` | `0.433` | `0.335` | `69` | `96` |
+| top danger | `0.186` | `2.425` | `0.433` | `0.335` | `69` | `96` |
+
+Read:
+
+```text
+The exact mechanical-word approximation is too rigid: nearest mechanical
+Hamming distance is still large.  But the phase-lock signal is strong:
+nearest mechanical phase is far from AB phase, and active wells are far from
+AB active wells.
+```
+
+Proof implication:
+
+```text
+Use balanced-strip phase separation, not exact mechanical substitution.
+The algebraic congruence remains the right lock:
+
+3^{s_B}R + A_B == 2^B r_2(v) mod 2^{B+L},
+
+but the low-fluctuation side should be modeled by interval-discrepancy
+corridors / phase arcs rather than Hamming closeness to v_theta.
+```
+
+Refined read:
+
+```text
+The discrepancy-strip center is a useful algebraic proxy, but active-well /
+Green phase is stronger.  Some low-fluctuation records have modest strip-center
+distance while still having large active-well displacement and low floor.
+```
+
+Mechanism formulation:
+
+```text
+The proof-facing phase should be active-well Green phase.
+
+1. High floor + low Green should imply active-well stability:
+   W(w) remains close to W(AB).
+
+2. Forced integer itinerary + low parity fluctuation should imply active-well
+   displacement:
+   W(w) moves away from W(AB).
+
+3. Therefore forced low-fluctuation suffixes cannot be high-floor / low-Green.
+```
+
+This makes the phase story intrinsic to the lower-envelope profile.  Mechanical
+phase and discrepancy-strip center remain explanatory proxies, but
+`green_well_distance_fraction` is the sharper theorem-coordinate.
+
+### Direct Active-Well Bridge Test
+
+The decomposition analyzer was extended with the direct implication:
+
+```text
+low parity fluctuation -> active-well displacement.
+```
+
+Runs:
+
+```bash
+uv run python tools/probe_integer_itinerary_diagnostics.py \
+  --row 145,91 \
+  --cap-bits 20 \
+  --suffix-stop-deficit 24 \
+  --min-arc-length 16 \
+  --output working_data/integer_itinerary_phase_row145_91_B20_C24_minarc16.csv
+
+uv run python tools/probe_integer_itinerary_diagnostics.py \
+  --row 89,56 \
+  --cap-bits 20 \
+  --suffix-stop-deficit 16 \
+  --min-arc-length 12 \
+  --output working_data/integer_itinerary_phase_row89_56_B20_C16_minarc12.csv
+```
+
+Representative analyzer commands:
+
+```bash
+uv run python tools/analyze_integer_itinerary_decomposition.py \
+  working_data/integer_itinerary_phase_row89_56_B20_C16_minarc12.csv \
+  --floor-gate 0.55 \
+  --green-gate 1.0 \
+  --well-distance-gate 0.1 \
+  --parity-sigma-gate 1.0
+
+uv run python tools/analyze_integer_itinerary_decomposition.py \
+  working_data/integer_itinerary_phase_row145_91_B20_C24_minarc16.csv \
+  --floor-gate 0.3 \
+  --green-gate 1.0 \
+  --well-distance-gate 0.1 \
+  --parity-sigma-gate 1.2
+
+uv run python tools/analyze_integer_itinerary_decomposition.py \
+  working_data/integer_itinerary_phase_row233_147_B24_C32_minarc24.csv \
+  --floor-gate 0.2 \
+  --green-gate 1.0 \
+  --well-distance-gate 0.1 \
+  --parity-sigma-gate 1.2
+```
+
+Result:
+
+| dataset | parity gate | well gate | low-parity count | counterexamples to active-well displacement | counterexamples to phase/floor/Green damage |
+|---|---:|---:|---:|---:|---:|
+| $(89,56)$, $B=20$ | `1.0` | `0.1` | `1428` | `295` | `0` |
+| $(145,91)$, $B=20$ | `1.2` | `0.1` | `113` | `15` | `0` |
+| $(233,147)$, $B=24$ | `1.2` | `0.1` | `27` | `0` | `0` |
+
+Read:
+
+```text
+The pure active-well displacement implication is too strong in small rows.
+But every low-parity counterexample to active-well displacement already pays
+through floor/Green damage.  In the high-row sample, the direct active-well
+displacement implication holds cleanly.
+```
+
+Proof target:
+
+```text
+low parity fluctuation
+  -> active-well displacement OR floor/Green damage.
+
+Then argue that in the asymptotic/high-row regime the active-well displacement
+branch is the dominant clean mechanism.
+```
+
+### Shadow-Phase Bridge Probe
+
+The algebraic bridge was sharpened by the exact identity available on a
+zero-address suffix.  Since both $X_j$ and $q_j$ follow the same branch
+recurrence there,
+
+```math
+X_{B+t}=q_{B+t}+P_t(X_B-q_B),
+\qquad
+P_t=\frac{3^{S_t}}{2^t}.
+```
+
+This says the Green profile is the integer quotient itinerary plus a
+multiplicative discrepancy shadow.  The low-discrepancy phase should therefore
+be visible in the minima of $P_t$.
+
+Run:
+
+```bash
+uv run python tools/probe_integer_itinerary_shadow_phase.py \
+  --row 233,147 \
+  --cap-bits 24 \
+  --suffix-stop-deficit 32 \
+  --min-arc-length 24 \
+  --parity-sigma-gate 1.2 \
+  --output working_data/integer_itinerary_shadow_phase_row233_147_B24_C32.csv
+```
+
+Result:
+
+| subset | count | active-to-shadow q50/q90/top | shadow-to-AB q50/q90/top |
+|---|---:|---:|---:|
+| all | `62` | `0.000/0.202/0.227` | `0.444/0.489/0.494` |
+| arc sigma $\le1.2$ | `27` | `0.000/0.133/0.227` | `0.459/0.489/0.494` |
+
+Read:
+
+```text
+The shadow minima are far from the AB wells, roughly half a cycle away, while
+the active wells of forced records are often exactly on or near the shadow
+minima.  This gives a concrete algebraic bridge:
+
+zero address tail
+  -> shared affine recurrence
+  -> multiplicative shadow phase
+  -> Green troughs away from AB phase.
+```
+
+This is cleaner than carrying small-row exception alternatives inside the
+main theorem.  The asymptotic proof target is now a limiting phase-set
+separation for the shadow minima inside the low-discrepancy strip.
+
+Follow-up inspection of the phase positions adds an important refinement.  The
+AB active well is at index `86`, phase `0.369`.  In the low-sigma subset, the
+shadow-minimum phase is usually near `0.83--0.86`, almost opposite AB, but a
+few records have shadow minima closer to AB.  They are not dangerous:
+
+| gate | records | shadow-near-AB records | top floor among shadow-near-AB |
+|---|---:|---:|---:|
+| arc sigma $\le1.2$ | `27` | `6` | `0.131` |
+| arc sigma $\le1.2`, floor $\ge0.15$ | `11` | `0` | - |
+
+So the phase-set theorem should be conditional on still being in the dangerous
+AB cell:
+
+```text
+forced integer itinerary
+  + low discrepancy
+  + sufficiently high AB floor / low Green loss
+  -> shadow minima separated from AB wells.
+```
+
+The shadow-near-AB records are evidence for the complementary damage branch,
+not counterevidence to the main exclusion route.
+
+### Symbolic Shadow Identity Certificate
+
+The exact algebraic identities behind the shadow-phase bridge are now checked
+by `tools/certify_integer_itinerary_shadow_identity.py`.
+
+Run:
+
+```bash
+uv run python tools/certify_integer_itinerary_shadow_identity.py --max-length 10
+```
+
+Output:
+
+```text
+zero-address quotient reduction residuals: (0, 0)
+one-step branch difference residuals: (0, 0)
+composition residual failures: 0
+```
+
+Certified identities:
+
+```text
+ell_j = 0  ->  q_{j+1} = C_{w_j}(q_j)
+C_b(X) - C_b(q) = ((1 + 2b) / 2) (X - q)
+X_{B+t} - q_{B+t} = (3^{S_t} / 2^t) (X_B - q_B)
+```
+
+This certifies the algebraic bridge.  It does not certify the asymptotic
+phase-set separation; that remains the main theorem to prove.
+
+### Shadow Phase-Set Separation Gate Analysis
+
+`tools/analyze_shadow_phase_separation.py` was added to analyze CSVs from
+`tools/probe_integer_itinerary_shadow_phase.py`.  It measures the proof-facing
+quantities:
+
+```text
+d(S_J(w), W_A)     shadow-to-AB separation
+d(W(w), S_J(w))   active-well localization near the shadow
+F_A(w)            AB floor
+G_A(w)            Green loss
+```
+
+High-row run:
+
+```bash
+uv run python tools/analyze_shadow_phase_separation.py \
+  working_data/integer_itinerary_shadow_phase_row233_147_B24_C32.csv \
+  --parity-sigma-gate 1.2 \
+  --floor-gates 0.1 0.13 0.15 0.18 \
+  --green-gates 1.0 1.5 2.5 3.0 \
+  --min-shadow-separation 0.25 \
+  --max-active-shadow 0.25
+```
+
+Key high-row result:
+
+| gate | count | shadow-to-AB min/q50/top | active-to-shadow min/q50/top | separation failures | localization failures |
+|---|---:|---:|---:|---:|---:|
+| low sigma | `27` | `0.082/0.459/0.494` | `0.000/0.000/0.227` | `6` | `0` |
+| low sigma + floor $\ge0.13$ | `13` | `0.193/0.468/0.489` | `0.000/0.000/0.000` | `2` | `0` |
+| low sigma + floor $\ge0.15$ | `11` | `0.442/0.472/0.489` | `0.000/0.000/0.000` | `0` | `0` |
+| low sigma + floor $\ge0.15$, Green $\le2.5$ | `3` | `0.481/0.485/0.489` | `0.000/0.000/0.000` | `0` | `0` |
+
+Read:
+
+```text
+At row (233,147), the phase-set separation is clean in the remaining
+dangerous/high-floor cell.  Active wells are exactly localized at the shadow
+minima in the relevant gates, and shadow minima are nearly half a cycle from
+AB wells.
+```
+
+Comparison rows:
+
+```bash
+uv run python tools/probe_integer_itinerary_shadow_phase.py \
+  --row 145,91 \
+  --cap-bits 20 \
+  --suffix-stop-deficit 24 \
+  --min-arc-length 16 \
+  --parity-sigma-gate 1.2 \
+  --output working_data/integer_itinerary_shadow_phase_row145_91_B20_C24.csv
+
+uv run python tools/probe_integer_itinerary_shadow_phase.py \
+  --row 89,56 \
+  --cap-bits 20 \
+  --suffix-stop-deficit 16 \
+  --min-arc-length 12 \
+  --parity-sigma-gate 1.0 \
+  --output working_data/integer_itinerary_shadow_phase_row89_56_B20_C16.csv
+```
+
+Small-row read:
+
+```text
+Rows (89,56) and (145,91) still contain shadow-near-AB records under some
+high-floor gates.  They are not the asymptotic pattern:
+
+- (89,56) has the known edge survivor: floor 0.505, Green 0.986,
+  shadow-to-AB 0.101.
+- (145,91) has top floor 0.312, Green 1.681, shadow-to-AB about 0.17.
+
+These are finite-front or transition-row phenomena.  The row (233,147) data
+is the first clean separation regime.
+```
+
+Current narrowed proof/test target:
+
+```text
+Show that there exists a row threshold N and constants eta, f, g, sigma > 0
+such that for all n >= N in the near-neutral family:
+
+forced zero address on J
+  + arc sigma <= sigma
+  + F_A(w) >= f
+  + G_A(w) <= g
+  -> d(S_J(w), W_A) >= eta
+     and d(W(w), S_J(w)) <= eta/3.
+```
+
+The next probe should test one larger row or vary caps on $(233,147)$ to see
+whether the minimum shadow separation in the dangerous cell stays bounded away
+from zero.
+
+### Cap Sweep And Higher-Row Check
+
+Cap variation was run on row $(233,147)$:
+
+```bash
+uv run python tools/probe_integer_itinerary_shadow_phase.py \
+  --row 233,147 --cap-bits 22 --suffix-stop-deficit 32 \
+  --min-arc-length 24 --parity-sigma-gate 1.2 \
+  --output working_data/integer_itinerary_shadow_phase_row233_147_B22_C32.csv
+
+uv run python tools/probe_integer_itinerary_shadow_phase.py \
+  --row 233,147 --cap-bits 23 --suffix-stop-deficit 32 \
+  --min-arc-length 24 --parity-sigma-gate 1.2 \
+  --output working_data/integer_itinerary_shadow_phase_row233_147_B23_C32.csv
+
+uv run python tools/probe_integer_itinerary_shadow_phase.py \
+  --row 233,147 --cap-bits 25 --suffix-stop-deficit 32 \
+  --min-arc-length 24 --parity-sigma-gate 1.2 \
+  --output working_data/integer_itinerary_shadow_phase_row233_147_B25_C32.csv
+```
+
+Together with the previous $B=24$ run:
+
+| cap | records | low-sigma records | top floor | low-sigma shadow phase read |
+|---:|---:|---:|---:|---|
+| `22` | `4` | `1` | `0.074` | sparse, separated |
+| `23` | `13` | `5` | `0.177` | separated |
+| `24` | `62` | `27` | `0.186` | separated after floor $\ge0.15$ |
+| `25` | `189` | `92` | `0.191` | needs weaker $\eta$ or Green gate |
+
+The $B=25$ cap admits a new top-floor record:
+
+```text
+start=27988635
+floor=0.191
+Green=2.386
+shadow-to-AB=0.185
+active-to-shadow=0.000
+```
+
+This is not a low-Green dangerous record, but it shows that $\eta=0.25$ is too
+strong for a floor-only separation statement at larger caps.  Re-running the
+combined $B=22..25$ analyzer with $\eta=0.15$ gives:
+
+| gate | count | shadow-to-AB min/q50/top | active-to-shadow min/q50/top | separation failures |
+|---|---:|---:|---:|---:|
+| low sigma + floor $\ge0.15$ | `41` | `0.185/0.468/0.494` | `0.000/0.000/0.288` | `0` |
+| low sigma + floor $\ge0.15$, Green $\le2.5$ | `9` | `0.185/0.485/0.494` | `0.000/0.000/0.000` | `0` |
+
+Updated read:
+
+```text
+The row-separation statement should use a modest fixed separation constant
+near eta=0.15--0.18, not eta=0.25, unless the Green gate is tightened.
+The active-well localization remains very strong in the low-Green subcells.
+```
+
+Higher-row check:
+
+```bash
+uv run python tools/probe_integer_itinerary_shadow_phase.py \
+  --row 466,294 \
+  --cap-bits 24 \
+  --suffix-stop-deficit 64 \
+  --min-arc-length 40 \
+  --parity-sigma-gate 1.2 \
+  --output working_data/integer_itinerary_shadow_phase_row466_294_B24_C64.csv
+```
+
+Result:
+
+```text
+No matched low-entry records among 2^24 - 1 starts.
+```
+
+This is stronger than phase separation at that cap: the forced low-entry
+language is empty.  To get phase data at this higher row, the cap must be
+raised, but that becomes substantially more expensive.
+
+### Shadow Basin Localization Diagnostic
+
+The shadow-phase probe was extended to compute the exact suffix affine offsets
+$H_t$ and the Lemma 1 basin scale
+
+```math
+R_H/X_B,
+\qquad
+R_H=\max_t H_t-\min_t H_t.
+```
+
+The exact localization criterion is:
+
+```text
+active wells lie in the (R_H + edge_n) / X_B thickening of the shadow-minimum
+basin.
+```
+
+Regenerating $(233,147)$, $B=25$ gives:
+
+| gate | count | log2 $R_H/X_B$ min/q50/q90/top | active-to-basin min/q50/top | basin-to-AB min/q50/top |
+|---|---:|---:|---:|---:|
+| low sigma | `92` | `-14.560/-5.858/-0.107/2.139` | `0.000/0.000/0.288` | `0.000/0.161/0.476` |
+| low sigma + floor $\ge0.15$ | `29` | `-9.080/-8.058/-6.786/-4.322` | `0.000/0.000/0.288` | `0.142/0.180/0.275` |
+| low sigma + floor $\ge0.15$, Green $\le2.5$ | `5` | `-9.080/-7.667/-6.572/-6.572` | `0.000/0.000/0.000` | `0.176/0.197/0.206` |
+
+Read:
+
+```text
+R_H/X_B is not uniformly small over all low-sigma forced records, so Lemma 1
+must be stated in the dangerous cell.  In the low-Green/high-floor subcell the
+ratio is tiny, and active wells sit exactly in the shadow basin.
+```
+
+This supports the corrected Lemma 1 proof route:
+
+```text
+dangerous cell
+  -> R_H/X_B small
+  -> active wells in the shadow basin.
+```
+
+### Distributed Proof-Memo Corrections
+
+Subagent proof memos sharpened the remaining proof obligations:
+
+- **AB stability:** fixed row-uniform centered gap is false.  The AB gap scales
+  like
+
+  ```math
+  \Gamma_A(\delta)/m_A\asymp c_\delta/n.
+  ```
+
+  Therefore active-well stability requires a centered Green defect
+  $G_A^-(w)=O(1/n)$, not a fixed scalar Green-loss gate.
+
+- **Shadow/AB separation:** the right statement is contrapositive:
+
+  ```text
+  forced low entry + low discrepancy + shadow near AB
+    -> floor/Green damage.
+  ```
+
+  Shadow-near-AB records exist, but observed ones are damaged.
+
+- **Fluctuation damage:** a $\sqrt{|I|}$ discrepancy excursion is too weak
+  without the forced-itinerary constraint.  The valid branch should be a
+  forced-itinerary Green-transport theorem, or a quantitative damage bound.
+
+### 2026-06-17 Handoff To Centered-Envelope Log
+
+This log has reached the point where the next work is no longer broad
+closure-cocycle probing.  The active proof coordinate is the suffix-affine
+identity
+
+```math
+X_{B+t}=P_tX_B+H_t,
+```
+
+with active-well localization controlled by
+
+```math
+\frac{R_H+\operatorname{edge}_n}{X_B}.
+```
+
+The next append-style log is `step3-scale-transfer-working-log.md`.  It began
+with scale-transfer probes and has since sharpened to the direct
+centered-envelope witness route.  Use it for new probes and algebra around:
+
+- centered $G_A^-$ diagnostics at the AB $C/n$ scale;
+- direct high-AB-ridge / low-word-height witnesses for $G_A^-(w)\gg1/n$;
+- the word-near-trough challenge for forced integer-itinerary suffixes;
+- lower bounds on $X_B$ and $R_H/X_B$ only as fallback scale-transfer
+  localization tools.
+
+Keep this older log as the historical record for entry-barrier,
+triangular-address, and first shadow-phase probe development.

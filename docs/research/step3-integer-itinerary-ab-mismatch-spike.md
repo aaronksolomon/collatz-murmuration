@@ -32,6 +32,18 @@ The Step 3 cycle-bounding route currently factors as:
 
 This note is about the hard part of item 2.
 
+Equivalently, in the current working breakdown this is the **Step 3.2
+integer-itinerary / AB-mismatch bridge**:
+
+```text
+zero high triangular address tail
+  <=> high suffix is an integer itinerary
+  -> incompatible with AB-like lower-envelope phase.
+```
+
+The algebraic phase-forcing attempt below belongs to this substep.  It is not
+the later closure-precision barrier and not yet the final cycle-window bridge.
+
 ## Clean Coordinate
 
 For a rooted word $w=(w_0,\ldots,w_{n-1})$, define residue address bits
@@ -123,7 +135,7 @@ This is the hard bridge:
 ```math
 \ell_j=0\qquad(B\le j<n-C)
 \quad\Longrightarrow\quad
-F_A(w)<f\quad\text{or}\quad G_A(w)>g.
+F_A(w)<f\quad\text{or}\quad G_A^-(w)>c/n.
 ```
 
 In words:
@@ -140,7 +152,7 @@ This is the active spike point.
 Contraposing Lemma 2:
 
 ```math
-F_A(w)\ge f,\quad G_A(w)\le g
+F_A(w)\ge f,\quad G_A^-(w)\le c/n
 \quad\Longrightarrow\quad
 \exists h\ge n-C:\ell_h=1.
 ```
@@ -189,83 +201,1341 @@ AB-like high-floor samples have thick high address tails and row-scale
 mismatch certificates.
 ```
 
-## Candidate Proof Mechanisms For Lemma 2
+### First Mechanism Diagnostic
 
-### A. Parity-Fluctuation Mechanism
+`tools/probe_integer_itinerary_diagnostics.py` was added to score the exact
+forced low-entry language by:
 
-An integer itinerary suffix must satisfy
+- medium-arc suffix odd-count discrepancy;
+- suffix-prefix excess;
+- quotient-scale variation along the forced integer itinerary;
+- the existing AB floor, Green loss, and prefix-mass displacement observables.
 
-```math
-q_j\equiv w_j\pmod 2
+For row $(145,91)$, cap $B=20$, and suffix interval $[20,121)$:
+
+| matched | floor q50/q90/top | Green q50/q90/top | mass-delay q50/q90/top | quotient-spread q50/q90/top |
+|---:|---:|---:|---:|---:|
+| `191` | `0.203/0.237/0.312` | `2.303/3.302/4.512` | `0.367/0.408/0.426` | `11.451/12.716/14.961` |
+
+For row $(89,56)$, cap $B=20$, and suffix interval $[20,73)$:
+
+| matched | floor q50/q90/top | Green q50/q90/top | mass-delay q50/q90/top | quotient-spread q50/q90/top |
+|---:|---:|---:|---:|---:|
+| `3065` | `0.220/0.358/0.505` | `2.183/2.820/3.571` | `0.369/0.409/0.433` | `6.905/9.395/15.055` |
+
+Read:
+
+```text
+The forced integer-itinerary suffix is damaging, but not through a single
+obvious parity-fluctuation statistic.  The robust signals are AB floor loss,
+Green loss, delayed reciprocal-prefix mass, and large quotient-scale variation.
 ```
 
-for many consecutive $j$.  This may force local odd-count fluctuations that
-are incompatible with the cyclic balance needed by the AB lower envelope.
+So Lemma 2 should likely be attacked as a mixed prefix-mass / quotient-scale
+inequality, with parity fluctuation used as a local diagnostic rather than the
+main theorem coordinate.
 
-Target diagnostic:
+Pressure-gate reruns sharpen the read.  With gates chosen to search for
+dangerous survivors inside the forced integer-itinerary language:
+
+| row | cap | floor gate | Green gate | mass-delay gate | quotient-spread gate | all-gate survivors |
+|---:|---:|---:|---:|---:|---:|---:|
+| $(89,56)$ | `20` | `0.50` | `1.0` | `0.27` | `5.0` | `1` |
+| $(89,56)$ | `20` | `0.55` | `1.0` | `0.27` | `5.0` | `0` |
+| $(89,56)$ | `18` | `0.50` | `1.0` | `0.27` | `5.0` | `1` |
+| $(145,91)$ | `20` | `0.30` | `1.0` | `0.27` | `5.0` | `0` |
+| $(145,91)$ | `18` | `0.30` | `1.0` | `0.27` | `5.0` | `0` |
+
+The lone $(89,56)$ survivor is the top-floor record itself, with floor
+`0.505`, Green loss `0.986`, mass delay `0.261`, and quotient spread `4.869`
+bits.  It disappears under the slightly stronger `0.55` floor gate and does
+not repeat in the longer row.  This suggests the eventual lemma should allow
+finite small-row exceptions or row-dependent constants, while the large-row
+mechanism should pressure the joint floor/Green/quotient survivor cell to
+empty.
+
+`tools/analyze_integer_itinerary_decomposition.py` tests a possible two-stage
+decomposition over saved diagnostic CSVs:
+
+1. low quotient spread should force mass delay;
+2. low mass delay should force floor or Green damage.
+
+The first statement is too strong as written in the small row $(89,56)$:
+with quotient spread $\le5.0$ and mass-delay gate `0.27`, there are `44`
+counterexamples.  The best is again the same small-row edge survivor.  With a
+tighter spread cutoff `4.0`, only one low-delay counterexample remains, and it
+already has floor/Green damage relative to the `0.55` / `1.0` gate.
+
+The second statement is more stable in the tested cells.  At $(89,56)$, once
+the floor gate is raised to `0.55`, low mass delay has no counterexamples to
+floor/Green damage.  At $(145,91)$, with the much weaker floor gate `0.30`,
+low mass delay has no counterexamples.  This supports a proof strategy that
+uses small rows as finite-front calibration while looking for a cleaner
+large-row implication.
+
+Current decomposition target:
+
+```text
+large-row forced integer-itinerary suffix
+  + low quotient spread
+  + low mass delay
+  -> floor/Green damage.
+```
+
+The simpler sublemma "low quotient spread alone forces mass delay" should be
+treated as a possible large-row simplification, not as the current mechanical
+claim.
+
+Large-row pressure is already cleaner.  At row $(233,147)$, cap $B=20$ had no
+exact forced-suffix matches.  Raising to $B=22$ produced only `4` matches over
+`4,194,303` starts, with top floor only `0.074`, Green loss about `3.8`, mass
+delay about `0.45`, and quotient spread at least `9.847` bits.  Thus the
+large-row forced integer-itinerary language is not merely damaged; it is sparse
+and far outside the dangerous cell.
+
+Parity may still become a simplification in the large-row regime.  After
+adding a parity arc-sigma gate to the decomposition analyzer, the tested
+implication
+
+```text
+low parity fluctuation -> floor/Green damage
+```
+
+had no counterexamples in the combined `(89,56)`, `(145,91)`, and `(233,147)`
+datasets when the floor gate was `0.55` and Green gate was `1.0`.  On the
+larger-row subset `(145,91)` plus `(233,147)`, with the much weaker floor gate
+`0.20`, low parity fluctuation also had no counterexamples to floor/Green
+damage.  This does not yet prove parity is the only mechanism, but it makes
+the following simplification worth testing at higher rows:
+
+```text
+forced integer-itinerary suffix
+  + low parity fluctuation
+  -> floor/Green damage.
+```
+
+If this persists, quotient spread and mass delay may become supporting
+explanations rather than necessary theorem coordinates in the final large-row
+lemma.
+
+The stronger cap check at row $(233,147)$ supports this simplification.  At
+$B=24$, the exact scan produced `62` matches over `16,777,215` starts.  The top
+floor was still only `0.186`; Green loss was at least `2.425` on the top-floor
+record and around `3.5--4.0` across the sample; mass delay stayed around
+`0.45`; and no record entered the high-floor gate `0.20`.  The parity-gate
+analyzer found no counterexamples to
+
+```text
+low parity fluctuation -> floor/Green damage
+```
+
+under both the `floor >= 0.20`, `Green <= 1.0`, `arc sigma <= 1.2` gate and
+the stricter `floor >= 0.15`, `Green <= 1.5`, `arc sigma <= 1.0` gate.
+
+## Candidate Asymptotic Bridge: Parity Phase
+
+The cleanest large-row proof target is now:
+
+```text
+forced integer-itinerary suffix
+  + low suffix parity fluctuation
+  -> AB-phase mismatch
+  -> floor/Green damage.
+```
+
+Make the parity condition scale-invariant.  For a suffix interval $J$ and row
+density $\alpha=u/n$, define
 
 ```math
-\ell_j=0\ (B\le j<n-C)
+\Delta(I)=\sum_{i\in I}(w_i-\alpha),
+```
+
+and say the suffix has low parity fluctuation if, for all sufficiently long
+subintervals $I\subset J$,
+
+```math
+|\Delta(I)|\le \sigma\sqrt{|I|}.
+```
+
+This condition says that the suffix is not losing by a crude density
+excursion.  In near-critical rows, it is close to a balanced mechanical word
+of slope $\alpha$.
+
+The proposed mechanism is phase, not density:
+
+1. **High floor / low Green fixes the balanced phase.**  AB-like lower-envelope
+   geometry is not just low discrepancy; it places reciprocal-prefix mass at
+   the active AB wells.  Among balanced words of slope $\alpha$, moving the
+   phase away from the AB wells creates Green loss or lowers the floor.
+2. **Integer-itinerary suffix fixes a different phase.**  If
+   $\ell_j=0$ on a long high suffix, then
+   $q_{j+1}=C_{w_j}(q_j)$ there.  Thus the suffix is the actual parity
+   itinerary of the integer $q_B$.  Its phase is selected by the finite binary
+   state of $q_B$, not by the AB lower-envelope wells.
+3. **The AB phase is not compatible with zero high address tail.**  The
+   triangular-address certificate data says AB-like words have row-scale high
+   address bits.  In quotient language, the AB phase forces parity mismatches
+   $q_j\not\equiv w_j\pmod2$ near the high tail.
+4. **Therefore a low-fluctuation forced suffix must be the wrong balanced
+   phase.**  If it avoids large density excursions, it cannot explain the
+   damage by fluctuation; the damage should instead be a Green/phase
+   displacement from the AB lower-envelope wells.
+
+This gives a more tractable decomposition:
+
+```math
+\ell_j=0\ (B\le j<n-C),\quad
+\max_{I\subset[B,n-C)}\frac{|\Delta(I)|}{\sqrt{|I|}}\le\sigma
 \quad\Longrightarrow\quad
-\exists I:\left|\sum_{i\in I}w_i-\frac{u}{n}|I|\right|
-\text{ is large enough to hurt }F_A.
+G_A(w)>g\ \text{or}\ F_A(w)<f.
 ```
 
-### B. Prefix-Mass Displacement Mechanism
-
-AB floor is controlled by reciprocal-prefix mass placement.  A long integer
-itinerary may force the suffix mass to arrive too late, too early, or too
-unevenly relative to the AB profile.
-
-Target diagnostic:
+The complementary case,
 
 ```math
-\ell_j=0\ (B\le j<n-C)
+\max_I|\Delta(I)|/\sqrt{|I|}>\sigma,
+```
+
+is also useful: a large parity fluctuation is already a direct candidate for
+floor/Green damage by standard AB balance/Green arguments.  So parity may give
+a two-case proof:
+
+```text
+large fluctuation:
+  direct AB balance damage
+
+low fluctuation:
+  balanced but wrong phase, hence Green/floor damage
+```
+
+The four-pressure picture remains the empirical explanation, but the proof
+attempt can focus on this parity-phase dichotomy first.
+
+## Algebraic Phase Forcing Attempt
+
+The phase mechanism can be made more algebraic by separating two phase
+selectors.
+
+### AB Phase Selector
+
+For a balanced word of slope $\alpha=u/n$, the AB lower envelope selects
+phases whose reciprocal-prefix mass lands near the active AB wells.  Let
+$W_A$ be the active-well set of the AB cocycle profile.  A word is AB-phase
+compatible if its active wells remain close to $W_A$:
+
+```math
+d_{\text{well}}(w,A)
+=
+\frac{1}{n}\min_{i\in W(w),\,a\in W_A} d_{\text{cyc}}(i,a)
+\le \delta.
+```
+
+High floor and low Green loss are stronger than this phase condition, but
+$d_{\text{well}}$ is a useful coarse phase proxy.
+
+### Integer-Itinerary Phase Selector
+
+On a zero-address suffix $J=[B,n-C)$,
+
+```math
+q_{j+1}=C_{w_j}(q_j),
+\qquad q_j\equiv w_j\pmod2.
+```
+
+For a fixed suffix word of length $L$, this is equivalent to a residue class
+condition on $q_B$:
+
+```math
+q_B\equiv r(w_J)\pmod{2^L}.
+```
+
+Thus the forced suffix does not merely have slope $\alpha$; it is a balanced
+word whose intercept/phase is selected by the integer $q_B$ through a
+triangular congruence.  This is the proposed algebraic forcing:
+
+```text
+low fluctuation keeps the suffix inside the balanced-word strip;
+the congruence q_B mod 2^L selects the intercept inside that strip;
+the selected intercept is generically far from the AB lower-envelope phase.
+```
+
+The exact coupling is useful.  Let
+
+```math
+J=[B,B+L),\qquad v=w_J,
+```
+
+and let $r_2(v)$ denote the ordinary parity-cylinder residue of the finite word
+$v$: it is the unique class modulo $2^L$ whose first $L$ accelerated parities
+are $v$.  The suffix itinerary condition is
+
+```math
+q_B\equiv r_2(v)\pmod{2^L}.
+```
+
+But
+
+```math
+q_B=\frac{3^{s_B}R^{<B}+A_B}{2^B}.
+```
+
+Therefore the forced-suffix condition is equivalently the prefix/suffix
+congruence
+
+```math
+3^{s_B}R^{<B}+A_B
+\equiv
+2^B r_2(v)
+\pmod{2^{B+L}}.
+```
+
+Since low entry gives $R=R^{<B}<2^B$, this locks the low address prefix to the
+suffix cylinder phase.  This is the algebraic "wrong phase" source: the suffix
+phase is not chosen by minimizing the Green lower envelope; it is chosen by the
+2-adic congruence above.
+
+### Balanced-Strip Version
+
+In the low-fluctuation case, compare the suffix to a balanced phase strip.  The
+strict mechanical skeleton is a useful reference but is too rigid as an exact
+model.  For a phase/intercept $\theta$, write the length-$L$ mechanical suffix
+as
+
+```math
+v_\theta(t)
+=
+\left\lceil (t+1)\alpha+\theta\right\rceil
+-
+\left\lceil t\alpha+\theta\right\rceil,
+\qquad 0\le t<L.
+```
+
+The idealized congruence becomes a condition on $\theta$:
+
+```math
+3^{s_B}R+A_B
+\equiv
+2^B r_2(v_\theta)
+\pmod{2^{B+L}}.
+```
+
+Meanwhile AB phase compatibility says $\theta$ lies in a small arc
+$\Theta_A(\delta)$ around the AB active-well phase.  The cleanest algebraic
+separation target is therefore:
+
+```math
+\theta\in\Theta_A(\delta)
 \quad\Longrightarrow\quad
-\Delta_w(t)=\mu_w(t)-\mu_A(t)
+3^{s_B}R+A_B
+\not\equiv
+2^B r_2(v_\theta)
+\pmod{2^{B+L}},
 ```
 
-has a negative phase near some active AB well, forcing Green loss.
+for every admissible low address $0<R<2^B$, except possibly for a finite row
+front.  Equivalently:
 
-### C. Quotient-Scale Mechanism
+```text
+AB-compatible balanced phases do not solve the suffix parity-cylinder
+congruence.
+```
 
-On a zero-address suffix,
+This is the most concrete algebraic form of wrong phase.
+
+The first phase-lock probe supports the phase separation but warns against
+over-reducing to exact mechanical suffixes.  For row $(233,147)$, cap $B=24$,
+and suffix $[24,201)$:
+
+| records | nearest mechanical Hamming q50/q90/top | AB suffix Hamming q50/q90/top | mechanical phase distance q50/q90/top | well-distance q50/q90/top |
+|---:|---:|---:|---:|---:|
+| `62` | `72/76/77` | `82.5/90/98` | `0.294/0.464/0.498` | `0.414/0.481/0.489` |
+
+Read:
+
+```text
+The forced suffixes are not literally close to a single finite mechanical word
+in Hamming distance.  But their nearest mechanical phase is far from the AB
+phase, and their active wells are far from the AB active wells.
+```
+
+So the proof target should be a balanced-strip phase separation, not an exact
+mechanical-word substitution.  The strip condition should be expressed through
+interval discrepancy / arc sigma, while the phase separation should be
+expressed through active-well displacement or an equivalent Green coordinate.
+
+Retesting with a discrepancy-strip center confirms this correction.  On the
+same row/cap, the suffix discrepancy-strip center has distance
+`0.239/0.453/0.494` from the AB suffix strip center, while active-well
+distance remains `0.414/0.481/0.489`.  Joined against the parity diagnostic,
+low arc-sigma subsets still show large active-well displacement:
+
+| arc-sigma gate | count | strip-center distance min/q50/top | well-distance min/q50/top | top floor |
+|---:|---:|---:|---:|---:|
+| `1.0` | `11` | `0.094/0.309/0.464` | `0.442/0.472/0.489` | `0.177` |
+| `1.2` | `27` | `0.041/0.247/0.491` | `0.193/0.451/0.489` | `0.177` |
+| `1.4` | `46` | `0.026/0.247/0.494` | `0.142/0.442/0.489` | `0.186` |
+
+The strip-center metric is directionally useful but not sufficient by itself:
+some low-fluctuation records can have modest strip-center distance while still
+having large active-well displacement and low floor.  The cleaner theorem
+coordinate is therefore active-well / Green phase, with discrepancy-strip
+center as a supporting algebraic proxy.
+
+### Active-Well Green Phase Mechanism
+
+The active wells are not just another diagnostic; they are the phase of the
+actual Green/lower-envelope profile.  For a word $w$, let
 
 ```math
+X_j(w)=\frac{\rho_j(w)}{D},
+\qquad
+W(w)=\operatorname*{arg\,min}_j X_j(w).
+```
+
+The AB word has active wells $W_A=W(A)$.  The Green defect against AB is the
+cyclic vector
+
+```math
+Z_j(w)=X_j(w)-X_j(A).
+```
+
+High floor and low Green loss should imply an active-well stability statement:
+
+```math
+F_A(w)\ge f,\qquad G_A(w)\le g
+\quad\Longrightarrow\quad
+d_{\text{well}}(w,A)\le\delta(f,g).
+```
+
+This is plausible because if the minimum of $X(w)$ occurs far from the AB
+wells, then either:
+
+1. $X(w)$ has a lower trough away from the AB trough, lowering $F_A(w)$; or
+2. the AB wells are no longer supported by the same lower-envelope profile,
+   creating Green loss.
+
+The forced itinerary should prove the opposite phase statement in the
+low-fluctuation regime:
+
+```math
+\ell_j=0\ (B\le j<n-C),\quad
+\max_{I\subset J}\frac{|\Delta(I)|}{\sqrt{|I|}}\le\sigma
+\quad\Longrightarrow\quad
+d_{\text{well}}(w,A)>\delta.
+```
+
+Together these two statements give the desired bridge:
+
+```text
+low fluctuation + forced integer itinerary
+  -> active wells far from AB
+  -> not high-floor / low-Green.
+```
+
+This is stronger and more intrinsic than strip-center distance.  The
+strip-center and mechanical-phase probes are useful because they explain where
+the active-well displacement comes from, but the asymptotic proof-facing
+quantity should be $d_{\text{well}}(w,A)$ or an equivalent Green-envelope
+stability condition.
+
+Direct testing shows the exact statement needs a damage alternative.  The
+implication
+
+```text
+low parity fluctuation -> active-well displacement
+```
+
+holds cleanly in the high-row $(233,147)$, $B=24$ sample for well-distance
+gates `0.1` and `0.2`, but it is too strong in smaller rows.  At $(89,56)$ and
+$(145,91)$ there are low-fluctuation records with small active-well distance;
+however those records already have floor/Green damage.  The robust tested
+statement is therefore:
+
+```text
+low parity fluctuation
+  -> active-well displacement
+     or floor/Green damage.
+```
+
+For example:
+
+| dataset | parity gate | well gate | low-parity count | counterexamples to active-well displacement | counterexamples to phase/floor/Green damage |
+|---|---:|---:|---:|---:|---:|
+| $(89,56)$, $B=20$ | `1.0` | `0.1` | `1428` | `295` | `0` |
+| $(145,91)$, $B=20$ | `1.2` | `0.1` | `113` | `15` | `0` |
+| $(233,147)$, $B=24$ | `1.2` | `0.1` | `27` | `0` | `0` |
+
+For the main proof path, keep the high-row statement simple:
+
+```text
+large-row low parity fluctuation
+  -> active-well displacement.
+```
+
+The floor/Green alternative is finite-front bookkeeping.  It explains why the
+same diagnostic does not look perfectly clean in small rows, but it should not
+be built into the asymptotic theorem unless higher-row probes force it.
+
+The algebraic forcing route becomes:
+
+1. The congruence
+
+   ```math
+   3^{s_B}R+A_B
+   \equiv
+   2^B r_2(v)
+   \pmod{2^{B+L}}
+   ```
+
+   selects a suffix parity-cylinder phase.
+2. In the low-fluctuation regime, this phase lives in a balanced discrepancy
+   corridor.
+3. The selected corridor phase drives the trough set $W(w)$ away from $W_A$.
+4. Active-well stability then converts this phase displacement into
+   $F_A(w)<f$ or $G_A(w)>g$.
+
+### Exact Shadow Identity
+
+There is a sharper algebraic bridge than phase language alone.  On a
+zero-address suffix, the real periodic coordinate $X_j$ and the integer
+quotient $q_j$ follow the same affine branch recurrence:
+
+```math
+X_{j+1}=C_{w_j}(X_j),
+\qquad
 q_{j+1}=C_{w_j}(q_j).
 ```
 
-AB-like schedules are near-neutral over long arcs.  A genuine integer orbit
-may not shadow such a balanced symbolic schedule without producing parity
-mismatches.  This would prove a finite shadowing obstruction.
-
-Target diagnostic:
+Therefore their difference evolves multiplicatively.  For $J=[B,B+L)$, write
 
 ```math
-\prod_{i\in I}\frac{1+2w_i}{2}
+S_t=\sum_{i=B}^{B+t-1}w_i,
+\qquad
+P_t=\frac{3^{S_t}}{2^t}.
 ```
 
-along long suffix arcs cannot stay compatible with both integer positivity and
-AB-like mass placement.
+Then for $0\le t\le L$,
 
-## Immediate Work Plan
+```math
+X_{B+t}
+=
+q_{B+t}+P_t(X_B-q_B).
+```
 
-1. Prove Lemma 1 cleanly in the parent proof document.
-2. Build a probe for Lemma 2 diagnostics:
-   - forced-zero suffix length;
-   - odd-count discrepancy over suffix arcs;
-   - reciprocal-prefix mass displacement;
-   - Green/lower-envelope loss.
-3. Test whether forced-zero suffix words lose floor through parity
-   fluctuation, prefix-mass displacement, quotient-scale behavior, or a
-   mixture.
-4. Once the dominant diagnostic is visible, attempt a deterministic
-   inequality.
+This is exact.  It makes the bridge more concrete:
+
+```text
+zero high address tail
+  -> real Green profile = integer itinerary + multiplicative discrepancy
+     shadow.
+```
+
+The shadow exponent is
+
+```math
+\log_2 P_t=S_t\log_2 3-t.
+```
+
+In a low-discrepancy suffix this exponent is controlled by the same balanced
+walk used in the parity-fluctuation condition.  Thus the low-fluctuation
+integer-itinerary phase should place Green troughs near minima of $P_t$,
+possibly corrected by minima of the positive integer orbit $q_{B+t}$.
+
+This gives a cleaner bridge target:
+
+```math
+\ell_j=0\ (j\in J),\quad
+\max_{I\subset J}\frac{|\Delta(I)|}{\sqrt{|I|}}\le\sigma
+\quad\Longrightarrow\quad
+W(w)\approx
+\operatorname*{arg\,min}_{0\le t\le L}
+\left(q_{B+t}+P_t(X_B-q_B)\right).
+```
+
+The active wells should therefore be governed by the suffix shadow phase, not
+by the AB lower-envelope phase.  The asymptotic displacement lemma can be
+rephrased as:
+
+```text
+inside the low-discrepancy strip, the shadow-minimum phase selected by the
+integer itinerary stays a fixed cyclic distance from the AB active-well phase.
+```
+
+This is the most promising algebraic form of the wrong-phase mechanism.
+
+`tools/probe_integer_itinerary_shadow_phase.py` tests this exact identity by
+comparing active wells to the minima of $P_t$, the minima of $q_{B+t}$, and the
+AB active wells.  On row $(233,147)$, cap $B=24$, suffix $[24,201)$:
+
+| records | active-to-shadow q50/q90/top | shadow-to-AB q50/q90/top | low-sigma active-to-shadow q50/q90/top | low-sigma shadow-to-AB q50/q90/top |
+|---:|---:|---:|---:|---:|
+| `62` | `0.000/0.202/0.227` | `0.444/0.489/0.494` | `0.000/0.133/0.227` | `0.459/0.489/0.494` |
+
+Read:
+
+```text
+The shadow minima are almost opposite the AB wells, while the forced-record
+active wells often sit on or near the shadow minima.  This is exactly the
+shape needed for a limiting phase-set separation.
+```
+
+The phase-position output sharpens this.  In the same row, the AB active well
+is at index `86`, phase `0.369`.  The low-sigma shadow minima have median phase
+about `0.828` and upper phase about `0.863`, so the dominant shadow phase is
+nearly opposite AB.
+
+There are a few shadow-near-AB exceptions, so the bare statement "every
+low-discrepancy forced suffix has shadow minima far from AB" is too strong.
+But those exceptions are already outside the dangerous cell.  In the
+low-sigma subset:
+
+| gate | records | shadow-near-AB records | top floor among shadow-near-AB |
+|---|---:|---:|---:|
+| no floor gate | `27` | `6` | `0.131` |
+| floor $\ge0.15$ | `11` | `0` | - |
+
+Thus the sharper proof-facing separation is conditional:
+
+```text
+forced integer itinerary
+  + low discrepancy
+  + still-dangerous AB floor/Green
+  -> shadow minima separated from AB wells.
+```
+
+The near-AB shadow exceptions should be routed through the floor/Green damage
+branch, not through the phase-separation branch.
+
+### Candidate Theorem: No Balanced Dangerous Forced Itinerary
+
+The clean theorem statement is not that every forced itinerary has wrong
+phase.  The clean statement is that no forced itinerary can remain both
+balanced and dangerous.
+
+Let $(n,u)$ be a near-neutral row, $A=A_{n,u}$ the AB word, and
+$J=[B,n-C)$.  For a rooted word $w$, define the suffix discrepancy
+
+```math
+\Delta(I)=\sum_{i\in I}(w_i-u/n),
+```
+
+and the shadow prefix exponents
+
+```math
+\Phi_t(w;J)=
+\sum_{i=B}^{B+t-1}w_i\log_2 3-t,
+\qquad 0\le t\le |J|.
+```
+
+Let the shadow minimum set be
+
+```math
+S_J(w)=
+\left\{B+t:\Phi_t(w;J)=\min_{0\le r\le |J|}\Phi_r(w;J)\right\}.
+```
+
+Let $W_A$ be the AB active-well set and $W(w)$ the active-well set of $w$.
+For cyclic index sets $U,V\subset\mathbb Z/n\mathbb Z$, write
+
+```math
+d(U,V)=\frac1n\min_{u\in U,\ v\in V}d_{\text{cyc}}(u,v).
+```
+
+The target exclusion theorem is:
+
+```math
+\ell_j=0\quad(j\in J),\qquad
+\max_{I\subset J,\ |I|\ge L_0}
+\frac{|\Delta(I)|}{\sqrt{|I|}}\le\sigma,\qquad
+F_A(w)\ge f,\qquad
+G_A(w)\le g
+\quad\Longrightarrow\quad
+\bot
+```
+
+for all sufficiently large rows in the chosen near-neutral family.
+
+The proposed proof factors through two phase lemmas.
+
+**Shadow separation.**  In the still-dangerous cell, the shadow minima are
+separated from AB wells:
+
+```math
+\ell_j=0\ (j\in J),\quad
+\max_{I\subset J,\ |I|\ge L_0}
+\frac{|\Delta(I)|}{\sqrt{|I|}}\le\sigma,\quad
+F_A(w)\ge f,\quad G_A(w)\le g
+\quad\Longrightarrow\quad
+d(S_J(w),W_A)\ge\eta.
+```
+
+**Shadow localization.**  In the same regime, active wells follow the shadow:
+
+```math
+\ell_j=0\ (j\in J),\quad
+\max_{I\subset J,\ |I|\ge L_0}
+\frac{|\Delta(I)|}{\sqrt{|I|}}\le\sigma,\quad
+F_A(w)\ge f,\quad G_A(w)\le g
+\quad\Longrightarrow\quad
+d(W(w),S_J(w))\le\eta/3.
+```
+
+These imply
+
+```math
+d(W(w),W_A)\ge 2\eta/3.
+```
+
+But AB stability gives the opposite bound in the dangerous cell:
+
+```math
+F_A(w)\ge f,\qquad G_A(w)\le g
+\quad\Longrightarrow\quad
+d(W(w),W_A)<2\eta/3.
+```
+
+This contradiction excludes the balanced forced-itinerary case.  The large
+fluctuation case is excluded separately by the AB balance / Green damage
+lemma, so the full Step 3.2 bridge becomes:
+
+```text
+forced integer itinerary
+  -> large discrepancy, hence floor/Green damage,
+     or low discrepancy, hence shadow-phase contradiction.
+```
+
+This is the current clean formulation.
+
+### Verification Plan
+
+The formulation now separates what can be certified symbolically from what
+still needs proof.
+
+**Symbolic certificate.**  The exact algebra is certifiable.  The script
+`tools/certify_integer_itinerary_shadow_identity.py` verifies:
+
+```text
+ell_j = 0  ->  q_{j+1} = C_{w_j}(q_j)
+C_b(X) - C_b(q) = ((1 + 2b) / 2) (X - q)
+X_{B+t} - q_{B+t} = (3^{S_t} / 2^t) (X_B - q_B)
+```
+
+This validates the shadow identity used by the proof path.  It does not prove
+phase separation.
+
+**Finite-row certificate.**  For a fixed row and cap, the existing exact
+enumeration gives a finite certificate:
+
+```text
+scan all starts 1 <= R < 2^B;
+keep starts with the target row;
+compute discrepancy, shadow minima, floor, Green loss, and active wells;
+verify that no record lies in the dangerous cell.
+```
+
+This is what `tools/probe_integer_itinerary_shadow_phase.py` and the diagnostic
+analyzers are doing for rows such as $(233,147)$.
+
+**Asymptotic proof obligation.**  The remaining hard step is not symbolic
+simplification; it is a limiting phase-set theorem:
+
+```text
+inside the low-discrepancy strip, any forced itinerary that still has high
+AB floor and low Green loss has shadow minima separated from AB wells.
+```
+
+Equivalently, the dangerous cell should have a row-uniform separation
+constant $\eta>0$.  This is the next object to test and then prove.
+
+The verification program is therefore:
+
+1. keep the symbolic certificate for the exact identities;
+2. run finite exact certificates on larger rows and several caps;
+3. fit only phase-set quantities, not generic floor bounds:
+   $d(S_J(w),W_A)$, $d(W(w),S_J(w))$, $F_A(w)$, and $G_A(w)$;
+4. attempt a deterministic inequality proving row-uniform separation in the
+   dangerous cell.
+
+The current finite-row evidence is:
+
+| row/cap | low-sigma gate | clean separation gate | result |
+|---|---:|---|---|
+| $(89,56)$, $B=20$ | `1.0` | none yet | finite-front edge survivor remains |
+| $(145,91)$, $B=20$ | `1.2` | none yet | transition row; top floor has Green loss `1.681` |
+| $(233,147)$, $B=22..25$ | `1.2` | floor $\ge0.15$, $\eta=0.15$ | no shadow-separation failures |
+| $(233,147)$, $B=22..25$ | `1.2` | floor $\ge0.15$, Green $\le2.5$ | no localization failures |
+| $(466,294)$, $B=24$ | `1.2` | all starts | no matched low-entry records |
+
+Thus the phase-set theorem should be tested as a row-asymptotic separation,
+not as a universal small-row statement.
+
+The cap sweep also calibrates the likely constants.  At $B=25$ there is a
+top-floor record with floor `0.191`, Green `2.386`, and shadow-to-AB distance
+`0.185`.  This means $\eta=0.25$ is too strong for a floor-only separation
+statement at this cap.  A more plausible row-uniform target is
+$\eta\approx0.15$ to `0.18`, with stronger localization in the lower-Green
+subcell.
+
+### Formal Proof Strategy
+
+The asymptotic proof should now be organized around the exact suffix affine
+decomposition, not around a generic phase analogy.
+
+On $J=[B,B+L)$ write
+
+```math
+Y_t=X_{B+t},
+\qquad
+Q_t=q_{B+t},
+\qquad
+P_t=\frac{3^{S_t}}{2^t}.
+```
+
+The certified identity gives
+
+```math
+Y_t=Q_t+(X_B-q_B)P_t.
+```
+
+But for proving trough location this is not the best decomposition, because
+$Q_t$ itself contains a $q_BP_t$ term.  Write $H_t$ for the affine offset of
+the suffix segment from $B$ to $B+t$.  Then
+
+```math
+Y_t=P_tX_B+H_t,
+\qquad
+Q_t=P_tq_B+H_t.
+```
+
+This is the correct localization coordinate.  For two suffix times $s,t$,
+
+```math
+Y_t-Y_s=X_B(P_t-P_s)+(H_t-H_s).
+```
+
+Thus active-well location can be forced by comparing the large positive scale
+$X_B(P_t-P_s)$ with the suffix-offset variation $H_t-H_s$.  The observed
+"shadow minima" are minima of $P_t$, which is consistent with $X_B>0$.
+
+The hard asymptotic bridge should be split into four deterministic lemmas.
+
+**1. Shadow dominance in the dangerous cell.**  If the forced suffix remains
+low-discrepancy and still has high floor / low Green, then for every $t$ away
+from the shadow minimum set $S_J(w)$,
+
+```math
+X_B\left(P_t-P_S\right)
+\gg
+\left|H_t-H_S\right|+\operatorname{edge}_n,
+```
+
+where $S\in S_J(w)$ and $\operatorname{edge}_n$ covers the part of the active
+well comparison outside the suffix window.  This implies
+
+```math
+d(W(w),S_J(w))\le\eta/3.
+```
+
+This is the formal version of active-well localization.  The probes suggest it
+is very strong in the low-Green subcell: active wells often sit exactly on
+shadow minima.
+
+The useful lower bound is not absolute separation from all non-minimal $t$.
+Near-ties in $P_t$ are allowed.  What is needed is a basin statement:
+
+```math
+Y_t\le Y_s+\varepsilon_n
+\quad\Longrightarrow\quad
+d(t,S_J(w))\le\eta n/3
+```
+
+for active-well scale $\varepsilon_n$ small compared with the AB/Green
+stability margin.
+
+This can be made exact.  Define the suffix offset range
+
+```math
+R_H=\max_{0\le t\le L}H_t-\min_{0\le t\le L}H_t,
+```
+
+and the shadow basin
+
+```math
+S_J^{(\varepsilon)}(w)=
+\left\{B+t:
+P_t\le \min_{0\le r\le L}P_r+\varepsilon
+\right\}.
+```
+
+Let
+
+```math
+\varepsilon_H=\frac{R_H+\operatorname{edge}_n}{X_B}.
+```
+
+Then any suffix active well lies in $S_J^{(\varepsilon_H)}(w)$.  Indeed, if
+$s$ minimizes $P_s$ and $t$ satisfies $P_t>P_s+\varepsilon_H$, then
+
+```math
+Y_t-Y_s
+=X_B(P_t-P_s)+(H_t-H_s)
+>
+X_B\varepsilon_H-R_H
+\ge \operatorname{edge}_n.
+```
+
+So $t$ cannot be a global active well unless the comparison with coordinates
+outside the suffix absorbs the edge margin.  This is the exact Lemma 1
+localization criterion:
+
+```text
+active wells are contained in a small thickening of the shadow-minimum set
+whenever (R_H + edge_n) / X_B is small.
+```
+
+The remaining asymptotic burden for Lemma 1 is therefore a scale estimate:
+
+```math
+\frac{R_H+\operatorname{edge}_n}{X_B}=o(1)
+```
+
+or at least small enough compared with the shadow phase gap defining
+$\eta/3$.  This is more precise than the earlier $Q_t$ versus $\Lambda P_t$
+formulation and has the correct sign: since $X_B>0$, troughs are pulled toward
+minima of $P_t$.
+
+The current $B=25$ diagnostic shows why the dangerous-cell hypothesis is
+needed.  Across all low-sigma forced records, $R_H/X_B$ is not uniformly
+small.  But in the low-sigma + floor $\ge0.15$ + Green $\le2.5$ cell:
+
+```text
+log2(R_H/X_B) min/q50/top = -9.080/-7.667/-6.572
+active-to-shadow-basin min/q50/top = 0.000/0.000/0.000
+```
+
+Thus the plausible Lemma 1 statement is:
+
+```text
+forced low-discrepancy dangerous cell
+  -> R_H/X_B is sufficiently small
+  -> active wells localize in the shadow basin.
+```
+
+It is not a statement about every low-discrepancy forced record.
+
+**2. AB stability.**  This lemma needs the right Green coordinate and the
+right scale.  A scalar floor loss is not enough to locate active wells.  Define
+the centered AB envelope gap away from wells by
+
+```math
+\Gamma_A(\delta)=
+\min_{d_{\text{cyc}}(j,W_A)\ge\delta n}
+\left(X_j(A)-m_A\right),
+\qquad
+m_A=\min_j X_j(A).
+```
+
+The theorem-capable Green defect is the centered negative envelope defect
+
+```math
+G_A^-(w)=
+\frac1{m_A}
+\max_j
+\left[
+\left(X_j(A)-m_A\right)
+-
+\left(X_j(w)-m(w)\right)
+\right]_+.
+```
+
+Then the deterministic stability statement is immediate:
+
+```math
+G_A^-(w)<\Gamma_A(\delta)/m_A
+\quad\Longrightarrow\quad
+d(W(w),W_A)<\delta.
+```
+
+Proof: if $k\in W(w)$ and $d_{\text{cyc}}(k,W_A)\ge\delta n$, then
+$X_k(w)-m(w)=0$ and $X_k(A)-m_A\ge\Gamma_A(\delta)$, forcing
+$G_A^-(w)\ge\Gamma_A(\delta)/m_A$.  Thus $k$ cannot be far from $W_A$.
+
+The asymptotic gap is not fixed-size.  Computation on near-neutral primitive
+AB rows shows
+
+```math
+\Gamma_A(\delta)/m_A\asymp c_\delta/n.
+```
+
+For example at $\delta=0.10$, tested rows have $n\Gamma_A(\delta)/m_A$ of
+order `1`, while $\Gamma_A(\delta)/m_A$ itself decreases like `1/n`.  Thus AB
+stability is a scaled statement:
+
+```math
+G_A^-(w)<c_\delta/n
+\quad\Longrightarrow\quad
+d(W(w),W_A)<\delta.
+```
+
+The current scalar `green_floor_loss_bits` is useful empirically, but the proof
+needs this centered envelope-defect version, scaled at the AB gap, or an
+equivalent $\varepsilon$-active-well formulation.  This is a significant
+correction: fixed Green thresholds can exclude many empirical records, but
+they do not by themselves prove asymptotic active-well stability.
+
+In theorem-facing form, the dangerous cell should therefore use a scaled
+centered condition such as
+
+```math
+G_A^-(w)\le c/n
+```
+
+or an equivalent $\varepsilon$-active-well stability hypothesis.  Fixed
+empirical gates like Green $\le2.5$ remain useful probes, not final asymptotic
+stability assumptions.
+
+This is the precise way the existing AB $C/n$ work should enter Step 3.2.
+The H2 proof and the AB Green floor-loss program already develop the reusable
+objects:
+
+- the cyclic AB Green kernel;
+- active comparison coordinates;
+- AB-well slack;
+- Green-energy minus slack debit;
+- the row-scaled fact that the sharp AB-local margin is order $1/n$.
+
+For the present bridge, however, the theorem coordinate should be narrower
+than the full H2 generic perturbation language.  We do not need to classify
+all fixed Hamming shells around AB.  We need the centered profile-stability
+consequence:
+
+```text
+small centered negative AB envelope defect at the natural 1/n scale
+  -> active wells cannot move a fixed cyclic distance from AB.
+```
+
+Thus the import from the AB minimax notes is the $C/n$ active-well stability
+scale and the Green/slack coordinate system, not H2 distance itself.  H2/H4
+remain audit families and local model problems; the Step 3 proof should be
+phrased in the coordinates $X_j(w)$, $m(w)$, $W(w)$, $G_A^-(w)$, and the
+suffix shadow variables $P_t,H_t,X_B$.
+
+**3. Shadow/AB separation under forced low entry.**  In the same low
+discrepancy and still-dangerous cell, the shadow minima cannot lie near AB:
+
+```math
+d(S_J(w),W_A)\ge\eta.
+```
+
+This is the arithmetic phase-set lemma.  Its input is the prefix/suffix lock
+
+```math
+3^{s_B}R+A_B
+\equiv
+2^B r_2(w_J)
+\pmod{2^{B+|J|}},
+\qquad 0<R<2^B,
+```
+
+together with the balanced-strip bound.  The desired conclusion is not that
+every forced suffix has separated shadow minima; only those that still satisfy
+the dangerous floor/Green gates must be separated.  Shadow-near-AB solutions
+are allowed, but must be shown to have Green loss or floor loss.
+
+**4. Fluctuation damage.**  This should not be stated too broadly.  A
+$\sqrt{|I|}$ discrepancy excursion alone is probably too weak to force fixed
+floor/Green damage.  Small $O(\sqrt n)$ perturbations of AB can leave a
+fixed-width strip while plausibly causing only $O(n^{-1/2})$ damage.
+
+The viable statement is conditional on the forced-itinerary structure:
+
+```math
+\ell_j=0\ (j\in J),\qquad
+\max_{I\subset J,\ |I|\ge L_0}
+\frac{|\Delta(I)|}{\sqrt{|I|}}>\sigma
+\quad\Longrightarrow\quad
+F_A(w)<f\ \text{or}\ G_A^-(w)>c/n.
+```
+
+Equivalently, the fluctuation branch must use the same integer-itinerary
+constraints as the phase branch, or else it should be weakened to a
+quantitative damage bound whose right side may vanish with $n$.  The likely
+proof route is a Green-kernel / transport-energy inequality converting a large
+primitive discrepancy excursion, together with the forced suffix recurrence,
+into lower-envelope damage.
+
+With these corrections, the final contradiction is:
+
+```text
+low discrepancy + dangerous
+  -> shadow localization and shadow/AB separation
+  -> active wells far from AB
+  -> contradict centered AB stability.
+
+large discrepancy + forced itinerary
+  -> floor/Green damage by a separate Green-kernel argument.
+```
+
+The most likely first lemma to prove is **shadow dominance**, because it is
+closest to the exact identity.  The arithmetic lemma, **shadow/AB separation**,
+is the deepest piece: it must convert the 2-adic prefix/suffix lock plus
+balanced-strip control into a row-uniform phase exclusion.
+
+### Asymptotic Formulation
+
+The proof-facing statement should be asymptotic and high-row only.  The small
+rows are useful for tuning constants, but they should be treated as a finite
+front rather than as part of the structural theorem.
+
+Fix a near-neutral row sequence $(n,u)$ with $n\to\infty$ and
+$u/n\to\alpha$ in the cycle-relevant range.  Let $A=A_{n,u}$ be the uniform AB
+word.  Choose a low-entry cap $B=B(n)$ and a high-tail deficit $C=C(n)$ with
+
+```math
+B=o(n),\qquad C=o(n),
+```
+
+or, in the first version, with $B$ and $C$ fixed after the finite-front
+calibration.  Let
+
+```math
+J=[B,n-C).
+```
+
+The clean asymptotic bridge for the still-dangerous cell is:
+
+```math
+\ell_j=0\quad(j\in J),\qquad
+\max_{I\subset J,\ |I|\ge L_0}
+\frac{|\Delta(I)|}{\sqrt{|I|}}\le\sigma,\qquad
+F_A(w)\ge f,\qquad G_A^-(w)\le c/n
+\quad\Longrightarrow\quad
+d_{\text{well}}(w,A)\ge\delta
+```
+
+for some constants $\sigma,L_0,\delta>0$ independent of $n$ on the tested
+row family.  In words:
+
+```text
+large-row low parity fluctuation
+  + long forced integer itinerary
+  + still-dangerous floor/Green profile
+  -> active-well displacement away from AB.
+```
+
+This is the simple high-row theorem for the only records that matter to the
+entry barrier.  It does not need to describe every forced record.  Forced
+records whose shadow phase is near AB but whose floor/Green profile is already
+damaged go through the complementary damage branch.
+
+The bridge becomes useful through a separate stability lemma:
+
+```math
+F_A(w)\ge f,\qquad G_A^-(w)\le C_\delta/n
+\quad\Longrightarrow\quad
+d_{\text{well}}(w,A)<\delta.
+```
+
+Together, the two statements exclude the balanced forced-itinerary case from
+the dangerous high-floor / low-Green cell.
+
+The complementary fluctuation case should be handled by an AB balance lemma:
+
+```math
+\max_{I\subset J,\ |I|\ge L_0}
+\frac{|\Delta(I)|}{\sqrt{|I|}}>\sigma
+\quad\Longrightarrow\quad
+F_A(w)<f\ \text{or}\ G_A^-(w)>c/n.
+```
+
+This gives the desired asymptotic dichotomy:
+
+```text
+forced integer itinerary
+  -> either large parity fluctuation, hence AB balance damage,
+     or low fluctuation, hence wrong active-well phase.
+```
+
+So the Step 3.2 path is plausible if the following three lemmas can be proved:
+
+1. **AB stability.**  High floor and low Green loss keep active wells near the
+   AB active wells.
+2. **Fluctuation damage.**  Large suffix discrepancy damages AB floor or Green
+   loss.
+3. **Balanced forced-itinerary displacement.**  In large rows, a long
+   zero-address integer itinerary with low suffix fluctuation has active wells
+   bounded away from the AB wells.
+
+The hard new mathematics is item 3.  The algebraic content of item 3 is now
+best understood through the shadow identity plus the prefix/suffix congruence
+
+```math
+3^{s_B}R+A_B
+\equiv
+2^B r_2(w_J)
+\pmod{2^{B+|J|}},
+\qquad 0<R<2^B,
+```
+
+combined with the balanced-strip restriction.  A possible proof route is to
+show that, inside a bounded discrepancy strip, solutions of this congruence
+which also retain high floor / low Green must have shadow-minimum phase
+separated from the AB active-well phase.
+
+### How The Proof Could Split
+
+The candidate proof can now be organized as:
+
+1. **Fluctuation case.**  If the suffix discrepancy walk leaves the
+   $\sigma\sqrt{|I|}$ strip, use an AB Green-balance argument to force
+   $F_A(w)<f$ or $G_A^-(w)>c/n$.  This should be a coordinate-level Green
+   estimate, not a generic H2-shell argument.
+2. **Scale-transfer reduction.**  If the suffix stays in the strip and remains
+   in the dangerous cell, use the exact affine suffix decomposition
+
+   ```math
+   X_{B+t}=P_tX_B+H_t
+   ```
+
+   together with the dangerous-cell lower scale for $X_B$ to prove
+
+   ```math
+   \frac{R_H+\operatorname{edge}_n}{X_B}
+   \quad\text{is small.}
+   ```
+
+   This localizes active wells in a small thickening of the shadow-minimum
+   basin.
+3. **Shadow phase separation.**  Show that balanced-strip forced itineraries
+   in the still-dangerous cell have shadow minima separated from AB wells.  The
+   arithmetic input is the parity-cylinder lock
+
+   ```math
+   3^{s_B}R+A_B
+   \equiv
+   2^B r_2(v_\theta)
+   \pmod{2^{B+L}}.
+   ```
+
+4. **Centered AB stability.**  Use the AB $C/n$ scale:
+
+   ```math
+   G_A^-(w)<\Gamma_A(\delta)/m_A\asymp C_\delta/n
+   \quad\Longrightarrow\quad
+   d(W(w),W_A)<\delta.
+   ```
+
+5. **Conclusion.**  Any forced integer-itinerary suffix either fluctuates
+   enough to damage AB balance, or it is balanced with a non-AB shadow phase.
+   In the second case, scale transfer localizes $W(w)$ near that shadow phase,
+   while centered AB stability forces $W(w)$ near AB.  The separated phase
+   sets give the contradiction.
+
+The candidate asymptotic lemma becomes:
+
+```math
+\ell_j=0\ (B\le j<n-C),\quad
+\max_{I\subset J}\frac{|\Delta(I)|}{\sqrt{|I|}}\le\sigma
+\quad\Longrightarrow\quad
+d_{\text{well}}(w,A)>\delta
+\quad\text{or}\quad
+F_A(w)<f
+\quad\text{or}\quad
+G_A^-(w)>c/n.
+```
+
+In words: if the forced suffix does not pay through large parity fluctuation,
+then it pays through wrong phase or through centered AB-envelope damage at the
+natural row scale.
+
+### Phase Data
+
+`tools/probe_integer_itinerary_diagnostics.py` now records
+`green_well_distance_fraction`, the normalized distance from the word's active
+wells to the AB active wells.  Rerunning row $(233,147)$ at cap $B=24$ gives:
+
+| starts | matched | floor top | Green well-distance q50/q90/top | top-floor well distance | top-danger well distance |
+|---:|---:|---:|---:|---:|---:|
+| `16,777,215` | `62` | `0.186` | `0.414/0.481/0.489` | `0.433` | `0.481` |
+
+So the high-row forced-suffix records are not only low-floor/high-Green; their
+active wells are roughly half a cycle away from the AB active wells.  The
+phase-gated analyzer found no counterexamples to:
+
+```text
+low parity fluctuation -> phase/floor/Green damage.
+```
+
+This supports the algebraic read that the zero-address integer itinerary
+selects the wrong balanced phase asymptotically.
+
+## Current Work Plan
+
+The older broad diagnostic plan has been superseded by the exact affine suffix
+identity and the $C/n$ AB-stability correction.  The active sequence is now:
+
+1. **Parent lemma cleanup.**  Promote the zero-address / integer-itinerary
+   equivalence and the certified affine identities to the proof-sequence
+   document.
+2. **Offset-range bound.**  Record the deterministic estimate
+
+   ```math
+   R_H\le \frac{L}{3}2^{|\beta|L+2(\log_2 3)D_L}
+   ```
+
+   for a suffix discrepancy strip of width $D_L$.
+3. **Scale-transfer lemma.**  Prove or falsify that the dangerous cell supplies
+   enough coordinate scale:
+
+   ```math
+   F_A(w)\ge f,\qquad G_A^-(w)\le c/n
+   \quad\Longrightarrow\quad
+   X_B \gg R_H+\operatorname{edge}_n.
+   ```
+
+   This is the present spike point.
+4. **Direct centered-envelope damage.**  Test and then prove, if it survives,
+   the stronger statement
+
+   ```math
+   \ell_j=0\ (B\le j<n-C)
+   \quad\Longrightarrow\quad
+   G_A^-(w)\gg 1/n.
+   ```
+
+   The centered probes now show no forced low-entry records near the
+   $G_A^-=O(1/n)$ AB-stability cell at row $(233,147)$ through cap $B=25$.
+   This may bypass the need to prove scale transfer inside a populated
+   dangerous cell.
+5. **Shadow phase-set separation.**  Prove or falsify that, in the
+   low-discrepancy strip and dangerous cell, the minima of $P_t$ are separated
+   from the AB active wells by a fixed cyclic distance.
+6. **Centered AB stability and fluctuation damage.**  Use the existing AB
+   Green/slack machinery only at the needed coordinate level: $G_A^-=O(1/n)$
+   for active-well stability, plus a separate forced-itinerary fluctuation
+   damage lemma.
+
+The present spike is now item 4, with item 3 retained as the fallback
+localization mechanism.  If direct centered-envelope damage is true, the
+contradiction is simpler:
+
+```text
+forced integer itinerary
+  -> centered AB envelope damage
+  -> cannot satisfy AB stability at the C/n scale.
+```
+
+Item 5 remains the deep arithmetic phase-set lemma and is still valuable if
+direct centered damage needs a near-trough-in-wrong-phase proof.
 
 ## Current Read
 
 The route is mathematically real but still open.  The elegance is that
-low-entry has become a deterministic suffix-itinerary condition, while
-AB-like floor geometry is a deterministic lower-envelope condition.  The
-remaining problem is to prove that these two deterministic structures cannot
-coexist for a long suffix.
+low-entry has become a deterministic suffix-itinerary condition, and on that
+suffix the Green profile has the affine form $X_{B+t}=P_tX_B+H_t$.  The
+remaining proof has a newly sharper first target: prove direct centered
+AB-envelope damage from the forced integer-itinerary condition.  If that
+stronger route fails, the fallback is to transfer dangerous-cell floor/Green
+information into the scale inequality $X_B\gg R_H+\operatorname{edge}_n$ and
+then prove that the shadow phase selected by a low-discrepancy forced
+itinerary is asymptotically separated from the AB lower-envelope phase.
