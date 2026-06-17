@@ -29,8 +29,10 @@ Files currently at root pending cleanup/move (intended for `integer-supply/`,
 `step3-algebraic-literature-scan.md`,
 `step3-closure-cocycle-proof-sequence.md`,
 `step3-closure-cocycle-probe-log.md`,
-`step3-scale-transfer-working-log.md`,
+`step3-centered-envelope-working-log.md`,
+`integer-admissibility-proof-outline.md`,
 `step3-integer-itinerary-ab-mismatch-spike.md`,
+`integer-admissibility-program-status-2026-06-17.md`,
 `ab-green-floor-loss-program.md`, `theoretical-overview-map.md`.
 
 ## Cycle Program
@@ -143,7 +145,13 @@ Files currently at root pending cleanup/move (intended for `integer-supply/`,
   bridge inside Step 3: proving that a long high suffix that is an integer
   itinerary of the triangular quotient is incompatible with AB-like
   lower-envelope geometry.
-- `step3-scale-transfer-working-log.md` is the fresh append-style log for the
+- `integer-admissibility-program-status-2026-06-17.md` is a dated high-level
+  orientation report for the integer cycle admissibility bound program:
+  current proof shape, evidence, debt, challenges, and recommended next work.
+- `integer-admissibility-proof-outline.md` is the theorem-facing lemma ledger
+  for the current integer admissibility route.  It records the proof chain,
+  lemma statuses, and the shifted-hull Step 4 target.
+- `step3-centered-envelope-working-log.md` is the fresh append-style log for the
   current Step 3.2 centered-envelope phase.  It tracks the proof and probe
   work around $X_{B+t}=P_tX_B+H_t$, direct centered damage
   $G_A^-(w)\gg1/n$, the high-AB-ridge / low-word-height witness condition,

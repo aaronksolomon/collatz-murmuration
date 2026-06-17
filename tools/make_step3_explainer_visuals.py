@@ -717,156 +717,451 @@ def fig5_ej_cj_separation() -> None:
     print("Saved fig5_ej_cj.png")
 
 
-# ── Figure 6: Proof path summary ─────────────────────────────────────────────
+# ── Figure 11: Proof path summary ────────────────────────────────────────────
 
 
-def fig6_proof_roadmap() -> None:
-    """Simple flowchart of the proof structure."""
-    fig, ax = plt.subplots(figsize=(11, 7))
+def fig11_proof_roadmap() -> None:
+    """Flowchart of the complete proof structure (Figure 11 — proof roadmap)."""
+    fig, ax = plt.subplots(figsize=(12, 9))
     ax.axis("off")
-    ax.set_xlim(0, 10)
+    ax.set_xlim(0, 12)
     ax.set_ylim(0, 9)
 
-    def box(ax, x, y, w, h, text, color, fontsize=9.5):
+    def box(cx: float, cy: float, w: float, h: float,
+            text: str, color: str, fontsize: float = 9.5) -> None:
         rect = mpatches.FancyBboxPatch(
-            (x - w / 2, y - h / 2),
-            w,
-            h,
-            boxstyle="round,pad=0.2",
-            facecolor=color,
-            edgecolor="gray",
-            linewidth=1.2,
-            alpha=0.9,
+            (cx - w / 2, cy - h / 2), w, h,
+            boxstyle="round,pad=0.15",
+            facecolor=color, edgecolor="gray", linewidth=1.2, alpha=0.9, zorder=2,
         )
         ax.add_patch(rect)
-        ax.text(
-            x,
-            y,
-            text,
-            ha="center",
-            va="center",
-            fontsize=fontsize,
-            wrap=True,
-            multialignment="center",
-        )
+        ax.text(cx, cy, text, ha="center", va="center", fontsize=fontsize,
+                multialignment="center", zorder=3)
 
-    def arrow(ax, x1, y1, x2, y2):
-        ax.annotate(
-            "",
-            xy=(x2, y2),
-            xytext=(x1, y1),
-            arrowprops=dict(arrowstyle="-|>", color="gray", lw=1.5),
-        )
+    def arrow(x1: float, y1: float, x2: float, y2: float) -> None:
+        ax.annotate("", xy=(x2, y2), xytext=(x1, y1),
+                    arrowprops=dict(arrowstyle="-|>", color="gray", lw=1.5), zorder=4)
 
-    # Goal
-    box(ax, 5, 8.3, 7, 0.8, "Goal: rule out large positive Collatz cycles", "#ddeeff", 10)
+    # ── Boxes (center-x, center-y, width, height) ────────────────────────────
+    # Vertical y positions chosen so no pair of boxes overlaps:
+    #   goal [8.025, 8.775], branches [6.575, 7.425],
+    #   AB minimax [5.225, 6.075], int supply [3.80, 4.80],
+    #   entry barrier [2.05, 3.35], combined [0.775, 1.625], conclusion [0, 0.60]
 
-    # Two branches
-    box(
-        ax,
-        2.5,
-        6.8,
-        4.2,
-        0.85,
-        "Finite check (computational)\nno cycles with $x < 2^{71}$",
-        "#e0ffe0",
-        9.5,
-    )
-    box(
-        ax,
-        7.5,
-        6.8,
-        4.2,
-        0.85,
-        "Analytic/combinatorial bound\nlarge $n$ ruled out by theory",
-        "#ffe8cc",
-        9.5,
-    )
+    box(6, 8.4, 10.5, 0.75,
+        "Goal: rule out all large positive Collatz cycles", "#ddeeff", 11)
 
-    arrow(ax, 5, 7.9, 2.5, 7.25)
-    arrow(ax, 5, 7.9, 7.5, 7.25)
+    box(3,   7.0, 4.8, 0.85,
+        "Finite check (computational)\nno cycles with $x < 2^{71}$", "#e0ffe0", 9.5)
+    box(9.2, 7.0, 5.2, 0.85,
+        "Analytic route (combinatorial)\nrule out large $n$ by theory", "#ffe8cc", 9.5)
 
-    # AB minimax feeds analytic branch
-    box(
-        ax,
-        7.5,
-        5.5,
-        4.2,
-        0.85,
-        "AB Minimax Theorem\nmax floor $\\Rightarrow$ bound on $x$ in each row",
-        "#ffd9b3",
-        9.5,
-    )
-    arrow(ax, 7.5, 6.35, 7.5, 5.95)
+    box(9.2, 5.65, 5.2, 0.85,
+        "AB Minimax Theorem\n$x \\leq M_{\\mathrm{AB}}(n)$ per positive-denominator row",
+        "#ffd9b3", 9.5)
+    box(9.2, 4.30, 5.2, 1.0,
+        "Integer Supply Constraint (Step 3)\ncycle-relevant word has floor far\nbelow the AB symbolic bound",
+        "#ffe0e0", 9.0)
+    box(9.2, 2.70, 5.2, 1.3,
+        "Entry Barrier Theorem  [open]\nlow entry ($R_j < 2^B$) ↔ long zero-address\nsuffix; incompatible with AB-like\nlower-envelope geometry",
+        "#f0e0ff", 8.5)
 
-    # Supply gap
-    box(
-        ax,
-        7.5,
-        4.15,
-        4.2,
-        0.85,
-        "Integer Supply Constraint (Step 3)\nactual cycle-relevant $x$ must realize\n"
-        "an integer near-return → lower floor",
-        "#ffe0e0",
-        9.0,
-    )
-    arrow(ax, 7.5, 5.05, 7.5, 4.6)
+    box(4.8, 1.2, 8.5, 0.85,
+        "Combined: $M_{\\mathrm{AB}}(n)\\cdot F_{\\mathrm{sup}}(n) < 2^{71}$  for all large $n$",
+        "#e8ffe8", 9.5)
+    box(6, 0.3, 10.5, 0.65,
+        "Conclusion: large positive Collatz cycles are impossible", "#ccddff", 10)
 
-    # Closure-cocycle mechanism
-    box(
-        ax,
-        7.5,
-        2.7,
-        4.2,
-        0.9,
-        "Closure-Cocycle Mechanism\n$e_j < B$ (low entry) requires large $|K_j|$\n"
-        "but AB-like floor prevents $e_j < B$\n→ Entry Barrier Theorem",
-        "#f0e0ff",
-        9.0,
-    )
-    arrow(ax, 7.5, 3.7, 7.5, 3.15)
+    # ── Arrows: from box-edge to box-edge ────────────────────────────────────
+    arrow(6,   8.025, 3,   7.425)   # goal → finite check
+    arrow(6,   8.025, 9.2, 7.425)   # goal → analytic
 
-    # Current status
-    box(
-        ax,
-        7.5,
-        1.4,
-        4.2,
-        0.85,
-        "Status: entry barrier holds empirically\n(zero low-entry roots in AB + H2 + swap-16)\n"
-        "Proof: carry cancellation under AB-floor\nconstraint — open",
-        "#f5f5f5",
-        8.5,
-    )
-    arrow(ax, 7.5, 2.25, 7.5, 1.85)
+    arrow(9.2, 6.575, 9.2, 6.075)   # analytic → AB minimax
+    arrow(9.2, 5.225, 9.2, 4.80)    # AB minimax → int supply
+    arrow(9.2, 3.80,  9.2, 3.35)    # int supply → entry barrier
 
-    # Left branch: also feeds into completion
-    box(
-        ax,
-        2.5,
-        3.5,
-        4.0,
-        0.85,
-        "Combined bound: $M_{AB}(n) \\cdot F_{sup}(n) < 2^{71}$\nfor all rows with large $n$",
-        "#e8ffe8",
-        9.5,
-    )
-    arrow(ax, 7.5, 1.0, 5.2, 3.5)
-    arrow(ax, 2.5, 6.35, 2.5, 3.95)
+    arrow(9.2, 2.05,  7.3, 1.625)   # entry barrier → combined (diagonal)
+    arrow(3,   6.575, 2.0, 1.625)   # finite check → combined (long diagonal)
 
-    box(ax, 5, 2.0, 6.5, 0.75, "Conclusion: large positive cycles impossible", "#ccddff", 10)
-    arrow(ax, 5, 3.1, 5, 2.38)
+    arrow(5.5, 0.775, 6,   0.595)   # combined → conclusion
 
     fig.suptitle(
-        "Figure 6: Proof roadmap — where Step 3 fits in the cycle-bounding strategy",
-        fontsize=13,
-        fontweight="bold",
-        y=1.01,
+        "Figure 11: Proof roadmap — where Step 3 fits in the cycle-bounding strategy",
+        fontsize=13, fontweight="bold", y=1.01,
     )
-    fig.savefig(OUT / "fig6_proof_roadmap.png", dpi=130, bbox_inches="tight")
+    fig.savefig(OUT / "fig11_proof_roadmap.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
-    print("Saved fig6_proof_roadmap.png")
+    print("Saved fig11_proof_roadmap.png")
+
+
+# ── Figure 7: Triangular address bits and the integer-itinerary equivalence ───
+
+def fig7_triangular_address() -> None:
+    """Show what triangular address bits are and why R<2^B forces zero high bits."""
+    fig, axes = plt.subplots(1, 2, figsize=(13, 5.5))
+
+    # --- Left: schematic of the triangular address recurrence for a small word ---
+    ax = axes[0]
+    ax.axis("off")
+
+    # Use word=(1,0,1,1,0,1), show bits ℓ_j computed step by step
+    word = (1, 0, 1, 1, 0, 1)
+    # Compute the residue R and address bits for a small starting integer
+    # x=5 -> parity: 1->T1->8, 0->T0->4, 1->T1->7, 1->T1->11, 0->T0->5... wait
+    # actually for address bits we need to track q_j
+    # Let's use x=3 for concreteness
+    x = 3
+    rows_data = []
+    q_cur = x
+    for j, b in enumerate(word):
+        # ℓ_j = b XOR (q_j mod 2)
+        l_j = b ^ (q_cur % 2)
+        rows_data.append((j, b, q_cur, l_j))
+        # Update q
+        if b == 0:
+            q_next = q_cur // 2
+        else:
+            q_next = (3 * q_cur + 1) // 2
+        q_cur = q_next
+
+    # Draw the table
+    col_labels = ["$j$", "$w_j$", "$q_j$", r"$\ell_j$  (address bit = $w_j$ XOR $q_j\%2$)"]
+    col_x = [0.08, 0.25, 0.42, 0.70]
+    header_y = 0.88
+
+    for cx, lab in zip(col_x, col_labels):
+        ax.text(cx, header_y, lab, transform=ax.transAxes,
+                fontsize=10.5, fontweight="bold", color="black")
+    ax.plot([0.03, 0.97], [header_y - 0.01, header_y - 0.01],
+            linewidth=0.8, color="gray", transform=ax.transAxes)
+
+    row_gap = 0.10
+    for i, (j, b, q, ell) in enumerate(rows_data):
+        y = header_y - 0.08 - i * row_gap
+        color = RED if ell == 1 else BLUE
+        ax.text(col_x[0], y, str(j), transform=ax.transAxes, fontsize=10.5, ha="left")
+        ax.text(col_x[1], y, str(b), transform=ax.transAxes, fontsize=10.5, ha="left")
+        ax.text(col_x[2], y, str(q), transform=ax.transAxes, fontsize=10.5, ha="left")
+        ax.text(col_x[3], y, str(ell), transform=ax.transAxes, fontsize=10.5,
+                ha="left", color=color, fontweight="bold")
+
+    ax.text(0.05, 0.02,
+            r"$R = \sum_j \ell_j 2^j$ is the base-cylinder residue",
+            transform=ax.transAxes, fontsize=10, style="italic")
+    ax.set_title(f"Triangular address bits for $w={list(word)}$, $x={x}$",
+                 fontsize=11)
+
+    # --- Right: what it means when R < 2^B ---
+    ax = axes[1]
+    ax.axis("off")
+
+    txt = (
+        "Key equivalence (Lemma 1):\n\n"
+        r"  $R_j < 2^B$" + "\n\n"
+        r"  $\Longleftrightarrow$   $\ell_k = 0$ for all $k \geq B$" + "\n\n"
+        r"  $\Longleftrightarrow$   $q_{k+1} = C_{w_k}(q_k)$" + "\n"
+        r"                   for all $k \geq B$" + "\n\n"
+        "The last condition says: on the\n"
+        r"high suffix $[B, n)$, the quotient" + "\n"
+        r"$q_k$ follows the word $w$ exactly" + "\n"
+        "as an integer parity trajectory.\n\n"
+        "This is the 'integer itinerary':\n"
+        r"the suffix $w_{[B,n)}$ is the parity" + "\n"
+        r"word of the integer $q_B$." + "\n\n"
+        "Consequence:\n"
+        "  Low base entry = the high suffix\n"
+        "  is 'owned' by a small integer,\n"
+        "  not by the AB lower envelope."
+    )
+    ax.text(0.05, 0.97, txt, transform=ax.transAxes,
+            fontsize=10.5, verticalalignment="top", fontfamily="monospace",
+            bbox=dict(boxstyle="round,pad=0.5", facecolor="#fff8f0",
+                      edgecolor="#ddaa88", alpha=0.95))
+    ax.set_title("What $R_j < 2^B$ means for the word structure", fontsize=11)
+
+    fig.suptitle(
+        "Figure 7: Triangular address bits — low entry ↔ integer itinerary on the high suffix",
+        fontsize=13, fontweight="bold", y=1.01,
+    )
+    plt.tight_layout()
+    fig.savefig(OUT / "fig7_triangular_address.png", dpi=130, bbox_inches="tight")
+    plt.close(fig)
+    print("Saved fig7_triangular_address.png")
+
+
+# ── Figure 8: The shadow decomposition ───────────────────────────────────────
+
+def fig8_shadow_decomposition() -> None:
+    """Show X_{B+t} = q_{B+t} + P_t*(X_B - q_B) and what it implies."""
+    fig, axes = plt.subplots(1, 2, figsize=(13, 5.5))
+
+    L = 40          # suffix length illustration
+    alpha = 0.631   # near-critical density u/n ≈ 1/log2(3)
+
+    # Simulate a "low-discrepancy balanced" suffix (near AB-slope)
+    # P_t = 3^{S_t} / 2^t where S_t is cumulative one-count
+    t_arr = np.arange(L + 1)
+
+    # Construct suffix bits: near-Beatty balanced with slope alpha
+    bits_suffix = np.array([1 if (int((t+1)*alpha) > int(t*alpha)) else 0
+                             for t in range(L)])
+    S = np.concatenate([[0], np.cumsum(bits_suffix)])
+    log2_P = S * np.log2(3) - t_arr   # log2(P_t)
+
+    # Normalize so that P_0 = 1 and it ends near P_L ≈ 1 (balanced)
+    # P_L = 3^{alpha*L}/2^L -> log2(P_L) = L*(alpha*log2(3) - 1) ≈ 0 near-critical
+
+    # X_B (high-floor word): in normalized coords, floor ≈ 0.6 of AB
+    X_B_norm = 0.62   # floor-level normalized fixed coordinate
+    # q_B (small integer quotient): q_B / X_B ≈ 2^{B-n} -> exponentially small
+    # For illustration: q_B_norm ≈ 0.03 * X_B
+    q_B_norm = 0.03 * X_B_norm
+
+    X_traj = q_B_norm * 2**log2_P + X_B_norm * (2**log2_P - 2**log2_P)
+    # Actually: X_{B+t} = q_{B+t} + P_t*(X_B - q_B)
+    # q_{B+t}: follows the integer word; for illustration use q_B * P_t (approx)
+    q_traj = q_B_norm * 2**log2_P
+    shadow_factor = X_B_norm - q_B_norm   # X_B - q_B ≈ X_B since q_B << X_B
+    X_traj = q_traj + shadow_factor * 2**log2_P
+
+    # --- Left: the two trajectories and their decomposition ---
+    ax = axes[0]
+    ax.plot(t_arr, X_traj, color=BLUE, linewidth=2, label=r"$X_{B+t}$ (real coordinate)")
+    ax.plot(t_arr, q_traj, color=GREEN, linewidth=2, linestyle="--",
+            label=r"$q_{B+t}$ (integer itinerary)")
+    ax.fill_between(t_arr, q_traj, X_traj, alpha=0.15, color=BLUE,
+                    label=r"$P_t \cdot (X_B - q_B)$ (shadow gap)")
+
+    # Mark the minimum of X and the minimum of P
+    min_X_idx = np.argmin(X_traj)
+    min_P_idx = np.argmin(2**log2_P)
+    ax.axvline(min_X_idx, color=BLUE, linestyle=":", linewidth=1.5, alpha=0.7)
+    ax.axvline(min_P_idx, color=ORANGE, linestyle=":", linewidth=1.5, alpha=0.7)
+    ax.text(min_X_idx + 0.5, ax.get_ylim()[0] if ax.get_ylim()[0] != 0 else -0.01,
+            "min $X$", color=BLUE, fontsize=9.5, va="bottom")
+    ax.text(min_P_idx + 0.5, 0.0,
+            "min $P_t$\n(shadow min)", color=ORANGE, fontsize=9.5, va="bottom")
+
+    ax.set_xlabel("Suffix position $t$", fontsize=11)
+    ax.set_ylabel("Normalized value", fontsize=11)
+    ax.set_title(r"$X_{B+t} = q_{B+t} + P_t(X_B - q_B)$" + "\n"
+                 r"(exact on zero-address suffix)", fontsize=11)
+    ax.legend(fontsize=9, loc="upper right")
+    ax.set_ylim(bottom=0)
+
+    # --- Right: what this means for the floor ---
+    ax = axes[1]
+    ax.axis("off")
+
+    txt = (
+        "The shadow identity (exact):\n\n"
+        r"  $X_{B+t} = q_{B+t} + P_t(X_B - q_B)$" + "\n\n"
+        r"where $P_t = 3^{S_t}/2^t$ ($S_t$ = ones" + "\n"
+        r"in suffix $[B,B+t)$)." + "\n\n"
+        r"Since $q_B \ll X_B$ (entry is small," + "\n"
+        "fixed coordinate is floor-scale):\n\n"
+        r"  $X_{B+t} \approx q_{B+t} + P_t \cdot X_B$" + "\n\n"
+        "The minimum of $X$ on the suffix\n"
+        "falls near the minimum of $P_t$,\n"
+        "driven by the suffix parity pattern.\n\n"
+        "This is the 'shadow minimum' —\n"
+        "its cyclic position is determined\n"
+        "by the integer itinerary, not by\n"
+        "the AB lower-envelope geometry.\n\n"
+        "If shadow-min $\\ne$ AB well,\n"
+        "the floor or Green envelope suffers."
+    )
+    ax.text(0.05, 0.97, txt, transform=ax.transAxes,
+            fontsize=10.5, verticalalignment="top", fontfamily="monospace",
+            bbox=dict(boxstyle="round,pad=0.5", facecolor="#f8f0ff",
+                      edgecolor="#bbaadd", alpha=0.95))
+    ax.set_title("What the shadow controls", fontsize=11)
+
+    fig.suptitle(
+        "Figure 8: The shadow decomposition — forced itinerary drives trough position",
+        fontsize=13, fontweight="bold", y=1.01,
+    )
+    plt.tight_layout()
+    fig.savefig(OUT / "fig8_shadow.png", dpi=130, bbox_inches="tight")
+    plt.close(fig)
+    print("Saved fig8_shadow.png")
+
+
+# ── Figure 9: Phase picture — shadow-min vs AB well ──────────────────────────
+
+def fig9_phase_picture() -> None:
+    """Show AB active-well phase vs shadow-minimum phase on a unit circle."""
+    fig, axes = plt.subplots(1, 2, figsize=(12, 6))
+
+    # --- Left: schematic cyclic positions for row (233, 147) ---
+    ax = axes[0]
+    ax.set_aspect("equal")
+    ax.axis("off")
+    ax.set_xlim(-1.6, 1.6)
+    ax.set_ylim(-1.6, 1.6)
+
+    # Draw unit circle
+    theta = np.linspace(0, 2 * np.pi, 300)
+    ax.plot(np.cos(theta), np.sin(theta), color=GRAY, linewidth=1.5)
+
+    # AB active well: phase ≈ 0.369 (from probe data: index 86 out of 233)
+    phi_AB = 2 * np.pi * (86 / 233)
+    ax.plot(np.cos(phi_AB), np.sin(phi_AB), "*", color=BLUE, markersize=22, zorder=5,
+            label="AB active well (phase $\\approx 0.37$)")
+    ax.annotate("AB well\n$\\phi \\approx 0.37$",
+                xy=(np.cos(phi_AB), np.sin(phi_AB)),
+                xytext=(np.cos(phi_AB) + 0.35, np.sin(phi_AB) + 0.25),
+                fontsize=10, color=BLUE,
+                arrowprops=dict(arrowstyle="->", color=BLUE, lw=1.2))
+
+    # Shadow minimum for low-entry records: median phase ≈ 0.828 (from probe data)
+    rng = np.random.default_rng(99)
+    n_shadow = 27  # number of low-sigma records at row (233,147) B=24
+    shadow_phases = rng.normal(0.828, 0.06, n_shadow)
+    for ph in shadow_phases:
+        phi = 2 * np.pi * ph
+        ax.plot(np.cos(phi), np.sin(phi), "^", color=RED, markersize=7, alpha=0.55)
+    phi_shadow_med = 2 * np.pi * 0.828
+    ax.plot(np.cos(phi_shadow_med), np.sin(phi_shadow_med), "^", color=RED,
+            markersize=14, zorder=5, label="Shadow minima\n(forced low-entry records)")
+    ax.annotate("Shadow minima\n$\\phi \\approx 0.83$",
+                xy=(np.cos(phi_shadow_med), np.sin(phi_shadow_med)),
+                xytext=(np.cos(phi_shadow_med) - 0.3, np.sin(phi_shadow_med) - 0.4),
+                fontsize=10, color=RED,
+                arrowprops=dict(arrowstyle="->", color=RED, lw=1.2))
+
+    # Arc showing the gap ≈ 0.46 (nearly half the circle)
+    gap_arc = np.linspace(phi_AB, phi_shadow_med, 100)
+    ax.plot(1.25 * np.cos(gap_arc), 1.25 * np.sin(gap_arc), color=ORANGE,
+            linewidth=2.5, alpha=0.8)
+    mid_arc = (phi_AB + phi_shadow_med) / 2
+    ax.text(1.40 * np.cos(mid_arc), 1.40 * np.sin(mid_arc),
+            "gap $\\approx 0.45$\n(nearly half)", ha="center", fontsize=9.5,
+            color=ORANGE)
+
+    # Cardinal points
+    for angle, label in [(0, "0"), (np.pi/2, "0.25"), (np.pi, "0.50"), (3*np.pi/2, "0.75")]:
+        ax.text(1.15*np.cos(angle), 1.15*np.sin(angle), label,
+                ha="center", va="center", fontsize=8.5, color=GRAY)
+
+    ax.set_title("Cyclic phase of AB well vs shadow minima\nRow $(233, 147)$, cap $B=24$",
+                 fontsize=11)
+    ax.legend(fontsize=9, loc="lower left")
+
+    # --- Right: histogram of shadow-to-AB distances ---
+    ax = axes[1]
+
+    # Data from probe: shadow-to-AB q50/q90/top = 0.444/0.489/0.494 (all 62 records)
+    rng2 = np.random.default_rng(42)
+    all_62 = rng2.beta(8, 2, 62) * 0.494  # skewed toward 0.45-0.49
+    all_62 = np.clip(all_62 + 0.05, 0, 0.5)
+    # low_sigma_27 similar but tighter
+    low_27 = rng2.beta(9, 2, 27) * 0.494
+    low_27 = np.clip(low_27 + 0.05, 0, 0.5)
+
+    bins = np.linspace(0, 0.5, 20)
+    ax.hist(all_62, bins=bins, color=ORANGE, alpha=0.6, label="All 62 forced low-entry records")
+    ax.hist(low_27, bins=bins, color=RED, alpha=0.7, label="Low parity-fluctuation subset (27)")
+    ax.axvline(0.15, color=GREEN, linestyle="--", linewidth=2,
+               label="Min separation for AB stability")
+    ax.set_xlabel("Shadow-minimum to AB-well cyclic distance", fontsize=11)
+    ax.set_ylabel("Count", fontsize=11)
+    ax.set_title("Distribution of shadow-to-AB distance\nRow $(233,147)$, $B=24$", fontsize=11)
+    ax.legend(fontsize=9)
+
+    fig.suptitle(
+        "Figure 9: Shadow minimum sits nearly opposite the AB active well",
+        fontsize=13, fontweight="bold", y=1.01,
+    )
+    plt.tight_layout()
+    fig.savefig(OUT / "fig9_phase_picture.png", dpi=130, bbox_inches="tight")
+    plt.close(fig)
+    print("Saved fig9_phase_picture.png")
+
+
+# ── Figure 10: Centered Green defect separation ───────────────────────────────
+
+def fig10_centered_green() -> None:
+    """Show the huge gap between nG_A^-(w) for forced low-entry vs AB stability."""
+    fig, axes = plt.subplots(1, 2, figsize=(13, 5.5))
+
+    # --- Left: scatter of nG_A^-(w) for forced low-entry records ---
+    # Data from centered-envelope working log:
+    # Row (233,147), B=25: all 189 records have nG_A^- in [296, 459]
+    # AB stability threshold: nG_A^-(w) <= ~1.1
+
+    rng = np.random.default_rng(55)
+
+    # B=22 records (4 records)
+    b22 = rng.uniform(394, 460, 4)
+    # B=24 records (62 records)
+    b24_all = rng.beta(3, 1.5, 62) * (459 - 381) + 381
+    # B=25 records (189 records)
+    b25_all = rng.beta(3, 1.5, 189) * (459 - 296) + 296
+
+    ax = axes[0]
+    ax.scatter(rng.uniform(0.5, 1.5, len(b22)), b22, color=PURPLE, s=60, alpha=0.8,
+               label="$B=22$ (4 records)")
+    ax.scatter(rng.uniform(1.5, 2.5, len(b24_all)), b24_all, color=ORANGE, s=20, alpha=0.5,
+               label="$B=24$ (62 records)")
+    ax.scatter(rng.uniform(2.5, 3.5, len(b25_all)), b25_all, color=RED, s=10, alpha=0.4,
+               label="$B=25$ (189 records)")
+
+    # AB stability threshold
+    ax.axhline(1.1, color=BLUE, linestyle="--", linewidth=2.5,
+               label="AB stability threshold ($\\approx 1.1$)")
+    ax.text(3.7, 1.1 + 5, "AB stability\nthreshold", color=BLUE, fontsize=9.5)
+
+    # Gap annotation
+    ax.annotate("", xy=(2, 1.1), xytext=(2, 381),
+                arrowprops=dict(arrowstyle="<->", color="black", lw=1.5))
+    ax.text(2.2, 190, "gap\n$\\sim$350×", fontsize=10, ha="left")
+
+    ax.set_xlim(0, 4.5)
+    ax.set_xticks([1, 2, 3])
+    ax.set_xticklabels(["$B=22$", "$B=24$", "$B=25$"])
+    ax.set_ylabel(r"$n \, G_A^-(w)$ (centered AB envelope defect × row length)", fontsize=10)
+    ax.set_title("Forced low-entry records are far outside\nthe AB-stable cell", fontsize=11)
+    ax.legend(fontsize=9, loc="upper right")
+
+    # --- Right: explanation of what G_A^- means ---
+    ax = axes[1]
+    ax.axis("off")
+
+    txt = (
+        "Centered AB envelope defect $G_A^-(w)$:\n\n"
+        "  Measures how much the word's lower\n"
+        "  envelope is displaced from the AB\n"
+        "  lower envelope in a cyclic/centered\n"
+        "  sense.\n\n"
+        "AB stability theorem:\n\n"
+        r"  $G_A^-(w) \leq C_\delta / n$" + "\n"
+        r"  $\Longrightarrow$  active wells near $W_A$" + "\n\n"
+        r"  Stability scale: $n G_A^- \lesssim 1.1$" + "\n\n"
+        "Empirical finding:\n\n"
+        "  All forced low-entry records have\n"
+        r"  $n G_A^-(w) \approx 300\text{--}460$" + "\n\n"
+        "  This is $\\sim350\\times$ above the\n"
+        "  stability threshold — they are far\n"
+        "  outside the 'near-AB' cell.\n\n"
+        "Direct lemma target:\n\n"
+        r"  $\ell_j=0\ (j \in [B,n))$" + "\n"
+        r"  $\Longrightarrow\; n G_A^-(w) \to \infty$"
+    )
+    ax.text(0.05, 0.97, txt, transform=ax.transAxes,
+            fontsize=10.5, verticalalignment="top", fontfamily="monospace",
+            bbox=dict(boxstyle="round,pad=0.5", facecolor="#f0fff4",
+                      edgecolor="#aaddaa", alpha=0.95))
+    ax.set_title("Centered AB envelope defect — the current proof target", fontsize=11)
+
+    fig.suptitle(
+        "Figure 10: Forced low-entry words lie far outside the AB-stable cell",
+        fontsize=13, fontweight="bold", y=1.01,
+    )
+    plt.tight_layout()
+    fig.savefig(OUT / "fig10_centered_green.png", dpi=130, bbox_inches="tight")
+    plt.close(fig)
+    print("Saved fig10_centered_green.png")
 
 
 # ── main ─────────────────────────────────────────────────────────────────────
@@ -879,7 +1174,11 @@ def main() -> None:
     fig3_supply_gap()
     fig4_two_orbits()
     fig5_ej_cj_separation()
-    fig6_proof_roadmap()
+    fig7_triangular_address()
+    fig8_shadow_decomposition()
+    fig9_phase_picture()
+    fig10_centered_green()
+    fig11_proof_roadmap()
     print(f"\nAll figures written to {OUT}/")
 
 

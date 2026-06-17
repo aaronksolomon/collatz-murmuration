@@ -1778,7 +1778,7 @@ with active-well localization controlled by
 \frac{R_H+\operatorname{edge}_n}{X_B}.
 ```
 
-The next append-style log is `step3-scale-transfer-working-log.md`.  It began
+The next append-style log is `step3-centered-envelope-working-log.md`.  It began
 with scale-transfer probes and has since sharpened to the direct
 centered-envelope witness route.  Use it for new probes and algebra around:
 

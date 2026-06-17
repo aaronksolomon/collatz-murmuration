@@ -181,7 +181,7 @@ Current working order:
    `step3-closure-cocycle-proof-sequence.md`,
    `step3-closure-cocycle-probe-log.md`, and
    `step3-integer-itinerary-ab-mismatch-spike.md`, with new append work in
-   `step3-scale-transfer-working-log.md`.  The immediate target is direct
+   `step3-centered-envelope-working-log.md`.  The immediate target is direct
    centered AB-envelope damage:
 
    ```math

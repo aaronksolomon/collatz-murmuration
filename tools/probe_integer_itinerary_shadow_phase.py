@@ -35,6 +35,8 @@ from tools.probe_integer_itinerary_diagnostics import max_arc_errors, quotient_v
 from tools.probe_low_entry_language_certificate import LanguageRecord, scan_row_cap
 from tools.survey_integer_near_cycles import parse_row
 
+AB_RIDGE_HEIGHT_GATES = (1.0, 1.5, 1.8, 1.9)
+
 
 @dataclass(frozen=True)
 class CenteredDefectWitness:
@@ -85,6 +87,16 @@ class ShadowRecord:
     offset_spread_over_ab_floor_log2: float
     quotient_spread_bits: float
     shadow_spread_bits: float
+    active_well_in_suffix: bool
+    suffix_min_word_height: float
+    ridge_lambda_ge_1_0: float
+    ridge_word_height_ge_1_0: float
+    ridge_lambda_ge_1_5: float
+    ridge_word_height_ge_1_5: float
+    ridge_lambda_ge_1_8: float
+    ridge_word_height_ge_1_8: float
+    ridge_lambda_ge_1_9: float
+    ridge_word_height_ge_1_9: float
 
 
 def cyclic_distance(first: int, second: int, modulus: int) -> int:
@@ -215,6 +227,39 @@ def shadow_basin_lambda(
     return fraction_to_float((multipliers[local_index] - floor) / width)
 
 
+def ridge_intersection_metrics(
+    *,
+    profile: CocycleProfile,
+    ab_profile: CocycleProfile,
+    suffix_start: int,
+    suffix_stop: int,
+    multipliers: tuple[Fraction, ...],
+    width: Fraction,
+    height_gate: float,
+) -> tuple[float, float]:
+    """Return min basin lambda and word height over suffix AB ridge coordinates."""
+    if width <= 0:
+        return float("nan"), float("nan")
+    ab_floor = ab_profile.floor_coordinate
+    word_floor = profile.floor_coordinate
+    multiplier_floor = min(multipliers)
+    best_lambda: Fraction | None = None
+    best_word_height: Fraction | None = None
+    for index in range(suffix_start, suffix_stop):
+        ab_height = (ab_profile.fixed_points[index] - ab_floor) / ab_floor
+        if fraction_to_float(ab_height) < height_gate:
+            continue
+        local_index = index - suffix_start
+        basin_lambda = (multipliers[local_index] - multiplier_floor) / width
+        word_height = (profile.fixed_points[index] - word_floor) / ab_floor
+        if best_lambda is None or basin_lambda < best_lambda:
+            best_lambda = basin_lambda
+            best_word_height = word_height
+    if best_lambda is None or best_word_height is None:
+        return float("nan"), float("nan")
+    return fraction_to_float(best_lambda), fraction_to_float(best_word_height)
+
+
 def quotient_minima_positions(values: tuple[int, ...], *, offset: int) -> tuple[int, ...]:
     """Return offset positions attaining the minimum quotient value."""
     floor = min(values)
@@ -271,6 +316,21 @@ def shadow_record(
     quotient_positions = quotient_minima_positions(q_values, offset=suffix_start)
     combined_positions = tuple(sorted(set(shadow_positions) | set(quotient_positions)))
     q_bits = tuple(log2(value) for value in q_values)
+    ridge_metrics = {
+        gate: ridge_intersection_metrics(
+            profile=profile,
+            ab_profile=ab_profile,
+            suffix_start=suffix_start,
+            suffix_stop=suffix_stop,
+            multipliers=multipliers,
+            width=offset_spread_over_x,
+            height_gate=gate,
+        )
+        for gate in AB_RIDGE_HEIGHT_GATES
+    }
+    suffix_min_height = min(
+        profile.fixed_points[index] - profile.floor_coordinate for index in range(suffix_start, suffix_stop)
+    )
     return ShadowRecord(
         record=record,
         suffix_start=suffix_start,
@@ -316,6 +376,16 @@ def shadow_record(
         offset_spread_over_ab_floor_log2=fraction_log2_abs(offset_spread_over_ab_floor),
         quotient_spread_bits=max(q_bits) - min(q_bits),
         shadow_spread_bits=max(shadow_exponents) - min(shadow_exponents),
+        active_well_in_suffix=any(suffix_start <= well < suffix_stop for well in active_wells),
+        suffix_min_word_height=fraction_to_float(suffix_min_height / ab_profile.floor_coordinate),
+        ridge_lambda_ge_1_0=ridge_metrics[1.0][0],
+        ridge_word_height_ge_1_0=ridge_metrics[1.0][1],
+        ridge_lambda_ge_1_5=ridge_metrics[1.5][0],
+        ridge_word_height_ge_1_5=ridge_metrics[1.5][1],
+        ridge_lambda_ge_1_8=ridge_metrics[1.8][0],
+        ridge_word_height_ge_1_8=ridge_metrics[1.8][1],
+        ridge_lambda_ge_1_9=ridge_metrics[1.9][0],
+        ridge_word_height_ge_1_9=ridge_metrics[1.9][1],
     )
 
 
@@ -390,6 +460,16 @@ def write_records(path: Path, records: tuple[ShadowRecord, ...]) -> None:
         "offset_spread_over_ab_floor_log2",
         "quotient_spread_bits",
         "shadow_spread_bits",
+        "active_well_in_suffix",
+        "suffix_min_word_height",
+        "ridge_lambda_ge_1_0",
+        "ridge_word_height_ge_1_0",
+        "ridge_lambda_ge_1_5",
+        "ridge_word_height_ge_1_5",
+        "ridge_lambda_ge_1_8",
+        "ridge_word_height_ge_1_8",
+        "ridge_lambda_ge_1_9",
+        "ridge_word_height_ge_1_9",
     ]
     with path.open("w", newline="") as handle:
         writer = csv.writer(handle)
@@ -439,6 +519,16 @@ def write_records(path: Path, records: tuple[ShadowRecord, ...]) -> None:
                     f"{item.offset_spread_over_ab_floor_log2:.17g}",
                     f"{item.quotient_spread_bits:.17g}",
                     f"{item.shadow_spread_bits:.17g}",
+                    int(item.active_well_in_suffix),
+                    f"{item.suffix_min_word_height:.17g}",
+                    f"{item.ridge_lambda_ge_1_0:.17g}",
+                    f"{item.ridge_word_height_ge_1_0:.17g}",
+                    f"{item.ridge_lambda_ge_1_5:.17g}",
+                    f"{item.ridge_word_height_ge_1_5:.17g}",
+                    f"{item.ridge_lambda_ge_1_8:.17g}",
+                    f"{item.ridge_word_height_ge_1_8:.17g}",
+                    f"{item.ridge_lambda_ge_1_9:.17g}",
+                    f"{item.ridge_word_height_ge_1_9:.17g}",
                 )
             )
 
@@ -532,6 +622,15 @@ def print_report(
     print(f"| quotient spread bits | {fmt_profile(profile(tuple(r.quotient_spread_bits for r in records)))} |")
     print(f"| shadow spread bits | {fmt_profile(profile(tuple(r.shadow_spread_bits for r in records)))} |")
     print(f"| log2 abs X_B-q_B | {fmt_profile(profile(tuple(r.x_minus_q_log2_abs for r in records)))} |")
+    print(
+        "| suffix min word height / m_A | "
+        f"{fmt_profile(profile(tuple(r.suffix_min_word_height for r in records)))} |"
+    )
+    print(f"| ridge lambda h_A>=1.9m_A | {fmt_profile(profile(tuple(r.ridge_lambda_ge_1_9 for r in records)))} |")
+    print(
+        "| ridge word height h_A>=1.9m_A | "
+        f"{fmt_profile(profile(tuple(r.ridge_word_height_ge_1_9 for r in records)))} |"
+    )
     print()
     low_sigma = tuple(r for r in records if r.arc_sigma <= parity_sigma_gate)
     print(f"Low-sigma records (`arc_sigma <= {parity_sigma_gate}`): `{len(low_sigma)}`")
@@ -592,6 +691,18 @@ def print_report(
         )
         print(f"| shadow first phase | {fmt_profile(profile(tuple(r.shadow_first_fraction for r in low_sigma)))} |")
         print(f"| shadow last phase | {fmt_profile(profile(tuple(r.shadow_last_fraction for r in low_sigma)))} |")
+        print(
+            "| suffix min word height / m_A | "
+            f"{fmt_profile(profile(tuple(r.suffix_min_word_height for r in low_sigma)))} |"
+        )
+        print(
+            "| ridge lambda h_A>=1.9m_A | "
+            f"{fmt_profile(profile(tuple(r.ridge_lambda_ge_1_9 for r in low_sigma)))} |"
+        )
+        print(
+            "| ridge word height h_A>=1.9m_A | "
+            f"{fmt_profile(profile(tuple(r.ridge_word_height_ge_1_9 for r in low_sigma)))} |"
+        )
     print()
     top_floor = max(records, key=lambda item: item.record.floor_ratio)
     top_shadow = min(records, key=lambda item: item.active_to_shadow_distance)

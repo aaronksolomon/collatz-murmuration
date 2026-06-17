@@ -41,10 +41,11 @@ Primary source trail:
 - `step3-integer-itinerary-ab-mismatch-spike.md`: active proof spike for the
   hard bridge between long integer-itinerary suffixes and AB-like
   lower-envelope damage.
-- `step3-scale-transfer-working-log.md`: fresh append-style log for the
-  current scale-transfer phase: converting dangerous-cell floor/Green
-  constraints into $X_B\gg R_H+\operatorname{edge}_n$ and centered
-  $G_A^-=O(1/n)$ tests.
+- `step3-centered-envelope-working-log.md`: fresh append-style log for the
+  current centered-envelope phase: direct $G_A^-(w)\gg1/n$ damage,
+  high-AB-ridge / low-word-height witnesses, and the expanded shadow-basin
+  Step 4 relation.  Scale transfer is retained there only as a fallback
+  localization mechanism.
 - `step3-integer-supply-summary.md`: coherent historical summary of the Step 3
   spike through the integer-supply / Green / phase frontier.
 - `step3-algebraic-formulation-spike.md`: derivation log for the algebraic

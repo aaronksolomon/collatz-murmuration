@@ -52,6 +52,10 @@ class ShadowRow:
     shadow_first_fraction: float
     shadow_last_fraction: float
     ab_first_fraction: float
+    active_well_in_suffix: bool
+    suffix_min_word_height: float
+    ridge_lambda_ge_1_9: float
+    ridge_word_height_ge_1_9: float
 
 
 def parse_float(text: str) -> float:
@@ -108,6 +112,10 @@ def read_rows(paths: tuple[Path, ...]) -> tuple[ShadowRow, ...]:
                         shadow_first_fraction=parse_float(item.get("shadow_first_fraction", "")),
                         shadow_last_fraction=parse_float(item.get("shadow_last_fraction", "")),
                         ab_first_fraction=parse_float(item.get("ab_first_fraction", "")),
+                        active_well_in_suffix=item.get("active_well_in_suffix", "0") == "1",
+                        suffix_min_word_height=parse_float(item.get("suffix_min_word_height", "")),
+                        ridge_lambda_ge_1_9=parse_float(item.get("ridge_lambda_ge_1_9", "")),
+                        ridge_word_height_ge_1_9=parse_float(item.get("ridge_word_height_ge_1_9", "")),
                     )
                 )
     return tuple(rows)
@@ -144,6 +152,9 @@ def finite_rows(rows: tuple[ShadowRow, ...]) -> tuple[ShadowRow, ...]:
                 row.active_to_combined,
                 row.quotient_spread_bits,
                 row.shadow_spread_bits,
+                row.suffix_min_word_height if isfinite(row.suffix_min_word_height) else 0.0,
+                row.ridge_lambda_ge_1_9 if isfinite(row.ridge_lambda_ge_1_9) else 0.0,
+                row.ridge_word_height_ge_1_9 if isfinite(row.ridge_word_height_ge_1_9) else 0.0,
             )
         )
     )
@@ -237,6 +248,17 @@ def print_group(
     witness_ab_height_values = tuple(
         row.centered_green_witness_ab_height for row in rows if isfinite(row.centered_green_witness_ab_height)
     )
+    ridge_lambda_values = tuple(row.ridge_lambda_ge_1_9 for row in rows if isfinite(row.ridge_lambda_ge_1_9))
+    ridge_word_height_values = tuple(
+        row.ridge_word_height_ge_1_9 for row in rows if isfinite(row.ridge_word_height_ge_1_9)
+    )
+    suffix_min_values = tuple(row.suffix_min_word_height for row in rows if isfinite(row.suffix_min_word_height))
+    ridge_excess_values = tuple(
+        row.ridge_word_height_ge_1_9 - row.suffix_min_word_height
+        for row in rows
+        if isfinite(row.ridge_word_height_ge_1_9) and isfinite(row.suffix_min_word_height)
+    )
+    active_suffix_count = sum(row.active_well_in_suffix for row in rows)
     print(
         f"| {label} | {len(rows)} | {fmt_profile(profile(tuple(row.shadow_to_ab for row in rows)))} | "
         f"{fmt_profile(profile(tuple(row.active_to_shadow for row in rows)))} | "
@@ -252,10 +274,14 @@ def print_group(
         f"{fmt_profile(profile(witness_basin_lambda_values))} | "
         f"{fmt_profile(profile(witness_ab_height_values))} | "
         f"{fmt_profile(profile(witness_word_height_values))} | "
+        f"{fmt_profile(profile(suffix_min_values))} | "
+        f"{fmt_profile(profile(ridge_lambda_values))} | "
+        f"{fmt_profile(profile(ridge_word_height_values))} | "
+        f"{fmt_profile(profile(ridge_excess_values))} | "
         f"{fmt_profile(profile(tuple(row.well_distance for row in rows)))} | "
         f"{fmt_profile(profile(tuple(row.floor for row in rows)))} | "
         f"{fmt_profile(profile(tuple(row.green_loss for row in rows)))} | "
-        f"{len(bad_shadow)} | {len(bad_local)} | {best_text} |"
+        f"{active_suffix_count} | {len(bad_shadow)} | {len(bad_local)} | {best_text} |"
     )
 
 
@@ -294,12 +320,16 @@ def main() -> None:
         "G^- witness->shadow min/q50/q90/q99/top | G^- witness->basin min/q50/q90/q99/top | "
         "G^- witness basin lambda min/q50/q90/q99/top | G^- witness AB height min/q50/q90/q99/top | "
         "G^- witness word height min/q50/q90/q99/top | "
+        "suffix min height min/q50/q90/q99/top | "
+        "ridge lambda h_A>=1.9m_A min/q50/q90/q99/top | "
+        "ridge word height h_A>=1.9m_A min/q50/q90/q99/top | "
+        "ridge excess tau_R min/q50/q90/q99/top | "
         "well dist min/q50/q90/q99/top | "
         "floor min/q50/q90/q99/top | Green min/q50/q90/q99/top | "
-        "shadow sep fails | localization fails | best shadow-sep counterexample |"
+        "active well in suffix | shadow sep fails | localization fails | best shadow-sep counterexample |"
     )
     print(
-        "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|"
+        "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|"
     )
     print_group(
         label="all",

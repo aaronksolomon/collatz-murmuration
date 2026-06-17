@@ -153,7 +153,8 @@ Current written source:
 - `step3-closure-cocycle-proof-sequence.md`
 - `step3-closure-cocycle-probe-log.md`
 - `step3-integer-itinerary-ab-mismatch-spike.md`
-- `step3-scale-transfer-working-log.md`
+- `step3-centered-envelope-working-log.md`
+- `integer-admissibility-program-status-2026-06-17.md`
 - `step3-integer-supply-summary.md`
 - `step3-algebraic-formulation-spike.md`
 
@@ -185,6 +186,9 @@ Current read:
 - the current centered probes show a stronger route: forced low-entry records
   are far outside the $G_A^-=O(1/n)$ cell because a word near-trough lands on a
   high AB-ridge phase.
+- `integer-admissibility-program-status-2026-06-17.md` is the quick entry
+  point for new agents: it summarizes the proof shape, evidence, formal proof
+  debt, and Step 4 expanded-basin challenge.
 
 Immediate artifact:
 

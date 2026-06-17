@@ -1427,9 +1427,10 @@ The candidate proof can now be organized as:
 
 5. **Conclusion.**  Any forced integer-itinerary suffix either fluctuates
    enough to damage AB balance, or it is balanced with a non-AB shadow phase.
-   In the second case, scale transfer localizes $W(w)$ near that shadow phase,
-   while centered AB stability forces $W(w)$ near AB.  The separated phase
-   sets give the contradiction.
+   The current primary route uses that phase to produce a word-near-trough /
+   high-AB-ridge witness and hence direct centered AB-envelope damage.  The
+   older scale-transfer localization argument remains a fallback if the direct
+   witness route stalls.
 
 The candidate asymptotic lemma becomes:
 
@@ -1484,18 +1485,8 @@ identity and the $C/n$ AB-stability correction.  The active sequence is now:
    ```
 
    for a suffix discrepancy strip of width $D_L$.
-3. **Scale-transfer lemma.**  Prove or falsify that the dangerous cell supplies
-   enough coordinate scale:
-
-   ```math
-   F_A(w)\ge f,\qquad G_A^-(w)\le c/n
-   \quad\Longrightarrow\quad
-   X_B \gg R_H+\operatorname{edge}_n.
-   ```
-
-   This is the present spike point.
-4. **Direct centered-envelope damage.**  Test and then prove, if it survives,
-   the stronger statement
+3. **Direct centered-envelope damage.**  Prove the surviving stronger
+   statement
 
    ```math
    \ell_j=0\ (B\le j<n-C)
@@ -1505,12 +1496,28 @@ identity and the $C/n$ AB-stability correction.  The active sequence is now:
 
    The centered probes now show no forced low-entry records near the
    $G_A^-=O(1/n)$ AB-stability cell at row $(233,147)$ through cap $B=25$.
-   This may bypass the need to prove scale transfer inside a populated
-   dangerous cell.
-5. **Shadow phase-set separation.**  Prove or falsify that, in the
+4. **Step 4 expanded-basin witness.**  Prove the word-near-trough relation
+
+   ```math
+   \mathcal B_{\lambda_0}
+   \cap\{j:h_A(j)\ge a_0m_A\}\ne\varnothing
+   ```
+
+   under forced suffix, low-discrepancy, and high-floor gates, with
+   $(\lambda_0+1)R_H/m_A<a_0-c/n$.  This is the current spike point.
+5. **Fallback scale-transfer lemma.**  If the direct witness route fails,
+   return to the older localization target:
+
+   ```math
+   F_A(w)\ge f,\qquad G_A^-(w)\le c/n
+   \quad\Longrightarrow\quad
+   X_B \gg R_H+\operatorname{edge}_n.
+   ```
+
+6. **Shadow phase-set separation.**  Prove or falsify that, in the
    low-discrepancy strip and dangerous cell, the minima of $P_t$ are separated
    from the AB active wells by a fixed cyclic distance.
-6. **Centered AB stability and fluctuation damage.**  Use the existing AB
+7. **Centered AB stability and fluctuation damage.**  Use the existing AB
    Green/slack machinery only at the needed coordinate level: $G_A^-=O(1/n)$
    for active-well stability, plus a separate forced-itinerary fluctuation
    damage lemma.
