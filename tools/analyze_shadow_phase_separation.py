@@ -35,6 +35,7 @@ class ShadowRow:
     centered_green_witness_to_ab: float
     centered_green_witness_to_shadow: float
     centered_green_witness_to_basin: float
+    centered_green_witness_shadow_basin_lambda: float
     centered_green_witness_ab_height: float
     centered_green_witness_word_height: float
     well_distance: float
@@ -43,6 +44,7 @@ class ShadowRow:
     active_to_basin: float
     basin_to_ab: float
     offset_spread_over_x_log2: float
+    offset_spread_over_ab_floor_log2: float
     active_to_shadow: float
     active_to_combined: float
     quotient_spread_bits: float
@@ -83,6 +85,9 @@ def read_rows(paths: tuple[Path, ...]) -> tuple[ShadowRow, ...]:
                         centered_green_witness_to_basin=parse_float(
                             item.get("centered_green_witness_to_basin_distance", "")
                         ),
+                        centered_green_witness_shadow_basin_lambda=parse_float(
+                            item.get("centered_green_witness_shadow_basin_lambda", "")
+                        ),
                         centered_green_witness_ab_height=parse_float(item.get("centered_green_witness_ab_height", "")),
                         centered_green_witness_word_height=parse_float(
                             item.get("centered_green_witness_word_height", "")
@@ -93,6 +98,9 @@ def read_rows(paths: tuple[Path, ...]) -> tuple[ShadowRow, ...]:
                         active_to_basin=parse_float(item.get("active_to_shadow_basin_distance", "")),
                         basin_to_ab=parse_float(item.get("shadow_basin_to_ab_distance", "")),
                         offset_spread_over_x_log2=parse_float(item.get("offset_spread_over_x_log2", "")),
+                        offset_spread_over_ab_floor_log2=parse_float(
+                            item.get("offset_spread_over_ab_floor_log2", "")
+                        ),
                         active_to_shadow=parse_float(item["active_to_shadow_distance"]),
                         active_to_combined=parse_float(item["active_to_combined_distance"]),
                         quotient_spread_bits=parse_float(item["quotient_spread_bits"]),
@@ -121,6 +129,9 @@ def finite_rows(rows: tuple[ShadowRow, ...]) -> tuple[ShadowRow, ...]:
                 row.centered_green_witness_to_ab if isfinite(row.centered_green_witness_to_ab) else 0.0,
                 row.centered_green_witness_to_shadow if isfinite(row.centered_green_witness_to_shadow) else 0.0,
                 row.centered_green_witness_to_basin if isfinite(row.centered_green_witness_to_basin) else 0.0,
+                row.centered_green_witness_shadow_basin_lambda
+                if isfinite(row.centered_green_witness_shadow_basin_lambda)
+                else 0.0,
                 row.centered_green_witness_ab_height if isfinite(row.centered_green_witness_ab_height) else 0.0,
                 row.centered_green_witness_word_height if isfinite(row.centered_green_witness_word_height) else 0.0,
                 row.well_distance,
@@ -129,6 +140,7 @@ def finite_rows(rows: tuple[ShadowRow, ...]) -> tuple[ShadowRow, ...]:
                 row.active_to_basin if isfinite(row.active_to_basin) else row.active_to_shadow,
                 row.basin_to_ab if isfinite(row.basin_to_ab) else row.shadow_to_ab,
                 row.active_to_shadow,
+                row.offset_spread_over_ab_floor_log2 if isfinite(row.offset_spread_over_ab_floor_log2) else 0.0,
                 row.active_to_combined,
                 row.quotient_spread_bits,
                 row.shadow_spread_bits,
@@ -180,7 +192,7 @@ def print_group(
 ) -> None:
     """Print one gate group."""
     if not rows:
-        print(f"| {label} | 0 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |")
+        print(f"| {label} | 0 | {' | '.join('-' for _ in range(20))} |")
         return
     bad_shadow = tuple(row for row in rows if row.shadow_to_ab < min_shadow_separation)
     bad_local = tuple(row for row in rows if row.active_to_shadow > max_active_shadow)
@@ -198,6 +210,9 @@ def print_group(
     offset_scale_values = tuple(
         row.offset_spread_over_x_log2 for row in rows if isfinite(row.offset_spread_over_x_log2)
     )
+    offset_ab_floor_values = tuple(
+        row.offset_spread_over_ab_floor_log2 for row in rows if isfinite(row.offset_spread_over_ab_floor_log2)
+    )
     centered_green_scaled_values = tuple(
         row.centered_green_scaled_n for row in rows if isfinite(row.centered_green_scaled_n)
     )
@@ -207,6 +222,14 @@ def print_group(
     )
     witness_to_shadow_values = tuple(
         row.centered_green_witness_to_shadow for row in rows if isfinite(row.centered_green_witness_to_shadow)
+    )
+    witness_to_basin_values = tuple(
+        row.centered_green_witness_to_basin for row in rows if isfinite(row.centered_green_witness_to_basin)
+    )
+    witness_basin_lambda_values = tuple(
+        row.centered_green_witness_shadow_basin_lambda
+        for row in rows
+        if isfinite(row.centered_green_witness_shadow_basin_lambda)
     )
     witness_word_height_values = tuple(
         row.centered_green_witness_word_height for row in rows if isfinite(row.centered_green_witness_word_height)
@@ -220,10 +243,13 @@ def print_group(
         f"{fmt_profile(profile(active_to_basin_values))} | "
         f"{fmt_profile(profile(basin_to_ab_values))} | "
         f"{fmt_profile(profile(offset_scale_values))} | "
+        f"{fmt_profile(profile(offset_ab_floor_values))} | "
         f"{fmt_profile(profile(centered_green_scaled_values))} | "
         f"{fmt_profile(profile(x_b_values))} | "
         f"{fmt_profile(profile(witness_to_ab_values))} | "
         f"{fmt_profile(profile(witness_to_shadow_values))} | "
+        f"{fmt_profile(profile(witness_to_basin_values))} | "
+        f"{fmt_profile(profile(witness_basin_lambda_values))} | "
         f"{fmt_profile(profile(witness_ab_height_values))} | "
         f"{fmt_profile(profile(witness_word_height_values))} | "
         f"{fmt_profile(profile(tuple(row.well_distance for row in rows)))} | "
@@ -262,15 +288,19 @@ def main() -> None:
     print(
         "| group | count | shadow->AB min/q50/q90/q99/top | active->shadow min/q50/q90/q99/top | "
         "active->basin min/q50/q90/q99/top | basin->AB min/q50/q90/q99/top | "
-        "log2 RH/XB min/q50/q90/q99/top | n*G_A^- min/q50/q90/q99/top | "
+        "log2 RH/XB min/q50/q90/q99/top | log2 RH/m_A min/q50/q90/q99/top | "
+        "n*G_A^- min/q50/q90/q99/top | "
         "log2 X_B min/q50/q90/q99/top | G^- witness->AB min/q50/q90/q99/top | "
-        "G^- witness->shadow min/q50/q90/q99/top | G^- witness AB height min/q50/q90/q99/top | "
+        "G^- witness->shadow min/q50/q90/q99/top | G^- witness->basin min/q50/q90/q99/top | "
+        "G^- witness basin lambda min/q50/q90/q99/top | G^- witness AB height min/q50/q90/q99/top | "
         "G^- witness word height min/q50/q90/q99/top | "
         "well dist min/q50/q90/q99/top | "
         "floor min/q50/q90/q99/top | Green min/q50/q90/q99/top | "
         "shadow sep fails | localization fails | best shadow-sep counterexample |"
     )
-    print("|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|")
+    print(
+        "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|"
+    )
     print_group(
         label="all",
         rows=rows,

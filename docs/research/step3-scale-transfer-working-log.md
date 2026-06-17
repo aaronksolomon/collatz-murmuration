@@ -574,3 +574,128 @@ The forced-itinerary proof should try to show that the low-discrepancy shadow
 places a word near-trough on one of these high AB-ridge phases.  This is
 stronger and more realistic than using only
 $d(j,W_A)\ge\eta n$, whose AB gap lower bound is only order $1/n$.
+
+## Step 4: Expanded Shadow-Basin Near-Trough
+
+The first word-near-trough refinement is that the centered witness is tied more
+cleanly to the shadow basin than to the exact shadow minimum.  For the suffix
+identity
+
+```math
+X_{B+t}=P_tX_B+H_t,
+```
+
+write
+
+```math
+R_H=\max_tH_t-\min_tH_t,\qquad
+P_{\min}=\min_tP_t.
+```
+
+For $\lambda\ge0$, define the expanded shadow basin
+
+```math
+\mathcal B_\lambda
+=\left\{B+t:P_t\le P_{\min}+\lambda R_H/X_B\right\}.
+```
+
+If an active well lies in $\mathcal B_1$ and $j\in\mathcal B_\lambda$, then
+
+```math
+h_w(j)\le(\lambda+1)R_H.
+```
+
+Thus the Step 4 bridge can be stated as three simpler claims:
+
+1. dangerous forced records place an active well in $\mathcal B_1$;
+2. $\mathcal B_\lambda$ contains a high AB-ridge coordinate for fixed
+   $\lambda$;
+3. $R_H/m_A$ is bounded small enough that
+   $(\lambda+1)R_H/m_A<a_0-c/n$.
+
+Together these give a direct centered witness:
+
+```math
+h_A(j)\ge a_0m_A,\qquad
+h_w(j)\le(\lambda+1)R_H,
+```
+
+and hence
+
+```math
+G_A^-(w)\ge a_0-(\lambda+1)R_H/m_A.
+```
+
+This avoids needing the centered witness to coincide with the exact shadow
+minimum.  It only needs a fixed-width expanded basin to pass through an AB
+ridge.
+
+### Expanded-Basin Probe: Row $(233,147)$, Cap $B=24$
+
+The shadow-phase probe now records:
+
+- `offset_spread_over_ab_floor_log2`, equal to $\log_2(R_H/m_A)$;
+- `centered_green_witness_shadow_basin_lambda`, the least $\lambda$ placing
+  the centered witness in $\mathcal B_\lambda$.
+
+Command:
+
+```bash
+uv run python tools/probe_integer_itinerary_shadow_phase.py \
+  --row 233,147 \
+  --cap-bits 24 \
+  --suffix-stop-deficit 32 \
+  --min-arc-length 24 \
+  --parity-sigma-gate 1.2 \
+  --progress-every 4000000 \
+  --output working_data/integer_itinerary_shadow_phase_row233_147_B24_C32_expanded_basin.csv
+```
+
+Analyzer:
+
+```bash
+uv run python tools/analyze_shadow_phase_separation.py \
+  working_data/integer_itinerary_shadow_phase_row233_147_B24_C32_expanded_basin.csv \
+  --parity-sigma-gate 1.2 \
+  --floor-gates 0.13 0.15 0.17 \
+  --green-gates 2.5 3.0 \
+  --centered-green-c-gates 1 2 4 400 450 \
+  --min-shadow-separation 0.15 \
+  --max-active-shadow 0.25
+```
+
+Key dangerous-cell rows:
+
+| group | count | basin-to-AB min/q50/top | $\log_2(R_H/m_A)$ min/q50/top | witness $\lambda$ min/q50/top | witness AB-height/m_A min/q50/top | witness word-height/m_A min/q50/top |
+|---|---:|---:|---:|---:|---:|---:|
+| low sigma + floor $\ge0.15$ | `11` | `0.155/0.185/0.202` | `-3.603/-3.595/-3.591` | `0.740/2.652/3.894` | `1.903/1.930/1.930` | `0.061/0.220/0.323` |
+| low sigma + floor $\ge0.15$, Green $\le2.5$ | `3` | `0.193/0.197/0.202` | `-3.591/-3.591/-3.591` | `0.740/2.171/3.602` | `1.930/1.930/1.930` | `0.061/0.180/0.299` |
+
+The dangerous cell also has `active->basin = 0` throughout.  The observed
+constant-width statement is therefore:
+
+```text
+low sigma + high floor
+  -> active well in B_1
+  -> centered witness in B_4
+  -> B_4 is separated from AB wells and crosses a high AB ridge.
+```
+
+Numerically, in the sharper Green $\le2.5$ cell,
+$R_H/m_A\approx2^{-3.591}\approx0.083$, so the crude algebraic bound with
+$\lambda=4$ gives $h_w(j)/m_A\le5R_H/m_A\approx0.416$.  The observed witness
+height is at most `0.299`, and $h_A(j)/m_A=1.930$, giving fixed-size centered
+damage.  This is much stronger than the $C/n$ AB-stability threshold.
+
+Current Step 4 target:
+
+```math
+\text{forced suffix + low discrepancy + high floor}
+\quad\Longrightarrow\quad
+\mathcal B_4\cap\{j:h_A(j)\ge a_0m_A\}\ne\varnothing
+```
+
+with $a_0$ bounded away from zero in the row-asymptotic regime, plus the
+small-scale estimate $R_H/m_A\le r_0$ with $5r_0<a_0$.  The hard part is now
+purely phase-geometric: prove that the forced itinerary shadow basin crosses
+a high AB ridge while staying separated from AB wells.

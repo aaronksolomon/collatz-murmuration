@@ -62,6 +62,7 @@ class ShadowRecord:
     centered_green_witness_to_ab_distance: float
     centered_green_witness_to_shadow_distance: float
     centered_green_witness_to_basin_distance: float
+    centered_green_witness_shadow_basin_lambda: float
     centered_green_witness_ab_height: float
     centered_green_witness_word_height: float
     arc_sigma: float
@@ -80,6 +81,8 @@ class ShadowRecord:
     shadow_basin_to_ab_distance: float
     offset_spread_over_x: float
     offset_spread_over_x_log2: float
+    offset_spread_over_ab_floor: float
+    offset_spread_over_ab_floor_log2: float
     quotient_spread_bits: float
     shadow_spread_bits: float
 
@@ -197,6 +200,21 @@ def basin_positions(
     return tuple(offset + index for index, value in enumerate(multipliers) if value <= threshold)
 
 
+def shadow_basin_lambda(
+    index: int,
+    multipliers: tuple[Fraction, ...],
+    *,
+    offset: int,
+    width: Fraction,
+) -> float:
+    """Return how many basin widths above the shadow minimum an index lies."""
+    local_index = index - offset
+    if local_index < 0 or local_index >= len(multipliers) or width <= 0:
+        return float("nan")
+    floor = min(multipliers)
+    return fraction_to_float((multipliers[local_index] - floor) / width)
+
+
 def quotient_minima_positions(values: tuple[int, ...], *, offset: int) -> tuple[int, ...]:
     """Return offset positions attaining the minimum quotient value."""
     floor = min(values)
@@ -243,6 +261,7 @@ def shadow_record(
     offsets = suffix_affine_offsets(suffix)
     offset_spread = max(offsets) - min(offsets)
     offset_spread_over_x = offset_spread / x_b
+    offset_spread_over_ab_floor = offset_spread / ab_profile.floor_coordinate
     basin = basin_positions(
         multipliers,
         offset=suffix_start,
@@ -269,6 +288,12 @@ def shadow_record(
             length,
         ),
         centered_green_witness_to_basin_distance=set_distance_fraction((centered_witness.index,), basin, length),
+        centered_green_witness_shadow_basin_lambda=shadow_basin_lambda(
+            centered_witness.index,
+            multipliers,
+            offset=suffix_start,
+            width=offset_spread_over_x,
+        ),
         centered_green_witness_ab_height=fraction_to_float(centered_witness.ab_height_ratio),
         centered_green_witness_word_height=fraction_to_float(centered_witness.word_height_ratio),
         arc_sigma=arc_sigma,
@@ -287,6 +312,8 @@ def shadow_record(
         shadow_basin_to_ab_distance=set_distance_fraction(basin, ab_wells, length),
         offset_spread_over_x=float(offset_spread_over_x),
         offset_spread_over_x_log2=fraction_log2_abs(offset_spread_over_x),
+        offset_spread_over_ab_floor=float(offset_spread_over_ab_floor),
+        offset_spread_over_ab_floor_log2=fraction_log2_abs(offset_spread_over_ab_floor),
         quotient_spread_bits=max(q_bits) - min(q_bits),
         shadow_spread_bits=max(shadow_exponents) - min(shadow_exponents),
     )
@@ -340,6 +367,7 @@ def write_records(path: Path, records: tuple[ShadowRecord, ...]) -> None:
         "centered_green_witness_to_ab_distance",
         "centered_green_witness_to_shadow_distance",
         "centered_green_witness_to_basin_distance",
+        "centered_green_witness_shadow_basin_lambda",
         "centered_green_witness_ab_height",
         "centered_green_witness_word_height",
         "arc_sigma",
@@ -358,6 +386,8 @@ def write_records(path: Path, records: tuple[ShadowRecord, ...]) -> None:
         "shadow_basin_to_ab_distance",
         "offset_spread_over_x",
         "offset_spread_over_x_log2",
+        "offset_spread_over_ab_floor",
+        "offset_spread_over_ab_floor_log2",
         "quotient_spread_bits",
         "shadow_spread_bits",
     ]
@@ -386,6 +416,7 @@ def write_records(path: Path, records: tuple[ShadowRecord, ...]) -> None:
                     f"{item.centered_green_witness_to_ab_distance:.17g}",
                     f"{item.centered_green_witness_to_shadow_distance:.17g}",
                     f"{item.centered_green_witness_to_basin_distance:.17g}",
+                    f"{item.centered_green_witness_shadow_basin_lambda:.17g}",
                     f"{item.centered_green_witness_ab_height:.17g}",
                     f"{item.centered_green_witness_word_height:.17g}",
                     f"{item.arc_sigma:.17g}",
@@ -404,6 +435,8 @@ def write_records(path: Path, records: tuple[ShadowRecord, ...]) -> None:
                     f"{item.shadow_basin_to_ab_distance:.17g}",
                     f"{item.offset_spread_over_x:.17g}",
                     f"{item.offset_spread_over_x_log2:.17g}",
+                    f"{item.offset_spread_over_ab_floor:.17g}",
+                    f"{item.offset_spread_over_ab_floor_log2:.17g}",
                     f"{item.quotient_spread_bits:.17g}",
                     f"{item.shadow_spread_bits:.17g}",
                 )
@@ -453,6 +486,10 @@ def print_report(
         f"{fmt_profile(profile(tuple(r.centered_green_witness_to_shadow_distance for r in records)))} |"
     )
     print(
+        "| G_A^- witness shadow-basin lambda | "
+        f"{fmt_profile(profile(tuple(r.centered_green_witness_shadow_basin_lambda for r in records)))} |"
+    )
+    print(
         "| G_A^- witness word height / m_A | "
         f"{fmt_profile(profile(tuple(r.centered_green_witness_word_height for r in records)))} |"
     )
@@ -484,6 +521,10 @@ def print_report(
         f"{fmt_profile(profile(tuple(r.shadow_basin_to_ab_distance for r in records)))} |"
     )
     print(f"| log2 offset spread / X_B | {fmt_profile(profile(tuple(r.offset_spread_over_x_log2 for r in records)))} |")
+    print(
+        "| log2 offset spread / m_A | "
+        f"{fmt_profile(profile(tuple(r.offset_spread_over_ab_floor_log2 for r in records)))} |"
+    )
     print(f"| shadow first phase | {fmt_profile(profile(tuple(r.shadow_first_fraction for r in records)))} |")
     print(f"| shadow last phase | {fmt_profile(profile(tuple(r.shadow_last_fraction for r in records)))} |")
     print(f"| AB first well phase | {fmt_profile(profile(tuple(r.ab_first_fraction for r in records)))} |")
@@ -508,6 +549,10 @@ def print_report(
         print(
             "| G_A^- witness to shadow distance | "
             f"{fmt_profile(profile(tuple(r.centered_green_witness_to_shadow_distance for r in low_sigma)))} |"
+        )
+        print(
+            "| G_A^- witness shadow-basin lambda | "
+            f"{fmt_profile(profile(tuple(r.centered_green_witness_shadow_basin_lambda for r in low_sigma)))} |"
         )
         print(
             "| G_A^- witness word height / m_A | "
@@ -540,6 +585,10 @@ def print_report(
         print(
             "| log2 offset spread / X_B | "
             f"{fmt_profile(profile(tuple(r.offset_spread_over_x_log2 for r in low_sigma)))} |"
+        )
+        print(
+            "| log2 offset spread / m_A | "
+            f"{fmt_profile(profile(tuple(r.offset_spread_over_ab_floor_log2 for r in low_sigma)))} |"
         )
         print(f"| shadow first phase | {fmt_profile(profile(tuple(r.shadow_first_fraction for r in low_sigma)))} |")
         print(f"| shadow last phase | {fmt_profile(profile(tuple(r.shadow_last_fraction for r in low_sigma)))} |")
