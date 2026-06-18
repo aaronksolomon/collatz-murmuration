@@ -182,8 +182,11 @@ def tail_interval_for_record(
     tail_upper: float,
 ) -> Interval:
     """Return the suffix-min tail interval for one record."""
-    q_values = quotient_values(record.start, record.word, suffix_start=cap_bits, suffix_stop=suffix_stop)
-    multipliers = suffix_multiplier_prefixes(record.word[cap_bits:suffix_stop])
+    suffix_length = suffix_stop - cap_bits
+    q_values = quotient_values(record.start, record.word, suffix_start=cap_bits, suffix_stop=suffix_stop)[
+        :suffix_length
+    ]
+    multipliers = suffix_multiplier_prefixes(record.word[cap_bits:suffix_stop])[:suffix_length]
     return suffix_min_band_interval(
         q_values=q_values,
         multipliers=multipliers,

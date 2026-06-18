@@ -279,8 +279,11 @@ def print_record_certificate(
     suffix_start = cap_bits
     suffix_stop = length - suffix_stop_deficit
     profile = cyclic_cocycle_profile(word)
-    q_values = quotient_values(start, word, suffix_start=suffix_start, suffix_stop=suffix_stop)
-    multipliers = suffix_multiplier_prefixes(word[suffix_start:suffix_stop])
+    suffix_length = suffix_stop - suffix_start
+    q_values = quotient_values(start, word, suffix_start=suffix_start, suffix_stop=suffix_stop)[
+        :suffix_length
+    ]
+    multipliers = suffix_multiplier_prefixes(word[suffix_start:suffix_stop])[:suffix_length]
     x_b = profile.fixed_points[suffix_start]
     q_b = Fraction(q_values[0])
     amplitude = x_b - q_b

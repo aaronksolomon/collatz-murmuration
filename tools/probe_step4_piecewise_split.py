@@ -75,14 +75,17 @@ def read_records(
                 continue
             word, _terminal = window
             profile = cyclic_cocycle_profile(word)
+            suffix_length = suffix_stop - cap_bits
             records.append(
                 SplitRecord(
                     start=start,
                     suffix_min=floor + float(item.get("suffix_min_word_height", "0")),
                     green_loss=float(item["green_loss"]),
                     profile=profile,
-                    q_values=quotient_values(start, word, suffix_start=cap_bits, suffix_stop=suffix_stop),
-                    multipliers=suffix_multiplier_prefixes(word[cap_bits:suffix_stop]),
+                    q_values=quotient_values(start, word, suffix_start=cap_bits, suffix_stop=suffix_stop)[
+                        :suffix_length
+                    ],
+                    multipliers=suffix_multiplier_prefixes(word[cap_bits:suffix_stop])[:suffix_length],
                 )
             )
     return tuple(records)

@@ -122,8 +122,11 @@ def read_margin_records(
                 continue
             word, _terminal = window
             profile = cyclic_cocycle_profile(word)
-            q_values = quotient_values(start, word, suffix_start=cap_bits, suffix_stop=suffix_stop)
-            multipliers = suffix_multiplier_prefixes(word[cap_bits:suffix_stop])
+            suffix_length = suffix_stop - cap_bits
+            q_values = quotient_values(start, word, suffix_start=cap_bits, suffix_stop=suffix_stop)[
+                :suffix_length
+            ]
+            multipliers = suffix_multiplier_prefixes(word[cap_bits:suffix_stop])[:suffix_length]
             lines = shifted_margin_lines(
                 ab_profile=ab_profile,
                 ab_floor=ab_floor,
