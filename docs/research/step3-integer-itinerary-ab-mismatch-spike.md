@@ -1496,15 +1496,15 @@ identity and the $C/n$ AB-stability correction.  The active sequence is now:
 
    The centered probes now show no forced low-entry records near the
    $G_A^-=O(1/n)$ AB-stability cell at row $(233,147)$ through cap $B=25$.
-4. **Step 4 expanded-basin witness.**  Prove the word-near-trough relation
+4. **Step 4 shifted-margin lower-hull lemma.**  Prove the current
+   theorem-facing relation from `integer-admissibility-proof-outline.md`:
 
    ```math
-   \mathcal B_{\lambda_0}
-   \cap\{j:h_A(j)\ge a_0m_A\}\ne\varnothing
+   \inf_{X\in I_s(f,M)}\mu_s(X;f)\ge\eta.
    ```
 
-   under forced suffix, low-discrepancy, and high-floor gates, with
-   $(\lambda_0+1)R_H/m_A<a_0-c/n$.  This is the current spike point.
+   The older expanded-basin and lower-hull $\tau_R$ witnesses remain useful
+   diagnostics, but the shifted margin is the cleaner Step 4 object.
 5. **Fallback scale-transfer lemma.**  If the direct witness route fails,
    return to the older localization target:
 
@@ -1514,15 +1514,16 @@ identity and the $C/n$ AB-stability correction.  The active sequence is now:
    X_B \gg R_H+\operatorname{edge}_n.
    ```
 
-6. **Shadow phase-set separation.**  Prove or falsify that, in the
+6. **Shadow phase-set separation diagnostics.**  Keep testing whether, in the
    low-discrepancy strip and dangerous cell, the minima of $P_t$ are separated
-   from the AB active wells by a fixed cyclic distance.
+   from the AB active wells by a fixed cyclic distance.  This is evidence and
+   fallback structure, not the current theorem statement.
 7. **Centered AB stability and fluctuation damage.**  Use the existing AB
    Green/slack machinery only at the needed coordinate level: $G_A^-=O(1/n)$
    for active-well stability, plus a separate forced-itinerary fluctuation
    damage lemma.
 
-The present spike is now item 4, with item 3 retained as the fallback
+The present spike is now item 4, with item 5 retained as the fallback
 localization mechanism.  If direct centered-envelope damage is true, the
 contradiction is simpler:
 

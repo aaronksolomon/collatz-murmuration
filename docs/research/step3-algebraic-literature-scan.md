@@ -380,3 +380,228 @@ low-entry 2-adic supply language
   -> constrained Green source cone
   -> AB floor loss.
 ```
+
+## Step 4 Weighted-Debt / Envelope Follow-Up
+
+Date: 2026-06-18
+
+Status: focused non-Collatz search for the current Lemma 5 formulation in
+`step4-weighted-debt-barrier.md`.
+
+Current Step 4 objects:
+
+```math
+F(t)=\max_{j\in J}\{A_j-z_j-P_jt\},
+\qquad
+F(\Omega_M(s))>\Lambda,
+```
+
+and the exact weighted-debt identity
+
+```math
+G(q)
+=
+P^A_{p,q}G(p)
++
+\sum_{\sigma_k=1}P^A_{k+1,q}\epsilon_k
+-
+\sum_{\sigma_k=-1}P^A_{k+1,q}\epsilon_k.
+```
+
+The search terms that appear most useful are not Collatz-specific:
+
+```text
+weighted cycle lemma
+generalized ballot theorem real increments
+Sturmian bounded remainder sets cylinder discrepancy
+Christoffel word prefix discrepancy
+max-plus envelope separation tropical convexity
+```
+
+### 1. Cycle Lemma / Generalized Ballot Theorems
+
+Why it is relevant:
+
+- The delayed-compensation obstruction is a cyclic ordering problem: negative
+  mismatches must occur before AB multiplier peaks and positive mismatches must
+  repay after them.
+- The Dvoretzky--Motzkin cycle lemma and ballot theorem explain when a cyclic
+  shift of signed increments has controlled prefix signs.
+- Generalized versions allow non-unit or real increments, which is closer to
+  the weighted-debt identity than ordinary $\pm1$ balance.
+
+Useful references:
+
+- Marc Renault, "Four Proofs of the Ballot Theorem",
+  <https://webspace.ship.edu/msrenault/ballotproblem/Four%20Proofs%20of%20Ballot%20Theorem.pdf>
+- "Bertrand's ballot theorem" overview, especially the Dvoretzky--Motzkin
+  cycle lemma discussion,
+  <https://en.wikipedia.org/wiki/Bertrand%27s_ballot_theorem>
+- Anders Claesson and Sergi Elizalde, "The bricklayer problem and the strong
+  cycle lemma", arXiv:math/9802026,
+  <https://arxiv.org/pdf/math/9802026>
+
+Read for current work:
+
+- These results are likely useful as a normal-form language for "some cyclic
+  shift has a prefix excursion" or "weighted debt cannot be hidden in every
+  ordering."
+- They do not incorporate the endpoint ceiling field $C(j)$ or quotient
+  rigidity.  Any usable lemma must be adapted to weights
+  $P^A_{k+1,q}(C(k)+1/(2m_A))$ and to the fixed endpoint phase $i_*$.
+
+### 2. Sturmian / Christoffel / Bounded Remainder Sets
+
+Why it is relevant:
+
+- The AB word is a finite mechanical / Christoffel-like object.
+- The phase-null probe shows that pure ridge density is too weak, but the
+  actual AB phase is not a knife-edge coincidence.  This points to bounded
+  discrepancy or bounded-remainder structure for mechanical phases.
+- The needed statement may be: forced zero-address suffix phases cannot lie in
+  the small bad set of AB cyclic shifts for every endpoint maximizer.
+
+Useful references:
+
+- Sigrid Grepstad and Nir Lev, "Sets of bounded discrepancy for
+  multi-dimensional irrational rotation", arXiv:1404.0165,
+  <https://arxiv.org/abs/1404.0165>
+- Bounded remainder sets for discrete and continuous irrational rotations
+  talk summary,
+  <https://www.carmin.tv/en/video/bounded-remainder-sets-for-the-discrete-and-continuous-irrational-rotation>
+- Boris Adamczewski et al., "Combinatorial structure of Sturmian words and
+  continued fraction", Annales de l'Institut Fourier,
+  <https://www.numdam.org/articles/10.5802/aif.3561/>
+- "Some Results on Digital Segments and Balanced Words",
+  <https://arxiv.org/html/2211.09417v2>
+
+Read for current work:
+
+- Bounded-remainder language is a good fit for "bad phase windows" and
+  "cylinder discrepancy" under rotations.
+- Christoffel / balanced-word facts can likely bound unweighted discrepancy
+  sharply, but the current Step 4 debt is weighted and endpoint-conditioned.
+- The most plausible import is a phase-compatibility lemma, not a full proof
+  of the weighted barrier.
+
+### 3. Max-Plus / Tropical Convexity
+
+Why it is relevant:
+
+- The adjusted ridge envelope $F(t)=\max_j(A_j-z_j-P_jt)$ is a max-plus /
+  tropical upper envelope of affine data.
+- Lemma 5 is an envelope no-gap statement: the pullback grid
+  $\{(M-z_i)/P_i\}$ should not meet the low sublevel set
+  $\{t:F(t)\le\Lambda\}$.
+
+Useful references:
+
+- Marianne Akian, Stéphane Gaubert, and related survey literature on tropical
+  / max-plus convexity; a current broad entry point is
+  "Developments in tropical convexity", arXiv:2405.17005,
+  <https://arxiv.org/html/2405.17005v1>
+- Max-plus automata / weighted automata surveys may be useful vocabulary for
+  weighted paths and envelope values, e.g. weighted automata notes around
+  max-plus semirings,
+  <https://www.cmi.ac.in/~madhavan/courses/qath-2015/reading/droste-kuske-weighted-automata.pdf>
+
+Read for current work:
+
+- This literature gives vocabulary for envelope separation and finite
+  max-plus certificates.
+- It probably will not provide the global integer obstruction; the missing
+  input remains phase/discrepancy/quotient compatibility.
+
+### Current Literature Takeaway
+
+The most promising external toolkit is:
+
+```text
+cycle lemma / ballot ordering
+  + Sturmian-Christoffel bounded discrepancy
+  + max-plus envelope language.
+```
+
+The likely proof strategy is still internal:
+
+```text
+self-ridge constants
+or adjusted ridge-envelope no-gap
+or envelope valley -> weighted shielding schedule
+                  -> forbidden prefix discrepancy / quotient-amplitude condition.
+```
+
+Literature should be used to sharpen the words "forbidden prefix discrepancy"
+and "phase compatibility," not to search for a pre-existing Collatz theorem.
+
+### Follow-Up Search Results
+
+A second, more targeted search found several references worth mining next.
+
+**Real-increment cycle lemmas.**  Spitzer's combinatorial lemma is closer to
+the weighted setting than the ordinary integer ballot theorem, because it is
+phrased for cyclic permutations and partial sums of real increments.
+
+- Frank Spitzer, "A combinatorial lemma and its application to probability
+  theory", Trans. Amer. Math. Soc. 82 (1956), 323-339,
+  <https://www.jstor.org/stable/1993051>
+- The same theme appears in "A combinatorial theorem for partial sums",
+  <https://www.math.ucsd.edu/~ronspubs/63_03_partial_sums.pdf>
+
+Read for current work:
+
+- This is the best match for converting weighted shielding schedules into
+  cyclic prefix-excursion statements.
+- It still lacks the nonstationary weights $P^A_{k+1,q}C(k)$, so it should be
+  treated as structural guidance, not a direct import.
+
+**Symbolic bounded discrepancy.**  Berthé's survey material explicitly frames
+symbolic discrepancy for letters and factors, and notes bounded-discrepancy
+phenomena for Sturmian factors/cylinders.
+
+- Valérie Berthé, "Topological methods for symbolic discrepancy",
+  <https://www.matrix-inst.org.au/wp_Matrix2016/wp-content/uploads/2020/01/berthe.pdf>
+- Valérie Berthé, "Words with low discrepancy function and dynamical systems",
+  <https://ligm.univ-eiffel.fr/~beal/Teaching/M2UGE/2025/LectureValerieBerthe2025.pdf>
+
+Read for current work:
+
+- The vocabulary "symbolic discrepancy for factors" is probably better than
+  generic "random walk excursions" for the AB phase-compatibility branch.
+- This may help formulate bad AB shift classes as factor/cylinder discrepancy
+  events.
+
+**Christoffel conjugacy and circular balance.**  The phase-null probe is
+explicitly cyclic.  Results that characterize conjugates of Christoffel words
+and circularly balanced words are therefore relevant.
+
+- "Some Results on Digital Segments and Balanced Words",
+  <https://arxiv.org/html/2211.09417v3>
+- "On the conjugates of Christoffel words",
+  <https://dmtcs.episciences.org/16860/pdf>
+- "On Christoffel Classes",
+  <https://www.numdam.org/item/10.1051/ita%3A2005038.pdf>
+
+Read for current work:
+
+- Circular balance may be the right finite-row language for separating actual
+  AB phases from bad cyclic shifts.
+- The proof still has to incorporate the forced suffix's quotient/amplitude
+  data; Christoffel theory only controls the AB side.
+
+**Max-plus separation.**  The adjusted ridge-envelope no-gap form is an
+ordinary maximum of affine functions, but tropical/max-plus separation
+language may help organize finite certificates.
+
+- Stéphane Gaubert and Ricardo Katz, "Max-plus convex geometry",
+  <https://www.cmap.polytechnique.fr/~gaubert/PAPERS/GaubertKatzRelmics.pdf>
+- "Tropical Halfspaces",
+  <https://library.slmath.org/books/Book52/files/21joswig.pdf>
+- Max-plus external representations and separation,
+  <https://arxiv.org/pdf/0908.1586>
+
+Read for current work:
+
+- These references support treating $F(t)$ as an envelope/separation object.
+- They are unlikely to solve the integer obstruction, but they may suggest
+  smaller certificate forms for envelope no-gap failures.
