@@ -31,8 +31,11 @@ Files currently at root pending cleanup/move (intended for `integer-supply/`,
 `step3-closure-cocycle-probe-log.md`,
 `step3-centered-envelope-working-log.md`,
 `integer-admissibility-proof-outline.md`,
+`integer-admissibility-exact-lemmas.md`,
+`step4-weighted-debt-barrier.md`,
+`step4-shifted-margin-proof-attempt.md`,
+`step4-shifted-margin-falsification-spike.md`,
 `step3-integer-itinerary-ab-mismatch-spike.md`,
-`integer-admissibility-program-status-2026-06-17.md`,
 `ab-green-floor-loss-program.md`, `theoretical-overview-map.md`.
 
 ## Cycle Program
@@ -141,22 +144,47 @@ Files currently at root pending cleanup/move (intended for `integer-supply/`,
 - `step3-closure-cocycle-probe-log.md` is the append-style empirical log for
   the closure-cocycle / entry-barrier thread.  It records falsification gates,
   entry-barrier probes, triangular-address certificates, and sequential reads.
+- `step3-low-entry-barrier-hypothesis.md` isolates the active Lemma 2B spike:
+  low entry is not automatic for generic AB-like words, while actual cycle
+  supply now runs through the residue-lift identity and a two-sided
+  upper-scale / lift-zero theorem.
 - `step3-integer-itinerary-ab-mismatch-spike.md` isolates the current hard
   bridge inside Step 3: proving that a long high suffix that is an integer
   itinerary of the triangular quotient is incompatible with AB-like
   lower-envelope geometry.
-- `integer-admissibility-program-status-2026-06-17.md` is a dated high-level
-  orientation report for the integer cycle admissibility bound program:
-  current proof shape, evidence, debt, challenges, and recommended next work.
 - `integer-admissibility-proof-outline.md` is the theorem-facing lemma ledger
-  for the current integer admissibility route.  It records the proof chain,
-  lemma statuses, and the shifted-hull Step 4 target.
+  and current entry point for the integer admissibility route.  It records the
+  proof chain, provenance, evidence anchors, lemma statuses, and the
+  shifted-margin / endpoint-height Step 4 target.  The current top-of-chain
+  cleanup splits Lemma 1 into centered-cell coordinates versus cycle import,
+  while Lemma 2 now separates exact zero-tail algebra from the asymptotically
+  closed AB-minimax low-entry supply for fixed linear caps.
+- `integer-admissibility-exact-lemmas.md` collects the stable exact algebra
+  used by the proof outline as E1-E7: triangular address, zero-tail itinerary,
+  suffix residue, affine suffix, global shadow with the integer-cycle lift
+  corollary, pullback fence, and witness-damage lemmas.
+- `step4-shifted-margin-proof-attempt.md` derives the direct contrapositive
+  form of Lemma 5 from the exact zero-address and quotient-rigidity inputs,
+  and reduces the missing algebra to active-suffix bad-interval separation.
+  The current hard target is ordered mismatch amplification for the endpoint
+  coupled-gap barrier, with one-witness ceiling-field margins in
+  `tools/probe_step4_ceiling_fields.py` and endpoint mismatch-pressure
+  diagnostics in
+  `tools/probe_step4_mismatch_pressure.py`.
+- `step4-shifted-margin-falsification-spike.md` formulates the algebraic
+  hypothesis layers behind Lemma 5 and prioritizes falsification attempts:
+  stress the strong continuum shifted margin, but use the endpoint-height split
+  as the current proof-facing reduction, with a residual low-endpoint
+  no-gap debt.
 - `step3-centered-envelope-working-log.md` is the fresh append-style log for the
   current Step 3.2 centered-envelope phase.  It tracks the proof and probe
   work around $X_{B+t}=P_tX_B+H_t$, direct centered damage
-  $G_A^-(w)\gg1/n$, the high-AB-ridge / low-word-height witness condition,
-  and the fallback scale-transfer ratio
+  $G_A^-(w)\gg1/n$, the high-AB-ridge / low-word-height diagnostics, the
+  shifted-margin Step 4 formulation, and the fallback scale-transfer ratio
   $(R_H+\operatorname{edge}_n)/X_B$.
+- `archive/integer-admissibility-program-status-2026-06-17.md` is the archived
+  dated status snapshot from before the shifted-margin simplification.  Keep it
+  for historical orientation, not as the current proof target.
 - `torus-analytic/analytic-residue-bridge.md` records the first analytic / adelic detour for
   the cyclic numerator residue problem and narrows it to primewise residue
   distribution on structured high-floor word families.

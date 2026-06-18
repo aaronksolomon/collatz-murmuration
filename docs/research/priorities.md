@@ -80,14 +80,13 @@ normalized base-lift closure error $K_j(w)$.  For this thread, prioritize the
 foundational lemma sequence and restricted AB-perturbation barrier before
 returning to broad data scans.
 
-Latest Step 3 update: the entry barrier has been sharpened again into
-triangular address bits and integer-itinerary suffixes.  Low base entry is
-equivalent to a zero high-address tail, hence to the high suffix being an
-ordinary integer parity itinerary of a derived triangular quotient $q_B$.  The
-current hard bridge is recorded in
-`step3-integer-itinerary-ab-mismatch-spike.md`: prove that a long
-integer-itinerary suffix forces lower-envelope / Green damage.  Treat H2/H4
-only as audit families, not theorem coordinates.
+Latest Step 3 update: low-entry supply now closes asymptotically for fixed
+linear caps.  AB minimax and Lemma M put a genuine cycle minimum below the cap,
+the residue-lift identity forces a lift-zero root, and the triangular address
+lemma turns that root into a zero high-address tail.  The current hard bridge
+has moved downstream: prove that the supplied low-entry shadow violates the
+AB-centered lower fence through global pullback or the Step 4 upper-contact
+branch.  Treat H2/H4 only as audit families, not theorem coordinates.
 
 Centered-envelope update: the bridge has narrowed to the exact suffix-affine
 coordinate
@@ -106,18 +105,69 @@ centered AB-envelope damage:
 G_A^-(w)\gg 1/n.
 ```
 
-The working sufficient condition is a one-coordinate witness:
+The current Step 4 object is the shifted AB-ridge lower-hull margin
+$\mu_s(X;f)$.  The strong continuum template is:
 
 ```math
-h_A(j)\ge a_0m_A,\qquad h_w(j)\le a_1m_A,\qquad a_0>a_1.
+\inf_{X\in I_s(f,M)}\mu_s(X;f)\ge\eta.
 ```
 
-Empirically, forced low-entry records place a word near-trough on a high AB
-ridge phase.  Scale transfer, $X_B\gg R_H+\operatorname{edge}_n$, remains the
-fallback mechanism for producing such a witness if the direct argument stalls.
-The existing AB $C/n$ work should be followed only through centered
-active-well stability and Green/slack coordinates.  Avoid importing generic
-H2-shell complexity into the Step 3 theorem statement.
+Empirically, forced low-entry records place low word height against high
+shifted AB-ridge coordinates.  Expanded basins, the lower-hull $\tau_R$
+diagnostic, and scale transfer $X_B\gg R_H+\operatorname{edge}_n$ remain useful
+mechanisms and fallback routes, but after the endpoint split the current
+proof-facing statement is the shifted-margin / endpoint-height obstruction.
+The existing AB $C/n$ work
+should be followed through the centered defect coordinate $G_A^-$ directly.
+Active-well localization is only a derived interpretation and must specify its
+distance scale; avoid importing generic H2-shell complexity into the Step 3
+theorem statement.
+
+Latest Lemma 5 refinement: the shifted-margin obstruction now splits by the
+upper endpoint AB ridge height.  High-endpoint bad cells give fixed centered
+defect immediately and are incompatible with Lemma 1's
+$G_A^-(w)\le C_{\text{AB}}/n$ stability cell for large rows.  The remaining
+mechanical Step 4 debt is the low-endpoint residual:
+
+```text
+low endpoint ridge + forced zero-address suffix + upper-band endpoint
+  -> adjusted-envelope no-gap.
+```
+
+This makes Lemma 1 and the suffix-band upper gate $M$ more central.  Lemma 1
+should be split into the centered-cell coordinate statement
+$m(w)\ge f m_A$, $G_A^-(w)\le C_{\text{AB}}/n$ and the harder
+cycle-to-cell import.  Lemma 2 should be split into the exact zero-tail
+equivalence and the now-closed asymptotic low-entry supply theorem, with the
+older entry-barrier route kept only as a diagnostic fallback for generic
+AB-like words.
+Do not treat the high-endpoint centered-defect discharge as bypassing Lemma 5;
+it is a case split inside the Lemma 5 proof.
+
+Latest global-pullback refinement: the integer-contact bridge is no longer a
+suffix-only problem.  Low entry gives an exact rooted integer shadow
+
+```math
+X_{j+t}=q_t+A_tE,
+\qquad
+E=\frac{T_j(R_j)-R_j}{1-3^u/2^n}.
+```
+
+Lemma 1 supplies a global AB lower fence, so small centered damage forces
+
+```math
+E\ge
+\Theta_{\text{all}}(f,C/n)
+:=
+\max_t
+\frac{(f+h_A(j+t)/m_A-C/n)m_A-q_t}{A_t}.
+```
+
+The new main theorem target in the supplied exact-cycle branch is
+$\Theta_{\text{all}}(f,C/n)>0$.  The suffix upper gate remains important as a
+Step 4 exploitation branch, but high suffix can merely move damage outside the
+suffix.  Use `tools/probe_high_suffix_escape.py` to track suffix slack and
+global slack separately.
 
 Possible unbounded-trajectory extension: the same AB-shadow machinery may have
 a finite-stopping analogue distinct from the cycle closure argument.  For a
@@ -181,22 +231,25 @@ Current working order:
    `step3-closure-cocycle-proof-sequence.md`,
    `step3-closure-cocycle-probe-log.md`, and
    `step3-integer-itinerary-ab-mismatch-spike.md`, with new append work in
-   `step3-centered-envelope-working-log.md`.  The immediate target is direct
-   centered AB-envelope damage:
+   `step3-centered-envelope-working-log.md` and the theorem-facing ledger in
+   `integer-admissibility-proof-outline.md`.  The immediate target is the
+   global pullback barrier:
 
    ```math
-   \ell_j=0\ (B\le j<n-C)
-   \Rightarrow G_A^-(w)\gg 1/n.
+   \Theta_{\text{all}}(f,C/n)>0.
    ```
 
-   The working subtarget is the word-near-trough witness on a high AB ridge:
+   The shifted-margin lower-hull lemma remains the upper-contact / Step 4
+   exploitation branch:
 
    ```math
-   h_A(j)\ge a_0m_A,\qquad h_w(j)\le a_1m_A,\qquad a_0>a_1.
+   \inf_{X\in I_s(f,M)}\mu_s(X;f)\ge\eta.
    ```
 
-   Scale transfer remains a fallback route for proving the low word-height
-   part of the witness.
+   After the endpoint-height split, the proof-facing subtarget is the residual
+   low-endpoint no-gap case.  The old word-near-trough / high-AB-ridge witness,
+   expanded-basin constants, and scale transfer remain diagnostics and fallback
+   proof mechanisms.
 2. **Tail/cap certification with integer-supply strata.**  Keep
    `integer-supply/integer-tree-cylinder-program.md` as the active theorem candidate, but do
    not treat named cylinders as the main symbolic mechanism.  The immediate

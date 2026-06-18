@@ -144,17 +144,26 @@ low base entry
   <=> zero high triangular address tail
   <=> high suffix is an integer parity itinerary of q_B
 
+low-entry shadow
+  => X_{j+t}=q_t+A_tE
+
 AB-like high-floor / low-Green geometry
-  => thick high triangular address tail
+  => global AB lower fence
+  => pullback threshold Theta_all
 ```
 
 Current written source:
 
 - `step3-closure-cocycle-proof-sequence.md`
 - `step3-closure-cocycle-probe-log.md`
+- `step3-low-entry-barrier-hypothesis.md`
 - `step3-integer-itinerary-ab-mismatch-spike.md`
 - `step3-centered-envelope-working-log.md`
-- `integer-admissibility-program-status-2026-06-17.md`
+- `integer-admissibility-proof-outline.md`
+- `integer-admissibility-exact-lemmas.md`
+- `step4-shifted-margin-proof-attempt.md`
+- `step4-shifted-margin-falsification-spike.md`
+- `archive/integer-admissibility-program-status-2026-06-17.md`
 - `step3-integer-supply-summary.md`
 - `step3-algebraic-formulation-spike.md`
 
@@ -167,6 +176,13 @@ Current tool surface:
 - `tools/probe_integer_itinerary_shadow_phase.py`
 - `tools/analyze_shadow_phase_separation.py`
 - `tools/certify_integer_itinerary_shadow_identity.py`
+- `tools/certify_step4_lower_hull.py`
+- `tools/probe_step4_shifted_margin.py`
+- `tools/probe_step4_bad_interval.py`
+- `tools/probe_step4_ceiling_fields.py`
+- `tools/probe_step4_mismatch_pressure.py`
+- `tools/probe_high_suffix_escape.py`
+- `tools/probe_step4_discrete_tail_admissibility.py`
 
 Current read:
 
@@ -178,37 +194,65 @@ Current read:
   tested rows;
 - H2/H4/swap-depth labels are only audit families, not theorem coordinates;
 - the current bridge uses the affine suffix form
-  $X_{B+t}=P_tX_B+H_t$ and the shadow-basin scale
-  $(R_H+\operatorname{edge}_n)/X_B$;
+  $X_{B+t}=P_tX_B+H_t$ and the one-dimensional shifted-margin lower hull
+  $\mu_s(X;f)$ on an admissible suffix band;
+- the newer global bridge uses the whole rooted shadow
+  $X_{j+t}=q_t+A_tE$ and the pullback threshold
+  $\Theta_{\text{all}}(f,C/n)$;
 - the existing AB $C/n$ work should be reused only through centered
-  active-well stability, $G_A^-=O(1/n)$, rather than through generic H2 shell
-  classification;
+  defect stability, $G_A^-=O(1/n)$, rather than through generic H2 shell
+  classification or unstated fixed-distance active-well assumptions;
 - the current centered probes show a stronger route: forced low-entry records
-  are far outside the $G_A^-=O(1/n)$ cell because a word near-trough lands on a
-  high AB-ridge phase.
-- `integer-admissibility-program-status-2026-06-17.md` is the quick entry
-  point for new agents: it summarizes the proof shape, evidence, formal proof
-  debt, and Step 4 expanded-basin challenge.
+  are far outside the $G_A^-=O(1/n)$ cell because the integer shadow cannot
+  clear the global AB lower fence with the allowed correction;
+- `integer-admissibility-proof-outline.md` is the current quick entry point:
+  it supersedes the dated status snapshot with the global-pullback spine, the
+  shifted-margin Step 4 exploitation branch, and a lemma-by-lemma proof ledger.
 
 Immediate artifact:
 
-- finish promoting the triangular itinerary and affine suffix identities to
-  clean lemmas;
-- attack the direct centered-envelope damage lemma
+- work from the top of the proof ledger: split Lemma 1 into the centered-cell
+  coordinate statement and the harder cycle-to-cell import; Lemma 2 now has
+  exact zero-tail equivalence plus asymptotic AB-minimax low-entry supply for
+  fixed linear caps, with entry-barrier probes kept as diagnostics for generic
+  AB-like words;
+- attack the falsifiable global pullback hypothesis: in the Lemma 1 centered
+  cell and supplied lift-zero low-entry branch, the shadow threshold should
+  satisfy $\Theta_{\text{all}}(f,C/n)>0$;
+- finish promoting the triangular itinerary, finite suffix residue, and affine
+  suffix identities to clean lemmas;
+- use the direct centered-envelope damage lemma as the consequence of global
+  pullback separation
 
   ```math
-  \ell_j=0\ (B\le j<n-C)
+  E<\Theta_{\text{all}}(f,C/n)
   \Rightarrow G_A^-(w)\gg 1/n;
   ```
 
-- prove or falsify the current sufficient witness condition
+- prove or falsify the current endpoint-height Step 4 lemma
 
-  ```math
-  h_A(j)\ge a_0m_A,\qquad h_w(j)\le a_1m_A,\qquad a_0>a_1;
+  ```text
+  high endpoint -> fixed centered defect by Lemma 1;
+  low endpoint -> residual adjusted-envelope no-gap.
   ```
 
-- keep scale transfer, $X_B\gg R_H+\operatorname{edge}_n$, as the fallback
-  mechanism for proving the low word-height part of that witness.
+- use `step4-weighted-debt-barrier.md` as the current short entry point for
+  Lemma 5 / Step 4: the exact reductions lead to a one-dimensional
+  threshold-forces-band-exit / bad-interval infeasibility problem, now
+  sharpened to the endpoint coupled-gap barrier, exact weighted-debt identity,
+  and no-indefinite-shielding proof debt;
+- use `step4-shifted-margin-proof-attempt.md` as the detailed derivation log
+  behind that shorter weighted-debt barrier note;
+- use `step4-shifted-margin-falsification-spike.md` as the active guide:
+  try to break the strong continuum lemma algebraically, but treat the
+  low-endpoint residual as the proof-facing target after the endpoint split;
+- use `tools/probe_step4_ab_phase_null.py` and
+  `tools/probe_step4_weighted_debt.py` for the current Lemma 5 diagnostics:
+  the former tests AB phase sensitivity, while the latter verifies the exact
+  local debt identity behind the coupled-gap recurrence;
+- keep expanded basins, lower-hull $\tau_R$, and scale transfer as diagnostics
+  or fallback proof mechanisms, not as the current theorem-facing Step 4
+  statement.
 
 ## Finite-Stopping / No-Divergence Shadow Analogue
 
