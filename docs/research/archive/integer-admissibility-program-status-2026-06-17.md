@@ -2,11 +2,16 @@
 
 Date: 2026-06-17
 
+Archive note: this snapshot is historical.  The current theorem-facing entry
+point is `../integer-admissibility-proof-outline.md`, which supersedes the
+Step 4 expanded-basin / ridge-witness framing below with the shifted-margin
+lower-hull formulation.
+
 Purpose: quick orientation for agents entering the integer cycle admissibility
 bound program.  This is a status snapshot, not a proof document.  Detailed
-append logs remain in `step3-closure-cocycle-probe-log.md`,
-`step3-integer-itinerary-ab-mismatch-spike.md`, and
-`step3-centered-envelope-working-log.md`.
+append logs remain in `../step3-closure-cocycle-probe-log.md`,
+`../step3-integer-itinerary-ab-mismatch-spike.md`, and
+`../step3-centered-envelope-working-log.md`.
 
 ## Executive Read
 
