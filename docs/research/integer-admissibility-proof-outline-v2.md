@@ -1,6 +1,7 @@
 # Integer Admissibility Proof Outline v2
 
 Date: 2026-06-18
+Status audit: 2026-06-19
 
 **Purpose.** A theorem-facing proof outline for the integer cycle admissibility
 bound.  This replaces the working ledger in
@@ -9,6 +10,55 @@ artifacts alongside the core logic.  The exact lemmas formerly in
 `integer-admissibility-exact-lemmas.md` are folded in here.  Each lemma has a
 clean statement, a status, a proof route, and an explicit list of remaining
 debts.
+
+**Current map.** This is still a working proof outline, not a final polished
+proof.  The latest L1B work has replaced the old monolithic "cycle-to-cell
+import" by a branch-reduction scaffold: AB minimax supplies the upper scale and
+low-entry mechanism, the suffix upper-gate branch is mostly L5B bookkeeping,
+and the high-suffix stable branch reduces back to L5-main.  The active
+discovery crux is now L5-main: the hard-band one-cone / phase-alignment
+problem for the exact low-entry singleton shadow.
+
+---
+
+## External Review Context
+
+This note concerns the accelerated Collatz map, where each step records whether
+the odd branch was used before dividing by $2$.  A length-$n$ parity word
+$w=w_0\cdots w_{n-1}$ with $u$ odd steps defines an affine return map.  The
+row $(n,u)$ is the set of all such words, and the positive-denominator regime
+is $D=2^n-3^u>0$.
+
+A positive integer cycle would give a parity word whose cyclic affine fixed
+coordinates are all positive integers.  The program studies which rows and
+words can remain integer-admissible after known finite and structural
+exclusions.  The main theorem target is asymptotic: for all sufficiently large
+positive-denominator rows, no surviving positive integer cycle candidate
+exists.
+
+Core terms used below:
+
+- **Accelerated branches:** $C_0(x)=x/2$ and $C_1(x)=(3x+1)/2$.
+- **Cyclic fixed-coordinate profile:** the real cycle coordinates
+  $X_{t+1}=C_{w_t}(X_t)$ for a word $w$.
+- **AB word:** the same-row balanced/mechanical extremal word used as the
+  comparison profile.  Its minimum is $m_A$ and its centered heights are
+  $h_A(t)=X_A(t)-m_A$.
+- **Floor and centered defect:** $m(w)=\min_t X_t(w)$ and
+  $G_A^-(w)$ measures how far the centered profile of $w$ drops below the
+  centered AB profile.
+- **AB-centered stability cell:** the dangerous regime where
+  $m(w)\ge f m_A$ and $G_A^-(w)\le C_{\mathrm{AB}}/n$.
+- **Triangular address and low entry:** the least residue $R$ is written in
+  bits $\ell_t$; $R<2^B$ means all high address bits vanish, forcing an
+  ordinary integer itinerary on the suffix beginning at $B$.
+- **Integer shadow:** the quotient orbit $q_t$ determined by the triangular
+  address.  On a zero-address suffix it follows the same branch maps as
+  $X_t$.
+- **Correction parameter:** $E$ is the homogeneous gap in the global shadow
+  identity $X_t=q_t+A_tE$.  In the exact lift-zero cycle branch, $E=0$.
+- **Pullback threshold:** $\Theta_{\mathrm{all}}$ is the minimum correction
+  forced by the AB lower fence; proving it is positive contradicts $E=0$.
 
 ---
 
@@ -19,9 +69,11 @@ strip, no positive integer cycle of parity length $n$ and odd-step count $u$
 exists.
 
 The proof is by contradiction: assume a large surviving integer cycle
-candidate, place it in the AB-centered stability cell, derive a lower bound on
-the correction parameter $E$, and show it forces centered AB-envelope damage
-incompatible with that cell.
+candidate and route it through the L1 branch architecture.  On the centered
+AB-stability branch, derive a lower bound on the correction parameter $E$ and
+show it forces centered AB-envelope damage incompatible with that cell.  The
+remaining L1B complement branches must either be excluded directly or folded
+into the same L5/L5B damage mechanisms.
 
 ---
 
@@ -65,8 +117,10 @@ $s = w_B \cdots w_{N-1}$, $L = N - B$.
 
 Assume a large surviving integer cycle candidate.
 
-1. **L1** places it in the AB-centered dangerous cell:
-   $m(w) \geq f m_A$,  $G_A^-(w) \leq C_{\mathrm{AB}}/n$.
+1. **L1** gives the branch architecture.  The stable branch is the
+   AB-centered dangerous cell
+   $m(w) \geq f m_A$,  $G_A^-(w) \leq C_{\mathrm{AB}}/n$; the complement
+   branches are low floor, centered damage, or low-entry/contact failure.
 2. **L2** supplies a low-entry root $R_j < 2^B$ and a long zero-address
    suffix.
 3. **L3** shows the long zero-address suffix forces $q_B = r_2(s)$, removing
@@ -77,19 +131,22 @@ Assume a large surviving integer cycle candidate.
 5. **L5** applies the L1 lower fence to the shadow to force
    $E \geq \Theta_{\mathrm{all}}(f, C_{\mathrm{AB}}/n)$.
    In the lift-zero branch ($E = 0$), the proof closes if the main L5 debt
-   proves $\Theta_{\mathrm{all}}(f, C_{\mathrm{AB}}/n) > 0$.
+   proves $\Theta_{\mathrm{all}}(f, C_{\mathrm{AB}}/n) > 0$.  The current
+   reduced form of this debt is the hard-band one-cone phase-separation
+   problem.
 6. **L5B** handles the upper-contact branch: if the shadow supplies a suffix
    upper gate, split on endpoint ridge height.
    High endpoint gives fixed centered defect directly via L6.
    Low endpoint has a final-scale local no-shield proof candidate; the
-   remaining work is theorem-facing bookkeeping of hypotheses and constants.
+   remaining work appears to be theorem-facing bookkeeping of hypotheses and
+   constants.
 7. **L6** converts any pullback or shifted-margin witness into centered
    AB-envelope damage $G_A^-(w) \geq \delta_*$.
 8. **L7** contradicts $G_A^-(w) \leq C_{\mathrm{AB}}/n$ for large rows.
 
 ---
 
-## Lemma 1: Cycle-to-Centered-Cell Import
+## Lemma 1: Cycle-to-Centered-Cell Branch Reduction
 
 ### L1A: Centered Stability Cell (definition)
 
@@ -110,27 +167,65 @@ X_t(w) \geq f m_A + h_A(t) - C_{\mathrm{AB}} m_A / n.
 
 ---
 
-### L1B: Cycle Survivor Import
+### L1B: Cycle Survivor Branch Reduction
 
-**Statement.** Every large surviving integer cycle candidate (not excluded by
-any prior finite bound) lies in $\mathcal{D}_{\mathrm{AB}}(f, C_{\mathrm{AB}})$
-for some fixed $f > 0$ and row-scale constant $C_{\mathrm{AB}}$.
+**Statement.** Every large surviving integer cycle candidate is routed into
+one of the following branches:
 
-**Status.** The hardest global debt.  Partial foundations exist from AB
-minimax / Green floor-loss theory.  The key missing piece is connecting
-cycle-survival directly to $G_A^-(w) \leq C_{\mathrm{AB}}/n$.
+- the centered AB stability cell
+  $\mathcal{D}_{\mathrm{AB}}(f, C_{\mathrm{AB}})$;
+- a low-floor branch $m(w)<f m_A$;
+- a centered-damage branch $G_A^-(w)>C_{\mathrm{AB}}/n$;
+- a low-entry/contact failure branch, to be excluded by the low-entry damage
+  theorem or finite-front handling.
 
-**Proof Route.** Use AB-centered stability in the coordinates $m(w)/m_A$
-and $G_A^-(w)$.  Avoid fixed active-well distance assumptions: the
-theorem-facing gate is the numeric centered-defect bound.
+The L2--L7 contradiction chain works on the first branch.  The theorem closes
+when the other branches are also discharged.
+
+**Status.** Structured and substantially reduced, but not yet a finished
+theorem statement.  AB minimax supplies the needed upper scale and feeds L2B
+low-entry.  The focused low-entry damage work reduces the suffix upper-gate
+case to L5B and the high-suffix escape case to L5-main.  Thus L1B is no longer
+the independent hardest discovery debt; its remaining work is mostly branch
+bookkeeping and complement exclusion, with a real dependency on L5-main for
+the high-suffix stable branch.  Current notes:
+`lemma1b-cycle-to-centered-cell-spike.md` and
+`lemma1b-low-entry-damage-spike.md`.
+
+**Proof Route.** Treat L1B as a branch reduction, not as a single opaque
+import.  Use AB-centered stability in the coordinates $m(w)/m_A$ and
+$G_A^-(w)$ for the stable branch, and prove a zero-address low-entry damage
+alternative:
+
+```math
+\ell_t=0\quad(B\leq t<N)
+\Longrightarrow
+m(w)<f m_A\quad\text{or}\quad G_A^-(w)>C/n.
+```
+
+Equivalently, a high-floor centered-small survivor must have a high address
+bit in the forced suffix.  In the current split:
+
+- suffix upper gate $\Rightarrow$ L5B shifted-margin endpoint algebra gives
+  fixed centered damage;
+- high-suffix escape $\Rightarrow$ L5-main global pullback positivity / hard
+  one-cone phase separation;
+- finite-front and low-floor alternatives must be stated separately.
+
+Avoid fixed active-well distance assumptions: the theorem-facing gate is the
+numeric centered-defect bound.
 
 **Debts.**
-- State exact hypotheses under which a cycle survivor must satisfy
-  $G_A^-(w) \leq C_{\mathrm{AB}}/n$.
-- Fix the admissible floor gate $f$ (currently calibrated at $f = 0.15$;
-  must become a theorem-stated constant).
-- Import or prove the floor side $m(w) \geq f m_A$ in the same theorem,
-  not as a downstream assumption.
+- State the final branch theorem with a fixed root choice, cap $B(n)$, suffix
+  stop $N=n-C$, floor constant $f$, and centered constant
+  $C_{\mathrm{AB}}$.
+- Fix the admissible floor gate $f$ (currently calibrated around $f = 0.15$)
+  as a theorem-stated constant, or keep the low-floor branch as an explicit
+  alternative.
+- Formalize the low-entry damage theorem and identify exactly where it invokes
+  L5B versus L5-main.
+- Prove complement exclusions, or explicitly keep the proof chain conditional
+  on the centered-cell branch until those exclusions are available.
 - Separate the asymptotic row argument from finite-front exceptions.
 - Any active-well localization corollary must specify the protected distance
   scale or the AB well spacing; it is downstream of the centered gate.
@@ -308,22 +403,49 @@ L2B and the cycle-lift corollary give $E = 0$.  The theorem therefore requires
 \Theta_{\mathrm{all}}(f, C_{\mathrm{AB}}/n) > 0.
 ```
 
-**Status.** Sharp theorem target.  Empirically supported on checked rows and
-caps; not proved asymptotically.  The current recovery note is
-`lemma5-global-pullback-positivity.md`.
+**Status.** Current central discovery crux.  The global-pullback work has
+reduced the hard case to a narrow hard band with credit width $O(m_A/n)$.
+Within that band, closed algebra supplies a global low-credit trough; the
+first mismatch after the trough is forced to be a positive child; and the
+one-cone lattice gap is the same obstruction as the pulled-back active-cell
+interval.  The current snapshot is `lemma5-crux-ledger.md`; the longer recovery
+note is `lemma5-global-pullback-positivity.md`.
 
 **Debts.**
 - **Main debt.** Prove $\Theta_{\mathrm{all}}(f, C_{\mathrm{AB}}/n) > 0$ in the
-  supplied lift-zero low-entry branch.  The most promising approach is to
-  combine the AB ridge geometry (lower fence from L1A) with the exact shadow
-  $q_t$ orbit, showing the maximum over $t$ must be positive for large enough
-  rows.
+  supplied lift-zero low-entry branch.
+- In the hard band, prove a one-cone gap or transported suffix numerator
+  separation.  With $t$ the first positive-child mismatch,
+
+  ```math
+  \Delta_t
+  =
+  \min\{\rho^A_t-Dy>0:\ y\equiv R_t\pmod {2\cdot3^o}\}
+  >
+  D\mathcal B
+  ```
+
+  or equivalently prove that the transported numerator
+
+  ```math
+  0<
+  \Gamma_t
+  =
+  3^o\rho^A_t-D(2^\ell r_2(s)-c_v)
+  \le
+  D3^o\mathcal B
+  ```
+
+  cannot occur under the full legal low-entry singleton hypotheses.
+- Keep the AB-conditioned zero-tail damage route active as a possible bypass:
+  prove row-scaled centered damage or scale escape before selecting the
+  first positive-child cone.  If the proof immediately selects that cone, it
+  reduces back to the $\Delta_t/\Gamma_t$ alignment problem.
 - Explain why any suffix-safe or high-suffix escape still has a whole-cycle
   pullback witness, possibly outside the forced zero-address suffix.
-- Determine whether the proof uses AB ridge geometry, integer-shadow excursion
-  bounds, discrete suffix congruence, or the global phase/order relation among
-  these structures.
 - Separate finite-front behavior from the asymptotic argument.
+- Treat trajectory and hard-band enumeration data as diagnostics only; they do
+  not replace the asymptotic phase-separation proof.
 - If extending later to near-cycles, identify the corresponding nonzero $\Phi$
   separately.
 
@@ -455,14 +577,14 @@ are fixed.
 | Lemma | Status | Remaining Debt |
 |---|---|---|
 | L1A: Cell definition | Done | None |
-| L1B: Cycle-to-cell import | Open (hard) | Show cycle survivors satisfy $G_A^- \leq C_{\mathrm{AB}}/n$; fix $f$ as theorem constant |
+| L1B: Cycle-to-cell branch reduction | Structured / reduced | Formalize low-entry damage and low-floor complement branches; high-suffix stable branch depends on L5-main |
 | L2A: Zero-tail equivalence | Done (exact) | Notation / indexing cleanup |
 | L2B: Low-entry supply | Asymptotically closed | Fix cap regime $B(n)$; compute $n_0$ from Baker constant |
 | L3: Suffix fixes $q_B$ | Done (exact) | Formalize one-bit lifting; state growth condition $L > 2B$ |
 | L4A: Affine suffix identity | Done (exact) | Promote to proof text with consistent indexing |
 | L4B: Global shadow + cycle-lift | Done (exact) | Promote whole-cycle version alongside suffix version |
 | L5 (exact part): Pullback fence | Done (exact) | None for the fence itself |
-| L5 (main debt): $\Theta_{\mathrm{all}} > 0$ | **Open (hard)** | Prove global pullback separation in lift-zero branch |
+| L5 (main debt): $\Theta_{\mathrm{all}} > 0$ | **Open (current central crux)** | Prove hard-band one-cone / transported-suffix phase separation, or a genuine AB-conditioned zero-tail bypass |
 | L5B: Step 4 endpoint split | Final-scale proof candidate | Formalize local no-shield lemma, constants, suffix class, and finite-front handling |
 | L6: Witness-damage | Done (exact) | Notation cleanup |
 | L7: Contradiction | Formal once L5/L5B close | Fix $n_0$ from $\delta_*$ and $C_{\mathrm{AB}}$ |
@@ -471,19 +593,18 @@ are fixed.
 
 ## What the Proof Still Needs
 
-There are two hard, discovery-level open debts.  L5B now looks like a
-subsidiary formalization problem at the final fixed-defect scale; the stronger
-$\eta\approx1$ shifted-margin statement remains a useful stress target but is
-not required for the large-row theorem.
+The current state is asymmetric.  L1B is no longer best read as a single
+unknown import; it is a branch-reduction scaffold with a clear low-entry
+damage target.  L5B looks like a subsidiary formalization problem at the final
+fixed-defect scale.  The active discovery-level debt is L5-main.
 
-**Debt A: Cycle-to-cell import (L1B).**  Prove that every large surviving
-integer cycle candidate lies in $\mathcal{D}_{\mathrm{AB}}(f, C_{\mathrm{AB}})$.
-This is the global import of cycle survival into the centered AB-stability
-coordinates.  It requires showing both $m(w) \geq f m_A$ and
-$G_A^-(w) \leq C_{\mathrm{AB}}/n$ hold simultaneously for any cycle
-survivor not already excluded by finite bounds.
+**Debt A: L1B branch formalization.**  Write the branch theorem cleanly:
+large survivors either enter $\mathcal{D}_{\mathrm{AB}}(f,C_{\mathrm{AB}})$,
+fall below the floor gate, sustain row-scaled centered damage, or fail the
+low-entry/contact requirements.  The suffix upper-gate branch is expected to
+route through L5B.  The high-suffix centered branch routes through L5-main.
 
-**Debt B: Global pullback separation (L5, main part).**  Prove
+**Debt B: Global pullback / hard-band phase separation (L5-main).**  Prove
 
 ```math
 \Theta_{\mathrm{all}}(f, C_{\mathrm{AB}}/n) > 0
@@ -493,7 +614,8 @@ in the lift-zero low-entry branch supplied by L2.  This is the
 theorem-level core of Step 3/Step 5: the AB lower fence forces the
 homogeneous correction $E$ above zero, but the exact cycle branch forces
 $E = 0$, giving a contradiction — provided the threshold is shown to be
-genuinely positive.
+genuinely positive.  The current reduced form is the one-cone / transported
+suffix alignment problem in `lemma5-crux-ledger.md`.
 
 **Subsidiary debt (L5B):** The low-endpoint residual no-gap lemma in the
 upper-contact Step 4 branch.  The current local endpoint-neighbor proof
@@ -506,8 +628,16 @@ constant bookkeeping, not a fresh broad search unless a formal check breaks.
 
 - `integer-admissibility-exact-lemmas.md` — the stable exact algebra (E1–E7)
   that has been folded into this outline; retained as a clean algebra reference.
+- `lemma1b-cycle-to-centered-cell-spike.md` — active L1B branch-reduction note:
+  AB/Green foundations, reviewer consensus, and L1B-direct probe queue.
+- `lemma1b-low-entry-damage-spike.md` — focused L1B complement spike for the
+  contrapositive zero-address suffix damage theorem.
 - `lemma5-global-pullback-positivity.md` — focused recovery note for the
   L5-main global pullback positivity debt.
+- `lemma5-crux-ledger.md` — standalone snapshot of the current L5 hard-band
+  one-cone / phase-alignment crux and side-route attempts.
+- `hard-band-trajectory-scale-experiments.md` — diagnostic scale experiments
+  for hard-band sizes and large integer trajectories; not a proof dependency.
 - `step3-low-entry-barrier-hypothesis.md` — detailed derivation record for
   L2B (asymptotic low-entry supply).
 - `step4-lemma5b-endpoint-separation-spike.md` — current focused workspace for
