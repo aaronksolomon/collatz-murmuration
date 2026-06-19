@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Generate illustrative figures for the Step 3 explainer doc.
+"""Generate illustrative figures for the cycle-bound explainer doc.
 
 These are designed for a reader who already understands AB minimax and wants
 to understand (a) why that alone doesn't bound large cycles, (b) what integer
 supply is, and (c) how the closure-cocycle mechanism works.
 
 Run with:
-    uv run python tools/make_step3_explainer_visuals.py
+    uv run python tools/make_explainer_visuals.py
 """
 
 from __future__ import annotations
@@ -28,7 +28,7 @@ from collatz.cycles import (
     uniform_ab_parity_vector,
 )
 
-OUT = Path(__file__).parent.parent / "docs" / "step3_explainer"
+OUT = Path(__file__).parent.parent / "docs" / "cycle_bound_explainer"
 OUT.mkdir(exist_ok=True)
 
 plt.rcParams.update(
@@ -701,7 +701,7 @@ def fig5_ej_cj_separation() -> None:
         f"Row $(89,56)$, $D = 2^{{89}} - 3^{{56}}$, cap $B={B}$",
         fontsize=11,
     )
-    ax.legend(fontsize=9, loc="lower right")
+    ax.legend(fontsize=9, bbox_to_anchor=(1.01, 0), loc="lower left", borderaxespad=0)
     ax.set_xlim(0, 95)
     ax.set_ylim(0, 97)
 
@@ -1122,7 +1122,8 @@ def fig10_centered_green() -> None:
     ax.set_xticklabels(["$B=22$", "$B=24$", "$B=25$"])
     ax.set_ylabel(r"$n \, G_A^-(w)$ (centered AB envelope defect × row length)", fontsize=10)
     ax.set_title("Forced low-entry records are far outside\nthe AB-stable cell", fontsize=11)
-    ax.legend(fontsize=9, loc="upper right")
+    ax.legend(fontsize=9, bbox_to_anchor=(0.5, -0.15), loc="upper center",
+              borderaxespad=0, ncol=2)
 
     # --- Right: explanation of what G_A^- means ---
     ax = axes[1]
