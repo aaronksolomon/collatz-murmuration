@@ -605,3 +605,222 @@ Read for current work:
 - These references support treating $F(t)$ as an envelope/separation object.
 - They are unlikely to solve the integer obstruction, but they may suggest
   smaller certificate forms for envelope no-gap failures.
+
+## L5 Pinned Moving-Envelope Literature Follow-Up
+
+Date: 2026-06-18
+
+Status: generic search around the current L5-main pinned moving-envelope
+problem in `lemma5-global-pullback-positivity.md`.
+
+Focused working note: `lemma5-pinned-moving-envelope-spike.md`.  Treat this
+section as search provenance; use the focused note for active L5 proof work.
+
+Current proof object:
+
+```math
+z_t(x)=\frac{x-H_{tB}}{P_{tB}m_A},
+\qquad
+z_*(x)=\min_t z_t(x),
+```
+
+and the desired pinned exclusion:
+
+```math
+q_B=Q_p=r_2(s)
+\quad\Longrightarrow\quad
+\exists t:\ z_t(Q_p)-z_*(Q_p)<a_t-\varepsilon.
+```
+
+Equivalently, no legal long-suffix dyadic entrance should lie in any centered
+active cell
+
+```math
+z_p(x)\le z_t(x),
+\qquad
+z_t(x)-z_p(x)\ge a_t-\varepsilon,
+\qquad
+f\le z_p(x)\le1.
+```
+
+The broad search terms that appear closest to the abstract problem are:
+
+```text
+automatic sequence Sturmian word common factors
+automatic sequence generalized polynomial common factors
+Sturmian words Presburger arithmetic Ostrowski numeration
+Christoffel conjugates integer Ostrowski numeration
+Sturmian maximizing measures max-plus topical IFS
+tropical convexity separation lower envelope affine cells
+```
+
+### 1. Automatic / Dyadic Structure Versus Sturmian Or Mechanical Structure
+
+This is the sharpest generic analogy found so far.  A long zero-address suffix
+and low-prefix cap make the entrance residue dyadic and rigid, while the AB
+side is mechanical/Sturmian-like.  Existing results say that automatic
+sequences and Sturmian or more general floor-defined sequences cannot share
+arbitrarily long nontrivial structure unless one side degenerates.
+
+Useful references:
+
+- Narad Rampersad and Jeffrey Shallit, "Common factors in automatic and
+  Sturmian sequences", arXiv:1802.00325,
+  <https://arxiv.org/abs/1802.00325>
+- Lucas Mol, Narad Rampersad, Jeffrey Shallit, and Manon Stipulanti,
+  "Cobham's Theorem and Automaticity", arXiv:1809.00679,
+  <https://arxiv.org/abs/1809.00679>
+- Jakub Byszewski and Jakub Konieczny, "Factors of generalised polynomials
+  and automatic sequences", arXiv:1802.02533,
+  <https://arxiv.org/abs/1802.02533>
+- Jakub Byszewski and Jakub Konieczny, "Automatic sequences and generalised
+  polynomials", arXiv:1705.08979,
+  <https://arxiv.org/abs/1705.08979>
+
+Read for current work:
+
+- The best proof-facing analogy is "dyadic-recognizable suffix language cannot
+  track a long mechanical active-cell itinerary."  This is close to the L5
+  picture where a pinned residue would have to remain in a centered tropical
+  cell over a long AB phase interval.
+- The generalized-polynomial extension is especially relevant because
+  active-cell membership is naturally described by affine inequalities and
+  floor/mechanical phase data, not only by a binary Sturmian word.
+- These theorems are not direct imports.  Our automaton, if present, is
+  row/cap-dependent, and the L5 object is a weighted affine profile rather
+  than a fixed infinite sequence.  A usable version would need a uniform
+  finite-state or finite-complexity encoding of the low-entry/pinned suffix
+  branch.
+
+Potential lemma shape:
+
+```text
+If a legal lift-zero branch remains in one centered active cell for a long
+suffix, then it induces a long common factor between a dyadic-recognizable
+predicate and a mechanical/generalized-polynomial predicate.  Known
+automatic-vs-Sturmian rigidity then forces periodic/degenerate behavior,
+contradicting the irrational AB slope or minimax phase.
+```
+
+This is currently only a proof template, but it is the closest external
+structural match to the pinned-strip obstruction.
+
+### 2. Ostrowski Numeration And Finite Christoffel Conjugacy
+
+The current pinned-order work is cyclic and finite-row.  Recent Christoffel
+literature gives explicit parametrizations of conjugates using integer
+Ostrowski numeration, which may be the right language for translating AB phase
+order into arithmetic coordinates.
+
+Useful references:
+
+- Philipp Hieronymi, Dun Ma, Reed Oei, Luke Schaeffer, Christian Schulz, and
+  Jeffrey Shallit, "Decidability for Sturmian words", arXiv:2102.08207,
+  <https://arxiv.org/abs/2102.08207>
+- Yann Bugeaud and Christophe Reutenauer, "On the conjugates of Christoffel
+  words", arXiv:2202.05486,
+  <https://arxiv.org/abs/2202.05486>
+
+Read for current work:
+
+- Ostrowski numeration is the natural coordinate system for finite mechanical
+  phase order.  The dyadic suffix coordinate is not Ostrowski, so the
+  obstruction may be expressible as incompatibility between two numeration
+  systems rather than as a raw inequality.
+- The decidability/Ostrowski-automatic literature suggests a possible exact
+  check language for finite Sturmian properties.  It may be useful for
+  proving or falsifying small candidate sublemmas before hand proof.
+- Christoffel conjugacy controls the AB side only.  The missing ingredient is
+  still the forced quotient/amplitude condition $q_B=r_2(s)$.
+
+### 3. Sturmian Optimizers In Max-Plus / Ergodic Optimization
+
+The moving-envelope problem is an optimization problem over affine or
+max-plus data.  There is a mature literature where Sturmian measures arise as
+optimizers for matrix-product, topical IFS, and calibrated-subaction problems.
+
+Useful references:
+
+- Oliver Jenkinson, "Ergodic optimization in dynamical systems",
+  arXiv:1712.02307,
+  <https://arxiv.org/abs/1712.02307>
+- Thierry Bousch and Jean Mairesse, "Asymptotic height optimization for
+  topical IFS, Tetris heaps, and the finiteness conjecture",
+  <https://www.imo.universite-paris-saclay.fr/~thierry.bousch/preprints/artetris.pdf>
+- Oliver Jenkinson and Mark Pollicott, "Joint spectral radius, Sturmian
+  measures, and the finiteness conjecture", arXiv:1501.03419,
+  <https://arxiv.org/abs/1501.03419>
+
+Read for current work:
+
+- These sources support the view that AB is the correct extremal object for
+  the lower-envelope/Green problem, and that a calibrated-subaction or
+  coboundary rewrite may expose the obstruction.
+- They do not supply the integer exclusion.  Their value is in proof language:
+  optimizer, calibrated subaction, coboundary, support/active set, and
+  Sturmian extremality.
+
+### 4. Tropical / Min-Plus Separation
+
+The forbidden centered cells are intersections of affine inequalities defined
+by the lower envelope of the functions $z_t(x)$.  This is tropical/min-plus
+geometry in one proof-facing coordinate.
+
+Useful references:
+
+- Mike Develin and Bernd Sturmfels, "Tropical Convexity",
+  <https://www.emis.de/ft/9516>
+- Mehryar Mohri, "Semiring frameworks and algorithms for shortest-distance
+  problems",
+  <https://cs.nyu.edu/~mohri/pub/jalc.pdf>
+
+Read for current work:
+
+- Tropical separation may help organize a finite certificate for
+  "outside every centered active cell."  In particular, a tropical Farkas-like
+  certificate is a better target than ad hoc casework over active cells.
+- Generic tropical convexity has no dyadic or Sturmian content.  It should be
+  treated as certificate language, not as the source of the obstruction.
+
+### Current L5 Literature Takeaway
+
+The most promising external analogy is not Collatz, and not even generic
+tropical geometry.  It is:
+
+```text
+dyadic / automatic rigidity
+  versus
+mechanical / Sturmian / generalized-polynomial phase order.
+```
+
+The current focused L5 spike has sharpened this.  The theorem-facing target is
+now the one-dimensional interval-residue avoidance statement
+
+```math
+Q(s)=r_2(s)\notin\bigcup_p I_p,
+```
+
+where the intervals $I_p$ are the centered active cells in the pulled-back
+entrance coordinate.  Literal common-factor evidence between the raw pinned
+parity word and the AB word is weak, so the naive reduction
+
+```text
+bad pinned-cell survival -> long raw AB parity-word agreement
+```
+
+should be treated as falsified for the current data.
+
+The active proof engine is instead a weighted contact/phase mechanism:
+
+```text
+bad pinned-cell survival
+  -> near-AB-minimum weighted corridor
+  -> low-credit contact credit-cone necessities
+  -> impossible valuation/phase requirements under exact dyadic pinning.
+```
+
+If automatic-vs-Sturmian or generalized-polynomial rigidity enters later, it
+will likely apply to a derived level-set, active-contact, or valuation
+itinerary, not to raw parity words.  If that derived reduction cannot be made
+with uniform large-row complexity, the fallback remains the internal route:
+tropical active-cell separation plus exact quotient-amplitude constraints.

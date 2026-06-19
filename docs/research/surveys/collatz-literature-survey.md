@@ -200,7 +200,151 @@ modular divisibility question.  See priorities item 2 for active next steps.
 
 ---
 
-## 8. Summary of Novelty Positions
+## 8. Non-Collatz Sequence And Envelope Tools For L5
+
+The current integer-admissibility L5 thread has a non-Collatz proof shape:
+a dyadic/pinned suffix constraint must be incompatible with a long
+mechanical/Sturmian or generalized-polynomial AB active-cell itinerary.  The
+focused search is recorded in
+[../step3-algebraic-literature-scan.md](../step3-algebraic-literature-scan.md)
+the isolated L5 working note is
+[../lemma5-pinned-moving-envelope-spike.md](../lemma5-pinned-moving-envelope-spike.md),
+and the broader L5 recovery log is
+[../lemma5-global-pullback-positivity.md](../lemma5-global-pullback-positivity.md).
+
+### Automatic / Dyadic Structure Versus Mechanical Structure
+
+These references are the closest generic analogy to the L5 pinned-suffix
+problem.
+
+- **Rampersad and Shallit, "Common factors in automatic and Sturmian
+  sequences" (arXiv:1802.00325)**: proves that a $k$-automatic sequence and a
+  Sturmian sequence cannot have arbitrarily large common factors.
+  <https://arxiv.org/abs/1802.00325>
+- **Mol, Rampersad, Shallit, and Stipulanti, "Cobham's Theorem and
+  Automaticity" (arXiv:1809.00679)**: makes Cobham-style prefix bounds
+  explicit and also treats automatic/Sturmian common-factor obstruction.
+  <https://arxiv.org/abs/1809.00679>
+- **Byszewski and Konieczny, "Factors of generalised polynomials and automatic
+  sequences" (arXiv:1802.02533)**: extends the automatic/Sturmian common-factor
+  obstruction to nonperiodic generalized-polynomial sequences, including
+  floor-defined sequences.
+  <https://arxiv.org/abs/1802.02533>
+- **Byszewski and Konieczny, "Automatic sequences and generalised
+  polynomials" (arXiv:1705.08979)**: studies bounded generalized-polynomial
+  sequences and automaticity, showing strong rigidity away from trivial
+  periodic cases.
+  <https://arxiv.org/abs/1705.08979>
+
+**Direct-use verdict.** These results are not directly applicable to L5 as
+stated.  They compare fixed infinite sequences or factors with finite-state
+automatic descriptions, while L5 has row-dependent affine inequalities,
+quotient amplitudes, and a finite but asymptotic suffix pinning condition.
+They may become directly usable only after proving a reduction from
+centered-cell survival to a long common factor or long local agreement between:
+
+```text
+dyadic-recognizable low-entry/suffix predicate
+  and
+mechanical or generalized-polynomial AB active-cell predicate.
+```
+
+Until that reduction exists, they should be treated as a proof template and
+rigidity heuristic, not as a black-box lemma.
+
+### Ostrowski Numeration And Christoffel Conjugacy
+
+These references are relevant to expressing finite AB phase order in the
+natural coordinate system for Sturmian/Christoffel objects.
+
+- **Hieronymi, Ma, Oei, Schaeffer, Schulz, and Shallit, "Decidability for
+  Sturmian words" (arXiv:2102.08207)**: proves decidability for first-order
+  expansions of Presburger arithmetic by a Sturmian word using Ostrowski
+  numeration.
+  <https://arxiv.org/abs/2102.08207>
+- **Bugeaud and Reutenauer, "On the conjugates of Christoffel words"
+  (arXiv:2202.05486)**: parametrizes conjugates of Christoffel words using
+  integer Ostrowski numeration and describes border/cyclic structure.
+  <https://arxiv.org/abs/2202.05486>
+
+**Direct-use verdict.** These results also require adaptation.  They give
+language and coordinates for the AB/mechanical side, but L5 needs interaction
+with the dyadic suffix residue $q_B=r_2(s)$ and the quotient-amplitude
+constraints.  The plausible use is to reparametrize AB active cells or cyclic
+phase order, then prove a separate incompatibility with the dyadic pin.
+
+### Sturmian Optimizers And Max-Plus / Ergodic Optimization
+
+These references support the view that AB is an extremal lower-envelope object
+and that calibrated subactions or max-plus envelope language may expose the
+right obstruction.
+
+- **Jenkinson, "Ergodic optimization in dynamical systems"
+  (arXiv:1712.02307)**: surveys maximizing orbits/measures, calibrated
+  subactions, coboundary methods, and settings where Sturmian measures are
+  optimizers.
+  <https://arxiv.org/abs/1712.02307>
+- **Bousch and Mairesse, "Asymptotic height optimization for topical IFS,
+  Tetris heaps, and the finiteness conjecture"**: uses max-plus/topical IFS
+  methods and obtains Sturmian optimizers in a constrained heap model.
+  <https://www.imo.universite-paris-saclay.fr/~thierry.bousch/preprints/artetris.pdf>
+- **Jenkinson and Pollicott, "Joint spectral radius, Sturmian measures, and the
+  finiteness conjecture" (arXiv:1501.03419)**: applies Sturmian invariant
+  measures to matrix-product optimization and devil's-staircase parameter
+  structure.
+  <https://arxiv.org/abs/1501.03419>
+
+**Direct-use verdict.** These are conceptual imports, not direct proof tools
+for integer admissibility.  They justify optimizer/coboundary/subaction
+language for AB and Green-envelope work, but the Collatz proof still has to
+supply the integer-specific dyadic and divisibility obstruction.
+
+### Tropical / Min-Plus Separation
+
+The L5 moving-envelope forbidden cells are intersections of affine inequalities
+around a lower envelope.  Tropical/min-plus language is a natural way to state
+finite certificates.
+
+- **Develin and Sturmfels, "Tropical Convexity"**: develops tropical convex
+  sets, cell decompositions, and separation/Farkas-style statements.
+  <https://www.emis.de/ft/9516>
+- **Mohri, "Semiring frameworks and algorithms for shortest-distance
+  problems"**: gives general semiring and tropical shortest-distance
+  algorithms, useful vocabulary for min-plus path/envelope certificates.
+  <https://cs.nyu.edu/~mohri/pub/jalc.pdf>
+
+**Direct-use verdict.** These may be directly useful for organizing a
+certificate once the L5 inequalities are in the right finite form.  They do not
+provide the missing arithmetic obstruction; generic tropical separation knows
+nothing about the dyadic suffix pin or AB/Sturmian phase.
+
+**Practical takeaway.** No located theorem closes L5 as a black box.  The
+focused L5 work has now made the main theorem-facing statement an
+interval-residue avoidance problem:
+
+```math
+Q(s)=r_2(s)\notin\bigcup_p I_p.
+```
+
+The raw parity common-factor route should be treated as too naive.  If this
+literature becomes proof-relevant, it will likely be after a custom reduction
+from bad interval survival to a derived level-set, active-contact, or
+valuation itinerary.  The current internal proof engine is:
+
+```text
+bad pinned-cell survival
+  -> near-AB-minimum weighted corridor
+  -> low-credit contact credit-cone necessities
+  -> impossible valuation/phase requirements under exact dyadic pinning.
+```
+
+If that derived reduction cannot be made uniform in the large-row limit, the
+fallback remains internal: moving-envelope tropical active-cell separation
+plus exact quotient-amplitude constraints.
+
+---
+
+## 9. Summary of Novelty Positions
 
 | Area | Literature status | Repo status |
 |---|---|---|
@@ -213,10 +357,11 @@ modular divisibility question.  See priorities item 2 for active next steps.
 | Exact fixed-row moment DP for $\rho$ | **Not found** | `probe_rho_cascade_moments.py` |
 | Cascade characteristic function → $\Pr(D \mid \rho)$ | **Not found** | Open direction (§7) |
 | Haar/Walsh scale decomposition of $\rho$ | **Not found** | `../rho-cascade/rho-fixed-row-cascade-analysis.md` |
+| L5 dyadic suffix versus AB mechanical active-cell obstruction | **No direct theorem found** | Requires adaptation of automatic/Sturmian and tropical-envelope tools (§8) |
 
 ---
 
-## 9. Search Phrases for Future Updates
+## 10. Search Phrases for Future Updates
 
 ```
 3x+1 parity vector cyclic numerator residue distribution modular
@@ -227,6 +372,11 @@ transfer operator fixed-row moment collatz parity
 Eliahou cycle period continued fraction approximation log2 3
 Simons de Weger m-cycles Baker bound 3x+1
 2-adic collatz parity cylinder transfer matrix moment
+automatic sequence Sturmian common factors generalized polynomial
+Cobham theorem automatic generalized polynomial Sturmian word
+Ostrowski numeration Christoffel conjugates finite Sturmian
+Sturmian optimizing measures max-plus topical IFS calibrated subaction
+tropical convexity lower envelope affine cells min-plus separation
 ```
 
 ---
@@ -240,3 +390,6 @@ Simons de Weger m-cycles Baker bound 3x+1
 - [../torus-analytic/torus-cycle-closure-equation.md](../torus-analytic/torus-cycle-closure-equation.md) — torus closure and Xi framework
 - [../cycle-bounds/cycle-length-bounds-reference.md](../cycle-bounds/cycle-length-bounds-reference.md) — AB minimax and Hercher bounds
 - [../rho-cascade/rho-modular-cycle-obstruction.md](../rho-cascade/rho-modular-cycle-obstruction.md) — modular DP probe review
+- [../step3-algebraic-literature-scan.md](../step3-algebraic-literature-scan.md) — non-Collatz algebraic and L5 literature scans
+- [../lemma5-pinned-moving-envelope-spike.md](../lemma5-pinned-moving-envelope-spike.md) — isolated L5 pinned moving-envelope spike
+- [../lemma5-global-pullback-positivity.md](../lemma5-global-pullback-positivity.md) — active L5 pinned moving-envelope target
