@@ -213,10 +213,10 @@ The one-cone obstruction is
 \Delta_t>D\mathcal B.
 ```
 
-For the asymptotic theorem it would suffice to prove the macroscopic form
+For the asymptotic theorem it would suffice to prove the theorem-scale form
 
 ```math
-\Delta_t/(D m_A)\ge c_0>0
+\Delta_t/(D m_A)\ge c_0/n
 ```
 
 under the full legal low-entry/singleton suffix hypotheses.
@@ -266,6 +266,74 @@ or the macroscopic gap
 
 This is the suspected integer lattice-alignment wall.
 
+## Reviewer Pivot: Two-Contact Phase Separation
+
+An independent review agreed that the reduction is not superficial, but warned
+that the one-cone target may be too local.  A single transported residue might
+hit one narrow AB/mechanical window in synthetic examples.  The stronger
+proof-facing route is to force two active contacts in the hard band and
+eliminate the hidden singleton phase $r_2(s)$.
+
+If two contacts $i,j$ both satisfy transported hard-window inequalities,
+
+```math
+0<\Gamma_i
+=
+3^{o_i}\rho^A_i
+-
+D(2^{\ell_i}r_2(s)-c_i)
+\le
+D3^{o_i}\mathcal B,
+```
+
+and
+
+```math
+0<\Gamma_j
+=
+3^{o_j}\rho^A_j
+-
+D(2^{\ell_j}r_2(s)-c_j)
+\le
+D3^{o_j}\mathcal B,
+```
+
+then multiplying by the opposite powers of $2$ and subtracting removes
+$r_2(s)$:
+
+```math
+\Xi_{i,j}
+:=
+2^{\ell_j}3^{o_i}\rho^A_i
+-
+2^{\ell_i}3^{o_j}\rho^A_j
++
+D(2^{\ell_j}c_i-2^{\ell_i}c_j)
+=
+2^{\ell_j}\Gamma_i-2^{\ell_i}\Gamma_j.
+```
+
+The hard-band hypotheses would force
+
+```math
+|\Xi_{i,j}|
+\le
+D\mathcal B
+\left(2^{\ell_j}3^{o_i}+2^{\ell_i}3^{o_j}\right).
+```
+
+This changes the crux from "why does one dyadic phase miss one AB window?" to
+"why can one dyadic phase not shadow two AB active wells at once?"  The needed
+companion lemma is contact generation:
+
+```text
+one low-credit trough + first positive child
+=> second active contact, centered damage, or scale escape.
+```
+
+The formatted working program is
+`lemma5-two-contact-phase-program.md`.
+
 ## High-Level Hope: Unified Pressure
 
 The only plausible proof-closing route now is a unified pressure theorem:
@@ -300,7 +368,27 @@ The current combined objects are:
    \min\{\rho^A_t-Dy>0:\ y\equiv R_t\pmod {2\cdot3^o}\};
    ```
 
-3. the reset-free signed-kernel identity
+3. the two-contact eliminated numerator
+
+   ```math
+   \Xi_{i,j}
+   =
+   2^{\ell_j}3^{o_i}\rho^A_i
+   -
+   2^{\ell_i}3^{o_j}\rho^A_j
+   +
+   D(2^{\ell_j}c_i-2^{\ell_i}c_j);
+   ```
+
+4. the carry-mechanical coordinate
+
+   ```math
+   K_k=3^{S_k}r_2(s)+c_k-2^kA_{b+k},
+   \qquad
+   \Phi_k=nS_k-uk;
+   ```
+
+5. the reset-free signed-kernel identity
 
    ```math
    \left(1-\frac{3^u}{2^n}\right)G_r
@@ -353,6 +441,166 @@ global-trough branch one often also has $\varepsilon\lesssim\mathcal B/m_A$,
 so $M/m_A$ is near $1$ from below.  This explains why accessible integer
 starts look far from the theorem hard case: the proof is forced into a
 near-extremizer regime much thinner than the ambient sampled behavior.
+
+## Experimental Reachability Of The Hard Band
+
+This is part of the L5 crux.  The hard band is not only proof-thin; it is also
+experimentally hard to reach with plain exact low-entry enumeration.  Existing
+records mostly test surrounding control regimes, not the theorem-facing
+centered branch.
+
+The current exact low-entry hit rates already decay sharply with row size:
+
+| row | cap | starts | matched | hit rate |
+|---:|---:|---:|---:|---:|
+| `(89,56)` | `22` | `4,194,303` | `14,895` | `3.55e-3` |
+| `(145,91)` | `20` | `1,048,575` | `191` | `1.82e-4` |
+| `(233,147)` | `24` | `16,777,215` | `62` | `3.70e-6` |
+| `(377,237)` | `24` | `16,777,215` | `0` | `<1.79e-7` 95% zero-hit upper |
+
+The running row `(377,237)`, cap `B=28` calibration was launched specifically
+to measure this yield.  Progress in this pass reported the first exact
+low-entry match around `96,000,000` starts; through `100,000,000` starts it had
+`1` match, with streamed top floor only `0.078185`, below the `0.15` theorem
+floor gate.  At the measured rate, caps `B=30` and `B=32` are computationally
+feasible but already same-day to day-scale; caps beyond that become multiday.
+
+The harder issue is conditional yield.  The current
+ridge-basin/global-pullback rescoring table has `15,148` exact low-entry
+records across rows `(89,56)`, `(145,91)`, and `(233,147)`.  None satisfy the
+theorem-facing centered gate:
+
+| gate | count |
+|---|---:|
+| `floor >= 0.15` | `12,966 / 15,148` |
+| `nG_A^- <= 10` | `0 / 15,148` |
+| both theorem gates | `0 / 15,148` |
+
+The observed centered-defect profile is
+
+```text
+nG_A^- min/q50/q90/q99/max =
+86.18 / 142.26 / 163.82 / 244.22 / 458.61
+```
+
+Thus existing exact records miss the theorem band by nearly an order of
+magnitude even at the best observed point.  A crude zero-hit estimate gives
+
+```text
+P(theorem gate | exact low-entry record) < 3 / 15148 ~= 1.98e-4
+```
+
+at 95% confidence under the sampled regime.  Combining this with the row-377
+zero-hit cap estimate suggests that plain exact cap sweeps may have expected
+theorem-gate yield below one even around `B=34`, which is already multiday at
+current speed.  The detailed back-of-envelope estimate is recorded in
+`working_data/l5_long_run_yield_estimate_20260619.md`.
+
+Practical consequence: exact low-entry enumeration should be treated as a
+calibration and falsification tool, not the main source of hard-band examples.
+The next experimental route should be:
+
+1. use online L5 gate scoring in low-entry enumeration, so long jobs stream
+   best `nG_A^-`, floor, $\Theta_{\mathrm{all}}$, and hard-band proximity;
+2. use staged exact caps with explicit stop rules, aborting or rerouting if
+   best `nG_A^-` remains far above the theorem scale after a large prefix;
+3. reverse the sampling direction: generate centered-small or AB-local
+   candidates first, then test low-entry, suffix pinning, and phase separation
+   afterward;
+4. keep two-contact $\Xi_{i,j}$ and carry-mechanical diagnostics attached to
+   those targeted records, since broad controls can have degenerate or tiny
+   pair invariants outside the theorem band.
+
+The first word-first implementation is
+`tools/probe_l5_centered_corridor.py`.  It tests this reversal directly:
+generate AB-local words, keep the formal centered hard-band score visible, and
+then test the dyadic low-prefix / suffix singleton pin.  On the historical cap
+settings with deficit cap `8`, the initial H2 one-swap pass gives:
+
+| row | cap | generated | formal hard-band | singleton low-prefix | centered singleton hits |
+|---:|---:|---:|---:|---:|---:|
+| `(89,56)` | `22` | `1,849` | `145` | `0` | `0` |
+| `(145,91)` | `20` | `4,915` | `179` | `0` | `0` |
+| `(233,147)` | `24` | `12,643` | `406` | `0` | `0` |
+
+A depth-4 random-swap control with `5,000` samples per row found only
+`4 / 1 / 1` formal hard-band candidates in rows `(89,56)`, `(145,91)`, and
+`(233,147)` respectively, again with zero singleton low-prefix hits.
+
+This should be interpreted carefully.  The long-suffix low-window event has
+uniform null probability about `2^{-L}`, so zero low-prefix hits among only
+thousands of unconditioned AB-local formal candidates is expected unless
+AB-locality creates a strong 2-adic bias.  The result is therefore not yet
+evidence for the full interval-residue theorem.  It says instead that
+unconditioned AB-local centered candidates do not automatically lie on the
+dyadic singleton fiber.
+
+The follow-up structured and calibration controls are recorded in
+`working_data/l5_centered_corridor_probe_20260619.md`.  Depth-1 neighborhoods
+around the best formal seeds still had zero low-window hits, with nearest
+misses roughly `66.8`, `122.7`, and `208.9` bits outside the legal low-prefix
+window for rows `(89,56)`, `(145,91)`, and `(233,147)`.  A row-89 cyclic-root
+scan at stride `8` also had zero low-window hits.  In short-suffix calibration,
+where the uniform expected low-window count is order one, random controls did
+recover low-window hits.  This supports the review conclusion: the next
+targeted probe should condition on the singleton or near-singleton fiber and
+measure active-cell interval distance, rather than keep sampling the rare
+fiber blindly.
+
+The corresponding proof-facing algebra is now separated in
+`lemma5-interval-residue-proof-attempt.md`.  That note is the main formal
+target for this route: construct exact active-cell intervals $I_p$, reduce
+low-prefix legality to $Q_b+2^L\mathbb Z$, and prove interval-residue
+avoidance by direct phase order, one-cone overspend, two-contact elimination,
+or a Farkas-style active-cell certificate.
+
+The first exact active-interval probe is recorded in
+`working_data/l5_active_interval_probe_20260619.md`.  In the row `(89,56)` H2
+front, `1,452` records had nonempty active intervals and none were hit by the
+legal progression.  The nearest progression-to-interval miss was only `16.560`
+bits, much smaller than the nearest low-prefix-window miss (`69.168` bits).
+This makes the proof target sharper: the real formal question is active-cell
+phase order at interval scale, not just the rarity of the low-prefix window.
+The follow-up endpoint-witness pass found that every nearest miss in this
+front is above the active interval and is bounded by the AB cap
+$q_p\le m_A$.  At the nearest active endpoint, the return-gate classification
+was `second_contact=1,435`, `damage=16`, `no_mismatch=1`; among formal hard
+active cells it was `second_contact=144`, `no_mismatch=1`.  The generated
+second contact is often dependent: `1,053 / 1,435` generated second contacts
+had $\Xi=0$, and formal-hard endpoint pairs had $\Xi/\mathcal B$ only
+`0 / 0.0246 / 0.0482 / 0.0632` at min/median/q90/max.  This moves the
+two-contact route to a sharper independence problem; existence of a second
+contact alone is not enough.  The legal progression still misses the active
+cell in this probe.
+
+The row `(145,91)` active-gate pass repeats the pattern.  It found `3,448`
+nonempty active-interval records, zero active progression hits, and all
+nearest misses above AB cap endpoints.  The return-gate classes were
+`second_contact=3,447`, `no_mismatch=1`; `3,332 / 3,447` generated second
+contacts had $\Xi=0$.  Across rows `(89,56)` and `(145,91)`, formal generated
+second contacts have $\Xi/\mathcal B$ min/median/q90/max
+`0 / 0.0212 / 0.0738 / 0.153`.  The current proof target is therefore a
+cap-endpoint residue exclusion or an independence selector, not raw contact
+generation.
+
+The blackboard formulation makes this exact.  For a contact $i$, define the
+entrance cap endpoint
+
+```math
+U_i={3^{o_i}\rho_i^A+D c_i\over D2^{\ell_i}}.
+```
+
+Then
+
+```math
+\Gamma_i=D2^{\ell_i}(U_i-x),
+\qquad
+\Xi_{i,j}=D2^{\ell_i+\ell_j}(U_i-U_j).
+```
+
+Thus $\Xi_{i,j}=0$ means $U_i=U_j$: the contacts lie on the same cap fiber.
+The dependent-contact branch must fall back to dyadic cap-residue exclusion,
+not two-contact phase separation.
 
 ## Side Route: Low-Address Row-Supply Starvation
 
@@ -902,7 +1150,9 @@ Observed:
 
 Caveat:
 
-- theorem hard-band groups remain empty in the current probes;
+- theorem hard-band groups remain empty in the exact low-entry probes, but
+  word-first adversarial cap-residue sampling now reaches non-AB formal-hard
+  candidates at rows `(1024,646)` and `(4096,2584)`;
 - no-hit data validates coordinates and falsifies naive routes, but does not
   prove the asymptotic obstruction.
 
@@ -910,8 +1160,18 @@ Higher-row diagnostic:
 
 - row `(377,237)`, cap `B=24`, exact low-entry enumeration found `0` matched
   records among `16777215` starts;
+- row `(377,237)`, cap `B=28`, exact low-entry enumeration found `18`
+  low-entry matches among `268435455` starts, but zero records through the
+  tested return-quality gates and top floor only `0.095089`;
+- row `(1024,646)`, cap-residue adversarial run scored `385` candidates,
+  found `2` formal-hard candidates and `39` exact active cap cells, with
+  `0` hits and `39 / 39` lifted cap-residue exclusions;
+- row `(4096,2584)` cap-residue adversarial run scored `225` candidates,
+  found `2` formal-hard candidates and `6` exact active cap cells, with
+  `0` hits and `6 / 6` lifted cap-residue exclusions;
 - output files are under `working_data/low_entry_language_row377_237_B24_20260618*`
-  and `working_data/l5_*row377_237_B24_C32_20260618*`;
+  `working_data/low_entry_language_row377_237_B28_20260619*`, and
+  `working_data/l5_adversarial_cap_residue_row*_B24_C8_20260620*`;
 - this is only scale-behavior data, not proof evidence.
 
 ## What Would Count As Real Progress

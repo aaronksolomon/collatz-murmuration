@@ -408,14 +408,19 @@ reduced the hard case to a narrow hard band with credit width $O(m_A/n)$.
 Within that band, closed algebra supplies a global low-credit trough; the
 first mismatch after the trough is forced to be a positive child; and the
 one-cone lattice gap is the same obstruction as the pulled-back active-cell
-interval.  The current snapshot is `lemma5-crux-ledger.md`; the longer recovery
-note is `lemma5-global-pullback-positivity.md`.
+interval.  An independent review suggests the local one-cone target may be too
+strong in isolation; the leading alternative is to force two active contacts
+and eliminate the singleton suffix residue.  The current snapshot is
+`lemma5-crux-ledger.md`; the longer recovery note is
+`lemma5-global-pullback-positivity.md`; the two-contact program is
+`lemma5-two-contact-phase-program.md`.
 
 **Debts.**
 - **Main debt.** Prove $\Theta_{\mathrm{all}}(f, C_{\mathrm{AB}}/n) > 0$ in the
   supplied lift-zero low-entry branch.
 - In the hard band, prove a one-cone gap or transported suffix numerator
-  separation.  With $t$ the first positive-child mismatch,
+  separation, or replace this local target by a multi-contact phase
+  incompatibility.  With $t$ the first positive-child mismatch,
 
   ```math
   \Delta_t
@@ -437,6 +442,23 @@ note is `lemma5-global-pullback-positivity.md`.
   ```
 
   cannot occur under the full legal low-entry singleton hypotheses.
+- If the one-cone statement is too strong, prove contact generation:
+
+  ```text
+  one low-credit trough + first positive child
+  => second active contact, centered damage, or scale escape.
+  ```
+
+  Then prove the two-contact eliminated numerator $\Xi_{i,j}$ cannot be as
+  small as hard-band compatibility requires.
+- Check the L3 singleton cap margin explicitly:
+
+  ```math
+  \log_2 m_A < B < n/3
+  ```
+
+  or improve the crude $q_B<2^{2B}$ growth bound with a row-aware multiplier
+  estimate.
 - Keep the AB-conditioned zero-tail damage route active as a possible bypass:
   prove row-scaled centered damage or scale escape before selecting the
   first positive-child cone.  If the proof immediately selects that cone, it
@@ -584,7 +606,7 @@ are fixed.
 | L4A: Affine suffix identity | Done (exact) | Promote to proof text with consistent indexing |
 | L4B: Global shadow + cycle-lift | Done (exact) | Promote whole-cycle version alongside suffix version |
 | L5 (exact part): Pullback fence | Done (exact) | None for the fence itself |
-| L5 (main debt): $\Theta_{\mathrm{all}} > 0$ | **Open (current central crux)** | Prove hard-band one-cone / transported-suffix phase separation, or a genuine AB-conditioned zero-tail bypass |
+| L5 (main debt): $\Theta_{\mathrm{all}} > 0$ | **Open (current central crux)** | Prove one-cone separation, or force two contacts and prove eliminated-phase incompatibility; keep AB-conditioned zero-tail bypass as auxiliary |
 | L5B: Step 4 endpoint split | Final-scale proof candidate | Formalize local no-shield lemma, constants, suffix class, and finite-front handling |
 | L6: Witness-damage | Done (exact) | Notation cleanup |
 | L7: Contradiction | Formal once L5/L5B close | Fix $n_0$ from $\delta_*$ and $C_{\mathrm{AB}}$ |
@@ -615,7 +637,9 @@ theorem-level core of Step 3/Step 5: the AB lower fence forces the
 homogeneous correction $E$ above zero, but the exact cycle branch forces
 $E = 0$, giving a contradiction — provided the threshold is shown to be
 genuinely positive.  The current reduced form is the one-cone / transported
-suffix alignment problem in `lemma5-crux-ledger.md`.
+suffix alignment problem in `lemma5-crux-ledger.md`, with
+`lemma5-two-contact-phase-program.md` tracking the main multi-contact
+alternative.
 
 **Subsidiary debt (L5B):** The low-endpoint residual no-gap lemma in the
 upper-contact Step 4 branch.  The current local endpoint-neighbor proof
@@ -636,6 +660,14 @@ constant bookkeeping, not a fresh broad search unless a formal check breaks.
   L5-main global pullback positivity debt.
 - `lemma5-crux-ledger.md` — standalone snapshot of the current L5 hard-band
   one-cone / phase-alignment crux and side-route attempts.
+- `lemma5-interval-residue-proof-attempt.md` — proof-facing algebraic
+  reduction of L5-main to centered active-cell interval avoidance by the
+  legal dyadic low-prefix / suffix progression, with current one-cone,
+  two-contact, and Farkas-certificate proof attempts.
+- `lemma5-two-contact-phase-program.md` — formatted extraction from an
+  independent review; proposes contact generation plus two-contact elimination
+  of the singleton suffix phase as the leading alternative to a local
+  one-cone proof.
 - `hard-band-trajectory-scale-experiments.md` — diagnostic scale experiments
   for hard-band sizes and large integer trajectories; not a proof dependency.
 - `step3-low-entry-barrier-hypothesis.md` — detailed derivation record for

@@ -31,7 +31,14 @@ Files currently at root pending cleanup/move (intended for `integer-supply/`,
 `step3-closure-cocycle-probe-log.md`,
 `step3-centered-envelope-working-log.md`,
 `integer-admissibility-proof-outline.md`,
+`integer-admissibility-proof-outline-v2.md`,
 `integer-admissibility-exact-lemmas.md`,
+`lemma5-crux-ledger.md`,
+`lemma5-cap-residue-sublemmas.md`,
+`lemma5-cap-residue-core-spike.md`,
+`lemma5-global-pullback-positivity.md`,
+`lemma5-interval-residue-proof-attempt.md`,
+`lemma5-two-contact-phase-program.md`,
 `step4-weighted-debt-barrier.md`,
 `step4-shifted-margin-proof-attempt.md`,
 `step4-shifted-margin-falsification-spike.md`,
@@ -159,10 +166,27 @@ Files currently at root pending cleanup/move (intended for `integer-supply/`,
   cleanup splits Lemma 1 into centered-cell coordinates versus cycle import,
   while Lemma 2 now separates exact zero-tail algebra from the asymptotically
   closed AB-minimax low-entry supply for fixed linear caps.
+- `integer-admissibility-proof-outline-v2.md` is the cleaner theorem-facing
+  successor that folds in the exact lemmas and tracks the current L1/L5
+  branch architecture.
 - `integer-admissibility-exact-lemmas.md` collects the stable exact algebra
   used by the proof outline as E1-E7: triangular address, zero-tail itinerary,
   suffix residue, affine suffix, global shadow with the integer-cycle lift
   corollary, pullback fence, and witness-damage lemmas.
+- `lemma5-crux-ledger.md` is the standalone external-review snapshot of the
+  current L5 hard-band crux: one-cone alignment, side routes, and evidence.
+- `lemma5-cap-residue-sublemmas.md` splits the current leading L5-main
+  cap-residue route into three proof debts: legal fiber normalization, cap
+  endpoint dominance, and dyadic cap-residue gap.
+- `lemma5-cap-residue-core-spike.md` is the live blackboard note for the hard
+  dyadic phase comparison, including the exact cap phase numerator,
+  high-block formula, and root-pullback order target.
+- `lemma5-global-pullback-positivity.md` is the focused working note for
+  proving $\Theta_{\mathrm{all}}(f,C/n)>0$ in the exact low-entry lift-zero
+  branch.
+- `lemma5-two-contact-phase-program.md` extracts the independent review's
+  most promising route: generate two active contacts, eliminate the singleton
+  suffix phase, and test the resulting $\Xi_{i,j}$ obstruction.
 - `step4-shifted-margin-proof-attempt.md` derives the direct contrapositive
   form of Lemma 5 from the exact zero-address and quotient-rigidity inputs,
   and reduces the missing algebra to active-suffix bad-interval separation.

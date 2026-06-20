@@ -1495,7 +1495,15 @@ Recommended next active proof order while L1B is paused:
 
 1. Use the entrance-pullback formulation to work directly with
    $q_B=r_2(s)$ and $\Lambda_{\mathrm{all},B}$.
-2. Recast the fixed-$U$ active-cell exclusion as a moving-envelope or cyclic
+2. Test the two-contact route from `lemma5-two-contact-phase-program.md`:
+   hard-band contact generation followed by elimination of $r_2(s)$ through
+   the pair invariant $\Xi_{i,j}$.
+3. Recast the fixed-$U$ active-cell exclusion as a moving-envelope or cyclic
    numerator theorem, so the middle band is not a separate gap.
-3. Keep L5B as a nearly closed subsidiary branch for fixed upper-contact
+4. Track the carry-mechanical coordinate
+   $K_k=3^{S_k}r_2(s)+c_k-2^kA_{b+k}$ against $\Phi_k=nS_k-uk$ as a possible
+   unifying invariant for phase separation.
+5. Audit the singleton cap regime $\log_2 m_A<B<n/3$ and improve the
+   $q_B<2^{2B}$ growth bound if needed.
+6. Keep L5B as a nearly closed subsidiary branch for fixed upper-contact
    cases.

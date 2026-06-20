@@ -169,6 +169,37 @@ Step 4 exploitation branch, but high suffix can merely move damage outside the
 suffix.  Use `tools/probe_high_suffix_escape.py` to track suffix slack and
 global slack separately.
 
+Latest L5 cap-residue update: the leading L5-main route is now the
+cap-residue exclusion split in `lemma5-cap-residue-sublemmas.md`.  The three
+debts are legal fiber normalization, cap endpoint dominance, and the dyadic
+cap-residue gap.  The live hard-core spike is
+`lemma5-cap-residue-core-spike.md`: prove the phase comparison between the
+legal low-prefix entrance and the AB-floor cap endpoint, now expressible as
+the sign of the exact cap phase numerator, a dyadic high-block order, or in
+the common suffix-factor branch the ordinary pullback inequality $R_b>V_p$.
+The multi-contact / $\Xi_{i,j}$ program remains the main fallback if the
+cap-residue gap fails, but raw contact generation is no longer the primary
+proof debt because current data shows many generated contacts are same-fiber
+or too weak.
+
+Immediate L5 experiment ranking:
+
+1. Prove or reduce the root-pullback cap order $R_b>V_p$ in the hard cap
+   branch.
+2. Add and audit exact cap phase fields on high-row adversarial runs:
+   `cap_phase_numerator`, `cap_phase_ceiling`,
+   `cap_phase_ceiling_matches_gap`, and endpoint-floor delta.
+3. Stress the adversarial cap-residue search for synthetic or high-row
+   candidates that drive $\log_2(\delta/W)$ toward `0` or produce active hits.
+4. Keep two-contact $\Xi_{i,j}$ diagnostics on real and synthetic near-hard
+   records as the fallback discriminator.
+5. Plot the carry-mechanical coordinate
+   $K_k=3^{S_k}r_2(s)+c_k-2^kA_{b+k}$ against $\Phi_k=nS_k-uk$.
+6. Audit the singleton cap margin $\log_2 m_A<B<n/3$ and improve the
+   row-aware growth bound if the crude $q_B<2^{2B}$ estimate is tight.
+7. Treat pure low-address entropy starvation as diagnostic only unless it is
+   strengthened by AB-centered hard-band hypotheses.
+
 Possible unbounded-trajectory extension: the same AB-shadow machinery may have
 a finite-stopping analogue distinct from the cycle closure argument.  For a
 finite trajectory word $w$,
