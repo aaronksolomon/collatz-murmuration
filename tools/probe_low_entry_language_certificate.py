@@ -18,6 +18,7 @@ import csv
 import sys
 import time
 from dataclasses import dataclass
+from fractions import Fraction
 from math import isfinite, log2
 from pathlib import Path
 from statistics import median
@@ -62,11 +63,40 @@ class LanguageRecord:
     mass_linf: float
     return_bits: float
     local_minima: int
+    centered_green_defect: float | None = None
+    centered_green_scaled_n: float | None = None
+    q_min_over_ab_floor: float | None = None
+    hard_band_width_over_ab_floor: float | None = None
+    theta_all_over_ab_floor: float | None = None
+    l5_theorem_gate_pass: bool = False
+    l5_hard_band_pass: bool = False
 
     @property
     def word_int(self) -> int:
         """Return the fixed-width integer encoding of the word."""
         return parity_vector_to_int(self.word)
+
+
+@dataclass(frozen=True)
+class L5GateConfig:
+    """Optional L5 gate scoring configuration."""
+
+    floor_gate: float
+    centered_scaled_gate: float
+    hard_band_width_factor: float
+
+
+@dataclass(frozen=True)
+class L5GateScore:
+    """L5-centered gate score for one exact low-entry word."""
+
+    centered_green_defect: float
+    centered_green_scaled_n: float
+    q_min_over_ab_floor: float
+    hard_band_width_over_ab_floor: float
+    theta_all_over_ab_floor: float
+    theorem_gate_pass: bool
+    hard_band_pass: bool
 
 
 @dataclass(frozen=True)
@@ -132,6 +162,93 @@ def first_window_for_row(
     return tuple(bits), value
 
 
+def integer_shadow_values(start: int, word: tuple[int, ...]) -> tuple[int, ...]:
+    """Return integer values ``q_t`` for ``t=0..n``."""
+    value = start
+    values = [value]
+    for bit in word:
+        value = (3 * value + 1) // 2 if bit else value // 2
+        values.append(value)
+    return tuple(values)
+
+
+def prefix_multipliers(word: tuple[int, ...]) -> tuple[Fraction, ...]:
+    """Return homogeneous branch products ``A_t`` for ``t=0..n``."""
+    value = Fraction(1)
+    values = [value]
+    for bit in word:
+        value *= Fraction(3, 2) if bit else Fraction(1, 2)
+        values.append(value)
+    return tuple(values)
+
+
+def fraction_to_float(value: Fraction) -> float:
+    """Convert a fraction to float."""
+    return value.numerator / value.denominator
+
+
+def ratio_to_float(value: Fraction, scale: Fraction) -> float:
+    """Return ``value / scale`` as a float."""
+    if scale <= 0:
+        raise ValueError("scale must be positive")
+    return fraction_to_float(value / scale)
+
+
+def l5_gate_score(
+    *,
+    word: tuple[int, ...],
+    start: int,
+    ab_profile,
+    config: L5GateConfig,
+) -> L5GateScore:
+    """Return theorem-facing L5 gate observables for one low-entry record."""
+    length = len(word)
+    profile_obj = cyclic_cocycle_profile(word)
+    ab_floor = ab_profile.floor_coordinate
+    word_floor = profile_obj.floor_coordinate
+    defects = tuple(
+        (ab_value - ab_floor) - (value - word_floor)
+        for value, ab_value in zip(profile_obj.fixed_points, ab_profile.fixed_points, strict=True)
+    )
+    centered_defect = max(Fraction(0), *defects)
+    centered_defect_over = ratio_to_float(centered_defect, ab_floor)
+    centered_scaled = length * centered_defect_over
+
+    shadows = tuple(Fraction(value, 1) for value in integer_shadow_values(start, word)[:-1])
+    q_min = min(shadows)
+    q_min_over = ratio_to_float(q_min, ab_floor)
+    epsilon = Fraction(str(config.centered_scaled_gate)) / length
+    hard_width = ab_floor + epsilon * ab_floor - q_min
+    hard_width_over = ratio_to_float(hard_width, ab_floor)
+    multipliers = prefix_multipliers(word)[:-1]
+    theta_terms = tuple(
+        (
+            Fraction(str(config.floor_gate))
+            + (ab_value - ab_floor) / ab_floor
+            - epsilon
+            - q_t / ab_floor
+        )
+        / multiplier
+        for ab_value, q_t, multiplier in zip(ab_profile.fixed_points, shadows, multipliers, strict=True)
+    )
+    theta_all = max(theta_terms)
+    floor_over = ratio_to_float(word_floor, ab_floor)
+    theorem_gate_pass = floor_over >= config.floor_gate and centered_scaled <= config.centered_scaled_gate
+    hard_band_pass = (
+        config.floor_gate <= q_min_over <= 1
+        and 0 <= hard_width_over <= config.hard_band_width_factor * config.centered_scaled_gate / length
+    )
+    return L5GateScore(
+        centered_green_defect=centered_defect_over,
+        centered_green_scaled_n=centered_scaled,
+        q_min_over_ab_floor=q_min_over,
+        hard_band_width_over_ab_floor=hard_width_over,
+        theta_all_over_ab_floor=fraction_to_float(theta_all),
+        theorem_gate_pass=theorem_gate_pass,
+        hard_band_pass=hard_band_pass,
+    )
+
+
 def danger_score(record: LanguageRecord) -> float:
     """Return a simple high-floor/low-cost ordering score."""
     cost = (
@@ -154,6 +271,7 @@ def score_word(
     ab_weight: float,
     ab_prefixes: tuple[float, ...],
     ab_profile,
+    l5_config: L5GateConfig | None,
 ) -> LanguageRecord:
     """Attach AB floor, Green, and mass-displacement observables."""
     recovery = profile_word(word, ab_weight=ab_weight, ab_prefixes=ab_prefixes)
@@ -161,6 +279,11 @@ def score_word(
     green_loss, _active_loss, _min_defect, _well_distance, well_fraction = green_features(
         word,
         ab_profile=ab_profile,
+    )
+    l5_score = (
+        l5_gate_score(word=word, start=start, ab_profile=ab_profile, config=l5_config)
+        if l5_config is not None
+        else None
     )
     return LanguageRecord(
         row=row,
@@ -177,6 +300,13 @@ def score_word(
         mass_linf=displacement.linf,
         return_bits=return_bits_for_pair(start, terminal),
         local_minima=len(boundary_run_pairs(word)),
+        centered_green_defect=None if l5_score is None else l5_score.centered_green_defect,
+        centered_green_scaled_n=None if l5_score is None else l5_score.centered_green_scaled_n,
+        q_min_over_ab_floor=None if l5_score is None else l5_score.q_min_over_ab_floor,
+        hard_band_width_over_ab_floor=None if l5_score is None else l5_score.hard_band_width_over_ab_floor,
+        theta_all_over_ab_floor=None if l5_score is None else l5_score.theta_all_over_ab_floor,
+        l5_theorem_gate_pass=False if l5_score is None else l5_score.theorem_gate_pass,
+        l5_hard_band_pass=False if l5_score is None else l5_score.hard_band_pass,
     )
 
 
@@ -229,12 +359,16 @@ def threshold_summary(
     )
 
 
-def scan_row_cap(
+def scan_row_cap(  # noqa: C901
     row: tuple[int, int],
     *,
     cap_bits: int,
     return_thresholds: tuple[float, ...],
     progress_every: int,
+    max_starts: int | None,
+    l5_config: L5GateConfig | None,
+    l5_stop_after: int | None,
+    l5_stop_min_centered_scaled_above: float | None,
 ) -> tuple[RowCapSummary, tuple[LanguageRecord, ...]]:
     """Enumerate the exact low-entry language for one row/cap."""
     length, odd_steps = row
@@ -246,25 +380,48 @@ def scan_row_cap(
     ab_weight, ab_prefixes = ab_profile_context(ab_word)
     ab_profile = cyclic_cocycle_profile(ab_word)
     start_limit = 1 << cap_bits
+    scan_limit = start_limit - 1 if max_starts is None else min(start_limit - 1, max_starts)
     records: list[LanguageRecord] = []
     started = time.monotonic()
 
     def emit_progress(seen: int) -> None:
         elapsed = max(time.monotonic() - started, 1e-9)
         rate = seen / elapsed
-        eta = (start_limit - seen) / rate if rate else float("inf")
+        eta = (scan_limit - seen) / rate if rate else float("inf")
         top_floor = max((record.floor_ratio for record in records), default=0.0)
         top_q = max((record.return_bits for record in records), default=float("-inf"))
+        l5_suffix = ""
+        if l5_config is not None:
+            centered_values = tuple(
+                record.centered_green_scaled_n
+                for record in records
+                if record.centered_green_scaled_n is not None
+            )
+            theta_values = tuple(
+                record.theta_all_over_ab_floor
+                for record in records
+                if record.theta_all_over_ab_floor is not None
+            )
+            best_centered = min(centered_values, default=float("inf"))
+            best_theta = max(theta_values, default=float("-inf"))
+            theorem_count = sum(record.l5_theorem_gate_pass for record in records)
+            hard_count = sum(record.l5_hard_band_pass for record in records)
+            l5_suffix = (
+                f" best_nG={best_centered:.3f} best_theta={best_theta:.3f} "
+                f"l5_gate={theorem_count} hard_band={hard_count}"
+            )
         print(
             f"[progress row=({length},{odd_steps}) B={cap_bits}] "
-            f"seen={seen}/{start_limit - 1} matched={len(records)} "
+            f"seen={seen}/{scan_limit} matched={len(records)} "
             f"top_floor={top_floor:.6f} top_Q={top_q:.3f} "
-            f"rate={rate:.1f}/s eta={eta / 60:.1f}m",
+            f"rate={rate:.1f}/s eta={eta / 60:.1f}m"
+            f"{l5_suffix}",
             file=sys.stderr,
             flush=True,
         )
 
-    for start in range(1, start_limit):
+    stopped_early = False
+    for start in range(1, scan_limit + 1):
         window = first_window_for_row(start, length=length, odd_steps=odd_steps)
         if window is not None:
             word, terminal = window
@@ -278,19 +435,44 @@ def scan_row_cap(
                     ab_weight=ab_weight,
                     ab_prefixes=ab_prefixes,
                     ab_profile=ab_profile,
+                    l5_config=l5_config,
                 )
             )
         if progress_every and start % progress_every == 0:
             emit_progress(start)
+        if (
+            l5_config is not None
+            and l5_stop_after is not None
+            and l5_stop_min_centered_scaled_above is not None
+            and start >= l5_stop_after
+        ):
+            best_centered = min(
+                (
+                    record.centered_green_scaled_n
+                    for record in records
+                    if record.centered_green_scaled_n is not None
+                ),
+                default=float("inf"),
+            )
+            if best_centered > l5_stop_min_centered_scaled_above:
+                stopped_early = True
+                print(
+                    f"[stop row=({length},{odd_steps}) B={cap_bits}] "
+                    f"seen={start} best_nG={best_centered:.3f} "
+                    f"> {l5_stop_min_centered_scaled_above:.3f}",
+                    file=sys.stderr,
+                    flush=True,
+                )
+                break
     if progress_every:
-        emit_progress(start_limit - 1)
+        emit_progress(start)
 
     elapsed = time.monotonic() - started
     record_tuple = tuple(records)
     summary = RowCapSummary(
         row=row,
         cap_bits=cap_bits,
-        starts=start_limit - 1,
+        starts=start if stopped_early else scan_limit,
         matched=len(records),
         elapsed_seconds=elapsed,
         thresholds=tuple(
@@ -315,6 +497,13 @@ def format_float(value: float) -> str:
     if not isfinite(value):
         return "-"
     return f"{value:.3f}"
+
+
+def format_optional(value: float | None) -> str:
+    """Format an optional finite float compactly."""
+    if value is None:
+        return "-"
+    return format_float(value)
 
 
 def write_summary_csv(path: Path, summaries: tuple[RowCapSummary, ...]) -> None:
@@ -403,6 +592,13 @@ def write_records_csv(path: Path, records: tuple[LanguageRecord, ...]) -> None:
         "mass_linf",
         "return_bits",
         "local_minima",
+        "centered_green_defect",
+        "centered_green_scaled_n",
+        "q_min_over_ab_floor",
+        "hard_band_width_over_ab_floor",
+        "theta_all_over_ab_floor",
+        "l5_theorem_gate_pass",
+        "l5_hard_band_pass",
         "word",
     ]
     with path.open("w", newline="") as handle:
@@ -426,6 +622,15 @@ def write_records_csv(path: Path, records: tuple[LanguageRecord, ...]) -> None:
                     f"{record.mass_linf:.17g}",
                     f"{record.return_bits:.17g}",
                     record.local_minima,
+                    "" if record.centered_green_defect is None else f"{record.centered_green_defect:.17g}",
+                    "" if record.centered_green_scaled_n is None else f"{record.centered_green_scaled_n:.17g}",
+                    "" if record.q_min_over_ab_floor is None else f"{record.q_min_over_ab_floor:.17g}",
+                    ""
+                    if record.hard_band_width_over_ab_floor is None
+                    else f"{record.hard_band_width_over_ab_floor:.17g}",
+                    "" if record.theta_all_over_ab_floor is None else f"{record.theta_all_over_ab_floor:.17g}",
+                    int(record.l5_theorem_gate_pass),
+                    int(record.l5_hard_band_pass),
                     word_to_text(record.word),
                 )
             )
@@ -558,6 +763,31 @@ def print_report(
     if plot_path is not None:
         print(f"plot: `{plot_path}`")
 
+    l5_records = [record for record in records if record.centered_green_scaled_n is not None]
+    if l5_records:
+        print()
+        print("## Best L5 Gate Records")
+        print()
+        print("| rank | row | B | start | floor | nG | theta | hard B | l5 gate | hard band |")
+        print("|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|")
+        ordered_l5 = sorted(
+            l5_records,
+            key=lambda record: (
+                record.centered_green_scaled_n if record.centered_green_scaled_n is not None else float("inf"),
+                -record.floor_ratio,
+                -(record.theta_all_over_ab_floor or float("-inf")),
+            ),
+        )[:12]
+        for rank, record in enumerate(ordered_l5, start=1):
+            print(
+                f"| {rank} | ({record.row[0]},{record.row[1]}) | {record.cap_bits} | "
+                f"{record.start} | {record.floor_ratio:.6f} | "
+                f"{format_optional(record.centered_green_scaled_n)} | "
+                f"{format_optional(record.theta_all_over_ab_floor)} | "
+                f"{format_optional(record.hard_band_width_over_ab_floor)} | "
+                f"{int(record.l5_theorem_gate_pass)} | {int(record.l5_hard_band_pass)} |"
+            )
+
 
 def parse_thresholds(values: list[float] | None) -> tuple[float, ...]:
     """Return sorted unique return thresholds."""
@@ -565,7 +795,7 @@ def parse_thresholds(values: list[float] | None) -> tuple[float, ...]:
     return thresholds
 
 
-def main() -> None:
+def main() -> None:  # noqa: C901
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--row", action="append", type=parse_row)
     parser.add_argument("--cap-bits", action="append", type=int)
@@ -574,6 +804,13 @@ def main() -> None:
     parser.add_argument("--output-prefix", type=Path)
     parser.add_argument("--plot", type=Path)
     parser.add_argument("--max-plot-points", type=int, default=25_000)
+    parser.add_argument("--max-starts", type=int)
+    parser.add_argument("--l5-progress", action="store_true")
+    parser.add_argument("--l5-floor-gate", type=float, default=0.15)
+    parser.add_argument("--l5-centered-scaled-gate", type=float, default=10.0)
+    parser.add_argument("--l5-hard-band-width-factor", type=float, default=3.0)
+    parser.add_argument("--l5-stop-after", type=int)
+    parser.add_argument("--l5-stop-min-centered-scaled-above", type=float)
     args = parser.parse_args()
 
     rows = tuple(args.row or [(34, 21), (55, 34), (89, 56)])
@@ -583,8 +820,25 @@ def main() -> None:
         raise SystemExit("--cap-bits values must be positive")
     if args.progress_every < 0:
         raise SystemExit("--progress-every must be nonnegative")
+    if args.max_starts is not None and args.max_starts <= 0:
+        raise SystemExit("--max-starts must be positive")
     if args.max_plot_points <= 0:
         raise SystemExit("--max-plot-points must be positive")
+    if args.l5_stop_after is not None and args.l5_stop_after <= 0:
+        raise SystemExit("--l5-stop-after must be positive")
+    if args.l5_stop_min_centered_scaled_above is not None and args.l5_stop_after is None:
+        raise SystemExit("--l5-stop-min-centered-scaled-above requires --l5-stop-after")
+    if args.l5_stop_after is not None and not args.l5_progress:
+        raise SystemExit("--l5-stop-after requires --l5-progress")
+    l5_config = (
+        L5GateConfig(
+            floor_gate=args.l5_floor_gate,
+            centered_scaled_gate=args.l5_centered_scaled_gate,
+            hard_band_width_factor=args.l5_hard_band_width_factor,
+        )
+        if args.l5_progress
+        else None
+    )
 
     summaries: list[RowCapSummary] = []
     records: list[LanguageRecord] = []
@@ -602,6 +856,10 @@ def main() -> None:
                 cap_bits=cap_bits,
                 return_thresholds=return_thresholds,
                 progress_every=args.progress_every,
+                max_starts=args.max_starts,
+                l5_config=l5_config,
+                l5_stop_after=args.l5_stop_after,
+                l5_stop_min_centered_scaled_above=args.l5_stop_min_centered_scaled_above,
             )
             summaries.append(summary)
             records.extend(row_records)
