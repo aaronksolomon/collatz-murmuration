@@ -202,6 +202,33 @@ conclusion, then L1B should be downgraded in the outline to an explicit
 conditional branch assumption, and the active theorem target should become the
 missing complement-exclusion result.
 
+## L1B / L5-Main Bridge Checklist
+
+L1B should be formalized as a branch theorem whose stable branch imports into
+L5-main, not as a standalone proof that every survivor is AB-centered.
+
+- [ ] **Low-floor complement.**  Prove or finite-front audit that a large
+  cycle survivor cannot remain in $m(w)<f m_A$ while satisfying the low-entry
+  and near-return constraints.
+- [ ] **Large-defect complement.**  Prove that
+  $m(w)\ge f m_A$ and $G_A^-(w)>C_{\mathrm{AB}}/n$ is excluded by a
+  closure/floor-loss or upper-contact mechanism independent of the L5-main
+  contradiction, except when explicitly routed to L5B.
+- [ ] **Stable centered branch.**  If
+  $m(w)\ge f m_A$ and $G_A^-(w)\le C_{\mathrm{AB}}/n$, import the L1A lower
+  fence into L5-main.
+- [ ] **L5-main discharge.**  Under that stable-branch import, prove
+  $\Theta_{\mathrm{all}}(f,C_{\mathrm{AB}}/n)>0$ by one-cone separation or,
+  if one cone is too weak, by two-contact elimination.  This contradicts the
+  exact lift-zero value $E=0$ supplied by L2B/L4.
+- [ ] **No circularity.**  The low-floor and large-defect complement proofs
+  must not assume $\Theta_{\mathrm{all}}>0$ unless they first reduce to the
+  stable centered branch or to the separate L5B upper-contact branch.
+
+Thus the current dependency is narrow: L1B supplies the branch import, while
+L5-main closes only the stable centered branch.  The complement branches remain
+active L1B debts.
+
 ## Fast Probe Round
 
 Two fast orientation probes were run for this L1B pass.
@@ -399,10 +426,13 @@ low-entry records far outside theorem-scale centered gates.
 Work L1B as a branch reduction:
 
 1. State the exact stable branch as already done by L1A.
-2. Spike H2, the contrapositive low-entry damage theorem, because it aligns
+2. Treat L5-main as the discharge for only that stable branch:
+   $\Theta_{\mathrm{all}}(f,C_{\mathrm{AB}}/n)>0$ is proved by one-cone
+   separation or two-contact elimination after L1B imports the centered cell.
+3. Spike H2, the contrapositive low-entry damage theorem, because it aligns
    with the best existing Step 3/Step 4 machinery.
-3. Use H1 as the sharper entry-barrier probe for AB-like/local families.
-4. Run P1/P2 only as L1B falsification and branch-shaping probes; do not expect
+4. Use H1 as the sharper entry-barrier probe for AB-like/local families.
+5. Run P1/P2 only as L1B falsification and branch-shaping probes; do not expect
    broad arithmetic pressure to prove centered stability by itself.
-5. Do not claim that AB minimax / Green already proves L1B.  It supplies the
+6. Do not claim that AB minimax / Green already proves L1B.  It supplies the
    coordinates and local stability, not the integer-contact import.
