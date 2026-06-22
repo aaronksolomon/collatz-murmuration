@@ -57,6 +57,22 @@ uv run ruff format tests tools collatz/cycles.py
   session name, command, log path, output path, and status-check command in the
   relevant research note.  Avoid silent detached jobs unless the tool cannot
   reasonably report progress.
+- `tnh-gen` is available from the sibling `../tnh-scholar` repo; from this
+  repo prefer the explicit CLI path `../tnh-scholar/.venv/bin/tnh-gen`.
+  For substantial proof, algebra, or review rounds, include a `tnh-gen` push
+  when it can add independent value, usually with a focused input packet saved
+  under `working_data/` and a prompt catalog under `working_data/tnh_gen_prompts/`.
+  Use `--reasoning medium` by default for algebra/review pushes, and reserve
+  `--reasoning high` for genuinely difficult proof rounds.  For long or
+  expensive calls, always use durable
+  file-backed output: pass `--output-file working_data/*.md` and redirect stdout
+  and stderr to separate `working_data/*.stdout.log` and
+  `working_data/*.stderr.log` files.  Launch expected long-running `tnh-gen`
+  jobs detached from the start with `screen -dmS NAME /bin/zsh SCRIPT`; record
+  the session name, exact command, output path, log paths, and status-check
+  command in the relevant research note.  Use `--no-max-tokens-limit` for
+  broad algebra/review calls when available; note that this currently resolves
+  to the model registry maximum, not a literal unlimited provider request.
 - Do not use destructive git operations without explicit user approval.
 
 ## Documentation
