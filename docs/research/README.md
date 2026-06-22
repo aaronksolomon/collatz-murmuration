@@ -36,6 +36,7 @@ Files currently at root pending cleanup/move (intended for `integer-supply/`,
 `lemma5-crux-ledger.md`,
 `lemma5-cap-residue-sublemmas.md`,
 `lemma5-cap-residue-core-spike.md`,
+`lemma5-cap3-followon-spike.md`,
 `lemma5-global-pullback-positivity.md`,
 `lemma5-interval-residue-proof-attempt.md`,
 `lemma5-two-contact-phase-program.md`,
@@ -181,6 +182,12 @@ Files currently at root pending cleanup/move (intended for `integer-supply/`,
 - `lemma5-cap-residue-core-spike.md` is the live blackboard note for the hard
   dyadic phase comparison, including the exact cap phase numerator,
   high-block formula, and root-pullback order target.
+- `lemma5-cap3-followon-spike.md` is the active follow-on launchpad for
+  Cap-3: current status, named lemma extraction, endpoint-scope sign selector,
+  and next falsifiable probes.
+- `lemma5b-final-scale-proof.md` promotes the Step 4/L5B upper-contact
+  endpoint no-shield argument into theorem-facing proof form, with explicit
+  final-scale constants and the current Cap-3 bridge target.
 - `lemma5-global-pullback-positivity.md` is the focused working note for
   proving $\Theta_{\mathrm{all}}(f,C/n)>0$ in the exact low-entry lift-zero
   branch.

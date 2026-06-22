@@ -173,10 +173,21 @@ Latest L5 cap-residue update: the leading L5-main route is now the
 cap-residue exclusion split in `lemma5-cap-residue-sublemmas.md`.  The three
 debts are legal fiber normalization, cap endpoint dominance, and the dyadic
 cap-residue gap.  The live hard-core spike is
-`lemma5-cap-residue-core-spike.md`: prove the phase comparison between the
-legal low-prefix entrance and the AB-floor cap endpoint, now expressible as
-the sign of the exact cap phase numerator, a dyadic high-block order, or in
-the common suffix-factor branch the ordinary pullback inequality $R_b>V_p$.
+`lemma5-cap3-followon-spike.md`, with `lemma5-cap-residue-core-spike.md` now
+serving as the long source ledger.  The local Cap-3 floor/P-bucket algebra is
+now reduced to the harmful-middle selector
+
+```text
+Q_b in H_p
+  -> L5B upper gate, centered damage, or finite listed exception.
+```
+
+The equivalent contact-residue form is
+$(R_p+d_p\mathbb Z)\cap[C_p,F_p]\ne\emptyset$.  This makes
+`lemma5b-final-scale-proof.md` part of the active Cap-3 bridge, not only a
+Step 4 side branch.  The old right-side sign branch $q_p(Q_b)>m_A$ remains a
+useful sufficient pattern in data, but it is no longer the sharp theorem
+target.
 The multi-contact / $\Xi_{i,j}$ program remains the main fallback if the
 cap-residue gap fails, but raw contact generation is no longer the primary
 proof debt because current data shows many generated contacts are same-fiber
@@ -184,20 +195,24 @@ or too weak.
 
 Immediate L5 experiment ranking:
 
-1. Prove or reduce the root-pullback cap order $R_b>V_p$ in the hard cap
-   branch.
-2. Add and audit exact cap phase fields on high-row adversarial runs:
-   `cap_phase_numerator`, `cap_phase_ceiling`,
-   `cap_phase_ceiling_matches_gap`, and endpoint-floor delta.
-3. Stress the adversarial cap-residue search for synthetic or high-row
-   candidates that drive $\log_2(\delta/W)$ toward `0` or produce active hits.
-4. Keep two-contact $\Xi_{i,j}$ diagnostics on real and synthetic near-hard
+1. Prove the bridge from a theorem-scope $Q_b\in H_p$ hit to the L5B
+   upper-contact suffix class, centered damage, or a finite exception.
+2. Polish `lemma5b-final-scale-proof.md`: suffix-class hypotheses, indexing,
+   strictness, constants, finite-front handling, and especially the endpoint
+   no-shield invariant $r_i<K\Rightarrow S_M>K$.  Treat the stronger budget as
+   a diagnostic unless extra endpoint-position hypotheses are available.
+3. Extend probes from selected active cells to all active roots/endpoints and
+   audit `harmful_middle_status` / `harmful_middle_route` labels.
+4. Stress adversarial cap-residue searches for synthetic or high-row
+   candidates with `harmful_middle_status=prefix_in_h`, positive $H_p$, or
+   $\log_2(\delta/W)$ near `0`.
+5. Keep two-contact $\Xi_{i,j}$ diagnostics on real and synthetic near-hard
    records as the fallback discriminator.
-5. Plot the carry-mechanical coordinate
+6. Plot the carry-mechanical coordinate
    $K_k=3^{S_k}r_2(s)+c_k-2^kA_{b+k}$ against $\Phi_k=nS_k-uk$.
-6. Audit the singleton cap margin $\log_2 m_A<B<n/3$ and improve the
+7. Audit the singleton cap margin $\log_2 m_A<B<n/3$ and improve the
    row-aware growth bound if the crude $q_B<2^{2B}$ estimate is tight.
-7. Treat pure low-address entropy starvation as diagnostic only unless it is
+8. Treat pure low-address entropy starvation as diagnostic only unless it is
    strengthened by AB-centered hard-band hypotheses.
 
 Possible unbounded-trajectory extension: the same AB-shadow machinery may have
