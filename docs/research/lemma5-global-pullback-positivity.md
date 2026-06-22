@@ -74,6 +74,30 @@ E=0
 L5-main is the asymptotic proof of this positivity for the low-entry,
 lift-zero branch.
 
+## Branch Theorem Checklist
+
+The theorem-facing L5-main branch should now be checked off in this order:
+
+- [ ] **Branch import.**  L1B places the survivor in the centered branch:
+  $m(w)\ge f m_A$ and $G_A^-(w)\le C_{\mathrm{AB}}/n$.
+- [ ] **Lift-zero setup.**  L2B/L3/L4 supply a rooted low-entry coordinate,
+  long suffix pinning $q_B=r_2(s)$, the global shadow identity, and $E=0$ for
+  an exact cycle.
+- [ ] **Positivity target.**  Prove
+  $\Theta_{\mathrm{all}}(f,C_{\mathrm{AB}}/n)>0$, equivalently find a
+  coordinate $t$ with
+  $q_t<f m_A+h_A(t)-C_{\mathrm{AB}}m_A/n$.
+- [ ] **Route A: one-cone separation.**  For each legal pinned entrance cone,
+  prove the transported suffix residue misses the centered active-cell
+  interval by a margin larger than the $C_{\mathrm{AB}}/n$ allowance.
+- [ ] **Route B: two-contact elimination.**  If a single cone can be made
+  artificially feasible, force two hard-band contacts and eliminate the
+  entrance variable through the pair invariant $\Xi_{i,j}$; prove the resulting
+  phase/numerator condition is incompatible with the legal suffix fiber.
+- [ ] **Escapes.**  Route low upper-contact suffixes to L5B and finite-front or
+  short-suffix exceptions to their explicit audits, without using them as
+  substitutes for the L5-main positivity theorem.
+
 ## Exact Inputs Already Available
 
 - **L1A lower fence.**  Membership in the centered cell gives
@@ -1484,10 +1508,11 @@ a direct discharge of the middle suffix-minimum band.
 
 ## Relation To Other Debts
 
-- L1B is currently the larger import debt: it must put actual large survivors
-  into the centered cell.
-- L5-main assumes that centered-cell import and tries to contradict lift-zero
-  exactness.
+- L1B is currently the larger import debt: it must either put actual large
+  survivors into the centered branch or exclude the complement branches by
+  separate arguments.
+- L5-main assumes the centered branch and tries to contradict lift-zero
+  exactness by proving $\Theta_{\mathrm{all}}(f,C_{\mathrm{AB}}/n)>0$.
 - L5B is a fallback/exploitation branch once a suffix upper contact is
   available.  It should not be confused with L5-main positivity.
 

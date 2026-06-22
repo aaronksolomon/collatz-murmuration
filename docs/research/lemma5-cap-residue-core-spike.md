@@ -10,6 +10,9 @@ The three-debt map is `lemma5-cap-residue-sublemmas.md`.  This note focuses
 only on Sublemma L5-Cap-3, the dyadic phase comparison between the low-prefix
 entrance $Q_b$ and the AB floor cap endpoint.
 
+Follow-on work should continue in `lemma5-cap3-followon-spike.md`.  This file
+is now the detailed source ledger rather than the active round plan.
+
 ## Status
 
 The current data makes the route strong:
