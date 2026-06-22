@@ -4,8 +4,8 @@ Active modernization plan for the Collatz project. Keep this file simple, reorde
 
 ## Priority: P0 Workspace Safety
 
-- [ ] Preserve current uncommitted work before any large reorganization.
-- [ ] Review the existing dirty worktree and decide what should be committed, archived, or folded into the migration.
+- [x] Preserve current uncommitted work before any large reorganization.
+- [x] Review the existing dirty worktree and decide what should be committed, archived, or folded into the migration.
 - [x] Make an early planning/scaffold commit that excludes pre-existing exploratory changes.
 - [x] Triage pre-existing tracked edits in package modules before rewriting those modules.
 - [x] Promote operational `v2.0` versions of differing active research notebooks into `notebooks/`.
