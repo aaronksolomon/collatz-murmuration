@@ -26,6 +26,18 @@ from tools.survey_integer_near_cycles import parse_row
 
 
 @dataclass(frozen=True)
+class AdjacentCertificate:
+    """Local endpoint-neighbor certificate for the L5B no-shield lemma."""
+
+    label: str
+    passed: bool
+    witness_local: int | None
+    suffix_bit: int | None
+    ab_bit: int | None
+    budget_stress: bool
+
+
+@dataclass(frozen=True)
 class ShieldRecord:
     """Endpoint-excursion shield diagnostics for one suffix and one target."""
 
@@ -34,7 +46,20 @@ class ShieldRecord:
     endpoint: int
     endpoint_ridge: float
     threshold: float
+    shielded_max: float
     margin: float
+    budget_margin: float
+    low_endpoint: bool
+    no_shield_pass: bool
+    budget_pass: bool
+    singleton_suffix: bool
+    adjacent_certificate: str
+    adjacent_certificate_pass: bool
+    adjacent_witness: int | None
+    adjacent_margin: float | None
+    adjacent_suffix_bit: int | None
+    adjacent_ab_bit: int | None
+    budget_stress: bool
     witness: int
     witness_ridge: float
     witness_excursion: float
@@ -64,10 +89,69 @@ def profile_text(values: tuple[float, ...]) -> str:
     return f"{fmt(ordered[0])}/{fmt(median(ordered))}/{fmt(ordered[-1])}"
 
 
+def adjacent_certificate_for_endpoint(
+    *,
+    endpoint_local: int,
+    suffix_length: int,
+    endpoint_ridge: Fraction,
+    threshold: Fraction,
+    word: tuple[int, ...],
+    ab_word: tuple[int, ...],
+    cap_bits: int,
+    band_upper: Fraction,
+) -> AdjacentCertificate:
+    """Return the local successor/predecessor certificate predicted by L5B."""
+    singleton_suffix = suffix_length == 1
+    if singleton_suffix:
+        return AdjacentCertificate(
+            label="singleton_suffix",
+            passed=False,
+            witness_local=None,
+            suffix_bit=None,
+            ab_bit=None,
+            budget_stress=False,
+        )
+    if endpoint_ridge >= threshold:
+        return AdjacentCertificate(
+            label="not_low_endpoint",
+            passed=True,
+            witness_local=None,
+            suffix_bit=None,
+            ab_bit=None,
+            budget_stress=False,
+        )
+
+    if endpoint_local < suffix_length - 1:
+        step_index = cap_bits + endpoint_local
+        suffix_bit = word[step_index]
+        ab_bit = ab_word[step_index]
+        return AdjacentCertificate(
+            label="successor_one_one",
+            passed=suffix_bit == 1 and ab_bit == 1,
+            witness_local=endpoint_local + 1,
+            suffix_bit=suffix_bit,
+            ab_bit=ab_bit,
+            budget_stress=endpoint_ridge < (1 - band_upper) / 5,
+        )
+
+    step_index = cap_bits + endpoint_local - 1
+    suffix_bit = word[step_index]
+    ab_bit = ab_word[step_index]
+    return AdjacentCertificate(
+        label="predecessor_zero_zero",
+        passed=suffix_bit == 0 and ab_bit == 0,
+        witness_local=endpoint_local - 1,
+        suffix_bit=suffix_bit,
+        ab_bit=ab_bit,
+        budget_stress=False,
+    )
+
+
 def endpoint_shield_record(
     *,
     start: int,
     word: tuple[int, ...],
+    ab_word: tuple[int, ...],
     ab_profile,
     cap_bits: int,
     suffix_stop: int,
@@ -117,6 +201,22 @@ def endpoint_shield_record(
     endpoint_ridge = ridges[endpoint_local]
     endpoint_excursion = excursions[endpoint_local]
     self_margin = endpoint_ridge - endpoint_excursion - threshold
+    shielded_max = ridges[best_local] - excursions[best_local]
+    budget_margin = endpoint_ridge + shielded_max - (1 - band_upper)
+    adjacent_certificate = adjacent_certificate_for_endpoint(
+        endpoint_local=endpoint_local,
+        suffix_length=suffix_length,
+        endpoint_ridge=endpoint_ridge,
+        threshold=threshold,
+        word=word,
+        ab_word=ab_word,
+        cap_bits=cap_bits,
+        band_upper=band_upper,
+    )
+    adjacent_local = adjacent_certificate.witness_local
+    adjacent_margin: Fraction | None = None
+    if adjacent_local is not None:
+        adjacent_margin = ridges[adjacent_local] - excursions[adjacent_local] - threshold
     witness = cap_bits + best_local
     high_excursion_values = tuple(fraction_to_float(item) for item in high_excursions)
     return ShieldRecord(
@@ -125,7 +225,20 @@ def endpoint_shield_record(
         endpoint=cap_bits + endpoint_local,
         endpoint_ridge=fraction_to_float(endpoint_ridge),
         threshold=fraction_to_float(threshold),
+        shielded_max=fraction_to_float(shielded_max),
         margin=fraction_to_float(best_margin),
+        budget_margin=fraction_to_float(budget_margin),
+        low_endpoint=endpoint_ridge < threshold,
+        no_shield_pass=best_margin > 0,
+        budget_pass=budget_margin >= 0,
+        singleton_suffix=suffix_length == 1,
+        adjacent_certificate=adjacent_certificate.label,
+        adjacent_certificate_pass=adjacent_certificate.passed,
+        adjacent_witness=cap_bits + adjacent_local if adjacent_local is not None else None,
+        adjacent_margin=fraction_to_float(adjacent_margin) if adjacent_margin is not None else None,
+        adjacent_suffix_bit=adjacent_certificate.suffix_bit,
+        adjacent_ab_bit=adjacent_certificate.ab_bit,
+        budget_stress=adjacent_certificate.budget_stress,
         witness=witness,
         witness_ridge=fraction_to_float(ridges[best_local]),
         witness_excursion=fraction_to_float(excursions[best_local]),
@@ -158,7 +271,8 @@ def read_records(
     """Read gated records and compute low-residual shield diagnostics."""
     length, odd_steps = row
     suffix_stop = length - suffix_stop_deficit
-    ab_profile = cyclic_cocycle_profile(uniform_ab_parity_vector(length, odd_steps))
+    ab_word = tuple(uniform_ab_parity_vector(length, odd_steps))
+    ab_profile = cyclic_cocycle_profile(ab_word)
     results: list[ShieldRecord] = []
     with path.open(newline="") as handle:
         for item in csv.DictReader(handle):
@@ -174,6 +288,7 @@ def read_records(
                 record = endpoint_shield_record(
                     start=start,
                     word=word,
+                    ab_word=ab_word,
                     ab_profile=ab_profile,
                     cap_bits=cap_bits,
                     suffix_stop=suffix_stop,
@@ -218,9 +333,24 @@ def main() -> None:
     )
     print(f"records: `{len(records)}`")
     print(f"margin min/median/max: `{profile_text(tuple(item.margin for item in records))}`")
+    print(f"budget margin min/median/max: `{profile_text(tuple(item.budget_margin for item in records))}`")
     print(f"self margin min/median/max: `{profile_text(tuple(item.self_margin for item in records))}`")
     print(f"endpoint ridge min/median/max: `{profile_text(tuple(item.endpoint_ridge for item in records))}`")
     print(f"witness distance min/median/max: `{profile_text(tuple(float(item.witness_distance) for item in records))}`")
+    low_endpoint_records = tuple(item for item in records if item.low_endpoint)
+    low_failures = tuple(item for item in low_endpoint_records if not item.no_shield_pass)
+    budget_failures = tuple(item for item in low_endpoint_records if not item.budget_pass)
+    adjacent_failures = tuple(item for item in low_endpoint_records if not item.adjacent_certificate_pass)
+    singleton_records = tuple(item for item in records if item.singleton_suffix)
+    budget_stress_records = tuple(item for item in records if item.budget_stress)
+    print(
+        "low endpoint/no-shield/budget failures: "
+        f"`{len(low_endpoint_records)}` / `{len(low_failures)}` / `{len(budget_failures)}`"
+    )
+    print(
+        "adjacent certificate failures/singletons/budget stress: "
+        f"`{len(adjacent_failures)}` / `{len(singleton_records)}` / `{len(budget_stress_records)}`"
+    )
     print(
         "unshielded/high ridges min/median/max: "
         f"`{profile_text(tuple(float(item.unshielded_high_ridges) for item in records))}` / "
@@ -228,14 +358,27 @@ def main() -> None:
     )
     print()
     print(
-        "| start | delta | endpoint | r_i | threshold | margin | witness | r_j | e_j | "
-        "C_j | dist | self | unshield/high | e_high min/med/max | nG |"
+        "| start | delta | endpoint | r_i | K | S_M | margin | budget | low | pass | "
+        "budget ok | adj cert | adj ok | adj | adj margin | bits | witness | r_j | e_j | C_j | "
+        "dist | self | unshield/high | "
+        "e_high min/med/max | nG |"
     )
-    print("|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|")
+    print(
+        "|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"
+        "---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"
+    )
     for item in sorted(records, key=lambda record: record.margin)[: args.top_k]:
         print(
             f"| `{item.start}` | `{fmt(item.delta)}` | `{item.endpoint}` | "
-            f"`{fmt(item.endpoint_ridge)}` | `{fmt(item.threshold)}` | `{fmt(item.margin)}` | "
+            f"`{fmt(item.endpoint_ridge)}` | `{fmt(item.threshold)}` | "
+            f"`{fmt(item.shielded_max)}` | `{fmt(item.margin)}` | "
+            f"`{fmt(item.budget_margin)}` | `{int(item.low_endpoint)}` | "
+            f"`{int(item.no_shield_pass)}` | `{int(item.budget_pass)}` | "
+            f"`{item.adjacent_certificate}` | `{int(item.adjacent_certificate_pass)}` | "
+            f"`{item.adjacent_witness if item.adjacent_witness is not None else '-'}` | "
+            f"`{fmt(item.adjacent_margin) if item.adjacent_margin is not None else '-'}` | "
+            f"`{item.adjacent_suffix_bit if item.adjacent_suffix_bit is not None else '-'}"
+            f"/{item.adjacent_ab_bit if item.adjacent_ab_bit is not None else '-'}` | "
             f"`{item.witness}` | `{fmt(item.witness_ridge)}` | `{fmt(item.witness_excursion)}` | "
             f"`{fmt(item.witness_ceiling)}` | `{item.witness_distance}` | "
             f"`{fmt(item.self_margin)}` | `{item.unshielded_high_ridges}/{item.high_ridges}` | "
