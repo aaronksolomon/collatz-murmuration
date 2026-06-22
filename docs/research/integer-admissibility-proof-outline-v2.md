@@ -1,7 +1,7 @@
 # Integer Admissibility Proof Outline v2
 
 Date: 2026-06-18
-Status audit: 2026-06-19
+Status audit: 2026-06-20
 
 **Purpose.** A theorem-facing proof outline for the integer cycle admissibility
 bound.  This replaces the working ledger in
@@ -11,13 +11,41 @@ artifacts alongside the core logic.  The exact lemmas formerly in
 clean statement, a status, a proof route, and an explicit list of remaining
 debts.
 
-**Current map.** This is still a working proof outline, not a final polished
-proof.  The latest L1B work has replaced the old monolithic "cycle-to-cell
-import" by a branch-reduction scaffold: AB minimax supplies the upper scale and
-low-entry mechanism, the suffix upper-gate branch is mostly L5B bookkeeping,
-and the high-suffix stable branch reduces back to L5-main.  The active
-discovery crux is now L5-main: the hard-band one-cone / phase-alignment
-problem for the exact low-entry singleton shadow.
+**Current map.** This is a working proof outline, not a near-final proof.  The
+current proof state is plausible and increasingly well-instrumented, but still
+conditional on several large theorem debts.  The data support is exact on the
+tested panels and meaningful for guiding the algebra, but it is narrow relative
+to the intended asymptotic theorem.  In particular, the recent D1/Cap endpoint
+audits clear the observed row `(1024,646)` frontier blocker; they do not prove
+the general D1 endpoint theorem.
+
+The latest L1B work has replaced the old monolithic "cycle-to-cell import" by
+a branch-reduction scaffold: AB minimax supplies the upper scale and low-entry
+mechanism, the suffix upper-gate branch is routed toward L5B, and the
+high-suffix stable branch reduces back to L5-main.  These routes are not
+closed.  L5B has a promising local no-shield proof candidate, but it may still
+fail when lifted to the full theorem hypotheses.  The active discovery crux
+remains L5-main: the hard-band one-cone / phase-alignment problem for the
+exact low-entry singleton shadow, unless D1/D2/L5B routing ultimately bypasses
+more of that branch than is currently justified.
+
+**Handoff calibration, 2026-06-20.**
+
+- **Proved / exact algebra:** L1A definition, L2A zero-tail equivalence, L3
+  suffix residue uniqueness, L4 shadow identities, L5 pullback fence, and L6
+  witness-damage implication.
+- **Strong but empirical / selected-record support:** D1 endpoint audits on
+  row `(89,56)` and the row `(1024,646)`, `B=24`, `C=8` frontier; current
+  Cap-3 selector panels; L5B no-shield stress panels.  These are exact
+  computations on selected records, not theorem proofs.
+- **Plausible proof candidates:** D1 floor endpoint lemma, L5B adjacent
+  no-shield lemma, and the D2 selector certificate framework.
+- **Open major debts:** L1B complement theorem, D1 general endpoint-family
+  proof, D2 Cap-3 selector bridge, D3/L5B theorem lift and dependency audit,
+  D4/L5-main positivity / assembly, and D5 finite-front constants.
+- **Recommended restart sequence:** audit D3/L5B dependencies first; then prove
+  D1 endpoint-family residuals; then attack D2 selector routing; only then
+  assemble L5-main/L7.
 
 ---
 
@@ -137,9 +165,10 @@ Assume a large surviving integer cycle candidate.
 6. **L5B** handles the upper-contact branch: if the shadow supplies a suffix
    upper gate, split on endpoint ridge height.
    High endpoint gives fixed centered defect directly via L6.
-   Low endpoint has a final-scale local no-shield proof candidate; the
-   remaining work appears to be theorem-facing bookkeeping of hypotheses and
-   constants.
+   Low endpoint has a final-scale local no-shield proof candidate.  This is
+   promising but not closed: the theorem lift still has to verify the exact
+   suffix class, endpoint dependency, singleton/front exclusions, and whether
+   the argument needs only an integer endpoint or true rational cap dominance.
 7. **L6** converts any pullback or shifted-margin witness into centered
    AB-envelope damage $G_A^-(w) \geq \delta_*$.
 8. **L7** contradicts $G_A^-(w) \leq C_{\mathrm{AB}}/n$ for large rows.
@@ -513,11 +542,16 @@ $r_i = h_A(i)/m_A$.
   fixed centered defect by L6.
 
 **Status.** Final-scale proof candidate, not yet polished into theorem prose.
-The local endpoint-neighbor argument in
-`step4-lemma5b-endpoint-separation-spike.md` closes the residual when
-$|J|\geq2$, $r_j\geq0$, $0<M<1$, and $K<(1-M)/2$.  Strong
-$\eta\approx1$ shifted-margin probes remain useful diagnostics, but the final
-large-row theorem only needs a fixed small $c_0$.
+The theorem-facing candidate is now `lemma5b-final-scale-proof.md`; the
+blackboard source remains `step4-lemma5b-endpoint-separation-spike.md`.  The
+local endpoint-neighbor argument should close the residual once the
+transition-indexing/no-shield invariant is made explicit.  In endpoint slack
+notation this missing invariant is $r_{i_*}<K\Rightarrow S_M>K$.  The
+stronger budget $r_{i_*}+S_M\ge1-M$ remains a useful diagnostic and possible
+strengthened branch under extra endpoint-position hypotheses, but it is not
+the universal local theorem.  Strong $\eta\approx1$ shifted-margin probes
+remain useful diagnostics, but the final large-row theorem only needs a fixed
+small $c_0$.
 
 **Proof Route.** For each suffix, $\mu_s(X; f)$ is a maximum of affine
 functions of $X_B$.  Its bad cells are controlled by the upper-pullback endpoint
@@ -538,6 +572,11 @@ $K < (1-M)/2$.  This gives the needed shifted-margin witness.
   suffix index set $J=[B,N)$, strict high/residual split, endpoint boundary
   cases, AB-height fact $r_j\geq0$, and the consequence that an AB-zero step
   near a trough forces the previous height inequality.
+- Formalize the endpoint no-shield invariant
+  $r_{i_*}<K\Rightarrow S_M>K$ from forced zero-address recurrence structure
+  and exact endpoint indexing.  Keep the stronger budget
+  $r_{i_*}+S_M\ge1-M$ as a diagnostic or optional strengthened route, not as
+  the required local theorem.
 - Fix final constants satisfying $0<M<1$ and $M-f+c_0<(1-M)/2$; for the
   working values $f=0.15$, $M=0.25$, the local range is $c_0<0.275$.
 - Decide whether fake continuum cells need separate treatment.  Current
@@ -546,6 +585,26 @@ $K < (1-M)/2$.  This gives the needed shifted-margin witness.
 - Keep weighted-debt and strong-$\eta$ diagnostics as stress tools rather than
   theorem-critical dependencies unless the local proof candidate fails.
 - Handle finite-row/front exceptions.
+
+**Cap-3 bridge.**  The Cap-3 harmful-middle obstruction has been reduced to a
+contact-residue interval hit:
+
+```math
+(R_p+d_p\mathbb Z)\cap[C_p,F_p]\ne\emptyset.
+```
+
+The intended selector is now:
+
+```text
+Q_b in H_p
+  -> L5B upper gate, centered damage, or finite listed exception.
+```
+
+Thus L5B is no longer only Step 4 bookkeeping; it is also one of the explicit
+routing mechanisms needed to close the remaining Cap-3 selector debt.  The
+open bridge is to prove that a theorem-scope harmful-middle hit supplies the
+upper-contact suffix class above, unless it is already a centered-damage or
+finite-exception case.
 
 ---
 
@@ -592,6 +651,48 @@ are fixed.
 - Pair with finite verification or existing finite cycle-length bounds to cover
   small rows.
 
+**D5 closure protocol.**  Once L5-main and L5B provide fixed contradiction
+margins, set
+
+```math
+\delta_*=\min(\delta_{\mathrm{L5}},\delta_{\mathrm{L5B}}),
+```
+
+where $\delta_{\mathrm{L5B}}$ is the final L5B constant $c_0$ and
+$\delta_{\mathrm{L5}}$ is the fixed centered damage margin produced by
+$\Theta_{\mathrm{all}}>0$ or by the Cap-3 route.  The row threshold for the
+AB-stability contradiction is then
+
+```math
+n_{\mathrm{AB}}
+=\left\lfloor\frac{C_{\mathrm{AB}}}{\delta_*}\right\rfloor+1.
+```
+
+The theorem-level lower cutoff should be recorded as
+
+```math
+n_0=\max\{n_{\mathrm{AB}}, n_{\mathrm{L2}}, n_{\mathrm{cap}}, n_{\mathrm{finite}}\},
+```
+
+where $n_{\mathrm{L2}}$ is the low-entry/Baker supply threshold,
+$n_{\mathrm{cap}}$ is the threshold needed for the selected cap regime
+$B(n)$ and long-suffix hypotheses, and $n_{\mathrm{finite}}$ is supplied by
+finite verification or by existing finite cycle-length bounds.  If the working
+values $C_{\mathrm{AB}}=10$ and $c_0=1/100$ survive final calibration, then the
+L5B-only stability threshold is $n_{\mathrm{AB}}=1001$ before taking the other
+maxima.
+
+Finite/front buckets to list explicitly before closing L7:
+
+- rows below $n_0$;
+- rows outside the positive-denominator strip used by L2/L5;
+- low-entry supply exceptions before $n_{\mathrm{L2}}$;
+- cap-regime failures where $L>2B$, bounded representatives, or singleton
+  collapse are not available;
+- L5B singleton suffixes $N-B=1$ and finite/front rows with
+  $C_{\mathrm{AB}}/n\ge c_0$;
+- Cap-3 finite bad buckets not discharged by centered damage or the L5B gate.
+
 ---
 
 ## Proof Debts Summary
@@ -607,18 +708,346 @@ are fixed.
 | L4B: Global shadow + cycle-lift | Done (exact) | Promote whole-cycle version alongside suffix version |
 | L5 (exact part): Pullback fence | Done (exact) | None for the fence itself |
 | L5 (main debt): $\Theta_{\mathrm{all}} > 0$ | **Open (current central crux)** | Prove one-cone separation, or force two contacts and prove eliminated-phase incompatibility; keep AB-conditioned zero-tail bypass as auxiliary |
-| L5B: Step 4 endpoint split | Final-scale proof candidate | Formalize local no-shield lemma, constants, suffix class, and finite-front handling |
+| L5B: Step 4 endpoint split | Open proof candidate | Audit endpoint dependency; formalize local no-shield lemma, constants, suffix class, singleton/front handling, and failure fallback |
 | L6: Witness-damage | Done (exact) | Notation cleanup |
 | L7: Contradiction | Formal once L5/L5B close | Fix $n_0$ from $\delta_*$ and $C_{\mathrm{AB}}$ |
 
 ---
 
+## Active Checkoff Debt List
+
+Current short list for the next proof rounds:
+
+- [ ] **D1: L5-Cap-1 / L5-Cap-2 contracts.**  Prove legal fiber
+  normalization and cap-floor feasibility as theorem-safe lemmas, including
+  bounded representatives, singleton collapse, active endpoint hypotheses,
+  all constraint-family residual inequalities, and tie handling.
+- [ ] **D2: Cap-3 selector bridge.**  Prove that every theorem-scope
+  $Q_b\in H_p$ hit routes to an L5B upper gate, fixed centered damage, or a
+  finite listed exception.
+- [ ] **D3: L5B no-shield theorem lift.**  First audit whether L5B needs only
+  the integer endpoint, the adjacent cap blocker, or true rational cap
+  minimizer status.  Then promote the local adjacency proof to theorem prose
+  with exact suffix indexing, constants, singleton/front handling, and strict
+  high/low endpoint split.
+- [ ] **D4: L1B / L5-main bridge.**  Write the branch theorem around
+  $\Theta_{\mathrm{all}}(f,C_{\mathrm{AB}}/n)>0$, with one-cone separation
+  and two-contact elimination as the two active routes.
+- [ ] **D5: L7 constants and finite-front closure.**  Once L5/L5B provide a
+  fixed defect $\delta_*$, compute the row threshold from
+  $C_{\mathrm{AB}}/n<\delta_*$ and list the finite/front buckets that need
+  separate coverage.
+
+Round note, 2026-06-20: D1--D5 now have proof-contract checklists in their
+active notes, but they are all still open theorem debts.  They should not be
+read as mostly closed cleanup items until the corresponding theorem statements
+are proved or finite buckets are fully discharged.
+
+Certificate-ledger note, 2026-06-20: the row `(1024,646)`, `B=24`, `C=8`
+prefix stress now writes `96` selector certificate rows, all blocked by the
+same cap/order endpoint tie.  The first proof cleanup target inside D1 is
+therefore the integer-floor tie lemma for harmless cap/order ties, or a
+Cap-3 restatement using the true tied endpoint.
+
+D1 floor-tie update, 2026-06-20: the paired row `(1024,646)`, `B=24`, `C=8`
+rerun shows all `96` tied frontier rows have `cap_endpoint_floor_delta=0`.
+Under conservative policy they remain `blocked_endpoint_tie`; under
+`--accept-floor-certified-ties` they become theorem-scope rows with
+`selector_certificate_status=no_selector_hit` and `selector_hit=0`.  Thus the
+local obstruction is not a detected lower order endpoint; it is the proof debt
+of promoting selected floor-tie certificates to the D1 all-endpoints
+integer-floor dominance lemma.
+
+External D1 review, 2026-06-20: `tnh-gen` / `gpt-5.5` returned
+`working_data/tnh_gen_d1_floor_tie_review_gpt55_20260620.md` with trace
+`667b4497ae1f488e95086d641feec578`.  It confirms the correct D1 lemma is
+integer-valued:
+
+```math
+\left[
+\widehat U_p\in\mathcal U_p,\quad
+m_p=\lfloor\widehat U_p\rfloor,\quad
+\forall V\in\mathcal U_p,\ V\ge m_p
+\right]
+\Longrightarrow
+\lfloor U_p^*\rfloor=m_p.
+```
+
+Equivalently, for each competing endpoint $V=N/Q$, the exact residual target
+is $N-m_pQ\ge0$.  Raw rational cap dominance is stronger than needed unless a
+later D3/L5B step uses cap as the true rational minimizer.
+
+D3 adjacent-certificate update, 2026-06-20: `lemma5b-final-scale-proof.md`
+now contains the named local no-shield adjacency lemma.  In the final-scale
+constant regime $f=0.15$, $M=0.25$, $c_0=0.01$, $K=0.11$, the two L5B smoke
+panels have zero adjacent-certificate failures and zero singleton suffixes
+under the low-endpoint filter.  The probe
+`tools/probe_step4_low_residual_shield.py` now records whether each low
+endpoint is certified by `successor_one_one` ($w_i=a_i=1$) or
+`predecessor_zero_zero` ($w_{i-1}=a_{i-1}=0$), with focused tests in
+`tests/test_probe_step4_low_residual_shield.py`.
+
+This narrows D3: the local recurrence algebra is theorem-ready, but the D3
+theorem lift remains open until the upper-contact suffix class is shown to
+have $N-B\ge2$, exact internal transition indexing on the selected adjacent
+step, and no singleton/front leakage.  The optional stronger budget
+$r_i+S_M\ge1-M$ remains diagnostic only.
+
+Endpoint-list audit update, 2026-06-20: the accepted floor-tie row `(1024,646)`,
+`B=24`, `C=8` panel now writes
+`working_data/l5_cap3_d1_endpoint_audit_accept_row1024_20260620.endpoints.csv`.
+Across `5480` upper endpoints on the `96` frontier records, every endpoint is
+floor-safe, $\alpha_p\le m_p$ holds, no endpoint lies rationally below the cap,
+and the true rational minima are exactly `cap:p151` and `order:p151:t663`.
+The selected-record blocker is therefore an exact rational tie; the remaining
+D1 debt is theorem-wide endpoint enumeration and residual proof, not this
+local row1024 frontier.
+
+D1 validator update, 2026-06-20: `tools/validate_l5_selector_certificates.py`
+now validates D1 at both ledger levels.  For certificate rows it requires the
+row aggregate fields `alpha_le_cap_floor=1`, `endpoint_floor_safe_all=1`, and
+`endpoint_min_floor_residual>=0` when they are present.  With
+`--endpoint-audit-csv`, it also validates every emitted endpoint row by
+recomputing the exact residual $N_{p,j}-m_pQ_{p,j}$ from the endpoint numerator,
+endpoint denominator, and cap floor.  The combined check
+
+```bash
+uv run python tools/validate_l5_selector_certificates.py \
+  working_data/l5_cap3_d1_endpoint_audit_accept_row1024_20260620.certificates.csv \
+  --accept-floor-certified-ties \
+  --endpoint-audit-csv \
+  working_data/l5_cap3_d1_endpoint_audit_accept_row1024_20260620.endpoints.csv
+```
+
+passes on `96` theorem-scope certificate rows and `5480` endpoint residual
+rows.  This is still selected-record certification, but it is now the right
+executable shape for the D1 theorem: enumerate $\mathcal U_p$ and prove every
+residual is nonnegative.
+
+D1 floor-feasibility reduction, 2026-06-20: `lemma5-cap-residue-sublemmas.md`
+now restates Cap-2 in the cleaner form needed for proof.  Let
+$q_i(x)=a_ix+b_i$ and $m_p=\lfloor\widehat U_p\rfloor$ for the cap endpoint at
+the proposed active minimizer $p$.  Since the cap inequality gives
+$m_p\le\widehat U_p<m_p+1$, D1 is equivalent to proving that $m_p$ satisfies
+all other active-cell inequalities:
+
+```math
+q_p(m_p)\ge fm_A,
+```
+
+```math
+q_i(m_p)-q_p(m_p)\ge0,
+```
+
+and
+
+```math
+q_i(m_p)-q_p(m_p)
+\ge (A_i-m_A)-\varepsilon m_A.
+```
+
+This gives $\alpha_p\le m_p$ and $\lfloor U_p^*\rfloor=m_p$ directly.  The
+endpoint residuals $N-m_pQ\ge0$ are exactly these constraint evaluations for
+negative-slope upper endpoints after clearing the positive denominator.  The
+next D1 proof step is therefore to prove cap-floor feasibility from the
+unrouted theorem hypotheses, or route any violating constraint family before
+Cap-3.
+
+External D1 endpoint-family review, 2026-06-20:
+`working_data/tnh_gen_d1_endpoint_family_residual_review_gpt55_20260620.md`
+with trace `a9aa1c567e5d4aad8eefae7ab29114cf` confirms this reduction but
+adds the missing hard spot.  Equal-slope order/center constraints are
+feasibility checks, not endpoints, and lower constraints must also hold at
+$m_p$ to prove $\alpha_p\le m_p$.  For $a_i<a_p$, the clean order residual is
+
+```math
+R^{\mathrm{ord}}_{p,i}
+=3^{o_i}c_p-3^{o_p}c_i-m_p
+\left(2^{\ell_p}3^{o_i}-2^{\ell_i}3^{o_p}\right)\ge0.
+```
+
+The center residual is stricter:
+
+```math
+R^{\mathrm{cen}}_{p,i}
+=D R^{\mathrm{ord}}_{p,i}
+-3^{o_p+o_i}\left(\rho_i-\rho_{\min}-\varepsilon\rho_{\min}\right)\ge0.
+```
+
+AB-minimality alone does not prove this when
+$A_i>(1+\varepsilon)m_A$.  In cap-slack notation it asks for the transported
+error bound
+
+```math
+q_i(m_p)-A_i
+\ge
+-\varepsilon m_A-{s_p\over D3^{o_p}}.
+```
+
+So D1 is not merely endpoint bookkeeping: the remaining proof core is this
+center-family cap-floor error invariant, plus lower/equal-slope feasibility.
+
+D1 three-prong review/probe update, 2026-06-20: two independent agents and the
+`tnh-gen` algebra review agree on the same core.  D1 should be treated as an
+integer transported-endpoint domination theorem.  A compact candidate invariant
+is the clipped cap-floor margin
+
+```math
+B_{p,i}
+=q_i(m_p)-A_i+\tau_p+\min(A_i-m_A,\varepsilon m_A),
+\qquad
+\tau_p=m_A-q_p(m_p).
+```
+
+If $B_{p,i}\ge0$ for all active constraints and $q_p(m_p)\ge fm_A$, then
+$m_p$ is feasible and D1 holds.  If a center constraint fails, it gives a
+fixed centered undercut candidate; the remaining delicate obstruction is a
+low-AB order failure that likely routes through a two-contact/L5B or finite
+exception branch.
+
+The probe now writes `--constraint-audits-csv` ledgers evaluating every active
+inequality at $m_p$.  The accepted row1024 prefix panel
+`working_data/l5_cap3_d1_constraint_audit_accept_row1024_20260620.constraints.csv`
+contains `196800` exact constraint margins across `96` theorem-scope frontier
+rows: `0` negative margins, `96` zero equal-slope order self-margins, and `0`
+order-pass/center-fail pairs.  This is selected-record evidence, but it is now
+the exact falsifier screen D1 needs.
+
+D2 selector-contract update, 2026-06-20:
+`tools/validate_l5_selector_certificates.py` now enforces the theorem-facing
+route contract when selector route fields are present.  In theorem scope,
+`selector_hit=1` must have `selector_exact_route_certified=1`, an allowed
+route in
+
+```text
+finite_exception, fixed_centered_damage, l5b_upper_gate
+```
+
+and no missing-certificate reason.  It rejects `unclassified_hit`,
+`missing_exception_id`, `missing_centered_margin`, and
+`missing_l5b_certificate` as proof failures.  It also rejects exact selector
+routes on non-hit rows.  The current row1024 accepted-floor-tie audit remains
+a clean no-hit panel: `96` theorem-scope rows, all `selector_hit=0`.
+
+D2 finite-route update, 2026-06-20:
+`probe_l5_adversarial_cap_residue.py` now certifies the finite bad-bucket
+route when the exact bad-branch arithmetic proves that the transported contact
+height lands inside the finite bad `t` progression:
+
+```text
+contact_height_divisible=1,
+contact_bad_rank is present,
+contact_bad_rank_above_count=0.
+```
+
+Such a row is emitted with `selector_strict_route=finite_exception`,
+`selector_certificate_status=certified_finite_exception`,
+`selector_exact_route_certified=1`, and a deterministic
+`finite_exception_id=bad_t_rank_<rank>_of_<count>`.  The validator checks the
+finite id and rank/count fields.  This supplies the first positive certified
+D2 route.
+
+D2 centered-damage update, 2026-06-20:
+`probe_l5_adversarial_cap_residue.py` now certifies the centered-damage route
+when the exact centered defect exceeds the AB-stability threshold.  The route
+is emitted only with a positive rational margin
+
+```math
+G_A^-(w)-{C_{\mathrm{AB}}\over n}>0,
+```
+
+recorded as `centered_damage_margin_num` and
+`centered_damage_margin_den` in the selector certificate ledger.  The validator
+checks that both numerator and denominator are positive for
+`selector_strict_route=fixed_centered_damage`.  Hard-band failures without a
+positive centered-damage margin remain uncertified.
+
+D2 L5B-route update, 2026-06-20:
+`probe_l5_adversarial_cap_residue.py` now also has an exact L5B upper-gate
+certificate producer.  For a theorem-scope `l5b_upper_gate` candidate it emits
+the forced suffix window $J$, selected endpoint $i_*$, endpoint ridge $r_i$,
+shielded maximum $S_M$, and exact margins
+
+```math
+\gamma=r_i-K,\qquad \sigma=S_M-K.
+```
+
+The route is marked certified only if the L5B pullback endpoint agrees with the
+selected cap endpoint and either the high branch has $\gamma\ge0$ or the low
+branch has the adjacent local no-shield certificate and $\sigma>0$.  The
+validator checks these fields on `l5b_upper_gate` ledgers.  A row1024 smoke
+ledger,
+`working_data/l5_cap3_d2_l5b_route_smoke_row1024_20260620.certificates.csv`,
+validated cleanly with `15` theorem-scope no-hit rows; this confirms the
+producer/validator path but does not supply a live L5B-hit witness.  D2 remains
+open as the theorem-level trichotomy for all theorem-scope $Q_b\in H_p$ hits.
+
+Formal proof sequence skeleton:
+
+1. Establish L1A/L1B branch import into the centered AB-stability cell, while
+   explicitly routing low-floor and large-defect complements.
+2. Apply L2--L4 to pass from low entry to the pinned singleton shadow and the
+   global identity $X_t=q_t+A_tE$ with exact-cycle value $E=0$.
+3. Prove D1 cap normalization and endpoint dominance contracts: bounded
+   representatives, singleton/no-wrap handling, q/t consistency, and the
+   endpoint-tie policy exposed by the certificate ledger.
+4. Prove D3/L5B as a local adjacent-witness theorem for upper-contact
+   suffixes, with exact suffix indexing and a fixed no-shield slack.
+5. Prove D2, the Cap-3 selector trichotomy: theorem-scope $Q_b\in H_p$ hits
+   route to finite exceptions, fixed centered damage, or the L5B upper gate,
+   each with an exact certificate.
+6. Assemble D4/L5-main: one-cone separation or two-contact elimination,
+   together with D1/D2/L5B, gives $\Theta_{\mathrm{all}}>0$ on the stable
+   lift-zero branch.
+7. Close D5/L7 by choosing $\delta_*$, computing $n_0$, and covering finite/front
+   buckets.
+
+Proof cleanup review, 2026-06-20:
+
+- Write D1 first.  The certificate ledger shows endpoint ties are the current
+  formal blocker before Cap-3 selector hits can be called theorem-scope in the
+  historical prefix panel.
+- Keep D2 conditional on D1.  A positive $H_p$ count is not a failure; only a
+  theorem-scope `selector_hit` with no finite/centered/L5B route is a selector
+  counterexample.
+- Write L5B as a local lemma after D1 vocabulary is fixed and before the final
+  D2 selector trichotomy, because D2 needs exact suffix windows, endpoint
+  slack, and finite/front labels as route certificates.
+- Keep L1B/L5-main separate from Cap-3/L5B routing.  L5-main closes the stable
+  centered branch; L5B closes upper-contact suffix routes; neither should be
+  used silently to prove the complement import.
+- Leave L7 until the end.  Its proof is mechanical once fixed defect constants
+  and finite/front buckets are explicit.
+
+External proof cleanup review, 2026-06-20:
+
+- `tnh-gen` / `gpt-5.5` returned
+  `working_data/tnh_gen_v2_proof_cleanup_review_gpt55_20260620.md`
+  with trace `1f2295f36206441081eed3c119d6432a`.
+- The review agreed that the active hard core is the exact selector
+  trichotomy
+
+  ```math
+  \mathrm{LegalCap}(R,p,b)\wedge Q_b\in H_p
+  \Longrightarrow
+  \mathrm{Finite}\vee \mathrm{Damage}\vee \mathrm{L5BGate}.
+  ```
+
+- It also flagged the formal-order risk above: L5-main should be written as an
+  assembly after D1/D2/L5B, or those statements must be explicit sublemmas
+  inside L5-main.  The skeleton has been reordered accordingly.
+
+---
+
 ## What the Proof Still Needs
 
-The current state is asymmetric.  L1B is no longer best read as a single
-unknown import; it is a branch-reduction scaffold with a clear low-entry
-damage target.  L5B looks like a subsidiary formalization problem at the final
-fixed-defect scale.  The active discovery-level debt is L5-main.
+The current state is asymmetric, and it should be read conservatively.  L1B is
+no longer best read as a single unknown import; it is a branch-reduction
+scaffold with a clear low-entry damage target.  D1 and L5B are now sharply
+formulated, with exact selected-record support, but neither is a theorem.  D2
+and L5-main remain substantial open problems.  The overall proof is therefore
+plausible and data-supported on small/selected but meaningful panels, not
+closed.
 
 **Debt A: L1B branch formalization.**  Write the branch theorem cleanly:
 large survivors either enter $\mathcal{D}_{\mathrm{AB}}(f,C_{\mathrm{AB}})$,
@@ -641,10 +1070,44 @@ suffix alignment problem in `lemma5-crux-ledger.md`, with
 `lemma5-two-contact-phase-program.md` tracking the main multi-contact
 alternative.
 
-**Subsidiary debt (L5B):** The low-endpoint residual no-gap lemma in the
-upper-contact Step 4 branch.  The current local endpoint-neighbor proof
-candidate is sharp enough for final-scale $c_0$; it needs polishing and
-constant bookkeeping, not a fresh broad search unless a formal check breaks.
+**Debt C: D1 endpoint theorem.**  Promote the selected-record endpoint audit
+to a theorem over all theorem-scope active cells.  The exact target is: with
+$m_p=\lfloor\widehat U_p\rfloor$ and every competing upper endpoint
+$V_{p,j}=N_{p,j}/Q_{p,j}$,
+
+```math
+N_{p,j}-m_pQ_{p,j}\ge0,
+\qquad
+\alpha_p\le m_p.
+```
+
+The row `(1024,646)`, `B=24`, `C=8` endpoint-list audit found zero failures
+on `5480` selected endpoints, but the theorem must enumerate $\mathcal U_p$
+and prove the residual inequalities generally.
+
+**Debt D: D3/L5B theorem lift.**  The low-endpoint residual no-gap lemma in
+the upper-contact Step 4 branch has a plausible adjacent-witness proof
+candidate.  It is not merely polishing.  The next required audit is whether
+L5B uses only the integer endpoint $\beta_p=\lfloor\widehat U_p\rfloor$, the
+adjacent cap blocker $\beta_p+1>\widehat U_p$, or true rational cap minimizer
+status $U_p^*=\widehat U_p$.  If it needs the last, L5B or D1 must be
+strengthened.
+
+**Debt E: D2 selector bridge.**  Turn the Cap-3 certificate framework into a
+theorem: every theorem-scope $Q_b\in H_p$ hit must route to a finite listed
+exception, fixed centered damage, or a certified L5B upper gate.  Current
+panels have no selector hits in the tested frontier, but absence of hits is
+not a proof.
+
+**Debt F: Finite/front and constants.**  Once fixed defect margins exist,
+compute the large-row threshold and list finite/front buckets.  This is
+mechanical only after the preceding debts provide theorem-level constants.
+
+**Handoff warning.**  Do not describe L5, Cap-1/2/3, D1, D2, or L5B as closed.
+The correct status is: exact algebraic scaffold plus promising local proof
+candidates plus exact selected-record evidence.  The next thread should start
+from the D3 dependency audit and D1 endpoint-family proof, not from final proof
+assembly.
 
 ---
 
