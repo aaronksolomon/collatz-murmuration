@@ -38,7 +38,7 @@ D5/L7 (finite-front constants).
 place; prove D2 using D1 and D3; assemble D4/L5-main; close D5/L7 last.
 (Confirmed by external GPT-5.5 review, trace `1f2295f36206441081eed3c119d6432a`.)
 
-**New developments (2026-06-21 — 2026-06-22).**
+**New developments (2026-06-21 — 2026-06-24).**
 
 - **D3 formal skeleton.** `d3-bridge-harmful-middle.md` replaces the earlier
   "by construction" D3 claims with Theorem D3 and six named sublemmas
@@ -80,10 +80,23 @@ place; prove D2 using D1 and D3; assemble D4/L5-main; close D5/L7 last.
   run produced zero harmful-middle hits ($H^+ = 0$, $Q_b \in H = 0$), so the
   new margin fields are structurally present but empty on this sample.
 
+- **L5-main narrowing / likely hard core (2026-06-24).** Subsequent
+  hidden-pressure, collapse-window, and hidden-absorber audits indicate that
+  the remaining obstruction is not an observed local repayment failure in the
+  current frontiers.  The clean formulation is now a singleton AB-floor
+  separation problem: after all known exits fire, prove that the transported
+  singleton low-entry supply cannot sit inside the active AB window of width
+  $O(m_A/n)$.  This is narrower than the old cap-residue framing, but it appears
+  to be the Collatz-hard core: a mixed Archimedean / $2$-adic / Sturmian
+  interval-avoidance problem tied to rational approximation of $\log_2 3$.
+
 - **New tools.** `tools/probe_l1b_hse_interval.py` (L1B high-suffix escape
   interval certificate), `tools/probe_local_ladder_small_words.py` (small-word
   local ladder enumeration), `tools/probe_ga_minus_ordering.py` ($G_A^-$
-  ordering audit).
+  ordering audit), `tools/analyze_l5_hidden_pressure_ledger.py`,
+  `tools/analyze_l5_branch_buckets.py`, and
+  `tools/analyze_l5_hidden_absorber_classifier.py` (L5-main pressure,
+  collapse-window, and hidden-absorber diagnostics).
 
 ---
 
@@ -520,13 +533,63 @@ $q_t = (2^\ell r_2(s) - c_v)/3^o$.  The hard window condition clears denominator
 0 < \Gamma_t = 3^o \rho^A_t - D(2^\ell r_2(s) - c_v) \leq D 3^o \mathcal{B}.
 ```
 
+**2026-06-24 narrowing.**  The current data and algebra narrow the live debt to
+the **singleton AB-floor separation** theorem.  After D1/D2/D3-style exits,
+collapse exits, and hidden-absorber exits have fired, prove a fixed-margin
+lower separation
+
+```math
+q_t \geq m_A + c\,m_A/n
+```
+
+for the routed singleton low-entry supply and active AB-near-floor phase
+(equivalently, no admissible integer supply realizes the cleared
+$0 < \Gamma_t \leq D3^o\mathcal{B}$ window).
+
+This is a useful narrowing, but it should be treated as the likely hard core
+rather than as a nearly closed bookkeeping gap.  The surviving alignment is a
+one-dimensional active AB floor/cap window supplied by a singleton $2$-adic
+integer fiber,
+
+```math
+q_t = \frac{2^\ell r_2(s) - c_v}{3^o},
+```
+
+with the AB side controlled by the near-resonant denominator
+$D = 2^n - 3^u$.  Thus the obstruction mixes Archimedean AB/Sturmian extremal
+geometry with $2$-adic residue supply, and its worst cases are expected near
+good rational approximants to $\log_2 3$ (equivalently $n/u \approx \log_2 3$,
+or $u/n \approx \log_3 2$).
+
+The important negative information from the current diagnostics is:
+
+- current row1024/4096 frontiers do not approach the active cap window; the
+  best observed cap-window value remains far below the target band;
+- target-window, hard-slab, collapse-boundary, and hidden-absorber records are
+  empty in the audited sweeps;
+- the hidden-absorber classifier finds ridge records but no crossings: in the
+  row1024 absorber-window sweep it found $1628$ ridge records, $28$ formal-hard
+  records, and all were `no_crossing`;
+- branch-bucket sweeps over collapse-window and absorber-window modes show
+  $1152$ retained records, $28$ formal-hard records, all positive-reset/ridge
+  type, and zero collapse-boundary records.
+
+Interpretation: the local reset / absorber / collapse machinery is valuable as
+a failure-mode filter and certification layer, but it does not presently supply
+the missing integer-supply separation.  The proof structure should therefore
+avoid presenting the narrow band as experimentally almost solved; it is a
+cleaner formulation of the unresolved Collatz-scale difficulty.
+
 **Current proof paths under investigation.**
 
-1. **Cap-residue route (leading structured approach — D1/D2/D3).**  Reduces
+1. **Cap-residue route (structured reduction and diagnostic filter — D1/D2/D3).**  Reduces
    $\Theta_{\mathrm{all}} > 0$ to the active-cell interval-residue avoidance
    problem $(Q_b + 2^L\mathbb{Z}) \cap I_p = \emptyset$, then attacks this via
    the three-debt chain D1 (endpoint dominance), D2 (selector trichotomy), D3
-   (L5B gate).  See the D1/D2/D3 subsections below.
+   (L5B gate).  The 2026-06-24 reading is that this route isolates and filters
+   the narrow singleton AB-floor problem, but the final separation may require
+   a direct hard-core theorem rather than another local repayment lemma.  See
+   the D1/D2/D3 subsections below.
    Source ledger: `lemma5-cap-residue-core-spike.md`,
    active round plan: `lemma5-cap3-followon-spike.md`,
    proof-contract map: `lemma5-cap-residue-sublemmas.md`.
@@ -961,7 +1024,7 @@ damage or L5B.
 | L4A: Affine suffix identity | Done (exact) | Promote to proof text |
 | L4B: Global shadow + cycle-lift | Done (exact) | Add whole-cycle version alongside suffix version |
 | L5A: Pullback fence | Done (exact) | None |
-| L5-main: $\Theta_{\mathrm{all}} > 0$ | **Open (central crux)** | Cap-residue route (D1/D2/D3) is the leading structured approach; one-cone, two-contact, and zero-tail-damage paths remain active; AB symbolic-rigidity route is exploratory/paused |
+| L5-main: $\Theta_{\mathrm{all}} > 0$ | **Open (central crux; narrowed)** | Current target is singleton AB-floor separation inside the $O(m_A/n)$ active window.  D1/D2/D3, collapse, and hidden-absorber machinery are valuable filters, but current data show zero target-window / hard-slab / hidden-absorber crossings; the remaining band is likely Collatz-hard and tied to $2$-adic supply plus rational approximation of $\log_2 3$ |
 | D1: Cap endpoint dominance | Exact selected-record evidence | Prove endpoint residuals universally; prove center-family error bound; formalize tie policy |
 | D2: Cap-3 selector trichotomy | Framework complete; theorem open | Primary target: prove selector-alignment lemma $\tau_p\geq W_p$ for all theorem-scope cap cells (empty-$H_p$ route); D3/L5B bridge retained as finite/front fallback |
 | D3 / L5B: No-shield lift | Formal skeleton (Thm D3 + 6 sub-lemmas); local algebra confirmed | Prove D3.1–D3.6; close D3.3 upper cap-domination and lower containment sub-lemmas; handle singletons/front; length-one suffix |
@@ -987,8 +1050,10 @@ damage or L5B.
   endpoint dependency for D3.4.
 
 - [ ] **D4 / L5-main.** Prove $\Theta_{\mathrm{all}}(f, C_{\mathrm{AB}}/n) > 0$.
-  Assemble from D1/D2/D3 (cap-residue route) and/or prove independently via
-  one-cone separation, two-contact elimination, or zero-tail damage.
+  Current precise target: singleton AB-floor separation in the $O(m_A/n)$
+  active window after known exits.  Either prove this directly, or formalize a
+  clean equivalence/hardness statement connecting the residual band to the
+  mixed AB/Sturmian, $2$-adic supply, and $\log_2 3$ approximation problem.
 
 - [ ] **D5 / L7.** Once D4 provides fixed $\delta_*$: compute $n_0$, enumerate
   finite/front buckets, complete L7.
@@ -1015,6 +1080,14 @@ damage or L5B.
 - `lemma5-interval-residue-proof-attempt.md` — algebraic reduction to interval-residue; proof attempts
 - `lemma5-two-contact-phase-program.md` — two-contact elimination program
 - `l5_main_ab_rigidity_agent_memo.md` — **exploratory AB symbolic-rigidity / H2 / ladder hybrid proof skeleton for L5-main** (2026-06-21; route currently paused)
+- `l5-selector-separation-equivalence.md` — **tracked GPT-5.5 review of the
+  singleton AB-floor / selector-separation equivalence** (2026-06-24)
+- `working_data/l5_main_pivot_from_l1b_20260623.md` — L1B-to-L5 pivot note;
+  records the singleton AB-floor separation reframing
+- `working_data/l5_branch_bucket_audit_collapse_window_sweep_row1024_B20_B30_20260624.md` —
+  collapse-window bucket audit with zero collapse-boundary records
+- `working_data/l5_hidden_absorber_classifier_absorber_window_sweep_row1024_B20_B30_20260624.md` —
+  exact hidden-absorber classifier audit with ridge/no-crossing outcome
 - `rho-cascade/ga-minus-gap-ordering.md` — $G_A^-$ well-ordering on gap necklaces; empirical support for ladder (2026-06-22)
 
 ### Lemma 5B and Cap-Residue Route

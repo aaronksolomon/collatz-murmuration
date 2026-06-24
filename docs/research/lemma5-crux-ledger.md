@@ -266,6 +266,127 @@ or the macroscopic gap
 
 This is the suspected integer lattice-alignment wall.
 
+## Selector Normal Form (2026-06-24)
+
+The later L5 pivot from the L1B work and the completed GPT-5.5 review
+`l5-selector-separation-equivalence.md` (trace
+`2bd9c776a6f047b68ac493122923b3b3`) sharpen this wall into a cleaner tracked
+target.  Modulo D1/routing/exits, L5-main is equivalent to a deterministic
+selector-avoidance inequality.
+
+Fix an active phase $p$ and transport segment parameters
+$(\ell_p,o_p,c_p)$ from $p$ to the low-entry entrance.  Let
+
+```math
+B_p=3^{o_p},
+\qquad
+\beta_p=
+\left\lfloor {B_p m_A+c_p\over 2^{\ell_p}}\right\rfloor,
+\qquad
+r_Q=2^{-\ell_p}c_p\pmod {B_p}.
+```
+
+Here $\beta_p$ is the integer AB-floor cap endpoint in the singleton entrance
+variable $Q$, and $r_Q$ is the transported admissibility class forced by the
+segment.  If $I_p=[\alpha_p,\beta_p]\cap\mathbb Z$ is the active cap interval
+and
+
+```math
+W_p=\beta_p-\alpha_p+1,
+```
+
+then the harmful selector set is
+
+```math
+H_p=I_p\cap(r_Q+B_p\mathbb Z).
+```
+
+The reduced D2 selector simplifies exactly.  With the earlier notation
+
+```math
+d_p=D2^{\ell_p},
+\qquad
+r_p=B_p\rho^A_{\min}+Dc_p-d_p\beta_p,
+```
+
+one has
+
+```math
+\tau_p=[-d_p^{-1}r_p]_{B_p}
+      =[\beta_p-r_Q]_{B_p}.
+```
+
+Therefore
+
+```math
+H_p=\varnothing
+\Longleftrightarrow
+\tau_p\ge W_p
+\Longleftrightarrow
+[\beta_p-r_Q]_{3^{o_p}}\ge W_p.
+```
+
+The theorem-facing L5-main debt can now be stated as:
+
+```math
+\Theta_{\mathrm{all}}\le0
+\Longrightarrow
+\exists p:\ H_p\neq\varnothing
+\Longleftrightarrow
+\exists p:\tau_p<W_p,
+```
+
+under L1-L4 singleton low-entry routing, D1 endpoint dominance, active phase
+selection, and absence of the named local exits.  The remaining proof obligation
+is then the one-line selector separation
+
+```math
+[\beta_p-r_Q]_{3^{o_p}}\ge W_p
+```
+
+for every theorem-scope active cell.
+
+This formulation changes the working interpretation.  The narrow band is not
+merely a local repayment or hidden-absorber bookkeeping problem.  It is a mixed
+Archimedean / $2$-adic / Sturmian selector-separation problem: an AB mechanical
+cap endpoint must avoid a transported singleton residue class modulo $3^{o_p}$
+at width $O(m_A/n)$.
+
+The row hardness parameter should be
+
+```math
+\varepsilon=n-u\log_2 3,
+\qquad
+\delta={D\over2^n}=1-2^{-\varepsilon},
+```
+
+so worst rows are expected among upper convergents and semiconvergents to
+$\log_2 3$, not simply large-$n$ rows.  Existing generic tools appear to
+classify pieces of this difficulty rather than prove it directly: linear forms
+control the size of $D$, Sturmian balance controls active AB geometry, and
+mixed approximation frames the near miss, but none directly gives the required
+uniform deterministic $O(m_A/n)$ selector exclusion.
+
+Focused work should therefore be:
+
+1. prove the exact L5-main to selector-failure equivalence above;
+2. rewrite
+
+   ```math
+   \beta_p-r_Q
+   =
+   \left\lfloor {3^{o_p}m_A+c_p\over2^{\ell_p}}\right\rfloor
+   -
+   2^{-\ell_p}c_p
+   \pmod {3^{o_p}}
+   ```
+
+   in pure AB/Sturmian block, gap, and carry coordinates;
+3. run a direct selector-gap census on upper convergent and semiconvergent
+   rows, tracking $\varepsilon,D,m_A,\beta_p,r_Q,B_p,W_p,\tau_p,\kappa_p$;
+4. compare real selector gaps with phase-randomized controls to decide whether
+   observed separation is structural AB-vs-$2$-adic behavior or empirical slack.
+
 ## Reviewer Pivot: Two-Contact Phase Separation
 
 An independent review agreed that the reduction is not superficial, but warned

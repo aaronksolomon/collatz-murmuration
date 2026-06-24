@@ -791,6 +791,189 @@ surplus terms inside the same resonant excursion.  This reinforces that the
 next lemma should be an excursion inequality for the whole $\Delta$ profile,
 not only a nonresonant charging argument.
 
+## Route A Per-Block Failure and Updated Agenda (2026-06-23)
+
+External review (GPT-5.5, 2026-06-23) found a concrete counterexample to the
+per-excursion $E_m\ge0$ claim, sharpened the failure mechanism, and proposed
+a replacement.
+
+### Counterexample at $(U,Z,d)=(3,2,4)$
+
+Take $u=12$, $z=8$, $\lambda_0=32/27>1$, and gap word
+
+```text
+g = (0,1,1, 0,1,1, 1,1,0, 1,1,0).
+```
+
+Centered walk (scaled by 3): $3S=(0,-2,-1,0,-2,-1,0,1,2,0,1,2,0)$.  Minima
+at indices $1,4$; maxima at indices $8,11$.  Tie-breaking gives $q=1$
+(higher $A$), $r=8$ (lower $A$).
+
+$\Delta$-profile: $1,1,0,1,2,2,2,2,2,2,1$ (for $t=1,\ldots,11$).
+
+Zero return at $t=3=U$.  Block $m=1$ covers $t=3,4,5$:
+
+```math
+E_1=-2W_3+0\cdot W_4+2W_5
+=-2\cdot2^5 3^8+2\cdot2^7 3^6
+=2^6 3^6(4-9)
+=-320\cdot3^6<0.
+```
+
+The block has a zero return at $t=3$ **and** an internal surplus $\Delta_5=2$,
+yet still fails.  The weight ratio $W_5/W_3=(2/3)^2=4/9<1$: the surplus lands
+at too-low weight to cover the loss.
+
+The positive-row condition $\lambda_0>1$ controls only the full-block product
+$(2/3)^U 2^Z=\lambda_0$, not partial products $(2/3)^s 2^{p_s}$ inside a block.
+That is the fundamental gap in Route A.
+
+### What survives: per-block claim is dead, global claim stands
+
+Route A as stated (per-block $E_m\ge0$) is false.  The global sum
+$A_q-2A_r=\sum_m E_m$ appears correct across all tested rows; no
+counterexample to the full slack-existence lemma has been found.
+
+### Normalized deficit ledger
+
+Normalize each zero-return block by $W_{mU}$.  For $\Delta_{mU}=0$ define the
+relative block weight
+
+```math
+R_{m,s}
+=
+\frac{W_{mU+s}}{W_{mU}}
+=
+\left(\frac{2}{3}\right)^s 2^{P_r(mU+s)-P_r(mU)},
+```
+
+and the normalized block charge
+
+```math
+\frac{E_m}{W_{mU}}
+=
+-2+\sum_{s=1}^{U-1}R_{m,s}(2^{\Delta_{mU+s}}-2).
+```
+
+The unpaid deficit from block $m$ is
+
+```math
+\mathcal{D}_m
+=
+\left[
+2
+-\sum_{s=1}^{U-1}R_{m,s}(2^{\Delta_{mU+s}}-2)
+\right]_+.
+```
+
+### Repayment lemma: status and corrected picture (2026-06-23)
+
+External review (GPT-5.5, Move 1, 2026-06-23) identified two problems with the
+repayment lemma as stated.
+
+**Problem 1 — "bounded" is under-specified.**  The window $L$ may be as large
+as $d$; the statement is then effectively global.  The probe confirms this:
+for the $U=1$ family the max window grows as $d-3$ (tested up to $d=9$).  For
+$U\ge2$ the window is 1 (tested through $u+z=22$), but this is empirical and
+not yet proved.
+
+**Problem 2 — $r$-corridor deficit alone does not force $\Delta\ge2$.**  Even
+if a later block has $H_{m'}>Z$ (above quota), the $q$-corridor may also be
+high.  Then $\Delta_{mU+s}$ stays at 1, contributing nothing.  A proof
+requires a coupled two-corridor invariant, not merely an $r$-side argument.
+
+**Correction to initial repayment hypothesis:**  The write-up above incorrectly
+assumed the forcing mechanism was $r$-corridor deficit propagation.  The
+probe shows zero-return blocks do satisfy $P_r(mU)=mZ$ (exact quota at the
+start of the block, since $\Delta_{mU}=0$ forces both corridors to $mZ$), but
+$p_U=P_r(mU+U)-mZ$ can be $<Z$ (the block ends below quota).  This creates a
+small carried $r$-deficit to the next block.  However, that deficit does not by
+itself force $\Delta\ge2$ in the next block without information about the
+$q$-corridor.
+
+### Formula N: clean negative-block characterization
+
+Write $\beta=\log_2(3/2)\approx0.585$.  The normalized block charge satisfies
+$e_m<0$ iff
+
+```math
+\sum_{s=1}^{U-1}
+2^{p_s-\beta s}(2^{\delta_s-1}-1)
+<1.
+\tag{N}
+```
+
+A site $s$ is "cheap" (allows a single $\Delta=2$ at negative net cost) iff
+$a_s=(2/3)^s2^{p_s}<1$, i.e., $p_s<\beta s$, i.e., $p_s\le\lfloor s\beta\rfloor$.
+
+Sites with $p_s\ge\lceil s\beta\rceil$ each contribute $\ge1$ even for a single
+$\Delta=2$.  Negative blocks require all surplus to land in cheap sites or
+multiple neutral ($\delta_s=1$) sites to keep the budget below 1.
+
+Note on $\delta$-dynamics: the inner profile $\delta_s=\Delta_{mU+s}$ is not
+free — it satisfies $\delta_{s+1}-\delta_s\in\{-1,0,1\}$ (since each $g_i
+\in\mathbb Z_{\ge0}$).  Imposing this constraint eliminates artificial tuples
+such as the all-ones profile; in a zero-return block with $\Delta_{mU}=0$ and
+$\Delta_{mU+U}=0$ the inner values must rise and then fall, so they are not
+all 1.
+
+### Approaches that can close the global inequality
+
+Both reviewers converge on two paths:
+
+**Path A: First-hitting pairing.**  For each zero-return position $mU$, define
+the first-hitting surplus time $\tau(m)=\min\{t>mU:\Delta_t\ge2\}$.  Show the
+weight ratio
+
+```math
+\frac{W_{\tau(m)}(2^{\Delta_{\tau(m)}}-2)}{2W_{mU}}
+\ge1,
+```
+
+making the pairing injective with weight dominance.  The weight ratio is
+$(2/3)^{\tau(m)-mU}\cdot2^{P_r(\tau(m))-P_r(mU)}\cdot(2^{\Delta_{\tau(m)}}-2)/2$.
+This couples both corridors.
+
+**Path B: Summation-by-parts global identity.**  Rewrite $\sum_m E_m$ in terms
+of $\Delta$-increments to obtain a global nonneg decomposition
+
+```math
+\sum_m E_m
+=
+\mathcal D_{\mathrm{global}}(g)
++\sum_m\mathcal D_m,
+\qquad
+\mathcal D_{\mathrm{global}},\mathcal D_m\ge0,
+```
+
+with equality only for the balanced necklace.  The tight-corridor lemma and
+the zero-free profile lemma give the equality structure.
+
+### Updated proof agenda
+
+1. **Computational probe** — done.  All tested rows confirm global positivity;
+   repayment window is 1 for $U\ge2$ cases tested, grows as $d-3$ for $U=1$.
+
+2. **Formula N + $\delta$-dynamics audit.**  For fixed small $(U,Z)$, enumerate
+   admissible $(p_s,\delta_s)$ profiles incorporating the integrality constraint
+   $\delta_{s+1}-\delta_s\in\{-1,0,1\}$ and zero-return-block boundary
+   conditions.  Check which negative blocks survive.  This also resolves
+   whether all-ones $\delta$-tuples are globally possible.
+
+3. **First-hitting pairing** (Path A).  Attempt to prove the weight-ratio
+   lower bound for each zero-return position.  The hard case is when $\tau(m)$
+   is far from $mU$ and $P_r$ is below quota throughout the interval.
+
+4. **Summation-by-parts identity** (Path B).  Try Abel summation or a
+   telescoping rewrite on $\sum_t W_t(2^{\Delta_t}-2)$ using
+   $\Delta_{t+1}-\Delta_t=a_t-b_t$ where $a_t,b_t\in\{0,1\}$ are the per-step
+   increments.  Goal: a global defect formula whose zero set is exactly the
+   balanced necklace.
+
+5. **Phase rigidity** (unchanged from previous agenda item 3).
+
+6. **Period-lift sanity** (unchanged from previous agenda item 5).
+
 A too-local version of this charging is false.  Splitting the contribution at
 consecutive zero returns of $\Delta_t$ can produce negative pieces even when
 the full sum is positive.  For example, in the all-resonant row with
@@ -3316,3 +3499,505 @@ denominator divisibility are largely orthogonal, even after the numerator
 geometry is understood.  A positive result would be stronger: it would expose
 a new arithmetic channel where local balancing structure constrains residues
 modulo factors of $D$.
+
+## δ-Dynamics Audit for Zero-Return Block Profiles
+
+*(Proof agenda item 2.  Tool: `tools/probe_delta_dynamics.py`.  Date: 2026-06-23.)*
+
+For a zero-return block of primitive period $U$, a **profile** is an admissible
+sequence $(p_s, \delta_s)_{s=0}^U$ with:
+
+- $p_0=\delta_0=0$, $\delta_U=0$;
+- $p_{s+1}-p_s\in\{0,1\}$, $\delta_{s+1}-\delta_s\in\{-1,0,1\}$;
+- $\delta_s\ge1$ for $1\le s<U$ (no inner zero returns).
+
+The **Formula N LHS** for the block is
+
+```math
+\mathrm{LHS}(p,\delta,U)
+=
+\sum_{s=1}^{U-1}
+\frac{2^{p_s+s-1}(2^{\delta_s}-2)}{3^s}.
+```
+
+**Corrected threshold.** The per-block charge satisfies
+
+```math
+\frac{E_m}{W_{mU}}
+=
+-1+2\,\mathrm{LHS}(p,\delta,U),
+```
+
+so $E_m<0$ if and only if $\mathrm{LHS}<\tfrac{1}{2}$.  (Earlier drafts of this
+document stated $-2+2\,\mathrm{LHS}$ and threshold $<1$, which are both off by
+one: the boundary term $W_{mU}(2^{\Delta_{mU}}-2)=-W_{mU}$ counts once, not
+twice.  The corrected formula is $-1+2\,\mathrm{LHS}$.)
+
+### Binary profile audit (U = 2 and 3)
+
+For binary gap necklaces ($g_i\in\{0,1\}$), the δ-step is
+$\delta_{s+1}-\delta_s = g_{q+s}-g_{r+s}\in\{-1,0,1\}$.
+
+**Claim.** For $U=2$, the unique binary zero-return block profile has
+$\delta_\mathrm{inner}=(1)$.
+
+**Proof.** Starting from $\delta_0=0$, the inner constraint $\delta_1\ge1$
+forces $\delta_1=1$.  Returning to $\delta_2=0$ in one step is exactly a
+$-1$ move.  No other choice exists.
+
+**Claim.** For $U=3$, the unique binary zero-return block profile has
+$\delta_\mathrm{inner}=(1,1)$.
+
+**Proof.** $\delta_1=1$ is forced.  From $\delta_1=1$ one can reach $\delta_2=0,1,2$.
+Only $\delta_2=1$ allows $\delta_3=0$ in one step.  $\delta_2=0$ is an inner zero return
+(forbidden).  $\delta_2=2$ cannot return to $0$ in one binary step.
+
+In both cases $\delta_\mathrm{inner}$ is all-ones, so
+$2^{\delta_s}-2=0$ for every inner $s$ and $\mathrm{LHS}=0<\tfrac12$: the
+all-ones profile is always a negative block.
+
+**For $U\ge5$**, positive profiles exist.  The enumeration finds profiles such
+as $\delta_\mathrm{inner}=(1,2,2,1)$ for $U=5$, whose LHS exceeds $\tfrac12$
+(non-negative block).  These arise from "mountain" height sequences in the
+$\delta$-path.
+
+### Summary of agenda item 2
+
+1. For binary necklaces with $U\in\{2,3\}$, every zero-return block has
+   all-ones inner $\delta$, giving $\mathrm{LHS}=0$ (maximally negative).
+2. For $U\ge5$, non-negative zero-return blocks exist; the all-ones variant
+   remains the worst case.
+3. The relevant sub-family for the proof is therefore **all-inner-ones
+   necklaces**, defined below.
+
+## Boundary Reduction for All-Inner-Ones Necklaces
+
+A necklace $g$ is **all-inner-ones** if $\Delta_t=1$ for every non-resonant
+step $t$, i.e.\ $U\nmid t$ and $1\le t<u$.  Equivalently, every interior
+position of every inter-zero-return block has height exactly $1$.
+
+For such necklaces the non-resonant non-negativity terms vanish:
+$2^{\Delta_t}-2=0$ at every $t$ with $\Delta_t=1$.  The global sum collapses to
+the resonant boundary:
+
+```math
+G
+=
+A_q-2A_r
+=
+\sum_{t=1}^{u-1}W_t(2^{\Delta_t}-2)
+=
+\sum_{m=1}^{d-1}
+W_{mU}(2^{k_m}-2),
+```
+
+where $k_m=\Delta_{mU}$ and $u=dU$, $z=dZ$.
+
+**Zero-return weight exactness** (already in the doc at the "Weight Exactness"
+section) gives $W_{mU}=3^{u-1}\lambda_0^m$ at positions where $k_m=0$.
+For general resonant positions the weight is
+
+```math
+W_{mU}
+=
+2^{mU}3^{u-1-mU}2^{P_r(mU)}
+=
+3^{u-1}\lambda_0^m\cdot 2^{\widetilde E_m},
+```
+
+where $\widetilde E_m=P_r(mU)-mZ\le0$ is the r-corridor deviation from its
+exact quota.  At actual zero returns ($k_m=0$): $P_r(mU)=mZ$ is forced, so
+$\widetilde E_m=0$ exactly.
+
+The **boundary reduction formula** is therefore
+
+```math
+\boxed{
+G
+=
+3^{u-1}
+\sum_{m=1}^{d-1}
+\lambda_0^m\cdot2^{\widetilde E_m}\cdot(2^{k_m}-2).
+}
+```
+
+Each term decomposes as:
+
+| $k_m$ | $\widetilde E_m$ | sign of term |
+|-------|---------|------|
+| $0$ (zero return) | $0$ (forced) | $-\lambda_0^m$ |
+| $1$ | $\le0$ | $0$ (neutral) |
+| $\ge2$ (surplus) | $\le0$ | $\ge 0$ |
+
+Proving $G>0$ for a nonbalanced all-inner-ones necklace with $\lambda_0>1$
+reduces to showing the surplus boundary terms dominate the zero-return losses.
+
+## Algebraic Verification for Row (U=3, Z=2)
+
+For the primitive row $(U,Z)=(3,2)$, $\lambda_0=2^5/3^3=32/27>1$.
+
+For $d=2$ (one interior boundary, necessarily a zero return $k_1=0$):
+
+```math
+G/3^5
+=
+\lambda_0(2^0-2)
+=
+-\lambda_0.
+```
+
+This is negative.  There is no surplus term.  However, for $d=2$ there is only
+one boundary point so there can be no nonbalanced all-inner-ones necklace with a
+single zero return: the zero-return forces a repeated primitive block
+which is cyclically balanced.
+
+For $d=3$ (two interior boundaries, one zero return at $m=1$ and one non-zero
+return at $m=2$, or both zero returns): the only nonbalanced all-inner-ones
+necklace in exact enumeration has $(k_1,k_2)=(1,2)$ with
+$(\widetilde E_1,\widetilde E_2)=(0,-1)$.  Computation gives:
+
+```math
+G/3^8
+=
+\lambda_0^1\cdot1\cdot0
++\lambda_0^2\cdot\tfrac12\cdot2
+=
+\lambda_0^2
+>0.
+```
+
+For $d=4$ (three interior boundaries), exact necklace enumeration finds the
+following distinct all-inner-ones boundary configurations:
+
+**Case $(k_1,k_2,k_3)=(0,2,2)$, $(\widetilde E_1,\widetilde E_2,\widetilde E_3)=(0,-1,-1)$:**
+
+```math
+G/3^{11}
+=
+\lambda_0(-1)+\lambda_0^2\cdot\tfrac12\cdot2
++\lambda_0^3\cdot\tfrac12\cdot2
+=
+\lambda_0(-1+\lambda_0+\lambda_0^2)
+=
+\lambda_0(\lambda_0^2+\lambda_0-1).
+```
+
+Positive for $\lambda_0>\frac{\sqrt5-1}{2}\approx0.618$.  Since $\lambda_0=32/27>1$,
+this is positive.
+
+**Case $(k_1,k_2,k_3)=(2,0,2)$, $(\widetilde E_1,\widetilde E_2,\widetilde E_3)=(-1,0,-1)$:**
+
+```math
+G/3^{11}
+=
+\lambda_0\cdot\tfrac12\cdot2
++\lambda_0^2(-1)
++\lambda_0^3\cdot\tfrac12\cdot2
+=
+\lambda_0(1-\lambda_0+\lambda_0^2)
+=
+\lambda_0(\lambda_0^2-\lambda_0+1).
+```
+
+Positive for all real $\lambda_0$ (the discriminant of $\lambda_0^2-\lambda_0+1$
+is $1-4=-3<0$, so no real roots).
+
+**Case $(k_1,k_2,k_3)=(1,1,2)$, $(\widetilde E_1,\widetilde E_2,\widetilde E_3)=(0,0,-1)$:**
+
+```math
+G/3^{11}
+=
+0+0
++\lambda_0^3\cdot\tfrac12\cdot2
+=
+\lambda_0^3.
+```
+
+Positive always.
+
+In all cases $G>0$ for $\lambda_0>1$.  Numerically:
+
+```text
+d=2 k=[2]         Et=[-1]:     G/3^5   = 32/27            ≈ 1.185
+d=3 k=[1,2]       Et=[0,-1]:   G/3^8   = 1024/729         ≈ 1.405
+d=4 k=[0,2,2]     Et=[0,-1,-1]:G/3^11  = 37088/19683      ≈ 1.884
+d=4 k=[2,0,2]     Et=[-1,0,-1]:G/3^11  = 28448/19683      ≈ 1.445
+d=4 k=[1,1,2]     Et=[0,0,-1]: G/3^11  = 32768/19683      ≈ 1.665
+```
+
+All verified by direct substitution.
+
+### Signed geometric sum reduction (row U=3, Z=2)
+
+Exact enumeration of all nonbalanced all-inner-ones necklaces for $d=2,3,4,5$
+in row $(U,Z)=(3,2)$ reveals a clean structural constraint on the
+$(\widetilde E_m, k_m)$ pairs:
+
+- $\widetilde E_m \in \{-1, 0\}$ only (no other values observed).
+- $k_m \in \{0, 1, 2\}$ (binary step constraint forces this).
+- The four occurring pairs and their contributions to $G/3^{u-1}$:
+
+| $(k_m, \widetilde E_m)$ | $2^{\widetilde E_m}(2^{k_m}-2)$ | effect |
+|---|---|---|
+| $(0,0)$ | $-1$ | $-\lambda_0^m$ |
+| $(1,-1)$ | $0$ | neutral |
+| $(1,0)$ | $0$ | neutral |
+| $(2,-1)$ | $+1$ | $+\lambda_0^m$ |
+
+Neutral ($k_m=1$) terms contribute zero regardless of $\widetilde E_m$.  The
+formula therefore reduces to a **signed geometric sum**:
+
+```math
+G/3^{u-1}
+=
+\sum_{\{m : k_m=2\}}\lambda_0^m
+-
+\sum_{\{m : k_m=0\}}\lambda_0^m.
+```
+
+Two additional structural facts hold in every nonbalanced all-inner-ones necklace
+observed for $(U,Z)=(3,2)$, $d\le5$:
+
+**Fact A.** The last boundary has $k_{d-1}=2$ and $\widetilde E_{d-1}=-1$.
+
+**Fact B.** At most one position $m\in\{1,\ldots,d-2\}$ has $k_m=0$.
+
+Given Facts A and B: if there is no zero-return position, $G/3^{u-1}=\lambda_0^{d-1}+\cdots>0$.
+If there is one zero-return at $m_0<d-1$:
+
+```math
+G/3^{u-1}
+\ge
+\lambda_0^{d-1}-\lambda_0^{m_0}
+=
+\lambda_0^{m_0}(\lambda_0^{d-1-m_0}-1)
+>0
+\qquad(\lambda_0>1,\;d-1-m_0\ge1).
+```
+
+This gives a complete positivity proof for the row $(U,Z)=(3,2)$ conditional
+on Facts A and B.  Both facts are verified computationally for $d\le5$ but not
+yet proved in general.  The structural reason for Fact A is that the necklace
+must close cyclically ($\Delta_0=\Delta_u=0$) with $\widetilde E_{d-1}=-1$
+forcing the last block to consume all remaining r-corridor deficit; the reason
+for Fact B is that each zero-return imposes a simultaneous resonance on both q
+and r corridors, and the primitive quotient $(U,Z)=(3,2)$ with $\gcd(3,2)=1$
+allows at most one such resonance in the interior before the closing surplus
+takes over.  Independent review (Move 3) has been requested on these two claims.
+
+### Move 3 review synthesis (2026-06-24)
+
+Independent review (`tnh_gen_local_ladder_move3_boundary_reduction_gpt55_128k_20260623.md`)
+sharpened the structural picture substantially.
+
+**Key reformulation.** With $s_m=k_m-1\in\{-1,0,1\}$, the boundary sum is
+
+```math
+G/3^{u-1}
+=
+\sum_{m=1}^{d-1}s_m\lambda_0^m
+=:
+F(\lambda_0).
+```
+
+**Abel summation and suffix dominance.** Define partial tail sums
+$C_j=\sum_{m=j}^{d-1}s_m$.  Abel summation gives
+
+```math
+F(\lambda_0)
+=
+C_1\lambda_0
++\sum_{j=2}^{d-1}C_j(\lambda_0^j-\lambda_0^{j-1}).
+```
+
+For $\lambda_0>1$: if all $C_j\ge0$ with at least one strict, then $F>0$.
+**Suffix dominance** ($C_j\ge0$ for all $j$) is weaker than Claims A+B and
+sufficient for positivity.  Claims A and B imply it, but suffix dominance allows
+more general patterns such as multiple zero returns provided each is balanced by
+later surplus.
+
+**Coboundary structure.** The all-inner-ones condition is equivalent to a binary
+shifted-word equation.  Rotating $r=0$ and writing $h=q-r\pmod{3d}$, the
+constraints are
+
+```math
+a_{i+h}-a_i=c_i,
+\qquad
+c_{3m-1}=k_m-1,\qquad c_{3m}=1-k_m,\qquad c_{3m+1}=0,
+```
+
+with $a_i\in\{0,1\}$ and $\sum a_i=2d$.  On each orbit of the cyclic shift by
+$h$, solvability requires the orbit sum of $c_i$ to be zero, and the binary
+constraint requires the cumulative $c$-heights to have **range at most 1** on
+every orbit.  This finite certificate is the key algebraic handle.
+
+**What the review established:**
+
+1. Facts A and B do not follow from cyclic closure alone.  Showing $k_{d-1}=2$
+   requires a global invariant: likely the shift-cycle/range/density
+   obstruction.
+2. Two simultaneous exact quota returns ($k_{m_0}=k_{m_1}=0$) force the two
+   shifted windows to have exact density $2/3$; the review identifies this as
+   potentially forcing balance or periodicity, but notes this is a new invariant
+   not yet in the packet.
+3. The suffix dominance target is more natural for this problem than Claims A+B.
+
+**Recommended next steps from review:**
+
+- *Move 1 (blackboard)*: Prove the shift-cycle range lemma — on every
+  $h$-orbit, if the cumulative $c$-heights have range $>1$ then no binary
+  solution exists.  This may exclude $k_{d-1}=0$ or multiple zeros.
+- *Move 2 (blackboard)*: Replace Claims A+B directly with suffix dominance and
+  prove it from the coboundary/density constraint.
+- *Comp check 1*: SAT search for boundary words with $d\le30$, shift $h$,
+  density $2d$, $e_m\le0$; search for $k_{d-1}\ne2$, double zeros, suffix
+  non-dominance.
+- *Comp check 2*: Extract minimal forbidden patterns and first failing
+  certificates (cycle-sum, range, density, corridor).
+
+The computational check is implemented in
+`tools/probe_coboundary_sat.py` (see next section).
+
+### Plateau optimization as the missing invariant for Fact A (2026-06-24)
+
+Coboundary SAT enumeration (without plateau optimization) finds many boundary
+sequences with $k_{d-1}\ne2$ that satisfy both corridor constraints — this
+appears to contradict Fact A.  Investigation of one such case reveals why the
+apparent contradiction is spurious.
+
+**Example.** Take the necklace $g=(0,1,0,1,1,1,0,1,1)$ with $d=3$, $u=9$,
+$z=6$.  The max-walk has two positions with $S=S_{\max}$: roots $r=0$ and $r=6$.
+For each plateau root, compute $A_r$ and the boundary sequence:
+
+| $r$ | $A_r$ | $k=(k_1,k_2)$ | $\widetilde E$ | $G=A_q-2A_r$ |
+|---|---|---|---|---|
+| $r=0$ | $49742$ | $(2,1)$ | $(-1,0)$ | $7776$ |
+| $r=6$ | $49022$ | $(1,2)$ | $(0,-1)$ | $9216$ |
+
+The **plateau optimization** in the local-ladder theorem defines $r=\arg\min A_r$
+among all max-walk positions.  Here $A_6=49022 < A_0=49742$, so the theorem
+uses $r=6$, giving boundary sequence $(1,2)$ with $k_{d-1}=2$.
+
+The choice $r=0$ with $k=(2,1)$ is algebraically consistent with both corridor
+constraints, but it is **not** the plateau-optimized root.  The coboundary SAT
+tool (without plateau filter) discovers both; the actual theorem only uses the
+minimizer.
+
+**Why this is the correct insight for Fact A.** The coboundary SAT "violations"
+($k_{d-1}\ne2$ cases) correspond exactly to non-minimizer max-walk roots.  The
+plateau-optimized root — the one that actually appears in the local-ladder proof
+— always yields $k_{d-1}=2$ in all cases checked through $d=5$.
+
+**What remains to prove.** Given a necklace with multiple max-walk positions, the
+minimizer $r^*=\arg\min_{r\in\mathcal{R}} A_r$ (where $\mathcal{R}$ is the set
+of all max-walk roots) satisfies $k_{d-1}(r^*)=2$.  Equivalently: no
+plateau-optimized root can have $k_{d-1}\ne2$.
+
+**Proof sketch.** Suppose $r^*$ has $k_{d-1}=0$, so the last resonant return is
+a zero return: $P_{r^*}(dU)=dZ$ exactly ($\widetilde E_{d-1}=0$, $k_{d-1}=0$).
+The zero return at the last boundary means both the $r^*$-walk and the $q$-walk
+close at exactly the quota $dZ$ at position $u=dU$.  However, if $r^*$ is a
+max-walk root (maximizer of $S$), then any other plateau root $r'$ with
+$S(r')=S(r^*)$ differs from $r^*$ by a cyclic shift that must preserve the
+max-walk property.  The zero-return condition pins $P_{r^*}(u)=z$ exactly; the
+cyclic shift to $r'$ changes the prefix sums, and the minimization $A_{r^*}\le
+A_{r'}$ constrains how those prefix sums can differ.
+
+This argument is not yet complete.  The next computational step is to filter
+coboundary SAT output to plateau-optimized roots only and verify that all
+"violations" disappear.
+
+### Coboundary SAT: full conditions and computational verification (2026-06-24)
+
+The coboundary SAT tool `tools/probe_coboundary_sat.py` was extended with two
+additional conditions beyond the corridor constraints:
+
+**Global r-walk ballot.** $S_r(j) = 3P_r(j) - 2j \le 0$ for ALL $j=0,\ldots,3d-1$,
+not just at resonant positions.  This is the full "$r=0$ is argmax of $S_r$"
+condition; the r-corridor at resonant positions was only the restriction to
+$j\equiv 0\pmod{3}$.
+
+**Global q-walk argmin.** $S_r(h) \le S_r(j)$ for all $j$, i.e., $q=h$ is the
+global argmin of $S_r$.  The q-corridor at resonant positions was only a
+necessary condition; this is the full global condition.
+
+**Balanced necklace filter.** Necklaces periodic with period 3 (period-$U$
+repetitions of the primitive quotient block) are excluded, as the local-ladder
+theorem is for nonbalanced necklaces only.
+
+With these three conditions added, the coboundary SAT was run through $d=12$
+(row $(U,Z)=(3,2)$, plateau-optimized mode).  **Results:**
+
+| statistic | value |
+|---|---|
+| distinct nonbalanced necklaces found | 777 |
+| `k_last_ne_2` | 0 |
+| `suffix_fail` | 0 |
+| `F_nonpos` | 0 |
+| `double_zero` ($\ge 2$ interior zeros) | 576 |
+
+**Interpretation.**
+
+- `k_last_ne_2 = 0`: Fact A ($k_{d-1}=2$) is confirmed computationally for all
+  $d\le12$.  The plateau optimization insight (argmin $A_r$ among max-walk roots)
+  correctly forces $k_{d-1}=2$; after adding the global walk conditions, no
+  spurious violations appear.
+
+- `suffix_fail = 0`, `F_nonpos = 0`: G > 0 for every nonbalanced all-inner-ones
+  necklace found through $d=10$.  The signed geometric sum is always positive.
+
+- `double_zero = 127`: Fact B (at most one interior zero) is **false** starting
+  at $d=6$.  Some necklaces have 2 or more interior zero-return positions but
+  still satisfy suffix dominance and $G>0$.  The correct theorem statement
+  requires only suffix dominance, not Fact B.
+
+**Revised proof target.** The computational results upgrade the near-complete
+proof to a stronger claim: suffix dominance ($C_j\ge0$ for all $j$) holds
+universally for all nonbalanced all-inner-ones necklaces in row $(3,2)$.  This
+is sufficient for $G>0$.  Fact B need not be proved; it was an overly-strong
+structural observation valid only for small $d$.
+
+**What remains open.** Proving suffix dominance analytically from the coboundary
+and global walk conditions.  The global conditions now provide a stronger
+algebraic handle than the corridor constraints alone, and may directly yield
+a proof of suffix dominance via the coboundary dipole structure.
+
+### Open: generalization to other rows
+
+### Chain-Charging Sanity Rerun (2026-06-24)
+
+Quick rerun:
+
+```bash
+uv run python tools/probe_local_ladder_chain_charging.py --max-uz 18
+```
+
+Summary:
+
+- all enumerated nonprimitive positive rows with $u+z\le18$ still satisfy
+  global positivity:
+
+```math
+A_q-2A_r>0;
+```
+
+- negative resonant blocks do occur (for example in rows such as $(4,4)$,
+  $(6,6)$, $(8,8)$, $(9,9)$), so the per-block charging route remains false;
+- every negative block found in this range is repaid by a short cyclic suffix
+  of later block charges; no `never_repaid` case was found;
+- the largest repayment window seen in this range is $6$ blocks.
+
+This is not a proof, but it supports the current formulation of the hard case:
+the theorem is now a chain-level charging / rigidity statement, not a per-block
+positivity statement.  The computational question is no longer whether local
+negative blocks exist, but whether any zero-return chain can fail to repay
+globally without forcing periodic balance.
+
+The signed geometric sum reduction holds for $(U,Z)=(3,2)$.  For general rows
+with $k_m$ potentially larger than 2 (non-binary necklaces), the contributions
+$2^{\widetilde E_m}(2^{k_m}-2)$ are not simply $\pm1$ and the clean signed-sum
+form does not directly apply.  The proof strategy extends if one can show:
+(1) the last boundary has a dominant positive contribution; (2) zero-return
+losses are each individually dominated by later surplus terms.  This is the
+**last-term dominance** hypothesis, supported by computational evidence across
+all checked positive-multiplier rows but not yet proved.
