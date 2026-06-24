@@ -17,6 +17,7 @@ import time
 from collections import Counter
 from dataclasses import dataclass
 from fractions import Fraction
+from functools import cache
 from math import isfinite, log2
 from pathlib import Path
 from statistics import median
@@ -29,7 +30,7 @@ except ModuleNotFoundError:
 ensure_project_root_on_path()
 
 from collatz.ab_green import cyclic_cocycle_profile
-from collatz.cycles import cycle_denominator, parity_vector_to_int, uniform_ab_parity_vector
+from collatz.cycles import cycle_denominator, parity_vector_to_int, rho_vector, uniform_ab_parity_vector
 from tools.probe_integer_itinerary_diagnostics import quotient_values
 from tools.probe_integer_itinerary_shadow_phase import suffix_multiplier_prefixes
 from tools.probe_l5_centered_corridor import (
@@ -48,6 +49,7 @@ from tools.probe_l5_centered_corridor import (
     residue_hits_interval,
     rotate_word,
     singleton_distance_to_interval,
+    transported_values_at_entrance,
 )
 from tools.probe_step4_low_residual_shield import adjacent_certificate_for_endpoint
 from tools.profile_parity_cylinders import parity_cylinder_residue
@@ -338,6 +340,14 @@ class CapResidueScore:
     beta_corrected_below_prefix_q: bool | None = None
     prefix_q_mod_residue: int | None = None
     prefix_q_residue_matches_gap_beta: bool | None = None
+    tc_q_shadow_gap_numerator: int | None = None
+    tc_q_shadow_gap_denominator: int | None = None
+    tc_delta: int | None = None
+    tc_tau: int | None = None
+    tc_g_plus: int | None = None
+    tc_exact: bool | None = None
+    tc_loose: bool | None = None
+    tc_class: str | None = None
     return_class: str | None = None
     first_mismatch_event: str | None = None
     first_mismatch_distance: int | None = None
@@ -980,7 +990,7 @@ def interval_rank(
     )
     width = interval.last - interval.first + 1
     delta = (prefix_base_q - interval.last) % suffix_modulus
-    delta_over_width = float("inf") if width <= 0 or delta <= 0 else log2(delta / width)
+    delta_over_width = float("inf") if width <= 0 or delta <= 0 else log2(delta) - log2(width)
     return (int(miss.hits == 0), delta_over_width, miss.distance, interval.index)
 
 
@@ -1417,7 +1427,7 @@ def score_word(  # noqa: C901, PLR0913
     margin = min(delta, room - delta + 1) if width < suffix_modulus else -1
     margin_over_width = None if width <= 0 or margin < 0 else margin / width
     residue_pass = width < suffix_modulus and 1 <= delta <= room
-    delta_over_width_log2 = None if width <= 0 or delta <= 0 else log2(delta / width)
+    delta_over_width_log2 = None if width <= 0 or delta <= 0 else log2(delta) - log2(width)
     rho_min = exact_int(ab_floor * denominator, label="rho_min")
     cap_transport = transports[interval.index]
     cap_endpoint_numerator = 3**cap_transport.odd * rho_min + denominator * cap_transport.offset
@@ -1524,6 +1534,35 @@ def score_word(  # noqa: C901, PLR0913
     beta_corrected_high_block_formula_pass = beta_corrected_high_block == beta_mod_residue
     beta_corrected_below_prefix_q = beta_corrected_high_block < prefix_q_mod_residue
     prefix_q_residue_matches_gap_beta = ((delta + beta_mod_residue) % suffix_modulus) == prefix_q_mod_residue
+    q_shadow_gap_denominator = denominator * (3**cap_transport.odd)
+    tc_q_shadow_gap_numerator = cap_phase_numerator
+    tc_delta = ceil_div(tc_q_shadow_gap_numerator, q_shadow_gap_denominator * (1 << cap_transport.ell))
+    tc_tau = (3**cap_transport.odd) * tc_delta - (prefix_base_q - interval.last)
+    tc_g_plus = (3**cap_transport.odd) - tc_tau
+    tc_exact = (
+        prefix_base_q > interval.last
+        and tc_q_shadow_gap_numerator > 0
+        and tc_q_shadow_gap_numerator <= (width - 1) * denominator * (1 << cap_transport.ell)
+    )
+    tc_loose = (
+        prefix_base_q > interval.last
+        and tc_q_shadow_gap_numerator > 0
+        and tc_q_shadow_gap_numerator < width * denominator * (1 << cap_transport.ell)
+    )
+    if prefix_base_q <= interval.last:
+        tc_class = "not_right"
+    elif tc_delta >= 2:
+        tc_class = "skipped_right"
+    elif tc_delta == 1 and tc_g_plus > width:
+        tc_class = "adjacent_safe"
+    elif tc_delta == 1 and tc_g_plus == width:
+        tc_class = "adjacent_boundary"
+    elif tc_delta == 1 and 0 < tc_g_plus < width:
+        tc_class = "terminal_carry"
+    elif tc_delta == 1 and tc_g_plus <= 0:
+        tc_class = "inconsistent_nonpositive_g_plus"
+    else:
+        tc_class = "unclassified_right"
     cap_endpoint_in_suffix_window = suffix_start <= interval.index < suffix_stop
     cap_endpoint_suffix_offset = interval.index - suffix_start if cap_endpoint_in_suffix_window else None
     return_class, first_event, first_distance, negative_distance = return_gate_label(
@@ -1853,6 +1892,14 @@ def score_word(  # noqa: C901, PLR0913
         beta_corrected_below_prefix_q=beta_corrected_below_prefix_q,
         prefix_q_mod_residue=prefix_q_mod_residue,
         prefix_q_residue_matches_gap_beta=prefix_q_residue_matches_gap_beta,
+        tc_q_shadow_gap_numerator=tc_q_shadow_gap_numerator,
+        tc_q_shadow_gap_denominator=q_shadow_gap_denominator,
+        tc_delta=tc_delta,
+        tc_tau=tc_tau,
+        tc_g_plus=tc_g_plus,
+        tc_exact=tc_exact,
+        tc_loose=tc_loose,
+        tc_class=tc_class,
         return_class=return_class,
         first_mismatch_event=first_event,
         first_mismatch_distance=first_distance,
@@ -1989,6 +2036,165 @@ def score_sort_key(record: CapResidueScore) -> tuple[int, int, int, int, float, 
     )
 
 
+def cap_window_sort_key(
+    record: CapResidueScore,
+    *,
+    target_kappa: float,
+) -> tuple[int, int, int, int, float, float, float, float]:
+    """Return ordering for cap-membership / positive-kappa frontier records."""
+    height_gap = (
+        record.cap_contact_height_gap_over_ab_floor
+        if record.cap_contact_height_gap_over_ab_floor is not None
+        else float("inf")
+    )
+    kappa_floor = -record.row[0] * height_gap if isfinite(height_gap) else float("inf")
+    in_target = 0 < kappa_floor <= target_kappa
+    cap_member = kappa_floor >= 0
+    target_distance = 0.0 if in_target else min(abs(kappa_floor), abs(kappa_floor - target_kappa))
+    if not cap_member:
+        target_distance = abs(kappa_floor)
+    return (
+        int(not record.has_active_interval),
+        int(not record.cap_endpoint_source),
+        int(not in_target),
+        int(not cap_member),
+        target_distance,
+        abs(kappa_floor),
+        record.delta_over_width_log2 if record.delta_over_width_log2 is not None else float("inf"),
+        record.centered_scaled_n,
+    )
+
+
+@cache
+def ab_fraction_context(row: tuple[int, int]) -> tuple[tuple[int, ...], tuple[Fraction, ...], Fraction]:
+    """Return AB word, AB values, and AB floor for one row."""
+    ab_word = uniform_ab_parity_vector(*row)
+    denominator = cycle_denominator(ab_word)
+    if denominator <= 0:
+        raise ValueError(f"nonpositive denominator for row {row}")
+    ab_values = tuple(Fraction(rho, denominator) for rho in rho_vector(ab_word))
+    return ab_word, ab_values, min(ab_values)
+
+
+def segment_log2_lambda(word: tuple[int, ...], *, start: int, stop: int) -> float:
+    """Return log2 product of same-branch multipliers over [start, stop)."""
+    total = 0.0
+    length = len(word)
+    for offset in range((stop - start) % length):
+        bit = word[(start + offset) % length]
+        total += log2(3 / 2) if bit else -1.0
+    return total
+
+
+def last_positive_recharge_before(record: CapResidueScore, *, target: int) -> int | None:
+    """Return last (AB=0,w=1) mismatch before target."""
+    ab_word, _ab_values, _ab_floor = ab_fraction_context(record.row)
+    length = len(record.word)
+    for distance in range(1, length + 1):
+        phase = (target - distance) % length
+        if ab_word[phase] == 0 and record.word[phase] == 1:
+            return phase
+    return None
+
+
+def collapse_window_sort_key(
+    record: CapResidueScore,
+    *,
+    target_kappa: float,
+) -> tuple[int, int, int, float, float, float, float]:
+    """Return ordering toward multiplier-collapse boundary nLambda/K ~= 1..8."""
+    if record.active_interval_index is None:
+        return (1, 1, 1, float("inf"), float("inf"), float("inf"), record.centered_scaled_n)
+    reset = last_positive_recharge_before(record, target=record.active_interval_index)
+    if reset is None:
+        return (0, 1, 1, float("inf"), float("inf"), float("inf"), record.centered_scaled_n)
+    log_nlambda_over_k = log2(record.row[0] / target_kappa) + segment_log2_lambda(
+        record.word,
+        start=(reset + 1) % record.row[0],
+        stop=record.active_interval_index,
+    )
+    nlambda_over_k = 2**log_nlambda_over_k
+    in_band = 1.0 <= nlambda_over_k <= 8.0
+    band_distance = 0.0 if in_band else min(abs(nlambda_over_k - 1.0), abs(nlambda_over_k - 8.0))
+    height_gap = (
+        record.cap_contact_height_gap_over_ab_floor
+        if record.cap_contact_height_gap_over_ab_floor is not None
+        else float("inf")
+    )
+    kappa_floor = -record.row[0] * height_gap if isfinite(height_gap) else float("inf")
+    return (
+        int(not record.has_active_interval),
+        int(not record.formal_hard_band_pass),
+        int(not in_band),
+        band_distance,
+        abs(kappa_floor),
+        record.delta_over_width_log2 if record.delta_over_width_log2 is not None else float("inf"),
+        record.centered_scaled_n,
+    )
+
+
+def first_absorber_window_score(record: CapResidueScore) -> tuple[int, float, float, float, int]:
+    """Return best first-crossing absorber-window score for one record."""
+    ab_word, ab_values, ab_floor = ab_fraction_context(record.row)
+    q_values = transported_values_at_entrance(record.word, entrance=record.suffix_start, x=record.prefix_base_q)
+    sigma = tuple(q - ab for q, ab in zip(q_values, ab_values, strict=True))
+    length = len(record.word)
+    f = Fraction(3, 20)
+    c = Fraction(10, 1)
+    best: tuple[int, float, float, float, int] | None = None
+    for start, (ab_bit, word_bit) in enumerate(zip(ab_word, record.word, strict=True)):
+        if not (ab_bit == 0 and word_bit == 1 and sigma[start] >= ab_floor):
+            continue
+        child = None
+        distance = 0
+        for distance in range(1, length + 1):
+            candidate = (start + distance) % length
+            if sigma[candidate] <= 0:
+                child = candidate
+                break
+        if child is None:
+            continue
+        parent = (child - 1) % length
+        if not (ab_word[parent] == 1 and record.word[parent] == 0):
+            continue
+        r_i = (ab_values[parent] - ab_floor) / ab_floor
+        lower = -(Fraction(1, 1) - f + c / length)
+        child_over_m = sigma[child] / ab_floor
+        upper_miss = max(0.0, float(child_over_m))
+        lower_miss = max(0.0, float(lower - child_over_m))
+        absorber_miss = upper_miss + lower_miss
+        parent_over_m = sigma[parent] / ab_floor
+        parent_upper = 2 * (1 + r_i) + Fraction(1, ab_floor)
+        parent_lower = 2 * (f + r_i - c / length) + Fraction(1, ab_floor)
+        parent_window_miss = max(0.0, float(parent_lower - parent_over_m)) + max(
+            0.0,
+            float(parent_over_m - parent_upper),
+        )
+        score = (0, absorber_miss + parent_window_miss, absorber_miss, -float(sigma[start] / ab_floor), distance)
+        if best is None or score < best:
+            best = score
+    if best is None:
+        return (1, float("inf"), float("inf"), float("inf"), length + 1)
+    return best
+
+
+def absorber_window_sort_key(record: CapResidueScore) -> tuple[int, int, int, int, float, float, float]:
+    """Return cheap ordering toward possible first-crossing hidden absorbers."""
+    has_negative_after_positive = record.return_class == "has_negative_after_positive"
+    first_negative = record.first_negative_distance if record.first_negative_distance is not None else 10**9
+    return (
+        int(not has_negative_after_positive),
+        int(not record.formal_hard_band_pass),
+        int(not record.has_active_interval),
+        first_negative,
+        record.cap_contact_height_gap_over_ab_floor
+        if record.cap_contact_height_gap_over_ab_floor is not None
+        else float("inf"),
+        record.delta_over_width_log2 if record.delta_over_width_log2 is not None else float("inf"),
+        record.centered_scaled_n,
+    )
+
+
 def beam_sort_key(record: CapResidueScore) -> tuple[int, int, int, int, float, float, float]:
     """Return beam ordering for subsequent mutations."""
     delta_score = record.delta_over_width_log2 if record.delta_over_width_log2 is not None else float("inf")
@@ -2003,9 +2209,24 @@ def beam_sort_key(record: CapResidueScore) -> tuple[int, int, int, int, float, f
     )
 
 
-def trim_frontier(records: list[CapResidueScore], *, limit: int) -> list[CapResidueScore]:
+def trim_frontier(
+    records: list[CapResidueScore],
+    *,
+    limit: int,
+    mode: str = "residue",
+    target_kappa: float = 10.0,
+) -> list[CapResidueScore]:
     """Return bounded unique frontier."""
-    ordered = sorted(records, key=score_sort_key)
+    if mode == "residue":
+        ordered = sorted(records, key=score_sort_key)
+    elif mode == "cap-window":
+        ordered = sorted(records, key=lambda record: cap_window_sort_key(record, target_kappa=target_kappa))
+    elif mode == "collapse-window":
+        ordered = sorted(records, key=lambda record: collapse_window_sort_key(record, target_kappa=target_kappa))
+    elif mode == "absorber-window":
+        ordered = sorted(records, key=absorber_window_sort_key)
+    else:
+        raise ValueError(f"unknown frontier mode: {mode}")
     seen: set[tuple[int, ...]] = set()
     trimmed = []
     for record in ordered:
@@ -2045,6 +2266,8 @@ def scan_row(  # noqa: C901, PLR0913
     l5b_c0: float,
     progress_every: int,
     frontier_size: int,
+    frontier_mode: str,
+    target_kappa: float,
 ) -> tuple[ProbeSummary, tuple[CapResidueScore, ...]]:
     """Run one adversarial beam scan for a row."""
     length, odd_steps = row
@@ -2160,7 +2383,12 @@ def scan_row(  # noqa: C901, PLR0913
             )
             counters["cap_selector_unclassified"] += int(record.selector_certificate_status == "unclassified_hit")
         all_kept.append(record)
-        all_kept = trim_frontier(all_kept, limit=frontier_size)
+        all_kept = trim_frontier(
+            all_kept,
+            limit=frontier_size,
+            mode=frontier_mode,
+            target_kappa=target_kappa,
+        )
         if progress_every and scored % progress_every == 0:
             emit_progress()
         return record
@@ -2199,7 +2427,14 @@ def scan_row(  # noqa: C901, PLR0913
         current_beam = sorted((*current_beam, *candidates), key=beam_sort_key)[:beam_size]
 
     elapsed = time.monotonic() - started
-    frontier = tuple(trim_frontier(all_kept, limit=frontier_size))
+    frontier = tuple(
+        trim_frontier(
+            all_kept,
+            limit=frontier_size,
+            mode=frontier_mode,
+            target_kappa=target_kappa,
+        )
+    )
     summary = ProbeSummary(
         row=row,
         generated=generated,
@@ -2393,6 +2628,14 @@ def write_records_csv(path: Path, records: tuple[CapResidueScore, ...]) -> None:
         "beta_corrected_below_prefix_q",
         "prefix_q_mod_residue",
         "prefix_q_residue_matches_gap_beta",
+        "tc_q_shadow_gap_numerator",
+        "tc_q_shadow_gap_denominator",
+        "tc_delta",
+        "tc_tau",
+        "tc_g_plus",
+        "tc_exact",
+        "tc_loose",
+        "tc_class",
         "return_class",
         "first_mismatch_event",
         "first_mismatch_distance",
@@ -2610,6 +2853,14 @@ def write_records_csv(path: Path, records: tuple[CapResidueScore, ...]) -> None:
                     ""
                     if record.prefix_q_residue_matches_gap_beta is None
                     else int(record.prefix_q_residue_matches_gap_beta),
+                    "" if record.tc_q_shadow_gap_numerator is None else record.tc_q_shadow_gap_numerator,
+                    "" if record.tc_q_shadow_gap_denominator is None else record.tc_q_shadow_gap_denominator,
+                    "" if record.tc_delta is None else record.tc_delta,
+                    "" if record.tc_tau is None else record.tc_tau,
+                    "" if record.tc_g_plus is None else record.tc_g_plus,
+                    "" if record.tc_exact is None else int(record.tc_exact),
+                    "" if record.tc_loose is None else int(record.tc_loose),
+                    "" if record.tc_class is None else record.tc_class,
                     "" if record.return_class is None else record.return_class,
                     "" if record.first_mismatch_event is None else record.first_mismatch_event,
                     "" if record.first_mismatch_distance is None else record.first_mismatch_distance,
@@ -3135,10 +3386,10 @@ def print_report(  # noqa: C901
         )
         endpoint_floor_safe = sum(int(r.upper_endpoint_floor_safe_all is True) for r in active)
         alpha_cap_ok = sum(int(r.alpha_le_cap_floor is True) for r in active)
-        floor_residuals = [
-            float(r.upper_endpoint_min_floor_residual)
+        floor_residual_bits = [
+            log2_int_or_zero(r.upper_endpoint_min_floor_residual)
             for r in active
-            if r.upper_endpoint_min_floor_residual is not None
+            if r.upper_endpoint_min_floor_residual is not None and r.upper_endpoint_min_floor_residual > 0
         ]
         cap_remainders = [
             log2_int_or_zero(r.cap_endpoint_remainder)
@@ -3151,7 +3402,7 @@ def print_report(  # noqa: C901
             "- D1 endpoint floor audit: "
             f"all_safe={endpoint_floor_safe}/{len(active)}, "
             f"alpha<=cap_floor={alpha_cap_ok}/{len(active)}, "
-            f"min_residual={finite_profile(floor_residuals)}, "
+            f"min_residual_bits={finite_profile(floor_residual_bits)}, "
             f"cap_remainder_bits={finite_profile(cap_remainders)}, "
             f"true_min={true_min_summary}"
         )
@@ -3233,6 +3484,12 @@ def main() -> None:  # noqa: C901
     )
     parser.add_argument("--progress-every", type=int, default=25)
     parser.add_argument("--frontier-size", type=int, default=64)
+    parser.add_argument(
+        "--frontier-mode",
+        choices=("residue", "cap-window", "collapse-window", "absorber-window"),
+        default="residue",
+    )
+    parser.add_argument("--target-kappa", type=float, default=10.0)
     parser.add_argument("--top", type=int, default=16)
     parser.add_argument("--records-csv", type=Path)
     parser.add_argument("--selector-certificates-csv", type=Path)
@@ -3254,6 +3511,8 @@ def main() -> None:  # noqa: C901
         raise SystemExit("beam/frontier/top sizes must be positive")
     if args.beam_iterations < 0 or args.mutations_per_seed < 0:
         raise SystemExit("beam iteration settings must be nonnegative")
+    if args.target_kappa <= 0:
+        raise SystemExit("--target-kappa must be positive")
     if args.local_radius < 0 or args.rotation_stride < 0:
         raise SystemExit("radius and rotation stride must be nonnegative")
     if args.centered_scaled_gate <= 0 or args.hard_band_width_factor <= 0:
@@ -3293,10 +3552,19 @@ def main() -> None:  # noqa: C901
             l5b_c0=args.l5b_c0,
             progress_every=args.progress_every,
             frontier_size=args.frontier_size,
+            frontier_mode=args.frontier_mode,
+            target_kappa=args.target_kappa,
         )
         summaries.append(summary)
         records.extend(row_records)
-    record_tuple = tuple(trim_frontier(records, limit=args.frontier_size))
+    record_tuple = tuple(
+        trim_frontier(
+            records,
+            limit=args.frontier_size,
+            mode=args.frontier_mode,
+            target_kappa=args.target_kappa,
+        )
+    )
     if args.records_csv is not None:
         write_records_csv(args.records_csv, record_tuple)
     if args.selector_certificates_csv is not None:
