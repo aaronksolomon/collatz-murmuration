@@ -1,0 +1,833 @@
+
+
+# Archimedean - S-adic - Sturmian Directions
+
+Date: 2026-06-25
+Status: research directions / exploration brief
+
+## Purpose
+
+This note isolates a possible new research space arising from the AB minimax program for integer admissibility in Collatz cycle exclusion.
+
+The central object is not merely the AB word, nor merely the 2-adic parity cylinder, but their interaction:
+
+\[
+\boxed{
+\text{Archimedean AB envelope}
+\quad + \quad
+\text{2-adic parity singleton}
+\quad + \quad
+\text{Sturmian / Beatty cap geometry}
+}
+\]
+
+The working name for this space is the **Archimedean--S-adic--Sturmian selector space**, with
+
+\[
+S=\{2,3,\infty\}.
+\]
+
+The immediate proof-facing role is to understand why AB-like Archimedean stability and 2-adic integer admissibility are incompatible in the low-entry / lift-zero branch. The broader research goal is to understand whether this interaction has a clean intrinsic structure: a carry invariant, target-avoidance principle, cut-and-project description, or solenoidal / adelic lift.
+
+---
+
+## 1. Core ingredients
+
+Fix a row \((n,u)\), with positive denominator
+
+\[
+D=2^n-3^u>0.
+\]
+
+Let \(w_A\) denote the AB minimax word for the row, with rational fixed profile
+
+\[
+X_A(t)=\frac{\rho_A(t)}{D},
+\]
+
+minimum
+
+\[
+m_A=\min_t X_A(t),
+\]
+
+and centered height profile
+
+\[
+h_A(t)=X_A(t)-m_A.
+\]
+
+For a candidate word \(w\), define similarly
+
+\[
+m(w)=\min_t X_w(t),
+\qquad
+h_w(t)=X_w(t)-m(w).
+\]
+
+The current Archimedean stability defect is
+
+\[
+G_A^-(w)
+=
+\frac{1}{m_A}\max_t \bigl(h_A(t)-h_w(t)\bigr)_+.
+\]
+
+Interpretation:
+
+- \(G_A^-\) is a **one-sided Archimedean envelope defect**.
+- It measures how far the centered profile of \(w\) dips below the AB floor-envelope.
+- It is not a complete distance from AB.
+- It does not directly encode 2-adic integer admissibility.
+
+The stability branch is approximately
+
+\[
+m(w)\ge f m_A,
+\qquad
+G_A^-(w)\le \sigma,
+\]
+
+where typically \(\sigma=C_{\mathrm{AB}}/n\).
+
+This gives the AB lower fence
+
+\[
+X_t(w)
+\ge
+f m_A+h_A(t)-\sigma m_A.
+\]
+
+---
+
+## 2. Low-entry / shadow formulation
+
+For a rooted integer candidate, let \(R\in[0,2^n)\) be the parity-cylinder residue, and let \(q_t\) be the integer shadow obtained by following the branch word from \(R\).
+
+The cycle-lift form is
+
+\[
+X_t=q_t+A_tE,
+\]
+
+where \(A_t>0\) is the homogeneous multiplier from the root to time \(t\), and \(E\) is the lift.
+
+In the low-entry / zero-tail branch, the integer cycle structure forces
+
+\[
+E=0.
+\]
+
+The AB lower fence, however, may force
+
+\[
+E>0.
+\]
+
+This gives the central contradiction template:
+
+\[
+\boxed{
+\text{AB-like Archimedean profile}
++ 
+\text{2-adic integer shadow}
+\Longrightarrow
+E>0,
+\quad
+\text{but low-entry integer cycle gives }E=0.
+}
+\]
+
+A natural mixed obstruction is the pullback AB deficit
+
+\[
+\Theta_A(w,R;f,\sigma)
+=
+\max_t
+\frac{(f+h_A(t)/m_A-\sigma)m_A-q_t}{A_t}.
+\]
+
+Equivalently,
+
+\[
+\Theta_A>0
+\quad\Longrightarrow\quad
+E>0.
+\]
+
+Research interpretation:
+
+- \(G_A^-\) licenses the AB lower fence.
+- \(\Theta_A\) exposes the Archimedean--2-adic mismatch.
+- The selector problem is a finite, phase-local certificate for \(\Theta_A>0\).
+
+---
+
+## 3. Selector-cell formulation
+
+For active phases \(p\), transport the suffix singleton into a cap coordinate \(Q_b\).
+
+Segment data:
+
+\[
+(\ell_p,o_p,c_p),
+\qquad
+\Pi_p=3^{o_p}.
+\]
+
+The transported shadow has the form
+
+\[
+q_p(Q_b)=\frac{2^{\ell_p}Q_b-c_p}{\Pi_p}.
+\]
+
+The cap endpoint is
+
+\[
+\beta_p
+=
+\left\lfloor
+\frac{\Pi_p m_A+c_p}{2^{\ell_p}}
+\right\rfloor.
+\]
+
+The 3-adic compatibility residue is
+
+\[
+r_Q
+\equiv
+2^{-\ell_p}c_p
+\pmod{\Pi_p}.
+\]
+
+The harmful middle cell is
+
+\[
+H_p
+=
+[\alpha_p,\beta_p]\cap(r_Q+\Pi_p\mathbb Z),
+\]
+
+with integer width
+
+\[
+W_p=\beta_p-\alpha_p+1.
+\]
+
+The selector alignment criterion is
+
+\[
+H_p=\varnothing
+\quad\Longleftrightarrow\quad
+\tau_p\ge W_p,
+\]
+
+where
+
+\[
+\tau_p=[\beta_p-r_Q]_{\Pi_p}.
+\]
+
+Thus the local selector gap is
+
+\[
+\operatorname{gap}_p=\tau_p-W_p.
+\]
+
+The global selector gap is
+
+\[
+\operatorname{SelGap}_A(w)
+=
+\min_{p\in T_{\mathrm{act}}}(\tau_p-W_p),
+\]
+
+and a normalized ratio is
+
+\[
+\operatorname{SelRatio}_A(w)
+=
+\min_{p\in T_{\mathrm{act}}}\frac{\tau_p}{W_p}.
+\]
+
+The theorem-facing selector target is
+
+\[
+\operatorname{SelGap}_A(w)\ge 0.
+\]
+
+---
+
+## 4. The central mixed formula
+
+Define
+
+\[
+\Lambda_p
+=
+\left[
+\left\lfloor
+\frac{3^{o_p}m_A+c_p}{2^{\ell_p}}
+\right\rfloor
+-
+2^{-\ell_p}c_p
+\right]_{3^{o_p}}.
+\]
+
+Then
+
+\[
+\Lambda_p=\tau_p.
+\]
+
+The harmful-middle condition is
+
+\[
+\Lambda_p\in\{0,1,\ldots,W_p-1\}.
+\]
+
+The selector exclusion is
+
+\[
+\boxed{
+\Lambda_p\notin\{0,1,\ldots,W_p-1\}
+\quad
+\text{for every active phase }p.
+}
+\]
+
+This formula displays the new space explicitly:
+
+- \(m_A\): Archimedean AB extremal scale.
+- \(c_p\): affine segment / Sturmian data.
+- \(2^{-\ell_p}\): inverse power of 2 in a 3-adic modulus.
+- \(3^{o_p}\): 3-adic selector modulus.
+- floor: Archimedean discretization.
+- active phase \(p\): Sturmian / Beatty cap geometry.
+
+Research question:
+
+\[
+\boxed{
+\text{Is }\Lambda_p-W_p\text{ a hidden carry invariant?}
+}
+\]
+
+---
+
+## 5. Mathematical adjacencies
+
+### 5.1 Sturmian / Beatty / Ostrowski theory
+
+The AB word should be treated as a mechanical / balanced / Sturmian-type object.
+
+Study active phases via:
+
+- continued fractions of the row slope,
+- Ostrowski numeration,
+- Beatty partitions,
+- balanced gap orderings,
+- rotation codings.
+
+Target:
+
+\[
+p\in T_{\mathrm{act}}
+\quad\Longleftrightarrow\quad
+\text{Ostrowski digits of }p\text{ satisfy a finite carry condition.}
+\]
+
+Potential theorem:
+
+> Active AB valleys are exactly those phases whose rotation coordinate lies in a small cut window determined by the row convergent data.
+
+### 5.2 2-adic Collatz parity coding
+
+The parity word determines a 2-adic cylinder. The suffix singleton
+
+\[
+s\mapsto r_2(s)
+\]
+
+should be studied as a triangular map or finite transducer.
+
+Key object:
+
+\[
+s\mapsto r_2(s)\bmod 3^o.
+\]
+
+Research question:
+
+> For AB-like / Sturmian suffixes, does the transducer output have a constrained carry structure modulo powers of 3?
+
+### 5.3 Inhomogeneous modular avoidance
+
+The selector condition is an interval-avoidance condition in a growing 3-adic modulus:
+
+\[
+[\beta_p-r_Q]_{\Pi_p}\ge W_p.
+\]
+
+This resembles inhomogeneous Diophantine approximation and modular interval avoidance, but with an important self-coupling: the interval endpoint and the residue are generated by the same segment data.
+
+### 5.4 Cut-and-project viewpoint
+
+Active phases may be viewed as a cut window in a rotation model.
+
+Potential lift:
+
+\[
+p
+\longmapsto
+\left(
+ p\alpha\bmod 1,
+ r_2(s),
+ r_Q\bmod 3^{o_p}
+\right).
+\]
+
+The harmful middle is then a target window in a mixed real / p-adic space.
+
+### 5.5 S-adic / solenoidal / adelic lift
+
+The natural ambient space is
+
+\[
+\mathbb R/\mathbb Z
+\times
+\mathbb Z_2
+\times
+\mathbb Z_3,
+\]
+
+or an \(S\)-adic solenoid for
+
+\[
+S=\{2,3,\infty\}.
+\]
+
+The L5-main selector theorem can be viewed as target avoidance in this space.
+
+---
+
+## 6. Proposed research layers
+
+### Layer 1: Pure AB/Sturmian geometry
+
+Study \(w_A\), \(X_A(t)\), \(h_A(t)\), \(m_A\), and \(T_{\mathrm{act}}\) independently of integer admissibility.
+
+Tasks:
+
+1. Express \(w_A\) as a mechanical / Sturmian word in row parameters.
+2. Express \(h_A(t)\) as a rotation cocycle or weighted Birkhoff sum.
+3. Classify active phases \(T_{\mathrm{act}}\) in Ostrowski coordinates.
+4. Relate the rho local ladder lemma to majorization of binary gap vectors.
+5. Identify whether active phases lie at block boundaries, long gaps, return times, or special carries.
+
+Deliverable:
+
+\[
+\text{AB active-phase theorem.}
+\]
+
+### Layer 2: 2-adic singleton transducer
+
+Study the suffix map
+
+\[
+s\mapsto r_2(s),
+\]
+
+especially modulo powers of 3:
+
+\[
+r_2(s)\bmod 3^o.
+\]
+
+Tasks:
+
+1. Build exact bit-recursive formulas for \(r_2(s)\).
+2. Build a finite transducer for \(r_2(s)\bmod 3^o\).
+3. Restrict inputs to AB / near-AB / HSE suffixes.
+4. Record output complexity, periods, carries, and residue gaps.
+5. Determine whether AB-like suffixes force modular avoidance patterns.
+
+Deliverable:
+
+\[
+\text{Transducer model for }r_2(s)\bmod 3^o\text{ on AB-like suffixes.}
+\]
+
+### Layer 3: Selector-gap analysis
+
+Study
+
+\[
+\Lambda_p-W_p
+\]
+
+as the primary mixed invariant.
+
+Tasks:
+
+1. Compute \(\Lambda_p\), \(W_p\), \(\tau_p\), and \(\tau_p-W_p\) across active phases.
+2. Add local AB descriptors: block type, valley rank, gap index, neighboring gaps.
+3. Add Ostrowski descriptors of \(p\).
+4. Search for exact symbolic formulas for \(\Lambda_p-W_p\).
+5. Identify whether first-contact always jumps over the harmful window.
+6. Separate structural positivity from finite-front exceptions.
+
+Deliverable:
+
+\[
+\text{Selector-gap carry invariant, if present.}
+\]
+
+### Layer 4: S-adic target-avoidance formulation
+
+Embed active phase data in
+
+\[
+\mathbb R/\mathbb Z\times\mathbb Z_2\times\mathbb Z_3.
+\]
+
+Tasks:
+
+1. Define a lifted point \(\mathcal P_p\) for each active phase.
+2. Define the harmful target window \(\mathcal H_p\).
+3. Rephrase selector exclusion as
+
+\[
+\mathcal P_p\notin\mathcal H_p.
+\]
+
+4. Determine whether the lifted orbit has a cut-and-project or cocycle structure.
+5. Look for compactness / limiting-row statements.
+
+Deliverable:
+
+\[
+\text{S-adic Sturmian target-avoidance model.}
+\]
+
+---
+
+## 7. High-value computational experiments
+
+### Experiment 1: Active-phase table
+
+For each stress row, compute:
+
+\[
+p,
+\quad
+h_A(p),
+\quad
+m_A,
+\quad
+\ell_p,
+\quad
+o_p,
+\quad
+c_p,
+\quad
+\Pi_p,
+\quad
+\alpha_p,
+\quad
+\beta_p,
+\quad
+W_p,
+\quad
+r_Q,
+\quad
+\tau_p,
+\quad
+\tau_p-W_p.
+\]
+
+Add AB descriptors:
+
+- block index,
+- local word window,
+- A/B block type,
+- preceding and following gap lengths,
+- active valley rank,
+- Ostrowski digits of \(p\).
+
+Goal:
+
+\[
+\text{Find exact predictors of }\tau_p-W_p.
+\]
+
+### Experiment 2: Stress rows
+
+Focus on near-critical rows where
+
+\[
+\frac{u}{n}\approx\frac{1}{\log_2 3}
+\]
+
+from the positive-denominator side.
+
+Prioritize:
+
+- continued-fraction convergents,
+- semiconvergents,
+- upper near-critical rows,
+- rows where \(D=2^n-3^u\) is anomalously small relative to \(2^n\).
+
+Track:
+
+\[
+\min_p(\tau_p-W_p),
+\quad
+\min_p\frac{\tau_p}{W_p},
+\quad
+\#T_{\mathrm{act}},
+\quad
+\max_p W_p.
+\]
+
+### Experiment 3: First-contact law
+
+As cap depth varies, track the first time the 2-adic singleton approaches an active cap interval.
+
+Question:
+
+> Does first contact always skip over the harmful interval by a positive carry amount?
+
+Record:
+
+\[
+\beta_p,
+\quad
+r_Q,
+\quad
+\Lambda_p,
+\quad
+W_p,
+\quad
+\Lambda_p-W_p,
+\quad
+\text{local carry data}.
+\]
+
+### Experiment 4: D1 residual distribution
+
+For competing upper endpoints \(V_{p,j}=N_{p,j}/Q_{p,j}\), compute exact residuals
+
+\[
+N_{p,j}-m_pQ_{p,j}.
+\]
+
+Study:
+
+- minimum residual by row,
+- which endpoint family is closest,
+- relation to active phases,
+- relation to AB valley rank,
+- relation to continued-fraction carries.
+
+Goal:
+
+\[
+\text{Discover the proof mechanism behind D1 endpoint dominance.}
+\]
+
+### Experiment 5: Survivor funnel
+
+For large rows, count candidates surviving each routing stage:
+
+\[
+\text{low-entry records}
+\to
+\text{floor gate}
+\to
+\text{stability gate}
+\to
+\text{HSE}
+\to
+\text{terminal-deficit-1}
+\to
+\text{no absorber}
+\to
+\text{no ridge}
+\to
+\text{harmful middle}
+\to
+\text{selector failure}.
+\]
+
+Goal:
+
+> Determine whether routing constraints bypass L5-main in practice.
+
+### Experiment 6: Synthetic complement generation
+
+Generate words deliberately violating the stability branch:
+
+\[
+m(w)<f m_A
+\]
+
+or
+
+\[
+G_A^-(w)>C_{\mathrm{AB}}/n.
+\]
+
+Ask:
+
+- Do they force low entries?
+- Do they create centered damage?
+- Do they fail parity realization?
+- Do they trigger local absorbers or ridge damage?
+- Can they ever approach selector danger?
+
+Goal:
+
+\[
+\text{Clarify L1B complement routing.}
+\]
+
+---
+
+## 8. Candidate theorem targets
+
+### Target A: AB active-phase theorem
+
+Describe \(T_{\mathrm{act}}\) explicitly in continued-fraction / Ostrowski coordinates.
+
+Potential form:
+
+\[
+p\in T_{\mathrm{act}}
+\Longleftrightarrow
+\text{a bounded carry condition holds in the Ostrowski expansion of }p.
+\]
+
+### Target B: Rho local ladder theorem
+
+Formalize the gap-ordering structure on binary words:
+
+\[
+\text{binary gap order}
+\Longrightarrow
+\rho\text{-profile order},
+\]
+
+with AB as the maximizer of the row floor.
+
+Potential connection:
+
+\[
+G_A^-(w)
+\quad\text{is controlled by first ladder descent from }w_A.
+\]
+
+### Target C: Selector-gap positivity theorem
+
+For all active phases in the theorem regime,
+
+\[
+\tau_p-W_p\ge 0.
+\]
+
+Stronger possible form:
+
+\[
+\tau_p-W_p
+=
+\text{positive carry term}
++
+\text{finite-front error}.
+\]
+
+### Target D: Transducer avoidance theorem
+
+For AB-like suffixes \(s\), the transducer output
+
+\[
+r_2(s)\bmod 3^o
+\]
+
+avoids the harmful modular interval determined by the same segment.
+
+### Target E: S-adic target-avoidance theorem
+
+Define a lifted active-phase point
+
+\[
+\mathcal P_p\in\mathbb R/\mathbb Z\times\mathbb Z_2\times\mathbb Z_3.
+\]
+
+Define a harmful target \(\mathcal H_p\). Prove
+
+\[
+\mathcal P_p\notin\mathcal H_p
+\]
+
+for all sufficiently large theorem-regime rows, outside a finite certificate set.
+
+---
+
+## 9. Working interpretation
+
+The AB minimax program appears to generate a coherent mixed arithmetic object.
+
+The structure is not simply:
+
+\[
+\text{Collatz cycles are hard.}
+\]
+
+It is more specifically:
+
+\[
+\text{A single finite parity word must simultaneously satisfy}
+\]
+
+\[
+\boxed{
+\text{real AB-envelope stability},
+\quad
+\text{2-adic parity-cylinder integrality},
+\quad
+\text{3-adic transported selector compatibility}.
+}
+\]
+
+The obstruction is concentrated in the mismatch between these coordinates.
+
+The most compact formulation is:
+
+\[
+\boxed{
+\Lambda_p
+=
+\left[
+\left\lfloor
+\frac{3^{o_p}m_A+c_p}{2^{\ell_p}}
+\right\rfloor
+-
+2^{-\ell_p}c_p
+\right]_{3^{o_p}}
+\notin
+[0,W_p-1]
+}
+\]
+
+for all active phases \(p\).
+
+This suggests the central research question:
+
+\[
+\boxed{
+\text{Is the Archimedean--S-adic--Sturmian selector gap governed by a hidden carry law?}
+}
+\]
+
+If yes, the AB minimax program is not only a reframe of Collatz difficulty. It identifies a specific mixed real / p-adic / Sturmian arithmetic structure that can be studied on its own.
