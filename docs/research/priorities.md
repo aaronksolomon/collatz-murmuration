@@ -8,6 +8,53 @@ Use this list for mathematical experiment sequencing. When a thread produces
 stable formulas, helper code, or regression examples, port those artifacts back
 into package modules, tests, or focused research notes.
 
+## Current L1B / L5 Probe Order (2026-06-26)
+
+The current proof-outline v4 bottleneck is the L1B-to-L5 interface: complement
+branch closure, D3/L5B theorem lift, and the L5-main selector separation
+problem.  Treat `docs/research/l1b-work.md` as a working handoff note, not as a
+closed proof.  The immediate research/probe order is:
+
+1. **D3/L5B theorem lift audit.**  Verify theorem-scope hypotheses for the
+   local L5B no-shield lemma: suffix length $N-B\ge2$, exact internal indexing,
+   endpoint tie policy, no singleton leakage, and finite/front exceptions.
+2. **Survivor funnel probe on stress rows.**  Track counts through
+   low-entry -> floor gate -> stability gate -> HSE -> terminal-deficit-1 ->
+   no absorber -> no ridge -> harmful-middle -> selector failure.  The decisive
+   statistic is whether candidates ever reach a harmful-middle / selector
+   failure after all routing filters.
+3. **Adversarial bounded-excursion DP.**  Do not attempt a Sturmian-only proof.
+   Search for the weakest singleton invariant that excludes the formal
+   all-ones/no-up-mismatch obstruction: fixed weight, bounded ones-run, prefix
+   surplus, predecessor feasibility, and $q_B<2^{2B}$-type constraints.
+4. **Floor-phase top-interval avoidance.**  Keep this as a tractable special
+   case of L5-main: prove or structurally explain why
+   $X=[N3^{-u}]_{2^{n-p^*}}$ avoids $[M-h,M-h+L-1]$ for theorem-scope rows.
+5. **Large-defect complement.**  Audit the AB high-band Barina condition and
+   use the discrepancy recurrence to look for mismatch-history invariants.
+   This remains a genuine open branch, not near closure.
+
+### TNH-Gen Research Tasks
+
+For all substantial Collatz proof/review runs, include
+`working_data/tnh_gen_problem_space_primer_20260622.md` first, then current
+problem notes.  Prompts should ask for broad directions, reductions,
+invariants, simplifications, and failure modes unless deliberately auditing a
+specific subclaim.
+
+Launch or maintain these five broad review packets when useful:
+
+1. **D3/L5B theorem-lift audit:** ask for missing hypotheses, indexing risks,
+   finite exceptions, and the shortest clean theorem statement.
+2. **Singleton invariant search:** ask what 2-adic/predecessor/run-length
+   invariant could replace the failed Sturmian-only bounded-excursion route.
+3. **Large-defect complement review:** ask for routes from the defect normal
+   form and discrepancy recurrence to an exclusion or Barina high-band bridge.
+4. **Floor-phase interval avoidance:** ask for Beatty/Ostrowski/Christoffel or
+   mixed 2-adic approaches to excluding the top interval.
+5. **L1B/L5 broad route review:** ask for independent solution directions,
+   simplifications, alternative normal forms, or proof architecture changes.
+
 ## Current Ranking And Session Policy
 
 The $Q_{\text{odd}}$ boundedness push produced a useful negative result:
