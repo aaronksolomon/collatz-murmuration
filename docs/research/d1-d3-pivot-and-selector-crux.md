@@ -4,12 +4,13 @@
 **Audience:** researcher familiar with the proof-outline v3 and the D1-D3 routing explainer  
 **Purpose:** Explain what D1-D3 established and where they stalled, record the pivot to the
 selector-separation framing of L5-main, describe what remains hard, and connect all of this
-to the goal of extending computational cycle exclusion bounds toward 2^70.
+to the goal of extending computational cycle exclusion bounds (currently $2^{71}$ starting-value
+verification by Barina 2025; $n > 2.18 \times 10^{11}$ cycle-length bound by Hercher 2023).
 
 **Position in the series.**
 - `cycle-bound-explainer.md` — AB minimax, cycle coordinates, pullback strategy
 - `d1-d3-routing-explainer.md` — cap interval, harmful middle, D1/D2/D3 chain, L5B
-- **This document** — what D1-D3 established; the L5-main pivot; L1B routing gaps; path to 2^70
+- **This document** — what D1-D3 established; the L5-main pivot; L1B routing gaps; certification path
 
 ---
 
@@ -25,8 +26,9 @@ for large rows $(n, u)$.  The proof strategy is:
    even though $E = 0$ (L5-main).
 
 The **computational target** is a row-by-row cycle-exclusion certificate that could be
-verified efficiently enough to push the no-cycle bound from its current value
-(roughly $2^{68}$, Hercher 2023) toward $2^{70}$ or beyond.
+verified efficiently enough to push the no-cycle bound beyond its current level
+(Barina 2025 verified all starting values up to $2^{71}$; Hercher 2023 proved every
+nontrivial cycle has $> 1.375 \times 10^{11}$ odd steps).
 
 The key question is: what does the proof framework contribute, and where does the
 remaining mathematical gap prevent clean computational closure?
@@ -469,15 +471,23 @@ L1B → L5-main interface.
 
 ---
 
-## 9. Connection to Cycle Exclusion Bounds: The 2^70 Certification Goal
+## 9. Connection to Cycle Exclusion Bounds
 
 ### 9.1 Current Computational Bounds
 
-The strongest known cycle exclusion bounds (Hercher 2023, Lagarias survey) establish that
-there are no positive integer Collatz cycles with period below approximately $2^{68}$.
-These bounds are obtained by direct computation: exhaustively checking starting values and
-verifying that they do not return to themselves under the Collatz map before falling below
-the starting value.
+Two distinct types of bound apply; they address different questions.
+
+**Starting-value verification (Barina 2025).** Every positive integer up to $2^{71}$ has
+been verified to eventually reach $1$ under the Collatz map (D. Barina, "Improved
+verification limit for the convergence of the Collatz conjecture," *The Journal of
+Supercomputing* 81, 2025).  This rules out cycles whose minimum coordinate is below
+$2^{71}$, and is the threshold relevant to the AB-minimax envelope argument.
+
+**Cycle-length bound (Hercher 2023).** Every nontrivial positive integer Collatz cycle has
+at least $92$ local minima (C. Hercher, "There are no Collatz m-Cycles with $m \leq 91$,"
+*Journal of Integer Sequences* 26, 2023, Article 23.3.5; arXiv:2201.00406).  Combined with
+Barina's $2^{71}$ threshold, this implies every nontrivial cycle has $K > 1.375 \times
+10^{11}$ odd steps, hence total parity length $n > 2.18 \times 10^{11}$.
 
 A different approach — motivated by the proof structure here — would use the
 **per-row certificate framework**: for each row $(n, u)$ in the positive-denominator strip,
@@ -505,7 +515,7 @@ absence of a universal theorem, per-row certificates at large $(n, u)$ could ext
 computational no-cycle bound to arbitrary scale — at the cost of actually running the
 computation.
 
-### 9.3 The Bottlenecks for 2^70 Certification
+### 9.3 The Bottlenecks for Further Certification
 
 Three pieces are currently missing:
 
@@ -525,7 +535,7 @@ unconditional guarantee.
 
 ### 9.4 The Hybrid Strategy
 
-A practical path toward 2^70 certification combines:
+A practical path toward extending the existing bounds combines:
 
 1. **Theoretical closure for large rows** via the selector-alignment invariant and L1B
    complement proofs — targeting rows with $n \geq n_0$ for some explicit $n_0$.
@@ -535,8 +545,9 @@ A practical path toward 2^70 certification combines:
    the existing enumeration bound.
 
 The proof structure is already organized to support this hybrid: D5/L7 specifies the
-finite-front threshold $n_0$ once $\delta_*$ is fixed, and the existing enumeration bounds
-can be used to handle rows below the Hercher 2023 level.
+finite-front threshold $n_0$ once $\delta_*$ is fixed, and the existing bounds (Barina's
+$2^{71}$ starting-value verification and Hercher's $n > 2.18 \times 10^{11}$ cycle-length
+bound) cover the finite front below the asymptotic threshold.
 
 ### 9.5 What L1B Routing Must Contribute to Certification
 
