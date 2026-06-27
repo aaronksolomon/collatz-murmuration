@@ -120,6 +120,19 @@ G_A^-(w)\ge c_0.
 Equivalently, under the large-row danger hypothesis
 $G_A^-(w)\le C_{\mathrm{AB}}/n<c_0$, no such suffix can occur.
 
+The theorem-scope D3 lift is now a finite audit of the hypotheses needed to
+apply this statement:
+
+```text
+N-B >= 2
+exact internal transition indexing on the chosen adjacent step
+consistent endpoint tie policy
+no singleton or front leakage
+```
+
+Once these hypotheses are verified for the theorem-scope suffix class, the
+local lemma closes the branch directly. No additional algebra is expected.
+
 ## Proof Candidate
 
 The suffix band is the interval
@@ -312,9 +325,9 @@ definition or handled in the finite/front bucket.
    $\min_j y_j(x)\le M$, and $N-B\ge2$.
 2. Promote the low-endpoint recurrence argument into the main proof as a
    named local no-shield adjacency lemma:
-   $r_i<K\Rightarrow S_M\ge K+\gamma_0$.  The local proof is now explicit
-   below, but the theorem still has to prove that every D3 suffix entering
-   L5B satisfies its hypotheses.  The visible scalar assumptions
+   $r_i<K\Rightarrow S_M\ge K+\gamma_0$.  The local proof is explicit
+   above, but the theorem still has to verify that every D3 suffix entering
+   L5B satisfies the transition-table hypotheses.  The scalar assumptions
    $N-B\ge2$, $r_j\ge0$, $0<M<1$, and $K<(1-M)/2$ are not enough by
    themselves; the forced zero-address transition table and endpoint indexing
    are the essential hypotheses.
@@ -547,9 +560,7 @@ do not challenge the local no-shield theorem, because each has the required
 `successor_one_one` adjacent certificate and positive final-scale adjacent
 margin.
 
-Current D3 read: the local no-shield algebra is now theorem-ready as a named
-lemma, and the probe can audit the exact adjacent transition used by that
-lemma.  The remaining D3 proof debt is to show that every theorem-scope L5B
-suffix entering the upper-contact branch has $N-B\ge2$, exact internal
-transition indexing on the chosen adjacent step, and no singleton/front
-leakage.
+Current D3 read: the local no-shield algebra is theorem-ready as a named
+lemma.  The remaining D3 proof debt is only the theorem-scope hypothesis
+audit: $N-B\ge2$, exact internal indexing on the chosen adjacent step,
+consistent tie policy, and no singleton/front leakage.
