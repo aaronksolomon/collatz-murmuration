@@ -367,6 +367,8 @@ audit that subclaim.
 
 **Formal proof outline**: `docs/research/integer-admissibility-proof-outline-v4.md` §6 (L1B), §7 (L5B), §9 (L5-main/selector), §9.8 (floor-phase)
 
+**Floor-phase synthesis**: `docs/research/floor-phase-selector-work.md` — full reduction chain, proved lemmas, open gaps, proof routes, and next steps for a tnh-gen push
+
 **Prior L1B working docs**:
 - `docs/research/lemma1b-low-entry-damage-spike.md` — L1B low-entry damage structure, Case A/B
 - `docs/research/lemma1b-asymptotic-collapse-summary.md` — terminal-deficit-1 normal form

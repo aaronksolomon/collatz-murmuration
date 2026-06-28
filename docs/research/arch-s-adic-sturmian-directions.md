@@ -830,4 +830,137 @@ This suggests the central research question:
 }
 \]
 
-If yes, the AB minimax program is not only a reframe of Collatz difficulty. It identifies a specific mixed real / p-adic / Sturmian arithmetic structure that can be studied on its own.
+
+---
+
+## 10. Selector Lift Gap Framework
+
+Date: 2026-06-27  
+Status: conjectural layout / working objects
+
+The floor-phase selector work gives a contained model of the full Archimedean--2-adic--Sturmian obstruction. The useful abstraction is not candidate absence, but bounded Hensel lift.
+
+### 10.1 Core working objects
+
+For each active phase `p`, define:
+
+```math
+W_p = \text{harmful window width},
+\qquad
+h_p \simeq \lceil \log_2 W_p\rceil,
+```
+
+```math
+R_p = \text{phase AB remainder},
+\qquad
+s_p = \text{low-depth selector candidate},
+```
+
+```math
+m_p = \text{required 2-adic modulus depth},
+\qquad
+D=2^n-3^u.
+```
+
+The main invariant is the selector lift gap:
+
+```math
+\boxed{
+\Delta_p := m_p-v_2(R_p+s_pD).
+}
+```
+
+The desired obstruction is:
+
+```math
+\boxed{\Delta_p>0.}
+```
+
+Candidate existence is cheap; long Hensel lift is the obstruction.
+
+### 10.2 Model case: floor phase
+
+The floor phase `p=p^*` is the worked model. See `floor-phase-selector-work.md` for details.
+
+In that case:
+
+```math
+R_{p^*}=r,
+\qquad
+W_{p^*}=L,
+\qquad
+m_{p^*}=m=n-p^*,
+```
+
+and the low-depth candidate is:
+
+```math
+s_h=[-rD^{-1}]_{2^{h_0}},
+\qquad
+h_0=\lceil\log_2 L\rceil.
+```
+
+The floor obstruction is:
+
+```math
+\Delta_{p^*}=m-v_2(r+s_hD)>0.
+```
+
+Empirically, candidate-present cases may lift several bits, but remain far below the required depth `m`.
+
+### 10.3 Conjectural general form
+
+**AB/Sturmian Selector Lift Gap Conjecture.** For every theorem-scope row and every active AB phase `p`, every harmful selector candidate satisfies:
+
+```math
+v_2(R_p+s_pD)<m_p.
+```
+
+More strongly, the excess lift depth should be controlled by local AB / Ostrowski / Christoffel data:
+
+```math
+v_2(R_p+s_pD)-h_p
+\leq
+B(\mathcal O(p)),
+```
+
+where `\mathcal O(p)` is the local symbolic state of the AB phase. The bound should remain far below `m_p-h_p` outside a finite front.
+
+Thus the theoretical hierarchy is:
+
+```text
+AB/Sturmian symbolic state O(p)
+  -> harmful window W_p and depth h_p
+  -> phase remainder R_p and candidate s_p
+  -> lift depth v2(R_p+s_pD)
+  -> selector lift gap Delta_p
+```
+
+### 10.4 Computational object
+
+The survivor funnel should track a per-phase lift ledger:
+
+```text
+row n,u
+phase p
+Ostrowski / Christoffel state O(p)
+W_p, h_p
+R_p, s_p
+candidate_present
+v2_lift = v2(R_p+s_pD)
+valuation_excess = v2_lift - h_p
+Delta_p = m_p - v2_lift
+tau_p - W_p
+branch status
+```
+
+Priority cases are:
+
+```text
+smallest Delta_p
+largest valuation_excess
+candidate-present phases with long lift
+tight finite-front cases
+```
+
+This reframes the S-adic selector problem as a valuation-bounding problem over AB / Ostrowski states.
