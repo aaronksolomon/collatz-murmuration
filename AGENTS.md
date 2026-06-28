@@ -44,6 +44,11 @@ uv run ruff check tests tools collatz/cycles.py
 uv run ruff format tests tools collatz/cycles.py
 ```
 
+- **Do NOT run `uv run pytest` (full suite) unless the user explicitly asks.**
+  The test suite is large and slow. For a new or modified tool, run only the
+  relevant test file: `uv run pytest tests/test_probe_<name>.py -v`.
+  Full-suite runs are user-initiated only.
+
 - Do not move or rewrite notebooks until their reusable code and test cases have been inventoried.
 - Do not remove generated-looking files unless the user has approved the cleanup or the file is newly created by the agent.
 - Keep PDFs local and untracked unless the user explicitly says a specific file is safe to commit.

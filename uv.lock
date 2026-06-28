@@ -277,6 +277,7 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "anytree" },
+    { name = "gmpy2" },
     { name = "numpy" },
     { name = "pandas" },
     { name = "selenium" },
@@ -326,6 +327,7 @@ requires-dist = [
     { name = "anytree", specifier = ">=2.9" },
     { name = "bokeh", marker = "extra == 'viz'", specifier = ">=3.0" },
     { name = "flask", marker = "extra == 'viz'", specifier = ">=3.0" },
+    { name = "gmpy2", specifier = ">=2.3.0" },
     { name = "gmpy2", marker = "extra == 'math'", specifier = ">=2.1" },
     { name = "ipykernel", marker = "extra == 'notebooks'", specifier = ">=6.29" },
     { name = "ipython", marker = "extra == 'display'", specifier = ">=8.0" },

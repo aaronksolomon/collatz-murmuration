@@ -10,6 +10,7 @@ authors = [
 ]
 dependencies = [
     "anytree>=2.9",
+    "gmpy2>=2.3.0",
     "numpy>=1.26",
     "pandas>=2.0",
     "selenium>=4.45.0",

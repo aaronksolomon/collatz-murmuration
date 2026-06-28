@@ -147,6 +147,41 @@ After each move: update cross-references with the same pattern used in Phase 2
 in cross-subfolder docs), add the new subfolder path to `docs/research/README.md`
 index, and remove the "Deferred" note from the relevant subfolder `README.md`.
 
+## Priority: P0 Integer Admissibility Program (IAP) — Certificate Infrastructure
+
+Added 2026-06-26. See `docs/research/integer-admissability-program-directions.md`.
+
+- [x] Add `tools/probe_survivor_funnel.py` — survivor funnel ledger with all
+  10 funnel stages; stages 5-8 fully integrated via block-certificate probe;
+  stages 9-10 stub pending `probe_l5_adversarial_cap_residue` integration.
+- [x] Add `tools/run_survivor_funnel_sweep.py` — B/L policy sweep runner with
+  `v_log2_centered` B policy and `B_plus_offset` L policy; aggregate sweep CSV.
+- [x] Add `tests/test_probe_survivor_funnel.py` — 33 unit and regression tests.
+- [x] Launch detached screen sweeps for rows (233,147), (1024,646), (1569221,989944).
+  Sessions: funnel_233_147, funnel_1024_646, funnel_stress.
+  Logs: working_data/funnel_*_sweep.{stdout,stderr}.log
+- [x] Launch 12h stress runs (2026-06-26):
+  - funnel_233_B28: (233,147) B=28, 3 L values, est 10.5h.
+  - funnel_89_relax: (89,56) B=25, centered_gate=100, est 4.5h; exercises all 10 stages.
+  Logs: working_data/funnel_stress_233_147_B28.stderr.log
+        working_data/funnel_89_56_B25_cgate100.stderr.log
+- [x] Integrate stages 9-10 (selector cells, harmful-middle hits) via
+  `classify_selector_stages` using `transport_data_to_entrance_fast`,
+  `active_cell_interval_for_root`, `interval_rank`, and `harmful_middle_audit`.
+- [x] Replace Fraction-based profile with exact integer rho recurrence (GMP-backed Python
+  bignum). Removes PROFILE_N_LIMIT; profile now works for any n. Timing: O(n^2/64) GMP
+  word-ops (~1s at n=25K, ~30s at n=125K, ~40min at n=1.5M). gmpy2 added as dependency.
+- [x] Launch 12h large-n sweep (2026-06-27): rows (24727,15601), (125743,79335),
+  (301994,190537), (1569221,989944). Session: funnel_large_n.
+  Log: working_data/funnel_large_n_sweep.stderr.log
+  Expected: 0 records at all tested B values (B_min >> B_max for these rows),
+  but AB profile metadata (m_A estimates, cold/hot) computed for each row.
+- [ ] Cache D/ab_rho_min across (B,L) runs for same row in sweep tool (currently
+  recomputed per run; ~9× overhead for large-n sweeps).
+- [ ] Implement `tools/probe_dangerous_row_enumerator.py` — enumerate hot rows.
+- [ ] Implement `tools/probe_v_step_absorber.py` — v-step absorber theorem table.
+- [ ] Implement `tools/probe_carry_classification.py` — first-contact carry table.
+
 ## Research Priorities
 
 Active mathematical experiment sequencing lives in
