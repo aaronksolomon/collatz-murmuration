@@ -152,6 +152,30 @@ d1-d3-routing-explainer) with supporting figures.
 
 Added 2026-06-26. See `docs/research/integer-admissability-program-directions.md`.
 
+- [x] Add `tools/probe_ab_sturmian_layer.py` as the Layer 1.5 report hub for
+  AB/Sturmian foundation work, reusing row loaders and carry helpers from
+  `probe_floor_phase_selector` and `lemma_f_symbolic_automaton`.
+- [x] Implement `--report ab-sturmian-foundation` — per-row AB support,
+  support-gap convention, continued-fraction/Ostrowski descriptors, active-phase
+  summary, terminal index/context.
+- [x] Implement `--report ab-local-factor-language` — certified local
+  factor-language census by slope window and radius, deduped by factor and
+  Ostrowski class.
+- [x] Implement `--report ab-terminal-factor-exhaustion` — stabilization and
+  novelty tracking for terminal factors across increasing `max_n`.
+- [x] Implement `--report ab-active-phase-support` — phase atlas rows carrying
+  local gap context, valley rank, rotation coordinate, and window/corridor type.
+- [x] Implement `--report ab-factor-carry-interface` — join AB local/terminal
+  factors to Lemma F carry-state families and bad-edge/bad-state observations.
+- [x] Add `tests/test_probe_ab_sturmian_layer.py` covering factor enumeration,
+  terminal-class summaries, and carry-interface joins on small rows.
+- [ ] Upgrade the Lemma F symbolic frontier to accept a certified
+  AB/Sturmian-derived terminal language backend once the Layer 1.5 reports
+  stabilize.
+- [x] Write a short theorem-facing note fixing the AB support/gap convention and
+  the positive-D theorem-slope gap alphabet `\{1,2\}` interface used by the
+  carry machinery.
+
 - [x] Add `tools/probe_survivor_funnel.py` — survivor funnel ledger with all
   10 funnel stages; stages 5-8 fully integrated via block-certificate probe;
   stages 9-10 stub pending `probe_l5_adversarial_cap_residue` integration.
