@@ -78,8 +78,20 @@ tracks the active mathematical experiment queue.
 Completed theorem notes: `docs/research/ab-minimax/ab-minimax-proof.md` (AB minimax),
 `docs/research/cycle-bounds/cycle-length-bound-proof.md` (finite cycle-length bound), and
 `docs/research/ab-minimax/ab-h2-large-row-deficit-proof.md` (Hamming-2 large-row deficit).
-Active proof-sequence work lives in `docs/research/step3-closure-cocycle-proof-sequence.md`
-and `docs/research/integer-supply/integer-tree-cylinder-program.md`.
+Active IAP proof work lives in `docs/research/integer-admissibility/` — see
+`docs/research/integer-admissibility/README.md` for the folder index.
+The active floor-phase proof ledger is `docs/research/integer-admissibility/floor-phase-selector-work.md`
+and `docs/research/integer-admissibility/terminal-carry-rigidity-proof-work.md`.
+
+## Explainers
+
+`docs/explanations/` contains standalone explainer documents with supporting figures:
+
+- `docs/explanations/cycle-bound-explainer.md` — accessible explanation of the
+  cycle-bound program: AB minimax, lift-zero identity, shadow coordinates, and
+  proof roadmap (with Bokeh figures in `docs/explanations/cycle_bound_explainer/`).
+- `docs/explanations/d1-d3-routing-explainer.md` — D1/D3 routing and the
+  harmful-middle selector condition explained step by step.
 
 ## Workflow
 

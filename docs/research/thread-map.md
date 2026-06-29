@@ -154,18 +154,18 @@ AB-like high-floor / low-Green geometry
 
 Current written source:
 
-- `step3-closure-cocycle-proof-sequence.md`
-- `step3-closure-cocycle-probe-log.md`
-- `step3-low-entry-barrier-hypothesis.md`
-- `step3-integer-itinerary-ab-mismatch-spike.md`
-- `step3-centered-envelope-working-log.md`
-- `integer-admissibility-proof-outline.md`
-- `integer-admissibility-exact-lemmas.md`
-- `step4-shifted-margin-proof-attempt.md`
-- `step4-shifted-margin-falsification-spike.md`
+- `integer-admissibility/step3-closure-cocycle-proof-sequence.md`
+- `integer-admissibility/step3-closure-cocycle-probe-log.md`
+- `integer-admissibility/step3-low-entry-barrier-hypothesis.md`
+- `integer-admissibility/step3-integer-itinerary-ab-mismatch-spike.md`
+- `integer-admissibility/step3-centered-envelope-working-log.md`
+- `integer-admissibility/integer-admissibility-proof-outline.md`
+- `integer-admissibility/integer-admissibility-exact-lemmas.md`
+- `integer-admissibility/step4-shifted-margin-proof-attempt.md`
+- `integer-admissibility/step4-shifted-margin-falsification-spike.md`
 - `archive/integer-admissibility-program-status-2026-06-17.md`
-- `step3-integer-supply-summary.md`
-- `step3-algebraic-formulation-spike.md`
+- `integer-admissibility/step3-integer-supply-summary.md`
+- `integer-admissibility/step3-algebraic-formulation-spike.md`
 
 Current tool surface:
 
@@ -236,14 +236,14 @@ Immediate artifact:
   low endpoint -> residual adjusted-envelope no-gap.
   ```
 
-- use `step4-weighted-debt-barrier.md` as the current short entry point for
+- use `integer-admissibility/step4-weighted-debt-barrier.md` as the current short entry point for
   Lemma 5 / Step 4: the exact reductions lead to a one-dimensional
   threshold-forces-band-exit / bad-interval infeasibility problem, now
   sharpened to the endpoint coupled-gap barrier, exact weighted-debt identity,
   and no-indefinite-shielding proof debt;
-- use `step4-shifted-margin-proof-attempt.md` as the detailed derivation log
+- use `integer-admissibility/step4-shifted-margin-proof-attempt.md` as the detailed derivation log
   behind that shorter weighted-debt barrier note;
-- use `step4-shifted-margin-falsification-spike.md` as the active guide:
+- use `integer-admissibility/step4-shifted-margin-falsification-spike.md` as the active guide:
   try to break the strong continuum lemma algebraically, but treat the
   low-endpoint residual as the proof-facing target after the endpoint split;
 - use `tools/probe_step4_ab_phase_null.py` and
@@ -253,6 +253,97 @@ Immediate artifact:
 - keep expanded basins, lower-hull $\tau_R$, and scale transfer as diagnostics
   or fallback proof mechanisms, not as the current theorem-facing Step 4
   statement.
+
+## Integer Admissibility Program (IAP)
+
+Core question: reduce positive integer cycle admissibility to a narrow
+deterministic selector/carry obstruction with routing considerations,
+prove or falsify the obstruction in each branch, and produce publishable
+subcases and certificate infrastructure.
+
+Current framing:
+
+```text
+hot rows:  AB envelope does not force m_A < 2^71 — require new machinery
+cold rows: excluded by AB minimax + Barina
+
+L1B branch map:
+  low-floor    -> Barina (closed for n <= 114B; open for large rows)
+  large-defect -> discrepancy recurrence (open)
+  HSE Case A   -> L5B local no-shield lemma (proved locally; D3 lift open)
+  HSE Case B   -> = L5-main (confirmed; Sturmian alone insufficient)
+
+Floor-phase selector (most tractable L5-main special case):
+  H_{p^*} = empty
+  <=> T = [X+h]_M >= L  (normal form)
+  <=> top-interval avoidance for X = [N·3^{-u}]_M
+  <=> defect-Hensel non-lift: s_h < L => v2(r + s_h D) < m
+
+Terminal-carry rigidity (current proof route for floor-phase):
+  selector failure <=> eta_m^pm in [-L+1, 0]
+  <=> terminal boundary pair (kappa_J,a_J)
+  <=> boundary-lock word suffix
+  <=> actual carry agrees with forced boundary branch Z or T
+  => boundary-branch repulsion within bounded q-span
+  => Lemma F: symbolic finite-state descent forbids long agreement
+```
+
+Current written source:
+
+- `integer-admissibility/integer-admissability-program-directions.md`
+- `integer-admissibility/integer-admissibility-proof-outline-v4-frozen.md`
+- `integer-admissibility/l1b-work.md`
+- `integer-admissibility/floor-phase-selector-work.md`
+- `integer-admissibility/floor-phase-selector-work-2.md`
+- `integer-admissibility/terminal-carry-rigidity-proof-work.md`
+- `integer-admissibility/arch-s-adic-sturmian-directions.md`
+- `integer-admissibility/lemma5b-final-scale-proof.md`
+- `integer-admissibility/lemma5-cap-residue-sublemmas.md`
+- `integer-admissibility/lemma5-cap3-followon-spike.md`
+- `integer-admissibility/d1-work.md`
+- `integer-admissibility/d1-d3-pivot-and-selector-crux.md`
+- `integer-admissibility/gpt55-crux-review.md`
+- `integer-admissibility/lemma1b-low-entry-damage-spike.md`
+- `integer-admissibility/lemma1b-asymptotic-collapse-summary.md`
+
+Current tool surface:
+
+- `tools/probe_survivor_funnel.py`
+- `tools/run_survivor_funnel_sweep.py`
+- `tools/probe_floor_phase_selector.py`
+- `tools/certify_lemma_f.py`
+- `tools/lemma_f_symbolic_automaton.py`
+- `tools/extract_lemma_f_symbolic_proof.py`
+- `tools/audit_theorem_scope.py`
+- `tools/probe_l1b_v_step_certificate.py`
+- `tools/probe_l1b_hse_shield_to_cap_ledger.py`
+- `tools/probe_d1_cap_endpoint_dominance.py`
+
+Current status:
+
+- Floor-phase normal form: proved (Lemmas A–E in `terminal-carry-rigidity-proof-work.md`).
+- Defect-Hensel probe (n≤10000): zero violations; protection is universally
+  via Hensel non-lift, not LD/M gate.
+- Tight-lift survey: finite front with slack≥1 confirmed for n≤147 only;
+  large-n rows have slack in thousands.
+- AB Beatty defect path: derived as the algebraic invariant for the terminal
+  carry; target is $\eta_m^\pm \notin [-L+1,0]$.
+- Boundary-branch repulsion conjecture: empirically supported (max q-span 12);
+  automaton closure is the current proof-facing step.
+- Lemma F via symbolic finite-state descent: active target in
+  `tools/lemma_f_symbolic_automaton.py` and `tools/certify_lemma_f.py`.
+
+Immediate artifact:
+
+- advance Lemma F automaton closure: design quotient from extremal traces;
+  show no accepted AB/Sturmian path stays in the bad mismatch cylinder past
+  q-span $B_{\rm rep}$;
+- finish D3 L5B theorem lift: scope audit for theorem-scope suffix indexing,
+  endpoint tie policy, singleton leakage;
+- run survivor funnel on stress rows to empirically determine whether
+  L5-main is ever reached after all routing filters.
+
+---
 
 ## Finite-Stopping / No-Divergence Shadow Analogue
 

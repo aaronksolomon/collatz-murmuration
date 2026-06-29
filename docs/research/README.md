@@ -15,36 +15,14 @@ Topic subfolders (each has its own `README.md`):
 |---|---|
 | `ab-minimax/` | AB minimax theorem, H2 neighborhood proofs, algebraic formalization |
 | `cycle-bounds/` | Core cycle framework, integer criterion, finite cycle-length bounds |
-| `integer-supply/` | Integer supply programs, step3 closure-cocycle sequence, cylinder/tail-cap |
+| `integer-admissibility/` | IAP proof outlines, L1B/L5 work, floor-phase selector, terminal-carry rigidity, step3/step4 proof notes |
+| `integer-supply/` | Integer supply programs, cylinder/tail-cap programs, scored cross-domain dashboard |
 | `rho-cascade/` | Shifted-$\rho$ dyadic cascade, Haar recurrences, local-ladder conjecture |
 | `hercher/` | Hercher admissibility, local-minimum affine systems, Knight bridge |
 | `generalized-cycles/` | Generalized $mx+q$ cycles, $Q_{\text{odd}}$, symbolic cosets |
 | `torus-analytic/` | Torus cycle closure equation, analytic/adelic residue bridge |
 | `surveys/` | Literature surveys, broad structural comparisons, exploration notes |
 | `archive/` | Older notes retained for context |
-
-Files currently at root pending cleanup/move (intended for `integer-supply/`,
-`ab-minimax/`, or `surveys/`): `step3-integer-supply-spike.md`,
-`step3-integer-supply-summary.md`, `step3-algebraic-formulation-spike.md`,
-`step3-algebraic-literature-scan.md`,
-`step3-closure-cocycle-proof-sequence.md`,
-`step3-closure-cocycle-probe-log.md`,
-`step3-centered-envelope-working-log.md`,
-`integer-admissibility-proof-outline.md`,
-`integer-admissibility-proof-outline-v2.md`,
-`integer-admissibility-exact-lemmas.md`,
-`lemma5-crux-ledger.md`,
-`lemma5-cap-residue-sublemmas.md`,
-`lemma5-cap-residue-core-spike.md`,
-`lemma5-cap3-followon-spike.md`,
-`lemma5-global-pullback-positivity.md`,
-`lemma5-interval-residue-proof-attempt.md`,
-`lemma5-two-contact-phase-program.md`,
-`step4-weighted-debt-barrier.md`,
-`step4-shifted-margin-proof-attempt.md`,
-`step4-shifted-margin-falsification-spike.md`,
-`step3-integer-itinerary-ab-mismatch-spike.md`,
-`ab-green-floor-loss-program.md`, `theoretical-overview-map.md`.
 
 ## Cycle Program
 
@@ -126,7 +104,7 @@ Files currently at root pending cleanup/move (intended for `integer-supply/`,
   row-scaled AB-local Hamming-`2` candidate-minimum deficit.  It records the
   current large-row template envelope, the finite small-block audit boundary,
   and the Green-kernel / AB-well coordinates that make the result tractable.
-- `ab-green-floor-loss-program.md` is the standalone review-facing program note
+- `ab-minimax/ab-green-floor-loss-program.md` is the standalone review-facing program note
   for the AB Green floor-loss direction.  It gives the Collatz cycle context,
   the observed row-scaled AB floor-loss signal, the recurrence / Green-kernel
   and H2 foundations, the move beyond Hamming distance, and the main open
@@ -142,72 +120,100 @@ Files currently at root pending cleanup/move (intended for `integer-supply/`,
   implications of the observed integer-supplied AB-floor trend, including
   constant-ceiling sensitivity, exponential-floor scenarios, and the active
   long-running row-floor scans.
-- `step3-integer-supply-spike.md` is the active append-style log for the
-  integer-contact spike: falsifiable supplied-floor hypotheses, word-preserved
-  probes, and the route toward a theorem-capable Step 3 invariant.
-- `step3-closure-cocycle-proof-sequence.md` is the current theorem-facing
-  successor to the Step 3 spike.  It defines the fixed-coordinate orbit,
-  cylinder-residue orbit, carry/source cocycle, normalized closure error
-  $K_j$, and the foundational lemma sequence for low-entry near-return.
-- `step3-closure-cocycle-probe-log.md` is the append-style empirical log for
-  the closure-cocycle / entry-barrier thread.  It records falsification gates,
-  entry-barrier probes, triangular-address certificates, and sequential reads.
-- `step3-low-entry-barrier-hypothesis.md` isolates the active Lemma 2B spike:
-  low entry is not automatic for generic AB-like words, while actual cycle
-  supply now runs through the residue-lift identity and a two-sided
-  upper-scale / lift-zero theorem.
-- `step3-integer-itinerary-ab-mismatch-spike.md` isolates the current hard
-  bridge inside Step 3: proving that a long high suffix that is an integer
-  itinerary of the triangular quotient is incompatible with AB-like
-  lower-envelope geometry.
-- `integer-admissibility-proof-outline.md` is the theorem-facing lemma ledger
+- `integer-admissibility/integer-admissibility-proof-outline.md` is the theorem-facing lemma ledger
   and current entry point for the integer admissibility route.  It records the
   proof chain, provenance, evidence anchors, lemma statuses, and the
   shifted-margin / endpoint-height Step 4 target.  The current top-of-chain
   cleanup splits Lemma 1 into centered-cell coordinates versus cycle import,
   while Lemma 2 now separates exact zero-tail algebra from the asymptotically
   closed AB-minimax low-entry supply for fixed linear caps.
-- `integer-admissibility-proof-outline-v2.md` is the cleaner theorem-facing
-  successor that folds in the exact lemmas and tracks the current L1/L5
+- `integer-admissibility/integer-admissibility-proof-outline-v2.md` and
+  `integer-admissibility/integer-admissibility-proof-outline-v3.md` are
+  successive cleaner theorem-facing successors tracking the current L1/L5
   branch architecture.
-- `integer-admissibility-exact-lemmas.md` collects the stable exact algebra
+- `integer-admissibility/integer-admissibility-proof-outline-v4-frozen.md` is
+  the frozen v4 outline: current status snapshot with L1B branch map, D1/D3
+  routing, L5B local lemma, and L5-main as the remaining hard core.
+- `integer-admissibility/integer-admissibility-exact-lemmas.md` collects the stable exact algebra
   used by the proof outline as E1-E7: triangular address, zero-tail itinerary,
   suffix residue, affine suffix, global shadow with the integer-cycle lift
   corollary, pullback fence, and witness-damage lemmas.
-- `lemma5-crux-ledger.md` is the standalone external-review snapshot of the
+- `integer-admissibility/integer-admissability-program-directions.md` is the
+  IAP program directions document (2026-06-26): reframes the program around
+  publishable subcases, hot/cold row distinction, certificate levels, survivor
+  funnel, and near-term proof tracks (floor-phase, v-step absorber, L5B lift,
+  rho-local ladder).
+- `integer-admissibility/l1b-work.md` is the L1B branch working note: branch
+  map, large-defect complement, HSE Case A/B status, terminal-deficit-1
+  certificate data, v-step absorber, floor-phase reduction.
+- `integer-admissibility/floor-phase-selector-work.md` is the floor-phase
+  selector proof ledger: normal form, top-interval reformulation, Beatty
+  formula (corrected), Christoffel recursion, D<M criterion, Hensel
+  one-candidate reduction, backward deficit ray, discrete-log forbidden set,
+  sweep results (n≤10000, defect-Hensel probe, tight-lift survey §§1–19).
+- `integer-admissibility/floor-phase-selector-work-2.md` is the floor-phase
+  selector defect-Hensel implementation and aggregate results for n≤10000.
+- `integer-admissibility/terminal-carry-rigidity-proof-work.md` is the
+  terminal-carry rigidity proof ledger (§§0–18+): Lemmas A–F, boundary-lock
+  reformulation, boundary-branch repulsion conjecture, difference cocycles,
+  automaton closure formulation, symbolic descent, Lemma F via symbolic
+  finite-state descent.
+- `integer-admissibility/terminal-boundary-proof-draft.md` — boundary-proof
+  draft stub.
+- `integer-admissibility/d1-work.md` and `integer-admissibility/d1-d3-pivot-and-selector-crux.md`
+  record the D1 transport-collapse proof and the D1/D3 selector-crux pivot.
+- `integer-admissibility/d3-bridge-harmful-middle.md` records the D3 bridge to
+  the harmful-middle condition.
+- `integer-admissibility/l5-selector-separation-equivalence.md` and
+  `integer-admissibility/l5_main_ab_rigidity_agent_memo.md` record the L5
+  selector separation equivalence and the AB-rigidity agent memo.
+- `integer-admissibility/lemma5-crux-ledger.md` is the standalone external-review snapshot of the
   current L5 hard-band crux: one-cone alignment, side routes, and evidence.
-- `lemma5-cap-residue-sublemmas.md` splits the current leading L5-main
+- `integer-admissibility/lemma5-cap-residue-sublemmas.md` splits the current leading L5-main
   cap-residue route into three proof debts: legal fiber normalization, cap
   endpoint dominance, and dyadic cap-residue gap.
-- `lemma5-cap-residue-core-spike.md` is the live blackboard note for the hard
+- `integer-admissibility/lemma5-cap-residue-core-spike.md` is the live blackboard note for the hard
   dyadic phase comparison, including the exact cap phase numerator,
   high-block formula, and root-pullback order target.
-- `lemma5-cap3-followon-spike.md` is the active follow-on launchpad for
+- `integer-admissibility/lemma5-cap3-followon-spike.md` is the active follow-on launchpad for
   Cap-3: current status, named lemma extraction, endpoint-scope sign selector,
   and next falsifiable probes.
-- `lemma5b-final-scale-proof.md` promotes the Step 4/L5B upper-contact
+- `integer-admissibility/lemma5b-final-scale-proof.md` promotes the Step 4/L5B upper-contact
   endpoint no-shield argument into theorem-facing proof form, with explicit
   final-scale constants and the current Cap-3 bridge target.
-- `lemma5-global-pullback-positivity.md` is the focused working note for
+- `integer-admissibility/lemma5-global-pullback-positivity.md` is the focused working note for
   proving $\Theta_{\mathrm{all}}(f,C/n)>0$ in the exact low-entry lift-zero
   branch.
-- `lemma5-two-contact-phase-program.md` extracts the independent review's
+- `integer-admissibility/lemma5-two-contact-phase-program.md` extracts the independent review's
   most promising route: generate two active contacts, eliminate the singleton
   suffix phase, and test the resulting $\Xi_{i,j}$ obstruction.
-- `step4-shifted-margin-proof-attempt.md` derives the direct contrapositive
+- `integer-admissibility/step3-integer-supply-spike.md` is the active append-style log for the
+  integer-contact spike: falsifiable supplied-floor hypotheses, word-preserved
+  probes, and the route toward a theorem-capable Step 3 invariant.
+- `integer-admissibility/step3-closure-cocycle-proof-sequence.md` is the current theorem-facing
+  successor to the Step 3 spike.  It defines the fixed-coordinate orbit,
+  cylinder-residue orbit, carry/source cocycle, normalized closure error
+  $K_j$, and the foundational lemma sequence for low-entry near-return.
+- `integer-admissibility/step3-closure-cocycle-probe-log.md` is the append-style empirical log for
+  the closure-cocycle / entry-barrier thread.  It records falsification gates,
+  entry-barrier probes, triangular-address certificates, and sequential reads.
+- `integer-admissibility/step3-low-entry-barrier-hypothesis.md` isolates the active Lemma 2B spike:
+  low entry is not automatic for generic AB-like words, while actual cycle
+  supply now runs through the residue-lift identity and a two-sided
+  upper-scale / lift-zero theorem.
+- `integer-admissibility/step3-integer-itinerary-ab-mismatch-spike.md` isolates the current hard
+  bridge inside Step 3: proving that a long high suffix that is an integer
+  itinerary of the triangular quotient is incompatible with AB-like
+  lower-envelope geometry.
+- `integer-admissibility/step4-shifted-margin-proof-attempt.md` derives the direct contrapositive
   form of Lemma 5 from the exact zero-address and quotient-rigidity inputs,
   and reduces the missing algebra to active-suffix bad-interval separation.
-  The current hard target is ordered mismatch amplification for the endpoint
-  coupled-gap barrier, with one-witness ceiling-field margins in
-  `tools/probe_step4_ceiling_fields.py` and endpoint mismatch-pressure
-  diagnostics in
-  `tools/probe_step4_mismatch_pressure.py`.
-- `step4-shifted-margin-falsification-spike.md` formulates the algebraic
+- `integer-admissibility/step4-shifted-margin-falsification-spike.md` formulates the algebraic
   hypothesis layers behind Lemma 5 and prioritizes falsification attempts:
   stress the strong continuum shifted margin, but use the endpoint-height split
   as the current proof-facing reduction, with a residual low-endpoint
   no-gap debt.
-- `step3-centered-envelope-working-log.md` is the fresh append-style log for the
+- `integer-admissibility/step3-centered-envelope-working-log.md` is the fresh append-style log for the
   current Step 3.2 centered-envelope phase.  It tracks the proof and probe
   work around $X_{B+t}=P_tX_B+H_t$, direct centered damage
   $G_A^-(w)\gg1/n$, the high-AB-ridge / low-word-height diagnostics, the
@@ -216,6 +222,13 @@ Files currently at root pending cleanup/move (intended for `integer-supply/`,
 - `archive/integer-admissibility-program-status-2026-06-17.md` is the archived
   dated status snapshot from before the shifted-margin simplification.  Keep it
   for historical orientation, not as the current proof target.
+- `integer-admissibility/arch-s-adic-sturmian-directions.md` records the
+  S-adic / Sturmian / 2-adic research directions for the bounded-excursion and
+  terminal-carry problems, including Ostrowski/Christoffel literature pointers.
+- `integer-admissibility/hard-band-trajectory-scale-experiments.md` records the
+  hard-band trajectory scale experiments supporting the scale/cap obstruction.
+- `integer-admissibility/gpt55-crux-review.md` is the GPT-5.5 crux review for
+  the L1B/L5 interface as of 2026-06.
 - `torus-analytic/analytic-residue-bridge.md` records the first analytic / adelic detour for
   the cyclic numerator residue problem and narrows it to primewise residue
   distribution on structured high-floor word families.

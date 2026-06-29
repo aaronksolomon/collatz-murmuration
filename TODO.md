@@ -122,30 +122,31 @@ Audit and initial reorganization completed 2026-06-16.
 - [x] Mark completed/parked items in `priorities.md` P2/P3 sections.
 - [x] Align `theoretical-overview-map.md` "Current Practical Program" with `priorities.md`.
 
-### Phase 2 — Subfolder reorganization (mostly complete)
+### Phase 2 — Subfolder reorganization (complete 2026-06-28)
 
-Topic subfolders created under `docs/research/`, each with a `README.md`:
-`ab-minimax/`, `cycle-bounds/`, `integer-supply/`, `rho-cascade/`, `hercher/`,
-`generalized-cycles/`, `torus-analytic/`, `surveys/`. Navigation files
-(`README.md`, `thread-map.md`, `priorities.md`) stay at root. All clean docs
-moved; cross-references updated.
+Topic subfolders under `docs/research/`, each with a `README.md`:
+`ab-minimax/`, `cycle-bounds/`, `integer-admissibility/`, `integer-supply/`,
+`rho-cascade/`, `hercher/`, `generalized-cycles/`, `torus-analytic/`,
+`surveys/`, `archive/`. Navigation files
+(`README.md`, `thread-map.md`, `priorities.md`, `theoretical-overview-map.md`)
+stay at root. All IAP proof docs moved to `integer-admissibility/`;
+`ab-green-floor-loss-program.md` moved to `ab-minimax/`; cross-references
+updated.
 
-**Remaining deferred moves** — the following files are at `docs/research/` root
-because they were dirty or untracked at reorganization time.  Move them to
-their target folders (listed) once committed/clean:
+Explainer documents moved to `docs/explanations/` (cycle-bound-explainer,
+d1-d3-routing-explainer) with supporting figures.
 
-- [ ] `step3-integer-supply-spike.md` → `integer-supply/`
-- [ ] `step3-closure-cocycle-proof-sequence.md` → `integer-supply/`
-- [ ] `step3-algebraic-formulation-spike.md` → `integer-supply/`
-- [ ] `step3-algebraic-literature-scan.md` → `integer-supply/`
-- [ ] `step3-integer-supply-summary.md` → `integer-supply/`
-- [ ] `ab-green-floor-loss-program.md` → `ab-minimax/`
-- [ ] `theoretical-overview-map.md` → `surveys/`
-
-After each move: update cross-references with the same pattern used in Phase 2
-(bare `filename.md` → `subfolder/filename.md` in nav files; `../subfolder/filename.md`
-in cross-subfolder docs), add the new subfolder path to `docs/research/README.md`
-index, and remove the "Deferred" note from the relevant subfolder `README.md`.
+- [x] `step3-*` files → `integer-admissibility/`
+- [x] `step4-*` files → `integer-admissibility/`
+- [x] `lemma5-*` and `lemma1b-*` files → `integer-admissibility/`
+- [x] `integer-admissibility-proof-outline*.md` → `integer-admissibility/`
+- [x] `integer-admissibility-exact-lemmas.md` → `integer-admissibility/`
+- [x] `l1b-work.md`, `floor-phase-selector-work*.md`, `terminal-carry-rigidity-proof-work.md` → `integer-admissibility/`
+- [x] `d1-work.md`, `d3-bridge-harmful-middle.md`, `d1-d3-pivot-and-selector-crux.md` → `integer-admissibility/`
+- [x] `l5-selector-separation-equivalence.md`, `l5_main_ab_rigidity_agent_memo.md` → `integer-admissibility/`
+- [x] `gpt55-crux-review.md`, `hard-band-trajectory-scale-experiments.md`, `arch-s-adic-sturmian-directions.md` → `integer-admissibility/`
+- [x] `ab-green-floor-loss-program.md` → `ab-minimax/`
+- [x] `cycle-bound-explainer.md` and `d1-d3-routing-explainer.md` → `docs/explanations/`
 
 ## Priority: P0 Integer Admissibility Program (IAP) — Certificate Infrastructure
 

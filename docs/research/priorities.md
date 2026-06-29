@@ -8,12 +8,31 @@ Use this list for mathematical experiment sequencing. When a thread produces
 stable formulas, helper code, or regression examples, port those artifacts back
 into package modules, tests, or focused research notes.
 
-## Current L1B / L5 Probe Order (2026-06-26)
+## Current IAP / L1B / L5 Probe Order (2026-06-28)
 
 The current proof-outline v4 bottleneck is the L1B-to-L5 interface: complement
 branch closure, D3/L5B theorem lift, and the L5-main selector separation
-problem.  Treat `docs/research/l1b-work.md` as a working handoff note, not as a
-closed proof.  The immediate research/probe order is:
+problem.  All IAP proof documents are now organized under
+`docs/research/integer-admissibility/`.  Treat
+`docs/research/integer-admissibility/l1b-work.md` as the working L1B handoff
+note and `docs/research/integer-admissibility/floor-phase-selector-work.md` /
+`docs/research/integer-admissibility/terminal-carry-rigidity-proof-work.md` as
+the floor-phase proof ledgers.
+
+**Floor-phase selector status (2026-06-28):** The normal form, top-interval
+reformulation, Beatty formula (corrected, $X$ is odd), Christoffel recursion,
+$D<M$ criterion, Hensel one-candidate reduction, backward deficit ray, and
+discrete-log forbidden set are all proved (Lemmas A–E in the terminal-carry
+ledger).  Sweep n≤10000 shows zero violations; protection is universally via
+Hensel non-lift with slack ≥ 1 for all n > 147.  The tight-lift finite front
+(slack = 1 at $(131,82)$, $(139,87)$, $(147,92)$) is certifiable directly.
+The AB Beatty defect path $\eta_k = [-N3^{-u}-h]_{2^k}$ is the algebraic
+object; the target is $\eta_m^\pm \notin [-L+1,0]$ via boundary-branch
+repulsion within bounded q-span.  Boundary-branch repulsion is empirically
+supported (max observed q-span = 12); the automaton closure step (Lemma F via
+symbolic finite-state descent) is the remaining proof target.
+
+The immediate research/probe order is:
 
 1. **D3/L5B theorem lift audit.**  Verify theorem-scope hypotheses for the
    local L5B no-shield lemma: suffix length $N-B\ge2$, exact internal indexing,
@@ -120,7 +139,7 @@ candidate-minimum/profile-slack envelope plus a finite-minimum/integrality
 cutoff; triangular residue and cylinders are supporting supply strata.
 
 Step 3 closure-cocycle update: the integer-contact thread has a sharper
-proof-sequence successor in `step3-closure-cocycle-proof-sequence.md`.  The
+proof-sequence successor in `integer-admissibility/step3-closure-cocycle-proof-sequence.md`.  The
 central variables are now the fixed-coordinate orbit $X_j(w)$, the
 cylinder-residue orbit $R_j(w)$, the carry/source cocycle $\kappa_j$, and the
 normalized base-lift closure error $K_j(w)$.  For this thread, prioritize the
@@ -217,10 +236,10 @@ suffix.  Use `tools/probe_high_suffix_escape.py` to track suffix slack and
 global slack separately.
 
 Latest L5 cap-residue update: the leading L5-main route is now the
-cap-residue exclusion split in `lemma5-cap-residue-sublemmas.md`.  The three
+cap-residue exclusion split in `integer-admissibility/lemma5-cap-residue-sublemmas.md`.  The three
 debts are legal fiber normalization, cap endpoint dominance, and the dyadic
 cap-residue gap.  The live hard-core spike is
-`lemma5-cap3-followon-spike.md`, with `lemma5-cap-residue-core-spike.md` now
+`integer-admissibility/lemma5-cap3-followon-spike.md`, with `integer-admissibility/lemma5-cap-residue-core-spike.md` now
 serving as the long source ledger.  The local Cap-3 floor/P-bucket algebra is
 now reduced to the harmful-middle selector
 
@@ -231,7 +250,7 @@ Q_b in H_p
 
 The equivalent contact-residue form is
 $(R_p+d_p\mathbb Z)\cap[C_p,F_p]\ne\emptyset$.  This makes
-`lemma5b-final-scale-proof.md` part of the active Cap-3 bridge, not only a
+`integer-admissibility/lemma5b-final-scale-proof.md` part of the active Cap-3 bridge, not only a
 Step 4 side branch.  The old right-side sign branch $q_p(Q_b)>m_A$ remains a
 useful sufficient pattern in data, but it is no longer the sharp theorem
 target.
@@ -244,7 +263,7 @@ Immediate L5 experiment ranking:
 
 1. Prove the bridge from a theorem-scope $Q_b\in H_p$ hit to the L5B
    upper-contact suffix class, centered damage, or a finite exception.
-2. Polish `lemma5b-final-scale-proof.md`: suffix-class hypotheses, indexing,
+2. Polish `integer-admissibility/lemma5b-final-scale-proof.md`: suffix-class hypotheses, indexing,
    strictness, constants, finite-front handling, and especially the endpoint
    no-shield invariant $r_i<K\Rightarrow S_M>K$.  Treat the stronger budget as
    a diagnostic unless extra endpoint-position hypotheses are available.
@@ -320,12 +339,39 @@ supply and `Q_{\text{odd}}` fiber pictures.
 
 Current working order:
 
-1. **Step 3 integer-itinerary / AB-mismatch bridge.**  Work from
-   `step3-closure-cocycle-proof-sequence.md`,
-   `step3-closure-cocycle-probe-log.md`, and
-   `step3-integer-itinerary-ab-mismatch-spike.md`, with new append work in
-   `step3-centered-envelope-working-log.md` and the theorem-facing ledger in
-   `integer-admissibility-proof-outline.md`.  The immediate target is the
+1. **IAP floor-phase and terminal-carry closure.**  The floor-phase selector
+   theorem is now the most tractable L5-main special case, with all surrounding
+   lemmas proved and the target reduced to a single statement:
+   $\eta_m^\pm \notin [-L+1,0]$ via boundary-branch repulsion within bounded
+   q-span.  Use `integer-admissibility/floor-phase-selector-work.md` for the
+   proof ledger, `integer-admissibility/terminal-carry-rigidity-proof-work.md`
+   for Lemmas A–F and the automaton closure target.  The active tool is
+   `tools/certify_lemma_f.py` and `tools/lemma_f_symbolic_automaton.py`; the
+   next target is designing the quotient from extremal traces and showing no
+   accepted AB/Sturmian path stays in the bad mismatch cylinder past q-span
+   $B_{\rm rep} \le 12$.
+2. **D3 L5B theorem lift.**  Scope audit for the local no-shield lemma:
+   every theorem-scope L5B suffix must have $N-B \geq 2$, exact internal
+   indexing, consistent endpoint tie policy, no singleton or front leakage.
+   Local algebra is theorem-ready; remaining debt is scope alignment.
+   See `integer-admissibility/l1b-work.md` §1.4 and `tools/audit_theorem_scope.py`.
+3. **Survivor funnel on stress rows.**  Run `tools/probe_survivor_funnel.py`
+   on near-convergent rows to determine whether L5-main is ever reached
+   after all routing filters (low-entry → floor gate → stability gate →
+   HSE → terminal-deficit-1 → no absorber → no ridge → harmful-middle →
+   selector failure).
+4. **Adversarial bounded-excursion DP.**  See
+   `integer-admissibility/l1b-work.md` §4.  For each row and each start $s$,
+   compute $\min_w \max_{j\leq v}(Y_{s+j}-Y_s)$ under singleton constraints.
+   Reveals which invariant (fixed weight, bounded run, prefix surplus,
+   predecessor feasibility, $q_B < 2^{2B}$) is sufficient to exclude the
+   all-ones obstruction.
+5. **Step 3 integer-itinerary / AB-mismatch bridge.**  Work from
+   `integer-admissibility/step3-closure-cocycle-proof-sequence.md`,
+   `integer-admissibility/step3-closure-cocycle-probe-log.md`, and
+   `integer-admissibility/step3-integer-itinerary-ab-mismatch-spike.md`, with new append work in
+   `integer-admissibility/step3-centered-envelope-working-log.md` and the theorem-facing ledger in
+   `integer-admissibility/integer-admissibility-proof-outline.md`.  The immediate target is the
    global pullback barrier:
 
    ```math
@@ -339,47 +385,13 @@ Current working order:
    \inf_{X\in I_s(f,M)}\mu_s(X;f)\ge\eta.
    ```
 
-   After the endpoint-height split, the proof-facing subtarget is the residual
-   low-endpoint no-gap case.  The old word-near-trough / high-AB-ridge witness,
-   expanded-basin constants, and scale transfer remain diagnostics and fallback
-   proof mechanisms.
-2. **Tail/cap certification with integer-supply strata.**  Keep
+6. **Tail/cap certification with integer-supply strata.**  Keep
    `integer-supply/integer-tree-cylinder-program.md` as the active theorem candidate, but do
    not treat named cylinders as the main symbolic mechanism.  The immediate
    target is a certified scale/cap optimizer for high-floor / low-loss fixed-row
-   words, maximizing candidate minimum and profile slack.  The exact small-row
-   baseline is now `tools/probe_scale_cap_exact_frontier.py`; use its
-   row-relative top-floor cohorts as calibration for the branch-and-bound
-   version.  The AB witness audit now shows exact high-floor Pareto witnesses
-   staying in small weighted AB neighborhoods, so begin with a weighted
-   AB-local optimizer before broadening to full-row search.  The streaming
-   local optimizer in `tools/probe_scale_cap_ab_local_optimizer.py` now reaches
-   moderate weighted balls beyond exact enumeration.  Next, sharpen it into a
-   certificate/pruning layer: prove or falsify that AB-weighted move cost plus
-   run-profile state controls the high-floor candidate-minimum edge, while
-   lower-floor slack improvements remain a separate regime.  The first
-   move/run certificate probe, `tools/probe_scale_cap_ab_move_certificate.py`,
-   supports the sharper target: high-floor candidate-minimum winners are AB,
-   the best non-AB competitor is consistently a Hamming-`2`
-   `dm=-1, d1=+1, d0=+1` class, and strict high-floor slack winners usually
-   preserve coarse run extrema.  The falsifiable version in
-   `tools/probe_scale_cap_ab_deficit_claim.py` falsifies the fixed `0.04` bit
-   margin at row $(32,20)$ while preserving the qualitative structure: AB
-   still wins candidate-minimum in the checked high-floor cohorts, and the
-   nearest non-AB competitor is the same Hamming-`2`
-   `dm=-1, d1=+1, d0=+1` class.  Next, derive an analytic local-move deficit
-   inequality for that competitor class, but state it as positive or
-   row-scaled rather than as a fixed absolute `0.04` bit margin.  The focused
-   Hamming-`2` scaling probe,
-   `tools/probe_scale_cap_ab_h2_deficit_scaling.py`, now reports `lead*n`,
-   `lead*u`, and `lead*m`; early rows $(27,17)$, $(32,20)$, and $(80,50)$
-   point toward a $1/n$-scale deficit with the same merge/split signature.
-   The concise proof-facing H2 artifact is now
-   `docs/research/ab-h2-large-row-deficit-proof.md`: the analytic large-row
-   envelope is organized by the two-impulse Green factorization, zero-slack
-   product monotonicity, positive-slack tail templates, and an explicit
-   template-cover audit with no near-edge uncovered cases in the checked rows.
-   Then pair the resulting envelope with finite minimum/integrality checks.
+   words, maximizing candidate minimum and profile slack.  The concise
+   proof-facing H2 artifact is `docs/research/ab-minimax/ab-h2-large-row-deficit-proof.md`.
+   Pair the resulting envelope with finite minimum/integrality checks.
    Use triangular residue counters and Haar-root-visible cylinders to test
    whether actual integer supply reaches the certified dangerous strata.
 3. **Shifted-$\rho$ dyadic recurrence / Haar cascade.**  Formalize the exact

@@ -328,44 +328,56 @@ improves an existing search.
 ## Current Practical Program
 
 The active working order is maintained in `priorities.md`; the summary below
-reflects the current ranking as of 2026-06-16.
+reflects the current ranking as of 2026-06-28.  All IAP proof documents now
+live under `docs/research/integer-admissibility/`.
 
-1. **Tail/cap certification with integer-supply strata.**  Use
-   `integer-tree-cylinder-program.md` as the active theorem candidate.  The
+1. **IAP floor-phase and terminal-carry closure.**  The floor-phase selector
+   theorem ($H_{p^*}=\varnothing$) is the most tractable L5-main special case
+   and the current top-priority proof target.  All surrounding lemmas are
+   proved; the remaining hard step is showing that the AB Beatty defect path
+   $\eta_m^\pm$ cannot enter the signed harmful window, via boundary-branch
+   repulsion within bounded q-span (Lemma F via symbolic finite-state descent).
+   Working ledger: `integer-admissibility/floor-phase-selector-work.md`,
+   `integer-admissibility/terminal-carry-rigidity-proof-work.md`.
+2. **D3/L5B theorem lift.**  Local no-shield lemma is proved; remaining debt
+   is a scope audit (theorem-scope suffix $N-B\ge2$, exact indexing, no
+   singleton leakage).  See `integer-admissibility/l1b-work.md` §1.4.
+3. **Tail/cap certification with integer-supply strata.**  Use
+   `integer-supply/integer-tree-cylinder-program.md` as the active theorem candidate.  The
    immediate target is a certified scale/cap optimizer for high-floor /
    low-loss fixed-row words.  Pair the resulting envelope with finite
-   minimum/integrality checks.  Use triangular residue counters and
-   Haar-root-visible cylinders as supply-side strata.
-2. **Shifted-$\rho$ dyadic recurrence / Haar cascade.**  Formalize the exact
+   minimum/integrality checks.  See `ab-minimax/ab-h2-large-row-deficit-proof.md`.
+4. **Shifted-$\rho$ dyadic recurrence / Haar cascade.**  Formalize the exact
    affine recursion, martingale normalization, Haar/Walsh scale recurrences,
    and fixed-row moment dynamic programs.  The characteristic-function-to-
    modular-density bridge ($\Pr(D\mid\rho)$ via $\hat\mu$) is an active
    sub-direction; CF probe results are negative so far except the AP-singleton
    exact formula.
-3. **Step 3 closure-cocycle proof sequence.**  The integer-contact thread has
-   a sharper proof-sequence successor in `step3-closure-cocycle-proof-sequence.md`.
+5. **Step 3 closure-cocycle proof sequence.**  The integer-contact thread has
+   a sharper proof-sequence successor in
+   `integer-admissibility/step3-closure-cocycle-proof-sequence.md`.
    Prioritize the foundational lemma sequence and AB-perturbation barrier
    before returning to broad data scans.
-4. **Torus cycle closure equation.**  Promote from visualization track to
+6. **Torus cycle closure equation.**  Promote from visualization track to
    concrete analytic thread.  Add $\Xi$, $R$, and torus address $\theta(b)$
    columns to the cross-domain dashboard; run Experiments 1–3 in
-   `torus-cycle-closure-equation.md`.
-5. **Negative integer-admissibility overlay.**  Frame Hercher / Knight /
+   `torus-analytic/torus-cycle-closure-equation.md`.
+7. **Negative integer-admissibility overlay.**  Frame Hercher / Knight /
    divisibility probes as evidence that word shape does not strongly condition
    $D\mid\rho$.  A useful future target is a negative/equidistribution theorem
    for $\rho\bmod D$ over structured word classes.
-6. **Integer-supply cross-domain dashboard.**  Maintain the scored
-   forward-terminal dashboard in `integer-supply-cross-domain-program.md`;
+8. **Integer-supply cross-domain dashboard.**  Maintain the scored
+   forward-terminal dashboard in `integer-supply/integer-supply-cross-domain-program.md`;
    use it in service of the cylinder program.
-7. **Block-level residual and cycle-condition sharpening.**  Parked unless
+9. **Block-level residual and cycle-condition sharpening.**  Parked unless
    driven by a concrete metric or negative theorem.
-8. **Symbolic power cosets as algebraic support.**  Supporting and
-   formula-driven; feed the Hercher-$\rho$ bridge rather than a separate
-   cleanup sink.
-9. **Generalized `mx+d` extensions.**  Active structure-mining and legitimate
-   generalized-Collatz project.  Use `generalized-cycle-row-guided-hits.md`
-   and related tools.
-10. **Direct $Q_{\text{odd}}$ boundedness.**  Parked as a negative/clarifying
+10. **Symbolic power cosets as algebraic support.**  Supporting and
+    formula-driven; feed the Hercher-$\rho$ bridge rather than a separate
+    cleanup sink.
+11. **Generalized `mx+d` extensions.**  Active structure-mining and legitimate
+    generalized-Collatz project.  Use `generalized-cycles/generalized-cycle-row-guided-hits.md`
+    and related tools.
+12. **Direct $Q_{\text{odd}}$ boundedness.**  Parked as a negative/clarifying
     result.  Reuse fixed-fiber recurrences and denominator facts as background
     only.
 

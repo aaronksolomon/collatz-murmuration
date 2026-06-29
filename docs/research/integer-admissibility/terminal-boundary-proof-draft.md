@@ -587,13 +587,26 @@ and compute
 If `kappa_J<=2^{d_0}-2`, then
 
 ```math
-2^m-\eta_m
-\ge
-2^{q_J}-a_J
-\ge 1.
+2^{d_0}-\kappa_J\ge 2.
 ```
 
-More importantly, the top window of width `L-1` can only be reached outside the finite front when the high carry is maximal. Indeed, if `kappa_J<=2^{d_0}-2`, then the nearest possible top distance is at least a full lower block scale, and the non-front condition rules out top-window alignment. Hence top danger requires
+Since `0<=a_J<2^{q_J}`, this gives the sharp lower-block estimate
+
+```math
+2^m-\eta_m
+=2^{q_J}(2^{d_0}-\kappa_J)-a_J
+\ge
+2\cdot2^{q_J}-(2^{q_J}-1)
+=2^{q_J}+1.
+```
+
+By the non-front hypothesis `2^{q_J}>L-1`, we have
+
+```math
+2^m-\eta_m>L-1.
+```
+
+Thus no nonmaximal high carry can enter the top window. Hence top danger requires
 
 ```math
 \kappa_J=2^{d_0}-1.
@@ -615,7 +628,7 @@ c_J\le L-1.
 
 Combining the zero and top branches proves the equivalence. ∎
 
-**Proof-note.** In the final paper version, keep the lower-block scale estimate explicit. The proof should avoid the ambiguous statement that `2^m-eta_m>=1` alone excludes the top window; what is needed is that a nonmaximal high carry leaves at least one full lower block of distance before the top boundary, and this exceeds `L-1` in the non-front regime.
+
 
 ## 8. Lemma E — Lower-Residue and Top-Complement Transitions
 
@@ -851,9 +864,19 @@ These congruences define the full-bad mismatch cylinder. Thus any selector failu
 
 ## 11. Lemma F — Symbolic Finite-State Descent Certificate
 
-The final rigidity step is finite-state.
+The final rigidity step is a finite symbolic descent argument over the certified terminal language.
 
-Define the certificate state quotient
+The current theorem-facing certificate language is:
+
+```text
+terminal_language_mode = beatty-observed-factors
+```
+
+The `all-gap-words` stress run also passed on the observed symbolic node set, but it did not synthesize a genuinely complete abstract `{1,2}` state space outside the observed envelope. Therefore the present theorem should cite the certified `beatty-observed-factors` symbolic descent result, not an unrestricted all-gap theorem.
+
+### 11.1 Symbolic state quotient
+
+Define the symbolic state quotient
 
 ```text
 branch_type | s_clip | g_to_next | active_flag | beta_mod_12 | Delta_mod_12.
@@ -862,43 +885,88 @@ branch_type | s_clip | g_to_next | active_flag | beta_mod_12 | Delta_mod_12.
 Here:
 
 - `branch_type` is `zero` or `top`;
-- `s_clip` is the terminal q-span clipped at the certificate precision;
-- `g_to_next` is the next Beatty gap, either `1` or `2`;
-- `active_flag` records whether the top-complement scale is active for the `L` window;
-- `beta_mod_12` is the inverse-power phase modulo `2^12`;
-- `Delta_mod_12` is the forced-branch mismatch modulo `2^12`.
+- `s_clip=min(q_J-q_i,12)`;
+- `g_to_next=q_{i+1}-q_i in {1,2}`;
+- `active_flag` records whether the scale is active for the top-complement window;
+- `beta_mod_12 = beta_i mod 2^12`;
+- `Delta_mod_12` is `Delta_i^(0) mod 2^12` on the zero branch and `Delta_i^(-1) mod 2^12` on the top branch.
 
-**Lemma F.** In the positive-defect terminal carry automaton over the certified terminal language `beatty-observed-factors`, the full-bad subgraph in the quotient
+Let `S` be the finite set of symbolic states produced by the certified generator over the terminal language `beatty-observed-factors`. Let `E` be the certificate-valid symbolic transition relation.
 
-```text
-branch_type | s_clip | g_to_next | active_flag | beta_mod_12 | Delta_mod_12
+A symbolic transition is certificate-valid only when it is compatible with the exact beta and mismatch recurrences modulo `2^12`, with the recorded gap/active update, and with the certified terminal language.
+
+The relevant exact recurrences are:
+
+```math
+\beta_{i+1}\equiv3^{-1}\beta_i\pmod{2^{12}},
 ```
 
-admits a rank function that strictly decreases along every full-bad edge. Therefore no realizable full-bad path persists beyond q-span `12`; in the extracted certificate, the maximal bad q-span is `4`.
-
-**Certificate proof.** The machine-checkable certificate lists:
-
-```text
-nodes
-edges
-bad_nodes
-bad_edges
-rank_function
-checks
+```math
+\Delta_i^{(0)}
+\equiv
+b_i+2^{g_{i+1}}\Delta_{i+1}^{(0)}
+\pmod{2^{12}},
 ```
 
-The recorded checks are:
+and
 
-```text
-all_edges_transition_valid = true
-all_bad_edges_rank_decrease = true
-bad_scc_count_zero = true
-bad_cycle_count_zero = true
-max_rank_le_certificate_bound = true
-certificate_pass = true
+```math
+\Delta_i^{(-1)}
+\equiv
+(b_i-(2^{g_{i+1}}-1))
++2^{g_{i+1}}\Delta_{i+1}^{(-1)}
+\pmod{2^{12}}.
 ```
 
-The relevant summary is:
+### 11.2 Bad states and bad edges
+
+A zero-branch state is full-bad when the projected mismatch satisfies
+
+```math
+\Delta_{12}^{(0)}\equiv0\pmod{2^{s_{clip}}}.
+```
+
+A top-branch state is full-bad when
+
+```math
+\Delta_{12}^{(-1)}\equiv0\pmod{2^{s_{clip}}}.
+```
+
+Let `S_bad` be the set of full-bad symbolic states, and let `E_bad` be the subset of certificate-valid edges that remain inside `S_bad` and extend full-bad persistence.
+
+The extracted proof certificate records that clipped-only persistence is not counted as full-bad persistence. This distinction is essential because earlier quotient diagnostics showed very long clipped persistence on the zero branch that was not genuine full-span boundary lock.
+
+### 11.3 Projection lemma
+
+Every exact positive-D AB terminal carry path in the certified theorem scope projects to a path in `(S,E)`.
+
+Indeed, the exact path carries the data
+
+```math
+(branch, q_J-q_i, g_{i+1}, active_i, \beta_i, \Delta_i)
+```
+
+at every terminal support index. Reducing `beta_i` and `Delta_i` modulo `2^12` and clipping `q_J-q_i` at `12` gives a symbolic state. Lemma C and the difference cocycles in Section 10 show that every exact step satisfies the symbolic transition congruences above. The theorem-scope audit records that the gap alphabet, terminal index, active flag, and identity checks all pass, so the projected exact path uses only certificate-valid symbolic edges.
+
+Thus any exact full-bad terminal carry path would project to a symbolic full-bad path in `(S_bad,E_bad)`.
+
+### 11.4 Descent certificate
+
+The symbolic proof extraction supplies a rank function
+
+```math
+\rho:S_{bad}\to\{0,1,\dots,12\}
+```
+
+such that every full-bad symbolic edge strictly decreases rank:
+
+```math
+s\to s'
+\quad\Longrightarrow\quad
+\rho(s')<\rho(s).
+```
+
+The recorded certificate data are:
 
 ```text
 nodes_total = 11790
@@ -910,9 +978,38 @@ bad_cycle_count = 0
 max_rank = 1
 max_bad_path_q_span = 4
 certificate_bound = 12
+all_bad_edges_rank_decrease = true
+certificate_pass = true
 ```
 
-Since every full-bad edge strictly decreases rank, a full-bad path cannot cycle and cannot persist beyond the recorded rank bound. The certificate bound `12` is therefore a uniform terminal q-span bound for full-bad persistence in the certified symbolic automaton. ∎
+The JSON checks are:
+
+```text
+all_edges_transition_valid = true
+all_bad_edges_rank_decrease = true
+bad_scc_count_zero = true
+bad_cycle_count_zero = true
+max_rank_le_certificate_bound = true
+certificate_pass = true
+```
+
+Because every full-bad edge strictly decreases rank, no full-bad cycle exists and no full-bad symbolic path can persist beyond the certified bound. In fact, the extracted certificate records maximal bad q-span `4`, well below the conservative theorem bound `12`.
+
+### 11.5 Lemma F statement and proof
+
+**Lemma F.** In the positive-defect terminal carry automaton over the certified terminal language `beatty-observed-factors`, with state quotient
+
+```text
+branch_type | s_clip | g_to_next | active_flag | beta_mod_12 | Delta_mod_12,
+```
+
+the full-bad symbolic subgraph admits a rank function strictly decreasing along every full-bad edge. Therefore no realizable full-bad path persists beyond q-span `12`; in the extracted certificate, the maximal bad q-span is `4`.
+
+**Proof.** By the projection lemma, every exact AB terminal carry path in the theorem scope projects to a certificate-valid path in the symbolic automaton. If the exact path remains in a full-bad mismatch cylinder, then its projection remains in `S_bad` and follows edges in `E_bad`.
+
+The certificate gives a rank function on `S_bad` that strictly decreases along every edge of `E_bad`. Since the rank is a nonnegative integer bounded by `12`, a full-bad path cannot persist beyond the certificate bound. The extracted certificate records the stronger value `max_bad_path_q_span = 4`.
+
+Therefore every realizable full-bad path exits the full-bad cylinder within the certified terminal span. ∎
 
 **Certificate debt.** For a standalone paper, this lemma must be supported by either:
 
@@ -920,7 +1017,7 @@ Since every full-bad edge strictly decreases rank, a full-bad path cannot cycle 
 2. a printed finite transition/rank table small enough to check by hand, or
 3. both.
 
-The current document should not hide this dependency. Lemma F is certificate-backed, not a handwritten symbolic proof from first principles.
+The current document should not hide this dependency. Lemma F is a symbolic finite-state certificate theorem over the certified terminal language, not a handwritten closed-form Sturmian proof from first principles.
 
 ## 12. Main Theorem — Floor-Phase Selector Avoidance
 
@@ -1018,7 +1115,9 @@ Therefore the actual carry path agrees with the forced top branch `T_i` througho
 
 through the corresponding q-span. Thus the actual path remains in the full-bad top mismatch cylinder.
 
-In either branch, selector failure forces a full-bad path in the terminal carry automaton. Lemma F gives a finite descent certificate proving that no realizable full-bad path persists beyond the certificate bound. The terminal radius in the certificate includes the active region plus the required 12 q-span buffer, so the forced full-bad persistence required by either boundary pair is impossible.
+In either branch, selector failure forces an exact full-bad terminal carry path. By the projection lemma in Lemma F, this exact path projects to a full-bad path in the certified symbolic automaton. The symbolic descent certificate gives a rank function that strictly decreases along every full-bad edge. Therefore such a path cannot persist beyond q-span `12`; the extracted certificate records the stronger bound `max_bad_path_q_span = 4`.
+
+The terminal radius in the certificate includes the active region plus the required 12 q-span buffer, and the theorem-scope audit reports no finite-front or small-window failures in the certified envelope. Hence the forced full-bad persistence required by either boundary pair is impossible.
 
 This contradiction proves
 
@@ -1101,7 +1200,7 @@ The current draft includes the formulas needed for this floor-selector theorem, 
 
 1. **Finite-front handling.** The proof needs a precise statement of exactly which rows fail `L-1<2^{m-1}` or `2^{q_J}>L-1`, and how they are discharged.
 
-2. **Terminal language.** Lemma F currently uses `beatty-observed-factors`. If the intended theorem is for all rows beyond the tested envelope, the terminal-language certificate must be upgraded or the theorem must explicitly say it is certified over the recorded AB/Beatty factor language.
+2. **Terminal language.** Lemma F currently proves symbolic descent over the certified terminal language `beatty-observed-factors`. The `all-gap-words` stress run passed on the observed symbolic node set, but it did not synthesize a complete abstract `{1,2}` state space. Therefore the present theorem should not be stated as an unrestricted all-gap symbolic theorem unless a stronger generator/checker is added.
 
 3. **Certificate reproducibility.** The theorem should not cite only summary CSV values. It should cite a compact certificate and a deterministic verifier.
 
