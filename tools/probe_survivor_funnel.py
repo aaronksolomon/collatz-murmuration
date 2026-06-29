@@ -667,14 +667,56 @@ def classify_selector_stages(
 # ---------------------------------------------------------------------------
 
 
+@dataclass(frozen=True)
+class RowProfile:
+    """Pre-computed row-level data shared across all (B, L) runs for the same row.
+
+    Build once with ``build_row_profile(row)`` and pass to ``run_funnel`` via
+    ``row_profile=`` to avoid recomputing the O(n²/64) GMP rho recurrence for
+    every (B, L) combination in a sweep.
+    """
+
+    ab_word: tuple[int, ...]
+    D: int
+    ab_rho_min: int
+
+
+def build_row_profile(row: Row, *, out: object = sys.stderr) -> RowProfile:
+    """Compute the shared row-level profile (AB word, D, ab_rho_min).
+
+    This is the expensive O(n²/64) GMP step.  Run once per row; reuse across all
+    (B, L) sweep iterations via ``run_funnel(..., row_profile=profile)``.
+    """
+    n, u = row.n, row.u
+    _N_WARN = 50_000
+    if n > _N_WARN:
+        _est_s = (n / 125_743) ** 2 * 27
+        print(
+            f"[funnel] NOTE: n={n} large; profile will take ~{_est_s:.0f}s. "
+            "Cache this RowProfile object across (B,L) sweep runs.",
+            file=out,
+        )
+    print(f"[funnel] building AB word n={n} u={u}...", file=out)
+    ab_word = uniform_ab_parity_vector(n, u)
+    print(f"[funnel] computing D and ab_rho_min...", file=out)
+    t0 = time.perf_counter()
+    D, ab_rho_min = compute_row_D_and_ab_mins(n, u, ab_word)
+    print(f"[funnel] D/ab_rho_min ready ({time.perf_counter()-t0:.2f}s).", file=out)
+    return RowProfile(ab_word=ab_word, D=D, ab_rho_min=ab_rho_min)
+
+
 def run_funnel(
     row: Row,
     params: FunnelParams,
     *,
+    row_profile: RowProfile | None = None,
     progress_every: int = 100_000,
     out: object = sys.stderr,
 ) -> tuple[FunnelCounts, list[RecordObservables]]:
     """Enumerate low-entry records and apply all funnel stages.
+
+    Pass ``row_profile=build_row_profile(row)`` to skip the expensive profile
+    computation when sweeping multiple (B, L) values for the same row.
 
     Returns (FunnelCounts, list[RecordObservables]) where the list holds
     observables for every floor-pass record.
@@ -691,26 +733,28 @@ def run_funnel(
     # Effective L: 0 → use v (row suffix length).
     L_eff = params.L if params.L > 0 else v
 
-    # Build AB word; compute D and ab_rho_min via exact integer recurrence (any n).
-    # Timing: O(n^2/64) GMP ops — warn for large n.
-    _N_WARN = 50_000
-    _N_BLOCK_STAGES_58 = 10_000  # Fraction profile (needed for stages 5-10) capped here
-    if n > _N_WARN:
-        _est_s = (n / 125_743) ** 2 * 27
-        print(
-            f"[funnel] NOTE: n={n} is large; integer rho profile will take ~{_est_s:.0f}s. "
-            "Stages 5-10 require the Fraction profile and are disabled for n > "
-            f"{_N_BLOCK_STAGES_58}.",
-            file=out,
-        )
+    _N_BLOCK_STAGES_58 = 10_000  # Fraction profile (stages 5-10) only for small n
 
-    print(f"[funnel] building AB word n={n} u={u}...", file=out)
-    ab_word = uniform_ab_parity_vector(n, u)
-
-    print(f"[funnel] computing D and ab_rho_min...", file=out)
-    t_prof = time.perf_counter()
-    D, ab_rho_min = compute_row_D_and_ab_mins(n, u, ab_word)
-    print(f"[funnel] D/ab_rho_min ready ({time.perf_counter()-t_prof:.2f}s).", file=out)
+    # Use pre-computed profile if supplied; otherwise build now.
+    if row_profile is not None:
+        ab_word = row_profile.ab_word
+        D = row_profile.D
+        ab_rho_min = row_profile.ab_rho_min
+    else:
+        _N_WARN = 50_000
+        if n > _N_WARN:
+            _est_s = (n / 125_743) ** 2 * 27
+            print(
+                f"[funnel] NOTE: n={n} large; profile will take ~{_est_s:.0f}s. "
+                f"Use build_row_profile() to cache across (B,L) runs.",
+                file=out,
+            )
+        print(f"[funnel] building AB word n={n} u={u}...", file=out)
+        ab_word = uniform_ab_parity_vector(n, u)
+        print(f"[funnel] computing D and ab_rho_min...", file=out)
+        t_prof = time.perf_counter()
+        D, ab_rho_min = compute_row_D_and_ab_mins(n, u, ab_word)
+        print(f"[funnel] D/ab_rho_min ready ({time.perf_counter()-t_prof:.2f}s).", file=out)
 
     # Fraction-based ab_profile (needed for stages 5-10 classify functions):
     # computed lazily only when an HSE survivor is found, and only for small n.

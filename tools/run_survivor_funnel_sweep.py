@@ -77,7 +77,9 @@ from tools.probe_survivor_funnel import (
     FunnelCounts,
     FunnelParams,
     Row,
+    RowProfile,
     _stem,
+    build_row_profile,
     compute_epsilon,
     run_funnel,
     write_csv,
@@ -157,6 +159,10 @@ def sweep_row(
         file=sys.stderr,
     )
 
+    # Build the row profile once — expensive for large n (O(n²/64) GMP ops).
+    # Reused across all (B, L) iterations to avoid redundant computation.
+    profile: RowProfile = build_row_profile(row, out=sys.stderr)
+
     all_counts: list[FunnelCounts] = []
 
     for B in bl:
@@ -183,7 +189,7 @@ def sweep_row(
             )
             t0 = time.perf_counter()
             counts, floor_records = run_funnel(
-                row, params, progress_every=progress_every
+                row, params, row_profile=profile, progress_every=progress_every
             )
             elapsed = time.perf_counter() - t0
 

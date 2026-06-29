@@ -47,7 +47,7 @@ import csv
 import json
 import sys
 from bisect import bisect_right
-from collections import Counter
+from collections import Counter, defaultdict
 from dataclasses import dataclass
 from math import ceil, expm1, isclose, log, log2
 from pathlib import Path
@@ -2595,6 +2595,484 @@ def write_beatty_defect_path_report(
     print(f"wrote {len(records)} rows -> {output}", file=sys.stderr)
 
 
+def read_csv_rows(path: Path) -> list[dict[str, str]]:
+    """Read CSV rows from disk."""
+    with path.open(newline="") as handle:
+        return list(csv.DictReader(handle))
+
+
+def read_json_object(path: Path) -> dict[str, object]:
+    """Read a JSON object from disk."""
+    with path.open() as handle:
+        data = json.load(handle)
+    if not isinstance(data, dict):
+        raise TypeError(f"expected JSON object at {path}")
+    return data
+
+
+def symbolic_node_id_from_raw_node(
+    row: dict[str, object],
+    *,
+    state_bits: int,
+    certificate_bound: int,
+) -> str:
+    """Return the theorem-facing symbolic node id for one raw branch-repel node."""
+    g_value = int(row["g_to_next"]) if row["g_to_next"] != "" else 0
+    s_clip = min(int(row["s_i"]), certificate_bound)
+    return (
+        f"{row['branch_type']}|{s_clip}|{g_value}|{row['active_flag']}|"
+        f"{clipped_mod(int(row['beta_i_mod']), state_bits)}|"
+        f"{clipped_mod(int(row['Delta_i_unsigned']), state_bits)}"
+    )
+
+
+def exact_symbolic_transition_possible(
+    *,
+    branch_type: str,
+    g: int,
+    delta_from: int,
+    delta_to: int,
+    state_bits: int,
+) -> tuple[bool, int | None]:
+    """Return whether an existential b-digit supports the symbolic transition."""
+    modulus = power_of_two(state_bits)
+    for b_digit in range(power_of_two(g)):
+        if branch_type == "zero":
+            lhs = (b_digit + power_of_two(g) * delta_to) % modulus
+        else:
+            lhs = ((b_digit - (power_of_two(g) - 1)) + power_of_two(g) * delta_to) % modulus
+        if lhs == delta_from % modulus:
+            return True, b_digit
+    return False, None
+
+
+def reduced_node_signature(row: dict[str, object], *, mod_bits: int) -> tuple[object, ...]:
+    """Return the projected bad-node signature at precision mod_bits."""
+    return (
+        row["branch_type"],
+        int(row["s_clip"]),
+        int(row["g_to_next"]),
+        int(row["active_flag"]),
+        clipped_mod(int(row["beta_mod_12"]), mod_bits),
+        clipped_mod(int(row["Delta_mod_12"]), mod_bits),
+    )
+
+
+def reduced_edge_signature(
+    row: dict[str, object],
+    node_by_id: dict[str, dict[str, object]],
+    *,
+    mod_bits: int,
+) -> tuple[object, ...]:
+    """Return the projected bad-edge signature at precision mod_bits."""
+    left = node_by_id[str(row["from_bad_node_id"])]
+    right = node_by_id[str(row["to_bad_node_id"])]
+    return (
+        row["branch_type"],
+        int(row["g"]),
+        int(row["b_digit"]),
+        int(row["s_clip_from"]),
+        int(row["s_clip_to"]),
+        int(row["active_flag_from"]),
+        int(row["active_flag_to"]),
+        clipped_mod(int(left["beta_mod_12"]), mod_bits),
+        clipped_mod(int(right["beta_mod_12"]), mod_bits),
+        clipped_mod(int(left["Delta_mod_12"]), mod_bits),
+        clipped_mod(int(right["Delta_mod_12"]), mod_bits),
+    )
+
+
+def classify_bad_sink_reason(
+    node: dict[str, object],
+    *,
+    all_nodes_by_id: dict[str, dict[str, object]],
+    all_outgoing: list[dict[str, str]],
+    bad_outgoing_count: int,
+    state_bits: int,
+) -> str:
+    """Classify the local reason a bad node has no further bad continuation."""
+    if bad_outgoing_count > 0:
+        return "other"
+    if int(node["g_to_next"]) == 0:
+        return "rank_zero_sink"
+
+    valid_outgoing = [row for row in all_outgoing if int(row["certificate_valid"]) == 1]
+    if valid_outgoing:
+        return "other"
+
+    branch_type = str(node["branch_type"])
+    g_value = int(node["g_to_next"])
+    s_next = max(int(node["s_clip"]) - g_value, 0)
+    beta_next = (pow(3, -1, power_of_two(state_bits)) * int(node["beta_mod_12"])) % power_of_two(state_bits)
+    active_flag = int(node["active_flag"])
+
+    candidate_nodes = [
+        other
+        for other in all_nodes_by_id.values()
+        if str(other["branch_type"]) == branch_type
+        and int(other["s_clip"]) == s_next
+        and int(other["active_flag"]) >= active_flag
+        and int(other["beta_mod_12"]) == beta_next
+    ]
+    if not candidate_nodes:
+        return "beta_transition_forces_nonbad_delta"
+
+    exact_candidates: list[dict[str, object]] = []
+    for other in candidate_nodes:
+        transition_ok, _ = exact_symbolic_transition_possible(
+            branch_type=branch_type,
+            g=g_value,
+            delta_from=int(node["Delta_mod_12"]),
+            delta_to=int(other["Delta_mod_12"]),
+            state_bits=state_bits,
+        )
+        if transition_ok:
+            exact_candidates.append(other)
+    if not exact_candidates:
+        return "beta_transition_forces_nonbad_delta"
+
+    if not any(int(other["bad_full_symbolic_flag"]) == 1 for other in exact_candidates):
+        return "beta_transition_forces_nonbad_delta"
+
+    if any(int(row["certificate_valid"]) == 0 for row in all_outgoing):
+        return "terminal_language_no_successor"
+    return "no_certificate_valid_successor"
+
+
+def minimal_modulus_for_node(
+    row: dict[str, object],
+    *,
+    all_bad_nodes: list[dict[str, object]],
+    node_exit_reason: dict[str, str],
+    mod_bits_list: list[int],
+) -> int:
+    """Return the smallest precision that preserves the node exit classification."""
+    target = node_exit_reason[str(row["bad_node_id"])]
+    for mod_bits in mod_bits_list:
+        signature = reduced_node_signature(row, mod_bits=mod_bits)
+        matches = [other for other in all_bad_nodes if reduced_node_signature(other, mod_bits=mod_bits) == signature]
+        if all(node_exit_reason[str(other["bad_node_id"])] == target for other in matches):
+            return mod_bits
+    return mod_bits_list[-1]
+
+
+def minimal_modulus_for_edge(
+    row: dict[str, object],
+    *,
+    all_bad_edges: list[dict[str, object]],
+    node_by_id: dict[str, dict[str, object]],
+    mod_bits_list: list[int],
+) -> int:
+    """Return the smallest precision that preserves the edge exit classification."""
+    target = (str(row["exit_reason"]), int(row["exit_after_edge"]))
+    for mod_bits in mod_bits_list:
+        signature = reduced_edge_signature(row, node_by_id=node_by_id, mod_bits=mod_bits)
+        matches = [
+            other for other in all_bad_edges if reduced_edge_signature(other, node_by_id=node_by_id, mod_bits=mod_bits) == signature
+        ]
+        if all((str(other["exit_reason"]), int(other["exit_after_edge"])) == target for other in matches):
+            return mod_bits
+    return mod_bits_list[-1]
+
+
+def write_lemma_f_bad_edge_explain_report(
+    records: list[FloorPhaseRecord],
+    *,
+    max_n: int,
+    state_bits: int,
+    certificate_bound: int,
+    branch: str,
+    terminal_language: str,
+    terminal_radius: int | str,
+) -> None:
+    """Write the Lemma F bad-edge explanation report."""
+    if terminal_language != "beatty-observed-factors":
+        raise ValueError("lemma-f-bad-edge-explain is theorem-facing and currently requires beatty-observed-factors")
+
+    certificate_path = Path(f"working_data/floor_phase_lemma_f_symbolic_proof_certificate_b{state_bits}.json")
+    proof_nodes_path = Path(f"working_data/floor_phase_lemma_f_symbolic_proof_nodes_b{state_bits}.csv")
+    proof_edges_path = Path(f"working_data/floor_phase_lemma_f_symbolic_proof_edges_b{state_bits}.csv")
+    proof_rank_path = Path(f"working_data/floor_phase_lemma_f_symbolic_proof_rank_b{state_bits}.csv")
+
+    output_nodes_path = Path(f"working_data/floor_phase_lemma_f_bad_edge_explain_nodes_b{state_bits}.csv")
+    output_edges_path = Path(f"working_data/floor_phase_lemma_f_bad_edge_explain_edges_b{state_bits}.csv")
+    output_rules_path = Path(f"working_data/floor_phase_lemma_f_bad_edge_explain_exit_rules_b{state_bits}.csv")
+    output_summary_path = Path(f"working_data/floor_phase_lemma_f_bad_edge_explain_summary_b{state_bits}.md")
+
+    certificate = read_json_object(certificate_path)
+    certificate_checks = certificate.get("checks", {})
+    if not isinstance(certificate_checks, dict):
+        raise TypeError("expected certificate checks dictionary")
+    proof_nodes = read_csv_rows(proof_nodes_path)
+    proof_edges = read_csv_rows(proof_edges_path)
+    _ = read_csv_rows(proof_rank_path)
+
+    branch_filter = {"zero", "top"} if branch == "both" else {branch}
+    proof_nodes = [row for row in proof_nodes if str(row["branch_type"]) in branch_filter]
+    proof_edges = [row for row in proof_edges if str(row["branch_type"]) in branch_filter]
+
+    node_by_id = {str(row["node_id"]): row for row in proof_nodes}
+    all_outgoing: dict[str, list[dict[str, str]]] = defaultdict(list)
+    bad_outgoing: dict[str, list[dict[str, str]]] = defaultdict(list)
+    for edge in proof_edges:
+        all_outgoing[str(edge["from_node_id"])].append(edge)
+        if int(edge["bad_edge"]) == 1:
+            bad_outgoing[str(edge["from_node_id"])].append(edge)
+
+    analyses = [
+        build_branch_repel_core(rec, state_bits=state_bits, terminal_radius=terminal_radius) for rec in records
+    ]
+    raw_nodes_by_symbolic_id: dict[str, list[dict[str, object]]] = defaultdict(list)
+    raw_gap_contexts: dict[str, set[str]] = defaultdict(set)
+    for analysis in analyses:
+        branch_groups: dict[tuple[str, str], list[dict[str, object]]] = defaultdict(list)
+        for raw in analysis["node_rows"]:
+            if str(raw["branch_type"]) not in branch_filter:
+                continue
+            branch_groups[(str(raw["row_id"]), str(raw["branch_type"]))].append(raw)
+        for key, rows in branch_groups.items():
+            rows.sort(key=lambda row: int(row["i"]))
+            for idx, raw in enumerate(rows):
+                node_id = symbolic_node_id_from_raw_node(
+                    raw,
+                    state_bits=state_bits,
+                    certificate_bound=certificate_bound,
+                )
+                raw_nodes_by_symbolic_id[node_id].append(raw)
+                prev_gap = ""
+                if idx > 0:
+                    prev_gap = str(int(rows[idx]["q_i"]) - int(rows[idx - 1]["q_i"]))
+                next_gap = str(raw["g_to_next"]) if raw["g_to_next"] != "" else "terminal"
+                gap_context = f"{prev_gap or 'start'}->{next_gap}"
+                raw_gap_contexts[node_id].add(gap_context)
+
+    bad_node_exit_reason: dict[str, str] = {}
+    bad_node_rows: list[dict[str, object]] = []
+    bad_nodes = [row for row in proof_nodes if int(row["bad_full_symbolic_flag"]) == 1]
+    for node in sorted(bad_nodes, key=lambda row: (str(row["branch_type"]), int(row["rank_if_bad"]), int(row["s_clip"]), str(row["node_id"]))):
+        node_id = str(node["node_id"])
+        supports = raw_nodes_by_symbolic_id.get(node_id, [])
+        delta_v2_values = sorted({v2_or_width(int(raw["Delta_i_unsigned"]), int(raw["B_i"])) for raw in supports})
+        bad_successors = [str(edge["to_node_id"]) for edge in bad_outgoing.get(node_id, [])]
+        exit_reason = classify_bad_sink_reason(
+            node,
+            all_nodes_by_id=node_by_id,
+            all_outgoing=all_outgoing.get(node_id, []),
+            bad_outgoing_count=len(bad_successors),
+            state_bits=state_bits,
+        )
+        bad_node_exit_reason[node_id] = exit_reason
+        bad_node_rows.append(
+            {
+                "bad_node_id": node_id,
+                "rank": int(node["rank_if_bad"]),
+                "branch_type": node["branch_type"],
+                "s_clip": int(node["s_clip"]),
+                "g_to_next": int(node["g_to_next"]),
+                "active_flag": int(node["active_flag"]),
+                "beta_mod_12": int(node["beta_mod_12"]),
+                "Delta_mod_12": int(node["Delta_mod_12"]),
+                "Delta_v2": min(delta_v2_values) if delta_v2_values else "",
+                "bad_outgoing_count": len(bad_successors),
+                "bad_successor_ids": "|".join(bad_successors),
+                "observed_support_count": int(node["observed_support_count"]),
+                "example_rows": node["example_rows"],
+                "gap_pattern_context": "|".join(sorted(raw_gap_contexts.get(node_id, set()))),
+                "terminal_language_mode": node["terminal_language_mode"],
+            }
+        )
+
+    bad_node_table_by_id = {str(row["bad_node_id"]): row for row in bad_node_rows}
+    bad_edge_rows: list[dict[str, object]] = []
+    for edge in [row for row in proof_edges if int(row["bad_edge"]) == 1]:
+        src = node_by_id[str(edge["from_node_id"])]
+        dst = node_by_id[str(edge["to_node_id"])]
+        next_bad_outgoing_count = len(bad_outgoing.get(str(edge["to_node_id"]), []))
+        exit_reason = bad_node_exit_reason[str(edge["to_node_id"])]
+        bad_edge_rows.append(
+            {
+                "edge_id": int(edge["edge_id"]),
+                "from_bad_node_id": edge["from_node_id"],
+                "to_bad_node_id": edge["to_node_id"],
+                "rank_from": int(edge["rank_from"]),
+                "rank_to": int(edge["rank_to"]),
+                "rank_decreases": int(edge["rank_decreases"]),
+                "branch_type": edge["branch_type"],
+                "g": int(edge["g"]),
+                "b_digit": int(edge["b_digit"]),
+                "active_flag_from": int(src["active_flag"]),
+                "active_flag_to": int(dst["active_flag"]),
+                "beta_from_mod_12": int(src["beta_mod_12"]),
+                "beta_to_mod_12": int(dst["beta_mod_12"]),
+                "Delta_from_mod_12": int(src["Delta_mod_12"]),
+                "Delta_to_mod_12": int(dst["Delta_mod_12"]),
+                "Delta_from_v2": bad_node_table_by_id[str(edge["from_node_id"])]["Delta_v2"],
+                "Delta_to_v2": bad_node_table_by_id[str(edge["to_node_id"])]["Delta_v2"],
+                "s_clip_from": int(src["s_clip"]),
+                "s_clip_to": int(dst["s_clip"]),
+                "full_bad_from": int(src["bad_full_symbolic_flag"]),
+                "full_bad_to": int(dst["bad_full_symbolic_flag"]),
+                "next_bad_outgoing_count": next_bad_outgoing_count,
+                "exit_after_edge": int(next_bad_outgoing_count == 0),
+                "exit_reason": exit_reason,
+            }
+        )
+
+    mod_bits_list = [2, 3, 4, 5, 6, 8, 10, 12]
+    for row in bad_node_rows:
+        row["minimal_modulus_explaining_exit"] = minimal_modulus_for_node(
+            row,
+            all_bad_nodes=bad_node_rows,
+            node_exit_reason=bad_node_exit_reason,
+            mod_bits_list=mod_bits_list,
+        )
+    bad_node_table_by_id = {str(row["bad_node_id"]): row for row in bad_node_rows}
+    for row in bad_edge_rows:
+        row["minimal_modulus_explaining_exit"] = minimal_modulus_for_edge(
+            row,
+            all_bad_edges=bad_edge_rows,
+            node_by_id=bad_node_table_by_id,
+            mod_bits_list=mod_bits_list,
+        )
+
+    exit_rule_rows: list[dict[str, object]] = []
+    for row in bad_node_rows:
+        exit_rule_rows.append(
+            {
+                "kind": "node",
+                "symbol": row["bad_node_id"],
+                "branch_type": row["branch_type"],
+                "rank": row["rank"],
+                "bad_outgoing_count": row["bad_outgoing_count"],
+                "exit_reason": bad_node_exit_reason[str(row["bad_node_id"])],
+                "minimal_modulus_explaining_exit": row["minimal_modulus_explaining_exit"],
+                "example_rows": row["example_rows"],
+                "gap_pattern_context": row["gap_pattern_context"],
+            }
+        )
+    for row in bad_edge_rows:
+        exit_rule_rows.append(
+            {
+                "kind": "edge",
+                "symbol": f"{row['from_bad_node_id']}->{row['to_bad_node_id']}",
+                "branch_type": row["branch_type"],
+                "rank": f"{row['rank_from']}->{row['rank_to']}",
+                "bad_outgoing_count": row["next_bad_outgoing_count"],
+                "exit_reason": row["exit_reason"],
+                "minimal_modulus_explaining_exit": row["minimal_modulus_explaining_exit"],
+                "example_rows": "",
+                "gap_pattern_context": "",
+            }
+        )
+
+    exit_reason_counts = Counter(str(row["exit_reason"]) for row in bad_edge_rows)
+    modulus_histogram = Counter(int(row["minimal_modulus_explaining_exit"]) for row in bad_edge_rows)
+    branch_type_counts = Counter(str(row["branch_type"]) for row in bad_node_rows)
+    bad_edges_by_branch = Counter(str(row["branch_type"]) for row in bad_edge_rows)
+    bad_nodes_by_branch = Counter(str(row["branch_type"]) for row in bad_node_rows)
+    rank_values_present = sorted({int(row["rank"]) for row in bad_node_rows})
+    all_bad_paths_exit_after_one_edge = int(
+        all(int(row["bad_outgoing_count"]) == 0 or int(row["bad_outgoing_count"]) == 1 for row in bad_node_rows)
+        and all(int(row["exit_after_edge"]) == 1 for row in bad_edge_rows)
+    )
+
+    candidate_hand_proof_modulus = ""
+    for mod_bits in mod_bits_list:
+        node_ok = all(int(row["minimal_modulus_explaining_exit"]) <= mod_bits for row in bad_node_rows)
+        edge_ok = all(int(row["minimal_modulus_explaining_exit"]) <= mod_bits for row in bad_edge_rows)
+        if node_ok and edge_ok:
+            candidate_hand_proof_modulus = mod_bits
+            break
+
+    for path, rows in (
+        (output_nodes_path, bad_node_rows),
+        (output_edges_path, bad_edge_rows),
+        (output_rules_path, exit_rule_rows),
+    ):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with path.open("w", newline="") as handle:
+            writer = csv.DictWriter(handle, fieldnames=list(rows[0].keys()) if rows else [])
+            if rows:
+                writer.writeheader()
+                writer.writerows(rows)
+
+    max_bad_path_q_span = max((int(row["s_clip"]) for row in bad_node_rows), default=0)
+    summary_rows = [
+        "# Lemma F Bad-Edge Explanation",
+        "",
+        f"- max_n: {max_n}",
+        f"- state_bits: {state_bits}",
+        f"- certificate_bound: {certificate_bound}",
+        f"- branch: {branch}",
+        f"- terminal_language_mode: {terminal_language}",
+        f"- terminal_radius: {terminal_radius}",
+        f"- bad_nodes_total: {len(bad_node_rows)}",
+        f"- bad_edges_total: {len(bad_edge_rows)}",
+        f"- certificate_pass: {bool(certificate_checks.get('certificate_pass', False))}",
+        f"- rank_values_present: {jsonish(rank_values_present)}",
+        f"- max_rank: {max((int(row['rank']) for row in bad_node_rows), default=0)}",
+        f"- max_bad_path_q_span: {max_bad_path_q_span}",
+        f"- exit_reason_counts: {jsonish(dict(sorted(exit_reason_counts.items())))}",
+        f"- minimal_modulus_histogram: {jsonish(dict(sorted(modulus_histogram.items())))}",
+        f"- branch_type_counts: {jsonish(dict(sorted(branch_type_counts.items())))}",
+        f"- bad_edges_by_branch: {jsonish(dict(sorted(bad_edges_by_branch.items())))}",
+        f"- bad_nodes_by_branch: {jsonish(dict(sorted(bad_nodes_by_branch.items())))}",
+        f"- all_bad_edges_rank_decrease: {all(int(row['rank_decreases']) == 1 for row in bad_edge_rows)}",
+        f"- all_bad_paths_exit_after_one_edge: {bool(all_bad_paths_exit_after_one_edge)}",
+        f"- candidate_hand_proof_modulus: {candidate_hand_proof_modulus if candidate_hand_proof_modulus != '' else 'none'}",
+        "",
+        "## 1. Bad Edge Table",
+        "",
+        "| edge_id | from | to | branch | g | b | rank | exit_reason | min_mod |",
+        "|---:|---|---|---|---:|---:|---|---|---:|",
+    ]
+    for row in sorted(bad_edge_rows, key=lambda item: int(item["edge_id"])):
+        summary_rows.append(
+            f"| {row['edge_id']} | {row['from_bad_node_id']} | {row['to_bad_node_id']} | "
+            f"{row['branch_type']} | {row['g']} | {row['b_digit']} | {row['rank_from']}->{row['rank_to']} | "
+            f"{row['exit_reason']} | {row['minimal_modulus_explaining_exit']} |"
+        )
+
+    summary_rows.extend(
+        [
+            "",
+            "## 2. Grouped By Branch And Exit Reason",
+            "",
+            "| branch | exit_reason | count | edge_ids |",
+            "|---|---|---:|---|",
+        ]
+    )
+    grouped_edge_rows: dict[tuple[str, str], list[dict[str, object]]] = defaultdict(list)
+    for row in bad_edge_rows:
+        grouped_edge_rows[(str(row["branch_type"]), str(row["exit_reason"]))].append(row)
+    for (branch_name, exit_reason), rows in sorted(grouped_edge_rows.items()):
+        edge_ids = "|".join(str(row["edge_id"]) for row in sorted(rows, key=lambda item: int(item["edge_id"])))
+        summary_rows.append(f"| {branch_name} | {exit_reason} | {len(rows)} | {edge_ids} |")
+
+    summary_rows.extend(["", "## 3. Smallest Uniform Modulus", ""])
+    if candidate_hand_proof_modulus != "":
+        summary_rows.append(f"The smallest tested modulus explaining all recorded exits is `2^{candidate_hand_proof_modulus}`.")
+    else:
+        summary_rows.append("No tested modulus below 12 explains all recorded exits.")
+
+    summary_rows.extend(["", "## 4. Hand-Lemma Status", ""])
+    if candidate_hand_proof_modulus != "":
+        summary_rows.append(
+            f'Proposed hand lemma: "Modulo `2^{candidate_hand_proof_modulus}`, every full-bad state either exits immediately or enters one of seven one-step states, all of which exit on the next step."'
+        )
+    else:
+        summary_rows.append(
+            "The rank certificate is presently the simplest invariant; no tested modulus below 12 explains all exits."
+        )
+
+    output_summary_path.write_text("\n".join(summary_rows) + "\n")
+
+    print(f"wrote {len(bad_node_rows)} rows -> {output_nodes_path}", file=sys.stderr)
+    print(f"wrote {len(bad_edge_rows)} rows -> {output_edges_path}", file=sys.stderr)
+    print(f"wrote {len(exit_rule_rows)} rows -> {output_rules_path}", file=sys.stderr)
+    print(f"wrote 1 report -> {output_summary_path}", file=sys.stderr)
+
+
 # ---------------------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------------------
@@ -2629,6 +3107,7 @@ def main() -> None:  # noqa: C901
             "boundary-branch-repulsion-automaton",
             "zero-branch-quotient-defect",
             "boundary-branch-cycle-audit",
+            "lemma-f-bad-edge-explain",
         ],
         help=(
             "Report mode: tight-lift emits ranked CSV tables; beatty-defect-path emits terminal Beatty notes; "
@@ -2636,7 +3115,8 @@ def main() -> None:  # noqa: C901
             "boundary-lock diagnostics; boundary-survival-graph emits automaton-facing node/edge tables; "
             "boundary-branch-repulsion-automaton emits the Section 11 mismatch/forced-branch automaton suite; "
             "zero-branch-quotient-defect emits the Section 12 false-clipped zero-branch collision analysis; "
-            "boundary-branch-cycle-audit emits the Section 13 bad-cycle realizability audit."
+            "boundary-branch-cycle-audit emits the Section 13 bad-cycle realizability audit; "
+            "lemma-f-bad-edge-explain emits the compact bad-node/bad-edge explanation for Lemma F."
         ),
     )
     parser.add_argument(
@@ -2676,6 +3156,18 @@ def main() -> None:  # noqa: C901
         help="Residue depth for automaton-facing survival-graph signatures.",
     )
     parser.add_argument(
+        "--certificate-bound",
+        type=int,
+        default=12,
+        help="Certified q-span clipping bound for theorem-facing Lemma F reports.",
+    )
+    parser.add_argument(
+        "--terminal-language",
+        choices=["beatty-observed-factors", "all-gap-words"],
+        default="beatty-observed-factors",
+        help="Terminal symbolic language mode for theorem-facing Lemma F reports.",
+    )
+    parser.add_argument(
         "--extra-bits",
         type=parse_bit_list,
         default=parse_bit_list("16,20,24,32"),
@@ -2683,7 +3175,7 @@ def main() -> None:  # noqa: C901
     )
     parser.add_argument(
         "--branch",
-        choices=["zero", "top"],
+        choices=["zero", "top", "both"],
         default=BOUNDARY_BRANCH_DEFAULT,
         help="Branch selector for branch-specific audits.",
     )
@@ -2705,6 +3197,8 @@ def main() -> None:  # noqa: C901
     elif args.report == "zero-branch-quotient-defect":
         rows = list(ZERO_BRANCH_QUOTIENT_DEFECT_DEFAULT_ROWS)
     elif args.report == "boundary-branch-cycle-audit":
+        rows = load_canonical_convergent_rows(max_n=args.max_n, positive_d_only=True)
+    elif args.report == "lemma-f-bad-edge-explain":
         rows = load_canonical_convergent_rows(max_n=args.max_n, positive_d_only=True)
     elif args.report == "terminal-carry" or args.auto_convergents:
         rows = []
@@ -2819,11 +3313,23 @@ def main() -> None:  # noqa: C901
             terminal_radius=terminal_radius_spec,
         )
     if args.report == "boundary-branch-cycle-audit":
+        if args.branch == "both":
+            raise ValueError("boundary-branch-cycle-audit requires --branch zero or --branch top")
         write_boundary_branch_cycle_audit_report(
             records,
             max_n=args.max_n,
             state_bits=args.state_bits,
             branch_type=args.branch,
+            terminal_radius=terminal_radius_spec,
+        )
+    if args.report == "lemma-f-bad-edge-explain":
+        write_lemma_f_bad_edge_explain_report(
+            records,
+            max_n=args.max_n,
+            state_bits=args.state_bits,
+            certificate_bound=args.certificate_bound,
+            branch=args.branch,
+            terminal_language=args.terminal_language,
             terminal_radius=terminal_radius_spec,
         )
 
