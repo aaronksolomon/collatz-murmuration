@@ -3,7 +3,7 @@
 # Archimedean - S-adic - Sturmian Directions
 
 Date: 2026-06-25
-Status: research directions / exploration brief
+Status: research directions / updated exploration brief after terminal-boundary and Lemma F work
 
 ## Purpose
 
@@ -27,7 +27,102 @@ The working name for this space is the **Archimedean--S-adic--Sturmian selector 
 S=\{2,3,\infty\}.
 \]
 
+
 The immediate proof-facing role is to understand why AB-like Archimedean stability and 2-adic integer admissibility are incompatible in the low-entry / lift-zero branch. The broader research goal is to understand whether this interaction has a clean intrinsic structure: a carry invariant, target-avoidance principle, cut-and-project description, or solenoidal / adelic lift.
+
+
+## 0.1 Update after terminal-boundary / Lemma F work
+
+Date: 2026-06-29  
+Status: update / triage of original directions
+
+Subsequent terminal-boundary work sharpened the original S-adic selector picture substantially.
+
+The main updated conclusion is:
+
+```text
+The most useful current object is not a raw selector residue alone,
+but a moving-depth carry mismatch against a forced boundary or corridor branch.
+```
+
+The terminal floor phase `p=p^*` has now become the worked model. In that model, selector failure reduces exactly to:
+
+```text
+terminal signed-window hit
+  -> zero/top boundary pair
+  -> all-zero/all-maximal terminal block suffix
+  -> agreement with forced branch Z or T
+  -> full-bad mismatch-cylinder persistence
+  -> finite-state / symbolic descent obstruction.
+```
+
+The key dynamical variable is no longer simply the selector gap
+
+```math
+\Lambda_p-W_p,
+```
+
+but the branch mismatch
+
+```math
+\Delta_i=\kappa_i-B_i,
+```
+
+where `B_i` is a forced boundary/corridor branch. Full boundary danger requires
+
+```math
+v_2(\Delta_i)\ge q_J-q_i.
+```
+
+Thus the most promising invariant is the valuation deficit
+
+```math
+\operatorname{defect}_i=(q_J-q_i)-v_2(\Delta_i).
+```
+
+This does not replace the original Archimedean--S-adic--Sturmian framework. It refines it. The current picture is:
+
+```text
+Archimedean window/cap geometry
+  identifies where integer alignment could occur;
+Beatty/Sturmian support
+  determines the carry-transition language;
+2-adic carry dynamics
+  tests whether the actual integer shadow can remain glued to the forced branch;
+valuation deficit
+  measures the failure of full-depth alignment.
+```
+
+Directions now considered lower priority or partially closed:
+
+```text
+1. Pure terminal gap enumeration is insufficient.
+   It reconstructs the forced branch but does not prove the actual carry avoids it.
+
+2. The naive prefix-branch residue
+      R_i^B = h + P_i + a_i + 2^{q_i}B_i
+   is tautological, because it is exactly 2^{q_i}(B_i-kappa_i) modulo 2^m.
+   It renames Delta rather than explaining it.
+
+3. A fixed low-modulus badness condition is misleading by itself.
+   Clipped badness may persist for very long spans, while full badness exits quickly.
+```
+
+Directions strengthened by later work:
+
+```text
+1. Forced-branch / forced-corridor analysis.
+2. Difference cocycles and valuation-deficit dynamics.
+3. Finite-state certificates as proof objects and discovery tools.
+4. Beatty/Sturmian terminal-language exhaustion as the main arbitrary-n issue.
+5. Phase-atlas decomposition: outer Archimedean loss, middle carry-corridor loss, terminal boundary loss.
+```
+
+Current best big-picture research claim:
+
+> AB/Sturmian candidate cycles are constrained simultaneously by real floor-window geometry, Beatty support language, and 2-adic carry alignment. The obstruction appears not as absence of formal boundary/corridor branches, but as rapid loss of full-depth 2-adic agreement between the actual carry and those forced branches.
+
+This note should therefore be read as an exploration map, with the terminal-boundary Lemma F work serving as the first detailed local model.
 
 ---
 
@@ -938,7 +1033,6 @@ AB/Sturmian symbolic state O(p)
 
 ### 10.4 Computational object
 
-The survivor funnel should track a per-phase lift ledger:
 
 ```text
 row n,u
@@ -964,3 +1058,308 @@ tight finite-front cases
 ```
 
 This reframes the S-adic selector problem as a valuation-bounding problem over AB / Ostrowski states.
+
+
+---
+
+## 11. Updated Direction: Phase Atlas for General AB Floor Loss
+
+Date: 2026-06-29  
+Status: recommended next global program
+
+The terminal floor phase appears to be the most cycle-conducive local region: the Archimedean geometry is tightest, the harmful window is narrow, and the AB candidate is closest to satisfying floor alignment. The later terminal-boundary work suggests this region is nevertheless strongly obstructed by full-depth 2-adic carry repulsion.
+
+This motivates a broader **AB floor-loss phase atlas**.
+
+For each phase `p`, define:
+
+```math
+m_p=n-p,
+\qquad
+M_p=2^{m_p},
+```
+
+and identify the dangerous residue or carry window `W_p` for integer floor alignment.
+
+The proposed phase decomposition is:
+
+```text
+Outer phases:
+  Archimedean floor loss dominates.
+
+Middle phases:
+  formal harmful windows may exist, but carry-corridor preimages exit.
+
+Terminal/floor-minimum phase:
+  the corridor collapses to zero/top boundary branches, excluded by Lemma F.
+```
+
+Suggested report:
+
+```text
+--report ab-floor-loss-phase-atlas
+--positive-d-only
+--max-n 20000
+--phase-window full
+--phase-center p_star
+--phase-radius auto
+--state-bits 12
+--emit archimedean_bounds,windows,carry_corridors,hit_attempts,loss_reason
+```
+
+Per phase, emit:
+
+```text
+n,u,p
+phase_offset = p-p_star
+m = n-p
+window_width
+window_location
+archimedean_margin
+residue_eta
+distance_to_window
+hit_possible_archimedean
+hit_possible_2adic
+carry_corridor_width
+forced_branch_count
+max_corridor_persistence
+loss_reason
+```
+
+Loss reasons:
+
+```text
+archimedean_window_empty
+archimedean_margin_too_large
+2adic_window_miss
+carry_corridor_exits
+terminal_boundary_repel
+finite_front
+other
+```
+
+The purpose is to determine whether the terminal Lemma F obstruction is the hard endpoint of a larger gradient:
+
+```text
+far from p*: real window already lost;
+near p*: 2-adic carry corridor lost;
+at p*: terminal boundary branch repelled.
+```
+
+---
+
+## 12. Updated Direction: Forced Corridor Generalization
+
+The terminal Lemma F branch structure is specific to a boundary window. Outside the terminal floor phase, the harmful window may be internal rather than bottom/top. Therefore the correct generalization is probably not two forced branches `Z/T`, but a finite **forced corridor**.
+
+General template:
+
+```text
+dangerous phase window W_p
+  -> terminal carry interval I_p
+  -> preimage corridor under the carry recurrence
+  -> actual carry must remain inside corridor
+  -> mismatch or distance-to-corridor cocycle
+  -> valuation-depth or corridor-exit obstruction.
+```
+
+For a branch/corridor representative `B_i`, define
+
+```math
+\Delta_i=\kappa_i-B_i.
+```
+
+For a true interval corridor `C_i`, define either
+
+```math
+\operatorname{dist}_{2}(\kappa_i,C_i)
+```
+
+or a finite family of branch mismatches
+
+```math
+\Delta_i^{(r)}=\kappa_i-B_i^{(r)}.
+```
+
+The expected obstruction is still moving-depth failure:
+
+```math
+v_2(\Delta_i)\not\ge \text{required phase depth}.
+```
+
+This makes the terminal-boundary proof a model case of the more general carry-corridor program.
+
+Recommended report:
+
+```text
+--report phase-carry-corridor-analysis
+--positive-d-only
+--max-n 20000
+--phase-window around-p-star
+--state-bits 12
+--corridor-mode interval-preimage
+```
+
+Emit:
+
+```text
+phase p
+window W_p
+terminal carry interval I_p
+corridor_width_by_depth
+branch_count_by_depth
+max_corridor_persistence
+exit_depth
+exit_reason
+nearest_forced_branch
+Delta_or_distance_profile
+```
+
+Key question:
+
+```text
+Does every nonterminal phase corridor exit faster than the terminal boundary corridor?
+```
+
+If yes, then Lemma F is the hardest local case.
+
+---
+
+## 13. Updated Direction: Lemma F as Local Model
+
+The terminal-boundary work supplies a precise local model of the S-adic obstruction.
+
+Known structure from the model:
+
+```text
+1. Boundary danger forces formal branch agreement.
+2. Formal branches exist locally; their existence is not the obstruction.
+3. The actual carry must shadow the forced branch to growing 2-adic depth.
+4. The mismatch Delta satisfies an exact cocycle.
+5. Full-bad persistence is short in the certified automaton.
+6. Clipped-bad persistence can be long and is not the relevant danger.
+7. The key distinction is moving-depth full badness, not fixed-modulus badness.
+```
+
+This suggests the following reusable diagnostic for any selector/corridor problem:
+
+```text
+1. Identify the formal branch/corridor created by a harmful Archimedean window.
+2. Define actual-minus-forced mismatch Delta.
+3. Define required depth s_i.
+4. Track defect_i = s_i - v2(Delta_i).
+5. Prove/certify that defect becomes positive before the harmful lift completes.
+```
+
+Candidate general invariant:
+
+```math
+\Phi_i=s_i-v_2(\Delta_i)+C(\text{local state}),
+```
+
+where `C` is a small correction depending on branch, gap, active flag, beta phase, or residue class.
+
+This updates the earlier question
+
+```text
+Is Lambda_p-W_p a hidden carry invariant?
+```
+
+to the sharper question:
+
+```text
+Is the selector/corridor lift gap governed by a corrected valuation-deficit law?
+```
+
+---
+
+## 14. Updated Triage of Earlier Directions
+
+### Still high value
+
+```text
+1. AB/Sturmian active-phase geometry.
+2. Ostrowski description of active phases.
+3. 2-adic carry transducer for AB suffixes.
+4. Selector/corridor lift gap analysis.
+5. S-adic target-avoidance formulation.
+6. Cut-and-project model for active phase data.
+7. Finite-state certificates with proof-mining output.
+8. Near-bad / full-bad valuation-deficit dynamics.
+```
+
+### Needs refinement
+
+```text
+1. Selector gap Lambda_p-W_p:
+   Still useful, but probably not sufficient alone. It should be paired with lift depth and branch/corridor mismatch.
+
+2. Transducer r_2(s) mod 3^o:
+   Still relevant for the older 3-adic selector formulation, but the terminal-boundary work suggests the 2-adic carry-depth version may be more proof-facing.
+
+3. S-adic solenoid:
+   Still conceptually natural, but should be grounded in explicit finite carry/corridor objects before abstracting.
+
+4. Synthetic complement generation:
+   Still useful, but secondary to phase-atlas and corridor-exit mechanics.
+```
+
+### Lower priority / likely insufficient alone
+
+```text
+1. Pure terminal gap-pattern enumeration.
+2. Pure beta-phase enumeration without actual carry mismatch.
+3. Fixed low-modulus badness statistics without full-depth valuation threshold.
+4. The naive prefix-branch residue R_i^B, which collapses to Delta.
+```
+
+### New high-priority directions
+
+```text
+1. Phase atlas: classify floor loss by phase offset.
+2. Forced corridor generalization beyond terminal zero/top branches.
+3. Valuation-deficit dynamics and Lyapunov/rank mining.
+4. Obstruction growth/stabilization across increasing max_n.
+5. Family-template classification of bad nodes/edges.
+6. Exhaustion theorem for Beatty/Sturmian terminal language.
+7. All-gap vs Sturmian-window vs Beatty-observed comparison.
+8. SAT/SMT or automaton-minimization proof mining for long bad paths.
+```
+
+---
+
+## 15. Revised Working Interpretation
+
+The AB minimax program appears to reveal a coherent mixed arithmetic obstruction.
+
+The original formulation emphasized the simultaneous interaction of
+
+```text
+Archimedean AB envelope,
+2-adic parity singleton,
+Sturmian / Beatty cap geometry,
+3-adic transported selector compatibility.
+```
+
+The updated formulation is slightly sharper:
+
+```text
+Archimedean geometry identifies harmful floor windows.
+Beatty/Sturmian geometry controls the support/carry language.
+2-adic carry dynamics determines whether the actual integer shadow can remain inside the forced lift corridor.
+The obstruction is measured by moving-depth valuation failure against a forced branch or corridor.
+```
+
+In compact form:
+
+```text
+formal harmful branch/corridor exists
+  but
+actual AB carry cannot remain glued to it at full required 2-adic depth.
+```
+
+This is the current best description of the mechanism exposed by the terminal-boundary work.
+
+It is not yet a full Collatz cycle exclusion proof. It is a structured admissibility framework with a detailed certificate-backed local model in the most cycle-conducive terminal phase.
+
+The next broad goal is to determine whether the same branch/corridor repulsion mechanism explains AB floor loss across the whole phase atlas.

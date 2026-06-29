@@ -364,7 +364,91 @@ Interpretation:
 - Every full-bad symbolic edge strictly decreases rank.
 - This is the cleanest current machine-checkable formulation of Lemma F.
 
-## 9. Current Theorem-Facing Form of Lemma F
+## 9. Compact Lemma F Certificate
+
+Section 15 of the concise proof draft requires a compact certificate and a deterministic verifier, not just summary-table citations. For the present theorem, the required certificate is only the single symbolic-descent run in the certified theorem-facing mode:
+
+```text
+terminal_language_mode = beatty-observed-factors
+min_n = 4
+max_n = 10000
+state_bits = 12
+certificate_bound = 12
+branches = top|zero
+terminal_radius = auto-active-plus-12
+```
+
+The compact certificate payload is:
+
+```text
+working_data/floor_phase_lemma_f_symbolic_proof_certificate_b12.json
+```
+
+Its companion summary/check files are:
+
+```text
+working_data/floor_phase_lemma_f_symbolic_proof_summary_b12.csv
+working_data/floor_phase_lemma_f_symbolic_proof_rank_b12.csv
+working_data/floor_phase_theorem_scope_audit_summary_n10000.csv
+```
+
+The certificate content needed for citation is:
+
+```text
+state_definition = branch_type|s_clip|g_to_next|active_flag|beta_mod_12|Delta_mod_12
+nodes_total = 11790
+edges_total = 109
+symbolic_only_edges = 2
+bad_nodes = 26
+bad_edges = 7
+bad_scc_count = 0
+bad_cycle_count = 0
+max_rank = 1
+max_bad_path_q_span = 4
+all_bad_edges_rank_decrease = 1
+certificate_pass = 1
+```
+
+The JSON check vector is:
+
+```text
+all_edges_transition_valid = true
+all_bad_edges_rank_decrease = true
+bad_scc_count_zero = true
+bad_cycle_count_zero = true
+max_rank_le_certificate_bound = true
+certificate_pass = true
+```
+
+The deterministic verifier command for this certificate is:
+
+```bash
+uv run python tools/extract_lemma_f_symbolic_proof.py \
+  --min-n 4 \
+  --max-n 10000 \
+  --state-bits 12 \
+  --certificate-bound 12 \
+  --branch both \
+  --terminal-language beatty-observed-factors \
+  --terminal-radius auto-active-plus-12
+```
+
+Acceptance criterion:
+
+```text
+working_data/floor_phase_lemma_f_symbolic_proof_summary_b12.csv
+  -> certificate_pass = 1
+
+working_data/floor_phase_lemma_f_symbolic_proof_certificate_b12.json
+  -> every entry in checks is true
+
+working_data/floor_phase_theorem_scope_audit_summary_n10000.csv
+  -> scope_audit_pass = 1
+```
+
+This is the compact theorem-facing Lemma F certificate that should be cited. The later `all-gap-words` stress run is not part of this compact certificate.
+
+## 10. Current Theorem-Facing Form of Lemma F
 
 The strongest current supported statement is:
 
@@ -376,7 +460,7 @@ branch_type | s_clip | g_to_next | active_flag | beta_mod_12 | Delta_mod_12,
 
 the full-bad symbolic subgraph admits a rank function strictly decreasing along every full-bad edge. Hence no realizable full-bad path persists beyond q-span `12`; in the extracted certificate the maximal bad q-span is `4`.
 
-## 10. Practical Citation Guidance
+## 11. Practical Citation Guidance
 
 For the concise proof draft:
 
