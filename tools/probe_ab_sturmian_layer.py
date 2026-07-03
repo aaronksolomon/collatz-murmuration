@@ -18,7 +18,9 @@ import argparse
 import bisect
 import csv
 import json
+import math
 import sys
+import time
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from fractions import Fraction
@@ -34,7 +36,7 @@ ensure_project_root_on_path()
 
 from collatz.cycle_bounds import convergents_and_semiconvergents
 from collatz.ab_green import cyclic_cocycle_profile
-from collatz.cycles import uniform_ab_parity_vector
+from collatz.cycles import max_one_count_positive_denom, uniform_ab_parity_vector
 from tools.probe_floor_phase_selector import (
     TERMINAL_RADIUS_AUTO_ACTIVE_PLUS_12,
     ab_support_positions,
@@ -63,6 +65,28 @@ class RowBundle:
     ab_floor: Fraction
     support: tuple[int, ...]
     support_gaps: tuple[int, ...]
+
+
+@dataclass(frozen=True)
+class TransportEntry:
+    """Exact affine transport data for one start index to a fixed entrance."""
+
+    ell: int
+    odd: int
+    offset: int
+    pow2_ell: int
+    pow3_odd: int
+
+
+@dataclass(frozen=True)
+class ComplexityEstimate:
+    """One coarse runtime estimate for a report mode."""
+
+    report: str
+    row_count: int
+    dominant_term: str
+    estimated_units: int
+    note: str
 
 
 def jsonish(value: object) -> str:
@@ -94,6 +118,28 @@ def parse_int_list(spec: str) -> tuple[int, ...]:
     if not values:
         raise ValueError("expected at least one value")
     return tuple(values)
+
+
+def parse_fraction_list(spec: str) -> tuple[Fraction, ...]:
+    """Parse a comma-separated positive rational list."""
+    values: list[Fraction] = []
+    for chunk in spec.split(","):
+        item = chunk.strip()
+        if not item:
+            continue
+        value = Fraction(item)
+        if value <= 0:
+            raise ValueError("expected positive rationals")
+        values.append(value)
+    if not values:
+        raise ValueError("expected at least one value")
+    return tuple(values)
+
+
+def is_ab_model_supported(n: int, u: int) -> bool:
+    """Return whether `(n,u)` lies in the current AB-block theorem strip."""
+    v = n - u
+    return v <= u < 2 * v
 
 
 def continued_fraction_of_fraction(value: Fraction) -> tuple[int, ...]:
@@ -313,29 +359,64 @@ def transport_data_to_entrance(
     return ell, odd, offset
 
 
-def apply_affine_bound_with_source(
+def build_transport_table_to_entrance(
+    word: tuple[int, ...],
+    *,
+    entrance: int,
+) -> tuple[TransportEntry, ...]:
+    """Return transport data for every start index to one fixed entrance."""
+    length = len(word)
+    table: list[TransportEntry | None] = [None] * length
+    table[entrance] = TransportEntry(ell=0, odd=0, offset=0, pow2_ell=1, pow3_odd=1)
+    for step in range(1, length):
+        start = (entrance - step) % length
+        next_entry = table[(start + 1) % length]
+        if next_entry is None:
+            raise RuntimeError("transport table construction failed")
+        pow2_ell = next_entry.pow2_ell << 1
+        if word[start]:
+            table[start] = TransportEntry(
+                ell=next_entry.ell + 1,
+                odd=next_entry.odd + 1,
+                offset=next_entry.pow3_odd + (next_entry.offset << 1),
+                pow2_ell=pow2_ell,
+                pow3_odd=next_entry.pow3_odd * 3,
+            )
+        else:
+            table[start] = TransportEntry(
+                ell=next_entry.ell + 1,
+                odd=next_entry.odd,
+                offset=next_entry.offset << 1,
+                pow2_ell=pow2_ell,
+                pow3_odd=next_entry.pow3_odd,
+            )
+    if any(entry is None for entry in table):
+        raise RuntimeError("transport table incomplete")
+    return tuple(entry for entry in table if entry is not None)
+
+
+def apply_integer_affine_bound_with_source(
     *,
     lower: int | None,
     upper: int | None,
     lower_source: str | None,
     upper_source: str | None,
-    slope: Fraction,
-    intercept: Fraction,
+    slope_num: int,
+    intercept_num: int,
     source: str,
 ) -> tuple[int | None, int | None, str | None, str | None, bool]:
-    """Apply one affine inequality and remember the active endpoint source."""
-    if slope == 0:
-        return lower, upper, lower_source, upper_source, intercept >= 0
-    threshold = -intercept / slope
-    if slope > 0:
-        new_lower = ceil_fraction(threshold)
+    """Apply one integer-scaled affine inequality and remember the endpoint source."""
+    if slope_num == 0:
+        return lower, upper, lower_source, upper_source, intercept_num >= 0
+    if slope_num > 0:
+        new_lower = ceil_div(-intercept_num, slope_num)
         if lower is None or new_lower > lower:
             lower = new_lower
             lower_source = source
         elif new_lower == lower:
             lower_source = source if lower_source is None else f"{lower_source};{source}"
     else:
-        new_upper = threshold.numerator // threshold.denominator
+        new_upper = (-intercept_num) // slope_num
         if upper is None or new_upper < upper:
             upper = new_upper
             upper_source = source
@@ -344,40 +425,6 @@ def apply_affine_bound_with_source(
     if lower is not None and upper is not None and lower > upper:
         return lower, upper, lower_source, upper_source, False
     return lower, upper, lower_source, upper_source, True
-
-
-def active_cell_inequalities(
-    *,
-    minimizer: int,
-    affine: tuple[tuple[Fraction, Fraction], ...],
-    ab_values: tuple[Fraction, ...],
-    ab_floor: Fraction,
-    floor_gate: Fraction,
-    epsilon: Fraction,
-) -> tuple[tuple[str, Fraction, Fraction], ...]:
-    """Return exact active-cell inequalities as `(source, slope, intercept)` rows."""
-    p_slope, p_intercept = affine[minimizer]
-    checks: list[tuple[str, Fraction, Fraction]] = [
-        (f"floor:p{minimizer}", p_slope, p_intercept - floor_gate * ab_floor),
-        (f"cap:p{minimizer}", -p_slope, ab_floor - p_intercept),
-    ]
-    for index, (slope, intercept) in enumerate(affine):
-        checks.append(
-            (
-                f"order:p{minimizer}:t{index}",
-                slope - p_slope,
-                intercept - p_intercept,
-            )
-        )
-        threshold = (ab_values[index] - ab_floor) - epsilon * ab_floor
-        checks.append(
-            (
-                f"center:p{minimizer}:t{index}",
-                slope - p_slope,
-                intercept - p_intercept - threshold,
-            )
-        )
-    return tuple(checks)
 
 
 def active_cell_intervals(
@@ -391,35 +438,73 @@ def active_cell_intervals(
 ) -> tuple[dict[str, object], ...]:
     """Return exact active-cell intervals for one entrance."""
     length = len(word)
-    affine: list[tuple[Fraction, Fraction]] = []
-    for index in range(length):
-        ell, odd, offset = transport_data_to_entrance(word, start=index, entrance=entrance)
-        affine.append((Fraction(1 << ell, 3**odd), Fraction(-offset, 3**odd)))
+    transports = build_transport_table_to_entrance(word, entrance=entrance)
+    floor_const = floor_gate * ab_floor
+    floor_const_num = floor_const.numerator
+    floor_const_den = floor_const.denominator
+    ab_floor_num = ab_floor.numerator
+    ab_floor_den = ab_floor.denominator
+    center_thresholds = tuple(
+        (
+            threshold.numerator,
+            threshold.denominator,
+        )
+        for threshold in ((ab_value - ab_floor) - epsilon * ab_floor for ab_value in ab_values)
+    )
 
     intervals: list[dict[str, object]] = []
-    affine_tuple = tuple(affine)
-    for minimizer in range(length):
+    for minimizer, p_entry in enumerate(transports):
         lower: int | None = None
         upper: int | None = None
         lower_source: str | None = None
         upper_source: str | None = None
         valid = True
-        for source, slope, intercept in active_cell_inequalities(
-            minimizer=minimizer,
-            affine=affine_tuple,
-            ab_values=ab_values,
-            ab_floor=ab_floor,
-            floor_gate=floor_gate,
-            epsilon=epsilon,
-        ):
-            lower, upper, lower_source, upper_source, valid = apply_affine_bound_with_source(
+        lower, upper, lower_source, upper_source, valid = apply_integer_affine_bound_with_source(
+            lower=lower,
+            upper=upper,
+            lower_source=lower_source,
+            upper_source=upper_source,
+            slope_num=p_entry.pow2_ell * floor_const_den,
+            intercept_num=-(p_entry.offset * floor_const_den + p_entry.pow3_odd * floor_const_num),
+            source=f"floor:p{minimizer}",
+        )
+        if not valid:
+            continue
+        lower, upper, lower_source, upper_source, valid = apply_integer_affine_bound_with_source(
+            lower=lower,
+            upper=upper,
+            lower_source=lower_source,
+            upper_source=upper_source,
+            slope_num=-(p_entry.pow2_ell * ab_floor_den),
+            intercept_num=p_entry.pow3_odd * ab_floor_num + p_entry.offset * ab_floor_den,
+            source=f"cap:p{minimizer}",
+        )
+        if not valid:
+            continue
+        for index, t_entry in enumerate(transports):
+            slope_num = t_entry.pow2_ell * p_entry.pow3_odd - p_entry.pow2_ell * t_entry.pow3_odd
+            intercept_num = -t_entry.offset * p_entry.pow3_odd + p_entry.offset * t_entry.pow3_odd
+            lower, upper, lower_source, upper_source, valid = apply_integer_affine_bound_with_source(
                 lower=lower,
                 upper=upper,
                 lower_source=lower_source,
                 upper_source=upper_source,
-                slope=slope,
-                intercept=intercept,
-                source=source,
+                slope_num=slope_num,
+                intercept_num=intercept_num,
+                source=f"order:p{minimizer}:t{index}",
+            )
+            if not valid:
+                break
+            threshold_num, threshold_den = center_thresholds[index]
+            lower, upper, lower_source, upper_source, valid = apply_integer_affine_bound_with_source(
+                lower=lower,
+                upper=upper,
+                lower_source=lower_source,
+                upper_source=upper_source,
+                slope_num=slope_num * threshold_den,
+                intercept_num=intercept_num * threshold_den
+                - (t_entry.pow3_odd * p_entry.pow3_odd) * threshold_num,
+                source=f"center:p{minimizer}:t{index}",
             )
             if not valid:
                 break
@@ -432,6 +517,10 @@ def active_cell_intervals(
                 "last": upper,
                 "lower_source": lower_source,
                 "upper_source": upper_source,
+                "ell": p_entry.ell,
+                "odd": p_entry.odd,
+                "offset": p_entry.offset,
+                "pow3_odd": p_entry.pow3_odd,
             }
         )
     return tuple(intervals)
@@ -493,7 +582,8 @@ def selector_metrics(
     width = interval_last - interval_first + 1
     tau = (interval_last - q_residue) % q_modulus
     gap = tau - width
-    ratio = None if width <= 0 else tau / width
+    ratio = "" if width <= 0 else f"{tau}/{width}"
+    ratio_log2 = "" if width <= 0 or tau <= 0 else math.log2(tau) - math.log2(width)
     no_wrap_gap = q_residue - interval_last
     harmful_nonempty = int(q_residue >= interval_first and q_residue <= interval_last)
     return {
@@ -501,6 +591,7 @@ def selector_metrics(
         "W_p": width,
         "selector_gap": gap,
         "selector_ratio": ratio,
+        "selector_ratio_log2": ratio_log2,
         "harmful_middle_nonempty": harmful_nonempty,
         "signed_right_gap": no_wrap_gap,
     }
@@ -537,6 +628,184 @@ def catalog_summaries(*, max_n: int, positive_d_only: bool) -> list[dict[str, ob
     ]
 
 
+def manual_row_summary(
+    *,
+    n: int,
+    u: int,
+    row_type: str,
+    catalog_notes: str,
+) -> dict[str, object]:
+    """Return summary metadata for one manually requested row."""
+    value = Fraction(n, u)
+    partials = continued_fraction_of_fraction(value)
+    convergents = convergents_only(partials)
+    denominators = tuple(denominator for _, denominator in convergents)
+    epsilon = n - u * math.log2(3)
+    return {
+        "n": n,
+        "u": u,
+        "row_type": row_type,
+        "k": -1,
+        "j": -1,
+        "epsilon": f"{epsilon:.15f}",
+        "continued_fraction": partials,
+        "convergents": convergents,
+        "convergent_denominators": denominators,
+        "semiconvergent_status": row_type,
+        "catalog_notes": catalog_notes,
+    }
+
+
+def resolve_row_u(*, n: int, row_u: int | None, positive_d_only: bool) -> int:
+    """Resolve the row denominator for manual single-row mode."""
+    if row_u is not None:
+        if row_u <= 0:
+            raise ValueError("row_u must be positive")
+        return row_u
+    ratio = n / math.log2(3)
+    u = math.floor(ratio) if positive_d_only else round(ratio)
+    if u <= 0:
+        raise ValueError("resolved row_u must be positive")
+    return u
+
+
+def selected_catalog_summaries(
+    *,
+    max_n: int,
+    positive_d_only: bool,
+    row_n: int | None = None,
+    row_u: int | None = None,
+) -> list[dict[str, object]]:
+    """Return catalog summaries, preferring exact catalog row selection when requested."""
+    if row_n is None:
+        return catalog_summaries(max_n=max_n, positive_d_only=positive_d_only)
+    if row_n <= 0:
+        raise ValueError("row_n must be positive")
+    catalog_matches = [
+        catalog_row_summary(catalog_row)
+        for catalog_row in load_catalog_rows(
+            max_n=max(max_n, row_n),
+            positive_d_only=positive_d_only,
+        )
+        if int(catalog_row["n"]) == row_n and (row_u is None or int(catalog_row["u"]) == row_u)
+    ]
+    if catalog_matches:
+        return catalog_matches
+    resolved_u = resolve_row_u(n=row_n, row_u=row_u, positive_d_only=positive_d_only)
+    row_type = "manual-positive-d" if positive_d_only else "manual-nearest"
+    note = (
+        f"manual row n={row_n}, u={resolved_u}"
+        if row_u is not None
+        else f"manual row n={row_n}, auto u={resolved_u}"
+    )
+    return [
+        manual_row_summary(
+            n=row_n,
+            u=resolved_u,
+            row_type=row_type,
+            catalog_notes=note,
+        )
+    ]
+
+
+def positive_d_grid_summaries(
+    *,
+    max_n: int,
+    min_n: int = 1,
+    u_step: int = 1,
+    u_min: int | None = None,
+    u_max: int | None = None,
+    row_n: int | None = None,
+    row_u: int | None = None,
+    max_rows: int | None = None,
+) -> list[dict[str, object]]:
+    """Return summaries for an arbitrary positive-D row grid."""
+    if min_n <= 0 or max_n <= 0:
+        raise ValueError("n bounds must be positive")
+    if min_n > max_n:
+        raise ValueError("min_n must be <= max_n")
+    if u_step <= 0:
+        raise ValueError("u_step must be positive")
+    if row_u is not None and row_u <= 0:
+        raise ValueError("row_u must be positive")
+    if max_rows is not None and max_rows <= 0:
+        raise ValueError("max_rows must be positive when provided")
+
+    n_values: Iterable[int]
+    if row_n is not None:
+        if row_n <= 0:
+            raise ValueError("row_n must be positive")
+        n_values = (row_n,)
+    else:
+        n_values = range(min_n, max_n + 1)
+
+    rows: list[dict[str, object]] = []
+    for n in n_values:
+        upper_positive_u = max_one_count_positive_denom(n)
+        lower = 1 if u_min is None else max(1, u_min)
+        upper = upper_positive_u if u_max is None else min(upper_positive_u, u_max)
+        if row_u is not None:
+            if n != row_n:
+                continue
+            if 1 <= row_u <= upper_positive_u:
+                rows.append(
+                    manual_row_summary(
+                        n=n,
+                        u=row_u,
+                        row_type="manual-positive-d-grid",
+                        catalog_notes=f"manual positive-D grid row n={n}, u={row_u}",
+                    )
+                )
+            continue
+        if lower > upper:
+            continue
+        for u in range(lower, upper + 1, u_step):
+            rows.append(
+                manual_row_summary(
+                    n=n,
+                    u=u,
+                    row_type="positive-d-grid",
+                    catalog_notes=f"positive-D grid row n={n}, u={u}",
+                )
+            )
+            if max_rows is not None and len(rows) >= max_rows:
+                return rows
+    return rows
+
+
+def selected_row_summaries(
+    *,
+    row_source: str,
+    max_n: int,
+    positive_d_only: bool,
+    min_n: int,
+    u_step: int,
+    u_min: int | None,
+    u_max: int | None,
+    row_n: int | None = None,
+    row_u: int | None = None,
+    max_rows: int | None = None,
+) -> list[dict[str, object]]:
+    """Return row summaries from the requested row source."""
+    if row_source == "catalog":
+        return selected_catalog_summaries(
+            max_n=max_n,
+            positive_d_only=positive_d_only,
+            row_n=row_n,
+            row_u=row_u,
+        )
+    return positive_d_grid_summaries(
+        max_n=max_n,
+        min_n=min_n,
+        u_step=u_step,
+        u_min=u_min,
+        u_max=u_max,
+        row_n=row_n,
+        row_u=row_u,
+        max_rows=max_rows,
+    )
+
+
 def build_row_bundles(
     *,
     catalog_items: list[dict[str, object]],
@@ -564,22 +833,111 @@ def build_row_bundles(
     return bundles
 
 
+def complexity_estimate(
+    *,
+    report: str,
+    bundles: list[RowBundle],
+    entrance_stride: int,
+    radius_list: tuple[int, ...],
+) -> ComplexityEstimate:
+    """Return a coarse dominant-term estimate for one report mode."""
+    row_count = len(bundles)
+    total_n = sum(len(bundle.word) for bundle in bundles)
+    total_gap_windows = sum(
+        max(0, len(bundle.support_gaps) - radius + 1)
+        for bundle in bundles
+        for radius in radius_list
+    )
+    total_active_scan = sum(
+        len(bundle.word) * ((len(bundle.word) + max(entrance_stride, 1) - 1) // max(entrance_stride, 1))
+        for bundle in bundles
+    )
+    total_branch_rows = sum(len(bundle.word) for bundle in bundles)
+    if report == "ab-sturmian-foundation":
+        return ComplexityEstimate(
+            report=report,
+            row_count=row_count,
+            dominant_term="O(sum n)",
+            estimated_units=total_n,
+            note="per-row support/gap/terminal summaries",
+        )
+    if report == "ab-local-factor-language":
+        return ComplexityEstimate(
+            report=report,
+            row_count=row_count,
+            dominant_term="O(sum n * |radius_list|)",
+            estimated_units=total_gap_windows,
+            note="gap-factor windows plus one branch-repel pass per row",
+        )
+    if report == "ab-terminal-factor-exhaustion":
+        return ComplexityEstimate(
+            report=report,
+            row_count=row_count,
+            dominant_term="O(sum n * |radius_list|)",
+            estimated_units=total_gap_windows,
+            note="repeated terminal-context aggregation across cutoffs",
+        )
+    if report == "ab-active-phase-support":
+        return ComplexityEstimate(
+            report=report,
+            row_count=row_count,
+            dominant_term="O(sum n^2 / entrance_stride)",
+            estimated_units=total_active_scan,
+            note="exact active-cell scan over entrances and phases",
+        )
+    if report == "ab-active-phase-summary":
+        return ComplexityEstimate(
+            report=report,
+            row_count=row_count,
+            dominant_term="O(sum n^2 / entrance_stride)",
+            estimated_units=total_active_scan,
+            note="same exact active-cell scan as support, then grouped summaries",
+        )
+    return ComplexityEstimate(
+        report=report,
+        row_count=row_count,
+        dominant_term="O(sum n^2 / entrance_stride + sum n)",
+        estimated_units=total_active_scan + total_branch_rows,
+        note="active-cell scan plus branch-repel/carry-state aggregation",
+    )
+
+
+def print_complexity_estimate(estimate: ComplexityEstimate) -> None:
+    """Print a one-line complexity estimate to stderr."""
+    print(
+        f"[estimate] report={estimate.report} rows={estimate.row_count} "
+        f"dominant={estimate.dominant_term} units={estimate.estimated_units} "
+        f"note={estimate.note}",
+        file=sys.stderr,
+        flush=True,
+    )
+
+
 def build_active_phase_support_rows_from_bundles(
     *,
     bundles: list[RowBundle],
     entrance_stride: int,
+    centered_gate: Fraction = DEFAULT_CENTERED_GATE,
+    floor_gate: Fraction = DEFAULT_FLOOR_GATE,
     warn_large: bool = False,
+    progress_every: int = 0,
 ) -> list[dict[str, object]]:
     """Build exact active-cell detail rows from shared row bundles."""
     if entrance_stride <= 0:
         raise ValueError("entrance_stride must be positive")
     rows: list[dict[str, object]] = []
+    started = time.monotonic()
+    entrances_done = 0
+    emitted = 0
+    total_entrances = sum(
+        (len(bundle.word) + entrance_stride - 1) // entrance_stride for bundle in bundles
+    )
     for bundle in bundles:
         summary = bundle.summary
         rec = bundle.rec
         n = int(summary["n"])
         u = int(summary["u"])
-        epsilon = DEFAULT_CENTERED_GATE / n
+        epsilon = centered_gate / n
         convergent_denominators = summary["convergent_denominators"]
         if warn_large and n > 1000 and entrance_stride == 1:
             print(
@@ -592,12 +950,14 @@ def build_active_phase_support_rows_from_bundles(
                 entrance=entrance,
                 ab_values=bundle.ab_values,
                 ab_floor=bundle.ab_floor,
-                floor_gate=DEFAULT_FLOOR_GATE,
+                floor_gate=floor_gate,
                 epsilon=epsilon,
             )
             for interval in intervals:
                 phase = int(interval["index"])
-                ell, odd, offset = transport_data_to_entrance(bundle.word, start=phase, entrance=entrance)
+                ell = int(interval["ell"])
+                odd = int(interval["odd"])
+                offset = int(interval["offset"])
                 width = int(interval["last"]) - int(interval["first"]) + 1
                 audit = harmful_middle_shape(
                     interval_first=int(interval["first"]),
@@ -613,7 +973,7 @@ def build_active_phase_support_rows_from_bundles(
                     q_modulus=audit["q_modulus"],
                 )
                 cap_width_over_ab_floor = float(Fraction(width, 1) / bundle.ab_floor)
-                pi_p = 3**odd
+                pi_p = int(interval["pow3_odd"])
                 hat_u = (pi_p * bundle.ab_floor + offset) / (1 << ell)
                 theta_p = hat_u - int(interval["last"])
                 rows.append(
@@ -655,6 +1015,7 @@ def build_active_phase_support_rows_from_bundles(
                         "tau_p": selector["tau_p"],
                         "selector_gap": selector["selector_gap"],
                         "selector_ratio": selector["selector_ratio"],
+                        "selector_ratio_log2": selector["selector_ratio_log2"],
                         "harmful_middle_nonempty": selector["harmful_middle_nonempty"],
                         "signed_right_gap": selector["signed_right_gap"],
                         "cap_width_over_ab_floor": cap_width_over_ab_floor,
@@ -673,19 +1034,27 @@ def build_active_phase_support_rows_from_bundles(
                         "t_count": audit["t_count"],
                     }
                 )
+                emitted += 1
+            entrances_done += 1
+            if progress_every and entrances_done % progress_every == 0:
+                elapsed = max(time.monotonic() - started, 1e-9)
+                print(
+                    f"[ab-active] row=({n},{u}) entrances={entrances_done}/{total_entrances} "
+                    f"emitted={emitted} rate={entrances_done / elapsed:.2f}_entrances_per_s",
+                    file=sys.stderr,
+                    flush=True,
+                )
     return rows
 
 
 def build_foundation_rows(
     *,
-    max_n: int,
-    positive_d_only: bool,
+    catalog_items: list[dict[str, object]],
     radius_list: tuple[int, ...],
 ) -> list[dict[str, object]]:
     """Build the `ab-sturmian-foundation` rows."""
     rows: list[dict[str, object]] = []
-    for catalog_row in load_catalog_rows(max_n=max_n, positive_d_only=positive_d_only):
-        summary = catalog_row_summary(catalog_row)
+    for summary in catalog_items:
         n = int(summary["n"])
         u = int(summary["u"])
         rec = compute_row(n, u)
@@ -727,17 +1096,28 @@ def build_foundation_rows(
     return rows
 
 
+def exact_selector_ratio_from_row(row: dict[str, object]) -> Fraction:
+    """Return the exact selector ratio `tau_p / W_p` from a detail row."""
+    width = int(row["W_p"])
+    if width <= 0:
+        raise ValueError("selector ratio is undefined for nonpositive width")
+    return Fraction(int(row["tau_p"]), width)
+
+
+def exact_selector_gap_from_row(row: dict[str, object]) -> int:
+    """Return the exact selector gap from a detail row."""
+    return int(row["selector_gap"])
+
+
 def build_local_factor_language_rows(
     *,
-    max_n: int,
-    positive_d_only: bool,
+    catalog_items: list[dict[str, object]],
     radius_list: tuple[int, ...],
     state_bits: int,
 ) -> list[dict[str, object]]:
     """Build the aggregate local-factor language rows."""
     aggregates: dict[tuple[int, str, str], dict[str, object]] = {}
-    for catalog_row in load_catalog_rows(max_n=max_n, positive_d_only=positive_d_only):
-        summary = catalog_row_summary(catalog_row)
+    for summary in catalog_items:
         n = int(summary["n"])
         u = int(summary["u"])
         rec = compute_row(n, u)
@@ -872,32 +1252,32 @@ def build_terminal_factor_exhaustion_rows(
 
 def build_active_phase_support_rows(
     *,
-    max_n: int,
-    positive_d_only: bool,
+    catalog_items: list[dict[str, object]],
     entrance_stride: int,
+    progress_every: int = 0,
 ) -> list[dict[str, object]]:
     """Build one exact active-cell row per `(row, entrance, phase)` triple."""
-    items = catalog_summaries(max_n=max_n, positive_d_only=positive_d_only)
-    bundles = build_row_bundles(catalog_items=items)
+    bundles = build_row_bundles(catalog_items=catalog_items)
     return build_active_phase_support_rows_from_bundles(
         bundles=bundles,
         entrance_stride=entrance_stride,
-        warn_large=max_n > 1000,
+        warn_large=max(int(item["n"]) for item in catalog_items) > 1000,
+        progress_every=progress_every,
     )
 
 
 def build_active_phase_summary_rows(
     *,
-    max_n: int,
-    positive_d_only: bool,
+    catalog_items: list[dict[str, object]],
     entrance_stride: int,
+    progress_every: int = 0,
 ) -> list[dict[str, object]]:
     """Build compressed row/entrance summaries on top of exact active-cell rows."""
-    items = catalog_summaries(max_n=max_n, positive_d_only=positive_d_only)
-    bundles = build_row_bundles(catalog_items=items)
+    bundles = build_row_bundles(catalog_items=catalog_items)
     detail_rows = build_active_phase_support_rows_from_bundles(
         bundles=bundles,
         entrance_stride=entrance_stride,
+        progress_every=progress_every,
     )
     grouped: dict[tuple[int, int, int], list[dict[str, object]]] = defaultdict(list)
     for row in detail_rows:
@@ -905,8 +1285,10 @@ def build_active_phase_summary_rows(
 
     rows: list[dict[str, object]] = []
     for (n, u, entrance), items in sorted(grouped.items()):
-        min_gap_row = min(items, key=lambda item: float(item["selector_gap"]))
-        min_ratio_row = min(items, key=lambda item: float(item["selector_ratio"]))
+        min_gap_row = min(items, key=exact_selector_gap_from_row)
+        min_ratio_row = min(items, key=exact_selector_ratio_from_row)
+        min_gap = min(exact_selector_gap_from_row(item) for item in items)
+        min_ratio = min(exact_selector_ratio_from_row(item) for item in items)
         rows.append(
             {
                 "n": n,
@@ -919,8 +1301,14 @@ def build_active_phase_summary_rows(
                 "corridor_type_hist": jsonish(dict(Counter(str(item["expected_corridor_type"]) for item in items))),
                 "local_gap_hist": jsonish(dict(Counter(str(item["local_gap_context"]) for item in items))),
                 "harmful_middle_nonempty_count": sum(int(item["harmful_middle_nonempty"]) for item in items),
-                "min_selector_gap": min(float(item["selector_gap"]) for item in items),
-                "min_selector_ratio": min(float(item["selector_ratio"]) for item in items),
+                "min_selector_gap": str(min_gap),
+                "min_selector_gap_log2": math.log2(abs(min_gap)) if min_gap != 0 else "",
+                "min_selector_ratio": f"{min_ratio.numerator}/{min_ratio.denominator}",
+                "min_selector_ratio_log2": (
+                    math.log2(min_ratio.numerator) - math.log2(min_ratio.denominator)
+                    if min_ratio.numerator > 0
+                    else ""
+                ),
                 "max_W_p": max(int(item["W_p"]) for item in items),
                 "worst_gap_phase": int(min_gap_row["p"]),
                 "worst_gap_phase_family": str(min_gap_row["ostrowski_digits"]),
@@ -933,15 +1321,14 @@ def build_active_phase_summary_rows(
 
 def build_factor_carry_interface_rows(
     *,
-    max_n: int,
-    positive_d_only: bool,
+    catalog_items: list[dict[str, object]],
     radius: int,
     state_bits: int,
     entrance_stride: int,
+    progress_every: int = 0,
 ) -> list[dict[str, object]]:
     """Join AB local/terminal factors to observed carry-state families."""
-    items = catalog_summaries(max_n=max_n, positive_d_only=positive_d_only)
-    bundles = build_row_bundles(catalog_items=items)
+    bundles = build_row_bundles(catalog_items=catalog_items)
     aggregates: dict[tuple[str, str, str], dict[str, object]] = {}
     row_carry_states: dict[tuple[int, int], set[str]] = defaultdict(set)
     row_bad_states: dict[tuple[int, int], int] = defaultdict(int)
@@ -1021,6 +1408,7 @@ def build_factor_carry_interface_rows(
     active_rows = build_active_phase_support_rows_from_bundles(
         bundles=bundles,
         entrance_stride=entrance_stride,
+        progress_every=progress_every,
     )
 
     for row in active_rows:
@@ -1076,6 +1464,165 @@ def build_factor_carry_interface_rows(
     return rows
 
 
+def log2_fraction(value: Fraction) -> float:
+    """Return `log2(value)` for a positive rational."""
+    if value <= 0:
+        raise ValueError("value must be positive")
+    return math.log2(value.numerator) - math.log2(value.denominator)
+
+
+def build_row_cn_scan_rows(
+    *,
+    catalog_items: list[dict[str, object]],
+    entrance_stride: int,
+    centered_gate_list: tuple[Fraction, ...],
+    floor_gate: Fraction,
+    progress_every: int = 0,
+) -> list[dict[str, object]]:
+    """Build row-level summaries for positive-D scans at one or more `C/n` gates."""
+    all_rows: list[dict[str, object]] = []
+    supported_items = [
+        item
+        for item in catalog_items
+        if is_ab_model_supported(int(item["n"]), int(item["u"]))
+    ]
+    bundles = build_row_bundles(catalog_items=supported_items)
+    bundle_by_row = {
+        (int(bundle.summary["n"]), int(bundle.summary["u"])): bundle
+        for bundle in bundles
+    }
+
+    for centered_gate in centered_gate_list:
+        grouped: dict[tuple[int, int], list[dict[str, object]]] = defaultdict(list)
+        if bundles:
+            detail_rows = build_active_phase_support_rows_from_bundles(
+                bundles=bundles,
+                entrance_stride=entrance_stride,
+                centered_gate=centered_gate,
+                floor_gate=floor_gate,
+                progress_every=progress_every,
+            )
+            for row in detail_rows:
+                grouped[(int(row["n"]), int(row["u"]))].append(row)
+
+        for summary in catalog_items:
+            n = int(summary["n"])
+            u = int(summary["u"])
+            v = n - u
+            key = (n, u)
+            upper_positive_u = max_one_count_positive_denom(n)
+            epsilon = float(summary["epsilon"])
+            ratio_gap = (n / u) - math.log2(3)
+            ab_supported = is_ab_model_supported(n, u)
+            row_items = grouped.get(key, [])
+
+            row: dict[str, object] = {
+                "n": n,
+                "u": u,
+                "v": v,
+                "row_type": summary["row_type"],
+                "catalog_notes": summary["catalog_notes"],
+                "positive_D": int(u <= upper_positive_u),
+                "ab_model_supported": int(ab_supported),
+                "max_positive_u": upper_positive_u,
+                "u_gap_to_positive_boundary": upper_positive_u - u,
+                "epsilon": f"{epsilon:.15f}",
+                "ratio_gap": f"{ratio_gap:.15f}",
+                "centered_gate": str(centered_gate),
+                "floor_gate": str(floor_gate),
+            }
+
+            if not ab_supported:
+                row.update(
+                    {
+                        "sampled_entrance_count": 0,
+                        "active_cell_count": 0,
+                        "harmful_middle_nonempty_count": 0,
+                        "entrance_harmful_middle_count": 0,
+                        "min_selector_gap": "",
+                        "min_selector_gap_log2": "",
+                        "min_selector_ratio": "",
+                        "min_selector_ratio_log2": "",
+                        "max_W_p": "",
+                        "window_type_hist": jsonish({}),
+                        "corridor_type_hist": jsonish({}),
+                        "gap_alphabet": "",
+                        "ab_floor_log2": "",
+                        "cold_barina_flag": "",
+                        "sampled_cn_status": "unsupported-outside-ab-strip",
+                    }
+                )
+                all_rows.append(row)
+                continue
+
+            bundle = bundle_by_row[key]
+            ab_floor_log2 = log2_fraction(bundle.ab_floor)
+            cold_barina_flag = int(bundle.ab_floor < 2**71)
+            row.update(
+                {
+                    "gap_alphabet": jsonish(sorted(set(bundle.support_gaps))),
+                    "ab_floor_log2": f"{ab_floor_log2:.9f}",
+                    "cold_barina_flag": cold_barina_flag,
+                }
+            )
+
+            if not row_items:
+                row.update(
+                    {
+                        "sampled_entrance_count": 0,
+                        "active_cell_count": 0,
+                        "harmful_middle_nonempty_count": 0,
+                        "entrance_harmful_middle_count": 0,
+                        "min_selector_gap": "",
+                        "min_selector_gap_log2": "",
+                        "min_selector_ratio": "",
+                        "min_selector_ratio_log2": "",
+                        "max_W_p": 0,
+                        "window_type_hist": jsonish({}),
+                        "corridor_type_hist": jsonish({}),
+                        "sampled_cn_status": "no-active-cells-sampled",
+                    }
+                )
+                all_rows.append(row)
+                continue
+
+            harmful_entrances = sum(
+                1
+                for _, items in defaultdict(list, {
+                    entrance: [item for item in row_items if int(item["entrance"]) == entrance]
+                    for entrance in {int(item["entrance"]) for item in row_items}
+                }).items()
+                if any(int(item["harmful_middle_nonempty"]) == 1 for item in items)
+            )
+            corridor_hist = Counter(str(item["expected_corridor_type"]) for item in row_items)
+            harmful_count = sum(int(item["harmful_middle_nonempty"]) for item in row_items)
+            status = "sampled-no-harmful-middle" if harmful_count == 0 else "sampled-harmful-middle"
+            min_gap = min(exact_selector_gap_from_row(item) for item in row_items)
+            min_ratio = min(exact_selector_ratio_from_row(item) for item in row_items)
+            row.update(
+                {
+                    "sampled_entrance_count": len({int(item["entrance"]) for item in row_items}),
+                    "active_cell_count": len(row_items),
+                    "harmful_middle_nonempty_count": harmful_count,
+                    "entrance_harmful_middle_count": harmful_entrances,
+                    "min_selector_gap": str(min_gap),
+                    "min_selector_gap_log2": math.log2(abs(min_gap)) if min_gap != 0 else "",
+                    "min_selector_ratio": f"{min_ratio.numerator}/{min_ratio.denominator}",
+                    "min_selector_ratio_log2": (
+                        math.log2(min_ratio.numerator) - math.log2(min_ratio.denominator)
+                        if min_ratio.numerator > 0
+                        else ""
+                    ),
+                    "max_W_p": max(int(item["W_p"]) for item in row_items),
+                    "window_type_hist": jsonish(dict(Counter(str(item["window_type"]) for item in row_items))),
+                    "corridor_type_hist": jsonish(dict(corridor_hist)),
+                    "sampled_cn_status": status,
+                }
+            )
+            all_rows.append(row)
+    return all_rows
+
+
 def parse_args() -> argparse.Namespace:
     """Parse CLI args."""
     parser = argparse.ArgumentParser(description=__doc__)
@@ -1089,15 +1636,28 @@ def parse_args() -> argparse.Namespace:
             "ab-active-phase-support",
             "ab-active-phase-summary",
             "ab-factor-carry-interface",
+            "ab-row-cn-scan",
         ],
     )
+    parser.add_argument("--row-source", choices=["catalog", "positive-d-grid"], default="catalog")
     parser.add_argument("--max-n", type=int, default=20_000)
+    parser.add_argument("--min-n", type=int, default=1)
     parser.add_argument("--max-n-list", default="5000,10000,20000,40000,80000")
     parser.add_argument("--radius-list", default="4,6,8,12")
     parser.add_argument("--radius", type=int, default=8)
     parser.add_argument("--entrance-stride", type=int, default=1)
     parser.add_argument("--state-bits", type=int, default=DEFAULT_STATE_BITS)
     parser.add_argument("--positive-d-only", action="store_true")
+    parser.add_argument("--row-n", type=int)
+    parser.add_argument("--row-u", type=int)
+    parser.add_argument("--u-min", type=int)
+    parser.add_argument("--u-max", type=int)
+    parser.add_argument("--u-step", type=int, default=1)
+    parser.add_argument("--max-rows", type=int)
+    parser.add_argument("--centered-gate-list", default="10")
+    parser.add_argument("--floor-gate", default="3/20")
+    parser.add_argument("--progress-every", type=int, default=0)
+    parser.add_argument("--estimate-runtime", action="store_true")
     parser.add_argument("--report-prefix", default=DEFAULT_REPORT_PREFIX)
     return parser.parse_args()
 
@@ -1106,19 +1666,64 @@ def main() -> None:
     """Run the selected Layer 1.5 report."""
     args = parse_args()
     radius_list = parse_int_list(args.radius_list)
+    centered_gate_list = parse_fraction_list(args.centered_gate_list)
+    floor_gate = Fraction(args.floor_gate)
     prefix = Path(args.report_prefix)
+    estimate_radius_list = radius_list if args.report != "ab-factor-carry-interface" else (args.radius,)
+    estimate_max_n = args.max_n if args.report != "ab-terminal-factor-exhaustion" else max(parse_int_list(args.max_n_list))
+    selected_items = selected_row_summaries(
+        row_source=args.row_source,
+        max_n=estimate_max_n,
+        positive_d_only=args.positive_d_only,
+        min_n=args.min_n,
+        u_step=args.u_step,
+        u_min=args.u_min,
+        u_max=args.u_max,
+        row_n=args.row_n,
+        row_u=args.row_u,
+        max_rows=args.max_rows,
+    )
+    unsupported_rows = [
+        (int(item["n"]), int(item["u"]))
+        for item in selected_items
+        if not is_ab_model_supported(int(item["n"]), int(item["u"]))
+    ]
+    if unsupported_rows and args.report != "ab-row-cn-scan":
+        raise SystemExit(
+            "selected rows include entries outside the current AB strip "
+            f"(need v<=u<2v for AB/Sturmian reports): {unsupported_rows[:8]}"
+        )
+    estimate_items = (
+        selected_items
+        if args.report != "ab-row-cn-scan"
+        else [
+            item
+            for item in selected_items
+            if is_ab_model_supported(int(item["n"]), int(item["u"]))
+        ]
+    )
+    estimate_bundles = build_row_bundles(
+        catalog_items=estimate_items
+    )
+    estimate = complexity_estimate(
+        report=args.report,
+        bundles=estimate_bundles,
+        entrance_stride=args.entrance_stride,
+        radius_list=estimate_radius_list,
+    )
+    print_complexity_estimate(estimate)
+    if args.estimate_runtime:
+        return
 
     if args.report == "ab-sturmian-foundation":
         rows = build_foundation_rows(
-            max_n=args.max_n,
-            positive_d_only=args.positive_d_only,
+            catalog_items=selected_items,
             radius_list=radius_list,
         )
         path = prefix.parent / f"{prefix.name}_foundation_n{args.max_n}.csv"
     elif args.report == "ab-local-factor-language":
         rows = build_local_factor_language_rows(
-            max_n=args.max_n,
-            positive_d_only=args.positive_d_only,
+            catalog_items=selected_items,
             radius_list=radius_list,
             state_bits=args.state_bits,
         )
@@ -1133,25 +1738,34 @@ def main() -> None:
         path = prefix.parent / f"{prefix.name}_terminal_factor_exhaustion.csv"
     elif args.report == "ab-active-phase-support":
         rows = build_active_phase_support_rows(
-            max_n=args.max_n,
-            positive_d_only=args.positive_d_only,
+            catalog_items=selected_items,
             entrance_stride=args.entrance_stride,
+            progress_every=args.progress_every,
         )
         path = prefix.parent / f"{prefix.name}_active_phase_support_n{args.max_n}_e{args.entrance_stride}.csv"
     elif args.report == "ab-active-phase-summary":
         rows = build_active_phase_summary_rows(
-            max_n=args.max_n,
-            positive_d_only=args.positive_d_only,
+            catalog_items=selected_items,
             entrance_stride=args.entrance_stride,
+            progress_every=args.progress_every,
         )
         path = prefix.parent / f"{prefix.name}_active_phase_summary_n{args.max_n}_e{args.entrance_stride}.csv"
+    elif args.report == "ab-row-cn-scan":
+        rows = build_row_cn_scan_rows(
+            catalog_items=selected_items,
+            entrance_stride=args.entrance_stride,
+            centered_gate_list=centered_gate_list,
+            floor_gate=floor_gate,
+            progress_every=args.progress_every,
+        )
+        path = prefix.parent / f"{prefix.name}_row_cn_scan_n{args.max_n}_e{args.entrance_stride}.csv"
     else:
         rows = build_factor_carry_interface_rows(
-            max_n=args.max_n,
-            positive_d_only=args.positive_d_only,
+            catalog_items=selected_items,
             radius=args.radius,
             state_bits=args.state_bits,
             entrance_stride=args.entrance_stride,
+            progress_every=args.progress_every,
         )
         path = prefix.parent / f"{prefix.name}_factor_carry_interface_n{args.max_n}_r{args.radius}_e{args.entrance_stride}.csv"
 
