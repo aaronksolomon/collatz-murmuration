@@ -372,7 +372,7 @@ audit that subclaim.
 **Prior L1B working docs**:
 - `docs/research/lemma1b-low-entry-damage-spike.md` — L1B low-entry damage structure, Case A/B
 - `docs/research/lemma1b-asymptotic-collapse-summary.md` — terminal-deficit-1 normal form
-- `docs/research/arch-s-adic-sturmian-directions.md` — Sturmian/2-adic/S-adic research space
+- `docs/research/integer-admissibility/abc-program-directions.md` — ABC program: Archimedean–Beatty–Carry synthesis
 
 **D1 proof** (proved): `docs/research/d1-work.md`
 
