@@ -55,6 +55,13 @@ uv run ruff format tests tools collatz/cycles.py
 - Use `working_data/` for persistent local research outputs that should remain
   untracked, `data/` for small reviewed datasets or summaries that should be
   preserved with the repo, and `tmp/` only for disposable scratch.
+- For probe runs, default to durable machine-readable outputs in
+  `working_data/`, especially `.csv` files for each run or run series.
+- When a probe has multiple related runs, maintain one summary/report markdown
+  file in `working_data/` with a consistent topic name tied to those `.csv`
+  outputs rather than creating separate interpretation notes for each run.
+- In that summary/report file, cross-link the actual `.csv` outputs and keep
+  both the raw data locations and the current interpretation together.
 - Long-running research jobs should stream progress.  Prefer tools that accept
   a progress option such as `--progress-every`; redirect both stdout and stderr
   to a `working_data/*.log` file and write durable outputs to `working_data/`.
@@ -108,6 +115,9 @@ uv run ruff format tests tools collatz/cycles.py
   `working_data/` when feasible and link the image paths from the relevant
   working note or research doc.  Prefer compact visual summaries alongside
   numeric tables when they make a signal easier to audit later.
+- Prefer a single maintained `working_data/*summary*.md` or similarly named
+  report file per probe topic, updated as new runs are added, with links to the
+  corresponding raw `.csv` files.
 
 ## Math Notation in Markdown (`docs/research/`)
 

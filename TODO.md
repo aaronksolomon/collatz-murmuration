@@ -241,6 +241,108 @@ workspace safety, documentation, testing, tooling, and cleanup.
 - [ ] Normalize file and directory names that contain spaces once imports and references are stable.
 - [ ] Ensure local PDFs are ignored and remove any tracked PDFs only with explicit approval.
 
+## Priority: P0 Theory-Result Index
+
+Added 2026-06-29. Build `docs/research/theory-result-index.md`: a concise,
+category-grouped catalog of every named lemma/theorem across the research
+notes, each tagged with a status from the fixed taxonomy below. Skip lemmas
+that live only in `archive/` subfolders (any folder named `archive/`) —
+treat those as superseded/non-canonical by convention; only re-include a
+result if a non-archived doc still states or relies on it.
+
+**Status taxonomy** (fixed, use exactly these labels):
+
+- **Open** — stated, not yet proved, disproved, or certified.
+- **Proved** — complete symbolic/logical argument.
+- **Data-supported** — no counterexample found in computational search; not a proof.
+- **Certified** — verified by an automated certificate/checker over a stated finite range (give the range).
+- **Falsified** — counterexample found / disproved.
+- **Superseded** — replaced by a later cleaner/stronger statement; kept for provenance only.
+
+**Stages** (work one at a time, update this checklist as each completes):
+
+- [x] Stage 0 — scaffold `docs/research/theory-result-index.md` with the
+  status legend and one section per topic subfolder.
+- [x] Stage 1 — `cycle-bounds/` + `ab-minimax/`: AB minimax theorem, finite
+  cycle-length bound, Hamming-2 large-row deficit, cyclic-matrix-lattice results.
+- [x] Stage 2 — `integer-admissibility/` part A (non-archive only):
+  `floor-phase-work/` (Lemmas A–F, Beatty/Christoffel/Hensel chain, Lemma F
+  automaton) and `lemma1-work/` + `d1-d3-work/` (L1B branch lemmas, D1/D3).
+- [x] Stage 3 — `integer-admissibility/` part B (non-archive only):
+  `lemma5-work/` (cap-residue sublemmas, L5B scale proof, global-pullback
+  positivity, two-contact program) plus the v4-frozen outline and IAP
+  directions status table.
+- [x] Stage 4 — `rho-cascade/` + `hercher/`: dyadic affine cascade exact
+  results, local-ladder conjecture, effective-diffuseness theorem target,
+  Knight high-cycle bridge.
+- [x] Stage 5 — `integer-supply/` + `generalized-cycles/` + `torus-analytic/`:
+  integer-supply cylinder/scale-cap results, generalized `mx+q` fiber
+  formula and hit-table findings, torus closure equation derivation.
+- [x] Stage 6 — `surveys/` + cross-cutting root docs + final pass: wrote
+  Surveys And Cross-Cutting section (surveys/ has no named results; added
+  Target A–E and AB/Sturmian Selector Lift Gap Conjecture from
+  `arch-s-adic-sturmian-directions.md`); fixed 9 entries missing algebraic
+  expressions; added Notation And Glossary section (~80 symbols/terms).
+
+## Priority: P1 Working Data Index and Organization
+
+Added 2026-07-01. Organize and index `working_data/` (~1690 root-level files:
+~250 MD reports, 616 CSVs, 340 logs, 109 .zsh scripts, plus existing subfolders).
+Folder map: `working_data/FOLDER_MAP.md`. Index files: `working_data/INDEX_REPORTS.md`
+and `working_data/INDEX_DATA.md`.
+
+**Folder groups to create (~29 new subdirs at `working_data/`):**
+`ab_layer0/`, `ab_lorenz/`, `ab_sturmian_green/`,
+`augmented_state/`, `candidate_lorenz/`, `cylinder_supply/`, `d1_d3_work/`,
+`entry_scale_trie/`, `floor_phase/`, `ga_ordering/`, `hercher/`, `l1b_hse/`,
+`l5_adversarial_cap/`, `l5_cap_windows/`, `l5_hidden_pressure/`, `l5_selector/`,
+`l5_diagnostics/`, `large_defect/`, `local_ladder/`, `residue_spectrum/`,
+`rho_cascade/`, `run_block_bridge/`, `scale_cap_ab/`, `scale_cap_symbolic/`,
+`supply/`, `terminal_deficit/`, `tnh_gen_notes/`, `torus/`, `trajectory/`.
+
+**Stages** (work one group at a time; update this checklist as each completes):
+
+- [x] Stage 0 — Define folder map (`working_data/FOLDER_MAP.md`), scaffold
+  `working_data/INDEX_REPORTS.md` and `working_data/INDEX_DATA.md`.
+- [x] Stage 1 — AB / Sturmian group: create `ab_layer0/`, `ab_lorenz/`,
+  `ab_sturmian_green/`; move matching `ab_layer0_*`, `ab_lorenz_*`,
+  `ab_green_*`, `ab_sturmian_*` files.
+- [x] Stage 2 — Augmented state, candidate Lorenz: create `augmented_state/`,
+  `candidate_lorenz/`; move matching files.  All `abc_*` files left untouched
+  (WIP — do not move or reorganize).
+- [x] Stage 3 — Cylinder/supply/ext-tail: create `cylinder_supply/`, `supply/`;
+  move `cylinder_*`, `integer_tail_*`, `prefix_*`, `two_sided_cylinder_*`,
+  `ext_tail_survey_*`, `supply_*` files.
+- [x] Stage 4 — D1/D3, entry/trie, floor phase, GA, Hercher, local ladder,
+  rho cascade, run block bridge: create the corresponding folders; move
+  matching files.
+- [x] Stage 5 — L1B/HSE group: create `l1b_hse/`; move `l1b_*`,
+  `high_suffix_escape_*`, `low_entry_range_*`, `l5_l1b_*` files.
+- [x] Stage 6 — L5 group: create `l5_adversarial_cap/`, `l5_cap_windows/`,
+  `l5_hidden_pressure/`, `l5_selector/`, `l5_diagnostics/`; move all `l5_*`
+  and `l5b_*` files by prefix.
+- [x] Stage 7 — Scale cap / symbolic / residue / torus / trajectory / terminal:
+  create `scale_cap_ab/`, `scale_cap_symbolic/`, `residue_spectrum/`, `torus/`,
+  `trajectory/`, `terminal_deficit/`, `large_defect/`; move matching files.
+- [x] Stage 8 — tnh-gen notes: create `tnh_gen_notes/`; move all root-level
+  `tnh_gen_*.md` input/output packets and logs there (leave `tnh_gen_prompts/`
+  intact).
+- [x] Stage 8b — Additional families found during execution: created
+  `adversarial_trace/`, `beam_supply/`, `closure_entry/`, `funnel_jobs/`,
+  `hard_band_high_row/`, `integer_cone/`, `integer_itinerary/`,
+  `low_entry_mtail/`, `misc_infra/`, `phase_structure/`, `return_window/`,
+  `run_scripts/`, `step3/`, `step4/`, `word_cylinder/`; moved all matching
+  files.  Root now contains only `abc_*` (WIP) and index/planning files.
+- [x] Stage 9 — Build `INDEX_REPORTS.md`: read each MD report in each subfolder
+  and write a one-to-three line entry: report name, tool/probe that generated
+  it, research topic, key findings or status. **Done 2026-07-02** — 30 sections,
+  2,280 lines covering all research folders.
+- [x] Stage 10 — Build `INDEX_DATA.md`: for each CSV family (grouped by
+  probe name and row parameters), write a catalog entry: filename pattern,
+  tool, parameters, what is stored, cross-link to the relevant MD report.
+  **Done 2026-07-02** — 1,268 lines covering all CSV families across root-level
+  and miscellaneous probe folders.
+
 ## Open Decisions
 
 - [ ] Choose final package name: keep `collatz` or use a more specific project name.
