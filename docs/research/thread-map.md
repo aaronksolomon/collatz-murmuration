@@ -5,6 +5,39 @@ tools, and research notes. The detailed notebook-by-notebook triage remains in
 `../notebook-theme-map.md`; this note records the durable themes that should
 guide documentation and extraction work.
 
+## ABC Program — Current Active Research Synthesis
+
+The three main threads of this project have converged into a single intersecting
+space called the **ABC program** (formal name: Archimedean--S-adic--Sturmian
+selector space, $S=\{2,3,\infty\}$):
+
+- **A — Archimedean:** real/floor window geometry; AB envelope; Haar-weighted
+  loss; torus closure coordinate $\Xi=R$.  Primary sources: `integer-supply/`,
+  `torus-analytic/torus-cycle-closure-equation.md`.
+- **B — Beatty/S-adic:** mechanical word structure; Ostrowski/Christoffel cap
+  geometry; Sturmian support language; Beatty defect path $\eta_k$.  Primary
+  sources: `rho-cascade/` (local-ladder conjecture), floor-phase Beatty formula
+  in `integer-admissibility/floor-phase-selector-work.md`.
+- **C — Carry:** 2-adic integer admissibility; parity cylinder; terminal carry
+  alignment; selector gap obstruction (L5-main).  Primary sources: `integer-admissibility/`.
+
+**Synthesis document:** `integer-admissibility/abc-program-directions.md`
+(unified 2026-06-29; ABC = Archimedean–Beatty–Carry).
+
+**Historical arc:** The integer-supply program began as "Step 3" of an earlier
+three-step cycle-exclusion program (Step 1: row/denominator; Step 2:
+symbolic/floor; Step 3: integer supply as outer filter).  Empirical Step 3 work
+discovered the AB floor--Haar-loss connection, which fed back into the IAP and
+sharpened the floor-phase/selector formulation.  The IAP in turn discovered the
+Beatty/Sturmian cap geometry, yielding the current three-tier ABC intersection.
+Filenames prefixed `step3-` refer to this earlier Step 3 decomposition, **not**
+to a step in the IAP proof chain (L1--L7).
+
+**Named result index:** `theory-result-index.md` catalogs all named lemmas and
+theorems across the repository with status labels.
+
+---
+
 ## Active $\rho$ Recurrence / Haar Cascade
 
 Core question: what can be proved about the shifted $\rho$ recurrence itself,
@@ -296,7 +329,7 @@ Current written source:
 - `integer-admissibility/floor-phase-selector-work.md`
 - `integer-admissibility/floor-phase-selector-work-2.md`
 - `integer-admissibility/terminal-carry-rigidity-proof-work.md`
-- `integer-admissibility/arch-s-adic-sturmian-directions.md`
+- `integer-admissibility/abc-program-directions.md`
 - `integer-admissibility/lemma5b-final-scale-proof.md`
 - `integer-admissibility/lemma5-cap-residue-sublemmas.md`
 - `integer-admissibility/lemma5-cap3-followon-spike.md`

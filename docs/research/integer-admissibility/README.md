@@ -27,8 +27,8 @@ v4 status snapshot; use `iap-directions` for ongoing work.
 
 | File | Contents |
 |---|---|
-| `arch-s-adic-sturmian-directions.md` | S-adic/Sturmian/2-adic research directions for bounded-excursion and terminal-carry; Ostrowski/Christoffel literature pointers |
-| `ab-sturmian-layer-directions.md` | AB/Sturmian layer directions |
+| `abc-program-directions.md` | ABC program synthesis: Archimedean–Beatty–Carry; core objects, layer structure (incl. Layer 1.5 terminal factor exhaustion), theorem targets, selector lift gap, forced corridor, Lemma F model, interface contract |
+| `abc-layer2-work.md` | Layer 2 handoff seed: established Layer 1.5 algebra/evidence, active-cell mechanics, parent-anchor endpoint interface, and current coding/theory targets |
 
 ---
 

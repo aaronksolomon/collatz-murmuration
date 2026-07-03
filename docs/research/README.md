@@ -7,7 +7,8 @@ named results, and status summaries should be reflected here.
 ## Folder Structure
 
 Navigation and index files stay at this root level:
-`README.md` (this file), `thread-map.md`, `priorities.md`.
+`README.md` (this file), `thread-map.md`, `priorities.md`,
+`theory-result-index.md`, `theoretical-overview-map.md`.
 
 Topic subfolders (each has its own `README.md`):
 
@@ -15,8 +16,8 @@ Topic subfolders (each has its own `README.md`):
 |---|---|
 | `ab-minimax/` | AB minimax theorem, H2 neighborhood proofs, algebraic formalization |
 | `cycle-bounds/` | Core cycle framework, integer criterion, finite cycle-length bounds |
-| `integer-admissibility/` | IAP proof outlines, L1B/L5 work, floor-phase selector, terminal-carry rigidity, step3/step4 proof notes |
-| `integer-supply/` | Integer supply programs, cylinder/tail-cap programs, scored cross-domain dashboard |
+| `integer-admissibility/` | IAP proof outlines, L1B/L5 work, floor-phase selector, terminal-carry rigidity, step3/step4 proof notes; ABC Carry (C) thread |
+| `integer-supply/` | Integer supply programs, cylinder/tail-cap programs, scored cross-domain dashboard; ABC Archimedean (A) thread; historical Step 3 predecessor to IAP |
 | `rho-cascade/` | Shifted-$\rho$ dyadic cascade, Haar recurrences, local-ladder conjecture |
 | `hercher/` | Hercher admissibility, local-minimum affine systems, Knight bridge |
 | `generalized-cycles/` | Generalized $mx+q$ cycles, $Q_{\text{odd}}$, symbolic cosets |
@@ -53,10 +54,16 @@ Topic subfolders (each has its own `README.md`):
 - `generalized-cycles/3xq-cycle-fiber-map-primitive-small.md` records the exact primitive-word
   map to least `3x+q` offset fibers for `n <= 12`, with a Bokeh HTML view and
   a first Hercher-generalization read.
-- `theoretical-overview-map.md` gives a high-level map of the current
-  obstruction picture: symbolic dynamics, cyclic quotients, denominator
-  arithmetic, generalized `mx+d` probes, and analogies with larger
-  Diophantine problems.
+- `theory-result-index.md` is the canonical catalog of all named lemmas and
+  theorems across the repository, grouped by area and tagged with status
+  (Open / Proved / Data-supported / Certified / Falsified / Superseded).
+  This is the primary reference for result provenance; it supersedes the
+  older `theoretical-overview-map.md`.
+- `theoretical-overview-map.md` is a legacy high-level map of the
+  obstruction picture (symbolic dynamics, cyclic quotients, denominator
+  arithmetic, generalized `mx+d` probes).  It predates the ABC program
+  framing and the theory-result-index; retained for historical context but
+  not actively maintained.  Candidate for archiving.
 - `generalized-cycles/q-odd-status.md` records the current conclusion that $Q_{\text{odd}}$ and
   the $\mathbb{Z}/D\mathbb{Z}$ normal form are useful infrastructure and
   negative controls, but are parked as the main route to a stronger
@@ -222,9 +229,9 @@ Topic subfolders (each has its own `README.md`):
 - `archive/integer-admissibility-program-status-2026-06-17.md` is the archived
   dated status snapshot from before the shifted-margin simplification.  Keep it
   for historical orientation, not as the current proof target.
-- `integer-admissibility/arch-s-adic-sturmian-directions.md` records the
-  S-adic / Sturmian / 2-adic research directions for the bounded-excursion and
-  terminal-carry problems, including Ostrowski/Christoffel literature pointers.
+- `integer-admissibility/abc-program-directions.md` is the unified ABC program
+  synthesis (Archimedean–Beatty–Carry); covers core objects, layer structure,
+  theorem targets, selector lift gap, forced corridor, and Lemma F model.
 - `integer-admissibility/hard-band-trajectory-scale-experiments.md` records the
   hard-band trajectory scale experiments supporting the scale/cap obstruction.
 - `integer-admissibility/gpt55-crux-review.md` is the GPT-5.5 crux review for
