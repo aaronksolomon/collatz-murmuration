@@ -1,5 +1,17 @@
 # Theoretical Overview Map
 
+> **Status: Legacy / Candidate for Archiving**
+>
+> This document predates the ABC program framing (Archimedean--Beatty--Carry,
+> 2026-06-25) and the `theory-result-index.md` catalog (2026-06-29).  It is
+> no longer actively maintained.  For current orientation use:
+> - `thread-map.md` — active research thread map with ABC program section
+> - `theory-result-index.md` — canonical named-result catalog with status labels
+> - `integer-admissibility/arch-s-adic-sturmian-directions.md` — ABC synthesis
+>
+> Retained here for historical context (SNF framing, generalized `mx+d` setup,
+> Diophantine analogies).  Candidate for moving to `archive/`.
+
 This note gives a high-level map of the current Collatz research threads in this
 repository. It is meant as orientation rather than a proof note: where the
 recent matrix/SNF work sits, what it clarifies, and which analogies to larger

@@ -508,6 +508,67 @@ The L5-main selector theorem can be viewed as target avoidance in this space.
 
 ## 6. Proposed research layers
 
+### Layer 0: Off-critical Archimedean regime
+
+Before the mixed selector/carry layers, isolate the rows where the problem is
+already essentially Archimedean.
+
+Working interpretation:
+
+```text
+critical row space
+  = positive-D Diophantine near-miss rows
+    with n/u close to log_2 3 from above,
+    i.e. the convergent / semiconvergent stress regime
+
+Layer 0
+  = rows with u far outside that critical regime
+```
+
+This should be the first proof-facing step of the program.
+
+Reason:
+
+```text
+the AB minimax theorem is a fixed-row result;
+the current repo-level global claim away from near-miss rows is
+  AB minimax + known verification,
+not the newer selector/carry machinery.
+```
+
+So Layer 0 should make explicit what the AB proof and row-envelope work already
+buy us before entering the hard near-critical domain.
+
+Tasks:
+
+1. State a clean off-critical row domain in row parameters, using one or more
+   of:
+   - distance of `n/u` from `log_2 3`,
+   - lower bounds on `D = 2^n - 3^u`,
+   - non-membership in the convergent / semiconvergent stress families.
+2. Record exactly what AB minimax gives there:
+   fixed-row minimax, outer reduction to AB rows, and the row envelope for
+   `m_A`.
+3. Separate the already-discharged cold-row consequence
+   `m_A < 2^71 -> AB minimax + Barina excludes cycles`
+   from the genuinely open hot-row domain.
+4. Test whether a stronger theorem is available in this off-critical region:
+   a direct Archimedean floor-loss or centered-defect statement of size `C/n`
+   without invoking carry corridors.
+5. Define the handoff boundary:
+
+   ```text
+   Layer 0 handles off-critical rows;
+   Layer 1+ begins only when the row is close enough to the critical
+   Diophantine window that AB-envelope arguments stop being decisive.
+   ```
+
+Deliverable:
+
+\[
+\text{Off-critical row theorem / cold-row-handoff theorem.}
+\]
+
 ### Layer 1: Pure AB/Sturmian geometry
 
 Study \(w_A\), \(X_A(t)\), \(h_A(t)\), \(m_A\), and \(T_{\mathrm{act}}\) independently of integer admissibility.
