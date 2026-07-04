@@ -8,7 +8,7 @@ named results, and status summaries should be reflected here.
 
 Navigation and index files stay at this root level:
 `README.md` (this file), `thread-map.md`, `priorities.md`,
-`theory-result-index.md`, `theoretical-overview-map.md`.
+`theory-result-index.md`.
 
 Topic subfolders (each has its own `README.md`):
 
@@ -58,12 +58,12 @@ Topic subfolders (each has its own `README.md`):
   theorems across the repository, grouped by area and tagged with status
   (Open / Proved / Data-supported / Certified / Falsified / Superseded).
   This is the primary reference for result provenance; it supersedes the
-  older `theoretical-overview-map.md`.
-- `theoretical-overview-map.md` is a legacy high-level map of the
+  older `archive/theoretical-overview-map.md`.
+- `archive/theoretical-overview-map.md` is a legacy high-level map of the
   obstruction picture (symbolic dynamics, cyclic quotients, denominator
   arithmetic, generalized `mx+d` probes).  It predates the ABC program
   framing and the theory-result-index; retained for historical context but
-  not actively maintained.  Candidate for archiving.
+  not actively maintained.
 - `generalized-cycles/q-odd-status.md` records the current conclusion that $Q_{\text{odd}}$ and
   the $\mathbb{Z}/D\mathbb{Z}$ normal form are useful infrastructure and
   negative controls, but are parked as the main route to a stronger
@@ -150,48 +150,57 @@ Topic subfolders (each has its own `README.md`):
   publishable subcases, hot/cold row distinction, certificate levels, survivor
   funnel, and near-term proof tracks (floor-phase, v-step absorber, L5B lift,
   rho-local ladder).
-- `integer-admissibility/l1b-work.md` is the L1B branch working note: branch
+- `integer-admissibility/abc-program-directions.md` is now the main proof-facing
+  synthesis for the active IAP route: Archimedean survivor-band geometry,
+  Beatty/Sturmian support structure, and carry/selector obstruction.
+- `integer-admissibility/abc-layer0-results.md`,
+  `integer-admissibility/abc-layer1-results.md`, and
+  `integer-admissibility/abc-layer2-results.md` are the current result-facing
+  status notes for the first three ABC layers.  Read these first for the
+  present state of the program; use the longer IAP directions doc for broader
+  framing and certificate strategy.
+- `integer-admissibility/lemma1-work/l1b-work.md` is the L1B branch working note: branch
   map, large-defect complement, HSE Case A/B status, terminal-deficit-1
   certificate data, v-step absorber, floor-phase reduction.
-- `integer-admissibility/floor-phase-selector-work.md` is the floor-phase
+- `integer-admissibility/floor-phase-work/floor-phase-selector-work.md` is the floor-phase
   selector proof ledger: normal form, top-interval reformulation, Beatty
   formula (corrected), Christoffel recursion, D<M criterion, Hensel
   one-candidate reduction, backward deficit ray, discrete-log forbidden set,
   sweep results (n≤10000, defect-Hensel probe, tight-lift survey §§1–19).
-- `integer-admissibility/floor-phase-selector-work-2.md` is the floor-phase
+- `integer-admissibility/floor-phase-work/floor-phase-selector-work-2.md` is the floor-phase
   selector defect-Hensel implementation and aggregate results for n≤10000.
-- `integer-admissibility/terminal-carry-rigidity-proof-work.md` is the
+- `integer-admissibility/floor-phase-work/terminal-carry-rigidity-proof-work.md` is the
   terminal-carry rigidity proof ledger (§§0–18+): Lemmas A–F, boundary-lock
   reformulation, boundary-branch repulsion conjecture, difference cocycles,
   automaton closure formulation, symbolic descent, Lemma F via symbolic
   finite-state descent.
-- `integer-admissibility/terminal-boundary-proof-draft.md` — boundary-proof
+- `integer-admissibility/floor-phase-work/terminal-boundary-proof-draft.md` — boundary-proof
   draft stub.
-- `integer-admissibility/d1-work.md` and `integer-admissibility/d1-d3-pivot-and-selector-crux.md`
+- `integer-admissibility/d1-d3-work/d1-work.md` and `integer-admissibility/d1-d3-work/d1-d3-pivot-and-selector-crux.md`
   record the D1 transport-collapse proof and the D1/D3 selector-crux pivot.
-- `integer-admissibility/d3-bridge-harmful-middle.md` records the D3 bridge to
+- `integer-admissibility/d1-d3-work/d3-bridge-harmful-middle.md` records the D3 bridge to
   the harmful-middle condition.
 - `integer-admissibility/l5-selector-separation-equivalence.md` and
   `integer-admissibility/l5_main_ab_rigidity_agent_memo.md` record the L5
   selector separation equivalence and the AB-rigidity agent memo.
 - `integer-admissibility/lemma5-crux-ledger.md` is the standalone external-review snapshot of the
   current L5 hard-band crux: one-cone alignment, side routes, and evidence.
-- `integer-admissibility/lemma5-cap-residue-sublemmas.md` splits the current leading L5-main
+- `integer-admissibility/lemma5-work/lemma5-cap-residue-sublemmas.md` splits the current leading L5-main
   cap-residue route into three proof debts: legal fiber normalization, cap
   endpoint dominance, and dyadic cap-residue gap.
-- `integer-admissibility/lemma5-cap-residue-core-spike.md` is the live blackboard note for the hard
+- `integer-admissibility/lemma5-work/lemma5-cap-residue-core-spike.md` is the live blackboard note for the hard
   dyadic phase comparison, including the exact cap phase numerator,
   high-block formula, and root-pullback order target.
-- `integer-admissibility/lemma5-cap3-followon-spike.md` is the active follow-on launchpad for
+- `integer-admissibility/lemma5-work/lemma5-cap3-followon-spike.md` is the active follow-on launchpad for
   Cap-3: current status, named lemma extraction, endpoint-scope sign selector,
   and next falsifiable probes.
-- `integer-admissibility/lemma5b-final-scale-proof.md` promotes the Step 4/L5B upper-contact
+- `integer-admissibility/lemma5-work/lemma5b-final-scale-proof.md` promotes the Step 4/L5B upper-contact
   endpoint no-shield argument into theorem-facing proof form, with explicit
   final-scale constants and the current Cap-3 bridge target.
-- `integer-admissibility/lemma5-global-pullback-positivity.md` is the focused working note for
+- `integer-admissibility/lemma5-work/lemma5-global-pullback-positivity.md` is the focused working note for
   proving $\Theta_{\mathrm{all}}(f,C/n)>0$ in the exact low-entry lift-zero
   branch.
-- `integer-admissibility/lemma5-two-contact-phase-program.md` extracts the independent review's
+- `integer-admissibility/lemma5-work/lemma5-two-contact-phase-program.md` extracts the independent review's
   most promising route: generate two active contacts, eliminate the singleton
   suffix phase, and test the resulting $\Xi_{i,j}$ obstruction.
 - `integer-admissibility/step3-integer-supply-spike.md` is the active append-style log for the

@@ -1,20 +1,38 @@
 # Integer Admissibility Program
 
-This folder contains all working documents for the Integer Admissibility Program (IAP):
-the proof outlines, program directions, branch-specific working notes,
-and step-by-step proof ledgers.
+This folder contains the current written source of truth for the Integer
+Admissibility Program (IAP) and its ABC synthesis:
+the proof outlines, program directions, layer-result summaries,
+branch-specific working notes, and step-by-step proof ledgers.
 
 ## Program Overview
 
-The IAP aims to establish a rigorous structural reduction of integer cycle admissibility
-to a narrow deterministic selector/carry obstruction with routing considerations.
+The IAP aims to establish a rigorous structural reduction of integer cycle
+admissibility to a narrow deterministic selector/carry obstruction with routing
+considerations.  The current active presentation of that reduction is the
+**ABC program**:
 
-**Entry point**: `integer-admissability-program-directions.md` — program framing,
-hot/cold row distinction, certificate levels (0–4), survivor funnel schema, near-term
-proof tracks.
+```text
+A = Archimedean survivor-band / cap scale
+B = Beatty / Sturmian support geometry
+C = Carry / selector / corridor admissibility
+```
 
-**Current proof outline**: `integer-admissibility-proof-outline-v4-frozen.md` — frozen
-v4 status snapshot; use `iap-directions` for ongoing work.
+**Primary entry point**: `abc-program-directions.md` — current ABC synthesis,
+layer structure, mixed invariants, and current open targets.
+
+**Current result stack**:
+
+- `abc-layer0-results.md` — Layer 0 off-critical / cold-row exclusion.
+- `abc-layer1-results.md` — Layer 1 / 1.5 Beatty-Sturmian algebra and parent-ray handoff.
+- `abc-layer2-results.md` — Layer 2 parent-anchor / clearance / word-perturbation results.
+
+**Longer program framing**: `integer-admissability-program-directions.md` —
+broader IAP framing, certificate levels, survivor funnel, and publishable-work
+strategy.
+
+**Frozen proof snapshot**: `integer-admissibility-proof-outline-v4-frozen.md` —
+historical v4 branch status; useful for provenance, not the main live entry doc.
 
 ## Proof Outline and Program Directions
 
@@ -22,15 +40,19 @@ v4 status snapshot; use `iap-directions` for ongoing work.
 |---|---|
 | `integer-admissibility-proof-outline-v4-frozen.md` | v4 frozen — L1B map, D1/D3/L5B/L5-main status |
 | `integer-admissability-program-directions.md` | IAP directions (2026-06-26): program framing, certificate levels, near-term tracks |
+| `abc-program-directions.md` | Current ABC synthesis and layer-by-layer proof-facing decomposition |
 
 ## Supporting Directions
 
 | File | Contents |
 |---|---|
 | `abc-layer0-results.md` | Main Layer 0 result summary: off-critical/cold-row exclusion is supplied by the canonical cycle-bound proof; records the survivor-band handoff used by later ABC layers |
+| `abc-layer1-results.md` | Main Layer 1 / 1.5 result summary: Beatty/Sturmian gap-word, determinant, survivor-band, and parent-ray handoff results |
+| `abc-layer2-results.md` | Main Layer 2 result summary: parent-anchor clearance, Green-response, transport cocycle, and positive-defect obstruction identities |
 | `ab-layer0-work.md` | Layer 0 interpretation note: off-critical row exclusion is supplied by the canonical cycle-bound proof; this file records the Layer 0 framing, survivor-band handoff, and notation alignment |
-| `abc-program-directions.md` | ABC program synthesis: Archimedean–Beatty–Carry; core objects, layer structure (incl. Layer 1.5 terminal factor exhaustion), theorem targets, selector lift gap, forced corridor, Lemma F model, interface contract |
-| `abc-layer2-work.md` | Layer 2 handoff seed: established Layer 1.5 algebra/evidence, active-cell mechanics, parent-anchor endpoint interface, and current coding/theory targets |
+| `abc-program-directions.md` | ABC program synthesis: Archimedean–Beatty–Carry; core objects, layer structure, theorem targets, selector lift gap, forced corridor, Lemma F model, interface contract |
+| `abc-layer1-work.md` | Layer 1 / 1.5 source ledger for the algebra promoted into `abc-layer1-results.md` |
+| `abc-layer2-work-v2.md` | Layer 2 source ledger and append-only repair/addendum behind `abc-layer2-results.md` |
 
 ---
 

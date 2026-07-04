@@ -75,13 +75,22 @@ research notes. `docs/research/thread-map.md` gives the high-level map of
 active and parked threads with current status summaries. `docs/research/priorities.md`
 tracks the active mathematical experiment queue.
 
+For the current integer-admissibility route, the main proof-facing synthesis is
+`docs/research/integer-admissibility/abc-program-directions.md`. The present
+ABC status is summarized in
+`docs/research/integer-admissibility/abc-layer0-results.md`,
+`docs/research/integer-admissibility/abc-layer1-results.md`, and
+`docs/research/integer-admissibility/abc-layer2-results.md`.
+
 Completed theorem notes: `docs/research/ab-minimax/ab-minimax-proof.md` (AB minimax),
 `docs/research/cycle-bounds/cycle-length-bound-proof.md` (finite cycle-length bound), and
 `docs/research/ab-minimax/ab-h2-large-row-deficit-proof.md` (Hamming-2 large-row deficit).
 Active IAP proof work lives in `docs/research/integer-admissibility/` — see
 `docs/research/integer-admissibility/README.md` for the folder index.
-The active floor-phase proof ledger is `docs/research/integer-admissibility/floor-phase-selector-work.md`
-and `docs/research/integer-admissibility/terminal-carry-rigidity-proof-work.md`.
+The active floor-phase / carry ledgers remain
+`docs/research/integer-admissibility/floor-phase-work/floor-phase-selector-work.md`
+and
+`docs/research/integer-admissibility/floor-phase-work/terminal-carry-rigidity-proof-work.md`.
 
 ## Explainers
 

@@ -7,7 +7,10 @@
 > no longer actively maintained.  For current orientation use:
 > - `thread-map.md` — active research thread map with ABC program section
 > - `theory-result-index.md` — canonical named-result catalog with status labels
-> - `integer-admissibility/arch-s-adic-sturmian-directions.md` — ABC synthesis
+> - `integer-admissibility/abc-program-directions.md` — ABC synthesis
+> - `integer-admissibility/abc-layer0-results.md`,
+>   `integer-admissibility/abc-layer1-results.md`,
+>   `integer-admissibility/abc-layer2-results.md` — current result-facing ABC status
 >
 > Retained here for historical context (SNF framing, generalized `mx+d` setup,
 > Diophantine analogies).  Candidate for moving to `archive/`.

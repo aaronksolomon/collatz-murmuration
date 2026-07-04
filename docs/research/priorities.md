@@ -8,71 +8,96 @@ Use this list for mathematical experiment sequencing. When a thread produces
 stable formulas, helper code, or regression examples, port those artifacts back
 into package modules, tests, or focused research notes.
 
-## Current IAP / L1B / L5 Probe Order (2026-06-28)
+## Current ABC / IAP Order (2026-07-04)
 
-The current proof-outline v4 bottleneck is the L1B-to-L5 interface: complement
-branch closure, D3/L5B theorem lift, and the L5-main selector separation
-problem.  All IAP proof documents are now organized under
-`docs/research/integer-admissibility/`.  Treat
-`docs/research/integer-admissibility/l1b-work.md` as the working L1B handoff
-note and `docs/research/integer-admissibility/floor-phase-selector-work.md` /
-`docs/research/integer-admissibility/terminal-carry-rigidity-proof-work.md` as
-the floor-phase proof ledgers.
+The active proof-facing decomposition is now the **ABC program** in
+`docs/research/integer-admissibility/abc-program-directions.md`, with current
+result summaries in:
 
-**Floor-phase selector status (2026-06-28):** The normal form, top-interval
-reformulation, Beatty formula (corrected, $X$ is odd), Christoffel recursion,
-$D<M$ criterion, Hensel one-candidate reduction, backward deficit ray, and
-discrete-log forbidden set are all proved (Lemmas A–E in the terminal-carry
-ledger).  Sweep n≤10000 shows zero violations; protection is universally via
-Hensel non-lift with slack ≥ 1 for all n > 147.  The tight-lift finite front
-(slack = 1 at $(131,82)$, $(139,87)$, $(147,92)$) is certifiable directly.
-The AB Beatty defect path $\eta_k = [-N3^{-u}-h]_{2^k}$ is the algebraic
-object; the target is $\eta_m^\pm \notin [-L+1,0]$ via boundary-branch
-repulsion within bounded q-span.  Boundary-branch repulsion is empirically
-supported (max observed q-span = 12); the automaton closure step (Lemma F via
-symbolic finite-state descent) is the remaining proof target.
+- `docs/research/integer-admissibility/abc-layer0-results.md`
+- `docs/research/integer-admissibility/abc-layer1-results.md`
+- `docs/research/integer-admissibility/abc-layer2-results.md`
 
-The immediate research/probe order is:
+Current picture:
 
-1. **D3/L5B theorem lift audit.**  Verify theorem-scope hypotheses for the
-   local L5B no-shield lemma: suffix length $N-B\ge2$, exact internal indexing,
-   endpoint tie policy, no singleton leakage, and finite/front exceptions.
-2. **Survivor funnel probe on stress rows.**  Track counts through
-   low-entry -> floor gate -> stability gate -> HSE -> terminal-deficit-1 ->
-   no absorber -> no ridge -> harmful-middle -> selector failure.  The decisive
-   statistic is whether candidates ever reach a harmful-middle / selector
-   failure after all routing filters.
-3. **Adversarial bounded-excursion DP.**  Do not attempt a Sturmian-only proof.
-   Search for the weakest singleton invariant that excludes the formal
-   all-ones/no-up-mismatch obstruction: fixed weight, bounded ones-run, prefix
-   surplus, predecessor feasibility, and $q_B<2^{2B}$-type constraints.
-4. **Floor-phase top-interval avoidance.**  Keep this as a tractable special
-   case of L5-main: prove or structurally explain why
-   $X=[N3^{-u}]_{2^{n-p^*}}$ avoids $[M-h,M-h+L-1]$ for theorem-scope rows.
-5. **Large-defect complement.**  Audit the AB high-band Barina condition and
-   use the discrepancy recurrence to look for mismatch-history invariants.
-   This remains a genuine open branch, not near closure.
+```text
+Layer 0 is effectively closed as an imported result.
+Layer 1 / 1.5 supplies the parent-ray / determinant / survivor-band handoff.
+Layer 2 supplies the parent-anchor clearance / Green-response handoff.
+Working hypothesis: Layer 2 closes all theorem-scope channels before any
+terminal hard-band / Lemma F regime is actually reached.
+```
 
-### TNH-Gen Research Tasks
+That hypothesis is now the main organizing principle for the queue below.
+Lemma F remains valuable theory, but is currently treated as a **conditional
+backstop** rather than the presumptive active bottleneck.
 
-For all substantial Collatz proof/review runs, include
-`working_data/tnh_gen_problem_space_primer_20260622.md` first, then current
-problem notes.  Prompts should ask for broad directions, reductions,
-invariants, simplifications, and failure modes unless deliberately auditing a
-specific subclaim.
+### Active Queue
 
-Launch or maintain these five broad review packets when useful:
+1. **Layer 2 theorem upgrade**
+   Promote the current clearance identities into an actual positive-defect /
+   wide-window exclusion theorem.  Main task: prove that the closure
+   contribution exceeds `Ψ_0`, equivalently `Ψ_Δ < 0`, in theorem-scope rows.
 
-1. **D3/L5B theorem-lift audit:** ask for missing hypotheses, indexing risks,
-   finite exceptions, and the shortest clean theorem statement.
-2. **Singleton invariant search:** ask what 2-adic/predecessor/run-length
-   invariant could replace the failed Sturmian-only bounded-excursion route.
-3. **Large-defect complement review:** ask for routes from the defect normal
+2. **Layer 2 theorem-facing data push**
+   Extend the current panels to a deliberate family of parent rays and defect
+   offsets.  Record `Ψ_0`, `C_Δ`, `G_prof`, `μ_Δσ_Δ`, `T_drift`, repointed
+   phase data, two-arc sign scalars, and the good-sign regime.  The point is
+   to identify which term actually drives closure and what uniform theorem
+   statement the data supports.
+
+3. **Residual reachability test**
+   Treat hard-band / terminal-boundary survival as a falsifiable question.
+   Use funnel-style and direct Layer 2 diagnostics to test whether any
+   theorem-scope candidates survive Layer 2 long enough to enter a genuine
+   Lemma F regime at all.
+
+4. **Layer 1.5 terminal-language closure**
+   Push the AB/Sturmian local-state and terminal-factor interface far enough to
+   describe the residual post-Layer-2 state space cleanly.  This is still
+   useful, but now mainly to prove that the terminal regime is sharply
+   constrained or unreachable.
+
+5. **D3/L5B theorem-lift audit**
+   Finish scope cleanup for the local no-shield lemma: theorem-scope suffix
+   length, endpoint ties, singleton leakage, and finite-front handling.
+   This remains a good lower-risk theorem branch.
+
+6. **Large-defect complement and L1B routing**
+   Keep this as a genuine open branch, but evaluate it against the sharper ABC
+   layer picture rather than the older undifferentiated IAP framing.
+
+7. **Lemma F**
+   Demoted to contingent residual theory.  Resume only if probes produce real
+   post-Layer-2 terminal-boundary survivors or if Layer 1.5 classification
+   makes a short unreachability argument impossible.
+
+### Current Working Interpretation
+
+- The main open front is no longer “close Lemma F first.”
+- The main open front is “show Layer 2 closes the active channel before the
+  terminal carry theory ever becomes dynamically relevant.”
+- The best residual theorem shape is:
+
+  ```text
+  if a theorem-scope candidate survives Layer 2,
+  then it must enter a sharply constrained residual class;
+  ideally that residual class is empty or incompatible with theorem-scope rows.
+  ```
+
+### Active TNH-Gen / External Review Prompts
+
+When using `tnh-gen` or similar review pushes, prefer prompts matched to the
+current queue:
+
+1. **Layer 2 theorem upgrade:** ask for clean sufficient criteria forcing
+   `Ψ_Δ < 0`, especially from the repointed and two-arc forms.
+2. **Residual reachability audit:** ask whether a post-Layer-2 terminal regime
+   is even logically reachable, and what the weakest bridge statement would be.
+3. **D3/L5B theorem-lift audit:** ask for missing hypotheses, indexing risks,
+   and shortest clean theorem statements.
+4. **Large-defect complement review:** ask for routes from the defect normal
    form and discrepancy recurrence to an exclusion or Barina high-band bridge.
-4. **Floor-phase interval avoidance:** ask for Beatty/Ostrowski/Christoffel or
-   mixed 2-adic approaches to excluding the top interval.
-5. **L1B/L5 broad route review:** ask for independent solution directions,
-   simplifications, alternative normal forms, or proof architecture changes.
 
 ## Current Ranking And Session Policy
 
@@ -236,10 +261,10 @@ suffix.  Use `tools/probe_high_suffix_escape.py` to track suffix slack and
 global slack separately.
 
 Latest L5 cap-residue update: the leading L5-main route is now the
-cap-residue exclusion split in `integer-admissibility/lemma5-cap-residue-sublemmas.md`.  The three
+cap-residue exclusion split in `integer-admissibility/lemma5-work/lemma5-cap-residue-sublemmas.md`.  The three
 debts are legal fiber normalization, cap endpoint dominance, and the dyadic
 cap-residue gap.  The live hard-core spike is
-`integer-admissibility/lemma5-cap3-followon-spike.md`, with `integer-admissibility/lemma5-cap-residue-core-spike.md` now
+`integer-admissibility/lemma5-work/lemma5-cap3-followon-spike.md`, with `integer-admissibility/lemma5-work/lemma5-cap-residue-core-spike.md` now
 serving as the long source ledger.  The local Cap-3 floor/P-bucket algebra is
 now reduced to the harmful-middle selector
 
@@ -250,7 +275,7 @@ Q_b in H_p
 
 The equivalent contact-residue form is
 $(R_p+d_p\mathbb Z)\cap[C_p,F_p]\ne\emptyset$.  This makes
-`integer-admissibility/lemma5b-final-scale-proof.md` part of the active Cap-3 bridge, not only a
+`integer-admissibility/lemma5-work/lemma5b-final-scale-proof.md` part of the active Cap-3 bridge, not only a
 Step 4 side branch.  The old right-side sign branch $q_p(Q_b)>m_A$ remains a
 useful sufficient pattern in data, but it is no longer the sharp theorem
 target.
@@ -263,7 +288,7 @@ Immediate L5 experiment ranking:
 
 1. Prove the bridge from a theorem-scope $Q_b\in H_p$ hit to the L5B
    upper-contact suffix class, centered damage, or a finite exception.
-2. Polish `integer-admissibility/lemma5b-final-scale-proof.md`: suffix-class hypotheses, indexing,
+2. Polish `integer-admissibility/lemma5-work/lemma5b-final-scale-proof.md`: suffix-class hypotheses, indexing,
    strictness, constants, finite-front handling, and especially the endpoint
    no-shield invariant $r_i<K\Rightarrow S_M>K$.  Treat the stronger budget as
    a diagnostic unless extra endpoint-position hypotheses are available.
@@ -337,150 +362,36 @@ structure-to-divisibility route.  But it remains valuable as generalized
 Collatz structure in its own right, especially when combined with integer
 supply and `Q_{\text{odd}}` fiber pictures.
 
-Current working order:
+Secondary active tracks, subordinate to the ABC queue above:
 
-1. **IAP floor-phase and terminal-carry closure.**  The floor-phase selector
-   theorem is now the most tractable L5-main special case, with all surrounding
-   lemmas proved and the target reduced to a single statement:
-   $\eta_m^\pm \notin [-L+1,0]$ via boundary-branch repulsion within bounded
-   q-span.  Use `integer-admissibility/floor-phase-selector-work.md` for the
-   proof ledger, `integer-admissibility/terminal-carry-rigidity-proof-work.md`
-   for Lemmas A–F and the automaton closure target.  The active tool is
-   `tools/certify_lemma_f.py` and `tools/lemma_f_symbolic_automaton.py`; the
-   next target is designing the quotient from extremal traces and showing no
-   accepted AB/Sturmian path stays in the bad mismatch cylinder past q-span
-   $B_{\rm rep} \le 12$.
-2. **D3 L5B theorem lift.**  Scope audit for the local no-shield lemma:
-   every theorem-scope L5B suffix must have $N-B \geq 2$, exact internal
-   indexing, consistent endpoint tie policy, no singleton or front leakage.
-   Local algebra is theorem-ready; remaining debt is scope alignment.
-   See `integer-admissibility/l1b-work.md` §1.4 and `tools/audit_theorem_scope.py`.
-3. **Survivor funnel on stress rows.**  Run `tools/probe_survivor_funnel.py`
-   on near-convergent rows to determine whether L5-main is ever reached
-   after all routing filters (low-entry → floor gate → stability gate →
-   HSE → terminal-deficit-1 → no absorber → no ridge → harmful-middle →
-   selector failure).
-4. **Adversarial bounded-excursion DP.**  See
-   `integer-admissibility/l1b-work.md` §4.  For each row and each start $s$,
-   compute $\min_w \max_{j\leq v}(Y_{s+j}-Y_s)$ under singleton constraints.
-   Reveals which invariant (fixed weight, bounded run, prefix surplus,
-   predecessor feasibility, $q_B < 2^{2B}$) is sufficient to exclude the
-   all-ones obstruction.
-5. **Step 3 integer-itinerary / AB-mismatch bridge.**  Work from
-   `integer-admissibility/step3-closure-cocycle-proof-sequence.md`,
-   `integer-admissibility/step3-closure-cocycle-probe-log.md`, and
-   `integer-admissibility/step3-integer-itinerary-ab-mismatch-spike.md`, with new append work in
-   `integer-admissibility/step3-centered-envelope-working-log.md` and the theorem-facing ledger in
-   `integer-admissibility/integer-admissibility-proof-outline.md`.  The immediate target is the
-   global pullback barrier:
+1. **Step 3 integer-itinerary / AB-mismatch bridge**
+   Keep working from `integer-admissibility/step3-closure-cocycle-proof-sequence.md`
+   toward the global pullback barrier `Θ_all(f,C/n) > 0`.  This remains the
+   main non-ABC theorem-facing bridge.
 
-   ```math
-   \Theta_{\text{all}}(f,C/n)>0.
-   ```
+2. **Tail/cap certification with integer-supply strata**
+   Keep `integer-supply/integer-tree-cylinder-program.md` active, but as a
+   support track for candidate-minimum/profile-slack envelopes and finite
+   integrality cutoffs rather than as a standalone symbolic-tail theory.
 
-   The shifted-margin lower-hull lemma remains the upper-contact / Step 4
-   exploitation branch:
+3. **Shifted-`ρ` dyadic recurrence / Haar cascade**
+   Continue developing the recurrence-side structure in
+   `rho-cascade/rho-dyadic-affine-cascade.md` and
+   `rho-cascade/rho-fixed-row-cascade-analysis.md`.  This remains the main
+   source of non-IAP numerator structure.
 
-   ```math
-   \inf_{X\in I_s(f,M)}\mu_s(X;f)\ge\eta.
-   ```
+4. **Negative integer-admissibility overlay**
+   Keep Hercher / Knight / divisibility probes framed as negative-control or
+   equidistribution-style questions unless they attach to a specific theorem
+   bottleneck.
 
-6. **Tail/cap certification with integer-supply strata.**  Keep
-   `integer-supply/integer-tree-cylinder-program.md` as the active theorem candidate, but do
-   not treat named cylinders as the main symbolic mechanism.  The immediate
-   target is a certified scale/cap optimizer for high-floor / low-loss fixed-row
-   words, maximizing candidate minimum and profile slack.  The concise
-   proof-facing H2 artifact is `docs/research/ab-minimax/ab-h2-large-row-deficit-proof.md`.
-   Pair the resulting envelope with finite minimum/integrality checks.
-   Use triangular residue counters and Haar-root-visible cylinders to test
-   whether actual integer supply reaches the certified dangerous strata.
-3. **Shifted-$\rho$ dyadic recurrence / Haar cascade.**  Formalize the exact
-   affine recursion, martingale normalization, Haar/Walsh scale recurrences,
-   tail mechanism, and fixed-row moment dynamic programs.  Keep the compact
-   recurrence overview in `rho-cascade/rho-dyadic-affine-cascade.md` and the active
-   row-conditioned analysis in `rho-cascade/rho-fixed-row-cascade-analysis.md`, including
-   the high-frontier effective-diffuseness theorem target.  Treat this as the
-   main source of new structural information about $\rho$.
+5. **Finite-stopping / no-divergence shadow analogue**
+   Leave as a low-priority cousin of Step 3 unless probes show a clear uniform
+   positive-denominator descent-prefix phenomenon.
 
-   **New sub-direction: cascade characteristic function to modular density.**
-   The moment DP and the modular DP (`probe_rho_modular_dp.py`) share the same
-   right-to-left recurrence.  The moment DP outputs $\mathbb E[\rho^r]$; the
-   modular DP outputs $\Pr(D\mid\rho)$.  The bridge is the characteristic
-   function:
-   $$\Pr(D\mid\rho) = \frac{1}{D}\sum_{k=0}^{D-1}\hat\mu(k/D), \qquad
-     \hat\mu(\xi) = \mathbb E[e^{2\pi i \xi\rho}].$$
-   The cascade factorizes $\hat\mu(\xi)$ as a product over bit positions.
-   A literature review (2026-06-08) found no prior work doing this for the
-   Collatz parity cascade specifically.  Active questions: (a) does the product
-   formula give a tractable closed form for small rows; (b) does it explain the
-   zero-candidate rows by showing $\hat\mu(k/D) = -1/(D-1)$ for all
-   $k \ne 0$; (c) can it bound or predict $\Pr(D\mid\rho)$ for rows outside
-   the modular DP's feasible range.  See
-   `docs/research/collatz-literature-survey.md` §7 for context.
-
-   **CF probe survey results (2026-06-08):** Five probe families across 14
-   rows ($D$ up to 500 K) all failed to find a generic spectral signal:
-   Gaussian/moment approximation gives $1/D$ regardless of row class;
-   subgroup coset structure does not explain $|\hat\mu|$; cascade-generator
-   orbits carry no elevated CF mass; $\text{rms}\times\sqrt{D}$ and peak
-   phase are unstructured and do not separate zero from open rows.  One exact
-   positive result: for $n=2u$ rows, arithmetic-progression singletons
-   $\{a,a+2,\ldots,a+2(u-1)\}$ satisfy $\rho_\text{AP}(a)=2^a\cdot D
-   \equiv 0\pmod{D}$, which fully explains the elevated singleton-subclass
-   density.  The obstruction in zero rows is not detectable by any aggregate
-   spectral statistic tried.  If revisited, the natural next step is a direct
-   algebraic identity forcing $\sum_k\hat\mu(k/D)=0$ for zero rows.
-   Full survey: `docs/research/rho-cf-spectrum-probe-survey.md`.
-4. **Negative integer-admissibility overlay.**  Frame the Hercher / Knight /
-   divisibility probes as evidence that word shape does not strongly condition
-   $D\mid\rho$.  A future useful target is a negative/equidistribution theorem
-   for $\rho\bmod D$ over structured word classes, not another broad signal
-   hunt.
-5. **Finite-stopping / no-divergence shadow analogue.**  Keep this as a
-   low-priority but potentially high-leverage cousin of Step 3.  The theorem
-   shape is: above a verified threshold $X_0$, every trajectory has some
-   positive-denominator prefix $w$ with $\rho(w)/D(n,u)<x$, hence
-   $T_w(x)<x$.  AB minimax can supply a row-wise worst-case fixed-point
-   threshold, but the missing bridge is a uniform prefix-selection result for
-   arbitrary trajectories rather than cycle-supplied near-return windows.  A
-   first probe should replay many large starts and record the first
-   positive-denominator descent prefix, its row, AB threshold, and margin
-   against the start value.
-6. **Integer-supply cross-domain dashboard.**  Maintain saved forward terminal
-   supply and survey supplied words against AB, random fixed-row baselines,
-   $\rho$/Haar mass, Hercher quantities, and modular context.  The immediate
-   practical search direction is now in service of the cylinder program:
-   diverse forward terminal supply, rooted-cylinder atlases, cumulative
-   concentration tables, and conditional low-loss extension tails.
-6. **Block-level residual and cycle-condition sharpening.**  Study
-   $\rho(b)-D(n,u)x$, $D\mid\rho$, parity-cylinder distance, reciprocal-load
-   pressure, local-minimum count, and rise/fall spacing in the same tables.
-   Keep this parked unless it is driven by a concrete metric or negative
-   theorem.
-7. **Symbolic power cosets as algebraic support.**  Use the PCS notebooks and
-   `generalized-cycles/symbolic-power-coset-mining.md` to clarify admissible parity cylinders,
-   affine semigroup/coset structure, and symbolic constraints on prefix
-   recurrences.  Keep this supporting and formula-driven unless it exposes a
-   concrete admissibility invariant.
-8. **Generalized `mx+d` extensions.**  Use generalized maps both as comparison
-   laboratories and as a legitimate generalized-Collatz project.  The new
-   $Q_{\text{odd}}$ fiber result makes stable denominator fibers literal
-   `3x+q` systems, and recent `mx+q` rasters show a mixture of chaotic residue
-   texture and regular islands worth preserving.
-9. **Torus cycle closure equation.**  Promote from visualization track to a
-   concrete analytic thread.  The cycle condition telescopes to an exact torus
-   equation $\sum_{j:\text{odd}} \log_2(1+1/(3N_j)) = \log_2(2^n/3^u)$; its
-   right side is $\approx D/(3^u\ln 2)$ for near-critical rows, giving an
-   exponential squeeze on both the peak and minimum trajectory values for any
-   cycle.  Active next steps: add $\Xi$, $R$, and torus address $\theta(b)$
-   columns to the cross-domain dashboard; run Experiments 1--3 in
-   `torus-analytic/torus-cycle-closure-equation.md`.
-9. **Direct $Q_{\text{odd}}$ boundedness.**  Park as a negative/clarifying
-   result.  Reuse the fixed-fiber recurrences and denominator facts as
-   background, but do not widen this into another main proof search.
-10. **Local ladder proof closure.**  Park proof effort unless a recurrence-side
-   or integer-admissibility use appears.  If it does, return to the proof with
-   a clearer payoff.
+6. **Generalized `mx+d` and other comparison threads**
+   Preserve as active comparison laboratories and side projects, but not as
+   front-of-queue cycle-exclusion work.
 
 Rationale:
 
@@ -702,7 +613,8 @@ Expected artifacts:
 - [x] Separate elementary prime divisibility of `2^n - 3^u` from the
   Collatz-specific question of which factors survive in reduced rational
   cycle denominators.  **Done:** separation is recorded in
-  `generalized-cycles/qodd-boundedness-recurrence.md` and `theoretical-overview-map.md`.
+  `generalized-cycles/qodd-boundedness-recurrence.md` and
+  `archive/theoretical-overview-map.md`.
 - [ ] Look for reusable examples from rational notebooks before extending the
   search.
 - [x] Track the broader rational boundedness question separately: whether every

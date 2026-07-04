@@ -17,12 +17,18 @@ selector space, $S=\{2,3,\infty\}$):
 - **B — Beatty/S-adic:** mechanical word structure; Ostrowski/Christoffel cap
   geometry; Sturmian support language; Beatty defect path $\eta_k$.  Primary
   sources: `rho-cascade/` (local-ladder conjecture), floor-phase Beatty formula
-  in `integer-admissibility/floor-phase-selector-work.md`.
+  in `integer-admissibility/floor-phase-work/floor-phase-selector-work.md`.
 - **C — Carry:** 2-adic integer admissibility; parity cylinder; terminal carry
   alignment; selector gap obstruction (L5-main).  Primary sources: `integer-admissibility/`.
 
 **Synthesis document:** `integer-admissibility/abc-program-directions.md`
-(unified 2026-06-29; ABC = Archimedean–Beatty–Carry).
+(ABC = Archimedean–Beatty–Carry).
+
+**Current result stack:**
+
+- `integer-admissibility/abc-layer0-results.md` — imported cold-row / survivor-strip handoff.
+- `integer-admissibility/abc-layer1-results.md` — parent-ray, determinant, and survivor-band handoff.
+- `integer-admissibility/abc-layer2-results.md` — parent-anchor clearance and word-perturbation handoff.
 
 **Historical arc:** The integer-supply program began as "Step 3" of an earlier
 three-step cycle-exclusion program (Step 1: row/denominator; Step 2:
@@ -324,17 +330,21 @@ Terminal-carry rigidity (current proof route for floor-phase):
 Current written source:
 
 - `integer-admissibility/integer-admissability-program-directions.md`
-- `integer-admissibility/integer-admissibility-proof-outline-v4-frozen.md`
-- `integer-admissibility/l1b-work.md`
-- `integer-admissibility/floor-phase-selector-work.md`
-- `integer-admissibility/floor-phase-selector-work-2.md`
-- `integer-admissibility/terminal-carry-rigidity-proof-work.md`
 - `integer-admissibility/abc-program-directions.md`
-- `integer-admissibility/lemma5b-final-scale-proof.md`
-- `integer-admissibility/lemma5-cap-residue-sublemmas.md`
-- `integer-admissibility/lemma5-cap3-followon-spike.md`
-- `integer-admissibility/d1-work.md`
-- `integer-admissibility/d1-d3-pivot-and-selector-crux.md`
+- `integer-admissibility/abc-layer0-results.md`
+- `integer-admissibility/abc-layer1-results.md`
+- `integer-admissibility/abc-layer2-results.md`
+- `integer-admissibility/integer-admissibility-proof-outline-v4-frozen.md`
+- `integer-admissibility/lemma1-work/l1b-work.md`
+- `integer-admissibility/floor-phase-work/floor-phase-selector-work.md`
+- `integer-admissibility/floor-phase-work/floor-phase-selector-work-2.md`
+- `integer-admissibility/floor-phase-work/terminal-carry-rigidity-proof-work.md`
+- `integer-admissibility/abc-program-directions.md`
+- `integer-admissibility/lemma5-work/lemma5b-final-scale-proof.md`
+- `integer-admissibility/lemma5-work/lemma5-cap-residue-sublemmas.md`
+- `integer-admissibility/lemma5-work/lemma5-cap3-followon-spike.md`
+- `integer-admissibility/d1-d3-work/d1-work.md`
+- `integer-admissibility/d1-d3-work/d1-d3-pivot-and-selector-crux.md`
 - `integer-admissibility/gpt55-crux-review.md`
 - `integer-admissibility/lemma1b-low-entry-damage-spike.md`
 - `integer-admissibility/lemma1b-asymptotic-collapse-summary.md`
@@ -354,6 +364,15 @@ Current tool surface:
 
 Current status:
 
+- Layer 0 is effectively closed as an imported result: off-critical rows are
+  excluded before selector/carry analysis begins.
+- Layer 1 / 1.5 now supplies a theorem-grade handoff for the current
+  near-critical parent-ray route: determinant-one forcing, semiconvergent
+  chains, survivor-band sign identities, wide-window arrival region, and
+  dominant endpoint slack.
+- Layer 2 now supplies a theorem-grade handoff for parent-anchor clearance:
+  gate-gap/slack equivalence, exact three-term clearance decomposition,
+  Green-response formulas, tropical new-minimum response, and transport drift.
 - Floor-phase normal form: proved (Lemmas A–E in `terminal-carry-rigidity-proof-work.md`).
 - Defect-Hensel probe (n≤10000): zero violations; protection is universally
   via Hensel non-lift, not LD/M gate.
@@ -368,6 +387,10 @@ Current status:
 
 Immediate artifact:
 
+- upgrade the Layer 2 handoff from descriptive identities to an actual
+  positive-defect / wide-window exclusion theorem;
+- connect the Layer 1.5 terminal language more directly to arbitrary-$n$
+  carry exhaustion and Lemma F;
 - advance Lemma F automaton closure: design quotient from extremal traces;
   show no accepted AB/Sturmian path stays in the bad mismatch cylinder past
   q-span $B_{\rm rep}$;
@@ -535,7 +558,7 @@ Existing base:
   random cyclic-group baselines;
 - `rho-cascade/rho-divisibility-tree-probe.md` shows partial absorption broadly distributed
   rather than concentrated at the high-$\rho$ frontier;
-- `theoretical-overview-map.md` frames the denominator/residue layer as a
+- `archive/theoretical-overview-map.md` frames the denominator/residue layer as a
   sparse overlay on top of numerator geometry.
 
 First useful artifact: formalize null models and calibration columns for
@@ -557,7 +580,7 @@ Existing base:
   experiments;
 - `tools/probe_generalized_fiber_divisibility.py` computes least admitting
   offsets for odd-multiplier maps;
-- `theoretical-overview-map.md` explains the generalized denominator
+- `archive/theoretical-overview-map.md` explains the generalized denominator
   $2^n-m^u$ and least-offset interpretation.
 
 First useful artifact: run the residue-spectrum and local-obstruction summaries
