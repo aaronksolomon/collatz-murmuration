@@ -25,7 +25,7 @@ t = 2,
 where $P/Q$ is a continued-fraction parent, $(P, \Pi_*, C_*)$ is the fixed
 parent-anchor segment $2\to p$, and $\epsilon$ is the centered-gate parameter.
 Layer 1 / 1.5 results R1–R12 and the handoff object are recorded in
-[`abc-layer1-main-results.md`](./abc-layer1-main-results.md).
+[`abc-layer1-results.md`](./abc-layer1-results.md).
 
 ---
 
@@ -377,8 +377,9 @@ T_{\mathrm{drift}}
 
 ## L2-R10 — Repointing Identity
 
-If the tropical maximum in $\sigma_\Delta$ is attained at $s = r_\Delta$ (the
-positive-defect minimizer), then
+For any positive-defect minimizer $r_\Delta \in \arg\min_s x_s^\Delta$, the
+tropical maximum in $\sigma_\Delta$ is attained at $s = r_\Delta$, up to ties.
+Hence
 
 ```math
 \sigma_\Delta = z_{r_0} - z_{r_\Delta} - g_{r_\Delta}^0.
@@ -408,8 +409,10 @@ z_2 - \mu_\Delta z_{r_\Delta} + T_{\mathrm{drift}}
 This is the current preferred theorem-facing form on panels where $r_\Delta$ is
 identified.
 
-**Status**: Proved conditional on $\sigma$-argmax $= r_\Delta$; the argmax
-identification itself is numerical evidence (see L2-R14 below).
+**Status**: Proved algebraically for any chosen positive-defect minimizer
+$r_\Delta$. The reflected law identifying that minimizer as
+$r_\Delta = p + \kappa - h$ is numerical evidence / theorem target; see L2-R16
+and the Numerical Evidence section.
 
 ---
 
@@ -435,8 +438,7 @@ A phase $s$ beats the old minimizer exactly when $S(s) > 0$, i.e., when
 positive defect lowers $x_s$ relative to $x_{r_0}$ by more than its baseline
 gap $g_s^0$.
 
-**Status**: Proved (lower bound $\mathcal C_\Delta \ge z_2 - \mu_\Delta z_{s_*}
-- \mu_\Delta g_{s_*}^0 + T_{\mathrm{drift}}$ follows from $\sigma_\Delta \ge S(s_*)$).
+**Status**: Proved (lower bound $\mathcal C_\Delta \ge z_2 - \mu_\Delta z_{s_*} - \mu_\Delta g_{s_*}^0 + T_{\mathrm{drift}}$ follows from $\sigma_\Delta \ge S(s_*)$).
 
 ---
 
@@ -497,8 +499,9 @@ C_I(h) > 0,
 C_{II}(h) < 0.
 ```
 
-In this regime, setting $N_{II}(h) = -M_{II}(h) \ge 0$ and using the exact
-transported source masses
+In this regime, define $N_{II}(h) = -M_{II}(h)$. If the transported source
+masses are aligned so that $M_I(h) \ge 0$ and $N_{II}(h) \ge 0$, then using the
+exact transported source masses
 
 ```math
 M_I(h) = \sum_{k+1 \in (s_h \to 2)} R^\Delta_{k+1 \to 2} F_k^\Delta,
@@ -530,7 +533,9 @@ The **closure inequality in exact arc form** becomes
 exponentially transported Green source masses.  Numerical checks confirm that
 raw flip-count alignment is insufficient.
 
-**Status**: Proved (algebraic factorization of L2-R12 in the good-sign regime).
+**Status**: The two-arc factorization and good-sign sign pattern are proved
+algebraically.  The transported source-mass alignment assumptions
+$M_I(h)\ge0$ and $N_{II}(h)\ge0$ are theorem targets / numerical structure.
 
 ---
 
@@ -547,8 +552,8 @@ B_h = R^\Delta_{p \to s_h} + \epsilon_\Delta R^\Delta_{2 \to s_h}.
 Up to the small centered-gate correction $\epsilon_\Delta R^\Delta_{2 \to s_h}$,
 $B_h$ equals the **reflected interval product** $R^\Delta_{p \to s_h}$.
 
-Sufficient conditions for the good-sign regime $A_\Delta < B_h < 1$ are
-therefore (approximately) the two-sided arc-contraction conditions
+At leading order in the centered-gate correction, the good-sign regime
+$A_\Delta < B_h < 1$ is explained by the two-sided arc-contraction conditions
 
 ```math
 R^\Delta_{p \to s_h} < 1,
@@ -557,8 +562,10 @@ R^\Delta_{s_h \to p} < 1.
 ```
 
 Since $A_\Delta = R^\Delta_{p \to s_h} R^\Delta_{s_h \to p}$, the lower bound
-$A_\Delta < B_h$ follows from the complementary contraction $R^\Delta_{s_h \to p}
-< 1$.
+$A_\Delta < B_h$ is eased by the positive centered-gate correction and follows
+at leading order from the complementary contraction $R^\Delta_{s_h \to p} < 1$.
+The upper bound $B_h < 1$ requires the margin-corrected contraction
+$R^\Delta_{p \to s_h} + \epsilon_\Delta R^\Delta_{2 \to s_h} < 1$.
 
 **Status**: Proved (algebraic identity from transport product factorization).
 
@@ -610,17 +617,45 @@ $E_h = O_h - L_h(u-\Delta)/n$, the good-sign regime at leading order becomes
 
 This is an AB/Sturmian balance condition on the reflected interval: bounded
 Sturmian discrepancy must lie inside the near-critical negative-drift window.
-Larger rows stabilize when the drift margins dominate the Sturmian discrepancy
-bound.
+The observed/heuristic interpretation is that larger rows stabilize when the
+drift margins dominate the Sturmian discrepancy bound.
 
-**Status**: Proved (algebraic identity $R = 3^D$ and equivalences).
+**Status**: Proved for the discrepancy dictionary and leading-order
+arc-contraction equivalences.  Exact good-sign requires the centered-gate
+correction from L2-R14.
 
 ---
 
-## Numerical Evidence: Reflected Minimizer Law
+## L2-R16 — Reflected Minimizer Law / Theorem Target
+
+On all tested positive-defect parent-anchor panels, the positive-defect minimizer
+satisfies
+
+```math
+r_\Delta = p + \kappa - h \pmod n,
+\qquad
+b = p+h,
+\qquad
+r_\Delta + b = 2p + \kappa \pmod n,
+```
+
+for a row-dependent constant $\kappa$.  This is the central structural theorem
+target emerging from the Layer 2 push.
+
+This result should be distinguished from L2-R10: the fact that any
+positive-defect minimizer $r_\Delta$ attains the tropical maximum in
+$\sigma_\Delta$ is algebraic; the reflected formula identifying that minimizer
+as $p+\kappa-h$ is numerical evidence / theorem target.
+
+**Status**: Numerical evidence / theorem target.  Verified on all tested cells
+in the panels listed below.
+
+---
+
+## Numerical Evidence for L2-R16
 
 On all tested positive-defect parent-anchor panels ($325 + 130$ samples across
-two parent branches), the positive-defect minimizer satisfies
+the panels listed below), the positive-defect minimizer satisfies
 
 ```math
 r_\Delta = p + \kappa - h \pmod{n},
@@ -630,8 +665,10 @@ b = p+h,
 r_\Delta + b = 2p + \kappa \pmod{n},
 ```
 
-for a row-dependent constant $\kappa$.  Equivalently, the tropical argmax in
-L2-R7 equals $r_\Delta$.  This holds:
+for a row-dependent constant $\kappa$.  Separately, as in L2-R7/L2-R10, any
+positive-defect minimizer $r_\Delta$ algebraically attains the tropical argmax.
+The numerical content here is the reflected formula identifying that minimizer
+as $p+\kappa-h$.  This holds:
 
 - on all 325 cells of the $(84/53, 1054/665)$-parent h64 panel at rows
   $(149,93)$, $(485,305)$, $(1997,1259)$, $(3929,2477)$, $(7205,4545)$;
