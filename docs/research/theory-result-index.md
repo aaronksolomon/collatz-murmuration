@@ -1057,7 +1057,7 @@ All results below are from the Layer 1 / 1.5 algebraic push (2026-07-01 to
 2026-07-02). Source ledger:
 `integer-admissibility/abc-layer1-work.md`.
 Compact result-facing reference:
-`integer-admissibility/abc-layer1-main-results.md`.
+`integer-admissibility/abc-layer1-results.md`.
 
 ### Gap-Word Rotation Coding And Wall-Depth Lemma
 
@@ -1190,7 +1190,7 @@ Compact result-facing reference:
 
 ### Layer 2 Results
 
-Full results in [`abc-layer2-main-results.md`](./integer-admissibility/abc-layer2-main-results.md).
+Full results in [`abc-layer2-results.md`](./integer-admissibility/abc-layer2-results.md).
 
 - **L2-R1** — Gate-gap / integer-slack equivalence: $\Gamma^{\mathrm{ctr}}_{p,t} \le 0 \iff \Phi^{\mathbb{Z}}_{p,t} \ge 0$. Proved.
 - **L2-R2** — Parent-anchor clearance formula $\Psi = \mu m_A - x_2 - \chi$ and obstruction ladder $\Psi < 0 \Rightarrow \alpha_p > \beta_p$. Proved.

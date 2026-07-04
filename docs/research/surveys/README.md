@@ -9,11 +9,11 @@ notes.
   research directions: where each thread sits relative to known results, what
   references are most relevant.  Update before starting a new proof or probe
   direction.
-- `theoretical-overview-map.md` — high-level map of the obstruction picture:
-  symbolic dynamics, cyclic quotients, denominator arithmetic, generalized
-  $mx+d$ probes, and analogies with larger Diophantine problems; current
-  practical program summary.  *(Currently at `docs/research/` root; will move
-  here once committed.)*
+- `../archive/theoretical-overview-map.md` — archived high-level map of the
+  obstruction picture: symbolic dynamics, cyclic quotients, denominator
+  arithmetic, generalized $mx+d$ probes, and analogies with larger Diophantine
+  problems.  Historical orientation only; use `../thread-map.md`,
+  `../priorities.md`, and `../theory-result-index.md` for current guidance.
 - `sequence-structure-survey.md` — broadened exploration frame: compare
   local-minimum blocks, row supply, rational floor geometry, weighted profiles,
   residues, and generalized-map contrasts before starting another narrow bound

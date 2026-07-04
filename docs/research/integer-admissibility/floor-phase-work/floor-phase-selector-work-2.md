@@ -42,7 +42,8 @@ repair one bad coordinate independently. We are testing whether the AB floor
 phase can satisfy the same global cyclic obstruction that would force the whole
 cycle into the integer lattice.
 
-Reference context: `theoretical-overview-map.md`.
+Reference context: `../archive/theoretical-overview-map.md` for historical
+background; use `../abc-program-directions.md` for the current active framing.
 
 ---
 

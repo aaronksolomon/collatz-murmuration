@@ -19,12 +19,12 @@ required for a cycle.  The cylinder program is the current main attack.
 
 For the broader strategic context see:
 
-- [priorities.md](priorities.md) — ranked research queue; the cylinder program
+- [../priorities.md](../priorities.md) — ranked research queue; the cylinder program
   sits at rank 1 ("Tail/cap certification with integer-supply strata")
-- [theoretical-overview-map.md](theoretical-overview-map.md) — one-page map of
-  all active threads and how they connect
-- [thread-map.md](thread-map.md) — finer-grained dependency map between tools,
+- [../thread-map.md](../thread-map.md) — finer-grained dependency map between tools,
   probes, and research notes
+- [../archive/theoretical-overview-map.md](../archive/theoretical-overview-map.md) —
+  archived one-page map of the older thread structure
 
 ---
 

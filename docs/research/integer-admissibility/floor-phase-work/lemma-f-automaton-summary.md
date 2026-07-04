@@ -5,11 +5,11 @@ Status: standalone data summary for the automaton/certificate work behind Lemma 
 
 This note records the current known machine-generated data for the terminal carry automaton work used by Lemma F in the concise proof draft:
 
-- [terminal-boundary-proof-draft.md](USER_HOME/Desktop/Projects/collatz/docs/research/integer-admissibility/terminal-boundary-proof-draft.md)
+- [terminal-boundary-proof-draft.md](USER_HOME/Desktop/Projects/collatz/docs/research/integer-admissibility/floor-phase-work/terminal-boundary-proof-draft.md)
 
 It is intended as a stable reference separate from the append-heavy working log:
 
-- [terminal-carry-rigidity-proof-work.md](USER_HOME/Desktop/Projects/collatz/docs/research/integer-admissibility/terminal-carry-rigidity-proof-work.md)
+- [terminal-carry-rigidity-proof-work.md](USER_HOME/Desktop/Projects/collatz/docs/research/integer-admissibility/floor-phase-work/terminal-carry-rigidity-proof-work.md)
 
 ## 1. Envelope
 

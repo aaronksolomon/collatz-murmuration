@@ -5,7 +5,7 @@ Status: clean mechanics-first Layer 2 handoff
 Primary inputs:
 [`abc-program-directions.md`](./abc-program-directions.md),
 [`abc-layer0-results.md`](./abc-layer0-results.md),
-[`abc-layer1-main-results.md`](./abc-layer1-main-results.md),
+[`abc-layer1-results.md`](./abc-layer1-results.md),
 [`abc-layer1-work.md`](./abc-layer1-work.md),
 [`theory-result-index.md`](../theory-result-index.md),
 [`abc_layer1_session_20260701_03.md`](../../../working_data/abc_layer1_notes/abc_layer1_session_20260701_03.md)
@@ -850,7 +850,7 @@ Human reference docs:
 - Layer 0 summary:
   [`abc-layer0-results.md`](./abc-layer0-results.md)
 - Layer 1 / 1.5 result summary:
-  [`abc-layer1-main-results.md`](./abc-layer1-main-results.md)
+  [`abc-layer1-results.md`](./abc-layer1-results.md)
 - Layer 1 / 1.5 working ledger:
   [`abc-layer1-work.md`](./abc-layer1-work.md)
 - Theory index:
