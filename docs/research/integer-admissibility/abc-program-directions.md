@@ -6,6 +6,7 @@ and `ab-sturmian-layer-directions.md`; both originals archived.
 
 Related files:
 
+- [`abc-layer0-results.md`](./abc-layer0-results.md)
 - [`carry-lemma-f-explore.md`](./carry-lemma-f-explore.md)
 - [`floor-phase-selector-work.md`](./floor-phase-selector-work.md)
 - [`integer-admissibility-proof-outline-v4-frozen.md`](./integer-admissibility-proof-outline-v4-frozen.md)
@@ -249,7 +250,8 @@ $$
 0<\varepsilon(n,u)\le\frac{z}{2^{71}}.
 $$
 
-Deliverable status: mostly discharged by `cycle-length-bound-standalone.md`; keep
+Deliverable status: discharged by `cycle-length-bound-standalone.md`; see
+`abc-layer0-results.md` for the compact result-facing summary and keep
 `ab-layer0-work.md` as interpretation and notation alignment.
 
 ### Layer 1 — Pure AB/Beatty Geometry (B leg)
@@ -264,6 +266,9 @@ Goals:
   special carry return times.
 
 Deliverable: AB active-phase theorem (Target B1 / Target A in old naming).
+For the current survivor-band parent-ray route this is no longer the immediate
+next blocker; it is best treated as a structurally valuable deferred target
+unless a later layer needs a uniform active-phase characterization.
 
 ### Layer 1.5 — AB/Sturmian Foundation for Carry Exhaustion **(current priority)**
 

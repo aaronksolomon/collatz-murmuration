@@ -996,7 +996,7 @@ Archimedean--S-adic--Sturmian research thread.
 - **File**: integer-admissibility/abc-program-directions.md §5.1, §8
 - **Content**: Active AB phases $T_{\mathrm{act}}$ (the valley phases where the AB rational orbit touches the floor envelope) can be characterized exactly in continued-fraction / Ostrowski coordinates: $p \in T_{\mathrm{act}} \Longleftrightarrow$ a bounded carry condition holds in the Ostrowski expansion of $p$ relative to the row convergent data.
 - **Status**: Open
-- **Note**: Layer 1 deliverable of the ABC program.  The selector-cell analysis in §3 shows that only $p \in T_{\mathrm{act}}$ generate nontrivial harmful windows; characterizing $T_{\mathrm{act}}$ is the prerequisite for all later layers.
+- **Note**: Layer 1 deliverable of the original ABC synthesis.  The selector-cell analysis in §3 shows that only $p \in T_{\mathrm{act}}$ generate nontrivial harmful windows.  There is now partial Layer 1 / 1.5 progress on a narrower theorem-facing branch: for determinant-one parent rows with $Qn-Pu=1$, the active phase is algebraically identified as $p=P+2=q_{Q+1}+1$ (see the Layer 1 / 1.5 results below).  This is not yet a characterization of the full set $T_{\mathrm{act}}$ in Ostrowski/continued-fraction terms, so Target A remains open.  For the current survivor-band parent-ray route, it is best regarded as strategically deferred rather than an immediate blocker; its main value now is as a structural theorem for a broader or more uniform later-layer argument.
 
 #### Target B — Rho Local Ladder Theorem
 - **File**: integer-admissibility/abc-program-directions.md §8
@@ -1032,13 +1032,32 @@ Archimedean--S-adic--Sturmian research thread.
 
 ---
 
+## ABC Layer 0 — Off-Critical Exclusion
+
+Compact result-facing reference:
+`integer-admissibility/abc-layer0-results.md`.
+
+- **Layer 0 exclusion criterion** — *Proved/certified as imported program input.*
+  For positive-$D$ rows with $z=n-u$ and
+  $\varepsilon(n,u)=n-u\log_2 3$, the Direct AB Envelope gives
+  $M(n,u)<z/\varepsilon(n,u)$. Hence
+  $\varepsilon(n,u)>z/2^{71} \Rightarrow M(n,u)<2^{71}$, and the row is
+  excluded by AB minimax plus the verified basin threshold.
+
+- **Survivor-band handoff** — *Established program input.*
+  The theorem-facing ABC work is reduced to the thin strip
+  $0<\varepsilon(n,u)\le z/2^{71}$. Rows outside this strip are cold/off-critical
+  and are handled before any selector/carry analysis.
+
+---
+
 ## ABC Layer 1.5 — Sturmian Cylinder And Arrival Theory
 
 All results below are from the Layer 1 / 1.5 algebraic push (2026-07-01 to
 2026-07-02). Source ledger:
 `integer-admissibility/abc-layer1-work.md`.
 Compact result-facing reference:
-`integer-admissibility/abc-layer15-main-results.md`.
+`integer-admissibility/abc-layer1-main-results.md`.
 
 ### Gap-Word Rotation Coding And Wall-Depth Lemma
 
@@ -1143,7 +1162,7 @@ Compact result-facing reference:
 
 ### Active-Context Finiteness (Conditional)
 
-- **Conditional active-context finiteness** (H.4) — *Open.*
+- **Conditional active-context finiteness** (H.4) — *Open; remaining input is Layer 2-dependent.*
   If active/cap emission implies $3u-2n\le d_j-(n-u)<5u-3n$, then by
   H.3 the active radius-3 context is one of exactly
   $\{$**2122121**, **2212121**, **2212122**$\}$.
@@ -1151,8 +1170,11 @@ Compact result-facing reference:
   the context is exactly **2212121**.
   The remaining prerequisite is the **dominant-endpoint support-adjacency
   lemma**: that cleared endpoint inequalities force $p=q_j+1$ (or a bounded
-  finite list of support-adjacent translates).  Once proved, active-context
-  finiteness follows immediately from H.2–H.3.
+  finite list of support-adjacent translates).  The Layer 1.5 ledger now
+  identifies this as part of the parent-anchor endpoint interface handed to
+  Layer 2: endpoint dominance, depth localization, and support adjacency are no
+  longer treated as a pure Sturmian/local-language problem.  Once that Layer 2
+  input is proved, active-context finiteness follows immediately from H.2–H.3.
 
 ### Layer 1.5 To Layer 2 Handoff
 
@@ -1165,6 +1187,28 @@ Compact result-facing reference:
   (4) contiguous determinant-one negative $h$-blocks; (5) defect penalty
   for $\delta>1$ explaining absence of the determinant-one block in
   positive-defect same-cylinder rows.
+
+### Layer 2 Results
+
+Full results in [`abc-layer2-main-results.md`](./integer-admissibility/abc-layer2-main-results.md).
+
+- **L2-R1** — Gate-gap / integer-slack equivalence: $\Gamma^{\mathrm{ctr}}_{p,t} \le 0 \iff \Phi^{\mathbb{Z}}_{p,t} \ge 0$. Proved.
+- **L2-R2** — Parent-anchor clearance formula $\Psi = \mu m_A - x_2 - \chi$ and obstruction ladder $\Psi < 0 \Rightarrow \alpha_p > \beta_p$. Proved.
+- **L2-R3** — Profile cyclic affine recurrence and pairwise Green form. Proved.
+- **L2-R4** — Positive-defect response equation $z_{j+1} = a_j^\Delta z_j + F_j^\Delta$, forcing on word-flip support only. Proved.
+- **L2-R5** — Old-minimizer witness bound $y_2^\Delta \ge y_2^0 + (z_2 - z_{r_0})$. Proved.
+- **L2-R6** — Exact three-term clearance decomposition $\Psi_\Delta = \Psi_0 - \mathcal{C}_\Delta$. Proved and numerically verified.
+- **L2-R7** — Tropical minimum form $\sigma_\Delta = \max_s(z_{r_0} - z_s - g_s^0)$. Proved.
+- **L2-R8** — Unified obstruction functional $\mathcal{C}_\Delta = G_{\mathrm{prof}} + \mu_\Delta\sigma_\Delta + T_{\mathrm{drift}}$. Proved.
+- **L2-R9** — Transport cocycle formula $C(v) = \sum_i v_i 2^i 3^{O_i^{\mathrm{after}}}$. Proved.
+- **L2-R10** — Repointing identity $\mathcal{C}_\Delta = z_2 - \mu_\Delta z_{r_\Delta} - \mu_\Delta g_{r_\Delta}^0 + T_{\mathrm{drift}}$ when argmax $= r_\Delta$. Proved conditional.
+- **L2-R11** — Witness sufficient criterion with switch margin $S(s) = z_{r_0} - z_s - g_s^0$. Proved.
+- **L2-R12** — Moving two-arc kernel with constant sign on each arc cut by $2$ and $s_h$. Proved.
+- **L2-R13** — Two-arc factorization, good-sign regime $A_\Delta < B_h < 1$, and closure in exact arc form. Proved.
+- **L2-R14** — Reflected interval product $B_h = R^\Delta_{p \to s_h} + \epsilon_\Delta R^\Delta_{2 \to s_h}$. Proved.
+- **L2-R15** — Exponential discrepancy dictionary $R = 3^D$; good-sign as two-sided negative discrepancy. Proved.
+- **Reflected minimizer** — $r_\Delta = p + \kappa - h$ on all tested positive-defect cells (455 samples, two parent branches). Numerical evidence only.
+- **T1–T5** — Theorem targets: reflected minimizer (T1), interval-balance/good-sign (T2), transported source-mass alignment (T3), transport-spike/Pi-change (T4), small-row boundary-cancellation (T5).
 
 ---
 

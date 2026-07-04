@@ -207,6 +207,21 @@ Added 2026-06-26. See `docs/research/integer-admissability-program-directions.md
 - [ ] Implement `tools/probe_v_step_absorber.py` — v-step absorber theorem table.
 - [ ] Implement `tools/probe_carry_classification.py` — first-contact carry table.
 
+### ABC Layer 2 mechanics / sprint deliverables
+
+Added 2026-07-03. Track against
+`docs/research/integer-admissibility/abc-layer2-work-v2.md` plus its append-only
+two-determinant repair addendum.
+
+- [x] P1 endpoint spectrum extractor — `tools/probe_abc_layer2_p1_endpoint_spectrum.py`
+- [x] P2 slack difference table — parent-anchor `PhiZ` values and `h` / defect differences
+- [x] P3 defect mechanism audit — determinant-one vs positive-defect comparison panel
+- [x] P4 selector-motion table — `tau`, `W`, `G=tau-W`, and finite-difference tracking
+- [x] P5 support-adjacency classifier — explicit `p-1=q_j+\eta` classification surface
+- [x] P6 two-determinant / two-strip diagnostic — bounded sprint tooling and ranking layer
+- [x] Positive-defect P6 panel summary — interpret detached near-miss run and decide promotion/demotion
+- [x] Large-row Layer 2 performance pass — reduce full-`t` exact cost on largest baseline rows
+
 ## Research Priorities
 
 Active mathematical experiment sequencing lives in

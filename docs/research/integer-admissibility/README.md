@@ -27,6 +27,8 @@ v4 status snapshot; use `iap-directions` for ongoing work.
 
 | File | Contents |
 |---|---|
+| `abc-layer0-results.md` | Main Layer 0 result summary: off-critical/cold-row exclusion is supplied by the canonical cycle-bound proof; records the survivor-band handoff used by later ABC layers |
+| `ab-layer0-work.md` | Layer 0 interpretation note: off-critical row exclusion is supplied by the canonical cycle-bound proof; this file records the Layer 0 framing, survivor-band handoff, and notation alignment |
 | `abc-program-directions.md` | ABC program synthesis: Archimedean–Beatty–Carry; core objects, layer structure (incl. Layer 1.5 terminal factor exhaustion), theorem targets, selector lift gap, forced corridor, Lemma F model, interface contract |
 | `abc-layer2-work.md` | Layer 2 handoff seed: established Layer 1.5 algebra/evidence, active-cell mechanics, parent-anchor endpoint interface, and current coding/theory targets |
 
