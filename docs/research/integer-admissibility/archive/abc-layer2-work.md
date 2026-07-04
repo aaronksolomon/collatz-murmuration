@@ -528,6 +528,36 @@ evidence rather than evidence over all positive-defect rows.
 
 ## 7. Layer 2 Theory Targets
 
+### L2-T0. Boundary-row closure below $n\approx 10^{22}$
+
+R8 from Layer 1 / 1.5 proves that inside the Layer 0 survivor band, rows below
+about $n\approx 10^{22}$ must satisfy
+
+```math
+\Delta=u_{\max}(n)-u=0.
+```
+
+This does not by itself exclude cycles, but it compresses the hard domain to
+the boundary family.  A strong first Layer 2 trial target is therefore:
+
+```text
+close the survivor-band boundary family below n ~ 10^22.
+```
+
+The two currently relevant pathways are:
+
+1. Prove that survivor-band boundary rows all fall into the determinant-ray /
+   parent-ray structure isolated by Layer 1 / 1.5, or into a bounded explicit
+   enlargement of that structure.
+2. Close the parent-anchor endpoint interface on that boundary family:
+   endpoint dominance, support adjacency, determinant-depth localization, and
+   the resulting negative-selector obstruction.
+
+If this succeeds, the ABC framework would not merely organize the remaining
+rows; it would produce a genuine large-scale cycle-exclusion consequence far
+beyond the current Hercher range, by reducing the theorem-scope rows below
+$n\approx 10^{22}$ to a boundary family and then obstructing that family.
+
 ### L2-T1. Endpoint dominance theorem
 
 Prove that for the parent-anchor active phase $p=P+2$, the lower endpoint is
@@ -712,3 +742,6 @@ Human reference links:
   [`abc_layer15_p5`](../../../working_data/abc_layer15_p5/)
 - P3 arrival atlas runs:
   [`abc_layer15_p3`](../../../working_data/abc_layer15_p3/)
+
+---
+
