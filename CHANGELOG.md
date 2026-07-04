@@ -4,6 +4,37 @@
 
 ### Added
 
+- `docs/research/integer-admissibility/abc-layer2-results.md`: L2-R16 — Reflected
+  Minimizer Law promoted from numerical-evidence section to a named theorem target,
+  distinguished from the algebraic content of L2-R10.
+- `docs/research/integer-admissibility/archive/`: four superseded session-specific
+  planning files moved here (`ab-sturmian-layer-design.md`,
+  `ab-sturmian-n1024-baseline-2026-06-29.md`, `abc-layer15-probe-plan-20260701.md`,
+  `d1-d5-data-push-plan-20260701.md`).
+
+### Changed
+
+- `abc-layer1-main-results.md` → `abc-layer1-results.md`;
+  `abc-layer2-main-results.md` → `abc-layer2-results.md` (dropped `-main-` infix).
+- `abc-layer2-results.md`: L2-R10, L2-R13, L2-R14, L2-R15 status labels sharpened
+  to separate proved algebraic identities from numerical evidence / theorem targets.
+- `abc-program-directions.md`: updated to 2026-07-04; added current-status snapshot
+  and links to layer result files.
+- `integer-admissability-program-directions.md`: status addendum noting the file is
+  now read alongside the ABC layer-result stack.
+- `docs/research/priorities.md`: active queue rewritten — Layer 2 theorem upgrade
+  at top; Lemma F demoted to contingent backstop; current working interpretation
+  framing Layer 2 closure as the main open front.
+- `docs/research/thread-map.md`, `docs/research/README.md`,
+  `docs/research/integer-admissibility/README.md`, root `README.md`: updated to
+  reflect ABC layer-result stack and corrected subfolder paths throughout.
+- All stale cross-references to renamed/moved files updated in `abc-layer2-work-v2.md`,
+  `theory-result-index.md`, `cylinder-program-session-summary.md`,
+  `floor-phase-selector-work-2.md`, `lemma-f-automaton-summary.md`,
+  `surveys/README.md`, `archive/theoretical-overview-map.md`.
+
+### Added (prior)
+
 - `tools/run_survivor_funnel_sweep.py` — B/L policy sweep runner.
   Implements `v_log2_centered` B policy (B_center = max(8, min(B_max, ⌊log₂v⌋+12))
   with per-row B_max cap: ≤28 for n≤10K, ≤22 for n≤100K, ≤14 otherwise).
