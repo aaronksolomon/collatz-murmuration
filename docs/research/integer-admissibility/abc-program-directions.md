@@ -1,15 +1,17 @@
 # ABC Program Directions
 
-Date: 2026-06-29
-Status: active research synthesis — unified from `arch-s-adic-sturmian-directions.md`
-and `ab-sturmian-layer-directions.md`; both originals archived.
+Date: 2026-07-04
+Status: active research synthesis with Layer 0, Layer 1 / 1.5, and Layer 2 result summaries now established
 
 Related files:
 
 - [`abc-layer0-results.md`](./abc-layer0-results.md)
+- [`abc-layer1-results.md`](./abc-layer1-results.md)
+- [`abc-layer2-results.md`](./abc-layer2-results.md)
 - [`carry-lemma-f-explore.md`](./carry-lemma-f-explore.md)
 - [`floor-phase-selector-work.md`](./floor-phase-selector-work.md)
 - [`integer-admissibility-proof-outline-v4-frozen.md`](./integer-admissibility-proof-outline-v4-frozen.md)
+- [`integer-admissability-program-directions.md`](./integer-admissability-program-directions.md)
 - [`ab-layer0-work.md`](./ab-layer0-work.md)
 - [`cycle-length-bound-standalone.md`](../cycle-length-bound-standalone.md)
 
@@ -100,6 +102,32 @@ is the valuation-depth form of the same obstruction.
 **Naming note.** The program was originally named "Archimedean–S-adic–Sturmian
 selector space" with $S=\{2,3,\infty\}$.  The ABC label is shorter and closer to
 the proof-facing structure; both names refer to the same program.
+
+### Current Status Snapshot (2026-07-04)
+
+The layer picture is now sharper than when this document was first drafted:
+
+- **Layer 0** is functionally closed as an imported result.  Off-critical rows
+  are excluded by the canonical cycle-bound proof; ABC only begins inside the
+  survivor strip.
+- **Layer 1 / 1.5** has a theorem-grade handoff package.  The current result
+  note isolates the gap-word rotation coding, determinant-one / semiconvergent
+  parent-ray structure, survivor-band sign identities, wide-window arrival
+  region, and dominant-endpoint slack formulas.
+- **Layer 2** has a theorem-grade obstruction package.  The current result note
+  isolates gate-gap/slack equivalence, the exact three-term clearance
+  decomposition, Green-response formulas, tropical new-minimum response, and
+  the unified word-perturbation functional.
+
+The main open ABC bottleneck is therefore no longer "identify useful mixed
+coordinates."  It is:
+
+```text
+turn the Layer 1.5 symbolic handoff and the Layer 2 clearance identities
+into an actual exclusion theorem for the wide-window / positive-defect regime,
+then splice that back into the surviving IAP routing debts
+(Lemma F, D3/L5B theorem lift, L1B complement, survivor funnel closure).
+```
 
 ---
 
@@ -258,17 +286,23 @@ Deliverable status: discharged by `cycle-length-bound-standalone.md`; see
 
 Study $w_A$, $h_A(t)$, $T_{\mathrm{act}}$ independently of integer admissibility.
 
-Goals:
-- Express $w_A$ as a mechanical/Sturmian word in row parameters.
-- Classify $T_{\mathrm{act}}$ in Ostrowski coordinates.
-- Relate the rho local ladder to majorization of binary gap vectors.
-- Identify whether active phases lie at block boundaries, long gaps, or
-  special carry return times.
+Established handoff:
 
-Deliverable: AB active-phase theorem (Target B1 / Target A in old naming).
-For the current survivor-band parent-ray route this is no longer the immediate
-next blocker; it is best treated as a structurally valuable deferred target
-unless a later layer needs a uniform active-phase characterization.
+- `abc-layer1-results.md` now supplies the main parent-ray / determinant
+  algebra needed for the current route.
+- Theorems R1-R10 isolate the survivor-band geometry now known at theorem
+  level: gap-word rotation coding, main-cylinder determinant forcing,
+  semiconvergent chain invariance, positive-defect perturbation, survivor-band
+  sign identity, arrival-region split, and the CF-small / wide-window
+  classification.
+- Theorems R11-R12 isolate the endpoint-slack quantities that feed Layer 2.
+
+Remaining goals:
+
+- Express active phases uniformly in Ostrowski coordinates.
+- Classify the Layer 1.5 terminal language in a way that can plug directly into
+  Lemma F and wider carry-exhaustion statements.
+- Relate the current parent-ray picture to any needed global active-phase theorem.
 
 ### Layer 1.5 — AB/Sturmian Foundation for Carry Exhaustion **(current priority)**
 
@@ -284,7 +318,11 @@ Layer 1  says what symbolic inputs are possible.
 Layer C  says whether those inputs can remain integer-admissible.
 ```
 
-**Deliverables:**
+**Status:** partially established.  The general symbolic picture is now much
+sharper, but the full arbitrary-$n$ terminal-language-to-carry interface is
+still open.
+
+**Remaining deliverables:**
 
 1. **AB support convention.** State how $w_A$ is normalized ($q_j=\lfloor jn/u\rfloor$
    phase convention); clarify rotation, reversal, complement symmetries.
@@ -314,7 +352,21 @@ Study the suffix map $s \mapsto r_2(s)$ and especially $r_2(s)\bmod 3^o$.  Build
 a finite transducer for AB/near-AB suffixes.  Determine whether AB-like inputs
 force modular avoidance in the output.
 
-Deliverable: transducer avoidance theorem (Target D).
+Established handoff:
+
+- `abc-layer2-results.md` now supplies the main clearance and response formulas
+  needed for the current route.
+- Theorems L2-R1 through L2-R9 identify the exact relationships among gate
+  closure, integer slack, parent-anchor clearance, Green response, witness
+  transport, tropical minimum motion, and local transport cocycles.
+
+Current open target:
+
+- Upgrade the current formulas into an actual exclusion theorem in the
+  theorem-scope positive-defect / wide-window regime.
+- Determine whether the decisive mechanism is profile transport,
+  new-minimizer tropical response, local transport drift, or a bounded mix of
+  the three.
 
 ### Layer 3 — Selector-Gap / Corridor Analysis (A+B+C)
 
@@ -354,7 +406,9 @@ Deliverable: S-adic target-avoidance theorem (Target E).
 
 ## 3. Theorem Targets
 
-All targets below are **Open**.
+Some targets below are now partly realized in theorem-grade form through the
+Layer 1 / 1.5 and Layer 2 result notes.  The open status refers to the final
+ABC exclusion targets, not to the supporting algebra already promoted.
 
 ### Group B — Beatty Foundation
 

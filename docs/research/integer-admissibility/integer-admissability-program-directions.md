@@ -3,7 +3,28 @@
 # Integer Admissibility Program Directions
 
 Date: 2026-06-26
-Status: working program plan
+Status: working program plan, now read alongside the ABC layer-result stack
+
+## Status Update (2026-07-04)
+
+Since this directions note was written, the IAP has acquired a clearer
+ABC-layer decomposition and three result-facing summaries:
+
+- `abc-layer0-results.md` — Layer 0 is effectively closed as an imported result:
+  off-critical rows are excluded by the canonical cycle-bound proof plus the
+  verified basin below $2^{71}$.
+- `abc-layer1-results.md` — Layer 1 / 1.5 now has a theorem-grade parent-ray
+  and Beatty/Sturmian handoff package: gap-word coding, determinant-one
+  forcing, positive-defect perturbation algebra, survivor-band sign identities,
+  and the wide-window / CF-small split.
+- `abc-layer2-results.md` — Layer 2 now has a theorem-grade parent-anchor
+  clearance package: gate-gap/slack equivalence, exact clearance decomposition,
+  Green-response formulas, tropical new-minimum response, and the unified
+  word-perturbation obstruction functional.
+
+Accordingly, this document should now be read as the broader IAP framing and
+certificate-strategy note, while `abc-program-directions.md` is the sharper
+proof-facing synthesis of the current active route.
 
 ## Purpose
 
@@ -31,6 +52,19 @@ A possible framing:
 > Positive integer cycle admissibility can be reduced to a small mixed arithmetic interface: a 2-adic singleton suffix must align with a Sturmian / AB Archimedean cap window. Away from Diophantine near-miss rows, AB minimax plus known verification already excludes cycles. The remaining hot rows expose a deterministic selector/carry obstruction and routing problem.
 
 ## Current Strategic Assessment
+
+The most important strategic update is that the program has moved from a
+general "certificate infrastructure first" posture to a more specific
+layered posture:
+
+```text
+Layer 0: imported cold-row exclusion is in hand.
+Layer 1 / 1.5: Beatty/Sturmian parent-ray mechanics are in hand.
+Layer 2: parent-anchor clearance and positive-defect response mechanics are in hand.
+Open front: convert the Layer 2 obstruction identities and the Layer 1.5 terminal
+language into a genuine selector/carry exclusion, then reconnect that to the
+remaining IAP routing branches (Lemma F, D3/L5B, L1B complement, survivor funnel).
+```
 
 The existing work appears valuable as a reduction and reframing, even though the full proof is stalled. The stalled portions are not cosmetic; they likely represent the true hard interface.
 
@@ -85,6 +119,11 @@ This is a meaningful research direction even if it does not immediately improve 
 
 ## Primary Research Tracks
 
+The track names below still apply, but the active interpretation has shifted:
+the ABC layer-result notes now supply the main proof-facing decomposition, and
+the IAP tracks should be read as the publication and branch-closure agenda
+around that decomposition.
+
 ### Track 1: Publishable Core
 
 Extract the strongest clean results already present or close to present.
@@ -106,6 +145,14 @@ This track should produce a paper-level mathematical narrative independent of cl
 Focus proof energy on narrow theorem candidates that are small enough to finish or falsify.
 
 Priority candidates:
+
+0. **Layer 2 theorem upgrade**
+
+   Promote the current parent-anchor clearance identities into an actual
+   exclusion theorem.  The immediate target is to show that the Layer 2
+   closure functional forces $\Psi_\Delta < 0$ or equivalent gate closure in
+   the theorem-scope positive-defect/wide-window regime, rather than remaining
+   a descriptive decomposition.
 
 1. **Floor-phase selector theorem**
 
@@ -365,8 +412,8 @@ No Level 4 hot-row certificate should be claimed unless every branch is theorem-
 
 ```text
 Level 0 row metadata: available / buildable now
-Level 1 cold-row discharge: theorem-backed target, likely available after implementation
-Level 2 hot-row probe: useful near-term diagnostic target
+Level 1 cold-row discharge: theorem-backed and conceptually available now via Layer 0
+Level 2 hot-row probe: already partially realized by the ABC layer-result stack
 Level 3 partial hot-row certificate: future research target
 Level 4 full hot-row certificate: long-term target
 ```
