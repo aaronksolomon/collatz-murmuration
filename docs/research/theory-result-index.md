@@ -1037,17 +1037,24 @@ Archimedean--S-adic--Sturmian research thread.
 Compact result-facing reference:
 `integer-admissibility/abc-layer0-results.md`.
 
-- **Layer 0 exclusion criterion** — *Proved/certified as imported program input.*
-  For positive-$D$ rows with $z=n-u$ and
-  $\varepsilon(n,u)=n-u\log_2 3$, the Direct AB Envelope gives
-  $M(n,u)<z/\varepsilon(n,u)$. Hence
-  $\varepsilon(n,u)>z/2^{71} \Rightarrow M(n,u)<2^{71}$, and the row is
-  excluded by AB minimax plus the verified basin threshold.
+- **L0.1 — Direct AB Envelope Bound** — *Proved.*
+  For positive-$D$ rows with $z=n-u$ and $\varepsilon(n,u)=n-u\log_2 3$:
+  $M(n,u)<z/\varepsilon(n,u)$, where $M(n,u)$ is the AB row minimum coordinate.
+  Source: `cycle-length-bound-standalone.md`.
 
-- **Survivor-band handoff** — *Established program input.*
-  The theorem-facing ABC work is reduced to the thin strip
-  $0<\varepsilon(n,u)\le z/2^{71}$. Rows outside this strip are cold/off-critical
-  and are handled before any selector/carry analysis.
+- **L0.2 — Barina Basin Closure** — *Certified.*
+  If $M(n,u)<2^{71}$, the row is excluded without selector or carry analysis,
+  using L0.1 plus Barina (2025) external verification.
+
+- **L0.3 — Layer 0 Exclusion Criterion** — *Proved/certified.*
+  Combining L0.1 and L0.2: $\varepsilon(n,u)>z/2^{71}\Rightarrow M(n,u)<2^{71}$,
+  so the row is excluded by pure Layer 0 reasoning.  The theorem-facing ABC
+  work is reduced to the survivor strip $0<\varepsilon(n,u)\le z/2^{71}$.
+
+- **L0.4 — Survivor-Band Handoff** — *Established program input.*
+  Layer 0 hands the problem to Layers 1/1.5 and 2 on the strip
+  $0<\varepsilon(n,u)\le z/2^{71}$.  All rows outside are cold/off-critical
+  and discharged before any selector/carry analysis.
 
 ---
 
@@ -1188,27 +1195,125 @@ Compact result-facing reference:
   for $\delta>1$ explaining absence of the determinant-one block in
   positive-defect same-cylinder rows.
 
-### Layer 2 Results
+---
 
-Full results in [`abc-layer2-results.md`](./integer-admissibility/abc-layer2-results.md).
+## ABC Layer 2 — Parent-Anchor Obstruction Theory
 
-- **L2-R1** — Gate-gap / integer-slack equivalence: $\Gamma^{\mathrm{ctr}}_{p,t} \le 0 \iff \Phi^{\mathbb{Z}}_{p,t} \ge 0$. Proved.
-- **L2-R2** — Parent-anchor clearance formula $\Psi = \mu m_A - x_2 - \chi$ and obstruction ladder $\Psi < 0 \Rightarrow \alpha_p > \beta_p$. Proved.
-- **L2-R3** — Profile cyclic affine recurrence and pairwise Green form. Proved.
-- **L2-R4** — Positive-defect response equation $z_{j+1} = a_j^\Delta z_j + F_j^\Delta$, forcing on word-flip support only. Proved.
-- **L2-R5** — Old-minimizer witness bound $y_2^\Delta \ge y_2^0 + (z_2 - z_{r_0})$. Proved.
-- **L2-R6** — Exact three-term clearance decomposition $\Psi_\Delta = \Psi_0 - \mathcal{C}_\Delta$. Proved and numerically verified.
-- **L2-R7** — Tropical minimum form $\sigma_\Delta = \max_s(z_{r_0} - z_s - g_s^0)$. Proved.
-- **L2-R8** — Unified obstruction functional $\mathcal{C}_\Delta = G_{\mathrm{prof}} + \mu_\Delta\sigma_\Delta + T_{\mathrm{drift}}$. Proved.
-- **L2-R9** — Transport cocycle formula $C(v) = \sum_i v_i 2^i 3^{O_i^{\mathrm{after}}}$. Proved.
-- **L2-R10** — Repointing identity $\mathcal{C}_\Delta = z_2 - \mu_\Delta z_{r_\Delta} - \mu_\Delta g_{r_\Delta}^0 + T_{\mathrm{drift}}$ when argmax $= r_\Delta$. Proved conditional.
-- **L2-R11** — Witness sufficient criterion with switch margin $S(s) = z_{r_0} - z_s - g_s^0$. Proved.
-- **L2-R12** — Moving two-arc kernel with constant sign on each arc cut by $2$ and $s_h$. Proved.
-- **L2-R13** — Two-arc factorization, good-sign regime $A_\Delta < B_h < 1$, and closure in exact arc form. Proved.
-- **L2-R14** — Reflected interval product $B_h = R^\Delta_{p \to s_h} + \epsilon_\Delta R^\Delta_{2 \to s_h}$. Proved.
-- **L2-R15** — Exponential discrepancy dictionary $R = 3^D$; good-sign as two-sided negative discrepancy. Proved.
-- **Reflected minimizer** — $r_\Delta = p + \kappa - h$ on all tested positive-defect cells (455 samples, two parent branches). Numerical evidence only.
-- **T1–T5** — Theorem targets: reflected minimizer (T1), interval-balance/good-sign (T2), transported source-mass alignment (T3), transport-spike/Pi-change (T4), small-row boundary-cancellation (T5).
+Source ledger: `integer-admissibility/abc-layer2-work.md`.
+Compact result-facing reference: `integer-admissibility/abc-layer2-results.md`.
+The setting is: $p=P+2$, $b=p+h$, $t=2$, $\mu=2^P/\Pi_*+\epsilon$,
+$\chi=C_*/\Pi_*$, where $P/Q$ is a CF parent and $(P,\Pi_*,C_*)$ is the fixed
+parent-anchor segment $2\to p$.  Layer 1/1.5 results (R1–R12 and handoff) are
+recorded in the preceding section.
+
+- **L2-R1 — Gate-Gap / Integer-Slack Equivalence** — *Proved.*
+  $\Gamma^{\mathrm{ctr}}_{p,t}=\lceil-\Phi^{\mathbb{Z}}_{p,t}/A_{p,t}\rceil$;
+  in particular $\Gamma^{\mathrm{ctr}}_{p,t}\le0\iff\Phi^{\mathbb{Z}}_{p,t}\ge0$.
+  Gate-sign and integer slack are the same obstruction, not independent diagnostics.
+
+- **L2-R2 — Parent-Anchor Clearance Formula And Obstruction Ladder** — *Proved.*
+  Normalized clearance $\Psi(h)=\mu m_A-x_2-\chi$.  Real and integer slacks:
+  $\Phi^{\mathbb{R}}_{P+2,2}=\Pi_p\Pi_2\Psi(h)$,
+  $\Phi^{\mathbb{Z}}_{P+2,2}=\Pi_p\Pi_2\Psi(h)-A_{P+2,2}\theta_p$.
+  Obstruction ladder: $\Psi<0\Rightarrow\Phi^{\mathbb{Z}}<0\Rightarrow
+  \Gamma^{\mathrm{ctr}}>0\Rightarrow\alpha_p>\beta_p$ (active interval empty
+  before selector filtering).
+
+- **L2-R3 — Profile Cyclic Affine Recurrence** — *Proved.*
+  $x_{j+1}=a_j x_j+b_j$ with $a_j\in\{1/2,3/2\}$, $b_j=w_j/2$; transport
+  products $R_{i\to j}=3^{o_{i,j}}/2^{\ell_{i,j}}$; pairwise Green form
+  $x_2-x_t=(1-R_{2,t})S_{\mathrm{cyc}}/(1-R_{\mathrm{cyc}})-S_{2,t}$.
+
+- **L2-R4 — Positive-Defect Response Equation** — *Proved.*
+  Inhomogeneous cyclic recurrence $z_{j+1}=a_j^\Delta z_j+F_j^\Delta$; forcing
+  supported exactly on AB word-flip positions $S_\Delta=\{k:w_k^\Delta\ne w_k^0\}$.
+  Cyclic solution via Green operator: $z=G_\Delta F^\Delta$.
+
+- **L2-R5 — Old-Minimizer Witness Bound** — *Proved.*
+  $y_2^\Delta=x_2^\Delta-m_A^\Delta\ge y_2^0+(z_2-z_{r_0})$, using the baseline
+  minimizer $r_0$ as a fixed witness without tracking the new minimizer.
+
+- **L2-R6 — Exact Three-Term Clearance Decomposition** — *Proved; verified numerically.*
+  $\Psi_\Delta=\Psi_0-\mathcal{C}_\Delta$ exactly, where
+  $\mathcal{C}_\Delta=(z_2-\mu_\Delta z_{r_0})+\mu_\Delta\sigma_\Delta
+  +(\chi_\Delta-\chi_0)-(\mu_\Delta-\mu_0)m_A^0$.
+  Zero transport-corrected residual on all 9 sampled cells of the $(1997,1259)$
+  panel.
+
+- **L2-R7 — Tropical Minimum Form Of $\sigma_\Delta$** — *Proved.*
+  $\sigma_\Delta=\max_s(z_{r_0}-z_s-g_s^0)$; a tropical max of Green contrasts;
+  the argmax phase is the new minimizer $r_\Delta$.
+
+- **L2-R8 — Unified Word-Perturbation Obstruction Functional** — *Proved.*
+  $\mathcal{C}_\Delta=G_{\mathrm{prof}}+\mu_\Delta\sigma_\Delta+T_{\mathrm{drift}}$
+  where $G_{\mathrm{prof}}=z_2-\mu_\Delta z_{r_0}$ (global linear Green response),
+  $\mu_\Delta\sigma_\Delta$ (tropical minimum response), and $T_{\mathrm{drift}}$
+  (local transport cocycle); all three induced by the same word perturbation.
+
+- **L2-R9 — Transport Cocycle Formula** — *Proved.*
+  $C(v)=\sum_{i=0}^{L-1}v_i\,2^i\,3^{O_i^{\mathrm{after}}(v)}$; drift term
+  $T_{\mathrm{drift}}=(C(v^\Delta)-C(v^0))/\Pi_*-(\epsilon_\Delta-\epsilon_0)m_A^0$
+  when $\Pi(v^\Delta)=\Pi(v^0)=\Pi_*$.
+
+- **L2-R10 — Repointing Identity** — *Proved as algebraic reduction; minimizer identification is numerical (T1).*
+  At argmax $r_\Delta$: $\mathcal{C}_\Delta=z_2-\mu_\Delta z_{r_\Delta}
+  -\mu_\Delta g_{r_\Delta}^0+T_{\mathrm{drift}}$.
+  Repointed closure: $\Psi_\Delta<0\iff
+  z_2-\mu_\Delta z_{r_\Delta}+T_{\mathrm{drift}}>\Psi_0+\mu_\Delta g_{r_\Delta}^0$.
+
+- **L2-R11 — Witness Sufficient Criterion** — *Proved.*
+  Switch margin $S(s)=z_{r_0}-z_s-g_s^0$; if
+  $z_2-\mu_\Delta z_{s_*}+T_{\mathrm{drift}}>\Psi_0+\mu_\Delta g_{s_*}^0$
+  for some fixed witness $s_*$ then $\Psi_\Delta<0$.
+
+- **L2-R12 — Moving Two-Arc Kernel** — *Proved.*
+  Kernel $K_h(k)=R^\Delta_{k+1\to2}-\mu_\Delta R^\Delta_{k+1\to s_h}$ has
+  constant sign on each of the two arcs cut by $\{2,s_h\}$.
+
+- **L2-R13 — Two-Arc Factorization And Good-Sign Regime** — *Proved (arc factorization and sign pattern); Open (source-mass alignment, T3).*
+  Arc sign scalar $B_h=\mu_\Delta R^\Delta_{2\to s_h}$; good-sign regime
+  $A_\Delta<B_h<1$ gives $C_I(h)>0$, $C_{II}(h)<0$.
+  The transported source-mass alignment assumptions $M_I(h)\ge0$,
+  $N_{II}(h)\ge0$ are theorem target T3, not yet proved.
+
+- **L2-R14 — Reflected Interval Product Formula For $B_h$** — *Proved.*
+  $B_h=R^\Delta_{p\to s_h}+\epsilon_\Delta R^\Delta_{2\to s_h}$; at leading order
+  good-sign is two-sided arc contraction $R^\Delta_{p\to s_h}<1$ and
+  $R^\Delta_{s_h\to p}<1$.
+
+- **L2-R15 — Exponential Discrepancy Dictionary** — *Proved (dictionary and leading-order arc-contraction equivalences; exact good-sign requires centered-gate correction from L2-R14).*
+  $R^\Delta_{a\to b}=3^{D_\Delta(a\to b)}$, so $R<1\iff D_\Delta<0$;
+  good-sign at leading order is two-sided negative interval discrepancy,
+  an AB/Sturmian balance condition on the reflected interval.
+
+- **L2-R16 — Reflected Minimizer Law** — *Numerical evidence / theorem target (T1).*
+  On all tested positive-defect parent-anchor panels,
+  $r_\Delta=p+\kappa-h\pmod{n}$ for a row-dependent constant $\kappa$.
+  Verified on 455 cells: 325 on the $(84/53,1054/665)$-parent h64 panel
+  at rows $(149,93),(485,305),(1997,1259),(3929,2477),(7205,4545)$; 130 on the
+  extended $1054/665$-parent panel at rows $(1539,970),(4701,2965)$.
+  Good-sign holds on 115/130 cells of the extended panel; failures
+  concentrated in small rows.
+  Named exception: **boundary cancellation case** $(4701,2965)$, $h=32$ —
+  reflected minimizer and good-sign hold but closure fails due to large
+  $T_{\mathrm{drift}}$ at a $\Pi$-change event.
+
+### Theorem Targets T1–T5
+
+- **T1 — Reflected Minimizer Theorem**: $r_\Delta=p+\kappa-h\pmod{n}$ for
+  positive-defect same-cylinder parent-anchor class.
+- **T2 — Reflected Interval-Balance / Good-Sign Theorem**: $A_\Delta<B_h<1$
+  holds beyond a finite small-row regime, as an AB/Sturmian count inequality
+  on the reflected window (L2-R15).
+- **T3 — Exponential Transported Source-Mass Bound**: aligned transported arc
+  masses $M_I(h)\ge0$, $N_{II}(h)\ge0$ in the good-sign regime (closes the
+  arc factorization of L2-R13 together with T2).
+- **T4 — Transport-Spike / $\Pi$-Change Classification**: large $T_{\mathrm{drift}}$
+  events tied to $\Pi$-change or segment-word-flip events; explicit local bound
+  via the L2-R9 cocycle formula.
+- **T5 — Small-Row Boundary-Cancellation / Finite-Exception Handling**: cases
+  such as the boundary cancellation case $(4701,2965)$ should either vanish by
+  scale or be finitely auditable.
 
 ---
 

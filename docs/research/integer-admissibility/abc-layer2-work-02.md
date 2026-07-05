@@ -1908,3 +1908,2828 @@ Report:
 - run interval (b,a) data for that t
 - whether all L_t >= 0 cases are automatically positive
 ```
+## Section 10: 2026-07-05 — Checkpoint: contraction-gap algebra
+
+### Section 10.1: Mixed-panel result
+
+The Section 9 forward-interval contraction-gap probe was run on a bounded mixed panel.
+
+Cases:
+
+Same parent 84/53:
+
+- (149,93)
+- (485,305)
+
+Different parent 1054/665:
+
+- (1539,970)
+- (4701,2965)
+
+Results:
+
+- (149,93): positive min gap 9/9; min gap approx 0.236202688289; 162 negative intervals.
+- (485,305): min gap exactly 0/9 positive, but never negative; automatic intervals positive 9/9; 459 negative intervals.
+- (1539,970): positive min gap 9/9; min gap approx 0.204133129543; 1422 negative intervals.
+- (4701,2965): positive min gap 9/9; min gap approx 0.117265694739; 4320 negative intervals.
+
+The row `(485,305)` is a tie case, not a failure of nonnegativity. Cross-check with the run-cocycle dominance probe showed:
+
+- `phi_h` is a minimum: 9/9
+- `phi_h` is a unique minimum: 0/9
+- local minimizer indices repeat as `8,19,30,41,52` or shifted `7,18,29,40,51`
+- Lambda sign match: 495/495
+
+The repeated spacing suggests a periodic / repeated-skeleton tie structure, not a breakdown of the reflected minimum theorem.
+
+### Section 10.2: Primary gap object
+
+Let
+
+\[
+i_0:=i_h,
+\qquad
+\gamma_t:=\Gamma_{i_h+t},
+\qquad
+h_t:=H_{i_h+t}.
+\]
+
+Define forward products and transported sources:
+
+\[
+A_t:=\prod_{r=0}^{t-1}\gamma_r=e^{L_t},
+\]
+
+\[
+S_t:=\sum_{m=0}^{t-1}
+\left(
+\prod_{r=0}^{m-1}\gamma_r
+\right)h_m.
+\]
+
+Then
+
+\[
+\phi_{i_h+t}=A_t\phi_{i_h}+S_t.
+\]
+
+Define the contraction gap
+
+\[
+G_t:=S_t-(1-A_t)\phi_{i_h}.
+\]
+
+Then
+
+\[
+\boxed{
+G_t=\phi_{i_h+t}-\phi_{i_h}.
+}
+\]
+
+Thus
+
+\[
+\boxed{
+G_t\ge0\quad\forall t
+}
+\]
+
+is exactly the reflected run-minimum theorem on the `A -> B` skeleton.
+
+### Section 10.3: Full-cycle closure
+
+Let `m` be the number of `A -> B` transition cuts. After one full run cycle,
+
+\[
+A_m=P=A_\Delta<1,
+\]
+
+and
+
+\[
+\phi_{i_h}=P\phi_{i_h}+S_m.
+\]
+
+Therefore
+
+\[
+S_m=(1-P)\phi_{i_h},
+\]
+
+so
+
+\[
+G_m=0.
+\]
+
+The theorem shape is therefore:
+
+\[
+\boxed{
+G_0=0,
+\qquad
+G_t\ge0\quad(1\le t\le m-1),
+\qquad
+G_m=0.
+}
+\]
+
+Interior equalities
+
+\[
+G_t=0
+\]
+
+are tie cases. In the `(485,305)` row, these correspond to repeated local/global minimizer indices.
+
+### Section 10.4: Weighted partial-sum form
+
+The local recurrence is
+
+\[
+\phi_{t+1}=\gamma_t\phi_t+h_t.
+\]
+
+Since
+
+\[
+G_t=\phi_t-\phi_0,
+\qquad
+\phi_0:=\phi_{i_h},
+\]
+
+we have
+
+\[
+G_{t+1}
+=
+\gamma_tG_t+\delta_t,
+\]
+
+where
+
+\[
+\boxed{
+\delta_t:=h_t-(1-\gamma_t)\phi_0.
+}
+\]
+
+Equivalently,
+
+\[
+G_{t+1}-G_t=A_t\delta_t.
+\]
+
+Hence
+
+\[
+\boxed{
+G_t=
+\sum_{m=0}^{t-1}A_m\delta_m.
+}
+\]
+
+So the reflected minimum theorem becomes a weighted partial-sum nonnegativity theorem:
+
+\[
+\boxed{
+\sum_{m=0}^{t-1}A_m
+\left[
+h_m-(1-\gamma_m)\phi_0
+\right]
+\ge0
+\qquad
+\forall t.
+}
+\]
+
+### Section 10.5: Complement duality
+
+For a forward interval
+
+\[
+J=0\to t,
+\]
+
+write its multiplier/source as
+
+\[
+A_t,\qquad S_t.
+\]
+
+For the complement
+
+\[
+J^c=t\to m,
+\]
+
+write its multiplier/source as
+
+\[
+B_t,\qquad T_t.
+\]
+
+Then
+
+\[
+A_tB_t=P.
+\]
+
+The complement map sends \(\phi_t\) back to \(\phi_0\):
+
+\[
+\phi_0=B_t\phi_t+T_t.
+\]
+
+Since
+
+\[
+\phi_t=\phi_0+G_t,
+\]
+
+we get
+
+\[
+B_tG_t=(1-B_t)\phi_0-T_t.
+\]
+
+Therefore
+
+\[
+\boxed{
+G_t=
+\frac{(1-B_t)\phi_0-T_t}{B_t}.
+}
+\]
+
+Thus
+
+\[
+\boxed{
+G_t\ge0
+\iff
+T_t\le(1-B_t)\phi_0.
+}
+\]
+
+This is the complement-source upper-bound form.
+
+### Section 10.6: Multiplier extremal consequence
+
+Since
+
+\[
+T_t>0
+\]
+
+for every nonempty complement, the inequality
+
+\[
+T_t\le(1-B_t)\phi_0
+\]
+
+requires
+
+\[
+B_t<1.
+\]
+
+Using
+
+\[
+B_t=\frac{P}{A_t},
+\]
+
+this gives the necessary condition
+
+\[
+\boxed{
+A_t>P
+\qquad
+1\le t\le m-1.
+}
+\]
+
+Equivalently,
+
+\[
+\boxed{
+L_t>\log P
+\qquad
+1\le t\le m-1.
+}
+\]
+
+This suggests that the reflected cut `i_h` is an extremal cumulative-log / multiplier cut. The path \(L_t\) should not drop as low as the full-cycle value \(\log P\) before the cycle closes.
+
+### Section 10.7: Refined theorem stack
+
+1. **CG-1: Gap identity.**
+
+   \[
+   G_t:=S_t-(1-A_t)\phi_0
+   \]
+
+   satisfies
+
+   \[
+   \boxed{G_t=\phi_t-\phi_0.}
+   \]
+
+2. **CG-2: Weighted partial-sum form.**
+
+   With
+
+   \[
+   \delta_t=h_t-(1-\gamma_t)\phi_0,
+   \]
+
+   prove
+
+   \[
+   \boxed{
+   G_t=\sum_{m=0}^{t-1}A_m\delta_m.
+   }
+   \]
+
+3. **CG-3: Complement duality.**
+
+   \[
+   \boxed{
+   G_t=
+   \frac{(1-B_t)\phi_0-T_t}{B_t}.
+   }
+   \]
+
+4. **CG-4: Multiplier extremal cut.**
+
+   Prove the reflected cut satisfies
+
+   \[
+   \boxed{
+   A_t>P
+   \qquad
+   1\le t\le m-1.
+   }
+   \]
+
+   Equivalently,
+
+   \[
+   L_t>\log P.
+   \]
+
+5. **CG-5: Source dominance / tie classification.**
+
+   Prove
+
+   \[
+   \boxed{
+   G_t\ge0
+   \qquad
+   1\le t\le m-1.
+   }
+   \]
+
+   Strictness:
+
+   \[
+   G_t>0
+   \]
+
+   should hold in primitive/non-tie cases.
+
+   Ties:
+
+   \[
+   G_t=0
+   \]
+
+   should be classified by nontrivial rotational period of the run skeleton or transported potential.
+
+### Section 10.8: Focused next check
+
+The most focused next check is:
+
+- for each row/h, compute \(A_t\), the product \(\Gamma\) from \(i_h\) to \(i_h+t\);
+- compute \(P\), the full cycle product;
+- verify \(A_t>P\) for all \(1\le t\le m-1\);
+- report \(\min(A_t/P)\) and the \(t\) where attained;
+- for tie cases, report \(t\) with \(G_t=0\) and whether \(A_t/P\) repeats periodically;
+- compute complement \(B_t=P/A_t\) and verify \(B_t<1\);
+- classify whether zero \(G_t\) corresponds to repeated cyclic potential \(\mathcal H_i\).
+
+If this holds broadly, the reflected cut has a clean multiplier-extremal characterization. The final hard part becomes source comparison on top of an already-extremal cumulative-log cut.
+
+### Section 10.9: Working conclusion
+
+The Section 9 contraction-gap object is not merely diagnostic. It is exactly the translated profile gap:
+
+\[
+G_t=\phi_{i_h+t}-\phi_{i_h}.
+\]
+
+Thus the remaining reflected run-minimum theorem is the nonnegativity of a cyclic excursion:
+
+\[
+G_0=0,\qquad
+G_t\ge0,\qquad
+G_m=0.
+\]
+
+The data supports nonnegativity, with exact interior zeroes only in tie / repeated-skeleton cases. The next structural target is to prove that the reflected cut is multiplier-extremal,
+
+\[
+A_t>P
+\]
+
+for every proper forward interval, then prove source dominance or classify equality cases.
+
+## Section 11: 2026-07-05 — Checkpoint: scaling picture and Sturmian transition
+
+### Section 11.1: Current strategic position
+
+The Section 1--2 program began with the all-phase reflected-minimizer target
+
+\[
+x_{s_h}^\Delta\le x_s^\Delta
+\qquad\forall s.
+\]
+
+Through Sections 3--10 this has been compressed to the run-skeleton contraction-gap theorem
+
+\[
+G_t\ge0
+\qquad
+1\le t\le m-1,
+\]
+
+where \(m\) is the number of `A -> B` transition cuts and
+
+\[
+G_t=\phi_{i_h+t}-\phi_{i_h}.
+\]
+
+Thus the remaining reflected-minimizer theorem is no longer an all-phase Green-response comparison. It is a cyclic excursion nonnegativity theorem on the `A -> B` run skeleton.
+
+### Section 11.2: Scaling picture
+
+The expected large-row mechanism is:
+
+\[
+\text{large primitive row}
+\Rightarrow
+\text{macroscopic Sturmian balance}
+\Rightarrow
+\text{source dominates contraction deficit}
+\Rightarrow
+G_t>0.
+\]
+
+The relevant size parameter is not raw bit length alone but the number of `A -> B` transition cuts
+
+\[
+m.
+\]
+
+For large primitive rows, every proper forward interval from the reflected cut should either be noncontracting, hence automatic, or contracting but forced to contain enough transported `A`-source to keep the affine profile above the reflected baseline.
+
+The hard inequality is
+
+\[
+G_t
+=
+S_t-(1-A_t)\phi_0
+\ge0,
+\]
+
+where
+
+\[
+\phi_0:=\phi_{i_h},
+\]
+
+\[
+A_t=\prod_{r=0}^{t-1}\gamma_r=e^{L_t},
+\]
+
+and
+
+\[
+S_t=\sum_{q=0}^{t-1}
+\left(
+\prod_{r=0}^{q-1}\gamma_r
+\right)h_q.
+\]
+
+### Section 11.3: Multiplier terrain
+
+The run multiplier is
+
+\[
+\gamma_i=\Gamma_i
+=
+\left(\frac34\right)^{a_i}
+\left(\frac98\right)^{b_i}.
+\]
+
+Therefore
+
+\[
+L_t
+=
+\sum_{i=0}^{t-1}\log \gamma_i
+=
+\log\frac34\sum_{i=0}^{t-1}a_i
++
+\log\frac98\sum_{i=0}^{t-1}b_i.
+\]
+
+This is a weighted discrepancy over the run-length sequence
+
+\[
+(b_i,a_i).
+\]
+
+The multiplier-extremal target is
+
+\[
+A_t>P
+\qquad
+1\le t\le m-1,
+\]
+
+equivalently
+
+\[
+L_t>\log P
+\qquad
+1\le t\le m-1.
+\]
+
+Since
+
+\[
+L_m=\log P<0,
+\]
+
+this says the reflected cut is positioned so that the cumulative log-multiplier walk does not reach its final low value until the full cycle closes.
+
+This is the first place where Sturmian / Christoffel forcing should enter.
+
+### Section 11.4: Source terrain
+
+The source term in the clean coordinate
+
+\[
+\phi_i=y_{q_i}+5
+\]
+
+is
+
+\[
+h_i=H_i=6\left(1-\left(\frac34\right)^{a_i}\right).
+\]
+
+Thus source depends only on the following `A`-run length. Long or repeated contraction intervals cannot be source-free; Sturmian balance should force enough `A`-run contribution along every negative-discrepancy interval.
+
+The desired source-dominance inequality is
+
+\[
+S_t\ge(1-A_t)\phi_0
+\]
+
+for every forward interval with
+
+\[
+A_t<1.
+\]
+
+Equivalently,
+
+\[
+G_t\ge0.
+\]
+
+### Section 11.5: Complement duality and source upper bound
+
+For the complement interval \(t\to0\), write multiplier/source as
+
+\[
+B_t,\qquad T_t.
+\]
+
+Then
+
+\[
+A_tB_t=P,
+\]
+
+and
+
+\[
+G_t=
+\frac{(1-B_t)\phi_0-T_t}{B_t}.
+\]
+
+Therefore
+
+\[
+G_t\ge0
+\iff
+T_t\le(1-B_t)\phi_0.
+\]
+
+If the multiplier-extremal condition
+
+\[
+A_t>P
+\]
+
+holds for every proper interval, then
+
+\[
+B_t=P/A_t<1.
+\]
+
+So every proper complement is contracting. The remaining source theorem says that no proper complement source exceeds the fixed-point allowance of the reflected baseline.
+
+### Section 11.6: Nonprimitivity and ties
+
+The row `(485,305)` exhibits exact ties rather than negative gaps. Since
+
+\[
+\gcd(485,305)=5,
+\]
+
+and the observed minimizers repeat in a 5-fold pattern, the natural classification is:
+
+\[
+\text{imprimitive repeated skeleton}
+\Rightarrow
+G_t=0\text{ at periodic offsets}.
+\]
+
+This should eventually be handled by a periodicity / primitive-word lemma.
+
+For now, the main proof direction should set nonprimitivity aside and focus on the primitive large-row theorem. In the primitive case, repeated full-word cycles should be forbidden, and the expected result is strict:
+
+\[
+G_t>0
+\qquad
+0<t<m.
+\]
+
+### Section 11.7: Current theorem-facing stack
+
+The remaining proof should be organized as:
+
+1. **RAB boundary definition.** Define \(\Chi_{\mathrm{rab}}\) non-circularly as the reflected `A -> B` boundary offset.
+
+2. **Reflected boundary eligibility.** Prove
+
+   \[
+   q_h=p+\Chi_{\mathrm{rab}}-h
+   \]
+
+   is an `A -> B` transition valley.
+
+3. **Run-cocycle reduction.** Use
+
+   \[
+   \phi_{i+1}=\Gamma_i\phi_i+H_i
+   \]
+
+   on the `A -> B` transition skeleton.
+
+4. **Multiplier-extremal cut.** Prove
+
+   \[
+   A_t>P
+   \qquad
+   1\le t\le m-1.
+   \]
+
+5. **Sturmian source dominance.** Prove
+
+   \[
+   G_t=S_t-(1-A_t)\phi_0\ge0.
+   \]
+
+6. **Primitive strictness / tie classification.** Prove strict positivity in primitive rows and classify equality by periodic skeletons later.
+
+### Section 11.8: Working conclusion
+
+The theoretical landscape is now clear enough to stop broad empirical probing. The hard transition is to apply Sturmian / Christoffel forcing to the run-length sequence
+
+\[
+(b_i,a_i)
+\]
+
+and prove that the reflected cut is both multiplier-extremal and source-dominant.
+
+The next serious mathematical target is:
+
+\[
+\boxed{
+\text{Sturmian forcing on }(b_i,a_i)
+\Rightarrow
+A_t>P
+\text{ and }
+G_t\ge0.
+}
+\]
+
+This is the bridge from the compressed run-cocycle structure back to the Section 1--2 reflected minimizer theorem.
+
+## Section 12: 2026-07-05 — Checkpoint: Sturmian forcing target
+
+### Section 12.1: Strategic transition
+
+The run-cocycle reductions have reached a stable form. Further broad diagnostics are no longer the main need. The proof now needs to transition from finding equivalent expressions to applying Sturmian / Christoffel forcing to the run-length skeleton
+
+\[
+(b_i,a_i).
+\]
+
+The Section 1--2 reflected minimizer theorem has been compressed to the contraction-gap theorem
+
+\[
+G_t\ge0
+\qquad
+1\le t\le m-1,
+\]
+
+where
+
+\[
+G_t=\phi_{i_h+t}-\phi_{i_h}.
+\]
+
+The remaining hard work is to prove this from the structure of the word, not by further numerical probing.
+
+### Section 12.2: Multiplier walk as weighted Sturmian discrepancy
+
+On the `A -> B` run skeleton, define
+
+\[
+\gamma_i
+=
+\Gamma_i
+=
+\left(\frac34\right)^{a_i}
+\left(\frac98\right)^{b_i}.
+\]
+
+For a forward interval from the reflected cut, define
+
+\[
+A_t=\prod_{i=0}^{t-1}\gamma_i,
+\]
+
+and
+
+\[
+L_t:=\log A_t.
+\]
+
+Then
+
+\[
+L_t
+=
+\log\frac34\sum_{i=0}^{t-1}a_i
++
+\log\frac98\sum_{i=0}^{t-1}b_i.
+\]
+
+Let
+
+\[
+A(t):=\sum_{i=0}^{t-1}a_i,
+\qquad
+B(t):=\sum_{i=0}^{t-1}b_i.
+\]
+
+Then
+
+\[
+L_t
+=
+\log\frac34\,A(t)
++
+\log\frac98\,B(t).
+\]
+
+This is a weighted discrepancy walk over the run-length sequence.
+
+### Section 12.3: Critical slope
+
+Define the critical slope
+
+\[
+\rho_*:=
+\frac{\log(4/3)}{\log(9/8)}.
+\]
+
+Then
+
+\[
+L_t<0
+\]
+
+is equivalent to
+
+\[
+B(t)<\rho_* A(t).
+\]
+
+The full-cycle multiplier is
+
+\[
+P=A_\Delta<1,
+\]
+
+and
+
+\[
+L_m=\log P<0.
+\]
+
+The multiplier-extremal target
+
+\[
+A_t>P
+\qquad
+1\le t\le m-1
+\]
+
+is equivalent to
+
+\[
+L_t>L_m
+\qquad
+1\le t\le m-1.
+\]
+
+Thus the reflected cut should be understood as a lower-endpoint / extremal conjugate of the weighted Sturmian discrepancy walk.
+
+### Section 12.4: Christoffel walk formulation
+
+Define
+
+\[
+W(t):=B(t)-\rho_*A(t).
+\]
+
+Then
+
+\[
+L_t
+=
+\log\frac98\,W(t).
+\]
+
+Since
+
+\[
+\log\frac98>0,
+\]
+
+the multiplier-extremal condition
+
+\[
+L_t>L_m
+\]
+
+is equivalent to
+
+\[
+\boxed{
+W(t)>W(m)
+\qquad
+1\le t\le m-1.
+}
+\]
+
+This is the clean Christoffel-facing formulation:
+
+> Starting at the reflected cut, the weighted discrepancy walk reaches its lowest endpoint only at the full cycle.
+
+So the first hard Sturmian lemma should be:
+
+\[
+\boxed{
+W(t)>W(m)
+\qquad
+0<t<m.
+}
+\]
+
+Equivalently,
+
+\[
+\boxed{
+A_t>P
+\qquad
+0<t<m.
+}
+\]
+
+### Section 12.5: Role of `Chi_rab`
+
+The reflected offset
+
+\[
+\Chi_{\mathrm{rab}}
+\]
+
+should not ultimately be characterized only as the offset producing the local cylinder
+
+\[
+10110.
+\]
+
+There are many `A -> B` local cylinders. The stronger target is:
+
+\[
+\Chi_{\mathrm{rab}}
+=
+\text{the reflected }A\to B\text{ cut that is also the extremal Christoffel cut}.
+\]
+
+Thus the RAB definition should eventually include both:
+
+1. local eligibility:
+
+   \[
+   w^\Delta_{q_h-2:q_h+2}=10110;
+   \]
+
+2. extremal multiplier placement:
+
+   \[
+   W(t)>W(m)
+   \qquad
+   0<t<m.
+   \]
+
+This makes `Chi_rab` the correct non-circular reflected minimizer candidate.
+
+### Section 12.6: Source dominance after multiplier extremality
+
+The source term in the clean coordinate is
+
+\[
+h_i=H_i=6\left(1-\left(\frac34\right)^{a_i}\right).
+\]
+
+The source depends only on the following `A`-run length. Since
+
+\[
+h_i
+\]
+
+is positive, increasing, and concave in \(a_i\), it is a bounded-distortion proxy for `A`-run mass when the run lengths are bounded or belong to a finite Sturmian return-word alphabet.
+
+The contraction-gap theorem is
+
+\[
+G_t
+=
+S_t-(1-A_t)\phi_0
+\ge0.
+\]
+
+For intervals with
+
+\[
+A_t\ge1,
+\]
+
+this is automatic.
+
+For intervals with
+
+\[
+A_t<1,
+\]
+
+one must prove
+
+\[
+S_t\ge(1-A_t)\phi_0.
+\]
+
+The expected Sturmian mechanism is:
+
+\[
+\text{negative multiplier interval}
+\Rightarrow
+\text{sufficient }A\text{-run source}
+\Rightarrow
+G_t\ge0.
+\]
+
+Thus after multiplier extremality, the remaining source theorem should be a balanced-interval lower bound for transported \(A\)-source.
+
+### Section 12.7: Complement source form
+
+Using complement duality, for the complement interval \(t\to0\), with multiplier/source
+
+\[
+B_t,\qquad T_t,
+\]
+
+we have
+
+\[
+G_t=
+\frac{(1-B_t)\phi_0-T_t}{B_t}.
+\]
+
+Thus
+
+\[
+G_t\ge0
+\iff
+T_t\le(1-B_t)\phi_0.
+\]
+
+If the multiplier-extremal lemma gives
+
+\[
+A_t>P,
+\]
+
+then
+
+\[
+B_t=P/A_t<1.
+\]
+
+So every proper complement is contracting. The source theorem can then be phrased as:
+
+\[
+\boxed{
+T_t\le(1-B_t)\phi_0
+\qquad
+0<t<m.
+}
+\]
+
+This says no proper complement source exceeds the fixed-point allowance of the reflected baseline.
+
+### Section 12.8: Nonprimitivity set aside
+
+The row `(485,305)` suggests that imprimitive rows can produce exact interior ties:
+
+\[
+G_t=0
+\]
+
+at periodic offsets. Since
+
+\[
+\gcd(485,305)=5,
+\]
+
+this is consistent with a repeated-skeleton or repeated-word explanation.
+
+For now, nonprimitivity can be set aside. The main theorem-facing direction is the primitive large-row case, where repeated full cycles should be forbidden and strict positivity is expected:
+
+\[
+G_t>0
+\qquad
+0<t<m.
+\]
+
+The tie / nonprimitive classification remains important but secondary.
+
+### Section 12.9: First hard Sturmian target
+
+The immediate serious target is the multiplier-extremal lemma.
+
+Let
+
+\[
+W(t)=B(t)-\rho_*A(t),
+\qquad
+\rho_*=\frac{\log(4/3)}{\log(9/8)}.
+\]
+
+Prove that the reflected cut \(i_h\) satisfies
+
+\[
+\boxed{
+W(t)>W(m)
+\qquad
+0<t<m.
+}
+\]
+
+Equivalently,
+
+\[
+\boxed{
+A_t>P
+\qquad
+0<t<m.
+}
+\]
+
+This should follow if the run skeleton \((b_i,a_i)\) is a Christoffel / Sturmian conjugate and \(i_h\) is the lower extremal conjugate cut.
+
+### Section 12.10: Main missing structural identification
+
+The next hard mathematical work is to identify the exact Sturmian object encoded by the `A -> B` run skeleton:
+
+\[
+(b_i,a_i)
+=
+\text{run-length coding of a Christoffel word}
+\]
+
+or
+
+\[
+(b_i,a_i)
+=
+\text{return-word skeleton of a Sturmian rotation}.
+\]
+
+Once this is established, the intended proof route is:
+
+1. identify the relevant Christoffel/Sturmian slope;
+2. show `Chi_rab` selects the extremal conjugate cut;
+3. prove the endpoint property
+
+   \[
+   W(t)>W(m)
+   \qquad
+   0<t<m;
+   \]
+
+4. use balanced interval estimates to prove source dominance
+
+   \[
+   G_t\ge0.
+   \]
+
+### Section 12.11: Working conclusion
+
+The next stage is not more expression-finding. It is to bring Sturmian forcing into the compressed run-cocycle theorem.
+
+The key bridge is:
+
+\[
+\text{Sturmian extremal conjugate}
+\Rightarrow
+\text{multiplier-extremal reflected cut}
+\Rightarrow
+\text{source dominance}
+\Rightarrow
+G_t\ge0.
+\]
+
+This is the current hard path back to the Section 1--2 reflected minimizer theorem.
+
+## Section 13: 2026-07-05 — Checkpoint: importing rho-local-ladder strategy into Layer 2
+
+### Section 13.1: Why the rho-local-ladder work is relevant
+
+The older rho-local-ladder proof work is relevant because it already studies the same kind of fixed-row AB/mechanical rigidity that is appearing in the current Layer 2 reflected-minimizer problem.
+
+The local ladder project worked with cyclic gap necklaces
+
+\[
+g=(g_0,\ldots,g_{u-1}),
+\qquad
+\sum_i g_i=z,
+\]
+
+rooted values
+
+\[
+F_i(g),
+\]
+
+and the cyclic minimum
+
+\[
+R(g)=\min_iF_i(g).
+\]
+
+The goal was to prove that a nonbalanced necklace admits an adjacent unit transfer increasing \(R(g)\), with the balanced mechanical / Christoffel necklace as the local endpoint.
+
+The current Layer 2 problem has a different surface, but the same structural shape:
+
+\[
+\text{cyclic word}
+\Rightarrow
+\text{rooted/rotated affine values}
+\Rightarrow
+\text{mechanical extremal object}
+\Rightarrow
+\text{primitive strictness plus nonprimitive ties}.
+\]
+
+The old work is therefore useful not as a direct lemma import, but as a proof architecture for the current AB run-cocycle problem.
+
+### Section 13.2: Current Layer 2 core
+
+The Section 1--2 reflected-minimizer target was
+
+\[
+x_{s_h}^\Delta\le x_s^\Delta
+\qquad\forall s.
+\]
+
+After the AB valley and run-cocycle reductions, this has become
+
+\[
+\phi_{i_h}\le \phi_i
+\qquad\forall i
+\]
+
+on the `A -> B` transition skeleton.
+
+With
+
+\[
+\phi_{i+1}=\Gamma_i\phi_i+H_i,
+\]
+
+where
+
+\[
+\Gamma_i=
+\left(\frac34\right)^{a_i}
+\left(\frac98\right)^{b_i},
+\qquad
+H_i=
+6\left(1-\left(\frac34\right)^{a_i}\right),
+\]
+
+the current gap object is
+
+\[
+G_t:=\phi_{i_h+t}-\phi_{i_h}.
+\]
+
+Thus the remaining reflected-minimizer theorem is
+
+\[
+G_t\ge0
+\qquad
+1\le t\le m-1.
+\]
+
+This is a cyclic excursion nonnegativity theorem on the `A -> B` run skeleton.
+
+### Section 13.3: Parallel with the rho-local-ladder centered-walk proof
+
+In the rho-local-ladder work, the centered walk was
+
+\[
+S_0=0,
+\qquad
+S_{k+1}=S_k+g_k-\frac{z}{u}.
+\]
+
+Choosing roots
+
+\[
+q\in\arg\min S,
+\qquad
+r\in\arg\max S
+\]
+
+gave prefix separation
+
+\[
+P_q(t)\ge\left\lceil\frac{tz}{u}\right\rceil,
+\qquad
+P_r(t)\le\left\lfloor\frac{tz}{u}\right\rfloor.
+\]
+
+In primitive rows, where \(\gcd(u,z)=1\), the ceiling/floor gap is strict for every proper length:
+
+\[
+\left\lceil\frac{tz}{u}\right\rceil
+=
+\left\lfloor\frac{tz}{u}\right\rfloor+1.
+\]
+
+This closed the primitive case by termwise separation.
+
+The current Layer 2 analog should be a centered-walk / Christoffel extremal-cut statement for the run skeleton
+
+\[
+(b_i,a_i).
+\]
+
+Define
+
+\[
+A(t):=\sum_{i=0}^{t-1}a_i,
+\qquad
+B(t):=\sum_{i=0}^{t-1}b_i.
+\]
+
+The multiplier walk is
+
+\[
+L_t=
+\log\frac34\,A(t)
++
+\log\frac98\,B(t).
+\]
+
+Let
+
+\[
+\rho_*=\frac{\log(4/3)}{\log(9/8)}
+\]
+
+and define
+
+\[
+W(t):=B(t)-\rho_*A(t).
+\]
+
+Then
+
+\[
+L_t=\log\frac98\,W(t).
+\]
+
+The multiplier-extremal target is
+
+\[
+L_t>L_m
+\qquad
+0<t<m,
+\]
+
+equivalently
+
+\[
+W(t)>W(m)
+\qquad
+0<t<m.
+\]
+
+This is the direct analog of choosing the correct extremal root in the rho-local-ladder centered-walk proof.
+
+### Section 13.4: Primitive strictness and nonprimitive ties
+
+The rho-local-ladder work showed that primitive rows are much cleaner than nonprimitive rows. Primitive rows have strict ceiling/floor separation. Nonprimitive rows allow resonant zero returns, which create equality obstructions and repeated-mechanical quotient structure.
+
+The current Layer 2 data shows the same phenomenon. The row `(485,305)` has
+
+\[
+\gcd(485,305)=5
+\]
+
+and produces exact repeated minima rather than negative gaps:
+
+\[
+G_t=0
+\]
+
+at periodic offsets.
+
+Therefore the Layer 2 strategy should split conceptually:
+
+\[
+\text{primitive row}
+\Rightarrow
+G_t>0
+\qquad
+0<t<m,
+\]
+
+while
+
+\[
+\text{imprimitive / repeated skeleton}
+\Rightarrow
+G_t=0
+\text{ at periodic offsets, but still }G_t\ge0.
+\]
+
+For now, nonprimitivity can be left aside. The main proof should first target primitive strictness.
+
+### Section 13.5: Zero-return obstruction and current tie obstruction
+
+In the rho-local-ladder work, the nonprimitive obstruction was encoded by the profile
+
+\[
+\Delta_t=P_q(t)-P_r(t).
+\]
+
+The key weighted identity was
+
+\[
+A_q-2A_r
+=
+\sum_{t=1}^{u-1}
+W_t(2^{\Delta_t}-2).
+\]
+
+Terms with
+
+\[
+\Delta_t=0
+\]
+
+were losses, terms with
+
+\[
+\Delta_t=1
+\]
+
+were neutral, and terms with
+
+\[
+\Delta_t\ge2
+\]
+
+were surplus.
+
+A crucial lesson was that local charging fails. Zero-return losses cannot always be paid by nearby surplus. The right object is a global zero-return chain / normalized tail maximum principle.
+
+The current Layer 2 analog is:
+
+\[
+G_t=\phi_{i_h+t}-\phi_{i_h}.
+\]
+
+Interior equalities
+
+\[
+G_t=0
+\]
+
+are the current version of zero returns. They should be treated as rigidity / periodicity phenomena, not as failures of the main inequality.
+
+Thus the rho-local-ladder lesson is:
+
+\[
+\text{do not prove Layer 2 by purely local charging of every interval}.
+\]
+
+Instead, prove a global cyclic excursion theorem, with equality forcing repeated/mechanical structure.
+
+### Section 13.6: Normalized tail maximum-principle analogy
+
+The rho-local-ladder work eventually introduced normalized zero-tail heights
+
+\[
+x_a=\frac{T_a}{W_a}
+\]
+
+at zero returns. Consecutive zero returns obeyed an affine recurrence
+
+\[
+\alpha_{a,b}x_b-x_a=(\lambda-1)e_{a,b}.
+\]
+
+This was the clean balance law behind the global zero-return chain.
+
+The current Layer 2 recurrence is already affine:
+
+\[
+\phi_{i+1}=\Gamma_i\phi_i+H_i.
+\]
+
+For a complement interval \(t\to0\), with multiplier/source
+
+\[
+B_t,\qquad T_t,
+\]
+
+we have
+
+\[
+G_t=
+\frac{(1-B_t)\phi_0-T_t}{B_t}.
+\]
+
+Thus
+
+\[
+G_t\ge0
+\iff
+\frac{T_t}{1-B_t}\le\phi_0.
+\]
+
+This suggests the current normalized-tail object should be
+
+\[
+X_t:=\frac{T_t}{1-B_t}.
+\]
+
+Then the reflected-minimizer theorem becomes
+
+\[
+X_t\le\phi_0
+\qquad
+0<t<m.
+\]
+
+This mirrors the rho-local-ladder maximum-principle formulation: bad profiles should produce a normalized-tail maximum, and the affine recurrence should force either a contradiction or rigid periodic equality.
+
+### Section 13.7: Importable proof architecture
+
+The rho-local-ladder work suggests the following Layer 2 proof architecture.
+
+1. **Centered-walk / Christoffel root selection.**
+
+   Identify the `A -> B` run skeleton
+
+   \[
+   (b_i,a_i)
+   \]
+
+   as a Sturmian / Christoffel object or a return-word skeleton of one.
+
+2. **Extremal reflected cut.**
+
+   Prove that \(\Chi_{\mathrm{rab}}\) selects the extremal conjugate cut for the weighted discrepancy walk
+
+   \[
+   W(t)=B(t)-\rho_*A(t).
+   \]
+
+3. **Multiplier extremality.**
+
+   Prove
+
+   \[
+   W(t)>W(m)
+   \qquad
+   0<t<m,
+   \]
+
+   equivalently
+
+   \[
+   A_t>P
+   \qquad
+   0<t<m.
+   \]
+
+4. **Source dominance.**
+
+   Use the same Sturmian forcing to prove
+
+   \[
+   G_t=S_t-(1-A_t)\phi_0\ge0.
+   \]
+
+5. **Maximum-principle / rigidity fallback.**
+
+   If source dominance fails, pass to normalized complement-tail heights
+
+   \[
+   X_t=\frac{T_t}{1-B_t}
+   \]
+
+   and show a bad maximum propagates around the cycle unless the skeleton is mechanically repeated.
+
+6. **Primitive strictness.**
+
+   In primitive rows, repeated equality is impossible, so
+
+   \[
+   G_t>0
+   \qquad
+   0<t<m.
+   \]
+
+7. **Nonprimitive tie classification.**
+
+   Later, classify equality
+
+   \[
+   G_t=0
+   \]
+
+   by repeated skeletons or periodic transported potentials.
+
+### Section 13.8: Current hard target
+
+The immediate hard target is not another diagnostic. It is the exact Sturmian identification of the run skeleton.
+
+We need to prove one of the following structural statements:
+
+\[
+(b_i,a_i)
+=
+\text{run-length coding of a Christoffel word},
+\]
+
+or
+
+\[
+(b_i,a_i)
+=
+\text{return-word skeleton of a Sturmian rotation}.
+\]
+
+Once this is established, the reflected boundary \(\Chi_{\mathrm{rab}}\) should be shown to choose the extremal conjugate root.
+
+Then the first theorem-facing consequence is:
+
+\[
+W(t)>W(m)
+\qquad
+0<t<m.
+\]
+
+This is the Layer 2 analog of the rho-local-ladder centered-walk endpoint proof.
+
+### Section 13.9: Why this is the right direction
+
+The rho-local-ladder work shows that the AB/mechanical machinery is not incidental. It already produced the correct meta-structure:
+
+\[
+\text{centered walk}
+\Rightarrow
+\text{mechanical endpoint}
+\Rightarrow
+\text{primitive strictness}
+\Rightarrow
+\text{zero-return rigidity in nonprimitive rows}.
+\]
+
+The current Layer 2 problem has the same shape after compression:
+
+\[
+\text{run skeleton}
+\Rightarrow
+\text{reflected extremal cut}
+\Rightarrow
+\text{cyclic affine profile minimum}
+\Rightarrow
+\text{primitive strictness plus repeated ties}.
+\]
+
+Thus the proof should now deliberately reuse the rho-local-ladder strategy, replacing the old gap-necklace objects by the current run-cocycle objects:
+
+\[
+g_i
+\quad\leadsto\quad
+(b_i,a_i),
+\]
+
+\[
+S_k
+\quad\leadsto\quad
+W(t)=B(t)-\rho_*A(t),
+\]
+
+\[
+A_q-2A_r
+\quad\leadsto\quad
+G_t=\phi_{i_h+t}-\phi_{i_h},
+\]
+
+\[
+\Delta_t\text{ zero returns}
+\quad\leadsto\quad
+G_t=0\text{ tie returns},
+\]
+
+\[
+\text{normalized zero-tail height}
+\quad\leadsto\quad
+X_t=\frac{T_t}{1-B_t}.
+\]
+
+### Section 13.10: Working conclusion
+
+The updated strategy is:
+
+\[
+\boxed{
+\text{Use rho-local-ladder AB mechanics as the proof template for Layer 2.}
+}
+\]
+
+The next real mathematical step is:
+
+\[
+\boxed{
+\text{Identify the Sturmian / Christoffel structure of the }A\to B\text{ run skeleton and prove that }\Chi_{\mathrm{rab}}\text{ selects its extremal conjugate.}
+}
+\]
+
+After that, the expected path is:
+
+\[
+\text{extremal conjugate}
+\Rightarrow
+A_t>P
+\Rightarrow
+\text{source dominance or maximum-principle rigidity}
+\Rightarrow
+G_t\ge0
+\Rightarrow
+r_\Delta=q_h=p+\Chi_{\mathrm{rab}}-h.
+\]
+
+This reconnects the current run-cocycle theorem to the original Section 1--2 reflected minimizer program.
+
+## Section 14: 2026-07-05 — Checkpoint: AB Christoffel proof outline from Layer 1 support gaps
+
+### Section 14.1: Purpose
+
+This checkpoint records the compact proof outline for deriving the AB Christoffel condition from the Layer 1 support-gap machinery.
+
+The goal is to prove the first structural input needed for the current Layer 2 Sturmian forcing program:
+
+\[
+\text{Layer 1 support-gap mechanics}
+\Rightarrow
+\text{AB block word is balanced / Christoffel}.
+\]
+
+Once this is proved, the next target becomes the induced `A -> B` run skeleton and the reflected extremal cut.
+
+### Section 14.2: Layer 1 support-gap object
+
+Layer 1 uses the support positions
+
+\[
+q_j=\left\lfloor\frac{jn}{u}\right\rfloor
+\]
+
+and support gaps
+
+\[
+g_j=q_{j+1}-q_j.
+\]
+
+In the theorem-scope near-\(\log_2 3\) regime,
+
+\[
+1<\frac nu<2,
+\]
+
+so
+
+\[
+g_j\in\{1,2\}.
+\]
+
+In the narrower AB regime relevant here, the support gap word has isolated \(1\)'s. Thus every \(1\) is followed by a \(2\), giving the unique grouping
+
+\[
+2\mapsto A,
+\qquad
+1,2\mapsto B.
+\]
+
+This is the core AB encoding.
+
+### Section 14.3: AB block counts
+
+Let
+
+\[
+N_A=\#A,
+\qquad
+N_B=\#B.
+\]
+
+Since each \(B\) contains exactly one support gap \(1\),
+
+\[
+N_B=\#\{j:g_j=1\}.
+\]
+
+Layer 1 count identities give
+
+\[
+\#\{g_j=1\}=2u-n,
+\]
+
+and
+
+\[
+\#\{g_j=2\}=n-u.
+\]
+
+Each AB block ends in a \(2\), so
+
+\[
+N_A+N_B=\#\{g_j=2\}=n-u.
+\]
+
+Therefore
+
+\[
+N_B=2u-n,
+\]
+
+and
+
+\[
+N_A=(n-u)-(2u-n)=2n-3u.
+\]
+
+The AB block word has length
+
+\[
+N=N_A+N_B=n-u,
+\]
+
+and \(B\)-slope
+
+\[
+\theta_{AB}
+=
+\frac{N_B}{N}
+=
+\frac{2u-n}{n-u}.
+\]
+
+### Section 14.4: Christoffel condition
+
+The AB block word is balanced / Christoffel as a cyclic necklace iff every cyclic AB block interval \(I\) satisfies
+
+\[
+\#_B(I)
+\in
+\left\{
+\left\lfloor \theta_{AB}|I|\right\rfloor,
+\left\lceil \theta_{AB}|I|\right\rceil
+\right\}.
+\]
+
+Equivalently,
+
+\[
+\left|
+\#_B(I)-\theta_{AB}|I|
+\right|<1.
+\]
+
+With
+
+\[
+\theta_{AB}=\frac{2u-n}{n-u},
+\]
+
+this becomes
+
+\[
+\boxed{
+\#_B(I)
+\in
+\left\{
+\left\lfloor
+\frac{2u-n}{n-u}|I|
+\right\rfloor,
+\left\lceil
+\frac{2u-n}{n-u}|I|
+\right\rceil
+\right\}.
+}
+\]
+
+This is the exact AB Christoffel condition to prove.
+
+### Section 14.5: Binary excess support-gap word
+
+Define
+
+\[
+e_j:=2-g_j.
+\]
+
+Then
+
+\[
+e_j=
+\begin{cases}
+1,&g_j=1,\\
+0,&g_j=2.
+\end{cases}
+\]
+
+Thus \(e_j=1\) marks the first gap in a \(B\)-block, while \(e_j=0\) marks a terminal \(2\)-gap.
+
+Because the Layer 1 support gap word is mechanical/Sturmian, the binary excess word \(e_j\) is also mechanical, with one-count
+
+\[
+\sum_j e_j=2u-n.
+\]
+
+The AB word is the first-return grouping of this mechanical gap word by
+
+\[
+0\mapsto A,
+\qquad
+1,0\mapsto B.
+\]
+
+Equivalently,
+
+\[
+2\mapsto A,
+\qquad
+1,2\mapsto B.
+\]
+
+### Section 14.6: Proof of AB balance from support-gap balance
+
+Assume the support-gap word is balanced. For any interval of \(k\) consecutive support gaps,
+
+\[
+\sum g_j
+\in
+\left\{
+\left\lfloor k\frac{n}{u}\right\rfloor,
+\left\lceil k\frac{n}{u}\right\rceil
+\right\}
+\]
+
+in the appropriate cyclic/mechanical sense.
+
+In the AB grouping, block intervals correspond to intervals of terminal \(2\)-gaps, with each \(B\) represented by an extra preceding \(1\)-gap. Therefore counting \(B\)'s in an AB interval is the same as counting \(1\)-gaps, equivalently summing \(e_j\), over the corresponding induced interval.
+
+Since \(e_j\) is mechanical with density
+
+\[
+\frac{2u-n}{n-u},
+\]
+
+every induced AB block interval \(I\) satisfies
+
+\[
+\#_B(I)
+\in
+\left\{
+\left\lfloor
+\frac{2u-n}{n-u}|I|
+\right\rfloor,
+\left\lceil
+\frac{2u-n}{n-u}|I|
+\right\rceil
+\right\}.
+\]
+
+Thus the AB block word is balanced.
+
+If additionally
+
+\[
+\gcd(2u-n,n-u)=1,
+\]
+
+then the AB balanced necklace is primitive, hence a Christoffel necklace.
+
+### Section 14.7: Rotation / return-word formulation
+
+The same proof can be phrased dynamically.
+
+Let
+
+\[
+r=\frac nu.
+\]
+
+The support gap word
+
+\[
+g_j=q_{j+1}-q_j
+\]
+
+is a coding of the rotation by \(r\) modulo \(1\). In the AB regime, the symbols \(1\) are isolated. Therefore the first-return map to the terminal \(2\)-gap cylinder has two return words:
+
+\[
+2,
+\qquad
+1,2.
+\]
+
+These are exactly
+
+\[
+A,
+\qquad
+B.
+\]
+
+A first-return map of a Sturmian rotation to an interval is again a rotation coding. Therefore the induced AB word is again Sturmian/mechanical. In finite rational form, this gives a balanced necklace, and in primitive form a Christoffel necklace.
+
+This gives the conceptual bridge:
+
+\[
+\text{Layer 1 mechanical support gaps}
+\Rightarrow
+\text{AB first-return coding}
+\Rightarrow
+\text{AB Christoffel necklace}.
+\]
+
+### Section 14.8: Theorem-facing statement
+
+**AB Christoffel Lemma.**  
+Let \(q_j=\lfloor jn/u\rfloor\) and \(g_j=q_{j+1}-q_j\) be the Layer 1 support-gap word. Assume the theorem-scope AB regime in which
+
+\[
+g_j\in\{1,2\}
+\]
+
+and every \(1\)-gap is followed by a \(2\)-gap. Group the support gaps by
+
+\[
+2\mapsto A,
+\qquad
+1,2\mapsto B.
+\]
+
+Then the resulting AB block word has
+
+\[
+N_A=2n-3u,
+\qquad
+N_B=2u-n,
+\]
+
+and is balanced over \(\{A,B\}\). Hence every cyclic AB block interval \(I\) satisfies
+
+\[
+\#_B(I)
+\in
+\left\{
+\left\lfloor
+\frac{2u-n}{n-u}|I|
+\right\rfloor,
+\left\lceil
+\frac{2u-n}{n-u}|I|
+\right\rceil
+\right\}.
+\]
+
+If
+
+\[
+\gcd(2u-n,n-u)=1,
+\]
+
+then the AB block necklace is primitive Christoffel.
+
+### Section 14.9: Consequence for Layer 2
+
+This proves the first structural step needed in the current Layer 2 proof stack:
+
+\[
+\boxed{
+\text{AB word is Christoffel}.
+}
+\]
+
+The next structural target is the induced run skeleton
+
+\[
+B^{b_i}A^{a_i}.
+\]
+
+Since the AB word is Christoffel, the `A -> B` transition skeleton is an induced return system on the \(A|B\) cylinder. Thus the run-pair sequence
+
+\[
+(b_i,a_i)
+\]
+
+should inherit Sturmian / Christoffel balance as a return-word skeleton.
+
+This is the bridge to the current multiplier walk
+
+\[
+W(t)=B(t)-\rho_*A(t),
+\qquad
+\rho_*=\frac{\log(4/3)}{\log(9/8)}.
+\]
+
+The next theorem target becomes:
+
+\[
+\boxed{
+\text{AB Christoffel}
+\Rightarrow
+\text{the }A\to B\text{ run skeleton is induced Sturmian and }\Chi_{\mathrm{rab}}\text{ selects its extremal conjugate}.
+}
+\]
+
+Then one aims to prove
+
+\[
+W(t)>W(m)
+\qquad
+0<t<m,
+\]
+
+equivalently
+
+\[
+A_t>P
+\qquad
+0<t<m.
+\]
+
+### Section 14.10: Working conclusion
+
+The Layer 1 support-gap document supplies the missing narrow-gap premise. The support gaps are already in the alphabet
+
+\[
+\{1,2\}
+\]
+
+with the exact counts needed for AB structure.
+
+Thus the first proof bridge is now:
+
+\[
+\text{Layer 1 support-gap balance}
+\Rightarrow
+\text{AB Christoffel condition}.
+\]
+
+The next hard step is no longer to prove the AB word is balanced from scratch, but to push one level deeper:
+
+\[
+\boxed{
+\text{AB Christoffel word}
+\Rightarrow
+A\to B\text{ run skeleton is an induced Sturmian object with the reflected cut as extremal conjugate}.
+}
+\]
+
+## Section 15: 2026-07-05 — Checkpoint: weak-link targeting and adversarial lemma search
+
+### Section 15.1: Current proof posture
+
+The proof stack has now localized the main uncertainty. Earlier reductions have compressed the Section 1--2 reflected-minimizer target
+
+\[
+x_{s_h}^\Delta\le x_s^\Delta\qquad\forall s
+\]
+
+to the run-skeleton excursion theorem
+
+\[
+G_t=\phi_{i_h+t}-\phi_{i_h}\ge0
+\qquad
+1\le t\le m-1.
+\]
+
+The remaining proof route is expected to use Sturmian / Christoffel forcing on the `A -> B` run skeleton
+
+\[
+B^{b_i}A^{a_i}.
+\]
+
+The first structural bridge,
+
+\[
+\text{Layer 1 support-gap mechanics}
+\Rightarrow
+\text{AB block word is Christoffel},
+\]
+
+looks strong and close to formal once endpoint conventions and the isolated-gap hypothesis are written cleanly.
+
+The weakest link is the next bridge:
+
+\[
+\boxed{
+\text{AB Christoffel word}
+\Rightarrow
+A\to B\text{ run skeleton has the induced Sturmian structure needed for }W(t)>W(m).
+}
+\]
+
+This is the first place where the current proof strategy could genuinely fail.
+
+### Section 15.2: Weakest-link lemma
+
+Let the AB block word be Christoffel with counts
+
+\[
+N_A=2n-3u,
+\qquad
+N_B=2u-n.
+\]
+
+Write its `A -> B` transition run skeleton as
+
+\[
+B^{b_0}A^{a_0}
+B^{b_1}A^{a_1}
+\cdots
+B^{b_{m-1}}A^{a_{m-1}}.
+\]
+
+Let \(i_h\) be the reflected `A -> B` cut determined by \(\Chi_{\mathrm{rab}}\). Define
+
+\[
+A(t):=\sum_{i=0}^{t-1}a_i,
+\qquad
+B(t):=\sum_{i=0}^{t-1}b_i,
+\]
+
+and
+
+\[
+W(t):=B(t)-\rho_*A(t),
+\qquad
+\rho_*=\frac{\log(4/3)}{\log(9/8)}.
+\]
+
+The weak-link target is
+
+\[
+\boxed{
+W(t)>W(m)
+\qquad
+0<t<m.
+}
+\]
+
+Equivalently, in multiplier form,
+
+\[
+\boxed{
+A_t>P
+\qquad
+0<t<m.
+}
+\]
+
+This is the first serious falsifiable lemma.
+
+### Section 15.3: Why this is the weakest link
+
+The statement is stronger than ordinary balance. It requires all of the following:
+
+1. the `A -> B` run skeleton is an induced Sturmian / return-word system;
+2. the reflected cut \(\Chi_{\mathrm{rab}}\) selects the correct extremal conjugate;
+3. the critical slope
+
+   \[
+   \rho_*=\frac{\log(4/3)}{\log(9/8)}
+   \]
+
+   lies in the correct separating interval for the induced skeleton;
+4. the resulting centered walk has the endpoint property
+
+   \[
+   W(t)>W(m)
+   \qquad
+   0<t<m.
+   \]
+
+If this fails, the multiplier-first route needs to be revised and the proof must use the full affine source structure earlier.
+
+### Section 15.4: Possible failure modes
+
+**Failure mode 1: wrong reflected root.**
+
+The AB word may be Christoffel, and the run skeleton may be induced Sturmian, but \(\Chi_{\mathrm{rab}}\) may identify only a local `A -> B` cylinder rather than the extremal weighted conjugate.
+
+**Failure mode 2: wrong separating slope.**
+
+The induced skeleton may be Sturmian with its own natural slope \(\theta\), but the required slope
+
+\[
+\rho_*
+\]
+
+may not lie in the Christoffel separating interval that gives the endpoint inequality.
+
+**Failure mode 3: multiplier extremality false but source dominance true.**
+
+It may happen that some proper intervals satisfy
+
+\[
+A_t\le P,
+\]
+
+while the transported source still gives
+
+\[
+G_t\ge0.
+\]
+
+In that case, the proof should abandon a multiplier-first theorem and move directly to normalized complement source dominance.
+
+### Section 15.5: Adversarial search objective
+
+The next computational task should not be broad confirmation. It should be an adversarial search for counterexamples to the weak-link lemma.
+
+For many primitive Christoffel AB words in the relevant slope range:
+
+1. build the AB Christoffel necklace with counts \(N_A,N_B\);
+2. build its `A -> B` transition run skeleton;
+3. evaluate all possible `A -> B` roots, not only the observed reflected root;
+4. compute
+
+   \[
+   W(t)=B(t)-\rho_*A(t)
+   \]
+
+   for every root and every proper \(t\);
+5. record whether any root satisfies
+
+   \[
+   W(t)>W(m)
+   \qquad
+   0<t<m;
+   \]
+
+6. compare the successful root or roots with the local reflected `A -> B` boundary class.
+
+This can reveal whether the endpoint property is intrinsic to the Christoffel run skeleton or depends on extra parent-anchor/reflection structure.
+
+### Section 15.6: Details to extract
+
+For each tested AB Christoffel word, record:
+
+- \(N_A,N_B,N=N_A+N_B\);
+- \(\gcd(N_A,N_B)\);
+- AB slope \(N_B/N\);
+- run-pair sequence \((b_i,a_i)\);
+- number of `A -> B` cuts \(m\);
+- total run sums
+
+  \[
+  A_m=\sum_i a_i=N_A,
+  \qquad
+  B_m=\sum_i b_i=N_B;
+  \]
+
+- global run ratio
+
+  \[
+  \rho_{\mathrm{run}}=\frac{B_m}{A_m};
+  \]
+
+- critical slope
+
+  \[
+  \rho_*=\frac{\log(4/3)}{\log(9/8)};
+  \]
+
+- whether
+
+  \[
+  \rho_{\mathrm{run}}<\rho_*
+  \]
+
+  holds;
+- for each root, minimum value of
+
+  \[
+  W(t)-W(m)
+  \]
+
+  over \(0<t<m\);
+- roots satisfying strict endpoint positivity;
+- roots producing equality;
+- roots failing endpoint positivity;
+- relation between successful roots and local `A -> B` cylinders.
+
+### Section 15.7: Expected outcomes
+
+If every relevant primitive AB Christoffel word has a unique or small set of roots satisfying
+
+\[
+W(t)>W(m),
+\]
+
+then the next theorem is to identify \(\Chi_{\mathrm{rab}}\) with one of these extremal roots.
+
+If no root satisfies the endpoint property for some primitive Christoffel word, then the multiplier-extremal lemma is false as stated, and source dominance must be proved without relying on
+
+\[
+A_t>P.
+\]
+
+If endpoint roots exist only under additional slope constraints, then the proof needs a slope-bracketing lemma:
+
+\[
+\rho_{\mathrm{run}}<\rho_*<\rho_{\mathrm{next}}.
+\]
+
+### Section 15.8: Working conclusion
+
+The next best move is to attack the easiest-to-falsify structural bridge:
+
+\[
+\boxed{
+\text{AB Christoffel}
+\Rightarrow
+\text{induced }A\to B\text{ run skeleton has a root with }W(t)>W(m).
+}
+\]
+
+This adversarial search can quickly clarify whether the current Sturmian route is structurally sound, whether \(\Chi_{\mathrm{rab}}\) must be strengthened to an extremal-root definition, or whether the proof must bypass multiplier extremality and use the full affine source theorem directly.
+
+## Section 16: 2026-07-05 — Checkpoint: endpoint roots are global centered-walk objects
+
+### Section 16.1: Weak-link result
+
+The adversarial pass did not break the endpoint-root existence lemma.
+
+For primitive AB Christoffel words near the critical ratio, every tested word had at least one `A -> B` root satisfying
+
+\[
+W(t)>W(m)
+\qquad
+0<t<m.
+\]
+
+However, not every `A -> B` root works. Near the critical slope, successful roots become sparse. Thus the correct theorem is not local eligibility but membership in a global endpoint-root set.
+
+### Section 16.2: No finite local-cylinder criterion
+
+Successful roots are enriched for specific local AB windows, but no fixed finite local cylinder characterizes success. Even the dominant success windows also have failures.
+
+Therefore `Chi_rab` should not be defined by a longer fixed local word. The reflected root must be characterized by parent-anchor/reflection geometry and then proved to lie in the global endpoint-root set.
+
+### Section 16.3: Endpoint-root set
+
+Define
+
+\[
+E_{\rho_*}
+:=
+\{i:\ W_i(t)>W_i(m)\text{ for all }0<t<m\},
+\]
+
+where
+
+\[
+W_i(t)=B_i(t)-\rho_*A_i(t),
+\qquad
+\rho_*=\frac{\log(4/3)}{\log(9/8)}.
+\]
+
+The current evidence supports the pure Christoffel statement
+
+\[
+\boxed{
+\text{primitive AB Christoffel and }\rho_{\mathrm{run}}<\rho_*
+\Rightarrow
+E_{\rho_*}\ne\emptyset.
+}
+\]
+
+The Layer 2-specific theorem is
+
+\[
+\boxed{
+i_h\in E_{\rho_*}.
+}
+\]
+
+### Section 16.4: Centered-walk characterization
+
+Let
+
+\[
+C_0=0,
+\qquad
+C_{j+1}=C_j+b_j-\rho_*a_j.
+\]
+
+For a root \(i\), endpoint success is equivalent to
+
+\[
+C_{i+m}<C_{i+t}
+\qquad
+0<t<m.
+\]
+
+Thus successful roots are record/endpoint cuts of the lifted centered walk, not local-cylinder classes.
+
+### Section 16.5: Revised theorem stack
+
+1. Prove AB Christoffel from Layer 1 support gaps.
+2. Prove \(E_{\rho_*}\ne\emptyset\) for primitive AB Christoffel words with \(\rho_{\mathrm{run}}<\rho_*\).
+3. Characterize \(E_{\rho_*}\) as a global centered-walk record set.
+4. Prove the reflected parent-anchor cut satisfies \(i_h\in E_{\rho_*}\).
+5. Use \(i_h\in E_{\rho_*}\) to get multiplier extremality:
+
+   \[
+   A_t>P
+   \qquad
+   0<t<m.
+   \]
+
+6. Then prove source dominance:
+
+   \[
+   G_t\ge0.
+   \]
+
+### Section 16.6: Working conclusion
+
+The weak link did not fail; it clarified. The proof should now avoid searching for a magic local cylinder and instead use the global centered-walk record structure:
+
+\[
+\boxed{
+\text{AB Christoffel}
+\Rightarrow
+E_{\rho_*}\ne\emptyset,
+\qquad
+\text{reflected geometry}
+\Rightarrow
+i_h\in E_{\rho_*}.
+}
+\]
+
+## Section 17: 2026-07-05 — Checkpoint: binary run-skeleton reduction
+
+### Section 17.1: Algebraic target
+
+While endpoint-root diagnostics run, the clean algebraic push is to simplify the `A -> B` run skeleton.
+
+From AB Christoffel structure, write the transition skeleton as
+
+\[
+B^{b_i}A^{a_i}.
+\]
+
+In the theorem slope window, this should collapse to
+
+\[
+\boxed{
+B^{b_i}A^{a_i}=B^{2+c_i}A,
+\qquad c_i\in\{0,1\}.
+}
+\]
+
+Thus the general run-pair sequence \((b_i,a_i)\) becomes a binary word \(c_i\).
+
+### Section 17.2: Isolated \(A\)-runs
+
+The AB word has counts
+
+\[
+N_A=2n-3u,
+\qquad
+N_B=2u-n,
+\qquad
+N=N_A+N_B=n-u.
+\]
+
+The \(B\)-density is
+
+\[
+\theta_B=\frac{N_B}{N}
+=
+\frac{2u-n}{n-u}.
+\]
+
+If
+
+\[
+\theta_B>\frac12,
+\]
+
+then balance forbids adjacent \(A\)'s. This condition is
+
+\[
+\frac{2u-n}{n-u}>\frac12
+\iff
+5u>3n
+\iff
+\frac nu<\frac53.
+\]
+
+Hence in the relevant window,
+
+\[
+\boxed{a_i=1\quad\forall i.}
+\]
+
+### Section 17.3: \(B\)-runs have length \(2\) or \(3\)
+
+The average \(B\)-run length is
+
+\[
+\bar b=\frac{N_B}{N_A}
+=
+\frac{2u-n}{2n-3u}.
+\]
+
+The inequalities
+
+\[
+2<\bar b<3
+\]
+
+are equivalent to
+
+\[
+\frac nu<\frac85
+\]
+
+and
+
+\[
+\frac nu>\frac{11}{7}.
+\]
+
+Thus in the theorem window
+
+\[
+\frac{11}{7}<\frac nu<\frac85,
+\]
+
+balancedness gives
+
+\[
+\boxed{b_i\in\{2,3\}.}
+\]
+
+Define
+
+\[
+c_i:=b_i-2\in\{0,1\}.
+\]
+
+### Section 17.4: Binary skeleton counts
+
+The number of run pairs is
+
+\[
+m=N_A=2n-3u.
+\]
+
+Since
+
+\[
+N_B=\sum_i b_i
+=
+\sum_i(2+c_i)
+=
+2m+\sum_i c_i,
+\]
+
+we get
+
+\[
+\sum_i c_i
+=
+N_B-2N_A
+=
+(2u-n)-2(2n-3u)
+=
+8u-5n.
+\]
+
+Therefore the induced binary run skeleton has length
+
+\[
+\boxed{m=2n-3u}
+\]
+
+and one-count
+
+\[
+\boxed{M=8u-5n.}
+\]
+
+So the run skeleton becomes
+
+\[
+\boxed{
+B^{2+c_i}A,
+\qquad
+c_i\in\{0,1\},
+\qquad
+|c|=2n-3u,
+\qquad
+\#1(c)=8u-5n.
+}
+\]
+
+### Section 17.5: Multiplier walk in binary form
+
+Since
+
+\[
+a_i=1,
+\qquad
+b_i=2+c_i,
+\]
+
+the run multiplier is
+
+\[
+\Gamma_i
+=
+\left(\frac34\right)
+\left(\frac98\right)^{2+c_i}.
+\]
+
+Let
+
+\[
+C(t):=\sum_{i=0}^{t-1}c_i.
+\]
+
+Then
+
+\[
+L_t
+=
+t\log\left(\frac34\left(\frac98\right)^2\right)
++
+C(t)\log\frac98.
+\]
+
+Equivalently, with
+
+\[
+\rho_*=\frac{\log(4/3)}{\log(9/8)},
+\qquad
+\lambda_*:=\rho_*-2,
+\]
+
+the previous walk
+
+\[
+W(t)=B(t)-\rho_*A(t)
+\]
+
+becomes
+
+\[
+\boxed{
+W(t)=C(t)-\lambda_*t.
+}
+\]
+
+Thus the multiplier-extremal condition becomes
+
+\[
+\boxed{
+C(t)-\lambda_*t
+>
+C(m)-\lambda_*m
+\qquad
+0<t<m.
+}
+\]
+
+### Section 17.6: New structural lemma target
+
+The next algebraic lemma is:
+
+\[
+\boxed{
+\text{AB Christoffel}
+\Rightarrow
+a_i=1,\quad b_i=2+c_i,\quad c_i\text{ is a balanced / Christoffel binary skeleton}.
+}
+\]
+
+with
+
+\[
+|c|=2n-3u,
+\qquad
+\#1(c)=8u-5n.
+\]
+
+This reduces the endpoint-root problem from a general run-pair system to a one-dimensional Christoffel centered-walk problem for
+
+\[
+C(t)-\lambda_*t.
+\]
+
+### Section 17.7: Working conclusion
+
+The immediate proof push is no longer the full source inequality. First prove the binary run-skeleton reduction:
+
+\[
+B^{b_i}A^{a_i}
+\quad\leadsto\quad
+B^{2+c_i}A.
+\]
+
+Then the multiplier-extremal theorem becomes the standard endpoint-record statement for the binary centered walk
+
+\[
+C(t)-\lambda_*t.
+\]

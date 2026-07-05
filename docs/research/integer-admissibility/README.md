@@ -52,7 +52,7 @@ historical v4 branch status; useful for provenance, not the main live entry doc.
 | `ab-layer0-work.md` | Layer 0 interpretation note: off-critical row exclusion is supplied by the canonical cycle-bound proof; this file records the Layer 0 framing, survivor-band handoff, and notation alignment |
 | `abc-program-directions.md` | ABC program synthesis: Archimedean–Beatty–Carry; core objects, layer structure, theorem targets, selector lift gap, forced corridor, Lemma F model, interface contract |
 | `abc-layer1-work.md` | Layer 1 / 1.5 source ledger for the algebra promoted into `abc-layer1-results.md` |
-| `abc-layer2-work-v2.md` | Layer 2 source ledger and append-only repair/addendum behind `abc-layer2-results.md` |
+| `abc-layer2-work.md` | Layer 2 source ledger and append-only repair/addendum behind `abc-layer2-results.md` |
 
 ---
 

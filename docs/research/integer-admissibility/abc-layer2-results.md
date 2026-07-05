@@ -1,7 +1,7 @@
 # ABC Layer 2 — Main Results
 
 Date: 2026-07-04  
-Source ledger: [`abc-layer2-work-v2.md`](./abc-layer2-work-v2.md)
+Source ledger: [`abc-layer2-work.md`](./abc-layer2-work.md)
 
 This document collects the algebraic results from the Layer 2 push (sessions
 2026-07-03 to 2026-07-04).  Only results that are algebraically established or
