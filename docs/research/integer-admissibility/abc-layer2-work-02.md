@@ -1014,13 +1014,163 @@ The Valley Band Lemma supplies the critical `y_q > 1` step.
 
 ### Section 5.5: Next algebraic target
 
-The next target is the reflected transition eligibility lemma:
+
+## Section 6: 2026-07-04 — Checkpoint: reflected AB-boundary eligibility target
+
+### Section 6.1: Next target
+
+After the Valley Band Lemma and AB-transition corollary, the next algebraic target is:
 
 \[
 \boxed{s_h=p+\kappa-h\text{ lands at an }A\to B\text{ valley}.}
 \]
 
-Once this is proved, the remaining hard comparison is no longer over all phases or all valleys, but only over `A -> B` transition candidates:
+This is now primarily a local AB-cylinder/combinatorial theorem, not a profile-size or Green-kernel theorem.
+
+### Section 6.2: Local cylinder form
+
+An `A -> B` transition means the previous block is
+
+\[
+A=10
+\]
+
+and the current block is
+
+\[
+B=110.
+\]
+
+Thus the local bit word around the transition valley is
+
+\[
+A|B=10|110.
+\]
+
+Therefore a phase `q` is an `A -> B` transition valley iff
+
+\[
+w_{q-2}=1,
+\qquad
+w_{q-1}=0,
+\qquad
+w_q=1,
+\qquad
+w_{q+1}=1,
+\qquad
+w_{q+2}=0,
+\]
+
+or compactly
+
+\[
+\boxed{w_{q-2:q+2}=10110.}
+\]
+
+So the reflected transition eligibility theorem can be written as
+
+\[
+\boxed{w^\Delta_{s_h-2:s_h+2}=10110,
+\qquad s_h=p+\kappa-h.}
+\]
+
+### Section 6.3: Lemma sequence naming
+
+Avoid names such as `L5A` and `L5B`, since the repo already uses those labels.  Use a specific reflected-boundary sequence instead:
+
+1. **RAB-1: Local AB-transition cylinder.**
+
+   For any AB word, `q` is an `A -> B` transition valley iff
+
+   \[
+   w_{q-2:q+2}=10110.
+   \]
+
+2. **RAB-2: Reflected local cylinder.**
+
+   For the positive-defect same-cylinder parent-anchor word,
+
+   \[
+   w^\Delta_{p+\kappa-h-2:p+\kappa-h+2}=10110.
+   \]
+
+3. **RAB-3: Reflected transition eligibility.**
+
+   Consequently,
+
+   \[
+   s_h=p+\kappa-h
+   \]
+
+   is an `A -> B` transition valley.
+
+### Section 6.4: Kappa caveat
+
+The proof depends on whether `kappa` is already independently defined by the AB-cylinder construction or was inferred empirically from the observed minimizer relation.
+
+Two cases:
+
+1. If `kappa` is an independent row/cylinder offset, prove directly that reflection across the parent-anchor structure sends entrance
+
+   \[
+   b=p+h
+   \]
+
+   to the local `A|B` boundary
+
+   \[
+   s_h=p+\kappa-h.
+   \]
+
+2. If `kappa` was inferred from
+
+   \[
+   r_\Delta+b=2p+\kappa,
+   \]
+
+   then define or re-express `kappa` combinatorially by the relevant reflected `A -> B` boundary first, before using it to prove minimizer location.
+
+This distinction should be clarified before presenting RAB-2 as a theorem.
+
+### Section 6.5: Code direction
+
+Ask Codex for a small table clarifying whether `kappa` has an independent combinatorial meaning.
+
+For each sampled row/parent/h, record:
+
+```text
+n,u,parent_n,parent_u,h,p,kappa,s_h
+local_bits_at_s_h = w[s_h-2:s_h+3]
+prev_block_at_s_h
+curr_block_at_s_h
+transition_type_at_s_h
+all_A_to_B_phases
+nearest_A_to_B_phase_to_s_h
+kappa_from_s_h = (s_h - p + h) mod n
+```
+
+Then aggregate by row:
+
+```text
+row, parent, unique_kappa_values, unique_kappa_from_AtoB_values
+```
+
+Main question:
+
+```text
+Is kappa independently constant before using r_delta,
+and does it coincide with a fixed reflected A->B boundary offset?
+```
+
+### Section 6.6: Working conclusion
+
+The reflected transition eligibility problem has been reduced to a five-bit local cylinder condition:
+
+\[
+w^\Delta_{s_h-2:s_h+2}=10110.
+\]
+
+If RAB-2 is proved, then `s_h` is an eligible `A -> B` valley.  Combined with Section 5, the reflected-minimizer problem reduces to the final block-level comparison
 
 \[
 y_{q_h}\le y_q
@@ -1028,4 +1178,733 @@ y_{q_h}\le y_q
 \text{for }q\in A\to B.
 \]
 
-This should be attacked as a block-level reflected dominance theorem among `A -> B` cuts.
+
+## Section 7: 2026-07-04 — Checkpoint: reflected boundary diagnostic and symbol cleanup
+
+### Section 7.1: Section 6 diagnostic result
+
+Codex implemented and ran the Section 6 reflected AB-boundary diagnostic on the small `84/53` panel:
+
+\[
+(1997,1259),\qquad (3929,2477),\qquad (7205,4545),
+\]
+
+with `h=0..8`, total `27` samples.
+
+Result snapshot:
+
+- `local_bits_at_s_h == 10110`: `27/27`.
+- `transition_type_at_s_h == A -> B`: `27/27`.
+- `kappa` appears among `A -> B` boundary offsets: `27/27`.
+- nearest `A -> B` boundary to `s_h` is exactly `s_h`: `27/27`.
+
+Row constants:
+
+```text
+(1997,1259): kappa = 1781, nearest A->B kappa 1781, 9/9
+(3929,2477): kappa = 3713, nearest A->B kappa 3713, 9/9
+(7205,4545): kappa = 174, nearest A->B kappa 174, 9/9
+```
+
+### Section 7.2: Clarification from the diagnostic
+
+The diagnostic confirms the local AB-boundary fact on the small panel:
+
+\[
+w^\Delta_{s_h-2:s_h+2}=10110
+\]
+
+for all samples.  Thus the reflected phase is exactly an `A -> B` transition valley in every tested case.
+
+However, current status is that `kappa` is defined operationally from the observed minimizer:
+
+\[
+\kappa \equiv r_\Delta-p+h \pmod n.
+\]
+
+Therefore the present operational `kappa` cannot yet be used to prove
+
+\[
+r_\Delta=p+\kappa-h
+\]
+
+without circularity.
+
+The diagnostic instead gives an empirical bridge:
+
+\[
+\text{operational minimizer offset}
+=
+\text{reflected }A\to B\text{ boundary offset}
+\]
+
+on the tested panel.
+
+### Section 7.3: Symbol caveat
+
+The repo already uses both `kappa` and `chi` in unrelated contexts.  Existing examples include:
+
+- Layer 1 support scale `kappa = J/u`;
+- carry variables `kappa_i`;
+- floor-gap parameters;
+- other unrelated uses of `chi`.
+
+These symbols should not be identified with the reflected Layer 2 boundary offset.
+
+Use the explicit contextual symbol
+
+\[
+\Chi_{\mathrm{rab}}
+\]
+
+or text name `Chi_rab` for the reflected AB-boundary offset.  `Chi_rab` is not meant to inherit meaning from other repo uses of `chi` or `kappa`.
+
+### Section 7.4: Revised non-circular notation
+
+Define `Chi_rab` combinatorially, independent of `r_delta`, by the reflected `A -> B` boundary condition.
+
+For each theorem-scope entrance `h`, define
+
+\[
+q_h:=p+\Chi_{\mathrm{rab}}-h \pmod n,
+\]
+
+where `Chi_rab` is the row/cylinder reflected AB-boundary offset such that
+
+\[
+w^\Delta_{q_h-2:q_h+2}=10110.
+\]
+
+Then the reflected minimizer theorem should be stated as
+
+\[
+\boxed{r_\Delta=q_h=p+\Chi_{\mathrm{rab}}-h.}
+\]
+
+This avoids defining the candidate minimizer location from the minimizer itself.
+
+### Section 7.5: Revised RAB sequence
+
+1. **RAB-1: Local AB-transition cylinder.**
+
+   For any AB word,
+
+   \[
+   q\in A\to B
+   \iff
+   w_{q-2:q+2}=10110.
+   \]
+
+2. **RAB-2: Reflected AB-boundary offset.**
+
+   Define `Chi_rab` independently of `r_delta` so that
+
+   \[
+   q_h=p+\Chi_{\mathrm{rab}}-h
+   \]
+
+   is the reflected `A -> B` boundary.
+
+3. **RAB-3: Reflected local cylinder.**
+
+   Prove
+
+   \[
+   w^\Delta_{p+\Chi_{\mathrm{rab}}-h-2:p+\Chi_{\mathrm{rab}}-h+2}=10110.
+   \]
+
+4. **RAB-4: Reflected transition eligibility.**
+
+   Consequently,
+
+   \[
+   q_h=p+\Chi_{\mathrm{rab}}-h
+   \]
+
+   is an `A -> B` transition valley.
+
+5. **RAB-5: Reflected minimizer theorem.**
+
+   Prove
+
+   \[
+   r_\Delta=q_h=p+\Chi_{\mathrm{rab}}-h.
+   \]
+
+### Section 7.6: Working conclusion
+
+The Section 6 diagnostic supports the reflected `A -> B` boundary hypothesis, but it also shows that the current operational `kappa` is minimizer-defined.  The proof path must therefore introduce a non-circular reflected AB-boundary offset `Chi_rab` and then prove the minimizer identity relative to that independently defined boundary.
+
+After this cleanup, the remaining reflected-minimizer target is:
+
+\[
+y_{q_h}\le y_q
+\qquad
+\text{for all }q\in A\to B,
+\]
+
+where
+
+\[
+q_h=p+\Chi_{\mathrm{rab}}-h.
+\]
+## Section 8: 2026-07-04 — Checkpoint: run-level reflected dominance target
+
+### Section 8.1: Current reduced target
+
+After Sections 5--7, the reflected-minimizer problem has been reduced to the `A -> B` transition skeleton.
+
+The remaining target is
+
+\[
+y_{q_h}\le y_q
+\qquad
+\text{for all }q\in A\to B,
+\]
+
+where
+
+\[
+q_h=p+\Chi_{\mathrm{rab}}-h.
+\]
+
+Let `q_i` index the `A -> B` transition valleys, i.e. the starts of `B`-runs, and write the AB block word as alternating run pairs
+
+\[
+B^{b_i}A^{a_i}B^{b_{i+1}}A^{a_{i+1}}\cdots.
+\]
+
+The map from `q_i` to `q_{i+1}` applies
+
+\[
+B^{b_i}A^{a_i}.
+\]
+
+### Section 8.2: First run-level recurrence
+
+In the shifted coordinate
+
+\[
+u_i:=y_{q_i}-1,
+\]
+
+with
+
+\[
+\alpha=\frac34,
+\qquad
+\beta=\frac98,
+\]
+
+the block maps are
+
+\[
+A:u\mapsto \alpha u,
+\qquad
+B:u\mapsto \beta u+\frac34.
+\]
+
+Thus
+
+\[
+B^b:u\mapsto \beta^b u+6(\beta^b-1),
+\]
+
+and the `A -> B` transition skeleton satisfies
+
+\[
+u_{i+1}=\Gamma_i u_i+E_i,
+\]
+
+where
+
+\[
+\Gamma_i=\alpha^{a_i}\beta^{b_i},
+\qquad
+E_i=6\alpha^{a_i}(\beta^{b_i}-1).
+\]
+
+### Section 8.3: Cleaner coordinate
+
+Use the equivalent order-preserving coordinate
+
+\[
+\phi_i:=u_i+6=y_{q_i}+5.
+\]
+
+Then `B` becomes pure multiplication:
+
+\[
+B:\phi\mapsto \beta\phi,
+\]
+
+and
+
+\[
+B^b:\phi\mapsto \beta^b\phi.
+\]
+
+Meanwhile
+
+\[
+A:\phi\mapsto \alpha\phi+\frac32,
+\]
+
+so
+
+\[
+A^a:\phi\mapsto \alpha^a\phi+6(1-\alpha^a).
+\]
+
+Therefore the run-pair recurrence becomes
+
+\[
+\boxed{
+\phi_{i+1}=\Gamma_i\phi_i+H_i,
+}
+\]
+
+where
+
+\[
+\boxed{
+\Gamma_i=\alpha^{a_i}\beta^{b_i},
+\qquad
+H_i=6(1-\alpha^{a_i}).
+}
+\]
+
+This is cleaner than the `u` recurrence because the source term `H_i` depends only on the following `A`-run length `a_i`, while the multiplier `Gamma_i` carries the full run-pair discrepancy.
+
+The full cycle multiplier is
+
+\[
+P=\prod_i\Gamma_i
+=\left(\frac34\right)^{N_A}
+ \left(\frac98\right)^{N_B}
+=\frac{3^u}{2^n}
+=A_\Delta<1.
+\]
+
+### Section 8.4: Run-level pairwise dominance
+
+Let `i_h` be the `A -> B` transition index corresponding to
+
+\[
+q_h=p+\Chi_{\mathrm{rab}}-h.
+\]
+
+For any other transition index `i`, define
+
+\[
+J=i_h\to i,
+\qquad
+J^c=i\to i_h.
+\]
+
+Let the transported run maps be
+
+\[
+\phi_i=\Gamma_J\phi_{i_h}+H_J,
+\]
+
+and
+
+\[
+\phi_{i_h}=\Gamma_{J^c}\phi_i+H_{J^c}.
+\]
+
+Solving gives
+
+\[
+\phi_i-\phi_{i_h}
+=
+\frac{
+(1-\Gamma_{J^c})H_J-(1-\Gamma_J)H_{J^c}
+}{1-P}.
+\]
+
+Since `1-P > 0`, the reflected run-level dominance target is
+
+\[
+\boxed{
+\Lambda_{\mathrm{rab}}^\phi(i)
+:=
+(1-\Gamma_{J^c})H_J-(1-\Gamma_J)H_{J^c}
+\ge0
+\qquad\forall i.
+}
+\]
+
+Equivalently,
+
+\[
+\phi_{i_h}\le\phi_i
+\qquad\forall i,
+\]
+
+which is order-equivalent to
+
+\[
+y_{q_h}\le y_{q_i}
+\qquad\forall A\to B\text{ transition }q_i.
+\]
+
+### Section 8.5: Normalized two-sided contraction form
+
+When both intervals are contracting,
+
+\[
+\Gamma_J<1,
+\qquad
+\Gamma_{J^c}<1,
+\]
+
+define
+
+\[
+\Theta_{\mathrm{rab}}^\phi(J):=\frac{H_J}{1-\Gamma_J}.
+\]
+
+Then the dominance inequality becomes
+
+\[
+\boxed{
+\Theta_{\mathrm{rab}}^\phi(i_h\to i)
+\ge
+\Theta_{\mathrm{rab}}^\phi(i\to i_h).
+}
+\]
+
+This is the sharpest current Sturmian/Christoffel-facing form of the remaining minimizer theorem.
+
+### Section 8.6: Local one-step sign
+
+The local run-step difference is
+
+\[
+\phi_{i+1}-\phi_i=(\Gamma_i-1)\phi_i+H_i.
+\]
+
+If
+
+\[
+\Gamma_i\ge1,
+\]
+
+then
+
+\[
+\phi_{i+1}-\phi_i>0.
+\]
+
+Thus a decrease across the run pair `B^{b_i}A^{a_i}` is possible only when
+
+\[
+\Gamma_i<1.
+\]
+
+This suggests a possible one-crossing theorem on the run skeleton, which could avoid proving all-pairs dominance directly.
+
+### Section 8.7: Next theorem target
+
+**Reflected Run-Cocycle Dominance Theorem.** In the `A -> B` run skeleton, with
+
+\[
+\phi_i=y_{q_i}+5,
+\]
+
+prove that the reflected cut `i_h` corresponding to
+
+\[
+q_h=p+\Chi_{\mathrm{rab}}-h
+\]
+
+satisfies
+
+\[
+\boxed{
+\phi_{i_h}\le\phi_i
+\qquad\forall i.
+}
+\]
+
+Equivalently, prove
+
+\[
+\boxed{
+(1-\Gamma_{J^c})H_J
+\ge
+(1-\Gamma_J)H_{J^c}
+\qquad\forall i.
+}
+\]
+
+If a one-crossing structure is present in the sequence `phi_{i+1} - phi_i`, the final proof may reduce to cyclic monotonicity rather than all-pairs `Lambda_rab_phi` comparison.
+
+### Section 8.8: Code diagnostic
+
+Ask Codex to work at the run level:
+
+```text
+For each theorem-scope sample:
+- build the A->B transition skeleton;
+- index each A->B transition by i and bit phase q_i;
+- record run pair (b_i, a_i) for B^{b_i}A^{a_i};
+- compute Gamma_i = (3/4)^a_i (9/8)^b_i;
+- compute H_i = 6(1 - (3/4)^a_i);
+- compute phi_i = y_{q_i} + 5;
+- identify i_h from q_h = p + Chi_rab - h;
+- record whether i_h is the unique minimum of phi_i;
+- compute Lambda_rab_phi(i) for every competitor i;
+- compute Theta_rab_phi(J), Theta_rab_phi(Jc) when both intervals contract;
+- record sign pattern of phi_{i+1} - phi_i around the run skeleton;
+- record all local minima and their transition phases.
+```
+
+## Section 9: 2026-07-04 — Checkpoint: direct forward-interval algebraic check
+
+### Section 9.1: Motivation
+
+The run-cocycle diagnostic strongly supports the `A -> B` transition skeleton as the correct channel. Rather than running another broad diagnostic, the next proof-facing move is a direct algebraic check from the reflected cut `i_h` to each competitor transition `i`.
+
+Work with the run-level recurrence from Section 8:
+
+\[
+\phi_{i+1}=\Gamma_i\phi_i+H_i,
+\]
+
+where
+
+\[
+\Gamma_i=\left(\frac34\right)^{a_i}\left(\frac98\right)^{b_i},
+\qquad
+H_i=6\left(1-\left(\frac34\right)^{a_i}\right).
+\]
+
+Here
+
+\[
+\phi_i=y_{q_i}+5,
+\]
+
+so minimizing `phi_i` is equivalent to minimizing `y_{q_i}` among `A -> B` transition valleys.
+
+### Section 9.2: Forward-interval comparison
+
+Let `i_h` be the reflected `A -> B` cut corresponding to
+
+\[
+q_h=p+\Chi_{\mathrm{rab}}-h.
+\]
+
+For a competitor
+
+\[
+i=i_h+t,
+\]
+
+define the forward run interval
+
+\[
+J=i_h\to i.
+\]
+
+Let
+
+\[
+\Gamma_J:=\prod_{r\in J}\Gamma_r
+\]
+
+and let `H_J` be the transported source along `J`, so that
+
+\[
+\phi_i=\Gamma_J\phi_{i_h}+H_J.
+\]
+
+Then
+
+\[
+\phi_i-\phi_{i_h}
+=
+(\Gamma_J-1)\phi_{i_h}+H_J.
+\]
+
+Therefore
+
+\[
+\boxed{
+\phi_i\ge\phi_{i_h}
+\iff
+H_J\ge(1-\Gamma_J)\phi_{i_h}.
+}
+\]
+
+### Section 9.3: Automatic expansion cases
+
+If
+
+\[
+\Gamma_J\ge1,
+\]
+
+then
+
+\[
+\phi_i-\phi_{i_h}
+=(\Gamma_J-1)\phi_{i_h}+H_J>0,
+\]
+
+because `phi_{i_h} > 0` and `H_J > 0` for every nonempty interval.
+
+Thus noncontracting forward intervals are automatic. Only intervals satisfying
+
+\[
+\Gamma_J<1
+\]
+
+can threaten the reflected minimum.
+
+For contracting intervals define
+
+\[
+\Theta_{\mathrm{rab}}^\phi(J):=\frac{H_J}{1-\Gamma_J}.
+\]
+
+Then
+
+\[
+\boxed{
+\phi_i\ge\phi_{i_h}
+\iff
+\Theta_{\mathrm{rab}}^\phi(J)\ge\phi_{i_h}
+\qquad(\Gamma_J<1).
+}
+\]
+
+So the reflected-minimizer theorem reduces to showing
+
+\[
+\boxed{
+\Theta_{\mathrm{rab}}^\phi(i_h\to i)\ge\phi_{i_h}
+\quad
+\text{for every forward contracting interval }i_h\to i.
+}
+\]
+
+### Section 9.4: Cyclic potential form
+
+The base value can be written as a cyclic transported source potential. Let
+
+\[
+P=\prod_i\Gamma_i=A_\Delta<1.
+\]
+
+Define
+
+\[
+\mathcal H_i
+=
+H_i+
+\Gamma_iH_{i+1}+
+\Gamma_i\Gamma_{i+1}H_{i+2}
++\cdots+
+\Gamma_i\Gamma_{i+1}\cdots\Gamma_{i-2}H_{i-1}.
+\]
+
+Then
+
+\[
+\phi_i=\frac{\mathcal H_i}{1-P}.
+\]
+
+Thus the reflected minimizer theorem is equivalent to
+
+\[
+\boxed{
+\mathcal H_{i_h}\le\mathcal H_i
+\qquad\forall i.
+}
+\]
+
+For a forward interval `J=i_h -> i`, the direct interval condition can also be written as
+
+\[
+\boxed{
+(1-P)H_J
+\ge
+(1-\Gamma_J)\mathcal H_{i_h}.
+}
+\]
+
+### Section 9.5: Negative-interval source dominance lemma
+
+The economical theorem target is:
+
+**Negative-Interval Source Dominance Lemma.** For the reflected cut `i_h`, every forward interval `J=i_h -> i` satisfies either
+
+\[
+\Gamma_J\ge1,
+\]
+
+or
+
+\[
+H_J\ge(1-\Gamma_J)\phi_{i_h}.
+\]
+
+Consequently,
+
+\[
+\phi_i\ge\phi_{i_h}
+\qquad\forall i.
+\]
+
+Equivalently, define
+
+\[
+L_t:=\sum_{r=0}^{t-1}\log\Gamma_{i_h+r},
+\]
+
+and
+
+\[
+S_t:=\sum_{m=0}^{t-1}
+\left(
+\prod_{r=0}^{m-1}\Gamma_{i_h+r}
+\right)
+H_{i_h+m}.
+\]
+
+Then
+
+\[
+\phi_{i_h+t}-\phi_{i_h}
+=(e^{L_t}-1)\phi_{i_h}+S_t.
+\]
+
+All intervals with `L_t >= 0` are automatic. For `L_t < 0`, the required inequality is
+
+\[
+\boxed{
+S_t\ge(1-e^{L_t})\phi_{i_h}.
+}
+\]
+
+This is the cleanest direct algebraic formulation: source accumulation must dominate contraction deficit on every negative-discrepancy forward interval from the reflected cut.
+
+### Section 9.6: Focused check
+
+A focused check, if needed, is:
+
+```text
+For each h, from i_h, compute for every forward t:
+L_t = sum log Gamma
+S_t = transported H-source
+gap_t = S_t - (1 - exp(L_t)) * phi_h
+Report:
+- minimum gap_t over L_t < 0
+- t where minimum occurs
+- run interval (b,a) data for that t
+- whether all L_t >= 0 cases are automatically positive
+```
