@@ -731,6 +731,7 @@ For each positive-defect sample:
 
 ### Section 3.5: Working conclusion
 
+
 If diagnostics confirm `y_q > 1` across theorem-scope positive-defect panels, the first minimizer problem compresses from
 
 \[
@@ -738,3 +739,293 @@ If diagnostics confirm `y_q > 1` across theorem-scope positive-defect panels, th
 \]
 
 to block-level comparison only among `A -> B` transition valleys.  This is likely the next useful algebraic reduction before attempting the full reflected interval-cocycle dominance proof.
+
+
+## Section 4: 2026-07-04 — Checkpoint: widened panel report confirms AB-transition reduction
+
+### Section 4.1: New panel report
+
+Codex returned `abc_layer2_summary_20260704_08.md`, extending the prior smoke check to a widened reflected-phase audit and a valley-transition panel.
+
+The reflected-phase audit tested row `(1997,1259)`, parent `84/53`, `h=0..8`, with bounded competitor phases `0..255`.
+
+Results:
+
+- `r_delta == s_h`: `9/9`.
+- `s_h` unique `S`-argmax: `9/9`.
+- good-sign regime `A_delta < B_h < 1`: `9/9`.
+- reflected witness inequality: `9/9`.
+- switch/profile identity:
+
+  \[
+  S(s_h)-S(s)=x_s^\Delta-x_{s_h}^\Delta
+  \]
+
+  passed on `2304/2304` bounded competitor rows.
+
+- interval-cocycle sign identity:
+
+  \[
+  \operatorname{sign}\Lambda(s)
+  =
+  \operatorname{sign}(x_s^\Delta-x_{s_h}^\Delta)
+  \]
+
+  passed on `2304/2304` bounded competitor rows.
+
+Conclusion: the interval-cocycle framing remains internally coherent on the widened bounded panel.
+
+### Section 4.2: Valley-transition panel
+
+The valley-transition panel tested rows
+
+\[
+(1997,1259),\qquad (3929,2477),\qquad (7205,4545),
+\]
+
+with parent `84/53`, `h=0..8`, for `27` total sample rows.
+
+Results:
+
+- `r_delta == s_h`: `27/27`.
+- `s_h` is a valley: `27/27`.
+- reflected valley transition type is `A -> B`: `27/27`.
+- all valley values satisfy `y_q > 1`: `27/27`.
+- all global valley argmins occur at `A -> B` transitions: `27/27`.
+- no non-`A -> B` global valley argmins were found.
+
+Observed minimum valley values were far above the threshold `1`:
+
+\[
+(1997,1259):\quad \min y\approx 285.50923201,
+\]
+
+\[
+(3929,2477):\quad \min y\approx 282.871913437,
+\]
+
+\[
+(7205,4545):\quad \min y\approx 1172.12641079.
+\]
+
+Thus the condition `y_q > 1` appears non-fragile in the sampled theorem-scope panels.
+
+### Section 4.3: Algebraic consequence
+
+The evidence supports the reduction chain
+
+\[
+\text{lower band}
+\Rightarrow
+ y_q^\Delta>1
+\Rightarrow
+\text{AB-transition reduction}
+\Rightarrow
+s_h\in A\to B
+\Rightarrow
+\text{compare only }A\to B\text{ valley candidates}.
+\]
+
+The next algebraic targets are therefore:
+
+1. Prove the valley band
+
+   \[
+   y_q^\Delta>1\qquad\forall q.
+   \]
+
+2. Use the exact block maps
+
+   \[
+   T_A(y)=\frac34y+\frac14,
+   \qquad
+   T_B(y)=\frac98y+\frac58
+   \]
+
+   and differences
+
+   \[
+   T_A(y)-y=\frac{1-y}{4},
+   \qquad
+   T_B(y)-y=\frac{y+5}{8}
+   \]
+
+   to prove that, once `y_q > 1`, valley minima occur only at `A -> B` transitions.
+
+3. Prove the reflected transition identity
+
+   \[
+   s_h=p+\kappa-h
+   \]
+
+   lands at an `A -> B` valley in the positive-defect same-cylinder parent-anchor construction.
+
+4. Reduce the hard minimizer comparison to
+
+   \[
+   y_{q_h}\le y_q
+   \qquad
+   \text{only for }q\in A\to B.
+   \]
+
+### Section 4.4: Working conclusion
+
+
+The widened panel supports the current compression step.  Instead of proving
+
+\[
+\Lambda(s)\ge0\quad\forall s,
+\]
+
+try to prove first that the theorem-scope profile satisfies `y_q > 1`, hence all valley minima lie at `A -> B` transitions, and then prove reflected dominance only among those `A -> B` candidates.
+
+## Section 5: 2026-07-04 — Checkpoint: Valley Band Lemma and AB-transition corollary
+
+### Section 5.1: Strong result
+
+The Valley Band Lemma appears to have a clean proof from the AB valley recurrence alone.  It does not require a delicate lower-band estimate.
+
+At AB valleys, the exact block maps are
+
+\[
+T_A(y)=\frac34y+\frac14,
+\qquad
+T_B(y)=\frac98y+\frac58.
+\]
+
+Shift the valley coordinate by
+
+\[
+\eta_q:=y_q-1.
+\]
+
+Then the block maps become
+
+\[
+A:\quad \eta_{q+1}=\frac34\eta_q,
+\]
+
+and
+
+\[
+B:\quad \eta_{q+1}=\frac98\eta_q+\frac34.
+\]
+
+Thus, in the shifted coordinate, `A` blocks have zero source and `B` blocks have strictly positive source `3/4`.
+
+### Section 5.2: Valley Band Lemma
+
+Let the cyclic AB word contain at least one `B` block and have global contraction
+
+\[
+A_\Delta=\frac{3^u}{2^n}<1.
+\]
+
+Equivalently, for the AB block multipliers,
+
+\[
+P=\prod_q M_q
+=\left(\frac34\right)^{N_A}\left(\frac98\right)^{N_B}
+=\frac{3^u}{2^n}
+=A_\Delta<1.
+\]
+
+After one full cycle from any valley `q`, the shifted recurrence gives
+
+\[
+\eta_q=P\eta_q+\mathcal E_q,
+\]
+
+where `E_q` is the transported sum of all shifted block sources.  All transported multipliers are positive, all `A` sources are zero, and every `B` source is `3/4 > 0`.  If the word contains at least one `B`, then
+
+\[
+\mathcal E_q>0.
+\]
+
+Since `1-P>0`,
+
+\[
+\eta_q=\frac{\mathcal E_q}{1-P}>0.
+\]
+
+Therefore
+
+\[
+\boxed{y_q>1\qquad\forall q.}
+\]
+
+Degenerate exception: if `N_B=0`, then `E_q=0`, so `eta_q=0` and `y_q=1`.  Thus strictness requires at least one `B` block.
+
+### Section 5.3: AB-transition corollary
+
+The block step differences are
+
+\[
+T_A(y)-y=\frac{1-y}{4},
+\qquad
+T_B(y)-y=\frac{y+5}{8}.
+\]
+
+By the Valley Band Lemma, `y>1` at every valley.  Hence
+
+\[
+T_A(y)<y,
+\qquad
+T_B(y)>y.
+\]
+
+So `A` blocks strictly decrease valley values and `B` blocks strictly increase valley values.
+
+Therefore a global valley minimum can occur only after an `A` block and before a `B` block:
+
+\[
+\boxed{
+\operatorname*{argmin}_q y_q
+\subseteq
+\{q:\operatorname{block}_{q-1}=A,\ \operatorname{block}_q=B\}.
+}
+\]
+
+This proves the AB-transition reduction under the theorem-scope assumptions `A_delta < 1` and `N_B >= 1`.
+
+### Section 5.4: Consequence for reflected minimizer proof
+
+The reflected-minimizer problem has now been compressed from all bit phases to `A -> B` transition valleys:
+
+\[
+x_{s_h}^\Delta\le x_s^\Delta\quad\forall s
+\]
+
+is reduced through the chain
+
+\[
+\text{positive bit profile}
+\Rightarrow
+01\text{-valley reduction}
+\Rightarrow
+ y_q>1
+\Rightarrow
+A\to B\text{-transition reduction}
+\Rightarrow
+\text{compare only }A\to B\text{ valley candidates}.
+\]
+
+The Valley Band Lemma supplies the critical `y_q > 1` step.
+
+### Section 5.5: Next algebraic target
+
+The next target is the reflected transition eligibility lemma:
+
+\[
+\boxed{s_h=p+\kappa-h\text{ lands at an }A\to B\text{ valley}.}
+\]
+
+Once this is proved, the remaining hard comparison is no longer over all phases or all valleys, but only over `A -> B` transition candidates:
+
+\[
+y_{q_h}\le y_q
+\qquad
+\text{for }q\in A\to B.
+\]
+
+This should be attacked as a block-level reflected dominance theorem among `A -> B` cuts.
