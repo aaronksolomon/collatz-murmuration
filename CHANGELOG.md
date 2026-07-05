@@ -28,7 +28,7 @@
 - `docs/research/thread-map.md`, `docs/research/README.md`,
   `docs/research/integer-admissibility/README.md`, root `README.md`: updated to
   reflect ABC layer-result stack and corrected subfolder paths throughout.
-- All stale cross-references to renamed/moved files updated in `abc-layer2-work-v2.md`,
+- All stale cross-references to renamed/moved files updated in `abc-layer2-work.md`,
   `theory-result-index.md`, `cylinder-program-session-summary.md`,
   `floor-phase-selector-work-2.md`, `lemma-f-automaton-summary.md`,
   `surveys/README.md`, `archive/theoretical-overview-map.md`.

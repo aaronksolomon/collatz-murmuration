@@ -35,7 +35,8 @@ hercher_covered, ab_envelope_est, notes`
 Key rows:
 - First post-Hercher hot row: n=217976794617, u=137528045312 (k=23 convergent)
 - First envelope-dangerous row: n=114208327604, u=72057431991 (semi k=22 j=1)
-- 52 valid (D>0) rows from n=2 up to n~10^13
+- 101 valid (D>0) rows from n=2 up to n~4.94×10^22
+- 263 total convergent/semiconvergent rows through n~6.16×10^22
 
 **Note on near-convergent gaps**: There is no valid (D>0) near-convergent row
 between n=301994 and n=17087915. This gap arises because the CF coefficient a₁₄=55
@@ -43,7 +44,29 @@ makes all intervening semiconvergents have D<0. The row (1569221, 989944) that
 appears in some working documents is NOT a CF convergent (ε≈197); it is a generic
 large cold row used as a computational stress test.
 
-Reproduce: `uv run python tools/generate_convergents_table.py`
+Reproduce:
+`uv run python tools/generate_convergents_table.py --n-limit 100000000000000000000000 --output data/convergents_log2_3.csv`
+
+### `convergents_log2_3_epochs_1e20.csv`
+
+Sparse positive-`D` checkpoint table for the same CF/semiconvergent catalog,
+keeping the first valid row at each power-of-10 threshold through `10^20`.
+
+This is intended for long-range family orientation when the full catalog is not
+the object of study but milestone rows are still useful for queue design,
+Hercher-bound comparisons, and high-scale proof planning.
+
+Columns: `epoch_threshold_n` plus the same row metadata as
+`convergents_log2_3.csv`.
+
+Key rows:
+- `10^11`: first envelope-dangerous row `n=114208327604`, `u=72057431991`
+- `10^12`: first post-Hercher milestone beyond the hot row region
+- `10^18`: convergent `k=37`, `n=7354673373747273033`
+- `10^19`: convergent `k=39`, `n=43497921996957973433`
+
+Reproduce:
+`uv run python tools/generate_convergents_table.py --n-limit 100000000000000000000 --epoch-output data/convergents_log2_3_epochs_1e20.csv --output working_data/convergents_log2_3_1e20_full.csv`
 
 ---
 

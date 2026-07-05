@@ -210,7 +210,7 @@ Added 2026-06-26. See `docs/research/integer-admissability-program-directions.md
 ### ABC Layer 2 mechanics / sprint deliverables
 
 Added 2026-07-03; doc cleanup completed 2026-07-04. Track against
-`docs/research/integer-admissibility/abc-layer2-work-v2.md` plus its append-only
+`docs/research/integer-admissibility/abc-layer2-work.md` plus its append-only
 two-determinant repair addendum.
 
 - [x] P1 endpoint spectrum extractor — `tools/probe_abc_layer2_p1_endpoint_spectrum.py`
