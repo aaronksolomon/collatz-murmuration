@@ -27,6 +27,7 @@ notes           : brief description
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import sys
 from pathlib import Path
@@ -46,10 +47,17 @@ FIRST_HOT_ROW_N = 217_976_794_617
 # The first envelope-dangerous row (lies below Hercher bound).
 FIRST_DANGEROUS_N = 114_208_327_604
 
-N_LIMIT = 10**13  # include up to first hot row and one convergent beyond
+DEFAULT_N_LIMIT = 10**13  # include up to first hot row and one convergent beyond
+DEFAULT_OUTPUT = Path("data/convergents_log2_3.csv")
+DEFAULT_EPOCH_OUTPUT = Path("data/convergents_log2_3_epochs.csv")
 
 
-def _cf_expansion(x: "mpmath.mpf", n_terms: int = 60) -> list[tuple[int, int, int]]:
+def _cf_expansion(
+    x: "mpmath.mpf",
+    *,
+    n_limit: int,
+    n_terms: int = 60,
+) -> list[tuple[int, int, int]]:
     """Return [(a_k, p_k, q_k)] for the CF expansion of x."""
     a0 = int(x)
     p_prev, p_curr = 1, a0
@@ -65,7 +73,7 @@ def _cf_expansion(x: "mpmath.mpf", n_terms: int = 60) -> list[tuple[int, int, in
         p_prev, p_curr = p_curr, a * p_curr + p_prev
         q_prev, q_curr = q_curr, a * q_curr + q_prev
         rows.append((a, p_curr, q_curr))
-        if p_curr > N_LIMIT * 100:
+        if p_curr > n_limit * 100:
             break
     return rows
 
@@ -95,15 +103,15 @@ def _notes(row_type: str, k: int, j: int, n: int, eps: "mpmath.mpf") -> str:
     return f"semiconvergent k={k} j={j}"
 
 
-def generate_table() -> list[dict]:
-    conv = _cf_expansion(LOG2_3, n_terms=50)
+def generate_table(*, n_limit: int) -> list[dict]:
+    conv = _cf_expansion(LOG2_3, n_limit=n_limit, n_terms=50)
     records: list[dict] = []
 
     for k in range(len(conv)):
         a_k, n_k, u_k = conv[k]
 
         # Pure convergent
-        if 0 < n_k <= N_LIMIT and u_k > 0:
+        if 0 < n_k <= n_limit and u_k > 0:
             eps = _epsilon(n_k, u_k)
             log2e = float(mpmath.log(abs(eps), 2)) if eps != 0 else float("inf")
             records.append(
@@ -131,7 +139,7 @@ def generate_table() -> list[dict]:
             for j in range(1, a_next):
                 n_s = j * n_k + n_prev
                 u_s = j * u_k + u_prev
-                if n_s > N_LIMIT or u_s <= 0:
+                if n_s > n_limit or u_s <= 0:
                     break
                 eps_s = _epsilon(n_s, u_s)
                 log2e = float(mpmath.log(abs(eps_s), 2)) if eps_s != 0 else float("inf")
@@ -168,12 +176,121 @@ def write_csv(records: list[dict], path: Path) -> None:
         writer.writerows(records)
 
 
+def select_epoch_rows(
+    records: list[dict],
+    *,
+    epoch_base: int,
+    positive_only: bool,
+) -> list[dict]:
+    if epoch_base < 2:
+        raise ValueError("epoch_base must be at least 2")
+    filtered = [row for row in records if not positive_only or row["D_positive"]]
+    if not filtered:
+        return []
+    selected: list[dict] = []
+    threshold = 1
+    index = 0
+    while index < len(filtered):
+        first_at_or_above = next(
+            (
+                row
+                for row in filtered[index:]
+                if int(row["n"]) >= threshold
+            ),
+            None,
+        )
+        if first_at_or_above is None:
+            break
+        selected.append(
+            {
+                "epoch_threshold_n": threshold,
+                "row_type": first_at_or_above["row_type"],
+                "k": first_at_or_above["k"],
+                "j": first_at_or_above["j"],
+                "n": first_at_or_above["n"],
+                "u": first_at_or_above["u"],
+                "v": first_at_or_above["v"],
+                "epsilon": first_at_or_above["epsilon"],
+                "log2_abs_eps": first_at_or_above["log2_abs_eps"],
+                "D_positive": first_at_or_above["D_positive"],
+                "hercher_covered": first_at_or_above["hercher_covered"],
+                "ab_envelope_est": first_at_or_above["ab_envelope_est"],
+                "notes": first_at_or_above["notes"],
+            }
+        )
+        while threshold <= int(first_at_or_above["n"]):
+            threshold *= epoch_base
+        index = filtered.index(first_at_or_above) + 1
+
+    if selected[-1]["n"] != filtered[-1]["n"]:
+        last = filtered[-1]
+        selected.append(
+            {
+                "epoch_threshold_n": int(selected[-1]["epoch_threshold_n"]) * epoch_base,
+                "row_type": last["row_type"],
+                "k": last["k"],
+                "j": last["j"],
+                "n": last["n"],
+                "u": last["u"],
+                "v": last["v"],
+                "epsilon": last["epsilon"],
+                "log2_abs_eps": last["log2_abs_eps"],
+                "D_positive": last["D_positive"],
+                "hercher_covered": last["hercher_covered"],
+                "ab_envelope_est": last["ab_envelope_est"],
+                "notes": last["notes"],
+            }
+        )
+    return selected
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--n-limit", type=int, default=DEFAULT_N_LIMIT)
+    parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
+    parser.add_argument(
+        "--epoch-output",
+        type=Path,
+        default=None,
+        help="optional sparse epoch checkpoint CSV output path",
+    )
+    parser.add_argument(
+        "--epoch-base",
+        type=int,
+        default=10,
+        help="sparse epoch thresholds use powers of this base",
+    )
+    parser.add_argument(
+        "--epoch-positive-only",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help="restrict sparse epoch checkpoints to D>0 rows",
+    )
+    return parser.parse_args()
+
+
 def main() -> None:
-    out = Path("data/convergents_log2_3.csv")
-    print(f"Computing CF convergents and semiconvergents of log₂3...", file=sys.stderr)
-    records = generate_table()
+    args = parse_args()
+    out = args.output
+    print(
+        f"Computing CF convergents and semiconvergents of log₂3 up to n <= {args.n_limit}...",
+        file=sys.stderr,
+    )
+    records = generate_table(n_limit=args.n_limit)
     write_csv(records, out)
     print(f"Written {len(records)} rows to {out}", file=sys.stderr)
+
+    if args.epoch_output is not None:
+        epoch_rows = select_epoch_rows(
+            records,
+            epoch_base=args.epoch_base,
+            positive_only=args.epoch_positive_only,
+        )
+        write_csv(epoch_rows, args.epoch_output)
+        print(
+            f"Written {len(epoch_rows)} epoch rows to {args.epoch_output}",
+            file=sys.stderr,
+        )
 
     # Print D>0 rows as a readable summary
     valid = [r for r in records if r["D_positive"]]
