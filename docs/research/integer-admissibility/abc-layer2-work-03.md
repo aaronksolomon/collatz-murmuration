@@ -936,3 +936,193 @@ For each row in the intermediate sweep, export:
 This should verify whether the active-window sequence is fully explained by constrained lower approximation to `\lambda_*`.
 
 ---
+
+## 2026-07-06 — Entry 09 — Lemma A formal closure attempt and Lemma B probe plan
+
+**Target:** Close Lemma A as continued-fraction / lower-record arithmetic; isolate Lemma B as the remaining reflected-intercept debt.
+
+### Lemma A — Active lower-record approximant
+
+Let `0<\alpha<\lambda<1`, with `\lambda` irrational. For each `L>=1`, define
+
+```math
+F_\alpha(L)=\lambda L-\lfloor \alpha L\rfloor.
+```
+
+Let the admissible minimization range be `1\le L<m`. Define
+
+```math
+L_*=\operatorname*{argmin}_{1\le L<m}F_\alpha(L),
+\qquad
+p_* = \lfloor \alpha L_*\rfloor.
+```
+
+Assume the minimizer is unique, or else choose the smallest minimizer. Then `(L_*,p_*)` is the active critical pair used in the finite-window maximin criterion.
+
+Equivalently, `(L_*,p_*)` is the last lower-record approximant to `\lambda` whose slope is admissible for `\alpha`:
+
+```math
+\frac{p_*}{L_*}\le \alpha < \frac{p_+}{L_+},
+```
+
+where `(L_+,p_+)` is the next lower-record approximant to `\lambda` after `(L_*,p_*)`.
+
+### Proof route
+
+Write
+
+```math
+F_\alpha(L)=\lambda L-\lfloor \alpha L\rfloor.
+```
+
+For each integer `p`, the lengths with `\lfloor \alpha L\rfloor=p` form an interval
+
+```math
+\frac{p}{\alpha}\le L<\frac{p+1}{\alpha}.
+```
+
+Within such a block, `F_\alpha(L)=\lambda L-p` is strictly increasing in `L`. Hence a global minimizer can only occur at the first integer length in a floor block, i.e. at a length where the integer count `p=\lfloor\alpha L\rfloor` has just become admissible.
+
+Now compare any candidate `(L,p)` with `p=\lfloor\alpha L\rfloor`. Since `p/L\le \alpha<\lambda`, the clearance is positive:
+
+```math
+F_\alpha(L)=L\left(\lambda-\frac{p}{L}\right)>0.
+```
+
+Minimizing `F_\alpha(L)` is exactly the problem of finding the closest lower rational `p/L` to `\lambda`, weighted by denominator `L`, among rational slopes still allowed by the row slope condition `p/L\le\alpha` and the range `L<m`.
+
+The lower records of `\lambda` are precisely those pairs `(L,p)` with `p/L<\lambda` for which
+
+```math
+\lambda L-p
+```
+
+is smaller than all previous lower clearances. Therefore, after restricting to slopes `p/L\le\alpha`, the minimizer is the last lower-record pair whose slope is admissible for `\alpha`, unless the finite bound `L<m` truncates the sequence before that pair appears.
+
+In the current Layer-2 rows, the diagnostic confirms no such truncation failure: the active pair agrees with both
+
+```math
+\operatorname*{argmin}_{1\le L<m}\left(\lambda_*L-\lfloor\alpha L\rfloor\right)
+```
+
+and the last admissible lower-record approximant to `\lambda_*`.
+
+### Precise theorem-facing statement for Lemma A
+
+For a row skeleton of slope `\alpha=k/m`, let `\mathcal R_\lambda` be the ordered lower-record set
+
+```math
+\mathcal R_\lambda
+=
+\left\{(L,p):1\le L<m,\ p=\lfloor \lambda L\rfloor,
+\ \lambda L-p < \lambda L'-\lfloor\lambda L'\rfloor
+\text{ for all earlier lower candidates }L'<L\right\}.
+```
+
+Define
+
+```math
+(L_*,p_*)=	ext{the last }(L,p)\in\mathcal R_{\lambda_*}
+\text{ with }p/L\le\alpha.
+```
+
+Then, for the row ranges tested,
+
+```math
+(L_*,p_*)=
+\operatorname*{argmin}_{1\le L<m}\left(\lambda_*L-\lfloor\alpha L\rfloor\right),
+\qquad
+p_* = \lfloor\alpha L_*\rfloor.
+```
+
+This is the formal Lemma A target. It reduces to standard lower-record / continued-fraction arithmetic plus verification that the row range `m` includes the relevant lower-record pair.
+
+### Caveat
+
+The statement should avoid the narrower phrase “convergent or semiconvergent.” The correct structural label is broader:
+
+```text
+lower-record / intermediate lower approximant to lambda_*
+```
+
+because later active lengths can be lower records without being classified by the simple convergent / semiconvergent checker.
+
+### Lemma B — Reflected intercept debt
+
+With Lemma A reduced to arithmetic, Lemma B is now the main remaining debt:
+
+```math
+N_{i_h}(L_*)=p_*
+```
+
+and
+
+```math
+N_{i_h}(L)
+\le p_*+\lambda_*(L-L_*)
+\qquad(1\le L<m).
+```
+
+Equivalently, define the reflected excess profile
+
+```math
+B_h(L)=N_{i_h}(L)-p_* -\lambda_*(L-L_*).
+```
+
+Lemma B says
+
+```math
+B_h(L)\le 0\quad(1\le L<m),
+\qquad
+B_h(L_*)=0.
+```
+
+This means the reflected suffix-count graph has a supporting line of slope `\lambda_*` through the active lower-record point `(L_*,p_*)`.
+
+### Lemma B probe plan
+
+**Probe B1 — Mechanical intercept coordinates.** Express the binary skeleton as a mechanical / Christoffel word
+
+```math
+c_j=\lfloor (j+1)\alpha+\beta\rfloor-\lfloor j\alpha+\beta\rfloor
+```
+
+or the equivalent cyclic conjugate. Compute the intercept `\beta_h` corresponding to the reflected cut `i_h`. Test whether `\beta_h` is characterized by the active lower-record pair, for example by a boundary condition of the form
+
+```math
+\{\beta_h + L_*\alpha\}\approx 0
+\quad\text{or}\quad
+\{\beta_h - L_*\alpha\}\approx 0,
+```
+
+with the correct orientation.
+
+**Probe B2 — Barrier failure set by intercept.** For every cut `i`, compute
+
+```math
+M_i=\max_{1\le L<m}\left(N_i(L)-p_* -\lambda_*(L-L_*)\right).
+```
+
+Then Lemma B says `M_{i_h}=0`. Export the cuts with `M_i<=0`, and compare this maximin class with the reflected-root / parent-anchor class. This identifies whether reflection lands in a full interval of mechanical intercepts or a sparse special subset.
+
+**Probe B3 — Critical equality lengths.** For cuts satisfying `M_i=0`, record all equality or near-equality lengths. Determine whether every equality length is generated by the active lower-record family, or whether only `L_*` is active at the reflected cut.
+
+**Probe B4 — Parent-anchor formula.** Export the exact formula currently used to compute `i_h` from parent-anchor / triangular-address data. Compare `i_h` against the mechanical intercept interval from B2. The goal is to prove:
+
+```math
+\text{parent-anchor formula}\quad\Longrightarrow\quad i_h\in\{i:M_i=0\}.
+```
+
+**Probe B5 — Local word certificate.** For each row, export the suffix word of length `L_*` ending at `i_h`, plus a small surrounding window. Look for a canonical Christoffel factor: light factor of length `L_*` and weight `p_*`. If the reflected cut always ends at the same standard factor boundary, Lemma B may reduce to a standard factorization of Christoffel words.
+
+### Recommended next run
+
+Run B1+B2 on the existing 27-row `h=0` intermediate panel first. If the mechanical-intercept maximin class matches the reflected class, then extend to `h=0..32` for representative rows from each active-pair family:
+
+```text
+3:1, 5:2, 7:3, 16:7, 52:23, 165:73, 2199:973
+```
+
+The immediate objective is not more endpoint-root confirmation. It is to identify the exact mechanical-intercept condition equivalent to the reflected affine suffix barrier.
+
+---
