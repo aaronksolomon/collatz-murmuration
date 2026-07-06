@@ -4,6 +4,12 @@
 
 ### Added
 
+- `docs/research/integer-admissibility/abc-layer2-work-03.md`: blackboard ledger for
+  L2-R28 critical-window session work.
+- `tools/probe_abc_layer2_l2r28_critical_window_census.py`: compact L2-R28 critical-window census.
+- `tools/probe_abc_layer2_l2r28_cut_diagnostic.py`: reflected-root global-minimum cut diagnostic.
+- `tools/probe_abc_layer2_l2r28_lemma_a_check.py`: active lower-approximant selection rule (Lemma A) check.
+- `tools/probe_abc_layer2_l2r28_theorem_checklist.py`: theorem-facing finite critical-window checklist.
 - `docs/research/integer-admissibility/abc-layer2-results.md`: L2-R16 — Reflected
   Minimizer Law promoted from numerical-evidence section to a named theorem target,
   distinguished from the algebraic content of L2-R10.

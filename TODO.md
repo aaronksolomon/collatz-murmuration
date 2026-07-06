@@ -222,6 +222,14 @@ two-determinant repair addendum.
 - [x] Positive-defect P6 panel summary — interpret detached near-miss run and decide promotion/demotion
 - [x] Large-row Layer 2 performance pass — reduce full-`t` exact cost on largest baseline rows
 
+### ABC Layer 2 / L2-R28 critical-window sprint (2026-07-06)
+
+- [x] `probe_abc_layer2_l2r28_critical_window_census.py` — compact critical-window census
+- [x] `probe_abc_layer2_l2r28_cut_diagnostic.py` — reflected-root global-minimum cut diagnostic
+- [x] `probe_abc_layer2_l2r28_lemma_a_check.py` — Lemma A lower-approximant selection rule check
+- [x] `probe_abc_layer2_l2r28_theorem_checklist.py` — theorem-facing finite critical-window checklist
+- [x] `abc-layer2-work-03.md` — blackboard ledger for this session
+
 ## Research Priorities
 
 Active mathematical experiment sequencing lives in
