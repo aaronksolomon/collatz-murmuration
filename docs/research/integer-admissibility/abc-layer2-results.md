@@ -1,12 +1,27 @@
 # ABC Layer 2 — Main Results
 
-Date: 2026-07-04  
-Source ledger: [`abc-layer2-work.md`](./abc-layer2-work.md)
+Date: 2026-07-05 (updated; original 2026-07-04)  
+Source ledgers: [`abc-layer2-work.md`](./abc-layer2-work.md),
+[`abc-layer2-work-02.md`](./abc-layer2-work-02.md)
 
 This document collects the algebraic results from the Layer 2 push (sessions
-2026-07-03 to 2026-07-04).  Only results that are algebraically established or
+2026-07-03 to 2026-07-05).  Only results that are algebraically established or
 strongly supported are included.  Numerical observations are referenced briefly
 as evidence or as motivation for the theorem targets.
+
+The document is a single results sequence, L2-R1 through L2-R28, in dependency
+order: gate and clearance algebra (R1–R2), profile response and clearance
+decomposition (R3–R11), two-arc / reflected-interval machinery (R12–R16),
+compression of the reflected-minimizer problem to the `A -> B` run skeleton
+(R17–R25), and the Sturmian / Christoffel endpoint-root program (R26–R28).
+Every result carries a compact derivation with a ledger pointer.
+Program-level material — proof-chain sequencing, theorem targets, numerical
+support, and proof debts / planning — is collected in the **Commentary**
+section at the very end.  Results no longer used in the proof chain as
+expressed are marked **Superseded**, with the superseding result named.
+Status tags follow the taxonomy of the timestamped safeguard note
+[`safeguard-note-2026-07-05-v2.md`](./safeguard-note-2026-07-05-v2.md)
+(Proved / Certified / Data-supported / Open / Falsified / Superseded).
 
 The setting throughout is:
 
@@ -26,6 +41,13 @@ where $P/Q$ is a continued-fraction parent, $(P, \Pi_*, C_*)$ is the fixed
 parent-anchor segment $2\to p$, and $\epsilon$ is the centered-gate parameter.
 Layer 1 / 1.5 results R1–R12 and the handoff object are recorded in
 [`abc-layer1-results.md`](./abc-layer1-results.md).
+
+**Row-count convention.**  In the first Layer 2 ledger, the baseline row is
+written $(n,u)$ and the positive-defect comparison row is
+$(n,u_\Delta)$ with $u_\Delta = u-\Delta$.  The second ledger often works only
+with the positive-defect AB word and writes its one-count as $u$.  This results
+file uses $u_\Delta$ whenever a formula refers to the positive-defect row inside
+the unified baseline-vs-positive notation.
 
 ---
 
@@ -57,6 +79,27 @@ In particular, for the center-to-cap candidate (center lower, cap upper):
 Thus $\Gamma$ is the gate-sign condition and $\Phi^{\mathbb Z}$ is the unrounded
 integer slack numerator.  They are the same obstruction, not independent
 diagnostics.
+
+**Derivation** (ledger §§15.2, 16.1).  With $A_{p,t} > 0$, the cleared center
+lower comparison reads $A_{p,t} Q \ge \Pi_t \Pi_p h_t - B_{p,t}$, so the center
+lower endpoint is
+$\alpha^{\mathrm{ctr}}_{p,t} = \lceil (\Pi_t\Pi_p h_t - B_{p,t})/A_{p,t} \rceil$.
+Since $\beta_p \in \mathbb Z$, it can be moved inside the ceiling:
+
+```math
+\Gamma^{\mathrm{ctr}}_{p,t}
+=
+\left\lceil
+\frac{\Pi_t\Pi_p h_t - B_{p,t} - A_{p,t}\beta_p}{A_{p,t}}
+\right\rceil
+=
+\left\lceil -\frac{\Phi^{\mathbb Z}_{p,t}}{A_{p,t}} \right\rceil,
+```
+
+using the Layer 1 R12 definition
+$\Phi^{\mathbb Z}_{p,t} = A_{p,t}\beta_p + B_{p,t} - \Pi_t\Pi_p h_t$.  Since
+$A_{p,t} > 0$, $\lceil -\Phi^{\mathbb Z}/A_{p,t} \rceil \le 0 \iff
+\Phi^{\mathbb Z} \ge 0$.
 
 **Status**: Proved (algebraic identity from the endpoint definitions).
 
@@ -103,6 +146,21 @@ This is the **obstruction ladder**: real clearance negativity implies integer
 gate closure, which implies the active interval is empty before selector
 filtering.
 
+**Derivation** (ledger §16.2).  The parent-anchor transport gives
+$q_2(Q) = (2^P q_p(Q) - C_*)/\Pi_*$; at the real cap endpoint
+$q_p(Q_p^{\mathrm{cap}}) = m_A$, hence
+$q_2(Q_p^{\mathrm{cap}}) = (2^P m_A - C_*)/\Pi_*$.  With the normalized
+clearance defined as
+$\Psi(h) = q_2(Q_p^{\mathrm{cap}}) - x_2 + \epsilon m_A$, expanding gives
+$\Psi = \mu m_A - x_2 - \chi$.  Clearing denominators gives
+$\Phi^{\mathbb R} = \Pi_p \Pi_2 \Psi$, and replacing the real cap endpoint by
+its floor $\beta_p = \lfloor Q_p^{\mathrm{cap}} \rfloor$ costs the fractional
+term $A_{P+2,2}\,\theta_p$ with
+$\theta_p = Q_p^{\mathrm{cap}} - \beta_p \in [0,1)$, giving
+$\Phi^{\mathbb Z} = \Pi_p \Pi_2 \Psi - A_{P+2,2}\theta_p$.  Since
+$A_{P+2,2}\theta_p \ge 0$, $\Psi < 0 \Rightarrow \Phi^{\mathbb Z} < 0
+\Rightarrow \Gamma^{\mathrm{ctr}} > 0$ by L2-R1.
+
 **Status**: Proved (algebraic derivation from R12 of Layer 1 and L2-R1).
 
 ---
@@ -139,6 +197,19 @@ x_2 - x_t
 (1 - R_{2,t})\frac{S_{\mathrm{cyc}}}{1 - R_{\mathrm{cyc}}} - S_{2,t}.
 ```
 
+**Derivation** (ledger §19.1).  For $w_j = 0$ the step is $x \mapsto x/2$,
+giving $(a_j, b_j) = (1/2, 0)$; for $w_j = 1$ it is $x \mapsto (3x+1)/2$,
+giving $(3/2, 1/2)$; both match $a_j = (1+2w_j)/2$, $b_j = w_j/2$.  Iterating
+gives $x_j = R_{i \to j} x_i + S_{i \to j}$ with
+$R_{i \to j} = \prod a_k = 3^{o_{i,j}}/2^{\ell_{i,j}}$.  One full cycle from
+phase 2 gives $x_2 = R_{\mathrm{cyc}} x_2 + S_{\mathrm{cyc}}$ with
+$R_{\mathrm{cyc}} = 3^u/2^n < 1$, hence
+$x_2 = S_{\mathrm{cyc}}/(1 - R_{\mathrm{cyc}})$.  Transporting to any phase
+$t$, $x_t = R_{2,t} x_2 + S_{2,t}$, so
+$x_2 - x_t = (1 - R_{2,t})\,x_2 - S_{2,t}$, which is the Green form.  Since
+$y_2 = x_2 - m_A = \max_t (x_2 - x_t)$, the global-minimum problem reduces to
+pairwise Green responses.
+
 **Status**: Proved (standard cyclic affine recurrence; Green form is a direct
 consequence).
 
@@ -147,7 +218,7 @@ consequence).
 ## L2-R4 — Positive-Defect Response Equation
 
 Compare a baseline profile $x^0$ (at row $(n,u)$) with a positive-defect
-profile $x^\Delta$ (at row $(n, u-\Delta)$).  Set
+profile $x^\Delta$ (at row $(n, u_\Delta)$, $u_\Delta=u-\Delta$).  Set
 
 ```math
 z_j = x_j^\Delta - x_j^0.
@@ -171,7 +242,7 @@ z_j
 \frac{1}{1 - A_\Delta}
 \sum_k R^\Delta_{k+1 \to j} F_k^\Delta,
 \qquad
-A_\Delta = \frac{3^{u-\Delta}}{2^n} < 1.
+A_\Delta = \frac{3^{u_\Delta}}{2^n} < 1.
 ```
 
 Writing $z = G_\Delta F^\Delta$ for the cyclic Green operator, every pairwise
@@ -184,6 +255,19 @@ z_2 - z_t
 =
 \sum_k \bigl(G_\Delta(2,k) - G_\Delta(t,k)\bigr) F_k^\Delta.
 ```
+
+**Derivation** (ledger §19.2).  Subtracting the two cyclic recurrences
+$x^\Delta_{j+1} = a^\Delta_j x^\Delta_j + b^\Delta_j$ and
+$x^0_{j+1} = a^0_j x^0_j + b^0_j$ gives
+$z_{j+1} = a^\Delta_j z_j + (a^\Delta_j - a^0_j) x^0_j + (b^\Delta_j - b^0_j)$;
+with $a_j = (1+2w_j)/2$ and $b_j = w_j/2$, both coefficient differences are
+proportional to the word flip:
+$(a^\Delta_j - a^0_j) x^0_j + (b^\Delta_j - b^0_j)
+= (w^\Delta_j - w^0_j)(x^0_j + \tfrac12) = F^\Delta_j$.  Iterating once around
+the cycle from $j$ gives
+$z_j = A_\Delta z_j + \sum_k R^\Delta_{k+1 \to j} F^\Delta_k$, and
+$A_\Delta < 1$ yields the cyclic solution; the pairwise response formula
+follows by subtraction at the two phases.
 
 **Status**: Proved (algebraic derivation from the recurrence and standard cyclic
 inversion).
@@ -207,7 +291,24 @@ y_2^0 + (z_2 - z_{r_0}).
 This avoids tracking the new minimizer: the old minimizer serves as a fixed
 witness phase.
 
-**Status**: Proved (follows from $m_A^\Delta \le x_{r_0}^\Delta$).
+**Derivation** (ledger §19.3).  $m_A^\Delta = \min_t x_t^\Delta \le
+x_{r_0}^\Delta$ gives
+
+```math
+y_2^\Delta
+= x_2^\Delta - m_A^\Delta
+\ge x_2^\Delta - x_{r_0}^\Delta
+= (x_2^0 + z_2) - (x_{r_0}^0 + z_{r_0})
+= y_2^0 + (z_2 - z_{r_0}),
+```
+
+using $x_{r_0}^0 = m_A^0$ in the last step.
+
+**Status**: Superseded (underlying bound proved).  Superseded as a proof-chain
+step by L2-R6 (exact three-term decomposition; this bound is the special case
+obtained by dropping the nonnegative term $\mu_\Delta \sigma_\Delta$, cf.
+ledger §21) and by L2-R11 (general witness form; this is the case
+$s_* = r_0$).  Retained for provenance.
 
 ---
 
@@ -256,6 +357,23 @@ one has the exact identity
 \mathcal C_\Delta > \Psi_0.
 ```
 
+**Derivation** (ledger §§21.2, 22.1–22.2).  From
+$x_{r_0}^\Delta = x_{r_0}^0 + z_{r_0} = m_A^0 + z_{r_0}$ and the definition of
+$\sigma_\Delta$,
+
+```math
+m_A^\Delta = x_{r_0}^\Delta - \sigma_\Delta = m_A^0 + z_{r_0} - \sigma_\Delta,
+\qquad
+x_2^\Delta = x_2^0 + z_2.
+```
+
+Substituting into
+$\Psi_\Delta = \mu_\Delta m_A^\Delta - x_2^\Delta - \chi_\Delta$ and
+subtracting the baseline identity $\Psi_0 = \mu_0 m_A^0 - x_2^0 - \chi_0$
+gives the stated exact identity; grouping the four non-$\Psi_0$ terms defines
+$\mathcal C_\Delta$, and rearrangement gives
+$\Psi_\Delta < 0 \iff \mathcal C_\Delta > \Psi_0$.
+
 **Status**: Proved (algebraic identity; verified on the $(1997,1259)$ panel
 with transport-corrected residual zero on all 9 sampled cells).
 
@@ -287,6 +405,21 @@ Since $z = G_\Delta F^\Delta$, this is
 Thus $\sigma_\Delta$ is a tropical maximum of Green contrasts, not an
 independent object.  The phase $s$ achieving the maximum is the new minimizer
 $r_\Delta$ (when the maximum is unique).
+
+**Derivation** (ledger §23.3).  $\sigma_\Delta = x_{r_0}^\Delta - \min_s
+x_s^\Delta = \max_s (x_{r_0}^\Delta - x_s^\Delta)$, and each difference is
+
+```math
+x_{r_0}^\Delta - x_s^\Delta
+=
+(m_A^0 + z_{r_0}) - (x_s^0 + z_s)
+=
+z_{r_0} - z_s - g_s^0.
+```
+
+Substituting $z = G_\Delta F^\Delta$ gives the Green-contrast form.  The
+maximizing phase is the new minimizer because maximizing
+$x_{r_0}^\Delta - x_s^\Delta$ over $s$ is minimizing $x_s^\Delta$.
 
 **Status**: Proved (algebraic identity from $\sigma_\Delta = x_{r_0}^\Delta -
 m_A^\Delta = x_{r_0}^\Delta - \min_s x_s^\Delta$).
@@ -320,6 +453,15 @@ The observed roles on the small-row panel are:
 - $G_{\mathrm{prof}}$: usually negative (profile resistance);
 - $\mu_\Delta \sigma_\Delta$: consistently positive, main closure driver;
 - $T_{\mathrm{drift}}$: nonzero, sometimes decisive for marginal cases.
+
+**Derivation** (ledger §23.4).  Regrouping of L2-R6: name the three variable
+groups $G_{\mathrm{prof}} = z_2 - \mu_\Delta z_{r_0}$,
+$\mu_\Delta \sigma_\Delta$ (tropical form by L2-R7), and
+$T_{\mathrm{drift}} = (\chi_\Delta - \chi_0) - (\mu_\Delta - \mu_0) m_A^0$
+(cocycle form by L2-R9).  All three are functionals of the same word
+perturbation $w^0 \to w^\Delta$: the first two through the flip forcing
+$F^\Delta$, the third through the segment-word restriction
+$v = w|_{2 \to p}$.
 
 **Status**: Proved as an algebraic identity (L2-R6).  Component roles are
 numerical observation on the $(1997,1259)$ panel.
@@ -371,6 +513,29 @@ T_{\mathrm{drift}}
 - (\epsilon_\Delta - \epsilon_0) m_A^0.
 ```
 
+**Derivation** (ledger §§23.1, 24.1).  The composition of affine one-step
+transports is affine; counting odd steps gives $\Pi(v) = 3^{O(v)}$ and the
+power $2^L$.  When a step $v$ is composed on the input side of a length-$L$
+transport, the constant obeys the one-step recursion
+
+```math
+C' = 3^{v} C + 2^L v,
+\qquad
+\Pi' = 3^{v}\Pi,
+```
+
+and unwinding this recursion over the word gives the closed cocycle formula
+$C(v) = \sum_i v_i 2^i 3^{O_i^{\mathrm{after}}(v)}$ (each earlier-composed
+position multiplies the accumulated constant by $3^{v}$, i.e. gains one
+after-odd count, while entering with binary weight $2^i$).  Convention check:
+$v = (1,0)$ with position 1 composed first gives $q \mapsto 2q \mapsto
+(4q-1)/3$, so $C = 1 = v_0\,2^0\,3^{O_0^{\mathrm{after}}}$ with
+$O_0^{\mathrm{after}} = v_1 = 0$, consistent with the closed formula.  The
+$T_{\mathrm{drift}}$ formulas follow by substituting
+$\mu = 2^P/\Pi(v) + \epsilon$ and $\chi = C(v)/\Pi(v)$ into
+$T_{\mathrm{drift}} = (\chi_\Delta - \chi_0) - (\mu_\Delta - \mu_0) m_A^0$
+from L2-R6/R8.
+
 **Status**: Proved (algebraic consequence of transport composition).
 
 ---
@@ -409,10 +574,24 @@ z_2 - \mu_\Delta z_{r_\Delta} + T_{\mathrm{drift}}
 This is the current preferred theorem-facing form on panels where $r_\Delta$ is
 identified.
 
+**Derivation** (ledger §25.1).  By L2-R7 the tropical maximum is attained at
+any new minimizer, so
+$\sigma_\Delta = z_{r_0} - z_{r_\Delta} - g_{r_\Delta}^0$.  Substituting into
+the first two terms of $\mathcal C_\Delta$,
+
+```math
+(z_2 - \mu_\Delta z_{r_0}) + \mu_\Delta \sigma_\Delta
+=
+z_2 - \mu_\Delta z_{r_\Delta} - \mu_\Delta g_{r_\Delta}^0,
+```
+
+the old-minimizer response $\mu_\Delta z_{r_0}$ cancels.  The closure
+inequality is L2-R6's $\mathcal C_\Delta > \Psi_0$ rearranged.
+
 **Status**: Proved algebraically for any chosen positive-defect minimizer
 $r_\Delta$. The reflected law identifying that minimizer as
 $r_\Delta = p + \kappa - h$ is numerical evidence / theorem target; see L2-R16
-and the Numerical Evidence section.
+(Superseded as stated by L2-R21) and Commentary §C.3.
 
 ---
 
@@ -437,6 +616,21 @@ z_2 - \mu_\Delta z_{s_*} + T_{\mathrm{drift}}
 A phase $s$ beats the old minimizer exactly when $S(s) > 0$, i.e., when
 positive defect lowers $x_s$ relative to $x_{r_0}$ by more than its baseline
 gap $g_s^0$.
+
+**Derivation** (ledger §§26.1–26.2).  $\sigma_\Delta = \max_s S(s) \ge
+S(s_*)$ for any fixed $s_*$, and the same cancellation as in L2-R10 gives
+
+```math
+\mathcal C_\Delta
+\ge
+z_2 - \mu_\Delta z_{s_*} - \mu_\Delta g_{s_*}^0 + T_{\mathrm{drift}}.
+```
+
+If the witness inequality holds, this lower bound exceeds $\Psi_0$, so
+$\mathcal C_\Delta > \Psi_0$ and $\Psi_\Delta < 0$ by L2-R6 — without proving
+$s_* = r_\Delta$.  For the switch interpretation,
+$S(s) = x_{r_0}^\Delta - x_s^\Delta$ (L2-R7's computation), so $S(s) > 0$ iff
+$x_s^\Delta < x_{r_0}^\Delta$.
 
 **Status**: Proved (lower bound $\mathcal C_\Delta \ge z_2 - \mu_\Delta z_{s_*} - \mu_\Delta g_{s_*}^0 + T_{\mathrm{drift}}$ follows from $\sigma_\Delta \ge S(s_*)$).
 
@@ -469,6 +663,20 @@ R^\Delta_{2 \to s_h}$:
   $K_h(k) = R^\Delta_{k+1 \to s_h}\!\left(\tfrac{A_\Delta}{R_h} - \mu_\Delta\right)$.
 
 Thus $K_h(k)$ has **constant sign on each arc**.
+
+**Derivation** (ledger §§27.3, 28.1–28.2).  The cyclic inversion (L2-R4) gives
+$z_d = \frac{1}{1-A_\Delta}\sum_k R^\Delta_{k+1 \to d} F^\Delta_k$; the source
+$F_k$ enters at $z_{k+1}$, so arc membership is decided by the landing phase
+$k+1$.  The linear combination $z_2 - \mu_\Delta z_{s_h}$ then produces the
+kernel $K_h(k)$.  If $k+1$ lies on the arc $s_h \to 2$, the transport to $s_h$
+factors through $2$:
+$R^\Delta_{k+1 \to s_h} = R^\Delta_{k+1 \to 2} R^\Delta_{2 \to s_h}$, so
+$K_h(k) = R^\Delta_{k+1 \to 2}(1 - \mu_\Delta R_h)$.  If $k+1$ lies on
+$2 \to s_h$, then
+$R^\Delta_{k+1 \to 2} = R^\Delta_{k+1 \to s_h} R^\Delta_{s_h \to 2}$ with
+$R^\Delta_{s_h \to 2} = A_\Delta/R_h$, so
+$K_h(k) = R^\Delta_{k+1 \to s_h}(A_\Delta/R_h - \mu_\Delta)$.  All transports
+are positive, so the sign on each arc is that of the scalar factor.
 
 **Status**: Proved (algebraic factorization of the cyclic Green kernel at the
 cut $\{2, s_h\}$).
@@ -533,9 +741,27 @@ The **closure inequality in exact arc form** becomes
 exponentially transported Green source masses.  Numerical checks confirm that
 raw flip-count alignment is insufficient.
 
-**Status**: The two-arc factorization and good-sign sign pattern are proved
-algebraically.  The transported source-mass alignment assumptions
-$M_I(h)\ge0$ and $N_{II}(h)\ge0$ are theorem targets / numerical structure.
+**Derivation** (ledger §§28.3–28.5).  From L2-R12 the two scalar arc factors
+are $C_I(h) = 1 - B_h$ and
+$C_{II}(h) = A_\Delta/R_h - \mu_\Delta = \mu_\Delta(A_\Delta/B_h - 1)$; hence
+$A_\Delta < B_h < 1$ is exactly the opposite-sign pattern $C_I > 0$,
+$C_{II} < 0$.  Splitting the L2-R12 sum by arc and factoring out the constant
+scalars gives the exact identity
+
+```math
+(1 - A_\Delta)(z_2 - \mu_\Delta z_{s_h})
+=
+C_I(h) M_I(h) + C_{II}(h) M_{II}(h),
+```
+
+which is the displayed factorization after substituting $N_{II} = -M_{II}$.
+The closure inequality is the repointed inequality (L2-R10/R11) multiplied
+through by $1 - A_\Delta > 0$.
+
+**Status**: Proved (conditional algebra).  The two-arc factorization and
+good-sign sign pattern are proved algebraically.  The transported source-mass
+alignment assumptions $M_I(h)\ge0$ and $N_{II}(h)\ge0$ are theorem targets /
+numerical structure.
 
 ---
 
@@ -566,6 +792,28 @@ $A_\Delta < B_h$ is eased by the positive centered-gate correction and follows
 at leading order from the complementary contraction $R^\Delta_{s_h \to p} < 1$.
 The upper bound $B_h < 1$ requires the margin-corrected contraction
 $R^\Delta_{p \to s_h} + \epsilon_\Delta R^\Delta_{2 \to s_h} < 1$.
+
+**Derivation** (ledger §§29.1–29.2).  Over the parent-anchor segment $2 \to p$
+of length $P$ with odd multiplier $\Pi_*$, the transport product is
+$R^\Delta_{2 \to p} = \Pi_*/2^P$, so
+$\mu_\Delta = 2^P/\Pi_* + \epsilon_\Delta = 1/R^\Delta_{2 \to p} +
+\epsilon_\Delta$.  With the arc factorization
+$R^\Delta_{2 \to s_h} = R^\Delta_{2 \to p} R^\Delta_{p \to s_h}$,
+
+```math
+B_h
+=
+\mu_\Delta R^\Delta_{2 \to s_h}
+=
+R^\Delta_{p \to s_h} + \epsilon_\Delta R^\Delta_{2 \to s_h}.
+```
+
+At leading order, using
+$A_\Delta = R^\Delta_{p \to s_h} R^\Delta_{s_h \to p}$, the lower bound
+$A_\Delta < R^\Delta_{p \to s_h}$ is equivalent (divide by
+$R^\Delta_{p \to s_h} > 0$) to $R^\Delta_{s_h \to p} < 1$, and the positive
+centered-gate correction only eases it; the exact upper bound is the
+margin-corrected contraction stated above.
 
 **Status**: Proved (algebraic identity from transport product factorization).
 
@@ -605,11 +853,11 @@ With $L_h = \ell(p \to s_h)$ and $O_h = O_\Delta(p \to s_h)$, this is the
 count-window condition
 
 ```math
-u - \Delta - \alpha(n - L_h) < O_h < \alpha L_h.
+u_\Delta - \alpha(n - L_h) < O_h < \alpha L_h.
 ```
 
-Setting $\eta_\Delta = \alpha - (u-\Delta)/n > 0$ and mechanical discrepancy
-$E_h = O_h - L_h(u-\Delta)/n$, the good-sign regime at leading order becomes
+Setting $\eta_\Delta = \alpha - u_\Delta/n > 0$ and mechanical discrepancy
+$E_h = O_h - L_h u_\Delta/n$, the good-sign regime at leading order becomes
 
 ```math
 -\eta_\Delta(n - L_h) < E_h < \eta_\Delta L_h.
@@ -619,6 +867,28 @@ This is an AB/Sturmian balance condition on the reflected interval: bounded
 Sturmian discrepancy must lie inside the near-critical negative-drift window.
 The observed/heuristic interpretation is that larger rows stabilize when the
 drift margins dominate the Sturmian discrepancy bound.
+
+**Derivation** (ledger §§30.1–30.3).  Since $2 = 3^\alpha$ with
+$\alpha = \log_3 2$, any transport product satisfies
+
+```math
+R^\Delta_{a \to b}
+=
+\frac{3^{O_\Delta(I)}}{2^{\ell(I)}}
+=
+3^{O_\Delta(I) - \alpha\,\ell(I)}
+=
+3^{D_\Delta(I)},
+```
+
+so $R < 1 \iff D < 0$.  Applying this to the two arcs cut by $\{p, s_h\}$
+(L2-R14) gives the two-sided negative-discrepancy form.  The count window
+follows by writing the complementary discrepancy as
+$(u_\Delta - O_h) - \alpha(n - L_h) < 0$ and rearranging.  The mechanical
+form follows by substituting $O_h = L_h u_\Delta/n + E_h$, which gives
+$D_h = E_h - \eta_\Delta L_h$ and
+$D_{\mathrm{comp},h} = -E_h - \eta_\Delta (n - L_h)$; requiring both negative
+is the displayed window.
 
 **Status**: Proved for the discrepancy dictionary and leading-order
 arc-contraction equivalences.  Exact good-sign requires the centered-gate
@@ -647,100 +917,957 @@ positive-defect minimizer $r_\Delta$ attains the tropical maximum in
 $\sigma_\Delta$ is algebraic; the reflected formula identifying that minimizer
 as $p+\kappa-h$ is numerical evidence / theorem target.
 
-**Status**: Numerical evidence / theorem target.  Verified on all tested cells
-in the panels listed below.
+**Status**: Superseded (as stated) by L2-R21.  The constant $\kappa$ here
+is *operational* (defined from the observed minimizer), so the statement is
+circular as a proof target; the non-circular form is
+$r_\Delta = q_h = p + \Chi_{\mathrm{rab}} - h$ (L2-R21), attacked
+through the compression chain L2-R17–R28.  The numerical content (verified on
+all tested cells) is collected in Commentary §C.3.  Retained for provenance.
 
 ---
 
-## Numerical Evidence for L2-R16
+## Results from Ledger 02 (2026-07-04 to 2026-07-05)
 
-On all tested positive-defect parent-anchor panels ($325 + 130$ samples across
-the panels listed below), the positive-defect minimizer satisfies
+The results below come from
+[`abc-layer2-work-02.md`](./abc-layer2-work-02.md) (Sections 1–17) and were
+incorporated into the timestamped safeguard note of 2026-07-05 (§§5.6–5.9).
+They compress the reflected-minimizer target (T1 of the 2026-07-04 target
+list; see Commentary §C.2 for its fate) through a chain of exact reductions:
+from all phases to bit valleys, from valleys to `A -> B` block transitions,
+from transitions to a run-level affine cocycle, and finally to a binary
+Christoffel centered-walk endpoint problem.  Each reduction is an algebraic
+identity or a proved lemma; the genuinely open steps are localized in L2-R24
+(CG-4/CG-5 as standalone lemmas) and L2-R26–L2-R28.
+
+Notation note: in L2-R22 onward, $A_t$, $B_t$, $S_t$, $T_t$, $P$ denote
+run-skeleton interval multipliers and sources (defined in place); they are
+unrelated to the cleared comparison coefficients $A_{p,t}$, $B_{p,t}$ of
+Layer 1 and to the Layer 0 block counts.  The cyclic contraction is written
+$P = A_\Delta = 3^{u_\Delta}/2^n < 1$ where it appears as the full-cycle run
+product.
+
+---
+
+## L2-R17 — Switch-to-Profile Collapse
+
+Recall the tropical switch functional of L2-R11,
 
 ```math
-r_\Delta = p + \kappa - h \pmod{n},
+S(s) = z_{r_0} - z_s - g_s^0,
 \qquad
-b = p+h,
+z_s = x_s^\Delta - x_s^0,
 \qquad
-r_\Delta + b = 2p + \kappa \pmod{n},
+g_s^0 = x_s^0 - m_A^0.
 ```
 
-for a row-dependent constant $\kappa$.  Separately, as in L2-R7/L2-R10, any
-positive-defect minimizer $r_\Delta$ algebraically attains the tropical argmax.
-The numerical content here is the reflected formula identifying that minimizer
-as $p+\kappa-h$.  This holds:
-
-- on all 325 cells of the $(84/53, 1054/665)$-parent h64 panel at rows
-  $(149,93)$, $(485,305)$, $(1997,1259)$, $(3929,2477)$, $(7205,4545)$;
-- on all 130 cells of the extended $1054/665$-parent panel at rows
-  $(1539,970)$, $(4701,2965)$.
-
-The reflected minimizer is therefore a serious Layer 2 structural object.  The
-reflected relation holds at a scale below where closure is universal, confirming
-that it is structurally prior to closure, not a consequence of it.
-
-The good-sign regime $A_\Delta < B_h < 1$ holds on most but not all tested
-cells (115/130 on the extended panel; failures concentrated in small rows).
-The named **boundary cancellation case** $(4701,2965)$, $h=32$ has the
-reflected minimizer and good-sign cut, but closure fails due to large
-transport-drift cancellation correlated with a $\Pi$-change event.
-
-**Status**: Numerical evidence.  Not yet proved.
-
----
-
-## Theorem Targets T1–T5
-
-The current Layer 2 program has been narrowed to the following linked theorem
-targets.
-
-**T1. Reflected Minimizer Theorem.**
-On the same-cylinder positive-defect parent-anchor handoff class, the
-positive-defect minimizer satisfies
+For any two phases $s, t$ the baseline terms cancel:
 
 ```math
-r_\Delta = p + \kappa - h \pmod{n}
+S(t) - S(s)
+=
+(z_s - z_t) + (g_s^0 - g_t^0)
+=
+(x_s^\Delta - x_s^0) - (x_t^\Delta - x_t^0)
++ (x_s^0 - x_t^0)
+=
+x_s^\Delta - x_t^\Delta.
 ```
 
-for a row-dependent constant $\kappa$.
+Consequently
 
-**T2. Reflected Interval-Balance / Good-Sign Theorem.**
-The reflected arc-contraction condition $A_\Delta < B_h < 1$ holds at least
-beyond a finite small-row regime, as an AB/Sturmian count inequality on the
-reflected window (L2-R15).
+```math
+S(s_h) \ge S(s) \quad \forall s
+\iff
+x_{s_h}^\Delta \le x_s^\Delta \quad \forall s.
+```
 
-**T3. Exponential Transported Source-Mass Bound.**
-Closure is controlled by the exponential Green-transport-weighted arc masses
-$M_I$, $N_{II}$ of L2-R13, not by raw flip counts.  The aligned transported
-mass plus transport drift dominates the baseline gap and clearance cost.
+The reflected tropical-argmax theorem (the heart of T1) is therefore
+**equivalent to a minimum-location theorem for the positive-defect profile**:
+the Green-response and baseline-gap structure drops out entirely, and the
+problem becomes locating $\arg\min_s x_s^\Delta$.
 
-**T4. Transport-Spike / $\Pi$-Change Classification.**
-Large $T_{\mathrm{drift}}$ events are tied to $\Pi$-change or segment-word-flip
-events in the parent-anchor segment.  The cocycle formula (L2-R9) should give
-an explicit local bound on spike magnitude.
-
-**T5. Small-Row Boundary-Cancellation / Finite-Exception Handling.**
-Cases like $(4701,2965)$, $h=32$ should either disappear by scale (the closure
-inequality holds for all sufficiently large rows) or be finitely auditable by
-direct inspection.
+**Status**: Proved (two-line algebraic identity).
 
 ---
 
-## Layer 2 to T1–T5 Proof Obligations
+## L2-R18 — Pairwise Interval-Cocycle Comparison
 
-The current Layer 2 platform (L2-R1 through L2-R15 plus numerical L2 evidence)
-reduces the admissibility obstruction to:
+For any cyclic interval $I = a \to b$ write the affine interval transport
+
+```math
+x_b = R_I x_a + C_I,
+\qquad
+R_I = \frac{3^{O(I)}}{2^{\ell(I)}},
+```
+
+with complement $I^c = b \to a$, so $R_I R_{I^c} = A_\Delta < 1$.  Solving the
+pair of transport equations $x_b = R_I x_a + C_I$ and
+$x_a = R_{I^c} x_b + C_{I^c}$ gives
+
+```math
+x_a = \frac{R_{I^c} C_I + C_{I^c}}{1 - A_\Delta},
+\qquad
+x_b = \frac{C_I + R_I C_{I^c}}{1 - A_\Delta},
+```
+
+hence the **pairwise comparison identity**
+
+```math
+x_b - x_a
+=
+\frac{(1 - R_{I^c}) C_I - (1 - R_I) C_{I^c}}{1 - A_\Delta}.
+```
+
+Taking $a = s_h$, $b = s$, define the **dominance functional**
+
+```math
+\Lambda(s)
+=
+(1 - R_{I^c}) C_I - (1 - R_I) C_{I^c},
+\qquad
+I = s_h \to s.
+```
+
+Since $1 - A_\Delta > 0$,
+
+```math
+\Lambda(s) \ge 0
+\iff
+x_s^\Delta \ge x_{s_h}^\Delta,
+```
+
+so by L2-R17 the reflected-minimizer theorem is equivalent to
+$\Lambda(s) \ge 0$ for all $s$.  On intervals where both arcs contract
+($R_I < 1$, $R_{I^c} < 1$), with the **normalized interval cocycle**
+$\Theta(I) = C_I / (1 - R_I)$, this dominance reads
+
+```math
+\Theta(s_h \to s) \ge \Theta(s \to s_h).
+```
+
+**Status**: Superseded (underlying identity and equivalence proved).  As the
+all-phase proof route (proving $\Lambda(s) \ge 0$ for all $s$ directly), this
+is superseded by the valley / run-skeleton compression L2-R19–L2-R24, whose
+run-level comparison (L2-R23) is the descendant of this identity.  The identity
+itself remains valid and serves as a numerical cross-check: the sign identity
+$\operatorname{sign}\Lambda(s) = \operatorname{sign}(x_s^\Delta -
+x_{s_h}^\Delta)$ was verified on all 2304 bounded competitor rows of the
+widened panel (Commentary §C.3).
+
+---
+
+## L2-R19 — Valley Band Lemma
+
+Let $y_q$ denote the cyclic profile value at a bit valley $q$ (a phase with
+$w_{q-1} = 0$, $w_q = 1$).  The bit recurrence gives the step signs
+
+```math
+w_j = 0 \Rightarrow x_{j+1} - x_j = -\tfrac{x_j}{2},
+\qquad
+w_j = 1 \Rightarrow x_{j+1} - x_j = \tfrac{x_j + 1}{2},
+```
+
+so on a positive profile, global minima lie at valleys.  On the AB skeleton
+($A = 10$, $B = 110$) the exact valley-to-valley block maps are
+
+```math
+T_A(y) = \tfrac34 y + \tfrac14,
+\qquad
+T_B(y) = \tfrac98 y + \tfrac58.
+```
+
+Shift by the $A$-fixed point: $\eta_q := y_q - 1$.  The block maps become
+
+```math
+A:\ \eta \mapsto \tfrac34 \eta,
+\qquad
+B:\ \eta \mapsto \tfrac98 \eta + \tfrac34.
+```
+
+In the shifted coordinate, $A$ blocks have zero source and every $B$ block has
+strictly positive source $3/4$.  Going once around the cycle from any valley
+$q$,
+
+```math
+\eta_q = P \eta_q + \mathcal E_q,
+\qquad
+P = \left(\tfrac34\right)^{N_A} \left(\tfrac98\right)^{N_B}
+= \frac{3^{u_\Delta}}{2^n} = A_\Delta < 1,
+```
+
+where $\mathcal E_q$ is the transported sum of block sources.  All transport
+multipliers are positive and every $B$ source is $3/4 > 0$, so if the word
+contains at least one $B$ block then $\mathcal E_q > 0$ and
+
+```math
+\eta_q = \frac{\mathcal E_q}{1 - P} > 0,
+\qquad\text{i.e.}\qquad
+\boxed{\,y_q > 1 \quad \forall q.\,}
+```
+
+Degenerate exception: $N_B = 0$ gives $\eta_q = 0$, $y_q = 1$; strictness
+requires at least one $B$ block, which holds throughout the theorem scope
+($N_B = 2u_\Delta - n > 0$ in the near-critical window).
+
+**Status**: Proved.  Observed valley minima sit far above the threshold
+(e.g. $\min_q y_q \approx 285.5$ at row $(1997,1259)$), so the band is
+non-fragile.
+
+---
+
+## L2-R20 — AB-Transition Corollary and Local Cylinder
+
+The block step differences are
+
+```math
+T_A(y) - y = \frac{1 - y}{4},
+\qquad
+T_B(y) - y = \frac{y + 5}{8}.
+```
+
+By the Valley Band Lemma $y > 1$ at every valley, so $A$ blocks strictly
+decrease and $B$ blocks strictly increase valley values.  A global valley
+minimum can therefore occur only after an $A$ block and before a $B$ block:
+
+```math
+\boxed{
+\operatorname*{argmin}_q y_q
+\subseteq
+\{q : \operatorname{block}_{q-1} = A,\ \operatorname{block}_q = B\}.
+}
+```
+
+**Local cylinder form (RAB-1).**  Since $A = 10$ and $B = 110$, a phase $q$ is
+an `A -> B` transition valley iff the centered five-bit window is
+
+```math
+w_{q-2:q+2} = 10110.
+```
+
+Combined with L2-R17/R18, the reflected-minimizer comparison is compressed
+from all $n$ phases to the finite set of `A -> B` transition valleys.
+
+**Status**: Proved (consequence of L2-R19 and the exact block maps).  On the
+27-sample valley panel, every global valley argmin occurred at an `A -> B`
+transition and the reflected phase was such a valley in every case.
+
+---
+
+## L2-R21 — Reflected AB-Boundary Offset (Non-Circular Reformulation)
+
+The constant $\kappa$ in L2-R16 is currently *operational*: it is defined from
+the observed minimizer by $\kappa \equiv r_\Delta - p + h \pmod n$.  Used as
+is, the reflected law $r_\Delta = p + \kappa - h$ would be circular as a proof
+target.  The repo also already uses $\kappa$ and $\chi$ in unrelated contexts
+(Layer 1 support scale, carry variables, the transport ratio
+$\chi = C_*/\Pi_*$), so a dedicated symbol is needed.
+
+Define the **reflected AB-boundary offset**, text name `Chi_rab` (written
+$\Chi_{\mathrm{rab}}$ below; uppercase chi, unrelated to other uses of
+$\chi$ or $\kappa$), *combinatorially and independently of $r_\Delta$*, as the
+row/cylinder offset for which
+
+```math
+q_h := p + \Chi_{\mathrm{rab}} - h \pmod n
+```
+
+is the reflected `A -> B` boundary, i.e. satisfies the local cylinder
+condition $w^\Delta_{q_h-2:q_h+2} = 10110$ of L2-R20.  The reflected-minimizer
+theorem is then stated non-circularly as
+
+```math
+\boxed{\,r_\Delta = q_h = p + \Chi_{\mathrm{rab}} - h.\,}
+```
+
+The proof-facing lemma sequence (**RAB stack**) is:
+
+1. **RAB-1** (local AB-transition cylinder): $q \in A\to B \iff
+   w_{q-2:q+2} = 10110$ — proved (L2-R20).
+2. **RAB-2** (reflected boundary offset): define
+   $\Chi_{\mathrm{rab}}$ independently of $r_\Delta$ — definitional,
+   with the caveat below.
+3. **RAB-3** (reflected local cylinder): prove
+   $w^\Delta_{q_h-2:q_h+2} = 10110$ — open.
+4. **RAB-4** (reflected transition eligibility): consequently $q_h$ is an
+   `A -> B` transition valley — follows from RAB-1 + RAB-3.
+5. **RAB-5** (reflected minimizer theorem): prove $r_\Delta = q_h$ — open;
+   compressed by L2-R20/R22 to the run-skeleton comparison
+   $y_{q_h} \le y_q$ for $q \in A \to B$.
+
+Caveat (strengthened by L2-R28): local eligibility alone does not single out
+the correct cut — there are many `A -> B` cylinders, and near the critical
+slope only sparse cuts have the required global extremal property.  The
+eventual definition of $\Chi_{\mathrm{rab}}$ must come from
+parent-anchor / reflection geometry (triangular-address data), with the local
+cylinder condition as a necessary consequence, not as the definition.
+
+Empirical bridge: on the 27-sample panel, the operational minimizer offset
+equals the reflected `A -> B` boundary offset in every case (row constants
+$\kappa = 1781, 3713, 174$ for rows $(1997,1259)$, $(3929,2477)$,
+$(7205,4545)$ respectively), and the nearest `A -> B` boundary to $q_h$ is
+exactly $q_h$.
+
+**Status**: Open (definition/proof target; RAB-3 and RAB-5 open; RAB-1
+proved; 27/27 data-supported bridge).
+
+---
+
+## L2-R22 — Run-Level Recurrence on the `A -> B` Skeleton
+
+Index the `A -> B` transition valleys by $i$ (the starts of $B$-runs) with
+valley phases $q_i$, and write the AB block word as alternating run pairs
+$B^{b_i} A^{a_i}$.  In the shifted coordinate $u_i = y_{q_i} - 1$ of L2-R19,
+with $\alpha = 3/4$, $\beta = 9/8$:
+
+```math
+B^b:\ u \mapsto \beta^b u + 6(\beta^b - 1),
+\qquad
+A^a:\ u \mapsto \alpha^a u.
+```
+
+The order-preserving coordinate change $\phi_i := u_i + 6 = y_{q_i} + 5$ makes
+$B$ pure multiplication ($B: \phi \mapsto \beta\phi$; the shift moves the
+fixed point of $A$, namely $\phi = 6$, to the source role), while
+$A^a: \phi \mapsto \alpha^a \phi + 6(1 - \alpha^a)$.  The run-pair recurrence
+becomes
+
+```math
+\boxed{
+\phi_{i+1} = \Gamma_i \phi_i + H_i,
+\qquad
+\Gamma_i = \left(\tfrac34\right)^{a_i} \left(\tfrac98\right)^{b_i},
+\qquad
+H_i = 6\left(1 - \left(\tfrac34\right)^{a_i}\right).
+}
+```
+
+Key structural features:
+
+- the source $H_i > 0$ depends **only on the following $A$-run length**
+  $a_i$, and is positive, increasing, and concave in $a_i$;
+- the multiplier $\Gamma_i$ carries the full run-pair discrepancy;
+- the full-cycle multiplier is
+  $P = \prod_i \Gamma_i = 3^{u_\Delta}/2^n = A_\Delta < 1$;
+- the cyclic potential form is $\phi_i = \mathcal H_i / (1 - P)$, where
+  $\mathcal H_i$ is the transported run-source potential
+  $\mathcal H_i =
+  \sum_{q=0}^{m-1}\bigl(\prod_{r=q+1}^{m-1}\Gamma_{i+r}\bigr)H_{i+q}$
+  around one full cycle, with indices modulo the run-skeleton period $m$.
+
+Minimizing $\phi_i$ is equivalent to minimizing $y_{q_i}$ among `A -> B`
+transition valleys, hence (by L2-R20) to locating the global profile minimum.
+Equivalently, the reflected-minimizer theorem becomes
+$\mathcal H_{i_h} \le \mathcal H_i$ for all $i$, where $i_h$ is the run index
+of the reflected cut $q_h$.
+
+**Status**: Proved (recurrence, coordinate change, cyclic potential form).
+
+---
+
+## L2-R23 — Forward-Interval Comparison and Automatic Expansion
+
+Let $i_h$ be the reflected run cut and $i = i_h + t$ a competitor.  For the
+forward run interval $J = i_h \to i$ with multiplier
+$\Gamma_J = \prod_{r \in J} \Gamma_r$ and transported source $H_J$
+($\phi_i = \Gamma_J \phi_{i_h} + H_J$):
+
+```math
+\phi_i - \phi_{i_h}
+=
+(\Gamma_J - 1)\phi_{i_h} + H_J.
+```
+
+Since $\phi_{i_h} > 0$ and $H_J > 0$ for every nonempty interval:
+
+- **Automatic expansion case**: $\Gamma_J \ge 1 \Rightarrow \phi_i >
+  \phi_{i_h}$.  Noncontracting forward intervals can never threaten the
+  reflected minimum.
+- **Contracting case** ($\Gamma_J < 1$): with
+  $\Theta^\phi(J) = H_J / (1 - \Gamma_J)$,
+
+  ```math
+  \phi_i \ge \phi_{i_h}
+  \iff
+  H_J \ge (1 - \Gamma_J)\,\phi_{i_h}
+  \iff
+  \Theta^\phi(J) \ge \phi_{i_h}.
+  ```
+
+In cyclic potential form, the interval condition is
+$(1 - P) H_J \ge (1 - \Gamma_J)\,\mathcal H_{i_h}$.  The reflected-minimizer
+theorem is therefore exactly a **source-dominance statement on contracting
+forward intervals**: source accumulation must dominate the contraction deficit
+on every negative-discrepancy interval from the reflected cut.
+
+**Status**: Proved (identities and case split).
+
+---
+
+## L2-R24 — Contraction-Gap Algebra (CG Stack)
+
+Root the run skeleton at the reflected cut: set $\phi_0 := \phi_{i_h}$,
+$\gamma_t := \Gamma_{i_h+t}$, $h_t := H_{i_h+t}$, and define forward products
+and transported sources
+
+```math
+A_t = \prod_{r=0}^{t-1} \gamma_r = e^{L_t},
+\qquad
+S_t = \sum_{q=0}^{t-1} \Bigl(\prod_{r=q+1}^{t-1}\gamma_r\Bigr) h_q,
+```
+
+with the empty product equal to $1$, so $\phi_{i_h+t} = A_t \phi_0 + S_t$.
+Define the **contraction gap**
+
+```math
+G_t := S_t - (1 - A_t)\phi_0.
+```
+
+**CG-1 (gap identity)** — *Proved.*  Since
+$\phi_{i_h+t} = A_t \phi_0 + S_t$, subtracting $\phi_0$ gives
+$\phi_{i_h+t} - \phi_0 = S_t - (1 - A_t)\phi_0 = G_t$:
+
+```math
+\boxed{\,G_t = \phi_{i_h+t} - \phi_{i_h}.\,}
+```
+
+The reflected run-minimum theorem is exactly $G_t \ge 0$ for all $t$.
+
+**CG-2 (transported local-margin form)** — *Proved.*  Using
+$A_{t+1} = \gamma_t A_t$ and $S_{t+1} = \gamma_t S_t + h_t$, the gap obeys
+
+```math
+\delta_t := h_t - (1 - \gamma_t)\phi_0,
+\qquad
+G_{t+1} = \gamma_t G_t + \delta_t,
+\qquad\text{hence}\qquad
+\boxed{\,
+G_t = \sum_{q=0}^{t-1}
+\Bigl(\prod_{r=q+1}^{t-1}\gamma_r\Bigr)\delta_q.
+\,}
+```
+
+Equivalently,
+$G_{t+1} - G_t = \phi_{t+1} - \phi_t = (\gamma_t - 1)G_t + \delta_t$.
+Thus local margins are transported by the subsequent forward multipliers in
+the interval.
+
+**CG-3 (complement duality)** — *Proved.*  For the complement interval
+$t \to m$ (back to the cut) with multiplier $B_t$ and source $T_t$, one has
+$A_t B_t = P$ and $\phi_0 = B_t \phi_t + T_t$; substituting
+$\phi_t = \phi_0 + G_t$ gives
+
+```math
+\boxed{\,
+G_t = \frac{(1 - B_t)\phi_0 - T_t}{B_t},
+\qquad
+G_t \ge 0 \iff T_t \le (1 - B_t)\phi_0.
+\,}
+```
+
+**Full-cycle closure** — *Proved.*  With $m$ the number of `A -> B` cuts,
+$A_m = P$ and cyclicity give $S_m = (1 - P)\phi_0$, hence
+
+```math
+G_0 = 0,
+\qquad
+G_m = 0.
+```
+
+The theorem shape is a cyclic excursion pinned to zero at both endpoints:
+$G_t \ge 0$ for $1 \le t \le m-1$, with interior zeros as tie cases.
+
+**CG-4 (multiplier-extremal necessity)** — *Proved as an implication.*  Since
+$T_t > 0$ for every nonempty complement, $G_t \ge 0$ forces
+$(1 - B_t)\phi_0 \ge T_t > 0$, hence $B_t < 1$, i.e.
+
+```math
+\boxed{\,A_t > P \qquad (1 \le t \le m-1),\,}
+\qquad\text{equivalently}\qquad
+L_t > \log P.
+```
+
+The reflected cut must be **multiplier-extremal**: the cumulative
+log-multiplier walk from the cut cannot reach its full-cycle low before the
+cycle closes.  Proving this property directly for the reflected cut
+(independently of $G_t \ge 0$) is the open lemma CG-4 as a target; see
+L2-R25/R28.
+
+**CG-5 (source dominance / tie classification)** — *Open; evidence
+data-supported.*
+The remaining reflected run-minimum theorem is
+
+```math
+G_t \ge 0 \qquad (1 \le t \le m-1),
+```
+
+with strictness $G_t > 0$ expected in primitive rows and exact interior zeros
+$G_t = 0$ in imprimitive / repeated-skeleton rows (observed at row
+$(485,305)$, $\gcd(485,305) = 5$, where minimizer indices repeat with period-5
+spacing and all gaps are $\ge 0$ with exact ties, never negative).
+
+**Status**: Open.  CG-1–CG-3 and full-cycle closure are proved; CG-4 is proved
+as a necessary condition and remains open as a standalone lemma; CG-5 is open
+and data-supported on the mixed panel (positive minimum gaps on $(149,93)$,
+$(1539,970)$, $(4701,2965)$; exact ties only on the imprimitive row
+$(485,305)$).
+
+---
+
+## L2-R25 — Multiplier Walk, Critical Slope, and Centered-Walk Dictionary
+
+On the run skeleton define prefix counts from the reflected cut
+
+```math
+A(t) = \sum_{i=0}^{t-1} a_i,
+\qquad
+B(t) = \sum_{i=0}^{t-1} b_i,
+```
+
+so the log-multiplier walk is the weighted run discrepancy
+
+```math
+L_t
+=
+\log\tfrac34\,A(t) + \log\tfrac98\,B(t).
+```
+
+Define the **critical slope** and the **weighted discrepancy walk**
+
+```math
+\rho_* := \frac{\log(4/3)}{\log(9/8)} \approx 2.4423,
+\qquad
+W(t) := B(t) - \rho_* A(t),
+```
+
+so that $L_t = \log\tfrac98\,W(t)$ and, since $\log\tfrac98 > 0$:
+
+- $A_t < 1 \iff L_t < 0 \iff B(t) < \rho_* A(t) \iff W(t) < 0$;
+- the multiplier-extremal condition CG-4 is exactly the **endpoint-record
+  condition**
+
+  ```math
+  \boxed{\,W(t) > W(m) \qquad (0 < t < m).\,}
+  ```
+
+Christoffel-facing reading: rooted at the reflected cut, the weighted
+discrepancy walk reaches its lowest endpoint only at the full cycle.  This is
+the direct analog of the extremal-root (centered-walk endpoint) selection in
+the rho-local-ladder program, with the dictionary
+
+```math
+g_i \leadsto (b_i, a_i),
+\qquad
+S_k \leadsto W(t),
+\qquad
+A_q - 2A_r \leadsto G_t,
+\qquad
+\text{zero returns} \leadsto G_t = 0 \text{ ties},
+\qquad
+\text{normalized zero-tail} \leadsto X_t = \frac{T_t}{1 - B_t}.
+```
+
+In the normalized-tail form, the full reflected-minimizer theorem reads
+$X_t \le \phi_0$ for $0 < t < m$ — a maximum-principle formulation in which a
+bad complement-tail maximum must propagate around the cycle unless the
+skeleton is mechanically repeated (rigidity), mirroring the rho-local-ladder
+zero-return chain architecture.
+
+**Status**: Proved (dictionary and equivalences).  The endpoint-record
+property of the reflected cut itself is the open target (L2-R28).
+
+---
+
+## L2-R26 — AB Christoffel Lemma from Layer 1 Support Gaps
+
+*Structural input for the Sturmian forcing program; proof outline recorded in
+ledger 02, Section 14.*
+
+Layer 1 uses support positions $\sigma_j = \lfloor jn/u_\Delta \rfloor$ and support
+gaps $g_j = \sigma_{j+1} - \sigma_j$.  In the near-critical window
+$1 < n/u_\Delta < 2$, $g_j \in \{1,2\}$, every $1$-gap is isolated (followed by a
+$2$-gap), and the AB grouping is
+
+```math
+2 \mapsto A,
+\qquad
+1,2 \mapsto B.
+```
+
+**Counts** (proved): the gap word has $u_\Delta$ gaps summing to $n$, so
+$\#\{g_j = 1\} = 2u_\Delta - n$ and $\#\{g_j = 2\} = n - u_\Delta$.  Each block ends in a
+$2$-gap and each $B$ contains exactly one $1$-gap, hence
+
+```math
+N_B = 2u_\Delta - n,
+\qquad
+N_A = (n-u_\Delta) - (2u_\Delta-n) = 2n - 3u_\Delta,
+\qquad
+N = N_A + N_B = n - u_\Delta,
+```
+
+with $B$-density $\theta_{AB} = (2u_\Delta-n)/(n-u_\Delta)$.
+
+**Balance claim** (outline): the binary excess word $e_j = 2 - g_j$ is
+mechanical with one-count $2u_\Delta - n$; counting $B$'s in an AB block interval
+equals summing $e_j$ over the induced gap interval; mechanical balance of
+$e_j$ therefore transfers to the AB block word:
+
+```math
+\#_B(I)
+\in
+\left\{
+\left\lfloor \theta_{AB}\,|I| \right\rfloor,
+\left\lceil \theta_{AB}\,|I| \right\rceil
+\right\}
+\qquad
+\text{for every cyclic AB block interval } I.
+```
+
+Dynamical form: the support-gap word is a rotation coding; the first-return
+map to the terminal $2$-gap cylinder has exactly the two return words $2$ and
+$1,2$, i.e. $A$ and $B$; a first return of a Sturmian rotation is again a
+rotation coding, so the AB word is mechanical, balanced, and — when
+$\gcd(2u_\Delta-n,\, n-u_\Delta) = 1$ — a primitive Christoffel necklace.
+
+Open reduction: the AB word $b_{\mathrm{AB}}$ is *defined* abstractly as the
+upper mechanical $A/B$ necklace, while the Layer 2 endpoint argument uses the
+support-gap coding inherited from Layer 1; the remaining work is to prove the
+two codings agree in the required rooted/run-level form (endpoint conventions
+and the isolated-gap hypothesis written cleanly).
+
+**Status**: Open (proof outline recorded; counts proved; first-return
+implication near-formal).
+
+---
+
+## L2-R27 — Binary Run-Skeleton Reduction
+
+Assume the AB block word is balanced (L2-R26).  In the theorem slope window
+the run-pair alphabet collapses:
+
+1. **Isolated $A$-runs.**  If the $B$-density exceeds $1/2$, balance forbids
+   adjacent $A$'s ($A$ is the minority symbol; an adjacent $AA$ would force
+   two $A$-gap lengths differing by more than one).  The condition is
+
+   ```math
+   \frac{2u_\Delta-n}{n-u_\Delta} > \frac12
+   \iff
+   5u_\Delta > 3n
+   \iff
+   \frac n{u_\Delta} < \frac53,
+   ```
+
+   hence $a_i = 1$ for all $i$.
+
+2. **$B$-runs of length 2 or 3.**  The average $B$-run length is
+   $\bar b = N_B/N_A = (2u_\Delta-n)/(2n-3u_\Delta)$, and
+
+   ```math
+   2 < \bar b < 3
+   \iff
+   \frac{11}{7} < \frac n{u_\Delta} < \frac85,
+   ```
+
+   so balance gives $b_i \in \{2,3\}$ throughout the theorem window.
+
+Writing $c_i := b_i - 2 \in \{0,1\}$, the run skeleton collapses to a binary
+word:
+
+```math
+\boxed{
+B^{b_i} A^{a_i} = B^{2+c_i} A,
+\qquad
+|c| = m = N_A = 2n - 3u_\Delta,
+\qquad
+\#1(c) = N_B - 2N_A = 8u_\Delta - 5n.
+}
+```
+
+(Count check: $N_B = \sum_i b_i = 2m + \sum_i c_i$, so
+$\sum_i c_i = (2u_\Delta-n) - 2(2n-3u_\Delta) = 8u_\Delta - 5n$.  Note $\#1(c) = 8u_\Delta - 5n = M$, the
+Layer 1 main-cylinder width.)
+
+The multiplier walk collapses accordingly: with $A(t) = t$,
+$B(t) = 2t + C(t)$, $C(t) = \sum_{i<t} c_i$, and
+$\lambda_* := \rho_* - 2 \approx 0.4423$,
+
+```math
+\boxed{\,W(t) = C(t) - \lambda_* t,\,}
+```
+
+and the multiplier-extremal condition becomes the **binary centered-walk
+endpoint condition** $C(t) - \lambda_* t > C(m) - \lambda_* m$ for
+$0 < t < m$.  The Layer 2 multiplier problem is thereby reduced from a general
+run-pair system to a one-dimensional Christoffel centered walk.
+
+**Status**: Open as a formal lemma (derivation is complete conditional on AB
+balance, L2-R26; the window inequalities and counts are proved arithmetic).
+
+---
+
+## L2-R28 — Endpoint-Root Set and Centered-Walk Characterization
+
+For the binary run skeleton $c$ of length $m$, root the walk at run index $i$:
+$S_c(i,t) = \sum_{r=0}^{t-1} c_{i+r}$, $W_i(t) = S_c(i,t) - \lambda_* t$.
+Define the **endpoint-root set**
+
+```math
+E_{\rho_*}
+:=
+\{\, i \ :\ W_i(t) > W_i(m) \ \text{for all}\ 0 < t < m \,\}.
+```
+
+Equivalently, for the lifted centered walk
+$\mathcal C_0 = 0$, $\mathcal C_{j+1} = \mathcal C_j + c_j - \lambda_*$:
+
+```math
+i \in E_{\rho_*}
+\iff
+\mathcal C_{i+m} < \mathcal C_{i+t}
+\quad
+\text{for all } 0 < t < m,
+```
+
+i.e. $i$ is a **strict lower-record cut** of the lifted centered walk.
+
+Findings from the adversarial search (ledger 02, Sections 15–16):
+
+- **Existence** (data-supported): every tested primitive AB Christoffel word
+  near the critical run ratio has $E_{\rho_*} \ne \emptyset$; through
+  `max_total = 1800` in the tight band $2.40 \le N_B/N_A < \rho_*$, all 3574
+  primitive words tested have at least one endpoint root.
+- **Sparsity / no local criterion**: successful roots are sparse near the
+  critical slope (`177901/1253074` root-word pairs succeed; no word has all
+  roots successful), and **no fixed finite local cylinder characterizes
+  success** — successful roots are enriched for specific local windows, but
+  every dominant window also has failures.  Endpoint roots are global
+  centered-walk record objects, not local-cylinder classes.
+- **Reflected membership** (data-supported): on observed primitive rows the
+  reflected root satisfied $i_h \in E_{\rho_*}$ in every completed logged case
+  (current observed-root panel: 1285/1285, run still in progress).
+
+The two open theorem targets are therefore:
+
+```math
+\text{(existence)}\quad
+\text{primitive AB Christoffel},\ \rho_{\mathrm{run}} < \rho_*
+\ \Longrightarrow\
+E_{\rho_*} \ne \emptyset,
+```
+
+```math
+\text{(membership)}\quad
+\text{parent-anchor reflection / triangular-address geometry}
+\ \Longrightarrow\
+i_h \in E_{\rho_*}.
+```
+
+Membership delivers CG-4 ($A_t > P$ for all proper $t$); the remaining
+closure is CG-5 source dominance ($G_t \ge 0$), with primitive strictness and
+imprimitive tie classification as the final layer.
+
+**Status**: Open.  Evidence is data-supported: no counterexample to existence;
+1285/1285 reflected-membership panel; sparsity and no-local-criterion findings
+established by search.
+
+---
+
+## Commentary (2026-07-05)
+
+Program-level material is collected here, after the results sequence: the
+proof-chain sequencing (§C.1), the current theorem targets and the fate of the
+2026-07-04 targets T1–T5 (§C.2), numerical support (§C.3), and proof debts and
+planning (§C.4).  Nothing in this section is required by the derivations
+above; the results sequence is the document of record.
+
+### C.1 Proof-Chain Sequencing
+
+The program has two legs joined at the reflected phase.
+
+**Leg A — reflected minimizer location** (prove
+$r_\Delta = q_h = p + \Chi_{\mathrm{rab}} - h$):
 
 ```text
-positive-defect parent-anchor obstruction
-  = reflected minimizer geometry (T1)
-    + reflected interval balance (T2)
-    + exponential Green-weighted word-flip response (T3)
-    + transport spike / Pi-change control (T4)
-    + small-row finite exception handling (T5).
+L2-R17 switch-to-profile collapse                          [Proved]
+  -> minimum location for the positive-defect profile
+L2-R19 Valley Band y_q > 1                                 [Proved]
+  -> L2-R20 A->B transition reduction (10110 cylinder)     [Proved]
+L2-R21 non-circular reflected cut Chi_rab                  [Open]
+L2-R22 run-level recurrence phi_{i+1} = Gamma_i phi_i + H_i    [Proved]
+  -> L2-R23/R24 contraction-gap excursion G_t >= 0         [CG-1..3 Proved; CG-4/5 Open]
+L2-R25 centered-walk dictionary A_t > P == W(t) > W(m)     [Proved]
+L2-R26 AB Christoffel from Layer 1 support gaps            [Open, outlined]
+  -> L2-R27 binary run skeleton B^{2+c_i}A                 [Open, conditional]
+  -> L2-R28 endpoint-root membership i_h in E_rho*         [Open, data-supported]
 ```
 
-The determinant-one baseline lemmas (A1 / A2 from the ledger) remain the
-complementary target: A1 is primarily Layer 1 / 1.5 algebra (R5, R6 of Layer 1
-results), and A2 (channel opening $\Psi_0 \le 0$) is the first genuinely
-Layer 2 inequality for the determinant-one branch.
+**Leg B — closure at the reflected phase** (prove $\Psi_\Delta < 0$):
+
+```text
+L2-R1/R2 obstruction ladder: Psi < 0 => Phi^Z < 0 => H_p empty    [Proved]
+L2-R6 three-term decomposition Psi_Delta = Psi_0 - C_Delta        [Proved]
+  (components: L2-R7 tropical sigma_Delta, L2-R9 transport cocycle)
+L2-R10/R11 repointed witness inequality at the reflected phase    [Proved]
+L2-R12/R13 two-arc factorization, transported source masses       [Proved]
+L2-R14/R15 good-sign regime as reflected interval balance         [Proved]
+closure: source-mass bound (T3) + drift control (T4) + small rows (T5)   [Open]
+```
+
+Leg A supplies the phase at which Leg B's repointed machinery is applied.  If
+obligations O1–O5 (§C.2) close Leg A, then T3–T5 close Leg B and the
+positive-defect parent-anchor obstruction is complete.  The determinant-one
+baseline branch (A1/A2) is separate; see §C.4.
+
+### C.2 Theorem Targets
+
+**Fate of the 2026-07-04 targets T1–T5.**
+
+- **T1 — Reflected Minimizer** ($r_\Delta = p + \kappa - h$ on the
+  same-cylinder positive-defect parent-anchor handoff class): **superseded**
+  as a monolithic target.  The operational $\kappa$ is circular (L2-R16,
+  Superseded by L2-R21), and the target is now the Leg A compression chain,
+  expressed as obligations O1–O5 below.
+- **T2 — Reflected Interval-Balance / Good-Sign** ($A_\Delta < B_h < 1$
+  beyond a finite small-row regime): **split**.  The closure-leg count window
+  (L2-R15) remains live for Leg B; its minimizer-leg descendant is multiplier
+  extremality, i.e. the centered-walk endpoint condition (L2-R25, obligation
+  O4).
+- **T3 — Exponential Transported Source-Mass Bound** (closure controlled by
+  the transported arc masses $M_I$, $N_{II}$ of L2-R13, not raw flip counts):
+  **live**, unchanged (Leg B).
+- **T4 — Transport-Spike / $\Pi$-Change Classification** (large
+  $T_{\mathrm{drift}}$ events tied to $\Pi$-change / segment-word-flip
+  events; explicit spike bound from the cocycle formula L2-R9): **live**,
+  unchanged.
+- **T5 — Small-Row / Finite-Exception Handling** (cases like $(4701,2965)$,
+  $h=32$ disappear by scale or are finitely auditable): **live**, extended by
+  the imprimitive tie classification (O6; cf. row $(485,305)$).
+
+**Leg A obligations, in intended proof order.**
+
+1. **O1 — AB Christoffel formalization** (L2-R26): Layer 1 support-gap
+   mechanics $\Rightarrow$ AB block word is a balanced / Christoffel
+   necklace, in the rooted/run-level form Layer 2 needs.
+2. **O2 — Binary run-skeleton reduction** (L2-R27): $a_i = 1$,
+   $b_i = 2 + c_i$ in the window $11/7 < n/u_\Delta < 8/5$, with counts
+   $|c| = 2n-3u_\Delta$, $\#1(c) = 8u_\Delta-5n$.
+3. **O3 — Non-circular reflected cut** (L2-R21): define
+   $\Chi_{\mathrm{rab}}$ from parent-anchor / triangular-address
+   geometry and prove reflected eligibility (RAB-3/RAB-4).
+4. **O4 — Endpoint-root membership** (L2-R28): existence
+   $E_{\rho_*} \ne \emptyset$ for primitive near-critical Christoffel words,
+   and reflected membership $i_h \in E_{\rho_*}$; this yields multiplier
+   extremality CG-4.
+5. **O5 — Source dominance** (L2-R24, CG-5): $G_t \ge 0$ for
+   $0 < t < m$, via balanced-interval lower bounds on transported $A$-source,
+   or the normalized-tail maximum principle $X_t \le \phi_0$ (L2-R25).
+6. **O6 — Primitive strictness / tie classification**: $G_t > 0$ in
+   primitive rows; classify imprimitive interior ties ($G_t = 0$) by repeated
+   skeletons / periodic transported potentials (cf. row $(485,305)$).
+
+**Supersession map.**
+
+- L2-R5 (old-minimizer witness bound) → L2-R6 (exact decomposition) and
+  L2-R11 (general witness form; R5 is the case $s_* = r_0$).
+- L2-R16 (reflected law, operational $\kappa$) → L2-R21 (non-circular
+  `Chi_rab` form).
+- L2-R18 (all-phase $\Lambda$-dominance proof route) → L2-R19–L2-R24 (valley /
+  run-skeleton compression); the identity is retained as the template for
+  L2-R23 and as a numerical cross-check.
+- Target T1 → obligations O1–O5; target T2 → L2-R15 count window (Leg B)
+  plus O4 multiplier extremality (Leg A).
+
+### C.3 Numerical Support
+
+Sources: ledger 02 diagnostics (Sections 3, 4, 7, 10, 15–16) and
+`working_data/abc_layer2/abc_layer2_numerical_reporting_audit_20260705.md`.
+Panels use parents $84/53$ and $1054/665$ across rows $(149,93)$, $(485,305)$,
+$(1539,970)$, $(1997,1259)$, $(3929,2477)$, $(4701,2965)$, $(7205,4545)$ —
+over 455 sampled cells in total.
+
+- **Reflected minimizer law (2026-07-04 panels; evidence for the former
+  L2-R16 / T1)**: $r_\Delta = p + \kappa - h \pmod n$ holds on all 325 cells
+  of the $(84/53, 1054/665)$-parent h64 panel at rows $(149,93)$, $(485,305)$,
+  $(1997,1259)$, $(3929,2477)$, $(7205,4545)$, and on all 130 cells of the
+  extended $1054/665$-parent panel at rows $(1539,970)$, $(4701,2965)$.  The
+  relation holds at scales below universal closure, so it is structurally
+  prior to closure, not a consequence of it.
+- **Good-sign coverage and boundary case**: $A_\Delta < B_h < 1$ holds on
+  most but not all tested cells (115/130 on the extended panel; failures
+  concentrate in small rows).  The named **boundary cancellation case**
+  $(4701,2965)$, $h = 32$ has the reflected minimizer and good-sign cut, but
+  closure fails due to large transport-drift cancellation correlated with a
+  $\Pi$-change event (feeds T4/T5).
+- **Widened reflected-phase audit** ($(1997,1259)$, $h = 0..8$, competitor
+  phases $0..255$): $r_\Delta = s_h$ 9/9; unique $S$-argmax 9/9; good-sign
+  9/9; reflected witness inequality 9/9; switch/profile identity (L2-R17) and
+  interval-cocycle sign identity (L2-R18) both 2304/2304.
+- **Full-competitor reflected audit** ($(3929,2477)$ and $(7205,4545)$,
+  $h = 0..32$): 66/66 reflected equalities $r_\Delta = s_h$, 66/66 reflected
+  $S$-argmax, 66/66 good-sign, 66/66 reflected witness inequalities;
+  competitor sign check and switch/profile identity 367422/367422.  The
+  unique-argmax strengthening holds only 33/66, so uniqueness is not claimed.
+- **Valley-transition panel** ($(1997,1259)$, $(3929,2477)$, $(7205,4545)$,
+  $h = 0..8$, 27 samples): reflected phase is an `A -> B` valley 27/27; local
+  bits $10110$ at $s_h$ 27/27; all valley values $y_q > 1$ 27/27; every
+  global valley argmin at an `A -> B` transition 27/27; minimum valley values
+  far above 1 ($\approx 285.5$, $282.9$, $1172.1$).
+- **Contraction-gap mixed panel** ($(149,93)$, $(485,305)$, $(1539,970)$,
+  $(4701,2965)$): positive minimum gap 9/9 on the three primitive-type rows
+  (min gaps $\approx 0.236$, $0.204$, $0.117$); the imprimitive row
+  $(485,305)$ ($\gcd = 5$) shows exact interior ties $G_t = 0$ at period-5
+  offsets, never negative; run-cocycle $\Lambda$ sign match 495/495.
+- **Adversarial endpoint-root search**: no counterexample to endpoint-root
+  existence; all 3574 primitive near-critical Christoffel words (band
+  $2.40 \le N_B/N_A < \rho_*$, `max_total = 1800`) have $E_{\rho_*} \ne
+  \emptyset$; successful roots sparse (`177901/1253074`); no word has all
+  roots successful; no finite local-cylinder success criterion exists.
+- **Observed-root membership panel** ($h \le 256$): 1285/1285 reflected roots
+  in $E_{\rho_*}$, with 1285/1285 exact agreement with the global
+  centered-walk record condition; the detached run is still in progress.
+- **Queue census through $n < 10^{23}$**: the strict Layer 0 survivor-band
+  plus Layer 1.5 handoff queue contains 58 rows, all determinant-one
+  baselines; the broader handoff queue has 100 rows (97 determinant-one, 3
+  positive-defect shifted wide-window rows).  Dense full scans of the 3
+  shifted rows ($(22619,14270)$, $(23673,14935)$, $(24727,15600)$) found
+  `survive_count = 0` over all $h$, with center/cap closure margin minima at
+  least 220.
+
+### C.4 Debts and Planning
+
+**Proof debts.**
+
+- **RAB stack** (L2-R21): define $\Chi_{\mathrm{rab}}$ from
+  parent-anchor / triangular-address geometry (RAB-2), prove the reflected
+  local cylinder (RAB-3), and prove the minimizer identity (RAB-5).
+- **CG-4 / CG-5** (L2-R24): multiplier extremality $A_t > P$ as a standalone
+  lemma (only its necessity is proved), and source dominance $G_t \ge 0$;
+  primitive strictness on top (O6).
+- **L2-R26**: formalize the first-return implication and the coding agreement
+  between the abstract upper-mechanical $b_{\mathrm{AB}}$ and the Layer 1
+  support-gap coding (endpoint conventions, isolated-gap hypothesis).
+- **L2-R27**: conditional on L2-R26; the window inequalities and counts are
+  proved arithmetic.
+- **L2-R28**: endpoint-root existence for primitive near-critical Christoffel
+  words, and reflected membership $i_h \in E_{\rho_*}$.
+- **T4 spike bound**: the cocycle formula (L2-R9) has not yet produced an
+  explicit local bound on drift-spike magnitude.
+- **Determinant-one baseline (A1/A2)**: A1 is primarily Layer 1 / 1.5 algebra
+  (Layer 1 R5, R6); A2 (channel opening $\Psi_0 \le 0$) is the first
+  genuinely Layer 2 inequality for the determinant-one branch.
+**Planning notes.**
+
+- **Proof template**: the rho-local-ladder program (centered walk, mechanical
+  endpoint, primitive strictness, zero-return rigidity) is the intended
+  template (ledger 02, §13).  The imported lesson: purely local charging of
+  intervals fails — the proof should be a global cyclic excursion /
+  record-cut argument, with equality forcing mechanical repetition.
+- **Search posture**: computational work should stay adversarial (attempt to
+  falsify the weakest open bridge, currently endpoint-root membership
+  L2-R28), not confirmatory.
+- **Nonprimitivity**: set aside until primitive strictness is proved;
+  imprimitive rows produce exact periodic ties, not failures (row
+  $(485,305)$, $\gcd = 5$).
+- **Sync**: keep this file, the safeguard note (§§5.6–5.9), and the ledgers
+  aligned; this file is the document of record for statements and
+  derivations, the ledgers for their discovery context.
