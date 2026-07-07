@@ -44,6 +44,43 @@ theorems across the repository with status labels.
 
 ---
 
+## Unbounded Trajectory Prefix-Ceiling Program
+
+Core question: can cycle-bounding and integer-admissibility mechanisms be
+converted from cyclic equality into one-sided finite-window inequalities strong
+enough to exclude least-start unbounded trajectories?
+
+Current written source:
+
+- `unbounded-trajectories/unbounded-theory-ledger.md`
+- `unbounded-trajectories/prefix-no-drop-ceiling-program.md`
+
+Current framing:
+
+- finite words have affine form $x_n=(3^u x_0+C_w)/2^n$;
+- raw endpoint ceiling $F(w)=C_w/(2^n-3^u)$ is not the right extremal object
+  because front-loaded-zero boundary artifacts win;
+- the current object is the effective no-drop ceiling
+  $F_{\mathrm{eff}}(w)$, the minimum of the subcritical internal-prefix
+  ceilings;
+- the proposed proof fork is a prefix AB loss / AB-rigidity dichotomy:
+  repeated effective loss should force return below the least start, while
+  near-AB avoidance should force nested residue pinning.
+
+Immediate artifact:
+
+- `collatz.prefix_ceiling`
+- `tools/probe_prefix_no_drop_ceiling.py`
+- `tools/probe_prefix_ab_effective_loss.py`
+
+Current empirical read: exhaustive small ending-zero rows support AB
+extremality for $F_{\mathrm{eff}}$ through `(21,13)`, while sampled large
+trajectory windows show measurable AB effective loss.  The repeated `(27,17)`
+window in the $10^{15}$ panel has `loss / AB = 0.38927767213505737`; the long
+`(149,94)` window has `loss / AB = 0.87933365645814277`.
+
+---
+
 ## Active $\rho$ Recurrence / Haar Cascade
 
 Core question: what can be proved about the shifted $\rho$ recurrence itself,

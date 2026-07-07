@@ -372,17 +372,21 @@ collatz/
 
 notebooks/
   nb explainers/
-    layer0_archimedean_narrowing.ipynb
-    layer1_sturmian_cylinder_mechanics.ipynb
-    layer2_christoffel_obstruction.ipynb
+    layer0_archimedean_narrowing.ipynb          ← complete
+    layer1_sturmian_cylinder_mechanics.ipynb    ← complete
+    layer2a_affine_transport.ipynb              ← planned
+    layer2b_integer_shadow_pinning.ipynb        ← planned
+    layer2c_centered_defect_fence.ipynb         ← planned
+    layer2d_endpoint_root_closure.ipynb         ← planned
 
 docs/explanations/
-    impl-note.md              ← this file
-    layer0-explainer.md       ← generated from layer0 notebook
-    layer1-explainer.md       ← generated from layer1 notebook
-    layer2-explainer.md       ← generated from layer2 notebook
-    cycle-bound-explainer.md  ← existing (preamble reference)
-    d1-d3-routing-explainer.md ← existing
+    impl-note.md                    ← this file
+    cycle-bound-explainer.md        ← existing (big-picture reference)
+    d1-d3-routing-explainer.md      ← existing
+    layer2a-affine-transport.md     ← baseline explainer draft
+    layer2b-integer-shadow-pinning.md  ← baseline explainer draft
+    layer2c-centered-defect-fence.md   ← baseline explainer draft
+    layer2d-endpoint-root-closure.md   ← baseline explainer draft
 ```
 
 Tests for the new `collatz/explainers/` code go in `tests/test_explainers.py`.
@@ -391,17 +395,23 @@ Bokeh rendering functions.
 
 ---
 
-## 7. Build Order
+## 7. Build Order and Status
 
-1. Scaffold `collatz/explainers/` with stub `__init__.py` and empty module files.
-2. Implement and test `rotation.py` — needed first since Layer 1 depends on it most heavily.
-3. Implement `render.py` `EXPL_THEME` + `apply_explainer_theme` + `style_explainer_table`.
-4. Build Layer 0 notebook — lightest dependency on new code; validates display standards.
-5. Implement `christoffel.py` and `layer2.py`.
-6. Build Layer 1 notebook.
-7. Build Layer 2 notebook.
-8. Add `tests/test_explainers.py`.
-9. Convert notebooks to standalone docs.
+**Completed:**
+1. ✅ Scaffolded `collatz/explainers/` with `__init__.py`, `rotation.py`, `render.py`.
+2. ✅ Implemented and tested `rotation.py` (beatty_support, support_gaps, cf_parent, active_phase, semiconvergent_chain, main_cylinder_width, integer_depth, wall_zone, etc.).
+3. ✅ Implemented `render.py` — DARK/LIGHT themes, all Layer 0/1 figure factories, table helper.
+4. ✅ Built Layer 0 notebook (`layer0_archimedean_narrowing.ipynb`) — complete.
+5. ✅ Built Layer 1 notebook (`layer1_sturmian_cylinder_mechanics.ipynb`) — complete.
+
+**Layer 2 — In progress:**
+6. Write baseline explainer .md documents for each of the four Layer 2 notebooks (see §11).
+7. Implement `christoffel.py` — run skeleton, centered walk, endpoint-root set.
+8. Implement `layer2.py` — transport formula, Green kernel, clearance decomposition.
+9. Extend `render.py` with Layer 2 figure factories.
+10. Build Layer 2 notebooks in order: 2a → 2b → 2c → 2d.
+11. Add `tests/test_explainers.py` for christoffel.py and layer2.py.
+12. Convert notebooks to standalone docs.
 
 ---
 
@@ -458,10 +468,12 @@ After any edit to a notebook or to `collatz/explainers/`, run the full protocol 
 ## 9. Context Note
 
 These explainers document a proof of the Collatz cycle subproblem: that there are no
-non-trivial positive integer cycles under the accelerated Collatz map, modulo final proof
-tightening of §§5.8–5.9 (the binary Christoffel coding agreement and the endpoint-root
-reflection claim). The core obstruction chain — Layer 0 Archimedean narrowing through
-Layer 2 Sturmian/Christoffel integer constraints — is complete.
+non-trivial positive integer cycles under the accelerated Collatz map. The core obstruction
+chain — Layer 0 Archimedean narrowing through Layer 2 Sturmian/Christoffel integer
+constraints — is complete. Notably, the proof closed without requiring the selector-alignment
+crux (τ ≥ W) that earlier proof outlines (v4-frozen) treated as the central open problem.
+No hard-band candidates survive; the argument is more mechanical than originally anticipated,
+running entirely through Green kernel transport and reflected endpoint-root exclusion.
 
 The Collatz conjecture is one of mathematics' most celebrated unsolved problems. Ruling
 out non-trivial cycles is one of its two main sub-problems (the other being divergence).
@@ -469,3 +481,87 @@ The explainers should convey both the mathematical substance and the significanc
 has been accomplished: a complete geometric obstruction argument reducing the problem to a
 finite combinatorial skeleton, solved through layered Archimedean, Sturmian, and
 Christoffel mechanics.
+
+---
+
+## 11. Layer 2 Notebook Series — Scope and Content Plan
+
+Layer 2 proves that no integer can cycle, given the structural address delivered by Layer 1
+(active phase p = P+2, depth δ = 1 at forcing index j = Q+1). The argument splits naturally
+into four notebooks, each self-contained but building on the previous.
+
+**Prerequisites shared across all four notebooks** (not re-derived; stated and referenced):
+- Parity words, cycle equation, cyclic numerator ρ(w) — Layer 0
+- AB word, AB minimax theorem, floor coordinate m_A, cyclic profile X_t — Layer 0
+- Support-gap rotation coding, cylinder structure, CF parent, active phase p — Layer 1
+
+### 11.1 Notebook 2a — Affine Transport and the Green Kernel
+
+*The algebraic engine.*
+
+Every Collatz step is an affine map. Composing these maps along a parity word produces
+the transport formula: an entrance value Q at phase b maps to a specific rational q_t(Q)
+at any later phase t. The binary run decomposition of the AB word converts this into a
+recurrence over run blocks — the recurrence at the core of all Layer 2 arguments.
+
+The two-arc Green kernel K_h measures the signed deviation between the integer shadow and
+the AB profile under transport to the active phase. Gate-gap algebra (GG-1/2/3) expresses
+K_h as a sum of arc-level contributions. The profile response equations show how K_h
+responds to changes in the entrance value.
+
+Key objects: segment parameters (ℓ_t, o_t, c_t), transport formula q_t(Q), binary run blocks,
+run-level recurrence, two-arc Green kernel K_h, gate-gap algebra, clearance decomposition.
+
+### 11.2 Notebook 2b — Integer Shadow Pinning
+
+*From an integer cycle to a single fixed value.*
+
+Layer 1 pins the active phase. This notebook pins the entrance value itself. The triangular
+address of a parity word encodes a 2-adic suffix structure: when the cycle's minimum root
+is small (the low-entry condition), the address bits vanish on a long suffix, and the
+shadow on that suffix follows an exact recurrence. The recurrence has a unique 2-adic
+fixed point — the suffix singleton r₂(s) — determined entirely by the suffix parity sequence.
+
+The global shadow identity X_t = q_t + A_t·E links the fixed-coordinate profile to the
+integer shadow via the lift E. Integer cycles force E = 0 (lift-zero), collapsing
+X_t = q_t everywhere on the cycle.
+
+Key objects: triangular address bits ℓ_t, low-entry supply (L2B), zero-address suffix,
+suffix singleton r₂(s), global shadow identity, lift E, lift-zero branch.
+
+### 11.3 Notebook 2c — Centered Defect, Source Dominance, and the Fence
+
+*Why the pinned integer can't stay close to the AB profile.*
+
+The centered negative defect G_A^-(w) measures how far the orbit deviates below the AB
+envelope. The AB stability cell (floor gate: m(w) ≥ f·m_A; defect gate: G_A^- ≤ σ) is
+the region where integer candidates must live. The pullback fence is the phase-by-phase
+lower bound the pinned singleton must satisfy everywhere simultaneously.
+
+The backward product source dominance lemma (L2-F24) proves the reflected transport
+product is always ≥ 1. The reflected transport orientation lemma (L2-F26) forces a
+one-sided sign on the Green kernel at the active phase. Together these establish that the
+fence is always exceeded by the AB profile — the integer shadow cannot stay inside
+the stability cell.
+
+Key objects: centered defect G_A^-, AB stability cell, pullback fence, backward product
+source dominance (L2-F24), reflected transport orientation (L2-F26), finite anchor table.
+
+### 11.4 Notebook 2d — Endpoint Root and the Closure
+
+*The final exclusion argument.*
+
+The endpoint-root set E_ρ* identifies the specific AB phases where the profile achieves
+its true minimum — the phases where the stability cell constraint is sharpest. Binary
+skeleton compression reduces the full orbit to a run-level Sturmian/Christoffel structure
+at these phases. The maximin suffix-clearance criterion (via lower-approximant critical
+windows) locates the unique reflected cut at which the integer shadow would need to land.
+
+The closure shows that no hard-band candidates survive: reflected transport orientation
+(L2-F26) excludes all candidate entrance values from the endpoint-root band. The
+contradiction is assembled: the pinned singleton r₂(s) cannot simultaneously satisfy
+the fence lower bound and avoid the reflected orientation exclusion at the active phase.
+
+Key objects: endpoint-root set E_ρ*, binary skeleton compression, maximin suffix-clearance,
+lower-approximant critical pairs, reflected cut index, the closure argument, no hard-band
+candidates result.
