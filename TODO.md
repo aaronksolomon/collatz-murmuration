@@ -230,6 +230,143 @@ two-determinant repair addendum.
 - [x] `probe_abc_layer2_l2r28_theorem_checklist.py` — theorem-facing finite critical-window checklist
 - [x] `abc-layer2-work-03.md` — blackboard ledger for this session
 
+### Explainer Document Series — Layer 0 → Layer 2 (2026-07-06)
+
+Following the closure of the cycle subproblem's main obstruction chain
+(`docs/research/integer-admissibility/checkpoint-note-2026-07-05.md`), write three
+self-contained explainer documents covering the full layer 0 → layer 2 proof approach.
+
+**Target audience: advanced undergraduate mathematics.** This means the explainers must do
+the extra lifting to introduce every non-elementary concept from scratch: Beatty sequences,
+continued fractions and Farey neighbors, Sturmian sequences and the cylinder interval picture,
+rotation coding, cocycles and transport, Christoffel words and their combinatorial structure,
+centered walks and lower-record conditions, and the Layer 2 forbidden-arc geometry. No
+graduate-level prior knowledge assumed.
+
+Implementation details (code layout, display standards, module plan, build order) are in
+`docs/explanations/impl-note.md`.
+
+**Workflow: notebooks first, then standalone docs.**
+Each explainer is developed as an interactive Jupyter notebook under `notebooks/nb explainers/`.
+Notebooks serve as the exploratory space: they contain explanatory markdown cells, runnable
+examples on small concrete rows, embedded visualizations, and interactive widgets where useful.
+Once a notebook is clean and complete, convert it to a standalone markdown explainer doc in
+`docs/explanations/`. This gives both an interactive artifact and a readable reference.
+
+**Visualization notebooks (parallel track).**
+Build dedicated visualization notebooks under `notebooks/nb lattices/` before or alongside the
+explainer notebooks. These generate the figures that feed into the explainers. The existing
+`notebooks/nb lattices/lattice_explore.ipynb` uses a log₃(x) lambda-layer idiom
+(trajectories vs power-of-3 bands); this is a different frame from what the new material needs.
+New visualizations required:
+
+1. **Rotation-circle / cylinder-arc diagram** — plot {jα} mod 1 as points on the unit
+   interval; shade cylinder intervals as colored arcs; animate or step through support
+   index j. Needed for Layer 1.
+2. **Beatty/support-gap bar chart** — color-coded strip showing g_j ∈ {1,2} for a small row;
+   highlight the main cylinder band [n−u, n−u+M). Needed for Layer 1.
+3. **CF convergent tree diagram** — show the Stern–Brocot / CF tree path to a near-critical
+   row; highlight the CF parent P/Q_par and the semiconvergent chain. Needed for Layer 1.
+4. **Forbidden arc diagram** — unit circle with arc [0,R) shaded; plot the intercept β_i
+   values and show they land outside the forbidden zone. Concretizes Lemma B. Needed for Layer 2.
+5. **Centered walk staircase** — plot C_j = Σ(c_k − λ*) for a small Christoffel word;
+   mark j=0 and j=m; show j=m is the global minimum (the endpoint-root condition). Needed
+   for Layer 2.
+6. **Run-skeleton / valley graph** — AB word valleys as nodes, B^b A run-blocks as edges;
+   annotate φ_i values; animate or highlight the reflected cut i_h. Needed for Layer 2.
+
+---
+
+**Concepts requiring explicit undergraduate-level introduction** (work into the notebooks;
+do not assume prior knowledge):
+
+*Layer 0 notebook prerequisites:*
+- Accelerated Collatz map T_0, T_1 and parity words (already in `cycle-bound-explainer.md`;
+  recap concisely)
+- Beatty sequences: what {⌊jα⌋} looks like geometrically; why the AB word arises from
+  balancing A and B blocks as uniformly as possible
+- AB Minimax Theorem: intuition (any swap that creates a longer run of 0s lowers the floor)
+  before stating the formal result
+
+*Layer 1 notebook prerequisites:*
+- Continued fractions from scratch: the CF algorithm for log₂3; convergents p_k/q_k;
+  the Farey neighbor / CF parent condition Q_par·n − P·u = 1; semiconvergent chains
+- Irrational rotation on the circle: why {jα} mod 1 is equidistributed; what a
+  "cylinder interval" is (a contiguous arc of rotation points corresponding to a fixed
+  local pattern); why cylinder intervals are described by linear fractional functions of s
+- Integer wall depth: the Diophantine coordinate δ measuring position within a cylinder;
+  why δ = (j−1)n − (p−2)u is an integer and lives in [0, M)
+
+*Layer 2 notebook prerequisites:*
+- Transport cocycles: what it means to "transport" a value along a word segment; the
+  segment multiplier Π_s and offset c_s as a cocycle over the shift; why cocycles add
+  when segments concatenate
+- Green transport and profile response: how a small word perturbation (flip) propagates
+  through the cyclic profile via the Green function; intuition via a concrete flip example
+- Christoffel words: definition as balanced binary words; connection to Beatty sequences
+  and the Stern–Brocot tree; why the run skeleton B^{2+c_i}A is a binary Christoffel word
+- Centered walks and lower-record conditions: define C_j = Σ(c_k − λ*); explain what it
+  means for j=m to be a strict global minimum (the endpoint-root condition E_{ρ*});
+  build intuition with small examples before stating the proof target
+- Forbidden arc geometry: how the Lemma B intercept structure [0, R) arises from the
+  affine barrier; why R = max_{L∈D} {Lα} and the union of arcs collapses to a single arc
+
+---
+
+**Notebook and doc targets:**
+
+Layer 0 notebook: `notebooks/nb explainers/layer0_archimedean_narrowing.ipynb`
+- Parity words, AB word construction, AB Minimax (with swap intuition and worked example)
+- Direct envelope M(n,u) < z/ε and Barina threshold; survivor strip
+- Interactive: slider over rows showing M(n,u) vs threshold; AB profile plot for chosen row
+
+Layer 1 notebook: `notebooks/nb explainers/layer1_sturmian_cylinder_mechanics.ipynb`
+- CF intro → rotation circle → cylinder intervals → support-gap bar chart for small row
+- Main cylinder 2212121, wall depth δ, radius-3 partition
+- Determinant-one forcing: active phase p = P+2; triangular address (J,δ)
+- Semiconvergent chain; parent-anchor endpoint interface
+- Interactive: choose a row, see CF tree path, cylinder arcs, and active phase highlighted
+
+Layer 2 notebook: `notebooks/nb explainers/layer2_christoffel_obstruction.ipynb`
+- Transport cocycles → Green response → three-term decomposition (G_prof + σ_Δ + T_drift)
+- Valley Band Lemma: interactive demo on small words showing min always at A→B boundary
+- Run-skeleton reduction: derive binary Christoffel structure c_i ∈ {0,1}
+- Christoffel words primer with examples; centered walk C_j on concrete words
+- Endpoint-root set E_{ρ*}: definition, examples, relationship to lower-record cuts
+- Reflected cut i_h: show on concrete rows that the triangular address maps to a lower record
+- Forbidden arc diagram and Lemma B exclusion
+- Status of remaining proof debts (§5.8–5.9)
+
+Visualizations live inside the explainer notebooks, not in separate files. Each diagram
+appears immediately adjacent to the prose that references it. If any viz utility functions
+are genuinely shared across notebooks (e.g. a rotation-circle renderer used in both Layer 1
+and Layer 2), extract them to `collatz/explainer_viz.py` rather than a separate notebook.
+
+Standalone docs (written after notebooks are clean, using the notebook figures):
+- `docs/explanations/layer0-explainer.md`
+- `docs/explanations/layer1-explainer.md`
+- `docs/explanations/layer2-explainer.md`
+
+---
+
+**Work sequence:**
+
+- [ ] Create `notebooks/nb explainers/` folder; add `collatz/explainer_viz.py` stub for
+      shared rendering helpers (rotation circle, support-gap bar, walk staircase, etc.)
+- [ ] Build `notebooks/nb explainers/layer0_archimedean_narrowing.ipynb` — AB minimax
+      walkthrough; AB profile plot; (n,u) plane with critical line and survivor strip;
+      interactive slider over rows showing M(n,u) vs threshold
+- [ ] Build `notebooks/nb explainers/layer1_sturmian_cylinder_mechanics.ipynb` — CF intro
+      with convergent tree; rotation-circle with cylinder arc intervals; support-gap bar
+      chart; main cylinder 2212121 demo; determinant-one forcing; triangular address grid
+- [ ] Build `notebooks/nb explainers/layer2_christoffel_obstruction.ipynb` — transport
+      cocycle primer; Green response on concrete flip; Valley Band Lemma demo; run-skeleton
+      derivation; Christoffel word primer; centered walk staircase; endpoint-root set;
+      forbidden arc / Lemma B diagram; reflected cut i_h demo; proof debt status
+- [ ] Convert layer0 notebook to `docs/explanations/layer0-explainer.md`
+- [ ] Convert layer1 notebook to `docs/explanations/layer1-explainer.md`
+- [ ] Convert layer2 notebook to `docs/explanations/layer2-explainer.md`
+
 ## Research Priorities
 
 Active mathematical experiment sequencing lives in
