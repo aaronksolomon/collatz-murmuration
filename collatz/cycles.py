@@ -282,6 +282,9 @@ def cyclic_numerator(
     ).offset
 
 
+rho_numerator = cyclic_numerator
+
+
 def cyclic_numerator_terms(
     parity_vector: ParityVector,
     *,
