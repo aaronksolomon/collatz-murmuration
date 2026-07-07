@@ -714,10 +714,11 @@ def semiconvergent_chain_diagram(
     *,
     theme: ExplainerTheme | ThemeKey = DARK,
 ):
-    """Return a Bokeh figure showing the semiconvergent chain in the (n, u) plane.
+    """Return a Bokeh figure: left = ε_k vs k, right = M_k vs k.
 
-    The chain (n_k, u_k) = (n0 + k·P, u0 + k·Q) is plotted with M_k labeled.
-    The critical line n/u = log₂3 is overlaid.
+    ε_k = n_k/u_k − log₂3 is the excess from the critical ratio.
+    The Bézout relation QA − PB = 1 forces dε/dk < 0, so the chain
+    approaches (but cannot reach) the critical line from above.
     """
     from bokeh.layouts import row as bk_row
     from collatz.explainers.rotation import semiconvergent_chain, cf_parent, main_cylinder_width
@@ -727,35 +728,36 @@ def semiconvergent_chain_diagram(
     ns = [r[0] for r in chain]
     us = [r[1] for r in chain]
     Ms = [main_cylinder_width(n, u) for n, u in chain]
+    ks = list(range(len(chain)))
+    epsilons = [n / u - _LOG2_3 for n, u in chain]
 
-    # ── left: chain in (n, u) plane ──────────────────────────────────────────
-    n_max = max(ns) * 1.1
+    # ── left: ε_k = n_k/u_k − log₂3  vs  k ─────────────────────────────────
+    eps_min = min(epsilons)
+    eps_max = max(epsilons)
+    eps_pad = (eps_max - eps_min) * 0.15 or abs(eps_max) * 0.15 or 1e-4
     p_left = make_figure(
-        f"Semiconvergent chain from ({n0}, {u0})",
+        "Excess  ε_k = n_k/u_k − log₂3",
         w=400, h=360, theme=t,
-        x_axis_label="n", y_axis_label="u",
-        x_range=(0, n_max),
-        y_range=(0, max(us) * 1.15),
+        x_axis_label="chain index  k",
+        y_axis_label="ε_k",
+        x_range=(-0.5, depth + 0.5),
+        y_range=(eps_min - eps_pad, eps_max + eps_pad),
     )
-    # critical line
-    p_left.line([0, n_max], [0, n_max / _LOG2_3],
-                line_color=t.valley, line_dash="dashed", line_width=1.5,
-                legend_label="n/u = log₂3")
-    # chain line
-    p_left.line(ns, us, line_color=t.orbit, line_width=1.5,
-                legend_label="chain")
-    p_left.scatter(ns, us, size=8, color=t.orbit, marker="circle")
-    for k, (n_k, u_k) in enumerate(chain):
+    p_left.add_layout(Span(location=0, dimension="width",
+                           line_color=t.valley, line_width=1.5, line_dash="dashed"))
+    p_left.line(ks, epsilons, line_color=t.orbit, line_width=2,
+                legend_label="ε_k  (decreasing toward P/Q − log₂3)")
+    p_left.scatter(ks, epsilons, size=8, color=t.orbit, marker="circle")
+    for k, eps in enumerate(epsilons):
         p_left.add_layout(Label(
-            x=n_k + n_max * 0.01, y=u_k,
-            text=f"k={k}", text_color=t.axis_text,
+            x=k + 0.1, y=eps,
+            text=f"{eps:.4f}", text_color=t.axis_text,
             text_font_size="7pt", background_fill_alpha=0,
             x_units="data", y_units="data",
         ))
-    _style_legend(p_left, t, location="below")
+    _style_legend(p_left, t, location="above")
 
     # ── right: M_k vs k ──────────────────────────────────────────────────────
-    ks = list(range(len(chain)))
     p_right = make_figure(
         "Cylinder width  M_k = 8u_k − 5n_k",
         w=360, h=360, theme=t,
