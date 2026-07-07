@@ -1,19 +1,21 @@
 # ABC Layer 2 — Main Results
 
-Date: 2026-07-05 (updated; original 2026-07-04)  
+Date: 2026-07-06 (updated; original 2026-07-04)  
 Source ledgers: [`abc-layer2-work.md`](./abc-layer2-work.md),
-[`abc-layer2-work-02.md`](./abc-layer2-work-02.md)
+[`abc-layer2-work-02.md`](./abc-layer2-work-02.md),
+[`abc-layer2-work-03.md`](./abc-layer2-work-03.md)
 
 This document collects the algebraic results from the Layer 2 push (sessions
-2026-07-03 to 2026-07-05).  Only results that are algebraically established or
+2026-07-03 to 2026-07-06).  Only results that are algebraically established or
 strongly supported are included.  Numerical observations are referenced briefly
 as evidence or as motivation for the theorem targets.
 
-The document is a single results sequence, L2-R1 through L2-R28, in dependency
+The document is a single results sequence, L2-R1 through L2-R33, in dependency
 order: gate and clearance algebra (R1–R2), profile response and clearance
 decomposition (R3–R11), two-arc / reflected-interval machinery (R12–R16),
 compression of the reflected-minimizer problem to the `A -> B` run skeleton
-(R17–R25), and the Sturmian / Christoffel endpoint-root program (R26–R28).
+(R17–R25), the Sturmian / Christoffel endpoint-root program (R26–R28), and
+the work-03 endpoint-root closure reduction (R29–R33).
 Every result carries a compact derivation with a ledger pointer.
 Program-level material — proof-chain sequencing, theorem targets, numerical
 support, and proof debts / planning — is collected in the **Commentary**
@@ -39,7 +41,7 @@ t = 2,
 
 where $P/Q$ is a continued-fraction parent, $(P, \Pi_*, C_*)$ is the fixed
 parent-anchor segment $2\to p$, and $\epsilon$ is the centered-gate parameter.
-Layer 1 / 1.5 results R1–R12 and the handoff object are recorded in
+Layer 1 results R1–R12 and the handoff object are recorded in
 [`abc-layer1-results.md`](./abc-layer1-results.md).
 
 **Row-count convention.**  In the first Layer 2 ledger, the baseline row is
@@ -1392,24 +1394,20 @@ cycle closes.  Proving this property directly for the reflected cut
 (independently of $G_t \ge 0$) is the open lemma CG-4 as a target; see
 L2-R25/R28.
 
-**CG-5 (source dominance / tie classification)** — *Open; evidence
-data-supported.*
-The remaining reflected run-minimum theorem is
+**CG-5 (source dominance)** — *Proved in the formal sequence.*
+The reflected run-minimum theorem is
 
 ```math
 G_t \ge 0 \qquad (1 \le t \le m-1),
 ```
 
-with strictness $G_t > 0$ expected in primitive rows and exact interior zeros
-$G_t = 0$ in imprimitive / repeated-skeleton rows (observed at row
-$(485,305)$, $\gcd(485,305) = 5$, where minimizer indices repeat with period-5
-spacing and all gaps are $\ge 0$ with exact ties, never negative).
+and is proved in **IAP-L2-FP**, `L2-F24 — CG-5 Backward Product Source
+Dominance`, by termwise comparison of backward products from the reflected
+cut.
 
-**Status**: Open.  CG-1–CG-3 and full-cycle closure are proved; CG-4 is proved
-as a necessary condition and remains open as a standalone lemma; CG-5 is open
-and data-supported on the mixed panel (positive minimum gaps on $(149,93)$,
-$(1539,970)$, $(4701,2965)$; exact ties only on the imprimitive row
-$(485,305)$).
+**Tie refinement**: still separate.  Strictness $G_t>0$ is expected in
+primitive rows, while exact interior zeros $G_t=0$ occur in imprimitive /
+repeated-skeleton rows, observed for row $(485,305)$ with period-5 spacing.
 
 ---
 
@@ -1644,9 +1642,10 @@ Findings from the adversarial search (ledger 02, Sections 15–16):
   centered-walk record objects, not local-cylinder classes.
 - **Reflected membership** (data-supported): on observed primitive rows the
   reflected root satisfied $i_h \in E_{\rho_*}$ in every completed logged case
-  (current observed-root panel: 1285/1285, run still in progress).
+  (observed-root panel: 1285/1285).  Work-03 refines this membership target in
+  L2-R29–L2-R33.
 
-The two open theorem targets are therefore:
+At this point in the result sequence, the two theorem targets are:
 
 ```math
 \text{(existence)}\quad
@@ -1672,202 +1671,610 @@ established by search.
 
 ---
 
-## Commentary (2026-07-05)
+## L2-R29 — Endpoint-Root Existence and Suffix-Clearance Dictionary
 
-Program-level material is collected here, after the results sequence: the
-proof-chain sequencing (§C.1), the current theorem targets and the fate of the
-2026-07-04 targets T1–T5 (§C.2), numerical support (§C.3), and proof debts and
-planning (§C.4).  Nothing in this section is required by the derivations
-above; the results sequence is the document of record.
+Let $c=(c_0,\ldots,c_{m-1})$ be a cyclic binary skeleton with
+$k=\sum_i c_i$ and $\lambda_*=\rho_*-2$.  Define the lifted centered walk
 
-### C.1 Proof-Chain Sequencing
-
-The program has two legs joined at the reflected phase.
-
-**Leg A — reflected minimizer location** (prove
-$r_\Delta = q_h = p + \Chi_{\mathrm{rab}} - h$):
-
-```text
-L2-R17 switch-to-profile collapse                          [Proved]
-  -> minimum location for the positive-defect profile
-L2-R19 Valley Band y_q > 1                                 [Proved]
-  -> L2-R20 A->B transition reduction (10110 cylinder)     [Proved]
-L2-R21 non-circular reflected cut Chi_rab                  [Open]
-L2-R22 run-level recurrence phi_{i+1} = Gamma_i phi_i + H_i    [Proved]
-  -> L2-R23/R24 contraction-gap excursion G_t >= 0         [CG-1..3 Proved; CG-4/5 Open]
-L2-R25 centered-walk dictionary A_t > P == W(t) > W(m)     [Proved]
-L2-R26 AB Christoffel from Layer 1 support gaps            [Open, outlined]
-  -> L2-R27 binary run skeleton B^{2+c_i}A                 [Open, conditional]
-  -> L2-R28 endpoint-root membership i_h in E_rho*         [Open, data-supported]
+```math
+C_0=0,
+\qquad
+C_j=\sum_{a<j}c_a-\lambda_*j,
+\qquad
+C_{j+m}=C_j+D,
+\qquad
+D=k-\lambda_*m.
 ```
 
-**Leg B — closure at the reflected phase** (prove $\Psi_\Delta < 0$):
+If $D<0$, then $E_{\rho_*}\ne\emptyset$.  More precisely, because
+$\lambda_*$ is irrational, the prefix values $C_0,\ldots,C_{m-1}$ are
+distinct; the unique minimum prefix cut $i_0$ satisfies
 
-```text
-L2-R1/R2 obstruction ladder: Psi < 0 => Phi^Z < 0 => H_p empty    [Proved]
-L2-R6 three-term decomposition Psi_Delta = Psi_0 - C_Delta        [Proved]
-  (components: L2-R7 tropical sigma_Delta, L2-R9 transport cocycle)
-L2-R10/R11 repointed witness inequality at the reflected phase    [Proved]
-L2-R12/R13 two-arc factorization, transported source masses       [Proved]
-L2-R14/R15 good-sign regime as reflected interval balance         [Proved]
-closure: source-mass bound (T3) + drift control (T4) + small rows (T5)   [Open]
+```math
+C_{i_0+m}<C_{i_0+t}
+\qquad(0<t<m),
 ```
 
-Leg A supplies the phase at which Leg B's repointed machinery is applied.  If
-obligations O1–O5 (§C.2) close Leg A, then T3–T5 close Leg B and the
-positive-defect parent-anchor obstruction is complete.  The determinant-one
-baseline branch (A1/A2) is separate; see §C.4.
+so $i_0\in E_{\rho_*}$.
 
-### C.2 Theorem Targets
+For any cut $i$, define the cyclic suffix one-count
 
-**Fate of the 2026-07-04 targets T1–T5.**
+```math
+N_i(L)=\#1([i-L,i)_{\mathrm{cyc}})
+\qquad(1\le L<m),
+```
 
-- **T1 — Reflected Minimizer** ($r_\Delta = p + \kappa - h$ on the
-  same-cylinder positive-defect parent-anchor handoff class): **superseded**
-  as a monolithic target.  The operational $\kappa$ is circular (L2-R16,
-  Superseded by L2-R21), and the target is now the Leg A compression chain,
-  expressed as obligations O1–O5 below.
-- **T2 — Reflected Interval-Balance / Good-Sign** ($A_\Delta < B_h < 1$
-  beyond a finite small-row regime): **split**.  The closure-leg count window
-  (L2-R15) remains live for Leg B; its minimizer-leg descendant is multiplier
-  extremality, i.e. the centered-walk endpoint condition (L2-R25, obligation
-  O4).
-- **T3 — Exponential Transported Source-Mass Bound** (closure controlled by
-  the transported arc masses $M_I$, $N_{II}$ of L2-R13, not raw flip counts):
-  **live**, unchanged (Leg B).
-- **T4 — Transport-Spike / $\Pi$-Change Classification** (large
-  $T_{\mathrm{drift}}$ events tied to $\Pi$-change / segment-word-flip
-  events; explicit spike bound from the cocycle formula L2-R9): **live**,
-  unchanged.
-- **T5 — Small-Row / Finite-Exception Handling** (cases like $(4701,2965)$,
-  $h=32$ disappear by scale or are finitely auditable): **live**, extended by
-  the imprimitive tie classification (O6; cf. row $(485,305)$).
+and the suffix clearance
 
-**Leg A obligations, in intended proof order.**
+```math
+\mu(i)=
+\min_{1\le L<m}
+\bigl(\lambda_*L-N_i(L)\bigr).
+```
 
-1. **O1 — AB Christoffel formalization** (L2-R26): Layer 1 support-gap
-   mechanics $\Rightarrow$ AB block word is a balanced / Christoffel
-   necklace, in the rooted/run-level form Layer 2 needs.
-2. **O2 — Binary run-skeleton reduction** (L2-R27): $a_i = 1$,
-   $b_i = 2 + c_i$ in the window $11/7 < n/u_\Delta < 8/5$, with counts
-   $|c| = 2n-3u_\Delta$, $\#1(c) = 8u_\Delta-5n$.
-3. **O3 — Non-circular reflected cut** (L2-R21): define
-   $\Chi_{\mathrm{rab}}$ from parent-anchor / triangular-address
-   geometry and prove reflected eligibility (RAB-3/RAB-4).
-4. **O4 — Endpoint-root membership** (L2-R28): existence
-   $E_{\rho_*} \ne \emptyset$ for primitive near-critical Christoffel words,
-   and reflected membership $i_h \in E_{\rho_*}$; this yields multiplier
-   extremality CG-4.
-5. **O5 — Source dominance** (L2-R24, CG-5): $G_t \ge 0$ for
-   $0 < t < m$, via balanced-interval lower bounds on transported $A$-source,
-   or the normalized-tail maximum principle $X_t \le \phi_0$ (L2-R25).
-6. **O6 — Primitive strictness / tie classification**: $G_t > 0$ in
-   primitive rows; classify imprimitive interior ties ($G_t = 0$) by repeated
-   skeletons / periodic transported potentials (cf. row $(485,305)$).
+Then
 
-**Supersession map.**
+```math
+\boxed{
+i\in E_{\rho_*}
+\iff
+\mu(i)>0.
+}
+```
 
-- L2-R5 (old-minimizer witness bound) → L2-R6 (exact decomposition) and
-  L2-R11 (general witness form; R5 is the case $s_* = r_0$).
-- L2-R16 (reflected law, operational $\kappa$) → L2-R21 (non-circular
-  `Chi_rab` form).
-- L2-R18 (all-phase $\Lambda$-dominance proof route) → L2-R19–L2-R24 (valley /
-  run-skeleton compression); the identity is retained as the template for
-  L2-R23 and as a numerical cross-check.
-- Target T1 → obligations O1–O5; target T2 → L2-R15 count window (Leg B)
-  plus O4 multiplier extremality (Leg A).
+**Derivation** (ledger 03, Entries 1, 4, 7).  If $i_0$ minimizes the finite
+prefix walk, then for each $0<t<m$ the point $i_0+t$ reduces to some prefix
+index $r$.  If the lift does not wrap, then $C_{i_0+t}=C_r>C_{i_0}>C_{i_0}+D$;
+if it wraps, then $C_{i_0+t}=C_r+D>C_{i_0}+D$.  Thus
+$C_{i_0+m}<C_{i_0+t}$.  For the dictionary, set $L=m-t$.  The lifted
+difference is
 
-### C.3 Numerical Support
+```math
+C_{i+t}-C_{i+m}
+=
+C_{i-L}^{\mathrm{lift}}-C_i
+=
+\lambda_*L-N_i(L).
+```
 
-Sources: ledger 02 diagnostics (Sections 3, 4, 7, 10, 15–16) and
-`working_data/abc_layer2/abc_layer2_numerical_reporting_audit_20260705.md`.
-Panels use parents $84/53$ and $1054/665$ across rows $(149,93)$, $(485,305)$,
-$(1539,970)$, $(1997,1259)$, $(3929,2477)$, $(4701,2965)$, $(7205,4545)$ —
-over 455 sampled cells in total.
+Thus all endpoint-root inequalities are strict exactly when all suffix
+clearances are positive.
 
-- **Reflected minimizer law (2026-07-04 panels; evidence for the former
-  L2-R16 / T1)**: $r_\Delta = p + \kappa - h \pmod n$ holds on all 325 cells
-  of the $(84/53, 1054/665)$-parent h64 panel at rows $(149,93)$, $(485,305)$,
-  $(1997,1259)$, $(3929,2477)$, $(7205,4545)$, and on all 130 cells of the
-  extended $1054/665$-parent panel at rows $(1539,970)$, $(4701,2965)$.  The
-  relation holds at scales below universal closure, so it is structurally
-  prior to closure, not a consequence of it.
-- **Good-sign coverage and boundary case**: $A_\Delta < B_h < 1$ holds on
-  most but not all tested cells (115/130 on the extended panel; failures
-  concentrate in small rows).  The named **boundary cancellation case**
-  $(4701,2965)$, $h = 32$ has the reflected minimizer and good-sign cut, but
-  closure fails due to large transport-drift cancellation correlated with a
-  $\Pi$-change event (feeds T4/T5).
-- **Widened reflected-phase audit** ($(1997,1259)$, $h = 0..8$, competitor
-  phases $0..255$): $r_\Delta = s_h$ 9/9; unique $S$-argmax 9/9; good-sign
-  9/9; reflected witness inequality 9/9; switch/profile identity (L2-R17) and
-  interval-cocycle sign identity (L2-R18) both 2304/2304.
-- **Full-competitor reflected audit** ($(3929,2477)$ and $(7205,4545)$,
-  $h = 0..32$): 66/66 reflected equalities $r_\Delta = s_h$, 66/66 reflected
-  $S$-argmax, 66/66 good-sign, 66/66 reflected witness inequalities;
-  competitor sign check and switch/profile identity 367422/367422.  The
-  unique-argmax strengthening holds only 33/66, so uniqueness is not claimed.
-- **Valley-transition panel** ($(1997,1259)$, $(3929,2477)$, $(7205,4545)$,
-  $h = 0..8$, 27 samples): reflected phase is an `A -> B` valley 27/27; local
-  bits $10110$ at $s_h$ 27/27; all valley values $y_q > 1$ 27/27; every
-  global valley argmin at an `A -> B` transition 27/27; minimum valley values
-  far above 1 ($\approx 285.5$, $282.9$, $1172.1$).
-- **Contraction-gap mixed panel** ($(149,93)$, $(485,305)$, $(1539,970)$,
-  $(4701,2965)$): positive minimum gap 9/9 on the three primitive-type rows
-  (min gaps $\approx 0.236$, $0.204$, $0.117$); the imprimitive row
-  $(485,305)$ ($\gcd = 5$) shows exact interior ties $G_t = 0$ at period-5
-  offsets, never negative; run-cocycle $\Lambda$ sign match 495/495.
-- **Adversarial endpoint-root search**: no counterexample to endpoint-root
-  existence; all 3574 primitive near-critical Christoffel words (band
-  $2.40 \le N_B/N_A < \rho_*$, `max_total = 1800`) have $E_{\rho_*} \ne
-  \emptyset$; successful roots sparse (`177901/1253074`); no word has all
-  roots successful; no finite local-cylinder success criterion exists.
-- **Observed-root membership panel** ($h \le 256$): 1285/1285 reflected roots
-  in $E_{\rho_*}$, with 1285/1285 exact agreement with the global
-  centered-walk record condition; the detached run is still in progress.
-- **Queue census through $n < 10^{23}$**: the strict Layer 0 survivor-band
-  plus Layer 1.5 handoff queue contains 58 rows, all determinant-one
-  baselines; the broader handoff queue has 100 rows (97 determinant-one, 3
-  positive-defect shifted wide-window rows).  Dense full scans of the 3
-  shifted rows ($(22619,14270)$, $(23673,14935)$, $(24727,15600)$) found
+**Status**: Proved.  This supersedes the existence half of L2-R28; the hard
+part of L2-R28 is reflected membership, not existence.
+
+---
+
+## L2-R30 — Finite Critical-Window Maximin Criterion
+
+Let $(L_*,p_*)$ be an active critical pair.  Suppose:
+
+```math
+N_i(L_*)\ge p_*
+\qquad\text{for every cut }i,
+```
+
+```math
+N_{i_h}(L_*)=p_*,
+```
+
+and, for every $1\le L<m$,
+
+```math
+N_{i_h}(L)
+\le
+p_*+\lambda_*(L-L_*).
+```
+
+Then
+
+```math
+\boxed{
+\mu(i_h)=\max_i\mu(i)=\lambda_*L_*-p_*.
+}
+```
+
+In particular, if $\lambda_*L_*-p_*>0$, then $i_h\in E_{\rho_*}$.
+
+**Derivation** (ledger 03, Entry 7).  The universal lower count gives, for
+every cut $i$,
+
+```math
+\mu(i)
+\le
+\lambda_*L_*-N_i(L_*)
+\le
+\lambda_*L_*-p_*.
+```
+
+The affine barrier at the reflected cut gives
+
+```math
+\lambda_*L-N_{i_h}(L)
+\ge
+\lambda_*L-\bigl(p_*+\lambda_*(L-L_*)\bigr)
+=
+\lambda_*L_*-p_*
+```
+
+for all $L$.  Equality at $L=L_*$ follows from
+$N_{i_h}(L_*)=p_*$.  Hence the reflected cut attains the universal maximin
+clearance.  L2-R29 then gives endpoint-root membership when the common
+clearance is positive.
+
+**Status**: Proved as a conditional maximin criterion.  The subsequent results
+identify when the three hypotheses hold for the Layer 2 skeletons.
+
+---
+
+## L2-R31 — Active Lower-Approximant Pair
+
+Let
+
+```math
+\alpha=\frac{k}{m}<\lambda_*,
+\qquad
+f(L)=\lambda_*L-\lfloor\alpha L\rfloor
+\qquad(1\le L<m).
+```
+
+Define the active finite-range pair by
+
+```math
+L_*\in\operatorname*{argmin}_{1\le L<m} f(L),
+\qquad
+p_*=\lfloor\alpha L_*\rfloor,
+\qquad
+\delta_*:=f(L_*)=\lambda_*L_*-p_*.
+```
+
+Then $\delta_*=\min_{1\le L<m}f(L)$ by definition, and
+$\delta_*>0$ because $\lfloor\alpha L\rfloor/L\le\alpha<\lambda_*$.  When
+$(L_*,p_*)$ lies on the lower-record sequence of $\lambda_*$ and the next
+lower record is either outside the finite range or has slope $>\alpha$, this
+finite-range active pair is exactly the last admissible lower-record
+approximant to $\lambda_*$.
+
+For a balanced / Christoffel skeleton of slope $\alpha$, every cyclic interval
+of length $L$ has one-count in
+
+```math
+\{\lfloor\alpha L\rfloor,\lceil\alpha L\rceil\}.
+```
+
+Therefore
+
+```math
+N_i(L_*)\ge \lfloor\alpha L_*\rfloor=p_*
+\qquad\text{for every cut }i.
+```
+
+This proves the first hypothesis of L2-R30 once the row's active pair is
+identified with the finite-range lower-approximant pair.
+
+**Derivation** (ledger 03, Entries 8, 9, 14).  The function
+$f(L)=\lambda_*L-\lfloor\alpha L\rfloor$ measures the vertical gap from the
+lattice point forced below the row-slope line to the line of slope
+$\lambda_*$.  Minimizing $f$ therefore chooses the closest admissible lower
+lattice point.  The lower records of $\lambda_*$ are exactly the lattice
+points whose gaps improve all earlier lower candidates; restricting to
+$p/L\le\alpha$ and $L<m$ gives the stated last-admissible lower-record rule.
+Balancedness gives the interval-count lower bound.
+
+**Status**: Proved as finite-range arithmetic once $L_*$ is defined by
+the minimization.  The identification of the row-reported active pair with
+this lower-record pair is data-supported on the work-03 panels.
+
+---
+
+## L2-R32 — Dangerous-Set Saturation from the Modular Farey Neighbor
+
+Let
+
+```math
+\alpha=\frac{k}{m}<\lambda_*,
+\qquad
+\varepsilon=\lambda_*-\alpha>0,
+\qquad
+\gcd(k,m)=1,
+```
+
+and define
+
+```math
+f(L)=\lambda_*L-\lfloor\alpha L\rfloor
+=
+\varepsilon L+\left\{\frac{kL}{m}\right\}.
+```
+
+Let
+
+```math
+K\equiv -k^{-1}\pmod m,
+\qquad 1\le K<m,
+\qquad
+Q=\left\lceil K\alpha\right\rceil=\frac{kK+1}{m}.
+```
+
+Then $mQ-kK=1$, so $k/m$ and $Q/K$ are Farey neighbors.  If the row satisfies
+the modular upper-neighbor bound
+
+```math
+\boxed{
+\frac{k}{m}<\lambda_*<\frac QK,
+}
+```
+
+equivalently
+
+```math
+(\lambda_*-\alpha)mK<1,
+```
+
+then
+
+```math
+\max_{1\le L<m}f(L)=f(K)
+```
+
+and
+
+```math
+f(K)<1+\delta_*.
+```
+
+Consequently
+
+```math
+0\le f(L)-\delta_*<1
+\qquad(1\le L<m),
+```
+
+so
+
+```math
+\boxed{
+\lfloor\lambda_*L-\delta_*\rfloor
+=
+\lfloor\alpha L\rfloor
+\qquad(1\le L<m).
+}
+```
+
+Equivalently, the dangerous set saturates:
+
+```math
+\mathcal D=\{1,2,\ldots,m-1\}.
+```
+
+**Derivation** (ledger 03, Entries 17–23, 28).  For $L\le K$,
+$f(L)\le f(K)$ is immediate because $K$ has the maximal residue
+$\{kK/m\}=(m-1)/m$.  For $L=K+t$, $1\le t<m-K$, the inequality
+$f(K+t)\le f(K)$ is equivalent to
+
+```math
+\lambda_*t<\lceil\alpha t\rceil.
+```
+
+If $\lambda_*<Q/K$, then $\lambda_*$ lies inside the Farey interval
+$(k/m,Q/K)$ with determinant one.  Every rational strictly between these
+neighbors has denominator at least $m+K$.  Since $t<m-K<m+K$, no rational
+$\lceil\alpha t\rceil/t$ can lie in $(\alpha,\lambda_*)$, so the displayed
+inequality holds and $K$ maximizes $f$.
+
+Moreover,
+
+```math
+f(K)
+=
+(\lambda_*-\alpha)K+\frac{m-1}{m}.
+```
+
+The same upper-neighbor bound gives
+$(\lambda_*-\alpha)K<1/m$, and $\delta_*>0$, hence
+$f(K)<1+\delta_*$.  Together with L2-R31's
+$\delta_*=\min f$, this gives the width inequality and the floor identity.
+
+**Status**: Proved as Lemma N in the Layer 2 proof sequence, extracted from
+work-03 Entry 28/addendum.  The row upper-approximant exclusion is stated in
+the $Q_+$ form there, and the Farey / dangerous-set consequences are derived
+formally here and in L2-P21.  Numerically:
+Farey upper-neighbor bound `75/75`, `epsilon*m*K < 1` `75/75`,
+`K` max-$f$ `75/75`, and dangerous-set saturation `75/75`.
+
+---
+
+## L2-R33 — Singleton Barrier Orbit and Parent-Anchor Top-Cut Reduction
+
+Use the lower mechanical convention
+
+```math
+c_j(\beta)=
+\lfloor(j+1)\alpha+\beta\rfloor
+-
+\lfloor j\alpha+\beta\rfloor,
+```
+
+and write the finite cut orbit as
+
+```math
+q(i)\equiv q_0+ki\pmod m,
+\qquad
+\beta_i=\frac{q(i)}{m}.
+```
+
+The convention bridge from earlier Layer 2 results is:
+
+- L2-R21 supplies the reflected AB phase
+
+  ```math
+  q_h\equiv p+\Chi_{\mathrm{rab}}-h\pmod n,
+  \qquad p=parent\_P+2.
+  ```
+
+- L2-R22/L2-R27 index the `A -> B` transition phases by run-skeleton index
+  $i$; if `phase_to_index` is this transition-phase map, then
+
+  ```math
+  i_h=phase\_to\_index[q_h].
+  ```
+
+- The mechanical coordinate $q(i)$ is the lower-mechanical intercept cell of
+  that same shifted skeleton.  The offset $q_0=q(0)$ is read from cut `0`;
+  it is not defined from the reflected cut.
+
+For a dangerous suffix length $L$, the affine-barrier failure arc is
+
+```math
+[0,\{L\alpha\}).
+```
+
+If L2-R32 gives $\mathcal D=\{1,\ldots,m-1\}$, then
+
+```math
+\bigcup_{L\in\mathcal D}[0,\{L\alpha\})
+=
+[0,(m-1)/m),
+```
+
+because multiplication by $k$ permutes the nonzero residues modulo $m$.
+Thus the allowed orbit point is unique:
+
+```math
+\beta_i=\frac{m-1}{m}.
+```
+
+The reflected parent-anchor cut is therefore the unique affine-barrier cut
+exactly when the parent-anchor phase convention gives
+
+```math
+\boxed{
+q_0+k\,i_h\equiv -1\pmod m.
+}
+```
+
+Equivalently, after substituting the reflected AB phase and the
+transition-skeleton projection, the remaining Layer 2 convention identity is
+
+```math
+q_0+
+k\,phase\_to\_index[
+(parent\_P+2+\Chi_{\mathrm{rab}}-h)\bmod n
+]
+\equiv -1\pmod m.
+```
+
+When this identity holds, L2-R32 and the rational-rotation singleton imply the
+reflected cut satisfies the affine barrier of L2-R30.  Hence $i_h$ is maximin,
+$\mu(i_h)>0$, and $i_h\in E_{\rho_*}$.
+
+**Derivation** (ledger 03, Entries 14–16, 24–28).  The barrier inequality at
+length $L$ is equivalent to excluding the translated interval
+$[0,\{L\alpha\})$.  Under dangerous-set saturation these anchored intervals
+have maximal endpoint $(m-1)/m$, leaving only the top orbit point.  The
+convention bridge above projects the reflected parent-anchor AB phase to a
+run-skeleton index and then to the lower-mechanical orbit coordinate.  The
+displayed congruence is exactly the assertion that this projected cut has top
+mechanical coordinate.
+
+**Status**: Proved as Lemma P in the Layer 2 proof sequence, extracted from
+work-03 Entry 28/addendum.  B1 rational-rotation singleton is proved from
+L2-R32, and Lemma P identifies the reflected parent-anchor cut with the unique
+top mechanical orbit point, closing B2.  Numerical support: cut-level
+q-convention audit `69/69`; row-level final-debt panels `75/75`.
+
+---
+
+## Commentary (2026-07-06)
+
+Program-level material is collected here, after the results sequence.  The
+results above are the document of record; this section records the current
+closure-reduction picture, the numerical evidence behind it, and the remaining
+proof debts.  The full Layer 2 sequence is not closed: R29–R33 close the
+formal endpoint-root bridge only after the row upper-neighbor and
+parent-anchor top-cut inputs are proved.
+
+### C.1 Current Closure Sequence
+
+The work-03 endpoint-root push changes the status of the old L2-R28 target.
+Endpoint-root **existence** is no longer a Christoffel-specific open problem:
+L2-R29 proves it for every negative-drift binary skeleton.  The remaining
+membership problem is now a concrete arithmetic/convention chain:
+
+```text
+L2-R26:
+  AB Christoffel / balanced word from Layer 1 support gaps
+
+L2-R27:
+  binary run skeleton B^{2+c_i}A with slope alpha=k/m
+
+L2-R29:
+  endpoint roots = positive suffix-clearance cuts; existence proved
+
+L2-R30:
+  affine-barrier cut => maximin suffix-clearance cut => endpoint root
+
+L2-R31:
+  active pair (L_*,p_*) gives delta_* = min_L(lambda_* L - floor(alpha L))
+
+L2-R32:
+  if alpha < lambda_* < Q/K, with K=-k^{-1} mod m and Q=(kK+1)/m,
+  then every nonzero length is dangerous
+
+L2-R33:
+  all dangerous lengths leave the unique top mechanical orbit point;
+  parent-anchor top-cut congruence q0+k i_h == -1 mod m identifies i_h
+```
+
+Thus the reflected endpoint-root closure is reduced to two named proved
+lemmas:
+
+1. **Row upper-neighbor inequality**:
+
+   ```math
+   \lambda_*<\frac QK,
+   \qquad
+   K\equiv -k^{-1}\pmod m,
+   \qquad
+   Q=\frac{kK+1}{m}.
+   ```
+
+2. **Parent-anchor top-cut identity**:
+
+   ```math
+   q_0+k\,phase\_to\_index[
+   (parent\_P+2+\Chi_{\mathrm{rab}}-h)\bmod n
+   ]
+   \equiv -1\pmod m.
+   ```
+
+Everything between those two lemmas and endpoint-root membership is now
+formal: Farey denominator exclusion gives dangerous-set saturation; rational
+rotation gives a singleton top orbit point; the top-cut identity puts the
+reflected parent-anchor cut at that point; L2-R30 gives maximin suffix
+clearance; L2-R29 gives endpoint-root membership.
+
+The older Leg B closure for $\Psi_\Delta<0$ remains separate: L2-R1/R2,
+L2-R6–R15, and the transported source-mass / drift-spike estimates still
+handle the obstruction value once the reflected phase is supplied.
+
+### C.2 Numerical Support for the Closure
+
+The most relevant numerical evidence is now the work-03 closure-reduction
+suite.  The
+raw outputs and run logs are recorded under `working_data/abc_layer2/`, with
+the run manifest in
+`working_data/abc_layer2/abc_layer2_section5_overnight_runs_20260705.md`.
+
+- **Orbit-intersection panels**: the h0 intermediate panel and moving-h block
+  representatives show unique affine-barrier avoiding cut equals $i_h$ in
+  75/75 row/sample cases.  The dangerous set is saturated in every tested
+  case: $\mathcal D=\{1,\ldots,m-1\}$.
+
+- **B0 width / Farey diagnostics**:
+  `l2r28_b0_width_farey_orbit_panels_20260706_rows.csv` gives 75/75 for
+  active pair is $\min f$, B0 width, $\mathcal D$ count `m-1`, modular inverse
+  $K$ is a max-$f$ length, upper-neighbor bound
+  $\lambda_*<Q/K$, and the equivalent sharp condition
+  $(\lambda_*-\alpha)mK<1$.
+
+- **Neighbor-slope / final-debt diagnostics**:
+  `l2r28_neighbor_slope_orbit_panels_20260706_rows.csv` gives 75/75 for
+  $L_{\max}=K$, the post-$K$ slope bound, the combined neighbor-slope bound,
+  and the Farey upper-neighbor bound; the active-clearance slope passes on
+  all 18 non-automatic cases.  `l2r28_final_debt_orbit_panels_20260706_rows.csv`
+  gives $L_{\min}=L_*$, $L_{\max}=K$, B0.3, $q(i_h)=m-1$, and top cut equals
+  $i_h$ on 75/75 samples.
+
+- **Cut-level q-convention audit**:
+  `l2r28_q_convention_audit_orbit_panels_20260706_rows.csv` computes $q_0$
+  from cut `0`, not from the reflected cut.  On 69 deduplicated cut-level
+  samples it verifies $q(i+1)=q(i)+k$, $q_0+ki_h\equiv -1\pmod m$,
+  $q(i_h)=m-1$, top cut equals $i_h$, and avoiding cut equals top cut.
+  This is the key non-tautological support for L2-R33.
+
+- **Prior reflected-phase evidence**: the 2026-07-04 panels still support the
+  upstream reflected phase convention.  The reflected minimizer law holds on
+  325/325 cells in the h64 parent panel and 130/130 cells in the extended
+  parent panel; widened/full-competitor audits give reflected equality,
+  reflected $S$-argmax, good-sign, and witness inequalities on the logged
+  panels.  These data now serve as provenance for the `Chi_rab` /
+  parent-anchor phase used in L2-R33.
+
+- **Older adversarial endpoint-root search**: the search found no
+  counterexample to existence, all 3574 primitive near-critical Christoffel
+  words in the tight band had $E_{\rho_*}\ne\emptyset$, and successful roots
+  were sparse with no finite local-cylinder criterion.  L2-R29 explains the
+  existence result; L2-R30–R33 explain why the reflected root is the
+  top-mechanical affine-barrier root rather than a local cylinder class.
+
+- **Queue census through $n<10^{23}$**: the strict Layer 0 survivor-band plus
+  Layer 1 handoff queue contains 58 rows, all determinant-one baselines; the
+  broader handoff queue has 100 rows (97 determinant-one, 3 positive-defect
+  shifted wide-window rows).  Dense full scans of the 3 shifted rows
+  ($(22619,14270)$, $(23673,14935)$, $(24727,15600)$) found
   `survive_count = 0` over all $h$, with center/cap closure margin minima at
   least 220.
 
-### C.4 Debts and Planning
+### C.3 Current Formalization Checklist
 
-**Proof debts.**
+The old monolithic “prove L2-R28 endpoint-root membership” debt should no
+longer be used.  Work-03 reduced it to named lemmas and convention statements,
+and the Layer 2 proof sequence now extracts those lemmas.  Remaining work here
+is integration with the non-endpoint-root Layer 2 branches, not discovery.
 
-- **RAB stack** (L2-R21): define $\Chi_{\mathrm{rab}}$ from
-  parent-anchor / triangular-address geometry (RAB-2), prove the reflected
-  local cylinder (RAB-3), and prove the minimizer identity (RAB-5).
-- **CG-4 / CG-5** (L2-R24): multiplier extremality $A_t > P$ as a standalone
-  lemma (only its necessity is proved), and source dominance $G_t \ge 0$;
-  primitive strictness on top (O6).
-- **L2-R26**: formalize the first-return implication and the coding agreement
-  between the abstract upper-mechanical $b_{\mathrm{AB}}$ and the Layer 1
-  support-gap coding (endpoint conventions, isolated-gap hypothesis).
-- **L2-R27**: conditional on L2-R26; the window inequalities and counts are
-  proved arithmetic.
-- **L2-R28**: endpoint-root existence for primitive near-critical Christoffel
-  words, and reflected membership $i_h \in E_{\rho_*}$.
-- **T4 spike bound**: the cocycle formula (L2-R9) has not yet produced an
-  explicit local bound on drift-spike magnitude.
-- **Determinant-one baseline (A1/A2)**: A1 is primarily Layer 1 / 1.5 algebra
-  (Layer 1 R5, R6); A2 (channel opening $\Psi_0 \le 0$) is the first
-  genuinely Layer 2 inequality for the determinant-one branch.
-**Planning notes.**
+1. **L2-R26 / L2-R27 structural handoff**: Layer 1 proves the support-gap
+   rotation coding needed for this handoff, and the Layer 2 proof sequence
+   packages it as the rooted AB Christoffel handoff.  L2-R27 supplies the
+   count/window arithmetic for the binary skeleton $B^{2+c_i}A$.
 
-- **Proof template**: the rho-local-ladder program (centered walk, mechanical
-  endpoint, primitive strictness, zero-return rigidity) is the intended
-  template (ledger 02, §13).  The imported lesson: purely local charging of
-  intervals fails — the proof should be a global cyclic excursion /
-  record-cut argument, with equality forcing mechanical repetition.
-- **Search posture**: computational work should stay adversarial (attempt to
-  falsify the weakest open bridge, currently endpoint-root membership
-  L2-R28), not confirmatory.
-- **Nonprimitivity**: set aside until primitive strictness is proved;
-  imprimitive rows produce exact periodic ties, not failures (row
-  $(485,305)$, $\gcd = 5$).
-- **Sync**: keep this file, the safeguard note (§§5.6–5.9), and the ledgers
-  aligned; this file is the document of record for statements and
-  derivations, the ledgers for their discovery context.
+2. **L2-R31 / L2-R32 / Lemma N**: L2-R31 is closed as a finite-range
+   minimization statement.  L2-R32 is the formal consequence of Lemma N:
+   the row upper-approximant exclusion gives B0.2/B0.3 and dangerous-set
+   saturation.
+
+3. **L2-R33 / Lemma P**: L2-R33 is the formal consequence of Lemma P.  The
+   parent-anchor convention theorem is
+
+   ```math
+   q_0+ki_h\equiv -1\pmod m.
+   ```
+
+   Therefore the reflected cut is the unique top mechanical orbit point.  In
+   previous-language terms, `Chi_rab` is inherited from L2-R21,
+   `phase_to_index` is the L2-R22/L2-R27 projection from AB phase to
+   run-skeleton index, and $q_0$ is the lower-mechanical coordinate of cut
+   `0` for the same shifted skeleton.
+
+4. **CG-5 source dominance / primitive strictness**: source dominance
+   $G_t\ge0$ is closed in **IAP-L2-FP** by the backward-product argument.
+   The remaining contraction-gap refinement is primitive strictness /
+   imprimitive tie classification in L2-R24.
+
+5. **Leg B transport closure**: T3/T4/T5 remain live for the closure value
+   $\Psi_\Delta<0$: transported source-mass bound, drift-spike /
+   $\Pi$-change classification, and finite small-row handling.  The
+   exact-contact reverse-cross sub-branch of the boundary-orientation problem
+   is closed by **IAP-L2-D2CB-FP**: terminal selected-rank contacts lie in the
+   terminal AB block $[L-4,L-1]$ and are not strict reverse cross-arc
+   obstructions.
+
+6. **Determinant-one baseline branch**: A1 is primarily Layer 1
+   algebra; A2, the channel-opening inequality $\Psi_0\le0$, is the first
+   genuinely Layer 2 inequality for the determinant-one branch.
+
+### C.4 Supersession and Planning Notes
+
+- L2-R28 existence target is superseded by L2-R29.
+- L2-R28 reflected-membership target is superseded by the concrete
+  L2-R30–L2-R33 chain.
+- L2-R16 remains superseded by L2-R21 because the operational $\kappa$ was
+  circular; the proof-facing object is $\Chi_{\mathrm{rab}}$.
+- L2-R18's all-phase $\Lambda$-dominance route remains superseded by the
+  valley / run-skeleton compression L2-R19–L2-R24.
+- Search should now be adversarial against the two sharp inputs:
+  $\lambda_*<Q/K$ and $q_0+ki_h\equiv -1\pmod m$, not against generic
+  endpoint-root existence.
+- Keep this file, the safeguard note, and work-03 synchronized: this file is
+  the compact result sequence; the ledgers retain discovery context and raw
+  compute requests.

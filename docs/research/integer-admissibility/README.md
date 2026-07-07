@@ -24,7 +24,7 @@ layer structure, mixed invariants, and current open targets.
 **Current result stack**:
 
 - `abc-layer0-results.md` — Layer 0 off-critical / cold-row exclusion.
-- `abc-layer1-results.md` — Layer 1 / 1.5 Beatty-Sturmian algebra and parent-ray handoff.
+- `abc-layer1-results.md` — Layer 1 Beatty-Sturmian algebra and parent-ray handoff.
 - `abc-layer2-results.md` — Layer 2 parent-anchor / clearance / word-perturbation results.
 
 **Longer program framing**: `integer-admissability-program-directions.md` —
@@ -47,11 +47,19 @@ historical v4 branch status; useful for provenance, not the main live entry doc.
 | File | Contents |
 |---|---|
 | `abc-layer0-results.md` | Main Layer 0 result summary: off-critical/cold-row exclusion is supplied by the canonical cycle-bound proof; records the survivor-band handoff used by later ABC layers |
-| `abc-layer1-results.md` | Main Layer 1 / 1.5 result summary: Beatty/Sturmian gap-word, determinant, survivor-band, and parent-ray handoff results |
+| `abc-layer0-proof-sequence.md` | Formal Layer 0 proof sequence: Direct AB Envelope + Barina threshold -> survivor-strip handoff |
+| `abc-layer0-formal-proof.md` | Expanded Layer 0 formal proof draft with numbered derivation steps |
+| `abc-layer1-results.md` | Main Layer 1 result summary: Beatty/Sturmian gap-word, determinant, survivor-band, and parent-ray handoff results |
+| `abc-layer1-proof-sequence.md` | Formal Layer 1 proof sequence from support-gap rotation coding to the parent-anchor handoff object |
+| `abc-layer1-formal-proof.md` | Expanded Layer 1 formal proof draft with numbered derivations and explicit imported facts |
 | `abc-layer2-results.md` | Main Layer 2 result summary: parent-anchor clearance, Green-response, transport cocycle, and positive-defect obstruction identities |
+| `abc-layer2-proof-sequence.md` | Formal Layer 2 proof sequence: parent-anchor obstruction ladder, reflected endpoint-root reduction, and extracted Lemma N/P closure |
+| `abc-layer2-formal-proof.md` | Expanded standalone Layer 2 formal proof draft with numbered derivations |
+| `abc-layer2-open-debt-framer.md` | Theory-agent framer for remaining Layer 2 discovery debts: CG-5, Leg B transport/drift closure, and determinant-one baseline opening |
+| `abc-layer2-theory-ledger-v2.md` | Clean active theory ledger: stable debt register followed by numbered theory-agent entries tagged by debt |
 | `ab-layer0-work.md` | Layer 0 interpretation note: off-critical row exclusion is supplied by the canonical cycle-bound proof; this file records the Layer 0 framing, survivor-band handoff, and notation alignment |
 | `abc-program-directions.md` | ABC program synthesis: Archimedean–Beatty–Carry; core objects, layer structure, theorem targets, selector lift gap, forced corridor, Lemma F model, interface contract |
-| `abc-layer1-work.md` | Layer 1 / 1.5 source ledger for the algebra promoted into `abc-layer1-results.md` |
+| `abc-layer1-work.md` | Layer 1 source ledger for the algebra promoted into `abc-layer1-results.md` |
 | `abc-layer2-work.md` | Layer 2 source ledger and append-only repair/addendum behind `abc-layer2-results.md` |
 
 ---
