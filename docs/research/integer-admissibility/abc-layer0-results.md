@@ -102,7 +102,7 @@ Direct AB Envelope
 The remaining theorem-facing ABC work therefore starts inside the survivor
 band, not on generic rows.
 
-For the current program, Layer 0 hands the problem to Layer 1 / 1.5 and Layer 2
+For the current program, Layer 0 hands the problem to Layer 1 and Layer 2
 in the form
 
 ```math

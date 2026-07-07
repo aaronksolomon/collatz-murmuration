@@ -1,9 +1,9 @@
-# ABC Layer 1 (and 1.5) — Main Results
+# ABC Layer 1 — Main Results
 
 Date: 2026-07-02  
 Source ledger: [`abc-layer1-work.md`](./abc-layer1-work.md)
 
-This document collects the theorem-grade algebraic results from the Layer 1 / 1.5
+This document collects the theorem-grade algebraic results from the Layer 1
 push (sessions 2026-07-01 to 2026-07-02).  Only algebraically established results
 are included — data-only observations, stepping-stone probes, and heuristic
 working notes remain in the ledger.
@@ -381,7 +381,7 @@ cells in the negative-selector branch, the cleared endpoint inequalities force
 $p = q_j+1$ (or place $p$ in a bounded finite list of support-adjacent
 translates), giving $\delta = Jn-Pu$ with $(J, P) = (j-1, p-2)$.
 
-**Status**: Open, but now clearly Layer 2-dependent.  The Layer 1.5 ledger
+**Status**: Open, but now clearly Layer 2-dependent.  The Layer 1 ledger
 reframes the missing input as part of the parent-anchor endpoint interface:
 endpoint dominance, determinant-depth localization, and support adjacency are
 the remaining tasks.  Once that Layer 2 input is proved, active-context
@@ -389,9 +389,9 @@ finiteness follows from R3–R4.
 
 ---
 
-## Layer 1.5 To Layer 2 Handoff Object
+## Layer 1 To Layer 2 Handoff Object
 
-The handoff from Layer 1.5 to Layer 2 is the following precise structure:
+The handoff from Layer 1 to Layer 2 is the following precise structure:
 
 ```text
 Parent-anchor endpoint interface:
