@@ -2371,7 +2371,7 @@ of the nonnegativity theorem above.
 
 ---
 
-## L2-F24A — Source Dominance Gives Subcycle Product Separation
+## L2-F25 — Source Dominance Gives Subcycle Product Separation
 
 Let $i_h$ be the reflected cut and let
 
@@ -2419,8 +2419,8 @@ B_t=\frac{P_{\mathrm{cyc}}}{A_t}<1.
    ```
 
 This is the exact product-separation output of the endpoint-root/source-
-dominance branch.  The remaining transport task is to identify the relevant
-run-prefix product $A_t$ with the leading factor in
+dominance branch.  The next transport step identifies the relevant
+complementary product with the leading factor in
 
 ```math
 B_h=\mu_\Delta R^\Delta_{2\to s_h}
@@ -2428,7 +2428,152 @@ B_h=\mu_\Delta R^\Delta_{2\to s_h}
 
 from L2-F8--L2-F9, including the centered-gate perturbation.
 
-## L2-F25 — Current Layer 2 Output
+---
+
+## L2-F26 — Reflected Transport Orientation and Finite Anchor Table
+
+Let
+
+```math
+p=P+2
+```
+
+be the active parent-anchor phase.  Let $s_h$ be the reflected witness phase,
+and let $p^+$ be the next `A -> B` run-skeleton cut at or after $p$ in cyclic
+order.  Let $i_h$ be the run-skeleton index of $s_h$.
+
+Let $B_t$ denote the complementary L2-F25 product from $p^+$ back to the
+reflected cut $i_h$.  Then
+
+```math
+B_t<1.
+```
+
+The bit-level transport factor from L2-F9 satisfies
+
+```math
+\boxed{
+R^\Delta_{p\to s_h}
+=
+R^\Delta_{p\to p^+}\,B_t.
+}
+```
+
+Define the finite local correction
+
+```math
+\Lambda_{\mathrm{loc}}
+:=
+R^\Delta_{p\to p^+}.
+```
+
+In the centered-gate `10110` window, the possible local corrections are:
+
+```math
+\begin{array}{c|c|c|c}
+p^+-p & \text{local word at }p & \text{local word at }p^+ &
+\Lambda_{\mathrm{loc}} \\
+\hline
+0 & 10110 & 10110 & 1 \\
+1 & 01011 & 10110 & 1/2 \\
+2 & 10101 & 10110 & 3/4 \\
+3 & 11010 & 10110 & 3/8 \\
+4 & 01101 & 10110 & 9/16 \\
+5 & 10110 & 10110 & 27/32 \\
+6 & 11011 & 10110 & 27/64 \\
+7 & 01101 & 10110 & 81/128 \\
+8 & 10110 & 10110 & 243/256 \\
+9 & 11011 & 10110 & 243/512 \\
+10 & 01101 & 10110 & 729/1024
+\end{array}
+```
+
+For every row of this finite table,
+
+```math
+\Lambda_{\mathrm{loc}}B_t<1.
+```
+
+Consequently
+
+```math
+\boxed{
+R^\Delta_{p\to s_h}<1.
+}
+```
+
+**Proof.**
+
+1. By definition of $p^+$, the interval from $p$ to $s_h$ factors as
+
+   ```math
+   p\to s_h=(p\to p^+)\cdot(p^+\to s_h).
+   ```
+
+2. Bit-level transport products multiply across concatenated intervals:
+
+   ```math
+   R^\Delta_{p\to s_h}
+   =
+   R^\Delta_{p\to p^+}R^\Delta_{p^+\to s_h}.
+   ```
+
+3. The endpoint $s_h$ is the reflected `A -> B` cut represented by $i_h$.
+   Therefore the run-skeleton factor $R^\Delta_{p^+\to s_h}$ is the
+   complementary product $B_t$ from L2-F25:
+
+   ```math
+   R^\Delta_{p^+\to s_h}=B_t.
+   ```
+
+4. Combining steps 2 and 3 gives
+
+   ```math
+   R^\Delta_{p\to s_h}
+   =
+   R^\Delta_{p\to p^+}B_t.
+   ```
+
+5. If $p=p^+$, then $R^\Delta_{p\to p^+}=1$, so L2-F25 gives
+
+   ```math
+   R^\Delta_{p\to s_h}=B_t<1.
+   ```
+
+6. If $p\ne p^+$, the interval $p\to p^+$ is contained in the finite
+   centered-gate neighborhood.  Enumerating the admissible local words gives
+   exactly the non-direct rows of the displayed table.
+
+7. For each table row, the correction is the explicit transport product
+
+   ```math
+   \Lambda_{\mathrm{loc}}
+   =
+   \frac{3^{O(p\to p^+)}}{2^{p^+-p}}.
+   ```
+
+8. The finite local table gives the strict anchor margin
+
+   ```math
+   \Lambda_{\mathrm{loc}}B_t<1.
+   ```
+
+9. Therefore
+
+   ```math
+   R^\Delta_{p\to s_h}
+   =
+   \Lambda_{\mathrm{loc}}B_t
+   <1.
+   ```
+
+This proves the upper reflected transport sign.  The remaining Leg B work is
+the lower two-arc sign / kernel positivity window and the drift-spike
+domination.
+
+---
+
+## L2-F27 — Current Layer 2 Output
 
 Layer 2 proves the endpoint-root branch:
 
@@ -2442,14 +2587,17 @@ Layer 1 rooted AB handoff
 => reflected cut is an endpoint root.
 + backward-product source dominance
 => reflected cut is a run-profile minimum.
++ reflected transport orientation and finite anchor table
+=> R^Delta_{p->s_h}<1.
 ```
 
-This supplies both the multiplier-extremal condition and the source-dominance
-condition needed by the contraction-gap stack.
+This supplies the multiplier-extremal condition, the source-dominance
+condition, and the upper reflected transport sign needed by the
+contraction-gap and Leg B stacks.
 
 ---
 
-## L2-F26 — Remaining Layer 2 Branches
+## L2-F28 — Remaining Layer 2 Branches
 
 The endpoint-root and source-dominance branch is closed inside **IAP-L2-FP**.
 The following branches remain outside this document's proved sequence:
@@ -2457,10 +2605,12 @@ The following branches remain outside this document's proved sequence:
 1. **Tie classification refinement.**  Prove primitive strictness
    $G_t>0$ for nonzero shifts and classify equality by period returns in
    imprimitive skeletons.
-2. **Leg B transport closure.**  Prove the transported source-mass,
-   drift-spike, and small-row estimates needed for $\Psi_\Delta<0$ once the
-   reflected phase is supplied.  The exact-contact reverse-cross sub-branch of
-   the related boundary-orientation clearance is closed in **IAP-L2-D2CB-FP**:
+2. **Leg B transport closure.**  Prove the lower two-arc sign / kernel
+   positivity window, transported source-mass, drift-spike, and small-row
+   estimates needed for $\Psi_\Delta<0$ once the reflected phase is supplied.
+   The upper reflected transport sign is closed by L2-F26.  The exact-contact
+   reverse-cross sub-branch of the related boundary-orientation clearance is
+   closed in **IAP-L2-D2CB-FP**:
    [`abc-layer2-debt2-contact-branch-proof.md`](./abc-layer2-debt2-contact-branch-proof.md).
 3. **Determinant-one baseline branch.**  Finish the baseline channel-opening
    inequality $\Psi_0\le0$ for determinant-one rows.

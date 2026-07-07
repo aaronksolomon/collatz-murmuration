@@ -1476,9 +1476,10 @@ endpoint-root branch are:
   structure.
 - **Leg B transport closure**: prove the transported source-mass,
   drift-spike, and small-row estimates needed for $\Psi_\Delta<0$ once the
-  reflected phase is supplied.  The exact-contact reverse-cross sub-branch of
-  the boundary-orientation problem is closed separately in
-  **IAP-L2-D2CB-FP**.
+  reflected phase is supplied.  The upper reflected transport sign
+  $R^\Delta_{p\to s_h}<1$ is closed in **IAP-L2-FP** by L2-F26.  The
+  exact-contact reverse-cross sub-branch of the boundary-orientation problem is
+  closed separately in **IAP-L2-D2CB-FP**.
 - **Determinant-one baseline branch**: finish the baseline channel-opening
   inequality $\Psi_0\le0$ for the determinant-one branch.
 

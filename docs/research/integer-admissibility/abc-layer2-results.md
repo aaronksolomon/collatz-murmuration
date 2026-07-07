@@ -2253,11 +2253,12 @@ is integration with the non-endpoint-root Layer 2 branches, not discovery.
 
 5. **Leg B transport closure**: T3/T4/T5 remain live for the closure value
    $\Psi_\Delta<0$: transported source-mass bound, drift-spike /
-   $\Pi$-change classification, and finite small-row handling.  The
-   exact-contact reverse-cross sub-branch of the boundary-orientation problem
-   is closed by **IAP-L2-D2CB-FP**: terminal selected-rank contacts lie in the
-   terminal AB block $[L-4,L-1]$ and are not strict reverse cross-arc
-   obstructions.
+   $\Pi$-change classification, and finite small-row handling.  The upper
+   reflected transport sign $R^\Delta_{p\to s_h}<1$ is closed in
+   **IAP-L2-FP** by L2-F26.  The exact-contact reverse-cross sub-branch of the
+   boundary-orientation problem is closed by **IAP-L2-D2CB-FP**: terminal
+   selected-rank contacts lie in the terminal AB block $[L-4,L-1]$ and are not
+   strict reverse cross-arc obstructions.
 
 6. **Determinant-one baseline branch**: A1 is primarily Layer 1
    algebra; A2, the channel-opening inequality $\Psi_0\le0$, is the first
