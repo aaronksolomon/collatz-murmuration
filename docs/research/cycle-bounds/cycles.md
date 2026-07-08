@@ -461,7 +461,7 @@ The current cycle program now has three companion documents:
 - `../ab-minimax/ab-minimax-proof.md` proves the AB-row minimax theorem; the companion
   `../ab-minimax/ab-minimax-development-notes.md` keeps the exploratory route and supporting
   lemmas.
-- `cycle-length-bound-proof.md` proves the finite AB upper bound used for the
+- `cycle-length-bound-standalone.md` proves the finite AB upper bound used for the
   cycle-length application.
 - `cycle-length-bounds-reference.md` preserves the longer exploratory and
   computational note around Lemma M, denominator near-misses, milestones, and
@@ -480,7 +480,7 @@ M(n,u(n))
 ```
 
 through the range needed to compare with the verified $2^{71}$ threshold.  The
-proof in `cycle-length-bound-proof.md` uses a direct AB envelope and an exact
+proof in `cycle-length-bound-standalone.md` uses a direct AB envelope and an exact
 continued-fraction certificate for the top-row ratio $n/u(n)$.
 
 ## Conditional Implication for Integer Cycles
@@ -532,8 +532,8 @@ already exceeds the $2^{71}$ threshold.
 | Component | Status | Detail |
 |---|---|---|
 | H1 / AB minimax | Proved | Full proof in `../ab-minimax/ab-minimax-proof.md`; older computations now serve as regression checks |
-| Lemma M | Proved | Restated in `cycle-length-bound-proof.md`; development in `cycle-length-bounds-reference.md` |
-| AB bound through a target range | Proved | `cycle-length-bound-proof.md` proves $M(n,u(n))<2^{71}$ through $n=114{,}208{,}327{,}603$ |
+| Lemma M | Proved | Restated in `cycle-length-bound-standalone.md`; development in `cycle-length-bounds-reference.md` |
+| AB bound through a target range | Proved | `cycle-length-bound-standalone.md` proves $M(n,u(n))<2^{71}$ through $n=114{,}208{,}327{,}603$ |
 | H3 numerical verification | Current | Barina verified all positive integers below $2^{71}$ |
 
 ### Relationship to existing bounds
@@ -648,6 +648,6 @@ Proves every nontrivial cycle has at least $92$ local minima and shows that
 verification through $3\cdot 2^{69}$ suffices to force
 $K>1.375\cdot 10^{11}$ odd members.
 
-**[Barina 2025]** D. Barina, "Convergence verification of the Collatz
-problem," 2025.  All positive integers below $2^{71}$ verified to reach
-$\{1,2\}$.
+**[Barina 2025]** D. Barina, "Improved verification limit for the convergence
+of the Collatz conjecture," *The Journal of Supercomputing* 81, Article 810
+(2025).  All positive integers below $2^{71}$ verified to reach $\{1,2\}$.

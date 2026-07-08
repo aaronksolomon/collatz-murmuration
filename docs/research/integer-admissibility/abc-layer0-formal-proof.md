@@ -10,7 +10,9 @@ only published work and canonically named formal proof documents.
 Formal dependency:
 
 - **IAP-CB-FP** — ABC Cycle-Bound Formal Proof.  Supplies the Direct AB
-  Envelope used in L0-F1.
+  Envelope used in L0-F1.  Current repo sources:
+  `../cycle-bounds/cycles.md` and
+  `../cycle-bounds/cycle-length-bound-standalone.md`.
 
 Published dependency:
 
@@ -213,13 +215,25 @@ then the row $(n,u)$ is excluded.
 
 Layer 0 proves the implication
 
-```text
-positive-denominator row
-+ not excluded by the AB envelope / verified basin threshold
-=> 0 < epsilon(n,u) <= z / 2^71.
+```math
+\boxed{
+D(n,u)>0
+\quad\text{and}\quad
+(n,u)\text{ is not excluded by L0}
+\quad\Longrightarrow\quad
+0<\varepsilon(n,u)\le \frac{z}{2^{71}}.
+}
 ```
 
-This is the only Layer 0 hypothesis passed to Layer 1 and Layer 2.
+Equivalently, any nontrivial positive integer cycle not discharged by the
+verified basin must enter later layers through the survivor-strip hypothesis
+
+```math
+0<\varepsilon(n,u)\le \frac{z}{2^{71}}.
+```
+
+This survivor-strip condition is the only Layer 0 hypothesis passed to Layer 1
+and Layer 2.
 
 ---
 
@@ -228,4 +242,3 @@ This is the only Layer 0 hypothesis passed to Layer 1 and Layer 2.
 **Barina 2025.**  D. Barina, "Improved verification limit for the convergence
 of the Collatz conjecture," *The Journal of Supercomputing* 81, Article 810
 (2025).  Used only for the verified basin threshold.
-

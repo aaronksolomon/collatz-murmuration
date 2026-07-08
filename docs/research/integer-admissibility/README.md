@@ -21,6 +21,38 @@ C = Carry / selector / corridor admissibility
 **Primary entry point**: `abc-program-directions.md` — current ABC synthesis,
 layer structure, mixed invariants, and current open targets.
 
+## Formal-Proof Provenance Notes
+
+Formal proof documents in this folder should not depend on probe outputs,
+working-data CSVs, or smoke-panel observations.  Those items belong in ledgers,
+working notes, or this README as provenance/context.
+
+### `abc-layer2-debt2-contact-branch-proof.md` / D2-C10
+
+The `D2-C10` section originally carried a probe note about terminal selected
+rank and support-representative conventions.  That note was removed from the
+formal proof document on 2026-07-07 so the proof depends only on selected-rank
+and contact-depth geometry.
+
+The research context is still useful:
+
+- The first terminal seam probe on the pinned final-debt panel found six cases
+  with `i_h=m-1`, `j_h=U-1`, `r=0`, `theta_{U-1}=tau`,
+  `orientation=endpoint_tie`, and `reverse_cross=false`.
+- A broader adversarial scan over available `l2r28*_rows.csv` panels with
+  Lemma P fields found 27 terminal rows and no `reverse_cross=true` cases.
+- That broader scan falsified the stronger endpoint-seam invariant in 12
+  nonzero-$h$ smoke rows, concentrated in
+  `l2r28_orbit_intersection_nonzero_h_smoke_20260706_rows.csv`, with examples
+  at $h=2,3,5,8$ and $h=3$ mapping to `j_h=U-2` / depth `r=1` under the
+  support-phase map used in those runs.
+
+Interpretation: selected-rank terminality is stable, but final support-index
+identification is convention-sensitive.  The formal proof therefore uses the
+stable invariant `i_h=m-1 iff a_{i_h}=L-1` and proves exact-contact clearance
+by terminal AB block geometry rather than by identifying a single support
+representative.
+
 **Current result stack**:
 
 - `abc-layer0-results.md` — Layer 0 off-critical / cold-row exclusion.

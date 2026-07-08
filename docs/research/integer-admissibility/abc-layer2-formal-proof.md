@@ -15,10 +15,12 @@ Formal dependencies:
   rotation coding, determinant parent address, positive-defect ray algebra,
   and parent-anchor interface.
 - **IAP-ABM-FP** — AB Minimax Formal Proof.  Supplies the AB row-minimum
-  object $m_A$ and the AB minimax/maximal-floor property.  This document is
-  treated as a named formal dependency pending its own expansion.
+  object $m_A$ and the AB minimax/maximal-floor property.  Current repo
+  source: `../ab-minimax/ab-minimax-proof.md`.
 - **IAP-CB-FP** — ABC Cycle-Bound Formal Proof.  Supplies the global
   positive-denominator/cycle-bound setting inherited through Layer 0.
+  Current repo sources: `../cycle-bounds/cycles.md` and
+  `../cycle-bounds/cycle-length-bound-standalone.md`.
 
 Published dependencies:
 
@@ -27,6 +29,13 @@ Published dependencies:
   facts.
 - **Hardy--Wright 2008** for Farey-neighbor and continued-fraction
   denominator-exclusion facts.
+
+Numbering convention:
+
+- Sections `L2-F0`, `L2-F1`, ..., `L2-F26` are formal setup or proof steps.
+- Sections `L2-FC1`, `L2-FC2`, ... are formal commentary sections: they record
+  consequences, remaining branches, and conditional closure targets, but they
+  are not new proof steps in the dependency chain.
 
 ---
 
@@ -2042,14 +2051,23 @@ The reflected phase is
 ```math
 q_h\equiv p+\Chi_{\mathrm{rab}}-h\pmod n,
 \qquad
-p=parent\_P+2.
+p=P+2.
 ```
 
-Let `phase_to_index` be the projection from `A -> B` transition phase to
-run-skeleton index:
+Let the `A -> B` transition phases of the rooted run skeleton be
+$(q_i)_{i\in\mathbb Z/m\mathbb Z}$.  By L2-F11, $q_h$ is one of these phases.
+Define the inverse transition-index map
 
 ```math
-i_h=phase\_to\_index[q_h].
+\iota:\{q_i:i\in\mathbb Z/m\mathbb Z\}\to\mathbb Z/m\mathbb Z,
+\qquad
+\iota(q_i)=i,
+```
+
+and set
+
+```math
+i_h=\iota(q_h).
 ```
 
 **Theorem.**
@@ -2069,7 +2087,7 @@ q(i_h)=m-1.
 **Proof.**
 
 1. The parent-anchor triangular address from **IAP-L1-FP** fixes the active
-   phase $p=parent\_P+2$.
+   phase $p=P+2$.
 
 2. The reflected AB-boundary convention defines the offset
    $\Chi_{\mathrm{rab}}$ so that $p+\Chi_{\mathrm{rab}}$ is the reflected
@@ -2081,18 +2099,19 @@ q(i_h)=m-1.
    q_h\equiv p+\Chi_{\mathrm{rab}}-h\pmod n.
    ```
 
-4. The run skeleton lists `A -> B` transition phases $q_i$ in cyclic order.
+4. By L2-F11, $q_h$ is an `A -> B` transition valley.  The run skeleton lists
+   all `A -> B` transition phases $q_i$ in cyclic order.
 
-5. By definition, `phase_to_index` is the inverse map on that list:
+5. By definition, $\iota$ is the inverse map on that list:
 
    ```math
-   phase\_to\_index[q_i]=i.
+   \iota(q_i)=i.
    ```
 
 6. Hence
 
    ```math
-   i_h=phase\_to\_index[q_h].
+   i_h=\iota(q_h).
    ```
 
 7. The same shifted binary skeleton has lower-mechanical coordinate orbit
@@ -2573,49 +2592,281 @@ domination.
 
 ---
 
-## L2-F27 — Current Layer 2 Output
+## L2-FC1 — Conditional Layer 2 Theorem
 
-Layer 2 proves the endpoint-root branch:
+This section records the exact theorem proved by the formal Layer 2 sequence,
+with hypotheses separated from conclusions.
 
-```text
-Layer 1 rooted AB handoff
-+ balanced binary run skeleton
-+ Lemma N row upper-approximant exclusion
-+ Lemma P parent-anchor top-cut congruence
-=> reflected cut is the unique affine-barrier cut
-=> reflected cut has positive suffix clearance
-=> reflected cut is an endpoint root.
-+ backward-product source dominance
-=> reflected cut is a run-profile minimum.
-+ reflected transport orientation and finite anchor table
-=> R^Delta_{p->s_h}<1.
+Let $(n,u_\Delta)$ be a positive-denominator row in the Layer 2 theorem window.
+Assume the Layer 1 parent-anchor handoff supplies data
+
+```math
+(P,Q,\Delta,h,p,b,t,\Chi_{\mathrm{rab}})
 ```
 
-This supplies the multiplier-extremal condition, the source-dominance
-condition, and the upper reflected transport sign needed by the
-contraction-gap and Leg B stacks.
+such that
+
+```math
+p=P+2,\qquad t=2,\qquad b=p+h,
+```
+
+and the reflected parent-anchor phase is
+
+```math
+q_h\equiv p+\Chi_{\mathrm{rab}}-h\pmod n.
+```
+
+Assume also that the three closure hypotheses below hold for this same
+parent-anchor candidate:
+
+```math
+\tag{TC}
+G_t>0\quad(1\le t<m)
+\quad\text{or the imprimitive equality case is classified and harmless,}
+```
+
+```math
+\tag{LB}
+\Psi_\Delta<0,
+```
+
+and
+
+```math
+\tag{B0}
+\Psi_0\le0.
+```
+
+Then L2-F11, L2-F15, and L2-F18--L2-F26 prove
+
+```math
+\boxed{
+\begin{gathered}
+q_h\text{ is an }A\to B\text{ transition valley,}
+\\
+(c_i)_{i\in\mathbb Z/m\mathbb Z}
+\text{ is a balanced binary mechanical word,}
+\\
+|c|=m=2n-3u_\Delta,\qquad
+\sum_{i=0}^{m-1}c_i=k=8u_\Delta-5n,
+\\
+i_h\in E_{\rho_*},
+\qquad
+G_t\ge0\ (1\le t<m),
+\qquad
+R^\Delta_{p\to s_h}<1.
+\end{gathered}
+}
+```
+
+With the closure hypotheses (TC), (LB), and (B0), the obstruction ladder of
+L2-F1--L2-F2 gives the active-interval exclusion
+
+```math
+\boxed{
+\Phi^{\mathbb Z}_{p,2}<0
+\quad\Longrightarrow\quad
+\Gamma^{\mathrm{ctr}}_{p,2}>0
+\quad\Longrightarrow\quad
+H_p=\varnothing.
+}
+```
+
+Equivalently, under the parent-anchor handoff and the three closure
+hypotheses, no integer-admissible candidate can occupy the active
+parent-anchor interval $H_p$.
 
 ---
 
-## L2-F28 — Remaining Layer 2 Branches
+## L2-FC2 — Formal Open Obligations
 
 The endpoint-root and source-dominance branch is closed inside **IAP-L2-FP**.
-The following branches remain outside this document's proved sequence:
+The following are the remaining formal obligations needed to turn L2-FC1 into
+a completed no-cycle theorem.
 
-1. **Tie classification refinement.**  Prove primitive strictness
-   $G_t>0$ for nonzero shifts and classify equality by period returns in
-   imprimitive skeletons.
-2. **Leg B transport closure.**  Prove the lower two-arc sign / kernel
+1. **L0/L1 interface obligation.**  Prove the quantified handoff
+
+   ```math
+   \tag{I01}
+   \begin{gathered}
+   \text{if }(x_j)_{j\in\mathbb Z/n\mathbb Z}
+   \text{ is a nontrivial positive integer Collatz cycle}
+   \\
+   \text{whose row }(n,u)\text{ survives L0,}
+   \\
+   \text{then there exist }
+   (P,Q,\Delta,h,p,b,t,\Chi_{\mathrm{rab}})
+   \\
+   \text{satisfying the L2-F0 parent-anchor hypotheses,}
+   \\
+   \text{and the cycle-induced integer-admissibility data satisfy }
+   H_p\ne\varnothing.
+   \end{gathered}
+   ```
+
+   This is the precise mathematical debt in the current L0/L1 interface.  L0
+   presently proves only the survivor-strip implication
+
+   ```math
+   0<\varepsilon(n,u)\le \frac{z}{2^{71}},
+   ```
+
+   while L1 supplies local parent-anchor machinery.  The missing formal bridge
+   is the universal reduction from a surviving integer cycle to an active
+   parent-anchor candidate with nonempty admissibility interval $H_p$.
+
+2. **Tie classification refinement.**  Prove the formal alternative
+
+   ```math
+   \tag{TC}
+   \forall\,1\le t<m,\quad
+   G_t>0
+   \quad\text{or}\quad
+   t\text{ is an imprimitive period-return equality case}
+   ```
+
+   and prove that every equality case is harmless for the obstruction ladder.
+
+3. **Leg B transport closure.**  Prove the lower two-arc sign / kernel
    positivity window, transported source-mass, drift-spike, and small-row
-   estimates needed for $\Psi_\Delta<0$ once the reflected phase is supplied.
-   The upper reflected transport sign is closed by L2-F26.  The exact-contact
-   reverse-cross sub-branch of the related boundary-orientation clearance is
-   closed in **IAP-L2-D2CB-FP**:
-   [`abc-layer2-debt2-contact-branch-proof.md`](./abc-layer2-debt2-contact-branch-proof.md).
-3. **Determinant-one baseline branch.**  Finish the baseline channel-opening
-   inequality $\Psi_0\le0$ for determinant-one rows.
+   estimates needed for
 
-These are stated here only to delimit the endpoint-root formalization.
+   ```math
+   \tag{LB}
+   \Psi_\Delta<0
+   ```
+
+   once the reflected phase is supplied.  The upper reflected transport sign
+   is closed by L2-F26.  The exact-contact reverse-cross sub-branch of the
+   related boundary-orientation clearance is closed in **IAP-L2-D2CB-FP**:
+   [`abc-layer2-debt2-contact-branch-proof.md`](./abc-layer2-debt2-contact-branch-proof.md).
+
+4. **Determinant-one baseline branch.**  Prove the baseline channel-opening
+   inequality
+
+   ```math
+   \tag{B0}
+   \Psi_0\le0
+   ```
+
+   for determinant-one rows.
+
+---
+
+## L2-FC3 — Conditional No-Cycle Corollary
+
+Assume the four obligations in L2-FC2 are discharged.  Then the following
+conditional theorem holds.
+
+**Theorem.**  There is no nontrivial positive integer Collatz cycle.
+
+**Proof.**  Suppose, for contradiction, that
+
+```math
+(x_j)_{j\in\mathbb Z/n\mathbb Z}
+```
+
+is a nontrivial positive integer cycle.  In the notation used by the cycle and
+Layer 0 documents, define
+
+```math
+T_0(x)=\frac{x}{2},
+\qquad
+T_1(x)=\frac{3x+1}{2}.
+```
+
+Let
+
+```math
+b_j=
+\begin{cases}
+0, & x_j\text{ even},\\
+1, & x_j\text{ odd}.
+\end{cases}
+```
+
+Then the cycle condition is
+
+```math
+x_{j+1}=T_{b_j}(x_j)
+\qquad(j\in\mathbb Z/n\mathbb Z),
+```
+
+or equivalently
+
+```math
+\boxed{
+\left(T_{b_{n-1}}\circ\cdots\circ T_{b_1}\circ T_{b_0}\right)(x_0)=x_0.
+}
+```
+
+Set
+
+```math
+u=\sum_{j=0}^{n-1}b_j,
+\qquad
+D(n,u)=2^n-3^u.
+```
+
+Since the cycle is positive, its row is positive-denominator:
+
+```math
+D(n,u)>0.
+```
+
+If the row is excluded by L0, the cycle lies in the verified basin and is not
+nontrivial.  Therefore a nontrivial counterexample must survive L0, and L0-F4
+gives
+
+```math
+0<\varepsilon(n,u)\le \frac{z}{2^{71}}.
+```
+
+By the L0/L1 interface obligation (I01), the surviving cycle supplies Layer 2
+parent-anchor data
+
+```math
+(P,Q,\Delta,h,p,b_{\mathrm{ent}},t,\Chi_{\mathrm{rab}})
+```
+
+for a Layer 2 row $(n,u_\Delta)$, satisfying the L2-F0 hypotheses.  Let
+
+```math
+\mathcal W_{n,u_\Delta,p}
+```
+
+denote the set of integer-admissible witnesses in this row whose active
+parent-anchor coordinate lies in the interval $H_p$.  The chosen cycle is such
+a witness, so
+
+```math
+\omega(x_\bullet)\in\mathcal W_{n,u_\Delta,p}
+\subseteq H_p,
+\qquad
+\mathcal W_{n,u_\Delta,p}\ne\varnothing.
+```
+
+By L2-FC1 together with the closure obligations (TC), (LB), and (B0), the same
+Layer 2 row and active parent-anchor data satisfy the row-level exclusion
+
+```math
+H_p=\varnothing.
+```
+
+Therefore
+
+```math
+\mathcal W_{n,u_\Delta,p}\subseteq H_p=\varnothing,
+```
+
+which contradicts
+
+```math
+\mathcal W_{n,u_\Delta,p}\ne\varnothing.
+```
+
+Hence no nontrivial positive integer cycle exists, conditional on the
+obligations in L2-FC2.
 
 ---
 

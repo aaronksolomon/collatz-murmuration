@@ -664,10 +664,12 @@ q_h\equiv p+\Chi_{\mathrm{rab}}-h\pmod n,
 p=P+2.
 ```
 
-Let
+By **IAP-L2-FP**, $q_h$ is an `A -> B` transition phase.  Let $\iota$ be the
+inverse transition-index map on the rooted list of `A -> B` transition phases,
+and set
 
 ```math
-phase\_to\_index[q_h]=i_h.
+i_h=\iota(q_h).
 ```
 
 Let the rooted list of `A -> B` transition phases be
@@ -711,8 +713,8 @@ h\equiv \Chi_{\mathrm{rab}}+\delta_{AB}^{-}(p)\pmod n.
 
 **Proof.**
 
-1. By definition of `phase_to_index`, $i_h=m-1$ iff $q_h$ is the final element
-   of the rooted AB-boundary list.
+1. By definition of $\iota$, $i_h=m-1$ iff $q_h$ is the final element of the
+   rooted AB-boundary list.
 
 2. Since $q_0^{AB}=p$, the final element $q_{m-1}^{AB}$ is the predecessor of
    $p$ in the same cyclic AB-boundary order.
@@ -789,11 +791,10 @@ r & j(r,\tau) & \ell_W(j(r,\tau)) \\
 ```
 
 Thus terminal selected rank $a_{i_h}=L-1$ coincides in rank with the immediate
-moving-boundary contact $r=0$.  However, repository support-phase maps used in
-some nonzero-$h$ smoke panels can report the reflected phase with a different
-support representative, e.g. $j_h=U-2$ for $h=3$, while still having
-$i_h=m-1$.  Therefore the proof must not use the blanket convention-sensitive
-claim
+moving-boundary contact $r=0$.  However, the support-index representative of a
+reflected phase can depend on the chosen phase convention while the selected
+rank $i_h$ remains fixed.  Therefore the proof must not use the blanket
+convention-sensitive claim
 
 ```math
 i_h=m-1\iff j_h=U-1.
@@ -817,25 +818,9 @@ The terminal orientation problem must therefore be handled at the selected-rank
 seam, rather than by excluding terminal cases or by identifying a single support
 representative.
 
-**Probe note.**  The first terminal seam probe on the pinned final-debt panel
-found six cases with
-
-```text
-i_h=m-1, j_h=U-1, r=0, theta_{U-1}=tau, orientation=endpoint_tie,
-reverse_cross=false.
-```
-
-A broader adversarial scan over all available `l2r28*_rows.csv` panels with
-Lemma P fields found 27 terminal rows and no `reverse_cross=true` cases, but
-falsified the stronger endpoint-seam invariant in 12 nonzero-$h$ smoke rows.
-Those failures were concentrated in
-`l2r28_orbit_intersection_nonzero_h_smoke_20260706_rows.csv`, with examples at
-$h=2,3,5,8$ and $h=3$ mapping to $j_h=U-2$ / depth $r=1$ under the current
-support-phase map.
-
-Status: selected-rank terminality is stable; final-support identification is
-not.  The exact-contact clearance is proved below by terminal AB block
-geometry.
+The exact-contact clearance is proved below by terminal AB block geometry,
+using selected rank and contact depth rather than any support-representative
+convention.
 
 ---
 
@@ -1001,14 +986,25 @@ reverse cross-arc ballot obstruction.
 
 The exact-contact branch is closed by the following chain:
 
-```text
-reflected collision with exact boundary contact
-=> terminal selected rank a_i_h=L-1
-=> reflected tail index i_h=m-1
-=> c_{m-1}=1
-=> terminal block [L-4,L-1]
-=> all terminal exact-contact ranks lie in that block
-=> not strict reverse_cross.
+```math
+\begin{gathered}
+\text{reflected collision with exact boundary contact}
+\\
+\Longrightarrow\quad
+a_{i_h}=L-1
+\\
+\Longleftrightarrow\quad
+i_h=m-1
+\\
+\Longrightarrow\quad
+c_{m-1}=1
+\\
+\Longrightarrow\quad
+\text{the collision lies in the terminal block }[L-4,L-1]
+\\
+\Longrightarrow\quad
+\text{the collision is not a strict reverse cross-arc collision.}
+\end{gathered}
 ```
 
 Thus the exact endpoint-contact part of Debt 2 is no longer a continuum

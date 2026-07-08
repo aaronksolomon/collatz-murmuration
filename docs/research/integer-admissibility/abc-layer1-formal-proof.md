@@ -25,7 +25,18 @@ Published dependencies:
 
 ## L1-F0 — Setting
 
-Let
+Layer 1 works with a positive-denominator row $(n,u)$ inherited from the Layer
+0 survivor-strip handoff when this document is used inside the full
+integer-admissibility chain.  Thus the ambient row satisfies
+
+```math
+D(n,u)=2^n-3^u>0,
+\qquad
+0<\varepsilon(n,u)\le \frac{z}{2^{71}}.
+```
+
+Layer 1 does not use the proof of the Layer 0 exclusion; it uses only this row
+context and then imposes its own local theorem scope below.  Let
 
 ```math
 r=\frac{n}{u},
@@ -53,21 +64,28 @@ The near-critical ABC handoff range is
 
 **Proof notes.**
 
-1. Since $r=n/u$, the relation $s=r-1$ gives
+1. The row $(n,u)$ is the parity-count row: $n$ is the cyclic step length and
+   $u$ is the number of odd steps in that row.
+
+2. The Layer 0 survivor-strip condition records the row-scale restriction
+   inherited from **IAP-L0-FP**.  It is not used to prove the rotation-coding
+   identities below.
+
+3. Since $r=n/u$, the relation $s=r-1$ gives
 
    ```math
    r=1+s.
    ```
 
-2. The assumption $1<r<2$ is equivalent to $0<s<1$.
+4. The assumption $1<r<2$ is equivalent to $0<s<1$.
 
-3. The stronger Layer 1 range $\frac12<s<\frac35$ is the same as
+5. The stronger Layer 1 range $\frac12<s<\frac35$ is the same as
 
    ```math
    \frac32<r<\frac85.
    ```
 
-4. Therefore the support-gap sequence has only gaps $1$ and $2$, as proved in
+6. Therefore the support-gap sequence has only gaps $1$ and $2$, as proved in
    L1-F1.
 
 ---
@@ -1304,15 +1322,64 @@ h=b-p.
 
 ## Layer 1 Formal Output
 
-Layer 1 supplies the following formal interface to Layer 2:
+Layer 1 supplies the following formal interface to Layer 2.
 
-```text
-support gaps = Sturmian rotation coding
-finite local words = cylinder intervals
-main parent cylinder = determinant depth 0 <= Jn-Pu < 8u-5n
-determinant-one parent = active phase p=P+2 with support adjacency
-positive-defect rows = determinant perturbations along parent rays
-parent-anchor interface = active p=P+2, anchor t=2, entrance h=b-p
+For $1<r=n/u<2$, the support gaps satisfy
+
+```math
+g_j=1+\mathbf 1_{\{\{jr\}\ge 1-s\}},
+\qquad
+s=r-1,
+```
+
+and every finite centered local support-gap word $w$ is selected by a rotation
+cylinder:
+
+```math
+w\text{ occurs at }j
+\iff
+\theta_j\in I_w(s).
+```
+
+In the Layer 1 parent scope, the main parent cylinder has determinant depth
+
+```math
+0\le Jn-Pu<8u-5n.
+```
+
+In the determinant-one parent case,
+
+```math
+Qn-Pu=1,
+```
+
+the active phase is
+
+```math
+p=P+2.
+```
+
+Positive-defect rows are modeled by determinant perturbation along the parent
+ray:
+
+```math
+u_\Delta=u-\Delta,
+\qquad
+\delta_\Delta=Qn-Pu_\Delta=1+P\Delta.
+```
+
+The parent-anchor interface passed to Layer 2 is the data
+
+```math
+(P,Q,\Delta,h,p,b,t),
+\qquad
+p=P+2,\quad t=2,\quad b=p+h,
+```
+
+with parent-anchor transport
+
+```math
+q_2(Q)=\frac{2^Pq_p(Q)-C_*}{\Pi_*}.
 ```
 
 The endpoint-dominance and obstruction inequalities begin in Layer 2.
