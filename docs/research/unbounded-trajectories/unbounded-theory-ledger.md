@@ -886,7 +886,7 @@ Interpretation:
 - If phase cocycles cohere, that is the route to AB-envelope rigidity and
   eventual cycle handoff.
 
-## Active-Limiter Smoke Result - 2026-07-07
+## Active-Limiter Probe Suite Note - 2026-07-07
 
 Built `tools/probe_prefix_ab_active_limiter_defect.py` as the first streaming
 probe in the active-limiter suite.  It computes, for selected trajectory
@@ -901,43 +901,7 @@ windows:
 - best AB phase, nearest AB phase, phase gap, and global phase cocycle;
 - prefix width and transport defect.
 
-Official smoke run:
-
-```bash
-screen -dmS prefix_ab_active_smoke /bin/zsh working_data/run_prefix_ab_active_limiter_defect_smoke_20260707.zsh
-```
-
-Outputs:
-
-- `working_data/unbounded_trajectories/prefix_ab_active_limiter_defect_smoke_20260707.csv`;
-- `working_data/unbounded_trajectories/prefix_ab_active_limiter_defect_smoke_20260707.md`;
-- `working_data/unbounded_trajectories/prefix_ab_active_limiter_defect_smoke_20260707.stdout.log`;
-- `working_data/unbounded_trajectories/prefix_ab_active_limiter_defect_smoke_20260707.stderr.log`.
-
-Parameters:
-
-- seeds: `1000000000000027`, `1000000000000123`, `3141592653589793`;
-- steps: `256`;
-- maximum window length: `96`;
-- selection: $R_{\mathrm{eff}}\ge 0.90$ or AB Hamming distance `<= 2`;
-- cap: `200` selected records per seed.
-
-Counts:
-
-| seed | windows | comparable | selected | valid splits | limiter overlaps | mean active fraction | mean migration fraction |
-|---:|---:|---:|---:|---:|---:|---:|---:|
-| `1000000000000027` | `9426` | `3612` | `200` | `197` | `121` | `0.16618684636722869` | `0.83381315363277131` |
-| `1000000000000123` | `10160` | `4334` | `200` | `200` | `97` | `-0.0074921021714640344` | `1.007492102171464` |
-| `3141592653589793` | `9748` | `4074` | `200` | `199` | `107` | `0.10769900836138033` | `0.89230099163861964` |
-
-Aggregate lossy valid records:
-
-- records: `423`;
-- active defect sign counts: `224` negative, `189` positive, `10` zero;
-- migration defect sign counts: `256` positive, `167` zero;
-- limiter overlap: `152 / 423`.
-
-Interpretation: the exact split
+The exact split
 
 ```math
 F_{\mathrm{AB}}-F_{\mathrm{eff}}(w)
@@ -945,12 +909,11 @@ F_{\mathrm{AB}}-F_{\mathrm{eff}}(w)
 \mathcal D_{\mathrm{act}}(w)+\mathcal M_{\mathrm{lim}}(w)
 ```
 
-is computationally useful, but the simplest hoped-for sign theorem
-$\mathcal D_{\mathrm{act}}\ge 0$ is not supported with the current active-set
-convention.  Negative active terms are common; migration often overcompensates
-and carries most of the observed loss.  This suggests the theorem should not
-treat migration as a small correction.  The active-set movement may be the
-main loss mechanism in trajectory windows.
+is computationally useful, but smoke data raised a warning: short-row and
+boundary effects can dominate the active/migration read.  Do not treat an
+unstratified migration-dominance result as theorem evidence.  The next real
+run should be length-stratified and should report candidate density by band in
+the working-data summary, not in this ledger.
 
 Planning consequence for the probe suite:
 

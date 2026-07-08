@@ -57,7 +57,9 @@ class ActiveDefectRecord:
     start_end_ratio: str
     f_eff: str
     f_ab: str
+    f_eff_over_ab: str
     actual_loss: str
+    actual_loss_over_ab: str
     actual_log_loss: str
     active_defect: str
     migration_defect: str
@@ -91,6 +93,7 @@ class SeedSummary:
     seed: int
     windows_seen: int
     comparable_windows: int
+    candidate_windows: int
     selected_windows: int
     valid_splits: int
     limiter_overlaps: int
@@ -259,6 +262,8 @@ def build_record(
     f_eff = window.ceiling.ceiling
     f_ab = envelope.ceiling
     actual_loss = f_ab - f_eff
+    f_eff_over_ab = f_eff / f_ab
+    actual_loss_over_ab = actual_loss / f_ab
     split_valid = bool(active_values)
     if split_valid:
         active_min = min(active_values, key=lambda item: (item.ceiling, item.length))
@@ -295,7 +300,9 @@ def build_record(
         start_end_ratio=decimal_text(start_end_ratio),
         f_eff=fraction_text(f_eff),
         f_ab=fraction_text(f_ab),
+        f_eff_over_ab=decimal_text(f_eff_over_ab),
         actual_loss=fraction_text(actual_loss),
+        actual_loss_over_ab=decimal_text(actual_loss_over_ab),
         actual_log_loss=log_ratio_text(f_ab, f_eff),
         active_defect=fraction_text(active_defect),
         migration_defect=fraction_text(migration_defect),
@@ -324,18 +331,66 @@ def build_record(
 
 
 def should_select(
-    window: EffectiveCeilingWindow,
-    envelope: AbEnvelope,
+    record: ActiveDefectRecord,
     *,
     min_ratio: Fraction,
     max_hamming: int,
+    min_length: int,
+    min_loss_over_ab: Fraction,
+    require_valid_split: bool,
+    require_lossy: bool,
 ) -> bool:
-    """Return whether a window should be emitted."""
-    ratio = window.ceiling.ceiling / envelope.ceiling
+    """Return whether a record should be retained as a candidate."""
+    if record.length < min_length:
+        return False
+    if require_valid_split and not record.split_valid:
+        return False
+    actual_loss = Fraction(record.actual_loss)
+    if require_lossy and actual_loss <= 0:
+        return False
+    loss_over_ab = Fraction(record.actual_loss_over_ab)
+    if loss_over_ab < min_loss_over_ab:
+        return False
+    ratio = Fraction(record.f_eff_over_ab)
     if ratio >= min_ratio:
         return True
-    nearest_distance, _nearest_shift = nearest_ab_rotation(window.ceiling.word, window.ceiling.odd_steps)
-    return nearest_distance <= max_hamming
+    return record.nearest_ab_hamming <= max_hamming
+
+
+def selection_key(record: ActiveDefectRecord, mode: str) -> tuple[float, ...]:
+    """Return a descending sort key for focused output selection."""
+    loss = float(Fraction(record.actual_loss_over_ab))
+    migration = float(Fraction(record.migration_fraction)) if record.migration_fraction else float("-inf")
+    active = float(Fraction(record.active_explained_fraction)) if record.active_explained_fraction else 0.0
+    if mode == "first":
+        return (-record.start, -record.stop)
+    if mode == "top-loss":
+        return (loss, record.length, -record.nearest_ab_hamming)
+    if mode == "top-migration":
+        return (migration, loss, record.length)
+    if mode == "top-active-negative":
+        return (-active, migration, loss, record.length)
+    if mode == "top-phase-gap":
+        return (record.phase_gap, loss, record.length)
+    raise ValueError(f"unknown selection mode: {mode}")
+
+
+def focus_records(
+    candidates: list[ActiveDefectRecord],
+    *,
+    max_records: int,
+    selection_mode: str,
+) -> tuple[ActiveDefectRecord, ...]:
+    """Return focused records in deterministic order."""
+    if selection_mode == "first":
+        return tuple(candidates[:max_records])
+    return tuple(
+        sorted(
+            candidates,
+            key=lambda record: selection_key(record, selection_mode),
+            reverse=True,
+        )[:max_records]
+    )
 
 
 def scan_seed(
@@ -345,18 +400,25 @@ def scan_seed(
     max_window_length: int,
     min_ratio: Fraction,
     max_hamming: int,
+    min_length: int,
+    min_loss_over_ab: Fraction,
+    require_valid_split: bool,
+    require_lossy: bool,
+    selection_mode: str,
     max_records: int,
     progress_interval: int,
 ) -> tuple[SeedSummary, tuple[ActiveDefectRecord, ...]]:
     """Scan one seed and return selected active-limiter records."""
     print(
         f"[seed] seed={seed} steps={steps} max_window_length={max_window_length} "
-        f"min_ratio={float(min_ratio):.6g} max_hamming={max_hamming}",
+        f"min_ratio={float(min_ratio):.6g} max_hamming={max_hamming} "
+        f"min_length={min_length} min_loss_over_ab={float(min_loss_over_ab):.6g} "
+        f"selection_mode={selection_mode}",
         flush=True,
     )
     values, bits = trajectory(seed, steps)
     envelope_cache: dict[tuple[int, int], AbEnvelope | None] = {}
-    records: list[ActiveDefectRecord] = []
+    candidates: list[ActiveDefectRecord] = []
     windows_seen = 0
     comparable_windows = 0
     started = monotonic()
@@ -370,34 +432,44 @@ def scan_seed(
         if envelope is None:
             continue
         comparable_windows += 1
-        if len(records) < max_records and should_select(
-            window,
-            envelope,
+        record = build_record(
+            seed=seed,
+            steps=steps,
+            values=values,
+            window=window,
+            envelope=envelope,
+        )
+        if should_select(
+            record,
             min_ratio=min_ratio,
             max_hamming=max_hamming,
+            min_length=min_length,
+            min_loss_over_ab=min_loss_over_ab,
+            require_valid_split=require_valid_split,
+            require_lossy=require_lossy,
         ):
-            record = build_record(
-                seed=seed,
-                steps=steps,
-                values=values,
-                window=window,
-                envelope=envelope,
-            )
-            records.append(record)
-            print(
-                f"[record] seed={seed} window=[{record.start},{record.stop}) "
-                f"row=({record.length},{record.odd_steps}) "
-                f"loss={record.actual_loss} active={record.active_defect} "
-                f"migration={record.migration_defect}",
-                flush=True,
-            )
+            candidates.append(record)
 
         if progress_interval > 0 and windows_seen % progress_interval == 0:
             print(
                 f"[heartbeat] seed={seed} windows={windows_seen} comparable={comparable_windows} "
-                f"selected={len(records)} elapsed={monotonic() - started:.2f}s",
+                f"candidates={len(candidates)} elapsed={monotonic() - started:.2f}s",
                 flush=True,
             )
+
+    records = focus_records(
+        candidates,
+        max_records=max_records,
+        selection_mode=selection_mode,
+    )
+    for record in records:
+        print(
+            f"[record] seed={seed} window=[{record.start},{record.stop}) "
+            f"row=({record.length},{record.odd_steps}) "
+            f"loss/ab={record.actual_loss_over_ab} active_frac={record.active_explained_fraction} "
+            f"migration_frac={record.migration_fraction}",
+            flush=True,
+        )
 
     valid_records = [record for record in records if record.split_valid]
     active_fractions = [
@@ -408,6 +480,7 @@ def scan_seed(
         seed=seed,
         windows_seen=windows_seen,
         comparable_windows=comparable_windows,
+        candidate_windows=len(candidates),
         selected_windows=len(records),
         valid_splits=len(valid_records),
         limiter_overlaps=sum(record.limiter_overlap for record in records),
@@ -416,7 +489,7 @@ def scan_seed(
     )
     print(
         f"[seed-done] seed={seed} windows={windows_seen} comparable={comparable_windows} "
-        f"selected={len(records)} valid_splits={summary.valid_splits} "
+        f"candidates={len(candidates)} selected={len(records)} valid_splits={summary.valid_splits} "
         f"elapsed={monotonic() - started:.2f}s",
         flush=True,
     )
@@ -475,15 +548,15 @@ def write_summary(
             "",
             "## Counts",
             "",
-            "| seed | windows | comparable | selected | valid splits | limiter overlaps | "
+            "| seed | windows | comparable | candidates | selected | valid splits | limiter overlaps | "
             "mean active fraction | mean migration fraction |",
-            "|---:|---:|---:|---:|---:|---:|---:|---:|",
+            "|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
         ]
     )
     for summary in summaries:
         lines.append(
             f"| {summary.seed} | {summary.windows_seen} | {summary.comparable_windows} | "
-            f"{summary.selected_windows} | {summary.valid_splits} | "
+            f"{summary.candidate_windows} | {summary.selected_windows} | {summary.valid_splits} | "
             f"{summary.limiter_overlaps} | {summary.mean_active_fraction} | "
             f"{summary.mean_migration_fraction} |"
         )
@@ -511,6 +584,15 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--max-window-length", type=int, default=96)
     parser.add_argument("--min-ratio", type=parse_fraction, default=Fraction(9, 10))
     parser.add_argument("--max-hamming", type=int, default=2)
+    parser.add_argument("--min-length", type=int, default=1)
+    parser.add_argument("--min-loss-over-ab", type=parse_fraction, default=Fraction(0))
+    parser.add_argument("--require-valid-split", action="store_true")
+    parser.add_argument("--require-lossy", action="store_true")
+    parser.add_argument(
+        "--selection-mode",
+        choices=("first", "top-loss", "top-migration", "top-active-negative", "top-phase-gap"),
+        default="first",
+    )
     parser.add_argument("--max-records-per-seed", type=int, default=200)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--summary", type=Path, required=True)
@@ -528,6 +610,8 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     if args.max_hamming < 0:
         raise SystemExit("--max-hamming must be nonnegative")
+    if args.min_length <= 0:
+        raise SystemExit("--min-length must be positive")
     started = monotonic()
     print(
         f"[start] seeds={args.seed} steps={args.steps} max_window_length={args.max_window_length}",
@@ -542,6 +626,11 @@ def main(argv: list[str] | None = None) -> int:
             max_window_length=args.max_window_length,
             min_ratio=args.min_ratio,
             max_hamming=args.max_hamming,
+            min_length=args.min_length,
+            min_loss_over_ab=args.min_loss_over_ab,
+            require_valid_split=args.require_valid_split,
+            require_lossy=args.require_lossy,
+            selection_mode=args.selection_mode,
             max_records=args.max_records_per_seed,
             progress_interval=args.progress_interval,
         )

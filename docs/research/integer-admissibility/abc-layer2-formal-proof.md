@@ -32,50 +32,84 @@ Published dependencies:
 
 Numbering convention:
 
-- Sections `L2-F0`, `L2-F1`, ..., `L2-F26` are formal setup or proof steps.
-- Sections `L2-FC1`, `L2-FC2`, ... are formal commentary sections: they record
-  consequences, remaining branches, and conditional closure targets, but they
-  are not new proof steps in the dependency chain.
+- Sections are grouped by letters L2-A through L2-H.
+- Numbered sections such as L2-A1, L2-B2, and L2-F13 are formal definitions,
+  lemmas, criteria, theorems, or corollaries.
+- Remark sections such as L2-AR1 and L2-ER1 record orientation, convention,
+  dependency, or bookkeeping material that is not itself a new proof step.
+- Commentary sections such as L2-HC1 record remaining formal obligations.
+- Sections marked `To Be Proved` are formal debts. Downstream results depending
+  on such sections must be marked conditional.
 
 ---
 
-## L2-F0 — Layer 1 Input and Notation
+## L2-A — Definitions and Formal Conventions
 
-Layer 2 begins with the parent-anchor object supplied by **IAP-L1-FP**.
+This group fixes the Layer 2 coordinates and records dependency information as
+remarks.  The formal proof chain cites previously established results only at
+the point where they are used.
 
-The row has active phase
+---
+
+## L2-A1 — Parent-Anchor Definitions
+
+Fix a candidate positive-denominator row
+
+```math
+(n,u_\Delta)
+```
+
+in the Layer 2 AB regime.  The final no-cycle argument will apply this setup
+to a row containing a cycle witness; at this stage the existence of such a
+witness is part of the Layer 0/Layer 1 interface obligation I01, not an
+additional Layer 2 conclusion.
+
+By L0-F4, any nontrivial positive integer cycle that survives the Layer 0
+exclusion lies in the Layer 0 survivor strip.  By I01, once the interface debt
+is discharged, such a survivor supplies Layer 2 parent-anchor data for a row
+of the above form and places the associated integer-admissibility witness in
+the active parent-anchor interval.
+
+By the IAP-L1-FP parent-anchor interface, the candidate row comes with
+parent-anchor data
+
+```math
+(P,Q,\Delta,\Pi_*,C_*,h,p,b,t,\Chi_{\mathrm{rab}}).
+```
+
+The Layer 1 handoff fixes the active phase, anchor comparison phase, and
+entrance phase as
 
 ```math
 p=P+2,
-```
-
-anchor phase
-
-```math
+\qquad
 t=2,
+\qquad
+b=p+h.
 ```
 
-entrance phase
+The fixed parent segment is
 
 ```math
-b=p+h,
+2\to p,
+\qquad
+(P,\Pi_*,C_*).
 ```
 
-and fixed parent segment $2\to p$ with data $(P,\Pi_*,C_*)$.
-
-The parent-anchor transport is
+The associated parent-anchor transport is
 
 ```math
 q_2(Q)=\frac{2^Pq_p(Q)-C_*}{\Pi_*}.
 ```
 
-At the active cap endpoint,
+By IAP-ABM-FP, let $m_A$ denote the AB row-minimum object for the active row.
+The active cap endpoint $Q_p^{\mathrm{cap}}$ is characterized by
 
 ```math
 q_p(Q_p^{\mathrm{cap}})=m_A.
 ```
 
-Define
+Define the parent-anchor coefficient and offset by
 
 ```math
 \mu=\frac{2^P}{\Pi_*}+\epsilon,
@@ -83,24 +117,33 @@ Define
 \chi=\frac{C_*}{\Pi_*},
 ```
 
-where $\epsilon$ is the local centered-gate parameter.  It is distinct from the
-row excess
+where $\epsilon$ is the local centered-gate parameter.
+
+Define the row excess by
 
 ```math
-\varepsilon=n-u\log_2 3.
+\varepsilon=n-u_\Delta\log_2 3.
 ```
 
-**Proof notes.**
+The symbols $\epsilon$ and $\varepsilon$ are distinct: $\epsilon$ is the
+local centered-gate parameter and $\varepsilon$ is the row excess.
 
-1. The transport formula is the parent-anchor factorization from
-   **IAP-L1-FP**.
-2. The object $m_A$ and its role as the AB floor are imported from
-   **IAP-ABM-FP**.
-3. All subsequent Layer 2 inequalities are written in these coordinates.
+**Remark L2-AR1.**
+
+The displayed parent-anchor objects are defined here only for use in Layer 2.
+Previously established Layer 0, Layer 1, AB minimax, and cycle-bound results
+are cited later at the exact point where they are used.
 
 ---
 
-## L2-F1 — Gate Gap Equals Integer Slack
+## L2-B — Obstruction Ladder
+
+This group proves the implication from negative parent-anchor clearance to
+integer gate obstruction and active-interval emptiness.
+
+---
+
+## L2-B1 — Gate Gap Integer-Slack Lemma
 
 Let $p$ be the active phase and $t$ a comparison phase.  Assume
 
@@ -134,7 +177,7 @@ The integer slack is
 A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_t.
 ```
 
-**Theorem.**
+**Lemma.**
 
 ```math
 \boxed{
@@ -225,7 +268,7 @@ Consequently,
 
 ---
 
-## L2-F2 — Parent-Anchor Clearance and Obstruction Ladder
+## L2-B2 — Parent-Anchor Obstruction Ladder Theorem
 
 For $p=P+2$ and $t=2$, define
 
@@ -272,7 +315,7 @@ H_p=\varnothing.
 
 **Proof.**
 
-1. By L2-F0,
+1. By L2-A1,
 
    ```math
    q_2(Q_p^{\mathrm{cap}})
@@ -343,7 +386,7 @@ H_p=\varnothing.
 
 12. Thus $\Phi^{\mathbb Z}_{P+2,2}<0$.
 
-13. By L2-F1, $\Phi^{\mathbb Z}_{P+2,2}<0$ implies
+13. By L2-B1, $\Phi^{\mathbb Z}_{P+2,2}<0$ implies
     $\Gamma^{\mathrm{ctr}}_{P+2,2}>0$.
 
 14. A positive lower-gap means the center lower endpoint is strictly above the
@@ -351,7 +394,14 @@ H_p=\varnothing.
 
 ---
 
-## L2-F3 — Profile Recurrence and Green Response
+## L2-C — Profile Response and Repointed Obstruction
+
+This group develops the affine profile recurrence, the Green response formula,
+and the repointed obstruction inequality used by the reflected branch.
+
+---
+
+## L2-C1 — Profile Green Response Lemma
 
 For a row word $w$, define
 
@@ -379,7 +429,7 @@ Let
 F_j^\Delta=(w_j^\Delta-w_j^0)\left(x_j^0+\frac12\right).
 ```
 
-**Theorem.**
+**Lemma.**
 
 ```math
 z_{j+1}=a_j^\Delta z_j+F_j^\Delta.
@@ -490,7 +540,7 @@ A_\Delta=\frac{3^{u_\Delta}}{2^n}<1.
 
 ---
 
-## L2-F4 — Exact Clearance Decomposition
+## L2-C2 — Exact Clearance Decomposition Lemma
 
 Let $r_0$ be a baseline minimizer and define
 
@@ -512,7 +562,7 @@ Define
 \Psi_\Delta=\mu_\Delta m_A^\Delta-x_2^\Delta-\chi_\Delta.
 ```
 
-**Theorem.**
+**Lemma.**
 
 ```math
 \boxed{
@@ -608,7 +658,7 @@ one has
 
 ---
 
-## L2-F5 — Tropical Minimum Response
+## L2-C3 — Tropical Minimum Response Lemma
 
 Let
 
@@ -616,7 +666,7 @@ Let
 g_s^0=x_s^0-m_A^0\ge0.
 ```
 
-**Theorem.**
+**Lemma.**
 
 ```math
 \boxed{
@@ -688,7 +738,7 @@ z_{r_0}-z_{r_\Delta}-g_{r_\Delta}^0.
 
 ---
 
-## L2-F6 — Repointed Obstruction Inequality
+## L2-C4 — Repointed Obstruction Criterion
 
 For a positive-defect minimizer $r_\Delta$, define
 
@@ -699,7 +749,7 @@ T_{\mathrm{drift}}
 -(\mu_\Delta-\mu_0)m_A^0.
 ```
 
-**Theorem.**
+**Criterion.**
 
 ```math
 \mathcal C_\Delta
@@ -733,7 +783,7 @@ z_2-\mu_\Delta z_{s_*}+T_{\mathrm{drift}}
 
 **Proof.**
 
-1. By L2-F4,
+1. By L2-C2,
 
    ```math
    \mathcal C_\Delta
@@ -743,7 +793,7 @@ z_2-\mu_\Delta z_{s_*}+T_{\mathrm{drift}}
    +T_{\mathrm{drift}}.
    ```
 
-2. By L2-F5, for a positive-defect minimizer $r_\Delta$,
+2. By L2-C3, for a positive-defect minimizer $r_\Delta$,
 
    ```math
    \sigma_\Delta
@@ -771,7 +821,7 @@ z_2-\mu_\Delta z_{s_*}+T_{\mathrm{drift}}
    +T_{\mathrm{drift}}.
    ```
 
-5. By L2-F4, $\Psi_\Delta=\Psi_0-\mathcal C_\Delta$.
+5. By L2-C2, $\Psi_\Delta=\Psi_0-\mathcal C_\Delta$.
 
 6. Therefore $\Psi_\Delta<0$ iff $\mathcal C_\Delta>\Psi_0$.
 
@@ -779,7 +829,7 @@ z_2-\mu_\Delta z_{s_*}+T_{\mathrm{drift}}
    move $-\mu_\Delta g_{r_\Delta}^0$ to the right.  This proves the
    equivalence.
 
-8. For any witness $s_*$, L2-F5 gives
+8. For any witness $s_*$, L2-C3 gives
 
    ```math
    \sigma_\Delta\ge z_{r_0}-z_{s_*}-g_{s_*}^0.
@@ -790,7 +840,7 @@ z_2-\mu_\Delta z_{s_*}+T_{\mathrm{drift}}
 
 ---
 
-## L2-F7 — Transport Cocycle
+## L2-C5 — Transport Cocycle Lemma
 
 For a segment word $v=(v_0,\ldots,v_{L-1})$, define
 
@@ -810,7 +860,7 @@ C(v)
 O_i^{\mathrm{after}}(v)=\sum_{s>i}v_s.
 ```
 
-**Theorem.**
+**Lemma.**
 
 ```math
 q_{\mathrm{out}}
@@ -902,7 +952,7 @@ T_{\mathrm{drift}}
 
 ---
 
-## L2-F8 — Two-Arc Repointed Kernel
+## L2-C6 — Two-Arc Repointed Kernel Lemma
 
 Let $s_h$ be a proposed reflected phase.  Define
 
@@ -913,7 +963,7 @@ R^\Delta_{k+1\to2}
 -\mu_\Delta R^\Delta_{k+1\to s_h}.
 ```
 
-**Theorem.**
+**Lemma.**
 
 ```math
 z_2-\mu_\Delta z_{s_h}
@@ -948,7 +998,7 @@ A_\Delta<B_h<1.
 
 **Proof.**
 
-1. Apply L2-F3 at phase $2$:
+1. Apply L2-C1 at phase $2$:
 
    ```math
    z_2=
@@ -956,7 +1006,7 @@ A_\Delta<B_h<1.
    \sum_k R^\Delta_{k+1\to2}F_k^\Delta.
    ```
 
-2. Apply L2-F3 at phase $s_h$:
+2. Apply L2-C1 at phase $s_h$:
 
    ```math
    z_{s_h}=
@@ -1002,7 +1052,7 @@ A_\Delta<B_h<1.
 
 ---
 
-## L2-F9 — Reflected Interval Product and Discrepancy Dictionary
+## L2-C7 — Reflected Interval Product Dictionary Lemma
 
 Assume
 
@@ -1023,7 +1073,7 @@ R^\Delta_{p\to s_h}
 +\epsilon_\Delta R^\Delta_{2\to s_h}.
 ```
 
-**Theorem.**  The leading good-sign condition is the interval product bound
+**Lemma.**  The leading good-sign condition is the interval product bound
 
 ```math
 A_\Delta<B_h<1,
@@ -1075,12 +1125,20 @@ which is governed by the signed discrepancy of the reflected interval.
 
 ---
 
-## L2-F10 — Switch-to-Profile Collapse
+## L2-D — Reflected Minimizer and Endpoint-Root Branch
+
+This group reduces the reflected minimizer to the AB transition-valley
+skeleton, proves the endpoint-root criterion, and identifies the reflected
+parent-anchor cut in the rational mechanical orbit.
+
+---
+
+## L2-D1 — Switch-to-Profile Collapse Lemma
 
 Let $y_q$ denote the cyclic profile on `A -> B` transition valleys.  The
 reflected minimizer problem can be restricted to those valleys.
 
-**Theorem.**  A profile minimum in the positive-defect AB word occurs at an
+**Lemma.**  A profile minimum in the positive-defect AB word occurs at an
 `A -> B` transition valley.
 
 **Proof.**
@@ -1121,7 +1179,7 @@ reflected minimizer problem can be restricted to those valleys.
 
 ---
 
-## L2-F11 — Valley Compression
+## L2-D2 — Valley Compression Lemma
 
 At an `A -> B` transition valley the local bit window is
 
@@ -1129,7 +1187,7 @@ At an `A -> B` transition valley the local bit window is
 10110.
 ```
 
-**Theorem.**  The reflected phase $q_h$ selected by the parent-anchor
+**Lemma.**  The reflected phase $q_h$ selected by the parent-anchor
 convention is an `A -> B` transition valley.
 
 **Proof.**
@@ -1158,12 +1216,12 @@ convention is an `A -> B` transition valley.
    w^\Delta_{q_h-2:q_h+2}=10110.
    ```
 
-8. By L2-F10, this phase is in the valley set to which the profile-minimizer
+8. By L2-D1, this phase is in the valley set to which the profile-minimizer
    problem has been reduced.
 
 ---
 
-## L2-F12 — Run-Level Recurrence
+## L2-D3 — Run-Level Recurrence Lemma
 
 Index `A -> B` transition valleys by $i$, with phase $q_i$, and write the AB
 block word in run pairs
@@ -1178,7 +1236,7 @@ Let
 \phi_i=y_{q_i}+5.
 ```
 
-**Theorem.**
+**Lemma.**
 
 ```math
 \boxed{
@@ -1239,7 +1297,7 @@ H_i=6\left(1-\left(\frac34\right)^{a_i}\right).
 
 ---
 
-## L2-F13 — Contraction-Gap Stack
+## L2-D4 — Contraction-Gap Stack Lemma
 
 Root the run skeleton at the reflected cut $i_h$ and write
 
@@ -1256,7 +1314,7 @@ S_t=\sum_{q=0}^{t-1}
 \left(\prod_{r=q+1}^{t-1}\gamma_r\right)h_q.
 ```
 
-**Theorem.**
+**Lemma.**
 
 ```math
 \phi_t=A_t\phi_0+S_t.
@@ -1333,7 +1391,7 @@ where $P_{\mathrm{cyc}}$ is the full-cycle product.
 
 ---
 
-## L2-F14 — Multiplier Walk Dictionary
+## L2-D5 — Multiplier Walk Dictionary Lemma
 
 For run-prefix counts
 
@@ -1351,7 +1409,7 @@ define
 W(t)=B(t)-\rho_*A(t).
 ```
 
-**Theorem.**
+**Lemma.**
 
 ```math
 \log A_t=\log\left(\frac98\right)W(t).
@@ -1412,7 +1470,7 @@ W(t)>W(m).
 
 ---
 
-## L2-F15 — Rooted AB Christoffel Handoff and Binary Run Skeleton
+## L2-D6 — Rooted AB Christoffel Handoff Lemma
 
 The rooted AB word supplied by **IAP-L1-FP** has block counts
 
@@ -1527,7 +1585,7 @@ W(t)=C(t)-\lambda_*t.
 
 ---
 
-## L2-F16 — Endpoint Roots and Suffix Clearance
+## L2-D7 — Endpoint-Root Suffix-Clearance Criterion
 
 For a cyclic binary skeleton $c$ of length $m$ and one-count $k$, define
 
@@ -1549,7 +1607,7 @@ N_i(L)=\#1([i-L,i)_{\mathrm{cyc}}),
 \mu(i)=\min_{1\le L<m}(\lambda_*L-N_i(L)).
 ```
 
-**Theorem.**
+**Criterion.**
 
 ```math
 i\in E_{\rho_*}
@@ -1614,7 +1672,7 @@ If $D<0$, then $E_{\rho_*}\ne\varnothing$.
 
 ---
 
-## L2-F17 — Finite Critical-Window Maximin Criterion
+## L2-D8 — Finite Critical-Window Maximin Criterion
 
 Assume there are integers $(L_*,p_*)$ with $1\le L_*<m$ such that
 
@@ -1635,7 +1693,7 @@ N_{i_h}(L)
 p_*+\lambda_*(L-L_*).
 ```
 
-**Theorem.**
+**Criterion.**
 
 ```math
 \mu(i_h)=\max_i\mu(i)=\lambda_*L_*-p_*.
@@ -1687,11 +1745,11 @@ If $\lambda_*L_*-p_*>0$, then $i_h\in E_{\rho_*}$.
 
 9. Step 3 proves no other cut has larger clearance.
 
-10. If the common value is positive, L2-F16 gives $i_h\in E_{\rho_*}$.
+10. If the common value is positive, L2-D7 gives $i_h\in E_{\rho_*}$.
 
 ---
 
-## L2-F18 — Active Lower-Approximant Pair
+## L2-D9 — Active Lower-Approximant Pair Lemma
 
 Let
 
@@ -1711,7 +1769,7 @@ p_*=\lfloor\alpha L_*\rfloor,
 \delta_*=f(L_*).
 ```
 
-**Theorem.**
+**Lemma.**
 
 ```math
 \delta_*=\min_{1\le L<m}f(L)>0.
@@ -1750,7 +1808,23 @@ N_i(L_*)\ge p_*
 
 ---
 
-## L2-F19 — Lemma N: Row Upper-Approximant Exclusion
+## L2-D10 — Lemma N: Row Upper-Approximant Exclusion — To Be Proved
+
+**Status.** To be proved.
+
+**Debt L2-D10.a.** Prove the row upper-corridor placement
+
+```math
+\lambda_*<\frac QK.
+```
+
+**Debt L2-D10.b.** Prove that the Farey-neighbor denominator exclusion gives
+
+```math
+m-K\le Q_+,
+\qquad
+K>L_*\Longrightarrow K-L_*<Q_+.
+```
 
 Let
 
@@ -1764,7 +1838,7 @@ K\equiv-k^{-1}\pmod m,
 1\le K<m.
 ```
 
-Let $(L_*,p_*)$ be the active pair from L2-F18.  Define
+Let $(L_*,p_*)$ be the active pair from L2-D9.  Define
 
 ```math
 Q_+
@@ -1777,7 +1851,7 @@ s\ge1:
 
 with $Q_+=+\infty$ if no such denominator occurs.
 
-**Theorem.**
+**Lemma N.**
 
 ```math
 \boxed{
@@ -1801,7 +1875,7 @@ satisfies
 mQ-kK=1.
 ```
 
-**Proof.**
+**Proof route** (conditional on Debt L2-D10.a and L2-D10.b).
 
 1. Since $K\equiv-k^{-1}\pmod m$,
 
@@ -1828,15 +1902,17 @@ mQ-kK=1.
 5. By the standard Farey-neighbor denominator theorem, no reduced rational
    strictly between them has denominator less than $m+K$.
 
-6. The row upper-approximant corridor asserts that $\lambda_*$ lies below
-   this modular upper neighbor:
+6. **[Debt L2-D10.a]**  The row upper-approximant corridor placement
 
    ```math
-   \lambda_*<\frac QK.
+   \lambda_*<\frac QK
    ```
 
-7. Therefore any rational of the form $\lceil s\alpha\rceil/s$ that is below
-   $\lambda_*$ must have denominator outside the post-$K$ and active
+   is the open input to this route; its proof is the content of
+   Debt L2-D10.a.
+
+7. Given step 6, any rational of the form $\lceil s\alpha\rceil/s$ that is
+   below $\lambda_*$ must have denominator outside the post-$K$ and active
    back-distance ranges.
 
 8. This gives
@@ -1847,12 +1923,15 @@ mQ-kK=1.
    K>L_*\Longrightarrow K-L_*<Q_+.
    ```
 
-9. The only outside input in this proof is the classical Farey-neighbor
-   denominator theorem from Hardy--Wright.
+9. The Farey-neighbor denominator theorem (Hardy--Wright) is the only
+   classical input; the row upper-corridor placement is supplied by
+   Debt L2-D10.a.
 
 ---
 
-## L2-F20 — Dangerous-Set Saturation from Lemma N
+## L2-D11 — Dangerous-Set Saturation Lemma
+
+**Status.** Conditional on Lemma N L2-D10.
 
 Let
 
@@ -1862,7 +1941,7 @@ f(L)=\lambda_*L-\lfloor\alpha L\rfloor
 \varepsilon L+\left\{\frac{kL}{m}\right\}.
 ```
 
-**Theorem.**
+**Lemma.**
 
 ```math
 \max_{1\le L<m}f(L)=f(K),
@@ -1918,7 +1997,7 @@ and the dangerous set saturates:
    \lambda_*s\le\lceil s\alpha\rceil.
    ```
 
-8. Since $1\le s<m-K\le Q_+$, the definition of $Q_+$ and Lemma N imply
+8. Since $1\le s<m-K\le Q_+$, the definition of $Q_+$ and L2-D10 imply
    this inequality.
 
 9. Hence $f(K)$ is maximal.
@@ -1959,7 +2038,7 @@ and the dangerous set saturates:
     \lambda_*<\frac{\lceil d\alpha\rceil}{d}.
     ```
 
-17. Lemma N gives $d<Q_+$, so the rational on the right is at least
+17. L2-D10 gives $d<Q_+$, so the rational on the right is at least
     $\lambda_*$.
 
 18. Equality is impossible because $\lambda_*$ is irrational.  Thus the
@@ -1976,7 +2055,7 @@ and the dangerous set saturates:
 
 ---
 
-## L2-F21 — Rational-Rotation Singleton Barrier
+## L2-D12 — Rational-Rotation Singleton Barrier Lemma
 
 Use the lower mechanical convention
 
@@ -2002,7 +2081,7 @@ For a dangerous length $L$, the affine-barrier failure arc is
 [0,\{L\alpha\}).
 ```
 
-**Theorem.**  If $\mathcal D=\{1,\ldots,m-1\}$, then the unique allowed orbit
+**Lemma.**  If $\mathcal D=\{1,\ldots,m-1\}$, then the unique allowed orbit
 point is
 
 ```math
@@ -2044,7 +2123,16 @@ q=m-1.
 
 ---
 
-## L2-F22 — Lemma P: Parent-Anchor Top-Cut Theorem
+## L2-D13 — Lemma P: Parent-Anchor Top-Cut Theorem — To Be Proved
+
+**Status.** To be proved.
+
+**Debt L2-D13.a.** Prove that the reflected parent-anchor AB-boundary
+convention identifies the cut `i_h` with the top mechanical coordinate
+
+```math
+q(i_h)=m-1.
+```
 
 The reflected phase is
 
@@ -2055,7 +2143,7 @@ p=P+2.
 ```
 
 Let the `A -> B` transition phases of the rooted run skeleton be
-$(q_i)_{i\in\mathbb Z/m\mathbb Z}$.  By L2-F11, $q_h$ is one of these phases.
+$(q_i)_{i\in\mathbb Z/m\mathbb Z}$.  By L2-D2, $q_h$ is one of these phases.
 Define the inverse transition-index map
 
 ```math
@@ -2070,7 +2158,7 @@ and set
 i_h=\iota(q_h).
 ```
 
-**Theorem.**
+**Lemma P.**
 
 ```math
 \boxed{
@@ -2084,7 +2172,7 @@ Equivalently,
 q(i_h)=m-1.
 ```
 
-**Proof.**
+**Proof route** (conditional on Debt L2-D13.a).
 
 1. The parent-anchor triangular address from **IAP-L1-FP** fixes the active
    phase $p=P+2$.
@@ -2099,7 +2187,7 @@ q(i_h)=m-1.
    q_h\equiv p+\Chi_{\mathrm{rab}}-h\pmod n.
    ```
 
-4. By L2-F11, $q_h$ is an `A -> B` transition valley.  The run skeleton lists
+4. By L2-D2, $q_h$ is an `A -> B` transition valley.  The run skeleton lists
    all `A -> B` transition phases $q_i$ in cyclic order.
 
 5. By definition, $\iota$ is the inverse map on that list:
@@ -2120,14 +2208,12 @@ q(i_h)=m-1.
    q(i)\equiv q_0+ki\pmod m.
    ```
 
-8. The reflected AB-boundary convention identifies the parent-anchor reflected
-   cut with the top mechanical coordinate:
+8. **[Debt L2-D13.a]**  The reflected AB-boundary convention should identify
+   the parent-anchor reflected cut with the top mechanical coordinate
+   $q(i_h)=m-1$.  This identification is the open input; its proof is the
+   content of Debt L2-D13.a.
 
-   ```math
-   q(i_h)=m-1.
-   ```
-
-9. Substitute the orbit formula from step 7:
+9. Given step 8, substitute the orbit formula from step 7:
 
    ```math
    q_0+ki_h\equiv m-1\pmod m.
@@ -2141,40 +2227,51 @@ q(i_h)=m-1.
 
 ---
 
-## L2-F23 — Reflected Endpoint-Root Membership
+## L2-D14 — Reflected Endpoint-Root Membership Theorem
+
+**Status.** Conditional on Lemma N L2-D10 and Lemma P L2-D13.
 
 **Theorem.**  The reflected parent-anchor cut $i_h$ lies in $E_{\rho_*}$.
 
 **Proof.**
 
-1. By L2-F15, the Layer 2 run skeleton is a balanced binary mechanical
+1. By L2-D6, the Layer 2 run skeleton is a balanced binary mechanical
    skeleton of slope $\alpha=k/m$.
 
-2. By L2-F18, the active pair gives the universal critical-window lower count.
+2. By L2-D9, the active pair gives the universal critical-window lower count.
 
-3. By Lemma N and L2-F20, the dangerous set is all nonzero lengths:
+3. By L2-D10 and L2-D11, the dangerous set is all nonzero lengths:
 
    ```math
    \mathcal D=\{1,\ldots,m-1\}.
    ```
 
-4. By L2-F21, the affine-barrier allowed orbit point is unique and has
+4. By L2-D12, the affine-barrier allowed orbit point is unique and has
    mechanical coordinate $q=m-1$.
 
-5. By Lemma P, the reflected cut $i_h$ has exactly this coordinate.
+5. By L2-D13, the reflected cut $i_h$ has exactly this coordinate.
 
-6. Therefore $i_h$ satisfies the affine barrier in L2-F17.
+6. Therefore $i_h$ satisfies the affine barrier in L2-D8.
 
-7. L2-F17 gives $\mu(i_h)>0$.
+7. L2-D8 gives $\mu(i_h)>0$.
 
-8. L2-F16 gives $i_h\in E_{\rho_*}$.
+8. L2-D7 gives $i_h\in E_{\rho_*}$.
 
 9. Therefore the reflected parent-anchor phase supplies the required
    multiplier-extremal endpoint root.
 
 ---
 
-## L2-F24 — CG-5 Backward Product Source Dominance
+## L2-E — Source Dominance and Reflected Transport Sign
+
+This group proves source dominance at the reflected cut and converts it into
+the reflected product separation needed for the upper transport sign.
+
+---
+
+## L2-E1 — Backward Product Source-Dominance Lemma
+
+**Status.** Conditional on Reflected Endpoint-Root Membership L2-D14, hence ultimately on Lemma N L2-D10 and Lemma P L2-D13.
 
 In the collapsed run-pair window, every run pair is
 
@@ -2184,7 +2281,7 @@ B^{2+c_i}A,
 c_i\in\{0,1\}.
 ```
 
-Therefore L2-F12 gives
+Therefore L2-D3 gives
 
 ```math
 \gamma_i=
@@ -2225,7 +2322,7 @@ For a cut $i$, define the backward length-$L$ product
 
 Let $N_i(L)$ be the number of `1` bits in the backward interval $[i-L,i)$.
 
-**Theorem.**
+**Lemma.**
 
 ```math
 \boxed{
@@ -2300,7 +2397,7 @@ transition cuts.
    \sum_{L=0}^{m-1}\Pi_i(L).
    ```
 
-9. By L2-F20, for every $1\le L<m$,
+9. By L2-D11, for every $1\le L<m$,
 
    ```math
    \lfloor\lambda_*L-\delta_*\rfloor
@@ -2309,7 +2406,7 @@ transition cuts.
    ```
 
 10. By the affine-barrier condition for the reflected cut established in
-    L2-F23,
+    L2-D14,
 
     ```math
     N_{i_h}(L)\le\lfloor\lambda_*L-\delta_*\rfloor.
@@ -2375,7 +2472,8 @@ transition cuts.
 
 21. This proves source dominance.
 
-**Tie refinement.**  Equality can occur only when
+**Remark L2-ER1.** Equality in the Backward Product Source-Dominance Lemma
+L2-E1 can occur only when
 
 ```math
 N_i(L)=N_{i_h}(L)
@@ -2383,14 +2481,15 @@ N_i(L)=N_{i_h}(L)
 0\le L<m
 ```
 
-for the shifted cut.  The expected classification is: primitive skeletons have
-strict inequality for every nonzero shift, while imprimitive skeletons have
-equality exactly at period returns.  This tie classification is a refinement
-of the nonnegativity theorem above.
+for the shifted cut.  This equality classification is not used in the
+Subcycle Product Separation Lemma L2-E2.  If a later strictness argument
+requires it, it should be isolated as a separate periodicity lemma.
 
 ---
 
-## L2-F25 — Source Dominance Gives Subcycle Product Separation
+## L2-E2 — Subcycle Product Separation Lemma
+
+**Status.** Conditional on Backward Product Source-Dominance L2-E1.
 
 Let $i_h$ be the reflected cut and let
 
@@ -2400,7 +2499,7 @@ A_t=\prod_{r=0}^{t-1}\gamma_{i_h+r},
 P_{\mathrm{cyc}}=\prod_{r=0}^{m-1}\gamma_r.
 ```
 
-**Theorem.**  For every nonzero run-prefix length,
+**Lemma.**  For every nonzero run-prefix length,
 
 ```math
 \boxed{
@@ -2417,14 +2516,14 @@ B_t=\frac{P_{\mathrm{cyc}}}{A_t}<1.
 
 **Proof.**
 
-1. L2-F24 proves
+1. L2-E1 proves
 
    ```math
    G_t=\phi_{i_h+t}-\phi_{i_h}\ge0
    \qquad(1\le t<m).
    ```
 
-2. Apply the multiplier conclusion of L2-F13 to this same rooted interval.
+2. Apply the multiplier conclusion of L2-D4 to this same rooted interval.
    Hence
 
    ```math
@@ -2445,11 +2544,13 @@ complementary product with the leading factor in
 B_h=\mu_\Delta R^\Delta_{2\to s_h}
 ```
 
-from L2-F8--L2-F9, including the centered-gate perturbation.
+from L2-C6--L2-C7, including the centered-gate perturbation.
 
 ---
 
-## L2-F26 — Reflected Transport Orientation and Finite Anchor Table
+## L2-E3 — Reflected Transport Orientation Theorem
+
+**Status.** Conditional on Subcycle Product Separation L2-E2 and on the finite local correction table.
 
 Let
 
@@ -2461,14 +2562,14 @@ be the active parent-anchor phase.  Let $s_h$ be the reflected witness phase,
 and let $p^+$ be the next `A -> B` run-skeleton cut at or after $p$ in cyclic
 order.  Let $i_h$ be the run-skeleton index of $s_h$.
 
-Let $B_t$ denote the complementary L2-F25 product from $p^+$ back to the
+Let $B_t$ denote the complementary L2-E2 product from $p^+$ back to the
 reflected cut $i_h$.  Then
 
 ```math
 B_t<1.
 ```
 
-The bit-level transport factor from L2-F9 satisfies
+The bit-level transport factor from L2-C7 satisfies
 
 ```math
 \boxed{
@@ -2539,7 +2640,7 @@ R^\Delta_{p\to s_h}<1.
 
 3. The endpoint $s_h$ is the reflected `A -> B` cut represented by $i_h$.
    Therefore the run-skeleton factor $R^\Delta_{p^+\to s_h}$ is the
-   complementary product $B_t$ from L2-F25:
+   complementary product $B_t$ from L2-E2:
 
    ```math
    R^\Delta_{p^+\to s_h}=B_t.
@@ -2553,7 +2654,7 @@ R^\Delta_{p\to s_h}<1.
    R^\Delta_{p\to p^+}B_t.
    ```
 
-5. If $p=p^+$, then $R^\Delta_{p\to p^+}=1$, so L2-F25 gives
+5. If $p=p^+$, then $R^\Delta_{p\to p^+}=1$, so L2-E2 gives
 
    ```math
    R^\Delta_{p\to s_h}=B_t<1.
@@ -2592,7 +2693,1031 @@ domination.
 
 ---
 
-## L2-FC1 — Conditional Layer 2 Theorem
+## L2-F — Boundary-Contact Clearance Branch
+
+This group proves the exact-contact sub-branch of the Layer 2
+boundary-orientation theorem.  The non-contact mesh-clearance branch remains
+separate unless explicitly added below.
+
+---
+
+## L2-F1 — Contact Branch Definitions
+
+Sections L2-F1 through L2-F12 constitute the formal proof of the
+exact-contact branch of the Layer 2 Debt 2 boundary-orientation problem
+(previously the standalone document **IAP-L2-D2CB-FP**).  The contact branch
+isolates the finite endpoint-contact obstruction and proves that reflected
+exact contacts cannot contribute a strict reverse cross-arc obstruction.  The
+proof is by terminal selected-rank reduction and terminal AB block geometry.
+
+Fix a parent $P/Q_{\mathrm{par}}$ and a determinant-one baseline row
+$(n,u)$:
+
+```math
+Q_{\mathrm{par}}n-Pu=1.
+```
+
+Fix an admissible positive defect $\Delta\ge1$ and put
+
+```math
+U=u_\Delta=u-\Delta,
+\qquad
+L=n-U,
+\qquad
+s=\frac{L}{U},
+\qquad
+\tau=\tau_\Delta=1-s=\frac{U-L}{U}.
+```
+
+The Layer 2 AB regime is
+
+```math
+\frac{11}{7}<\frac nU<\frac85.
+```
+
+Equivalently,
+
+```math
+\frac47<\frac LU<\frac35.
+```
+
+Define the positive-defect AB skeleton parameters
+
+```math
+m=2n-3U,
+\qquad
+k=8U-5n.
+```
+
+Then
+
+```math
+L=3m+k.
+```
+
+The gap-2 support window is
+
+```math
+W=[\tau,1).
+```
+
+It has exactly $L=n-U$ orbit hits among the $U$ support indices.  The AB
+first-return skeleton on these gap-2 hits has $m$ selected $A$-returns and
+$k$ exceptional length increments.
+
+The contact branch studies only exact boundary orbit contacts.  Boundary
+representatives that are not orbit points are assigned to the separate
+mesh-clearance branch.
+
+---
+
+## L2-F2 — Gap-2 Rank Formula Lemma
+
+For $0\le j<U$, define the support-gap rotation point
+
+```math
+\theta_j=\left\{\frac{jn}{U}\right\}.
+```
+
+Define the gap-2 rank before $j$ by
+
+```math
+\ell_W(j)=\#\{0\le a<j:\theta_a\in W\}.
+```
+
+**Lemma.**
+
+```math
+\boxed{
+\ell_W(j)
+=
+\left\lfloor\frac{jn}{U}\right\rfloor-j
+=
+\left\lfloor\frac{j(n-U)}{U}\right\rfloor
+=
+\left\lfloor\frac{jL}{U}\right\rfloor.
+}
+```
+
+**Proof.**
+
+1. Let
+
+   ```math
+   q_j=\left\lfloor\frac{jn}{U}\right\rfloor.
+   ```
+
+2. The support-gap word from **IAP-L1-FP** has gap values $1$ and $2$.
+   Therefore the cumulative support position is
+
+   ```math
+   q_j=\sum_{a<j}g_a.
+   ```
+
+3. Since every gap contributes at least $1$,
+
+   ```math
+   q_j=j+\#\{0\le a<j:g_a=2\}.
+   ```
+
+4. By the support-gap coding, $g_a=2$ iff $\theta_a\in W$.
+
+5. Hence
+
+   ```math
+   q_j=j+\ell_W(j),
+   ```
+
+   so
+
+   ```math
+   \ell_W(j)=q_j-j.
+   ```
+
+6. Substitute the definition of $q_j$:
+
+   ```math
+   \ell_W(j)=\left\lfloor\frac{jn}{U}\right\rfloor-j.
+   ```
+
+7. Since $j$ is an integer,
+
+   ```math
+   \left\lfloor\frac{jn}{U}\right\rfloor-j
+   =
+   \left\lfloor\frac{j(n-U)}{U}\right\rfloor.
+   ```
+
+8. Because $L=n-U$, this gives the displayed formula.
+
+---
+
+## L2-F3 — Boundary Representative Definition
+
+Let the baseline support boundary be
+
+```math
+\tau_0=\frac{2u-n}{u}.
+```
+
+The only first-return boundary representatives that can occur in the contact
+branch are
+
+```math
+\xi_{r,e}=e-rs\pmod1,
+\qquad
+r\in\{0,1,2,3\},
+\qquad
+e\in\{\tau,\tau_0\}.
+```
+
+The bound $r\le3$ is the AB first-return bound: in the Layer 2 AB regime each
+selected block has form
+
+```math
+B^{2+c_i}A,
+\qquad
+c_i\in\{0,1\}.
+```
+
+Thus a first-return cylinder can have no relevant preimage depth exceeding
+$3$ before the selected $A$-return.
+
+---
+
+## L2-F4 — Moving-Boundary Exact-Contact Lemma
+
+Consider the moving boundary side $e=\tau$.
+
+**Lemma.**  For $r=0,1,2,3$, the representative $\xi_{r,\tau}$ is always an
+orbit point, and its support index is
+
+```math
+j(r,\tau)=U-(r+1).
+```
+
+**Proof.**
+
+1. Compute in integer coordinates:
+
+   ```math
+   U\xi_{r,\tau}
+   \equiv
+   U\tau-rUs
+   =
+   (U-L)-rL.
+   ```
+
+2. Since $n=U+L$, this is congruent modulo $U$ to
+
+   ```math
+   U-(r+1)L
+   \equiv
+   -(r+1)L
+   \equiv
+   -(r+1)n
+   \pmod U.
+   ```
+
+3. Therefore
+
+   ```math
+   U\xi_{r,\tau}\equiv -(r+1)n\pmod U.
+   ```
+
+4. The support index $j$ satisfies
+
+   ```math
+   jn\equiv U\xi_{r,\tau}\pmod U.
+   ```
+
+5. Since the row is primitive, $\gcd(n,U)=1$, so multiplication by $n$ is
+   invertible modulo $U$.
+
+6. Thus
+
+   ```math
+   j\equiv -(r+1)\pmod U.
+   ```
+
+7. With $r=0,1,2,3$ and $U>4$ in the Layer 2 regime, the representative in
+   $[0,U)$ is
+
+   ```math
+   j=U-(r+1).
+   ```
+
+---
+
+## L2-F5 — Fixed-Boundary Noncontact Lemma
+
+Consider the fixed baseline boundary side $e=\tau_0$.
+
+**Lemma.**  If the row is primitive and $0<\Delta<u$, then no representative
+$\xi_{r,\tau_0}$ is an exact support-orbit contact.
+
+**Proof.**
+
+1. Exact contact requires
+
+   ```math
+   U\xi_{r,\tau_0}\in\mathbb Z.
+   ```
+
+2. Since $Us=rL$ is integral for integer $r$, this is equivalent to
+
+   ```math
+   U\tau_0\in\mathbb Z.
+   ```
+
+3. Substitute $U=u-\Delta$ and $\tau_0=(2u-n)/u$:
+
+   ```math
+   U\tau_0
+   =
+   (u-\Delta)\frac{2u-n}{u}.
+   ```
+
+4. The integer condition is
+
+   ```math
+   u\mid (u-\Delta)(2u-n).
+   ```
+
+5. Since $u\mid u(2u-n)$, this is equivalent to
+
+   ```math
+   u\mid \Delta(2u-n).
+   ```
+
+6. The primitive row condition gives
+
+   ```math
+   \gcd(u,2u-n)=\gcd(u,n)=1.
+   ```
+
+7. Hence exact contact requires $u\mid\Delta$.
+
+8. This is impossible for $0<\Delta<u$.
+
+9. Therefore the fixed boundary $\tau_0$ contributes only non-contact
+   boundary representatives, which belong to the mesh-clearance branch.
+
+---
+
+## L2-F6 — Terminal Gap-2 Rank Lemma
+
+For the moving boundary contacts, L2-F4 gives $j=U-a$ with
+$a=r+1\in\{1,2,3,4\}$.
+
+**Lemma.**  Their gap-2 ranks are exactly
+
+```math
+\mathcal T
+=
+\left\{
+L-\left\lceil\frac{aL}{U}\right\rceil:
+a=1,2,3,4
+\right\}.
+```
+
+**Proof.**
+
+1. Apply L2-F2 to $j=U-a$:
+
+   ```math
+   \ell_W(U-a)
+   =
+   \left\lfloor\frac{(U-a)L}{U}\right\rfloor.
+   ```
+
+2. Expand:
+
+   ```math
+   \frac{(U-a)L}{U}
+   =
+   L-\frac{aL}{U}.
+   ```
+
+3. Since $L$ is an integer,
+
+   ```math
+   \left\lfloor L-\frac{aL}{U}\right\rfloor
+   =
+   L-\left\lceil\frac{aL}{U}\right\rceil.
+   ```
+
+4. This proves the displayed set.
+
+**Corollary.**  In the Layer 2 AB regime,
+
+```math
+\mathcal T\subseteq\{L-1,L-2,L-3\}.
+```
+
+**Proof.**
+
+1. The AB regime gives
+
+   ```math
+   \frac47<\frac LU<\frac35.
+   ```
+
+2. Therefore
+
+   ```math
+   0<\frac LU<1,
+   \qquad
+   1<\frac{2L}{U}<2,
+   ```
+
+   so
+
+   ```math
+   \left\lceil\frac LU\right\rceil=1,
+   \qquad
+   \left\lceil\frac{2L}{U}\right\rceil=2.
+   ```
+
+3. Also
+
+   ```math
+   \frac{12}{7}<\frac{3L}{U}<\frac95,
+   ```
+
+   hence
+
+   ```math
+   \left\lceil\frac{3L}{U}\right\rceil=2.
+   ```
+
+4. Finally,
+
+   ```math
+   \frac{16}{7}<\frac{4L}{U}<\frac{12}{5},
+   ```
+
+   hence
+
+   ```math
+   \left\lceil\frac{4L}{U}\right\rceil=3.
+   ```
+
+5. Substituting these four ceiling values gives only
+
+   ```math
+   L-1,\quad L-2,\quad L-3.
+   ```
+
+---
+
+## L2-F7 — Selected AB Return Rank Lemma
+
+Let the lower-mechanical AB increment word be
+
+```math
+c_i\in\{0,1\},
+\qquad
+\sum_{i=0}^{m-1}c_i=k.
+```
+
+Choose the gap-2 rank origin so that the first AB block begins at rank $0$.
+Define
+
+```math
+b_0=0,
+\qquad
+b_{i+1}=b_i+3+c_i
+\pmod L.
+```
+
+The selected $A$-return rank of block $i$ is
+
+```math
+a_i=b_{i+1}-1=b_i+2+c_i\pmod L.
+```
+
+Let
+
+```math
+C_i=\sum_{r<i}c_r.
+```
+
+Then, for the lifted representatives $0\le a_i<L$,
+
+```math
+a_i=3i+2+C_{i+1}.
+```
+
+**Proof.**
+
+1. Since $b_0=0$ and $b_{i+1}=b_i+3+c_i$,
+
+   ```math
+   b_i=3i+C_i.
+   ```
+
+2. The selected $A$-return is the final gap-2 rank in the block
+   $B^{2+c_i}A$:
+
+   ```math
+   a_i=b_i+2+c_i.
+   ```
+
+3. Substitute $b_i=3i+C_i$:
+
+   ```math
+   a_i=3i+2+C_i+c_i.
+   ```
+
+4. Since $C_{i+1}=C_i+c_i$, the formula follows.
+
+---
+
+## L2-F8 — Lemma P Tail-Index Reduction Lemma
+
+**Status.** Conditional on Lemma P L2-D13.
+
+Normalize the lower-mechanical coordinate by
+
+```math
+q(i)\equiv q_0+ki\pmod m,
+\qquad
+0\le q(i)<m.
+```
+
+The increment word is
+
+```math
+c_i=1
+\iff
+q(i)\ge m-k.
+```
+
+Lemma P from L2-D13 gives the reflected index $i_h$ by
+
+```math
+q(i_h)=m-1.
+```
+
+**Lemma.**  The reflected selected rank $a_{i_h}$ lies in the terminal set
+$\{L-1,L-2,L-3\}$ iff
+
+```math
+i_h=m-1.
+```
+
+**Proof.**
+
+1. Since $q(i_h)=m-1$, and $m-1\ge m-k$ for $k\ge1$,
+
+   ```math
+   c_{i_h}=1.
+   ```
+
+2. Therefore
+
+   ```math
+   C_{i_h+1}=C_{i_h}+1.
+   ```
+
+3. Define terminal distance
+
+   ```math
+   d_i=L-1-a_i.
+   ```
+
+4. By L2-F7,
+
+   ```math
+   d_i=L-1-(3i+2+C_{i+1}).
+   ```
+
+5. Since $L=3m+k$,
+
+   ```math
+   d_i=3(m-1-i)+k-C_{i+1}.
+   ```
+
+6. For $i=i_h$, step 2 gives
+
+   ```math
+   d_{i_h}=3(m-1-i_h)+k-C_{i_h}-1.
+   ```
+
+7. Because $C_{i_h}\le k-1$,
+
+   ```math
+   k-C_{i_h}-1\ge0.
+   ```
+
+8. Therefore
+
+   ```math
+   d_{i_h}\ge3(m-1-i_h).
+   ```
+
+9. By L2-F6, membership in the terminal contact set
+   $\{L-1,L-2,L-3\}$ requires
+
+   ```math
+   d_{i_h}\in\{0,1,2\}.
+   ```
+
+10. Combining steps 8 and 9 gives
+
+    ```math
+    m-1-i_h=0.
+    ```
+
+11. Hence terminal contact implies $i_h=m-1$.
+
+12. Conversely, suppose $i_h=m-1$.
+
+13. Since $c_{i_h}=1$, the final increment is $c_{m-1}=1$.
+
+14. The total number of ones is $k$, so
+
+    ```math
+    C_{m-1}=k-1.
+    ```
+
+15. By L2-F7,
+
+    ```math
+    a_{m-1}=3(m-1)+2+C_m.
+    ```
+
+16. Since $C_m=k$,
+
+    ```math
+    a_{m-1}=3m-1+k=L-1.
+    ```
+
+17. Thus $a_{i_h}=L-1$, which lies in the terminal set.
+
+18. This proves the equivalence.
+
+---
+
+## L2-F9 — Tail Obstruction Congruence Lemma
+
+Since $q(i_h)=m-1$, the tail condition $i_h=m-1$ is equivalent to
+
+```math
+q(m-1)=m-1.
+```
+
+Using
+
+```math
+q(m-1)\equiv q_0-k\pmod m,
+```
+
+the tail condition is equivalent to
+
+```math
+q_0-k\equiv -1\pmod m,
+```
+
+or
+
+```math
+\boxed{
+q_0\equiv k-1\pmod m.
+}
+```
+
+Thus exact endpoint collision in the contact branch is equivalent to the
+single origin-sensitive lower-mechanical congruence above.
+
+---
+
+## L2-F10 — Parent-Anchor Phase Form Lemma
+
+**Status.** Conditional on Lemma P L2-D13.
+
+Let the Lemma P reflected phase be
+
+```math
+q_h\equiv p+\Chi_{\mathrm{rab}}-h\pmod n,
+\qquad
+p=P+2.
+```
+
+By L2-D13, $q_h$ is an `A -> B` transition phase.  Let $\iota$ be the
+inverse transition-index map on the rooted list of `A -> B` transition phases,
+and set
+
+```math
+i_h=\iota(q_h).
+```
+
+Let the rooted list of `A -> B` transition phases be
+
+```math
+q_0^{AB},q_1^{AB},\ldots,q_{m-1}^{AB},
+```
+
+in the cyclic AB-boundary order used by L2-D13.
+
+Assume the parent-anchor rooting convention
+
+```math
+q_0^{AB}=p.
+```
+
+Then
+
+```math
+i_h=m-1
+\iff
+q_h=q_{m-1}^{AB}
+\iff
+q_h=\operatorname{pred}_{AB}(p).
+```
+
+Equivalently, if
+
+```math
+\delta_{AB}^{-}(p)
+=p-\operatorname{pred}_{AB}(p)\pmod n,
+```
+
+then tail collision is
+
+```math
+\boxed{
+h\equiv \Chi_{\mathrm{rab}}+\delta_{AB}^{-}(p)\pmod n.
+}
+```
+
+**Proof.**
+
+1. By definition of $\iota$, $i_h=m-1$ iff $q_h$ is the final element of the
+   rooted AB-boundary list.
+
+2. Since $q_0^{AB}=p$, the final element $q_{m-1}^{AB}$ is the predecessor of
+   $p$ in the same cyclic AB-boundary order.
+
+3. Thus
+
+   ```math
+   i_h=m-1
+   \iff
+   q_h=\operatorname{pred}_{AB}(p).
+   ```
+
+4. Substitute $q_h\equiv p+\Chi_{\mathrm{rab}}-h$:
+
+   ```math
+   p+\Chi_{\mathrm{rab}}-h
+   \equiv
+   \operatorname{pred}_{AB}(p)
+   \pmod n.
+   ```
+
+5. Rearranging gives
+
+   ```math
+   h\equiv
+   \Chi_{\mathrm{rab}}+
+   p-\operatorname{pred}_{AB}(p)
+   \pmod n.
+   ```
+
+6. This is the displayed congruence.
+
+---
+
+## Remark L2-FR1 — Terminal Selected Rank and Contact-Depth Convention
+
+The tail obstruction has a stable selected-rank form, but its support-index
+representative is convention-sensitive.  The invariant statement is
+
+```math
+i_h=m-1
+\iff
+a_{i_h}=L-1.
+```
+
+The exact moving-boundary contact representatives are independently indexed by
+preimage depth
+
+```math
+j(r,\tau)=U-(r+1),
+\qquad
+r=0,1,2,3.
+```
+
+Their gap-2 ranks are
+
+```math
+\ell_W(j(r,\tau))
+=
+L-\left\lceil\frac{(r+1)L}{U}\right\rceil.
+```
+
+In the Layer 2 AB window this gives the contact-depth table
+
+```math
+\begin{array}{c|c|c}
+r & j(r,\tau) & \ell_W(j(r,\tau)) \\
+\hline
+0 & U-1 & L-1 \\
+1 & U-2 & L-2 \\
+2 & U-3 & L-2 \\
+3 & U-4 & L-3
+\end{array}
+```
+
+Thus terminal selected rank $a_{i_h}=L-1$ coincides in rank with the immediate
+moving-boundary contact $r=0$.  However, the support-index representative of a
+reflected phase can depend on the chosen phase convention while the selected
+rank $i_h$ remains fixed.  Therefore the proof must not use the blanket
+convention-sensitive claim
+
+```math
+i_h=m-1\iff j_h=U-1.
+```
+
+The convention-stable facts are:
+
+```math
+i_h=m-1
+\iff
+a_{i_h}=L-1,
+```
+
+and exact contacts are classified by the finite depth set
+
+```math
+r\in\{0,1,2,3\}.
+```
+
+The terminal orientation problem must therefore be handled at the selected-rank
+seam, rather than by excluding terminal cases or by identifying a single support
+representative.
+
+The exact-contact clearance is proved below by terminal AB block geometry,
+using selected rank and contact depth rather than any support-representative
+convention.
+
+---
+
+## L2-F11 — Terminal Seam Nonreverse Lemma
+
+The reverse cross-arc relation used in the ballot obstruction is strict:
+endpoint ties do not count as reverse crossings, and two ranks contained in
+the same closed AB block are not reverse cross-arc.  A reverse cross-arc pair
+requires endpoints in opposite open arcs in the bad direction.
+
+**Lemma.**  Suppose an active reflected exact-contact collision has terminal
+selected rank
+
+```math
+a_{i_h}=L-1,
+```
+
+equivalently $i_h=m-1$.  Then every moving-boundary exact-contact rank
+associated with this terminal collision lies in the terminal AB block
+
+```math
+B_{\mathrm{term}}=[L-4,L-1].
+```
+
+Consequently the terminal exact-contact presentation is endpoint-tie,
+same-arc, or good-cross; it is not a strict reverse cross-arc ballot
+obstruction.
+
+**Proof.**
+
+1. Since $i_h=m-1$, L2-F8 gives
+
+   ```math
+   c_{m-1}=1.
+   ```
+
+2. By L2-F7, the lifted AB block start coordinates satisfy
+
+   ```math
+   b_i=3i+C_i.
+   ```
+
+3. Since $\sum_i c_i=k$, one has
+
+   ```math
+   C_m=k.
+   ```
+
+4. Since $L=3m+k$,
+
+   ```math
+   b_m=3m+C_m=3m+k=L\equiv0\pmod L.
+   ```
+
+5. The terminal selected rank is
+
+   ```math
+   a_{m-1}=b_m-1=L-1.
+   ```
+
+6. Because $c_{m-1}=1$, the last AB block has length
+
+   ```math
+   3+c_{m-1}=4.
+   ```
+
+7. Therefore its lifted start is
+
+   ```math
+   b_{m-1}=b_m-4=L-4.
+   ```
+
+8. Hence the terminal AB block is precisely
+
+   ```math
+   B_{\mathrm{term}}=[L-4,L-1].
+   ```
+
+9. By L2-F6, the possible moving-boundary exact-contact ranks are
+
+   ```math
+   L-1,\qquad L-2,\qquad L-3.
+   ```
+
+10. Therefore every such rank is contained in
+
+    ```math
+    \{L-1,L-2,L-3\}
+    \subset
+    [L-4,L-1]
+    =
+    B_{\mathrm{term}}.
+    ```
+
+11. Thus the exact-contact presentation is either an endpoint seam contact or
+    a contact internal to the same terminal AB block.
+
+12. By the strict orientation convention at the start of this section, neither
+    a seam endpoint tie nor two ranks in the same closed terminal AB block can
+    be a reverse cross-arc pair.
+
+13. Hence a terminal exact-contact collision is not a strict reverse cross-arc
+    ballot obstruction.
+
+---
+
+## L2-F12 — Exact-Contact Clearance Theorem
+
+**Theorem.**  Every active reflected collision with an exact
+compression-boundary contact in the Layer 2 Debt 2 contact branch is
+nonreverse: it is endpoint-tie, same-arc, or good-cross, and not a strict
+reverse cross-arc ballot obstruction.
+
+**Proof.**
+
+1. By L2-F5, the fixed boundary $\tau_0$ gives no exact orbit contact for
+   admissible primitive positive defects.
+
+2. By L2-F4, the only exact contacts come from the moving boundary $\tau$ with
+   depths
+
+   ```math
+   r\in\{0,1,2,3\},
+   \qquad
+   j(r,\tau)=U-(r+1).
+   ```
+
+3. By L2-F6, their gap-2 ranks lie in
+
+   ```math
+   \{L-1,L-2,L-3\}.
+   ```
+
+4. A reflected collision can occur only if the reflected selected rank
+   $a_{i_h}$ lies in this terminal set.
+
+5. By L2-F8, this is equivalent to
+
+   ```math
+   i_h=m-1.
+   ```
+
+6. By L2-F8 again,
+
+   ```math
+   i_h=m-1
+   \Longrightarrow
+   a_{i_h}=L-1.
+   ```
+
+7. Thus every active reflected exact-contact collision has terminal selected
+   rank.
+
+8. By L2-F11, every terminal selected-rank exact-contact collision is contained
+   in the terminal AB block/seam and is not strict reverse cross-arc.
+
+9. Therefore all exact-contact reflected collisions in this branch are
+   nonreverse.
+
+---
+
+## Remark L2-FR2 — Contact Branch Output
+
+The exact-contact branch is closed by the following chain:
+
+```math
+\begin{gathered}
+\text{reflected collision with exact boundary contact}
+\\
+\Longrightarrow\quad
+a_{i_h}=L-1
+\\
+\Longleftrightarrow\quad
+i_h=m-1
+\\
+\Longrightarrow\quad
+c_{m-1}=1
+\\
+\Longrightarrow\quad
+\text{the collision lies in the terminal block }[L-4,L-1]
+\\
+\Longrightarrow\quad
+\text{the collision is not a strict reverse cross-arc collision.}
+\end{gathered}
+```
+
+Thus the exact endpoint-contact part of Debt 2 is no longer a continuum
+boundary problem and no longer has a terminal-orientation proof debt.  Terminal
+cases are real in the current convention; they are handled as terminal
+AB-block/seam cases, not excluded or collapsed to a single final-support
+representative.
+
+The non-contact boundary representatives remain assigned to the mesh-clearance
+branch:
+
+```math
+\operatorname{mesh}<\operatorname{dist}_{\mathrm{rot}}
+\bigl(\zeta_h,\partial(P_\Delta\cup M_\Delta)\bigr).
+```
+
+Combining exact-contact clearance with the mesh-clearance branch gives the
+boundary-orientation clearance needed to rule out reverse cross-arc ballot
+pairs.
+
+---
+
+## L2-G — Conditional Layer 2 Consequences
+
+This group records the conditional Layer 2 theorem and the resulting
+conditional no-cycle corollary.
+
+---
+
+## L2-G1 — Conditional Layer 2 Theorem
+
+**Status.** Conditional on Lemma N L2-D10, Lemma P L2-D13, and the closure hypotheses TC, LB, and B0.
 
 This section records the exact theorem proved by the formal Layer 2 sequence,
 with hypotheses separated from conclusions.
@@ -2601,7 +3726,7 @@ Let $(n,u_\Delta)$ be a positive-denominator row in the Layer 2 theorem window.
 Assume the Layer 1 parent-anchor handoff supplies data
 
 ```math
-(P,Q,\Delta,h,p,b,t,\Chi_{\mathrm{rab}})
+(P,Q,\Delta,\Pi_*,C_*,h,p,b,t,\Chi_{\mathrm{rab}})
 ```
 
 such that
@@ -2637,7 +3762,7 @@ and
 \Psi_0\le0.
 ```
 
-Then L2-F11, L2-F15, and L2-F18--L2-F26 prove
+Then L2-D2, L2-D6, and L2-D9--L2-E3 prove
 
 ```math
 \boxed{
@@ -2660,7 +3785,7 @@ R^\Delta_{p\to s_h}<1.
 ```
 
 With the closure hypotheses (TC), (LB), and (B0), the obstruction ladder of
-L2-F1--L2-F2 gives the active-interval exclusion
+L2-B1--L2-B2 gives the active-interval exclusion
 
 ```math
 \boxed{
@@ -2678,96 +3803,23 @@ parent-anchor interval $H_p$.
 
 ---
 
-## L2-FC2 — Formal Open Obligations
+## L2-G2 — Conditional No-Cycle Corollary
 
-The endpoint-root and source-dominance branch is closed inside **IAP-L2-FP**.
-The following are the remaining formal obligations needed to turn L2-FC1 into
-a completed no-cycle theorem.
+**Status.** Conditional on all obligations listed in L2-HC1.
 
-1. **L0/L1 interface obligation.**  Prove the quantified handoff
-
-   ```math
-   \tag{I01}
-   \begin{gathered}
-   \text{if }(x_j)_{j\in\mathbb Z/n\mathbb Z}
-   \text{ is a nontrivial positive integer Collatz cycle}
-   \\
-   \text{whose row }(n,u)\text{ survives L0,}
-   \\
-   \text{then there exist }
-   (P,Q,\Delta,h,p,b,t,\Chi_{\mathrm{rab}})
-   \\
-   \text{satisfying the L2-F0 parent-anchor hypotheses,}
-   \\
-   \text{and the cycle-induced integer-admissibility data satisfy }
-   H_p\ne\varnothing.
-   \end{gathered}
-   ```
-
-   This is the precise mathematical debt in the current L0/L1 interface.  L0
-   presently proves only the survivor-strip implication
-
-   ```math
-   0<\varepsilon(n,u)\le \frac{z}{2^{71}},
-   ```
-
-   while L1 supplies local parent-anchor machinery.  The missing formal bridge
-   is the universal reduction from a surviving integer cycle to an active
-   parent-anchor candidate with nonempty admissibility interval $H_p$.
-
-2. **Tie classification refinement.**  Prove the formal alternative
-
-   ```math
-   \tag{TC}
-   \forall\,1\le t<m,\quad
-   G_t>0
-   \quad\text{or}\quad
-   t\text{ is an imprimitive period-return equality case}
-   ```
-
-   and prove that every equality case is harmless for the obstruction ladder.
-
-3. **Leg B transport closure.**  Prove the lower two-arc sign / kernel
-   positivity window, transported source-mass, drift-spike, and small-row
-   estimates needed for
-
-   ```math
-   \tag{LB}
-   \Psi_\Delta<0
-   ```
-
-   once the reflected phase is supplied.  The upper reflected transport sign
-   is closed by L2-F26.  The exact-contact reverse-cross sub-branch of the
-   related boundary-orientation clearance is closed in **IAP-L2-D2CB-FP**:
-   [`abc-layer2-debt2-contact-branch-proof.md`](./abc-layer2-debt2-contact-branch-proof.md).
-
-4. **Determinant-one baseline branch.**  Prove the baseline channel-opening
-   inequality
-
-   ```math
-   \tag{B0}
-   \Psi_0\le0
-   ```
-
-   for determinant-one rows.
-
----
-
-## L2-FC3 — Conditional No-Cycle Corollary
-
-Assume the four obligations in L2-FC2 are discharged.  Then the following
+Assume the obligations in L2-HC1 are discharged.  Then the following
 conditional theorem holds.
 
-**Theorem.**  There is no nontrivial positive integer Collatz cycle.
+**Corollary.**  There is no nontrivial positive integer Collatz cycle.
 
-**Proof.**  Suppose, for contradiction, that
+**Proof.**  Suppose, for contradiction, that there exists a nontrivial
+positive integer cycle; write it as
 
 ```math
-(x_j)_{j\in\mathbb Z/n\mathbb Z}
+\omega(x_\bullet)=(x_j)_{j\in\mathbb Z/n\mathbb Z}.
 ```
 
-is a nontrivial positive integer cycle.  In the notation used by the cycle and
-Layer 0 documents, define
+In the notation used by the cycle and Layer 0 documents, define
 
 ```math
 T_0(x)=\frac{x}{2},
@@ -2822,22 +3874,25 @@ gives
 0<\varepsilon(n,u)\le \frac{z}{2^{71}}.
 ```
 
-By the L0/L1 interface obligation (I01), the surviving cycle supplies Layer 2
-parent-anchor data
+Conditional on I01 (Debt 1 in L2-HC1), the surviving cycle
+$\omega(x_\bullet)$ supplies Layer 2 parent-anchor data
 
 ```math
-(P,Q,\Delta,h,p,b_{\mathrm{ent}},t,\Chi_{\mathrm{rab}})
+(P,Q,\Delta,\Pi_*,C_*,h,p,b,t,\Chi_{\mathrm{rab}})
 ```
 
-for a Layer 2 row $(n,u_\Delta)$, satisfying the L2-F0 hypotheses.  Let
+for the Layer 2 row $(n,u_\Delta)$ with $u_\Delta=u$, satisfying the L2-A1
+hypotheses.  In particular, I01 is responsible for the conclusion
+$H_p\ne\varnothing$; this does not follow from the Layer 2 argument alone.
+Let
 
 ```math
 \mathcal W_{n,u_\Delta,p}
 ```
 
 denote the set of integer-admissible witnesses in this row whose active
-parent-anchor coordinate lies in the interval $H_p$.  The chosen cycle is such
-a witness, so
+parent-anchor coordinate lies in the interval $H_p$.  The cycle
+$\omega(x_\bullet)$ is such a witness, so
 
 ```math
 \omega(x_\bullet)\in\mathcal W_{n,u_\Delta,p}
@@ -2846,7 +3901,7 @@ a witness, so
 \mathcal W_{n,u_\Delta,p}\ne\varnothing.
 ```
 
-By L2-FC1 together with the closure obligations (TC), (LB), and (B0), the same
+By L2-G1 together with the closure obligations (TC), (LB), and (B0), the same
 Layer 2 row and active parent-anchor data satisfy the row-level exclusion
 
 ```math
@@ -2866,7 +3921,110 @@ which contradicts
 ```
 
 Hence no nontrivial positive integer cycle exists, conditional on the
-obligations in L2-FC2.
+obligations in L2-HC1.
+
+---
+
+## L2-H — Remaining Formal Obligations
+
+This group records the exact open obligations that must be discharged to turn
+the conditional Layer 2 theorem into an unconditional cycle-exclusion theorem.
+
+---
+
+## L2-HC1 — Formal Open Obligations
+
+The endpoint-root and source-dominance branch is organized in L2-D and L2-E,
+but remains conditional on Lemma N L2-D10 and Lemma P L2-D13.  The following
+are the remaining formal obligations needed to turn L2-G1 into a completed
+no-cycle theorem.
+
+1. **L0/L1 interface obligation.**  Prove the quantified handoff
+
+   ```math
+   \tag{I01}
+   \begin{gathered}
+   \text{if }(x_j)_{j\in\mathbb Z/n\mathbb Z}
+   \text{ is a nontrivial positive integer Collatz cycle}
+   \\
+   \text{whose row }(n,u)\text{ survives L0,}
+   \\
+   \text{then there exist }
+   (P,Q,\Delta,\Pi_*,C_*,h,p,b,t,\Chi_{\mathrm{rab}})
+   \\
+   \text{satisfying the L2-A1 parent-anchor hypotheses,}
+   \\
+   \text{and the cycle-induced integer-admissibility data satisfy }
+   H_p\ne\varnothing.
+   \end{gathered}
+   ```
+
+   This is the precise mathematical debt in the current L0/L1 interface.  L0
+   presently proves only the survivor-strip implication
+
+   ```math
+   0<\varepsilon(n,u)\le \frac{z}{2^{71}},
+   ```
+
+   while L1 supplies local parent-anchor machinery.  The missing formal bridge
+   is the universal reduction from a surviving integer cycle to an active
+   parent-anchor candidate with nonempty admissibility interval $H_p$.
+
+2. **Lemma N: row upper-approximant exclusion.**  Prove L2-D10, including the
+   row upper-corridor placement and the denominator-exclusion consequences:
+
+   ```math
+   \lambda_*<\frac QK,
+   \qquad
+   m-K\le Q_+,
+   \qquad
+   K>L_*\Longrightarrow K-L_*<Q_+.
+   ```
+
+3. **Lemma P: parent-anchor top-cut theorem.**  Prove L2-D13, namely that the
+   reflected parent-anchor AB-boundary convention identifies the reflected cut
+   with the top mechanical coordinate:
+
+   ```math
+   q(i_h)=m-1.
+   ```
+
+4. **Tie classification refinement, if needed downstream.**  If a later
+   strictness argument requires it, prove the formal alternative
+
+   ```math
+   \tag{TC}
+   \forall\,1\le t<m,\quad
+   G_t>0
+   \quad\text{or}\quad
+   t\text{ is an imprimitive period-return equality case}
+   ```
+
+   and prove that every equality case is harmless for the obstruction ladder.
+
+5. **Leg B transport closure.**  Prove the lower two-arc sign / kernel
+   positivity window, transported source-mass, drift-spike, and small-row
+   estimates needed for
+
+   ```math
+   \tag{LB}
+   \Psi_\Delta<0
+   ```
+
+   once the reflected phase is supplied.  The upper reflected transport sign
+   is closed by L2-E3.  The exact-contact reverse-cross sub-branch of the
+   related boundary-orientation clearance is closed by L2-F1--L2-F12
+   (Debt 2 contact branch, formerly **IAP-L2-D2CB-FP**).
+
+6. **Determinant-one baseline branch.**  Prove the baseline channel-opening
+   inequality
+
+   ```math
+   \tag{B0}
+   \Psi_0\le0
+   ```
+
+   for determinant-one rows.
 
 ---
 

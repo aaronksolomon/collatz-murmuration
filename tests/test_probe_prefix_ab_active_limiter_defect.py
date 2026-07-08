@@ -50,6 +50,11 @@ def test_scan_seed_streams_selected_records() -> None:
         max_window_length=32,
         min_ratio=Fraction(1, 2),
         max_hamming=2,
+        min_length=1,
+        min_loss_over_ab=Fraction(0),
+        require_valid_split=False,
+        require_lossy=False,
+        selection_mode="first",
         max_records=20,
         progress_interval=0,
     )
