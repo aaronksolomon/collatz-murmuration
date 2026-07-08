@@ -48,3 +48,6 @@ notebooks/data/
 # Local editor settings
 .vscode/
 settings.json
+
+# Priority packets — preserve all files including logs and PDFs
+!priority_packet_*/**
