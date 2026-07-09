@@ -4344,3 +4344,111 @@ correct  = -12
 Focused tests are in `tests/test_probe_shifted_a_identity.py`.  The corrected
 formula is now the one recorded in
 `rho-local-ladder-coordinate-bridge-20260709.md`.
+
+### Barrier-coordinate probe (2026-07-09)
+
+GPT-5.5 proposed a stronger coordinate reframing in terms of the two distances
+from the extremal centered-walk barriers:
+
+```math
+h_t=S_{q+t}-S_q\ge0,
+\qquad
+k_t=S_r-S_{r+t}\ge0.
+```
+
+Then
+
+```math
+\Delta_t=h_t+k_t,
+\qquad
+P_r(t)=\frac{tz}{u}-k_t.
+```
+
+With
+
+```math
+B=3^{u-1},
+\qquad
+\lambda=\frac{2^{u+z}}{3^u}>1,
+```
+
+the exact target becomes
+
+```math
+A_q-2A_r
+=
+B\sum_{t=1}^{u-1}
+\lambda^{t/u}
+\left(2^{h_t}-2^{1-k_t}\right).
+```
+
+Thus the mixed zero-return positivity target can be written as
+
+```math
+\sum_{\Delta_t\ge2}
+\lambda^{t/u}
+\left(2^{h_t}-2^{1-k_t}\right)
+>
+\sum_{\Delta_t=0,\ t\ne0}
+\lambda^{t/u}.
+```
+
+For each zero-return block, the intrinsic normalized contribution is
+
+```math
+\mathcal C_j
+=
+\sum_{s=1}^{a_{j+1}-a_j-1}
+\lambda^{s/u}
+\left(
+2^{h_{a_j+s}}-2^{1-k_{a_j+s}}
+\right)
+-
+\mathbf{1}_{j\ge1},
+```
+
+with
+
+```math
+C_j=B\lambda^{a_j/u}\mathcal C_j.
+```
+
+Added `tools/probe_local_ladder_barrier_coords.py` to compute these barrier
+coordinates, normalized block values, and the proposed plateau transport
+inequality.  Every floating barrier margin is cross-checked against the exact
+integer value $(A_q-2A_r)/B$.
+
+Smoke run:
+
+```bash
+uv run python tools/probe_local_ladder_barrier_coords.py \
+  --max-uz 18 \
+  --progress-interval 500 \
+  --heartbeat-seconds 2 \
+  --output-csv working_data/barrier_coords_smoke18.csv \
+  --output-md working_data/barrier_coords_smoke18.md
+```
+
+Results:
+
+| statistic | value |
+|---|---:|
+| rows | 35 |
+| necklaces | 12670 |
+| elapsed | 1.561s |
+| barrier identity errors above tolerance | 0 |
+| nonpositive normalized margins | 0 |
+| necklaces with negative $\mathcal C_j$ | 66 |
+| transport inequality failures | 0 |
+
+Interpretation:
+
+- The barrier-coordinate identity matches the exact integer target across the
+  panel.
+- The global normalized margin is positive wherever checked.
+- Local normalized block positivity is false in the same sense as local
+  $C_j$ positivity: row $(6,6)$, `g=(0,1,1,2,1,1)` has normalized blocks
+  `[0, -1, 8.74485596707819]`.
+- The proposed plateau transport inequality has no failures through
+  `--max-uz 18`, making it the strongest current computational signal for
+  where plateau optimization can enter a proof.

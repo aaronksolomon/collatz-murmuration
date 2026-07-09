@@ -675,6 +675,158 @@ The first old-coefficient failure is row $(u,z)=(3,2)$, gap necklace
 This confirms that the formula above is the verified version to simplify
 further.
 
+## Barrier-Coordinate Normalization
+
+The next coordinate change separates the two distances from the extremal
+centered-walk barriers.  Recall
+
+```math
+\Delta_t
+=
+(S_{q+t}-S_q)+(S_r-S_{r+t}).
+```
+
+Define
+
+```math
+h_t=S_{q+t}-S_q\ge0,
+\qquad
+k_t=S_r-S_{r+t}\ge0.
+```
+
+Then
+
+```math
+\Delta_t=h_t+k_t,
+\qquad
+P_r(t)=\frac{tz}{u}-k_t.
+```
+
+With
+
+```math
+B=3^{u-1},
+\qquad
+\lambda=\frac{2^{u+z}}{3^u}>1,
+```
+
+the weights become
+
+```math
+W_t
+=
+B\lambda^{t/u}2^{-k_t},
+\qquad
+W_t2^{\Delta_t}
+=
+B\lambda^{t/u}2^{h_t}.
+```
+
+Therefore
+
+```math
+A_q-2A_r
+=
+B\sum_{t=1}^{u-1}
+\lambda^{t/u}
+\left(2^{h_t}-2^{1-k_t}\right).
+```
+
+The mixed zero-return positivity target becomes
+
+```math
+\sum_{\Delta_t\ge2}
+\lambda^{t/u}
+\left(2^{h_t}-2^{1-k_t}\right)
+>
+\sum_{\Delta_t=0,\ t\ne0}
+\lambda^{t/u}.
+```
+
+This form makes the debt exactly geometric: at a zero return
+$h_t=k_t=0$, so the negative contribution is $-B\lambda^{t/u}$.
+
+For a zero-return block $[a_j,a_{j+1}]$, define the intrinsic normalized block
+
+```math
+\mathcal C_j
+=
+\sum_{s=1}^{a_{j+1}-a_j-1}
+\lambda^{s/u}
+\left(
+2^{h_{a_j+s}}-2^{1-k_{a_j+s}}
+\right)
+-
+\mathbf{1}_{j\ge1}.
+```
+
+Then
+
+```math
+C_j=B\lambda^{a_j/u}\mathcal C_j.
+```
+
+This removes the trivial geometric scale and isolates the shape of the
+excursion between zero returns.
+
+## Plateau Transport Inequality
+
+The shifted-plateau inequalities suggest a second nonnegative profile
+
+```math
+Z_t
+=
+W_t(2^{\Delta_t}-1)
+=
+B\lambda^{t/u}
+\left(2^{h_t}-2^{-k_t}\right).
+```
+
+For each nontrivial zero return $a$, plateau optimization predicts the
+transport constraint
+
+```math
+\left(1-\lambda^{-a/u}\right)
+\sum_{t>a}Z_t
+\ge
+\left(\lambda^{1-a/u}-1\right)
+\sum_{t<a}Z_t,
+```
+
+equivalently
+
+```math
+\sum_{t>a}Z_t
+\ge
+\frac{\lambda-\lambda^{a/u}}{\lambda^{a/u}-1}
+\sum_{t<a}Z_t.
+```
+
+This does not itself prove the target, but it gives a concrete place where
+plateau optimization controls how surplus is distributed around zero returns.
+
+## Barrier Probe Results
+
+The barrier identities and transport constraints were checked numerically in
+`tools/probe_local_ladder_barrier_coords.py`, with every margin cross-checked
+against the exact integer value $(A_q-2A_r)/B$.
+
+Smoke result for `--max-uz 18`:
+
+| statistic | value |
+|---|---:|
+| rows | 35 |
+| necklaces | 12670 |
+| barrier identity errors above tolerance | 0 |
+| nonpositive normalized margins | 0 |
+| necklaces with negative $\mathcal C_j$ | 66 |
+| transport inequality failures | 0 |
+
+Interpretation: the barrier identity is validated on the small panel, the
+global barrier margin remains positive, local normalized block positivity is
+still false, and the proposed plateau transport inequality survives the tested
+range.
+
 ## Conditional Final Theorem
 
 Assume the Zero-Return Chain Positivity Lemma.  Then every nonbalanced
