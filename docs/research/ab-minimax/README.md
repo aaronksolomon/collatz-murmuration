@@ -18,6 +18,10 @@ its Hamming-2 neighborhood extensions.
 - `h2-algebraic-formalization-program.md` — algebraic formulation program
   behind the H2 mechanics: cyclic word modules, AB necklaces, Green kernels,
   and defect transport.
+- `ab-minimax-integer-obstruction-direction-note.md` — scoped direction note
+  preserving the AB minimax theorem, empirical floor-loss/supply-separation
+  evidence, rho cascade context, and rho local-ladder bridge targets after the
+  Layer 1 selection problem.
 
 ## Deferred (currently dirty)
 

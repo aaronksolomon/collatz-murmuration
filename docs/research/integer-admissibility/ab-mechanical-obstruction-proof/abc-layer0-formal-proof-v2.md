@@ -24,6 +24,13 @@ Collatz cycle in row $(n,u)$ must lie in the thin near-critical strip
 The proof proceeds by first excluding every positive-denominator row outside
 this strip, then applying that exclusion to any hypothetical nontrivial cycle.
 
+Numbering convention:
+
+- Sections I0.1 through L0.6 are imported results, definitions, lemmas, or
+  theorems.
+- Every proof is written as a numbered sequence so that later documents can
+  cite individual proof steps as `L0.x, step y`.
+
 ---
 
 ## Imported results
@@ -192,37 +199,39 @@ Hence every positive integer Collatz cycle has
 \varepsilon(n,u)>0.
 ```
 
-**Proof.**  Compose the accelerated affine maps along one period.  For a parity
-word with $u$ odd steps, there is a positive integer numerator $\rho(b)>0$ such
-that
+**Proof.**
 
-```math
-x_n=\frac{3^u x_0+\rho(b)}{2^n}.
-```
+1. Compose the accelerated affine maps along one period.  For a parity
+   word with $u$ odd steps, there is a positive integer numerator $\rho(b)>0$ such
+   that
 
-Since the orbit is periodic, $x_n=x_0$.  Therefore
+   ```math
+   x_n=\frac{3^u x_0+\rho(b)}{2^n}.
+   ```
 
-```math
-2^n x_0=3^u x_0+\rho(b),
-```
+2. Since the orbit is periodic, $x_n=x_0$.  Therefore
 
-and hence
+   ```math
+   2^n x_0=3^u x_0+\rho(b),
+   ```
 
-```math
-(2^n-3^u)x_0=\rho(b).
-```
+3. and hence
 
-Because $x_0>0$ and $\rho(b)>0$, it follows that
+   ```math
+   (2^n-3^u)x_0=\rho(b).
+   ```
 
-```math
-2^n-3^u>0.
-```
+4. Because $x_0>0$ and $\rho(b)>0$, it follows that
 
-By Definition D0.3, this is equivalent to
+   ```math
+   2^n-3^u>0.
+   ```
 
-```math
-\varepsilon(n,u)>0.
-```
+5. By Definition D0.3, this is equivalent to
+
+   ```math
+   \varepsilon(n,u)>0.
+   ```
 
 ---
 
@@ -235,13 +244,15 @@ floor certificate satisfies
 M(n,u) < \frac{z(n,u)}{\varepsilon(n,u)}.
 ```
 
-**Proof.**  This is the Direct AB Envelope imported from **IAP-CB-FP**, using the notation
+**Proof.**
 
-```math
-z(n,u)=n-u,
-\qquad
-\varepsilon(n,u)=n-u\log_2 3.
-```
+1. This is the Direct AB Envelope imported from **IAP-CB-FP**, using the notation
+
+   ```math
+   z(n,u)=n-u,
+   \qquad
+   \varepsilon(n,u)=n-u\log_2 3.
+   ```
 
 ---
 
@@ -255,19 +266,21 @@ M(n,u)<2^{71},
 
 then $(n,u)$ is excluded.
 
-**Proof.**  Suppose, for contradiction, that $(n,u)$ supports a nontrivial
-positive integer Collatz cycle.  By the defining property of $M(n,u)$, that
-cycle has some coordinate $x$ satisfying
+**Proof.**
 
-```math
-x\le M(n,u)<2^{71}.
-```
+1. Suppose, for contradiction, that $(n,u)$ supports a nontrivial
+   positive integer Collatz cycle.  By the defining property of $M(n,u)$, that
+   cycle has some coordinate $x$ satisfying
 
-By the verified basin input I0.2, the forward orbit of $x$ reaches the trivial
-cycle $\{1,2\}$.  Since $x$ already lies on a periodic orbit, that periodic
-orbit must be $\{1,2\}$.  This contradicts the assumption that the cycle is
-nontrivial.  Therefore $(n,u)$ supports no nontrivial positive integer Collatz
-cycle, so the row is excluded.
+   ```math
+   x\le M(n,u)<2^{71}.
+   ```
+
+2. By the verified basin input I0.2, the forward orbit of $x$ reaches the trivial
+   cycle $\{1,2\}$.  Since $x$ already lies on a periodic orbit, that periodic
+   orbit must be $\{1,2\}$.  This contradicts the assumption that the cycle is
+   nontrivial.  Therefore $(n,u)$ supports no nontrivial positive integer Collatz
+   cycle, so the row is excluded.
 
 ---
 
@@ -281,40 +294,42 @@ cycle, so the row is excluded.
 
 then $(n,u)$ is excluded.
 
-**Proof.**  Since the row is positive-denominator,
+**Proof.**
 
-```math
-\varepsilon(n,u)>0
-\qquad\text{and}\qquad
-z(n,u)=n-u>0.
-```
+1. Since the row is positive-denominator,
 
-The hypothesis gives
+   ```math
+   \varepsilon(n,u)>0
+   \qquad\text{and}\qquad
+   z(n,u)=n-u>0.
+   ```
 
-```math
-\varepsilon(n,u)>\frac{z(n,u)}{2^{71}}.
-```
+2. The hypothesis gives
 
-Dividing by the positive quantity $\varepsilon(n,u)$ and multiplying by
-$2^{71}$ gives
+   ```math
+   \varepsilon(n,u)>\frac{z(n,u)}{2^{71}}.
+   ```
 
-```math
-\frac{z(n,u)}{\varepsilon(n,u)}<2^{71}.
-```
+3. Dividing by the positive quantity $\varepsilon(n,u)$ and multiplying by
+   $2^{71}$ gives
 
-By L0.2,
+   ```math
+   \frac{z(n,u)}{\varepsilon(n,u)}<2^{71}.
+   ```
 
-```math
-M(n,u)<\frac{z(n,u)}{\varepsilon(n,u)}.
-```
+4. By L0.2,
 
-Therefore
+   ```math
+   M(n,u)<\frac{z(n,u)}{\varepsilon(n,u)}.
+   ```
 
-```math
-M(n,u)<2^{71}.
-```
+5. Therefore
 
-By L0.3, $(n,u)$ is excluded.
+   ```math
+   M(n,u)<2^{71}.
+   ```
+
+6. By L0.3, $(n,u)$ is excluded.
 
 ---
 
@@ -336,7 +351,9 @@ n-u\log_2 3>\frac{n-u}{2^{71}}
 
 supports no nontrivial positive integer Collatz cycle.
 
-**Proof.**  This is exactly L0.4, restated as a row-level exclusion theorem.
+**Proof.**
+
+1. This is exactly L0.4, restated as a row-level exclusion theorem.
 
 ---
 
@@ -351,38 +368,40 @@ then
 }
 ```
 
-**Proof.**  By L0.1, the row of any positive integer Collatz cycle is
-positive-denominator, so
+**Proof.**
 
-```math
-\varepsilon(n,u)>0.
-```
+1. By L0.1, the row of any positive integer Collatz cycle is
+   positive-denominator, so
 
-If
+   ```math
+   \varepsilon(n,u)>0.
+   ```
 
-```math
-\varepsilon(n,u)>\frac{z(n,u)}{2^{71}},
-```
+2. If
 
-then L0.5 excludes row $(n,u)$, meaning that no nontrivial positive integer
-cycle can have row $(n,u)$.  This contradicts the hypothesis that the given
-nontrivial cycle has row $(n,u)$.  Therefore
+   ```math
+   \varepsilon(n,u)>\frac{z(n,u)}{2^{71}},
+   ```
 
-```math
-\varepsilon(n,u)\le \frac{z(n,u)}{2^{71}}.
-```
+3. then L0.5 excludes row $(n,u)$, meaning that no nontrivial positive integer
+   cycle can have row $(n,u)$.  This contradicts the hypothesis that the given
+   nontrivial cycle has row $(n,u)$.  Therefore
 
-Combining the two inequalities gives
+   ```math
+   \varepsilon(n,u)\le \frac{z(n,u)}{2^{71}}.
+   ```
 
-```math
-0<\varepsilon(n,u)\le \frac{z(n,u)}{2^{71}},
-```
+4. Combining the two inequalities gives
 
-equivalently,
+   ```math
+   0<\varepsilon(n,u)\le \frac{z(n,u)}{2^{71}},
+   ```
 
-```math
-0<n-u\log_2 3\le \frac{n-u}{2^{71}}.
-```
+5. equivalently,
+
+   ```math
+   0<n-u\log_2 3\le \frac{n-u}{2^{71}}.
+   ```
 
 ---
 

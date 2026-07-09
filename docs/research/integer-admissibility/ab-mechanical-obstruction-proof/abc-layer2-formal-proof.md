@@ -13,7 +13,9 @@ Formal dependencies:
   handoff.
 - **IAP-L1-FP** — ABC Layer 1 Formal Proof.  Supplies the support-gap
   rotation coding, determinant parent address, positive-defect ray algebra,
-  and parent-anchor interface.
+  and conditional parent-anchor algebra.  The existential cycle-to-parent
+  handoff is the explicit obligation I01 in L1.15; its window-entry component
+  I01.a is proved in L1.14, while I01.b and I01.c remain open.
 - **IAP-ABM-FP** — AB Minimax Formal Proof.  Supplies the AB row-minimum
   object $m_A$ and the AB minimax/maximal-floor property.  Current repo
   source: `../ab-minimax/ab-minimax-proof.md`.
@@ -3939,7 +3941,8 @@ but remains conditional on Lemma N L2-D10 and Lemma P L2-D13.  The following
 are the remaining formal obligations needed to turn L2-G1 into a completed
 no-cycle theorem.
 
-1. **L0/L1 interface obligation.**  Prove the quantified handoff
+1. **L0/L1 interface obligation.**  Prove the remaining quantified handoff
+   components I01.b and I01.c stated in IAP-L1-FP, L1.15:
 
    ```math
    \tag{I01}
@@ -3966,9 +3969,9 @@ no-cycle theorem.
    0<\varepsilon(n,u)\le \frac{z}{2^{71}},
    ```
 
-   while L1 supplies local parent-anchor machinery.  The missing formal bridge
-   is the universal reduction from a surviving integer cycle to an active
-   parent-anchor candidate with nonempty admissibility interval $H_p$.
+   L1.14 proves that this strip lies inside the Layer 1 near-critical window.
+   L1.15 isolates the remaining bridge as universal parent selection (I01.b)
+   and cycle-witness transport/nonemptiness (I01.c).
 
 2. **Lemma N: row upper-approximant exclusion.**  Prove L2-D10, including the
    row upper-corridor placement and the denominator-exclusion consequences:

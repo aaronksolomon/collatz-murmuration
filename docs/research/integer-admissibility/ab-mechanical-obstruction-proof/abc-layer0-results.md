@@ -4,6 +4,12 @@ Date: 2026-07-02
 Primary theorem source: [`cycle-length-bound-standalone.md`](../cycle-length-bound-standalone.md)  
 Interpretation note: [`ab-layer0-work.md`](./ab-layer0-work.md)
 
+> **Scope note (2026-07-09).**  Layer 0 provides genuine cycle-facing row
+> restrictions: survivor rows, excess bounds, and near-critical window entry.
+> It does not depend on a specific parity word for a given row.  These results
+> are unaffected by the Layer 1/2 scope correction described in
+> [`cycle-bridge-work.md`](./cycle-bridge-work.md).
+
 This document records the current Layer 0 status for the ABC program.
 Layer 0 is the off-critical / cold-row exclusion stage. Its role is to remove
 rows that are already forced into the verified basin by Archimedean AB-envelope

@@ -5,6 +5,17 @@ Source ledgers: [`abc-layer2-work.md`](./abc-layer2-work.md),
 [`abc-layer2-work-02.md`](./abc-layer2-work-02.md),
 [`abc-layer2-work-03.md`](./abc-layer2-work-03.md)
 
+> **Scope note (2026-07-09).**  These results establish a conditional
+> obstruction inside the parent-anchor channel derived from the AB mechanical
+> word for selected near-critical row families.  The obstruction applies to the
+> mechanical AB necklace and its rooted rotations in those families.  It has
+> not been proved for non-AB words in the same row and is therefore not a
+> cycle exclusion for arbitrary integer-cycle candidates.  The missing
+> cycle-import bridge — showing that a hypothetical cycle word falls inside an
+> obstructed channel — is an open problem.  See
+> [`cycle-bridge-work.md`](./cycle-bridge-work.md) for the corrected framing
+> and planned research directions.
+
 This document collects the algebraic results from the Layer 2 push (sessions
 2026-07-03 to 2026-07-06).  Only results that are algebraically established or
 strongly supported are included.  Numerical observations are referenced briefly

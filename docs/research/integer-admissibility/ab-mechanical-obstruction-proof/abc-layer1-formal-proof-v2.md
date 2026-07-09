@@ -24,6 +24,16 @@ Published dependencies:
 - **Hardy--Wright 2008** for continued fractions, Farey neighbors, and
   intermediate convergents.
 
+Numbering convention:
+
+- Sections L1.0 through L1.15 are formal definitions, criteria, lemmas,
+  propositions, or obligations.
+- Every proof is written as a numbered sequence so that later documents can
+  cite individual proof steps as `L1.x, step y`.
+- A section marked `To Be Proved` is a formal debt, not an established result.
+- Downstream results that use a formal debt must state that dependence
+  explicitly.
+
 ---
 
 ## L1.0 — Layer 0 input and Layer 1 scope
@@ -113,92 +123,94 @@ w\text{ occurs at }j
 \theta_j\in I_w(s).
 ```
 
-**Proof.**  By definition,
+**Proof.**
 
-```math
-q_j=\lfloor jr\rfloor,
-\qquad
-g_j=\lfloor(j+1)r\rfloor-\lfloor jr\rfloor.
-```
+1. By definition,
 
-Write
+   ```math
+   q_j=\lfloor jr\rfloor,
+   \qquad
+   g_j=\lfloor(j+1)r\rfloor-\lfloor jr\rfloor.
+   ```
 
-```math
-jr=\lfloor jr\rfloor+\theta_j,
-\qquad
-0\le\theta_j<1.
-```
+2. Write
 
-Since $r=1+s$,
+   ```math
+   jr=\lfloor jr\rfloor+\theta_j,
+   \qquad
+   0\le\theta_j<1.
+   ```
 
-```math
-(j+1)r=\lfloor jr\rfloor+\theta_j+1+s.
-```
+3. Since $r=1+s$,
 
-Taking floors gives
+   ```math
+   (j+1)r=\lfloor jr\rfloor+\theta_j+1+s.
+   ```
 
-```math
-\lfloor(j+1)r\rfloor
-=
-\lfloor jr\rfloor+1+\lfloor\theta_j+s\rfloor.
-```
+4. Taking floors gives
 
-Because $0<s<1$,
+   ```math
+   \lfloor(j+1)r\rfloor
+   =
+   \lfloor jr\rfloor+1+\lfloor\theta_j+s\rfloor.
+   ```
 
-```math
-\lfloor\theta_j+s\rfloor
-=
-\begin{cases}
-0, & \theta_j<1-s,\\
-1, & \theta_j\ge 1-s.
-\end{cases}
-```
+5. Because $0<s<1$,
 
-Thus
+   ```math
+   \lfloor\theta_j+s\rfloor
+   =
+   \begin{cases}
+   0, & \theta_j<1-s,\\
+   1, & \theta_j\ge 1-s.
+   \end{cases}
+   ```
 
-```math
-g_j=1+\mathbf 1_{\{\theta_j\ge1-s\}}
-=1+\mathbf 1_{\{\{jr\}\ge1-s\}}.
-```
+6. Thus
 
-Next,
+   ```math
+   g_j=1+\mathbf 1_{\{\theta_j\ge1-s\}}
+   =1+\mathbf 1_{\{\{jr\}\ge1-s\}}.
+   ```
 
-```math
-\frac{jn}{u}=q_j+\theta_j.
-```
+7. Next,
 
-Multiplying by $u$ gives
+   ```math
+   \frac{jn}{u}=q_j+\theta_j.
+   ```
 
-```math
-jn=q_j u+u\theta_j,
-```
+8. Multiplying by $u$ gives
 
-so
+   ```math
+   jn=q_j u+u\theta_j,
+   ```
 
-```math
-d_j=jn-q_j u=u\theta_j,
-\qquad
-\theta_j=\frac{d_j}{u}.
-```
+9. so
 
-A finite centered support-gap word imposes finitely many rotation constraints of
-the form
+   ```math
+   d_j=jn-q_j u=u\theta_j,
+   \qquad
+   \theta_j=\frac{d_j}{u}.
+   ```
 
-```math
-\{\theta+\ell s\}\in[0,1-s)
-\qquad\text{or}\qquad
-\{\theta+\ell s\}\in[1-s,1),
-```
+10. A finite centered support-gap word imposes finitely many rotation constraints of
+   the form
 
-for finitely many offsets $\ell$.  In the two-gap Sturmian setting, the
-intersection of these constraints is a connected cylinder interval.  Hence
-there are endpoints $A_w(s)$ and $B_w(s)$ such that
+   ```math
+   \{\theta+\ell s\}\in[0,1-s)
+   \qquad\text{or}\qquad
+   \{\theta+\ell s\}\in[1-s,1),
+   ```
 
-```math
-w\text{ occurs at }j
-\quad\Longleftrightarrow\quad
-\theta_j\in[A_w(s),B_w(s)).
-```
+11. for finitely many offsets $\ell$.  In the two-gap Sturmian setting, the
+   intersection of these constraints is a connected cylinder interval.  Hence
+   there are endpoints $A_w(s)$ and $B_w(s)$ such that
+
+   ```math
+   w\text{ occurs at }j
+   \quad\Longleftrightarrow\quad
+   \theta_j\in[A_w(s),B_w(s)).
+   ```
 
 ---
 
@@ -224,27 +236,29 @@ w\text{ occurs at }j
 0\le\delta_w<u(B_w(s)-A_w(s)).
 ```
 
-**Proof.**  By L1.1,
+**Proof.**
 
-```math
-w\text{ occurs at }j
-\quad\Longleftrightarrow\quad
-A_w(s)\le\theta_j<B_w(s).
-```
+1. By L1.1,
 
-Using $\theta_j=d_j/u$ gives
+   ```math
+   w\text{ occurs at }j
+   \quad\Longleftrightarrow\quad
+   A_w(s)\le\theta_j<B_w(s).
+   ```
 
-```math
-A_w(s)\le\frac{d_j}{u}<B_w(s).
-```
+2. Using $\theta_j=d_j/u$ gives
 
-Since $u>0$, multiply by $u$ and subtract $uA_w(s)$:
+   ```math
+   A_w(s)\le\frac{d_j}{u}<B_w(s).
+   ```
 
-```math
-0\le d_j-uA_w(s)<u(B_w(s)-A_w(s)).
-```
+3. Since $u>0$, multiply by $u$ and subtract $uA_w(s)$:
 
-This is exactly the stated criterion.
+   ```math
+   0\le d_j-uA_w(s)<u(B_w(s)-A_w(s)).
+   ```
+
+4. This is exactly the stated criterion.
 
 ---
 
@@ -287,63 +301,65 @@ then
 \delta=Jn-Pu.
 ```
 
-**Proof.**  For $w=2212121$, the cylinder endpoint data are
+**Proof.**
 
-```math
-A_w(s)=s,
-\qquad
-B_w(s)=3-4s.
-```
+1. For $w=2212121$, the cylinder endpoint data are
 
-Since
+   ```math
+   A_w(s)=s,
+   \qquad
+   B_w(s)=3-4s.
+   ```
 
-```math
-s=r-1=\frac n u-1=\frac{n-u}{u},
-```
+2. Since
 
-we have
+   ```math
+   s=r-1=\frac n u-1=\frac{n-u}{u},
+   ```
 
-```math
-uA_w(s)=us=n-u.
-```
+3. we have
 
-The cylinder width is
+   ```math
+   uA_w(s)=us=n-u.
+   ```
 
-```math
-B_w(s)-A_w(s)=(3-4s)-s=3-5s.
-```
+4. The cylinder width is
 
-Therefore
+   ```math
+   B_w(s)-A_w(s)=(3-4s)-s=3-5s.
+   ```
 
-```math
-u(B_w(s)-A_w(s))=u(3-5s)=3u-5(n-u)=8u-5n=M.
-```
+5. Therefore
 
-Applying L1.2 gives
+   ```math
+   u(B_w(s)-A_w(s))=u(3-5s)=3u-5(n-u)=8u-5n=M.
+   ```
 
-```math
-2212121\text{ occurs at }j
-\quad\Longleftrightarrow\quad
-0\le d_j-(n-u)<M,
-```
+6. Applying L1.2 gives
 
-which is the displayed condition $0\le\delta<M$.
+   ```math
+   2212121\text{ occurs at }j
+   \quad\Longleftrightarrow\quad
+   0\le d_j-(n-u)<M,
+   ```
 
-For the determinant identity,
+7. which is the displayed condition $0\le\delta<M$.
 
-```math
-Jn-Pu=(j-1)n-(q_j-1)u
-=jn-n-q_j u+u
-=jn-q_j u-(n-u).
-```
+8. For the determinant identity,
 
-Since $d_j=jn-q_j u$, this equals
+   ```math
+   Jn-Pu=(j-1)n-(q_j-1)u
+   =jn-n-q_j u+u
+   =jn-q_j u-(n-u).
+   ```
 
-```math
-d_j-(n-u)=\delta.
-```
+9. Since $d_j=jn-q_j u$, this equals
 
-Thus $\delta=Jn-Pu$.
+   ```math
+   d_j-(n-u)=\delta.
+   ```
+
+10. Thus $\delta=Jn-Pu$.
 
 ---
 
@@ -364,24 +380,26 @@ Therefore the union wall-neighborhood condition is
 3u-2n\le\delta<5u-3n.
 ```
 
-**Proof.**  The three displayed intervals are adjacent half-open intervals in
-the same coordinate $\delta$:
+**Proof.**
 
-```math
-[3u-2n,0),
-\qquad
-[0,8u-5n),
-\qquad
-[8u-5n,5u-3n).
-```
+1. The three displayed intervals are adjacent half-open intervals in
+   the same coordinate $\delta$:
 
-Their union is
+   ```math
+   [3u-2n,0),
+   \qquad
+   [0,8u-5n),
+   \qquad
+   [8u-5n,5u-3n).
+   ```
 
-```math
-[3u-2n,5u-3n),
-```
+2. Their union is
 
-which is precisely the stated condition.
+   ```math
+   [3u-2n,5u-3n),
+   ```
+
+3. which is precisely the stated condition.
 
 ---
 
@@ -431,71 +449,73 @@ then
 p-1=q_{Q+1}.
 ```
 
-**Proof.**  In L1.3, the determinant coordinate is
+**Proof.**
 
-```math
-\delta=Jn-Pu,
-\qquad
-J=j-1.
-```
+1. In L1.3, the determinant coordinate is
 
-For $j=Q+1$, we have $J=Q$, so
+   ```math
+   \delta=Jn-Pu,
+   \qquad
+   J=j-1.
+   ```
 
-```math
-\delta=Qn-Pu=1.
-```
+2. For $j=Q+1$, we have $J=Q$, so
 
-If $M>1$, then
+   ```math
+   \delta=Qn-Pu=1.
+   ```
 
-```math
-0\le1<M.
-```
+3. If $M>1$, then
 
-By L1.3, $2212121$ occurs at $j=Q+1$.
+   ```math
+   0\le1<M.
+   ```
 
-To compute $q_{Q+1}$, start from
+4. By L1.3, $2212121$ occurs at $j=Q+1$.
 
-```math
-Qn-Pu=1.
-```
+5. To compute $q_{Q+1}$, start from
 
-Then
+   ```math
+   Qn-Pu=1.
+   ```
 
-```math
-\frac{(Q+1)n}{u}=P+\frac{n+1}{u}.
-```
+6. Then
 
-In the Layer 1 window, $1<n/u<8/5$.  For nontrivial rows in this scope, assume
-$u\ge3$.  Then
+   ```math
+   \frac{(Q+1)n}{u}=P+\frac{n+1}{u}.
+   ```
 
-```math
-1<\frac{n+1}{u}<\frac85+\frac13<2.
-```
+7. In the Layer 1 window, $1<n/u<8/5$.  For nontrivial rows in this scope, assume
+   $u\ge3$.  Then
 
-Hence
+   ```math
+   1<\frac{n+1}{u}<\frac85+\frac13<2.
+   ```
 
-```math
-\left\lfloor\frac{n+1}{u}\right\rfloor=1,
-```
+8. Hence
 
-and therefore
+   ```math
+   \left\lfloor\frac{n+1}{u}\right\rfloor=1,
+   ```
 
-```math
-q_{Q+1}
-=
-\left\lfloor\frac{(Q+1)n}{u}\right\rfloor
-=P+1.
-```
+9. and therefore
 
-With $p=P+2$, this gives
+   ```math
+   q_{Q+1}
+   =
+   \left\lfloor\frac{(Q+1)n}{u}\right\rfloor
+   =P+1.
+   ```
 
-```math
-p-1=P+1=q_{Q+1}.
-```
+10. With $p=P+2$, this gives
 
-**Remark.**  The mild hypothesis $u\ge3$ is automatic for the nontrivial large
-rows targeted by the full integer-admissibility chain.  If Layer 1 is used
-outside that chain, it should be stated explicitly.
+   ```math
+   p-1=P+1=q_{Q+1}.
+   ```
+
+11. **Remark.**  The mild hypothesis $u\ge3$ is automatic for the nontrivial large
+   rows targeted by the full integer-admissibility chain.  If Layer 1 is used
+   outside that chain, it should be stated explicitly.
 
 ---
 
@@ -527,36 +547,38 @@ M_k=8u_k-5n_k=(8B-5A)+k(8Q-5P).
 
 If $P/Q<8/5$, then $M_k$ grows linearly with $k$.
 
-**Proof.**  Substitute $n_k=A+kP$ and $u_k=B+kQ$:
+**Proof.**
 
-```math
-Qn_k-Pu_k
-=
-Q(A+kP)-P(B+kQ)
-=QA+kQP-PB-kPQ.
-```
+1. Substitute $n_k=A+kP$ and $u_k=B+kQ$:
 
-The mixed terms cancel, so
+   ```math
+   Qn_k-Pu_k
+   =
+   Q(A+kP)-P(B+kQ)
+   =QA+kQP-PB-kPQ.
+   ```
 
-```math
-Qn_k-Pu_k=QA-PB=1.
-```
+2. The mixed terms cancel, so
 
-Next,
+   ```math
+   Qn_k-Pu_k=QA-PB=1.
+   ```
 
-```math
-M_k=8u_k-5n_k
-=8(B+kQ)-5(A+kP)
-=(8B-5A)+k(8Q-5P).
-```
+3. Next,
 
-The coefficient of $k$ is positive exactly when
+   ```math
+   M_k=8u_k-5n_k
+   =8(B+kQ)-5(A+kP)
+   =(8B-5A)+k(8Q-5P).
+   ```
 
-```math
-8Q-5P>0,
-```
+4. The coefficient of $k$ is positive exactly when
 
-which is equivalent to $P/Q<8/5$.
+   ```math
+   8Q-5P>0,
+   ```
+
+5. which is equivalent to $P/Q<8/5$.
 
 ---
 
@@ -600,32 +622,34 @@ is equivalent to
 (P+8)\Delta<M_0-1.
 ```
 
-**Proof.**  Substitute $u_\Delta=u-\Delta$:
+**Proof.**
 
-```math
-Qn-Pu_\Delta=Qn-P(u-\Delta)=Qn-Pu+P\Delta=1+P\Delta.
-```
+1. Substitute $u_\Delta=u-\Delta$:
 
-Also,
+   ```math
+   Qn-Pu_\Delta=Qn-P(u-\Delta)=Qn-Pu+P\Delta=1+P\Delta.
+   ```
 
-```math
-M_\Delta=8(u-\Delta)-5n=(8u-5n)-8\Delta=M_0-8\Delta.
-```
+2. Also,
 
-The upper same-cylinder inequality is
+   ```math
+   M_\Delta=8(u-\Delta)-5n=(8u-5n)-8\Delta=M_0-8\Delta.
+   ```
 
-```math
-1+P\Delta<M_0-8\Delta.
-```
+3. The upper same-cylinder inequality is
 
-Equivalently,
+   ```math
+   1+P\Delta<M_0-8\Delta.
+   ```
 
-```math
-(P+8)\Delta<M_0-1.
-```
+4. Equivalently,
 
-The lower inequality $0\le\delta_\Delta$ is automatic for $\Delta\ge0$ and
-$P\ge0$.
+   ```math
+   (P+8)\Delta<M_0-1.
+   ```
+
+5. The lower inequality $0\le\delta_\Delta$ is automatic for $\Delta\ge0$ and
+   $P\ge0$.
 
 ---
 
@@ -665,40 +689,42 @@ one has
 If $\kappa<\log_2 3$, each positive-defect step decreases
 $\mathcal S_\kappa$.
 
-**Proof.**  By definition,
+**Proof.**
 
-```math
-\varepsilon(n,u)=n-u\log_2 3.
-```
+1. By definition,
 
-Substituting $u=\nu_{\max}-\Delta$ gives
+   ```math
+   \varepsilon(n,u)=n-u\log_2 3.
+   ```
 
-```math
-\varepsilon(n,\nu_{\max}-\Delta)
-=n-(\nu_{\max}-\Delta)\log_2 3
-=\varepsilon(n,\nu_{\max})+\Delta\log_2 3.
-```
+2. Substituting $u=\nu_{\max}-\Delta$ gives
 
-Since $z(n,u)=n-u$, replacing $\nu_{\max}$ by $\nu_{\max}-\Delta$ increases
-$z$ by $\Delta$.  Therefore
+   ```math
+   \varepsilon(n,\nu_{\max}-\Delta)
+   =n-(\nu_{\max}-\Delta)\log_2 3
+   =\varepsilon(n,\nu_{\max})+\Delta\log_2 3.
+   ```
 
-```math
-\kappa z(n,\nu_{\max}-\Delta)
-=
-\kappa z(n,\nu_{\max})+\kappa\Delta.
-```
+3. Since $z(n,u)=n-u$, replacing $\nu_{\max}$ by $\nu_{\max}-\Delta$ increases
+   $z$ by $\Delta$.  Therefore
 
-Combining this with the excess identity gives
+   ```math
+   \kappa z(n,\nu_{\max}-\Delta)
+   =
+   \kappa z(n,\nu_{\max})+\kappa\Delta.
+   ```
 
-```math
-\mathcal S_\kappa(n,\nu_{\max}-\Delta)
-=
-\mathcal S_\kappa(n,\nu_{\max})
-+\Delta(\kappa-\log_2 3).
-```
+4. Combining this with the excess identity gives
 
-If $\kappa<\log_2 3$, the coefficient $\kappa-\log_2 3$ is negative, so each
-increase of $\Delta$ decreases $\mathcal S_\kappa$.
+   ```math
+   \mathcal S_\kappa(n,\nu_{\max}-\Delta)
+   =
+   \mathcal S_\kappa(n,\nu_{\max})
+   +\Delta(\kappa-\log_2 3).
+   ```
+
+5. If $\kappa<\log_2 3$, the coefficient $\kappa-\log_2 3$ is negative, so each
+   increase of $\Delta$ decreases $\mathcal S_\kappa$.
 
 ---
 
@@ -749,58 +775,60 @@ k_{\mathrm{cyl}}(\Delta)
 
 the row lies in the same-cylinder, non-CF-small arrival region.
 
-**Proof.**  By L1.6,
+**Proof.**
 
-```math
-M_k=(8B-5A)+k(8Q-5P).
-```
+1. By L1.6,
 
-By L1.7, same-cylinder no-wrap is equivalent to
+   ```math
+   M_k=(8B-5A)+k(8Q-5P).
+   ```
 
-```math
-(P+8)\Delta<M_k-1.
-```
+2. By L1.7, same-cylinder no-wrap is equivalent to
 
-Substitution gives
+   ```math
+   (P+8)\Delta<M_k-1.
+   ```
 
-```math
-(P+8)\Delta
-<
-(8B-5A)+k(8Q-5P)-1.
-```
+3. Substitution gives
 
-In the branch $8Q-5P>0$, this is equivalent to
+   ```math
+   (P+8)\Delta
+   <
+   (8B-5A)+k(8Q-5P)-1.
+   ```
 
-```math
-k>
-\frac{(P+8)\Delta+1-(8B-5A)}{8Q-5P}.
-```
+4. In the branch $8Q-5P>0$, this is equivalent to
 
-The least integer satisfying the strict inequality is the displayed
-floor-plus-one value of $k_{\mathrm{cyl}}(\Delta)$.
+   ```math
+   k>
+   \frac{(P+8)\Delta+1-(8B-5A)}{8Q-5P}.
+   ```
 
-The CF-small branch is
+5. The least integer satisfying the strict inequality is the displayed
+   floor-plus-one value of $k_{\mathrm{cyl}}(\Delta)$.
 
-```math
-\delta_\Delta J<u_{k,\Delta}.
-```
+6. The CF-small branch is
 
-With $J=Q$, $\delta_\Delta=1+P\Delta$, and
-$u_{k,\Delta}=B+kQ-\Delta$, this becomes
+   ```math
+   \delta_\Delta J<u_{k,\Delta}.
+   ```
 
-```math
-(1+P\Delta)Q<B+kQ-\Delta.
-```
+7. With $J=Q$, $\delta_\Delta=1+P\Delta$, and
+   $u_{k,\Delta}=B+kQ-\Delta$, this becomes
 
-Equivalently,
+   ```math
+   (1+P\Delta)Q<B+kQ-\Delta.
+   ```
 
-```math
-k>
-P\Delta+\frac{Q+\Delta-B}{Q}.
-```
+8. Equivalently,
 
-The least integer satisfying this strict inequality is the displayed
-floor-plus-one value of $k_{\mathrm{CFsmall}}(\Delta)$.
+   ```math
+   k>
+   P\Delta+\frac{Q+\Delta-B}{Q}.
+   ```
+
+9. The least integer satisfying this strict inequality is the displayed
+   floor-plus-one value of $k_{\mathrm{CFsmall}}(\Delta)$.
 
 ---
 
@@ -843,43 +871,45 @@ and
 
 Hence $P/J$ is of convergent or intermediate-convergent quality for $n/u$.
 
-**Proof.**  Since $\kappa=J/u$,
+**Proof.**
 
-```math
-\frac1\kappa=\frac uJ.
-```
+1. Since $\kappa=J/u$,
 
-The hypothesis $\delta J<u$ gives
+   ```math
+   \frac1\kappa=\frac uJ.
+   ```
 
-```math
-\delta<\frac uJ=\frac1\kappa.
-```
+2. The hypothesis $\delta J<u$ gives
 
-Also,
+   ```math
+   \delta<\frac uJ=\frac1\kappa.
+   ```
 
-```math
-\frac n u-\frac P J
-=
-\frac{Jn-Pu}{uJ}
-=
-\frac{\delta}{uJ}.
-```
+3. Also,
 
-In the main-cylinder branch, $\delta>0$, so the absolute value is the same.
-The hypothesis $\delta J<u$ implies
+   ```math
+   \frac n u-\frac P J
+   =
+   \frac{Jn-Pu}{uJ}
+   =
+   \frac{\delta}{uJ}.
+   ```
 
-```math
-\frac{\delta}{uJ}<\frac{u/J}{uJ}=\frac1{J^2}.
-```
+4. In the main-cylinder branch, $\delta>0$, so the absolute value is the same.
+   The hypothesis $\delta J<u$ implies
 
-Therefore
+   ```math
+   \frac{\delta}{uJ}<\frac{u/J}{uJ}=\frac1{J^2}.
+   ```
 
-```math
-\left|\frac n u-\frac P J\right|<\frac1{J^2}.
-```
+5. Therefore
 
-By the standard continued-fraction theorem, $P/J$ has convergent or
-intermediate-convergent approximation quality.
+   ```math
+   \left|\frac n u-\frac P J\right|<\frac1{J^2}.
+   ```
+
+6. By the standard continued-fraction theorem, $P/J$ has convergent or
+   intermediate-convergent approximation quality.
 
 ---
 
@@ -927,45 +957,47 @@ The integer expression $\Phi^{\mathbb Z}_{p,t}$ is obtained from the real
 endpoint expression by substituting the integer cap endpoint $\beta_p$ for the
 real cap endpoint.
 
-**Proof.**  The transported coordinate at phase $s$ is
+**Proof.**
 
-```math
-q_s(Q)=\frac{2^{\ell_s}Q-c_s}{\Pi_s}.
-```
+1. The transported coordinate at phase $s$ is
 
-Clearing denominators between the phase-$p$ and phase-$t$ affine forms produces
-coefficient
+   ```math
+   q_s(Q)=\frac{2^{\ell_s}Q-c_s}{\Pi_s}.
+   ```
 
-```math
-A_{p,t}=2^{\ell_t}\Pi_p-2^{\ell_p}\Pi_t
-```
+2. Clearing denominators between the phase-$p$ and phase-$t$ affine forms produces
+   coefficient
 
-and affine constant
+   ```math
+   A_{p,t}=2^{\ell_t}\Pi_p-2^{\ell_p}\Pi_t
+   ```
 
-```math
-B_{p,t}=-c_t\Pi_p+c_p\Pi_t.
-```
+3. and affine constant
 
-Substituting the integer cap endpoint $\beta_p$ yields
+   ```math
+   B_{p,t}=-c_t\Pi_p+c_p\Pi_t.
+   ```
 
-```math
-\Phi^{\mathbb Z}_{p,t}
-=
-A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_t.
-```
+4. Substituting the integer cap endpoint $\beta_p$ yields
 
-Before replacing the real cap endpoint by $\beta_p$, the same cleared
-comparison has real endpoint form
+   ```math
+   \Phi^{\mathbb Z}_{p,t}
+   =
+   A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_t.
+   ```
 
-```math
-\Pi_p\Pi_t
-\left(q_t(Q_p^{\mathrm{cap}})-x_t+\epsilon m_A\right).
-```
+5. Before replacing the real cap endpoint by $\beta_p$, the same cleared
+   comparison has real endpoint form
 
-This proves the algebraic equivalence.
+   ```math
+   \Pi_p\Pi_t
+   \left(q_t(Q_p^{\mathrm{cap}})-x_t+\epsilon m_A\right).
+   ```
 
-**Remark.**  Layer 1 supplies only the endpoint algebra.  Any assertion that a
-particular comparison is dominant belongs to the Layer 2 obstruction argument.
+6. This proves the algebraic equivalence.
+
+7. **Remark.**  Layer 1 supplies only the endpoint algebra.  Any assertion that a
+   particular comparison is dominant belongs to the Layer 2 obstruction argument.
 
 ---
 
@@ -1009,69 +1041,71 @@ A_{P+2,2}
 h=b-p.
 ```
 
-**Proof.**  The segment from phase $2$ to phase $p=P+2$ has length $P$.
-Iterating the accelerated affine transport along this segment gives
+**Proof.**
 
-```math
-q_p(Q)=\frac{\Pi_*q_2(Q)+C_*}{2^P}.
-```
+1. The segment from phase $2$ to phase $p=P+2$ has length $P$.
+   Iterating the accelerated affine transport along this segment gives
 
-Solving for $q_2(Q)$ gives
+   ```math
+   q_p(Q)=\frac{\Pi_*q_2(Q)+C_*}{2^P}.
+   ```
 
-```math
-q_2(Q)=\frac{2^Pq_p(Q)-C_*}{\Pi_*}.
-```
+2. Solving for $q_2(Q)$ gives
 
-At the real cap endpoint, $q_p(Q_p^{\mathrm{cap}})=m_A$, so
+   ```math
+   q_2(Q)=\frac{2^Pq_p(Q)-C_*}{\Pi_*}.
+   ```
 
-```math
-q_2(Q_p^{\mathrm{cap}})
-=
-\frac{2^Pm_A-C_*}{\Pi_*}.
-```
+3. At the real cap endpoint, $q_p(Q_p^{\mathrm{cap}})=m_A$, so
 
-For the coefficient factorization,
+   ```math
+   q_2(Q_p^{\mathrm{cap}})
+   =
+   \frac{2^Pm_A-C_*}{\Pi_*}.
+   ```
 
-```math
-A_{p,2}=2^{\ell_2}\Pi_p-2^{\ell_p}\Pi_2.
-```
+4. For the coefficient factorization,
 
-Because $p=P+2$, the entrance lengths differ by the fixed parent segment:
+   ```math
+   A_{p,2}=2^{\ell_2}\Pi_p-2^{\ell_p}\Pi_2.
+   ```
 
-```math
-\ell_2=\ell_p+P.
-```
+5. Because $p=P+2$, the entrance lengths differ by the fixed parent segment:
 
-The odd multiplier from phase $2$ to phase $p$ is $\Pi_*$, so in the common
-entrance-normalized convention,
+   ```math
+   \ell_2=\ell_p+P.
+   ```
 
-```math
-\Pi_2=\Pi_*\Pi_p.
-```
+6. The odd multiplier from phase $2$ to phase $p$ is $\Pi_*$, so in the common
+   entrance-normalized convention,
 
-Substitution gives
+   ```math
+   \Pi_2=\Pi_*\Pi_p.
+   ```
 
-```math
-A_{P+2,2}
-=
-2^{\ell_p+P}\Pi_p-2^{\ell_p}\Pi_*\Pi_p
-=
-2^{\ell_p}\Pi_p(2^P-\Pi_*).
-```
+7. Substitution gives
 
-With $\ell_p=h$ and $\Pi_p=\Pi_{P+2}$, this is
+   ```math
+   A_{P+2,2}
+   =
+   2^{\ell_p+P}\Pi_p-2^{\ell_p}\Pi_*\Pi_p
+   =
+   2^{\ell_p}\Pi_p(2^P-\Pi_*).
+   ```
 
-```math
-A_{P+2,2}
-=
-2^h\Pi_{P+2}(2^P-\Pi_*).
-```
+8. With $\ell_p=h$ and $\Pi_p=\Pi_{P+2}$, this is
+
+   ```math
+   A_{P+2,2}
+   =
+   2^h\Pi_{P+2}(2^P-\Pi_*).
+   ```
 
 ---
 
-## L1.13 — Layer 1 interface theorem
+## L1.13 — Layer 1 interface summary
 
-**Theorem.**  Let $(n,u)$ be an admissible row satisfying
+**Proposition.**  Let $(n,u)$ be an admissible row satisfying
 
 ```math
 \frac32<\frac n u<\frac85.
@@ -1268,19 +1302,224 @@ survivor-strip bound.
    0<\varepsilon(n,u)\le\frac{z(n,u)}{2^{71}}.
    ```
 
-The theorem follows by collecting these conclusions.
+9. The proposition follows by collecting these conclusions.
+
+---
+
+## L1.14 — Layer 0 survivor-window entry
+
+**Theorem.**  If an admissible row $(n,u)$ satisfies the Layer 0 survivor-strip
+bound
+
+```math
+0<\varepsilon(n,u)\le\frac{z(n,u)}{2^{71}},
+\qquad
+\varepsilon(n,u)=n-u\log_2 3,
+\qquad
+z(n,u)=n-u,
+```
+
+then
+
+```math
+\frac32<\frac n u<\frac85.
+```
+
+Consequently every row of a hypothetical nontrivial positive integer Collatz
+cycle lies in the Layer 1 near-critical window.
+
+**Proof.**
+
+1. Set
+
+   ```math
+   r=\frac n u,
+   \qquad
+   \alpha=\log_2 3,
+   \qquad
+   c=2^{-71}.
+   ```
+
+2. Since $u>0$, divide the survivor-strip inequalities by $u$:
+
+   ```math
+   0<r-\alpha\le c(r-1).
+   ```
+
+3. The strict lower inequality gives $r>\alpha$.  Since
+
+   ```math
+   2^3=8<9=3^2,
+   ```
+
+   taking base-$2$ logarithms and dividing by $2$ gives
+
+   ```math
+   \frac32<\log_2 3=\alpha.
+   ```
+
+   Therefore $r>3/2$.
+
+4. From $r-\alpha\le c(r-1)$,
+
+   ```math
+   r(1-c)\le\alpha-c.
+   ```
+
+   Since $0<c<1$,
+
+   ```math
+   r\le\frac{\alpha-c}{1-c}.
+   ```
+
+5. The exact integer inequality
+
+   ```math
+   3^{80}<2^{127}
+   ```
+
+   gives
+
+   ```math
+   \alpha<\frac{127}{80}.
+   ```
+
+6. Also $c=2^{-71}<1/48$, and hence
+
+   ```math
+   \frac1{80}-\frac35c>0.
+   ```
+
+   Rearranging this inequality gives
+
+   ```math
+   \frac{127}{80}-c
+   <
+   \frac85(1-c).
+   ```
+
+7. Combining steps 4--6 and using $1-c>0$ yields
+
+   ```math
+   r
+   \le\frac{\alpha-c}{1-c}
+   <
+   \frac{\frac{127}{80}-c}{1-c}
+   <
+   \frac85.
+   ```
+
+8. Thus $3/2<r<8/5$.  For a hypothetical nontrivial positive integer cycle,
+   L0.6 supplies the survivor-strip hypothesis, so its row lies in this window.
+
+---
+
+## L1.15 — Cycle-to-parent-anchor handoff
+
+**Status: To Be Proved.**
+
+The proposition L1.13 is a conditional summary of Layer 1 structure.  It does
+not prove that every row surviving Layer 0 has the required parent-anchor data
+or carries the cycle-induced witness into the active interval used by Layer 2.
+The window-entry implication is now proved in L1.14.
+
+The missing handoff is the following quantified statement.
+
+**Handoff obligation I01.**  Let
+
+```math
+(x_k)_{k\in\mathbb Z/n\mathbb Z}
+```
+
+be a nontrivial positive integer Collatz cycle with row $(n,u)$.  Then there
+exist
+
+```math
+(P,Q,\Delta,\Pi_*,C_*,h,p,b,t,\Chi_{\mathrm{rab}})
+```
+
+such that:
+
+1. by L0.6 and L1.14, the cycle row survives Layer 0 and lies in the Layer 1
+   near-critical window,
+
+   ```math
+   0<\varepsilon(n,u)\le\frac{z(n,u)}{2^{71}},
+   \qquad
+   \frac32<\frac n u<\frac85;
+   ```
+
+2. the displayed tuple satisfies all parent-anchor hypotheses of L2-A1,
+   including
+
+   ```math
+   p=P+2,
+   \qquad
+   t=2,
+   \qquad
+   b=p+h,
+   \qquad
+   q_2(Q)=\frac{2^Pq_p(Q)-C_*}{\Pi_*};
+   ```
+
+3. the integer-admissibility data induced by the cycle determine an active
+   parent-anchor candidate in the Layer 2 interval $H_p$, and hence
+
+   ```math
+   H_p\ne\varnothing.
+   ```
+
+For proof construction, I01 separates into the following status ledger.
+
+**I01.a — Window entry: Proved in L1.14.**  Every nontrivial cycle row satisfies
+
+```math
+\frac32<\frac n u<\frac85
+```
+
+by combining L0.6 with the elementary slope estimate in L1.14.
+
+**I01.b — Parent selection: To Be Proved.**  For every row in the scope of
+L1.14, construct the parent fraction and defect data $(P,Q,\Delta)$ and prove
+the hypotheses needed to invoke the determinant-parent and parent-anchor
+results of L1.5 through L1.12.  In particular, a determinant-one identity used
+here must be derived for the selected parent; it cannot be assumed merely
+because L1.5 is available.
+
+The finite queue census through $n<10^{23}$ is supporting evidence only: it
+enumerates rows already generated by the CF/semiconvergent catalog and therefore
+does not prove that every survivor row belongs to that catalog.
+
+**I01.c — Witness transport: To Be Proved.**  Starting from the parity word and
+integer coordinates of the hypothetical cycle, construct the corresponding
+Layer 2 admissibility coordinate and prove that it lies in $H_p$.  The transport
+identity of L1.12 supplies an algebraic coordinate change, but by itself does
+not prove membership or nonemptiness.  A proof must also verify that $H_p$
+encodes necessary conditions for the original cycle witness, rather than only
+for the AB comparison row.
+
+Accordingly the remaining L0/L1-to-L2 handoff debt is exactly I01.b plus I01.c.
+Any final no-cycle theorem using I01 remains conditional until both are
+discharged.
 
 ---
 
 ## Remarks for later documents
 
-1. Cite **L1.13** when a later layer needs the full citable Layer 1 conclusion:
+1. Cite **L1.13** when a later layer needs the conditional Layer 1 summary:
    for any supported admissible row satisfying $3/2<n/u<8/5$, the row has the
    listed support-gap, determinant-parent, positive-defect, CF-small, and
    parent-anchor structure, and also satisfies the Layer 0 survivor-strip
    inequality.
 
-2. Cite **L1.3** when only the main-cylinder determinant address is needed:
+2. Cite **L1.14** for the proved implication from the Layer 0 survivor strip to
+   the Layer 1 near-critical window.
+
+3. Cite **L1.15** for the unproved cycle-to-parent-anchor handoff.  Do not cite
+   L1.13 as establishing the existence of Layer 2 parent data or the
+   nonemptiness of $H_p$.
+
+4. Cite **L1.3** when only the main-cylinder determinant address is needed:
 
    ```math
    2212121\text{ occurs at }j
@@ -1288,13 +1527,13 @@ The theorem follows by collecting these conclusions.
    0\le Jn-Pu<8u-5n.
    ```
 
-3. Cite **L1.5** when using the determinant-one parent fact $Qn-Pu=1$ to force
+5. Cite **L1.5** when using the determinant-one parent fact $Qn-Pu=1$ to force
    $j=Q+1$, $p=P+2$, and $p-1=q_{Q+1}$.
 
-4. Cite **L1.7** and **L1.9** for positive-defect arrival and same-cylinder
+6. Cite **L1.7** and **L1.9** for positive-defect arrival and same-cylinder
    no-wrap calculations.
 
-5. Cite **L1.11** and **L1.12** only for endpoint-algebra and parent-anchor
+7. Cite **L1.11** and **L1.12** only for endpoint-algebra and parent-anchor
    transport.  They do not prove the Layer 2 obstruction.
 
 ---

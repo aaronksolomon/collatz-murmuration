@@ -4001,3 +4001,346 @@ form does not directly apply.  The proof strategy extends if one can show:
 losses are each individually dominated by later surplus terms.  This is the
 **last-term dominance** hypothesis, supported by computational evidence across
 all checked positive-multiplier rows but not yet proved.
+
+### Zero-return block compression (2026-07-09)
+
+This entry records the latest compressed formulation of the zero-return chain
+debt.  It should be read after the centered-walk difference identity
+
+```math
+A_q-2A_r
+=
+\sum_{t=1}^{u-1}
+W_t(2^{\Delta_t}-2),
+\qquad
+W_t=2^t3^{u-1-t}2^{P_r(t)}.
+```
+
+Let
+
+```math
+0=a_0<a_1<\cdots<a_{\ell-1}<u,
+\qquad
+a_\ell=u
+```
+
+be the zero-return chain, so that $\Delta_{a_j}=0$ for $0\le j<\ell$.
+Define the open zero-return intervals
+
+```math
+I_j=\{a_j+1,\ldots,a_{j+1}-1\}.
+```
+
+For each block define
+
+```math
+C_j
+=
+\sum_{t\in I_j}
+W_t(2^{\Delta_t}-2)
+-
+\mathbf{1}_{j\ge1}W_{a_j}.
+```
+
+Then
+
+```math
+A_q-2A_r=\sum_{j=0}^{\ell-1}C_j.
+```
+
+This identity is just a partition of the original sum.  The open intervals
+$I_j$ contain all nonzero-return times.  The zero-return losses inside
+$1\le t<u$ occur exactly at $a_j$ for $1\le j<\ell$, each contributing
+$W_{a_j}(2^0-2)=-W_{a_j}$.  The endpoint $a_0=0$ is outside the original
+$t=1,\ldots,u-1$ sum, and $a_\ell=u$ is only a closing marker, so neither is
+counted as an interior loss.
+
+Equivalently, for $t=a_j+s$, set
+
+```math
+\widehat W_{j,s}
+=
+\frac{W_{a_j+s}}{W_{a_j}}
+=
+\left(\frac23\right)^s
+2^{P_r(a_j+s)-P_r(a_j)}
+```
+
+and
+
+```math
+E_j
+=
+\sum_{s=1}^{a_{j+1}-a_j-1}
+\widehat W_{j,s}
+(2^{\Delta_{a_j+s}}-2).
+```
+
+Then
+
+```math
+C_j=W_{a_j}(E_j-\mathbf{1}_{j\ge1}),
+```
+
+and the remaining positivity target is
+
+```math
+W_{a_0}E_0
++
+\sum_{j=1}^{\ell-1}
+W_{a_j}(E_j-1)
+>0.
+```
+
+The normalized weight formula follows from
+
+```math
+\frac{W_{a_j+s}}{W_{a_j}}
+=
+\frac{2^{a_j+s}3^{u-1-a_j-s}2^{P_r(a_j+s)}}
+{2^{a_j}3^{u-1-a_j}2^{P_r(a_j)}}
+=
+\left(\frac23\right)^s
+2^{P_r(a_j+s)-P_r(a_j)}.
+```
+
+Since the $a_j$ are exactly the zero returns, every $t\in I_j$ satisfies
+$\Delta_t>0$.  Hence every internal block contribution is nonnegative:
+$\Delta_t=1$ is neutral and $\Delta_t\ge2$ is surplus.  Each block now has
+explicit zero-return debt, $\mathbf{1}_{j\ge1}W_{a_j}$, and explicit internal
+surplus, $W_{a_j}E_j$.
+
+This formulation is useful because it turns the remaining theorem into a
+weighted block repayment statement.  A failed local-ladder inequality would
+require the positive internal surpluses in the open intervals to satisfy
+
+```math
+W_{a_0}E_0
++
+\sum_{j=1}^{\ell-1}
+W_{a_j}E_j
+\le
+\sum_{j=1}^{\ell-1}W_{a_j}.
+```
+
+Thus any proof can now focus on zero-return blocks as the primitive accounting
+units: either each debt is repaid by later interval surplus, or an unrepaid
+chain must force the periodic balanced structure excluded by hypothesis.
+
+The next proof attempts should be tested in increasing strength:
+
+1. **Total block surplus.**  Prove directly that
+
+```math
+W_{a_0}E_0+\sum_{j=1}^{\ell-1}W_{a_j}E_j
+>
+\sum_{j=1}^{\ell-1}W_{a_j}.
+```
+
+2. **Prefix or ordered domination.**  After fixing the canonical ordering
+   $a_0=0$, test whether there is a natural prefix domination statement
+
+```math
+\sum_{j=0}^{k}W_{a_j}E_j
+>
+\sum_{j=1}^{k}W_{a_j},
+```
+
+or a related domination over maximal excursions between repeated plateau
+states.
+
+3. **Cycle-average domination.**  Rephrase the target as the weighted average
+   inequality
+
+```math
+\frac{\sum_j W_{a_j}E_j}{\sum_j W_{a_j}}
+>
+1-\frac{W_{a_0}}{\sum_j W_{a_j}}.
+```
+
+4. **Plateau-optimization inequality.**  Use the special choice
+
+```math
+q\in\arg\max_{S_i=\min S}A_i,
+\qquad
+r\in\arg\min_{S_i=\max S}A_i
+```
+
+to force the weighted average of $E_j$ above the debt threshold.  This is the
+most plausible closing mechanism: if all zero-return blocks were underfunded,
+then shifting to another simultaneous extremal return should improve the
+chosen $(q,r)$, contradicting plateau optimization.
+
+### Zero-return block probe smoke results (2026-07-09)
+
+Added `tools/probe_local_ladder_zero_blocks.py` to audit the exact block
+compression directly.  The tool enumerates nonbalanced positive-multiplier gap
+necklaces, uses the plateau-optimized extremal pair, computes the zero-return
+blocks $C_j$ and normalized surplus values $E_j$, and verifies
+
+```math
+\sum_j C_j=A_q-2A_r.
+```
+
+Focused regression tests are in `tests/test_probe_local_ladder_zero_blocks.py`.
+
+Smoke runs:
+
+| run | rows | necklaces | elapsed | identity failures | $A_q-2A_r\le0$ | negative-$C_j$ necklaces | nonpositive-prefix necklaces |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| `--max-uz 8` | 5 | 18 | 0.001s | 0 | 0 | 0 | 1 |
+| `--max-uz 12` | 14 | 242 | 0.012s | 0 | 0 | 1 | not recorded in console |
+| `--max-uz 14` | 19 | 997 | 0.064s | 0 | 0 | 4 | recorded in markdown |
+| `--max-uz 18` | 35 | 12670 | 1.252s | 0 | 0 | 66 | 533 |
+
+The `--max-uz 18` durable outputs are:
+
+- `working_data/zero_return_blocks_smoke18.csv`
+- `working_data/zero_return_blocks_smoke18.md`
+
+Interpretation:
+
+- The exact compression is validated on the small-row panel.
+- Global plateau-optimized positivity remains intact on the same range as the
+  older chain-charging probe.
+- Pointwise block positivity is false: negative $C_j$ appears already in row
+  $(6,6)$, for example `g=(0,1,1,2,1,1)` has
+  $C=(0,-324,1936)$ and total $A_q-2A_r=1612$.
+- Prefix domination is also too strong without further re-rooting or excursion
+  selection; 533 necklaces have nonpositive prefix margin by `--max-uz 18`.
+
+### Shifted zero-return pair probe (2026-07-09)
+
+The next GPT-5.5 suggestion was to make plateau optimization visible by
+comparing the original extremal pair with shifted zero-return pairs.  For each
+zero return $a_j$, define
+
+```math
+q_j=q+a_j,\qquad r_j=r+a_j\pmod u.
+```
+
+Since $a_j$ is a zero return, $(q_j,r_j)$ is again a simultaneous extremal
+pair:
+
+```math
+S_{q_j}=\min S,\qquad S_{r_j}=\max S.
+```
+
+Plateau optimization therefore implies
+
+```math
+A_{q_j}\le A_q,\qquad A_{r_j}\ge A_r.
+```
+
+Define
+
+```math
+D_j=A_{q_j}-2A_{r_j}.
+```
+
+The probe now outputs the shifted table fields:
+
+- `D_shifts`: the values $D_j$;
+- `Aq_drops`: $A_q-A_{q_j}$;
+- `Ar_raises`: $A_{r_j}-A_r$;
+- `D_minus_next`: $D_j-D_{j+1}$, cyclically;
+- `prefix_C_before`: $\sum_{h<j}C_h$;
+- candidate sign-match counts for:
+  - Candidate A: $D_j-D_{j+1}$ has the same sign as $C_j$;
+  - Candidate B: $D_0-D_j$ has the same sign as $\sum_{h<j}C_h$.
+
+Fresh smoke run:
+
+```bash
+uv run python tools/probe_local_ladder_zero_blocks.py \
+  --max-uz 18 \
+  --progress-interval 500 \
+  --heartbeat-seconds 2 \
+  --output-csv working_data/zero_return_blocks_shift_smoke18.csv \
+  --output-md working_data/zero_return_blocks_shift_smoke18.md
+```
+
+Results:
+
+| statistic | value |
+|---|---:|
+| rows | 35 |
+| necklaces | 12670 |
+| elapsed | 1.343s |
+| identity failures | 0 |
+| $A_q-2A_r\le0$ | 0 |
+| plateau shifted-pair violations | 0 |
+| Candidate A sign-pattern failures | 12670 |
+| Candidate B sign-pattern failures | 620 |
+
+Interpretation:
+
+- The plateau inequalities $A_{q_j}\le A_q$ and $A_{r_j}\ge A_r$ hold on every
+  shifted zero-return pair in this panel.  This validates the proposed place
+  for plateau optimization to enter.
+- Raw Candidate A is false even in trivial one-block cases, so
+  $D_j-D_{j+1}$ is not directly sign-controlled by $C_j$.
+- Candidate B is also false as a global sign pattern, though it survives many
+  rows.  The useful object is therefore not a bare sign rule, but an exact
+  identity or inequality for $A_q-A_{q+a_j}$ and $A_{r+a_j}-A_r$.
+- On the first negative-block witness `g=(0,1,1,2,1,1)` in row $(6,6)$:
+
+```text
+D        = [1612, 428, -460]
+Aq_drop  = [0, 592, 1036]
+Ar_raise = [0, 296, 518]
+C        = [0, -324, 1936]
+```
+
+  Plateau optimization is visible in the nonnegative `Aq_drop` and `Ar_raise`
+  values, but the remaining algebra must explain how those one-sided drops
+  force enough global block surplus.
+
+### Shifted \(A\)-identity verification (2026-07-09)
+
+GPT-5.5 added a shifted-root formula for the exact quantity
+
+```math
+A_i-2^pA_{i+a},
+\qquad
+p=P_i(a),
+```
+
+and flagged that it is index-sensitive around the wrapped endpoint.  Added
+`tools/probe_shifted_a_identity.py` to compare the displayed identity against
+direct computation of $A_i$ and $A_{i+a}$.
+
+The verification caught an off-by-a-factor coefficient in the displayed middle
+sum.  The reindexed first sum contributes $(3/2)^a$, so the verified middle
+coefficient is
+
+```math
+1-\left(\frac32\right)^a,
+```
+
+not
+
+```math
+1-\frac{3^a}{4^a}.
+```
+
+Smoke runs:
+
+| run | cases checked | old-coefficient failures | corrected-coefficient failures |
+|---|---:|---:|---:|
+| `--max-uz 8` | 456 | 279 | 0 |
+| `--max-uz 12` | 12192 | 9305 | 0 |
+| `--max-uz 14` | 62924 | 50877 | 0 |
+
+First failure for the old coefficient:
+
+```text
+row=(3,2), g=(0,0,2), root=0, shift=1
+direct   = -12
+old form = -9
+correct  = -12
+```
+
+Focused tests are in `tests/test_probe_shifted_a_identity.py`.  The corrected
+formula is now the one recorded in
+`rho-local-ladder-coordinate-bridge-20260709.md`.

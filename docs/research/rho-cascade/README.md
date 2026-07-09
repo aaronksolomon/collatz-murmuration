@@ -16,6 +16,10 @@ conjecture, and modular divisibility probes.
   transfers, centered-walk slack, primitive-row proof, and remaining
   nonprimitive obstruction.  Treated as a working conjecture; proof closure
   deferred.
+- `rho-local-ladder-coordinate-bridge-20260709.md` — condensed GPT-5.5
+  refinement: one-bit rooted $F_i(g)=\rho_i(b(g))$ bridge, formal coordinates
+  $X_i=F_i/D$, adjacent-root orbit recurrence, and the remaining zero-return
+  chain positivity debt.
 - `local-ladder-plain-english.md` — non-technical summary of the local ladder
   conjecture: what $\rho$ is, why it matters, and what the conjecture says
   about fixed-row cyclic $\rho_{\min}$ geometry.

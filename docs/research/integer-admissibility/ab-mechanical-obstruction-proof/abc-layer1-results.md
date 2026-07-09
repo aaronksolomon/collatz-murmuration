@@ -3,6 +3,15 @@
 Date: 2026-07-02  
 Source ledger: [`abc-layer1-work.md`](./abc-layer1-work.md)
 
+> **Scope note (2026-07-09).**  These results describe the geometry of the AB
+> mechanical (Christoffel) word for a given near-critical row: its support-gap
+> structure, rooted rotations, local Sturmian factors, determinant/cylinder
+> addresses, and selected parent-anchor row families.  They are not a proved
+> cycle-import mechanism.  A hypothetical integer cycle carries an arbitrary
+> parity word; Layer 1 alone does not force that word into the mechanical
+> support-gap corridor.  See [`cycle-bridge-work.md`](./cycle-bridge-work.md)
+> for the corrected framing and the bridge problem statement.
+
 This document collects the theorem-grade algebraic results from the Layer 1
 push (sessions 2026-07-01 to 2026-07-02).  Only algebraically established results
 are included — data-only observations, stepping-stone probes, and heuristic
@@ -26,6 +35,50 @@ g_j = q_{j+1} - q_j.
 
 The near-critical slope range $\frac{3}{2} < r < \frac{8}{5}$ captures
 $\frac{n}{u} \approx \log_2 3$.
+
+---
+
+## R0 — Layer 0 Survivor-Window Entry
+
+Let $\alpha=\log_2 3$ and $c=2^{-71}$.  If a row satisfies the Layer 0
+survivor-strip bound, then division by $u>0$ gives
+
+```math
+0<r-\alpha\le c(r-1).
+```
+
+Thus $r>\alpha>3/2$.  The upper inequality gives
+
+```math
+r\le\frac{\alpha-c}{1-c}.
+```
+
+Using the exact integer bounds
+
+```math
+3^{80}<2^{127},
+\qquad
+2^{71}>48,
+```
+
+we have $\alpha<127/80$ and $c<1/48$, whence
+
+```math
+\frac{\alpha-c}{1-c}
+<
+\frac{\frac{127}{80}-c}{1-c}
+<
+\frac85.
+```
+
+Therefore every Layer 0 survivor row lies in the Layer 1 near-critical window:
+
+```math
+\frac32<\frac n u<\frac85.
+```
+
+**Status**: Proved in IAP-L1-FP, L1.14.  This is the discharged I01.a
+window-entry obligation.
 
 ---
 
@@ -415,6 +468,20 @@ Parent-anchor endpoint interface:
 5. **Defect penalty**: $\delta > 1$ should remove the determinant-one negative
    block, explaining why positive-defect same-cylinder rows do not automatically
    inherit it.
+
+Before these conditional Layer 2 obligations can be applied to an arbitrary
+hypothetical cycle, two Layer 1 interface debts remain:
+
+1. **I01.b — universal parent selection.**  Prove that every survivor row
+   supplied by R0 admits parent/defect data satisfying the hypotheses of the
+   parent-anchor construction.  The finite queue census is evidence within the
+   preselected CF/semiconvergent catalog, not a universal row classification.
+2. **I01.c — cycle-witness transport.**  Prove that the integer data of the
+   original hypothetical cycle produce an admissible parent-anchor coordinate
+   in $H_p$.  In particular, verify that $H_p$ expresses necessary conditions
+   on the original cycle witness and not only on its AB comparison row.
+
+These are formalized in IAP-L1-FP, L1.15.
 
 A plausible Layer 2 normal form is
 
