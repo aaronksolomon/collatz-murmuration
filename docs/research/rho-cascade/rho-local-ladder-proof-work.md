@@ -4440,6 +4440,7 @@ Results:
 | nonpositive normalized margins | 0 |
 | necklaces with negative $\mathcal C_j$ | 66 |
 | transport inequality failures | 0 |
+| barycentric $\sigma_a$ failures | 0 |
 
 Interpretation:
 
@@ -4452,3 +4453,612 @@ Interpretation:
 - The proposed plateau transport inequality has no failures through
   `--max-uz 18`, making it the strongest current computational signal for
   where plateau optimization can enter a proof.
+
+### Barycentric sigma constants (2026-07-09)
+
+GPT-5.5 simplified the transport inequality further by using
+
+```math
+\theta_t=\lambda^{t/u}.
+```
+
+For a zero return $a$, define
+
+```math
+c_a=\frac{\theta_a-1}{\lambda-1},
+\qquad
+T_Z=\sum_t Z_t,
+\qquad
+F_Z(a)=\sum_{t<a}Z_t.
+```
+
+The transport inequality
+
+```math
+\left(1-\lambda^{-a/u}\right)\sum_{t>a}Z_t
+\ge
+\left(\lambda^{1-a/u}-1\right)\sum_{t<a}Z_t
+```
+
+is equivalent to the barycentric CDF bound
+
+```math
+F_Z(a)\le c_aT_Z.
+```
+
+Thus the natural slack is
+
+```math
+\sigma_a=c_aT_Z-F_Z(a)\ge0.
+```
+
+The constants are forced by endpoint geometry in the interval
+$1\le\theta\le\lambda$:
+
+```math
+c_a=\frac{\theta_a-1}{\lambda-1},
+\qquad
+1-c_a=\frac{\lambda-\theta_a}{\lambda-1}.
+```
+
+The barrier probe now records `theta_values`, `c_values`, `sigma_values`,
+`min_sigma`, and four natural gamma-weighted slack sums:
+
+```math
+\gamma_a=\theta_a,\quad
+\gamma_a=\frac{1}{\theta_a-1},\quad
+\gamma_a=\frac{1}{\lambda-\theta_a},\quad
+\gamma_a=\frac{1}{(\theta_a-1)(\lambda-\theta_a)}.
+```
+
+Updated `--max-uz 18` smoke:
+
+- sigma failures: 0;
+- minimum sigma: about `-1.95e-14`, attributable to floating roundoff;
+- on the negative-block witness `g=(0,1,1,2,1,1)` in row $(6,6)$:
+
+```text
+c      = [0.07217107217107216, 0.16839916839916838]
+sigma  = [1.0549450549450547, 2.4615384615384612]
+kappa_min = 2/3
+```
+
+This reframes the next certificate search: try to express the target margin as
+active surplus plus a nonnegative combination of the slacks $\sigma_a$, with
+the four gamma families above as first candidates.
+
+### Conceptual pivot after sigma probe (2026-07-09)
+
+The combined probe results clarify the proof route:
+
+```math
+\mathcal C_j\ge0
+```
+
+is not the right theorem.  Negative normalized blocks occur in the small-row
+panel, so local block repayment is false as a pointwise mechanism.
+
+The surviving structural candidate is instead the barycentric transport law:
+
+```math
+\sigma_a
+=
+\frac{\lambda^{a/u}-1}{\lambda-1}
+\sum_{t=1}^{u-1}Z_t
+-
+\sum_{t<a}Z_t
+\ge0
+```
+
+for every nontrivial zero return $a$.  In words: at simultaneous extremal
+returns, the accumulated $Z$-mass before $a$ is at most the affine share of the
+total $Z$-mass in the geometric coordinate $\theta=\lambda^{t/u}$.
+
+The next theorem stack should therefore be:
+
+1. Prove $\sigma_a\ge0$ directly from plateau optimization and the shifted
+   $A$-difference formula.
+2. Use the family of $\sigma_a$ inequalities as a dual certificate for global
+   repayment.
+3. Show the active surplus plus a nonnegative combination of sigma slacks
+   dominates the zero-return debt.
+
+This replaces the older "prove block positivity" framing with a global
+distributional domination problem for the $Z_t$ profile.
+
+### Barycentric transport lemma proof (2026-07-09)
+
+The first transport step is now closed, modulo the verified shifted-$A$
+identity.
+
+**Barycentric Transport Lemma.**  Let $a$, $0<a<u$, be a nontrivial zero
+return for a plateau-optimized extremal pair $(q,r)$.  Define
+
+```math
+Z_t=W_t(2^{\Delta_t}-1),
+\qquad
+T_Z=\sum_{t=1}^{u-1}Z_t,
+\qquad
+F_Z(a)=\sum_{t<a}Z_t.
+```
+
+Then
+
+```math
+F_Z(a)
+\le
+\frac{\lambda^{a/u}-1}{\lambda-1}T_Z.
+```
+
+Equivalently,
+
+```math
+\sigma_a
+=
+\frac{\lambda^{a/u}-1}{\lambda-1}
+\sum_{t=1}^{u-1}Z_t
+-
+\sum_{t<a}Z_t
+\ge0.
+```
+
+Proof sketch.  Since $a$ is a zero return,
+
+```math
+S_{q+a}=S_q=\min S,
+\qquad
+S_{r+a}=S_r=\max S.
+```
+
+Thus $q+a$ and $r+a$ are legal plateau roots.  Plateau optimization gives
+
+```math
+A_q\ge A_{q+a},
+\qquad
+A_r\le A_{r+a}.
+```
+
+Let
+
+```math
+\eta=\lambda^{-a/u}.
+```
+
+For the zero-return shift,
+
+```math
+P_q(a)=P_r(a)=\frac{az}{u}.
+```
+
+Using the verified shifted-$A$ formula, write
+
+```math
+A_i=L_i(a)+H_i(a)+U_i(a),
+```
+
+where
+
+```math
+L_i(a)=\sum_{t=1}^{a-1}T_i(t),
+\qquad
+H_i(a)=T_i(a),
+\qquad
+U_i(a)=\sum_{t=a+1}^{u-1}T_i(t).
+```
+
+The shifted formula gives
+
+```math
+A_{i+a}
+=
+\eta\bigl(U_i(a)+\lambda(B+L_i(a))\bigr).
+```
+
+The minimum-plateau inequality $A_q\ge A_{q+a}$ rearranges to
+
+```math
+(1-\eta)U_q-(\eta\lambda-1)L_q
+\ge
+\eta\lambda B-H_q.
+```
+
+The maximum-plateau inequality $A_{r+a}\ge A_r$ rearranges to
+
+```math
+(1-\eta)U_r-(\eta\lambda-1)L_r
+\le
+\eta\lambda B-H_r.
+```
+
+At a zero return, $H_q=H_r$.  Comparing the two inequalities gives
+
+```math
+(1-\eta)(U_q-U_r)
+\ge
+(\eta\lambda-1)(L_q-L_r).
+```
+
+Since $Z_t=T_q(t)-T_r(t)$,
+
+```math
+U_q-U_r=\sum_{t>a}Z_t,
+\qquad
+L_q-L_r=\sum_{t<a}Z_t.
+```
+
+Therefore
+
+```math
+\left(1-\lambda^{-a/u}\right)\sum_{t>a}Z_t
+\ge
+\left(\lambda^{1-a/u}-1\right)\sum_{t<a}Z_t.
+```
+
+Setting $\theta_a=\lambda^{a/u}$ and using $Z_a=0$ gives
+
+```math
+F_Z(a)
+\le
+\frac{\theta_a-1}{\lambda-1}T_Z
+=
+\frac{\lambda^{a/u}-1}{\lambda-1}T_Z.
+```
+
+This proves the barycentric transport law.  The remaining proof debt is now the
+dual-certificate/global repayment step: use the proved $\sigma_a\ge0$
+inequalities to force $A_q-2A_r>0$ in the mixed zero-return case.
+
+### Active repayment split (2026-07-09)
+
+The repayment step separates into distribution plus scale.  The proved
+transport lemma is homogeneous in
+
+```math
+Z_t=W_t(2^{\Delta_t}-1),
+```
+
+so it controls where $Z$-mass can sit but cannot alone prove its total scale.
+
+The target can be rewritten as
+
+```math
+A_q-2A_r
+=
+\sum_t Z_t-\sum_t W_t
+=
+(A_q-A_r)-A_r.
+```
+
+Thus repayment is equivalent to $T_Z>A_r$, or $A_q/A_r>2$.  But neutral sites
+with $\Delta_t=1$ have $Z_t=W_t$ and contribute zero to the target, so the
+useful mass is
+
+```math
+Z_+=\sum_{\Delta_t\ge2}Z_t.
+```
+
+Let the zero-return debt be
+
+```math
+D_0=\sum_{\Delta_t=0,\ 0<t<u}W_t.
+```
+
+On active sites,
+
+```math
+W_t(2^{\Delta_t}-2)
+=
+\kappa_tZ_t,
+\qquad
+\kappa_t=\frac{2^{\Delta_t}-2}{2^{\Delta_t}-1}
+\ge\frac23.
+```
+
+Therefore the crude sufficient repayment criterion is
+
+```math
+Z_+>\frac32D_0.
+```
+
+If this holds, the universal conversion $Y_t\ge(2/3)Z_t$ on active sites pays
+all zero-return debt.
+
+The barrier probe now records `active_Z`, `neutral_Z`, `active_Y`, `debt_W`,
+`crude_active_margin = active_Z - 1.5 * debt_W`, `neutral_ratio`, and
+`kappa_eff`.
+
+Updated `--max-uz 18` smoke:
+
+| statistic | value |
+|---|---:|
+| crude active repayment failures | 0 |
+| max neutral ratio | 0.80944562547096421 |
+| minimum effective $\kappa$ | 2/3 |
+
+On the first negative-block witness `g=(0,1,1,2,1,1)` in row $(6,6)$:
+
+```text
+active_Z = 14.617283950617285
+neutral_Z = 0
+debt_W = 3.1111111111111107
+crude_active_margin = 9.950617283950619
+active_Y = 9.74485596707819
+kappa_eff = 2/3
+```
+
+This makes the next falsifiable theorem candidate:
+
+```math
+\sum_{\Delta_t\ge2}Z_t
+>
+\frac32
+\sum_{\Delta_t=0,\ 0<t<u}W_t.
+```
+
+If this crude active bound can be proved from barycentric transport plus
+excursion geometry, the mixed zero-return repayment step closes.  If it fails
+outside the current range, the fallback target is the exact active repayment
+sum with coefficients $\kappa_t$.
+
+### Geometric shortcut check (2026-07-09)
+
+The crude active repayment route suggested a stronger possible shortcut:
+perhaps the locations of active terms alone dominate the zero-return debt,
+without needing the barrier factors $h_t,k_t$.
+
+Define
+
+```math
+M_{\mathrm{geo}}
+=
+\sum_{\Delta_t\ge2}\lambda^{t/u}
+-
+2\sum_{\Delta_t=0,\ 0<t<u}\lambda^{t/u}.
+```
+
+The barrier probe now records `active_theta` and
+`geo_margin = active_theta - 2 * debt_W`, alongside the barrier-weighted
+quantities
+
+```math
+M_{\mathrm{barrier}}
+=
+Z_+-\frac32D_0,
+\qquad
+M_{\mathrm{exact}}
+=
+\sum_{\Delta_t\ge2}
+\frac{2^{\Delta_t}-2}{2^{\Delta_t}-1}Z_t
+-
+D_0.
+```
+
+Updated `--max-uz 18` smoke:
+
+| statistic | value |
+|---|---:|
+| geometric dominance failures | 3 |
+| crude active repayment failures | 0 |
+| exact normalized margin failures | 0 |
+
+The worst geometric failure in the unfiltered panel occurs at row $(8,8)$ with
+`g=(0,2,0,2,0,2,0,2)`:
+
+```text
+active_theta = 15.409236396890718
+debt_W = 10.55692729766804
+M_geo = -5.704618198445361
+active_Z = 23.113854595336075
+M_barrier = 7.278463648834016
+M_exact = 4.852309099222678
+```
+
+But this word is $(0,2)^4$, so it is periodic and belongs naturally to the
+lower row $(2,2)$.  Rechecking the same `--max-uz 18` panel after filtering to
+aperiodic nonbalanced necklaces gives:
+
+```text
+total nonbalanced necklaces = 12670
+aperiodic nonbalanced necklaces = 12582
+aperiodic geometric failures = 0
+aperiodic crude active failures = 0
+```
+
+Thus the unfiltered panel rules out the pure location-only geometric shortcut
+for repeated representatives in higher row spaces, but it does not rule it out
+for the actual aperiodic necklace target.  The robust repayment route should
+still keep the barrier amplification in $Z_t$, or use the exact
+$\kappa_tZ_t$ active repayment identity.  The positive signal that survives in
+the tested aperiodic panel includes both
+
+```math
+Z_+>\frac32D_0,
+```
+
+and the stronger unweighted condition $M_{\mathrm{geo}}>0$.
+
+### Aperiodic geometric dominance target (2026-07-09)
+
+The periodic nature of the row $(8,8)$ witness changes the proof read.  The
+word
+
+```text
+g = (0,2,0,2,0,2,0,2)
+```
+
+is $(0,2)^4$, so it is not a primitive necklace in the aperiodic sense.  It is
+a repeated representative of the lower row $(2,2)$, not a genuine new sample
+point for the aperiodic local-ladder theorem.
+
+Thus the main target should split repeated representatives from primitive
+necklaces:
+
+1. Project an imprimitive necklace $g=h^m$ to its primitive quotient $h$, or
+   handle it by an explicit lift lemma.
+2. Prove local-ladder ascent for primitive nonbalanced necklaces, where
+   "primitive" means aperiodic as a cyclic word.
+
+In the primitive necklace case, the stronger location-only target is now
+plausible again:
+
+```math
+\sum_{\Delta_t\ge2}\lambda^{t/u}
+>
+2\sum_{\Delta_t=0,\ 0<t<u}\lambda^{t/u}.
+```
+
+Call this the **Aperiodic Geometric Dominance Lemma**.  It would imply crude
+active repayment directly.  On active sites, $\Delta_t=h_t+k_t\ge2$ and
+$h_t,k_t\ge0$, hence
+
+```math
+2^{h_t}-2^{-k_t}\ge\frac34.
+```
+
+Therefore
+
+```math
+Z_+
+=
+B\sum_{\Delta_t\ge2}
+\lambda^{t/u}\left(2^{h_t}-2^{-k_t}\right)
+\ge
+\frac34B
+\sum_{\Delta_t\ge2}\lambda^{t/u}.
+```
+
+If geometric dominance holds, then
+
+```math
+Z_+
+>
+\frac34B\cdot
+2\sum_{\Delta_t=0,\ 0<t<u}\lambda^{t/u}
+=
+\frac32D_0.
+```
+
+The already recorded crude repayment implication then closes the mixed
+zero-return margin:
+
+```math
+\text{aperiodic geometric dominance}
+\Longrightarrow
+Z_+>\frac32D_0
+\Longrightarrow
+A_q-2A_r>0.
+```
+
+Current proof debt is therefore sharper:
+
+- prove aperiodic geometric dominance from the zero-return chain, plateau
+  optimization, and/or the barycentric slacks $\sigma_a$;
+- treat imprimitive repeated representatives by quotient or lift rather than
+  as independent higher-row obstructions;
+- keep the barrier-weighted repayment identity as the fallback if geometric
+  dominance fails outside the current aperiodic panel.
+
+### Polynomial form of geometric dominance (2026-07-09)
+
+The aperiodic geometric dominance target can be written as a one-variable
+polynomial evaluation.  Set
+
+```math
+\theta=\lambda^{1/u},
+\qquad
+\lambda^{t/u}=\theta^t.
+```
+
+Define
+
+```math
+G(x)
+=
+\sum_{\Delta_t\ge2}x^t
+-
+2\sum_{\Delta_t=0,\ 0<t<u}x^t.
+```
+
+Then geometric dominance is exactly
+
+```math
+G(\theta)>0.
+```
+
+The path is
+
+```math
+\Delta_t=P_q(t)-P_r(t),
+\qquad
+\Delta_{t+1}-\Delta_t=g_{q+t}-g_{r+t},
+\qquad
+\Delta_0=\Delta_u=0,
+\qquad
+\Delta_t\ge0.
+```
+
+So the cleanest contrapositive target is:
+
+```math
+G(\theta)\le0
+\Longrightarrow
+g\text{ is imprimitive}.
+```
+
+Equivalently, a primitive necklace in the aperiodic sense should force
+$G(\theta)>0$.
+
+The immediate derivative diagnostics are:
+
+```math
+G(1)
+=
+\#\{t:\Delta_t\ge2\}
+-
+2\#\{0<t<u:\Delta_t=0\},
+```
+
+and
+
+```math
+G'(1)
+=
+\sum_{\Delta_t\ge2}t
+-
+2\sum_{\Delta_t=0,\ 0<t<u}t.
+```
+
+A direct `--max-uz 18` aperiodic check gives:
+
+```text
+aperiodic nonbalanced necklaces = 12582
+aperiodic geometric failures = 0
+aperiodic cases with G(1) <= 0 = 116
+aperiodic cases with G(1) < 0 = 56
+aperiodic cases with G(1) = 0 and G'(1) <= 0 = 0
+```
+
+Worst aperiodic $G(\theta)$ margin in that panel:
+
+```text
+row = (8,8)
+g = (0,1,2,0,2,1,0,2)
+G(theta) = 0.8797439414723378
+G(1) = -2
+G'(1) = -2
+active times = [1,4,6,7]
+zero-return times = [2,3,5]
+```
+
+This rules out the simplest multiplicity proof
+$G(1)>0$, and also shows that a near-$x=1$ derivative argument is not enough.
+The exponential evaluation at the row's actual $\theta>1$ is doing real work.
+
+The next probe should therefore search at larger scale for small positive
+$G(\theta)$ among aperiodic necklaces, with adversarial bias toward:
+
+- high zero-return density;
+- $G(1)<0$ or small $G(1)$;
+- small or negative $G'(1)$;
+- repeated-pattern perturbations that remain aperiodic;
+- small positive `geo_margin`.

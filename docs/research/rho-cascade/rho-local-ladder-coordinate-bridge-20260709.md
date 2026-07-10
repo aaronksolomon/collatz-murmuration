@@ -769,9 +769,9 @@ C_j=B\lambda^{a_j/u}\mathcal C_j.
 This removes the trivial geometric scale and isolates the shape of the
 excursion between zero returns.
 
-## Plateau Transport Inequality
+## Barycentric Transport Lemma
 
-The shifted-plateau inequalities suggest a second nonnegative profile
+The shifted-plateau inequalities give a second nonnegative profile
 
 ```math
 Z_t
@@ -782,8 +782,8 @@ B\lambda^{t/u}
 \left(2^{h_t}-2^{-k_t}\right).
 ```
 
-For each nontrivial zero return $a$, plateau optimization predicts the
-transport constraint
+**Barycentric Transport Lemma.**  Let $a$, $0<a<u$, be a nontrivial zero return
+for a plateau-optimized extremal pair $(q,r)$.  Then
 
 ```math
 \left(1-\lambda^{-a/u}\right)
@@ -802,8 +802,135 @@ equivalently
 \sum_{t<a}Z_t.
 ```
 
-This does not itself prove the target, but it gives a concrete place where
-plateau optimization controls how surplus is distributed around zero returns.
+Proof.  Since $a$ is a zero return,
+
+```math
+S_{q+a}=S_q=\min S,
+\qquad
+S_{r+a}=S_r=\max S.
+```
+
+Thus $q+a$ and $r+a$ are legal plateau roots.  Plateau optimization gives
+
+```math
+A_q\ge A_{q+a},
+\qquad
+A_r\le A_{r+a}.
+```
+
+Let $\eta=\lambda^{-a/u}$.  For the zero-return shift,
+
+```math
+P_q(a)=P_r(a)=\frac{az}{u}.
+```
+
+Using the verified shifted-$A$ identity, decompose
+
+```math
+A_i=L_i(a)+H_i(a)+U_i(a),
+```
+
+where
+
+```math
+L_i(a)=\sum_{t=1}^{a-1}T_i(t),
+\qquad
+H_i(a)=T_i(a),
+\qquad
+U_i(a)=\sum_{t=a+1}^{u-1}T_i(t).
+```
+
+The shifted identity gives
+
+```math
+A_{i+a}
+=
+\eta\bigl(U_i(a)+\lambda(B+L_i(a))\bigr).
+```
+
+Applying $A_q\ge A_{q+a}$ and $A_{r+a}\ge A_r$ gives
+
+```math
+(1-\eta)U_q-(\eta\lambda-1)L_q
+\ge
+\eta\lambda B-H_q,
+```
+
+and
+
+```math
+(1-\eta)U_r-(\eta\lambda-1)L_r
+\le
+\eta\lambda B-H_r.
+```
+
+At a zero return, $H_q=H_r$.  Subtracting yields
+
+```math
+(1-\eta)(U_q-U_r)
+\ge
+(\eta\lambda-1)(L_q-L_r).
+```
+
+Since $Z_t=T_q(t)-T_r(t)$,
+
+```math
+U_q-U_r=\sum_{t>a}Z_t,
+\qquad
+L_q-L_r=\sum_{t<a}Z_t.
+```
+
+This proves the transport inequality.
+
+Equivalently, set
+
+```math
+\theta_t=\lambda^{t/u},
+\qquad
+c_t=\frac{\theta_t-1}{\lambda-1}.
+```
+
+For a zero return $a$, let
+
+```math
+T_Z=\sum_{t=1}^{u-1}Z_t,
+\qquad
+F_Z(a)=\sum_{t<a}Z_t.
+```
+
+Since $Z_a=0$ at a zero return, the transport inequality is exactly
+
+```math
+F_Z(a)\le c_aT_Z.
+```
+
+Define the barycentric slack
+
+```math
+\sigma_a=c_aT_Z-F_Z(a).
+```
+
+Then plateau optimization gives
+
+```math
+\sigma_a\ge0
+```
+
+for every nontrivial zero return.  The constants are therefore not fitted
+parameters: $c_a$ is the affine coordinate of $\theta_a$ in the interval
+$[1,\lambda]$, and $1-c_a=(\lambda-\theta_a)/(\lambda-1)$ is the complementary
+endpoint distance.
+
+This suggests a dual-certificate search: try to express the target margin as
+active surplus plus a nonnegative combination of the slacks $\sigma_a$.  The
+natural multiplier families to inspect are
+
+```math
+\gamma_a=\theta_a,\qquad
+\gamma_a=\frac{1}{\theta_a-1},\qquad
+\gamma_a=\frac{1}{\lambda-\theta_a},\qquad
+\gamma_a=\frac{1}{(\theta_a-1)(\lambda-\theta_a)}.
+```
 
 ## Barrier Probe Results
 
@@ -821,11 +948,272 @@ Smoke result for `--max-uz 18`:
 | nonpositive normalized margins | 0 |
 | necklaces with negative $\mathcal C_j$ | 66 |
 | transport inequality failures | 0 |
+| barycentric $\sigma_a$ failures | 0 |
 
 Interpretation: the barrier identity is validated on the small panel, the
 global barrier margin remains positive, local normalized block positivity is
-still false, and the proposed plateau transport inequality survives the tested
-range.
+still false, and the proposed plateau transport / barycentric sigma inequality
+survives the tested range.
+
+## Active Repayment Reduction
+
+The transport lemma controls the distribution of the $Z$-mass, but it is
+homogeneous in $Z$ and therefore cannot by itself prove the scale inequality
+$A_q-2A_r>0$.  Since
+
+```math
+Z_t=W_t(2^{\Delta_t}-1),
+```
+
+we have
+
+```math
+W_t(2^{\Delta_t}-2)=Z_t-W_t.
+```
+
+Thus
+
+```math
+A_q-2A_r
+=
+\sum_t Z_t-\sum_t W_t
+=
+A_q-A_r-A_r.
+```
+
+and the repayment condition is equivalently
+
+```math
+\sum_t Z_t>A_r,
+\qquad
+\text{or}\qquad
+\frac{A_q}{A_r}>2.
+```
+
+However, neutral sites with $\Delta_t=1$ have $Z_t=W_t$ and contribute zero to
+the target.  Define
+
+```math
+Z_+=\sum_{\Delta_t\ge2}Z_t,
+\qquad
+D_0=\sum_{\Delta_t=0,\ 0<t<u}W_t.
+```
+
+On active sites,
+
+```math
+W_t(2^{\Delta_t}-2)
+=
+\kappa_t Z_t,
+\qquad
+\kappa_t=\frac{2^{\Delta_t}-2}{2^{\Delta_t}-1}
+\ge\frac23.
+```
+
+Therefore the crude sufficient repayment criterion is
+
+```math
+Z_+>\frac32D_0.
+```
+
+If this holds, then
+
+```math
+\sum_{\Delta_t\ge2}W_t(2^{\Delta_t}-2)
+\ge
+\frac23Z_+
+>
+D_0,
+```
+
+which proves the mixed zero-return repayment inequality.
+
+The exact active repayment identity is
+
+```math
+\sum_{\Delta_t\ge2}
+\frac{2^{\Delta_t}-2}{2^{\Delta_t}-1}Z_t
+>
+\sum_{\Delta_t=0,\ 0<t<u}W_t.
+```
+
+The barrier probe now records $Z_+$, neutral mass, $D_0$, effective
+$\kappa_{\mathrm{eff}}$, and the crude margin $Z_+-3D_0/2$.  On the
+`--max-uz 18` panel, the crude criterion has zero failures.
+
+The same panel falsifies the stronger location-only geometric shortcut
+
+```math
+\sum_{\Delta_t\ge2}\lambda^{t/u}
+>
+2\sum_{\Delta_t=0,\ 0<t<u}\lambda^{t/u}.
+```
+
+The probe records
+
+```math
+M_{\mathrm{geo}}
+=
+\sum_{\Delta_t\ge2}\lambda^{t/u}
+-
+2\sum_{\Delta_t=0,\ 0<t<u}\lambda^{t/u},
+```
+
+and finds three failures on the unfiltered `--max-uz 18` panel.  The worst is
+row $(8,8)$, `g=(0,2,0,2,0,2,0,2)`, where
+
+```text
+active_theta = 15.409236396890718
+debt_W = 10.55692729766804
+M_geo = -5.704618198445361
+```
+
+but the barrier-weighted crude repayment still holds:
+
+```text
+active_Z = 23.113854595336075
+crude_active_margin = 7.278463648834016
+A_q - 2A_r over B = 4.852309099222678
+```
+
+However, this witness is the repeated word $(0,2)^4$, hence it is not an
+aperiodic necklace and belongs to the lower row $(2,2)$.  Filtering the same
+`--max-uz 18` panel to aperiodic nonbalanced necklaces gives:
+
+```text
+aperiodic nonbalanced necklaces = 12582
+geometric dominance failures = 0
+crude active repayment failures = 0
+```
+
+So the current aperiodic-target signal is stronger than the unfiltered signal:
+pure zero-return location geometry is false for repeated representatives in
+higher rows, but it remains unfalsified on the tested aperiodic sample points.
+
+This promotes the aperiodic geometric statement to the cleanest current
+repayment target:
+
+```math
+\sum_{\Delta_t\ge2}\lambda^{t/u}
+>
+2\sum_{\Delta_t=0,\ 0<t<u}\lambda^{t/u}.
+```
+
+Indeed, on active sites $\Delta_t=h_t+k_t\ge2$ with $h_t,k_t\ge0$, so
+
+```math
+2^{h_t}-2^{-k_t}\ge\frac34.
+```
+
+Therefore
+
+```math
+Z_+
+=
+B\sum_{\Delta_t\ge2}
+\lambda^{t/u}\left(2^{h_t}-2^{-k_t}\right)
+\ge
+\frac34B
+\sum_{\Delta_t\ge2}\lambda^{t/u}.
+```
+
+If the aperiodic geometric dominance statement holds, then
+
+```math
+Z_+
+>
+\frac34B\cdot
+2\sum_{\Delta_t=0,\ 0<t<u}\lambda^{t/u}
+=
+\frac32D_0.
+```
+
+Thus the aperiodic proof route can be sharpened to
+
+```math
+\text{aperiodic geometric dominance}
+\Longrightarrow
+Z_+>\frac32D_0
+\Longrightarrow
+A_q-2A_r>0.
+```
+
+The barrier-weighted repayment route remains the robust fallback for
+unfiltered row representatives and for quotient/lift bookkeeping.
+
+Equivalently, set
+
+```math
+\theta=\lambda^{1/u}.
+```
+
+Then the aperiodic geometric dominance target is the polynomial evaluation
+
+```math
+G(\theta)>0,
+\qquad
+G(x)=
+\sum_{\Delta_t\ge2}x^t
+-
+2\sum_{\Delta_t=0,\ 0<t<u}x^t.
+```
+
+The path data are purely integral:
+
+```math
+\Delta_t=P_q(t)-P_r(t),
+\qquad
+\Delta_{t+1}-\Delta_t=g_{q+t}-g_{r+t},
+\qquad
+\Delta_0=\Delta_u=0,
+\qquad
+\Delta_t\ge0.
+```
+
+The next clean contrapositive target is:
+
+```math
+G(\theta)\le0
+\Longrightarrow
+g\text{ is an imprimitive cyclic word}.
+```
+
+The first derivative diagnostics are
+
+```math
+G(1)=
+\#\{t:\Delta_t\ge2\}
+-
+2\#\{0<t<u:\Delta_t=0\},
+```
+
+and
+
+```math
+G'(1)=
+\sum_{\Delta_t\ge2}t
+-
+2\sum_{\Delta_t=0,\ 0<t<u}t.
+```
+
+A quick `--max-uz 18` aperiodic check shows the unweighted multiplicity
+shortcut is false, even though $G(\theta)>0$ survives:
+
+```text
+aperiodic cases with G(1) <= 0 = 116
+aperiodic cases with G(1) < 0 = 56
+aperiodic cases with G(1) = 0 and G'(1) <= 0 = 0
+worst aperiodic G(theta) witness:
+  row = (8,8)
+  g = (0,1,2,0,2,1,0,2)
+  G(theta) = 0.8797439414723378
+  G(1) = -2
+  G'(1) = -2
+```
+
+So the proof cannot rely only on active-count multiplicity, nor only on the
+near-$x=1$ derivative test.  The actual value $\theta=\lambda^{1/u}$ and the
+placement of active/zero terms are essential.
 
 ## Conditional Final Theorem
 
@@ -850,19 +1238,30 @@ unique fixed-row maximizer of the minimum formal cycle coordinate.
 
 ## Remaining Debts
 
-- Prove zero-return block positivity in the global sense
-  $\sum_j C_j>0$ for the mixed case.
-- Test whether stronger ordered statements hold: prefix domination, maximal
-  excursion domination, or cycle-average domination.  Do not assume pointwise
-  $C_j>0$ without checking it; that target is probably false.
-- Cash out plateau optimization algebraically.  The likely closing mechanism
-  is that underfunded zero-return blocks would allow a better simultaneous
-  extremal return, contradicting
-  $q\in\arg\max_{S_i=\min S}A_i$ and
-  $r\in\arg\min_{S_i=\max S}A_i$.
-- Separate any needed primitive and nonprimitive row handling.  The primitive
-  proof in `rho-local-ladder-proof-work.md` already closes the zero-return-free
-  mechanism; nonprimitive resonant returns remain the sharp source of losses.
+- Prove aperiodic geometric dominance in the mixed zero-return case:
+  $\sum_{\Delta_t\ge2}\lambda^{t/u}>
+  2\sum_{\Delta_t=0,\ 0<t<u}\lambda^{t/u}$.  This now gives the cleanest
+  route to crude active repayment for primitive necklaces in the aperiodic
+  sense.
+- Keep the proved family of $\sigma_a$ inequalities available as the likely
+  input for geometric dominance, or as a fallback dual certificate for the
+  barrier-weighted repayment margin.
+- Separate aperiodic necklaces from repeated representatives.  The pure
+  geometric dominance condition
+  $\sum_{\Delta_t\ge2}\lambda^{t/u}>2\sum_{\Delta_t=0}\lambda^{t/u}$ has
+  counterexamples in the unfiltered `--max-uz 18` panel, but the observed
+  failures are periodic repeats belonging to lower row spaces; no failures
+  appear after filtering to aperiodic nonbalanced necklaces in that panel.
+- Treat local block positivity as falsified by the probe evidence:
+  $\mathcal C_j<0$ occurs in the small-row panel.  The repayment mechanism is
+  global, not pointwise blockwise.
+- Search for explicit multiplier families in the barycentric coordinate
+  $\theta=\lambda^{t/u}$, starting with
+  $\theta_a$, $(\theta_a-1)^{-1}$, $(\lambda-\theta_a)^{-1}$, and
+  $((\theta_a-1)(\lambda-\theta_a))^{-1}$.
+- Separate aperiodic necklaces from imprimitive repeats.  Repeated necklaces
+  should be projected to their primitive quotient row or handled by a lift
+  lemma, not treated as new sample points for the aperiodic theorem.
 - Keep plateau optimization explicit in every statement.  Arbitrary extremal
   root choices can create spurious failures.
 - After the positivity lemma is proved, fold the coordinate bridge and the

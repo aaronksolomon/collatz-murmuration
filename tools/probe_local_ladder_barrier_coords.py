@@ -65,6 +65,7 @@ class BarrierBlock:
 @dataclass(frozen=True)
 class BarrierAudit:
     g: tuple[int, ...]
+    is_aperiodic: bool
     q: int
     r: int
     exact_g: int
@@ -80,6 +81,28 @@ class BarrierAudit:
     min_block_c: float
     min_transport_margin: float | None
     transport_failures: int
+    total_z: float
+    neutral_z: float
+    active_z: float
+    active_y: float
+    debt_w: float
+    active_theta: float
+    geo_margin: float
+    geo_poly_at_1: int
+    geo_poly_derivative_at_1: int
+    crude_active_margin: float
+    neutral_ratio: float
+    kappa_eff: float | None
+    min_sigma: float | None
+    sigma_failures: int
+    sigma_values: tuple[float, ...]
+    theta_values: tuple[float, ...]
+    c_values: tuple[float, ...]
+    gamma_theta_slack: float
+    gamma_inv_left_slack: float
+    gamma_inv_right_slack: float
+    gamma_symmetric_slack: float
+    min_active_kappa: float | None
     blocks: tuple[BarrierBlock, ...]
 
 
@@ -120,6 +143,11 @@ def _z_term(lambda_value: float, u: int, t: int, h: Fraction, k: Fraction) -> fl
 
 def _zero_returns(delta: list[int]) -> tuple[int, ...]:
     return tuple([0] + [t for t in range(1, len(delta) + 1) if delta[t - 1] == 0] + [len(delta) + 1])
+
+
+def _is_aperiodic(g: tuple[int, ...]) -> bool:
+    u = len(g)
+    return all(u % period != 0 or any(g[i] != g[i % period] for i in range(u)) for period in range(1, u))
 
 
 def _barrier_blocks(
@@ -174,16 +202,50 @@ def audit_necklace(g: tuple[int, ...]) -> BarrierAudit:
     )
 
     z_terms = [_z_term(lambda_value, u, t, h_values[t - 1], k_values[t - 1]) for t in range(1, u)]
+    neutral_z = sum(z_term for z_term, d in zip(z_terms, delta, strict=True) if d == 1)
+    active_z = sum(z_term for z_term, d in zip(z_terms, delta, strict=True) if d >= 2)
+    active_y = positive_surplus
+    debt_w = debt
+    active_indices = [t for t in range(1, u) if delta[t - 1] >= 2]
+    zero_indices = [t for t in range(1, u) if delta[t - 1] == 0]
+    active_theta = sum(lambda_value ** (t / u) for t in active_indices)
+    geo_margin = active_theta - 2.0 * debt_w
+    geo_poly_at_1 = len(active_indices) - 2 * len(zero_indices)
+    geo_poly_derivative_at_1 = sum(active_indices) - 2 * sum(zero_indices)
+    crude_active_margin = active_z - 1.5 * debt_w
+    neutral_ratio = neutral_z / sum(z_terms) if sum(z_terms) else 0.0
+    kappa_eff = active_y / active_z if active_z else None
     transport_margins: list[float] = []
+    sigma_values: list[float] = []
+    theta_values: list[float] = []
+    c_values: list[float] = []
+    gamma_theta_slack = 0.0
+    gamma_inv_left_slack = 0.0
+    gamma_inv_right_slack = 0.0
+    gamma_symmetric_slack = 0.0
+    total_z = sum(z_terms)
     for a in zero_returns[1:-1]:
+        theta = lambda_value ** (a / u)
+        c_value = (theta - 1.0) / (lambda_value - 1.0)
+        theta_values.append(theta)
+        c_values.append(c_value)
+        f_z = sum(z_terms[: a - 1])
+        sigma = c_value * total_z - f_z
+        sigma_values.append(sigma)
+        gamma_theta_slack += theta * sigma
+        gamma_inv_left_slack += sigma / (theta - 1.0)
+        gamma_inv_right_slack += sigma / (lambda_value - theta)
+        gamma_symmetric_slack += sigma / ((theta - 1.0) * (lambda_value - theta))
         alpha = 1.0 - lambda_value ** (-a / u)
         beta = lambda_value ** (1.0 - a / u) - 1.0
-        past = sum(z_terms[: a - 1])
+        past = f_z
         future = sum(z_terms[a:])
         transport_margins.append(alpha * future - beta * past)
+    active_kappas = [(2**d - 2) / (2**d - 1) for d in delta if d >= 2]
 
     return BarrierAudit(
         g=g,
+        is_aperiodic=_is_aperiodic(g),
         q=q,
         r=r,
         exact_g=exact_g,
@@ -199,6 +261,28 @@ def audit_necklace(g: tuple[int, ...]) -> BarrierAudit:
         min_block_c=min((block.normalized_c for block in blocks), default=0.0),
         min_transport_margin=min(transport_margins) if transport_margins else None,
         transport_failures=sum(1 for margin_value in transport_margins if margin_value < -1e-10),
+        total_z=total_z,
+        neutral_z=neutral_z,
+        active_z=active_z,
+        active_y=active_y,
+        debt_w=debt_w,
+        active_theta=active_theta,
+        geo_margin=geo_margin,
+        geo_poly_at_1=geo_poly_at_1,
+        geo_poly_derivative_at_1=geo_poly_derivative_at_1,
+        crude_active_margin=crude_active_margin,
+        neutral_ratio=neutral_ratio,
+        kappa_eff=kappa_eff,
+        min_sigma=min(sigma_values) if sigma_values else None,
+        sigma_failures=sum(1 for sigma in sigma_values if sigma < -1e-10),
+        sigma_values=tuple(sigma_values),
+        theta_values=tuple(theta_values),
+        c_values=tuple(c_values),
+        gamma_theta_slack=gamma_theta_slack,
+        gamma_inv_left_slack=gamma_inv_left_slack,
+        gamma_inv_right_slack=gamma_inv_right_slack,
+        gamma_symmetric_slack=gamma_symmetric_slack,
+        min_active_kappa=min(active_kappas) if active_kappas else None,
         blocks=blocks,
     )
 
@@ -253,6 +337,7 @@ CSV_FIELDS = [
     "Z",
     "d",
     "g",
+    "is_aperiodic",
     "q",
     "r",
     "G",
@@ -268,6 +353,28 @@ CSV_FIELDS = [
     "min_block_C_norm",
     "min_transport_margin",
     "transport_failures",
+    "total_Z",
+    "neutral_Z",
+    "active_Z",
+    "active_Y",
+    "debt_W",
+    "active_theta",
+    "geo_margin",
+    "G_at_1",
+    "G_derivative_at_1",
+    "crude_active_margin",
+    "neutral_ratio",
+    "kappa_eff",
+    "min_sigma",
+    "sigma_failures",
+    "theta_values",
+    "c_values",
+    "sigma_values",
+    "gamma_theta_slack",
+    "gamma_inv_left_slack",
+    "gamma_inv_right_slack",
+    "gamma_symmetric_slack",
+    "min_active_kappa",
     "block_C_norm",
 ]
 
@@ -287,6 +394,7 @@ def write_csv(rows: list[tuple[tuple[int, int, int, int, int], BarrierAudit]], p
                     "Z": Z,
                     "d": d,
                     "g": json.dumps(audit.g),
+                    "is_aperiodic": audit.is_aperiodic,
                     "q": audit.q,
                     "r": audit.r,
                     "G": audit.exact_g,
@@ -304,6 +412,28 @@ def write_csv(rows: list[tuple[tuple[int, int, int, int, int], BarrierAudit]], p
                         "" if audit.min_transport_margin is None else f"{audit.min_transport_margin:.17g}"
                     ),
                     "transport_failures": audit.transport_failures,
+                    "total_Z": f"{audit.total_z:.17g}",
+                    "neutral_Z": f"{audit.neutral_z:.17g}",
+                    "active_Z": f"{audit.active_z:.17g}",
+                    "active_Y": f"{audit.active_y:.17g}",
+                    "debt_W": f"{audit.debt_w:.17g}",
+                    "active_theta": f"{audit.active_theta:.17g}",
+                    "geo_margin": f"{audit.geo_margin:.17g}",
+                    "G_at_1": audit.geo_poly_at_1,
+                    "G_derivative_at_1": audit.geo_poly_derivative_at_1,
+                    "crude_active_margin": f"{audit.crude_active_margin:.17g}",
+                    "neutral_ratio": f"{audit.neutral_ratio:.17g}",
+                    "kappa_eff": "" if audit.kappa_eff is None else f"{audit.kappa_eff:.17g}",
+                    "min_sigma": "" if audit.min_sigma is None else f"{audit.min_sigma:.17g}",
+                    "sigma_failures": audit.sigma_failures,
+                    "theta_values": json.dumps(audit.theta_values),
+                    "c_values": json.dumps(audit.c_values),
+                    "sigma_values": json.dumps(audit.sigma_values),
+                    "gamma_theta_slack": f"{audit.gamma_theta_slack:.17g}",
+                    "gamma_inv_left_slack": f"{audit.gamma_inv_left_slack:.17g}",
+                    "gamma_inv_right_slack": f"{audit.gamma_inv_right_slack:.17g}",
+                    "gamma_symmetric_slack": f"{audit.gamma_symmetric_slack:.17g}",
+                    "min_active_kappa": ("" if audit.min_active_kappa is None else f"{audit.min_active_kappa:.17g}"),
                     "block_C_norm": json.dumps([block.normalized_c for block in audit.blocks]),
                 }
             )
@@ -325,7 +455,30 @@ def write_markdown(
     nonpositive = [audit for _meta, audit in rows if audit.margin <= 1e-10]
     neg_blocks = [audit for _meta, audit in rows if audit.n_negative_blocks > 0]
     transport_failures = [audit for _meta, audit in rows if audit.transport_failures > 0]
+    sigma_failures = [audit for _meta, audit in rows if audit.sigma_failures > 0]
+    geo_failures = [audit for _meta, audit in rows if audit.geo_margin <= 1e-10]
+    crude_failures = [audit for _meta, audit in rows if audit.crude_active_margin <= 1e-10]
+    aperiodic_rows = [item for item in rows if item[1].is_aperiodic]
+    aperiodic_geo_failures = [audit for _meta, audit in aperiodic_rows if audit.geo_margin <= 1e-10]
+    aperiodic_crude_failures = [audit for _meta, audit in aperiodic_rows if audit.crude_active_margin <= 1e-10]
+    aperiodic_g1_nonpositive = [audit for _meta, audit in aperiodic_rows if audit.geo_poly_at_1 <= 0]
+    aperiodic_g1_negative = [audit for _meta, audit in aperiodic_rows if audit.geo_poly_at_1 < 0]
+    aperiodic_g1_zero_gp_nonpositive = [
+        audit
+        for _meta, audit in aperiodic_rows
+        if audit.geo_poly_at_1 == 0 and audit.geo_poly_derivative_at_1 <= 0
+    ]
     worst = min(rows, key=lambda item: item[1].margin) if rows else None
+    worst_geo = min(rows, key=lambda item: item[1].geo_margin) if rows else None
+    worst_aperiodic_geo = min(aperiodic_rows, key=lambda item: item[1].geo_margin) if aperiodic_rows else None
+    worst_aperiodic_g1 = min(aperiodic_rows, key=lambda item: item[1].geo_poly_at_1) if aperiodic_rows else None
+    worst_crude = min(rows, key=lambda item: item[1].crude_active_margin) if rows else None
+    max_neutral = max(rows, key=lambda item: item[1].neutral_ratio) if rows else None
+    min_sigma_audit = min(
+        (item for item in rows if item[1].min_sigma is not None),
+        key=lambda item: item[1].min_sigma or 0.0,
+        default=None,
+    )
 
     lines = [
         "# Barrier-Coordinate Local Ladder Probe",
@@ -342,6 +495,15 @@ def write_markdown(
         f"- Nonpositive normalized margins: `{len(nonpositive)}`",
         f"- Necklaces with negative normalized block: `{len(neg_blocks)}`",
         f"- Necklaces with transport inequality failure: `{len(transport_failures)}`",
+        f"- Necklaces with barycentric sigma failure: `{len(sigma_failures)}`",
+        f"- Geometric dominance failures `active theta > 2D_0`: `{len(geo_failures)}`",
+        f"- Crude active repayment failures `Z_+ > 3D_0/2`: `{len(crude_failures)}`",
+        f"- Aperiodic necklaces audited: `{len(aperiodic_rows)}`",
+        f"- Aperiodic geometric dominance failures: `{len(aperiodic_geo_failures)}`",
+        f"- Aperiodic crude active repayment failures: `{len(aperiodic_crude_failures)}`",
+        f"- Aperiodic cases with `G(1) <= 0`: `{len(aperiodic_g1_nonpositive)}`",
+        f"- Aperiodic cases with `G(1) < 0`: `{len(aperiodic_g1_negative)}`",
+        f"- Aperiodic cases with `G(1) = 0` and `G'(1) <= 0`: `{len(aperiodic_g1_zero_gp_nonpositive)}`",
     ]
     if worst:
         meta, audit = worst
@@ -352,6 +514,62 @@ def write_markdown(
                 f"- Worst normalized blocks: `{[block.normalized_c for block in audit.blocks]}`",
             ]
         )
+    if min_sigma_audit:
+        meta, audit = min_sigma_audit
+        lines.extend(
+            [
+                f"- Minimum sigma: `{audit.min_sigma:.17g}` on row `({meta[0]},{meta[1]})`, `g={list(audit.g)}`",
+                f"- Sigma values there: `{list(audit.sigma_values)}`",
+                f"- Barycentric c-values there: `{list(audit.c_values)}`",
+            ]
+        )
+    if worst_geo:
+        meta, audit = worst_geo
+        lines.extend(
+            [
+                f"- Worst geometric margin: `{audit.geo_margin:.17g}` on "
+                f"row `({meta[0]},{meta[1]})`, `g={list(audit.g)}`",
+                f"- There `active_theta={audit.active_theta:.17g}`, `debt_W={audit.debt_w:.17g}`",
+            ]
+        )
+    if worst_aperiodic_geo:
+        meta, audit = worst_aperiodic_geo
+        lines.extend(
+            [
+                f"- Worst aperiodic geometric margin: `{audit.geo_margin:.17g}` on "
+                f"row `({meta[0]},{meta[1]})`, `g={list(audit.g)}`",
+                f"- There `G(1)={audit.geo_poly_at_1}`, "
+                f"`G'(1)={audit.geo_poly_derivative_at_1}`",
+            ]
+        )
+    if worst_aperiodic_g1:
+        meta, audit = worst_aperiodic_g1
+        lines.extend(
+            [
+                f"- Worst aperiodic `G(1)`: `{audit.geo_poly_at_1}` on "
+                f"row `({meta[0]},{meta[1]})`, `g={list(audit.g)}`",
+                f"- There `geo_margin={audit.geo_margin:.17g}`, "
+                f"`G'(1)={audit.geo_poly_derivative_at_1}`",
+            ]
+        )
+    if worst_crude:
+        meta, audit = worst_crude
+        lines.extend(
+            [
+                f"- Worst crude active margin: `{audit.crude_active_margin:.17g}` on "
+                f"row `({meta[0]},{meta[1]})`, `g={list(audit.g)}`",
+                f"- There `active_Z={audit.active_z:.17g}`, `debt_W={audit.debt_w:.17g}`, "
+                f"`kappa_eff={audit.kappa_eff}`",
+            ]
+        )
+    if max_neutral:
+        meta, audit = max_neutral
+        lines.extend(
+            [
+                f"- Maximum neutral ratio: `{audit.neutral_ratio:.17g}` on "
+                f"row `({meta[0]},{meta[1]})`, `g={list(audit.g)}`",
+            ]
+        )
 
     lines.extend(
         [
@@ -359,16 +577,30 @@ def write_markdown(
             "## Per-Row Summary",
             "",
             "| row | U | Z | d | necklaces | min margin | neg-block necklaces | "
-            "transport failures | max identity err |",
-            "|---|---:|---:|---:|---:|---:|---:|---:|---:|",
+            "transport failures | sigma failures | geo failures | aperiodic geo failures | crude failures | "
+            "min geo | min aperiodic geo | aperiodic G1<=0 | min crude | max neutral | min kappa | "
+            "max identity err |",
+            "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
         ]
     )
     for (u, z), (meta, audits) in sorted(by_row.items()):
+        aperiodic_audits = [audit for audit in audits if audit.is_aperiodic]
         lines.append(
             f"| ({u},{z}) | {meta[2]} | {meta[3]} | {meta[4]} | {len(audits)} | "
             f"{min(a.margin for a in audits):.6g} | "
             f"{sum(1 for a in audits if a.n_negative_blocks > 0)} | "
             f"{sum(1 for a in audits if a.transport_failures > 0)} | "
+            f"{sum(1 for a in audits if a.sigma_failures > 0)} | "
+            f"{sum(1 for a in audits if a.geo_margin <= 1e-10)} | "
+            f"{sum(1 for a in aperiodic_audits if a.geo_margin <= 1e-10)} | "
+            f"{sum(1 for a in audits if a.crude_active_margin <= 1e-10)} | "
+            f"{min(a.geo_margin for a in audits):.6g} | "
+            f"{min((a.geo_margin for a in aperiodic_audits), default=float('nan')):.6g} | "
+            f"{sum(1 for a in aperiodic_audits if a.geo_poly_at_1 <= 0)} | "
+            f"{min(a.crude_active_margin for a in audits):.6g} | "
+            f"{max(a.neutral_ratio for a in audits):.6g} | "
+            f"{min((a.min_active_kappa for a in audits if a.min_active_kappa is not None), default=float('nan')):.6g} "
+            "| "
             f"{max(a.abs_error for a in audits):.3e} |"
         )
 
@@ -380,8 +612,9 @@ def write_markdown(
             "This probe checks the barrier-coordinate identity numerically against "
             "the exact integer value `A_q-2A_r`.  Negative normalized block "
             "values mean local excursion positivity is false; transport failures "
-            "mean the proposed plateau-shift transport inequality needs revision "
-            "or tighter hypotheses.",
+            "or sigma failures mean the proposed plateau-shift transport inequality "
+            "needs revision or tighter hypotheses.  The sigma columns use the "
+            "barycentric constants `c(a)=(lambda^(a/u)-1)/(lambda-1)`.",
         ]
     )
     path.write_text("\n".join(lines) + "\n")
