@@ -1,612 +1,1119 @@
-# Rho Local Ladder — Main Results
+# Rho Local Ladder Results
 
-Date: 2026-07-08  
-Source file: [`rho-local-ladder-proof-work.md`](./rho-local-ladder-proof-work.md)  
-Targets snapshot: [`rho-local-ladder-proof-targets-20260624.md`](./rho-local-ladder-proof-targets-20260624.md)
+This file condenses the useful proof-chain results from:
 
-This document collects the algebraic results from the local-ladder proof
-search.  Only established results, proved lemmas, and live theorem targets
-are included.  Falsified routes are noted in the Commentary.
+- `rho-local-ladder-proof-work.md`
+- `rho-local-ladder-coordinate-bridge-work.md`
+- `rho-local-ladder-plateau-cut-work.md`
 
-The setting throughout is:
+It is not an exploratory ledger.  It records established results, exact
+reductions, mechanically verified identities, falsified routes, and live
+theorem targets that remain plausible parts of the full local-ladder proof.
 
-Row $(u,z)$ with $n=u+z$ and **positive-multiplier** condition
-$\lambda=2^{u+z}/3^u>1$.  Fix a gap vector
+## Standalone Context
 
-```math
-g=(g_0,\ldots,g_{u-1}),\quad g_i\ge0,\quad\sum_i g_i=z.
-```
-
-The **rooted numerator** at root $i$ is
+The parity-word convention used in this repository is the accelerated
+one-division Collatz branch system
 
 ```math
-F_i(g)=\Phi(g_i,g_{i+1},\ldots,g_{i-1})
-=\sum_{t=0}^{u-1}2^{t+\sum_{h<t}g_{i+h}}3^{u-1-t}.
+T_0(x)=\frac{x}{2},
+\qquad
+T_1(x)=\frac{3x+1}{2}.
 ```
 
-The **row minimum** is $R(g)=\min_i F_i(g)$.  Set $B=3^{u-1}$ and
-$A_i(g)=F_i(g)-B$.
-
-The **centered walk** is $S_0=0$, $S_{k+1}=S_k+g_k-z/u$.  Fix an
-**extremal pair** $q\in\arg\min S$, $r\in\arg\max S$ with **plateau
-optimization**: $q\in\arg\max_{S_i=\min S}A_i$ and
-$r\in\arg\min_{S_i=\max S}A_i$.
-
-The **gap profile** and **weights** are
+Here the branch bit records the parity before the step: $0$ for the even
+branch and $1$ for the odd branch.  Composing these branches along a binary
+word $b=(b_0,\ldots,b_{n-1})$ gives an affine map
 
 ```math
-\Delta_t=P_q(t)-P_r(t)\ge0,\qquad
-W_t=2^t3^{u-1-t}2^{P_r(t)},
+T_b(x)=\frac{3^u x+\rho(b)}{2^n},
 ```
 
-where $P_i(t)=\sum_{h=0}^{t-1}g_{i+h}$ is the prefix sum at root $i$.  The
-row constant is $D=2^{u+z}-3^u>0$ (positive-multiplier rows).
+where $u=\sum_i b_i$.  This is the convention behind the fixed-row
+$\rho$-geometry below.  The fully compressed odd-to-odd map
+$(3x+1)/2^{v_2(3x+1)}$, where $v_2(m)$ is the largest $v$ with $2^v\mid m$,
+is equivalent for odd trajectories, but it is not the primary notation used
+for these parity-word rows.
 
-Results are labelled RL-R1 through RL-R21 in dependency order.  Status tags:
-Proved / Data-supported / Open / Falsified / Superseded.
+A fixed row is normally indexed in this repository by $(n,u)$:
+
+- $n$ is the parity-word length;
+- $u$ is the number of one-bits / odd steps;
+- $z=n-u$ is the number of zero-bits.
+
+The notation $(u,z)$ is used below only as an equivalent gap-coordinate
+reparameterization when it is useful to keep the number of gaps and total gap
+mass visible.
+
+The row multiplier is
+
+```math
+\lambda=\frac{2^n}{3^u}
+=
+\frac{2^{u+z}}{3^u}.
+```
+
+The positive-denominator / positive-multiplier regime is
+
+```math
+D(n,u)=2^n-3^u>0
+\qquad
+\Longleftrightarrow
+\qquad
+\lambda>1.
+```
+
+A row element is a cyclic binary word of length $n$ with $u$ ones.  In gap
+coordinates it is encoded by
+
+```math
+g=(g_0,\ldots,g_{u-1}),
+\qquad
+g_i\ge0,
+\qquad
+\sum_i g_i=z,
+```
+
+where $g_i$ is the number of zeros after the $i$-th one.  A cyclic word is
+**primitive** or **aperiodic** if it is not an exact repetition of a shorter
+cyclic word.
+
+For a rooted binary word with one positions $p_0<\cdots<p_{u-1}$, define
+the cyclic numerator
+
+```math
+\rho
+=
+\sum_{t=0}^{u-1}2^{p_t}3^{u-1-t}.
+```
+
+For a gap vector rooted at $i$, this becomes
+
+```math
+F_i(g)
+=
+\sum_{t=0}^{u-1}
+2^{t+P_i(t)}3^{u-1-t},
+\qquad
+P_i(t)=\sum_{h=0}^{t-1}g_{i+h}.
+```
+
+The row objective is the cyclic minimum
+
+```math
+R(g)=\min_i F_i(g).
+```
+
+The global row endpoint is the balanced mechanical necklace.  The local ladder
+theorem seeks a local ascent step toward that endpoint.
+
+**Primitive local-ladder target.**  For every primitive nonbalanced gap
+necklace coming from a positive-denominator row $(n,u)$, there exists an
+oriented unit transfer
+
+```math
+g_q\mapsto g_q-1,
+\qquad
+g_{q-1}\mapsto g_{q-1}+1
+```
+
+that strictly increases $R(g)$.  By the oriented-transfer reduction below,
+it is enough to prove the slack inequality
+
+```math
+A_q>2\min_i A_i,
+\qquad
+A_i=F_i-3^{u-1},
+```
+
+for a suitable root $q$ with $g_q>0$.  The hard remaining case is the
+primitive / aperiodic mixed zero-return case for a plateau-optimized extremal
+pair.
+
+Status labels:
+
+- **Proved**: algebraic proof recorded in the work ledgers.
+- **Verified identity**: algebraic identity with mechanical verification.
+- **Computational evidence**: probe-supported, not a theorem.
+- **Open target**: current proof obligation.
+- **Falsified**: route rejected by proof or counterexample.
+
+## Setting
+
+Fix a standard row $(n,u)$ with positive denominator
+
+```math
+D(n,u)=2^n-3^u>0.
+```
+
+Set $z=n-u$.  In gap coordinates, a row element is
+
+```math
+g=(g_0,\ldots,g_{u-1}),
+\qquad
+g_i\ge0,
+\qquad
+\sum_i g_i=z.
+```
+
+For a root $i$, let
+
+```math
+P_i(t)=\sum_{h=0}^{t-1}g_{i+h},
+\qquad
+0\le t\le u,
+```
+
+with indices taken cyclically.  The rooted numerator is
+
+```math
+F_i(g)
+=
+\sum_{t=0}^{u-1}
+2^{t+P_i(t)}3^{u-1-t}.
+```
+
+Set
+
+```math
+B=3^{u-1},
+\qquad
+A_i=F_i-B,
+\qquad
+D=D(n,u)=2^n-3^u=2^{u+z}-3^u.
+```
+
+The centered walk is
+
+```math
+S_0=0,
+\qquad
+S_{k+1}=S_k+g_k-\frac zu.
+```
+
+In the hard comparison, choose a plateau-optimized extremal pair
+
+```math
+q\in\arg\max_{S_i=\min S} A_i,
+\qquad
+r\in\arg\min_{S_i=\max S} A_i.
+```
+
+Define
+
+```math
+\Delta_t=P_q(t)-P_r(t),
+\qquad
+W_t=2^t3^{u-1-t}2^{P_r(t)}.
+```
+
+For this pair, $\Delta_t\ge0$ for $1\le t<u$.
 
 ---
 
-## RL-R1 — Rooted Swap Formula
+## RLL-1: Rooted Numerator Is The $\rho$ Coordinate
 
-For a rooted word, an adjacent `01 -> 10` swap at positions $(i,i+1)$
-changes the rooted numerator by
+For the one-bit word represented by the gap vector $g$, the rooted numerator
+agrees with the shifted $\rho$ coordinate:
 
 ```math
-\rho(\cdots10\cdots)-\rho(\cdots01\cdots)=-2^i3^r,
+F_i(g)=\rho_i(b(g)).
 ```
 
-where $r$ is the number of one-bits strictly right of the swapped block.
-Moving a one-bit left across a zero strictly decreases $\rho$; right
-strictly increases it.
+**Derivation.**  Expand the one-bit positions from the chosen root.  The gap
+prefix $P_i(t)$ accounts for the zero blocks before the $t$-th one, giving the
+same positional sum as the rooted $\rho$ formula.
 
-**Derivation** (proof-work §"Imported Rooted Setup").  The exponential
-positional weights in $\Phi$ give the signed difference directly; the
-factor $3^r$ arises from the $u-1-t$ power of 3 with $t$ the one-bit
-count before position $i$.
-
-**Status**: Proved.
+**Status:** Proved.
 
 ---
 
-## RL-R2 — Rooted Numerator Extrema
+## RLL-2: Adjacent-Root Recurrence
 
-For leading-one words in row $(n,u)$:
-
-```math
-\rho_{\min}(n,u)=3^u-2^u
-```
-
-attained by the word $1^u0^{n-u}$, and
+The rooted values satisfy
 
 ```math
-\rho_{\max}(n,u)=3^{u-1}+2^{n-u+1}(3^{u-1}-2^{u-1})
+2^{g_i+1}F_{i+1}=3F_i+D.
 ```
 
-attained by $1\,0^{n-u}1^{u-1}$.
+Equivalently, with $X_i=F_i/D$,
 
-**Derivation** (proof-work §"Imported Rooted Setup").  Consecutive
-application of RL-R1: the minimum is the all-left-packed word; the
-maximum spreads the remaining $u-1$ ones as far right as possible.
+```math
+2^{g_i+1}X_{i+1}=3X_i+1.
+```
 
-**Status**: Proved.
+**Derivation.**  Shift the root from $i$ to $i+1$.  The first one-bit and the
+$g_i$ zeros following it are removed from the front and reattached at the
+cyclic end.  Collecting powers of $2$ and $3$ gives the displayed recurrence.
+
+**Use in proof chain.**  This is the formal coordinate bridge between rooted
+$\rho$ values and the affine orbit recurrence.
+
+**Status:** Proved.
 
 ---
 
-## RL-R3 — Rotation Recurrence
+## RLL-3: Global Endpoint Is The Balanced Mechanical Necklace
 
-The full rotation recurrence for the rooted numerator is:
+If $r$ is a maximum of the centered walk, then
 
-- If the first bit is zero: $\rho(b_1,\ldots,b_{n-1},b_0)=\rho/2$.
-- If the first bit is one:
-  $\rho(b_1,\ldots,b_{n-1},b_0)=\tfrac32(\rho-3^{u-1})+2^{n-1}$.
+```math
+P_r(t)
+\le
+\left\lfloor\frac{tz}{u}\right\rfloor
+\qquad
+1\le t<u.
+```
 
-**Derivation** (proof-work §"Imported Rooted Setup").  Direct computation
-from the positional weight formula, tracking how leading-bit removal and
-tail-bit attachment shift each term.
+Therefore
 
-**Status**: Proved.
+```math
+R(g)=\min_i F_i(g)
+\le
+\sum_{t=0}^{u-1}
+2^{t+\lfloor tz/u\rfloor}3^{u-1-t}.
+```
+
+The lower-mechanical balanced necklace attains equality.
+
+**Derivation.**  Since
+
+```math
+P_r(t)
+=
+\frac{tz}{u}+S_{r+t}-S_r,
+```
+
+and $S_r=\max S$, the prefix bound follows.  The formula for $F_r$ is
+monotone in all prefix sums.
+
+**Use in proof chain.**  Identifies the global row maximizer; local ladder is
+the finite ascent mechanism toward this endpoint.
+
+**Status:** Proved.
 
 ---
 
-## RL-R4 — Adjacent-Root Recurrence
+## RLL-4: Oriented Transfer Lemma
 
-The rooted values satisfy the exact recurrence
-
-```math
-2^{g_i+1}F_{i+1}(g)=3F_i(g)+D,
-\qquad D=2^{u+z}-3^u.
-```
-
-Equivalently, $3F_i+D>0$ and $F_{i+1}=(3F_i+D)/2^{g_i+1}$.
-
-**Derivation** (proof-work §"Adjacent-Root Recurrence").  Expand both
-sides using the weight formula; the gap $g_i$ controls how many powers
-of 2 the next root shifts.
-
-**Status**: Proved.
-
----
-
-## RL-R5 — Global Endpoint via Centered Walk
-
-For a gap vector $g$, choose the root $r$ satisfying
-$S_r=\max_k S_k$.  Then for every $1\le t<u$,
-
-```math
-P_r(t)\le\left\lfloor\frac{tz}{u}\right\rfloor,
-```
-
-and since $\Phi$ is increasing in every prefix sum,
-
-```math
-R(g)\le H(u,z)=\sum_{t=0}^{u-1}2^{t+\lfloor tz/u\rfloor}3^{u-1-t}.
-```
-
-The lower-mechanical (Christoffel) gap word attains equality.  This
-identifies the balanced mechanical necklace as the unique global maximizer
-of $R(g)$ in every row.
-
-**Derivation** (proof-work §"Proven Endpoint Context").  The centered walk
-identity $P_r(t)=tz/u+(S_{r+t}-S_r)$ and $S_{r+t}\le S_r$ give the
-prefix-sum upper bound; plugging into the weight formula gives the formula
-$H(u,z)$.
-
-**Status**: Proved.
-
----
-
-## RL-R6 — Oriented Transfer Lemma
-
-Let $B=3^{u-1}$.  If $g_q>0$ and one transfers a unit from $g_q$ to
-$g_{q-1}$ (producing $g'$), then:
+If $g_q>0$ and one transfers one unit from $g_q$ to $g_{q-1}$, then
 
 ```math
 F_q(g')=B+\frac{F_q(g)-B}{2},
 ```
 
-and every $F_i(g')$ with $i\ne q$ strictly increases.
-
-Therefore the transfer strictly increases $R(g)$ if and only if
+and every other rooted value strictly increases.  Hence the transfer
+strictly increases $R(g)=\min_iF_i(g)$ iff
 
 ```math
 A_q(g)>2\min_i A_i(g).
 ```
 
-**Derivation** (proof-work §"Oriented Transfer Lemma").  The root $q$
-decreases by half its excess over $B$; all other roots increase because
-the one-bit moves into a position that raises their prefix sums.  The
-only root that can decrease is $q$, so the minimum increases iff $F_q$
-is not the new minimum, i.e.\ $A_q>2\min_i A_i$.
+**Derivation.**  At root $q$, the transfer moves the first one-bit one place
+left, halving the excess over $B$.  At every other root, the same move shifts a
+one-bit to a more valuable position in that rooted expansion, so the rooted
+value increases.
 
-**Status**: Proved.
+**Use in proof chain.**  Reduces local ladder ascent to finding a root with
+enough slack.
+
+**Status:** Proved.
 
 ---
 
-## RL-R7 — Slack-Existence Reduction
+## RLL-5: Slack-Existence Reduction
 
-The local-ladder conjecture is equivalent to the **slack-existence lemma**:
+The local-ladder theorem follows from:
 
 ```math
 g\text{ nonbalanced}
 \quad\Longrightarrow\quad
-\exists q\text{ with }g_q>0\text{ and }
-A_q(g)>2\min_i A_i(g).
+\exists q\text{ with }g_q>0
+\text{ and }
+A_q>2\min_iA_i.
 ```
 
-Moreover, for any $q\in\arg\min S$, the entry $g_q>0$ automatically in
-every nontrivial row ($z>0$): since $g_q-z/u\ge0$ (centered-walk
-minimum condition) and $g_q$ is an integer, $g_q\ge1$.
+For any $q\in\arg\min S$, $g_q>0$ in a nontrivial row.
 
-**Derivation** (proof-work §"Oriented Transfer Lemma").  By RL-R6,
-performing the transfer at any $q$ with $A_q>2\min_i A_i$ and $g_q>0$
-strictly increases $R(g)$; this is exactly the local-ladder claim.  The
-admissibility $g_q>0$ at $q=\arg\min S$ follows from integrality.
+**Derivation.**  The first statement is exactly RLL-4.  If $q$ is a centered
+walk minimum, then $S_{q+1}-S_q=g_q-z/u\ge0$, so integrality gives $g_q\ge1$
+when $z>0$.
 
-**Status**: Proved.
+**Status:** Proved.
 
 ---
 
-## RL-R8 — Centered-Walk Comparison Reduction
+## RLL-6: Extremal-Pair Weighted Difference
 
-For any extremal pair $q\in\arg\min S$, $r\in\arg\max S$, the
-slack-existence condition $A_q>2A_r$ implies the local-ladder claim
-(since $\min_i A_i\le A_r$).  The exact expansion is
+For an extremal pair $q\in\arg\min S$, $r\in\arg\max S$,
 
 ```math
 A_q-2A_r
 =
 \sum_{t=1}^{u-1}
-W_t\bigl(2^{\Delta_t}-2\bigr).
+W_t(2^{\Delta_t}-2).
 ```
 
-Losses ($2^{\Delta_t}-2<0$) occur only when $\Delta_t=0$; terms are
-nonnegative when $\Delta_t\ge1$ and strictly positive when $\Delta_t\ge2$.
+Terms with $\Delta_t=0$ are negative; terms with $\Delta_t=1$ vanish; terms
+with $\Delta_t\ge2$ are positive.
 
-**Derivation** (proof-work §"Next Proof Targets").  Expand $A_q=F_q-B$
-and $A_r=F_r-B$ using the prefix-sum identity; subtract; the difference
-telescopes into the weighted $\Delta$-profile sum.
+**Derivation.**  Expand $A_q$ and $A_r$ in rooted-prefix form.  Since
+$P_q(t)=P_r(t)+\Delta_t$, factor out $W_t$ in each term.
 
-**Status**: Proved (the reduction is exact; proving $A_q-2A_r>0$ is the
-remaining open problem).
+**Use in proof chain.**  If $A_q-2A_r>0$ for the plateau-optimized extremal
+pair, then RLL-4 and RLL-5 give local-ladder ascent.
+
+**Status:** Proved.
 
 ---
 
-## RL-R9 — Primitive Rows Closed
+## RLL-7: Zero-Free Profile Closure
 
-If $\gcd(u,z)=1$, then for any nonbalanced gap necklace and extremal pair
-$(q,r)$,
+If
 
 ```math
-A_q>2A_r.
-$$
-
-For every $1\le t<u$, coprimality makes $tz/u$ nonintegral, so
-$\lceil tz/u\rceil=\lfloor tz/u\rfloor+1$.  The prefix-sum bounds give
-$P_q(t)\ge\lceil tz/u\rceil$ and $P_r(t)\le\lfloor tz/u\rfloor$, hence
-$\Delta_t\ge1$ for every $t$.  Equality $\Delta_t=1$ for all $t$, combined
-with the zero-return structural lemma (RL-R10), forces $g$ balanced.
-Therefore a nonbalanced necklace has some $\Delta_t\ge2$, and the weighted
-sum in RL-R8 is strictly positive.
-
-**Status**: Proved.
-
----
-
-## RL-R10 — Zero-Return Structural Lemma
-
-If $\Delta_t\le1$ for every $1\le t<u$, then $g$ is cyclically balanced.
-
-**Derivation** (proof-work §"Next Proof Targets", §"Review Board
-Synthesis").  Normalize $\min S=0$, $H=\max S$, $a=r-q\pmod u$.  The
-condition $\Delta_t=S_{q+t}-S_q+S_r-S_{r+t}\le1$ gives $S_{k+a}\ge S_k+H-1$
-for all $k\ne q$.  Iterating around the shift orbit of $q$ forces $H\le1$;
-if $H=1$, the single constrained edge back to $q$ is impossible because the
-orbit passes through $r=q+a$ with value $H=1$.  Thus $H<1$, all same-length
-cyclic interval sums differ by at most $\lfloor 2H\rfloor<2$ (i.e.\ at most
-$1$), and $g$ is cyclically balanced.
-
-**Status**: Proved.
-
----
-
-## RL-R11 — Zero-Free Profile Lemma
-
-If $\Delta_t\ge1$ for every $1\le t<u$ and $g$ is nonbalanced, then
-$A_q-2A_r>0$.
-
-**Derivation** (proof-work §"Closure Attempt and Remaining Crux").
-Every term in $\sum_t W_t(2^{\Delta_t}-2)$ is nonnegative when
-$\Delta_t\ge1$.  If all were neutral ($\Delta_t=1$ for all $t$), RL-R10
-would force $g$ balanced.  Hence some $\Delta_t\ge2$ contributes a
-strictly positive term.
-
-**Status**: Proved.
-
----
-
-## RL-R12 — Tight-Corridor Lemma
-
-If a zero return occurs at $t=mU$ ($\Delta_{mU}=0$) and $\Delta_{mU+s}=1$
-for every $1\le s<U$, then the quotient corridor from both roots is forced
-to be exactly mechanical:
-
-```math
-P_q(mU+s)=mZ+\left\lceil\frac{sZ}{U}\right\rceil,
+\Delta_t\ge1
 \qquad
-P_r(mU+s)=mZ+\left\lfloor\frac{sZ}{U}\right\rfloor.
+1\le t<u,
 ```
 
-**Derivation** (proof-work §"Next Proof Targets").  At the zero return,
-$\Delta_{mU}=0$ forces $P_q(mU)=P_r(mU)=mZ$.  For $1\le s<U$, coprimality
-$\gcd(U,Z)=1$ makes $sZ/U$ nonintegral, so the envelope bounds give a
-ceiling/floor gap of exactly 1; $\Delta_{mU+s}=1$ forces equality in both
-bounds.
+and $g$ is nonbalanced, then
 
-**Status**: Proved.
+```math
+A_q-2A_r>0.
+```
+
+**Derivation.**  In RLL-6 every term is nonnegative.  If all terms vanish,
+then $\Delta_t=1$ for all $t$, which forces a balanced cyclic word by the
+tight-corridor / zero-return structural argument.  A nonbalanced word must
+therefore have some $\Delta_t\ge2$.
+
+**Use in proof chain.**  The only hard case is the mixed zero-return case,
+where some $\Delta_t=0$ and some $\Delta_t\ge2$.
+
+**Status:** Proved.
 
 ---
 
-## RL-R13 — Exact Zero-Shift Tail Identity
+## RLL-8: Coprime Row Closure
 
-Let $c_t=W_t(2^{\Delta_t}-2)$.  Extend cyclically: $c_{t+u}=\lambda c_t$,
-$c_0=-3^{u-1}$.  Define the extended tail sum
-
-```math
-T_a=\sum_{s=a+1}^{a+u-1}c_s^{\mathrm{ext}}
-$$
-
-and the normalized tail height $x_a=T_a/W_a$.  Then for any zero return $a$,
+If $\gcd(u,z)=1$, then for an extremal pair
 
 ```math
-A_{q+a}-2A_{r+a}=3^{u-1}x_a.
-```
-
-For consecutive zero returns $a<b$, the weight ratio satisfies
-
-```math
-W_b=\lambda^{(b-a)/u}W_a,
-```
-
-and the recurrence is the normalized affine map
-
-```math
-\alpha_{a,b}x_b-x_a=(\lambda-1)e_{a,b},
+\Delta_t\ge1
 \qquad
-\alpha_{a,b}=\lambda^{(b-a)/u},
+1\le t<u.
 ```
 
-where $e_{a,b}=n_{a,b}-\theta_{a,b}$ is the **interval excess** (interior
-contribution minus threshold $\theta_{a,b}=(\lambda-\alpha_{a,b})/(\lambda-1)$).
+Thus every nonbalanced necklace in a coprime row satisfies the local-ladder
+slack inequality.
 
-**Derivation** (proof-work §"Exact Zero-Shift Tail Identity").  A zero
-return at $a$ means the rotated pair $(q+a,r+a)$ is again extremal.  The
-shifted $\Delta$-profile is a cyclic rotation with wraparound multiplier
-$\lambda$; expanding $A_{q+a}-2A_{r+a}$ in terms of the original $c_t$
-sequence and collecting terms gives the tail sum formula.  The weight
-identity at zero returns follows from $P_r(a)=az/u$ exactly (RL-R8 applied
-to the zero-return constraint).
+**Derivation.**  For $1\le t<u$, $tz/u$ is not integral, so
 
-**Status**: Proved.
+```math
+P_q(t)\ge\left\lceil\frac{tz}{u}\right\rceil,
+\qquad
+P_r(t)\le\left\lfloor\frac{tz}{u}\right\rfloor,
+```
+
+and the ceiling/floor gap is exactly $1$.  Then RLL-7 applies.
+
+**Status:** Proved.
 
 ---
 
-## RL-R14 — Maximum Principle and Plateau-Failure Propagation
+## RLL-9: Repeated Necklaces Reduce To Primitive Quotients
 
-If the plateau-optimized extremal pair fails ($A_q-2A_r\le0$), then for
-every zero return $a$,
+If $g=h^m$ is a repeated necklace, then its centered walk, rooted profiles,
+and zero-return structure are lifts of the lower-row primitive quotient $h$.
+Such repeated representatives are not new primitive sample points; they belong
+structurally to the lower row.
 
-```math
-A_q\ge A_{q+a},\qquad A_r\le A_{r+a},
-$$
+**Derivation.**  Prefix sums decompose into quotient-block sums plus a
+geometric lift factor.  All cyclic profile data repeats with the quotient
+period.
 
-so $A_{q+a}-2A_{r+a}\le A_q-2A_r\le0$.  Equivalently, $x_a\le x_0\le0$
-for every zero return.
+**Use in proof chain.**  The theorem-facing primitive / aperiodic target should
+exclude exact repeats or handle them by projection to the primitive quotient.
 
-**Derivation** (proof-work §"Exact Zero-Shift Tail Identity").  Plateau
-optimization at the original $(q,r)$ implies $A_{q+a}\le A_q$ (since $q+a$
-is another minimum-level root), and $A_{r+a}\ge A_r$ (since $r+a$ is
-another maximum-level root with smaller $A$-value).
-
-**Status**: Proved.
+**Status:** Proved as a structural reduction; the exact lifted slack formula
+is also recorded in the proof-work ledger.
 
 ---
 
-## RL-R15 — Telescoping Weighted-Excess Identity
+## RLL-10: Zero-Return Block Compression
 
-Order the zero returns $0=a_0<a_1<\cdots<a_{\ell-1}<u$, $a_\ell=u$.
-Set $\beta_j=\lambda^{a_j/u}$.  The full chain excess satisfies the
-telescoping identity
+Let
 
 ```math
-x_0=\sum_{j=0}^{\ell-1}\beta_j e_j,
+0=a_0<a_1<\cdots<a_{\ell-1}<u,
+\qquad
+a_\ell=u
 ```
 
-which is equivalent to the **surplus gap inequality**:
+be the zero-return chain, so $\Delta_{a_j}=0$ for $0\le j<\ell$.  Define
 
 ```math
-\sum_{j=0}^{\ell-1}\beta_j n_j
->
-\sum_{j=1}^{\ell-1}\beta_j.
+I_j=\{a_j+1,\ldots,a_{j+1}-1\}
 ```
 
-Here $n_j$ is the interior contribution of the $j$-th interval (normalized
-by $W_{a_j}$), and the all-tight baseline is $-\sum_{j=1}^{\ell-1}\beta_j<0$.
-Since the all-tight case forces $g$ balanced (RL-R10), every nonbalanced
-profile has at least one non-tight interval with $n_j>0$.
-
-**Derivation** (proof-work §"All-Tight Baseline and the Surplus Gap").
-Multiply the normalized recurrence from RL-R13 by $\beta_j$ and sum around
-the chain; cyclicity collapses to the identity $x_0=\sum_j\beta_je_j$.
-Substituting $e_j=n_j-\theta_j$ and using $\sum_j\beta_j\theta_j=\sum_{j\ge1}\beta_j$
-(derived from the weight recurrence) gives the surplus gap form.
-
-**Status**: Proved (the identity is exact; proving $x_0>0$ is the open
-problem).
-
----
-
-## RL-R16 — Period-Lift Formula
-
-If $g=h^d$ is a $d$-fold repetition of a primitive block $h$ with length
-$U$ and zero sum $Z$, set $\lambda_0=2^{U+Z}/3^U$ and
-$G=1+\lambda_0+\cdots+\lambda_0^{d-1}$.  For corresponding extremal roots
-inside the repeated block,
+and
 
 ```math
-a_i(g)-2a_r(g)
+C_j
 =
-G\bigl(a_q(h)-2a_r(h)\bigr)-(G-1),
+\sum_{t\in I_j}
+W_t(2^{\Delta_t}-2)
+-
+\mathbf 1_{j\ge1}W_{a_j}.
 ```
 
-where $a_i(g)=A_i(g)/3^{u-1}$.  The lifted slack is strictly positive
-whenever the primitive block slack satisfies
+Then
 
 ```math
-a_q(h)-2a_r(h)>\frac{G-1}{G}.
+A_q-2A_r=\sum_{j=0}^{\ell-1}C_j.
 ```
 
-Since $\lambda_0>1$ (positive-multiplier block), $G-1<G$, so a primitive
-block slack of $>1$ is sufficient for all repetitions.
-
-**Derivation** (proof-work §"Exact Period-Lift Formula").  The length-$u$
-terms of $a_q(g)-2a_r(g)$ factor into block-$t$ contributions: for
-$t=kU+s$ with $1\le s<U$, the contribution is $\lambda_0^k$ times the
-within-block term for position $s$; the resonant boundary terms at $t=kU$
-contribute $\lambda_0^k$ times $-2$ (zero returns), giving the sum
-$G\cdot(\text{block slack})-G+1+1=G(\text{block slack})-(G-1)$.
-
-**Status**: Proved.
-
----
-
-## RL-R17 — Primitive Positive-Block Slack Conjecture
-
-For every nonbalanced primitive positive-multiplier gap block
-($\gcd(U,Z)=1$, $\lambda_0=2^{U+Z}/3^U>1$) with plateau-optimized
-extremal pair $(q,r)$,
+With
 
 ```math
-a_q(h)-2a_r(h)>1.
+\widehat W_{j,s}
+=
+\frac{W_{a_j+s}}{W_{a_j}},
+\qquad
+E_j
+=
+\sum_{s=1}^{a_{j+1}-a_j-1}
+\widehat W_{j,s}(2^{\Delta_{a_j+s}}-2),
 ```
 
-**Evidence**.  Exact scan of 83 positive-multiplier primitive rows with
-manageable enumeration found no counterexample.  Smallest observed slacks:
-
-```text
-(U,Z)=(6,4):   32/27  ≈ 1.185  at g=(0,1,0,1,1,1)
-(U,Z)=(10,6):  256/243 ≈ 1.053  at g=(0,1,0,1,0,1,1,0,1,1)
-(U,Z)=(15,9):  65536/59049 ≈ 1.110  at g=(0,1,0,1,0,1,1,0,1,0,1,1,0,1,1)
-```
-
-Together with RL-R16, proving this target would close all exact
-repeated-block chains.
-
-**Status**: Data-supported.  Open.
-
----
-
-## RL-R18 — Orbit Infeasibility Lemma (Problem 1 Target)
-
-For primitive positive-multiplier rows, necklaces with $\Delta_t=1$ for
-every non-resonant $t$ reduce to the following structure.  Define the
-coboundary values $k_m=\Delta_{mU}\in\{0,1,2\}$ and suffix sums
-$C_j=\sum_{m=j}^{d-1}(k_m-1)$.  Positivity of $A_q-2A_r$ is equivalent to
-**coboundary suffix dominance** $C_j\ge0$ for every $j$.
-
-The orbit infeasibility lemma needed to close this case:
-
-> If $\mathrm{cum}[j^*]\ge2$ for some $j^*$ (i.e.\ suffix dominance fails),
-> then for every shift $h$ some $h$-orbit of the coboundary has range $>1$.
-
-**Evidence**.  Zero violations across 29 positive-multiplier primitive rows
-through $U=15$, $d\le5$.  Row $(U,Z)=(3,2)$ verified through $d=12$ (777
-necklaces).
-
-**Status**: Data-supported.  Open.  This closes all-inner-ones necklaces
-in Problem 1.
-
----
-
-## RL-R19 — Zero-Return Chain Positivity (Main Open Target)
-
-For every nonbalanced positive-multiplier gap necklace with
-plateau-optimized extremal pair, the full chain excess is strictly positive:
+one has
 
 ```math
-x_0=\sum_{j=0}^{\ell-1}\beta_je_j>0.
+C_j=W_{a_j}(E_j-\mathbf 1_{j\ge1}).
 ```
 
-Equivalently, in the surplus gap form (RL-R15): the weighted interior
-contribution strictly exceeds the all-tight baseline.
+**Derivation.**  Partition the exact sum RLL-6 into open zero-return
+intervals and isolate the negative zero-return debt at noninitial returns.
 
-The viable proof route:
+**Use in proof chain.**  Gives a precise global debt/surplus ledger.
 
-1. Assume a bad profile ($x_0\le0$ is the nonpositive maximum over zero
-   returns).
-2. The local admissibility test from RL-R13 classifies below-threshold
-   intervals; they must create geometric debt in the paired centered walks.
-3. Prove debt cannot accumulate for the full chain without contradicting
-   the balanced necklace structure: either every interval is neutral/tight
-   (forcing $g$ balanced by RL-R10), or some interval overpays and raises a
-   normalized tail above $x_0$.
-4. For exact repeated chains, RL-R16 closes the case once RL-R17 is proved.
-5. Near-periodic perturbations are handled by bounding defect losses via the
-   forced recovery interval.
-
-**Status**: Open.  No counterexample found through $u+z\le18$.  Subsumes
-Problems 2 and 3 from the 2026-06-24 targets document.
+**Status:** Proved.  Pointwise positivity of the individual $C_j$ is
+falsified; see RLL-F1.
 
 ---
 
-## RL-R20 — Phase Rigidity (Problem 3 Target)
+## RLL-11: Shifted Zero-Return Pairs
 
-If a nonbalanced necklace has an unrepaid zero-return chain (the full
-cyclic chain sum fails to be positive), its quotient block structure must be
-$(\ell)$-fold periodic, forcing the whole necklace to be cyclically
-balanced — a contradiction.
+For each zero return $a_j$,
 
-This is the equality branch of RL-R19: tight corridors from RL-R12
-propagate through the entire chain and eventually force block-phase
-alignment, giving $g=h^d$ with $h$ balanced.
+```math
+q_j=q+a_j,
+\qquad
+r_j=r+a_j
+```
 
-**Status**: Open.
+is again a simultaneous extremal pair:
+
+```math
+S_{q_j}=S_q=\min S,
+\qquad
+S_{r_j}=S_r=\max S.
+```
+
+Plateau optimization gives
+
+```math
+A_{q_j}\le A_q,
+\qquad
+A_{r_j}\ge A_r.
+```
+
+**Derivation.**  A zero return means $P_q(a_j)=P_r(a_j)$, equivalently the
+centered walk returns simultaneously to the two extremal plateau levels.
+The one-sided $A$ inequalities are exactly the plateau-optimization choice.
+
+**Use in proof chain.**  This is the source of the transport inequalities.
+
+**Status:** Proved.
 
 ---
 
-## Commentary (2026-07-08)
+## RLL-12: Shifted-$A$ Formula
 
-### C.1 Current Closure Picture
+For a zero-return shift $a$, set
 
-The local-ladder theorem decomposes into three separate problems from the
-2026-06-24 targets document:
-
-**Problem 1 (All-inner-ones necklaces).**  Primitive positive-multiplier
-rows, necklaces with $\Delta_t=1$ for every non-resonant $t$.  Reduces
-exactly to coboundary suffix dominance.  Closed pending the orbit
-infeasibility lemma (RL-R18).  This is the most advanced: computational
-support through $U=15$, $d\le12$.
-
-**Problem 2 (Zero-return chain charging).**  Nonprimitive rows or primitive
-rows with actual zero returns.  RL-R15 gives the exact weighted-excess
-identity.  The concrete three-subtarget reduction (RL-R17, RL-R16, and
-near-periodic recovery) replaces the earlier repayment-chain framing.
-
-**Problem 3 (Phase rigidity).**  The equality branch of Problem 2.  Needed
-to rule out infinite sequences of unrepaid chains.  Stated as RL-R20.
-
-The cleanest current closure path:
-
-```text
-RL-R9:  primitive rows closed (ceiling/floor separation)
-
-RL-R11: zero-free case closed (no zero returns ⇒ all Δ_t ≥ 1)
-
-RL-R17 + RL-R16: exact repeated chains closed
-                  (primitive slack > 1 ⇒ lifted slack > 0)
-
-RL-R18: all-inner-ones case closed (pending orbit infeasibility lemma)
-
-RL-R19: remaining open — non-tight multi-excursion chains,
-         near-periodic defects, phase rigidity
+```math
+\eta=\lambda^{-a/u}.
 ```
 
-### C.2 Evidence Summary
+For $i=q$ or $i=r$, the shifted rooted value satisfies
 
-| Evidence | Range | Result |
-|---|---|---|
-| All rows, zero returns, local-ladder slack | $u+z\le18$ | 0 violations |
-| Primitive slack $a_q(h)-2a_r(h)>1$ | 83 rows | 0 violations |
-| Orbit infeasibility, row $(3,2)$ | $d\le12$ (777 necklaces) | 0 violations |
-| Orbit infeasibility, all primitive rows $U\le15$ | $d\le5$ (29 rows) | 0 violations |
-| Phase-shifted balanced-block worst ratios | several $(U,Z,d)$ | $A_q/A_r>2.06$ |
-| Normalized tail height $x_0$ | rows $(6,6)$ through $(15,9)$ | always positive |
-
-Sharp near-failure profiles are near-periodic:
-
-```text
-(6,6):   g=(0,2,0,2,0,2), min x_0 = 2.979
-(10,10): g=(0,2,0,2,...), min x_0 = 8.182
-(15,9):  g=(0,1,0,1,0,1,1,0,1,0,1,1,0,1,1), min x_0 = 1.110
+```math
+A_{i+a}
+=
+\eta\bigl(U_i(a)+\lambda(B+L_i(a))\bigr),
 ```
 
-### C.3 Falsified Routes
+where
 
-**Route A — per-block positivity.**  The conjecture that each block
-contribution $E_m\ge0$ is **false**.  Counterexample at $(U,Z,d)=(3,2,4)$:
-gap word $g=(0,1,1,0,1,1,1,1,0,1,1,0)$, block $m=1$ has $E_1<0$ because
-the surplus lands at lower weight than the loss.  Only the global sum
-$\sum_m E_m>0$ survives.
+```math
+L_i(a)=\sum_{t=1}^{a-1}T_i(t),
+\qquad
+H_i(a)=T_i(a),
+\qquad
+U_i(a)=\sum_{t=a+1}^{u-1}T_i(t),
+```
 
-**Local interval rigidity lemma.**  The conjecture that any zero-to-zero
-interval with at least one surplus height $\delta_s\ge2$ satisfies
-$n(R,Q)>\theta_{L,u,z}$ (i.e.\ each interval pays its own loss) is
-**false**.  Counterexample in row $(10,10)$: first interval $(L,M)=(3,3)$
-has $n/\theta=0.968$; the complementary interval overpays at $n/\theta=113.99$.
-Charging must be global over the zero-return chain.
+and $A_i=L_i(a)+H_i(a)+U_i(a)$.
 
-**Inductive quotient closure.**  The claim that $\gcd(d,Z)=1$ forces
-$\Delta_{mU}\ge1$ is **retracted**.  The fine-scale mean $tz/u$ is always
-an integer at resonant lengths $t=mU$, so the ceiling/floor comparison
-gives only $\Delta_{mU}\ge0$.  Zero returns at resonant lengths cannot be
-excluded by a quotient gcd condition.
+**Derivation.**  Rotate the rooted $A_i$ sum by $a$.  Terms after $a$ become
+the low tail; terms before $a$ wrap once and acquire the multiplier
+$\lambda$; the zero-return condition supplies the matching endpoint exponent.
+
+**Use in proof chain.**  Comparing this formula for $q$ and $r$ under
+plateau optimization proves barycentric transport.
+
+**Status:** Verified identity.  The displayed identity was also checked
+mechanically against direct $A_i$ computation.
+
+---
+
+## RLL-13: Barycentric Transport Lemma
+
+For each nontrivial zero return $a$, define
+
+```math
+Z_t=W_t(2^{\Delta_t}-1),
+\qquad
+T_Z=\sum_{t=1}^{u-1}Z_t,
+\qquad
+F_Z(a)=\sum_{t<a}Z_t.
+```
+
+Then plateau optimization implies
+
+```math
+F_Z(a)
+\le
+\frac{\lambda^{a/u}-1}{\lambda-1}T_Z.
+```
+
+Equivalently,
+
+```math
+\sigma_a
+=
+\frac{\lambda^{a/u}-1}{\lambda-1}
+\sum_{t=1}^{u-1}Z_t
+-
+\sum_{t<a}Z_t
+\ge0.
+```
+
+**Derivation.**  Apply RLL-12 to $q$ and $r$.  From
+$A_q\ge A_{q+a}$ and $A_{r+a}\ge A_r$, subtract the two shifted inequalities.
+At a zero return $T_q(a)=T_r(a)$, so boundary terms cancel and yield
+
+```math
+(1-\lambda^{-a/u})\sum_{t>a}Z_t
+\ge
+(\lambda^{1-a/u}-1)\sum_{t<a}Z_t.
+```
+
+Rewriting with $\theta_a=\lambda^{a/u}$ gives the barycentric form.
+
+**Use in proof chain.**  This is the first place plateau optimization imposes
+a distributional law on the surplus profile.
+
+**Status:** Proved.
+
+---
+
+## RLL-14: Barrier-Coordinate Normalization
+
+Let
+
+```math
+h_t=S_{q+t}-S_q,
+\qquad
+k_t=S_r-S_{r+t},
+\qquad
+\Delta_t=h_t+k_t.
+```
+
+Then
+
+```math
+\frac{A_q-2A_r}{B}
+=
+\sum_{t=1}^{u-1}
+\lambda^{t/u}
+\left(2^{h_t}-2^{1-k_t}\right).
+```
+
+The active $Z$-mass can be written as
+
+```math
+Z_t
+=
+B\lambda^{t/u}\left(2^{h_t}-2^{-k_t}\right).
+```
+
+**Derivation.**  Substitute
+$P_r(t)=tz/u-k_t$ and $P_q(t)=tz/u+h_t$ into RLL-6, then factor
+$B\lambda^{t/u}$.
+
+**Use in proof chain.**  Converts the exact slack into geometric weights and
+height terms.
+
+**Status:** Proved / mechanically checked by barrier-coordinate probes.
+
+---
+
+## RLL-15: Active Repayment Reduction
+
+The target $A_q-2A_r>0$ is equivalent to positive repayment of zero-return
+debt by active surplus.  A sufficient support-level condition is:
+
+```math
+\sum_{\Delta_t\ge2}\theta^t
+>
+2\sum_{\Delta_t=0,\ 0<t<u}\theta^t,
+\qquad
+\theta=\lambda^{1/u}.
+```
+
+Indeed, on active sites $\Delta_t\ge2$,
+
+```math
+Z_t
+\ge
+\frac34 B\theta^t,
+```
+
+so the geometric dominance inequality implies
+
+```math
+Z_+>\frac32D_0,
+```
+
+which implies $A_q-2A_r>0$.
+
+**Derivation.**  The active-site bound uses the minimum active height
+$\Delta_t=2$.  Rewrite the exact target as surplus $Z_t$ minus zero-return
+debt and compare the weighted active support to the zero-return support.
+
+**Use in proof chain.**  Reduces the mixed hard case to a support geometry
+statement for primitive / aperiodic necklaces.
+
+**Status:** Proved as a sufficient reduction.  The geometric dominance lemma
+itself remains open.
+
+---
+
+## RLL-16: Aperiodic Geometric Dominance Target
+
+Define
+
+```math
+G(x)
+=
+\sum_{\Delta_t\ge2}x^t
+-
+2\sum_{\Delta_t=0,\ 0<t<u}x^t.
+```
+
+The current central aperiodic target is:
+
+```math
+g\text{ primitive/aperiodic nonbalanced mixed}
+\quad\Longrightarrow\quad
+G(\theta)>0.
+```
+
+Equivalently, the contrapositive target is:
+
+```math
+G(\theta)\le0
+\quad\Longrightarrow\quad
+g\text{ imprimitive or nonlegal}.
+```
+
+**Important caveat.**  $G(1)>0$ and $G'(1)>0$ are false as general
+requirements.  Primitive samples can have $G(1)<0$ and $G'(1)<0$ while
+$G(\theta)>0$.  The actual row value $\theta=2^{1+z/u}/3$ is essential.
+
+**Use in proof chain.**  Together with RLL-15, this would close the primitive
+/ aperiodic mixed zero-return case.
+
+**Status:** Open target with strong computational evidence.
+
+---
+
+## RLL-17: Corridor-Defect Coordinates
+
+Define
+
+```math
+C_t=\mathbf 1_{\Delta_t>0},
+\qquad
+E_t=\Delta_t-C_t.
+```
+
+Then
+
+```math
+E_t\ge0,
+\qquad
+\Delta_t\ge2
+\Longleftrightarrow
+E_t\ge1.
+```
+
+With
+
+```math
+d_t=\Delta_{t+1}-\Delta_t,
+\qquad
+c_t=C_{t+1}-C_t,
+\qquad
+e_t=E_{t+1}-E_t,
+```
+
+one has
+
+```math
+d_t=c_t+e_t.
+```
+
+Since $d_t=g_{q+t}-g_{r+t}$, setting $\tau=r-q\pmod u$ gives the
+word-geometry equation
+
+```math
+g_i-g_{i+\tau}=c_{i-q}+e_{i-q}.
+```
+
+**Derivation.**  The first identities are definitions.  Taking cyclic
+differences of $\Delta=C+E$ gives $d=c+e$, and the prefix-difference relation
+gives $d_t=g_{q+t}-g_{r+t}$.
+
+**Use in proof chain.**  This is the current primary structural coordinate
+system for proving RLL-16.
+
+**Status:** Proved.
+
+---
+
+## RLL-18: Binary-$E$ Endpoint Formula
+
+In the binary defect family $E_t\in\{0,1\}$, write active intervals as
+
+```math
+[b_\alpha,c_\alpha).
+```
+
+Then
+
+```math
+\sum_{E_t\ge1}\theta^t
+=
+\frac{1}{\theta-1}
+\sum_\alpha(\theta^{c_\alpha}-\theta^{b_\alpha}).
+```
+
+The geometric dominance target becomes
+
+```math
+\sum_\alpha(\theta^{c_\alpha}-\theta^{b_\alpha})
+>
+2(\theta-1)
+\sum_{j=1}^{\ell-1}\theta^{a_j}.
+```
+
+**Derivation.**  Sum each geometric interval:
+
+```math
+\sum_{t=b}^{c-1}\theta^t
+=
+\frac{\theta^c-\theta^b}{\theta-1}.
+```
+
+**Use in proof chain.**  Converts active support repayment into an endpoint
+inequality.  Binary $E$ is the first serious structural family.
+
+**Status:** Proved reduction.  The endpoint inequality remains open.
+
+---
+
+## RLL-19: Terminal-Full All-Active Cohomology
+
+In the terminal-full all-active binary-$E$ subfamily, every nonempty
+zero-return corridor is fully active.  Then
+
+```math
+\Delta_t=0
+\text{ at zero returns},
+\qquad
+\Delta_t=2
+\text{ in open corridors},
+```
+
+so
+
+```math
+d_t=2c_t
+```
+
+and hence
+
+```math
+g_i-g_{i+\tau}=2c_{i-q}.
+```
+
+Solutions have orbit-constant freedom:
+
+```math
+g_i=g_i^{(0)}+K_{\rho(i)}.
+```
+
+**Derivation.**  In this family, $E=C$, hence $e=c$ and RLL-17 gives
+$d=c+e=2c$.  Solving the cyclic difference equation along $\tau$-orbits gives
+one additive constant per orbit.
+
+**Use in proof chain.**  Provides the first model family for the
+plateau-realizable $K$ analysis.
+
+**Status:** Proved.
+
+---
+
+## RLL-20: Plateau-Realizable $K$ Filter
+
+Primitive $K$-lift alone is too weak.  The correct filter is
+plateau-realizability: fixed $c,e,\tau$ solutions
+
+```math
+g_i=g_i^{(0)}+K_{\rho(i)}
+```
+
+must preserve zero-return equalities and plateau barriers:
+
+```math
+S_{q+a_j}=S_q,
+\qquad
+S_{r+a_j}=S_r,
+\qquad
+S_i\ge S_q,
+\qquad
+S_i\le S_r.
+```
+
+These are linear constraints in $K$.
+
+**Derivation.**  For any interval $[a,b)$,
+
+```math
+S_b-S_a
+=
+\sum_{i=a}^{b-1}g_i-\frac{b-a}{u}z,
+```
+
+and both $g_i$ and $z$ are affine-linear in $K$.
+
+**Computational result.**  In terminal-full all-active data:
+
+- Exhaustive `--max-uz 18`: 140 $K$ candidates, 0 plateau-realizable
+  primitive mixed candidates with $G(\theta)\le0$.
+- Sample `--samples 10000`: 139 enumerated $K$ candidates, 0 such
+  counterexamples, 2 large-simplex skips.
+
+The false smaller primitive lift of the $(8,8)$ witness is rejected by the
+plateau filter.
+
+**Status:** Proved as a linear formulation; probe-supported as a filter.
+
+---
+
+## RLL-21: Return-Equality Subsystem
+
+For terminal-full all-active cases, the first failed condition in every
+enumerated false $K$-lift was the zero-return equality subsystem, not the
+barriers or re-audit geometry.  Define
+
+```math
+\mathcal K_{\mathrm{return}}
+=
+\{K:S_{q+a_j}=S_q,\ S_{r+a_j}=S_r
+\text{ for all zero returns }a_j\}.
+```
+
+For fixed orbit decomposition, write
+
+```math
+g_i=g_i^{(0)}+K_{\rho(i)},
+\qquad
+z=z_0+N\sum_\rho K_\rho,
+\qquad
+N=\frac{u}{m}.
+```
+
+For a zero return $a$ and root $x\in\{q,r\}$, the equality becomes
+
+```math
+\sum_\rho
+\left(
+N_\rho(x,x+a)-\frac{a}{m}
+\right)K_\rho
+=
+-
+\left(S^{(0)}_{x+a}-S^{(0)}_x\right).
+```
+
+Here $N_\rho(x,x+a)$ counts how many indices of $[x,x+a)$ lie in the
+$\tau$-orbit $\rho$.
+
+After translating so $q=0$, the $\tau$-orbits are residue classes modulo $m$.
+Writing
+
+```math
+a=hm+s,
+\qquad
+0\le s<m,
+```
+
+the coefficient row is the centered cyclic interval indicator
+
+```math
+N_j(x,x+a)-\frac{a}{m}
+=
+\mathbf 1_{\{j\in I_m(x,s)\}}-\frac{s}{m}.
+```
+
+The $q$- and $r$-equations for the same zero return have the same coefficient
+row, because $r=q+\tau$ preserves $\tau$-orbits.  Their right-hand sides agree
+because
+
+```math
+\Delta_a
+=
+\bigl(S_{q+a}-S_q\bigr)
+-
+\bigl(S_{r+a}-S_r\bigr),
+```
+
+and $\Delta_a=0$.
+
+**Derivation.**  Substitute the affine form of $g(K)$ and
+$z(K)=z_0+N\sum_\rho K_\rho$ into
+
+```math
+S_{x+a}-S_x
+=
+\sum_{i=x}^{x+a-1}g_i-\frac au z.
+```
+
+**Computational result.**  Equality matrices in the terminal-full all-active
+probe all have rational rank $m-1$:
+
+- Exhaustive `--max-uz 18`: 7 matrices, ranks $1,1,2,1,3,3,2$ matching
+  $m-1$, no observed equality failures.
+- Sample `--samples 10000`: 5 matrices, ranks $11,1,47,1,4$ matching
+  $m-1$, no observed equality failures.
+
+The sharper residue-coverage probe found:
+
+- Exhaustive `--max-uz 18`: 7 terminal-full all-active cases, 0 residue
+  coverage failures, 0 rank prediction mismatches, 0 RHS consistency failures.
+- Sample `--samples 10000`: 5 terminal-full all-active cases, 0 residue
+  coverage failures, 0 rank prediction mismatches, 0 RHS consistency failures.
+
+Since the all-ones vector is always in the kernel, rank $m-1$ means the
+normalized $K$ pattern is fixed over the rationals by zero-return equalities
+alone.
+
+**Status:** Linear row reduction proved; residue coverage / full-rank
+uniqueness is computational evidence and the current terminal-full theorem
+target.
+
+---
+
+## Falsified Or Superseded Routes
+
+### RLL-F1: Pointwise Local Block Positivity
+
+The claim $C_j\ge0$ for every zero-return block is false, including after
+primitive / aperiodic filtering.
+
+**Consequence.**  Repayment is global, not pointwise block-local.
+
+**Status:** Falsified.
+
+### RLL-F2: Blanket Rooted Suffix Positivity
+
+The claim that all rooted suffix cuts are positive is false.
+
+**Consequence.**  The Layer 2 cut-point analogy transfers only as admissible
+tight-cut compression, not as positivity for arbitrary suffixes.
+
+**Status:** Falsified.
+
+### RLL-F3: Equal Orbit Constants
+
+The claim that plateau optimization forces all orbit constants $K_\rho$ equal
+is false.
+
+**Consequence.**  Orbit-constant freedom is real; the correct restriction is
+plateau-realizability / return-equality, not equality of constants.
+
+**Status:** Falsified.
+
+### RLL-F4: Primitive $K$-Lift Alone
+
+Primitive and positive-multiplier conditions alone do not filter out false
+smaller $K$ choices.
+
+**Consequence.**  Candidate $K$ values must preserve the audited
+zero-return/plateau geometry.
+
+**Status:** Falsified as a proof route.
+
+---
+
+## Current Proof Chain
+
+The theorem-facing chain now looks like:
+
+```text
+RLL-4/RLL-5:
+  local ladder follows from slack existence
+
+RLL-6:
+  slack reduces to A_q - 2A_r > 0
+
+RLL-7/RLL-8:
+  zero-free and coprime-row cases close
+
+RLL-10/RLL-13/RLL-14:
+  mixed zero-return case gets exact block, transport, and barrier coordinates
+
+RLL-15/RLL-16:
+  primitive/aperiodic mixed case reduces to G(theta)>0
+
+RLL-17/RLL-18:
+  corridor-defect and binary-E endpoint forms describe active support
+
+RLL-19/RLL-21:
+  terminal-full all-active model reduces to cohomology plus return-equality rank
+```
+
+The main open theorem is still RLL-16:
+
+```math
+G(\theta)>0
+```
+
+for primitive / aperiodic nonbalanced mixed necklaces.  The terminal-full
+all-active branch has sharpened to a linear-algebra target: prove that the
+return-equality matrix has rank $m-1$ in that family, and then exploit the
+unique normalized $K$ pattern to prove $G(\theta)>0$.

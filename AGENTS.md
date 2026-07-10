@@ -67,6 +67,12 @@ uv run pytest tests/test_probe_<name>.py -v
 **Probe outputs**
 
 - Default probe output: durable `working_data/*.csv` per run.
+- Probe data must stream to disk during the run, not only at normal completion.
+  Stopping a probe early must not lose accepted samples, current worst cases,
+  counters, or enough metadata to interpret the partial run.
+- Long or sampled probes should write append-only row records as they are
+  accepted, preferably CSV or JSONL, and flush periodically.  If final sorted
+  CSV output is useful, write it in addition to the streaming checkpoint file.
 - For multi-run probe series: maintain one `working_data/*summary*.md` (not separate per-run notes), cross-linked to the CSVs, with interpretation kept alongside raw-data paths.
 - For plots: save PNGs under `working_data/`; link from the relevant research note.
 
@@ -75,6 +81,14 @@ uv run pytest tests/test_probe_<name>.py -v
 Every probe in this repo must be built to stream output — silently running probes are never acceptable.
 
 - Output (progress, counts, intermediate results) must flush to stdout/stderr at least every few seconds. A periodic heartbeat line (e.g. `[heartbeat] elapsed=42s`) is acceptable when there is genuinely no real output to report, but silence is not.
+- Probe result files must also be updated during execution.  At minimum,
+  accepted samples/rows, failure witnesses, best/worst-so-far records, random
+  seed, command arguments, and attempt/progress counters must be durable on
+  disk before the next chunk begins.
+- Early termination by `screen -X quit`, Ctrl-C, timeout, or process failure
+  must leave a usable partial output plus enough log context to summarize what
+  was searched.  Do not build probes that keep all records only in memory until
+  final exit.
 - Chunk sizes and progress intervals must be chosen so that a reader watching the log can confirm the probe is alive and making progress within a few seconds of any given moment.
 - Every probe must be designed to run detached from the start using `screen`. Probes that require an attached terminal are not acceptable.
 - Launch pattern: `screen -dmS NAME /bin/zsh SCRIPT`; record session name, command, output path, log paths, and status-check command in the relevant research note.

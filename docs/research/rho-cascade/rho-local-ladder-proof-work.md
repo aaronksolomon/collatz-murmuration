@@ -4343,7 +4343,7 @@ correct  = -12
 
 Focused tests are in `tests/test_probe_shifted_a_identity.py`.  The corrected
 formula is now the one recorded in
-`rho-local-ladder-coordinate-bridge-20260709.md`.
+`rho-local-ladder-coordinate-bridge-work.md`.
 
 ### Barrier-coordinate probe (2026-07-09)
 
@@ -5062,3 +5062,1521 @@ $G(\theta)$ among aperiodic necklaces, with adversarial bias toward:
 - small or negative $G'(1)$;
 - repeated-pattern perturbations that remain aperiodic;
 - small positive `geo_margin`.
+
+### Aperiodic local block retest (2026-07-09)
+
+The old local block positivity channel was retested under the aperiodic filter
+to check whether prior negative blocks were only imprimitive artifacts.
+
+Retest scope: `--max-uz 18`, aperiodic nonbalanced mixed cases only.
+
+| statistic | value |
+|---|---:|
+| aperiodic mixed cases | 629 |
+| cases with negative exact $C_j$ | 65 |
+| cases with negative normalized $\mathcal C_j$ | 65 |
+
+Worst exact block:
+
+```text
+row = (9,9)
+g = (0,0,1,1,1,3,0,2,1)
+zero_returns = (0,2,3,9)
+exact C blocks = [0, -11664, 487488]
+normalized C blocks = [0.0, -1.0, 75.67123914037494]
+geo_margin = 22.177107148300564
+G(1) = 1
+G'(1) = 20
+```
+
+Worst normalized block:
+
+```text
+row = (6,6)
+g = (0,1,1,2,1,1)
+zero_returns = (0,1,2,6)
+exact C blocks = [0, -324, 1936]
+normalized C blocks = [0.0, -1.0, 8.74485596707819]
+geo_margin = 3.522633744855968
+G(1) = -1
+G'(1) = 6
+```
+
+The first familiar negative-block witness is itself aperiodic.  Therefore
+pointwise local block positivity remains false for the actual primitive
+necklace target.  Keep the block decomposition as an accounting identity, not
+as a local positivity proof route.  The active route remains global repayment,
+with aperiodic geometric dominance as the cleanest current target.
+
+### Near-failure collection for $G(\theta)$ (2026-07-09)
+
+A dedicated near-failure collector now streams every accepted aperiodic mixed
+record to CSV during execution and writes best-so-far updates to JSONL.  This
+preserves the current worst witnesses even if a sampled run is stopped early.
+
+Recorded fields:
+
+```text
+(u,z), g, theta, G(theta), G(1), G'(1),
+Delta path, zero set, active set, neutral set,
+zero returns, normalized block minimum, nearest-period signature
+```
+
+Exhaustive `--max-uz 18` run:
+
+```text
+accepted aperiodic mixed records = 629
+geometric dominance failures = 0
+crude active repayment failures = 0
+exact margin failures = 0
+G(1) < 0 cases = 56
+G'(1) < 0 cases = 1
+```
+
+Smallest $G(\theta)$ in the exhaustive panel:
+
+```text
+row = (8,8)
+g = [0,1,2,0,2,1,0,2]
+theta = 4/3
+G(theta) = 0.87974394147233781
+G(1) = -2
+G'(1) = -2
+Delta path = [0,2,0,0,2,0,2,2]
+zero set = [2,3,5]
+active set = [1,4,6,7]
+neutral set = []
+zero returns = [0,2,3,5,8]
+nearest period = 4
+nearest period distance = 3
+```
+
+This remains the model "theta saves it" witness: both count and derivative
+diagnostics point the wrong way, yet the actual row value $G(4/3)$ is positive.
+
+Adversarial sampled run:
+
+```text
+requested sample candidates = 10000
+accepted aperiodic mixed records = 4860
+attempts = 10233
+geometric dominance failures = 0
+crude active repayment failures = 0
+exact margin failures = 0
+G(1) < 0 cases = 203
+G'(1) < 0 cases = 64
+smallest sampled G(theta) = 1.4814814814814814
+```
+
+The sampled run found many hard-signature cases with $G(1)<0$ and
+$G'(1)<0$, but it did not beat the exhaustive small-panel near-failure.  The
+current best evidence still points to a rigidity theorem of the form
+
+```math
+G(\theta)\le0
+\Longrightarrow
+g\text{ is imprimitive}.
+```
+
+The nearest-period data suggest that near-failures are often close to repeated
+cores, but exact aperiodicity leaves enough $\theta$-weighted active mass to
+keep $G(\theta)>0$.
+
+### Excursion rigidity and neutral-mass route (2026-07-10)
+
+The next useful step should be algebraic rather than another probe.  The
+current geometric target
+
+```math
+G(\theta)
+=
+\sum_{\Delta_t\ge2}\theta^t
+-
+2\sum_{\Delta_t=0,\ 0<t<u}\theta^t
+>0
+```
+
+only sees the coarse active and zero-return sets.  But $\Delta$ is not an
+arbitrary nonnegative bridge:
+
+```math
+\Delta_t
+=
+P_q(t)-P_r(t)
+=
+(S_{q+t}-S_q)+(S_r-S_{r+t}),
+```
+
+and
+
+```math
+\Delta_{t+1}-\Delta_t
+=
+g_{q+t}-g_{r+t}.
+```
+
+Thus the proof should exploit the full path structure.
+
+Let the zero returns be
+
+```math
+0=a_0<a_1<\cdots<a_{\ell-1}<u,
+\qquad
+a_\ell=u.
+```
+
+On each open interval $(a_j,a_{j+1})$, define the shifted excursion
+
+```math
+E_j(s)=\Delta_{a_j+s},
+\qquad
+0\le s\le L_j,
+\qquad
+L_j=a_{j+1}-a_j.
+```
+
+Then
+
+```math
+E_j(0)=E_j(L_j)=0,
+\qquad
+E_j(s)\ge1
+\quad(1\le s<L_j).
+```
+
+The geometric margin decomposes as
+
+```math
+G(\theta)
+=
+\sum_j
+\sum_{\substack{1\le s<L_j\\E_j(s)\ge2}}
+\theta^{a_j+s}
+-
+2\sum_{j=1}^{\ell-1}\theta^{a_j}.
+```
+
+Individual excursions can fail to repay their entry debt, as the aperiodic
+block retest confirmed.  The global proof should instead explain why too many
+low excursions force periodicity.
+
+A height-one corridor is an excursion satisfying
+
+```math
+\Delta_a=\Delta_b=0,
+\qquad
+\Delta_t=1
+\quad(a<t<b).
+```
+
+On such an interval, the increment sequence
+
+```math
+d_t=\Delta_{t+1}-\Delta_t=g_{q+t}-g_{r+t}
+```
+
+has all partial sums trapped in $\{0,1\}$.  This says the two gap windows
+$g_{q+\cdot}$ and $g_{r+\cdot}$ are almost identical, differing only by a
+unit-transport pattern.  Long concatenations of such corridors should force
+agreement under the shift $r-q$, hence a period of the necklace.
+
+This suggests the contrapositive route:
+
+```math
+G(\theta)\le0
+\Longrightarrow
+\text{many level-one corridors or early active intervals}
+\Longrightarrow
+g\text{ is imprimitive}.
+```
+
+Equivalently, a primitive necklace should be unable to arrange enough
+height-one corridor debt without creating enough $\theta$-weighted active
+mass.
+
+The same idea can be phrased in level sets.  Define
+
+```math
+L_m(\theta)=\sum_{\Delta_t=m}\theta^t.
+```
+
+Then
+
+```math
+G(\theta)
+=
+\sum_{m\ge2}L_m(\theta)-2L_0^\circ(\theta),
+```
+
+where $L_0^\circ$ excludes $t=0,u$.  Active mass is the level $\ge2$ mass;
+zero-return debt is interior level $0$ mass; neutral sites are exactly level
+$1$.
+
+The proved barycentric transport lemma should now re-enter.  If
+$G(\theta)\le0$, active geometric support is sparse relative to zero-return
+support.  Transport constrains $Z$-mass, not just support.  A violation should
+therefore force too much $Z$-mass to sit on neutral sites
+
+```math
+\mathcal N=\{t:\Delta_t=1\}.
+```
+
+But at a neutral site,
+
+```math
+h_t+k_t=1,
+```
+
+so the barrier pair is forced to be
+
+```math
+(h_t,k_t)=(1,0)
+\qquad\text{or}\qquad
+(0,1).
+```
+
+This is a strong plateau-contact condition.  Excess neutral concentration
+should imply alternating extremal contacts, then equality under a nontrivial
+cyclic shift, hence imprimitive structure.
+
+The sharpened algebraic target is therefore:
+
+```math
+\text{barycentric transport}
++\text{ primitive }\Delta\text{-path}
+\Longrightarrow
+Z_+>\frac32D_0.
+```
+
+A concrete subgoal is a neutral-mass rigidity lemma.  Let
+
+```math
+Z_1=\sum_{\Delta_t=1}Z_t,
+\qquad
+Z_+=\sum_{\Delta_t\ge2}Z_t.
+```
+
+Try to prove that if
+
+```math
+Z_1\ge cZ_+
+```
+
+for a sufficiently large constant $c$, then $g$ is imprimitive.  In the
+primitive mixed case, this would bound neutral concentration, leave enough
+active mass, and close crude repayment.
+
+Current algebraic plan:
+
+1. Work with the level sets
+   $\mathcal Z=\{\Delta=0\}$, $\mathcal N=\{\Delta=1\}$, and
+   $\mathcal A=\{\Delta\ge2\}$.
+2. Use barycentric transport to restrict where the total $Z$-mass can
+   accumulate.
+3. Show dominant neutral mass forces repeated level-one corridor contacts.
+4. Convert repeated corridor contacts into equality of shifted gap windows,
+   hence a period $r-q$.
+5. Conclude that primitive necklaces have enough active mass:
+
+```math
+Z_+>\frac32D_0.
+```
+
+### Corridor skeleton and active-defect reduction (2026-07-10)
+
+The obstruction can be sharpened further by working directly with the
+increment path
+
+```math
+d_t=\Delta_{t+1}-\Delta_t=g_{q+t}-g_{r+t}.
+```
+
+This is the bridge from the $\Delta$-excursion geometry back to the gap
+necklace $g$.
+
+Let
+
+```math
+0=a_0<a_1<\cdots<a_{\ell-1}<u,
+\qquad
+a_\ell=u
+```
+
+be the zero-return chain.  On a zero-return interval
+$[a_j,a_{j+1}]$, call the interval a height-one corridor if
+
+```math
+\Delta_{a_j}=\Delta_{a_{j+1}}=0,
+\qquad
+\Delta_t=1
+\quad(a_j<t<a_{j+1}).
+```
+
+Then the increment sequence is rigid:
+
+```math
+d_{a_j}=1,
+\qquad
+d_t=0
+\quad(a_j<t<a_{j+1}-1),
+\qquad
+d_{a_{j+1}-1}=-1.
+```
+
+Equivalently,
+
+```math
+g_{q+a_j}-g_{r+a_j}=1,
+\qquad
+g_{q+t}=g_{r+t}
+\quad(a_j<t<a_{j+1}-1),
+\qquad
+g_{q+a_{j+1}-1}-g_{r+a_{j+1}-1}=-1.
+```
+
+Thus a height-one corridor says that the two shifted gap windows agree
+throughout the corridor except for a unit surplus at the entrance and a unit
+deficit at the exit.
+
+Let
+
+```math
+\tau=r-q\pmod u.
+```
+
+Since $d_t=g_{q+t}-g_{r+t}$, this is the cyclic difference equation
+
+```math
+g_i-g_{i+\tau}=d_{i-q}.
+```
+
+If $d=0$, then $g_i=g_{i+\tau}$ for all $i$, so $g$ is periodic whenever
+$\tau\not\equiv0\pmod u$.  In the pure height-one corridor case, $d$ is not
+zero but has a signed boundary-measure form:
+
+```math
+d_t
+=
+\sum_j\mathbf 1_{t=a_j}
+-
+\sum_j\mathbf 1_{t=a_{j+1}-1},
+```
+
+with cyclic indexing.  Along every $\tau$-orbit, consistency of
+$g_i-g_{i+\tau}=d_{i-q}$ requires
+
+```math
+\sum_{m=0}^{L-1}d_{i+m\tau-q}=0.
+```
+
+This gives a concrete rigidity target: a pure or near-pure corridor
+difference pattern, together with orbitwise balance, should force balanced,
+corridor-endpoint, or imprimitive structure.
+
+The all-corridor subcase is already essentially closed by the previous
+tight-corridor result:
+
+```math
+\Delta_t\in\{0,1\}\quad(0\le t\le u)
+\Longrightarrow
+g\text{ is balanced/corridor-endpoint, not primitive nonbalanced mixed.}
+```
+
+To isolate the true active obstruction, define the corridor skeleton
+
+```math
+c_t=
+\begin{cases}
+1, & t=a_j\text{ for some }j,\\
+-1, & t=a_{j+1}-1\text{ for some }j,\\
+0, & \text{otherwise},
+\end{cases}
+```
+
+and the active defect
+
+```math
+e_t=d_t-c_t
+=
+g_{q+t}-g_{r+t}-c_t.
+```
+
+Then $e_t=0$ on pure height-one corridors, and $e_t$ is supported only where
+an excursion rises above height $1$ or jumps past the height-one skeleton.
+Let
+
+```math
+E_t=\sum_{s=0}^{t-1}e_s.
+```
+
+Inside an excursion, write
+
+```math
+\Delta_t=\Delta_t^{\mathrm{corr}}+E_t,
+\qquad
+\Delta_t^{\mathrm{corr}}\in\{0,1\}.
+```
+
+Then
+
+```math
+\Delta_t\ge2
+\Longleftrightarrow
+E_t\ge1
+```
+
+inside the corridor skeleton.  Therefore the geometric dominance target is
+equivalent to showing that the cumulative active defect has enough weighted
+positive support:
+
+```math
+\sum_{E_t\ge1}\theta^t
+>
+2\sum_{\Delta_t=0,\ 0<t<u}\theta^t.
+```
+
+This reduces the proof to the **Corridor-Defect Rigidity Lemma**:
+
+```math
+\text{If }
+\sum_{E_t\ge1}\theta^t
+\le
+2\sum_{\Delta_t=0,\ 0<t<u}\theta^t,
+\text{ then }g\text{ is imprimitive.}
+```
+
+Equivalently,
+
+```math
+\text{geometric dominance failure}
+\Longrightarrow
+\text{sparse active defect}
+\Longrightarrow
+\text{periodicity}.
+```
+
+The first exact subcase to close is $e_t\equiv0$, the pure corridor-defect
+case.  After that, the next step is the sparse-defect perturbation: prove that
+too little positive support of $E_t$ still forces the cyclic difference
+equation $g_i-g_{i+\tau}=c_{i-q}+e_{i-q}$ into a periodic solution.
+
+### Corridor-defect data collection (2026-07-10)
+
+The near-failure collector now records the corridor-defect objects:
+
+```math
+d_t=\Delta_{t+1}-\Delta_t,
+\qquad
+c_t=\text{corridor skeleton increment},
+\qquad
+e_t=d_t-c_t,
+\qquad
+E_t=\sum_{s<t}e_s.
+```
+
+The collector writes these as `d_path`, `c_skeleton`, `e_defect`,
+`E_cumulative`, and `E_positive_set`.  It still streams every accepted record
+to CSV and writes best-so-far JSONL during execution.
+
+Regenerated exhaustive `--max-uz 18` panel:
+
+```text
+accepted records = 629
+geometric failures = 0
+crude active failures = 0
+exact margin failures = 0
+G(1) < 0 cases = 56
+G'(1) < 0 cases = 1
+```
+
+Best near-failure with corridor-defect data:
+
+```text
+row = (8,8)
+g = [0,1,2,0,2,1,0,2]
+theta = 4/3
+G(theta) = 0.87974394147233781
+G(1) = -2
+G'(1) = -2
+nearest period = 4
+nearest period distance = 3
+
+Delta = [0,2,0,0,2,0,2,2]
+d     = [2,-2,0,2,-2,2,0,-2]
+c     = [1,-1,0,1,-1,1,0,-1]
+e     = [1,-1,0,1,-1,1,0,-1]
+E     = [0,1,0,0,1,0,1,1]
+
+Z = [2,3,5]
+A = [1,4,6,7]
+E_positive = [1,4,6,7]
+```
+
+The first few near-failures satisfy
+
+```text
+E_positive_set = active_set.
+```
+
+This supports the corridor-defect formulation directly: the active sites are
+the positive support of cumulative defect $E_t$ relative to the height-one
+corridor skeleton.
+
+Adversarial sampled run with corridor columns:
+
+```text
+accepted records = 4853
+attempts = 10257
+geometric failures = 0
+crude active failures = 0
+exact margin failures = 0
+G(1) < 0 cases = 200
+G'(1) < 0 cases = 71
+smallest sampled G(theta) = 1.4814814814814814
+```
+
+The sampled run did not beat the exhaustive row $(8,8)$ near-failure.
+
+Concise feed artifact:
+
+```text
+working_data/aperiodic_geo_corridor_defect_feed_20260710.md
+```
+
+### Corridor-defect alignment note (2026-07-10)
+
+The shared bridge file is now `rho-local-ladder-coordinate-bridge-work.md`.
+It should be treated as the single-file GPT handoff; this file remains the
+longer historical ledger.
+
+One convention matters for the corridor skeleton.  If two zero returns are
+consecutive, $a_{j+1}=a_j+1$, then the zero-return interval has no open
+height-one corridor.  In the skeleton definition, the would-be $+1$ at the
+entrance and $-1$ at the last step before the next zero return land on the
+same step and cancel.  Therefore an empty interval contributes zero net
+corridor skeleton.
+
+With that convention, the active-support statement
+
+```math
+\Delta_t\ge2
+\Longleftrightarrow
+E_t\ge1
+```
+
+is the intended corridor-skeleton formulation, subject to the degenerate
+interval cancellation above.
+
+The immediate subcase is now conceptually closed:
+
+```math
+e_t\equiv0
+\Longrightarrow
+E_t\equiv0
+\Longrightarrow
+\mathcal A=\varnothing.
+```
+
+Thus the pure corridor skeleton lies in the already-closed tight-corridor /
+$\Delta_t\le1$ regime and is not a primitive nonbalanced mixed obstruction.
+The next real crux is the sparse-defect case:
+
+```math
+e\not\equiv0,
+\qquad
+E_+\text{ small}.
+```
+
+The target remains to use
+
+```math
+g_i-g_{i+\tau}=c_{i-q}+e_{i-q}
+```
+
+to prove that too little positive support of $E_t$ forces imprimitive
+structure.
+
+### Corridor indicator refinement (2026-07-10)
+
+The cleaner algebraic convention is to define the corridor skeleton as a
+site-level indicator:
+
+```math
+C_t=\mathbf 1_{\Delta_t>0}.
+```
+
+Equivalently, on each zero-return interval $[a_j,a_{j+1}]$,
+
+```math
+C_t=
+\begin{cases}
+0, & \Delta_t=0,\\
+1, & a_j<t<a_{j+1}.
+\end{cases}
+```
+
+This automatically handles consecutive zero returns.  If
+$a_{j+1}=a_j+1$, the open corridor is empty and contributes no pulse.
+
+Define
+
+```math
+E_t=\Delta_t-C_t.
+```
+
+Then
+
+```math
+E_t\ge0,
+\qquad
+E_t=0
+\Longleftrightarrow
+\Delta_t\in\{0,1\},
+```
+
+and
+
+```math
+\Delta_t\ge2
+\Longleftrightarrow
+E_t\ge1.
+```
+
+Thus the active set is exactly $\mathcal A=\{t:E_t\ge1\}$, and the geometric
+dominance target becomes
+
+```math
+\sum_{E_t\ge1}\theta^t
+>
+2\sum_{\Delta_t=0,\ 0<t<u}\theta^t.
+```
+
+Now define
+
+```math
+d_t=\Delta_{t+1}-\Delta_t,
+\qquad
+c_t=C_{t+1}-C_t,
+\qquad
+e_t=E_{t+1}-E_t.
+```
+
+Since $\Delta_t=C_t+E_t$,
+
+```math
+d_t=c_t+e_t.
+```
+
+Together with $d_t=g_{q+t}-g_{r+t}$ and $\tau=r-q\pmod u$, this gives
+
+```math
+g_i-g_{i+\tau}=c_{i-q}+e_{i-q}.
+```
+
+The pure corridor case is now closed cleanly:
+
+```math
+e_t\equiv0
+\Longrightarrow
+E_t\equiv0
+\Longrightarrow
+\Delta_t=C_t\in\{0,1\}
+\Longrightarrow
+\text{already-closed tight-corridor case.}
+```
+
+The remaining obstruction is sparse positive $E$:
+
+```math
+e\not\equiv0,
+\qquad
+E_t\ge0,
+\qquad
+E_0=E_u=0,
+\qquad
+\sum_{E_t\ge1}\theta^t
+\le
+2\sum_{\Delta_t=0,\ 0<t<u}\theta^t.
+```
+
+For each orbit $O$ of $i\mapsto i+\tau$, the cyclic difference equation gives
+the necessary balance condition
+
+```math
+\sum_{i\in O}(c_{i-q}+e_{i-q})=0.
+```
+
+If $\gcd(\tau,u)=1$, this balance is global and automatic, but the
+$\tau$-ordered cumulative sum
+
+```math
+Q_m=\sum_{s=0}^{m-1}(c_{i+s\tau-q}+e_{i+s\tau-q}),
+\qquad
+g_{i+m\tau}=g_i-Q_m
+```
+
+encodes the nonnegativity and primitivity constraints on $g$.  If
+$\gcd(\tau,u)>1$, orbitwise balance is stronger: each orbit must contain
+enough defect to repair the corridor skeleton imbalance on that orbit.
+
+The next proof ladder is:
+
+1. $E\equiv0$: closed.
+2. $E_t\in\{0,1\}$ for all $t$: next target.  Then $e_t=E_{t+1}-E_t$ is a
+   disjoint collection of $+1,-1$ pulses, and $c+e$ is a superposition of two
+   corridor-boundary measures.
+3. General $E$: attempt induction on $\max_t E_t$ using level-set
+   decomposition.
+
+Current crux:
+
+```math
+\sum_{E_t\ge1}\theta^t
+\le
+2\sum_{\Delta_t=0,\ 0<t<u}\theta^t
+\Longrightarrow
+g\text{ is imprimitive}.
+```
+
+### Binary-$E$ endpoint formula (2026-07-10)
+
+The first nontrivial layer after the closed $E\equiv0$ case is
+
+```math
+E_t\in\{0,1\}.
+```
+
+Then $\Delta_t\in\{0,1,2\}$ and the active set is exactly
+
+```math
+\mathcal A=\{t:E_t=1\}.
+```
+
+Define
+
+```math
+Z(x)=\sum_{\Delta_t=0,\ 0<t<u}x^t,
+\qquad
+E(x)=\sum_{E_t=1}x^t.
+```
+
+In the binary layer,
+
+```math
+G(x)=E(x)-2Z(x).
+```
+
+Since $e_t=E_{t+1}-E_t$, the defect derivative is a signed boundary measure
+of active intervals.  If $[b_\alpha,c_\alpha)$ are the maximal intervals where
+$E_t=1$, then
+
+```math
+e_t=
+\sum_\alpha\mathbf 1_{t=b_\alpha}
+-
+\sum_\alpha\mathbf 1_{t=c_\alpha}.
+```
+
+Every active interval lies inside a positive corridor $(a_j,a_{j+1})$.  Hence
+
+```math
+E(\theta)
+=
+\sum_\alpha\sum_{t=b_\alpha}^{c_\alpha-1}\theta^t
+=
+\frac{1}{\theta-1}
+\sum_\alpha(\theta^{c_\alpha}-\theta^{b_\alpha}).
+```
+
+Thus binary-$E$ geometric dominance is equivalent to
+
+```math
+\sum_\alpha(\theta^{c_\alpha}-\theta^{b_\alpha})
+>
+2(\theta-1)
+\sum_{j=1}^{\ell-1}\theta^{a_j}.
+```
+
+This endpoint formula is the clean expression for the first nontrivial
+family.  The left side is the $\theta$-weighted endpoint jump of active
+intervals; the right side is zero-return debt scaled by $\theta-1$.
+
+Natural binary-$E$ subfamilies:
+
+- isolated active spikes: $c_\alpha=b_\alpha+1$;
+- terminal active intervals: $c_\alpha=a_{j+1}$;
+- initial active intervals: $b_\alpha=a_j+1$;
+- one active interval per zero-return corridor.
+
+The first targeted lemma is:
+
+```math
+E_t\in\{0,1\},
+\qquad
+G(\theta)\le0
+\Longrightarrow
+g\text{ is imprimitive}.
+```
+
+The first subcase to attempt is isolated active spikes.  For data support,
+classify near-failures by `E_max`, number of active intervals, interval
+lengths, offsets from previous zero return, offsets to next zero return,
+isolated spike count, terminal interval count, and initial interval count.
+
+### Binary-$E$ interval classification data (2026-07-10)
+
+The interval diagnostic was added to
+`tools/probe_aperiodic_geo_near_failures.py`.  Each accepted record now streams
+to CSV as it is found, and best-so-far records stream to JSONL.
+
+The exhaustive `--max-uz 18` interval panel wrote:
+
+- `working_data/aperiodic_geo_near_failures_exhaustive18_intervals_20260710.csv`
+- `working_data/aperiodic_geo_near_failures_exhaustive18_intervals_best_20260710.jsonl`
+- `working_data/aperiodic_geo_near_failures_exhaustive18_intervals_20260710.md`
+
+Results:
+
+```text
+accepted records: 629
+attempts: 12670
+geo failures: 0
+crude failures: 0
+exact failures: 0
+G(1)<0 cases: 56
+G'(1)<0 cases: 1
+binary E cases: 114
+E_max histogram: {1:114, 2:70, 3:208, 4:69, 5:111, 6:28, 7:26, 8:2, 9:1}
+```
+
+The larger sample panel wrote:
+
+- `working_data/aperiodic_geo_near_failures_sample10000_intervals_20260710.csv`
+- `working_data/aperiodic_geo_near_failures_sample10000_intervals_best_20260710.jsonl`
+- `working_data/aperiodic_geo_near_failures_sample10000_intervals_20260710.md`
+
+Results:
+
+```text
+accepted records: 4914
+attempts: 10262
+geo failures: 0
+crude failures: 0
+exact failures: 0
+G(1)<0 cases: 206
+G'(1)<0 cases: 82
+binary E cases: 231
+E_max histogram:
+{1:231, 2:367, 3:2247, 4:335, 5:340, 6:314, 7:225, 8:212, 9:213,
+ 10:120, 11:104, 12:70, 13:50, 14:30, 15:18, 16:13, 17:9, 18:5,
+ 19:7, 20:2, 22:1, 23:1}
+```
+
+The sample did not beat the exhaustive near-failure.  The current model
+witness remains:
+
+```text
+(u,z)=(8,8)
+g=[0,1,2,0,2,1,0,2]
+theta=4/3
+G(theta)=0.87974394147233781
+G(1)=-2
+G'(1)=-2
+Delta=[0,2,0,0,2,0,2,2]
+E=[0,1,0,0,1,0,1,1]
+zero returns=[0,2,3,5]
+active intervals=[[1,2], [4,5], [6,8]]
+active interval lengths=[1,1,2]
+active start offsets=[1,1,1]
+active end offsets=[0,0,0]
+isolated spikes=2
+terminal intervals=3
+initial intervals=3
+endpoint jump lhs=5.8680079256210904
+endpoint debt rhs=5.5747599451303129
+```
+
+Interpretation: top near-failures are binary-$E$ cases.  The best witness has
+one active interval in each positive corridor, with every interval both
+initial and terminal relative to its corridor.  This keeps the next proof
+target on the binary-$E$ endpoint inequality before the general $\max E$
+induction.
+
+### Binary-$E$ corridor length diagnostic (2026-07-10)
+
+The near-failure probe was extended again to record the corridor block
+quantities
+
+```math
+B_j(\theta)
+=
+\sum_{s\in\mathcal I_j}\theta^s
+-2\mathbf 1_{j\ge1},
+\qquad
+\theta^{a_j}B_j(\theta),
+```
+
+where $L_j=a_{j+1}-a_j$ and
+$\mathcal I_j=\{s:E_{a_j+s}=1\}$.  This gives the direct decomposition
+
+```math
+G(\theta)=\sum_j\theta^{a_j}B_j(\theta).
+```
+
+New outputs:
+
+- `working_data/aperiodic_geo_near_failures_exhaustive18_corridors_20260710.csv`
+- `working_data/aperiodic_geo_near_failures_exhaustive18_corridors_best_20260710.jsonl`
+- `working_data/aperiodic_geo_near_failures_exhaustive18_corridors_20260710.md`
+- `working_data/aperiodic_geo_near_failures_sample10000_corridors_20260710.csv`
+- `working_data/aperiodic_geo_near_failures_sample10000_corridors_best_20260710.jsonl`
+- `working_data/aperiodic_geo_near_failures_sample10000_corridors_20260710.md`
+
+Exhaustive `--max-uz 18` retained:
+
+```text
+accepted records: 629
+geo failures: 0
+crude failures: 0
+exact failures: 0
+binary E cases: 114
+all-terminal-full binary E cases: 18
+top-20 all-terminal-full binary E cases: 7
+binary E cases with positive short-corridor deficit: 54
+top-20 binary E cases with positive short-corridor deficit: 8
+```
+
+Sample `--samples 10000 --seed 2026071006`:
+
+```text
+accepted records: 4869
+geo failures: 0
+crude failures: 0
+exact failures: 0
+binary E cases: 255
+all-terminal-full binary E cases: 6
+top-20 all-terminal-full binary E cases: 3
+binary E cases with positive short-corridor deficit: 226
+top-20 binary E cases with positive short-corridor deficit: 10
+```
+
+For the model witness,
+
+```text
+(u,z)=(8,8)
+g=[0,1,2,0,2,1,0,2]
+zero returns=[0,2,3,5,8]
+corridor lengths=[2,1,2,3]
+corridor occupancies=[[1], [], [1], [1,2]]
+B coefficients=[4/3, -2, -2/3, 10/9]
+weighted B terms=[1.3333333333333333, -3.5555555555555554,
+                  -1.5802469135802466, 4.6822130772748025]
+short corridor deficit=5.1358024691358022
+long corridor surplus=6.0155464106081356
+```
+
+Interpretation: the model witness matches the proposed length compensation
+story exactly.  Its length-two active corridors are locally negative, and the
+late length-three terminal-full corridor repays the deficit.  Terminal-full
+binary-$E$ is a serious first family, but the counts show it is not the whole
+binary-$E$ population, so partial occupancy will need a separate step.
+
+### Terminal-full binary-$E$ split (2026-07-10)
+
+For terminal-full binary-$E$, each zero-return corridor
+$[a_j,a_{j+1}]$ is either inactive or whole-open active.  With
+$L_j=a_{j+1}-a_j$ and $\varepsilon_j\in\{0,1\}$ recording activity,
+
+```math
+G(\theta)
+=
+\sum_j\theta^{a_j}
+\left(
+\varepsilon_j\sum_{s=1}^{L_j-1}\theta^s
+-2\mathbf 1_{j\ge1}
+\right)
+=
+\sum_j\theta^{a_j}B_j(\theta).
+```
+
+Local coefficient classification:
+
+- $L_j=1$: empty; if $j\ge1$, $B_j=-2$.
+- active $L_j=2$: $B_j=\theta-2<0$ for $1<\theta<2$.
+- active $L_j\ge3$: positive, with
+  $B_j\ge\theta+\theta^2-2=(\theta-1)(\theta+2)$.
+- inactive $j\ge1$: $B_j=-2$.
+
+Thus active length-two corridors and inactive corridors are the terminal-full
+obstructions.  A later active $L\ge3$ corridor repays one earlier active
+$L=2$ deficit whenever
+
+```math
+\theta^{a_k-a_j}>
+\frac{2-\theta}{\theta+\theta^2-2}.
+```
+
+For $\theta>\sqrt5-1$, this ratio is $<1$, so any later active $L\ge3$
+corridor repays one earlier active $L=2$ deficit.  Equivalently,
+
+```math
+\frac zu>\log_2(3(\sqrt5-1))-1\approx0.88997.
+```
+
+The structural reduction is the main point.  Terminal-full corridors are flat:
+inactive interiors have $\Delta=1$ and active interiors have $\Delta=2$.
+Therefore $d_t=\Delta_{t+1}-\Delta_t$ is supported only on corridor
+boundaries, and
+
+```math
+g_i-g_{i+\tau}=d_{i-q}.
+```
+
+In the all-active terminal-full subfamily, every nonempty corridor is active,
+so
+
+```math
+d_t=2c_t,
+\qquad
+g_i-g_{i+\tau}=2c_{i-q}.
+```
+
+This yields the next focused target:
+
+```math
+\textbf{Terminal-Full All-Active Lemma.}
+```
+
+Assume terminal-full binary-$E$, every nonempty zero-return corridor is active,
+and $g$ is primitive.  Then $G(\theta)>0$.  The proof should exploit that the
+gap word and its $\tau$-shift differ only by doubled zero-boundary pulses;
+otherwise the boundary pattern should force imprimitive repetition.
+
+Remaining terminal-full branches:
+
+1. inactive corridors, which contribute large $B_j=-2$ deficits;
+2. active $L=2$ versus active $L\ge3$ length compensation;
+3. lower-row cases where $\theta\le\sqrt5-1$ and one-for-one compensation is
+   not automatic.
+
+### All-active terminal-full orbit split (2026-07-10)
+
+The next refinement is to keep the initial corridor separate.  In the model
+witness, the late length-three corridor does not repay everything alone; the
+rooted $j=0$ corridor contributes free surplus because it carries no
+zero-return debt:
+
+```text
+L=[2,1,2,3]
+I=[{1}, {}, {1}, {1,2}]
+B(theta=4/3)=[4/3, -2, -2/3, 10/9]
+theta^{a_j}B_j=[1.3333, -3.5556, -1.5802, 4.6822]
+```
+
+For all-active terminal-full, define
+
+```math
+\Phi_L(\theta)=\sum_{s=1}^{L-1}\theta^s
+=\frac{\theta^L-\theta}{\theta-1}.
+```
+
+Then the exact rooted identity is
+
+```math
+G(\theta)
+=
+\Phi_{L_0}(\theta)
++
+\sum_{j=1}^{\ell-1}
+\theta^{a_j}\bigl(\Phi_{L_j}(\theta)-2\bigr).
+```
+
+For $j\ge1$, $\Phi_{L_j}<2$ exactly for $L_j\le2$, while
+$\Phi_{L_j}>2$ for $L_j\ge3$.  Hence the all-active terminal-full inequality
+is a rooted weighted short-versus-long corridor inequality:
+
+```math
+\sum_{j:L_j\ge3}
+\theta^{a_j}\bigl(\Phi_{L_j}-2\bigr)
++
+\Phi_{L_0}
+>
+\sum_{j\ge1:L_j\le2}
+\theta^{a_j}\bigl(2-\Phi_{L_j}\bigr).
+```
+
+This length inequality should be proved using the primitive shifted-gap
+constraint, not purely from the lengths.  In all-active terminal-full,
+
+```math
+d_t=2c_t,
+\qquad
+g_i-g_{i+\tau}=2c_{i-q}.
+```
+
+Therefore $g_i=g_{i+\tau}$ away from zero-return boundary indices.  The next
+split is by shift orbits:
+
+1. $\gcd(\tau,u)>1$: multiple shift orbits.  Each orbit must have balanced
+   entrance and exit boundary pulses,
+   ```math
+   \sum_{i\in O}2c_{i-q}=0.
+   ```
+   Sparse boundary support plus orbitwise balance should force repeated
+   boundary placement and hence imprimitive structure.
+2. $\gcd(\tau,u)=1$: one shift orbit.  Total balance is automatic; use the
+   cumulative boundary-pulse walk
+   ```math
+   Q_m=\sum_{s=0}^{m-1}2c_{i+s\tau-q},
+   \qquad
+   g_{i+m\tau}=g_i-Q_m.
+   ```
+   Nonnegativity and cyclic sum constraints on $g$ become the main tools.
+
+Updated all-active terminal-full proof ladder:
+
+1. prove the rooted $\Phi_L$ identity for $G(\theta)$;
+2. prove $d_t=2c_t$ and $g_i-g_{i+\tau}=2c_{i-q}$;
+3. close the $\gcd(\tau,u)>1$ subcase by orbitwise balance;
+4. handle the coprime case through the cumulative walk $Q_m$.
+
+### Terminal-full orbit-constant probe (2026-07-10)
+
+The probe was extended to test the cohomology obstruction
+
+```math
+g-T_\tau g=2c.
+```
+
+For terminal-full all-active cases it now records $\tau$, $\gcd(\tau,u)$,
+$L_j$, orbit base constants $K_\rho$, orbit $c$-sums, orbit walk ranges, and
+the residual of $g_i-g_{i+\tau}=2c_{i-q}$.
+
+Outputs:
+
+- `working_data/aperiodic_geo_near_failures_exhaustive18_orbit_constants_20260710.csv`
+- `working_data/aperiodic_geo_near_failures_exhaustive18_orbit_constants_best_20260710.jsonl`
+- `working_data/aperiodic_geo_near_failures_exhaustive18_orbit_constants_20260710.md`
+- `working_data/aperiodic_geo_near_failures_sample10000_orbit_constants_20260710.csv`
+- `working_data/aperiodic_geo_near_failures_sample10000_orbit_constants_best_20260710.jsonl`
+- `working_data/aperiodic_geo_near_failures_sample10000_orbit_constants_20260710.md`
+
+Corrected exhaustive `--max-uz 18`:
+
+```text
+accepted records: 629
+binary E cases: 114
+terminal-full all-active cases: 7
+terminal-full all-active unequal orbit constants: 7
+terminal-full all-active gcd(tau,u) histogram: {2:3, 3:2, 4:2}
+cohomology residual max histogram: {0:7}
+```
+
+Corrected sample `--samples 10000 --seed 2026071007`:
+
+```text
+accepted records: 4811
+binary E cases: 218
+terminal-full all-active cases: 6
+terminal-full all-active unequal orbit constants: 6
+terminal-full all-active gcd(tau,u) histogram: {2:2, 3:1, 4:1, 6:1, 57:1}
+cohomology residual max histogram: {0:6}
+```
+
+Model witness:
+
+```text
+(u,z)=(8,8)
+g=[0,1,2,0,2,1,0,2]
+tau=4
+gcd(tau,u)=4
+L=[2,1,2,3]
+orbit base constants=[0,1,2,0]
+orbit c-sums=[0,0,0,0]
+orbit walk mins=[-2,0,0,-2]
+orbit walk maxs=[0,0,2,0]
+orbit constants all equal=false
+cohomology residual max=0
+```
+
+Interpretation: the equal-orbit-constant lemma is false in the observed
+terminal-full all-active cases.  Plateau optimization does not simply force
+$K_0=\cdots=K_{m-1}$.  The equation and orbit balance are exact, but the
+remaining proof needs the rooted length inequality, row-sum/nonnegativity
+constraints on the constants, or the exact $(h_t,k_t)$ barrier split.
+
+### Terminal-full $K$-spread check (2026-07-10)
+
+The probe was extended to record $K$-statistics and nearest-period diagnostics:
+
+```text
+sum/min/max/spread K
+z/u
+theta
+G(theta)
+nearest period of K
+nearest period of c
+nearest period of g
+```
+
+Outputs:
+
+- `working_data/aperiodic_geo_near_failures_exhaustive18_kspread_20260710.csv`
+- `working_data/aperiodic_geo_near_failures_exhaustive18_kspread_best_20260710.jsonl`
+- `working_data/aperiodic_geo_near_failures_exhaustive18_kspread_20260710.md`
+- `working_data/aperiodic_geo_near_failures_sample10000_kspread_20260710.csv`
+- `working_data/aperiodic_geo_near_failures_sample10000_kspread_best_20260710.jsonl`
+- `working_data/aperiodic_geo_near_failures_sample10000_kspread_20260710.md`
+
+Exhaustive terminal-full all-active rows:
+
+```text
+count: 7
+average K-spread: 1.1428571428571428
+average z/u: 1.5714285714285714
+average theta: 2.2857142857142856
+smallest G(theta): 0.8797439414723378
+```
+
+Sample terminal-full all-active rows:
+
+```text
+count: 5
+average K-spread: 1
+average z/u: 1.4
+average theta: 1.8666666666666665
+smallest G(theta): 1.4814814814814814
+```
+
+The model witness remains:
+
+```text
+(8,8): z/u=1, theta=4/3, G=0.8797439414723378
+L=[2,1,2,3]
+K=[0,1,2,0]
+K-spread=2
+K nearest period=1 distance=2
+c nearest period=4 distance=3
+g nearest period=4 distance=3
+```
+
+Interpretation: large $z/u$ does make $G(\theta)$ huge, but the data does not
+support a direct ``$K$ nonperiodic implies large $z/u$'' principle.  The
+near-failure all-active cases are better described as small-row-ratio,
+small-spread, near-periodic $K/c/g$ cases.  The next route should be bounded
+$K$-simplex or near-periodicity rigidity, not a spread-only argument.
+
+### Orbit-minimal lift probe (2026-07-10)
+
+The cohomology lift was tested in orbit-minimal normalization:
+
+```math
+g=g^{(0)}+K_{\rho(i)},
+\qquad
+K_\rho\ge0,
+\qquad
+z=z_0+N\sum_\rho K_\rho,
+\qquad
+\theta=\theta_0\,2^{(\sum K_\rho)/m}.
+```
+
+The probe now records orbit-minimal $K$, $\sum K$, $z_0$, $\theta_0$, the
+reconstructed $\theta$, minimum primitive $\sum K$ among enumerated choices,
+and smaller-$K$ examples.  Large simplexes are skipped when
+$\binom{\sum K+m}{m}>200000$.
+
+Outputs:
+
+- `working_data/aperiodic_geo_near_failures_exhaustive18_klift_20260710.csv`
+- `working_data/aperiodic_geo_near_failures_exhaustive18_klift_best_20260710.jsonl`
+- `working_data/aperiodic_geo_near_failures_exhaustive18_klift_20260710.md`
+- `working_data/aperiodic_geo_near_failures_sample10000_klift_20260710.csv`
+- `working_data/aperiodic_geo_near_failures_sample10000_klift_best_20260710.jsonl`
+- `working_data/aperiodic_geo_near_failures_sample10000_klift_20260710.md`
+
+Exhaustive terminal-full all-active:
+
+```text
+count: 7
+simplex enumerations skipped: 0
+observed sumK equals minimum primitive sumK: 0 / 7
+```
+
+Model witness:
+
+```text
+(u,z)=(8,8)
+L=[2,1,2,3]
+theta=4/3
+G(theta)=0.8797439414723378
+base constants=[0,1,2,0]
+orbit-minimal K=[0,1,0,0]
+sumK=1
+z0=6
+theta0=1.121195220338286
+minimum primitive sumK=0
+G(theta at minimum primitive sumK)=-1.9613639799349816
+smaller primitive positive-multiplier choices=1
+example smaller K=[0,0,0,0],
+g=[0,0,2,0,2,0,0,2]
+```
+
+Sample terminal-full all-active:
+
+```text
+count: 3
+simplex enumerations skipped: 1
+observed sumK equals minimum primitive sumK: 0 / 2 enumerated
+```
+
+Interpretation: the orbit-minimal lift identity is correct, but the primitive
+lift lemma is false if “primitive” is the only realizability filter.  Smaller
+primitive, even positive-multiplier, $K$ choices can exist with
+$G(\theta)<0$.  The necessary condition is stronger: the smaller $K$ choice
+must re-audit as the same plateau/local-ladder terminal-full all-active
+structure.  The next lemma should be a plateau-realizable primitive lift
+lemma.
+
+### Layer-2 cut-point analogy and suffix probe (2026-07-10)
+
+Layer 2's centered-walk proof suggests a method transfer: use rooted cut
+points and suffix clearance rather than only total positivity.  For
+terminal-full all-active, the analogous rooted suffix quantity is
+
+```math
+\Phi_{L_0}
++
+\sum_{j=p}^{\ell-1}\theta^{a_j}(\Phi_{L_j}-2).
+```
+
+The near-failure probe now records rooted suffix values, the minimum suffix,
+the argmin cut, nonpositive suffix count, and whether all rooted suffix cuts
+are positive.
+
+Outputs:
+
+- `working_data/aperiodic_geo_near_failures_exhaustive18_cutpoints_20260710.csv`
+- `working_data/aperiodic_geo_near_failures_exhaustive18_cutpoints_best_20260710.jsonl`
+- `working_data/aperiodic_geo_near_failures_exhaustive18_cutpoints_20260710.md`
+- `working_data/aperiodic_geo_near_failures_sample10000_cutpoints_20260710.csv`
+- `working_data/aperiodic_geo_near_failures_sample10000_cutpoints_best_20260710.jsonl`
+- `working_data/aperiodic_geo_near_failures_sample10000_cutpoints_20260710.md`
+
+Exhaustive:
+
+```text
+terminal-full all-active cases: 7
+terminal-full all-active with all rooted suffix cuts positive: 1
+binary-E cases: 114
+binary-E with all rooted suffix cuts positive: 7
+```
+
+Model witness:
+
+```text
+(u,z)=(8,8)
+terms=[1.3333333333333333, -3.5555555555555554,
+       -1.5802469135802466, 4.6822130772748025]
+rooted suffix values=[0.8797439414723338, 4.435299497027889,
+                      6.0155464106081356, 1.3333333333333333]
+rooted suffix min=0.8797439414723338
+argmin cut=1
+nonpositive suffix cuts=0
+```
+
+Sample:
+
+```text
+terminal-full all-active cases: 5
+terminal-full all-active with all rooted suffix cuts positive: 0
+binary-E cases: 241
+binary-E with all rooted suffix cuts positive: 2
+```
+
+Interpretation: Layer 2's cut-point/maximin method transfers as a diagnostic
+and likely proof pattern, but not as a blanket suffix-positivity lemma.  Most
+terminal-full all-active cases have a zero rooted suffix at the final cut when
+the rooted corridor has no free surplus.  The right next use is to combine
+tight cut identification with the plateau-realizable $K$-polytope.
+
+### Plateau-realizable rooted cut system (2026-07-10)
+
+The proof route should now compress the many current objects into a
+plateau-realizable rooted cut system.  The correction from the suffix probe is
+that arbitrary suffix cuts are too broad.  A legal cut should come from a
+zero-return shift $a_j$ where the shifted pair remains simultaneous extremal:
+
+```math
+S_{q+a_j}=S_q,
+\qquad
+S_{r+a_j}=S_r.
+```
+
+The corridor/defect coordinates remain the best base language:
+
+```math
+C_t=\mathbf 1_{\Delta_t>0},
+\qquad
+E_t=\Delta_t-C_t,
+```
+
+with $E_t\ge0$ and $\Delta_t\ge2$ iff $E_t\ge1$.  Writing
+
+```math
+d_t=\Delta_{t+1}-\Delta_t,
+\qquad
+c_t=C_{t+1}-C_t,
+\qquad
+e_t=E_{t+1}-E_t,
+```
+
+gives the word-geometry equation
+
+```math
+g_i-g_{i+\tau}=c_{i-q}+e_{i-q},
+\qquad
+\tau=r-q\pmod u.
+```
+
+For binary $E$, the endpoint theorem target is
+
+```math
+\sum_\alpha(\theta^{c_\alpha}-\theta^{b_\alpha})
+>
+2(\theta-1)\sum_{j=1}^{\ell-1}\theta^{a_j}.
+```
+
+Terminal-full all-active is now best treated as a model subfamily.  Its
+identity $g-T_\tau g=2c$ exposes the orbit-constant freedom, but the data show
+that equal orbit constants are false and primitive-only $K$ filtering is too
+weak.
+
+The next formal object is the plateau-realizable $K$-polytope.  For fixed
+$c,e,\tau$, write
+
+```math
+g_i=g_i^{(0)}+K_{\rho(i)}.
+```
+
+Then impose the zero-return equalities and plateau barriers:
+
+```math
+S_{q+a_j}=S_q,
+\qquad
+S_{r+a_j}=S_r,
+\qquad
+S_i\ge S_q,
+\qquad
+S_i\le S_r.
+```
+
+These are linear constraints in $K$.  The live target becomes
+
+```math
+K\in\mathcal K_{\mathrm{plateau}}
+\Longrightarrow
+G(\theta)>0,
+```
+
+or contrapositively, $G(\theta)\le0$ should leave only imprimitive or nonlegal
+realizations inside the plateau-realizable $K$-polytope.

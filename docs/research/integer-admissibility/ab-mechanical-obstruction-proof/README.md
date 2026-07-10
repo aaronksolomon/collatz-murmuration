@@ -159,7 +159,8 @@ Key files:
 
 | File | Contents |
 |---|---|
-| [ab-obstruction-proof-sequence.md](./ab-obstruction-proof-sequence.md) | **Start here.** All three layers assembled into a single coherent proof chain, with open debts marked. |
+| [ab-obstruction-proof-v2.md](./ab-obstruction-proof-v2.md) | **Start here.** Clean standalone proof: all three layers in one document, open debts listed. |
+| [ab-obstruction-proof-sequence.md](./ab-obstruction-proof-sequence.md) | Working draft (v1); retained as a reference ledger. |
 
 ### Historical proof outline
 
