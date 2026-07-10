@@ -28,24 +28,31 @@
 
 ### Narrow proof — AB mechanical word obstruction
 
-All Layer 0, Layer 1, and Layer 2 formal proofs, proof sequences, results
-summaries, debt ledgers, and supporting work ledgers live in the subfolder:
+Formal proofs (Layers 0–2) and merged standalone proof documents:
 
 **[`ab-mechanical-obstruction-proof/`](./ab-mechanical-obstruction-proof/)**
 
 See that folder's README for the proof chain, scope, and file index.
+
+### ABC program — results, work ledgers, and supporting docs
+
+Layer-by-layer results summaries, work ledgers, debt ledgers, and supporting
+subfolders organized by layer:
+
+**[`abc/`](./abc/)**
+
+### Selector-phase proof program (v4, frozen)
+
+The earlier v4 proof outline and its associated lemma working notes. Frozen
+after the 2026-07-09 scope correction.
+
+**[`selector-phase/`](./selector-phase/)**
 
 ### Bridge and open problem
 
 | File | Contents |
 |---|---|
 | `cycle-bridge-work.md` | Bridge problem analysis: scope correction, open bridge problem, research directions, bridge ledger |
-
-### Supporting bridge work
-
-| Subfolder | Contents |
-|---|---|
-| `lemma1-work/` | L1B branch working notes — general word import / AB stability (bridge layer, not narrow proof) |
 
 ### Archive
 

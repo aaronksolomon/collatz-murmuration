@@ -73,8 +73,9 @@ to the near-critical survivor strip
 
 Key files:
 - [abc-layer0-formal-proof-v2.md](./abc-layer0-formal-proof-v2.md) — canonical formal proof (IAP-L0-FP)
+- [abc-layer0-formal-proof.md](./abc-layer0-formal-proof.md) — v1 draft
 - [abc-layer0-proof-sequence.md](./abc-layer0-proof-sequence.md) — proof sequence
-- [abc-layer0-results.md](./abc-layer0-results.md) — results summary
+- Results and work ledger: [`../abc/layer0/`](../abc/layer0/)
 
 ---
 
@@ -97,9 +98,9 @@ I01.b and I01.c from the earlier general framing do not apply here.
 
 Key files:
 - [abc-layer1-formal-proof-v2.md](./abc-layer1-formal-proof-v2.md) — canonical formal proof (IAP-L1-FP)
+- [abc-layer1-formal-proof.md](./abc-layer1-formal-proof.md) — v1 draft
 - [abc-layer1-proof-sequence.md](./abc-layer1-proof-sequence.md) — proof sequence
-- [abc-layer1-results.md](./abc-layer1-results.md) — results summary
-- [abc-layer1-work.md](./abc-layer1-work.md) — source ledger
+- Results and work ledger: [`../abc/layer1/`](../abc/layer1/)
 
 ---
 
@@ -129,44 +130,25 @@ I01.b/I01.c are not required.
 Key files:
 - [abc-layer2-formal-proof.md](./abc-layer2-formal-proof.md) — canonical formal proof (IAP-L2-FP)
 - [abc-layer2-proof-sequence.md](./abc-layer2-proof-sequence.md) — proof sequence
-- [abc-layer2-results.md](./abc-layer2-results.md) — results summary
+- Results, work ledgers, and debt ledgers: [`../abc/layer2/`](../abc/layer2/)
 
 ---
 
-## Supporting files
-
-### Layer 2 debt ledgers
-
-| File | Contents |
-|---|---|
-| [abc-layer2-debt-ledger-01.md](./abc-layer2-debt-ledger-01.md) | Debt register 01 |
-| [abc-layer2-debt-ledger-02.md](./abc-layer2-debt-ledger-02.md) | Debt register 02 |
-| [abc-layer2-debt2-contact-branch-proof.md](./abc-layer2-debt2-contact-branch-proof.md) | D2 contact-branch proof |
-| [abc-layer2-lower-scalar-ledger.md](./abc-layer2-lower-scalar-ledger.md) | Lower-scalar surplus ledger |
-| [abc-layer2-work.md](./abc-layer2-work.md) | Layer 2 source ledger |
-| [abc-layer2-work-02.md](./abc-layer2-work-02.md) | Layer 2 ledger 02 |
-| [abc-layer2-work-03.md](./abc-layer2-work-03.md) | Layer 2 ledger 03 |
-
-### Proof work subfolders
-
-| Subfolder | Contents |
-|---|---|
-| [floor-phase-work/](./floor-phase-work/) | Floor-phase selector, terminal-carry rigidity, Lemma F proof ledgers |
-| [d1-d3-work/](./d1-d3-work/) | D1 and D3 branch proofs and pivot notes |
-| [lemma5-work/](./lemma5-work/) | Lemma 5 cap-residue and contact-phase working notes |
-
-### Merged proof sequence
+## Merged standalone proofs
 
 | File | Contents |
 |---|---|
 | [ab-obstruction-proof-v2.md](./ab-obstruction-proof-v2.md) | **Start here.** Clean standalone proof: all three layers in one document, open debts listed. |
+| [ab-obstruction-proof-full.md](./ab-obstruction-proof-full.md) | Full draft version. |
 | [ab-obstruction-proof-sequence.md](./ab-obstruction-proof-sequence.md) | Working draft (v1); retained as a reference ledger. |
 
-### Historical proof outline
+## Supporting docs
 
-| File | Contents |
-|---|---|
-| [proof-outline-v4.md](./proof-outline-v4.md) | Original v4 proof outline (2026-06-25), written before scope correction.  Read as a proof of the AB mechanical word obstruction result, not as a Collatz proof draft. |
+Results summaries, work ledgers, debt ledgers, and supporting subfolders
+have moved to [`../abc/`](../abc/) organised by layer.
+
+The v4 proof outline and its lemma working notes (selector-phase program) are
+in [`../selector-phase/`](../selector-phase/).
 
 ---
 
