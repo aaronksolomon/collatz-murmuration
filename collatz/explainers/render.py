@@ -18,7 +18,7 @@ from bokeh.models import Label, Span
 from bokeh.plotting import figure as _bokeh_figure
 
 from collatz.ab_green import ab_cocycle_profile
-from collatz.cycles import ab_counts, cycle_coordinate_vector, uniform_ab_parity_vector
+from collatz.cycles import ab_counts, canonical_parity_vector, cycle_coordinate_vector, uniform_ab_parity_vector
 from collatz.display_utils import style_research_table
 
 _LOG2_3 = math.log2(3)   # ≈ 1.58496
@@ -174,7 +174,7 @@ def ab_word_diagram(
     row.  Valley positions are marked with inverted triangles below.
     """
     t = _t(theme)
-    word = uniform_ab_parity_vector(n, u)
+    word = canonical_parity_vector(uniform_ab_parity_vector(n, u))
     blocks = _parse_ab_blocks(word)
     a_count, b_count = ab_counts(n, u)
 
@@ -900,6 +900,193 @@ def cylinder_arc_diagram(
         x_units="data", y_units="data", background_fill_alpha=0,
     ))
 
+    _style_legend(p, t, location="below")
+    return p
+
+
+def ab_beatty_alignment_diagram(
+    n: int,
+    u: int,
+    *,
+    theme: ExplainerTheme | ThemeKey = DARK,
+):
+    """Return a Bokeh figure showing A(n,u) built from Beatty support positions.
+
+    The n phase positions are drawn as squares.  1-positions (support) are
+    bright; 0-positions (gaps) are dimmed.  Gap brackets above the row are
+    labeled A (gap = 1) or B (gap = 2).  For n ≤ 30, Beatty index j labels
+    appear below each support position.
+    """
+    from collatz.explainers.rotation import beatty_support, support_gaps
+
+    t = _t(theme)
+    sigma = beatty_support(n, u)
+    gaps = support_gaps(n, u)
+    support_set = set(sigma)
+
+    # Assign each phase position to the block that starts there or contains it.
+    block_color: list[str] = [t.grid] * n
+    for idx, (qj, g) in enumerate(zip(sigma[:-1], gaps)):
+        col = t.ab_floor if g == 2 else t.orbit
+        for pos in range(qj, sigma[idx + 1]):
+            block_color[pos] = col
+    # Last block (from sigma[-1] to end): color as its gap type (wrap ignored)
+    for pos in range(sigma[-1], n):
+        block_color[pos] = t.orbit  # single-step tail, always A-type
+
+    fig_w = min(900, max(700, n * 13))
+    p = make_figure(
+        f"A(n,u) phase-line construction — row ({n}, {u})",
+        w=fig_w, h=230, theme=t,
+        x_range=(-0.8, n - 0.2),
+        y_range=(-1.0, 2.1),
+    )
+    p.yaxis.visible = False
+    p.xaxis.axis_label = "phase position  k"
+
+    sq = 0.42
+    for k in range(n):
+        is_supp = k in support_set
+        col = block_color[k]
+        alpha = 0.85 if is_supp else 0.18
+        p.quad(
+            left=k - sq, right=k + sq,
+            top=0.82, bottom=0.18,
+            fill_color=col, fill_alpha=alpha,
+            line_color=col, line_width=0.5,
+        )
+
+    # Beatty index labels below support positions (only for small n)
+    if n <= 30:
+        for j_idx, qj in enumerate(sigma):
+            p.add_layout(Label(
+                x=qj, y=-0.36, text=f"j={j_idx}",
+                text_color=t.axis_text, text_font_size="7pt", text_align="center",
+                x_units="data", y_units="data", background_fill_alpha=0,
+            ))
+
+    # Gap brackets above the row
+    small = n <= 60
+    for idx, (qj, g) in enumerate(zip(sigma[:-1], gaps)):
+        qj_next = sigma[idx + 1]
+        btype = "B" if g == 2 else "A"
+        col = t.ab_floor if g == 2 else t.orbit
+        lx, rx = qj - 0.35, qj_next - 0.65
+        p.line([lx, rx], [1.08, 1.08], line_color=col, line_width=1.2)
+        p.line([lx, lx], [0.98, 1.08], line_color=col, line_width=0.8)
+        p.line([rx, rx], [0.98, 1.08], line_color=col, line_width=0.8)
+        if small:
+            mid = (qj + qj_next - 1) / 2
+            fs = "8pt" if n <= 30 else "6pt"
+            p.add_layout(Label(
+                x=mid, y=1.16, text=btype,
+                text_color=col, text_font_size=fs, text_align="center",
+                x_units="data", y_units="data", background_fill_alpha=0,
+            ))
+
+    p.quad(left=[0], right=[0], top=[0], bottom=[0],
+           fill_color=t.ab_floor, fill_alpha=0.85, line_color=t.ab_floor,
+           legend_label="B-block  (gap = 2)  →  letter B")
+    p.quad(left=[0], right=[0], top=[0], bottom=[0],
+           fill_color=t.orbit, fill_alpha=0.85, line_color=t.orbit,
+           legend_label="A-block  (gap = 1)  →  letter A")
+    p.quad(left=[0], right=[0], top=[0], bottom=[0],
+           fill_color=t.grid, fill_alpha=0.20, line_color=t.grid,
+           legend_label="0-bit  (gap position)")
+    _style_legend(p, t, location="below")
+    return p
+
+
+def ab_necklace_diagram(
+    n: int,
+    u: int,
+    j0: int = 0,
+    *,
+    theme: ExplainerTheme | ThemeKey = DARK,
+):
+    """Return a Bokeh circle figure showing A(n,u) as a necklace.
+
+    The n phase positions sit equally spaced around the unit circle (position 0
+    at the top, clockwise).  Support positions (1-bits, i.e. Beatty positions)
+    are large bright dots; 0-bit gap positions are small dim dots.  A/B block
+    labels appear outside the arc between consecutive support positions.  A star
+    at sigma[j0] marks the chosen root, with a dashed arrow from the centre.
+    Best used with n ≤ 25 for readable position labels; for larger n only the
+    block labels are shown.
+    """
+    from collatz.explainers.rotation import beatty_support, support_gaps
+
+    t = _t(theme)
+    sigma = beatty_support(n, u)
+    gaps = support_gaps(n, u)
+    support_set = set(sigma)
+
+    def _xy(k: int) -> tuple[float, float]:
+        angle = 2 * math.pi * k / n - math.pi / 2   # 0 at top, clockwise
+        return math.cos(angle), math.sin(angle)
+
+    p = make_figure(
+        f"A(n,u) necklace — ({n}, {u})   root = q_{{j₀={j0}}} = {sigma[j0]}",
+        w=480, h=480, theme=t,
+        x_range=(-1.65, 1.65),
+        y_range=(-1.65, 1.65),
+    )
+    p.xaxis.visible = False
+    p.yaxis.visible = False
+    p.grid.grid_line_color = None
+
+    # Background ring
+    ring_a = [2 * math.pi * i / 360 for i in range(361)]
+    p.line([math.cos(a) for a in ring_a], [math.sin(a) for a in ring_a],
+           line_color=t.grid, line_width=1.2)
+
+    # Position dots
+    show_pos_labels = n <= 22
+    for k in range(n):
+        x, y = _xy(k)
+        is_supp = k in support_set
+        col = t.orbit if is_supp else t.axis_text
+        alpha = 0.85 if is_supp else 0.22
+        sz = 12 if is_supp else 6
+        p.scatter([x], [y], size=sz, color=col, alpha=alpha, marker="circle")
+        if show_pos_labels:
+            lx, ly = 1.18 * x, 1.18 * y
+            p.add_layout(Label(
+                x=lx, y=ly, text=str(k),
+                text_color=t.axis_text, text_font_size="7pt", text_align="center",
+                x_units="data", y_units="data", background_fill_alpha=0,
+            ))
+
+    # Block labels between consecutive support positions
+    show_block_labels = n <= 55
+    for idx, (qj, g) in enumerate(zip(sigma[:-1], gaps)):
+        qj_next = sigma[idx + 1]
+        mid_frac = (qj + qj_next) / 2.0
+        angle_mid = 2 * math.pi * mid_frac / n - math.pi / 2
+        btype = "B" if g == 2 else "A"
+        col = t.ab_floor if g == 2 else t.orbit
+        if show_block_labels:
+            lx = 1.38 * math.cos(angle_mid)
+            ly = 1.38 * math.sin(angle_mid)
+            p.add_layout(Label(
+                x=lx, y=ly, text=btype,
+                text_color=col, text_font_size="9pt", text_align="center",
+                text_font_style="bold",
+                x_units="data", y_units="data", background_fill_alpha=0,
+            ))
+
+    # Root marker
+    rx, ry = _xy(sigma[j0])
+    p.scatter([rx], [ry], size=18, color=t.active, marker="star", alpha=0.95,
+              legend_label=f"root  q_j₀  (j₀={j0}, pos={sigma[j0]})")
+    p.line([0, 0.72 * rx], [0, 0.72 * ry],
+           line_color=t.active, line_width=1.5, line_dash="dashed")
+
+    # Dummy legend entries for dots
+    p.scatter([0], [-5], size=12, color=t.orbit, marker="circle", alpha=0.85,
+              legend_label="1-bit  (support position q_j)")
+    p.scatter([0], [-5], size=6, color=t.axis_text, marker="circle", alpha=0.22,
+              legend_label="0-bit  (gap position)")
     _style_legend(p, t, location="below")
     return p
 

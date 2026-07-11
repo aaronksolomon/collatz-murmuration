@@ -23,9 +23,20 @@ conjecture, and modular divisibility probes.
 - `rho-local-ladder-plateau-cut-work.md` — active next-phase ledger for the
   plateau-realizable rooted cut system: corridor/defect coordinates,
   word-geometry equation, legal cut compression, and the $K$-polytope target.
+- `rho-local-ladder-terminal-full-work.md` — focused continuation ledger for
+  the terminal-full all-active long-orbit debt: baseline coordinates,
+  primitive-root descent, and carry-corrected skew-period targets.
 - `rho-local-ladder-results.md` — condensed theorem-facing result file for
   established local-ladder lemmas, exact reductions, useful computational
   findings, falsified routes, and the current proof chain.
+- `rho-local-ladder-theory-directions.md` — theory-direction note specific to
+  the $\rho$ local-ladder proof program: primitive quotient, orbit fibers,
+  conservation, contact rigidity, ordinary gluing, weighted repayment, and
+  finite exceptional families.
+- `rho-cycle-bridge-directions.md` — bridge note from the $\rho$ local-ladder
+  rigidity picture to the larger Collatz cycle-exclusion subproblem,
+  including floor loss, integer admissibility, contact rigidity, and
+  cycle-like exceptional geometries.
 - `local-ladder-plain-english.md` — non-technical summary of the local ladder
   conjecture: what $\rho$ is, why it matters, and what the conjecture says
   about fixed-row cyclic $\rho_{\min}$ geometry.

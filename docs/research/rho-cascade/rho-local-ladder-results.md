@@ -7,8 +7,8 @@ This file condenses the useful proof-chain results from:
 - `rho-local-ladder-plateau-cut-work.md`
 
 It is not an exploratory ledger.  It records established results, exact
-reductions, mechanically verified identities, falsified routes, and live
-theorem targets that remain plausible parts of the full local-ladder proof.
+reductions, identities, falsified routes, and live theorem targets that remain
+plausible parts of the full local-ladder proof.
 
 ## Standalone Context
 
@@ -78,6 +78,36 @@ where $g_i$ is the number of zeros after the $i$-th one.  A cyclic word is
 **primitive** or **aperiodic** if it is not an exact repetition of a shorter
 cyclic word.
 
+For a cyclic gap word $g$, define its repetition index
+
+```math
+\operatorname{rep}(g)
+=
+\max\{k\ge1:g=v^k\text{ for some cyclic word }v\}.
+```
+
+If $\operatorname{rep}(g)=k>1$, then $g$ is imprimitive and its primitive root
+$v$ lies in the lower row
+
+```math
+\left(\frac uk,\frac zk\right).
+```
+
+The theorem-facing row class is therefore
+
+```math
+\mathcal W^{\mathrm{prim}}_{u,z}
+=
+\left\{
+g:
+|g|=u,\
+\sum_i g_i=z,\
+g\text{ primitive, mixed, and nonbalanced}
+\right\}.
+```
+
+Imprimitive realizations are discharged by primitive-root descent.
+
 For a rooted binary word with one positions $p_0<\cdots<p_{u-1}$, define
 the cyclic numerator
 
@@ -133,8 +163,6 @@ pair.
 Status labels:
 
 - **Proved**: algebraic proof recorded in the work ledgers.
-- **Verified identity**: algebraic identity with mechanical verification.
-- **Computational evidence**: probe-supported, not a theorem.
 - **Open target**: current proof obligation.
 - **Falsified**: route rejected by proof or counterexample.
 
@@ -424,17 +452,26 @@ and the ceiling/floor gap is exactly $1$.  Then RLL-7 applies.
 
 ## RLL-9: Repeated Necklaces Reduce To Primitive Quotients
 
-If $g=h^m$ is a repeated necklace, then its centered walk, rooted profiles,
-and zero-return structure are lifts of the lower-row primitive quotient $h$.
-Such repeated representatives are not new primitive sample points; they belong
-structurally to the lower row.
+If $g=h^m$ is a repeated necklace, or more generally
+$m=\operatorname{rep}(g)>1$, then its primitive root $h$ has row data
+
+```math
+u(h)=\frac{u(g)}m,
+\qquad
+z(h)=\frac{z(g)}m.
+```
+
+The centered walk, rooted profiles, and zero-return structure of $g$ are lifts
+of this lower-row primitive quotient.  Such repeated representatives are not
+new primitive cases at row $(u,z)$.
 
 **Derivation.**  Prefix sums decompose into quotient-block sums plus a
-geometric lift factor.  All cyclic profile data repeats with the quotient
-period.
+geometric lift factor.  All cyclic profiles repeat with the quotient period,
+and the row data scales by the repetition index.
 
 **Use in proof chain.**  The theorem-facing primitive / aperiodic target should
-exclude exact repeats or handle them by projection to the primitive quotient.
+exclude exact repeats.  Any imprimitive branch in the plateau-cut proof is
+completed by projection to the primitive quotient row.
 
 **Status:** Proved as a structural reduction; the exact lifted slack formula
 is also recorded in the proof-work ledger.
@@ -574,8 +611,7 @@ $\lambda$; the zero-return condition supplies the matching endpoint exponent.
 **Use in proof chain.**  Comparing this formula for $q$ and $r$ under
 plateau optimization proves barycentric transport.
 
-**Status:** Verified identity.  The displayed identity was also checked
-mechanically against direct $A_i$ computation.
+**Status:** Identity.
 
 ---
 
@@ -667,7 +703,7 @@ $B\lambda^{t/u}$.
 **Use in proof chain.**  Converts the exact slack into geometric weights and
 height terms.
 
-**Status:** Proved / mechanically checked by barrier-coordinate probes.
+**Status:** Proved.
 
 ---
 
@@ -740,14 +776,14 @@ G(\theta)\le0
 g\text{ imprimitive or nonlegal}.
 ```
 
-**Important caveat.**  $G(1)>0$ and $G'(1)>0$ are false as general
-requirements.  Primitive samples can have $G(1)<0$ and $G'(1)<0$ while
-$G(\theta)>0$.  The actual row value $\theta=2^{1+z/u}/3$ is essential.
+**Important caveat.**  The intended theorem must use the actual row value
+$\theta=2^{1+z/u}/3$; it should not be weakened to conditions at $x=1$ such
+as $G(1)>0$ or $G'(1)>0$.
 
 **Use in proof chain.**  Together with RLL-15, this would close the primitive
 / aperiodic mixed zero-return case.
 
-**Status:** Open target with strong computational evidence.
+**Status:** Open target.
 
 ---
 
@@ -921,25 +957,14 @@ S_b-S_a
 
 and both $g_i$ and $z$ are affine-linear in $K$.
 
-**Computational result.**  In terminal-full all-active data:
-
-- Exhaustive `--max-uz 18`: 140 $K$ candidates, 0 plateau-realizable
-  primitive mixed candidates with $G(\theta)\le0$.
-- Sample `--samples 10000`: 139 enumerated $K$ candidates, 0 such
-  counterexamples, 2 large-simplex skips.
-
-The false smaller primitive lift of the $(8,8)$ witness is rejected by the
-plateau filter.
-
-**Status:** Proved as a linear formulation; probe-supported as a filter.
+**Status:** Proved as a linear formulation; use as a theorem-facing filter.
 
 ---
 
 ## RLL-21: Return-Equality Subsystem
 
-For terminal-full all-active cases, the first failed condition in every
-enumerated false $K$-lift was the zero-return equality subsystem, not the
-barriers or re-audit geometry.  Define
+For terminal-full all-active cases, isolate the zero-return equality subsystem
+as the first theorem-facing filter on orbit constants.  Define
 
 ```math
 \mathcal K_{\mathrm{return}}
@@ -1013,28 +1038,958 @@ S_{x+a}-S_x
 \sum_{i=x}^{x+a-1}g_i-\frac au z.
 ```
 
-**Computational result.**  Equality matrices in the terminal-full all-active
-probe all have rational rank $m-1$:
-
-- Exhaustive `--max-uz 18`: 7 matrices, ranks $1,1,2,1,3,3,2$ matching
-  $m-1$, no observed equality failures.
-- Sample `--samples 10000`: 5 matrices, ranks $11,1,47,1,4$ matching
-  $m-1$, no observed equality failures.
-
-The sharper residue-coverage probe found:
-
-- Exhaustive `--max-uz 18`: 7 terminal-full all-active cases, 0 residue
-  coverage failures, 0 rank prediction mismatches, 0 RHS consistency failures.
-- Sample `--samples 10000`: 5 terminal-full all-active cases, 0 residue
-  coverage failures, 0 rank prediction mismatches, 0 RHS consistency failures.
-
 Since the all-ones vector is always in the kernel, rank $m-1$ means the
 normalized $K$ pattern is fixed over the rationals by zero-return equalities
 alone.
 
-**Status:** Linear row reduction proved; residue coverage / full-rank
-uniqueness is computational evidence and the current terminal-full theorem
-target.
+**Status:** Linear row reduction proved.  Residue coverage is supplied by
+RLL-22 below.
+
+## RLL-22: Terminal-Full Orbitwise Defect Conservation
+
+In the terminal-full all-active subfamily, the residue-coverage statement in
+RLL-21 follows from orbitwise conservation of total $\Delta$-defect.
+
+Translate indices so that $q=0$, write $r=\tau$, and set
+
+```math
+H=S_r-S_q=S_\tau-S_0.
+```
+
+Using
+
+```math
+P_x(a)=S_{x+a}-S_x,
+\qquad
+\Delta_a=P_q(a)-P_r(a),
+```
+
+we have
+
+```math
+\Delta_a
+=
+(S_a-S_0)-(S_{a+\tau}-S_\tau)
+=
+H+S_a-S_{a+\tau}.
+```
+
+Let $m=\gcd(u,\tau)$, $N=u/m$, and
+
+```math
+\Gamma_s=\{s+k\tau:0\le k<N\}.
+```
+
+Then the $S$-terms telescope around each $\tau$-orbit:
+
+```math
+\sum_{a\in\Gamma_s}\Delta_a=NH.
+```
+
+In a terminal-full all-active case, $\Delta_a\in\{0,2\}$.  Therefore the
+number
+
+```math
+p_s=\#\{a\in\Gamma_s:\Delta_a=2\}
+```
+
+satisfies $2p_s=NH$, so $p_s$ is independent of $s$.  Since $\Delta_0=0$,
+the orbit $\Gamma_0$ is not fully positive.  Hence no $\tau$-orbit is fully
+positive, and every residue class modulo $m$ contains a zero return:
+
+```math
+\{\Delta_a=0\}\bmod m=\mathbb Z/m\mathbb Z.
+```
+
+Combining this with RLL-21 gives $\operatorname{rank}M=m-1$ and normalized
+uniqueness of the orbit-constant vector $K$ up to common translation in the
+terminal-full all-active subfamily.
+
+The optional strengthening $H=1$ is not needed for residue coverage.  If
+$H=1$, then $p_s=N/2$, so each $\tau$-orbit has exactly half zero returns and
+half positive phases.  A plausible route to proving this strengthening is to
+show $H\in\mathbb Z$ from
+
+```math
+H
+=
+\sum_{i=q}^{r-1}g_i-\frac{\tau z}{u},
+```
+
+because the orbit argument already gives $0<H<2$.
+
+Writing $\tau=md$, $u=mN$, and $\gcd(d,N)=1$, this integrality is equivalent
+to $N\mid z$.  A sufficient orbit-local strengthening is
+
+```math
+\sum_{k=0}^{N-1}g_{s+k\tau}\equiv0\pmod N
+```
+
+for every $\tau$-orbit $\Gamma_s$.  An even sharper sufficient statement is
+the half-period endpoint-separation criterion
+
+```math
+\text{terminal-full all-active}
+\Longrightarrow
+\tau=\frac u2.
+```
+
+Under this criterion $N=2$, and the conservation law immediately gives
+$H=1$, half-zero / half-positive orbit balance, antipodal complementarity of
+$C$, antisymmetry of $c$, and orbit-local gap-sum divisibility.
+
+For hypothetical $N>2$, the adjacent-ladder complement identity is the relevant
+theorem-facing obstruction.  With
+
+```math
+q'=q+2\tau,
+\qquad
+r'=q+\tau,
+```
+
+one has
+
+```math
+S_{r'}-S_{q'}=2-H,
+\qquad
+\Delta^{(q',r')}_a=2-\Delta^{(q,r)}_{a+\tau}.
+```
+
+Thus long-orbit terminal-full geometry creates proper interior rungs with
+terminal-binary defect type.  Interior rungs are not contradictory by
+themselves.  The remaining target is a global synchronization obstruction.
+
+In the one-zero-per-orbit normal form, define the zero-transversal phase
+
+```math
+\zeta_s\in\mathbb Z/N\mathbb Z,
+\qquad
+\Delta_{s+\zeta_s\tau}=0.
+```
+
+The theorem-facing dichotomy is:
+
+```math
+N>2
+\Longrightarrow
+\left[
+\operatorname{range}(B)\ge h
+\right]
+\quad\text{or}\quad
+\left[
+B\text{ constant and }g\text{ is imprimitive}
+\right].
+```
+
+In the first branch,
+
+```math
+\operatorname{range}(S)
+=H+\operatorname{range}(B)
+\ge H+h=2>H,
+```
+
+so $q,r$ cannot be global plateau endpoints.  In the second branch,
+primitive-root descent removes the imprimitive realization from the current
+row.  Thus a primitive globally plateau-optimized terminal-full all-active
+pair cannot have long $\tau$-orbits; the target conclusion is
+
+```math
+N=2,
+\qquad
+\tau=\frac u2,
+\qquad
+H=1.
+```
+
+**Status:** Orbitwise conservation and residue coverage are proved for the
+terminal-full all-active subfamily.  The half-period endpoint-separation
+criterion remains a theorem target, now reduced to the long-orbit primitive
+dichotomy: global overshoot or imprimitive descent.
+
+---
+
+## RLL-23: Long-Orbit Baseline Coordinates
+
+In the hypothetical terminal-full long-orbit normal form, assume
+
+```math
+N=\frac{u}{m}>2,
+\qquad
+m=\gcd(u,\tau),
+\qquad
+H=2-\frac2N,
+\qquad
+h=\frac2N.
+```
+
+Each $\tau$-orbit has exactly one zero return.  Writing its zero-transversal
+phase as $\zeta_s$, the orbit-column profile is modeled by
+
+```math
+S_{s+k\tau}=B_s+hL(k-\zeta_s),
+```
+
+where $B_s$ is the canonical column floor and $L$ is the common sawtooth
+ladder profile.
+
+The baseline transitions define a canonical integer sequence
+
+```math
+n_s
+:=
+\frac{B_{s+1}-B_s+z/u}{h}.
+```
+
+Equivalently,
+
+```math
+B_{s+1}-B_s
+=
+h\left(n_s-\frac{z}{2m}\right),
+\qquad
+\sum_{s=0}^{m-1}n_s=\frac z2.
+```
+
+Thus
+
+```math
+\frac{B_s-B_0}{h}
+=
+\sum_{j<s}
+\left(n_j-\frac{z}{2m}\right).
+```
+
+The long-orbit obstruction can be phrased in these coordinates:
+
+```math
+B\text{ nonconstant}
+\Longrightarrow
+\operatorname{range}(S)=H+\operatorname{range}(B)\ge H+h=2,
+```
+
+under the relevant primitive / plateau arithmetic that forces
+$\operatorname{range}(B)\ge h$.
+
+**Derivation.**  The identity for $n_s$ is the unit-step equation between
+neighboring residue columns, divided by $h=2/N$.  Cyclic summation of
+$B_{s+1}-B_s$ gives $\sum_s n_s=z/2$.
+
+**Use in proof chain.**  Replaces noncanonical lifted-$\zeta$ walks with a
+canonical baseline walk.  The nonconstant-baseline branch of terminal-full
+long-orbit exclusion is now a centered integer-walk range problem.
+
+**Status:** Conditional exact reduction in the long-orbit normal form;
+supported by the abstract long-orbit panels.  The remaining theorem debt is
+to prove the range lower bound under the actual primitive plateau hypotheses.
+
+---
+
+## RLL-24: Ordinary Periods Act By Skew/Carry In Orbit Coordinates
+
+Let
+
+```math
+u=mN,
+\qquad
+\tau=md,
+\qquad
+\gcd(d,N)=1,
+```
+
+and write each phase uniquely as
+
+```math
+i=s+k\tau,
+\qquad
+0\le s<m,\quad 0\le k<N.
+```
+
+For any ordinary translation period $p$, write
+
+```math
+p=a+mq,
+\qquad
+0\le a<m.
+```
+
+Then adding $p$ acts on orbit coordinates by
+
+```math
+(s,k)
+\longmapsto
+\left(
+s+a\bmod m,\,
+k+b_s\bmod N
+\right),
+```
+
+where
+
+```math
+b_s
+=
+\left(q+\left\lfloor\frac{s+a}{m}\right\rfloor\right)d^{-1}
+\pmod N.
+```
+
+The floor term is the residue-wrap carry.  Therefore ordinary periodicity is
+not generally visible as a product-coordinate translation with constant
+$b$.
+
+For the constant-baseline branch, the empirically identified target identity is
+
+```math
+\zeta_{s+a}
+\equiv
+\zeta_s+b_s
+\pmod N.
+```
+
+If such a nonzero $p<u$ exists, then the gap-column array is preserved by the
+ordinary translation $p$, so $g$ is imprimitive.
+
+**Derivation.**  Write
+$s+a=(s+a\bmod m)+m\lfloor(s+a)/m\rfloor$ and compare
+$s+k\tau+p$ with $(s+a\bmod m)+k'\tau$ modulo $u=mN$.
+
+**Use in proof chain.**  Corrects the failed constant-baseline mechanisms:
+raw affine symmetry of $\zeta$ and constant-$b$ column shifts are too strict.
+The constant-baseline branch should prove existence of a nonzero skew/carry
+period instead.
+
+**Status:** The coordinate action formula is proved.  The carry-corrected
+phase identity is a theorem target for the constant-baseline branch, supported
+by the 28 abstract constant-$B$ nonconstant-$\zeta$ imprimitive rows.
+
+---
+
+## RLL-25: Zero-Transversal Stabilizer Formulation
+
+In the long-orbit normal form, define the ordinary zero-return transversal by
+the genuine simultaneous return condition
+
+```math
+Z
+=
+\{a\in\mathbb Z/u\mathbb Z:S_a=S_0,\ S_{a+\tau}=S_\tau\}.
+```
+
+In the one-zero-per-orbit phase notation this is equivalently
+
+```math
+Z
+=
+\{s+\zeta_s\tau\bmod u:s\in\mathbb Z/m\mathbb Z\}
+\subseteq
+\mathbb Z/u\mathbb Z.
+```
+
+It contains exactly one point from each coset of the subgroup generated by
+$\tau$.  The carry-corrected phase identity from RLL-24 is equivalent to the
+ordinary stabilizer statement
+
+```math
+Z+p=Z,
+\qquad
+0<p<u.
+```
+
+This is the cleaner form of the stabilizer descent mechanism.  The coordinate
+carry is an artifact of expressing an ordinary translation in $(s,k)$
+coordinates.
+
+In terminal-full all-active form, this simultaneous-return set also satisfies
+
+```math
+\Delta_a=2(1-\mathbf 1_Z(a)).
+```
+
+Thus $Z+p=Z$ implies
+
+```math
+\Delta_{a+p}=\Delta_a.
+```
+
+Together with
+
+```math
+\Delta_{a+1}-\Delta_a
+=
+g_a-g_{a+\tau},
+```
+
+this implies that the difference $g_{a+p}-g_a$ is constant on every
+$\tau$-orbit.  Using the full simultaneous-return meaning of $Z$, the
+translated gap word satisfies the same zero-return equalities as $g$.  Hence
+the resulting orbit-constant vector lies in the rank-$m-1$ return-equality
+kernel, forcing all orbit constants to be equal.  Total gap mass then forces
+the common constant to be zero.
+
+**Use in proof chain.**  If a nontrivial stabilizer exists, RLL-27 converts it
+to imprimitive descent:
+
+```math
+\operatorname{Stab}(Z)\ne\{0\}
+\Longrightarrow
+g\text{ imprimitive}.
+```
+
+**Status:** Reformulation / proved descent mechanism.  The equivalence between
+carry-corrected phase identity and $Z+p=Z$ is exact, and RLL-27 closes the
+full implication $Z+p=Z\Rightarrow g(\cdot+p)=g$.  The stronger attempted
+forcing statement
+$B$ constant plus optimized terminal-full geometry
+$\Rightarrow\operatorname{Stab}(Z)\ne\{0\}$ is falsified; see RLL-F5.
+
+---
+
+## RLL-26: Baseline Divisibility and Narrow-Strip Reduction
+
+From RLL-23,
+
+```math
+B_{s+1}-B_s
+=
+h\left(n_s-\frac{z}{2m}\right),
+\qquad
+n_s\in\mathbb Z.
+```
+
+If the baseline is constant, then
+
+```math
+n_s=\frac{z}{2m}
+\qquad
+\text{for every }s.
+```
+
+Therefore
+
+```math
+2m\mid z,
+\qquad
+z=2mt,
+\qquad
+n_s=t.
+```
+
+In this branch the row parameters reduce to
+
+```math
+u=mN,
+\qquad
+z=2mt,
+\qquad
+n=m(N+2t),
+```
+
+and the positive-denominator condition becomes
+
+```math
+2^{N+2t}>3^N.
+```
+
+For the nonconstant-baseline branch, set $v=z/2$.  The normalized baseline walk
+satisfies
+
+```math
+\frac{B_s-B_0}{h}
+=
+N_s-\frac{sv}{m},
+\qquad
+N_s\in\mathbb Z.
+```
+
+Thus the normalized baseline values lie in
+
+```math
+\frac1{m'}\mathbb Z,
+\qquad
+m'=\frac{m}{\gcd(m,v)}.
+```
+
+Consequently,
+
+```math
+B\text{ nonconstant}
+\Longrightarrow
+\operatorname{range}(B)\ge\frac{h}{m'}.
+```
+
+The desired stronger bound $\operatorname{range}(B)\ge h$ is immediate in the
+integral-center case
+
+```math
+m\mid\frac z2.
+```
+
+In the fractional-center case $m'>1$, the remaining nonconstant-baseline debt
+is reduced to ruling out realizable primitive plateau baseline walks confined
+to normalized width $<1$.
+
+**Use in proof chain.**  Splits the long-orbit exclusion into:
+
+```text
+constant B -> z=2mt and stabilizer/imprimitive descent
+nonconstant B, integral center -> overshoot
+nonconstant B, fractional center -> narrow-strip rigidity
+```
+
+**Status:** Proved algebraic reduction from RLL-23 for constant-baseline
+divisibility and integral-center overshoot.  The fractional narrow-strip
+rigidity remains open.
+
+---
+
+## RLL-27: Zero-Transversal Stabilizer Implies Gap Periodicity
+
+In the terminal-full all-active branch, let $Z$ be the genuine simultaneous
+zero-return set
+
+```math
+Z
+=
+\{a\in\mathbb Z/u\mathbb Z:S_a=S_0,\ S_{a+\tau}=S_\tau\}.
+```
+
+In this branch it is identified with the zero-defect set, so
+
+```math
+\Delta_a=2(1-\mathbf 1_Z(a)).
+```
+
+Using the defect identity
+
+```math
+\Delta_{a+1}-\Delta_a=g_a-g_{a+\tau},
+```
+
+one obtains the zero-transversal reconstruction
+
+```math
+g_a-g_{a+\tau}
+=
+2\left(\mathbf 1_Z(a)-\mathbf 1_Z(a+1)\right).
+```
+
+If $Z+p=Z$ for some $0<p<u$ and
+
+```math
+h_a=g_{a+p}-g_a,
+```
+
+then $h$ is constant on each $\tau$-orbit:
+
+```math
+h_{a+\tau}=h_a.
+```
+
+Equivalently, there are constants $c_s$ such that
+
+```math
+g_{s+k\tau+p}-g_{s+k\tau}=c_s
+```
+
+for every $k$.
+
+Apply the reconstruction identity at $a+p$ and use
+$\mathbf 1_Z(a+p)=\mathbf 1_Z(a)$:
+
+```math
+g_{a+p}-g_{a+p+\tau}
+=
+g_a-g_{a+\tau}.
+```
+
+Rearranging gives $h_a=h_{a+\tau}$.
+
+Now define the translated gap word and walk
+
+```math
+g'_a=g_{a+p},
+\qquad
+S'_a=S_{a+p}-S_p.
+```
+
+Since $0\in Z$ and $Z+p=Z$, we have $p\in Z$, hence
+
+```math
+S_p=S_0,
+\qquad
+S_{p+\tau}=S_\tau.
+```
+
+For any $a\in Z$, also $a+p\in Z$, so
+
+```math
+S'_a-S'_0=S_{a+p}-S_p=0,
+\qquad
+S'_{a+\tau}-S'_\tau=S_{a+p+\tau}-S_{p+\tau}=0.
+```
+
+Thus $g'$ satisfies the same zero-return equalities as $g$ at the same
+zero-return phases.
+
+Subtracting the corresponding return equalities for $g'$ and $g$ shows that
+the orbit-constant vector
+
+```math
+c=(c_0,\ldots,c_{m-1})
+```
+
+lies in the return-equality matrix kernel.  By terminal-full residue coverage
+and the rank result, this matrix has rank $m-1$, while the all-ones vector is
+in its kernel.  Therefore
+
+```math
+c\in\operatorname{span}\{(1,\ldots,1)\}.
+```
+
+So $g_{a+p}-g_a=\lambda$ for every $a$.  Summing over $a$ gives
+
+```math
+0=\sum_a(g_{a+p}-g_a)=u\lambda,
+```
+
+hence $\lambda=0$ and
+
+```math
+g_{a+p}=g_a
+```
+
+for every $a$.  Since $0<p<u$, $p$ is a nontrivial ordinary period and $g$ is
+imprimitive.
+
+**Scope clarification.**  The proof uses more than $\Delta_a=0$.  The required
+condition is the simultaneous return
+
+```math
+S_a=S_0,
+\qquad
+S_{a+\tau}=S_\tau.
+```
+
+The equality $\Delta_a=0$ alone gives only
+$S_a-S_0=S_{a+\tau}-S_\tau$.
+
+**Status:** Proved, assuming the terminal-full return-equality matrix rank
+$m-1$ from RLL-21/RLL-22.
+
+---
+
+## RLL-28: Constant-Baseline Two-Level Column Reduction
+
+In the terminal-full constant-baseline branch on the locus
+
+```math
+z=2mt,\qquad u=mN,\qquad \tau=md,\qquad \gcd(d,N)=1,
+```
+
+assume each $\tau$-orbit has one simultaneous zero return and the
+reconstruction identity
+
+```math
+g_a-g_{a+\tau}
+=
+2\left(\mathbf 1_Z(a)-\mathbf 1_Z(a+1)\right).
+```
+
+Then every $\tau$-orbit column has exact two-level interval form:
+
+```math
+g_{s+k\tau}=K_s+2\mathbf 1_{I_s}(k),
+```
+
+where $K_s\in\mathbb Z_{\ge0}$ and
+$I_s\subseteq\mathbb Z/N\mathbb Z$ is a cyclic interval.  Write
+
+```math
+\ell_s=|I_s|.
+```
+
+The column mass is also exact.  For the canonical baseline coordinate $n_s$
+from RLL-23,
+
+```math
+\sum_{k=0}^{N-1}g_{s+k\tau}=2n_s.
+```
+
+In particular, if the baseline is constant, then $n_s=t$ for every $s$, so
+
+```math
+NK_s+2\ell_s=2t.
+```
+
+Equivalently,
+
+```math
+K_s=\frac{2(t-\ell_s)}{N},
+\qquad
+N\mid2(t-\ell_s).
+```
+
+**Derivation.**  In a fixed $\tau$-orbit, the right side of the reconstruction
+identity has one $+2$ event and one $-2$ event, since $Z$ and $Z-1$ each meet
+the orbit once.  Integrating around the cyclic orbit gives a single high
+interval and one low level.  The mass identity follows by summing
+$S_{a+1}-S_a=g_a-z/u$ over the orbit: the shifted endpoints permute the
+neighboring orbit, giving
+
+```math
+\sum_{k=0}^{N-1}g_{s+k\tau}
+=N(B_{s+1}-B_s)+N\frac zu
+=2(n_s-t)+2t
+=2n_s.
+```
+
+**Use in proof chain.**  Collapses constant-baseline terminal-full columns
+from arbitrary integer words to two-level interval data.
+
+**Status:** Proved in the terminal-full constant-baseline normal form.
+
+---
+
+## RLL-29: Column Classification On $t=N-1$
+
+In the setting of RLL-28, assume
+
+```math
+t=N-1.
+```
+
+Then
+
+```math
+NK_s+2\ell_s=2(N-1).
+```
+
+If $N$ is odd, every column has type
+
+```math
+A_N:\quad (K_s,\ell_s)=(0,N-1).
+```
+
+If $N=2M$ is even, every column has one of exactly two types:
+
+```math
+A_N:\quad (K_s,\ell_s)=(0,N-1),
+```
+
+or
+
+```math
+B_N:\quad (K_s,\ell_s)=\left(1,\frac N2-1\right).
+```
+
+For $N=4$ this becomes
+
+```math
+A_4=(0,3),
+\qquad
+B_4=(1,1).
+```
+
+The known primitive terminal-full survivor has type word $A_4B_4A_4$.
+
+**Derivation.**  The divisibility condition from RLL-28 is
+
+```math
+N\mid2(N-1-\ell_s).
+```
+
+For odd $N$, invert $2$ modulo $N$ to get $\ell_s=N-1$ and $K_s=0$.  For
+$N=2M$, the congruence is $\ell_s\equiv M-1\pmod M$, so within
+$0\le\ell_s\le N-1$ the only possibilities are
+$\ell_s=M-1$ and $\ell_s=2M-1$.
+
+**Use in proof chain.**  Reduces the $t=N-1$ constant-baseline branch to a
+finite column-type problem.  It also explains why $N=4$ is structurally
+special: the $B_4$ interval is singleton, while every $B_N$ interval for
+even $N\ge6$ has length at least $2$.
+
+**Status:** Proved.
+
+---
+
+## RLL-30: Signed Event Displacements
+
+The unsigned interval length in RLL-29 does not determine the ordinary
+zero-return spacing.  One must keep the event orientation.
+
+Let
+
+```math
+z_s=s+\zeta_s\tau
+```
+
+be the unique simultaneous zero return in residue column $s$.  Define the
+ordinary column carry
+
+```math
+c_s=
+\begin{cases}
+0,&0\le s<m-1,\\
+1,&s=m-1.
+\end{cases}
+```
+
+The unique point of $Z-1$ in $\Gamma_s$ has orbit coordinate
+
+```math
+\lambda_s\equiv\zeta_{s+1}-c_sd^{-1}\pmod N.
+```
+
+Define the signed forcing-event displacement
+
+```math
+r_s:=\lambda_s-\zeta_s\pmod N.
+```
+
+Then
+
+```math
+r_s\equiv\zeta_{s+1}-\zeta_s-c_sd^{-1}\pmod N,
+```
+
+and
+
+```math
+\sum_{s=0}^{m-1}r_s\equiv-d^{-1}\pmod N.
+```
+
+The ordinary displacement from the zero return in column $s$ to the zero
+return in column $s+1$ is
+
+```math
+\delta_s:=z_{s+1}-z_s\pmod u,
+```
+
+and the carry cancels uniformly:
+
+```math
+\delta_s\equiv1+mdr_s\pmod u.
+```
+
+Because $z_s$ and $z_{s+1}$ are simultaneous zero returns,
+
+```math
+u\mid zp_s,
+```
+
+where $p_s$ is the positive representative of $\delta_s$.  On $t=N-1$, this
+gives the local signed-displacement constraint
+
+```math
+N\mid2(1+mdr_s).
+```
+
+**Correction to a previous route.**  The positive representatives $p_s$ are
+ordered by residue column, not necessarily by ordinary cyclic order.  Hence
+
+```math
+\sum_s p_s=u
+```
+
+is not automatic.  In general
+
+```math
+\sum_s p_s=Wu
+```
+
+for a winding number $W$.  The earlier mean-$2$ composition argument is valid
+only after proving $W=1$.
+
+**Status:** Proved correction and local congruence.
+
+---
+
+## RLL-31: Odd-Order Closure And Even Antipodal-Step Reduction
+
+Continue in the $t=N-1$ constant-baseline branch.
+
+For odd $N>2$, RLL-29 gives only the $A_N$ column type, so
+
+```math
+r_s\equiv1
+\quad\text{or}\quad
+r_s\equiv-1
+\pmod N.
+```
+
+Since $2$ is invertible modulo $N$, the RLL-30 congruence becomes
+
+```math
+1+mdr_s\equiv0\pmod N.
+```
+
+Both signs cannot occur, because they would force
+
+```math
+md\equiv-1\pmod N
+\qquad\text{and}\qquad
+md\equiv1\pmod N.
+```
+
+Thus all columns have one global orientation.  The column-successor
+displacement is constant, so translation by a nonzero $p$ maps $Z$ to itself.
+By RLL-27, $g(\cdot+p)=g$ and the word is imprimitive.
+
+Therefore
+
+```math
+\text{odd }N>2,\quad t=N-1,\quad B\text{ constant}
+\Longrightarrow
+g\text{ imprimitive}.
+```
+
+For even $N=2M\ge6$, the RLL-30 congruence reduces to
+
+```math
+M\mid1+mdr_s.
+```
+
+The signed displacements of the two column types are
+
+```math
+A_N:\quad r_s\equiv\pm1\pmod{2M},
+```
+
+and
+
+```math
+B_N:\quad r_s\equiv\pm(M-1)\pmod{2M}.
+```
+
+Modulo $M$, every possibility is $1$ or $-1$.  Both sign classes cannot occur
+for $M\ge3$, since that would force $M\mid2$.  After reversing orientation if
+needed,
+
+```math
+r_s\in\{1,M+1\}.
+```
+
+Thus every $A_N$ column advances the zero transversal by a fixed displacement
+$p$, and every $B_N$ column advances it by the antipodal displacement
+
+```math
+p+\frac u2.
+```
+
+The remaining even-order structure is therefore a binary antipodal-step word:
+
+```math
+\delta_s\in\left\{p,\ p+\frac u2\right\}.
+```
+
+**Use in proof chain.**  Closes the odd-order $t=N-1$ constant-baseline branch
+by imprimitive descent and reduces the even $N\ge6$ branch to a binary cyclic
+word problem.  It also isolates $N=4$ algebraically as the only even order
+where opposite orientation classes can coexist modulo $N/2$.
+
+**Status:** Odd-order branch proved.  Even $N\ge6$ branch reduced to the
+binary antipodal-step target: prove periodicity or optimized terminal-full
+failure.
 
 ---
 
@@ -1078,6 +2033,37 @@ zero-return/plateau geometry.
 
 **Status:** Falsified as a proof route.
 
+### RLL-F5: Constant-Baseline Stabilizer Forcing
+
+The proposed route
+
+```math
+B\text{ constant}
++\text{ algebraic reconstruction}
++\text{ optimized terminal-full geometry}
+\Longrightarrow
+\operatorname{Stab}(Z)\ne\{0\}
+```
+
+is false.  A sampled panel and exact micro-census found primitive aperiodic
+terminal-full examples with constant baseline and trivial zero-transversal
+stabilizer.  The model canonical gap word is
+
+```math
+g=(0,2,1,2,2,1,2,2,1,2,0,3),
+```
+
+with row data $u=12$, $z=18$, optimized $\tau=9$, $N=4$, terminal-full
+all-active geometry, and $\operatorname{Stab}(Z)=\{0\}$.  An exact $N=4$
+census up to $m=10$ found three full-survivor presentations, all of this same
+exceptional family, and all matching the $A_4/B_4$ two-level classification.
+
+This does not threaten local-ladder positivity: the model has large positive
+geometric and exact slack.  It only rejects stabilizer forcing as the closure
+mechanism for the constant-baseline branch.
+
+**Status:** Falsified as a proof route.
+
 ---
 
 ## Current Proof Chain
@@ -1103,8 +2089,20 @@ RLL-15/RLL-16:
 RLL-17/RLL-18:
   corridor-defect and binary-E endpoint forms describe active support
 
-RLL-19/RLL-21:
-  terminal-full all-active model reduces to cohomology plus return-equality rank
+RLL-19/RLL-22:
+  terminal-full all-active model reduces to cohomology; orbitwise defect
+  conservation proves residue coverage and return-equality rank m-1
+
+RLL-23/RLL-27:
+  terminal-full long-orbit debt reduces to the baseline walk, the
+  narrow-strip arithmetic split, and proved stabilizer descent if a
+  nontrivial stabilizer is present
+
+RLL-28/RLL-31:
+  constant-baseline terminal-full on t=N-1 reduces to two-level orbit
+  columns; odd N>2 closes by signed-displacement stabilizer descent; even
+  N>=6 reduces to a binary antipodal-step word; N=4 is the isolated
+  exceptional family seen in exact census
 ```
 
 The main open theorem is still RLL-16:
@@ -1114,6 +2112,10 @@ G(\theta)>0
 ```
 
 for primitive / aperiodic nonbalanced mixed necklaces.  The terminal-full
-all-active branch has sharpened to a linear-algebra target: prove that the
-return-equality matrix has rank $m-1$ in that family, and then exploit the
-unique normalized $K$ pattern to prove $G(\theta)>0$.
+all-active branch now has its residue-coverage / return-rank debt closed; its
+remaining role cannot be pure stabilizer forcing.  Constant-baseline
+aperiodic terminal-full examples with trivial stabilizer are now isolated to
+the $N=4$ exceptional geometry in the current exact panels and are directly
+repaid by positive geometric slack.  The unresolved constant-baseline
+long-orbit branch is the even $N\ge6$ binary antipodal-step target from
+RLL-31, while the nonconstant fractional narrow-strip cases remain separate.
