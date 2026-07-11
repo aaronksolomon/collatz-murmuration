@@ -17,6 +17,8 @@ from collatz.explainers.render import (
     semiconvergent_chain_diagram,
     threshold_coding_diagram,
     cylinder_arc_diagram,
+    ab_beatty_alignment_diagram,
+    ab_necklace_diagram,
 )
 from collatz.explainers.rotation import (
     beatty_support,
@@ -61,6 +63,7 @@ __all__ = [
     "support_gap_bar", "rotation_circle",
     "wall_neighborhood_diagram", "semiconvergent_chain_diagram",
     "threshold_coding_diagram", "cylinder_arc_diagram",
+    "ab_beatty_alignment_diagram", "ab_necklace_diagram",
     # Layer 1 math
     "beatty_support", "support_gaps", "fractional_phases",
     "cf_parent", "active_phase", "main_cylinder_width", "semiconvergent_chain",
