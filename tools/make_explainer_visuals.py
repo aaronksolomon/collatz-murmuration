@@ -11,6 +11,7 @@ Run with:
 
 from __future__ import annotations
 
+import csv
 import json
 import sys
 from itertools import combinations
@@ -1211,6 +1212,23 @@ def latest_high_epoch_aggregate_series() -> list[dict[str, object]]:
     return rows
 
 
+def latest_long_range_rows() -> list[dict[str, str]]:
+    """Return final per-row records from the latest long-range sampled panel."""
+    data_dir = Path(__file__).parent.parent / "working_data" / "rho_divisibility"
+    candidates = sorted(data_dir.glob("rho_cf_long_range_panel_overnight_6h_*.csv"))
+    if not candidates:
+        candidates = sorted(data_dir.glob("rho_cf_uniform_adaptive_panel_6h_*.csv"))
+    if not candidates:
+        return []
+
+    latest_by_row: dict[tuple[int, int], dict[str, str]] = {}
+    with candidates[-1].open(newline="") as handle:
+        for row in csv.DictReader(handle):
+            key = (int(row["row_n"]), int(row["row_u"]))
+            latest_by_row[key] = row
+    return [latest_by_row[key] for key in sorted(latest_by_row)]
+
+
 def draw_high_epoch_absorption_trend(ax) -> None:
     """Draw high-epoch target-class absorption trends on an axis."""
     snapshots = latest_high_epoch_aggregate_series()
@@ -1276,73 +1294,90 @@ def draw_high_epoch_absorption_trend(ax) -> None:
             label=r"binomial $\pm2\sigma$ around $1/47$",
         )
     ax.axhline(baseline, color=GRAY, linestyle="--", linewidth=1.4, label=r"$1/47$ small-factor baseline")
+    final_lines = []
     for family, color in zip(family_order, colors, strict=True):
         if family not in final_aggregate:
             continue
         stats = final_aggregate[family]
         rate = stats["hits"] / stats["records"] if stats["records"] else 0.0
         max_y = max(max_y, rate)
-        ax.annotate(
-            f"{labels_by_family[family]}: {stats['hits']}/{stats['records']}",
-            xy=(stats["records"], rate),
-            xytext=(8, 0),
-            textcoords="offset points",
-            fontsize=8,
-            color=color,
-            va="center",
+        final_lines.append(
+            f"{labels_by_family[family]}: {rate * 100:.3f}% ({stats['hits']}/{stats['records']})"
+        )
+
+    if final_lines:
+        ax.text(
+            0.985,
+            0.08,
+            "Final rates\n" + "\n".join(final_lines),
+            transform=ax.transAxes,
+            ha="right",
+            va="bottom",
+            fontsize=8.5,
+            bbox=dict(facecolor="white", edgecolor="#d0d0d0", alpha=0.92, boxstyle="round,pad=0.35"),
         )
 
     scanned = checkpoint["records_scanned"]
     row_n, row_u = checkpoint["row"]
     ax.set_ylim(0, max(0.04, max_y * 1.35))
     ax.set_xlabel("Samples per target class", fontsize=11)
-    ax.set_ylabel("Class-conditioned fraction with gcd(D, rho) > 1", fontsize=11)
+    ax.set_ylabel(r"Fraction with $\gcd(D,\rho) > 1$", fontsize=11)
     ax.set_title(
-        f"High-epoch class-conditioned gcd absorption, row ({row_n},{row_u}), scanned={scanned:,}\n"
-        "Diagnostic only: not a whole-row CF/equidistribution test",
+        f"High-epoch class-conditioned gcd absorption — row $({row_n},{row_u})$, "
+        f"scanned={scanned:,}",
         fontsize=11,
     )
-    ax.legend(fontsize=8.5, ncol=3, loc="upper right")
+    ax.legend(fontsize=8.5, ncol=3, loc="upper center",
+              bbox_to_anchor=(0.5, -0.18), frameon=True)
 
 
 def fig_divisibility_null() -> None:
-    """Figure showing small-row null data: Poisson occupancy and rms ratio."""
-    fig, axes = plt.subplots(1, 2, figsize=(13, 5.5))
+    """Figure showing exact and sampled residue-null data."""
+    fig, axes = plt.subplots(1, 2, figsize=(14, 6.2), gridspec_kw={"wspace": 0.32})
 
-    # --- Panel A: Poisson occupancy fit ---
-    # Exact data from rho-cf-spectrum-probe-survey.md §7b / §8
-    # (row label, C/D, predicted 1-e^{-C/D}, observed fraction)
+    # --- Panel A: Poisson occupancy — predicted vs. observed fraction ---
+    # Exact data from rho-cf-spectrum-probe-survey.md §7b / §8.
     poisson_data = [
-        ("(8,5)",   4.308, 0.987, 1.000),
-        ("(11,6)",  0.350, 0.295, 0.324),
-        ("(13,8)",  0.789, 0.546, 0.568),
-        ("(16,9)",  0.249, 0.221, 0.230),
-        ("(16,10)", 1.234, 0.709, 0.704),
-        ("(19,11)", 0.218, 0.196, 0.200),
-        ("(21,13)", 0.405, 0.333, 0.341),
+        ("(8,5)",   0.987, 1.000),
+        ("(11,6)",  0.295, 0.324),
+        ("(13,8)",  0.546, 0.568),
+        ("(16,9)",  0.221, 0.230),
+        ("(16,10)", 0.709, 0.704),
+        ("(19,11)", 0.196, 0.200),
+        ("(21,13)", 0.333, 0.341),
     ]
+    long_rows = latest_long_range_rows()
     ax = axes[0]
-    pred = [d[2] for d in poisson_data]
-    obs  = [d[3] for d in poisson_data]
+
+    # Sampled rows: plot as small points on the diagonal.
+    if long_rows:
+        s_pred = [float(row["poisson_pred"]) for row in long_rows]
+        s_obs  = [float(row["occupied_frac"]) for row in long_rows]
+        ax.scatter(s_pred, s_obs, color=PURPLE, s=12, alpha=0.35, zorder=3,
+                   label=f"sampled rows ($n={long_rows[0]['row_n']}$–${long_rows[-1]['row_n']}$)")
+
+    # Exact survey anchors: larger markers with row labels
+    pred = [d[1] for d in poisson_data]
+    obs  = [d[2] for d in poisson_data]
     labels = [d[0] for d in poisson_data]
+    ax.scatter(pred, obs, color=BLUE, edgecolor="white", s=90, zorder=5,
+               label="exact-enumeration anchors")
+    for p, o, lab in zip(pred, obs, labels):
+        ax.annotate(lab, xy=(p, o), xytext=(p + 0.02, o - 0.028),
+                    fontsize=8, color=BLUE)
 
     ax.plot([0, 1], [0, 1], color=GRAY, linewidth=1.5, linestyle="--",
-            label="Perfect fit (y = x)", zorder=1)
-    ax.scatter(pred, obs, color=BLUE, s=90, zorder=5)
-    for p, o, lab in zip(pred, obs, labels):
-        ax.annotate(lab, xy=(p, o), xytext=(p + 0.02, o - 0.025),
-                    fontsize=8.5, color=BLUE)
+            label="Perfect fit  $y = x$", zorder=1)
 
     ax.set_xlim(-0.02, 1.05)
     ax.set_ylim(-0.02, 1.05)
-    ax.set_xlabel(r"Predicted occupied fraction  $1 - e^{-C/D}$", fontsize=11)
+    ax.set_xlabel(r"Predicted occupied fraction  $1 - e^{-N/D}$", fontsize=11)
     ax.set_ylabel("Observed occupied fraction", fontsize=11)
-    ax.set_title("Poisson occupancy fit\n(7 exact rows, $D$ up to 500 K)", fontsize=11)
-    ax.legend(fontsize=9)
+    ax.set_title("Poisson occupancy fit\nexact anchors and sampled rows", fontsize=11)
+    ax.legend(fontsize=8.5, loc="upper center",
+              bbox_to_anchor=(0.5, -0.18), ncol=1, frameon=True)
 
-    # --- Panel B: rms / (1/√C) ratio across rows ---
-    # Data from rho-cf-spectrum-probe-survey.md §7a / §8a
-    # (label, C, rms_obs, zero_row)
+    # --- Panel B: relative null deviation where collisions are observable, plus exact CF anchors ---
     rms_data = [
         ("(8,5)",   56,      0.12436, True),
         ("(11,6)",  462,     0.04166, True),
@@ -1358,41 +1393,104 @@ def fig_divisibility_null() -> None:
         ("(12,6)",  924,     0.03024, False),
     ]
     ax2 = axes[1]
+    collision_rows = []
+    low_count_rows = []
+    min_expected_collisions = 50.0
+    for row in long_rows:
+        samples = int(float(row["samples"]))
+        expected_pairs = float(row["collision_pred"]) * samples * (samples - 1) / 2
+        if int(float(row["collisions"])) <= 0:
+            continue
+        if expected_pairs >= min_expected_collisions:
+            collision_rows.append((row, expected_pairs))
+        else:
+            low_count_rows.append((row, expected_pairs))
+    if collision_rows:
+        collision_n = [int(row["row_n"]) for row, _expected_pairs in collision_rows]
+        collision_deviation = [float(row["collision_ratio"]) - 1.0 for row, _expected_pairs in collision_rows]
+        ax2.scatter(
+            collision_n,
+            collision_deviation,
+            color=ORANGE,
+            s=46,
+            alpha=0.78,
+            label="sampled collision deviation",
+            zorder=4,
+        )
+        poisson_band = []
+        for _row, expected_pairs in collision_rows:
+            poisson_band.append(2 / expected_pairs**0.5 if expected_pairs > 0 else np.nan)
+        ax2.fill_between(
+            collision_n,
+            [-band for band in poisson_band],
+            poisson_band,
+            color=ORANGE,
+            alpha=0.10,
+            linewidth=0,
+            label=r"sampled $\pm2/\sqrt{\lambda}$ band",
+            zorder=1,
+        )
+    if low_count_rows:
+        low_count_n = [int(row["row_n"]) for row, _expected_pairs in low_count_rows]
+        ax2.axvspan(
+            min(low_count_n) - 0.5,
+            max(low_count_n) + 0.5,
+            color=GRAY,
+            alpha=0.09,
+            linewidth=0,
+            label=rf"collision tail $\lambda < {min_expected_collisions:.0f}$",
+            zorder=0,
+        )
+        ax2.text(
+            (min(low_count_n) + max(low_count_n)) / 2,
+            0.64,
+            "small-count\ncollision tail",
+            color=GRAY,
+            fontsize=8.5,
+            ha="center",
+            va="top",
+        )
+    exact_x = []
+    exact_y = []
     for lab, C, rms_obs, _is_trivrow in rms_data:
         null_rms = 1.0 / C**0.5
         ratio = rms_obs / null_rms
-        ax2.scatter([C], [ratio], color=BLUE, s=80, zorder=5)
-        ax2.annotate(lab, xy=(C, ratio), xytext=(C * 1.05, ratio),
-                     fontsize=7.5, color=BLUE, va="center")
+        exact_x.append(int(lab.strip("()").split(",")[0]))
+        exact_y.append(ratio - 1.0)
+    ax2.scatter(
+        exact_x,
+        exact_y,
+        color=BLUE,
+        edgecolor="white",
+        s=82,
+        label=r"exact CF rms deviation",
+        zorder=5,
+    )
 
-    ax2.axhline(1.0, color=GRAY, linewidth=1.5, linestyle="--",
-                label="Null model (ratio = 1.0)")
-    ax2.axhspan(0.85, 1.15, alpha=0.08, color=GRAY, label=r"$\pm$15% band")
+    ax2.axhline(0.0, color=GRAY, linewidth=1.5, linestyle="--", label="null deviation = 0")
+    ax2.axhspan(-0.15, 0.15, alpha=0.08, color=GRAY, label=r"$\pm$15% reference")
 
-    import matplotlib.lines as mlines
-
-    ax2.set_xscale("log")
-    ax2.set_xlabel(r"$C(n,u) = \binom{n}{u}$ (number of fixed-weight words)", fontsize=11)
-    ax2.set_ylabel(r"Ratio  $\mathrm{rms}_\mathrm{obs}\,/\,(1/\sqrt{C})$", fontsize=11)
+    if collision_rows:
+        ax2.axvline(max(collision_n), color=GRAY, linestyle=":", linewidth=0.8,
+                    label=rf"last reliable collision row: $n={max(collision_n)}$")
+        x_max = max([max(collision_n)] + [int(row["row_n"]) for row, _expected_pairs in low_count_rows])
+        ax2.set_xlim(6, x_max + 8)
+    ax2.set_xlabel("row length $n$", fontsize=11)
+    ax2.set_ylabel(r"relative deviation from null", fontsize=10)
     ax2.set_title(
-        "CF variance at random-phase noise floor\n"
-        "All rows cluster near ratio = 1.0",
+        r"CF variance and collision diagnostics, centered at the null",
         fontsize=11,
     )
-    ax2.set_ylim(0.5, 1.5)
-    ax2.legend(handles=[
-        mlines.Line2D([], [], color=GRAY, linestyle='--', label="Null model (ratio = 1.0)"),
-        mlines.Line2D([], [], color=GRAY, linestyle='None',
-                      marker='s', markersize=8, alpha=0.3, label=r"$\pm$15% band"),
-    ], fontsize=8.5)
+    ax2.set_ylim(-0.32, 0.78)
+    ax2.legend(fontsize=8.5, loc="upper center",
+               bbox_to_anchor=(0.5, -0.18), ncol=2, frameon=True)
 
     fig.suptitle(
-        r"Figure: $\rho(w)\ \mathrm{mod}\ D$ is uniformly distributed — divisibility alone cannot"
-        "\nexclude Collatz cycles",
+        r"$\rho(w)\ \mathrm{mod}\ D$ follows the random-residue null — exact and sampled panels",
         fontsize=12,
         fontweight="bold",
     )
-    fig.tight_layout(pad=1.5)
+    fig.subplots_adjust(left=0.08, right=0.97, bottom=0.28, top=0.88, wspace=0.32)
     for output_dir in (OUT, EXPLANATIONS_OUT):
         fig.savefig(output_dir / "fig_div_null.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
@@ -1401,9 +1499,9 @@ def fig_divisibility_null() -> None:
 
 def fig_divisibility_epoch() -> None:
     """High-epoch absorption trend for the row (10000, 6309)."""
-    fig, ax = plt.subplots(figsize=(13, 5.5))
+    fig, ax = plt.subplots(figsize=(13, 6.0))
     draw_high_epoch_absorption_trend(ax)
-    fig.tight_layout(pad=1.5)
+    fig.subplots_adjust(left=0.08, right=0.97, bottom=0.28, top=0.90)
     for output_dir in (OUT, EXPLANATIONS_OUT):
         fig.savefig(output_dir / "fig_div_null_epoch.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
