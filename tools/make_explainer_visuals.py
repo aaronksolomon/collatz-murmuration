@@ -14,6 +14,7 @@ from __future__ import annotations
 import csv
 import json
 import sys
+from decimal import Decimal, localcontext
 from itertools import combinations
 from pathlib import Path
 
@@ -1229,6 +1230,42 @@ def latest_long_range_rows() -> list[dict[str, str]]:
     return [latest_by_row[key] for key in sorted(latest_by_row)]
 
 
+def latest_uniform_adaptive_rows() -> list[dict[str, str]]:
+    """Return final per-row records from the latest higher-sample occupancy panel."""
+    data_dir = Path(__file__).parent.parent / "working_data" / "rho_divisibility"
+    candidates = sorted(data_dir.glob("rho_cf_uniform_adaptive_panel_6h_*.csv"))
+    if not candidates:
+        return []
+
+    latest_by_row: dict[tuple[int, int], dict[str, str]] = {}
+    with candidates[-1].open(newline="") as handle:
+        for row in csv.DictReader(handle):
+            key = (int(row["row_n"]), int(row["row_u"]))
+            latest_by_row[key] = row
+    return [latest_by_row[key] for key in sorted(latest_by_row)]
+
+
+def stable_poisson_occupancy_error_pp(row: dict[str, str]) -> float:
+    """Return absolute occupancy residual in percentage points.
+
+    The CSV stores ``1 - exp(-K/D)`` as a float.  For large rows ``K/D`` is
+    far below machine epsilon, so the stored prediction can cancel to zero.
+    Recompute the residual from integer counts with Decimal precision.
+    """
+    with localcontext() as ctx:
+        ctx.prec = 120
+        occupied = Decimal(row["occupied"])
+        samples = Decimal(row["samples"])
+        denominator = Decimal(row["denominator"])
+        observed = occupied / denominator
+        load = samples / denominator
+        if abs(load) < Decimal("1e-8"):
+            predicted = load - load**2 / 2 + load**3 / 6 - load**4 / 24
+        else:
+            predicted = Decimal(1) - (-load).exp()
+        return float(abs(observed - predicted) * 100)
+
+
 def draw_high_epoch_absorption_trend(ax) -> None:
     """Draw high-epoch target-class absorption trends on an axis."""
     snapshots = latest_high_epoch_aggregate_series()
@@ -1497,6 +1534,92 @@ def fig_divisibility_null() -> None:
     print("Saved fig_div_null.png")
 
 
+def fig_poisson_residual_extended() -> None:
+    """Focused view of Poisson occupancy residuals across the extended panels."""
+    poisson_data = [
+        ("(8,5)",   8, 0.987, 1.000),
+        ("(11,6)", 11, 0.295, 0.324),
+        ("(13,8)", 13, 0.546, 0.568),
+        ("(16,9)", 16, 0.221, 0.230),
+        ("(16,10)", 16, 0.709, 0.704),
+        ("(19,11)", 19, 0.196, 0.200),
+        ("(21,13)", 21, 0.333, 0.341),
+    ]
+    long_rows = latest_long_range_rows()
+    uniform_rows = latest_uniform_adaptive_rows()
+
+    fig, ax = plt.subplots(figsize=(13, 5.8))
+    y_floor = 1e-150
+
+    def log_error(error_pp: float) -> float:
+        return float(np.log10(max(error_pp, y_floor)))
+
+    if long_rows:
+        x = [int(row["row_n"]) for row in long_rows]
+        y = [log_error(stable_poisson_occupancy_error_pp(row)) for row in long_rows]
+        ax.scatter(
+            x,
+            y,
+            color=PURPLE,
+            s=28,
+            alpha=0.50,
+            label=f"long-range sampled rows ($n={long_rows[0]['row_n']}$–${long_rows[-1]['row_n']}$)",
+            zorder=3,
+        )
+    if uniform_rows:
+        x = [int(row["row_n"]) for row in uniform_rows]
+        y = [log_error(stable_poisson_occupancy_error_pp(row)) for row in uniform_rows]
+        ax.scatter(
+            x,
+            y,
+            color=ORANGE,
+            marker="s",
+            s=30,
+            alpha=0.58,
+            label=f"higher-sample rows ($n={uniform_rows[0]['row_n']}$–${uniform_rows[-1]['row_n']}$)",
+            zorder=4,
+        )
+
+    exact_x = [n for _label, n, _pred, _obs in poisson_data]
+    exact_y = [log_error(abs(obs - pred) * 100) for _label, _n, pred, obs in poisson_data]
+    ax.scatter(
+        exact_x,
+        exact_y,
+        color=BLUE,
+        edgecolor="white",
+        s=82,
+        label="exact-enumeration anchors",
+        zorder=5,
+    )
+
+    ax.axhline(log_error(3.0), color=GRAY, linestyle="--", linewidth=1.2, label="3 pp exact-row scale")
+    ax.axhline(log_error(0.30), color=GRAY, linestyle=":", linewidth=1.3, label="0.30 pp high-sample scale")
+    ax.text(
+        0.985,
+        0.92,
+        "more negative means\nsmaller residual",
+        transform=ax.transAxes,
+        ha="right",
+        va="top",
+        fontsize=9,
+        color=GRAY,
+        bbox=dict(facecolor="white", edgecolor="#d0d0d0", alpha=0.90, boxstyle="round,pad=0.35"),
+    )
+
+    ax.set_xlim(5, 260)
+    ax.set_ylim(-150, 1)
+    ax.set_xlabel("row length $n$", fontsize=11)
+    ax.set_ylabel(r"$\log_{10}$ absolute occupancy error (percentage points)", fontsize=11)
+    ax.set_title("Extended Poisson occupancy residual trend", fontsize=12)
+    ax.legend(fontsize=8.5, loc="upper center",
+              bbox_to_anchor=(0.5, -0.18), ncol=3, frameon=True)
+    fig.subplots_adjust(left=0.08, right=0.97, bottom=0.26, top=0.90)
+    for output_dir in (OUT, EXPLANATIONS_OUT):
+        fig.savefig(output_dir / "fig_div_null_poisson_residual.png", dpi=130, bbox_inches="tight")
+    plt.close(fig)
+    print("Saved fig_div_null_poisson_residual.png")
+
+
 def fig_divisibility_epoch() -> None:
     """High-epoch absorption trend for the row (10000, 6309)."""
     fig, ax = plt.subplots(figsize=(13, 6.0))
@@ -1515,6 +1638,7 @@ def main() -> None:
     print(f"Output directory: {OUT}\n")
     fig1_parity_word_and_near_return()
     fig_divisibility_null()
+    fig_poisson_residual_extended()
     fig_divisibility_epoch()
     fig2_ab_floor_and_symbolic_bound()
     fig3_supply_gap()
