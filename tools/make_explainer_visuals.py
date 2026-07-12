@@ -11,6 +11,7 @@ Run with:
 
 from __future__ import annotations
 
+import json
 import sys
 from itertools import combinations
 from pathlib import Path
@@ -28,8 +29,10 @@ from collatz.cycles import (
     uniform_ab_parity_vector,
 )
 
-OUT = Path(__file__).parent.parent / "docs" / "cycle_bound_explainer"
+OUT = Path(__file__).parent.parent / "docs" / "integer_admissibility_explainer"
 OUT.mkdir(exist_ok=True)
+EXPLANATIONS_OUT = Path(__file__).parent.parent / "docs" / "explanations" / "integer_admissibility_explainer"
+EXPLANATIONS_OUT.mkdir(exist_ok=True)
 
 plt.rcParams.update(
     {
@@ -765,9 +768,18 @@ def fig11_proof_roadmap() -> None:
     box(9.2, 4.30, 5.2, 1.0,
         "Integer Supply Constraint (Step 3)\ncycle-relevant word has floor far\nbelow the AB symbolic bound",
         "#ffe0e0", 9.0)
-    box(9.2, 2.70, 5.2, 1.3,
-        "Entry Barrier Theorem  [open]\nlow entry ($R_j < 2^B$) ↔ long zero-address\nsuffix; incompatible with AB-like\nlower-envelope geometry",
-        "#f0e0ff", 8.5)
+    box(
+        9.2,
+        2.70,
+        5.2,
+        1.3,
+        "Entry Barrier Theorem  [open]\n"
+        "low entry ($R_j < 2^B$) ↔ long zero-address\n"
+        "suffix; incompatible with AB-like\n"
+        "lower-envelope geometry",
+        "#f0e0ff",
+        8.5,
+    )
 
     box(4.8, 1.2, 8.5, 0.85,
         "Combined: $M_{\\mathrm{AB}}(n)\\cdot F_{\\mathrm{sup}}(n) < 2^{71}$  for all large $n$",
@@ -1171,8 +1183,130 @@ def fig10_centered_green() -> None:
 # ── Figure: Divisibility null model ──────────────────────────────────────────
 
 
+def latest_high_epoch_aggregate() -> dict[str, object] | None:
+    """Return latest high-epoch aggregate checkpoint for the divisibility panel."""
+    candidates = sorted(
+        (Path(__file__).parent.parent / "working_data" / "rho_divisibility").glob(
+            "high_epoch_A1e4_graph_panel_6h_*.checkpoint.json"
+        )
+    )
+    if not candidates:
+        return None
+    return json.loads(candidates[-1].read_text())
+
+
+def latest_high_epoch_aggregate_series() -> list[dict[str, object]]:
+    """Return latest high-epoch aggregate snapshot series."""
+    candidates = sorted(
+        (Path(__file__).parent.parent / "working_data" / "rho_divisibility").glob(
+            "high_epoch_A1e4_graph_panel_6h_*.aggregate.jsonl"
+        )
+    )
+    if not candidates:
+        return []
+    rows = []
+    for line in candidates[-1].read_text().splitlines():
+        if line.strip():
+            rows.append(json.loads(line))
+    return rows
+
+
+def draw_high_epoch_absorption_trend(ax) -> None:
+    """Draw high-epoch target-class absorption trends on an axis."""
+    snapshots = latest_high_epoch_aggregate_series()
+    checkpoint = latest_high_epoch_aggregate()
+    if not snapshots or not checkpoint:
+        ax.text(
+            0.5,
+            0.5,
+            "High-epoch aggregate\nnot found",
+            ha="center",
+            va="center",
+            transform=ax.transAxes,
+            color=GRAY,
+        )
+        ax.set_axis_off()
+        return
+
+    family_order = [
+        "uniform_fixed_row",
+        "exchange_shell",
+        "discrepancy_band",
+        "run_defect",
+        "integer_suffix",
+    ]
+    labels_by_family = {
+        "uniform_fixed_row": "uniform",
+        "exchange_shell": "exchange shell",
+        "discrepancy_band": "discrepancy band",
+        "run_defect": "run defect",
+        "integer_suffix": "integer suffix",
+    }
+    colors = [BLUE, GREEN, ORANGE, RED, PURPLE]
+    final_aggregate = checkpoint["aggregate"]
+    max_y = 0.0
+    xs_all = []
+
+    for family, color in zip(family_order, colors, strict=True):
+        xs = []
+        ys = []
+        for snapshot in snapshots:
+            stats = snapshot["families"].get(family)
+            if not stats or stats["records"] == 0:
+                continue
+            xs.append(stats["records"])
+            ys.append(stats["hit_rate"])
+        if not xs:
+            continue
+        ax.plot(xs, ys, color=color, linewidth=1.8, alpha=0.9, label=labels_by_family[family])
+        ax.scatter([xs[-1]], [ys[-1]], color=color, s=42, zorder=5)
+        xs_all.extend(xs)
+
+    baseline = 1 / 47
+    if xs_all:
+        xs_band = np.linspace(max(1, min(xs_all)), max(xs_all), 200)
+        sigma = np.sqrt(baseline * (1 - baseline) / xs_band)
+        ax.fill_between(
+            xs_band,
+            np.maximum(0, baseline - 2 * sigma),
+            baseline + 2 * sigma,
+            color=GRAY,
+            alpha=0.13,
+            linewidth=0,
+            label=r"binomial $\pm2\sigma$ around $1/47$",
+        )
+    ax.axhline(baseline, color=GRAY, linestyle="--", linewidth=1.4, label=r"$1/47$ small-factor baseline")
+    for family, color in zip(family_order, colors, strict=True):
+        if family not in final_aggregate:
+            continue
+        stats = final_aggregate[family]
+        rate = stats["hits"] / stats["records"] if stats["records"] else 0.0
+        max_y = max(max_y, rate)
+        ax.annotate(
+            f"{labels_by_family[family]}: {stats['hits']}/{stats['records']}",
+            xy=(stats["records"], rate),
+            xytext=(8, 0),
+            textcoords="offset points",
+            fontsize=8,
+            color=color,
+            va="center",
+        )
+
+    scanned = checkpoint["records_scanned"]
+    row_n, row_u = checkpoint["row"]
+    ax.set_ylim(0, max(0.04, max_y * 1.35))
+    ax.set_xlabel("Samples per target class", fontsize=11)
+    ax.set_ylabel("Class-conditioned fraction with gcd(D, rho) > 1", fontsize=11)
+    ax.set_title(
+        f"High-epoch class-conditioned gcd absorption, row ({row_n},{row_u}), scanned={scanned:,}\n"
+        "Diagnostic only: not a whole-row CF/equidistribution test",
+        fontsize=11,
+    )
+    ax.legend(fontsize=8.5, ncol=3, loc="upper right")
+
+
 def fig_divisibility_null() -> None:
-    """Two-panel figure showing ρ mod D behaves like uniform random draws."""
+    """Figure showing small-row null data: Poisson occupancy and rms ratio."""
     fig, axes = plt.subplots(1, 2, figsize=(13, 5.5))
 
     # --- Panel A: Poisson occupancy fit ---
@@ -1224,39 +1358,56 @@ def fig_divisibility_null() -> None:
         ("(12,6)",  924,     0.03024, False),
     ]
     ax2 = axes[1]
-    for lab, C, rms_obs, is_zero in rms_data:
+    for lab, C, rms_obs, _is_trivrow in rms_data:
         null_rms = 1.0 / C**0.5
         ratio = rms_obs / null_rms
-        color = BLUE if is_zero else ORANGE
-        ax2.scatter([C], [ratio], color=color, s=80, zorder=5)
+        ax2.scatter([C], [ratio], color=BLUE, s=80, zorder=5)
         ax2.annotate(lab, xy=(C, ratio), xytext=(C * 1.05, ratio),
-                     fontsize=7.5, color=color, va="center")
+                     fontsize=7.5, color=BLUE, va="center")
 
     ax2.axhline(1.0, color=GRAY, linewidth=1.5, linestyle="--",
                 label="Null model (ratio = 1.0)")
-    ax2.axhspan(0.85, 1.15, alpha=0.08, color=GRAY, label="±15% band")
+    ax2.axhspan(0.85, 1.15, alpha=0.08, color=GRAY, label=r"$\pm$15% band")
+
+    import matplotlib.lines as mlines
+
     ax2.set_xscale("log")
     ax2.set_xlabel(r"$C(n,u) = \binom{n}{u}$ (number of fixed-weight words)", fontsize=11)
     ax2.set_ylabel(r"Ratio  $\mathrm{rms}_\mathrm{obs}\,/\,(1/\sqrt{C})$", fontsize=11)
     ax2.set_title(
-        r"CF variance at random-phase noise floor" + "\n"
-        r"Blue = zero rows (no cycles), Orange = open rows",
+        "CF variance at random-phase noise floor\n"
+        "All rows cluster near ratio = 1.0",
         fontsize=11,
     )
     ax2.set_ylim(0.5, 1.5)
-    ax2.legend(fontsize=9)
+    ax2.legend(handles=[
+        mlines.Line2D([], [], color=GRAY, linestyle='--', label="Null model (ratio = 1.0)"),
+        mlines.Line2D([], [], color=GRAY, linestyle='None',
+                      marker='s', markersize=8, alpha=0.3, label=r"$\pm$15% band"),
+    ], fontsize=8.5)
 
     fig.suptitle(
         r"Figure: $\rho(w)\ \mathrm{mod}\ D$ is uniformly distributed — divisibility alone cannot"
         "\nexclude Collatz cycles",
         fontsize=12,
         fontweight="bold",
-        y=1.01,
     )
-    plt.tight_layout()
-    fig.savefig(OUT / "fig_div_null.png", dpi=130, bbox_inches="tight")
+    fig.tight_layout(pad=1.5)
+    for output_dir in (OUT, EXPLANATIONS_OUT):
+        fig.savefig(output_dir / "fig_div_null.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig_div_null.png")
+
+
+def fig_divisibility_epoch() -> None:
+    """High-epoch absorption trend for the row (10000, 6309)."""
+    fig, ax = plt.subplots(figsize=(13, 5.5))
+    draw_high_epoch_absorption_trend(ax)
+    fig.tight_layout(pad=1.5)
+    for output_dir in (OUT, EXPLANATIONS_OUT):
+        fig.savefig(output_dir / "fig_div_null_epoch.png", dpi=130, bbox_inches="tight")
+    plt.close(fig)
+    print("Saved fig_div_null_epoch.png")
 
 
 # ── main ─────────────────────────────────────────────────────────────────────
@@ -1266,6 +1417,7 @@ def main() -> None:
     print(f"Output directory: {OUT}\n")
     fig1_parity_word_and_near_return()
     fig_divisibility_null()
+    fig_divisibility_epoch()
     fig2_ab_floor_and_symbolic_bound()
     fig3_supply_gap()
     fig4_two_orbits()

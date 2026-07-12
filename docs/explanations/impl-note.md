@@ -381,7 +381,7 @@ notebooks/
 
 docs/explanations/
     impl-note.md                    ← this file
-    cycle-bound-explainer.md        ← existing (big-picture reference)
+    integer-admissibility-explainer.md        ← existing (big-picture reference)
     d1-d3-routing-explainer.md      ← existing
     layer2a-affine-transport.md     ← baseline explainer draft
     layer2b-integer-shadow-pinning.md  ← baseline explainer draft

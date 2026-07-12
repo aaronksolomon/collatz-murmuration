@@ -8,7 +8,7 @@ to the goal of extending computational cycle exclusion bounds (currently $2^{71}
 verification by Barina 2025; $n > 2.18 \times 10^{11}$ cycle-length bound by Hercher 2023).
 
 **Position in the series.**
-- `cycle-bound-explainer.md` — AB minimax, cycle coordinates, pullback strategy
+- `integer-admissibility-explainer.md` — AB minimax, cycle coordinates, pullback strategy
 - `d1-d3-routing-explainer.md` — cap interval, harmful middle, D1/D2/D3 chain, L5B
 - **This document** — what D1-D3 established; the L5-main pivot; L1B routing gaps; certification path
 

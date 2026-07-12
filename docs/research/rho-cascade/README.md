@@ -52,6 +52,10 @@ conjecture, and modular divisibility probes.
 - `rho-cf-spectrum-probe-survey.md` — probe series for the cascade
   characteristic function to modular density bridge.  Negative except the
   AP-singleton exact formula for $n=2u$ rows.
+- `high-epoch-divisibility-probe-design.md` — design for row-scale testers at
+  $n\approx10^4,10^7,10^{10}$, including `gmpy2` integer/float strategy,
+  position-stream word representations, modular/fingerprint $\rho$ engines,
+  and streaming output contracts.
 - `rho-modular-cycle-obstruction.md` — 2026-06-08 review of DP probes around
   the cyclic numerator $\rho$ program: surviving probes, corrections, and
   small-row checks.

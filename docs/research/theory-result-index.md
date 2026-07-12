@@ -844,7 +844,7 @@ selector space, $S=\{2,3,\infty\}$):
   alignment, selector gap obstruction (L5-main)
 
 Synthesis document: `integer-admissibility/abc-program-directions.md`
-(2026-06-25/29). Orientation: `docs/explanations/cycle-bound-explainer.md`
+(2026-06-25/29). Orientation: `docs/explanations/integer-admissibility-explainer.md`
 explains the full arc from integer supply through AB minimax to closure-cocycle
 and the triangular address.
 
@@ -859,13 +859,13 @@ motivation and negative-control background.
 ### Integer Supply: Transition Results
 
 #### Entry Barrier Conjecture (Structural Form)
-- **File**: docs/explanations/cycle-bound-explainer.md §5, integer-supply/integer-tree-cylinder-program.md
+- **File**: docs/explanations/integer-admissibility-explainer.md §5, integer-supply/integer-tree-cylinder-program.md
 - **Content**: AB-like high-floor structure forces all parity-cylinder residue roots $R_j$ to be large: $\log_2 R_j \ge n - C(\epsilon)$ for any word with floor ratio $\ge \epsilon$; equivalently, no AB-local word has low entry ($R_j < 2^B$ for $B \ll n$).
 - **Status**: Proved (structural form via L2A + L2B)
-- **Note**: The original conjecture was empirical (gap visible in Figure 3 of cycle-bound-explainer.md); L2A gives the structural proof that low entry = zero-address suffix, and L2B shows this forces all large-row cycle candidates to have low entry at the minimum root. The 51-bit empirical gap at row $(89,56)$ (AB-local words $>2^{73}$, entry cap $2^{22}$) motivated the conjecture; now confirmed structurally.
+- **Note**: The original conjecture was empirical (gap visible in Figure 3 of integer-admissibility-explainer.md); L2A gives the structural proof that low entry = zero-address suffix, and L2B shows this forces all large-row cycle candidates to have low entry at the minimum root. The 51-bit empirical gap at row $(89,56)$ (AB-local words $>2^{73}$, entry cap $2^{22}$) motivated the conjecture; now confirmed structurally.
 
 #### AB Itinerary Bridge Conjecture
-- **File**: docs/explanations/cycle-bound-explainer.md §6, integer-admissibility/archive/step3-integer-itinerary-ab-mismatch-spike.md
+- **File**: docs/explanations/integer-admissibility-explainer.md §6, integer-admissibility/archive/step3-integer-itinerary-ab-mismatch-spike.md
 - **Content**: A long integer-itinerary suffix (the high suffix of a parity word being an actual integer parity itinerary of the derived quotient $q_B$) is incompatible with AB-like lower-envelope geometry; equivalently, a zero-address suffix displaces the lower-envelope minimum away from the AB shadow phase by an amount that contradicts stability cell membership.
 - **Status**: Open
 - **Note**: This is the key transition conjecture from integer supply to IAP — it is essentially what L5-main / selector separation is trying to prove in structural form. The step3-integer-itinerary-ab-mismatch-spike.md (archived) was the original working file for this bridge; the proof obligation migrated to L5-main.

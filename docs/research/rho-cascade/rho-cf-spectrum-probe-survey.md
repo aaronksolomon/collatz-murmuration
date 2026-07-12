@@ -130,37 +130,38 @@ rows.
 
 ## 6. AP singleton theorem (`probe_singleton_algebraic`)
 
-**Positive result.**  For an arithmetic-progression singleton
-$\{a, a+2, \ldots, a+2(u-1)\}$ in row $(n, u)$:
+**Algebraic identity.**  For an arithmetic-progression word with 1-bit
+positions $\{a, a+2, \ldots, a+2(u-1)\}$ in row $(n, u)$:
 
 $$
-\rho_{\text{AP}}(a) = 2^a \cdot (4^u - 3^u)
+\rho_{\text{AP}}(a) = 2^a \cdot (4^u - 3^u).
 $$
 
-This is a geometric series identity, verified exactly for all tested rows.
+When $n = 2u$: $D = 4^u - 3^u$, so $\rho_{\text{AP}}(a) = 2^a \cdot D \equiv 0
+\pmod{D}$ and the rational fixed point is $X_0 = 2^a \in \mathbb{Z}$.
 
-When $n = 2u$:  $4^u - 3^u = 2^{2u} - 3^u = D$, so
-$\rho_{\text{AP}}(a) = 2^a \cdot D \equiv 0 \pmod{D}$.
+**These are the trivial $\{1,2\}$ cycle words.**  The two AP words in row
+$(2u, u)$ — one for $a=0$ and one for $a=1$ — correspond exactly to the
+known trivial cycle $1 \leftrightarrow 2$:
 
-**Every AP singleton in a row $(2u, u)$ is a cycle word.**
+- $a = 0$: word $(1,0)^u$, fixed point $x = 1$.  Trajectory: $1 \xrightarrow{T_1} 2
+  \xrightarrow{T_0} 1 \xrightarrow{T_1} \cdots$.  This is the trivial cycle.
+- $a = 1$: word $(0,1)^u$, fixed point $x = 2$.  Trajectory: $2 \xrightarrow{T_0} 1
+  \xrightarrow{T_1} 2 \xrightarrow{T_0} \cdots$.  Same cycle, different starting
+  point.
 
-Consequences observed in data:
+The rows $(6,3)$, $(10,5)$, $(12,6)$ ("non-zero rows" in the tables above)
+are exactly the $n = 2u$ rows, and their two "cycle words" are both trivial.
+This is consistent with the Poisson null model — it is not a structural
+exception.
 
-- $(6,3)$: 4 singletons, 2 AP, both cycle words; $2/4 = 50\%$ singleton
-  exact density vs. $2/20 = 10\%$ full-ensemble density.
-- $(10,5)$: 6 singletons, 2 AP, both cycle words; $2/6 = 33\%$ vs $2/252$.
-- $(12,6)$: 7 singletons, 2 AP, both cycle words; $2/7 = 29\%$ vs $2/924$.
+For $n < 2u$ (e.g. $(8,5)$, $(13,8)$): no valid AP singletons fit in the word
+length.  For $n > 2u$: $\rho_{\text{AP}}(a) = 2^a(4^u - 3^u) < 2^a \cdot D$,
+so $D \nmid \rho_{\text{AP}}(a)$.
 
-For $n < 2u$ (e.g. $(8,5)$, $(13,8)$): no singletons exist (need $\ge 2u-1$
-positions).  For $n > 2u$: AP singletons have $\rho_{\text{AP}}(0) = 4^u - 3^u
-< D$ so $\rho \not\equiv 0$.
-
-This fully explains the elevated rms-ratio in the subclass probe: the singleton
-subclass contains a disproportionate share of cycle words precisely because the
-AP words, which are the most regularly-spaced words in the cascade, happen to
-land on $\rho = D$.  The CF concentration is a consequence of those two words
-pinned at residue zero; it is not a new structural signal from the cascade
-dynamics.
+This explains the elevated rms-ratio in the singleton subclass: those two words
+are pinned at residue zero (a fixed algebraic identity, not a cascade signal),
+pulling the non-zero-residue variance slightly below the uniform prediction.
 
 ---
 
