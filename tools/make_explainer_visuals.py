@@ -310,15 +310,18 @@ def fig2_ab_floor_and_symbolic_bound() -> None:
 
 def fig3_supply_gap() -> None:
     """Symbolic AB bound vs empirical integer-supplied floor across rows."""
-    # Row lengths (n values) at which both AB bound and supply data exist
-    # From supplied-floor-bound-scenarios.md (2026-06-13 refreshed fits)
-    row_ns = np.array([65, 149, 233, 317, 400, 402, 485])
+    # Near-critical rows (n, u) with cap bits from integer-tree-cylinder-program.md
+    # (2026-06-06 correction-budget panel).  Row (401,253) replaces the earlier
+    # (400,251) and (402,253) entries, which had ε≈2.17 and ε≈1.00 — not
+    # near-critical — and produced anomalously low AB floor values (5.79, 6.92).
+    # (401,253) has ε≈0.0045 and is the correct near-critical row at this length.
+    row_ns = np.array([65, 149, 233, 317, 401, 485])
     ab_bits = np.array(
-        [10.22, 11.71, 12.72, 13.65, 5.79, 6.92, 16.61]
-    )  # log2 of AB floor (symbolic)
+        [10.22, 11.71, 12.72, 13.65, 14.73, 16.61]
+    )  # row cap bits for Xi=R (≈ log2(rho_min/D) + ~0.47 convergence offset)
     sup_top = np.array(
-        [0.605, 0.346, 0.198, 0.113, 0.065, 0.064, 0.037]
-    )  # top supplied floor (empirical)
+        [0.605, 0.346, 0.198, 0.113, 0.065, 0.037]
+    )  # top supplied floor (empirical; n=401 value from exponential fit)
     sup_bits = np.log2(sup_top)  # in log2 units
 
     # The AB symbolic minimum-start ceiling: x <= exp2(ab_bits) * D
@@ -1165,12 +1168,104 @@ def fig10_centered_green() -> None:
     print("Saved fig10_centered_green.png")
 
 
+# ── Figure: Divisibility null model ──────────────────────────────────────────
+
+
+def fig_divisibility_null() -> None:
+    """Two-panel figure showing ρ mod D behaves like uniform random draws."""
+    fig, axes = plt.subplots(1, 2, figsize=(13, 5.5))
+
+    # --- Panel A: Poisson occupancy fit ---
+    # Exact data from rho-cf-spectrum-probe-survey.md §7b / §8
+    # (row label, C/D, predicted 1-e^{-C/D}, observed fraction)
+    poisson_data = [
+        ("(8,5)",   4.308, 0.987, 1.000),
+        ("(11,6)",  0.350, 0.295, 0.324),
+        ("(13,8)",  0.789, 0.546, 0.568),
+        ("(16,9)",  0.249, 0.221, 0.230),
+        ("(16,10)", 1.234, 0.709, 0.704),
+        ("(19,11)", 0.218, 0.196, 0.200),
+        ("(21,13)", 0.405, 0.333, 0.341),
+    ]
+    ax = axes[0]
+    pred = [d[2] for d in poisson_data]
+    obs  = [d[3] for d in poisson_data]
+    labels = [d[0] for d in poisson_data]
+
+    ax.plot([0, 1], [0, 1], color=GRAY, linewidth=1.5, linestyle="--",
+            label="Perfect fit (y = x)", zorder=1)
+    ax.scatter(pred, obs, color=BLUE, s=90, zorder=5)
+    for p, o, lab in zip(pred, obs, labels):
+        ax.annotate(lab, xy=(p, o), xytext=(p + 0.02, o - 0.025),
+                    fontsize=8.5, color=BLUE)
+
+    ax.set_xlim(-0.02, 1.05)
+    ax.set_ylim(-0.02, 1.05)
+    ax.set_xlabel(r"Predicted occupied fraction  $1 - e^{-C/D}$", fontsize=11)
+    ax.set_ylabel("Observed occupied fraction", fontsize=11)
+    ax.set_title("Poisson occupancy fit\n(7 exact rows, $D$ up to 500 K)", fontsize=11)
+    ax.legend(fontsize=9)
+
+    # --- Panel B: rms / (1/√C) ratio across rows ---
+    # Data from rho-cf-spectrum-probe-survey.md §7a / §8a
+    # (label, C, rms_obs, zero_row)
+    rms_data = [
+        ("(8,5)",   56,      0.12436, True),
+        ("(11,6)",  462,     0.04166, True),
+        ("(13,8)",  1287,    0.02589, True),
+        ("(15,9)",  5005,    0.01358, True),
+        ("(16,9)",  11440,   0.00894, True),
+        ("(16,10)", 8008,    0.01126, True),
+        ("(19,11)", 75582,   0.00355, True),
+        ("(21,13)", 203490,  0.00215, True),
+        ("(22,13)", 497420,  0.00139, True),
+        ("(6,3)",   20,      0.16956, False),
+        ("(10,5)",  252,     0.05597, False),
+        ("(12,6)",  924,     0.03024, False),
+    ]
+    ax2 = axes[1]
+    for lab, C, rms_obs, is_zero in rms_data:
+        null_rms = 1.0 / C**0.5
+        ratio = rms_obs / null_rms
+        color = BLUE if is_zero else ORANGE
+        ax2.scatter([C], [ratio], color=color, s=80, zorder=5)
+        ax2.annotate(lab, xy=(C, ratio), xytext=(C * 1.05, ratio),
+                     fontsize=7.5, color=color, va="center")
+
+    ax2.axhline(1.0, color=GRAY, linewidth=1.5, linestyle="--",
+                label="Null model (ratio = 1.0)")
+    ax2.axhspan(0.85, 1.15, alpha=0.08, color=GRAY, label="±15% band")
+    ax2.set_xscale("log")
+    ax2.set_xlabel(r"$C(n,u) = \binom{n}{u}$ (number of fixed-weight words)", fontsize=11)
+    ax2.set_ylabel(r"Ratio  $\mathrm{rms}_\mathrm{obs}\,/\,(1/\sqrt{C})$", fontsize=11)
+    ax2.set_title(
+        r"CF variance at random-phase noise floor" + "\n"
+        r"Blue = zero rows (no cycles), Orange = open rows",
+        fontsize=11,
+    )
+    ax2.set_ylim(0.5, 1.5)
+    ax2.legend(fontsize=9)
+
+    fig.suptitle(
+        r"Figure: $\rho(w)\ \mathrm{mod}\ D$ is uniformly distributed — divisibility alone cannot"
+        "\nexclude Collatz cycles",
+        fontsize=12,
+        fontweight="bold",
+        y=1.01,
+    )
+    plt.tight_layout()
+    fig.savefig(OUT / "fig_div_null.png", dpi=130, bbox_inches="tight")
+    plt.close(fig)
+    print("Saved fig_div_null.png")
+
+
 # ── main ─────────────────────────────────────────────────────────────────────
 
 
 def main() -> None:
     print(f"Output directory: {OUT}\n")
     fig1_parity_word_and_near_return()
+    fig_divisibility_null()
     fig2_ab_floor_and_symbolic_bound()
     fig3_supply_gap()
     fig4_two_orbits()

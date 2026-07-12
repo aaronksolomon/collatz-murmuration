@@ -33,8 +33,11 @@ conjecture, and modular divisibility probes.
   the $\rho$ local-ladder proof program: primitive quotient, orbit fibers,
   conservation, contact rigidity, ordinary gluing, weighted repayment, and
   finite exceptional families.
-- `rho-cycle-bridge-directions.md` — bridge note from the $\rho$ local-ladder
-  rigidity picture to the larger Collatz cycle-exclusion subproblem,
+- `rho-weighted-gluing-invariant-work.md` — active work ledger for the next
+  local-ladder research round: canonical gluing signatures, near-extremizer
+  tables, transport-saturation tests, and candidate weighted invariants.
+- `rho-collatz-connection-directions.md` — bridge note from the $\rho$
+  local-ladder rigidity picture to the larger Collatz cycle-exclusion subproblem,
   including floor loss, integer admissibility, contact rigidity, and
   cycle-like exceptional geometries.
 - `local-ladder-plain-english.md` — non-technical summary of the local ladder
