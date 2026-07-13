@@ -150,7 +150,13 @@ def fig1_parity_word_and_near_return() -> None:
         mpatches.Patch(color=RED, label="Odd step: $T_1(x)=(3x+1)/2$"),
         mpatches.Patch(color=GREEN, label="Even step: $T_0(x)=x/2$"),
     ]
-    ax.legend(handles=handles, fontsize=9, loc="upper right")
+    ax.legend(
+        handles=handles,
+        fontsize=9,
+        loc="upper center",
+        bbox_to_anchor=(0.5, -0.18),
+        ncol=2,
+    )
 
     # --- Right: the cycle equation schematic ---
     ax = axes[1]
@@ -195,7 +201,9 @@ def fig1_parity_word_and_near_return() -> None:
         y=1.01,
     )
     plt.tight_layout()
-    fig.savefig(OUT / "fig1_parity_word.png", dpi=130, bbox_inches="tight")
+    fig.subplots_adjust(bottom=0.22)
+    for _d in (OUT, EXPLANATIONS_OUT):
+        fig.savefig(_d / "fig1_parity_word.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig1_parity_word.png")
 
@@ -305,7 +313,8 @@ def fig2_ab_floor_and_symbolic_bound() -> None:
         y=1.01,
     )
     plt.tight_layout()
-    fig.savefig(OUT / "fig2_ab_floor.png", dpi=130, bbox_inches="tight")
+    for _d in (OUT, EXPLANATIONS_OUT):
+        fig.savefig(_d / "fig2_ab_floor.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print(f"Saved fig2_ab_floor.png  (AB floor = {ab_floor:.5f}, D = {D})")
 
@@ -430,7 +439,8 @@ def fig3_supply_gap() -> None:
         y=1.01,
     )
     plt.tight_layout()
-    fig.savefig(OUT / "fig3_supply_gap.png", dpi=130, bbox_inches="tight")
+    for _d in (OUT, EXPLANATIONS_OUT):
+        fig.savefig(_d / "fig3_supply_gap.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig3_supply_gap.png")
 
@@ -553,7 +563,8 @@ def fig4_two_orbits() -> None:
         y=1.01,
     )
     plt.tight_layout()
-    fig.savefig(OUT / "fig4_two_orbits.png", dpi=130, bbox_inches="tight")
+    for _d in (OUT, EXPLANATIONS_OUT):
+        fig.savefig(_d / "fig4_two_orbits.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig4_two_orbits.png")
 
@@ -720,7 +731,8 @@ def fig5_ej_cj_separation() -> None:
         y=1.01,
     )
     plt.tight_layout()
-    fig.savefig(OUT / "fig5_ej_cj.png", dpi=130, bbox_inches="tight")
+    for _d in (OUT, EXPLANATIONS_OUT):
+        fig.savefig(_d / "fig5_ej_cj.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig5_ej_cj.png")
 
@@ -806,7 +818,8 @@ def fig11_proof_roadmap() -> None:
         "Figure 11: Proof roadmap — where Step 3 fits in the cycle-bounding strategy",
         fontsize=13, fontweight="bold", y=1.01,
     )
-    fig.savefig(OUT / "fig11_proof_roadmap.png", dpi=130, bbox_inches="tight")
+    for _d in (OUT, EXPLANATIONS_OUT):
+        fig.savefig(_d / "fig11_proof_roadmap.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig11_proof_roadmap.png")
 
@@ -901,7 +914,8 @@ def fig7_triangular_address() -> None:
         fontsize=13, fontweight="bold", y=1.01,
     )
     plt.tight_layout()
-    fig.savefig(OUT / "fig7_triangular_address.png", dpi=130, bbox_inches="tight")
+    for _d in (OUT, EXPLANATIONS_OUT):
+        fig.savefig(_d / "fig7_triangular_address.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig7_triangular_address.png")
 
@@ -999,7 +1013,8 @@ def fig8_shadow_decomposition() -> None:
         fontsize=13, fontweight="bold", y=1.01,
     )
     plt.tight_layout()
-    fig.savefig(OUT / "fig8_shadow.png", dpi=130, bbox_inches="tight")
+    for _d in (OUT, EXPLANATIONS_OUT):
+        fig.savefig(_d / "fig8_shadow.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig8_shadow.png")
 
@@ -1091,7 +1106,8 @@ def fig9_phase_picture() -> None:
         fontsize=13, fontweight="bold", y=1.01,
     )
     plt.tight_layout()
-    fig.savefig(OUT / "fig9_phase_picture.png", dpi=130, bbox_inches="tight")
+    for _d in (OUT, EXPLANATIONS_OUT):
+        fig.savefig(_d / "fig9_phase_picture.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig9_phase_picture.png")
 
@@ -1177,7 +1193,8 @@ def fig10_centered_green() -> None:
         fontsize=13, fontweight="bold", y=1.01,
     )
     plt.tight_layout()
-    fig.savefig(OUT / "fig10_centered_green.png", dpi=130, bbox_inches="tight")
+    for _d in (OUT, EXPLANATIONS_OUT):
+        fig.savefig(_d / "fig10_centered_green.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig10_centered_green.png")
 

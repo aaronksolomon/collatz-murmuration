@@ -45,7 +45,25 @@ CSV_FIELDS = [
     "G_theta",
     "G_at_1",
     "G_derivative_at_1",
+    "moment_cap",
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "cancellation_order_cap",
+    "first_nonzero_moment_order",
+    "first_nonzero_moment",
     "zero_theta_weight",
+    "active_theta_weight",
+    "ordinary_active_centroid",
+    "ordinary_zero_centroid",
+    "ordinary_active_minus_zero_centroid",
+    "theta_active_centroid",
+    "theta_zero_centroid",
+    "theta_active_minus_zero_centroid",
     "sigma_G",
     "exact_margin",
     "sigma_A",
@@ -53,6 +71,8 @@ CSV_FIELDS = [
     "transport_beta_sum",
     "transport_beta_l1",
     "transport_beta_count",
+    "transport_beta_min_over_TZ",
+    "transport_beta_sum_over_TZ",
     "transport_beta_profile",
     "transport_failures",
     "terminal_full_all_active",
@@ -111,6 +131,34 @@ def _least_stabilizer(indices: set[int], u: int) -> tuple[int, int | str]:
 def _positive_representative(value: int, modulus: int) -> int:
     reduced = value % modulus
     return modulus if reduced == 0 else reduced
+
+
+def _support_moments(active_set: tuple[int, ...], zero_set: tuple[int, ...], cap: int) -> list[int]:
+    return [
+        sum(t**order for t in active_set) - 2 * sum(t**order for t in zero_set)
+        for order in range(cap + 1)
+    ]
+
+
+def _cancellation_order(moments: list[int]) -> tuple[str, str, str]:
+    for order, value in enumerate(moments):
+        if value != 0:
+            return str(order), str(order), str(value)
+    return f">{len(moments) - 1}", "", ""
+
+
+def _centroid(indices: tuple[int, ...], base: float = 1.0) -> float | None:
+    if not indices:
+        return None
+    weights = [base**index for index in indices]
+    total = sum(weights)
+    if total == 0.0:
+        return None
+    return sum(index * weight for index, weight in zip(indices, weights, strict=True)) / total
+
+
+def _format_float(value: float | None) -> str:
+    return "" if value is None else f"{value:.17g}"
 
 
 def _transversal_data(record) -> dict[str, object]:
@@ -202,9 +250,30 @@ def _signature(case_id: int, source: str, mode: str, ordinal: int, record) -> Si
     n = record.u + record.z
     orbit_length = record.u // record.tau_gcd
     zero_theta_weight = sum(record.theta**zero for zero in record.zero_set)
+    active_theta_weight = sum(record.theta**active for active in record.active_set)
     sigma_g = record.geo_margin / (2.0 * zero_theta_weight) if zero_theta_weight else math.inf
     sigma_a = record.exact_margin / audit.positive_surplus if audit.positive_surplus else math.inf
     beta_values = list(audit.sigma_values)
+    beta_sum = sum(beta_values)
+    beta_min = min(beta_values) if beta_values else None
+    total_z = audit.total_z
+    moment_cap = 6
+    moments = _support_moments(record.active_set, record.zero_set, moment_cap)
+    cancellation_order, first_nonzero_order, first_nonzero_moment = _cancellation_order(moments)
+    ordinary_active_centroid = _centroid(record.active_set)
+    ordinary_zero_centroid = _centroid(record.zero_set)
+    theta_active_centroid = _centroid(record.active_set, record.theta)
+    theta_zero_centroid = _centroid(record.zero_set, record.theta)
+    ordinary_centroid_delta = (
+        None
+        if ordinary_active_centroid is None or ordinary_zero_centroid is None
+        else ordinary_active_centroid - ordinary_zero_centroid
+    )
+    theta_centroid_delta = (
+        None
+        if theta_active_centroid is None or theta_zero_centroid is None
+        else theta_active_centroid - theta_zero_centroid
+    )
     contact_predicted_rank = len({a % record.tau_gcd for a in record.zero_returns[:-1]} - {0})
     contact_defect = max(0, record.tau_gcd - 1 - equality.rank)
     stabilizer_size, least_stabilizer = _least_stabilizer(set(record.zero_returns[:-1]), record.u)
@@ -242,14 +311,34 @@ def _signature(case_id: int, source: str, mode: str, ordinal: int, record) -> Si
         "G_theta": f"{record.geo_margin:.17g}",
         "G_at_1": record.g_at_1,
         "G_derivative_at_1": record.g_derivative_at_1,
+        "moment_cap": moment_cap,
+        "M0": moments[0],
+        "M1": moments[1],
+        "M2": moments[2],
+        "M3": moments[3],
+        "M4": moments[4],
+        "M5": moments[5],
+        "M6": moments[6],
+        "cancellation_order_cap": cancellation_order,
+        "first_nonzero_moment_order": first_nonzero_order,
+        "first_nonzero_moment": first_nonzero_moment,
         "zero_theta_weight": f"{zero_theta_weight:.17g}",
+        "active_theta_weight": f"{active_theta_weight:.17g}",
+        "ordinary_active_centroid": _format_float(ordinary_active_centroid),
+        "ordinary_zero_centroid": _format_float(ordinary_zero_centroid),
+        "ordinary_active_minus_zero_centroid": _format_float(ordinary_centroid_delta),
+        "theta_active_centroid": _format_float(theta_active_centroid),
+        "theta_zero_centroid": _format_float(theta_zero_centroid),
+        "theta_active_minus_zero_centroid": _format_float(theta_centroid_delta),
         "sigma_G": f"{sigma_g:.17g}",
         "exact_margin": f"{record.exact_margin:.17g}",
         "sigma_A": f"{sigma_a:.17g}",
-        "transport_beta_min": "" if audit.min_sigma is None else f"{audit.min_sigma:.17g}",
-        "transport_beta_sum": f"{sum(beta_values):.17g}",
+        "transport_beta_min": _format_float(beta_min),
+        "transport_beta_sum": f"{beta_sum:.17g}",
         "transport_beta_l1": f"{sum(abs(value) for value in beta_values):.17g}",
         "transport_beta_count": len(beta_values),
+        "transport_beta_min_over_TZ": "" if beta_min is None or total_z == 0 else f"{beta_min / total_z:.17g}",
+        "transport_beta_sum_over_TZ": "" if total_z == 0 else f"{beta_sum / total_z:.17g}",
         "transport_beta_profile": _json(beta_values),
         "transport_failures": audit.sigma_failures,
         "terminal_full_all_active": record.terminal_full_all_active,
@@ -306,6 +395,24 @@ def _write_summary(
     sorted_rows = sorted(signatures, key=lambda item: (item.sigma_g, item.exact_margin))
     branch_counts = Counter(str(item.row["branch_label"]) for item in signatures)
     nonpositive = [item for item in signatures if float(item.row["G_theta"]) <= 0.0]
+    scale_best: dict[int, Signature] = {}
+    scale_max_order: dict[int, str] = {}
+    for item in signatures:
+        scale = int(item.row["n"])
+        if scale not in scale_best or (item.sigma_g, item.exact_margin) < (
+            scale_best[scale].sigma_g,
+            scale_best[scale].exact_margin,
+        ):
+            scale_best[scale] = item
+        order_value = str(item.row["cancellation_order_cap"])
+        previous = scale_max_order.get(scale)
+        if previous is None:
+            scale_max_order[scale] = order_value
+        else:
+            previous_rank = int(previous[1:]) + 1 if previous.startswith(">") else int(previous)
+            order_rank = int(order_value[1:]) + 1 if order_value.startswith(">") else int(order_value)
+            if order_rank > previous_rank:
+                scale_max_order[scale] = order_value
     lines = [
         "# Weighted Gluing Signature Probe",
         "",
@@ -362,6 +469,26 @@ def _write_summary(
                 f"- contact rank/defect: `{best['contact_rank']}/{best['contact_defect']}`",
             ]
         )
+    if scale_best:
+        lines.extend(
+            [
+                "",
+                "## Scale-Stratified Minimum `sigma_G`",
+                "",
+                "| n | row | N | m | branch | sigma_G | G(theta) | M0 | M1 | "
+                "ord | max ord at n | beta_sum/TZ | theta centroid gap | g |",
+                "|---:|---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---|",
+            ]
+        )
+        for scale in sorted(scale_best):
+            row = scale_best[scale].row
+            lines.append(
+                f"| {scale} | ({row['u']},{row['z']}) | {row['N']} | {row['m']} | "
+                f"{row['branch_label']} | {row['sigma_G']} | {row['G_theta']} | "
+                f"{row['M0']} | {row['M1']} | {row['cancellation_order_cap']} | "
+                f"{scale_max_order[scale]} | {row['transport_beta_sum_over_TZ']} | "
+                f"{row['theta_active_minus_zero_centroid']} | `{row['g']}` |"
+            )
     path.write_text("\n".join(lines) + "\n")
 
 

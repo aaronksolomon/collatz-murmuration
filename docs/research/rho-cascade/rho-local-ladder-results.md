@@ -743,8 +743,8 @@ debt and compare the weighted active support to the zero-return support.
 **Use in proof chain.**  Reduces the mixed hard case to a support geometry
 statement for primitive / aperiodic necklaces.
 
-**Status:** Proved as a sufficient reduction.  The geometric dominance lemma
-itself remains open.
+**Status:** Proved as a sufficient reduction.  The universal geometric
+dominance lemma is false; see RLL-16/RLL-33.
 
 ---
 
@@ -760,7 +760,7 @@ G(x)
 2\sum_{\Delta_t=0,\ 0<t<u}x^t.
 ```
 
-The current central aperiodic target is:
+The earlier proposed central aperiodic target was:
 
 ```math
 g\text{ primitive/aperiodic nonbalanced mixed}
@@ -780,10 +780,16 @@ g\text{ imprimitive or nonlegal}.
 $\theta=2^{1+z/u}/3$; it should not be weakened to conditions at $x=1$ such
 as $G(1)>0$ or $G'(1)>0$.
 
-**Use in proof chain.**  Together with RLL-15, this would close the primitive
-/ aperiodic mixed zero-return case.
+**Correction.**  The universal statement is false.  RLL-33 gives a primitive
+terminal-full $N=2$ witness with $G(4/3)<0$ but $A_q-2A_r>0$.  Thus
+geometric dominance remains a useful sufficient criterion through RLL-15, but
+it cannot be the full primitive mixed theorem.
 
-**Status:** Open target.
+**Use in proof chain.**  Use only as a sufficient support-level repayment
+route.  Branches where support dominance fails must be closed by exact
+weighted coordinates, as in RLL-33.
+
+**Status:** Universal target falsified; sufficient reduction retained.
 
 ---
 
@@ -1993,6 +1999,576 @@ failure.
 
 ---
 
+## RLL-32: Terminal-Full $N=2$ Uniform Pair-Mass Rigidity
+
+In the diagonal terminal-full $N=2$ branch, write
+
+```math
+u=2m,\qquad \tau=m,\qquad H=1,
+\qquad
+\Delta_t\in\{0,2\}.
+```
+
+Define the binary return phase and pair mass by
+
+```math
+z_t=\mathbf 1_{\{\Delta_t=0\}},
+\qquad
+z_{t+m}=1-z_t,
+```
+
+and
+
+```math
+p_t=\frac{g_t+g_{t+m}}2.
+```
+
+Then
+
+```math
+g_t=p_t+z_t-z_{t+1},
+\qquad
+g_{t+m}=p_t-z_t+z_{t+1},
+```
+
+with diagonal mass condition
+
+```math
+\sum_{t=0}^{m-1}p_t=m.
+```
+
+For a fixed antiperiodic phase $z$, the uniform profile $p_t^{(0)}=1$ gives
+
+```math
+g_i^{(0)}-1=z_i-z_{i+1}.
+```
+
+Since the diagonal mean gap is $1$, its centered walk satisfies
+
+```math
+S_b^{(0)}-S_a^{(0)}=z_a-z_b.
+```
+
+Thus the uniform realization is two-level: after choosing $z_0=1$,
+
+```math
+S_t^{(0)}-S_0^{(0)}=1-z_t.
+```
+
+It satisfies the simultaneous return equalities for the phase.  Any other
+realization with the same phase differs by
+
+```math
+a_t=p_t-1,
+\qquad
+g_i-g_i^{(0)}=a_{\rho(i)},
+```
+
+so $a$ is exactly the orbit-constant freedom.  If the realization satisfies
+the same simultaneous zero-return equalities, subtracting the reference
+system gives
+
+```math
+M_Za=0.
+```
+
+By the terminal-full return-rank theorem from RLL-21/RLL-22,
+
+```math
+\ker M_Z=\operatorname{span}\{(1,\ldots,1)\}.
+```
+
+Therefore $a_t=c$ for every $t$.  Since $\sum_t a_t=0$, $c=0$, hence
+
+```math
+\boxed{p_t=1\quad\text{for every }t.}
+```
+
+**Consequence.**  In the plateau-realizable terminal-full $N=2$ branch,
+pair-mass redistribution is not a genuine degree of freedom.  The phase
+determines the gap word uniquely:
+
+```math
+g_i=1+z_i-z_{i+1}.
+```
+
+The remaining $N=2$ problem is phase-only, but not support-polynomial
+positivity: RLL-33 shows $P_z(4/3)>0$ is false in this branch and replaces it
+with an exact affine weighted-phase closure.
+
+**Scope.**  The result assumes the fixed terminal-full $N=2$ simultaneous
+return-equality system.  Imprimitive inflated representatives may re-audit
+with a different optimized orbit length, so they should be handled by
+primitive-root descent.
+
+**Status:** Proved under the stated terminal-full $N=2$ return-equality
+hypotheses.
+
+---
+
+## RLL-33: Exact Weighted-Phase Closure For Terminal-Full $N=2$
+
+In the terminal-full $N=2$ branch, RLL-32 gives the unique realization
+
+```math
+g_i=1+z_i-z_{i+1},
+\qquad
+z_{i+m}=1-z_i.
+```
+
+The support-level target
+
+```math
+P_z(4/3)>0
+```
+
+is false even for primitive optimized terminal-full $N=2$ examples.  One
+witness is
+
+```math
+u=z=16,
+```
+
+with
+
+```math
+z=(1,0,0,1,0,1,1,0,\ 0,1,1,0,1,0,0,1),
+```
+
+and
+
+```math
+g=(2,1,0,2,0,1,2,1,\ 0,1,2,0,2,1,0,1).
+```
+
+For the plateau-optimized pair $q=15$, $r=7$, $\tau=8$, this record is
+primitive, binary-$E$, and terminal-full all-active, but
+
+```math
+G(4/3)<0,
+```
+
+while direct computation gives
+
+```math
+A_q-2A_r=1335329932>0.
+```
+
+Thus support-only repayment loses essential active-height information.
+
+The exact closure uses the conjugated affine phase coordinate
+
+```math
+X_i=\frac{F_i}{D},
+\qquad
+Y_i=\frac{X_i}{2^{z_i}}.
+```
+
+The adjacent-root recurrence
+
+```math
+2^{g_i+1}X_{i+1}=3X_i+1
+```
+
+becomes
+
+```math
+\boxed{4Y_{i+1}=3Y_i+2^{-z_i}.}
+```
+
+Equivalently,
+
+```math
+T_1(y)=\frac34y+\frac18,
+\qquad
+T_0(y)=\frac34y+\frac14.
+```
+
+Let
+
+```math
+c=\left(\frac34\right)^m.
+```
+
+Iterating across a half-turn and using $z_{i+m}=1-z_i$ gives
+
+```math
+\boxed{Y_{i+m}=\frac32-Y_i.}
+```
+
+So the half-turn is reflection around $3/4$.
+
+At a lower plateau site $z_i=1$, $X_i=2Y_i$.  At its upper antipode
+$z_{i+m}=0$,
+
+```math
+X_{i+m}=Y_{i+m}=\frac32-Y_i.
+```
+
+Let
+
+```math
+M=\max_{z_i=1}Y_i.
+```
+
+Choose $q$ with $z_q=1$ and $Y_q=M$, and set $r=q+m$.  Then $q,r$ are the
+plateau-optimized antipodal endpoints.
+
+Since both symbols occur, choose a cyclic boundary
+
+```math
+z_{j-1}=0,\qquad z_j=1.
+```
+
+Then
+
+```math
+Y_j=\frac34Y_{j-1}+\frac14,
+```
+
+and by half-turn reflection
+
+```math
+Y_{j-1+m}=\frac32-Y_{j-1}.
+```
+
+Both are phase-$1$ values bounded by $M$, so
+
+```math
+M\ge\frac34\left(\frac32-M\right)+\frac14,
+```
+
+hence
+
+```math
+\boxed{M\ge\frac{11}{14}.}
+```
+
+Finally, because $A_i=DX_i-B$,
+
+```math
+\begin{aligned}
+A_q-2A_r
+&=D(X_q-2X_r)+B\\
+&=D\left(2M-2\left(\frac32-M\right)\right)+B\\
+&=D(4M-3)+B.
+\end{aligned}
+```
+
+Therefore
+
+```math
+\boxed{A_q-2A_r\ge\frac D7+B>0.}
+```
+
+**Consequence.**  The terminal-full $N=2$ branch is closed by exact weighted
+phase dynamics.  RLL-16 / geometric support dominance must be treated as a
+sufficient criterion, not a universal primitive mixed theorem.
+
+**Status:** Proved for terminal-full $N=2$ after RLL-32.
+
+---
+
+## RLL-34: General Affine Conjugation From Gap Coboundaries
+
+Suppose a terminal-full normal form gives a cohomological gap decomposition
+
+```math
+g_i=b_i+h_i-h_{i+1},
+```
+
+where $h_i$ is a finite phase / column-height coordinate and $b_i$ is the
+baseline part.  Since the coboundary telescopes,
+
+```math
+\sum_i b_i=\sum_i g_i=z.
+```
+
+Starting from
+
+```math
+2^{g_i+1}X_{i+1}=3X_i+1,
+\qquad
+X_i=\frac{F_i}{D},
+```
+
+define
+
+```math
+Y_i=2^{-h_i}X_i.
+```
+
+Then the recurrence conjugates exactly to
+
+```math
+\boxed{
+Y_{i+1}
+=
+\frac{3}{2^{b_i+1}}Y_i
++
+\frac{2^{-h_i}}{2^{b_i+1}}.
+}
+```
+
+Thus each local state $(b,h)$ generates the affine map
+
+```math
+T_{b,h}(y)
+=
+\frac{3}{2^{b+1}}y
++
+\frac{2^{-h}}{2^{b+1}}.
+```
+
+For a segment of length $L$,
+
+```math
+Y_{i+L}=A[i,L]Y_i+C[i,L],
+```
+
+where
+
+```math
+A[i,L]
+=
+\frac{3^L}
+{2^{L+\sum_{t=0}^{L-1}b_{i+t}}}.
+```
+
+Over the full cycle,
+
+```math
+A[i,u]=\frac{3^u}{2^{u+z}}=\lambda^{-1},
+```
+
+so the cyclic fixed point is
+
+```math
+Y_i=\frac{C[i,u]}{1-\lambda^{-1}}.
+```
+
+For a $\tau$-orbit monodromy
+
+```math
+\mathcal M_s
+=
+\begin{pmatrix}
+a_s&c_s\\
+0&1
+\end{pmatrix},
+```
+
+the orbit fixed point is
+
+```math
+Y_s=\frac{c_s}{1-a_s}.
+```
+
+The exact local-ladder slack becomes
+
+```math
+\boxed{
+A_q-2A_r
+=
+D\left(
+2^{h_q}Y_q
+-
+2^{h_r+1}Y_r
+\right)
++B.
+}
+```
+
+**Consequence.**  Once a terminal-full branch is expressed in $(b,h)$
+coordinates, it becomes a finite affine monodromy problem.  RLL-33 is the
+$N=2$ special case where $b_i\equiv1$ and complementary two-state forcing
+collapses the monodromy to a half-turn reflection.
+
+**Next target.**  Extract the $(b,h)$ state word for the known terminal-full
+$N=4$ exceptional family and compute its exact monodromy.  This should test
+whether the RLL-33 reflection is the first case of a broader monodromy
+closure or a special involutive accident.
+
+**Status:** Exact conjugation proved conditional on a gap decomposition
+$g_i=b_i+h_i-h_{i+1}$.  Monodromy closure for $N>2$ is a theorem target.
+
+---
+
+## RLL-35: Conditional $N=4$ Half-Orbit Reflection Criterion
+
+In a constant-baseline $N=4$ affine system,
+
+```math
+g_i=b+h_i-h_{i+1},
+\qquad
+Y_{i+1}=aY_i+\beta_i,
+```
+
+where
+
+```math
+a=\frac3{2^{b+1}},
+\qquad
+\beta_i=\frac{2^{-h_i}}{2^{b+1}},
+```
+
+write one order-$4$ forcing orbit as
+
+```math
+\beta_0,\beta_1,\beta_2,\beta_3.
+```
+
+The two-step maps are
+
+```math
+Y_2=a^2Y_0+a\beta_0+\beta_1,
+```
+
+and
+
+```math
+Y_0=a^2Y_2+a\beta_2+\beta_3.
+```
+
+There is an exact half-orbit reflection if the opposite forcing pairs have a
+common sum:
+
+```math
+\beta_0+\beta_2=K,
+\qquad
+\beta_1+\beta_3=K.
+```
+
+Equivalently,
+
+```math
+2^{-h_0}+2^{-h_2}
+=
+2^{-h_1}+2^{-h_3}.
+```
+
+Under this condition,
+
+```math
+\boxed{
+Y_{j+2}=L-Y_j,
+\qquad
+L=\frac{K}{1-a}.
+}
+```
+
+If $C=2^{b+1}K$, then
+
+```math
+L=\frac{C}{2^{b+1}-3}.
+```
+
+The slack reduces to a one-variable bound:
+
+```math
+A_q-2A_r
+=
+D\left[
+\left(2^{h_q}+2^{h_r+1}\right)Y_q
+-
+2^{h_r+1}L
+\right]
++B,
+```
+
+when $r=q+2\tau$ is the opposite phase point.
+
+**Ordering correction.**  The affine recurrence advances in ordinary order
+$i\mapsto i+1$, not in $\tau$-orbit order.  Therefore the local endpoint
+test on
+
+```math
+i,\ i+\tau,\ i+2\tau,\ i+3\tau
+```
+
+is not the correct monodromy test.  The correct $\tau$-step block map is
+
+```math
+Y_{i+\tau}=AY_i+C_i,
+\qquad
+A=a^\tau,
+```
+
+where
+
+```math
+C_i=
+\sum_{t=0}^{\tau-1}a^{\tau-1-t}\beta_{i+t}.
+```
+
+For an order-$4$ $\tau$-orbit with starts $i_j=i+j\tau$, a single reflection
+center occurs when
+
+```math
+C_0+C_2=C_1+C_3.
+```
+
+If these sums are unequal, the system still has two parity-dependent centers:
+
+```math
+Y_0+Y_2=\frac{A(C_0+C_2)+(C_1+C_3)}{1-A^2},
+```
+
+and
+
+```math
+Y_1+Y_3=\frac{A(C_1+C_3)+(C_0+C_2)}{1-A^2}.
+```
+
+**Validation note.**  For the known $N=4$ exceptional word
+
+```math
+g=(0,2,1,2,2,1,2,2,1,2,0,3),
+```
+
+with $u=12$, $z=18$, $\tau=9$, the direct cyclic extraction
+
+```math
+b=\frac zu=\frac32,
+\qquad
+g_i=b+h_i-h_{i+1}
+```
+
+gives
+
+```math
+h=(0,3/2,1,3/2,1,1/2,1,1/2,0,1/2,0,3/2).
+```
+
+With
+
+```math
+a=\frac{3\sqrt2}{8},
+\qquad
+A=a^9=\frac{19683\sqrt2}{8388608},
+```
+
+the correct nine-step block translations give two exact centers.  For
+residues $s=0,2$,
+
+```math
+Y_0+Y_2=\frac{21}{46},
+\qquad
+Y_1+Y_3=\frac{33\sqrt2}{92},
+```
+
+and for residue $s=1$ these two centers are swapped.
+
+**Consequence.**  The known $N=4$ exceptional family is structured by
+unequal-pair affine monodromy, not by the single-center reflection subcase.
+The next proof target is to use these two centers and a boundary-transition
+lower bound to recover the known positive slack.
+
+**Status:** Conditional single-center criterion proved; corrected block test
+on the known $N=4$ word gives exact two-center monodromy.
+
+---
+
 ## Falsified Or Superseded Routes
 
 ### RLL-F1: Pointwise Local Block Positivity
@@ -2084,7 +2660,8 @@ RLL-10/RLL-13/RLL-14:
   mixed zero-return case gets exact block, transport, and barrier coordinates
 
 RLL-15/RLL-16:
-  primitive/aperiodic mixed case reduces to G(theta)>0
+  geometric support dominance G(theta)>0 is a sufficient repayment criterion,
+  but not a universal primitive mixed theorem
 
 RLL-17/RLL-18:
   corridor-defect and binary-E endpoint forms describe active support
@@ -2103,19 +2680,40 @@ RLL-28/RLL-31:
   columns; odd N>2 closes by signed-displacement stabilizer descent; even
   N>=6 reduces to a binary antipodal-step word; N=4 is the isolated
   exceptional family seen in exact census
+
+RLL-32/RLL-33:
+  terminal-full N=2 pair-mass rigidity and exact weighted-phase reflection
+  close the N=2 branch directly, even when support dominance is false
+
+RLL-34:
+  any branch with a gap coboundary decomposition g=b+h-Th converts exactly
+  to a finite affine monodromy problem; N=4 is the next test case
+
+RLL-35:
+  constant-baseline N=4 has an exact half-orbit reflection iff opposite
+  block-translation pairs have equal sums; the known N=4 word realizes the
+  unequal-pair two-center monodromy
 ```
 
-The main open theorem is still RLL-16:
+The support-dominance route RLL-16 must now be treated as sufficient rather
+than universal:
 
 ```math
 G(\theta)>0
 ```
 
-for primitive / aperiodic nonbalanced mixed necklaces.  The terminal-full
-all-active branch now has its residue-coverage / return-rank debt closed; its
-remaining role cannot be pure stabilizer forcing.  Constant-baseline
-aperiodic terminal-full examples with trivial stabilizer are now isolated to
-the $N=4$ exceptional geometry in the current exact panels and are directly
-repaid by positive geometric slack.  The unresolved constant-baseline
-long-orbit branch is the even $N\ge6$ binary antipodal-step target from
-RLL-31, while the nonconstant fractional narrow-strip cases remain separate.
+can fail in primitive terminal-full $N=2$ while $A_q-2A_r>0$ remains true by
+RLL-33.  The terminal-full all-active branch now has its residue-coverage /
+return-rank debt closed, and its $N=2$ subbranch is closed by exact
+weighted-phase dynamics.  Its remaining role cannot be pure stabilizer
+forcing.  Constant-baseline aperiodic terminal-full examples with trivial
+stabilizer are now isolated to the $N=4$ exceptional geometry in the current
+exact panels and are directly repaid by positive geometric slack.  The
+unresolved constant-baseline long-orbit branch is the even $N\ge6$ binary
+antipodal-step target from RLL-31, while the nonconstant fractional
+narrow-strip cases remain separate.  RLL-34/RLL-35 supply the current
+organizing coordinate system for attacking these remaining terminal-full
+monodromy problems; the known $N=4$ family now gives an exact two-center
+affine monodromy model.  The working terminal-full program is now:
+cohomological gap decomposition, affine conjugation, $\tau$-block monodromy,
+finite reflection-center system, and linear extremal inequalities.

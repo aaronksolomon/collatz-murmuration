@@ -365,3 +365,2304 @@ Initial read:
 Next useful refinement: add normalized transport saturation columns, for
 example $\beta_{\sum}/T_Z$ and $\beta_{\min}/T_Z$, and compare them against
 $\sigma_G$ across the near-extremizers.
+
+## Entry 3: Scale-Stratified Rigidity Hypothesis, With Caveats
+
+The large-scale rigidity framing is useful, but it should be treated as a
+testable organizing hypothesis rather than an established theorem.
+
+Current evidence supports the following limited reading:
+
+1. The $(u,z)=(8,8)$ record
+   $g=[0,1,2,0,2,1,0,2]$ remains the cleanest finite-scale boundary model:
+   primitive, terminal-full, binary-$E$, full contact rank, nontrivial winding,
+   and the smallest normalized weighted margin in the exact $\max(u+z)=18$
+   panel.
+2. Terminal-full census data supports branch-level scarcity at larger orbit
+   order.  The high-order sampled terminal-full panel with $9\le N\le24$
+   found pre-plateau survivors but no full plateau survivors; the exact $N=4$
+   panel found only a tiny exceptional survivor set.
+3. The global weighted-gluing data does not yet justify a broad monotone
+   large-scale theorem.  In the exact $\max(u+z)=18$ panel, near-extremizers
+   occur at several small scales and orbit orders, including $N=7,8,9$ and
+   $m=1$ binary-$E$ cases.  Thus any claim that margins simply increase with
+   scale, or that high scale is automatically simple, remains unproved and
+   must be measured directly.
+
+Overstrong interpretations to avoid:
+
+- Do not treat $(8,8)$ as the last possible obstruction.  It is the current
+  best boundary witness, not a classified endpoint.
+- Do not assume a uniform threshold
+  $n\ge n_0\Rightarrow G(\theta)\ge cD_0$ without a scale-stratified panel.
+- Do not use a single aggregate census to infer asymptotic rigidity.  The
+  fixed-row cascade work has already shown that simple bounded-constant
+  explanations can fail; large-scale claims need row-by-row normalization.
+
+The useful theorem-facing hypothesis is instead:
+
+```math
+\text{primitive near-saturation}
+\Longrightarrow
+\text{either finite low-scale gluing type or measurable large-scale cost.}
+```
+
+Here the scale should be recorded in the repo's row language as
+$n=u+z$, with $(u,z)$ retained in every table.
+
+Next diagnostic panel:
+
+For each accepted mixed record, add support-polynomial moments for
+
+```math
+P_g(X)
+=
+\sum_{\Delta_t\ge2}X^t
+-
+2\sum_{\Delta_t=0,\ 0<t<u}X^t.
+```
+
+At minimum record:
+
+```math
+M_0=P_g(1),\qquad
+M_1=\left.\frac{d}{dx}P_g(e^x)\right|_{x=0}
+=
+\sum_{\Delta_t\ge2}t
+-
+2\sum_{\Delta_t=0,\ 0<t<u}t,
+```
+
+plus a capped cancellation order $\operatorname{ord}_{X=1}P_g$.
+
+The scale-stratified summary should group by $n=u+z$ and report:
+
+- minimum $\sigma_G$;
+- minimum $G(\theta)$;
+- minimum exact margin $\sigma_A$;
+- minimizing $(u,z)$, $g$, branch label, $m$, $N$, contact defect, stabilizer;
+- $M_0$, $M_1$, first nonzero moment, and capped cancellation order;
+- normalized transport saturation such as $\beta_{\sum}/T_Z$ and
+  $\beta_{\min}/T_Z$;
+- active/debt positional separation in both ordinary and $\theta$-weighted
+  coordinates.
+
+The immediate purpose is not to prove large-scale rigidity, but to decide
+which statement is even plausible:
+
+1. finite low-scale exception plus uniform large-scale lower bound;
+2. bounded-orbit-order near-extremizers;
+3. persistent high-scale near-extremizers with a different structural
+   invariant;
+4. no clean asymptotic split, requiring a fully uniform proof.
+
+This entry turns the large-scale proposal into a concrete measurement program
+and keeps it aligned with the existing data.
+
+## Entry 4: First Scale-Stratified Moment Panel Through $\max(u+z)=20$
+
+Updated `tools/probe_weighted_gluing_signatures.py` to stream the scale and
+moment diagnostics proposed in Entry 3:
+
+- support moments $M_0,\ldots,M_6$ for
+  $P_g(X)=\sum_{\Delta_t\ge2}X^t-2\sum_{\Delta_t=0,\ 0<t<u}X^t$;
+- capped cancellation order at $X=1$;
+- normalized transport saturation $\beta_{\sum}/T_Z$ and
+  $\beta_{\min}/T_Z$;
+- ordinary and $\theta$-weighted active/debt centroid gaps;
+- a scale-stratified summary grouped by $n=u+z$.
+
+Verification:
+
+```text
+uv run ruff check tools/probe_weighted_gluing_signatures.py tests/test_probe_weighted_gluing_signatures.py
+uv run pytest tests/test_probe_weighted_gluing_signatures.py -v
+```
+
+Detached run:
+
+```text
+screen -dmS rll_weighted_gluing_scale20_20260712 /bin/zsh -c \
+  './working_data/run_weighted_gluing_signatures_scale_max20_20260712.zsh > working_data/weighted_gluing_signatures_scale_max20_20260712.log 2>&1'
+```
+
+Outputs:
+
+```text
+working_data/weighted_gluing_signatures_scale_max20_20260712.csv
+working_data/weighted_gluing_signatures_scale_max20_20260712.md
+working_data/weighted_gluing_signatures_scale_max20_20260712.log
+```
+
+Panel summary:
+
+```text
+scanned candidates: 37510
+accepted mixed records: 2070
+nonpositive G(theta): 0
+```
+
+Branch counts:
+
+```text
+constant_orbit_constants: 1293
+mixed_general: 545
+binary_E: 120
+binary_E+constant_orbit_constants: 101
+terminal_full+binary_E: 11
+```
+
+Cancellation-order counts through cap $6$:
+
+```text
+order 0: 1974
+order 1: 96
+order >=2: 0
+```
+
+The best record remains the $(8,8)$ boundary model:
+
+```text
+(u,z)=(8,8)
+g=[0,1,2,0,2,1,0,2]
+branch=terminal_full+binary_E
+sigma_G=0.052602799650043837
+G(theta)=0.87974394147233781
+M0=-2
+M1=-2
+```
+
+But the max-$20$ extension changes the scale read.  New $(10,10)$ records are
+now the next closest cases:
+
+```text
+(u,z)=(10,10)
+g=[0,1,2,0,2,0,2,1,0,2]
+branch=binary_E
+m=2
+N=5
+sigma_G=0.12209109543618514
+G(theta)=3.2923842910125529
+M0=-2
+M1=-4
+```
+
+Scale minima:
+
+```text
+n=8:  sigma_G=0.55555555555555558, row=(4,4),  branch=terminal_full+binary_E
+n=10: sigma_G=1.0740740740740737,  row=(5,5),  branch=binary_E+constant_orbit_constants
+n=12: sigma_G=0.5555555555555558,  row=(6,6),  branch=binary_E
+n=14: sigma_G=0.29181929181929195, row=(7,7),  branch=binary_E+constant_orbit_constants
+n=15: sigma_G=1.8263386609835923,  row=(9,6),  branch=binary_E+constant_orbit_constants
+n=16: sigma_G=0.052602799650043837,row=(8,8),  branch=terminal_full+binary_E
+n=18: sigma_G=0.29181929181929195, row=(9,9),  branch=binary_E+constant_orbit_constants
+n=20: sigma_G=0.12209109543618514, row=(10,10), branch=binary_E
+```
+
+Interpretation:
+
+1. The obstruction set $G(\theta)\le0$ remains empty.
+2. The simple monotone large-scale-margin story is already suspect: the
+   $(10,10)$ band introduces a new near-extremal family with smaller
+   normalized margin than the previous $(7,7)$ and $(9,9)$ near-extremizers.
+3. Moment cancellation is shallow in this panel.  No record has cancellation
+   order above $1$, so high-order moment cancellation is not yet the observed
+   source of difficulty.
+4. The best records may have $M_0<0$ and $M_1<0$ while still satisfying
+   $G(\theta)>0$.  This reinforces that the actual row weight
+   $\theta=\lambda^{1/u}$, not the expansion at $1$ alone, is essential.
+
+Next scale probe: extend the same streamed diagnostic to a larger sampled or
+exact panel and watch whether the $(2k,2k)$ binary-$E$ near-extremizers form a
+continuing family or break into finitely many low-scale models.
+
+## Entry 5: Exact Scale-Stratified Extension Through $\max(u+z)=22$
+
+Ran the same streamed diagnostic one notch further.
+
+Detached run:
+
+```text
+screen -dmS rll_weighted_gluing_scale22_20260712 /bin/zsh -c \
+  './working_data/run_weighted_gluing_signatures_scale_max22_20260712.zsh > working_data/weighted_gluing_signatures_scale_max22_20260712.log 2>&1'
+```
+
+Outputs:
+
+```text
+working_data/weighted_gluing_signatures_scale_max22_20260712.csv
+working_data/weighted_gluing_signatures_scale_max22_20260712.md
+working_data/weighted_gluing_signatures_scale_max22_20260712.log
+```
+
+Panel summary:
+
+```text
+scanned candidates: 182875
+accepted mixed records: 6852
+nonpositive G(theta): 0
+```
+
+Branch counts:
+
+```text
+constant_orbit_constants: 5753
+mixed_general: 671
+binary_E+constant_orbit_constants: 295
+binary_E: 122
+terminal_full+binary_E: 11
+```
+
+Cancellation-order counts through cap $6$:
+
+```text
+order 0: 6700
+order 1: 152
+order >=2: 0
+```
+
+The global best remains the $(8,8)$ terminal-full boundary model.  The next
+bands now include $(10,10)$ and $(11,11)$:
+
+```text
+rank 1: (8,8),   sigma_G=0.052602799650043837, terminal_full+binary_E
+rank 2: (10,10), sigma_G=0.12209109543618514,  binary_E
+rank 4: (11,11), sigma_G=0.16054741665159483,  binary_E+constant_orbit_constants
+```
+
+Scale minima newly added by the extension:
+
+```text
+n=21: sigma_G=0.77488393115766385, row=(12,9),  branch=constant_orbit_constants
+n=22: sigma_G=0.16054741665159483, row=(11,11), branch=binary_E+constant_orbit_constants
+```
+
+Interpretation:
+
+1. The positivity target remains intact on a materially larger exact panel.
+2. The scale-rigidity hypothesis should not be phrased as immediate monotone
+   margin growth.  The diagonal families $(10,10)$ and $(11,11)$ produce new
+   near-extremizers at larger scale.
+3. The newest near-extremizers still have shallow moment behavior:
+   $(10,10)$ and $(11,11)$ examples have $M_0<0$ and $M_1<0$, with
+   cancellation order $0$, yet $G(\theta)>0$.
+4. The emerging question is now sharper: determine whether the diagonal
+   binary-$E$ / constant-orbit near-extremizers continue indefinitely and, if
+   so, prove their positive $\theta$-weighted margin directly.
+
+This weakens the broad "large scale simplifies" slogan, but strengthens the
+more concrete program: classify the diagonal near-extremizer bands and explain
+why the actual row weight $\theta$ rescues cases with negative count and first
+moment data.
+
+## Entry 6: Diagonal Binary-$E$ Template Program
+
+The max-$20$ and max-$22$ scale panels shift the next target from vague
+large-scale simplification to a focused diagonal classification problem.
+
+On diagonal rows $(u,z)=(k,k)$,
+
+```math
+\lambda=\frac{2^{1+z/u}}{3}=\frac43,
+\qquad
+\theta_k=\left(\frac43\right)^{1/k}.
+```
+
+Thus all diagonal records share the same global multiplier $\lambda=4/3$;
+only the root $\theta_k$ changes.  This makes the diagonal binary-$E$
+near-extremizers a cleaner laboratory for the support polynomial
+
+```math
+P_g(X)
+=
+\sum_{\Delta_t\ge2}X^t
+-
+2\sum_{\Delta_t=0,\ 0<t<u}X^t,
+\qquad
+G_k=P_g(\theta_k).
+```
+
+Current near-extremal diagonal witnesses include:
+
+```text
+(8,8):   terminal_full+binary_E, sigma_G=0.052602799650043837
+(10,10): binary_E,               sigma_G=0.12209109543618514
+(11,11): binary_E+constant_orbit_constants, sigma_G=0.16054741665159483
+```
+
+The key question is whether these are isolated low-scale records or members of
+a small number of explicit templates $g^{(k)}$ with closed formulas for:
+
+- $g^{(k)}$;
+- $\Delta$, $E$, zero support $Z_k^\circ$, and active support $P_k$;
+- orbit data $m,N,H$;
+- the support polynomial $P_k(X)$;
+- the sign of $P_k((4/3)^{1/k})$.
+
+Important caution: for the basic support polynomial on a row of length $k$,
+all exponents already lie in $1,\ldots,k-1$, so reduction modulo
+$3X^k-4$ is initially trivial.  That reduction may become useful only after a
+wrapped block rewrite or a comparison that introduces exponents outside the
+fundamental range.
+
+Next probe:
+
+Create a diagonal-only canonicalization panel.  For each row $(k,k)$, retain
+the lowest inequivalent binary-$E$ records by $\sigma_G$, canonicalizing by
+rotation and reversal.  Record:
+
+- canonical $g$, $\Delta$, $E$, zero and active support;
+- support coefficients and polynomial;
+- branch and orbit data;
+- $\sigma_G(k)$, $k\sigma_G(k)$, and $k^2\sigma_G(k)$;
+- ordinary and $\theta$-weighted active/debt centroid gaps;
+- simple forward debt-to-active displacement statistics.
+
+The first interpretation target is template discovery, not proof: look for a
+stable finite list of support patterns, recurrences in $k$, or congruence
+classes that explain why records with $M_0<0$ and $M_1<0$ remain positive at
+the actual diagonal weight $\theta_k$.
+
+## Entry 7: First Diagonal Binary-$E$ Canonicalization Panel
+
+Implemented the diagonal-only probe:
+
+```text
+tools/probe_diagonal_binary_e_extremizers.py
+```
+
+The tool enumerates exact diagonal rows $(u,z)=(k,k)$, filters to mixed
+binary-$E$ records, canonicalizes by rotation and reversal, and retains the
+lowest records by $\sigma_G$ for each $k$.  It streams:
+
+- canonical $g$;
+- $\Delta$, $E$, zero and active support;
+- support coefficients and polynomial;
+- branch and orbit data;
+- $\sigma_G$, $k\sigma_G$, and $k^2\sigma_G$;
+- centroid and forward displacement statistics.
+
+Verification:
+
+```text
+uv run ruff check tools/probe_diagonal_binary_e_extremizers.py tests/test_probe_diagonal_binary_e_extremizers.py
+uv run pytest tests/test_probe_diagonal_binary_e_extremizers.py -v
+```
+
+Detached run:
+
+```text
+screen -dmS rll_diag_binary_e_k12_20260712 /bin/zsh -c \
+  './working_data/run_diagonal_binary_e_extremizers_k4_12_20260712.zsh > working_data/diagonal_binary_e_extremizers_k4_12_20260712.log 2>&1'
+```
+
+Outputs:
+
+```text
+working_data/diagonal_binary_e_extremizers_k4_12_20260712.csv
+working_data/diagonal_binary_e_extremizers_k4_12_20260712.md
+working_data/diagonal_binary_e_extremizers_k4_12_20260712.log
+```
+
+Panel summary:
+
+```text
+scanned necklaces: 157905
+retained records: 109
+```
+
+Best-by-$k$ margins:
+
+```text
+k=4:  sigma_G=0.55555555555555558, branch=terminal_full+binary_E
+k=5:  sigma_G=1.0740740740740737,  branch=binary_E+constant_orbit_constants
+k=6:  sigma_G=0.5555555555555558,  branch=binary_E
+k=7:  sigma_G=0.29181929181929195, branch=binary_E+constant_orbit_constants
+k=8:  sigma_G=0.052602799650043837,branch=terminal_full+binary_E
+k=9:  sigma_G=0.29181929181929195, branch=binary_E+constant_orbit_constants
+k=10: sigma_G=0.12209109543618514, branch=binary_E
+k=11: sigma_G=0.16054741665159483, branch=binary_E+constant_orbit_constants
+k=12: sigma_G=0.013710280317486072, branch=terminal_full+binary_E
+```
+
+The $k=12$ record is now the strongest known diagonal near-extremizer:
+
+```text
+g=[0,1,2,0,2,0,2,1,0,2,0,2]
+branch=terminal_full+binary_E
+m=6
+N=2
+M0=-4
+M1=-15
+G(theta)=0.82157755987964265
+sigma_G=0.013710280317486072
+k*sigma_G=0.16452336380983287
+k^2*sigma_G=1.9742803657179944
+```
+
+Its support polynomial is:
+
+```math
+P_{12}(X)
+=
+X-2X^2+X^3-2X^4-2X^5+X^6-2X^7+X^8-2X^9+X^{10}+X^{11}.
+```
+
+Interpretation:
+
+1. The $(8,8)$ record is not the boundary minimum once diagonal rows are
+   isolated; it is an early member or cousin of a sharper diagonal structure.
+2. Terminal-full $N=2$ records reappear at $k=12$ with much smaller normalized
+   margin, so the involutive branch remains central.
+3. The margin scaling is not monotone.  The values of $k^2\sigma_G$ drop from
+   about $3.37$ at $k=8$ to about $1.97$ at $k=12$.
+4. Negative count and first moment data become stronger at $k=12$
+   ($M_0=-4$, $M_1=-15$), so positivity is definitely a finite-row-weight
+   phenomenon, not a near-$X=1$ moment phenomenon.
+
+Next immediate probe: run exact $k=13$ and, if feasible, continue by single
+rows to determine whether the sharp terminal-full pattern is even-$k$,
+period-$4$, or part of a broader family.
+
+## Entry 8: Exact Diagonal Continuation at $k=13$
+
+Ran the next diagonal row separately.
+
+Detached run:
+
+```text
+screen -dmS rll_diag_binary_e_k13_20260712 /bin/zsh -c \
+  './working_data/run_diagonal_binary_e_extremizers_k13_20260712.zsh > working_data/diagonal_binary_e_extremizers_k13_20260712.log 2>&1'
+```
+
+Outputs:
+
+```text
+working_data/diagonal_binary_e_extremizers_k13_20260712.csv
+working_data/diagonal_binary_e_extremizers_k13_20260712.md
+working_data/diagonal_binary_e_extremizers_k13_20260712.log
+```
+
+Panel summary:
+
+```text
+scanned necklaces: 400023
+retained records: 20
+branch counts: binary_E+constant_orbit_constants: 20
+```
+
+Best $k=13$ record:
+
+```text
+g=[0,1,2,0,2,0,1,2,0,2,1,0,2]
+branch=binary_E+constant_orbit_constants
+m=1
+N=13
+M0=-4
+M1=-13
+G(theta)=6.4598629010558142
+sigma_G=0.089450506066207705
+k*sigma_G=1.1628565788607002
+k^2*sigma_G=15.117135525189102
+```
+
+Support data:
+
+```text
+active set: [1,4,6,9,11,12]
+zero set:   [2,3,5,8,10]
+```
+
+```math
+P_{13}(X)
+=
+X-2X^2-2X^3+X^4-2X^5+X^6-2X^8+X^9-2X^{10}+X^{11}+X^{12}.
+```
+
+Interpretation:
+
+1. The $k=13$ best margin is positive and small, but not as extreme as the
+   $k=12$ terminal-full record.
+2. The sharp $k=12$ case does not simply continue to $k=13$ with the same
+   terminal-full $N=2$ structure.  At $k=13$, the retained top records are
+   all $m=1$, $N=13$ constant-orbit binary-$E$ cases.
+3. The support pattern still has the same qualitative shape: negative
+   low-order moment data ($M_0=-4$, $M_1=-13$) and repayment concentrated by
+   the actual diagonal weight $\theta_{13}$.
+4. The current evidence suggests at least two diagonal near-extremizer
+   branches:
+   an even/involutive terminal-full branch, visible at $k=8,12$, and an
+   odd or coprime constant-orbit branch, visible at $k=11,13$.
+
+Next useful continuation: exact $k=14$ may be large, so either run it as a
+detached long job or first add a diagonal sampler biased toward the tail
+patterns now visible in $k=12$ and $k=13$.
+
+## Entry 9: Direct Test of the Proposed Terminal-Full Family
+
+Tested the proposed family
+
+```math
+g^{(4\ell)}
+=
+\bigl(
+0,1,2,0,(2,0)^{\ell-2}
+\mid
+2,1,0,2,(0,2)^{\ell-2}
+\bigr),
+\qquad
+\ell\ge2.
+```
+
+Implemented:
+
+```text
+tools/probe_diagonal_terminal_family.py
+```
+
+Verification:
+
+```text
+uv run ruff check tools/probe_diagonal_terminal_family.py tests/test_probe_diagonal_terminal_family.py
+uv run pytest tests/test_probe_diagonal_terminal_family.py -v
+```
+
+Detached run:
+
+```text
+screen -dmS rll_diag_terminal_family_20260712 /bin/zsh -c \
+  './working_data/run_diagonal_terminal_family_ell2_80_20260712.zsh > working_data/diagonal_terminal_family_ell2_80_20260712.log 2>&1'
+```
+
+Outputs:
+
+```text
+working_data/diagonal_terminal_family_ell2_80_20260712.csv
+working_data/diagonal_terminal_family_ell2_80_20260712.md
+working_data/diagonal_terminal_family_ell2_80_20260712.log
+```
+
+Result:
+
+```text
+ell tested: 2..80
+accepted rows: 79/79
+structural failures: 0
+```
+
+Every tested member is:
+
+```text
+primitive
+terminal_full+binary_E
+N=2
+m=2ell
+H=1
+G(theta)>0
+```
+
+This confirms the structural family.  It is not an isolated $k=8,12$
+coincidence.
+
+Important notation correction:
+
+On the diagonal $(u,z)=(k,k)$, the repo's weights are
+
+```math
+\lambda=\frac{2^{u+z}}{3^u}=\left(\frac43\right)^k,
+\qquad
+\theta=\lambda^{1/u}=\frac43.
+```
+
+Thus the support polynomial is evaluated at the fixed value $X=4/3$, not at
+$(4/3)^{1/k}$.  The earlier diagonal wording that treated
+$\theta_k=(4/3)^{1/k}$ was using a different convention for $\lambda$ and
+should not be used in this ledger.
+
+Observed scaling:
+
+```text
+ell=2,  k=8:   G=0.87974394147233781, sigma_G=0.052602799650043837
+ell=3,  k=12:  G=0.82157755987964265, sigma_G=0.013710280317486072
+ell=4,  k=16:  G=3.9152922240000692,  sigma_G=0.020153636874085036
+ell=10, k=40:  G=10352.782201933791, sigma_G=0.053929126887198031
+ell=20, k=80:  G=1059309443.0693626, sigma_G=0.055550341210542371
+ell=80, k=320: G=1.0241390785538561e39, sigma_G=0.055555555555556163
+```
+
+The smallest relative margin in this tested family occurs at $\ell=3$,
+$k=12$:
+
+```text
+sigma_G=0.013710280317486072.
+```
+
+After that dip, $\sigma_G$ rises toward $1/18\approx0.05555555555555555$.
+So this family is not an extremizing sequence with $\sigma_G\to0$.  It is a
+genuine infinite terminal-full family with a finite low-scale relative-margin
+minimum.
+
+Moment pattern:
+
+```math
+M_0=-(2\ell-2),
+```
+
+matching the data
+
+```text
+ell=2: M0=-2
+ell=3: M0=-4
+ell=80: M0=-158.
+```
+
+The first moment is also increasingly negative, yet the fixed diagonal weight
+$\theta=4/3$ makes the right-tail active support dominate.
+
+Updated interpretation:
+
+1. The finite-core plus alternating-tail structure is real.
+2. The dangerous case inside this family appears to be the low-scale member
+   $k=12$, not the large-scale limit.
+3. A symbolic proof should now target a closed form for
+   $P_{4\ell}(4/3)$ and a proof that its relative margin is minimized at
+   $\ell=3$ or at least bounded below by the observed positive value.
+4. This family remains an important comparison model, but it does not rule out
+   a uniform relative lower bound by itself.
+
+## Entry 10: Exact Formula for the $N=2$ Terminal-Full Diagonal Family
+
+The confirmed terminal-full family from Entry 9 now has an exact closed form.
+For $\ell\ge2$, set $u=z=4\ell$ and
+
+```math
+g^{(\ell)}
+=
+\bigl(
+0,1,2,0,(2,0)^{\ell-2}
+\mid
+2,1,0,2,(0,2)^{\ell-2}
+\bigr).
+```
+
+The optimized antipodal pair is
+
+```math
+q=2\ell+3,\qquad r=3,\qquad \tau=r-q\equiv2\ell\pmod{4\ell}.
+```
+
+Thus $\tau=u/2$, $m=2\ell$, $N=2$, and $H=1$.  For this pair,
+$\Delta_t\in\{0,2\}$.
+
+Define
+
+```math
+A_\ell=\{t:1\le t<4\ell,\ \Delta_t=2\},
+\qquad
+Z_\ell^\circ=\{t:1\le t<4\ell,\ \Delta_t=0\}.
+```
+
+Direct integration of the antipodal gap difference gives
+
+```math
+A_\ell
+=
+\{2j+1:0\le j\le\ell-2\}
+\cup
+\{2\ell+2j:0\le j\le\ell-1\}
+\cup
+\{4\ell-1\},
+```
+
+and
+
+```math
+Z_\ell^\circ
+=
+\{2j:1\le j\le\ell-1\}
+\cup
+\{2\ell-1\}
+\cup
+\{2\ell+2j+1:0\le j\le\ell-2\}.
+```
+
+For
+
+```math
+P_\ell(X)
+=
+\sum_{t\in A_\ell}X^t
+-
+2\sum_{t\in Z_\ell^\circ}X^t,
+\qquad
+S_j(Q)=1+Q+\cdots+Q^{j-1},
+```
+
+the exact support polynomial is
+
+```math
+\begin{aligned}
+P_\ell(X)
+={}&
+X S_{\ell-1}(X^2)
++X^{2\ell}S_\ell(X^2)
++X^{4\ell-1} \\
+&-2X^2S_{\ell-1}(X^2)
+-2X^{2\ell-1}
+-2X^{2\ell+1}S_{\ell-1}(X^2).
+\end{aligned}
+```
+
+On diagonal rows, the repo notation gives
+
+```math
+\lambda=\left(\frac43\right)^{4\ell},
+\qquad
+\theta=\lambda^{1/u}=\frac43.
+```
+
+Set
+
+```math
+a_\ell=\theta^{2\ell}=\left(\frac{16}{9}\right)^\ell.
+```
+
+Substitution and simplification give the closed formula
+
+```math
+G_\ell
+=P_\ell\!\left(\frac43\right)
+=
+\frac{3a_\ell^2-27a_\ell+80}{28}.
+```
+
+The numerator $3a^2-27a+80$ has discriminant
+
+```math
+(-27)^2-4\cdot3\cdot80=-231<0,
+```
+
+and positive leading coefficient.  Therefore $G_\ell>0$ for every
+$\ell\ge2$.  This closes the infinite family positivity proof.
+
+The debt normalization is
+
+```math
+D_\ell
+=
+2\sum_{t\in Z_\ell^\circ}\left(\frac43\right)^t
+=
+\frac{27a_\ell^2+9a_\ell-64}{14}.
+```
+
+Thus
+
+```math
+\sigma_\ell
+=
+\frac{G_\ell}{D_\ell}
+=
+\frac{3a_\ell^2-27a_\ell+80}
+{2(27a_\ell^2+9a_\ell-64)}.
+```
+
+As a continuous function of $a$,
+
+```math
+\frac{d}{da}
+\left[
+\frac{3a^2-27a+80}
+{2(27a^2+9a-64)}
+\right]
+=
+\frac{42(a-6)(9a-2)}
+{(27a^2+9a-64)^2}.
+```
+
+Since $a_2<6$, $a_3<6$, and $a_4>6$, the discrete minimum over
+$\ell\ge2$ occurs at $\ell=3$ or $\ell=4$.  Exact comparison gives
+
+```math
+\sigma_3=\frac{36385}{2653848},
+\qquad
+\sigma_4=\frac{14045041}{696898584},
+\qquad
+\sigma_4-\sigma_3>0.
+```
+
+Therefore $\sigma_\ell$ is minimized uniquely at $\ell=3$, i.e. at the
+$k=12$ word, and
+
+```math
+\lim_{\ell\to\infty}\sigma_\ell=\frac1{18}.
+```
+
+Structural consequence:
+
+This family is a finite phase-switch core embedded in a rigid period-$2$
+bulk.  If $z_t=\mathbf 1_{\Delta_t=0}$, then in terminal-full $N=2$
+geometry
+
+```math
+\Delta_t=2(1-z_t),
+\qquad
+g_t-g_{t+\tau}=2(z_t-z_{t+1}).
+```
+
+Thus the antipodal gap difference is exactly supported on the domain walls of
+the binary return word $z$.  The confirmed family has a bounded interface and
+closure defect, while the alternating bulk grows.
+
+Updated proof direction:
+
+- Treat the $N=2$ family as the first complete finite-defect bulk model.
+- Use the return word/domain-wall variable rather than the gap word alone for
+  terminal-full classification.
+- Replace the naive "large-scale simplicity" slogan with:
+
+```math
+\text{persistent near-extremizer}
+=
+\text{rigid periodic bulk}
++
+\text{finite defect}.
+```
+
+The bulk has a positive limiting relative margin, and the finite defect
+creates only finitely many dangerous boundary lengths.  In this family the
+unique dangerous length is $\ell=3$.
+
+## Entry 11: Terminal-Full $N=2$ Phase/Mass Normal Form
+
+The exact family formula motivates a broader coordinate system for the full
+terminal-full $N=2$ branch.
+
+Let
+
+```math
+u=2m,\qquad \tau=m,\qquad H=1,
+```
+
+and assume terminal-full geometry:
+
+```math
+\Delta_t\in\{0,2\}.
+```
+
+Define the binary return phase
+
+```math
+z_t=\mathbf 1_{\{\Delta_t=0\}},
+\qquad
+t\in\mathbb Z/u\mathbb Z.
+```
+
+Then
+
+```math
+\Delta_t=2(1-z_t).
+```
+
+The $N=2$ half-turn identity gives
+
+```math
+\Delta_{t+m}=2-\Delta_t,
+\qquad\text{hence}\qquad
+z_{t+m}=1-z_t.
+```
+
+Thus $z$ is antiperiodic under the half-turn and has exactly $m$ zeros and
+$m$ ones.
+
+The adjacent defect recurrence yields the exact reconstruction identity
+
+```math
+g_t-g_{t+m}=2(z_t-z_{t+1}).
+```
+
+Define the antipodal pair-mass profile
+
+```math
+p_t=\frac{g_t+g_{t+m}}2,
+\qquad 0\le t<m.
+```
+
+Since $g_t-g_{t+m}\in\{-2,0,2\}$, $p_t$ is a nonnegative integer and
+
+```math
+g_t=p_t+z_t-z_{t+1},
+\qquad
+g_{t+m}=p_t-z_t+z_{t+1}.
+```
+
+Conversely, an antiperiodic binary word $z$ and an integral pair-mass profile
+$p$ satisfying the nonnegativity constraints reconstruct an $N=2$
+terminal-full gap word.  The constraints are:
+
+```math
+p_t\ge1\quad\text{if }z_t\ne z_{t+1},
+\qquad
+p_t\ge0\quad\text{if }z_t=z_{t+1}.
+```
+
+On the diagonal row $u=z=2m$,
+
+```math
+\sum_{t=0}^{m-1}p_t=m.
+```
+
+Equivalently, with $a_t=p_t-1$,
+
+```math
+\sum_{t=0}^{m-1}a_t=0.
+```
+
+Negative $a_t$ can occur only at phase defects $z_t=z_{t+1}$, since phase
+changes require $p_t\ge1$.
+
+This gives the exact branch split:
+
+```math
+\text{terminal-full }N=2
+=
+\text{antiperiodic binary phase }z
++
+\text{zero-sum pair-mass defect }a.
+```
+
+The weighted support polynomial depends only on $z$:
+
+```math
+P_z(X)
+=
+\sum_{z_t=0}X^t
+-
+2\sum_{\substack{z_t=1\\0<t<u}}X^t.
+```
+
+The pair-mass profile $p$ controls realization, nonnegativity, primitivity,
+and gluing freedom, but not $P_z(X)$ directly.
+
+Phase defects:
+
+```math
+\mathcal F(z)=\{t:z_{t+1}=z_t\}.
+```
+
+Antiperiodicity implies
+
+```math
+t\in\mathcal F(z)\Longleftrightarrow t+m\in\mathcal F(z),
+```
+
+so $|\mathcal F(z)|$ is even.  If there are defects, the smallest possible
+count is $2$.
+
+Minimal phase-defect classification:
+
+If $|\mathcal F(z)|=2$, then the two defects are antipodal; one is a $00$
+edge and the other is a $11$ edge.  Outside those two edges the phase word
+alternates, so up to cyclic rotation and reversal
+
+```math
+z^{(\ell)}
+=
+(10)^{\ell-1}11(01)^{\ell-1}00,
+\qquad u=4\ell.
+```
+
+With uniform pair mass $p_t\equiv1$, reconstruction gives
+
+```math
+g_t=1+z_t-z_{t+1},
+\qquad
+g_{t+m}=1-z_t+z_{t+1}.
+```
+
+Thus phase transitions produce antipodal gap pairs
+
+```math
+(1,0)\mapsto(2,0),
+\qquad
+(0,1)\mapsto(0,2),
+```
+
+and phase defects produce $(1,1)$.  Applying this to
+$z^{(\ell)}$ reconstructs, up to rotation and reversal, the confirmed family
+
+```math
+g^{(\ell)}
+=
+\bigl(
+0,1,2,0,(2,0)^{\ell-2}
+\mid
+2,1,0,2,(0,2)^{\ell-2}
+\bigr).
+```
+
+Consequently, the confirmed family is the complete minimal-phase-defect,
+uniform-mass class.  A perfectly alternating $z$ with $p_t\equiv1$ gives a
+period-$2$ gap word, hence is imprimitive for $u>2$.  Therefore any primitive
+uniform-mass realization needs at least two phase defects, and the confirmed
+family attains that minimum.
+
+Open branch debts:
+
+1. More phase defects: classify antiperiodic $z$ with
+   $|\mathcal F(z)|=4,6,\ldots$ as alternating domains separated by
+   antipodal defect pairs, and prove or disprove that the two-defect phase
+   minimizes $P_z(4/3)$ among plateau-realizable pure phase-defect words.
+2. Nonuniform pair mass: determine what plateau optimization permits for
+   $p_t\ne1$.  The strong possible theorem
+   $p_t\equiv1$ for primitive optimized diagonal terminal-full $N=2$
+   configurations should be treated as a target, not an assumption.
+3. Phase-only extremal test: for moderate $\ell$, compare all antiperiodic
+   phases, uniform-mass nonnegative realizations, primitive realizations, and
+   plateau-realizable realizations to locate exactly where the two-defect
+   lower-bound statement becomes true.
+
+Current theorem status:
+
+```math
+\boxed{
+\text{minimal phase defects}
++
+p_t\equiv1
+\Longrightarrow
+g\sim g^{(\ell)}
+}
+```
+
+and Entry 10 proves $P_{g^{(\ell)}}(4/3)>0$ with sharp relative minimum at
+$\ell=3$.
+
+## Entry 12: $N=2$ Phase/Mass Census Program
+
+The next target is a complete census of the terminal-full $N=2$ branch in the
+coordinates exposed by Entry 11, rather than another direct gap-word search.
+
+The organizing question is:
+
+```math
+\boxed{
+\text{Which antiperiodic phases }z
+\text{ and pair-mass profiles }p
+\text{ are plateau realizable?}
+}
+```
+
+For $u=2m$, the census uses the normal form
+
+```math
+z_{t+m}=1-z_t,
+\qquad
+g_t=p_t+z_t-z_{t+1},
+\qquad
+g_{t+m}=p_t-z_t+z_{t+1},
+```
+
+with
+
+```math
+\sum_{t=0}^{m-1}p_t=m.
+```
+
+The phase complexity is measured by
+
+```math
+\mathcal F(z)=\{t:z_{t+1}=z_t\},
+\qquad
+d_{\text{phase}}=|\mathcal F(z)|,
+```
+
+and the pair-mass defect is measured by
+
+```math
+a_t=p_t-1,
+\qquad
+d_{\text{mass},0}=\#\{t:a_t\ne0\},
+\qquad
+\|a\|_1=\sum_t|a_t|.
+```
+
+The first theorem-facing diagnostic is whether plateau optimization forces
+uniform mass:
+
+```math
+\text{primitive plateau-realizable terminal-full }N=2
+\Longrightarrow
+p_t\equiv1.
+```
+
+If this holds, the branch collapses to a pure phase theorem.  If nonuniform
+$p$ survives only in reducible cases, the next target becomes a primitive-root
+descent for $p\ne1$.  If primitive nonuniform survivors exist, the proof needs
+a coupling theorem showing that mass redistribution creates compensating
+transport slack or gluing cost.
+
+The second diagnostic is whether the minimal two-defect phase is extremal.
+For each defect count $2r$, define the phase-only minimum
+
+```math
+\Gamma_r(m)
+=
+\min\left\{
+P_z(4/3):|\mathcal F(z)|=2r
+\right\},
+```
+
+under progressively stronger filters:
+
+```math
+\text{antiperiodic}
+\to
+\text{nonnegative uniform-mass realizable}
+\to
+\text{primitive}
+\to
+\text{plateau realizable}.
+```
+
+The useful comparison is whether
+
+```math
+\Gamma_1(m)\le\Gamma_r(m)
+\qquad(r\ge2)
+```
+
+becomes true before or after the plateau filter.  If it fails, the minimizing
+multi-defect phase becomes the next exact family to derive.
+
+Implemented first census tool:
+
+```text
+tools/probe_n2_phase_mass_census.py
+```
+
+It enumerates root-normalized antiperiodic phases with $z_0=1$, reconstructs
+admissible pair-mass profiles up to configured bounds, audits reconstructed
+gap words with the existing plateau record builder, and streams:
+
+- a phase-level CSV with $d_{\text{phase}}$, defect positions, alternating
+  domain lengths, $P_z(4/3)$, uniform-mass status, and mass-survival counts;
+- a mass-level CSV for written mass profiles, including $p$, $a$,
+  primitivity, plateau status, contact rank, stabilizer, and margin data;
+- a markdown summary with phase-defect minima and the first nonuniform
+  plateau survivor if one appears.
+
+The immediate run should be small and exact:
+
+```text
+screen -dmS rll_n2_phase_mass_census_small_20260712 /bin/zsh -c \
+  './working_data/run_n2_phase_mass_census_small_20260712.zsh > working_data/n2_phase_mass_census_small_20260712.log 2>&1'
+```
+
+The run is intended to answer four concrete questions:
+
+1. Does any primitive plateau-realizable $p\ne1$ appear at small $m$?
+2. Which defect counts minimize $P_z(4/3)$ before plateau filtering?
+3. At what filter stage does the two-defect phase become extremal, if any?
+4. Are nonuniform mass profiles mostly irrelevant freedom, reducible
+   artifacts, or a genuine second structural dimension?
+
+## Entry 13: First $N=2$ Phase/Mass Census Signal
+
+Ran the first streamed phase/mass census and stopped it intentionally after the
+completed $m\le11$ phase layer, before allowing the $m=12$ phase audit to grow
+the run further.  The full mass layer was enumerated through $m=8$.
+
+Run command:
+
+```text
+screen -dmS rll_n2_phase_mass_census_small_20260712 /bin/zsh -c \
+  '/bin/zsh working_data/run_n2_phase_mass_census_small_20260712.zsh > working_data/n2_phase_mass_census_small_20260712.log 2>&1'
+```
+
+Durable outputs:
+
+```text
+working_data/n2_phase_mass_census_small_phase_m11_partial_20260712.csv
+working_data/n2_phase_mass_census_small_mass_m11_partial_20260712.csv
+working_data/n2_phase_mass_census_small_m11_partial_20260712.log
+working_data/n2_phase_mass_census_small_m11_partial_20260712.md
+```
+
+Completed counts:
+
+```text
+phase rows, m<=11: 2046
+uniform plateau phases, m<=11: 2034
+mass profiles scanned through m=8: 96287
+phases with any plateau mass profile through m=8: 249
+phases with nonuniform plateau mass profile through m=8: 0
+```
+
+First interpretation:
+
+1. The initial full mass census supports the simplification
+
+   ```math
+   \text{plateau-realizable terminal-full }N=2
+   \Longrightarrow
+   p_t\equiv1
+   ```
+
+   at least through the tested $m\le8$ mass layer.
+2. Raw antiperiodic phase minimization is not enough.  Before plateau or
+   realizability filtering, high-defect phases can have smaller
+   $P_z(4/3)$ than the two-defect phase.  Therefore any two-defect extremality
+   theorem must explicitly use the plateau/nonnegativity/primitive filters.
+3. The next efficient computation should not blindly push both dimensions.
+   Either extend the full mass layer one step to $m=9$, or run a larger
+   phase/uniform-mass census and reserve full mass enumeration for phases that
+   survive the relevant filters.
+
+## Entry 14: First-Half Phase Formula and Uniform-Failure Audit
+
+The $N=2$ phase polynomial has an exact first-half reduction.  With
+$u=2m$, $z_{t+m}=1-z_t$, and root normalization $z_0=1$, define
+
+```math
+A_z(X)=\sum_{t=0}^{m-1}z_tX^t,
+\qquad
+S_m(X)=1+X+\cdots+X^{m-1}.
+```
+
+Since active phases are $z_t=0$ and zero-return debt phases are $z_t=1$,
+excluding $t=0$,
+
+```math
+P_z(X)
+=
+\sum_{t=1}^{2m-1}(1-z_t)X^t
+-
+2\sum_{t=1}^{2m-1}z_tX^t.
+```
+
+Therefore
+
+```math
+P_z(X)
+=
+\frac{X-X^{2m}}{1-X}
+-
+3\left[
+A_z(X)-1
++X^m(S_m(X)-A_z(X))
+\right],
+```
+
+or equivalently
+
+```math
+P_z(X)=C_m(X)+3(X^m-1)A_z(X),
+```
+
+where
+
+```math
+C_m(X)
+=
+\frac{X-X^{2m}}{1-X}
++3
+-3X^mS_m(X).
+```
+
+At $X=4/3$, the coefficient $3(X^m-1)$ is positive.  Thus phase positivity is
+equivalent to a first-half weighted lower bound
+
+```math
+A_z(4/3)>T_m,
+\qquad
+T_m=-\frac{C_m(4/3)}{3((4/3)^m-1)}.
+```
+
+Added these diagnostic columns to `tools/probe_n2_phase_mass_census.py`:
+
+```text
+A_4_3
+phase_threshold_4_3
+phase_formula_error
+```
+
+Focused audit of the 12 uniform-mass census failures:
+
+```text
+tools/probe_n2_uniform_failure_audit.py
+```
+
+Run command:
+
+```text
+screen -dmS rll_n2_uniform_failure_audit_m11_20260712 /bin/zsh -c \
+  '/bin/zsh working_data/run_n2_uniform_failure_audit_m11_20260712.zsh > working_data/n2_uniform_failure_audit_m11_20260712.log 2>&1'
+```
+
+Outputs:
+
+```text
+working_data/n2_uniform_failure_audit_m11_20260712.csv
+working_data/n2_uniform_failure_audit_m11_20260712.md
+working_data/n2_uniform_failure_audit_m11_20260712.log
+```
+
+Result:
+
+```text
+audited uniform failures through m<=11: 12
+failure_reason=imprimitive: 12
+terminal_full_all_active=True: 12
+H=1: 12
+nearest periods: 2, 4, or 6
+```
+
+The previous phrase "12 uniform-mass phase failures" should therefore be read
+carefully.  They are failures of the primitive `build_record` filter, not
+evidence for a primitive plateau phase obstruction.  They are primitive-root
+descent cases.  Under an independent audit they remain terminal-full with
+$H=1$, but their optimized orbit length need not be $N=2$ in the inflated
+representative.
+
+This strengthens the current split:
+
+```math
+\text{uniform mass}
+\Longrightarrow
+\text{plateau branch or primitive-root descent}
+```
+
+on the tested panel, while the full pair-mass scan through $m=8$ still shows
+no nonuniform plateau survivor.
+
+## Entry 15: Uniform Pair-Mass Rigidity Closed
+
+The pair-mass dimension now closes algebraically under the terminal-full
+$N=2$ return-equality hypotheses.
+
+Assume
+
+```math
+u=2m,\qquad \tau=m,\qquad H=1,
+\qquad
+\Delta_t\in\{0,2\}.
+```
+
+Let
+
+```math
+z_t=\mathbf 1_{\{\Delta_t=0\}},
+\qquad
+z_{t+m}=1-z_t,
+```
+
+and write the normal form
+
+```math
+g_t=p_t+z_t-z_{t+1},
+\qquad
+g_{t+m}=p_t-z_t+z_{t+1}.
+```
+
+On the diagonal row,
+
+```math
+\sum_{t=0}^{m-1}p_t=m.
+```
+
+Set the uniform reference profile $p_t^{(0)}=1$.  Then
+
+```math
+g_i^{(0)}-1=z_i-z_{i+1}.
+```
+
+Since the diagonal mean gap is $1$, the centered walk telescopes:
+
+```math
+S_b^{(0)}-S_a^{(0)}=z_a-z_b.
+```
+
+Thus, after choosing the lower root with $z_0=1$,
+
+```math
+S_t^{(0)}-S_0^{(0)}=1-z_t\in\{0,1\}.
+```
+
+So the uniform realization is a two-level reference solution.  Its lower
+plateau is $z_t=1$, and its upper half-turn complement is $z_t=0$.  Therefore
+it satisfies the simultaneous return equalities associated with the phase.
+
+For any other realization with the same phase, define
+
+```math
+a_t=p_t-1.
+```
+
+Then
+
+```math
+\sum_t a_t=0,
+```
+
+and
+
+```math
+g_i-g_i^{(0)}=a_{\rho(i)},
+```
+
+where $\rho(i)$ is the $N=2$ half-turn orbit index.  Thus $a$ is precisely the
+orbit-constant freedom in the terminal-full cohomology equation.
+
+If $g$ satisfies the same simultaneous zero-return equalities as the reference
+solution, subtracting the two return systems gives
+
+```math
+M_Za=0.
+```
+
+By the established terminal-full return-rank result, residue coverage gives
+
+```math
+\operatorname{rank}M_Z=m-1,
+\qquad
+\ker M_Z=\operatorname{span}\{(1,\ldots,1)\}.
+```
+
+Hence $a_t=c$ for every $t$.  Since $\sum_ta_t=0$, $c=0$, so
+
+```math
+\boxed{p_t=1\quad\text{for every }t.}
+```
+
+Consequently, pair-mass redistribution is not a surviving structural
+dimension in the plateau-realizable terminal-full $N=2$ branch.  The branch
+collapses from
+
+```math
+\text{phase }z+\text{pair mass }p
+```
+
+to the unique realization
+
+```math
+g_i=1+z_i-z_{i+1}.
+```
+
+Scope note: the proof assumes the fixed terminal-full $N=2$ simultaneous
+return-equality system.  It should not be confused with re-optimizing an
+inflated imprimitive representative, where the audited $\tau$-orbit length may
+change.
+
+Mechanical validation:
+
+For every root-normalized antiperiodic phase through $m=12$, the
+$p$-coordinate return rows together with $\sum a_t=0$ had full rank in $a$.
+No rank failures were found.
+
+Current consequence:
+
+The census result
+
+```text
+96287 admissible pair-mass profiles through m=8
+0 nonuniform plateau survivors
+```
+
+is explained algebraically.  The remaining $N=2$ problem is now the phase
+bound
+
+```math
+P_z(4/3)>0
+```
+
+for the relevant primitive / plateau-realizable antiperiodic phases.
+
+## Entry 16: Exact Weighted-Phase Closure for Terminal-Full $N=2$
+
+The support-polynomial target from Entry 14 is not the correct terminal-full
+$N=2$ closure.  The support-level inequality
+
+```math
+P_z(4/3)>0
+```
+
+is false even for primitive plateau-optimized terminal-full $N=2$ records.
+It remains a useful sufficient criterion in other branches, but it cannot be
+the theorem for this one.
+
+Concrete witness:
+
+```math
+u=z=16,
+\qquad
+z=(1,0,0,1,0,1,1,0,\ 0,1,1,0,1,0,0,1),
+```
+
+with uniform gap realization
+
+```math
+g=(2,1,0,2,0,1,2,1,\ 0,1,2,0,2,1,0,1).
+```
+
+Mechanical audit:
+
+```text
+primitive: true
+q=15, r=7, tau=8
+terminal_full_all_active: true
+binary_E: true
+G(4/3) = -8.069669418026052
+A_q - 2A_r = 1335329932
+```
+
+Thus the exact slack is positive even though the support-only geometric
+surrogate is negative.
+
+The correct closure uses an affine conjugation.  After Entry 15,
+
+```math
+g_i=1+z_i-z_{i+1},
+\qquad
+z_{i+m}=1-z_i.
+```
+
+Let
+
+```math
+X_i=\frac{F_i}{D},
+\qquad
+Y_i=\frac{X_i}{2^{z_i}}.
+```
+
+The adjacent-root recurrence
+
+```math
+2^{g_i+1}X_{i+1}=3X_i+1
+```
+
+conjugates to the phase recurrence
+
+```math
+\boxed{4Y_{i+1}=3Y_i+2^{-z_i}.}
+```
+
+Equivalently,
+
+```math
+T_1(y)=\frac34y+\frac18,
+\qquad
+T_0(y)=\frac34y+\frac14.
+```
+
+Let
+
+```math
+c=\left(\frac34\right)^m.
+```
+
+Iterating over a half-turn and using antiperiodicity gives the exact
+reflection
+
+```math
+\boxed{Y_{i+m}=\frac32-Y_i.}
+```
+
+The half-turn therefore reflects around $3/4$.
+
+Plateau optimization in these coordinates is simple.  At a lower plateau site
+$z_i=1$, $X_i=2Y_i$; at its upper antipode $z_{i+m}=0$,
+
+```math
+X_{i+m}=Y_{i+m}=\frac32-Y_i.
+```
+
+Let
+
+```math
+M=\max_{z_i=1}Y_i.
+```
+
+Choose $q$ on the lower plateau with $Y_q=M$ and set $r=q+m$.  The reflection
+makes $r$ the corresponding optimized upper endpoint.
+
+Since both phase symbols occur, there is a cyclic boundary
+
+```math
+z_{j-1}=0,\qquad z_j=1.
+```
+
+At this boundary,
+
+```math
+Y_j=\frac34Y_{j-1}+\frac14.
+```
+
+Also $z_{j-1+m}=1$, so by reflection
+
+```math
+Y_{j-1+m}=\frac32-Y_{j-1}.
+```
+
+Both $Y_j$ and $Y_{j-1+m}$ are bounded above by $M$, hence
+
+```math
+M\ge \frac34\left(\frac32-M\right)+\frac14.
+```
+
+Therefore
+
+```math
+\boxed{M\ge\frac{11}{14}.}
+```
+
+Finally, using $A_i=DX_i-B$,
+
+```math
+\begin{aligned}
+A_q-2A_r
+&=D(X_q-2X_r)+B\\
+&=D\left(2M-2\left(\frac32-M\right)\right)+B\\
+&=D(4M-3)+B.
+\end{aligned}
+```
+
+Since $M\ge11/14$,
+
+```math
+\boxed{A_q-2A_r\ge\frac D7+B>0.}
+```
+
+Consequences:
+
+1. Terminal-full $N=2$ is closed directly by exact weighted phase dynamics.
+2. The universal support claim $G(\theta)>0$ must be withdrawn or narrowed.
+   It remains a sufficient route, not a universal primitive mixed theorem.
+3. The useful lesson is methodological: support repayment can fail while the
+   exact affine coordinate retains enough height information to close the
+   branch.
+4. The next analogous target for $N>2$ is a finite affine monodromy system
+   replacing the $N=2$ half-turn reflection.
+
+## Entry 17: General Affine Conjugation And Monodromy Program
+
+The $N=2$ weighted-phase reflection from Entry 16 is a special collapse of a
+more general affine cocycle.
+
+Start with the normalized adjacent-root recurrence
+
+```math
+2^{g_i+1}X_{i+1}=3X_i+1,
+\qquad
+X_i=\frac{F_i}{D}.
+```
+
+Suppose a terminal-full orbit-column normal form gives a cohomological gap
+decomposition
+
+```math
+\boxed{g_i=b_i+h_i-h_{i+1}.}
+```
+
+Here $h_i$ is the finite phase / column-height coordinate and $b_i$ is the
+baseline part.  The coboundary telescopes, so
+
+```math
+\sum_i b_i=\sum_i g_i=z.
+```
+
+Define the conjugated coordinate
+
+```math
+\boxed{Y_i=2^{-h_i}X_i.}
+```
+
+Then
+
+```math
+2^{b_i+1}Y_{i+1}=3Y_i+2^{-h_i},
+```
+
+or
+
+```math
+\boxed{
+Y_{i+1}
+=
+\frac{3}{2^{b_i+1}}Y_i
++
+\frac{2^{-h_i}}{2^{b_i+1}}.
+}
+```
+
+Thus every admissible local state $(b,h)$ generates an affine map
+
+```math
+T_{b,h}(y)
+=
+\frac{3}{2^{b+1}}y
++
+\frac{2^{-h}}{2^{b+1}}.
+```
+
+In transfer-matrix form,
+
+```math
+\mathbf v_i=
+\begin{pmatrix}Y_i\\1\end{pmatrix},
+\qquad
+M_i=
+\begin{pmatrix}
+\alpha_i&\beta_i\\
+0&1
+\end{pmatrix},
+```
+
+where
+
+```math
+\alpha_i=\frac3{2^{b_i+1}},
+\qquad
+\beta_i=\frac{2^{-h_i}}{2^{b_i+1}}.
+```
+
+For a segment of length $L$,
+
+```math
+Y_{i+L}=A[i,L]Y_i+C[i,L],
+```
+
+with
+
+```math
+A[i,L]
+=
+\frac{3^L}
+{2^{L+\sum_{t=0}^{L-1}b_{i+t}}},
+```
+
+and
+
+```math
+C[i,L]
+=
+\sum_{t=0}^{L-1}
+\beta_{i+t}
+\prod_{s=t+1}^{L-1}\alpha_{i+s}.
+```
+
+Over the full cycle,
+
+```math
+A[i,u]
+=
+\frac{3^u}{2^{u+z}}
+=
+\lambda^{-1},
+```
+
+so cyclic closure gives
+
+```math
+Y_i
+=
+\frac{C[i,u]}{1-\lambda^{-1}}.
+```
+
+This is the same kind of affine translation cocycle that appears elsewhere in
+the Collatz program.
+
+For a $\tau$-orbit of order $N$, the orbit monodromy is
+
+```math
+\mathcal M_s
+=
+M_{s,N-1}\cdots M_{s,0}
+=
+\begin{pmatrix}
+a_s&c_s\\
+0&1
+\end{pmatrix},
+```
+
+with fixed point
+
+```math
+\boxed{Y_s=\frac{c_s}{1-a_s}.}
+```
+
+The exact slack becomes
+
+```math
+\boxed{
+A_q-2A_r
+=
+D\left(
+2^{h_q}Y_q
+-
+2^{h_r+1}Y_r
+\right)
++B.
+}
+```
+
+So the terminal-full problem can be reframed as an extremal fixed-point
+comparison in a finite affine monodromy system.
+
+Recovery of Entry 16:
+
+For $N=2$,
+
+```math
+b_i\equiv1,
+\qquad
+h_i=z_i\in\{0,1\}.
+```
+
+All slopes are $3/4$, and antiperiodicity pairs the forcing terms:
+
+```math
+2^{-h}+2^{-(1-h)}=\frac32.
+```
+
+This common-slope / complementary-forcing law is exactly what collapses the
+two half-cycle maps into the reflection
+
+```math
+Y_{i+m}=\frac32-Y_i.
+```
+
+For $N>2$, a literal reflection should not be expected automatically.  The
+natural replacement is finite affine monodromy.
+
+Next concrete test:
+
+Extract the $(b,h)$ state word for the known constant-baseline terminal-full
+$N=4$ exceptional family, then compute its exact affine monodromy.  Key
+questions:
+
+1. Does the $N=4$ exceptional family produce an affine involution after two
+   steps?
+2. Is there a relation of the form $Y_{i+2}=K-Y_i$ or
+   $Y_{i+2}=aY_i+c$ with fixed $a,c$?
+3. Can the known positive exact slack be recovered from a short extremal
+   fixed-point bound?
+
+For even $N\ge6$, the antipodal-step reduction from RLL-31 suggests pairing
+the $N$-cycle into $N/2$ two-step transfers and testing whether paired maps
+have common slopes, complementary translations, an invariant interval, or a
+monotone endpoint ordering.
+
+For nonconstant baseline branches, varying
+
+```math
+\alpha_i=\frac3{2^{b_i+1}}
+```
+
+should encode baseline cost directly: larger $b_i$ simultaneously reduces
+slope and forcing, suggesting fixed-point separation or contraction imbalance
+as a possible closure mechanism.
+
+## Entry 18: Conditional $N=4$ Half-Orbit Reflection Criterion
+
+The affine monodromy program has an exact $N=4$ test.
+
+Assume a constant-baseline terminal-full normal form
+
+```math
+g_i=b+h_i-h_{i+1},
+```
+
+and set
+
+```math
+Y_i=2^{-h_i}\frac{F_i}{D}.
+```
+
+Then the local recurrence is
+
+```math
+Y_{i+1}=aY_i+\beta_i,
+\qquad
+a=\frac3{2^{b+1}},
+\qquad
+\beta_i=\frac{2^{-h_i}}{2^{b+1}}.
+```
+
+For one order-$4$ phase orbit, write the forcing sequence as
+
+```math
+\beta_0,\beta_1,\beta_2,\beta_3.
+```
+
+The two-step maps are
+
+```math
+Y_2=a^2Y_0+a\beta_0+\beta_1,
+```
+
+and
+
+```math
+Y_0=a^2Y_2+a\beta_2+\beta_3.
+```
+
+A literal half-orbit reflection occurs exactly under the common opposite-pair
+forcing condition
+
+```math
+\boxed{
+\beta_0+\beta_2=K,
+\qquad
+\beta_1+\beta_3=K.
+}
+```
+
+Equivalently,
+
+```math
+\boxed{
+2^{-h_0}+2^{-h_2}
+=
+2^{-h_1}+2^{-h_3}.
+}
+```
+
+Under this condition,
+
+```math
+\boxed{
+Y_{j+2}=L-Y_j,
+\qquad
+L=\frac{K}{1-a}.
+}
+```
+
+Writing
+
+```math
+C=2^{b+1}K,
+```
+
+the reflection constant is
+
+```math
+\boxed{
+L=\frac{C}{2^{b+1}-3}.
+}
+```
+
+This is the exact $N=4$ analogue of the $N=2$ reflection
+$Y_{i+m}=3/2-Y_i$.
+
+If $r$ is the opposite phase point $q+2\tau$, the exact slack becomes
+
+```math
+\boxed{
+A_q-2A_r
+=
+D\left[
+\left(2^{h_q}+2^{h_r+1}\right)Y_q
+-
+2^{h_r+1}L
+\right]
++B.
+}
+```
+
+So positivity reduces to a one-variable lower bound on the optimized lower
+phase value $Y_q$.  A boundary-transition argument gives the direct analogue
+of the $N=2$ estimate:
+
+```math
+\boxed{
+M\ge\frac{aL+\beta_-}{1+a},
+}
+```
+
+when the incoming state and its opposite both lie in the lower-state class
+controlled by $M$.
+
+Correction to the validation order:
+
+The affine recurrence advances in ordinary order $i\mapsto i+1$, not in
+$\tau$-orbit order.  Therefore the local endpoint test on
+
+```math
+i,\ i+\tau,\ i+2\tau,\ i+3\tau
+```
+
+does not test the actual four-state monodromy.  The correct $\tau$-step map
+must be built by composing $\tau$ ordinary affine steps.
+
+For constant baseline, define
+
+```math
+A=a^\tau,
+\qquad
+C_i=
+\sum_{t=0}^{\tau-1}a^{\tau-1-t}\beta_{i+t}.
+```
+
+Then the $\tau$-orbit recurrence is
+
+```math
+\boxed{Y_{i+\tau}=AY_i+C_i.}
+```
+
+For an order-$4$ $\tau$-orbit with starts
+
+```math
+i_j=i+j\tau\pmod u,
+\qquad
+C_j=C_{i_j},
+```
+
+the correct opposite-pair condition is
+
+```math
+C_0+C_2=C_1+C_3.
+```
+
+If the two sums are unequal, the monodromy is still structured.  Let
+
+```math
+K_0=C_0+C_2,
+\qquad
+K_1=C_1+C_3.
+```
+
+Then
+
+```math
+\boxed{
+Y_0+Y_2=\frac{AK_0+K_1}{1-A^2},
+\qquad
+Y_1+Y_3=\frac{AK_1+K_0}{1-A^2}.
+}
+```
+
+So every $N=4$ block monodromy has one or two parity-dependent reflection
+centers.  A single reflection center occurs exactly when $K_0=K_1$.
+
+Corrected validation against the known $N=4$ exceptional word:
+
+```math
+g=(0,2,1,2,2,1,2,2,1,2,0,3),
+\qquad
+u=12,\ z=18,\ \tau=9.
+```
+
+Using the direct cyclic constant-baseline extraction
+
+```math
+b=\frac zu=\frac32,
+\qquad
+g_i=b+h_i-h_{i+1},
+```
+
+gives
+
+```math
+h=(0,3/2,1,3/2,1,1/2,1,1/2,0,1/2,0,3/2).
+```
+
+Here
+
+```math
+a=\frac{3\sqrt2}{8},
+\qquad
+A=a^9=\frac{19683\sqrt2}{8388608}.
+```
+
+Computing the nine-step block translations exactly in $\mathbb Q(\sqrt2)$
+gives two alternating reflection centers:
+
+```math
+L_0=\frac{21}{46},
+\qquad
+L_1=\frac{33\sqrt2}{92}.
+```
+
+More explicitly, for residues $s=0,2$,
+
+```math
+Y_0+Y_2=\frac{21}{46},
+\qquad
+Y_1+Y_3=\frac{33\sqrt2}{92},
+```
+
+and for residue $s=1$ the centers are swapped:
+
+```math
+Y_0+Y_2=\frac{33\sqrt2}{92},
+\qquad
+Y_1+Y_3=\frac{21}{46}.
+```
+
+Thus the known $N=4$ exceptional family is not arbitrary and does not defeat
+the affine-reflection approach.  It realizes the expected unequal-pair
+two-center monodromy after the correct $\tau$-step block maps are used.
+
+Interpretation:
+
+1. The conditional reflection criterion is exact and useful.
+2. The known $N=4$ exceptional family falls into the more general two-center
+   affine monodromy, not the single-center reflection subcase.
+3. The next proof target is to use the two centers and the appropriate
+   boundary-transition lower bound to recover the known positive slack of the
+   exceptional family.
+
+## Entry 19: Two-Center Monodromy As Structural Program
+
+The corrected $N=4$ block calculation is a structural advance, not just a
+computational repair.  The affine-conjugation program has now survived its
+first nontrivial test in a richer form:
+
+```math
+N=2
+\quad\leadsto\quad
+\text{one reflection center},
+```
+
+while
+
+```math
+N=4
+\quad\leadsto\quad
+\text{two alternating reflection centers}.
+```
+
+For the known $N=4$ exceptional word, the corrected $\tau$-block monodromy
+gives
+
+```math
+Y_0+Y_2=L_0,
+\qquad
+Y_1+Y_3=L_1,
+```
+
+with exact centers
+
+```math
+L_0=\frac{21}{46},
+\qquad
+L_1=\frac{33\sqrt2}{92}.
+```
+
+Thus opposite points still determine each other affinely:
+
+```math
+Y_2=L_0-Y_0,
+\qquad
+Y_3=L_1-Y_1.
+```
+
+A four-state cyclic system has collapsed to two coupled one-dimensional
+involutions.  The $\sqrt2$ is structural, coming from the half-integral
+baseline and phase heights
+
+```math
+b=\frac32,
+\qquad
+h_i\in\left\{0,\frac12,1,\frac32\right\},
+```
+
+so the natural coefficient field is $\mathbb Q(\sqrt2)$.
+
+The methodological lesson is important:
+
+```math
+\text{orbit geometry}
+\ne
+\text{dynamical iteration order}.
+```
+
+Orbit columns organize states, but the effective dynamics must be built from
+ordinary-order block monodromies.  This should be kept explicit in any
+$N\ge6$ extension.
+
+The emerging hierarchy is:
+
+```text
+N=2: one reflection center
+N=4: two parity-dependent centers
+N=2r: possible r-center cycle or finite center system
+```
+
+Equivalently, for even $N$ the expected shape is a half-orbit relation
+
+```math
+Y_{j+N/2}=L_j-Y_j,
+```
+
+where the center sequence $L_j$ has small period.  The $N=2$ case has
+constant $L_j$; the $N=4$ exceptional family has period $2$.
+
+This reframes the $N=4$ exception as the first nonconstant-center affine
+reflection system, not as an object outside the theory.
+
+Immediate proof opportunity:
+
+Use
+
+```math
+L_0=\frac{21}{46},
+\qquad
+L_1=\frac{33\sqrt2}{92}
+```
+
+to recover the known positive slack directly.  For the optimized pair,
+identify
+
+```math
+h_q,\qquad h_r,
+\qquad
+\text{which center }L_\varepsilon\text{ relates }Y_q\text{ and }Y_r.
+```
+
+Then
+
+```math
+Y_r=L_\varepsilon-Y_q
+```
+
+turns
+
+```math
+A_q-2A_r
+=
+D\left[
+\left(2^{h_q}+2^{h_r+1}\right)Y_q
+-
+2^{h_r+1}L_\varepsilon
+\right]+B
+```
+
+into a one-variable lower-bound problem.
+
+The likely lower bound is a two-center analogue of the $N=2$ boundary
+transition:
+
+```math
+M_0\ge A(L_1-M_1)+C_0,
+\qquad
+M_1\ge A(L_0-M_0)+C_1.
+```
+
+This is a $2\times2$ linear inequality system.  Solving it should provide the
+exact lower bound needed for positive slack in the $N=4$ exceptional family.
+
+Current conceptual chain:
+
+```text
+cohomological gap decomposition
+  -> phase-dependent affine conjugation
+  -> tau-step block monodromy
+  -> finite reflection-center system
+  -> linear extremal inequalities
+  -> A_q - 2A_r > 0
+```
+
+This is now the preferred replacement for the earlier support-only
+$G(\theta)>0$ program in terminal-full branches where support repayment loses
+too much height information.
