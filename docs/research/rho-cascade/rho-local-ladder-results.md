@@ -2569,6 +2569,384 @@ on the known $N=4$ word gives exact two-center monodromy.
 
 ---
 
+## RLL-36: Exact Two-Center Slack Closure For The $N=4$ Exceptional Family
+
+For the known $N=4$ exceptional word
+
+```math
+g=(0,2,1,2,2,1,2,2,1,2,0,3),
+```
+
+with $u=12$, $z=18$, and $\tau=9$, the lower and upper plateaus are
+
+```math
+\operatorname{argmin}S=\{1,3,11\},
+\qquad
+\operatorname{argmax}S=\{0,8,10\}.
+```
+
+The normalized adjacent-root values are
+
+```math
+(X_0,\ldots,X_{11})
+=
+\frac1{770431}
+\left(
+182029,
+658259,
+343151,
+449971,
+265043,
+195695,
+339379,
+223571,
+180143,
+327715,
+219197,
+714011
+\right).
+```
+
+Thus the plateau-optimized pair is
+
+```math
+q=11,\qquad r=8,
+```
+
+and $r-q\equiv9=\tau\pmod{12}$.
+
+For the constant-baseline extraction
+
+```math
+b=\frac32,
+\qquad
+h=(0,3/2,1,3/2,1,1/2,1,1/2,0,1/2,0,3/2),
+```
+
+set
+
+```math
+Y_i=2^{-h_i}X_i.
+```
+
+The relevant values are
+
+```math
+Y_{11}=\frac{714011\sqrt2}{3081724},
+\qquad
+Y_8=\frac{180143}{770431},
+```
+
+and
+
+```math
+Y_5=\frac{195695\sqrt2}{1540862},
+\qquad
+Y_2=\frac{343151}{1540862}.
+```
+
+The two-center identities are exact:
+
+```math
+Y_{11}+Y_5=\frac{33\sqrt2}{92},
+```
+
+and
+
+```math
+Y_8+Y_2=\frac{21}{46}.
+```
+
+Since $h_{11}=3/2$ and $h_8=0$,
+
+```math
+X_q=2^{3/2}Y_q,
+\qquad
+X_r=Y_r.
+```
+
+Therefore
+
+```math
+\boxed{
+X_q-2X_r
+=
+\frac{353725}{770431}
+>0.
+}
+```
+
+Using $A_i=DX_i-B$,
+
+```math
+\boxed{
+A_q-2A_r
+=
+D\frac{353725}{770431}+B
+>0.
+}
+```
+
+In the repo's integer normalization for this word,
+
+```math
+D=1073210383,
+\qquad
+B=177147,
+```
+
+so
+
+```math
+A_q-2A_r=492916072.
+```
+
+Equivalently, the center-class separation is
+
+```math
+\sqrt2\,Y_q-Y_r
+=
+\frac{353725}{1540862}
+>0,
+```
+
+and
+
+```math
+X_q-2X_r=2(\sqrt2\,Y_q-Y_r).
+```
+
+**Consequence.**  The exceptional $N=4$ family is closed directly by
+two-center affine monodromy.  Reflection centers reduce the orbit dimension;
+the directed $\tau$-block transition gives the positive optimized separation.
+
+**Status:** Proved for the known $N=4$ exceptional family.
+
+---
+
+## RLL-37: General Even-Order Affine Center System
+
+Let an even $\tau$-orbit have order $N=2r$.  After the phase-height
+conjugation and composition through ordinary order, write the $\tau$-block
+dynamics as
+
+```math
+Y_{j+1}=A_jY_j+C_j,
+\qquad
+j\in\mathbb Z/(2r)\mathbb Z.
+```
+
+Define
+
+```math
+L_j=Y_j+Y_{j+r},
+\qquad
+Z_j=\frac{Y_j-Y_{j+r}}2 .
+```
+
+Then
+
+```math
+L_{j+r}=L_j,
+\qquad
+Z_{j+r}=-Z_j,
+```
+
+and the $2r$-state affine orbit reduces exactly to the $r$-state paired
+system
+
+```math
+\begin{pmatrix}
+L_{j+1}\\
+Z_{j+1}
+\end{pmatrix}
+=
+\begin{pmatrix}
+\dfrac{A_j+A_{j+r}}2&A_j-A_{j+r}\\[2mm]
+\dfrac{A_j-A_{j+r}}4&\dfrac{A_j+A_{j+r}}2
+\end{pmatrix}
+\begin{pmatrix}
+L_j\\
+Z_j
+\end{pmatrix}
++
+\begin{pmatrix}
+C_j+C_{j+r}\\[1mm]
+\dfrac{C_j-C_{j+r}}2
+\end{pmatrix}.
+```
+
+If opposite slopes match, $A_{j+r}=A_j$, the even and odd sectors decouple:
+
+```math
+L_{j+1}=A_jL_j+C_j+C_{j+r},
+\qquad
+Z_{j+1}=A_jZ_j+\frac{C_j-C_{j+r}}2.
+```
+
+Equivalently, with $K_j=C_j+C_{j+r}$ and
+$R_j=(C_j-C_{j+r})/2$,
+
+```math
+(I-T_A)L=K,
+\qquad
+(I+T_A)Z=-R.
+```
+
+For an optimized transition $j\to j+1$, with $w_j=2^{h_j}$, the normalized
+slack is
+
+```math
+\Phi_j=X_q-2X_r
+=
+\frac{w_jL_j}{2}
+-w_{j+1}L_{j+1}
++w_jZ_j
+-2w_{j+1}Z_{j+1}.
+```
+
+In the decoupled case this becomes
+
+```math
+\Phi_j
+=
+\frac{w_jL_j}{2}
+-w_{j+1}L_{j+1}
++
+\left(w_j-2w_{j+1}A_j\right)Z_j
+-2w_{j+1}R_j.
+```
+
+Thus
+
+```math
+A_q-2A_r=D\Phi_j+B.
+```
+
+**Consequence.**  Every even terminal-full affine monodromy has an exact
+half-orbit center/displacement reduction.  Opposite-slope symmetry is not
+needed for finite reduction; it is exactly the condition that diagonalizes the
+paired system into the even center sector and the odd displacement sector.
+
+**Status:** Proved as an affine-linear reduction; the directed slack
+inequality remains the branch-specific proof target for even $N\ge6$.
+
+---
+
+## RLL-38: Scalar Monodromy Slack Invariant
+
+For an optimized transfer
+
+```math
+q=i_j,
+\qquad
+r=i_{j+1}=q+\tau,
+```
+
+write the $\tau$-block recurrence as
+
+```math
+Y_{j+1}=A_jY_j+C_j.
+```
+
+Let $w_j=2^{h_{i_j}}$.  Then the normalized exact slack is already
+
+```math
+\Phi_j=X_q-2X_r
+=
+\left(w_j-2w_{j+1}A_j\right)Y_j
+-2w_{j+1}C_j.
+```
+
+Define
+
+```math
+\Gamma_j=w_j-2w_{j+1}A_j.
+```
+
+Let $\Lambda$ be the full $\tau$-orbit multiplier and let $\mathcal C_j$ be
+the full affine translation around the orbit from $j$.  Cyclic closure gives
+
+```math
+Y_j=\frac{\mathcal C_j}{1-\Lambda}.
+```
+
+Hence
+
+```math
+\Phi_j
+=
+\frac{\mathscr S_j}{1-\Lambda},
+```
+
+where
+
+```math
+\boxed{
+\mathscr S_j
+=
+\Gamma_j\mathcal C_j
+-2w_{j+1}C_j(1-\Lambda).
+}
+```
+
+When $0<\Lambda<1$,
+
+```math
+\mathscr S_j>0
+\Longrightarrow
+A_q-2A_r>B>0.
+```
+
+In full,
+
+```math
+A_q-2A_r>0
+\Longleftrightarrow
+D\mathscr S_j+B(1-\Lambda)>0.
+```
+
+The same audit identifies the exact slope-mismatch variable.  If
+
+```math
+B_j=\sum_{t=0}^{\tau-1}b_{i_j+t},
+```
+
+then
+
+```math
+A_j=\frac{3^\tau}{2^{\tau+B_j}}.
+```
+
+For even $N=2r$, opposite $\tau$-orbit points differ by the ordinary half-turn,
+so
+
+```math
+\frac{A_{j+r}}{A_j}=2^{B_j-B_{j+r}}.
+```
+
+Thus opposite-slope symmetry is exactly equality of opposite baseline block
+masses, $B_j=B_{j+r}$.  With $\delta B_j=B_{j+r}-B_j$, the relative coupling
+in the paired center/displacement recurrence is
+
+```math
+\frac{D_j}{S_j}
+=
+\frac{1-2^{-\delta B_j}}{1+2^{-\delta B_j}}.
+```
+
+**Consequence.**  The center/displacement system is useful for interpreting
+global orbit structure, but the proof-facing positivity test can often be
+reduced to the scalar monodromy invariant $\mathscr S_j$.  Baseline mismatch
+enters quantitatively through $\delta B_j$.
+
+**Status:** Proved as an exact affine-monodromy identity.  The repaired probe
+`tools/probe_even_affine_monodromy.py` evaluates the invariant in the
+terminal-full column-floor baseline mode by default; the canonical constant
+baseline remains available only as a comparison mode.
+
+---
+
 ## Falsified Or Superseded Routes
 
 ### RLL-F1: Pointwise Local Block Positivity
@@ -2693,6 +3071,21 @@ RLL-35:
   constant-baseline N=4 has an exact half-orbit reflection iff opposite
   block-translation pairs have equal sums; the known N=4 word realizes the
   unequal-pair two-center monodromy
+
+RLL-36:
+  the known N=4 exceptional family closes directly by two-center monodromy;
+  X_q - 2X_r = 353725/770431 and A_q - 2A_r > 0
+
+RLL-37:
+  every even affine tau-orbit reduces exactly to an N/2-dimensional
+  center/displacement system; opposite-slope symmetry diagonalizes the system
+  into even and odd affine cocycles, and the remaining target is the directed
+  center-transition slack inequality
+
+RLL-38:
+  the optimized transition has a scalar monodromy slack invariant
+  S_j = Gamma_j Ccal_j - 2 w_{j+1} C_j (1-Lambda); positivity of this
+  invariant gives A_q - 2A_r > 0 up to the exact B/D correction
 ```
 
 The support-dominance route RLL-16 must now be treated as sufficient rather
@@ -2708,12 +3101,15 @@ return-rank debt closed, and its $N=2$ subbranch is closed by exact
 weighted-phase dynamics.  Its remaining role cannot be pure stabilizer
 forcing.  Constant-baseline aperiodic terminal-full examples with trivial
 stabilizer are now isolated to the $N=4$ exceptional geometry in the current
-exact panels and are directly repaid by positive geometric slack.  The
-unresolved constant-baseline long-orbit branch is the even $N\ge6$ binary
+exact panels and are now closed directly by RLL-36.  The unresolved
+constant-baseline long-orbit branch is the even $N\ge6$ binary
 antipodal-step target from RLL-31, while the nonconstant fractional
 narrow-strip cases remain separate.  RLL-34/RLL-35 supply the current
 organizing coordinate system for attacking these remaining terminal-full
-monodromy problems; the known $N=4$ family now gives an exact two-center
-affine monodromy model.  The working terminal-full program is now:
-cohomological gap decomposition, affine conjugation, $\tau$-block monodromy,
-finite reflection-center system, and linear extremal inequalities.
+monodromy problems; RLL-36 shows the known $N=4$ family is an exact
+two-center affine monodromy closure, RLL-37 upgrades this to the general
+even-order center/displacement reduction, and RLL-38 isolates the scalar
+monodromy slack invariant for a fixed optimized transfer.  The working
+terminal-full program is now: cohomological gap decomposition, affine
+conjugation, $\tau$-block monodromy, scalar or finite center/displacement
+reduction, and directed linear extremal inequalities.

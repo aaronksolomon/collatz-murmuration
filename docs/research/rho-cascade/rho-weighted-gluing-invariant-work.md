@@ -2666,3 +2666,666 @@ cohomological gap decomposition
 This is now the preferred replacement for the earlier support-only
 $G(\theta)>0$ program in terminal-full branches where support repayment loses
 too much height information.
+
+## Entry 20: Exact Two-Center Slack Closure for the $N=4$ Exceptional Family
+
+The known $N=4$ exceptional family now closes directly in affine-monodromy
+coordinates.
+
+For
+
+```math
+g=(0,2,1,2,2,1,2,2,1,2,0,3),
+```
+
+with
+
+```math
+u=12,\qquad z=18,\qquad \tau=9,
+```
+
+the centered walk has lower plateau
+
+```math
+\{1,3,11\}
+```
+
+and upper plateau
+
+```math
+\{0,8,10\}.
+```
+
+The normalized adjacent-root values are
+
+```math
+(X_0,\ldots,X_{11})
+=
+\frac1{770431}
+\left(
+182029,
+658259,
+343151,
+449971,
+265043,
+195695,
+339379,
+223571,
+180143,
+327715,
+219197,
+714011
+\right).
+```
+
+Thus the plateau-optimized pair is
+
+```math
+\boxed{q=11,\qquad r=8,}
+```
+
+because $X_{11}$ is maximal on the lower plateau and $X_8$ is minimal on the
+upper plateau.  Hence
+
+```math
+r-q\equiv9=\tau\pmod{12}.
+```
+
+Using the constant-baseline extraction from Entry 18,
+
+```math
+b=\frac32,
+\qquad
+h=
+\left(
+0,\frac32,1,\frac32,1,\frac12,
+1,\frac12,0,\frac12,0,\frac32
+\right),
+```
+
+and
+
+```math
+Y_i=2^{-h_i}X_i.
+```
+
+For the relevant orbit points,
+
+```math
+Y_{11}=\frac{714011\sqrt2}{3081724},
+\qquad
+Y_8=\frac{180143}{770431},
+```
+
+and the opposite points satisfy
+
+```math
+Y_5=\frac{195695\sqrt2}{1540862},
+\qquad
+Y_2=\frac{343151}{1540862}.
+```
+
+The two-center identities are exact:
+
+```math
+\boxed{Y_{11}+Y_5=\frac{33\sqrt2}{92},}
+```
+
+and
+
+```math
+\boxed{Y_8+Y_2=\frac{21}{46}.}
+```
+
+Thus the optimized pair lies across adjacent center classes in the cycle
+
+```math
+11\longrightarrow8\longrightarrow5\longrightarrow2\longrightarrow11.
+```
+
+Since
+
+```math
+h_q=h_{11}=\frac32,
+\qquad
+h_r=h_8=0,
+```
+
+we have
+
+```math
+X_q=2^{3/2}Y_q,
+\qquad
+X_r=Y_r.
+```
+
+Directly,
+
+```math
+\boxed{
+X_q-2X_r
+=
+\frac{353725}{770431}
+>0.
+}
+```
+
+Therefore, using $A_i=DX_i-B$,
+
+```math
+\boxed{
+A_q-2A_r
+=
+D\frac{353725}{770431}+B
+>0.
+}
+```
+
+In the repo's integer normalization for this word,
+
+```math
+D=1073210383,
+\qquad
+B=177147,
+```
+
+so
+
+```math
+A_q-2A_r=492916072.
+```
+
+Two-center interpretation:
+
+The slack inequality is equivalent to
+
+```math
+2^{3/2}Y_q>2Y_r,
+```
+
+or
+
+```math
+\sqrt2\,Y_q>Y_r.
+```
+
+For the optimized pair,
+
+```math
+\sqrt2\,Y_q-Y_r
+=
+\frac{353725}{1540862}
+>0,
+```
+
+and
+
+```math
+X_q-2X_r
+=
+2(\sqrt2\,Y_q-Y_r).
+```
+
+The two-center identities reduce the four-point orbit to two variables, and
+the directed $\tau$-block transition between optimized center classes supplies
+the positive separation.
+
+Conclusion:
+
+The $N=4$ exceptional family is closed directly.  The broader lesson is that
+reflection centers provide dimensional reduction, while positivity comes from
+an oriented transition inequality between optimized center classes.
+
+The next general theorem target is:
+
+```math
+\boxed{
+\text{finite center system}
++
+\text{directed transition inequality}
+\Longrightarrow
+A_q-2A_r>0.
+}
+```
+
+For even $N\ge6$, the expected analogue is a finite system of centers
+
+```math
+L_0,\ldots,L_{N/2-1}
+```
+
+together with block transitions
+
+```math
+Y_{j+1}=A_jY_j+C_j,
+```
+
+leading to a finite linear inequality system for the optimized lower and
+upper center classes.
+
+---
+
+## Entry 21: General Even-Order Affine Center System
+
+The $N=4$ two-center picture extends exactly to every even affine orbit.  Let
+the relevant $\tau$-orbit have order $N=2r$, and after the phase-height
+conjugation write the correct $\tau$-block dynamics as
+
+```math
+Y_{j+1}=A_jY_j+C_j,
+\qquad
+j\in\mathbb Z/(2r)\mathbb Z .
+```
+
+The coefficients $A_j,C_j$ are complete ordinary-order block coefficients
+from one $\tau$-orbit point to the next; local endpoint forcing is not enough.
+
+Define half-orbit variables
+
+```math
+L_j=Y_j+Y_{j+r},
+\qquad
+Z_j=\frac{Y_j-Y_{j+r}}2 .
+```
+
+Then
+
+```math
+L_{j+r}=L_j,
+\qquad
+Z_{j+r}=-Z_j,
+```
+
+so the $2r$-state orbit reduces to an $r$-state center/displacement system.
+The exact paired recurrence is
+
+```math
+\begin{pmatrix}
+L_{j+1}\\
+Z_{j+1}
+\end{pmatrix}
+=
+\begin{pmatrix}
+\dfrac{A_j+A_{j+r}}2&A_j-A_{j+r}\\[2mm]
+\dfrac{A_j-A_{j+r}}4&\dfrac{A_j+A_{j+r}}2
+\end{pmatrix}
+\begin{pmatrix}
+L_j\\
+Z_j
+\end{pmatrix}
++
+\begin{pmatrix}
+C_j+C_{j+r}\\[1mm]
+\dfrac{C_j-C_{j+r}}2
+\end{pmatrix}.
+```
+
+Thus finite-center reduction is unconditional for even $N$.  Opposite-slope
+symmetry,
+
+```math
+A_{j+r}=A_j,
+```
+
+is the special case where the even and odd sectors decouple:
+
+```math
+L_{j+1}=A_jL_j+C_j+C_{j+r},
+\qquad
+Z_{j+1}=A_jZ_j+\frac{C_j-C_{j+r}}2.
+```
+
+Equivalently, with $K_j=C_j+C_{j+r}$ and
+$R_j=(C_j-C_{j+r})/2$, the diagonalized system is
+
+```math
+(I-T_A)L=K,
+\qquad
+(I+T_A)Z=-R.
+```
+
+The symmetric center field is inverted through $I-T_A$, while the
+antisymmetric displacement field is inverted through $I+T_A$.  This explains
+the hierarchy:
+
+```text
+N=2: one center and one displacement;
+N=4: two centers and two displacements;
+N=2r: an r-state even/odd affine system.
+```
+
+The normalized exact slack for an optimized transition $j\to j+1$ is
+
+```math
+\Phi_j=X_q-2X_r
+=
+\frac{w_jL_j}{2}
+-w_{j+1}L_{j+1}
++w_jZ_j
+-2w_{j+1}Z_{j+1},
+```
+
+where $w_j=2^{h_j}$.  Using
+$Z_{j+1}=A_jZ_j+R_j$ in the decoupled case gives
+
+```math
+\Phi_j
+=
+\frac{w_jL_j}{2}
+-w_{j+1}L_{j+1}
++
+\left(w_j-2w_{j+1}A_j\right)Z_j
+-2w_{j+1}R_j.
+```
+
+The branch closes whenever
+
+```math
+\Phi_j>-\frac BD,
+```
+
+and in particular under the stronger criterion $\Phi_j\ge0$.
+
+This reframes the terminal-full program: build the $\tau$-block monodromy,
+reduce even orbits to center/displacement variables, and prove the directed
+center-transition slack inequality.  The next diagnostic for even
+$N\ge6$ survivors is to compute $A_j-A_{j+r}$, $K_j$, $R_j$, $L_j$, $Z_j$,
+and the four slack contributions above.  If $A_j=A_{j+r}$, the branch inherits
+the clean even/odd splitting; otherwise the mismatch is the precise
+center-displacement coupling variable to control.
+
+---
+
+## Entry 22: Scalar Monodromy Slack Invariant
+
+The even-order center system has a shorter scalar form for a fixed optimized
+transition.  Let
+
+```math
+i_j=i_0+j\tau,
+\qquad
+N=2r,
+```
+
+and write the $\tau$-block recurrence as
+
+```math
+Y_{j+1}=A_jY_j+C_j.
+```
+
+If the baseline block sum is
+
+```math
+B_j=\sum_{t=0}^{\tau-1}b_{i_j+t},
+```
+
+then
+
+```math
+A_j=\frac{3^\tau}{2^{\tau+B_j}}.
+```
+
+Since $\tau=ms$, $u=mN$, and $\gcd(s,N)=1$, even $N=2r$ implies $s$ is odd
+and
+
+```math
+i_{j+r}\equiv i_j+\frac u2\pmod u.
+```
+
+Thus
+
+```math
+\frac{A_{j+r}}{A_j}=2^{B_j-B_{j+r}}.
+```
+
+So opposite-slope symmetry is exactly equality of opposite ordinary block
+baseline mass:
+
+```math
+A_{j+r}=A_j
+\Longleftrightarrow
+B_{j+r}=B_j.
+```
+
+With $\delta B_j=B_{j+r}-B_j$,
+
+```math
+A_{j+r}=2^{-\delta B_j}A_j.
+```
+
+The relative center/displacement coupling is therefore
+
+```math
+\frac{D_j}{S_j}
+=
+\frac{1-2^{-\delta B_j}}{1+2^{-\delta B_j}}
+=
+\tanh\!\left(\frac{\log 2}{2}\delta B_j\right).
+```
+
+This gives an exact quantitative meaning to baseline gluing cost.
+
+The displacement-sector operator notation also needs one correction.  In the
+opposite-slope case, the center sector is periodic but the displacement sector
+is antiperiodic:
+
+```math
+L_{j+1}=A_jL_j+K_j,
+\qquad
+W_{j+1}=A_jW_j+J_j,
+\qquad
+L_r=L_0,
+\qquad
+W_r=-W_0.
+```
+
+Consequently
+
+```math
+L_0
+=
+\frac{
+\displaystyle
+\sum_{t=0}^{r-1}K_t\prod_{s=t+1}^{r-1}A_s
+}{
+1-\mathcal A
+},
+\qquad
+W_0
+=
+-
+\frac{
+\displaystyle
+\sum_{t=0}^{r-1}J_t\prod_{s=t+1}^{r-1}A_s
+}{
+1+\mathcal A
+}.
+```
+
+The denominators $1-\mathcal A$ and $1+\mathcal A$ are the periodic and
+antiperiodic resolvents.
+
+For the optimized transfer
+
+```math
+q=i_j,
+\qquad
+r=i_{j+1}=q+\tau,
+```
+
+the center variables are not needed to state exact slack.  With
+$w_j=2^{h_{i_j}}$,
+
+```math
+\Phi_j=X_q-2X_r
+=
+\left(w_j-2w_{j+1}A_j\right)Y_j
+-2w_{j+1}C_j.
+```
+
+Define
+
+```math
+\Gamma_j=w_j-2w_{j+1}A_j.
+```
+
+If $\Gamma_j>0$, then the $B$-independent threshold is
+
+```math
+T_j=\frac{2w_{j+1}C_j}{\Gamma_j},
+```
+
+and $\Phi_j\ge0$ is equivalent to $Y_j\ge T_j$.
+
+Finally, let
+
+```math
+\Lambda=\prod_{s=0}^{2r-1}A_s
+```
+
+and let $\mathcal C_j$ be the full affine translation after one complete
+$2r$-block circuit starting at $j$.  Cyclic closure gives
+
+```math
+Y_j=\frac{\mathcal C_j}{1-\Lambda}.
+```
+
+Therefore
+
+```math
+\Phi_j
+=
+\frac{\mathscr S_j}{1-\Lambda},
+```
+
+where the scalar monodromy slack invariant is
+
+```math
+\boxed{
+\mathscr S_j
+=
+\Gamma_j\mathcal C_j
+-2w_{j+1}C_j(1-\Lambda).
+}
+```
+
+When $0<\Lambda<1$,
+
+```math
+\mathscr S_j>0
+\Longrightarrow
+A_q-2A_r>B>0.
+```
+
+More generally,
+
+```math
+A_q-2A_r>0
+\Longleftrightarrow
+D\mathscr S_j+B(1-\Lambda)>0.
+```
+
+This is the current best candidate for the weighted gluing invariant: it is
+block-dynamical, exact, and keeps the height information lost by support-only
+dominance.
+
+Probe target: evaluate $\delta B_j$, $\Gamma_j$, $\mathcal C_j$, and
+$\mathscr S_j$ on terminal-full even-orbit survivors.
+
+Probe implementation:
+
+```text
+tools/probe_even_affine_monodromy.py
+```
+
+The probe now defaults to the terminal-full column-floor decomposition.  If
+$S_i$ is the centered walk and $B_s$ is the floor of residue column $s$, set
+
+```math
+H_i=S_i-B_{i\bmod m},
+\qquad
+h_i=\max H-H_i,
+```
+
+and
+
+```math
+b_i=\frac zu+B_{i+1\bmod m}-B_{i\bmod m}.
+```
+
+Then
+
+```math
+g_i=b_i+h_i-h_{i+1}.
+```
+
+This is the repaired baseline mode for testing opposite-slope symmetry.  The
+older canonical coboundary mode is still available as a comparison, but it is
+not used for the slope-forcing question because it makes $b_i=z/u$ by
+definition.
+
+Repaired panel:
+
+```text
+working_data/even_affine_monodromy_repaired_panel_20260712.csv
+working_data/even_affine_monodromy_repaired_panel_20260712.md
+working_data/even_affine_monodromy_repaired_panel_20260712.log
+```
+
+The panel uses column-floor baseline mode, includes the known $N=4$ word, and
+reads the existing $N=4$ exact and high-order terminal-full census CSVs.  It
+accepted four terminal-full even rows, all presentations of the known $N=4$
+family, and found
+
+```math
+\delta B_j=0,
+\qquad
+\max_j|\delta B_j|=0,
+```
+
+so opposite block slopes agree in the repaired natural baseline coordinates:
+
+```math
+A_{j+r}=A_j.
+```
+
+For the representative
+
+```math
+g=(0,2,1,2,2,1,2,2,1,2,0,3),
+```
+
+and
+
+```math
+\Gamma_j=2.8217905133922705>0,
+```
+
+while
+
+```math
+\mathscr S_j=0.45912612545070536>0.
+```
+
+The scalar reconstruction matches the direct normalized slack:
+
+```math
+\Phi_{\mathscr S}=0.45912612550637233,
+\qquad
+\Phi_{\mathrm{direct}}=0.45912612550637238.
+```
+
+This is exactly
+
+```math
+\Phi_{\mathrm{direct}}
+=
+X_q-2X_r
+=
+\frac{353725}{770431}.
+```
+
+Thus the first scalar-invariant calibration agrees with the already validated
+two-center $N=4$ closure, and the repaired baseline audit confirms that
+opposite-slope equality is not merely an artifact of the canonical constant
+baseline on this panel.

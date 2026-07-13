@@ -26,16 +26,24 @@ conjecture, and modular divisibility probes.
 - `rho-local-ladder-terminal-full-work.md` — focused continuation ledger for
   the terminal-full all-active long-orbit debt: baseline coordinates,
   primitive-root descent, and carry-corrected skew-period targets.
-- `rho-local-ladder-results.md` — condensed theorem-facing result file for
+- `rho-local-ladder-results.md` — historical theorem-facing result file for
   established local-ladder lemmas, exact reductions, useful computational
-  findings, falsified routes, and the current proof chain.
+  findings, falsified routes, and the proof chain through the first monodromy
+  round.
+- `rho-local-ladder-results-v2.md` — preferred current result map organized
+  around terminal-full column-floor baselines, constant-slope $\tau$-block
+  monodromy, cyclic Green kernels, and scalar forcing-ratio repayment.
 - `rho-local-ladder-theory-directions.md` — theory-direction note specific to
   the $\rho$ local-ladder proof program: primitive quotient, orbit fibers,
   conservation, contact rigidity, ordinary gluing, weighted repayment, and
   finite exceptional families.
-- `rho-weighted-gluing-invariant-work.md` — active work ledger for the next
-  local-ladder research round: canonical gluing signatures, near-extremizer
-  tables, transport-saturation tests, and candidate weighted invariants.
+- `rho-weighted-gluing-invariant-work.md` — historical work ledger for the
+  weighted-gluing and first affine-monodromy round: canonical gluing
+  signatures, near-extremizer tables, transport-saturation tests, and
+  candidate weighted invariants.
+- `rho-monodromy-work.md` — active compact ledger for the current
+  affine-monodromy phase: terminal-full column-floor baselines, $\tau$-block
+  monodromy, center/displacement reduction, and scalar monodromy slack.
 - `rho-collatz-connection-directions.md` — bridge note from the $\rho$
   local-ladder rigidity picture to the larger Collatz cycle-exclusion subproblem,
   including floor loss, integer admissibility, contact rigidity, and
