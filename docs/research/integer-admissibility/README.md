@@ -1,5 +1,8 @@
 # Integer Admissibility Program
 
+**Current directions:**
+[`integer-admissibility-directions.md`](./integer-admissibility-directions.md)
+
 > **Status correction (2026-07-09).**  The layered proof program was found to
 > have a critical framing error: Layer 1 pertains to the AB mechanical word for
 > a given row, so the Layer 1→2 pathway establishes exclusion of the AB
@@ -19,12 +22,21 @@
 > **Bridge problem analysis:**
 > [`cycle-bridge-work.md`](./cycle-bridge-work.md)
 >
-> **Broader IA direction note:**
+> **Source direction note retained for provenance:**
 > [`../ab-minimax/ab-minimax-integer-obstruction-direction-note.md`](../ab-minimax/ab-minimax-integer-obstruction-direction-note.md)
 
 ---
 
 ## Contents
+
+### Current program directions
+
+**[`integer-admissibility-directions.md`](./integer-admissibility-directions.md)**
+
+Canonical forward-looking synthesis after the scope correction: AB-relative
+floor loss, near-equality entrance classification, obstruction atlas, RLL
+closure modules, reusable selector-phase low-entry infrastructure, and current
+priorities.
 
 ### Narrow proof — AB mechanical word obstruction
 
@@ -57,6 +69,7 @@ after the 2026-07-09 scope correction.
 
 ### Archive
 
-| Subfolder | Contents |
+| File or subfolder | Contents |
 |---|---|
-| `archive/` | Superseded proof outlines, early step-3/step-4 logs, and archived high-level program-direction documents |
+| [`archive/integer-admissability-program-directions.md`](./archive/integer-admissability-program-directions.md) | Archived general IAP directions; filename retains the historical misspelling |
+| `archive/` | Superseded proof outlines, early step-3/step-4 logs, and other archived high-level direction documents |

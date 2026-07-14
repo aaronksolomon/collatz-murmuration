@@ -1,7 +1,11 @@
 # AB Minimax and Integer Obstruction — Direction Note
 
 Date: 2026-07-09  
-Status: research-direction note; not a proof claim
+Status: source direction note; subsumed into the canonical current IA
+directions on 2026-07-14; not a proof claim
+
+Current synthesis:
+[`../integer-admissibility/integer-admissibility-directions.md`](../integer-admissibility/integer-admissibility-directions.md)
 
 ## Purpose
 
@@ -142,9 +146,11 @@ Current status:
 
 - global mechanical maximizer: proved;
 - oriented transfer lemma: proved;
-- primitive-row local ladder: proved in the current result ledger;
-- zero-return and repeated-chain identities: substantial exact algebra;
-- full nonprimitive local ladder: open.
+- zero-free and coprime-row local ladder: proved;
+- zero-return, return-rank, and affine-monodromy identities: substantial exact
+  algebra;
+- terminal-full $N=2$ and the known $N=4$ exceptional family: closed;
+- general primitive mixed zero-return repayment: open.
 
 If the full local ladder closes, it could give a stronger structural account of
 how mechanical necklaces sit at the top of fixed-row floor geometry.  That
@@ -162,7 +168,8 @@ the local-ladder order and the near-AB classification problem in §6 below.
 
 Primary sources:
 
-- [`../rho-cascade/rho-local-ladder-results.md`](../rho-cascade/rho-local-ladder-results.md)
+- [`../rho-cascade/rho-local-ladder-results-v3.md`](../rho-cascade/rho-local-ladder-results-v3.md)
+- [`../rho-cascade/rho-monodromy-work.md`](../rho-cascade/rho-monodromy-work.md)
 - [`../rho-cascade/rho-local-ladder-proof-work.md`](../rho-cascade/rho-local-ladder-proof-work.md)
 - [`../rho-cascade/unified-ladder-slack-characterization.md`](../rho-cascade/unified-ladder-slack-characterization.md)
 
@@ -235,8 +242,8 @@ $\mathcal H_i$ carries a Layer-2-like obstruction.
 
 Primary sources:
 
-- [`../integer-admissibility/abc-layer1-formal-proof-v2.md`](../integer-admissibility/abc-layer1-formal-proof-v2.md)
-- [`../integer-admissibility/abc-layer2-formal-proof.md`](../integer-admissibility/abc-layer2-formal-proof.md)
+- [`../integer-admissibility/ab-mechanical-obstruction-proof/abc-layer1-formal-proof-v2.md`](../integer-admissibility/ab-mechanical-obstruction-proof/abc-layer1-formal-proof-v2.md)
+- [`../integer-admissibility/ab-mechanical-obstruction-proof/abc-layer2-formal-proof.md`](../integer-admissibility/ab-mechanical-obstruction-proof/abc-layer2-formal-proof.md)
 - [`../integer-admissibility/cycle-bridge-work.md`](../integer-admissibility/cycle-bridge-work.md)
 
 ## 6. Missing bridges
@@ -273,6 +280,66 @@ future route needs one or more of the following:
 Without one of these bridges, the current Layer 2 and Lemma F machinery remains
 conditional on special AB-derived coordinates.  It does not apply to arbitrary
 cycle words in a row.
+
+## 6.1. Sharpened RLL entrance architecture
+
+The newer monodromy work suggests a more specific form of the near-AB
+classification bridge.  Define
+
+```math
+\Delta_{\rho,\min}(w)
+=
+\rho_{\min}(w_A)-\rho_{\min}(w),
+\qquad
+\Delta_m(w)=m_A-m(w)=\frac{\Delta_{\rho,\min}(w)}{D}.
+```
+
+The immediate floor-loss implication is exact:
+
+```math
+\Delta_m(w)>\{m_A\}
+\quad\Longrightarrow\quad
+\lfloor m(w)\rfloor<\lfloor m_A\rfloor.
+```
+
+Thus the natural entrance domain is the near-equality window
+
+```math
+0\le\Delta_m(w)\le\{m_A\}.
+```
+
+The target is not simply “near AB in Hamming distance.”  It is a structural
+classification of this window into return/contact systems, imprimitive
+quotients, finite move-template families, terminal-full affine-monodromy
+families, or additional classes revealed by exact data.
+
+The candidate unifying mechanism is a **Green-response dichotomy**.  Seek an
+exact AB-relative defect representation in which
+
+```math
+\text{large Green response}
+\Longrightarrow
+\text{floor loss},
+```
+
+whereas
+
+```math
+\text{anomalously small Green response}
+\Longrightarrow
+\text{cancellation identities and return rigidity}.
+```
+
+The second branch would provide the entrance into RLL's return-rank,
+stabilizer, and optimized monodromy machinery.  The current terminal-full
+Green kernel does not prove this global dichotomy; it is a model for the rigid
+branch.
+
+A directed census should therefore record exact $\Delta_{\rho,\min}$,
+$\Delta_m$, floor loss, root-aligned defect data, return rank, primitivity,
+terminal-full status, orbit order $N$, optimized $\Gamma$, and the Green margin
+$\mathcal R-\Theta$.  Its purpose is to discover the correct residual taxonomy,
+not to reconfirm that raw defect count or Hamming distance is insufficient.
 
 ## 7. Suggested framing for future work
 

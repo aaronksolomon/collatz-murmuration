@@ -357,9 +357,10 @@ points that are easy to lose behind the five headline corrections above.
   prose as well as the glossary; use **minimum neighborhood** for local
   geometry instead of the overloaded "lower envelope" wording. Repo-wide
   propagation remains a Stage 2 task.
-- [ ] During the Stage 3 restructure, keep the undergraduate mathematical
-  framework, proved structural results, data-supported phenomena, proof-status
-  ledger, glossary, and repository navigation visibly separated.
+- [x] Keep the undergraduate mathematical framework, proved structural
+  results, certified computations, data-supported phenomena, conditional
+  programs, open conjectures, glossary, and repository navigation visibly
+  separated through a claim-status key, section map, and local status labels.
 
 **Stage 2 — Repo-wide terminology refactor**
 
@@ -377,9 +378,8 @@ points that are easy to lose behind the five headline corrections above.
 
 **Stage 3 — Explainer restructure**
 
-- [ ] Split `integer-admissibility-explainer.md` into clearer genres:
-  mathematical framework, established structural results, data-supported
-  admissibility phenomena, current proof status, glossary, and repo pointers.
+- [x] Distinguish the explainer's genres in place with a claim-status taxonomy,
+  section-level status map, and local labels for mixed sections.
 - [ ] Decide whether the current monolithic explainer remains the overview or
   becomes a staging draft for the Layer 0/1/2 explainer series.
 - [ ] Rebuild the planned Layer 0/1/2 notebook outlines after the terminology

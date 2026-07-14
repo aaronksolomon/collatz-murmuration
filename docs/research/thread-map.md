@@ -21,14 +21,18 @@ selector space, $S=\{2,3,\infty\}$):
 - **C — Carry:** 2-adic integer admissibility; parity cylinder; terminal carry
   alignment; selector gap obstruction (L5-main).  Primary sources: `integer-admissibility/`.
 
-**Synthesis document:** `integer-admissibility/abc-program-directions.md`
+**Current broader direction note:**
+`integer-admissibility/integer-admissibility-directions.md`.
+
+**Relocated ABC layer directions:**
+`integer-admissibility/abc/abc-program-directions.md`.
 (ABC = Archimedean–Beatty–Carry).
 
 **Current result stack:**
 
-- `integer-admissibility/abc-layer0-results.md` — imported cold-row / survivor-strip handoff.
-- `integer-admissibility/abc-layer1-results.md` — parent-ray, determinant, and survivor-band handoff.
-- `integer-admissibility/abc-layer2-results.md` — parent-anchor clearance and word-perturbation handoff.
+- `integer-admissibility/abc/layer0/abc-layer0-results.md` — imported cold-row / survivor-strip handoff.
+- `integer-admissibility/abc/layer1/abc-layer1-results.md` — parent-ray, determinant, and survivor-band handoff.
+- `integer-admissibility/abc/layer2/abc-layer2-results.md` — parent-anchor clearance and word-perturbation handoff.
 
 **Historical arc:** The integer-supply program began as "Step 3" of an earlier
 three-step cycle-exclusion program (Step 1: row/denominator; Step 2:
@@ -92,6 +96,16 @@ Current framing:
 rho is the structured object;
 D | rho and realized integer near-returns behave like a sparse residue overlay.
 ```
+
+The RLL subprogram has a more specific role inside IA: it studies fixed-row
+$\rho_{\min}$ comparison geometry to classify extremal, return, contact, and
+gluing structure around potential admissible words.  Its ladder moves are not
+claimed to preserve $D\mid\rho$, nor are they an immediate cycle-exclusion
+algorithm.  Current sources are
+`rho-cascade/rho-local-ladder-results-v3.md`,
+`rho-cascade/rho-ll-directions.md`, and
+`rho-cascade/rho-ll-work.md`; the larger placement is in
+`integer-admissibility/integer-admissibility-directions.md`.
 
 The active route is therefore to push the dyadic affine cascade, Haar/Walsh
 recurrences, and row-conditioned moment theory as far as possible.  Hercher /
@@ -366,17 +380,19 @@ Terminal-carry rigidity (current proof route for floor-phase):
 
 Current written source:
 
-- `integer-admissibility/integer-admissability-program-directions.md`
-- `integer-admissibility/abc-program-directions.md`
-- `integer-admissibility/abc-layer0-results.md`
-- `integer-admissibility/abc-layer1-results.md`
-- `integer-admissibility/abc-layer2-results.md`
+- `integer-admissibility/archive/integer-admissability-program-directions.md`
+- `integer-admissibility/integer-admissibility-directions.md`
+- `ab-minimax/ab-minimax-integer-obstruction-direction-note.md` (source note)
+- `integer-admissibility/abc/abc-program-directions.md`
+- `integer-admissibility/abc/layer0/abc-layer0-results.md`
+- `integer-admissibility/abc/layer1/abc-layer1-results.md`
+- `integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `integer-admissibility/integer-admissibility-proof-outline-v4-frozen.md`
 - `integer-admissibility/lemma1-work/l1b-work.md`
 - `integer-admissibility/floor-phase-work/floor-phase-selector-work.md`
 - `integer-admissibility/floor-phase-work/floor-phase-selector-work-2.md`
 - `integer-admissibility/floor-phase-work/terminal-carry-rigidity-proof-work.md`
-- `integer-admissibility/abc-program-directions.md`
+- `integer-admissibility/abc/abc-program-directions.md`
 - `integer-admissibility/lemma5-work/lemma5b-final-scale-proof.md`
 - `integer-admissibility/lemma5-work/lemma5-cap-residue-sublemmas.md`
 - `integer-admissibility/lemma5-work/lemma5-cap3-followon-spike.md`

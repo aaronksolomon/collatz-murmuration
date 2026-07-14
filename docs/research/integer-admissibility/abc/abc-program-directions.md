@@ -6,11 +6,22 @@ and `ab-sturmian-layer-directions.md`; both originals archived.
 
 Related files:
 
-- [`carry-lemma-f-explore.md`](./carry-lemma-f-explore.md)
-- [`floor-phase-selector-work.md`](./floor-phase-selector-work.md)
-- [`integer-admissibility-proof-outline-v4-frozen.md`](./integer-admissibility-proof-outline-v4-frozen.md)
-- [`ab-layer0-work.md`](./ab-layer0-work.md)
-- [`cycle-length-bound-standalone.md`](../cycle-length-bound-standalone.md)
+- [`carry-lemma-f-explore.md`](./layer2/floor-phase-work/carry-lemma-f-explore.md)
+- [`floor-phase-selector-work.md`](./layer2/floor-phase-work/floor-phase-selector-work.md)
+- [`proof-outline-v4.md`](../selector-phase/proof-outline-v4.md)
+- [`ab-layer0-work.md`](./layer0/ab-layer0-work.md)
+- [`cycle-length-bound-standalone.md`](../../cycle-bounds/cycle-length-bound-standalone.md)
+
+---
+
+> **Scope note (2026-07-14).**  After the 2026-07-09 selection/coverage
+> correction, this file records directions for the AB-derived ABC obstruction
+> channel and possible extensions of it.  It is not a universal import from an
+> arbitrary hypothetical cycle word.  The broader active directions are in
+> [`../integer-admissibility-directions.md`](../integer-admissibility-directions.md),
+> and [`../../priorities.md`](../../priorities.md) is the authoritative current
+> queue.  The older general IAP directions are preserved in
+> [`../archive/integer-admissability-program-directions.md`](../archive/integer-admissability-program-directions.md).
 
 ---
 
@@ -345,6 +356,54 @@ main engine yet.
 
 Deliverable: S-adic target-avoidance theorem (Target E).
 
+### Parallel Entrance Branch — AB-Relative Near-Equality Classification
+
+The RLL program supplies a possible closure module for structured words, but
+ABC still needs an entrance theorem that starts with an arbitrary word in a
+theorem-scope row.  In canonical notation, let
+
+```math
+\rho_{\min}(w)=\min_j\rho_j(w),
+\qquad
+m(w)=\frac{\rho_{\min}(w)}{D},
+```
+
+and define the AB-relative losses
+
+```math
+\Delta_{\rho,\min}(w)
+=
+\rho_{\min}(w_A)-\rho_{\min}(w),
+\qquad
+\Delta_m(w)=m_A-m(w).
+```
+
+The ordinary floor-loss branch is
+
+```math
+\Delta_m(w)>\{m_A\}
+\quad\Longrightarrow\quad
+\lfloor m(w)\rfloor<\lfloor m_A\rfloor.
+```
+
+The residual set $0\le\Delta_m(w)\le\{m_A\}$ is the proposed entrance
+domain.  The target is a near-equality classification into explicit
+near-mechanical defect families, return/contact systems, imprimitive
+quotients, terminal-full monodromy families, or a newly identified finite-state
+class.  This target must not assume that small loss means small Hamming distance
+from the distinguished AB root; existing survivor experiments already make
+that coarse form implausible.
+
+The broader candidate mechanism is a Green-response dichotomy.  Seek an exact
+AB-relative defect response in which large response forces floor loss, while
+anomalously small response forces cancellation identities and hence return
+rigidity.  The terminal-full constant-slope Green kernel is evidence for the
+second branch, not yet a general AB-relative response theorem.
+
+Deliverable: an RLL entrance theorem, preceded by an exact near-equality census
+on convergent/theorem-scope rows.  This is a parallel classification branch;
+it does not replace the active Layer 2 parent-anchor clearance program.
+
 ---
 
 ## 3. Theorem Targets
@@ -412,6 +471,30 @@ $$
 \mathcal{P}_p\notin\mathcal{H}_p
 \quad\text{for all active phases in all sufficiently large theorem-regime rows.}
 $$
+
+### Group R — RLL Entrance And Green Response
+
+**Target R1 (Exact AB-relative response).** Express $\Delta_m(w)$ as an exact
+sum or Green pairing of directed defects from the AB mechanical word, with all
+root-alignment and interaction terms explicit.
+
+**Target R2 (Near-equality entrance theorem).** Classify every theorem-scope
+word satisfying
+
+```math
+0\le\Delta_m(w)\le\{m_A\}
+```
+
+into a finite or theorem-controlled list of return/contact, quotient, and
+affine-monodromy families.
+
+**Target R3 (Structured closure import).** For every family emitted by R2,
+either import a proved RLL closure result, prove the optimized distributed
+Green inequality, or discharge the family by an independent integer-
+admissibility obstruction.
+
+**Status of R1–R3:** Open.  They formalize a possible entrance route from the
+global AB layer to the existing RLL closure machinery.
 
 ---
 
@@ -607,6 +690,7 @@ Higher (C) layers append:
 | `ab-factor-carry-interface` | Map AB/Sturmian local factors to Lemma F bad-state families |
 | `ab-floor-loss-phase-atlas` | Full phase decomposition: outer/middle/terminal loss reasons |
 | `phase-carry-corridor-analysis` | Corridor width/persistence, exit depth/reason, branch count per phase |
+| `ab-rho-near-equality-census` | Exact AB-relative loss, floor loss, return rank, primitivity, terminal-full class, orbit order, and optimized Green margin |
 
 All reports use `--positive-d-only`.  For exploratory passes use `--entrance-stride 8`
 or `16`; drop to `--entrance-stride 1` only for theorem-facing evidence on specific
@@ -665,6 +749,7 @@ Near-bad / full-bad valuation-deficit dynamics
 Forced-branch / forced-corridor analysis
 Phase-atlas decomposition (outer / carry-corridor / terminal boundary loss)
 S-adic target-avoidance model (conceptual; after corridor objects stabilize)
+AB-relative near-equality census and RLL entrance-theorem classification
 ```
 
 ### Needs refinement
@@ -685,4 +770,6 @@ Pure beta-phase enumeration without carry mismatch.
 Fixed low-modulus badness statistics without full-depth valuation threshold.
 The naive prefix-branch residue R_i^B (collapses to Delta; tautological).
 Synthetic complement generation (secondary to phase-atlas mechanics).
+Raw Hamming distance, defect count, or centered range as a standalone
+  near-equality classifier.
 ```

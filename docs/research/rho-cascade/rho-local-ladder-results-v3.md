@@ -1,16 +1,28 @@
 # $\rho$ Local Ladder Results v3
 
 Date: 2026-07-14  
-Active work ledger: [`rho-monodromy-work.md`](./rho-monodromy-work.md)  
-Historical result ledgers:
+Active work ledger: [`rho-ll-work.md`](./rho-ll-work.md)
+Historical work and result ledgers:
+[`rho-monodromy-work.md`](./rho-monodromy-work.md),
 [`rho-local-ladder-results.md`](./rho-local-ladder-results.md) and
 [`rho-local-ladder-results-v2.md`](./rho-local-ladder-results-v2.md)
 
 This document is the standalone theorem-facing result file for the $\rho$
 local-ladder (RLL) program.  It collects the relevant proved identities,
 closed subcases, conditional reductions, falsified routes, computational
-evidence, and open targets from the two earlier result files and the current
-monodromy ledger.
+evidence, and open targets from the two earlier result files, the completed
+monodromy ledger, and the active RLL work ledger.
+
+RLL is a structural layer inside the larger Integer Admissibility (IA)
+program.  Its fixed-row comparisons help describe the extremal, return, and
+gluing structure of words that could remain admissible after the earlier IA
+filters.  It is not an immediate integer-cycle exclusion theorem, and an RLL
+ladder is not intended to be a path through words all satisfying
+$D\mid\rho$.  Divisibility, parity-cylinder supply, and integer closure remain
+conditions on the original IA candidate.  The canonical placement is
+[`../integer-admissibility/integer-admissibility-directions.md`](../integer-admissibility/integer-admissibility-directions.md),
+and the current RLL strategy is
+[`rho-ll-directions.md`](./rho-ll-directions.md).
 
 The main local-ladder statement is **not proved**.  In particular, the exact
 monodromy reduction does not by itself prove positivity of the remaining
@@ -115,6 +127,26 @@ The RLL conjecture asks for a monotone one-unit ascent from every other
 primitive necklace.  It is a statement about fixed-row $\rho_{\min}$
 geometry; by itself it is not a Collatz cycle-exclusion theorem and does not
 supply the integer divisibility condition $D\mid\rho(w)$.
+
+### Role inside the IA program
+
+The intended interface is
+
+```math
+\text{original potential IA word}
+\longrightarrow
+\text{AB-relative floor / near-equality classification}
+\longrightarrow
+\text{return, contact, or affine family}
+\longrightarrow
+\text{RLL comparison and rigidity results}.
+```
+
+The transfer in R3 is a comparison operation on the fixed-row word space.
+There is no claim that applying it to a divisible word produces another
+divisible word.  What IA imports from RLL is structural information about the
+candidate's location and neighboring comparison geometry, together with
+proved closure modules for families identified by the IA entrance theorem.
 
 ### Status vocabulary
 
@@ -1327,8 +1359,8 @@ use R24 for its baseline mass.  The formula for $\Gamma_j$ follows from
 $w_j/w_{j+1}=2^H$.
 
 **Status:** Proved identity.  The proposed universal height bound $H\ge1$
-is open and should be treated as a classification target, not a theorem.
-V2 Result 12 and monodromy Entry 1.
+is stronger than necessary.  The exact discrete classification of the
+$\Gamma_j\le0$ branch is given in R33.  V2 Result 12 and monodromy Entry 1.
 
 ### R28 — Forcing-Ratio Reformulation
 
@@ -1481,42 +1513,153 @@ resulting two-state system.
 the scalar invariant R26 is the more direct positivity test.  Historical
 RLL-35 and RLL-37.
 
-## 7. Current Empirical And Conjectural Monodromy Results
+## 7. Exact Post-Monodromy Simplifications
+
+### R31 — Exact Terminal-Full Height Repayment
+
+In terminal-full geometry, let
+
+```math
+Z=\{t:\Delta_t=0\}.
+```
+
+Then the barrier-coordinate identity in R9 reduces exactly to
+
+```math
+\boxed{
+\frac{A_q-2A_r}{B}
+=
+\sum_{\substack{1\le t<u\\\Delta_t=2}}
+\theta^t2^{h_t-1}
+-
+\sum_{\substack{1\le t<u\\\Delta_t=0}}
+\theta^t.
+}
+```
+
+Equivalently, the local-ladder target is the height-repayment inequality
+
+```math
+\boxed{
+\sum_{\substack{1\le t<u\\t\notin Z}}
+\theta^t2^{h_t-1}
+>
+\sum_{\substack{1\le t<u\\t\in Z}}
+\theta^t.
+}
+```
+
+**Proof.**  By plateau extremality, $h_t,k_t\ge0$.  If $\Delta_t=0$, then
+$h_t=k_t=0$ and the R9 summand is $1-2=-1$.  If $\Delta_t=2$, then
+$k_t=2-h_t$ and the summand is
+$2^{h_t}-2^{1-k_t}=2^{h_t-1}$.  Substitution in R9 gives the formula.
+
+**Status:** Proved in terminal-full geometry.  This is the simplest exact
+theorem-facing repayment form; the Green system reorganizes the same debt
+across $\tau$-blocks.
+
+### R32 — Common Baseline-Tail Kernel
+
+For the column-floor baseline in R23, every aligned $\tau$-block has the same
+baseline word.  More precisely, if $i_j=i_0+j\tau$, then
+
+```math
+b_{i_j+t}=b_{i_k+t}
+\qquad
+(0\le t<\tau)
+```
+
+for all block indices $j,k$.  Define
+
+```math
+F_t
+=
+b_{i_0+t}+1
++\sum_{\ell=t+1}^{\tau-1}(b_{i_0+\ell}+1)
+```
+
+and the positive kernel
+
+```math
+\kappa_t=3^{\tau-1-t}2^{-F_t}.
+```
+
+Then every complete block translation is
+
+```math
+\boxed{
+C_j=\sum_{t=0}^{\tau-1}\kappa_t2^{-h_{i_j+t}}.
+}
+```
+
+Thus successive block translations are evaluations of one fixed positive
+linear functional on their height profiles.  The baseline constructs the
+kernel but is not an independent comparison variable.
+
+**Proof.**  R23 makes $b$ $m$-periodic, while $\tau=md$ is divisible by $m$.
+Hence $b_{i_j+t}=b_{i_k+t}$.  Expanding the composed translation term in the
+$\tau$-step recurrence from R22 gives
+
+```math
+C_j
+=
+\sum_{t=0}^{\tau-1}
+3^{\tau-1-t}
+2^{-h_{i_j+t}}
+2^{-\left(b_{i_j+t}+1+
+\sum_{\ell=t+1}^{\tau-1}(b_{i_j+\ell}+1)\right)},
+```
+
+and the common-baseline identity yields the displayed kernel.
+
+**Status:** Proved.  This closes the former empirical baseline-tail identity
+and explains all zero baseline-tail differences in the audited panels.
+
+### R33 — Orbit Density And The Exact $\Gamma$ Criterion
+
+In terminal-full geometry, let $p$ be the number of active phases
+$\Delta_a=2$ on any $\tau$-orbit.  R13 implies that $p$ is independent of
+the orbit and
+
+```math
+\boxed{H=\frac{2p}{N}.}
+```
+
+Since $a=\lambda^{-d/N}$, the positivity condition in R27 becomes
+
+```math
+\boxed{
+\Gamma_j>0
+\quad\Longleftrightarrow\quad
+2p+d\log_2\lambda>N.
+}
+```
+
+Therefore the exact classification debt is the set of legal optimized
+terminal-full profiles satisfying
+
+```math
+2p+d\log_2\lambda\le N,
+```
+
+not the stronger sufficient condition $H\ge1$.
+
+**Proof.**  On each orbit, R13 gives
+$\sum_a\Delta_a=NH$.  Each of the $p$ active phases contributes $2$, so
+$2p=NH$.  Substitute this identity and $a=\lambda^{-d/N}$ into
+$2^{H-1}>a$ and take base-$2$ logarithms.
+
+**Status:** Proved equivalence.  Classification or exclusion of legal
+profiles in the nonpositive region remains open.
+
+## 8. Current Empirical And Conjectural Monodromy Results
 
 The claims in this section are deliberately separated from the proved
 results above.  They come from the abstract-state probes summarized in
 [`rho-monodromy-work.md`](./rho-monodromy-work.md), Entries 6–11.
+The former empirical baseline-tail identity is now proved as R32.
 
-### E1 — Baseline-Tail Equality
-
-For a compared predecessor block $-$ and distinguished block $+$, write the
-forcing exponent as
-
-```math
-E_t=h_t+F_t,
-\qquad
-F_t=b_t+1+\sum_{\ell=t+1}^{\tau-1}(b_\ell+1),
-```
-
-so that
-
-```math
-C=\sum_{t=0}^{\tau-1}3^{\tau-1-t}2^{-E_t}.
-```
-
-The candidate identity is
-
-```math
-\boxed{F^-_t=F^+_t\quad\text{for every }t.}
-```
-
-It held for all $886$ sampled abstract profiles in the first profile panel
-and for all $13{,}811$ edges in the larger selector panel.
-
-**Status:** Empirical candidate identity, not proved.  Its persistence across
-every tested edge makes it the strongest current structural conjecture.
-
-### E2 — Raw Predecessor Dominance Is Not Universal
+### E1 — Raw Predecessor Dominance Is Not Universal
 
 The broad claim
 
@@ -1533,7 +1676,7 @@ Predecessor dominance remains a valid sufficient mechanism and is proved for
 the known $N=4$ optimized family, but it is too strong to organize the
 general proof.
 
-### E3 — Optimized Distributed Green Margin
+### E2 — Optimized Distributed Green Margin
 
 The surviving theorem target is
 
@@ -1553,7 +1696,7 @@ target, not a proved result.  The panel contains rational abstract states as
 well as realizable words, so its counts are evidence about the reduced
 geometry rather than a census of legal RLL counterexamples.
 
-### E4 — Known $N=4$ Tail-Recovery Mechanism
+### E3 — Known $N=4$ Tail-Recovery Mechanism
 
 For the known $N=4$ optimized comparison, the baseline tails agree and the
 translation difference is entirely a height-profile effect.  There is one
@@ -1570,7 +1713,7 @@ The simplest stronger patterns all fail:
 template for other families.  Any general proof must allow temporary prefix
 debt and later weighted recovery.
 
-## 8. Falsified Or Superseded Routes
+## 9. Falsified Or Superseded Routes
 
 ### F1 — Pointwise Zero-Return Block Positivity
 
@@ -1629,7 +1772,7 @@ inequality while satisfying the distributed Green inequality.
 
 **Status:** Falsified.  The current target is E3.
 
-## 9. Open Obligations
+## 10. Open Obligations
 
 ### O1 — General Mixed Zero-Return Repayment
 
@@ -1651,19 +1794,18 @@ Close both remaining structural branches:
   below $1$;
 - constant-baseline even $N\ge6$ binary antipodal-step words.
 
-### O4 — Height / $\Gamma$ Classification
+### O4 — Orbit-Density / $\Gamma$ Classification
 
-Prove a sufficient height statement for the optimized edge, such as
-$H\ge1$, or classify the cases with $2^{H-1}\le a$.  R27 proves only the
-equivalence with centered block mass.
+Classify or exclude legal plateau-optimized terminal-full profiles satisfying
 
-### O5 — Baseline-Tail Identity
+```math
+2p+d\log_2\lambda\le N.
+```
 
-Prove E1 directly from column-floor periodicity and the precise
-predecessor/distinguished block alignment, or delimit the hypotheses under
-which it holds.
+R33 replaces the stronger proposed $H\ge1$ target with this exact discrete
+condition.
 
-### O6 — Optimized Distributed Green Inequality
+### O5 — Optimized Distributed Green Inequality
 
 Assuming $\Gamma_j>0$, prove
 
@@ -1675,13 +1817,13 @@ for the plateau-optimized edge, or prove only the weaker exact threshold
 $\mathcal R_j>\Theta_{\mathrm{exact}}$.  The immediate predecessor cannot be
 the sole mechanism in general.
 
-### O7 — Exceptional-Family Completeness
+### O6 — Exceptional-Family Completeness
 
 Determine whether the known $N=4$ family exhausts all legal primitive
 terminal-full $N=4$ cases under the full plateau audit.  R21 proves closure
 of the known family, not completeness of the census.
 
-## 10. Current Proof Map
+## 11. Current Proof Map
 
 ```mermaid
 flowchart TD
@@ -1694,18 +1836,21 @@ flowchart TD
     G --> H[Stabilizer descent when available]
     G --> I[N equals 2 weighted-phase closure]
     G --> J[Known N equals 4 monodromy closure]
-    G --> K[Column-floor affine conjugation]
-    K --> L[Constant block slope]
-    L --> M[Cyclic Green kernel]
-    M --> N[Exact scalar invariant]
-    N --> O[Optimized distributed Green inequality: open]
+    G --> K[Exact terminal-full height repayment]
+    G --> L[Column-floor affine conjugation]
+    L --> M[Common positive height kernel]
+    M --> N[Cyclic Green convolution]
+    N --> O[Exact scalar invariant]
+    C --> P[Plateau-shift barycentric inequalities]
+    P --> Q[Selector-duality certificate: open]
+    O --> Q
 ```
 
-The algebraic ingredients represented by R1–R30 are proved under their stated
+The algebraic ingredients represented by R1–R33 are proved under their stated
 hypotheses.  The route is not a complete proof of the main conjecture: the
-missing classification and positivity implications are listed in O1–O7.
+missing classification and positivity implications are listed in O1–O6.
 
-## 11. Coverage Crosswalk
+## 12. Coverage Crosswalk
 
 This table records where the historical results appear in v3.
 
@@ -1734,8 +1879,8 @@ This table records where the historical results appear in v3.
 | RLL-36 | R21 | Closed known $N=4$ family |
 | RLL-38 | R24–R28 | Strengthened to constant-slope Green form |
 | v2 Results 1–16 | R6, R8, R11–R29 | Retained and placed in dependency order |
-| Monodromy Entries 1–11 | R27–R29, E1–E4 | Exact algebra promoted; data labeled empirical |
+| Monodromy Entries 1–11 | R27–R33, E1–E3 | Exact algebra promoted; data labeled empirical |
 
 This crosswalk is a coverage aid, not an assertion that every historical
 formulation remains an active proof route.  The falsified claims are retained
-in Section 8 so that they are not accidentally reintroduced.
+in Section 9 so that they are not accidentally reintroduced.

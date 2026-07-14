@@ -141,6 +141,12 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 - **Proof-sequence files** may serve as intermediate skeletons that assemble
   established results in proof order before the full numbered derivations are
   written; label them as intermediate rather than formal proofs.
+- **Directions files** are the current forward-looking synthesis for a research
+  program, layer, or domain.  Keep them standalone enough to orient new work;
+  distinguish imported proved results from conjectural routes, state interfaces
+  and priorities, and link the governing work/results/proof files.  Update them
+  in place as strategy changes, date and label their status, and archive
+  superseded directions rather than leaving multiple files marked current.
 
 ---
 

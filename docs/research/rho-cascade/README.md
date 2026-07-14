@@ -35,19 +35,26 @@ conjecture, and modular divisibility probes.
   monodromy, cyclic Green kernels, and scalar forcing-ratio repayment.
 - `rho-local-ladder-results-v3.md` — preferred standalone theorem-facing result
   file: full fixed-row context, compact proofs and derivations, all relevant
-  historical RLL results, the constant-slope Green reduction, explicit
-  empirical/conjectural labels, open obligations, and a source crosswalk.
-- `rho-local-ladder-theory-directions.md` — theory-direction note specific to
-  the $\rho$ local-ladder proof program: primitive quotient, orbit fibers,
-  conservation, contact rigidity, ordinary gluing, weighted repayment, and
-  finite exceptional families.
+  historical RLL results, the constant-slope Green reduction, the common
+  height kernel, exact height-repayment and orbit-density simplifications,
+  explicit empirical/conjectural labels, IA context, open obligations, and a
+  source crosswalk.
+- `rho-ll-directions.md` — canonical current RLL direction synthesis:
+  selector-duality certificates, separable positive kernels, canonical
+  low-slack profiles, exact $\Gamma$ classification, legal/abstract empirical
+  separation, and the precise interface with IA.
+- `rho-local-ladder-theory-directions.md` — superseded historical direction
+  snapshot from the pre-selector/Green phase.
+- `rho-ll-work.md` — active append-only RLL work ledger after the monodromy
+  review and exact R31–R33 simplifications.
 - `rho-weighted-gluing-invariant-work.md` — historical work ledger for the
   weighted-gluing and first affine-monodromy round: canonical gluing
   signatures, near-extremizer tables, transport-saturation tests, and
   candidate weighted invariants.
-- `rho-monodromy-work.md` — active compact ledger for the current
-  affine-monodromy phase: terminal-full column-floor baselines, $\tau$-block
-  monodromy, center/displacement reduction, and scalar monodromy slack.
+- `rho-monodromy-work.md` — completed affine-monodromy-phase ledger:
+  terminal-full column-floor baselines, $\tau$-block monodromy,
+  center/displacement reduction, forcing-profile probes, and the first
+  selector/Green audit.
 - `rho-collatz-connection-directions.md` — bridge note from the $\rho$
   local-ladder rigidity picture to the larger Collatz cycle-exclusion subproblem,
   including floor loss, integer admissibility, contact rigidity, and

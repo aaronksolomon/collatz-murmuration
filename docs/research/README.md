@@ -153,20 +153,20 @@ Topic subfolders (each has its own `README.md`):
   used by the proof outline as E1-E7: triangular address, zero-tail itinerary,
   suffix residue, affine suffix, global shadow with the integer-cycle lift
   corollary, pullback fence, and witness-damage lemmas.
-- `integer-admissibility/integer-admissability-program-directions.md` is the
-  IAP program directions document (2026-06-26): reframes the program around
-  publishable subcases, hot/cold row distinction, certificate levels, survivor
-  funnel, and near-term proof tracks (floor-phase, v-step absorber, L5B lift,
-  rho-local ladder).
-- `integer-admissibility/abc-program-directions.md` is now the main proof-facing
-  synthesis for the active IAP route: Archimedean survivor-band geometry,
-  Beatty/Sturmian support structure, and carry/selector obstruction.
-- `integer-admissibility/abc-layer0-results.md`,
-  `integer-admissibility/abc-layer1-results.md`, and
-  `integer-admissibility/abc-layer2-results.md` are the current result-facing
-  status notes for the first three ABC layers.  Read these first for the
-  present state of the program; use the longer IAP directions doc for broader
-  framing and certificate strategy.
+- `integer-admissibility/archive/integer-admissability-program-directions.md`
+  preserves the archived general IAP directions document (2026-06-26); the
+  filename retains its historical misspelling.
+- `integer-admissibility/integer-admissibility-directions.md` is the canonical
+  current IA directions file after the July 2026 scope correction.
+- `ab-minimax/ab-minimax-integer-obstruction-direction-note.md` is a retained
+  source direction note for the bridge framing.
+- `integer-admissibility/abc/abc-program-directions.md` preserves and develops
+  the ABC layer-specific program directions.
+- `integer-admissibility/abc/layer0/abc-layer0-results.md`,
+  `integer-admissibility/abc/layer1/abc-layer1-results.md`, and
+  `integer-admissibility/abc/layer2/abc-layer2-results.md` are the result-facing
+  notes for the three ABC layers; their proved scope is the AB mechanical
+  obstruction channel, not arbitrary cycle-word coverage.
 - `integer-admissibility/lemma1-work/l1b-work.md` is the L1B branch working note: branch
   map, large-defect complement, HSE Case A/B status, terminal-deficit-1
   certificate data, v-step absorber, floor-phase reduction.
@@ -246,7 +246,7 @@ Topic subfolders (each has its own `README.md`):
 - `archive/integer-admissibility-program-status-2026-06-17.md` is the archived
   dated status snapshot from before the shifted-margin simplification.  Keep it
   for historical orientation, not as the current proof target.
-- `integer-admissibility/abc-program-directions.md` is the unified ABC program
+- `integer-admissibility/abc/abc-program-directions.md` is the unified ABC program
   synthesis (Archimedean–Beatty–Carry); covers core objects, layer structure,
   theorem targets, selector lift gap, forced corridor, and Lemma F model.
 - `integer-admissibility/hard-band-trajectory-scale-experiments.md` records the
@@ -315,6 +315,15 @@ Topic subfolders (each has its own `README.md`):
   slack, primitive-row proof, and the remaining nonprimitive obstruction.  The
   theorem is now treated as a working conjecture for the Hercher-$\rho$ bridge;
   proof closure should resume if that bridge proves useful.
+- `rho-cascade/rho-local-ladder-results-v3.md` is the current standalone RLL
+  result synthesis.  It places fixed-row comparison geometry explicitly inside
+  the larger IA program and separates proved reductions, empirical Green
+  margins, falsified routes, and open repayment/classification debts.
+- `rho-cascade/rho-ll-directions.md` and `rho-cascade/rho-ll-work.md` are the
+  current direction synthesis and append-only ledger.  RLL is treated as a
+  structural layer for understanding potential admissible words, not as an
+  admissibility-preserving mutation path or an immediate cycle-exclusion
+  theorem.
 - `rho-cascade/local-ladder-plain-english.md` is a non-technical summary of the local
   ladder conjecture: what $\rho$ is, why it matters, and what the conjecture
   says about fixed-row cyclic $\rho_{\min}$ geometry.  Intended as orientation

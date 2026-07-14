@@ -1,5 +1,9 @@
 # $\rho$ Monodromy Work
 
+Status: closed on 2026-07-14; active successor is
+[`rho-ll-work.md`](./rho-ll-work.md).  The original seed below is retained as
+the historical starting state for this append-only ledger.
+
 This is the active successor ledger to
 `rho-weighted-gluing-invariant-work.md`.  That prior ledger remains the
 historical record through the weighted-gluing and first affine-monodromy
@@ -1578,3 +1582,26 @@ Current interpretation:
    optimized $\Gamma>0$ edges satisfy it in the full selector panel (`150/150`).
 4. The remaining data/proof debt is to explain why plateau optimization plus
    $\Gamma>0$ forces the Green margin, while predecessor dominance may fail.
+
+## Entry 12: Ledger Transition And Exact Cleanup
+
+This monodromy-phase ledger closes here.  Its active successor is
+[`rho-ll-work.md`](./rho-ll-work.md), and the current strategy is
+[`rho-ll-directions.md`](./rho-ll-directions.md).
+
+Three exact consequences of the completed reduction were promoted to
+[`rho-local-ladder-results-v3.md`](./rho-local-ladder-results-v3.md):
+
+1. $m$-periodicity of the column-floor baseline and $\tau=md$ prove the
+   baseline-tail equality for every aligned $\tau$-block, giving one common
+   positive height kernel.
+2. Terminal-full barrier slack reduces exactly to active height repayment
+   minus zero-return debt.
+3. Orbit conservation gives $H=2p/N$ and the exact criterion
+   $\Gamma>0\Longleftrightarrow2p+d\log_2\lambda>N$.
+
+The next ledger begins with selector-duality certificates, the common
+separable height-kernel form, canonical low-slack profiles, and exact
+classification of the nonpositive-$\Gamma$ region.  RLL remains a structural
+comparison layer inside IA; no ladder path is asserted to preserve integer
+admissibility.

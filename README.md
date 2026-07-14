@@ -75,12 +75,15 @@ research notes. `docs/research/thread-map.md` gives the high-level map of
 active and parked threads with current status summaries. `docs/research/priorities.md`
 tracks the active mathematical experiment queue.
 
-For the current integer-admissibility route, the main proof-facing synthesis is
-`docs/research/integer-admissibility/abc-program-directions.md`. The present
-ABC status is summarized in
-`docs/research/integer-admissibility/abc-layer0-results.md`,
-`docs/research/integer-admissibility/abc-layer1-results.md`, and
-`docs/research/integer-admissibility/abc-layer2-results.md`.
+For the current integer-admissibility route, start with
+`docs/research/integer-admissibility/README.md`.  The canonical current
+directions are in
+`docs/research/integer-admissibility/integer-admissibility-directions.md`; the
+relocated ABC layer directions are in
+`docs/research/integer-admissibility/abc/abc-program-directions.md`.  The old
+general IAP directions file is preserved under
+`docs/research/integer-admissibility/archive/` after the July 2026 scope
+correction.
 
 Completed theorem notes: `docs/research/ab-minimax/ab-minimax-proof.md` (AB minimax),
 `docs/research/cycle-bounds/cycle-length-bound-proof.md` (finite cycle-length bound), and

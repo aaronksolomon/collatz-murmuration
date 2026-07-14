@@ -638,10 +638,49 @@ reviewed file.
 - **Status**: Proved
 
 #### Local Ladder Conjecture
-- **File**: rho-cascade/rho-local-ladder-proof-work.md, rho-cascade/rho-local-ladder-proof-targets-20260624.md, rho-cascade/unified-ladder-slack-characterization.md
-- **Content**: Every nonbalanced gap necklace $g$ in a positive-multiplier row admits an adjacent unit transfer $\tau$ such that $R(\tau g)>R(g)$, with unique endpoint at the balanced Christoffel/AB necklace.
+- **File**: rho-cascade/rho-local-ladder-results-v3.md
+- **Content**: Every primitive, mixed, nonbalanced gap necklace $g$ in a
+  positive-multiplier row admits an oriented adjacent unit transfer $g'$ such
+  that $R(g')>R(g)$; the balanced Christoffel/AB necklace is the unique global
+  endpoint.
 - **Status**: Open
-- **Note**: The primitive-row case ($\gcd(u,z)=1$) is Proved (Primitive Row Slack Theorem above). The nonprimitive case is Open; data-supported for all positive-multiplier rows through $u+z\le 18$ with zero violations.
+- **Note**: The current theorem-facing formulation is for primitive, mixed,
+  nonbalanced words.  Coprime rows, zero-free cases, terminal-full $N=2$, and
+  the known $N=4$ exceptional family are closed.  General mixed zero-return
+  repayment remains open.  RLL is fixed-row structural geometry inside IA,
+  not an admissibility-preserving mutation path.
+
+#### Exact Terminal-Full Height Repayment
+- **File**: rho-cascade/rho-local-ladder-results-v3.md (R31)
+- **Content**: In terminal-full geometry,
+  $(A_q-2A_r)/B=\sum_{\Delta_t=2}\theta^t2^{h_t-1}
+  -\sum_{\Delta_t=0,\,0<t<u}\theta^t$.
+- **Status**: Proved
+
+#### Common Baseline-Tail Kernel
+- **File**: rho-cascade/rho-local-ladder-results-v3.md (R32)
+- **Content**: Column-floor $m$-periodicity and $\tau=md$ make every aligned
+  $\tau$-block share one baseline tail, so
+  $C_j=\sum_t\kappa_t2^{-h_{j,t}}$ for a block-independent positive kernel
+  $\kappa$.
+- **Status**: Proved
+
+#### Orbit-Density / $\Gamma$ Criterion
+- **File**: rho-cascade/rho-local-ladder-results-v3.md (R33)
+- **Content**: If a terminal-full $\tau$-orbit contains $p$ active phases,
+  then $H=2p/N$ and
+  $\Gamma>0\Longleftrightarrow2p+d\log_2\lambda>N$.
+- **Status**: Proved
+
+#### Optimized Distributed Green Margin
+- **File**: rho-cascade/rho-local-ladder-results-v3.md (E2)
+- **Content**: The plateau-optimized implication
+  $\Gamma_j>0\Rightarrow\mathcal R_j>\Theta(a,H,N)$ is the current
+  monodromy sign target; raw predecessor dominance is too strong.
+- **Status**: Data-supported
+- **Note**: Held on all $150/150$ optimized $\Gamma$-positive edges in the
+  audited rational abstract selector panel.  The panel is a geometry audit,
+  not a census of legal integer gap words.
 
 #### Surplus Gap Inequality (Telescoping Form)
 - **File**: rho-cascade/rho-local-ladder-proof-work.md

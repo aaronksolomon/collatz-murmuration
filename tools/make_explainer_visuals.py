@@ -470,18 +470,18 @@ def fig3_supply_gap() -> None:
 
 
 def fig4_two_orbits() -> None:
-    """Schematic of the real orbit X_j vs integer residue orbit R_j."""
+    """Schematic of the rational orbit X_j vs integer residue orbit R_j."""
     fig, axes = plt.subplots(1, 2, figsize=(13, 5.5))
 
     n = 8  # illustration only
 
-    # --- Left: schematic of X_j (real) and R_j (integer) orbits ---
+    # --- Left: schematic of X_j (rational) and R_j (integer) orbits ---
     ax = axes[0]
 
     # Synthetic orbits for illustration
-    # Real orbit X_j: smooth-ish cyclic values in [0,1]
+    # Rational orbit X_j: smooth-ish cyclic values in [0,1]
     j_arr = np.arange(n)
-    # AB-like real orbit: stays fairly high
+    # AB-like rational orbit: stays fairly high
     X_ab = 0.55 + 0.15 * np.sin(2 * np.pi * j_arr / n + 0.3)
     # Scaled residue orbit R_j / M: where the integer lands in [0,1]
     # For AB, R_j / M is close to X_j (small gap)
@@ -579,7 +579,7 @@ def fig4_two_orbits() -> None:
     ax.set_title("The periodic closure-gap recurrence", fontsize=11)
 
     fig.suptitle(
-        "Figure 7: Schematic real and cylinder orbits — the gap that must close for a cycle",
+        "Figure 7: Schematic rational and cylinder orbits — the gap that must close for a cycle",
         fontsize=13,
         fontweight="bold",
         y=1.01,

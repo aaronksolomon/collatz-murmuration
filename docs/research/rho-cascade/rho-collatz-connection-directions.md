@@ -1,9 +1,12 @@
 # $\rho$ Work And Cycle-Exclusion Bridge Directions
 
 This note is about the bridge from fixed-row $\rho$ geometry to the larger
-Collatz cycle-exclusion problem.  It is intentionally separate from
-`rho-local-ladder-theory-directions.md`, which is specific to the local-ladder
-proof program.
+Collatz cycle-exclusion problem.  It is intentionally separate from the
+current RLL proof program in
+[`rho-ll-directions.md`](./rho-ll-directions.md).
+
+The canonical broader IA synthesis is
+[`../integer-admissibility/integer-admissibility-directions.md`](../integer-admissibility/integer-admissibility-directions.md).
 
 The goal is not to claim that the local-ladder theorem by itself excludes
 cycles.  The goal is to preserve the structural ideas that may transfer:
@@ -160,6 +163,12 @@ The important caution is that local-ladder ascent is a row geometry statement;
 integer admissibility is stricter and arithmetic.  The bridge requires
 additional divisibility/floor-loss lemmas.
 
+This caution should not be misread as a requirement that ladder moves preserve
+admissibility.  RLL is a comparison layer used to understand the fixed-row
+structure around an original potential admissible word.  IA must import that
+original word into an RLL-addressable family; it does not claim that every word
+on a monotone comparison path is itself divisible or cycle-admissible.
+
 ## Exceptional Compatible Geometries
 
 The $N=4$ terminal-full family is important evidence.  It is:
@@ -178,8 +187,9 @@ discharged by exact arithmetic or explicit slack bounds.
 ## Candidate Bridge Program
 
 1. **Keep exact $\rho$ results separate.**
-   Use `rho-local-ladder-results.md` as the source of proved local-ladder
-   lemmas and current theorem targets.
+   Use `rho-local-ladder-results-v3.md` as the standalone source of proved
+   local-ladder lemmas, closed subcases, empirical claims, and current theorem
+   targets.
 2. **Identify cycle-like contact structures.**
    Search for integer-admissibility analogues of zero returns, tight cuts,
    or pinned contacts.
@@ -193,6 +203,116 @@ discharged by exact arithmetic or explicit slack bounds.
    The $N=4$ terminal-full family is the model for how a small exceptional
    structure should be handled: identify it structurally, then prove direct
    repayment or arithmetic exclusion.
+
+The current RLL proof queue itself is maintained in
+[`rho-ll-directions.md`](./rho-ll-directions.md).  Arithmetic residue evolution
+along comparison moves may be explored as a downstream diagnostic, but it is
+not a prerequisite for RLL and should not replace the selector-repayment
+program.
+
+## Sharpened Entrance-Theorem Formulation
+
+The missing bridge is more precise than a general relation between $\rho$
+variation and floor loss.  Let
+
+```math
+\rho_{\min}(g)=\min_iF_i(g),
+\qquad
+m(g)=\frac{\rho_{\min}(g)}{D},
+```
+
+and let $g_A$ be the AB mechanical maximizer with floor $m_A=m(g_A)$.  Define
+
+```math
+\Delta_{\rho,\min}(g)
+=
+\rho_{\min}(g_A)-\rho_{\min}(g),
+\qquad
+\Delta_m(g)=m_A-m(g)=\frac{\Delta_{\rho,\min}(g)}{D}.
+```
+
+The immediate Archimedean branch is exact:
+
+```math
+\Delta_m(g)>\{m_A\}
+\quad\Longrightarrow\quad
+\lfloor m(g)\rfloor<\lfloor m_A\rfloor.
+```
+
+The bridge problem is therefore a near-equality classification on the
+residual window
+
+```math
+0\le\Delta_m(g)\le\{m_A\}.
+```
+
+A useful target is:
+
+```math
+\text{zero AB-relative floor loss}
+\Longrightarrow
+\begin{cases}
+\text{an explicitly classified near-mechanical defect family},\\
+\text{a nontrivial return/contact system},\\
+\text{an imprimitive quotient},\\
+\text{a terminal-full or other finite affine-monodromy family}.
+\end{cases}
+```
+
+This is an **entrance theorem** into the local-ladder machinery, not another
+local-ladder inequality.  The taxonomy is conjectural and must allow new
+families: existing weighted-survivor experiments show that raw defect count,
+centered range, and distance from the distinguished AB word do not by
+themselves classify tight survivors.
+
+## Green-Response Dichotomy
+
+The constant-slope Green kernel in terminal-full coordinates suggests a
+broader bridge mechanism.  Seek an exact AB-relative defect representation
+
+```math
+\Delta_m(g)=\langle K,\mathcal F(e)\rangle
+```
+
+or a finite sum of such responses, where $e$ records directed defects from the
+mechanical word and $K$ is the appropriate positive or signed Green kernel.
+The intended dichotomy is:
+
+```math
+\text{large Green response}
+\Longrightarrow
+\text{AB-relative floor loss},
+```
+
+while
+
+```math
+\text{anomalously small Green response}
+\Longrightarrow
+\text{cancellation identities and return rigidity}.
+```
+
+The first branch belongs to the Archimedean AB analysis.  The second should
+produce the contacts, rank constraints, and optimized affine monodromy that
+RLL can close.  No such general Green representation or dichotomy is currently
+proved; this is a research architecture for the missing entrance theorem.
+
+## Directed Near-Equality Census
+
+A first discriminating experiment should classify exact zero-floor-loss and
+small-$\Delta_m$ words in selected convergent or theorem-scope rows.  Record:
+
+- $\Delta_{\rho,\min}$, $\Delta_m$, and exact floor loss;
+- a root-aligned balance/defect representation, not only Hamming distance;
+- return/contact rank and terminal-full status;
+- primitivity and zero-transversal stabilizer;
+- orbit order $N$ and optimized $\Gamma$;
+- the optimized Green margin $\mathcal R-\Theta$ when defined.
+
+The purpose is taxonomy discovery: either the residual words concentrate in
+known rigid families, or the census identifies the missing family that an
+entrance theorem must include.  This should run in parallel with, not replace,
+the optimized Green-margin theorem attempt inside RLL.
 
 ## Working Bridge Principle
 

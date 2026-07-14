@@ -4,6 +4,9 @@ Active research queue for Collatz and generalized Collatz exploration. This
 document is separate from `TODO.md`, which tracks repository modernization,
 workspace cleanup, documentation, and code structure.
 
+Canonical IA strategy:
+`docs/research/integer-admissibility/integer-admissibility-directions.md`.
+
 Use this list for mathematical experiment sequencing. When a thread produces
 stable formulas, helper code, or regression examples, port those artifacts back
 into package modules, tests, or focused research notes.
@@ -11,12 +14,12 @@ into package modules, tests, or focused research notes.
 ## Current ABC / IAP Order (2026-07-04)
 
 The active proof-facing decomposition is now the **ABC program** in
-`docs/research/integer-admissibility/abc-program-directions.md`, with current
+`docs/research/integer-admissibility/abc/abc-program-directions.md`, with current
 result summaries in:
 
-- `docs/research/integer-admissibility/abc-layer0-results.md`
-- `docs/research/integer-admissibility/abc-layer1-results.md`
-- `docs/research/integer-admissibility/abc-layer2-results.md`
+- `docs/research/integer-admissibility/abc/layer0/abc-layer0-results.md`
+- `docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md`
+- `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 
 Current picture:
 
@@ -52,22 +55,38 @@ backstop** rather than the presumptive active bottleneck.
    theorem-scope candidates survive Layer 2 long enough to enter a genuine
    Lemma F regime at all.
 
-4. **Layer 1.5 terminal-language closure**
+4. **Parallel AB-relative near-equality / RLL entrance audit**
+   On selected convergent and theorem-scope rows, classify exact zero-floor-loss
+   and smallest-$\Delta_m$ words by return rank, primitivity, terminal-full
+   status, orbit order, and optimized Green margin.  The goal is to test the
+   entrance-theorem shape
+
+   ```math
+   \text{anomalously small AB-relative response}
+   \Longrightarrow
+   \text{return or affine-monodromy rigidity}.
+   ```
+
+   Keep this parallel and diagnostic: do not displace the Layer 2 theorem
+   upgrade, and do not reuse raw Hamming distance or defect count as the main
+   classifier.
+
+5. **Layer 1.5 terminal-language closure**
    Push the AB/Sturmian local-state and terminal-factor interface far enough to
    describe the residual post-Layer-2 state space cleanly.  This is still
    useful, but now mainly to prove that the terminal regime is sharply
    constrained or unreachable.
 
-5. **D3/L5B theorem-lift audit**
+6. **D3/L5B theorem-lift audit**
    Finish scope cleanup for the local no-shield lemma: theorem-scope suffix
    length, endpoint ties, singleton leakage, and finite-front handling.
    This remains a good lower-risk theorem branch.
 
-6. **Large-defect complement and L1B routing**
+7. **Large-defect complement and L1B routing**
    Keep this as a genuine open branch, but evaluate it against the sharper ABC
    layer picture rather than the older undifferentiated IAP framing.
 
-7. **Lemma F**
+8. **Lemma F**
    Demoted to contingent residual theory.  Resume only if probes produce real
    post-Layer-2 terminal-boundary survivors or if Layer 1.5 classification
    makes a short unreachability argument impossible.
@@ -77,6 +96,10 @@ backstop** rather than the presumptive active bottleneck.
 - The main open front is no longer “close Lemma F first.”
 - The main open front is “show Layer 2 closes the active channel before the
   terminal carry theory ever becomes dynamically relevant.”
+- In parallel, the $\rho$ program can test a distinct entrance theorem:
+  substantial AB-relative Green response gives floor loss, while anomalously
+  small response forces a rigid family that RLL or integer admissibility can
+  close.  This is conjectural and currently a classification experiment.
 - The best residual theorem shape is:
 
   ```text
@@ -104,4 +127,3 @@ current queue:
 Earlier ranking decisions, completed probe tracks, and parked threads are
 preserved in
 [historical_research_outline.md](historical_research_outline.md).
-

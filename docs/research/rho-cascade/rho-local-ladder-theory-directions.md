@@ -1,5 +1,10 @@
 # $\rho$ Local-Ladder Theory Directions
 
+Status: superseded on 2026-07-14 by
+[`rho-ll-directions.md`](./rho-ll-directions.md).  Retained as a historical
+direction snapshot; do not treat its support-polynomial target or queue as the
+current program.
+
 This note records theory-facing directions for the $\rho$ local-ladder proof
 program.  It is not a proof ledger.  Exact statements, proofs, falsified
 routes, and current theorem targets belong in `rho-local-ladder-results.md`.
