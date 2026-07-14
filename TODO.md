@@ -230,16 +230,189 @@ two-determinant repair addendum.
 - [x] `probe_abc_layer2_l2r28_theorem_checklist.py` — theorem-facing finite critical-window checklist
 - [x] `abc-layer2-work-03.md` — blackboard ledger for this session
 
+### IAP Terminology and Explainer Correctness Reset (2026-07-13)
+
+Added after external review of
+`docs/explanations/integer-admissibility-explainer.md`. Treat this as a
+multi-stage cleanup before expanding the explainer series. Goal: make the
+public-facing explainers and canonical research notes agree on scope, theorem
+status, row domains, and terminology.
+
+**Current IA explainer terminology decisions**
+
+These boxes record implementation in
+`docs/explanations/integer-admissibility-explainer.md`. Repo-wide propagation
+remains separately tracked in Stage 2.
+
+- [x] Adopt a stable root/necklace convention:
+  - `word` / `rooted word` for an ordered binary string with a chosen start;
+  - `necklace` for a cyclic equivalence class of rotations;
+  - state AB uniqueness as "unique floor-maximizing necklace", with rooted
+    maximizers exactly its cyclic rotations.
+- [x] Standardize the AB-supported row domain:
+  `1/2 <= u/n < 1/log_2(3)` for positive-denominator A/B block rows, with
+  `a = 2n - 3u >= 0` and `b = 2u - n >= 0`.
+- [x] Separate `parity word` from `branch word`: integer trajectories have
+  parity words; rational branch compositions use branch labels, with
+  odd-denominator parity explained only when needed.
+- [x] Replace loose "cocycle" usage:
+  - local multiplier `a_j`;
+  - segment multiplier `A(j,k)`;
+  - one-period multiplier `A_cyc`;
+  - first-order nonhomogeneous periodic recurrence for
+    `g_{j+1} - a_j g_j = kappa_j`;
+  - reserve "cocycle", "monodromy", and "twisted coboundary" for specialist
+    research contexts where those abstractions do actual work.
+- [x] Fix proof-status labels in the current explainer: Layer 0 and Layer 1 are
+  unconditional in the narrow AB mechanical program; Layer 2 remains
+  conditional on named debts unless the canonical proof file is updated to
+  close them.
+- [x] Standardize empirical/proved language in the current explainer: use
+  `Proved`, `Data-supported`, `Certified`, `Open`, and `Conditional` consistently with
+  `docs/research/theory-result-index.md`; avoid presenting probe-consistent
+  null models as theorems.
+
+**Stage 0 — Audit and source of truth**
+
+- [x] Start `docs/research/symbol-glossary.md` as the working canonical symbol
+  glossary, seeded from the IA explainer glossary, and link it from `AGENTS.md`.
+- [ ] Make a terminology audit table in
+  `docs/research/integer-admissibility/terminology-cleanup.md` covering:
+  AB-supported rows, rooted words/necklaces, branch/parity words, fixed-point
+  profiles, cylinder residues, transport/cocycle terms, and proof-status
+  labels.
+- [ ] Identify canonical source docs for each term/theorem and mark stale or
+  superseded docs, without rewriting archived originals.
+- [x] Cross-check the current explainer against:
+  `ab-minimax/ab-minimax-proof.md`,
+  `ab-mechanical-obstruction-proof/ab-obstruction-proof-v2.md`,
+  `integer-admissibility/cycle-bridge-work.md`, and
+  `theory-result-index.md`.
+
+**Stage 1 — Immediate correctness pass on current explainer**
+
+- [x] Restrict AB construction and AB minimax statements to the AB-supported
+  positive-denominator strip.
+- [x] Rewrite the AB minimax proof sketch so run normalization covers both
+  long zero-runs and long one-runs before reducing to `A=10`, `B=110` blocks.
+- [x] Replace "unique AB word" claims with necklace/rooted-rotation language.
+- [x] Correct the opening proof-status box and §10 so the narrow AB result is
+  described as routed through Layers 0-1 and reduced to explicit Layer 2 debts,
+  not as a completed cycle exclusion unless the debts are actually closed.
+- [x] Soften divisibility-null language to "observed / data-supported /
+  consistent with random-residue null model" unless a theorem is cited.
+- [x] Rewrite §4 as a first-order nonhomogeneous recurrence with periodic
+  coefficients and a periodic boundary condition;
+  remove or sharply shorten the algebraic-topology detour.
+- [x] Clarify that each canonical residue is defined modulo `2^n`, while the
+  one-step transition between rotated roots is determined only modulo
+  `H=2^(n-1)`; choosing the next representative introduces the bounded
+  carry/source term.
+- [x] Define exact return quality as `Q_j = +infinity` when the return gap is
+  zero; use large finite `Q_j` only for near-returns.
+- [x] Tighten shadow/phase claims by stating selector/minimum-phase and sign
+  hypotheses explicitly; mark remaining phase-location claims as empirical.
+- [x] Reserve capital `Q` for return quality (`Q_j`, threshold `Q_min`) and
+  rename other collided uses in the IA explainer: determinant parent
+  `U_par/V_par`, selector entrance `Y_b`, AB parent-anchor interval
+  `\mathcal A_p`, selector harmful-middle interval `\mathcal M_p`,
+  atlas cells `\mathcal C_i`.
+
+**Original review coverage ledger**
+
+This ledger covers the remaining recommendations from the comprehensive GPT
+review, including the smaller §1, Green-kernel, shadow, naming, and organization
+points that are easy to lose behind the five headline corrections above.
+
+- [x] Replace the inaccurate "independent sub-problems" framing with the two
+  possible counterexample behaviors, and call `T_0,T_1` the shortcut Collatz
+  branches rather than the fully accelerated odd-only map.
+- [x] Distinguish rational branch words from integer parity words throughout
+  the opening construction; describe the rational object as a branch-labeled
+  cycle rather than assuming its labels are already realized integer parities.
+- [x] Rename `rho(w)` the rooted-word **translation numerator**, retain
+  **rooted cycle numerator** only in the fixed-point context, and define the
+  phase-indexed translation-numerator profile because `rho` is root-dependent.
+- [x] In the Green-kernel section, derive the flip-forcing identity, distinguish
+  the local multiplier from segment and one-period multipliers, note that
+  `A_Delta=A_cyc` for row-preserving comparisons, and avoid claiming that the
+  representation is indispensable to every possible proof.
+- [x] Use the positive-denominator inequality itself instead of the ambiguous
+  geometric phrase "above the critical line".
+- [x] Standardize the current explainer's main overloaded terms: **cyclic
+  profile** for `(X_j)`, **floor** for its minimum, **entry exponent** for
+  `log_2 R_j`, and separate notation for return quality, determinant parents,
+  parent-anchor intervals, harmful-middle intervals, and atlas cells.
+- [x] Correct the shadow discussion so a small floor controls `X_B` only under
+  a minimum-phase/selector hypothesis, and any deviation-sign restriction is
+  stated as a branch hypothesis rather than a consequence of the identity.
+- [x] Derive the branch-dependent normalized carry-source range in the
+  explainer from the supported modulus-loss identity
+  `R_{j+1} = T_{w_j}(R_j) + kappa_j H`: `kappa_j in {0,1}` on zero branches
+  and `kappa_j in {-2,-1,0,1}` on one branches.
+- [x] Audit imported exact statements in the Green/carry and triangular-address
+  sections for canonical lemma links, so readers can distinguish short local
+  derivations from proof results imported from research notes.
+- [x] Reserve **cyclic profile** and **floor** in the current explainer's main
+  prose as well as the glossary; use **minimum neighborhood** for local
+  geometry instead of the overloaded "lower envelope" wording. Repo-wide
+  propagation remains a Stage 2 task.
+- [ ] During the Stage 3 restructure, keep the undergraduate mathematical
+  framework, proved structural results, data-supported phenomena, proof-status
+  ledger, glossary, and repository navigation visibly separated.
+
+**Stage 2 — Repo-wide terminology refactor**
+
+- [ ] Update non-archived explanation docs under `docs/explanations/` to the
+  new terminology, especially `layer2a-*`, `layer2b-*`, `layer2c-*`,
+  `layer2d-*`, and `d1-d3-routing-explainer.md`.
+- [ ] Update non-archived research READMEs and canonical proof summaries under
+  `docs/research/integer-admissibility/`, `docs/research/ab-minimax/`, and
+  `docs/research/rho-cascade/` where they use stale AB/cocycle/status wording.
+- [ ] Update `docs/research/theory-result-index.md` entries if any result
+  status changes from the cleanup.
+- [ ] Search tools and tests for user-facing terminology strings; rename only
+  CLI/output labels where the old term would mislead, preserving code APIs
+  unless a separate migration is worth it.
+
+**Stage 3 — Explainer restructure**
+
+- [ ] Split `integer-admissibility-explainer.md` into clearer genres:
+  mathematical framework, established structural results, data-supported
+  admissibility phenomena, current proof status, glossary, and repo pointers.
+- [ ] Decide whether the current monolithic explainer remains the overview or
+  becomes a staging draft for the Layer 0/1/2 explainer series.
+- [ ] Rebuild the planned Layer 0/1/2 notebook outlines after the terminology
+  reset, so visualizations teach the corrected vocabulary from the start.
+- [ ] Keep empirical panels adjacent to status caveats and raw-data/probe links.
+
+**Stage 4 — Completeness and consistency sweep**
+
+- [ ] Add a lightweight doc lint checklist for major explainers:
+  row-domain stated, rooted/necklace distinction stated, proof status stated,
+  empirical claims labeled, canonical references linked, and archived sources
+  not cited as current unless explicitly marked.
+- [ ] Run a repo-wide grep checklist before each explainer release:
+  `unique AB word`, `positive-denominator row`, `cocycle condition`,
+  `cycle exclusion`, `proof complete`, `divisibility turns out`,
+  `integer admissibility = divisibility`.
+- [ ] Re-read all non-archived IAP docs after the terminology pass and log
+  remaining inconsistencies in this TODO section rather than scattering notes.
+- [ ] Only after the terminology reset, resume figure/notebook generation for
+  the Layer 0/1/2 explainer series.
+
 ### Explainer Document Series — Layer 0 → Layer 2 (2026-07-06)
 
-Following the closure of the cycle subproblem's main obstruction chain
-(`docs/research/integer-admissibility/checkpoint-note-2026-07-05.md`), write three
-self-contained explainer documents covering the full layer 0 → layer 2 proof approach.
+Following the 2026-07-09 scope correction, treat this section as the explainer
+build plan to resume **after** the terminology and correctness reset above.
+The target is three self-contained documents covering the narrow AB mechanical
+obstruction program, the conditional Layer 2 debts, and the bridge problem
+needed for any full cycle result.
 
 **Target audience: advanced undergraduate mathematics.** This means the explainers must do
 the extra lifting to introduce every non-elementary concept from scratch: Beatty sequences,
 continued fractions and Farey neighbors, Sturmian sequences and the cylinder interval picture,
-rotation coding, cocycles and transport, Christoffel words and their combinatorial structure,
+rotation coding, segment multipliers and periodic recurrences, Christoffel words and their combinatorial structure,
 centered walks and lower-record conditions, and the Layer 2 forbidden-arc geometry. No
 graduate-level prior knowledge assumed.
 
@@ -266,7 +439,7 @@ New visualizations required:
 2. **Beatty/support-gap bar chart** — color-coded strip showing g_j ∈ {1,2} for a small row;
    highlight the main cylinder band [n−u, n−u+M). Needed for Layer 1.
 3. **CF convergent tree diagram** — show the Stern–Brocot / CF tree path to a near-critical
-   row; highlight the CF parent P/Q_par and the semiconvergent chain. Needed for Layer 1.
+   row; highlight the determinant parent U_par/V_par and the semiconvergent chain. Needed for Layer 1.
 4. **Forbidden arc diagram** — unit circle with arc [0,R) shaded; plot the intercept β_i
    values and show they land outside the forbidden zone. Concretizes Lemma B. Needed for Layer 2.
 5. **Centered walk staircase** — plot C_j = Σ(c_k − λ*) for a small Christoffel word;
@@ -298,9 +471,9 @@ do not assume prior knowledge):
   why δ = (j−1)n − (p−2)u is an integer and lives in [0, M)
 
 *Layer 2 notebook prerequisites:*
-- Transport cocycles: what it means to "transport" a value along a word segment; the
-  segment multiplier Π_s and offset c_s as a cocycle over the shift; why cocycles add
-  when segments concatenate
+- First-order periodic recurrences: local and segment multipliers, repeated
+  substitution around one period, and how segment products compose when
+  segments concatenate
 - Green transport and profile response: how a small word perturbation (flip) propagates
   through the cyclic profile via the Green function; intuition via a concrete flip example
 - Christoffel words: definition as balanced binary words; connection to Beatty sequences
@@ -328,7 +501,7 @@ Layer 1 notebook: `notebooks/nb explainers/layer1_sturmian_cylinder_mechanics.ip
 - Interactive: choose a row, see CF tree path, cylinder arcs, and active phase highlighted
 
 Layer 2 notebook: `notebooks/nb explainers/layer2_christoffel_obstruction.ipynb`
-- Transport cocycles → Green response → three-term decomposition (G_prof + σ_Δ + T_drift)
+- Periodic recurrence → Green response → three-term decomposition (G_prof + σ_Δ + T_drift)
 - Valley Band Lemma: interactive demo on small words showing min always at A→B boundary
 - Run-skeleton reduction: derive binary Christoffel structure c_i ∈ {0,1}
 - Christoffel words primer with examples; centered walk C_j on concrete words
@@ -360,7 +533,7 @@ Standalone docs (written after notebooks are clean, using the notebook figures):
       with convergent tree; rotation-circle with cylinder arc intervals; support-gap bar
       chart; main cylinder 2212121 demo; determinant-one forcing; triangular address grid
 - [ ] Build `notebooks/nb explainers/layer2_christoffel_obstruction.ipynb` — transport
-      cocycle primer; Green response on concrete flip; Valley Band Lemma demo; run-skeleton
+      via a periodic-recurrence primer; Green response on concrete flip; Valley Band Lemma demo; run-skeleton
       derivation; Christoffel word primer; centered walk staircase; endpoint-root set;
       forbidden arc / Lemma B diagram; reflected cut i_h demo; proof debt status
 - [ ] Convert layer0 notebook to `docs/explanations/layer0-explainer.md`

@@ -53,6 +53,7 @@ after the 2026-07-09 scope correction.
 | File | Contents |
 |---|---|
 | `cycle-bridge-work.md` | Bridge problem analysis: scope correction, open bridge problem, research directions, bridge ledger |
+| `closure-gap-results.md` | Exact parity-cylinder, one-step modulus-loss, carry-alphabet, and periodic closure-gap results |
 
 ### Archive
 

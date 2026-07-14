@@ -125,11 +125,30 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 - `docs/` for notes, references, and archived design material.
 - Do not retroactively edit ADR original decisions — append addendums only.
 
+**Research document types**
+
+- **Work files** are collaborative, append-only ledgers.  Begin with a seed
+  context/intro section, then add sequentially numbered entries at EOF; do not
+  rewrite earlier entries to reconcile later work.
+- **Results files** distill work ledgers into compact, polished, standalone
+  statements with enough problem-space/layer/domain context to be read alone.
+  Include clear derivations or proof steps and label every claim by status.
+  Central open conjectures and empirical results may be included when clearly
+  labeled; retain falsified or discarded results when they materially clarify
+  the surviving problem or prevent reuse of a failed route.
+- **Proof files** formalize established results with numbered proof steps and
+  explicit markers for imported theorems/lemmas/results and unresolved debts.
+- **Proof-sequence files** may serve as intermediate skeletons that assemble
+  established results in proof order before the full numbered derivations are
+  written; label them as intermediate rather than formal proofs.
+
 ---
 
 ## Math Notation (`docs/research/`)
 
 Research notes use `$...$` inline and fenced ` ```math ``` ` display blocks.
+For project-wide Collatz notation and reserved symbols, read
+`docs/research/symbol-glossary.md` before introducing new central symbols.
 
 | Item | Correct | Wrong |
 |---|---|---|

@@ -1,4 +1,5 @@
 from fractions import Fraction
+from itertools import product
 
 from tools.profile_parity_cylinders import (
     apply_word,
@@ -16,6 +17,27 @@ def test_parity_cylinder_residue_realizes_word() -> None:
     for bit in word:
         assert value & 1 == bit
         value = (3 * value + 1) // 2 if bit else value // 2
+
+
+def test_rotated_residue_transition_has_branch_dependent_carry_range() -> None:
+    allowed = {0: {0, 1}, 1: {-2, -1, 0, 1}}
+    seen = {0: set(), 1: set()}
+
+    for length in range(2, 7):
+        half_modulus = 1 << (length - 1)
+        for word in product((0, 1), repeat=length):
+            residues = tuple(parity_cylinder_residue(word[root:] + word[:root]) for root in range(length))
+            for root, bit in enumerate(word):
+                residue = residues[root]
+                branch_value = residue // 2 if bit == 0 else (3 * residue + 1) // 2
+                difference = residues[(root + 1) % length] - branch_value
+
+                assert difference % half_modulus == 0
+                kappa = difference // half_modulus
+                assert kappa in allowed[bit]
+                seen[bit].add(kappa)
+
+    assert seen == allowed
 
 
 def test_apply_word_rejects_wrong_cylinder() -> None:

@@ -30,9 +30,13 @@ conjecture, and modular divisibility probes.
   established local-ladder lemmas, exact reductions, useful computational
   findings, falsified routes, and the proof chain through the first monodromy
   round.
-- `rho-local-ladder-results-v2.md` — preferred current result map organized
+- `rho-local-ladder-results-v2.md` — historical compact result map organized
   around terminal-full column-floor baselines, constant-slope $\tau$-block
   monodromy, cyclic Green kernels, and scalar forcing-ratio repayment.
+- `rho-local-ladder-results-v3.md` — preferred standalone theorem-facing result
+  file: full fixed-row context, compact proofs and derivations, all relevant
+  historical RLL results, the constant-slope Green reduction, explicit
+  empirical/conjectural labels, open obligations, and a source crosswalk.
 - `rho-local-ladder-theory-directions.md` — theory-direction note specific to
   the $\rho$ local-ladder proof program: primitive quotient, orbit fibers,
   conservation, contact rigidity, ordinary gluing, weighted repayment, and
