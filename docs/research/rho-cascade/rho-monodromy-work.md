@@ -1,7 +1,7 @@
 # $\rho$ Monodromy Work
 
 Status: closed on 2026-07-14; active successor is
-[`rho-ll-work.md`](./rho-ll-work.md).  The original seed below is retained as
+[`rho-ll-work.md`](../rho-local-ladder/rho-ll-work.md).  The original seed below is retained as
 the historical starting state for this append-only ledger.
 
 This is the active successor ledger to
@@ -1586,11 +1586,11 @@ Current interpretation:
 ## Entry 12: Ledger Transition And Exact Cleanup
 
 This monodromy-phase ledger closes here.  Its active successor is
-[`rho-ll-work.md`](./rho-ll-work.md), and the current strategy is
-[`rho-ll-directions.md`](./rho-ll-directions.md).
+[`rho-ll-work.md`](../rho-local-ladder/rho-ll-work.md), and the current strategy is
+[`rho-ll-directions.md`](../rho-local-ladder/rho-ll-directions.md).
 
 Three exact consequences of the completed reduction were promoted to
-[`rho-local-ladder-results-v3.md`](./rho-local-ladder-results-v3.md):
+[`rho-local-ladder-results-v3.md`](../rho-local-ladder/rho-local-ladder-results-v3.md):
 
 1. $m$-periodicity of the column-floor baseline and $\tau=md$ prove the
    baseline-tail equality for every aligned $\tau$-block, giving one common

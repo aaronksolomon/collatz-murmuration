@@ -553,7 +553,7 @@ reviewed file.
 ### Rho-Cascade: Fixed-Row Exact Formulas
 
 #### Rooted Fixed-Row Extrema Theorem
-- **File**: rho-cascade/rho-dyadic-affine-cascade.md, rho-cascade/rho-local-ladder-proof-work.md
+- **File**: rho-cascade/rho-dyadic-affine-cascade.md, rho-local-ladder/rho-local-ladder-proof-work.md
 - **Content**: For leading-one words in fixed row $(n,u)$, the rooted minimum $\rho_{\min}(n,u)=3^u-2^u$ is attained by $1^u 0^{n-u}$, and the rooted maximum $\rho_{\max}(n,u)=3^{u-1}+2^{n-u+1}(3^{u-1}-2^{u-1})$ is attained by $1\cdot 0^{n-u}\cdot 1^{u-1}$.
 - **Status**: Proved
 
@@ -587,58 +587,58 @@ reviewed file.
 ### Rho-Cascade: Local Ladder
 
 #### Centered-Walk Endpoint Theorem (AB Global Maximum)
-- **File**: rho-cascade/rho-local-ladder-proof-work.md
+- **File**: rho-local-ladder/rho-local-ladder-proof-work.md
 - **Content**: For any fixed row $(n,u)$, the root $r$ with $S_r=\max S$ gives $R(g)\le H(u,z)=\sum_{t=0}^{u-1}2^{t+\lfloor tz/u\rfloor}3^{u-1-t}$, with equality at the lower mechanical / Christoffel gap word.
 - **Status**: Proved
 - **Note**: This is the AB minimax theorem recast as an endpoint statement; the local-ladder conjecture is the separate claim that it is reachable by unit transfers from any nonbalanced word.
 
 #### Oriented Transfer Lemma
-- **File**: rho-cascade/rho-local-ladder-proof-work.md
+- **File**: rho-local-ladder/rho-local-ladder-proof-work.md
 - **Content**: When a unit is transferred from gap $g_q$ to $g_{q-1}$, the rooted value $F_q$ becomes $B+(F_q-B)/2$ while every other $F_i$ strictly increases; the transfer strictly increases $R(g)$ if and only if $A_q(g)>2\min_i A_i(g)$.
 - **Status**: Proved
 
 #### Zero-Return Structural Lemma
-- **File**: rho-cascade/rho-local-ladder-proof-work.md
+- **File**: rho-local-ladder/rho-local-ladder-proof-work.md
 - **Content**: If $\Delta_t=P_q(t)-P_r(t)\le 1$ for every $1\le t<u$ (no surplus height), then the gap necklace $g$ is cyclically balanced.
 - **Status**: Proved
 
 #### Zero-Free Profile Lemma
-- **File**: rho-cascade/rho-local-ladder-proof-work.md
+- **File**: rho-local-ladder/rho-local-ladder-proof-work.md
 - **Content**: For any extremal pair $q\in\arg\min S$, $r\in\arg\max S$: if $\Delta_t\ge 1$ for every $1\le t<u$ and $g$ is nonbalanced, then $A_q-2A_r>0$.
 - **Status**: Proved
 
 #### Tight-Corridor Lemma
-- **File**: rho-cascade/rho-local-ladder-proof-work.md
+- **File**: rho-local-ladder/rho-local-ladder-proof-work.md
 - **Content**: If a resonant loss occurs at length $mU$ ($\Delta_{mU}=0$) and $\Delta_{mU+s}=1$ for every $1\le s<U$, then the $q$-corridor after $q+mU$ is upper mechanical and the $r$-corridor is lower mechanical.
 - **Status**: Proved
 
 #### Exact Zero-Shift Tail Identity
-- **File**: rho-cascade/rho-local-ladder-proof-work.md
+- **File**: rho-local-ladder/rho-local-ladder-proof-work.md
 - **Content**: For a zero return $a$ ($\Delta_a=0$), $A_{q+a}-2A_{r+a}=3^{u-1}x_a$ where $x_a=T_a/W_a$ is the normalized zero-tail height.
 - **Status**: Proved
 
 #### Zero-Return Weight Exactness
-- **File**: rho-cascade/rho-local-ladder-proof-work.md
+- **File**: rho-local-ladder/rho-local-ladder-proof-work.md
 - **Content**: At any zero return $t=a_j$, the weight satisfies $W_{a_j}=\beta_j W_0=\lambda^{a_j/u}\cdot 3^{u-1}$ exactly, with no corridor deviation from the geometric form.
 - **Status**: Proved
 
 #### Antisymmetry Closure ($\ell=2$, Symmetric Case)
-- **File**: rho-cascade/rho-local-ladder-proof-work.md
+- **File**: rho-local-ladder/rho-local-ladder-proof-work.md
 - **Content**: For an extremal pair with $r\equiv q+a_1\pmod{u}$ and $u=2a_1$, if $H_{a_1}=0$ then $H_s=0$ for all $s$, forcing $g$ to be cyclically balanced; no nonbalanced necklace with a symmetric $\ell=2$ configuration can have a plateau-optimized extremal pair with exactly one interior zero return.
 - **Status**: Proved
 
 #### Exact Period-Lift Formula
-- **File**: rho-cascade/rho-local-ladder-proof-work.md
+- **File**: rho-local-ladder/rho-local-ladder-proof-work.md
 - **Content**: For a $d$-fold repetition $g=h^d$ of a primitive block $h$, $a_q(g)-2a_r(g)=G(a_q(h)-2a_r(h))-(G-1)$ where $G=1+\lambda_0+\cdots+\lambda_0^{d-1}$ and $\lambda_0=2^{U+Z}/3^U$; the lifted slack is positive whenever $a_q(h)-2a_r(h)>(G-1)/G$.
 - **Status**: Proved
 
 #### Primitive Row Slack Theorem (Local Ladder — Primitive Case)
-- **File**: rho-cascade/rho-local-ladder-proof-work.md
+- **File**: rho-local-ladder/rho-local-ladder-proof-work.md
 - **Content**: In every primitive positive-multiplier row ($\gcd(u,z)=1$), for any nonbalanced necklace $g$ and centered-walk extremal pair $(q,r)$, $A_q>2A_r\ge 2\min_i A_i$, so the oriented transfer at $q$ strictly increases $R(g)$.
 - **Status**: Proved
 
 #### Local Ladder Conjecture
-- **File**: rho-cascade/rho-local-ladder-results-v3.md
+- **File**: rho-local-ladder/rho-local-ladder-results-v3.md
 - **Content**: Every primitive, mixed, nonbalanced gap necklace $g$ in a
   positive-multiplier row admits an oriented adjacent unit transfer $g'$ such
   that $R(g')>R(g)$; the balanced Christoffel/AB necklace is the unique global
@@ -651,14 +651,14 @@ reviewed file.
   not an admissibility-preserving mutation path.
 
 #### Exact Terminal-Full Height Repayment
-- **File**: rho-cascade/rho-local-ladder-results-v3.md (R31)
+- **File**: rho-local-ladder/rho-local-ladder-results-v3.md (R31)
 - **Content**: In terminal-full geometry,
   $(A_q-2A_r)/B=\sum_{\Delta_t=2}\theta^t2^{h_t-1}
   -\sum_{\Delta_t=0,\,0<t<u}\theta^t$.
 - **Status**: Proved
 
 #### Common Baseline-Tail Kernel
-- **File**: rho-cascade/rho-local-ladder-results-v3.md (R32)
+- **File**: rho-local-ladder/rho-local-ladder-results-v3.md (R32)
 - **Content**: Column-floor $m$-periodicity and $\tau=md$ make every aligned
   $\tau$-block share one baseline tail, so
   $C_j=\sum_t\kappa_t2^{-h_{j,t}}$ for a block-independent positive kernel
@@ -666,14 +666,14 @@ reviewed file.
 - **Status**: Proved
 
 #### Orbit-Density / $\Gamma$ Criterion
-- **File**: rho-cascade/rho-local-ladder-results-v3.md (R33)
+- **File**: rho-local-ladder/rho-local-ladder-results-v3.md (R33)
 - **Content**: If a terminal-full $\tau$-orbit contains $p$ active phases,
   then $H=2p/N$ and
   $\Gamma>0\Longleftrightarrow2p+d\log_2\lambda>N$.
 - **Status**: Proved
 
 #### Optimized Distributed Green Margin
-- **File**: rho-cascade/rho-local-ladder-results-v3.md (E2)
+- **File**: rho-local-ladder/rho-local-ladder-results-v3.md (E2)
 - **Content**: The plateau-optimized implication
   $\Gamma_j>0\Rightarrow\mathcal R_j>\Theta(a,H,N)$ is the current
   monodromy sign target; raw predecessor dominance is too strong.
@@ -683,36 +683,36 @@ reviewed file.
   not a census of legal integer gap words.
 
 #### Surplus Gap Inequality (Telescoping Form)
-- **File**: rho-cascade/rho-local-ladder-proof-work.md
+- **File**: rho-local-ladder/rho-local-ladder-proof-work.md
 - **Content**: After telescoping the normalized affine recurrence, positivity of $A_q-2A_r$ is equivalent to $\sum_{j=0}^{\ell-1}\beta_j n_j>\sum_{j=1}^{\ell-1}\beta_j$ where $\beta_j=\lambda^{a_j/u}$ and $n_j\ge 0$ measures interval non-tightness; the equivalence is proved, but the positivity of the excess is Open.
 - **Status**: Open
 - **Note**: This is the final unresolved inequality needed to close the nonprimitive local-ladder conjecture.
 
 #### Minimum Primitive Slack Conjecture
-- **File**: rho-cascade/rho-local-ladder-proof-work.md (local-ladder-plain-english.md)
+- **File**: rho-local-ladder/rho-local-ladder-proof-work.md (local-ladder-plain-english.md)
 - **Content**: For every nonbalanced positive-row primitive block $(U,Z)$ with $\gcd(U,Z)=1$, the minimum normalized slack satisfies $a_q(h)-2a_r(h)\ge\lambda_0=2^{U+Z}/3^U>1$, with minimum achieved by the near-Christoffel one-surplus family.
 - **Status**: Open
 - **Note**: Data-supported for all Beatty-row family members checked including $(3,2),(5,3),(8,5),(13,8)$. Proving this closes the period-lift direction of the nonprimitive case.
 
 #### Zero-Return Chain Lemma (Candidate)
-- **File**: rho-cascade/rho-local-ladder-proof-work.md
+- **File**: rho-local-ladder/rho-local-ladder-proof-work.md
 - **Content**: For a nonbalanced necklace with plateau-optimized extremal pair, every complete zero-return chain has weighted chain excess $x_0=\sum_{j=0}^{\ell-1}\beta_j e_j>0$; equality forces all intervals to be tight mechanical corridors and phase alignment forces the balanced necklace.
 - **Status**: Open
 
 #### Repayment-Chain Lemma (Candidate)
-- **File**: rho-cascade/rho-local-ladder-proof-targets-20260624.md
+- **File**: rho-local-ladder/rho-local-ladder-proof-targets-20260624.md
 - **Content**: Every negative zero-return block $E_m<0$ is repaid within a bounded forward chain $\sum_{k=m}^{m+L}E_k\ge 0$, or the chain structure forces the necklace to be periodic (balanced), which is excluded.
 - **Status**: Open
 - **Note**: Data-supported for all tested rows through $u+z\le 18$. The per-block form $E_m\ge 0$ is **Falsified**: a counterexample exists at $(U,Z,d)=(3,2,4)$.
 
 #### Orbit Infeasibility Lemma (Candidate — Problem 1)
-- **File**: rho-cascade/rho-local-ladder-proof-targets-20260624.md
+- **File**: rho-local-ladder/rho-local-ladder-proof-targets-20260624.md
 - **Content**: For the dipole coboundary in all-inner-ones necklaces, if $\text{cum}[j^*]\ge 2$ for some $j^*$, then for every shift $h$ some $h$-orbit has cumulative $c$-range $>1$.
 - **Status**: Open
 - **Note**: Zero violations across 29 positive-multiplier primitive rows through $U=15$, $d\le 5$; row $(3,2)$ verified through $d=12$. Proving this closes Problem 1.
 
 #### Phase Rigidity Conjecture (Problem 3)
-- **File**: rho-cascade/rho-local-ladder-proof-targets-20260624.md
+- **File**: rho-local-ladder/rho-local-ladder-proof-targets-20260624.md
 - **Content**: If a nonbalanced necklace has an unrepaid zero-return chain of length $L$, its quotient block structure must be $(L+1)$-fold periodic, hence the whole necklace must be globally balanced (contradiction).
 - **Status**: Open
 
@@ -743,7 +743,7 @@ reviewed file.
 - **Note**: Exact rows through $(24,15)$: zero violations. Superseded as a theorem target by the more precise effective-diffuseness form.
 
 #### Finite-Shell Deficit Envelope (Target)
-- **File**: rho-cascade/unified-ladder-slack-characterization.md
+- **File**: rho-local-ladder/unified-ladder-slack-characterization.md
 - **Content**: For fixed positive-denominator density strip $\Lambda\le\Lambda_0$ and shell size $S$, the deficit $\Delta_S(n,u)=M(A)-\max\{M(b):b\ne A,\,b\in\mathcal{B}_S(A)\}$ satisfies $\Delta_S(n,u)\ge c_S/n$ with $c_S>0$ depending on $S$, the density strip, and $\Lambda_0$ but not on $n$.
 - **Status**: Open
 - **Note**: Calibrated exact data consistent with this form through rows up to $(20,12)$; the H2 case is the stated proof-ready first instance.

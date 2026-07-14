@@ -676,7 +676,7 @@ parallel without confusing either one for a complete Collatz proof.
 - [`abc/layer0/abc-layer0-results.md`](./abc/layer0/abc-layer0-results.md)
 - [`abc/layer1/abc-layer1-results.md`](./abc/layer1/abc-layer1-results.md)
 - [`abc/layer2/abc-layer2-results.md`](./abc/layer2/abc-layer2-results.md)
-- [`../rho-cascade/rho-local-ladder-results-v3.md`](../rho-cascade/rho-local-ladder-results-v3.md)
+- [`../rho-local-ladder/rho-local-ladder-results-v3.md`](../rho-local-ladder/rho-local-ladder-results-v3.md)
   — standalone RLL results and open targets.
 - [`closure-gap-results.md`](./closure-gap-results.md) — exact closure-gap and
   carry-source results.
@@ -689,9 +689,9 @@ parallel without confusing either one for a complete Collatz proof.
   AB-derived ABC layer directions.
 - [`../rho-cascade/rho-collatz-connection-directions.md`](../rho-cascade/rho-collatz-connection-directions.md)
   — RLL-to-cycle bridge directions.
-- [`../rho-cascade/rho-ll-directions.md`](../rho-cascade/rho-ll-directions.md)
+- [`../rho-local-ladder/rho-ll-directions.md`](../rho-local-ladder/rho-ll-directions.md)
   — canonical current RLL directions and IA interface.
-- [`../rho-cascade/rho-ll-work.md`](../rho-cascade/rho-ll-work.md)
+- [`../rho-local-ladder/rho-ll-work.md`](../rho-local-ladder/rho-ll-work.md)
   — active RLL work ledger after the monodromy reduction.
 - [`../rho-cascade/rho-monodromy-work.md`](../rho-cascade/rho-monodromy-work.md)
   — historical monodromy-phase ledger through the selector/Green audit.

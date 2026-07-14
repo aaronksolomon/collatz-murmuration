@@ -168,10 +168,10 @@ the local-ladder order and the near-AB classification problem in §6 below.
 
 Primary sources:
 
-- [`../rho-cascade/rho-local-ladder-results-v3.md`](../rho-cascade/rho-local-ladder-results-v3.md)
+- [`../rho-local-ladder/rho-local-ladder-results-v3.md`](../rho-local-ladder/rho-local-ladder-results-v3.md)
 - [`../rho-cascade/rho-monodromy-work.md`](../rho-cascade/rho-monodromy-work.md)
-- [`../rho-cascade/rho-local-ladder-proof-work.md`](../rho-cascade/rho-local-ladder-proof-work.md)
-- [`../rho-cascade/unified-ladder-slack-characterization.md`](../rho-cascade/unified-ladder-slack-characterization.md)
+- [`../rho-local-ladder/rho-local-ladder-proof-work.md`](../rho-local-ladder/rho-local-ladder-proof-work.md)
+- [`../rho-local-ladder/unified-ladder-slack-characterization.md`](../rho-local-ladder/unified-ladder-slack-characterization.md)
 
 ## 5. Layer 1 to Layer 2: a precise conditional obstruction
 

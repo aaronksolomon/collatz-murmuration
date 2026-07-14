@@ -9,7 +9,7 @@ single current object:
 ```
 
 The older bridge ledger remains historical context:
-`docs/research/rho-cascade/rho-local-ladder-coordinate-bridge-work.md`.
+`docs/research/rho-local-ladder/rho-local-ladder-coordinate-bridge-work.md`.
 
 ## Ledger Rules
 

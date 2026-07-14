@@ -3,7 +3,7 @@
 This note is about the bridge from fixed-row $\rho$ geometry to the larger
 Collatz cycle-exclusion problem.  It is intentionally separate from the
 current RLL proof program in
-[`rho-ll-directions.md`](./rho-ll-directions.md).
+[`rho-ll-directions.md`](../rho-local-ladder/rho-ll-directions.md).
 
 The canonical broader IA synthesis is
 [`../integer-admissibility/integer-admissibility-directions.md`](../integer-admissibility/integer-admissibility-directions.md).
@@ -205,7 +205,7 @@ discharged by exact arithmetic or explicit slack bounds.
    repayment or arithmetic exclusion.
 
 The current RLL proof queue itself is maintained in
-[`rho-ll-directions.md`](./rho-ll-directions.md).  Arithmetic residue evolution
+[`rho-ll-directions.md`](../rho-local-ladder/rho-ll-directions.md).  Arithmetic residue evolution
 along comparison moves may be explored as a downstream diagnostic, but it is
 not a prerequisite for RLL and should not replace the selector-repayment
 program.

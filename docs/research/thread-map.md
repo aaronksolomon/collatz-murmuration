@@ -102,9 +102,9 @@ $\rho_{\min}$ comparison geometry to classify extremal, return, contact, and
 gluing structure around potential admissible words.  Its ladder moves are not
 claimed to preserve $D\mid\rho$, nor are they an immediate cycle-exclusion
 algorithm.  Current sources are
-`rho-cascade/rho-local-ladder-results-v3.md`,
-`rho-cascade/rho-ll-directions.md`, and
-`rho-cascade/rho-ll-work.md`; the larger placement is in
+`rho-local-ladder/rho-local-ladder-results-v3.md`,
+`rho-local-ladder/rho-ll-directions.md`, and
+`rho-local-ladder/rho-ll-work.md`; the larger placement is in
 `integer-admissibility/integer-admissibility-directions.md`.
 
 The active route is therefore to push the dyadic affine cascade, Haar/Walsh
@@ -562,7 +562,7 @@ Existing base:
 
 - `rho-cascade/rho-divisibility-tree-probe.md` already places $\gcd(D,\rho)$ in a
   fixed-row $\rho_{\min}$ ascent graph;
-- `rho-cascade/rho-local-ladder-proof-work.md` and `rho-cascade/rho-fixed-row-cascade-analysis.md`
+- `rho-local-ladder/rho-local-ladder-proof-work.md` and `rho-cascade/rho-fixed-row-cascade-analysis.md`
   describe the numerator-side local-ladder geometry;
 - the AB-neighborhood sections of `integer-supply/integer-tree-cylinder-program.md` show that
   local moves can expose structured low-loss survivors.
@@ -654,7 +654,7 @@ Current written source:
 - `surveys/sequence-structure-survey.md`
 - `generalized-cycles/qodd-boundedness-recurrence.md`
 - `rho-cascade/rho-dyadic-affine-cascade.md`
-- `rho-cascade/rho-local-ladder-proof-work.md`
+- `rho-local-ladder/rho-local-ladder-proof-work.md`
 - `hercher/hercher-local-minimum-affine-program.md`
 - `hercher/knight-high-cycle-bridge.md`
 - `rho-cascade/rho-divisibility-tree-probe.md`
@@ -753,7 +753,7 @@ Current written sources:
 
 - `cycle-bounds/cycles.md`
 - `rho-cascade/rho-dyadic-affine-cascade.md`
-- `rho-cascade/rho-local-ladder-proof-work.md`
+- `rho-local-ladder/rho-local-ladder-proof-work.md`
 - `ab-minimax/ab-minimax-proof.md`
 - `ab-minimax/ab-minimax-development-notes.md`
 - `ab-minimax/ab-minimax-cross-session-insights.md`
@@ -780,7 +780,7 @@ Extraction direction:
 - use the shifted-$\rho$ dyadic cascade as numerator-side structure: its
   fixed-row pullback gives rooted $\rho$ extrema and swap monotonicity, while
   denominator-sensitive divisibility remains separate;
-- track the local-ladder proof separately in `rho-cascade/rho-local-ladder-proof-work.md`,
+- track the local-ladder proof separately in `rho-local-ladder/rho-local-ladder-proof-work.md`,
   but treat it as parked: a strong conjectural description of fixed-row cyclic
   $\rho_{\min}$ geometry whose proof should resume only after a clearer use
   appears;

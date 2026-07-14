@@ -18,7 +18,8 @@ Topic subfolders (each has its own `README.md`):
 | `cycle-bounds/` | Core cycle framework, integer criterion, finite cycle-length bounds |
 | `integer-admissibility/` | IAP proof outlines, L1B/L5 work, floor-phase selector, terminal-carry rigidity, step3/step4 proof notes; ABC Carry (C) thread |
 | `integer-supply/` | Integer supply programs, cylinder/tail-cap programs, scored cross-domain dashboard; ABC Archimedean (A) thread; historical Step 3 predecessor to IAP |
-| `rho-cascade/` | Shifted-$\rho$ dyadic cascade, Haar recurrences, local-ladder conjecture |
+| `rho-cascade/` | Shifted-$\rho$ dyadic cascade, Haar recurrences, modular divisibility probes |
+| `rho-local-ladder/` | Fixed-row $\rho_{\min}$ local-ladder conjecture, RLL proof program, selector/Green kernel work, IA interface |
 | `hercher/` | Hercher admissibility, local-minimum affine systems, Knight bridge |
 | `generalized-cycles/` | Generalized $mx+q$ cycles, $Q_{\text{odd}}$, symbolic cosets |
 | `torus-analytic/` | Torus cycle closure equation, analytic/adelic residue bridge |
@@ -310,25 +311,25 @@ Topic subfolders (each has its own `README.md`):
   Claude-generated DP probes around the cyclic numerator $\rho$ program: which
   probes survived review, which claims were corrected, and which exact small-row
   checks are worth keeping.
-- `rho-cascade/rho-local-ladder-proof-work.md` extracts the current local-ladder proof
+- `rho-local-ladder/rho-local-ladder-proof-work.md` extracts the current local-ladder proof
   search from the dyadic cascade thread: oriented transfers, centered-walk
   slack, primitive-row proof, and the remaining nonprimitive obstruction.  The
   theorem is now treated as a working conjecture for the Hercher-$\rho$ bridge;
   proof closure should resume if that bridge proves useful.
-- `rho-cascade/rho-local-ladder-results-v3.md` is the current standalone RLL
+- `rho-local-ladder/rho-local-ladder-results-v3.md` is the current standalone RLL
   result synthesis.  It places fixed-row comparison geometry explicitly inside
   the larger IA program and separates proved reductions, empirical Green
   margins, falsified routes, and open repayment/classification debts.
-- `rho-cascade/rho-ll-directions.md` and `rho-cascade/rho-ll-work.md` are the
+- `rho-local-ladder/rho-ll-directions.md` and `rho-local-ladder/rho-ll-work.md` are the
   current direction synthesis and append-only ledger.  RLL is treated as a
   structural layer for understanding potential admissible words, not as an
   admissibility-preserving mutation path or an immediate cycle-exclusion
   theorem.
-- `rho-cascade/local-ladder-plain-english.md` is a non-technical summary of the local
+- `rho-local-ladder/local-ladder-plain-english.md` is a non-technical summary of the local
   ladder conjecture: what $\rho$ is, why it matters, and what the conjecture
   says about fixed-row cyclic $\rho_{\min}$ geometry.  Intended as orientation
   for the broader ladder/cascade thread.
-- `rho-cascade/unified-ladder-slack-characterization.md` is a reoriented exploration note
+- `rho-local-ladder/unified-ladder-slack-characterization.md` is a reoriented exploration note
   (2026-06-10) for the envelope theorem: combining global local-ladder order,
   finite-shell deficit templates near AB, and conditional slack bounds for the
   high-floor region.  The original "whole word space characterization" target

@@ -488,13 +488,13 @@ tools/probe_terminal_full_constB_period_backsolve.py
 The old broad ledger is:
 
 ```text
-docs/research/rho-cascade/rho-local-ladder-plateau-cut-work.md
+docs/research/rho-local-ladder/rho-local-ladder-plateau-cut-work.md
 ```
 
 The theorem-facing result index is:
 
 ```text
-docs/research/rho-cascade/rho-local-ladder-results.md
+docs/research/rho-local-ladder/rho-local-ladder-results.md
 ```
 
 ---------LEDGER ENTRIES BELOW HERE------------
