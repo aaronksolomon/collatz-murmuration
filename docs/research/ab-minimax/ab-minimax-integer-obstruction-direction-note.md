@@ -95,7 +95,7 @@ that such a theorem must classify.
 
 Primary sources:
 
-- [`../integer-admissibility/cycle-bridge-work.md`](../integer-admissibility/cycle-bridge-work.md)
+- [`../integer-admissibility/archive/cycle-bridge-work-2026-07-15.md`](../integer-admissibility/archive/cycle-bridge-work-2026-07-15.md)
 - [`../../../working_data/cycle_bridge/cycle_bridge_larger_20260708_summary.md`](../../../working_data/cycle_bridge/cycle_bridge_larger_20260708_summary.md)
 - [`../../../working_data/cycle_bridge/cycle_bridge_233_20260708_summary.md`](../../../working_data/cycle_bridge/cycle_bridge_233_20260708_summary.md)
 
@@ -244,7 +244,7 @@ Primary sources:
 
 - [`../integer-admissibility/ab-mechanical-obstruction-proof/abc-layer1-formal-proof-v2.md`](../integer-admissibility/ab-mechanical-obstruction-proof/abc-layer1-formal-proof-v2.md)
 - [`../integer-admissibility/ab-mechanical-obstruction-proof/abc-layer2-formal-proof.md`](../integer-admissibility/ab-mechanical-obstruction-proof/abc-layer2-formal-proof.md)
-- [`../integer-admissibility/cycle-bridge-work.md`](../integer-admissibility/cycle-bridge-work.md)
+- [`../integer-admissibility/integer-admissibility-directions.md`](../integer-admissibility/integer-admissibility-directions.md)
 
 ## 6. Missing bridges
 

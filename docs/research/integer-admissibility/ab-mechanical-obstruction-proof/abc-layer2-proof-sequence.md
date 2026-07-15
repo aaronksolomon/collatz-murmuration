@@ -1,11 +1,11 @@
 # ABC Layer 2 — Proof Sequence
 
 Date: 2026-07-06  
-Sources: [`abc-layer2-results.md`](./abc-layer2-results.md),
-[`abc-layer2-work.md`](./abc-layer2-work.md),
-[`abc-layer2-work-02.md`](./abc-layer2-work-02.md),
-[`abc-layer2-work-03.md`](./abc-layer2-work-03.md),
-[`checkpoint-note-2026-07-05.md`](./checkpoint-note-2026-07-05.md)
+Sources: [`abc-layer2-results.md`](../abc/layer2/abc-layer2-results.md),
+[`abc-layer2-work.md`](../abc/layer2/abc-layer2-work.md),
+[`abc-layer2-work-02.md`](../abc/layer2/abc-layer2-work-02.md),
+[`abc-layer2-work-03.md`](../abc/layer2/abc-layer2-work-03.md),
+[`checkpoint-note-2026-07-05.md`](../archive/checkpoint-note-2026-07-05.md)
 
 This note linearizes the Layer 2 result stack into a formal proof sequence.  It
 does not replace the result file; it is the theorem-facing derivation order.
@@ -20,6 +20,13 @@ The endpoint-root branch is structurally reduced by work-03.  After importing
 the Layer 1 rooted support-gap handoff, the remaining non-elementary lemmas are
 Lemma N and Lemma P below.  Work-03 proves both in the form needed here; this
 note imports them into the theorem sequence.
+
+**Canonical-status note (2026-07-15).**  This proof sequence records the later
+N/P proof extraction, but the arguments have not yet been integrated into or
+hypothesis-audited against the canonical merged proof
+[`ab-obstruction-proof-full.md`](./ab-obstruction-proof-full.md).  For theorem
+citation, N/P remain integration debts and the AB exclusion remains
+conditional.  LB, B0, and TC are not closed by this sequence.
 
 ---
 
@@ -1064,6 +1071,9 @@ is standard balanced-word arithmetic.
 
 ## L2-P20 — Lemma N: Row Upper-Approximant Exclusion
 
+**Extraction status:** Proved in this sequence from work-03; canonical merged
+proof integration audit pending.
+
 Let
 
 ```math
@@ -1116,7 +1126,8 @@ mQ-kK=1.
 ```
 
 **Proof.**  This is the row-family arithmetic lemma extracted from
-[`abc-layer2-work-03.md`](./abc-layer2-work-03.md), Entry 28 and its addendum.
+[`abc-layer2-work-03.md`](../abc/layer2/abc-layer2-work-03.md), Entry 28 and its
+addendum.
 The active lower-record corridor identifies the first
 possible upper rational $\lceil s\alpha\rceil/s$ below $\lambda_*$ and proves
 that the two denominator ranges needed by B0 do not reach it.  The compact
@@ -1336,6 +1347,9 @@ mechanical-word intercept description cited in L2-P16.
 
 ## L2-P23 — Lemma P: Parent-Anchor Top-Cut Theorem
 
+**Extraction status:** Proved in this sequence from work-03; canonical merged
+proof convention and integration audit pending.
+
 The reflected phase convention gives
 
 ```math
@@ -1368,7 +1382,8 @@ q(i_h)=m-1.
 ```
 
 **Proof.**  This is the parent-anchor phase congruence extracted from
-[`abc-layer2-work-03.md`](./abc-layer2-work-03.md), Entry 28 and its addendum,
+[`abc-layer2-work-03.md`](../abc/layer2/abc-layer2-work-03.md), Entry 28 and its
+addendum,
 by unpacking the repository conventions.  The derivation is as follows.
 
 First, the Layer 1 triangular address fixes the active parent phase

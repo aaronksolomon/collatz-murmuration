@@ -3,6 +3,9 @@
 **Current directions:**
 [`integer-admissibility-directions.md`](./integer-admissibility-directions.md)
 
+**Current debt matrix:**
+[`ia-current-debt-matrix.md`](./ia-current-debt-matrix.md)
+
 > **Status correction (2026-07-09).**  The layered proof program was found to
 > have a critical framing error: Layer 1 pertains to the AB mechanical word for
 > a given row, so the Layer 1→2 pathway establishes exclusion of the AB
@@ -17,11 +20,13 @@
 > AB mechanical exclusion is not yet an unconditional theorem.  The program is
 > a worked model of IA obstruction mechanics, not a Collatz proof.
 >
+> **Status reconciliation (2026-07-15).**  Later Layer 2 documents claim
+> proofs of Lemma N and Lemma P, while the canonical merged proof has not yet
+> integrated those arguments.  N/P remain canonical integration debts; LB,
+> B0, and TC remain open or conditional.  See the current debt matrix.
+>
 > **Narrow proof (obstruction mechanics demo):**
 > [`ab-mechanical-obstruction-proof/README.md`](./ab-mechanical-obstruction-proof/README.md)
->
-> **Bridge problem analysis:**
-> [`cycle-bridge-work.md`](./cycle-bridge-work.md)
 >
 > **Source direction note retained for provenance:**
 > [`../ab-minimax/ab-minimax-integer-obstruction-direction-note.md`](../ab-minimax/ab-minimax-integer-obstruction-direction-note.md)
@@ -34,10 +39,16 @@
 
 **[`integer-admissibility-directions.md`](./integer-admissibility-directions.md)**
 
-Canonical forward-looking synthesis after the scope correction: AB-relative
-floor loss, near-equality entrance classification, obstruction atlas, RLL
-closure modules, reusable selector-phase low-entry infrastructure, and current
-priorities.
+Canonical interim obstruction-first synthesis: exact rooted-loss arithmetic,
+structural amplification, the uniform onset $N_0$, the required basin
+interface $X_{\mathrm{IA}}$, the finite base-case certificate, and replaceable
+ABC, carry/selector, and RLL modules.
+
+**[`ia-current-debt-matrix.md`](./ia-current-debt-matrix.md)**
+
+Compact live register of the global closure chain, sparse-family debts,
+canonical AB proof reconciliation, optional module interfaces, and current
+work order.
 
 ### Canonical AB-rooted constrained-$\rho$ module
 
@@ -80,16 +91,16 @@ after the 2026-07-09 scope correction.
 
 **[`selector-phase/`](./selector-phase/)**
 
-### Bridge and open problem
+### Exact arithmetic interface
 
 | File | Contents |
 |---|---|
-| `cycle-bridge-work.md` | Bridge problem analysis: scope correction, open bridge problem, research directions, bridge ledger |
 | `closure-gap-results.md` | Exact parity-cylinder, one-step modulus-loss, carry-alphabet, and periodic closure-gap results |
 
 ### Archive
 
 | File or subfolder | Contents |
 |---|---|
+| [`archive/cycle-bridge-work-2026-07-15.md`](./archive/cycle-bridge-work-2026-07-15.md) | Completed cycle-import and coverage ledger; live conclusions moved to current directions and debt matrix |
 | [`archive/integer-admissability-program-directions.md`](./archive/integer-admissability-program-directions.md) | Archived general IAP directions; filename retains the historical misspelling |
 | `archive/` | Superseded proof outlines, early step-3/step-4 logs, and other archived high-level direction documents |

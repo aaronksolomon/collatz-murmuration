@@ -9,7 +9,8 @@ Source ledger: [`abc-layer1-work.md`](./abc-layer1-work.md)
 > addresses, and selected parent-anchor row families.  They are not a proved
 > cycle-import mechanism.  A hypothetical integer cycle carries an arbitrary
 > parity word; Layer 1 alone does not force that word into the mechanical
-> support-gap corridor.  See [`cycle-bridge-work.md`](./cycle-bridge-work.md)
+> support-gap corridor.  See
+> [`integer-admissibility-directions.md`](../../integer-admissibility-directions.md)
 > for the corrected framing and the bridge problem statement.
 
 This document collects the theorem-grade algebraic results from the Layer 1

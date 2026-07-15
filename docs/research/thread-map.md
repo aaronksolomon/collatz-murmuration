@@ -5,34 +5,30 @@ tools, and research notes. The detailed notebook-by-notebook triage remains in
 `../notebook-theme-map.md`; this note records the durable themes that should
 guide documentation and extraction work.
 
-## ABC Program — Current Active Research Synthesis
+## IA Obstruction Program — Current Active Synthesis
 
-The three main threads of this project have converged into a single intersecting
-space called the **ABC program** (formal name: Archimedean--S-adic--Sturmian
-selector space, $S=\{2,3,\infty\}$):
+The current program is obstruction-first rather than ABC-first.  A potential
+integer-cycle necklace is represented by one canonical maximum-walk AB-floor
+bridge with an exact weighted loss and one required residue modulo $2D$.  The
+main target is structural amplification: prove that a legal primitive bridge
+attaining that residue is impossible or loses the complete surviving width.
 
-- **A — Archimedean:** real/floor window geometry; AB envelope; Haar-weighted
-  loss; torus closure coordinate $\Xi=R$.  Primary sources: `integer-supply/`,
-  `torus-analytic/torus-cycle-closure-equation.md`.
-- **B — Beatty/S-adic:** mechanical word structure; Ostrowski/Christoffel cap
-  geometry; Sturmian support language; Beatty defect path $\eta_k$.  Primary
-  sources: `rho-cascade/` (local-ladder conjecture), floor-phase Beatty formula
-  in `integer-admissibility/floor-phase-work/floor-phase-selector-work.md`.
-- **C — Carry:** 2-adic integer admissibility; parity cylinder; terminal carry
-  alignment; selector gap obstruction (L5-main).  Primary sources: `integer-admissibility/`.
+The intended closure is a uniform theorem for $n\ge N_0$, a finite
+certificate below $N_0$, and entry below the sufficient basin interface
+$X_{\mathrm{IA}}$, supported by the available
+$X_{\mathrm{known}}=2^{71}$ verification ceiling.
 
-**Current broader direction note:**
-`integer-admissibility/integer-admissibility-directions.md`.
+**Current directions and debt register:**
 
-**Relocated ABC layer directions:**
-`integer-admissibility/abc/abc-program-directions.md`.
-(ABC = Archimedean–Beatty–Carry).
+- `integer-admissibility/integer-admissibility-directions.md`
+- `integer-admissibility/ia-current-debt-matrix.md`
+- `integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 
-**Current result stack:**
-
-- `integer-admissibility/abc/layer0/abc-layer0-results.md` — imported cold-row / survivor-strip handoff.
-- `integer-admissibility/abc/layer1/abc-layer1-results.md` — parent-ray, determinant, and survivor-band handoff.
-- `integer-admissibility/abc/layer2/abc-layer2-results.md` — parent-anchor clearance and word-perturbation handoff.
+ABC parent-anchor, carry/selector, low-entry, and RLL results are replaceable
+closure modules.  They become active only when a proved interface places an
+unresolved original word or family in their scope.  The relocated ABC
+directions remain at `integer-admissibility/abc/abc-program-directions.md` as a
+module-specific program, not the repository-wide governing architecture.
 
 **Historical arc:** The integer-supply program began as "Step 3" of an earlier
 three-step cycle-exclusion program (Step 1: row/denominator; Step 2:
@@ -43,8 +39,9 @@ Beatty/Sturmian cap geometry, yielding the current three-tier ABC intersection.
 Filenames prefixed `step3-` refer to this earlier Step 3 decomposition, **not**
 to a step in the IAP proof chain (L1--L7).
 
-**Named result index:** `theory-result-index.md` catalogs all named lemmas and
-theorems across the repository with status labels.
+**Named result index:** `theory-result-index.md` catalogs every distinct
+canonical named proved result; standalone results receive precise statements,
+and smaller chain results retain at least their name, proof status, and source.
 
 ---
 
@@ -350,111 +347,61 @@ Immediate artifact:
 
 ## Integer Admissibility Program (IAP)
 
-Core question: reduce positive integer cycle admissibility to a narrow
-deterministic selector/carry obstruction with routing considerations,
-prove or falsify the obstruction in each branch, and produce publishable
-subcases and certificate infrastructure.
+Core question: prove that no nonzero legal primitive canonical bridge can meet
+the integer-admissibility residue while remaining above the sufficient basin
+interface.
 
-Current framing:
+Current exact coordinate:
 
-```text
-hot rows:  AB envelope does not force m_A < 2^71 — require new machinery
-cold rows: excluded by AB minimax + Barina
-
-L1B branch map:
-  low-floor    -> Barina (closed for n <= 114B; open for large rows)
-  large-defect -> discrepancy recurrence (open)
-  HSE Case A   -> L5B local no-shield lemma (proved locally; D3 lift open)
-  HSE Case B   -> = L5-main (confirmed; Sturmian alone insufficient)
-
-Floor-phase selector (most tractable L5-main special case):
-  H_{p^*} = empty
-  <=> T = [X+h]_M >= L  (normal form)
-  <=> top-interval avoidance for X = [N·3^{-u}]_M
-  <=> defect-Hensel non-lift: s_h < L => v2(r + s_h D) < m
-
-Terminal-carry rigidity (current proof route for floor-phase):
-  selector failure <=> eta_m^pm in [-L+1, 0]
-  <=> terminal boundary pair (kappa_J,a_J)
-  <=> boundary-lock word suffix
-  <=> actual carry agrees with forced boundary branch Z or T
-  => boundary-branch repulsion within bounded q-span
-  => Lemma F: symbolic finite-state descent forbids long agreement
+```math
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)
+=
+\sum_t\omega_t(1-2^{-L_t}),
+\qquad
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)
+\equiv M_{u,z}-D\pmod{2D}.
 ```
 
-Current written source:
+Current closure target:
 
-- `integer-admissibility/archive/integer-admissability-program-directions.md`
+```math
+\begin{aligned}
+n\ge N_0
+&\Longrightarrow
+\text{uniform obstruction or entry below }X_{\mathrm{IA}},
+\\
+n<N_0
+&\Longrightarrow
+\text{finite certified discharge}.
+\end{aligned}
+```
+
+Proved sparse infrastructure includes the legal bridge bijection, universal
+support walls, laminar interval tokens, one-interval and two-token syndromes,
+singleton primitivity, and exact singleton canonicalization.  The central open
+problem is structural amplification after residue and admissibility
+constraints.
+
+Current written sources:
+
 - `integer-admissibility/integer-admissibility-directions.md`
-- `ab-minimax/ab-minimax-integer-obstruction-direction-note.md` (source note)
-- `integer-admissibility/abc/abc-program-directions.md`
-- `integer-admissibility/abc/layer0/abc-layer0-results.md`
-- `integer-admissibility/abc/layer1/abc-layer1-results.md`
-- `integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `integer-admissibility/integer-admissibility-proof-outline-v4-frozen.md`
-- `integer-admissibility/lemma1-work/l1b-work.md`
-- `integer-admissibility/floor-phase-work/floor-phase-selector-work.md`
-- `integer-admissibility/floor-phase-work/floor-phase-selector-work-2.md`
-- `integer-admissibility/floor-phase-work/terminal-carry-rigidity-proof-work.md`
-- `integer-admissibility/abc/abc-program-directions.md`
-- `integer-admissibility/lemma5-work/lemma5b-final-scale-proof.md`
-- `integer-admissibility/lemma5-work/lemma5-cap-residue-sublemmas.md`
-- `integer-admissibility/lemma5-work/lemma5-cap3-followon-spike.md`
-- `integer-admissibility/d1-d3-work/d1-work.md`
-- `integer-admissibility/d1-d3-work/d1-d3-pivot-and-selector-crux.md`
-- `integer-admissibility/gpt55-crux-review.md`
-- `integer-admissibility/lemma1b-low-entry-damage-spike.md`
-- `integer-admissibility/lemma1b-asymptotic-collapse-summary.md`
+- `integer-admissibility/ia-current-debt-matrix.md`
+- `integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
+- `integer-admissibility/constrained-rho-families/constrained-rho-families-directions.md`
+- `integer-admissibility/closure-gap-results.md`
+- `integer-admissibility/ab-mechanical-obstruction-proof/ab-obstruction-proof-full.md`
 
-Current tool surface:
+Current implementation surface:
 
-- `tools/probe_survivor_funnel.py`
-- `tools/run_survivor_funnel_sweep.py`
+- `collatz/christoffel.py`
+- `tools/probe_constrained_rho_floor_loss.py`
+- `tools/probe_ia_width_band.py`
 - `tools/probe_floor_phase_selector.py`
-- `tools/certify_lemma_f.py`
-- `tools/lemma_f_symbolic_automaton.py`
-- `tools/extract_lemma_f_symbolic_proof.py`
 - `tools/audit_theorem_scope.py`
-- `tools/probe_l1b_v_step_certificate.py`
-- `tools/probe_l1b_hse_shield_to_cap_ledger.py`
-- `tools/probe_d1_cap_endpoint_dominance.py`
 
-Current status:
-
-- Layer 0 is effectively closed as an imported result: off-critical rows are
-  excluded before selector/carry analysis begins.
-- Layer 1 / 1.5 now supplies a theorem-grade handoff for the current
-  near-critical parent-ray route: determinant-one forcing, semiconvergent
-  chains, survivor-band sign identities, wide-window arrival region, and
-  dominant endpoint slack.
-- Layer 2 now supplies a theorem-grade handoff for parent-anchor clearance:
-  gate-gap/slack equivalence, exact three-term clearance decomposition,
-  Green-response formulas, tropical new-minimum response, and transport drift.
-- Floor-phase normal form: proved (Lemmas A–E in `terminal-carry-rigidity-proof-work.md`).
-- Defect-Hensel probe (n≤10000): zero violations; protection is universally
-  via Hensel non-lift, not LD/M gate.
-- Tight-lift survey: finite front with slack≥1 confirmed for n≤147 only;
-  large-n rows have slack in thousands.
-- AB Beatty defect path: derived as the algebraic invariant for the terminal
-  carry; target is $\eta_m^\pm \notin [-L+1,0]$.
-- Boundary-branch repulsion conjecture: empirically supported (max q-span 12);
-  automaton closure is the current proof-facing step.
-- Lemma F via symbolic finite-state descent: active target in
-  `tools/lemma_f_symbolic_automaton.py` and `tools/certify_lemma_f.py`.
-
-Immediate artifact:
-
-- upgrade the Layer 2 handoff from descriptive identities to an actual
-  positive-defect / wide-window exclusion theorem;
-- connect the Layer 1.5 terminal language more directly to arbitrary-$n$
-  carry exhaustion and Lemma F;
-- advance Lemma F automaton closure: design quotient from extremal traces;
-  show no accepted AB/Sturmian path stays in the bad mismatch cylinder past
-  q-span $B_{\rm rep}$;
-- finish D3 L5B theorem lift: scope audit for theorem-scope suffix indexing,
-  endpoint tie policy, singleton leakage;
-- run survivor funnel on stress rows to empirically determine whether
-  L5-main is ever reached after all routing filters.
+Selector, terminal-carry, ABC, and RLL work remains available as module
+infrastructure.  Earlier claims that one of those routes is the active global
+bottleneck are historical, not governing.
 
 ---
 

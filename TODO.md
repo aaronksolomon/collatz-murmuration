@@ -62,9 +62,9 @@ to those hypotheses or routes.
 - [ ] Added 2026-07-14 — Determine whether the stronger claim that the least
   positive canonical bridge is always singleton is needed by the obstruction;
   do not pursue it merely to strengthen the finite C2 observation.
-- [x] Added 2026-07-14 — Derive exact one-interval and rank-two token
+- [x] Added 2026-07-14 — Derive exact one-interval and two-token
   syndromes, including their legal nesting/disjointness and residue formulas.
-- [ ] Added 2026-07-14 — Attack singleton, one-interval, and rank-two
+- [ ] Added 2026-07-14 — Attack singleton, one-interval, and two-token
   nonattainment wherever the band bound proves those families exhaustive.
 - [ ] Added 2026-07-14 — Express any successful finite obstruction pattern as
   a row-uniform theorem before expanding the compute domain.
@@ -105,22 +105,31 @@ here.
 
 ### IA program reorientation
 
-- [ ] Added 2026-07-14 — Reconcile the canonical merged AB proof's debt table
+- [x] Added 2026-07-14 — Reconcile the canonical merged AB proof's debt table
   with later Layer 2 result claims; do not cite AB exclusion until the conflict
   is resolved.
 - [ ] Added 2026-07-14 — Archive the pre-isolation IA directions after the
-  first theory-agent analysis of the new algebra and finite certificate.
-- [ ] Added 2026-07-14 — Rewrite the canonical IA directions around the
-  strongest surviving global obstruction, treating top-band isolation,
-  full-width amplification, sparse residue/carry cells, ABC, and RLL as
-  replaceable modules.
-- [ ] Added 2026-07-14 — Leave one canonical current directions file and one
-  compact current debt matrix; archive superseded strategies.
+  first theory-agent analysis of the new algebra and proposed uniform
+  obstruction; do not archive the interim reset prematurely.
+- [x] Added 2026-07-14 — Publish an interim canonical IA rewrite around
+  structural amplification, sparse residue/carry cells, and replaceable ABC,
+  selector, and RLL modules.
+- [x] Added 2026-07-14 — Leave one canonical current directions file and one
+  compact current debt matrix.
+- [ ] Added 2026-07-15 — Promote the interim directions to a final current
+  architecture, and archive superseded strategies, only after theory-agent
+  analysis identifies a credible uniform obstruction and onset $N_0$.
 
 ## P1 — Research Document Integrity
 
 Added 2026-07-13; retained 2026-07-14.
 
+- [x] Added 2026-07-15 — Refactor `theory-result-index.md` into an externally
+  readable, comprehensive theorem-level catalog of every distinct canonical
+  named proved result: precise standalone statements in current notation,
+  supporting-chain name/status/source coverage, explicit hypotheses and proof
+  status, and a compact local glossary, with directions, open targets,
+  empirical panels, and program status removed.
 - [x] Added 2026-07-13 — Establish the IA explainer and
   `docs/research/symbol-glossary.md` as the first clean terminology/symbol
   baseline.
@@ -139,8 +148,10 @@ Added 2026-07-13; retained 2026-07-14.
   canonical links, and archived-source use.
 - [ ] Added 2026-07-13 — Re-read non-archived IA documents after the program
   reorientation and consolidate remaining inconsistencies here.
-- [ ] Added 2026-07-14 — Keep the theory-result index synchronized whenever a
-  result is proved, falsified, certified, or superseded.
+- [ ] Added 2026-07-14 — Keep the theory-result index synchronized when a
+  theorem is proved or its proof status changes; keep open, empirical,
+  falsified, and strategic material in the appropriate results, work, or
+  directions files.
 
 ## P1 — Research Data Stewardship
 

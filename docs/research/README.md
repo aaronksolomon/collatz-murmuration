@@ -61,11 +61,12 @@ Topic subfolders (each has its own `README.md`):
 - `generalized-cycles/3xq-cycle-fiber-map-primitive-small.md` records the exact primitive-word
   map to least `3x+q` offset fibers for `n <= 12`, with a Bokeh HTML view and
   a first Hercher-generalization read.
-- `theory-result-index.md` is the canonical catalog of all named lemmas and
-  theorems across the repository, grouped by area and tagged with status
-  (Open / Proved / Data-supported / Certified / Falsified / Superseded).
-  This is the primary reference for result provenance; it supersedes the
-  older `archive/theoretical-overview-map.md`.
+- `theory-result-index.md` is the comprehensive catalog of distinct canonical
+  named proved results across the repository. Standalone theorems are stated
+  precisely in current notation; smaller named chain results are retained at
+  minimum by name, proof status, and source. Open, empirical, falsified, and
+  strategic material belongs in results, work, and directions files instead.
+  The index supersedes the older `archive/theoretical-overview-map.md`.
 - `archive/theoretical-overview-map.md` is a legacy high-level map of the
   obstruction picture (symbolic dynamics, cyclic quotients, denominator
   arithmetic, generalized `mx+d` probes).  It predates the ABC program
@@ -163,7 +164,11 @@ Topic subfolders (each has its own `README.md`):
   preserves the archived general IAP directions document (2026-06-26); the
   filename retains its historical misspelling.
 - `integer-admissibility/integer-admissibility-directions.md` is the canonical
-  current IA directions file after the July 2026 scope correction.
+  interim obstruction-first IA directions file after the July 2026 scope and
+  canonical-loss reset.
+- `integer-admissibility/ia-current-debt-matrix.md` is the compact live status
+  register for the global closure chain, sparse-family debts, AB proof
+  reconciliation, and replaceable module interfaces.
 - `ab-minimax/ab-minimax-integer-obstruction-direction-note.md` is a retained
   source direction note for the bridge framing.
 - `integer-admissibility/abc/abc-program-directions.md` preserves and develops

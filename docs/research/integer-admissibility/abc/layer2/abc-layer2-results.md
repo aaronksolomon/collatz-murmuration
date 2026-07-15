@@ -13,8 +13,17 @@ Source ledgers: [`abc-layer2-work.md`](./abc-layer2-work.md),
 > cycle exclusion for arbitrary integer-cycle candidates.  The missing
 > cycle-import bridge — showing that a hypothetical cycle word falls inside an
 > obstructed channel — is an open problem.  See
-> [`cycle-bridge-work.md`](./cycle-bridge-work.md) for the corrected framing
+> [`integer-admissibility-directions.md`](../../integer-admissibility-directions.md)
+> for the corrected framing
 > and planned research directions.
+
+> **Canonical-proof reconciliation (2026-07-15).**  This results sequence and
+> the later proof-sequence extraction present Lemma N and Lemma P as proved.
+> The canonical merged proof has not yet integrated and hypothesis-audited
+> those arguments and continues to list N.a, N.b, and P.a as debts.  Their
+> repository status is therefore “claimed proved in later extraction;
+> canonical integration audit pending.”  LB, B0, and TC remain open or
+> conditional, and no unconditional AB exclusion follows from this file.
 
 This document collects the algebraic results from the Layer 2 push (sessions
 2026-07-03 to 2026-07-06).  Only results that are algebraically established or
@@ -33,7 +42,7 @@ support, and proof debts / planning — is collected in the **Commentary**
 section at the very end.  Results no longer used in the proof chain as
 expressed are marked **Superseded**, with the superseding result named.
 Status tags follow the taxonomy of the timestamped safeguard note
-[`safeguard-note-2026-07-05-v2.md`](./safeguard-note-2026-07-05-v2.md)
+[`safeguard-note-2026-07-05.md`](../../archive/safeguard-note-2026-07-05.md)
 (Proved / Certified / Data-supported / Open / Falsified / Superseded).
 
 The setting throughout is:
@@ -53,7 +62,7 @@ t = 2,
 where $P/Q$ is a continued-fraction parent, $(P, \Pi_*, C_*)$ is the fixed
 parent-anchor segment $2\to p$, and $\epsilon$ is the centered-gate parameter.
 Layer 1 results R1–R12 and the handoff object are recorded in
-[`abc-layer1-results.md`](./abc-layer1-results.md).
+[`abc-layer1-results.md`](../layer1/abc-layer1-results.md).
 
 **Row-count convention.**  In the first Layer 2 ledger, the baseline row is
 written $(n,u)$ and the positive-defect comparison row is
@@ -284,6 +293,68 @@ follows by subtraction at the two phases.
 
 **Status**: Proved (algebraic derivation from the recurrence and standard cyclic
 inversion).
+
+---
+
+## L2-R4A — Arbitrary Same-Row Green Response
+
+Fix two rooted words $w,A\in\{0,1\}^n$ in the same row $(n,u)$, and let their
+cyclic profiles be $X^w$ and $X^A$.  Write
+
+```math
+z_j=X_j^w-X_j^A,
+\qquad
+a_j^w=\frac{1+2w_j}{2},
+\qquad
+A_*=\prod_{j=0}^{n-1}a_j^w=\frac{3^u}{2^n}.
+```
+
+Then the exact profile difference satisfies
+
+```math
+z_{j+1}=a_j^wz_j+F_j,
+\qquad
+F_j=(w_j-A_j)\left(X_j^A+\frac12\right).
+```
+
+For the forward cyclic transport product
+
+```math
+R^w_{r\to s}=\prod_{i\in(r\to s)}a_i^w,
+```
+
+the unique cyclic solution is
+
+```math
+X_j^w-X_j^A
+=
+\frac{1}{1-A_*}
+\sum_{k=0}^{n-1}
+R^w_{k+1\to j}
+(w_k-A_k)\left(X_k^A+\frac12\right).
+```
+
+The homogeneous transport is therefore supplied by the candidate word $w$,
+while the mismatch forcing is expressed entirely in the reference profile
+$X^A$.  The identity applies to every aligned pair of same-row words; taking
+$A$ to be a rooted rotation of the row's mechanical necklace gives the exact
+same-row bridge response.
+
+**Derivation.**  Subtract
+$X_{j+1}^w=a_j^wX_j^w+w_j/2$ and
+$X_{j+1}^A=a_j^AX_j^A+A_j/2$.  Since
+$a_j^w-a_j^A=w_j-A_j$, the displayed recurrence follows.  One cyclic
+iteration gives
+
+```math
+z_j=A_*z_j+\sum_kR^w_{k+1\to j}F_k,
+```
+
+and $A_*\ne1$ because $2^n\ne3^u$.
+
+**Status**: Proved.  Exact `Fraction` reconstruction is also regression-tested
+for exhaustive small same-row pairs and both mismatch types in
+`tests/test_probe_cycle_bridge.py`.
 
 ---
 

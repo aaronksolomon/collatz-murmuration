@@ -1,129 +1,124 @@
 # Research Priorities
 
-Active research queue for Collatz and generalized Collatz exploration. This
-document is separate from `TODO.md`, which tracks repository modernization,
-workspace cleanup, documentation, and code structure.
+Date: 2026-07-15
 
-Canonical IA strategy:
-`docs/research/integer-admissibility/integer-admissibility-directions.md`.
+Status: active mathematical queue
 
-Use this list for mathematical experiment sequencing. When a thread produces
-stable formulas, helper code, or regression examples, port those artifacts back
-into package modules, tests, or focused research notes.
+This document sequences current research.  Repository and documentation work
+is tracked in [`../../TODO.md`](../../TODO.md).  The canonical IA strategy and
+status register are:
 
-## Current ABC / IAP Order (2026-07-04)
+- [`integer-admissibility-directions.md`](./integer-admissibility/integer-admissibility-directions.md)
+- [`ia-current-debt-matrix.md`](./integer-admissibility/ia-current-debt-matrix.md)
 
-The active proof-facing decomposition is now the **ABC program** in
-`docs/research/integer-admissibility/abc/abc-program-directions.md`, with current
-result summaries in:
+Stable formulas, implementations, and regression cases should be promoted to
+focused results, package modules, and tests.  Computation should answer a
+stated structural question and should not choose the research architecture.
 
-- `docs/research/integer-admissibility/abc/layer0/abc-layer0-results.md`
-- `docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md`
-- `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
+## P0 — IA Structural Amplification
 
-Current picture:
+The principal target is a row-uniform admissibility-conditioned obstruction
+for nonzero legal primitive canonical bridges satisfying
 
-```text
-Layer 0 is effectively closed as an imported result.
-Layer 1 / 1.5 supplies the parent-ray / determinant / survivor-band handoff.
-Layer 2 supplies the parent-anchor clearance / Green-response handoff.
-Working hypothesis: Layer 2 closes all theorem-scope channels before any
-terminal hard-band / Lemma F regime is actually reached.
+```math
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)
+\equiv M_{u,z}-D\pmod{2D}.
 ```
 
-That hypothesis is now the main organizing principle for the queue below.
-Lemma F remains valuable theory, but is currently treated as a **conditional
-backstop** rather than the presumptive active bottleneck.
+Current order:
 
-### Active Queue
+1. State the strongest precise wall or nonattainment theorem that could close
+   the complete surviving Archimedean width.
+2. Determine which of legality, primitivity, residue compatibility, cyclic
+   closure, canonical rooting, or carry representation supplies genuine
+   amplification beyond the unrestricted wall.
+3. Prove singleton, one-interval, and two-token nonattainment in bands where
+   the support law makes those families exhaustive.
+4. Convert a successful finite mechanism into a theorem uniform for
+   $n\ge N_0$.
+5. Quantify the basin interface $X_{\mathrm{IA}}$ needed by that theorem.
 
-1. **Layer 2 theorem upgrade**
-   Promote the current clearance identities into an actual positive-defect /
-   wide-window exclusion theorem.  Main task: prove that the closure
-   contribution exceeds `Ψ_0`, equivalently `Ψ_Δ < 0`, in theorem-scope rows.
+The working scale hypotheses
 
-2. **Layer 2 theorem-facing data push**
-   Extend the current panels to a deliberate family of parent rays and defect
-   offsets.  Record `Ψ_0`, `C_Δ`, `G_prof`, `μ_Δσ_Δ`, `T_drift`, repointed
-   phase data, two-arc sign scalars, and the good-sign regime.  The point is
-   to identify which term actually drives closure and what uniform theorem
-   statement the data supports.
+```math
+X_{\mathrm{IA}}\approx10^4,
+\qquad
+10^3\lesssim N_0\lesssim10^4
+```
 
-3. **Residual reachability test**
-   Treat hard-band / terminal-boundary survival as a falsifiable question.
-   Use funnel-style and direct Layer 2 diagnostics to test whether any
-   theorem-scope candidates survive Layer 2 long enough to enter a genuine
-   Lemma F regime at all.
+are research intuition, not results.  The available imported verification
+ceiling remains $X_{\mathrm{known}}=2^{71}$.
 
-4. **Parallel AB-relative near-equality / RLL entrance audit**
-   On selected convergent and theorem-scope rows, classify exact zero-floor-loss
-   and smallest-$\Delta_m$ words by return rank, primitivity, terminal-full
-   status, orbit order, and optimized Green margin.  The goal is to test the
-   entrance-theorem shape
+## P0 — Theory Analysis Packet
 
-   ```math
-   \text{anomalously small AB-relative response}
-   \Longrightarrow
-   \text{return or affine-monodromy rigidity}.
-   ```
+After the current algebra and neutral exact evidence are compacted, prepare a
+self-contained packet for external theory analysis.  It should include:
 
-   Keep this parallel and diagnostic: do not displace the Layer 2 theorem
-   upgrade, and do not reuse raw Hamming distance or defect count as the main
-   classifier.
+- the Collatz/IA problem-space primer required by `AGENTS.md`;
+- exact canonical bridge and residue definitions;
+- proved R1–R13 statements and their hypotheses;
+- exact interval/two-token formulas and neutral computed panels;
+- the failure of the unrestricted wall to span the full width;
+- the current debt matrix, with conjectures labeled and without prescribing a
+  favored proof plan.
 
-5. **Layer 1.5 terminal-language closure**
-   Push the AB/Sturmian local-state and terminal-factor interface far enough to
-   describe the residual post-Layer-2 state space cleanly.  This is still
-   useful, but now mainly to prove that the terminal regime is sharply
-   constrained or unreachable.
+The request should ask for independent obstruction principles, counterexamples
+to proposed universal claims, and the sharpest theorem statements supported by
+the supplied algebra.
 
-6. **D3/L5B theorem-lift audit**
-   Finish scope cleanup for the local no-shield lemma: theorem-scope suffix
-   length, endpoint ties, singleton leakage, and finite-front handling.
-   This remains a good lower-risk theorem branch.
+## P1 — Uniform Onset And Finite Certificate
 
-7. **Large-defect complement and L1B routing**
-   Keep this as a genuine open branch, but evaluate it against the sharper ABC
-   layer picture rather than the older undifferentiated IAP framing.
+Do not launch a certificate census until the uniform theorem defines the
+remainder.  Once it does:
 
-8. **Lemma F**
-   Demoted to contingent residual theory.  Resume only if probes produce real
-   post-Layer-2 terminal-boundary survivors or if Layer 1.5 classification
-   makes a short unreachability argument impossible.
+1. fix the exact onset $N_0$ and finite domain $n<N_0$;
+2. specify the obstruction predicate and completeness statement;
+3. implement a standalone checker with focused tests;
+4. run detached, streaming computation with durable partial outputs;
+5. publish one factual summary linked to raw records and logs.
 
-### Current Working Interpretation
+A genuine Layer 0 survivor row is not a research target unless a written
+mechanism-level justification shows that the uniform-theorem/certificate
+architecture cannot decide the issue.
 
-- The main open front is no longer “close Lemma F first.”
-- The main open front is “show Layer 2 closes the active channel before the
-  terminal carry theory ever becomes dynamically relevant.”
-- In parallel, the $\rho$ program can test a distinct entrance theorem:
-  substantial AB-relative Green response gives floor loss, while anomalously
-  small response forces a rigid family that RLL or integer admissibility can
-  close.  This is conjectural and currently a classification experiment.
-- The best residual theorem shape is:
+## P1 — Replaceable Closure Modules
 
-  ```text
-  if a theorem-scope candidate survives Layer 2,
-  then it must enter a sharply constrained residual class;
-  ideally that residual class is empty or incompatible with theorem-scope rows.
-  ```
+Use these only after a proved interface imports an unresolved original word or
+family into their scope.
 
-### Active TNH-Gen / External Review Prompts
+1. **Carry / closure gap:** seek impossible carry profiles forced by sparse
+   canonical-loss families.
+2. **Low entry / selector:** use zero-tail and suffix singleton results only
+   after low-entry supply is proved.
+3. **ABC parent-anchor:** retain proved clearance and Green identities as an
+   obstruction cell; the merged AB theorem remains conditional.
+4. **RLL:** use return, plateau, monodromy, or repayment results to rigidify a
+   residual family; the full RLL theorem is not required.
 
-When using `tnh-gen` or similar review pushes, prefer prompts matched to the
-current queue:
+No module is the presumptive global architecture.
 
-1. **Layer 2 theorem upgrade:** ask for clean sufficient criteria forcing
-   `Ψ_Δ < 0`, especially from the repointed and two-arc forms.
-2. **Residual reachability audit:** ask whether a post-Layer-2 terminal regime
-   is even logically reachable, and what the weakest bridge statement would be.
-3. **D3/L5B theorem-lift audit:** ask for missing hypotheses, indexing risks,
-   and shortest clean theorem statements.
-4. **Large-defect complement review:** ask for routes from the defect normal
-   form and discrepancy recurrence to an exclusion or Barina high-band bridge.
+## P1 — AB Channel Integration Audit
 
----
+Later Layer 2 documents claim proofs of Lemma N and Lemma P, but the canonical
+merged proof has not incorporated them.  Audit them only if ABC remains useful
+to the surviving obstruction route:
 
-Earlier ranking decisions, completed probe tracks, and parked threads are
-preserved in
-[historical_research_outline.md](historical_research_outline.md).
+1. match row-domain and continued-fraction hypotheses;
+2. verify the mechanical and reflected-phase conventions;
+3. import dependencies into the canonical proof in proof order;
+4. leave LB, B0, and TC explicitly open unless separately proved;
+5. update the debt matrix and theory-result index after the audit.
+
+## Parked Or Contingent Work
+
+- Canonical rank-one optimality is optional unless family exhaustiveness needs
+  it.
+- Broad RLL completion is parked as a global prerequisite.
+- Selector-phase universalization is frozen without a new import theorem.
+- Undirected larger-row censuses are parked.
+- Earlier ABC-first, Lemma-F-first, and survivor-funnel rankings are historical
+  context, not the active queue.
+
+Earlier ranking decisions and completed probe tracks remain in
+[`historical_research_outline.md`](./historical_research_outline.md) and the
+topic work ledgers.

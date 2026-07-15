@@ -6,11 +6,19 @@ Layer 2 conditional on named open debts (§Open Debts).
 **Source:** Merged from IAP-L0-FP, IAP-L1-FP, IAP-L2-FP, and the
 `ab-obstruction-proof-v2.md` outline.
 
+**Status reconciliation (2026-07-15).**  Later Layer 2 results and the
+proof-sequence extraction present Lemma N and Lemma P as proved.  Those
+arguments have not yet been integrated into, and hypothesis-audited against,
+this canonical merged proof.  This file therefore continues to list N.a,
+N.b, and P.a as open integration debts.  LB, B0, and TC remain substantive
+open/conditional debts.  The final AB exclusion remains conditional.
+
 ---
 
-## Theorem
+## Conditional Theorem Target
 
-> **Theorem (AB Mechanical Word Obstruction).**  Let $(n,u)$ be any row with
+> **Conditional theorem target (AB Mechanical Word Obstruction).**  Let
+> $(n,u)$ be any row with
 > $n,u\ge 1$ and $n > u$.  The AB mechanical necklace $A(n,u)$ and all of its
 > rooted rotations cannot be the parity word of a nontrivial positive integer
 > Collatz cycle.
@@ -34,7 +42,7 @@ of a nontrivial positive integer Collatz cycle with row $(n,u)$.
 **Scope.**  The proof covers $A(n,u)$ and its rooted rotations.  Cyclic words
 other than $A(n,u)$ in the same row are not covered.  The bridge from an
 arbitrary integer-cycle word to the obstruction atlas is an open problem; see
-[`../cycle-bridge-work.md`](../cycle-bridge-work.md).
+the current [`IA debt matrix`](../ia-current-debt-matrix.md).
 
 ---
 

@@ -72,7 +72,7 @@ $X_{\mathrm{known}}=2^{71}$ result.
 |---|---|
 | General symbol definitions | [`../symbol-glossary.md`](../symbol-glossary.md) |
 | Canonical rooted loss algebra | [`constrained-rho-families/constrained-rho-families-results.md`](./constrained-rho-families/constrained-rho-families-results.md) |
-| IA scope and interface debts | [`cycle-bridge-work.md`](./cycle-bridge-work.md) |
+| IA scope and interface debts | [`ia-current-debt-matrix.md`](./ia-current-debt-matrix.md) |
 | Current IA routing | [`integer-admissibility-directions.md`](./integer-admissibility-directions.md) |
 | Result status | [`../theory-result-index.md`](../theory-result-index.md) |
 | Public-facing clean baseline | [`../../explanations/integer-admissibility-explainer.md`](../../explanations/integer-admissibility-explainer.md) |

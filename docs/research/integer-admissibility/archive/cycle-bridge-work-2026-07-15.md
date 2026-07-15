@@ -918,3 +918,58 @@ to match the canonical merged proof, which explicitly retains Layer 2 debts.
 This correction is about theorem status only.  It does not privilege the old
 Layer 2 plan: a stronger global residue or loss theorem may supersede the
 conditional AB channel entirely.
+
+### Entry 6 — Interim Obstruction-First Reorientation
+
+The current IA program no longer treats a genuine Layer 0 survivor row, a
+universal parent-anchor import, or a full RLL theorem as a required waypoint.
+The intended closure now separates four objects:
+
+```math
+X_{\mathrm{known}}=2^{71},
+\qquad
+X_{\mathrm{IA}}\text{ (required basin interface)},
+\qquad
+N_0\text{ (uniform row onset)},
+\qquad
+n<N_0\text{ (finite certificate domain)}.
+```
+
+The working scale hypotheses are $X_{\mathrm{IA}}\approx10^4$ and
+$10^3\lesssim N_0\lesssim10^4$; neither is an established theorem.  The
+program loop is exact tractable data, obstruction mechanics, a row-uniform
+theorem, and only then a finite base-case certificate.
+
+The sparse canonical-loss foundation has also advanced beyond Entry 5.  Exact
+one-interval and two-token syndromes are proved, every legal singleton is
+primitive, and singleton canonical rerooting is explicit and unique.  These
+facts narrow the immediate algebraic target to admissibility-conditioned
+structural amplification and familywise residue nonattainment in bands where
+the support theorem proves sparse-family exhaustiveness.
+
+The canonical AB proof conflict is now recorded without upgrading its theorem
+status.  Later Layer 2 results and the proof-sequence extraction claim proofs
+of Lemma N and Lemma P; the canonical merged proof has not integrated or
+hypothesis-audited them.  They remain integration debts for canonical theorem
+citation.  LB, B0, and TC remain open or conditional, so AB mechanical
+exclusion is not an unconditional repository theorem.
+
+Current program status and routing now live in
+[`integer-admissibility-directions.md`](../integer-admissibility-directions.md)
+and
+[`ia-current-debt-matrix.md`](../ia-current-debt-matrix.md).  ABC,
+carry/selector, low-entry, and RLL results are replaceable obstruction modules,
+activated only when a proved interface places an unresolved original word in
+their scope.
+
+### Entry 7 — Archival Handoff
+
+Date: 2026-07-15
+
+This ledger is complete and archived.  Its current program orientation and
+interface debts are maintained in `../integer-admissibility-directions.md` and
+`../ia-current-debt-matrix.md`.  Its exact arbitrary same-row Green identity
+has been promoted as L2-R4A in
+`../abc/layer2/abc-layer2-results.md`.  The two probe rounds remain preserved
+in `working_data/cycle_bridge/` with their raw records, logs, and factual
+summaries.  Earlier entries remain unchanged as the historical work record.

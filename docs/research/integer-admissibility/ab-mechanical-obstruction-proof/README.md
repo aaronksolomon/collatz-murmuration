@@ -1,6 +1,7 @@
 # AB Mechanical Word Obstruction — Narrow Proof
 
-**Date:** 2026-07-09  
+**Date:** 2026-07-09; status reconciled 2026-07-15
+
 **Status:** Conditional narrow proof program; Layer 2 retains named open debts.
 
 ---
@@ -18,6 +19,13 @@ algebra and several closed sub-branches, but the canonical merged proof lists
 open debts N.a, N.b, P.a, LB, B0, and TC.  The final contradiction is
 conditional on those debts and must not be cited as a completed theorem.
 
+Later Layer 2 results and the proof-sequence extraction present proofs of
+Lemma N and Lemma P.  Until those arguments are imported into the canonical
+merged proof and their row, convention, and dependency hypotheses are audited,
+N.a, N.b, and P.a have the reconciled status **claimed proved in later
+extraction; canonical integration audit pending**.  This does not change the
+conditional theorem status.
+
 ---
 
 ## What this does not prove
@@ -31,7 +39,8 @@ the extremal floor-maximizing arrangement.  The proof does not cover:
 
 The missing bridge — showing that a hypothetical integer cycle word falls inside
 an obstructed channel — is an open problem.  See
-[`../cycle-bridge-work.md`](../cycle-bridge-work.md) for the current framing
+[`../integer-admissibility-directions.md`](../integer-admissibility-directions.md)
+for the current framing
 and planned research directions.
 
 ---
@@ -163,4 +172,6 @@ The path from here to a full cycle exclusion requires the bridge theorem:
 
 This proof supplies one cell of a potential atlas — the AB-derived
 parent-anchor channel.  The bridge analysis and open research directions live
-in [`../cycle-bridge-work.md`](../cycle-bridge-work.md).
+in [`../integer-admissibility-directions.md`](../integer-admissibility-directions.md),
+with live interface status in
+[`../ia-current-debt-matrix.md`](../ia-current-debt-matrix.md).
