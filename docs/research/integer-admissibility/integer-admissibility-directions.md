@@ -680,7 +680,7 @@ parallel without confusing either one for a complete Collatz proof.
 
 ### Results and formal proof scope
 
-- [`../constrained-rho-families/constrained-rho-families-results.md`](../constrained-rho-families/constrained-rho-families-results.md)
+- [`constrained-rho-families/constrained-rho-families-results.md`](./constrained-rho-families/constrained-rho-families-results.md)
   — standalone canonical AB-rooted $\rho$ problem and established loss
   identities.
 - [`../ab-minimax/ab-minimax-proof.md`](../ab-minimax/ab-minimax-proof.md) — AB
@@ -697,9 +697,9 @@ parallel without confusing either one for a complete Collatz proof.
 
 ### Work ledgers and specialized directions
 
-- [`../constrained-rho-families/constrained-rho-families-directions.md`](../constrained-rho-families/constrained-rho-families-directions.md)
+- [`constrained-rho-families/constrained-rho-families-directions.md`](./constrained-rho-families/constrained-rho-families-directions.md)
   — active constrained-family strategy.
-- [`../constrained-rho-families/constrained-rho-families-work.md`](../constrained-rho-families/constrained-rho-families-work.md)
+- [`constrained-rho-families/constrained-rho-families-work.md`](./constrained-rho-families/constrained-rho-families-work.md)
   — active append-only work ledger.
 - [`cycle-bridge-work.md`](./cycle-bridge-work.md) — scope correction and
   coverage ledger.

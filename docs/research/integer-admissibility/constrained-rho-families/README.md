@@ -1,7 +1,7 @@
 # Constrained Word–$\rho$ Families
 
-Status: active research program, branched from the $\rho$ local-ladder program
-on 2026-07-14
+Status: active Integer Admissibility algebra module, branched from the $\rho$
+local-ladder program on 2026-07-14 and relocated under IA on 2026-07-14
 
 This directory studies canonically AB-rooted gap words through their exact
 $\rho$ values, AB-relative floor-defect bridges, and attainable floor-loss
@@ -21,12 +21,12 @@ the full $\rho$ local-ladder conjecture is not required for this program.
 
 ## Upstream Foundations
 
-- [`../cycle-bounds/cycles.md`](../cycle-bounds/cycles.md) — Lagarias rational
+- [`../../cycle-bounds/cycles.md`](../../cycle-bounds/cycles.md) — Lagarias rational
   cycles and the classical integer-cycle criterion.
-- [`../cycle-bounds/cyclic-matrix-lattice-program.md`](../cycle-bounds/cyclic-matrix-lattice-program.md)
+- [`../../cycle-bounds/cyclic-matrix-lattice-program.md`](../../cycle-bounds/cyclic-matrix-lattice-program.md)
   — repository Smith normal form rederivation.
-- [`../ab-minimax/ab-minimax-proof.md`](../ab-minimax/ab-minimax-proof.md) — AB
+- [`../../ab-minimax/ab-minimax-proof.md`](../../ab-minimax/ab-minimax-proof.md) — AB
   mechanical minimax theorem and canonical prefix geometry.
-- [`../rho-local-ladder/rho-local-ladder-results-v3.md`](../rho-local-ladder/rho-local-ladder-results-v3.md)
+- [`../../rho-local-ladder/rho-local-ladder-results-v3.md`](../../rho-local-ladder/rho-local-ladder-results-v3.md)
   — exact extremal-pair, return, and monodromy infrastructure retained as
   supporting structure.

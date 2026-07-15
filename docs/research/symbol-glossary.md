@@ -28,7 +28,13 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | Symbol | Canonical meaning | Scope | Notes |
 |---|---|---|---|
 | $(n,u)$ | Row | Cycle rows | Set of all ordered length-$n$ binary words with exactly $u$ ones; rotations remain distinct. |
+| $z$ | Zero-step count | Cycle rows | $z=n-u$.  Do not reuse for a gap vector. |
 | $D$ | Row denominator | Cycle equation | $D=2^n-3^u$; positive iff $u/n<1/\log_2 3$. |
+| $\lambda_3$ | Critical Collatz slope | Cycle bounds | $\lambda_3=\log_2 3$.  Replaces ambiguous bare $\lambda$ in new cycle-bound prose. |
+| $\Lambda_{n,u}$ | Row expansion ratio | IA / RLL | $\Lambda_{n,u}=2^n/3^u$.  Positive-denominator rows have $\Lambda_{n,u}>1$. |
+| $X_{\mathrm{known}}$ | Available verified-basin ceiling | Cycle exclusion | Largest imported starting-value threshold used by this repo; currently $X_{\mathrm{known}}=2^{71}$ from Barina. |
+| $X_{\mathrm{IA}}$ | IA-required basin interface | IA strategy | Starting-value cutoff sufficient for the proposed IA obstruction architecture; open, with the working hypothesis $X_{\mathrm{IA}}\approx10^4$.  It may use any proved bound with $X_{\mathrm{known}}\ge X_{\mathrm{IA}}$. |
+| $N_0$ | Uniform-obstruction onset | IA strategy | Proposed row-length threshold beyond which a proved algebraic obstruction applies; not yet established. |
 | $w$ | Rooted parity word / branch word | Words | Binary string with a chosen start. |
 | $[w]$ | Necklace | Words | Cyclic equivalence class obtained by identifying rooted words that differ only by rotation. |
 | $\rho(w)$ | Translation numerator | Rooted branch composition | Unique integer satisfying $2^nT_w(x)=3^u x+\rho(w)$. |
@@ -49,6 +55,9 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $m_A$ | AB floor | AB baseline | Floor of the AB mechanical necklace. |
 | $h_A(t)$ | Centered AB height | AB baseline | $X_t(\mathrm{AB})-m_A$. |
 | $G_A^-(w)$ | Centered defect | AB Green / floor loss | Normalized maximum shortfall of the centered word profile below the centered AB profile. |
+| $M_{u,z}$ | Mechanical trough numerator | Canonical AB-rooted IA | Translation numerator of the lower-mechanical AB word at its trough; $M_{u,z}=\rho_{\min}(w_A)=Dm_A$. |
+| $\omega_t$ | Mechanical rooted-loss weight | Canonical AB-rooted IA | $\omega_t=2^{t+\lfloor tz/u\rfloor}3^{u-1-t}$; replaces the colliding local notation $c_t$. |
+| $\Delta_{\mathrm{AB}}^{\mathrm{root}}$ | Canonical rooted AB loss | Canonical AB-rooted IA | $M_{u,z}-F_r$ at a selected maximum-walk AB-floor root.  Do not use $\mathcal D_{\mathrm{AB}}$, which already denotes a defect set in selector-phase work. |
 | $\gamma_{\text{AB}}$ | AB stability constant | Centered stability cell | Explainer notation for the constant called $C_{\text{AB}}$ in canonical proof notes; renamed here to avoid collision with the Collatz map $C$. |
 | $\mathcal A_p$ | AB parent-anchor interval | Layer 2 / atlas | AB-derived parent-anchor admissibility interval. |
 | $\mathcal M_p$ | Selector harmful-middle interval | Frozen selector-phase program | Canonical replacement for historical selector $H_p$. |
@@ -67,6 +76,8 @@ when the surrounding text defines them clearly.
 | $p,q,r,s,t$ | Local phases, residues, quotients, suffix counters | Project-wide named objects without a descriptive subscript. |
 | $\alpha,\beta$ | Local interval endpoints, slopes, fractional parameters | Determinant parent notation or other central concepts. |
 | $\varepsilon$ | Local small parameter | Defect tolerance in the selector/AB-fence context; prefer $\sigma$ there. |
+| $r_{u,z}$, $\alpha_{u,z}$ | Required loss residue and its normalization | Keep local to constrained-$\rho$ unless later theory makes them project-wide. |
+| $W[p,q)$ | Mechanical weight sum on an interval | Keep local to constrained-$\rho$ token formulas unless later theory promotes it. |
 | $P$ | Local products or historical numerator notation | Parent denominator or return quality. |
 | $Q$ | Return quality family $Q_j$ | Parent denominators, selector entrances, or generic quotients. |
 | $H$ | Normalizing scale such as $H=2^{n-1}$ | Parent-anchor or harmful-middle intervals. |
@@ -80,6 +91,10 @@ when the surrounding text defines them clearly.
 | $H_p$ for AB parent-anchor interval | $\mathcal A_p$ | AB mechanical / Layer 2 prose | Parent-anchor admissibility interval. |
 | $H_p$ for selector harmful middle | $\mathcal M_p$ | Frozen selector-phase notes | Harmful-middle interval. |
 | $\mathcal H_i$ | $\mathcal C_i$ | Atlas sketches | Use cell notation for atlas objects. |
+| bare $\lambda$ for both $\log_2 3$ and $2^n/3^u$ | $\lambda_3$ and $\Lambda_{n,u}$ | Cycle bounds / IA / RLL | Historical files use both meanings; new canonical prose must distinguish them. |
+| $c_t$ for mechanical AB weights | $\omega_t$ | Early constrained-$\rho$ notes | $c_j$ is reserved for precision bits in integer-supply work. |
+| $\mathcal D_{\mathrm{AB}}$ for rooted loss | $\Delta_{\mathrm{AB}}^{\mathrm{root}}$ | 2026-07-14 synthesis and early ledger entries | $\mathcal D_{\mathrm{AB}}(f,C_{\mathrm{AB}})$ already names a defect set in selector-phase work. |
+| $X_{\mathrm{ver}}$ used for both the available and required basin bounds | $X_{\mathrm{known}}$ and $X_{\mathrm{IA}}$ | Early 2026-07-14 strategy notes | Separate the imported verification ceiling from the cutoff sufficient for IA closure. |
 | `affine accumulator` | translation numerator | Older rho/cycle explainers | Keep `rooted cycle numerator` only in cycle-equation context. |
 | `cycle numerator` as primary name | translation numerator | Older rho/cycle explainers | Accept `rooted cycle numerator` as contextual. |
 | `cocycle condition` for closure | periodic closure-gap recurrence | Older Step 3 notes | The explainer uses elementary recurrence language; reserve cocycle language for specialist research contexts. |

@@ -3,7 +3,7 @@
 Parked fixed-row $\rho_{\min}$ conjecture and supporting theorem library:
 oriented transfers, centered-walk slack, selector duality, Green kernel
 reduction, and the IA-interface bridge.  The active successor program is
-[`../constrained-rho-families/`](../constrained-rho-families/); full RLL
+[`../integer-admissibility/constrained-rho-families/`](../integer-admissibility/constrained-rho-families/); full RLL
 closure is not currently required.
 
 Connected to but independent of the rho-cascade program; see

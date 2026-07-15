@@ -19,14 +19,14 @@ new work belongs in
 Classify canonically AB-rooted legal gap words by the attainable values of
 
 ```math
-\mathcal D_{\mathrm{AB}}(g)
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
 =M_{u,z}-F_{r_{\mathrm{AB}}}(g),
 ```
 
 and determine whether those values can meet
 
 ```math
-\mathcal D_{\mathrm{AB}}(g)
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
 \equiv
 M_{u,z}-D
 \pmod{2D}.
@@ -36,30 +36,40 @@ One canonical root per necklace is sufficient for this arithmetic question.
 The target is therefore constrained canonical word families and their
 $\rho$-loss spectra, not ascent of $R(g)$ across the full row.
 
-## 2. Priority A — Legal Canonical Bridge Language
+## 2. Proved Foundation — Legal Maximum-Rooted Bridge Language
 
-Write the exact necessary and sufficient constraints on
+The exact rooted inverse is now proved:
 
 ```math
-L_t=\left\lfloor\frac{tz}{u}\right\rfloor-P_r(t).
+g_t=a_t+L_t-L_{t+1},
+\qquad
+a_t=
+\left\lfloor\frac{(t+1)z}{u}\right\rfloor
+-\left\lfloor\frac{tz}{u}\right\rfloor.
 ```
 
-At minimum this includes endpoint closure, nonnegativity, the step alphabet
-induced by $g_t$, canonical maximum-root inequalities, tie-breaking, and
-primitivity.  Determine which bridge descriptions are bijective with rooted
-gap words and which forget cyclic information.
-
-The first computational artifact should enumerate small rows in both word and
-bridge coordinates and verify exact reconstruction.  It must distinguish all
-formal nonnegative bridges from legally attainable canonical bridges.
-
-## 3. Priority B — Attainable Floor-Loss Spectrum
-
-Compute exact values of
+Legal maximum-rooted bridges are exactly the arrays satisfying
 
 ```math
-\mathcal D_{\mathrm{AB}}(L)
-=\sum_tc_t(1-2^{-L_t})
+L_0=L_u=0,
+\qquad
+L_t\in\mathbb Z_{\ge0},
+\qquad
+L_{t+1}\le L_t+a_t.
+```
+
+Primitivity remains a refinement for general bridge families, although R12
+closes it for every singleton.  The chosen canonical maximum-plateau tie-break
+also remains a refinement.  Neither is required for the lossless one-root
+divisibility criterion.
+
+## 3. Priority B — Attainable Rooted-Loss Bands
+
+For a stated structural or certificate question, compute exact values of
+
+```math
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)
+=\sum_t\omega_t(1-2^{-L_t})
 ```
 
 for legal canonical bridges, retaining:
@@ -75,6 +85,11 @@ equal-loss collisions do not provide compression.  The aim is not an
 undifferentiated word census: group residue behavior and exact loss formulas
 by bridge family, local factor language, return skeleton, and sparse defect
 template.
+
+`mechanical_interval_weight_sum` now evaluates every R11 interval syndrome
+from a compressed Christoffel increment program, either exactly or modulo a
+requested modulus.  Future interval computation should use this primitive and
+must still be tied to a stated family-exhaustion or obstruction question.
 
 ## 4. Priority C — Low-Loss Constrained Families
 
@@ -92,11 +107,19 @@ constraints:
 The desired output is a finite or recursively generated family language for
 the residue-near spectrum, with exact loss formulas for each family.
 
-The first exact panel through $n=18$ makes the immediate theorem target more
-specific: in every audited IA AB-strip row, the minimum positive primitive
-canonical loss is a single unit spike.  Prove or falsify this rank-one
-singleton statement in general, including the canonical maximum-plateau
-tie-break, before broadening the template algebra.
+The unrestricted rooted minimum is now proved to be a single unit spike:
+
+```math
+\min_{L\ne0}\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)
+=\min_{a_{p-1}=1}\frac{\omega_p}{2}.
+```
+
+R12 proves that every legal singleton bridge is primitive.  R13 proves that
+all of its maximum-walk rerootings remain singleton bridges and identifies the
+unique root selected by the canonical minimum-$F$ rule.  The $n\le18$ panel
+proves more only in its finite domain: the minimum positive canonically rooted
+loss among primitive words is a singleton.  That stronger canonical rank-one
+optimality remains open; primitivity and singleton rerooting do not.
 
 ## 5. Priority D — Arithmetic Nonattainment Mechanisms
 
@@ -158,7 +181,7 @@ assumed.
 - Cite the repository Smith normal form theorem as a rederivation of the
   complete lattice obstruction, not as the historical source of the cycle
   criterion.
-- Positive floor loss alone is not exclusion.
+- Positive canonical rooted AB loss alone is not exclusion.
 - Formal bridge convexity is not convexity of the legal bridge set.
 - Use one canonical root for arithmetic, but retain cyclic data when studying
   primitivity, root competition, or structural RLL interfaces.
@@ -168,11 +191,19 @@ assumed.
 
 ## 9. Immediate Order Of Work
 
-1. Build and test the exact canonical bridge constructor and inverse on small
-   rows.
-2. Produce the first exact legal loss-spectrum census with residues modulo
-   $2D$.
-3. Identify and parameterize the lowest-loss primitive family templates.
-4. Derive familywise exact loss and congruence recurrences.
-5. Import only the surviving residue-near families into the heavier RLL/IA
-   structural machinery.
+1. Complete propagation of the canonical AB-isolation symbols through current
+   theorem-facing documents; retain historical notation in ledgers and the
+   immutable synthesis snapshot.
+2. Determine whether canonical rank-one optimality is needed for the
+   obstruction theorem; pursue it only if the family-exhaustion argument uses
+   that stronger claim.
+3. Formulate a uniform obstruction onset $N_0$ and quantify the
+   basin interface $X_{\mathrm{IA}}$ required by that obstruction, using the
+   imported ceiling $X_{\mathrm{known}}$ only as available support.
+4. Attack singleton, one-interval, and two-token residue nonattainment only in
+   bands where the support theorem makes those families exhaustive.
+5. Specify a finite base-case certificate below $N_0$ only after the
+   obstruction statement and checker are fixed.
+6. Search for structural amplification of the unrestricted wall toward the
+   complete surviving Archimedean width; do not privilege the present IA
+   architecture if a stronger global route emerges.

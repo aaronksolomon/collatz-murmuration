@@ -101,14 +101,14 @@ The RLL subprogram supplied fixed-row $\rho_{\min}$ comparison geometry,
 extremal-return structure, selector/Green reductions, and a map of failed
 convexity routes.  Its full ascent conjecture is now parked as optional
 structural infrastructure rather than an IA prerequisite.  The active branch
-is `constrained-rho-families/`: one canonical AB-floor root per necklace,
+is `integer-admissibility/constrained-rho-families/`: one canonical AB-floor root per necklace,
 legal floor-defect bridges, exact rooted loss, and attainable residues modulo
 $2D$.  Lagarias's classical criterion and the repository Smith normal form
 result make this canonical-root arithmetic reduction lossless.  Governing
 sources are
-`constrained-rho-families/constrained-rho-families-results.md`,
-`constrained-rho-families/constrained-rho-families-directions.md`, and
-`constrained-rho-families/constrained-rho-families-work.md`; the completed RLL
+`integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`,
+`integer-admissibility/constrained-rho-families/constrained-rho-families-directions.md`, and
+`integer-admissibility/constrained-rho-families/constrained-rho-families-work.md`; the completed RLL
 infrastructure remains in `rho-local-ladder/`.
 
 The active route is therefore to push the dyadic affine cascade, Haar/Walsh

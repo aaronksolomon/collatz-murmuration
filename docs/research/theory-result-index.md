@@ -53,27 +53,83 @@ unless a non-archived doc still actively relies on them.
 
 ### Constrained Canonical $\rho$ Families
 
-`constrained-rho-families/constrained-rho-families-results.md`.
+`integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`.
 
 - **Exact canonical rooted defect formula (R1)** — *Proved.* At the canonical
   AB-floor root,
-  $F_r(g)=\sum_tc_t2^{-L_t}$ and
-  $\mathcal D_{\mathrm{AB}}=M_{u,z}-F_r=\sum_tc_t(1-2^{-L_t})$.
+  $F_r(g)=\sum_t\omega_t2^{-L_t}$ and
+  $\Delta_{\mathrm{AB}}^{\mathrm{root}}
+  =M_{u,z}-F_r=\sum_t\omega_t(1-2^{-L_t})$.
 - **Separable defect convexity (R2)** — *Proved.* The formal rooted value is
   separable discrete convex in the defect heights, with
-  $\Delta^2(c_t2^{-k})=c_t2^{-k-2}>0$; the corresponding floor loss is
-  separable discrete concave.
+  $\Delta^2(\omega_t2^{-k})=\omega_t2^{-k-2}>0$; the corresponding rooted
+  loss is separable discrete concave.
 - **Weighted support bounds (R3)** — *Proved.* If $L_t\ge h$ on $I$, then
-  $\mathcal D_{\mathrm{AB}}\ge(1-2^{-h})\sum_{t\in I}c_t$.
-- **Canonical floor-loss congruence (R4)** — *Proved.* Integer admissibility is
+  $\Delta_{\mathrm{AB}}^{\mathrm{root}}
+  \ge(1-2^{-h})\sum_{t\in I}\omega_t$.
+- **Canonical rooted-loss congruence (R4)** — *Proved.* Integer admissibility is
   equivalent to
-  $\mathcal D_{\mathrm{AB}}(g)\equiv M_{u,z}-D\pmod{2D}$.
+  $\Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
+  \equiv M_{u,z}-D\pmod{2D}$.
   This uses the imported Lagarias/one-root criterion above; positive floor
   loss alone is not exclusion.
-- **Injectivity of canonical floor loss (R5)** — *Proved.* At fixed row, the
+- **Injectivity of canonical rooted AB loss (R5)** — *Proved.* At fixed row, the
   loss determines $F_r/D$; deterministic rational parity dynamics then
   determine the rooted word.  The canonical loss spectrum is therefore a
   lossless encoding rather than a quotient by equal values.
+- **Mechanical trough identity (F5)** — *Proved.*  The zero bridge is the
+  lower-mechanical AB word at the trough root from the AB minimax mechanical
+  equality case, so $M_{u,z}=\rho_{\min}(w_A)=Dm_A$.
+- **Minimal-cycle primitive reduction (F6)** — *Proved.*  A parity word written
+  at the least period of a cycle is primitive: if $w=v^k$, the affine maps
+  $T_v$ and $T_v^k$ have the same unique fixed point, so the orbit already
+  closes after $v$.
+- **Legal maximum-rooted bridge bijection (R6)** — *Proved.*  With mechanical
+  increments $a_t$, rooted gaps and bridges are inverse under
+  $g_t=a_t+L_t-L_{t+1}$.  Legal maximum-rooted bridges are exactly the
+  nonnegative integral endpoint-zero arrays satisfying
+  $L_{t+1}\le L_t+a_t$.
+- **Universal isolation and support walls (R7)** — *Proved.*  Every nonzero
+  bridge has
+  $\Delta_{\mathrm{AB}}^{\mathrm{root}}>3^{u-1}/4$ and
+  $\Delta_{\mathrm{AB}}^{\mathrm{root}}/D
+  >1/[12(\Lambda_{n,u}-1)]$; support $s$ satisfies
+  $s<12(\Lambda_{n,u}-1)\Delta_{\mathrm{AB}}^{\mathrm{root}}/D$.  If
+  $\Lambda_{n,u}-1<1/12$, the exact AB floor-preserving window contains only
+  AB.
+- **Laminar interval-token decomposition (R8)** — *Proved.*  The exact loss is
+  $\sum_{h\ge1}2^{-h}\sum_{t:L_t\ge h}\omega_t$; the level sets are interval
+  families whose tokens transfer one zero between their two AB boundaries.
+- **Unrestricted rooted rank-one minimum (R9)** — *Proved.*  Among nonzero
+  legal maximum-rooted bridges, the minimum loss is
+  $\min_{a_{p-1}=1}\omega_p/2$ and is realized by a singleton bridge.
+  R12 separately proves singleton primitivity; the canonical maximum-plateau
+  tie-break remains a debt.
+- **Scaling and band-depth laws (R10)** — *Proved.*  With
+  $S_u(\Lambda_{n,u})
+  =(\Lambda_{n,u}-1)/(\Lambda_{n,u}^{1/u}-1)$, the crude wall satisfies
+  $1/(4S_u)\le G_0/m_A<1/(2S_u)$, hence $G_0/m_A\asymp1/u$ near criticality.
+  At an admissible band
+  $\Delta_{\mathrm{AB}}^{\mathrm{root}}/D=\alpha_{u,z}+2j$, support obeys
+  $s<12(\Lambda_{n,u}-1)(\alpha_{u,z}+2j)$.
+- **One-interval and two-token syndromes (R11)** — *Proved for legal
+  maximum-rooted bridges.*  A unit interval $[p,q)$ is legal exactly when
+  $a_{p-1}=1$, has loss $W[p,q)/2$, and has the exact modulus-$4D$
+  admissibility syndrome.  Token-rank two consists exactly of two strictly
+  disjoint level-one intervals or a level-two interval nested in a level-one
+  interval; their losses and residue conditions are explicit.  Primitivity
+  and the canonical plateau tie-break are not included.
+- **Singleton primitivity (R12)** — *Proved.*  Every legal singleton bridge
+  changes the periodic mechanical gap word by $-e_{p-1}+e_p$.  Any
+  nontrivial repetition would make both the mechanical word and this signed
+  defect periodic, contradicting its unique negative and positive entries.
+  R13 separately resolves the canonical maximum-plateau tie-break.
+- **Exact singleton canonicalization (R13)** — *Proved.*  If
+  $d=\gcd(u,z)$ and $u_0=u/d$, all maximum-walk rerootings of a singleton are
+  singleton phases in one class modulo $u_0$.  Their weights grow by
+  $2^{(u+z)/d}/3^{u/d}>1$, so the minimum-$F$ canonical root is uniquely the
+  final phase in that class.  Global canonical rank-one optimality remains
+  open outside C2.
 - **Canonical-loss census through $n=12$ (C1)** — *Certified exhaustive.* All
   $608$ necklaces in the $43$ positive-$D$ rows reconstruct exactly; the six
   admissibility hits are repetitions of the trivial all-one gap word, with no
@@ -84,6 +140,8 @@ unless a non-archived doc still actively relies on them.
   audited IA AB-strip rows, the minimum positive primitive canonical loss is
   a single unit spike $L=e_p$, with exact loss
   $2^{p+\lfloor pz/u\rfloor-1}3^{u-1-p}$.  Universal rank-one optimality is
+  now proved for unrestricted legal maximum-rooted bridges by R9, and
+  singleton primitivity by R12; the canonical tie-break refinement remains
   Open.
 
 ### AB Minimax Theorem

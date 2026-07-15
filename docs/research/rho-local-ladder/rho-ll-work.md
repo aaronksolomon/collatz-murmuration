@@ -765,7 +765,7 @@ residue formulation.
 This creates a program branch.  The generalized RLL work has supplied its
 needed structural infrastructure; proving the full local-ladder conjecture is
 not necessary for the new arithmetic target.  Active work moves to
-[`../constrained-rho-families/`](../constrained-rho-families/), where the
+[`../integer-admissibility/constrained-rho-families/`](../integer-admissibility/constrained-rho-families/), where the
 primary objects are legal canonical defect bridges, constrained word–$\rho$
 families, attainable AB-relative floor losses, and the required residue class
 modulo $2D$.  RLL is retained as a supporting comparison and rigidity module

@@ -11,10 +11,11 @@
 > hypothetical integer-cycle word falls inside an obstructed channel — is an
 > open bridge problem.
 >
-> The Layer 0 → Layer 1 → Layer 2 results are nevertheless a valid and complete
-> **narrow proof**: the AB mechanical word cannot be the parity word of a
-> nontrivial Collatz cycle in any survivor row.  This is a genuine demonstration
-> of IA obstruction mechanics and has been reorganized as such.
+> The Layer 0 → Layer 1 → Layer 2 files define a **conditional narrow proof
+> program** for the AB mechanical word.  Layer 0 and Layer 1 are proved in the
+> stated scope; the canonical merged proof retains named Layer 2 debts, so the
+> AB mechanical exclusion is not yet an unconditional theorem.  The program is
+> a worked model of IA obstruction mechanics, not a Collatz proof.
 >
 > **Narrow proof (obstruction mechanics demo):**
 > [`ab-mechanical-obstruction-proof/README.md`](./ab-mechanical-obstruction-proof/README.md)
@@ -38,9 +39,28 @@ floor loss, near-equality entrance classification, obstruction atlas, RLL
 closure modules, reusable selector-phase low-entry infrastructure, and current
 priorities.
 
-### Narrow proof — AB mechanical word obstruction
+### Canonical AB-rooted constrained-$\rho$ module
 
-Formal proofs (Layers 0–2) and merged standalone proof documents:
+**[`constrained-rho-families/`](./constrained-rho-families/)**
+
+The IA entrance/algebra module for legal maximum-rooted bridges, exact
+AB-relative loss, arithmetic residue bands, structural amplification, and
+neutral width-and-band computation.
+
+### Terminology and symbol audit
+
+**[`terminology-cleanup.md`](./terminology-cleanup.md)**
+
+Active propagation ledger for canonical IA terms and symbols.  It distinguishes
+the available basin ceiling $X_{\mathrm{known}}$, the IA-required interface
+$X_{\mathrm{IA}}$, the uniform-obstruction onset
+$N_0$, and the finite base-case certificate, and records notation collisions
+before they spread into new theorem-facing documents.
+
+### Conditional narrow proof — AB mechanical word obstruction
+
+Formal and proof-sequence files for Layers 0–2, including the merged
+conditional proof and its open-debt table:
 
 **[`ab-mechanical-obstruction-proof/`](./ab-mechanical-obstruction-proof/)**
 

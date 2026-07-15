@@ -842,3 +842,79 @@ arbitrary integer-cycle words.  The immediate research priority is the
 cycle-facing upper bound or a word-uniform obstruction extension; further
 refinement of the existing exact-AB argument alone does not close the global
 problem.
+
+### Entry 5 — AB-Isolation Interface Audit And Current Debt Matrix
+
+The canonical AB-rooted loss synthesis resolves the old rotation-coverage
+question but does not make the existing IA obstruction chain universal.
+Divisibility at one maximum-walk root is the complete lattice criterion, so
+every hypothetical cycle necklace has a lossless legal bridge representation.
+The remaining question is nonattainment of the required loss residue, possibly
+after proving stronger structural restrictions.
+
+#### Resolved interfaces
+
+1. **Mechanical numerator and AB minimum.**  The zero bridge is the
+   lower-mechanical AB word at the trough root in the AB minimax mechanical
+   equality case.  Hence
+
+   ```math
+   M_{u,z}=\rho_{\min}(w_A)=Dm_A.
+   ```
+
+2. **Maximum-root choice.**  Any deterministic maximum-walk root is
+   arithmetically lossless because divisibility propagates through rotations.
+   The minimum-$F$ plateau tie-break is a data convention that maximizes the
+   visible rooted loss; it is not a prerequisite for the residue theorem.
+
+3. **Primitive reduction.**  A hypothetical cycle written at its least period
+   has a primitive parity necklace.  A repeated word $w=v^k$ has the same
+   affine fixed point as $v$, so it cannot be the least period.  This does not
+   prove that every row's minimum-loss singleton is primitive.
+
+4. **Layer 0 lower coordinate.**  Barina's verified basin supplies the current
+   cycle-facing condition that the minimum coordinate of a hypothetical
+   nontrivial cycle is not below $2^{71}$.  The resulting Layer 0 survivor
+   domain
+
+   ```math
+   0<\varepsilon(n,u)\le\frac{z}{2^{71}}
+   ```
+
+   is an infinite symbolic strip, not a finite list of actual rows.  Any
+   computed panel must state its independent finite or generated domain.
+
+5. **Residue versus carry.**  The congruence
+
+   ```math
+   \mathcal D_{\mathrm{AB}}\equiv M_{u,z}-D\pmod{2D}
+   ```
+
+   is already the complete one-root integer-admissibility criterion.  Carry,
+   closure-gap, and selector coordinates may expose a proof of nonattainment,
+   but they are not logically independent arithmetic filters unless a new
+   theorem proves an additional restriction in the bridge domain.
+
+#### Current debt matrix
+
+| Interface or target | Current status | Exact remaining debt |
+|---|---|---|
+| Legal maximum-rooted bridge language | Proved | None at rooted level |
+| Unrestricted loss and support walls | Proved | Structural amplification needed for full-width exclusion |
+| Primitive cycle reduction | Proved | Classify primitive status of minimizing bridge templates |
+| Canonical plateau tie-break | Optional for arithmetic; used for unique data | Relate minimizing templates to the fixed data convention when needed |
+| Layer 0 width | Proved import with $2^{71}$ basin threshold | Seek stronger cycle-facing lower bounds or amplify the admissible-word loss |
+| Layer 0 survivor rows | Infinite symbolic domain | Define every computed or theorem-controlled row panel explicitly |
+| Exact residue bands | Proved complete lattice criterion | Prove nonattainment for legal primitive bridges |
+| Carry / closure-gap interface | Exact local identities exist | Derive a bridge- or rank-conditioned obstruction; do not double-count it as independent of divisibility |
+| Zero bridge / AB channel | Mechanical word identified exactly | Existing AB obstruction remains conditional on unresolved Layer 2 debts |
+| AB narrow-proof status | Repository sources conflict | Reconcile the merged proof's open-debt table with later Layer 2 result claims before citing closure |
+| One-interval and rank-two routing | Proposed | First prove bandwise rank exhaustiveness, then formulate word-dependent obstruction cells |
+| RLL routing | Supporting exact infrastructure | Supply a theorem placing a residual bridge family under an RLL closure result |
+| Full-width strong wall | Open central target | Use primitivity, residue structure, cyclic closure, or proof-useful carry coordinates to amplify beyond $O(m_A/u)$ |
+
+The navigation claim that the AB narrow proof was complete has been corrected
+to match the canonical merged proof, which explicitly retains Layer 2 debts.
+This correction is about theorem status only.  It does not privilege the old
+Layer 2 plan: a stronger global residue or loss theorem may supersede the
+conditional AB channel entirely.

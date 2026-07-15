@@ -1,5 +1,6 @@
 import argparse
 import csv
+import itertools
 
 from tools.probe_constrained_rho_floor_loss import (
     bridge_from_rooted,
@@ -7,6 +8,7 @@ from tools.probe_constrained_rho_floor_loss import (
     loss_from_bridge,
     mechanical_weights,
     record_for_necklace,
+    rho_profile_gap,
     rooted_from_bridge,
     run,
 )
@@ -59,3 +61,40 @@ def test_small_census_finds_only_trivial_repetition_hits(tmp_path) -> None:
     assert all(row["trivial_repetition"] == "True" for row in hits)
     assert all(row["bridge_reconstructs"] == "True" for row in emitted)
     assert "Status: complete exact computation" in summary.read_text()
+
+
+def test_mechanical_trough_and_rooted_rank_one_theorems_on_small_rows() -> None:
+    for u in range(2, 7):
+        for z in range(1, u):
+            n = u + z
+            if 2**n <= 3**u:
+                continue
+
+            increments = tuple(
+                ((phase + 1) * z) // u - (phase * z) // u
+                for phase in range(u)
+            )
+            weights = mechanical_weights(u, z)
+            mechanical_numerator = sum(weights)
+            assert rho_profile_gap(increments)[0] == mechanical_numerator
+            assert min(rho_profile_gap(increments)) == mechanical_numerator
+
+            legal_positive_losses = []
+            for interior in itertools.product(range(z + 1), repeat=u - 1):
+                bridge = (0, *interior, 0)
+                if any(
+                    bridge[phase + 1] > bridge[phase] + increments[phase]
+                    for phase in range(u)
+                ):
+                    continue
+                rooted = rooted_from_bridge(bridge, z)
+                assert bridge_from_rooted(rooted) == bridge
+                if any(bridge):
+                    legal_positive_losses.append(loss_from_bridge(bridge, weights))
+
+            expected = min(
+                weights[phase] // 2
+                for phase in range(1, u)
+                if increments[phase - 1] == 1
+            )
+            assert min(legal_positive_losses) == expected

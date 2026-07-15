@@ -1,21 +1,22 @@
 # AB Mechanical Word Obstruction — Narrow Proof
 
 **Date:** 2026-07-09  
-**Status:** Proof complete within stated scope; does not constitute a Collatz cycle exclusion.
+**Status:** Conditional narrow proof program; Layer 2 retains named open debts.
 
 ---
 
-## What this proves
+## Conditional theorem target
 
-For any Layer 0 survivor row $(n,u)$, the AB mechanical necklace $A(n,u)$ and all
-of its rooted rotations cannot be the parity word of a nontrivial positive Collatz
-cycle.
+If the named Layer 2 debts in
+[`ab-obstruction-proof-v2.md`](./ab-obstruction-proof-v2.md) are closed, then
+for any Layer 0 survivor row $(n,u)$, the AB mechanical necklace $A(n,u)$ and
+all of its rooted rotations cannot be the parity word of a nontrivial positive
+Collatz cycle.
 
-This is a narrow but complete demonstration of the Layer 0 → Layer 1 → Layer 2
-obstruction chain in the Integer Admissibility Program.  The proof establishes
-that the obstruction mechanics work: given the exact mechanical AB word as input,
-the IA obstruction sequence runs to a contradiction.  Nothing about the proof is
-heuristic or numerical.
+Layer 0 and Layer 1 are proved in their stated scope.  Layer 2 contains exact
+algebra and several closed sub-branches, but the canonical merged proof lists
+open debts N.a, N.b, P.a, LB, B0, and TC.  The final contradiction is
+conditional on those debts and must not be cited as a completed theorem.
 
 ---
 
@@ -37,22 +38,20 @@ and planned research directions.
 
 ## Why this is worth recording
 
-**As obstruction mechanics:** The Layer 1 → Layer 2 mechanism is not merely
-heuristic.  Parent-anchor coordinates, the determinant parent $P/Q$, the
-$H_p$ admissibility interval, reflected-minimizer transport, and two-arc kernel
-clearance are all exact algebraic objects.  The proof shows that these objects
-create a genuine obstruction when the mechanical AB word is the input.  This is
-a worked model of exactly the kind of machinery any future atlas-based proof
-must generalize.
+**As obstruction mechanics:** Much of the Layer 1 → Layer 2 mechanism is exact
+rather than heuristic.  Parent-anchor coordinates, the determinant parent,
+the admissibility interval, reflected-minimizer transport, and two-arc kernel
+identities form a worked obstruction model.  Completing the named inequalities
+and strictness debts is still required before the model excludes AB.
 
 **As a precision tool:** The proof isolates the exact data that must be extended
 to non-AB words: a word-dependent active phase, a canonical parent replacing
 $P/Q$, a word-dependent admissibility interval replacing $H_p$, and a coverage
 theorem placing arbitrary integer-cycle words into one of these objects.
 
-**As a precedent:** It establishes that the mechanical AB necklace in each
-survivor row cannot contribute to a cycle.  This rules out one specific
-extremal candidate per row, and the proof technique sets the template.
+**As a precedent:** Conditional on its remaining debts, the chain would rule
+out one extremal candidate per survivor row.  Its exact components remain
+potential templates for other word classes.
 
 ---
 
