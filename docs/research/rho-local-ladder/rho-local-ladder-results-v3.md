@@ -3,7 +3,7 @@
 Date: 2026-07-14  
 Active work ledger: [`rho-ll-work.md`](./rho-ll-work.md)
 Historical work and result ledgers:
-[`rho-monodromy-work.md`](./rho-monodromy-work.md),
+[`../rho-cascade/rho-monodromy-work.md`](../rho-cascade/rho-monodromy-work.md),
 [`rho-local-ladder-results.md`](./rho-local-ladder-results.md) and
 [`rho-local-ladder-results-v2.md`](./rho-local-ladder-results-v2.md)
 
@@ -1656,7 +1656,8 @@ profiles in the nonpositive region remains open.
 
 The claims in this section are deliberately separated from the proved
 results above.  They come from the abstract-state probes summarized in
-[`rho-monodromy-work.md`](./rho-monodromy-work.md), Entries 6–11.
+[`../rho-cascade/rho-monodromy-work.md`](../rho-cascade/rho-monodromy-work.md),
+Entries 6–11.
 The former empirical baseline-tail identity is now proved as R32.
 
 ### E1 — Raw Predecessor Dominance Is Not Universal
@@ -1770,7 +1771,7 @@ Some abstract lower-to-upper plateau edges have
 $C_{j-1}\le C_j$.  Even optimized $\Gamma>0$ edges can miss this stronger
 inequality while satisfying the distributed Green inequality.
 
-**Status:** Falsified.  The current target is E3.
+**Status:** Falsified.  The current target is E2.
 
 ## 10. Open Obligations
 

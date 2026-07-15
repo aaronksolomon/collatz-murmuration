@@ -7,7 +7,9 @@ This document is the forward-looking synthesis for the Integer Admissibility
 (IA) program.  It replaces the archived general IAP directions as the current
 orientation file and incorporates the 2026-07-09 scope correction, the AB
 minimax bridge analysis, the valid ABC obstruction mechanics, and the newer
-$\rho$ local-ladder (RLL) entrance-theorem proposal.
+canonical AB-rooted constrained-$\rho$ branch.  The earlier generalized
+$\rho$ local-ladder (RLL) program is retained as supporting infrastructure,
+not as a prerequisite theorem.
 
 The authoritative mathematical claims remain in results and proof files.
 Work ledgers record derivations and experiments.  This file states how the
@@ -51,6 +53,14 @@ atlas using integer carry, parent-anchor, contact-rank, or affine-monodromy
 mechanisms.
 
 **Status:** This dichotomy is the organizing conjecture, not a theorem.
+
+The 2026-07-14 branch sharpens the arithmetic side of this thesis.  By the
+classical Lagarias integer-cycle criterion, equivalently the repository's
+cyclic Smith normal form presentation, divisibility at one root propagates to
+every rotation.  IA can therefore choose one canonical maximum-walk AB-floor
+root without losing any arithmetic candidate.  The active floor-loss problem
+is the attainable spectrum of that canonical rooted numerator, not a proof of
+global ascent for $\rho_{\min}$.
 
 ## 2. Canonical Fixed-Row Setup
 
@@ -604,25 +614,22 @@ checkpoint, detached-run, log, and summary rules.
 
 ## 8. Priority Order
 
-1. **Finish the Layer 2 channel theorem upgrade and its theorem-facing data
-   audit.**  Treat the result explicitly as one atlas-cell closure.
-2. **Define the exact near-equality census contract.**  Reuse canonical $\rho_{\min}$,
-   $m(w)$, return, primitivity, and monodromy routines; avoid a second notation
-   layer.
-3. **Run a discriminating near-equality panel.**  Start with exact small rows
-   and selected convergent rows; inventory residual families before proposing
-   a universal classifier.
-4. **Derive the AB-relative response formula.**  Use the census to select the
-   correct directed defect coordinates and interaction terms.
-5. **Make one serious optimized RLL Green-margin proof attempt.**  Put the
-   selector gaps and Green target in the common positive height-kernel basis,
-   then search for an exact nonnegative certificate.  This is the strongest
-   current RLL structural-module target.
-6. **Build the first finite obstruction atlas only after the residual taxonomy
-   stabilizes.**
-7. **Test low-entry and singleton routing on the emitted families.**  Use the
-   selector/corridor and closure-gap machinery as integer-facing filters only
-   after the low-entry import hypothesis is explicit.
+1. **Formalize the legal canonical bridge language.**  Give necessary and
+   sufficient constraints on the AB-floor defect bridge and verify exact
+   reconstruction of rooted gap words.
+2. **Compute the exact canonical floor-loss spectrum.**  Start with small rows,
+   retain residues modulo $2D$, and group equal losses by legal word family.
+3. **Classify the lowest-loss primitive families.**  Use weighted support,
+   excursions, AB/Sturmian factors, contacts, and return skeletons rather than
+   raw Hamming distance alone.
+4. **Derive familywise congruence and recursion laws.**  Target nonattainment
+   of the single required residue class, not positivity of floor loss.
+5. **Finish the Layer 2 channel theorem upgrade in parallel.**  Treat it as an
+   already-addressed atlas cell that may accept emitted canonical families.
+6. **Build the broader obstruction atlas after the residual loss-family
+   taxonomy stabilizes.**
+7. **Invoke RLL, selector/corridor, closure-gap, or low-entry machinery only on
+   residual families whose canonical loss spectrum does not already close.**
 
 This order keeps the global coverage problem and the local closure modules in
 parallel without confusing either one for a complete Collatz proof.
@@ -647,6 +654,10 @@ parallel without confusing either one for a complete Collatz proof.
   population and generally lie well below the AB floor.
 - No current data establishes an exact floor-window survivor far from AB.
 - Broad $\rho\bmod D$ supply looks too diffuse for a generic modular-bias proof.
+- Divisibility is rotation invariant; do not carry every rooted rotation as a
+  separate arithmetic case after canonicalization.
+- Positive canonical floor loss is not itself exclusion; the target is
+  nonattainment of $M_{u,z}-D$ modulo $2D$.
 - Raw predecessor dominance fails on some optimized abstract RLL edges;
   distributed Green repayment is the surviving target.
 - Rational abstract terminal-full states are diagnostics, not automatically
@@ -669,6 +680,9 @@ parallel without confusing either one for a complete Collatz proof.
 
 ### Results and formal proof scope
 
+- [`../constrained-rho-families/constrained-rho-families-results.md`](../constrained-rho-families/constrained-rho-families-results.md)
+  — standalone canonical AB-rooted $\rho$ problem and established loss
+  identities.
 - [`../ab-minimax/ab-minimax-proof.md`](../ab-minimax/ab-minimax-proof.md) — AB
   minimax ceiling.
 - [`ab-mechanical-obstruction-proof/README.md`](./ab-mechanical-obstruction-proof/README.md)
@@ -683,6 +697,10 @@ parallel without confusing either one for a complete Collatz proof.
 
 ### Work ledgers and specialized directions
 
+- [`../constrained-rho-families/constrained-rho-families-directions.md`](../constrained-rho-families/constrained-rho-families-directions.md)
+  — active constrained-family strategy.
+- [`../constrained-rho-families/constrained-rho-families-work.md`](../constrained-rho-families/constrained-rho-families-work.md)
+  — active append-only work ledger.
 - [`cycle-bridge-work.md`](./cycle-bridge-work.md) — scope correction and
   coverage ledger.
 - [`abc/abc-program-directions.md`](./abc/abc-program-directions.md) —
@@ -690,9 +708,9 @@ parallel without confusing either one for a complete Collatz proof.
 - [`../rho-cascade/rho-collatz-connection-directions.md`](../rho-cascade/rho-collatz-connection-directions.md)
   — RLL-to-cycle bridge directions.
 - [`../rho-local-ladder/rho-ll-directions.md`](../rho-local-ladder/rho-ll-directions.md)
-  — canonical current RLL directions and IA interface.
+  — parked RLL directions and IA interface.
 - [`../rho-local-ladder/rho-ll-work.md`](../rho-local-ladder/rho-ll-work.md)
-  — active RLL work ledger after the monodromy reduction.
+  — RLL work ledger through the constrained-family branch.
 - [`../rho-cascade/rho-monodromy-work.md`](../rho-cascade/rho-monodromy-work.md)
   — historical monodromy-phase ledger through the selector/Green audit.
 

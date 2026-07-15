@@ -1,8 +1,10 @@
 # Rho Local Ladder (RLL)
 
-Fixed-row $\rho_{\min}$ conjecture and proof program: oriented transfers,
-centered-walk slack, selector duality, Green kernel reduction, and the
-IA-interface bridge.
+Parked fixed-row $\rho_{\min}$ conjecture and supporting theorem library:
+oriented transfers, centered-walk slack, selector duality, Green kernel
+reduction, and the IA-interface bridge.  The active successor program is
+[`../constrained-rho-families/`](../constrained-rho-families/); full RLL
+closure is not currently required.
 
 Connected to but independent of the rho-cascade program; see
 `../rho-cascade/rho-collatz-connection-directions.md` for the bridge to the
@@ -23,12 +25,12 @@ larger Collatz cycle-exclusion subproblem.
   established local-ladder lemmas, exact reductions, useful computational
   findings, falsified routes, and the proof chain through the first monodromy
   round.
-- `rho-ll-directions.md` — canonical current RLL direction synthesis:
+- `rho-ll-directions.md` — parked RLL direction synthesis and branch record:
   selector-duality certificates, separable positive kernels, canonical
   low-slack profiles, exact $\Gamma$ classification, legal/abstract empirical
   separation, and the precise interface with IA.
-- `rho-ll-work.md` — active append-only RLL work ledger after the monodromy
-  review and exact R31–R33 simplifications.
+- `rho-ll-work.md` — append-only RLL work ledger through the canonical-root
+  branch decision.
 - `rho-local-ladder-proof-work.md` — local-ladder proof search: oriented
   transfers, centered-walk slack, primitive-row proof, and remaining
   nonprimitive obstruction.  Treated as a working conjecture; proof closure

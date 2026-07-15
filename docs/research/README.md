@@ -20,6 +20,7 @@ Topic subfolders (each has its own `README.md`):
 | `integer-supply/` | Integer supply programs, cylinder/tail-cap programs, scored cross-domain dashboard; ABC Archimedean (A) thread; historical Step 3 predecessor to IAP |
 | `rho-cascade/` | Shifted-$\rho$ dyadic cascade, Haar recurrences, modular divisibility probes |
 | `rho-local-ladder/` | Fixed-row $\rho_{\min}$ local-ladder conjecture, RLL proof program, selector/Green kernel work, IA interface |
+| `constrained-rho-families/` | Active canonical AB-rooted $\rho$ program: legal defect bridges, floor-loss spectra, and IA residue nonattainment |
 | `hercher/` | Hercher admissibility, local-minimum affine systems, Knight bridge |
 | `generalized-cycles/` | Generalized $mx+q$ cycles, $Q_{\text{odd}}$, symbolic cosets |
 | `torus-analytic/` | Torus cycle closure equation, analytic/adelic residue bridge |
@@ -50,6 +51,11 @@ Topic subfolders (each has its own `README.md`):
 - `cycle-bounds/cyclic-matrix-lattice-program.md` records the sparse cyclic matrix /
   integer-lattice formulation of cycle candidates, including the Smith normal
   form observation and possible experiment paths.
+- `constrained-rho-families/constrained-rho-families-results.md` defines the
+  active canonical AB-rooted $\rho$ and attainable floor-loss problem.  It
+  imports the Lagarias cycle criterion and Smith normal form infrastructure,
+  then places the arithmetic search on one canonical representative per
+  necklace.
 - `generalized-cycles/generalized-cycle-row-guided-hits.md` records the first reviewed
   cross-multiplier row-guided `mx+d` hit survey and the factor-absorption
   follow-up questions it exposes.

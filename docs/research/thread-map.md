@@ -97,15 +97,19 @@ rho is the structured object;
 D | rho and realized integer near-returns behave like a sparse residue overlay.
 ```
 
-The RLL subprogram has a more specific role inside IA: it studies fixed-row
-$\rho_{\min}$ comparison geometry to classify extremal, return, contact, and
-gluing structure around potential admissible words.  Its ladder moves are not
-claimed to preserve $D\mid\rho$, nor are they an immediate cycle-exclusion
-algorithm.  Current sources are
-`rho-local-ladder/rho-local-ladder-results-v3.md`,
-`rho-local-ladder/rho-ll-directions.md`, and
-`rho-local-ladder/rho-ll-work.md`; the larger placement is in
-`integer-admissibility/integer-admissibility-directions.md`.
+The RLL subprogram supplied fixed-row $\rho_{\min}$ comparison geometry,
+extremal-return structure, selector/Green reductions, and a map of failed
+convexity routes.  Its full ascent conjecture is now parked as optional
+structural infrastructure rather than an IA prerequisite.  The active branch
+is `constrained-rho-families/`: one canonical AB-floor root per necklace,
+legal floor-defect bridges, exact rooted loss, and attainable residues modulo
+$2D$.  Lagarias's classical criterion and the repository Smith normal form
+result make this canonical-root arithmetic reduction lossless.  Governing
+sources are
+`constrained-rho-families/constrained-rho-families-results.md`,
+`constrained-rho-families/constrained-rho-families-directions.md`, and
+`constrained-rho-families/constrained-rho-families-work.md`; the completed RLL
+infrastructure remains in `rho-local-ladder/`.
 
 The active route is therefore to push the dyadic affine cascade, Haar/Walsh
 recurrences, and row-conditioned moment theory as far as possible.  Hercher /

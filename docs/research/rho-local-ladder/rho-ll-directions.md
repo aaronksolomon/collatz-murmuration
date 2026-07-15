@@ -1,13 +1,23 @@
 # $\rho$ Local-Ladder — Current Directions
 
 Date: 2026-07-14  
-Status: canonical current RLL directions; research program, not a proof claim
+Status: parked supporting program after branch to constrained word–$\rho$
+families; the full RLL theorem is not a current IA prerequisite
 
 This document is the forward-looking synthesis for the $\rho$ local-ladder
 (RLL) program.  Exact claims belong in
 [`rho-local-ladder-results-v3.md`](./rho-local-ladder-results-v3.md), and new
 derivations and experiments belong in
 [`rho-ll-work.md`](./rho-ll-work.md).
+
+Program decision, 2026-07-14: the generalized RLL exploration has served its
+current purpose.  Its exact recurrences, plateau/return reductions, monodromy
+kernel, and convexity diagnostics remain available as structural
+infrastructure, but closure of the full local-ladder conjecture is not needed
+for the active arithmetic program.  New primary work has moved to
+[`../constrained-rho-families/`](../constrained-rho-families/), which studies
+one canonical AB-rooted representative per necklace, legal floor-defect
+bridges, and attainable $\rho$-loss residues.
 
 ## 1. Scope And Placement Inside Integer Admissibility
 
@@ -240,11 +250,11 @@ must keep $\lambda>1$, integrality of $g$, primitivity, and full plateau
 realizability explicit.  Rational abstract states with no legal integer shift
 remain useful geometric controls but are not theorem counterexamples.
 
-## 8. Short Diagnostic — Discrete Exchange Convexity
+## 8. Discrete Exchange Convexity — Numerical Forms Closed
 
 RLL has the form of a single-improvement theorem on a fixed-sum integer
-simplex.  A bounded exact diagnostic should test standard exchange inequalities
-for
+simplex.  The exact panel through $u+z\le12$ tested standard exchange
+inequalities for
 
 ```math
 R(g),
@@ -254,12 +264,70 @@ R(g),
 \min_iA_i(g),
 ```
 
-under unrestricted and cyclic-adjacent unit exchanges.  The purpose is to
-learn whether a known discrete-concavity framework captures the phenomenon or
-to record minimal counterexamples that isolate the need for plateau selection.
-This is not a replacement program unless the exact tests reveal an unusually
-clean theorem.  Background: [Murota, *Discrete Convex Analysis: A Tool for
-Economics and Game Theory*](https://arxiv.org/abs/2212.03598).
+under unrestricted and cyclic-adjacent unit exchanges.  All numerical forms
+are falsified:
+
+| Axiom | Exact comparisons | Failures |
+|---|---:|---:|
+| additive M-concavity | $1{,}470{,}043$ | $291{,}537$ |
+| M-concavity of $\log R$ | $1{,}470{,}043$ | $318{,}402$ |
+| adjacent additive inequality | $606{,}207$ | $212{,}528$ |
+| adjacent product inequality | $606{,}207$ | $232{,}370$ |
+
+The first failure occurs in row $(2,4)$.  More importantly for RLL, every
+axiom already fails with both words primitive and mixed zero-return in row
+$(5,5)$.  Thus ordinary numerical M-concavity, log-M-concavity, and their
+adjacent restrictions do not explain RLL.
+
+The global order-only variants also fail.  On the same exact panel, strong
+ordinal exchange had $3{,}390$ failures in $1{,}470{,}043$ obligations, weak
+ordinal exchange had $75$ failures in $370{,}156$ pairs, and the forced-
+predecessor variant had $19{,}037$ failures in $606{,}207$ counterflows.
+
+The failure stratification nevertheless left one specific structural
+direction.  Strong and weak ordinal exchange had zero failures when both
+inputs were primitive mixed zero-return; the forced-predecessor form had
+$150$ failures even there.  A large-$n$ sample then closed the conditional
+strong form: $656$ of $5{,}092$ exact sampled-donor obligations failed across
+rows of total length $52$ through $812$.  Conditional weak ordinal exchange
+survived all $1{,}280$ sampled pairs and is now the only broad pairwise
+concavity candidate left.  Because the primitive-mixed subset is not exchange
+closed, this pattern should not be called a theorem of standard ordinal
+concavity without an appropriate domain formulation.  See
+[Fujishige, Kojima, and Yokote, *A Note on Ordinally Concave
+Functions*](https://arxiv.org/abs/2406.19697).
+
+Independently, the selector-level signal remains intact: among every
+nonbalanced word in all $32$ audited rows, there were zero failures of either
+existence of an improving oriented predecessor move or improvement of the
+plateau-selected move.  The large near-critical noncoprime panel likewise
+found zero plateau-selected failures on all $320$ sampled words.
+
+The adversarial weak-exchange round is now complete.  It combined near-$R$
+ranks, both $R$-tails, opposite tails, relative cyclic alignments, random
+controls, and neighborhoods of strong-failure witnesses.  All $10{,}846$
+pairs had a successful reciprocal exchange.  Exhaustive audits of the hardest
+pair in each row and its two neighboring alignments also survived.  The
+thinnest success set occurred at $(u,z)=(256,150)$: $198$ of $9{,}702$
+eligible exchanges succeeded, an exact density of $1/49$.
+
+This is the stopping point for the computation-first convexity round.  The
+surviving conditional weak pattern and the zero-failure plateau-selected
+pattern are recorded as empirical outputs without assigning either a proof
+role.
+
+Artifacts:
+[`working_data summary`](../../../working_data/local_ladder/rll_exchange_convexity_max12_20260714.md)
+and
+[`event CSV`](../../../working_data/local_ladder/rll_exchange_convexity_max12_20260714.csv).
+The ordinal extension is recorded in
+[`ordinal summary`](../../../working_data/local_ladder/rll_ordinal_exchange_max12_20260714.md).
+The large-row conditional panel is recorded in
+[`large-$n$ summary`](../../../working_data/local_ladder/rll_ordinal_large_n_20260714.md).
+The adversarial round and hard-pair density audit are recorded in
+[`adversarial summary`](../../../working_data/local_ladder/rll_ordinal_adversarial_20260714.md)
+and
+[`hard-neighbor summary`](../../../working_data/local_ladder/rll_ordinal_hard_neighbors_20260714.md).
 
 ## 9. Empirical Separation
 
@@ -328,23 +396,21 @@ interface and should not displace the selector-repayment proof.
 
 ## 12. Immediate Order Of Work
 
-1. Search for low-order exact selector-duality certificates.
-2. Put selector gaps and Green repayment in the common separable-kernel basis.
-3. Classify the legal nonpositive-$\Gamma$ region using orbit density.
-4. Run exact low-slack minimization to test the canonical-profile reduction.
-5. Complete the legal $N=4$ census before developing higher-order family
-   algebra.
-6. Run the discrete-convexity diagnostic only as a short bounded side test.
-7. Feed stable RLL structural classes into the IA near-equality census.
+No general RLL proof computation is currently scheduled.  Resume a listed
+RLL obligation only when the constrained-family program produces a residual
+family that specifically requires local-ladder comparison or rigidity.  The
+active order of work is maintained in
+[`../constrained-rho-families/constrained-rho-families-directions.md`](../constrained-rho-families/constrained-rho-families-directions.md).
 
 ## 13. Governing Documents
 
 - [`rho-local-ladder-results-v3.md`](./rho-local-ladder-results-v3.md) — exact
   results, empirical claims, falsified routes, and open obligations.
 - [`rho-ll-work.md`](./rho-ll-work.md) — active append-only RLL work ledger.
-- [`rho-monodromy-work.md`](./rho-monodromy-work.md) — completed monodromy-phase
+- [`../rho-cascade/rho-monodromy-work.md`](../rho-cascade/rho-monodromy-work.md)
+  — completed monodromy-phase
   ledger through the selector/Green audit.
-- [`rho-collatz-connection-directions.md`](./rho-collatz-connection-directions.md)
+- [`../rho-cascade/rho-collatz-connection-directions.md`](../rho-cascade/rho-collatz-connection-directions.md)
   — specialized bridge note; subordinate to the canonical IA synthesis.
 - [`../integer-admissibility/integer-admissibility-directions.md`](../integer-admissibility/integer-admissibility-directions.md)
   — canonical placement of RLL inside the larger admissibility program.

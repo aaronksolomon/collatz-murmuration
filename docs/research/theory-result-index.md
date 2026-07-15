@@ -30,9 +30,12 @@ unless a non-archived doc still actively relies on them.
   word $b$ of length $n$, one-count $u$, has a unique rational solution
   $x(b)=\rho(b)/D(n,u)$, $D=2^n-3^u\ne0$ (Lagarias 1990 Thm 2.1; rederived via
   the sparse cyclic matrix in `cycle-bounds/cyclic-matrix-lattice-program.md`).
-- **Integer cycle criterion** — *Proved.* $x(b)$ is an integer cycle of
-  ordinary $3x+1$ iff $D\mid\rho_k(b)$ for every rotation $k$, with
-  $\rho_k(b)/D$ odd when $b_k=1$ and even when $b_k=0$.
+- **Integer cycle criterion / one-root equivalence** — *Proved.* $x(b)$ is an
+  integer cycle of ordinary $3x+1$ iff $D\mid\rho_k(b)$ for every rotation
+  $k$; equivalently it is enough to check any one root, because the rooted
+  recurrence and oddness of $D$ propagate divisibility around the cycle.
+  The quotients $\rho_k(b)/D$ have the prescribed parities.  This is classical
+  Lagarias rational-cycle infrastructure, not a new RLL result.
 
 ### Cyclic Matrix Lattice
 
@@ -47,6 +50,41 @@ unless a non-archived doc still actively relies on them.
   $10^6$ (computation supports but is not needed for the proof, which is exact).
 - **Generalization to odd-multiplier $mx+k$ matrices** — *Open.* Three-step
   proof sketch given; not carried out.
+
+### Constrained Canonical $\rho$ Families
+
+`constrained-rho-families/constrained-rho-families-results.md`.
+
+- **Exact canonical rooted defect formula (R1)** — *Proved.* At the canonical
+  AB-floor root,
+  $F_r(g)=\sum_tc_t2^{-L_t}$ and
+  $\mathcal D_{\mathrm{AB}}=M_{u,z}-F_r=\sum_tc_t(1-2^{-L_t})$.
+- **Separable defect convexity (R2)** — *Proved.* The formal rooted value is
+  separable discrete convex in the defect heights, with
+  $\Delta^2(c_t2^{-k})=c_t2^{-k-2}>0$; the corresponding floor loss is
+  separable discrete concave.
+- **Weighted support bounds (R3)** — *Proved.* If $L_t\ge h$ on $I$, then
+  $\mathcal D_{\mathrm{AB}}\ge(1-2^{-h})\sum_{t\in I}c_t$.
+- **Canonical floor-loss congruence (R4)** — *Proved.* Integer admissibility is
+  equivalent to
+  $\mathcal D_{\mathrm{AB}}(g)\equiv M_{u,z}-D\pmod{2D}$.
+  This uses the imported Lagarias/one-root criterion above; positive floor
+  loss alone is not exclusion.
+- **Injectivity of canonical floor loss (R5)** — *Proved.* At fixed row, the
+  loss determines $F_r/D$; deterministic rational parity dynamics then
+  determine the rooted word.  The canonical loss spectrum is therefore a
+  lossless encoding rather than a quotient by equal values.
+- **Canonical-loss census through $n=12$ (C1)** — *Certified exhaustive.* All
+  $608$ necklaces in the $43$ positive-$D$ rows reconstruct exactly; the six
+  admissibility hits are repetitions of the trivial all-one gap word, with no
+  nontrivial hit.
+- **Low-loss primitive templates through $n=18$ (C2)** — *Certified
+  exhaustive.* The extended census covers $26{,}911$ necklaces in $99$
+  positive-$D$ rows and has no nontrivial admissibility hit.  In all $26$
+  audited IA AB-strip rows, the minimum positive primitive canonical loss is
+  a single unit spike $L=e_p$, with exact loss
+  $2^{p+\lfloor pz/u\rfloor-1}3^{u-1-p}$.  Universal rank-one optimality is
+  Open.
 
 ### AB Minimax Theorem
 
