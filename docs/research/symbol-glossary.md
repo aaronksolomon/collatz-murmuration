@@ -33,8 +33,9 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $\lambda_3$ | Critical Collatz slope | Cycle bounds | $\lambda_3=\log_2 3$.  Replaces ambiguous bare $\lambda$ in new cycle-bound prose. |
 | $\Lambda_{n,u}$ | Row expansion ratio | IA / RLL | $\Lambda_{n,u}=2^n/3^u$.  Positive-denominator rows have $\Lambda_{n,u}>1$. |
 | $X_{\mathrm{known}}$ | Available verified-basin ceiling | Cycle exclusion | Largest imported starting-value threshold used by this repo; currently $X_{\mathrm{known}}=2^{71}$ from Barina. |
-| $X_{\mathrm{IA}}$ | IA-required basin interface | IA strategy | Starting-value cutoff sufficient for the proposed IA obstruction architecture; open, with the working hypothesis $X_{\mathrm{IA}}\approx10^4$.  It may use any proved bound with $X_{\mathrm{known}}\ge X_{\mathrm{IA}}$. |
-| $N_0$ | Uniform-obstruction onset | IA strategy | Proposed row-length threshold beyond which a proved algebraic obstruction applies; not yet established. |
+| $X_{\mathrm{IA}}$ | IA-required basin interface | IA strategy | Starting-value cutoff sufficient for the eventual IA obstruction. The primary target is currently $X_{\mathrm{IA}}=X_{\mathrm{known}}=2^{71}$; a smaller proved cutoff would be an optional strengthening. |
+| $N_0$ | Uniform-obstruction onset | IA strategy | Optional threshold beyond which a proved algebraic obstruction applies. Do not posit a scale in advance; introduce it only if the theorem naturally begins above the imported cycle domain. |
+| $\Delta_{\mathrm{rot}}$ | Root-competition loss | Canonical AB-rooted IA | $F_{r_{\mathrm{AB}}}-\rho_{\min}([g])\ge0$; the nonnegative complement to canonical rooted AB loss in the full minimum-coordinate loss. |
 | $w$ | Rooted parity word / branch word | Words | Binary string with a chosen start. |
 | $[w]$ | Necklace | Words | Cyclic equivalence class obtained by identifying rooted words that differ only by rotation. |
 | $\rho(w)$ | Translation numerator | Rooted branch composition | Unique integer satisfying $2^nT_w(x)=3^u x+\rho(w)$. |
@@ -55,15 +56,20 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $m_A$ | AB floor | AB baseline | Floor of the AB mechanical necklace. |
 | $h_A(t)$ | Centered AB height | AB baseline | $X_t(\mathrm{AB})-m_A$. |
 | $G_A^-(w)$ | Centered defect | AB Green / floor loss | Normalized maximum shortfall of the centered word profile below the centered AB profile. |
+| $F_{\mathrm{eff}}(w)$ | Effective no-drop ceiling | Unbounded windows | Minimum of $\rho(w[:t])/(2^t-3^{u_t})$ over the declared positive-denominator prefix set; a one-sided ceiling, not a cycle floor. |
 | $M_{u,z}$ | Mechanical trough numerator | Canonical AB-rooted IA | Translation numerator of the lower-mechanical AB word at its trough; $M_{u,z}=\rho_{\min}(w_A)=Dm_A$. |
 | $\omega_t$ | Mechanical rooted-loss weight | Canonical AB-rooted IA | $\omega_t=2^{t+\lfloor tz/u\rfloor}3^{u-1-t}$; replaces the colliding local notation $c_t$. |
 | $\Delta_{\mathrm{AB}}^{\mathrm{root}}$ | Canonical rooted AB loss | Canonical AB-rooted IA | $M_{u,z}-F_r$ at a selected maximum-walk AB-floor root.  Do not use $\mathcal D_{\mathrm{AB}}$, which already denotes a defect set in selector-phase work. |
+| $\beta_{\mathrm{basin}}$ | AB basin excess | Canonical AB-rooted IA | $1-2^{71}/m_A$ in R32; nonnegative on a hypothetical cycle row and used for its weighted-support budget. |
 | $\gamma_{\text{AB}}$ | AB stability constant | Centered stability cell | Explainer notation for the constant called $C_{\text{AB}}$ in canonical proof notes; renamed here to avoid collision with the Collatz map $C$. |
 | $\mathcal A_p$ | AB parent-anchor interval | Layer 2 / atlas | AB-derived parent-anchor admissibility interval. |
 | $\mathcal M_p$ | Selector harmful-middle interval | Frozen selector-phase program | Canonical replacement for historical selector $H_p$. |
 | $\mathcal C_i$ | Atlas obstruction cell | Generalized Layer 2 atlas | One obstruction cell in a future atlas. |
 | $U_{\mathrm{par}}/V_{\mathrm{par}}$ | Determinant parent | Layer 1 parent-anchor construction | Parent numerator/denominator pair; avoids using capital $Q$ as denominator. |
 | $Y_b$ | Selector entrance value | Selector/cap transport | Entrance coordinate fed into selector-phase cap tests. |
+| $\mathcal C(W)=(R(W),H(W))$ | Mixed-radix cylinder pair | IA mechanical-suffix obstruction | $R(W)$ is the least binary entrance residue and $H(W)=T_W(R(W))$ is the least ternary endpoint representative. |
+| $\Xi(U,V)$ | Cross-determinant prefix numerator | IA contact factorization | $\Xi(U,V)=2^BR(U)-3^kH(V)$ under the R25 no-lift factorization. |
+| $\Omega(U,V)$ | Ordered fixed-point cross determinant | IA ordered Christoffel grammar | $\Omega(U,V)=D_V\rho_U-D_U\rho_V$; R28 gives its signed $2$–$3$ monomial recurrence. |
 
 ## Reusable / Local Symbols
 
@@ -78,6 +84,18 @@ when the surrounding text defines them clearly.
 | $\varepsilon$ | Local small parameter | Defect tolerance in the selector/AB-fence context; prefer $\sigma$ there. |
 | $r_{u,z}$, $\alpha_{u,z}$ | Required loss residue and its normalization | Keep local to constrained-$\rho$ unless later theory makes them project-wide. |
 | $W[p,q)$ | Mechanical weight sum on an interval | Keep local to constrained-$\rho$ token formulas unless later theory promotes it. |
+| $r_s=r_2(s)$ | Unique suffix-cylinder residue for a locally declared suffix $s$ | Do not confuse with a cyclic root index. |
+| $h_s$ | Root obtained by closing the suffix residue through $s$ | Keep local to the R18 contact-cut setup. |
+| $C_B^*$ | Unique prefix numerator required at contact cut $B$ | Keep local to the R18 contact-cut setup. |
+| $K_B$ | Pinned prefix-completion residual $A-C_B^*$ | Keep local to constrained-$\rho$ R18–R19. |
+| $\omega_t^{(k)}$ | Prefix-local mechanical rooted-loss weight | $2^{t+\lfloor tz/u\rfloor}3^{k-1-t}$ in R19. |
+| $B_k,\ell_k,m_k$ | Mechanical contact cut, suffix length, and suffix one-count | $B_k=\lfloor kn/u\rfloor$, $\ell_k=n-B_k$, $m_k=u-k$ in R20–R22. |
+| $r_k=r_2(s_k)$ | Binary cylinder residue of the $k$-th mechanical suffix | Distinct from a cyclic root index. |
+| $h_k$ | Dual ternary endpoint $T_{s_k}(r_k)$ | Its base-$3$ digits are the R20 carries $q_i$. |
+| $q_k$ | Dual ternary carry digit | R20 digit in $\{0,1,2\}$; do not confuse with triangular quotients $q_j$. |
+| $c_k,t_k$ | Cap-induced ternary depth and terminal phase | $c_k=\lceil B_k/\log_2 3\rceil$, $t_k=u-c_k$ in R21–R22. |
+| $a,b$ | Binary and ternary cylinder lift quotients | Local R24 composition parameters for $W=UV$; always define the factorization before use. |
+| $c(U,V)$ | One-digit boundary coefficient | Local R31 coefficient in $R(V)-H(V)=c(U,V)3^{u_U-1}$; its residue class is fixed, but its sign is not. |
 | $P$ | Local products or historical numerator notation | Parent denominator or return quality. |
 | $Q$ | Return quality family $Q_j$ | Parent denominators, selector entrances, or generic quotients. |
 | $H$ | Normalizing scale such as $H=2^{n-1}$ | Parent-anchor or harmful-middle intervals. |

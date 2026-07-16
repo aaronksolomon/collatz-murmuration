@@ -1,6 +1,6 @@
 # Constrained Word–$\rho$ Families — Results And Problem Space
 
-Date: 2026-07-14  
+Date: 2026-07-15
 Status: active standalone results file; established claims are labeled below
 
 This document defines the canonical AB-rooted $\rho$ problem and records its
@@ -179,6 +179,140 @@ closes already after $v$, contradicting least period. $\square$
 Consequently a hypothetical nontrivial cycle may be studied through primitive
 necklaces without loss.  Singleton primitivity is established separately in
 R12 below.
+
+### F7 — Zero-bridge cycle exclusion
+
+**Status: Proved from F5–F6 and the imported Knight no-high-cycle theorem.**
+The zero bridge $L=0$ cannot be the least-period parity necklace of a
+nontrivial positive integer cycle.
+
+**Proof.**  For $L=0$, the $t$-th one-position of the rooted parity word is
+
+```math
+t+\left\lfloor\frac{tz}{u}\right\rfloor
+=
+\left\lfloor\frac{tn}{u}\right\rfloor,
+\qquad 0\le t<u.
+```
+
+Put $d=\gcd(n,u)=\gcd(u,z)$.  If $d=1$, this is exactly the upper-Christoffel
+high-cycle parity vector excluded by Knight's theorem for a nontrivial cycle.
+If $d>1$, its
+mechanical increment word has period $u/d$, so the parity necklace is a
+$d$-fold repetition and is imprimitive.  That contradicts F6 for a cycle
+written with its least positive period.  Thus neither case can realize a
+least-period nontrivial positive integer cycle. $\square$
+
+This exclusion is independent of the unfinished canonical ABC parent-anchor
+proof.  The latter remains a potentially reusable obstruction module, but it
+is not needed to close the rank-zero bridge family.
+
+### F8 — Asymptotic canonical-root low entry and singleton suffix
+
+**Status: Proved from R1, F5, and the imported L2A–L2B–L3–L4B low-entry
+theorems.**  Fix $\alpha>0$ and an integer cap function $B(n)$ satisfying
+
+```math
+\alpha n\le B(n)\le n
+```
+
+for all sufficiently large $n$. Then there is $n_0(\alpha)$ such that every
+positive integer-cycle candidate of length $n\ge n_0(\alpha)$, represented at
+its canonical maximum-walk AB-floor root $r_{\mathrm{AB}}$, satisfies
+
+```math
+0<X_{r_{\mathrm{AB}}}
+=\frac{F_{r_{\mathrm{AB}}}}D
+=R_{r_{\mathrm{AB}}}<2^{B(n)},
+```
+
+where $R_{r_{\mathrm{AB}}}\in[0,2^n)$ is the parity-cylinder residue at that
+same root. Consequently its triangular address has the aligned zero tail
+
+```math
+\ell_t(r_{\mathrm{AB}})=0
+\qquad(B(n)\le t<n).
+```
+
+If additionally $0<\alpha<1/3$, $N=n-C(n)$, and
+
+```math
+3B(n)+C(n)<n,
+```
+
+then the suffix $s=w_B\cdots w_{N-1}$ has length
+$N-B(n)>2B(n)$ and its integer-shadow entrance is pinned to the unique suffix
+residue:
+
+```math
+y_B=r_2(s).
+```
+
+In particular, the concrete choice
+
+```math
+B(n)=\left\lceil\frac n4\right\rceil,
+\qquad C(n)=0,
+```
+
+satisfies $3B(n)<n$ for every $n\ge13$. Thus, for all sufficiently large
+cycle candidates, the canonical-root coordinates obey
+
+```math
+0<X_{r_{\mathrm{AB}}}<2^{\lceil n/4\rceil},
+\qquad
+\ell_t(r_{\mathrm{AB}})=0
+\quad(\lceil n/4\rceil\le t<n),
+```
+
+and, in coordinates rooted at $r_{\mathrm{AB}}$,
+
+```math
+X_B=y_B=r_2(w_B\cdots w_{n-1}).
+```
+
+**Proof.**  R1 and F5 give
+
+```math
+F_{r_{\mathrm{AB}}}
+=M_{u,z}-\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)
+\le M_{u,z},
+```
+
+so $X_{r_{\mathrm{AB}}}\le m_A$. The upper-scale part of L2B proves
+$m_A<2^{B(n)}$ for all $n\ge n_0(\alpha)$. For an integer-cycle candidate,
+$X_{r_{\mathrm{AB}}}$ is a positive integer in the parity cylinder at the
+canonical root. Since $X_{r_{\mathrm{AB}}}<2^{B(n)}\le2^n$, it must equal the
+least cylinder residue $R_{r_{\mathrm{AB}}}$. L2A gives the zero-address tail.
+The displayed inequality $3B+C<n$ is exactly $N-B>2B$, so L3 gives the
+suffix-singleton conclusion. Since $X_{r_{\mathrm{AB}}}=R_{r_{\mathrm{AB}}}$,
+L4B has zero lift and gives $X_B=y_B$ throughout the aligned suffix.
+$\square$
+
+This closes the root-alignment issue: low entry need not be transported from
+the minimum-coordinate root to the canonical bridge root. The remaining
+quantitative debt is to extract an explicit $n_0(\alpha)$ from the Baker
+constant used by L2B and compare it with the imported Hercher cycle domain.
+More precisely, the recorded bound
+
+```math
+|2^n-3^u|\ge\frac12n^{-c_1}2^n
+```
+
+and the direct AB envelope give
+
+```math
+m_A\le\frac23n^{c_1+1}.
+```
+
+Hence it is sufficient that
+
+```math
+\frac23n^{c_1+1}<2^{B(n)}.
+```
+
+The repository records that $c_1$ is effectively computable but does not
+record its numerical value, so this condition is not yet a numerical onset.
 
 ## 3. Exact Canonical Floor-Loss Coordinates
 
@@ -775,6 +909,15 @@ and
 
 ## 4. Root Competition And Paired AB Defects
 
+### R14 — Exact total-loss decomposition
+
+**Status: Proved.**  Define the root-competition loss by
+
+```math
+\Delta_{\mathrm{rot}}(g)
+=F_{r_{\mathrm{AB}}}(g)-R(g)\ge0.
+```
+
 Although rotations are redundant for divisibility, they remain informative
 for extremal structure.  There is an exact decomposition
 
@@ -783,12 +926,1079 @@ M_{u,z}-R(g)
 =
 \Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
 +
-\left(F_{r_{\mathrm{AB}}}(g)-R(g)\right).
+\Delta_{\mathrm{rot}}(g).
 ```
 
 The first term is visible canonical rooted AB loss; the second is root
-competition.  The arithmetic program needs only the canonical numerator,
-while RLL and near-extremal classification may still use the second term.
+competition.  The identity follows by adding and subtracting
+$F_{r_{\mathrm{AB}}}(g)$ and applying the definition of canonical rooted loss.
+The arithmetic program needs only the canonical numerator, while cycle-facing
+basin exclusion may use both nonnegative terms.
+
+### R15 — Cycle-facing total-wall inequality
+
+**Status: Proved necessary condition, conditional on the imported Barina
+verification.**  If $g$ encodes a least-period nontrivial positive integer
+cycle, every cycle coordinate is at least $2^{71}$, hence
+$R(g)/D\ge2^{71}$.  Since $M_{u,z}=Dm_A$, R14 gives
+
+```math
+\boxed{
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
++\Delta_{\mathrm{rot}}(g)
+\le
+D\left(m_A-2^{71}\right).
+}
+```
+
+Thus violation of this inequality puts at least one rotation below the
+verified basin even when canonical rooted loss alone does not span the full
+width.
+
+### R16 — Universal first-defect valuation
+
+**Status: Proved for every nonzero legal maximum-rooted bridge.**  Let
+
+```math
+p=\min\{t:L_t>0\}.
+```
+
+Then legality forces $L_p=1$ and $a_{p-1}=1$, and the exact canonical rooted
+loss satisfies
+
+```math
+\boxed{
+v_2\!\left(\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)\right)
+=p+P(p)
+=\left\lfloor\frac{pn}{u}\right\rfloor-1.
+}
+```
+
+**Proof.**  Rewrite the exact loss formula using
+$P(t)=\lfloor tz/u\rfloor-L_t$:
+
+```math
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)
+=
+\sum_{t:L_t>0}
+(2^{L_t}-1)2^{t+P(t)}3^{u-1-t}.
+```
+
+Since $L_{p-1}=0$ and
+$L_p\le L_{p-1}+a_{p-1}$ with $a_{p-1}\in\{0,1\}$, the first positive height
+has $L_p=1$ and $a_{p-1}=1$. The exponents
+
+```math
+e_t=t+P(t)
+```
+
+are the successive one-bit positions of the rooted parity word and satisfy
+$e_{t+1}-e_t=1+g_t\ge1$. Hence the $t=p$ summand is the unique summand of least
+$2$-adic valuation, so cancellation at that valuation is impossible. Finally,
+
+```math
+p+P(p)
+=p+\left\lfloor\frac{pz}{u}\right\rfloor-1
+=\left\lfloor\frac{pn}{u}\right\rfloor-1.
+```
+
+$\square$
+
+This theorem requires no singleton, interval, support, or token-rank
+hypothesis.
+
+### R17 — Exact arithmetic-band and first-loss-cylinder pinning
+
+**Status: Proved from R4 and R16.**  Put
+
+```math
+r_{u,z}=(M_{u,z}-D)\bmod 2D=2r_0
+```
+
+with $0\le r_0<D$. Every admissible loss has
+
+```math
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)
+=r_{u,z}+2jD
+=2(r_0+jD),
+\qquad j\in\mathbb Z_{\ge0}.
+```
+
+For first positive phase $p$, define
+
+```math
+e=\left\lfloor\frac{pn}{u}\right\rfloor-1.
+```
+
+If $e\ge1$, let
+
+```math
+a_e\equiv-r_0D^{-1}\pmod{2^e}.
+```
+
+Then exact admissibility and the R16 valuation require
+
+```math
+\boxed{
+j\equiv a_e+2^{e-1}\pmod{2^e}.
+}
+```
+
+The added $2^{e-1}$ selects valuation exactly $e-1$ for $r_0+jD$, rather
+than divisibility by $2^e$.
+
+**Proof.**  R16 and the factor $2$ in
+$\Delta=2(r_0+jD)$ give
+$v_2(r_0+jD)=e-1$. Since $D$ is odd, $j=a_e$ is the unique class modulo
+$2^e$ for which $r_0+jD$ is divisible by $2^e$. The other lift of its class
+modulo $2^{e-1}$ is $a_e+2^{e-1}$, and it has valuation exactly $e-1$.
+
+In the IA AB strip, $p=1$ gives $e=0$, so the loss would be odd; R4 requires
+every admissible loss to be even. Therefore
+
+```math
+\boxed{p=1\Longrightarrow\text{inadmissible}.}
+```
+
+The same result has an exact cylinder form. R16 gives
+
+```math
+F_{r_{\mathrm{AB}}}(L)\equiv M_{u,z}\pmod{2^e}.
+```
+
+For an integer candidate
+$x=F_{r_{\mathrm{AB}}}(L)/D$, oddness of $D$ yields
+
+```math
+\boxed{
+x\equiv D^{-1}M_{u,z}\pmod{2^e}.
+}
+```
+
+Thus retention of the first $e$ AB bits places the candidate in the same
+$2^e$-adic prefix cylinder as the mechanical word.
+
+$\square$
+
+The modulus $2^e$ does not by itself lower-bound the least nonnegative pinned
+band representative. That representative may be small; its behavior along
+continued-fraction or determinant rays remains a separate problem.
+
+### R18 — Pinned-suffix prefix-completion identity
+
+**Status: Proved, conditional only on the stated contact-cut and integer-cycle
+hypotheses.** Let the mechanical word be cut at its $k$-th one-position
+
+```math
+B=b_k=\left\lfloor\frac{kn}{u}\right\rfloor,
+\qquad 1\le k<u,
+```
+
+and suppose a legal bridge has returned permanently to zero at phase $k$.
+Write the common suffix as $s$, the mechanical and candidate prefixes as
+$a,v$, and
+
+```math
+\ell=n-B,
+\qquad m=u-k,
+\qquad A=\rho(a),
+\qquad C=\rho(v),
+\qquad S=\rho(s).
+```
+
+Then
+
+```math
+M=3^mA+2^BS,
+\qquad F=3^mC+2^BS,
+```
+
+and hence
+
+```math
+\boxed{
+\Delta_{\mathrm{AB}}^{\mathrm{root}}
+=3^{u-k}K_B,
+\qquad K_B=A-C.
+}
+```
+
+Let $r_s=r_2(s)\in[0,2^\ell)$ be the unique suffix-cylinder residue. If the
+candidate is an integer cycle, suffix closure pins its root to
+
+```math
+h_s=T_s(r_s)=\frac{3^m r_s+S}{2^\ell}.
+```
+
+The only prefix numerator that can enter that residue and close through $s$
+is
+
+```math
+\boxed{
+C_B^*=2^B r_s-3^k h_s
+=\frac{D r_s-3^kS}{2^\ell}.
+}
+```
+
+Consequently
+
+```math
+\boxed{
+K_B=A-C_B^*
+=\frac{\rho(sa)-D r_s}{2^\ell},
+\qquad
+\rho(sa)=3^kS+2^\ell A.
+}
+```
+
+A nonzero legal completion necessarily satisfies
+
+```math
+0<C_B^*<A,
+\qquad 0<K_B<A.
+```
+
+**Proof.** The first factorization is the affine concatenation law applied to
+$as$ and $vs$. The suffix-cylinder congruence makes $h_s$ integral, while the
+prefix equation $2^B r_s=3^k h_s+C$ gives $C_B^*$. Substitution of the suffix
+equation and $D=2^n-3^u$ yields its quotient form. The concatenation law for
+$sa$ gives the rotated-numerator form of $K_B$. The strict range is necessary
+for a nonzero canonical bridge prefix. $\square$
+
+When R18 is used with F8, it inherits F8's proved scope: sufficiently large
+positive integer-cycle candidates at the canonical AB root for a fixed linear
+cap. F8 is proved asymptotically; only its explicit onset remains unextracted.
+
+### R19 — Contact-cut first-defect and support reduction
+
+**Status: Proved from R16 and R18.** Under R18, suppose the prefix bridge is
+nonzero and let
+
+```math
+p=\min\{t<k:L_t>0\}.
+```
+
+Then
+
+```math
+\boxed{
+v_2(K_B)
+=v_2\!\left(\Delta_{\mathrm{AB}}^{\mathrm{root}}\right)
+=\left\lfloor\frac{pn}{u}\right\rfloor-1.
+}
+```
+
+Because $p\mapsto\lfloor pn/u\rfloor$ is strictly increasing on
+$1\le p<u$, $v_2(K_B)$ determines at most one possible first phase $p<k$.
+Legality additionally requires $a_{p-1}=1$.
+
+Define
+
+```math
+\omega_t^{(k)}
+=2^{t+\lfloor tz/u\rfloor}3^{k-1-t},
+\qquad 0\le t<k.
+```
+
+Then
+
+```math
+\boxed{
+K_B
+=\sum_{t<k}\omega_t^{(k)}\left(1-2^{-L_t}\right).
+}
+```
+
+If $s_{<k}=|\{t<k:L_t>0\}|$, then
+
+```math
+\boxed{
+K_B>\frac{s_{<k}3^{k-1}}4,
+\qquad
+s_{<k}<\frac{4K_B}{3^{k-1}}.
+}
+```
+
+Thus $4K_B/3^{k-1}\le1$ excludes a nonzero bridge; a value at most $2$
+forces rank one; and a value at most $3$ forces rank at most two. In the
+rank-one case, the valuation-forced phase must satisfy
+
+```math
+\boxed{K_B=\frac{\omega_p^{(k)}}2.}
+```
+
+**Proof.** R18 factors the full loss by the odd number $3^{u-k}$, so R16 gives
+the valuation identity. Dividing the rooted-loss expansion by $3^{u-k}$ gives
+the local-weight formula. Positivity of $D$ gives
+
+```math
+\frac{2^{\lfloor tn/u\rfloor}}{3^t}>\frac12,
+```
+
+and every positive bridge coordinate contributes a factor at least $1/2$.
+Summing over the support proves the strict bound. Rank one has $L_p=1$ by
+first-defect legality, giving the final equality. $\square$
+
+### R20 — Dual ternary-cylinder address and backward block recurrence
+
+**Status: Proved.** For the mechanical word, put
+
+```math
+B_k=\left\lfloor\frac{kn}{u}\right\rfloor,
+\qquad
+\ell_k=n-B_k,
+\qquad
+m_k=u-k,
+```
+
+and let $s_k$ be the suffix beginning at the $k$-th mechanical one-bit. Define
+
+```math
+r_k=r_2(s_k)\in[0,2^{\ell_k}),
+\qquad
+h_k=T_{s_k}(r_k)
+=\frac{3^{m_k}r_k+\rho(s_k)}{2^{\ell_k}}.
+```
+
+Then $h_k$ is the least ternary residue dual to $r_k$:
+
+```math
+\boxed{
+h_k\equiv2^{-\ell_k}\rho(s_k)\pmod{3^{m_k}},
+\qquad
+0\le h_k<3^{m_k}.
+}
+```
+
+For $0\le k<u$, set
+
+```math
+d_k=B_{k+1}-B_k\in\{1,2\}.
+```
+
+There is a unique digit $q_k\in\{0,1,2\}$ such that
+
+```math
+\boxed{
+r_k
+=
+\frac{2^{d_k}(r_{k+1}+q_k2^{\ell_{k+1}})-1}{3}.
+}
+```
+
+The endpoints obey
+
+```math
+\boxed{
+h_k=h_{k+1}+q_k3^{u-k-1}.
+}
+```
+
+With $r_u=h_u=0$, iteration gives the base-$3$ address
+
+```math
+\boxed{
+h_k=\sum_{i=k}^{u-1}q_i3^{u-1-i}.
+}
+```
+
+**Proof.** The first block of $s_k$ is one odd step followed by $d_k-1$
+zero steps. Therefore
+
+```math
+y=\frac{3r_k+1}{2^{d_k}}
+```
+
+is an integer with suffix itinerary $s_{k+1}$. Reducing $y$ modulo
+$2^{\ell_{k+1}}$ gives $r_{k+1}$, while
+$0\le y<3\cdot2^{\ell_{k+1}}$ gives a unique quotient
+$q_k\in\{0,1,2\}$. This proves the residue recurrence. Applying $s_{k+1}$ to
+$y=r_{k+1}+q_k2^{\ell_{k+1}}$ gives the endpoint recurrence. Its iteration
+proves the ternary expansion and the bound $h_k<3^{m_k}$. Reducing the defining
+formula for $h_k$ modulo $3^{m_k}$ proves the dual congruence. $\square$
+
+### R21 — Cap validity forces a zero-carry interval
+
+**Status: Proved from R20.** Define
+
+```math
+c_k
+=\left\lceil\frac{B_k}{\log_2 3}\right\rceil,
+\qquad
+t_k=u-c_k.
+```
+
+Equivalently, $c_k$ is the least nonnegative integer satisfying
+$3^{c_k}\ge2^{B_k}$. If
+
+```math
+h_k<2^{B_k},
+```
+
+then
+
+```math
+\boxed{
+q_k=q_{k+1}=\cdots=q_{t_k-1}=0,
+\qquad
+h_k=h_{t_k},
+}
+```
+
+where the interval is empty if $t_k\le k$.
+
+**Proof.** For $k\le i<t_k$,
+
+```math
+3^{u-1-i}\ge3^{c_k}\ge2^{B_k}.
+```
+
+Every digit in R20 is nonnegative. Hence any $q_i>0$ in this interval would
+force $h_k\ge2^{B_k}$. All such digits therefore vanish, and iteration of the
+endpoint recurrence gives $h_k=h_{t_k}$. $\square$
+
+### R22 — Dual singleton and exact cross-radix pinning
+
+**Status: Proved from R20–R21 under the stated modulus-domination
+hypothesis.** Put
+
+```math
+t=t_k,
+\qquad
+L=t-k,
+\qquad
+d=B_t-B_k,
+```
+
+and let $v_{k,t}$ be the mechanical segment from cut $k$ to cut $t$. If the
+R21 zero-carry interval holds, then
+
+```math
+T_{v_{k,t}}(r_k)=r_t
+```
+
+and hence
+
+```math
+2^d r_t=3^Lr_k+\rho(v_{k,t}),
+\qquad
+r_t\equiv2^{-d}\rho(v_{k,t})\pmod{3^L}.
+```
+
+There is also the exact length identity
+
+```math
+\boxed{
+\ell_t=n-B_t
+=\left\lceil\frac{c_kn}{u}\right\rceil.
+}
+```
+
+If
+
+```math
+3^L>2^{\ell_t},
+```
+
+then $0\le r_t<2^{\ell_t}$ turns the ternary congruence into the exact
+cross-radix equality
+
+```math
+\boxed{
+r_t=r_2(s_t)
+=\left[2^{-d}\rho(v_{k,t})\right]_{3^L},
+}
+```
+
+where brackets denote the least nonnegative residue.
+
+**Proof.** Zero carries make each block quotient equal its least binary
+residue, so composition from $k$ to $t$ gives the affine segment identity and
+its ternary congruence. Since $t=u-c_k$,
+
+```math
+B_t
+=\left\lfloor n-\frac{c_kn}{u}\right\rfloor
+=n-\left\lceil\frac{c_kn}{u}\right\rceil,
+```
+
+which proves the length formula. Under modulus domination, the congruence has
+at most one representative in $[0,2^{\ell_t})$, proving the equality.
+$\square$
+
+The real-valued margin for a cap fraction $\alpha$ is
+
+```math
+\alpha
+<
+\frac{(\log_2 3)^2}
+{(\log_2 3)^2+(n/u)\log_2 3+(n/u)^2}.
+```
+
+Its right side is greater than $1/4$ throughout the IA AB strip. Turning this
+margin into a uniform explicit quarter-cap onset requires only the remaining
+ceiling calculation; no such explicit onset is claimed here.
+
+### R23 — Direct backward-recurrence precision law
+
+**Status: Proved implementation law for the R20 recurrence; not an
+impossibility theorem for other representations.** Suppose the R20 backward
+recurrence is used modularly to compute $r_t\bmod 3^J$ through
+$c=u-t$ remaining odd blocks. Each recurrence step divides its numerator by
+$3$, so a residue modulo $3^j$ at the earlier phase requires the input residue
+modulo $3^{j+1}$. Consequently the terminal working modulus must be
+
+```math
+3^{J+c}.
+```
+
+In particular, testing a proposed zero-carry interval from $k$ through $t-1$
+of length $L=t-k$ requires $r_t\bmod 3^L$. Direct backward evaluation through
+the remaining $c=u-t$ blocks therefore requires working exponent
+
+```math
+\boxed{L+c=u-k.}
+```
+
+**Proof.** In the R20 recurrence, exact division by $3$ maps knowledge modulo
+$3^{j+1}$ of the numerator to knowledge modulo $3^j$ of the quotient. Iterating
+over $c$ backward blocks changes the required exponent from $J$ to $J+c$.
+Substitution of $J=L=t-k$ gives $J+c=(t-k)+(u-t)=u-k$. $\square$
+
+Thus a fixed trial depth does not make this direct modular architecture
+sublinear in $u$. A compressed first-nonzero-carry evaluator, if available,
+must use a different representation or additional family structure.
+
+### R24 — Mixed-radix cylinder-pair composition
+
+**Status: Proved.** For a binary word $W$, let $R(W)$ be its least parity-
+cylinder residue and define $H(W)=T_W(R(W))$. If $n_W=|W|$ and
+$u_W=|W|_1$, then
+
+```math
+0\le R(W)<2^{n_W},
+\qquad
+0\le H(W)<3^{u_W},
+```
+
+and
+
+```math
+2^{n_W}H(W)-3^{u_W}R(W)=\rho(W),
+\qquad
+H(W)=\left[2^{-n_W}\rho(W)\right]_{3^{u_W}}.
+```
+
+For $W=UV$, there is a unique $a\in[0,2^{n_V})$ satisfying
+
+```math
+a\equiv
+\bigl(R(V)-H(U)\bigr)3^{-u_U}
+\pmod{2^{n_V}}.
+```
+
+Define
+
+```math
+b=\frac{H(U)+3^{u_U}a-R(V)}{2^{n_V}}.
+```
+
+Then $0\le b<3^{u_U}$ and the cylinder pair
+$\mathcal C(W)=(R(W),H(W))$ obeys
+
+```math
+\boxed{R(UV)=R(U)+2^{n_U}a,}
+\qquad
+\boxed{H(UV)=H(V)+3^{u_V}b.}
+```
+
+**Proof.** Every entrance to the cylinder of $U$ has the form
+$R(U)+2^{n_U}a$. Its state after $U$ is $H(U)+3^{u_U}a$. The displayed
+congruence is precisely the condition that this state enter the cylinder of
+$V$, and its unique representative gives the least entrance for $UV$. The
+integer quotient $b$ is nonnegative because a nonnegative integer congruent
+to $R(V)$ modulo $2^{n_V}$ cannot lie strictly between $0$ and $R(V)$.
+The bound follows from $H(U)<3^{u_U}$ and $a<2^{n_V}$. Traversal of $V$
+then gives the endpoint identity. $\square$
+
+If $u_U=J$, the leading $J$ ternary digits contributed by $U$ are the digits
+of $b$. Thus the corresponding whole carry block vanishes exactly when
+$b=0$.
+
+### R25 — Mixed-radix no-lift factorization
+
+**Status: Proved from R24.** If
+
+```math
+b=0,
+\qquad
+3^{u_U}>2^{n_V},
+```
+
+then
+
+```math
+\boxed{a=0,\qquad H(U)=R(V),}
+```
+
+and consequently
+
+```math
+\boxed{\mathcal C(UV)=\bigl(R(U),H(V)\bigr).}
+```
+
+**Proof.** The equation $b=0$ gives
+$H(U)+3^{u_U}a=R(V)$. Since
+$R(V)<2^{n_V}<3^{u_U}$ and $H(U)\ge0$, any $a\ge1$ is impossible. Hence
+$a=0$ and $H(U)=R(V)$. Substitute into R24. $\square$
+
+Under the R21–R22 contact factorization, $U$ is the forced zero-carry segment
+and $V$ the terminal suffix. R25 therefore strengthens the double pin to an
+exact entrance–endpoint cylinder match.
+
+### R26 — Cross-determinant prefix completion
+
+**Status: Proved from R18–R19 and R25 under the stated contact-factorization
+hypotheses.** Let a cap-valid mechanical suffix factor as $W=UV$ and satisfy
+R25. Let $P$ be a candidate prefix of length $B$ with $k$ one-bits. Cyclic
+closure requires
+
+```math
+T_P(H(V))=R(U),
+```
+
+so its translation numerator is forced to be
+
+```math
+\boxed{
+\rho(P)=\Xi(U,V):=2^BR(U)-3^kH(V).
+}
+```
+
+If $A$ is the mechanical prefix numerator at the same cut, a nonzero legal
+AB-floor completion must satisfy
+
+```math
+\boxed{0<\Xi(U,V)<A,}
+\qquad
+\boxed{K_B=A-\Xi(U,V).}
+```
+
+All valuation, eligibility, and support conclusions of R19 therefore apply
+to $A-\Xi(U,V)$. In particular, if $p<k$ is the first positive bridge phase,
+
+```math
+v_2\!\left(A-\Xi(U,V)\right)
+=\left\lfloor\frac{pn}{u}\right\rfloor-1.
+```
+
+Because the canonical prefix begins with a one-bit, $\rho(P)$ is odd. Hence
+
+```math
+\Xi(U,V)\equiv-H(V)\pmod2
+```
+
+forces $H(V)$ to be odd. More generally, mechanical agreement through bit
+position $e$ requires $\Xi(U,V)\equiv A\pmod{2^e}$.
+
+**Proof.** Multiply the affine equation for $T_P(H(V))=R(U)$ by $2^B$ to
+obtain the formula for $\rho(P)$. The range and residual are exactly R18's
+prefix-completion conditions after R25 replaces $R(W),H(W)$ by $R(U),H(V)$.
+R19 supplies the valuation and support conclusions. The congruences follow by
+reduction modulo $2$ and $2^e$. $\square$
+
+### R28 — Ordered Christoffel cross-determinant recurrence
+
+**Status: Proved.** For a binary word $W$, put
+
+```math
+A_W=3^{u(W)},
+\qquad
+B_W=2^{n(W)},
+\qquad
+D_W=B_W-A_W,
+```
+
+and define the ordered fixed-point cross determinant
+
+```math
+\boxed{
+\Omega(U,V)=D_V\rho_U-D_U\rho_V.
+}
+```
+
+When $D_UD_V\ne0$,
+
+```math
+\Omega(U,V)
+=D_UD_V
+\left(
+\frac{\rho_U}{D_U}-\frac{\rho_V}{D_V}
+\right).
+```
+
+Using $\rho_{UV}=A_V\rho_U+B_U\rho_V$, the exact ordered concatenation laws
+are
+
+```math
+\boxed{\Omega(UV,V)=A_V\Omega(U,V),}
+\qquad
+\boxed{\Omega(U,UV)=B_U\Omega(U,V).}
+```
+
+The corresponding reversed comparisons are
+
+```math
+\boxed{\Omega(VU,U)=-A_U\Omega(U,V),}
+\qquad
+\boxed{\Omega(UV,U)=-B_U\Omega(U,V).}
+```
+
+Consequently, if an ordered neighboring Christoffel pair starts with
+$\Omega=\pm1$ and evolves by the two ordered Stern–Brocot moves
+
+```math
+(U,V)\longmapsto(UV,V),
+\qquad
+(U,V)\longmapsto(U,UV),
+```
+
+then
+
+```math
+\boxed{\Omega(U,V)=\pm2^\alpha3^\beta.}
+```
+
+The compact exponent state obeys
+
+```math
+(\alpha,\beta)\longmapsto(\alpha,\beta+u_V)
+```
+
+under the first move and
+
+```math
+(\alpha,\beta)\longmapsto(\alpha+n_U,\beta)
+```
+
+under the second.
+
+**Proof.** Substitute the concatenation formula for $\rho_{UV}$ and
+$D_{UV}=B_UB_V-A_UA_V$ into each cross determinant and collect terms. The
+first ordered move multiplies $\Omega$ by $A_V=3^{u_V}$; the second multiplies
+it by $B_U=2^{n_U}$. Induction from the neighboring base pair gives the signed
+monomial and exponent recurrences. $\square$
+
+### R29 — Favorable-node no-lift exclusion
+
+**Status: Proved conditional exclusion from R25 and R28, with the terminal
+child discharged by the imported mechanical-cycle exclusions.** Suppose an
+R25 contact factorization $W=UV$ has $b=0$ and define
+
+```math
+N=H(U)=R(V),
+\qquad
+s=R(U)-N,
+\qquad
+t=N-H(V).
+```
+
+Then
+
+```math
+\boxed{
+\Omega(U,V)=D_UB_Vt-D_VA_Us.
+}
+```
+
+If, in addition,
+
+```math
+A_U>B_V,
+\qquad
+u_U>u_V,
+\qquad
+v_3\!\left(\Omega(U,V)\right)\ge u_U,
+```
+
+then $t=0$, so
+
+```math
+\boxed{R(V)=H(V).}
+```
+
+Thus $V$ itself has an integer fixed point. For a nonempty Christoffel child,
+this cannot supply a positive nontrivial least-period cycle: $D_V<0$ has the
+wrong fixed-point sign; a primitive mechanical child with $D_V>0$ is excluded
+by the imported Knight theorem; and a proper power is excluded by
+least-period primitivity. Hence a hypothetical positive nontrivial
+least-period cycle in this contact setting cannot have $b=0$ at such a
+favorable node.
+
+**Proof.** The affine identities for $U$ and $V$ give
+
+```math
+\rho_U=D_UN-A_Us,
+\qquad
+\rho_V=D_VN-B_Vt,
+```
+
+which yield the cross equation. Reducing it modulo $A_U=3^{u_U}$ gives
+
+```math
+\Omega(U,V)\equiv D_UB_Vt\pmod{3^{u_U}}.
+```
+
+Both $D_U$ and $B_V$ are units modulo $3^{u_U}$, so the valuation hypothesis
+forces $3^{u_U}\mid t$. Meanwhile
+
+```math
+|t|=|R(V)-H(V)|
+<\max(2^{n_V},3^{u_V})
+<3^{u_U},
+```
+
+using $A_U>B_V$ and $u_U>u_V$. Therefore $t=0$. The remaining exclusions are
+the stated imported results. $\square$
+
+### R30 — Standard-pair favorable-node incompatibility
+
+**Status: Proved from the R28 ordered grammar.** In the ordered standard-pair
+trace based at the parity blocks $(1,10)$, write
+
+```math
+\Omega(U_{\mathrm L},U_{\mathrm R})
+=2^\alpha3^\beta.
+```
+
+At every grammar node,
+
+```math
+\boxed{
+\alpha=n(U_{\mathrm R})-1,
+\qquad
+\beta=u(U_{\mathrm L})-1.
+}
+```
+
+Consequently neither orientation of the neighboring pair can satisfy both
+
+```math
+u_U>u_V
+\qquad\text{and}\qquad
+v_3(\Omega(U,V))\ge u_U.
+```
+
+Thus the R29 $3$-favorable criterion has no coverage on the ordered
+neighboring standard-pair grammar itself.
+
+**Proof.** At the base pair,
+$\alpha=1=n(10)-1$ and $\beta=0=u(1)-1$. A right update appends
+$U_{\mathrm L}$ to $U_{\mathrm R}$ and adds $n(U_{\mathrm L})$ to $\alpha$,
+preserving the first identity while changing neither $U_{\mathrm L}$ nor
+$\beta$. A left update replaces
+$U_{\mathrm L}$ by $U_{\mathrm L}U_{\mathrm R}$ and adds
+$u(U_{\mathrm R})$ to $\beta$, preserving the second identity while changing
+neither $U_{\mathrm R}$ nor $\alpha$. If the R29 orientation takes
+$U=U_{\mathrm L}$, then $\beta=u_U-1<u_U$. If it takes
+$U=U_{\mathrm R}$ and $\beta\ge u_U$, then
+$u(U_{\mathrm L})-1\ge u(U_{\mathrm R})$, so $u_U<u_V$. $\square$
+
+This incompatibility is specific to the neighboring standard-pair trace and
+the R29 threshold. It does not exclude a different intercept-aware factor
+grammar or a different structured obstruction.
+
+### R31 — One-ternary-digit residual confinement
+
+**Status: Proved from R25, R29's cross equation, and R30.** Consider the
+ordered standard-pair orientation
+
+```math
+U=U_{\mathrm L},
+\qquad
+V=U_{\mathrm R},
+```
+
+and suppose the R25 no-lift and size hypotheses hold:
+
+```math
+b=0,
+\qquad
+3^{u_U}>2^{n_V},
+\qquad
+u_U>u_V.
+```
+
+Put $t=R(V)-H(V)$. Then
+
+```math
+\boxed{
+t=c(U,V)3^{u_U-1},
+\qquad
+c(U,V)\in\{-2,-1,1,2\}.
+}
+```
+
+The coefficient is determined modulo $3$ by
+
+```math
+\boxed{
+c(U,V)\equiv2^{-n_U-1}\pmod3.
+}
+```
+
+Equivalently,
+
+```math
+c(U,V)\in
+\begin{cases}
+\{1,-2\}, & n_U\text{ odd},\\
+\{2,-1\}, & n_U\text{ even}.
+\end{cases}
+```
+
+**Proof.** R30 gives
+$\Omega(U,V)=2^{n_V-1}3^{u_U-1}$. The R29 cross equation reduced modulo
+$3^{u_U}$ is
+
+```math
+D_UB_Vt\equiv\Omega(U,V)\pmod{3^{u_U}}.
+```
+
+Since $D_UB_V$ is a ternary unit, this congruence gives
+$v_3(t)=u_U-1$. The size hypotheses give
+
+```math
+|t|<\max(2^{n_V},3^{u_V})<3^{u_U},
+```
+
+so $t=c3^{u_U-1}$ with $0<|c|<3$. Dividing the congruence by
+$3^{u_U-1}$ and using
+$D_U\equiv2^{n_U}\pmod3$ and $B_V=2^{n_V}$ yields
+
+```math
+c\equiv
+2^{n_V-1-n_U-n_V}
+=2^{-n_U-1}pmod3.
+```
+
+The parity cases follow. $\square$
+
+R31 confines the boundary mismatch to two signed possibilities but does not
+determine its sign. No cycle exclusion follows from this result alone.
+
+### R32 — Cycle-facing weighted-support budget
+
+**Status: Proved from R3 and R14–R15, conditional on the imported Barina
+verification used by R15.** Put
+
+```math
+X=2^{71},
+\qquad
+\beta_{\mathrm{basin}}=1-\frac{X}{m_A}.
+```
+
+For a hypothetical least-period nontrivial positive integer cycle,
+$m_A\ge X$ and its canonical bridge satisfies
+
+```math
+\boxed{
+\sum_{t:L_t>0}\omega_t
+\le 2M_{u,z}\beta_{\mathrm{basin}}.
+}
+```
+
+Consequently, with $s(L)=|\{t:L_t>0\}|$,
+
+```math
+\boxed{
+s(L)<4S_u(\Lambda_{n,u})\beta_{\mathrm{basin}}.
+}
+```
+
+In particular,
+
+```math
+4S_u(\Lambda_{n,u})\beta_{\mathrm{basin}}\le r+1
+\quad\Longrightarrow\quad
+s(L)\le r.
+```
+
+Thus thresholds $1$, $2$, and $3$ respectively force rank zero, rank at most
+one, and rank at most two. Rank zero is excluded for a nontrivial cycle by F7;
+the latter two cases are exhausted by the corresponding R11 formulas.
+
+**Proof.** R15 and nonnegativity of $\Delta_{\mathrm{rot}}$ give
+
+```math
+\Delta_{\mathrm{AB}}^{\mathrm{root}}
+\le D(m_A-X)
+=M_{u,z}\beta_{\mathrm{basin}}.
+```
+
+R3 gives
+$\Delta_{\mathrm{AB}}^{\mathrm{root}}\ge
+\frac12\sum_{L_t>0}\omega_t$, proving the weighted bound. Since
+$\omega_t>3^{u-1}/2$ and R10 gives
+$M_{u,z}\le3^{u-1}S_u(\Lambda_{n,u})$, the weighted bound implies
+$s(L)<4S_u(\Lambda_{n,u})\beta_{\mathrm{basin}}$. The integer-rank
+consequences follow from strictness. $\square$
+
+The weighted inequality is the primary statement. For any specified legal
+support family, comparison of its minimum exact total weight with
+$2M_{u,z}\beta_{\mathrm{basin}}$ can improve the cardinality corollary.
+
+### R33 — Standard-pair residual divisibility
+
+**Status: Proved from R29–R31.** Under the hypotheses and standard orientation
+of R31, put
+
+```math
+s=R(U)-H(U),
+\qquad
+t=R(V)-H(V)=c(U,V)3^{u_U-1}.
+```
+
+Then
+
+```math
+\boxed{
+3D_Vs
+=2^{n_V-1}\bigl(2c(U,V)D_U-1\bigr),
+}
+```
+
+and hence
+
+```math
+\boxed{D_V\mid 2c(U,V)D_U-1.}
+```
+
+If $D_V<0$, then $R(V)-H(V)<0$. Therefore R31's two-element signed class
+collapses to
+
+```math
+c(U,V)=
+\begin{cases}
+-2,&n_U\text{ odd},\\
+-1,&n_U\text{ even}.
+\end{cases}
+```
+
+**Proof.** Substitute R31's expression for $t$ and R30's expression
+$\Omega(U,V)=2^{n_V-1}3^{u_U-1}$ into R29's cross equation, then divide by
+$3^{u_U-1}$. Since $D_V$ is coprime to $6$, the displayed divisibility
+follows. Finally,
+
+```math
+H(V)-R(V)=\frac{\rho_V-D_VR(V)}{2^{n_V}}>0
+```
+
+when $D_V<0$, which fixes the negative member of R31's parity class.
+$\square$
+
+R33 is an exact residual filter. It does not assert that its divisibility is
+impossible along the standard-pair grammar.
 
 For an optimized lower root $q$, define
 

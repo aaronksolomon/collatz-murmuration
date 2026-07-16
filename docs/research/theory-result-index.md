@@ -227,6 +227,40 @@ L_0=L_u=0.
   a parity word of its least positive period, then that word and its necklace
   are primitive.
 
+- **Zero-bridge cycle exclusion (F7).** — *Proved from repository results and
+  the imported Knight theorem.* The zero bridge $L=0$ has one-positions
+
+  ```math
+  t+\left\lfloor\frac{tz}{u}\right\rfloor
+  =\left\lfloor\frac{tn}{u}\right\rfloor,
+  \qquad0\le t<u.
+  ```
+
+  If $\gcd(n,u)=1$, Knight excludes this upper-Christoffel high-cycle word as
+  a nontrivial positive integer cycle. If $\gcd(n,u)>1$, the mechanical
+  necklace is a proper power and contradicts minimal-cycle primitivity. Hence
+  $L=0$ cannot encode a least-period nontrivial positive integer cycle.
+
+- **Asymptotic canonical-root low entry and singleton suffix (F8).** —
+  *Proved from canonical rooted loss and L2A–L2B–L3–L4B.* Fix $\alpha>0$ and an
+  integer cap $B(n)$ with $\alpha n\le B(n)\le n$ eventually. Then for some
+  $n_0(\alpha)$, every integer-cycle candidate of length $n\ge n_0(\alpha)$
+  satisfies at its canonical maximum-walk AB-floor root
+
+  ```math
+  0<X_{r_{\mathrm{AB}}}
+  =R_{r_{\mathrm{AB}}}<2^{B(n)},
+  \qquad
+  \ell_t(r_{\mathrm{AB}})=0\quad(B(n)\le t<n).
+  ```
+
+  If also $0<\alpha<1/3$, $N=n-C(n)$, and $3B(n)+C(n)<n$, then for
+  $s=w_B\cdots w_{N-1}$ the integer-shadow entrance is the unique suffix
+  residue $y_B=r_2(s)$. The existence proof is asymptotic; its explicit onset
+  remains to be extracted from the Baker constant used by L2B. In particular,
+  $B(n)=\lceil n/4\rceil$ and $C(n)=0$ give the aligned full-tail singleton
+  regime for every sufficiently large candidate.
+
 - **Exact rooted loss (R1).** — *Proved.* For every legal maximum-rooted
   bridge $L$,
 
@@ -395,6 +429,309 @@ L_0=L_u=0.
 
   The unique minimum-$F$ canonical root has phase
   $p^*=\max\mathcal P_p$.
+
+- **Exact total-loss decomposition (R14).** — *Proved.* With
+  $R(g)=\min_iF_i(g)$ and
+  $\Delta_{\mathrm{rot}}(g)=F_{r_{\mathrm{AB}}}(g)-R(g)\ge0$,
+
+  ```math
+  M_{u,z}-R(g)
+  =
+  \Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
+  +\Delta_{\mathrm{rot}}(g).
+  ```
+
+- **Cycle-facing total-wall inequality (R15).** — *Proved necessary
+  condition, conditional on Barina's verified basin.* If $g$ encodes a
+  least-period nontrivial positive integer cycle, then
+
+  ```math
+  \Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
+  +\Delta_{\mathrm{rot}}(g)
+  \le D\left(m_A-2^{71}\right).
+  ```
+
+- **Universal first-defect valuation (R16).** — *Proved.* For every nonzero
+  legal maximum-rooted bridge, let $p=\min\{t:L_t>0\}$. Then
+
+  ```math
+  v_2\!\left(\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)\right)
+  =p+P(p)
+  =\left\lfloor\frac{pn}{u}\right\rfloor-1.
+  ```
+
+  The first positive bridge phase supplies the unique least-valuation summand;
+  no sparse-family hypothesis is required.
+
+- **Exact arithmetic-band and first-loss-cylinder pinning (R17).** — *Proved.*
+  Write $r_{u,z}=2r_0$ and
+  $e=\lfloor pn/u\rfloor-1$. If $e\ge1$ and
+  $a_e\equiv-r_0D^{-1}\pmod{2^e}$, every admissible band index satisfies
+
+  ```math
+  j\equiv a_e+2^{e-1}\pmod{2^e}.
+  ```
+
+  In the IA AB strip, $p=1$ is inadmissible. For an integer candidate
+  $x=F_{r_{\mathrm{AB}}}/D$,
+
+  ```math
+  x\equiv D^{-1}M_{u,z}\pmod{2^e}.
+  ```
+
+  The theorem pins a residue class but does not assert that its least
+  nonnegative representative is large.
+
+- **Pinned-suffix prefix-completion identity (R18).** — *Proved.* At a
+  mechanical cut $B=\lfloor kn/u\rfloor$ after which a legal bridge is zero,
+  write $a,v$ for the mechanical and candidate prefixes, $s$ for their common
+  suffix, $A=\rho(a)$, $S=\rho(s)$, $\ell=n-B$, and $r_s=r_2(s)$. Integer
+  closure pins
+
+  ```math
+  h_s=\frac{3^{u-k}r_s+S}{2^\ell},
+  \qquad C_B^*=2^Br_s-3^kh_s,
+  ```
+
+  and
+
+  ```math
+  K_B=A-C_B^*=\frac{\rho(sa)-Dr_s}{2^\ell},
+  \qquad
+  \Delta_{\mathrm{AB}}^{\mathrm{root}}=3^{u-k}K_B.
+  ```
+
+  A nonzero legal completion requires $0<C_B^*<A$ and $0<K_B<A$.
+
+- **Contact-cut first-defect and support reduction (R19).** — *Proved from
+  R16 and R18.* If $p<k$ is the first positive prefix phase, then
+
+  ```math
+  v_2(K_B)=\left\lfloor\frac{pn}{u}\right\rfloor-1,
+  ```
+
+  which determines at most one $p$ and requires $a_{p-1}=1$. With
+  $\omega_t^{(k)}=2^{t+\lfloor tz/u\rfloor}3^{k-1-t}$,
+
+  ```math
+  K_B=\sum_{t<k}\omega_t^{(k)}(1-2^{-L_t}),
+  \qquad
+  s_{<k}<\frac{4K_B}{3^{k-1}}.
+  ```
+
+  If the bound forces rank one, the remaining exact test is
+  $K_B=\omega_p^{(k)}/2$.
+
+- **Dual ternary-cylinder address and backward block recurrence (R20).** —
+  *Proved.* For the mechanical suffix $s_k$, let
+  $B_k=\lfloor kn/u\rfloor$, $\ell_k=n-B_k$, $m_k=u-k$,
+  $r_k=r_2(s_k)$, and
+
+  ```math
+  h_k=\frac{3^{m_k}r_k+\rho(s_k)}{2^{\ell_k}}.
+  ```
+
+  Then $0\le h_k<3^{m_k}$ and
+
+  ```math
+  h_k\equiv2^{-\ell_k}\rho(s_k)\pmod{3^{m_k}}.
+  ```
+
+  For $d_k=B_{k+1}-B_k$, unique digits $q_k\in\{0,1,2\}$ satisfy
+
+  ```math
+  r_k=\frac{2^{d_k}(r_{k+1}+q_k2^{\ell_{k+1}})-1}{3},
+  \qquad
+  h_k=h_{k+1}+q_k3^{u-k-1},
+  ```
+
+  and $h_k=\sum_{i=k}^{u-1}q_i3^{u-1-i}$.
+
+- **Cap-forced zero-carry interval (R21).** — *Proved.* Let
+  $c_k=\lceil B_k/\log_2 3\rceil$ and $t_k=u-c_k$. Then
+
+  ```math
+  h_k<2^{B_k}
+  \Longrightarrow
+  q_k=\cdots=q_{t_k-1}=0
+  \quad\text{and}\quad
+  h_k=h_{t_k}.
+  ```
+
+- **Dual singleton and exact cross-radix pinning (R22).** — *Proved under
+  modulus domination.* Put $t=t_k$, $L=t-k$, $d=B_t-B_k$, and let $v_{k,t}$
+  be the intervening mechanical segment. The zero-carry interval gives
+
+  ```math
+  r_t\equiv2^{-d}\rho(v_{k,t})\pmod{3^L},
+  \qquad
+  \ell_t=\left\lceil\frac{c_kn}{u}\right\rceil.
+  ```
+
+  If $3^L>2^{\ell_t}$, then
+
+  ```math
+  r_t=r_2(s_t)=\left[2^{-d}\rho(v_{k,t})\right]_{3^L}.
+  ```
+
+- **Direct backward-recurrence precision law (R23).** — *Proved
+  implementation law for R20; method-specific.* To obtain
+  $r_t\bmod 3^J$ by applying the R20 recurrence backward through $c=u-t$
+  odd blocks, the terminal working modulus is $3^{J+c}$. Hence a zero-carry
+  test on $k,\ldots,t-1$, whose length is $L=t-k$, requires direct working
+  exponent
+
+  ```math
+  J+c=L+(u-t)=u-k.
+  ```
+
+  This rules out fixed-depth compression for that direct modular recurrence,
+  not for alternate representations or family-specific methods.
+
+- **Mixed-radix cylinder-pair composition (R24).** — *Proved.* For
+  $\mathcal C(W)=(R(W),H(W))$ and $W=UV$, the unique binary lift
+
+  ```math
+  a\equiv(R(V)-H(U))3^{-u_U}\pmod{2^{n_V}},
+  \qquad 0\le a<2^{n_V},
+  ```
+
+  and ternary lift
+
+  ```math
+  b=\frac{H(U)+3^{u_U}a-R(V)}{2^{n_V}},
+  \qquad 0\le b<3^{u_U},
+  ```
+
+  give
+
+  ```math
+  R(UV)=R(U)+2^{n_U}a,
+  \qquad
+  H(UV)=H(V)+3^{u_V}b.
+  ```
+
+- **Mixed-radix no-lift factorization (R25).** — *Proved from R24.* If
+  $b=0$ and $3^{u_U}>2^{n_V}$, then
+
+  ```math
+  a=0,
+  \qquad H(U)=R(V),
+  \qquad \mathcal C(UV)=(R(U),H(V)).
+  ```
+
+- **Cross-determinant prefix completion (R26).** — *Proved under the R25
+  contact-factorization hypotheses.* A closing prefix $P$ of length $B$ with
+  $k$ one-bits has the forced numerator
+
+  ```math
+  \rho(P)=\Xi(U,V)=2^BR(U)-3^kH(V).
+  ```
+
+  A nonzero legal AB-floor completion requires
+  $0<\Xi(U,V)<A$ and has $K_B=A-\Xi(U,V)$. The R19 valuation and support
+  consequences apply to this residual; in particular $H(V)$ must be odd.
+
+- **Ordered Christoffel cross-determinant recurrence (R28).** — *Proved.* For
+  $A_W=3^{u(W)}$, $B_W=2^{n(W)}$, $D_W=B_W-A_W$, and
+
+  ```math
+  \Omega(U,V)=D_V\rho_U-D_U\rho_V,
+  ```
+
+  the ordered grammar moves satisfy
+
+  ```math
+  \Omega(UV,V)=A_V\Omega(U,V),
+  \qquad
+  \Omega(U,UV)=B_U\Omega(U,V).
+  ```
+
+  The reversed comparisons have the corresponding negative signs. Starting
+  from a neighboring base pair with $\Omega=\pm1$, every ordered Christoffel
+  pair has $\Omega=\pm2^\alpha3^\beta$, and $(\alpha,\beta)$ updates additively
+  from the grammar direction and block dimensions.
+
+- **Favorable-node no-lift exclusion (R29).** — *Proved conditional exclusion.*
+  Under the R25 no-lift match, put $N=H(U)=R(V)$,
+  $s=R(U)-N$, and $t=N-H(V)$. Then
+
+  ```math
+  \Omega(U,V)=D_UB_Vt-D_VA_Us.
+  ```
+
+  If $3^{u_U}>2^{n_V}$, $u_U>u_V$, and
+  $v_3(\Omega(U,V))\ge u_U$, then $t=0$ and $R(V)=H(V)$. The Christoffel child
+  $V$ would therefore be an integer cycle word, excluded in the positive
+  nontrivial least-period setting by sign, Knight, or primitivity according to
+  its case.
+
+- **Standard-pair favorable-node incompatibility (R30).** — *Proved from
+  R28.* In the ordered standard-pair trace based at $(1,10)$,
+
+  ```math
+  \Omega(U_{\mathrm L},U_{\mathrm R})=2^\alpha3^\beta
+  \quad\Longrightarrow\quad
+  \alpha=n(U_{\mathrm R})-1,
+  \qquad
+  \beta=u(U_{\mathrm L})-1.
+  ```
+
+  Therefore neither orientation can satisfy both $u_U>u_V$ and
+  $v_3(\Omega(U,V))\ge u_U$. The R29 $3$-favorable criterion has no coverage
+  on this neighboring standard-pair grammar. This does not rule out a
+  different intercept-aware factor grammar.
+
+- **One-ternary-digit residual confinement (R31).** — *Proved from R25 and
+  R28–R30.* In the standard-pair orientation
+  $U=U_{\mathrm L}$, $V=U_{\mathrm R}$, assume $b=0$,
+  $3^{u_U}>2^{n_V}$, and $u_U>u_V$. Then
+
+  ```math
+  R(V)-H(V)=c(U,V)3^{u_U-1},
+  \qquad
+  c(U,V)\in\{-2,-1,1,2\},
+  ```
+
+  with
+
+  ```math
+  c(U,V)\equiv2^{-n_U-1}\pmod3.
+  ```
+
+  Thus $c\in\{1,-2\}$ for odd $n_U$ and
+  $c\in\{2,-1\}$ for even $n_U$. The result confines the mismatch but does
+  not determine its sign or exclude a cycle by itself.
+
+- **Cycle-facing weighted-support budget (R32).** — *Proved from R3 and
+  R14–R15, conditional on the imported Barina verification in R15.* Put
+  $\beta_{\mathrm{basin}}=1-2^{71}/m_A$. Every hypothetical least-period
+  nontrivial positive integer cycle satisfies
+
+  ```math
+  \sum_{t:L_t>0}\omega_t
+  \le2M_{u,z}\beta_{\mathrm{basin}},
+  \qquad
+  s(L)<4S_u(\Lambda_{n,u})\beta_{\mathrm{basin}}.
+  ```
+
+  Hence bounds of $1$, $2$, and $3$ on the right-hand side force support zero,
+  at most one, and at most two respectively.
+
+- **Standard-pair residual divisibility (R33).** — *Proved from R29–R31.*
+  Under R31's standard orientation and hypotheses, with
+  $s=R(U)-H(U)$,
+
+  ```math
+  3D_Vs
+  =2^{n_V-1}\bigl(2c(U,V)D_U-1\bigr),
+  \qquad
+  D_V\mid2c(U,V)D_U-1.
+  ```
+
+  If $D_V<0$, the coefficient is the negative member of R31's parity class:
+  $c=-2$ for odd $n_U$ and $c=-1$ for even $n_U$. The divisibility is an
+  exact filter, not yet an exclusion theorem.
 
 ---
 
@@ -884,7 +1221,8 @@ Sources: [`hercher.md`](hercher/hercher.md),
   verification through $2^{71}$.* Every nontrivial positive integer Collatz
   cycle has more than $1.375\times10^{11}$ odd elements.
 
-- **Knight no-high-cycle theorem.** — *Imported proved.* If
+- **Knight no-high-cycle theorem.** — *Imported proved.* Apart from the
+  trivial cycle, if
   $\gcd(n,u)=1$ and $D>0$, the rational cycle whose one-bits occur at
 
   ```math
@@ -1187,3 +1525,91 @@ empirical rather than a proof.
 | Upper-Christoffel High-Cycle Identification | Imported proved | [`knight-high-cycle-bridge.md`](hercher/knight-high-cycle-bridge.md) |
 | AB Boundary Characterization, $r=0$ for $A/B$ words | Proved | [`hercher2.md`](hercher/hercher2.md) |
 | Exponential Squeeze from Torus Closure | Proved | [`torus-cycle-closure-equation.md`](torus-analytic/torus-cycle-closure-equation.md) |
+
+---
+
+## 10. Unbounded-Trajectory Finite-Window Results
+
+Source:
+[`unbounded-trajectories-results.md`](unbounded-trajectories/unbounded-trajectories-results.md).
+
+- **U-R1 — Prefix Affine Identity.** — *Proved.*  If a length-$n$ rooted word
+  $w$ contains $u$ one-bits, then
+
+  ```math
+  T_w(x_0)=\frac{3^ux_0+\rho(w)}{2^n}.
+  ```
+
+- **U-R2 — Positive-Denominator No-Drop Ceiling.** — *Proved.*  If
+  $D=2^n-3^u>0$, then
+
+  ```math
+  T_w(x_0)\ge x_0
+  \quad\Longleftrightarrow\quad
+  x_0\le\frac{\rho(w)}{D}.
+  ```
+
+- **U-R3 — Effective No-Drop Ceiling.** — *Proved.*  For a nonempty selected
+  prefix set $\mathcal S(w)$ on which
+  $D_t=2^t-3^{u_t}>0$, put
+
+  ```math
+  F_{\mathrm{eff}}(w)
+  =
+  \min_{t\in\mathcal S(w)}
+  \frac{\rho(w[:t])}{D_t}.
+  ```
+
+  If every selected prefix stays at or above the window start $x_0$, then
+  $x_0\le F_{\mathrm{eff}}(w)$.
+
+- **U-R4 — Active-Limiter Accounting Identity.** — *Proved.*  Let
+  $F_{\mathrm{AB}}=F_{\mathrm{eff}}(a_*)$, let
+  $\mathcal L_{\mathrm{AB}}$ be the active limiter set of the same-row AB
+  comparison word $a_*$, and assume
+  $\mathcal L_{\mathrm{AB}}\subseteq\mathcal S(w)$.  With
+
+  ```math
+  Q_{\mathrm{act}}(w)
+  =
+  \min_{t\in\mathcal L_{\mathrm{AB}}}P_t(w),
+  ```
+
+  ```math
+  \mathcal D_{\mathrm{act}}
+  =F_{\mathrm{AB}}-Q_{\mathrm{act}},
+  \qquad
+  \mathcal M_{\mathrm{lim}}
+  =Q_{\mathrm{act}}-F_{\mathrm{eff}}(w),
+  ```
+
+  one has
+
+  ```math
+  F_{\mathrm{AB}}-F_{\mathrm{eff}}(w)
+  =
+  \mathcal D_{\mathrm{act}}+\mathcal M_{\mathrm{lim}},
+  \qquad
+  \mathcal M_{\mathrm{lim}}\ge0.
+  ```
+
+  The term $\mathcal D_{\mathrm{act}}$ is nonnegative only under the additional
+  hypothesis $Q_{\mathrm{act}}\le F_{\mathrm{AB}}$.
+
+- **U-R5 — Prefix Cylinder Pinning.** — *Imported proved.*  Every length-$n$
+  parity prefix determines a unique integer-start residue
+
+  ```math
+  x_0\equiv R(w)\pmod{2^n},
+  ```
+
+  and compatible nested prefixes therefore define nested dyadic residue
+  classes.
+
+Named finite certificates retained by the canonical results file:
+
+| Canonical name | Proof status |
+|---|---|
+| U-C2 — Finite Effective-Extremality Census | Computer-assisted exact on the declared $43$ exhaustively tested rows among the $349$ considered rows with $n\le32$ |
+| U-C3 — Five-Seed Loss-Avoidance Panel | Computer-assisted exact for the five declared starts, horizons, window policy, and four loss thresholds |
+| U-C5 — Active-Limiter Calibration | Computer-assisted exact on the four declared valid shared-domain records; establishes the observed negative active fraction in that panel |

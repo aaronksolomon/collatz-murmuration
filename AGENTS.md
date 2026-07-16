@@ -109,9 +109,50 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 - Use explicit path: `../tnh-scholar/.venv/bin/tnh-gen`
 - Prompt dir: `--prompt-dir working_data/tnh_gen_prompts`; active proof prompt: `--prompt collatz_algebra_review`
 - Every input packet must be self-contained; do not assume the agent can see repo files, prior chat, or local shorthand.
-- Every Collatz proof/review prompt must include the canonical problem-space primer (`working_data/tnh_gen_problem_space_primer_20260622.md`) unless explicitly updating it. The primer must cover: accelerated recurrence, rows, AB word/minimax frame, $m_A$, $h_A$, $G_A^-$, low-entry/zero-tail language, shadow coordinates $q_t,c_t,A_0$, lift-zero identity, hard-band/credit-width picture, AB Green/floor-loss mechanism, singleton residue/phase-separation crux, known false routes, L1/L5/D-route labels.
+- Every Collatz proof/review prompt must include the canonical problem-space primer (`working_data/tnh_gen_notes/tnh_gen_problem_space_primer_20260622.md`) unless explicitly updating it. The primer must cover: accelerated recurrence, rows, AB word/minimax frame, $m_A$, $h_A$, $G_A^-$, low-entry/zero-tail language, shadow coordinates $q_t,c_t,A_0$, lift-zero identity, hard-band/credit-width picture, AB Green/floor-loss mechanism, singleton residue/phase-separation crux, known false routes, L1/L5/D-route labels.
 - Defaults: `--reasoning medium`; `--max-tokens 128000` for GPT-5.5; use `--reasoning high/max` only for important proof rounds.
 - For long calls: `--output-file working_data/*.md` + separate `.stdout.log`/`.stderr.log`; put the full command in a reusable `working_data/run_tnh_gen_TOPIC_DATE.zsh` script; launch detached with `screen`.
+
+**Theory-agent / Codex coordination**
+
+- Treat the theory agent (typically an external GPT theory pass) as the source
+  of algebraic interpretation, theorem proposals, and possible program
+  reorientation.  Codex supplies repository context, verifies claim scope,
+  preserves provenance, runs neutral computation, and keeps the document stack
+  synchronized.  The user controls adoption of major research-direction
+  changes.
+- Repository proof scope is an evidence boundary, not a research boundary.
+  Existing theorems may only be invoked under their proved hypotheses, while
+  theory work may freely propose stronger statements or replacement
+  architectures with new proof debts made explicit.
+- Theory-agent handoff packets must be self-contained.  Include current symbols
+  and problem definition, exact proved imports with hypotheses, open claims,
+  known false routes, finite-data scope, and links or embedded summaries for
+  the relevant raw artifacts.  Do not assume the theory agent can inspect the
+  repository or reconstruct prior conversation.
+- Keep computation agnostic.  A probe answers a stated structural question and
+  reports exact definitions, domain, outputs, and counterexamples; its report
+  must not choose the next proof route or infer program architecture.  Codex
+  updates directions only from an explicit user/theory synthesis or when the
+  user asks Codex to evaluate strategy.
+- Do not append one research-ledger entry per run.  Preserve raw rows and one
+  factual multi-run summary under `working_data/`, then add one compact work
+  entry when the computation round is complete.
+- Record each substantial theory-agent push as its own sequential work-ledger
+  entry when it has historical or practical value.  Preserve the mathematical
+  content compactly, label proved/conditional/conjectural claims, and keep
+  research recommendations out of results files.  Do not put interpretive
+  questions into a factual compute entry.
+- After a theory return, check notation, hypotheses, dependencies, and overlap
+  with existing results before promotion.  Put established mathematics and
+  strong bounded computational results in the relevant results file; proof
+  derivations in proof files; current strategy in one directions file; live
+  closure debts in the appropriate debt/TODO register; and every new named
+  proved result in `docs/research/theory-result-index.md`.
+- For a major program reset, first preserve a compact dated snapshot of the
+  received synthesis and claim statuses.  Then update current directions,
+  debts, navigation, and TODOs without rewriting earlier append-only work
+  entries or archived strategy documents.
 
 **Git**
 
@@ -129,7 +170,12 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 
 - **Work files** are collaborative, append-only ledgers.  Begin with a seed
   context/intro section, then add sequentially numbered entries at EOF; do not
-  rewrite earlier entries to reconcile later work.
+  rewrite earlier entries to reconcile later work.  When a ledger becomes too
+  large or its seed no longer gives a compact current handoff, close it with a
+  final handoff entry and a status link to a successor such as `*-work-02.md`.
+  Start the successor with a compact seed importing the current results and
+  directions rather than restating the old ledger; restart entry numbering at
+  1 and keep the predecessor as non-active provenance.
 - **Results files** distill work ledgers into compact, polished, standalone
   statements with enough problem-space/layer/domain context to be read alone.
   Include clear derivations or proof steps and label every claim by status.

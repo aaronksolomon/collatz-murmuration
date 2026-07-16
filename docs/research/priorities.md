@@ -14,64 +14,53 @@ status register are:
 Stable formulas, implementations, and regression cases should be promoted to
 focused results, package modules, and tests.  Computation should answer a
 stated structural question and should not choose the research architecture.
+The IA directions' compute-scope gate governs every proposed run: use the
+smallest discriminating domain and give a rough tractability judgment. Codex
+checks concrete resource costs and may tailor or sample the implementation.
+Never substitute a composite hot-row frontier probe for missing algebraic
+interfaces.
 
-## P0 — IA Structural Amplification
+## P0 — IA Cycle-Facing Wall Ladder
 
-The principal target is a row-uniform admissibility-conditioned obstruction
-for nonzero legal primitive canonical bridges satisfying
+The imported cycle domain already has $u>1.375\times10^{11}$ and every cycle
+coordinate at least $2^{71}$. The zero bridge is excluded by F7. For nonzero
+legal primitive canonical bridges satisfying
 
 ```math
 \Delta_{\mathrm{AB}}^{\mathrm{root}}(L)
 \equiv M_{u,z}-D\pmod{2D}.
 ```
 
-Current order:
+the principal target is to violate the proved total-wall inequality R15 using
+both rooted and root-competition loss. Current order:
 
-1. State the strongest precise wall or nonattainment theorem that could close
-   the complete surviving Archimedean width.
-2. Determine which of legality, primitivity, residue compatibility, cyclic
-   closure, canonical rooting, or carry representation supplies genuine
-   amplification beyond the unrestricted wall.
-3. Prove singleton, one-interval, and two-token nonattainment in bands where
-   the support law makes those families exhaustive.
-4. Convert a successful finite mechanism into a theorem uniform for
-   $n\ge N_0$.
-5. Quantify the basin interface $X_{\mathrm{IA}}$ needed by that theorem.
+1. Derive the exact complete cyclic response of the singleton bridge $L=e_p$,
+   including $\Delta_{\mathrm{rot}}(e_p)$ for every eligible phase.
+2. Seek a uniform Layer-2-style sign, clearance, or equality-rigidity theorem
+   for this one-source family without assuming parent-anchor coverage.
+3. Test whether the same mechanism propagates to one interval and two laminar
+   tokens with a controlled interaction term.
+4. Route rows through R32 only after those family response theorems state their
+   exact support hypotheses.
+5. Generalize contact clearance from interval boundary sources if the
+   singleton/rank-two mechanism survives.
+6. Pursue the quarter scalar pipeline, R33, carry, and cylinder constraints in
+   parallel on the same singleton or bounded-rank families, seeking an exact
+   empty intersection with the response/clearance gate. Use ABC and RLL only
+   under proved imports.
+7. Keep the basin cutoff symbolic during theorem development and extract a
+   numerical onset or finite certificate only at final closure.
 
-The working scale hypotheses
-
-```math
-X_{\mathrm{IA}}\approx10^4,
-\qquad
-10^3\lesssim N_0\lesssim10^4
-```
-
-are research intuition, not results.  The available imported verification
-ceiling remains $X_{\mathrm{known}}=2^{71}$.
-
-## P0 — Theory Analysis Packet
-
-After the current algebra and neutral exact evidence are compacted, prepare a
-self-contained packet for external theory analysis.  It should include:
-
-- the Collatz/IA problem-space primer required by `AGENTS.md`;
-- exact canonical bridge and residue definitions;
-- proved R1–R13 statements and their hypotheses;
-- exact interval/two-token formulas and neutral computed panels;
-- the failure of the unrestricted wall to span the full width;
-- the current debt matrix, with conjectures labeled and without prescribing a
-  favored proof plan.
-
-The request should ask for independent obstruction principles, counterexamples
-to proposed universal claims, and the sharpest theorem statements supported by
-the supplied algebra.
+The primary basin interface is
+$X_{\mathrm{IA}}=X_{\mathrm{known}}=2^{71}$. Do not impose a smaller cutoff or
+a speculative theorem onset unless one arises naturally from the algebra.
 
 ## P1 — Uniform Onset And Finite Certificate
 
-Do not launch a certificate census until the uniform theorem defines the
-remainder.  Once it does:
+Do not launch a certificate census unless the uniform theorem begins above the
+imported Hercher domain. If it does:
 
-1. fix the exact onset $N_0$ and finite domain $n<N_0$;
+1. fix the exact onset and intervening domain above the imported bound;
 2. specify the obstruction predicate and completeness statement;
 3. implement a standalone checker with focused tests;
 4. run detached, streaming computation with durable partial outputs;
@@ -88,8 +77,10 @@ family into their scope.
 
 1. **Carry / closure gap:** seek impossible carry profiles forced by sparse
    canonical-loss families.
-2. **Low entry / selector:** use zero-tail and suffix singleton results only
-   after low-entry supply is proved.
+2. **Low entry / selector:** F8 supplies canonical-root zero-tail and
+   suffix-singleton structure asymptotically. The remaining interface is an
+   explicit onset if needed and a theorem connecting the pinned suffix to the
+   residual contact family.
 3. **ABC parent-anchor:** retain proved clearance and Green identities as an
    obstruction cell; the merged AB theorem remains conditional.
 4. **RLL:** use return, plateau, monodromy, or repayment results to rigidify a

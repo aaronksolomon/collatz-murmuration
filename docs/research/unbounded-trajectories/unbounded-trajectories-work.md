@@ -1,12 +1,20 @@
-# Unbounded Theory Ledger
+# Unbounded Trajectories — Work Ledger
 
 Date: 2026-07-07
 
-Purpose: maintain the current theorem-facing direction for the unbounded
-trajectory program, after the effective no-drop ceiling and AB effective-loss
-signals became visible.
+Status: closed 2026-07-15; active successor is
+[`unbounded-trajectories-work-02.md`](./unbounded-trajectories-work-02.md)
 
-## Current Thread
+Purpose: preserve the chronological derivations, probe designs, computational
+rounds, and interpretation changes of the unbounded-trajectory thread.
+
+Current directions:
+[`prefix-no-drop-ceiling-directions.md`](./prefix-no-drop-ceiling-directions.md).
+
+Current results:
+[`unbounded-trajectories-results.md`](./unbounded-trajectories-results.md).
+
+## Seed Context
 
 The useful object is not the raw endpoint ceiling
 
@@ -47,7 +55,7 @@ The first computational read is coherent:
 - the longer `(149,94)` trajectory window has relative loss
   `loss / AB = 0.87933365645814277` at Hamming distance `56`.
 
-## Proof Fork
+### Proof Fork
 
 The emerging proof structure is a loss/rigidity dichotomy.
 
@@ -76,7 +84,7 @@ This is the direct unbounded analogue of the cycle proof split:
 | integer pinning closes extremal case | nested AB pinning traps near-extremal infinite word |
 | cycle exclusion handles closure | cycle half excludes periodic/cycle-like terminal case |
 
-## Minimal Handoff Target
+### Minimal Handoff Target
 
 The best-case theorem is a finite forcing statement that converts the
 unbounded problem back into the cycle problem as quickly as possible.
@@ -129,7 +137,7 @@ from here."  It avoids proving a full global classification of unbounded
 trajectories: only the loss-avoiding survivor must be forced into cycle-like
 closure.
 
-### Fast-Falsification Plan For U-Handoff
+#### Fast-Falsification Plan For U-Handoff
 
 The next probes should try to break U-Handoff before strengthening it.
 
@@ -159,9 +167,9 @@ for every low-loss or near-AB effective window.  If many such windows can avoid
 both descent and residue/phase repetition, U-Handoff needs revision.  If they
 quickly pin or phase-lock, this becomes the main theorem target.
 
-## Lemma Stack
+### Initial Lemma Stack
 
-### U-L1 - Effective Prefix AB Extremality
+#### U-L1 - Effective Prefix AB Extremality
 
 Fix a subcritical row $(n,u)$ with $2^n>3^u$, and restrict to windows ending in
 `0`.  Among legal parity words in this row, the effective no-drop ceiling
@@ -181,7 +189,7 @@ $\operatorname{Loss}(n,u,d)>0$ for $d>0$.
 Status: data-supported for the current exhaustive small-row panel; needs
 larger exhaustive rows, beam search, and a proof-facing boundary convention.
 
-### U-L2 - Effective Window Existence
+#### U-L2 - Effective Window Existence
 
 Every least-start unbounded trajectory contains infinitely many subcritical
 effective windows ending in `0`.
@@ -191,7 +199,7 @@ cycle already supplies a global subcritical row.
 
 Status: open.
 
-### U-L3 - Loss/Rigidity Dichotomy
+#### U-L3 - Loss/Rigidity Dichotomy
 
 For the effective windows supplied by U-L2, either positive AB loss accumulates
 infinitely often, or the trajectory is AB-rigid over arbitrarily long scales.
@@ -201,7 +209,7 @@ must occur.
 
 Status: open; current probes support the loss branch quantitatively.
 
-### U-L4 - AB-Rigid Integer Pinning
+#### U-L4 - AB-Rigid Integer Pinning
 
 An AB-rigid infinite parity word cannot be the parity word of a least-start
 unbounded Collatz trajectory unless it becomes eventually periodic/cycle-like.
@@ -218,7 +226,7 @@ which is incompatible with a freely unbounded integer trajectory.
 
 Status: open; next arithmetic branch to instrument.
 
-### U-L5 - Cycle Half Exclusion
+#### U-L5 - Cycle Half Exclusion
 
 If the rigidity branch produces eventual periodicity or cycle-like closure, the
 cycle proof machinery should exclude the terminal case.
@@ -226,9 +234,9 @@ cycle proof machinery should exclude the terminal case.
 Status: depends on the final form of the cycle proof and on U-L4's closure
 output.
 
-## Probe Queue
+### Initial Probe Queue
 
-### Probe A - Avoidance Probe
+#### Probe A - Avoidance Probe
 
 For many seeds, scan all effective windows and ask how long the trajectory can
 avoid AB-relative loss above thresholds such as
@@ -248,7 +256,7 @@ Five starts above $10^{15}$ all crossed the $0.05$, $0.10$, $0.25$, and
 $0.50$ loss thresholds.  Four crossed every threshold by accelerated stop
 `32`; the remaining seed crossed every threshold at stop `211`.
 
-### Probe B - Near-AB Rigidity Probe
+#### Probe B - Near-AB Rigidity Probe
 
 Filter effective windows with small Hamming distance from AB:
 
@@ -262,7 +270,7 @@ nested residues or rapidly become mutually incompatible.
 
 Purpose: test the arithmetic rigidity branch.
 
-### Probe C - Cumulative Loss Probe
+#### Probe C - Cumulative Loss Probe
 
 Choose a canonical sequence of effective windows, for example:
 
@@ -281,7 +289,7 @@ Compute cumulative log loss:
 
 Purpose: test whether the loss branch compounds toward a descent theorem.
 
-### Probe D - AB Extremality Verification
+#### Probe D - AB Extremality Verification
 
 For each row $(n,u)$, compare
 
@@ -295,9 +303,9 @@ Use exhaustive search for small rows and beam search for larger rows.
 
 Purpose: support U-L1 and identify any endpoint/boundary correction term.
 
-## Compute And Target Sharpening
+### Initial Compute And Target Sharpening
 
-### Central Normalized Observable
+#### Central Normalized Observable
 
 The next analytics layer should center on
 
@@ -324,7 +332,7 @@ Current examples:
 | `(27,17)` repeated window | `0.61072232786494263` | about `0.493` |
 | `(149,94)` long window | `0.12066634354185729` | about `2.114` |
 
-### Avoidance Survival Curves
+#### Avoidance Survival Curves
 
 For each trajectory seed, scan effective windows and record the first crossing
 of thresholds such as
@@ -341,7 +349,7 @@ Aggregate by seed scale, step horizon, row size, and density.  This gives an
 empirical version of "loss is unavoidable" and should become the main evidence
 surface for U-L2/U-L3.
 
-### Row-Normalized Loss Atlas
+#### Row-Normalized Loss Atlas
 
 For each encountered row $(n,u)$, track:
 
@@ -357,7 +365,7 @@ For each encountered row $(n,u)$, track:
 This separates AB-exact windows, near-AB lossy windows, and far-from-AB lossy
 windows.
 
-### Structured Distance Beyond Hamming
+#### Structured Distance Beyond Hamming
 
 Hamming distance is only a first coordinate.  The unbounded loss atlas should
 add AB-local features already natural in the cycle/IAP work:
@@ -373,7 +381,7 @@ add AB-local features already natural in the cycle/IAP work:
 The key analytics question is whether $R_{\mathrm{eff}}$ is predicted by
 structured AB displacement better than by raw Hamming distance.
 
-### Limiting-Prefix Diagnostics
+#### Limiting-Prefix Diagnostics
 
 The prefix that realizes $F_{\mathrm{eff}}$ is the damage witness.  Record:
 
@@ -386,7 +394,7 @@ If most lossy windows have early limiters, the theorem shape is local-prefix
 damage.  If full-window limiters dominate, the theorem shape is closer to
 row-scale AB extremality.
 
-### Trajectory Versus Null Models
+#### Trajectory Versus Null Models
 
 For each trajectory row, compare the observed window against:
 
@@ -399,7 +407,7 @@ For each trajectory row, compare the observed window against:
 This distinguishes random loss, AB-near loss, and possible integer-supplied
 subcone behavior.
 
-### Residue Pinning Table
+#### Residue Pinning Table
 
 For near-AB windows, record parity-cylinder residues:
 
@@ -410,7 +418,7 @@ x_{\mathrm{start}}\equiv r_w\pmod{2^n},
 plus nearest-AB residue, agreement bits, and nesting compatibility with earlier
 or later near-AB windows.  This directly instruments the rigidity branch.
 
-### Next Tool Target
+#### Next Tool Target
 
 Build `tools/probe_prefix_ab_loss_atlas.py`.
 
@@ -426,7 +434,7 @@ Expected outputs:
 This would move the unbounded program from interesting examples to an empirical
 theorem map.
 
-## Working Read
+### Initial Working Read
 
 The right near-term theorem target is not "one fatal descent window."  It is:
 
@@ -444,9 +452,7 @@ The current probes make the loss coordinate meaningful.  The next decisive
 evidence is whether avoiding such loss causes parity windows to collapse
 toward AB/gap-word rigidity.
 
-## Probe Log
-
-### AB Extremality Falsifier - 2026-07-07
+## Entry 1 — AB Extremality Falsifier - 2026-07-07
 
 `tools/probe_prefix_ab_extremality_falsifier.py` ran through rows up to
 `n <= 32` with a `1,000,000` ending-zero combination cap.
@@ -461,7 +467,7 @@ not yet structural, because many dense larger rows were skipped by the cap, but
 it makes the next U-L1 task a structure/normal-form search rather than a simple
 counterexample hunt.
 
-### AB Loss Avoidance Fast-Fail - 2026-07-07
+## Entry 2 — AB Loss Avoidance Fast-Fail - 2026-07-07
 
 `tools/probe_prefix_ab_loss_avoidance.py` tested the next adversarial question:
 can large-start trajectories avoid mild effective AB loss for long?
@@ -496,14 +502,14 @@ distance `0` but substantial loss means endpoint/phase selection matters even
 inside the AB rotation class.  So the next analytics layer should distinguish
 true non-AB displacement from AB phase loss.
 
-## Ledger Discipline Note - 2026-07-07
+## Entry 3 — Ledger Discipline Note - 2026-07-07
 
 Historical-preservation mode from this point forward: append new research
 state at EOF rather than rewriting earlier ledger entries.  Earlier edits in
 this file were organized by topic; future updates should preserve chronology
 unless the user explicitly asks for consolidation.
 
-## Handoff Falsifier Smoke - 2026-07-07
+## Entry 4 — Handoff Falsifier Smoke - 2026-07-07
 
 Built `tools/probe_prefix_ab_handoff_falsifier.py` to test the minimal
 handoff theorem adversarially.  The probe selects effective windows that are
@@ -564,7 +570,7 @@ no actual state repeats occur.  Next probe choices:
 - compare repeated-key residue agreement against a trajectory-shuffled or
   same-row random baseline.
 
-## AB Envelope Framing - 2026-07-07
+## Entry 5 — AB Envelope Framing - 2026-07-07
 
 Important correction to the handoff interpretation: AB should not be treated
 as an expected integer trajectory shape.  In the cycle program, real integer
@@ -637,7 +643,7 @@ This is closer to the original cycle mechanism: AB supplies the extremal
 compressed envelope; integer trajectories fail by being unable to live on that
 envelope indefinitely.
 
-## Active-Limiter Compression Defect - 2026-07-07
+## Entry 6 — Active-Limiter Compression Defect - 2026-07-07
 
 GPT-5.5 theory note sharpened the algebraic object.  The right comparison is
 not Hamming distance, raw AB closeness, or raw residue agreement.  It is the
@@ -846,7 +852,7 @@ Revised dichotomy:
 - or phase handoff becomes coherent, forcing nested AB-envelope rigidity and
   integer-shadow pinning.
 
-### Next Probe Target: Active-Limiter Compression Defect
+### Follow-On Target: Active-Limiter Compression Defect
 
 Build a diagnostic that, for each selected effective window $w$:
 
@@ -886,7 +892,7 @@ Interpretation:
 - If phase cocycles cohere, that is the route to AB-envelope rigidity and
   eventual cycle handoff.
 
-## Active-Limiter Probe Suite Note - 2026-07-07
+## Entry 7 — Active-Limiter Probe Suite Note - 2026-07-07
 
 Built `tools/probe_prefix_ab_active_limiter_defect.py` as the first streaming
 probe in the active-limiter suite.  It computes, for selected trajectory
@@ -926,3 +932,42 @@ Planning consequence for the probe suite:
    migration is driven by incoherent best-envelope phases;
 5. add same-row random or shuffled baselines to see whether the observed
    migration dominance is trajectory-specific.
+
+## Entry 8 — IA Reorientation And Document Handoff - 2026-07-15
+
+The current IA program is an obstruction-first cycle program, not a completed
+cycle-exclusion theorem and not a direct proof layer for unbounded trajectories.
+The reusable interfaces here are limited to exact affine word arithmetic,
+parity-cylinder residues, comparison-envelope ideas, and Green-response
+methods.  Canonical AB-rooted loss, cycle rotation invariance, and sparse legal
+bridge nonattainment remain cycle-specific unless a new theorem imports a
+finite excursion window into their scope.
+
+The terminal handoff target U-L5 is therefore corrected as follows: if the
+unbounded rigidity branch produces exact state/phase recurrence, it produces a
+cycle candidate.  Discharge of that candidate depends on whatever cycle-
+exclusion theorem is established at that time; current IA work does not yet
+provide universal closure.
+
+Document roles from this entry forward:
+
+- `unbounded-trajectories-results.md` governs exact identities, bounded
+  computations, falsified claims, and claim status;
+- `prefix-no-drop-ceiling-directions.md` governs current priorities and
+  interfaces;
+- this file remains the append-only chronological work ledger;
+- factual probe outputs remain under `working_data/unbounded_trajectories/`.
+
+The results extraction also corrects the active-limiter sign language.  The
+accounting identity is exact on the shared prefix domain, and limiter migration
+is nonnegative, but the active compression term can be negative without an
+additional inequality.  The July calibration exhibits that behavior.
+
+## Entry 9 — Ledger Closure And Successor Handoff - 2026-07-15
+
+This first ledger volume is complete.  It preserves the initial program seed,
+the July 7 probe rounds, the AB-envelope correction, the active-limiter
+accounting work, and the IA reorientation.  New work continues in
+[`unbounded-trajectories-work-02.md`](./unbounded-trajectories-work-02.md),
+whose compact seed imports the current results and directions without repeating
+this history.

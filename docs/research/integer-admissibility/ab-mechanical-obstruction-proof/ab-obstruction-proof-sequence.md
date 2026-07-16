@@ -432,11 +432,11 @@ transported source-mass, and drift-spike.
 | [abc-layer1-proof-sequence.md](./abc-layer1-proof-sequence.md) | Layer 1 proof sequence |
 | [abc-layer2-formal-proof.md](./abc-layer2-formal-proof.md) | Layer 2 formal proof (IAP-L2-FP) |
 | [abc-layer2-proof-sequence.md](./abc-layer2-proof-sequence.md) | Layer 2 proof sequence |
-| [abc-layer2-debt-ledger-01.md](./abc-layer2-debt-ledger-01.md) | L2 debt register 01 |
-| [abc-layer2-debt-ledger-02.md](./abc-layer2-debt-ledger-02.md) | L2 debt register 02 |
-| [abc-layer2-debt2-contact-branch-proof.md](./abc-layer2-debt2-contact-branch-proof.md) | D2 contact-branch proof (proved) |
-| [floor-phase-work/](./floor-phase-work/) | Floor-phase selector, Lemma F |
-| [d1-d3-work/](./d1-d3-work/) | D1/D3 branch proofs |
-| [lemma5-work/](./lemma5-work/) | Lemma 5 working notes |
+| [abc-layer2-debt-ledger-01.md](../abc/layer2/abc-layer2-debt-ledger-01.md) | L2 debt register 01 |
+| [abc-layer2-debt-ledger-02.md](../abc/layer2/abc-layer2-debt-ledger-02.md) | L2 debt register 02 |
+| [abc-layer2-debt2-contact-branch-proof.md](../abc/layer2/abc-layer2-debt2-contact-branch-proof.md) | D2 contact-branch proof (proved) |
+| [floor-phase-work/](../abc/layer2/floor-phase-work/) | Floor-phase selector, Lemma F |
+| [d1-d3-work/](../abc/layer2/d1-d3-work/) | D1/D3 branch proofs |
+| [lemma5-work/](../selector-phase/lemma5-work/) | Lemma 5 working notes |
 
 Bridge problem: [`../ia-current-debt-matrix.md`](../ia-current-debt-matrix.md).

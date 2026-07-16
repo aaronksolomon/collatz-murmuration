@@ -8,6 +8,7 @@ from collatz.christoffel import (
     mechanical_ab_numerator_mod,
     mechanical_interval_weight_sum,
     minimum_eligible_singleton,
+    ordered_christoffel_grammar_trace,
     repeat_summary,
 )
 from collatz.cycles import cyclic_numerator
@@ -123,3 +124,29 @@ def test_compressed_singleton_minimum_matches_explicit_weights() -> None:
             assert observed.phase == expected_phase
             assert observed.weight == expected_weight
             assert observed.loss == expected_weight // 2
+
+
+def test_ordered_grammar_trace_matches_exact_cross_determinants() -> None:
+    for odd_steps, zero_steps in ((5, 2), (8, 5), (15, 9), (21, 13)):
+        left = AffineWordSummary(1, 1, 1)
+        right = AffineWordSummary(2, 1, 1)
+        trace = ordered_christoffel_grammar_trace(odd_steps, zero_steps)
+        for step in trace:
+            if step.move == "right_update":
+                right = concatenate_summaries(left, right)
+            else:
+                left = concatenate_summaries(left, right)
+            d_left = 2**left.length - 3**left.odd_steps
+            d_right = 2**right.length - 3**right.odd_steps
+            omega = d_right * left.numerator - d_left * right.numerator
+            assert omega == 2**step.omega_v2 * 3**step.omega_v3
+            assert step.omega_v2 == step.right_length - 1
+            assert step.omega_v3 == step.left_ones - 1
+            assert (left.length, left.odd_steps) == (
+                step.left_length,
+                step.left_ones,
+            )
+            assert (right.length, right.odd_steps) == (
+                step.right_length,
+                step.right_ones,
+            )

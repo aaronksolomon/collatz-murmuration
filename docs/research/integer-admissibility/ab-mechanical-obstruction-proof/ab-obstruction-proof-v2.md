@@ -449,16 +449,16 @@ Assume A(n,u) is a cycle parity word
 
 | Layer | Formal proof | Proof sequence | Results |
 |---|---|---|---|
-| 0 | [abc-layer0-formal-proof-v2.md](./abc-layer0-formal-proof-v2.md) | [abc-layer0-proof-sequence.md](./abc-layer0-proof-sequence.md) | [abc-layer0-results.md](./abc-layer0-results.md) |
-| 1 | [abc-layer1-formal-proof-v2.md](./abc-layer1-formal-proof-v2.md) | [abc-layer1-proof-sequence.md](./abc-layer1-proof-sequence.md) | [abc-layer1-results.md](./abc-layer1-results.md) |
-| 2 | [abc-layer2-formal-proof.md](./abc-layer2-formal-proof.md) | [abc-layer2-proof-sequence.md](./abc-layer2-proof-sequence.md) | [abc-layer2-results.md](./abc-layer2-results.md) |
+| 0 | [abc-layer0-formal-proof-v2.md](./abc-layer0-formal-proof-v2.md) | [abc-layer0-proof-sequence.md](./abc-layer0-proof-sequence.md) | [abc-layer0-results.md](../abc/layer0/abc-layer0-results.md) |
+| 1 | [abc-layer1-formal-proof-v2.md](./abc-layer1-formal-proof-v2.md) | [abc-layer1-proof-sequence.md](./abc-layer1-proof-sequence.md) | [abc-layer1-results.md](../abc/layer1/abc-layer1-results.md) |
+| 2 | [abc-layer2-formal-proof.md](./abc-layer2-formal-proof.md) | [abc-layer2-proof-sequence.md](./abc-layer2-proof-sequence.md) | [abc-layer2-results.md](../abc/layer2/abc-layer2-results.md) |
 
 Supporting ledgers:
-[abc-layer2-debt-ledger-01.md](./abc-layer2-debt-ledger-01.md),
-[abc-layer2-debt-ledger-02.md](./abc-layer2-debt-ledger-02.md),
-[abc-layer2-debt2-contact-branch-proof.md](./abc-layer2-debt2-contact-branch-proof.md).
+[abc-layer2-debt-ledger-01.md](../abc/layer2/abc-layer2-debt-ledger-01.md),
+[abc-layer2-debt-ledger-02.md](../abc/layer2/abc-layer2-debt-ledger-02.md),
+[abc-layer2-debt2-contact-branch-proof.md](../abc/layer2/abc-layer2-debt2-contact-branch-proof.md).
 
 Working subfolders:
-[floor-phase-work/](./floor-phase-work/),
-[d1-d3-work/](./d1-d3-work/),
-[lemma5-work/](./lemma5-work/).
+[floor-phase-work/](../abc/layer2/floor-phase-work/),
+[d1-d3-work/](../abc/layer2/d1-d3-work/),
+[lemma5-work/](../selector-phase/lemma5-work/).

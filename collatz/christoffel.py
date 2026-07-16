@@ -35,6 +35,25 @@ class SingletonMinimum:
 
 
 @dataclass(frozen=True)
+class OrderedGrammarStep:
+    """One unit move in the ordered Christoffel standard-pair grammar."""
+
+    depth: int
+    move: str
+    batch_index: int
+    within_batch: int
+    batch_size: int
+    left_length: int
+    left_ones: int
+    right_length: int
+    right_ones: int
+    omega_v2: int
+    omega_v3: int
+    left_coefficient: int
+    right_coefficient: int
+
+
+@dataclass(frozen=True)
 class _WeightSummary:
     """Min-plus summary for mechanical weight ratios over an increment word."""
 
@@ -358,6 +377,82 @@ def lower_mechanical_parity_summary(
     return result
 
 
+def ordered_christoffel_grammar_trace(
+    odd_steps: int,
+    zero_steps: int,
+    *,
+    max_unit_steps: int = 100_000,
+) -> tuple[OrderedGrammarStep, ...]:
+    """Return the compact ordered standard-pair trace for a mechanical row.
+
+    The base pair is the parity-block pair ``(1, 10)``, whose ordered cross
+    determinant is ``2``. A ``left_update`` replaces ``U`` by ``UV`` and adds
+    ``u(V)`` to ``v_3(Omega)``. A ``right_update`` replaces ``V`` by ``UV``
+    and adds ``n(U)`` to ``v_2(Omega)``.
+
+    The trace describes the primitive Christoffel grammar. A nonprimitive row
+    has the same primitive trace followed by word repetition.
+    """
+    if odd_steps <= 0:
+        raise ValueError("odd_steps must be positive")
+    if not 0 < zero_steps < odd_steps:
+        raise ValueError("zero_steps must satisfy 0 < zero_steps < odd_steps")
+    if max_unit_steps <= 0:
+        raise ValueError("max_unit_steps must be positive")
+
+    repetitions = gcd(odd_steps, zero_steps)
+    left_coefficient = (odd_steps - zero_steps) // repetitions
+    right_coefficient = zero_steps // repetitions
+    left_length, left_ones = 1, 1
+    right_length, right_ones = 2, 1
+    omega_v2, omega_v3 = 1, 0
+    depth = 0
+    batch_index = 0
+    result: list[OrderedGrammarStep] = []
+
+    while left_coefficient != right_coefficient:
+        batch_index += 1
+        if left_coefficient > right_coefficient:
+            batch_size = (left_coefficient - 1) // right_coefficient
+            move = "right_update"
+        else:
+            batch_size = (right_coefficient - 1) // left_coefficient
+            move = "left_update"
+        if depth + batch_size > max_unit_steps:
+            raise ValueError("ordered grammar trace exceeds max_unit_steps")
+
+        for within_batch in range(1, batch_size + 1):
+            depth += 1
+            if move == "right_update":
+                right_length += left_length
+                right_ones += left_ones
+                left_coefficient -= right_coefficient
+                omega_v2 += left_length
+            else:
+                left_length += right_length
+                left_ones += right_ones
+                right_coefficient -= left_coefficient
+                omega_v3 += right_ones
+            result.append(
+                OrderedGrammarStep(
+                    depth=depth,
+                    move=move,
+                    batch_index=batch_index,
+                    within_batch=within_batch,
+                    batch_size=batch_size,
+                    left_length=left_length,
+                    left_ones=left_ones,
+                    right_length=right_length,
+                    right_ones=right_ones,
+                    omega_v2=omega_v2,
+                    omega_v3=omega_v3,
+                    left_coefficient=left_coefficient,
+                    right_coefficient=right_coefficient,
+                )
+            )
+    return tuple(result)
+
+
 def mechanical_ab_numerator(odd_steps: int, zero_steps: int) -> int:
     """Return the exact lower-mechanical AB translation numerator."""
     return lower_mechanical_parity_summary(odd_steps, zero_steps).numerator
@@ -370,6 +465,38 @@ def mechanical_ab_numerator_mod(odd_steps: int, zero_steps: int, modulus: int) -
         zero_steps,
         modulus=modulus,
     ).numerator
+
+
+def mechanical_interval_summary(
+    odd_steps: int,
+    zero_steps: int,
+    start: int,
+    stop: int,
+    *,
+    modulus: int | None = None,
+) -> AffineWordSummary:
+    """Return a compressed affine summary for mechanical odd blocks.
+
+    ``start`` and ``stop`` are odd-phase indices. The returned parity word is
+    the concatenation of the mechanical blocks with phases in
+    ``range(start, stop)``.
+    """
+    if odd_steps <= 0:
+        raise ValueError("odd_steps must be positive")
+    if not 0 < zero_steps <= odd_steps:
+        raise ValueError("zero_steps must satisfy 0 < zero_steps <= odd_steps")
+    if modulus is not None and modulus <= 0:
+        raise ValueError("modulus must be positive")
+    if not 0 <= start <= stop <= odd_steps:
+        raise ValueError("interval must satisfy 0 <= start <= stop <= odd_steps")
+    if start == stop:
+        return _EMPTY
+    program = _lower_mechanical_increment_program(
+        odd_steps,
+        zero_steps,
+        modulus=modulus,
+    )
+    return _increment_program_slice(program, start, stop, modulus=modulus)
 
 
 def mechanical_interval_weight_sum(

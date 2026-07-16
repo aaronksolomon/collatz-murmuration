@@ -14,33 +14,35 @@ authoritative for theorem statements.
 
 | ID | Required statement | Current status | Governing source / next evidence |
 |---|---|---|---|
-| IA-G1 | A hypothetical nontrivial cycle lies in the positive-$D$, near-critical row domain. | **Imported proved**, under the hypotheses of the cycle-bound and verification results. | Cycle-bound results and Layer 0 formal proof. |
+| IA-G1 | A hypothetical least-period nontrivial cycle has a primitive word, $D>0$, $u>1.375\times10^{11}$, every coordinate at least $2^{71}$, a near-critical row, and satisfies the torus closure identity. | **Imported/proved package.** The odd-count bound is conditional on Barina's verification through $2^{71}$. | Hercher, Barina, Layer 0, F6, and the torus closure theorem. |
 | IA-G2 | One canonical maximum-walk AB-floor root retains the complete integer-admissibility test. | **Proved.** Divisibility at one root propagates to all rotations. | Constrained-$\rho$ F1–F4 and R4. |
 | IA-G3 | Canonical rooted candidates admit an exact legal bridge and weighted-loss representation. | **Proved.** | Constrained-$\rho$ R1, R6, and R8. |
-| IA-G4 | Every nonzero primitive residue-compatible legal bridge suffers enough loss, or belongs to an explicitly obstructed family. | **Open; principal structural debt.** The unrestricted wall is insufficient across the full Archimedean width. | Structural-amplification theorem target. |
-| IA-G5 | The obstruction in IA-G4 holds uniformly for every row $n\ge N_0$. | **Open.** The onset $N_0$ is not established; $10^3$–$10^4$ is a working scale hypothesis only. | Uniform large-row theorem. |
-| IA-G6 | The theorem forces entry below a sufficient starting-value cutoff $X_{\mathrm{IA}}$. | **Open interface.** Working hypothesis: $X_{\mathrm{IA}}\approx10^4$. | Algebraic width comparison; Barina supplies the available $X_{\mathrm{known}}=2^{71}$. |
-| IA-G7 | Every row below $N_0$ satisfies the same obstruction conclusion. | **Pending theorem specification.** | Finite base-case certificate with a standalone checker. |
+| IA-G4a | The zero bridge cannot encode a least-period nontrivial positive integer cycle. | **Proved.** Knight excludes the coprime upper-Christoffel word; the non-coprime word is imprimitive. | Constrained-$\rho$ F7. |
+| IA-G4b | The full AB minimum-coordinate loss splits into canonical rooted loss plus root-competition loss and obeys the cycle-facing basin inequality. | **Proved exact identity and necessary inequality.** | Constrained-$\rho$ R14–R15. |
+| IA-G4c | Every nonzero legal bridge has exact first-defect valuation, arithmetic-band pinning, and first-loss-cylinder pinning; an early-return contact cut has an exact pinned prefix-completion residual and support reduction. | **Proved.** The modulus does not by itself force a large least representative. | Constrained-$\rho$ R16–R19. |
+| IA-G4d | The complete rotated profile of a legal singleton bridge admits a uniform one-source Green/adjacent-root response formula whose repointed sign or equality class can be controlled. | **Open; now the primary AB research gate.** R14 supplies only the exact split, not the response formula or excluding sign. | Derive $\Delta_{\mathrm{rot}}(e_p)$ exactly for every eligible $(n,u,p)$; compare the resulting clearance functional with proved Layer 2 identities without importing their channel coverage. |
+| IA-G4e | The singleton response mechanism propagates to one interval and two laminar tokens with positivity or a controlled interaction penalty. | **Open and diagnostic.** Failure may reveal genuinely rank-specific obstruction rather than a global AB theorem. | Derive exact single-excursion response first, then audit superposition and near-zero cancellation classes. |
+| IA-G4f | On the same singleton or proved bounded-rank family, the generalized clearance gate and quarter/modular integer-supply set have empty intersection. | **Open two-front interface.** R16–R33 and Layer 2 provide exact ingredients, but no identity yet maps their governing residuals in arbitrary bridge scope. | Seek a common scalar formula connecting clearance to $K_B$, $\Xi(U,V)$, or the pinned loss progression; do not count equivalent residue coordinates as independent filters. |
+| IA-G5 | The combined obstruction holds on the imported cycle-facing domain $u>1.375\times10^{11}$. | **Open.** No smaller speculative onset is required. Introduce a separate onset only if the algebra naturally demands one. | Uniform theorem, preferably along continued-fraction or determinant rays. |
+| IA-G6 | The total loss forces some cycle coordinate below a uniform finite cutoff $X$. | **Open symbolic interface.** The available final instantiation is $X=X_{\mathrm{known}}=2^{71}$, but the response theorem should not depend on that numerical value. | Total rooted-plus-rotation response followed by a finite closure certificate. |
+| IA-G7 | Discharge any domain below the onset of the eventual uniform theorem. | **Conditionally closed by imported results** whenever the theorem begins at or below $u=1.375\times10^{11}$. | A new finite certificate is needed only for an onset above the Hercher odd-count threshold. |
 
-The intended closure is
+The intended closure is now
 
 ```math
 \begin{aligned}
-n\ge N_0
+u>1.375\times10^{11}
 &\Longrightarrow
-\text{uniform algebraic obstruction or entry below }X_{\mathrm{IA}},
+\text{uniform algebraic obstruction or some coordinate below }2^{71},
 \\
-n<N_0
+u\le1.375\times10^{11}
 &\Longrightarrow
-\text{finite certified discharge},
-\\
-X_{\mathrm{known}}\ge X_{\mathrm{IA}}
-&\Longrightarrow
-\text{the imported verified basin completes the interface}.
+\text{imported cycle exclusion}.
 \end{aligned}
 ```
 
-No genuine Layer 0 survivor row is required by this architecture.
+If a theorem requires a larger onset, only the intervening finite domain needs
+a new certificate. No genuine Layer 0 survivor row is a default compute target.
 
 ## 2. Sparse Canonical-Loss Debts
 
@@ -49,9 +51,9 @@ No genuine Layer 0 survivor row is required by this architecture.
 | IA-S1 | Universal nonzero-bridge and support walls. | **Proved** (R7, R10). | Bounds the family complexity at each arithmetic band. |
 | IA-S2 | Exact one-interval and two-token syndromes. | **Proved** (R11); compressed exact/modular evaluator implemented. | First sparse residue families. |
 | IA-S3 | Singleton primitivity and canonical rerooting. | **Proved** (R12–R13). | Removes two formal rank-one filters. |
-| IA-S4 | The least positive canonical bridge is always singleton. | **Open, optional.** | Pursue only if a family-exhaustion theorem needs it. |
-| IA-S5 | Singleton, one-interval, or two-token syndromes cannot attain the required residue in bands where support bounds make them exhaustive. | **Open.** | Immediate familywise nonattainment target. |
-| IA-S6 | Primitive, residue, cyclic-closure, or carry constraints amplify the unrestricted wall to the complete surviving width. | **Open; central mechanism question.** | Candidate route to IA-G4. |
+| IA-S4 | The least positive canonical bridge is always singleton. | **Open, permanently optional under the present route.** | R32 supplies exact row-level singleton/rank-two exhaustiveness when needed. |
+| IA-S5 | R16–R17 extract the universal power of two; singleton, interval, and rank-two syndromes constrain the remaining odd cofactor and pinned band representative. | **Universal valuation proved; odd-part and representative analysis open.** | Continued-fraction/determinant-ray recurrence and small-representative exceptions. |
+| IA-S6 | Prefix pinning, suffix pinning, rooted loss, root competition, and residual carry/contact constraints combine to span the surviving width. | **Open; central mechanism question.** | Route from IA-G4d–e to the total wall. |
 
 ## 3. AB Parent-Anchor Channel Reconciliation
 
@@ -72,8 +74,10 @@ Consequently:
 
 - AB Layer 0 and Layer 1 results may be cited under their proved hypotheses.
 - Individual proved Layer 2 identities and sub-branches may be cited directly.
-- The AB mechanical necklace is **not** currently excluded by an unconditional
-  repository theorem.
+- The AB mechanical necklace, equivalently the zero bridge, **is excluded**
+  for least-period nontrivial cycles by F7 using Knight plus primitivity.
+- The canonical ABC parent-anchor proof remains conditional and must not be
+  cited as the proof of that exclusion.
 - The AB parent-anchor channel is a reusable obstruction module, not the IA
   program architecture.
 
@@ -81,24 +85,28 @@ Consequently:
 
 | Module | Proved input | Missing interface or closure | Program role |
 |---|---|---|---|
-| ABC parent-anchor | Exact parent, clearance, Green-response, and several contact/transport identities. | Canonical debts above; no arbitrary-word coverage. | Reusable cell if a constrained family enters its proved scope. |
+| ABC parent-anchor | Exact parent, clearance, Green-response, and several contact/transport identities. | Canonical debts above; no arbitrary-word coverage and no theorem yet maps the R31 cap factor into these coordinates. | Candidate structured sign module only after an explicit interface places a constrained family in its proved scope. |
 | Carry / closure gap | Exact parity-cylinder residues, bounded carry sources, and periodic closure-gap recurrence. | A theorem forcing sparse canonical-loss families into an impossible carry profile. | Arithmetic coordinate for IA-G4, not an independent lattice obstruction. |
-| Low-entry / selector | Zero-tail equivalence and singleton suffix pinning under low entry. | Supply of a usable low-entry root for the original candidate family. | Conditional closure tool. |
+| Low-entry / selector | F8 gives asymptotic low entry at the canonical bridge root for every fixed linear cap; R20–R25 turn cap validity into a ternary zero block and exact no-lift cylinder match; R26 expresses downstream prefix completion by $\Xi(U,V)$. | Close the suffix gap first; then extract the Baker onset for the cap fraction used. | Established aligned interface with exact suffix and prefix mechanisms. |
 | RLL | Exact local transfer, monodromy, plateau, and selected repayment results. | An import theorem placing an unresolved original word into a proved RLL family. | Optional rigidity/comparison module; full RLL is unnecessary. |
-| Finite computation | Exact canonical censuses, width panels, compressed Christoffel and interval evaluators. | A theorem-defined finite domain and obstruction predicate. | Base-case certificate and neutral evidence generation. |
+| Finite computation | Exact canonical censuses, width panels, compressed Christoffel and interval evaluators. | The $n\le256$ R32/quarter/R33 round is complete: all rows are below the basin ceiling and no standard-pair node had $b=0$. A hot-row-scale computation still lacks a scalable exact predicate. | Neutral evidence only; no survivor-scale search before the quarter interface or a compressed hot-row evaluator is proved. |
 
 ## 5. Current Proposed Work Order
 
-1. Formulate IA-G4 as an explicit admissibility-conditioned wall or
-   nonattainment theorem.
-2. Determine the minimum structural state needed to test IA-S5 without an
-   undirected word census.
-3. Derive a row-uniform mechanism and an explicit onset $N_0$.
-4. Quantify the required $X_{\mathrm{IA}}$ and verify
-   $X_{\mathrm{known}}\ge X_{\mathrm{IA}}$.
-5. Only then specify and run the finite certificate for $n<N_0$.
-6. Audit and integrate Lemma N/P into the canonical AB proof only if that
-   module remains useful to the global obstruction.
+1. Derive the exact complete cyclic response and root-competition loss of every
+   legal singleton bridge.
+2. Seek a uniform repointed sign, empty-clearance, or equality-rigidity theorem
+   for that one-source family.
+3. Test whether the mechanism propagates to one interval and two laminar
+   tokens; record rank-specific cancellations rather than assuming positivity.
+4. Use R32 to route rows into families covered by those response theorems.
+5. Generalize contact clearance only after a stable boundary-source mechanism
+   is proved.
+6. Pursue quarter, R33, carry, and cylinder constraints in parallel on the same
+   declared families, aiming for an exact empty intersection with the
+   response/clearance gate; use ABC or RLL only under proved imports.
+7. State the basin cutoff symbolically in the obstruction and instantiate a
+   numerical certificate only at final closure.
 
 Theory status changes belong here, in the governing results/proof file, and in
 the theory-result index.  Computation summaries must report outcomes without

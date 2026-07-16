@@ -10,13 +10,15 @@ guide documentation and extraction work.
 The current program is obstruction-first rather than ABC-first.  A potential
 integer-cycle necklace is represented by one canonical maximum-walk AB-floor
 bridge with an exact weighted loss and one required residue modulo $2D$.  The
-main target is structural amplification: prove that a legal primitive bridge
-attaining that residue is impossible or loses the complete surviving width.
+zero bridge is excluded by Knight plus primitivity. The main target is now to
+combine universal first-defect pinning, F8 prefix/suffix pinning, canonical
+rooted loss, root-competition loss, and residual contact/carry structure
+against every nonzero legal primitive bridge attaining the required residue.
 
-The intended closure is a uniform theorem for $n\ge N_0$, a finite
-certificate below $N_0$, and entry below the sufficient basin interface
-$X_{\mathrm{IA}}$, supported by the available
-$X_{\mathrm{known}}=2^{71}$ verification ceiling.
+The intended closure is a uniform theorem on the imported cycle domain
+$u>1.375\times10^{11}$ forcing some coordinate below
+$X_{\mathrm{IA}}=X_{\mathrm{known}}=2^{71}$. A new finite certificate is needed
+only if the theorem naturally begins above that imported threshold.
 
 **Current directions and debt register:**
 
@@ -45,7 +47,7 @@ and smaller chain results retain at least their name, proof status, and source.
 
 ---
 
-## Unbounded Trajectory Prefix-Ceiling Program
+## Unbounded Trajectory Prefix-Ceiling Thread
 
 Core question: can cycle-bounding and integer-admissibility mechanisms be
 converted from cyclic equality into one-sided finite-window inequalities strong
@@ -53,13 +55,15 @@ enough to exclude least-start unbounded trajectories?
 
 Current written source:
 
-- `unbounded-trajectories/unbounded-theory-ledger.md`
-- `unbounded-trajectories/prefix-no-drop-ceiling-program.md`
+- `unbounded-trajectories/unbounded-trajectories-results.md`
+- `unbounded-trajectories/prefix-no-drop-ceiling-directions.md`
+- `unbounded-trajectories/unbounded-trajectories-work-02.md`
+- `unbounded-trajectories/unbounded-trajectories-work.md` (closed volume 1)
 
 Current framing:
 
-- finite words have affine form $x_n=(3^u x_0+C_w)/2^n$;
-- raw endpoint ceiling $F(w)=C_w/(2^n-3^u)$ is not the right extremal object
+- finite words have affine form $x_n=(3^u x_0+\rho(w))/2^n$;
+- raw endpoint ceiling $F(w)=\rho(w)/(2^n-3^u)$ is not the right extremal object
   because front-loaded-zero boundary artifacts win;
 - the current object is the effective no-drop ceiling
   $F_{\mathrm{eff}}(w)$, the minimum of the subcritical internal-prefix
@@ -105,13 +109,14 @@ result make this canonical-root arithmetic reduction lossless.  Governing
 sources are
 `integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`,
 `integer-admissibility/constrained-rho-families/constrained-rho-families-directions.md`, and
-`integer-admissibility/constrained-rho-families/constrained-rho-families-work.md`; the completed RLL
+`integer-admissibility/constrained-rho-families/constrained-rho-families-work-02.md`; the prior
+Entries 1–24 remain in `constrained-rho-families-work.md`, and the completed RLL
 infrastructure remains in `rho-local-ladder/`.
 
-The active route is therefore to push the dyadic affine cascade, Haar/Walsh
-recurrences, and row-conditioned moment theory as far as possible.  Hercher /
-Knight and integer-admissibility probes are retained as negative controls and
-future overlay questions, not the main signal search.
+The active route is row-level IA routing: R32 weighted-support reduction,
+an exact quarter-cap/mechanical-contact interface, the R18–R26 scalar
+classifier, finite-source rotational response for support-one/two families,
+and intercept-aware factor recurrences only for residual quarter rows.
 
 Current written source:
 
@@ -348,8 +353,8 @@ Immediate artifact:
 ## Integer Admissibility Program (IAP)
 
 Core question: prove that no nonzero legal primitive canonical bridge can meet
-the integer-admissibility residue while remaining above the sufficient basin
-interface.
+the integer-admissibility residue while its full rooted-plus-rotation loss
+leaves every cycle coordinate above $2^{71}$.
 
 Current exact coordinate:
 
@@ -362,25 +367,44 @@ Current exact coordinate:
 \equiv M_{u,z}-D\pmod{2D}.
 ```
 
-Current closure target:
+Current cycle-facing wall:
 
 ```math
-\begin{aligned}
-n\ge N_0
-&\Longrightarrow
-\text{uniform obstruction or entry below }X_{\mathrm{IA}},
-\\
-n<N_0
-&\Longrightarrow
-\text{finite certified discharge}.
-\end{aligned}
+M_{u,z}-R(g)
+=
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
++\Delta_{\mathrm{rot}}(g),
+\qquad
+u>1.375\times10^{11}.
 ```
 
 Proved sparse infrastructure includes the legal bridge bijection, universal
 support walls, laminar interval tokens, one-interval and two-token syndromes,
-singleton primitivity, and exact singleton canonicalization.  The central open
-problem is structural amplification after residue and admissibility
-constraints.
+singleton primitivity, exact singleton canonicalization, zero-bridge exclusion,
+the total-loss decomposition, and asymptotic canonical-root low entry with an
+aligned singleton suffix for fixed cap fractions below $1/3$. R16–R19 prove
+universal first-defect and prefix-completion pinning. R20–R22 additionally give
+the dual ternary suffix address, the cap-forced zero-carry interval, and exact
+binary/ternary double pinning under modulus domination. R23 proves that direct
+backward modular evaluation still requires exponent $u-k$, so scalable
+cycle-facing computation needs another representation or family recurrence.
+R24–R25 provide the exact mixed-radix cylinder-pair composition and no-lift
+factorization; R26 rewrites downstream prefix completion as the cross
+determinant $\Xi(U,V)$. R28–R29 give the compact ordered-Christoffel
+cross-determinant recurrence and its favorable-node no-lift exclusion; their
+bounded coverage audit is closed by R30's standard-pair incompatibility. R31
+confines the remaining standard-orientation mismatch to one ternary digit but
+does not determine its sign. It is an optional source term for a future
+structured sign-and-response interface, not an exclusion theorem.
+R32 now supplies a cycle-facing weighted-support budget, routing sufficiently
+small basin-excess rows directly into R11 support-one or support-two families.
+R33 adds an exact divisibility and negative-denominator sign filter to the
+standard-pair residual. The proposed next interface is a deterministic
+quarter-scale contact and scalar $K_B$ classifier; its exact ceiling transfer
+from F8 to R21–R26 remains open.
+The immediate open
+problem is the cycle-facing suffix gap; legal prefix completion is downstream
+of any surviving cut.
 
 Current written sources:
 

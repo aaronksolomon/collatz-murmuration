@@ -17,8 +17,11 @@
 > The Layer 0 → Layer 1 → Layer 2 files define a **conditional narrow proof
 > program** for the AB mechanical word.  Layer 0 and Layer 1 are proved in the
 > stated scope; the canonical merged proof retains named Layer 2 debts, so the
-> AB mechanical exclusion is not yet an unconditional theorem.  The program is
-> a worked model of IA obstruction mechanics, not a Collatz proof.
+> ABC parent-anchor contradiction is not yet an unconditional theorem.  The
+> program is a worked model of IA obstruction mechanics, not a Collatz proof.
+> Independently, constrained-$\rho$ result F7 now excludes the exact AB
+> mechanical / zero-bridge necklace for a least-period nontrivial cycle by
+> Knight's theorem in the coprime case and primitivity in the non-coprime case.
 >
 > **Status reconciliation (2026-07-15).**  Later Layer 2 documents claim
 > proofs of Lemma N and Lemma P, while the canonical merged proof has not yet
@@ -39,10 +42,13 @@
 
 **[`integer-admissibility-directions.md`](./integer-admissibility-directions.md)**
 
-Canonical interim obstruction-first synthesis: exact rooted-loss arithmetic,
-structural amplification, the uniform onset $N_0$, the required basin
-interface $X_{\mathrm{IA}}$, the finite base-case certificate, and replaceable
-ABC, carry/selector, and RLL modules.
+Canonical interim synthesis: exact rooted and rotation-minimum loss, the
+singleton total-response research gate and rank-propagation test, universal
+first-defect band/cylinder pinning, the closed neighboring-Christoffel route,
+R32's support budget, and quarter/carry/ABC/RLL machinery retained as terminal
+cleanup for response-classified residual families. The current reorientation
+is preserved in
+[`snapshots/ia-singleton-green-reorientation-2026-07-15.md`](./snapshots/ia-singleton-green-reorientation-2026-07-15.md).
 
 **[`ia-current-debt-matrix.md`](./ia-current-debt-matrix.md)**
 
@@ -63,10 +69,9 @@ neutral width-and-band computation.
 **[`terminology-cleanup.md`](./terminology-cleanup.md)**
 
 Active propagation ledger for canonical IA terms and symbols.  It distinguishes
-the available basin ceiling $X_{\mathrm{known}}$, the IA-required interface
-$X_{\mathrm{IA}}$, the uniform-obstruction onset
-$N_0$, and the finite base-case certificate, and records notation collisions
-before they spread into new theorem-facing documents.
+the available basin ceiling and current IA target, optional theorem onsets and
+finite remainders, and notation collisions before they spread into new
+theorem-facing documents.
 
 ### Conditional narrow proof — AB mechanical word obstruction
 

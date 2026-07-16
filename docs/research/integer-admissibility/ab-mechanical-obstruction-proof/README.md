@@ -4,6 +4,14 @@
 
 **Status:** Conditional narrow proof program; Layer 2 retains named open debts.
 
+**Independent closure note (2026-07-15):** The exact AB mechanical necklace,
+equivalently the zero bridge, is already excluded for a least-period
+nontrivial cycle by constrained-$\rho$ result F7: Knight excludes the coprime
+upper-Christoffel case, and the non-coprime word is imprimitive.  The program
+below remains conditional as an independent parent-anchor proof and a library
+of obstruction mechanics; completing it is not required for IA rank-zero
+closure.
+
 ---
 
 ## Conditional theorem target

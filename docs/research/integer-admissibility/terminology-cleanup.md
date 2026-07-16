@@ -1,6 +1,6 @@
 # IA Terminology And Symbol Audit
 
-Date: 2026-07-14  
+Date: 2026-07-15
 Status: active repo-wide audit and propagation ledger
 
 The current IA explainer and
@@ -12,30 +12,27 @@ results, directions, indexes, and future explainers use the canonical forms.
 
 ## Threshold And Closure Vocabulary
 
-Four threshold roles must not be conflated.
+Threshold roles must not be conflated.
 
 | Object | Canonical term and symbol | Status |
 |---|---|---|
 | Available verified starting-value basin | available verified-basin ceiling $X_{\mathrm{known}}$ | Imported theorem; currently $2^{71}$ from Barina |
-| Starting-value cutoff sufficient for IA | IA-required basin interface $X_{\mathrm{IA}}$ | Open; working hypothesis approximately $10^4$ |
-| Large-row theorem onset | uniform-obstruction onset $N_0$ | Open; expected practical scale may be $10^3$–$10^4$ |
-| Rows below the theorem onset | finite base-case certificate, $n<N_0$ | Future certified computation |
+| Starting-value cutoff sufficient for IA | IA-required basin interface $X_{\mathrm{IA}}$ | Primary target now $X_{\mathrm{IA}}=X_{\mathrm{known}}=2^{71}$; a smaller cutoff is optional strengthening |
+| Imported cycle-domain threshold | Hercher odd-count threshold | Every hypothetical nontrivial cycle has $u>1.375\times10^{11}$, conditional on Barina's verification |
+| Optional theorem onset | uniform-obstruction onset $N_0$ | Introduce only if the algebra naturally requires a domain narrower than the imported cycle domain |
+| Domain between imported bound and theorem onset | conditional finite certificate | Needed only when an eventual onset exceeds the imported threshold |
 
 The intended closure is
 
 ```math
-n\ge N_0
+u>1.375\times10^{11}
 \Longrightarrow
-\text{uniform algebraic obstruction or entry below }X_{\mathrm{IA}},
+\text{uniform algebraic obstruction or entry below }2^{71},
 ```
 
-together with a certified discharge of $n<N_0$.  A genuine Layer 0 survivor
-row is not a default computational target.
-
-The strategic hypothesis is that the obstruction may be sharp enough that
-$X_{\mathrm{IA}}\approx10^4$ suffices.  This is a requirement on the IA
-interface, not a proposed replacement for Barina's imported
-$X_{\mathrm{known}}=2^{71}$ result.
+with the complementary domain already discharged by imported cycle bounds. A
+new finite certificate is conditional on a theorem beginning above that
+domain. A genuine Layer 0 survivor row is not a default computational target.
 
 ## New AB-Isolation Symbol Audit
 
@@ -60,9 +57,9 @@ $X_{\mathrm{known}}=2^{71}$ result.
 | AB minimum-coordinate loss | $m_A-m(w)$ or its numerator form | identifying it with rooted loss without the root-competition term |
 | legal maximum-rooted bridge | Endpoint-zero nonnegative bridge satisfying the exact step inequalities | “canonical bridge” when no plateau tie-break is imposed |
 | arithmetic band | One level $r_{u,z}+2jD$ in the required residue progression | diffuse “loss spectrum” when only congruent targets matter |
-| finite base-case certificate | Certified discharge of rows below a proved onset $N_0$ | calling a row-length census a Barina bound |
+| conditional finite certificate | Certified discharge between the imported cycle bound and a larger proved onset | treating a certificate as a default stage before the theorem fixes a remainder |
 | available verified-basin ceiling | Imported starting-value bound $X_{\mathrm{known}}$ | confusing what is known with what IA needs |
-| IA-required basin interface | Starting-value cutoff $X_{\mathrm{IA}}$ sufficient for the obstruction | calling it a new verification result or a row-length cutoff |
+| IA-required basin interface | Starting-value cutoff $X_{\mathrm{IA}}$ sufficient for the obstruction; current primary target $2^{71}$ | calling it a new verification result or a row-length cutoff |
 | structural amplification | Additional loss/nonattainment forced by primitive and arithmetic structure | treating equivalent residue and carry coordinates as independent filters |
 | token rank | Number of connected interval components across all positive bridge level sets | support size, maximum height, or matrix rank |
 

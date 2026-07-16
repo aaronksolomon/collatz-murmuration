@@ -1,7 +1,7 @@
 # ABC Layer 0 — Main Results
 
 Date: 2026-07-02  
-Primary theorem source: [`cycle-length-bound-standalone.md`](../cycle-length-bound-standalone.md)  
+Primary theorem source: [`cycle-length-bound-standalone.md`](../../../cycle-bounds/cycle-length-bound-standalone.md)
 Interpretation note: [`ab-layer0-work.md`](./ab-layer0-work.md)
 
 > **Scope note (2026-07-09).**  Layer 0 provides genuine cycle-facing row

@@ -1,12 +1,62 @@
-# Prefix No-Drop Ceiling Program
+# Prefix No-Drop Ceiling Program — Archived Source
 
 Date: 2026-07-07
 
-Purpose: record GPT-5.5's assessment of whether mechanisms from the integer
-admissibility / cycle-bounding program can be transferred to the problem of
-unbounded Collatz trajectories, then isolate the first falsifiable computation.
+Status: archived 2026-07-15; superseded by the current directions and results
 
-Current theory ledger: `unbounded-theory-ledger.md`.
+Purpose: define the forward prefix/excursion research program for excluding
+least-start unbounded Collatz trajectories.
+
+Current results:
+[`unbounded-trajectories-results.md`](../unbounded-trajectories-results.md).
+
+Chronological work ledger:
+[`unbounded-trajectories-work.md`](../unbounded-trajectories-work.md).
+
+## Current IA Interface
+
+The July IA reorientation strengthens the discipline of this program but does
+not close any unbounded branch.  The cycle and unbounded settings share affine
+prefix arithmetic, parity-cylinder residues, AB comparison objects, and Green
+response methods.  They do not share the same theorem target:
+
+- IA studies periodic closure and exact residue nonattainment for a complete
+  cycle word;
+- this program must first select useful positive-denominator windows from a
+  hypothetical nonperiodic trajectory and convert repeated one-sided ceiling
+  constraints into descent or rigidity;
+- canonical AB-rooted cycle loss and current sparse IA bridge results must not
+  be applied to a finite prefix without a proved interface;
+- a future cycle-like recurrence is only a handoff candidate until it lies in
+  the hypotheses of an established cycle-exclusion theorem.
+
+Computation in this folder should remain neutral: test a stated finite identity,
+selection rule, extremal claim, or rigidity certificate, and record the result
+without using the computation to choose the research architecture.
+
+## Current Direction
+
+The raw endpoint ceiling is closed as the wrong AB extremal object: finite
+boundary artifacts beat AB.  The surviving comparison quantity is the
+effective ceiling $F_{\mathrm{eff}}$, obtained by taking the minimum over
+positive-denominator internal prefixes.  The current theorem sequence is:
+
+1. prove or falsify AB/mechanical extremality for $F_{\mathrm{eff}}$ under an
+   explicit ending-zero boundary convention;
+2. prove a selection theorem supplying infinitely many useful effective
+   windows from any least-start unbounded trajectory;
+3. turn repeated effective loss into an actual descent inequality;
+4. characterize sustained loss avoidance using limiter, phase, Green-response,
+   and nested cylinder coordinates;
+5. prove that the rigid branch is impossible or produces exact state/phase
+   recurrence;
+6. pass any genuine periodic output to whatever cycle-exclusion theorem has
+   actually been proved at that time.
+
+The active-limiter decomposition is retained only as exact accounting on its
+shared prefix domain.  Limiter migration is nonnegative; active compression
+can be negative and is not by itself a monotone obstruction.  Current exact
+and finite claims, including this correction, are stated in the results file.
 
 ## Executive Read
 
@@ -16,7 +66,7 @@ specific to cycle candidates.  The useful transfer is instead a prefix or
 excursion analogue:
 
 ```math
-x_n=\frac{3^u x_0+C_w}{2^n}.
+x_n=\frac{3^u x_0+\rho(w)}{2^n}.
 ```
 
 For a finite word $w$ of length $n$ with $u$ odd steps, set
@@ -28,7 +78,7 @@ D=2^n-3^u.
 When $D>0$, the condition $x_n\ge x_0$ is equivalent to
 
 ```math
-x_0\le F(w):=\frac{C_w}{2^n-3^u}.
+x_0\le F(w):=\frac{\rho(w)}{2^n-3^u}.
 ```
 
 For a cycle, equality gives the usual cycle root.  For a least-start unbounded
@@ -58,22 +108,23 @@ The most usable bridge is this: for any finite parity prefix $w$ of length $n$,
 with $u$ active/odd steps, the trajectory has an affine form
 
 ```math
-x_n=\frac{3^u x_0+C_w}{2^n}.
+x_n=\frac{3^u x_0+\rho(w)}{2^n}.
 ```
 
 Let $D=2^n-3^u$.  If $D>0$, meaning the finite word is globally
-descending/subcritical, then $x_n\ge x_0$ is equivalent to $C_w\ge D x_0$, or
+descending/subcritical, then $x_n\ge x_0$ is equivalent to
+$\rho(w)\ge D x_0$, or
 
 ```math
-x_0\le \frac{C_w}{D}.
+x_0\le \frac{\rho(w)}{D}.
 ```
 
-For a cycle, equality gives the usual cycle root $x_0=C_w/D$.  For a
+For a cycle, equality gives the usual cycle root $x_0=\rho(w)/D$.  For a
 least-start unbounded counterexample, every subcritical prefix must instead
 satisfy the one-sided cycle-root inequality
 
 ```math
-x_0\le F(w):=\frac{C_w}{2^n-3^u}.
+x_0\le F(w):=\frac{\rho(w)}{2^n-3^u}.
 ```
 
 That is the main point of contact.  Even without periodicity, every descending
@@ -82,8 +133,8 @@ value.
 
 So the unbounded side might be attacked by proving that every infinite
 admissible parity word contains some subcritical prefix $w$ with $F(w)<x_0$, or
-more realistically, with $F(w)<B_{\mathrm{verified}}$, where
-$B_{\mathrm{verified}}$ is the verified basin threshold.  Since any least
+more realistically, with $F(w)<X_{\mathrm{known}}$, where
+$X_{\mathrm{known}}$ is the available verified-basin threshold.  Since any least
 counterexample must be above the verified range, that would contradict
 existence of the trajectory.
 
@@ -94,7 +145,7 @@ but the operator changes.  In the cycle proof, the Green kernel is cyclic:
 perturbations wrap around a closed necklace.  For unbounded trajectories, the
 corresponding object is a prefix Green kernel or half-line Green kernel.
 Instead of solving a cyclic inverse problem, one studies how local parity
-perturbations affect the finite affine numerator $C_w$, the profile, and the
+perturbations affect the translation numerator $\rho(w)$, the profile, and the
 no-drop inequality $x_t\ge x_0$ for all $t$.
 
 The same recurrence machinery should measure
@@ -145,21 +196,23 @@ accuracy.
 ### Proposed Proof Architecture
 
 - U0 - Prefix affine recurrence:
-  $x_n=(3^u x_0+C_w)/2^n$.
+  $x_n=(3^u x_0+\rho(w))/2^n$.
 - U1 - Prefix no-drop ceiling: if $x_t\ge x_0$ for all $t$ and
-  $D=2^n-3^u>0$, then $x_0\le C_w/D$.
-- U2 - AB prefix extremal theorem: for each subcritical row $(n,u)$, the
-  AB/mechanical word maximizes $C_w/D$ among admissible prefixes, up to explicit
-  boundary terms.
+  $D=2^n-3^u>0$, then $x_0\le \rho(w)/D$.
+- U2 - AB effective-prefix extremal theorem: for each relevant subcritical row
+  $(n,u)$, the AB/mechanical boundary class maximizes $F_{\mathrm{eff}}$ among
+  ending-zero words, up to explicit boundary terms.
 - U3 - Green defect penalty: if $w$ is not AB-local, then
-  $F(w)\le F_{\mathrm{AB}}(n,u)-\operatorname{penalty}(w)$.
+  $F_{\mathrm{eff}}(w)\le
+  F_{\mathrm{eff}}(w_{\mathrm{AB}})-\operatorname{penalty}(w)$.
 - U4 - AB-local pinning: if $w$ is AB-local enough to avoid the defect penalty,
   then the parity-cylinder residue $r_w\bmod 2^n$ is pinned to a narrow
   integer-shadow set.
 - U5 - Excursion recurrence: any infinite unbounded word with infinitely many
   zeros contains repeated subcritical descent prefixes or descent suffixes.
 - U6 - Forced ceiling drop: along one such prefix/excursion,
-  $F(w)<B_{\mathrm{verified}}$, contradicting $x_0>B_{\mathrm{verified}}$.
+  $F_{\mathrm{eff}}(w)<X_{\mathrm{known}}$, contradicting
+  $x_0>X_{\mathrm{known}}$.
 
 ## Major Obstruction
 
@@ -189,7 +242,7 @@ from arbitrary prefixes to adaptively selected suffixes ending in `0`.
 Compute
 
 ```math
-F(w)=\frac{C_w}{2^n-3^u}
+F(w)=\frac{\rho(w)}{2^n-3^u}
 ```
 
 over all subcritical prefixes and suffixes ending in `0`, for:
@@ -212,7 +265,7 @@ different from the cyclic AB word or require boundary-conditioned variants.
 ## Evaluation Plan
 
 1. Implement exact finite-word ceiling helpers:
-   `C_w`, $D=2^n-3^u$, and `F(w)` for positive denominator.
+   $\rho(w)$, $D=2^n-3^u$, and $F(w)$ for positive denominator.
 2. Add a probe that scans a supplied word for subcritical prefixes and
    suffixes ending in `0`, writes durable CSV output, and prints streaming
    progress.

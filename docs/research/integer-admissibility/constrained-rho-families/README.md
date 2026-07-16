@@ -13,11 +13,13 @@ the full $\rho$ local-ladder conjecture is not required for this program.
 
 - [`constrained-rho-families-results.md`](./constrained-rho-families-results.md)
   — standalone problem definition, imported foundations, and established
-  results.
+  results through R33.
 - [`constrained-rho-families-directions.md`](./constrained-rho-families-directions.md)
   — canonical current strategy and computational priorities.
+- [`constrained-rho-families-work-02.md`](./constrained-rho-families-work-02.md)
+  — active append-only continuation ledger from Entry 25.
 - [`constrained-rho-families-work.md`](./constrained-rho-families-work.md)
-  — append-only active work ledger.
+  — prior append-only ledger, Entries 1–24.
 
 ## Upstream Foundations
 

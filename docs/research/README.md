@@ -23,7 +23,7 @@ Topic subfolders (each has its own `README.md`):
 | `hercher/` | Hercher admissibility, local-minimum affine systems, Knight bridge |
 | `generalized-cycles/` | Generalized $mx+q$ cycles, $Q_{\text{odd}}$, symbolic cosets |
 | `torus-analytic/` | Torus cycle closure equation, analytic/adelic residue bridge |
-| `unbounded-trajectories/` | Prefix/excursion no-drop ceiling program for unbounded trajectory exclusion |
+| `unbounded-trajectories/` | Results, directions, and work ledger for prefix/excursion constraints on unbounded trajectories |
 | `surveys/` | Literature surveys, broad structural comparisons, exploration notes |
 | `archive/` | Older notes retained for context |
 
@@ -135,13 +135,14 @@ Topic subfolders (each has its own `README.md`):
   implications of the observed integer-supplied AB-floor trend, including
   constant-ceiling sensitivity, exponential-floor scenarios, and the active
   long-running row-floor scans.
-- `unbounded-trajectories/unbounded-theory-ledger.md` is the current
-  theorem-facing ledger for the unbounded program: effective no-drop ceiling
-  $F_{\mathrm{eff}}$, prefix AB effective loss, the loss/rigidity dichotomy,
-  lemma stack U-L1--U-L5, and next probes.
-- `unbounded-trajectories/prefix-no-drop-ceiling-program.md` records the 2026-07-07
-  GPT-5.5 assessment and computation history behind the transfer from cyclic
-  equality to one-sided prefix/window inequalities.
+- `unbounded-trajectories/unbounded-trajectories-results.md` is the standalone
+  exact and finite-result summary for the unbounded thread.
+- `unbounded-trajectories/prefix-no-drop-ceiling-directions.md` is the current
+  forward-looking synthesis for effective ceilings, window supply, cumulative
+  loss, rigidity, and the conditional IA handoff.
+- `unbounded-trajectories/unbounded-trajectories-work-02.md` is the active
+  append-only ledger; `unbounded-trajectories-work.md` is the closed first
+  volume.
 - `integer-admissibility/integer-admissibility-proof-outline.md` is the theorem-facing lemma ledger
   and current entry point for the integer admissibility route.  It records the
   proof chain, provenance, evidence anchors, lemma statuses, and the

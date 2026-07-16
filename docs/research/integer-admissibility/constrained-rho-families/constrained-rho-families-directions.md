@@ -1,6 +1,6 @@
 # Constrained Word–$\rho$ Families — Current Directions
 
-Date: 2026-07-14  
+Date: 2026-07-15
 Status: canonical current directions
 
 This program begins where the generalized $\rho$ local-ladder exploration
@@ -12,7 +12,7 @@ for the present arithmetic target.
 The governing results and notation are in
 [`constrained-rho-families-results.md`](./constrained-rho-families-results.md);
 new work belongs in
-[`constrained-rho-families-work.md`](./constrained-rho-families-work.md).
+[`constrained-rho-families-work-02.md`](./constrained-rho-families-work-02.md).
 
 ## 1. Primary Objective
 
@@ -35,6 +35,28 @@ M_{u,z}-D
 One canonical root per necklace is sufficient for this arithmetic question.
 The target is therefore constrained canonical word families and their
 $\rho$-loss spectra, not ascent of $R(g)$ across the full row.
+
+### Priority A — Cycle-facing row routing
+
+R32 supplies the first row-specific family reduction. Put
+
+```math
+\beta_{\mathrm{basin}}=1-\frac{2^{71}}{m_A}.
+```
+
+Every hypothetical cycle bridge obeys
+
+```math
+\sum_{t:L_t>0}\omega_t
+\le2M_{u,z}\beta_{\mathrm{basin}},
+\qquad
+s(L)<4S_u(\Lambda_{n,u})\beta_{\mathrm{basin}}.
+```
+
+Use the exact weighted budget before invoking a general obstruction module.
+When it forces support at most one or two, R11 already exhausts the rooted-loss
+families and the remaining target is their total rooted-plus-rotation response.
+Canonical rank-one optimality is not required for this reduction.
 
 ## 2. Proved Foundation — Legal Maximum-Rooted Bridge Language
 
@@ -121,7 +143,40 @@ proves more only in its finite domain: the minimum positive canonically rooted
 loss among primitive words is a singleton.  That stronger canonical rank-one
 optimality remains open; primitivity and singleton rerooting do not.
 
-## 5. Priority D — Arithmetic Nonattainment Mechanisms
+## 5. Priority D — Singleton Total Response And Rank Propagation
+
+The legal singleton bridge $L=e_p$ is now the first research gate for the AB
+program. Its rooted loss, primitivity, canonical rerooting, and admissibility
+congruence are exact. The missing object is its complete cyclic response:
+
+```math
+M_{u,z}-R(e_p)
+=\frac{\omega_p}{2}+\Delta_{\mathrm{rot}}(e_p).
+```
+
+Derive every rotated numerator uniformly in $(n,u,p)$ and express the second
+term as a one-source Green response or equivalent adjacent-root formula. Then
+seek a repointed sign, empty-clearance, or rigid equality theorem modeled on
+Layer 2 without importing its parent-anchor coverage.
+
+Only after the singleton identity is understood should the program derive the
+same response for one interval and two laminar tokens. The purpose is to test
+whether positivity propagates with a controlled interaction term or whether
+each rank introduces a genuinely new cancellation mechanism. This distinction
+is a decision criterion for AB as a global proof coordinate.
+
+## 6. Priority E — Parallel Integer-Supply Nonattainment
+
+R16–R17 now supply a universal first-defect factor before any family split. If
+$p$ is the first positive bridge phase and
+$e=\lfloor pn/u\rfloor-1$, then every nonzero legal bridge satisfies
+
+```math
+v_2\!\left(\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)\right)=e,
+```
+
+with its admissible band index and AB-prefix cylinder pinned modulo $2^e$.
+The least representative of that class may still be small.
 
 For each constrained family, test structural mechanisms capable of excluding
 the required residue:
@@ -135,10 +190,15 @@ the required residue:
 - primitive-root descent when a bridge family repeats.
 
 Smith normal form shows that there is only one lattice obstruction; it does
-not show that the required residue is unattainable.  The work here must
-describe the image of legal constrained words under that obstruction map.
+not show that the required residue is unattainable. The work here must
+describe the image of legal constrained words under that obstruction map and
+seek an exact meeting with Priority D: an identity between the
+response/clearance scalar and the pinned loss, quarter residual $K_B$, or
+cross determinant $\Xi(U,V)$. The target is an empty intersection between an
+Archimedean gate and an arithmetic progression or cylinder image, not a count
+of nominally independent modular filters.
 
-## 6. Secondary Structural Coordinates
+## 7. Root Competition And Supporting Structural Coordinates
 
 Root competition
 
@@ -147,16 +207,18 @@ F_{r_{\mathrm{AB}}}(g)-R(g)
 ```
 
 and the paired ceiling bridge $U$ remain useful for classifying difficult
-families and connecting back to RLL.  They are secondary for the arithmetic
-criterion because divisibility at the canonical root already propagates to
-every rotation.
+families and connecting back to RLL. Root competition is redundant for the
+one-root divisibility criterion but is now the primary unexplained
+Archimedean response in the singleton and bounded-rank research gate. It must
+be computed before modular cleanup because only one rotation needs to enter a
+finite verified basin.
 
 Canonical-root exchange tests from the convexity round may be used to discover
 family recursions or chamber boundaries.  They should not displace the direct
 bridge-spectrum computation unless they produce an exact constraint on legal
 loss values.
 
-## 7. Interface With IA
+## 8. Interface With IA
 
 The program supplies IA with a lossless canonical representation:
 
@@ -174,7 +236,163 @@ RLL results may rigidify a residual family after this import.  No ladder path
 is required to preserve integer admissibility, and no full RLL theorem is
 assumed.
 
-## 8. Guardrails
+F8 also supplies an aligned asymptotic low-entry interface. For every fixed
+linear cap, the canonical bridge root itself has a zero-address tail once $n$
+is sufficiently large; when $3B+C<n$, its long suffix entrance is pinned to a
+single integer residue. The remaining work is to quantify the onset if needed
+and connect that pinned suffix to a residual sparse/contact family.
+
+The current residual formulation is a prefix–bulk–suffix wall: late first
+loss is pinned by R17 and F8; early return to $L=0$ leaves a pinned long
+mechanical suffix; and central defect support is charged through rooted loss
+and root competition. R18 replaces the proposed suffix-branch upper bound by
+an exact prefix-completion residual. At a contact cut $B=b_k$,
+
+```math
+h_s=\frac{3^{u-k}r_2(s)+\rho(s)}{2^{n-B}},
+\qquad
+K_B=\frac{\rho(sa)-Dr_2(s)}{2^{n-B}}.
+```
+
+R19 then forces at most one first-defect phase from $v_2(K_B)$ and bounds the
+prefix support by $s_{<k}<4K_B/3^{k-1}$. The remaining suffix-branch question
+is exact representability of this pinned $K_B$ by a legal AB-prefix bridge,
+but only after the suffix endpoint passes the cap gate.
+
+R20–R22 expose that earlier gate. The mechanical suffix endpoint has a ternary
+carry address
+
+```math
+h_k=\sum_{i=k}^{u-1}q_i3^{u-1-i},
+\qquad q_i\in\{0,1,2\}.
+```
+
+If $h_k<2^{B_k}$, every carry from $k$ through
+$t_k-1$, where
+$t_k=u-\lceil B_k/\log_2 3\rceil$, vanishes and $h_k=h_{t_k}$. When
+$3^{t_k-k}>2^{n-B_{t_k}}$, the intermediate suffix residue is pinned exactly
+in both radices:
+
+```math
+r_{t_k}=r_2(s_{t_k})
+=\left[2^{-(B_{t_k}-B_k)}\rho(v_{k,t_k})\right]_{3^{t_k-k}}.
+```
+
+The active suffix obstruction is therefore the cross-radix gap predicate
+
+```math
+2^{71}\le h_k<2^{B_k}.
+```
+
+Prefix completion through $K_B$ is downstream of a cut surviving this gate.
+R23 shows that direct modular use of the R20 backward recurrence is not the
+needed compressed evaluator: testing a length-$L$ zero interval through the
+remaining $c$ blocks requires exponent $L+c=u-k$. Any scalable evaluator must
+therefore use a different representation or exploit specified family
+structure.
+
+R24–R26 replace the four separate endpoint quantities by the mixed-radix
+cylinder pair
+
+```math
+\mathcal C(W)=(R(W),H(W))
+```
+
+and its binary and ternary lift quotients $(a,b)$. For $W=UV$, a zero ternary
+block is the scalar condition $b=0$. Under $3^{u_U}>2^{n_V}$, R25 forces the
+exact no-lift match
+
+```math
+a=0,
+\qquad H(U)=R(V),
+\qquad \mathcal C(UV)=(R(U),H(V)).
+```
+
+R26 then compresses residual prefix completion to
+
+```math
+\Xi(U,V)=2^BR(U)-3^kH(V),
+\qquad K_B=A-\Xi(U,V).
+```
+
+Proposed R27, iterated cap descent, is not a theorem and is currently deferred.
+Ignoring ceilings, its inherited fractions are
+
+```math
+\alpha_j=\frac{1}{\alpha^{-1}-2j}.
+```
+
+R30–R31 close the neighboring standard-pair implementation that was intended
+to supply its compressed block witness. Reopen R27 only after a distinct
+factor theorem explains how its recursion avoids that incompatibility.
+
+## 9. Bounded Ordered-Grammar Excursion
+
+Status: bounded investigation completed on 2026-07-15; no IA reorientation
+decision is recorded here
+
+R28 introduces the ordered fixed-point cross determinant
+
+```math
+\Omega(U,V)=D_V\rho_U-D_U\rho_V.
+```
+
+Under the two ordered Christoffel moves, it remains a signed monomial
+$\pm2^\alpha3^\beta$, with $(\alpha,\beta)$ updated additively from block
+metadata. R29 turns a $3$-favorable node into a hard no-lift exclusion when
+
+```math
+3^{u_U}>2^{n_V},
+\qquad
+u_U>u_V,
+\qquad
+\beta\ge u_U.
+```
+
+This is a genuine compact certificate: it tracks only word dimensions,
+grammar order, sign, and two valuations. It does not compute $R(W)$, $H(W)$,
+$a$, or $b$.
+
+The excursion had three bounded stages:
+
+1. establish the ordered recurrence and favorable-node theorem (R28–R29);
+2. parse forced cap segments using only grammar metadata and record the first
+   favorable node, its depth, directive prefix, and failure class;
+3. test whether favorable-node depth is uniformly bounded on the declared
+   continued-fraction, semiconvergent, and determinant-family panels.
+
+The metadata audit covered all $101$ positive-denominator catalog rows at four
+caps and found no abstract favorable node among $94{,}672$ oriented grammar
+nodes. R30 explains the zero coverage exactly:
+
+```math
+\beta=u(U_{\mathrm L})-1
+```
+
+throughout the standard-pair grammar, so valuation domination and the required
+odd-count orientation are incompatible. The excursion therefore meets its
+stopping criterion at the neighboring standard-pair level. A distinct
+intercept-aware factor grammar would be a new theorem object, not a reason to
+extend this computation automatically. No broader IA reorientation is decided
+or recorded here.
+
+R31 records the strongest exact boundary statement left by this closed route.
+In the standard orientation $U=U_{\mathrm L}$, whenever $b=0$ and the R29
+size conditions hold,
+
+```math
+R(V)-H(V)=c(U,V)3^{u_U-1},
+\qquad
+c(U,V)\in\{-2,-1,1,2\}.
+```
+
+The parity of $n_U$ fixes a two-element signed residue class for $c(U,V)$.
+This is one-ternary-digit confinement, not a sign theorem or an exclusion. It
+may be used as a source term in a future structured clearance or Green
+argument only after a proved interface places this factor in that argument's
+domain.
+
+## 10. Guardrails
 
 - Cite Lagarias for the rational-cycle and classical integer-cycle framework;
   do not present one-root divisibility as a new theorem.
@@ -186,24 +404,36 @@ assumed.
 - Use one canonical root for arithmetic, but retain cyclic data when studying
   primitivity, root competition, or structural RLL interfaces.
 - Separate legal gap words from abstract height arrays and formal bridges.
+- Use computation to expose or test one structural mechanism on the smallest
+  discriminating domain. Do not combine open obstructions into a composite
+  survivor probe or target hot-row exact states whose time, memory, or output
+  size grows with the full row length.
+- A theory proposal need state only its exact predicate, intended domain, and
+  a rough tractability judgment. Codex is responsible for checking concrete
+  resource and representation costs, then tailoring, sampling, or shrinking
+  the run without changing its structural question. Large rows are permitted
+  only through a credible compressed certificate, recurrence, or
+  theorem-defined finite check; frontier sampling is not evidence of uniform
+  exclusion.
 - Keep proved identities, finite computations, and conjectural family
   reductions visibly labeled.
 
-## 9. Immediate Order Of Work
+## 11. Immediate Order Of Work
 
-1. Complete propagation of the canonical AB-isolation symbols through current
-   theorem-facing documents; retain historical notation in ledgers and the
-   immutable synthesis snapshot.
-2. Determine whether canonical rank-one optimality is needed for the
-   obstruction theorem; pursue it only if the family-exhaustion argument uses
-   that stronger claim.
-3. Formulate a uniform obstruction onset $N_0$ and quantify the
-   basin interface $X_{\mathrm{IA}}$ required by that obstruction, using the
-   imported ceiling $X_{\mathrm{known}}$ only as available support.
-4. Attack singleton, one-interval, and two-token residue nonattainment only in
-   bands where the support theorem makes those families exhaustive.
-5. Specify a finite base-case certificate below $N_0$ only after the
-   obstruction statement and checker are fixed.
-6. Search for structural amplification of the unrestricted wall toward the
-   complete surviving Archimedean width; do not privilege the present IA
-   architecture if a stronger global route emerges.
+1. Derive the complete rotated numerator profile and
+   $\Delta_{\mathrm{rot}}(e_p)$ for every legal singleton bridge.
+2. Repoint the one-source response and seek a uniform sign, empty-clearance,
+   or equality-rigidity theorem.
+3. Extend the exact response to one interval and two laminar tokens, auditing
+   superposition and rank-specific cancellation.
+4. Apply R32 to route rows only after these response theorems state their
+   support hypotheses.
+5. Generalize contact clearance from interval boundary sources if a stable
+   response mechanism emerges.
+6. Pursue the quarter scalar tuple, R28–R33, carry, and cylinder machinery in
+   parallel on the same declared families, seeking a common scalar interface
+   with the response/clearance theorem. Use ABC and RLL only under proved
+   imports.
+7. Keep the finite basin symbolic during theorem development; extract a
+   numerical onset or certificate only after the uniform obstruction is
+   explicit.

@@ -45,17 +45,22 @@ to those hypotheses or routes.
   conventions, primitivity, residue/carry logic, and ABC/RLL interfaces.
 - [x] Added 2026-07-14 — Correct the AB-mechanical narrow proof status: its
   final Layer 2 contradiction remains conditional on named debts.
+- [x] Added 2026-07-15 — Prove and index zero-bridge cycle exclusion from
+  Knight's theorem plus least-period primitivity; keep the independent ABC
+  parent-anchor proof labeled conditional.
 - [x] Added 2026-07-14 — Relocate constrained-$\rho$ families under
   `docs/research/integer-admissibility/` and repair navigation.
 
 ### Algebraic obstruction program
 
-- [ ] Added 2026-07-14 — Define the strongest useful admissibility-conditioned
-  wall: every nonzero primitive legal bridge attaining the required residue is
-  either impossible or loses the complete surviving Archimedean width.
-- [ ] Added 2026-07-14 — Determine which of primitivity, legal laminar
-  structure, exact residue compatibility, cyclic closure, and carry
-  representation genuinely amplify the unrestricted $O(m_A/u)$ wall.
+- [x] Added 2026-07-15 — Split the cycle-facing wall into rank-zero closure,
+  universal first-defect pinning, a prefix–bulk–suffix wall,
+  mechanical-residue obstruction, and the total rooted-plus-rotation basin
+  wall.
+- [ ] Added 2026-07-15 — Determine how rooted loss, root competition,
+  primitivity, legal laminar structure, residue compatibility, cyclic closure,
+  and carry/contact structure cooperate beyond the unrestricted $O(m_A/u)$
+  wall.
 - [x] Added 2026-07-14 — Prove that every legal singleton bridge is primitive.
 - [x] Added 2026-07-14 — Classify the canonical maximum-plateau tie-break for
   singleton bridges, the remaining refinement of the rooted rank-one theorem.
@@ -64,10 +69,78 @@ to those hypotheses or routes.
   do not pursue it merely to strengthen the finite C2 observation.
 - [x] Added 2026-07-14 — Derive exact one-interval and two-token
   syndromes, including their legal nesting/disjointness and residue formulas.
-- [ ] Added 2026-07-14 — Attack singleton, one-interval, and two-token
-  nonattainment wherever the band bound proves those families exhaustive.
-- [ ] Added 2026-07-14 — Express any successful finite obstruction pattern as
-  a row-uniform theorem before expanding the compute domain.
+- [x] Added 2026-07-15 — Prove R16–R17: universal first-defect valuation,
+  exact arithmetic-band pinning, $p=1$ exclusion, and the equivalent
+  first-loss-cylinder congruence for every nonzero legal bridge.
+- [ ] Added 2026-07-15 — Apply the universal power-of-two factor to singleton,
+  interval, and rank-two families while retaining their odd-part syndromes.
+- [ ] Added 2026-07-15 — Analyze the pinned band representative along
+  continued-fraction, semiconvergent, or determinant rays, including
+  small-representative exceptions and comparison with the last band above
+  $2^{71}$.
+- [ ] Added 2026-07-15 — Formulate the F8 prefix–bulk–suffix wall symbolically
+  for arbitrary $\alpha<1/3$.
+- [x] Added 2026-07-15 — Replace the proposed affine-prefix upper bound with
+  R18–R19: the exact pinned prefix-completion residual, forced first-defect
+  phase, and prefix-support reduction.
+- [x] Added 2026-07-15 — Prove R20–R22: the dual ternary-cylinder address,
+  backward block recurrence, cap-forced zero-carry interval, and exact
+  cross-radix pin under modulus domination.
+- [x] Added 2026-07-15 — Prove and index R24–R26: mixed-radix cylinder-pair
+  composition, no-lift factorization, and cross-determinant prefix completion.
+- [x] Added 2026-07-15 — Defer proposed R27 without promotion after R30–R31;
+  reopen iterated cap descent only if a distinct factor theorem avoids the
+  neighboring standard-pair incompatibility.
+- [x] Added 2026-07-15 — Prove and index R28–R29: the corrected ordered
+  Christoffel cross-determinant recurrence and favorable-node no-lift
+  exclusion.
+- [x] Added 2026-07-15 — Prove R30: on the neighboring standard-pair grammar,
+  $v_3(\Omega)=u(U_{\mathrm L})-1$, so R29 valuation domination is incompatible
+  with the required odd-count orientation.
+- [x] Added 2026-07-15 — Prove and index R31: the standard-orientation
+  $b=0$ mismatch is one ternary digit, in a parity-fixed two-element signed
+  class; record explicitly that it supplies neither a sign nor exclusion.
+- [ ] Added 2026-07-15 — For a response-classified residual family only, audit
+  whether R31 maps into existing parent-anchor or Green coordinates under
+  proved factor, phase, and coverage hypotheses.
+- [x] Added 2026-07-15 — Prove and index R32's cycle-facing weighted-support
+  budget and R33's standard-pair residual divisibility/sign corollary.
+- [ ] Added 2026-07-15 — On the same singleton or bounded-rank family used by
+  the response front, prove the exact interface between F8's fixed quarter bit
+  cap and one of the mechanical contacts bracketing $\lceil n/4\rceil$.
+- [ ] Added 2026-07-15 — Seek a common scalar identity connecting the
+  singleton/interval clearance numerator to the pinned loss progression,
+  $K_B$, or $\Xi(U,V)$, so the two active fronts meet in an exact
+  empty-intersection theorem.
+- [ ] Added 2026-07-15 — Derive finite-source rotational-response formulas for
+  R32 support-one and support-two families before invoking broader Layer 2;
+  begin with the exact complete cyclic response of every singleton $L=e_p$
+  and treat its sign/equality classification as the AB program's research
+  gate.
+- [ ] Added 2026-07-15 — Test whether the singleton response theorem propagates
+  to one interval and two laminar tokens through positive superposition or a
+  controlled overlap penalty; record genuinely rank-specific cancellation as
+  negative evidence for a global AB obstruction.
+- [ ] Added 2026-07-15 — For residual quarter factors only, derive an
+  intercept-aware Ostrowski/return-word recurrence for $(R,H,\Xi,K_B)$.
+- [ ] Added 2026-07-15 — Extract an explicit uniform ceiling onset for
+  quarter-cap modulus domination; keep this elementary onset distinct from
+  F8's unresolved Baker onset.
+- [ ] Added 2026-07-15 — Prove or refute the cycle-facing suffix-gap implication
+  $h_k<2^{B_k}\Rightarrow h_k<2^{71}$ using its forced zero-carry and
+  cross-radix structure.
+- [ ] Added 2026-07-15 — For any suffix-gap survivor, classify whether the
+  pinned residual $K_B$ is representable by a legal AB prefix.
+- [x] Added 2026-07-15 — Audit the proved asymptotic low-entry theorem and
+  prove F8: aligned low entry at the canonical bridge root, with a zero-address
+  tail and suffix-singleton pinning whenever $3B+C<n$.
+- [ ] Added 2026-07-15 — After the prefix–bulk–suffix obstruction selects the
+  cap fraction $\alpha$, extract its numerical Baker/irrationality onset and
+  compare it with the imported Hercher cycle domain.
+- [x] Added 2026-07-15 — Send a self-contained manual-chat theory-agent
+  handoff containing the current proved algebra, neutral width-and-band data,
+  IA-G4/IA-S5 debts, and current directions/debt matrix for algebraic work and
+  an independent program review.
 
 ### Directed finite computation
 
@@ -79,25 +152,49 @@ to those hypotheses or routes.
   declared six-row performance panel through $n=1{,}569{,}221$.
 - [x] Added 2026-07-14 — Implement compressed arbitrary interval-token sums
   when required by the one-interval/two-token algebra.
-- [ ] Added 2026-07-14 — Formulate a uniform large-row obstruction with an
-  explicit onset $N_0$; investigate the expected practical scale
-  $10^3\lesssim N_0\lesssim10^4$ algebraically before extending computation.
-- [ ] Added 2026-07-14 — Quantify the IA-required basin interface
-  $X_{\mathrm{IA}}$.  Test the hypothesis that $X_{\mathrm{IA}}\approx10^4$
-  suffices, while retaining Barina's $X_{\mathrm{known}}=2^{71}$ as the
-  available imported verification ceiling.
-- [ ] Added 2026-07-14 — Specify the finite base-case certificate for
-  $n<N_0$, including its exact obstruction statement, domain, completeness,
-  and checker before launching the run.
-- [ ] Added 2026-07-14 — Produce the finite base-case obstruction certificate
-  with streaming outputs, a detached run, and one factual series summary.
-- [ ] Added 2026-07-14 — Return neutral compute packets to the GPT theory agent
-  for algebraic interpretation and theorem generation.
+- [x] Added 2026-07-15 — Implement and run the exact streaming contact-cut
+  census through $n\le256$ and at the aligned quarter-cap on the declared six
+  large rows; record only exact test-stage outcomes.
+- [x] Added 2026-07-15 — Extend the contact diagnostic with the R20–R22 dual
+  address, zero-run, modulus-domination, cross-radix, evidence-class, and exact
+  gap-predicate fields; run the declared audit panels.
+- [x] Added 2026-07-15 — Audit the proposed direct backward $3$-adic evaluator;
+  prove its R23 precision law and quantify the required quarter-cap state on
+  the positive-denominator row catalog.
+- [x] Added 2026-07-15 — Implement and test the exact cylinder-pair monoid and
+  validate R24–R25 on all binary words through length $10$ and first aligned
+  splits at caps $1/4,1/6,1/8,1/10$ on the tractable catalog panel.
+- [x] Added 2026-07-15 — Explore an alternate compressed witness through
+  R28–R31; the neighboring standard-pair representation gives no universal
+  favorable node and leaves a two-sign boundary residual.
+- [x] Added 2026-07-15 — Do not extend the cylinder-pair implementation to
+  recursive neighboring no-lift depth after R30; any intercept-aware extension
+  requires a separately proved factor theorem.
+- [x] Added 2026-07-15 — Run one bounded metadata-only ordered-Christoffel
+  coverage audit on forced cap segments, recording node dimensions,
+  $(v_2(\Omega),v_3(\Omega))$, first favorable depth, directive prefixes, and
+  the prior $b=0$ cases; close the neighboring-pair excursion after its exact
+  zero-coverage classification.
+- [x] Added 2026-07-15 — Close the neighboring-pair ray-recurrence search after
+  R30–R31; do not launch another modular search without a structured
+  obstruction interface and exact predicate.
+- [x] Added 2026-07-15 — Run one bounded streaming round for the exact R32
+  support budget, lower/upper quarter-contact scalar classifier, and R33
+  divisibility/size alternatives; report one compact factual summary.
+- [ ] Added 2026-07-15 — After a pinned-representative ray recurrence or a
+  mechanical-suffix residue family is specified, define a neutral finite panel
+  with exact fields and an obstruction predicate before launching computation.
+- [ ] Added 2026-07-15 — If an eventual uniform theorem begins above
+  $u=1.375\times10^{11}$, specify and run a streaming finite certificate only
+  for the intervening theorem-defined domain, then return that certificate
+  packet for theory review.
 
-The intended closure architecture is a uniform obstruction for $n\ge N_0$, a
-finite certificate below $N_0$, and basin entry below $X_{\mathrm{IA}}$, with
-$X_{\mathrm{known}}\ge X_{\mathrm{IA}}$ supplied by an imported verification
-theorem.
+The intended closure architecture is a uniform obstruction forcing some
+coordinate below a symbolic finite basin cutoff $X$, followed by a finite
+closure certificate. The current Barina and Hercher bounds provide the
+strongest available numerical instantiation but should not determine the
+response theorem. A new finite certificate is conditional, not a default
+stage.
 Do not target a genuine Layer 0 survivor row without a specific unresolved
 mechanism that cannot be decided by this architecture.  Survivor-scale
 computation requires an explicit written justification before it is added
@@ -108,17 +205,16 @@ here.
 - [x] Added 2026-07-14 — Reconcile the canonical merged AB proof's debt table
   with later Layer 2 result claims; do not cite AB exclusion until the conflict
   is resolved.
-- [ ] Added 2026-07-14 — Archive the pre-isolation IA directions after the
-  first theory-agent analysis of the new algebra and proposed uniform
-  obstruction; do not archive the interim reset prematurely.
+- [x] Added 2026-07-15 — Incorporate the first post-isolation theory-agent
+  review without treating its theorem-ladder refinements as a program reset.
 - [x] Added 2026-07-14 — Publish an interim canonical IA rewrite around
   structural amplification, sparse residue/carry cells, and replaceable ABC,
   selector, and RLL modules.
 - [x] Added 2026-07-14 — Leave one canonical current directions file and one
   compact current debt matrix.
-- [ ] Added 2026-07-15 — Promote the interim directions to a final current
-  architecture, and archive superseded strategies, only after theory-agent
-  analysis identifies a credible uniform obstruction and onset $N_0$.
+- [ ] Added 2026-07-15 — Promote the interim directions to a stable current
+  architecture only after the pinned-representative or prefix–bulk–suffix
+  obstruction is established beyond the proposal stage.
 
 ## P1 — Research Document Integrity
 
@@ -146,6 +242,10 @@ Added 2026-07-13; retained 2026-07-14.
 - [ ] Added 2026-07-13 — Add a lightweight research-doc audit covering row
   domain, rooted/necklace distinction, theorem status, empirical labels,
   canonical links, and archived-source use.
+- [ ] Added 2026-07-15 — Classify and repair the broader Markdown link-audit
+  backlog (`136` unresolved links at audit time), separating incorrect current
+  paths from archived references and genuinely absent generated or
+  `working_data/` artifacts.
 - [ ] Added 2026-07-13 — Re-read non-archived IA documents after the program
   reorientation and consolidate remaining inconsistencies here.
 - [ ] Added 2026-07-14 — Keep the theory-result index synchronized when a
