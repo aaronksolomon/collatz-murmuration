@@ -1,0 +1,7 @@
+record_type,population,degree_min,degree_max,degree_of_max,candidates_evaluated,above_sub_two_n_target,above_r44_target,max_mahler_grid,max_c1,max_d1,max_c2,independent_root_mahler,seed,grid_size,notes
+panel,all endpoint triples c1<d1<c2<B,4,20,19,4845,3856,4518,1.94072558986971,5,9,10,,20260717,4096,exhaustive finite endpoint census
+panel,uniform distinct endpoint triples at B=64,64,64,64,1000,985,997,1.90179579350305,24,40,44,,20260717,4096,reviewed sample without replacement
+panel,uniform distinct endpoint triples at B=128,128,128,128,1000,998,999,1.87995028508429,22,106,122,,20260717,4096,reviewed sample without replacement
+panel,uniform distinct endpoint triples at B=256,256,256,256,1000,1000,1000,1.88386661298014,116,140,240,,20260717,4096,reviewed sample without replacement
+witness,J=[1 2) union [4 6),6,6,6,1,1,1,1.65377127020514,1,2,4,1.65377127020515,20260717,4096,first small-degree witness above both diagnostic targets
+witness,Q(X)=X^16-X^10+X^6-X^5+1,16,16,16,1,1,1,1.90179579265794,6,10,11,1.90179579265795,20260717,4096,Q(X^s) remains a two-interval polynomial and preserves Mahler measure
