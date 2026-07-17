@@ -2,7 +2,9 @@ from __future__ import annotations
 
 import csv
 import json
+import math
 import random
+from itertools import combinations
 
 import pytest
 
@@ -63,6 +65,47 @@ def test_green_profile_reconstructs_floor_ratio() -> None:
 
     assert green_ratio == pytest.approx(direct_ratio, abs=2e-12)
     assert sum(green.pi_root) == pytest.approx(1.0)
+
+
+def test_canonical_green_weights_and_plateau_compression() -> None:
+    word = (1, 1, 0, 0, 1, 0)
+    canonical = canonical_word(word)
+    u = len(canonical.gaps)
+    z = sum(canonical.gaps)
+    green = green_profile(canonical.bridge, z)
+    weights = tuple(2 ** (phase + (phase * z) // u) * 3 ** (u - 1 - phase) for phase in range(u))
+    total_weight = sum(weights)
+    expected_pi = tuple(weight / total_weight for weight in weights)
+
+    assert green.pi_root == pytest.approx(expected_pi)
+
+    plateau_heads = [0]
+    plateau_heads.extend(phase for phase in range(1, u) if canonical.gaps[phase - 1] > 0)
+    plateau_lengths = [
+        (plateau_heads[(index + 1) % len(plateau_heads)] - head) % u or u for index, head in enumerate(plateau_heads)
+    ]
+    compressed = 3.0 * sum(
+        green.pi_root[head] * 2 ** (-canonical.bridge[head]) * (1.0 - (2.0 / 3.0) ** length)
+        for head, length in zip(plateau_heads, plateau_lengths, strict=True)
+    )
+    direct = sum(left * right for left, right in zip(green.pi_root, green.q_values, strict=True))
+
+    assert compressed == pytest.approx(direct)
+
+
+def test_q2_is_below_four_times_block_count_on_small_ab_rows() -> None:
+    for n in range(4, 11):
+        for u in range(math.ceil(n / 2), n):
+            z = n - u
+            if not (z <= u < 2 * z and 2**n > 3**u):
+                continue
+            for one_positions in combinations(range(n), u):
+                one_position_set = set(one_positions)
+                word = tuple(int(index in one_position_set) for index in range(n))
+                canonical = canonical_word(word)
+                block_count = sum(gap > 0 for gap in canonical.gaps)
+
+                assert canonical.q2 < 4 * block_count
 
 
 def test_probe_extracts_zone_and_streams_profiles(tmp_path) -> None:
