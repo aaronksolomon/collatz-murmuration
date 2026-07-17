@@ -68,7 +68,7 @@ glossary is [`symbol-glossary.md`](symbol-glossary.md).
 
 ### 1.1 Lagarias rational-cycle framework
 
-Source: [`cycles.md`](cycle-bounds/cycles.md).
+Source: [`cycle-bounds-results.md`](cycle-bounds/cycle-bounds-results.md), Part I.
 
 - **Unique rational cycle.** — *Imported proved (Lagarias).* Let
   $w\in\{0,1\}^n$ contain $u$ ones and suppose $D\ne0$. The branch composition
@@ -92,7 +92,7 @@ Source: [`cycles.md`](cycle-bounds/cycles.md).
 
 ### 1.2 Cyclic lattice theorem
 
-Source: [`cyclic-matrix-lattice-program.md`](cycle-bounds/cyclic-matrix-lattice-program.md).
+Source: [`cycle-bounds-results.md`](cycle-bounds/cycle-bounds-results.md), Part II.
 
 - **Cyclic Smith normal form.** — *Proved.* Let $A_w\in M_n(\mathbb Z)$ be
   the cyclic matrix of
@@ -136,7 +136,7 @@ Source: [`cyclic-matrix-lattice-program.md`](cycle-bounds/cyclic-matrix-lattice-
 
 ### 1.3 AB minimax
 
-Source: [`ab-minimax-proof.md`](ab-minimax/ab-minimax-proof.md).
+Source: [`ab-minimax-results.md`](ab-minimax/ab-minimax-results.md).
 
 - **AB Minimax Theorem.** — *Proved.* Fix $n,u$ with $z=n-u$,
   $z\le u<2z$, and $D>0$. Put
@@ -156,7 +156,7 @@ Source: [`ab-minimax-proof.md`](ab-minimax/ab-minimax-proof.md).
 
 ### 1.4 Finite cycle-length theorem
 
-Source: [`cycle-length-bound-standalone.md`](cycle-bounds/cycle-length-bound-standalone.md).
+Source: [`cycle-bounds-results.md`](cycle-bounds/cycle-bounds-results.md), Part III.
 
 Define
 
@@ -805,6 +805,90 @@ L_0=L_u=0.
   families. This blocks finite-basin collapse by singleton Green response
   alone, but is not an integer-cycle exclusion.
 
+- **Exact dyadic bridge-mass ceiling (W1).** — *Proved from R35–R36.* For every
+  legal canonical bridge in the positive-denominator AB strip,
+
+  ```math
+  \frac{m(L)}{m_A}
+  \le\sum_p2^{-L_p}\pi_0(p)
+  <\frac{4\Lambda_{n,u}}{S_u(\Lambda_{n,u})}Q_2(L)
+  <\frac{8\Lambda_{n,u}}nQ_2(L).
+  ```
+
+  The exact basin test still requires the product with $m_A$. Source:
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+
+- **Low-height mass identity (W2).** — *Proved.* For
+  $N_h(L)=|\{p:L_p<h\}|$,
+
+  ```math
+  Q_2(L)=\sum_{h\ge1}2^{-h}N_h(L).
+  ```
+
+  Source:
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+
+- **Exact two-block necklace floor (W3).** — *Proved.* For
+  $w=[1^a0^b1^c0^d]$ with positive block lengths and $u=a+c$,
+
+  ```math
+  \rho_{\min}(w)
+  =\min\{R(a,b,c),R(c,d,a)\},
+  \qquad
+  R(a,b,c)=3^u-2^a3^c+2^{a+b}(3^c-2^c).
+  ```
+
+  Source:
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+
+- **Uniform two-block floor ceiling (W4).** — *Proved from W3.* Every
+  positive-denominator two-one-run necklace in the AB strip satisfies
+
+  ```math
+  \rho_{\min}(w)\le3^u(1+\sqrt{\Lambda_{n,u}}),
+  \qquad
+  \frac{m(w)}{m_A}
+  <\frac{12(1+\sqrt{\Lambda_{n,u}})}n.
+  ```
+
+  Its exact sufficient basin predicate is
+  $(1+\sqrt{\Lambda_{n,u}})/(\Lambda_{n,u}-1)<X_{\mathrm{IA}}$.
+  Source:
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+
+- **Cyclic block-count ceiling (W5).** — *Proved.* If a necklace has $k$
+  cyclic one-runs, then
+
+  ```math
+  \rho_{\min}(w)\le3^uS_k(\Lambda_{n,u}),
+  \qquad
+  \frac{m(w)}{m_A}
+  <\frac{6S_k(\Lambda_{n,u})}{S_u(\Lambda_{n,u})}.
+  ```
+
+  The proof roots after a maximal centered log-multiplier prefix.  For bounded
+  $\Lambda_{n,u}$, every $k=o(u)$ family has vanishing relative floor
+  $O(k/u)$. Source:
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+
+- **Few-low-contact bridge ceiling (W6).** — *Proved from W1–W2.* If a legal
+  canonical bridge has at most $B$ phases below height $H$, then
+
+  ```math
+  Q_2(L)\le B+(u-B)2^{-H}.
+  ```
+
+  For $H=\lceil\log_2u\rceil+s$ this yields
+
+  ```math
+  \frac{m(L)}{m_A}
+  <\frac{8\Lambda_{n,u}}n(B+2^{-s}).
+  ```
+
+  Its contrapositive forces every higher-floor survivor to have more than
+  $B$ low bridge contacts. Source:
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+
 - **Knight one-defect reverse-root residual (R37).** — *Proved from Knight's
   exact cancellation and R34.* In a coprime row, let $q=u^{-1}\pmod n$ be the
   rotation carrying the upper-Christoffel high word to its reverse. For a
@@ -825,6 +909,133 @@ L_0=L_u=0.
   Knight's exact power-of-two contradiction thus becomes a sparse
   three-monomial congruence, not a stable analytic margin. R37 is a necessary
   filter, not yet an exclusion.
+
+- **One-variable Knight polynomial and reversal discrepancy (R38).** — *Proved
+  from R37.* In a coprime row choose $q,k$ with $qu-kn=1$ and put
+  $\gamma=2^q3^{-k}\pmod D$. Then
+
+  ```math
+  \gamma^u\equiv2,
+  \qquad
+  \gamma^n\equiv3\pmod D,
+  ```
+
+  so all $2$-$3$ monomials reduce to powers of $\gamma$. For a legal singleton,
+  the displayed and reverse-aligned discrepancies satisfy
+
+  ```math
+  \delta=pz\bmod u,
+  \qquad
+  \delta_q=\delta+1-n,
+  ```
+
+  and legality is exactly $1\le\delta<z$. R37 therefore reduces to
+
+  ```math
+  \gamma^{\delta+1}-\gamma+1\equiv0\pmod D.
+  ```
+
+  Hence every prime $r\mid D$ must satisfy
+  $\operatorname{ord}_r(\gamma)\nmid\delta$. This is a one-parameter necessary
+  condition, not yet a uniform exclusion.
+
+- **Short-side Knight polynomial and opposite-edge filter (R39).** — *Proved
+  from R38.* With $m=z-\delta$, the R38 polynomial is equivalent to
+
+  ```math
+  2\gamma^m-2\gamma^{m-1}-3\equiv0\pmod D.
+  ```
+
+  Hence every legal coprime singleton has a necessary polynomial of degree at
+  most $\lceil z/2\rceil$. At $\delta=z-1$, this gives
+  $\gamma=5/2$ modulo $D$ and the exact radical filter
+
+  ```math
+  \operatorname{rad}(D)
+  \mid\gcd(5^u-2^{u+1},5^n-3\cdot2^n).
+  ```
+
+- **Complete exclusion of the coprime $\delta=1$ singleton family (R40).** —
+  *Proved from R38.* The cyclotomic condition
+  $\gamma^2-\gamma+1=0$ forces every prime divisor of $D$ to be $7$, hence
+  $D=7^a$. Reduction modulo $3$ makes $n$ even. But the two possible roots
+  $\gamma=3,5$ modulo $7$, together with $\gamma^u=2$ and $\gamma^n=3$, force
+  $n\equiv1$ or $5\pmod6$. Thus no integer-admissible singleton exists in any
+  coprime row with $pz\bmod u=1$. This is the first complete coprime singleton
+  remainder family excluded by the Knight-polynomial mechanism; R17's earlier
+  $p=1$ exclusion has different scope.
+
+- **Exact fixed-boundary-distance resultant divisibility (R41).** — *Proved
+  from R38–R39.* For fixed $m=z-\delta$, put
+
+  ```math
+  P_m(X)=2X^m-2X^{m-1}-3,
+  ```
+
+  ```math
+  U_m(u)=\operatorname{Res}_X(P_m(X),X^u-2),
+  \qquad
+  V_m(z)=\operatorname{Res}_X(P_m(X),2X^z-3).
+  ```
+
+  Every integer-admissible coprime singleton satisfies
+
+  ```math
+  D\mid U_m(u),
+  \qquad
+  D\mid V_m(z).
+  ```
+
+  At $m=1$, this strengthens R39 to
+
+  ```math
+  D\mid\gcd(5^u-2^{u+1},5^n-3\cdot2^n).
+  ```
+
+  This is a necessary filter, not an asymptotic exclusion; the proposed
+  $S$-unit or recurrence-gcd bound remains unaudited.
+
+- **Exact exclusion of every noncoprime singleton row (R42).** — *Proved.* If
+  $d=\gcd(n,u)>1$, then $D=(2^{n/d}-3^{u/d})S_d$ and
+  $M_{u,z}=S_dM_{u/d,z/d}$. Singleton admissibility would force
+  $S_d\mid\omega_p/2$, impossible because $S_d>1$ is coprime to $6$ while
+  $\omega_p/2$ is $2$-$3$-smooth.
+
+- **Dual singleton resultants and size bounds (R43).** — *Proved.* In a
+  coprime row, singleton admissibility forces divisibility by both the
+  $\delta$-side resultant of $X^{\delta+1}-X+1$ with $X^u-2$ and the
+  complementary $m$-side resultant of $2X^m-2X^{m-1}-3$ with $2X^z-3$.
+  Both are nonzero and have the uniform Mahler-measure bounds stated in the
+  constrained-$\rho$ results file. At $m=1$ this gives
+  $D\mid5^z-3\cdot2^{z-1}$.
+
+- **Complete coprime singleton exclusion (R44).** — *Proved conditional on the
+  imported Barina basin.* The cycle-row cone and dual resultants give a
+  necessary nonzero resultant below $3\cdot2^{0.951n}$. CC-R11 gives
+  $D>10^{-3}n^{-13.3}2^n$, so divisibility is impossible for $n\ge3423$.
+  The standalone finite cycle theorem CB-R8 covers every $n<3423$.
+
+- **Complete singleton-bridge exclusion (R45).** — *Proved conditional on the
+  imported Barina basin.* R42 excludes all noncoprime singleton rows and R44
+  excludes all coprime singleton rows. No legal singleton bridge can encode a
+  nontrivial positive integer Collatz cycle.
+
+- **Universal noncoprime geometric-cofactor gate (R46).** — *Proved.* For
+  every legal bridge in a row with $d=\gcd(n,u)>1$, admissibility forces
+  $S_d\mid\Delta(L)$. Singleton exclusion is the cancellation-free rank-one
+  instance; higher-rank loss sums may cancel modulo $S_d$.
+
+- **Universal coprime bridge Laurent polynomial (R47).** — *Proved.* With
+  $r_t=tz\bmod u$ and the R38 unit $\gamma$, every legal bridge satisfies
+
+  ```math
+  F(L)\equiv\gamma^{n(u-1)}
+  \sum_{t=0}^{u-1}\gamma^{-(r_t+uL_t)}\pmod D.
+  ```
+
+  Hence admissibility is exactly the vanishing of this Laurent polynomial at
+  $\gamma$. Structural compression is still required: the raw expression has
+  $u$ terms.
 
 ---
 
@@ -1357,29 +1568,36 @@ given for every table. Results already stated precisely above are not repeated.
 
 ### 9.1 AB minimax proof chain
 
-Source: [`ab-minimax-proof.md`](ab-minimax/ab-minimax-proof.md).
+Source: [`ab-minimax-results.md`](ab-minimax/ab-minimax-results.md).
 
 | Canonical name | Proof status |
 |---|---|
-| Lemma 1 — Zero Defects Ascend | Proved |
-| Lemma 2 — Long One-Runs Ascend After Zero Cleanup | Proved |
-| Corollary 3 — Reduction to $A/B$ Words | Proved |
-| Lemma 4 — Ceiling Root | Proved |
-| Lemma 5 — Mechanical Equality Case | Proved |
-| Proposition 6 — Sharp Inner $A/B$ Minimax | Proved |
+| AB-R1 — Minima Occur at $01$ Boundaries | Proved |
+| AB-R2 / Lemma 1 — Zero Defects Ascend | Proved |
+| AB-R3 / Lemma 2 — Long One-Runs Ascend After Zero Cleanup | Proved |
+| AB-R4 / Corollary 3 — Reduction to $A/B$ Words | Proved |
+| AB-R5 / Lemma 4 — Ceiling Root | Proved |
+| AB-R6 / Lemma 5 — Mechanical Equality Case | Proved |
+| AB-R7 / Proposition 6 — Sharp Inner $A/B$ Minimax | Proved |
+| AB-R8 — AB Minimax Theorem | Proved; stated in §1.3 above |
 
 ### 9.2 Finite cycle-bound proof chain
 
-Source: [`cycle-length-bound-standalone.md`](cycle-bounds/cycle-length-bound-standalone.md).
+Source: [`cycle-bounds-results.md`](cycle-bounds/cycle-bounds-results.md), Part III.
 
 | Canonical name | Proof status |
 |---|---|
-| Lemma M — Monotonicity in $u$ | Proved; stated in §1.4 above |
-| Lemma 1 — Direct AB Envelope | Proved; stated in §1.4 above |
-| Lemma 2 — Finite Best-Approximation Reduction | Proved |
-| Lemma 3 — Exact Continued-Fraction Certificate | Computer-assisted proved |
-| Lemma 4 — Threshold Inequality | Proved |
-| Finite Cycle Exclusion Corollary | Proved conditional on the imported Barina verification |
+| CB-R1 / Lemma M — Monotonicity in $u$ | Proved; stated in §1.4 above |
+| CB-R2 — Top-Row AB-Strip Placement | Proved |
+| CB-R3 / Lemma 1 — Direct AB Envelope | Proved; stated in §1.4 above |
+| CB-R4 / Lemma 2 — Finite Best-Approximation Reduction | Imported classical theorem with repository application proved |
+| CB-R5 / Lemma 3 — Exact Continued-Fraction Certificate | Computer-assisted proved |
+| CB-R6 / Lemma 4 — Certified Threshold Inequality | Computer-assisted proved |
+| CB-R7 — Finite Row-Floor Bound | Computer-assisted proved; stated in §1.4 above |
+| CB-R8 — Finite Cycle Exclusion | Proved conditional on the imported Barina verification |
+| CB-R9 — Exact Endpoint of the Present Direct-Envelope Certificate | Computer-assisted proved by exact rational arithmetic |
+| CB-R10 — Simons–de Weger Unconditional Cycle-Length Bound | Imported proved |
+| CB-R11 — Hercher–Barina Combined Lower Bound | Imported proved theorem combined with imported exact computational verification |
 
 ### 9.3 Canonical constrained-$\rho$ foundations and certificates
 
@@ -1611,13 +1829,40 @@ empirical rather than a proof.
 
 | Canonical name | Proof status | Source |
 |---|---|---|
-| Barina Verified Basin below $2^{71}$ | Imported exact computational verification | [`cycle-length-bound-standalone.md`](cycle-bounds/cycle-length-bound-standalone.md) |
+| Barina Verified Basin below $2^{71}$ | Imported exact computational verification | [`cycle-bounds-results.md`](cycle-bounds/cycle-bounds-results.md), Part III |
 | Hercher Theorem 27 — $\delta<(K+L)/K<\delta+1/(4\log(2)X_0)$ | Imported proved | [`hercher.md`](hercher/hercher.md) |
 | Hercher Corollary 29 — If $X_0\ge1536\cdot2^{60}=3\cdot2^{69}$, then every nontrivial cycle contains more than $1.375\cdot10^{11}$ odd members | Imported proved | [`hercher.md`](hercher/hercher.md) |
 | Steiner No-Circuit Theorem | Imported proved | [`knight-high-cycle-bridge.md`](hercher/knight-high-cycle-bridge.md) |
 | Upper-Christoffel High-Cycle Identification | Imported proved | [`knight-high-cycle-bridge.md`](hercher/knight-high-cycle-bridge.md) |
 | AB Boundary Characterization, $r=0$ for $A/B$ words | Proved | [`hercher2.md`](hercher/hercher2.md) |
 | Exponential Squeeze from Torus Closure | Proved | [`torus-cycle-closure-equation.md`](torus-analytic/torus-cycle-closure-equation.md) |
+
+### 9.13 Classical cycle and cyclic-lattice supporting chains
+
+Source: [`cycle-bounds-results.md`](cycle-bounds/cycle-bounds-results.md),
+Parts I–II.
+
+| Canonical label and name | Proof status |
+|---|---|
+| CC-R1 — Exact Affine Composition | Proved |
+| CC-R2 — Adjacent-Root Recurrence | Proved |
+| CC-R3 — Unique Rational Cycle for Every Parity Vector | Imported proved; repository derivation included; stated in §1.1 |
+| CC-R4 — Reduced Denominator | Imported proved; elementary derivation included |
+| CC-R5 — One-Root Integer-Cycle Criterion | Proved from the imported framework; stated in §1.1 |
+| CC-R6 — Sign and Positive-Denominator Condition | Proved |
+| CC-R7 — Repetition Does Not Create a New Primitive Cycle | Proved |
+| CC-R8 — Cyclic Linear-System Formulation | Proved |
+| CC-R9 — Irreducible Rational-Cycle Count | Imported proved |
+| CC-R10 — Effective Denominator Lower Bound | Imported proved |
+| CC-R11 — Explicit Two-Log Denominator Lower Bound | Imported proved |
+| ML-R1 — Cyclic Determinant | Proved |
+| ML-R2 — Forced-Chain Cofactor Form | Proved |
+| ML-R3 — Unit Penultimate Determinant Divisor | Proved |
+| ML-R4 — Cyclic Smith Normal Form | Proved; stated in §1.2 |
+| ML-R5 — Complete Lattice-Membership Obstruction | Proved |
+| ML-R6 — Adjugate Cokernel Character | Proved |
+| ML-R7 — Generalized Affine Divisor Criterion | Proved; stated in §1.2 |
+| ML-R8 — Generalized Primitive-Cycle Classification | Proved as an exact criterion; stated in §1.2 |
 
 ---
 

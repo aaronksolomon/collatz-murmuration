@@ -10,10 +10,13 @@ guide documentation and extraction work.
 The current program is obstruction-first rather than ABC-first.  A potential
 integer-cycle necklace is represented by one canonical maximum-walk AB-floor
 bridge with an exact weighted loss and one required residue modulo $2D$.  The
-zero bridge is excluded by Knight plus primitivity. The main target is now to
-combine universal first-defect pinning, F8 prefix/suffix pinning, canonical
-rooted loss, root-competition loss, and residual contact/carry structure
-against every nonzero legal primitive bridge attaining the required residue.
+zero bridge is excluded by Knight plus primitivity. R42–R45 now exclude every
+legal singleton bridge, conditional on Barina's verified basin: noncoprime
+rows by an exact geometric cofactor, and coprime rows by dual resultants with
+explicit onset $n=3423$ plus the standalone finite cycle theorem below that
+onset. The main sparse target is now rank two: one interval or two laminar
+sources, using exact Green superposition together with a cofactor,
+elimination/resultant, or proved arithmetic interface.
 
 The intended closure is a uniform theorem on the imported cycle domain
 $u>1.375\times10^{11}$ forcing some coordinate below
@@ -506,7 +509,7 @@ $b\mapsto \rho(b)\bmod q^a$ differ from random residue behavior?
 
 Existing base:
 
-- `cycle-bounds/cyclic-matrix-lattice-program.md` proves the fixed-word integer obstruction
+- `cycle-bounds/cycle-bounds-results.md` proves the fixed-word integer obstruction
   is a single cyclic quotient condition;
 - `torus-analytic/analytic-residue-bridge.md` frames primewise residue distribution and finite
   Fourier coefficients;
@@ -727,13 +730,14 @@ arithmetic to rule out positive integer cycles.
 
 Current written sources:
 
-- `cycle-bounds/cycles.md`
+- `cycle-bounds/cycle-bounds-results.md`
 - `rho-cascade/rho-dyadic-affine-cascade.md`
 - `rho-local-ladder/rho-local-ladder-proof-work.md`
+- `ab-minimax/ab-minimax-results.md`
 - `ab-minimax/ab-minimax-proof.md`
 - `ab-minimax/ab-minimax-development-notes.md`
 - `ab-minimax/ab-minimax-cross-session-insights.md`
-- `cycle-bounds/cycle-length-bound-proof.md`
+- `cycle-bounds/cycle-length-bound-standalone.md`
 - `cycle-bounds/cycle-length-bounds-reference.md`
 
 Package and tool surface:
@@ -839,6 +843,7 @@ structure worth studying on its own terms.
 
 Current written sources:
 
+- `cycle-bounds/cycle-bounds-results.md`
 - `cycle-bounds/cyclic-matrix-lattice-program.md`
 - `generalized-cycles/generalized-cycle-row-guided-hits.md`
 - `generalized-cycles/3xq-cycle-fiber-map-primitive-small.md`

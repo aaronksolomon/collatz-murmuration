@@ -33,23 +33,23 @@ Topic subfolders (each has its own `README.md`):
   modernization tasks in `TODO.md`.
 - `thread-map.md` summarizes the durable research themes extracted from the
   notebook inventory and points to the current source notes.
-- `cycle-bounds/cycles.md` gives the rational-cycle framework, integer criterion, package
-  routine map, and current cycle-length status.
-- `ab-minimax/ab-minimax-proof.md` contains the current proof of the AB minimax theorem.
+- `results-file-standard.md` defines the canonical theorem-facing document
+  format and its relationship to work, proof, and directions files.
+- `cycle-bounds/cycle-bounds-results.md` gives the canonical directory-level
+  rational-cycle, cyclic matrix/lattice, and finite cycle-bound result library.
+- `ab-minimax/ab-minimax-results.md` gives the canonical AB minimax results;
+  `ab-minimax/ab-minimax-proof.md` retains the expanded proof.
 - `ab-minimax/ab-minimax-development-notes.md` preserves the exploratory route, proof
   attempts, and supporting observations behind the theorem.
 - `ab-minimax/ab-minimax-cross-session-insights.md` preserves newer proof observations
   promoted from `tmp/`, including ballot-condition and BA-to-AB transfer ideas
   that may be folded into the development notes later.
-- `cycle-bounds/cycle-length-bound-proof.md` gives the concise finite-range proof through
-  $114{,}208{,}327{,}603$ under the current $2^{71}$ verification threshold.
-- `cycle-bounds/cycle-length-bound-standalone.md` is a more paper-like version of that
-  finite-range result.
+- `cycle-bounds/cycle-length-bound-standalone.md` is the expanded paper-style
+  proof of the finite-range section of `cycle-bounds-results.md`.
 - `cycle-bounds/cycle-length-bounds-reference.md` preserves the longer computational and
   continued-fraction development notes.
-- `cycle-bounds/cyclic-matrix-lattice-program.md` records the sparse cyclic matrix /
-  integer-lattice formulation of cycle candidates, including the Smith normal
-  form observation and possible experiment paths.
+- `cycle-bounds/cyclic-matrix-lattice-program.md` preserves the matrix/lattice
+  experiments, heuristics, and possible research paths.
 - `integer-admissibility/constrained-rho-families/constrained-rho-families-results.md` defines the
   active canonical AB-rooted $\rho$ and attainable floor-loss problem.  It
   imports the Lagarias cycle criterion and Smith normal form infrastructure,
@@ -71,7 +71,7 @@ Topic subfolders (each has its own `README.md`):
   censuses and statistically documented samples. It records population,
   method, uncertainty, provenance, and interpretation boundaries and keeps
   exploratory probe output out of canonical empirical claims.
-- `integer-admissibility/word-floor-distribution/` is the parallel IA thread
+- `integer-admissibility/word-floor-exclusion/` is the parallel IA thread
   for average/bulk word floors and the adversarial high-floor tail. It links
   random fixed-row baselines and supplied-window quantiles to R35–R36 dyadic
   bridge mass, RLL shell localization, and constrained-$\rho$ tail cleanup.
