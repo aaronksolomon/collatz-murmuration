@@ -15,6 +15,9 @@ Primary reference:
   349(3), 2026, Article 114812,
   <https://www.sciencedirect.com/science/article/pii/S0012365X25004200>.
 
+Local research copy:
+`working_data/references/knight-collatz-high-cycles.pdf`.
+
 ## Mapping To Project Notation
 
 Knight works with the accelerated Collatz map
@@ -73,6 +76,76 @@ upper Christoffel word is a rotation of the same word.  For an actual positive
 integer cycle, all cycle members would be integers, so the high-cycle word and
 its reversed/rotated root impose simultaneous integer constraints.  Knight's
 argument shows that those constraints cannot hold for a nontrivial high cycle.
+
+### Exact proof anatomy
+
+Knight's no-integer theorem is not a bound with positive slack. For an
+aperiodic upper Christoffel word, write
+
+```math
+v_h=1c0,
+\qquad
+v_h^R=0c1,
+```
+
+where $c$ is the common central word. Knight obtains
+
+```math
+f(v_h)=\frac{2g(c)+3^{x-1}}{2^k-3^x},
+\qquad
+f(v_h^R)=\frac{6g(c)+2^{k-1}}{2^k-3^x}.
+```
+
+If both cycle members were integers, then so would be
+
+```math
+3f(v_h)-f(v_h^R)+1
+=\frac{2^{k-1}}{2^k-3^x}.
+```
+
+The denominator is odd and greater than one, so it cannot divide the power of
+two. This exact reversal cancellation is Theorem 5.4's contradiction.
+
+The paper's bounds occur earlier and play a different role. Theorem 4.9,
+imported from Halbeisen and Hungerbühler for
+$k=\lceil x\log_2 3\rceil$, bounds the size of the high-cycle member. Remark
+4.8 uses high-cycle maximality and a verified finite range to illustrate a
+lower bound on the number of odd members in any hypothetical cycle. Neither
+result supplies a margin in the proof of Theorem 5.4. The paper explicitly
+emphasizes that the high-cycle nonintegrality proof requires no deep lower
+bound on $2^k-3^x$.
+
+For the singleton program, the high-cycle upper bound transfers automatically
+because the Christoffel floor is the fixed-row maximum; it gives no new
+one-defect exclusion. The high-cycle lower bound does not transfer merely from
+maximality, while R36 supplies the relevant replacement by showing that the
+singleton floor remains within relative $O(1/u)$ of the mechanical floor near
+criticality. Together these are size orientation, not an integer barrier.
+
+### Exact singleton variation
+
+For a legal singleton adjacent to the Christoffel word, retain Knight's
+reverse rotation $q=x^{-1}\pmod k$. The singleton changes the numerator by one
+negative $2$-$3$ monomial at each of the original and reverse-aligned roots.
+In the notation of constrained-$\rho$ result R37,
+
+```math
+3\rho(s_p)-\rho(s_p^{(q)})+D
+=2^{k-1}-3E_0+E_q.
+```
+
+Thus singleton integer admissibility requires
+
+```math
+D\mid2^{k-1}-3E_0+E_q.
+```
+
+The pure power-of-two contradiction does not survive the first adjacent
+defect. What survives is a sparse three-monomial modular residual. Any
+near-Knight singleton extension must exclude that congruence or combine it
+with another cylinder/contact condition; comparing an unspecified positive
+"Knight margin" with the Green correction is not faithful to the published
+proof.
 
 Important distinction for this project:
 
