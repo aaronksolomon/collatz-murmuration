@@ -5,6 +5,20 @@ Source ledgers: [`abc-layer2-work.md`](./abc-layer2-work.md),
 [`abc-layer2-work-02.md`](./abc-layer2-work-02.md),
 [`abc-layer2-work-03.md`](./abc-layer2-work-03.md)
 
+Notation repair (2026-07-17): the Layer 1 mechanical support gap imported by
+Layer 2 is written $\mathfrak g_j$. Earlier ledgers and archived proofs use
+$g_j$ for the same support gap. Plain $g_j$ is reserved in current IA
+documents for the closure gap $(R_j-X_j)/H$. Local baseline-clearance gaps
+$h_A^0(s)=x_s^0-m_A^0$ in R7 and related results are centered baseline heights;
+earlier Layer 2 results and ledgers call the same quantity $g_s^0$. In R24,
+$\widehat H_t=H_{i_h+t}$ is the reindexed additive run source; earlier results
+and ledgers use $h_t$ for that source.
+The AB parent-anchor admissibility interval is $\mathcal A_p$, while
+$\mathcal M_p$ is reserved for the selector harmful-middle interval; older
+Layer 2 and selector documents may use $H_p$ for either object.
+The comparison height is $h_A^{\mathrm{cmp}}(t)=x_t-(1+\epsilon)m_A$;
+earlier Layer 1/2 results and ledgers use $h_t$.
+
 > **Scope note (2026-07-09).**  These results establish a conditional
 > obstruction inside the parent-anchor channel derived from the AB mechanical
 > word for selected near-critical row families.  The obstruction applies to the
@@ -48,19 +62,20 @@ Status tags follow the taxonomy of the timestamped safeguard note
 The setting throughout is:
 
 ```math
-p = P+2,
+p = U_{\mathrm{par}}+2,
 \qquad
 b = p+h,
 \qquad
 t = 2,
 \qquad
-\mu = \frac{2^P}{\Pi_*} + \epsilon,
+\mu = \frac{2^{U_{\mathrm{par}}}}{\Pi_*} + \epsilon,
 \qquad
 \chi = \frac{C_*}{\Pi_*},
 ```
 
-where $P/Q$ is a continued-fraction parent, $(P, \Pi_*, C_*)$ is the fixed
-parent-anchor segment $2\to p$, and $\epsilon$ is the centered-gate parameter.
+where $U_{\mathrm{par}}/V_{\mathrm{par}}$ is a continued-fraction parent,
+$(U_{\mathrm{par}}, \Pi_*, C_*)$ is the fixed parent-anchor segment $2\to p$,
+and $\epsilon$ is the centered-gate parameter.
 Layer 1 results R1–R12 and the handoff object are recorded in
 [`abc-layer1-results.md`](../layer1/abc-layer1-results.md).
 
@@ -103,23 +118,23 @@ integer slack numerator.  They are the same obstruction, not independent
 diagnostics.
 
 **Derivation** (ledger §§15.2, 16.1).  With $A_{p,t} > 0$, the cleared center
-lower comparison reads $A_{p,t} Q \ge \Pi_t \Pi_p h_t - B_{p,t}$, so the center
+lower comparison reads $A_{p,t} Q \ge \Pi_t \Pi_p h_A^{\mathrm{cmp}}(t) - B_{p,t}$, so the center
 lower endpoint is
-$\alpha^{\mathrm{ctr}}_{p,t} = \lceil (\Pi_t\Pi_p h_t - B_{p,t})/A_{p,t} \rceil$.
+$\alpha^{\mathrm{ctr}}_{p,t} = \lceil (\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t) - B_{p,t})/A_{p,t} \rceil$.
 Since $\beta_p \in \mathbb Z$, it can be moved inside the ceiling:
 
 ```math
 \Gamma^{\mathrm{ctr}}_{p,t}
 =
 \left\lceil
-\frac{\Pi_t\Pi_p h_t - B_{p,t} - A_{p,t}\beta_p}{A_{p,t}}
+\frac{\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t) - B_{p,t} - A_{p,t}\beta_p}{A_{p,t}}
 \right\rceil
 =
 \left\lceil -\frac{\Phi^{\mathbb Z}_{p,t}}{A_{p,t}} \right\rceil,
 ```
 
 using the Layer 1 R12 definition
-$\Phi^{\mathbb Z}_{p,t} = A_{p,t}\beta_p + B_{p,t} - \Pi_t\Pi_p h_t$.  Since
+$\Phi^{\mathbb Z}_{p,t} = A_{p,t}\beta_p + B_{p,t} - \Pi_t\Pi_p h_A^{\mathrm{cmp}}(t)$.  Since
 $A_{p,t} > 0$, $\lceil -\Phi^{\mathbb Z}/A_{p,t} \rceil \le 0 \iff
 \Phi^{\mathbb Z} \ge 0$.
 
@@ -129,13 +144,14 @@ $A_{p,t} > 0$, $\lceil -\Phi^{\mathbb Z}/A_{p,t} \rceil \le 0 \iff
 
 ## L2-R2 — Parent-Anchor Clearance Formula and Obstruction Ladder
 
-For the canonical parent-anchor candidate $p = P+2$, $t = 2$, define the
+For the canonical parent-anchor candidate
+$p = U_{\mathrm{par}}+2$, $t = 2$, define the
 **normalized real clearance**
 
 ```math
 \Psi(h)
 =
-\left(\frac{2^P}{\Pi_*} + \epsilon\right) m_A
+\left(\frac{2^{U_{\mathrm{par}}}}{\Pi_*} + \epsilon\right) m_A
 - x_2
 - \frac{C_*}{\Pi_*}
 =
@@ -145,9 +161,10 @@ For the canonical parent-anchor candidate $p = P+2$, $t = 2$, define the
 The real and integer slacks satisfy
 
 ```math
-\Phi^{\mathbb R}_{P+2,2} = \Pi_p \Pi_2 \Psi(h),
+\Phi^{\mathbb R}_{U_{\mathrm{par}}+2,2} = \Pi_p \Pi_2 \Psi(h),
 \qquad
-\Phi^{\mathbb Z}_{P+2,2} = \Pi_p \Pi_2 \Psi(h) - A_{P+2,2}\theta_p,
+\Phi^{\mathbb Z}_{U_{\mathrm{par}}+2,2}
+= \Pi_p \Pi_2 \Psi(h) - A_{U_{\mathrm{par}}+2,2}\theta_p,
 \quad
 0 \le \theta_p < 1,
 ```
@@ -157,9 +174,9 @@ where $\theta_p$ is the fractional cap-floor loss.  Therefore
 ```math
 \Psi(h) < 0
 \Longrightarrow
-\Phi^{\mathbb Z}_{P+2,2} < 0
+\Phi^{\mathbb Z}_{U_{\mathrm{par}}+2,2} < 0
 \Longrightarrow
-\Gamma^{\mathrm{ctr}}_{P+2,2} > 0
+\Gamma^{\mathrm{ctr}}_{U_{\mathrm{par}}+2,2} > 0
 \Longrightarrow
 \alpha^{\mathrm{ctr}}_p > \beta_p.
 ```
@@ -169,18 +186,20 @@ gate closure, which implies the active interval is empty before selector
 filtering.
 
 **Derivation** (ledger §16.2).  The parent-anchor transport gives
-$q_2(Q) = (2^P q_p(Q) - C_*)/\Pi_*$; at the real cap endpoint
+$q_2(Q) = (2^{U_{\mathrm{par}}} q_p(Q) - C_*)/\Pi_*$; at the real cap endpoint
 $q_p(Q_p^{\mathrm{cap}}) = m_A$, hence
-$q_2(Q_p^{\mathrm{cap}}) = (2^P m_A - C_*)/\Pi_*$.  With the normalized
+$q_2(Q_p^{\mathrm{cap}})
+= (2^{U_{\mathrm{par}}} m_A - C_*)/\Pi_*$.  With the normalized
 clearance defined as
 $\Psi(h) = q_2(Q_p^{\mathrm{cap}}) - x_2 + \epsilon m_A$, expanding gives
 $\Psi = \mu m_A - x_2 - \chi$.  Clearing denominators gives
 $\Phi^{\mathbb R} = \Pi_p \Pi_2 \Psi$, and replacing the real cap endpoint by
 its floor $\beta_p = \lfloor Q_p^{\mathrm{cap}} \rfloor$ costs the fractional
-term $A_{P+2,2}\,\theta_p$ with
+term $A_{U_{\mathrm{par}}+2,2}\,\theta_p$ with
 $\theta_p = Q_p^{\mathrm{cap}} - \beta_p \in [0,1)$, giving
-$\Phi^{\mathbb Z} = \Pi_p \Pi_2 \Psi - A_{P+2,2}\theta_p$.  Since
-$A_{P+2,2}\theta_p \ge 0$, $\Psi < 0 \Rightarrow \Phi^{\mathbb Z} < 0
+$\Phi^{\mathbb Z}
+= \Pi_p \Pi_2 \Psi - A_{U_{\mathrm{par}}+2,2}\theta_p$.  Since
+$A_{U_{\mathrm{par}}+2,2}\theta_p \ge 0$, $\Psi < 0 \Rightarrow \Phi^{\mathbb Z} < 0
 \Rightarrow \Gamma^{\mathrm{ctr}} > 0$ by L2-R1.
 
 **Status**: Proved (algebraic derivation from R12 of Layer 1 and L2-R1).
@@ -465,13 +484,13 @@ with transport-corrected residual zero on all 9 sampled cells).
 
 ## L2-R7 — Tropical Minimum Form of $\sigma_\Delta$
 
-Define baseline gaps $g_s^0 = x_s^0 - m_A^0 \ge 0$.  The new-minimum drop has
+Define centered baseline heights $h_A^0(s) = x_s^0 - m_A^0 \ge 0$.  The new-minimum drop has
 the exact **tropical form**
 
 ```math
 \sigma_\Delta
 =
-\max_s \left(z_{r_0} - z_s - g_s^0\right).
+\max_s \left(z_{r_0} - z_s - h_A^0(s)\right).
 ```
 
 Since $z = G_\Delta F^\Delta$, this is
@@ -482,7 +501,7 @@ Since $z = G_\Delta F^\Delta$, this is
 \max_s
 \left(
 \sum_k \bigl(G_\Delta(r_0,k) - G_\Delta(s,k)\bigr) F_k^\Delta
-- g_s^0
+- h_A^0(s)
 \right).
 ```
 
@@ -498,7 +517,7 @@ x_{r_0}^\Delta - x_s^\Delta
 =
 (m_A^0 + z_{r_0}) - (x_s^0 + z_s)
 =
-z_{r_0} - z_s - g_s^0.
+z_{r_0} - z_s - h_A^0(s).
 ```
 
 Substituting $z = G_\Delta F^\Delta$ gives the Green-contrast form.  The
@@ -519,7 +538,7 @@ terms of the word perturbation $w^0 \to w^\Delta$:
    functional of the word-flip forcing via $z = G_\Delta F^\Delta$.
 
 2. **Tropical minimum response**: $\mu_\Delta \sigma_\Delta = \mu_\Delta
-   \max_s(z_{r_0} - z_s - g_s^0)$, a tropical maximum of pairwise Green contrasts.
+   \max_s(z_{r_0} - z_s - h_A^0(s))$, a tropical maximum of pairwise Green contrasts.
 
 3. **Local transport cocycle**: $T_{\mathrm{drift}} = (\chi_\Delta - \chi_0) -
    (\mu_\Delta - \mu_0) m_A^0$, the change in parent-anchor transport induced by
@@ -575,7 +594,8 @@ C(v) = \sum_{i=0}^{L-1} v_i \, 2^i \, 3^{O_i^{\mathrm{after}}(v)},
 O_i^{\mathrm{after}}(v) = \sum_{s > i} v_s.
 ```
 
-For the parent-anchor segment $2 \to p$ of length $P$, $\Pi_* = \Pi(v)$ and
+For the parent-anchor segment $2 \to p$ of length $U_{\mathrm{par}}$,
+$\Pi_* = \Pi(v)$ and
 $C_* = C(v)$.  The transport-drift term is therefore
 
 ```math
@@ -584,7 +604,8 @@ T_{\mathrm{drift}}
 \frac{C(v^\Delta) - C(v^0)}{\Pi(v^\Delta)}
 -
 \left(
-\frac{2^P}{\Pi(v^\Delta)} - \frac{2^P}{\Pi(v^0)} + \epsilon_\Delta - \epsilon_0
+\frac{2^{U_{\mathrm{par}}}}{\Pi(v^\Delta)}
+- \frac{2^{U_{\mathrm{par}}}}{\Pi(v^0)} + \epsilon_\Delta - \epsilon_0
 \right) m_A^0,
 ```
 
@@ -616,7 +637,7 @@ $v = (1,0)$ with position 1 composed first gives $q \mapsto 2q \mapsto
 (4q-1)/3$, so $C = 1 = v_0\,2^0\,3^{O_0^{\mathrm{after}}}$ with
 $O_0^{\mathrm{after}} = v_1 = 0$, consistent with the closed formula.  The
 $T_{\mathrm{drift}}$ formulas follow by substituting
-$\mu = 2^P/\Pi(v) + \epsilon$ and $\chi = C(v)/\Pi(v)$ into
+$\mu = 2^{U_{\mathrm{par}}}/\Pi(v) + \epsilon$ and $\chi = C(v)/\Pi(v)$ into
 $T_{\mathrm{drift}} = (\chi_\Delta - \chi_0) - (\mu_\Delta - \mu_0) m_A^0$
 from L2-R6/R8.
 
@@ -684,7 +705,7 @@ $r_\Delta = p + \kappa - h$ is numerical evidence / theorem target; see L2-R16
 For any fixed **witness phase** $s_*$, since $\sigma_\Delta \ge S(s_*)$ where
 
 ```math
-S(s) = z_{r_0} - z_s - g_s^0
+S(s) = z_{r_0} - z_s - h_A^0(s)
 ```
 
 is the **switch margin**, one has the sufficient closure criterion
@@ -699,7 +720,7 @@ z_2 - \mu_\Delta z_{s_*} + T_{\mathrm{drift}}
 
 A phase $s$ beats the old minimizer exactly when $S(s) > 0$, i.e., when
 positive defect lowers $x_s$ relative to $x_{r_0}$ by more than its baseline
-gap $g_s^0$.
+height $h_A^0(s)$.
 
 **Derivation** (ledger §§26.1–26.2).  $\sigma_\Delta = \max_s S(s) \ge
 S(s_*)$ for any fixed $s_*$, and the same cancellation as in L2-R10 gives
@@ -851,7 +872,8 @@ numerical structure.
 
 ## L2-R14 — Reflected Interval Product Formula for $B_h$
 
-Using the parent-anchor segment identity $\mu_\Delta = 2^P/\Pi_* + \epsilon_\Delta
+Using the parent-anchor segment identity
+$\mu_\Delta = 2^{U_{\mathrm{par}}}/\Pi_* + \epsilon_\Delta
 = 1/R^\Delta_{2 \to p} + \epsilon_\Delta$ and the factorization $R^\Delta_{2 \to s_h}
 = R^\Delta_{2 \to p} R^\Delta_{p \to s_h}$, one has
 
@@ -878,9 +900,10 @@ The upper bound $B_h < 1$ requires the margin-corrected contraction
 $R^\Delta_{p \to s_h} + \epsilon_\Delta R^\Delta_{2 \to s_h} < 1$.
 
 **Derivation** (ledger §§29.1–29.2).  Over the parent-anchor segment $2 \to p$
-of length $P$ with odd multiplier $\Pi_*$, the transport product is
-$R^\Delta_{2 \to p} = \Pi_*/2^P$, so
-$\mu_\Delta = 2^P/\Pi_* + \epsilon_\Delta = 1/R^\Delta_{2 \to p} +
+of length $U_{\mathrm{par}}$ with odd multiplier $\Pi_*$, the transport
+product is
+$R^\Delta_{2 \to p} = \Pi_*/2^{U_{\mathrm{par}}}$, so
+$\mu_\Delta = 2^{U_{\mathrm{par}}}/\Pi_* + \epsilon_\Delta = 1/R^\Delta_{2 \to p} +
 \epsilon_\Delta$.  With the arc factorization
 $R^\Delta_{2 \to s_h} = R^\Delta_{2 \to p} R^\Delta_{p \to s_h}$,
 
@@ -1037,11 +1060,11 @@ product.
 Recall the tropical switch functional of L2-R11,
 
 ```math
-S(s) = z_{r_0} - z_s - g_s^0,
+S(s) = z_{r_0} - z_s - h_A^0(s),
 \qquad
 z_s = x_s^\Delta - x_s^0,
 \qquad
-g_s^0 = x_s^0 - m_A^0.
+h_A^0(s) = x_s^0 - m_A^0.
 ```
 
 For any two phases $s, t$ the baseline terms cancel:
@@ -1049,7 +1072,7 @@ For any two phases $s, t$ the baseline terms cancel:
 ```math
 S(t) - S(s)
 =
-(z_s - z_t) + (g_s^0 - g_t^0)
+(z_s - z_t) + (h_A^0(s) - h_A^0(t))
 =
 (x_s^\Delta - x_s^0) - (x_t^\Delta - x_t^0)
 + (x_s^0 - x_t^0)
@@ -1390,13 +1413,13 @@ on every negative-discrepancy interval from the reflected cut.
 ## L2-R24 — Contraction-Gap Algebra (CG Stack)
 
 Root the run skeleton at the reflected cut: set $\phi_0 := \phi_{i_h}$,
-$\gamma_t := \Gamma_{i_h+t}$, $h_t := H_{i_h+t}$, and define forward products
+$\gamma_t := \Gamma_{i_h+t}$, $\widehat H_t := H_{i_h+t}$, and define forward products
 and transported sources
 
 ```math
 A_t = \prod_{r=0}^{t-1} \gamma_r = e^{L_t},
 \qquad
-S_t = \sum_{q=0}^{t-1} \Bigl(\prod_{r=q+1}^{t-1}\gamma_r\Bigr) h_q,
+S_t = \sum_{q=0}^{t-1} \Bigl(\prod_{r=q+1}^{t-1}\gamma_r\Bigr) \widehat H_q,
 ```
 
 with the empty product equal to $1$, so $\phi_{i_h+t} = A_t \phi_0 + S_t$.
@@ -1417,10 +1440,10 @@ $\phi_{i_h+t} - \phi_0 = S_t - (1 - A_t)\phi_0 = G_t$:
 The reflected run-minimum theorem is exactly $G_t \ge 0$ for all $t$.
 
 **CG-2 (transported local-margin form)** — *Proved.*  Using
-$A_{t+1} = \gamma_t A_t$ and $S_{t+1} = \gamma_t S_t + h_t$, the gap obeys
+$A_{t+1} = \gamma_t A_t$ and $S_{t+1} = \gamma_t S_t + \widehat H_t$, the gap obeys
 
 ```math
-\delta_t := h_t - (1 - \gamma_t)\phi_0,
+\delta_t := \widehat H_t - (1 - \gamma_t)\phi_0,
 \qquad
 G_{t+1} = \gamma_t G_t + \delta_t,
 \qquad\text{hence}\qquad
@@ -1535,7 +1558,7 @@ the direct analog of the extremal-root (centered-walk endpoint) selection in
 the rho-local-ladder program, with the dictionary
 
 ```math
-g_i \leadsto (b_i, a_i),
+\mathfrak g_i \leadsto (b_i, a_i),
 \qquad
 S_k \leadsto W(t),
 \qquad
@@ -1563,8 +1586,8 @@ property of the reflected cut itself is the open target (L2-R28).
 ledger 02, Section 14.*
 
 Layer 1 uses support positions $\sigma_j = \lfloor jn/u_\Delta \rfloor$ and support
-gaps $g_j = \sigma_{j+1} - \sigma_j$.  In the near-critical window
-$1 < n/u_\Delta < 2$, $g_j \in \{1,2\}$, every $1$-gap is isolated (followed by a
+gaps $\mathfrak g_j = \sigma_{j+1} - \sigma_j$.  In the near-critical window
+$1 < n/u_\Delta < 2$, $\mathfrak g_j \in \{1,2\}$, every $1$-gap is isolated (followed by a
 $2$-gap), and the AB grouping is
 
 ```math
@@ -1574,7 +1597,8 @@ $2$-gap), and the AB grouping is
 ```
 
 **Counts** (proved): the gap word has $u_\Delta$ gaps summing to $n$, so
-$\#\{g_j = 1\} = 2u_\Delta - n$ and $\#\{g_j = 2\} = n - u_\Delta$.  Each block ends in a
+$\#\{\mathfrak g_j = 1\} = 2u_\Delta - n$ and
+$\#\{\mathfrak g_j = 2\} = n - u_\Delta$.  Each block ends in a
 $2$-gap and each $B$ contains exactly one $1$-gap, hence
 
 ```math
@@ -1587,7 +1611,8 @@ N = N_A + N_B = n - u_\Delta,
 
 with $B$-density $\theta_{AB} = (2u_\Delta-n)/(n-u_\Delta)$.
 
-**Balance claim** (outline): the binary excess word $e_j = 2 - g_j$ is
+**Balance claim** (outline): the binary excess word
+$e_j = 2 - \mathfrak g_j$ is
 mechanical with one-count $2u_\Delta - n$; counting $B$'s in an AB block interval
 equals summing $e_j$ over the induced gap interval; mechanical balance of
 $e_j$ therefore transfers to the AB block word:

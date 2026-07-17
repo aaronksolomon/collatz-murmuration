@@ -36,7 +36,7 @@ larger Collatz cycle-exclusion subproblem.
   nonprimitive obstruction.  Treated as a working conjecture; proof closure
   deferred.
 - `rho-local-ladder-coordinate-bridge-work.md` — condensed GPT-5.5
-  refinement: one-bit rooted $F_i(g)=\rho_i(b(g))$ bridge, formal coordinates
+  refinement: one-bit rooted $F_i(\boldsymbol\gamma)=\rho_i(b(\boldsymbol\gamma))$ bridge, formal coordinates
   $X_i=F_i/D$, adjacent-root orbit recurrence, and the remaining zero-return
   chain positivity debt.
 - `rho-local-ladder-plateau-cut-work.md` — active next-phase ledger for the

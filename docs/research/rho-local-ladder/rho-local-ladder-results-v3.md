@@ -1,5 +1,11 @@
 # $\rho$ Local Ladder Results v3
 
+Notation repair (2026-07-17): the odd-step zero-gap word is written
+$\boldsymbol\gamma=(\gamma_i)_i$, and its minimum rooted numerator is
+$\rho_{\min}([\boldsymbol\gamma])$. Earlier RLL work notes and archived result
+citations use $g=(g_i)_i$ and $R(g)$ for the same objects. The symbols $g_j$
+and $R_j$ are reserved for the closure gap and cylinder residue.
+
 Date: 2026-07-14  
 Active work ledger: [`rho-ll-work.md`](./rho-ll-work.md)
 Historical work and result ledgers:
@@ -53,7 +59,7 @@ z=n-u,
 \qquad
 D=2^n-3^u,
 \qquad
-\lambda=\frac{2^n}{3^u}.
+\Lambda_{n,u}=\frac{2^n}{3^u}.
 ```
 
 The RLL program works in the positive-denominator regime
@@ -61,32 +67,32 @@ The RLL program works in the positive-denominator regime
 ```math
 D>0
 \quad\Longleftrightarrow\quad
-\lambda>1.
+\Lambda_{n,u}>1.
 ```
 
 A cyclic word with $u$ one-bits is encoded by its zero-gap word
 
 ```math
-g=(g_0,\ldots,g_{u-1}),
+\boldsymbol\gamma=(\gamma_0,\ldots,\gamma_{u-1}),
 \qquad
-g_i\in\mathbb Z_{\ge0},
+\gamma_i\in\mathbb Z_{\ge0},
 \qquad
-\sum_i g_i=z,
+\sum_i \gamma_i=z,
 ```
 
-where $g_i$ is the number of zero-bits after the $i$-th one.  Rotations are
+where $\gamma_i$ is the number of zero-bits after the $i$-th one.  Rotations are
 distinct rooted presentations of the same necklace.  Define
 
 ```math
-P_i(t)=\sum_{h=0}^{t-1}g_{i+h},
+P_i(t)=\sum_{h=0}^{t-1}\gamma_{i+h},
 \qquad
-F_i(g)=\sum_{t=0}^{u-1}2^{t+P_i(t)}3^{u-1-t},
+F_i(\boldsymbol\gamma)=\sum_{t=0}^{u-1}2^{t+P_i(t)}3^{u-1-t},
 ```
 
 with cyclic indices, and set
 
 ```math
-R(g)=\min_iF_i(g),
+\rho_{\min}([\boldsymbol\gamma])=\min_iF_i(\boldsymbol\gamma),
 \qquad
 B=3^{u-1},
 \qquad
@@ -98,22 +104,22 @@ The centered gap walk is
 ```math
 S_0=0,
 \qquad
-S_{k+1}=S_k+g_k-\frac zu.
+S_{k+1}=S_k+\gamma_k-\frac zu.
 ```
 
 ### Main RLL conjecture
 
-Let $g$ be a primitive, mixed, nonbalanced cyclic gap word in a row with
-$D>0$.  Then there is an index $q$ with $g_q>0$ such that the oriented unit
+Let $\boldsymbol\gamma$ be a primitive, mixed, nonbalanced cyclic gap word in a row with
+$D>0$.  Then there is an index $q$ with $\gamma_q>0$ such that the oriented unit
 transfer
 
 ```math
-g_q\mapsto g_q-1,
+\gamma_q\mapsto \gamma_q-1,
 \qquad
-g_{q-1}\mapsto g_{q-1}+1
+\gamma_{q-1}\mapsto \gamma_{q-1}+1
 ```
 
-strictly increases $R(g)$.
+strictly increases $\rho_{\min}([\boldsymbol\gamma])$.
 
 **Status:** Open.  The global maximizer, the exact local-transfer criterion,
 coprime and zero-free cases, the terminal-full $N=2$ case, and the known
@@ -164,16 +170,16 @@ proved closure modules for families identified by the IA entrance theorem.
 
 ### R1 — Rooted $\rho$ Formula And Adjacent-Root Recurrence
 
-For the binary word represented by $g$, rooted at its $i$-th one-bit,
+For the binary word represented by $\boldsymbol\gamma$, rooted at its $i$-th one-bit,
 
 ```math
-F_i(g)=\rho_i(w).
+F_i(\boldsymbol\gamma)=\rho_i(w).
 ```
 
 The rooted values obey
 
 ```math
-2^{g_i+1}F_{i+1}=3F_i+D.
+2^{\gamma_i+1}F_{i+1}=3F_i+D.
 ```
 
 Equivalently, for
@@ -185,12 +191,12 @@ X_i=\frac{F_i}{D},
 one has
 
 ```math
-2^{g_i+1}X_{i+1}=3X_i+1.
+2^{\gamma_i+1}X_{i+1}=3X_i+1.
 ```
 
 **Proof.**  From root $i$, the $t$-th one-bit occurs at position
 $t+P_i(t)$, which gives the displayed positional sum for $\rho_i$.  Moving
-the first one-bit and its following $g_i$ zeros from the front to the cyclic
+the first one-bit and its following $\gamma_i$ zeros from the front to the cyclic
 end and collecting powers of $2$ and $3$ gives the adjacent-root recurrence.
 Division by $D$ gives the normalized form.
 
@@ -207,7 +213,7 @@ P_r(t)\le\left\lfloor\frac{tz}{u}\right\rfloor.
 Consequently,
 
 ```math
-R(g)
+\rho_{\min}([\boldsymbol\gamma])
 \le
 \sum_{t=0}^{u-1}
 2^{t+\lfloor tz/u\rfloor}3^{u-1-t},
@@ -229,36 +235,36 @@ prefixes simultaneously.
 
 ### R3 — Exact Oriented-Transfer Criterion
 
-Suppose $g_q>0$, and let $g'$ be obtained by moving one zero from after the
+Suppose $\gamma_q>0$, and let $\boldsymbol\gamma'$ be obtained by moving one zero from after the
 $q$-th one to before it:
 
 ```math
-g_q\mapsto g_q-1,
+\gamma_q\mapsto \gamma_q-1,
 \qquad
-g_{q-1}\mapsto g_{q-1}+1.
+\gamma_{q-1}\mapsto \gamma_{q-1}+1.
 ```
 
 Then
 
 ```math
-F_q(g')=B+\frac{F_q(g)-B}{2},
+F_q(\boldsymbol\gamma')=B+\frac{F_q(\boldsymbol\gamma)-B}{2},
 ```
 
 while every other rooted value strictly increases.  Therefore
 
 ```math
-R(g')>R(g)
+\rho_{\min}([\boldsymbol\gamma'])>\rho_{\min}([\boldsymbol\gamma])
 \quad\Longleftrightarrow\quad
 A_q>2\min_iA_i.
 ```
 
-If $q\in\arg\min S$ in a nontrivial row, then $g_q>0$.
+If $q\in\arg\min S$ in a nontrivial row, then $\gamma_q>0$.
 
 **Proof.**  At root $q$, the transfer shifts every noninitial one-position
 left by one and halves $F_q-B$.  At every other root it shifts a one-bit to a
 strictly more valuable position.  The minimum therefore rises exactly when
 the new value at $q$ remains above the old minimum.  Finally,
-$S_{q+1}-S_q=g_q-z/u\ge0$ and integrality imply $g_q\ge1$.
+$S_{q+1}-S_q=\gamma_q-z/u\ge0$ and integrality imply $\gamma_q\ge1$.
 
 **Status:** Proved.  Historical RLL-4 and RLL-5.
 
@@ -327,14 +333,14 @@ $\Delta_t\ge1$.
 
 ### R6 — Primitive-Root Descent
 
-If a cyclic gap word is an exact repetition $g=v^k$ with $k>1$, then its
+If a cyclic gap word is an exact repetition $\boldsymbol\gamma=v^k$ with $k>1$, then its
 primitive root belongs to the lower row
 
 ```math
 \left(\frac uk,\frac zk\right).
 ```
 
-The centered walk, rooted profile, and zero-return structure of $g$ are
+The centered walk, rooted profile, and zero-return structure of $\boldsymbol\gamma$ are
 periodic lifts of the corresponding objects for $v$.
 
 **Proof.**  Decompose each prefix into complete copies of $v$ plus a residual
@@ -429,7 +435,7 @@ Then every nontrivial zero return satisfies
 \boxed{
 F_Z(a)
 \le
-\frac{\lambda^{a/u}-1}{\lambda-1}T_Z.
+\frac{\Lambda_{n,u}^{a/u}-1}{\Lambda_{n,u}-1}T_Z.
 }
 ```
 
@@ -438,16 +444,17 @@ Equivalently, the barycentric slack
 ```math
 \sigma_a
 =
-\frac{\lambda^{a/u}-1}{\lambda-1}T_Z-F_Z(a)
+\frac{\Lambda_{n,u}^{a/u}-1}{\Lambda_{n,u}-1}T_Z-F_Z(a)
 ```
 
 is nonnegative.
 
 **Proof.**  Rotate the rooted $A$-sum by $a$.  With
-$\eta=\lambda^{-a/u}$, the wrapped terms acquire one factor of $\lambda$:
+$\eta=\Lambda_{n,u}^{-a/u}$, the wrapped terms acquire one factor of
+$\Lambda_{n,u}$:
 
 ```math
-A_{i+a}=\eta\bigl(U_i(a)+\lambda(B+L_i(a))\bigr),
+A_{i+a}=\eta\bigl(U_i(a)+\Lambda_{n,u}(B+L_i(a))\bigr),
 \qquad i\in\{q,r\}.
 ```
 
@@ -455,9 +462,9 @@ Subtract the two plateau inequalities.  The endpoint terms cancel because
 $\Delta_a=0$, leaving
 
 ```math
-(1-\lambda^{-a/u})\sum_{t>a}Z_t
+(1-\Lambda_{n,u}^{-a/u})\sum_{t>a}Z_t
 \ge
-(\lambda^{1-a/u}-1)\sum_{t<a}Z_t,
+(\Lambda_{n,u}^{1-a/u}-1)\sum_{t<a}Z_t,
 ```
 
 which rearranges to the stated bound.
@@ -480,11 +487,11 @@ Then $\Delta_t=h_t+k_t$ and
 \frac{A_q-2A_r}{B}
 =
 \sum_{t=1}^{u-1}
-\lambda^{t/u}
+\Lambda_{n,u}^{t/u}
 \left(2^{h_t}-2^{1-k_t}\right).
 ```
 
-Writing $\theta=\lambda^{1/u}$, the support inequality
+Writing $\theta=\Lambda_{n,u}^{1/u}$, the support inequality
 
 ```math
 \sum_{\Delta_t\ge2}\theta^t
@@ -523,7 +530,7 @@ e_t=E_{t+1}-E_t,
 one has
 
 ```math
-g_i-g_{i+\tau}=c_{i-q}+e_{i-q},
+\gamma_i-\gamma_{i+\tau}=c_{i-q}+e_{i-q},
 \qquad
 \tau=r-q\pmod u.
 ```
@@ -547,7 +554,7 @@ Thus the support-level sufficient condition becomes
 ```
 
 **Proof.**  Take cyclic differences of $\Delta=C+E$ and use
-$\Delta_{t+1}-\Delta_t=g_{q+t}-g_{r+t}$.  The endpoint formula is the
+$\Delta_{t+1}-\Delta_t=\gamma_{q+t}-\gamma_{r+t}$.  The endpoint formula is the
 geometric sum over each active interval.
 
 **Status:** The coordinate identities are proved.  The universal endpoint
@@ -583,13 +590,13 @@ The $\tau$-orbits are the residue columns modulo $m$.
 In terminal-full form,
 
 ```math
-g_i-g_{i+\tau}=2c_{i-q}.
+\gamma_i-\gamma_{i+\tau}=2c_{i-q}.
 ```
 
 All solutions have orbit-constant freedom
 
 ```math
-g_i=g_i^{(0)}+K_{i\bmod m}.
+\gamma_i=\gamma_i^{(0)}+K_{i\bmod m}.
 ```
 
 Legal choices of $K$ must preserve the simultaneous zero-return equalities
@@ -608,7 +615,7 @@ S_i\le S_r.
 These are affine-linear constraints in $K$.
 
 **Proof.**  Terminal-full means $E=C$, so the corridor equation in R10 gives
-$g_i-g_{i+\tau}=2c_{i-q}$.  Integrating this cyclic difference equation
+$\gamma_i-\gamma_{i+\tau}=2c_{i-q}$.  Integrating this cyclic difference equation
 leaves one additive constant on each $\tau$-orbit.  Every walk difference is
 affine-linear in these constants.
 
@@ -640,13 +647,13 @@ centered cyclic-interval indicator
 
 The $q$- and $r$-rows for the same zero return coincide.
 
-**Proof.**  Substitute the orbit-constant form of $g$ and
+**Proof.**  Substitute the orbit-constant form of $\boldsymbol\gamma$ and
 $z=z_0+N\sum_sK_s$ into
 
 ```math
 S_{x+a}-S_x
 =
-\sum_{i=x}^{x+a-1}g_i-\frac au z.
+\sum_{i=x}^{x+a-1}\gamma_i-\frac au z.
 ```
 
 Translation by $\tau$ preserves residue columns, and $\Delta_a=0$ makes the
@@ -712,7 +719,7 @@ In terminal-full form,
 and therefore
 
 ```math
-g_a-g_{a+\tau}
+\gamma_a-\gamma_{a+\tau}
 =
 2\bigl(\mathbf 1_Z(a)-\mathbf 1_Z(a+1)\bigr).
 ```
@@ -720,14 +727,14 @@ g_a-g_{a+\tau}
 If $Z+p=Z$ for some $0<p<u$, then
 
 ```math
-g_{a+p}=g_a
+\gamma_{a+p}=\gamma_a
 \qquad\text{for every }a.
 ```
 
-Thus $g$ is imprimitive.
+Thus $\boldsymbol\gamma$ is imprimitive.
 
 **Proof.**  Stabilizer invariance makes
-$h_a=g_{a+p}-g_a$ constant on each $\tau$-orbit.  Translation by $p$ also
+$h_a=\gamma_{a+p}-\gamma_a$ constant on each $\tau$-orbit.  Translation by $p$ also
 preserves all simultaneous-return equalities, so the vector of orbit
 constants lies in the return-matrix kernel.  R13 makes this the all-ones
 line.  Summing $h_a$ around the word forces the common constant to be zero.
@@ -849,7 +856,7 @@ RLL-24.
 In the constant-baseline branch with $z=2mt$, every column has the form
 
 ```math
-g_{s+k\tau}=K_s+2\mathbf 1_{I_s}(k),
+\gamma_{s+k\tau}=K_s+2\mathbf 1_{I_s}(k),
 ```
 
 where $I_s\subseteq\mathbb Z/N\mathbb Z$ is a cyclic interval of length
@@ -900,7 +907,7 @@ N\mid2(1+mdr_s).
 ```
 
 For odd $N>2$, all columns must have one common orientation.  This gives a
-nontrivial translation stabilizer of $Z$, so R14 implies that $g$ is
+nontrivial translation stabilizer of $Z$, so R14 implies that $\boldsymbol\gamma$ is
 imprimitive.
 
 For even $N=2M\ge6$, after a possible reversal the ordinary zero-return
@@ -946,7 +953,7 @@ z_{t+m}=1-z_t,
 and define
 
 ```math
-p_t=\frac{g_t+g_{t+m}}2.
+p_t=\frac{\gamma_t+\gamma_{t+m}}2.
 ```
 
 Every plateau-realizable solution satisfies
@@ -958,7 +965,7 @@ Every plateau-realizable solution satisfies
 and hence
 
 ```math
-g_i=1+z_i-z_{i+1}.
+\gamma_i=1+z_i-z_{i+1}.
 ```
 
 **Proof.**  The uniform profile $p_t=1$ realizes the prescribed simultaneous
@@ -1005,7 +1012,7 @@ A_q-2A_r
 ```
 
 **Proof.**  The conjugated recurrence follows from R1 and
-$g_i=1+z_i-z_{i+1}$.  Compose over a half-turn and use
+$\gamma_i=1+z_i-z_{i+1}$.  Compose over a half-turn and use
 $z_{i+m}=1-z_i$ to obtain the reflection.  At a cyclic $0\to1$ boundary,
 both phase-$1$ values are at most $M$, so
 
@@ -1028,7 +1035,7 @@ Result 15.
 For the representative
 
 ```math
-g=(0,2,1,2,2,1,2,2,1,2,0,3),
+\boldsymbol\gamma=(0,2,1,2,2,1,2,2,1,2,0,3),
 ```
 
 one has
@@ -1108,7 +1115,7 @@ terminal-full branch.
 Suppose
 
 ```math
-g_i=b_i+h_i-h_{i+1}.
+\gamma_i=b_i+h_i-h_{i+1}.
 ```
 
 With
@@ -1140,7 +1147,7 @@ A[i,L]
 ```
 
 **Proof.**  Substitute $X_i=2^{h_i}Y_i$ and the coboundary decomposition of
-$g_i$ into R1.  Segment composition multiplies the one-step slopes.
+$\gamma_i$ into R1.  Segment composition multiplies the one-step slopes.
 
 **Status:** Proved identity.  Historical RLL-34 and v2 Result 7.
 
@@ -1173,7 +1180,7 @@ b_i
 Then
 
 ```math
-g_i=b_i+h_i-h_{i+1},
+\gamma_i=b_i+h_i-h_{i+1},
 ```
 
 and $b_i$ is $m$-periodic.
@@ -1203,16 +1210,16 @@ a
 =
 \frac{3^\tau}{2^{\tau+\tau z/u}}
 =
-\lambda^{-\tau/u}
+\Lambda_{n,u}^{-\tau/u}
 =
-\lambda^{-d/N}.
+\Lambda_{n,u}^{-d/N}.
 }
 ```
 
 In particular,
 
 ```math
-a^N=\lambda^{-d}<1.
+a^N=\Lambda_{n,u}^{-d}<1.
 ```
 
 **Proof.**  A block of length $\tau=md$ contains each entry of the
@@ -1325,7 +1332,7 @@ h_q-h_r=S_r-S_q=:H.
 If
 
 ```math
-G_j=\sum_{t=0}^{\tau-1}g_{i_j+t},
+G_j=\sum_{t=0}^{\tau-1}\gamma_{i_j+t},
 ```
 
 then
@@ -1354,7 +1361,7 @@ so
 2^{H-1}>a.
 ```
 
-**Proof.**  Sum $g_i=b_i+h_i-h_{i+1}$ across the distinguished block and
+**Proof.**  Sum $\gamma_i=b_i+h_i-h_{i+1}$ across the distinguished block and
 use R24 for its baseline mass.  The formula for $\Gamma_j$ follows from
 $w_j/w_{j+1}=2^H$.
 
@@ -1625,13 +1632,13 @@ the orbit and
 \boxed{H=\frac{2p}{N}.}
 ```
 
-Since $a=\lambda^{-d/N}$, the positivity condition in R27 becomes
+Since $a=\Lambda_{n,u}^{-d/N}$, the positivity condition in R27 becomes
 
 ```math
 \boxed{
 \Gamma_j>0
 \quad\Longleftrightarrow\quad
-2p+d\log_2\lambda>N.
+2p+d\log_2\Lambda_{n,u}>N.
 }
 ```
 
@@ -1639,14 +1646,14 @@ Therefore the exact classification debt is the set of legal optimized
 terminal-full profiles satisfying
 
 ```math
-2p+d\log_2\lambda\le N,
+2p+d\log_2\Lambda_{n,u}\le N,
 ```
 
 not the stronger sufficient condition $H\ge1$.
 
 **Proof.**  On each orbit, R13 gives
 $\sum_a\Delta_a=NH$.  Each of the $p$ active phases contributes $2$, so
-$2p=NH$.  Substitute this identity and $a=\lambda^{-d/N}$ into
+$2p=NH$.  Substitute this identity and $a=\Lambda_{n,u}^{-d/N}$ into
 $2^{H-1}>a$ and take base-$2$ logarithms.
 
 **Status:** Proved equivalence.  Classification or exclusion of legal
@@ -1736,7 +1743,7 @@ terminal-full $N=2$ word while exact weighted slack is positive.  One exact
 witness has $u=z=16$ and
 
 ```math
-g=(2,1,0,2,0,1,2,1,0,1,2,0,2,1,0,1).
+\boldsymbol\gamma=(2,1,0,2,0,1,2,1,0,1,2,0,2,1,0,1).
 ```
 
 For its optimized pair, support dominance fails but
@@ -1800,7 +1807,7 @@ Close both remaining structural branches:
 Classify or exclude legal plateau-optimized terminal-full profiles satisfying
 
 ```math
-2p+d\log_2\lambda\le N.
+2p+d\log_2\Lambda_{n,u}\le N.
 ```
 
 R33 replaces the stronger proposed $H\ge1$ target with this exact discrete

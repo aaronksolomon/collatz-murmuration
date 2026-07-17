@@ -3,6 +3,14 @@
 Date: 2026-07-02  
 Source ledger: [`abc-layer1-work.md`](./abc-layer1-work.md)
 
+Notation repair (2026-07-17): the mechanical support gap is written
+$\mathfrak g_j=q_{j+1}-q_j$. Earlier Layer 1 work and archived proofs use
+$g_j$ for the same object. Plain $g_j$ is reserved in current IA documents
+for the closure gap $(R_j-X_j)/H$. The AB parent-anchor admissibility interval
+is written $\mathcal A_p$; earlier Layer 1 results and proof drafts use $H_p$.
+The parent-anchor comparison height is $h_A^{\mathrm{cmp}}(t)$; earlier results
+and ledgers use $h_t$ for the same shifted AB height.
+
 > **Scope note (2026-07-09).**  These results describe the geometry of the AB
 > mechanical (Christoffel) word for a given near-critical row: its support-gap
 > structure, rooted rotations, local Sturmian factors, determinant/cylinder
@@ -31,7 +39,7 @@ s = r-1,
 \qquad
 q_j = \left\lfloor \frac{jn}{u} \right\rfloor,
 \qquad
-g_j = q_{j+1} - q_j.
+\mathfrak g_j = q_{j+1} - q_j.
 ```
 
 The near-critical slope range $\frac{3}{2} < r < \frac{8}{5}$ captures
@@ -88,7 +96,7 @@ window-entry obligation.
 For $1 < r < 2$, the AB support gap satisfies
 
 ```math
-g_j = 1 + \mathbf{1}_{\{\{jr\} \ge 1-s\}}.
+\mathfrak g_j = 1 + \mathbf{1}_{\{\{jr\} \ge 1-s\}}.
 ```
 
 Define the fractional phase $\theta_j = \{jr\}$ and integer gap coordinate
@@ -193,26 +201,31 @@ wall-neighborhood triple $\{$**2122121**, **2212121**, **2212122**$\}$.
 
 ## R5 — Determinant-One Cylinder Forcing
 
-Let $P/Q$ be a continued-fraction parent with $Qn-Pu = 1$.  At support index
-$j = Q+1$:
+Let $U_{\mathrm{par}}/V_{\mathrm{par}}$ be a continued-fraction parent with
+$V_{\mathrm{par}}n-U_{\mathrm{par}}u = 1$.  At support index
+$j = V_{\mathrm{par}}+1$:
 
 ```math
-\theta_j = \{(Q+1)r\} = s + \frac{1}{u},
+\theta_j = \{(V_{\mathrm{par}}+1)r\} = s + \frac{1}{u},
 \qquad
-\delta = Qn - Pu = 1.
+\delta = V_{\mathrm{par}}n - U_{\mathrm{par}}u = 1.
 ```
 
 If $M = 8u-5n > 1$, then $0 < \delta < M$, and R3 forces the local context at
 $j$ to be exactly **2212121**.
 
-Moreover, $q_{Q+1} = P+1$, so the active phase $p = P+2$ satisfies
+Moreover,
+$q_{V_{\mathrm{par}}+1} = U_{\mathrm{par}}+1$, so the active phase
+$p = U_{\mathrm{par}}+2$ satisfies
 
 ```math
-p - 1 = q_{Q+1},
+p - 1 = q_{V_{\mathrm{par}}+1},
 ```
 
 confirming **support adjacency**.  Support adjacency and the active-main wall
-class are algebraic consequences of $Qn-Pu = 1$ together with $p = P+2$; they
+class are algebraic consequences of
+$V_{\mathrm{par}}n-U_{\mathrm{par}}u = 1$ together with
+$p = U_{\mathrm{par}}+2$; they
 are not empirical data.
 
 **Status**: Proved.
@@ -221,23 +234,27 @@ are not empirical data.
 
 ## R6 — Semiconvergent Chain Determinant Invariance
 
-Fix parent $P/Q$ and seed $(A, B)$ with $QA-PB = 1$.  The **semiconvergent
+Fix parent $U_{\mathrm{par}}/V_{\mathrm{par}}$ and seed $(A, B)$ with
+$V_{\mathrm{par}}A-U_{\mathrm{par}}B = 1$.  The **semiconvergent
 chain** is
 
 ```math
-(n_k, u_k) = (A+kP,\; B+kQ).
+(n_k, u_k) = (A+kU_{\mathrm{par}},\; B+kV_{\mathrm{par}}).
 ```
 
-Every row on the chain satisfies $Qn_k - Pu_k = 1$, so determinant-one is a
+Every row on the chain satisfies
+$V_{\mathrm{par}}n_k - U_{\mathrm{par}}u_k = 1$, so determinant-one is a
 **chain invariant**.
 
 The **cylinder margin** along the chain is
 
 ```math
-M_k = 8u_k - 5n_k = (8B-5A) + k(8Q-5P).
+M_k = 8u_k - 5n_k = (8B-5A) + k(8V_{\mathrm{par}}-5U_{\mathrm{par}}).
 ```
 
-Since $P/Q < 8/5$, we have $8Q-5P > 0$, so $M_k$ grows linearly with depth $k$.
+Since $U_{\mathrm{par}}/V_{\mathrm{par}} < 8/5$, we have
+$8V_{\mathrm{par}}-5U_{\mathrm{par}} > 0$, so $M_k$ grows linearly with depth
+$k$.
 
 **Status**: Proved.
 
@@ -245,24 +262,26 @@ Since $P/Q < 8/5$, we have $8Q-5P > 0$, so $M_k$ grows linearly with depth $k$.
 
 ## R7 — Positive-Delta Determinant Perturbation
 
-Starting from a determinant-one boundary row $(n, u)$ with $Qn-Pu = 1$, replace
+Starting from a determinant-one boundary row $(n, u)$ with
+$V_{\mathrm{par}}n-U_{\mathrm{par}}u = 1$, replace
 $u$ by $u_\Delta = u - \Delta$.  Then:
 
-- **Determinant perturbation**: $\delta_\Delta = Qn - Pu_\Delta = 1 + P\Delta$.
+- **Determinant perturbation**:
+  $\delta_\Delta = V_{\mathrm{par}}n - U_{\mathrm{par}}u_\Delta = 1 + U_{\mathrm{par}}\Delta$.
 - **Margin change**: $M_\Delta = M_0 - 8\Delta$.
 
 The **same-cylinder survival condition** (no-wrap branch) is
 $0 \le \delta_\Delta < M_\Delta$, which reduces to
 
 ```math
-(P+8)\Delta < M_0 - 1.
+(U_{\mathrm{par}}+8)\Delta < M_0 - 1.
 ```
 
 Along the chain with margin $M_k$, same-cylinder survival at offset $\Delta$
 requires
 
 ```math
-k > \frac{(P+8)\Delta + 1 - (8B-5A)}{8Q-5P}.
+k > \frac{(U_{\mathrm{par}}+8)\Delta + 1 - (8B-5A)}{8V_{\mathrm{par}}-5U_{\mathrm{par}}}.
 ```
 
 **Status**: Proved.
@@ -299,15 +318,17 @@ Layer 0 survivor band contains only $\Delta = 0$ rows.
 
 ## R9 — Arrival-Region Theorem For Determinant Rays
 
-For the chain $(n_k, u_k) = (A+kP, B+kQ)$ with $QA-PB=1$ and boundary offset
+For the chain
+$(n_k, u_k) = (A+kU_{\mathrm{par}}, B+kV_{\mathrm{par}})$ with
+$V_{\mathrm{par}}A-U_{\mathrm{par}}B=1$ and boundary offset
 $\Delta$, define:
 
 ```math
 k_{\mathrm{cyl}}(\Delta)
-= \left\lceil \frac{(P+8)\Delta + 1 - (8B-5A)}{8Q-5P} \right\rceil,
+= \left\lceil \frac{(U_{\mathrm{par}}+8)\Delta + 1 - (8B-5A)}{8V_{\mathrm{par}}-5U_{\mathrm{par}}} \right\rceil,
 \qquad
 k_{\mathrm{CFsmall}}(\Delta)
-= \left\lceil P\Delta + \frac{Q+\Delta-B}{Q} \right\rceil.
+= \left\lceil U_{\mathrm{par}}\Delta + \frac{V_{\mathrm{par}}+\Delta-B}{V_{\mathrm{par}}} \right\rceil.
 ```
 
 The **wide-window same-cylinder region** is $k_{\mathrm{cyl}}(\Delta) \le k < k_{\mathrm{CFsmall}}(\Delta)$.
@@ -315,7 +336,8 @@ The **wide-window same-cylinder region** is $k_{\mathrm{cyl}}(\Delta) \le k < k_
 For $k \ge k_{\mathrm{CFsmall}}(\Delta)$, the row re-enters the main cylinder with
 $\delta_\Delta J < u_{k,\Delta}$ (CF-small branch).
 
-**Asymptotic scaling** for good parents $P/Q \approx \alpha$:
+**Asymptotic scaling** for good parents
+$U_{\mathrm{par}}/V_{\mathrm{par}} \approx \alpha$:
 
 ```math
 k_{\mathrm{cyl}}(\Delta) \approx \frac{\alpha}{8-5\alpha}\,\Delta \approx 21.08\,\Delta,
@@ -323,8 +345,9 @@ k_{\mathrm{cyl}}(\Delta) \approx \frac{\alpha}{8-5\alpha}\,\Delta \approx 21.08\
 k_{\mathrm{CFsmall}}(\Delta) \approx P\Delta.
 ```
 
-The wide-window interval is of length $\approx P\Delta - 21\Delta$; for high
-parents with large $P$ this is a genuinely long parametric handoff region, not a
+The wide-window interval is of length
+$\approx U_{\mathrm{par}}\Delta - 21\Delta$; for high parents with large
+$U_{\mathrm{par}}$ this is a genuinely long parametric handoff region, not a
 finite-row artifact.
 
 **Status**: Proved.
@@ -366,16 +389,17 @@ reduces to the single **integer slack**
 
 ```math
 \Phi^{\mathbb{Z}}_{p,t}
-= A_{p,t}\beta_p + B_{p,t} - \Pi_t\Pi_p h_t \ge 0,
+= A_{p,t}\beta_p + B_{p,t} - \Pi_t\Pi_p h_A^{\mathrm{cmp}}(t) \ge 0,
 ```
 
-where $B_{p,t} = -c_t\Pi_p + c_p\Pi_t$ and $h_t = x_t - (1+\varepsilon)m_A$.
+where $B_{p,t} = -c_t\Pi_p + c_p\Pi_t$ and
+$h_A^{\mathrm{cmp}}(t) = x_t - (1+\epsilon)m_A=h_A(t)-\epsilon m_A$.
 
 The equivalent real endpoint form is
 
 ```math
 \Phi_{p,t}
-= \Pi_p\Pi_t \bigl(q_t(Q_p^{\mathrm{cap}}) - x_t + \varepsilon m_A\bigr).
+= \Pi_p\Pi_t \bigl(q_t(Q_p^{\mathrm{cap}}) - x_t + \epsilon m_A\bigr).
 ```
 
 **Status**: Proved as an algebraic reduction.  Which endpoint wins (i.e., whether
@@ -386,25 +410,29 @@ is the open dominance lemma that Layer 2 must address.
 
 ## R12 — Parent-Anchor Factorization
 
-For a determinant-one row with parent $P/Q$ and active phase $p = P+2$, the
+For a determinant-one row with parent
+$U_{\mathrm{par}}/V_{\mathrm{par}}$ and active phase
+$p = U_{\mathrm{par}}+2$, the
 comparison phase is $t = 2$ (since $t = p - P = 2$).  The transport from $t=2$
 to entrance $b = p+h$ factors through the fixed **parent-anchor segment**
-$2 \to p$ with data $(P, O_*, C_*)$, $\Pi_* = 3^{O_*}$:
+$2 \to p$ with data $(U_{\mathrm{par}}, O_*, C_*)$, $\Pi_* = 3^{O_*}$:
 
 ```math
-q_2(Q) = \frac{2^P q_p(Q) - C_*}{\Pi_*}.
+q_2(Q) = \frac{2^{U_{\mathrm{par}}} q_p(Q) - C_*}{\Pi_*}.
 ```
 
 At the real $p$-cap endpoint ($q_p = m_A$):
 
 ```math
-q_2\!\left(Q^{\mathrm{cap}}_p\right) = \frac{2^P m_A - C_*}{\Pi_*}.
+q_2\!\left(Q^{\mathrm{cap}}_p\right)
+= \frac{2^{U_{\mathrm{par}}} m_A - C_*}{\Pi_*}.
 ```
 
 The coefficient factors as
 
 ```math
-A_{P+2,2} = 2^h \Pi_{P+2}(2^P - \Pi_*),
+A_{U_{\mathrm{par}}+2,2}
+= 2^h \Pi_{U_{\mathrm{par}}+2}(2^{U_{\mathrm{par}}} - \Pi_*),
 ```
 
 where $h = b - p$.  The sign of the $t=2$ endpoint is therefore controlled by
@@ -450,12 +478,12 @@ The handoff from Layer 1 to Layer 2 is the following precise structure:
 ```text
 Parent-anchor endpoint interface:
   row:            determinant-one or positive-defect determinant ray
-  parent:         P/Q
-  active phase:   p = P+2
+  parent:         U_par / V_par
+  active phase:   p = U_par + 2
   anchor:         t = 2
   entrance:       h = b-p
   wall depth:     delta = Jn-Pu = d_j-(n-u)
-  dominant slack: PhiZ_{P+2,2}(h, delta)
+  dominant slack: PhiZ_{U_par+2,2}(h, delta)
 ```
 
 **Layer 2 proof obligations**:
@@ -463,8 +491,9 @@ Parent-anchor endpoint interface:
 1. $t=2$ **lower dominance** — among all cyclic center/order comparisons, the
    $t=2$ comparison gives the maximal lower bound.
 2. **Cap upper dominance** — the cap bound is the minimal upper endpoint for
-   phase $p=P+2$.
-3. **Monotone or finite-residue** behavior of $\Phi^{\mathbb{Z}}_{P+2,2}(h,\delta)$.
+   phase $p=U_{\mathrm{par}}+2$.
+3. **Monotone or finite-residue** behavior of
+   $\Phi^{\mathbb{Z}}_{U_{\mathrm{par}}+2,2}(h,\delta)$.
 4. **Contiguous determinant-one negative $h$-blocks**.
 5. **Defect penalty**: $\delta > 1$ should remove the determinant-one negative
    block, explaining why positive-defect same-cylinder rows do not automatically
@@ -479,7 +508,7 @@ hypothetical cycle, two Layer 1 interface debts remain:
    preselected CF/semiconvergent catalog, not a universal row classification.
 2. **I01.c — cycle-witness transport.**  Prove that the integer data of the
    original hypothetical cycle produce an admissible parent-anchor coordinate
-   in $H_p$.  In particular, verify that $H_p$ expresses necessary conditions
+   in $\mathcal A_p$.  In particular, verify that $\mathcal A_p$ expresses necessary conditions
    on the original cycle witness and not only on its AB comparison row.
 
 These are formalized in IAP-L1-FP, L1.15.
@@ -487,7 +516,7 @@ These are formalized in IAP-L1-FP, L1.15.
 A plausible Layer 2 normal form is
 
 ```math
-\Phi^{\mathbb{Z}}_{P+2,2}(h,\delta)
+\Phi^{\mathbb{Z}}_{U_{\mathrm{par}}+2,2}(h,\delta)
 = C_0 - C_1 h - C_2(\delta-1) + \rho(h,\delta),
 ```
 

@@ -691,7 +691,8 @@ whose denominator exceeds $U$ by one.
 Use $a=2$, $y=1/3$, and $a=3$, $y=1/2$, with $m=40$. The rational remainder
 bounds give a rational interval $[\Lambda_-,\Lambda_+]$ containing
 $\lambda_3$. Exact interval continued fractions yield the common prefix;
-exact convergent arithmetic yields $P/Q$ and its successor. Both interval
+exact convergent arithmetic yields the relevant convergent pair and its
+successor. Both interval
 endpoints give the same floor for $N/\lambda_3$, certifying $U$.
 
 The implementation is [`collatz/cycle_bounds.py`](../../../collatz/cycle_bounds.py)

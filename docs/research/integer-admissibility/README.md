@@ -111,6 +111,13 @@ after the 2026-07-09 scope correction.
 |---|---|
 | `closure-gap-results.md` | Exact parity-cylinder, one-step modulus-loss, carry-alphabet, and periodic closure-gap results |
 
+### Empirical support
+
+| File | Contents |
+|---|---|
+| [`integer-admissibility-emp-results.md`](./integer-admissibility-emp-results.md) | Reviewed broad IA empirical results; workspace-local results remain in their module folders |
+| [`integer-admissibility-explainer-evidence-audit.md`](./integer-admissibility-explainer-evidence-audit.md) | Section-by-section support map for the public explainer and remaining promotion debts |
+
 ### Archive
 
 | File or subfolder | Contents |

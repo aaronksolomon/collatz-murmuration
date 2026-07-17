@@ -10,16 +10,16 @@ A/B block counts $a = 2v - u \geq 0$, $b = u - v \geq 2$.
 Encode an A/B necklace by its cyclic gap vector
 
 ```math
-g = (g_0, \ldots, g_{b-1}), \quad g_j \geq 0, \quad \sum_j g_j = a,
+\boldsymbol\gamma = (\gamma_0, \ldots, \gamma_{b-1}), \quad \gamma_j \geq 0, \quad \sum_j \gamma_j = a,
 ```
 
-where $g_j$ is the count of A blocks after the $j$-th B block in the trough-rooted word
-$B\, A^{g_0}\, B\, A^{g_1} \cdots B\, A^{g_{b-1}}$.
+where $\gamma_j$ is the count of A blocks after the $j$-th B block in the trough-rooted word
+$B\, A^{\gamma_0}\, B\, A^{\gamma_1} \cdots B\, A^{\gamma_{b-1}}$.
 
 The key statistic is the **minimum cycle coordinate**
 
 ```math
-x_{\min}(g) = \min_k x_k = \min_k \frac{\rho_k}{D},
+x_{\min}(\boldsymbol\gamma) = \min_k x_k = \min_k \frac{\rho_k}{D},
 ```
 
 computed over all bit positions $k$ via `cycle_coordinate_vector`.
@@ -27,14 +27,14 @@ The AB minimax theorem (Proposition 6) says $x_{\min}$ is maximized by the upper
 mechanical gap vector
 
 ```math
-g^\uparrow_j = \left\lceil \frac{(b-j)a}{b} \right\rceil
+\gamma^\uparrow_j = \left\lceil \frac{(b-j)a}{b} \right\rceil
              - \left\lceil \frac{(b-j-1)a}{b} \right\rceil.
 ```
 
-The **G_A^- move** at source $s$ (valid when $g_s > 0$) produces
+The **G_A^- move** at source $s$ (valid when $\gamma_s > 0$) produces
 
 ```math
-g' = g \text{ with } g_s \mapsto g_s - 1,\; g_{s-1 \bmod b} \mapsto g_{s-1 \bmod b} + 1.
+\boldsymbol\gamma' = \boldsymbol\gamma \text{ with } \gamma_s \mapsto \gamma_s - 1,\; \gamma_{s-1 \bmod b} \mapsto \gamma_{s-1 \bmod b} + 1.
 ```
 
 ## Empirical finding
@@ -48,16 +48,16 @@ largest case, zero failures):
 > that strictly increases $x_{\min}$.**
 
 The only gap vectors with no improving G_A^- move are the $b$ cyclic rotations of
-$g^\uparrow$ — all of which already achieve the maximum $x_{\min}$.
+$\gamma^\uparrow$ — all of which already achieve the maximum $x_{\min}$.
 
 Equivalently: **G_A^- well-orders the gap necklace classes** (cyclic equivalence classes
-of gap vectors) by $x_{\min}$, with $[g^\uparrow]$ as the unique sink.
+of gap vectors) by $x_{\min}$, with $[\gamma^\uparrow]$ as the unique sink.
 
 ## Audit notes and cautions
 
 The report tables mark some rows as `NO` because they test rooted gap vectors.
 Those are not counterexamples to the necklace-class statement.  In rows with
-$b\nmid a$, nontrivial rotations of $g^\uparrow$ are distinct rooted vectors
+$b\nmid a$, nontrivial rotations of $\gamma^\uparrow$ are distinct rooted vectors
 with the same maximal $x_{\min}$, and they have no improving move because they
 are already at the maximum.  A direct necklace-class check for all sampled rows
 with $n\le30$ found:
@@ -66,7 +66,7 @@ with $n\le30$ found:
 rows checked: 40
 largest gap-vector set: 462
 below-maximum stuck vectors: 0
-top set differs from rotations of g^up: 0
+top set differs from rotations of \gamma^up: 0
 ```
 
 Two interpretation cautions:
@@ -86,10 +86,10 @@ Two interpretation cautions:
 Within a fixed row, the G_A^- delta at each move has the same sign structure across
 all vectors at a given $x_{\min}$ level:
 
-- At the bottom level (most imbalanced, e.g., all weight in one slot), every move is
+- At the bottom level (most imbalanced, e.\boldsymbol\gamma., all weight in one slot), every move is
   improving.
 - At intermediate levels, at least one move improves while others may harm or be neutral.
-- At the maximum ($g^\uparrow$ and its rotations), all moves are non-improving (delta ≤ 0).
+- At the maximum ($\gamma^\uparrow$ and its rotations), all moves are non-improving (delta ≤ 0).
 
 The magnitudes are exact fractions in $\mathbb{Z}[1/D]$.
 Notably, the delta from a given move depends only on which gap it transfers from
@@ -98,13 +98,13 @@ and to — not on the full shape of the remaining gaps.
 ## The "NO" rows
 
 Rows where G_A^- is *not* a well-ordering on individual vectors (as opposed to necklace
-classes) are exactly those where $g^\uparrow$ has distinct cyclic rotations, i.e.,
+classes) are exactly those where $\gamma^\uparrow$ has distinct cyclic rotations, i.e.,
 $b \nmid a$ (the A blocks do not divide evenly among B gaps). In these rows, all
-non-$g^\uparrow$ rotations of $g^\uparrow$ are stuck only because they already
+non-$\gamma^\uparrow$ rotations of $\gamma^\uparrow$ are stuck only because they already
 achieve the maximum — no word *below* the maximum is ever stuck.
 
 Rows where G_A^- *is* a well-ordering on individual vectors: those with $b \mid a$,
-e.g., $(n,u) = (10,6), (14,8), (15,9), (18,10), (20,12)$, where $g^\uparrow = (a/b, \ldots, a/b)$
+e.\boldsymbol\gamma., $(n,u) = (10,6), (14,8), (15,9), (18,10), (20,12)$, where $\gamma^\uparrow = (a/b, \ldots, a/b)$
 is rotationally symmetric.
 
 ## Relationship to the local ladder conjecture
@@ -133,9 +133,9 @@ negative moves — no escape.
 negative delta and a large positive delta from different sources. The improving move
 always exists regardless of the harm from other moves.
 
-**Uniform deltas at the top.** At the maximum level (rotations of $g^\uparrow$),
-all G_A^- move deltas are equal in magnitude when $b \mid a$ — e.g., in $(20,12)$
-with $g^\uparrow = (1,1,1,1)$, every move gives delta $= -376848/517135$.
+**Uniform deltas at the top.** At the maximum level (rotations of $\gamma^\uparrow$),
+all G_A^- move deltas are equal in magnitude when $b \mid a$ — e.\boldsymbol\gamma., in $(20,12)$
+with $\gamma^\uparrow = (1,1,1,1)$, every move gives delta $= -376848/517135$.
 
 ## Status
 
@@ -143,7 +143,7 @@ Empirically confirmed for all $n \leq 30$, $b \geq 2$.
 No counterexample found. No proof attempted here.
 
 The finding is consistent with (and slightly stronger than) what Proposition 6 of the
-AB minimax proof requires: not just that $g^\uparrow$ is the global maximum, but that
+AB minimax proof requires: not just that $\gamma^\uparrow$ is the global maximum, but that
 the maximum is reachable from any starting gap vector by a sequence of G_A^- steps,
 each strictly improving $x_{\min}$ (up to necklace equivalence).
 

@@ -3,6 +3,12 @@
 Date: 2026-07-16
 Status: active standalone results file; established claims are labeled below
 
+Notation repair (2026-07-17): the odd-step zero-gap word is now
+$\boldsymbol\gamma=(\gamma_i)_i$, and its minimum rooted numerator is
+$\rho_{\min}([\boldsymbol\gamma])$. Earlier work ledgers and archived packets
+use $g=(g_i)_i$ and $R(g)$ for the same objects. The symbols $g_j$ and $R_j$
+are reserved in current IA documents for the closure gap and cylinder residue.
+
 This document defines the canonical AB-rooted $\rho$ problem and records its
 proved infrastructure.  It is an Integer Admissibility (IA) program: the
 primary target is the arithmetic spectrum of constrained word families, not
@@ -13,9 +19,9 @@ the full $\rho$ local-ladder theorem.
 Let
 
 ```math
-g=(g_0,\ldots,g_{u-1})\in\mathbb Z_{\ge0}^u,
+\boldsymbol\gamma=(\gamma_0,\ldots,\gamma_{u-1})\in\mathbb Z_{\ge0}^u,
 \qquad
-z=\sum_i g_i,
+z=\sum_i \gamma_i,
 \qquad
 n=u+z,
 ```
@@ -27,11 +33,11 @@ cyclic parity word.  Throughout the positive-denominator problem,
 D=2^n-3^u>0.
 ```
 
-For a chosen odd-step root $i$, let $F_i(g)$ be the translation numerator and
+For a chosen odd-step root $i$, let $F_i(\boldsymbol\gamma)$ be the translation numerator and
 $P_i(t)$ the accumulated zero count across the first $t$ odd steps.  Then
 
 ```math
-F_i(g)
+F_i(\boldsymbol\gamma)
 =
 \sum_{t=0}^{u-1}2^{t+P_i(t)}3^{u-1-t},
 ```
@@ -39,13 +45,13 @@ F_i(g)
 and adjacent odd-step roots satisfy
 
 ```math
-2^{g_i+1}F_{i+1}=3F_i+D.
+2^{\gamma_i+1}F_{i+1}=3F_i+D.
 ```
 
 The rotation-invariant local-ladder quantity is
 
 ```math
-R(g)=\min_iF_i(g).
+\rho_{\min}([\boldsymbol\gamma])=\min_iF_i(\boldsymbol\gamma).
 ```
 
 This program instead uses one canonical AB-floor root for its primary
@@ -84,10 +90,10 @@ Indeed, $D$ is odd and the adjacent-root recurrence propagates divisibility.
 Every $F_j$ is odd; after division by $D$ the recurrence gives
 
 ```math
-3x_i+1=2^{g_i+1}x_{i+1},
+3x_i+1=2^{\gamma_i+1}x_{i+1},
 ```
 
-with $x_{i+1}$ odd, so $v_2(3x_i+1)=g_i+1$.  One-root divisibility therefore
+with $x_{i+1}$ odd, so $v_2(3x_i+1)=\gamma_i+1$.  One-root divisibility therefore
 supplies the complete parity realization, not only a necessary test.  This is
 the gap-root form of the classical Lagarias criterion already indexed in
 [`../../theory-result-index.md`](../../theory-result-index.md).
@@ -127,7 +133,7 @@ P_r(t)\le\left\lfloor\frac{tz}{u}\right\rfloor
 When there are several such roots, use the deterministic tie-break
 
 ```math
-r_{\mathrm{AB}}(g)
+r_{\mathrm{AB}}(\boldsymbol\gamma)
 \in
 \arg\min_{S_i=\max S}F_i.
 ```
@@ -151,7 +157,7 @@ mechanical equality case in the AB minimax proof shows that this root is a
 trough of the AB necklace.  Therefore
 
 ```math
-M_{u,z}=R(g_{\mathrm{AB}})=\rho_{\min}(w_A),
+M_{u,z}=\rho_{\min}([\boldsymbol\gamma_{\mathrm{AB}}])=\rho_{\min}(w_A),
 \qquad
 m_A=\frac{M_{u,z}}D.
 ```
@@ -341,15 +347,15 @@ M_{u,z}=\sum_{t=0}^{u-1}\omega_t.
 **Status: Proved.**
 
 ```math
-F_{r_{\mathrm{AB}}}(g)=\sum_{t=0}^{u-1}\omega_t2^{-L_t},
+F_{r_{\mathrm{AB}}}(\boldsymbol\gamma)=\sum_{t=0}^{u-1}\omega_t2^{-L_t},
 ```
 
 and the canonical rooted AB loss is
 
 ```math
-\Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(\boldsymbol\gamma)
 :=
-M_{u,z}-F_{r_{\mathrm{AB}}}(g)
+M_{u,z}-F_{r_{\mathrm{AB}}}(\boldsymbol\gamma)
 =
 \sum_{t=0}^{u-1}\omega_t\left(1-2^{-L_t}\right).
 ```
@@ -385,7 +391,7 @@ by their word origin.
 **Status: Proved.**  If $L_t\ge h$ on a phase set $I$, then
 
 ```math
-\Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(\boldsymbol\gamma)
 \ge
 \left(1-2^{-h}\right)\sum_{t\in I}\omega_t.
 ```
@@ -408,16 +414,16 @@ $\Lambda_{n,u}=2^{u+z}/3^u$,
 equivalent to
 
 ```math
-D\mid F_{r_{\mathrm{AB}}}(g)
+D\mid F_{r_{\mathrm{AB}}}(\boldsymbol\gamma)
 \quad\Longleftrightarrow\quad
-\Delta_{\mathrm{AB}}^{\mathrm{root}}(g)\equiv M_{u,z}\pmod D.
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(\boldsymbol\gamma)\equiv M_{u,z}\pmod D.
 ```
 
 Because both $D$ and $F_{r_{\mathrm{AB}}}$ are odd, the quotient is odd and
 the sharper equivalent form is
 
 ```math
-\Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(\boldsymbol\gamma)
 \equiv
 M_{u,z}-D
 \pmod{2D}.
@@ -430,7 +436,7 @@ whether a legal canonical loss can attain this one residue class.
 
 **Status: Proved from the Lagarias rational-cycle framework.**  At fixed
 $(n,u)$, the map from canonically rooted words to
-$\Delta_{\mathrm{AB}}^{\mathrm{root}}(g)$ is injective.
+$\Delta_{\mathrm{AB}}^{\mathrm{root}}(\boldsymbol\gamma)$ is injective.
 
 **Proof.**  The loss determines
 
@@ -461,7 +467,7 @@ a_t=
 The bridge and rooted gap word determine one another by
 
 ```math
-\boxed{g_t=a_t+L_t-L_{t+1}.}
+\boxed{\gamma_t=a_t+L_t-L_{t+1}.}
 ```
 
 More precisely, a height array is the bridge of a legal maximum-walk rooted
@@ -476,7 +482,7 @@ L_{t+1}\le L_t+a_t.
 ```
 
 **Proof.**  From $P(t)=\lfloor tz/u\rfloor-L_t$, take first differences to
-obtain the boxed inverse.  The displayed step inequality is exactly $g_t\ge0$,
+obtain the boxed inverse.  The displayed step inequality is exactly $\gamma_t\ge0$,
 and telescoping gives $\sum_tg_t=\sum_ta_t=z$.  Conversely these facts recover
 a nonnegative gap word and its prefix sums.  Nonnegativity of $L$ says
 $P(t)\le\lfloor tz/u\rfloor$, equivalently the centered prefix walk never
@@ -533,11 +539,11 @@ In the binary-increment strip, reaching height $H$ requires at least $H$
 unit rises, and every positive excursion requires a distinct rise.  Hence both
 maximum height and excursion count are at most $s$.
 
-By F5 and $R(g)\le F_r(g)$,
+By F5 and $\rho_{\min}([\boldsymbol\gamma])\le F_r(\boldsymbol\gamma)$,
 
 ```math
-m_A-m(g)
-=\frac{M_{u,z}-R(g)}D
+m_A-m(\boldsymbol\gamma)
+=\frac{M_{u,z}-\rho_{\min}([\boldsymbol\gamma])}D
 \ge\frac{\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)}D.
 ```
 
@@ -565,9 +571,9 @@ ordinary intervals $[p,q)$.  For a unit interval $L=\mathbf 1_{[p,q)}$, R6
 shows that the mechanical gaps change only at the two boundaries:
 
 ```math
-g_{p-1}-a_{p-1}=-1,
+\gamma_{p-1}-a_{p-1}=-1,
 \qquad
-g_{q-1}-a_{q-1}=+1.
+\gamma_{q-1}-a_{q-1}=+1.
 ```
 
 Therefore every legal bridge is a legal laminar family of directed zero
@@ -679,9 +685,9 @@ $a_{p-1}=1$.  Its gap perturbation, loss, and integer-admissibility condition
 are
 
 ```math
-g_{p-1}=a_{p-1}-1,
+\gamma_{p-1}=a_{p-1}-1,
 \qquad
-g_{q-1}=a_{q-1}+1,
+\gamma_{q-1}=a_{q-1}+1,
 ```
 
 ```math
@@ -767,19 +773,19 @@ gap word is primitive.  Consequently its cyclic parity word is primitive.
 **Proof.**  Legality gives $a_{p-1}=1$, and R6 gives
 
 ```math
-g-a=-e_{p-1}+e_p
+\boldsymbol\gamma-a=-e_{p-1}+e_p
 ```
 
 with indices understood modulo $u$.  Put $d=\gcd(u,z)$,
 $u=du_0$, and $z=dz_0$.  The mechanical increment word $a$ has period $u_0$.
 
-Suppose $g$ had a nontrivial repetition number $k>1$.  Then $k$ divides both
+Suppose $\boldsymbol\gamma$ had a nontrivial repetition number $k>1$.  Then $k$ divides both
 the number $u$ of gap slots and their total sum $z$, hence $k\mid d$.  Its
 period length $v=u/k$ is therefore a multiple of $u_0$, so $a$ is also
-$v$-periodic.  It would follow that $g-a$ is $v$-periodic.  But a nonzero
+$v$-periodic.  It would follow that $\boldsymbol\gamma-a$ is $v$-periodic.  But a nonzero
 $v$-periodic vector repeats each signed entry $k$ times, whereas
 $-e_{p-1}+e_p$ contains exactly one $-1$ and one $+1$.  This is impossible.
-Thus $g$ is primitive.  Repetition of a cyclic binary parity word would induce
+Thus $\boldsymbol\gamma$ is primitive.  Repetition of a cyclic binary parity word would induce
 the same repetition of its odd-step gap word, so the parity word is primitive
 as well. $\square$
 
@@ -850,7 +856,7 @@ necklaces.  Every canonical bridge reconstructs its rooted word and every
 weighted loss agrees with $M_{u,z}-F_r$.  There are six residue hits modulo
 $2D$, all repetitions of the all-one gap word representing the trivial cycle;
 there are no nontrivial hits.  The only primitive hit is the base word
-$g=(1)$ at $(n,u,z)=(2,1,1)$.
+$\boldsymbol\gamma=(1)$ at $(n,u,z)=(2,1,1)$.
 
 The computation also confirms R5 on all $608$ records and finds one zero-loss
 necklace in each row.  These finite facts are an implementation and
@@ -915,38 +921,38 @@ and
 **Status: Proved.**  Define the root-competition loss by
 
 ```math
-\Delta_{\mathrm{rot}}(g)
-=F_{r_{\mathrm{AB}}}(g)-R(g)\ge0.
+\Delta_{\mathrm{rot}}(\boldsymbol\gamma)
+=F_{r_{\mathrm{AB}}}(\boldsymbol\gamma)-\rho_{\min}([\boldsymbol\gamma])\ge0.
 ```
 
 Although rotations are redundant for divisibility, they remain informative
 for extremal structure.  There is an exact decomposition
 
 ```math
-M_{u,z}-R(g)
+M_{u,z}-\rho_{\min}([\boldsymbol\gamma])
 =
-\Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(\boldsymbol\gamma)
 +
-\Delta_{\mathrm{rot}}(g).
+\Delta_{\mathrm{rot}}(\boldsymbol\gamma).
 ```
 
 The first term is visible canonical rooted AB loss; the second is root
 competition.  The identity follows by adding and subtracting
-$F_{r_{\mathrm{AB}}}(g)$ and applying the definition of canonical rooted loss.
+$F_{r_{\mathrm{AB}}}(\boldsymbol\gamma)$ and applying the definition of canonical rooted loss.
 The arithmetic program needs only the canonical numerator, while cycle-facing
 basin exclusion may use both nonnegative terms.
 
 ### R15 — Cycle-facing total-wall inequality
 
 **Status: Proved necessary condition, conditional on the imported Barina
-verification.**  If $g$ encodes a least-period nontrivial positive integer
+verification.**  If $\boldsymbol\gamma$ encodes a least-period nontrivial positive integer
 cycle, every cycle coordinate is at least $2^{71}$, hence
-$R(g)/D\ge2^{71}$.  Since $M_{u,z}=Dm_A$, R14 gives
+$\rho_{\min}([\boldsymbol\gamma])/D\ge2^{71}$.  Since $M_{u,z}=Dm_A$, R14 gives
 
 ```math
 \boxed{
-\Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
-+\Delta_{\mathrm{rot}}(g)
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(\boldsymbol\gamma)
++\Delta_{\mathrm{rot}}(\boldsymbol\gamma)
 \le
 D\left(m_A-2^{71}\right).
 }
@@ -994,7 +1000,7 @@ e_t=t+P(t)
 ```
 
 are the successive one-bit positions of the rooted parity word and satisfy
-$e_{t+1}-e_t=1+g_t\ge1$. Hence the $t=p$ summand is the unique summand of least
+$e_{t+1}-e_t=1+\gamma_t\ge1$. Hence the $t=p$ summand is the unique summand of least
 $2$-adic valuation, so cancellation at that valuation is impossible. Finally,
 
 ```math
@@ -2016,9 +2022,9 @@ $A_i=F_i(a)$ and $A_0=M_{u,z}$. Fix a legal singleton phase
 $1\le p<u$ with $a_{p-1}=1$, and put
 
 ```math
-g=a-e_{p-1}+e_p,
+\boldsymbol\gamma=a-e_{p-1}+e_p,
 \qquad
-G_i=F_i(g),
+G_i=F_i(\boldsymbol\gamma),
 \qquad
 r_i=(p-i)\bmod u.
 ```
@@ -2065,7 +2071,7 @@ The exact total and root-competition losses are therefore
 
 ```math
 \boxed{
-M_{u,z}-R(e_p)
+M_{u,z}-\rho_{\min}([a-e_{p-1}+e_p])
 =\max_{i\ne p}C_i^{(p)},
 }
 ```
@@ -2109,7 +2115,7 @@ $-e_{p-1}$ boundary exactly $r_i$ gaps later and the compensating $+e_p$
 boundary one gap after that. Hence
 
 ```math
-P_i^g(t)-P_i^a(t)
+P_i^{\boldsymbol\gamma}(t)-P_i^a(t)
 =
 \begin{cases}
 -1,&t=r_i,\\
@@ -2128,7 +2134,7 @@ $E_0^{(p)}=\omega_p/2$. Since $G_0<M_{u,z}$ while
 $G_p>A_p\ge M_{u,z}$, the seam is not a minimizer. Thus
 
 ```math
-R(e_p)
+\rho_{\min}([a-e_{p-1}+e_p])
 =\min_{i\ne p}(A_i-E_i^{(p)})
 =M_{u,z}-\max_{i\ne p}(E_i^{(p)}-h_i),
 ```
@@ -2136,7 +2142,7 @@ R(e_p)
 which proves the two loss identities.
 
 Finally, if $i\notin\{p-1,p\}$, the mechanical and singleton profiles use
-the same local gap $a_i=g_i$. Subtracting their adjacent-root recurrences
+the same local gap $a_i=\gamma_i$. Subtracting their adjacent-root recurrences
 gives the amplitude transport. Subtracting the centered mechanical recurrence
 
 ```math
@@ -2157,7 +2163,7 @@ or integer-cycle exclusion.
 with $L_u=L_0=0$, and let
 
 ```math
-g_i=a_i+L_i-L_{i+1}.
+\gamma_i=a_i+L_i-L_{i+1}.
 ```
 
 Write
@@ -2165,7 +2171,7 @@ Write
 ```math
 \alpha_i=\frac{A_i}{D},
 \qquad
-x_i(L)=\frac{F_i(g)}D,
+x_i(L)=\frac{F_i(\boldsymbol\gamma)}D,
 \qquad
 y_i=2^{-L_i}x_i(L),
 \qquad
@@ -2220,11 +2226,11 @@ x_i(L)=2^{L_i}(\alpha_i-Z_i),
 
 the cyclic minimum, and the arithmetic admissibility constraints.
 
-**Proof.** Substitute $g_i=a_i+L_i-L_{i+1}$ and
+**Proof.** Substitute $\gamma_i=a_i+L_i-L_{i+1}$ and
 $x_i=2^{L_i}y_i$ into
 
 ```math
-2^{g_i+1}x_{i+1}=3x_i+1
+2^{\gamma_i+1}x_{i+1}=3x_i+1
 ```
 
 and divide by $2^{L_i}$. Subtract the resulting recurrence from
@@ -2808,7 +2814,7 @@ satisfies
 \pmod D.
 ```
 
-For integral polynomials $f,g$, the resultant has an integral Bézout identity
+For integral polynomials $f,\boldsymbol\gamma$, the resultant has an integral Bézout identity
 $\operatorname{Res}(f,g)=A(X)f(X)+B(X)g(X)$. Apply this first to
 $(P_m,X^u-2)$ and then to $(P_m,2X^z-3)$, evaluate at $X=\gamma$ in
 $\mathbb Z/D\mathbb Z$, and obtain both divisibilities.
@@ -2961,9 +2967,9 @@ V_1(z)=2\left(5^z-3\cdot2^{z-1}\right),
 **Status: Proved conditional on the imported Barina $2^{71}$ basin.** Put
 
 ```math
-\lambda=\log_2 3,
+\lambda_3=\log_2 3,
 \qquad
-\sigma=\lambda-1,
+\sigma=\lambda_3-1,
 \qquad
 \theta=\delta/u,
 \qquad
@@ -2976,7 +2982,7 @@ For a hypothetical nontrivial positive cycle, the cycle-product identity and
 the verified lower bound $x_i\ge2^{71}$ give
 
 ```math
-0<\frac nu-\lambda
+0<\frac nu-\lambda_3
 =\frac1u\sum_{i=1}^u\log_2\left(1+\frac1{3x_i}\right)
 \le\log_2\left(1+\frac1{3\cdot2^{71}}\right).
 ```
@@ -2984,7 +2990,7 @@ the verified lower bound $x_i\ge2^{71}$ give
 In particular,
 
 ```math
-\lambda<\frac nu<1.585.
+\lambda_3<\frac nu<1.585.
 ```
 
 Split at $\theta=0.451$. If $\theta\le0.451$, R43 gives
@@ -3000,7 +3006,7 @@ If $\theta>0.451$ and $m\ge2$, use
 ```math
 \log_2 5<2.322,\qquad
 \tfrac12\log_2 17<2.044,\qquad
-\lambda>1.5849.
+\lambda_3>1.5849.
 ```
 
 Since $m/u<0.134$ and $z/u<0.585$,
@@ -3798,8 +3804,8 @@ For a fixed row, define the attainable canonical loss spectrum
 \mathscr L_{u,z}
 =
 \left\{
-\Delta_{\mathrm{AB}}^{\mathrm{root}}(g):
-g\text{ is a legal canonically AB-rooted gap word}
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(\boldsymbol\gamma):
+\boldsymbol\gamma\text{ is a legal canonically AB-rooted gap word}
 \right\}.
 ```
 

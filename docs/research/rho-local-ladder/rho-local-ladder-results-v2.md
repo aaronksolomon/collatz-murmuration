@@ -1,5 +1,11 @@
 # $\rho$ Local Ladder Results v2
 
+Notation repair (2026-07-17): the odd-step zero-gap word is written
+$\boldsymbol\gamma=(\gamma_i)_i$, and its minimum rooted numerator is
+$\rho_{\min}([\boldsymbol\gamma])$. Earlier RLL work notes and archived result
+citations use $g=(g_i)_i$ and $R(g)$ for the same objects. The symbols $g_j$
+and $R_j$ are reserved for the closure gap and cylinder residue.
+
 This is the current theorem-facing condensation of the $\rho$ local-ladder
 work.  It supersedes `rho-local-ladder-results.md` as the preferred result
 map, but does not replace it as historical detail.
@@ -30,28 +36,28 @@ T_b(x)=\frac{3^u x+\rho(b)}{2^n}.
 Write $z=n-u$ and encode a cyclic word by gaps
 
 ```math
-g=(g_0,\ldots,g_{u-1}),
+\boldsymbol\gamma=(\gamma_0,\ldots,\gamma_{u-1}),
 \qquad
-g_i\ge0,
+\gamma_i\ge0,
 \qquad
-\sum_i g_i=z.
+\sum_i \gamma_i=z.
 ```
 
 The row multiplier is
 
 ```math
-\lambda=\frac{2^n}{3^u}=\frac{2^{u+z}}{3^u}.
+\Lambda_{n,u}=\frac{2^n}{3^u}=\frac{2^{u+z}}{3^u}.
 ```
 
-The positive-denominator regime is $\lambda>1$, equivalently
+The positive-denominator regime is $\Lambda_{n,u}>1$, equivalently
 $D=2^n-3^u>0$.
 
 For a root $i$, define
 
 ```math
-P_i(t)=\sum_{h=0}^{t-1}g_{i+h},
+P_i(t)=\sum_{h=0}^{t-1}\gamma_{i+h},
 \qquad
-F_i(g)=
+F_i(\boldsymbol\gamma)=
 \sum_{t=0}^{u-1}
 2^{t+P_i(t)}3^{u-1-t}.
 ```
@@ -69,7 +75,7 @@ gap word in a positive-denominator row, some oriented unit transfer strictly
 increases
 
 ```math
-R(g)=\min_i F_i(g).
+\rho_{\min}([\boldsymbol\gamma])=\min_i F_i(\boldsymbol\gamma).
 ```
 
 The oriented-transfer reduction leaves the key inequality
@@ -92,7 +98,7 @@ The centered walk is
 ```math
 S_0=0,
 \qquad
-S_{k+1}=S_k+g_k-\frac zu.
+S_{k+1}=S_k+\gamma_k-\frac zu.
 ```
 
 The pair $(q,r)$ is plateau-optimized:
@@ -128,7 +134,7 @@ The terminal-full branch has binary defect
 
 ## Result 1: Primitive-Root Descent
 
-If $g=v^k$ is imprimitive, then $v$ lies in the lower row
+If $\boldsymbol\gamma=v^k$ is imprimitive, then $v$ lies in the lower row
 
 ```math
 \left(\frac uk,\frac zk\right).
@@ -172,7 +178,7 @@ For every nontrivial simultaneous zero return $a$, plateau optimization gives
 ```math
 F_Z(a)
 \le
-\frac{\lambda^{a/u}-1}{\lambda-1}T_Z,
+\frac{\Lambda_{n,u}^{a/u}-1}{\Lambda_{n,u}-1}T_Z,
 ```
 
 where
@@ -190,7 +196,7 @@ Equivalently, the barycentric slack
 ```math
 \sigma_a
 =
-\frac{\lambda^{a/u}-1}{\lambda-1}
+\frac{\Lambda_{n,u}^{a/u}-1}{\Lambda_{n,u}-1}
 \sum_{t=1}^{u-1}Z_t
 -
 \sum_{t<a}Z_t
@@ -270,12 +276,12 @@ Z+p=Z
 for some $0<p<u$, then
 
 ```math
-g_{i+p}=g_i
+\gamma_{i+p}=\gamma_i
 \qquad
 \text{for all }i.
 ```
 
-Thus $g$ is imprimitive.  The proof uses the return-rank theorem: translating
+Thus $\boldsymbol\gamma$ is imprimitive.  The proof uses the return-rank theorem: translating
 by $p$ preserves all return equalities, so the gap difference lies in the
 rank-$m-1$ kernel and must be constant on all residues; the total sum then
 forces that constant to be zero.
@@ -288,7 +294,7 @@ closure mechanism.
 Whenever
 
 ```math
-g_i=b_i+h_i-h_{i+1},
+\gamma_i=b_i+h_i-h_{i+1},
 ```
 
 define
@@ -339,7 +345,7 @@ b_i=\frac zu+\beta_{i+1\bmod m}-\beta_{i\bmod m}.
 Then
 
 ```math
-g_i=b_i+h_i-h_{i+1}.
+\gamma_i=b_i+h_i-h_{i+1}.
 ```
 
 The baseline $b_i$ is $m$-periodic.
@@ -381,11 +387,11 @@ A_j
 For the $\tau$-step orbit ordering,
 
 ```math
-a^N=\lambda^{-d}.
+a^N=\Lambda_{n,u}^{-d}.
 ```
 
 If the orbit is reindexed by the generator corresponding to $d^{-1}\pmod N$,
-the one-circuit multiplier is $\lambda^{-1}$.  This convention affects only
+the one-circuit multiplier is $\Lambda_{n,u}^{-1}$.  This convention affects only
 the indexing of the orbit, not the constancy of the block slope.
 
 **Status:** Proved.  This closes the previous slope-mismatch debt in
@@ -527,7 +533,7 @@ The same height jump is exactly a centered $\tau$-block gap-mass deviation.
 Let
 
 ```math
-G_j=\sum_{t=0}^{\tau-1}g_{i_j+t}.
+G_j=\sum_{t=0}^{\tau-1}\gamma_{i_j+t}.
 ```
 
 Since every $\tau$-block baseline mass is $\tau z/u=dz/N$,
@@ -713,7 +719,7 @@ This closes terminal-full $N=2$, even when support dominance fails.
 The known primitive terminal-full $N=4$ family is represented by
 
 ```math
-g=(0,2,1,2,2,1,2,2,1,2,0,3),
+\boldsymbol\gamma=(0,2,1,2,2,1,2,2,1,2,0,3),
 ```
 
 with $u=12$, $z=18$, and $\tau=9$.  The plateau-optimized pair is
@@ -822,7 +828,7 @@ The current compact proof chain is:
 4. If the simultaneous-return set has a nontrivial stabilizer, descend to an
    imprimitive word.
 5. Otherwise use column-floor baseline coordinates:
-     g_i = b_i + h_i - h_{i+1}.
+     \gamma_i = b_i + h_i - h_{i+1}.
 6. Column-floor periodicity forces constant tau-block slope:
      Y_{j+1}=aY_j+C_j.
 7. Solve by the cyclic Green kernel.

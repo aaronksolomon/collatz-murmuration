@@ -80,13 +80,13 @@ conservation, contacts, and primitive gluing are imposed simultaneously.
 A recurring local equation in the $\rho$ work is
 
 ```math
-g_i-g_{i+\tau}=c_i+e_i,
+\gamma_i-\gamma_{i+\tau}=c_i+e_i,
 ```
 
 with terminal-full specialization
 
 ```math
-g_i-g_{i+\tau}=2c_i.
+\gamma_i-\gamma_{i+\tau}=2c_i.
 ```
 
 Locally, this equation has many solutions: orbit constants, kernel
@@ -216,34 +216,34 @@ The missing bridge is more precise than a general relation between $\rho$
 variation and floor loss.  Let
 
 ```math
-\rho_{\min}(g)=\min_iF_i(g),
+\rho_{\min}([\boldsymbol\gamma])=\min_iF_i(\boldsymbol\gamma),
 \qquad
-m(g)=\frac{\rho_{\min}(g)}{D},
+m(\boldsymbol\gamma)=\frac{\rho_{\min}(\boldsymbol\gamma)}{D},
 ```
 
-and let $g_A$ be the AB mechanical maximizer with floor $m_A=m(g_A)$.  Define
+and let $\gamma_A$ be the AB mechanical maximizer with floor $m_A=m(\gamma_A)$.  Define
 
 ```math
-\Delta_{\rho,\min}(g)
+\Delta_{\rho,\min}(\boldsymbol\gamma)
 =
-\rho_{\min}(g_A)-\rho_{\min}(g),
+\rho_{\min}(\gamma_A)-\rho_{\min}(\boldsymbol\gamma),
 \qquad
-\Delta_m(g)=m_A-m(g)=\frac{\Delta_{\rho,\min}(g)}{D}.
+\Delta_m(\boldsymbol\gamma)=m_A-m(\boldsymbol\gamma)=\frac{\Delta_{\rho,\min}(\boldsymbol\gamma)}{D}.
 ```
 
 The immediate Archimedean branch is exact:
 
 ```math
-\Delta_m(g)>\{m_A\}
+\Delta_m(\boldsymbol\gamma)>\{m_A\}
 \quad\Longrightarrow\quad
-\lfloor m(g)\rfloor<\lfloor m_A\rfloor.
+\lfloor m(\boldsymbol\gamma)\rfloor<\lfloor m_A\rfloor.
 ```
 
 The bridge problem is therefore a near-equality classification on the
 residual window
 
 ```math
-0\le\Delta_m(g)\le\{m_A\}.
+0\le\Delta_m(\boldsymbol\gamma)\le\{m_A\}.
 ```
 
 A useful target is:
@@ -271,7 +271,7 @@ The constant-slope Green kernel in terminal-full coordinates suggests a
 broader bridge mechanism.  Seek an exact AB-relative defect representation
 
 ```math
-\Delta_m(g)=\langle K,\mathcal F(e)\rangle
+\Delta_m(\boldsymbol\gamma)=\langle K,\mathcal F(e)\rangle
 ```
 
 or a finite sum of such responses, where $e$ records directed defects from the

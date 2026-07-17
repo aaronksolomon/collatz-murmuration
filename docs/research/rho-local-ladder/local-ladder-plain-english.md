@@ -61,7 +61,7 @@ it as a **gap vector** — the distances between consecutive 1-bits (odd steps).
 For a word with $u$ ones and $z$ zeros, the gap vector is
 
 ```math
-g = (g_0, g_1, \ldots, g_{u-1}), \quad g_i \geq 0, \quad \sum_i g_i = z.
+\boldsymbol\gamma = (\gamma_0, \gamma_1, \ldots, \gamma_{u-1}), \quad \gamma_i \geq 0, \quad \sum_i \gamma_i = z.
 ```
 
 The $i$-th gap is the number of 0s (even steps) between the $i$-th and
@@ -69,11 +69,11 @@ $(i+1)$-th odd step.  Rotating the parity word corresponds to rotating the
 gap vector, so the necklace (rotation equivalence class) captures all the
 rotations at once.
 
-The rooted value $F_i(g) = \rho$ evaluated starting at rotation $i$ gives the
+The rooted value $F_i(\boldsymbol\gamma) = \rho$ evaluated starting at rotation $i$ gives the
 $\rho$ value for the word starting at position $i$.  The quantity
 
 ```math
-R(g) = \min_i F_i(g)
+\rho_{\min}([\boldsymbol\gamma]) = \min_i F_i(\boldsymbol\gamma)
 ```
 
 is the **minimum $\rho$ over all rotations** — the "worst-case starting
@@ -90,7 +90,7 @@ Equivalently: it is the necklace where every window of $k$ consecutive gaps
 has gap sum differing from $kz/u$ by at most 1, for every $k$.  This is the
 discretely-uniform distribution.
 
-The balanced necklace achieves the **maximum** $R(g)$ among all gap necklaces
+The balanced necklace achieves the **maximum** $\rho_{\min}([\boldsymbol\gamma])$ among all gap necklaces
 with the same $(u, z)$ — a proved theorem called the AB minimax theorem.
 
 ---
@@ -101,11 +101,11 @@ The AB minimax theorem proves the balanced necklace is the global maximum.
 But it doesn't tell you how to GET there from any starting necklace.
 
 The **local ladder conjecture** says: you can always find a single small move
-that strictly improves $R(g)$.  Specifically:
+that strictly improves $\rho_{\min}([\boldsymbol\gamma])$.  Specifically:
 
-> **If** a gap necklace $g$ is **not** balanced, **then** there exists an
-> adjacent unit transfer — moving one zero from gap $g_q$ to the neighboring
-> gap $g_{q-1}$ — that strictly increases $R(g)$.
+> **If** a gap necklace $\boldsymbol\gamma$ is **not** balanced, **then** there exists an
+> adjacent unit transfer — moving one zero from gap $\gamma_q$ to the neighboring
+> gap $\gamma_{q-1}$ — that strictly increases $\rho_{\min}([\boldsymbol\gamma])$.
 
 An "adjacent unit transfer" is the smallest possible edit: subtract 1 from
 one gap, add 1 to the next gap.  This corresponds to shifting one even step
@@ -127,7 +127,7 @@ and unbalanced words can always be improved.
 
 ## What the oriented transfer lemma reduces it to
 
-When you transfer one unit from gap $g_q$ to $g_{q-1}$, the effect on the
+When you transfer one unit from gap $\gamma_q$ to $\gamma_{q-1}$, the effect on the
 rooted values is precise:
 
 - The value $F_q$ (the $\rho$ starting at position $q$) **halves** its excess
@@ -135,7 +135,7 @@ rooted values is precise:
   worse.
 - Every other rotation **strictly increases**.
 
-So the transfer improves $R(g)$ as long as $F_q$ was not the global minimum.
+So the transfer improves $\rho_{\min}([\boldsymbol\gamma])$ as long as $F_q$ was not the global minimum.
 In slack notation ($A_i = F_i - 3^{u-1}$): the transfer increases $R$ if and
 only if
 
@@ -143,11 +143,11 @@ only if
 A_q > 2 \cdot \min_i A_i.
 ```
 
-The conjecture reduces to: **for any nonbalanced $g$, you can always find a
+The conjecture reduces to: **for any nonbalanced $\boldsymbol\gamma$, you can always find a
 gap position $q$ where this slack condition holds.**
 
 The natural candidate: take $q$ at the position where the **centered walk**
-$S_k = \sum_{i<k}(g_i - z/u)$ achieves its minimum.  This is the position
+$S_k = \sum_{i<k}(\gamma_i - z/u)$ achieves its minimum.  This is the position
 where the gap sequence has been running "below average" the longest — it has
 accumulated the most 1-gap surplus.
 
@@ -256,11 +256,11 @@ where $n_j \geq 0$ measures how non-tight interval $j$ is.  This is the
 
 ## The period-lift formula: a key structural reduction
 
-For a necklace that is an exact $d$-fold repetition $g = h^d$ of a primitive
+For a necklace that is an exact $d$-fold repetition $\boldsymbol\gamma = h^d$ of a primitive
 block $h$:
 
 ```math
-a_q(g) - 2a_r(g) = G \cdot \bigl(a_q(h) - 2a_r(h)\bigr) - (G-1),
+a_q(\boldsymbol\gamma) - 2a_r(\boldsymbol\gamma) = G \cdot \bigl(a_q(h) - 2a_r(h)\bigr) - (G-1),
 ```
 
 where $G = 1 + \lambda_0 + \lambda_0^2 + \cdots + \lambda_0^{d-1}$ and
@@ -310,7 +310,7 @@ word with one zero moved.
 
 ### ASCII picture of the extremal case
 
-For the $(3,2)$ case, gap word $g = (0, 1, 0, 1, 1, 1)$, $u=6$, $z=4$:
+For the $(3,2)$ case, gap word $\boldsymbol\gamma = (0, 1, 0, 1, 1, 1)$, $u=6$, $z=4$:
 
 ```
 Corridor separation Δ_t = P_q(t) - P_r(t):
@@ -349,7 +349,7 @@ close the primitive slack target.
 ### Why is $\lambda_0$ the minimum?
 
 The minimum is achieved by the "one-surplus" primitive block: a necklace
-that looks like the Christoffel word except one position has $g_q$ swapped
+that looks like the Christoffel word except one position has $\gamma_q$ swapped
 with a nearby position, producing exactly one height-2 spike at $t_0 = U$
 (the full block length), with r-corridor value $P_r(U) = Z - 1$.
 
@@ -381,7 +381,7 @@ maximum-$\rho$ word.
 
 ### 2. The balanced word is the unique stable attractor
 
-No nonbalanced word is a local maximum of $R(g)$.  The balanced Christoffel
+No nonbalanced word is a local maximum of $\rho_{\min}([\boldsymbol\gamma])$.  The balanced Christoffel
 word is the unique fixed point of the ascent process.
 
 ### 3. Hard cycle denominator conditions concentrate at the balanced word
@@ -393,7 +393,7 @@ word; all other words have strictly lower minimum $\rho$.
 
 The local ladder conjecture says the balanced word is locally superior — not
 just globally.  This means even small random perturbations of a candidate
-cycle word will reduce $R(g)$, making the divisibility condition easier to
+cycle word will reduce $\rho_{\min}([\boldsymbol\gamma])$, making the divisibility condition easier to
 satisfy.  In other words: if cycles with unbalanced words were excluded, you
 would need to separately argue about balanced words; the local ladder shows
 they are the ONLY candidates that survive the local-maximality test.

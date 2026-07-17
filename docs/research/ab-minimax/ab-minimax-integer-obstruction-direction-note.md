@@ -201,7 +201,7 @@ transport, and clearance calculations are not merely heuristic.
 The limitation is the same selection problem.  The parent-anchor channel is not
 currently defined for arbitrary non-AB row words, and it has not been proved
 that an actual integer cycle witness must produce a coordinate in the selected
-$H_p$ interval.  Thus the result excludes an AB-derived channel, not all words
+$\mathcal A_p$ interval.  Thus the result excludes an AB-derived channel, not all words
 in the row.
 
 To generalize this mechanism beyond the AB word, several structures would have
@@ -213,7 +213,7 @@ to be invented or proved canonical for a generic row word $w$:
 - a canonical parent or finite parent set replacing the determinant parent
   $P/Q$;
 - an anchor phase convention replacing the fixed $t=2$ anchor;
-- a word-dependent admissibility interval replacing $H_p$;
+- a word-dependent admissibility interval replacing $\mathcal A_p$;
 - a rotation-invariant way to attach these data to the cyclic word rather than
   to a chosen root;
 - a proof that the resulting object expresses necessary conditions for an

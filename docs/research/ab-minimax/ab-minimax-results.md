@@ -3,6 +3,12 @@
 Date: 2026-07-16
 Status: canonical standalone results file
 
+Notation repair (2026-07-17): the AB block-gap word is written
+$\boldsymbol\gamma=(\gamma_j)_j$. Earlier proofs and work notes use the
+historical name $g=(g_j)_j$; those symbols denote the same object. The symbol
+$g_j$ is reserved in current IA documents for the closure gap
+$(R_j-X_j)/H$.
+
 This file records the proved fixed-row AB minimax theorem and its reusable
 supporting results. The expanded proof is
 [`ab-minimax-proof.md`](./ab-minimax-proof.md); discovery history is preserved
@@ -156,31 +162,32 @@ counts give the displayed $a,b$. $\square$
 Assume $b>0$ and encode an $A/B$ necklace by gaps
 
 ```math
-g=(g_0,\ldots,g_{b-1}),
+\boldsymbol\gamma=(\gamma_0,\ldots,\gamma_{b-1}),
 \qquad
-g_j\ge0,
+\gamma_j\ge0,
 \qquad
-\sum_jg_j=a,
+\sum_j\gamma_j=a,
 ```
 
-where $g_j$ counts the $A$ blocks after the $j$th $B$. Define
+where $\gamma_j$ counts the $A$ blocks after the $j$th $B$. Define
 
 ```math
-g_j^\uparrow
+\gamma_j^\uparrow
 =
 \left\lceil\frac{(b-j)a}{b}\right\rceil
 -\left\lceil\frac{(b-j-1)a}{b}\right\rceil.
 ```
 
-With $\zeta=x-1/3$, one composite $BA^g$ acts by
+With $\zeta=x-1/3$, the $j$th composite gap block
+$BA^{\gamma_j}$ acts by
 
 ```math
-G_g(\zeta)
+G_{\gamma_j}(\zeta)
 =
-\left(\frac98\right)\left(\frac34\right)^g\zeta+\frac23.
+\left(\frac98\right)\left(\frac34\right)^{\gamma_j}\zeta+\frac23.
 ```
 
-For predecessor sums $A_{i,\ell}=\sum_{r=1}^{\ell}g_{i-r}$, put
+For predecessor sums $A_{i,\ell}=\sum_{r=1}^{\ell}\gamma_{i-r}$, put
 
 ```math
 R=\left(\frac34\right)^a\left(\frac98\right)^b
@@ -192,7 +199,7 @@ R=\left(\frac34\right)^a\left(\frac98\right)^b
 Expanding the closed affine composition gives the exact boundary formula
 
 ```math
-\zeta_i(g)
+\zeta_i(\boldsymbol\gamma)
 =
 \beta\left[
 1+\sum_{\ell=1}^{b-1}
@@ -213,7 +220,7 @@ A_{i_*,\ell}\ge\left\lceil\frac{\ell a}{b}\right\rceil
 **Proof.** Let
 
 ```math
-S_j=\sum_{r=0}^{j-1}\left(g_r-\frac ab\right),
+S_j=\sum_{r=0}^{j-1}\left(\gamma_r-\frac ab\right),
 \qquad S_0=S_b=0,
 ```
 
@@ -223,7 +230,7 @@ ceiling. $\square$
 
 ### AB-R6 — Mechanical equality profile
 
-**Status: Proved.** At root zero of $g^\uparrow$,
+**Status: Proved.** At root zero of $\boldsymbol\gamma^\uparrow$,
 
 ```math
 A_{0,\ell}=\left\lceil\frac{\ell a}{b}\right\rceil.
@@ -233,7 +240,7 @@ Every length-$\ell$ arc sum is either $\lfloor\ell a/b\rfloor$ or
 $\lceil\ell a/b\rceil$.
 
 **Proof.** The first identity telescopes from the definition of
-$g^\uparrow$. Every other arc sum is a difference
+$\boldsymbol\gamma^\uparrow$. Every other arc sum is a difference
 $\lceil x+\ell a/b\rceil-\lceil x\rceil$, hence has one of the two displayed
 values. $\square$
 
@@ -242,13 +249,14 @@ values. $\square$
 **Status: Proved.** Among all $A/B$ necklaces with counts $(a,b)$,
 
 ```math
-\max_g\min_i x_i(g)=\min_i x_i(g^\uparrow).
+\max_{\boldsymbol\gamma}\min_i x_i(\boldsymbol\gamma)
+=\min_i x_i(\boldsymbol\gamma^\uparrow).
 ```
 
-**Proof.** AB-R5 and $0<3/4<1$ give, for every $g$,
+**Proof.** AB-R5 and $0<3/4<1$ give, for every $\boldsymbol\gamma$,
 
 ```math
-\min_i\zeta_i(g)
+\min_i\zeta_i(\boldsymbol\gamma)
 \le
 \beta\left[
 1+\sum_{\ell=1}^{b-1}
@@ -257,7 +265,7 @@ values. $\square$
 \right].
 ```
 
-AB-R6 says root zero of $g^\uparrow$ realizes every ceiling simultaneously;
+AB-R6 says root zero of $\gamma^\uparrow$ realizes every ceiling simultaneously;
 all its other roots have no larger predecessor sum and hence no smaller value.
 Thus its trough equals the displayed envelope. Adding $1/3$ proves the claim.
 $\square$

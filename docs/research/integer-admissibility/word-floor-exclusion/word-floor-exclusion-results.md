@@ -3,6 +3,11 @@
 Date: 2026-07-16  
 Status: active standalone results file
 
+Notation repair (2026-07-17): when an odd-step zero-gap component is needed,
+this file uses $\gamma_t$. Earlier source notes use $g_t$ for the same
+quantity; $g_j$ is reserved in current IA documents for the closure gap
+$(R_j-X_j)/H$.
+
 This file records theorem-oriented word-floor results for the parallel
 Archimedean exclusion program. Empirical findings are kept separately in
 [`word-floor-exclusion-emp-results.md`](./word-floor-exclusion-emp-results.md).
@@ -573,11 +578,11 @@ $\square$
 
 ```math
 G_t=\left\lfloor\frac{tz}{u}\right\rfloor-L_t
-=\sum_{r=0}^{t-1}g_r.
+=\sum_{r=0}^{t-1}\gamma_r.
 ```
 
-Let $k=|\{t:g_t>0\}|$, equivalently the cyclic one-run count. Since
-$g_{u-1}=1+L_{u-1}>0$, the phases $0,\ldots,u-1$ split into exactly $k$
+Let $k=|\{t:\gamma_t>0\}|$, equivalently the cyclic one-run count. Since
+$\gamma_{u-1}=1+L_{u-1}>0$, the phases $0,\ldots,u-1$ split into exactly $k$
 constant plateaus of $G$. Let plateau $j$ begin at $r_j$, have length
 $\ell_j$, and write $G_{r_j}=c_j$. Then
 

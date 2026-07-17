@@ -140,7 +140,7 @@ L_{t+1}\le L_t+a_t,
 and reconstruct the rooted gap word by
 
 ```math
-g_t=a_t+L_t-L_{t+1}.
+\gamma_t=a_t+L_t-L_{t+1}.
 ```
 
 With $M_{u,z}=Dm_A$, the canonical rooted loss is
@@ -196,20 +196,21 @@ The canonical root is the correct arithmetic coordinate, but basin exclusion
 uses the minimum over all rotations.  Put
 
 ```math
-R(g)=\min_iF_i(g),
+\rho_{\min}([\boldsymbol\gamma])=\min_iF_i(\boldsymbol\gamma),
 \qquad
-\Delta_{\mathrm{rot}}(g)=F_{r_{\mathrm{AB}}}(g)-R(g)\ge0.
+\Delta_{\mathrm{rot}}(\boldsymbol\gamma)
+=F_{r_{\mathrm{AB}}}(\boldsymbol\gamma)-\rho_{\min}([\boldsymbol\gamma])\ge0.
 ```
 
 The proved exact decomposition is
 
 ```math
 \boxed{
-M_{u,z}-R(g)
+M_{u,z}-\rho_{\min}([\boldsymbol\gamma])
 =
-\Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(\boldsymbol\gamma)
 +
-\Delta_{\mathrm{rot}}(g).
+\Delta_{\mathrm{rot}}(\boldsymbol\gamma).
 }
 ```
 
@@ -218,8 +219,8 @@ basin obeys the governing wall
 
 ```math
 \boxed{
-\Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
-+\Delta_{\mathrm{rot}}(g)
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(\boldsymbol\gamma)
++\Delta_{\mathrm{rot}}(\boldsymbol\gamma)
 \le D\left(m_A-X\right).
 }
 ```
@@ -293,7 +294,7 @@ For a singleton bridge $L=e_p$, only two adjacent gap boundaries change. R34
 now gives its exact complete cyclic response:
 
 ```math
-M_{u,z}-R(e_p)=\max_{i\ne p}C_i^{(p)},
+M_{u,z}-\rho_{\min}([e_p])=\max_{i\ne p}C_i^{(p)},
 \qquad
 \Delta_{\mathrm{rot}}(e_p)
 =\max_{i\ne p}C_i^{(p)}-\frac{\omega_p}{2}.

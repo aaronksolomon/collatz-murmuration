@@ -385,7 +385,7 @@ neighboring one-gaps; the endpoint requires recursive gap balance, not only
 first-level equality of the gap sizes.
 
 The global endpoint itself has a simpler centered-walk proof.  If $z=n-u$ and
-$g_i$ are the zero gaps between consecutive one bits, then some cyclic root has
+$\gamma_i$ are the zero gaps between consecutive one bits, then some cyclic root has
 all prefix zero-counts bounded by $\lfloor tz/u\rfloor$.  This gives
 
 ```math

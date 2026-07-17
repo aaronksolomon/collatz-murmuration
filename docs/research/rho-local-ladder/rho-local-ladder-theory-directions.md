@@ -16,7 +16,7 @@ rewriting the validated proof chain.
 
 The exact local-ladder proof chain now contains:
 
-- rooted numerator identity $F_i(g)=\rho_i(b(g))$;
+- rooted numerator identity $F_i(\boldsymbol\gamma)=\rho_i(b(\boldsymbol\gamma))$;
 - adjacent-root recurrence and oriented-transfer slack criterion;
 - reduction to plateau-optimized extremal pairs;
 - exact weighted slack, zero-return block, and barycentric transport
@@ -53,10 +53,10 @@ already proved insufficient.
 The theorem-facing domain should remain primitive cyclic gap words.  If
 
 ```math
-g=h^k,
+\boldsymbol\gamma=h^k,
 ```
 
-then $g$ belongs structurally to the lower row
+then $\boldsymbol\gamma$ belongs structurally to the lower row
 
 ```math
 \left(\frac uk,\frac zk\right).
@@ -88,13 +88,13 @@ The comparison geometry decomposes along $\tau$-orbits.  In corridor-defect
 coordinates one has
 
 ```math
-g_i-g_{i+\tau}=c_{i-q}+e_{i-q}.
+\gamma_i-\gamma_{i+\tau}=c_{i-q}+e_{i-q}.
 ```
 
 In terminal-full all-active form this sharpens to
 
 ```math
-g_i-g_{i+\tau}=2c_{i-q}.
+\gamma_i-\gamma_{i+\tau}=2c_{i-q}.
 ```
 
 Along one orbit these equations are easy to integrate.  They produce ladder
@@ -285,7 +285,7 @@ The first useful test cases are:
 The orbit equation
 
 ```math
-g_i-g_{i+\tau}=c_i+e_i
+\gamma_i-\gamma_{i+\tau}=c_i+e_i
 ```
 
 is a coboundary equation for translation by $\tau$.  Its kernel consists of

@@ -19,14 +19,14 @@ new work belongs in
 Classify canonically AB-rooted legal gap words by the attainable values of
 
 ```math
-\Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
-=M_{u,z}-F_{r_{\mathrm{AB}}}(g),
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(\boldsymbol\gamma)
+=M_{u,z}-F_{r_{\mathrm{AB}}}(\boldsymbol\gamma),
 ```
 
 and determine whether those values can meet
 
 ```math
-\Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(\boldsymbol\gamma)
 \equiv
 M_{u,z}-D
 \pmod{2D}.
@@ -34,7 +34,7 @@ M_{u,z}-D
 
 One canonical root per necklace is sufficient for this arithmetic question.
 The target is therefore constrained canonical word families and their
-$\rho$-loss spectra, not ascent of $R(g)$ across the full row.
+$\rho$-loss spectra, not ascent of $\rho_{\min}([\boldsymbol\gamma])$ across the full row.
 
 ### Priority A — Cycle-facing row routing
 
@@ -63,7 +63,7 @@ Canonical rank-one optimality is not required for this reduction.
 The exact rooted inverse is now proved:
 
 ```math
-g_t=a_t+L_t-L_{t+1},
+\gamma_t=a_t+L_t-L_{t+1},
 \qquad
 a_t=
 \left\lfloor\frac{(t+1)z}{u}\right\rfloor
@@ -162,7 +162,7 @@ singleton-bridge exclusion theorem.
 R34 still gives the complete cyclic singleton response. In R34 notation,
 
 ```math
-M_{u,z}-R(e_p)=\max_{i\ne p}C_i^{(p)},
+M_{u,z}-\rho_{\min}([e_p])=\max_{i\ne p}C_i^{(p)},
 \qquad
 \Delta_{\mathrm{rot}}(e_p)
 =\max_{i\ne p}C_i^{(p)}-\frac{\omega_p}{2}.
@@ -244,7 +244,7 @@ of nominally independent modular filters.
 Root competition
 
 ```math
-F_{r_{\mathrm{AB}}}(g)-R(g)
+F_{r_{\mathrm{AB}}}(\boldsymbol\gamma)-\rho_{\min}([\boldsymbol\gamma])
 ```
 
 and the paired ceiling bridge $U$ remain useful for classifying difficult

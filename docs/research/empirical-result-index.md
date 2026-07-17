@@ -152,6 +152,35 @@ legacy **closure-load ratio**
 The historical files call this quantity `Xi/R`; $\chi_{\mathrm{load}}=1$ is
 the exact cycle-product identity for a closed integer cycle.
 
+For a cap $B$, suffix stop $n-C$, multiplier prefixes $P_t$, and canonically
+rooted AB active-well set $A(n,u)$, define the **shadow-minimum index set**,
+**shadow-minimum cyclic position**, and **shadow-to-AB cyclic distance** by
+
+```math
+M_{B,C}(w)
+=
+\left\{B+t:P_t=\min_{0\leq s\leq n-C-B}P_s\right\},
+\qquad
+\theta_{\mathrm{sh}}(w)=\frac{\min M_{B,C}(w)}n,
+```
+
+```math
+d_{\mathrm{sh},A}(w)=\frac1n
+\min_{j\in M_{B,C}(w),\,a\in A(n,u)}d_{\mathbb Z/n\mathbb Z}(j,a).
+```
+
+For a declared finite cohort $G$, its **shadow–AB cyclic displacement
+profile** is the exact finite-population CDF
+
+```math
+F_{n,u;B,C,G}(\delta)
+=
+\frac1{|G|}\#\{w\in G:d_{\mathrm{sh},A}(w)<\delta\}.
+```
+
+These are rooted cyclic-index objects. In particular,
+$\theta_{\mathrm{sh}}$ is not $\operatorname{frac}(\log_2P_t)$.
+
 These names apply only where the population, root convention, and gates are
 stated.  They do not turn the heterogeneous legacy panels into one common
 sampling law.
@@ -857,6 +886,88 @@ deterministic return-loss theorem for structurally remote words.
   row-specific divisibility and not every possible arithmetic exclusion of
   two Knight intervals. The return/modular split is current program synthesis,
   not a proved exhaustive theorem.
+
+## ER10 — Exact shadow–AB cyclic displacement profile
+
+**Class: exact census.**
+
+For cap $B$, suffix stop $n-C$, exact multiplier-minimum index set
+$M_{B,C}(w)$, and canonical AB active-well set $A(n,u)$, define
+
+```math
+\theta_{\mathrm{sh}}(w)=\frac{\min M_{B,C}(w)}n,
+\qquad
+d_{\mathrm{sh},A}(w)=\frac1n
+\min_{j\in M_{B,C}(w),\,a\in A(n,u)}d_{\mathbb Z/n\mathbb Z}(j,a),
+```
+
+where $M_{B,C}(w)$ contains the already offset cyclic indices. Exhaustive
+enumeration over $1\leq x<2^B$ gives:
+
+| Row | $B$ | Accepted | median $\theta_{\mathrm{sh}}$ | AB well $a/n$ | median $d_{\mathrm{sh},A}$ | minimum $d_{\mathrm{sh},A}$ | $d<0.15$ |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| $(89,56)$ | 20 | 3065 | 0.528 | 0.326 | 0.202 | 0.000 | 1295 |
+| $(145,91)$ | 20 | 191 | 0.366 | 0.662 | 0.297 | 0.000 | 61 |
+| $(233,147)$ | 22 | 4 | 0.655 | 0.369 | 0.285 | 0.275 | 0 |
+| $(233,147)$ | 23 | 13 | 0.657 | 0.369 | 0.288 | 0.086 | 1 |
+| $(233,147)$ | 24 | 62 | 0.813 | 0.369 | 0.444 | 0.082 | 4 |
+| $(233,147)$ | 25 | 189 | 0.768 | 0.369 | 0.399 | 0.009 | 40 |
+
+The selected $(233,147),B=24$ displacement is confirmed. For the exact full
+population $G=\Omega_{233,147;24}$,
+
+```math
+|G|=62,
+\qquad
+\operatorname{med}d_{\mathrm{sh},A}=0.444206\ldots,
+\qquad
+F(0.10)=3/62,
+\qquad
+F(0.15)=4/62.
+```
+
+For the deterministic low-fluctuation slice
+$G=\{\sigma_{\text{arc}}\leq1.2\}$,
+
+```math
+|G|=27,
+\qquad
+\operatorname{med}d_{\mathrm{sh},A}=0.459227\ldots,
+\qquad
+\min d_{\mathrm{sh},A}=0.081545\ldots,
+\qquad
+F(0.15)=3/27.
+```
+
+These are exact descriptive finite-population values: no random sampling, iid
+model, confidence interval, $p$-value, or asymptotic inference is used. The
+specific locations and a common lower bound are not stable across the declared
+rows and caps; the full sensitivity table contains exact near- and
+zero-separation witnesses.
+
+The audit also corrects the earlier coordinate interpretation:
+
+```math
+\theta_{\mathrm{sh}}=j/n
+\neq
+\operatorname{frac}(\log_2P_j).
+```
+
+- result file:
+  [`integer-admissibility-emp-results.md`](./integer-admissibility/integer-admissibility-emp-results.md)
+- reviewed compact table:
+  [`../../data/ia_shadow_ab_displacement_profile_20260717.csv`](../../data/ia_shadow_ab_displacement_profile_20260717.csv)
+- reviewed selected-panel records:
+  [`../../data/ia_shadow_ab_displacement_row233_147_B24_20260717.csv`](../../data/ia_shadow_ab_displacement_row233_147_B24_20260717.csv)
+- direct enumerator and focused tests: `tools/enumerate_shadow_ab_displacement.py`
+  and `tests/test_enumerate_shadow_ab_displacement.py`
+- deterministic promoter and tests: `tools/promote_shadow_ab_displacement_data.py`
+  and `tests/test_promote_shadow_ab_displacement_data.py`
+- detached direct-enumeration rerun:
+  `working_data/run_shadow_ab_displacement_profile_20260717.zsh`
+- boundary: exact finite cap panels under the stated canonical roots and
+  truncated suffixes; no uniform separation, root-free phase law, AB-well
+  width comparison, or transfer to the cyclic-profile minimum.
 
 ## Other tracked research assets
 

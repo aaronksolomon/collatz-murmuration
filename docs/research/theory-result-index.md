@@ -46,6 +46,7 @@ T_1(x)=\frac{3x+1}{2}.
 | $w$ | Rooted binary parity word; $w^{(j)}$ is its phase-$j$ rotation and $[w]$ its necklace. |
 | $\rho(w)$ | Translation numerator defined by $2^nT_w(x)=3^u x+\rho(w)$. |
 | $\rho_j(w)$ | $\rho(w^{(j)})$. |
+| $\rho_{\min}(w)=\rho_{\min}([\boldsymbol\gamma])$ | Minimum rooted translation numerator $\min_j\rho_j(w)=\min_iF_i(\boldsymbol\gamma)$. Older constrained-$\rho$ and RLL documents may call this $R(g)$ or $R(\boldsymbol\gamma)$. |
 | $X_j(w)$ | Rational fixed coordinate $\rho_j(w)/D$. |
 | $m(w)$ | Word floor $\min_jX_j(w)$. |
 | $w_A$ | Balanced upper-mechanical $A/B$ necklace, $A=10$, $B=110$, in the strip $z\le u<2z$. |
@@ -58,6 +59,14 @@ T_1(x)=\frac{3x+1}{2}.
 | $M_{u,z}$ | Mechanical trough numerator $\rho_{\min}(w_A)=Dm_A$. |
 | $\omega_t$ | Mechanical weight $2^{t+\lfloor tz/u\rfloor}3^{u-1-t}$. |
 | $\Delta_{\mathrm{AB}}^{\mathrm{root}}$ | Canonical rooted loss $M_{u,z}-F_r$. |
+| $\boldsymbol\gamma=(\gamma_t)_t$ | Odd-step zero-gap word; older results and work ledgers may use $g=(g_t)_t$. The scalar $\gamma$ used in Knight arithmetic is a different, locally defined object. |
+| $\mathfrak g_j$ | Mechanical support gap $q_{j+1}-q_j$ in ABC Layer 1/2; older Layer 1/2 results and work ledgers may use $g_j$. |
+| $h_A^0(s)$ | Centered Layer 2 baseline height $x_s^0-m_A^0$; older Layer 2 results and work ledgers may use $g_s^0$. |
+| $h_A^{\mathrm{cmp}}(t)$ | Parent-anchor comparison height $x_t-(1+\epsilon)m_A$; older Layer 1/2 results and work ledgers may use $h_t$. |
+| $H_i$ | Layer 2 additive run source $6(1-(3/4)^{a_i})$ in $\phi_{i+1}=\Gamma_i\phi_i+H_i$. |
+| $\widehat H_t$ | Reindexed Layer 2 additive run source $H_{i_h+t}$; older contraction-gap results and work ledgers may use $h_t$. |
+| $\mathcal A_p$ | AB parent-anchor admissibility interval; older AB mechanical proofs and results may use $H_p$. |
+| $\mathcal M_p$ | Selector harmful-middle interval; older selector-phase notes and reports may use $H_p$. |
 
 Symbols local to one theorem are defined in that theorem. The full repository
 glossary is [`symbol-glossary.md`](symbol-glossary.md).
@@ -319,7 +328,7 @@ L_0=L_u=0.
   in which case its gap word is exactly
 
   ```math
-  g_t=a_t+L_t-L_{t+1}.
+  \gamma_t=a_t+L_t-L_{t+1}.
   ```
 
 - **Isolation and support walls (R7).** — *Proved.* Put $B_0=3^{u-1}$ and
@@ -431,23 +440,23 @@ L_0=L_u=0.
   $p^*=\max\mathcal P_p$.
 
 - **Exact total-loss decomposition (R14).** — *Proved.* With
-  $R(g)=\min_iF_i(g)$ and
-  $\Delta_{\mathrm{rot}}(g)=F_{r_{\mathrm{AB}}}(g)-R(g)\ge0$,
+  $\rho_{\min}([\boldsymbol\gamma])=\min_iF_i(\boldsymbol\gamma)$ and
+  $\Delta_{\mathrm{rot}}(\boldsymbol\gamma)=F_{r_{\mathrm{AB}}}(\boldsymbol\gamma)-\rho_{\min}([\boldsymbol\gamma])\ge0$,
 
   ```math
-  M_{u,z}-R(g)
+  M_{u,z}-\rho_{\min}([\boldsymbol\gamma])
   =
-  \Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
-  +\Delta_{\mathrm{rot}}(g).
+  \Delta_{\mathrm{AB}}^{\mathrm{root}}(\boldsymbol\gamma)
+  +\Delta_{\mathrm{rot}}(\boldsymbol\gamma).
   ```
 
 - **Cycle-facing total-wall inequality (R15).** — *Proved necessary
-  condition, conditional on Barina's verified basin.* If $g$ encodes a
+  condition, conditional on Barina's verified basin.* If $\boldsymbol\gamma$ encodes a
   least-period nontrivial positive integer cycle, then
 
   ```math
-  \Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
-  +\Delta_{\mathrm{rot}}(g)
+  \Delta_{\mathrm{AB}}^{\mathrm{root}}(\boldsymbol\gamma)
+  +\Delta_{\mathrm{rot}}(\boldsymbol\gamma)
   \le D\left(m_A-2^{71}\right).
   ```
 
@@ -734,7 +743,7 @@ L_0=L_u=0.
   exact filter, not yet an exclusion theorem.
 
 - **Exact complete cyclic singleton response (R34).** — *Proved.* For a legal
-  singleton $g=a-e_{p-1}+e_p$, define, for $i\ne p$,
+  singleton $\boldsymbol\gamma=a-e_{p-1}+e_p$, define, for $i\ne p$,
 
   ```math
   E_i^{(p)}
@@ -754,7 +763,8 @@ L_0=L_u=0.
   and
 
   ```math
-  M_{u,z}-R(e_p)=\max_{i\ne p}C_i^{(p)},
+  M_{u,z}-\rho_{\min}([a-e_{p-1}+e_p])
+  =\max_{i\ne p}C_i^{(p)},
   \qquad
   \Delta_{\mathrm{rot}}(e_p)
   =\max_{i\ne p}C_i^{(p)}-\frac{\omega_p}{2}.
@@ -929,7 +939,7 @@ L_0=L_u=0.
   [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
 
 - **Plateau compression and block-to-dyadic bridge (W10).** — *Proved.* If
-  $k=|\{t:g_t>0\}|$ is the cyclic one-run count, then the exact weighted root
+  $k=|\{t:\gamma_t>0\}|$ is the cyclic one-run count, then the exact weighted root
   score decomposes into $k$ geometric plateau sums and
 
   ```math
@@ -1544,7 +1554,7 @@ F_i(\boldsymbol\gamma)
 ```
 
 ```math
-R(\boldsymbol\gamma)=\min_iF_i(\boldsymbol\gamma),
+\rho_{\min}([\boldsymbol\gamma])=\min_iF_i(\boldsymbol\gamma),
 \qquad
 B_0=3^{u-1},
 \qquad
@@ -1579,7 +1589,7 @@ S_{k+1}=S_k+\gamma_k-\frac zu.
   and therefore
 
   ```math
-  R(\boldsymbol\gamma)\le M_{u,z}.
+  \rho_{\min}([\boldsymbol\gamma])\le M_{u,z}.
   ```
 
   Equality is attained by the lower-mechanical gap necklace.
@@ -1607,7 +1617,7 @@ S_{k+1}=S_k+\gamma_k-\frac zu.
   and hence
 
   ```math
-  R(\boldsymbol\gamma')>R(\boldsymbol\gamma)
+  \rho_{\min}([\boldsymbol\gamma'])>\rho_{\min}([\boldsymbol\gamma])
   \iff
   \mathcal A_q>2\min_i\mathcal A_i.
   ```
@@ -1766,7 +1776,7 @@ Source: [`abc-layer1-results.md`](integer-admissibility/abc/layer1/abc-layer1-re
 | R0 — Layer 0 Survivor-Window Entry | If $0<n-u\lambda_3\le2^{-71}(n-u)$, then $3/2<n/u<8/5$. | Proved |
 | R8 — Epsilon Boundary Sign Identity | With $u_{\max}=\lfloor n/\lambda_3\rfloor$, $\Delta=u_{\max}-u$, and $\varepsilon(n,u)=n-u\lambda_3$, one has $\varepsilon(n,u_{\max}-\Delta)=\varepsilon(n,u_{\max})+\lambda_3\Delta$; hence $\mathcal S_\kappa=\kappa z-\varepsilon$ changes by $(\kappa-\lambda_3)\Delta$. | Proved |
 | R9 — Arrival-Region Theorem for Determinant Rays | For parent $U_{\mathrm{par}}/V_{\mathrm{par}}$ and seed $(n_0,u_0)$ with $V_{\mathrm{par}}n_0-U_{\mathrm{par}}u_0=1$, $k_{\mathrm{cyl}}(\Delta)=\left\lceil((U_{\mathrm{par}}+8)\Delta+1-(8u_0-5n_0))/(8V_{\mathrm{par}}-5U_{\mathrm{par}})\right\rceil$ and $k_{\mathrm{CFsmall}}(\Delta)=\left\lceil U_{\mathrm{par}}\Delta+(V_{\mathrm{par}}+\Delta-u_0)/V_{\mathrm{par}}\right\rceil$. | Proved |
-| R11 — Dominant Endpoint Slack | If the center-$t$ lower endpoint and cap upper endpoint dominate and $A_{p,t}>0$, active emission is equivalent to $\Phi^{\mathbb Z}_{p,t}=A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_ph_t\ge0$. | Proved algebraic reduction |
+| R11 — Dominant Endpoint Slack | If the center-$t$ lower endpoint and cap upper endpoint dominate and $A_{p,t}>0$, active emission is equivalent to $\Phi^{\mathbb Z}_{p,t}=A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t)\ge0$. | Proved algebraic reduction |
 | R12 — Parent-Anchor Factorization | For $p=U_{\mathrm{par}}+2$ and anchor $t=2$, $q_2(Y)=(2^{U_{\mathrm{par}}}q_p(Y)-C_*)/\Pi_*$ and $A_{p,2}=2^h\Pi_p(2^{U_{\mathrm{par}}}-\Pi_*)$. | Proved |
 
 ### 9.6 ABC Layer 2 algebra and endpoint chain

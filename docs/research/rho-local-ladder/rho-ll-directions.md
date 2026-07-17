@@ -24,21 +24,21 @@ bridges, and attainable $\rho$-loss residues.
 RLL studies the fixed-row function
 
 ```math
-R(g)=\rho_{\min}(g)=\min_iF_i(g)
+\rho_{\min}([\boldsymbol\gamma])=\min_iF_i(\boldsymbol\gamma)
 ```
 
 on cyclic gap words
 
 ```math
-g\in\mathbb Z_{\ge0}^u,
+\boldsymbol\gamma\in\mathbb Z_{\ge0}^u,
 \qquad
-\sum_i g_i=z,
+\sum_i \gamma_i=z,
 \qquad
 D=2^{u+z}-3^u>0.
 ```
 
 Its main conjecture says that every primitive, mixed, nonbalanced word has an
-oriented one-unit transfer that strictly increases $R(g)$.  This is a
+oriented one-unit transfer that strictly increases $\rho_{\min}([\boldsymbol\gamma])$.  This is a
 structural statement about possible word geometry in one row.
 
 Within the Integer Admissibility (IA) program, RLL is a classification and
@@ -68,9 +68,9 @@ The canonical larger placement is described in
 
 The present theorem-facing chain is:
 
-1. The rooted translation numerators $F_i(g)=\rho_i(w)$ obey an exact cyclic
+1. The rooted translation numerators $F_i(\boldsymbol\gamma)=\rho_i(w)$ obey an exact cyclic
    affine recurrence.
-2. An oriented unit transfer improves $R(g)$ exactly when
+2. An oriented unit transfer improves $\rho_{\min}([\boldsymbol\gamma])$ exactly when
    $A_q>2\min_iA_i$.
 3. Plateau optimization reduces the hard mixed case to simultaneous extremal
    pairs and supplies a family of shifted-return barycentric inequalities.
@@ -246,7 +246,7 @@ Replace the old sufficient target $H\ge1$ by the exact discrete condition
 ```
 
 Classify legal optimized profiles in the complementary region.  The audit
-must keep $\lambda>1$, integrality of $g$, primitivity, and full plateau
+must keep $\lambda>1$, integrality of $\boldsymbol\gamma$, primitivity, and full plateau
 realizability explicit.  Rational abstract states with no legal integer shift
 remain useful geometric controls but are not theorem counterexamples.
 
@@ -257,11 +257,11 @@ simplex.  The exact panel through $u+z\le12$ tested standard exchange
 inequalities for
 
 ```math
-R(g),
+\rho_{\min}([\boldsymbol\gamma]),
 \qquad
-\log R(g),
+\log \rho_{\min}([\boldsymbol\gamma]),
 \qquad
-\min_iA_i(g),
+\min_iA_i(\boldsymbol\gamma),
 ```
 
 under unrestricted and cyclic-adjacent unit exchanges.  All numerical forms
@@ -343,7 +343,7 @@ falsify overly broad inequalities, and search for dual certificates.
 Require from the start
 
 ```math
-g\in\mathbb Z_{\ge0}^u,
+\boldsymbol\gamma\in\mathbb Z_{\ge0}^u,
 \qquad
 \lambda>1,
 \qquad

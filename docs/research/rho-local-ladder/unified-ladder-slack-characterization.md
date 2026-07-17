@@ -34,11 +34,11 @@ The word "slack" is doing several jobs in the current project.  A unified note
 should keep them separate.
 
 1. **Local-ladder transfer slack.**  In `rho-local-ladder-proof-work.md`, with
-   $A_i(g)=F_i(g)-3^{u-1}$, a legal oriented transfer raises
+   $A_i(\boldsymbol\gamma)=F_i(\boldsymbol\gamma)-3^{u-1}$, a legal oriented transfer raises
    $\rho_{\min}$ when
 
 ```math
-A_q(g)>2\min_i A_i(g).
+A_q(\boldsymbol\gamma)>2\min_i A_i(\boldsymbol\gamma).
 ```
 
 This is the root-switch slack needed to prove an ascent step.

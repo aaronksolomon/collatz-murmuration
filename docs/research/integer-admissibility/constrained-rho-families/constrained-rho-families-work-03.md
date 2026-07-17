@@ -1363,3 +1363,129 @@ uv run pytest tests/test_probe_singleton_knight_census.py \
 passed `10/10`; math-repair checks, Markdown-link resolution, generator/data
 source-path equality, source-path existence, Ruff lint/format checks, and
 `git diff --check` also passed.
+
+## Entry 22: Shadow-Minimum Coordinate and Phase-Transfer Audit
+
+The explainer's former phase-mismatch claim was audited from the raw exact
+panels upward. The plotted fields were
+
+```math
+\texttt{shadow\_first\_fraction}
+=
+\frac{\min M_{B,C}(w)}n,
+\qquad
+\texttt{ab\_first\_fraction}
+=
+\frac{\min A(n,u)}n,
+```
+
+where $M_{B,C}(w)$ is the suffix-multiplier minimum index set and $A(n,u)$
+is the canonical AB active-well set. They were not
+$\operatorname{frac}(\log_2P_t)$. The earlier unit-circle interpretation was
+therefore incorrect.
+
+An independent exact audit re-enumerated all starts $1\leq x<2^B$ in six
+panels, reconstructed the accepted shortcut words, computed the multiplier
+minima using exact rational arithmetic, reconstructed the AB wells, and
+recomputed cyclic distances and the suffix fluctuation gate. Accepted-start
+sets and index sets matched exactly; displayed floating fields matched within
+$5\times10^{-13}$.
+
+The selected $(233,147),B=24$ panel retains its numerical medians,
+
+```math
+\operatorname{med}\theta_{\mathrm{sh}}=0.813,
+\qquad
+\theta_A=0.369,
+\qquad
+\operatorname{med}d_{\mathrm{sh},A}=0.444,
+```
+
+but the result does not transfer. Nearby caps and other rows have different
+medians, and exact zero- or near-separation witnesses occur. The retained
+finding is a panel-dependent cyclic-index diagnostic, not a root-free phase
+law, uniform separation, AB-well-width comparison, or transfer from the
+suffix-shadow minimum to the cyclic-profile minimum.
+
+The correction was promoted to
+`integer-admissibility/integer-admissibility-emp-results.md` and ER10, with the
+reviewed table `data/ia_shadow_ab_displacement_profile_20260717.csv`. Explainer §8 and
+Figure 12 now show all audited panels and their small-distance witnesses. The
+same correction was propagated into the IA-wall theory packet.
+
+An explainer-wide support inventory found two remaining empirical promotion
+debts: the §5 entry–precision cohorts and the §9 centered-defect fields still
+read untracked raw records. These are recorded in
+`integer-admissibility-explainer-evidence-audit.md`; the unsupported numerical
+one-exchange statement in §11 was removed pending promotion. No directions
+file was changed.
+
+## Entry 23: Scope Clarification — Separation Survives, Uniform Transfer Does Not
+
+The audit does not negate the selected-panel separation. It confirms
+
+```math
+\begin{aligned}
+(n,u,B)&=(233,147,24),\qquad N=62,\qquad
+\operatorname{med}d_{\mathrm{sh},A}=0.444206\ldots,\\
+\sigma_{\mathrm{arc}}&\leq1.2:\qquad N=27,\qquad
+\operatorname{med}d_{\mathrm{sh},A}=0.459227\ldots,\qquad
+\min d_{\mathrm{sh},A}=0.081545\ldots.
+\end{aligned}
+```
+
+Thus the finite displacement in that panel is solid. The audit reverses only
+the stronger claims:
+
+```math
+\theta=j/n\neq\operatorname{frac}(\log_2P_t),
+```
+
+the specific $0.37/0.83$ cross-row landmark, and any inference of a common
+positive lower bound or automatic transfer to the cyclic-profile minimum.
+Nearby panels continue to show nontrivial median distances, including
+$0.399142\ldots$ for the full $(233,147),B=25$ cohort, while their small
+witnesses show that additional gates or a different root-free coordinate are
+needed for a deterministic wall.
+
+## Entry 24: Canonical Direct Census and Circular Explainer
+
+The shadow--AB finding was recast as the exact finite-population
+**shadow--AB cyclic displacement profile**
+
+```math
+F_{n,u;B,C,G}(\delta)
+=
+\frac1{|G|}\#\{x\in G:d_{\mathrm{sh},A}(w(x))<\delta\},
+```
+
+with named median displacement $\Delta_{0.50}$ and minimum displacement
+$\Delta_{\min}$. The deterministic low-fluctuation cohort is defined by the
+declared $\sigma_{\text{arc}}\leq1.2$ rule. These are exact finite-population
+statistics: no sampling model, confidence interval, $p$-value, or asymptotic
+inference is used.
+
+A fresh direct run enumerated all starts in the six declared panels without
+reading the legacy phase tables. It independently reproduced all `12`
+full/cohort summary rows, including
+
+```math
+\begin{aligned}
+(233,147;B,C)&=(233,147;24,32),\qquad |G|=62,\\
+\Delta_{0.50}(G)&=0.4442060085\ldots,\qquad
+F_G(0.10)=3/62,\qquad F_G(0.15)=4/62,\\
+|G_{\mathrm{low}}|&=27,\qquad
+\Delta_{0.50}(G_{\mathrm{low}})=0.4592274678\ldots,\\
+\Delta_{\min}(G_{\mathrm{low}})&=0.0815450643\ldots,qquad
+F_{G_{\mathrm{low}}}(0.15)=3/27.
+\end{aligned}
+```
+
+Canonical artifacts are
+`data/ia_shadow_ab_displacement_profile_20260717.csv`, the `62` selected-panel
+records in `data/ia_shadow_ab_displacement_row233_147_B24_20260717.csv`, and
+`tools/enumerate_shadow_ab_displacement.py`. Explainer Figure 12 was restored
+to an accurate circle of normalized word position $j/n$; its lower-division
+caption and prose state the finite result directly, while one technical
+footnote records the population, statistic, cohort rule, threshold convention,
+arithmetic, and reproduction paths. No directions file was changed.

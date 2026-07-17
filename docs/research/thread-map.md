@@ -374,7 +374,7 @@ Current exact coordinate:
 Current cycle-facing wall:
 
 ```math
-M_{u,z}-R(g)
+M_{u,z}-\rho_{\min}([\boldsymbol\gamma])
 =
 \Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
 +\Delta_{\mathrm{rot}}(g),
