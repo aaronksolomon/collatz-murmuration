@@ -185,5 +185,11 @@ def test_knight_singleton_residual_matches_both_actual_cycle_roots() -> None:
                 assert 0 < result.reverse_rotation < length
                 assert result.root_correction < 0
                 assert result.reverse_correction < 0
+                assert result.reverse_rotation * odd_steps - result.bezout_coefficient * length == 1
+                assert result.reverse_discrepancy == (result.root_discrepancy + 1 - length)
+                assert 1 <= result.root_discrepancy < zero_steps
+                assert pow(result.monomial_generator, odd_steps, denominator) == 2 % denominator
+                assert pow(result.monomial_generator, length, denominator) == 3 % denominator
+                assert (result.residual % denominator == 0) == (result.normalized_residue == 0)
                 checked += 1
     assert checked > 100

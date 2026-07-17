@@ -81,8 +81,13 @@ class KnightSingletonResidual:
     row: tuple[int, int]
     phase: int
     reverse_rotation: int
+    bezout_coefficient: int
     root_correction: int
     reverse_correction: int
+    root_discrepancy: int
+    reverse_discrepancy: int
+    monomial_generator: int
+    normalized_residue: int
     residual: int
 
 
@@ -195,6 +200,47 @@ def _parity_word_from_gaps(gaps: tuple[int, ...]) -> tuple[int, ...]:
     return tuple(bit for gap in gaps for bit in (1, *(0 for _ in range(gap))))
 
 
+def _normalize_knight_residual(
+    *,
+    length: int,
+    odd_steps: int,
+    zero_steps: int,
+    phase: int,
+    moved_position: int,
+    reverse_rotation: int,
+    reverse_position: int,
+    reverse_rank: int,
+    residual: int,
+) -> tuple[int, int, int, int, int]:
+    denominator = 2**length - 3**odd_steps
+    bezout_coefficient = (reverse_rotation * odd_steps - 1) // length
+    generator = (pow(2, reverse_rotation, denominator) * pow(3, -bezout_coefficient, denominator)) % denominator
+    if pow(generator, odd_steps, denominator) != 2 % denominator:
+        raise ArithmeticError("Bézout generator did not recover two")
+    if pow(generator, length, denominator) != 3 % denominator:
+        raise ArithmeticError("Bézout generator did not recover three")
+
+    root_discrepancy = length * phase - odd_steps * moved_position
+    reverse_discrepancy = length * reverse_rank - odd_steps * reverse_position
+    if reverse_discrepancy != root_discrepancy + 1 - length:
+        raise ArithmeticError("Knight reversal discrepancy did not collapse")
+    if not 1 <= root_discrepancy < zero_steps:
+        raise ArithmeticError("legal singleton discrepancy is outside its return set")
+
+    reverse_tau = odd_steps * (reverse_position - 1) + length * (odd_steps - 1 - reverse_rank)
+    normalized_residue = (residual * pow(generator, -reverse_tau, denominator)) % denominator
+    polynomial_residue = (pow(generator, root_discrepancy + 1, denominator) - generator + 1) % denominator
+    if normalized_residue != polynomial_residue:
+        raise ArithmeticError("normalized Knight polynomial did not match residual")
+    return (
+        bezout_coefficient,
+        generator,
+        root_discrepancy,
+        reverse_discrepancy,
+        normalized_residue,
+    )
+
+
 def knight_singleton_residual(
     odd_steps: int,
     zero_steps: int,
@@ -236,12 +282,35 @@ def knight_singleton_residual(
     singleton_identity = 3 * cyclic_numerator(singleton_word) - cyclic_numerator(singleton_reverse_root) + denominator
     if singleton_identity != residual:
         raise ArithmeticError("Knight singleton residual identity failed")
+
+    (
+        bezout_coefficient,
+        generator,
+        root_discrepancy,
+        reverse_discrepancy,
+        normalized_residue,
+    ) = _normalize_knight_residual(
+        length=length,
+        odd_steps=odd_steps,
+        zero_steps=zero_steps,
+        phase=phase,
+        moved_position=moved_position,
+        reverse_rotation=reverse_rotation,
+        reverse_position=reverse_position,
+        reverse_rank=reverse_rank,
+        residual=residual,
+    )
     return KnightSingletonResidual(
         row=(length, odd_steps),
         phase=phase,
         reverse_rotation=reverse_rotation,
+        bezout_coefficient=bezout_coefficient,
         root_correction=root_correction,
         reverse_correction=reverse_correction,
+        root_discrepancy=root_discrepancy,
+        reverse_discrepancy=reverse_discrepancy,
+        monomial_generator=generator,
+        normalized_residue=normalized_residue,
         residual=residual,
     )
 
