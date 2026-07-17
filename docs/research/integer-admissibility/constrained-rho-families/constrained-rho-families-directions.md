@@ -1,6 +1,6 @@
 # Constrained Word–$\rho$ Families — Current Directions
 
-Date: 2026-07-15
+Date: 2026-07-16
 Status: canonical current directions
 
 This program begins where the generalized $\rho$ local-ladder exploration
@@ -143,10 +143,23 @@ proves more only in its finite domain: the minimum positive canonically rooted
 loss among primitive words is a singleton.  That stronger canonical rank-one
 optimality remains open; primitivity and singleton rerooting do not.
 
-## 5. Priority D — Singleton Total Response And Rank Propagation
+## 5. Priority D — Closed Singleton Gate And Rank Propagation
 
-The legal singleton bridge $L=e_p$ is now the first research gate for the AB
-program. R34 gives its complete cyclic response. In R34 notation,
+The legal singleton bridge $L=e_p$ is now excluded completely, conditional on
+the imported Barina $2^{71}$ basin. R42 excludes every noncoprime singleton by
+the exact geometric cofactor $S_d$. R43 supplies dual nonzero resultants in
+coprime rows, and R44 combines their uniform size bounds, the explicit
+two-log denominator estimate CC-R11, and the standalone finite cycle theorem
+CB-R8. The explicit asymptotic onset is
+
+```math
+n\ge3423.
+```
+
+CB-R8 covers the entire domain below that onset. R45 is therefore the complete
+singleton-bridge exclusion theorem.
+
+R34 still gives the complete cyclic singleton response. In R34 notation,
 
 ```math
 M_{u,z}-R(e_p)=\max_{i\ne p}C_i^{(p)},
@@ -165,40 +178,33 @@ m_A\left(1-\frac{2\Lambda_{n,u}}{S_u(\Lambda_{n,u})}\right),
 ```
 
 so its relative floor loss is $O(1/u)$ near criticality. Green structure alone
-therefore cannot collapse an unbounded AB floor into a fixed finite basin.
-Maximizer classification remains useful only insofar as it identifies a small
-set of actual coordinates or contacts for the arithmetic front.
+does not explain the exclusion; the decisive obstruction is modular-algebraic.
+Singleton maximizer classification is no longer a closure debt.
 
 R35 also settles algebraic interaction for higher bridge rank: level-set
 interval responses superpose exactly. The unresolved rank effects lie in the
 inverse gauge, cyclic minimum, and arithmetic gate, not in Green-source
 interaction.
 
-The first adaptive selector to test is the singleton two-arc cylinder. For an
-arc of $L$ gap slots containing $N$ mechanical one-increments, put
+The next sparse gate is rank two: one interval or two laminar singleton
+sources. Use R35's exact source superposition to seek either a two-defect
+resultant/cofactor reduction or a proved compression to finitely many
+interaction types. Layer 2 clearance and quarter/no-lift arithmetic are
+optional interfaces for those higher-rank families, not prerequisites inherited
+from singleton closure.
+
+R46–R47 provide the universal arithmetic starting point. In noncoprime rows,
+admissibility forces $S_d\mid\Delta(L)$. In coprime rows, it is equivalent to
+vanishing of the $u$-term Laurent polynomial
 
 ```math
-\sigma=\log_2\frac32,
-\qquad
-\varepsilon=n-u\log_2 3,
-\qquad
-d=N-\sigma L.
+\mathcal P_L(\gamma)
+=
+\sum_{t=0}^{u-1}\gamma^{-(r_t+uL_t)}.
 ```
 
-Its Green multiplier $B$ and the full multiplier $A$ satisfy the exact
-dictionary
-
-```math
-A<B<1
-\iff
-0<d<\varepsilon.
-```
-
-What remains open is coverage: prove or refute that every actual singleton
-minimizer belongs to this cylinder or to an explicit seam/contact exception
-set. Only after coverage should continued fractions or return words be used to
-compress the selected cuts. This imports Layer 2's moving-cylinder idea, not
-its parent-anchor data or closure claims.
+The research problem is therefore compression or anti-cancellation, not
+construction of another nominal congruence coordinate.
 
 ## 6. Priority E — Parallel Integer-Supply Nonattainment
 
@@ -455,18 +461,12 @@ domain.
 
 ## 11. Immediate Order Of Work
 
-1. Prove or refute coverage of R34's actual maximizing phases by the adaptive
-   cylinder $0<d<\varepsilon$ plus an explicit seam/contact set.
-2. If coverage holds, compress those cuts by mechanical return or
-   continued-fraction structure and map them to justified quarter contacts.
-3. Prove the early/late singleton quarter split with exact ceiling conventions
-   and reduce each branch to an arithmetic nonattainment statement.
-4. Combine R37's Knight residual with the quarter scalar tuple, R28–R33,
-   carry, and cylinder machinery on the same phase data. Use ABC and RLL only
-   under proved imports.
-5. For one interval and two laminar tokens, analyze the inverse gauge, cyclic
+1. For one interval and two laminar tokens, analyze the inverse gauge, cyclic
    minimum, and arithmetic intersection using R35's exact superposition.
-6. Apply R32 only as a finite-front family router under its stated hypotheses.
-7. Keep the finite basin symbolic during theorem development; extract a
-   numerical onset or certificate only after the uniform obstruction is
-   explicit.
+2. Test whether rank-two families inherit a geometric cofactor or admit a
+   two-source elimination/resultant whose size has a fixed exponential margin.
+3. Use quarter/no-lift, Layer 2 clearance, ABC, or RLL only after a proved
+   interface places the chosen rank-two family in their scope.
+4. Apply R32 only as a finite-front family router under its stated hypotheses.
+5. Keep the basin symbolic in new higher-rank theorems; instantiate a numerical
+   front only after a uniform obstruction is explicit.

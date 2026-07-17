@@ -543,3 +543,548 @@ The live question is whether R37's three monomials can be excluded by size,
 valuation, continued-fraction recurrence, or intersection with the adaptive
 cylinder and quarter/no-lift constraints. No such exclusion is currently
 proved.
+
+## Entry 7: Bézout Collapse Of The Knight Residual
+
+Source: user-supplied GPT theory update on 2026-07-16, beginning “Yes. The
+Knight modular route now looks like the best immediate algebraic attempt.”
+
+The update starts from R37 and proposes a one-generator normalization. That
+part was not previously integrated. Its requested reversal classification can
+be completed exactly.
+
+Choose $q,k$ with $qu-kn=1$ and define
+
+```math
+\gamma=2^q3^{-k}\pmod D.
+```
+
+Then $\gamma^u=2$ and $\gamma^n=3$ modulo $D$, so
+$2^a3^b=\gamma^{ua+nb}$. For the displayed singleton put
+
+```math
+\delta=np-u\left\lfloor\frac{np}{u}\right\rfloor=pz\bmod u.
+```
+
+Counting Christoffel one-positions on the two possible sides of Knight's
+reverse cut gives the same formula in both cases:
+
+```math
+\boxed{\delta_q=\delta+1-n.}
+```
+
+This is stronger than the update's proposed finite branch classification.
+After substitution, R37 collapses to
+
+```math
+\boxed{
+\gamma^{\delta+1}-\gamma+1\equiv0\pmod D.
+}
+```
+
+Singleton legality is exactly $1\le\delta<z$, and legal phases map bijectively
+to those $z-1$ remainders. The resulting theorem and its order-theoretic
+corollary have been promoted as R38.
+
+The exact implementation now verifies the Bézout identities, reversal
+discrepancy, legal-remainder range, and equivalence of the normalized
+polynomial to R37's residual throughout the existing coprime singleton test
+panel. All eleven focused `ab_green` tests pass.
+
+This changes the immediate modular question. There is no longer a need to
+search for a multibranch map $\delta_0\mapsto\delta_q$. The coprime problem is
+the one-parameter root question
+
+```math
+\gamma^{\delta+1}-\gamma+1=0
+\quad\text{in }(\mathbb Z/D\mathbb Z)^\times,
+\qquad
+1\le\delta<z.
+```
+
+A future computation should be counterexample-first and factor-aware, grouped
+by prime divisors and multiplicative orders. It should not begin until an
+exact obstruction predicate stronger than direct root enumeration is stated.
+
+## Entry 8: First Knight-Polynomial Singleton Remainder Exclusion
+
+Source: user-supplied GPT theory update on 2026-07-16, beginning “Assessment:
+R38 gives the clearest current route toward singleton closure,” together with
+the subsequent elementary closure of its $\delta=1$ branch.
+
+The update contributes two exact reductions. First, with
+$m=z-\delta$, R38 has the complementary form
+
+```math
+2\gamma^m-2\gamma^{m-1}-3\equiv0\pmod D.
+```
+
+Thus one may always choose a necessary polynomial of degree at most
+$\lceil z/2\rceil$. At the opposite edge $m=1$, this gives
+$\gamma=5/2$ and an exact radical divisor filter. These statements are
+promoted as R39.
+
+Second, the $\delta=1$ family closes completely. R38 becomes
+
+```math
+\gamma^2-\gamma+1=0.
+```
+
+For every prime $r\mid D$, the sixth-cyclotomic relation and
+$\gamma^u=2$, $\gamma^n=3$ imply
+
+```math
+r\mid\gcd(2^6-1,3^6-1)=7.
+```
+
+Hence $D=7^a$. Modulo $3$, the denominator equation forces $n$ even. But the
+two roots $3,5$ modulo $7$ force respectively
+$n\equiv1,5\pmod6$. This contradiction proves R40.
+
+Focused regression now checks the cyclotomic prime classification, the two
+roots modulo $7$, their required exponent classes, and the absence of an R38
+root in every $\delta=1$ member of the existing exact coprime panel. All
+twelve focused `ab_green` tests pass.
+
+**Milestone status:** R40 is the first complete coprime singleton remainder
+family excluded by the new Knight-polynomial mechanism. R17 already excludes
+the distinct first-positive-phase family $p=1$, so R40 is not the first
+nonzero-bridge exclusion in the repository. It is not full singleton closure:
+it covers only coprime rows and the unique legal phase with
+$pz\bmod u=1$. The remaining coprime phases, the opposite edge, interior
+boundary distances, and all noncoprime rows remain open.
+
+The update's resultant, companion-matrix, quotient-Knight, and Layer 2
+$\delta$-compression proposals remain research directions. No claim that
+fixed boundary distance has finitely many possible prime divisors has been
+promoted.
+
+## Entry 9: Fixed-Distance GCD Program And The Layer 2 Interface
+
+Source: user-supplied GPT theory update on 2026-07-16, beginning “The next move
+I would make is not another finite-field enumeration.”
+
+This entry preserves both the update's exact algebra and its proposed research
+directions. The latter have not yet been reviewed as canonical program
+direction and are therefore recorded here, the complete theory-agent handoff,
+without changing
+[`constrained-rho-families-directions.md`](./constrained-rho-families-directions.md).
+
+### 1. Exact strengthening at the opposite edge
+
+At $m=z-\delta=1$, R39 gives
+
+```math
+\gamma\equiv\frac52\pmod D,
+\qquad
+\gamma^u\equiv2,
+\qquad
+\gamma^n\equiv3
+\pmod D.
+```
+
+Because $D$ is odd, powers of $2$ are units modulo $D$. Raising the first
+congruence to $u$ and $n$ and clearing denominators gives
+
+```math
+D\mid 5^u-2^{u+1},
+\qquad
+D\mid 5^n-3\cdot2^n.
+```
+
+Thus the exact conclusion is stronger than R39's earlier primewise statement:
+
+```math
+\boxed{
+D
+\mid
+\gcd\!\left(5^u-2^{u+1},\,5^n-3\cdot2^n\right).
+}
+```
+
+### 2. Exact fixed-$m$ resultant divisibility
+
+For fixed $m=z-\delta$, define
+
+```math
+P_m(X)=2X^m-2X^{m-1}-3,
+```
+
+and
+
+```math
+U_m(u)=\operatorname{Res}_X(P_m(X),X^u-2),
+\qquad
+V_m(z)=\operatorname{Res}_X(P_m(X),2X^z-3).
+```
+
+R39 gives $P_m(\gamma)=0$ modulo $D$, while
+$\gamma^u=2$ and $2\gamma^z=3$ modulo $D$. The integral Bézout identities for
+the two resultants therefore imply
+
+```math
+\boxed{
+D\mid U_m(u),
+\qquad
+D\mid V_m(z),
+}
+```
+
+and hence $D\mid\gcd(U_m(u),V_m(z))$. This again strengthens the update's
+stated radical divisibility. The exact statements in §§1–2 are promoted as
+R41.
+
+### 3. Conditional asymptotic closure schema
+
+The update proposes proving, on near-critical rows,
+
+```math
+\log\gcd\!\left(5^u-2^{u+1},5^n-3\cdot2^n\right)=o(n).
+```
+
+Combined with the imported effective lower bound
+
+```math
+D=2^n-3^u\ge\frac{2^{n-1}}{n^c},
+```
+
+this would contradict the divisibility in §1 above all sufficiently large
+rows. It would exclude the opposite-edge family above an abstract finite
+front, without using the numerical $2^{71}$ basin.
+
+For arbitrary fixed $m$, the corresponding target is
+
+```math
+\log\gcd(U_m(u),V_m(z))=o(n)
+```
+
+outside genuine multiplicative dependencies. Since $U_m$ and $V_m$ are
+fixed-order algebraic recurrence sequences for fixed $m$, this suggests a
+ladder $m=1,2,3,\ldots$ based on recurrence-gcd or $S$-unit theorems rather
+than separate finite-field tricks.
+
+**Status:** conditional research program. No cited theorem has yet been shown
+to apply to these two independent indices, constants, or the near-critical
+row cone. Exceptional subtori, recurrence degeneracies, uniformity, and
+effectivity remain proof debts. Candidate literature mentioned in the update
+includes Bugeaud–Corvaja–Zannier-type gcd estimates, moving-target $S$-unit
+extensions, and gcd theorems for linear recurrences; these references require
+a primary-source hypothesis audit before import.
+
+### 4. Proposed geometric–arithmetic division of labor
+
+Closing every fixed $m$ would not handle $m\to\infty$. The update therefore
+sharpens the desired Layer 2 import to one of the forms
+
+```math
+\text{cycle-compatible singleton}
+\Longrightarrow
+\min(\delta,z-\delta)\le C,
+```
+
+or, more generally, membership of $\min(\delta,z-\delta)$ in a finite family
+of continued-fraction return depths associated with the row. The adaptive
+two-arc cylinder $0<d<\varepsilon$ and endpoint/return machinery would be aimed
+at constraining the mechanical remainder $\delta=pz\bmod u$, not merely at
+locating a minimizing coordinate.
+
+The proposed interface is then:
+
+```math
+\begin{aligned}
+\text{Layer 2 geometry}
+&\Longrightarrow
+\text{fixed or finite boundary-distance families},\\
+\text{Knight polynomial plus gcd theory}
+&\Longrightarrow
+\text{asymptotic exclusion of each family}.
+\end{aligned}
+```
+
+Quarter/no-lift arithmetic remains a residual gate for genuinely interior
+defects and for exceptional subtori or recurrence-degenerate families left by
+the gcd theorem.
+
+### 5. Proposed immediate audit sequence
+
+These are recorded recommendations, not adopted canonical directions:
+
+1. Audit whether an existing two-index $S$-unit gcd theorem proves the required
+   $m=1$ subexponential bound uniformly in the near-critical cone.
+2. State and exclude the theorem's exceptional subtori using the
+   multiplicative independence of $2$, $3$, and $5$ in the exact language of
+   that theorem.
+3. Construct and factor the $m=2$ and $m=3$ resultant recurrences, classify
+   root-of-unity ratios and shared recurrence factors, and test whether the
+   fixed-$m$ formulation remains nondegenerate.
+4. Reframe the Layer 2 research question around bounded or finite-return
+   control of $\min(\delta,z-\delta)$.
+5. Apply quarter/no-lift only to the structured exceptional or interior
+   survivors.
+
+The central proposed first move is therefore the literature and hypothesis
+audit for the $m=1$ gcd bound, not another unstructured finite-field
+enumeration.
+
+## Entry 10: Standalone Singleton Theory-Agent Handoff
+
+Prepared the self-contained packet
+[`prompts/singleton-theory-agent-context-2026-07-16.md`](./prompts/singleton-theory-agent-context-2026-07-16.md)
+for a new theory agent with no repository access. It preserves the accelerated
+Collatz and row model, AB minimax and zero-bridge scope, canonical bridge/loss
+coordinates, singleton profile and Green response, quarter/no-lift interface,
+the coprime Knight chain through R41, the transferable Layer 2 two-arc and
+endpoint-root results, all current open cases, and known insufficient routes.
+
+The packet asks for a critical independent advance rather than assuming the
+$S$-unit program is correct. It gives priority to an exact theorem/hypothesis
+audit, a decisive obstruction to that route, fixed-$m$ recurrence analysis, a
+Layer 2 boundary-distance compression lemma, or a stronger alternative using
+the proved singleton structure. No canonical directions were changed.
+
+## Entry 11: Compact Mathematical Packet Revision
+
+Replaced the first explanatory version of the singleton handoff with a compact
+mathematical packet for an expert theory agent. The revision removes the
+result-label crosswalk table and other redundant prose, compresses definitions
+and implications into displayed identities, retains only status tags and
+hypothesis boundaries, and assumes fluency with Collatz, Christoffel/Sturmian
+words, Green operators, resultants, recurrence gcds, and $S$-unit theory.
+
+No output format or menu of acceptable returns is prescribed. The agent has
+latitude to choose its proof route, critique the current architecture, and
+structure its response.
+
+## Entry 12: Geometric-Cofactor Exclusion And Dual-Resultant Finite Front
+
+Source: user-supplied theory-agent return on 2026-07-16, beginning “I found two
+substantial reductions.”
+
+The return contains three verified advances, promoted as R42–R44:
+
+1. For $d=\gcd(n,u)>1$, the factorization
+   $M_{u,z}=S_dM_{u/d,z/d}$ makes singleton admissibility imply
+   $S_d\mid\omega_p/2$. Since $S_d>1$, $\gcd(S_d,6)=1$, and
+   $\omega_p/2$ is $2$-$3$-smooth, every noncoprime singleton is excluded
+   exactly.
+2. In coprime rows, the new $\delta$-side resultant and R41's complementary
+   $m$-side resultant are nonzero and satisfy
+
+   ```math
+   0<|R_\delta(u)|\le3^{\delta+1+u/2},
+   \qquad
+   0<|V_m(z)|\le5^m17^{z/2}\quad(m\ge2).
+   ```
+
+   The factor $2^z$ in the second resultant is exactly cancelled by the
+   leading coefficient in
+   $\prod_j\max(1,|\beta_j|)=\mathcal M(P_m)/2$; no normalization is missing.
+   At $m=1$, $D\mid5^z-3\cdot2^{z-1}$.
+3. The two estimates overlap at normalized exponent
+   $0.950810129956\ldots<1$. The Barina cycle-row cone makes this margin
+   uniform, and the imported Baker bound makes $D=2^{n-O(\log n)}$.
+   Consequently the coprime singleton branch reduces to an effectively finite
+   front.
+
+This is not yet a complete singleton exclusion theorem. The effective Baker
+constant and onset have not been extracted, and no certified census covers
+the resulting front. The return's claimed $n\le1000$ census is external data,
+not repository evidence. A repository probe was implemented to reproduce it;
+its artifacts and final counts are recorded separately after completion.
+
+The fixed-$m$ recurrence-gcd program and Layer 2 argmax classification are no
+longer proof-critical for the asymptotic singleton reduction. They remain
+potential tools for shrinking the finite front, interpreting the minimizing
+root, and extending the method to higher bridge rank. This strategic change
+is preserved here pending explicit review before any directions-file update.
+
+The theory-agent packet and repository guidance now state that theory agents
+must not run computations or generate data unless explicitly asked. They may
+propose a falsification target; repository-side agents implement and reproduce
+accepted probes.
+
+## Entry 13: Explicit Front And Complete Singleton Closure
+
+The abstract Baker debt in Entry 12 is discharged by an explicit primary
+source already adjacent to the cycle-length work. Simons–de Weger, Lemma 12,
+records Rhin's estimate
+
+```math
+\Lambda=n\log2-u\log3
+>
+\exp\!\left[-13.3\left(0.46057+\log u\right)\right].
+```
+
+This implies the numerical denominator bound
+
+```math
+D>10^{-3}n^{-13.3}2^n.
+```
+
+On a hypothetical nontrivial cycle, Barina's $2^{71}$ basin and the
+cycle-product identity give
+
+```math
+\log_2 3<\frac nu<1.585.
+```
+
+Split singleton remainders at $\theta=\delta/u=0.451$. R43 gives
+
+```math
+\theta\le0.451
+\Longrightarrow
+|R_\delta(u)|\le3\cdot2^{0.951n},
+```
+
+and, for $\theta>0.451$, either
+
+```math
+m\ge2
+\Longrightarrow
+|V_m(z)|<2^{0.951n},
+```
+
+or the $m=1$ residual is below $2^{0.858n}$. Therefore every coprime
+singleton has a necessary nonzero resultant below
+$3\cdot2^{0.951n}$.
+
+The explicit comparison
+
+```math
+0.049n>13.3\log_2n+\log_2(3000)
+```
+
+holds at $n=3423$ with margin greater than $0.0203$ bits and is strictly
+increasing thereafter. Thus coprime singleton divisibility is impossible for
+every $n\ge3423$.
+
+The canonical standalone cycle-length result CB-R8 excludes every nontrivial
+positive cycle through
+
+```math
+n=114{,}208{,}327{,}603,
+```
+
+conditional on the same Barina import. It therefore covers the whole finite
+front with overwhelming overlap; no singleton census through a Baker onset is
+needed. R44 is promoted to complete coprime singleton exclusion, and R42 plus
+R44 gives R45, complete singleton-bridge exclusion conditional on Barina.
+
+The earlier $n\le1000$ congruence census remains valuable independent bounded
+evidence and a regression panel, but it is not part of the closure proof.
+
+## Entry 14: Repository Reproduction Of The Singleton Census
+
+Implemented `tools/probe_singleton_knight_census.py` with exact arithmetic,
+row-level CSV streaming, a hit JSONL ledger, periodic metadata checkpoints,
+and detached-screen progress. Focused tests verify the row predicate, Bézout
+unit identities, incremental polynomial powers, and durable output counts.
+
+The detached run `singleton_knight_n1000_20260716` reproduced the external
+report exactly:
+
+```math
+39{,}826\text{ coprime AB rows},\qquad
+11{,}501{,}261\text{ legal singleton phases},\qquad
+0\text{ hits}.
+```
+
+The reviewed summary is
+`working_data/constrained_rho_families/singleton_knight_census_n1000_20260716_summary.md`;
+the durable program-level promotion is E0 in
+`constrained-rho-families-emp-results.md`.
+
+A companion exact size-bound scan over the full AB strip left
+$1{,}247{,}155$ phases unexcluded by the coarse bounds through $n=1000$.
+This is not a counterexample to R44: the broad scan intentionally omitted the
+cycle-row cone $n/u<1.585$. It remains an exploratory calibration in the
+working-data summary and is not promoted as a research result.
+
+## Entry 15: Post-Singleton Generalization Packet
+
+Before preparing the next theory-agent handoff, two proposed higher-rank
+interfaces were checked and promoted as exact results.
+
+For every noncoprime legal bridge,
+
+```math
+D\mid F(L)
+\Longrightarrow
+S_d\mid\Delta(L).
+```
+
+This is R46, the universal geometric-cofactor gate. R42 is its singleton
+no-cancellation case.
+
+For every coprime legal bridge, with
+$r_t=tz-u\lfloor tz/u\rfloor$,
+
+```math
+F(L)
+\equiv
+\gamma^{n(u-1)}
+\sum_{t=0}^{u-1}\gamma^{-(r_t+uL_t)}
+\pmod D.
+```
+
+This is R47, a lossless universal Laurent-polynomial representation. It
+exposes the real higher-rank debt: the raw arithmetic expression has $u$
+terms, whereas singleton reversal compresses to complementary three-term
+polynomials.
+
+Prepared the compact self-contained packet
+`prompts/post-singleton-2026-07-16.md`.
+It imports R42–R47, the bridge/Green superlevel algebra, the exact Layer 2
+arc and endpoint interfaces, and the cycle-facing support gate. It asks for an
+independent word-to-geometry-to-arithmetic classification or another
+substantial infinite-class exclusion. It forbids computation and prescribes no
+output format.
+
+The packet ends with four explicitly non-binding hypotheses for critique:
+rank-two complementary polynomials, high-rank clearance-or-compression,
+noncoprime cofactor anti-cancellation, and Layer 2 compression of R47 to a
+subunit-exponent elimination problem. These hypotheses follow the open task
+and are not presented as assumptions or a preferred route.
+
+## Entry 16: Post-Singleton Packet Definition Audit
+
+Audited `prompts/post-singleton-2026-07-16.md` as a standalone packet for an
+agent with no repository access. The initial draft was not fully
+self-contained: it used several imported symbols without local definitions,
+reused $m$ for two unrelated lengths, and used “rank two,” “active contact,”
+“laminar,” and “near-AB” without fixed mathematical meanings.
+
+The revised packet now defines the row and cycle matrix, $m(w)$, $m_A$,
+$w(L)$, $R_\delta$, $V_m$, $A_d$, $B_d$, $S_d$, $\Lambda_{n,u}$,
+$S_u(\Lambda)$, $s(L)$, and every Layer 2 walk/clearance symbol. The Layer 2
+skeleton length is $r$, avoiding collision with the Knight parameter
+$m=z-\delta$. Rank language is replaced by the explicit invariants $\tau(L)$
+and $s(L)$. Proposed endpoint compression now requires an explicit
+bridge-to-skeleton map, and the four hypotheses state fixed constants,
+bounded-term conditions, divisibilities, and size bounds rather than informal
+route labels.
+
+The audit changed no promoted theorem or research direction. It corrected the
+packet's AB gap word to “lower mechanical,” restricted the $O(1/u)$ singleton
+loss statement to $u\to\infty$ with $\Lambda_{n,u}\to1^+$, and made the R32
+support gate explicitly least-period and conditional on the imported basin.
+`tools/repair_math.py --check` reports the packet clean.
+
+The packet also carries a brief scope warning: beyond $\tau(L)=2$, direct
+iteration of the singleton/Knight route is unlikely to preserve bounded-term
+compression and should be treated as a test rather than the default
+architecture.
+
+## Entry 17: Generalization Packet Target Correction
+
+The first theory-agent response immediately pursued $\tau(L)=2$. That reading
+was reasonable: the packet foregrounded rank two in its final uncertainty and
+first hypothesis despite intending a scalable post-singleton architecture.
+
+Revised the task and acceptance criterion. The requested theorem must now
+apply to a bridge family with unbounded $\tau(L)$ or $s(L)$, or give a uniform
+reduction for every legal bridge. A rank-two result is explicitly insufficient
+as the main answer and may be used only diagnostically or as a supporting
+lemma for a uniform mechanism. The hypotheses now concern an unbounded family
+$\mathcal F$; the bounded-rank Knight hypothesis was removed, and the
+noncoprime laminar hypothesis now permits arbitrarily many interval tokens.

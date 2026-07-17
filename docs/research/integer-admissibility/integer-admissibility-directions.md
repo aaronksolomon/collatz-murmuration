@@ -1,6 +1,6 @@
 # Integer Admissibility — Current Directions
 
-Date: 2026-07-15
+Date: 2026-07-16
 
 Status: canonical interim directions; research program, not a proof claim
 
@@ -307,24 +307,22 @@ integer-supply front must constrain the same $(n,u,p)$ through R16–R33 and the
 justified quarter contact. Progress occurs when those arithmetic coordinates
 are identified with the actual minimizing Green coordinate.
 
-The leading selector proposal is the intrinsic two-arc cylinder. If a
-source-to-cut arc has $L$ gap slots and $N$ mechanical one-increments, its
-Green multiplier lies strictly between the full-cycle multiplier and one
-exactly when
+Knight's reversal argument supplies the decisive singleton arithmetic filter,
+not a stability margin. R38 reduces its coprime condition to
 
 ```math
-0<N-\log_2(3/2)L<n-u\log_2 3.
+\gamma^{\delta+1}-\gamma+1\equiv0\pmod D,
+\qquad
+1\le\delta<z.
 ```
 
-This dictionary is proved algebraically; coverage of actual singleton
-minimizers by that cylinder plus explicit contact/seam exceptions remains
-open. Knight's reversal argument supplies a complementary arithmetic filter,
-R37, but not a stability margin: the singleton must satisfy the sparse
-three-monomial congruence
-
-```math
-D\mid2^{n-1}-3E_0+E_q.
-```
+R42–R45 now close the entire singleton family, conditional on Barina's
+verified basin. R42 excludes noncoprime rows by an exact geometric cofactor.
+R43's dual coprime resultants, the explicit two-log denominator bound CC-R11,
+and CB-R8 give complete coprime exclusion with asymptotic onset $n=3423$ and
+finite coverage below it. The intrinsic two-arc cylinder and singleton argmax
+classification are no longer closure debts. The next sparse gate is rank two:
+one interval or two laminar sources under R35's exact superposition.
 
 Candidate cooperating mechanisms include:
 
@@ -611,11 +609,14 @@ assumed identifications.
 
 ### Results and proof scope
 
+- [`../cycle-bounds/cycle-bounds-results.md`](../cycle-bounds/cycle-bounds-results.md)
+  — canonical rational-cycle, cyclic lattice, and finite cycle-bound results.
 - [`constrained-rho-families/constrained-rho-families-results.md`](./constrained-rho-families/constrained-rho-families-results.md)
   — canonical foundations F1–F8, proved constrained-$\rho$ results R1–R26 and
-  R28–R33, deferred proposed R27, and certified computations.
-- [`../ab-minimax/ab-minimax-proof.md`](../ab-minimax/ab-minimax-proof.md) — AB
-  minimax theorem.
+  R28–R47, deferred proposed R27, and certified computations.
+- [`../ab-minimax/ab-minimax-results.md`](../ab-minimax/ab-minimax-results.md) —
+  canonical AB minimax results; the expanded proof remains in
+  [`ab-minimax-proof.md`](../ab-minimax/ab-minimax-proof.md).
 - [`ab-mechanical-obstruction-proof/ab-obstruction-proof-full.md`](./ab-mechanical-obstruction-proof/ab-obstruction-proof-full.md)
   — controlling canonical merged AB proof status.
 - [`abc/layer2/abc-layer2-results.md`](./abc/layer2/abc-layer2-results.md) —

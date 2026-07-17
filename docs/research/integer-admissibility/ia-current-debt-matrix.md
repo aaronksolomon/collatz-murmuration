@@ -1,6 +1,6 @@
 # Integer Admissibility — Current Debt Matrix
 
-Date: 2026-07-15
+Date: 2026-07-16
 
 Status: canonical interim debt register; not a proof claim
 
@@ -20,9 +20,9 @@ authoritative for theorem statements.
 | IA-G4a | The zero bridge cannot encode a least-period nontrivial positive integer cycle. | **Proved.** Knight excludes the coprime upper-Christoffel word; the non-coprime word is imprimitive. | Constrained-$\rho$ F7. |
 | IA-G4b | The full AB minimum-coordinate loss splits into canonical rooted loss plus root-competition loss and obeys the cycle-facing basin inequality. | **Proved exact identity and necessary inequality.** | Constrained-$\rho$ R14–R15. |
 | IA-G4c | Every nonzero legal bridge has exact first-defect valuation, arithmetic-band pinning, and first-loss-cylinder pinning; an early-return contact cut has an exact pinned prefix-completion residual and support reduction. | **Proved.** The modulus does not by itself force a large least representative. | Constrained-$\rho$ R16–R19. |
-| IA-G4d | The complete rotated profile of a legal singleton bridge admits a uniform one-source Green/adjacent-root response formula whose repointed sign or equality class can be controlled. | **Open; now the primary AB research gate.** R14 supplies only the exact split, not the response formula or excluding sign. | Derive $\Delta_{\mathrm{rot}}(e_p)$ exactly for every eligible $(n,u,p)$; compare the resulting clearance functional with proved Layer 2 identities without importing their channel coverage. |
-| IA-G4e | The singleton response mechanism propagates to one interval and two laminar tokens with positivity or a controlled interaction penalty. | **Open and diagnostic.** Failure may reveal genuinely rank-specific obstruction rather than a global AB theorem. | Derive exact single-excursion response first, then audit superposition and near-zero cancellation classes. |
-| IA-G4f | On the same singleton or proved bounded-rank family, the generalized clearance gate and quarter/modular integer-supply set have empty intersection. | **Open two-front interface.** R16–R33 and Layer 2 provide exact ingredients, but no identity yet maps their governing residuals in arbitrary bridge scope. | Seek a common scalar formula connecting clearance to $K_B$, $\Xi(U,V)$, or the pinned loss progression; do not count equivalent residue coordinates as independent filters. |
+| IA-G4d | Exclude every legal singleton bridge. | **Closed conditional on Barina.** R42 excludes noncoprime rows exactly; R43–R44 exclude coprime rows using dual resultants, explicit onset $n=3423$, and CB-R8 finite coverage; R45 combines them. | Constrained-$\rho$ R42–R45 and cycle-bounds CC-R11/CB-R8. |
+| IA-G4e | Propagate the closed singleton mechanism to one interval and two laminar tokens. | **Open; now the primary sparse AB gate.** R35 gives exact source superposition, but inverse-gauge minima and arithmetic interaction may be rank-specific. | Seek a geometric cofactor, two-source resultant/elimination, or finite interaction classification. |
+| IA-G4f | On a proved rank-two family, the generalized algebraic/clearance gate and quarter/modular integer-supply set have empty intersection. | **Open higher-rank interface.** No such interface is needed for singleton closure. | Use clearance, quarter, ABC, or RLL only after a proved rank-two import. |
 | IA-G5 | The combined obstruction holds on the imported cycle-facing domain $u>1.375\times10^{11}$. | **Open.** No smaller speculative onset is required. Introduce a separate onset only if the algebra naturally demands one. | Uniform theorem, preferably along continued-fraction or determinant rays. |
 | IA-G6 | The total loss forces some cycle coordinate below a uniform finite cutoff $X$. | **Open symbolic interface.** The available final instantiation is $X=X_{\mathrm{known}}=2^{71}$, but the response theorem should not depend on that numerical value. | Total rooted-plus-rotation response followed by a finite closure certificate. |
 | IA-G7 | Discharge any domain below the onset of the eventual uniform theorem. | **Conditionally closed by imported results** whenever the theorem begins at or below $u=1.375\times10^{11}$. | A new finite certificate is needed only for an onset above the Hercher odd-count threshold. |
@@ -93,19 +93,13 @@ Consequently:
 
 ## 5. Current Proposed Work Order
 
-1. Prove or refute coverage of R34's maximizing phases by the adaptive
-   two-arc cylinder $0<d<\varepsilon$ plus explicit seam/contact exceptions.
-2. Compress any covered cut set and map it to justified quarter or mechanical
-   contacts.
-3. Prove the early/late singleton split and reduce both branches to exact
-   arithmetic nonattainment statements.
-4. Pursue R37, quarter, R33, carry, and cylinder constraints on that same
-   coordinate, aiming for an exact empty intersection with the Green interval;
-   use ABC or RLL only under proved imports.
-5. Use R35's exact superposition to study the inverse gauge, cyclic minimum,
+1. Use R35's exact superposition to study the inverse gauge, cyclic minimum,
    and arithmetic gate for one interval and two laminar tokens.
-6. Use R32 only as a finite-front family router under its hypotheses.
-7. State the basin cutoff symbolically in the obstruction and instantiate a
+2. Seek a rank-two geometric cofactor or two-source resultant/elimination.
+3. Apply quarter, R33, carry, clearance, ABC, or RLL only under a proved
+   rank-two interface.
+4. Use R32 only as a finite-front family router under its hypotheses.
+5. State the basin cutoff symbolically in new obstructions and instantiate a
    numerical certificate only at final closure.
 
 Theory status changes belong here, in the governing results/proof file, and in

@@ -13,23 +13,31 @@ the full $\rho$ local-ladder conjecture is not required for this program.
 
 - [`constrained-rho-families-results.md`](./constrained-rho-families-results.md)
   — standalone problem definition, imported foundations, and established
-  results through R37.
+  results through R47, including complete singleton-bridge exclusion
+  conditional on Barina and the two universal higher-rank arithmetic gates.
 - [`constrained-rho-families-directions.md`](./constrained-rho-families-directions.md)
   — canonical current strategy and computational priorities.
+- [`constrained-rho-families-emp-results.md`](./constrained-rho-families-emp-results.md)
+  — durable exact and sampled computational evidence.
 - [`constrained-rho-families-work-03.md`](./constrained-rho-families-work-03.md)
   — active append-only dipole/response continuation ledger.
 - [`constrained-rho-families-work-02.md`](./constrained-rho-families-work-02.md)
   — closed continuation ledger, Entries 25–29.
 - [`constrained-rho-families-work.md`](./constrained-rho-families-work.md)
   — prior append-only ledger, Entries 1–24.
+- [`prompts/singleton-theory-agent-context-2026-07-16.md`](./prompts/singleton-theory-agent-context-2026-07-16.md)
+  — compact pre-closure theory-agent packet, retained as provenance for
+  R42–R45; now superseded.
+- [`prompts/post-singleton-2026-07-16.md`](./prompts/post-singleton-2026-07-16.md)
+  — current compact packet for independent generalization beyond singleton
+  bridges.
 
 ## Upstream Foundations
 
-- [`../../cycle-bounds/cycles.md`](../../cycle-bounds/cycles.md) — Lagarias rational
-  cycles and the classical integer-cycle criterion.
-- [`../../cycle-bounds/cyclic-matrix-lattice-program.md`](../../cycle-bounds/cyclic-matrix-lattice-program.md)
-  — repository Smith normal form rederivation.
-- [`../../ab-minimax/ab-minimax-proof.md`](../../ab-minimax/ab-minimax-proof.md) — AB
+- [`../../cycle-bounds/cycle-bounds-results.md`](../../cycle-bounds/cycle-bounds-results.md)
+  — Lagarias rational cycles, the integer-cycle criterion, and the repository
+  Smith normal form rederivation.
+- [`../../ab-minimax/ab-minimax-results.md`](../../ab-minimax/ab-minimax-results.md) — AB
   mechanical minimax theorem and canonical prefix geometry.
 - [`../../rho-local-ladder/rho-local-ladder-results-v3.md`](../../rho-local-ladder/rho-local-ladder-results-v3.md)
   — exact extremal-pair, return, and monodromy infrastructure retained as

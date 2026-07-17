@@ -1,6 +1,6 @@
 # Constrained Word–$\rho$ Families — Results And Problem Space
 
-Date: 2026-07-15
+Date: 2026-07-16
 Status: active standalone results file; established claims are labeled below
 
 This document defines the canonical AB-rooted $\rho$ problem and records its
@@ -63,7 +63,8 @@ $D/\gcd(D,F_i)$.
 Source: Jeffrey C. Lagarias, “The set of rational cycles for the $3x+1$
 problem,” *Acta Arithmetica* **56** (1990), 33–53, Theorem 2.1 and its
 denominator discussion, [doi:10.4064/aa-56-1-33-53](https://doi.org/10.4064/aa-56-1-33-53).
-See also [`../../cycle-bounds/cycles.md`](../../cycle-bounds/cycles.md).
+See also
+[`../../cycle-bounds/cycle-bounds-results.md`](../../cycle-bounds/cycle-bounds-results.md).
 
 ### F2 — Integer-cycle criterion and rotation invariance
 
@@ -111,7 +112,7 @@ Thus
 and $D\mid F_i$ is the complete integer-lattice obstruction.  This is an
 independent repository rederivation of the single cyclic denominator
 obstruction, not a new obstruction beyond F1–F2.  Source:
-[`../../cycle-bounds/cyclic-matrix-lattice-program.md`](../../cycle-bounds/cyclic-matrix-lattice-program.md).
+[`../../cycle-bounds/cycle-bounds-results.md`](../../cycle-bounds/cycle-bounds-results.md).
 
 ### F4 — Canonical AB-floor root
 
@@ -155,7 +156,7 @@ M_{u,z}=R(g_{\mathrm{AB}})=\rho_{\min}(w_A),
 m_A=\frac{M_{u,z}}D.
 ```
 
-Source: [`../../ab-minimax/ab-minimax-proof.md`](../../ab-minimax/ab-minimax-proof.md),
+Source: [`../../ab-minimax/ab-minimax-results.md`](../../ab-minimax/ab-minimax-results.md),
 Lemma 5 and Proposition 6, together with the odd-step gap representation in
 Section 1 above.
 
@@ -2454,6 +2455,710 @@ R37 is the exact perturbative extension of Knight's proof to a singleton. It
 is not a positive-margin estimate and does not itself exclude the singleton.
 It converts Knight's pure power-of-two contradiction into a three-monomial
 modular obstruction.
+
+### R38 — One-variable Knight polynomial and reversal discrepancy
+
+**Status: Proved from R37.** Retain R37's coprime-row hypotheses and choose the
+unique integers $q,k$ with
+
+```math
+1\le q<n,
+\qquad
+qu-kn=1.
+```
+
+Since $D$ is coprime to $6$, define the unit
+
+```math
+\gamma=2^q3^{-k}\pmod D.
+```
+
+Then
+
+```math
+\boxed{
+\gamma^u\equiv2,
+\qquad
+\gamma^n\equiv3
+\pmod D.
+}
+```
+
+Consequently every $2$-$3$ monomial has the one-dimensional representation
+
+```math
+\boxed{
+2^a3^b\equiv\gamma^{ua+nb}\pmod D.
+}
+```
+
+For a legal singleton phase $p$, put
+
+```math
+\delta
+=np-u\left\lfloor\frac{np}{u}\right\rfloor
+=pz\bmod u.
+```
+
+At Knight's reverse-aligned root, R37's corresponding discrepancy is exactly
+
+```math
+\boxed{
+\delta_q=\delta+1-n.
+}
+```
+
+Moreover, singleton legality is equivalent to
+
+```math
+1\le\delta<z.
+```
+
+As $p$ ranges over the legal singleton phases, $\delta$ ranges bijectively over
+$\{1,\ldots,z-1\}$. R37's necessary congruence therefore collapses to
+
+```math
+\boxed{
+\gamma^{\delta+1}-\gamma+1\equiv0\pmod D,
+\qquad
+1\le\delta<z.
+}
+```
+
+In particular, every admissible singleton must satisfy
+
+```math
+\boxed{
+\gcd(D,\gamma^\delta-1)=1.
+}
+```
+
+Equivalently, for every prime divisor $r$ of $D$,
+
+```math
+\operatorname{ord}_r(\gamma)\nmid\delta.
+```
+
+**Proof.** From $qu-kn=1$ and $2^n\equiv3^u\pmod D$,
+
+```math
+\gamma^u
+=2^{qu}3^{-ku}
+\equiv2,
+\qquad
+\gamma^n
+=2^{qn}3^{-kn}
+\equiv3^{qu-kn}=3.
+```
+
+The monomial representation follows immediately.
+
+Let $d_p=\lfloor pn/u\rfloor$. At the displayed root the adjacent-swap
+monomial has binary length $d_p$ and odd rank $p$, so its determinant
+discrepancy is $np-ud_p=\delta$. Write $qu=1+kn$. The number of high-word
+ones strictly before the zero-position $q$ is $k+1$. If $d_p>q$, the
+reverse-aligned length and rank are
+
+```math
+j_p=d_p-q,
+\qquad
+r_p=p-k-1;
+```
+
+if $d_p<q$, they are
+
+```math
+j_p=d_p-q+n,
+\qquad
+r_p=p+u-k-1.
+```
+
+The equality $d_p=q$ is impossible because $d_p$ is a one-position while
+$h^{(q)}=h^R$ begins at the zero-position $q$. Both cases give
+
+```math
+nr_p-uj_p=\delta+1-n.
+```
+
+For a local swap monomial $E=2^{\ell-1}3^{u-1-r}$ with discrepancy
+$\eta=nr-u\ell$, its one-dimensional exponent is
+
+```math
+u(\ell-1)+n(u-1-r)=u(n-1)-n-\eta.
+```
+
+Apply this to $E_0,E_q$ in R37, divide by the unit corresponding to $E_q$,
+and substitute $\delta_q=\delta+1-n$. The normalized residual is
+
+```math
+1+\gamma^{\delta+1}-\gamma.
+```
+
+Finally, $a_{p-1}=1$ exactly when adding $z$ to the preceding mechanical
+remainder crosses $u$; the post-crossing remainder is then
+$\delta=pz\bmod u<z$. Coprimality makes $p\mapsto pz\bmod u$ a permutation of
+the nonzero residues, proving the legal-phase bijection. If a prime
+$r\mid D$ also divided $\gamma^\delta-1$, the normalized polynomial would be
+$1\pmod r$, a contradiction. $\square$
+
+R38 removes the reverse phase and both monomial exponent pairs from the
+coprime Knight obstruction. The open coprime singleton problem is now whether
+the canonical unit $\gamma$ can satisfy the displayed polynomial for any
+$1\le\delta<z$. This remains a compressed consequence of the complete
+one-root divisibility criterion, not an independent lattice obstruction.
+
+### R39 — Short-side Knight polynomial and opposite-edge filter
+
+**Status: Proved from R38.** Put
+
+```math
+m=z-\delta,
+\qquad
+1\le m<z.
+```
+
+R38's necessary polynomial is equivalent, using
+$\gamma^z\equiv3/2\pmod D$, to
+
+```math
+\boxed{
+2\gamma^m-2\gamma^{m-1}-3\equiv0\pmod D.
+}
+```
+
+Thus every legal coprime singleton has a necessary polynomial of degree at
+most
+
+```math
+\min(\delta+1,z-\delta)
+\le\left\lceil\frac z2\right\rceil.
+```
+
+At the opposite edge $\delta=z-1$, one has $m=1$ and hence
+
+```math
+\gamma\equiv\frac52\pmod D.
+```
+
+Consequently,
+
+```math
+\boxed{
+\operatorname{rad}(D)
+\mid
+\gcd\left(5^u-2^{u+1},\,5^n-3\cdot2^n\right).
+}
+```
+
+**Proof.** Multiply
+$\gamma^{\delta+1}-\gamma+1\equiv0$ by $\gamma^{m-1}$ and use
+$m+\delta=z$:
+
+```math
+\gamma^z-\gamma^m+\gamma^{m-1}\equiv0.
+```
+
+Since $\gamma^z=\gamma^{n-u}\equiv3/2$, the complementary polynomial follows.
+Choosing the smaller of its degree $m$ and R38's degree $\delta+1$ gives the
+degree bound. When $m=1$, $2\gamma-5\equiv0$. For every prime $r\mid D$,
+raising $\gamma=5/2$ to powers $u$ and $n$ and using
+$\gamma^u=2$, $\gamma^n=3$ gives
+
+```math
+5^u\equiv2^{u+1},
+\qquad
+5^n\equiv3\cdot2^n
+\pmod r.
+```
+
+Taking all prime divisors of $D$ proves the radical divisibility. $\square$
+
+R39 pairs the legal remainders by distance from the two boundaries. Its
+opposite-edge statement is an exact filter, not yet an exclusion.
+
+### R40 — Complete exclusion of the coprime $\delta=1$ singleton family
+
+**Status: Proved from R38.** No integer-admissible legal singleton exists in a
+coprime positive-denominator row with
+
+```math
+\delta=pz\bmod u=1.
+```
+
+Equivalently, the unique legal singleton phase corresponding under R38 to the
+first post-crossing mechanical remainder is excluded for every such row.
+
+**Proof.** Suppose an admissible singleton had $\delta=1$. R38 gives
+
+```math
+\gamma^2-\gamma+1\equiv0\pmod D.
+```
+
+For every prime $r\mid D$, this implies $\gamma^3\equiv-1$ and
+$\gamma^6\equiv1\pmod r$. Since $\gamma^u=2$ and $\gamma^n=3$ modulo $r$,
+
+```math
+2^6\equiv1,
+\qquad
+3^6\equiv1
+\pmod r.
+```
+
+Therefore
+
+```math
+r\mid\gcd(2^6-1,3^6-1)
+=\gcd(63,728)=7.
+```
+
+Every prime divisor of $D$ is consequently $7$. Here $D>1$: the existence of
+a legal singleton gives $u\ge2$ and $z\ge2$, hence $n\ge4$, and
+$D=2^n-3^u$ is $7$ or $5$ modulo $8$ according as $u$ is even or odd. Thus
+
+```math
+D=7^a
+\qquad(a\ge1).
+```
+
+Reducing $2^n-3^u=7^a$ modulo $3$ gives $2^n\equiv1\pmod3$, so $n$ is even.
+
+On the other hand, the roots of $X^2-X+1$ modulo $7$ are $3$ and $5$. If
+$\gamma\equiv3\pmod7$, then $\gamma^u=2$ and $\gamma^n=3$ force
+
+```math
+u\equiv2\pmod6,
+\qquad
+n\equiv1\pmod6.
+```
+
+If $\gamma\equiv5\pmod7$, they force
+
+```math
+u\equiv4\pmod6,
+\qquad
+n\equiv5\pmod6.
+```
+
+Both cases make $n$ odd, contradicting the preceding parity conclusion.
+$\square$
+
+R40 is the first complete coprime singleton remainder family excluded by the
+new Knight-polynomial mechanism. It is a genuine one-defect extension of
+Knight's reversal arithmetic and is distinct from R17's earlier universal
+$p=1$ exclusion. It covers only coprime singleton rows with $\delta=1$; it
+does not exclude the other $z-2$ legal remainder families or noncoprime
+singleton rows.
+
+### R41 — Exact fixed-boundary-distance resultant divisibility
+
+**Status: Proved from R38–R39.** Let a legal singleton be integer-admissible in
+a coprime positive-denominator row, and put
+
+```math
+m=z-\delta,
+\qquad
+P_m(X)=2X^m-2X^{m-1}-3.
+```
+
+Define the integer resultants
+
+```math
+U_m(u)
+=
+\operatorname{Res}_X(P_m(X),X^u-2),
+```
+
+and
+
+```math
+V_m(z)
+=
+\operatorname{Res}_X(P_m(X),2X^z-3).
+```
+
+Then
+
+```math
+\boxed{
+D\mid U_m(u),
+\qquad
+D\mid V_m(z),
+\qquad
+D\mid\gcd(U_m(u),V_m(z)).
+}
+```
+
+At the opposite edge $m=1$, this specializes to the stronger exact filter
+
+```math
+\boxed{
+D
+\mid
+\gcd\!\left(5^u-2^{u+1},\,5^n-3\cdot2^n\right).
+}
+```
+
+**Proof.** R39 gives $P_m(\gamma)=0$ modulo $D$. The canonical unit also
+satisfies
+
+```math
+\gamma^u=2,
+\qquad
+2\gamma^z=3
+\pmod D.
+```
+
+For integral polynomials $f,g$, the resultant has an integral Bézout identity
+$\operatorname{Res}(f,g)=A(X)f(X)+B(X)g(X)$. Apply this first to
+$(P_m,X^u-2)$ and then to $(P_m,2X^z-3)$, evaluate at $X=\gamma$ in
+$\mathbb Z/D\mathbb Z$, and obtain both divisibilities.
+
+If $m=1$, then $P_1(\gamma)=2\gamma-5=0$. Since $D$ is odd,
+$\gamma=5/2$ modulo $D$. Raising to $u$ and using $\gamma^u=2$ gives
+
+```math
+5^u\equiv2^{u+1}\pmod D.
+```
+
+Also $\gamma^n=3$, so
+
+```math
+5^n\equiv3\cdot2^n\pmod D.
+```
+
+Thus $D$ divides both displayed residuals and their gcd. $\square$
+
+R41 is an exact necessary condition, not by itself an exclusion. R43 below
+supersedes the proposed recurrence-gcd route for asymptotic singleton closure.
+
+### R42 — Exact exclusion of every noncoprime singleton row
+
+**Status: Proved.** Let $d=\gcd(n,u)=\gcd(u,z)>1$ and write
+
+```math
+(n,u,z)=d(n_0,u_0,z_0),\qquad
+A=2^{n_0},\qquad B=3^{u_0}.
+```
+
+Then
+
+```math
+D=(A-B)S_d,\qquad
+S_d=\sum_{j=0}^{d-1}A^jB^{d-1-j},
+```
+
+and the mechanical numerator factors as
+
+```math
+M_{u,z}=S_dM_{u_0,z_0}.
+```
+
+Every legal singleton has
+
+```math
+F(e_p)=M_{u,z}-\frac{\omega_p}{2}.
+```
+
+If $D\mid F(e_p)$, then $S_d\mid\omega_p/2$. But
+
+```math
+S_d\equiv1\pmod2,\qquad
+S_d\equiv A^{d-1}\not\equiv0\pmod3,
+```
+
+so $\gcd(S_d,6)=1$, whereas $\omega_p/2$ is a positive $2$-$3$ monomial.
+Since $S_d>1$, this is impossible. Hence
+
+```math
+\boxed{
+\gcd(n,u)>1
+\Longrightarrow
+D\nmid F(e_p)
+\text{ for every legal singleton }e_p.
+}
+```
+
+**Derivation of the factorization.** Put $t=ju_0+s$, $0\le s<u_0$.
+Then
+
+```math
+\left\lfloor\frac{tz}{u}\right\rfloor
+=jz_0+\left\lfloor\frac{sz_0}{u_0}\right\rfloor,
+```
+
+and therefore
+
+```math
+\omega_{ju_0+s}^{(u,z)}
+=A^jB^{d-1-j}\omega_s^{(u_0,z_0)}.
+```
+
+Summing first over $j$ and then over $s$ gives the displayed identity.
+$\square$
+
+### R43 — Dual resultant divisibility and uniform size bounds
+
+**Status: Proved for coprime positive-denominator AB rows.** Define
+
+```math
+f_\delta(X)=X^{\delta+1}-X+1,
+\qquad
+R_\delta(u)=\operatorname{Res}_X(f_\delta(X),X^u-2),
+```
+
+and retain $P_m,V_m$ from R41 with $m=z-\delta$. Every
+integer-admissible legal singleton satisfies
+
+```math
+\boxed{D\mid R_\delta(u),\qquad D\mid V_m(z).}
+```
+
+Both resultants are nonzero: $X^u-2$ is Eisenstein at $2$ and has degree
+$u>\delta+1$, while $2X^z-3$ is Eisenstein at $3$ and has degree $z>m$.
+
+Let $\mathcal M$ denote Mahler measure. Landau's bound gives
+
+```math
+\mathcal M(f_\delta)\le\sqrt3,
+\qquad
+\mathcal M(P_m)\le\sqrt{17}\quad(m\ge2).
+```
+
+Consequently,
+
+```math
+0<|R_\delta(u)|
+\le3^{\delta+1+u/2},
+```
+
+and
+
+```math
+0<|V_m(z)|
+\le5^m17^{z/2}\quad(m\ge2).
+```
+
+For the second bound, if $\beta_1,\ldots,\beta_m$ are the roots of $P_m$,
+then
+
+```math
+V_m(z)=2^z\prod_j(2\beta_j^z-3),
+\qquad
+\prod_j\max(1,|\beta_j|)=\frac{\mathcal M(P_m)}2;
+```
+
+the resultant factor $2^z$ therefore cancels the leading-coefficient factor
+$2^{-z}$ exactly. At $m=1$,
+
+```math
+V_1(z)=2\left(5^z-3\cdot2^{z-1}\right),
+\qquad
+\boxed{D\mid5^z-3\cdot2^{z-1}}.
+```
+
+### R44 — Complete coprime singleton exclusion
+
+**Status: Proved conditional on the imported Barina $2^{71}$ basin.** Put
+
+```math
+\lambda=\log_2 3,
+\qquad
+\sigma=\lambda-1,
+\qquad
+\theta=\delta/u,
+\qquad
+a=\log_2 5,
+\qquad
+b=\tfrac12\log_2 17.
+```
+
+For a hypothetical nontrivial positive cycle, the cycle-product identity and
+the verified lower bound $x_i\ge2^{71}$ give
+
+```math
+0<\frac nu-\lambda
+=\frac1u\sum_{i=1}^u\log_2\left(1+\frac1{3x_i}\right)
+\le\log_2\left(1+\frac1{3\cdot2^{71}}\right).
+```
+
+In particular,
+
+```math
+\lambda<\frac nu<1.585.
+```
+
+Split at $\theta=0.451$. If $\theta\le0.451$, R43 gives
+
+```math
+|R_\delta(u)|
+\le3^{\delta+1+u/2}
+\le3\cdot2^{0.951n}.
+```
+
+If $\theta>0.451$ and $m\ge2$, use
+
+```math
+\log_2 5<2.322,\qquad
+\tfrac12\log_2 17<2.044,\qquad
+\lambda>1.5849.
+```
+
+Since $m/u<0.134$ and $z/u<0.585$,
+
+```math
+\frac{\log_2|V_m(z)|}{n}
+<
+\frac{2.322(0.134)+2.044(0.585)}{1.5849}
+<
+0.951.
+```
+
+For $m=1$,
+
+```math
+\frac{\log_2(5^z)}n
+<
+\frac{2.322(0.585)}{1.5849}
+<
+0.858.
+```
+
+Thus every coprime singleton phase has a nonzero necessary resultant bounded
+by $3\cdot2^{0.951n}$. The explicit two-log bound CC-R11 gives
+
+```math
+D>10^{-3}n^{-13.3}2^n.
+```
+
+For $n\ge3423$,
+
+```math
+0.049n
+>
+13.3\log_2n+\log_2(3000),
+```
+
+because the inequality holds at $3423$ with margin greater than $0.0203$ bits
+and its left-minus-right derivative is positive thereafter. Hence
+
+```math
+3\cdot2^{0.951n}
+<
+10^{-3}n^{-13.3}2^n
+<
+D,
+```
+
+contradicting R43 divisibility. Therefore no coprime cycle-compatible
+singleton exists for $n\ge3423$.
+
+For $n<3423$, the standalone cycle-length theorem CB-R8 applies: conditional
+on the same Barina verification, no nontrivial positive cycle exists for any
+$n\le114{,}208{,}327{,}603$. This covers the entire finite front.
+$\square$
+
+### R45 — Complete singleton-bridge exclusion
+
+**Status: Proved conditional on the imported Barina $2^{71}$ basin.** R42
+excludes every noncoprime singleton exactly. R44 excludes every coprime
+singleton. Therefore no legal singleton bridge can encode a nontrivial
+positive integer Collatz cycle. $\square$
+
+### R46 — Universal noncoprime geometric-cofactor gate
+
+**Status: Proved for every legal canonical bridge.** Retain the notation of
+R42 with $d=\gcd(n,u)>1$. For an arbitrary legal bridge $L$, put
+
+```math
+\Delta(L)=M_{u,z}-F(L)\in\mathbb Z_{\ge0}.
+```
+
+Since $S_d\mid D$ and $S_d\mid M_{u,z}$,
+
+```math
+\boxed{
+D\mid F(L)
+\Longrightarrow
+S_d\mid\Delta(L).
+}
+```
+
+Thus every noncoprime bridge family inherits an exact cancellation gate modulo
+the geometric cofactor. R42 is the rank-one case in which
+$\Delta(e_p)=\omega_p/2$ is a single $2$-$3$ monomial and cancellation is
+impossible. At higher rank the gate remains exact, but sums of monomials may
+cancel modulo $S_d$. $\square$
+
+### R47 — Universal coprime bridge Laurent polynomial
+
+**Status: Proved for every legal canonical bridge in a coprime row.** Assume
+$\gcd(n,u)=1$, retain the R38 unit $\gamma$, and define
+
+```math
+r_t=tz-u\left\lfloor\frac{tz}{u}\right\rfloor
+\in\{0,\ldots,u-1\}.
+```
+
+For a legal bridge $L$ with
+$P(t)=\lfloor tz/u\rfloor-L_t$, define
+
+```math
+\mathcal P_L(Y)
+=
+\sum_{t=0}^{u-1}Y^{-(r_t+uL_t)}
+\in\mathbb Z[Y,Y^{-1}].
+```
+
+Then
+
+```math
+\boxed{
+F(L)
+\equiv
+\gamma^{n(u-1)}\mathcal P_L(\gamma)
+\pmod D,
+}
+```
+
+and, since $\gamma$ is a unit,
+
+```math
+\boxed{
+D\mid F(L)
+\Longleftrightarrow
+\mathcal P_L(\gamma)\equiv0\pmod D.
+}
+```
+
+**Proof.** Each numerator term has the form
+
+```math
+2^{t+P(t)}3^{u-1-t}
+\equiv
+\gamma^{u(t+P(t))+n(u-1-t)}
+\pmod D.
+```
+
+The exponent is
+
+```math
+n(u-1)+uP(t)-zt
+=n(u-1)-r_t-uL_t.
+```
+
+Summing and factoring the common unit gives the result. $\square$
+
+R47 is a lossless one-variable arithmetic representation for every coprime
+bridge, but it is not yet a useful low-degree obstruction: it has $u$ terms
+before cancellations or structural compression. The singleton proof succeeds
+because Knight reversal compresses its perturbation to two complementary
+three-term polynomials. A higher-rank program must obtain comparable
+compression or combine R47 with geometric/contact restrictions.
+
+The fixed-$m$ recurrence-gcd program and a Layer 2 classification of
+$\operatorname*{argmax}_{i\ne p}C_i^{(p)}$ are not required for singleton
+closure. They may remain useful beyond singletons or for structural
+interpretation.
 
 For an optimized lower root $q$, define
 

@@ -42,8 +42,8 @@
 
 **[`integer-admissibility-directions.md`](./integer-admissibility-directions.md)**
 
-Canonical interim synthesis: exact rooted and rotation-minimum loss, the
-singleton total-response research gate and rank-propagation test, universal
+Canonical interim synthesis: exact rooted and rotation-minimum loss, complete
+singleton exclusion conditional on Barina, the rank-two propagation test, universal
 first-defect band/cylinder pinning, the closed neighboring-Christoffel route,
 R32's support budget, and quarter/carry/ABC/RLL machinery retained as terminal
 cleanup for response-classified residual families. The current reorientation
@@ -64,13 +64,14 @@ The IA entrance/algebra module for legal maximum-rooted bridges, exact
 AB-relative loss, arithmetic residue bands, structural amplification, and
 neutral width-and-band computation.
 
-### Word-floor distribution and upper-tail module
+### Word-floor exclusion module
 
-**[`word-floor-distribution/`](./word-floor-distribution/)**
+**[`word-floor-exclusion/`](./word-floor-exclusion/)**
 
-Parallel IA thread for uniform fixed-row words, integer-supplied bulk floor
-quantiles, dyadic bridge-mass ceilings, high-floor localization, and the
-handoff from easy low-floor classes to constrained-$\rho$ tail families.
+Parallel IA thread for deterministic Archimedean exclusion classes, uniform
+fixed-row and integer-supplied bulk floor evidence, dyadic bridge-mass
+ceilings, high-floor localization, and the handoff from easy low-floor classes
+to constrained-$\rho$ tail families.
 
 ### Terminology and symbol audit
 
