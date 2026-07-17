@@ -13,7 +13,7 @@ import time
 from dataclasses import dataclass
 from pathlib import Path
 
-from collatz.bridge_analysis import LOG2_THREE, minimum_reciprocal_prefix_weight
+from collatz.bridge_analysis import LOG2_THREE, cyclic_zero_gaps, minimum_reciprocal_prefix_weight
 from collatz.cycles import uniform_ab_parity_vector
 
 RECORD_FIELDS = (
@@ -88,17 +88,6 @@ def uniform_fixed_weight_word(n: int, u: int, rng: random.Random) -> tuple[int, 
     for position in positions:
         bits[position] = 1
     return tuple(bits)
-
-
-def cyclic_zero_gaps(word: tuple[int, ...]) -> tuple[int, ...]:
-    """Return zero counts after successive ones in cyclic order."""
-    positions = [index for index, bit in enumerate(word) if bit]
-    if not positions:
-        raise ValueError("word must contain at least one odd step")
-    n = len(word)
-    return tuple(
-        (positions[(index + 1) % len(positions)] - position - 1) % n for index, position in enumerate(positions)
-    )
 
 
 def _walk_heights(gaps: tuple[int, ...]) -> tuple[int, ...]:

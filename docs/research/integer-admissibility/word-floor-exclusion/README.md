@@ -1,6 +1,9 @@
-# Word-Floor Distribution And Upper-Tail Program
+# Word-Floor Exclusion Program
 
-This thread studies the AB-normalized floor
+This thread seeks to exclude the largest possible word classes using purely
+Archimedean floor, finite-basin, and word-structure results, including RLL and
+dyadic bridge-mass mechanisms. Its empirical layer studies the AB-normalized
+floor
 
 ```math
 r(w)=\frac{m(w)}{m_A(n,u)}
@@ -13,9 +16,13 @@ across three populations that must not be conflated:
 3. the adversarial high-floor tail, including sparse bridges and singletons.
 
 The active directions are in
-[`word-floor-distribution-directions.md`](./word-floor-distribution-directions.md).
-Reviewed empirical findings belong in
-[`word-floor-distribution-results.md`](./word-floor-distribution-results.md).
+[`word-floor-exclusion-directions.md`](./word-floor-exclusion-directions.md).
+Sequential proof development belongs in the append-only
+[`word-floor-exclusion-work.md`](./word-floor-exclusion-work.md) ledger.
+Proved deterministic ceilings belong in
+[`word-floor-exclusion-results.md`](./word-floor-exclusion-results.md).
+Durable empirical findings belong separately in
+[`word-floor-exclusion-emp-results.md`](./word-floor-exclusion-emp-results.md).
 
 The thread is parallel to
 [`../constrained-rho-families/`](../constrained-rho-families/).  The latter

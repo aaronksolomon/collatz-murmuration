@@ -1,11 +1,17 @@
-# Word-Floor Distribution — Current Directions
+# Word-Floor Exclusion — Current Directions
 
 Date: 2026-07-16  
 Status: active empirical-to-theorem IA thread
 
+Active append-only ledger:
+[`word-floor-exclusion-work.md`](./word-floor-exclusion-work.md).
+
 ## 1. Objective
 
-Construct a two-sided decomposition of a positive-denominator row:
+Exclude the largest word classes possible using purely Archimedean floor,
+basin, and word-structure arguments, including the dyadic-mass and RLL
+mechanisms. Concretely, construct a two-sided decomposition of a
+positive-denominator row:
 
 ```math
 \text{easy low-floor bulk}
@@ -25,7 +31,8 @@ cycle-word population statement.
 ## 2. Existing exact algebraic interface
 
 R35–R36 of the constrained-$\rho$ results provide an immediate bulk
-coordinate.  Put
+coordinate.  The formal audit is now complete as W1 in the
+[`word-floor exclusion results`](./word-floor-exclusion-results.md). Put
 
 ```math
 Q_2(L)=\sum_{p=0}^{u-1}2^{-L_p}.
@@ -52,11 +59,10 @@ At the canonical mechanical trough, $L_0=0$ and $\alpha_0=m_A$, so R36 implies
 }
 ```
 
-Near criticality, $S_u(\Lambda)\sim u\asymp n$.  Consequently any class with
-$Q_2(L)\le K$ has a proved $O(K/n)$ floor-ratio ceiling.  This derivation must
-be promoted to the constrained-$\rho$ results and theory index only after a
-formal notation and hypothesis audit; it is recorded here as the first exact
-theorem target rather than silently treated as established.
+Since $S_u(\Lambda)>u$ and $n\le2u$ in the AB strip, any class with
+$Q_2(L)\le K$ has the proved ceiling
+$m(L)/m_A<8\Lambda_{n,u}K/n$.  W2 also gives the exact conversion
+$Q_2(L)=\sum_{h\ge1}2^{-h}N_h(L)$.
 
 Singletons occupy the opposite endpoint: for $L=e_p$, almost every bridge
 height is zero and $Q_2(L)=\Theta(u)$.  Thus $Q_2$ separates the proposed
@@ -94,18 +100,23 @@ show how the observed maximum changes with budget.
 
 ## 4. Theorem ladder
 
-1. **Dyadic-mass ceiling.** Prove the displayed $Q_2$ floor inequality from
-   R35–R36 with exact root conventions.
-2. **Easy bulk classes.** Express $Q_2(L)\le K$ through finite low-level counts
+1. **Dyadic-mass ceiling.** Apply proved W1–W2 to concrete deterministic
+   bridge classes and tabulate their basin predicates.
+2. **Easy bulk classes.** Bound $Q_2(L)$ through finite low-level counts
    $N_h(L)=|\{p:L_p<h\}|$ and prove basin discharge wherever the resulting
-   ceiling satisfies $m_A r<X$.
-3. **High-floor localization.** Prove that $r(w)>C/n$ forces large low-height
+   ceiling satisfies $m_A r<X$. W6 now closes the class with boundedly many
+   contacts below $\lceil\log_2u\rceil+s$; the next step classifies its
+   many-contact complement.
+3. **Growing block count.** Use W5 to discharge all sublinear-block families
+   allowed by the basin product, then seek bridge/discrepancy control in the
+   linear-block regime.
+4. **High-floor localization.** Prove that $r(w)>C/n$ forces large low-height
    mass and then localization into a bounded AB/RLL shell or a controlled
    laminar-token family.
-4. **Finite-shell envelopes.** Reuse the proved H2 result, extend to H4 only
+5. **Finite-shell envelopes.** Reuse the proved H2 result, extend to H4 only
    when the localization theorem identifies it as necessary, and quantify
    accumulated deficit by shell.
-5. **Tail handoff.** Map the remaining singleton, interval, and bounded-rank
+6. **Tail handoff.** Map the remaining singleton, interval, and bounded-rank
    families into the constrained-$\rho$ residue/contact program.
 
 RLL is supporting infrastructure for Steps 3–4.  A full global local-ladder
@@ -124,3 +135,17 @@ semiconvergent catalog.  A $C/n$ theorem may discharge a very large domain and
 still leave an asymptotic Diophantine tail; an exponential ceiling would be
 stronger but is not inferred from the current heterogeneous supplied-window
 maxima.
+
+## 6. Implementation note for higher scales
+
+Exact word-floor evaluation must inspect every bit, so the optimal target is
+$O(n)$ time with packed $O(n/8)$ word storage and $O(1)$ working state.  The
+current Python log engine is reliable through at least $n=10^7$ but uses
+linear Python-summary memory.  If $n\ge10^8$ becomes scientifically necessary,
+replace it with a compiled packed-bit streaming kernel that keeps a log or
+scaled mantissa/exponent coordinate; an ordinary unscaled double recurrence
+already overflows on random near-critical words at $n=10^7$.  Parallelize
+across independent words, retain per-word closure-error audits, and pair the
+kernel with a memory-efficient exactly uniform fixed-weight sampler.  CPU
+process/SIMD parallelism is the first target; GPU work is not justified before
+that path is exhausted.
