@@ -374,3 +374,308 @@ seek a proof of $m(L)\le m(e_{p(L)})$. It also suggests a singleton residue
 orbit scan, but that proposal overlaps the existing Knight/singleton program
 and should be reconciled with R38--R40 and the canonical singleton census
 before any new computation.
+
+## Entry 8 — Sol return audit and promotion
+
+Date: 2026-07-16
+
+The packet audit found that R1's exact rooted formula was supplied explicitly,
+but R3, R8, R9 and the later singleton arithmetic results R37--R47 were not.
+In particular, the packet's claim that general singleton exclusion remained
+open was stale relative to R45. This explains both the return's redundant
+weighted-support derivations and its obsolete proposal for a broad singleton
+residue scan. Future high-tail packets must embed a compact proved-R capsule
+and begin explicitly beyond complete singleton exclusion.
+
+Three deductions from the return survive line-by-line audit and are promoted
+as W8--W10.
+
+1. R36's transported weight formula specializes exactly at the canonical
+   trough to $\pi_0(t)=\omega_t/M_{u,z}$. The exact fractional-part range of
+   $tz/u$ then gives a sharpened atom bound and
+   $m(L)/m_A<4\Lambda_{n,u}Q_2(L)/n$.
+2. The canonical Green measure has an exact weighted layer-cake identity.
+   It yields finite-row ceilings in the actual phase measure, sharper than
+   cardinal low-contact counts, and an exact converse for high-score bridges.
+3. Compressing $F_0$ over the constant plateaus of
+   $G_t=\lfloor tz/u\rfloor-L_t$ gives an exact geometric sum and proves
+   $Q_2(L)<4k$, where $k$ is the cyclic one-run count.
+
+The first-ascent singleton comparison, sparse near-AB support bound, and
+weighted-support parts of the return are consequences or repackagings of
+R3/R8/R9/R32 and are not promoted as new named results. The proposed abstract
+basin/remainder disjunction is valid bookkeeping but does not yet empty a new
+class, so it remains a strategy template rather than a theorem target.
+
+No exact API cost can be recovered for this run: `tnh-gen` was invoked in
+human-readable mode, which discarded the response usage payload. The visible
+packet and answer contain approximately 3,891 and 4,310 tokens, giving a
+visible-token cost floor near $0.15 at the registered Sol rates; hidden
+reasoning tokens make the actual charge larger, while the run's safety
+estimate capped it near $3.88. Future launchers must use API-format stdout so
+prompt, completion, total-token, and finish metadata are preserved.
+
+## Entry 9 — Corrected nonsingleton high-tail packet
+
+Date: 2026-07-16
+
+The next-run packet now embeds the relevant constrained-$\rho$ imports through
+R47, including the exact weighted/rooted results omitted from the first
+packet, the complete conditional singleton closure R45, and the two
+higher-rank arithmetic interfaces R46--R47. It also imports audited W8--W10
+and states explicitly that the open tail is nonsingleton. The packet remains
+compact at approximately 5,600 tokens and contains theorem statements and
+hypotheses rather than proof prose.
+
+The prepared launcher uses `tnh-gen --api`, preserving the provider's prompt,
+completion, and total-token usage in a JSON stdout artifact. It is prepared
+but not launched. Paths:
+`docs/research/integer-admissibility/word-floor-exclusion/prompts/word-floor-high-tail-task-v2-2026-07-16.md`
+and
+`working_data/run_tnh_gen_word_floor_high_tail_sol_v2_20260716.zsh`.
+
+## Entry 10 — Median-class probabilistic theory packet
+
+Date: 2026-07-16
+
+A new self-contained packet redirects the next Sol pass from the already
+closed singleton tail to the empirical $C/n$ median mechanism. It defines the
+canonical maximum-walk root, imports the proved constrained-$\rho$ and
+W8--W10 interfaces, states the finite evidence with its sampling boundary,
+and asks for tightness or a corrected scaling law for fixed-height local
+times and $Q_2$ under uniform fixed-weight sampling. Computation and any
+cycle-population inference are explicitly forbidden.
+
+The detached run uses `gpt-5.6-sol`, reasoning `xhigh`, a 128,000-token
+return cap, heartbeat logging, and API-format output so exact usage survives.
+Session: `ia_word_floor_median_sol_20260716`. Packet, launcher, output, logs,
+and status commands are indexed in
+`working_data/word_floor_exclusion/tnh_gen_word_floor_median_sol_20260716_summary.md`.
+No returned claim is adopted until the response is audited against the
+packet's hypotheses and the repository results.
+
+## Entry 11 — Held-out matched floor-band comparison
+
+Date: 2026-07-16
+
+A new streaming probe compared equal 300-word empirical-rank windows centered
+at the 10th, 50th, 90th, and 98.5th percentiles on the previously unused rows
+$(233,147)$, $(401,253)$, and $(485,306)$. The focused test file passes, and
+the detached production run completed all 3,600 selected words in 13.4
+seconds with durable features, selected profiles, full $N_h$ summaries, and
+progress/log artifacts.
+
+The median band independently reproduces the $C/n$ mechanism: mean
+$nm/m_A=23.476,24.599,24.954$ and mean
+$Q_2=14.930,15.654,15.862$. Low and upper bands likewise show distinct but
+row-stable-looking low-height profiles; their mean $nm/m_A$ values are
+$13.412,13.702,14.049$ and $39.725,42.696,43.802$. Green weighting changes
+these constants only slightly and systematically. The 98.5%-centered band is
+still visibly drifting and cannot yet support a stable tail constant.
+
+This is finite uniform fixed-weight evidence, not a deterministic word-class
+bound. Exact rank windows, tables, raw paths, commands, and the inference
+boundary are recorded in
+`working_data/word_floor_exclusion/floor_quantile_band_structure_20260716_summary.md`.
+
+## Entry 12 — Basin-scope correction for the $C/n$ program
+
+Date: 2026-07-17
+
+Comparing the empirical $C/n$ program with proved Layer 0 and constrained-$\rho$
+R10 exposes a decisive scope split. Writing
+$\epsilon=n-u\log_2 3$, R10 gives
+$m_A=\Theta(u/\epsilon)$ near criticality. Hence $r\le C/n$ gives only
+$m=O(C/\epsilon)$: it is an absolute $O(1)$ ceiling when $\epsilon$ stays
+bounded below, but grows at least linearly on upper-convergent rows where
+$\epsilon=O(1/u)$.
+
+Layer 0 already excludes every off-critical row
+$\epsilon>(n-u)/2^{71}$ wholesale using the AB envelope and Barina basin.
+Inside the surviving strip, $C/n$ is asymptotically too weak for fixed-basin
+entry. Therefore there is no uncovered theorem regime in which a uniform
+bulk $C/n$ law plus Barina supplies the missing cycle exclusion. The
+basin-facing relative target is $O(\epsilon/n)$, typically $O(1/n^2)$ on
+upper-convergent rows; otherwise a structural classification must feed a
+non-basin arithmetic obstruction.
+
+The empirical work remains useful as a structural law for canonical bridges,
+low-height local times, and bulk/tail decomposition, but not as a standalone
+cycle-facing basin program. Figure 6 of the IA explainer now plots the
+$C/n$ reference line against $1/n$, displays the available simultaneous 99%
+median intervals, and keeps both legends below the plot panels. Its standalone
+Bokeh generator is `tools/generate_ia_explainer_figure6.py`.
+
+## Entry 13 — Three-regime correction
+
+Date: 2026-07-17
+
+Entry 12 compressed the Layer 0 comparison too aggressively. There is a real
+intermediate theorem regime. With $X=2^{71}$ and a class ceiling $r\le C/n$,
+the proved upper bound
+$m_A\le u/[3(\log 2)\epsilon]$ gives
+
+```math
+m(w)<\frac{C}{3(\log 2)\epsilon}.
+```
+
+Hence the class is discharged whenever
+$\epsilon>C/[3(\log 2)X]$, even if the whole row survives Layer 0 because
+$\epsilon\le z/X$. The correct split is therefore: whole-row discharge for
+$\epsilon>z/X$; additional $C/n$ class discharge in the intermediate strip;
+and an ultra-critical tail with $\epsilon\lesssim C/X$.
+
+For the last tail, the invariant basin-facing target is
+$r=O(\epsilon/n)$. On upper convergents with
+$\epsilon=\Theta(1/n)$ this is $O(1/n^2)$. A uniform $C/n^2$ claim is not
+fully invariant, because exceptionally large next continued-fraction
+coefficients can make $\epsilon=o(1/n)$ and require proportionally stronger
+decay.
+
+## Entry 14 — Fixed-row minimum blocks a $1/n^2$ floor class
+
+Date: 2026-07-17
+
+Entry 13 identified $O(\epsilon/n)$ as the relative scale a fixed basin would
+require in the terminal critical tail, but did not check whether that scale is
+attainable. W7 supplies the decisive obstruction: the clumped necklace is the
+exact fixed-row minimum,
+
+```math
+m_{\min}=\frac{1-(2/3)^u}{2^\epsilon-1}.
+```
+
+Combining W7 with R10 gives
+
+```math
+\frac{3(1-(2/3)^u)}{S_u(2^\epsilon)}
+\le\frac{m_{\min}}{m_A}
+<\frac{6(1-(2/3)^u)}{S_u(2^\epsilon)}.
+```
+
+Near criticality this is $\Theta(1/u)=\Theta(1/n)$. Consequently no nonempty
+word family can have a uniform $O(1/n^2)$ relative-floor law. Marginal low
+families can improve the constant within the $1/n$ scale, not the exponent.
+Once the clumped minimum itself exceeds $2^{71}$, floor plus the finite basin
+cannot discharge any word in that row. The terminal program is therefore
+classification and arithmetic handoff, not a search for stronger
+Archimedean floor decay.
+
+## Entry 15 — Explainer reordered around Layer 0
+
+Date: 2026-07-17
+
+The IA explainer's Figure 6 section previously led with empirical near-return
+language and only later introduced the row-scale obstruction. It now begins
+with the proved Layer 0 implication
+$\epsilon>z/2^{71}\Rightarrow m_A<2^{71}$, states the exact critical-strip
+growth $m_A=\Theta(u/\epsilon)$, and then presents the empirical $C/n$ law.
+This order makes the negative conclusion immediate: on ordinary
+upper-convergent rows, $m_A=\Theta(n^2)$ and an average relative floor
+$\Theta(1/n)$ still has absolute scale $\Theta(n)$. The exact clumped minimum
+then shows that no marginal family can improve the relative exponent to
+$1/n^2$. The section closes with the three row regimes separating Layer 0,
+intermediate class-specific basin discharge, and the terminal non-basin
+structural/arithmetic problem.
+
+## Entry 16 — Standalone explainer terminology repair
+
+Date: 2026-07-17
+
+The early Figure 6 discussion no longer uses internal program labels or
+coordinates before introducing them. “Layer 0” is replaced there by the
+descriptive **AB row filter**; the introduction's Layer 0--Layer 2 status
+capsule is replaced by a plain statement of proved restrictions and missing
+general coverage. The unexplained dyadic bridge-mass claim is removed from
+the empirical paragraph and replaced by the qualitative finding that tested
+bulk quantiles share a $1/n$ exponent with different constants. Best rational
+approximations, trajectory/supplied windows, the clumped word, and the verified
+range are each explained locally before use. Internal program names remain
+for later sections that introduce their machinery explicitly.
+
+## Entry 17 — Two-Knight-interval Mahler gate fails uniformly
+
+Date: 2026-07-17
+
+The first scalability test beyond the excluded one-interval R52 family used
+the legal coprime R51 class
+
+```math
+L_t=\mathbf1_J(r_t),
+\qquad
+J=[c_1,d_1)\sqcup[c_2,B).
+```
+
+R51 compresses every such bridge to the five-term polynomial
+
+```math
+Q_J(X)=X^B-X^{B-c_1}+X^{B-d_1}-X^{B-c_2}+1,
+```
+
+and R54 makes a small Mahler measure a sufficient resultant-size route. A
+streamed screen exhausted all `4,845` endpoint tuples through $B=20$ and
+sampled `1,000` distinct tuples at each of $B=64,128,256$. The proposed
+worst-edge targets are already falsified by
+
+```math
+Q_J(X)=X^6-X^5+X^4-X^2+1,
+\qquad
+M(Q_J)=1.653771270205144\ldots .
+```
+
+The failure persists at arbitrary degree: the legal degree-16 example
+
+```math
+Q(X)=X^{16}-X^{10}+X^6-X^5+1
+```
+
+has $M(Q)=1.90179579265794\ldots$, and $Q(X^s)$ remains in the two-interval
+class with the same Mahler measure for every $s\ge1$. Thus neither the
+sub-$2^n$ target $1.577671605$ nor the R44-envelope target $1.494985962$ can
+hold uniformly, even after finitely many degrees are removed.
+
+This closes only the coarse uniform Mahler continuation of R54. It does not
+exclude row-specific complementary/reversal resultants or a different modular
+obstruction. Without one of those new mechanisms, extending the structural
+class ladder is not justified by the present test. Full finite scope,
+arithmetic model, commands, logs, and raw paths are in
+`working_data/word_floor_exclusion/two_interval_mahler_20260717_summary.md`;
+the reusable probe and focused tests are
+`tools/probe_two_interval_mahler.py` and
+`tests/test_probe_two_interval_mahler.py`.
+
+## Entry 18 — Empirical promotion and exact-return synthesis
+
+Date: 2026-07-17
+
+The two-interval screen is promoted as E4 and repository-wide ER9, with its
+compact reviewed table at
+`data/ia_two_interval_mahler_screen_20260717.csv`. The promotion is explicitly
+a synthesis with E0--E3 and W7: bulk $C/n$ floor behavior, the exact clumped
+minimum, and failure of the uniform two-interval Mahler target jointly close
+AB-normalized floor loss as the terminal IA obstruction.
+
+ER1 was already promoted with exact anchors, sampled Poisson/collision panels,
+and the high-epoch gcd trace. Its role is now stated precisely. The null model
+assigns zero the same occupancy probability as every residue,
+
+```math
+1-\exp\!\left(-\frac{\binom{n}{u}}D\right),
+```
+
+so it supplies no special zero-residue fingerprint or deterministic row
+discriminator. It does not make divisibility probabilistically weak: when
+$\binom{n}{u}/D\ll1$, zero occupancy is itself the likely null outcome. The
+null law also does not make divisibility a tractable conditioning coordinate:
+conditioning on $D\mid\rho$ is the zero-fiber problem itself. Divisibility is
+usable only after another mechanism compresses or localizes that fiber. The
+remaining proof debt is exact integer return—structured modular/cylinder
+nonattainment for near-AB high-return words, or deterministic return loss for
+structurally remote words. This split is current program synthesis, not a
+proved exhaustive dichotomy or an impossibility theorem for future
+anti-concentration methods.
+
+The directions and workspace README now mark the standalone floor route
+closed and retain the old empirical/theorem ladders only as deferred
+structural work, to be reopened when a new arithmetic or return interface can
+use them.

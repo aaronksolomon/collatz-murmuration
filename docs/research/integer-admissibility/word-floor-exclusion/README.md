@@ -1,9 +1,12 @@
 # Word-Floor Exclusion Program
 
-This thread seeks to exclude the largest possible word classes using purely
-Archimedean floor, finite-basin, and word-structure results, including RLL and
-dyadic bridge-mass mechanisms. Its empirical layer studies the AB-normalized
-floor
+This thread records the structural decomposition of fixed-row words by
+Archimedean floor and canonical bridge mass, including RLL and dyadic
+mechanisms. Its standalone floor-exclusion route is now closed in terminal
+critical rows: the exact fixed-row minimum cannot enter a fixed basin there,
+and bulk $C/n$ behavior does not change that boundary. The retained
+cycle-facing value is classification for an exact-return arithmetic handoff.
+Its empirical layer studies the AB-normalized floor
 
 ```math
 r(w)=\frac{m(w)}{m_A(n,u)}
@@ -24,20 +27,27 @@ Proved deterministic ceilings belong in
 Durable empirical findings belong separately in
 [`word-floor-exclusion-emp-results.md`](./word-floor-exclusion-emp-results.md).
 
-The thread is parallel to
+The thread hands off to
 [`../constrained-rho-families/`](../constrained-rho-families/).  The latter
-starts at the hardest known near-AB bridge families; this thread starts with
-average and structurally low-floor words and works inward toward the same
-upper tail.
+contains exact modular interfaces for the hardest known near-AB bridge
+families. Further word-class expansion is deferred unless a new modular or
+return-loss mechanism can consume it.
 
 ## Scope discipline
 
 - A statement about a random-word quantile is not a statement about every
   integer-cycle word.
 - A sample maximum is search-budget dependent and is not a certified envelope.
-- A $C/n$ floor ratio can discharge a row only after checking
-  $C m_A/n<X$ for the selected finite basin $X$; the limit $C/n\to0$ alone is
-  not a uniform basin theorem because $m_A$ is unbounded.
+- Put $\epsilon=n-u\log_2 3$. The proved scale is
+  $m_A=\Theta(u/\epsilon)$ near criticality. Therefore $C/n$ is not a fixed-
+  basin ceiling on upper-convergent survivor rows; the corresponding
+  formally basin-oriented relative scale would be $O(\epsilon/n)$.
+- Rows with $\epsilon>(n-u)/2^{71}$ are already excluded wholesale by Layer
+  0. A $C/n$ class theorem adds an intermediate discharge inside the Layer 0
+  survivor strip whenever $\epsilon$ is still larger than a constant multiple
+  of $2^{-71}$. In the terminal ultra-critical tail, W7's fixed-row minimum
+  itself has relative scale $\Theta(1/n)$, so no nonempty class can attain the
+  formally required $O(\epsilon/n)$ scale. Basin exclusion ends there.
 - The eventual cycle-facing target is deterministic coverage: an easy bulk
   class with a proved floor ceiling plus a classified exceptional tail.
 

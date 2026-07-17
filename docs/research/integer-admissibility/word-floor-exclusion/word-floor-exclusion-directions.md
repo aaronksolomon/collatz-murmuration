@@ -1,16 +1,66 @@
 # Word-Floor Exclusion — Current Directions
 
-Date: 2026-07-16  
-Status: active empirical-to-theorem IA thread
+Date: 2026-07-17
+Status: closed as a standalone floor-exclusion route; arithmetic handoff only
 
 Active append-only ledger:
 [`word-floor-exclusion-work.md`](./word-floor-exclusion-work.md).
 
-## 1. Objective
+## 1. Program conclusion
 
-Exclude the largest word classes possible using purely Archimedean floor,
-basin, and word-structure arguments, including the dyadic-mass and RLL
-mechanisms. Concretely, construct a two-sided decomposition of a
+The standalone objective is closed negatively in the terminal critical rows.
+AB-normalized floor loss remains useful for describing word populations and
+for intermediate finite-basin discharge, but it cannot be the final IA
+obstruction. W7 proves that the exact fixed-row minimum already has relative
+scale $\Theta(1/n)$, so no nonempty class can gain the additional critical-row
+factor needed for uniform basin entry. E4 also falsifies the first uniform
+Mahler-size continuation of the two-Knight-interval arithmetic handoff.
+
+The residue evidence gives a separate negative boundary. Repository-wide ER1
+assigns zero the same approximate occupancy probability as any other residue,
+
+```math
+1-\exp\!\left(-\frac{\binom{n}{u}}D\right).
+```
+
+Raw $\rho\bmod D$ statistics therefore show no special zero-residue
+fingerprint or deterministic row discriminator. This does not make
+divisibility weak: the same null law predicts zero hits to be sparse whenever
+$\binom{n}{u}/D\ll1$. A proof must replace that heuristic with exact
+nonattainment on a structured class.
+
+Divisibility is therefore a necessary endpoint but not presently a tractable
+standalone conditioning coordinate. Conditioning on $D\mid\rho$ asks for the
+zero fiber itself, while the aggregate null law gives no structural
+description of that fiber. It becomes usable only after another mechanism
+compresses or localizes the condition, as in a sparse resultant, geometric
+cofactor, cylinder restriction, or return-structure theorem. This is a
+current-method boundary, not an impossibility theorem.
+
+The surviving program is an exact-return handoff:
+
+1. near-AB/high-return words require a structured modular, resultant,
+   divisibility, or cylinder incompatibility;
+2. words structurally far from AB require a deterministic return-loss theorem
+   strong enough to prevent exact closure.
+
+The distinction is forced by the parity-cylinder geometry. A finite parity
+word is realized by an integer residue class modulo $2^n$, so the existence of
+many integer trajectories traversing that word is not evidence for cyclic
+closure and cannot itself exclude the word. For $D>0$, the cyclic word defines
+a positive rational fixed profile; becoming an integer cycle additionally
+requires exact closure in its integer cylinder. The obstruction must therefore
+act on return, not merely on finite traversal.
+
+This is the present research classification, not a proved exhaustive
+dichotomy. Reopen the word-class ladder only when a new arithmetic or return
+interface can consume the classification.
+
+## 2. Closed objective and retained structural record
+
+Classify the largest word families possible using Archimedean floor,
+canonical-bridge, and word-structure arguments, including the dyadic-mass and
+RLL mechanisms. Concretely, construct a two-sided decomposition of a
 positive-denominator row:
 
 ```math
@@ -19,16 +69,25 @@ positive-denominator row:
 \text{classified high-floor tail}.
 ```
 
-For the bulk, seek deterministic structural classes whose floor is below a
-symbolic basin cutoff $X$.  For the tail, prove localization into sparse
-bridge, finite-shell, interval-token, or other families that can be handed to
-the constrained-$\rho$ arithmetic program.
+For the bulk, seek sharp deterministic constants at the attainable $1/n$
+scale, where $\epsilon=n-u\log_2 3$, and identify exactly how far those
+constants extend basin discharge inside the Layer 0 survivor strip. Beyond
+the exact clumped-floor basin cutoff, seek a classification useful
+independently of basin entry. For the tail, prove
+localization into sparse bridge, finite-shell, interval-token, or other
+families that can be handed to the constrained-$\rho$ arithmetic program.
 
 The empirical motivation is a stable $C/n$ scale in the median and upper
-quantiles of saved integer-supplied windows.  This is not yet a theorem or a
-cycle-word population statement.
+quantiles of both uniform fixed-row samples and saved integer-supplied
+windows. This is a structural population law, not a cycle-word population
+statement. It can still add class-specific basin discharge inside the Layer 0
+survivor strip: $C/n$ works while $\epsilon$ exceeds a constant multiple of
+$2^{-71}$. In the terminal ultra-critical tail,
+$m_A=\Theta(u/\epsilon)$ would require $O(\epsilon/n)$ relative decay, but
+W7 proves that the fixed-row minimum itself is only $\Theta(1/n)$. No
+nonempty word class can supply the extra factor there.
 
-## 2. Existing exact algebraic interface
+## 3. Existing exact algebraic interface
 
 R35–R36 of the constrained-$\rho$ results provide an immediate bulk
 coordinate.  The formal audit is now complete as W1 in the
@@ -59,16 +118,28 @@ At the canonical mechanical trough, $L_0=0$ and $\alpha_0=m_A$, so R36 implies
 }
 ```
 
-Since $S_u(\Lambda)>u$ and $n\le2u$ in the AB strip, any class with
-$Q_2(L)\le K$ has the proved ceiling
-$m(L)/m_A<8\Lambda_{n,u}K/n$.  W2 also gives the exact conversion
-$Q_2(L)=\sum_{h\ge1}2^{-h}N_h(L)$.
+W8 now identifies the canonical-root measure exactly as
+$\pi_0(t)=\omega_t/M_{u,z}$ and sharpens the convenient row bound. Any class
+with $Q_2(L)\le K$ has
+
+```math
+\frac{m(L)}{m_A}<\frac{4\Lambda_{n,u}}nK.
+```
+
+W2 gives the cardinal conversion
+$Q_2(L)=\sum_{h\ge1}2^{-h}N_h(L)$, while W9 gives its exact weighted analogue
+in the actual Green measure. W10 also proves $Q_2(L)<4k$ for cyclic one-run
+count $k$, making the block and bridge-mass coordinates directly comparable.
 
 Singletons occupy the opposite endpoint: for $L=e_p$, almost every bridge
 height is zero and $Q_2(L)=\Theta(u)$.  Thus $Q_2$ separates the proposed
 low-floor bulk from the sparse near-AB tail in the correct direction.
 
-## 3. Empirical ladder
+## 4. Deferred empirical ladder
+
+The stages below are retained as a reproducibility and optional pure-structure
+program. They are not current cycle-facing priorities after the conclusion in
+Section 1.
 
 ### Stage E1 — Uniform fixed-row baseline
 
@@ -98,15 +169,17 @@ importance sampling or structural stratification for the tail.  Sample maxima
 are diagnostics only.  Every tail search must report effective sample size and
 show how the observed maximum changes with budget.
 
-## 4. Theorem ladder
+## 5. Deferred theorem ladder
 
 1. **Dyadic-mass ceiling.** Apply proved W1–W2 to concrete deterministic
-   bridge classes and tabulate their basin predicates.
+   bridge classes, sharpen their $1/n$ constants, and tabulate the exact
+   interval of $\epsilon$ on which those constants imply basin entry.
 2. **Easy bulk classes.** Bound $Q_2(L)$ through finite low-level counts
-   $N_h(L)=|\{p:L_p<h\}|$ and prove basin discharge wherever the resulting
-   ceiling satisfies $m_A r<X$. W6 now closes the class with boundedly many
-   contacts below $\lceil\log_2u\rceil+s$; the next step classifies its
-   many-contact complement.
+   $N_h(L)=|\{p:L_p<h\}|$. W6 closes the class with boundedly many contacts
+   below $\lceil\log_2u\rceil+s$ at the $C/n$ relative scale. W7 rules out an
+   additional asymptotic factor $\epsilon$ for any nonempty class, so beyond
+   the clumped-floor cutoff the task is classification for a non-basin
+   obstruction.
 3. **Growing block count.** Use W5 to discharge all sublinear-block families
    allowed by the basin product, then seek bridge/discrepancy control in the
    linear-block regime.
@@ -116,13 +189,14 @@ show how the observed maximum changes with budget.
 5. **Finite-shell envelopes.** Reuse the proved H2 result, extend to H4 only
    when the localization theorem identifies it as necessary, and quantify
    accumulated deficit by shell.
-6. **Tail handoff.** Map the remaining singleton, interval, and bounded-rank
-   families into the constrained-$\rho$ residue/contact program.
+6. **Tail handoff.** Singletons are now completely excluded by constrained-
+   $\rho$ R45. Map the remaining interval and higher-rank families into the
+   R46 noncoprime cofactor gate or R47 coprime Laurent-polynomial coordinate.
 
 RLL is supporting infrastructure for Steps 3–4.  A full global local-ladder
 theorem is not required before proving useful bulk ceilings.
 
-## 5. Basin logic
+## 6. Basin logic
 
 For every proposed ceiling $r(w)\le f(n,u)$, the actual discharge condition is
 
@@ -130,13 +204,25 @@ For every proposed ceiling $r(w)\le f(n,u)$, the actual discharge condition is
 m_A(n,u)f(n,u)<X.
 ```
 
-The program will tabulate this product on the continued-fraction and
-semiconvergent catalog.  A $C/n$ theorem may discharge a very large domain and
-still leave an asymptotic Diophantine tail; an exponential ceiling would be
-stronger but is not inferred from the current heterogeneous supplied-window
-maxima.
+Put $X=2^{71}$. Layer 0 discharges every row with
+$\epsilon>(n-u)/X$ using the AB envelope. Inside the remaining strip, the
+proved bound $m_A\le u/[3(\log 2)\epsilon]$ shows that a class ceiling $C/n$
+still enters the basin whenever
+$\epsilon>C/[3(\log 2)X]$. Thus $C/n$ genuinely enlarges the discharged
+domain, but it leaves a terminal tail. W7 identifies the exact fixed-row
+minimum
 
-## 6. Implementation note for higher scales
+```math
+m_{\min}=\frac{1-(2/3)^u}{2^\epsilon-1},
+```
+
+and $m_{\min}/m_A=\Theta(1/n)$ near criticality. Once
+$m_{\min}\ge X$, no word can enter the fixed basin by floor loss, and the
+formally needed $O(\epsilon/n)$ relative scale is unattainable by any nonempty
+class. All remaining classification must feed an obstruction that does not
+rely on absolute basin entry.
+
+## 7. Implementation note for higher scales
 
 Exact word-floor evaluation must inspect every bit, so the optimal target is
 $O(n)$ time with packed $O(n/8)$ word storage and $O(1)$ working state.  The

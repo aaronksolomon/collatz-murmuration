@@ -422,6 +422,213 @@ cyclic endpoint statement. The logarithmic formula follows by factoring
 $3^u$ from the numerator and $2^n$ from the denominator. The associated
 finite-catalog basin evaluation is E3 in the empirical-results file.
 
+### W8 — Exact canonical-root Green measure and sharpened dyadic ceiling
+
+**Status: Proved from R36.** Put $d=gcd(u,z)$. At the canonical mechanical
+trough, the R36 Green probability is exactly
+
+```math
+\boxed{
+\pi_0(t)=\frac{\omega_t}{M_{u,z}}.
+}
+```
+
+Consequently, for every legal canonical bridge,
+
+```math
+\frac{m(L)}{m_A}
+\le
+Q_{2,\pi_0}(L)
+:=
+\sum_{t=0}^{u-1}\pi_0(t)2^{-L_t}.
+```
+
+Moreover,
+
+```math
+\boxed{
+\max_t\pi_0(t)
+\le
+c_{u,z}
+:=
+2^{1-d/u}
+\frac{\Lambda_{n,u}^{(u-1)/u}}
+{S_u(\Lambda_{n,u})}.
+}
+```
+
+Hence
+
+```math
+\boxed{
+\frac{m(L)}{m_A}
+\le Q_{2,\pi_0}(L)
+\le c_{u,z}Q_2(L)
+<\frac{4\Lambda_{n,u}}nQ_2(L).
+}
+```
+
+This improves W1's convenient $8\Lambda_{n,u}/n$ coefficient by a factor of
+two. The exact $c_{u,z}$ coefficient is stronger than either simplified row
+bound.
+
+**Proof.** In R36, under $t=(p-i)\bmod u$,
+
+```math
+\pi_i(p)=\frac{w_{i,t}}{A_i},
+\qquad
+w_{i,t}=2^{t+P_i^a(t)}3^{u-1-t}.
+```
+
+At $i=0$, $P_0^a(t)=\lfloor tz/u\rfloor$, so $w_{0,t}=\omega_t$ and
+$A_0=M_{u,z}$. This proves the exact measure identity. W1 supplies the floor
+comparison.
+
+The mechanical weights satisfy
+
+```math
+\frac{\omega_t}{3^{u-1}}
+=
+\Lambda_{n,u}^{t/u}2^{-\{tz/u\}}.
+```
+
+The fractional parts are multiples of $d/u$, and therefore
+$0\le\{tz/u\}\le1-d/u$. The numerator of $\pi_0(t)$ is at most
+$3^{u-1}\Lambda^{(u-1)/u}$, while
+
+```math
+M_{u,z}
+\ge
+3^{u-1}2^{-1+d/u}S_u(\Lambda_{n,u}).
+```
+
+This proves the $c_{u,z}$ bound. Finally $c_{u,z}<2\Lambda/S_u(\Lambda)$,
+$S_u(\Lambda)>u$, and $n\le2u$, giving the last strict inequality. $\square$
+
+### W9 — Exact weighted low-height localization
+
+**Status: Proved from W8.** For a phase set $E$, define
+
+```math
+\mu_0(E)=\sum_{t\in E}\pi_0(t),
+```
+
+and put $E_h(L)=\{t:L_t<h\}$. Then
+
+```math
+\boxed{
+Q_{2,\pi_0}(L)
+=
+\sum_{h\ge1}2^{-h}\mu_0(E_h(L)).
+}
+```
+
+For every $H\ge1$ and $0\le\eta\le1$,
+
+```math
+\mu_0(E_H(L))\le\eta
+\Longrightarrow
+\boxed{
+\frac{m(L)}{m_A}
+\le
+\eta+(1-\eta)2^{-H}.
+}
+```
+
+Conversely, if $Q_{2,\pi_0}(L)\ge\kappa>2^{-H}$, then
+
+```math
+\boxed{
+\mu_0(E_H(L))
+\ge
+\frac{\kappa-2^{-H}}{1-2^{-H}}.
+}
+```
+
+If $\Theta_J$ is the sum of the $J$ largest masses $\pi_0(t)$, then the
+cardinality condition $N_H(L)\le J$ gives the sharper finite-row ceiling
+
+```math
+\boxed{
+\frac{m(L)}{m_A}
+\le
+\Theta_J+(1-\Theta_J)2^{-H},
+\qquad
+\Theta_J\le\min(1,Jc_{u,z}).
+}
+```
+
+**Proof.** For every integer $\ell\ge0$,
+$2^{-\ell}=\sum_{h>\ell}2^{-h}$. Multiply by $\pi_0(t)$, sum over phases,
+and exchange the nonnegative sums. If $L_t<H$ its contribution to
+$Q_{2,\pi_0}$ is at most $1$; otherwise it is at most $2^{-H}$. This gives
+the forward implication. Solving the same inequality for
+$\mu_0(E_H)$ gives the converse. Among sets of at most $J$ phases,
+$\mu_0$ is maximized by the $J$ largest atoms, proving the last statement.
+$\square$
+
+### W10 — Plateau compression and the block-to-dyadic bridge
+
+**Status: Proved.** Define the staircase
+
+```math
+G_t=\left\lfloor\frac{tz}{u}\right\rfloor-L_t
+=\sum_{r=0}^{t-1}g_r.
+```
+
+Let $k=|\{t:g_t>0\}|$, equivalently the cyclic one-run count. Since
+$g_{u-1}=1+L_{u-1}>0$, the phases $0,\ldots,u-1$ split into exactly $k$
+constant plateaus of $G$. Let plateau $j$ begin at $r_j$, have length
+$\ell_j$, and write $G_{r_j}=c_j$. Then
+
+```math
+\boxed{
+Q_{2,\pi_0}(L)
+=
+3\sum_{j=1}^k
+\pi_0(r_j)2^{-L_{r_j}}
+\left(1-\left(\frac23\right)^{\ell_j}\right).
+}
+```
+
+In particular,
+
+```math
+\boxed{
+Q_{2,\pi_0}(L)<3k\max_t\pi_0(t),
+\qquad
+Q_2(L)<4k.
+}
+```
+
+Thus W5's bit-block coordinate and W1/W8's bridge-mass coordinate are not
+independent: every $k$-block word automatically lies in the deterministic
+$Q_2<4k$ class.
+
+**Proof.** On a plateau, $G_{r_j+q}=c_j$, so
+
+```math
+\sum_{q=0}^{\ell_j-1}
+2^{r_j+q+c_j}3^{u-1-r_j-q}
+=
+3\omega_{r_j}2^{-L_{r_j}}
+\left(1-\left(\frac23\right)^{\ell_j}\right).
+```
+
+Divide the sum over all plateaus by $M_{u,z}$ and apply W8. This gives the
+exact formula and the weighted bound.
+
+For the unweighted bound, on one plateau
+$L_t=\lfloor tz/u\rfloor-c_j$. The AB strip has $z/u>1/2$, so every integer
+value of $\lfloor tz/u\rfloor$ occurs at most twice. The plateau therefore
+contributes strictly less than
+
+```math
+2\sum_{h\ge0}2^{-h}=4
+```
+
+to $Q_2$. Sum over the $k$ plateaus. $\square$
+
 ## Source map
 
 - Active ledger:

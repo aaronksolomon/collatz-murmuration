@@ -313,6 +313,145 @@ Diophantine certificate.  The result establishes that even the absolute
 fixed-row minimum is not discharged uniformly by the present finite basin on
 the reviewed row catalog.
 
+## E4 — Two-Knight-interval Mahler screen and the floor-only boundary
+
+**Status: reviewed finite numerical census plus reproducible samples.**
+
+**Finite domain and method.** For the legal coprime R51 class
+
+```math
+L_t=\mathbf1_J(r_t),
+\qquad
+J=[c_1,d_1)\sqcup[c_2,B),
+```
+
+the exact structural compression is
+
+```math
+Q_J(X)=X^B-X^{B-c_1}+X^{B-d_1}-X^{B-c_2}+1.
+```
+
+The screen exhausts all `4,845` endpoint triples through $B=20$ and samples
+`1,000` distinct uniformly selected triples without replacement at each of
+$B=64,128,256$, using seed `20260717`. It evaluates log Mahler measure by a
+shifted `4,096`-point unit-circle quadrature, refines the leading candidates
+at `8,192` and `16,384` points, and uses independent numerical root products
+through degree `128` where conditioned well enough for the declared witness
+checks. All computations use IEEE-754 binary64; no interval-arithmetic
+certificate is claimed.
+
+The two diagnostic cap-edge targets are
+
+```math
+M(Q_J)<1.577671605
+```
+
+for making R54's coarse bound sub-$2^n$, and
+
+```math
+M(Q_J)<1.494985962
+```
+
+for fitting the proved R44 $0.951n$ envelope asymptotically. Both fail already
+for
+
+```math
+Q_J(X)=X^6-X^5+X^4-X^2+1,
+\qquad
+M(Q_J)=1.65377127020514\ldots .
+```
+
+The failure is not confined to finitely many degrees. The endpoint tuple
+$(B,c_1,d_1,c_2)=(16,6,10,11)$ gives
+
+```math
+Q(X)=X^{16}-X^{10}+X^6-X^5+1,
+\qquad
+M(Q)=1.90179579265795\ldots .
+```
+
+For every integer $s\ge1$, $Q(X^s)$ is again a two-interval R51 polynomial,
+with endpoints $(6s,10s,11s)$ and the same Mahler measure. Numerically, the
+uniform target therefore fails along an arbitrarily large legal polynomial
+family, not merely on the finite census front.
+
+The sampled large-degree panels reinforce that this is broad rather than a
+rare small-degree anomaly:
+
+| $B$ | samples | $M\ge1.494985962$ | $M\ge1.577671605$ |
+|---:|---:|---:|---:|
+| 64 | 1,000 | 997 | 985 |
+| 128 | 1,000 | 999 | 998 |
+| 256 | 1,000 | 1,000 | 1,000 |
+
+**Artifacts and reproduction.**
+
+- reviewed compact table:
+  [`../../../../data/ia_two_interval_mahler_screen_20260717.csv`](../../../../data/ia_two_interval_mahler_screen_20260717.csv);
+- full result summary:
+  `working_data/word_floor_exclusion/two_interval_mahler_20260717_summary.md`;
+- streamed candidates, refinements, metadata, and logs:
+  `working_data/word_floor_exclusion/two_interval_mahler_calibration_v2_20260717_*`;
+- launch script:
+  `working_data/run_two_interval_mahler_calibration_v2_20260717.zsh`;
+- probe and focused tests:
+  `tools/probe_two_interval_mahler.py` and
+  `tests/test_probe_two_interval_mahler.py`.
+
+### Program-level interpretation
+
+Together, E0--E3, W7, and this screen support a durable narrowing:
+**AB-normalized floor loss is not the terminal obstruction in integer
+admissibility.** The random and supplied bulk exhibit a $C/n$ relative-floor
+scale, but W7 proves that even the exact fixed-row minimum cannot gain the
+extra critical-row factor needed for uniform finite-basin entry. The present
+screen further shows that the first uniform Mahler-size continuation beyond
+one Knight interval also fails.
+
+Repository-wide ER1 supplies the complementary residue statement. Under its
+random-residue null model, zero has the same approximate occupancy probability
+as any other residue,
+
+```math
+1-\exp\!\left(-\frac{\binom{n}{u}}D\right).
+```
+
+Thus the tested $\rho\bmod D$ distributions reveal no special modular
+fingerprint separating zero from other residues and no scale-dependent row
+discriminator. This does **not** say divisibility is probabilistically easy:
+when $\binom{n}{u}/D$ is small, the same formula predicts zero occupancy with
+high probability. It says that generic equidistribution does not prove the
+required exact nonattainment or identify the arithmetic mechanism behind it.
+It also gives no tractable conditional population: conditioning on
+$D\mid\rho$ is precisely the zero-fiber problem. Divisibility becomes an
+effective proof coordinate only after another mechanism compresses the fiber,
+for example a sparse resultant, geometric cofactor, integer-cylinder
+restriction, or deterministic return structure.
+
+This return formulation also explains why structurally remote words cannot be
+discarded merely because they look unlike AB. Every finite parity word is
+realized by an integer cylinder modulo $2^n$, hence by infinitely many finite
+integer trajectories. What is special about a cycle is exact return within
+that cylinder. A far-from-AB exclusion therefore needs a quantitative
+return-loss theorem, not a local word-realizability argument.
+
+The surviving cycle-facing question is exact integer return. Near-AB words may
+retain high Archimedean return potential and therefore require a structured
+modular, divisibility, resultant, or cylinder incompatibility that goes beyond
+the null residue law. Words far from AB may instead be excluded by a proved
+return-loss mechanism. This is a research classification, not a proved
+exhaustive dichotomy: primitivity, positivity, root competition, and other
+structural conditions may participate, but none currently restores floor-only
+exclusion in the terminal critical rows.
+
+### Interpretation boundary
+
+The screen does not show that a displayed polynomial is cycle-admissible, that
+its row-specific resultant is divisible by $D$, or that every arithmetic
+obstruction for two Knight intervals fails. It closes the coarse **uniform
+Mahler-measure** continuation of R54. A row-specific complementary/reversal
+resultant or a different modular mechanism remains possible.
+
 ## Source map
 
 - Theory results:
