@@ -147,6 +147,33 @@ with another cylinder/contact condition; comparing an unspecified positive
 "Knight margin" with the Green correction is not faithful to the published
 proof.
 
+R38 further normalizes this residual. For $qu-kn=1$, put
+$\gamma=2^q3^{-k}\pmod D$. Then $\gamma^u=2$ and $\gamma^n=3$ modulo $D$.
+The reverse-aligned defect discrepancy is
+
+```math
+\delta_q=\delta+1-n,
+\qquad
+\delta=pz\bmod u,
+```
+
+and legal singleton phases correspond exactly to $1\le\delta<z$. The
+three-monomial condition is therefore equivalent to the one-variable
+necessary congruence
+
+```math
+\gamma^{\delta+1}-\gamma+1\equiv0\pmod D.
+```
+
+This is the current Knight-facing algebraic target.
+
+The first boundary family is now closed. For $\delta=1$, the polynomial is
+$\Phi_6(\gamma)=0$. It forces every prime divisor of $D$ to divide
+$\gcd(2^6-1,3^6-1)=7$, hence $D=7^a$. The denominator equation modulo $3$
+forces $n$ even, while the two roots of $\Phi_6$ modulo $7$ and the identities
+$\gamma^u=2$, $\gamma^n=3$ force $n\equiv1$ or $5\pmod6$. R40 records the
+resulting complete infinite exclusion.
+
 Important distinction for this project:
 
 ```text

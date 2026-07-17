@@ -21,7 +21,8 @@ Knight high-cycle bridge.
   admissibility pushes words away from the maximal-alternation boundary.
 - `knight-high-cycle-bridge.md` — detailed mapping from Knight's 2026
   high-cycle notation into the repository's $\rho/(2^n-3^u)$ coordinates,
-  including the exact proof cancellation and R37 singleton residual.
+  including the exact proof cancellation, R37 singleton residual, R38
+  one-variable normalization, and R40 first boundary-family exclusion.
 
 ## Status
 
@@ -30,4 +31,4 @@ useful residual is the local-minimum affine system in
 `hercher-local-minimum-affine-program.md` and the Knight bridge calibration in
 `knight-high-cycle-bridge.md`. The former sampled near-frontier experiments
 remain historical calibration; current singleton work uses the exact R37
-reverse-root residual.
+reverse-root residual, R38 Knight polynomial, and R40 boundary closure.
