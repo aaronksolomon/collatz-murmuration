@@ -29,6 +29,7 @@ from collatz.cycles import (
     cyclic_rotations,
     uniform_ab_parity_vector,
 )
+from tools.generate_ia_explainer_figure6 import main as generate_figure6
 
 OUT = Path(__file__).parent.parent / "docs" / "integer_admissibility_explainer"
 OUT.mkdir(exist_ok=True)
@@ -1784,7 +1785,7 @@ def main() -> None:
     fig_poisson_residual_extended()
     fig_divisibility_epoch()
     fig2_ab_floor_and_symbolic_bound()
-    fig3_supply_gap()
+    generate_figure6()
     fig4_two_orbits()
     fig5_ej_cj_separation()
     fig7_triangular_address()
