@@ -104,12 +104,21 @@ Every probe in this repo must be built to stream output — silently running pro
 
 Keep prompts naive and open-ended by default. Do not preload a subagent with the current favored proof route, expected answer, or suspected obstruction unless the task explicitly requires critique of that specific route.
 
+- Theory agents must not run computations, numerical searches, or data
+  generation unless the user explicitly asks them to do so. They may propose
+  a precise computation and its intended falsification target; Codex must
+  implement and rerun accepted probes reproducibly inside the repository.
+
 **`tnh-gen` (proof review)**
 
 - Use explicit path: `../tnh-scholar/.venv/bin/tnh-gen`
 - Prompt dir: `--prompt-dir working_data/tnh_gen_prompts`; active proof prompt: `--prompt collatz_algebra_review`
 - Every input packet must be self-contained; do not assume the agent can see repo files, prior chat, or local shorthand.
-- Every Collatz proof/review prompt must include the canonical problem-space primer (`working_data/tnh_gen_notes/tnh_gen_problem_space_primer_20260622.md`) unless explicitly updating it. The primer must cover: accelerated recurrence, rows, AB word/minimax frame, $m_A$, $h_A$, $G_A^-$, low-entry/zero-tail language, shadow coordinates $q_t,c_t,A_0$, lift-zero identity, hard-band/credit-width picture, AB Green/floor-loss mechanism, singleton residue/phase-separation crux, known false routes, L1/L5/D-route labels.
+- A self-contained Collatz proof/review packet need not include the canonical
+  problem-space primer. Use
+  `working_data/tnh_gen_notes/tnh_gen_problem_space_primer_20260622.md` only
+  when its broader context is needed; do not append it mechanically to an
+  already self-contained focused packet.
 - Defaults: `--reasoning medium`; `--max-tokens 128000` for GPT-5.5; use `--reasoning high/max` only for important proof rounds.
 - For long calls: `--output-file working_data/*.md` + separate `.stdout.log`/`.stderr.log`; put the full command in a reusable `working_data/run_tnh_gen_TOPIC_DATE.zsh` script; launch detached with `screen`.
 
@@ -140,9 +149,17 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   entry when the computation round is complete.
 - Record each substantial theory-agent push as its own sequential work-ledger
   entry when it has historical or practical value.  Preserve the mathematical
-  content compactly, label proved/conditional/conjectural claims, and keep
-  research recommendations out of results files.  Do not put interpretive
-  questions into a factual compute entry.
+  content compactly, label proved/conditional/conjectural claims, and preserve
+  its proposed research directions in the active work ledger.  The active work
+  ledger is the single complete handoff interface to the theory agent; it must
+  not require the agent to reconstruct unrecorded strategy from chat or from a
+  directions file.  Keep research recommendations out of results files.  Do
+  not put interpretive questions into a factual compute entry.
+- Do not update a canonical directions file merely because a theory-agent push
+  proposes a promising route.  Record the route and its proof debts in the
+  active work ledger first.  Promote it into current directions only after it
+  has been explicitly reviewed and accepted as established program direction
+  by the user or by a later requested synthesis.
 - After a theory return, check notation, hypotheses, dependencies, and overlap
   with existing results before promotion.  Put established mathematics and
   strong bounded computational results in the relevant results file; proof
@@ -179,9 +196,20 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 - **Results files** distill work ledgers into compact, polished, standalone
   statements with enough problem-space/layer/domain context to be read alone.
   Include clear derivations or proof steps and label every claim by status.
-  Central open conjectures and empirical results may be included when clearly
-  labeled; retain falsified or discarded results when they materially clarify
-  the surviving problem or prevent reuse of a failed route.
+  Central open conjectures may be included when clearly labeled; retain
+  falsified or discarded results when they materially clarify the surviving
+  problem or prevent reuse of a failed route.
+- **Empirical-results files** are named
+  `<workspace-folder-name>-emp-results.md` and contain only empirical findings
+  important enough to shape the research program over the long term.  Each
+  promoted finding must state its exact finite or sampled domain, method,
+  arithmetic model, raw artifact paths, reproducibility command or tool, and
+  boundary beyond which nothing is claimed.  Routine probes, exploratory
+  panels, and per-run observations remain in `working_data/` summaries and the
+  active work ledger.  Do not create one empirical-results entry per run, and
+  do not promote an observation merely because it influenced the next probe.
+  Exact finite certificates that prove a displayed finite theorem remain in
+  the ordinary results file with `Computer-assisted proved` status.
 - **Proof files** formalize established results with numbered proof steps and
   explicit markers for imported theorems/lemmas/results and unresolved debts.
 - **Proof-sequence files** may serve as intermediate skeletons that assemble

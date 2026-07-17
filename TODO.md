@@ -51,9 +51,12 @@ to those hypotheses or routes.
 - [x] Added 2026-07-14 — Relocate constrained-$\rho$ families under
   `docs/research/integer-admissibility/` and repair navigation.
 
-### Parallel word-floor distribution program
+### Parallel word-floor exclusion program
 
-- [x] Added 2026-07-16 — Create the IA word-floor distribution thread,
+- [x] Added 2026-07-16 — Seed the append-only exclusion work ledger with the
+  evidence boundary, basin interface, easiest-to-hardest class register,
+  per-class proof record, and first proof order.
+- [x] Added 2026-07-16 — Create the IA word-floor exclusion thread,
   separating uniform fixed-row words, integer-supplied cohorts, and the
   adversarial high-floor tail.
 - [x] Added 2026-07-16 — Review and promote the six-row supplied-window
@@ -68,17 +71,30 @@ to those hypotheses or routes.
   exact $\rho/D$ anchors, sampled Poisson/collision final-row panels, and the
   row-$(10000,6309)$ high-epoch gcd convergence trace used by the explainer;
   make the figure generator read only those pinned canonical tables.
-- [ ] Added 2026-07-16 — Complete and review the detached uniform fixed-row
+- [x] Added 2026-07-16 — Complete and review the detached uniform fixed-row
   log-floor panel at $n=10^4,10^5,10^6$; promote its compact summary and add
   its result to the empirical index while retaining raw word-level records in
   `working_data/average_word_floor/`.
-- [ ] Added 2026-07-16 — Formally derive from R35–R36 the dyadic bridge-mass
+- [x] Added 2026-07-16 — Implement and exhaustively cross-check a fixed-width
+  integer-word $\rho$ engine with balanced exact, modular, and log-coordinate
+  paths plus a cyclic log-floor recurrence suitable for million-bit rows.
+- [ ] Added 2026-07-16 — Complete and review the 120,000-word replicated
+  overnight exclusion panel across five rows near $10^6$ and five near
+  $10^7$; compare seed replication, row-phase variation, simultaneous
+  quantile bands, and the distribution of $nr$ before promoting a summary.
+- [x] Added 2026-07-16 — Formally derive from R35–R36 the dyadic bridge-mass
   ceiling
   $m(L)/m_A < 4\Lambda_{n,u}Q_2(L)/S_u(\Lambda_{n,u})$, audit root
   conventions, and promote it only after proof review.
 - [ ] Added 2026-07-16 — Determine whether $Q_2(L)$ is tight under uniform
   fixed-row supply and under one controlled integer-supply sampler, and whether
   it explains the observed $C/n$ bulk floor scale.
+- [x] Added 2026-07-16 — Extract the uniform-word median zones at rows 149,
+  317, and 1024; record complete structural features, selected bit/bridge
+  profiles, exact Green diagnostics, and the low-height layer decomposition.
+- [ ] Added 2026-07-16 — Compare matched low, median, upper-bulk, and tail
+  quantile bands on held-out uniform rows; estimate the joint $N_h$ profile and
+  identify a probabilistic condition that makes $Q_2(L)$ tight.
 - [ ] Added 2026-07-16 — Build a controlled supplied-versus-uniform panel with
   identical rows, fixed return-quality and scale gates, declared sample
   budgets, word-level streaming records, and DKW or tail-appropriate
@@ -87,6 +103,22 @@ to those hypotheses or routes.
   $Q_2(L)$ or low-level counts $N_h(L)$, then tabulate exactly which
   continued-fraction and semiconvergent rows those ceilings discharge below a
   symbolic basin $X$.
+- [x] Added 2026-07-16 — Promote the clumped one-block endpoint to the first
+  exclusion-class statement and tabulate its exact basin predicate on the
+  positive-$D$ row catalog; then derive the two-block boundary-minimum formula
+  without assuming rooted monotonicity survives cyclic root competition.
+- [x] Added 2026-07-16 — Extract a complete two-block basin ceiling from the
+  exact boundary formula, proving a uniform $C/n$ relative-floor bound by the
+  two boundary multipliers and their product $\Lambda_{n,u}$.
+- [x] Added 2026-07-16 — Generalize the two-block geometric-mean proof to a
+  cyclic partial-product ceiling for every fixed number $k$ of one-runs, with
+  explicit dependence on $k$ and $\Lambda_{n,u}$.
+- [ ] Added 2026-07-16 — Determine how far W5 discharges growing block counts
+  after the exact basin product is imposed, and develop discrepancy or
+  bridge-height control for the remaining linear-block regime $k=\Theta(u)$.
+- [ ] Added 2026-07-16 — Before the next GPT-5.6 theory push, update
+  `tnh-gen`'s model registry and reasoning-effort shaping for Sol/Terra/Luna,
+  add focused compatibility tests, and complete a low-cost Sol smoke run.
 - [ ] Added 2026-07-16 — Prove a high-floor localization theorem sending the
   complement of the easy bulk into bounded RLL/H2/H4 shells or controlled
   laminar-token families, with singleton and interval tails handed to the
@@ -165,12 +197,26 @@ to those hypotheses or routes.
 - [x] Added 2026-07-16 — Audit Knight's original proof and prove R37, the exact
   one-defect reverse-root residual; record that Knight supplies a sparse
   three-monomial congruence rather than a positive stability margin.
+- [x] Added 2026-07-16 — Prove and index R38: the Bézout monomial generator,
+  exact reversal law $\delta_q=\delta+1-n$, legal-remainder bijection, and
+  normalized Knight polynomial
+  $\gamma^{\delta+1}-\gamma+1\equiv0\pmod D$.
+- [x] Added 2026-07-16 — Prove and index R39's complementary short-side
+  polynomial and opposite-edge radical filter.
+- [x] Added 2026-07-16 — Prove and index R40, the complete infinite exclusion
+  of the coprime $\delta=1$ singleton family; record it as the first complete
+  remainder family closed by the Knight-polynomial mechanism, distinct from
+  R17's earlier $p=1$ exclusion.
 - [ ] Added 2026-07-16 — Prove or refute that every R34 maximizing phase lies
   in the intrinsic cylinder
   $0<N-\log_2(3/2)L<n-u\log_2 3$ or an explicit seam/contact exception set.
-- [ ] Added 2026-07-16 — Determine whether R37's residual is excluded by size,
-  valuation, a continued-fraction recurrence, or its joint intersection with
-  the quarter/no-lift conditions; do not run an unstructured residue census.
+- [ ] Added 2026-07-16 — Extend R40 to $\delta=z-1$ and fixed boundary
+  distances $2,3,\ldots$ using R39, prime-factor classification, or exact
+  companion recurrences; do not run an unstructured residue census.
+- [ ] Added 2026-07-16 — Derive the quotient-Knight singleton residual modulo
+  $2^{n/d}-3^{u/d}$ for $d=\gcd(n,u)>1$, including the localized defect block.
+- [ ] Added 2026-07-16 — Test whether the adaptive Layer 2 cylinder restricts
+  $\min(\delta,z-\delta)$ to a bounded or recursive return family.
 - [ ] Added 2026-07-15 — Classify R34's maximizing singleton phases only to
   the extent needed to identify a small arithmetic-facing contact/cut set.
 - [ ] Added 2026-07-16 — For one interval and two laminar tokens, use R35's
