@@ -352,6 +352,12 @@ def fig3_supply_gap() -> None:
     random_ns = np.array([int(row["n"]) for row in random_rows])
     random_medians = np.array([float(row["floor_q50"]) for row in random_rows])
     random_q90s = np.array([float(row["floor_q90"]) for row in random_rows])
+    large_path = DATA / "ia_uniform_large_row_log_floor_20260716.csv"
+    with large_path.open(newline="") as handle:
+        large_rows = list(csv.DictReader(handle))
+    large_ns = np.array([int(row["row_n"]) for row in large_rows])
+    large_scaled_medians = np.array([float(row["scaled_p50"]) for row in large_rows])
+    large_scaled_q90s = np.array([float(row["scaled_p90"]) for row in large_rows])
 
     fig, axes = plt.subplots(1, 2, figsize=(13, 5.5))
 
@@ -416,11 +422,29 @@ def fig3_supply_gap() -> None:
         marker="s",
         label="uniform $n r_{0.90}$",
     )
+    ax.plot(
+        large_ns,
+        large_scaled_medians,
+        color=BLUE,
+        linestyle=":",
+        marker="D",
+        label="large-row uniform median",
+    )
+    ax.plot(
+        large_ns,
+        large_scaled_q90s,
+        color=PURPLE,
+        linestyle=":",
+        marker="P",
+        label="large-row uniform 90th percentile",
+    )
+    ax.axhspan(24.87, 25.21, color=BLUE, alpha=0.10, label="common 99% median band")
+    ax.set_xscale("log")
     ax.set_xlabel("Row length $n$", fontsize=11)
     ax.set_ylabel("row-scaled floor ratio", fontsize=11)
     ax.set_title("$C/n$ diagnostic for cohort quantiles", fontsize=11)
     ax.legend(fontsize=9, loc="upper left")
-    ax.set_ylim(0, max(random_ns * random_q90s) * 1.18)
+    ax.set_ylim(0, max(max(random_ns * random_q90s), max(large_scaled_q90s)) * 1.18)
 
     fig.suptitle(
         "Figure 6: Raw bulk floor signal by population",
