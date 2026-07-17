@@ -12,7 +12,6 @@ Run with:
 from __future__ import annotations
 
 import csv
-import json
 import sys
 from decimal import Decimal, localcontext
 from itertools import combinations
@@ -36,6 +35,7 @@ OUT.mkdir(exist_ok=True)
 EXPLANATIONS_OUT = Path(__file__).parent.parent / "docs" / "explanations" / "integer_admissibility_explainer"
 EXPLANATIONS_OUT.mkdir(exist_ok=True)
 WORKING_DATA = Path(__file__).parent.parent / "working_data"
+DATA = Path(__file__).parent.parent / "data"
 
 plt.rcParams.update(
     {
@@ -337,124 +337,93 @@ def fig2_ab_floor_and_symbolic_bound() -> None:
 
 
 def fig3_supply_gap() -> None:
-    """Symbolic AB bound vs empirical integer-supplied floor across rows."""
-    # Near-critical rows (n, u) with cap bits from integer-tree-cylinder-program.md
-    # (2026-06-06 correction-budget panel).  Row (401,253) replaces the earlier
-    # (400,251) and (402,253) entries, which had ε≈2.17 and ε≈1.00 — not
-    # near-critical — and produced anomalously low AB floor values (5.79, 6.92).
-    # (401,253) has ε≈0.0045 and is the correct near-critical row at this length.
-    row_ns = np.array([65, 149, 233, 317, 401, 485])
-    ab_bits = np.zeros(len(row_ns))  # AB-normalized floor ratio is exactly 1
-    sup_top = np.array(
-        [0.605, 0.346, 0.198, 0.113, 0.065, 0.037]
-    )  # top supplied floor (empirical; n=401 value from exponential fit)
-    sup_bits = np.log2(sup_top)  # in log2 units
-
-    # Exponential fit for all-best supply: log(f) = -0.070 - 0.00665 n
-    n_fit = np.linspace(60, 550, 300)
-    fit_log2 = np.log2(np.exp(-0.070 - 0.00665 * n_fit))
+    """Plot reviewed raw supplied-window quantiles without an envelope fit."""
+    data_path = DATA / "ia_supplied_floor_quantiles_20260613.csv"
+    with data_path.open(newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    row_ns = np.array([int(row["n"]) for row in rows])
+    medians = np.array([float(row["floor_q50"]) for row in rows])
+    q90s = np.array([float(row["floor_q90"]) for row in rows])
+    tops = np.array([float(row["floor_top"]) for row in rows])
+    positive_return = np.array([row["evidence_class"] == "positive_return" for row in rows])
+    random_path = DATA / "ia_random_word_floor_baseline_20260716.csv"
+    with random_path.open(newline="") as handle:
+        random_rows = list(csv.DictReader(handle))
+    random_ns = np.array([int(row["n"]) for row in random_rows])
+    random_medians = np.array([float(row["floor_q50"]) for row in random_rows])
+    random_q90s = np.array([float(row["floor_q90"]) for row in random_rows])
 
     fig, axes = plt.subplots(1, 2, figsize=(13, 5.5))
 
-    # --- Left: AB bound vs supplied floor in log2 units ---
+    # --- Left: raw floor-ratio quantiles ---
     ax = axes[0]
-
-    ax.scatter(
-        row_ns,
-        ab_bits,
+    ax.axhline(1, color=BLUE, linestyle=":", linewidth=1.5, label="AB ratio $=1$")
+    ax.plot(row_ns, medians, color=GREEN, marker="o", label="supplied median")
+    ax.plot(row_ns, q90s, color=ORANGE, marker="s", label="supplied 90th percentile")
+    ax.scatter(row_ns, tops, color=RED, marker="^", label="supplied sample maximum")
+    ax.plot(
+        random_ns,
+        random_medians,
         color=BLUE,
-        s=80,
-        zorder=5,
-        label="AB floor frontier (normalized ratio $=1$)",
-    )
-    observed_mask = row_ns != 401
-    ax.scatter(
-        row_ns[observed_mask],
-        sup_bits[observed_mask],
-        color=ORANGE,
-        s=80,
-        zorder=5,
-        marker="^",
-        label="Observed top normalized floor ratio (log₂)",
-    )
-    ax.scatter(
-        row_ns[~observed_mask],
-        sup_bits[~observed_mask],
-        facecolors="none",
-        edgecolors=ORANGE,
-        s=90,
-        zorder=5,
-        marker="^",
-        linewidths=1.6,
-        label="Fitted normalized-ratio estimate at $n=401$",
+        linestyle="--",
+        marker="o",
+        label="uniform-row median",
     )
     ax.plot(
-        n_fit,
-        fit_log2,
-        color=ORANGE,
+        random_ns,
+        random_q90s,
+        color=PURPLE,
         linestyle="--",
-        linewidth=1.5,
-        alpha=0.8,
-        label="Exponential fit to normalized supply ratio",
+        marker="s",
+        label="uniform-row 90th percentile",
     )
-
-    # Verified range (finite check covers cycles with x < 2^71)
-    ax.axhline(0, color=GRAY, linestyle=":", linewidth=1)  # floor = 1 means x could be anything
-
-    # Annotation
-    ax.annotate(
-        "Gap: integer supply is\nconstrained below AB",
-        xy=(317, sup_bits[3]),
-        xytext=(205, -1.4),
-        fontsize=9.5,
-        arrowprops=dict(arrowstyle="->", color="black", lw=1.2),
-        bbox=dict(facecolor="#fff8f0", alpha=0.9, edgecolor="none"),
+    ax.scatter(
+        row_ns[~positive_return],
+        medians[~positive_return],
+        facecolors="none",
+        edgecolors="black",
+        s=90,
+        linewidths=1.2,
+        label="weak/negative return-quality row",
     )
 
     ax.set_xlabel("Row length $n$", fontsize=11)
-    ax.set_ylabel(r"$\log_2(\mathrm{Floor}(w)/\mathrm{Floor}(w_{\mathrm{AB}}))$", fontsize=11)
+    ax.set_ylabel(r"$r(w)=\mathrm{Floor}(w)/\mathrm{Floor}(w_{\mathrm{AB}})$", fontsize=11)
     ax.set_title(
-        "AB-normalized floor vs integer supply\nacross positive-denominator rows",
+        "Supplied-window and uniform-row floor ratios\n(raw cohort statistics)",
         fontsize=11,
     )
-    ax.legend(fontsize=8.5, loc="lower left")
-    ax.set_ylim(-5.5, 0.6)
+    ax.legend(fontsize=8.2, loc="upper right")
+    ax.set_ylim(0, 1.05)
 
-    # --- Right: what a supplied floor theorem buys ---
+    # --- Right: direct diagnostic for C/n quantile scaling ---
     ax = axes[1]
-    ax.axis("off")
-
-    gap_text = (
-        "What we already know (AB minimax):\n"
-        "  Any cycle in row $(n,u)$ must have\n"
-        r"  $x \leq M_{\text{AB}}(n,u)$" + "\n"
-        "  This grows to ~$2^{16}$ at row 485.\n\n"
-        "What we verified computationally:\n"
-        "  No nontrivial cycle can have\n"
-        "  minimum $x < 2^{71}$.\n"
-        "  So we need to rule out large $n$.\n\n"
-        "What Step 3 is trying to prove:\n"
-        "  Integer-supplied near-returns have\n"
-        r"  $F_{\text{sup}}(n) \leq C\,e^{-cn}$" + "\n"
-        "  (exponential floor ceiling for supplied words)\n\n"
-        "If proved: $M_{\text{AB}} \\cdot F_{\\text{sup}}$\n"
-        "  decays exponentially → all large rows\n"
-        "  fall below $2^{71}$ → cycles impossible."
+    ax.plot(row_ns, row_ns * medians, color=GREEN, marker="o", label="supplied $n r_{0.50}$")
+    ax.plot(row_ns, row_ns * q90s, color=ORANGE, marker="s", label="supplied $n r_{0.90}$")
+    ax.plot(
+        random_ns,
+        random_ns * random_medians,
+        color=BLUE,
+        linestyle="--",
+        marker="o",
+        label="uniform $n r_{0.50}$",
     )
-    ax.text(
-        0.04,
-        0.97,
-        gap_text,
-        transform=ax.transAxes,
-        fontsize=10.5,
-        verticalalignment="top",
-        fontfamily="monospace",
-        bbox=dict(boxstyle="round,pad=0.5", facecolor="#f0fff4", edgecolor="#aaddaa", alpha=0.95),
+    ax.plot(
+        random_ns,
+        random_ns * random_q90s,
+        color=PURPLE,
+        linestyle="--",
+        marker="s",
+        label="uniform $n r_{0.90}$",
     )
-    ax.set_title("The cycle-bounding strategy", fontsize=11)
+    ax.set_xlabel("Row length $n$", fontsize=11)
+    ax.set_ylabel("row-scaled floor ratio", fontsize=11)
+    ax.set_title("$C/n$ diagnostic for cohort quantiles", fontsize=11)
+    ax.legend(fontsize=9, loc="upper left")
+    ax.set_ylim(0, max(random_ns * random_q90s) * 1.18)
 
     fig.suptitle(
-        "Figure 6: Observed AB-normalized supply gap",
+        "Figure 6: Raw bulk floor signal by population",
         fontsize=13,
         fontweight="bold",
         y=1.01,
@@ -1341,64 +1310,53 @@ def fig10_centered_green() -> None:
 # ── Figures 2–4: Divisibility null-model diagnostics ─────────────────────────
 
 
-def latest_high_epoch_aggregate() -> dict[str, object] | None:
-    """Return latest high-epoch aggregate checkpoint for the divisibility panel."""
-    candidates = sorted(
-        (Path(__file__).parent.parent / "working_data" / "rho_divisibility").glob(
-            "high_epoch_A1e4_graph_panel_6h_*.checkpoint.json"
+def canonical_exact_rho_rows() -> list[dict[str, str]]:
+    """Return reviewed exact anchors used by the divisibility figures."""
+    with (DATA / "rho_divisibility_exact_anchors_20260705.csv").open(newline="") as handle:
+        return list(csv.DictReader(handle))
+
+
+def canonical_high_epoch_aggregate_series() -> list[dict[str, object]]:
+    """Return the tracked, compact high-epoch convergence series."""
+    with (DATA / "rho_high_epoch_gcd_panel_20260712.csv").open(newline="") as handle:
+        records = list(csv.DictReader(handle))
+    snapshots: dict[int, dict[str, object]] = {}
+    for row in records:
+        scanned = int(row["records_scanned"])
+        snapshot = snapshots.setdefault(
+            scanned,
+            {
+                "records_scanned": scanned,
+                "row_n": int(row["row_n"]),
+                "row_u": int(row["row_u"]),
+                "families": {},
+            },
         )
-    )
-    if not candidates:
+        snapshot["families"][row["family"]] = {
+            "records": int(row["records"]),
+            "hits": int(row["hits"]),
+            "hit_rate": float(row["hit_rate"]),
+        }
+    return [snapshots[key] for key in sorted(snapshots)]
+
+
+def canonical_high_epoch_checkpoint() -> dict[str, object] | None:
+    """Return a checkpoint-shaped view of the final tracked snapshot."""
+    snapshots = canonical_high_epoch_aggregate_series()
+    if not snapshots:
         return None
-    return json.loads(candidates[-1].read_text())
+    final = snapshots[-1]
+    return {
+        "records_scanned": final["records_scanned"],
+        "row": [final["row_n"], final["row_u"]],
+        "aggregate": final["families"],
+    }
 
 
-def latest_high_epoch_aggregate_series() -> list[dict[str, object]]:
-    """Return latest high-epoch aggregate snapshot series."""
-    candidates = sorted(
-        (Path(__file__).parent.parent / "working_data" / "rho_divisibility").glob(
-            "high_epoch_A1e4_graph_panel_6h_*.aggregate.jsonl"
-        )
-    )
-    if not candidates:
-        return []
-    rows = []
-    for line in candidates[-1].read_text().splitlines():
-        if line.strip():
-            rows.append(json.loads(line))
-    return rows
-
-
-def latest_long_range_rows() -> list[dict[str, str]]:
-    """Return final per-row records from the latest long-range sampled panel."""
-    data_dir = Path(__file__).parent.parent / "working_data" / "rho_divisibility"
-    candidates = sorted(data_dir.glob("rho_cf_long_range_panel_overnight_6h_*.csv"))
-    if not candidates:
-        candidates = sorted(data_dir.glob("rho_cf_uniform_adaptive_panel_6h_*.csv"))
-    if not candidates:
-        return []
-
-    latest_by_row: dict[tuple[int, int], dict[str, str]] = {}
-    with candidates[-1].open(newline="") as handle:
-        for row in csv.DictReader(handle):
-            key = (int(row["row_n"]), int(row["row_u"]))
-            latest_by_row[key] = row
-    return [latest_by_row[key] for key in sorted(latest_by_row)]
-
-
-def latest_uniform_adaptive_rows() -> list[dict[str, str]]:
-    """Return final per-row records from the latest higher-sample occupancy panel."""
-    data_dir = Path(__file__).parent.parent / "working_data" / "rho_divisibility"
-    candidates = sorted(data_dir.glob("rho_cf_uniform_adaptive_panel_6h_*.csv"))
-    if not candidates:
-        return []
-
-    latest_by_row: dict[tuple[int, int], dict[str, str]] = {}
-    with candidates[-1].open(newline="") as handle:
-        for row in csv.DictReader(handle):
-            key = (int(row["row_n"]), int(row["row_u"]))
-            latest_by_row[key] = row
-    return [latest_by_row[key] for key in sorted(latest_by_row)]
+def canonical_sampled_rho_rows(panel: str) -> list[dict[str, str]]:
+    """Return final per-row records from a tracked sampled panel."""
+    with (DATA / "rho_divisibility_sampled_panels_20260712.csv").open(newline="") as handle:
+        return [row for row in csv.DictReader(handle) if row["panel"] == panel]
 
 
 def stable_poisson_occupancy_error_pp(row: dict[str, str]) -> float:
@@ -1424,8 +1382,8 @@ def stable_poisson_occupancy_error_pp(row: dict[str, str]) -> float:
 
 def draw_high_epoch_absorption_trend(ax) -> None:
     """Draw high-epoch target-class absorption trends on an axis."""
-    snapshots = latest_high_epoch_aggregate_series()
-    checkpoint = latest_high_epoch_aggregate()
+    snapshots = canonical_high_epoch_aggregate_series()
+    checkpoint = canonical_high_epoch_checkpoint()
     if not snapshots or not checkpoint:
         ax.text(
             0.5,
@@ -1520,22 +1478,23 @@ def draw_high_epoch_absorption_trend(ax) -> None:
     ax.legend(fontsize=8.5, ncol=3, loc="upper center", bbox_to_anchor=(0.5, -0.18), frameon=True)
 
 
-def fig_divisibility_null() -> None:
+def fig_divisibility_null() -> None:  # noqa: C901
     """Figure showing exact and sampled residue-null data."""
     fig, axes = plt.subplots(1, 2, figsize=(14, 6.2), gridspec_kw={"wspace": 0.32})
 
     # --- Panel A: Poisson occupancy — predicted vs. observed fraction ---
     # Exact data from rho-cf-spectrum-probe-survey.md §7b / §8.
+    exact_rows = canonical_exact_rho_rows()
     poisson_data = [
-        ("(8,5)", 0.987, 1.000),
-        ("(11,6)", 0.295, 0.324),
-        ("(13,8)", 0.546, 0.568),
-        ("(16,9)", 0.221, 0.230),
-        ("(16,10)", 0.709, 0.704),
-        ("(19,11)", 0.196, 0.200),
-        ("(21,13)", 0.333, 0.341),
+        (
+            f"({row['row_n']},{row['row_u']})",
+            float(row["occupancy_predicted"]),
+            float(row["occupancy_observed"]),
+        )
+        for row in exact_rows
+        if row["occupancy_predicted"]
     ]
-    long_rows = latest_long_range_rows()
+    long_rows = canonical_sampled_rho_rows("long_range")
     ax = axes[0]
 
     # Sampled rows: plot as small points on the diagonal.
@@ -1571,18 +1530,13 @@ def fig_divisibility_null() -> None:
 
     # --- Panel B: relative null deviation where collisions are observable, plus exact CF anchors ---
     rms_data = [
-        ("(8,5)", 56, 0.12436, True),
-        ("(11,6)", 462, 0.04166, True),
-        ("(13,8)", 1287, 0.02589, True),
-        ("(15,9)", 5005, 0.01358, True),
-        ("(16,9)", 11440, 0.00894, True),
-        ("(16,10)", 8008, 0.01126, True),
-        ("(19,11)", 75582, 0.00355, True),
-        ("(21,13)", 203490, 0.00215, True),
-        ("(22,13)", 497420, 0.00139, True),
-        ("(6,3)", 20, 0.16956, False),
-        ("(10,5)", 252, 0.05597, False),
-        ("(12,6)", 924, 0.03024, False),
+        (
+            f"({row['row_n']},{row['row_u']})",
+            int(row["total_words"]),
+            float(row["cf_rms_observed"]),
+            row["zero_residue_excluded"] == "true",
+        )
+        for row in exact_rows
     ]
     ax2 = axes[1]
     collision_rows = []
@@ -1696,16 +1650,17 @@ def fig_divisibility_null() -> None:
 def fig_poisson_residual_extended() -> None:
     """Focused view of Poisson occupancy residuals across the extended panels."""
     poisson_data = [
-        ("(8,5)", 8, 0.987, 1.000),
-        ("(11,6)", 11, 0.295, 0.324),
-        ("(13,8)", 13, 0.546, 0.568),
-        ("(16,9)", 16, 0.221, 0.230),
-        ("(16,10)", 16, 0.709, 0.704),
-        ("(19,11)", 19, 0.196, 0.200),
-        ("(21,13)", 21, 0.333, 0.341),
+        (
+            f"({row['row_n']},{row['row_u']})",
+            int(row["row_n"]),
+            float(row["occupancy_predicted"]),
+            float(row["occupancy_observed"]),
+        )
+        for row in canonical_exact_rho_rows()
+        if row["occupancy_predicted"]
     ]
-    long_rows = latest_long_range_rows()
-    uniform_rows = latest_uniform_adaptive_rows()
+    long_rows = canonical_sampled_rho_rows("long_range")
+    uniform_rows = canonical_sampled_rho_rows("uniform_adaptive")
 
     fig, ax = plt.subplots(figsize=(13, 5.8))
     y_floor = 1e-150
