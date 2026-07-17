@@ -35,6 +35,23 @@ class SingletonMinimum:
 
 
 @dataclass(frozen=True)
+class SingletonDipoleResponse:
+    """Exact cyclic numerator response to one legal singleton bridge."""
+
+    phase: int
+    mechanical_gaps: tuple[int, ...]
+    singleton_gaps: tuple[int, ...]
+    mechanical_profile: tuple[int, ...]
+    singleton_profile: tuple[int, ...]
+    transported_amplitudes: tuple[int | None, ...]
+    contrasts: tuple[int | None, ...]
+    mechanical_trough: int
+    singleton_minimum: int
+    rooted_loss: int
+    rotation_loss: int
+
+
+@dataclass(frozen=True)
 class OrderedGrammarStep:
     """One unit move in the ordered Christoffel standard-pair grammar."""
 
@@ -646,3 +663,132 @@ def minimum_eligible_singleton(odd_steps: int, zero_steps: int) -> SingletonMini
     two_exponent, three_exponent, phase = profile.minimum_internal
     weight = 2**two_exponent * 3 ** (odd_steps - 1 - three_exponent)
     return SingletonMinimum(phase=phase, weight=weight, loss=weight // 2)
+
+
+def gap_numerator_profile(gaps: tuple[int, ...]) -> tuple[int, ...]:
+    """Return the exact translation-numerator profile of a cyclic gap word."""
+    if not gaps:
+        raise ValueError("gap word must be nonempty")
+    if any(gap < 0 for gap in gaps):
+        raise ValueError("gaps must be nonnegative")
+
+    odd_steps = len(gaps)
+    zero_steps = sum(gaps)
+    denominator = 2 ** (odd_steps + zero_steps) - 3**odd_steps
+    term = 3 ** (odd_steps - 1)
+    first = term
+    for phase in range(1, odd_steps):
+        term = (term // 3) * 2 ** (gaps[phase - 1] + 1)
+        first += term
+
+    profile = [first]
+    current = first
+    for phase in range(odd_steps - 1):
+        divisor = 2 ** (gaps[phase] + 1)
+        current, remainder = divmod(3 * current + denominator, divisor)
+        if remainder:
+            raise ArithmeticError("rooted numerator recurrence did not divide exactly")
+        profile.append(current)
+    return tuple(profile)
+
+
+def _mechanical_singleton_gaps(
+    odd_steps: int,
+    zero_steps: int,
+    phase: int,
+) -> tuple[tuple[int, ...], tuple[int, ...]]:
+    if odd_steps < 2:
+        raise ValueError("odd_steps must be at least two")
+    if not 0 < zero_steps <= odd_steps:
+        raise ValueError("zero_steps must satisfy 0 < zero_steps <= odd_steps")
+    if 2 ** (odd_steps + zero_steps) <= 3**odd_steps:
+        raise ValueError("singleton response requires a positive-denominator row")
+    if not 1 <= phase < odd_steps:
+        raise ValueError("singleton phase must satisfy 1 <= phase < odd_steps")
+
+    mechanical = tuple(
+        ((index + 1) * zero_steps) // odd_steps - (index * zero_steps) // odd_steps for index in range(odd_steps)
+    )
+    if mechanical[phase - 1] != 1:
+        raise ValueError("singleton phase is not legal for the mechanical bridge")
+    singleton = list(mechanical)
+    singleton[phase - 1] -= 1
+    singleton[phase] += 1
+    return mechanical, tuple(singleton)
+
+
+def _singleton_transport(
+    mechanical: tuple[int, ...],
+    phase: int,
+    mechanical_profile: tuple[int, ...],
+    singleton_profile: tuple[int, ...],
+    trough: int,
+) -> tuple[tuple[int | None, ...], tuple[int | None, ...]]:
+    odd_steps = len(mechanical)
+    amplitudes: list[int | None] = []
+    contrasts: list[int | None] = []
+    for root in range(odd_steps):
+        if root == phase:
+            amplitudes.append(None)
+            contrasts.append(None)
+            continue
+        distance = (phase - root) % odd_steps
+        prefix_zeros = sum(mechanical[(root + offset) % odd_steps] for offset in range(distance))
+        amplitude = 2 ** (distance + prefix_zeros - 1) * 3 ** (odd_steps - 1 - distance)
+        amplitudes.append(amplitude)
+        contrasts.append(amplitude - (mechanical_profile[root] - trough))
+        if singleton_profile[root] != mechanical_profile[root] - amplitude:
+            raise ArithmeticError("singleton transport identity failed")
+    return tuple(amplitudes), tuple(contrasts)
+
+
+def singleton_dipole_response(
+    odd_steps: int,
+    zero_steps: int,
+    phase: int,
+) -> SingletonDipoleResponse:
+    """Return the exact response profile for the legal bridge ``L=e_phase``.
+
+    The lower-mechanical gap increments are rooted at their trough.  The
+    singleton is legal exactly when ``1 <= phase < odd_steps`` and the
+    preceding increment is one.  This routine is intentionally expanded:
+    its purpose is exact cyclic response analysis, not compressed evaluation.
+    """
+    mechanical, singleton = _mechanical_singleton_gaps(odd_steps, zero_steps, phase)
+    mechanical_profile = gap_numerator_profile(mechanical)
+    singleton_profile = gap_numerator_profile(singleton)
+    trough = mechanical_profile[0]
+    if min(mechanical_profile) != trough:
+        raise ArithmeticError("mechanical root is not a trough")
+
+    amplitudes, contrasts = _singleton_transport(
+        mechanical,
+        phase,
+        mechanical_profile,
+        singleton_profile,
+        trough,
+    )
+
+    seam = 2 * mechanical_profile[phase] - 3 ** (odd_steps - 1)
+    if singleton_profile[phase] != seam:
+        raise ArithmeticError("singleton seam identity failed")
+    if singleton_profile[phase] <= mechanical_profile[phase]:
+        raise ArithmeticError("singleton seam must increase the numerator")
+
+    minimum = min(singleton_profile)
+    root_amplitude = amplitudes[0]
+    if root_amplitude is None:
+        raise ArithmeticError("phase zero cannot be a legal singleton")
+    return SingletonDipoleResponse(
+        phase=phase,
+        mechanical_gaps=mechanical,
+        singleton_gaps=singleton,
+        mechanical_profile=mechanical_profile,
+        singleton_profile=singleton_profile,
+        transported_amplitudes=amplitudes,
+        contrasts=contrasts,
+        mechanical_trough=trough,
+        singleton_minimum=minimum,
+        rooted_loss=root_amplitude,
+        rotation_loss=singleton_profile[0] - minimum,
+    )

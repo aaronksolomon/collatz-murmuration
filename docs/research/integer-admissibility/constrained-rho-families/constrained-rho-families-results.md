@@ -2000,6 +2000,461 @@ $\square$
 R33 is an exact residual filter. It does not assert that its divisibility is
 impossible along the standard-pair grammar.
 
+### R34 — Exact complete cyclic response of a legal singleton
+
+**Status: Proved.** Let
+
+```math
+a_j
+=left\lfloor\frac{(j+1)z}{u}\right\rfloor
+-\left\lfloor\frac{jz}{u}\right\rfloor
+```
+
+be the lower-mechanical gap word in its trough orientation, so
+$A_i=F_i(a)$ and $A_0=M_{u,z}$. Fix a legal singleton phase
+$1\le p<u$ with $a_{p-1}=1$, and put
+
+```math
+g=a-e_{p-1}+e_p,
+\qquad
+G_i=F_i(g),
+\qquad
+r_i=(p-i)\bmod u.
+```
+
+For $i\ne p$, define the transported singleton amplitude
+
+```math
+E_i^{(p)}
+=2^{r_i+P_i^a(r_i)-1}3^{u-1-r_i}.
+```
+
+Then the full cyclic profile is
+
+```math
+\boxed{G_i=A_i-E_i^{(p)}\qquad(i\ne p),}
+```
+
+while at the seam
+
+```math
+\boxed{G_p=2A_p-3^{u-1}>A_p.}
+```
+
+In particular, the seam cannot minimize the singleton profile. At the
+mechanical trough,
+
+```math
+E_0^{(p)}
+=\frac{\omega_p}{2},
+\qquad
+G_0=M_{u,z}-\frac{\omega_p}{2}.
+```
+
+Put
+
+```math
+h_i=A_i-M_{u,z},
+\qquad
+C_i^{(p)}=E_i^{(p)}-h_i
+\quad(i\ne p).
+```
+
+The exact total and root-competition losses are therefore
+
+```math
+\boxed{
+M_{u,z}-R(e_p)
+=\max_{i\ne p}C_i^{(p)},
+}
+```
+
+```math
+\boxed{
+\Delta_{\mathrm{rot}}(e_p)
+=\max_{i\ne p}C_i^{(p)}-\frac{\omega_p}{2}.
+}
+```
+
+For cyclic indices $i\notin\{p-1,p\}$, the amplitude and contrast propagate
+by
+
+```math
+\boxed{
+2^{a_i+1}E_{i+1}^{(p)}=3E_i^{(p)},
+}
+```
+
+```math
+\boxed{
+2^{a_i+1}C_{i+1}^{(p)}
+=3C_i^{(p)}+(2^{a_i+1}-3)M_{u,z}-D.
+}
+```
+
+Equivalently, away from the two source boundaries,
+
+```math
+C_{i+1}^{(p)}
+=
+\begin{cases}
+(3C_i^{(p)}-M_{u,z}-D)/2,&a_i=0,\\
+(3C_i^{(p)}+M_{u,z}-D)/4,&a_i=1.
+\end{cases}
+```
+
+**Proof.** For $i\ne p$, the cyclic prefix from root $i$ encounters the
+$-e_{p-1}$ boundary exactly $r_i$ gaps later and the compensating $+e_p$
+boundary one gap after that. Hence
+
+```math
+P_i^g(t)-P_i^a(t)
+=
+\begin{cases}
+-1,&t=r_i,\\
+0,&t\ne r_i.
+\end{cases}
+```
+
+Exactly one term in the gap-prefix formula is halved, proving
+$G_i=A_i-E_i^{(p)}$. At $i=p$, every noninitial prefix contains $+e_p$ but
+not the terminal $-e_{p-1}$, so every noninitial term doubles. This gives
+$G_p=2A_p-3^{u-1}$; it exceeds $A_p$ because $A_p>3^{u-1}$.
+
+At root zero, $r_0=p$ and
+$P_0^a(p)=\lfloor pz/u\rfloor$, so
+$E_0^{(p)}=\omega_p/2$. Since $G_0<M_{u,z}$ while
+$G_p>A_p\ge M_{u,z}$, the seam is not a minimizer. Thus
+
+```math
+R(e_p)
+=\min_{i\ne p}(A_i-E_i^{(p)})
+=M_{u,z}-\max_{i\ne p}(E_i^{(p)}-h_i),
+```
+
+which proves the two loss identities.
+
+Finally, if $i\notin\{p-1,p\}$, the mechanical and singleton profiles use
+the same local gap $a_i=g_i$. Subtracting their adjacent-root recurrences
+gives the amplitude transport. Subtracting the centered mechanical recurrence
+
+```math
+2^{a_i+1}h_{i+1}
+=3h_i+(3-2^{a_i+1})M_{u,z}+D
+```
+
+from it gives the contrast recurrence and its two displayed branches.
+$\square$
+
+R34 reduces the singleton Green problem to classifying the maximizing phases
+of $C_i^{(p)}$. It does not assert a clearance sign, equality classification,
+or integer-cycle exclusion.
+
+### R35 — Exact bridge gauge and Green superposition
+
+**Status: Proved.** Let $L=(L_0,\ldots,L_u)$ be any legal canonical bridge,
+with $L_u=L_0=0$, and let
+
+```math
+g_i=a_i+L_i-L_{i+1}.
+```
+
+Write
+
+```math
+\alpha_i=\frac{A_i}{D},
+\qquad
+x_i(L)=\frac{F_i(g)}D,
+\qquad
+y_i=2^{-L_i}x_i(L),
+\qquad
+Z_i=\alpha_i-y_i.
+```
+
+Then the diagonal gauge removes the bridge from the recurrence coefficients:
+
+```math
+\boxed{
+2^{a_i+1}y_{i+1}=3y_i+2^{-L_i}.
+}
+```
+
+Consequently, the response satisfies the fixed mechanical Green equation
+
+```math
+\boxed{
+2^{a_i+1}Z_{i+1}=3Z_i+(1-2^{-L_i}).
+}
+```
+
+Define the cyclic mechanical operator
+
+```math
+(\mathcal G_aY)_i=2^{a_i+1}Y_{i+1}-3Y_i.
+```
+
+Its monodromy is $3^u/2^n<1$, so it has a unique positive inverse. Since
+
+```math
+1-2^{-L_i}=\sum_{h=1}^{L_i}2^{-h},
+```
+
+the response has the exact level-set decomposition
+
+```math
+\boxed{
+Z
+=\sum_{h\ge1}2^{-h}
+\mathcal G_a^{-1}\mathbf1_{\{L\ge h\}}.
+}
+```
+
+Each level set is a disjoint union of the laminar bridge intervals. Thus
+interval Green responses superpose exactly; there is no algebraic interaction
+term. The remaining nonlinearities are the inverse gauge
+
+```math
+x_i(L)=2^{L_i}(\alpha_i-Z_i),
+```
+
+the cyclic minimum, and the arithmetic admissibility constraints.
+
+**Proof.** Substitute $g_i=a_i+L_i-L_{i+1}$ and
+$x_i=2^{L_i}y_i$ into
+
+```math
+2^{g_i+1}x_{i+1}=3x_i+1
+```
+
+and divide by $2^{L_i}$. Subtract the resulting recurrence from
+$2^{a_i+1}\alpha_{i+1}=3\alpha_i+1$ to obtain the Green equation. The product
+of its homogeneous one-step multipliers is $3^u/2^n<1$, which gives a unique
+cyclic solution and positivity for nonnegative forcing. The level-set formula
+then follows from the finite geometric decomposition of $1-2^{-L_i}$ and
+linearity. $\square$
+
+### R36 — Green-column partition and singleton relative-floor bounds
+
+**Status: Proved from R35.** For every phase $p$, let $Z^{(p)}$ be the formal
+half-strength point-source column
+
+```math
+Z^{(p)}=\frac12\mathcal G_a^{-1}e_p.
+```
+
+The phase need not define a legal bridge for this algebraic partition. Then
+
+```math
+\boxed{
+\alpha_i=2\sum_{p=0}^{u-1}Z_i^{(p)}.
+}
+```
+
+Hence
+
+```math
+\pi_i(p)=\frac{2Z_i^{(p)}}{\alpha_i}
+```
+
+is a strictly positive probability distribution on source phases. If
+$L=e_p$ is legal, then
+
+```math
+\frac{x_i(e_p)}{\alpha_i}
+=1-\frac{\pi_i(p)}2
+\quad(i\ne p),
+```
+
+while
+
+```math
+\frac{x_p(e_p)}{\alpha_p}=2-\pi_p(p)>1.
+```
+
+In particular,
+
+```math
+\boxed{
+m(e_p)>\frac{m_A}{2}.
+}
+```
+
+There is also a row-uniform balanced-weight sharpening. Put
+
+```math
+\Lambda_{n,u}=\frac{2^n}{3^u},
+\qquad
+S_u(\Lambda)=\sum_{t=0}^{u-1}\Lambda^{t/u}.
+```
+
+Then
+
+```math
+\boxed{
+\pi_i(p)<\frac{4\Lambda_{n,u}}{S_u(\Lambda_{n,u})},
+}
+```
+
+and every legal singleton satisfies
+
+```math
+\boxed{
+m(e_p)
+>m_A\left(1-\frac{2\Lambda_{n,u}}{S_u(\Lambda_{n,u})}\right).
+}
+```
+
+Since the canonical root has $x_0(e_p)<m_A$, this gives
+
+```math
+0<\frac{m_A-m(e_p)}{m_A}
+<\frac{2\Lambda_{n,u}}{S_u(\Lambda_{n,u})}.
+```
+
+Along a near-critical family with $u\to\infty$ and
+$\Lambda_{n,u}\to1^+$, the relative singleton floor loss is therefore
+$O(1/u)$.
+
+**Proof.** The mechanical forcing is
+$\mathbf1=\sum_pe_p$. Apply $\mathcal G_a^{-1}$ and compare with
+$\mathcal G_a\alpha=\mathbf1$ to obtain the partition. Positivity of the
+inverse makes every column positive, so $0<\pi_i(p)<1$ when $u>1$. R35's
+inverse gauge gives the two normalized singleton formulas and hence the
+half-floor bound.
+
+For the sharpening, let
+
+```math
+w_{i,t}=2^{t+P_i^a(t)}3^{u-1-t}.
+```
+
+Under $t=(p-i)\bmod u$, direct Green transport gives
+
+```math
+\pi_i(p)=\frac{w_{i,t}}{A_i}.
+```
+
+Every rotation of a mechanical word is balanced, so
+
+```math
+-1<P_i^a(t)-\frac{tz}{u}<1.
+```
+
+Therefore
+
+```math
+\frac12,3^{u-1}\Lambda_{n,u}^{t/u}
+<w_{i,t}
+<2\,3^{u-1}\Lambda_{n,u}^{t/u}.
+```
+
+Summing the lower bound in the denominator and using
+$\Lambda^{t/u}<\Lambda$ in the numerator proves the bound on $\pi_i(p)$.
+The floor and relative-loss statements follow from the normalized singleton
+formulas and $\alpha_i\ge m_A$. Finally,
+$S_u(\Lambda_{n,u})\sim u$ along the stated near-critical family. $\square$
+
+R36 proves that the exact singleton Green response cannot force entry into a
+fixed finite basin along any family with $m_A\to\infty$. It does not exclude
+singleton cycles and does not rule out every possible Archimedean structural
+argument. Within the present two-front program, it makes arithmetic
+nonattainment or a cylinder incompatibility an essential part of closure.
+
+### R37 — Knight one-defect reverse-root residual
+
+**Status: Proved from Knight's exact high-cycle cancellation and R34.** Assume
+$0<z\le u$ and $\gcd(n,u)=1$. Let $h$ be the upper-Christoffel high-cycle parity word, rooted
+with one-positions
+
+```math
+d_t=\left\lfloor\frac{tn}{u}\right\rfloor,
+\qquad 0\le t<u,
+```
+
+and put $D=2^n-3^u>0$. Knight's reverse-root rotation is
+
+```math
+q\equiv u^{-1}\pmod n,
+\qquad 1\le q<n,
+```
+
+so $h^{(q)}=h^R$. For a legal singleton phase $p$, let $s_p$ be the parity
+word obtained by the adjacent interchange at positions $d_p-1,d_p$:
+
+```math
+01\longmapsto10.
+```
+
+At the displayed root, define
+
+```math
+E_0
+=2^{d_p-1}3^{u-1-p}
+=\frac{\omega_p}{2}.
+```
+
+At the reverse-aligned root put
+
+```math
+j_p=(d_p-q)\bmod n,
+\qquad
+r_p=\sum_{t=0}^{j_p-1}h_t^{(q)},
+```
+
+and define
+
+```math
+E_q=2^{j_p-1}3^{u-1-r_p}.
+```
+
+Then $j_p>0$ and the exact one-defect Knight combination is
+
+```math
+\boxed{
+3\rho(s_p)-\rho(s_p^{(q)})+D
+=2^{n-1}-3E_0+E_q.
+}
+```
+
+Consequently, integer admissibility of the singleton implies the sparse
+necessary congruence
+
+```math
+\boxed{
+D\mid 2^{n-1}-3E_0+E_q.
+}
+```
+
+**Proof.** Knight proves the exact identity
+
+```math
+3\rho(h)-\rho(h^R)+D=2^{n-1}
+```
+
+from the Christoffel factorization $h=1c0$, $h^R=0c1$. Moving the $p$th one
+from position $d_p$ to $d_p-1$ changes its numerator term by
+
+```math
+\rho(s_p)-\rho(h)=-E_0.
+```
+
+After rotating both words by $q$, the moved one lies at position $j_p$. It
+cannot lie at position zero: $h^{(q)}=h^R$ begins with zero, whereas every
+$d_p$ is a one-position. Its rank among the rotated one-positions is $r_p$, so
+
+```math
+\rho(s_p^{(q)})-\rho(h^R)=-E_q.
+```
+
+Substitution into Knight's identity proves the displayed equality. If $s_p$
+is integer admissible, $D$ divides the numerator at every rotation, including
+roots zero and $q$, and therefore divides the right-hand residual. $\square$
+
+R37 is the exact perturbative extension of Knight's proof to a singleton. It
+is not a positive-margin estimate and does not itself exclude the singleton.
+It converts Knight's pure power-of-two contradiction into a three-monomial
+modular obstruction.
+
 For an optimized lower root $q$, define
 
 ```math

@@ -733,6 +733,99 @@ L_0=L_u=0.
   $c=-2$ for odd $n_U$ and $c=-1$ for even $n_U$. The divisibility is an
   exact filter, not yet an exclusion theorem.
 
+- **Exact complete cyclic singleton response (R34).** — *Proved.* For a legal
+  singleton $g=a-e_{p-1}+e_p$, define, for $i\ne p$,
+
+  ```math
+  E_i^{(p)}
+  =2^{r_i+P_i^a(r_i)-1}3^{u-1-r_i},
+  \qquad
+  C_i^{(p)}=E_i^{(p)}-(A_i-M_{u,z}),
+  ```
+
+  where $r_i=(p-i)\bmod u$. Then
+
+  ```math
+  G_i=A_i-E_i^{(p)}\ (i\ne p),
+  \qquad
+  G_p=2A_p-3^{u-1}>A_p,
+  ```
+
+  and
+
+  ```math
+  M_{u,z}-R(e_p)=\max_{i\ne p}C_i^{(p)},
+  \qquad
+  \Delta_{\mathrm{rot}}(e_p)
+  =\max_{i\ne p}C_i^{(p)}-\frac{\omega_p}{2}.
+  ```
+
+  Away from the adjacent dipole boundaries, $E_i^{(p)}$ obeys homogeneous
+  multiplicative transport and $C_i^{(p)}$ obeys the exact two-branch affine
+  recurrence stated in R34. The theorem determines the full profile but does
+  not yet classify its maximizing phase or prove exclusion.
+
+- **Exact bridge gauge and Green superposition (R35).** — *Proved.* For every
+  legal canonical bridge, the diagonal gauge
+
+  ```math
+  y_i=2^{-L_i}x_i(L)
+  ```
+
+  converts the bridge recurrence into
+
+  ```math
+  2^{a_i+1}y_{i+1}=3y_i+2^{-L_i}.
+  ```
+
+  Thus $Z_i=\alpha_i-y_i$ is the positive mechanical Green response to
+  $1-2^{-L_i}$, and it decomposes exactly as the weighted sum of the Green
+  responses of the laminar level-set intervals. Green sources have no
+  algebraic interaction term; nonlinearity remains in the inverse gauge,
+  cyclic minimum, and arithmetic constraints.
+
+- **Green partition and singleton relative-floor bounds (R36).** — *Proved
+  from R35.* The formal half-strength point-source columns satisfy
+
+  ```math
+  \alpha_i=2\sum_pZ_i^{(p)}.
+  ```
+
+  Their normalized masses form a positive probability distribution. Every
+  legal singleton therefore has
+
+  ```math
+  m(e_p)>\frac{m_A}{2},
+  \qquad
+  m(e_p)>
+  m_A\left(1-\frac{2\Lambda_{n,u}}{S_u(\Lambda_{n,u})}\right).
+  ```
+
+  Consequently its relative floor loss is $O(1/u)$ along near-critical
+  families. This blocks finite-basin collapse by singleton Green response
+  alone, but is not an integer-cycle exclusion.
+
+- **Knight one-defect reverse-root residual (R37).** — *Proved from Knight's
+  exact cancellation and R34.* In a coprime row, let $q=u^{-1}\pmod n$ be the
+  rotation carrying the upper-Christoffel high word to its reverse. For a
+  legal singleton, let $E_0$ and $E_q$ be its adjacent-swap monomial
+  corrections at the original and reverse-aligned roots. Then
+
+  ```math
+  3\rho(s_p)-\rho(s_p^{(q)})+D
+  =2^{n-1}-3E_0+E_q.
+  ```
+
+  Integer admissibility therefore requires
+
+  ```math
+  D\mid2^{n-1}-3E_0+E_q.
+  ```
+
+  Knight's exact power-of-two contradiction thus becomes a sparse
+  three-monomial congruence, not a stable analytic margin. R37 is a necessary
+  filter, not yet an exclusion.
+
 ---
 
 ## 3. Integer Cylinders And Shadow Identities

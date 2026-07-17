@@ -1,5 +1,6 @@
 """Tests for exact AB/Green affine-cocycle helpers."""
 
+import math
 from fractions import Fraction
 
 import pytest
@@ -7,12 +8,17 @@ import pytest
 from collatz.ab_green import (
     ab_cocycle_profile,
     active_well_loss,
+    bridge_green_response,
     cocycle_defect,
     cyclic_cocycle_profile,
+    cyclic_green_response,
     h2_moves_from_ab,
+    knight_singleton_residual,
+    mechanical_green_column,
     normalized_affine_for_word,
     recurrence_rho_vector,
 )
+from collatz.christoffel import gap_numerator_profile, singleton_dipole_response
 from collatz.cycles import (
     cycle_coordinate_vector,
     cycle_denominator,
@@ -80,3 +86,104 @@ def test_h2_moves_from_ab_enumerates_one_zero_swaps() -> None:
     assert len(moves) == sum(ab_word) * (len(ab_word) - sum(ab_word))
     assert all(sum(move.word) == sum(ab_word) for move in moves)
     assert all(len(move.word) == len(ab_word) for move in moves)
+
+
+def test_bridge_gauge_conjugation_matches_exact_gap_profiles() -> None:
+    response = bridge_green_response((0, 0, 1, 0, 0), zero_steps=3)
+
+    assert response.bridge_gaps == (0, 0, 2, 1)
+    assert response.bridge_coordinates == tuple(
+        Fraction(value, 2**7 - 3**4) for value in gap_numerator_profile(response.bridge_gaps)
+    )
+    assert response.response == tuple(
+        mechanical - gauged
+        for mechanical, gauged in zip(
+            response.mechanical_coordinates,
+            response.gauged_coordinates,
+            strict=True,
+        )
+    )
+
+
+def test_green_response_superposes_exact_bridge_level_sources() -> None:
+    bridge = (0, 1, 2, 1, 0)
+    response = bridge_green_response(bridge, zero_steps=4)
+    level_forcing = []
+    for level in range(1, max(bridge) + 1):
+        level_forcing.append(tuple(Fraction(1, 2**level) if height >= level else Fraction(0) for height in bridge[:-1]))
+    superposed = tuple(
+        sum(values, Fraction(0))
+        for values in zip(
+            *(cyclic_green_response(response.mechanical_gaps, forcing) for forcing in level_forcing),
+            strict=True,
+        )
+    )
+
+    assert superposed == response.response
+
+
+def test_singleton_green_columns_match_r34_and_partition_mechanical_profile() -> None:
+    checked = 0
+    for odd_steps in range(2, 12):
+        for zero_steps in range(1, odd_steps + 1):
+            denominator = 2 ** (odd_steps + zero_steps) - 3**odd_steps
+            if denominator <= 0:
+                continue
+            mechanical = tuple(
+                ((phase + 1) * zero_steps) // odd_steps - (phase * zero_steps) // odd_steps
+                for phase in range(odd_steps)
+            )
+            mechanical_profile = gap_numerator_profile(mechanical)
+            columns = tuple(mechanical_green_column(odd_steps, zero_steps, phase) for phase in range(odd_steps))
+            for root in range(odd_steps):
+                assert 2 * sum((column[root] for column in columns), Fraction(0)) == Fraction(
+                    mechanical_profile[root], denominator
+                )
+
+            for phase in range(1, odd_steps):
+                if mechanical[phase - 1] != 1:
+                    continue
+                singleton = singleton_dipole_response(odd_steps, zero_steps, phase)
+                column = columns[phase]
+                for root in range(odd_steps):
+                    if root == phase:
+                        assert singleton.singleton_profile[root] == (
+                            2 * mechanical_profile[root] - 3 ** (odd_steps - 1)
+                        )
+                    else:
+                        assert singleton.singleton_profile[root] == (
+                            mechanical_profile[root] - denominator * column[root]
+                        )
+
+                singleton_floor = Fraction(singleton.singleton_minimum, denominator)
+                mechanical_floor = Fraction(singleton.mechanical_trough, denominator)
+                expansion = 2 ** (odd_steps + zero_steps) / 3**odd_steps
+                geometric_sum = sum(math.exp(math.log(expansion) * index / odd_steps) for index in range(odd_steps))
+                assert singleton_floor > mechanical_floor / 2
+                assert float(singleton_floor / mechanical_floor) > 1 - 2 * expansion / geometric_sum
+                checked += 1
+    assert checked > 100
+
+
+def test_knight_singleton_residual_matches_both_actual_cycle_roots() -> None:
+    checked = 0
+    for odd_steps in range(2, 15):
+        for zero_steps in range(1, odd_steps + 1):
+            length = odd_steps + zero_steps
+            denominator = 2**length - 3**odd_steps
+            if denominator <= 0 or math.gcd(length, odd_steps) != 1:
+                continue
+            increments = tuple(
+                ((phase + 1) * zero_steps) // odd_steps - (phase * zero_steps) // odd_steps
+                for phase in range(odd_steps)
+            )
+            for phase in range(1, odd_steps):
+                if increments[phase - 1] != 1:
+                    continue
+                result = knight_singleton_residual(odd_steps, zero_steps, phase)
+                assert result.row == (length, odd_steps)
+                assert 0 < result.reverse_rotation < length
+                assert result.root_correction < 0
+                assert result.reverse_correction < 0
+                checked += 1
+    assert checked > 100

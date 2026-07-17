@@ -3,6 +3,7 @@ import pytest
 from collatz.christoffel import (
     AffineWordSummary,
     concatenate_summaries,
+    gap_numerator_profile,
     lower_mechanical_parity_summary,
     mechanical_ab_numerator,
     mechanical_ab_numerator_mod,
@@ -10,6 +11,7 @@ from collatz.christoffel import (
     minimum_eligible_singleton,
     ordered_christoffel_grammar_trace,
     repeat_summary,
+    singleton_dipole_response,
 )
 from collatz.cycles import cyclic_numerator
 
@@ -18,6 +20,14 @@ def expanded_lower_mechanical_word(odd_steps: int, zero_steps: int) -> tuple[int
     length = odd_steps + zero_steps
     one_positions = {(phase * length) // odd_steps for phase in range(odd_steps)}
     return tuple(int(position in one_positions) for position in range(length))
+
+
+def expanded_word_from_gaps(gaps: tuple[int, ...]) -> tuple[int, ...]:
+    return tuple(bit for gap in gaps for bit in (1, *(0 for _ in range(gap))))
+
+
+def independently_expanded_gap_profile(gaps: tuple[int, ...]) -> tuple[int, ...]:
+    return tuple(cyclic_numerator(expanded_word_from_gaps(gaps[root:] + gaps[:root])) for root in range(len(gaps)))
 
 
 def test_affine_summary_concatenation_and_repetition() -> None:
@@ -124,6 +134,67 @@ def test_compressed_singleton_minimum_matches_explicit_weights() -> None:
             assert observed.phase == expected_phase
             assert observed.weight == expected_weight
             assert observed.loss == expected_weight // 2
+
+
+def test_gap_numerator_profile_matches_independent_binary_expansion() -> None:
+    for gaps in ((0,), (0, 2), (1, 1), (0, 2, 1, 0), (1, 0, 1, 1, 0)):
+        assert gap_numerator_profile(gaps) == independently_expanded_gap_profile(gaps)
+
+
+def test_singleton_dipole_response_identities_exhaustively() -> None:
+    checked = 0
+    for odd_steps in range(2, 18):
+        for zero_steps in range(1, odd_steps + 1):
+            if 2 ** (odd_steps + zero_steps) <= 3**odd_steps:
+                continue
+            increments = tuple(
+                ((index + 1) * zero_steps) // odd_steps - (index * zero_steps) // odd_steps
+                for index in range(odd_steps)
+            )
+            denominator = 2 ** (odd_steps + zero_steps) - 3**odd_steps
+            for phase in range(1, odd_steps):
+                if increments[phase - 1] != 1:
+                    continue
+                response = singleton_dipole_response(odd_steps, zero_steps, phase)
+                checked += 1
+
+                assert response.mechanical_profile == independently_expanded_gap_profile(response.mechanical_gaps)
+                assert response.singleton_profile == independently_expanded_gap_profile(response.singleton_gaps)
+                assert response.rooted_loss == (
+                    2 ** (phase + (phase * zero_steps) // odd_steps - 1) * 3 ** (odd_steps - 1 - phase)
+                )
+
+                finite_contrasts = tuple(value for value in response.contrasts if value is not None)
+                assert response.mechanical_trough - response.singleton_minimum == max(finite_contrasts)
+                assert response.rotation_loss == max(finite_contrasts) - response.rooted_loss
+
+                for root in range(odd_steps):
+                    next_root = (root + 1) % odd_steps
+                    if root in {phase - 1, phase}:
+                        continue
+                    amplitude = response.transported_amplitudes[root]
+                    next_amplitude = response.transported_amplitudes[next_root]
+                    contrast = response.contrasts[root]
+                    next_contrast = response.contrasts[next_root]
+                    assert amplitude is not None and next_amplitude is not None
+                    assert contrast is not None and next_contrast is not None
+                    scale = 2 ** (response.mechanical_gaps[root] + 1)
+                    assert scale * next_amplitude == 3 * amplitude
+                    assert (
+                        scale * next_contrast == 3 * contrast + (scale - 3) * response.mechanical_trough - denominator
+                    )
+    assert checked > 500
+
+
+def test_singleton_dipole_response_rejects_invalid_domains() -> None:
+    with pytest.raises(ValueError, match="at least two"):
+        singleton_dipole_response(1, 1, 0)
+    with pytest.raises(ValueError, match="positive-denominator"):
+        singleton_dipole_response(3, 1, 1)
+    with pytest.raises(ValueError, match="phase must satisfy"):
+        singleton_dipole_response(3, 2, 0)
+    with pytest.raises(ValueError, match="not legal"):
+        singleton_dipole_response(5, 4, 1)
 
 
 def test_ordered_grammar_trace_matches_exact_cross_determinants() -> None:
