@@ -12,6 +12,18 @@ LOG2_THREE = log2(3)
 LOG_TWO = log(2)
 
 
+def cyclic_zero_gaps(parity_vector) -> tuple[int, ...]:
+    """Return zero counts after successive ones in cyclic order."""
+    bits = tuple(int(bit) for bit in parity_vector)
+    positions = [index for index, bit in enumerate(bits) if bit]
+    if not positions:
+        raise ValueError("parity_vector must contain at least one one bit")
+    length = len(bits)
+    return tuple(
+        (positions[(index + 1) % len(positions)] - position - 1) % length for index, position in enumerate(positions)
+    )
+
+
 @dataclass(frozen=True)
 class PairwiseNearReturn:
     """The closest pair of values found inside one integer trajectory window."""

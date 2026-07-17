@@ -50,9 +50,7 @@ def test_rooted_reciprocal_profile_sums_and_closes() -> None:
 
 def test_reciprocal_prefix_weights_match_rotation_scan() -> None:
     word = (1, 1, 1, 0, 0, 1, 1, 0)
-    scanned = tuple(
-        rooted_reciprocal_prefix_weight(rotation) for rotation in cyclic_rotations(word)
-    )
+    scanned = tuple(rooted_reciprocal_prefix_weight(rotation) for rotation in cyclic_rotations(word))
 
     assert all(
         isclose(weight, scan_weight, rel_tol=1e-12)
@@ -64,9 +62,7 @@ def test_weight_ratios_match_minimum_coordinate_ratios_on_same_row() -> None:
     first = (1, 1, 0, 1, 1, 0, 1, 0)
     second = (1, 1, 1, 0, 0, 1, 1, 0)
     coordinate_ratio = min(cycle_coordinate_vector(first)) / min(cycle_coordinate_vector(second))
-    weight_ratio = minimum_reciprocal_prefix_weight(first) / minimum_reciprocal_prefix_weight(
-        second
-    )
+    weight_ratio = minimum_reciprocal_prefix_weight(first) / minimum_reciprocal_prefix_weight(second)
 
     assert isclose(float(coordinate_ratio), weight_ratio, rel_tol=1e-12)
 

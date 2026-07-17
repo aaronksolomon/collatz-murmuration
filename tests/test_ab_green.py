@@ -167,6 +167,7 @@ def test_singleton_green_columns_match_r34_and_partition_mechanical_profile() ->
 
 def test_knight_singleton_residual_matches_both_actual_cycle_roots() -> None:
     checked = 0
+    delta_one_checked = 0
     for odd_steps in range(2, 15):
         for zero_steps in range(1, odd_steps + 1):
             length = odd_steps + zero_steps
@@ -191,5 +192,19 @@ def test_knight_singleton_residual_matches_both_actual_cycle_roots() -> None:
                 assert pow(result.monomial_generator, odd_steps, denominator) == 2 % denominator
                 assert pow(result.monomial_generator, length, denominator) == 3 % denominator
                 assert (result.residual % denominator == 0) == (result.normalized_residue == 0)
+                if result.root_discrepancy == 1:
+                    assert result.normalized_residue != 0
+                    delta_one_checked += 1
                 checked += 1
     assert checked > 100
+    assert delta_one_checked > 10
+
+
+def test_delta_one_cyclotomic_prime_classification() -> None:
+    common_prime_bound = math.gcd(2**6 - 1, 3**6 - 1)
+    roots_mod_seven = tuple(value for value in range(7) if (value * value - value + 1) % 7 == 0)
+
+    assert common_prime_bound == 7
+    assert roots_mod_seven == (3, 5)
+    assert pow(3, 2, 7) == 2 and pow(3, 1, 7) == 3
+    assert pow(5, 4, 7) == 2 and pow(5, 5, 7) == 3

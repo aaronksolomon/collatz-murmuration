@@ -5,6 +5,8 @@ its Hamming-2 neighborhood extensions.
 
 ## Contents
 
+- `ab-minimax-results.md` — canonical standalone AB minimax results and compact
+  complete derivations.
 - `ab-minimax-proof.md` — the current proof of the AB minimax theorem (rational
   cycle fixed-row floor maximizer).
 - `ab-minimax-development-notes.md` — exploratory route, proof attempts, and
