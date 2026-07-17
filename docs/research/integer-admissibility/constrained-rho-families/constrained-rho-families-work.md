@@ -1,7 +1,8 @@
 # Constrained Word–$\rho$ Families — Work Ledger
 
 Date started: 2026-07-14  
-Status: active append-only work ledger
+Status: closed after Entry 24; continued by
+[`constrained-rho-families-work-02.md`](./constrained-rho-families-work-02.md)
 
 This ledger records new derivations and computation for canonical AB-rooted
 gap words, exact floor loss, and constrained attainable $\rho$ families.

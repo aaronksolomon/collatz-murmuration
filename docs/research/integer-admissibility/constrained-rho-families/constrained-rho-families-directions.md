@@ -12,7 +12,7 @@ for the present arithmetic target.
 The governing results and notation are in
 [`constrained-rho-families-results.md`](./constrained-rho-families-results.md);
 new work belongs in
-[`constrained-rho-families-work-02.md`](./constrained-rho-families-work-02.md).
+[`constrained-rho-families-work-03.md`](./constrained-rho-families-work-03.md).
 
 ## 1. Primary Objective
 
@@ -146,24 +146,59 @@ optimality remains open; primitivity and singleton rerooting do not.
 ## 5. Priority D — Singleton Total Response And Rank Propagation
 
 The legal singleton bridge $L=e_p$ is now the first research gate for the AB
-program. Its rooted loss, primitivity, canonical rerooting, and admissibility
-congruence are exact. The missing object is its complete cyclic response:
+program. R34 gives its complete cyclic response. In R34 notation,
 
 ```math
-M_{u,z}-R(e_p)
-=\frac{\omega_p}{2}+\Delta_{\mathrm{rot}}(e_p).
+M_{u,z}-R(e_p)=\max_{i\ne p}C_i^{(p)},
+\qquad
+\Delta_{\mathrm{rot}}(e_p)
+=\max_{i\ne p}C_i^{(p)}-\frac{\omega_p}{2}.
 ```
 
-Derive every rotated numerator uniformly in $(n,u,p)$ and express the second
-term as a one-source Green response or equivalent adjacent-root formula. Then
-seek a repointed sign, empty-clearance, or rigid equality theorem modeled on
-Layer 2 without importing its parent-anchor coverage.
+R35 shows that the singleton is simultaneously an adjacent dipole in gap
+coordinates and one positive point source after the exact diagonal gauge.
+R36 then proves
 
-Only after the singleton identity is understood should the program derive the
-same response for one interval and two laminar tokens. The purpose is to test
-whether positivity propagates with a controlled interaction term or whether
-each rank introduces a genuinely new cancellation mechanism. This distinction
-is a decision criterion for AB as a global proof coordinate.
+```math
+m(e_p)>
+m_A\left(1-\frac{2\Lambda_{n,u}}{S_u(\Lambda_{n,u})}\right),
+```
+
+so its relative floor loss is $O(1/u)$ near criticality. Green structure alone
+therefore cannot collapse an unbounded AB floor into a fixed finite basin.
+Maximizer classification remains useful only insofar as it identifies a small
+set of actual coordinates or contacts for the arithmetic front.
+
+R35 also settles algebraic interaction for higher bridge rank: level-set
+interval responses superpose exactly. The unresolved rank effects lie in the
+inverse gauge, cyclic minimum, and arithmetic gate, not in Green-source
+interaction.
+
+The first adaptive selector to test is the singleton two-arc cylinder. For an
+arc of $L$ gap slots containing $N$ mechanical one-increments, put
+
+```math
+\sigma=\log_2\frac32,
+\qquad
+\varepsilon=n-u\log_2 3,
+\qquad
+d=N-\sigma L.
+```
+
+Its Green multiplier $B$ and the full multiplier $A$ satisfy the exact
+dictionary
+
+```math
+A<B<1
+\iff
+0<d<\varepsilon.
+```
+
+What remains open is coverage: prove or refute that every actual singleton
+minimizer belongs to this cylinder or to an explicit seam/contact exception
+set. Only after coverage should continued fractions or return words be used to
+compress the selected cuts. This imports Layer 2's moving-cylinder idea, not
+its parent-anchor data or closure claims.
 
 ## 6. Priority E — Parallel Integer-Supply Nonattainment
 
@@ -420,20 +455,18 @@ domain.
 
 ## 11. Immediate Order Of Work
 
-1. Derive the complete rotated numerator profile and
-   $\Delta_{\mathrm{rot}}(e_p)$ for every legal singleton bridge.
-2. Repoint the one-source response and seek a uniform sign, empty-clearance,
-   or equality-rigidity theorem.
-3. Extend the exact response to one interval and two laminar tokens, auditing
-   superposition and rank-specific cancellation.
-4. Apply R32 to route rows only after these response theorems state their
-   support hypotheses.
-5. Generalize contact clearance from interval boundary sources if a stable
-   response mechanism emerges.
-6. Pursue the quarter scalar tuple, R28–R33, carry, and cylinder machinery in
-   parallel on the same declared families, seeking a common scalar interface
-   with the response/clearance theorem. Use ABC and RLL only under proved
-   imports.
+1. Prove or refute coverage of R34's actual maximizing phases by the adaptive
+   cylinder $0<d<\varepsilon$ plus an explicit seam/contact set.
+2. If coverage holds, compress those cuts by mechanical return or
+   continued-fraction structure and map them to justified quarter contacts.
+3. Prove the early/late singleton quarter split with exact ceiling conventions
+   and reduce each branch to an arithmetic nonattainment statement.
+4. Combine R37's Knight residual with the quarter scalar tuple, R28–R33,
+   carry, and cylinder machinery on the same phase data. Use ABC and RLL only
+   under proved imports.
+5. For one interval and two laminar tokens, analyze the inverse gauge, cyclic
+   minimum, and arithmetic intersection using R35's exact superposition.
+6. Apply R32 only as a finite-front family router under its stated hypotheses.
 7. Keep the finite basin symbolic during theorem development; extract a
    numerical onset or certificate only after the uniform obstruction is
    explicit.

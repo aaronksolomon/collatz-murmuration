@@ -1,7 +1,8 @@
 # Constrained Word–$\rho$ Families — Work Ledger 02
 
 Date started: 2026-07-15  
-Status: active append-only continuation ledger
+Status: closed; continued by
+[`constrained-rho-families-work-03.md`](./constrained-rho-families-work-03.md)
 
 This ledger continues
 [`constrained-rho-families-work.md`](./constrained-rho-families-work.md) after
@@ -206,3 +207,26 @@ such an interface or its exact component identities.
 Accordingly, singleton total response remains the main diagnostic for whether
 AB supports a global theorem, while quarter/modular work remains a parallel
 integer-supply program rather than only terminal cleanup.
+
+## Entry 29: Close Ledger 02 And Hand Off The Dipole Program
+
+A new theory update supplied on 2026-07-15 turns the singleton response from a
+broad proposal into a concrete dipole calculation. It also identifies
+boundary-source count, rather than bridge support, as the likely complexity
+coordinate connecting singleton, one-interval, and rank-two families.
+
+This ledger is closed because the next phase has a materially different seed:
+
+- derive and classify the exact singleton dipole response;
+- build one coordinate dictionary joining the cyclic profile to quarter-cut
+  cylinder quantities;
+- split the singleton modular problem into early- and late-defect branches;
+- extend first to a separated dipole $L=\mathbf1_{[p,q)}$, whose support may
+  be macroscopic while its forcing still has only two boundaries;
+- treat R32 as a finite-front corollary rather than the asymptotic source of
+  bounded rank.
+
+Entries 25–28 remain the provenance for R32–R33, the quarter computation, the
+singleton–Green reset, and the two-front clarification. Active work continues
+in
+[`constrained-rho-families-work-03.md`](./constrained-rho-families-work-03.md).
