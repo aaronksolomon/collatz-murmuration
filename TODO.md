@@ -78,31 +78,10 @@ to those hypotheses or routes.
 - [x] Added 2026-07-16 — Implement and exhaustively cross-check a fixed-width
   integer-word $\rho$ engine with balanced exact, modular, and log-coordinate
   paths plus a cyclic log-floor recurrence suitable for million-bit rows.
-- [ ] Added 2026-07-16 — Complete and review the 120,000-word replicated
-  overnight exclusion panel across five rows near $10^6$ and five near
-  $10^7$; compare seed replication, row-phase variation, simultaneous
-  quantile bands, and the distribution of $nr$ before promoting a summary.
 - [x] Added 2026-07-16 — Formally derive from R35–R36 the dyadic bridge-mass
   ceiling
   $m(L)/m_A < 4\Lambda_{n,u}Q_2(L)/S_u(\Lambda_{n,u})$, audit root
   conventions, and promote it only after proof review.
-- [ ] Added 2026-07-16 — Determine whether $Q_2(L)$ is tight under uniform
-  fixed-row supply and under one controlled integer-supply sampler, and whether
-  it explains the observed $C/n$ bulk floor scale.
-- [x] Added 2026-07-16 — Extract the uniform-word median zones at rows 149,
-  317, and 1024; record complete structural features, selected bit/bridge
-  profiles, exact Green diagnostics, and the low-height layer decomposition.
-- [ ] Added 2026-07-16 — Compare matched low, median, upper-bulk, and tail
-  quantile bands on held-out uniform rows; estimate the joint $N_h$ profile and
-  identify a probabilistic condition that makes $Q_2(L)$ tight.
-- [ ] Added 2026-07-16 — Build a controlled supplied-versus-uniform panel with
-  identical rows, fixed return-quality and scale gates, declared sample
-  budgets, word-level streaming records, and DKW or tail-appropriate
-  uncertainty.
-- [ ] Added 2026-07-16 — Prove deterministic easy-class ceilings from bounded
-  $Q_2(L)$ or low-level counts $N_h(L)$, then tabulate exactly which
-  continued-fraction and semiconvergent rows those ceilings discharge below a
-  symbolic basin $X$.
 - [x] Added 2026-07-16 — Promote the clumped one-block endpoint to the first
   exclusion-class statement and tabulate its exact basin predicate on the
   positive-$D$ row catalog; then derive the two-block boundary-minimum formula
@@ -113,19 +92,13 @@ to those hypotheses or routes.
 - [x] Added 2026-07-16 — Generalize the two-block geometric-mean proof to a
   cyclic partial-product ceiling for every fixed number $k$ of one-runs, with
   explicit dependence on $k$ and $\Lambda_{n,u}$.
-- [ ] Added 2026-07-16 — Determine how far W5 discharges growing block counts
-  after the exact basin product is imposed, and develop discrepancy or
-  bridge-height control for the remaining linear-block regime $k=\Theta(u)$.
-- [ ] Added 2026-07-16 — Before the next GPT-5.6 theory push, update
-  `tnh-gen`'s model registry and reasoning-effort shaping for Sol/Terra/Luna,
-  add focused compatibility tests, and complete a low-cost Sol smoke run.
-- [ ] Added 2026-07-16 — Prove a high-floor localization theorem sending the
-  complement of the easy bulk into bounded RLL/H2/H4 shells or controlled
-  laminar-token families, with singleton and interval tails handed to the
-  constrained-$\rho$ arithmetic front.
-- [ ] Added 2026-07-16 — Treat $C/n$ as a row ceiling only through the checked
-  product $C m_A/n<X$; determine what stronger decay or Diophantine input is
-  required for any remaining asymptotic basin tail.
+- [x] Added 2026-07-17 — Promote the two-Knight-interval Mahler screen, combine
+  it with the bulk $C/n$ panels, W7's exact fixed-row minimum, and ER1's
+  random-residue null model, and close floor loss and raw residue statistics
+  as standalone terminal IA routes.
+- [x] Added 2026-07-17 — Mark the remaining large-sample, $Q_2$, tail,
+  growing-block, and localization tasks deferred rather than active; reopen
+  them only when a new arithmetic or return-loss interface can use them.
 
 ### Algebraic obstruction program
 

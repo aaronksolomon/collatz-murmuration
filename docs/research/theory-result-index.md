@@ -889,6 +889,57 @@ L_0=L_u=0.
   $B$ low bridge contacts. Source:
   [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
 
+- **Exact canonical-root Green measure and sharpened dyadic ceiling (W8).** —
+  *Proved from R36.* At the canonical trough,
+
+  ```math
+  \pi_0(t)=\frac{\omega_t}{M_{u,z}}.
+  ```
+
+  If $d=\gcd(u,z)$, then
+
+  ```math
+  \max_t\pi_0(t)
+  \le
+  2^{1-d/u}
+  \frac{\Lambda_{n,u}^{(u-1)/u}}{S_u(\Lambda_{n,u})},
+  ```
+
+  and every legal canonical bridge satisfies
+
+  ```math
+  \frac{m(L)}{m_A}
+  <\frac{4\Lambda_{n,u}}nQ_2(L).
+  ```
+
+  This improves W1's convenient row coefficient by a factor of two. Source:
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+
+- **Exact weighted low-height localization (W9).** — *Proved from W8.* With
+  $\mu_0(E)=\sum_{t\in E}\pi_0(t)$ and $E_h=\{t:L_t<h\}$,
+
+  ```math
+  \sum_t\pi_0(t)2^{-L_t}
+  =\sum_{h\ge1}2^{-h}\mu_0(E_h).
+  ```
+
+  Hence a bound $\mu_0(E_H)\le\eta$ gives the exact ceiling
+  $m(L)/m_A\le\eta+(1-\eta)2^{-H}$, with a converse weighted-contact lower
+  bound for every high-score survivor. Source:
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+
+- **Plateau compression and block-to-dyadic bridge (W10).** — *Proved.* If
+  $k=|\{t:g_t>0\}|$ is the cyclic one-run count, then the exact weighted root
+  score decomposes into $k$ geometric plateau sums and
+
+  ```math
+  Q_2(L)<4k.
+  ```
+
+  Thus bounded or sublinear block count automatically implies the
+  corresponding dyadic-mass bound. Source:
+  [`word-floor-exclusion-results.md`](integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md).
+
 - **Knight one-defect reverse-root residual (R37).** — *Proved from Knight's
   exact cancellation and R34.* In a coprime row, let $q=u^{-1}\pmod n$ be the
   rotation carrying the upper-Christoffel high word to its reverse. For a
@@ -1036,6 +1087,90 @@ L_0=L_u=0.
   Hence admissibility is exactly the vanishing of this Laurent polynomial at
   $\gamma$. Structural compression is still required: the raw expression has
   $u$ terms.
+
+- **Noncoprime block-loss and Fourier decomposition (R48).** — *Proved.* If
+  $d=\gcd(n,u)>1$, concatenating $d$ legal reduced bridges gives
+
+  ```math
+  \Delta(L)=\sum_{j=0}^{d-1}A^jB^{d-1-j}\Delta_0(K^{(j)}).
+  ```
+
+  After subtracting any repeated background, $S_d\mid\Delta(L)$ is exactly
+  the vanishing of the defect polynomial at
+  $\vartheta=AB^{-1}\pmod{S_d}$.
+
+- **Identical unit-cell defects over repeated backgrounds (R49).** — *Proved.*
+  Let $K$ and $K+e_p$ be legal reduced bridges. Replace $K$ by $K+e_p$ in
+  any nonempty proper subset of the $d$ repeated blocks. The residual loss is
+  a unit times a positive proper subsum of $S_d$, so
+  $S_d\nmid\Delta(L)$ and $D\nmid F(L)$. The background complexity and number
+  of defective blocks are unbounded.
+
+- **Coprime Knight-order endpoint derivative (R50).** — *Proved.* In a
+  coprime row, sort bridge heights by $r_t=tz\bmod u$. On every maximal
+  constant-height run $[a_j,b_j]$ of the resulting profile,
+
+  ```math
+  (1-Y^{-1})\mathcal P_L(Y)
+  =\sum_j
+  \left(Y^{-a_j-uh_j}-Y^{-(b_j+1)-uh_j}\right).
+  ```
+
+  Since $1-\gamma^{-1}$ is a unit modulo $D$, this endpoint congruence is
+  losslessly equivalent to integer admissibility.
+
+- **Legal low-rank caps and signed endpoint polynomials (R51).** — *Proved.*
+  For every nonempty $J\subseteq\{1,\ldots,z-1\}$ in a coprime row,
+  $L_t=\mathbf1_J(tz\bmod u)$ is legal. If $J$ has $k$ rank intervals, its
+  admissibility is equivalent to $Q_J(\gamma)=0\pmod D$, where $Q_J$ is monic
+  of degree at most $z$, has constant term $1$, and has exactly $2k+1$
+  coefficients in $\{-1,1\}$.
+
+- **Complete coprime exclusion of one low-rank Knight interval (R52).** —
+  *Proved conditional on the imported Barina basin.* For
+  $J=[a,b]\subseteq\{1,\ldots,z-1\}$,
+
+  ```math
+  Q_{a,b}(X)=X^{b+1}-X^{b+1-a}+1.
+  ```
+
+  Its resultant with $X^u-2$ is nonzero and below $2^{0.929n}$ on the cycle
+  cone. The R44 denominator comparison and CB-R8 finite front exclude every
+  such coprime bridge. No claim is made for $b\ge z$ or noncoprime rows.
+
+- **Cyclotomic component gates for noncoprime multi-defects (R53).** —
+  *Proved.* For the R48 defect polynomial $f(Y)=\sum_j\delta_jY^j$, admissible
+  cancellation forces
+
+  ```math
+  \Phi_e(A,B)mid\operatorname{Res}_Y(f(Y),\Phi_e(Y))
+  \qquad(e\mid d,\ e>1).
+  ```
+
+  For two unit defect coefficients at block distance $h$, with
+  $q=d/\gcd(d,h)$, it also forces
+
+  ```math
+  S_d\mid\delta_j^q-(-1)^q\delta_i^q.
+  ```
+
+  These are exact gates; bounding nonzero component resultants and classifying
+  exact cyclotomic cancellations remain open.
+
+- **Low-rank-cap resultant and Mahler gates (R54).** — *Proved.* Every R51
+  cap has a nonzero necessary resultant $R_J(u)$ satisfying
+
+  ```math
+  |R_J(u)|
+  \le2^{B_*}(2k+1)^{u/2},
+  \qquad
+  |R_J(u)|\le3^{B_*}M(Q_J)^u.
+  ```
+
+  The first estimate strengthens the one-interval exponent to less than
+  $0.870n$. A uniform Mahler bound below approximately $1.5777$ at the full
+  cap edge would yield asymptotic exclusion, but no such bound is currently
+  proved; elementary estimates do not uniformly close $k\ge2$.
 
 ---
 

@@ -1,6 +1,6 @@
 # Empirical Result Index
 
-Date: 2026-07-16  
+Date: 2026-07-17
 Status: active index of reviewed computational evidence
 
 This index complements `theory-result-index.md`.  It contains empirical
@@ -27,16 +27,235 @@ Promotion to `data/` is reserved for small reviewed summaries or regression
 datasets.  Large records and logs remain in `working_data/` and are linked by
 their result files.
 
+## Canonical empirical objects
+
+For a binary word $w$ of length $n$ and one-count $u$, put
+
+```math
+D=2^n-3^u>0,
+\qquad
+X_j(w)=\frac{\rho_j(w)}D,
+\qquad
+m(w)=\min_jX_j(w),
+```
+
+where $\rho_j$ is the affine translation numerator of the $j$th cyclic
+rotation.  Let $m_A(n,u)$ be the proved AB-mechanical maximum of $m(w)$ on
+the row.  Define
+
+```math
+r(w)=\frac{m(w)}{m_A(n,u)},
+\qquad
+C_p(n,u)=n\,r_p(n,u),
+```
+
+where $r_p$ is the population or cohort $p$-quantile stated in the result.
+$C_p$ is the **row-scaled floor quantile**.  For a sample of size $N$, write
+
+```math
+\operatorname{DKW}_{1-\alpha}(N)
+=
+\sqrt{\frac{\log(2/\alpha)}{2N}}
+```
+
+for the named Dvoretzky--Kiefer--Wolfowitz uniform empirical-CDF bound used
+below.  A simultaneous multi-row band states its Bonferroni adjustment
+separately.
+
+For a canonical bridge $L$, define the **dyadic floor proxy ratio**
+
+```math
+H_2(L)=\frac{u\,r(w(L))}{Q_2(L)},
+\qquad
+Q_2(L)=\sum_t2^{-L_t}.
+```
+
+For the legacy integer-cylinder program, choose the program's canonical
+Haar/local weighted-minimum root $h(w)$.  For incoming depth $H$ and outgoing
+depth $K$, define the **Haar-rooted two-sided cylinder**
+
+```math
+\mathcal C_{H,K}(w)
+=
+\bigl(w_{h-H}\cdots w_{h-1},\,
+       w_h\cdots w_{h+K-1}\bigr).
+```
+
+For a cohort event $A$, its **integer-cylinder lift** is
+
+```math
+\Lambda_{H,K}(C;A)
+=
+\frac{
+\Pr_{\mathrm{integer}}(\mathcal C_{H,K}=C\mid n,u,A)
+}{
+\Pr_{\mathrm{symbolic}}(\mathcal C_{H,K}=C\mid n,u,A)
+}.
+```
+
+The symbolic law is uniform fixed-row sampling with the same canonical root
+and cohort gate.  The associated **same-cylinder cohort ratio** is
+
+```math
+\mathcal B_C(A)
+=
+\frac{
+\Pr_{\mathrm{integer}}(A\mid n,u,\mathcal C=C)
+}{
+\Pr_{\mathrm{symbolic}}(A\mid n,u,\mathcal C=C)
+}.
+```
+
+The program's **Haar loss in bits** is
+
+```math
+L_H(w)=-\log_2r(w),
+\qquad
+r(w)=2^{-L_H(w)}.
+```
+
+For a rooted word with finite-window visibility lower bound $L_F(w)$ and
+one-sided parity-cylinder residue $R(w)\pmod{2^n}$, define its **first visible
+entry exponent**
+
+```math
+e_F(w)
+=
+\log_2\min\{x\ge L_F(w):x\equiv R(w)\pmod{2^n}\}.
+```
+
+For an observed integer window whose least local value is $x_{\mathrm{obs}}$
+and whose rational cyclic floor is $m(w)$, define the **candidate-scale gap**
+
+```math
+G_{\mathrm{scale}}(w)
+=
+\log_2x_{\mathrm{obs}}-\log_2m(w).
+```
+
+For the odd values $N_i$ occurring in an observed integer window, define its
+legacy **closure-load ratio**
+
+```math
+\chi_{\mathrm{load}}
+=
+\frac{\Xi_{\mathrm{obs}}}{\epsilon},
+\qquad
+\Xi_{\mathrm{obs}}
+=
+\sum_{i:w_i=1}
+\log_2\!\left(1+\frac1{3N_i}\right),
+\qquad
+\epsilon=n-u\log_2 3.
+```
+
+The historical files call this quantity `Xi/R`; $\chi_{\mathrm{load}}=1$ is
+the exact cycle-product identity for a closed integer cycle.
+
+These names apply only where the population, root convention, and gates are
+stated.  They do not turn the heterogeneous legacy panels into one common
+sampling law.
+
+For a fixed-row residue population of size
+$N_{\mathrm{row}}=\binom nu$, define the **residue load**, **Poisson occupancy
+baseline**, and **panel occupancy error** by
+
+```math
+\lambda_D=\frac{N_{\mathrm{row}}}{D},
+\qquad
+p_{\mathrm{occ}}(\lambda_D)=1-e^{-\lambda_D},
+```
+
+```math
+\Delta_{\mathrm{occ}}
+=
+\max_{(n,u)\text{ in panel}}
+\left|p_{\mathrm{occ}}^{\mathrm{obs}}(n,u)
+-p_{\mathrm{occ}}(\lambda_D)\right|.
+```
+
+For a sample of $K$ rather than the complete fixed row, replace
+$N_{\mathrm{row}}$ by $K$ in $\lambda_D$.
+
 ## ER1 — Fixed-row $\rho\bmod D$ random-residue null model
 
 **Class: exact census plus reviewed samples.**
 
-On the declared exact small rows, characteristic-function and occupancy
-calculations are consistent with the uniform-residue model; sampled larger-row
-occupancy and collision panels track the corresponding Poisson predictions.
-The higher-sample panel through row $(160,100)$ has maximum final-row occupancy
-error about 0.30 percentage points.  No tested family exhibits a reliable
-residue-zero concentration signal.
+For
+
+```math
+\widehat\mu(k/D)
+=
+\frac1{\binom nu}
+\sum_{|w|_1=u}e^{2\pi i k\rho(w)/D},
+```
+
+define the **nontrivial CF rms ratio**
+
+```math
+R_{\mathrm{CF}}(n,u)
+=
+\sqrt{\binom nu}
+\left(
+\frac1{D-1}\sum_{k=1}^{D-1}
+|\widehat\mu(k/D)|^2
+\right)^{1/2}.
+```
+
+The reviewed exact-anchor table contains all fixed-weight words on
+
+```math
+\begin{gathered}
+(6,3),(8,5),(10,5),(11,6),(12,6),(13,8),(15,9),\\
+(16,9),(16,10),(19,11),(21,13),(22,13),(23,14),(24,15).
+\end{gathered}
+```
+
+A right-to-left cascade DP computes exact residue
+occupancies and high-precision characteristic functions.  On the 11 rows in
+that table with zero residue excluded,
+
+```math
+0.895\le R_{\mathrm{CF}}(n,u)\le1.008.
+```
+
+The uniform-adaptive sampled panel contains 136 rows, $25\le n\le160$, with
+`528,521`--`5,000,000` independent fixed-row words per row.  Its named
+occupancy error is
+
+```math
+\boxed{\Delta_{\mathrm{occ}}=0.00301696\ldots}.
+```
+
+The separate long-range panel contains 230 rows through $n=254$ with
+`260,000`--`2,000,000` samples per row; its sparser tail is retained as a
+scale stress panel rather than the headline occupancy bound.  No reviewed
+panel exhibits a reproducible special zero-residue concentration signal.
+
+The null model makes a distinction that is important for IA. It assigns zero
+the same occupancy probability as every other residue,
+
+```math
+\Pr(0\text{ is occupied})
+\approx
+1-\exp\!\left(-\frac{\binom{n}{u}}D\right).
+```
+
+It therefore supplies no detectable *special* avoidance or attraction of zero
+and no deterministic row discriminator. This does not make divisibility weak:
+when $\binom{n}{u}/D\ll1$, the null model itself predicts that almost every
+row has no zero hit. The missing ingredient is a proof of exact zero
+nonattainment for the relevant structured population, not a generic
+probability heuristic.
+
+Nor does the null law make divisibility a tractable standalone conditioning
+coordinate. Conditioning on $D\mid\rho$ means describing the zero fiber
+itself; the aggregate Poisson law supplies no effective description of the
+words in that fiber. In current work, divisibility becomes usable only after a
+second mechanism compresses or localizes it, as in a sparse resultant,
+geometric cofactor, cylinder restriction, or return-structure theorem. A
+future uniform anti-concentration or zero-fiber theorem could change this
+assessment.
 
 - canonical synthesis:
   [`rho-cascade/rho-cf-spectrum-probe-survey.md`](./rho-cascade/rho-cf-spectrum-probe-survey.md)
@@ -46,11 +265,13 @@ residue-zero concentration signal.
   [`../../data/rho_divisibility_sampled_panels_20260712.csv`](../../data/rho_divisibility_sampled_panels_20260712.csv)
 - reviewed compact convergence trace for the row-$(10000,6309)$ gcd panel:
   [`../../data/rho_high_epoch_gcd_panel_20260712.csv`](../../data/rho_high_epoch_gcd_panel_20260712.csv)
+- promotion/reconstruction tool: `tools/promote_rho_explainer_data.py`
 - public explanation:
   [`../explanations/integer-admissibility-explainer.md`](../explanations/integer-admissibility-explainer.md)
 - large-run summaries: `working_data/rho_divisibility/*summary.md`
-- boundary: the high-epoch gcd panels test factor absorption in selected word
-  families; they are not a whole-row equidistribution theorem.
+- boundary: these are finite exact rows and finite samples, not an
+  equidistribution theorem.  The high-epoch gcd panels test factor absorption
+  in selected word families and are not a whole-row residue panel.
 
 The explainer figures read these tracked tables directly. Their generator no
 longer chooses the newest untracked file from `working_data/`.
@@ -59,42 +280,72 @@ longer chooses the newest untracked file from `working_data/`.
 
 **Class: legacy reviewed sample.**
 
-Across six reviewed supplied-window panels from $n=65$ through $402$, the
-median AB-normalized floor obeys
+The six declared rows are
 
 ```math
-n\,r_{0.50}\in[19.60,23.80],
+(65,41),(149,94),(233,147),(317,200),(400,251),(402,253).
 ```
 
-and the $90$th percentile obeys
+Their heterogeneous integer-trajectory scans contain `54,112,000` starts and
+`22,948` matched windows in total.  Each panel extracts length-$n$ parity
+windows with the declared one-count and saved return gate, evaluates the
+AB-normalized cyclic floor by reciprocal-prefix weights, and reports
+nearest-rank quantiles within that matched cohort.  Across the six cohorts,
+the named row-scaled median $C_{0.50}$ obeys
 
 ```math
-n\,r_{0.90}\in[28.65,40.73].
+C_{0.50}(n,u)\in[19.60,23.80],
+```
+
+and the row-scaled $90$th percentile $C_{0.90}$ obeys
+
+```math
+C_{0.90}(n,u)\in[28.65,40.73].
 ```
 
 - result file:
   [`integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md`](./integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md)
 - reviewed data:
   [`../../data/ia_supplied_floor_quantiles_20260613.csv`](../../data/ia_supplied_floor_quantiles_20260613.csv)
-- boundary: heterogeneous search designs; quantile evidence within matched
-  cohorts, not a cycle-word envelope.
+- generating tool: `tools/run_adversarial_trace_grid.py`
+- reproduction: the reviewed table's `source_file` field identifies each raw
+  cohort; the saved per-panel commands and seeds are retained in the result
+  file and archived scenario note.  There is no single homogeneous rerun
+  command.
+- boundary: heterogeneous search sizes, floors, and return gates; descriptive
+  cohort quantiles without one common confidence model, not a cycle-word
+  envelope.
 
 ## ER3 — Uniform fixed-row word-floor and dyadic-mass baseline
 
 **Class: reviewed sample.**
 
-On seven positive-denominator near-critical rows from $n=65$ through $1024$,
-10,000 independent uniform fixed-weight words per row give
+The declared rows are
 
 ```math
-n r_{0.50}\in[18.30,25.43],
-\qquad
-n r_{0.90}\in[27.25,46.27].
+(65,41),(149,94),(233,147),(317,200),
+(401,253),(485,306),(1024,646).
 ```
 
-Each empirical CDF has a 99% DKW error band of `0.0162763`. The bridge dyadic
-mass $Q_2(L)=\sum_p2^{-L_p}$ has correlation `0.99922`–`0.99970` with the floor
-ratio, and the median $u r/Q_2$ lies in `0.98314`–`0.99547`.
+Using master seed `2026071601`, the probe draws 10,000 independent uniform
+fixed-weight words on each row (`70,000` total) by uniform sampling of the
+one-bit positions without replacement.  It evaluates reciprocal-prefix floors
+in floating point and exact integral bridge heights.  The result is
+
+```math
+C_{0.50}(n,u)\in[18.30,25.43],
+\qquad
+C_{0.90}(n,u)\in[27.25,46.27].
+```
+
+Each empirical CDF has the named bound
+$\operatorname{DKW}_{0.99}(10{,}000)=0.0162763$. The bridge dyadic mass
+$Q_2(L)$ has correlation `0.99922`–`0.99970` with the floor ratio, and the
+median dyadic proxy ratio obeys
+
+```math
+\operatorname{median}H_2(L)\in[0.98314,0.99547].
+```
 
 - program:
   [`integer-admissibility/word-floor-exclusion/`](./integer-admissibility/word-floor-exclusion/)
@@ -103,6 +354,8 @@ ratio, and the median $u r/Q_2$ lies in `0.98314`–`0.99547`.
   [`integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md`](./integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md)
 - reviewed data:
   [`../../data/ia_random_word_floor_baseline_20260716.csv`](../../data/ia_random_word_floor_baseline_20260716.csv)
+- reproduction command and raw record path: the result file's E1 artifact
+  block and `working_data/run_random_word_floor_baseline_20260716.zsh`
 - boundary: uniform fixed-row words only; DKW controls distribution error, not
   the maximum or any cycle-candidate envelope.
 
@@ -110,22 +363,49 @@ ratio, and the median $u r/Q_2$ lies in `0.98314`–`0.99547`.
 
 **Class: reviewed sample.**
 
-At near-critical rows $n=10^4,10^5,10^6$, a log-coordinate integer-word
-engine evaluated 4,000, 800, and 200 independent uniform fixed-weight words.
-The median of $n$ times the AB-normalized cyclic floor was respectively
+At rows
+
+```math
+(10^4,6309),
+\qquad
+(10^5,63092),
+\qquad
+(10^6,630929),
+```
+
+the log-coordinate integer-word engine evaluated 4,000, 800, and 200
+independent uniform fixed-weight words using NumPy seed `2026071601`.  The
+named row-scaled medians $C_{0.50}$ are
 
 ```math
 25.55,\qquad 23.42,\qquad 22.91,
 ```
 
-and the $90$th percentiles were $48.36$, $49.15$, and $43.61$.  This extends
+and $C_{0.90}=48.36,49.15,43.61$.  This extends
 the finite-panel bulk $C/n$ signal by three orders of magnitude in row length.
-The 99% DKW CDF-error bounds are `0.0257`, `0.0575`, and `0.1151`; the
+The named bounds $\operatorname{DKW}_{0.99}(N)$ are `0.0257`, `0.0575`, and
+`0.1151`; the
 million-row cohort therefore establishes scale, not a precise tail quantile.
 Combining $n=1024,10^4,10^5,10^6$ with simultaneous 99%
-Bonferroni–DKW median bands leaves the common compatibility interval
-$C_{0.50}\in[24.87,25.21]$. Thus a stable median constant near $25$ is
+Bonferroni–DKW median bands gives the named **simultaneous median-constant
+compatibility interval**
+
+```math
+I_{0.50}^{\mathrm{sim}}
+=
+\bigcap_n I_{0.50,n}^{\mathrm{Bonf\text{-}DKW}}
+=
+[24.8673,25.2069].
+```
+
+Thus a stable row-scaled median near $25$ is
 supported, while convergence and any worst-case ceiling remain open.
+
+The engine composes packed-byte numerator summaries and scans the cyclic
+recurrence in log coordinates.  Maximum saved full-word closure errors are
+$2.57\times10^{-11}$, $1.00\times10^{-9}$, and
+$1.49\times10^{-8}$.  A replayed $n=10^4$ word agrees with an exact
+10,024-bit numerator recurrence to $2.94\times10^{-13}$ in log floor.
 
 - engine: `collatz.rho_int`
 - probe: `tools/probe_large_row_log_floor.py`
@@ -137,57 +417,300 @@ supported, while convergence and any worst-case ceiling remain open.
   [`../../data/ia_uniform_median_constant_20260716.csv`](../../data/ia_uniform_median_constant_20260716.csv)
 - raw word-level records:
   `working_data/average_word_floor/large_row_log_floor_20260716_20260717T002244Z.csv`
+- reproduction command: the result file's E2 command block
 - boundary: random fixed-row words, not integer-supplied or cycle-admissible
-  words; sample maxima have no envelope interpretation.
+  words; the common interval is compatibility of simultaneous finite-sample
+  median bands, not proof of convergence; sample maxima have no envelope
+  interpretation.
 
 ## ER5 — Primitive small $3x+q$ fiber census
 
 **Class: exact census.**
 
-The tracked table enumerates all 8,032 primitive word rotations through length
-$12$ and records their least absolute offset
-$q_0=|D|/\gcd(|D|,\rho)$.  After repetitions are removed, positive-cycle
-$q_0=1$ words occur only in the known $3x-1$ cycles at lengths $1$, $3$, and
-$11$, and the ordinary $3x+1$ cycle at length $2$.
+For the generalized branches
+
+```math
+T_{0,q}(x)=\frac x2,
+\qquad
+T_{1,q}(x)=\frac{3x+q}{2},
+```
+
+define the **least absolute integral offset**
+
+```math
+q_0(w)=\frac{|2^n-3^u|}{\gcd(|2^n-3^u|,\rho(w))}.
+```
+
+The exact generator enumerates every binary word of lengths $1\le n\le12$
+whose least period is $n$, retaining rotations.  The tracked table therefore
+contains `8,032` primitive rotations, or `747` primitive necklaces after
+lexicographically least-rotation quotienting.  Exact integer gcd arithmetic
+gives, after excluding the all-zero word, exactly `17` positive-cycle
+$q_0=1$ rotations:
+
+```math
+\begin{array}{c|c|c}
+n&\text{signed }q&\text{rotations}\\ \hline
+1&-1&1\\
+2&+1&2\\
+3&-1&3\\
+11&-1&11
+\end{array}
+```
+
+These are the known $3x-1$ cycles at lengths $1,3,11$ and the ordinary
+$3x+1$ cycle at length $2$.
 
 - result file:
   [`generalized-cycles/3xq-cycle-fiber-map-primitive-small.md`](./generalized-cycles/3xq-cycle-fiber-map-primitive-small.md)
 - exact table:
   [`../../data/3xq_cycle_fiber_map_primitive_n_le_12.csv`](../../data/3xq_cycle_fiber_map_primitive_n_le_12.csv)
+- generator: `tools/map_3xq_cycle_fibers.py --max-n 12`
 - boundary: an exact finite generalized-cycle calibration, not an asymptotic
-  low-offset theorem.
+  low-offset theorem.  The count is over rotations; `747` is the corresponding
+  necklace count.
 
-## ER6 — Integer-cylinder supply program synthesis
+## ER6 — Integer-cylinder supply, entry-scale, and scale-gap results
 
 **Class: legacy reviewed sample.**
 
-The compact synthesis collates the historical same-cylinder integer-bias,
-entry-scale, correction-budget, and supplied-floor panels.  It records strong
-finite entry-scale separation and heterogeneous supplied-floor decline, but
-its samples and gates differ across panels.  ER2 supersedes its six-row floor
-table for quantitative floor-scaling use.
+This entry records five named finite-sample results.  The panels use different
+gates and are not pooled into one population.
+
+### ER6-A — Matched-window rate fit
+
+Across the 15 nonempty declared rows
+
+```math
+\begin{gathered}
+(65,41),(149,94),(233,147),(300,189),(317,200),\\
+(340,214),(360,227),(390,245),(400,251),(401,252),\\
+(402,253),(405,255),(410,258),(420,264),(430,270)
+\end{gathered}
+```
+
+of the historical near-critical `mtail` grid, define the **matched-window
+rate**
+
+```math
+S_{\mathrm{match}}(n,u)
+=
+\frac{N_{\mathrm{matched\ windows}}}{N_{\mathrm{seed\ starts}}}.
+```
+
+Overlapping windows allow $S_{\mathrm{match}}>1$; it is not a probability.
+The unweighted log-linear fit is
+
+```math
+\ln S_{\mathrm{match}}
+=
+2.999-0.03530n,
+```
+
+with fitted half-life `19.6` rows.  The Bernoulli fixed-row large-deviation
+rate on the tested densities $u/n\approx0.63$ is about `0.034` per row.  The
+observed first-order supply decay is therefore numerically accounted for by
+the row event itself; it is not evidence for an additional endpoint-return or
+modular penalty.
+
+Source: `working_data/trajectory/trajectory_structure_classification_mtail_current.md`.
+
+### ER6-B — Haar-rooted two-sided-cylinder lift
+
+At $(317,184)$, the H6 panel contains `30,000` integer starts, `9,434`
+eligible windows, `3,098` integer records, and `120,000` symbolic records.
+Named low-loss/high-floor cylinders attain
+
+```math
+305.5\le\Lambda_{6,10}(C;A)\le1058.7.
+```
+
+At $(317,190)$, the corresponding counts are `50,000`, `15,748`, `669`, and
+`120,000`, with
+
+```math
+1232.4\le\Lambda_{6,10}(C;A)\le2016.6
+```
+
+for the four displayed top named cylinders.  These are selected top-cylinder
+lifts, not simultaneous lower confidence bounds and not a claim that every
+cylinder has positive lift.
+
+The exact selected records are
+
+```math
+\begin{array}{c|c|c|r}
+(n,u)&A&C=(\text{incoming}\to\text{outgoing})&\Lambda_{6,10}\\ \hline
+(317,184)&L_H\le3.5&001000\to1110011000&1058.7\\
+(317,184)&\text{all}&110000\to1111000001&561.7\\
+(317,184)&L_H\le3&010000\to1101011111&529.2\\
+(317,184)&r\ge0.15&011000\to1111010101&305.5\\
+(317,190)&L_H\le3&100000\to1100101010&2016.6\\
+(317,190)&\text{all}&101000\to1011100001&1435.0\\
+(317,190)&r\ge0.1&100000\to1100101010&1272.2\\
+(317,190)&L_H\le3&011000\to1111000101&1232.4
+\end{array}
+```
+
+Sources:
+`working_data/cylinder_supply/two_sided_cylinder_lift_317_184_H6_30k_seed20260605.md`
+and
+`working_data/cylinder_supply/two_sided_cylinder_lift_317_190_H6_50k_seed20260605.md`.
+
+### ER6-C — Same-cylinder low-loss bias
+
+Conditioning both laws on the same named cylinder leaves a measurable
+completion bias.  For the four nonneutral displayed cylinders,
+
+```math
+\begin{array}{c|c|c|c|c}
+(n,u)&C&(N_{\mathrm{int}},N_{\mathrm{sym}})
+&\Pr_{\mathrm{int}}(L_H\le3)
+&\Pr_{\mathrm{sym}}(L_H\le3)\\ \hline
+(317,184)&010000\to1101011111&(24,3483)&0.7917&0.0178\\
+(317,184)&011000\to1111010101&(36,192)&1.0000&0.2552\\
+(317,190)&100000\to1100101010&(12,2767)&0.7500&0.03325\\
+(317,190)&011000\to1111000101&(11,615)&1.0000&0.1724
+\end{array}
+```
+
+Thus the corresponding observed same-cylinder ratios satisfy
+
+```math
+3.92\le\mathcal B_C(L_H\le3)\le44.48.
+```
+
+Two named controls have zero low-loss share in both laws.  The integer sample
+sizes are small; these are descriptive legacy proportions without a common
+confidence guarantee.
+
+Sources:
+`working_data/cylinder_supply/cylinder_integer_bias_317_184_30k_seed202606062.md`
+and
+`working_data/cylinder_supply/cylinder_integer_bias_317_190_50k_seed202606063.md`.
+
+### ER6-D — First-visible-entry separation
+
+For seven named cylinders across rows $(317,184)$ and $(317,190)$, the integer
+median and $90$th-percentile first-visible-entry exponents satisfy
+
+```math
+e_{F,0.50}^{\mathrm{int}}\in[38.31,67.77],
+\qquad
+e_{F,0.90}^{\mathrm{int}}\in[41.93,88.30].
+```
+
+Uniform symbolic completions rooted in the same cylinder satisfy
+
+```math
+e_{F,0.50}^{\mathrm{sym}}\in[315.9,316.4],
+\qquad
+e_{F,0.90}^{\mathrm{sym}}\in[316.8,316.9],
+```
+
+and offset-matched symbolic completions give the same scale.  Even the lowest
+symbolic tails in `2,000`-attempt panels lie near `304`--`314` bits.  The
+finite-window lower bound $L_F$ therefore does not explain the observed
+roughly $228$--$278$ bit median entry separation.
+
+Sources:
+`working_data/cylinder_supply/cylinder_visibility_bias_317_184_floor12_30k_sym2k_seed202606062.md`
+and
+`working_data/cylinder_supply/cylinder_visibility_bias_317_190_floor12_50k_sym2k_seed202606063.md`.
+
+### ER6-E — Candidate-scale-gap panel
+
+On the completed `250,000`-start scale-gap panel,
+
+```math
+\begin{array}{c|c|c|c|c}
+(n,u)&N&G_{\mathrm{scale},0.50}&G_{\mathrm{scale},0.90}
+&G_{\mathrm{scale},0.50}\text{ in top }1\%\ \chi_{\mathrm{load}}\\ \hline
+(317,184)&23295&33.9&57.7&16.0\\
+(317,190)&3765&38.2&61.2&14.2
+\end{array}
+```
+
+The floor-$\ge0.15$ median gaps are `33.1` and `37.0` bits.  Thus sampled
+integer windows usually occur far above their own rational-cycle floor;
+selecting the top `1%` of the named closure-load ratio $\chi_{\mathrm{load}}$
+narrows
+but does not remove the gap.  This is not a theorem about an exact cycle,
+where $G_{\mathrm{scale}}=0$ at the corresponding minimum coordinate.
+
+Source:
+`working_data/xi_descent/xi_descent_obstruction_317_184_190_250k_seed20260606.md`.
 
 - compact synthesis:
   [`../../data/integer_cylinder_program_summary.json`](../../data/integer_cylinder_program_summary.json)
 - provenance ledger:
   [`archive/integer-supply/integer-tree-cylinder-program.md`](./archive/integer-supply/integer-tree-cylinder-program.md)
-- boundary: use as a historical program synthesis, not as one homogeneous
-  statistical experiment.
+- raw reports: the `source_reports` array in the compact synthesis and the
+  exact report names in the provenance ledger;
+- boundary: use as five historical finite-sample results, not as one
+  homogeneous statistical experiment.  Cylinder lifts are selected maxima,
+  the same-cylinder integer counts are small, the symbolic entry event is too
+  rare for naive sampling to estimate its tail probability, and ER2 supersedes
+  the legacy supplied-floor table for quantitative floor scaling.
 
 ## ER7 — Clumped-family basin evaluation on the row catalog
 
 **Class: reviewed finite-catalog evaluation.**
 
-The exact clumped-family floor formula was evaluated on all 101
-positive-denominator rows in the tracked continued-fraction and
-semiconvergent catalog. Against the current basin threshold
-$X_{\mathrm{IA}}=2^{71}$, 96 rows lie inside the basin. Five high-order rows
-remain outside, with $\log_2 m$ ranging from `73.2504` to `81.0514`.
+Define the **clumped-floor basin indicator**
+
+```math
+B_{\mathrm{clump}}(n,u;X)
+=
+\mathbf1\!\left\{
+m(1^u0^z)<X
+\right\},
+```
+
+where
+
+```math
+\log_2m(1^u0^z)
+=
+-\epsilon
++\log_2\!\left(1-(2/3)^u\right)
+-\log_2\!\left(1-2^{-\epsilon}\right),
+\qquad
+\epsilon=n-u\log_2 3.
+```
+
+The formula was evaluated on all 101 rows marked `D_positive` in the tracked
+continued-fraction/semiconvergent catalog.  Against
+$X_{\mathrm{IA}}=2^{71}$,
+
+```math
+\sum B_{\mathrm{clump}}(n,u;2^{71})=96.
+```
+
+The five catalog rows with $B_{\mathrm{clump}}=0$ have
+
+```math
+\begin{array}{c|c|c|r|r|c}
+\text{type}&k&j&n&u&\log_2m\\ \hline
+\text{convergent}&43&0
+&325919355854421968365&205632218873398596256&73.2504\\
+\text{semiconvergent}&44&1
+&12587715785705330118969&7941964418702608664581&73.6633\\
+\text{semiconvergent}&44&2
+&24849512215556238269573&15678296618531818732906&74.2440\\
+\text{semiconvergent}&44&3
+&37111308645407146420177&23414628818361028801231&75.2311\\
+\text{convergent}&45&0
+&49373105075258054570781&31150961018190238869556&81.0514
+\end{array}
+```
 
 - result file:
   [`integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md`](./integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md)
 - evaluated catalog:
   [`../../data/convergents_log2_3.csv`](../../data/convergents_log2_3.csv)
+- reproduction: the result file's E3 `uv run python` block; catalog generator
+  `tools/generate_convergents_table.py`
 - boundary: the floor formula is exact, but the classifications use the
   catalog's stored floating-point approximation to
   $\epsilon=n-u\log_2 3$; this is a finite catalog evaluation, not a new
@@ -197,9 +720,40 @@ remain outside, with $\log_2 m$ ranging from `73.2504` to `81.0514`.
 
 **Class: exact census.**
 
-Every legal singleton remainder in all 39,826 positive-denominator coprime
-AB-strip rows through $n=1000$ was checked by exact modular arithmetic:
-11,501,261 phases and zero Knight-polynomial congruence hits.
+The finite domain is
+
+```math
+n\le1000,
+\qquad
+D=2^n-3^u>0,
+\qquad
+z\le u<2z,
+\qquad
+\gcd(n,u)=1,
+\qquad
+1\le\delta<z.
+```
+
+For each legal singleton remainder, the probe computes a Bézout unit
+$\gamma=2^q3^{-k}\pmod D$ with $qu-kn=1$ and tests the named **singleton
+Knight residue**
+
+```math
+K_{n,u}(\delta)
+=
+\gamma^{\delta+1}-\gamma+1
+\pmod D.
+```
+
+Exact integer modular arithmetic gives
+
+```math
+39{,}826\text{ rows},
+\qquad
+11{,}501{,}261\text{ legal phases},
+\qquad
+\boxed{0\text{ hits }K_{n,u}(\delta)=0}.
+```
 
 - result file:
   [`constrained-rho-families-emp-results.md`](./integer-admissibility/constrained-rho-families/constrained-rho-families-emp-results.md)
@@ -207,8 +761,102 @@ AB-strip rows through $n=1000$ was checked by exact modular arithmetic:
   [`singleton_knight_census_summary_20260716.csv`](../../data/singleton_knight_census_summary_20260716.csv)
 - raw summary and artifacts:
   `working_data/constrained_rho_families/singleton_knight_census_n1000_20260716_summary.md`
+- probe, focused tests, and launch script:
+  `tools/probe_singleton_knight_census.py`,
+  `tests/test_probe_singleton_knight_census.py`, and
+  `working_data/run_singleton_knight_census_20260716.zsh`
 - boundary: bounded regression evidence only; R45 uses the explicit resultant
   onset and CB-R8, not this census.
+
+## ER9 — AB-floor obstruction boundary and two-interval Mahler screen
+
+**Class: reviewed finite numerical census plus reproducible samples.**
+
+For endpoint triples $c_1<d_1<c_2<B$, define the **two-interval Knight
+polynomial**
+
+```math
+Q_{B,c_1,d_1,c_2}(X)
+=
+X^B-X^{B-c_1}+X^{B-d_1}-X^{B-c_2}+1.
+```
+
+The two named cap-edge Mahler thresholds are
+
+```math
+\tau_{2^n}=1.577671605,
+\qquad
+\tau_{0.951}=1.494985962.
+```
+
+All `4,845` endpoint triples through $B=20$ were screened.  Both targets fail
+already at
+
+```math
+Q(X)=X^6-X^5+X^4-X^2+1,
+\qquad
+M(Q)=1.65377127020514\ldots.
+```
+
+The degree-16 witness
+
+```math
+Q(X)=X^{16}-X^{10}+X^6-X^5+1,
+\qquad
+M(Q)=1.90179579265795\ldots
+```
+
+satisfies $M(Q(X^s))=M(Q)$, and $Q(X^s)$ remains in the two-interval family
+for every $s\ge1$.
+
+For the `1,000` distinct endpoint triples sampled uniformly without
+replacement at each degree, define the **Mahler exceedance fraction**
+
+```math
+\widehat p_B(\tau)
+=
+\frac1{1000}
+\#\{Q:M(Q)\ge\tau\}.
+```
+
+With seed `20260717`,
+
+```math
+\begin{array}{c|c|c}
+B&\widehat p_B(\tau_{2^n})&\widehat p_B(\tau_{0.951})\\ \hline
+64&0.985&0.997\\
+128&0.998&0.999\\
+256&1.000&1.000
+\end{array}
+```
+
+Mahler measure is evaluated by shifted 4,096-point unit-circle quadrature,
+with 8,192/16,384-point refinements and independent root-product checks on
+the named witnesses.  The arithmetic is binary64; these are reviewed
+numerical screens, not interval certificates.
+
+Combined with ER1's random-residue null model, ER2--ER4's bulk $C/n$ floor
+evidence, and W7's exact fixed-row minimum, this supports the program
+conclusion that neither AB-normalized floor loss nor an undifferentiated
+residue-distribution statistic is the terminal integer-admissibility
+obstruction. The remaining problem is exact integer return:
+modular/cylinder incompatibility for high-return near-AB words, or a
+deterministic return-loss theorem for structurally remote words.
+
+- result file:
+  [`integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md`](./integer-admissibility/word-floor-exclusion/word-floor-exclusion-emp-results.md)
+- reviewed compact table:
+  [`../../data/ia_two_interval_mahler_screen_20260717.csv`](../../data/ia_two_interval_mahler_screen_20260717.csv)
+- probe: `tools/probe_two_interval_mahler.py`
+- focused tests: `tests/test_probe_two_interval_mahler.py`
+- full raw summary and artifacts:
+  `working_data/word_floor_exclusion/two_interval_mahler_20260717_summary.md`
+- reproduction script:
+  `working_data/run_two_interval_mahler_calibration_v2_20260717.zsh`
+- boundary: this falsifies a uniform sufficient Mahler-size route, not exact
+  row-specific divisibility and not every possible arithmetic exclusion of
+  two Knight intervals. The return/modular split is current program synthesis,
+  not a proved exhaustive theorem.
 
 ## Other tracked research assets
 
