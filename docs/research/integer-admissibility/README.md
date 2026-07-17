@@ -64,6 +64,14 @@ The IA entrance/algebra module for legal maximum-rooted bridges, exact
 AB-relative loss, arithmetic residue bands, structural amplification, and
 neutral width-and-band computation.
 
+### Word-floor distribution and upper-tail module
+
+**[`word-floor-distribution/`](./word-floor-distribution/)**
+
+Parallel IA thread for uniform fixed-row words, integer-supplied bulk floor
+quantiles, dyadic bridge-mass ceilings, high-floor localization, and the
+handoff from easy low-floor classes to constrained-$\rho$ tail families.
+
 ### Terminology and symbol audit
 
 **[`terminology-cleanup.md`](./terminology-cleanup.md)**

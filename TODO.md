@@ -51,6 +51,50 @@ to those hypotheses or routes.
 - [x] Added 2026-07-14 — Relocate constrained-$\rho$ families under
   `docs/research/integer-admissibility/` and repair navigation.
 
+### Parallel word-floor distribution program
+
+- [x] Added 2026-07-16 — Create the IA word-floor distribution thread,
+  separating uniform fixed-row words, integer-supplied cohorts, and the
+  adversarial high-floor tail.
+- [x] Added 2026-07-16 — Review and promote the six-row supplied-window
+  quantile table; record the empirical $n r_{0.50}$ and $n r_{0.90}$ bands
+  without treating sample maxima as an envelope.
+- [x] Added 2026-07-16 — Replace the explainer's fitted-as-observed supply-gap
+  points with raw cohort median, $90$th-percentile, and maximum diagnostics.
+- [x] Added 2026-07-16 — Complete and review the uniform fixed-row baseline at
+  rows $n=65,149,233,317,401,485,1024$; promote its compact summary to `data/`
+  and regenerate the empirical result entry.
+- [x] Added 2026-07-16 — Create the empirical-result index and promote the
+  exact $\rho/D$ anchors, sampled Poisson/collision final-row panels, and the
+  row-$(10000,6309)$ high-epoch gcd convergence trace used by the explainer;
+  make the figure generator read only those pinned canonical tables.
+- [ ] Added 2026-07-16 — Complete and review the detached uniform fixed-row
+  log-floor panel at $n=10^4,10^5,10^6$; promote its compact summary and add
+  its result to the empirical index while retaining raw word-level records in
+  `working_data/average_word_floor/`.
+- [ ] Added 2026-07-16 — Formally derive from R35–R36 the dyadic bridge-mass
+  ceiling
+  $m(L)/m_A < 4\Lambda_{n,u}Q_2(L)/S_u(\Lambda_{n,u})$, audit root
+  conventions, and promote it only after proof review.
+- [ ] Added 2026-07-16 — Determine whether $Q_2(L)$ is tight under uniform
+  fixed-row supply and under one controlled integer-supply sampler, and whether
+  it explains the observed $C/n$ bulk floor scale.
+- [ ] Added 2026-07-16 — Build a controlled supplied-versus-uniform panel with
+  identical rows, fixed return-quality and scale gates, declared sample
+  budgets, word-level streaming records, and DKW or tail-appropriate
+  uncertainty.
+- [ ] Added 2026-07-16 — Prove deterministic easy-class ceilings from bounded
+  $Q_2(L)$ or low-level counts $N_h(L)$, then tabulate exactly which
+  continued-fraction and semiconvergent rows those ceilings discharge below a
+  symbolic basin $X$.
+- [ ] Added 2026-07-16 — Prove a high-floor localization theorem sending the
+  complement of the easy bulk into bounded RLL/H2/H4 shells or controlled
+  laminar-token families, with singleton and interval tails handed to the
+  constrained-$\rho$ arithmetic front.
+- [ ] Added 2026-07-16 — Treat $C/n$ as a row ceiling only through the checked
+  product $C m_A/n<X$; determine what stronger decay or Diophantine input is
+  required for any remaining asymptotic basin tail.
+
 ### Algebraic obstruction program
 
 - [x] Added 2026-07-15 — Split the cycle-facing wall into rank-zero closure,
@@ -112,15 +156,27 @@ to those hypotheses or routes.
   singleton/interval clearance numerator to the pinned loss progression,
   $K_B$, or $\Xi(U,V)$, so the two active fronts meet in an exact
   empty-intersection theorem.
-- [ ] Added 2026-07-15 — Derive finite-source rotational-response formulas for
-  R32 support-one and support-two families before invoking broader Layer 2;
-  begin with the exact complete cyclic response of every singleton $L=e_p$
-  and treat its sign/equality classification as the AB program's research
-  gate.
-- [ ] Added 2026-07-15 — Test whether the singleton response theorem propagates
-  to one interval and two laminar tokens through positive superposition or a
-  controlled overlap penalty; record genuinely rank-specific cancellation as
-  negative evidence for a global AB obstruction.
+- [x] Added 2026-07-15 — Prove and index R34, the exact complete cyclic
+  response of every legal singleton $L=e_p$, including its adjacent-dipole
+  transport and affine contrast recurrence.
+- [x] Added 2026-07-16 — Prove and index R35–R36: exact diagonal bridge gauge,
+  level-set Green superposition, Green-column partition, uniform singleton
+  half-floor bound, and near-critical $O(1/u)$ relative loss.
+- [x] Added 2026-07-16 — Audit Knight's original proof and prove R37, the exact
+  one-defect reverse-root residual; record that Knight supplies a sparse
+  three-monomial congruence rather than a positive stability margin.
+- [ ] Added 2026-07-16 — Prove or refute that every R34 maximizing phase lies
+  in the intrinsic cylinder
+  $0<N-\log_2(3/2)L<n-u\log_2 3$ or an explicit seam/contact exception set.
+- [ ] Added 2026-07-16 — Determine whether R37's residual is excluded by size,
+  valuation, a continued-fraction recurrence, or its joint intersection with
+  the quarter/no-lift conditions; do not run an unstructured residue census.
+- [ ] Added 2026-07-15 — Classify R34's maximizing singleton phases only to
+  the extent needed to identify a small arithmetic-facing contact/cut set.
+- [ ] Added 2026-07-16 — For one interval and two laminar tokens, use R35's
+  exact Green superposition to classify the remaining inverse-gauge, cyclic-
+  minimum, and arithmetic effects; there is no Green interaction term to
+  prove.
 - [ ] Added 2026-07-15 — For residual quarter factors only, derive an
   intercept-aware Ostrowski/return-word recurrence for $(R,H,\Xi,K_B)$.
 - [ ] Added 2026-07-15 — Extract an explicit uniform ceiling onset for
@@ -143,6 +199,11 @@ to those hypotheses or routes.
   an independent program review.
 
 ### Directed finite computation
+
+- [ ] Added 2026-07-15 — Build the R34 singleton dangerous-phase atlas only if
+  its exact nested candidate sets compress the quarter/contact coordinates
+  that the arithmetic front must test; emit first counterexamples and winner
+  signatures rather than a range-only census.
 
 - [x] Added 2026-07-14 — Implement and test compressed Christoffel evaluation
   of $M_{u,z}$, modular $M_{u,z}$, and the exact eligible singleton minimum.
@@ -229,6 +290,13 @@ Added 2026-07-13; retained 2026-07-14.
 - [x] Added 2026-07-13 — Establish the IA explainer and
   `docs/research/symbol-glossary.md` as the first clean terminology/symbol
   baseline.
+- [x] Added 2026-07-16 — Add `empirical-result-index.md` with evidence classes,
+  provenance requirements, uncertainty boundaries, and initial canonical
+  entries for the $\rho\bmod D$ null model and supplied-floor quantiles.
+- [ ] Added 2026-07-16 — Audit existing factual multi-run summaries for
+  empirical-index promotion, beginning with exact constrained-$\rho$ censuses,
+  width/band panels, contact-cut panels, and finite RLL audits; do not index
+  exploratory or strategy-selecting computation as a result.
 - [ ] Added 2026-07-14 — Audit every new AB-isolation symbol and term before
   promoting it beyond constrained-$\rho$; propagate settled replacements
   through current results, directions, the theory index, and later explainers.

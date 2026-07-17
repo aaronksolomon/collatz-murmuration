@@ -8,7 +8,7 @@ named results, and status summaries should be reflected here.
 
 Navigation and index files stay at this root level:
 `README.md` (this file), `thread-map.md`, `priorities.md`,
-`theory-result-index.md`.
+`theory-result-index.md`, `empirical-result-index.md`.
 
 Topic subfolders (each has its own `README.md`):
 
@@ -67,6 +67,14 @@ Topic subfolders (each has its own `README.md`):
   minimum by name, proof status, and source. Open, empirical, falsified, and
   strategic material belongs in results, work, and directions files instead.
   The index supersedes the older `archive/theoretical-overview-map.md`.
+- `empirical-result-index.md` is the companion catalog for reviewed exact
+  censuses and statistically documented samples. It records population,
+  method, uncertainty, provenance, and interpretation boundaries and keeps
+  exploratory probe output out of canonical empirical claims.
+- `integer-admissibility/word-floor-distribution/` is the parallel IA thread
+  for average/bulk word floors and the adversarial high-floor tail. It links
+  random fixed-row baselines and supplied-window quantiles to R35–R36 dyadic
+  bridge mass, RLL shell localization, and constrained-$\rho$ tail cleanup.
 - `archive/theoretical-overview-map.md` is a legacy high-level map of the
   obstruction picture (symbolic dynamics, cyclic quotients, denominator
   arithmetic, generalized `mx+d` probes).  It predates the ABC program

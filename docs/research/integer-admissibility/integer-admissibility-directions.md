@@ -289,18 +289,42 @@ contact and endpoint-root rigidity. The existing conclusion is not imported
 globally: it is tied to the AB-derived parent, selected phase, and stated row
 and low-entry hypotheses, and the canonical merged proof retains named debts.
 
-For a singleton bridge $L=e_p$, only two adjacent gap boundaries change. This
-makes it the first exact interface test:
+For a singleton bridge $L=e_p$, only two adjacent gap boundaries change. R34
+now gives its exact complete cyclic response:
 
 ```math
-M_{u,z}-R(e_p)
-=\frac{\omega_p}{2}+\Delta_{\mathrm{rot}}(e_p).
+M_{u,z}-R(e_p)=\max_{i\ne p}C_i^{(p)},
+\qquad
+\Delta_{\mathrm{rot}}(e_p)
+=\max_{i\ne p}C_i^{(p)}-\frac{\omega_p}{2}.
 ```
 
-The response front must compute and repoint this two-source cyclic profile.
-The integer-supply front must constrain the same $(n,u,p)$ through R16–R33 and
-the justified quarter contact. Progress occurs when the two descriptions are
-identified algebraically, not merely when each is refined separately.
+R35 identifies the same object as one positive point source after diagonal
+gauge conjugation, and R36 shows that its relative floor loss is only
+$O(1/u)$ near criticality. Thus the response front supplies an exact narrow
+coordinate range but cannot by itself force a fixed finite-basin entry. The
+integer-supply front must constrain the same $(n,u,p)$ through R16–R33 and the
+justified quarter contact. Progress occurs when those arithmetic coordinates
+are identified with the actual minimizing Green coordinate.
+
+The leading selector proposal is the intrinsic two-arc cylinder. If a
+source-to-cut arc has $L$ gap slots and $N$ mechanical one-increments, its
+Green multiplier lies strictly between the full-cycle multiplier and one
+exactly when
+
+```math
+0<N-\log_2(3/2)L<n-u\log_2 3.
+```
+
+This dictionary is proved algebraically; coverage of actual singleton
+minimizers by that cylinder plus explicit contact/seam exceptions remains
+open. Knight's reversal argument supplies a complementary arithmetic filter,
+R37, but not a stability margin: the singleton must satisfy the sparse
+three-monomial congruence
+
+```math
+D\mid2^{n-1}-3E_0+E_q.
+```
 
 Candidate cooperating mechanisms include:
 
@@ -603,8 +627,10 @@ assumed identifications.
 
 ### Work ledgers, snapshots, and archived provenance
 
+- [`constrained-rho-families/constrained-rho-families-work-03.md`](./constrained-rho-families/constrained-rho-families-work-03.md)
+  — active append-only singleton-dipole and boundary-source ledger.
 - [`constrained-rho-families/constrained-rho-families-work-02.md`](./constrained-rho-families/constrained-rho-families-work-02.md)
-  — active append-only sparse-family continuation ledger.
+  — closed continuation ledger, Entries 25–29.
 - [`constrained-rho-families/constrained-rho-families-work.md`](./constrained-rho-families/constrained-rho-families-work.md)
   — prior append-only ledger, Entries 1–24.
 - [`snapshots/ia-ab-isolation-synthesis-2026-07-14.md`](./snapshots/ia-ab-isolation-synthesis-2026-07-14.md)

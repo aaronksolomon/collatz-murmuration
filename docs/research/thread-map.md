@@ -109,8 +109,9 @@ result make this canonical-root arithmetic reduction lossless.  Governing
 sources are
 `integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`,
 `integer-admissibility/constrained-rho-families/constrained-rho-families-directions.md`, and
-`integer-admissibility/constrained-rho-families/constrained-rho-families-work-02.md`; the prior
-Entries 1–24 remain in `constrained-rho-families-work.md`, and the completed RLL
+`integer-admissibility/constrained-rho-families/constrained-rho-families-work-03.md`; prior
+Entries 25–29 remain in `constrained-rho-families-work-02.md`, Entries 1–24
+remain in `constrained-rho-families-work.md`, and the completed RLL
 infrastructure remains in `rho-local-ladder/`.
 
 The active route is row-level IA routing: R32 weighted-support reduction,

@@ -93,18 +93,18 @@ Consequently:
 
 ## 5. Current Proposed Work Order
 
-1. Derive the exact complete cyclic response and root-competition loss of every
-   legal singleton bridge.
-2. Seek a uniform repointed sign, empty-clearance, or equality-rigidity theorem
-   for that one-source family.
-3. Test whether the mechanism propagates to one interval and two laminar
-   tokens; record rank-specific cancellations rather than assuming positivity.
-4. Use R32 to route rows into families covered by those response theorems.
-5. Generalize contact clearance only after a stable boundary-source mechanism
-   is proved.
-6. Pursue quarter, R33, carry, and cylinder constraints in parallel on the same
-   declared families, aiming for an exact empty intersection with the
-   response/clearance gate; use ABC or RLL only under proved imports.
+1. Prove or refute coverage of R34's maximizing phases by the adaptive
+   two-arc cylinder $0<d<\varepsilon$ plus explicit seam/contact exceptions.
+2. Compress any covered cut set and map it to justified quarter or mechanical
+   contacts.
+3. Prove the early/late singleton split and reduce both branches to exact
+   arithmetic nonattainment statements.
+4. Pursue R37, quarter, R33, carry, and cylinder constraints on that same
+   coordinate, aiming for an exact empty intersection with the Green interval;
+   use ABC or RLL only under proved imports.
+5. Use R35's exact superposition to study the inverse gauge, cyclic minimum,
+   and arithmetic gate for one interval and two laminar tokens.
+6. Use R32 only as a finite-front family router under its hypotheses.
 7. State the basin cutoff symbolically in the obstruction and instantiate a
    numerical certificate only at final closure.
 

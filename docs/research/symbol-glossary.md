@@ -59,6 +59,10 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $F_{\mathrm{eff}}(w)$ | Effective no-drop ceiling | Unbounded windows | Minimum of $\rho(w[:t])/(2^t-3^{u_t})$ over the declared positive-denominator prefix set; a one-sided ceiling, not a cycle floor. |
 | $M_{u,z}$ | Mechanical trough numerator | Canonical AB-rooted IA | Translation numerator of the lower-mechanical AB word at its trough; $M_{u,z}=\rho_{\min}(w_A)=Dm_A$. |
 | $\omega_t$ | Mechanical rooted-loss weight | Canonical AB-rooted IA | $\omega_t=2^{t+\lfloor tz/u\rfloor}3^{u-1-t}$; replaces the colliding local notation $c_t$. |
+| $E_i^{(p)}$ | Transported singleton amplitude | Canonical AB-rooted IA | R34's exact numerator decrement at root $i\ne p$ for the legal singleton phase $p$. |
+| $C_i^{(p)}$ | Singleton response contrast | Canonical AB-rooted IA | $E_i^{(p)}-(A_i-M_{u,z})$ in R34; its maximum is the singleton's total numerator loss. |
+| $Z_i$ | Gauge-conjugated Green response | Canonical AB-rooted IA | In R35, $Z_i=A_i/D-2^{-L_i}F_i(g)/D$; it solves the fixed mechanical Green equation. |
+| $Z_i^{(p)}$ | Singleton Green column | Canonical AB-rooted IA | Formal half-strength response $\frac12\mathcal G_a^{-1}e_p$ in R36. |
 | $\Delta_{\mathrm{AB}}^{\mathrm{root}}$ | Canonical rooted AB loss | Canonical AB-rooted IA | $M_{u,z}-F_r$ at a selected maximum-walk AB-floor root.  Do not use $\mathcal D_{\mathrm{AB}}$, which already denotes a defect set in selector-phase work. |
 | $\beta_{\mathrm{basin}}$ | AB basin excess | Canonical AB-rooted IA | $1-2^{71}/m_A$ in R32; nonnegative on a hypothetical cycle row and used for its weighted-support budget. |
 | $\gamma_{\text{AB}}$ | AB stability constant | Centered stability cell | Explainer notation for the constant called $C_{\text{AB}}$ in canonical proof notes; renamed here to avoid collision with the Collatz map $C$. |
