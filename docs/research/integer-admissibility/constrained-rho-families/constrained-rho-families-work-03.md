@@ -1088,3 +1088,278 @@ as the main answer and may be used only diagnostically or as a supporting
 lemma for a uniform mechanism. The hypotheses now concern an unbounded family
 $\mathcal F$; the bounded-rank Knight hypothesis was removed, and the
 noncoprime laminar hypothesis now permits arbitrarily many interval tokens.
+
+## Entry 18: Change-Of-Order Theory Return And Verification
+
+Source: user-supplied theory-agent return on 2026-07-16, beginning “The
+packet's missing compression mechanism appears to be change of order.”
+
+The return found two independent exact compression mechanisms.
+
+In a noncoprime row, writing $(n,u,z)=d(n_0,u_0,z_0)$ factors the mechanical
+weights blockwise:
+
+```math
+\omega_{ju_0+s}
+=
+2^{jn_0}3^{(d-1-j)u_0}\omega_s^{(0)}.
+```
+
+Concatenated reduced bridges therefore obey the exact block-loss formula R48.
+After subtraction of a repeated background, the entire background disappears
+modulo $S_d$ and only a defect polynomial at
+$\vartheta=2^{n_0}3^{-u_0}$ remains. The proposed one-defective-block
+exclusion is correct. Verification also gives the stronger R49: the same
+legal unit-cell defect may occupy any nonempty proper subset of the repeated
+blocks; its residual is a unit times a positive proper subsum of $S_d$ and
+cannot vanish.
+
+In a coprime row, sorting by
+
+```math
+r_t=tz\bmod u
+```
+
+turns the base Laurent exponents into consecutive ranks. Multiplication by
+$1-Y^{-1}$ telescopes every constant-height plateau to two endpoints. Since
+$1-\gamma^{-1}$ is a unit modulo $D$, this is a lossless equivalence, now R50.
+The low-rank cap family
+
+```math
+L_t=\mathbf1_J(r_t),
+\qquad
+J\subseteq\{1,\ldots,z-1\},
+```
+
+is automatically legal and yields the signed endpoint polynomial R51. For
+$J=[a,b]$, the three-term polynomial
+
+```math
+Q_{a,b}(X)=X^{b+1}-X^{b+1-a}+1
+```
+
+has a nonzero necessary resultant small enough for the existing Baker and
+finite-cycle overlap. R52 therefore excludes this complete coprime family.
+
+Two scope corrections were required before promotion:
+
+1. the exclusion assumes $\gcd(n,u)=1$;
+2. it assumes $[a,b]\subseteq\{1,\ldots,z-1\}$, because $b+1\le z$ is used
+   in the resultant bound.
+
+It does not yet exclude arbitrary Knight-order intervals or the corresponding
+noncoprime cap family. Subject to these corrections, R48–R52 are promoted to
+`constrained-rho-families-results.md` and the theory result index.
+
+This round did not use Layer 2 sign, clearance, parent-anchor, or return
+machinery. The structural operation is instead modular reordering followed by
+an exact discrete derivative. Layer 2 remains a possible way to prove plateau
+or complementary-span control for broader families, but it is not an input to
+the present exclusions.
+
+## Entry 19: Local Cyclotomic And Mahler Exploration
+
+The noncoprime multi-defect direction has an exact componentwise form. For
+
+```math
+f(Y)=\sum_{j=0}^{d-1}\delta_jY^j,
+```
+
+R48 admissibility gives $f(\vartheta)=0\pmod{S_d}$, while
+$\Psi_d(\vartheta)=0\pmod{S_d}$. Factoring
+
+```math
+S_d
+=
+\prod_{\substack{e\mid d\\e>1}}\Phi_e(A,B)
+```
+
+gives the exact component gates
+
+```math
+\Phi_e(A,B)
+\mid
+\operatorname{Res}(f,\Phi_e)
+\qquad(e\mid d,\ e>1).
+```
+
+This is promoted as R53. Zero resultants are not failures of the method: they
+identify exact cyclotomic support patterns that cancel on one homogeneous
+component. Full $S_d$ cancellation still requires compatibility across every
+component. For two unit defects at separation $h$, putting
+$q=d/\gcd(d,h)$ gives the further necessary scalar condition
+
+```math
+S_d
+\mid
+\delta_j^q-(-1)^q\delta_i^q.
+```
+
+The most useful next cyclotomic questions are therefore:
+
+1. classify sparse $f$ sharing a factor with $\Phi_e$;
+2. for a nonzero component resultant, compare its size with
+   $\Phi_e(A,B)$ or isolate a primitive prime divisor whose order is exactly
+   $e$;
+3. group multiple unit-cell defects by identical defect coefficient before
+   treating genuinely different $2$-$3$ monomials;
+4. determine whether the two-defect scalar gate produces another
+   complementary-resultant pair or merely a generalized-Fermat residue debt.
+
+On the coprime side, every R51 polynomial is monic with constant term $1$, so
+its resultant with $X^u-2$ is nonzero. Two exact bounds are now R54:
+
+```math
+|R_J(u)|
+\le
+2^{B_*}(2k+1)^{u/2},
+```
+
+from discrete orthogonality on the circle $|X|=2^{1/u}$, and
+
+```math
+|R_J(u)|
+\le
+3^{B_*}M(Q_J)^u,
+```
+
+from the multiplicative Mahler measure. The first improves the one-interval
+cycle-cone exponent from $0.929$ to less than $0.870$, but it still fails at
+$k=2$: the factor $(2k+1)^{u/2}$ already consumes too much exponential
+budget. Thus coefficient norm alone cannot be the multi-interval mechanism.
+
+At the full cap edge $B_*=z$, a uniform asymptotic Mahler argument would need
+approximately
+
+```math
+M(Q_J)<1.5777.
+```
+
+This is a sharp research target, not a proved estimate, and is strong enough
+that it should be tested before being adopted. The special form
+
+```math
+Q_J(X)=X^{B_*}-(X-1)A_J(X),
+\qquad
+A_J\in\{0,1\}[X],
+```
+
+may support a restricted Mahler theorem, but arbitrary $J$ should not be
+assumed to have uniformly small measure. The alternative theory-agent idea—a
+complementary or reversal polynomial controlled by unused rank span—remains
+open and may be more realistic for large $k$.
+
+No main directions file is changed in this round. The cyclotomic and Mahler
+routes remain recorded here for review, with their exact proved interfaces in
+R53–R54 and their closure debts explicit above.
+
+## Entry 20: Integer-Admissibility Wall Packet
+
+Created the self-contained theory-agent packet
+[`../prompts/ia-wall-2026-07-17.md`](../prompts/ia-wall-2026-07-17.md).
+It asks for a scalable exact-return obstruction and presents the provisional
+classification
+
+```math
+\text{structurally remote / far return}
+\quad\cup\quad
+\text{high return / arithmetically compressed}.
+```
+
+The packet does not assume that high return forces AB structure. It asks the
+agent to prove, sharpen, falsify, or replace that bridge. Its established
+inputs are the exact return defect $E_j=DR_j-\rho_j$, the periodic carry
+cocycle, AB minimax and canonical bridges, Green response, the exact clumped
+floor, triangular address and integer shadow, the finite cycle front, and the
+proved singleton/repeated-block/Knight-interval arithmetic exclusions.
+
+The packet also records the current method boundaries:
+
+```math
+\begin{aligned}
+&\text{fixed-basin floor exclusion fails in terminal critical rows},\\
+&\rho\bmod D\text{ has no observed special zero-residue signature},\\
+&\text{uniform two-interval Mahler size is false},\\
+&\text{finite word realizability is automatic},\\
+&\text{the measured entry/phase mismatch is empirical, not a theorem}.
+\end{aligned}
+```
+
+The three presently ununified coordinate orders are made explicit:
+
+```math
+\text{bridge/Green}
+\quad\leftrightarrow\quad
+\text{Knight/resultant}
+\quad\leftrightarrow\quad
+\text{address/carry/shadow}.
+```
+
+Candidate directions are supplied only for critique: return-defect rigidity,
+a high-return inverse theorem, root-free contact transversality, cylinder
+complexity of mechanical factors, and a change-of-order compression. The
+agent is instructed not to compute, and no output format is imposed.
+
+During the packet audit, repository ER6 was found to be a vacuous pointer to
+a synthesis artifact. The empirical index now defines the canonical
+row-scaled floor quantile, DKW bound, Haar-rooted cylinder, cylinder lift,
+same-cylinder ratio, Haar loss, first-visible entry exponent, and
+candidate-scale gap. ER6 now states five named finite-sample findings with
+their numerical domains and limitations: row-supply fit, two-sided-cylinder
+lift, same-cylinder low-loss bias, first-visible-entry separation, and the
+candidate-scale-gap panel.
+
+No current directions file is changed. The broad wall classification remains
+a theory-agent question until reviewed.
+
+## Entry 21: Repository-Wide Empirical Index Audit
+
+Audited ER1--ER9 against the empirical-results standard:
+
+```math
+\text{named object}
++\text{standalone claim}
++\text{exact domain/population}
++\text{method/arithmetic}
++\text{uncertainty or census status}
++\text{reproduction/provenance}
++\text{interpretation boundary}.
+```
+
+The index now defines and uses the row-scaled floor quantile $C_p$, DKW bound,
+dyadic proxy $H_2$, CF rms ratio $R_{\mathrm{CF}}$, Poisson occupancy error
+$\Delta_{\mathrm{occ}}$, Haar-rooted cylinder $\mathcal C_{H,K}$, cylinder
+lift $\Lambda_{H,K}$, same-cylinder ratio $\mathcal B_C$, Haar loss $L_H$,
+first-visible entry exponent $e_F$, candidate-scale gap
+$G_{\mathrm{scale}}$, closure-load ratio $\chi_{\mathrm{load}}$, clumped-floor
+indicator $B_{\mathrm{clump}}$, singleton Knight residue $K_{n,u}(\delta)$,
+and Mahler exceedance fraction $\widehat p_B(\tau)$.
+
+Substantive corrections found during the audit:
+
+1. ER5 now excludes the all-zero word from its positive-cycle count and states
+   the exact `17` $q_0=1$ primitive rotations over $n=1,2,3,11$.
+2. ER6-A's `matched/seed` quantity is a window rate, not a probability;
+   overlapping windows can make it exceed one.
+3. ER6 now states the exact selected cylinder/cohort records rather than only
+   lift ranges.
+4. Nine stale `working_data/` source paths in the tracked integer-cylinder
+   summary and its generator now point to their existing topic subdirectories.
+
+ER1--ER9 now state their finite domains and quantitative results directly;
+links provide provenance and reproduction rather than mathematical content.
+The phase-mismatch panels remain outside the canonical index: they are carried
+in the IA-wall packet as targeted legacy evidence because their gates and
+minimum-phase transfer have not yet been audited into a standalone uniform
+empirical result.
+
+Verification:
+
+```text
+uv run pytest tests/test_probe_singleton_knight_census.py \
+  tests/test_probe_two_interval_mahler.py -v
+```
+
+passed `10/10`; math-repair checks, Markdown-link resolution, generator/data
+source-path equality, source-path existence, Ruff lint/format checks, and
+`git diff --check` also passed.

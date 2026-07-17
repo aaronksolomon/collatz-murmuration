@@ -3155,6 +3155,608 @@ because Knight reversal compresses its perturbation to two complementary
 three-term polynomials. A higher-rank program must obtain comparable
 compression or combine R47 with geometric/contact restrictions.
 
+### R48 — Noncoprime block-loss and Fourier decomposition
+
+Provenance for R48–R54:
+[`constrained-rho-families-work-03.md`](constrained-rho-families-work-03.md),
+Entries 18–19.
+
+**Status: Proved.** Let $d=\gcd(n,u)>1$ and write
+
+```math
+n=dn_0,
+\qquad
+u=du_0,
+\qquad
+z=dz_0,
+```
+
+with
+
+```math
+A=2^{n_0},
+\qquad
+B=3^{u_0}.
+```
+
+For the reduced mechanical row, put
+
+```math
+\omega_s^{(0)}
+=
+2^{s+\lfloor sz_0/u_0\rfloor}3^{u_0-1-s}.
+```
+
+For $t=ju_0+s$,
+
+```math
+\boxed{
+\omega_{ju_0+s}
+=
+A^jB^{d-1-j}\omega_s^{(0)}.
+}
+```
+
+Let $K^{(0)},\ldots,K^{(d-1)}$ be legal reduced bridges, each with endpoint
+heights zero, and concatenate them by
+
+```math
+L_{ju_0+s}=K_s^{(j)}
+\qquad
+(0\le j<d,\ 0\le s<u_0).
+```
+
+Then $L$ is legal. Define
+
+```math
+\Delta_0(K)
+=
+\sum_{s=0}^{u_0-1}
+\omega_s^{(0)}(1-2^{-K_s}).
+```
+
+The full loss decomposes exactly as
+
+```math
+\boxed{
+\Delta(L)
+=
+\sum_{j=0}^{d-1}
+A^jB^{d-1-j}\Delta_0(K^{(j)}).
+}
+```
+
+Fix a baseline $K$, put
+
+```math
+\delta_j=\Delta_0(K^{(j)})-\Delta_0(K),
+\qquad
+\vartheta=AB^{-1}\pmod{S_d},
+```
+
+and recall
+
+```math
+S_d=\sum_{j=0}^{d-1}A^jB^{d-1-j}.
+```
+
+Since $\gcd(S_d,AB)=1$,
+
+```math
+\boxed{
+S_d\mid\Delta(L)
+\Longleftrightarrow
+\sum_{j=0}^{d-1}\vartheta^j\delta_j
+\equiv0\pmod{S_d}.
+}
+```
+
+**Proof.** The floor identity
+
+```math
+\left\lfloor\frac{(ju_0+s)z}{u}\right\rfloor
+=
+jz_0+\left\lfloor\frac{sz_0}{u_0}\right\rfloor
+```
+
+gives the weight factorization. Periodicity of the mechanical gap word and
+the zero endpoint heights make the concatenation legal. Splitting the loss
+sum into its $d$ blocks proves the first boxed decomposition. Subtract the
+common baseline contribution $S_d\Delta_0(K)$, factor the unit $B^{d-1}$
+modulo $S_d$, and use $A^jB^{-j}=\vartheta^j$. $\square$
+
+R48 removes an arbitrarily complicated common reduced background exactly.
+The remaining arithmetic object is the defect polynomial
+$\sum_j\delta_jY^j$ evaluated at $\vartheta$.
+
+### R49 — Identical unit-cell defects over arbitrary repeated backgrounds
+
+**Status: Proved.** Retain R48. Let $K$ be any legal reduced bridge and assume
+$K+e_p$ is legal. For any nonempty proper subset
+$E\subsetneq\{0,\ldots,d-1\}$, form $L$ using $K+e_p$ in the blocks indexed by
+$E$ and $K$ in every other block. Then
+
+```math
+\boxed{S_d\nmid\Delta(L),}
+```
+
+and consequently
+
+```math
+\boxed{D\nmid F(L).}
+```
+
+Thus no such bridge encodes an integer cycle. The background $K$ and the
+number of defective blocks may both have unbounded support and interval-token
+count.
+
+**Proof.** The reduced defect increment is
+
+```math
+\delta
+=
+\Delta_0(K+e_p)-\Delta_0(K)
+=
+\omega_p^{(0)}2^{-K_p-1}.
+```
+
+Legality of $K+e_p$ makes this an integer $2$-$3$ monomial, hence a unit
+modulo $S_d$. R48 gives
+
+```math
+\Delta(L)
+=
+S_d\Delta_0(K)
++
+\delta
+\sum_{j\in E}A^jB^{d-1-j}.
+```
+
+All summands in $S_d$ are positive. Because $E$ is nonempty and proper,
+
+```math
+0
+<
+\sum_{j\in E}A^jB^{d-1-j}
+<
+S_d.
+```
+
+The proper subsum is nonzero modulo $S_d$; multiplication by the unit
+$\delta$ preserves nonvanishing. R46 then excludes $D\mid F(L)$. $\square$
+
+The one-defective-block theorem is the case $|E|=1$. The proper-subset
+hypothesis is essential: changing every block merely replaces the repeated
+background $K$ by the repeated background $K+e_p$.
+
+### R50 — Coprime Knight-order endpoint derivative
+
+**Status: Proved.** Assume $\gcd(n,u)=1$. Then
+
+```math
+r_t=tz\bmod u
+```
+
+permutes $\{0,\ldots,u-1\}$. Let $\pi$ be its inverse and define the
+Knight-order height profile
+
+```math
+H_r=L_{\pi(r)}.
+```
+
+R47 becomes
+
+```math
+\mathcal P_L(Y)
+=
+\sum_{r=0}^{u-1}Y^{-r-uH_r}.
+```
+
+Partition $[0,u-1]$ into the maximal constant-height runs $[a_j,b_j]$, with
+$H_r=h_j$ on the $j$th run. Then
+
+```math
+\boxed{
+(1-Y^{-1})\mathcal P_L(Y)
+=
+\sum_j
+\left(
+Y^{-a_j-uh_j}
+-
+Y^{-(b_j+1)-uh_j}
+\right).
+}
+```
+
+Moreover,
+
+```math
+\gcd(\gamma-1,D)=1,
+```
+
+so evaluation at the Knight unit gives the lossless endpoint criterion
+
+```math
+\boxed{
+D\mid F(L)
+\Longleftrightarrow
+\sum_j
+\left(
+\gamma^{-a_j-uh_j}
+-
+\gamma^{-(b_j+1)-uh_j}
+\right)
+\equiv0\pmod D.
+}
+```
+
+If $\kappa_{\mathrm K}(L)$ is the number of maximal Knight-order plateaux,
+the endpoint expression has exactly $2\kappa_{\mathrm K}(L)$ terms before
+any accidental cancellation.
+
+**Proof.** Coprimality gives
+$\gcd(z,u)=\gcd(n-u,u)=1$, so the residue ordering is a permutation. Reindex
+R47. On a constant run, the finite geometric identity gives
+
+```math
+(1-Y^{-1})
+\sum_{r=a_j}^{b_j}Y^{-r-uh_j}
+=
+Y^{-a_j-uh_j}-Y^{-(b_j+1)-uh_j}.
+```
+
+If a prime $q$ divided both $\gamma-1$ and $D$, then
+$2\equiv\gamma^u\equiv1\pmod q$, impossible. Thus
+$1-\gamma^{-1}$ is a unit modulo $D$, and R47 gives the criterion. $\square$
+
+R50 is uniform in bridge-order support and interval-token count. Its
+complexity parameter is Knight-order plateau count, not bridge-order rank.
+
+### R51 — Legal low-rank caps and signed endpoint polynomials
+
+**Status: Proved.** Assume $\gcd(n,u)=1$ and let
+
+```math
+\varnothing\ne J\subseteq\{1,\ldots,z-1\}.
+```
+
+Define
+
+```math
+L_t=\mathbf1_J(r_t).
+```
+
+Then $L$ is legal. Write the maximal interval decomposition
+
+```math
+J=\bigsqcup_{\nu=1}^{k}[a_\nu,b_\nu],
+\qquad
+B_*=1+\max J.
+```
+
+Define
+
+```math
+\boxed{
+Q_J(X)
+=
+X^{B_*}
+-
+\sum_{\nu=1}^{k}X^{B_*-a_\nu}
++
+\sum_{\nu=1}^{k}X^{B_*-b_\nu-1}.
+}
+```
+
+Then
+
+```math
+\boxed{
+D\mid F(L)
+\Longleftrightarrow
+Q_J(\gamma)\equiv0\pmod D.
+}
+```
+
+The polynomial $Q_J$ is monic, has constant term $1$, degree
+$B_*\le z$, and has exactly $2k+1$ nonzero coefficients, all in
+$\{-1,1\}$. Equivalently, with
+
+```math
+A_J(X)=\sum_{r\in J}X^{B_*-1-r},
+```
+
+```math
+Q_J(X)=X^{B_*}-(X-1)A_J(X).
+```
+
+**Proof.** A rise $L_t=0$, $L_{t+1}=1$ has
+$r_{t+1}\in\{1,\ldots,z-1\}$. Since
+
+```math
+r_{t+1}=r_t+z-ua_t,
+```
+
+$a_t=0$ would give $r_t=r_{t+1}-z<0$. Hence $a_t=1$, proving bridge
+legality. In Knight order, $H_r=\mathbf1_J(r)$. Since
+$\gamma^{-u}=1/2$,
+
+```math
+\mathcal P_L(\gamma)
+=
+\sum_{r=0}^{u-1}\gamma^{-r}
+-
+\frac12\sum_{r\in J}\gamma^{-r}.
+```
+
+Using the full geometric sum and telescoping each interval gives
+
+```math
+2(1-\gamma^{-1})\mathcal P_L(\gamma)
+=
+1-
+\sum_{\nu=1}^{k}
+\left(\gamma^{-a_\nu}-\gamma^{-(b_\nu+1)}\right).
+```
+
+Multiply by the unit $\gamma^{B_*}$ and use R47 and R50. Maximal disjoint
+intervals have distinct endpoints, so the displayed coefficients do not
+cancel. The alternative form follows by telescoping
+$(X-1)A_J(X)$ over the intervals. $\square$
+
+The family is exponentially large as $J$ varies and includes subfamilies of
+unbounded support, even though its Knight-order description is elementary.
+
+### R52 — Complete coprime exclusion of one low-rank Knight interval
+
+**Status: Proved conditional on the imported Barina $2^{71}$ basin.** Assume
+$\gcd(n,u)=1$ and
+
+```math
+J=[a,b]\subseteq\{1,\ldots,z-1\}.
+```
+
+For the R51 bridge,
+
+```math
+Q_{a,b}(X)
+=
+X^{b+1}-X^{b+1-a}+1.
+```
+
+No such bridge encodes a nontrivial positive integer cycle.
+
+**Proof.** Admissibility would give
+$Q_{a,b}(\gamma)\equiv0\pmod D$ and $\gamma^u\equiv2\pmod D$. Hence
+
+```math
+D
+\mid
+R_{a,b}(u)
+:=
+\operatorname{Res}_X(Q_{a,b}(X),X^u-2).
+```
+
+This resultant is nonzero. Indeed, a common complex root $\alpha$ would be an
+algebraic unit because $Q_{a,b}$ is monic with constant term $1$, whereas
+$\alpha^u=2$ would make $2$ an algebraic unit.
+
+The Euclidean resultant bound gives
+
+```math
+|R_{a,b}(u)|
+\le
+3^{u/2}5^{(b+1)/2}
+\le
+3^{u/2}5^{z/2}.
+```
+
+Put $r=n/u$. On the nontrivial-cycle cone
+$\log_2 3<r<1.585$,
+
+```math
+\frac1n\log_2\left(3^{u/2}5^{z/2}\right)
+=
+\frac{\log_2 3+(r-1)\log_2 5}{2r}
+<0.929.
+```
+
+Thus the resultant lies below the R44 envelope
+$3\cdot2^{0.951n}$. R44's Rhin–Simons–de Weger comparison excludes
+divisibility for $n\ge3423$, and the standalone cycle bound CB-R8 covers
+$n<3423$. $\square$
+
+The coprime and low-rank-cap hypotheses are essential to the proved scope.
+R52 does not exclude arbitrary Knight-order intervals with $b\ge z$, nor does
+it address the corresponding noncoprime family.
+
+### R53 — Cyclotomic component gates for noncoprime multi-defects
+
+**Status: Proved.** Retain R48 and put
+
+```math
+f(Y)=\sum_{j=0}^{d-1}\delta_jY^j,
+\qquad
+\Psi_d(Y)=1+Y+\cdots+Y^{d-1}.
+```
+
+For $e\mid d$, let
+
+```math
+\Phi_e(A,B)=B^{\varphi(e)}\Phi_e(A/B)
+```
+
+denote the homogeneous cyclotomic value. Then
+
+```math
+S_d
+=
+\prod_{\substack{e\mid d\\e>1}}\Phi_e(A,B),
+\qquad
+\Psi_d(\vartheta)\equiv0\pmod{S_d}.
+```
+
+If $S_d\mid\Delta(L)$, then for every $e\mid d$, $e>1$,
+
+```math
+\boxed{
+\Phi_e(A,B)
+\mid
+\operatorname{Res}_Y(f(Y),\Phi_e(Y)).
+}
+```
+
+Thus every nonzero component resultant is a necessary integer for
+multi-defect cancellation. A zero resultant identifies an exact cyclotomic
+cancellation pattern in the defect polynomial rather than an arithmetic size
+obstruction.
+
+For two nonzero defect coefficients $\delta_i,\delta_j$ with $i<j$ that are
+units modulo $S_d$, put
+
+```math
+h=j-i,
+\qquad
+q=\frac{d}{\gcd(d,h)}.
+```
+
+Then $S_d\mid\Delta(L)$ implies the scalar condition
+
+```math
+\boxed{
+S_d
+\mid
+\delta_j^q-(-1)^q\delta_i^q.
+}
+```
+
+**Proof.** Since $B$ is a unit modulo every displayed modulus,
+$B^{d-1}\Psi_d(A/B)=S_d$ gives $\Psi_d(\vartheta)=0\pmod{S_d}$.
+R48 gives $f(\vartheta)=0\pmod{S_d}$. Modulo
+$C_e=\Phi_e(A,B)$, the same element is a common root of $f$ and $\Phi_e$;
+the standard resultant Bézout identity gives the component divisibility.
+
+For two defects, divide
+$\delta_i\vartheta^i+\delta_j\vartheta^j=0$ by the unit
+$\delta_i\vartheta^i$. Since $\vartheta^d=1\pmod{S_d}$,
+$(\vartheta^h)^q=1$. Raising
+$\vartheta^h=-\delta_i\delta_j^{-1}$ to the $q$th power and clearing the unit
+$\delta_j^q$ proves the scalar gate. $\square$
+
+R53 is an exact architecture, not a general exclusion. Its next debt is to
+bound a nonzero component resultant or classify the zero-resultant support
+patterns.
+
+### R54 — Low-rank-cap resultant and Mahler gates
+
+**Status: Proved.** Retain R51. For every nonempty
+$J\subseteq\{1,\ldots,z-1\}$, define
+
+```math
+R_J(u)
+=
+\operatorname{Res}_X(Q_J(X),X^u-2).
+```
+
+Then $R_J(u)\ne0$, and admissibility implies
+
+```math
+\boxed{D\mid R_J(u).}
+```
+
+If $J$ has $k$ rank intervals and $B_*=1+\max J$, then
+
+```math
+\boxed{
+|R_J(u)|
+\le
+2^{B_*}(2k+1)^{u/2}.
+}
+```
+
+If $M(Q_J)$ denotes the multiplicative Mahler measure,
+
+```math
+M(Q_J)
+=
+\prod_{Q_J(\alpha)=0}\max(1,|\alpha|),
+```
+
+then also
+
+```math
+\boxed{
+|R_J(u)|
+\le
+3^{B_*}M(Q_J)^u.
+}
+```
+
+**Proof.** Nonvanishing is the algebraic-unit argument from R52, valid for
+every monic $Q_J$ with constant term $1$. R51 supplies the modular common root
+and hence the divisibility.
+
+Let $R=2^{1/u}$. The roots of $X^u-2$ are $R\zeta$ with $\zeta^u=1$. A
+nonempty cap has $z\ge2$; coprimality of $z$ and $u$, together with $z\le u$,
+then gives $B_*\le z<u$. Discrete orthogonality and the $2k+1$ signed
+coefficients give
+
+```math
+\frac1u\sum_{\zeta^u=1}|Q_J(R\zeta)|^2
+=
+\sum_m|[X^m]Q_J|^2R^{2m}
+\le
+(2k+1)R^{2B_*}.
+```
+
+Geometric-mean–quadratic-mean then yields
+
+```math
+|R_J(u)|
+=
+\prod_{\zeta^u=1}|Q_J(R\zeta)|
+\le
+(2k+1)^{u/2}R^{B_*u}
+=
+2^{B_*}(2k+1)^{u/2}.
+```
+
+Alternatively, if $\alpha$ runs over the $B_*$ roots of $Q_J$, then
+
+```math
+|\alpha^u-2|
+\le
+3\max(1,|\alpha|)^u.
+```
+
+Multiplication gives the Mahler bound. $\square$
+
+For $k=1$, the first bound improves R52's exponent because, with $r=n/u$,
+
+```math
+\frac1n\log_2\left(2^z3^{u/2}\right)
+=
+\frac{r-1+\tfrac12\log_2 3}{r}
+<0.870
+```
+
+on the cycle cone. For general $J$, the Mahler route would give an
+asymptotic exclusion whenever
+
+```math
+B_*\log_2 3+u\log_2M(Q_J)<(1-\epsilon)n
+```
+
+for some fixed $\epsilon>0$. At the worst cap edge $B_*=z$ and
+$n/u<1.585$, this asks approximately for the strong uniform bound
+
+```math
+M(Q_J)<1.5777.
+```
+
+No such uniform Mahler bound is currently proved. The coefficient-norm and
+discrete-circle estimates alone close $k=1$ but not $k\ge2$ uniformly.
+
 The fixed-$m$ recurrence-gcd program and a Layer 2 classification of
 $\operatorname*{argmax}_{i\ne p}C_i^{(p)}$ are not required for singleton
 closure. They may remain useful beyond singletons or for structural
