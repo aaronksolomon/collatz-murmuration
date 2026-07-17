@@ -35,13 +35,15 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $X_{\mathrm{known}}$ | Available verified-basin ceiling | Cycle exclusion | Largest imported starting-value threshold used by this repo; currently $X_{\mathrm{known}}=2^{71}$ from Barina. |
 | $X_{\mathrm{IA}}$ | IA-required basin interface | IA strategy | Starting-value cutoff sufficient for the eventual IA obstruction. The primary target is currently $X_{\mathrm{IA}}=X_{\mathrm{known}}=2^{71}$; a smaller proved cutoff would be an optional strengthening. |
 | $N_0$ | Uniform-obstruction onset | IA strategy | Optional threshold beyond which a proved algebraic obstruction applies. Do not posit a scale in advance; introduce it only if the theorem naturally begins above the imported cycle domain. |
-| $\Delta_{\mathrm{rot}}$ | Root-competition loss | Canonical AB-rooted IA | $F_{r_{\mathrm{AB}}}-\rho_{\min}([g])\ge0$; the nonnegative complement to canonical rooted AB loss in the full minimum-coordinate loss. |
+| $\Delta_{\mathrm{rot}}$ | Root-competition loss | Canonical AB-rooted IA | $F_{r_{\mathrm{AB}}}-\rho_{\min}([\boldsymbol\gamma])\ge0$; the nonnegative complement to canonical rooted AB loss in the full minimum-coordinate loss. |
+| $\boldsymbol\gamma=(\gamma_t)_t$ | Odd-step zero-gap word | AB minimax / constrained $\rho$ / RLL | $\gamma_t$ is the number of zero steps following odd step $t$. Historical results may use $g=(g_t)_t$; $g_j$ is now reserved for the closure gap. The bold vector is distinct from the scalar Knight unit $\gamma$. |
+| $\mathfrak g_j$ | Mechanical support gap | ABC Layer 1 / Layer 2 | $\mathfrak g_j=q_{j+1}-q_j$ for mechanical support positions $q_j=\lfloor jn/u\rfloor$; equivalently the corresponding $\sigma$-increment in the Layer 2 handoff. Historical Layer 1/2 documents may use $g_j$. |
 | $w$ | Rooted parity word / branch word | Words | Binary string with a chosen start. |
 | $[w]$ | Necklace | Words | Cyclic equivalence class obtained by identifying rooted words that differ only by rotation. |
 | $\rho(w)$ | Translation numerator | Rooted branch composition | Unique integer satisfying $2^nT_w(x)=3^u x+\rho(w)$. |
 | $\rho_j(w)$ | Phase-$j$ translation numerator | Cyclic profiles | Translation numerator of rotation rooted at phase $j$. |
 | $(\rho_j(w))_j$ | Translation-numerator profile | Cyclic profiles | A necklace has this profile, not a single rotation-invariant $\rho$. |
-| $\rho_{\min}(w)$ | Minimum rooted translation numerator | AB minimax / local ladder | $\min_j\rho_j(w)=D\cdot m(w)$. |
+| $\rho_{\min}(w)$, $\rho_{\min}([\boldsymbol\gamma])$ | Minimum rooted translation numerator | AB minimax / local ladder | $\min_j\rho_j(w)=\min_iF_i(\boldsymbol\gamma)=D\cdot m(w)$. The word and zero-gap necklace forms name the same rotation-invariant quantity. |
 | $x_{\mathrm{cyc}}$ | Rational cycle coordinate | Cycle equation | $\rho(w)/D$ for the selected root. |
 | $X_j$ | Fixed coordinate | Cyclic fixed-point profile | $\rho_j/D$. |
 | $R_j$ | Cylinder residue | Integer supply | Canonical residue modulo $2^n$ for rooted word $w^{(j)}$. |
@@ -55,13 +57,17 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $m(w)$ | Word floor | Cyclic profile | $\min_j X_j(w)$. |
 | $m_A$ | AB floor | AB baseline | Floor of the AB mechanical necklace. |
 | $h_A(t)$ | Centered AB height | AB baseline | $X_t(\mathrm{AB})-m_A$. |
+| $h_A^0(s)$ | Centered baseline height | ABC Layer 2 clearance algebra | $h_A^0(s)=x_s^0-m_A^0\ge0$, the baseline profile's clearance above its minimum at phase $s$; the superscript distinguishes the Layer 2 baseline from the general AB height $h_A(s)$. Historical Layer 2 results may use $g_s^0$. |
+| $h_A^{\mathrm{cmp}}(t)$ | Comparison height | Parent-anchor endpoint algebra | $x_t-(1+\epsilon)m_A=h_A(t)-\epsilon m_A$, where $\epsilon>0$ is the local clearance-scale parameter, distinct from row excess $\varepsilon$. Earlier Layer 1/2 results may use $h_t$. |
+| $H_i$ | Additive run source | ABC Layer 2 run recurrence | $H_i=6(1-(3/4)^{a_i})$ in $\phi_{i+1}=\Gamma_i\phi_i+H_i$; this source family is distinct from interval symbols. |
+| $\widehat H_t$ | Reindexed additive run source | ABC Layer 2 contraction-gap algebra | $\widehat H_t=H_{i_h+t}$ after rooting the run skeleton at the reflected cut. Earlier results and work ledgers may use the local alias $h_t$. |
 | $G_A^-(w)$ | Centered defect | AB Green / floor loss | Normalized maximum shortfall of the centered word profile below the centered AB profile. |
 | $F_{\mathrm{eff}}(w)$ | Effective no-drop ceiling | Unbounded windows | Minimum of $\rho(w[:t])/(2^t-3^{u_t})$ over the declared positive-denominator prefix set; a one-sided ceiling, not a cycle floor. |
 | $M_{u,z}$ | Mechanical trough numerator | Canonical AB-rooted IA | Translation numerator of the lower-mechanical AB word at its trough; $M_{u,z}=\rho_{\min}(w_A)=Dm_A$. |
 | $\omega_t$ | Mechanical rooted-loss weight | Canonical AB-rooted IA | $\omega_t=2^{t+\lfloor tz/u\rfloor}3^{u-1-t}$; replaces the colliding local notation $c_t$. |
 | $E_i^{(p)}$ | Transported singleton amplitude | Canonical AB-rooted IA | R34's exact numerator decrement at root $i\ne p$ for the legal singleton phase $p$. |
 | $C_i^{(p)}$ | Singleton response contrast | Canonical AB-rooted IA | $E_i^{(p)}-(A_i-M_{u,z})$ in R34; its maximum is the singleton's total numerator loss. |
-| $Z_i$ | Gauge-conjugated Green response | Canonical AB-rooted IA | In R35, $Z_i=A_i/D-2^{-L_i}F_i(g)/D$; it solves the fixed mechanical Green equation. |
+| $Z_i$ | Gauge-conjugated Green response | Canonical AB-rooted IA | In R35, $Z_i=A_i/D-2^{-L_i}F_i(\boldsymbol\gamma)/D$; it solves the fixed mechanical Green equation. |
 | $Z_i^{(p)}$ | Singleton Green column | Canonical AB-rooted IA | Formal half-strength response $\frac12\mathcal G_a^{-1}e_p$ in R36. |
 | $\gamma$ | Knight Bézout monomial unit | Coprime singleton IA | In R38, $\gamma=2^q3^{-k}\pmod D$ for $qu-kn=1$, so $\gamma^u=2$ and $\gamma^n=3$ modulo $D$. |
 | $\Delta_{\mathrm{AB}}^{\mathrm{root}}$ | Canonical rooted AB loss | Canonical AB-rooted IA | $M_{u,z}-F_r$ at a selected maximum-walk AB-floor root.  Do not use $\mathcal D_{\mathrm{AB}}$, which already denotes a defect set in selector-phase work. |
@@ -116,6 +122,12 @@ when the surrounding text defines them clearly.
 | $\mathcal H_i$ | $\mathcal C_i$ | Atlas sketches | Use cell notation for atlas objects. |
 | bare $\lambda$ for both $\log_2 3$ and $2^n/3^u$ | $\lambda_3$ and $\Lambda_{n,u}$ | Cycle bounds / IA / RLL | Historical files use both meanings; new canonical prose must distinguish them. |
 | $c_t$ for mechanical AB weights | $\omega_t$ | Early constrained-$\rho$ notes | $c_j$ is reserved for precision bits in integer-supply work. |
+| $g=(g_t)_t$ for an odd-step zero-gap word | $\boldsymbol\gamma=(\gamma_t)_t$ | AB minimax / constrained $\rho$ / RLL results before the 2026-07-17 repair | Keeps $g_j$ exclusively available for the closure gap $(R_j-X_j)/H$. Archived documents and earlier work-ledger entries retain the historical form. |
+| $R(g)$ or $R(\boldsymbol\gamma)$ for the minimum rooted numerator | $\rho_{\min}([\boldsymbol\gamma])$ | Constrained-$\rho$ / RLL results before the 2026-07-17 repair | Keeps $R_j$ and $R(W)$ exclusively available for parity-cylinder residues. Archived documents and earlier work-ledger entries retain the historical form. |
+| $g_j$ for the Beatty/Sturmian support gap $q_{j+1}-q_j$ | $\mathfrak g_j$ | ABC Layer 1/2 results before the 2026-07-17 repair | Keeps plain $g_j$ exclusively available for the closure gap $(R_j-X_j)/H$. Archived documents and earlier work-ledger entries retain the historical form. |
+| $g_s^0=x_s^0-m_A^0$ for baseline clearance | $h_A^0(s)$ | ABC Layer 2 results before the 2026-07-17 repair | The quantity is a centered baseline height, not a closure gap or support gap. Archived documents and earlier work-ledger entries retain the historical form. |
+| $h_t=x_t-(1+\epsilon)m_A$ for parent-anchor comparison height | $h_A^{\mathrm{cmp}}(t)$ | ABC Layer 1/2 results before the 2026-07-17 repair | Places the quantity in the canonical AB height family and distinguishes it from other local height sequences. Archived documents and earlier work-ledger entries retain the historical form. |
+| $h_t=H_{i_h+t}$ for the reindexed run source | $\widehat H_t=H_{i_h+t}$ | ABC Layer 2 contraction-gap algebra before the 2026-07-17 repair | Keeps lowercase $h$ for centered heights and uppercase $H$ for additive run sources. Archived documents and earlier work-ledger entries retain the historical form. |
 | $\mathcal D_{\mathrm{AB}}$ for rooted loss | $\Delta_{\mathrm{AB}}^{\mathrm{root}}$ | 2026-07-14 synthesis and early ledger entries | $\mathcal D_{\mathrm{AB}}(f,C_{\mathrm{AB}})$ already names a defect set in selector-phase work. |
 | $X_{\mathrm{ver}}$ used for both the available and required basin bounds | $X_{\mathrm{known}}$ and $X_{\mathrm{IA}}$ | Early 2026-07-14 strategy notes | Separate the imported verification ceiling from the cutoff sufficient for IA closure. |
 | `affine accumulator` | translation numerator | Older rho/cycle explainers | Keep `rooted cycle numerator` only in cycle-equation context. |

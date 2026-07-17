@@ -46,8 +46,12 @@ domain. A genuine Layer 0 survivor row is not a default computational target.
 | $M_{u,z}$ | $M_{u,z}$ | No collision after explicit definition | Canonical and reserved |
 | $r_{u,z}$, $\alpha_{u,z}$ | local symbols only | No need for project-wide reservation yet | Retain locally |
 | $L_t$ for bridge height | scoped constrained-$\rho$ notation | Several historical local uses exist, but no current central collision has been promoted | Revisit if bridge theory moves into general IA prose |
-| $g_t$ for a zero-gap word | scoped gap-word notation | $g_j$ is reserved for closure gap in integer-supply work | Prefer bold $\mathbf g$ plus an explicit scope; reconsider before general propagation |
-| $R(g)$ for minimum rooted numerator | $\rho_{\min}([g])$ in general IA prose | Capital $R_j$ is reserved for cylinder residues | Current constrained module may retain local $R$ only with an explicit definition |
+| $g=(g_t)_t$ for an odd-step zero-gap word | $\boldsymbol\gamma=(\gamma_t)_t$ | $g_j$ is reserved for closure gap in integer-supply work | Canonical repair adopted 2026-07-17; propagate through current results, indexes, prompts, proofs, directions, and summaries while preserving archives and earlier ledger entries |
+| $R(g)$ or $R(\boldsymbol\gamma)$ for minimum rooted numerator | $\rho_{\min}([\boldsymbol\gamma])$ | Capital $R_j$ and $R(W)$ are reserved for cylinder residues | Canonical repair adopted 2026-07-17; current results, indexes, proofs, directions, and prompts use $\rho_{\min}$ while archives and earlier ledger entries retain historical $R$ |
+| $g_j$ for the Layer 1/2 mechanical support gap | $\mathfrak g_j$ | Plain $g_j$ is reserved for the closure gap | Canonical repair adopted 2026-07-17; propagate through current Layer 1/2 results, proofs, directions, and summaries while preserving archives and earlier ledger entries |
+| $g_s^0=x_s^0-m_A^0$ for Layer 2 baseline clearance | $h_A^0(s)$ | This is a centered baseline height, parallel to $h_A(t)$, rather than a gap-word or closure-gap variable | Canonical repair adopted 2026-07-17; propagate through current Layer 2 results and proofs while preserving ledgers and archives |
+| $h_t=x_t-(1+\epsilon)m_A$ for the parent-anchor comparison height | $h_A^{\mathrm{cmp}}(t)$ | Places the shifted threshold in the canonical AB height family and separates it from unrelated local $h_t$ sequences | Canonical repair adopted 2026-07-17 in current Layer 1/2 results and proofs; preserve ledgers and archives |
+| $h_t=H_{i_h+t}$ for the reindexed Layer 2 run source | $\widehat H_t=H_{i_h+t}$ | The quantity is an additive source, not a profile height; uppercase $H$ already names the source family | Canonical repair adopted 2026-07-17 in current results; preserve ledgers and archives |
 
 ## Term Audit
 
