@@ -16,7 +16,7 @@ cycle in any Layer 0 survivor row.
 
 **Why I01.b and I01.c are not debts here.**  In the general-cycle framing,
 I01.b and I01.c were needed to show that an *arbitrary* integer-cycle word
-produces coordinates in $H_p$.  For the narrow proof, the input word is fixed
+produces coordinates in $\mathcal A_p$.  For the narrow proof, the input word is fixed
 as the AB mechanical necklace $A(n,u)$.  Two things are then immediate:
 
 - *Parent selection (was I01.b)*: $A(n,u)$'s Beatty support positions directly
@@ -24,10 +24,10 @@ as the AB mechanical necklace $A(n,u)$.  Two things are then immediate:
   satisfying $Qn - Pu = 1$ from $A(n,u)$'s support-gap structure.  No
   additional proof is needed.
 
-- *Witness transport (was I01.c)*: The Layer 2 interval $H_p$ is constructed
+- *Witness transport (was I01.c)*: The Layer 2 interval $\mathcal A_p$ is constructed
   around the AB word's own parent-anchor data.  If $A(n,u)$ is a cycle parity
   word, the cycle integer coordinates are determined by the cycle equations on
-  that specific word, and the active-phase coordinate $x_p$ lies in $H_p$ by
+  that specific word, and the active-phase coordinate $x_p$ lies in $\mathcal A_p$ by
   the definition of parent-anchor admissibility for $A(n,u)$.  This is
   definitional, not a transport theorem.
 
@@ -43,10 +43,10 @@ Assume A(n,u) is a cycle parity word.
     ├─ L1.3, L1.5: A(n,u)'s Beatty structure exhibits parent P/Q
     │              with Qn−Pu=1; parent-anchor data is directly available
     │
-    ├─ Layer 2 setup: cycle integers on A(n,u) place x_p ∈ H_p,
-    │                 so H_p ≠ ∅
+    ├─ Layer 2 setup: cycle integers on A(n,u) place x_p ∈ \mathcal A_p,
+    │                 so \mathcal A_p ≠ ∅
     │
-    └─ Layer 2 obstruction: under remaining debts, H_p = ∅
+    └─ Layer 2 obstruction: under remaining debts, \mathcal A_p = ∅
                              — contradiction.
 ```
 
@@ -136,7 +136,7 @@ Set $r = n/u$, $s = r-1$.  Define support positions and gaps:
 ```math
 q_j = \lfloor jn/u \rfloor,
 \qquad
-g_j = q_{j+1} - q_j,
+\mathfrak g_j = q_{j+1} - q_j,
 \qquad
 d_j = jn - q_j u,
 \qquad
@@ -214,8 +214,8 @@ $A(n,u)$ is assumed to be a cycle parity word.  Then:
 
 3. The cycle integer coordinates on parity word $A(n,u)$ determine a minimum
    coordinate $x_{\min}$ and an active-phase coordinate $x_p$.  By the
-   definition of $H_p$ as the Layer 2 admissibility interval for $A(n,u)$'s
-   parent-anchor data, $x_p \in H_p$, hence $H_p \ne \varnothing$.
+   definition of $\mathcal A_p$ as the Layer 2 admissibility interval for $A(n,u)$'s
+   parent-anchor data, $x_p \in \mathcal A_p$, hence $\mathcal A_p \ne \varnothing$.
 
 Point 3 is a direct consequence of the cycle assumption on $A(n,u)$ and the
 definitions — not a transport theorem requiring a separate proof.
@@ -227,7 +227,7 @@ definitions — not a transport theorem requiring a separate proof.
 **Canonical label:** IAP-L2-FP.  Full detail: `abc-layer2-formal-proof.md`.
 
 Given the parent-anchor data from the narrow handoff above, Layer 2 proves
-$H_p = \varnothing$ — contradicting point 3 of the narrow handoff.  This is the
+$\mathcal A_p = \varnothing$ — contradicting point 3 of the narrow handoff.  This is the
 obstruction.  Several internal results are proved; remaining open debts are
 listed in §Open Debts below.
 
@@ -254,7 +254,7 @@ $t = 2$, $b = p+h$.
 \;\Longrightarrow\;
 \Gamma^{\mathrm{ctr}}_{p,2} > 0
 \;\Longrightarrow\;
-H_p = \varnothing.
+\mathcal A_p = \varnothing.
 ```
 
 It suffices to prove $\Psi(h) < 0$.
@@ -346,7 +346,7 @@ or good-cross.
 Under the parent-anchor data and three closure hypotheses:
 
 ```math
-H_p = \varnothing.
+\mathcal A_p = \varnothing.
 ```
 
 ### L2-G2 — Narrow AB obstruction corollary
@@ -356,7 +356,7 @@ H_p = \varnothing.
 *Proof sketch.*  Assume $A(n,u)$ is a cycle parity word.  L0.6 places the row
 in the survivor strip; L1.14 places it in the near-critical window.  The narrow
 handoff (§Part II) gives parent-anchor data directly from $A(n,u)$'s structure
-and infers $H_p \ne \varnothing$.  L2-G1 (conditional) gives $H_p = \varnothing$.
+and infers $\mathcal A_p \ne \varnothing$.  L2-G1 (conditional) gives $\mathcal A_p = \varnothing$.
 Contradiction.  Therefore $A(n,u)$ is not a cycle parity word.
 
 ---
@@ -395,11 +395,11 @@ transported source-mass, and drift-spike.
        L1.1–L1.12 (proved): A(n,u) support-gap, Beatty parent P/Q
                            │
    Narrow handoff (direct from A(n,u) structure — no I01.b/I01.c)
-       exhibits parent-anchor data; cycle assumption → H_p ≠ ∅
+       exhibits parent-anchor data; cycle assumption → \mathcal A_p ≠ ∅
                            │
            L2-A1: parent-anchor setup (IAP-ABM-FP supplies m_A)
                            │
-           L2-B1–B2 (proved): H_p=∅ ⟸ Ψ(h)<0
+           L2-B1–B2 (proved): \mathcal A_p=∅ ⟸ Ψ(h)<0
                            │
        L2-C1–C7 (proved): Green response, repointed obstruction
                            │

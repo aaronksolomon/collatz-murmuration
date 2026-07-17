@@ -13,6 +13,10 @@ this canonical merged proof.  This file therefore continues to list N.a,
 N.b, and P.a as open integration debts.  LB, B0, and TC remain substantive
 open/conditional debts.  The final AB exclusion remains conditional.
 
+**Notation repair (2026-07-17).** This proof now writes the determinant parent
+as $U_{\mathrm{par}}/V_{\mathrm{par}}$. Earlier AB Layer 1/2 drafts often used
+$P/Q$ for the same parent pair.
+
 ---
 
 ## Conditional Theorem Target
@@ -31,12 +35,13 @@ of a nontrivial positive integer Collatz cycle with row $(n,u)$.
 
 - **Layer 1** shows the survivor strip forces $3/2 < n/u < 8/5$, and in this
   window the Beatty structure of $A(n,u)$ directly exhibits a determinant-one
-  parent fraction $P/Q$ with all associated parent-anchor data
-  $(P, Q, \Delta, \Pi_*, C_*, h, p, b, t, \chi_{\mathrm{rab}})$.  The
+  parent pair $U_{\mathrm{par}}/V_{\mathrm{par}}$ with all associated
+  parent-anchor data
+  $(U_{\mathrm{par}}, V_{\mathrm{par}}, \Delta, \Pi_*, C_*, h, p, b, t, \chi_{\mathrm{rab}})$.  The
   cycle assumption on $A(n,u)$ places the active-phase coordinate $x_p$ inside
-  the parent-anchor admissibility interval $H_p$, so $H_p \ne \varnothing$.
+  the parent-anchor admissibility interval $\mathcal A_p$, so $\mathcal A_p \ne \varnothing$.
 
-- **Layer 2** proves $H_p = \varnothing$.  This contradicts $H_p \ne
+- **Layer 2** proves $\mathcal A_p = \varnothing$.  This contradicts $\mathcal A_p \ne
   \varnothing$ and so $A(n,u)$ cannot be a cycle parity word.
 
 **Scope.**  The proof covers $A(n,u)$ and its rooted rotations.  Cyclic words
@@ -252,7 +257,7 @@ gaps by
 ```math
 q_j=\left\lfloor\frac{jn}{u}\right\rfloor,
 \qquad
-g_j=q_{j+1}-q_j.
+\mathfrak g_j=q_{j+1}-q_j.
 ```
 
 ---
@@ -262,7 +267,7 @@ g_j=q_{j+1}-q_j.
 **Theorem.**  Let $(n,u)$ be a row with $1<r=n/u<2$ and $s=r-1$.  Then
 
 ```math
-g_j=1+\mathbf 1_{\{\{jr\}\ge 1-s\}}.
+\mathfrak g_j=1+\mathbf 1_{\{\{jr\}\ge 1-s\}}.
 ```
 
 Setting $\theta_j=\{jr\}=d_j/u$ with $d_j=jn-q_j u$, every finite centered
@@ -277,7 +282,7 @@ w\text{ occurs at }j
 
 **Proof.**
 
-1. By definition, $q_j=\lfloor jr\rfloor$ and $g_j=\lfloor(j+1)r\rfloor-\lfloor jr\rfloor$.
+1. By definition, $q_j=\lfloor jr\rfloor$ and $\mathfrak g_j=\lfloor(j+1)r\rfloor-\lfloor jr\rfloor$.
 
 2. Write $jr=\lfloor jr\rfloor+\theta_j$ with $0\le\theta_j<1$.
 
@@ -287,7 +292,7 @@ w\text{ occurs at }j
 
 5. Since $0<s<1$: $\lfloor\theta_j+s\rfloor=0$ if $\theta_j<1-s$; else $=1$.
 
-6. Thus $g_j=1+\mathbf 1_{\{\theta_j\ge1-s\}}$.
+6. Thus $\mathfrak g_j=1+\mathbf 1_{\{\theta_j\ge1-s\}}$.
 
 7. Next, $jn/u=q_j+\theta_j$, so $d_j=jn-q_ju=u\theta_j$, giving $\theta_j=d_j/u$.
 
@@ -373,56 +378,73 @@ adjacent half-open intervals whose union is $[3u-2n,5u-3n)$. $\square$
 
 ### L1.5 — Determinant-One Parent Forcing
 
-**Theorem.**  Let $P/Q$ satisfy $Qn-Pu=1$.  At support index $j=Q+1$, the
-main-cylinder depth is $\delta=1$.  If $M=8u-5n>1$, then $2212121$ occurs at
-$j=Q+1$.  Moreover $q_{Q+1}=P+1$, and with $p=P+2$, we have $p-1=q_{Q+1}$.
+**Theorem.**  Let $U_{\mathrm{par}}/V_{\mathrm{par}}$ satisfy
+$V_{\mathrm{par}}n-U_{\mathrm{par}}u=1$.  At support index
+$j=V_{\mathrm{par}}+1$, the main-cylinder depth is $\delta=1$.  If $M=8u-5n>1$,
+then $2212121$ occurs at $j=V_{\mathrm{par}}+1$.  Moreover
+$q_{V_{\mathrm{par}}+1}=U_{\mathrm{par}}+1$, and with
+$p=U_{\mathrm{par}}+2$, we have $p-1=q_{V_{\mathrm{par}}+1}$.
 
 **Proof.**
 
-1. In L1.3, $\delta=Jn-Pu$ with $J=j-1$.  For $j=Q+1$, $J=Q$, so
-   $\delta=Qn-Pu=1$.
+1. In L1.3, $\delta=Jn-Pu$ with $J=j-1$.  For
+   $j=V_{\mathrm{par}}+1$, $J=V_{\mathrm{par}}$, so
+   $\delta=V_{\mathrm{par}}n-U_{\mathrm{par}}u=1$.
 
-2. If $M>1$, then $0\le1<M$, so by L1.3, $2212121$ occurs at $j=Q+1$.
+2. If $M>1$, then $0\le1<M$, so by L1.3, $2212121$ occurs at
+   $j=V_{\mathrm{par}}+1$.
 
-3. From $Qn-Pu=1$, $(Q+1)n/u=P+(n+1)/u$.
+3. From $V_{\mathrm{par}}n-U_{\mathrm{par}}u=1$,
+   $(V_{\mathrm{par}}+1)n/u=U_{\mathrm{par}}+(n+1)/u$.
 
 4. In the Layer 1 window with $u\ge3$: $1<(n+1)/u<8/5+1/3<2$, so
    $\lfloor(n+1)/u\rfloor=1$.
 
-5. Therefore $q_{Q+1}=\lfloor(Q+1)n/u\rfloor=P+1$.
+5. Therefore
+   $q_{V_{\mathrm{par}}+1}=\lfloor(V_{\mathrm{par}}+1)n/u\rfloor=U_{\mathrm{par}}+1$.
 
-6. With $p=P+2$: $p-1=P+1=q_{Q+1}$. $\square$
+6. With $p=U_{\mathrm{par}}+2$:
+   $p-1=U_{\mathrm{par}}+1=q_{V_{\mathrm{par}}+1}$. $\square$
 
 ---
 
 ### L1.6 — Determinant-One Semiconvergent Chains
 
-**Theorem.**  Fix parent $P/Q$ and seed row $(A,B)$ with $QA-PB=1$.  Define
-$(n_k,u_k)=(A+kP,B+kQ)$.  Then $Qn_k-Pu_k=1$ for all $k$, and
+**Theorem.**  Fix parent $U_{\mathrm{par}}/V_{\mathrm{par}}$ and seed row
+$(A,B)$ with $V_{\mathrm{par}}A-U_{\mathrm{par}}B=1$.  Define
+$(n_k,u_k)=(A+kU_{\mathrm{par}},B+kV_{\mathrm{par}})$.  Then
+$V_{\mathrm{par}}n_k-U_{\mathrm{par}}u_k=1$ for all $k$, and
 
 ```math
-M_k=8u_k-5n_k=(8B-5A)+k(8Q-5P).
+M_k=8u_k-5n_k=(8B-5A)+k(8V_{\mathrm{par}}-5U_{\mathrm{par}}).
 ```
 
-If $P/Q<8/5$, then $M_k$ grows linearly with $k$.
+If $U_{\mathrm{par}}/V_{\mathrm{par}}<8/5$, then $M_k$ grows linearly with $k$.
 
 **Proof.**
 
-1. $Qn_k-Pu_k=Q(A+kP)-P(B+kQ)=QA-PB=1$.
+1. $V_{\mathrm{par}}n_k-U_{\mathrm{par}}u_k
+   =V_{\mathrm{par}}(A+kU_{\mathrm{par}})
+   -U_{\mathrm{par}}(B+kV_{\mathrm{par}})
+   =V_{\mathrm{par}}A-U_{\mathrm{par}}B=1$.
 
-2. $M_k=8(B+kQ)-5(A+kP)=(8B-5A)+k(8Q-5P)$.
+2. $M_k=8(B+kV_{\mathrm{par}})-5(A+kU_{\mathrm{par}})
+   =(8B-5A)+k(8V_{\mathrm{par}}-5U_{\mathrm{par}})$.
 
-3. Coefficient of $k$ is $8Q-5P>0$ iff $P/Q<8/5$. $\square$
+3. Coefficient of $k$ is $8V_{\mathrm{par}}-5U_{\mathrm{par}}>0$ iff
+   $U_{\mathrm{par}}/V_{\mathrm{par}}<8/5$. $\square$
 
 ---
 
 ### L1.7 — Positive-Defect Determinant Perturbation
 
-**Theorem.**  Start from $Qn-Pu=1$.  For $\Delta\ge0$, set $u_\Delta=u-\Delta$.
+**Theorem.**  Start from $V_{\mathrm{par}}n-U_{\mathrm{par}}u=1$.  For
+$\Delta\ge0$, set $u_\Delta=u-\Delta$.
 Then
 
 ```math
-\delta_\Delta=Qn-Pu_\Delta=1+P\Delta,
+\delta_\Delta=V_{\mathrm{par}}n-U_{\mathrm{par}}u_\Delta
+=1+U_{\mathrm{par}}\Delta,
 \qquad
 M_\Delta=8u_\Delta-5n=M_0-8\Delta.
 ```
@@ -432,7 +454,9 @@ to $(P+8)\Delta<M_0-1$.
 
 **Proof.**
 
-1. $Qn-Pu_\Delta=Qn-P(u-\Delta)=1+P\Delta$.
+1. $V_{\mathrm{par}}n-U_{\mathrm{par}}u_\Delta
+   =V_{\mathrm{par}}n-U_{\mathrm{par}}(u-\Delta)
+   =1+U_{\mathrm{par}}\Delta$.
 
 2. $M_\Delta=(8u-5n)-8\Delta=M_0-8\Delta$.
 
@@ -479,7 +503,7 @@ where
 k_{\mathrm{cyl}}(\Delta)
 =
 \left\lfloor
-\frac{(P+8)\Delta+1-(8B-5A)}{8Q-5P}
+\frac{(U_{\mathrm{par}}+8)\Delta+1-(8B-5A)}{8V_{\mathrm{par}}-5U_{\mathrm{par}}}
 \right\rfloor+1.
 ```
 
@@ -489,7 +513,7 @@ The same row re-enters the CF-small branch when $k\ge k_{\mathrm{CFsmall}}(\Delt
 k_{\mathrm{CFsmall}}(\Delta)
 =
 \left\lfloor
-P\Delta+\frac{Q+\Delta-B}{Q}
+ U_{\mathrm{par}}\Delta+\frac{V_{\mathrm{par}}+\Delta-B}{V_{\mathrm{par}}}
 \right\rfloor+1.
 ```
 
@@ -498,14 +522,16 @@ in the same-cylinder, non-CF-small arrival region.
 
 **Proof.**
 
-1. By L1.6, $M_k=(8B-5A)+k(8Q-5P)$.
+1. By L1.6, $M_k=(8B-5A)+k(8V_{\mathrm{par}}-5U_{\mathrm{par}})$.
 
-2. By L1.7, same-cylinder no-wrap iff $(P+8)\Delta<M_k-1$, i.e.
-   $k>[(P+8)\Delta+1-(8B-5A)]/(8Q-5P)$.  The least integer satisfying the
+2. By L1.7, same-cylinder no-wrap iff
+   $(U_{\mathrm{par}}+8)\Delta<M_k-1$, i.e.
+   $k>[(U_{\mathrm{par}}+8)\Delta+1-(8B-5A)]/(8V_{\mathrm{par}}-5U_{\mathrm{par}})$.  The least integer satisfying the
    strict inequality is $k_{\mathrm{cyl}}(\Delta)$.
 
 3. CF-small is $\delta_\Delta J<u_{k,\Delta}$, i.e.
-   $(1+P\Delta)Q<B+kQ-\Delta$, i.e. $k>P\Delta+(Q+\Delta-B)/Q$.  The least
+   $(1+U_{\mathrm{par}}\Delta)V_{\mathrm{par}}<B+kV_{\mathrm{par}}-\Delta$,
+   i.e. $k>U_{\mathrm{par}}\Delta+(V_{\mathrm{par}}+\Delta-B)/V_{\mathrm{par}}$.  The least
    such integer is $k_{\mathrm{CFsmall}}(\Delta)$. $\square$
 
 ---
@@ -549,9 +575,11 @@ A_{p,t}=2^{\ell_t}\Pi_p-2^{\ell_p}\Pi_t,
 \qquad
 B_{p,t}=-c_t\Pi_p+c_p\Pi_t,
 \qquad
+h_A^{\mathrm{cmp}}(t)=x_t-(1+\epsilon)m_A,
+\qquad
 \Phi^{\mathbb Z}_{p,t}
 =
-A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_t.
+A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t).
 ```
 
 **Theorem.**  The real endpoint expression is
@@ -572,44 +600,47 @@ same cleared expression in the real cap endpoint gives the displayed real form. 
 
 ### L1.12 — Parent-Anchor Factorization
 
-**Theorem.**  Let $(n,u)$ be a determinant-one row with parent $P/Q$ and active
-phase $p=P+2$, comparison anchor $t=2$, and fixed segment $2\to p$ with data
-$(P,O_*,C_*)$ and $\Pi_*=3^{O_*}$.  Then
+**Theorem.**  Let $(n,u)$ be a determinant-one row with parent
+$U_{\mathrm{par}}/V_{\mathrm{par}}$ and active
+phase $p=U_{\mathrm{par}}+2$, comparison anchor $t=2$, and fixed segment
+$2\to p$ with data
+$(U_{\mathrm{par}},O_*,C_*)$ and $\Pi_*=3^{O_*}$.  Then
 
 ```math
-q_2(Q)=\frac{2^P q_p(Q)-C_*}{\Pi_*},
+q_2(Q)=\frac{2^{U_{\mathrm{par}}} q_p(Q)-C_*}{\Pi_*},
 \qquad
 q_2(Q_p^{\mathrm{cap}})
 =
-\frac{2^P m_A-C_*}{\Pi_*},
+\frac{2^{U_{\mathrm{par}}} m_A-C_*}{\Pi_*},
 \qquad
-A_{P+2,2}
+A_{U_{\mathrm{par}}+2,2}
 =
-2^h\Pi_{P+2}(2^P-\Pi_*),
+2^h\Pi_{U_{\mathrm{par}}+2}(2^{U_{\mathrm{par}}}-\Pi_*),
 ```
 
 where $h=b-p$.
 
 **Proof.**
 
-1. Iterating the accelerated affine transport from phase $2$ to $p=P+2$ over
-   $P$ steps gives $q_p(Q)=(\Pi_*q_2(Q)+C_*)/2^P$.  Solving for $q_2(Q)$
+1. Iterating the accelerated affine transport from phase $2$ to
+   $p=U_{\mathrm{par}}+2$ over $U_{\mathrm{par}}$ steps gives
+   $q_p(Q)=(\Pi_*q_2(Q)+C_*)/2^{U_{\mathrm{par}}}$.  Solving for $q_2(Q)$
    yields the first formula.
 
 2. At the real cap endpoint $q_p(Q_p^{\mathrm{cap}})=m_A$, the second formula
    follows.
 
 3. For the coefficient: $A_{p,2}=2^{\ell_2}\Pi_p-2^{\ell_p}\Pi_2$.  Since
-   $\ell_2=\ell_p+P$ and $\Pi_2=\Pi_*\Pi_p$:
+   $\ell_2=\ell_p+U_{\mathrm{par}}$ and $\Pi_2=\Pi_*\Pi_p$:
 
    ```math
-   A_{P+2,2}
+   A_{U_{\mathrm{par}}+2,2}
    =
-   2^{\ell_p+P}\Pi_p-2^{\ell_p}\Pi_*\Pi_p
+   2^{\ell_p+U_{\mathrm{par}}}\Pi_p-2^{\ell_p}\Pi_*\Pi_p
    =
-   2^{\ell_p}\Pi_p(2^P-\Pi_*)
+   2^{\ell_p}\Pi_p(2^{U_{\mathrm{par}}}-\Pi_*)
    =
-   2^h\Pi_{P+2}(2^P-\Pi_*).
+   2^h\Pi_{U_{\mathrm{par}}+2}(2^{U_{\mathrm{par}}}-\Pi_*).
    ```
    $\square$
 
@@ -618,31 +649,39 @@ where $h=b-p$.
 ### L1.13 — Layer 1 Interface Summary
 
 **Proposition.**  Let $(n,u)$ be an admissible row with $3/2<n/u<8/5$.  Set
-$r=n/u$, $s=r-1$, $q_j=\lfloor jn/u\rfloor$, $g_j=q_{j+1}-q_j$, $d_j=jn-q_ju$.
+$r=n/u$, $s=r-1$, $q_j=\lfloor jn/u\rfloor$, $\mathfrak g_j=q_{j+1}-q_j$, $d_j=jn-q_ju$.
 For a support index $j$, set $J=j-1$, $P=q_j-1$, $\delta=Jn-Pu$, $M=8u-5n$.
 
 The following conclusions hold.
 
-1. **Rotation coding (L1.1):** $g_j=1+\mathbf 1_{\{\{jr\}\ge1-s\}}$.
+1. **Rotation coding (L1.1):** $\mathfrak g_j=1+\mathbf 1_{\{\{jr\}\ge1-s\}}$.
 
 2. **Cylinder selection (L1.2):** $w$ occurs at $j$ iff $0\le d_j-uA_w(s)<u(B_w(s)-A_w(s))$.
 
 3. **Main-cylinder determinant address (L1.3):** $2212121$ occurs at $j$ iff $0\le Jn-Pu<8u-5n$.
 
-4. **Determinant-one parent address (L1.5):** If $Qn-Pu=1$ and $8u-5n>1$, then $2212121$ occurs at $j=Q+1$ with $p=P+2$ and $p-1=q_{Q+1}$.
+4. **Determinant-one parent address (L1.5):** If
+   $V_{\mathrm{par}}n-U_{\mathrm{par}}u=1$ and $8u-5n>1$, then $2212121$
+   occurs at $j=V_{\mathrm{par}}+1$ with $p=U_{\mathrm{par}}+2$ and
+   $p-1=q_{V_{\mathrm{par}}+1}$.
 
-5. **Positive-defect perturbation (L1.7):** If $Qn-Pu=1$ and $u_\Delta=u-\Delta$, then $Qn-Pu_\Delta=1+P\Delta$ and $8u_\Delta-5n=(8u-5n)-8\Delta$.
+5. **Positive-defect perturbation (L1.7):** If
+   $V_{\mathrm{par}}n-U_{\mathrm{par}}u=1$ and $u_\Delta=u-\Delta$, then
+   $V_{\mathrm{par}}n-U_{\mathrm{par}}u_\Delta=1+U_{\mathrm{par}}\Delta$ and
+   $8u_\Delta-5n=(8u-5n)-8\Delta$.
 
 6. **CF-small classification (L1.10):** If $\delta J<u$, then $|n/u-P/J|<1/J^2$.
 
-7. **Parent-anchor transport (L1.12):** With $p=P+2$ and anchor $t=2$:
+7. **Parent-anchor transport (L1.12):** With $p=U_{\mathrm{par}}+2$ and
+   anchor $t=2$:
 
    ```math
    q_2(Q)=\frac{2^Pq_p(Q)-C_*}{\Pi_*},
    \quad
    q_2(Q_p^{\mathrm{cap}})=\frac{2^Pm_A-C_*}{\Pi_*},
    \quad
-   A_{P+2,2}=2^h\Pi_{P+2}(2^P-\Pi_*).
+   A_{U_{\mathrm{par}}+2,2}
+   =2^h\Pi_{U_{\mathrm{par}}+2}(2^{U_{\mathrm{par}}}-\Pi_*).
    ```
 
 If $(n,u)$ supports a nontrivial positive integer Collatz cycle, then in
@@ -691,7 +730,8 @@ the Layer 1 near-critical window.
 **Status: Proved for AB mechanical word; open for general cycle words.**
 
 In the narrow scope of this theorem (where the cycle word is required to be
-the AB mechanical necklace $A(n,u)$), the parent $P/Q$ is exhibited directly
+the AB mechanical necklace $A(n,u)$), the parent
+$U_{\mathrm{par}}/V_{\mathrm{par}}$ is exhibited directly
 from $A(n,u)$'s Beatty structure (L1.3 + L1.5), so no general cycle-import
 handoff is needed.  The general handoff obligations I01.b and I01.c remain
 open for non-AB cycle words; see L2-HC1.
@@ -699,18 +739,18 @@ open for non-AB cycle words; see L2-HC1.
 **Layer 1 → Layer 2 handoff.**  Assume $A(n,u)$ is a cycle parity word with
 row $(n,u)$.  By L0.6 and L1.14, the row is in the Layer 1 window.  By L1.5
 and L1.13, the Beatty structure of $A(n,u)$ directly exhibits the parent
-fraction $P/Q$ and the full parent-anchor tuple
+pair $U_{\mathrm{par}}/V_{\mathrm{par}}$ and the full parent-anchor tuple
 
 ```math
-(P,\, Q,\, \Delta,\, \Pi_*,\, C_*,\, h,\, p,\, b,\, t,\, \chi_{\mathrm{rab}}).
+\bigl(U_{\mathrm{par}},V_{\mathrm{par}},\Delta,\Pi_*,C_*,h,p,b,t,\chi_{\mathrm{rab}}\bigr).
 ```
 
 The admissibility interval
-$H_p = [\alpha_p, \beta_p] \cap (r_Q + \Pi_p \mathbb{Z})$
+$\mathcal A_p = [\alpha_p, \beta_p] \cap (r_Q + \Pi_p \mathbb{Z})$
 is defined around this data.  The cycle integers determined by parity word
 $A(n,u)$ satisfy the cycle equations for that specific word; the active-phase
-coordinate $x_p$ satisfies the admissibility conditions defining $H_p$.
-Therefore the cycle assumption implies $x_p \in H_p$ and hence $H_p \ne \varnothing$.
+coordinate $x_p$ satisfies the admissibility conditions defining $\mathcal A_p$.
+Therefore the cycle assumption implies $x_p \in \mathcal A_p$ and hence $\mathcal A_p \ne \varnothing$.
 
 ---
 
@@ -727,17 +767,18 @@ Layer 0 exclusion lies in the Layer 0 survivor strip.  By the Layer 1 handoff
 (proved for AB words), the candidate row comes with parent-anchor data
 
 ```math
-(P,Q,\Delta,\Pi_*,C_*,h,p,b,t,\chi_{\mathrm{rab}}),
+\bigl(U_{\mathrm{par}},V_{\mathrm{par}},\Delta,\Pi_*,C_*,h,p,b,t,\chi_{\mathrm{rab}}\bigr),
 \quad
-p=P+2,\quad
+p=U_{\mathrm{par}}+2,\quad
 t=2,\quad
 b=p+h.
 ```
 
-The fixed parent segment is $2\to p$ with data $(P,\Pi_*,C_*)$ and transport
+The fixed parent segment is $2\to p$ with data
+$(U_{\mathrm{par}},\Pi_*,C_*)$ and transport
 
 ```math
-q_2(Q)=\frac{2^Pq_p(Q)-C_*}{\Pi_*}.
+q_2(Q)=\frac{2^{U_{\mathrm{par}}}q_p(Q)-C_*}{\Pi_*}.
 ```
 
 By IAP-ABM-FP, let $m_A$ denote the AB row-minimum for the active row.  The
@@ -746,7 +787,7 @@ active cap endpoint $Q_p^{\mathrm{cap}}$ satisfies $q_p(Q_p^{\mathrm{cap}})=m_A$
 Define
 
 ```math
-\mu=\frac{2^P}{\Pi_*}+\epsilon,
+\mu=\frac{2^{U_{\mathrm{par}}}}{\Pi_*}+\epsilon,
 \qquad
 \chi=\frac{C_*}{\Pi_*},
 \qquad
@@ -769,10 +810,10 @@ Define
 =\alpha^{\mathrm{ctr}}_{p,t}-\beta_p,
 \qquad
 \alpha^{\mathrm{ctr}}_{p,t}
-=\left\lceil\frac{\Pi_t\Pi_p h_t-B_{p,t}}{A_{p,t}}\right\rceil,
+=\left\lceil\frac{\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t)-B_{p,t}}{A_{p,t}}\right\rceil,
 \qquad
 \Phi^{\mathbb Z}_{p,t}
-=A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_t.
+=A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t).
 ```
 
 **Lemma.**
@@ -787,11 +828,11 @@ Define
 
 **Proof.**
 
-1. $\Gamma^{\mathrm{ctr}}_{p,t}=\lceil(\Pi_t\Pi_p h_t-B_{p,t})/A_{p,t}\rceil-\beta_p$.
+1. $\Gamma^{\mathrm{ctr}}_{p,t}=\lceil(\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t)-B_{p,t})/A_{p,t}\rceil-\beta_p$.
 
 2. Since $\beta_p\in\mathbb Z$: $\lceil x\rceil-\beta_p=\lceil x-\beta_p\rceil$.
 
-3. So $\Gamma^{\mathrm{ctr}}_{p,t}=\lceil(\Pi_t\Pi_p h_t-B_{p,t}-A_{p,t}\beta_p)/A_{p,t}\rceil$.
+3. So $\Gamma^{\mathrm{ctr}}_{p,t}=\lceil(\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t)-B_{p,t}-A_{p,t}\beta_p)/A_{p,t}\rceil$.
 
 4. By definition of $\Phi^{\mathbb Z}_{p,t}$: numerator $=-\Phi^{\mathbb Z}_{p,t}$.
 
@@ -802,7 +843,7 @@ Define
 
 ### L2-B2 — Parent-Anchor Obstruction Ladder Theorem
 
-For $p=P+2$ and $t=2$, define
+For $p=U_{\mathrm{par}}+2$ and $t=2$, define
 
 ```math
 \Psi(h)=\mu m_A-x_2-\chi.
@@ -811,9 +852,10 @@ For $p=P+2$ and $t=2$, define
 **Theorem.**
 
 ```math
-\Phi^{\mathbb R}_{P+2,2}=\Pi_p\Pi_2\Psi(h),
+\Phi^{\mathbb R}_{U_{\mathrm{par}}+2,2}=\Pi_p\Pi_2\Psi(h),
 \qquad
-\Phi^{\mathbb Z}_{P+2,2}=\Pi_p\Pi_2\Psi(h)-A_{P+2,2}\theta_p,
+\Phi^{\mathbb Z}_{U_{\mathrm{par}}+2,2}
+=\Pi_p\Pi_2\Psi(h)-A_{U_{\mathrm{par}}+2,2}\theta_p,
 \quad
 0\le\theta_p<1.
 ```
@@ -824,37 +866,47 @@ Consequently,
 \boxed{
 \Psi(h)<0
 \Longrightarrow
-\Phi^{\mathbb Z}_{P+2,2}<0
+\Phi^{\mathbb Z}_{U_{\mathrm{par}}+2,2}<0
 \Longrightarrow
-\Gamma^{\mathrm{ctr}}_{P+2,2}>0
+\Gamma^{\mathrm{ctr}}_{U_{\mathrm{par}}+2,2}>0
 \Longrightarrow
-H_p=\varnothing.
+\mathcal A_p=\varnothing.
 }
 ```
 
 **Proof.**
 
-1. By L2-A1, $q_2(Q_p^{\mathrm{cap}})=(2^Pm_A-C_*)/\Pi_*$.
+1. By L2-A1,
+   $q_2(Q_p^{\mathrm{cap}})
+   =(2^{U_{\mathrm{par}}}m_A-C_*)/\Pi_*$.
 
 2. Subtracting $x_2$ and adding $\epsilon m_A$:
-   $q_2(Q_p^{\mathrm{cap}})-x_2+\epsilon m_A=(2^P/\Pi_*+\epsilon)m_A-x_2-C_*/\Pi_*=\Psi(h)$.
+   $q_2(Q_p^{\mathrm{cap}})-x_2+\epsilon m_A
+   =(2^{U_{\mathrm{par}}}/\Pi_*+\epsilon)m_A-x_2-C_*/\Pi_*=\Psi(h)$.
 
 3. The real cleared endpoint slack is
-   $\Phi^{\mathbb R}_{P+2,2}=\Pi_p\Pi_2(q_2(Q_p^{\mathrm{cap}})-x_2+\epsilon m_A)=\Pi_p\Pi_2\Psi(h)$.
+   $\Phi^{\mathbb R}_{U_{\mathrm{par}}+2,2}
+   =\Pi_p\Pi_2(q_2(Q_p^{\mathrm{cap}})-x_2+\epsilon m_A)=\Pi_p\Pi_2\Psi(h)$.
 
-4. The integer cap endpoint satisfies $\beta_p=Q_p^{\mathrm{cap}}-\theta_p$ with $0\le\theta_p<1$.
-   Replacing the real cap endpoint by $\beta_p$ subtracts $A_{P+2,2}\theta_p$.
+4. The integer cap endpoint satisfies $\beta_p=Q_p^{\mathrm{cap}}-\theta_p$
+   with $0\le\theta_p<1$. Replacing the real cap endpoint by $\beta_p$
+   subtracts $A_{U_{\mathrm{par}}+2,2}\theta_p$.
 
-5. So $\Phi^{\mathbb Z}_{P+2,2}=\Pi_p\Pi_2\Psi(h)-A_{P+2,2}\theta_p$.
+5. So
+   $\Phi^{\mathbb Z}_{U_{\mathrm{par}}+2,2}
+   =\Pi_p\Pi_2\Psi(h)-A_{U_{\mathrm{par}}+2,2}\theta_p$.
 
 6. If $\Psi(h)<0$: $\Pi_p\Pi_2\Psi(h)<0$ (since $\Pi_p\Pi_2>0$), and
-   $-A_{P+2,2}\theta_p\le0$ (since $A_{P+2,2}>0$, $\theta_p\ge0$), so
-   $\Phi^{\mathbb Z}_{P+2,2}<0$.
+   $-A_{U_{\mathrm{par}}+2,2}\theta_p\le0$
+   (since $A_{U_{\mathrm{par}}+2,2}>0$, $\theta_p\ge0$), so
+   $\Phi^{\mathbb Z}_{U_{\mathrm{par}}+2,2}<0$.
 
-7. By L2-B1, $\Phi^{\mathbb Z}_{P+2,2}<0$ implies $\Gamma^{\mathrm{ctr}}_{P+2,2}>0$.
+7. By L2-B1,
+   $\Phi^{\mathbb Z}_{U_{\mathrm{par}}+2,2}<0$
+   implies $\Gamma^{\mathrm{ctr}}_{U_{\mathrm{par}}+2,2}>0$.
 
 8. A positive lower-gap means the center lower endpoint is strictly above the
-   active cap endpoint, so $H_p=\varnothing$. $\square$
+   active cap endpoint, so $\mathcal A_p=\varnothing$. $\square$
 
 ---
 
@@ -932,7 +984,7 @@ Let $r_0$ be a baseline minimizer and $\sigma_\Delta=x_{r_0}^\Delta-m_A^\Delta\g
 
 ### L2-C3 — Tropical Minimum Response Lemma
 
-Let $g_s^0=x_s^0-m_A^0\ge0$.
+Let $h_A^0(s)=x_s^0-m_A^0\ge0$.
 
 **Lemma.**
 
@@ -940,7 +992,7 @@ Let $g_s^0=x_s^0-m_A^0\ge0$.
 \boxed{
 \sigma_\Delta
 =
-\max_s(z_{r_0}-z_s-g_s^0).
+\max_s(z_{r_0}-z_s-h_A^0(s)).
 }
 ```
 
@@ -951,9 +1003,9 @@ If $r_\Delta$ is a positive-defect minimizer, $\sigma_\Delta=z_{r_0}-z_{r_\Delta
 1. $\sigma_\Delta=x_{r_0}^\Delta-m_A^\Delta=x_{r_0}^\Delta-\min_s x_s^\Delta=\max_s(x_{r_0}^\Delta-x_s^\Delta)$.
 
 2. Substituting $x_{r_0}^\Delta=m_A^0+z_{r_0}$ and $x_s^\Delta=x_s^0+z_s$:
-   $x_{r_0}^\Delta-x_s^\Delta=(m_A^0-x_s^0)+z_{r_0}-z_s=-g_s^0+z_{r_0}-z_s$.
+   $x_{r_0}^\Delta-x_s^\Delta=(m_A^0-x_s^0)+z_{r_0}-z_s=-h_A^0(s)+z_{r_0}-z_s$.
 
-3. Hence $\sigma_\Delta=\max_s(z_{r_0}-z_s-g_s^0)$.  At the minimizer $r_\Delta$,
+3. Hence $\sigma_\Delta=\max_s(z_{r_0}-z_s-h_A^0(s))$.  At the minimizer $r_\Delta$,
    equality holds. $\square$
 
 ---
@@ -1017,7 +1069,8 @@ T_{\mathrm{drift}}
 3. Applying to the parent-anchor segment gives $\Pi_*$ and $C_*$.
 
 4. Expanding $T_{\mathrm{drift}}=(\chi_\Delta-\chi_0)-(\mu_\Delta-\mu_0)m_A^0$
-   with $\chi=C(v)/\Pi(v)$ and $\mu=2^P/\Pi(v)+\epsilon$, then simplifying
+   with $\chi=C(v)/\Pi(v)$ and
+   $\mu=2^{U_{\mathrm{par}}}/\Pi(v)+\epsilon$, then simplifying
    under equal multipliers gives the final formula. $\square$
 
 ---
@@ -1100,7 +1153,9 @@ is an `A -> B` transition valley.
 1. IAP-L1-FP supplies the triangular parent address and reflected AB-boundary
    offset $\chi_{\mathrm{rab}}$.
 
-2. The reflected phase is $q_h\equiv p+\chi_{\mathrm{rab}}-h\pmod n$ with $p=P+2$.
+2. The reflected phase is
+   $q_h\equiv p+\chi_{\mathrm{rab}}-h\pmod n$ with
+   $p=U_{\mathrm{par}}+2$.
 
 3. The offset $\chi_{\mathrm{rab}}$ is defined as the reflected `A -> B` boundary
    offset in the rooted AB word; after entrance shifting by $h$ the boundary
@@ -1407,7 +1462,8 @@ point is
 **Status: To be proved.**  Debt: P.a (reflected AB-boundary convention
 identifies $i_h$ with $q(i_h)=m-1$).
 
-The reflected phase is $q_h\equiv p+\chi_{\mathrm{rab}}-h\pmod n$, $p=P+2$.
+The reflected phase is
+$q_h\equiv p+\chi_{\mathrm{rab}}-h\pmod n$, $p=U_{\mathrm{par}}+2$.
 
 **Lemma P (conditional on debt P.a).**
 
@@ -1418,7 +1474,7 @@ The reflected phase is $q_h\equiv p+\chi_{\mathrm{rab}}-h\pmod n$, $p=P+2$.
 
 **Proof route (conditional).**
 
-1. The parent-anchor triangular address fixes $p=P+2$; the offset
+1. The parent-anchor triangular address fixes $p=U_{\mathrm{par}}+2$; the offset
    $\chi_{\mathrm{rab}}$ defines the reflected `A -> B` boundary.
 
 2. Entrance offset $h$ shifts to $q_h\equiv p+\chi_{\mathrm{rab}}-h\pmod n$;
@@ -1585,7 +1641,7 @@ cannot contribute a strict reverse cross-arc ballot obstruction.
 
 ### L2-F1 — Contact Branch Definitions
 
-Fix a parent $P/Q_{\mathrm{par}}$ and a determinant-one baseline row $(n,u)$
+Fix a parent $U_{\mathrm{par}}/V_{\mathrm{par}}$ and a determinant-one baseline row $(n,u)$
 with $Q_{\mathrm{par}}n-Pu=1$.  Fix admissible positive defect $\Delta\ge1$
 and set $U=u_\Delta=u-\Delta$, $L=n-U$, $s=L/U$, $\tau=1-s=(U-L)/U$.  The
 Layer 2 AB regime is $11/7<n/U<8/5$, equivalently $4/7<L/U<3/5$.
@@ -1862,11 +1918,11 @@ With (TC), (LB), (B0), the obstruction ladder of L2-B1–B2 gives
 \quad\Longrightarrow\quad
 \Gamma^{\mathrm{ctr}}_{p,2}>0
 \quad\Longrightarrow\quad
-H_p=\varnothing.
+\mathcal A_p=\varnothing.
 }
 ```
 
-No integer-admissible candidate can occupy $H_p$.
+No integer-admissible candidate can occupy $\mathcal A_p$.
 
 ---
 
@@ -1888,12 +1944,12 @@ survives L0.
 
 Conditional on I01 (obligation 1 in L2-HC1), the surviving cycle supplies
 Layer 2 parent-anchor data for row $(n,u_\Delta)$ with $u_\Delta=u$.  The
-cycle $\omega(x_\bullet)$ is an integer-admissible witness in $H_p$, so
-$H_p\ne\varnothing$.
+cycle $\omega(x_\bullet)$ is an integer-admissible witness in $\mathcal A_p$, so
+$\mathcal A_p\ne\varnothing$.
 
-By L2-G1 together with (TC), (LB), (B0): $H_p=\varnothing$.
+By L2-G1 together with (TC), (LB), (B0): $\mathcal A_p=\varnothing$.
 
-This contradicts $H_p\ne\varnothing$.  Hence no nontrivial positive integer
+This contradicts $\mathcal A_p\ne\varnothing$.  Hence no nontrivial positive integer
 cycle exists. $\square_{\mathrm{cond}}$
 
 ---
@@ -1914,11 +1970,12 @@ Assume for contradiction that $A(n,u)$ is a cycle parity word.
 2. **L1.14 (proved):** The survivor strip forces $3/2<n/u<8/5$.
 
 3. **L1.1–L1.13 (all proved):** The Beatty structure of $A(n,u)$ directly
-   exhibits the parent fraction $P/Q$ with $Qn-Pu=1$ and the full parent-anchor
-   tuple $(P,Q,\Delta,\Pi_*,C_*,h,p,b,t,\chi_{\mathrm{rab}})$.
+   exhibits the parent pair $U_{\mathrm{par}}/V_{\mathrm{par}}$ with
+   $V_{\mathrm{par}}n-U_{\mathrm{par}}u=1$ and the full parent-anchor tuple
+   $\bigl(U_{\mathrm{par}},V_{\mathrm{par}},\Delta,\Pi_*,C_*,h,p,b,t,\chi_{\mathrm{rab}}\bigr)$.
 
 4. **Layer 1 → Layer 2 handoff (proved for AB word):** The cycle assumption on
-   $A(n,u)$ gives $x_p\in H_p$, so $H_p\ne\varnothing$.
+   $A(n,u)$ gives $x_p\in \mathcal A_p$, so $\mathcal A_p\ne\varnothing$.
 
 5. **L2-B2 (proved):** It suffices to prove $\Psi(h)<0$.
 
@@ -1935,7 +1992,7 @@ Assume for contradiction that $A(n,u)$ is a cycle parity word.
 
 11. **L2-F1–F12 (proved):** Exact-contact branch closed.
 
-12. **L2-G1 (conditional on N, P, TC, LB, B0):** $H_p=\varnothing$.
+12. **L2-G1 (conditional on N, P, TC, LB, B0):** $\mathcal A_p=\varnothing$.
 
 Steps 4 and 12 contradict each other.  Therefore $A(n,u)$ is not a cycle parity
 word. $\square_{\mathrm{cond}}$
@@ -1954,14 +2011,14 @@ Assume A(n,u) is a cycle parity word
     L1.14 (proved) ──► 3/2 < n/u < 8/5
               │
     L1.1–L1.13 (all proved)
-    A(n,u) Beatty structure → parent P/Q with Qn−Pu=1
-    → full parent-anchor data (P,Q,Δ,Π*,C*,h,p,b,t,χ_rab)
+    A(n,u) Beatty structure → parent U_par/V_par with V_par n−U_par u=1
+    → full parent-anchor data (U_par,V_par,Δ,Π*,C*,h,p,b,t,χ_rab)
               │
-    Cycle assumption on A(n,u) → x_p ∈ H_p → H_p ≠ ∅
+    Cycle assumption on A(n,u) → x_p ∈ \mathcal A_p → \mathcal A_p ≠ ∅
               │
     L2-A1 (proved): parent-anchor setup; m_A from IAP-ABM-FP
               │
-    L2-B1–B2 (proved): H_p=∅ ⟸ Ψ(h)<0
+    L2-B1–B2 (proved): \mathcal A_p=∅ ⟸ Ψ(h)<0
               │
     L2-C1–C7 (proved): Green response, clearance decomposition
               │
@@ -1981,9 +2038,9 @@ Assume A(n,u) is a cycle parity word
               │                                              │
     [OPEN: LB lower sign] [OPEN: B0] [OPEN: TC]  ───────────┘
               │
-    L2-G1 (cond.: N, P, TC, LB, B0) ──► H_p = ∅
+    L2-G1 (cond.: N, P, TC, LB, B0) ──► \mathcal A_p = ∅
               │
-    Contradiction with H_p ≠ ∅
+    Contradiction with \mathcal A_p ≠ ∅
               │
     A(n,u) is not a cycle parity word  ◻_cond
 ```

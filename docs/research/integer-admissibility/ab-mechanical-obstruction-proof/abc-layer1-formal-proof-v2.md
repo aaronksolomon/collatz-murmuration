@@ -71,7 +71,7 @@ positions and support gaps by
 ```math
 q_j=\left\lfloor\frac{jn}{u}\right\rfloor,
 \qquad
-g_j=q_{j+1}-q_j.
+\mathfrak g_j=q_{j+1}-q_j.
 ```
 
 Indices are interpreted in the support sequence, not in the full Collatz orbit.
@@ -89,7 +89,7 @@ input restricts any hypothetical nontrivial cycle to the survivor strip; Layer
 **Theorem.**  Let $(n,u)$ be a row with $1<r=n/u<2$ and $s=r-1$.  Then
 
 ```math
-g_j=1+\mathbf 1_{\{\{jr\}\ge 1-s\}}.
+\mathfrak g_j=1+\mathbf 1_{\{\{jr\}\ge 1-s\}}.
 ```
 
 If
@@ -130,7 +130,7 @@ w\text{ occurs at }j
    ```math
    q_j=\lfloor jr\rfloor,
    \qquad
-   g_j=\lfloor(j+1)r\rfloor-\lfloor jr\rfloor.
+   \mathfrak g_j=\lfloor(j+1)r\rfloor-\lfloor jr\rfloor.
    ```
 
 2. Write
@@ -169,7 +169,7 @@ w\text{ occurs at }j
 6. Thus
 
    ```math
-   g_j=1+\mathbf 1_{\{\theta_j\ge1-s\}}
+   \mathfrak g_j=1+\mathbf 1_{\{\theta_j\ge1-s\}}
    =1+\mathbf 1_{\{\{jr\}\ge1-s\}}.
    ```
 
@@ -933,7 +933,7 @@ B_{p,t}=-c_t\Pi_p+c_p\Pi_t.
 For comparison height
 
 ```math
-h_t=x_t-(1+\epsilon)m_A,
+h_A^{\mathrm{cmp}}(t)=x_t-(1+\epsilon)m_A,
 ```
 
 define the cleared integer endpoint slack
@@ -941,7 +941,7 @@ define the cleared integer endpoint slack
 ```math
 \Phi^{\mathbb Z}_{p,t}
 =
-A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_t.
+A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t).
 ```
 
 **Theorem.**  The corresponding real endpoint expression is
@@ -983,7 +983,7 @@ real cap endpoint.
    ```math
    \Phi^{\mathbb Z}_{p,t}
    =
-   A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_t.
+   A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t).
    ```
 
 5. Before replacing the real cap endpoint by $\beta_p$, the same cleared
@@ -1120,7 +1120,7 @@ s=r-1,
 \qquad
 q_j=\left\lfloor\frac{jn}{u}\right\rfloor,
 \qquad
-g_j=q_{j+1}-q_j,
+\mathfrak g_j=q_{j+1}-q_j,
 \qquad
 d_j=jn-q_j u.
 ```
@@ -1142,7 +1142,7 @@ Then the following conclusions hold.
 1. **Rotation coding.**  The support gaps satisfy
 
    ```math
-   g_j=1+\mathbf 1_{\{\{jr\}\ge1-s\}},
+   \mathfrak g_j=1+\mathbf 1_{\{\{jr\}\ge1-s\}},
    \qquad
    r=\frac n u,
    \qquad
@@ -1244,7 +1244,7 @@ survivor-strip bound.
 **Proof.**
 
 1. Since $3/2<n/u<8/5$, we have $1<r<2$ and $1/2<s<3/5$.  Thus L1.1 applies
-   and gives the rotation formula for $g_j$.
+   and gives the rotation formula for $\mathfrak g_j$.
 
 2. Applying L1.2 to any centered support-gap word $w$ gives the cylinder
    selection criterion
@@ -1463,10 +1463,10 @@ such that:
    ```
 
 3. the integer-admissibility data induced by the cycle determine an active
-   parent-anchor candidate in the Layer 2 interval $H_p$, and hence
+   parent-anchor candidate in the Layer 2 interval $\mathcal A_p$, and hence
 
    ```math
-   H_p\ne\varnothing.
+   \mathcal A_p\ne\varnothing.
    ```
 
 For proof construction, I01 separates into the following status ledger.
@@ -1492,9 +1492,9 @@ does not prove that every survivor row belongs to that catalog.
 
 **I01.c — Witness transport: To Be Proved.**  Starting from the parity word and
 integer coordinates of the hypothetical cycle, construct the corresponding
-Layer 2 admissibility coordinate and prove that it lies in $H_p$.  The transport
+Layer 2 admissibility coordinate and prove that it lies in $\mathcal A_p$.  The transport
 identity of L1.12 supplies an algebraic coordinate change, but by itself does
-not prove membership or nonemptiness.  A proof must also verify that $H_p$
+not prove membership or nonemptiness.  A proof must also verify that $\mathcal A_p$
 encodes necessary conditions for the original cycle witness, rather than only
 for the AB comparison row.
 
@@ -1517,7 +1517,7 @@ discharged.
 
 3. Cite **L1.15** for the unproved cycle-to-parent-anchor handoff.  Do not cite
    L1.13 as establishing the existence of Layer 2 parent data or the
-   nonemptiness of $H_p$.
+   nonemptiness of $\mathcal A_p$.
 
 4. Cite **L1.3** when only the main-cylinder determinant address is needed:
 

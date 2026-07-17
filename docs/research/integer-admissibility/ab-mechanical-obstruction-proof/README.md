@@ -4,6 +4,11 @@
 
 **Status:** Conditional narrow proof program; Layer 2 retains named open debts.
 
+**Notation repair (2026-07-17):** The AB parent-anchor admissibility interval
+is $\mathcal A_p$. Earlier proofs and work ledgers use $H_p$; that historical
+symbol is also used for a different selector harmful-middle interval, now
+written $\mathcal M_p$.
+
 **Independent closure note (2026-07-15):** The exact AB mechanical necklace,
 equivalently the zero bridge, is already excluded for a least-period
 nontrivial cycle by constrained-$\rho$ result F7: Knight excludes the coprime
@@ -63,7 +68,7 @@ and strictness debts is still required before the model excludes AB.
 
 **As a precision tool:** The proof isolates the exact data that must be extended
 to non-AB words: a word-dependent active phase, a canonical parent replacing
-$P/Q$, a word-dependent admissibility interval replacing $H_p$, and a coverage
+$P/Q$, a word-dependent admissibility interval replacing $\mathcal A_p$, and a coverage
 theorem placing arbitrary integer-cycle words into one of these objects.
 
 **As a precedent:** Conditional on its remaining debts, the chain would rule
@@ -126,11 +131,11 @@ Given the AB-derived parent-anchor data from Layer 1, this layer constructs the
 admissibility interval
 
 ```math
-H_p = [\alpha_p, \beta_p] \cap (r_Q + \Pi_p \mathbb{Z})
+\mathcal A_p = [\alpha_p, \beta_p] \cap (r_Q + \Pi_p \mathbb{Z})
 ```
 
 and proves that no integer satisfying the cycle witness conditions can lie in
-$H_p$.  The obstruction uses reflected-minimizer transport, two-arc kernel
+$\mathcal A_p$.  The obstruction uses reflected-minimizer transport, two-arc kernel
 algebra, cap endpoint bounds, and lower-profile clearance.
 
 **Scope:** Conditional on the Layer 1 handoff (I01); applies to selected

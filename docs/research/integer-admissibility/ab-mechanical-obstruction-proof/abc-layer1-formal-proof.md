@@ -53,7 +53,7 @@ Define the support positions and support gaps by
 ```math
 q_j=\left\lfloor\frac{jn}{u}\right\rfloor,
 \qquad
-g_j=q_{j+1}-q_j.
+\mathfrak g_j=q_{j+1}-q_j.
 ```
 
 The near-critical ABC handoff range is
@@ -96,7 +96,7 @@ The near-critical ABC handoff range is
 
 ```math
 \boxed{
-g_j=1+\mathbf 1_{\{\{jr\}\ge 1-s\}}.
+\mathfrak g_j=1+\mathbf 1_{\{\{jr\}\ge 1-s\}}.
 }
 ```
 
@@ -138,7 +138,7 @@ w\text{ occurs at }j
 2. Therefore
 
    ```math
-   g_j=q_{j+1}-q_j
+   \mathfrak g_j=q_{j+1}-q_j
    =
    \lfloor(j+1)r\rfloor-\lfloor jr\rfloor.
    ```
@@ -181,7 +181,7 @@ w\text{ occurs at }j
 7. Substituting step 6 into step 2 proves
 
    ```math
-   g_j=1+\mathbf 1_{\{\theta_j\ge1-s\}}.
+   \mathfrak g_j=1+\mathbf 1_{\{\theta_j\ge1-s\}}.
    ```
 
 8. Since $\theta_j=\{jr\}$, this is the displayed rotation coding.
@@ -1114,7 +1114,7 @@ the center-lower versus cap-upper comparison reduces to
 ```math
 \Phi^{\mathbb Z}_{p,t}
 =
-A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_t,
+A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t),
 ```
 
 where
@@ -1122,7 +1122,7 @@ where
 ```math
 B_{p,t}=-c_t\Pi_p+c_p\Pi_t,
 \qquad
-h_t=x_t-(1+\epsilon)m_A.
+h_A^{\mathrm{cmp}}(t)=x_t-(1+\epsilon)m_A.
 ```
 
 The equivalent real endpoint form is
@@ -1154,7 +1154,7 @@ The equivalent real endpoint form is
    q_t(Q)\ge x_t-\epsilon m_A
    ```
 
-   in the equivalent notation encoded by $h_t=x_t-(1+\epsilon)m_A$.
+   in the equivalent notation encoded by $h_A^{\mathrm{cmp}}(t)=x_t-(1+\epsilon)m_A$.
 
 4. Clearing denominators between the phase-$p$ and phase-$t$ affine forms
    produces the coefficient
@@ -1175,7 +1175,7 @@ The equivalent real endpoint form is
    ```math
    \Phi^{\mathbb Z}_{p,t}
    =
-   A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_t.
+   A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t).
    ```
 
 7. Before replacing the real cap endpoint by $\beta_p$, the same cleared
@@ -1327,7 +1327,7 @@ Layer 1 supplies the following formal interface to Layer 2.
 For $1<r=n/u<2$, the support gaps satisfy
 
 ```math
-g_j=1+\mathbf 1_{\{\{jr\}\ge 1-s\}},
+\mathfrak g_j=1+\mathbf 1_{\{\{jr\}\ge 1-s\}},
 \qquad
 s=r-1,
 ```

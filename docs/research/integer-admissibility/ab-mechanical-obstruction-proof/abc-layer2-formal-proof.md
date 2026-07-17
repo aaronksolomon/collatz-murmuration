@@ -153,6 +153,9 @@ Let $p$ be the active phase and $t$ a comparison phase.  Assume
 A_{p,t}>0.
 ```
 
+Use the Layer 1 comparison height
+$h_A^{\mathrm{cmp}}(t)=x_t-(1+\epsilon)m_A$.
+
 Define
 
 ```math
@@ -167,7 +170,7 @@ The center lower endpoint is
 \alpha^{\mathrm{ctr}}_{p,t}
 =
 \left\lceil
-\frac{\Pi_t\Pi_p h_t-B_{p,t}}{A_{p,t}}
+\frac{\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t)-B_{p,t}}{A_{p,t}}
 \right\rceil.
 ```
 
@@ -176,7 +179,7 @@ The integer slack is
 ```math
 \Phi^{\mathbb Z}_{p,t}
 =
-A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_t.
+A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t).
 ```
 
 **Lemma.**
@@ -215,7 +218,7 @@ Consequently,
    \Gamma^{\mathrm{ctr}}_{p,t}
    =
    \left\lceil
-   \frac{\Pi_t\Pi_p h_t-B_{p,t}}{A_{p,t}}
+   \frac{\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t)-B_{p,t}}{A_{p,t}}
    \right\rceil-\beta_p.
    ```
 
@@ -231,7 +234,7 @@ Consequently,
    \Gamma^{\mathrm{ctr}}_{p,t}
    =
    \left\lceil
-   \frac{\Pi_t\Pi_p h_t-B_{p,t}}{A_{p,t}}
+   \frac{\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t)-B_{p,t}}{A_{p,t}}
    -\beta_p
    \right\rceil.
    ```
@@ -242,14 +245,14 @@ Consequently,
    \Gamma^{\mathrm{ctr}}_{p,t}
    =
    \left\lceil
-   \frac{\Pi_t\Pi_p h_t-B_{p,t}-A_{p,t}\beta_p}{A_{p,t}}
+   \frac{\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t)-B_{p,t}-A_{p,t}\beta_p}{A_{p,t}}
    \right\rceil.
    ```
 
 6. By the definition of $\Phi^{\mathbb Z}_{p,t}$,
 
    ```math
-   \Pi_t\Pi_p h_t-B_{p,t}-A_{p,t}\beta_p
+   \Pi_t\Pi_p h_A^{\mathrm{cmp}}(t)-B_{p,t}-A_{p,t}\beta_p
    =
    -\Phi^{\mathbb Z}_{p,t}.
    ```
@@ -311,7 +314,7 @@ Consequently,
 \Longrightarrow
 \Gamma^{\mathrm{ctr}}_{P+2,2}>0
 \Longrightarrow
-H_p=\varnothing.
+\mathcal A_p=\varnothing.
 }
 ```
 
@@ -392,7 +395,7 @@ H_p=\varnothing.
     $\Gamma^{\mathrm{ctr}}_{P+2,2}>0$.
 
 14. A positive lower-gap means the center lower endpoint is strictly above the
-    active cap endpoint.  Hence the active interval $H_p$ is empty.
+    active cap endpoint.  Hence the active interval $\mathcal A_p$ is empty.
 
 ---
 
@@ -665,7 +668,7 @@ one has
 Let
 
 ```math
-g_s^0=x_s^0-m_A^0\ge0.
+h_A^0(s)=x_s^0-m_A^0\ge0.
 ```
 
 **Lemma.**
@@ -674,7 +677,7 @@ g_s^0=x_s^0-m_A^0\ge0.
 \boxed{
 \sigma_\Delta
 =
-\max_s(z_{r_0}-z_s-g_s^0).
+\max_s(z_{r_0}-z_s-h_A^0(s)).
 }
 ```
 
@@ -722,7 +725,7 @@ z_{r_0}-z_{r_\Delta}-g_{r_\Delta}^0.
    =
    m_A^0-x_s^0
    =
-   -g_s^0.
+   -h_A^0(s).
    ```
 
 6. Hence
@@ -730,7 +733,7 @@ z_{r_0}-z_{r_\Delta}-g_{r_\Delta}^0.
    ```math
    \sigma_\Delta
    =
-   \max_s(z_{r_0}-z_s-g_s^0).
+   \max_s(z_{r_0}-z_s-h_A^0(s)).
    ```
 
 7. If $r_\Delta$ is a minimizer of $x^\Delta$, then the maximum in step 2 is
@@ -2813,16 +2816,16 @@ Define the gap-2 rank before $j$ by
    Therefore the cumulative support position is
 
    ```math
-   q_j=\sum_{a<j}g_a.
+q_j=\sum_{a<j}\mathfrak g_a.
    ```
 
 3. Since every gap contributes at least $1$,
 
    ```math
-   q_j=j+\#\{0\le a<j:g_a=2\}.
+q_j=j+\#\{0\le a<j:\mathfrak g_a=2\}.
    ```
 
-4. By the support-gap coding, $g_a=2$ iff $\theta_a\in W$.
+4. By the support-gap coding, $\mathfrak g_a=2$ iff $\theta_a\in W$.
 
 5. Hence
 
@@ -3795,13 +3798,13 @@ L2-B1--L2-B2 gives the active-interval exclusion
 \quad\Longrightarrow\quad
 \Gamma^{\mathrm{ctr}}_{p,2}>0
 \quad\Longrightarrow\quad
-H_p=\varnothing.
+\mathcal A_p=\varnothing.
 }
 ```
 
 Equivalently, under the parent-anchor handoff and the three closure
 hypotheses, no integer-admissible candidate can occupy the active
-parent-anchor interval $H_p$.
+parent-anchor interval $\mathcal A_p$.
 
 ---
 
@@ -3885,7 +3888,7 @@ $\omega(x_\bullet)$ supplies Layer 2 parent-anchor data
 
 for the Layer 2 row $(n,u_\Delta)$ with $u_\Delta=u$, satisfying the L2-A1
 hypotheses.  In particular, I01 is responsible for the conclusion
-$H_p\ne\varnothing$; this does not follow from the Layer 2 argument alone.
+$\mathcal A_p\ne\varnothing$; this does not follow from the Layer 2 argument alone.
 Let
 
 ```math
@@ -3893,12 +3896,12 @@ Let
 ```
 
 denote the set of integer-admissible witnesses in this row whose active
-parent-anchor coordinate lies in the interval $H_p$.  The cycle
+parent-anchor coordinate lies in the interval $\mathcal A_p$.  The cycle
 $\omega(x_\bullet)$ is such a witness, so
 
 ```math
 \omega(x_\bullet)\in\mathcal W_{n,u_\Delta,p}
-\subseteq H_p,
+\subseteq \mathcal A_p,
 \qquad
 \mathcal W_{n,u_\Delta,p}\ne\varnothing.
 ```
@@ -3907,13 +3910,13 @@ By L2-G1 together with the closure obligations (TC), (LB), and (B0), the same
 Layer 2 row and active parent-anchor data satisfy the row-level exclusion
 
 ```math
-H_p=\varnothing.
+\mathcal A_p=\varnothing.
 ```
 
 Therefore
 
 ```math
-\mathcal W_{n,u_\Delta,p}\subseteq H_p=\varnothing,
+\mathcal W_{n,u_\Delta,p}\subseteq \mathcal A_p=\varnothing,
 ```
 
 which contradicts
@@ -3958,7 +3961,7 @@ no-cycle theorem.
    \text{satisfying the L2-A1 parent-anchor hypotheses,}
    \\
    \text{and the cycle-induced integer-admissibility data satisfy }
-   H_p\ne\varnothing.
+   \mathcal A_p\ne\varnothing.
    \end{gathered}
    ```
 

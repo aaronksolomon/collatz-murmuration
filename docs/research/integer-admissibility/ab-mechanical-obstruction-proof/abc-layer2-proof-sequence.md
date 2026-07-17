@@ -105,13 +105,16 @@ Therefore
 \Phi^{\mathbb Z}_{p,t}\ge0.
 ```
 
+Here $h_A^{\mathrm{cmp}}(t)=x_t-(1+\epsilon)m_A$ is the Layer 1 comparison
+height.
+
 **Proof.**  The center lower endpoint is
 
 ```math
 \alpha^{\mathrm{ctr}}_{p,t}
 =
 \left\lceil
-\frac{\Pi_t\Pi_p h_t-B_{p,t}}{A_{p,t}}
+\frac{\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t)-B_{p,t}}{A_{p,t}}
 \right\rceil.
 ```
 
@@ -121,7 +124,7 @@ Since $\beta_p\in\mathbb Z$,
 \alpha^{\mathrm{ctr}}_{p,t}-\beta_p
 =
 \left\lceil
-\frac{\Pi_t\Pi_p h_t-B_{p,t}-A_{p,t}\beta_p}{A_{p,t}}
+\frac{\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t)-B_{p,t}-A_{p,t}\beta_p}{A_{p,t}}
 \right\rceil.
 ```
 
@@ -130,7 +133,7 @@ Using
 ```math
 \Phi^{\mathbb Z}_{p,t}
 =
-A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_t
+A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t)
 ```
 
 gives the formula.  Since $A_{p,t}>0$, the sign equivalence follows.
@@ -178,7 +181,7 @@ Hence
 \Longrightarrow
 \Gamma^{\mathrm{ctr}}_{P+2,2}>0
 \Longrightarrow
-H_p=\varnothing.
+\mathcal A_p=\varnothing.
 }
 ```
 
@@ -318,7 +321,7 @@ one has
 Let
 
 ```math
-g_s^0=x_s^0-m_A^0\ge0.
+h_A^0(s)=x_s^0-m_A^0\ge0.
 ```
 
 Then
@@ -327,7 +330,7 @@ Then
 \boxed{
 \sigma_\Delta
 =
-\max_s(z_{r_0}-z_s-g_s^0).
+\max_s(z_{r_0}-z_s-h_A^0(s)).
 }
 ```
 
@@ -569,7 +572,7 @@ discrepancy dictionary uses $2=3^{\alpha_3}$.
 Define the switch functional
 
 ```math
-S(s)=z_{r_0}-z_s-g_s^0.
+S(s)=z_{r_0}-z_s-h_A^0(s).
 ```
 
 For any two phases $s,t$,
@@ -594,7 +597,7 @@ positive-defect profile minimum.
 **Proof.**  Expand $S(t)-S(s)$ and cancel the baseline terms:
 
 ```math
-(z_s-z_t)+(g_s^0-g_t^0)
+(z_s-z_t)+(h_A^0(s)-h_A^0(t))
 =
 (x_s^\Delta-x_s^0)-(x_t^\Delta-x_t^0)
 +(x_s^0-x_t^0).
@@ -857,11 +860,11 @@ The Layer 1 support-gap convention uses
 ```math
 \sigma_j=\left\lfloor \frac{jn}{u_\Delta}\right\rfloor,
 \qquad
-g_j=\sigma_{j+1}-\sigma_j.
+\mathfrak g_j=\sigma_{j+1}-\sigma_j.
 ```
 
-Since $1<n/u_\Delta<2$, each $g_j$ is $1$ or $2$.  The excess word
-$e_j=2-g_j$ is a mechanical word with one-count $2u_\Delta-n$.  The isolated
+Since $1<n/u_\Delta<2$, each $\mathfrak g_j$ is $1$ or $2$.  The excess word
+$e_j=2-\mathfrak g_j$ is a mechanical word with one-count $2u_\Delta-n$.  The isolated
 `1`-gap rule gives the first-return grouping
 
 ```math

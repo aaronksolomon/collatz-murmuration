@@ -29,7 +29,7 @@ Define support positions and gaps by
 ```math
 q_j=\left\lfloor\frac{jn}{u}\right\rfloor,
 \qquad
-g_j=q_{j+1}-q_j.
+\mathfrak g_j=q_{j+1}-q_j.
 ```
 
 The near-critical range for the ABC handoff is
@@ -48,7 +48,7 @@ For $1<r<2$,
 
 ```math
 \boxed{
-g_j=1+\mathbf 1_{\{\{jr\}\ge 1-s\}}.
+\mathfrak g_j=1+\mathbf 1_{\{\{jr\}\ge 1-s\}}.
 }
 ```
 
@@ -80,13 +80,13 @@ w\text{ occurs at }j
 **Proof.** Since $q_j=\lfloor jr\rfloor$,
 
 ```math
-g_j=\lfloor(j+1)r\rfloor-\lfloor jr\rfloor.
+\mathfrak g_j=\lfloor(j+1)r\rfloor-\lfloor jr\rfloor.
 ```
 
 Writing $r=1+s$ gives
 
 ```math
-g_j
+\mathfrak g_j
 =1+\lfloor\theta_j+s\rfloor
 =1+\mathbf 1_{\{\theta_j\ge 1-s\}}.
 ```
@@ -510,7 +510,7 @@ the center-lower versus cap-upper comparison reduces to the integer slack
 ```math
 \Phi^{\mathbb Z}_{p,t}
 =
-A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_t,
+A_{p,t}\beta_p+B_{p,t}-\Pi_t\Pi_p h_A^{\mathrm{cmp}}(t),
 ```
 
 where
@@ -518,7 +518,7 @@ where
 ```math
 B_{p,t}=-c_t\Pi_p+c_p\Pi_t,
 \qquad
-h_t=x_t-(1+\epsilon)m_A.
+h_A^{\mathrm{cmp}}(t)=x_t-(1+\epsilon)m_A.
 ```
 
 The equivalent real endpoint form is

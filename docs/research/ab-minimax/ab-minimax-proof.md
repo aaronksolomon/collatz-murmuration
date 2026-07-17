@@ -334,19 +334,19 @@ B(x)=\frac{9x+5}{8},
 and encode an $A/B$ necklace by the cyclic gap vector
 
 ```math
-g=(g_0,\ldots,g_{b-1}),
+\boldsymbol\gamma=(\gamma_0,\ldots,\gamma_{b-1}),
 \qquad
-g_j\in\mathbb Z_{\ge0},
+\gamma_j\in\mathbb Z_{\ge0},
 \qquad
-\sum_{j=0}^{b-1}g_j=a,
+\sum_{j=0}^{b-1}\gamma_j=a,
 ```
 
-where $g_j$ is the number of $A$ blocks after the $j$th $B$ block.
+where $\gamma_j$ is the number of $A$ blocks after the $j$th $B$ block.
 
 Define the upper mechanical gap vector
 
 ```math
-g_j^\uparrow
+\gamma_j^\uparrow
   =
 \left\lceil\frac{(b-j)a}{b}\right\rceil
   -
@@ -371,20 +371,20 @@ A(\zeta)=\frac34\zeta+\frac16,
 B(\zeta)=\frac98\zeta+\frac23,
 ```
 
-so one composite gap block $BA^g$ acts by
+so the $j$th composite gap block $BA^{\gamma_j}$ acts by
 
 ```math
-G_g(\zeta)
+G_{\gamma_j}(\zeta)
   =
-\left(\frac98\right)\left(\frac34\right)^g\zeta+\frac23.
+\left(\frac98\right)\left(\frac34\right)^{\gamma_j}\zeta+\frac23.
 ```
 
-For a rooted gap vector $g$, let
+For a rooted gap vector $\boldsymbol\gamma$, let
 
 ```math
 A_{i,\ell}
   =
-\sum_{r=1}^{\ell}g_{i-r}
+\sum_{r=1}^{\ell}\gamma_{i-r}
 ```
 
 be the sum of the $\ell$ gaps immediately preceding boundary $i$. With
@@ -404,7 +404,7 @@ R
 the rooted boundary value is
 
 ```math
-\zeta_i(g)
+\zeta_i(\boldsymbol\gamma)
   =
 \beta\left[
 1+
@@ -419,7 +419,7 @@ $A_{i,\ell}$.
 
 ### Lemma 4: ceiling root
 
-For every cyclic gap vector $g$, there is a boundary $i_*$ such that
+For every cyclic gap vector $\boldsymbol\gamma$, there is a boundary $i_*$ such that
 
 ```math
 A_{i_*,\ell}
@@ -434,7 +434,7 @@ A_{i_*,\ell}
 ```math
 S_0=0,
 \qquad
-S_j=\sum_{r=0}^{j-1}\left(g_r-\frac{a}{b}\right)
+S_j=\sum_{r=0}^{j-1}\left(\gamma_r-\frac{a}{b}\right)
 \quad(1\le j\le b).
 ```
 
@@ -452,7 +452,7 @@ Integrality gives the ceiling bound. $\square$
 
 ### Lemma 5: mechanical equality case
 
-For $g^\uparrow$, root $0$ satisfies
+For $\boldsymbol\gamma^\uparrow$, root $0$ satisfies
 
 ```math
 A_{0,\ell}
@@ -460,7 +460,7 @@ A_{0,\ell}
 \left\lceil\frac{\ell a}{b}\right\rceil.
 ```
 
-Every length-$\ell$ arc sum in $g^\uparrow$ is either
+Every length-$\ell$ arc sum in $\boldsymbol\gamma^\uparrow$ is either
 
 ```math
 \left\lfloor\frac{\ell a}{b}\right\rfloor
@@ -469,7 +469,7 @@ Every length-$\ell$ arc sum in $g^\uparrow$ is either
 ```
 
 **Proof.** The first statement telescopes from the definition of
-$g^\uparrow$. Any length-$\ell$ arc sum is a difference of two ceiling values
+$\boldsymbol\gamma^\uparrow$. Any length-$\ell$ arc sum is a difference of two ceiling values
 of the form
 
 ```math
@@ -483,18 +483,18 @@ which is one of the displayed integers. $\square$
 Among all $A/B$ necklaces with fixed block counts $(a,b)$,
 
 ```math
-\max_g \min_i x_i(g)
+\max_{\boldsymbol\gamma} \min_i x_i(\boldsymbol\gamma)
   =
-\min_i x_i(g^\uparrow).
+\min_i x_i(\boldsymbol\gamma^\uparrow).
 ```
 
-**Proof.** By Lemma 4, every $g$ has some boundary $i_*$ whose predecessor
+**Proof.** By Lemma 4, every $\boldsymbol\gamma$ has some boundary $i_*$ whose predecessor
 profile dominates the ceiling profile. Since $0<3/4<1$ and $\beta>0$,
 
 ```math
-\min_i \zeta_i(g)
+\min_i \zeta_i(\boldsymbol\gamma)
   \le
-\zeta_{i_*}(g)
+\zeta_{i_*}(\boldsymbol\gamma)
   \le
 \beta\left[
 1+
@@ -504,17 +504,17 @@ profile dominates the ceiling profile. Since $0<3/4<1$ and $\beta>0$,
 \right].
 ```
 
-By Lemma 5, root $0$ of $g^\uparrow$ has those ceiling arc sums exactly. Every
+By Lemma 5, root $0$ of $\gamma^\uparrow$ has those ceiling arc sums exactly. Every
 other root has no larger predecessor sum at any length, so root $0$ is a trough
 and attains the displayed envelope. Therefore
 
 ```math
-\min_i \zeta_i(g)
+\min_i \zeta_i(\boldsymbol\gamma)
   \le
-\min_i \zeta_i(g^\uparrow)
+\min_i \zeta_i(\gamma^\uparrow)
 ```
 
-for every $g$. Adding back $x=\zeta+1/3$ proves the claim. $\square$
+for every $\boldsymbol\gamma$. Adding back $x=\zeta+1/3$ proves the claim. $\square$
 
 ## Proof of the Theorem
 

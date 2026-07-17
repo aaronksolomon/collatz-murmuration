@@ -24,9 +24,9 @@ of a nontrivial positive integer Collatz cycle with row $(n,u)$.
   parent fraction $P/Q$ with all associated parent-anchor data
   $(P, Q, \Delta, \Pi_*, C_*, h, p, b, t, \chi_{\mathrm{rab}})$.  The
   cycle assumption on $A(n,u)$ places the active-phase coordinate $x_p$ inside
-  the parent-anchor admissibility interval $H_p$, so $H_p \ne \varnothing$.
+  the parent-anchor admissibility interval $\mathcal A_p$, so $\mathcal A_p \ne \varnothing$.
 
-- **Layer 2** proves $H_p = \varnothing$.  This contradicts $H_p \ne
+- **Layer 2** proves $\mathcal A_p = \varnothing$.  This contradicts $\mathcal A_p \ne
   \varnothing$ and so $A(n,u)$ cannot be a cycle parity word.
 
 **Scope.**  The proof covers $A(n,u)$ and its rooted rotations.  Cyclic words
@@ -113,7 +113,7 @@ part are proved.*
 
 ```math
 q_j = \Bigl\lfloor \frac{jn}{u} \Bigr\rfloor, \quad
-g_j = q_{j+1} - q_j, \quad
+\mathfrak g_j = q_{j+1} - q_j, \quad
 d_j = jn - q_j u, \quad
 \theta_j = \frac{d_j}{u} = \Bigl\{ \frac{jn}{u} \Bigr\}.
 ```
@@ -225,11 +225,11 @@ row $(n,u)$.  By L0.6 and L1.14, the row is in the Layer 1 window.  By L1.5
 and L1.13, the Beatty structure of $A(n,u)$ directly exhibits the parent
 fraction $P/Q$ and the full parent-anchor tuple.
 
-The admissibility interval $H_p = [\alpha_p, \beta_p] \cap (r_Q + \Pi_p
+The admissibility interval $\mathcal A_p = [\alpha_p, \beta_p] \cap (r_Q + \Pi_p
 \mathbb{Z})$ is defined around this data.  The cycle integers determined by
 parity word $A(n,u)$ satisfy the cycle equations for that specific word; the
 active-phase coordinate $x_p$ satisfies the admissibility conditions defining
-$H_p$.  Therefore the cycle assumption implies $x_p \in H_p$ and hence $H_p
+$\mathcal A_p$.  Therefore the cycle assumption implies $x_p \in \mathcal A_p$ and hence $\mathcal A_p
 \ne \varnothing$.
 
 ---
@@ -264,7 +264,7 @@ IAP-ABM-FP, and $x_2$ is the anchor comparison coordinate.
 > \;\Longrightarrow\;
 > \Gamma^{\mathrm{ctr}}_{p,2} > 0
 > \;\Longrightarrow\;
-> H_p = \varnothing.
+> \mathcal A_p = \varnothing.
 > ```
 
 It suffices to prove $\Psi(h) < 0$.
@@ -362,7 +362,7 @@ TC, LB, B0).**
 > conditions:*
 >
 > ```math
-> H_p = \varnothing.
+> \mathcal A_p = \varnothing.
 > ```
 
 ---
@@ -372,7 +372,7 @@ TC, LB, B0).**
 *Proof.*  Assume $A(n,u)$ is a cycle parity word.  By L0.6, the row is in the
 survivor strip.  By L1.14, the row is in the Layer 1 window.  By the Layer 1
 handoff, $A(n,u)$'s Beatty structure exhibits the parent-anchor tuple, and the
-cycle assumption gives $H_p \ne \varnothing$.  By L2-G1 (conditional), $H_p =
+cycle assumption gives $\mathcal A_p \ne \varnothing$.  By L2-G1 (conditional), $\mathcal A_p =
 \varnothing$.  Contradiction.  Therefore $A(n,u)$ is not a cycle parity word.
 $\square$
 
@@ -412,11 +412,11 @@ Assume A(n,u) is a cycle parity word
     A(n,u) Beatty structure → parent P/Q with Qn−Pu=1
     → full parent-anchor data (P,Q,Δ,Π*,C*,h,p,b,t,χ_rab)
               │
-    Cycle assumption on A(n,u) → x_p ∈ H_p → H_p ≠ ∅
+    Cycle assumption on A(n,u) → x_p ∈ \mathcal A_p → \mathcal A_p ≠ ∅
               │
     L2-A1 (proved): parent-anchor setup; m_A from IAP-ABM-FP
               │
-    L2-B1–B2 (proved): H_p=∅ ⟸ Ψ(h)<0
+    L2-B1–B2 (proved): \mathcal A_p=∅ ⟸ Ψ(h)<0
               │
     L2-C1–C7 (proved): Green response, clearance decomposition
               │
@@ -436,9 +436,9 @@ Assume A(n,u) is a cycle parity word
               │                                              │
     [OPEN: LB lower sign] [OPEN: B0] [OPEN: TC]  ───────────┘
               │
-    L2-G1 (cond.: N, P, TC, LB, B0) ──► H_p = ∅
+    L2-G1 (cond.: N, P, TC, LB, B0) ──► \mathcal A_p = ∅
               │
-    Contradiction with H_p ≠ ∅
+    Contradiction with \mathcal A_p ≠ ∅
               │
     L2-G2: A(n,u) is not a cycle parity word  ◻
 ```

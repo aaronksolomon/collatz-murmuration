@@ -134,16 +134,16 @@ Define the gap-2 rank before $j$ by
    Therefore the cumulative support position is
 
    ```math
-   q_j=\sum_{a<j}g_a.
+q_j=\sum_{a<j}\mathfrak g_a.
    ```
 
 3. Since every gap contributes at least $1$,
 
    ```math
-   q_j=j+\#\{0\le a<j:g_a=2\}.
+q_j=j+\#\{0\le a<j:\mathfrak g_a=2\}.
    ```
 
-4. By the support-gap coding, $g_a=2$ iff $\theta_a\in W$.
+4. By the support-gap coding, $\mathfrak g_a=2$ iff $\theta_a\in W$.
 
 5. Hence
 
