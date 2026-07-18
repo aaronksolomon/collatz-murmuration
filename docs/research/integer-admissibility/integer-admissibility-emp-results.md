@@ -1,6 +1,6 @@
 # Integer-Admissibility Empirical Results
 
-Date: 2026-07-17
+Date: 2026-07-18
 Status: active reviewed empirical results
 
 This file contains only broad integer-admissibility findings that satisfy the
@@ -178,3 +178,146 @@ uv run python tools/promote_shadow_ab_displacement_data.py \
   [`../../explanations/integer-admissibility-explainer.md#section-8`](../../explanations/integer-admissibility-explainer.md#section-8)
 - boundary: six exact finite cap panels under one canonical root and declared
   truncated suffixes; no asymptotic, cross-root, or cycle-word claim.
+
+## IA-ER2 — Historical v4 selector-phase attrition profile
+
+**Class: exact finite panels plus explicitly labeled adversarial and sampled
+controls.**
+
+This result preserves the main empirical content of the frozen selector-phase
+v4 round. The panels are heterogeneous and are not pooled into a survival
+probability. Historical $H_p$ terminology is translated as the
+harmful-middle/active-interval gate $\mathcal M_p$.
+
+### Exact low-entry supply and theorem-gate starvation
+
+The core exact cap enumerations give:
+
+| Row | Cap | Starts | Exact low-entry matches | Rate |
+|---|---:|---:|---:|---:|
+| $(89,56)$ | 22 | `4,194,303` | `14,895` | $3.55\times10^{-3}$ |
+| $(145,91)$ | 20 | `1,048,575` | `191` | $1.82\times10^{-4}$ |
+| $(233,147)$ | 24 | `16,777,215` | `62` | $3.70\times10^{-6}$ |
+| $(377,237)$ | 24 | `16,777,215` | `0` | zero on the exact cap |
+| $(377,237)$ | 28 | `268,435,455` | `18` | $6.71\times10^{-8}$ |
+
+The first three panels contain `15,148` exact low-entry records. Of these,
+`12,966` pass the floor gate $m/m_A\ge0.15$, but `0/15,148` satisfy
+$nG_A^-\le10$, and hence `0/15,148` satisfy both gates. The observed defect
+profile is
+
+```math
+nG_A^-:quad
+86.18/142.26/163.82/244.22/458.61
+```
+
+at minimum/median/90th/99th percentile/maximum. Thus the nearest observed
+record still misses the declared centered gate by a factor about `8.6`.
+At row $(377,237)$, the 18 cap-28 low-entry matches all fail the tested return-
+quality gates and have top floor only `0.095089`.
+
+### Word-first reversal and nearest misses
+
+H2 one-swap fronts deliberately populate the formal centered band:
+
+| Row | Generated | Formal hard | Singleton low-prefix hits |
+|---|---:|---:|---:|
+| $(89,56)$ | `1,849` | `145` | `0` |
+| $(145,91)$ | `4,915` | `179` | `0` |
+| $(233,147)$ | `12,643` | `406` | `0` |
+
+Structured depth-1 neighborhoods retain `454`, `323`, and `465` formal-hard
+records, again with zero singleton hits. Their nearest low-prefix misses are
+`66.794`, `122.72`, and `208.92` bits. A row-89 cyclic-root control scores
+`22,188` roots, retains `149` formal-hard records, and has zero hits with best
+miss `66.919` bits.
+
+These long-suffix zero counts are compatible with the uniform low-window null,
+whose expected counts are tiny. A short-suffix random control with expected
+count `4.88` observes `2` low-window hits, though still no singleton equality.
+Thus the long-suffix no-hit counts calibrate rarity and margin; by themselves
+they do not prove special dyadic avoidance.
+
+### Active intervals and harmful-middle scarcity
+
+On the H2 active-interval fronts:
+
+```math
+(89,56): 1452\text{ nonempty intervals}, 0\text{ progression hits},
+```
+
+```math
+(145,91): 3448\text{ nonempty intervals}, 0\text{ progression hits}.
+```
+
+The nearest row-89 progression miss is `16.560` bits. Generated second
+contacts are frequently dependent: `1053/1435` in row $(89,56)$ and
+`3332/3447` in row $(145,91)$ have $\Xi=0$. This falsifies treating raw
+second-contact existence as independent arithmetic compression.
+
+The first-downcrossing control emits `582`, `2774`, and `6` nonempty intervals
+from `22,264`, `108,674`, and `336` candidates, with zero low-prefix hits in
+all three files. Every emitted interval misses on the same high side, but all
+`3362` intervals fail the theorem scale gate. This identifies a stable control
+geometry, not a theorem-facing exclusion.
+
+### Adversarial and terminal-collapse controls
+
+Adversarial cap-residue generation reaches formal hard records at larger rows:
+
+| Row | Scored | Formal hard | Active cap cells | Hits | Best gap |
+|---|---:|---:|---:|---:|---:|
+| $(1024,646)$ | `385` | `2` | `39` | `0` | `23.3951` bits |
+| $(4096,2584)$ | `225` | `2` | `6` | `0` | `23.3956` bits |
+
+All `45/45` active cells pass the lifted cap-residue exclusion used by the
+probe. These are selected adversarial panels, not exhaustive row populations.
+
+Separately, the HSE residual set at suffix length `32` contains `172` records:
+all are terminal-deficit-1; `160` have terminal absorbers and `12` have
+positive ridge damage, leaving `0` shield-without-ridge records. At block
+length `90`, all `8,916` tested records receive a block-positive certificate.
+This finite collapse was historically important, but its proposed universal
+extension was not proved.
+
+### Low-address row-weight starvation
+
+Exact hard-band address panels also show zero required-row-count hits:
+
+| Row | Hard-band bit height | Population | Required-row hits |
+|---|---:|---:|---:|
+| $(485,306)$ | 17 | `4,457` | `0` |
+| $(24727,15601)$ | 28 | `250,145` | `0` |
+| $(125743,79335)$ | 33 | `1,241,899` | `0` |
+| $(301994,190537)$ | 40 | sampled `200,000` | `0` |
+
+The corresponding entropy thresholds grow from `24.3` to `15113` bits. This
+is strong finite evidence that the low-address hard band undersupplies the
+near-critical row weight, but the final row is sampled and no deterministic
+row-uniform lower bound for $R(w)$ was proved.
+
+### Interpretation boundary and provenance
+
+The v4 round repeatedly found scarcity after intersecting low entry, centered
+AB structure, row weight, and exact residue/interval gates. It also showed why
+raw zero counts are insufficient: some are predicted by a tiny null window,
+some control panels lie outside theorem scale, and adversarial generation can
+reach formal-hard records even when broad enumeration cannot.
+
+- frozen synthesis:
+  [`selector-phase/proof-outline-v4.md`](./selector-phase/proof-outline-v4.md)
+- crux ledger:
+  [`selector-phase/lemma5-work/lemma5-crux-ledger.md`](./selector-phase/lemma5-work/lemma5-crux-ledger.md)
+- centered-corridor summary:
+  `working_data/l5_diagnostics/l5_centered_corridor_probe_20260619.md`
+- terminal-collapse summary:
+  `working_data/terminal_deficit/terminal_deficit1_cert_findings_20260625.md`
+- exact row-377 records:
+  `working_data/low_entry_mtail/low_entry_language_row377_237_B{24,28}_2026061{8,9}_records.csv`
+- adversarial summaries:
+  `working_data/l5_adversarial_cap/l5_adversarial_cap_residue_row{1024,4096}_B24_C8_20260620.md`
+- detailed artifact catalog: `working_data/FOLDER_MAP.md`,
+  `working_data/INDEX_DATA.md`, and `working_data/INDEX_REPORTS.md`
+- boundary: declared exact, adversarial, or sampled panels only; no pooled
+  rate, no universal selector theorem, and no restoration of the frozen v4
+  proof architecture.

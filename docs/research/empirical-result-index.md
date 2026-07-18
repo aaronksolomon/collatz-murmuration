@@ -1,6 +1,6 @@
 # Empirical Result Index
 
-Date: 2026-07-17
+Date: 2026-07-18
 Status: active index of reviewed computational evidence
 
 This index complements `theory-result-index.md`.  It contains empirical
@@ -968,6 +968,76 @@ The audit also corrects the earlier coordinate interpretation:
 - boundary: exact finite cap panels under the stated canonical roots and
   truncated suffixes; no uniform separation, root-free phase law, AB-well
   width comparison, or transfer to the cyclic-profile minimum.
+
+## ER11 — Wall-unification selector, carry, and lift-gap censuses
+
+**Class: deterministic catalog plus exact finite canonical censuses.**
+
+The wall-unification compute rounds promote three direction-shaping findings:
+
+1. **WU-E1:** the reviewed panels reject three universal mechanisms. The
+   locking ratio is not uniformly below one on the `36` eligible catalog rows
+   through $n\le10^6$; low bridge height/support does not control signed
+   gap-carry support through $n=18$; and signed Knight derivative support is
+   larger than unsigned support on `3,462/14,206` coprime rows.
+2. **WU-E2:** among all `26,787` primitive nonintegral canonical necklaces
+   through $n=18$, no lift gap is at or below $1/2$; the exact minimum is
+   $128156/255583$ at row $(18,8)$.
+3. **WU-E3:** on all `26` positive-$D$ catalog rows with
+   $505\le n\le1{,}000{,}000$, every deterministic WU-R14 forced completion
+   fails the required odd count. Across five caps per row, the largest
+   mechanical address continuation is $\tau_B-B=8$.
+
+The first item falsifies only the unconditioned universal formulations. The
+second does not prove a $1/2$ lift-gap theorem. The third excludes the
+late-depth branch only on the declared catalog panel and proves no asymptotic
+address bound.
+
+- canonical result file:
+  [`wall-unification-emp-results.md`](./integer-admissibility/wall-unification/wall-unification-emp-results.md)
+- raw artifacts and exact reproduction commands: linked within that result
+  file
+- boundary: the declared catalog and canonical finite domains only.
+
+## ER12 — Historical selector-phase v4 attrition profile
+
+**Class: exact finite panels plus labeled adversarial and sampled controls.**
+
+The frozen v4 selector-phase round is now preserved canonically as IA-ER2.
+Its principal attrition facts are:
+
+- exact low-entry rates fall from `14,895/4,194,303` on row $(89,56)$ to
+  `62/16,777,215` on row $(233,147)$; row $(377,237)$ has `0/16,777,215` at
+  cap 24 and `18/268,435,455` at cap 28;
+- among `15,148` exact low-entry records on the first three rows, `12,966`
+  pass the floor gate but none passes $nG_A^-\le10$; the observed minimum is
+  `86.18`;
+- word-first H2 fronts contain `730` formal-hard records across the three
+  rows but zero singleton low-prefix hits; structured nearest misses are
+  `66.794`, `122.72`, and `208.92` bits;
+- row-$(89,56)$ and row-$(145,91)$ active fronts contain `1,452` and `3,448`
+  nonempty intervals with zero legal progression hits; the nearest row-89
+  miss is `16.560` bits;
+- adversarial rows $(1024,646)$ and $(4096,2584)$ reach `39` and `6` active
+  cap cells, with zero hits and exact lifted cap-residue exclusion on all
+  `45` cells;
+- low-address hard-band panels have zero required-row-count hits on three
+  exact populations of sizes `4,457`, `250,145`, and `1,241,899`, plus zero
+  in a `200,000`-record sampled high-row panel.
+
+These panels are not pooled. Several long-suffix no-hit counts are expected
+under a tiny uniform low-window null, and all `3,362` first-downcrossing
+control intervals fail the theorem scale gate. The result therefore records a
+repeated scarcity/nearest-miss pattern and the failure modes of naive probes;
+it does not establish a universal integer-supply wall.
+
+- canonical broad result:
+  [`integer-admissibility-emp-results.md`](./integer-admissibility/integer-admissibility-emp-results.md)
+- cross-program attrition survey:
+  [`integer-supply-attrition-survey.md`](./integer-admissibility/integer-supply-attrition-survey.md)
+- frozen synthesis and provenance: linked by IA-ER2
+- boundary: the exact, adversarial, and sampled populations declared in
+  IA-ER2; no theorem-scale or all-row extrapolation.
 
 ## Other tracked research assets
 
