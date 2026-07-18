@@ -47,10 +47,16 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $x_{\mathrm{cyc}}$ | Rational cycle coordinate | Cycle equation | $\rho(w)/D$ for the selected root. |
 | $X_j$ | Fixed coordinate | Cyclic fixed-point profile | $\rho_j/D$. |
 | $R_j$ | Cylinder residue | Integer supply | Canonical residue modulo $2^n$ for rooted word $w^{(j)}$. |
-| $Q_j$ | Return quality | Near-return screens | $+\infty$ for exact return; large finite for close near-return. |
+| $Q_j$ | Lift-zero return quality | Near-return screens | $+\infty$ when the least cylinder representative itself returns; large finite when it nearly returns. Not the general integral-cycle criterion when the fixed point has a positive lift. |
+| $\mathfrak d_j$ | Integral-lift defect | IA return screens | Distance from $T_{w^{(j)}}(R_j)-R_j$ to $D\mathbb Z_{\ge0}$; zero exactly when the rooted rational fixed point is a positive integer. |
+| $Q_j^{\mathrm{int}}$ | Integral-return quality | IA return screens | Scale-free closeness of the least-residue return displacement to $D\mathbb Z_{\ge0}$; $+\infty$ exactly on the integral fixed-point branch. |
 | $Q_{\min}$ | Return-quality threshold | Near-return screens | Required lower bound on $Q_j$. |
 | $g_j$ | Closure gap | Closure-gap recurrence | Normalized difference $(R_j-X_j)/H$. |
 | $\kappa_j$ | Carry source | Closure-gap recurrence | Defined by $R_{j+1}=T_{w_j}(R_j)+\kappa_jH$ after rotation preserves only the next $n-1$ parity constraints; range $\{0,1\}$ on a zero branch and $\{-2,-1,0,1\}$ on a one branch. |
+| $\upsilon_j$ | Normalized lift coordinate | Wall unification | $-g_j/2=(X_j-R_j)/2^n$; integral return is $\upsilon_j\in\mathbb Z_{\ge0}$ at every phase. A received overflow derivation called this $K_j$, but that symbol is already reserved for the closure error below. |
+| $\widehat\kappa_t$ | Gap-compressed carry source | Wall unification | $\kappa_{j_t}+\sum_{r=1}^{\gamma_t}2^r\kappa_{j_t+r}$ across odd step $t$ and its following zero gap. It is the block aggregate of the one-step carry sources, not the RLL corridor indicator $C_t$. |
+| $X_{\mathrm{lock}}^{\mathrm{exact}}(n,u)$ | Minimum-root locking threshold | Wall unification | $1/[3(2^{\mu_{n,u}}-1)]$, where $\mu_{n,u}=\min_{1\le t<u}(\lfloor tn/u\rfloor+1-t\log_2 3)/t$. |
+| $\theta_{\mathrm{lock}}(n,u)$ | Row locking ratio | Wall unification | $X_{\mathrm{lock}}^{\mathrm{exact}}(n,u)/m_A(n,u)$; a cycle floor above this AB-normalized threshold forces its minimum root into the canonical maximum-walk channel. |
 | $A(j,k)$ | Segment multiplier | Linear recurrence | Product of the local multipliers along a word segment. |
 | $A_{\mathrm{cyc}}$ | One-period multiplier | Periodic recurrence | Full-period product $3^u/2^n$. |
 | $G(j,k)$ | Green kernel | Profile response | Propagator from source step $k$ to response step $j$. |
@@ -64,12 +70,14 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $G_A^-(w)$ | Centered defect | AB Green / floor loss | Normalized maximum shortfall of the centered word profile below the centered AB profile. |
 | $F_{\mathrm{eff}}(w)$ | Effective no-drop ceiling | Unbounded windows | Minimum of $\rho(w[:t])/(2^t-3^{u_t})$ over the declared positive-denominator prefix set; a one-sided ceiling, not a cycle floor. |
 | $M_{u,z}$ | Mechanical trough numerator | Canonical AB-rooted IA | Translation numerator of the lower-mechanical AB word at its trough; $M_{u,z}=\rho_{\min}(w_A)=Dm_A$. |
+| $A_i$ | Mechanical rooted numerator | Canonical AB-rooted IA | $F_i(a)$, the rooted translation numerator of the mechanical gap word at odd-step root $i$; used by R34--R36. |
 | $\omega_t$ | Mechanical rooted-loss weight | Canonical AB-rooted IA | $\omega_t=2^{t+\lfloor tz/u\rfloor}3^{u-1-t}$; replaces the colliding local notation $c_t$. |
 | $E_i^{(p)}$ | Transported singleton amplitude | Canonical AB-rooted IA | R34's exact numerator decrement at root $i\ne p$ for the legal singleton phase $p$. |
 | $C_i^{(p)}$ | Singleton response contrast | Canonical AB-rooted IA | $E_i^{(p)}-(A_i-M_{u,z})$ in R34; its maximum is the singleton's total numerator loss. |
 | $Z_i$ | Gauge-conjugated Green response | Canonical AB-rooted IA | In R35, $Z_i=A_i/D-2^{-L_i}F_i(\boldsymbol\gamma)/D$; it solves the fixed mechanical Green equation. |
 | $Z_i^{(p)}$ | Singleton Green column | Canonical AB-rooted IA | Formal half-strength response $\frac12\mathcal G_a^{-1}e_p$ in R36. |
 | $\widetilde F_i$ | Local-ladder shifted numerator | $\rho$ local ladder | $F_i-3^{u-1}$; the oriented-transfer criterion is $\widetilde F_q>2\min_i\widetilde F_i$. Distinct from the mechanical rooted numerator $A_i$. |
+| $\eta_e^{\mathrm{band}}$ | First-loss band representative | Canonical AB-rooted IA | The residue $-r_0D^{-1}\pmod{2^e}$ in R17; distinguished from the mechanical increment $a_e$. |
 | $\gamma$ | Knight Bézout monomial unit | Coprime singleton IA | In R38, $\gamma=2^q3^{-k}\pmod D$ for $qu-kn=1$, so $\gamma^u=2$ and $\gamma^n=3$ modulo $D$. |
 | $\Delta_{\mathrm{AB}}^{\mathrm{root}}$ | Canonical rooted AB loss | Canonical AB-rooted IA | $M_{u,z}-F_r$ at a selected maximum-walk AB-floor root.  Do not use $\mathcal D_{\mathrm{AB}}$, which already denotes a defect set in selector-phase work. |
 | $\beta_{\mathrm{basin}}$ | AB basin excess | Canonical AB-rooted IA | $1-2^{71}/m_A$ in R32; nonnegative on a hypothetical cycle row and used for its weighted-support budget. |
@@ -131,6 +139,7 @@ when the surrounding text defines them clearly.
 | $h_t=H_{i_h+t}$ for the reindexed run source | $\widehat H_t=H_{i_h+t}$ | ABC Layer 2 contraction-gap algebra before the 2026-07-17 repair | Keeps lowercase $h$ for centered heights and uppercase $H$ for additive run sources. Archived documents and earlier work-ledger entries retain the historical form. |
 | $\mathcal D_{\mathrm{AB}}$ for rooted loss | $\Delta_{\mathrm{AB}}^{\mathrm{root}}$ | 2026-07-14 synthesis and early ledger entries | $\mathcal D_{\mathrm{AB}}(f,C_{\mathrm{AB}})$ already names a defect set in selector-phase work. |
 | $A_i=F_i-3^{u-1}$ for local-ladder slack | $\widetilde F_i=F_i-3^{u-1}$ | Current and historical RLL documents | Keeps $A_i$ for the mechanical rooted numerator used by R34--R36. Earlier work ledgers, archives, and snapshots retain $A_i$. |
+| $a_e\equiv-r_0D^{-1}\pmod{2^e}$ in R17 | $\eta_e^{\mathrm{band}}\equiv-r_0D^{-1}\pmod{2^e}$ | Earlier constrained-$\rho$ results and prompts | Avoids collision with the mechanical increment sequence $(a_t)_t$. |
 | $X_{\mathrm{ver}}$ used for both the available and required basin bounds | $X_{\mathrm{known}}$ and $X_{\mathrm{IA}}$ | Early 2026-07-14 strategy notes | Separate the imported verification ceiling from the cutoff sufficient for IA closure. |
 | `affine accumulator` | translation numerator | Older rho/cycle explainers | Keep `rooted cycle numerator` only in cycle-equation context. |
 | `cycle numerator` as primary name | translation numerator | Older rho/cycle explainers | Accept `rooted cycle numerator` as contextual. |
@@ -161,7 +170,8 @@ when the surrounding text defines them clearly.
 |---|---|---|
 | $R_j$ | Cylinder residue | Canonical integer residue modulo $2^n$ for rooted word $w^{(j)}$. |
 | $\kappa_j$ | Carry source | Integer in $R_{j+1}=T_{w_j}(R_j)+\kappa_jH$; branch-dependent range $\{0,1\}$ for $w_j=0$ and $\{-2,-1,0,1\}$ for $w_j=1$. |
-| $Q_j$ | Return quality | $\log_2(\min(R_j,T_j(R_j))/|T_j(R_j)-R_j|)$. |
+| $Q_j$ | Lift-zero return quality | $\log_2(\min(R_j,T_j(R_j))/|T_j(R_j)-R_j|)$; infinite only when the least representative itself returns. |
+| $Q_j^{\mathrm{int}}$ | Integral-return quality | The analogous scale-free quality using distance of $T_j(R_j)-R_j$ to $D\mathbb Z_{\ge0}$. |
 | $K_j$ | Closure error | Normalized return gap, $-2E_j/(2^n)^2$. |
 | $e_j$ | Entry exponent | $\log_2 R_j$. |
 | $c_j$ | Precision bits | $-\log_2 |K_j|$. |

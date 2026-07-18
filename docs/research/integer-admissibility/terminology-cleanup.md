@@ -53,6 +53,7 @@ domain. A genuine Layer 0 survivor row is not a default computational target.
 | $h_t=x_t-(1+\epsilon)m_A$ for the parent-anchor comparison height | $h_A^{\mathrm{cmp}}(t)$ | Places the shifted threshold in the canonical AB height family and separates it from unrelated local $h_t$ sequences | Canonical repair adopted 2026-07-17 in current Layer 1/2 results and proofs; preserve ledgers and archives |
 | $h_t=H_{i_h+t}$ for the reindexed Layer 2 run source | $\widehat H_t=H_{i_h+t}$ | The quantity is an additive source, not a profile height; uppercase $H$ already names the source family | Canonical repair adopted 2026-07-17 in current results; preserve ledgers and archives |
 | $A_i=F_i-3^{u-1}$ for local-ladder slack | $\widetilde F_i=F_i-3^{u-1}$ | $A_i$ is the canonical mechanical rooted numerator in R34--R36, while $\mathcal A_p$ is the parent-anchor interval | Canonical repair adopted 2026-07-17; propagate through current RLL results, directions, index, prompts, and summaries while preserving work ledgers, archives, and snapshots |
+| R17 band residue $a_e$ | $\eta_e^{\mathrm{band}}$ | $a_e$ already denotes the $e$-th mechanical increment | Canonical repair adopted 2026-07-17 in current constrained-$\rho$ results, directions, prompts, and theorem index; preserve ledgers, archives, and snapshots |
 
 ## Term Audit
 
@@ -67,6 +68,9 @@ domain. A genuine Layer 0 survivor row is not a default computational target.
 | IA-required basin interface | Starting-value cutoff $X_{\mathrm{IA}}$ sufficient for the obstruction; current primary target $2^{71}$ | calling it a new verification result or a row-length cutoff |
 | structural amplification | Additional loss/nonattainment forced by primitive and arithmetic structure | treating equivalent residue and carry coordinates as independent filters |
 | token rank | Number of connected interval components across all positive bridge level sets | support size, maximum height, or matrix rank |
+| integral return | $D\mid\rho_j$, equivalently $X_j=R_j+2^nk_j$ with $k_j\ge0$ or $\mathfrak d_j=0$ | identifying it with return of the least cylinder representative |
+| lift-zero at root $j$ | $k_j=0$, equivalently $E_j=0$ and $X_j=R_j$ | calling lift-zero rotation invariant or using it as the unrestricted integer-cycle criterion |
+| integral-return quality | $Q_j^{\mathrm{int}}$, normalized closeness to the lift lattice $D\mathbb Z_{\ge0}$ | the older $Q_j$, which measures only least-representative/lift-zero return |
 
 ## Canonical Sources
 
