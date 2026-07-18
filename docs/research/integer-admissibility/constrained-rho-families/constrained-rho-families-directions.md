@@ -277,11 +277,12 @@ RLL results may rigidify a residual family after this import.  No ladder path
 is required to preserve integer admissibility, and no full RLL theorem is
 assumed.
 
-F8 also supplies an aligned asymptotic low-entry interface. For every fixed
-linear cap, the canonical bridge root itself has a zero-address tail once $n$
-is sufficiently large; when $3B+C<n$, its long suffix entrance is pinned to a
-single integer residue. The remaining work is to quantify the onset if needed
-and connect that pinned suffix to a residual sparse/contact family.
+F8 also supplies an aligned explicit low-entry interface. The Rhin
+two-logarithm import gives $m_A<0.211n^{14.3}$ after retaining
+$u<n/\log_2 3$; canonical lift-zero holds from $n=91$, and for the quarter cap
+the canonical bridge root has a zero-address tail for every $n\ge505$. When $3B+C<n$, its
+long suffix entrance is pinned to a single integer residue. The remaining work
+is to connect that pinned suffix to a residual sparse/contact family.
 
 The current residual formulation is a prefix–bulk–suffix wall: late first
 loss is pinned by R17 and F8; early return to $L=0$ leaves a pinned long

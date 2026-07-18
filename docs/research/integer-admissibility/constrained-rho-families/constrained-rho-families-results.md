@@ -214,7 +214,7 @@ This exclusion is independent of the unfinished canonical ABC parent-anchor
 proof.  The latter remains a potentially reusable obstruction module, but it
 is not needed to close the rank-zero bridge family.
 
-### F8 — Asymptotic canonical-root low entry and singleton suffix
+### F8 — Explicit canonical-root low entry and singleton suffix
 
 **Status: Proved from R1, F5, and the imported L2A–L2B–L3–L4B low-entry
 theorems.**  Fix $\alpha>0$ and an integer cap function $B(n)$ satisfying
@@ -262,8 +262,9 @@ B(n)=\left\lceil\frac n4\right\rceil,
 \qquad C(n)=0,
 ```
 
-satisfies $3B(n)<n$ for every $n\ge13$. Thus, for all sufficiently large
-cycle candidates, the canonical-root coordinates obey
+satisfies $3B(n)<n$ for every $n\ge13$. The explicit two-logarithm estimate
+used below supplies the stronger numerical onset $n\ge505$. Thus every cycle
+candidate in that range has canonical-root coordinates obeying
 
 ```math
 0<X_{r_{\mathrm{AB}}}<2^{\lceil n/4\rceil},
@@ -297,29 +298,38 @@ L4B has zero lift and gives $X_B=y_B$ throughout the aligned suffix.
 $\square$
 
 This closes the root-alignment issue: low entry need not be transported from
-the minimum-coordinate root to the canonical bridge root. The remaining
-quantitative debt is to extract an explicit $n_0(\alpha)$ from the Baker
-constant used by L2B and compare it with the imported Hercher cycle domain.
-More precisely, the recorded bound
+the minimum-coordinate root to the canonical bridge root. It also has an
+explicit onset. Put $\Lambda=n\log2-u\log3>0$. The imported Rhin
+two-logarithm estimate gives
 
 ```math
-|2^n-3^u|\ge\frac12n^{-c_1}2^n
+\Lambda>\exp[-13.3(0.46057+\log u)].
 ```
 
-and the direct AB envelope give
+Since $2^{n/u}/3=e^{\Lambda/u}$, the direct AB envelope and
+$e^x-1>x$ give
 
 ```math
-m_A\le\frac23n^{c_1+1}.
+m_A
+\le\frac1{3(e^{\Lambda/u}-1)}
+<\frac{u}{3\Lambda}
+<
+\frac{e^{13.3\cdot0.46057}}
+{3(\log_2 3)^{14.3}}n^{14.3}
+<0.211n^{14.3},
 ```
 
-Hence it is sufficient that
+Hence a sufficient explicit condition for a cap $B(n)\ge\alpha n$ is
 
 ```math
-\frac23n^{c_1+1}<2^{B(n)}.
+0.211n^{14.3}<2^{\alpha n}.
 ```
 
-The repository records that $c_1$ is effectively computable but does not
-record its numerical value, so this condition is not yet a numerical onset.
+Here the sharper constant uses $u<n/\log_2 3$, which follows from $D>0$.
+For the quarter cap, the function
+$n/4-\log_2(0.211)-14.3\log_2n$ is positive at $505$ and increasing
+thereafter. Thus F8 and its R18 uses have the explicit sufficient onset
+$n=505$ for this cap.
 
 ## 3. Exact Canonical Floor-Loss Coordinates
 
@@ -1040,14 +1050,14 @@ e=\left\lfloor\frac{pn}{u}\right\rfloor-1.
 If $e\ge1$, let
 
 ```math
-a_e\equiv-r_0D^{-1}\pmod{2^e}.
+\eta_e^{\mathrm{band}}\equiv-r_0D^{-1}\pmod{2^e}.
 ```
 
 Then exact admissibility and the R16 valuation require
 
 ```math
 \boxed{
-j\equiv a_e+2^{e-1}\pmod{2^e}.
+j\equiv \eta_e^{\mathrm{band}}+2^{e-1}\pmod{2^e}.
 }
 ```
 
@@ -1056,9 +1066,9 @@ than divisibility by $2^e$.
 
 **Proof.**  R16 and the factor $2$ in
 $\Delta=2(r_0+jD)$ give
-$v_2(r_0+jD)=e-1$. Since $D$ is odd, $j=a_e$ is the unique class modulo
+$v_2(r_0+jD)=e-1$. Since $D$ is odd, $j=\eta_e^{\mathrm{band}}$ is the unique class modulo
 $2^e$ for which $r_0+jD$ is divisible by $2^e$. The other lift of its class
-modulo $2^{e-1}$ is $a_e+2^{e-1}$, and it has valuation exactly $e-1$.
+modulo $2^{e-1}$ is $\eta_e^{\mathrm{band}}+2^{e-1}$, and it has valuation exactly $e-1$.
 
 In the IA AB strip, $p=1$ gives $e=0$, so the loss would be odd; R4 requires
 every admissible loss to be even. Therefore
@@ -1172,9 +1182,9 @@ equation and $D=2^n-3^u$ yields its quotient form. The concatenation law for
 $sa$ gives the rotated-numerator form of $K_B$. The strict range is necessary
 for a nonzero canonical bridge prefix. $\square$
 
-When R18 is used with F8, it inherits F8's proved scope: sufficiently large
-positive integer-cycle candidates at the canonical AB root for a fixed linear
-cap. F8 is proved asymptotically; only its explicit onset remains unextracted.
+When R18 is used with F8, it inherits F8's proved scope at the canonical AB
+root for a fixed linear cap. A sufficient onset is defined by
+$0.211n^{14.3}<2^{\alpha n}$; for $B(n)=\lceil n/4\rceil$, it is $n\ge505$.
 
 ### R19 — Contact-cut first-defect and support reduction
 
@@ -1442,9 +1452,8 @@ The real-valued margin for a cap fraction $\alpha$ is
 {(\log_2 3)^2+(n/u)\log_2 3+(n/u)^2}.
 ```
 
-Its right side is greater than $1/4$ throughout the IA AB strip. Turning this
-margin into a uniform explicit quarter-cap onset requires only the remaining
-ceiling calculation; no such explicit onset is claimed here.
+Its right side is greater than $1/4$ throughout the IA AB strip. WU-R5 now
+supplies the uniform explicit quarter-cap onset $n=505$.
 
 ### R23 — Direct backward-recurrence precision law
 

@@ -355,10 +355,10 @@ v_2\!\left(\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)\right)=e
 
 for every nonzero legal maximum-rooted bridge, without a sparse-family
 hypothesis. Writing $r_{u,z}=2r_0$ and
-$a_e\equiv-r_0D^{-1}\pmod{2^e}$, R17 gives
+$\eta_e^{\mathrm{band}}\equiv-r_0D^{-1}\pmod{2^e}$, R17 gives
 
 ```math
-j\equiv a_e+2^{e-1}\pmod{2^e}
+j\equiv \eta_e^{\mathrm{band}}+2^{e-1}\pmod{2^e}
 ```
 
 when $e\ge1$, excludes $p=1$ in the IA AB strip, and gives the equivalent
@@ -438,11 +438,12 @@ $3B+C<n$, in particular for a fixed cap fraction below $1/3$ and suitably
 short terminal deficit, the suffix entrance is pinned to its unique integer
 residue. No transport from the minimum-coordinate root is required.
 
-The remaining low-entry debt is quantitative and downstream: extract the
-numerical Baker constant/onset only after the obstruction fixes the useful cap
-fraction, and prove that the pinned suffix obstructs the residual contact
-family. For late first loss $e\ge B$, F8 and R17 pin or exclude the starting
-integer. For an early return to $L=0$, the pinned suffix entrance must also
+The low-entry onset is now explicit: the Rhin two-logarithm import and
+$u<n/\log_2 3$ give $m_A<0.211n^{14.3}$. Canonical lift-zero holds from
+$n=91$, and the quarter-cap interface holds from $n=505$.
+The remaining debt is downstream: prove that the pinned suffix obstructs the
+residual contact family. For late first loss $e\ge B$, F8 and R17 pin or
+exclude the starting integer. For an early return to $L=0$, the pinned suffix entrance must also
 satisfy the exact prefix and suffix affine equations. The resulting target is
 a prefix–bulk–suffix wall rather than an isolated low-entry module.
 Selector cells should be used only after that family interface is established.
