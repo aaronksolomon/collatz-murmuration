@@ -136,11 +136,12 @@ rooted values is precise:
 - Every other rotation **strictly increases**.
 
 So the transfer improves $\rho_{\min}([\boldsymbol\gamma])$ as long as $F_q$ was not the global minimum.
-In slack notation ($A_i = F_i - 3^{u-1}$): the transfer increases $R$ if and
+In slack notation ($\widetilde F_i = F_i - 3^{u-1}$): the transfer increases
+$\rho_{\min}$ if and
 only if
 
 ```math
-A_q > 2 \cdot \min_i A_i.
+\widetilde F_q > 2 \cdot \min_i \widetilde F_i.
 ```
 
 The conjecture reduces to: **for any nonbalanced $\boldsymbol\gamma$, you can always find a
@@ -160,9 +161,9 @@ When $u$ and $z$ share no common factor, the proof goes through cleanly.
 At the walk-minimum root $q$ and walk-maximum root $r$, the corridor sums
 satisfy $P_q(t) \geq P_r(t) + 1$ at every position $t$.  Since the
 $\rho$ formula is exponential in these corridor sums, the $q$-rooted value
-exceeds twice the $r$-rooted value: $A_q > 2A_r$.
+exceeds twice the $r$-rooted value: $\widetilde F_q > 2\widetilde F_r$.
 
-Since $A_r \geq \min_i A_i$, the slack condition $A_q > 2\min_i A_i$ follows.
+Since $\widetilde F_r \geq \min_i \widetilde F_i$, the slack condition $\widetilde F_q > 2\min_i \widetilde F_i$ follows.
 
 ```
 Primitive rows: completely proved. ✓
@@ -179,7 +180,7 @@ become equal even for nonbalanced necklaces.
 These are called **zero returns** — positions where the gap difference
 $\Delta_t = P_q(t) - P_r(t) = 0$.
 
-At a zero-return position, the corresponding term in the sum for $A_q - 2A_r$
+At a zero-return position, the corresponding term in the sum for $\widetilde F_q - 2\widetilde F_r$
 is $W_t (2^0 - 2) = -2W_t < 0$.  This is the only source of negative
 contributions; all other terms are $\geq 0$.
 

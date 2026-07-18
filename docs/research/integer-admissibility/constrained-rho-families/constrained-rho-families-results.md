@@ -3786,7 +3786,7 @@ Then
 and the imported extremal-pair identity becomes
 
 ```math
-A_q-2A_r
+\widetilde F_q-2\widetilde F_r
 =
 \sum_{t=1}^{u-1}
 \omega_t\left(2^{\chi_t+U_t}-2^{1-L_t}\right).

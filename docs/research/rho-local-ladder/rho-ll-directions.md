@@ -71,7 +71,7 @@ The present theorem-facing chain is:
 1. The rooted translation numerators $F_i(\boldsymbol\gamma)=\rho_i(w)$ obey an exact cyclic
    affine recurrence.
 2. An oriented unit transfer improves $\rho_{\min}([\boldsymbol\gamma])$ exactly when
-   $A_q>2\min_iA_i$.
+   $\widetilde F_q>2\min_i\widetilde F_i$.
 3. Plateau optimization reduces the hard mixed case to simultaneous extremal
    pairs and supplies a family of shifted-return barycentric inequalities.
 4. Zero-free and coprime cases close; repeated necklaces descend to primitive
@@ -90,7 +90,7 @@ The present theorem-facing chain is:
 8. Terminal-full slack has the exact height-repayment form
 
    ```math
-   \frac{A_q-2A_r}{B}
+   \frac{\widetilde F_q-2\widetilde F_r}{B}
    =
    \sum_{\Delta_t=2}\theta^t2^{h_t-1}
    -
@@ -148,7 +148,7 @@ barycentric slack
 The primary theorem search is therefore a nonnegative certificate such as
 
 ```math
-A_q-2A_r
+\widetilde F_q-2\widetilde F_r
 =
 \sum_{s\in Z\setminus\{0\}}c_s\sigma_s+\mathcal P,
 \qquad
@@ -261,7 +261,7 @@ inequalities for
 \qquad
 \log \rho_{\min}([\boldsymbol\gamma]),
 \qquad
-\min_iA_i(\boldsymbol\gamma),
+\min_i\widetilde F_i(\boldsymbol\gamma),
 ```
 
 under unrestricted and cyclic-adjacent unit exchanges.  All numerical forms

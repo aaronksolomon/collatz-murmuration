@@ -5,6 +5,10 @@ $\boldsymbol\gamma=(\gamma_i)_i$, and its minimum rooted numerator is
 $\rho_{\min}([\boldsymbol\gamma])$. Earlier RLL work notes and archived result
 citations use $g=(g_i)_i$ and $R(g)$ for the same objects. The symbols $g_j$
 and $R_j$ are reserved for the closure gap and cylinder residue.
+The local-ladder shifted numerator is now
+$\widetilde F_i=F_i-3^{u-1}$; earlier RLL sources use $A_i$ for this quantity,
+but $A_i$ is reserved in current IA notation for the mechanical rooted
+numerator.
 
 This is the current theorem-facing condensation of the $\rho$ local-ladder
 work.  It supersedes `rho-local-ladder-results.md` as the preferred result
@@ -67,7 +71,7 @@ Set
 ```math
 B=3^{u-1},
 \qquad
-A_i=F_i-B.
+\widetilde F_i=F_i-B.
 ```
 
 The primitive local-ladder target is: for every primitive nonbalanced cyclic
@@ -81,14 +85,14 @@ increases
 The oriented-transfer reduction leaves the key inequality
 
 ```math
-A_q>2\min_i A_i.
+\widetilde F_q>2\min_i \widetilde F_i.
 ```
 
 In the hard mixed zero-return case this becomes, for a plateau-optimized
 extremal pair $(q,r)$,
 
 ```math
-A_q-2A_r>0.
+\widetilde F_q-2\widetilde F_r>0.
 ```
 
 ## Core Setup
@@ -109,8 +113,8 @@ S_q=\min S,
 S_r=\max S,
 ```
 
-with $q$ chosen to maximize $A_q$ on the lower plateau and $r$ chosen to
-minimize $A_r$ on the upper plateau.
+with $q$ chosen to maximize $\widetilde F_q$ on the lower plateau and $r$ chosen to
+minimize $\widetilde F_r$ on the upper plateau.
 
 Let
 
@@ -151,14 +155,14 @@ sample points.
 For the plateau-optimized mixed zero-return pair, the hard target is exactly
 
 ```math
-A_q-2A_r>0.
+\widetilde F_q-2\widetilde F_r>0.
 ```
 
 Equivalently, in normalized adjacent-root coordinates $X_i$ with
-$A_i=DX_i-B$,
+$\widetilde F_i=DX_i-B$,
 
 ```math
-A_q-2A_r=D(X_q-2X_r)+B.
+\widetilde F_q-2\widetilde F_r=D(X_q-2X_r)+B.
 ```
 
 Thus it is enough to prove
@@ -479,7 +483,7 @@ where
 The exact local-ladder inequality is
 
 ```math
-A_q-2A_r
+\widetilde F_q-2\widetilde F_r
 =
 D\frac{\mathscr S_j}{1-a^N}+B
 >0.
@@ -707,7 +711,7 @@ X_q-2X_r>0,
 and hence
 
 ```math
-A_q-2A_r>0.
+\widetilde F_q-2\widetilde F_r>0.
 ```
 
 This closes terminal-full $N=2$, even when support dominance fails.
@@ -742,7 +746,7 @@ X_q-2X_r
 Therefore
 
 ```math
-A_q-2A_r>0.
+\widetilde F_q-2\widetilde F_r>0.
 ```
 
 The repaired monodromy probe in column-floor baseline coordinates verifies
@@ -822,7 +826,7 @@ The current compact proof chain is:
 
 ```text
 1. Reduce imprimitive necklaces by primitive-root descent.
-2. Reduce local ladder to A_q - 2A_r > 0 for a plateau-optimized mixed pair.
+2. Reduce local ladder to \widetilde F_q - 2\widetilde F_r > 0 for a plateau-optimized mixed pair.
 3. Use barycentric transport and terminal-full structure to reach the
    finite exceptional terminal-full branch.
 4. If the simultaneous-return set has a nontrivial stabilizer, descend to an

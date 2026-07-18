@@ -5,6 +5,10 @@ $\boldsymbol\gamma=(\gamma_i)_i$, and its minimum rooted numerator is
 $\rho_{\min}([\boldsymbol\gamma])$. Earlier RLL work notes and archived result
 citations use $g=(g_i)_i$ and $R(g)$ for the same objects. The symbols $g_j$
 and $R_j$ are reserved for the closure gap and cylinder residue.
+The local-ladder shifted numerator is now
+$\widetilde F_i=F_i-3^{u-1}$; earlier RLL sources use $A_i$ for this quantity,
+but $A_i$ is reserved in current IA notation for the mechanical rooted
+numerator.
 
 Date: 2026-07-14  
 Active work ledger: [`rho-ll-work.md`](./rho-ll-work.md)
@@ -96,7 +100,7 @@ with cyclic indices, and set
 \qquad
 B=3^{u-1},
 \qquad
-A_i=F_i-B.
+\widetilde F_i=F_i-B.
 ```
 
 The centered gap walk is
@@ -255,7 +259,7 @@ while every other rooted value strictly increases.  Therefore
 ```math
 \rho_{\min}([\boldsymbol\gamma'])>\rho_{\min}([\boldsymbol\gamma])
 \quad\Longleftrightarrow\quad
-A_q>2\min_iA_i.
+\widetilde F_q>2\min_i\widetilde F_i.
 ```
 
 If $q\in\arg\min S$ in a nontrivial row, then $\gamma_q>0$.
@@ -273,9 +277,9 @@ $S_{q+1}-S_q=\gamma_q-z/u\ge0$ and integrality imply $\gamma_q\ge1$.
 Choose the plateau-optimized extremal pair
 
 ```math
-q\in\arg\max_{S_i=\min S}A_i,
+q\in\arg\max_{S_i=\min S}\widetilde F_i,
 \qquad
-r\in\arg\min_{S_i=\max S}A_i.
+r\in\arg\min_{S_i=\max S}\widetilde F_i.
 ```
 
 Define
@@ -290,7 +294,7 @@ Then $\Delta_t\ge0$ and
 
 ```math
 \boxed{
-A_q-2A_r
+\widetilde F_q-2\widetilde F_r
 =
 \sum_{t=1}^{u-1}W_t(2^{\Delta_t}-2).
 }
@@ -301,8 +305,8 @@ $\Delta_t\ge2$ creates surplus.
 
 **Proof.**  Extremality of $q$ and $r$ gives
 $P_q(t)\ge\lceil tz/u\rceil$ and
-$P_r(t)\le\lfloor tz/u\rfloor$, hence $\Delta_t\ge0$.  Expand $A_q$ and
-$A_r$, substitute $P_q(t)=P_r(t)+\Delta_t$, and factor out $W_t$.
+$P_r(t)\le\lfloor tz/u\rfloor$, hence $\Delta_t\ge0$.  Expand $\widetilde F_q$ and
+$\widetilde F_r$, substitute $P_q(t)=P_r(t)+\Delta_t$, and factor out $W_t$.
 
 **Status:** Proved.  Historical RLL-6.
 
@@ -318,7 +322,7 @@ If
 then every nonbalanced word satisfies
 
 ```math
-A_q-2A_r>0.
+\widetilde F_q-2\widetilde F_r>0.
 ```
 
 In particular, this holds whenever $\gcd(u,z)=1$.
@@ -383,7 +387,7 @@ C_j
 Then
 
 ```math
-A_q-2A_r=\sum_{j=0}^{\ell-1}C_j.
+\widetilde F_q-2\widetilde F_r=\sum_{j=0}^{\ell-1}C_j.
 ```
 
 Equivalently, if
@@ -414,9 +418,9 @@ If $a$ is a zero return, then $(q+a,r+a)$ is again a simultaneous extremal
 pair and plateau optimization gives
 
 ```math
-A_{q+a}\le A_q,
+\widetilde F_{q+a}\le \widetilde F_q,
 \qquad
-A_{r+a}\ge A_r.
+\widetilde F_{r+a}\ge \widetilde F_r.
 ```
 
 Set
@@ -484,7 +488,7 @@ k_t=S_r-S_{r+t}.
 Then $\Delta_t=h_t+k_t$ and
 
 ```math
-\frac{A_q-2A_r}{B}
+\frac{\widetilde F_q-2\widetilde F_r}{B}
 =
 \sum_{t=1}^{u-1}
 \Lambda_{n,u}^{t/u}
@@ -499,7 +503,7 @@ Writing $\theta=\Lambda_{n,u}^{1/u}$, the support inequality
 2\sum_{\Delta_t=0,\ 0<t<u}\theta^t
 ```
 
-is sufficient for $A_q-2A_r>0$.
+is sufficient for $\widetilde F_q-2\widetilde F_r>0$.
 
 **Proof.**  Substitute
 $P_q(t)=tz/u+h_t$ and $P_r(t)=tz/u-k_t$ in R4.  On every active site,
@@ -1005,7 +1009,7 @@ M=\max_{z_i=1}Y_i,
 then $M\ge11/14$, and for the plateau-optimized antipodal pair
 
 ```math
-A_q-2A_r
+\widetilde F_q-2\widetilde F_r
 \ge
 \frac D7+B
 >0.
@@ -1023,7 +1027,7 @@ M\ge\frac34\left(\frac32-M\right)+\frac14=\frac{11}{14}.
 Finally,
 
 ```math
-A_q-2A_r=D(4M-3)+B.
+\widetilde F_q-2\widetilde F_r=D(4M-3)+B.
 ```
 
 **Status:** Closed subcase.  This proof retains height information and works
@@ -1063,7 +1067,7 @@ X_q-2X_r=\frac{353725}{770431}>0,
 and therefore
 
 ```math
-A_q-2A_r
+\widetilde F_q-2\widetilde F_r
 =
 D\frac{353725}{770431}+B
 >0.
@@ -1072,7 +1076,7 @@ D\frac{353725}{770431}+B
 In the integer normalization of this word,
 
 ```math
-A_q-2A_r=492916072.
+\widetilde F_q-2\widetilde F_r=492916072.
 ```
 
 **Proof.**  The column-floor affine system below has two exact half-orbit
@@ -1534,7 +1538,7 @@ Then the barrier-coordinate identity in R9 reduces exactly to
 
 ```math
 \boxed{
-\frac{A_q-2A_r}{B}
+\frac{\widetilde F_q-2\widetilde F_r}{B}
 =
 \sum_{\substack{1\le t<u\\\Delta_t=2}}
 \theta^t2^{h_t-1}
@@ -1749,7 +1753,7 @@ witness has $u=z=16$ and
 For its optimized pair, support dominance fails but
 
 ```math
-A_q-2A_r=1335329932>0.
+\widetilde F_q-2\widetilde F_r=1335329932>0.
 ```
 
 **Status:** Falsified as a universal theorem; retained as a sufficient test.
@@ -1784,7 +1788,7 @@ inequality while satisfying the distributed Green inequality.
 
 ### O1 — General Mixed Zero-Return Repayment
 
-Prove $A_q-2A_r>0$ for every primitive plateau-optimized mixed zero-return
+Prove $\widetilde F_q-2\widetilde F_r>0$ for every primitive plateau-optimized mixed zero-return
 case, or find an exact counterexample.  This is the main RLL conjecture after
 R1–R6.
 

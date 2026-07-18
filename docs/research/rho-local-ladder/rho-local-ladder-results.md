@@ -5,6 +5,10 @@ $\boldsymbol\gamma=(\gamma_i)_i$, and its minimum rooted numerator is
 $\rho_{\min}([\boldsymbol\gamma])$. Earlier RLL work notes and archived result
 citations use $g=(g_i)_i$ and $R(g)$ for the same objects. The symbols $g_j$
 and $R_j$ are reserved for the closure gap and cylinder residue.
+The local-ladder shifted numerator is now
+$\widetilde F_i=F_i-3^{u-1}$; earlier RLL sources use $A_i$ for this quantity,
+but $A_i$ is reserved in current IA notation for the mechanical rooted
+numerator.
 
 This file condenses the useful proof-chain results from:
 
@@ -157,9 +161,9 @@ that strictly increases $\rho_{\min}([\boldsymbol\gamma])$.  By the oriented-tra
 it is enough to prove the slack inequality
 
 ```math
-A_q>2\min_i A_i,
+\widetilde F_q>2\min_i \widetilde F_i,
 \qquad
-A_i=F_i-3^{u-1},
+\widetilde F_i=F_i-3^{u-1},
 ```
 
 for a suitable root $q$ with $\gamma_q>0$.  The hard remaining case is the
@@ -212,7 +216,7 @@ Set
 ```math
 B=3^{u-1},
 \qquad
-A_i=F_i-B,
+\widetilde F_i=F_i-B,
 \qquad
 D=D(n,u)=2^n-3^u=2^{u+z}-3^u.
 ```
@@ -228,9 +232,9 @@ S_{k+1}=S_k+\gamma_k-\frac zu.
 In the hard comparison, choose a plateau-optimized extremal pair
 
 ```math
-q\in\arg\max_{S_i=\min S} A_i,
+q\in\arg\max_{S_i=\min S} \widetilde F_i,
 \qquad
-r\in\arg\min_{S_i=\max S} A_i.
+r\in\arg\min_{S_i=\max S} \widetilde F_i.
 ```
 
 Define
@@ -340,7 +344,7 @@ and every other rooted value strictly increases.  Hence the transfer
 strictly increases $\rho_{\min}([\boldsymbol\gamma])=\min_iF_i(\boldsymbol\gamma)$ iff
 
 ```math
-A_q(\boldsymbol\gamma)>2\min_i A_i(\boldsymbol\gamma).
+\widetilde F_q(\boldsymbol\gamma)>2\min_i \widetilde F_i(\boldsymbol\gamma).
 ```
 
 **Derivation.**  At root $q$, the transfer moves the first one-bit one place
@@ -364,7 +368,7 @@ The local-ladder theorem follows from:
 \quad\Longrightarrow\quad
 \exists q\text{ with }\gamma_q>0
 \text{ and }
-A_q>2\min_iA_i.
+\widetilde F_q>2\min_i\widetilde F_i.
 ```
 
 For any $q\in\arg\min S$, $\gamma_q>0$ in a nontrivial row.
@@ -382,7 +386,7 @@ when $z>0$.
 For an extremal pair $q\in\arg\min S$, $r\in\arg\max S$,
 
 ```math
-A_q-2A_r
+\widetilde F_q-2\widetilde F_r
 =
 \sum_{t=1}^{u-1}
 W_t(2^{\Delta_t}-2).
@@ -391,10 +395,10 @@ W_t(2^{\Delta_t}-2).
 Terms with $\Delta_t=0$ are negative; terms with $\Delta_t=1$ vanish; terms
 with $\Delta_t\ge2$ are positive.
 
-**Derivation.**  Expand $A_q$ and $A_r$ in rooted-prefix form.  Since
+**Derivation.**  Expand $\widetilde F_q$ and $\widetilde F_r$ in rooted-prefix form.  Since
 $P_q(t)=P_r(t)+\Delta_t$, factor out $W_t$ in each term.
 
-**Use in proof chain.**  If $A_q-2A_r>0$ for the plateau-optimized extremal
+**Use in proof chain.**  If $\widetilde F_q-2\widetilde F_r>0$ for the plateau-optimized extremal
 pair, then RLL-4 and RLL-5 give local-ladder ascent.
 
 **Status:** Proved.
@@ -414,7 +418,7 @@ If
 and $\boldsymbol\gamma$ is nonbalanced, then
 
 ```math
-A_q-2A_r>0.
+\widetilde F_q-2\widetilde F_r>0.
 ```
 
 **Derivation.**  In RLL-6 every term is nonnegative.  If all terms vanish,
@@ -514,7 +518,7 @@ W_t(2^{\Delta_t}-2)
 Then
 
 ```math
-A_q-2A_r=\sum_{j=0}^{\ell-1}C_j.
+\widetilde F_q-2\widetilde F_r=\sum_{j=0}^{\ell-1}C_j.
 ```
 
 With
@@ -567,9 +571,9 @@ S_{r_j}=S_r=\max S.
 Plateau optimization gives
 
 ```math
-A_{q_j}\le A_q,
+\widetilde F_{q_j}\le \widetilde F_q,
 \qquad
-A_{r_j}\ge A_r.
+\widetilde F_{r_j}\ge \widetilde F_r.
 ```
 
 **Derivation.**  A zero return means $P_q(a_j)=P_r(a_j)$, equivalently the
@@ -608,9 +612,9 @@ H_i(a)=T_i(a),
 U_i(a)=\sum_{t=a+1}^{u-1}T_i(t),
 ```
 
-and $A_i=L_i(a)+H_i(a)+U_i(a)$.
+and $\widetilde F_i=L_i(a)+H_i(a)+U_i(a)$.
 
-**Derivation.**  Rotate the rooted $A_i$ sum by $a$.  Terms after $a$ become
+**Derivation.**  Rotate the rooted $\widetilde F_i$ sum by $a$.  Terms after $a$ become
 the low tail; terms before $a$ wrap once and acquire the multiplier
 $\Lambda_{n,u}$; the zero-return condition supplies the matching endpoint exponent.
 
@@ -654,7 +658,7 @@ Equivalently,
 ```
 
 **Derivation.**  Apply RLL-12 to $q$ and $r$.  From
-$A_q\ge A_{q+a}$ and $A_{r+a}\ge A_r$, subtract the two shifted inequalities.
+$\widetilde F_q\ge \widetilde F_{q+a}$ and $\widetilde F_{r+a}\ge \widetilde F_r$, subtract the two shifted inequalities.
 At a zero return $T_q(a)=T_r(a)$, so boundary terms cancel and yield
 
 ```math
@@ -687,7 +691,7 @@ k_t=S_r-S_{r+t},
 Then
 
 ```math
-\frac{A_q-2A_r}{B}
+\frac{\widetilde F_q-2\widetilde F_r}{B}
 =
 \sum_{t=1}^{u-1}
 \Lambda_{n,u}^{t/u}
@@ -715,7 +719,7 @@ height terms.
 
 ## RLL-15: Active Repayment Reduction
 
-The target $A_q-2A_r>0$ is equivalent to positive repayment of zero-return
+The target $\widetilde F_q-2\widetilde F_r>0$ is equivalent to positive repayment of zero-return
 debt by active surplus.  A sufficient support-level condition is:
 
 ```math
@@ -740,7 +744,7 @@ so the geometric dominance inequality implies
 Z_+>\frac32D_0,
 ```
 
-which implies $A_q-2A_r>0$.
+which implies $\widetilde F_q-2\widetilde F_r>0$.
 
 **Derivation.**  The active-site bound uses the minimum active height
 $\Delta_t=2$.  Rewrite the exact target as surplus $Z_t$ minus zero-return
@@ -787,7 +791,7 @@ $\theta=2^{1+z/u}/3$; it should not be weakened to conditions at $x=1$ such
 as $G(1)>0$ or $G'(1)>0$.
 
 **Correction.**  The universal statement is false.  RLL-33 gives a primitive
-terminal-full $N=2$ witness with $G(4/3)<0$ but $A_q-2A_r>0$.  Thus
+terminal-full $N=2$ witness with $G(4/3)<0$ but $\widetilde F_q-2\widetilde F_r>0$.  Thus
 geometric dominance remains a useful sufficient criterion through RLL-15, but
 it cannot be the full primitive mixed theorem.
 
@@ -2157,7 +2161,7 @@ G(4/3)<0,
 while direct computation gives
 
 ```math
-A_q-2A_r=1335329932>0.
+\widetilde F_q-2\widetilde F_r=1335329932>0.
 ```
 
 Thus support-only repayment loses essential active-height information.
@@ -2250,11 +2254,11 @@ hence
 \boxed{M\ge\frac{11}{14}.}
 ```
 
-Finally, because $A_i=DX_i-B$,
+Finally, because $\widetilde F_i=DX_i-B$,
 
 ```math
 \begin{aligned}
-A_q-2A_r
+\widetilde F_q-2\widetilde F_r
 &=D(X_q-2X_r)+B\\
 &=D\left(2M-2\left(\frac32-M\right)\right)+B\\
 &=D(4M-3)+B.
@@ -2264,7 +2268,7 @@ A_q-2A_r
 Therefore
 
 ```math
-\boxed{A_q-2A_r\ge\frac D7+B>0.}
+\boxed{\widetilde F_q-2\widetilde F_r\ge\frac D7+B>0.}
 ```
 
 **Consequence.**  The terminal-full $N=2$ branch is closed by exact weighted
@@ -2374,7 +2378,7 @@ The exact local-ladder slack becomes
 
 ```math
 \boxed{
-A_q-2A_r
+\widetilde F_q-2\widetilde F_r
 =
 D\left(
 2^{h_q}Y_q
@@ -2472,7 +2476,7 @@ L=\frac{C}{2^{b+1}-3}.
 The slack reduces to a one-variable bound:
 
 ```math
-A_q-2A_r
+\widetilde F_q-2\widetilde F_r
 =
 D\left[
 \left(2^{h_q}+2^{h_r+1}\right)Y_q
@@ -2682,11 +2686,11 @@ X_q-2X_r
 }
 ```
 
-Using $A_i=DX_i-B$,
+Using $\widetilde F_i=DX_i-B$,
 
 ```math
 \boxed{
-A_q-2A_r
+\widetilde F_q-2\widetilde F_r
 =
 D\frac{353725}{770431}+B
 >0.
@@ -2704,7 +2708,7 @@ B=177147,
 so
 
 ```math
-A_q-2A_r=492916072.
+\widetilde F_q-2\widetilde F_r=492916072.
 ```
 
 Equivalently, the center-class separation is
@@ -2826,7 +2830,7 @@ In the decoupled case this becomes
 Thus
 
 ```math
-A_q-2A_r=D\Phi_j+B.
+\widetilde F_q-2\widetilde F_r=D\Phi_j+B.
 ```
 
 **Consequence.**  Every even terminal-full affine monodromy has an exact
@@ -2901,13 +2905,13 @@ When $0<\Lambda<1$,
 ```math
 \mathscr S_j>0
 \Longrightarrow
-A_q-2A_r>B>0.
+\widetilde F_q-2\widetilde F_r>B>0.
 ```
 
 In full,
 
 ```math
-A_q-2A_r>0
+\widetilde F_q-2\widetilde F_r>0
 \Longleftrightarrow
 D\mathscr S_j+B(1-\Lambda)>0.
 ```
@@ -3035,7 +3039,7 @@ RLL-4/RLL-5:
   local ladder follows from slack existence
 
 RLL-6:
-  slack reduces to A_q - 2A_r > 0
+  slack reduces to \widetilde F_q - 2\widetilde F_r > 0
 
 RLL-7/RLL-8:
   zero-free and coprime-row cases close
@@ -3080,7 +3084,7 @@ RLL-35:
 
 RLL-36:
   the known N=4 exceptional family closes directly by two-center monodromy;
-  X_q - 2X_r = 353725/770431 and A_q - 2A_r > 0
+  X_q - 2X_r = 353725/770431 and \widetilde F_q - 2\widetilde F_r > 0
 
 RLL-37:
   every even affine tau-orbit reduces exactly to an N/2-dimensional
@@ -3091,7 +3095,7 @@ RLL-37:
 RLL-38:
   the optimized transition has a scalar monodromy slack invariant
   S_j = Gamma_j Ccal_j - 2 w_{j+1} C_j (1-Lambda); positivity of this
-  invariant gives A_q - 2A_r > 0 up to the exact B/D correction
+  invariant gives \widetilde F_q - 2\widetilde F_r > 0 up to the exact B/D correction
 ```
 
 The support-dominance route RLL-16 must now be treated as sufficient rather
@@ -3101,7 +3105,7 @@ than universal:
 G(\theta)>0
 ```
 
-can fail in primitive terminal-full $N=2$ while $A_q-2A_r>0$ remains true by
+can fail in primitive terminal-full $N=2$ while $\widetilde F_q-2\widetilde F_r>0$ remains true by
 RLL-33.  The terminal-full all-active branch now has its residue-coverage /
 return-rank debt closed, and its $N=2$ subbranch is closed by exact
 weighted-phase dynamics.  Its remaining role cannot be pure stabilizer

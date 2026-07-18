@@ -69,6 +69,7 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $C_i^{(p)}$ | Singleton response contrast | Canonical AB-rooted IA | $E_i^{(p)}-(A_i-M_{u,z})$ in R34; its maximum is the singleton's total numerator loss. |
 | $Z_i$ | Gauge-conjugated Green response | Canonical AB-rooted IA | In R35, $Z_i=A_i/D-2^{-L_i}F_i(\boldsymbol\gamma)/D$; it solves the fixed mechanical Green equation. |
 | $Z_i^{(p)}$ | Singleton Green column | Canonical AB-rooted IA | Formal half-strength response $\frac12\mathcal G_a^{-1}e_p$ in R36. |
+| $\widetilde F_i$ | Local-ladder shifted numerator | $\rho$ local ladder | $F_i-3^{u-1}$; the oriented-transfer criterion is $\widetilde F_q>2\min_i\widetilde F_i$. Distinct from the mechanical rooted numerator $A_i$. |
 | $\gamma$ | Knight Bézout monomial unit | Coprime singleton IA | In R38, $\gamma=2^q3^{-k}\pmod D$ for $qu-kn=1$, so $\gamma^u=2$ and $\gamma^n=3$ modulo $D$. |
 | $\Delta_{\mathrm{AB}}^{\mathrm{root}}$ | Canonical rooted AB loss | Canonical AB-rooted IA | $M_{u,z}-F_r$ at a selected maximum-walk AB-floor root.  Do not use $\mathcal D_{\mathrm{AB}}$, which already denotes a defect set in selector-phase work. |
 | $\beta_{\mathrm{basin}}$ | AB basin excess | Canonical AB-rooted IA | $1-2^{71}/m_A$ in R32; nonnegative on a hypothetical cycle row and used for its weighted-support budget. |
@@ -129,6 +130,7 @@ when the surrounding text defines them clearly.
 | $h_t=x_t-(1+\epsilon)m_A$ for parent-anchor comparison height | $h_A^{\mathrm{cmp}}(t)$ | ABC Layer 1/2 results before the 2026-07-17 repair | Places the quantity in the canonical AB height family and distinguishes it from other local height sequences. Archived documents and earlier work-ledger entries retain the historical form. |
 | $h_t=H_{i_h+t}$ for the reindexed run source | $\widehat H_t=H_{i_h+t}$ | ABC Layer 2 contraction-gap algebra before the 2026-07-17 repair | Keeps lowercase $h$ for centered heights and uppercase $H$ for additive run sources. Archived documents and earlier work-ledger entries retain the historical form. |
 | $\mathcal D_{\mathrm{AB}}$ for rooted loss | $\Delta_{\mathrm{AB}}^{\mathrm{root}}$ | 2026-07-14 synthesis and early ledger entries | $\mathcal D_{\mathrm{AB}}(f,C_{\mathrm{AB}})$ already names a defect set in selector-phase work. |
+| $A_i=F_i-3^{u-1}$ for local-ladder slack | $\widetilde F_i=F_i-3^{u-1}$ | Current and historical RLL documents | Keeps $A_i$ for the mechanical rooted numerator used by R34--R36. Earlier work ledgers, archives, and snapshots retain $A_i$. |
 | $X_{\mathrm{ver}}$ used for both the available and required basin bounds | $X_{\mathrm{known}}$ and $X_{\mathrm{IA}}$ | Early 2026-07-14 strategy notes | Separate the imported verification ceiling from the cutoff sufficient for IA closure. |
 | `affine accumulator` | translation numerator | Older rho/cycle explainers | Keep `rooted cycle numerator` only in cycle-equation context. |
 | `cycle numerator` as primary name | translation numerator | Older rho/cycle explainers | Accept `rooted cycle numerator` as contextual. |

@@ -610,7 +610,7 @@ def write_markdown(
             "## Interpretation",
             "",
             "This probe checks the barrier-coordinate identity numerically against "
-            "the exact integer value `A_q-2A_r`.  Negative normalized block "
+            "the exact integer value `F_tilde_q-2F_tilde_r`.  Negative normalized block "
             "values mean local excursion positivity is false; transport failures "
             "or sigma failures mean the proposed plateau-shift transport inequality "
             "needs revision or tighter hypotheses.  The sigma columns use the "

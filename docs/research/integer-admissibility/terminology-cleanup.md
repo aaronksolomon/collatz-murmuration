@@ -52,6 +52,7 @@ domain. A genuine Layer 0 survivor row is not a default computational target.
 | $g_s^0=x_s^0-m_A^0$ for Layer 2 baseline clearance | $h_A^0(s)$ | This is a centered baseline height, parallel to $h_A(t)$, rather than a gap-word or closure-gap variable | Canonical repair adopted 2026-07-17; propagate through current Layer 2 results and proofs while preserving ledgers and archives |
 | $h_t=x_t-(1+\epsilon)m_A$ for the parent-anchor comparison height | $h_A^{\mathrm{cmp}}(t)$ | Places the shifted threshold in the canonical AB height family and separates it from unrelated local $h_t$ sequences | Canonical repair adopted 2026-07-17 in current Layer 1/2 results and proofs; preserve ledgers and archives |
 | $h_t=H_{i_h+t}$ for the reindexed Layer 2 run source | $\widehat H_t=H_{i_h+t}$ | The quantity is an additive source, not a profile height; uppercase $H$ already names the source family | Canonical repair adopted 2026-07-17 in current results; preserve ledgers and archives |
+| $A_i=F_i-3^{u-1}$ for local-ladder slack | $\widetilde F_i=F_i-3^{u-1}$ | $A_i$ is the canonical mechanical rooted numerator in R34--R36, while $\mathcal A_p$ is the parent-anchor interval | Canonical repair adopted 2026-07-17; propagate through current RLL results, directions, index, prompts, and summaries while preserving work ledgers, archives, and snapshots |
 
 ## Term Audit
 

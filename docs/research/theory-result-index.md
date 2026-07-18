@@ -1558,7 +1558,7 @@ F_i(\boldsymbol\gamma)
 \qquad
 B_0=3^{u-1},
 \qquad
-\mathcal A_i=F_i-B_0,
+\widetilde F_i=F_i-B_0,
 ```
 
 and the centered walk
@@ -1619,15 +1619,15 @@ S_{k+1}=S_k+\gamma_k-\frac zu.
   ```math
   \rho_{\min}([\boldsymbol\gamma'])>\rho_{\min}([\boldsymbol\gamma])
   \iff
-  \mathcal A_q>2\min_i\mathcal A_i.
+  \widetilde F_q>2\min_i\widetilde F_i.
   ```
 
 - **Extremal-pair slack identity (R4).** — *Proved.* Choose
 
   ```math
-  q\in\operatorname*{argmax}_{S_i=\min_jS_j}\mathcal A_i,
+  q\in\operatorname*{argmax}_{S_i=\min_jS_j}\widetilde F_i,
   \qquad
-  r\in\operatorname*{argmin}_{S_i=\max_jS_j}\mathcal A_i.
+  r\in\operatorname*{argmin}_{S_i=\max_jS_j}\widetilde F_i.
   ```
 
   Put
@@ -1641,7 +1641,7 @@ S_{k+1}=S_k+\gamma_k-\frac zu.
   Then $\Delta_t\ge0$ and
 
   ```math
-  \mathcal A_q-2\mathcal A_r
+  \widetilde F_q-2\widetilde F_r
   =\sum_{t=1}^{u-1}W_t(2^{\Delta_t}-2).
   ```
 
@@ -1650,7 +1650,7 @@ S_{k+1}=S_k+\gamma_k-\frac zu.
   nonbalanced, then
 
   ```math
-  \mathcal A_q-2\mathcal A_r>0.
+  \widetilde F_q-2\widetilde F_r>0.
   ```
 
   The hypothesis $\Delta_t\ge1$ holds for every extremal pair in every row
