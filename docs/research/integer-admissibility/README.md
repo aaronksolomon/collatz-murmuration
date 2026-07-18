@@ -64,6 +64,15 @@ The IA entrance/algebra module for legal maximum-rooted bridges, exact
 AB-relative loss, arithmetic residue bands, structural amplification, and
 neutral width-and-band computation.
 
+### IA wall unification workspace
+
+**[`wall-unification/`](./wall-unification/)**
+
+Active audit and theorem-development workspace for integral lifts, gap carries,
+the carry--Knight syzygy, minimum-root locking, and the terminal-overflow wall.
+Canonical exact results, direction-shaping empirical results, and proposed
+theory-agent continuations are separated within the workspace.
+
 ### Word-floor exclusion module
 
 **[`word-floor-exclusion/`](./word-floor-exclusion/)**
@@ -116,6 +125,7 @@ after the 2026-07-09 scope correction.
 | File | Contents |
 |---|---|
 | [`integer-admissibility-emp-results.md`](./integer-admissibility-emp-results.md) | Reviewed broad IA empirical results; workspace-local results remain in their module folders |
+| [`integer-supply-attrition-survey.md`](./integer-supply-attrition-survey.md) | Cross-program survey of survivor scarcity, empty filters, nearest misses, and historical selector-v4 probe evidence |
 | [`integer-admissibility-explainer-evidence-audit.md`](./integer-admissibility-explainer-evidence-audit.md) | Section-by-section support map for the public explainer and remaining promotion debts |
 
 ### Archive
