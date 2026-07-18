@@ -250,7 +250,7 @@ L_0=L_u=0.
   necklace is a proper power and contradicts minimal-cycle primitivity. Hence
   $L=0$ cannot encode a least-period nontrivial positive integer cycle.
 
-- **Asymptotic canonical-root low entry and singleton suffix (F8).** —
+- **Explicit canonical-root low entry and singleton suffix (F8).** —
   *Proved from canonical rooted loss and L2A–L2B–L3–L4B.* Fix $\alpha>0$ and an
   integer cap $B(n)$ with $\alpha n\le B(n)\le n$ eventually. Then for some
   $n_0(\alpha)$, every integer-cycle candidate of length $n\ge n_0(\alpha)$
@@ -265,10 +265,12 @@ L_0=L_u=0.
 
   If also $0<\alpha<1/3$, $N=n-C(n)$, and $3B(n)+C(n)<n$, then for
   $s=w_B\cdots w_{N-1}$ the integer-shadow entrance is the unique suffix
-  residue $y_B=r_2(s)$. The existence proof is asymptotic; its explicit onset
-  remains to be extracted from the Baker constant used by L2B. In particular,
+  residue $y_B=r_2(s)$. The imported explicit Rhin two-logarithm estimate gives
+  $m_A<0.211n^{14.3}$ after retaining $u<n/\log_2 3$, so one may use the first persistent solution of
+  $0.211n^{14.3}<2^{\alpha n}$ as a conservative $n_0(\alpha)$. Using the
+  actual cap, rather than this conservative replacement,
   $B(n)=\lceil n/4\rceil$ and $C(n)=0$ give the aligned full-tail singleton
-  regime for every sufficiently large candidate.
+  regime for every $n\ge505$.
 
 - **Exact rooted loss (R1).** — *Proved.* For every legal maximum-rooted
   bridge $L$,
@@ -475,10 +477,10 @@ L_0=L_u=0.
 - **Exact arithmetic-band and first-loss-cylinder pinning (R17).** — *Proved.*
   Write $r_{u,z}=2r_0$ and
   $e=\lfloor pn/u\rfloor-1$. If $e\ge1$ and
-  $a_e\equiv-r_0D^{-1}\pmod{2^e}$, every admissible band index satisfies
+  $\eta_e^{\mathrm{band}}\equiv-r_0D^{-1}\pmod{2^e}$, every admissible band index satisfies
 
   ```math
-  j\equiv a_e+2^{e-1}\pmod{2^e}.
+  j\equiv \eta_e^{\mathrm{band}}+2^{e-1}\pmod{2^e}.
   ```
 
   In the IA AB strip, $p=1$ is inadmissible. For an integer candidate
@@ -1209,8 +1211,8 @@ Source: [`closure-gap-results.md`](integer-admissibility/closure-gap-results.md)
   \kappa_j\in\{-2,-1,0,1\}\quad(w_j=1).
   ```
 
-- **Periodic closure-gap recurrence.** — *Proved.* Define
-  $a_e=(1+2e)/2$ for $e\in\{0,1\}$ and
+- **Periodic closure-gap recurrence.** — *Proved.* Define the local branch
+  multiplier $a_e=(1+2e)/2$ for $e\in\{0,1\}$ and
 
   ```math
   g_j=\frac{R_j-X_j}{H}.
@@ -1223,6 +1225,199 @@ Source: [`closure-gap-results.md`](integer-admissibility/closure-gap-results.md)
   \qquad
   g_{j+n}=g_j.
   ```
+
+### 3.1a Wall-unification results
+
+Source:
+[`wall-unification-results.md`](integer-admissibility/wall-unification/wall-unification-results.md).
+
+- **Universal integral-lift gap (WU-R1).** — *Proved.* With
+  $\upsilon_j=-g_j/2$, every nonintegral positive fixed profile satisfies
+
+  ```math
+  \max_j\operatorname{dist}(\upsilon_j,\mathbb Z_{\ge0})\ge\frac15.
+  ```
+
+  Equivalently,
+  $\max_j\operatorname{dist}(g_j,2\mathbb Z_{\le0})\ge2/5$ and
+  $\max_j\mathfrak d_j\ge D/5$.
+
+- **Uniform integral-return quality threshold (WU-R2).** — *Proved.* If
+
+  ```math
+  \min_jQ_j^{\mathrm{int}}
+  >\log_2\frac5{1-2^{-\epsilon}},
+  ```
+
+  then the fixed profile is integral.
+
+- **Exact phase-source and gap-source identities (WU-R3).** — *Proved.* With
+  $e_j=E_j/2^n$ and
+
+  ```math
+  \widehat\kappa_t
+  =\kappa_{j_t}+\sum_{r=1}^{\gamma_t}2^r\kappa_{j_t+r},
+  ```
+
+  one has
+
+  ```math
+  e_0
+  =\sum_j\kappa_j2^j3^{u-s_{j+1}}
+  =\sum_t\widehat\kappa_t\omega_t2^{-L_t}.
+  ```
+
+- **Local gap-carry recurrence and alphabet (WU-R4).** — *Proved.*
+
+  ```math
+  2^{\gamma_t+1}R_{j_{t+1}}
+  =3R_{j_t}+1+2^n\widehat\kappa_t,
+  \qquad
+  -2\le\widehat\kappa_t\le2^{\gamma_t+1}-1.
+  ```
+
+  Negative digits are $-2$ or $-1$ and require zero carry on every following
+  zero step in the gap.
+
+- **Explicit canonical lift-zero and weighted balance (WU-R5).** — *Proved.*
+  The explicit two-logarithm bound and $u<n/\log_2 3$ give
+
+  ```math
+  m_A<0.211n^{14.3}.
+  ```
+
+  Thus canonical lift-zero holds for integer-cycle candidates from $n=91$,
+  the quarter-cap onset is $n=505$, and every candidate in that range obeys
+
+  ```math
+  \sum_t\pi_L(t)\widehat\kappa_t=0.
+  ```
+
+- **Negative-carry address threshold (WU-R6).** — *Proved.* If
+  $\widehat\kappa_t=-q$, $q\in\{1,2\}$, then
+
+  ```math
+  R_{j_t}\ge\frac{q2^n-1}{3}.
+  ```
+
+- **Signed carry--Knight summation by parts (WU-R7).** — *Proved in coprime
+  rows.* The signed gap-carry polynomial satisfies
+
+  ```math
+  2^n\sum_t\widehat\kappa_t\gamma^{-(r_t+uL_t)}
+  +\mathcal P_L(\gamma)
+  \equiv0\pmod D.
+  ```
+
+  This identity is a syzygy for linked word/carry data. Combined with R47 it
+  transfers admissibility to signed-carry vanishing; by itself it is neither
+  R47 nor an independent admissibility congruence.
+
+- **Exact minimum-root locking threshold (WU-R8).** — *Proved.* For a
+  hypothetical positive integer cycle with $u\ge2$, define
+
+  ```math
+  \mu_{n,u}
+  =\min_{1\le t<u}
+  \frac{\lfloor tn/u\rfloor+1-t\log_2 3}{t}.
+  ```
+
+  If $x_{\min}>1/[3(2^{\mu_{n,u}}-1)]$, then the minimum-coordinate root is
+  the canonical minimum-numerator maximum-walk root.
+
+- **Exact Green-to-carry change of measure (WU-R9).** — *Proved.* With the
+  W8 Green measure $\pi_0(t)=\omega_t/M_{u,z}$,
+
+  ```math
+  \pi_L(t)
+  =
+  \frac{\pi_0(t)2^{-L_t}}{Q_{2,\pi_0}(L)},
+  \qquad
+  Q_{2,\pi_0}(L)=\frac{F(L)}{M_{u,z}}.
+  ```
+
+  Thus the WU-R5 balance is equivalently
+  $\sum_t\pi_0(t)2^{-L_t}\widehat\kappa_t=0$.
+
+- **First lift-overflow rigidity (WU-R10).** — *Proved on the positive
+  integral branch.* If $\upsilon_j=0<\upsilon_{j+1}$, then
+
+  ```math
+  w_j=1,
+  \qquad
+  \kappa_j=-2,
+  \qquad
+  \upsilon_{j+1}=1,
+  \qquad
+  R_j=X_j\ge\frac{2^{n+1}-1}{3}.
+  ```
+
+  The full integral lift/cylinder skew product is also exactly quantized by
+  the parity of $\upsilon_j$ and the odd-step residue thresholds
+  $(2^n-1)/3$ and $(2^{n+1}-1)/3$.
+
+- **Terminal overflow forces macroscopic bridge loss (WU-R11).** — *Proved
+  for a hypothetical nontrivial positive integer cycle in the IA AB strip
+  with $n\ge505$.* Put $B_{\text{tail}}=\lceil n/4\rceil$ and
+
+  ```math
+  H_{\text{tail}}
+  =
+  \left\lfloor
+  B_{\text{tail}}-\log_2 3-\epsilon
+  +\log_2(1-2^{-n-1})
+  \right\rfloor+1.
+  ```
+
+  Any positive lift after $B_{\text{tail}}$ forces
+
+  ```math
+  \frac{\Delta(L)}{M_{u,z}}
+  >
+  \frac{H_{\text{tail}}-1+2^{-H_{\text{tail}}}}
+  {2\Lambda_{n,u}u}.
+  ```
+
+- **High-return carry-free suffix and prefix localization (WU-R12).** —
+  *Proved under WU-R11's hypotheses.* Strictly exceeding the complementary
+  return threshold forces
+
+  ```math
+  \upsilon_j=\kappa_j=0
+  \qquad(B_{\text{tail}}\le j<n),
+  ```
+
+  with $\upsilon_n=0$, and confines the exact carry-source balance to the
+  prefix of length $B_{\text{tail}}$. The analogous implication from
+  $m(w)/m_A$ is a high-relative-floor theorem; Barina's basin lower bound
+  $2^{71}/m_A$ decays with $m_A$ and does not supply it uniformly.
+
+- **First-loss mechanical-address localization (WU-R13).** — *Proved for a
+  hypothetical nontrivial positive integer cycle in the IA AB strip with
+  $n\ge505$.* Let $p=\min\{t:L_t>0\}$,
+  $e=\lfloor pn/u\rfloor-1$, and $B=\lceil n/4\rceil$. If $e\ge B$, then
+
+  ```math
+  x=R_{\mathrm{AB}}(e)=R_{\mathrm{AB}}(B)<2^B,
+  \qquad
+  e\le\tau_B(n,u),
+  ```
+
+  where $\tau_B$ is the last prefix depth over which the mechanical residue
+  remains equal to its depth-$B$ value.
+
+- **Forced completion of the late-depth branch (WU-R14).** — *Proved under
+  WU-R13's hypotheses.* If $e\ge B$, the first $B$ bits are the mechanical
+  prefix $U_{\mathrm{AB}}$. Put $x_B=R(U_{\mathrm{AB}})$ and
+  $y_B=T_{U_{\mathrm{AB}}}(x_B)$. The branch is impossible when
+  $y_B\ge2^{n-B}$; otherwise its only possible rooted word is
+
+  ```math
+  U_{\mathrm{AB}}\operatorname{Itin}_{n-B}(y_B),
+  ```
+
+  still subject to weight, canonical-root, first-depth, and exact-return
+  checks.
 
 ### 3.2 Triangular address and shadow
 
@@ -1851,7 +2046,7 @@ program is frozen. Sources are current non-archived selector-phase files.
 | Canonical name | Proof status | Source |
 |---|---|---|
 | L1A — AB Stability-Cell Fence | Proved | [`proof-outline-v4.md`](integer-admissibility/selector-phase/proof-outline-v4.md) |
-| L2B — Asymptotic Low-Entry Supply for Fixed Linear Caps | Proved | [`proof-outline-v4.md`](integer-admissibility/selector-phase/proof-outline-v4.md) |
+| L2B — Explicit Low-Entry Supply for Fixed Linear Caps | Proved | [`proof-outline-v4.md`](integer-admissibility/selector-phase/proof-outline-v4.md) |
 | L1B Exact Branch Decomposition | Proved exhaustive split | [`l1b-work.md`](integer-admissibility/selector-phase/lemma1-work/l1b-work.md) |
 | Cancellation Lemma | Proved | [`l1b-work.md`](integer-admissibility/selector-phase/lemma1-work/l1b-work.md) |
 | HSE Case A Local Shifted-Margin Lemma | Proved in its stated local scope | [`l1b-work.md`](integer-admissibility/selector-phase/lemma1-work/l1b-work.md) |
