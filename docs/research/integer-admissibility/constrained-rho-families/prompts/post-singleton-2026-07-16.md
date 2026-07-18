@@ -148,12 +148,12 @@ L_{t+1}\le L_t+a_t.
 ```
 
 ```math
-g_t=a_t+L_t-L_{t+1},
+\gamma_t=a_t+L_t-L_{t+1},
 \qquad
 P(t)=\left\lfloor\frac{tz}{u}\right\rfloor-L_t.
 ```
 
-A legal $L$ therefore determines a cyclic gap word $g$, hence a binary word
+A legal $L$ therefore determines a cyclic gap word $\boldsymbol\gamma$, hence a binary word
 $w(L)$; write $m(L)=m(w(L))$.
 
 Canonical numerator and rooted loss:

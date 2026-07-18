@@ -66,17 +66,17 @@ Here $[w]$ is the necklace of $w$.
 For
 
 ```math
-g=(g_0,\ldots,g_{u-1})\in\mathbb Z_{\ge0}^u,
+\boldsymbol\gamma=(\gamma_0,\ldots,\gamma_{u-1})\in\mathbb Z_{\ge0}^u,
 \qquad
-\sum_i g_i=z,
+\sum_i \gamma_i=z,
 ```
 
 define the gap-encoded necklace
 
 ```math
-w(g)
+w(\boldsymbol\gamma)
 =
-[1 0^{g_0}1 0^{g_1}\cdots1 0^{g_{u-1}}].
+[1 0^{\gamma_0}1 0^{\gamma_1}\cdots1 0^{\gamma_{u-1}}].
 ```
 
 ```math
@@ -182,15 +182,15 @@ L_{t+1}\le L_t+a_t
 
 ```math
 [\mathrm P]\qquad
-g_t(L)=a_t+L_t-L_{t+1}.
+\gamma_t(L)=a_t+L_t-L_{t+1}.
 ```
 
 Thus
 
 ```math
-g(L)\in\mathbb Z_{\ge0}^u,
+\boldsymbol\gamma(L)\in\mathbb Z_{\ge0}^u,
 \qquad
-\sum_{t=0}^{u-1}g_t(L)=z.
+\sum_{t=0}^{u-1}\gamma_t(L)=z.
 ```
 
 ```math
@@ -204,12 +204,12 @@ w(L)=w_A
 For odd-step root $i$:
 
 ```math
-P_i(t)=\sum_{r=0}^{t-1}g_{i+r}
+P_i(t)=\sum_{r=0}^{t-1}\gamma_{i+r}
 \quad\text{(cyclic indices)}.
 ```
 
 ```math
-F_i(g)
+F_i(\boldsymbol\gamma)
 =
 \sum_{t=0}^{u-1}
 2^{t+P_i(t)}3^{u-1-t}.
@@ -217,24 +217,24 @@ F_i(g)
 
 ```math
 [\mathrm P]\qquad
-F_i(g(L))=\rho_i(w(L)).
+F_i(\boldsymbol\gamma(L))=\rho_i(w(L)).
 ```
 
-where $w(L)$ is the binary necklace encoded by $g(L)$.
+where $w(L)$ is the binary necklace encoded by $\boldsymbol\gamma(L)$.
 
 ```math
 [\mathrm P]\qquad
-2^{g_i+1}F_{i+1}=3F_i+D.
+2^{\gamma_i+1}F_{i+1}=3F_i+D.
 ```
 
 ```math
-m(L):=m(w(L))=\frac1D\min_iF_i(g(L)).
+m(L):=m(w(L))=\frac1D\min_iF_i(\boldsymbol\gamma(L)).
 ```
 
 At root $0$:
 
 ```math
-F_0(L):=F_0(g(L))
+F_0(L):=F_0(\boldsymbol\gamma(L))
 =
 \sum_{t=0}^{u-1}\omega_t2^{-L_t}.
 ```
@@ -274,7 +274,7 @@ A_i=F_i(a),
 \qquad
 \alpha_i=\frac{A_i}{D},
 \qquad
-x_i(L)=\frac{F_i(g(L))}D.
+x_i(L)=\frac{F_i(\boldsymbol\gamma(L))}D.
 ```
 
 ```math

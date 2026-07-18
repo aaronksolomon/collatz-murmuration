@@ -100,6 +100,14 @@ to those hypotheses or routes.
   growing-block, and localization tasks deferred rather than active; reopen
   them only when a new arithmetic or return-loss interface can use them.
 
+### Documentation cleanup
+
+- [ ] Added 2026-07-17 — Finish the current-doc notation cleanup for proof and
+  proof-sequence derivatives after the first-class results files: normalize the
+  determinant parent to $U_{\mathrm{par}}/V_{\mathrm{par}}$ and keep selector
+  entrance / interval symbols aligned with $Y_b$, $\mathcal A_p$, and
+  $\mathcal M_p$ across the remaining non-archived IA proof stack.
+
 ### Algebraic obstruction program
 
 - [x] Added 2026-07-15 — Split the cycle-facing wall into rank-zero closure,

@@ -61,23 +61,23 @@ D\mid\rho_i\text{ for all }i
 ```
 
 ```math
-g=(g_0,\ldots,g_{u-1})\in\mathbb Z_{\ge0}^u,
+\boldsymbol\gamma=(\gamma_0,\ldots,\gamma_{u-1})\in\mathbb Z_{\ge0}^u,
 \qquad
-\sum_i g_i=z.
+\sum_i \gamma_i=z.
 ```
 
 ```math
-F_i(g)
+F_i(\boldsymbol\gamma)
 =
 \sum_{t=0}^{u-1}2^{t+P_i(t)}3^{u-1-t},
 \qquad
-2^{g_i+1}F_{i+1}=3F_i+D.
+2^{\gamma_i+1}F_{i+1}=3F_i+D.
 ```
 
 ```math
-R(g)=\min_iF_i(g),
+\rho_{\min}([\boldsymbol\gamma])=\min_iF_i(\boldsymbol\gamma),
 \qquad
-m(g)=\frac{R(g)}D.
+m(\boldsymbol\gamma)=\frac{\rho_{\min}([\boldsymbol\gamma])}D.
 ```
 
 ```math
@@ -150,7 +150,7 @@ L_0=L_u=0.
 
 ```math
 [\mathrm P]\qquad
-g_t=a_t+L_t-L_{t+1}.
+\gamma_t=a_t+L_t-L_{t+1}.
 ```
 
 ```math
@@ -217,7 +217,7 @@ p=1\Longrightarrow\text{inadmissible}.
 
 ```math
 [\mathrm P]\qquad
-M_{u,z}-R(g)
+M_{u,z}-\rho_{\min}([\boldsymbol\gamma])
 =
 \Delta_{\mathrm{AB}}^{\mathrm{root}}(L)
 +
@@ -237,7 +237,7 @@ a_{p-1}=1.
 ```
 
 ```math
-g=a-e_{p-1}+e_p,
+\boldsymbol\gamma=a-e_{p-1}+e_p,
 \qquad
 01\longmapsto10.
 ```
@@ -271,7 +271,7 @@ p^*=\max\mathcal P_p.
 ```math
 A_i=F_i(a),
 \qquad
-G_i=F_i(g),
+G_i=F_i(\boldsymbol\gamma),
 \qquad
 r_i=(p-i)\bmod u.
 ```
@@ -300,7 +300,7 @@ C_i^{(p)}=E_i^{(p)}-h_i.
 
 ```math
 [\mathrm P]\qquad
-M_{u,z}-R(e_p)
+M_{u,z}-\rho_{\min}([e_p])
 =
 \max_{i\ne p}C_i^{(p)}.
 ```
@@ -340,7 +340,7 @@ C_{i+1}^{(p)}
 ```math
 \alpha_i=\frac{A_i}{D},
 \qquad
-x_i(L)=\frac{F_i(g)}D,
+x_i(L)=\frac{F_i(\boldsymbol\gamma)}D,
 \qquad
 y_i=2^{-L_i}x_i(L),
 \qquad
