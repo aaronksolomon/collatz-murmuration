@@ -1119,115 +1119,119 @@ def fig8_shadow_decomposition() -> None:
 
 
 def fig9_phase_picture() -> None:
-    """Show measured AB-well and shadow-minimum phases for row (233, 147)."""
-    fig, axes = plt.subplots(1, 2, figsize=(12, 6))
-    records = read_csv_records("integer_itinerary/integer_itinerary_shadow_phase_row233_147_B24_C32_centered.csv")
-    low_sigma_records = [row for row in records if float(row["arc_sigma"]) <= 1.2]
+    """Show the exact selected-panel cyclic displacement on a phase circle."""
+    path = DATA / "ia_shadow_ab_displacement_row233_147_B24_20260717.csv"
+    with path.open(newline="") as handle:
+        records = list(csv.DictReader(handle))
+    if len(records) != 62:
+        raise RuntimeError("selected displacement table must contain 62 records")
+    low_records = [row for row in records if row["low_fluctuation"] == "1"]
+    if len(low_records) != 27:
+        raise RuntimeError("selected low-fluctuation cohort must contain 27 records")
 
-    # --- Left: schematic cyclic positions for row (233, 147) ---
+    ab_position = float(records[0]["theta_ab_first"])
+    low_positions = [float(row["theta_shadow"]) for row in low_records]
+    shadow_median = float(np.median(low_positions))
+    all_distances = [float(row["d_shadow_ab"]) for row in records]
+    low_distances = [float(row["d_shadow_ab"]) for row in low_records]
+    all_median = float(np.median(all_distances))
+    low_median = float(np.median(low_distances))
+
+    fig, axes = plt.subplots(1, 2, figsize=(14.2, 5.8))
+
     ax = axes[0]
     ax.set_aspect("equal")
     ax.axis("off")
-    ax.set_xlim(-1.6, 1.6)
-    ax.set_ylim(-1.6, 1.6)
+    ax.set_xlim(-1.55, 1.55)
+    ax.set_ylim(-1.55, 1.55)
+    circle = np.linspace(0, 2 * np.pi, 300)
+    ax.plot(np.cos(circle), np.sin(circle), color=GRAY, linewidth=1.5)
 
-    # Draw unit circle
-    theta = np.linspace(0, 2 * np.pi, 300)
-    ax.plot(np.cos(theta), np.sin(theta), color=GRAY, linewidth=1.5)
-
-    ab_phase = float(records[0]["ab_first_fraction"])
-    phi_AB = 2 * np.pi * ab_phase
+    ab_angle = 2 * np.pi * ab_position
     ax.plot(
-        np.cos(phi_AB),
-        np.sin(phi_AB),
+        np.cos(ab_angle),
+        np.sin(ab_angle),
         "*",
         color=BLUE,
-        markersize=22,
+        markersize=21,
         zorder=5,
-        label="AB active well (phase $\\approx 0.37$)",
+        label="AB well",
     )
     ax.annotate(
-        "AB well\n$\\phi \\approx 0.37$",
-        xy=(np.cos(phi_AB), np.sin(phi_AB)),
-        xytext=(np.cos(phi_AB) + 0.35, np.sin(phi_AB) + 0.25),
-        fontsize=10,
+        f"AB well\nposition {ab_position:.3f}",
+        xy=(np.cos(ab_angle), np.sin(ab_angle)),
+        xytext=(-0.42, 1.34),
+        fontsize=9.5,
         color=BLUE,
-        arrowprops=dict(arrowstyle="->", color=BLUE, lw=1.2),
+        ha="center",
+        arrowprops=dict(arrowstyle="->", color=BLUE, lw=1.1),
     )
 
-    shadow_phases = [float(row["shadow_first_fraction"]) for row in low_sigma_records]
-    for ph in shadow_phases:
-        phi = 2 * np.pi * ph
-        ax.plot(np.cos(phi), np.sin(phi), "^", color=RED, markersize=7, alpha=0.55)
-    shadow_median = float(np.median(shadow_phases))
-    phi_shadow_med = 2 * np.pi * shadow_median
+    for position in low_positions:
+        angle = 2 * np.pi * position
+        ax.plot(np.cos(angle), np.sin(angle), "^", color=RED, markersize=6, alpha=0.45)
+    shadow_angle = 2 * np.pi * shadow_median
     ax.plot(
-        np.cos(phi_shadow_med),
-        np.sin(phi_shadow_med),
+        np.cos(shadow_angle),
+        np.sin(shadow_angle),
         "^",
         color=RED,
-        markersize=14,
+        markersize=13,
         zorder=5,
-        label="Shadow minima\n(low-fluctuation subset)",
+        label="Shadow-minimum positions",
     )
     ax.annotate(
-        f"Shadow median\n$\\phi \\approx {shadow_median:.2f}$",
-        xy=(np.cos(phi_shadow_med), np.sin(phi_shadow_med)),
-        xytext=(np.cos(phi_shadow_med) - 0.3, np.sin(phi_shadow_med) - 0.4),
-        fontsize=10,
-        color=RED,
-        arrowprops=dict(arrowstyle="->", color=RED, lw=1.2),
-    )
-
-    median_gap = float(np.median([float(row["shadow_to_ab_distance"]) for row in low_sigma_records]))
-    gap_arc = np.linspace(phi_AB, phi_shadow_med, 100)
-    ax.plot(1.25 * np.cos(gap_arc), 1.25 * np.sin(gap_arc), color=ORANGE, linewidth=2.5, alpha=0.8)
-    mid_arc = (phi_AB + phi_shadow_med) / 2
-    ax.text(
-        1.40 * np.cos(mid_arc),
-        1.40 * np.sin(mid_arc),
-        f"median gap $\\approx {median_gap:.2f}$\n(nearly half)",
-        ha="center",
+        f"shadow median\nposition {shadow_median:.3f}",
+        xy=(np.cos(shadow_angle), np.sin(shadow_angle)),
+        xytext=(0.42, -1.37),
         fontsize=9.5,
-        color=ORANGE,
-    )
-
-    # Cardinal points
-    for angle, label in [(0, "0"), (np.pi / 2, "0.25"), (np.pi, "0.50"), (3 * np.pi / 2, "0.75")]:
-        ax.text(1.15 * np.cos(angle), 1.15 * np.sin(angle), label, ha="center", va="center", fontsize=8.5, color=GRAY)
-
-    ax.set_title("Cyclic phase of AB well vs shadow minima\nRow $(233, 147)$, cap $B=24$", fontsize=11)
-    ax.legend(fontsize=9, loc="lower left")
-
-    # --- Right: histogram of shadow-to-AB distances ---
-    ax = axes[1]
-
-    all_distances = [float(row["shadow_to_ab_distance"]) for row in records]
-    low_sigma_distances = [float(row["shadow_to_ab_distance"]) for row in low_sigma_records]
-
-    bins = np.linspace(0, 0.5, 20)
-    ax.hist(
-        all_distances,
-        bins=bins,
-        color=ORANGE,
-        alpha=0.6,
-        label=f"All forced low-entry records ({len(records)})",
-    )
-    ax.hist(
-        low_sigma_distances,
-        bins=bins,
         color=RED,
-        alpha=0.7,
-        label=rf"Low-fluctuation subset, $\sigma\leq1.2$ ({len(low_sigma_records)})",
+        ha="center",
+        arrowprops=dict(arrowstyle="->", color=RED, lw=1.1),
     )
-    ax.axvline(0.15, color=GREEN, linestyle="--", linewidth=2, label="Min separation for AB stability")
-    ax.set_xlabel("Shadow-minimum to AB-well cyclic distance", fontsize=11)
-    ax.set_ylabel("Count", fontsize=11)
-    ax.set_title("Distribution of shadow-to-AB distance\nRow $(233,147)$, $B=24$", fontsize=11)
-    ax.legend(fontsize=9)
+
+    signed_gap = ((shadow_median - ab_position + 0.5) % 1.0) - 0.5
+    gap_positions = np.linspace(ab_position, ab_position + signed_gap, 100)
+    gap_angles = 2 * np.pi * gap_positions
+    ax.plot(1.22 * np.cos(gap_angles), 1.22 * np.sin(gap_angles), color=ORANGE, linewidth=2.3)
+    midpoint = 2 * np.pi * (ab_position + signed_gap / 2)
+    ax.text(
+        1.40 * np.cos(midpoint),
+        1.40 * np.sin(midpoint),
+        f"median gap\n{low_median:.3f} turn",
+        ha="center",
+        va="center",
+        fontsize=9.3,
+        color=ORANGE,
+    )
+
+    for angle, label in [(0, "0"), (np.pi / 2, "¼"), (np.pi, "½"), (3 * np.pi / 2, "¾")]:
+        ax.text(
+            1.10 * np.cos(angle),
+            1.10 * np.sin(angle),
+            label,
+            ha="center",
+            va="center",
+            fontsize=8.5,
+            color="#666666",
+        )
+    ax.set_title("Position around the 233-step word\n(low-fluctuation group: 27 starts)")
+
+    ax = axes[1]
+    bins = np.linspace(0, 0.5, 18)
+    ax.hist(all_distances, bins=bins, color=ORANGE, alpha=0.48, label="All kept starts (62)")
+    ax.hist(low_distances, bins=bins, color=RED, alpha=0.65, label="Lower-fluctuation group (27)")
+    ax.axvline(all_median, color=ORANGE, linestyle="-", linewidth=2, label=f"All median = {all_median:.3f}")
+    ax.axvline(low_median, color=RED, linestyle="--", linewidth=2, label=f"Group median = {low_median:.3f}")
+    ax.axvline(0.15, color=GREEN, linestyle=":", linewidth=2, label="Near-distance marker = 0.15")
+    ax.set_xlim(0, 0.5)
+    ax.set_xlabel("Shortest distance around the circle")
+    ax.set_ylabel("Number of starts")
+    ax.set_title("Exact distance counts\n(no random sampling)")
+    ax.legend(fontsize=8.5, loc="upper left", bbox_to_anchor=(1.02, 1.0))
 
     fig.suptitle(
-        "Figure 12: Measured shadow minima cluster far from the AB active well",
+        "Figure 12: Exact shadow–AB separation at row $(233,147)$, cap $B=24$",
         fontsize=13,
         fontweight="bold",
         y=1.01,

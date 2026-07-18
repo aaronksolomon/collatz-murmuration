@@ -14,15 +14,15 @@ SUMMARY_DATA_PATH = Path("data/integer_cylinder_program_summary.json")
 
 SUMMARY_DATA = {
     "source_reports": [
-        "working_data/two_sided_cylinder_lift_317_184_H6_30k_seed20260605.md",
-        "working_data/two_sided_cylinder_lift_317_190_H6_50k_seed20260605.md",
-        "working_data/cylinder_residue_supply_h6_named_1k_controls_seed20260605.md",
-        "working_data/cylinder_integer_bias_danger_317_184_30k_seed202606062.md",
-        "working_data/cylinder_integer_bias_danger_317_190_50k_seed202606063.md",
-        "working_data/cylinder_visibility_bias_317_184_floor12_30k_sym2k_seed202606062.md",
-        "working_data/cylinder_visibility_bias_317_190_floor12_50k_sym2k_seed202606063.md",
-        "working_data/correction_budget_bounds_panel_65_401_50k_seed20260606.md",
-        "working_data/supply_floor_trend_current.md",
+        "working_data/cylinder_supply/two_sided_cylinder_lift_317_184_H6_30k_seed20260605.md",
+        "working_data/cylinder_supply/two_sided_cylinder_lift_317_190_H6_50k_seed20260605.md",
+        "working_data/cylinder_supply/cylinder_residue_supply_h6_named_1k_controls_seed20260605.md",
+        "working_data/cylinder_supply/cylinder_integer_bias_danger_317_184_30k_seed202606062.md",
+        "working_data/cylinder_supply/cylinder_integer_bias_danger_317_190_50k_seed202606063.md",
+        "working_data/cylinder_supply/cylinder_visibility_bias_317_184_floor12_30k_sym2k_seed202606062.md",
+        "working_data/cylinder_supply/cylinder_visibility_bias_317_190_floor12_50k_sym2k_seed202606063.md",
+        "working_data/cylinder_supply/correction_budget_bounds_panel_65_401_50k_seed20260606.md",
+        "working_data/supply/supply_floor_trend_current.md",
     ],
     "supply_floor": [
         {"row": "(65,41)", "n": 65, "matched": 1081, "top": 0.591, "q90": 0.441, "m": 16},
@@ -970,14 +970,14 @@ uv run python tools/build_integer_cylinder_program_notebook.py
 The current source reports are:
 
 ```text
-working_data/two_sided_cylinder_lift_317_184_H6_30k_seed20260605.md
-working_data/two_sided_cylinder_lift_317_190_H6_50k_seed20260605.md
-working_data/cylinder_residue_supply_h6_named_1k_controls_seed20260605.md
-working_data/cylinder_integer_bias_danger_317_184_30k_seed202606062.md
-working_data/cylinder_integer_bias_danger_317_190_50k_seed202606063.md
-working_data/cylinder_visibility_bias_317_184_floor12_30k_sym2k_seed202606062.md
-working_data/cylinder_visibility_bias_317_190_floor12_50k_sym2k_seed202606063.md
-working_data/correction_budget_bounds_panel_65_401_50k_seed20260606.md
+working_data/cylinder_supply/two_sided_cylinder_lift_317_184_H6_30k_seed20260605.md
+working_data/cylinder_supply/two_sided_cylinder_lift_317_190_H6_50k_seed20260605.md
+working_data/cylinder_supply/cylinder_residue_supply_h6_named_1k_controls_seed20260605.md
+working_data/cylinder_supply/cylinder_integer_bias_danger_317_184_30k_seed202606062.md
+working_data/cylinder_supply/cylinder_integer_bias_danger_317_190_50k_seed202606063.md
+working_data/cylinder_supply/cylinder_visibility_bias_317_184_floor12_30k_sym2k_seed202606062.md
+working_data/cylinder_supply/cylinder_visibility_bias_317_190_floor12_50k_sym2k_seed202606063.md
+working_data/cylinder_supply/correction_budget_bounds_panel_65_401_50k_seed20260606.md
 ```
 
 The two newest entry-scale probes need the fixed-floor convention:
