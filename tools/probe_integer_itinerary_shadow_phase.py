@@ -749,6 +749,10 @@ def main() -> None:
         cap_bits=args.cap_bits,
         return_thresholds=(0.0,),
         progress_every=args.progress_every,
+        max_starts=None,
+        l5_config=None,
+        l5_stop_after=None,
+        l5_stop_min_centered_scaled_above=None,
     )
     records = tuple(
         shadow_record(
