@@ -355,10 +355,10 @@ r_{u,z}=(M_{u,z}-D)\bmod 2D=2r_0,
 ```
 
 R17 states, for $e\ge1$ and
-$a_e\equiv-r_0D^{-1}\pmod{2^e}$,
+$\eta_e^{\mathrm{band}}\equiv-r_0D^{-1}\pmod{2^e}$,
 
 ```math
-j\equiv a_e+2^{e-1}\pmod{2^e}.
+j\equiv \eta_e^{\mathrm{band}}+2^{e-1}\pmod{2^e}.
 ```
 
 It also excludes $p=1$ and pins every integer candidate
