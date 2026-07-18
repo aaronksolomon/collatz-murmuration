@@ -130,6 +130,13 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   preserves provenance, runs neutral computation, and keeps the document stack
   synchronized.  The user controls adoption of major research-direction
   changes.
+- Codex may surface possible consequences, falsification targets, and concise
+  candidate next steps, but should not substitute its own theoretical program
+  for a stronger theory-agent synthesis. Unless the user explicitly asks
+  Codex to lead theory selection, route competing proof architectures and
+  research-direction choices back through the theory agent; integrate and
+  verify the returned mathematics rather than over-weighting Codex-originated
+  strategic suggestions.
 - Repository proof scope is an evidence boundary, not a research boundary.
   Existing theorems may only be invoked under their proved hypotheses, while
   theory work may freely propose stronger statements or replacement
