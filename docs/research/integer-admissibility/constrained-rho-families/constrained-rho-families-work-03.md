@@ -1256,7 +1256,7 @@ R53–R54 and their closure debts explicit above.
 ## Entry 20: Integer-Admissibility Wall Packet
 
 Created the self-contained theory-agent packet
-[`../prompts/ia-wall-2026-07-17.md`](../prompts/ia-wall-2026-07-17.md).
+[`../wall-unification/prompts/ia-wall-2026-07-17.md`](../wall-unification/prompts/ia-wall-2026-07-17.md).
 It asks for a scalable exact-return obstruction and presents the provisional
 classification
 
