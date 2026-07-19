@@ -216,8 +216,10 @@ is not needed to close the rank-zero bridge family.
 
 ### F8 — Explicit canonical-root low entry and singleton suffix
 
-**Status: Proved from R1, F5, and the imported L2A–L2B–L3–L4B low-entry
-theorems.**  Fix $\alpha>0$ and an integer cap function $B(n)$ satisfying
+**Status: Proved from R1, F5, and the imported SP-R1--SP-R5 and SP-R9
+low-entry chain in
+[`selector-phase-results.md`](../selector-phase/selector-phase-results.md).**
+Fix $\alpha>0$ and an integer cap function $B(n)$ satisfying
 
 ```math
 \alpha n\le B(n)\le n
@@ -287,14 +289,14 @@ F_{r_{\mathrm{AB}}}
 \le M_{u,z},
 ```
 
-so $X_{r_{\mathrm{AB}}}\le m_A$. The upper-scale part of L2B proves
+so $X_{r_{\mathrm{AB}}}\le m_A$. SP-R9 proves
 $m_A<2^{B(n)}$ for all $n\ge n_0(\alpha)$. For an integer-cycle candidate,
 $X_{r_{\mathrm{AB}}}$ is a positive integer in the parity cylinder at the
 canonical root. Since $X_{r_{\mathrm{AB}}}<2^{B(n)}\le2^n$, it must equal the
-least cylinder residue $R_{r_{\mathrm{AB}}}$. L2A gives the zero-address tail.
-The displayed inequality $3B+C<n$ is exactly $N-B>2B$, so L3 gives the
+least cylinder residue $R_{r_{\mathrm{AB}}}$. SP-R1 gives the zero-address tail.
+The displayed inequality $3B+C<n$ is exactly $N-B>2B$, so SP-R3 gives the
 suffix-singleton conclusion. Since $X_{r_{\mathrm{AB}}}=R_{r_{\mathrm{AB}}}$,
-L4B has zero lift and gives $X_B=y_B$ throughout the aligned suffix.
+SP-R4--SP-R5 have zero lift and give $X_B=q_B$ throughout the aligned suffix.
 $\square$
 
 This closes the root-alignment issue: low entry need not be transported from

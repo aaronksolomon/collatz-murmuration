@@ -1,7 +1,7 @@
 # Constrained Word–$\rho$ Families — Current Directions
 
-Date: 2026-07-16
-Status: canonical current directions
+Date: 2026-07-18
+Status: canonical arithmetic-arm directions under the accepted IA framework
 
 This program begins where the generalized $\rho$ local-ladder exploration
 branches.  RLL supplied exact rooted recurrences, plateau geometry,
@@ -13,6 +13,12 @@ The governing results and notation are in
 [`constrained-rho-families-results.md`](./constrained-rho-families-results.md);
 new work belongs in
 [`constrained-rho-families-work-03.md`](./constrained-rho-families-work-03.md).
+
+The repository-wide governing architecture is
+[`../integer-admissibility-directions.md`](../integer-admissibility-directions.md).
+This module supplies its exact arithmetic arm.  Structural localization comes
+from wall unification; Green and basin bounds are supporting Archimedean
+coordinates rather than a required serial stage.
 
 ## 1. Primary Objective
 
@@ -206,7 +212,7 @@ vanishing of the $u$-term Laurent polynomial
 The research problem is therefore compression or anti-cancellation, not
 construction of another nominal congruence coordinate.
 
-## 6. Priority E — Parallel Integer-Supply Nonattainment
+## 6. Rank-Two Nonattainment And Meeting Interface
 
 R16–R17 now supply a universal first-defect factor before any family split. If
 $p$ is the first positive bridge phase and
@@ -233,11 +239,11 @@ the required residue:
 Smith normal form shows that there is only one lattice obstruction; it does
 not show that the required residue is unattainable. The work here must
 describe the image of legal constrained words under that obstruction map and
-seek an exact meeting with Priority D: an identity between the
-response/clearance scalar and the pinned loss, quarter residual $K_B$, or
-cross determinant $\Xi(U,V)$. The target is an empty intersection between an
-Archimedean gate and an arithmetic progression or cylinder image, not a count
-of nominally independent modular filters.
+seek an exact meeting with the same family's localization or Archimedean
+coordinate: WU-R17's finite progression, a pinned loss, quarter residual
+$K_B$, cross determinant $\Xi(U,V)$, or exact clearance interval. The target
+is an empty intersection between an exact gate and an arithmetic progression
+or cylinder image, not a count of nominally independent modular filters.
 
 ## 7. Root Competition And Supporting Structural Coordinates
 
@@ -249,10 +255,10 @@ F_{r_{\mathrm{AB}}}(\boldsymbol\gamma)-\rho_{\min}([\boldsymbol\gamma])
 
 and the paired ceiling bridge $U$ remain useful for classifying difficult
 families and connecting back to RLL. Root competition is redundant for the
-one-root divisibility criterion but is now the primary unexplained
-Archimedean response in the singleton and bounded-rank research gate. It must
-be computed before modular cleanup because only one rotation needs to enter a
-finite verified basin.
+one-root divisibility criterion.  The singleton response is already a
+completed structural model; for higher rank, root competition is a supporting
+Archimedean coordinate only when it localizes the same arithmetic family or
+places one rotation in a finite verified basin.
 
 Canonical-root exchange tests from the convexity round may be used to discover
 family recursions or chamber boundaries.  They should not displace the direct
@@ -284,11 +290,14 @@ the canonical bridge root has a zero-address tail for every $n\ge505$. When $3B+
 long suffix entrance is pinned to a single integer residue. The remaining work
 is to connect that pinned suffix to a residual sparse/contact family.
 
-The current residual formulation is a prefix–bulk–suffix wall: late first
+The retained residual formulation is a prefix–bulk–suffix wall: late first
 loss is pinned by R17 and F8; early return to $L=0$ leaves a pinned long
 mechanical suffix; and central defect support is charged through rooted loss
-and root competition. R18 replaces the proposed suffix-branch upper bound by
-an exact prefix-completion residual. At a contact cut $B=b_k$,
+and root competition.  WU-R13--WU-R17 now govern the repository-wide
+first-loss split; the contact-cut objects below remain possible exact
+connectors, not a separate current architecture.  R18 replaces the proposed
+suffix-branch upper bound by an exact prefix-completion residual. At a contact
+cut $B=b_k$,
 
 ```math
 h_s=\frac{3^{u-k}r_2(s)+\rho(s)}{2^{n-B}},
@@ -320,7 +329,7 @@ r_{t_k}=r_2(s_{t_k})
 =\left[2^{-(B_{t_k}-B_k)}\rho(v_{k,t_k})\right]_{3^{t_k-k}}.
 ```
 
-The active suffix obstruction is therefore the cross-radix gap predicate
+The retained suffix obstruction is therefore the cross-radix gap predicate
 
 ```math
 2^{71}\le h_k<2^{B_k}.
@@ -460,14 +469,38 @@ domain.
 - Keep proved identities, finite computations, and conjectural family
   reductions visibly labeled.
 
-## 11. Immediate Order Of Work
+## 11. Immediate Arithmetic-Arm Order Of Work
 
-1. For one interval and two laminar tokens, analyze the inverse gauge, cyclic
-   minimum, and arithmetic intersection using R35's exact superposition.
-2. Test whether rank-two families inherit a geometric cofactor or admit a
-   two-source elimination/resultant whose size has a fixed exponential margin.
-3. Use quarter/no-lift, Layer 2 clearance, ABC, or RLL only after a proved
-   interface places the chosen rank-two family in their scope.
-4. Apply R32 only as a finite-front family router under its stated hypotheses.
-5. Keep the basin symbolic in new higher-rank theorems; instantiate a numerical
-   front only after a uniform obstruction is explicit.
+E1 now exhausts all `738,963` legal two-Knight caps through $n=60$.  Every
+complementary gcd lies below $D$, but `73` modulus-relevant root switches show
+that the complementary gcd is not the exact Knight fiber.  PLC-E1 further
+verifies $D\nmid R_2$ and $D\nmid R_3$ separately for every cap in this finite
+domain. It also has $a_p\le b_p$ on all `2,064,674` local records, with
+`18,108` strict cases. This selects the canonical R54 statement
+$D\nmid R_2$ as the first arithmetic target; $R_3$ and complementary
+prime-local deficiency are fallbacks.
+
+1. Prove $D\nmid\operatorname{Res}(Q_J,X^u-2)$ for every legal two-Knight cap.
+2. If that route meets a precise obstruction, prove
+   $D\nmid\gcd(\operatorname{Res}(Q_J,X^u-2),
+   \operatorname{Res}(Q_J,X^n-3))$ for every legal two-Knight cap.  It is
+   enough to find one $p^e\parallel D$ at which the smaller resultant
+   valuation is below $e$.
+3. Use RE-R4 for a direct Laurent nonmembership route, or separate the
+   diagonal ideal $(Q_J,X^u-2,X^n-3)$ from the saturated off-diagonal ideal
+   $(Q_J(X),Q_J(Y),X^u-2,Y^n-3):(X-Y)^\infty$, and seek a Fitting, Smith,
+   subresultant, local-length, or exact factor/dilation deficiency.  Ramified
+   primes require scheme-theoretic multiplicity control rather than point
+   counting.  ER9 rules out another uniform Mahler-size route but not exact
+   dual-fiber nonvanishing.
+4. In noncoprime rows, classify zero component resultants and bound nonzero
+   components through R46, R48, and R53.
+5. Extend the successful formulation to one bridge interval and two laminar
+   tokens.
+6. Use R35's inverse gauge and cyclic minimum only when they localize the same
+   family or define an exact interval for the arithmetic progression.
+7. Use WU-R17--WU-R20, Green, Christoffel, ABC, selector, or RLL to prove an
+   exact general-bridge to bounded-circuit reduction; do not join modules
+   without that output contract.
+8. Keep the basin symbolic in new higher-rank theorems; instantiate a
+   numerical front only after a uniform obstruction is explicit.

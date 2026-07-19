@@ -55,7 +55,7 @@ survival probability.
 
 ### Selector-phase v4 funnel detail
 
-The broad IA-ER2 promotion restores the early selector-phase funnel that was
+The SP-ER2 promotion restores the early selector-phase funnel that was
 previously scattered across lemma ledgers:
 
 ```math
@@ -157,9 +157,11 @@ a growing deterministic margin.
   ER5--ER6, ER8, ER10, and ER11/WU-E3.
 - [`wall-unification/wall-unification-emp-results.md`](./wall-unification/wall-unification-emp-results.md)
   — corrected forced-completion and address panel.
+- [`selector-phase/selector-phase-emp-results.md`](./selector-phase/selector-phase-emp-results.md)
+  — SP-ER1--SP-ER2 canonical finite panels and provenance.
 - [`selector-phase/lemma5-work/lemma5-crux-ledger.md`](./selector-phase/lemma5-work/lemma5-crux-ledger.md)
   — historical active-interval counts and nearest misses.
 - [`abc/layer2/d1-d3-work/d3-bridge-harmful-middle.md`](./abc/layer2/d1-d3-work/d3-bridge-harmful-middle.md)
   — historical $H_p$/harmful-middle pivot and row-1024 regression boundary.
-- [`archive/integer-supply/integer-tree-cylinder-program.md`](./archive/integer-supply/integer-tree-cylinder-program.md)
+- [`../archive/integer-supply/integer-tree-cylinder-program.md`](../archive/integer-supply/integer-tree-cylinder-program.md)
   — legacy cylinder-supply provenance.

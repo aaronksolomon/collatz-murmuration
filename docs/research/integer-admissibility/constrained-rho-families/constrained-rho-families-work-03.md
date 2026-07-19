@@ -1489,3 +1489,122 @@ to an accurate circle of normalized word position $j/n$; its lower-division
 caption and prose state the finite result directly, while one technical
 footnote records the population, statistic, cohort rule, threshold convention,
 arithmetic, and reproduction paths. No directions file was changed.
+
+## Entry 25: Empirical-Result Workspace Naming Correction
+
+The empirical-result audit moved the two selector-facing findings from the IA
+root into the selector-phase workspace. The identifiers and canonical path
+used by current documents are now SP-ER1--SP-ER2 and
+`integer-admissibility/selector-phase/selector-phase-emp-results.md`.
+Earlier entries retain the former IA labels and path as historical provenance.
+
+## Entry 26: Complementary Resultants And Corrected Root Switching
+
+**Status: received proposal audited; exact finite census promoted as E1 on
+2026-07-18; uniform inequality remains conjectural.**
+
+The follow-up theory pass proposed complementary resultants for each legal
+two-Knight-interval cap:
+
+```math
+R_2(Q_J)=\operatorname{Res}(Q_J,X^u-2),
+\qquad
+R_3(Q_J)=\operatorname{Res}(Q_J,X^n-3).
+```
+
+The supplied scanner was treated only as reference code because it wrote its
+result artifact at normal completion and did not distinguish factors relevant
+to the row modulus.  The repository-native reconstruction streams row
+summaries, witnesses, progress, logs, and a live summary.  It separately
+computes
+
+```math
+\gcd(R_2,R_3),
+\qquad
+\gcd(D,R_2,R_3),
+\qquad
+\gcd(D,Q_J(\gamma)).
+```
+
+The exact census covers all `141` eligible coprime positive-$D$ AB rows
+through $n=60$ and all `738,963` legal caps with exactly two maximal Knight
+intervals.  There are no cases with $\gcd(R_2,R_3)\ge D$.  The largest ratio
+is $11/1909$ at row $(12,7)$ for
+$Q=X^4-X^3+X^2-X+1$.
+
+The corrected root-switching statistic materially sharpens the received
+report.  The reported large-row factor `71` is coprime to that row's $D$, so
+it demonstrates only raw complementary overcount.  In the exhaustive small
+domain, however, `73` caps have the genuinely modulus-relevant strict
+inequality
+
+```math
+\gcd(D,R_2,R_3)
+>
+\gcd(D,Q_J(\gamma)).
+```
+
+The switched factors are in
+`{5, 11, 17, 25, 41, 73, 109, 157, 277}`.  None supplies the full modulus,
+and no exact complementary-criterion false positive occurs.  Therefore an
+equality proof is unavailable even after intersection with $D$, while the
+strict size conjecture remains strongly supported on its exact finite domain.
+
+The proof-facing split is now:
+
+1. the diagonal component
+   $(Q(X),X^u-2,X^n-3)$, detected by the Knight unit;
+2. the saturated off-diagonal component
+
+   ```math
+   \left(Q(X),Q(Y),X^u-2,Y^n-3\right):(X-Y)^\infty;
+   ```
+
+3. a Fitting, Smith, subresultant, or exact factor bound showing their total
+   contribution remains below $D$ for legal two-interval caps.
+
+Artifacts are under
+`working_data/constrained_rho_families/two_knight_resultants_n60_20260718*`;
+the tool, tests, and detached runner are
+`tools/probe_two_knight_resultants.py`,
+`tests/test_probe_two_knight_resultants.py`, and
+`working_data/run_two_knight_resultants_n60_20260718.zsh`.
+
+## Entry 27: Prime-Local Two-Knight Target
+
+**Status: theory follow-up audited on 2026-07-18; program target sharpened,
+uniform theorem still open.**
+
+The completed resonant-extension audit proves in RE-R4 that the simultaneous
+Laurent quotient is exactly the distinguished Knight fiber:
+
+```math
+(Y^u-2,Y^n-3)=(D,Y-\widetilde\gamma).
+```
+
+This separates exact Knight nonvanishing from the two norm projections.
+Uniform exclusion of a legal cap needs only
+
+```math
+D\nmid\gcd(R_2(Q_J),R_3(Q_J)),
+```
+
+not the stronger numerical bound $\gcd(R_2,R_3)<D$ seen throughout E1.
+Equivalently, it is enough to find one $p^e\parallel D$ such that
+
+```math
+\min\{v_p(R_2),v_p(R_3)\}<e.
+```
+
+The exact theory fork is therefore:
+
+1. prove direct Laurent ideal nonmembership for legal two-interval cap
+   polynomials, using sparse syzygies or a declared finite relation lattice;
+2. or control the norm route prime-locally, separating the diagonal Knight
+   point from off-diagonal switching and treating ramified primes through
+   local algebra lengths, Fitting ideals, subresultants, or primary data.
+
+The first route avoids root-switch overcount but still needs a legal inverse
+theorem.  The second directly exploits complementary resultants but cannot use
+finite-field point counting alone at ramified primes.  The active directions
+now use prime-local nondivisibility as the first two-Knight theorem target.

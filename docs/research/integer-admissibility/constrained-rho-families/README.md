@@ -13,12 +13,15 @@ the full $\rho$ local-ladder conjecture is not required for this program.
 
 - [`constrained-rho-families-results.md`](./constrained-rho-families-results.md)
   — standalone problem definition, imported foundations, and established
-  results through R47, including complete singleton-bridge exclusion
-  conditional on Barina and the two universal higher-rank arithmetic gates.
+  results through R54, including complete singleton-bridge exclusion
+  conditional on Barina, universal higher-rank arithmetic gates, and one
+  excluded low-rank coprime Knight interval.
 - [`constrained-rho-families-directions.md`](./constrained-rho-families-directions.md)
-  — canonical current strategy and computational priorities.
+  — arithmetic-arm strategy and computational priorities under the canonical
+  IA directions.
 - [`constrained-rho-families-emp-results.md`](./constrained-rho-families-emp-results.md)
-  — durable exact and sampled computational evidence.
+  — durable exact and sampled computational evidence, including the
+  exhaustive two-Knight complementary-resultant census E1.
 - [`constrained-rho-families-work-03.md`](./constrained-rho-families-work-03.md)
   — active append-only dipole/response continuation ledger.
 - [`constrained-rho-families-work-02.md`](./constrained-rho-families-work-02.md)
@@ -29,8 +32,14 @@ the full $\rho$ local-ladder conjecture is not required for this program.
   — compact pre-closure theory-agent packet, retained as provenance for
   R42–R45; now superseded.
 - [`prompts/post-singleton-2026-07-16.md`](./prompts/post-singleton-2026-07-16.md)
-  — current compact packet for independent generalization beyond singleton
-  bridges.
+  — preserved compact packet for independent generalization beyond singleton
+  bridges; use the repository-wide IA state template for a new theory pass.
+
+The governing repository-wide program is
+[`../integer-admissibility-directions.md`](../integer-admissibility-directions.md).
+Prime-local development of E1 now lives in
+[`../prime-local-coordination/`](../prime-local-coordination/); this workspace
+retains the canonical R47--R54 theorem stack and E1 empirical source.
 
 ## Upstream Foundations
 

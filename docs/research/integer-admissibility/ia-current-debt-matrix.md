@@ -1,108 +1,96 @@
 # Integer Admissibility — Current Debt Matrix
 
-Date: 2026-07-17
+Date: 2026-07-18
 
-Status: canonical interim debt register; not a proof claim
+Status: canonical live debt register under the accepted resonant-extension
+framework; not a proof claim
 
-This matrix is the compact status companion to
+This matrix is the compact companion to
 [`integer-admissibility-directions.md`](./integer-admissibility-directions.md).
-It distinguishes global IA closure debts from optional module debts and from
-the narrower AB parent-anchor proof.  Results and formal proof files remain
-authoritative for theorem statements.
+Results and proof files remain authoritative for theorem statements.
 
 ## 1. Global Closure Chain
 
 | ID | Required statement | Current status | Governing source / next evidence |
 |---|---|---|---|
-| IA-G1 | A hypothetical least-period nontrivial cycle has a primitive word, $D>0$, $u>1.375\times10^{11}$, every coordinate at least $2^{71}$, a near-critical row, and satisfies the torus closure identity. | **Imported/proved package.** The odd-count bound is conditional on Barina's verification through $2^{71}$. | Hercher, Barina, Layer 0, F6, and the torus closure theorem. |
-| IA-G2 | One canonical maximum-walk AB-floor root retains the complete integer-admissibility test. | **Proved.** Divisibility at one root propagates to all rotations. | Constrained-$\rho$ F1–F4 and R4. |
-| IA-G3 | Canonical rooted candidates admit an exact legal bridge and weighted-loss representation. | **Proved.** | Constrained-$\rho$ R1, R6, and R8. |
-| IA-G4a | The zero bridge cannot encode a least-period nontrivial positive integer cycle. | **Proved.** Knight excludes the coprime upper-Christoffel word; the non-coprime word is imprimitive. | Constrained-$\rho$ F7. |
-| IA-G4b | The full AB minimum-coordinate loss splits into canonical rooted loss plus root-competition loss and obeys the cycle-facing basin inequality. | **Proved exact identity and necessary inequality.** | Constrained-$\rho$ R14–R15. |
-| IA-G4c | Every nonzero legal bridge has exact first-defect valuation, arithmetic-band pinning, and first-loss-cylinder pinning; an early-return contact cut has an exact pinned prefix-completion residual and support reduction. | **Proved.** The modulus does not by itself force a large least representative. | Constrained-$\rho$ R16–R19. |
-| IA-G4d | Exclude every legal singleton bridge. | **Closed conditional on Barina.** R42 excludes noncoprime rows exactly; R43–R44 exclude coprime rows using dual resultants, explicit onset $n=3423$, and CB-R8 finite coverage; R45 combines them. | Constrained-$\rho$ R42–R45 and cycle-bounds CC-R11/CB-R8. |
-| IA-G4e | Propagate the closed singleton mechanism to one interval and two laminar tokens. | **Open; now the primary sparse AB gate.** R35 gives exact source superposition, but inverse-gauge minima and arithmetic interaction may be rank-specific. | Seek a geometric cofactor, two-source resultant/elimination, or finite interaction classification. |
-| IA-G4f | On a proved rank-two family, the generalized algebraic/clearance gate and quarter/modular integer-supply set have empty intersection. | **Open higher-rank interface.** No such interface is needed for singleton closure. | Use clearance, quarter, ABC, or RLL only after a proved rank-two import. |
-| IA-G4g | At the F8-pinned quarter suffix, split an integral candidate into terminal lift overflow or a carry-free suffix. | **Proved for $n\ge505$.** WU-R10--WU-R11 turn overflow into a macroscopic bridge rise and explicit rooted-loss fraction; WU-R12 confines every above-threshold survivor's carries to the closing prefix. WU-R13--WU-R14 separately compress first-loss depth $e\ge B$ to an address zero run and at most one forced word per row. | The high-floor premise is not supplied uniformly by Barina's $2^{71}$ basin: $2^{71}/m_A\to0$. Remaining debts are the forced-row audit, control of $\tau_B-B$, and arithmetic classification of the early-depth/prefix lift language. |
-| IA-G5 | The combined obstruction holds on the imported cycle-facing domain $u>1.375\times10^{11}$. | **Open.** No smaller speculative onset is required. Introduce a separate onset only if the algebra naturally demands one. | Uniform theorem, preferably along continued-fraction or determinant rays. |
-| IA-G6 | The total loss forces some cycle coordinate below a uniform finite cutoff $X$. | **Open symbolic interface.** The available final instantiation is $X=X_{\mathrm{known}}=2^{71}$, but the response theorem should not depend on that numerical value. | Total rooted-plus-rotation response followed by a finite closure certificate. |
-| IA-G7 | Discharge any domain below the onset of the eventual uniform theorem. | **Conditionally closed by imported results** whenever the theorem begins at or below $u=1.375\times10^{11}$. | A new finite certificate is needed only for an onset above the Hercher odd-count threshold. |
+| IA-G1 | A hypothetical least-period nontrivial cycle has a primitive word, $D>0$, $u>1.375\times10^{11}$, every coordinate at least $2^{71}$, a near-critical row, and satisfies torus closure. | **Imported/proved package.** The odd-count bound is conditional on Barina's verification. | Hercher, Barina, cycle bounds, F6, torus closure. |
+| IA-G2 | One canonical maximum-walk AB-floor root retains the complete integer-admissibility test. | **Proved.** | F1--F4 and R4. |
+| IA-G3 | Every canonical candidate has an exact legal bridge, rooted loss, total-loss split, and residue representation; every final positive-cycle profile is globally lift-zero/carry-free and has an all-root reciprocal-cut band with an exact sliding closure measure. | **Proved.** | R1, R6, R8, R14--R17, WU-R19--WU-R20, and RBN-R1--RBN-R2. |
+| IA-G4a | Exclude the zero bridge. | **Proved.** | F7. |
+| IA-G4b | Exclude every legal singleton bridge. | **Closed conditional on Barina.** | R42--R45. |
+| IA-G4c | Exclude the first higher-rank arithmetic families. | **Partly closed.** One coprime Knight interval is excluded by R52; one bridge interval, two laminar tokens, and two Knight intervals remain open. | Prove $D\nmid R_2(Q_J)$ for every legal two-Knight cap using R54; retain complementary and off-diagonal routes only as fallbacks. |
+| IA-G4d | Localize every nonzero bridge by first-loss depth. | **Proved through the WU split.** | R16--R17 and WU-R13--WU-R17. |
+| IA-G4e | Reduce the late branch $e_{\mathrm{loss}}\ge B$ to bounded arithmetic complexity or close it directly. | **Open.** WU-R14 leaves at most one forced word per row and WU-R18 closes scalar prefix exhaustion, but no deterministic reduction follows. | Derive Christoffel/Ostrowski recurrences for the forced reciprocal pair and prove bounded-rank factorization, weight failure, or return failure. |
+| IA-G4f | Reduce the early branch $e_{\mathrm{loss}}<B$ to bounded arithmetic complexity or close it directly. | **Open.** WU-R17 gives a finite binary-to-ternary progression and WU-R18 gives its suffix-numerator interface. | Extract a bounded Knight/mixed-radix circuit; use the six-part SP-R13 connector only if the exact population lands there. |
+| IA-G4g | Use terminal overflow to force exclusion. | **Superseded on the final cycle branch.** WU-R19 proves $\upsilon_j=\kappa_j=0$ at every phase for $n\ge505$. | Retain WU-R10--WU-R12 and WU-R15 only for nonintegral or intermediate populations. |
+| IA-G5 | Prove exact arithmetic nonvanishing on every localized residual family. | **Open.** RBN-R3 gives the exact tame distinguished/off-diagonal decomposition and RBN-R4 gives a clean factor-degree sufficient criterion, but neither supplies a uniform prime selector. | First prove the canonical R54 $R_2$ theorem for two-Knight caps by RBN-R4 where possible; use RBN-R3 or wild-prime analysis only on surviving shared-factor families, then extend only to circuits produced by IA-G6. |
+| IA-G6 | Force every admissible nonzero legal bridge into a bounded-rank cap or explicitly bounded local Laurent circuit. | **Open central architecture debt.** RE-R6 unifies the class; WU-R19--WU-R20 remove final carry/root ambiguity; RBN-R1--RBN-R2 supply many synchronized cuts and a positive cost, but no complexity-reduction theorem is proved. | Define an exact repayment span or equivalent localization object and prove isolatable $\Rightarrow$ bounded circuit, diffuse $\Rightarrow$ macroscopic Green/closure cost. |
+| IA-G7 | Extend the obstruction uniformly over $u>1.375\times10^{11}$. | **Open.** | Continued-fraction, semiconvergent, or determinant-ray recurrence. |
+| IA-G8 | Force a coordinate below a symbolic finite basin cutoff and instantiate $X_{\mathrm{IA}}=2^{71}$. | **Open symbolic interface.** | Total loss or direct arithmetic exclusion, followed by the imported finite closure. |
+| IA-G9 | Discharge a finite interval below an eventual theorem onset. | **Conditionally closed** if the onset is at or below the imported odd-count threshold. | New certificate only if the uniform theorem starts later. |
 
-The intended closure is now
+## 2. Master-Framework Results And Remaining Audit Debt
 
-```math
-\begin{aligned}
-u>1.375\times10^{11}
-&\Longrightarrow
-\text{uniform algebraic obstruction or some coordinate below }2^{71},
-\\
-u\le1.375\times10^{11}
-&\Longrightarrow
-\text{imported cycle exclusion}.
-\end{aligned}
-```
+| ID | Audit target | Status |
+|---|---|---|
+| IA-F1 | Define $\mathfrak o(w)\in\operatorname{coker}A_w$ without colliding with necklace notation and prove the canonical carry-class relation. | **Proved by RE-R1.** The bounded canonical $\kappa$ is a distinguished representative of the lift-independent class. |
+| IA-F2 | Prove the exact equivalence between divisibility and integral unipotent splitting of the triangular monodromy. | **Proved by RE-R2** for splitting over the original filtered integral lattice. |
+| IA-F3 | Promote the lifted determinant identity $\mathfrak h_t=nt-uj_t=r_t+uL_t$ with the exact R47 transform. | **Proved by RE-R3,** including the unit factor $3^{u-1}$. |
+| IA-F4 | Prove the coprime arithmetic quotient and exact Laurent-ideal membership formulation; then define the finite-exponent relation map $\Phi_{n,u,S}$ or integral syzygy module on which circuit/Graver claims are meaningful. | **Quotient and ideal theorem proved by RE-R4.** The exponent window $S$, legality, and conformal-generation theorem remain open. |
+| IA-F5 | Relate the $n$-phase physical operator to R35's $u$-phase mechanical Green operator by explicit elimination and diagonal gauge. | **Proved by RE-R5.** Zero elimination is unimodular; the bridge gauge is integral on $\Lambda_L=D_L^{-1}\mathbb Z^u$, not generally on the standard lattice. |
+| IA-F6 | Formulate the noncoprime cyclotomic components integrally and recover R46/R48/R53. | **Open synthesis audit.** |
 
-If a theorem requires a larger onset, only the intervening finite domain needs
-a new certificate. No genuine Layer 0 survivor row is a default compute target.
+RE-R1--RE-R6 complete IA-F1--IA-F5 and prove the class-level organizing
+theorem.  IA-F6 and every representative-level inverse or exclusion theorem
+remain open.
 
-## 2. Sparse Canonical-Loss Debts
+## 3. Structural And Arithmetic Debts
 
-| ID | Statement or family | Current status | Role |
-|---|---|---|---|
-| IA-S1 | Universal nonzero-bridge and support walls. | **Proved** (R7, R10). | Bounds the family complexity at each arithmetic band. |
-| IA-S2 | Exact one-interval and two-token syndromes. | **Proved** (R11); compressed exact/modular evaluator implemented. | First sparse residue families. |
-| IA-S3 | Singleton primitivity and canonical rerooting. | **Proved** (R12–R13). | Removes two formal rank-one filters. |
-| IA-S4 | The least positive canonical bridge is always singleton. | **Open, permanently optional under the present route.** | R32 supplies exact row-level singleton/rank-two exhaustiveness when needed. |
-| IA-S5 | R16–R17 extract the universal power of two; singleton, interval, and rank-two syndromes constrain the remaining odd cofactor and pinned band representative. | **Universal valuation proved; odd-part and representative analysis open.** | Continued-fraction/determinant-ray recurrence and small-representative exceptions. |
-| IA-S6 | Prefix pinning, suffix pinning, rooted loss, root competition, and residual carry/contact constraints combine to span the surviving width. | **Open; central mechanism question.** | Route from IA-G4d–e to the total wall. |
+| ID | Statement or family | Current role |
+|---|---|---|
+| IA-S1 | Universal bridge/support walls and exact level-set decomposition. | **Proved.** Family localization infrastructure. |
+| IA-S2 | Exact one-interval and two-token rooted syndromes. | **Proved.** Inputs to rank-two arithmetic. |
+| IA-S3 | R47/R50 compression for arbitrary coprime bridges. | **Proved but still $u$-scale without plateau control.** |
+| IA-S4 | Canonical $R_2$ nondivisibility for two Knight intervals, then the remaining rank-two families. | **Open P0 arithmetic debt with strong finite support.** PLC-E1 has $D\nmid R_2$ on all `738,963` caps and $a_p\le b_p$ on all `2,064,674` local records. RBN-R4 reduces clean killers to modular shared-factor/factor-degree control; RBN-R3 decomposes the tame residual depth into distinguished and off-diagonal sums. $R_3$, wild primes, complementary deficiency, and the `73` shared switches are residual structure. |
+| IA-S5 | Noncoprime zero-component and two-defect classification. | **Open P0 arithmetic debt.** |
+| IA-S6 | Uniform bound on $C_B=v_2(\chi_B)$ after the cap. | **Open P0 localization debt.** Empirical genericity is not a theorem. |
+| IA-S7 | Exact WU-R17/SP-R13 population connector. | **Open conditional specialization.** Activate only if the complexity reduction lands in the SP population. |
+| IA-S8 | WU-R17's finite range has empty intersection with exact suffix-numerator, return, and active-interval constraints. | **Open conditional specialization.** WU-R18 supplies the exact interface, not a general low-complexity theorem. |
+| IA-S9 | General legal circuit/Graver or Hensel-skeleton inverse theorem. | **Reserved.** Circuit work requires a finite exponent lattice and legality theorem. Hensel work requires exact break, carry-state, cost, normalization, row-family, and asymptotic definitions before any probe. |
+| IA-S10 | Every admissible nonzero bridge forces a bounded-rank cap or explicitly bounded Laurent circuit. | **Open P0 structural debt.** This is the accepted low-complexity handoff to IA-S4. |
+| IA-S11 | Define a cut-invariant repayment span, or an equivalent exact object, on the RBN-R1 all-root band and prove an isolation/cost dichotomy sufficient for IA-S10. | **Open P0 formulation and structural debt.** RBN-R1--RBN-R2 provide cut freedom and additive positive mass, but neither defines repayment nor bounds bridge complexity. |
 
-## 3. AB Parent-Anchor Channel Reconciliation
+## 4. Demoted Or Optional Modules
 
-The canonical merged proof
-[`ab-obstruction-proof-full.md`](./ab-mechanical-obstruction-proof/ab-obstruction-proof-full.md)
-controls theorem citation.  Its AB no-cycle conclusion remains conditional.
+| Module | Proved input | Current role |
+|---|---|---|
+| Singleton Green response | R34--R36. | Completed structural model; not a closure priority after R45. |
+| Terminal overflow | WU-R10--WU-R12 and WU-R15. | Off-branch tool only; WU-R19 makes positive lift impossible on the final cycle branch. |
+| ABC parent-anchor | Exact local clearance, transport, and contact identities; canonical merged proof retains debts. | Local Archimedean/sign module only after exact coverage. |
+| Selector phase | SP-R1--SP-R37 in their stated scopes. | Candidate arithmetic/interval endpoint for WU-R17; no reuse without coverage. |
+| RLL | Exact transfer, monodromy, plateau, and repayment results. | Optional rigidity module after an import theorem. |
+| Forced-suffix density | WU-E3 finite failures. | Demoted until a deterministic identity replaces statistical parity drift. |
+| Raw support or locking | WU-E1 non-mechanisms. | Not a universal proof coordinate. |
+| Uniform two-interval Mahler size | ER9 counterexamples. | Closed as a standalone route; exact divisibility remains open. |
 
-| Debt | Later-document claim | Canonical merged-proof status | Reconciled repository status |
-|---|---|---|---|
-| Lemma N / N.a–N.b | `abc-layer2-results.md` and `abc-layer2-proof-sequence.md` present a row upper-approximant proof. | Listed open in L2-D10 and the final debt table. | **Claimed proved in later extraction; canonical integration and hypothesis audit pending.** Do not treat as closed in the merged theorem. |
-| Lemma P / P.a | Later results and proof sequence present the parent-anchor top-cut congruence. | Listed open in L2-D13 and the final debt table. | **Claimed proved in later extraction; canonical convention/integration audit pending.** Do not treat as closed in the merged theorem. |
-| LB | Partial upper-sign and exact-contact sub-branches are proved. | Lower transport/source-mass, drift-spike, and small-row closure remain required. | **Open.** |
-| B0 | Later panels strongly support the determinant-one baseline inequality. | $\Psi_0\le0$ remains a named closure hypothesis. | **Open; data-supported.** |
-| TC | Source dominance is available non-strictly in parts of the chain. | Primitive strictness or harmless imprimitive equality classification remains required if used. | **Open/conditional.** |
-| I01 | General cycle-to-parent-anchor coverage is not supplied by Layer 0. | Required for the formal global corollary, but not for the narrow hypothesis that the AB word itself is a cycle word. | **Open globally; out of scope for the narrow AB-channel theorem.** |
+## 5. Current Work Order
 
-Consequently:
+1. Resolve IA-S4 by proving $D\nmid R_2(Q_J)$ for every legal two-Knight cap,
+   first through RBN-R4's modular factor-degree criterion and then through
+   RBN-R3/wild-prime analysis only on the residual shared-factor families.
+2. Formulate IA-S11 on the RBN-R1 band and prove the weakest isolation/cost
+   dichotomy that advances IA-S10.
+3. Attack IA-S10: state and prove the weakest exact general-bridge to
+   bounded-circuit reduction.
+4. Use the WU late/early split, reciprocal band, sliding closure mass, and
+   Christoffel/Green structure only as candidate engines for IA-S10.
+5. Activate IA-S7--IA-S8 only if the reduced population maps exactly to SP;
+   otherwise derive the appropriate bounded Knight or mixed-radix circuit.
+6. Extend arithmetic to other rank-two and noncoprime families only when
+   IA-S10 produces them.
+7. Complete IA-F6 only where it compresses an active noncoprime family.
+8. Reintroduce optional modules only under a proved connector.
 
-- AB Layer 0 and Layer 1 results may be cited under their proved hypotheses.
-- Individual proved Layer 2 identities and sub-branches may be cited directly.
-- The AB mechanical necklace, equivalently the zero bridge, **is excluded**
-  for least-period nontrivial cycles by F7 using Knight plus primitivity.
-- The canonical ABC parent-anchor proof remains conditional and must not be
-  cited as the proof of that exclusion.
-- The AB parent-anchor channel is a reusable obstruction module, not the IA
-  program architecture.
-
-## 4. Optional Closure Modules
-
-| Module | Proved input | Missing interface or closure | Program role |
-|---|---|---|---|
-| ABC parent-anchor | Exact parent, clearance, Green-response, and several contact/transport identities. | Canonical debts above; no arbitrary-word coverage and no theorem yet maps the R31 cap factor into these coordinates. | Candidate structured sign module only after an explicit interface places a constrained family in its proved scope. |
-| Carry / closure gap | Exact parity-cylinder residues, bounded carry sources, periodic closure-gap recurrence, and WU-R10--WU-R12 terminal overflow/carry-free-suffix split. | Classify the prefix lift excursions and connect their phase-carry polynomial to a resultant or R24--R26 cross-determinant obstruction. | Arithmetic coordinate for IA-G4; WU-R7 is a syzygy that transfers R47 only after R47 admissibility is imposed. |
-| Low-entry / selector | F8 gives explicit low entry at the canonical bridge root: $m_A<0.211n^{14.3}$, with canonical lift-zero onset $n=91$ and quarter-cap onset $n=505$; R20–R25 turn cap validity into a ternary zero block and exact no-lift cylinder match; R26 expresses downstream prefix completion by $\Xi(U,V)$; WU-R11 converts later lift overflow into quantitative loss; WU-R13--WU-R14 force the depth-$e\ge B$ branch. | Quantify mechanical address continuation and exclude or classify the unique forced completion. The basin lower bound alone does not supply WU-R12's high relative floor. | Established aligned interface with an exact deterministic late-depth candidate. |
-| RLL | Exact local transfer, monodromy, plateau, and selected repayment results. | An import theorem placing an unresolved original word into a proved RLL family. | Optional rigidity/comparison module; full RLL is unnecessary. |
-| Finite computation | Exact canonical censuses, width panels, compressed Christoffel and interval evaluators. | The $n\le256$ R32/quarter/R33 round is complete: all rows are below the basin ceiling and no standard-pair node had $b=0$. A hot-row-scale computation still lacks a scalable exact predicate. | Neutral evidence only; no survivor-scale search before the quarter interface or a compressed hot-row evaluator is proved. |
-
-## 5. Current Proposed Work Order
-
-1. Use R35's exact superposition to study the inverse gauge, cyclic minimum,
-   and arithmetic gate for one interval and two laminar tokens.
-2. Seek a rank-two geometric cofactor or two-source resultant/elimination.
-3. Apply quarter, R33, carry, clearance, ABC, or RLL only under a proved
-   rank-two interface.
-4. Use R32 only as a finite-front family router under its hypotheses.
-5. State the basin cutoff symbolically in new obstructions and instantiate a
-   numerical certificate only at final closure.
-
-Theory status changes belong here, in the governing results/proof file, and in
-the theory-result index.  Computation summaries must report outcomes without
+Theory-status changes belong here, in the governing results/proof file, and
+in the theory result index.  Computation summaries report outcomes without
 choosing the program architecture.
