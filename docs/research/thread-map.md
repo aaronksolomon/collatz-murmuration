@@ -17,11 +17,13 @@ RE-R1--RE-R6 now prove the class-level master package: obstruction/carry,
 integral monodromy splitting, lifted height, the coprime arithmetic quotient,
 and physical-to-weighted-Green compression. WU-R19--WU-R20 further prove
 global phasewise lift-zero/zero carry and reciprocal quarter-cylinder contact
-on the final positive-cycle branch. RBN-R1--RBN-R4 extend this to an all-root
+on the final positive-cycle branch. RBN-R1--RBN-R5 extend this to an all-root
 linear reciprocal-cut band, an exact sliding closure measure, tame
-distinguished-root norm decomposition, and a clean factor-degree obstruction.
-The remaining difficulty is an exact reduction from a general legal bridge to
-bounded arithmetic complexity and a uniform prime selector for its cap.
+distinguished-root norm decomposition, a clean factor-degree obstruction, and
+the corrected tame residue-field separation of the two off-diagonal norm
+shadows. The remaining difficulty is an exact reduction from a general legal
+bridge to bounded arithmetic complexity and a uniform prime selector for its
+cap.
 
 The fixed-row representation remains one canonical maximum-walk AB-floor
 bridge with exact weighted loss and one required residue modulo $2D$.  The
@@ -29,9 +31,12 @@ zero bridge is excluded.  R42--R45 exclude every legal singleton bridge,
 conditional on Barina's verified basin, and R52 excludes one low-rank coprime
 Knight interval. The main arithmetic target is now the canonical R54 theorem
 $D\nmid R_2(Q_J)$ for two Knight intervals. PLC-E1 verifies it on all
-`738,963` legal cases through $n=60$ and has $a_p\le b_p$ on all `2,064,674`
-local records; `R_3`, complementary resultants, and the `73` switches are
-fallback structure.
+`738,963` legal cases through $n=60$.  The corrected `2,064,674` local
+records have both strict valuation directions, so no $R_2$/$R_3$ ordering
+survives.  Every tested cap nevertheless has a common deficient prime power
+for both resultants.  The direct $R_2$ theorem remains first as the simplest
+sufficient gate; the common-prime paired statement, complementary resultants,
+and the `73` switches are fallback structure.
 WU-R13--WU-R17 supply the parallel first-loss localization: late candidates
 are Hensel-windowed and forced, while early candidates lie in an exact finite
 binary-to-ternary progression.  WU-R18 closes the proposed scalar
@@ -55,7 +60,8 @@ needed only if the theorem naturally begins above that imported threshold.
 
 The first arithmetic target is PLC-E1-supported $R_2$ nondivisibility, now
 starting with RBN-R4's modular factor-degree gate and reserving RBN-R3's
-off-diagonal sums for the tame residual family. The central structural target
+off-diagonal sums and RBN-R5's paired residue-field separation for the tame
+residual family. The central structural target
 sends every admissible nonzero bridge to a bounded-rank cap or local circuit;
 a cut-invariant repayment span on RBN-R1's band is the current sharpest
 formulation opportunity. WU-R17/SP-R13, WU-R18, Green, first-defect, and

@@ -475,13 +475,18 @@ E1 now exhausts all `738,963` legal two-Knight caps through $n=60$.  Every
 complementary gcd lies below $D$, but `73` modulus-relevant root switches show
 that the complementary gcd is not the exact Knight fiber.  PLC-E1 further
 verifies $D\nmid R_2$ and $D\nmid R_3$ separately for every cap in this finite
-domain. It also has $a_p\le b_p$ on all `2,064,674` local records, with
-`18,108` strict cases. This selects the canonical R54 statement
-$D\nmid R_2$ as the first arithmetic target; $R_3$ and complementary
-prime-local deficiency are fallbacks.
+domain.  The corrected `2,064,674` local records have `18,093` cases with
+$a_p<b_p$, `18,035` with $a_p>b_p$, and `2,028,546` equalities, so neither
+resultant is uniformly locally stronger.  Every tested cap nevertheless has
+a common deficient prime power for both resultants.  The canonical R54
+statement $D\nmid R_2$ remains the first arithmetic target as the simplest
+sufficient one-resultant gate; the common-prime paired statement, $R_3$, and
+complementary prime-local deficiency are fallbacks.
 
 1. Prove $D\nmid\operatorname{Res}(Q_J,X^u-2)$ for every legal two-Knight cap.
-2. If that route meets a precise obstruction, prove
+2. If that route meets a precise obstruction, seek the stronger finite-data
+   inspired statement that some $p^e\parallel D$ satisfies both
+   $v_p(R_2(Q_J))<e$ and $v_p(R_3(Q_J))<e$, or prove
    $D\nmid\gcd(\operatorname{Res}(Q_J,X^u-2),
    \operatorname{Res}(Q_J,X^n-3))$ for every legal two-Knight cap.  It is
    enough to find one $p^e\parallel D$ at which the smaller resultant

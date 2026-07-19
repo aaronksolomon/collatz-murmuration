@@ -79,9 +79,10 @@ not confined to one inverse route.
   build a switch micro-atlas only if the simpler statements fail.  PLC-E1
   verifies both single-resultant nondivisibility statements on all `738,963`
   caps, so one-resultant theory now precedes switch classification.
-- [x] Added 2026-07-18 — Audit the PLC-E1 local-depth relation. On all
-  `2,064,674` records, $a_p\le b_p$; the proposed dual-resultant equivalence is
-  false, and the canonical $R_2$ projection is the sharper finite target.
+- [x] Added 2026-07-18 — Audit and correct the PLC-E1 local-depth relation.
+  On all `2,064,674` records, both strict directions occur, so no ordering
+  between $a_p$ and $b_p$ survives.  The canonical $R_2$ projection remains
+  the first target only as the simplest sufficient one-resultant gate.
 - [x] Added 2026-07-18 — Prove and promote WU-R19 global phasewise lift-zero
   and zero carry and WU-R20 reciprocal quarter-cylinder contact; preserve the
   superseded first-defect priority and current low-complexity/one-resultant
@@ -89,8 +90,12 @@ not confined to one inverse route.
 - [x] Added 2026-07-18 — Open the contained reciprocal-band/local-norm theory
   round with one self-contained work ledger and one result file; audit and
   promote the all-root reciprocal band, sliding closure measure, tame
-  distinguished-root norm decomposition, and factor-degree killer as
-  RBN-R1--RBN-R4.
+  distinguished-root norm decomposition, factor-degree killer, and corrected
+  tame residue-field diagonal/off-diagonal decomposition as RBN-R1--RBN-R5.
+- [x] Added 2026-07-18 — Classify the paired killer sets on the complete
+  PLC-E1 domain.  Every one of the `738,963` caps has a common deficient prime
+  power for $R_2$ and $R_3$; retain this as strong finite evidence for a
+  symmetric paired theorem, not as a uniform result.
 - [ ] Added 2026-07-18 — Define a cut-invariant repayment span, or an
   equivalent exact localization object, on the RBN-R1 band and prove the
   weakest isolation/cost dichotomy that sends nonzero legal bridges toward a

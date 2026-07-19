@@ -18,7 +18,7 @@ across three populations that must not be conflated:
 2. integer-supplied trajectory windows satisfying a declared return filter;
 3. the adversarial high-floor tail, including sparse bridges and singletons.
 
-The active directions are in
+The retained module directions are in
 [`word-floor-exclusion-directions.md`](./word-floor-exclusion-directions.md).
 Sequential proof development belongs in the append-only
 [`word-floor-exclusion-work.md`](./word-floor-exclusion-work.md) ledger.
@@ -32,6 +32,9 @@ The thread hands off to
 contains exact modular interfaces for the hardest known near-AB bridge
 families. Further word-class expansion is deferred unless a new modular or
 return-loss mechanism can consume it.
+
+Repository-wide priority and module roles are governed by the
+[`current IA directions`](../integer-admissibility-directions.md).
 
 ## Scope discipline
 

@@ -167,12 +167,20 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   active work ledger first.  Promote it into current directions only after it
   has been explicitly reviewed and accepted as established program direction
   by the user or by a later requested synthesis.
+- Treat strategy reconciliation as a separate, user-initiated operation.
+  Between explicit reconciliation points, record theory work in the designated
+  work ledger, results file, and any directly required proof or result-index
+  entry only.  Do not ripple ordinary theory pushes into canonical directions,
+  debt matrices, priorities, root TODOs, state packets, READMEs/navigation, or
+  other high-level summaries.  Those documents may intentionally remain stale
+  while a research thread develops.  A request to record or promote results
+  does not itself authorize a strategy/document-stack reconciliation.
 - After a theory return, check notation, hypotheses, dependencies, and overlap
   with existing results before promotion.  Put established mathematics and
-  strong bounded computational results in the relevant results file; proof
-  derivations in proof files; current strategy in one directions file; live
-  closure debts in the appropriate debt/TODO register; and every new named
-  proved result in `docs/research/theory-result-index.md`.
+  strong bounded computational results in the relevant results file, proof
+  derivations in proof files, and every new named proved result in
+  `docs/research/theory-result-index.md`.  Update strategy, debt, TODO, state,
+  and navigation documents only during an explicit reconciliation pass.
 - For a major program reset, first preserve a compact dated snapshot of the
   received synthesis and claim statuses.  Then update current directions,
   debts, navigation, and TODOs without rewriting earlier append-only work
@@ -228,6 +236,10 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   and priorities, and link the governing work/results/proof files.  Update them
   in place as strategy changes, date and label their status, and archive
   superseded directions rather than leaving multiple files marked current.
+- For fast-moving IA strategy, keep the canonical root directions path as a
+  stable pointer to sequential files under `integer-admissibility/directions/`.
+  Maintain one active epoch with its debts embedded; freeze superseded epochs,
+  and reconcile broader research summaries only at an explicit checkpoint.
 
 ---
 

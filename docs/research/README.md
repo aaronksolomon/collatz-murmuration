@@ -186,10 +186,11 @@ Topic subfolders (each has its own `README.md`):
   the legal two-Knight family; complementary and off-diagonal routes are
   fallbacks.
 - `integer-admissibility/reciprocal-band-norm/` contains the current
-  cross-front round in one work ledger and one results file. RBN-R1--RBN-R4
+  cross-front round in one work ledger and one results file. RBN-R1--RBN-R5
   prove the all-root reciprocal-cut band, sliding closure measure, tame
-  distinguished-root norm decomposition, and clean factor-degree criterion;
-  the repayment-span/complexity connector remains open.
+  distinguished-root norm decomposition, clean factor-degree criterion, and
+  corrected paired residue-field separation; the repayment-span/complexity
+  connector remains open.
 - `integer-admissibility/wall-unification/` is the proved lift, carry,
   first-loss, Hensel, and binary-to-ternary localization source through
   WU-R18, plus WU-R19 global carry-free and WU-R20 reciprocal

@@ -1100,6 +1100,14 @@ directions are false on the finite domain.  The largest prime factor of $D$
 is a shared killer in all but one cap, but the depth data do not select one
 norm projection over the other.
 
+The paired-killer refinement defines
+$K_2(J)=\{p^e\parallel D:a_p<e\}$ and
+$K_3(J)=\{p^e\parallel D:b_p<e\}$.  Every one of the `738,963` caps has
+$K_2(J)\cap K_3(J)\ne\varnothing$; the common-killer count ranges from `1`
+to `6`.  In particular, each of the `48` incomparable cap-gcd pairs still has
+a prime power deficient for both resultants.  This is an exact finite
+common-prime statement, not an all-row theorem.
+
 - canonical result:
   [`constrained-rho-families-emp-results.md`](./integer-admissibility/constrained-rho-families/constrained-rho-families-emp-results.md)
   (E1), with prime-local refinement in
@@ -1108,7 +1116,9 @@ norm projection over the other.
 - exact tool and focused tests: `tools/probe_two_knight_resultants.py` and
   `tests/test_probe_two_knight_resultants.py`, plus
   `tools/probe_two_knight_prime_local.py` and
-  `tests/test_probe_two_knight_prime_local.py`
+  `tests/test_probe_two_knight_prime_local.py`, plus
+  `tools/probe_paired_norm_killer_sets.py` and
+  `tests/test_probe_paired_norm_killer_sets.py`
 - raw row summaries, switched-component witnesses, progress, logs, and
   detached reproduction command: linked from E1; the cap-by-prime-power
   tables and single-resultant run are linked from PLC-E1

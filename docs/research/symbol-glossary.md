@@ -54,6 +54,10 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $\Lambda_L$ | Weighted bridge lattice | IA resonant-extension framework | $D_L^{-1}\mathbb Z^u$ in RE-R5; the exact integral home of the bridge-gauged obstruction class.  Inclusion from $\mathbb Z^u$ induces an abstract cokernel isomorphism but does not preserve simple representatives. |
 | $\mathcal G_a$ | Mechanical odd-phase Green operator | Canonical AB-rooted IA | $(\mathcal G_az)_i=2^{a_i+1}z_{i+1}-3z_i$.  R35 gives its positive Green response; RE-R5 supplies its standard/weighted-lattice relation to $A_w$. |
 | $\mathcal P_L(Y)$ | Coprime Knight Laurent section | Canonical AB-rooted IA | $\sum_tY^{-(r_t+uL_t)}$ from R47; integer admissibility is its vanishing at the Knight unit modulo $D$. |
+| $H_r^{\mathrm K}(L)$ | Knight-order bridge height | Central bridge | $L_{\pi(r)}$ when $r_t=tz\bmod u$ and $\pi$ is the inverse permutation.  The superscript distinguishes this height profile from the ABC additive run source $H_i$. |
+| $K(L)$, $M(L)$ | Knight plateau rank and bridge height | Central bridge | Number of maximal linear constant-height intervals of $H^{\mathrm K}(L)$ and $\max_rH_r^{\mathrm K}(L)$. |
+| $Q_L^\partial$ | Canonical boundary polynomial | Central bridge | $\partial_u\mathbf d(L)$ for the dyadic profile $d_r(L)=2^{M(L)-H_r^{\mathrm K}(L)}$.  It is the collision-free degree-$<u$ endpoint circuit attached to a coprime legal bridge. |
+| $\mathcal V_L$ | Positive dense bridge representative | Central bridge | $\sum_{r=0}^{u-1}d_r(L)X^{u-1-r}$.  In $\mathbb Z[X]/(X^u-2)$, $Q_L^\partial=(X-1)\mathcal V_L$. |
 | $\rho(w)$ | Translation numerator | Rooted branch composition | Unique integer satisfying $2^nT_w(x)=3^u x+\rho(w)$. |
 | $\rho_j(w)$ | Phase-$j$ translation numerator | Cyclic profiles | Translation numerator of rotation rooted at phase $j$. |
 | $(\rho_j(w))_j$ | Translation-numerator profile | Cyclic profiles | A necklace has this profile, not a single rotation-invariant $\rho$. |
@@ -64,6 +68,10 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $\beta_{\mathrm{rec}}$ | Reciprocal-band edge constant | IA reciprocal-band round | $\log_2(3/2)/\log_2 3=1-1/\log_2 3$ in RBN-R1. The limiting all-root reciprocal-band width is $1-2\beta_{\mathrm{rec}}$. |
 | $\lambda_j^{\mathrm{cl}}$ | Phase closure mass | IA reciprocal-band round | $\log_2(1+1/(3X_j))$ on an odd phase and $0$ on an even phase. The superscript avoids the deprecated bare $\lambda$ notation for $\log_2 3$. |
 | $\mathscr E_j(B)$ | Sliding closure mass | IA reciprocal-band round | Sum of $\lambda_s^{\mathrm{cl}}$ over the cyclic length-$B$ window rooted at $j$; RBN-R2 gives its complement, mean, derivative, and reciprocal-cylinder formulas. |
+| $B_Q$ | Integral repayment quotient | IA reciprocal-band round | Unique degree-$<u$ polynomial satisfying $Q\equiv(2X^z-3)B_Q\pmod{X^u-2}$ when $Q(\gamma)\equiv0\pmod D$; RBN-R7. |
+| $W_2$, $W_3$ | Repayment Green inverses | IA reciprocal-band round | Explicit geometric-series inverses giving $DB_Q=[QW_2]_{X^u=2}$ and the dual $DC_Q=-[QW_3]_{X^n=3}$ in RBN-R7. |
+| $s_Q$, $H_Q$ | Circuit support and coefficient height | IA reciprocal-band round | $s_Q=\#\{r:q_r\ne0\}$ and $H_Q=\max_r|q_r|$ for the reduced circuit $Q=\sum_rq_rX^r$. |
+| $\ell_3(Q)$, $\ell_2(Q)$ | Repayment zero spans | IA reciprocal-band round | Longest cyclic zero-coefficient run in the Knight $3$-adic order or the dual $2$-adic order; RBN-R8--RBN-R9. |
 | $R_j$ | Cylinder residue | Integer supply | Canonical residue modulo $2^n$ for rooted word $w^{(j)}$. |
 | $Q_j$ | Lift-zero return quality | Near-return screens | $+\infty$ when the least cylinder representative itself returns; large finite when it nearly returns. Not the general integral-cycle criterion when the fixed point has a positive lift. |
 | $\mathfrak d_j$ | Integral-lift defect | IA return screens | Distance from $T_{w^{(j)}}(R_j)-R_j$ to $D\mathbb Z_{\ge0}$; zero exactly when the rooted rational fixed point is a positive integer. |

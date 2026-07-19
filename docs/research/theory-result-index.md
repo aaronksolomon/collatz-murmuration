@@ -1801,6 +1801,199 @@ Canonical source:
   Hence a divisor $p\mid D$ with $\mu_p(u,2)>z$ kills every legal cap of
   degree at most $z$ in the row.
 
+- **All-prime diagonal/off-diagonal decomposition and degree budget
+  (RBN-R5).** — *Common-factor and coprimality statements proved for every
+  coprime row and every $p\mid D$; degree-budget and valuation consequences
+  remain tame.*  If
+  $\overline\gamma$ is the Knight root, then in every residue characteristic
+
+  ```math
+  \gcd_{\mathbb F_p[X]}(X^u-2,X^n-3)=X-\overline\gamma.
+  ```
+
+  For
+
+  ```math
+  G_{2,p}=\gcd(\overline Q,X^u-2),
+  \qquad
+  G_{3,p}=\gcd(\overline Q,X^n-3),
+  ```
+
+  the distinguished factor $X-\overline\gamma$ occurs in both exactly when
+  $\overline Q(\overline\gamma)=0$.  After removing one common copy, the two
+  remaining gcds are coprime, even at wild primes.  Also
+  $p\mid R_q(Q)$ iff $\deg G_{q,p}>0$ for $q=2,3$.  At tame primes their
+  degrees obey the corrected off-diagonal factor-degree budget and give the
+  exact clean-depth and switch-fill consequences stated in the source.  The
+  theorem does not extend RBN-R3's wild Hensel-depth formulas.
+
+- **Modulus-prime linear factor and row-gate vacuity (RBN-R6).** — *Proved
+  for every coprime row and every prime $p\mid D$.*  The Knight unit gives
+
+  ```math
+  X-\overline\gamma\mid X^u-2,
+  \qquad
+  X-\overline\gamma\mid X^n-3
+  \quad\text{in }\mathbb F_p[X].
+  ```
+
+  Hence both binomials have least irreducible factor degree $1$.  In
+  particular, RBN-R4's row-wide condition $\mu_p(u,2)>z$ cannot hold at a
+  modulus prime when $z>0$.  The cap-specific clean-gcd criterion survives;
+  useful factor-degree refinements must remove the distinguished factor or
+  control its intersection with the cap.
+
+- **Exact integral repayment quotient and content test (RBN-R7).** — *Proved
+  for coprime positive-$D$ rows.*  In
+  $A=\mathbb Z[X]/(X^u-2)$, multiplication by $h=2X^{n-u}-3$ has cyclic
+  cokernel $\mathbb Z/D\mathbb Z$.  Thus Knight admissibility is equivalent
+  to the unique integral quotient $Q\equiv hB_Q\pmod{X^u-2}$.  The explicit
+  Green inverse $W_2$ satisfies $hW_2=D$ in $A$, giving
+  $DB_Q=[QW_2]_{X^u=2}$ and an exact coefficient-content test at every
+  divisor of $D$.  The dual quotient gives the corresponding $R_3$ statement
+  and both exact norm quotients.
+
+- **Sparse repayment-span obstruction (RBN-R8).** — *Proved for coprime
+  positive-$D$ rows.*  If the nonzero coefficients of $Q$ are $3$-adic
+  units, an admissible Knight-ordered zero span of length $\ell_3(Q)$ forces
+  $\|B_Q\|_\infty\ge3^{\ell_3(Q)}$ and
+
+  ```math
+  \frac D{2^n}<\frac{2s_QH_Q}{3}3^{-\ell_3(Q)}.
+  ```
+
+  The dual odd-coefficient statement gives the analogous $2$-adic span
+  bound.
+
+- **Row-uniform sparse-circuit inequality (RBN-R9).** — *Proved in the
+  coprime IA strip using imported explicit two-logarithm estimates of Laurent
+  and Gouillon.*  Every
+  admissible primitive circuit satisfies
+
+  ```math
+  \ell_3(Q)\log3
+  <\mathcal L_m(u)+\log\left(\frac{4s_QH_Q}{3}\right),
+  ```
+
+  with the explicit Laurent constants stated in the source.  Gouillon's
+  asymptotic refinement forces $s_Q=\Omega(u/\log u)$ for admissible
+  height-one caps.
+
+- **Uniform two-Knight-cap exclusion (RBN-R10).** — *Proved using RBN-R9;
+  its cycle-domain specialization imports Hercher.*  For every legal
+  two-Knight cap,
+
+  ```math
+  u\ge15{,}430
+  \Longrightarrow Q_J(\gamma)\not\equiv0\pmod D.
+  ```
+
+  Hence none is integer admissible on a row capable of supporting a
+  hypothetical nontrivial cycle.  More generally, an admissible height-one
+  cap on that domain needs at least $5{,}091{,}963$ Knight intervals.  This
+  is direct Knight nonvanishing, not either stronger standalone resultant
+  nondivisibility statement.
+
+- **Plateau-endpoint compression and cost alternative (RBN-R11).** — *Exact
+  compression proved; cost conclusion proved under primitive endpoint
+  coefficients.*  A $K$-plateau nonnegative Knight height profile compresses
+  to an explicit endpoint polynomial with support at most $K$ and height at
+  most $2^{M+1}$.  When every nonzero endpoint coefficient is a $3$-adic
+  unit, fixed $K$ forces
+  $M\ge(\log_2 3)u/K-O_K((\log u)^2)$.
+
+- **Auxiliary exact repayment decompositions (RBN-R12a--RBN-R12d).** —
+  *Proved under their displayed hypotheses.*  These are the folded two-wall
+  Smith quotient and sign constraints, reciprocal dense-positive norm
+  representatives, the uniform $J=\{1,3\}$ cyclotomic two-cap exclusion, and
+  the $d=\gcd(n,u)>1$ reduced-block cokernel decomposition.  The last does
+  not absorb the separate noncoprime cofactor $S_d$.
+
+### 3.1c Central bridge results
+
+Canonical source:
+[`central-bridge-results.md`](integer-admissibility/central-bridge/central-bridge-results.md).
+
+- **Singleton counterfamily to the universal loss bounds (CBF-R1).** —
+  *Proved.*  For every $u\ge4$, the coprime positive-$D$ row
+  $(n,u,z)=(2u-1,u,u-1)$ has the legal singleton bridge $L_u=e_2$ with
+
+  ```math
+  K(L_u)=3,
+  \qquad
+  M(L_u)=1,
+  \qquad
+  \Delta_{\mathrm{AB}}^{\mathrm{root}}(L_u)=4\cdot3^{u-3},
+  \qquad
+  \Delta_{\mathrm{rot}}(L_u)=0,
+  ```
+
+  while $M_{u,u-1}=2\cdot4^{u-1}-3^{u-1}$.  Hence the normalized ratios in
+  the original universal IA-02/C2 and IA-02/C3 legal-bridge conjectures tend
+  to zero.  Those formulations are false for every absolute positive
+  constant.  The family is not integer admissible, so the result does not
+  preclude a theorem restricted to the admissible/high-complexity residual
+  branch.
+
+- **Exact maximum-root census through $n=22$ (CBF-C1).** —
+  *Computer-assisted proved on the declared finite domain.*  Across every
+  maximum-walk root of every gap necklace in the coprime positive-$D$ IA
+  strip through $n=22$, after removing zero bridges, the census contains
+  `72,168` records in `19` rows.  It finds no A1 support or height failure,
+  exact boundary-evaluation/quotient equivalence throughout, and no nonzero
+  integer-admissible record.  The latter makes the A1 admissibility implication
+  and B3 packing counts vacuous rather than positive evidence.
+
+- **Canonical boundary isomorphism and legality decoder (CBF-R2).** —
+  *Proved for coprime positive-$D$ rows in the IA strip $0<z<u$.*  The dyadic
+  Knight profile has a unimodular boundary map $\partial_u$ with an explicit
+  cumulative-sum inverse.  Its canonical polynomial $Q_L^\partial$ has
+  support exactly $K(L)$, content one, exact $2$-adic and odd-prime boundary
+  valuations, and vanishes at the Knight unit modulo $D$ exactly when
+  $D\mid F(L)$.  The inverse conditions characterize legal bridge
+  polynomials relative to the fixed row.
+
+- **Nested legal layers, coarea, and Green pairing (CBF-R3).** — *Proved.*
+  Every bridge is a strictly nested stack of legal binary superlevel bridges,
+  every nonzero bridge satisfies $M(L)\le K(L)-2$, and the boundary polynomial
+  is their exact dyadic endpoint sum.  Exact weighted and unweighted coarea,
+  rooted-loss summation-by-parts, near-flat mechanical-weight, and two-order
+  boundary identities follow.
+
+- **Positive representative and full-support repayment (CBF-R4).** —
+  *Proved; orbit conclusions are cycle-conditional.*  The dense positive
+  polynomial $\mathcal V_L$ has the same distinguished and residue-field
+  obstruction as $Q_L^\partial$.  Under admissibility its RBN-R7 quotient is
+  positive and recovers the odd orbit with exact dyadic valuations.  For a
+  least-period cycle, $B_{Q_L^\partial}$ is nonzero at all $u$ exponents, and
+  the forced resultant quotient transfers to either positive response.
+
+- **All-gap packing and plateau-rank obstruction (CBF-R5).** — *Proved for
+  least-period admissible bridges.*  All source-free Knight arcs contribute
+  simultaneous $3$-power lower bounds to every $\ell^p$ repayment norm.  In
+  particular,
+
+  ```math
+  3^{\lceil u/K\rceil-1}
+  <\frac{2}{3\delta}\left((K+1)2^{K-2}-K\right),
+  ```
+
+  and $\log(1/\delta)=o(\sqrt u)$ forces
+  $K(L)\ge(\sqrt{\log_2 3}-o(1))\sqrt u$.
+
+- **Constant-coefficient repayment energy (CBF-R6).** — *Proved under
+  admissibility.*  Scaling Knight coefficients by $2^{r/u}$ converts the
+  repayment recurrence to one constant-coefficient cyclic operator.  Its
+  exact Fourier spectrum, Dirichlet energy, and positive boundary-work
+  identity force at least one of the $K(L)$ source boundaries to carry the
+  average total repayment work.
+
+- **Low-height positive repayment and octave ordering (CBF-R7).** — *Proved
+  for least-period admissible bridges.*  Repayment sign changes require a
+  source coefficient of magnitude at least five.  Hence $M(L)\le2$ forces
+  coefficientwise positive repayment, equivalently the scaled odd orbit is
+  strictly Knight-ordered inside one factor-two interval.
+
 ### 3.2 Triangular address and shadow
 
 Canonical source:

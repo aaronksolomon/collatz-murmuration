@@ -49,7 +49,7 @@ scope is phasewise lift-zero/carry-free and has reciprocal quarter-cylinder
 contact. They remove final carry and root synchronization from the proof path;
 they do not force bounded bridge complexity.
 
-RBN-R1--RBN-R4 add four established interfaces:
+RBN-R1--RBN-R5 add five established interfaces:
 
 1. every phase lies below an explicit orbit ceiling;
 2. an asymptotically linear band of cuts is reciprocal at every root and
@@ -59,6 +59,9 @@ RBN-R1--RBN-R4 add four established interfaces:
    off-diagonal sums;
 4. a prime with no modular shared cap factor, in particular with least factor
    degree exceeding the cap degree, kills the canonical $R_2$ resultant.
+5. at tame primes, the two binomial fibers share exactly the distinguished
+   Knight factor, and the cap gcds have coprime off-diagonal parts after that
+   factor is removed.
 
 These results sharpen the two ends of the proof architecture but do not
 provide the general bridge-to-cap connector.
@@ -103,10 +106,13 @@ Its Occam ladder now targets the canonical R54 resultant $R_2$ before simple
 prime selectors, complementary norms, or off-diagonal machinery.
 
 PLC-E1 verifies on the same finite domain that both single resultants are
-individually nondivisible by $D$ for every cap. Moreover $a_p\le b_p$ on all
-`2,064,674` local records, with `18,108` strict cases. The first theory task is
-therefore the canonical R54 statement $D\nmid R_2(Q_J)$; this is finite
-evidence, not a uniform result.
+individually nondivisible by $D$ for every cap.  The corrected `2,064,674`
+local records have `18,093` cases with $a_p<b_p$, `18,035` with $a_p>b_p$,
+and `2,028,546` equalities, so neither resultant is uniformly locally
+stronger.  Every cap nevertheless has at least one prime power deficient for
+both resultants.  The first theory task remains the canonical R54 statement
+$D\nmid R_2(Q_J)$ because it is the simplest sufficient one-resultant gate;
+all of these counts are finite evidence, not uniform results.
 
 1. Prove
    $D\nmid\operatorname{Res}(Q_J,X^u-2)$ for every legal two-Knight cap,
@@ -114,8 +120,11 @@ evidence, not a uniform result.
    $\gcd_{\mathbb F_p}(\overline Q,X^u-2)=1$.  RBN-R4 reduces this to the
    sufficient factor-degree condition $\mu_p(u,2)>\deg Q$.
 2. On the residual shared-factor family, use RBN-R3's exact tame
-   decomposition $a_p=\min(e,d_p+s_{2,p})$; isolate wild primes separately.
-3. If this route meets a precise obstruction, prove the sufficient weaker statement
+   decomposition $a_p=\min(e,d_p+s_{2,p})$ and RBN-R5's residue-field
+   diagonal/off-diagonal separation; isolate wild primes separately.
+3. If this route meets a precise obstruction, first seek the finite-data
+   inspired common-prime paired statement that some $p^e\parallel D$ is
+   deficient for both resultants.  The sufficient weaker statement is
    $D\nmid\gcd(\operatorname{Res}(Q_J,X^u-2),
    \operatorname{Res}(Q_J,X^n-3))$.
 4. Seek one deficient prime power $p^e\parallel D$, either by direct Laurent
