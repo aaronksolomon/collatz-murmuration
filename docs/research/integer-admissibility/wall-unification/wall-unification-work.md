@@ -1152,3 +1152,375 @@ The canonical broad promotion is IA-ER2 in
 `integer-supply-attrition-survey.md` gives the cross-program comparison and a
 minimum reporting schema for future probes. The direction-neutral state
 packet imports the compact empirical picture.
+
+## Entry 15: Fourth Theory Return — Transverse Three-Channel Funnel
+
+**Status: audited 2026-07-18; WU-R15--WU-R16 promoted; two focused compute
+panels implemented and authorized by the user's request.**
+
+The return argues against extending the existing broad censuses. It separates
+the remaining wall problem into three channels:
+
+1. terminal overflow, where ascent phases carry more mechanical weight than
+   arbitrary phases;
+2. late first loss without overflow, where the mechanical address continuation
+   is an exact Hensel valuation and WU-R14 leaves one forced word per row;
+3. early first loss, where the historical low-entry, hard-band,
+   interval/progression, and bounded HSE-certificate gates should be studied at
+   their intersections rather than replaced by one global rarity parameter.
+
+Two exact theorem chains survive repository-side checking. First, if
+$d=\gcd(n,u)$, an ascent phase has $0\le r_t\le z-d$. Summing the exact
+mechanical residue distribution gives
+
+```math
+\pi_0(t)
+>
+c_{\mathrm{asc}}(n,u)
+=
+\frac{2^{1-(z-d)/u}(1-2^{-d/u})}{\Lambda_{n,u}d}.
+```
+
+The first arrivals across a rise of $H$ therefore lose more than
+$c_{\mathrm{asc}}(H-1+2^{-H})$. Applied to WU-R11, this tends to
+$\ln3/3$ on near-critical coprime rows and is promoted as WU-R15. This is a
+stronger overflow inverse theorem, not a new row-uniform lower bound on a
+hypothetical cycle floor.
+
+Second, with $M=M_{u,z}$ and $R_B=R_{\mathrm{AB}}(B)$,
+
+```math
+\chi_B=\frac{M-DR_B}{2^B}
+```
+
+is integral and
+
+```math
+C_B=\tau_B-B=\min\{n-B,v_2(\chi_B)\}.
+```
+
+Combining this identity with WU-R13 gives $e-B\le C_B$ and at most
+$\lceil u(C_B+1)/n\rceil$ first-loss indices. The terminal cap, omitted from
+the return's shorthand $C_B=v_2(\chi_B)$, is explicit in promoted WU-R16.
+The observed maximum $C_B=8$ among only `130` prior records is correctly
+treated as compatible with the generic $2$-adic null rather than evidence for
+a universal constant.
+
+The accepted immediate computation is deliberately narrower than the full
+request list. `tools/probe_wall_hensel_quotients.py` measures exact $C_B$ tail
+counts, record growth, row arithmetic, and odd Hensel residues on declared
+dense, logarithmic, and catalog panels. The existing forced-completion tool now
+also records required and realized suffix density plus the first
+maximum-walk violation relative to the quarter cut. Both tools stream durable
+rows and progress metadata.
+
+Margin decomposition is next once the exact historical input populations and
+progression conventions are bound to one tool. HSE template extraction is
+also retained as a high-value follow-on, but the existing length-$90$ CSV
+stores only one chosen partition per record; a valid set-cover calculation
+must first emit the full candidate-template incidence relation. No canonical
+IA directions file is changed by this entry. The user should review the
+three-channel funnel after the focused panels return.
+
+## Entry 16: Hensel-Tail And Forced-Localization Compute Round
+
+**Status: completed 2026-07-18; factual compute entry; WU-E3 extended and
+WU-E4 promoted.**
+
+The exact Hensel panel contains `9,548` records: `4,748` generic
+maximal-positive-$D$ rows plus all `26` eligible catalog rows, each at caps
+$\alpha=0.10$ and $0.25$. The generic population is dense through $n=5000$
+and logarithmically sampled through $n=10^6$. No valuation is terminally
+censored. The tail counts are
+
+| $c$ | $C_B\ge c$ | observed rate | $2^{-c}$ |
+|---:|---:|---:|---:|
+| 1 | 4,682 | 0.49036447 | 0.5 |
+| 2 | 2,315 | 0.24245915 | 0.25 |
+| 4 | 585 | 0.061269376 | 0.0625 |
+| 6 | 142 | 0.014872225 | 0.015625 |
+| 8 | 46 | 0.0048177629 | 0.00390625 |
+| 10 | 10 | 0.0010473398 | 0.0009765625 |
+| 12 | 1 | 0.00010473398 | 0.00024414062 |
+
+The maximum is $C_B=12$ at $(4533,2860)$ with the quarter cap, compared with
+$\log_2(9548)=13.22\ldots$. The generic capwise maxima are `11/12`; the
+catalog maxima are `8/3`. This exact finite record closely follows the generic
+nonzero $2$-adic tail and contains no linear-scale continuation. It proves no
+$O(\log n)$ or constant bound.
+
+The forced-localization rerun covers the same `26` catalog rows as WU-E3. All
+still fail weight, all final return defects remain negative, and only `1/26`
+roots is maximum-walk. Forced-suffix odd densities range from
+`0.486600161769` to `0.511316872428`; required density deficits range from
+`0.119341563786` to `0.144297654354`. For the `25` maximum-walk failures, the
+first violation is `0.601040n` to `0.749923n` after the quarter cut. Thus the
+panel does not expose a bounded join-local failure; its dominant weight
+mismatch tracks the generic one-half parity benchmark.
+
+Artifacts and detached reproduction are recorded in:
+
+- `working_data/wall_unification/hensel_quotients_dense5000_log1e6_20260718.md`;
+- `working_data/wall_unification/forced_localization_1e6_20260718.md`.
+
+The completed round raises the relative value of the early-branch
+intersection work. Capacity/phase margin decomposition and full HSE
+template-incidence extraction remain the next neutral computations. Directly
+extending the forced-word weight panel is lower value unless a deterministic
+drift interface is first proposed.
+
+## Entry 17: Fifth Theory Return — Corrected First-Loss Transport Scope
+
+**Status: audited 2026-07-18; Codex's prefix-weight objection retracted;
+WU-R17 promoted; selector identification remains open.**
+
+The return correctly identifies a missing R17 hypothesis in the prior audit.
+For an arbitrary phase, a length-$e_p$ mechanical prefix need not have $p$
+one-bits. But a legal first positive bridge phase satisfies
+$a_{p-1}=1$. With mechanical odd positions
+
+```math
+\nu_t
+=
+t+\left\lfloor\frac{tz}{u}\right\rfloor
+=
+\left\lfloor\frac{tn}{u}\right\rfloor,
+```
+
+this gives $\nu_p-\nu_{p-1}=2$. Since $e_p=\nu_p-1$, the prefix through
+physical position $e_p-1$ contains exactly $\nu_0,\ldots,\nu_{p-1}$ and hence
+exactly $p$ one-bits. The earlier row-$(19,12)$, phase-$3$ counterexample has
+$a_2=0$ and is outside the legal first-loss hypotheses.
+
+Combining this prefix-weight fact with R17 and F8 gives an explicit finite
+parameterization
+
+```math
+x=R(U_{\mathrm{loss}})+2^{e_{\mathrm{loss}}}s
+```
+
+and exact transport
+
+```math
+T_{U_{\mathrm{loss}}}(x)
+=
+H(U_{\mathrm{loss}})+3^{p_{\mathrm{loss}}}s.
+```
+
+A fixed continuation $V$ selects $s=s_V+2^{|V|}t$ and yields endpoint step
+$3^{p_{\mathrm{loss}}+|V|_1}$. This chain is promoted as WU-R17.
+
+The return also correctly reverses the population-inclusion requirement. If
+$\mathcal E$ is the exact connector-valid population and $\mathcal H$ the
+historical tested population, reuse of a zero-hit result requires
+
+```math
+\mathcal E\subseteq\mathcal H,
+```
+
+or a direct map from every exact candidate to a tested interval. The reverse
+inclusion is insufficient.
+
+No selector theorem is promoted. Identification with SP-R13 still requires
+the same entrance coordinate, cyclic segment and orientation, odd-count
+equality, base-residue agreement, finite-range agreement, and transport of
+the same harmful target interval. The capacity/phase hierarchy and HSE
+cautions from the previous audit survive unchanged.
+
+## Entry 18: Accepted Resonant-Extension Reframe And WU Handoff
+
+**Status: accepted program synthesis on 2026-07-18; no theorem-status change.**
+
+The user accepted the cross-program assessment that WU-R1--WU-R17 are best
+organized as structural and arithmetic realizations of one cyclic integral
+extension, while the proposed resonant inverse theorems remain under audit.
+Wall unification therefore becomes the proved localization/carry source stack
+inside the canonical IA directions rather than a separate candidate program
+awaiting review.
+
+The accepted immediate use of this workspace is:
+
+1. construct the six-part WU-R17/SP-R13 commuting diagram;
+2. combine WU-R17's finite $s$-range with the partial-closure lower corridor;
+3. derive a Christoffel recurrence for $\chi_B$ before extending Hensel-tail
+   computation;
+4. retain WU-R15 overflow as a conditional branch theorem until a uniform
+   high-relative-floor premise is proved;
+5. do not pursue forced-suffix density or raw signed-support compression
+   without a new deterministic interface.
+
+The accepted decision and evidence boundary are preserved in
+[`../resonant-extension/snapshots/ia-resonant-extension-program-reset-2026-07-18.md`](../resonant-extension/snapshots/ia-resonant-extension-program-reset-2026-07-18.md).
+
+## Entry 19: Empirical-Result Workspace Naming Correction
+
+The empirical-result audit moved the selector-phase evidence formerly labeled
+IA-ER1--IA-ER2 into its matching workspace. Current documents cite
+SP-ER1--SP-ER2 in
+`../selector-phase/selector-phase-emp-results.md`. Earlier entries retain the
+former labels and path as historical provenance.
+
+## Entry 20: Exact Closure-Budget Reduction And Durable Rerun
+
+**Status: WU-R18 proved; WU-E3 finite scope extended on 2026-07-18.**
+
+The follow-up theory pass corrected the proposed partial closure test to an
+exact sign identity.  For a length-$B$ mechanical prefix $U$ with weight $k$
+and cylinder pair $(R,H)$,
+
+```math
+\mathscr E(U;R)-\varepsilon
+=
+\log_2\frac{3^{u-k}H}{2^{n-B}R}.
+```
+
+Thus the sign is certified by one integer comparison.  The mechanical
+one-position formula also gives
+
+```math
+\mathscr E(U;R)
+<
+\frac{k2^{\varepsilon}}{3R\ln2},
+```
+
+so the received scalar exhaustion inequality requires
+$R<k2^{\varepsilon}/(3\varepsilon\ln2)$.  The derivation was audited and
+promoted as WU-R18.
+
+The repository-native probe `tools/probe_wall_closure_budget.py` reran the
+exact comparison on the WU-E3 panel: all `26` positive-$D$ catalog rows at
+five caps, or `130` records.  Every record has
+$3^{u-k}H<2^{n-B}R$.  The quarter-cap
+$\log_2(\mathscr E/\varepsilon)$ diagnostic ranges from
+`-368.3690692817003` to `-75461.48588940738`, and the same run reproduces the
+forced-completion deficits `-146` through `-29399`.
+
+Artifacts are:
+
+- `working_data/wall_unification/closure_budget_1e6_20260718.csv`;
+- `working_data/wall_unification/closure_budget_1e6_20260718.json`;
+- `working_data/wall_unification/closure_budget_1e6_20260718.md`;
+- `working_data/wall_unification/closure_budget_1e6_20260718.stdout.log` and
+  `.stderr.log`;
+- `working_data/run_wall_closure_budget_20260718.zsh`.
+
+The scalar late-prefix exhaustion route is closed in its proposed form.
+Partial closure remains available as a coupled coordinate in the early
+WU-R17 meeting problem; no deterministic forced-suffix discrepancy theorem
+follows from WU-R18 or the finite panel.
+
+## Entry 21: WU-R18 Sharp Bound And Suffix Interface
+
+**Status: theory follow-up audited on 2026-07-18; WU-R18 strengthened without
+changing WU-E3's finite scope.**
+
+The completed master-module audit sharpened the theoretical part of WU-R18.
+For the lower-mechanical prefix, put $\delta=\varepsilon/u$.  Its exact
+geometric numerator estimate is
+
+```math
+\frac{\rho(U)}{3^k}
+\le
+\frac{2^{k\delta}-1}{3(2^\delta-1)}.
+```
+
+Therefore scalar exhaustion requires
+
+```math
+R
+\le
+\frac{2^{k\delta}-1}
+{3(2^\delta-1)(2^\varepsilon-1)},
+```
+
+which sharpens the earlier coarse threshold.
+
+More importantly, if a suffix $V$ of length $N=n-B$ and weight $v=u-k$
+returns $H$ to $R$, then
+
+```math
+2^NR-3^vH=\rho(V),
+\qquad
+\mathscr E(U;R)+\mathscr E(V;H)=\varepsilon.
+```
+
+Thus a positive valid suffix forces
+$\mathscr E(U;R)<\varepsilon$ tautologically.  This does not turn partial
+closure into a universal exclusion; it identifies the correct surviving
+interface.  The cross-determinant must be the numerator of the same legal
+suffix that also meets the itinerary, return, canonical-root, first-loss,
+address, and carry requirements.  Current directions replace the former
+“partial-closure lower corridor” wording by this exact suffix-numerator
+membership problem.
+
+## Entry 22: Occam Audit — Global Carry-Free And Reciprocal Contact
+
+**Status: theory return audited 2026-07-18; WU-R19--WU-R20 promoted; proposed
+first-defect dichotomy adopted as direction, not theorem.**
+
+The theory return identified a short global orbit bound that had not been
+extracted from F8. At the canonical root, F8 gives the positive integer
+$x<2^B$ for $B=\lceil n/4\rceil$. Since
+
+```math
+T_b(q)+1\le\frac32(q+1)
+```
+
+for both branches and $2^B<(4/3)^n$, every cyclic phase is below $2^n$.
+Thus every phase equals its least full-cylinder residue and
+
+```math
+\upsilon_j=\kappa_j=0
+```
+
+pointwise. This is promoted as WU-R19. It demotes positive-lift excursion and
+signed-carry cancellation on the final positive-cycle branch, without forcing
+the canonical bridge $L$ to vanish.
+
+The proposed reciprocal formulation also survives, and needs only F8:
+splitting the canonical word at $B$ gives
+
+```math
+\mathcal C(U)=(x,y),
+\qquad
+\mathcal C(V)=(y,x).
+```
+
+F8 supplies both $x=R(U)$ and the singleton suffix entrance $y=R(V)$; exact
+return supplies the reverse endpoint. This is promoted as WU-R20.
+
+The accepted research consequence is to seek a first-bridge-defect contact
+dichotomy. A short repayment should produce a bounded Knight or mixed-radix
+circuit; a long or diffuse repayment should force excessive positive Green
+cost. This is an open program statement, not a result. WU-R14 remains the
+late deterministic branch, while WU-R17--WU-R18 are the early finite-contact
+interface. The PLC-E1 one-resultant finding supplies the highest-traction
+current arithmetic model for the short branch.
+
+The received synthesis and audited status split are preserved in
+[`../snapshots/ia-occam-contact-reframe-2026-07-18.md`](../snapshots/ia-occam-contact-reframe-2026-07-18.md).
+
+## Entry 23: Low-Complexity Path Supersedes The Dichotomy Priority
+
+**Status: strategy correction accepted 2026-07-18; WU-R19--WU-R20 unchanged.**
+
+The user superseded Entry 22's first-defect repayment dichotomy as the
+governing proof architecture after a stronger interpretation of PLC-E1. The
+current target is now the simpler composition
+
+```math
+\text{general legal bridge}
+\Longrightarrow
+\text{low-complexity cap or local circuit}
+\Longrightarrow
+\text{one-resultant exclusion}.
+```
+
+WU-R19's global carry-free theorem and WU-R20's reciprocal cylinder contact
+remain proved and useful. First-defect, Green, Christoffel, and cylinder tools
+are now evaluated primarily as possible ways to prove the first arrow. The
+short-versus-long repayment statement remains a candidate reduction lemma,
+not the accepted top-level pathway.
+
+The current snapshot is
+[`../snapshots/ia-low-complexity-one-resultant-reframe-2026-07-18.md`](../snapshots/ia-low-complexity-one-resultant-reframe-2026-07-18.md).

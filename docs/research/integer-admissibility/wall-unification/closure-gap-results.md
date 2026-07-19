@@ -88,4 +88,9 @@ on a positive-denominator row.
 
 ## Provenance
 
-These identities were developed in the archived Step 3 closure notes, especially `archive/step3-closure-cocycle-proof-sequence.md`. This note promotes only the elementary exact statements into the current results layer and uses the terminology fixed by `docs/research/symbol-glossary.md`.
+These identities were developed in the archived Step 3 closure notes,
+especially
+[`step3-closure-cocycle-proof-sequence.md`](../archive/step3-closure-cocycle-proof-sequence.md).
+This note promotes only the elementary exact statements into the current
+results layer and uses the terminology fixed by
+`docs/research/symbol-glossary.md`.

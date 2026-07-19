@@ -1,11 +1,13 @@
 # Integer-Admissibility Wall Unification Results
 
 Status: canonical exact-results note for audited wall-unification results  
-Date: 2026-07-17
+Date: 2026-07-18
 
 This file promotes the verified algebra connecting parity-cylinder carries,
 canonical bridge weights, and coprime Knight order. It does not claim a
-complete integer-admissibility obstruction.
+complete integer-admissibility obstruction. The parity-cylinder residue,
+carry alphabet, and periodic closure-gap recurrence are imported from
+[`closure-gap-results.md`](./closure-gap-results.md).
 
 ## 1. Setup
 
@@ -892,19 +894,616 @@ is the canonical maximum-walk root with first defect depth $e\ge B$, and
 *By WU-R13 for the prefix, parity-cylinder uniqueness modulo $2^B$, and F8's
 exact suffix pin $y_B=R(V)<2^{n-B}$.*
 
-## 9. Open Interfaces
+## 9. Ascent-Weighted Overflow And Hensel Localization
 
-The verified results leave three primary debts:
+### WU-R15 — Ascent-weighted terminal overflow wall
 
-1. classify the prefix lift-excursion language in WU-R12 and connect it to
-   R24--R26 or the ungrouped WU-R7 phase polynomial;
-2. determine whether $\tau_B-B=o(n)$ on the cycle-facing row families and
-   audit the unique WU-R14 completion on every computationally feasible row;
-3. identify any additional localized family on which signed Knight support is
-   useful; uniform compression already fails in the exact $n\le18$ census;
-4. determine the row families on which minimum-root locking is useful, without
-   treating it as a universal selector.
+**Status: Proved under WU-R11's hypotheses.** Put $d=\gcd(n,u)$,
+$r_t=tz\bmod u$, and
+
+```math
+c_{\mathrm{asc}}(n,u)
+=
+\frac{
+2^{1-(z-d)/u}(1-2^{-d/u})
+}{
+\Lambda_{n,u}d
+}.
+```
+
+Every bridge ascent phase $L_t=L_{t-1}+1$ satisfies
+
+```math
+\boxed{\pi_0(t)>c_{\mathrm{asc}}(n,u).}
+```
+
+Consequently, a bridge rise of $H$ forces
+
+```math
+\boxed{
+\frac{\Delta(L)}{M_{u,z}}
+>
+c_{\mathrm{asc}}(n,u)(H-1+2^{-H}).
+}
+```
+
+In particular, terminal lift overflow forces the same bound with
+$H=H_{\text{tail}}$. Along near-critical coprime rows with
+$\Lambda_{n,u}\to1$,
+
+```math
+c_{\mathrm{asc}}(n,u)
+(H_{\text{tail}}-1+2^{-H_{\text{tail}}})
+\longrightarrow
+\frac{\ln3}{3}
+=0.366204\ldots.
+```
+
+**Proof.** The mechanical weights have the exact form
+
+```math
+\omega_t
+=3^{u-1}2^{t\epsilon/u-r_t/u}.
+```
+
+An ascent crosses an edge with mechanical increment $a_{t-1}=1$. Hence
+$r_{t-1}+z\ge u$ and $r_t=r_{t-1}+z-u$. Since every $r_t$ is a multiple of
+$d$, an ascent has $0\le r_t\le z-d$, so
+
+```math
+\omega_t\ge3^{u-1}2^{-(z-d)/u}.
+```
+
+The residues $r_t$ run through $0,d,\ldots,u-d$, each $d$ times, and therefore
+
+```math
+\sum_{t=0}^{u-1}2^{-r_t/u}
+=
+\frac{d}{2(1-2^{-d/u})}.
+```
+
+Since $2^{t\epsilon/u}<\Lambda_{n,u}$,
+
+```math
+M_{u,z}
+<
+\Lambda_{n,u}3^{u-1}
+\frac{d}{2(1-2^{-d/u})}.
+```
+
+Division proves the ascent-weight bound. Distinct first arrivals at heights
+$1,\ldots,H$ contribute at least
+$c_{\mathrm{asc}}\sum_{h=1}^H(1-2^{-h})$, giving the loss statement. The
+limit follows from $u/n\to1/\log_2 3$ and
+$H_{\text{tail}}/n\to1/4$. $\square$
+
+Thus WU-R12 remains valid with the stronger sufficient hypothesis
+
+```math
+\frac{F(L)}{M_{u,z}}
+>
+1-
+c_{\mathrm{asc}}(n,u)
+(H_{\text{tail}}-1+2^{-H_{\text{tail}}}).
+```
+
+For a hypothetical cycle, overflow is excluded on every row satisfying
+
+```math
+c_{\mathrm{asc}}(n,u)
+(H_{\text{tail}}-1+2^{-H_{\text{tail}}})
+>
+1-\frac{2^{71}}{m_A}.
+```
+
+This enlarges the deterministic overflow-exclusion range. It does not furnish
+a row-uniform high-floor premise in the deep terminal regime.
+
+### WU-R16 — Hensel quotient and first-loss window
+
+**Status: Proved under WU-R13's setup.** Let $M=M_{u,z}$,
+$R_B=R_{\mathrm{AB}}(B)$, and define the exact Hensel carry quotient
+
+```math
+\chi_B=\frac{M-DR_B}{2^B}\in\mathbb Z.
+```
+
+With the extended convention $v_2(0)=+\infty$, the mechanical address
+continuation is
+
+```math
+\boxed{
+C_B:=\tau_B-B
+=
+\min\{n-B,v_2(\chi_B)\}.
+}
+```
+
+If $U_{\mathrm{AB}}$ is the length-$B$ mechanical prefix with $k$ odd steps,
+$H(U_{\mathrm{AB}})$ its least endpoint, and $A_B/D$ the phase-$B$
+mechanical fixed coordinate, then
+
+```math
+\boxed{
+2^B\bigl(DH(U_{\mathrm{AB}})-A_B\bigr)
+=
+3^k(DR_B-M).
+}
+```
+
+Thus, before the terminal cap,
+$C_B=v_2(DH(U_{\mathrm{AB}})-A_B)$ as well.
+
+Every WU-R13 candidate satisfies
+
+```math
+\boxed{e-B\le C_B,}
+```
+
+and its first positive bridge index $p$ lies in
+
+```math
+\boxed{
+\frac{u(B+1)}n
+\le p<
+\frac{u(B+C_B+2)}n.
+}
+```
+
+Hence the number of possible first-loss indices is at most
+
+```math
+\boxed{
+N_p\le
+\left\lceil\frac{u(C_B+1)}n\right\rceil.
+}
+```
+
+**Proof.** The mechanical rational point follows the mechanical parity word,
+so $R_{\mathrm{AB}}(h)\equiv D^{-1}M\pmod{2^h}$. Its residue remains equal to
+$R_B$ through depth $B+C$ exactly when
+$M-DR_B\equiv0\pmod{2^{B+C}}$, which proves the valuation formula. Applying
+the prefix affine identity to $R_B$ and to $M/D$ proves the transported
+identity. Finally WU-R13 gives $e\le\tau_B$ and
+$e=\lfloor pn/u\rfloor-1$; rearranging the resulting integer inequalities
+gives the displayed interval and count. $\square$
+
+### WU-R17 — First-loss prefix weight and binary-to-ternary transport
+
+**Status: Proved under the R17 first-loss, exact-cycle, and F8 selected-root
+low-entry hypotheses.** Let
+
+```math
+p_{\mathrm{loss}}=\min\{t:L_t>0\},
+\qquad
+e_{\mathrm{loss}}
+=
+\left\lfloor\frac{p_{\mathrm{loss}}n}{u}\right\rfloor-1,
+```
+
+and let $U_{\mathrm{loss}}$ be the length-$e_{\mathrm{loss}}$ prefix of the
+displayed mechanical word. Then
+
+```math
+\boxed{|U_{\mathrm{loss}}|_1=p_{\mathrm{loss}}.}
+```
+
+Put
+
+```math
+R_{\mathrm{loss}}=R(U_{\mathrm{loss}}),
+\qquad
+H_{\mathrm{loss}}=H(U_{\mathrm{loss}}).
+```
+
+Every exact candidate at this first loss has the finite parameterization
+
+```math
+\boxed{
+x=R_{\mathrm{loss}}+2^{e_{\mathrm{loss}}}s,
+\qquad
+0\le s\le
+S_{\mathrm{loss}}
+:=
+\left\lfloor
+\frac{2^B-1-R_{\mathrm{loss}}}{2^{e_{\mathrm{loss}}}}
+\right\rfloor.
+}
+```
+
+The prefix map sends this binary cylinder to the exact ternary progression
+
+```math
+\boxed{
+T_{U_{\mathrm{loss}}}(x)
+=
+H_{\mathrm{loss}}+3^{p_{\mathrm{loss}}}s.
+}
+```
+
+More generally, fix a compatible continuation $V$ of length $m$ and weight
+$v$. There is a unique $s_V\in[0,2^m)$ such that the entrance follows $V$.
+The cell is empty when $s_V>S_{\mathrm{loss}}$; otherwise its candidates are
+
+```math
+s=s_V+2^mt,
+\qquad
+0\le t\le
+\left\lfloor\frac{S_{\mathrm{loss}}-s_V}{2^m}\right\rfloor,
+```
+
+and its endpoint progression is
+
+```math
+\boxed{
+T_V\!\left(H_{\mathrm{loss}}+3^{p_{\mathrm{loss}}}s\right)
+=
+Q_V+3^{p_{\mathrm{loss}}+v}t,
+}
+```
+
+where
+$Q_V=T_V(H_{\mathrm{loss}}+3^{p_{\mathrm{loss}}}s_V)$.
+
+**Proof.** The mechanical odd positions are
+
+```math
+\nu_t
+=t+\left\lfloor\frac{tz}{u}\right\rfloor
+=\left\lfloor\frac{tn}{u}\right\rfloor,
+\qquad
+\nu_t-\nu_{t-1}=1+a_{t-1}.
+```
+
+R16 gives $a_{p_{\mathrm{loss}}-1}=1$. Hence
+$\nu_{p_{\mathrm{loss}}}-\nu_{p_{\mathrm{loss}}-1}=2$, while
+$e_{\mathrm{loss}}=\nu_{p_{\mathrm{loss}}}-1$. Therefore
+$\nu_{p_{\mathrm{loss}}-1}=e_{\mathrm{loss}}-1$, so the prefix positions
+$0,\ldots,e_{\mathrm{loss}}-1$ contain exactly
+$\nu_0,\ldots,\nu_{p_{\mathrm{loss}}-1}$.
+
+R17 pins $x\equiv D^{-1}M_{u,z}\pmod{2^{e_{\mathrm{loss}}}}$, and the
+mechanical cylinder has the same residue. Its least representative is
+$R_{\mathrm{loss}}<2^{e_{\mathrm{loss}}}$, so positivity and F8's
+$x<2^B$ give the finite $s$-range. The prefix affine identity and the proved
+prefix weight give
+
+```math
+T_{U_{\mathrm{loss}}}
+\left(R_{\mathrm{loss}}+2^{e_{\mathrm{loss}}}s\right)
+=H_{\mathrm{loss}}+3^{p_{\mathrm{loss}}}s.
+```
+
+To follow $V$, the entrance must occupy one residue class modulo $2^m$.
+Since $3^{p_{\mathrm{loss}}}$ is invertible modulo $2^m$, this selects a
+unique $s_V\bmod2^m$. Substitution into the affine identity for $T_V$ gives
+the displayed endpoint progression and finite range. $\square$
+
+WU-R17 does **not** identify this endpoint progression with SP-R13's
+historical selector progression. Such an identification still requires:
+
+1. equality of the endpoint and selector entrance coordinates;
+2. the same cyclic segment and orientation;
+3. equality of odd counts
+   $o_{\mathrm{sel}}=p_{\mathrm{loss}}+v$;
+4. base-residue agreement
+   $Q_V\equiv r_Q\pmod{3^{o_{\mathrm{sel}}}}$;
+5. equality of the finite parameter ranges; and
+6. transport of the cycle-facing harmful window to the same active interval.
+
+### WU-R18 — Exact partial closure-budget comparison and mechanical bound
+
+**Status: Exact comparison proved for every positive-$D$ prefix with positive
+cylinder residue; mechanical bounds proved for the displayed lower-mechanical
+prefix.**  Let $U$ have length $B$ and weight $k$, and put
+
+```math
+R=R(U)>0,
+\qquad
+H=H(U)=T_U(R).
+```
+
+Define the partial closure budget
+
+```math
+\mathscr E(U;R)
+=
+\log_2\left(1+\frac{\rho(U)}{3^kR}\right),
+\qquad
+\varepsilon=n-u\log_2 3>0.
+```
+
+Then its comparison with the row excess has the exact integer form
+
+```math
+\boxed{
+\mathscr E(U;R)-\varepsilon
+=
+\log_2\frac{3^{u-k}H}{2^{n-B}R}.}
+```
+
+Consequently,
+
+```math
+\boxed{
+\mathscr E(U;R)<\varepsilon
+\iff
+3^{u-k}H<2^{n-B}R.}
+```
+
+For the lower-mechanical prefix, the one-positions are
+$j_t=\lfloor tn/u\rfloor$, $0\le t<k$.  Put
+
+```math
+\delta=\frac{\varepsilon}{u}.
+```
+
+Then the sharper geometric bound is
+
+```math
+\boxed{
+\frac{\rho(U)}{3^k}
+\le
+\frac{2^{k\delta}-1}{3(2^\delta-1)},}
+```
+
+and hence
+
+```math
+\boxed{
+\mathscr E(U;R)
+\le
+\log_2\left(
+1+
+\frac{2^{k\delta}-1}{3R(2^\delta-1)}
+\right).}
+```
+
+In particular, scalar exhaustion
+$\mathscr E(U;R)\ge\varepsilon$ requires
+
+```math
+\boxed{
+R
+\le
+\frac{2^{k\delta}-1}
+{3(2^\delta-1)(2^\varepsilon-1)}.}
+```
+
+A simpler coarse bound is
+
+```math
+\boxed{
+\mathscr E(U;R)
+<
+\frac{k2^{\varepsilon}}{3R\ln2}.}
+```
+
+and therefore scalar exhaustion also requires
+
+```math
+\boxed{
+R<\frac{k2^{\varepsilon}}{3\varepsilon\ln2}.}
+```
+
+**Proof.**  The affine prefix identity gives
+
+```math
+2^BH=3^kR+\rho(U).
+```
+
+Therefore
+
+```math
+\mathscr E(U;R)
+=\log_2\frac{2^BH}{3^kR},
+\qquad
+\varepsilon=\log_2\frac{2^n}{3^u},
+```
+
+and subtraction proves the exact comparison for arbitrary $U$.  For the
+mechanical prefix,
+
+```math
+\frac{\rho(U)}{3^k}
+=
+\sum_{t=0}^{k-1}\frac{2^{j_t}}{3^{t+1}}.
+```
+
+Since $n/u=\log_2 3+\delta$,
+
+```math
+\frac{2^{j_t}}{3^t}
+\le2^{t\delta}.
+```
+
+Summing the geometric series proves the sharp bound and its necessary residue
+threshold.  Since $t<u$, each summand is also strictly below
+$2^\varepsilon$, giving $\rho(U)/3^k<k2^\varepsilon/3$.  Apply
+$\log_2(1+x)<x/\ln2$ for the coarse form. $\square$
+
+There is an exact suffix interface.  Suppose a continuation $V$ has length
+$N=n-B$, weight $v=u-k$, and returns $H$ to $R$.  Then
+
+```math
+\boxed{
+2^NR-3^vH=\rho(V).}
+```
+
+Defining
+
+```math
+\mathscr E(V;H)
+=
+\log_2\left(1+\frac{\rho(V)}{3^vH}\right),
+```
+
+one has the exact additivity law
+
+```math
+\boxed{
+\mathscr E(U;R)+\mathscr E(V;H)=\varepsilon.}
+```
+
+If $\rho(V)>0$, then necessarily
+$\mathscr E(U;R)<\varepsilon$.  The surviving coupled problem is not the sign
+alone: the exact cross-determinant $2^NR-3^vH$ must belong to the legal suffix
+numerator language and the same $V$ must satisfy itinerary, return, root,
+first-loss, address, and carry constraints.
+
+WU-R18 closes only the proposed scalar exhaustion mechanism.  It does not
+prove an unconditional strict comparison for an abstract cylinder pair,
+bound the forced suffix's deterministic one-count discrepancy, or solve the
+suffix numerator-language membership problem.  Partial closure remains an
+exact coupled interface for an early-branch meeting theorem.
+
+## 10. Global Carry-Free And Reciprocal Contact Reductions
+
+### WU-R19 — Global phasewise lift-zero and carry-free reduction
+
+**Status: Proved for every hypothetical positive integer cycle with
+$n\ge505$.** Work at the canonical maximum-walk root supplied by F8 and put
+
+```math
+B=\left\lceil\frac n4\right\rceil,
+\qquad x=X_0.
+```
+
+Then every phase satisfies
+
+```math
+\boxed{
+0<X_j=R_j<2^n,
+\qquad
+\upsilon_j=0,
+\qquad
+\kappa_j=0.
+}
+```
+
+Consequently $g_j=e_j=0$ and every gap-compressed carry
+$\widehat\kappa_t$ vanishes. This is a phasewise statement: no rerooting is
+needed to locate a lift-zero representative on the final positive-cycle
+branch.
+
+**Proof.** F8 gives the positive integer $x<2^B$, hence $x+1\le2^B$.
+Both accelerated branches obey
+
+```math
+T_b(q)+1\le\frac32(q+1),
+\qquad b\in\{0,1\}.
+```
+
+The elementary residue-class comparison
+
+```math
+2^{\lceil n/4\rceil}<\left(\frac43\right)^n
+```
+
+holds for every $n\ge3$. Iteration from the F8 root therefore gives, for
+$0\le j<n$,
+
+```math
+X_j+1
+\le
+\left(\frac32\right)^j(x+1)
+\le
+\left(\frac32\right)^n2^B
+<2^n.
+```
+
+On the positive integral branch,
+$X_j=R_j+2^n\upsilon_j$ with
+$R_j\in[0,2^n)$ and $\upsilon_j\in\mathbb Z_{\ge0}$. Hence
+$\upsilon_j=0$ and $X_j=R_j$ at every phase. The WU-R1 lift recurrence then
+forces $\kappa_j=0$; the remaining conclusions follow from their
+definitions. $\square$
+
+WU-R19 does not force the canonical bridge $L$ to vanish. It removes
+positive phase lifts and signed carry cancellation from the final cycle
+branch while leaving the bridge/Green, cylinder-contact, and Knight
+arithmetic constraints intact.
+
+### WU-R20 — Reciprocal quarter-cylinder contact
+
+**Status: Proved from F8 for every hypothetical positive integer cycle with
+$n\ge505$.** At the F8 canonical root, split
+
+```math
+w=UV,
+\qquad
+|U|=B=\left\lceil\frac n4\right\rceil,
+\qquad
+|V|=n-B,
+```
+
+and put
+
+```math
+x=X_0,
+\qquad
+y=T_U(x),
+\qquad
+k=|U|_1.
+```
+
+Then the two blocks have reciprocal cylinder pairs:
+
+```math
+\boxed{
+\mathcal C(U)=(x,y),
+\qquad
+\mathcal C(V)=(y,x).
+}
+```
+
+Equivalently,
+
+```math
+\boxed{
+2^By=3^kx+\rho(U),
+\qquad
+2^{n-B}x=3^{u-k}y+\rho(V).
+}
+```
+
+The binary and ternary composition lifts $a,b$ of R24 both vanish for the
+factorization $w=UV$.
+
+**Proof.** F8 gives $0<x<2^B$ and pins the suffix entrance to
+$y=R(V)<2^{n-B}$. Since $x$ follows $U$ and lies in the least length-$B$
+cylinder range, $x=R(U)$ and $H(U)=y$. Exact return gives $H(V)=x$, proving
+the reciprocal pairs and the two affine identities. Also
+$R(w)=x=R(U)$ and $H(w)=x=H(V)$, so both nonnegative R24 composition lifts
+are zero. $\square$
+
+WU-R20 is independent of the extra phasewise conclusion in WU-R19: F8's
+selected-root low entry and suffix singleton already suffice. WU-R19
+strengthens the interpretation by identifying the actual orbit with its
+least full parity-cylinder representative at every cyclic root.
+
+## 11. Open Interfaces
+
+The verified results leave four principal workspace interfaces; their
+repository-wide priority is governed by the current IA directions:
+
+1. use WU-R13--WU-R20 to prove an exact complexity reduction from every
+   admissible nonzero bridge to a bounded-rank cap or local Laurent circuit;
+2. determine whether $C_B=\tau_B-B=o(n)$ on the cycle-facing row families and
+   prove deterministic weight or return failure for the unique WU-R14 late
+   completion;
+3. on the early branch, express WU-R17 and WU-R18 on the same parameter and
+   derive a low-complexity Knight/mixed-radix circuit; a short-versus-long
+   Green dichotomy is one possible lemma, not the governing target;
+4. construct the six-part WU-R17/SP-R13 commuting diagram only where it
+   supplies a bounded circuit for that early branch; neither
+   population inclusion nor coordinate identification is currently proved.
+
+Positive lift-excursion classification, signed carry-contact mass, and
+minimum-root locking remain reusable off-branch tools, but WU-R19 removes
+them from the final positive-cycle critical path for $n\ge505$.
 
 The sharpness of the universal $1/5$ gap is a secondary open question. The
 exact primitive census through $n=18$ has no value at or below $1/2$, making
-a stronger $1/2$ theorem or a counterexample below it the immediate target.
+a stronger $1/2$ theorem or a counterexample below it the local target for
+that secondary question.

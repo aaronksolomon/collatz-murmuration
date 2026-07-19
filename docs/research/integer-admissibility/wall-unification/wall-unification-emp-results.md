@@ -175,6 +175,15 @@ excluded by weight mismatch on every catalog row in this finite panel. All
 prefix endpoints satisfy $y_B<2^{n-B}$; all return defects are negative and
 nonzero; only `1/26` selected roots passes the maximum-walk check.
 
+The localization rerun adds two diagnostics. Forced-suffix odd densities lie
+in `[0.486600161769, 0.511316872428]`, while their required density deficits
+lie in `[0.119341563786, 0.144297654354]`, tightly bracketing the generic
+benchmarks $1/2$ and $1/\log_2 3-1/2$. For the `25` non-maximum-walk roots,
+the first maximum-walk violation occurs `0.601040n` to `0.749923n` after the
+quarter cut. Thus this panel exposes neither a local join obstruction nor a
+deterministic odd-density drift; direct forced-word exclusion continues to
+look statistical beyond the exact finite weight failures.
+
 The same run measured the mechanical address continuation at five caps. Among
 `130` row/cap records,
 
@@ -185,6 +194,22 @@ The same run measured the mechanical address continuation at five caps. Among
 at $(n,u)=(11025,6956)$ and $B=\lceil0.10n\rceil$. The respective maxima for
 $\alpha=0.10,0.15,0.20,0.25,0.30$ are `8, 4, 5, 3, 4`. This finite panel
 contains no linear-scale address zero run, but it proves no asymptotic bound.
+
+The WU-R18 closure-budget rerun used the same `26` rows and five caps.  Every
+one of the `130` exact integer comparisons satisfies
+
+```math
+3^{u-k}H<2^{n-B}R,
+```
+
+equivalently $\mathscr E(U;R)<\varepsilon$.  At the quarter cap,
+$\log_2(\mathscr E/\varepsilon)$ ranges from
+`-368.3690692817003` to `-75461.48588940738`.  The same run independently
+reproduces the WU-R14 forced-completion odd-count deficits `-146` through
+`-29399`.  Thus the proposed scalar prefix-exhaustion inequality fails on the
+entire declared panel; WU-R18 supplies the exact theorem-level comparison and
+necessary residue threshold, while this finite result makes no assertion for
+all rows.
 
 - forced rows:
   [`forced_completion_1e6_20260718.csv`](../../../../working_data/wall_unification/forced_completion_1e6_20260718.csv)
@@ -201,3 +226,71 @@ contains no linear-scale address zero run, but it proves no asymptotic bound.
 - boundary: the declared positive-$D$ catalog panel only; no claim about rows
   above $10^6$, lower semiconvergents absent from the catalog, repeated-gcd
   panels, or all cycle-facing rows.
+
+Localization extension:
+
+- forced rows:
+  [`forced_localization_1e6_20260718.csv`](../../../../working_data/wall_unification/forced_localization_1e6_20260718.csv)
+- summary:
+  [`forced_localization_1e6_20260718.md`](../../../../working_data/wall_unification/forced_localization_1e6_20260718.md)
+- reproduction: `screen -dmS wall_forced_localization_20260718 /bin/zsh working_data/run_wall_forced_localization_1e6_20260718.zsh`
+
+Closure-budget extension:
+
+- rows:
+  [`closure_budget_1e6_20260718.csv`](../../../../working_data/wall_unification/closure_budget_1e6_20260718.csv)
+- summary:
+  [`closure_budget_1e6_20260718.md`](../../../../working_data/wall_unification/closure_budget_1e6_20260718.md)
+- progress:
+  [`closure_budget_1e6_20260718.json`](../../../../working_data/wall_unification/closure_budget_1e6_20260718.json)
+- tool/test: `tools/probe_wall_closure_budget.py` and
+  `tests/test_probe_wall_closure_budget.py`
+- reproduction:
+  `screen -dmS wall_closure_budget_20260718 /bin/zsh working_data/run_wall_closure_budget_20260718.zsh`
+- arithmetic: exact integer comparison; 80-digit logarithmic diagnostics
+- boundary: the same `26` catalog rows and five proportional caps only.
+
+## WU-E4 — Mechanical Hensel valuations follow the generic $2$-adic tail
+
+**Status: Exact deterministic finite panel.**
+
+The WU-R16 probe measured `9,548` row/cap records: `4,748` generic
+maximal-positive-$D$ rows plus all `26` eligible catalog rows, each at
+$B=\lceil0.10n\rceil$ and $B=\lceil0.25n\rceil$. The generic rows are dense
+for $505\le n\le5000$ and logarithmically sampled through $n=10^6$.
+
+The observed Hensel-valuation tails closely follow the nonzero generic
+$2$-adic benchmark:
+
+| $c$ | observed $\Pr(C_B\ge c)$ | $2^{-c}$ |
+|---:|---:|---:|
+| 1 | `0.49036447` | `0.5` |
+| 2 | `0.24245915` | `0.25` |
+| 4 | `0.061269376` | `0.0625` |
+| 6 | `0.014872225` | `0.015625` |
+| 8 | `0.0048177629` | `0.00390625` |
+| 10 | `0.0010473398` | `0.0009765625` |
+| 12 | `0.00010473398` | `0.00024414062` |
+
+No valuation is terminally censored. The maximum is $C_B=12$ at the generic
+row $(4533,2860)$ with the quarter cap, below
+$\log_2(9548)=13.22\ldots$. The generic capwise maxima are `11` and `12`; the
+catalog maxima are `8` and `3`.
+
+This panel finds no linear-scale address continuation and supports using a
+generic $2$-adic null for finite diagnostics. It proves neither
+$C_B=O(\log n)$ nor any universal upper bound.
+
+- rows:
+  [`hensel_quotients_dense5000_log1e6_20260718.csv`](../../../../working_data/wall_unification/hensel_quotients_dense5000_log1e6_20260718.csv)
+- summary:
+  [`hensel_quotients_dense5000_log1e6_20260718.md`](../../../../working_data/wall_unification/hensel_quotients_dense5000_log1e6_20260718.md)
+- progress:
+  [`hensel_quotients_dense5000_log1e6_20260718.json`](../../../../working_data/wall_unification/hensel_quotients_dense5000_log1e6_20260718.json)
+- tool/test: `tools/probe_wall_hensel_quotients.py` and
+  `tests/test_probe_wall_hensel_quotients.py`
+- reproduction: `screen -dmS wall_hensel_quotients_20260718 /bin/zsh working_data/run_wall_hensel_quotients_20260718.zsh`
+- arithmetic: exact incremental parity-cylinder lifting and bounded modular
+  Hensel-quotient residues
+- boundary: only the declared dense, logarithmic, and catalog panels; no claim
+  for all near-critical rows.
