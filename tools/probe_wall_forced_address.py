@@ -40,6 +40,9 @@ FORCED_FIELDS = (
     "y_B_bits",
     "suffix_range_ok",
     "forced_suffix_ones",
+    "required_suffix_ones",
+    "forced_suffix_odd_density",
+    "odd_density_deficit",
     "odd_count_delta",
     "return_defect_sign",
     "return_defect_bits",
@@ -47,6 +50,8 @@ FORCED_FIELDS = (
     "return_defect_exact_small",
     "Q_force",
     "selected_root_maximum_walk",
+    "first_maximum_walk_violation_position",
+    "first_maximum_walk_violation_from_B",
     "first_positive_phase",
     "first_defect_e",
     "first_defect_at_or_after_B",
@@ -220,6 +225,9 @@ def forced_record(  # noqa: C901
         return {
             **base,
             "forced_suffix_ones": "",
+            "required_suffix_ones": "",
+            "forced_suffix_odd_density": "",
+            "odd_density_deficit": "",
             "odd_count_delta": "",
             "return_defect_sign": "",
             "return_defect_bits": "",
@@ -227,6 +235,8 @@ def forced_record(  # noqa: C901
             "return_defect_exact_small": "",
             "Q_force": "",
             "selected_root_maximum_walk": "",
+            "first_maximum_walk_violation_position": "",
+            "first_maximum_walk_violation_from_B": "",
             "first_positive_phase": "",
             "first_defect_e": "",
             "first_defect_at_or_after_B": "",
@@ -244,6 +254,9 @@ def forced_record(  # noqa: C901
         endpoint = accelerated_collatz_step(endpoint)
 
     total_ones = sum(prefix) + suffix_ones
+    required_suffix_ones = u - sum(prefix)
+    suffix_density = suffix_ones / suffix_length
+    density_deficit = (required_suffix_ones - suffix_ones) / suffix_length
     odd_delta = total_ones - u
     defect = endpoint - x_b
     exact_closure = defect == 0
@@ -257,11 +270,14 @@ def forced_record(  # noqa: C901
     min_bridge = 0
     first_positive: int | None = None
     first_e: int | None = None
+    first_maximum_walk_violation: int | None = None
     for position, bit in enumerate(chain(prefix, suffix)):
         if not bit:
             continue
         zeros_before = position - odd_index
         height = (odd_index * zero_steps) // total_ones - zeros_before
+        if height < 0 and first_maximum_walk_violation is None:
+            first_maximum_walk_violation = position
         min_bridge = min(min_bridge, height)
         if height > 0 and first_positive is None:
             first_positive = odd_index
@@ -285,6 +301,9 @@ def forced_record(  # noqa: C901
     return {
         **base,
         "forced_suffix_ones": suffix_ones,
+        "required_suffix_ones": required_suffix_ones,
+        "forced_suffix_odd_density": f"{suffix_density:.12g}",
+        "odd_density_deficit": f"{density_deficit:.12g}",
         "odd_count_delta": odd_delta,
         "return_defect_sign": (defect > 0) - (defect < 0),
         "return_defect_bits": defect_bits,
@@ -292,6 +311,12 @@ def forced_record(  # noqa: C901
         "return_defect_exact_small": defect if defect_bits <= 4096 else "",
         "Q_force": "inf" if math.isinf(quality) else f"{quality:.12g}",
         "selected_root_maximum_walk": maximum_walk,
+        "first_maximum_walk_violation_position": (
+            "" if first_maximum_walk_violation is None else first_maximum_walk_violation
+        ),
+        "first_maximum_walk_violation_from_B": (
+            "" if first_maximum_walk_violation is None else first_maximum_walk_violation - cap
+        ),
         "first_positive_phase": "" if first_positive is None else first_positive,
         "first_defect_e": "" if first_e is None else first_e,
         "first_defect_at_or_after_B": first_e is not None and first_e >= cap,

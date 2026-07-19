@@ -1,3 +1,5 @@
+import math
+
 from tools.probe_wall_forced_address import (
     address_records,
     cylinder_state,
@@ -42,6 +44,12 @@ def test_forced_record_reports_a_complete_classification() -> None:
         "late_branch_survivor",
     }
     assert int(record["B"]) == 5
+    assert int(record["required_suffix_ones"]) == 8
+    assert 0.0 <= float(record["forced_suffix_odd_density"]) <= 1.0
+    assert math.isclose(
+        float(record["odd_density_deficit"]),
+        (int(record["required_suffix_ones"]) - int(record["forced_suffix_ones"])) / (19 - int(record["B"])),
+    )
 
 
 def test_mechanical_word_is_at_its_zero_bridge_root() -> None:
