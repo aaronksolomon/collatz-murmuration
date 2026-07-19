@@ -40,12 +40,30 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $\mathfrak g_j$ | Mechanical support gap | ABC Layer 1 / Layer 2 | $\mathfrak g_j=q_{j+1}-q_j$ for mechanical support positions $q_j=\lfloor jn/u\rfloor$; equivalently the corresponding $\sigma$-increment in the Layer 2 handoff. Historical Layer 1/2 documents may use $g_j$. |
 | $w$ | Rooted parity word / branch word | Words | Binary string with a chosen start. |
 | $[w]$ | Necklace | Words | Cyclic equivalence class obtained by identifying rooted words that differ only by rotation. |
+| $A_w$ | Physical cyclic branch operator | IA resonant-extension framework | $(A_wv)_j=2v_{j+1}-3^{w_j}v_j$ on physical phases.  ML-R4 proves its cyclic Smith form; RE-R1 and RE-R5 identify its obstruction/carry class and odd-phase elimination. |
+| $\mathfrak o(w)$ | Cyclic obstruction class | IA resonant-extension framework | $[\mathbf w]\in\operatorname{coker}A_w$ from RE-R1. Use this notation rather than $[w]$, which is reserved for the necklace. |
+| $\mathfrak c(w)$ | Invariant carry class | IA resonant-extension framework | $[\kappa]\in\operatorname{coker}A_w$ with $\mathfrak o(w)=-2^n\mathfrak c(w)$ in RE-R1.  Distinguish the class from the bounded canonical representative $\kappa$. |
+| $M_w$ | Triangular branch monodromy | IA resonant-extension framework | $\left(\begin{smallmatrix}3^u&\rho(w)\\0&2^n\end{smallmatrix}\right)$.  RE-R2 proves integral filtered splitting iff $D\mid\rho(w)$. |
+| $\mathfrak h_t$ | Lifted determinant height | IA resonant-extension framework | $nt-uj_t=r_t+uL_t$ at odd step $t$ by RE-R3; canonical replacement in new prose for the received transcript's overloaded $h_t$. |
+| $\mathscr A_w(U,V)$ | Universal cyclic operator | IA resonant-extension audit | $(\mathscr A_w(U,V)v)_j=Uv_{j+1}-V^{w_j}v_j$.  Its exact relation to the proved odd-step Green operator remains an audit debt. |
+| $\mathscr K_{n,u}$ | Coprime arithmetic quotient | IA resonant-extension framework | $\mathbb Z[Y,Y^{-1}]/(Y^u-2,Y^n-3)\cong\mathbb Z/D\mathbb Z$ by RE-R4 when $\gcd(n,u)=1$. |
+| $\Phi_{n,u,S}$ | Finite-exponent Knight relation map | IA resonant-extension framework | $\mathbb Z^S\to\mathbb Z/D\mathbb Z$, $(c_s)\mapsto\sum_{s\in S}c_s\gamma^s$, for an explicitly declared finite exponent set $S$.  Circuit and Graver questions belong to $\ker\Phi_{n,u,S}$; legal conformal generation remains open. |
+| $\mathcal S_{n,u}$ | Integral arithmetic syzygy module | IA resonant-extension framework | Triples $(Q,A,B)$ with $Q=A(Y)(Y^u-2)+B(Y)(Y^n-3)$.  Legality is a separate condition on the $Q$-coordinate. |
+| $\mathcal B_{\boldsymbol\gamma}$ | Odd-phase physical operator | IA resonant-extension framework | $(\mathcal B_{\boldsymbol\gamma}x)_i=2^{\gamma_i+1}x_{i+1}-3x_i$.  RE-R5 obtains it by integral elimination of physical zero phases. |
+| $D_L$ | Diagonal bridge gauge | IA resonant-extension framework | $\operatorname{diag}(2^{L_i})$.  It conjugates $\mathcal B_{\boldsymbol\gamma}$ to $\mathcal G_a$ on the weighted lattice but is generally not unimodular on $\mathbb Z^u$. |
+| $\Lambda_L$ | Weighted bridge lattice | IA resonant-extension framework | $D_L^{-1}\mathbb Z^u$ in RE-R5; the exact integral home of the bridge-gauged obstruction class.  Inclusion from $\mathbb Z^u$ induces an abstract cokernel isomorphism but does not preserve simple representatives. |
+| $\mathcal G_a$ | Mechanical odd-phase Green operator | Canonical AB-rooted IA | $(\mathcal G_az)_i=2^{a_i+1}z_{i+1}-3z_i$.  R35 gives its positive Green response; RE-R5 supplies its standard/weighted-lattice relation to $A_w$. |
+| $\mathcal P_L(Y)$ | Coprime Knight Laurent section | Canonical AB-rooted IA | $\sum_tY^{-(r_t+uL_t)}$ from R47; integer admissibility is its vanishing at the Knight unit modulo $D$. |
 | $\rho(w)$ | Translation numerator | Rooted branch composition | Unique integer satisfying $2^nT_w(x)=3^u x+\rho(w)$. |
 | $\rho_j(w)$ | Phase-$j$ translation numerator | Cyclic profiles | Translation numerator of rotation rooted at phase $j$. |
 | $(\rho_j(w))_j$ | Translation-numerator profile | Cyclic profiles | A necklace has this profile, not a single rotation-invariant $\rho$. |
 | $\rho_{\min}(w)$, $\rho_{\min}([\boldsymbol\gamma])$ | Minimum rooted translation numerator | AB minimax / local ladder | $\min_j\rho_j(w)=\min_iF_i(\boldsymbol\gamma)=D\cdot m(w)$. The word and zero-gap necklace forms name the same rotation-invariant quantity. |
 | $x_{\mathrm{cyc}}$ | Rational cycle coordinate | Cycle equation | $\rho(w)/D$ for the selected root. |
 | $X_j$ | Fixed coordinate | Cyclic fixed-point profile | $\rho_j/D$. |
+| $M_{n,u}^{\mathrm{orb}}$ | All-phase cycle-height ceiling | IA reciprocal-band round | $((3/2)^u(m_A+1))-1$ in RBN-R1; every phase of a hypothetical positive cycle is at most this value. Distinct from the mechanical trough numerator $M_{u,z}$. |
+| $\beta_{\mathrm{rec}}$ | Reciprocal-band edge constant | IA reciprocal-band round | $\log_2(3/2)/\log_2 3=1-1/\log_2 3$ in RBN-R1. The limiting all-root reciprocal-band width is $1-2\beta_{\mathrm{rec}}$. |
+| $\lambda_j^{\mathrm{cl}}$ | Phase closure mass | IA reciprocal-band round | $\log_2(1+1/(3X_j))$ on an odd phase and $0$ on an even phase. The superscript avoids the deprecated bare $\lambda$ notation for $\log_2 3$. |
+| $\mathscr E_j(B)$ | Sliding closure mass | IA reciprocal-band round | Sum of $\lambda_s^{\mathrm{cl}}$ over the cyclic length-$B$ window rooted at $j$; RBN-R2 gives its complement, mean, derivative, and reciprocal-cylinder formulas. |
 | $R_j$ | Cylinder residue | Integer supply | Canonical residue modulo $2^n$ for rooted word $w^{(j)}$. |
 | $Q_j$ | Lift-zero return quality | Near-return screens | $+\infty$ when the least cylinder representative itself returns; large finite when it nearly returns. Not the general integral-cycle criterion when the fixed point has a positive lift. |
 | $\mathfrak d_j$ | Integral-lift defect | IA return screens | Distance from $T_{w^{(j)}}(R_j)-R_j$ to $D\mathbb Z_{\ge0}$; zero exactly when the rooted rational fixed point is a positive integer. |
@@ -57,6 +75,8 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $\widehat\kappa_t$ | Gap-compressed carry source | Wall unification | $\kappa_{j_t}+\sum_{r=1}^{\gamma_t}2^r\kappa_{j_t+r}$ across odd step $t$ and its following zero gap. It is the block aggregate of the one-step carry sources, not the RLL corridor indicator $C_t$. |
 | $X_{\mathrm{lock}}^{\mathrm{exact}}(n,u)$ | Minimum-root locking threshold | Wall unification | $1/[3(2^{\mu_{n,u}}-1)]$, where $\mu_{n,u}=\min_{1\le t<u}(\lfloor tn/u\rfloor+1-t\log_2 3)/t$. |
 | $\theta_{\mathrm{lock}}(n,u)$ | Row locking ratio | Wall unification | $X_{\mathrm{lock}}^{\mathrm{exact}}(n,u)/m_A(n,u)$; a cycle floor above this AB-normalized threshold forces its minimum root into the canonical maximum-walk channel. |
+| $\chi_B$ | Mechanical Hensel carry quotient | Wall unification | $(M_{u,z}-DR_{\mathrm{AB}}(B))/2^B$; its $2$-adic valuation gives the continuation length of the mechanical address after depth $B$. |
+| $C_B$ | Mechanical address continuation | Wall unification | $\tau_B-B=\min\{n-B,v_2(\chi_B)\}$, where $\tau_B$ is the last depth at which the mechanical cylinder residue remains equal to its depth-$B$ value. |
 | $A(j,k)$ | Segment multiplier | Linear recurrence | Product of the local multipliers along a word segment. |
 | $A_{\mathrm{cyc}}$ | One-period multiplier | Periodic recurrence | Full-period product $3^u/2^n$. |
 | $G(j,k)$ | Green kernel | Profile response | Propagator from source step $k$ to response step $j$. |
@@ -184,6 +204,7 @@ when the surrounding text defines them clearly.
 |---|---|---|
 | $\delta_B$ | Initial gap | $X_B-q_B$. |
 | $P_t$ | Suffix multiplier | $3^{s_t}/2^t$, scaling the initial gap on a zero-address suffix. |
+| $A_t^{\mathrm{hom}}$ | Whole-prefix homogeneous multiplier | $\prod_{m<t}a_{w_m}=3^{\sum_{m<t}w_m}/2^t$ in the global shadow identity.  The superscript is required because $A_i$ is the canonical mechanical rooted numerator. |
 | $\phi$ | Phase | Fractional part of $\log_2 P_t$. |
 | $Y_b$ | Entrance value | Selector/cap entrance coordinate. |
 | $I_p$ | Centered active cell | $[\alpha_p,\beta_p]\cap\mathbb Z$. |

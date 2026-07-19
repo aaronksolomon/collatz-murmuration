@@ -1,115 +1,194 @@
 # Research Priorities
 
-Date: 2026-07-15
+Date: 2026-07-18
 
-Status: active mathematical queue
+Status: active mathematical queue under the accepted IA resonant-extension
+framework
 
-This document sequences current research.  Repository and documentation work
-is tracked in [`../../TODO.md`](../../TODO.md).  The canonical IA strategy and
-status register are:
+Repository and documentation work is tracked in [`../../TODO.md`](../../TODO.md).
+The canonical IA strategy and status register are:
 
-- [`integer-admissibility-directions.md`](./integer-admissibility/integer-admissibility-directions.md)
-- [`ia-current-debt-matrix.md`](./integer-admissibility/ia-current-debt-matrix.md)
+- [`integer-admissibility/integer-admissibility-directions.md`](./integer-admissibility/integer-admissibility-directions.md)
+- [`integer-admissibility/ia-current-debt-matrix.md`](./integer-admissibility/ia-current-debt-matrix.md)
+- [`integer-admissibility/resonant-extension/resonant-extension-results.md`](./integer-admissibility/resonant-extension/resonant-extension-results.md)
+- [`integer-admissibility/prime-local-coordination/prime-local-coordination-directions.md`](./integer-admissibility/prime-local-coordination/prime-local-coordination-directions.md)
+- [`integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`](./integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md)
+- [`integer-admissibility/resonant-extension/snapshots/ia-resonant-extension-program-reset-2026-07-18.md`](./integer-admissibility/resonant-extension/snapshots/ia-resonant-extension-program-reset-2026-07-18.md)
+- [`integer-admissibility/snapshots/ia-low-complexity-one-resultant-reframe-2026-07-18.md`](./integer-admissibility/snapshots/ia-low-complexity-one-resultant-reframe-2026-07-18.md)
 
-Stable formulas, implementations, and regression cases should be promoted to
-focused results, package modules, and tests.  Computation should answer a
-stated structural question and should not choose the research architecture.
-The IA directions' compute-scope gate governs every proposed run: use the
-smallest discriminating domain and give a rough tractability judgment. Codex
-checks concrete resource costs and may tailor or sample the implementation.
-Never substitute a composite hot-row frontier probe for missing algebraic
-interfaces.
+The theorem and empirical indexes govern the evidence boundary.  Computation
+must answer a stated structural question on the smallest deciding domain and
+must not substitute row-range growth for missing algebra.
 
-## P0 — IA Cycle-Facing Wall Ladder
+Current execution order is: canonical two-Knight $R_2$ nondivisibility via
+the clean factor-degree gate; a repayment-span or equivalent all-root
+complexity reduction; then tame off-diagonal, wild-prime, late/early WU,
+Green, Christoffel, or selector specializations only on the residual family.
+RE-R1--RE-R6 have completed the class-level master audit.
 
-The imported cycle domain already has $u>1.375\times10^{11}$ and every cycle
-coordinate at least $2^{71}$. The zero bridge is excluded by F7. For nonzero
-legal primitive canonical bridges satisfying
+## Established — Master-Module Package
+
+RE-R1--RE-R6 now formalize the accepted organizing object:
+
+1. the obstruction and invariant carry classes agree up to the unit $-2^n$;
+2. integral monodromy splitting is exactly $D\mid\rho(w)$;
+3. the lifted height is R47's exact character exponent;
+4. the coprime quotient is $\mathbb Z/D\mathbb Z$ with ideal
+   $(D,Y-\widetilde\gamma)$;
+5. physical zero elimination is unimodular and the bridge gauge is integral
+   on $\Lambda_L=D_L^{-1}\mathbb Z^u$;
+6. these are one abstract $D$-torsion class with non-equivalent distinguished
+   representatives.
+
+This package is organizational infrastructure and closes no cycle family by
+itself.  IA-F6, legal inverse theory, and representative-level complexity
+transfer remain open.
+
+WU-R19--WU-R20 additionally prove that every final positive-cycle profile in
+scope is phasewise lift-zero/carry-free and has reciprocal quarter-cylinder
+contact. They remove final carry and root synchronization from the proof path;
+they do not force bounded bridge complexity.
+
+RBN-R1--RBN-R4 add four established interfaces:
+
+1. every phase lies below an explicit orbit ceiling;
+2. an asymptotically linear band of cuts is reciprocal at every root and
+   carries an exact sliding positive closure measure;
+3. at tame primes the full row-intersection depth is on the distinguished
+   Knight root, while cap-resultant depth splits into distinguished and
+   off-diagonal sums;
+4. a prime with no modular shared cap factor, in particular with least factor
+   degree exceeding the cap degree, kills the canonical $R_2$ resultant.
+
+These results sharpen the two ends of the proof architecture but do not
+provide the general bridge-to-cap connector.
+
+## P0 — General-Bridge Complexity Reduction
+
+Prove the weakest exact statement of the form
 
 ```math
-\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)
-\equiv M_{u,z}-D\pmod{2D}.
+\text{admissible nonzero legal bridge}
+\Longrightarrow
+\text{bounded-rank cap or explicitly bounded Laurent circuit}.
 ```
 
-the principal target is to violate the proved total-wall inequality R15 using
-both rooted and root-competition loss. Current order:
+1. Specify the output circuit, rank bound, orientation, and legality map.
+2. Define the weakest cut-invariant repayment span, or an equivalent exact
+   object, on RBN-R1's all-root reciprocal band.
+3. Prove isolatable repayment gives a bounded cap/circuit or diffuse repayment
+   gives a macroscopic RBN-R2/Green cost.
+4. Test WU first-loss, reciprocal cylinder contact, Green level sets, and
+   Christoffel/Ostrowski concatenation as possible reduction engines.
+5. On the early branch, use WU-R17--WU-R18 to extract a bounded circuit; build
+   the six-part SP-R13 connector only if the exact reduced population lands in
+   that selector family.
+6. On the late branch, use the unique WU-R14 completion to prove bounded
+   factorization, weight failure, or exact-return failure.
+7. Do not substitute a larger bridge census for this symbolic reduction.
 
-1. Derive the exact complete cyclic response of the singleton bridge $L=e_p$,
-   including $\Delta_{\mathrm{rot}}(e_p)$ for every eligible phase.
-2. Seek a uniform Layer-2-style sign, clearance, or equality-rigidity theorem
-   for this one-source family without assuming parent-anchor coverage.
-3. Test whether the same mechanism propagates to one interval and two laminar
-   tokens with a controlled interaction term.
-4. Route rows through R32 only after those family response theorems state their
-   exact support hypotheses.
-5. Generalize contact clearance from interval boundary sources if the
-   singleton/rank-two mechanism survives.
-6. Pursue the quarter scalar pipeline, R33, carry, and cylinder constraints in
-   parallel on the same singleton or bounded-rank families, seeking an exact
-   empty intersection with the response/clearance gate. Use ABC and RLL only
-   under proved imports.
-7. Keep the basin cutoff symbolic during theorem development and extract a
-   numerical onset or finite certificate only at final closure.
+## P0 — Higher-Rank Arithmetic
 
-The primary basin interface is
-$X_{\mathrm{IA}}=X_{\mathrm{known}}=2^{71}$. Do not impose a smaller cutoff or
-a speculative theorem onset unless one arises naturally from the algebra.
+Singleton closure is complete and one coprime Knight interval is excluded.
+The active arithmetic gate is rank two.
+
+The exact E1 census gives the first high-confidence target: all `738,963`
+legal two-Knight caps through $n=60$ satisfy the stronger numerical
+complementary-gcd inequality, while `73` modulus-relevant switched-root
+witnesses show that the gcd is not the exact Knight fiber.
+
+The active theorem-discovery workspace is
+[`integer-admissibility/prime-local-coordination/`](./integer-admissibility/prime-local-coordination/).
+Its Occam ladder now targets the canonical R54 resultant $R_2$ before simple
+prime selectors, complementary norms, or off-diagonal machinery.
+
+PLC-E1 verifies on the same finite domain that both single resultants are
+individually nondivisible by $D$ for every cap. Moreover $a_p\le b_p$ on all
+`2,064,674` local records, with `18,108` strict cases. The first theory task is
+therefore the canonical R54 statement $D\nmid R_2(Q_J)$; this is finite
+evidence, not a uniform result.
+
+1. Prove
+   $D\nmid\operatorname{Res}(Q_J,X^u-2)$ for every legal two-Knight cap,
+   first by finding a divisor $p\mid D$ for which
+   $\gcd_{\mathbb F_p}(\overline Q,X^u-2)=1$.  RBN-R4 reduces this to the
+   sufficient factor-degree condition $\mu_p(u,2)>\deg Q$.
+2. On the residual shared-factor family, use RBN-R3's exact tame
+   decomposition $a_p=\min(e,d_p+s_{2,p})$; isolate wild primes separately.
+3. If this route meets a precise obstruction, prove the sufficient weaker statement
+   $D\nmid\gcd(\operatorname{Res}(Q_J,X^u-2),
+   \operatorname{Res}(Q_J,X^n-3))$.
+4. Seek one deficient prime power $p^e\parallel D$, either by direct Laurent
+   nonmembership through RE-R4 or by controlling diagonal, off-diagonal, and
+   ramified local algebra.  Fitting/Smith ideals, subresultants, local lengths,
+   and exact factor/dilation bounds remain natural tools.  ER9 rules out
+   another uniform Mahler-size argument.
+5. In noncoprime rows, classify zero cyclotomic-component resultants and bound
+   nonzero components using R46, R48, and R53.
+6. Extend the successful formulation to one bridge interval and two laminar
+   bridge tokens.
+7. Use Green response only to localize or define an Archimedean interval; do
+   not require floor collapse when arithmetic nonvanishing excludes the
+   family directly.
+
+## P0 — Late First-Loss Uniformity
+
+WU-R13--WU-R16 reduce the late branch to a narrow mechanical Hensel window and
+at most one forced rooted word per row.
+
+WU-R18 and the durable WU-E3 extension now close the proposed scalar
+prefix-exhaustion route: all `130` catalog comparisons have
+$\mathscr E(U;R)<\varepsilon$.  Do not reopen that inequality by extending
+the panel.  Its surviving exact interface is closure additivity and membership
+of $2^{n-B}R-3^{u-k}H$ in the legal suffix-numerator language.
+
+1. Derive a Christoffel/continued-fraction or Ostrowski concatenation law for
+   the forced reciprocal cylinder pair and $\chi_B$.
+2. Seek bounded-rank factorization, deterministic weight failure, or exact
+   return failure; a uniform bound on
+   $C_B=\min\{n-B,v_2(\chi_B)\}$ is one possible compression.
+3. Audit the remaining forced candidate only after a symbolic theorem has
+   compressed its domain.
+
+Do not extend the forced-suffix density panel without a deterministic
+odd-count or return identity.
+
+## P1 — Conditional Branch Modules
+
+Use these only after an exact connector places a current candidate in scope.
+
+1. **Terminal overflow:** off-branch only; WU-R19 excludes positive phase lift
+   on the final positive-cycle branch.
+2. **ABC parent-anchor:** use proved clearance/sign identities as a local
+   Archimedean cell, not as arbitrary-word coverage.
+3. **Selector phase:** reuse SP-R1--SP-R37 only through the exact WU-R17
+   population map.
+4. **RLL:** import monodromy, plateau, or repayment rigidity only for a proved
+   residual family.
+5. **General inverse theory:** activate a legal circuit/Graver or higher
+   Hensel-skeleton program only after rank two supplies a precise model.
 
 ## P1 — Uniform Onset And Finite Certificate
 
-Do not launch a certificate census unless the uniform theorem begins above the
-imported Hercher domain. If it does:
+Keep the basin cutoff symbolic while proving the obstruction.  If the uniform
+theorem starts at or below $u=1.375\times10^{11}$, the imported cycle bound
+closes the finite front.  If it starts later:
 
-1. fix the exact onset and intervening domain above the imported bound;
-2. specify the obstruction predicate and completeness statement;
+1. state the exact onset and intervening domain;
+2. state a complete obstruction predicate;
 3. implement a standalone checker with focused tests;
-4. run detached, streaming computation with durable partial outputs;
+4. run it detached with durable streaming outputs;
 5. publish one factual summary linked to raw records and logs.
 
-A genuine Layer 0 survivor row is not a research target unless a written
-mechanism-level justification shows that the uniform-theorem/certificate
-architecture cannot decide the issue.
+## Parked Work
 
-## P1 — Replaceable Closure Modules
+- Singleton maximizer classification as a closure target.
+- Broad forced-word, Hensel-tail, signed-support, Mahler, or selector censuses.
+- Universal minimum-root locking.
+- Uniform two-interval Mahler-size exclusion.
+- General ABC, selector, or RLL completion without a current import theorem.
+- Composite hot-row survivor funnels.
 
-Use these only after a proved interface imports an unresolved original word or
-family into their scope.
-
-1. **Carry / closure gap:** seek impossible carry profiles forced by sparse
-   canonical-loss families.
-2. **Low entry / selector:** F8 supplies canonical-root zero-tail and
-   suffix-singleton structure asymptotically. The remaining interface is an
-   explicit onset if needed and a theorem connecting the pinned suffix to the
-   residual contact family.
-3. **ABC parent-anchor:** retain proved clearance and Green identities as an
-   obstruction cell; the merged AB theorem remains conditional.
-4. **RLL:** use return, plateau, monodromy, or repayment results to rigidify a
-   residual family; the full RLL theorem is not required.
-
-No module is the presumptive global architecture.
-
-## P1 — AB Channel Integration Audit
-
-Later Layer 2 documents claim proofs of Lemma N and Lemma P, but the canonical
-merged proof has not incorporated them.  Audit them only if ABC remains useful
-to the surviving obstruction route:
-
-1. match row-domain and continued-fraction hypotheses;
-2. verify the mechanical and reflected-phase conventions;
-3. import dependencies into the canonical proof in proof order;
-4. leave LB, B0, and TC explicitly open unless separately proved;
-5. update the debt matrix and theory-result index after the audit.
-
-## Parked Or Contingent Work
-
-- Canonical rank-one optimality is optional unless family exhaustiveness needs
-  it.
-- Broad RLL completion is parked as a global prerequisite.
-- Selector-phase universalization is frozen without a new import theorem.
-- Undirected larger-row censuses are parked.
-- Earlier ABC-first, Lemma-F-first, and survivor-funnel rankings are historical
-  context, not the active queue.
-
-Earlier ranking decisions and completed probe tracks remain in
-[`historical_research_outline.md`](./historical_research_outline.md) and the
-topic work ledgers.
+Earlier singleton-first, ABC-first, Lemma-F-first, and word-floor-first
+rankings remain historical provenance in their work ledgers and dated
+snapshots.

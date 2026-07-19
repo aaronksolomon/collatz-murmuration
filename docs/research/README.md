@@ -151,20 +151,17 @@ Topic subfolders (each has its own `README.md`):
 - `unbounded-trajectories/unbounded-trajectories-work-02.md` is the active
   append-only ledger; `unbounded-trajectories-work.md` is the closed first
   volume.
-- `integer-admissibility/integer-admissibility-proof-outline.md` is the theorem-facing lemma ledger
-  and current entry point for the integer admissibility route.  It records the
-  proof chain, provenance, evidence anchors, lemma statuses, and the
-  shifted-margin / endpoint-height Step 4 target.  The current top-of-chain
-  cleanup splits Lemma 1 into centered-cell coordinates versus cycle import,
-  while Lemma 2 now separates exact zero-tail algebra from the asymptotically
-  closed AB-minimax low-entry supply for fixed linear caps.
+- `integer-admissibility/integer-admissibility-proof-outline.md` is a retained
+  theorem-facing ledger for the predecessor shifted-margin/endpoint-height
+  channel.  It is not the current repository-wide IA entry point; its exact
+  lemmas remain reusable under an explicit connector.
 - `integer-admissibility/integer-admissibility-proof-outline-v2.md` and
   `integer-admissibility/integer-admissibility-proof-outline-v3.md` are
-  successive cleaner theorem-facing successors tracking the current L1/L5
-  branch architecture.
+  successive cleaner theorem-facing records of the predecessor L1/L5 branch
+  architecture.
 - `integer-admissibility/integer-admissibility-proof-outline-v4-frozen.md` is
-  the frozen v4 outline: current status snapshot with L1B branch map, D1/D3
-  routing, L5B local lemma, and L5-main as the remaining hard core.
+  the frozen predecessor v4 status snapshot with L1B branch map, D1/D3
+  routing, L5B local lemma, and the then-open L5-main hard core.
 - `integer-admissibility/integer-admissibility-exact-lemmas.md` collects the stable exact algebra
   used by the proof outline as E1-E7: triangular address, zero-tail itinerary,
   suffix residue, affine suffix, global shadow with the integer-cycle lift
@@ -173,15 +170,40 @@ Topic subfolders (each has its own `README.md`):
   preserves the archived general IAP directions document (2026-06-26); the
   filename retains its historical misspelling.
 - `integer-admissibility/integer-admissibility-directions.md` is the canonical
-  interim obstruction-first IA directions file after the July 2026 scope and
-  canonical-loss reset.
+  accepted IA directions file after the 2026-07-18 resonant-extension program
+  reset.
 - `integer-admissibility/ia-current-debt-matrix.md` is the compact live status
-  register for the global closure chain, sparse-family debts, AB proof
-  reconciliation, and replaceable module interfaces.
+  register for the proved class-level master package, remaining
+  representative-level debts, first-loss localization, higher-rank
+  arithmetic, bounded-complexity reduction, and optional modules.
+- `integer-admissibility/resonant-extension/` is the accepted organizing
+  framework and master-theorem workspace.  RE-R1--RE-R6 prove its class-level
+  obstruction/carry, splitting, lifted-height, quotient, and weighted
+  Green-gauge package; inverse and representative-transfer claims remain
+  open.
+- `integer-admissibility/prime-local-coordination/` is the downstream
+  Occam-ordered search for the canonical $R_2$ one-resultant obstruction on
+  the legal two-Knight family; complementary and off-diagonal routes are
+  fallbacks.
+- `integer-admissibility/reciprocal-band-norm/` contains the current
+  cross-front round in one work ledger and one results file. RBN-R1--RBN-R4
+  prove the all-root reciprocal-cut band, sliding closure measure, tame
+  distinguished-root norm decomposition, and clean factor-degree criterion;
+  the repayment-span/complexity connector remains open.
+- `integer-admissibility/wall-unification/` is the proved lift, carry,
+  first-loss, Hensel, and binary-to-ternary localization source through
+  WU-R18, plus WU-R19 global carry-free and WU-R20 reciprocal
+  quarter-cylinder contact.
+- `integer-admissibility/selector-phase/selector-phase-results.md` and
+  `integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
+  are the canonical SP-R1--SP-R37 result files for the frozen selector-phase
+  program. They supersede historical L-label-only citations while preserving
+  the v4 outline and work notes as provenance.
 - `ab-minimax/ab-minimax-integer-obstruction-direction-note.md` is a retained
   source direction note for the bridge framing.
-- `integer-admissibility/abc/abc-program-directions.md` preserves and develops
-  the ABC layer-specific program directions.
+- `integer-admissibility/abc/abc-program-directions.md` preserves the
+  predecessor and module-specific ABC directions; it is not the governing IA
+  architecture.
 - `integer-admissibility/abc/layer0/abc-layer0-results.md`,
   `integer-admissibility/abc/layer1/abc-layer1-results.md`, and
   `integer-admissibility/abc/layer2/abc-layer2-results.md` are the result-facing
@@ -266,9 +288,9 @@ Topic subfolders (each has its own `README.md`):
 - `archive/integer-admissibility-program-status-2026-06-17.md` is the archived
   dated status snapshot from before the shifted-margin simplification.  Keep it
   for historical orientation, not as the current proof target.
-- `integer-admissibility/abc/abc-program-directions.md` is the unified ABC program
-  synthesis (Archimedean–Beatty–Carry); covers core objects, layer structure,
-  theorem targets, selector lift gap, forced corridor, and Lemma F model.
+- `integer-admissibility/abc/abc-program-directions.md` is the predecessor ABC
+  synthesis (Archimedean–Beatty–Carry); its layer structure, selector lift
+  gap, forced corridor, and Lemma F model remain module provenance.
 - `integer-admissibility/hard-band-trajectory-scale-experiments.md` records the
   hard-band trajectory scale experiments supporting the scale/cap obstruction.
 - `integer-admissibility/gpt55-crux-review.md` is the GPT-5.5 crux review for

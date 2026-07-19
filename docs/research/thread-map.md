@@ -7,40 +7,75 @@ guide documentation and extraction work.
 
 ## IA Obstruction Program — Current Active Synthesis
 
-The current program is obstruction-first rather than ABC-first.  A potential
-integer-cycle necklace is represented by one canonical maximum-walk AB-floor
-bridge with an exact weighted loss and one required residue modulo $2D$.  The
-zero bridge is excluded by Knight plus primitivity. R42–R45 now exclude every
-legal singleton bridge, conditional on Barina's verified basin: noncoprime
-rows by an exact geometric cofactor, and coprime rows by dual resultants with
-explicit onset $n=3423$ plus the standalone finite cycle theorem below that
-onset. The main sparse target is now rank two: one interval or two laminar
-sources, using exact Green superposition together with a cofactor,
-elimination/resultant, or proved arithmetic interface.
+The accepted program organizes a potential integer-cycle word as one decorated
+cyclic integral extension.  Its structural/localization, exact arithmetic,
+and Archimedean realizations are worked in parallel and must meet on the same
+theorem-defined candidate family.  This replaces the former serial ABC order
+without discarding its proved local modules.
 
-The intended closure is a uniform theorem on the imported cycle domain
-$u>1.375\times10^{11}$ forcing some coordinate below
-$X_{\mathrm{IA}}=X_{\mathrm{known}}=2^{71}$. A new finite certificate is needed
-only if the theorem naturally begins above that imported threshold.
+RE-R1--RE-R6 now prove the class-level master package: obstruction/carry,
+integral monodromy splitting, lifted height, the coprime arithmetic quotient,
+and physical-to-weighted-Green compression. WU-R19--WU-R20 further prove
+global phasewise lift-zero/zero carry and reciprocal quarter-cylinder contact
+on the final positive-cycle branch. RBN-R1--RBN-R4 extend this to an all-root
+linear reciprocal-cut band, an exact sliding closure measure, tame
+distinguished-root norm decomposition, and a clean factor-degree obstruction.
+The remaining difficulty is an exact reduction from a general legal bridge to
+bounded arithmetic complexity and a uniform prime selector for its cap.
+
+The fixed-row representation remains one canonical maximum-walk AB-floor
+bridge with exact weighted loss and one required residue modulo $2D$.  The
+zero bridge is excluded.  R42--R45 exclude every legal singleton bridge,
+conditional on Barina's verified basin, and R52 excludes one low-rank coprime
+Knight interval. The main arithmetic target is now the canonical R54 theorem
+$D\nmid R_2(Q_J)$ for two Knight intervals. PLC-E1 verifies it on all
+`738,963` legal cases through $n=60$ and has $a_p\le b_p$ on all `2,064,674`
+local records; `R_3`, complementary resultants, and the `73` switches are
+fallback structure.
+WU-R13--WU-R17 supply the parallel first-loss localization: late candidates
+are Hensel-windowed and forced, while early candidates lie in an exact finite
+binary-to-ternary progression.  WU-R18 closes the proposed scalar
+partial-closure exhaustion route but preserves partial closure as a possible
+coupled early-branch coordinate.
+
+The closure target is a uniform theorem on the imported cycle domain
+$u>1.375\times10^{11}$.  It may directly exclude integer admissibility or
+force some coordinate below
+$X_{\mathrm{IA}}=X_{\mathrm{known}}=2^{71}$.  A new finite certificate is
+needed only if the theorem naturally begins above that imported threshold.
 
 **Current directions and debt register:**
 
 - `integer-admissibility/integer-admissibility-directions.md`
 - `integer-admissibility/ia-current-debt-matrix.md`
+- `integer-admissibility/resonant-extension/`
+- `integer-admissibility/wall-unification/`
+- `integer-admissibility/reciprocal-band-norm/`
 - `integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 
-ABC parent-anchor, carry/selector, low-entry, and RLL results are replaceable
-closure modules.  They become active only when a proved interface places an
-unresolved original word or family in their scope.  The relocated ABC
-directions remain at `integer-admissibility/abc/abc-program-directions.md` as a
-module-specific program, not the repository-wide governing architecture.
+The first arithmetic target is PLC-E1-supported $R_2$ nondivisibility, now
+starting with RBN-R4's modular factor-degree gate and reserving RBN-R3's
+off-diagonal sums for the tame residual family. The central structural target
+sends every admissible nonzero bridge to a bounded-rank cap or local circuit;
+a cut-invariant repayment span on RBN-R1's band is the current sharpest
+formulation opportunity. WU-R17/SP-R13, WU-R18, Green, first-defect, and
+Christoffel structure are candidate reduction engines rather than a fixed
+serial connector. ABC parent-anchor, selector, and RLL results are optional
+modules activated only by an exact reduction. The ABC directions remain
+predecessor/module provenance, not the governing architecture.
+
+The prime-local theorem search is developed in
+`integer-admissibility/prime-local-coordination/`.  It tests direct Knight and
+the canonical $R_2$ rule before complementary-gcd or off-diagonal control and
+receives only theorem-defined bounded-circuit populations from geometric
+localization.
 
 **Historical arc:** The integer-supply program began as "Step 3" of an earlier
 three-step cycle-exclusion program (Step 1: row/denominator; Step 2:
 symbolic/floor; Step 3: integer supply as outer filter).  Empirical Step 3 work
 discovered the AB floor--Haar-loss connection, which fed back into the IAP and
 sharpened the floor-phase/selector formulation.  The IAP in turn discovered the
-Beatty/Sturmian cap geometry, yielding the current three-tier ABC intersection.
+Beatty/Sturmian cap geometry, yielding the former three-tier ABC intersection.
 Filenames prefixed `step3-` refer to this earlier Step 3 decomposition, **not**
 to a step in the IAP proof chain (L1--L7).
 
@@ -305,9 +340,9 @@ Current read:
 - the current centered probes show a stronger route: forced low-entry records
   are far outside the $G_A^-=O(1/n)$ cell because the integer shadow cannot
   clear the global AB lower fence with the allowed correction;
-- `integer-admissibility-proof-outline.md` is the current quick entry point:
-  it supersedes the dated status snapshot with the global-pullback spine, the
-  shifted-margin Step 4 exploitation branch, and a lemma-by-lemma proof ledger.
+- `integer-admissibility-proof-outline.md` is the retained quick entry point
+  for this predecessor global-pullback/shifted-margin module.  It is no longer
+  the repository-wide IA priority document.
 
 Immediate artifact:
 
@@ -360,6 +395,11 @@ Core question: prove that no nonzero legal primitive canonical bridge can meet
 the integer-admissibility residue while its full rooted-plus-rotation loss
 leaves every cycle coordinate above $2^{71}$.
 
+Accepted architecture: the master cyclic extension is organizational; the
+proof work splits into first-loss localization, exact higher-rank arithmetic,
+and Archimedean support.  A valid closure makes these coordinates commute on
+one candidate population rather than stacking them as independent filters.
+
 Current exact coordinate:
 
 ```math
@@ -376,39 +416,33 @@ Current cycle-facing wall:
 ```math
 M_{u,z}-\rho_{\min}([\boldsymbol\gamma])
 =
-\Delta_{\mathrm{AB}}^{\mathrm{root}}(g)
-+\Delta_{\mathrm{rot}}(g),
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(\boldsymbol\gamma)
++\Delta_{\mathrm{rot}}(\boldsymbol\gamma),
 \qquad
 u>1.375\times10^{11}.
 ```
 
-Proved sparse infrastructure includes the legal bridge bijection, universal
-support walls, laminar interval tokens, one-interval and two-token syndromes,
-singleton primitivity, exact singleton canonicalization, zero-bridge exclusion,
-the total-loss decomposition, and asymptotic canonical-root low entry with an
-aligned singleton suffix for fixed cap fractions below $1/3$. R16–R19 prove
-universal first-defect and prefix-completion pinning. R20–R22 additionally give
-the dual ternary suffix address, the cap-forced zero-carry interval, and exact
-binary/ternary double pinning under modulus domination. R23 proves that direct
-backward modular evaluation still requires exponent $u-k$, so scalable
-cycle-facing computation needs another representation or family recurrence.
-R24–R25 provide the exact mixed-radix cylinder-pair composition and no-lift
-factorization; R26 rewrites downstream prefix completion as the cross
-determinant $\Xi(U,V)$. R28–R29 give the compact ordered-Christoffel
-cross-determinant recurrence and its favorable-node no-lift exclusion; their
-bounded coverage audit is closed by R30's standard-pair incompatibility. R31
-confines the remaining standard-orientation mismatch to one ternary digit but
-does not determine its sign. It is an optional source term for a future
-structured sign-and-response interface, not an exclusion theorem.
-R32 now supplies a cycle-facing weighted-support budget, routing sufficiently
-small basin-excess rows directly into R11 support-one or support-two families.
-R33 adds an exact divisibility and negative-denominator sign filter to the
-standard-pair residual. The proposed next interface is a deterministic
-quarter-scale contact and scalar $K_B$ classifier; its exact ceiling transfer
-from F8 to R21–R26 remains open.
-The immediate open
-problem is the cycle-facing suffix gap; legal prefix completion is downstream
-of any surviving cut.
+Proved infrastructure includes the legal bridge bijection, exact rooted and
+total loss, laminar intervals, R46--R54 higher-rank arithmetic gates, the
+WU-R1--WU-R18 lift/carry/localization stack, WU-R19 global carry-free, and
+WU-R20 reciprocal contact. Singleton closure is complete; singleton Green
+maximizer classification is no longer an active debt.
+
+The immediate open problems are:
+
+1. prove $D\nmid\operatorname{Res}(Q_J,X^u-2)$ for every legal two-Knight cap;
+2. prove that every admissible nonzero legal bridge forces a bounded-rank cap
+   or explicitly bounded Laurent circuit;
+3. use the WU late/early split and Christoffel/Green structure to prove that
+   bounded-circuit reduction;
+4. extend exact arithmetic to other rank-two families only when the reduction
+   produces them;
+5. complete noncoprime master synthesis only where it compresses an active
+   cyclotomic component family.
+
+Terminal overflow is off the final cycle branch by WU-R19. Forced
+suffix density, raw signed support, universal locking, and uniform
+two-interval Mahler size are not governing routes.
 
 Current written sources:
 
@@ -416,7 +450,12 @@ Current written sources:
 - `integer-admissibility/ia-current-debt-matrix.md`
 - `integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `integer-admissibility/constrained-rho-families/constrained-rho-families-directions.md`
-- `integer-admissibility/closure-gap-results.md`
+- `integer-admissibility/resonant-extension/resonant-extension-results.md`
+- `integer-admissibility/resonant-extension/resonant-extension-work.md`
+- `integer-admissibility/prime-local-coordination/prime-local-coordination-directions.md`
+- `integer-admissibility/snapshots/ia-low-complexity-one-resultant-reframe-2026-07-18.md`
+- `integer-admissibility/wall-unification/wall-unification-results.md`
+- `integer-admissibility/wall-unification/closure-gap-results.md`
 - `integer-admissibility/ab-mechanical-obstruction-proof/ab-obstruction-proof-full.md`
 
 Current implementation surface:
@@ -427,9 +466,9 @@ Current implementation surface:
 - `tools/probe_floor_phase_selector.py`
 - `tools/audit_theorem_scope.py`
 
-Selector, terminal-carry, ABC, and RLL work remains available as module
-infrastructure.  Earlier claims that one of those routes is the active global
-bottleneck are historical, not governing.
+Selector, terminal-overflow, ABC, and RLL work remains available as conditional
+module infrastructure.  Earlier claims that one of those routes is the active
+global bottleneck are historical, not governing.
 
 ---
 

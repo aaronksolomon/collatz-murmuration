@@ -14,12 +14,14 @@ preserved in [`TODO-completed.md`](./TODO-completed.md).
   `docs/research/priorities.md`, but theorem status belongs in results, proof,
   and theory-index files.
 
-## P0 — IA AB-Isolation And Structural Amplification
+## P0 — IA Resonant-Extension Localization And Arithmetic Closure
 
-Added 2026-07-14.
+Added 2026-07-14; reframed 2026-07-18.
 
-Objective: obtain a row-uniform algebraic exclusion of nontrivial integer-cycle
-words.  The working loop is
+Objective: obtain a row-uniform exclusion of nontrivial integer-cycle words by
+making at least two of structural localization, exact arithmetic
+nonvanishing, and Archimedean control meet on the same candidate family.  The
+working loop is
 
 ```text
 tractable exact data
@@ -29,9 +31,84 @@ tractable exact data
   -> close integer admissibility.
 ```
 
-The repository's current proof architecture is replaceable.  Existing theorems
-must be used under their proved hypotheses, but future research is not confined
-to those hypotheses or routes.
+The accepted organizing object is a decorated cyclic integral extension.
+RE-R1--RE-R6 now prove its class-level master-module package; further received
+inverse, noncoprime, and representative-transfer claims remain under audit.
+Theorem status continues to come from results and proof files.  Existing
+theorems must be used under their proved hypotheses, but future research is
+not confined to one inverse route.
+
+### Accepted 2026-07-18 program reset
+
+- [x] Added 2026-07-18 — Preserve the dated accepted reset, evidence boundary,
+  demoted routes, and governance handoff in
+  `resonant-extension/snapshots/ia-resonant-extension-program-reset-2026-07-18.md`.
+- [x] Added 2026-07-18 — Rewrite canonical IA directions, the live debt
+  matrix, and research priorities around the master-module audit,
+  first-loss localization, higher-rank arithmetic, and bounded-complexity
+  reduction.
+- [x] Added 2026-07-18 — Prove the master operator/cokernel/carry/splitting,
+  lifted-height, corrected finite-exponent relation-lattice/coprime quotient,
+  and physical-to-gap Green compression package IA-F1--IA-F5; promote only
+  audited statements as RE-R1--RE-R6, with the bridge gauge placed on the
+  weighted lattice $\Lambda_L$.
+- [x] Added 2026-07-18 — Durably reproduce the late-prefix closure-budget
+  diagnostic on the corrected WU-E3 population; promote WU-R18's exact
+  comparison and bound plus the finite WU-E3 extension after review.
+- [ ] Added 2026-07-18 — Construct the six-part WU-R17/SP-R13 commuting
+  diagram only if the general-bridge complexity reduction lands exactly in
+  the SP population; otherwise derive the bounded Knight/mixed-radix circuit
+  produced by that reduction.
+- [ ] Added 2026-07-18 — Express WU-R18's exact suffix-numerator target
+  $2^{n-B}R-3^{u-k}H=\rho(V)$ on WU-R17's finite parameter as one candidate
+  engine for a bounded-circuit reduction, not as the governing architecture.
+- [ ] Added 2026-07-18 — Prove the canonical R54 statement
+   $D\nmid\operatorname{Res}(Q_J,X^u-2)$ for every legal two-Knight cap.
+  Apply RBN-R4's modular factor-degree criterion first, then use RBN-R3's
+  tame off-diagonal decomposition or wild-prime control only on the residual
+  shared-factor families; do not return to uniform Mahler-size bounds.
+- [ ] Added 2026-07-18 — State and prove the weakest exact theorem sending
+  every admissible nonzero legal bridge to a bounded-rank cap or explicitly
+  bounded Laurent circuit.
+- [x] Added 2026-07-18 — Open the distinct prime-local coordination workspace
+  and implement the streaming cap-by-prime-power dataset with cap summaries,
+  switch witnesses, focused tests, and a detached pilot through the first
+  switch rows.
+- [x] Added 2026-07-18 — Reconstruct the full E1 $n\le60$ domain at
+  prime-power resolution, decide the two single-resultant predicates, and
+  build a switch micro-atlas only if the simpler statements fail.  PLC-E1
+  verifies both single-resultant nondivisibility statements on all `738,963`
+  caps, so one-resultant theory now precedes switch classification.
+- [x] Added 2026-07-18 — Audit the PLC-E1 local-depth relation. On all
+  `2,064,674` records, $a_p\le b_p$; the proposed dual-resultant equivalence is
+  false, and the canonical $R_2$ projection is the sharper finite target.
+- [x] Added 2026-07-18 — Prove and promote WU-R19 global phasewise lift-zero
+  and zero carry and WU-R20 reciprocal quarter-cylinder contact; preserve the
+  superseded first-defect priority and current low-complexity/one-resultant
+  snapshots.
+- [x] Added 2026-07-18 — Open the contained reciprocal-band/local-norm theory
+  round with one self-contained work ledger and one result file; audit and
+  promote the all-root reciprocal band, sliding closure measure, tame
+  distinguished-root norm decomposition, and factor-degree killer as
+  RBN-R1--RBN-R4.
+- [ ] Added 2026-07-18 — Define a cut-invariant repayment span, or an
+  equivalent exact localization object, on the RBN-R1 band and prove the
+  weakest isolation/cost dichotomy that sends nonzero legal bridges toward a
+  bounded cap/circuit or a macroscopic RBN-R2/Green obstruction.
+- [ ] Added 2026-07-18 — Derive Christoffel/Ostrowski concatenation for the
+  WU-R14 forced reciprocal pair and $\chi_B$ as a candidate bounded-complexity,
+  weight, or return theorem before any larger Hensel-tail census.
+- [x] Added 2026-07-18 — Synchronize IA, wall-unification, resonant-extension,
+  ABC, and repository navigation with the accepted framework while preserving
+  append-only provenance and theorem status.
+- [x] Added 2026-07-18 — Reconstruct and rerun the closure-budget and
+  two-Knight-resultant probes with streaming artifacts and focused tests;
+  promote WU-R18, the WU-E3 extension, and constrained-$\rho$ E1 at their
+  exact scopes.
+- [x] Added 2026-07-18 — Correct the toric-circuit proposal to a declared
+  finite-exponent relation lattice or integral syzygy module, and defer any
+  Hensel-skeleton probe until break, carry state, cost, normalization, row
+  family, and asymptotic target are defined.
 
 ### Established foundation
 
@@ -102,6 +179,17 @@ to those hypotheses or routes.
 
 ### Documentation cleanup
 
+- [x] Added 2026-07-18 — Complete the second-pass repair of the undated IA
+  state-prompt template: separate first-loss and selector phase coordinates,
+  install only the corrected transport interface, add population provenance
+  and full HSE limitations, synchronize WU-R15--WU-R17/WU-E4, and pass the
+  adversarial handoff audit in
+  `docs/research/integer-admissibility/prompts/todo-prompt-repair.md`.
+- [x] Added 2026-07-18 — Extract the frozen selector-phase theorem library
+  into first-class canonical results files, assign SP-R1--SP-R37 and SP-N1,
+  preserve exact finite/conditional scopes, reconcile the whole-prefix
+  homogeneous multiplier with reserved $A_i$, and ripple active imports and
+  navigation away from historical L-label-only citations.
 - [ ] Added 2026-07-17 — Finish the current-doc notation cleanup for proof and
   proof-sequence derivatives after the first-class results files: normalize the
   determinant parent to $U_{\mathrm{par}}/V_{\mathrm{par}}$ and keep selector
@@ -114,29 +202,30 @@ to those hypotheses or routes.
   universal first-defect pinning, a prefix–bulk–suffix wall,
   mechanical-residue obstruction, and the total rooted-plus-rotation basin
   wall.
-- [ ] Added 2026-07-15 — Determine how rooted loss, root competition,
-  primitivity, legal laminar structure, residue compatibility, cyclic closure,
-  and carry/contact structure cooperate beyond the unrestricted $O(m_A/u)$
-  wall.
+- [x] Added 2026-07-15; superseded 2026-07-18 — Replace the broad request to
+  combine rooted loss, root competition, primitivity, laminar structure,
+  residue compatibility, closure, and carry/contact structure with the exact
+  meeting theorem and declared rank-two families above.
 - [x] Added 2026-07-14 — Prove that every legal singleton bridge is primitive.
 - [x] Added 2026-07-14 — Classify the canonical maximum-plateau tie-break for
   singleton bridges, the remaining refinement of the rooted rank-one theorem.
-- [ ] Added 2026-07-14 — Determine whether the stronger claim that the least
-  positive canonical bridge is always singleton is needed by the obstruction;
-  do not pursue it merely to strengthen the finite C2 observation.
+- [x] Added 2026-07-14; closed 2026-07-18 — The stronger claim that the least
+  positive canonical bridge is always singleton is not needed after complete
+  singleton exclusion; retain the finite C2 observation at its stated scope.
 - [x] Added 2026-07-14 — Derive exact one-interval and two-token
   syndromes, including their legal nesting/disjointness and residue formulas.
 - [x] Added 2026-07-15 — Prove R16–R17: universal first-defect valuation,
   exact arithmetic-band pinning, $p=1$ exclusion, and the equivalent
   first-loss-cylinder congruence for every nonzero legal bridge.
-- [ ] Added 2026-07-15 — Apply the universal power-of-two factor to singleton,
-  interval, and rank-two families while retaining their odd-part syndromes.
-- [ ] Added 2026-07-15 — Analyze the pinned band representative along
-  continued-fraction, semiconvergent, or determinant rays, including
-  small-representative exceptions and comparison with the last band above
-  $2^{71}$.
-- [ ] Added 2026-07-15 — Formulate the F8 prefix–bulk–suffix wall symbolically
-  for arbitrary $\alpha<1/3$.
+- [x] Added 2026-07-15; absorbed 2026-07-18 — Retain the universal
+  power-of-two factor inside the declared rank-two arithmetic-fiber task;
+  singleton treatment is complete.
+- [x] Added 2026-07-15; deferred 2026-07-18 — Do not analyze the pinned band
+  representative over broad continued-fraction or determinant rays until a
+  current localized family requires that uniformity.
+- [x] Added 2026-07-15; superseded 2026-07-18 — Do not develop the F8
+  prefix–bulk–suffix wall for arbitrary $\alpha<1/3$ independently of the
+  WU-R17/partial-closure meeting theorem.
 - [x] Added 2026-07-15 — Replace the proposed affine-prefix upper bound with
   R18–R19: the exact pinned prefix-completion residual, forced first-defect
   phase, and prefix-support reduction.
@@ -157,18 +246,17 @@ to those hypotheses or routes.
 - [x] Added 2026-07-15 — Prove and index R31: the standard-orientation
   $b=0$ mismatch is one ternary digit, in a parity-fixed two-element signed
   class; record explicitly that it supplies neither a sign nor exclusion.
-- [ ] Added 2026-07-15 — For a response-classified residual family only, audit
-  whether R31 maps into existing parent-anchor or Green coordinates under
-  proved factor, phase, and coverage hypotheses.
+- [x] Added 2026-07-15; deferred 2026-07-18 — Reopen the R31-to-parent-anchor
+  or Green map only after a proved connector places a current residual family
+  in its exact factor, phase, and coverage hypotheses.
 - [x] Added 2026-07-15 — Prove and index R32's cycle-facing weighted-support
   budget and R33's standard-pair residual divisibility/sign corollary.
-- [ ] Added 2026-07-15 — On the same singleton or bounded-rank family used by
-  the response front, prove the exact interface between F8's fixed quarter bit
-  cap and one of the mechanical contacts bracketing $\lceil n/4\rceil$.
-- [ ] Added 2026-07-15 — Seek a common scalar identity connecting the
-  singleton/interval clearance numerator to the pinned loss progression,
-  $K_B$, or $\Xi(U,V)$, so the two active fronts meet in an exact
-  empty-intersection theorem.
+- [x] Added 2026-07-15; absorbed 2026-07-18 — The quarter-cap/contact
+  interface is now part of the six-part WU-R17 connector on a declared
+  bounded-rank family; singleton treatment is complete.
+- [x] Added 2026-07-15; absorbed 2026-07-18 — The requested common scalar
+  identity is now the exact meeting-theorem task above, with WU-R17's finite
+  parameter and the partial-closure corridor as the first interface.
 - [x] Added 2026-07-15 — Prove and index R34, the exact complete cyclic
   response of every legal singleton $L=e_p$, including its adjacent-dipole
   transport and affine contrast recurrence.
@@ -188,38 +276,38 @@ to those hypotheses or routes.
   of the coprime $\delta=1$ singleton family; record it as the first complete
   remainder family closed by the Knight-polynomial mechanism, distinct from
   R17's earlier $p=1$ exclusion.
-- [ ] Added 2026-07-16 — Prove or refute that every R34 maximizing phase lies
-  in the intrinsic cylinder
-  $0<N-\log_2(3/2)L<n-u\log_2 3$ or an explicit seam/contact exception set.
-- [ ] Added 2026-07-16 — Extend R40 to $\delta=z-1$ and fixed boundary
-  distances $2,3,\ldots$ using R39, prime-factor classification, or exact
-  companion recurrences; do not run an unstructured residue census.
-- [ ] Added 2026-07-16 — Derive the quotient-Knight singleton residual modulo
-  $2^{n/d}-3^{u/d}$ for $d=\gcd(n,u)>1$, including the localized defect block.
-- [ ] Added 2026-07-16 — Test whether the adaptive Layer 2 cylinder restricts
-  $\min(\delta,z-\delta)$ to a bounded or recursive return family.
-- [ ] Added 2026-07-15 — Classify R34's maximizing singleton phases only to
-  the extent needed to identify a small arithmetic-facing contact/cut set.
-- [ ] Added 2026-07-16 — For one interval and two laminar tokens, use R35's
-  exact Green superposition to classify the remaining inverse-gauge, cyclic-
-  minimum, and arithmetic effects; there is no Green interaction term to
-  prove.
-- [ ] Added 2026-07-15 — For residual quarter factors only, derive an
-  intercept-aware Ostrowski/return-word recurrence for $(R,H,\Xi,K_B)$.
-- [ ] Added 2026-07-15 — Extract an explicit uniform ceiling onset for
-  quarter-cap modulus domination; keep this elementary onset distinct from
-  F8's unresolved Baker onset.
-- [ ] Added 2026-07-15 — Prove or refute the cycle-facing suffix-gap implication
-  $h_k<2^{B_k}\Rightarrow h_k<2^{71}$ using its forced zero-carry and
-  cross-radix structure.
-- [ ] Added 2026-07-15 — For any suffix-gap survivor, classify whether the
-  pinned residual $K_B$ is representable by a legal AB prefix.
+- [x] Added 2026-07-16 — Close R34 maximizing-phase classification as a cycle-
+  closure task after R45; retain it only as optional Green structure.
+- [x] Added 2026-07-16 — Supersede the R40 fixed-boundary singleton extension
+  as a closure task after R44 proves complete coprime singleton exclusion.
+- [x] Added 2026-07-16 — Supersede the quotient-Knight singleton residual as a
+  closure task after R42 excludes every noncoprime singleton row.
+- [x] Added 2026-07-16 — Defer adaptive Layer 2 cylinder classification of
+  singleton Knight remainders; it is no longer required after R45.
+- [x] Added 2026-07-15 — Close singleton maximizing-phase contact
+  classification as an active task; exact arithmetic already excludes the
+  family.
+- [x] Added 2026-07-16; absorbed 2026-07-18 — Use R35's exact Green
+  superposition for one interval and two laminar tokens only inside the
+  declared rank-two arithmetic and meeting tasks; no Green interaction term
+  remains to prove.
+- [x] Added 2026-07-15; deferred 2026-07-18 — Reopen an intercept-aware
+  recurrence for $(R,H,\Xi,K_B)$ only if the WU-R17 connector selects those
+  residual quarter factors.
+- [x] Added 2026-07-15; deferred 2026-07-18 — Extract a quarter-cap modulus
+  onset only after a current theorem requires it; keep it distinct from any
+  Baker onset.
+- [x] Added 2026-07-15; deferred 2026-07-18 — Reopen the cycle-facing
+  suffix-gap implication only for a WU-localized residual family.
+- [x] Added 2026-07-15; deferred 2026-07-18 — Test representability of a
+  pinned residual $K_B$ only after an exact connector produces a suffix-gap
+  survivor.
 - [x] Added 2026-07-15 — Audit the proved asymptotic low-entry theorem and
   prove F8: aligned low entry at the canonical bridge root, with a zero-address
   tail and suffix-singleton pinning whenever $3B+C<n$.
-- [ ] Added 2026-07-15 — After the prefix–bulk–suffix obstruction selects the
-  cap fraction $\alpha$, extract its numerical Baker/irrationality onset and
-  compare it with the imported Hercher cycle domain.
+- [x] Added 2026-07-15; deferred 2026-07-18 — Extract a numerical
+  Baker/irrationality onset only after a current uniform obstruction selects
+  the cap fraction and needs that onset.
 - [x] Added 2026-07-15 — Send a self-contained manual-chat theory-agent
   handoff containing the current proved algebra, neutral width-and-band data,
   IA-G4/IA-S5 debts, and current directions/debt matrix for algebraic work and
@@ -227,10 +315,8 @@ to those hypotheses or routes.
 
 ### Directed finite computation
 
-- [ ] Added 2026-07-15 — Build the R34 singleton dangerous-phase atlas only if
-  its exact nested candidate sets compress the quarter/contact coordinates
-  that the arithmetic front must test; emit first counterexamples and winner
-  signatures rather than a range-only census.
+- [x] Added 2026-07-15; closed 2026-07-18 — Do not build the R34 singleton
+  dangerous-phase atlas as a closure task; R45 already excludes the family.
 
 - [x] Added 2026-07-14 — Implement and test compressed Christoffel evaluation
   of $M_{u,z}$, modular $M_{u,z}$, and the exact eligible singleton minimum.
@@ -269,20 +355,20 @@ to those hypotheses or routes.
 - [x] Added 2026-07-15 — Run one bounded streaming round for the exact R32
   support budget, lower/upper quarter-contact scalar classifier, and R33
   divisibility/size alternatives; report one compact factual summary.
-- [ ] Added 2026-07-15 — After a pinned-representative ray recurrence or a
-  mechanical-suffix residue family is specified, define a neutral finite panel
-  with exact fields and an obstruction predicate before launching computation.
+- [x] Added 2026-07-15; deferred 2026-07-18 — Do not launch the generic
+  pinned-representative or mechanical-suffix panel until a current theorem
+  specifies the recurrence, family, exact fields, and obstruction predicate.
 - [ ] Added 2026-07-15 — If an eventual uniform theorem begins above
   $u=1.375\times10^{11}$, specify and run a streaming finite certificate only
   for the intervening theorem-defined domain, then return that certificate
   packet for theory review.
 
-The intended closure architecture is a uniform obstruction forcing some
-coordinate below a symbolic finite basin cutoff $X$, followed by a finite
-closure certificate. The current Barina and Hercher bounds provide the
-strongest available numerical instantiation but should not determine the
-response theorem. A new finite certificate is conditional, not a default
-stage.
+The intended closure architecture is a uniform algebraic exclusion or a
+uniform obstruction forcing some coordinate below a symbolic finite basin
+cutoff $X$.  The current Barina and Hercher bounds provide the strongest
+available numerical instantiation but should not determine the response
+theorem.  A new finite certificate is conditional on a theorem whose onset
+lies above the imported cycle domain, not a default stage.
 Do not target a genuine Layer 0 survivor row without a specific unresolved
 mechanism that cannot be decided by this architecture.  Survivor-scale
 computation requires an explicit written justification before it is added
@@ -300,9 +386,9 @@ here.
   selector, and RLL modules.
 - [x] Added 2026-07-14 — Leave one canonical current directions file and one
   compact current debt matrix.
-- [ ] Added 2026-07-15 — Promote the interim directions to a stable current
-  architecture only after the pinned-representative or prefix–bulk–suffix
-  obstruction is established beyond the proposal stage.
+- [x] Added 2026-07-15 — Replace the interim singleton-first directions with
+  the user-accepted 2026-07-18 resonant-extension localization/arithmetic
+  framework; preserve the earlier synthesis as dated provenance.
 
 ## P1 — Research Document Integrity
 

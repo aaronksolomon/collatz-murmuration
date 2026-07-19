@@ -954,7 +954,8 @@ The audit also corrects the earlier coordinate interpretation:
 ```
 
 - result file:
-  [`integer-admissibility-emp-results.md`](./integer-admissibility/integer-admissibility-emp-results.md)
+  [`selector-phase-emp-results.md`](./integer-admissibility/selector-phase/selector-phase-emp-results.md)
+  (SP-ER1)
 - reviewed compact table:
   [`../../data/ia_shadow_ab_displacement_profile_20260717.csv`](../../data/ia_shadow_ab_displacement_profile_20260717.csv)
 - reviewed selected-panel records:
@@ -973,7 +974,7 @@ The audit also corrects the earlier coordinate interpretation:
 
 **Class: deterministic catalog plus exact finite canonical censuses.**
 
-The wall-unification compute rounds promote three direction-shaping findings:
+The wall-unification compute rounds promote four direction-shaping findings:
 
 1. **WU-E1:** the reviewed panels reject three universal mechanisms. The
    locking ratio is not uniformly below one on the `36` eligible catalog rows
@@ -986,12 +987,22 @@ The wall-unification compute rounds promote three direction-shaping findings:
 3. **WU-E3:** on all `26` positive-$D$ catalog rows with
    $505\le n\le1{,}000{,}000$, every deterministic WU-R14 forced completion
    fails the required odd count. Across five caps per row, the largest
-   mechanical address continuation is $\tau_B-B=8$.
+   mechanical address continuation is $\tau_B-B=8$.  On the same `130`
+   row/cap prefixes, every exact WU-R18 comparison has
+   $\mathscr E(U;R)<\varepsilon$; at the quarter cap,
+   $\log_2(\mathscr E/\varepsilon)$ ranges from `-368.369...` to
+   `-75461.486...`.
+4. **WU-E4:** across `9,548` exact Hensel-valuation records on a dense panel
+   through $n=5000$, a logarithmic sample through $n=10^6$, and the eligible
+   catalog rows, the tail closely tracks $2^{-c}$ and the maximum is $C_B=12$.
+   No record has linear-scale continuation, but the panel proves no
+   asymptotic bound.
 
 The first item falsifies only the unconditioned universal formulations. The
 second does not prove a $1/2$ lift-gap theorem. The third excludes the
-late-depth branch only on the declared catalog panel and proves no asymptotic
-address bound.
+late-depth branch only on the declared catalog panel. The fourth supports a
+generic $2$-adic finite null; neither address result proves an asymptotic
+bound.
 
 - canonical result file:
   [`wall-unification-emp-results.md`](./integer-admissibility/wall-unification/wall-unification-emp-results.md)
@@ -1003,7 +1014,7 @@ address bound.
 
 **Class: exact finite panels plus labeled adversarial and sampled controls.**
 
-The frozen v4 selector-phase round is now preserved canonically as IA-ER2.
+The frozen v4 selector-phase round is now preserved canonically as SP-ER2.
 Its principal attrition facts are:
 
 - exact low-entry rates fall from `14,895/4,194,303` on row $(89,56)$ to
@@ -1031,13 +1042,78 @@ control intervals fail the theorem scale gate. The result therefore records a
 repeated scarcity/nearest-miss pattern and the failure modes of naive probes;
 it does not establish a universal integer-supply wall.
 
-- canonical broad result:
-  [`integer-admissibility-emp-results.md`](./integer-admissibility/integer-admissibility-emp-results.md)
+- canonical selector-phase result:
+  [`selector-phase-emp-results.md`](./integer-admissibility/selector-phase/selector-phase-emp-results.md)
 - cross-program attrition survey:
   [`integer-supply-attrition-survey.md`](./integer-admissibility/integer-supply-attrition-survey.md)
-- frozen synthesis and provenance: linked by IA-ER2
+- frozen synthesis and provenance: linked by SP-ER2
 - boundary: the exact, adversarial, and sampled populations declared in
-  IA-ER2; no theorem-scale or all-row extrapolation.
+  SP-ER2; no theorem-scale or all-row extrapolation.
+
+## ER13 — Two-Knight-interval complementary-resultant census
+
+**Class: exact exhaustive finite arithmetic census.**
+
+Every legal two-maximal-interval R51 cap was tested in every eligible coprime
+positive-$D$ AB row through $n=60$: `141` rows and `738,963` cap
+polynomials.  In every case,
+
+```math
+\gcd\left(
+\operatorname{Res}(Q_J,X^u-2),
+\operatorname{Res}(Q_J,X^n-3)
+\right)<D.
+```
+
+The largest ratio is $11/1909=0.005762179\ldots$ at row $(12,7)$.  The exact
+decomposition also finds `73` modulus-relevant root-switching cases with
+
+```math
+\gcd(D,R_2,R_3)>
+\gcd(D,Q_J(\gamma)),
+```
+
+but no case in which the switched component supplies all of $D$.  Thus the
+census supports the complementary-gcd inequality while falsifying equality
+with the exact Knight fiber, including after intersection with $D$.  The
+finite strict inequality is stronger than the uniform exclusion target
+$D\nmid\gcd(R_2,R_3)$.
+
+PLC-E1 resolves the same population at prime-power scale and strengthens the
+finite statement: every cap separately satisfies
+
+```math
+D\nmid R_2(Q_J)
+\quad\text{and}\quad
+D\nmid R_3(Q_J).
+```
+
+Its `2,064,674` local records contain `2,023,198` clean killers, `41,403`
+exact hits, `73` switch-filled prime powers, and no partial-switch killers.
+The depths are not ordered: `18,093` records have $a_p<b_p$, `18,035` have
+$a_p>b_p$, and `2,028,546` have equality.  At full prime-power depth, `17,135`
+records have $R_3$ full and $R_2$ deficient, while `17,426` have the reverse.
+Writing $G_i=\gcd(D,R_i)$, the cap-level relation is: $G_2=G_3$ on `703,528`
+caps, proper $G_2\mid G_3$ on `17,533`, proper $G_3\mid G_2$ on `17,854`,
+and incomparability on `48`.  Thus dual-resultant equivalence and both nesting
+directions are false on the finite domain.  The largest prime factor of $D$
+is a shared killer in all but one cap, but the depth data do not select one
+norm projection over the other.
+
+- canonical result:
+  [`constrained-rho-families-emp-results.md`](./integer-admissibility/constrained-rho-families/constrained-rho-families-emp-results.md)
+  (E1), with prime-local refinement in
+  [`prime-local-coordination-emp-results.md`](./integer-admissibility/prime-local-coordination/prime-local-coordination-emp-results.md)
+  (PLC-E1)
+- exact tool and focused tests: `tools/probe_two_knight_resultants.py` and
+  `tests/test_probe_two_knight_resultants.py`, plus
+  `tools/probe_two_knight_prime_local.py` and
+  `tests/test_probe_two_knight_prime_local.py`
+- raw row summaries, switched-component witnesses, progress, logs, and
+  detached reproduction command: linked from E1; the cap-by-prime-power
+  tables and single-resultant run are linked from PLC-E1
+- boundary: coprime positive-$D$ AB rows through $n=60$ and exactly two
+  maximal Knight intervals; no asymptotic or all-rank claim.
 
 ## Other tracked research assets
 

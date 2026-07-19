@@ -143,6 +143,102 @@ Source: [`cycle-bounds-results.md`](cycle-bounds/cycle-bounds-results.md), Part 
   the primitive parity necklaces passing this divisor test whose resulting
   integral coordinates also have the prescribed parity pattern and sign.
 
+### 1.2a Resonant-extension class identifications
+
+Source:
+[`resonant-extension-results.md`](integer-admissibility/resonant-extension/resonant-extension-results.md).
+
+- **Cyclic obstruction and canonical carry class (RE-R1).** — *Proved.*  For
+  $D>0$,
+
+  ```math
+  \mathfrak o(w):=[\mathbf w]\in\operatorname{coker}A_w,
+  \qquad
+  \mathfrak o(w)=-2^n[\kappa].
+  ```
+
+  Both classes vanish exactly when $D\mid\rho(w)$.  The class $[\kappa]$ is
+  independent of the chosen lift, while the bounded canonical $\kappa$ is a
+  distinguished $2$-adic representative.  An explicit cokernel character
+  sends $\mathfrak o(w)$ to $\rho(w)\bmod D$.
+
+- **Integral splitting of triangular monodromy (RE-R2).** — *Proved.*  The
+  filtered integral extension represented by
+
+  ```math
+  M_w=
+  \begin{pmatrix}3^u&\rho(w)\\0&2^n\end{pmatrix}
+  ```
+
+  splits over its original lattice, equivalently is diagonalized by an
+  integral unipotent conjugacy, iff $D\mid\rho(w)$.  Rational or
+  finite-index splitting is not equivalent.
+
+- **Lifted determinant height and R47 character (RE-R3).** — *Proved.*  For
+  every legal bridge,
+
+  ```math
+  \mathfrak h_t=nt-uj_t=r_t+uL_t,
+  \qquad
+  \mathcal P_L(Y)=\sum_tY^{-\mathfrak h_t}.
+  ```
+
+  In a coprime row,
+
+  ```math
+  F(L)\equiv3^{u-1}\mathcal P_L(\gamma)\pmod D.
+  ```
+
+- **Exact coprime arithmetic quotient and legal relation lattices (RE-R4).**
+  — *Proved.*  If $\gcd(n,u)=1$, then
+
+  ```math
+  \mathbb Z[Y,Y^{-1}]/(Y^u-2,Y^n-3)
+  \cong\mathbb Z/D\mathbb Z,
+  ```
+
+  and, for an integer representative $\widetilde\gamma$ of the Knight unit,
+
+  ```math
+  (Y^u-2,Y^n-3)=(D,Y-\widetilde\gamma).
+  ```
+
+  Circuit and Graver questions are defined only after declaring a finite
+  relation lattice $\ker\Phi_{n,u,S}$ or a bounded-support integral syzygy
+  matrix; the theorem does not supply a legal conformal decomposition.
+
+- **Integral odd-phase elimination and weighted Green gauge (RE-R5).** —
+  *Proved.*  Unimodular elimination of physical zero phases gives
+
+  ```math
+  A_w\sim_{\mathrm{GL}_{\mathbb Z}}
+  I_z\oplus\mathcal B_{\boldsymbol\gamma}.
+  ```
+
+  For a legal bridge,
+
+  ```math
+  \mathcal B_{\boldsymbol\gamma}D_L=D_L\mathcal G_a,
+  \qquad
+  \Lambda_L=D_L^{-1}\mathbb Z^u,
+  ```
+
+  so the gauge is an exact integral isomorphism on $\Lambda_L$, not generally
+  on the standard lattice.  Inclusion of $\mathbb Z^u$ into $\Lambda_L$
+  nevertheless induces an abstract cokernel isomorphism because the lattice
+  quotient is $2$-primary and $D$ is odd; it does not preserve simple
+  representatives.  The obstruction source is $2^{-L}$; R35's source
+  $\mathbf1-2^{-L}$ is its affine complement relative to the mechanical
+  source.
+
+- **Master class-level unification and representative boundary (RE-R6).** —
+  *Proved from RE-R1--RE-R5 and R47.*  The obstruction, carry, monodromy,
+  candidate Green-source, rooted numerator, and Knight character are exact
+  realizations of one cyclic $D$-torsion class.  Their distinguished
+  representatives retain different $2$-adic, Archimedean, sparse-support,
+  and norm information, so collapsing to the abstract class neither yields a
+  legal inverse theorem nor transfers low complexity between representations.
+
 ### 1.3 AB minimax
 
 Source: [`ab-minimax-results.md`](ab-minimax/ab-minimax-results.md).
@@ -251,7 +347,7 @@ L_0=L_u=0.
   $L=0$ cannot encode a least-period nontrivial positive integer cycle.
 
 - **Explicit canonical-root low entry and singleton suffix (F8).** —
-  *Proved from canonical rooted loss and L2A–L2B–L3–L4B.* Fix $\alpha>0$ and an
+  *Proved from canonical rooted loss and SP-R1--SP-R5 plus SP-R9.* Fix $\alpha>0$ and an
   integer cap $B(n)$ with $\alpha n\le B(n)\le n$ eventually. Then for some
   $n_0(\alpha)$, every integer-cycle candidate of length $n\ge n_0(\alpha)$
   satisfies at its canonical maximum-walk AB-floor root
@@ -1190,7 +1286,7 @@ L_0=L_u=0.
 
 ### 3.1 Parity cylinders and closure gaps
 
-Source: [`closure-gap-results.md`](integer-admissibility/closure-gap-results.md).
+Source: [`closure-gap-results.md`](integer-admissibility/wall-unification/closure-gap-results.md).
 
 - **Finite Parity-Cylinder Theorem.** — *Proved.* For each
   $w\in\{0,1\}^n$, there is a unique $R(w)\in[0,2^n)$ such that every
@@ -1419,9 +1515,298 @@ Source:
   still subject to weight, canonical-root, first-depth, and exact-return
   checks.
 
+- **Ascent-weighted terminal overflow wall (WU-R15).** — *Proved under
+  WU-R11's hypotheses.* With $d=\gcd(n,u)$ and
+
+  ```math
+  c_{\mathrm{asc}}(n,u)
+  =
+  \frac{2^{1-(z-d)/u}(1-2^{-d/u})}{\Lambda_{n,u}d},
+  ```
+
+  every bridge ascent phase has mechanical mass greater than
+  $c_{\mathrm{asc}}(n,u)$. A rise of $H$ therefore forces
+
+  ```math
+  \frac{\Delta(L)}{M_{u,z}}
+  >c_{\mathrm{asc}}(n,u)(H-1+2^{-H}).
+  ```
+
+  On the terminal-overflow branch, the bound tends to $\ln3/3$ along
+  near-critical coprime rows. Its contrapositive strengthens WU-R12's
+  high-relative-floor hypothesis but does not supply that premise uniformly.
+
+- **Mechanical Hensel quotient and first-loss window (WU-R16).** — *Proved
+  under WU-R13's setup.* Let
+
+  ```math
+  \chi_B=\frac{M_{u,z}-DR_{\mathrm{AB}}(B)}{2^B}.
+  ```
+
+  Then the mechanical address continuation is exactly
+
+  ```math
+  C_B=\tau_B-B=\min\{n-B,v_2(\chi_B)\}.
+  ```
+
+  Every WU-R13 candidate has $e-B\le C_B$, so its first positive bridge index
+  belongs to a half-open interval containing at most
+  $\lceil u(C_B+1)/n\rceil$ integers.
+
+- **First-loss prefix weight and binary-to-ternary transport (WU-R17).** —
+  *Proved under the R17 first-loss, exact-cycle, and F8 selected-root low-entry
+  hypotheses.* If $p_{\mathrm{loss}}$ is the first positive bridge index and
+
+  ```math
+  e_{\mathrm{loss}}
+  =
+  \left\lfloor\frac{p_{\mathrm{loss}}n}{u}\right\rfloor-1,
+  ```
+
+  then the length-$e_{\mathrm{loss}}$ mechanical prefix
+  $U_{\mathrm{loss}}$ has exactly $p_{\mathrm{loss}}$ one-bits. Every exact
+  low-entry candidate is therefore
+
+  ```math
+  x=R(U_{\mathrm{loss}})+2^{e_{\mathrm{loss}}}s
+  ```
+
+  in an explicit finite $s$-range, and
+
+  ```math
+  T_{U_{\mathrm{loss}}}(x)
+  =H(U_{\mathrm{loss}})+3^{p_{\mathrm{loss}}}s.
+  ```
+
+  A compatible continuation $V$ of length $m$ and weight $v$ restricts
+  $s=s_V+2^mt$ and produces an exact endpoint progression of step
+  $3^{p_{\mathrm{loss}}+v}$. Identification with SP-R13's historical
+  selector coordinate, residue, finite range, and target interval is not part
+  of WU-R17.
+
+- **Exact partial closure-budget comparison and mechanical bound (WU-R18).**
+  — *Exact comparison proved for every positive-$D$ prefix with positive
+  cylinder residue; bounds proved for the lower-mechanical prefix.*  If $U$
+  has length $B$, weight $k$, cylinder pair $(R,H)$, and
+  $\varepsilon=n-u\log_2 3$, then
+
+  ```math
+  \mathscr E(U;R)-\varepsilon
+  =
+  \log_2\frac{3^{u-k}H}{2^{n-B}R}.
+  ```
+
+  Hence the sign is decided by one exact integer comparison.  For
+  $\delta=\varepsilon/u$, the mechanical prefix satisfies
+
+  ```math
+  \mathscr E(U;R)
+  \le
+  \log_2\left(
+  1+\frac{2^{k\delta}-1}{3R(2^\delta-1)}
+  \right),
+  ```
+
+  so scalar exhaustion requires
+
+  ```math
+  R\le
+  \frac{2^{k\delta}-1}
+  {3(2^\delta-1)(2^\varepsilon-1)}.
+  ```
+
+  The simpler corollary is
+
+  ```math
+  \mathscr E(U;R)
+  <\frac{k2^{\varepsilon}}{3R\ln2},
+  ```
+
+  so scalar exhaustion $\mathscr E(U;R)\ge\varepsilon$ requires
+  $R<k2^{\varepsilon}/(3\varepsilon\ln2)$.  This closes the proposed scalar
+  mechanism, not every use of partial closure in a coupled invariant.  If a
+  suffix $V$ of length $N=n-B$ and weight $v=u-k$ returns $H$ to $R$, then
+
+  ```math
+  2^NR-3^vH=\rho(V),
+  \qquad
+  \mathscr E(U;R)+\mathscr E(V;H)=\varepsilon.
+  ```
+
+  Thus the surviving interface is exact membership of the cross-determinant
+  in the legal suffix-numerator language together with the itinerary, return,
+  root, address, and carry constraints.
+
+- **Global phasewise lift-zero and carry-free reduction (WU-R19).** — *Proved
+  for every hypothetical positive integer cycle with $n\ge505$.* At every
+  cyclic phase,
+
+  ```math
+  0<X_j=R_j<2^n,
+  \qquad
+  \upsilon_j=0,
+  \qquad
+  \kappa_j=0.
+  ```
+
+  Hence $g_j=e_j=\widehat\kappa_t=0$ wherever defined. The result does not
+  force the canonical bridge $L$ to vanish.
+
+- **Reciprocal quarter-cylinder contact (WU-R20).** — *Proved from F8 for
+  every hypothetical positive integer cycle with $n\ge505$.* At the canonical
+  AB root, split $w=UV$ at $B=\lceil n/4\rceil$ and put
+  $x=X_0$, $y=T_U(x)$, and $k=|U|_1$. Then
+
+  ```math
+  \mathcal C(U)=(x,y),
+  \qquad
+  \mathcal C(V)=(y,x),
+  ```
+
+  and
+
+  ```math
+  2^By=3^kx+\rho(U),
+  \qquad
+  2^{n-B}x=3^{u-k}y+\rho(V).
+  ```
+
+  The two R24 composition lifts vanish for this factorization.
+
+### 3.1b Reciprocal-band and local-norm results
+
+Canonical source:
+[`reciprocal-band-norm-results.md`](integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md).
+
+- **All-root reciprocal-cut band (RBN-R1).** — *Proved for hypothetical
+  positive integer cycles in positive-$D$ rows.*  With
+
+  ```math
+  M_{n,u}^{\mathrm{orb}}
+  =\left(\frac32\right)^u(m_A+1)-1,
+  ```
+
+  every phase has $X_j\le M_{n,u}^{\mathrm{orb}}$.  If both $B$ and $n-B$
+  exceed $\log_2M_{n,u}^{\mathrm{orb}}$, then at every cyclic root
+
+  ```math
+  \mathcal C(U_j)=(X_j,X_{j+B}),
+  \qquad
+  \mathcal C(V_j)=(X_{j+B},X_j).
+  ```
+
+  Put
+
+  ```math
+  \beta_{\mathrm{rec}}
+  =1-\frac1{\log_2 3}.
+  ```
+
+  For fixed
+  $0<\eta<(1-2\beta_{\mathrm{rec}})/2$ and all sufficiently large $n$, every
+  integer cut in
+
+  ```math
+  (\beta_{\mathrm{rec}}+\eta)n
+  \le B\le
+  (1-\beta_{\mathrm{rec}}-\eta)n
+  ```
+
+  has this reciprocal property.  The limiting maximal normalized band width
+  is $1-2\beta_{\mathrm{rec}}\approx0.261859507$.
+
+- **Sliding positive closure measure (RBN-R2).** — *Proved for hypothetical
+  positive integer cycles.*  With
+
+  ```math
+  \lambda_j^{\mathrm{cl}}
+  =\mathbf1_{\{w_j=1\}}
+  \log_2\left(1+\frac1{3X_j}\right)
+  ```
+
+  and
+
+  ```math
+  \mathscr E_j(B)
+  =\log_2\frac{2^BX_{j+B}}{3^{k_j(B)}X_j},
+  ```
+
+  one has
+
+  ```math
+  \mathscr E_j(B)=\sum_{s=0}^{B-1}\lambda_{j+s}^{\mathrm{cl}},
+  \qquad
+  \mathscr E_j(B)+\mathscr E_{j+B}(n-B)=\varepsilon,
+  ```
+
+  ```math
+  \sum_j\mathscr E_j(B)=B\varepsilon,
+  \qquad
+  \mathscr E_{j+1}(B)-\mathscr E_j(B)
+  =\lambda_{j+B}^{\mathrm{cl}}-\lambda_j^{\mathrm{cl}}.
+  ```
+
+  On an RBN-R1 reciprocal cut,
+
+  ```math
+  \mathscr E_j(B)
+  =\log_2\left(
+  1+\frac{\rho(U_j)}{3^{k_j(B)}X_j}
+  \right).
+  ```
+
+- **Tame distinguished-root norm decomposition (RBN-R3).** — *Proved for
+  coprime rows at $p^e\parallel D$ with $p\nmid un$.*  For
+  $f=X^u-2$ and $h=2X^{n-u}-3$,
+
+  ```math
+  \operatorname{Res}(f,h)=\pm D.
+  ```
+
+  If $\alpha^u=2$ is the Hensel lift of the Knight root, every off-diagonal
+  root $\alpha\zeta$, $\zeta\ne1$, satisfies
+  $v_p(h(\alpha\zeta))=0$.  Thus the whole $p^e$ row-intersection depth lies
+  on the distinguished branch.  For a monic cap $Q$, the capped depths split
+  exactly as
+
+  ```math
+  a_p=\min\{e,d_p+s_{2,p}\},
+  \qquad
+  b_p=\min\{e,d_p+s_{3,p}\},
+  ```
+
+  where $d_p$ is the distinguished Knight depth and $s_{2,p},s_{3,p}$ are
+  the sums over the nontrivial $u$th- and $n$th-root branches.  This does not
+  compare the two off-diagonal sums or cover wild primes.
+
+- **Clean-killer and factor-degree criteria (RBN-R4).** — *Proved for monic
+  integral cap polynomials, with no tame-prime hypothesis.*  For every prime
+  $p$,
+
+  ```math
+  \gcd_{\mathbb F_p}(\overline Q,X^u-2)=1
+  \Longrightarrow
+  p\nmid\operatorname{Res}(Q,X^u-2).
+  ```
+
+  If $\mu_p(u,2)$ is the least irreducible-factor degree of $X^u-2$ over
+  $\mathbb F_p$, then
+
+  ```math
+  \mu_p(u,2)>\deg Q
+  \Longrightarrow
+  p\nmid\operatorname{Res}(Q,X^u-2).
+  ```
+
+  Hence a divisor $p\mid D$ with $\mu_p(u,2)>z$ kills every legal cap of
+  degree at most $z$ in the row.
+
 ### 3.2 Triangular address and shadow
 
-Source: [`proof-outline-v4.md`](integer-admissibility/selector-phase/proof-outline-v4.md).
+Canonical source:
+[`selector-phase-results.md`](integer-admissibility/selector-phase/selector-phase-results.md).
+Historical derivation source:
+[`proof-outline-v4.md`](integer-admissibility/selector-phase/proof-outline-v4.md).
 
 Let $R=\sum_{t=0}^{n-1}\ell_t2^t$ be the least parity-cylinder residue of a
 rooted word $w$, let $R^{<t}=\sum_{j<t}\ell_j2^j$, and put
@@ -1429,7 +1814,8 @@ rooted word $w$, let $R^{<t}=\sum_{j<t}\ell_j2^j$, and put
 ```math
 S_t=\sum_{j<t}w_j,
 \qquad
-q_t=\frac{3^{S_t}R^{<t}+A_t^{\mathrm{pref}}}{2^t},
+q_t^{\mathrm{tri}}
+=\frac{3^{S_t}R^{<t}+A_t^{\mathrm{pref}}}{2^t},
 ```
 
 where $A_t^{\mathrm{pref}}$ is defined by
@@ -1439,10 +1825,10 @@ where $A_t^{\mathrm{pref}}$ is defined by
 =3^{S_t}x+A_t^{\mathrm{pref}}.
 ```
 
-- **Triangular address and low entry (L2A).** — *Proved.* The address bits obey
+- **SP-R1--SP-R2 (historical L2A): triangular address and low entry.** — *Proved.* The address bits obey
 
   ```math
-  \ell_t\equiv w_t-q_t\pmod2.
+  \ell_t\equiv w_t-q_t^{\mathrm{tri}}\pmod2.
   ```
 
   For every $0\le B\le n$,
@@ -1453,21 +1839,22 @@ where $A_t^{\mathrm{pref}}$ is defined by
   \ell_t=0\quad(B\le t<n).
   ```
 
-  Under these equivalent conditions, the triangular quotient and integer
-  shadow coincide on the suffix, and
-  $y_{t+1}=T_{w_t}(y_t)$ for $B\le t<n$.
+  Let $q_0=R$ and $q_{t+1}=T_{w_t}(q_t)$ be the ordinary integer shadow.
+  Under these equivalent conditions, $q_t^{\mathrm{tri}}=q_t$ on the suffix,
+  and
+  $q_{t+1}=T_{w_t}(q_t)$ for $B\le t<n$.
 
-- **Suffix singleton residue (L3).** — *Proved.* Let
+- **SP-R3 (historical L3): suffix singleton residue.** — *Proved.* Let
   $s=w_B\cdots w_{N-1}$ have length $L=N-B$, and let
   $r_2(s)\in[0,2^L)$ be its unique parity-cylinder residue. The integer-shadow
-  entrance satisfies $y_B\equiv r_2(s)\pmod{2^L}$. If $R<2^B$ and $L>2B$,
+  entrance satisfies $q_B\equiv r_2(s)\pmod{2^L}$. If $R<2^B$ and $L>2B$,
   then
 
   ```math
-  y_B=r_2(s).
+  q_B=r_2(s).
   ```
 
-- **Affine suffix identity (L4A).** — *Proved.* On a zero-address suffix put
+- **SP-R4 (historical L4A): affine suffix identity.** — *Proved.* On a zero-address suffix put
 
   ```math
   P_t=\prod_{m=0}^{t-1}a_{w_{B+m}}
@@ -1477,15 +1864,17 @@ where $A_t^{\mathrm{pref}}$ is defined by
   Then, for $0\le t\le N-B$,
 
   ```math
-  X_{B+t}-y_{B+t}=P_t(X_B-y_B).
+  X_{B+t}-q_{B+t}=P_t(X_B-q_B).
   ```
 
-- **Global shadow identity (L4B).** — *Proved.* Let
-  $\delta=1-3^u/2^n$, $\Delta=T_w(R)-R$, $E=\Delta/\delta$, and
-  $A_t=\prod_{m<t}a_{w_m}$. Then
+- **SP-R5 (historical L4B): global shadow identity.** — *Proved.* Let
+  $\delta_{\mathrm{cyc}}=1-3^u/2^n$,
+  $\Delta_{\mathrm{sh}}=T_w(R)-R$,
+  $E_{\mathrm{sh}}=\Delta_{\mathrm{sh}}/\delta_{\mathrm{cyc}}$, and
+  $A_t^{\mathrm{hom}}=\prod_{m<t}a_{w_m}$. Then
 
   ```math
-  X_t=y_t+A_tE
+  X_t=q_t+A_t^{\mathrm{hom}}E_{\mathrm{sh}}
   \qquad(0\le t\le n).
   ```
 
@@ -1495,18 +1884,18 @@ where $A_t^{\mathrm{pref}}$ is defined by
   X_j=R_j+2^nk_j.
   ```
 
-- **Pullback fence (L5-Fence).** — *Proved.* If
+- **SP-R7 (historical L5-Fence): pullback fence.** — *Proved.* If
   $m(w)\ge fm_A$ and $G_A^-(w)\le\sigma$, then
 
   ```math
-  E\ge
+  E_{\mathrm{sh}}\ge
   \Theta_{\mathrm{all}}(f,\sigma)
   :=
   \max_{0\le t<n}
-  \frac{(f+h_A(t)/m_A-\sigma)m_A-y_t}{A_t}.
+  \frac{(f+h_A(t)/m_A-\sigma)m_A-q_t}{A_t^{\mathrm{hom}}}.
   ```
 
-- **Witness implies centered damage (L6).** — *Proved.* If
+- **SP-R8 (historical L6): witness implies centered damage.** — *Proved.* If
   $m(w)\ge fm_A$ and, for some $t$ and $\eta>0$,
 
   ```math
@@ -2040,48 +2429,27 @@ statements.
 
 ### 9.8 Frozen selector-phase theorem library
 
-The following results remain valid in their proved scopes although their
-program is frozen. Sources are current non-archived selector-phase files.
+The following results remain valid in their stated scopes although their
+program is frozen. The two canonical SP results files are now the forward
+citation targets; historical labels remain aliases there.
 
-| Canonical name | Proof status | Source |
-|---|---|---|
-| L1A — AB Stability-Cell Fence | Proved | [`proof-outline-v4.md`](integer-admissibility/selector-phase/proof-outline-v4.md) |
-| L2B — Explicit Low-Entry Supply for Fixed Linear Caps | Proved | [`proof-outline-v4.md`](integer-admissibility/selector-phase/proof-outline-v4.md) |
-| L1B Exact Branch Decomposition | Proved exhaustive split | [`l1b-work.md`](integer-admissibility/selector-phase/lemma1-work/l1b-work.md) |
-| Cancellation Lemma | Proved | [`l1b-work.md`](integer-admissibility/selector-phase/lemma1-work/l1b-work.md) |
-| HSE Case A Local Shifted-Margin Lemma | Proved in its stated local scope | [`l1b-work.md`](integer-admissibility/selector-phase/lemma1-work/l1b-work.md) |
-| Floor-Phase Normal Form | Proved | [`floor-phase-selector-work.md`](integer-admissibility/abc/layer2/floor-phase-work/floor-phase-selector-work.md) |
-| Top-Interval Reformulation | Proved | [`floor-phase-selector-work.md`](integer-admissibility/abc/layer2/floor-phase-work/floor-phase-selector-work.md) |
-| No-Wrap Lemma | Proved | [`floor-phase-selector-work.md`](integer-admissibility/abc/layer2/floor-phase-work/floor-phase-selector-work.md) |
-| Beatty Formula for $X$ | Proved | [`floor-phase-selector-work.md`](integer-admissibility/abc/layer2/floor-phase-work/floor-phase-selector-work.md) |
-| Christoffel Recursion for $X$ | Proved | [`floor-phase-selector-work.md`](integer-admissibility/abc/layer2/floor-phase-work/floor-phase-selector-work.md) |
-| $D<M$ Criterion | Proved | [`floor-phase-selector-work.md`](integer-admissibility/abc/layer2/floor-phase-work/floor-phase-selector-work.md) |
-| Hensel One-Candidate Reduction | Proved | [`floor-phase-selector-work.md`](integer-admissibility/abc/layer2/floor-phase-work/floor-phase-selector-work.md) |
-| Backward Deficit Ray | Proved | [`floor-phase-selector-work.md`](integer-admissibility/abc/layer2/floor-phase-work/floor-phase-selector-work.md) |
-| Forbidden Discrete-Log Set Equivalence | Proved | [`floor-phase-selector-work.md`](integer-admissibility/abc/layer2/floor-phase-work/floor-phase-selector-work.md) |
-| LD/$M$ Exclusion Lemma | Proved | [`floor-phase-selector-work.md`](integer-admissibility/abc/layer2/floor-phase-work/floor-phase-selector-work.md) |
-| Terminal-Carry Lemma A — Signed-Window Equivalence | Proved | [`terminal-carry-rigidity-proof-work.md`](integer-admissibility/abc/layer2/floor-phase-work/terminal-carry-rigidity-proof-work.md) |
-| Terminal-Carry Lemma B — Terminal Beatty Decomposition | Proved | [`terminal-carry-rigidity-proof-work.md`](integer-admissibility/abc/layer2/floor-phase-work/terminal-carry-rigidity-proof-work.md) |
-| Terminal-Carry Lemma C — Exact Prefix-Carry Transition | Proved | [`terminal-carry-rigidity-proof-work.md`](integer-admissibility/abc/layer2/floor-phase-work/terminal-carry-rigidity-proof-work.md) |
-| Terminal-Carry Lemma D.1 — Boundary-Pair Localization | Proved | [`terminal-carry-rigidity-proof-work.md`](integer-admissibility/abc/layer2/floor-phase-work/terminal-carry-rigidity-proof-work.md) |
-| Terminal-Carry Lemma E — Suffix Forcing | Proved | [`terminal-carry-rigidity-proof-work.md`](integer-admissibility/abc/layer2/floor-phase-work/terminal-carry-rigidity-proof-work.md) |
-| Terminal-Carry Lemma F — Symbolic Finite-State Descent | Computer-assisted proved over the certified `beatty-observed-factors` language | [`lemma-f-automaton-summary.md`](integer-admissibility/abc/layer2/floor-phase-work/lemma-f-automaton-summary.md) |
-| Terminal Boundary Exclusion Theorem | Computer-assisted proved in the stated positive-$D$ audited scope | [`terminal-carry-rigidity-proof-work.md`](integer-admissibility/abc/layer2/floor-phase-work/terminal-carry-rigidity-proof-work.md) |
-| L5 Selector-Separation Equivalence | Proved | [`l5-selector-separation-equivalence.md`](integer-admissibility/abc/layer2/floor-phase-work/l5-selector-separation-equivalence.md) |
-| Transport-Collapse Identity | Proved | [`d1-work.md`](integer-admissibility/abc/layer2/d1-d3-work/d1-work.md) |
-| D1 Primary-Phase $h_p=0$ Case | Proved | [`d1-work.md`](integer-admissibility/abc/layer2/d1-d3-work/d1-work.md) |
-| Harmless-Tie Lemma | Proved | [`d1-work.md`](integer-admissibility/abc/layer2/d1-d3-work/d1-work.md) |
-| D2 Empty-$\mathcal M_p$ Equivalence | Proved | [`d1-d3-pivot-and-selector-crux.md`](integer-admissibility/abc/layer2/d1-d3-work/d1-d3-pivot-and-selector-crux.md) |
-| D3.5 Adjacent-Transition Classification | Proved | [`d3-bridge-harmful-middle.md`](integer-admissibility/abc/layer2/d1-d3-work/d3-bridge-harmful-middle.md) |
-| Reduced-Gap Criterion | Proved | [`d3-bridge-harmful-middle.md`](integer-admissibility/abc/layer2/d1-d3-work/d3-bridge-harmful-middle.md) |
-| Cap-3 Sign Identity | Proved conditional on the positive-$D$ transport convention | [`lemma5-cap3-followon-spike.md`](integer-admissibility/selector-phase/lemma5-work/lemma5-cap3-followon-spike.md) |
-| Cap-3 Singleton Range | Proved under the one-window hypotheses | [`lemma5-cap3-followon-spike.md`](integer-admissibility/selector-phase/lemma5-work/lemma5-cap3-followon-spike.md) |
-| P-Side Interval Equivalence | Proved equivalence | [`lemma5-cap3-followon-spike.md`](integer-admissibility/selector-phase/lemma5-work/lemma5-cap3-followon-spike.md) |
-| L5B Local No-Shield Adjacency Lemma | Proved in its stated suffix class | [`lemma5b-final-scale-proof.md`](integer-admissibility/selector-phase/lemma5-work/lemma5b-final-scale-proof.md) |
-| L5B High-Endpoint Branch | Proved conditional | [`lemma5b-final-scale-proof.md`](integer-admissibility/selector-phase/lemma5-work/lemma5b-final-scale-proof.md) |
-| Two-Contact Elimination Identity | Proved | [`lemma5-two-contact-phase-program.md`](integer-admissibility/selector-phase/lemma5-work/lemma5-two-contact-phase-program.md) |
-| Negative-Reset Exit Lemma | Proved conditional | [`lemma5-positive-reset-bridge.md`](integer-admissibility/selector-phase/lemma5-work/lemma5-positive-reset-bridge.md) |
-| Positive-Reset Shield Identity | Proved identity | [`lemma5-positive-reset-bridge.md`](integer-admissibility/selector-phase/lemma5-work/lemma5-positive-reset-bridge.md) |
+| Canonical codes | Contents | Proof status | Source |
+|---|---|---|---|
+| SP-R1--SP-R5 | Triangular address, zero-tail itinerary, suffix singleton, affine suffix, global shadow and lift | Proved | [`selector-phase-results.md`](integer-admissibility/selector-phase/selector-phase-results.md) |
+| SP-R6--SP-R9 | Stability-cell fence, pullback fence, witness damage, explicit linear-cap low-entry supply | Proved in their stated scopes | [`selector-phase-results.md`](integer-admissibility/selector-phase/selector-phase-results.md) |
+| SP-R10--SP-R12 | Exact branch partition, same-branch cancellation, local shifted-margin/no-shield lemma | Proved as routing/local results; no global exclusion | [`selector-phase-results.md`](integer-admissibility/selector-phase/selector-phase-results.md) |
+| SP-R13--SP-R23 | Selector alignment and floor-phase normal forms, Beatty/Christoffel/Hensel/ray/logarithm reductions, LD/$M$ sufficient exclusion | Proved in their displayed domains | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
+| SP-R24--SP-R27 | Signed-window, terminal decomposition, exact carry transition, boundary-pair localization and suffix forcing | Proved under the recorded terminal hypotheses | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
+| SP-R28--SP-R29 | Symbolic descent and terminal-boundary exclusion | Computer-assisted proved only for the certified observed-factor language and audited $4\le n\le10000$ envelope | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
+| SP-R30--SP-R31 | Transport collapse, primary-floor D1, harmless ties | Proved for the exact $h_p=0$ primary phase; finite floor gate external | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
+| SP-R32--SP-R34 | Cap contact-height identity, singleton-range branch, P-side interval equivalence | Proved in their stated one-window/transport scopes | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
+| SP-R35--SP-R37 | Two-contact cancellation, negative-reset exit, positive-reset shield | Identity/local or conditional as stated; routing the latter two to global exclusion remains open | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
+| SP-N1 | Corrected floor-phase valuation: $X$ is odd and the historical $v_2(X)=1$ claim is false | Falsified historical claim; corrected result proved | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
+
+The earlier table overstated D3.5 and the reduced-gap criterion as proved.
+Their source still contains explicit proof obligations, so the canonical audit
+withholds SP codes pending reconciliation. The same source boundary keeps the
+general D1 and global L5B theorem lifts open outside SP-R31 and SP-R12.
 
 ### 9.9 Complete RLL v3 proved-result coverage
 
