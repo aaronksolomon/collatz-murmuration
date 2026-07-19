@@ -15,17 +15,17 @@ topic into the resonant-extension master audit.
   append-only theory ledger, including its compact handoff seed, received
   synthesis, claim audit, and open repayment/classifier program.
 - [`reciprocal-band-norm-results.md`](./reciprocal-band-norm-results.md) — the
-  standalone statements and proofs of RBN-R1--RBN-R4.
+  standalone statements and proofs of RBN-R1--RBN-R5.
 
 ## Scope
 
 RBN-R1--RBN-R2 strengthen the reciprocal-contact side from one quarter cut to
 an asymptotically linear band of every-root cuts and attach an exact positive
-sliding closure measure.  RBN-R3--RBN-R4 resolve what off-diagonal roots can
-and cannot do at tame primes and give a clean factor-degree sufficient
-criterion for the canonical $R_2$ obstruction.
+sliding closure measure.  RBN-R3--RBN-R5 give the tame distinguished-depth
+decomposition, the clean factor-degree sufficient criterion for the canonical
+$R_2$ obstruction, and the corrected paired residue-field separation.
 
 None of these results proves a positive-cycle contradiction.  The remaining
 cross-front target is a theorem-defined repayment span or another exact
 complexity reduction that places every nonzero legal bridge in an arithmetic
-family controlled by RBN-R3--RBN-R4.
+family controlled by RBN-R3--RBN-R5.
