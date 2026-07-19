@@ -1,8 +1,8 @@
 # ABC Program Directions
 
-Date: 2026-06-29
-Status: active research synthesis — unified from `arch-s-adic-sturmian-directions.md`
-and `ab-sturmian-layer-directions.md`; both originals archived.
+Date: 2026-06-29; governing-status update 2026-07-18
+Status: predecessor and module-specific ABC synthesis; superseded as the
+governing IA architecture by the accepted resonant-extension framework
 
 Related files:
 
@@ -26,11 +26,19 @@ Related files:
 > **Notation repair (2026-07-17).** The selector harmful-middle interval is
 > $\mathcal M_p$ and the distinct AB parent-anchor interval is $\mathcal A_p$.
 > Earlier directions and work ledgers may use $H_p$ for either object.
+>
+> **Program reset (2026-07-18).**  The user accepted the resonant-extension
+> localization/arithmetic/Archimedean framework as the governing IA
+> architecture.  This file remains current provenance for the ABC module's
+> proved and proposed local mechanisms, but its serial layer order and priority
+> rankings are historical.  See
+> [`../integer-admissibility-directions.md`](../integer-admissibility-directions.md).
 
 ---
 
 ## 0. Overview
-The ABC program is the current active research synthesis for Collatz cycle exclusion.
+The ABC program is the predecessor serial synthesis for the AB-derived
+clearance/carry channel.
 
 **ABC = Archimedean – Beatty – Carry.**
 
@@ -85,7 +93,7 @@ C  —  2-adic carry admissibility (parity-cylinder singleton, corridor lift dep
 These three constraints are not independent: the same word must satisfy all three,
 and the interaction between them is where the obstruction lives.
 
-**Current working interpretation** (after terminal-boundary / Lemma F work):
+**Historical working interpretation** (after terminal-boundary / Lemma F work):
 
 ```text
 A  identifies where harmful floor windows can occur.
@@ -149,12 +157,14 @@ The **pullback AB deficit**, which exposes the Archimedean–2-adic mismatch:
 $$
 \Theta_A(w,R;f,\sigma)
 =
-\max_t\frac{(f+h_A(t)/m_A-\sigma)m_A-q_t}{A_t}.
+\max_t\frac{(f+h_A(t)/m_A-\sigma)m_A-q_t}{A_t^{\mathrm{hom}}}.
 $$
 
-$\Theta_A > 0 \Rightarrow E > 0$, where $E$ is the normalized return gap.  An
-integer cycle requires $E=0$; Archimedean stability forces $E>0$.  This is
-the central contradiction template.
+$\Theta_A>0\Rightarrow E_{\mathrm{sh}}>0$, where $E_{\mathrm{sh}}$ is the
+normalized return gap.  In a branch where an independent upper-scale bound
+has forced lift zero, one also has $E_{\mathrm{sh}}=0$; Archimedean stability
+then gives the contradiction.  A general lifted integer cycle is not excluded
+by this template alone.
 
 ### 1.B — Beatty Support and Gap Word
 
@@ -185,19 +195,25 @@ carry condition relative to the AB valley profile.
 
 For a rooted integer candidate with parity-cylinder residue $R \in [0,2^n)$, the
 integer shadow $q_t$ evolves by the branch rule from $R$.  The **global shadow
-identity**:
+identity** (SP-R5):
 
 $$
-X_t = q_t + A_t E, \qquad A_t = \prod_{m<t}a_{w_m},
+X_t=q_t+A_t^{\mathrm{hom}}E_{\mathrm{sh}},
+\qquad
+A_t^{\mathrm{hom}}=\prod_{m<t}a_{w_m},
 $$
 
-where $E = (T_w(R)-R)/\delta$ is the normalized return gap.  An integer cycle
-requires $E=0$; the AB lower fence forces $E>0$.
+where
+$E_{\mathrm{sh}}=(T_w(R)-R)/(1-3^u/2^n)$ is the normalized return gap.
+An integer cycle has $E_{\mathrm{sh}}=2^nk$ for some
+$k\in\mathbb Z_{\ge0}$; it is lift zero only when an independent upper-scale
+bound forces $k=0$.  In that lift-zero branch, the AB lower fence seeks to
+force $E_{\mathrm{sh}}>0$.
 
-**Low-entry and triangular address (L2A).** The residue satisfies $R<2^B$ (low
+**Low-entry and triangular address (SP-R1--SP-R3; historical L2A/L3).** The residue satisfies $R<2^B$ (low
 entry) if and only if the triangular address bits $\ell_t=0$ for all $t\ge B$.
 When this holds, the suffix shadow $q_t$ follows the ordinary accelerated branch
-rule, and L3 pins $q_B$ to a single residue class (then to an exact singleton when
+rule, and SP-R3 pins $q_B$ to a single residue class (then to an exact singleton when
 $L > 2B$).
 
 **Selector-cell.** For an active phase $p$, transport the suffix singleton to a
@@ -280,7 +296,7 @@ Goals:
 
 Deliverable: AB active-phase theorem (Target B1 / Target A in old naming).
 
-### Layer 1.5 — AB/Sturmian Foundation for Carry Exhaustion **(current priority)**
+### Layer 1.5 — AB/Sturmian Foundation for Carry Exhaustion **(historical priority)**
 
 The weakest point in the arbitrary-$n$ strengthening of Lemma F is not the
 local carry obstruction but **exhaustion**: knowing exactly which
@@ -703,7 +719,7 @@ families.
 
 ---
 
-## 9. Current Priority Order
+## 9. Historical ABC Priority Order
 
 All priorities below are scoped to the Layer 0 survivor band
 
