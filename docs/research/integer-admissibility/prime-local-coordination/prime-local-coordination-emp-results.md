@@ -137,6 +137,41 @@ killer.  Individually, the largest prime kills $R_2$ in `738,961` caps and
 $R_3$ in `738,959` caps.  These selector counts are finite clues, not a
 canonical-prime theorem.
 
+The paired killer sets
+
+```math
+K_2(J)=\{p^e\parallel D:a_p<e\},
+\qquad
+K_3(J)=\{p^e\parallel D:b_p<e\}
+```
+
+have nonempty intersection on every cap:
+
+```math
+\boxed{
+\forall J\ \exists p^e\parallel D:
+\qquad
+a_p<e
+\quad\text{and}\quad
+b_p<e.}
+```
+
+The distribution of $|K_2\cap K_3|$ is
+
+| Common killers | Caps |
+|---:|---:|
+| `1` | `96,801` |
+| `2` | `191,255` |
+| `3` | `311,687` |
+| `4` | `126,385` |
+| `5` | `8,285` |
+| `6` | `4,550` |
+
+All `48` incomparable pairs still have a common killer.  They occur in rows
+$(25,14)$, $(33,20)$, $(50,27)$, $(55,34)$, and $(57,32)$ with respective
+cap counts `7`, `1`, `1`, `37`, and `2`.  This common-prime statement is a
+finite property of the census, not a uniform theorem.
+
 **Artifacts and reproduction.** All files are updated during the detached
 run.
 
@@ -155,9 +190,23 @@ run.
   and
   [`stderr`](../../../../working_data/prime_local_coordination/two_knight_prime_local_n60_20260718.stderr.log)
 - tool/test: `tools/probe_two_knight_prime_local.py` and
-  `tests/test_probe_two_knight_prime_local.py`
+  `tests/test_probe_two_knight_prime_local.py`; paired-killer refinement:
+  `tools/probe_paired_norm_killer_sets.py` and
+  `tests/test_probe_paired_norm_killer_sets.py`
+- paired-killer cap table and incomparable witnesses:
+  [`paired_norm_killer_sets_n60_20260718_caps.csv`](../../../../working_data/prime_local_coordination/paired_norm_killer_sets_n60_20260718_caps.csv)
+  and
+  [`paired_norm_killer_sets_n60_20260718_incomparable.jsonl`](../../../../working_data/prime_local_coordination/paired_norm_killer_sets_n60_20260718_incomparable.jsonl)
+- paired-killer progress, summary, and logs:
+  [`progress`](../../../../working_data/prime_local_coordination/paired_norm_killer_sets_n60_20260718_progress.json),
+  [`summary`](../../../../working_data/prime_local_coordination/paired_norm_killer_sets_summary.md),
+  [`stdout`](../../../../working_data/prime_local_coordination/paired_norm_killer_sets_n60_20260718.stdout.log),
+  and
+  [`stderr`](../../../../working_data/prime_local_coordination/paired_norm_killer_sets_n60_20260718.stderr.log)
 - reproduction:
   `screen -dmS two_knight_prime_local_n60_20260718 /bin/zsh working_data/run_two_knight_prime_local_n60_20260718.zsh`
+- paired-killer reproduction:
+  `screen -dmS paired_norm_killers_n60 /bin/zsh working_data/prime_local_coordination/run_paired_norm_killer_sets_20260718.zsh`
 
 **Boundary.** PLC-E1 proves only the displayed finite statements on the exact
 declared E1 domain.  It supplies no all-row theorem, no higher-rank theorem,

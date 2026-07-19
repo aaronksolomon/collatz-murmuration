@@ -83,6 +83,16 @@ p\nmid R_2(Q_J),
 and in particular $\mu_p(u,2)>\deg Q_J$ suffices, where $\mu_p(u,2)$ is the
 least irreducible-factor degree of $X^u-2$ over $\mathbb F_p$.
 
+RBN-R5 gives the corrected paired residue-field geometry when $p\nmid un$:
+
+```math
+\gcd_{\mathbb F_p[X]}(X^u-2,X^n-3)=X-\overline\gamma.
+```
+
+After this distinguished Knight factor is removed from the two cap gcds,
+their off-diagonal factors are coprime.  This statement does not order
+$a_p,b_p$ and does not control higher prime-power lengths.
+
 ## 3. Minimum Decisive Dataset
 
 The primary record is one pair $(Q_J,p^e)$ with $p^e\parallel D$.  Define the
@@ -128,6 +138,19 @@ as the **resultant-deficiency margin**.  The operational categories are:
 The complementary theorem target is equivalent to proving that every legal
 cap has at least one clean or partial-switch killer.
 
+For the two separate projections also define
+
+```math
+K_2(J)=\{p^e\parallel D:a_p<e\},
+\qquad
+K_3(J)=\{p^e\parallel D:b_p<e\}.
+```
+
+The common-prime paired target $K_2(J)\cap K_3(J)\ne\varnothing$ is stronger
+than separate $R_2$ and $R_3$ nondivisibility and stronger than complementary
+deficiency.  It is supported on the full finite domain but is not proved
+uniformly.
+
 The cap-level companion table must state whether $D$ divides $R_2$, $R_3$,
 or both; count killing primes by type; and retain the smallest- and
 largest-prime categories.  Candidate identity is the canonical tuple
@@ -143,31 +166,39 @@ is falsified or fails to admit a credible exact formulation.
    sufficient row/cap test is $\mu_p(u,2)>\deg Q_J$.
 2. **Canonical one-resultant theorem:** $D\nmid R_2$ for every legal
    two-Knight cap, including the residual shared-factor family.
-3. **Simple deterministic choice:** one canonical prime
+3. **Common-prime paired killer:** if RBN-R5 makes the paired route more
+   tractable on the residual family, prove
+   $K_2(J)\cap K_3(J)\ne\varnothing$ uniformly.
+4. **Simple deterministic choice:** one canonical prime
    selected by endpoint parity, smallest/largest prime, unramified status, or
    a short multiplicative-order rule always kills.
-4. **Direct Knight selector:** a simple rule chooses $p^e\parallel D$ with
+5. **Direct Knight selector:** a simple rule chooses $p^e\parallel D$ with
    $d_p<e$, avoiding norms and switching.
-5. **Complementary deficiency:** every cap has $m_p>0$ for some prime, with a
+6. **Complementary deficiency:** every cap has $m_p>0$ for some prime, with a
    theorem-visible selector or margin.
-6. **Off-diagonal incapacity:** on RBN-R3's tame residual family, switching
-   occurs but $s_{2,p}$ cannot fill all missing exact depth at every prime
-   power; isolate $p\mid un$ as a separate wild family.
-7. **Coordinated representative obstruction:** the arithmetic hard core is
+7. **Off-diagonal incapacity:** on the RBN-R3/RBN-R5 tame residual family,
+   switching occurs but the off-diagonal contributions cannot fill all
+   missing exact depth at every prime power; isolate $p\mid un$ as a separate
+   wild family.
+8. **Coordinated representative obstruction:** the arithmetic hard core is
    forced into an incompatible bridge/Green, cylinder/address, first-loss, or
    suffix configuration.
 
 Numerical smallness of a gcd or rarity of witnesses is not itself a theorem
 candidate.
 
-## 5. Reserved Switch Micro-Atlas
+## 5. Completed Switch Classification And Residual Use
 
-Do not develop this atlas while the $R_2$ theorem has a credible direct route.
-It is a fallback only if a specific off-diagonal or ramified obstruction
-appears in the one-resultant proof.
+The exact `73`-record switch classification is complete.  It contains `72`
+tame records and one wild record.  Across all `73`, `63` have no common
+diagonal cap factor and `10` carry exactly the distinguished diagonal factor.
+On the tame records their off-diagonal parts obey RBN-R5's coprimality
+conclusion.  The profile also records singularity, factor degrees, valuation
+pairs, and twist orders.
 
-Only records with $x_p>0$ enter the initial switch atlas.  For each such
-record, retain full exact resultants and later derive, as needed:
+Use this classification only if a specific shared-factor, off-diagonal, or
+ramified obstruction appears in the one-resultant or common-prime proof.  The
+relevant retained coordinates are:
 
 - factor-degree signatures of $\gcd(Q_J,X^u-2)$ and
   $\gcd(Q_J,X^n-3)$ over $\mathbb F_p$;
@@ -179,10 +210,9 @@ record, retain full exact resultants and later derive, as needed:
 - multiplicative orders and any small endpoint determinant containing the
   switching factor.
 
-Every pattern comparison must include matched nonswitching controls from the
-same $(n,u,p)$ context.  A promising classification signal is bounded
-extension degree, ramification-only higher depth, a finite normalized
-interval-template list, or divisibility by one explicit endpoint invariant.
+Any later pattern comparison must include matched nonswitching controls from
+the same $(n,u,p)$ context.  Do not enlarge the atlas merely to collect more
+switches.
 
 ## 6. Low-Complexity Handoff Interface
 
@@ -231,7 +261,7 @@ $\upsilon_j=\kappa_j=0$ at all phases. Carry features may still diagnose
 nonintegral or intermediate populations, but they are not features to collect
 for the final cycle-facing hard core.
 
-## 8. First Computation Round And Reorientation
+## 8. Corrected Finite Synthesis
 
 PLC-E1 has now reconstructed the existing E1 domain at greater local
 resolution without expanding it.  On all `738,963` caps, both fixed
@@ -243,30 +273,33 @@ D\nmid R_2(Q_J),
 D\nmid R_3(Q_J).
 ```
 
-The local-depth refinement selects $R_2$ rather than leaving the two
-projections tied. Every one of the `2,064,674` prime-power records has
-$a_p\le b_p$, with `18,108` strict records. The full-threshold equivalence is
-false in `17,499` records, always because $R_3$ is full while $R_2$ is
-deficient. The next arithmetic task is therefore the uniform $R_2$
-nondivisibility theorem, beginning with RBN-R4's modular factor-degree
-criterion. RBN-R3's off-diagonal sums and wild-prime classification are
-reserved for the residual shared-factor family. Do not build the switch atlas,
-run another probe, or join other representatives unless that proof exposes a
-specific obstruction requiring them.
+The corrected local-depth refinement does not order the two projections.
+Across the `2,064,674` prime-power records there are `18,093` cases with
+$a_p<b_p$, `18,035` with $a_p>b_p$, and `2,028,546` equalities.  At cap level
+there are `48` incomparable pairs of the two resultant gcds.  Nevertheless,
+every one of the `738,963` caps has a common deficient prime power:
 
-The completed round followed this sequence:
+```math
+K_2(J)\cap K_3(J)\ne\varnothing.
+```
 
-1. Validate the schema and the known $(32,19)$ switch on a focused unit test.
-2. Run a detached pilot through the first modulus-relevant switch rows.
-3. Check the one-resultant predicates and the four prime-local categories.
-4. Audit output size, factorization cost, and witness completeness.
-5. Run the full $n\le60$ table only after the pilot confirms that the schema
-   answers the theorem ladder without redundant columns.
+The next arithmetic task remains the uniform $R_2$ nondivisibility theorem
+because it is the simplest sufficient one-resultant gate, not because $R_2$
+is locally stronger.  Begin with RBN-R4's modular factor-degree criterion.
+Reserve RBN-R3's higher-depth decomposition, RBN-R5's tame residue-field
+separation, and wild-prime analysis for the residual shared-factor family.
+The completed switch classification contains `72` tame records and one wild
+record, with `63` purely off-diagonal cases and `10` carrying the common
+diagonal factor.  Do not expand the census or join other representatives
+unless the theorem search exposes a specific obstruction requiring them.
 
-All runs must use `tools/probe_two_knight_prime_local.py`, stream cap and
-prime-power CSV rows, stream switch witnesses to JSONL, update a durable
-checkpoint, and append interpretation to one summary under
-`working_data/prime_local_coordination/`.
+The completed prime-power reconstruction, paired killer-set recount, and
+switch factorization are finite classifiers on the original $n\le60$ E1
+population.  Their reproducibility commands and raw artifact paths remain in
+the prime-local empirical results and `working_data/prime_local_coordination/`
+summary.  No row-range extension is currently warranted.  The remaining
+full nonzero-depth gcd census and largest-prime factor profiles should run only
+if they decide a theorem-local residual case.
 
 ## 9. Stop And Promotion Rules
 
