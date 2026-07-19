@@ -1,0 +1,2104 @@
+# Algebraic reduction report
+
+The reductions below are relative to the packet’s established bridge, R50, Green-gauge, and cycle-closure framework; they are not literature-priority claims. The packet’s canonical state includes the legal-bridge and reciprocal-band machinery used here. 
+
+I will distinguish:
+
+* **Unconditional algebraic results:** valid for every coprime-row legal bridge.
+* **Cycle-conditional results:** assume integer admissibility and that the word is written with its least period.
+* **Open next lemmas:** precise statements suggested by the reductions.
+
+Assume
+
+[
+\gcd(n,u)=1,\qquad z=n-u,\qquad D=2^n-3^u>0,
+]
+
+and put
+
+[
+r_t=tz\bmod u,\qquad H_{r_t}=L_t.
+]
+
+The packet gives
+
+[
+L_0=L_u=0,\qquad L_t\ge0,\qquad L_{t+1}\le L_t+a_t,
+]
+
+with (a_t\in{0,1}), and R50 gives the endpoint relation in the (r)-ordered height profile.  
+
+Write
+
+[
+M=\max_r H_r
+]
+
+and let
+
+[
+[,a_j,b_j,],\qquad j=1,\ldots,K,
+]
+
+be the maximal constant-height intervals of (H), in increasing (r)-order. Thus (K) is the **Knight plateau rank**.
+
+---
+
+## 1. The canonical general boundary polynomial
+
+Define the dyadic plateau vector
+
+[
+c_r=2^{M-H_r},\qquad 0\le r<u.
+]
+
+In particular,
+
+[
+c_0=2^M,\qquad 1\le c_r\le2^M,
+\qquad \min_r c_r=1.
+]
+
+For a vector (v=(v_0,\ldots,v_{u-1})\in\mathbb Z^u), define its twisted boundary polynomial by
+
+[
+\boxed{
+\partial_u v(X)
+===============
+
+(2v_0-v_{u-1})
++
+\sum_{r=1}^{u-1}(v_r-v_{r-1})X^{u-r}.
+}
+\tag{1.1}
+]
+
+The canonical general boundary polynomial is
+
+[
+\boxed{Q_L^\partial(X)=\partial_uc(X).}
+\tag{1.2}
+]
+
+If the plateau height on ([a_j,b_j]) is (h_j), and
+
+[
+C_j=2^{M-h_j},
+]
+
+then (1.2) becomes the explicit (K)-term polynomial
+
+[
+\boxed{
+Q_L^\partial(X)
+===============
+
+(2C_1-C_K)
++
+\sum_{j=2}^{K}
+(C_j-C_{j-1})X^{u-a_j}.
+}
+\tag{1.3}
+]
+
+Because (a_1=0) and (h_1=H_0=0),
+
+[
+C_1=2^M.
+]
+
+### Theorem 1 — exact boundary criterion
+
+The R50 relation is equivalent to
+
+[
+\boxed{
+D\mid F(L)
+\iff
+Q_L^\partial(\gamma)\equiv0\pmod D.
+}
+\tag{1.4}
+]
+
+### Proof
+
+R50 gives
+
+[
+\sum_j
+2^{-h_j}
+\left(
+\gamma^{-a_j}-\gamma^{-b_j-1}
+\right)=0.
+]
+
+Multiplying by (2^M\gamma^u), and using (\gamma^u=2), produces exactly (1.3). All multiplying factors are units modulo the odd integer (D).
+
+---
+
+## 2. The boundary map is unimodular
+
+Define the reversed dense polynomial
+
+[
+\mathcal C_v(X)
+===============
+
+\sum_{r=0}^{u-1}v_rX^{u-1-r}.
+]
+
+A direct expansion gives
+
+[
+\boxed{
+\partial_uv
+===========
+
+## (X-1)\mathcal C_v
+
+v_0(X^u-2).
+}
+\tag{2.1}
+]
+
+Therefore, in
+
+[
+A=\mathbb Z[X]/(X^u-2),
+]
+
+one has
+
+[
+\partial_uv=(X-1)\mathcal C_v.
+]
+
+But
+
+[
+(X-1)(1+X+\cdots+X^{u-1})
+=========================
+
+X^u-1
+\equiv1\pmod{X^u-2}.
+]
+
+Consequently multiplication by (X-1) is a unimodular automorphism of (A).
+
+### Theorem 2 — exact inverse
+
+Write
+
+[
+Q(X)=q_0+\sum_{r=1}^{u-1}q_rX^{u-r}.
+]
+
+Then the inverse of (\partial_u) is
+
+[
+\boxed{
+v_0=Q(1),\qquad
+v_r=Q(1)+\sum_{i=1}^{r}q_i.
+}
+\tag{2.2}
+]
+
+Thus (\partial_u:\mathbb Z^u\to\mathbb Z^u) has determinant (\pm1).
+
+This gives a complete legality decoder for boundary polynomials.
+
+### Theorem 3 — exact polynomial legality map
+
+A polynomial (Q) is the canonical boundary polynomial of a legal bridge precisely when the following reconstruction succeeds:
+
+1. (Q(1)=2^M) for some integer (M\ge0).
+2. Every cumulative value
+   [
+   c_r=Q(1)+\sum_{i=1}^{r}q_i
+   ]
+   is a positive power of (2).
+3. (\min_r c_r=1).
+4. With
+   [
+   H_r=M-\log_2c_r,
+   ]
+   the Knight-ordered values obey
+   [
+   \boxed{
+   2^{a_t}c_{r_{t+1}}\ge c_{r_t}
+   }
+   \tag{2.3}
+   ]
+   for all (t), cyclically.
+
+Condition (2.3) is exactly
+
+[
+H_{r_{t+1}}\le H_{r_t}+a_t.
+]
+
+This is an explicit finite legality map; it avoids the packet’s general warning that an abstract circuit decomposition need not preserve bridge legality. 
+
+---
+
+## 3. Immediate polynomial invariants
+
+The polynomial (Q_L^\partial) carries more exact information than merely its value at (\gamma).
+
+### Support
+
+Every internal plateau boundary has (C_j\ne C_{j-1}), and the constant coefficient satisfies
+
+[
+2C_1-C_K>0.
+]
+
+Therefore
+
+[
+\boxed{#\operatorname{supp}Q_L^\partial=K.}
+\tag{3.1}
+]
+
+There are no support collisions or accidental zero coefficients.
+
+### Sum and constant coefficient
+
+[
+\boxed{
+Q_L^\partial(1)=2^M.
+}
+\tag{3.2}
+]
+
+Also,
+
+[
+\boxed{
+2^M\le Q_L^\partial(0)\le2^{M+1}-1.
+}
+\tag{3.3}
+]
+
+Thus the maximum bridge height is recovered directly from the arithmetic polynomial:
+
+[
+\boxed{M=\log_2 Q_L^\partial(1).}
+]
+
+### Signs
+
+For (1\le r<u),
+
+[
+q_r=c_r-c_{r-1}.
+]
+
+Hence
+
+[
+\boxed{
+\operatorname{sgn}(q_r)
+=======================
+
+-\operatorname{sgn}(H_r-H_{r-1}).
+}
+\tag{3.4}
+]
+
+Negative coefficients are upward height boundaries; positive coefficients are downward boundaries.
+
+---
+
+## 4. Exact coefficient valuations
+
+For an internal boundary, let
+
+[
+d_r=|H_r-H_{r-1}|.
+]
+
+Then
+
+[
+q_r
+===
+
+2^{M-H_r}-2^{M-H_{r-1}}.
+]
+
+Therefore
+
+[
+\boxed{
+v_2(q_r)=M-\max(H_r,H_{r-1}).
+}
+\tag{4.1}
+]
+
+For the constant coefficient,
+
+[
+q_0
+===
+
+2^{M-H_{u-1}}
+\left(2^{H_{u-1}+1}-1\right),
+]
+
+so
+
+[
+\boxed{
+v_2(q_0)=M-H_{u-1}.
+}
+\tag{4.2}
+]
+
+For (p=3), LTE gives
+
+[
+\boxed{
+v_3(q_r)
+========
+
+\begin{cases}
+0,&d_r\text{ odd},[1mm]
+1+v_3(d_r/2),&d_r\text{ even},
+\end{cases}
+}
+\tag{4.3}
+]
+
+and the same formula applies to (q_0) with the effective height jump
+
+[
+d_0=H_{u-1}+1.
+]
+
+More generally, for an odd prime (p), with (m_p=\operatorname{ord}_p(2)),
+
+[
+v_p(q_r)=0
+\quad\text{unless}\quad
+m_p\mid d_r,
+]
+
+and when (m_p\mid d_r),
+
+[
+\boxed{
+v_p(q_r)
+========
+
+v_p(2^{m_p}-1)+v_p(d_r/m_p).
+}
+\tag{4.4}
+]
+
+This converts every local coefficient valuation into an explicit divisibility condition on a plateau-height jump.
+
+### Primitive coefficients
+
+Let (J_M={r:H_r=M}). An internal coefficient is odd exactly when the corresponding boundary touches (J_M), while (q_0) is odd exactly when (u-1\in J_M). Hence
+
+[
+\boxed{
+#{q_r:q_r\text{ odd}}
+=====================
+
+|\partial J_M|,
+}
+\tag{4.5}
+]
+
+where (|\partial J_M|) is twice the number of maximal intervals of (J_M). In particular, every nonzero bridge has at least two odd coefficients.
+
+Since every common divisor of the coefficients divides (Q(1)=2^M), while some coefficient is odd,
+
+[
+\boxed{\operatorname{cont}Q_L^\partial=1.}
+\tag{4.6}
+]
+
+There is also a small parity invariant:
+
+[
+\boxed{
+#{r:v_3(q_r)=0}\ \text{is odd}.
+}
+\tag{4.7}
+]
+
+Indeed, the number of odd internal height jumps has parity (H_{u-1}), while (q_0) is a (3)-adic unit exactly when (H_{u-1}) is even.
+
+---
+
+# 5. Every bridge is a nested stack of legal binary layers
+
+For (1\le h\le M), define the superlevel bridge
+
+[
+E_t^{(h)}
+=========
+
+\mathbf1_{{L_t\ge h}}
+]
+
+and its Knight support
+
+[
+J_h={r:H_r\ge h}.
+]
+
+### Theorem 4 — superlevel legality
+
+Every (E^{(h)}) is itself a legal height-one bridge.
+
+### Proof
+
+The only nontrivial case is
+
+[
+E_t^{(h)}=0,\qquad E_{t+1}^{(h)}=1.
+]
+
+Then
+
+[
+L_t\le h-1,\qquad L_{t+1}\ge h.
+]
+
+But
+
+[
+L_{t+1}\le L_t+a_t\le h,
+]
+
+so necessarily
+
+[
+L_t=h-1,\qquad L_{t+1}=h,\qquad a_t=1.
+]
+
+Therefore
+
+[
+E_{t+1}^{(h)}\le E_t^{(h)}+a_t.
+]
+
+Thus a general legal bridge is a nested stack
+
+[
+J_1\supsetneq J_2\supsetneq\cdots\supsetneq J_M.
+]
+
+The inclusions are strict because a legal bridge reaching height (M) must visit every intermediate height (0,1,\ldots,M).
+
+---
+
+## 6. A strong height-versus-rank lemma
+
+A legal bridge starts at height zero and can increase by at most one at a time. Hence, before reaching height (M), it visits every value
+
+[
+0,1,\ldots,M.
+]
+
+Therefore (H) contains every such value.
+
+There is also necessarily more than one zero plateau in the linear (r)-ordering.
+
+To see this, suppose the positive support (J_1) were a suffix
+
+[
+J_1=[a,u-1].
+]
+
+If (a\le z), then (r_0=0\notin J_1) but (r_1=z\in J_1), while (a_0=0), violating binary legality.
+
+If (a>z), take the unique (t) with
+
+[
+r_t=a-z.
+]
+
+Then
+
+[
+r_{t+1}=a
+]
+
+without wrap, so again (a_t=0) and the binary bridge illegally rises from zero to one.
+
+Thus (J_1) cannot be a suffix.
+
+### Theorem 5 — height-rank inequality
+
+Every nonzero legal bridge satisfies
+
+[
+\boxed{M\le K-2.}
+\tag{6.1}
+]
+
+There must be at least (M) positive plateaus—one for each value (1,\ldots,M)—and at least two zero plateaus.
+
+This is a major strengthening of the previous (K)-versus-(M) heuristic. Fixed plateau rank automatically gives fixed coefficient height:
+
+[
+\boxed{
+|Q_L^\partial|_\infty<2^{K-1}.
+}
+\tag{6.2}
+]
+
+In particular, there is no fixed-(K), unbounded-height residual family.
+
+---
+
+## 7. Rank of the binary layers
+
+Thresholding a (K)-plateau profile can create at most
+
+[
+\left\lfloor\frac K2\right\rfloor
+]
+
+intervals of ones. Therefore
+
+[
+\boxed{
+J_h\text{ is a union of at most }\left\lfloor K/2\right\rfloor
+\text{ Knight intervals.}
+}
+\tag{7.1}
+]
+
+Consequently:
+
+[
+\boxed{
+\begin{aligned}
+K=3&\Longrightarrow M=1
+\text{ and }J_1\text{ is one Knight interval},\
+K\le4&\Longrightarrow M\le2
+\text{ and there are at most two nested layers},\
+K\le5&\Longrightarrow M\le3
+\text{ and there are at most three nested two-interval layers}.
+\end{aligned}
+}
+\tag{7.2}
+]
+
+If a binary layer (J_h) consists of one interval ([a,b]), binary legality forces
+
+[
+\boxed{1\le a\le b\le z-1.}
+\tag{7.3}
+]
+
+Indeed, an interval containing (z) would rise illegally at (t=0); an interval beginning after (z) would rise illegally from the residue (a-z).
+
+Thus a one-interval layer is exactly in the ordinary R51 one-cap location. The packet already excludes an admissible height-one one-Knight cap.  
+
+The first unhandled plateau ranks are therefore much narrower than arbitrary bridges:
+
+* (K=4): a generalized two-cap, or two nested one-cap layers;
+* (K=5): at most three nested one/two-cap layers.
+
+---
+
+# 8. Exact nested-cap decomposition
+
+For any (J\subseteq{0,\ldots,u-1}) with (0\notin J), define its endpoint polynomial
+
+[
+P_J(X)=\partial_u\mathbf1_J(X).
+]
+
+If (J) is a union of (k) linear intervals, then (P_J) has exactly (2k) coefficients, all equal to (\pm1).
+
+Since
+
+[
+2^{M-H_r}
+=========
+
+2^M-\sum_{h=1}^{H_r}2^{M-h},
+]
+
+one obtains:
+
+### Theorem 6 — nested cap stack
+
+[
+\boxed{
+Q_L^\partial(X)
+===============
+
+2^M-\sum_{h=1}^{M}2^{M-h}P_{J_h}(X).
+}
+\tag{8.1}
+]
+
+Thus a (K)-plateau legal bridge is a stack of at most (K-2) strictly nested legal binary layers, each with at most (\lfloor K/2\rfloor) Knight intervals.
+
+This is an explicit bounded object for every fixed (K):
+
+* at most (K-2) layer polynomials;
+* at most (\lfloor K/2\rfloor) intervals per layer;
+* coefficient alphabet ({\pm2^j:0\le j\le K-2});
+* exact orientation and nesting;
+* exact legality map from Theorem 3.
+
+It is substantially smaller than the space of arbitrary (K)-term polynomials.
+
+---
+
+## 9. Exact dyadic coarea formula
+
+Let
+
+[
+p_h=|\partial J_h|
+]
+
+be the number of endpoint impulses at level (h). Since all layer contributions at a given boundary have the same sign, there is no cancellation in the coefficient (\ell^1)-norm.
+
+### Theorem 7 — boundary norm identity
+
+[
+\boxed{
+|Q_L^\partial|_1
+================
+
+2^M+\sum_{h=1}^{M}2^{M-h}p_h.
+}
+\tag{9.1}
+]
+
+Equivalently,
+
+[
+\boxed{
+2^{-M}|Q_L^\partial|_1-1
+========================
+
+\sum_{h=1}^{M}2^{-h}p_h.
+}
+\tag{9.2}
+]
+
+Since
+
+[
+2\le p_h\le K,
+]
+
+one obtains
+
+[
+\boxed{
+3\cdot2^M-2
+\le
+|Q_L^\partial|_1
+\le
+(K+1)2^M-K.
+}
+\tag{9.3}
+]
+
+Using (M\le K-2),
+
+[
+\boxed{
+|Q_L^\partial|_1
+\le
+(K+1)2^{K-2}-K.
+}
+\tag{9.4}
+]
+
+The unweighted coarea identity is
+
+[
+\boxed{
+\sum_{h=1}^{M}p_h
+=================
+
+H_{u-1}
++
+\sum_{r=1}^{u-1}|H_r-H_{r-1}|.
+}
+\tag{9.5}
+]
+
+---
+
+# 10. The same cap stack controls rooted Green loss
+
+Put
+
+[
+\varpi_r=\omega_{\tau(r)},
+\qquad
+\tau(r)z\equiv r\pmod u,
+]
+
+and
+
+[
+\Omega(J)=\sum_{r\in J}\varpi_r.
+]
+
+The packet’s exact superlevel formula gives
+
+[
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)
+=======================================
+
+\sum_{h=1}^{M}2^{-h}\Omega(J_h).
+]
+
+
+
+Combining this with (8.1) gives the paired atom identity
+
+[
+\boxed{
+\begin{aligned}
+Q_L^\partial-2^M
+&=
+-\sum_{h=1}^{M}2^{M-h}P_{J_h},[1mm]
+2^M\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)
+&=
+\sum_{h=1}^{M}2^{M-h}\Omega(J_h).
+\end{aligned}
+}
+\tag{10.1}
+]
+
+The arithmetic boundary and the positive Green loss are therefore two functionals of exactly the same nested layer stack, with exactly the same dyadic coefficients.
+
+This is a useful representative-transfer theorem: it does not treat arithmetic and Green information as independent filters.
+
+---
+
+## 11. Boundary summation by parts
+
+Define the cumulative mechanical potential
+
+[
+\Phi(r)=\sum_{s=r}^{u-1}\varpi_s.
+]
+
+Since
+
+[
+c_r=2^M+\sum_{i=1}^{r}q_i,
+]
+
+summation by parts gives
+
+[
+\boxed{
+2^M\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)
+==========================================
+
+-\sum_{r=1}^{u-1}q_r,\Phi(r).
+}
+\tag{11.1}
+]
+
+Thus rooted loss is a (K-1)-term signed boundary-work functional. The same boundary coefficients that form the arithmetic circuit act against a positive cumulative Green potential.
+
+This seems to be the cleanest algebraic interface for an “isolated boundary versus diffuse boundary work” theorem.
+
+---
+
+# 12. Mechanical weights are globally almost flat
+
+Let
+
+[
+\alpha=2^{1/u},
+\qquad
+\rho=\frac{2^{n/u}}3.
+]
+
+Then
+
+[
+\rho^u=\frac{2^n}{3^u}=\frac1{1-\delta},
+\qquad
+\delta=\frac{D}{2^n}.
+]
+
+A direct calculation gives
+
+[
+\boxed{
+\alpha^{r_t}\omega_t
+====================
+
+3^{u-1}\rho^t.
+}
+\tag{12.1}
+]
+
+Therefore the normalized mechanical weights form an exact geometric progression.
+
+Since (1\le\alpha^{r_t}<2),
+
+[
+\boxed{
+\frac{\omega_{\max}}{\omega_{\min}}
+<
+\frac{2}{1-\delta}.
+}
+\tag{12.2}
+]
+
+Thus a legal excursion cannot hide in an arbitrarily light portion of the mechanical profile. Writing
+
+[
+M_{u,z}=\sum_t\omega_t,
+]
+
+one has
+
+[
+\boxed{
+\frac{1-\delta}{2u}M_{u,z}
+<
+\omega_t
+<
+\frac{2}{(1-\delta)u}M_{u,z}.
+}
+\tag{12.3}
+]
+
+Consequently,
+
+[
+\boxed{
+\frac{1-\delta}{2u}
+\sum_t(1-2^{-L_t})
+\le
+\frac{\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)}{M_{u,z}}
+\le
+\frac{2}{(1-\delta)u}
+\sum_t(1-2^{-L_t}).
+}
+\tag{12.4}
+]
+
+Using (|J_h|\ge p_h/2), this gives a direct boundary-perimeter cost:
+
+[
+\boxed{
+\frac{\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)}{M_{u,z}}
+\ge
+\frac{1-\delta}{4u}
+\left(
+2^{-M}|Q_L^\partial|_1-1
+\right).
+}
+\tag{12.5}
+]
+
+The remaining Green difficulty is therefore not extreme weight concentration. It is signed boundary cancellation and the fact that a perimeter of order (u) may still provide only a fixed fraction of total rooted loss.
+
+---
+
+# 13. Exact temporal-versus-Knight boundary ledger
+
+The same superlevel set (J_h) has two natural boundaries:
+
+* (\partial_1J_h): ordinary (r)-order endpoints, which form the arithmetic polynomial;
+* (\partial_zJ_h): endpoints under (r\mapsto r+z), which are temporal transitions of (E^{(h)}).
+
+Let
+
+[
+U(L)=\sum_t(L_{t+1}-L_t)_+.
+]
+
+Every positive increment is exactly (1), and can occur only where (a_t=1). Hence
+
+[
+U(L)\le z.
+]
+
+Each upward increment crosses exactly one superlevel, and cyclic entries equal exits. Therefore
+
+[
+\boxed{
+\sum_{h=1}^{M}|\partial_zJ_h|
+=============================
+
+2U(L)
+\le2z.
+}
+\tag{13.1}
+]
+
+This gives a precise two-order combinatorial problem:
+
+[
+\boxed{
+\text{large }\partial_1\text{-complexity}
+\quad\text{versus}\quad
+\text{bounded total }\partial_z\text{-complexity}.
+}
+]
+
+A future additive-combinatorial or Fourier lemma should exploit that (1) and (z) generate the same cyclic group but impose very different orders.
+
+For a single set (J),
+
+[
+|\partial_gJ|
+=============
+
+\frac1u
+\sum_{k=0}^{u-1}
+4\sin^2\left(\frac{\pi kg}{u}\right)
+|\widehat{\mathbf1_J}(k)|^2,
+\qquad g\in{1,z}.
+\tag{13.2}
+]
+
+This is an exact Fourier interface for such a two-order theorem.
+
+---
+
+# 14. Positive dense representative preserving all (R_2) data
+
+Let
+
+[
+\mathcal C_L(X)
+===============
+
+\sum_{r=0}^{u-1}2^{M-H_r}X^{u-1-r}.
+]
+
+From (2.1),
+
+[
+Q_L^\partial
+============
+
+(X-1)\mathcal C_L-2^M(X^u-2).
+]
+
+Hence at the Knight root,
+
+[
+Q_L^\partial(\gamma)
+====================
+
+(\gamma-1)\mathcal C_L(\gamma).
+]
+
+Moreover,
+
+[
+(\gamma-1)(1+\gamma+\cdots+\gamma^{u-1})
+========================================
+
+# \gamma^u-1
+
+1.
+
+]
+
+Therefore:
+
+### Theorem 8 — positive representative equivalence
+
+[
+\boxed{
+Q_L^\partial(\gamma)=0
+\iff
+\mathcal C_L(\gamma)=0.
+}
+\tag{14.1}
+]
+
+The sparse signed boundary polynomial and the dense positive power-of-two polynomial carry exactly the same distinguished obstruction.
+
+They also carry exactly the same (R_2) local data. Put
+
+[
+f=X^u-2.
+]
+
+Since (X-1) is coprime to (f) over every residue field,
+
+[
+\boxed{
+\gcd(\overline{Q_L^\partial},\overline f)
+=========================================
+
+\gcd(\overline{\mathcal C_L},\overline f)
+}
+\tag{14.2}
+]
+
+for every prime (p), and
+
+[
+\boxed{
+\operatorname{Res}(Q_L^\partial,f)
+==================================
+
+\pm\operatorname{Res}(\mathcal C_L,f).
+}
+\tag{14.3}
+]
+
+Thus all distinguished and off-diagonal (R_2) factors can be studied on the positive polynomial (\mathcal C_L), without loss.
+
+---
+
+# 15. Positive integral quotient and recovery of the actual orbit
+
+Put
+
+[
+h=2X^z-3.
+]
+
+Since
+
+[
+X^n-3=X^z(X^u-2)+(2X^z-3),
+]
+
+the ideal generated by (f,h) is the same coprime obstruction ideal appearing in RE-R4. 
+
+Define
+
+[
+W(X)
+====
+
+\sum_{t=0}^{u-1}3^{u-1-t}(2X^z)^t.
+]
+
+Then
+
+[
+\boxed{
+hW=D\pmod f.
+}
+\tag{15.1}
+]
+
+The reduced coefficients of (W) are the mechanical weights (\omega_t).
+
+If the bridge is admissible, there is a unique (G_L), (\deg G_L<u), satisfying
+
+[
+\boxed{
+\mathcal C_L\equiv hG_L\pmod f.
+}
+\tag{15.2}
+]
+
+Moreover,
+
+[
+\boxed{
+DG_L=[\mathcal C_LW]_f.
+}
+\tag{15.3}
+]
+
+Because (\mathcal C_L) and (W) have strictly positive coefficients, and reduction modulo (X^u-2) only introduces positive factors of (2),
+
+[
+\boxed{
+G_L\text{ has strictly positive integer coefficients.}
+}
+\tag{15.4}
+]
+
+Also (\operatorname{cont}G_L=1), since (hG_L=\mathcal C_L) and (\mathcal C_L) has a coefficient equal to (1).
+
+---
+
+## 16. Exact dyadic valuation of the positive quotient
+
+Write
+
+[
+G_L(X)=\sum_{s=0}^{u-1}g_sX^s,
+]
+
+and define
+
+[
+\eta_t=g_{u-1-r_t}.
+]
+
+Comparing coefficients in (15.2) gives
+
+[
+\boxed{
+2^{1+a_t}\eta_{t+1}-3\eta_t
+===========================
+
+2^{M-L_t}.
+}
+\tag{16.1}
+]
+
+### Theorem 9 — quotient valuation profile
+
+[
+\boxed{
+v_2(\eta_t)=M-L_t
+\qquad(0\le t<u).
+}
+\tag{16.2}
+]
+
+### Proof
+
+Choose (t_0) with (L_{t_0}=M). Equation (16.1) shows (\eta_{t_0}) is odd.
+
+Assume
+
+[
+v_2(\eta_{t+1})=M-L_{t+1}.
+]
+
+Legality gives
+
+[
+L_{t+1}\le L_t+a_t,
+]
+
+hence
+
+[
+1+a_t+M-L_{t+1}\ge M-L_t+1.
+]
+
+Thus the first term on the left side of
+
+[
+3\eta_t
+=======
+
+2^{1+a_t}\eta_{t+1}-2^{M-L_t}
+]
+
+is divisible by (2^{M-L_t+1}), while the second has exact valuation (M-L_t). Therefore
+
+[
+v_2(\eta_t)=M-L_t.
+]
+
+Proceeding backward around the cycle proves the result.
+
+Define
+
+[
+x_t=\frac{\eta_t}{2^{M-L_t}}.
+]
+
+Then every (x_t) is a positive odd integer, and division of (16.1) gives
+
+[
+\boxed{
+2^{\gamma_t+1}x_{t+1}-3x_t=1,
+\qquad
+\gamma_t=a_t+L_t-L_{t+1}.
+}
+\tag{16.3}
+]
+
+Thus (x_t) is exactly the odd-phase integer orbit associated with the bridge.
+
+This makes the representative transfer completely explicit:
+
+[
+\boxed{
+\eta_t=2^{M-L_t}x_t.
+}
+\tag{16.4}
+]
+
+It is the boundary-polynomial version of the packet’s weighted Green gauge. 
+
+---
+
+# 17. The repayment quotient is a boundary of the scaled orbit
+
+Let (B_L) be the unique integral quotient satisfying
+
+[
+\boxed{
+Q_L^\partial\equiv hB_L\pmod f.
+}
+\tag{17.1}
+]
+
+Since
+
+[
+Q_L^\partial=(X-1)\mathcal C_L
+\quad\text{and}\quad
+\mathcal C_L=hG_L
+]
+
+in (A),
+
+[
+B_L=(X-1)G_L.
+]
+
+Define
+
+[
+U_r=2^{M-H_r}x_{\tau(r)},
+\qquad
+\tau(r)z\equiv r\pmod u.
+]
+
+Then (G_L) is the reversed polynomial of (U), and
+
+[
+\boxed{
+B_L=\partial_uU.
+}
+\tag{17.2}
+]
+
+Explicitly,
+
+[
+\boxed{
+\begin{aligned}
+[B_L]*{X^{u-r}}
+&=
+2^{M-H_r}x*{\tau(r)}
+--------------------
+
+2^{M-H_{r-1}}x_{\tau(r-1)},
+&&1\le r<u,[1mm]
+[B_L]_{X^0}
+&=
+2^{M+1}x_0
+----------
+
+2^{M-H_{u-1}}x_{\tau(u-1)}.
+\end{aligned}
+}
+\tag{17.3}
+]
+
+This is an exact source-response diagram:
+
+[
+\boxed{
+\begin{array}{ccc}
+U=2^{M-H}!\cdot x
+&\xrightarrow{\ \partial_u\ }&
+B_L\
+\downarrow, h &&\downarrow, h\
+c=2^{M-H}
+&\xrightarrow{\ \partial_u\ }&
+Q_L^\partial.
+\end{array}
+}
+\tag{17.4}
+]
+
+---
+
+# 18. Full-support repayment theorem
+
+Assume now that the admissible word is written with its least period. By the exact cycle criterion, admissibility gives a positive integer cycle. 
+
+Distinct odd phases of a least-period cycle have distinct odd coordinates (x_t).
+
+For (1\le r<u), if the corresponding coefficient of (B_L) vanished, then
+
+[
+2^{M-H_r}x_{\tau(r)}
+====================
+
+2^{M-H_{r-1}}x_{\tau(r-1)}.
+]
+
+Unique (2)-adic factorization would first give
+
+[
+H_r=H_{r-1},
+]
+
+and then
+
+[
+x_{\tau(r)}=x_{\tau(r-1)},
+]
+
+contradicting least periodicity.
+
+The constant coefficient cannot vanish because its two terms have different (2)-adic valuations:
+
+[
+M+1
+\quad\text{versus}\quad
+M-H_{u-1}\le M.
+]
+
+### Theorem 10 — exact diffuse repayment
+
+For a least-period admissible bridge,
+
+[
+\boxed{
+#\operatorname{supp}B_L=u.
+}
+\tag{18.1}
+]
+
+A (K)-sparse boundary source has a repayment quotient that is nonzero at every exponent.
+
+This is stronger than the earlier “diffuse versus isolated” heuristic: the repayment is always algebraically dense. What varies is its divisibility, sign, and Green energy.
+
+---
+
+# 19. Full repayment-span packing
+
+Order the coefficients by the Knight shift:
+
+[
+q_t=[X^{r_t}]Q_L^\partial,
+\qquad
+\beta_t=[X^{r_t}]B_L.
+]
+
+Equation (hB=Q) gives
+
+[
+\boxed{
+q_{t+1}
+=======
+
+2^{1+a_t}\beta_t-3\beta_{t+1}.
+}
+\tag{19.1}
+]
+
+Suppose
+
+[
+q_{t+1}=\cdots=q_{t+\ell}=0.
+]
+
+Then
+
+[
+3^\ell\beta_{t+\ell}
+====================
+
+2^{\ell+\sum_{j=0}^{\ell-1}a_{t+j}}\beta_t.
+]
+
+Hence
+
+[
+3^\ell\mid\beta_t.
+]
+
+By Theorem 10, (\beta_t\ne0), so
+
+[
+\boxed{|\beta_t|\ge3^\ell.}
+\tag{19.2}
+]
+
+No hypothesis about the (3)-adic valuations of the nonzero coefficients of (Q) is required.
+
+This strictly strengthens the earlier repayment-span theorem, which required all nonzero impulses to be (3)-adic units.
+
+---
+
+## 20. All-gap packing theorem
+
+Let the (K) nonzero source positions divide the Knight cycle into blocks of lengths
+
+[
+m_1,\ldots,m_K,\qquad
+m_i\ge1,\qquad
+\sum_{i=1}^{K}m_i=u.
+]
+
+A block of length (m_i) contains one source position followed by (m_i-1) zero positions.
+
+Along that block, successive repayment coefficients satisfy the divisibility bounds
+
+[
+3^{m_i-1},3^{m_i-2},\ldots,3,1.
+]
+
+Therefore, for every (p\ge1),
+
+[
+\boxed{
+|B_L|*p^p
+\ge
+\sum*{i=1}^{K}
+\frac{3^{pm_i}-1}{3^p-1}.
+}
+\tag{20.1}
+]
+
+By convexity,
+
+[
+\boxed{
+|B_L|_p^p
+\ge
+\frac{K}{3^p-1}
+\left(3^{pu/K}-1\right).
+}
+\tag{20.2}
+]
+
+In particular,
+
+[
+\boxed{
+|B_L|_1
+\ge
+\frac K2\left(3^{u/K}-1\right),
+}
+\tag{20.3}
+]
+
+and
+
+[
+\boxed{
+|B_L|_2^2
+\ge
+\frac K8\left(9^{u/K}-1\right).
+}
+\tag{20.4}
+]
+
+This proves a strong form of the proposed “disjoint repayment packing” lemma for the boundary-polynomial quotient.
+
+---
+
+# 21. General sparse-boundary exclusion inequality
+
+The Green polynomial (W) satisfies
+
+[
+hW=D\pmod f,
+]
+
+and its largest coefficient obeys
+
+[
+\max_t\omega_t<\frac{2^n}{3}.
+]
+
+For any fixed output coefficient, convolution with (Q) involves one coefficient of (W) for each source term and at most one wrap factor (2). Hence
+
+[
+D|B_L|_\infty
+<
+\frac{2^{n+1}}3|Q_L^\partial|_1.
+]
+
+Writing (\delta=D/2^n),
+
+[
+\boxed{
+|B_L|_\infty
+<
+\frac{2}{3\delta}|Q_L^\partial|_1.
+}
+\tag{21.1}
+]
+
+The longest of the (K) source blocks has length at least (\lceil u/K\rceil), so Theorem 10 gives
+
+[
+|B_L|_\infty
+\ge
+3^{\lceil u/K\rceil-1}.
+]
+
+Therefore:
+
+### Theorem 11 — general plateau-rank obstruction
+
+Every least-period admissible legal bridge satisfies
+
+[
+\boxed{
+3^{\lceil u/K\rceil-1}
+<
+\frac{2}{3\delta}
+\left(
+(K+1)2^M-K
+\right).
+}
+\tag{21.2}
+]
+
+Using (M\le K-2),
+
+[
+\boxed{
+3^{\lceil u/K\rceil-1}
+<
+\frac{2}{3\delta}
+\left(
+(K+1)2^{K-2}-K
+\right).
+}
+\tag{21.3}
+]
+
+This is a fixed-rank exclusion theorem for **all** legal bridges, not only caps.
+
+Taking logarithms gives approximately
+
+[
+\frac{u}{K}\log3
+<
+K\log2+\log K+\log\frac1\delta+O(1).
+\tag{21.4}
+]
+
+Under any row lower bound satisfying
+
+[
+\log\frac1\delta=o(\sqrt u),
+]
+
+one obtains the asymptotic necessity
+
+[
+\boxed{
+K
+\ge
+\left(
+\sqrt{\frac{\log3}{\log2}}-o(1)
+\right)\sqrt u.
+}
+\tag{21.5}
+]
+
+The leading constant is
+
+[
+\sqrt{\log_2 3}=1.25895\ldots.
+]
+
+At the imported lower cycle threshold
+
+[
+u>1.375\times10^{11},
+]
+
+the leading asymptotic scale is roughly
+
+[
+4.67\times10^5
+]
+
+Knight plateaus, before explicit lower-order terms are inserted. The packet’s imported cycle domain is stated at .
+
+Thus the remaining cycle branch is no longer merely “not bounded rank.” It is forced into at least mesoscopic rank of order (\sqrt u).
+
+---
+
+# 22. Constant-coefficient Archimedean gauge
+
+The floor fluctuations in (19.1) can be eliminated exactly.
+
+Let
+
+[
+\bar q_t=\alpha^{r_t}q_t,
+\qquad
+\bar\beta_t=\alpha^{r_t}\beta_t,
+\qquad
+A=2^{n/u}=3\rho.
+]
+
+Then (19.1) becomes
+
+[
+\boxed{
+\bar q_{t+1}
+============
+
+A\bar\beta_t-3\bar\beta_{t+1}.
+}
+\tag{22.1}
+]
+
+Equivalently,
+
+[
+\boxed{
+\bar\beta_{t+1}
+===============
+
+\rho,\bar\beta_t-\frac13\bar q_{t+1}.
+}
+\tag{22.2}
+]
+
+Between source impulses,
+
+[
+\boxed{
+\bar\beta_{t+j}=\rho^j\bar\beta_t.
+}
+\tag{22.3}
+]
+
+Thus the normalized repayment is an exact geometric progression on each of the (K) source-free arcs.
+
+The full (u)-dimensional repayment is therefore determined by:
+
+* (K) impulse locations;
+* (K) impulse coefficients;
+* one common ratio (\rho);
+* one cyclic amplitude.
+
+This is a much stronger localization than an arbitrary dense Green response.
+
+---
+
+## 23. Exact Fourier and energy identities
+
+The Fourier eigenvalues of the normalized Green operator are, up to an irrelevant phase,
+
+[
+\boxed{
+\lambda_k
+=========
+
+A-3e^{2\pi ik/u}.
+}
+\tag{23.1}
+]
+
+Their magnitudes satisfy
+
+[
+\boxed{
+|\lambda_k|^2
+=============
+
+(A-3)^2
++
+12A\sin^2\left(\frac{\pi k}{u}\right).
+}
+\tag{23.2}
+]
+
+The (k=0) mode is the near-resonant closure mode; every nonzero mode carries a genuine Dirichlet penalty.
+
+Expanding (22.1) gives the exact norm identity
+
+[
+\boxed{
+\sum_t\bar q_t^2
+================
+
+(A-3)^2\sum_t\bar\beta_t^2
++
+3A\sum_t(\bar\beta_{t+1}-\bar\beta_t)^2.
+}
+\tag{23.3}
+]
+
+There is also the stronger coercive boundary-work identity
+
+[
+\boxed{
+\sum_t\bar q_{t+1}\bar\beta_t
+=============================
+
+(A-3)\sum_t\bar\beta_t^2
++
+\frac32
+\sum_t(\bar\beta_{t+1}-\bar\beta_t)^2.
+}
+\tag{23.4}
+]
+
+Since (\bar q) has only (K) nonzero terms, the entire global repayment energy is paid at (K) boundary impulses.
+
+Consequently, some boundary satisfies
+
+[
+\boxed{
+\bar q_{t+1}\bar\beta_t
+\ge
+\frac1K
+\left[
+(A-3)|\bar\beta|_2^2
++
+\frac32|\nabla\bar\beta|_2^2
+\right].
+}
+\tag{23.5}
+]
+
+This supplies an exact energetic notion of an **isolatable repayment boundary**.
+
+If no single boundary carries a substantial fraction, then many boundaries must carry positive work. That is the precise diffuse branch to compare with RBN-R2 or rotation loss.
+
+---
+
+# 24. Sign localization and a monotone branch
+
+Across a zero-source position, (19.1) shows that (\beta_t) and (\beta_{t+1}) have the same sign.
+
+A sign change can occur only at a nonzero source impulse. If
+
+[
+\beta_t\beta_{t+1}<0,
+]
+
+then
+
+[
+|q_{t+1}|
+=========
+
+2^{1+a_t}|\beta_t|+3|\beta_{t+1}|
+\ge5.
+]
+
+Therefore:
+
+[
+\boxed{
+\text{Every repayment sign change occurs at a boundary with }|q|\ge5.
+}
+\tag{24.1}
+]
+
+A cyclic nonzero sequence has an even number of sign changes. Hence:
+
+### Theorem 12 — positive repayment criterion
+
+If at most one coefficient of (Q_L^\partial) has magnitude at least (5), then
+
+[
+\boxed{B_L\text{ is coefficientwise positive}.}
+\tag{24.2}
+]
+
+In particular,
+
+[
+\boxed{
+M\le2
+\Longrightarrow
+B_L>0.
+}
+\tag{24.3}
+]
+
+For (M\le2), every internal coefficient has magnitude at most (3); only the constant coefficient can reach (5).
+
+Because
+
+[
+B_L=\partial_uU,
+]
+
+coefficientwise positivity is equivalent to
+
+[
+\boxed{
+U_0<U_1<\cdots<U_{u-1}<2U_0.
+}
+\tag{24.4}
+]
+
+Thus every admissible bridge of height at most (2) would force all dyadically scaled odd coordinates
+
+[
+U_r=2^{M-H_r}x_{\tau(r)}
+]
+
+to be strictly ordered in Knight order and contained in a single factor-(2) interval.
+
+This is a concrete stability target adjacent to Knight’s no-high-cycle theorem:
+
+> **Octave-monotonicity target.**
+> Exclude a least-period positive cycle whose dyadically scaled odd coordinates are strictly Knight-ordered inside one octave.
+
+A proof would exclude every height-one and height-two bridge, not merely fixed interval counts.
+
+---
+
+# 25. Exact resultant factorization through the positive response
+
+The preceding diagram also sharpens the (R_2) norm structure.
+
+Since
+
+[
+Q=hB,\qquad
+\mathcal C=hG,\qquad
+B=(X-1)G
+]
+
+modulo (f), and (X-1) has norm (\pm1),
+
+[
+\boxed{
+\operatorname{Res}(Q,f)
+=======================
+
+# \pm D,\operatorname{Res}(B,f)
+
+\pm D,\operatorname{Res}(G,f).
+}
+\tag{25.1}
+]
+
+Thus the exact norm quotient after removing the forced factor (D) is the norm of either:
+
+* the dense positive quotient (G), or
+* its full-support boundary (B).
+
+Moreover,
+
+[
+\boxed{
+\gcd(\overline B,\overline f)
+=============================
+
+\gcd(\overline G,\overline f)
+}
+\tag{25.2}
+]
+
+over every (\mathbb F_p).
+
+This may be a better residual object for prime-local work than the original signed source polynomial: (G) is primitive, positive, and has the exact valuation profile
+
+[
+v_2(g_{u-1-r_t})=M-L_t.
+]
+
+---
+
+# 26. The resulting narrowed lemma chains
+
+## A. Low plateau rank: nested two-cap cancellation
+
+The exact target for (K\le5) is now:
+
+[
+\boxed{
+Q
+=
+
+2^M-\sum_{h=1}^{M}2^{M-h}P_{J_h},
+\qquad
+M\le3,
+}
+]
+
+where
+
+[
+J_1\supsetneq\cdots\supsetneq J_M,
+]
+
+and every (J_h) has at most two Knight intervals.
+
+Thus full (K\le5) exclusion reduces to a finite-depth theorem about at most three nested generalized two-cap atoms. It is not necessary to solve arbitrary-height or arbitrary-rank cancellation.
+
+A suitable lemma would be:
+
+> **Nested two-cap cancellation lemma.**
+> No legal nested system
+> [
+> J_1\supsetneq J_2\supsetneq J_3
+> ]
+> of generalized two-Knight caps can satisfy
+> [
+> 2^M=\sum_{h=1}^{M}2^{M-h}P_{J_h}(\gamma)
+> \pmod D
+> ]
+> for (M\le3).
+
+This appears substantially more tractable than full general bridge exclusion.
+
+---
+
+## B. Monotone repayment branch
+
+For every (M\le2), and more generally whenever fewer than two boundary coefficients have magnitude at least (5), admissibility forces
+
+[
+U_0<U_1<\cdots<U_{u-1}<2U_0.
+]
+
+The next theorem should compare this ordering with:
+
+* the canonical maximum-walk root;
+* Knight’s upper-Christoffel ordering;
+* lift-zero at all phases;
+* reciprocal-cut endpoint minimality.
+
+A stability theorem saying that octave-monotonicity forces the high word, a repetition, or a nonzero lift would close this entire branch.
+
+---
+
+## C. Sign-changing branch
+
+If (B) is not positive, then at least two boundaries satisfy
+
+[
+|q|\ge5.
+]
+
+These are explicit steep height boundaries through (4.1)–(4.3).
+
+The coercive identity
+
+[
+\sum\bar q_{t+1}\bar\beta_t
+===========================
+
+(A-3)|\bar\beta|_2^2
++
+\frac32|\nabla\bar\beta|_2^2
+]
+
+then gives the dichotomy:
+
+1. one steep boundary carries a fixed fraction of the total work;
+2. positive work is spread over many steep boundaries.
+
+The first should yield a bounded nested-cap circuit around that boundary. The second should be compared with RBN-R2 sliding closure variation.
+
+This is a more precise version of the proposed isolatable-versus-diffuse theorem: the relevant quantity is **signed boundary work**, not raw Green-kernel concentration.
+
+---
+
+## D. High-rank branch
+
+The exact sparse-repayment inequality already forces
+
+[
+K\gtrsim\sqrt u.
+]
+
+The remaining high-rank theorem should exploit simultaneously:
+
+[
+\sum_h|\partial_zJ_h|\le2z
+]
+
+and the large Knight-order endpoint complexity
+
+[
+\sum_h|\partial_1J_h|.
+]
+
+A plausible target is:
+
+> **Two-order superlevel theorem.**
+> A nested family of legal binary layers with
+> [
+> K\gtrsim\sqrt u
+> ]
+> and bounded total (z)-boundary either contains a bounded-rank layer isolated in both cyclic orders, or forces a lower bound on reciprocal sliding variation incompatible with total closure mass (\varepsilon).
+
+The Fourier formula (13.2) is the natural starting point.
+
+---
+
+# 27. Main theoretical narrowing
+
+The general bridge is now reduced to the following exact structure:
+
+[
+\boxed{
+\begin{aligned}
+\text{legal bridge}
+&\longleftrightarrow
+\text{primitive }K\text{-term boundary polynomial with an exact inverse},\
+&\longleftrightarrow
+\text{at most }K-2\text{ nested legal binary layers},\
+&\longleftrightarrow
+\text{positive dyadic source }\mathcal C_L,\
+&\xrightarrow{,h^{-1},}
+\text{positive scaled orbit }G_L,\
+&\xrightarrow{,\partial_u,}
+\text{full-support repayment }B_L.
+\end{aligned}
+}
+]
+
+The main quantitative consequences are
+
+[
+\boxed{M\le K-2,}
+]
+
+[
+\boxed{
+3^{\lceil u/K\rceil-1}
+<
+\frac{2}{3\delta}
+\left((K+1)2^{K-2}-K\right),
+}
+]
+
+and, under the usual sub-(\sqrt u) logarithmic row bounds,
+
+[
+\boxed{
+K\ge
+\left(\sqrt{\log_2 3}-o(1)\right)\sqrt u.
+}
+]
+
+The remaining obstruction is therefore not an arbitrary large bridge. It is a bridge with at least roughly (\sqrt u) Knight plateaus, or one of a small number of explicitly parameterized nested-cap systems at low rank.
+
+The most promising next symbolic targets appear to be:
+
+[
+\boxed{
+\begin{array}{ll}
+\textbf{first:}&
+\text{exclude octave-monotone repayment profiles},[1mm]
+\textbf{second:}&
+\text{prove nested two-cap cancellation for }K\le5,[1mm]
+\textbf{third:}&
+\text{turn the coercive boundary-work identity into an}\
+&\text{isolated-boundary versus reciprocal-variation theorem}.
+\end{array}
+}
+]
+
+These targets are now explicit in rank, coefficient alphabet, orientation, legality, and arithmetic polynomial.
