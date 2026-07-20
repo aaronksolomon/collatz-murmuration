@@ -41,16 +41,16 @@ Repository-wide priority and module roles are governed by the
 - A statement about a random-word quantile is not a statement about every
   integer-cycle word.
 - A sample maximum is search-budget dependent and is not a certified envelope.
-- Put $\epsilon=n-u\log_2 3$. The proved scale is
-  $m_A=\Theta(u/\epsilon)$ near criticality. Therefore $C/n$ is not a fixed-
+- Put $\varepsilon=n-u\log_2 3$. The proved scale is
+  $m_A=\Theta(u/\varepsilon)$ near criticality. Therefore $C/n$ is not a fixed-
   basin ceiling on upper-convergent survivor rows; the corresponding
-  formally basin-oriented relative scale would be $O(\epsilon/n)$.
-- Rows with $\epsilon>(n-u)/2^{71}$ are already excluded wholesale by Layer
+  formally basin-oriented relative scale would be $O(\varepsilon/n)$.
+- Rows with $\varepsilon>(n-u)/2^{71}$ are already excluded wholesale by Layer
   0. A $C/n$ class theorem adds an intermediate discharge inside the Layer 0
-  survivor strip whenever $\epsilon$ is still larger than a constant multiple
+  survivor strip whenever $\varepsilon$ is still larger than a constant multiple
   of $2^{-71}$. In the terminal ultra-critical tail, W7's fixed-row minimum
   itself has relative scale $\Theta(1/n)$, so no nonempty class can attain the
-  formally required $O(\epsilon/n)$ scale. Basin exclusion ends there.
+  formally required $O(\varepsilon/n)$ scale. Basin exclusion ends there.
 - The eventual cycle-facing target is deterministic coverage: an easy bulk
   class with a proved floor ceiling plus a classified exceptional tail.
 

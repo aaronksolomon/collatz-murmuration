@@ -261,13 +261,13 @@ For the exact W7 clumped floor, the evaluation uses
 
 ```math
 \log_2m(1^u0^z)
-=-\epsilon+\log_2\!\left(1-(2/3)^u\right)
--\log_2\!\left(1-2^{-\epsilon}\right),
+=-\varepsilon+\log_2\!\left(1-(2/3)^u\right)
+-\log_2\!\left(1-2^{-\varepsilon}\right),
 \qquad
-\epsilon=n-u\log_2 3,
+\varepsilon=n-u\log_2 3,
 ```
 
-with the catalog's saved floating-point $\epsilon$ and `expm1` for the final
+with the catalog's saved floating-point $\varepsilon$ and `expm1` for the final
 near-zero logarithm.  Against $X_{\mathrm{IA}}=2^{71}$, 96 rows put the
 clumped family inside the basin.  The five rows outside are:
 
@@ -308,7 +308,7 @@ PY
 ### Interpretation boundary
 
 The symbolic W7 predicate is exact, but these 101 classifications use the
-catalog's stored floating-point approximation to $\epsilon$ and are not a new
+catalog's stored floating-point approximation to $\varepsilon$ and are not a new
 Diophantine certificate.  The result establishes that even the absolute
 fixed-row minimum is not discharged uniformly by the present finite basin on
 the reviewed row catalog.
@@ -343,13 +343,13 @@ certificate is claimed.
 The two diagnostic cap-edge targets are
 
 ```math
-M(Q_J)<1.577671605
+\mathcal M(Q_J)<1.577671605
 ```
 
 for making R54's coarse bound sub-$2^n$, and
 
 ```math
-M(Q_J)<1.494985962
+\mathcal M(Q_J)<1.494985962
 ```
 
 for fitting the proved R44 $0.951n$ envelope asymptotically. Both fail already
@@ -358,7 +358,7 @@ for
 ```math
 Q_J(X)=X^6-X^5+X^4-X^2+1,
 \qquad
-M(Q_J)=1.65377127020514\ldots .
+\mathcal M(Q_J)=1.65377127020514\ldots .
 ```
 
 The failure is not confined to finitely many degrees. The endpoint tuple
@@ -367,7 +367,7 @@ $(B,c_1,d_1,c_2)=(16,6,10,11)$ gives
 ```math
 Q(X)=X^{16}-X^{10}+X^6-X^5+1,
 \qquad
-M(Q)=1.90179579265795\ldots .
+\mathcal M(Q)=1.90179579265795\ldots .
 ```
 
 For every integer $s\ge1$, $Q(X^s)$ is again a two-interval R51 polynomial,

@@ -1608,3 +1608,55 @@ The first route avoids root-switch overcount but still needs a legal inverse
 theorem.  The second directly exploits complementary resultants but cannot use
 finite-field point counting alone at ramified primes.  The active directions
 now use prime-local nondivisibility as the first two-Knight theorem target.
+
+## Entry 28: R43 Proof-Completeness Audit
+
+**Status: theorem proof completed and checked 2026-07-19; R43 statement and
+downstream numerical constants unchanged.**
+
+The canonical results file previously stated R43's dual divisibility,
+nonvanishing, and Mahler bounds without a complete proof section.  The audit
+verified and inserted the missing derivation:
+
+1. R38--R39 give $f_\delta(\gamma)=P_m(\gamma)=0\pmod D$, while the Knight
+   unit gives $\gamma^u=2$ and $2\gamma^z=3\pmod D$.  Integral resultant
+   Bézout identities therefore give both divisibilities.
+2. The legal ranges $1\le\delta<z<u$ and $m=z-\delta<z$ put
+   $f_\delta$ and $P_m$ below the degrees of the Eisenstein-irreducible
+   polynomials $X^u-2$ and $2X^z-3$, proving both resultants nonzero.
+3. Landau's inequality gives the exact coefficient-norm bounds
+   $\mathcal M(f_\delta)\le\sqrt3$ and
+   $\mathcal M(P_m)\le\sqrt{17}$ for $m\ge2$.  The resultant root products
+   then give
+
+   ```math
+   |R_\delta(u)|\le3^{\delta+1+u/2},
+   \qquad
+   |V_m(z)|\le5^m17^{z/2}.
+   ```
+
+4. For $m=1$, direct evaluation at the root $5/2$ gives
+   $V_1(z)=2(5^z-3\cdot2^{z-1})$; oddness of $D$ removes the factor $2$ from
+   the divisibility.
+
+No theorem scope or downstream R44 threshold changed.  This entry records a
+documentation/proof-completeness repair, not a new result.
+
+## Entry 29: Mechanical-Position Symbol Audit
+
+**Status: notation correction recorded 2026-07-19; R37--R38 identities
+rechecked and unchanged.**
+
+R37--R38 formerly used $d_p=\lfloor pn/u\rfloor$ for the $p$th mechanical
+one-position. The reciprocal-band/prime-local stack now reserves $d_p$ for
+the distinguished capped depth
+$\min\{e,v_p(Q(\gamma_p))\}$. The canonical live singleton notation is
+
+```math
+\operatorname{pos}(p):=\left\lfloor\frac{pn}{u}\right\rfloor.
+```
+
+Substitution in R37--R38 leaves the adjacent-swap monomial,
+$j_p=(\operatorname{pos}(p)-q)\bmod n$, and the discrepancy
+$np-u\operatorname{pos}(p)=\delta$ verbatim-equivalent to their prior forms.
+Earlier ledger entries retain positional $d_p$ as a historical alias.

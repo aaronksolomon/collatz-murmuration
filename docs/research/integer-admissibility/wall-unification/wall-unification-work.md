@@ -1524,3 +1524,57 @@ not the accepted top-level pathway.
 
 The current snapshot is
 [`../snapshots/ia-low-complexity-one-resultant-reframe-2026-07-18.md`](../snapshots/ia-low-complexity-one-resultant-reframe-2026-07-18.md).
+
+## Entry 24: Normalized-Error Symbol Audit
+
+**Status: notation correction recorded 2026-07-19; theorem content
+unchanged.**
+
+The earlier wall-unification notation
+
+```math
+e_j=E_j/2^n
+```
+
+collided directly with the established integer-supply entry exponent
+$e_j=\log_2R_j$.  The canonical live notation for the normalized integral
+closure error is now
+
+```math
+\mathfrak e_j:=E_j/2^n.
+```
+
+Accordingly WU-R3 reads
+
+```math
+2\mathfrak e_{j+1}
+=3^{w_j}\mathfrak e_j+\kappa_jD,
+\qquad
+\mathfrak e_0
+=\sum_j\kappa_j2^j3^{u-s_{j+1}}
+=\sum_t\widehat\kappa_t\omega_t2^{-L_t}.
+```
+
+WU-R19 gives $g_j=\mathfrak e_j=0$ on its phasewise carry-free branch.  The
+results file, theory result index, symbol glossary, and WU TODO use the new
+symbol.  Earlier entries in this append-only ledger and frozen snapshots
+retain $e_j$ as a historical alias for $\mathfrak e_j$.
+
+## Entry 25: Rounding-Error Symbol Audit
+
+**Status: notation correction recorded 2026-07-19; WU-R1 theorem content
+unchanged.**
+
+WU-R1 formerly wrote the local nearest-integer decomposition as
+$\upsilon_j=k_j+\varepsilon_j$. That subscripted symbol shared its base with
+the total row excess $\varepsilon=n-u\log_2 3$ used throughout the same live
+result file. The canonical live proof now writes
+
+```math
+\upsilon_j=k_j+\xi_j,
+\qquad
+2\xi_{j+1}=3^{w_j}\xi_j.
+```
+
+The contradiction after one period is identical. Earlier entries and frozen
+snapshots retain $\varepsilon_j$ as the historical local alias.

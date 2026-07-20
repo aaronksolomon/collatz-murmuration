@@ -17,8 +17,9 @@ non-mechanisms.**
 The deterministic scan covered all `36` eligible positive-denominator
 continued-fraction/semiconvergent catalog rows in
 `data/convergents_log2_3.csv` through $n\le1{,}000{,}000$. The rational-grid
-part of $\mu_{n,u}$ was evaluated exactly, catalog $\epsilon$ values used the
-stored high precision, and $m_A$ used the repository reciprocal-prefix
+part of $\mu_{n,u}$ was evaluated exactly, catalog `epsilon` values (the
+legacy data-field name for $\varepsilon_{n,u}$) used the stored high
+precision, and $m_A$ used the repository reciprocal-prefix
 recurrence.
 
 Exactly `19/36` rows have $\theta_{\mathrm{lock}}<1$. The minimum is

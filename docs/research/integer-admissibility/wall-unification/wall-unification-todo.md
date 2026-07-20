@@ -13,13 +13,13 @@ scope.
 ## 1. Audit The Received Claims
 
 - [x] Verify the normalized lift variable and every sign in the
-  $g_j$--$y_j$--$E_j$--$e_j$ chain.
+  $g_j$--$y_j$--$E_j$--$\mathfrak e_j$ chain.
 - [x] Check the $1/5$ rounding proof, including nearest-point uniqueness,
   boundary equality, periodic closure, and equivalence with positive integer
   return.
 - [x] Check the induced bounds for $\mathfrak d_j$ and
   $Q_j^{\mathrm{int}}$ and state their quantifiers correctly.
-- [x] Derive the exact carry-source formula from the periodic $e_j$
+- [x] Derive the exact carry-source formula from the periodic $\mathfrak e_j$
   recurrence and audit every exponent in the gap grouping.
 - [x] Verify the block-carry alphabet, its sign asymmetry, and the weighted
   lift-zero balance/exclusion criterion.
