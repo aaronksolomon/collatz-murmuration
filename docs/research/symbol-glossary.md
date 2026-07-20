@@ -16,8 +16,11 @@ add the symbol here if it is meant to persist beyond local scratch work.
 - Prefer descriptive operator names or calligraphic sets when a common letter is
   already overloaded.
 - Use common variables such as `m`, `n`, `p`, `q`, `r`, `s`, `t`, `i`, `j`,
-  `k`, `\alpha`, `\beta`, and `\varepsilon` locally unless a document explicitly
+  `k`, `\alpha`, `\beta`, and `\epsilon` locally unless a document explicitly
   promotes them to a named object.
+- Reserve bare $\varepsilon$ for total row excess and
+  $\bar\varepsilon$ for normalized slope excess. Use $\epsilon$ only for a
+  locally defined clearance, tolerance, or statistical parameter.
 - Keep historical notation visible in cross-reference tables, but do not extend
   it into new canonical prose.
 - For research notes under `docs/research/`, follow the math-formatting rules in
@@ -32,6 +35,8 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $D$ | Row denominator | Cycle equation | $D=2^n-3^u$; positive iff $u/n<1/\log_2 3$. |
 | $\lambda_3$ | Critical Collatz slope | Cycle bounds | $\lambda_3=\log_2 3$.  Replaces ambiguous bare $\lambda$ in new cycle-bound prose. |
 | $\Lambda_{n,u}$ | Row expansion ratio | IA / RLL | $\Lambda_{n,u}=2^n/3^u$.  Positive-denominator rows have $\Lambda_{n,u}>1$. |
+| $\varepsilon_{n,u}$ | Total row excess | Cycle bounds / IA | $n-u\lambda_3=\log_2\Lambda_{n,u}$. Bare $\varepsilon$ may be used after the row is fixed; the functional form $\varepsilon(n,u)$ is acceptable when the row arguments vary inside a theorem. |
+| $\bar\varepsilon_{n,u}$ | Normalized slope excess | Cycle bounds | $n/u-\lambda_3=\varepsilon_{n,u}/u$. This is the exponent in the direct AB envelope $1/[3(2^{\bar\varepsilon_{n,u}}-1)]$; $\bar\varepsilon(n,u)$ is the accepted functional form. |
 | $X_{\mathrm{known}}$ | Available verified-basin ceiling | Cycle exclusion | Largest imported starting-value threshold used by this repo; currently $X_{\mathrm{known}}=2^{71}$ from Barina. |
 | $X_{\mathrm{IA}}$ | IA-required basin interface | IA strategy | Starting-value cutoff sufficient for the eventual IA obstruction. The primary target is currently $X_{\mathrm{IA}}=X_{\mathrm{known}}=2^{71}$; a smaller proved cutoff would be an optional strengthening. |
 | $N_0$ | Uniform-obstruction onset | IA strategy | Optional threshold beyond which a proved algebraic obstruction applies. Do not posit a scale in advance; introduce it only if the theorem naturally begins above the imported cycle domain. |
@@ -56,6 +61,7 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $\mathcal P_L(Y)$ | Coprime Knight Laurent section | Canonical AB-rooted IA | $\sum_tY^{-(r_t+uL_t)}$ from R47; integer admissibility is its vanishing at the Knight unit modulo $D$. |
 | $H_r^{\mathrm K}(L)$ | Knight-order bridge height | Central bridge | $L_{\pi(r)}$ when $r_t=tz\bmod u$ and $\pi$ is the inverse permutation.  The superscript distinguishes this height profile from the ABC additive run source $H_i$. |
 | $K(L)$, $M(L)$ | Knight plateau rank and bridge height | Central bridge | Number of maximal linear constant-height intervals of $H^{\mathrm K}(L)$ and $\max_rH_r^{\mathrm K}(L)$. |
+| $M(n,u)$ | Fixed-row minimax ceiling | Cycle bounds / AB minimax | $\max_w\min_jX_j(w)$ on row $(n,u)$; the AB theorem identifies it with the mechanical row floor. Its two arguments distinguish it from bridge height $M(L)$. |
 | $Q_L^\partial$ | Canonical boundary polynomial | Central bridge | $\partial_u\mathbf d(L)$ for the dyadic profile $d_r(L)=2^{M(L)-H_r^{\mathrm K}(L)}$.  It is the collision-free degree-$<u$ endpoint circuit attached to a coprime legal bridge. |
 | $\mathcal V_L$ | Positive dense bridge representative | Central bridge | $\sum_{r=0}^{u-1}d_r(L)X^{u-1-r}$.  In $\mathbb Z[X]/(X^u-2)$, $Q_L^\partial=(X-1)\mathcal V_L$. |
 | $\rho(w)$ | Translation numerator | Rooted branch composition | Unique integer satisfying $2^nT_w(x)=3^u x+\rho(w)$. |
@@ -68,10 +74,17 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $\beta_{\mathrm{rec}}$ | Reciprocal-band edge constant | IA reciprocal-band round | $\log_2(3/2)/\log_2 3=1-1/\log_2 3$ in RBN-R1. The limiting all-root reciprocal-band width is $1-2\beta_{\mathrm{rec}}$. |
 | $\lambda_j^{\mathrm{cl}}$ | Phase closure mass | IA reciprocal-band round | $\log_2(1+1/(3X_j))$ on an odd phase and $0$ on an even phase. The superscript avoids the deprecated bare $\lambda$ notation for $\log_2 3$. |
 | $\mathscr E_j(B)$ | Sliding closure mass | IA reciprocal-band round | Sum of $\lambda_s^{\mathrm{cl}}$ over the cyclic length-$B$ window rooted at $j$; RBN-R2 gives its complement, mean, derivative, and reciprocal-cylinder formulas. |
+| $Q_J$ | Legal cap endpoint circuit | Canonical AB-rooted IA / RBN | R51's monic signed endpoint polynomial $X^{B_*}-(X-1)A_J(X)$ for a declared legal cap $\varnothing\ne J\subseteq\{1,\ldots,z-1\}$. A generic reduced circuit $Q$ need not arise from a cap. |
+| $R_2(Q)$, $R_3(Q)$ | Dyadic and ternary resultant norms | IA reciprocal-band round | $\operatorname{Res}(Q,X^u-2)$ and $\operatorname{Res}(Q,X^n-3)$. These full norms include off-diagonal root contributions and are not synonyms for the distinguished Knight depth. |
 | $B_Q$ | Integral repayment quotient | IA reciprocal-band round | Unique degree-$<u$ polynomial satisfying $Q\equiv(2X^z-3)B_Q\pmod{X^u-2}$ when $Q(\gamma)\equiv0\pmod D$; RBN-R7. |
+| $C_Q$ | Dual integral repayment quotient | IA reciprocal-band round | Unique degree-$<n$ polynomial satisfying $Q\equiv(X^u-2)C_Q\pmod{X^n-3}$ under full admissibility. With RBN-R7's $W_3$, $DC_Q=-[QW_3]_{X^n=3}$. |
 | $W_2$, $W_3$ | Repayment Green inverses | IA reciprocal-band round | Explicit geometric-series inverses giving $DB_Q=[QW_2]_{X^u=2}$ and the dual $DC_Q=-[QW_3]_{X^n=3}$ in RBN-R7. |
-| $s_Q$, $H_Q$ | Circuit support and coefficient height | IA reciprocal-band round | $s_Q=\#\{r:q_r\ne0\}$ and $H_Q=\max_r|q_r|$ for the reduced circuit $Q=\sum_rq_rX^r$. |
+| $d_p$ | Distinguished Knight depth | IA reciprocal-band round | For $p^e\parallel D$, $d_p=\min\{e,v_p(Q(\gamma_p))\}$. RBN-R3's exact lift formulas additionally assume the tame coprime-row condition $p\nmid un$. |
+| $a_p$, $b_p$ | Capped resultant depths | IA reciprocal-band round | $a_p=\min\{e,v_p(R_2(Q))\}$ and $b_p=\min\{e,v_p(R_3(Q))\}$. At tame primes $p\nmid un$, RBN-R3 gives $a_p=\min\{e,d_p+s_{2,p}\}$ and $b_p=\min\{e,d_p+s_{3,p}\}$. |
+| $\operatorname{pos}(p)$ | Mechanical one-position | Constrained-$\rho$ singleton analysis | $\lfloor pn/u\rfloor$ for the $p$th one of the upper-Christoffel high word in R37--R38. The descriptive operator avoids collision with the prime-local depth $d_p$. |
+| $s_Q$, $H_Q$ | Circuit support and coefficient height | IA reciprocal-band round | $s_Q=\#\{r:q_r\ne0\}$ and $H_Q=\max_r|q_r|$ for the reduced circuit $Q=\sum_rq_rX^r$. RBN-R8--RBN-R9 additionally require $3\nmid q_r$ for every nonzero coefficient; “primitive” alone is not a synonym for this coefficientwise condition. |
 | $\ell_3(Q)$, $\ell_2(Q)$ | Repayment zero spans | IA reciprocal-band round | Longest cyclic zero-coefficient run in the Knight $3$-adic order or the dual $2$-adic order; RBN-R8--RBN-R9. |
+| $\mathcal M(P)$ | Multiplicative Mahler measure | Polynomial/resultant bounds | Canonical notation for polynomial Mahler measure. Plain $M$ is reserved for minimax or height quantities such as $M(n,u)$ and $M(L)$. |
 | $R_j$ | Cylinder residue | Integer supply | Canonical residue modulo $2^n$ for rooted word $w^{(j)}$. |
 | $Q_j$ | Lift-zero return quality | Near-return screens | $+\infty$ when the least cylinder representative itself returns; large finite when it nearly returns. Not the general integral-cycle criterion when the fixed point has a positive lift. |
 | $\mathfrak d_j$ | Integral-lift defect | IA return screens | Distance from $T_{w^{(j)}}(R_j)-R_j$ to $D\mathbb Z_{\ge0}$; zero exactly when the rooted rational fixed point is a positive integer. |
@@ -79,12 +92,16 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $Q_{\min}$ | Return-quality threshold | Near-return screens | Required lower bound on $Q_j$. |
 | $g_j$ | Closure gap | Closure-gap recurrence | Normalized difference $(R_j-X_j)/H$. |
 | $\kappa_j$ | Carry source | Closure-gap recurrence | Defined by $R_{j+1}=T_{w_j}(R_j)+\kappa_jH$ after rotation preserves only the next $n-1$ parity constraints; range $\{0,1\}$ on a zero branch and $\{-2,-1,0,1\}$ on a one branch. |
+| $E_j$, $\mathfrak e_j$ | Integral closure error and normalized error | Wall unification | $E_j=DR_j-\rho_j$ and $\mathfrak e_j=E_j/2^n$.  The fraktur symbol is canonical for the normalized quantity; the historical wall-unification alias $e_j$ collided with the entry exponent and is deprecated. |
+| $\xi_j$ | Local nearest-integer error | Wall unification R1 | Defined by $\upsilon_j=k_j+\xi_j$ with $k_j\in\mathbb Z_{\ge0}$ nearest. It is a local proof variable, not row excess. |
 | $\upsilon_j$ | Normalized lift coordinate | Wall unification | $-g_j/2=(X_j-R_j)/2^n$; integral return is $\upsilon_j\in\mathbb Z_{\ge0}$ at every phase. A received overflow derivation called this $K_j$, but that symbol is already reserved for the closure error below. |
 | $\widehat\kappa_t$ | Gap-compressed carry source | Wall unification | $\kappa_{j_t}+\sum_{r=1}^{\gamma_t}2^r\kappa_{j_t+r}$ across odd step $t$ and its following zero gap. It is the block aggregate of the one-step carry sources, not the RLL corridor indicator $C_t$. |
 | $X_{\mathrm{lock}}^{\mathrm{exact}}(n,u)$ | Minimum-root locking threshold | Wall unification | $1/[3(2^{\mu_{n,u}}-1)]$, where $\mu_{n,u}=\min_{1\le t<u}(\lfloor tn/u\rfloor+1-t\log_2 3)/t$. |
 | $\theta_{\mathrm{lock}}(n,u)$ | Row locking ratio | Wall unification | $X_{\mathrm{lock}}^{\mathrm{exact}}(n,u)/m_A(n,u)$; a cycle floor above this AB-normalized threshold forces its minimum root into the canonical maximum-walk channel. |
 | $\chi_B$ | Mechanical Hensel carry quotient | Wall unification | $(M_{u,z}-DR_{\mathrm{AB}}(B))/2^B$; its $2$-adic valuation gives the continuation length of the mechanical address after depth $B$. |
 | $C_B$ | Mechanical address continuation | Wall unification | $\tau_B-B=\min\{n-B,v_2(\chi_B)\}$, where $\tau_B$ is the last depth at which the mechanical cylinder residue remains equal to its depth-$B$ value. |
+| $\mathscr E(U;R)$ | Partial closure budget | Wall unification | $\log_2(1+\rho(U)/(3^kR))$ for a declared prefix $U$ of weight $k$ and entrance $R$. Distinct by arguments from the sliding closure mass $\mathscr E_j(B)$. |
+| $\delta_\lambda$ | Local Farey slope gap | ABC Layer 2 L2-R32 | $\lambda_*-\alpha>0$ for the declared rational slope $\alpha=k/m$. The subscript distinguishes it from determinant discrepancies and from total row excess $\varepsilon_{n,u}$. |
 | $A(j,k)$ | Segment multiplier | Linear recurrence | Product of the local multipliers along a word segment. |
 | $A_{\mathrm{cyc}}$ | One-period multiplier | Periodic recurrence | Full-period product $3^u/2^n$. |
 | $G(j,k)$ | Green kernel | Profile response | Propagator from source step $k$ to response step $j$. |
@@ -129,7 +146,7 @@ when the surrounding text defines them clearly.
 | $m,n$ | Counts, row length, indices | New unrelated central invariants when a more descriptive symbol is available. |
 | $p,q,r,s,t$ | Local phases, residues, quotients, suffix counters | Project-wide named objects without a descriptive subscript. |
 | $\alpha,\beta$ | Local interval endpoints, slopes, fractional parameters | Determinant parent notation or other central concepts. |
-| $\varepsilon$ | Local small parameter | Defect tolerance in the selector/AB-fence context; prefer $\sigma$ there. |
+| $\epsilon$ | Local small parameter | Clearance, defect tolerance, or statistical error after explicit definition. Do not use it for row excess; prefer $\sigma$ for selector/AB-fence defect tolerance. |
 | $r_{u,z}$, $\alpha_{u,z}$ | Required loss residue and its normalization | Keep local to constrained-$\rho$ unless later theory makes them project-wide. |
 | $W[p,q)$ | Mechanical weight sum on an interval | Keep local to constrained-$\rho$ token formulas unless later theory promotes it. |
 | $r_s=r_2(s)$ | Unique suffix-cylinder residue for a locally declared suffix $s$ | Do not confuse with a cyclic root index. |
@@ -158,6 +175,13 @@ when the surrounding text defines them clearly.
 | $H_p$ for selector harmful middle | $\mathcal M_p$ | Frozen selector-phase notes | Harmful-middle interval. |
 | $\mathcal H_i$ | $\mathcal C_i$ | Atlas sketches | Use cell notation for atlas objects. |
 | bare $\lambda$ for both $\log_2 3$ and $2^n/3^u$ | $\lambda_3$ and $\Lambda_{n,u}$ | Cycle bounds / IA / RLL | Historical files use both meanings; new canonical prose must distinguish them. |
+| $\epsilon=n-u\lambda_3$ | $\varepsilon_{n,u}$ | Wall-unification and word-floor results before the 2026-07-19 audit | Bare $\epsilon$ is now reserved for explicitly local parameters. |
+| $\varepsilon_j$ for WU nearest-integer error | $\xi_j$ | WU-R1 before the 2026-07-19 audit | Keeps the $\varepsilon$ base exclusively for total row excess in live theorem-facing prose. |
+| $d_p=\lfloor pn/u\rfloor$ for a mechanical one-position | $\operatorname{pos}(p)$ | Constrained-$\rho$ R37--R38 before the 2026-07-19 audit | Keeps $d_p$ exclusively for the distinguished prime-local Knight depth. |
+| $\varepsilon=\lambda_*-\alpha$ | $\delta_\lambda$ | ABC Layer 2 L2-R32 before the 2026-07-19 audit | Distinguishes the local Farey slope gap from total row excess. |
+| $a_t,b_t$ for selector affine transport | $a_t^{\mathrm{tr}},b_t^{\mathrm{tr}}$ | SP-R30--SP-R31 before the 2026-07-19 audit | Avoids collision with SP-R25--SP-R26 lower residues and RBN's $a_p,b_p$ depths. |
+| $\varepsilon(n,u)=n/u-\lambda_3$ | $\bar\varepsilon_{n,u}$ | Cycle-bound results before the 2026-07-19 audit | Separates normalized slope excess from total row excess. |
+| $M(Q)$ for polynomial Mahler measure | $\mathcal M(Q)$ | Singleton/resultant and word-floor results before the 2026-07-19 audit | Keeps $M(n,u)$ and $M(L)$ available for minimax and bridge-height quantities. Archived documents and append-only work ledgers retain the historical notation. |
 | $c_t$ for mechanical AB weights | $\omega_t$ | Early constrained-$\rho$ notes | $c_j$ is reserved for precision bits in integer-supply work. |
 | $g=(g_t)_t$ for an odd-step zero-gap word | $\boldsymbol\gamma=(\gamma_t)_t$ | AB minimax / constrained $\rho$ / RLL results before the 2026-07-17 repair | Keeps $g_j$ exclusively available for the closure gap $(R_j-X_j)/H$. Archived documents and earlier work-ledger entries retain the historical form. |
 | $R(g)$ or $R(\boldsymbol\gamma)$ for the minimum rooted numerator | $\rho_{\min}([\boldsymbol\gamma])$ | Constrained-$\rho$ / RLL results before the 2026-07-17 repair | Keeps $R_j$ and $R(W)$ exclusively available for parity-cylinder residues. Archived documents and earlier work-ledger entries retain the historical form. |
@@ -218,6 +242,11 @@ when the surrounding text defines them clearly.
 | $I_p$ | Centered active cell | $[\alpha_p,\beta_p]\cap\mathbb Z$. |
 | $W_p$ | Active-cell width | $\beta_p-\alpha_p+1$. |
 | $\mathcal M_p$ | Selector harmful-middle interval | Frozen selector-phase Cap-3 interval. |
+| $\Pi_p$ | Selector odd modulus | $3^{o_p}$ for the declared selector phase $p$. |
+| $r_Q$ | Selector residue class | $2^{-\ell_p}c_p\pmod{\Pi_p}$ in SP-R13; the subscript is a label inherited from the selector entrance, not a new polynomial $Q$. |
+| $\tau_p$ | Backward selector offset | Least nonnegative residue $[\beta_p-r_Q]_{\Pi_p}$; SP-R13 reduces emptiness to $\tau_p\ge W_p$. |
+| $\eta_m$, $\eta_m^{\pm}$ | Unsigned and signed terminal residues | In SP-R24, $\eta_m=[rD^{-1}]_{2^m}$ and $\eta_m^{\pm}\in(-2^{m-1},2^{m-1}]$ is its signed representative. |
+| $a_t^{\mathrm{tr}}$, $b_t^{\mathrm{tr}}$ | Selector transport coefficients | $2^{\ell_t}/\Pi_t$ and $c_t/\Pi_t$ in SP-R30--SP-R31. The superscript separates them from terminal lower residues and prime-local resultant depths. |
 
 ## AB Minimax and Green Coordinates
 

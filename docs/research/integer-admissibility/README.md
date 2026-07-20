@@ -44,9 +44,11 @@
 
 Stable pointer to the active sequential direction epoch.  The current program
 targets full cycle exclusion through a repayment/closure dichotomy: sparse
-primitive circuits are handled by RBN-R8--RBN-R10, while the open structural
-arm must turn every remaining bridge into endpoint density or macroscopic
-height and then force an RBN-R2/Green/rooted-loss contradiction.  Frozen
+circuits with coefficientwise $3$-adic-unit impulses are handled by
+RBN-R8--RBN-R10, while the open structural arm must first separate circuits
+with coefficients divisible by $3$, then turn every remaining bridge into
+endpoint density or macroscopic height and force an
+RBN-R2/Green/rooted-loss contradiction.  Frozen
 direction epochs remain under [`directions/`](./directions/).
 
 **[`ia-current-debt-matrix.md`](./ia-current-debt-matrix.md)**

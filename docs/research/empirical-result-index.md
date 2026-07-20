@@ -139,14 +139,14 @@ legacy **closure-load ratio**
 ```math
 \chi_{\mathrm{load}}
 =
-\frac{\Xi_{\mathrm{obs}}}{\epsilon},
+\frac{\Xi_{\mathrm{obs}}}{\varepsilon},
 \qquad
 \Xi_{\mathrm{obs}}
 =
 \sum_{i:w_i=1}
 \log_2\!\left(1+\frac1{3N_i}\right),
 \qquad
-\epsilon=n-u\log_2 3.
+\varepsilon=n-u\log_2 3.
 ```
 
 The historical files call this quantity `Xi/R`; $\chi_{\mathrm{load}}=1$ is
@@ -701,11 +701,11 @@ where
 ```math
 \log_2m(1^u0^z)
 =
--\epsilon
+-\varepsilon
 +\log_2\!\left(1-(2/3)^u\right)
--\log_2\!\left(1-2^{-\epsilon}\right),
+-\log_2\!\left(1-2^{-\varepsilon}\right),
 \qquad
-\epsilon=n-u\log_2 3.
+\varepsilon=n-u\log_2 3.
 ```
 
 The formula was evaluated on all 101 rows marked `D_positive` in the tracked
@@ -742,7 +742,7 @@ The five catalog rows with $B_{\mathrm{clump}}=0$ have
   `tools/generate_convergents_table.py`
 - boundary: the floor formula is exact, but the classifications use the
   catalog's stored floating-point approximation to
-  $\epsilon=n-u\log_2 3$; this is a finite catalog evaluation, not a new
+  $\varepsilon=n-u\log_2 3$; this is a finite catalog evaluation, not a new
   Diophantine certificate or an all-row basin theorem.
 
 ## ER8 — Coprime singleton Knight census through $n=1000$
@@ -824,7 +824,7 @@ already at
 ```math
 Q(X)=X^6-X^5+X^4-X^2+1,
 \qquad
-M(Q)=1.65377127020514\ldots.
+\mathcal M(Q)=1.65377127020514\ldots.
 ```
 
 The degree-16 witness
@@ -832,10 +832,10 @@ The degree-16 witness
 ```math
 Q(X)=X^{16}-X^{10}+X^6-X^5+1,
 \qquad
-M(Q)=1.90179579265795\ldots
+\mathcal M(Q)=1.90179579265795\ldots
 ```
 
-satisfies $M(Q(X^s))=M(Q)$, and $Q(X^s)$ remains in the two-interval family
+satisfies $\mathcal M(Q(X^s))=\mathcal M(Q)$, and $Q(X^s)$ remains in the two-interval family
 for every $s\ge1$.
 
 For the `1,000` distinct endpoint triples sampled uniformly without
@@ -845,7 +845,7 @@ replacement at each degree, define the **Mahler exceedance fraction**
 \widehat p_B(\tau)
 =
 \frac1{1000}
-\#\{Q:M(Q)\ge\tau\}.
+\#\{Q:\mathcal M(Q)\ge\tau\}.
 ```
 
 With seed `20260717`,

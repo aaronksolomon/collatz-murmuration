@@ -1251,7 +1251,7 @@ L_0=L_u=0.
   cancellation forces
 
   ```math
-  \Phi_e(A,B)mid\operatorname{Res}_Y(f(Y),\Phi_e(Y))
+  \Phi_e(A,B)\mid\operatorname{Res}_Y(f(Y),\Phi_e(Y))
   \qquad(e\mid d,\ e>1).
   ```
 
@@ -1272,7 +1272,7 @@ L_0=L_u=0.
   |R_J(u)|
   \le2^{B_*}(2k+1)^{u/2},
   \qquad
-  |R_J(u)|\le3^{B_*}M(Q_J)^u.
+  |R_J(u)|\le3^{B_*}\mathcal M(Q_J)^u.
   ```
 
   The first estimate strengthens the one-interval exponent to less than
@@ -1348,7 +1348,7 @@ Source:
   then the fixed profile is integral.
 
 - **Exact phase-source and gap-source identities (WU-R3).** — *Proved.* With
-  $e_j=E_j/2^n$ and
+  $\mathfrak e_j=E_j/2^n$ and
 
   ```math
   \widehat\kappa_t
@@ -1358,7 +1358,7 @@ Source:
   one has
 
   ```math
-  e_0
+  \mathfrak e_0
   =\sum_j\kappa_j2^j3^{u-s_{j+1}}
   =\sum_t\widehat\kappa_t\omega_t2^{-L_t}.
   ```
@@ -1649,8 +1649,8 @@ Source:
   \kappa_j=0.
   ```
 
-  Hence $g_j=e_j=\widehat\kappa_t=0$ wherever defined. The result does not
-  force the canonical bridge $L$ to vanish.
+  Hence $g_j=\mathfrak e_j=\widehat\kappa_t=0$ wherever defined. The result
+  does not force the canonical bridge $L$ to vanish.
 
 - **Reciprocal quarter-cylinder contact (WU-R20).** — *Proved from F8 for
   every hypothetical positive integer cycle with $n\ge505$.* At the canonical
@@ -1866,9 +1866,9 @@ Canonical source:
   bound.
 
 - **Row-uniform sparse-circuit inequality (RBN-R9).** — *Proved in the
-  coprime IA strip using imported explicit two-logarithm estimates of Laurent
-  and Gouillon.*  Every
-  admissible primitive circuit satisfies
+  coprime IA strip for circuits whose every nonzero coefficient is a
+  $3$-adic unit, using imported explicit two-logarithm estimates of Laurent
+  and Gouillon.*  Every such admissible circuit satisfies
 
   ```math
   \ell_3(Q)\log3
@@ -1876,27 +1876,32 @@ Canonical source:
   ```
 
   with the explicit Laurent constants stated in the source.  Gouillon's
-  asymptotic refinement forces $s_Q=\Omega(u/\log u)$ for admissible
-  height-one caps.
+  asymptotic refinement forces $s_Q=\Omega(u/\log u)$ for admissible R51
+  height-one caps, whose nonzero coefficients are all $1$ or $-1$.
 
-- **Uniform two-Knight-cap exclusion (RBN-R10).** — *Proved using RBN-R9;
-  its cycle-domain specialization imports Hercher.*  For every legal
-  two-Knight cap,
+- **Uniform two-Knight-cap exclusion (RBN-R10).** — *Row threshold proved
+  using RBN-R9; its cycle-domain specialization additionally imports
+  Hercher's Corollary 29 and Barina's verified basin.*  For every legal
+  two-Knight cap on a positive-$D$ row,
 
   ```math
   u\ge15{,}430
   \Longrightarrow Q_J(\gamma)\not\equiv0\pmod D.
   ```
 
-  Hence none is integer admissible on a row capable of supporting a
-  hypothetical nontrivial cycle.  More generally, an admissible height-one
-  cap on that domain needs at least $5{,}091{,}963$ Knight intervals.  This
+  Hercher's Corollary 29 requires verification through
+  $3\cdot2^{69}$ to force $u>1.375\times10^{11}$; Barina's verification below
+  $2^{71}$ supplies that hypothesis.  Conditional on this combined import,
+  no two-Knight cap is integer admissible on a hypothetical-cycle row, and an
+  admissible R51 height-one cap on that domain needs at least
+  $5{,}091{,}963$ Knight intervals.  This
   is direct Knight nonvanishing, not either stronger standalone resultant
   nondivisibility statement.
 
 - **Plateau-endpoint compression and cost alternative (RBN-R11).** — *Exact
-  compression proved; cost conclusion proved under primitive endpoint
-  coefficients.*  A $K$-plateau nonnegative Knight height profile compresses
+  compression proved; cost conclusion proved when every nonzero endpoint
+  coefficient is a $3$-adic unit.*  A $K$-plateau nonnegative Knight height
+  profile compresses
   to an explicit endpoint polynomial with support at most $K$ and height at
   most $2^{M+1}$.  When every nonzero endpoint coefficient is a $3$-adic
   unit, fixed $K$ forces
@@ -1914,7 +1919,7 @@ Canonical source:
 Canonical source:
 [`central-bridge-results.md`](integer-admissibility/central-bridge/central-bridge-results.md).
 
-- **Singleton counterfamily to the universal loss bounds (CBF-R1).** —
+- **Singleton counterfamily to the universal loss bounds (CBR-R1).** —
   *Proved.*  For every $u\ge4$, the coprime positive-$D$ row
   $(n,u,z)=(2u-1,u,u-1)$ has the legal singleton bridge $L_u=e_2$ with
 
@@ -1935,7 +1940,7 @@ Canonical source:
   preclude a theorem restricted to the admissible/high-complexity residual
   branch.
 
-- **Exact maximum-root census through $n=22$ (CBF-C1).** —
+- **Exact maximum-root census through $n=22$ (CBR-C1).** —
   *Computer-assisted proved on the declared finite domain.*  Across every
   maximum-walk root of every gap necklace in the coprime positive-$D$ IA
   strip through $n=22$, after removing zero bridges, the census contains
@@ -1944,7 +1949,7 @@ Canonical source:
   integer-admissible record.  The latter makes the A1 admissibility implication
   and B3 packing counts vacuous rather than positive evidence.
 
-- **Canonical boundary isomorphism and legality decoder (CBF-R2).** —
+- **Canonical boundary isomorphism and legality decoder (CBR-R2).** —
   *Proved for coprime positive-$D$ rows in the IA strip $0<z<u$.*  The dyadic
   Knight profile has a unimodular boundary map $\partial_u$ with an explicit
   cumulative-sum inverse.  Its canonical polynomial $Q_L^\partial$ has
@@ -1953,14 +1958,14 @@ Canonical source:
   $D\mid F(L)$.  The inverse conditions characterize legal bridge
   polynomials relative to the fixed row.
 
-- **Nested legal layers, coarea, and Green pairing (CBF-R3).** — *Proved.*
+- **Nested legal layers, coarea, and Green pairing (CBR-R3).** — *Proved.*
   Every bridge is a strictly nested stack of legal binary superlevel bridges,
   every nonzero bridge satisfies $M(L)\le K(L)-2$, and the boundary polynomial
   is their exact dyadic endpoint sum.  Exact weighted and unweighted coarea,
   rooted-loss summation-by-parts, near-flat mechanical-weight, and two-order
   boundary identities follow.
 
-- **Positive representative and full-support repayment (CBF-R4).** —
+- **Positive representative and full-support repayment (CBR-R4).** —
   *Proved; orbit conclusions are cycle-conditional.*  The dense positive
   polynomial $\mathcal V_L$ has the same distinguished and residue-field
   obstruction as $Q_L^\partial$.  Under admissibility its RBN-R7 quotient is
@@ -1968,7 +1973,7 @@ Canonical source:
   least-period cycle, $B_{Q_L^\partial}$ is nonzero at all $u$ exponents, and
   the forced resultant quotient transfers to either positive response.
 
-- **All-gap packing and plateau-rank obstruction (CBF-R5).** — *Proved for
+- **All-gap packing and plateau-rank obstruction (CBR-R5).** — *Proved for
   least-period admissible bridges.*  All source-free Knight arcs contribute
   simultaneous $3$-power lower bounds to every $\ell^p$ repayment norm.  In
   particular,
@@ -1981,18 +1986,33 @@ Canonical source:
   and $\log(1/\delta)=o(\sqrt u)$ forces
   $K(L)\ge(\sqrt{\log_2 3}-o(1))\sqrt u$.
 
-- **Constant-coefficient repayment energy (CBF-R6).** — *Proved under
+- **Constant-coefficient repayment energy (CBR-R6).** — *Proved under
   admissibility.*  Scaling Knight coefficients by $2^{r/u}$ converts the
   repayment recurrence to one constant-coefficient cyclic operator.  Its
   exact Fourier spectrum, Dirichlet energy, and positive boundary-work
   identity force at least one of the $K(L)$ source boundaries to carry the
   average total repayment work.
 
-- **Low-height positive repayment and octave ordering (CBF-R7).** — *Proved
+- **Low-height positive repayment and octave ordering (CBR-R7).** — *Proved
   for least-period admissible bridges.*  Repayment sign changes require a
   source coefficient of magnitude at least five.  Hence $M(L)\le2$ forces
   coefficientwise positive repayment, equivalently the scaled odd orbit is
   strictly Knight-ordered inside one factor-two interval.
+
+- **Unit-free row-uniform boundary complexity (CBR-R8).** — *Proved for
+  least-period integer-admissible legal bridges in the coprime positive-$D$
+  CBR domain, using Gouillon's imported row estimate.*  Full-support all-gap
+  packing gives explicit unit-free inequalities and, asymptotically,
+
+  ```math
+  \begin{aligned}
+  K(L)\bigl(\log H_Q+\log u\bigr)&=\Omega(u),\\
+  K(L)\bigl(M(L)+\log u\bigr)&=\Omega(u).
+  \end{aligned}
+  ```
+
+  In particular, $M(L)=1$ forces $K(L)=\Omega(u/\log u)$.  No
+  coefficientwise $3$-adic-unit hypothesis is required.
 
 ### 3.2 Triangular address and shadow
 
@@ -2630,10 +2650,10 @@ citation targets; historical labels remain aliases there.
 |---|---|---|---|
 | SP-R1--SP-R5 | Triangular address, zero-tail itinerary, suffix singleton, affine suffix, global shadow and lift | Proved | [`selector-phase-results.md`](integer-admissibility/selector-phase/selector-phase-results.md) |
 | SP-R6--SP-R9 | Stability-cell fence, pullback fence, witness damage, explicit linear-cap low-entry supply | Proved in their stated scopes | [`selector-phase-results.md`](integer-admissibility/selector-phase/selector-phase-results.md) |
-| SP-R10--SP-R12 | Exact branch partition, same-branch cancellation, local shifted-margin/no-shield lemma | Proved as routing/local results; no global exclusion | [`selector-phase-results.md`](integer-admissibility/selector-phase/selector-phase-results.md) |
-| SP-R13--SP-R23 | Selector alignment and floor-phase normal forms, Beatty/Christoffel/Hensel/ray/logarithm reductions, LD/$M$ sufficient exclusion | Proved in their displayed domains | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
-| SP-R24--SP-R27 | Signed-window, terminal decomposition, exact carry transition, boundary-pair localization and suffix forcing | Proved under the recorded terminal hypotheses | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
-| SP-R28--SP-R29 | Symbolic descent and terminal-boundary exclusion | Computer-assisted proved only for the certified observed-factor language and audited $4\le n\le10000$ envelope | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
+| SP-R10--SP-R12 | Exact branch partition, same-branch cancellation, local shifted-margin/no-shield lemma with explicit internal transition tables | Proved as routing/local results; SP-R12 excludes singleton suffixes and gives no global D3/L5B lift | [`selector-phase-results.md`](integer-admissibility/selector-phase/selector-phase-results.md) |
+| SP-R13--SP-R23 | Selector alignment and floor-phase normal forms, Beatty/Christoffel/Hensel/ray/logarithm reductions, LD/$M$ sufficient exclusion | Proved in their displayed domains; SP-R20 is an intrinsic shifted-deficit congruence lemma, and SP-R22 requires $m\ge3$ and subgroup membership | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
+| SP-R24--SP-R27 | Signed-window, terminal decomposition, exact carry transition, boundary-pair localization and suffix forcing | Proved under the recorded terminal hypotheses; signed-window use requires $L-1<2^{m-1}$ | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
+| SP-R28--SP-R29 | Symbolic descent and terminal-boundary exclusion | Computer-assisted proved only for the certified observed-factor language on the 19 audited positive-$D$ canonical convergent rows with $4\le n\le10000$ | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
 | SP-R30--SP-R31 | Transport collapse, primary-floor D1, harmless ties | Proved for the exact $h_p=0$ primary phase; finite floor gate external | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
 | SP-R32--SP-R34 | Cap contact-height identity, singleton-range branch, P-side interval equivalence | Proved in their stated one-window/transport scopes | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
 | SP-R35--SP-R37 | Two-contact cancellation, negative-reset exit, positive-reset shield | Identity/local or conditional as stated; routing the latter two to global exclusion remains open | [`selector-phase-arithmetic-results.md`](integer-admissibility/selector-phase/selector-phase-arithmetic-results.md) |
