@@ -1164,3 +1164,80 @@ Directions 02 on 2026-07-19.  This is a strategy adoption only.  No proposed
 lemma or conjecture in this entry has been promoted to the results file, and
 no computation has been launched.  Broader research documents remain outside
 this contained reconciliation.
+
+## Entry 8: RBN-R9 Hypothesis And Dependency Audit
+
+**Status: audit correction recorded 2026-07-19; RBN-R9, RBN-R10, and the
+conditional part of RBN-R11 remain proved in their corrected scopes.**
+
+The repayment-span input RBN-R8 requires
+
+```math
+3\nmid q_r
+\qquad\text{for every nonzero coefficient }q_r.
+```
+
+Therefore RBN-R9 inherits this coefficientwise $3$-adic-unit hypothesis.
+The earlier shorthand “primitive circuit” was ambiguous and, if interpreted
+as content-primitivity, too weak: removing a common power of $3$ guarantees
+only that at least one coefficient is a unit, not that every nonzero
+coefficient is a unit.
+
+The analytic conversion itself survives.  Laurent's Corollary 2 gives the
+recorded $C_2(m)$ constants with
+$b'=u+n/\log3\le(1+2/\log3)u$ in the strip $z\le u$.  Gouillon's Corollary
+2.3 gives the recorded linear-in-$\log u$ exponent and hence the
+$\Omega(u/\log u)$ support consequence once the RBN-R8 hypothesis holds.
+Direct numerical reevaluation gives a positive RBN-R10 threshold margin
+$0.19189\ldots$ at $u=15430$ and reproduces the support lower bound
+$10{,}183{,}925.739\ldots$ at $u=1.375\times10^{11}$, hence the stated odd
+support and Knight-interval counts.  The displayed threshold is sufficient,
+not asserted to be optimal.
+
+The dependency audit has the following outcome:
+
+1. RBN-R10 survives unchanged.  Its two-Knight polynomial has five distinct
+   coefficients in $\{-1,1\}$, and a general R51 height-one $k$-interval cap
+   has $2k+1$ distinct coefficients in $\{-1,1\}$.
+2. RBN-R11 already states the needed coefficientwise unit hypothesis for its
+   cost conclusion; its unconditional endpoint compression is independent of
+   RBN-R9.
+3. The generic sparse-circuit summaries and active IA dichotomy must use the
+   exact coefficientwise hypothesis.  Global $3$-content removal alone does
+   not enter the RBN-R9 domain.  This is precisely the still-open coefficient
+   normalization debt in Sequence A2 and IA-02/D2.
+
+## Entry 9: RBN-R10 Cycle-Domain Provenance Audit
+
+**Status: audit correction recorded 2026-07-19; the row theorem is
+unconditional under its displayed RBN hypotheses, while both universal
+hypothetical-cycle consequences are Hercher--Barina conditional.**
+
+The local copy of Hercher's 2023 paper was checked directly.  Corollary 29
+states that
+
+```math
+X_0\ge1536\cdot2^{60}=3\cdot2^{69}
+```
+
+implies that every nontrivial cycle has more than
+$1.375\times10^{11}$ odd members.  Remark 30 explicitly interprets $X_0$ as
+the range through which convergence to the trivial cycle has been verified.
+Thus the large-$u$ domain used by RBN-R10 is not a Hercher-only import.
+Barina's verification below $2^{71}$ is stronger than the required
+$3\cdot2^{69}$ range and discharges Hercher's hypothesis.
+
+The audit separates the claims as follows:
+
+1. The positive-$D$ row implication
+   $u\ge15{,}430\Rightarrow Q_J(\gamma)\not\equiv0\pmod D$ uses RBN-R9 and
+   R51 but no verified-basin input.
+2. Applying that implication to every hypothetical nontrivial positive cycle
+   uses Hercher Corollary 29 together with the imported Barina verification.
+3. The `5,091,963` Knight-interval lower bound is evaluated at the same
+   Hercher--Barina lower endpoint $u_0=1.375\times10^{11}$ and is conditional
+   on the same combined import.
+
+The results file and theory result index now state this boundary explicitly.
+Earlier append-only entries that called the domain bound simply “Hercher's”
+are retained as provenance and are superseded by this audit entry.

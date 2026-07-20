@@ -7,8 +7,9 @@ This file records twelve audited consequences of the cycle-height,
 reciprocal-cylinder, repayment, and prime-local resultant frameworks.  Every
 theorem is conditional only on the hypothetical-cycle or row hypotheses
 stated below.  RBN-R10 excludes the complete legal two-Knight-cap family on
-the hypothetical-cycle domain; no result here reduces every legal bridge to
-that family or excludes all nontrivial positive cycles.
+the Hercher--Barina hypothetical-cycle domain stated there; no result here
+reduces every legal bridge to that family or excludes all nontrivial positive
+cycles.
 
 Imported cylinder and cycle-height inputs are proved in
 [`wall-unification-results.md`](../wall-unification/wall-unification-results.md)
@@ -809,7 +810,9 @@ resultant product formula prove (RBN-R7.7). $\square$
 
 ## 9. RBN-R8 — Sparse Repayment-Span Obstruction
 
-**Status: Proved for coprime positive-$D$ rows.**
+**Status: Proved for coprime positive-$D$ rows when every nonzero coefficient
+of $Q$ is a $3$-adic unit; the dual statement assumes every nonzero
+coefficient is odd.**
 
 Write
 
@@ -911,7 +914,8 @@ argument with $2$ and $3$ interchanged. $\square$
 
 ## 10. RBN-R9 — Row-Uniform Sparse-Circuit Inequality
 
-**Status: Proved in the coprime IA strip $z\le u$, using Laurent's imported
+**Status: Proved in the coprime IA strip $z\le u$ for admissible circuits
+whose every nonzero coefficient is a $3$-adic unit, using Laurent's imported
 explicit two-logarithm theorem.**
 
 Put
@@ -931,7 +935,7 @@ constant; in particular $C_2(10)=25.2$ and $C_2(26)=18.4$.  Define
 \tag{RBN-R9.1}
 ```
 
-Every admissible $Q$ satisfying the hypotheses of RBN-R8 obeys
+Every admissible $Q$ with $3\nmid q_r$ for every nonzero coefficient obeys
 
 ```math
 \boxed{
@@ -950,7 +954,7 @@ C_G=7200(3.409+1.705)\log3<40{,}452.
 \tag{RBN-R9.3}
 ```
 
-Consequently, any admissible height-one cap satisfies asymptotically
+Consequently, any admissible R51 height-one cap satisfies asymptotically
 
 ```math
 s_Q=\Omega\left(\frac{u}{\log u}\right).
@@ -966,14 +970,23 @@ $\log A_2=1$, $\log A_1=\log3$, and
 $b'=u+n/\log3\le cu$ because $n\le2u$.  It gives
 $\log\Lambda_{\mathrm{row}}\ge-\mathcal L_m(u)$.
 
+The coefficientwise $3$-adic-unit hypothesis is essential here: it is exactly
+the hypothesis used by RBN-R8 to obtain the repayment-span lower bound.  It is
+strictly stronger than content-primitivity, which only says that not all
+coefficients are divisible by $3$.
+
 Since $\delta=1-e^{-\Lambda_{\mathrm{row}}}$, put
 $C=(2s_QH_Q/3)3^{-\ell_3(Q)}$.  RBN-R8 gives $\delta<C$.  If $C\ge1/2$,
 (RBN-R9.2) is immediate.  If $C<1/2$, then
 $\Lambda_{\mathrm{row}}=-\log(1-\delta)<2\delta<2C$; comparison with the
-Laurent lower bound again gives (RBN-R9.2). $\square$
+Laurent lower bound again gives (RBN-R9.2).
 
 Applying the same comparison with Gouillon's imported estimate gives
-(RBN-R9.3)--(RBN-R9.4).  The imported sources are Laurent,
+(RBN-R9.3).  Every nonzero coefficient of an R51 height-one cap is $1$ or
+$-1$, so the RBN-R8 hypothesis holds and the cyclic support bound gives
+(RBN-R9.4). $\square$
+
+The imported sources are Laurent,
 [*Linear forms in two logarithms and interpolation determinants II*](../../references/laurent-linear-forms-two-logarithms-interpolation-determinants-ii.pdf),
 Corollary 2 and Table 1, and Gouillon,
 [*Explicit lower bounds for linear forms in two logarithms*](../../references/gouillon-explicit-lower-bounds-linear-forms-two-logarithms.pdf),
@@ -981,8 +994,10 @@ Corollary 2.3.
 
 ## 11. RBN-R10 — Uniform Two-Knight-Cap Exclusion
 
-**Status: Threshold proved using RBN-R9; the hypothetical-cycle specialization
-also imports Hercher's domain bound.**
+**Status: Row threshold proved using RBN-R9.  The hypothetical-cycle
+specialization additionally imports Hercher's Corollary 29 and the verified
+basin needed to satisfy its hypothesis; Barina's verification below $2^{71}$
+is sufficient.**
 
 For a legal two-Knight-interval cap
 
@@ -1008,9 +1023,11 @@ Q_J(\gamma)\not\equiv0\pmod D.}
 \tag{RBN-R10.2}
 ```
 
-Therefore no legal two-Knight cap is integer admissible on any row capable
-of supporting a hypothetical nontrivial positive cycle.  More generally, a
-height-one cap on that imported domain must have at least
+Conditional on Hercher's Corollary 29 and an imported verification through
+$3\cdot2^{69}$, no legal two-Knight cap is integer admissible on any row
+capable of supporting a hypothetical nontrivial positive cycle.  Barina's
+verification below $2^{71}$ supplies the required range.  More generally, a
+R51 height-one cap on that same imported domain must have at least
 
 ```math
 \boxed{5{,}091{,}963\text{ Knight intervals}.}
@@ -1032,12 +1049,15 @@ once
 At $u=15{,}430$ the two sides are respectively greater than
 $3389.2189$ and less than $3389.0271$; their difference is increasing from
 that point onward.  This proves (RBN-R10.2), and R51 converts nonvanishing
-into cap exclusion.  Hercher's imported bound
-$u>1.375\times10^{11}$ places every hypothetical nontrivial cycle beyond
-the threshold.
+into cap exclusion.  Hercher's Corollary 29 says that verification through
+$1536\cdot2^{60}=3\cdot2^{69}$ forces
+$u>1.375\times10^{11}$ for every hypothetical nontrivial cycle.  Barina's
+imported verification below $2^{71}$ covers that hypothesis and therefore
+places the hypothetical-cycle domain beyond the threshold.
 
-For a height-one $k$-interval cap, $s_Q=2k+1$ and $H_Q=1$.  Rearranging
-RBN-R9 gives
+For a height-one $k$-interval cap, the distinct endpoint exponents give
+$s_Q=2k+1$, $H_Q=1$, and nonzero coefficients in $\{-1,1\}$.  Thus RBN-R9
+applies, and rearrangement gives
 
 ```math
 s_Q>
@@ -1049,10 +1069,16 @@ At $u_0=1.375\times10^{11}$, using $m=26$ gives a lower bound
 $10{,}183{,}925.7\ldots$ for $s_Q$; the bound increases for $u\ge u_0$.
 Since $s_Q$ is odd, $s_Q\ge10{,}183{,}927$, proving (RBN-R10.3). $\square$
 
+The imported cycle-domain source is Hercher,
+[*There are no Collatz $m$-cycles with $m\le91$*](../../references/hercher-no-collatz-m-cycles-m-leq-91.pdf),
+Corollary 29.  The unconditional content of RBN-R10 is the positive-$D$ row
+threshold (RBN-R10.2); its universal hypothetical-cycle specialization and
+(RBN-R10.3) use the Hercher--Barina import just stated.
+
 ## 12. RBN-R11 — Plateau-Endpoint Compression And Cost Alternative
 
 **Status: Exact compression proved; the cost conclusion is proved under the
-displayed primitive-coefficient hypothesis.**
+displayed coefficientwise $3$-adic-unit hypothesis.**
 
 Let $[a_j,b_j]$, $1\le j\le K$, be the maximal linear constant-height
 intervals of a nonnegative Knight-ordered bridge height profile $H_r$, and
@@ -1092,7 +1118,7 @@ v_3(2^A-2^B)=
 \tag{RBN-R11.2a}
 ```
 
-Thus odd height jumps give primitive $3$-adic impulses; the twisted wrap
+Thus odd height jumps give $3$-adic-unit impulses; the twisted wrap
 coefficient is governed by the same formula with its one-step exponent
 offset.
 
@@ -1117,7 +1143,7 @@ Multiply R50's endpoint relation by $2^M\gamma^u$ and use
 $\gamma^u=2$ modulo $D$.  Adjacent interval endpoints telescope to
 (RBN-R11.1), and the coefficient bounds are immediate.  The valuation formula
 is the standard lifting-the-exponent identity for $2^{|A-B|}-1$.  Under the
-primitive hypothesis, apply RBN-R9 with $s_Q\le K$ and
+coefficientwise unit hypothesis, apply RBN-R9 with $s_Q\le K$ and
 $H_Q\le2^{M+1}$ to obtain (RBN-R11.3); rearrangement gives
 (RBN-R11.4). $\square$
 
@@ -1310,8 +1336,12 @@ each of the $d$ blocks. $\square$
   resultants nor controls wild higher prime-power intersection lengths.
 - RBN-R6 does not decide whether a legal cap meets the forced linear factor,
   nor whether it meets any off-diagonal factor.
-- RBN-R7--RBN-R10 exclude sparse primitive circuits and, in particular, every
-  legal two-Knight cap on the hypothetical-cycle domain.  They do not prove
+- RBN-R7--RBN-R10 exclude sparse circuits whose every nonzero coefficient is
+  a $3$-adic unit and, in particular, every legal two-Knight cap on the
+  Hercher--Barina hypothetical-cycle domain.  Content-primitivity alone is
+  insufficient.  The row threshold itself does not use that external
+  cycle-domain import.
+  They do not prove
   either standalone norm statement $D\nmid R_2(Q_J)$ or
   $D\nmid R_3(Q_J)$.
 - RBN-R11 turns low plateau rank into either arithmetic exclusion or
