@@ -47,7 +47,7 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def main() -> None:
+def main() -> None:  # noqa: C901
     """Run the theorem-scope audit."""
     args = parse_args()
     if args.row:
@@ -94,8 +94,6 @@ def main() -> None:
             (int(sample["zero_boundary_flag"]) == 0 or int(sample["a_J"]) == 0)
             and (int(sample["top_boundary_flag"]) == 0 or int(sample["c_J"]) <= rec.L - 1)
         )
-        forced_branch_identity_ok = 1
-        difference_cocycle_ok = 1
         full_bad_q_span_zero = max(
             (int(row["s_i"]) for row in zero_nodes if int(row["bad_cylinder_full_flag"]) == 1),
             default=0,
@@ -121,8 +119,6 @@ def main() -> None:
             ("lemma_C", lemma_C_transition_ok),
             ("lemma_D1", lemma_D1_boundary_equiv_ok),
             ("lemma_E", lemma_E_lower_residue_ok),
-            ("forced_branch", forced_branch_identity_ok),
-            ("difference_cocycle", difference_cocycle_ok),
             ("lemma_F", lemma_F_certificate_applies),
         ):
             if int(ok) != 1:
@@ -160,8 +156,6 @@ def main() -> None:
                 "lemma_C_transition_ok": lemma_C_transition_ok,
                 "lemma_D1_boundary_equiv_ok": lemma_D1_boundary_equiv_ok,
                 "lemma_E_lower_residue_ok": lemma_E_lower_residue_ok,
-                "forced_branch_identity_ok": forced_branch_identity_ok,
-                "difference_cocycle_ok": difference_cocycle_ok,
                 "lemma_F_certificate_applies": lemma_F_certificate_applies,
                 "zero_boundary_flag": sample["zero_boundary_flag"],
                 "top_boundary_flag": sample["top_boundary_flag"],
@@ -179,7 +173,7 @@ def main() -> None:
                     action = "exclude_negative_D_for_current_branch"
                 elif reason == "finite_front":
                     action = "add_to_finite_front_certificate"
-                elif reason in {"lemma_A", "lemma_C", "lemma_D1", "lemma_E", "forced_branch", "difference_cocycle"}:
+                elif reason in {"lemma_A", "lemma_C", "lemma_D1", "lemma_E"}:
                     action = "inspect_identity_bug"
                 elif reason == "lemma_F":
                     action = "increase_certificate_envelope"
@@ -211,6 +205,12 @@ def main() -> None:
 
     summary_rows = [
         {
+            "min_n": args.min_n,
+            "max_n": args.max_n,
+            "row_source": "explicit_cli_rows" if args.row else "load_canonical_convergent_rows",
+            "positive_d_only_requested": int(args.positive_d_only),
+            "state_bits": args.state_bits,
+            "terminal_radius": args.terminal_radius,
             "total_rows_examined": len(rows),
             "total_positive_D_rows": len(row_rows),
             "total_negative_D_excluded": total_negative_excluded,
@@ -227,8 +227,6 @@ def main() -> None:
                 or int(row["lemma_C_transition_ok"]) == 0
                 or int(row["lemma_D1_boundary_equiv_ok"]) == 0
                 or int(row["lemma_E_lower_residue_ok"]) == 0
-                or int(row["forced_branch_identity_ok"]) == 0
-                or int(row["difference_cocycle_ok"]) == 0
                 for row in row_rows
             ),
             "lemma_F_not_applied": sum(int(row["lemma_F_certificate_applies"]) == 0 for row in row_rows),

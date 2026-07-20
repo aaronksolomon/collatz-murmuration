@@ -62,10 +62,11 @@ def parse_args() -> argparse.Namespace:
         default="beatty-observed-factors",
     )
     parser.add_argument("--terminal-radius", default="auto-active-plus-12")
+    parser.add_argument("--output-dir", type=Path, default=Path("working_data"))
     return parser.parse_args()
 
 
-def main() -> None:
+def main() -> None:  # noqa: C901
     """Run the proof extraction."""
     args = parse_args()
     terminal_radius: int | str
@@ -87,7 +88,6 @@ def main() -> None:
         terminal_language=args.terminal_language,
     )
 
-    node_by_id = {str(row["node_id"]): row for row in data["nodes"]}
     bad_graph: dict[str, set[str]] = {}
     for row in data["nodes"]:
         if int(row["bad_full_possible"]) == 1:
@@ -175,20 +175,41 @@ def main() -> None:
 
     max_rank = max(rank_map.values(), default=0)
     max_bad_path_q_span = data["summary"][0]["max_bad_path_q_span"]
+    certificate_edge_rows = [row for row in proof_edge_rows if int(row["certificate_valid"]) == 1]
+    rejected_edge_rows = [row for row in proof_edge_rows if int(row["certificate_valid"]) != 1]
+    all_certificate_edges_valid = int(
+        all(
+            int(row["beta_transition_ok"]) == 1
+            and int(row["Delta_transition_ok"]) == 1
+            and int(row["terminal_language_ok"]) == 1
+            and int(row["active_transition_ok"]) == 1
+            for row in certificate_edge_rows
+        )
+    )
     certificate_pass = int(
         bad_cycle_count == 0
         and all_bad_edges_rank_decrease == 1
+        and all_certificate_edges_valid == 1
         and max_rank <= args.certificate_bound
         and int(max_bad_path_q_span) <= args.certificate_bound
     )
 
     summary_rows = [
         {
+            "min_n": args.min_n,
+            "max_n": args.max_n,
+            "row_source": "load_canonical_convergent_rows",
+            "positive_d_only": 1,
+            "input_row_count": len(rows),
+            "branches": "|".join(sorted(branches)),
+            "terminal_radius": args.terminal_radius,
             "terminal_language_mode": args.terminal_language,
             "state_bits": args.state_bits,
             "certificate_bound": args.certificate_bound,
             "nodes_total": len(proof_node_rows),
             "edges_total": len(proof_edge_rows),
+            "certificate_edges": len(certificate_edge_rows),
+            "rejected_edges": len(rejected_edge_rows),
             "symbolic_only_nodes": sum(int(row["symbolic_only"]) for row in proof_node_rows),
             "symbolic_only_edges": sum(int(row["observed_edge_count"]) == 0 for row in proof_edge_rows),
             "bad_nodes": sum(int(row["bad_full_symbolic_flag"]) for row in proof_node_rows),
@@ -204,21 +225,41 @@ def main() -> None:
     ]
 
     certificate_json = {
+        "schema_version": 2,
+        "generator": "tools/extract_lemma_f_symbolic_proof.py",
+        "scope": {
+            "min_n": args.min_n,
+            "max_n": args.max_n,
+            "row_source": "load_canonical_convergent_rows",
+            "positive_d_only": True,
+            "input_rows": [{"n": n, "u": u} for n, u in rows],
+            "branches": sorted(branches),
+            "terminal_radius": args.terminal_radius,
+        },
         "state_bits": args.state_bits,
         "certificate_bound": args.certificate_bound,
         "terminal_language_mode": args.terminal_language,
-        "state_definition": "branch_type|s_clip|g_to_next|active_flag|beta_mod_12|Delta_mod_12",
+        "state_definition": (
+            f"branch_type|s_clip|g_to_next|active_flag|beta_mod_{args.state_bits}|Delta_mod_{args.state_bits}"
+        ),
         "transition_definition": {
-            "beta": "beta' = 3^{-1} beta mod 2^12",
-            "delta_zero": "Delta = b + 2^g Delta' mod 2^12",
-            "delta_top": "Delta = (b-(2^g-1)) + 2^g Delta' mod 2^12",
+            "beta": f"beta' = 3^{{-1}} beta mod 2^{args.state_bits}",
+            "delta_zero": f"Delta = b + 2^g Delta' mod 2^{args.state_bits}",
+            "delta_top": f"Delta = (b-(2^g-1)) + 2^g Delta' mod 2^{args.state_bits}",
         },
         "bad_state_definition": "bad_full_symbolic iff node is certified full-bad-capable",
         "nodes": [row["node_id"] for row in proof_node_rows],
         "edges": [
             {"from": row["from_node_id"], "to": row["to_node_id"], "bad_edge": row["bad_edge"]}
-            for row in proof_edge_rows
-            if int(row["certificate_valid"]) == 1
+            for row in certificate_edge_rows
+        ],
+        "rejected_edges": [
+            {
+                "from": row["from_node_id"],
+                "to": row["to_node_id"],
+                "reason": row["rejection_reason"],
+            }
+            for row in rejected_edge_rows
         ],
         "bad_nodes": [row["node_id"] for row in proof_node_rows if int(row["bad_full_symbolic_flag"]) == 1],
         "bad_edges": [
@@ -228,17 +269,19 @@ def main() -> None:
         ],
         "rank_function": rank_map,
         "max_rank": max_rank,
+        "max_bad_path_q_span": max_bad_path_q_span,
         "checks": {
-            "all_edges_transition_valid": 1,
+            "all_certificate_edges_valid": all_certificate_edges_valid,
             "all_bad_edges_rank_decrease": all_bad_edges_rank_decrease,
             "bad_scc_count_zero": int(obstructive_bad_scc_count == 0),
             "bad_cycle_count_zero": int(bad_cycle_count == 0),
             "max_rank_le_certificate_bound": int(max_rank <= args.certificate_bound),
+            "max_bad_path_q_span_le_certificate_bound": int(int(max_bad_path_q_span) <= args.certificate_bound),
             "certificate_pass": certificate_pass,
         },
     }
 
-    prefix = "working_data/floor_phase_lemma_f_symbolic_proof"
+    prefix = args.output_dir / "floor_phase_lemma_f_symbolic_proof"
     write_csv(Path(f"{prefix}_nodes_b{args.state_bits}.csv"), proof_node_rows)
     write_csv(Path(f"{prefix}_edges_b{args.state_bits}.csv"), proof_edge_rows)
     write_csv(Path(f"{prefix}_bad_dag_b{args.state_bits}.csv"), bad_scc_rows)

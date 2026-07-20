@@ -55,3 +55,8 @@ def test_theorem_scope_audit_cli_writes_expected_files(tmp_path) -> None:
     assert row_rows
     assert summary_rows
     assert int(summary_rows[0]["theorem_scope_rows"]) > 0
+    assert summary_rows[0]["row_source"] == "explicit_cli_rows"
+    assert summary_rows[0]["state_bits"] == "12"
+    assert summary_rows[0]["terminal_radius"] == "auto-active-plus-12"
+    assert "forced_branch_identity_ok" not in row_fields
+    assert "difference_cocycle_ok" not in row_fields
