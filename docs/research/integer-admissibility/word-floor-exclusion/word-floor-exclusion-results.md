@@ -413,13 +413,13 @@ m(1^u0^z)=\frac{3^u-2^u}{D}.
 ```
 
 This is the imported rooted fixed-row minimum together with its cyclic
-endpoint statement.  Writing $\epsilon=n-u\log_2 3>0$ gives the stable
+endpoint statement.  Writing $\varepsilon=n-u\log_2 3>0$ gives the stable
 evaluation formula
 
 ```math
 \log_2m(1^u0^z)
-=-\epsilon+\log_2\!\left(1-(2/3)^u\right)
--\log_2\!\left(1-2^{-\epsilon}\right).
+=-\varepsilon+\log_2\!\left(1-(2/3)^u\right)
+-\log_2\!\left(1-2^{-\varepsilon}\right).
 ```
 
 The first identity is the imported rooted fixed-row minimum together with its

@@ -227,21 +227,21 @@ Since $r^u = 2^n/3^u$, we get $r^u - 1 = (2^n - 3^u)/3^u = D(n,u)/3^u$, and so
 Since the AB minimax theorem identifies $M(n,u) = \min_k x_k(b_{\mathrm{AB}})
 \le \rho_0 / D(n,u)$, the result follows. $\square$
 
-**Corollary.**  Writing $\varepsilon(n,u) = n/u - \lambda$, so that
-$2^{n/u}/3 = 2^{\varepsilon(n,u)}$,
+**Corollary.**  Writing $\bar\varepsilon(n,u) = n/u - \lambda$, so that
+$2^{n/u}/3 = 2^{\bar\varepsilon(n,u)}$,
 
 ```math
-M(n,u) \le \frac{1}{3\left(2^{\varepsilon(n,u)} - 1\right)}.
+M(n,u) \le \frac{1}{3\left(2^{\bar\varepsilon(n,u)} - 1\right)}.
 ```
 
 The bound $M(n,u(n)) \le 2^{71}$ is therefore implied by the lower bound
-$\varepsilon(n, u(n)) \ge \eta_{71}$, where $\eta_{71} = \log_2(1 + 1/(3 \cdot
+$\bar\varepsilon(n, u(n)) \ge \eta_{71}$, where $\eta_{71} = \log_2(1 + 1/(3 \cdot
 2^{71}))$.  The remaining lemmas establish this Diophantine lower bound over
 the entire range.
 
 *Remark.*  The elegance of Lemma 1 is that it reduces a combinatorial
 extremal problem — comparing all parity necklaces at a given $(n,u)$ — to a
-single real-analytic inequality in the one quantity $\varepsilon = n/u - \lambda$
+single real-analytic inequality in the one quantity $\bar\varepsilon = n/u - \lambda$
 that measures how close the row ratio is to the irrational $\lambda$.  All of
 the complexity of the AB minimax structure is absorbed into the envelope, and
 what remains is a classical problem in Diophantine approximation.
@@ -335,20 +335,20 @@ M(n, u(n)) < 2^{71}.
 **Proof.**  By Lemma 2 and item 4 of Lemma 3, every top-row ratio satisfies
 
 ```math
-\varepsilon(n, u(n)) = \frac{n}{u(n)} - \lambda \ge \frac{P}{Q} - \lambda.
+\bar\varepsilon(n, u(n)) = \frac{n}{u(n)} - \lambda \ge \frac{P}{Q} - \lambda.
 ```
 
 Since $\lambda < \Lambda_+$, we have the rational lower bound
 
 ```math
-\varepsilon(n, u(n)) > \frac{P}{Q} - \Lambda_+.
+\bar\varepsilon(n, u(n)) > \frac{P}{Q} - \Lambda_+.
 ```
 
-The elementary inequality $e^t - 1 \ge t$ gives $2^\varepsilon - 1 =
-e^{\varepsilon \log 2} - 1 \ge \varepsilon \log 2$.  Using $\log 2 > L_2$,
+The elementary inequality $e^t - 1 \ge t$ gives $2^{\bar\varepsilon} - 1 =
+e^{\bar\varepsilon \log 2} - 1 \ge \bar\varepsilon \log 2$.  Using $\log 2 > L_2$,
 
 ```math
-3\bigl(2^{\varepsilon(n,u(n))} - 1\bigr) > 3\,\varepsilon(n,u(n))\,L_2
+3\bigl(2^{\bar\varepsilon(n,u(n))} - 1\bigr) > 3\,\bar\varepsilon(n,u(n))\,L_2
 > 3\!\left(\frac{P}{Q} - \Lambda_+\right) L_2.
 ```
 
@@ -361,10 +361,10 @@ arithmetic gives
 ```
 
 which is verified by the exact certificate in `collatz.cycle_bounds` and
-`tests/test_cycle_bounds.py`.  Therefore $3 \cdot 2^{71}(2^\varepsilon - 1) > 1$, i.e.
+`tests/test_cycle_bounds.py`.  Therefore $3 \cdot 2^{71}(2^{\bar\varepsilon} - 1) > 1$, i.e.
 
 ```math
-M(n, u(n)) \le \frac{1}{3(2^{\varepsilon(n,u(n))}-1)} < 2^{71}.
+M(n, u(n)) \le \frac{1}{3(2^{\bar\varepsilon(n,u(n))}-1)} < 2^{71}.
 ```
 
 $\square$
@@ -460,7 +460,7 @@ by some function of $n$ and $u$; the AB theorem pins down the *exact* row
 maximizer, and the explicit formula for the one-positions of that maximizer is
 what permits the clean geometric series bound.  The Diophantine approximation
 in Lemmas 2–4 is then purely downstream: it converts the analytic inequality
-$\varepsilon > \eta_{71}$ into a finite rational certificate.
+$\bar\varepsilon > \eta_{71}$ into a finite rational certificate.
 
 ---
 

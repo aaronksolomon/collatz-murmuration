@@ -18,9 +18,9 @@ D=2^n-3^u>0,
 \qquad
 H=2^{n-1},
 \qquad
-\epsilon=n-u\log_2 3,
+\varepsilon=n-u\log_2 3,
 \qquad
-\Lambda_{n,u}=\frac{2^n}{3^u}=2^\epsilon.
+\Lambda_{n,u}=\frac{2^n}{3^u}=2^\varepsilon.
 ```
 
 For the rotation rooted at phase $j$, let $\rho_j$ be its translation
@@ -125,18 +125,18 @@ Equivalently,
 ```
 
 **Proof.** If every distance is below $1/5$, write
-$\upsilon_j=k_j+\varepsilon_j$ with $k_j\in\mathbb Z_{\ge0}$ nearest and
-$|\varepsilon_j|<1/5$. Then
+$\upsilon_j=k_j+\xi_j$ with $k_j\in\mathbb Z_{\ge0}$ nearest and
+$|\xi_j|<1/5$. Then
 
 ```math
 3^{w_j}k_j-\kappa_j-2k_{j+1}
 =
-2\varepsilon_{j+1}-3^{w_j}\varepsilon_j
+2\xi_{j+1}-3^{w_j}\xi_j
 ```
 
 is an integer of absolute value below $1$. It vanishes. The errors therefore
-obey $2\varepsilon_{j+1}=3^{w_j}\varepsilon_j$, and one period gives
-$\varepsilon_0=(3^u/2^n)\varepsilon_0$. Since $D>0$, every error is zero.
+obey $2\xi_{j+1}=3^{w_j}\xi_j$, and one period gives
+$\xi_0=(3^u/2^n)\xi_0$. Since $D>0$, every error is zero.
 $\square$
 
 There is also an exact reformulation of the stronger finite-data target. Since
@@ -154,13 +154,13 @@ This half-cylinder equivalence does not prove a universal $1/2$ gap.
 ### WU-R2 — Uniform integral-return quality threshold
 
 **Status: Proved from WU-R1.** Put
-$\epsilon=n-u\log_2 3>0$. If
+$\varepsilon=n-u\log_2 3>0$. If
 
 ```math
 \boxed{
 \min_jQ_j^{\mathrm{int}}
 >
-\log_2\frac5{1-2^{-\epsilon}},
+\log_2\frac5{1-2^{-\varepsilon}},
 }
 ```
 
@@ -175,7 +175,7 @@ Q_j^{\mathrm{int}}
 \le
 \log_2\frac{5\cdot2^n}{D}
 =
-\log_2\frac5{1-2^{-\epsilon}}.
+\log_2\frac5{1-2^{-\varepsilon}}.
 ```
 
 Take the contrapositive. $\square$
@@ -188,17 +188,17 @@ sufficient.
 ### WU-R3 — Phase-source and gap-source identities
 
 **Status: Proved.** Since $R_j$ is the canonical cylinder residue,
-$2^n\mid E_j$. Put $e_j=E_j/2^n$. Then
+$2^n\mid E_j$. Put $\mathfrak e_j=E_j/2^n$. Then
 
 ```math
-2e_{j+1}=3^{w_j}e_j+\kappa_jD
+2\mathfrak e_{j+1}=3^{w_j}\mathfrak e_j+\kappa_jD
 ```
 
 and
 
 ```math
 \boxed{
-e_0
+\mathfrak e_0
 =
 \sum_{j=0}^{n-1}
 \kappa_j2^j3^{u-s_{j+1}}.
@@ -221,14 +221,14 @@ Then, at the canonical maximum-walk root,
 
 ```math
 \boxed{
-e_0
+\mathfrak e_0
 =
 \sum_{t=0}^{u-1}
 \widehat\kappa_t\omega_t2^{-L_t}.
 }
 ```
 
-**Proof.** Iterate the recurrence for $e_j$ around one period and use
+**Proof.** Iterate the recurrence for $\mathfrak e_j$ around one period and use
 $2^n-3^u=D$. Within the gap following odd step $t$, the exponent of $3$ is
 constant and the powers of $2$ give the displayed binary compression. Finally
 $2^{j_t}3^{u-t-1}=\omega_t2^{-L_t}$. $\square$
@@ -456,12 +456,12 @@ X_{\mathrm{lock}}^{\mathrm{exact}}(n,u)
 then the minimum-coordinate root is the canonical minimum-numerator
 maximum-walk root.
 
-Writing $\epsilon=n-u\log_2 3$, one has
+Writing $\varepsilon=n-u\log_2 3$, one has
 
 ```math
 \mu_{n,u}
 \ge
-\frac\epsilon u
+\frac\varepsilon u
 +
 \frac{d}{u(u-1)}.
 ```
@@ -473,12 +473,12 @@ Hence the simpler sufficient threshold
 x_{\min}
 >
 \frac1{
-3\left(2^{\epsilon/u+d/[u(u-1)]}-1\right)
+3\left(2^{\varepsilon/u+d/[u(u-1)]}-1\right)
 }
 }
 ```
 
-also locks the minimum root. Dropping the positive $\epsilon/u$ term recovers
+also locks the minimum root. Dropping the positive $\varepsilon/u$ term recovers
 the weaker received threshold
 
 ```math
@@ -501,7 +501,7 @@ $j_t\ge\lfloor tn/u\rfloor+1$. The definition of $\mu_{n,u}$ contradicts the
 displayed upper bound under the stated threshold. The reduced denominator of
 $n/u$ is $u/d$, so
 $\lfloor tn/u\rfloor+1-tn/u\ge d/u$; adding
-$tn/u-t\log_2 3=t\epsilon/u$ proves the simpler bound. The minimum root has
+$tn/u-t\log_2 3=t\varepsilon/u$ proves the simpler bound. The minimum root has
 globally least $\rho_j=DX_j$, so once it is maximum-walk it is the canonical
 minimum-numerator maximum-walk root. $\square$
 
@@ -646,7 +646,7 @@ IA AB strip with $n\ge505$.** Work at the canonical bridge root and put
 B_{\text{tail}}=\left\lceil\frac n4\right\rceil,
 \qquad
 A_{\text{tail}}
-=B_{\text{tail}}-\log_2 3-\epsilon
+=B_{\text{tail}}-\log_2 3-\varepsilon
 +\log_2(1-2^{-n-1}),
 ```
 
@@ -713,7 +713,7 @@ odd-step ratios from $s$ to $t$ and using the torus closure identity gives
 
 ```math
 \log_2\frac{X_{j_t}}{X_{j_s}}
-<L_t-L_s+1+\epsilon.
+<L_t-L_s+1+\varepsilon.
 ```
 
 The two endpoint bounds give the strict lower bound
@@ -727,7 +727,7 @@ Finally,
 ```
 
 because
-$\tfrac12 3^{u-1}<\omega_r\le2^\epsilon3^{u-1}$.
+$\tfrac12 3^{u-1}<\omega_r\le2^\varepsilon3^{u-1}$.
 The one-sided bridge rule supplies distinct first arrivals at heights at
 least $1,\ldots,H_{\text{tail}}$. Sum their contributions
 $\pi_0(r)(1-2^{-L_r})$ to the exact loss formula. $\square$
@@ -943,7 +943,7 @@ c_{\mathrm{asc}}(n,u)
 
 ```math
 \omega_t
-=3^{u-1}2^{t\epsilon/u-r_t/u}.
+=3^{u-1}2^{t\varepsilon/u-r_t/u}.
 ```
 
 An ascent crosses an edge with mechanical increment $a_{t-1}=1$. Hence
@@ -962,7 +962,7 @@ The residues $r_t$ run through $0,d,\ldots,u-d$, each $d$ times, and therefore
 \frac{d}{2(1-2^{-d/u})}.
 ```
 
-Since $2^{t\epsilon/u}<\Lambda_{n,u}$,
+Since $2^{t\varepsilon/u}<\Lambda_{n,u}$,
 
 ```math
 M_{u,z}
@@ -1381,7 +1381,7 @@ Then every phase satisfies
 }
 ```
 
-Consequently $g_j=e_j=0$ and every gap-compressed carry
+Consequently $g_j=\mathfrak e_j=0$ and every gap-compressed carry
 $\widehat\kappa_t$ vanishes. This is a phasewise statement: no rerooting is
 needed to locate a lift-zero representative on the final positive-cycle
 branch.

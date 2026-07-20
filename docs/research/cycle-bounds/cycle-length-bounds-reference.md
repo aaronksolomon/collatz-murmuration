@@ -133,25 +133,25 @@ M(n,u)
 If
 
 ```math
-\varepsilon(n,u)=\frac{n}{u}-\log_2 3,
+\bar\varepsilon(n,u)=\frac{n}{u}-\log_2 3,
 ```
 
 then
 
 ```math
-M(n,u)\le \frac{1}{3(2^{\varepsilon(n,u)}-1)}.
+M(n,u)\le \frac{1}{3(2^{\bar\varepsilon(n,u)}-1)}.
 ```
 
 For the top row $u(n)=\lfloor n/\log_2 3\rfloor$, the remaining global bound is
 now a one-dimensional Diophantine approximation problem: prove that
-$\varepsilon(n,u(n))$ stays above
+$\bar\varepsilon(n,u(n))$ stays above
 
 ```math
 \eta_{71}=\log_2\!\left(1+\frac{1}{3\cdot 2^{71}}\right)
 ```
 
 through the target range.  By the theory of best upper rational
-approximations, the minimum of $\varepsilon$ over a finite range is attained at
+approximations, the minimum of $\bar\varepsilon$ over a finite range is attained at
 an upper continued-fraction convergent or semiconvergent of $\log_2 3$.  Thus a
 finite-range exclusion proof can proceed by:
 
@@ -178,7 +178,7 @@ the largest value of this envelope occurs at
 with
 
 ```math
-\log_2\!\left(\frac{1}{3(2^{\varepsilon}-1)}\right)
+\log_2\!\left(\frac{1}{3(2^{\bar\varepsilon}-1)}\right)
 \approx 67.556<71.
 ```
 
@@ -313,12 +313,12 @@ $72{,}057{,}431{,}991>U$.  The best-upper-approximation theorem then gives, for
 every top-row ratio with $n\le N$,
 
 ```math
-\varepsilon(n,u(n))
+\bar\varepsilon(n,u(n))
 \ge
 \frac{10{,}439{,}860{,}591}{6{,}586{,}818{,}670}-\lambda.
 ```
 
-Finally, because $2^\varepsilon-1\ge \varepsilon\log 2$, it is enough to check
+Finally, because $2^{\bar\varepsilon}-1\ge \bar\varepsilon\log 2$, it is enough to check
 the exact rational inequality
 
 ```math

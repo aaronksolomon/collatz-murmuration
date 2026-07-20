@@ -621,10 +621,10 @@ Now $r^u-1=D/3^u$, so the geometric sum gives
 AB minimax identifies $M(n,u)$ with the AB floor, which is no greater than
 this rooted coordinate $\rho_0/D$. $\square$
 
-Writing $\varepsilon(n,u)=n/u-\lambda_3$, CB-R3 becomes
+Writing $\bar\varepsilon(n,u)=n/u-\lambda_3$, CB-R3 becomes
 
 ```math
-M(n,u)\le\frac1{3(2^{\varepsilon(n,u)}-1)}.
+M(n,u)\le\frac1{3(2^{\bar\varepsilon(n,u)}-1)}.
 ```
 
 ### 4. Exact Continued-Fraction Certificate
@@ -711,7 +711,7 @@ M(n,u(n))<2^{71}.
 **Proof.** CB-R4–CB-R5 give
 
 ```math
-\varepsilon(n,u(n))
+\bar\varepsilon(n,u(n))
 \ge\frac PQ-\lambda_3
 >\frac PQ-\Lambda_+.
 ```
@@ -720,7 +720,7 @@ Let $L_2<\log2$ be the exact rational lower enclosure used in CB-R5. Since
 $e^t-1\ge t$,
 
 ```math
-2^\varepsilon-1\ge\varepsilon\log2
+2^{\bar\varepsilon}-1\ge\bar\varepsilon\log2
 >L_2\left(\frac PQ-\Lambda_+\right).
 ```
 

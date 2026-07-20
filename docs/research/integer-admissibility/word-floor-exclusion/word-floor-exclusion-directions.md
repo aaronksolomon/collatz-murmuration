@@ -70,7 +70,7 @@ positive-denominator row:
 ```
 
 For the bulk, seek sharp deterministic constants at the attainable $1/n$
-scale, where $\epsilon=n-u\log_2 3$, and identify exactly how far those
+scale, where $\varepsilon=n-u\log_2 3$, and identify exactly how far those
 constants extend basin discharge inside the Layer 0 survivor strip. Beyond
 the exact clumped-floor basin cutoff, seek a classification useful
 independently of basin entry. For the tail, prove
@@ -81,9 +81,9 @@ The empirical motivation is a stable $C/n$ scale in the median and upper
 quantiles of both uniform fixed-row samples and saved integer-supplied
 windows. This is a structural population law, not a cycle-word population
 statement. It can still add class-specific basin discharge inside the Layer 0
-survivor strip: $C/n$ works while $\epsilon$ exceeds a constant multiple of
+survivor strip: $C/n$ works while $\varepsilon$ exceeds a constant multiple of
 $2^{-71}$. In the terminal ultra-critical tail,
-$m_A=\Theta(u/\epsilon)$ would require $O(\epsilon/n)$ relative decay, but
+$m_A=\Theta(u/\varepsilon)$ would require $O(\varepsilon/n)$ relative decay, but
 W7 proves that the fixed-row minimum itself is only $\Theta(1/n)$. No
 nonempty word class can supply the extra factor there.
 
@@ -173,11 +173,11 @@ show how the observed maximum changes with budget.
 
 1. **Dyadic-mass ceiling.** Apply proved W1–W2 to concrete deterministic
    bridge classes, sharpen their $1/n$ constants, and tabulate the exact
-   interval of $\epsilon$ on which those constants imply basin entry.
+   interval of $\varepsilon$ on which those constants imply basin entry.
 2. **Easy bulk classes.** Bound $Q_2(L)$ through finite low-level counts
    $N_h(L)=|\{p:L_p<h\}|$. W6 closes the class with boundedly many contacts
    below $\lceil\log_2u\rceil+s$ at the $C/n$ relative scale. W7 rules out an
-   additional asymptotic factor $\epsilon$ for any nonempty class, so beyond
+   additional asymptotic factor $\varepsilon$ for any nonempty class, so beyond
    the clumped-floor cutoff the task is classification for a non-basin
    obstruction.
 3. **Growing block count.** Use W5 to discharge all sublinear-block families
@@ -205,20 +205,20 @@ m_A(n,u)f(n,u)<X.
 ```
 
 Put $X=2^{71}$. Layer 0 discharges every row with
-$\epsilon>(n-u)/X$ using the AB envelope. Inside the remaining strip, the
-proved bound $m_A\le u/[3(\log 2)\epsilon]$ shows that a class ceiling $C/n$
+$\varepsilon>(n-u)/X$ using the AB envelope. Inside the remaining strip, the
+proved bound $m_A\le u/[3(\log 2)\varepsilon]$ shows that a class ceiling $C/n$
 still enters the basin whenever
-$\epsilon>C/[3(\log 2)X]$. Thus $C/n$ genuinely enlarges the discharged
+$\varepsilon>C/[3(\log 2)X]$. Thus $C/n$ genuinely enlarges the discharged
 domain, but it leaves a terminal tail. W7 identifies the exact fixed-row
 minimum
 
 ```math
-m_{\min}=\frac{1-(2/3)^u}{2^\epsilon-1},
+m_{\min}=\frac{1-(2/3)^u}{2^\varepsilon-1},
 ```
 
 and $m_{\min}/m_A=\Theta(1/n)$ near criticality. Once
 $m_{\min}\ge X$, no word can enter the fixed basin by floor loss, and the
-formally needed $O(\epsilon/n)$ relative scale is unattainable by any nonempty
+formally needed $O(\varepsilon/n)$ relative scale is unattainable by any nonempty
 class. All remaining classification must feed an obstruction that does not
 rely on absolute basin entry.
 
