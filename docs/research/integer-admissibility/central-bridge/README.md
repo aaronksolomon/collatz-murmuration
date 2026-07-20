@@ -12,7 +12,7 @@ returns are checkpointed separately so the ledger can remain compact.
 ## Documents
 
 - [`central-bridge-results.md`](./central-bridge-results.md) — canonical exact
-  results CBF-R1--CBF-R7 and finite certificate CBF-C1.
+  results CBR-R1--CBR-R8 and finite certificate CBR-C1.
 - [`central-bridge-work.md`](./central-bridge-work.md) — active append-only work
   ledger, including compact theory-return handoffs and computation rounds.
 - [`central-bridge-emp-results.md`](./central-bridge-emp-results.md) — durable
@@ -22,8 +22,8 @@ returns are checkpointed separately so the ledger can remain compact.
 
 Raw probe records, logs, metadata, and consolidated reports remain under
 `working_data/central_bridge_falsification/`.  That historical path and the
-`CBF-*` labels are retained as stable provenance; they do not define the
-broader purpose of this workspace.
+now-canonical `CBR-*` labels are stable provenance; neither defines the broader
+purpose of this workspace.
 
 ## Snapshot Policy
 
@@ -33,4 +33,3 @@ should give only a compact summary, audit disposition, result locations, and
 unpromoted-direction boundary.  A snapshot records what was received; it is
 not proof or adopted strategy.  Repairs or syntheses, when needed, should be
 separate files linked to the byte-exact original.
-

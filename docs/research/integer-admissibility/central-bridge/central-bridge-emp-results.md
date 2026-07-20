@@ -13,9 +13,10 @@ in the active work ledger and the consolidated summaries under
 
 ## Finding Register
 
-- [CBF-E1 — Exact adversarial deficit panels through $n=300$](#cbf-e1--exact-adversarial-deficit-panels-through-n300)
+- [CBR-E1 — Exact adversarial deficit panels through $n=300$](#cbr-e1--exact-adversarial-deficit-panels-through-n300)
+- [CBR-E2 — Targeted low-height repayment residual on sampled rows through $n=600$](#cbr-e2--targeted-low-height-repayment-residual-on-sampled-rows-through-n600)
 
-## CBF-E1 — Exact Adversarial Deficit Panels Through $n=300$
+## CBR-E1 — Exact Adversarial Deficit Panels Through $n=300$
 
 **Status: Exact sampled empirical finding.**
 
@@ -72,3 +73,109 @@ deterministic seeded sample from the stated generators on the stated rows.
 Zero hits do not prove nonexistence, the normalized ratio is not asserted to
 have asymptotic meaning, and observed morphology counts do not define a
 probability law.
+
+### CBR-R5 residual reclassification
+
+The 142,770-record broad grid was subsequently re-scored by the exact
+necessary CBR-R5 profile inequality
+
+```math
+3^{m_{\max}}D
+<2^{n+1}\lVert Q_L^\partial\rVert_1.
+```
+
+Exact arithmetic certifies 84,828 records as nonadmissible by violation of
+this inequality and leaves 57,942 not excluded by it.  The coarser CBR-R5.5
+$(K,M)$ envelope certifies 48,699.  There were no reconstruction or identity
+failures.  The exact-profile counts by retained generator label are:
+
+| class | records | CBR-R5 excluded |
+|---|---:|---:|
+| singleton | 16,399 | 16,399 |
+| interval | 23,226 | 23,096 |
+| sparse | 25,231 | 25,218 |
+| dense | 26,100 | 17,772 |
+| quantized | 26,099 | 2,343 |
+| tall | 25,715 | 0 |
+
+No record with $K\le5$ remains after the exact-profile test.  The
+not-excluded population contains 2,623 records with $M\le2$, comprising
+2,429 height-two and 194 height-one records.  These are finite classifications
+of the sampled CBR-E1 population; `not excluded` does not mean admissible.
+
+The exact derived rows, witnesses, metadata, detached log, and reproduction
+command are linked from
+[`cbr_r5_residual_grid_n40_n300_20260719_summary.md`](../../../../working_data/central_bridge/cbr_r5_residual_grid_n40_n300_20260719_summary.md).
+The tested implementation is `tools/probe_cbr_r5_residual.py`.
+
+## CBR-E2 — Targeted Low-Height Repayment Residual on Sampled Rows Through $n=600$
+
+**Status: Exact sampled empirical finding.**
+
+The panel directly generated legal bridges of exact height $M=1$ or $M=2$
+on the closest positive-$D$ coprime row at every $40\le n\le300$.  It used
+seed `20260719`, 100 requests per row from each of six declared sparse, dense,
+sticky, and reset height-capped policies, and exact deduplication within each
+row.  Of 156,600 attempts, 155,220 unique exact-height bridges remained.
+
+The exact CBR-R5 source-profile condition first certified 142,330 records as
+nonadmissible.  For the 12,890 not excluded by CBR-R5, the panel computed the
+full exact repayment product and inverse-boundary vector.  CBR-R7 response
+sign certified another 9,151 records: their response was not coefficientwise
+positive and hence could not represent a least-period admissible low-height
+bridge.  The remaining 3,739 records had coefficientwise positive response
+and the exactly equivalent strict octave ordering.  The combined CBR-R5/CBR-R7
+filters therefore certify 151,481 of 155,220 unique sampled bridges
+(`97.59%`).
+
+The positive-response residual contains 862 height-one and 2,877 height-two
+records.  Exactly 260 have nontrivial
+$G_D=\gcd(D,\operatorname{cont}[Q_L^\partial W_2])$, but none has $G_D=D$.
+There are zero boundary-congruence hits, zero full bridge hits, zero gcd
+identity failures, and zero positivity/octave-equivalence failures.  The best
+normalized divisor deficit is $0.8571243752\ldots$ at
+$(n,u,M,K,G_D)=(43,27,1,14,53)$.
+
+**Arithmetic model.**  Bridge legality, exact height, primitivity, canonical
+boundary coefficients, CBR-R5 inequalities, repayment products, inverse
+boundary vectors, signs, modular Knight evaluation, contents, gcds, deficits,
+and bridge congruences use exact Python integers.  Only displayed logarithms
+and normalized ratios are floating renderings.  Full response products and
+scaled inverse vectors are retained for every CBR-R5 survivor.
+
+**Artifacts and reproduction.**  The raw CSV, exact response JSONL, metadata,
+log, and detached command are linked from
+[`cbr_r7_low_height_n40_n300_20260719_summary.md`](../../../../working_data/central_bridge/cbr_r7_low_height_n40_n300_20260719_summary.md).
+The tested implementation is `tools/probe_cbr_r7_low_height.py`; the launch
+script is
+`working_data/central_bridge/run_cbr_r7_low_height_n40_n300_20260719.zsh`.
+
+### Factor-conditioned larger-row expansion
+
+A second panel screened the closest positive-$D$ coprime row at every
+$301\le n\le600$ by the exact normalized portion of $D$ supported on primes
+at most $10{,}000$.  It selected the top four rows in each fixed band of
+width 50, then requested 1,000 bridges from each of the same six exact-height
+generator classes on the resulting 24 rows, using seed `20260720`.
+
+All 144,000 generated bridges were unique.  CBR-R5 excluded 138,300; CBR-R7
+response sign excluded another 3,565; and 2,135 positive responses remained.
+Of those, 2,111 occur at $(n,u)=(317,200)$, 23 at $(303,191)$, and one at
+$(509,321)$.  Only four positive records have nontrivial $G_D$, all on the
+first of those rows, and none has $G_D=D$.  The best normalized divisor
+deficit is $0.9588589011\ldots$, with $G_D=6{,}791$.  There were zero
+boundary-congruence hits, zero full bridge hits, and zero verification
+failures.
+
+The complete row screen, exact selection rule, raw outputs, detached log, and
+reproduction links are consolidated with the first panel in
+[`cbr_r7_low_height_multi_run_summary.md`](../../../../working_data/central_bridge/cbr_r7_low_height_multi_run_summary.md).
+The larger-row implementation is
+`tools/probe_cbr_r7_factor_conditioned.py`.
+
+**Boundary.**  These are deterministic seeded samples from the six declared
+generators, not enumerations or probability models.  The larger-row factor
+screen is exact only through prime $10{,}000$ and is not a full factorization
+of $D$.  A positive response, octave ordering, nontrivial gcd, or survival of
+CBR-R5 is only a necessary condition and does not imply admissibility.
+Nothing is claimed outside the stated rows or generated populations.

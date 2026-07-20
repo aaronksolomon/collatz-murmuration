@@ -56,7 +56,7 @@ $K(M+\log u)/u$ ratios.
 
 ## Entry 2: First Falsification — Universal Loss Bounds Fail
 
-**Status: panel complete; exact counterfamily promoted as CBF-R1.**
+**Status: panel complete; exact counterfamily promoted as CBR-R1.**
 
 The detached run completed in `7.4` seconds with `72,168` nonzero legal roots
 across `19` coprime rows.  It found no A1 support/height failure and exact
@@ -84,8 +84,8 @@ M_{u,u-1}=2\cdot4^{u-1}-3^{u-1}.
 ```
 
 Both displayed IA-02/C2 and IA-02/C3 normalized ratios therefore tend to
-zero.  [`CBF-R1`](./central-bridge-results.md#cbf-r1--singleton-counterfamily-to-the-universal-loss-bounds)
-records the proof; CBF-C1 records the finite certificate.
+zero.  [`CBR-R1`](./central-bridge-results.md#cbr-r1--singleton-counterfamily-to-the-universal-loss-bounds)
+records the proof; CBR-C1 records the finite certificate.
 
 This does not weaken the sparse-arithmetic/full-cycle dichotomy: singleton
 bridges are already excluded and are not integer admissible.  It does remove
@@ -184,7 +184,7 @@ normalized ratio has asymptotic meaning.
 
 ## Entry 6: Algebraic Reduction Theory Return And Audit
 
-**Status: audited 2026-07-19; exact claims promoted as CBF-R2--CBF-R7.**
+**Status: audited 2026-07-19; exact claims promoted as CBR-R2--CBR-R7.**
 
 The complete received *Algebraic reduction report* is preserved byte-for-byte
 as the dated
@@ -196,13 +196,13 @@ inverse-legality, congruence, sign, and symbol repairs.
 The promoted statements and proofs are in
 [`central-bridge-results.md`](./central-bridge-results.md):
 
-- **CBF-R2--CBF-R3:** the unimodular boundary decoder, exact valuations,
+- **CBR-R2--CBR-R3:** the unimodular boundary decoder, exact valuations,
   nested legal layers, $M(L)\le K(L)-2$, coarea, Green pairing, and the
   two-order boundary ledger;
-- **CBF-R4--CBF-R5:** the positive representative, exact orbit recovery,
+- **CBR-R4--CBR-R5:** the positive representative, exact orbit recovery,
   full-support least-period repayment, all-gap packing, and the general
   plateau-rank obstruction; and
-- **CBF-R6--CBF-R7:** constant-coefficient repayment energy, sign
+- **CBR-R6--CBR-R7:** constant-coefficient repayment energy, sign
   localization, and octave ordering for $M(L)\le2$.
 
 The received low-rank, low-height, sign-changing, and high-rank follow-on
@@ -212,7 +212,7 @@ indexed in [`theory-result-index.md`](../../theory-result-index.md).
 
 ## Entry 7: Adversarial Deficit Grid Complete
 
-**Status: complete 2026-07-19; sampled finding promoted as CBF-E1.**
+**Status: complete 2026-07-19; sampled finding promoted as CBR-E1.**
 
 The broad grid completed in 153.5 seconds with 142,770 unique legal bridges.
 The independent Knight-evaluation and repayment-content gcds agreed on every
@@ -233,5 +233,228 @@ gave all six retained morphologies nontrivial gcd engagement without a hit.
 The single consolidated report is
 [`admissibility_deficit_multi_run_summary.md`](../../../../working_data/central_bridge_falsification/admissibility_deficit_multi_run_summary.md).
 Exact raw rows, metadata, logs, run scripts, seed, domains, and the claim
-boundary are linked there.  CBF-E1 records the durable empirical finding;
+boundary are linked there.  CBR-E1 records the durable empirical finding;
 no strategy document is changed by this completion entry.
+
+## Entry 8: CBR-R2--CBR-R7 Priority Audit And Residual Reclassification
+
+**Status: reviewed and completed 2026-07-19.**
+
+The new theorem package changes the active compute and proof interfaces.
+CBR-R2 supplies the exact primitive canonical boundary with support $K$ and
+the fixed-row legality decoder; CBR-R3 supplies nested layers,
+$M\le K-2$, mechanical-weight distortion, and the two boundary ledgers;
+CBR-R4 supplies full-support repayment on a least-period admissible bridge;
+and CBR-R5 proves the formerly conjectural all-gap packing nonvacuously.
+Thus the IA-02 A1/A2 extraction-normalization work and B3 packing work are no
+longer live debts in the coprime IA strip.  CBR-R6 and CBR-R7 expose the new
+closure interfaces: concentrated versus diffuse positive boundary work, and
+positive octave-ordered repayment when $M\le2$.
+
+The prior 142,770-record adversarial grid was reclassified by the exact
+profile form of CBR-R5,
+
+```math
+3^{m_{\max}}D
+<2^{n+1}\lVert Q_L^\partial\rVert_1,
+```
+
+which every least-period admissible record must satisfy.  Exact integer
+arithmetic certified 84,828 records as nonadmissible by this inequality and
+left 57,942 not excluded by it, with zero reconstruction or certificate
+failures.  The coarser $(K,M)$ envelope alone certified 48,699, so actual
+source-gap placement supplies substantial additional exclusion.
+
+Every singleton, 25,218 of 25,231 sparse records, and 23,096 of 23,226
+interval records were certified; no tall record was.  No record with
+$K\le5$ remained.  Among the not-excluded population, 2,623 records had
+$M\le2$ (2,429 at height two and 194 at height one), mostly in the dense
+generator class.  This finite split supports using low-height survivors to
+probe the CBR-R7 octave interface and reserving CBR-R6/two-order boundary
+analysis for the tall, quantized, and dense high branch.  It does not assert
+that a not-excluded record is admissible or that generator frequencies define
+a probability law.
+
+- session: `ia_cbr_r5_residual_20260719`
+- script: `working_data/central_bridge/run_cbr_r5_residual_grid_n40_n300_20260719.zsh`
+- input: `working_data/central_bridge_falsification/cbf_adversarial_grid_n40_n300_20260719_records.csv`
+- output: `working_data/central_bridge/cbr_r5_residual_grid_n40_n300_20260719_records.csv`
+- summary: `working_data/central_bridge/cbr_r5_residual_grid_n40_n300_20260719_summary.md`
+- metadata: `working_data/central_bridge/cbr_r5_residual_grid_n40_n300_20260719_metadata.json`
+- log: `working_data/central_bridge/cbr_r5_residual_grid_n40_n300_20260719.log`
+- status check: `screen -ls | rg ia_cbr_r5_residual_20260719`
+
+This review authorizes a compact sequential direction epoch centered on the
+full-support repayment residual.  It does not select among the remaining
+octave, boundary-work, reciprocal, and lift-zero proof architectures beyond
+their now-proved interfaces.
+
+## Entry 9: Unit-Free Row-Uniform Complexity Corollary
+
+**Status: proved and promoted as CBR-R8 on 2026-07-19.**
+
+The RBN-R9 audit separated its row-only Gouillon estimate from the
+coefficientwise $3$-adic-unit hypothesis needed by its generic sparse-span
+argument.  Combining that row estimate with CBR-R5.4a--CBR-R5.5 instead gives,
+for every least-period integer-admissible canonical boundary in the coprime
+CBR domain,
+
+```math
+\left(\left\lceil\frac uK\right\rceil-1\right)\log3
+<
+C_G\max\{\log(cu)+3.1,1000\}
++\log\!\left(\frac{4KH_Q}{3}\right),
+```
+
+and
+
+```math
+\left(\frac uK-1\right)\log3
+<
+C_G\max\{\log(cu)+3.1,1000\}
++M\log2+\log\!\left(\frac{4(K+1)}3\right).
+```
+
+Hence
+
+```math
+\begin{aligned}
+K(L)(\log H_Q+\log u)&=\Omega(u),\\
+K(L)(M(L)+\log u)&=\Omega(u).
+\end{aligned}
+```
+
+without any coefficientwise unit condition.  CBR-R4 full support is the
+replacement mechanism: it makes every source-free repayment arc contribute
+its full $3$-power lower bound even when the following boundary coefficient
+is divisible by $3$.
+
+The first line closes the displayed IA-02/C6 circuit-height law for canonical
+boundaries in the theorem's coprime least-period domain; the second closes the
+parallel governing bridge-height law.  Neither line itself contradicts a
+hypothetical cycle, handles the noncoprime cofactor, or selects among the
+remaining high-complexity closure architectures.  No strategy document is
+reconciled by this entry.
+
+## Entry 10: Targeted CBR-R7 Low-Height Panel
+
+**Status: specification accepted; implementation beginning 2026-07-19.**
+
+CBR-R8 discharges the proposed row-uniform boundary-complexity synthesis, so
+no computation will be spent estimating an already-proved $K$ law.  The next
+specific compute target is the surviving CBR-R7 low-height interface.  The
+panel will sample primitive legal bridges with exact height $M=1$ or $M=2$
+on every closest positive-$D$ coprime row for $40\le n\le300$, using several
+sparse, dense, and sticky height-capped generators.
+
+Each unique bridge is first tested against the exact CBR-R5 source-profile
+condition
+
+```math
+3^{m_{\max}}D
+<2^{n+1}\lVert Q_L^\partial\rVert_1.
+```
+
+Expensive repayment products are computed only for the not-excluded
+population.  For those records the probe will retain the exact product
+$[Q_L^\partial W_2]_{X^u=2}$, its sign pattern, the independently checked
+Knight-evaluation/content gcd, the exact divisor deficit, and the scaled
+inverse-boundary vector.  It will verify that coefficientwise response
+positivity is equivalent to
+
+```math
+U_0<U_1<\cdots<U_{u-1}<2U_0.
+```
+
+Under CBR-R7, a mixed-sign response excludes least-period admissibility at
+$M\le2$; a positive response merely survives that necessary condition.  An
+exact divisor hit, a positivity/octave-equivalence failure, or a disagreement
+between the two gcd computations is a priority witness.  The panel is a
+deterministic seeded sample, not an enumeration or a probability model.
+
+CBR-R6 isolated/diffuse metrics remain deliberately out of scope pending a
+precise theorem-side definition.
+
+Launch configuration:
+
+- session: `ia_cbr_r7_low_height_20260719`
+- script: `working_data/central_bridge/run_cbr_r7_low_height_n40_n300_20260719.zsh`
+- artifact prefix: `working_data/central_bridge/cbr_r7_low_height_n40_n300_20260719`
+- log: `working_data/central_bridge/cbr_r7_low_height_n40_n300_20260719.log`
+- status check: `screen -ls | rg ia_cbr_r7_low_height_20260719`
+
+### Completion
+
+The detached run completed in 32.8 seconds after 156,600 deterministic seeded
+attempts.  It produced 155,220 unique bridges of exact height one or two.
+CBR-R5 certified 142,330 as nonadmissible.  Of the 12,890 not excluded by
+CBR-R5, exact repayment response signs certified another 9,151 by CBR-R7,
+leaving 3,739 coefficientwise positive, strictly octave-ordered response
+candidates.  Thus the two proved filters independently certify 151,481 of
+155,220 unique targeted bridges (`97.59%`).
+
+The final positive-response set contains 862 height-one and 2,877 height-two
+records.  Of these, 260 engage a nontrivial divisor of $D$; none covers all of
+$D$.  The best normalized exact deficit is
+$0.8571243752\ldots$ at $(n,u)=(43,27)$ with $M=1$, $K=14$, and $G_D=53$.
+The closest positive-response survivor to the CBR-R5 boundary has profile
+log-ratio $0.0006510086\ldots$ at $(n,u)=(116,73)$ with $M=2$, $K=29$,
+but its repayment content is coprime to $D$.
+
+There were zero exact boundary-congruence hits, zero full bridge hits, zero
+gcd disagreements, and zero response-positivity/octave-equivalence failures.
+Every retained bridge was primitive.  The positive-response population is
+only the residual of two necessary conditions; it is not asserted to be
+admissible.
+
+## Entry 11: Factor-Conditioned Larger-Row Low-Height Panel
+
+**Status: specification accepted; implementation beginning 2026-07-19.**
+
+The next panel extends the CBR-R7 target to $301\le n\le600$ without merely
+increasing the earlier per-row sample count.  On each closest positive-$D$
+coprime row, it first computes the exact portion of
+$D=2^n-3^u$ supported on primes at most $10{,}000$.  The range is divided
+into six fixed bands of width 50, and the four rows in each band with the
+largest normalized small-prime portion are selected, with exact deterministic
+tie-breaking.  The complete row screen and selected manifest will be retained.
+
+The resulting 24 denominator-conditioned, scale-diverse rows receive 1,000
+requests from each of the six direct $M=1,2$ generators with seed `20260720`.
+All subsequent filters, exact response details, gcd cross-checks, priority
+witnesses, and claim boundaries are identical to Entry 10.  Selection by a
+bounded small-prime screen is an adversarial sampling rule, not a full
+factorization statement or a probability model.
+
+CBR-R6 quantities remain out of scope.
+
+Launch configuration:
+
+- session: `ia_cbr_r7_factor_20260719`
+- script: `working_data/central_bridge/run_cbr_r7_factor_n301_n600_20260719.zsh`
+- artifact prefix: `working_data/central_bridge/cbr_r7_factor_n301_n600_20260719`
+- selection manifest: `working_data/central_bridge/cbr_r7_factor_n301_n600_20260719_row_selection.csv`
+- log: `working_data/central_bridge/cbr_r7_factor_n301_n600_20260719.log`
+- status check: `screen -ls | rg ia_cbr_r7_factor_20260719`
+
+### Completion
+
+The detached panel completed in 83.7 seconds.  All 144,000 requested bridges
+were unique, primitive, and of exact height one or two.  CBR-R5 certified
+138,300 as nonadmissible.  CBR-R7 response sign certified another 3,565 of
+the 5,700 residual records, leaving 2,135 positive, octave-ordered responses.
+There were zero boundary-congruence hits, zero full bridge hits, and zero
+identity or equivalence failures.
+
+The residual is sharply row-concentrated: 2,111 positive records occur at
+$(n,u)=(317,200)$, 23 at $(303,191)$, and one at $(509,321)$; the other 21
+selected rows have none.  Although 228 CBR-R5 survivors engage a nontrivial
+divisor of $D$, CBR-R7 excludes 224 of them by sign.  The four remaining
+nontrivial-gcd positive responses all occur at $(317,200)$: one engages
+$6{,}791$ and three engage $2{,}593$.  None covers all of $D$.  The best
+normalized exact divisor deficit is $0.9588589011\ldots$ with gcd $6{,}791$.
+
+The computation therefore exposes strong denominator-row heterogeneity but
+does not supply an admissible bridge or a new theorem.  The factual two-run
+comparison and complete artifact links are in
+`working_data/central_bridge/cbr_r7_low_height_multi_run_summary.md`.

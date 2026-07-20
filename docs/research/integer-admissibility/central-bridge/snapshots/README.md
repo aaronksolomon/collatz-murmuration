@@ -18,7 +18,7 @@ disposition and handoff summaries belong in
 - SHA-256:
   `91bf6d55dc294342a7c171cdd21ef79d8be8779f1b8afb8edaf939f87a6c782f`
 - received status: proposed theory packet
-- audit disposition: main exact chain repaired and promoted as CBF-R2--CBF-R7;
+- audit disposition: main exact chain repaired and promoted as CBR-R2--CBR-R7;
   proposed follow-on directions retained without strategic promotion
 - compact ledger handoff:
   [`Entry 6`](../central-bridge-work.md#entry-6-algebraic-reduction-theory-return-and-audit)
