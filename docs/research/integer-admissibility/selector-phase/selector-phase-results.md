@@ -362,7 +362,8 @@ inhomogeneous part cancels.*
 
 ## SP-R12 — Local Shifted-Margin Lemma
 
-On a suffix $J$, write in units of $m_A$
+Let $J=[B,N)$ be a consecutive suffix with $N-B\ge2$ and $m_A>0$.  Write in
+units of $m_A$
 
 ```math
 y_j(x)=z_j+P_jx,
@@ -370,6 +371,17 @@ y_j(x)=z_j+P_jx,
 r_j=\frac{h_A(j)}{m_A},
 \qquad
 \mu_s(x;f)=\max_{j\in J}\{f+r_j-y_j(x)\}.
+```
+
+Assume $P_j>0$ and $r_j\ge0$ for every $j\in J$.  For each internal step
+$j\to j+1$, let $w_j\in\{0,1\}$ be the suffix bit and let
+$a_j=w_j^{\mathrm{AB}}\in\{0,1\}$ be the AB bit on the same indexed step.
+Put
+
+```math
+\lambda=\frac1{m_A},
+\qquad
+\nu=\frac1{2m_A}.
 ```
 
 Let
@@ -384,19 +396,104 @@ Assume $I_s(f,M)\ne\varnothing$, $|J|\ge2$, $0<f<M<1$, and
 K=\eta+M-f<\frac{1-M}{2}.
 ```
 
-Under the stated forced zero-address transition table,
+Define the upper-contact endpoint and its nonnegative excesses by
+
+```math
+\Omega_M=\max_{j\in J}\frac{M-z_j}{P_j},
+\qquad
+\Delta_j=y_j(\Omega_M)-M\ge0.
+```
+
+Assume the following exact transition tables hold on every internal step:
+
+```math
+\Delta_{j+1}
+=
+\begin{cases}
+(\Delta_j-M)/2, & w_j=0,\\
+(3\Delta_j+M+\lambda)/2, & w_j=1,
+\end{cases}
+```
+
+and
+
+```math
+r_{j+1}
+=
+\begin{cases}
+(r_j-1)/2, & a_j=0,\\
+(3r_j+1)/2+\nu, & a_j=1.
+\end{cases}
+```
+
+Then
 
 ```math
 \inf_{x\in I_s(f,M)}\mu_s(x;f)\ge\eta.
 ```
 
-*By evaluating the decreasing margin at the upper-contact endpoint: either
-the contact has $r_i\ge K$, or the forced successor/predecessor transition
-produces an adjacent witness exceeding $K$.*
+**Proof.** Since every $P_j>0$,
 
-**Status:** Proved in the stated local suffix class; the global D3/L5B theorem
-lift remains open.  Historical aliases: HSE Case A shifted-margin lemma and
-L5B local no-shield adjacency lemma.
+```math
+I_s(f,M)
+=
+\left[
+\max_j\frac{f-z_j}{P_j},
+\Omega_M
+\right],
+```
+
+and $\mu_s(x;f)$ is nonincreasing in $x$.  It is therefore enough to work at
+$x=\Omega_M$.  Choose an upper-contact index $i$, so $\Delta_i=0$, and put
+$G_j=r_j-\Delta_j$.
+
+If $r_i\ge K$, then
+
+```math
+\mu_s(\Omega_M;f)
+\ge f+r_i-M
+\ge f+K-M
+=\eta.
+```
+
+Suppose $r_i<K$.  If $i<N-1$, nonnegativity of $\Delta_{i+1}$ rules out
+$w_i=0$, because that branch would give $\Delta_{i+1}=-M/2$.  Similarly,
+$a_i=0$ would give $r_{i+1}=(r_i-1)/2<0$, since
+$r_i<K<(1-M)/2<1$.  Thus $(w_i,a_i)=(1,1)$, and
+$\nu=\lambda/2$ gives
+
+```math
+G_{i+1}
+=\frac32r_i+\frac{1-M}{2}
+\ge\frac{1-M}{2}>K.
+```
+
+If $i=N-1$, use the internal predecessor step $i-1\to i$.  The equation
+$\Delta_i=0$ first rules out $w_{i-1}=1$ and then gives
+$w_{i-1}=0$ and $\Delta_{i-1}=M$.  The inequality
+$r_i<K<(1-M)/2<1/2$ rules out $a_{i-1}=1$.  Hence
+$a_{i-1}=0$, $r_{i-1}=2r_i+1$, and
+
+```math
+G_{i-1}=2r_i+1-M\ge1-M>K.
+```
+
+In either low-contact branch some adjacent $j\in J$ has $G_j>K$, so
+
+```math
+\mu_s(\Omega_M;f)
+=f-M+\max_{j\in J}G_j
+>f-M+K
+=\eta.
+```
+
+Monotonicity on $I_s(f,M)$ completes the proof. $\square$
+
+**Status:** Proved under the displayed local transition tables.  The
+singleton suffix $N-B=1$, verification that every theorem-scope D3 suffix
+obeys these tables with the same step indexing, and the global D3/L5B lift
+remain outside this result.  Historical aliases: HSE Case A shifted-margin
+lemma and L5B local no-shield adjacency lemma.
 
 ## Scope boundary
 

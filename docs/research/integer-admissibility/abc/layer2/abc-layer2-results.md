@@ -1981,7 +1981,7 @@ Let
 ```math
 \alpha=\frac{k}{m}<\lambda_*,
 \qquad
-\varepsilon=\lambda_*-\alpha>0,
+\delta_\lambda=\lambda_*-\alpha>0,
 \qquad
 \gcd(k,m)=1,
 ```
@@ -1991,7 +1991,7 @@ and define
 ```math
 f(L)=\lambda_*L-\lfloor\alpha L\rfloor
 =
-\varepsilon L+\left\{\frac{kL}{m}\right\}.
+\delta_\lambda L+\left\{\frac{kL}{m}\right\}.
 ```
 
 Let

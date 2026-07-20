@@ -2361,7 +2361,7 @@ Every rotation of a mechanical word is balanced, so
 Therefore
 
 ```math
-\frac12,3^{u-1}\Lambda_{n,u}^{t/u}
+\frac12\,3^{u-1}\Lambda_{n,u}^{t/u}
 <w_{i,t}
 <2\,3^{u-1}\Lambda_{n,u}^{t/u}.
 ```
@@ -2396,8 +2396,15 @@ q\equiv u^{-1}\pmod n,
 \qquad 1\le q<n,
 ```
 
-so $h^{(q)}=h^R$. For a legal singleton phase $p$, let $s_p$ be the parity
-word obtained by the adjacent interchange at positions $d_p-1,d_p$:
+so $h^{(q)}=h^R$. For a legal singleton phase $p$, write
+
+```math
+\operatorname{pos}(p)=\left\lfloor\frac{pn}{u}\right\rfloor
+```
+
+for its mechanical one-position, and let $s_p$ be the parity word obtained by
+the adjacent interchange at positions
+$\operatorname{pos}(p)-1,\operatorname{pos}(p)$:
 
 ```math
 01\longmapsto10.
@@ -2407,14 +2414,14 @@ At the displayed root, define
 
 ```math
 E_0
-=2^{d_p-1}3^{u-1-p}
+=2^{\operatorname{pos}(p)-1}3^{u-1-p}
 =\frac{\omega_p}{2}.
 ```
 
 At the reverse-aligned root put
 
 ```math
-j_p=(d_p-q)\bmod n,
+j_p=(\operatorname{pos}(p)-q)\bmod n,
 \qquad
 r_p=\sum_{t=0}^{j_p-1}h_t^{(q)},
 ```
@@ -2450,7 +2457,8 @@ D\mid 2^{n-1}-3E_0+E_q.
 ```
 
 from the Christoffel factorization $h=1c0$, $h^R=0c1$. Moving the $p$th one
-from position $d_p$ to $d_p-1$ changes its numerator term by
+from position $\operatorname{pos}(p)$ to $\operatorname{pos}(p)-1$ changes
+its numerator term by
 
 ```math
 \rho(s_p)-\rho(h)=-E_0.
@@ -2458,7 +2466,8 @@ from position $d_p$ to $d_p-1$ changes its numerator term by
 
 After rotating both words by $q$, the moved one lies at position $j_p$. It
 cannot lie at position zero: $h^{(q)}=h^R$ begins with zero, whereas every
-$d_p$ is a one-position. Its rank among the rotated one-positions is $r_p$, so
+$\operatorname{pos}(p)$ is a one-position. Its rank among the rotated
+one-positions is $r_p$, so
 
 ```math
 \rho(s_p^{(q)})-\rho(h^R)=-E_q.
@@ -2570,28 +2579,30 @@ Equivalently, for every prime divisor $r$ of $D$,
 
 The monomial representation follows immediately.
 
-Let $d_p=\lfloor pn/u\rfloor$. At the displayed root the adjacent-swap
-monomial has binary length $d_p$ and odd rank $p$, so its determinant
-discrepancy is $np-ud_p=\delta$. Write $qu=1+kn$. The number of high-word
-ones strictly before the zero-position $q$ is $k+1$. If $d_p>q$, the
+At the displayed root the adjacent-swap monomial has binary length
+$\operatorname{pos}(p)$ and odd rank $p$, so its determinant discrepancy is
+$np-u\operatorname{pos}(p)=\delta$. Write $qu=1+kn$. The number of high-word
+ones strictly before the zero-position $q$ is $k+1$. If
+$\operatorname{pos}(p)>q$, the
 reverse-aligned length and rank are
 
 ```math
-j_p=d_p-q,
+j_p=\operatorname{pos}(p)-q,
 \qquad
 r_p=p-k-1;
 ```
 
-if $d_p<q$, they are
+if $\operatorname{pos}(p)<q$, they are
 
 ```math
-j_p=d_p-q+n,
+j_p=\operatorname{pos}(p)-q+n,
 \qquad
 r_p=p+u-k-1.
 ```
 
-The equality $d_p=q$ is impossible because $d_p$ is a one-position while
-$h^{(q)}=h^R$ begins at the zero-position $q$. Both cases give
+The equality $\operatorname{pos}(p)=q$ is impossible because
+$\operatorname{pos}(p)$ is a one-position while $h^{(q)}=h^R$ begins at the
+zero-position $q$. Both cases give
 
 ```math
 nr_p-uj_p=\delta+1-n.
@@ -2972,6 +2983,108 @@ V_1(z)=2\left(5^z-3\cdot2^{z-1}\right),
 \qquad
 \boxed{D\mid5^z-3\cdot2^{z-1}}.
 ```
+
+**Proof.** For a legal coprime singleton, R38 and R39 give
+
+```math
+f_\delta(\gamma)\equiv0,
+\qquad
+P_m(\gamma)\equiv0
+\pmod D,
+```
+
+while the canonical Knight unit satisfies
+
+```math
+\gamma^u\equiv2,
+\qquad
+2\gamma^z\equiv3
+\pmod D.
+```
+
+For integral polynomials $F,G$, the Sylvester adjugate gives an integral
+Bézout identity
+
+```math
+\operatorname{Res}(F,G)=A(X)F(X)+B(X)G(X)
+```
+
+for some $A,B\in\mathbb Z[X]$.  Apply this to
+$(f_\delta,X^u-2)$ and $(P_m,2X^z-3)$, then evaluate at $\gamma$ in
+$\mathbb Z/D\mathbb Z$.  This proves
+$D\mid R_\delta(u)$ and $D\mid V_m(z)$.
+
+The legal remainder range is $1\le\delta<z$, with
+$m=z-\delta$, and the coprime AB strip has $z<u$.  Hence
+
+```math
+\deg f_\delta=\delta+1\le z<u,
+\qquad
+\deg P_m=m<z.
+```
+
+The polynomial $X^u-2$ is irreducible over $\mathbb Q$ by Eisenstein at
+$2$, and $2X^z-3$ is irreducible by Eisenstein at $3$.  If either resultant
+vanished, the corresponding irreducible polynomial would share a complex
+root with, and therefore divide, the strictly lower-degree polynomial
+$f_\delta$ or $P_m$.  This is impossible, proving both nonvanishing claims.
+
+For any polynomial $F$, Landau's inequality gives
+$\mathcal M(F)\le\|F\|_2$.  Since the three displayed coefficients of
+$f_\delta$ are $1,-1,1$, and for $m\ge2$ the three displayed coefficients of
+$P_m$ are $2,-2,-3$ at distinct degrees,
+
+```math
+\mathcal M(f_\delta)\le\sqrt3,
+\qquad
+\mathcal M(P_m)\le\sqrt{17}.
+```
+
+Let $d=\delta+1$ and let $\alpha_1,\ldots,\alpha_d$ be the roots of the monic
+polynomial $f_\delta$.  The root-product formula and
+$|\alpha^u-2|\le3\max(1,|\alpha|)^u$ give
+
+```math
+\begin{aligned}
+|R_\delta(u)|
+&=\prod_{i=1}^d|\alpha_i^u-2|\\
+&\le3^d\mathcal M(f_\delta)^u\\
+&\le3^{\delta+1+u/2}.
+\end{aligned}
+```
+
+For $m\ge2$, let $\beta_1,\ldots,\beta_m$ be the roots of $P_m$.  Because
+the leading coefficient of $P_m$ is $2$,
+
+```math
+V_m(z)=2^z\prod_{j=1}^m(2\beta_j^z-3),
+\qquad
+\prod_{j=1}^m\max(1,|\beta_j|)
+=\frac{\mathcal M(P_m)}2.
+```
+
+Using $|2\beta^z-3|\le5\max(1,|\beta|)^z$ therefore yields
+
+```math
+\begin{aligned}
+|V_m(z)|
+&\le2^z5^m
+\left(\frac{\mathcal M(P_m)}2\right)^z\\
+&=5^m\mathcal M(P_m)^z\\
+&\le5^m17^{z/2}.
+\end{aligned}
+```
+
+Finally, $P_1(X)=2X-5$, so the same resultant product formula gives
+
+```math
+V_1(z)
+=2^z\left(2(5/2)^z-3\right)
+=2\left(5^z-3\cdot2^{z-1}\right).
+```
+
+Since $D=2^n-3^u$ is odd and $D\mid V_1(z)$, the factor $2$ is invertible
+modulo $D$, proving the displayed $m=1$ divisibility. $\square$
 
 ### R44 — Complete coprime singleton exclusion
 
@@ -3691,10 +3804,10 @@ If $J$ has $k$ rank intervals and $B_*=1+\max J$, then
 }
 ```
 
-If $M(Q_J)$ denotes the multiplicative Mahler measure,
+If $\mathcal M(Q_J)$ denotes the multiplicative Mahler measure,
 
 ```math
-M(Q_J)
+\mathcal M(Q_J)
 =
 \prod_{Q_J(\alpha)=0}\max(1,|\alpha|),
 ```
@@ -3705,7 +3818,7 @@ then also
 \boxed{
 |R_J(u)|
 \le
-3^{B_*}M(Q_J)^u.
+3^{B_*}\mathcal M(Q_J)^u.
 }
 ```
 
@@ -3761,14 +3874,14 @@ on the cycle cone. For general $J$, the Mahler route would give an
 asymptotic exclusion whenever
 
 ```math
-B_*\log_2 3+u\log_2M(Q_J)<(1-\epsilon)n
+B_*\log_2 3+u\log_2\mathcal M(Q_J)<(1-\epsilon)n
 ```
 
 for some fixed $\epsilon>0$. At the worst cap edge $B_*=z$ and
 $n/u<1.585$, this asks approximately for the strong uniform bound
 
 ```math
-M(Q_J)<1.5777.
+\mathcal M(Q_J)<1.5777.
 ```
 
 No such uniform Mahler bound is currently proved. The coefficient-norm and

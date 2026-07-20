@@ -1,7 +1,7 @@
 # ABC Layer 1 — Proof Sequence
 
 Date: 2026-07-06  
-Source: [`abc-layer1-results.md`](./abc-layer1-results.md)
+Source: [`abc-layer1-results.md`](../abc/layer1/abc-layer1-results.md)
 
 This note linearizes the Layer 1 results into a proof sequence suitable
 for the Layer 2 formalization.  It keeps the result-file notation and records
