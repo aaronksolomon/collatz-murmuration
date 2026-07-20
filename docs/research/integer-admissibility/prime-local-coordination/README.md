@@ -1,6 +1,6 @@
 # Prime-Local Coordination
 
-Status: active IA exploration program  
+Status: retained arithmetic module; governing role superseded by IA Directions 03
 Opened: 2026-07-18
 
 This workspace searches for the simplest exact obstruction that coordinates
@@ -12,11 +12,11 @@ representative-level constraints cannot coexist on one legal candidate.
 
 WU-R19--WU-R20 remove nonzero phase carry from the final positive-cycle branch
 and identify its canonical quarter split as a reciprocal cylinder contact.
-Accordingly, this workspace supplies the arithmetic endpoint of the current
-Occam target: reduce every admissible nonzero bridge to a bounded-rank cap or
-local circuit, then exclude it by the canonical R54 resultant $R_2$.
-RBN-R3--RBN-R4 now supply the exact tame off-diagonal decomposition and the
-clean modular factor-degree gate used by this arithmetic endpoint.
+Accordingly, this workspace preserves the arithmetic endpoint of the earlier
+Occam target. RBN-R10 has since closed the two-Knight family, while
+CBR-R2--CBR-R8 replace bounded-cap reduction as the governing IA entrance.
+The prime-local data and RBN-R3--RBN-R7 decompositions remain reusable on any
+canonical-boundary subfamily selected by IA Directions 03.
 
 The first phase is deliberately narrow.  It keeps the exhaustive E1 family of
 legal two-Knight-interval caps and changes the unit of observation from a row
@@ -26,19 +26,19 @@ is justified until that table distinguishes the simplest theorem candidates.
 ## Documents
 
 - [`prime-local-coordination-directions.md`](./prime-local-coordination-directions.md)
-  — governing objective, exact data model, theorem ladder, escalation gates,
-  and stop criteria.
+  — frozen 2026-07-18 module objective, exact data model, theorem ladder,
+  escalation gates, and stop criteria.
 - [`prime-local-coordination-work.md`](./prime-local-coordination-work.md) —
   active append-only program and computation ledger.
 - [`prime-local-coordination-emp-results.md`](./prime-local-coordination-emp-results.md)
   — exact finite prime-local refinement of the E1 two-Knight census.
 - [`../reciprocal-band-norm/reciprocal-band-norm-results.md`](../reciprocal-band-norm/reciprocal-band-norm-results.md)
-  — RBN-R3--RBN-R4 tame norm and factor-degree theorems, together with the
-  reciprocal-band results used by the geometric handoff.
+  — canonical RBN-R1--RBN-R12 theorem stack.
 - [`../resonant-extension/resonant-extension-results.md`](../resonant-extension/resonant-extension-results.md)
   — imported class-level master theorem.
 - [`../snapshots/ia-low-complexity-one-resultant-reframe-2026-07-18.md`](../snapshots/ia-low-complexity-one-resultant-reframe-2026-07-18.md)
-  — current cross-program proof path and audited PLC-E1 asymmetry.
+  — superseded cross-program proof path retained with the audited PLC-E1
+  asymmetry.
 - [`../constrained-rho-families/constrained-rho-families-results.md`](../constrained-rho-families/constrained-rho-families-results.md)
   and
   [`../constrained-rho-families/constrained-rho-families-emp-results.md`](../constrained-rho-families/constrained-rho-families-emp-results.md)

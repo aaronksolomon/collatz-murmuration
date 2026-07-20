@@ -11,7 +11,7 @@ raw artifact, reproducibility command, and boundary beyond which nothing is
 claimed.
 
 The governing strategy is
-[`IA Directions 02`](../directions/ia-directions-02.md).  Work provenance and
+[`IA Directions 03`](../directions/ia-directions-03.md).  Work provenance and
 unpromoted observations remain in
 [`central-bridge-work.md`](./central-bridge-work.md)
 and `working_data/central_bridge_falsification/`.

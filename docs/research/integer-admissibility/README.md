@@ -42,19 +42,31 @@
 
 **[`integer-admissibility-directions.md`](./integer-admissibility-directions.md)**
 
-Stable pointer to the active sequential direction epoch.  The current program
-targets full cycle exclusion through a repayment/closure dichotomy: sparse
-circuits with coefficientwise $3$-adic-unit impulses are handled by
-RBN-R8--RBN-R10, while the open structural arm must first separate circuits
-with coefficients divisible by $3$, then turn every remaining bridge into
-endpoint density or macroscopic height and force an
-RBN-R2/Green/rooted-loss contradiction.  Frozen
-direction epochs remain under [`directions/`](./directions/).
+Stable pointer to the active sequential direction epoch.  IA-03 starts from
+CBR-R2--CBR-R8: every least-period admissible coprime bridge has a canonical
+content-one boundary, full-support repayment, all-gap packing, and unit-free
+row-uniform support/height complexity.  The live closure branches are the
+CBR-R7 low-height octave ordering, the CBR-R6 isolated-versus-diffuse
+boundary-work problem, the CBR-R3 two-order high-rank problem, and the
+RBN-R12d noncoprime cyclotomic remainder.  Frozen direction epochs remain
+under [`directions/`](./directions/).
 
 **[`ia-current-debt-matrix.md`](./ia-current-debt-matrix.md)**
 
 Compatibility pointer to the active direction epoch, where current debts now
 live, and to the frozen pre-refactor debt matrix.
+
+### State packets and prompts
+
+**[`state-packets/`](./state-packets/)**
+
+Task-neutral, reusable mathematical state captures. The current capture is
+`ia-state-packet-02.md`; `ia-result-state-packet.md` is its predecessor.
+
+**[`prompts/`](./prompts/)**
+
+Prompt objects that combine state or context with a requested task. The
+legacy `ia-state-prompt-template.md` remains here as prompt provenance.
 
 ### Canonical AB-rooted constrained-$\rho$ module
 
@@ -68,13 +80,13 @@ neutral width-and-band computation.
 
 **[`prime-local-coordination/`](./prime-local-coordination/)**
 
-Downstream exploration of the canonical $R_2$ obstruction on the existing
-two-Knight family. PLC-E1 resolves every cap by prime power; its corrected
+Retained downstream exploration of the canonical resultant obstructions on
+the two-Knight family. PLC-E1 resolves every cap by prime power; its corrected
 finite census has both strict $a_p$/$b_p$ directions and hence no ordering.
 Every tested cap nevertheless has a prime power deficient for both
-resultants.  The $R_2$ proof remains first as the simplest sufficient gate;
-paired, complementary, and off-diagonal analysis is reserved unless that
-proof requires it.
+resultants. RBN-R10 now excludes this family on the hypothetical-cycle domain;
+the prime-local tables remain reusable evidence rather than the governing IA
+entrance.
 
 ### Reciprocal-band and local-norm round
 

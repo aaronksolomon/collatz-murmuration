@@ -5954,3 +5954,21 @@ Therefore:
 ### Current status
 
 The core Layer-2 proof debt is now closed modulo final proof hygiene: the upper-neighbor condition and the phase-to-index congruence should be promoted from repo-verified diagnostics to named lemmas/hypotheses in the theorem sequence.
+
+## 2026-07-19 — Entry 29 — Farey slope-gap symbol audit
+
+**Status:** notation correction only; L2-R32 unchanged.
+
+L2-R32 formerly used bare $\varepsilon=\lambda_*-\alpha$ for its local Farey
+slope gap. Since live theorem-facing notation now reserves bare $\varepsilon$
+for total Collatz row excess, the canonical result writes
+
+```math
+\delta_\lambda:=\lambda_*-\alpha,
+\qquad
+f(L)=\delta_\lambda L+\left\{\frac{kL}{m}\right\}.
+```
+
+All later proof steps in the result already use $\lambda_*-\alpha$ explicitly,
+so no hypothesis, inequality, or conclusion changes. Earlier entries retain
+the local $\varepsilon$ notation as append-only provenance.

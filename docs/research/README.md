@@ -16,7 +16,7 @@ Topic subfolders (each has its own `README.md`):
 |---|---|
 | `ab-minimax/` | AB minimax theorem, H2 neighborhood proofs, algebraic formalization |
 | `cycle-bounds/` | Core cycle framework, integer criterion, finite cycle-length bounds |
-| `integer-admissibility/` | IA directions, canonical AB-rooted constrained-$\rho$ families, L1B/L5 work, floor-phase selector, terminal-carry rigidity, and ABC obstruction modules |
+| `integer-admissibility/` | IA-03 directions, canonical full-support boundary/repayment reduction, reciprocal-band arithmetic, constrained-$\rho$ families, selector modules, and predecessor ABC work |
 | `integer-supply/` | Integer supply programs, cylinder/tail-cap programs, scored cross-domain dashboard; ABC Archimedean (A) thread; historical Step 3 predecessor to IAP |
 | `rho-cascade/` | Shifted-$\rho$ dyadic cascade, Haar recurrences, modular divisibility probes |
 | `rho-local-ladder/` | Fixed-row $\rho_{\min}$ local-ladder conjecture, RLL proof program, selector/Green kernel work, IA interface |
@@ -169,13 +169,15 @@ Topic subfolders (each has its own `README.md`):
 - `integer-admissibility/archive/integer-admissability-program-directions.md`
   preserves the archived general IAP directions document (2026-06-26); the
   filename retains its historical misspelling.
-- `integer-admissibility/integer-admissibility-directions.md` is the canonical
-  accepted IA directions file after the 2026-07-18 resonant-extension program
-  reset.
+- `integer-admissibility/integer-admissibility-directions.md` is the stable
+  pointer to active IA Directions 03, whose current residual begins with
+  CBR-R2--CBR-R8 full-support repayment and unit-free boundary complexity.
 - `integer-admissibility/ia-current-debt-matrix.md` is the compact live status
-  register for the proved class-level master package, remaining
-  representative-level debts, first-loss localization, higher-rank
-  arithmetic, bounded-complexity reduction, and optional modules.
+  pointer to IA-03's four live debts and the frozen pre-refactor matrix.
+- `integer-admissibility/central-bridge/` contains CBR-R1--CBR-R8: canonical
+  boundary extraction and inversion, nested layers, positive/full-support
+  repayment, all-gap packing, boundary energy, low-height octave ordering,
+  and unit-free row-uniform boundary complexity.
 - `integer-admissibility/resonant-extension/` is the accepted organizing
   framework and master-theorem workspace.  RE-R1--RE-R6 prove its class-level
   obstruction/carry, splitting, lifted-height, quotient, and weighted
@@ -185,12 +187,14 @@ Topic subfolders (each has its own `README.md`):
   Occam-ordered search for the canonical $R_2$ one-resultant obstruction on
   the legal two-Knight family; complementary and off-diagonal routes are
   fallbacks.
-- `integer-admissibility/reciprocal-band-norm/` contains the current
-  cross-front round in one work ledger and one results file. RBN-R1--RBN-R5
-  prove the all-root reciprocal-cut band, sliding closure measure, tame
-  distinguished-root norm decomposition, clean factor-degree criterion, and
-  corrected paired residue-field separation; the repayment-span/complexity
-  connector remains open.
+- `integer-admissibility/reciprocal-band-norm/` contains the completed
+  RBN-R1--RBN-R12 theorem stack: reciprocal cuts, sliding closure measure,
+  prime-local and off-diagonal norm structure, exact repayment quotients,
+  coefficientwise-unit sparse-span bounds, uniform two-Knight exclusion,
+  endpoint compression, and noncoprime reduced blocks.
+- `integer-admissibility/state-packets/ia-state-packet-02.md` is the current
+  task-neutral theory handoff through RBN-R12 and CBR-R8, with normalized symbols
+  and explicit italicized derivation lines for significant proved results.
 - `integer-admissibility/wall-unification/` is the proved lift, carry,
   first-loss, Hensel, and binary-to-ternary localization source through
   WU-R18, plus WU-R19 global carry-free and WU-R20 reciprocal

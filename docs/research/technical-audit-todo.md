@@ -32,13 +32,13 @@ verified.
 
 - [x] **TA-001 — SP-R28/SP-R29 certificate provenance and theorem scope.**
   Added and completed 2026-07-19.  The certified population is now identified
-  as the 19 audited positive-$D$ canonical convergent rows with
+  as the 19 certified positive-$D$ canonical convergent rows with
   $4\le n\le10000$.  The certificate records 26 observed states, 7 admitted
   bad edges, maximum bad-edge span 4, and 109 candidate edges split into 107
   admitted and 2 rejected unobserved gap-factor transitions.  The later
   `floor_phase` artifact is explicitly identified as a separate
   $n=24727$ checkpoint, not as SP-R28 provenance.  SP-R29 now states its
-  certificate-bound scope and the direct terminal-boundary audit.
+  certificate-bound scope and the direct terminal-boundary verification.
 
 - [x] **TA-002 — RBN-R9 coefficient hypothesis and dependency ripple.**
   Added and completed 2026-07-19.  RBN-R8/RBN-R9 now require every nonzero
@@ -120,6 +120,20 @@ verified.
   Markdown scan also repaired the two malformed existential quantifiers in
   SP-R15 and found no additional instances of these malformed patterns.
 
+- [x] **TA-035 — IA-03 notation and state-packet ripple.** Added and completed
+  2026-07-19.  Checked active IA directions, navigation, workspace READMEs,
+  the debt pointer, and the July 19 primer against the verified symbol and
+  theorem state.  Superseded IA-02/prime-local governing summaries now point
+  to IA-03. Created `state-packets/ia-state-packet-02.md` as the successor to
+  `ia-result-state-packet.md`, seeded it from the legacy prompt template,
+  adopted the Resonant Extension framework, normalized row-excess and Mahler
+  notation, imported
+  RBN-R1--RBN-R12 and CBR-R1--CBR-R8/CBR-C1 with corrected PLC-E1 counts,
+  moved historical vocabulary and population genealogy to
+  `state-packets/ia-state-provenance-02.md`, and supplied standalone italicized
+  `By` lines for significant proved and imported results. The prompts README
+  now makes that derivation line a requirement for future packets.
+
 ## 2. Findings Discovered During The Symbol Scan
 
 - [x] **TA-031 — WU rounding-error/row-excess base-symbol collision.** Added
@@ -154,11 +168,9 @@ verified.
 ## 3. Symbol And Glossary Audit
 
 - [x] **TA-013 — Epsilon policy.** Added 2026-07-19.  Reconciled the current
-  uses of $\epsilon$ and $\varepsilon$.  The glossary currently describes
-  $\varepsilon$ as both a locally reusable small parameter and row excess,
-  while $\epsilon$ is also used for the parent-anchor clearance parameter.
-  uses.  Bare $\varepsilon$ now means total row excess,
-  $\bar\varepsilon$ means normalized slope excess, and $\epsilon$ is local.
+  uses of $\epsilon$ and $\varepsilon$.  Bare $\varepsilon$ now means total
+  row excess, $\bar\varepsilon$ means normalized slope excess, and $\epsilon$
+  is local.
   Live row-excess and cycle-bound sources were normalized; historical aliases
   remain documented rather than rewritten.
 
@@ -169,28 +181,22 @@ verified.
   $R_2(Q)$, and $R_3(Q)$ with those distinctions explicit.
 
 - [x] **TA-015 — Prime-local depth notation.** Added 2026-07-19.  Added and
-  cross-check $a_p$, $b_p$, and $d_p$, including truncation at
+  cross-checked $a_p$, $b_p$, and $d_p$, including truncation at
   $p^e\parallel D$ and the hypotheses under which the exact local formulas
   hold.  The entries state truncation at $p^e\parallel D$ and separate the
   unconditional definitions from the tame $p\nmid un$ formulas.
 
 - [x] **TA-016 — Dual repayment quotient.** Added 2026-07-19.  Added $C_Q$ next
-  to $B_Q$ in the glossary and verify sign, quotient ring, degree convention,
+  to $B_Q$ in the glossary and verified sign, quotient ring, degree convention,
   and the formula involving $W_3$.  The glossary records degree $<n$, the
   quotient modulo $X^n-3$, and $DC_Q=-[QW_3]_{X^n=3}$.
 
 - [x] **TA-017 — Mahler-measure notation and collision.** Added 2026-07-19.
-  Standardize polynomial Mahler measure as $\mathcal M(Q)$ in live results,
-  reserve $M$ and $M(L)$ for bridge height where applicable, and document
-  retained historical uses of $M(Q)$ rather than silently changing archived
-  provenance.  Live theorem and empirical sources now use $\mathcal M(P)$;
+  Live theorem and empirical sources now use $\mathcal M(P)$;
   $M(n,u)$ and $M(L)$ remain minimax/height symbols, and archived ledgers are
-  untouched.
+  untouched with their historical $M(Q)$ alias documented.
 
 - [x] **TA-018 — Whole-glossary collision scan.** Added 2026-07-19.  Scanned
-  TA-005 and TA-013--TA-017, scan every live theorem-facing result file against
-  `symbol-glossary.md`.  Record remaining same-symbol/different-meaning uses,
-  unglossed central symbols, subscript collisions, and deprecated aliases;
   the live theorem-facing result and result-index files after the focused
   repairs.  TA-031--TA-034 record and close the additional direct collisions.
   Missing central selector symbols $\Pi_p,r_Q,\tau_p,\eta_m,\eta_m^\pm$ and
@@ -273,7 +279,7 @@ highlighted result was reviewed.
 
 Current on 2026-07-19:
 
-- 22 completed audit/repair items;
+- 23 completed audit/repair items;
 - 0 concrete open mathematical or documentation findings;
 - 0 focused symbol/glossary tasks; and
 - 12 family-level coverage and consistency tasks.

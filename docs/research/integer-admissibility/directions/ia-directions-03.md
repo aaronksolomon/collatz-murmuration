@@ -147,4 +147,4 @@ slower explicit-checkpoint cadence.
 - [Central bridge empirical results](../central-bridge/central-bridge-emp-results.md)
 - [Theory result index](../../theory-result-index.md)
 - [RBN results](../reciprocal-band-norm/reciprocal-band-norm-results.md)
-- [IA result-state packet](../prompts/ia-result-state-packet.md)
+- [IA state packet 02](../state-packets/ia-state-packet-02.md)

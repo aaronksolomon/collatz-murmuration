@@ -1,7 +1,8 @@
 # Prime-Local Coordination Directions
 
 Date: 2026-07-18  
-Status: active exploration directions; no new theorem claimed
+Status: frozen module directions; superseded as governing strategy by IA
+Directions 03 on 2026-07-19; no new theorem claimed
 
 ## 1. Objective
 

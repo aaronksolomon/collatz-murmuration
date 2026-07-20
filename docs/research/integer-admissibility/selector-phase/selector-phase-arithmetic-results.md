@@ -327,7 +327,7 @@ then
 *By SP-R15: $s=0$ would force $r=0$, while for $1\le s<L$ one has
 $[-sD]_M=M-sD\ge D>r$.*
 
-**Status:** Proved sufficient lemma.  It closed none of the audited
+**Status:** Proved sufficient lemma. It closed none of the tested
 theorem-scope rows and is not a primary route.
 
 ## Terminal-carry finite certificate
@@ -515,24 +515,24 @@ similarly named certificate under `working_data/floor_phase/` is from a later,
 larger frontier run (it is byte-identical to the saved $n=24727$ checkpoint)
 and is not the SP-R28 artifact.
 
-### SP-R29 — Audited Terminal Boundary Exclusion
+### SP-R29 — Finite Terminal Boundary Exclusion
 
-Each of the `19` positive-$D$ canonical convergent rows in the finite scope
-audit for $4\le n\le10000$ has
+Each of the `19` positive-$D$ canonical convergent rows in the SP-R28
+certificate scope $4\le n\le10000$ has
 
 ```math
 \mathcal M_{p^*}=\varnothing.
 ```
 
-*By SP-R24--SP-R27, a hit forces a terminal zero- or top-boundary pair.  The
-row-level audit computes both exact boundary flags and finds both equal to zero
-on every audited row.  It also verifies the implemented row hypotheses and the
-SP-R28 certificate-bound applicability conditions row by row; SP-R24--SP-R27
-are imported as proved results, not replaced by hard-coded audit flags.*
+*By SP-R24--SP-R27, a hit forces a terminal zero- or top-boundary pair. The
+row-level verifier computes both exact boundary flags and finds both equal to
+zero on every certified row. It also verifies the implemented row hypotheses
+and SP-R28 certificate-bound applicability row by row; SP-R24--SP-R27 are
+imported as proved results, not replaced by hard-coded flags.*
 
-**Status:** Computer-assisted proved in the exact SP-R28 audited scope only.
+**Status:** Computer-assisted proved in the exact SP-R28 certified scope only.
 
-Scope-audit verifier:
+Scope verifier:
 
 ```bash
 uv run python tools/audit_theorem_scope.py \
@@ -759,17 +759,17 @@ check $X\equiv5\pmod{64}$.*
 
 ## Withheld claims and open interfaces
 
-The source audit found the following claims named as proved in the older
+The source review found the following claims named as proved in the older
 theory-library table but not supported by a completed derivation at their
 working-note source.  They receive no SP result code until reconciled.
 
-| Claim | Canonical audit status | Reason |
+| Claim | Canonical status | Reason |
 |---|---|---|
 | D3.5 adjacent-transition classification | Withheld | The source still labels its local proof as required and leaves transition matching among the immediate tasks. |
 | Reduced-gap D3 criterion as a theorem | Withheld | Exact diagnostic form exists, but the harmful-middle hypotheses and endpoint margins are not closed. |
 | L5B high-endpoint branch as a global theorem | Conditional only | Local endpoint algebra is available; theorem-scope suffix and D3 routing remain open. |
 | General D1 endpoint dominance | Withheld outside $h_p=0$ | SP-R31 proves the exact floor-minimum primary case only. |
-| Universal terminal boundary exclusion | Not claimed | SP-R29 is limited to the 19 audited positive-$D$ canonical convergent rows with $n\le10000$. |
+| Universal terminal boundary exclusion | Not claimed | SP-R29 is limited to the 19 certified positive-$D$ canonical convergent rows with $n\le10000$. |
 
 ## Provenance map
 

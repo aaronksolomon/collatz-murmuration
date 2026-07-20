@@ -659,7 +659,7 @@ the remaining all-bridge problem.
 
 The exact original prompt is unavailable.  The surviving chat export records
 the intended direction closely: start from the task-neutral
-`prompts/ia-result-state-packet.md` and attempt the repayment-span dichotomy
+`state-packets/ia-result-state-packet.md` and attempt the repayment-span dichotomy
 
 ```math
 \text{isolatable repayment}

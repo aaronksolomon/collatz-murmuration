@@ -29,15 +29,13 @@ the Hensel-skeleton proposal remains undefined until its state, break, cost,
 row family, and asymptotic target are specified.
 
 WU-R19--WU-R20 prove global phasewise lift-zero/zero carry and reciprocal
-quarter-cylinder contact on the final positive-cycle branch.  The corrected
-PLC-E1 local depths do not order $R_2$ and $R_3$; $R_2$ remains first only as
-the simplest sufficient R54 gate.  RBN-R1--RBN-R5 now add an all-root
-reciprocal band, sliding closure mass, tame norm decomposition, clean
-factor-degree gate, and corrected paired residue-field separation.  The
-accepted current path is therefore a repayment-span or equivalent
-general-bridge complexity reduction followed by $R_2$ nondivisibility,
-starting with the factor-degree criterion and retaining the finite
-common-prime paired-killer pattern as a symmetric residual target.
+quarter-cylinder contact on the final positive-cycle branch. The corrected
+PLC-E1 local depths do not order $R_2$ and $R_3$. RBN-R1--RBN-R12 add the
+reciprocal band, sliding closure mass, prime-local decomposition, exact
+repayment quotients, coefficientwise-unit sparse bounds, and uniform
+two-Knight exclusion. CBR-R2--CBR-R8 then supersede the earlier bounded-cap
+reduction as the governing entrance: the active IA-03 residual is a
+full-support canonical boundary with unit-free support/height complexity.
 
 The master audit then proved that the obstruction, carry, triangular
 monodromy, candidate Green source, rooted numerator, and Knight character are
@@ -56,11 +54,10 @@ $2^{-L}$, not a second independent class.
   canonical RE-R1--RE-R6 master-module theorems and remaining interfaces.
 - [`resonant-extension-work.md`](./resonant-extension-work.md) — active
   append-only audit and development ledger.
-- [`../prompts/ia-state-prompt-template.md`](../prompts/ia-state-prompt-template.md)
-  — predecessor self-contained handoff packet through RBN-R4 and ER13/PLC-E1;
-  use the current numbered successor when available.
+- [`../state-packets/ia-state-packet-02.md`](../state-packets/ia-state-packet-02.md)
+  — current self-contained handoff packet through RBN-R12 and CBR-R8.
 - [`../reciprocal-band-norm/`](../reciprocal-band-norm/)
-  — contained work ledger and canonical RBN-R1--RBN-R5 results for the
+  — contained work ledger and canonical RBN-R1--RBN-R12 results for the
   current cross-front theory round.
 - [`../snapshots/ia-low-complexity-one-resultant-reframe-2026-07-18.md`](../snapshots/ia-low-complexity-one-resultant-reframe-2026-07-18.md)
   — dated proof-path refinement with a now-superseded finite-depth ordering;

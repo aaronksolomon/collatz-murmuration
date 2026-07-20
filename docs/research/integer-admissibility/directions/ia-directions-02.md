@@ -253,6 +253,6 @@ checkpoint.
 - [RBN work ledger](../reciprocal-band-norm/reciprocal-band-norm-work.md)
 - [RBN canonical results](../reciprocal-band-norm/reciprocal-band-norm-results.md)
 - [Central bridge work](../central-bridge/central-bridge-work.md)
-- [IA result-state packet](../prompts/ia-result-state-packet.md)
+- [IA result-state packet](../state-packets/ia-result-state-packet.md)
 - [Archived preceding direction](./ia-directions-01.md)
 - [Archived prior debt matrix](../archive/ia-debt-matrix-through-2026-07-19.md)

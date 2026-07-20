@@ -5,7 +5,7 @@ Date: 2026-07-19
 Status: compatibility pointer; no longer a live debt matrix
 
 Current IA debts are embedded in the
-[`active direction epoch`](./directions/ia-directions-02.md#5-active-debts).
+[`active direction epoch`](./directions/ia-directions-03.md#4-live-debts).
 
 The former live matrix is frozen at
 [`archive/ia-debt-matrix-through-2026-07-19.md`](./archive/ia-debt-matrix-through-2026-07-19.md).

@@ -55,9 +55,9 @@ resonant-extension reset snapshot.
 
 - [`prompts/ia-wall-2026-07-17.md`](./prompts/ia-wall-2026-07-17.md) —
   preserved original theory packet that elicited the initial return.
-- [`../prompts/ia-state-prompt-template.md`](../prompts/ia-state-prompt-template.md)
-  — direction-neutral current state packet to which a fresh task can be
-  appended.
+- [`../state-packets/ia-state-packet-02.md`](../state-packets/ia-state-packet-02.md)
+  — direction-neutral current state packet, to be combined with a separate
+  prompt task.
 - [`closure-gap-results.md`](./closure-gap-results.md) — canonical residue,
   carry-alphabet, and closure-gap recurrence.
 - [`../constrained-rho-families/constrained-rho-families-results.md`](../constrained-rho-families/constrained-rho-families-results.md)

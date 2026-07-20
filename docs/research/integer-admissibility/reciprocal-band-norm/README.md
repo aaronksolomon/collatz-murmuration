@@ -15,7 +15,7 @@ topic into the resonant-extension master audit.
   append-only theory ledger, including its compact handoff seed, received
   synthesis, claim audit, and open repayment/classifier program.
 - [`reciprocal-band-norm-results.md`](./reciprocal-band-norm-results.md) — the
-  standalone statements and proofs of RBN-R1--RBN-R5.
+  standalone statements and proofs of RBN-R1--RBN-R12.
 
 ## Scope
 
@@ -24,8 +24,12 @@ an asymptotically linear band of every-root cuts and attach an exact positive
 sliding closure measure.  RBN-R3--RBN-R5 give the tame distinguished-depth
 decomposition, the clean factor-degree sufficient criterion for the canonical
 $R_2$ obstruction, and the corrected paired residue-field separation.
+RBN-R6--RBN-R12 identify the factor-degree gate's modulus-prime vacuity,
+construct the exact integral and dual repayment quotients, prove the
+coefficientwise-unit sparse-span bounds, exclude every two-Knight cap on the
+hypothetical-cycle domain under the stated Hercher--Barina import, compress
+plateau endpoints, and isolate the noncoprime reduced blocks.
 
-None of these results proves a positive-cycle contradiction.  The remaining
-cross-front target is a theorem-defined repayment span or another exact
-complexity reduction that places every nonzero legal bridge in an arithmetic
-family controlled by RBN-R3--RBN-R5.
+RBN-R10 closes the two-Knight family but does not prove full cycle exclusion.
+The canonical-boundary residual and current closure debts are stated in IA
+Directions 03 and CBR-R2--CBR-R8.
