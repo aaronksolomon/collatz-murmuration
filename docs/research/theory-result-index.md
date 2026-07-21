@@ -149,7 +149,7 @@ Source:
 [`resonant-extension-results.md`](integer-admissibility/resonant-extension/resonant-extension-results.md).
 
 - **Cyclic obstruction and canonical carry class (RE-R1).** — *Proved.*  For
-  $D>0$,
+  $1\le u<n$ and $D>0$,
 
   ```math
   \mathfrak o(w):=[\mathbf w]\in\operatorname{coker}A_w,
@@ -162,8 +162,9 @@ Source:
   distinguished $2$-adic representative.  An explicit cokernel character
   sends $\mathfrak o(w)$ to $\rho(w)\bmod D$.
 
-- **Integral splitting of triangular monodromy (RE-R2).** — *Proved.*  The
-  filtered integral extension represented by
+- **Integral splitting of triangular monodromy (RE-R2).** — *Proved in the
+  same $1\le u<n$, $D>0$ domain.*  The filtered integral extension represented
+  by
 
   ```math
   M_w=
@@ -1949,7 +1950,7 @@ Canonical source:
   integer-admissible record.  The latter makes the A1 admissibility implication
   and B3 packing counts vacuous rather than positive evidence.
 
-- **Canonical boundary isomorphism and legality decoder (CBR-R2).** —
+- **Canonical boundary reconstruction and legality (CBR-R2).** —
   *Proved for coprime positive-$D$ rows in the IA strip $0<z<u$.*  The dyadic
   Knight profile has a unimodular boundary map $\partial_u$ with an explicit
   cumulative-sum inverse.  Its canonical polynomial $Q_L^\partial$ has
@@ -2013,6 +2014,158 @@ Canonical source:
 
   In particular, $M(L)=1$ forces $K(L)=\Omega(u/\log u)$.  No
   coefficientwise $3$-adic-unit hypothesis is required.
+
+- **Low-height normal forms and exact span contraction (CBR-R9).** — *Proved
+  under the displayed CBR-R2 hypotheses; integral and positivity conclusions
+  have their stated additional assumptions.*  The $M=1,2$ canonical
+  boundaries are exact one- and two-layer endpoint circuits.  Under
+  admissibility, every zero-source span contracts to
+
+  ```math
+  2^{\alpha_i}y_i-3^{m_{i+1}}y_{i+1}=q_{s_{i+1}}.
+  ```
+
+  The cyclic rank-$K$ matrix has determinant $D$, Smith form
+  $\operatorname{diag}(1,\ldots,1,D)$, exact binary/ternary residue pins, and
+  adjacent gcd dividing the intervening source.  In the positive low-height
+  branch it gives an exact signed $K$-factor closure product.
+
+- **Knight-chord determinants and prime resonance (CBR-R10).** — *Proved for
+  every coprime positive-$D$ CBR row.*  A length-$k$ endpoint chord factors
+  modulo $D$ through
+  $D_k^{\mathrm{ch}}=2^{N_k^{\mathrm{ch}}}-3^{j_k^{\mathrm{ch}}}$, and
+
+  ```math
+  \gcd(D,D_k^{\mathrm{ch}})
+  \mid\gcd(2^k-1,3^k-1).
+  ```
+
+  The restriction holds at full prime-power depth, not merely at the level of
+  prime support.
+
+- **Rational chord blocks and all-chord octave discrepancy (CBR-R11).** —
+  *Proved whenever the rational canonical-boundary repayment is
+  coefficientwise positive.*  Every physical Knight chord has an exact
+  determinant/translation identity, and its inverse-boundary vector obeys
+
+  ```math
+  \left|
+  \log_2\frac{\widetilde U_{r+k}}{U_r}-\frac ku
+  \right|<\varepsilon_{n,u}.
+  ```
+
+  This applies to positive nonintegral residuals; admissibility is needed only
+  to upgrade the associated rational coordinates to positive odd integers.
+
+- **Rank-one span obstruction and partial-depth rigidity (CBR-R12).** —
+  *Proved for every CBR-R9 contracted system; no boundary-admissibility
+  assumption.*  At every $p\mid D$,
+  the contracted matrix has rank $K-1$ modulo $p$, with one-dimensional
+  left and right kernels whose nonzero vectors have full coordinate support.
+  If the distinguished depth $d_p=v_p(G_D)$ is below $e=v_p(D)$, every
+  contracted numerator coordinate has valuation exactly $d_p$.  Integrality
+  is equivalent to divisibility by $D$ of the explicit scalar elimination
+  numerator $\Theta_0^{\mathrm{span}}(\mathbf q)$.
+
+- **Exact positive span-area identity and rearrangement bound (CBR-R13).** —
+  *Exact identities proved for coefficientwise positive rational repayment;
+  integral bounds proved for positive integral repayment.*  With
+  $\alpha=2^{1/u}$ and $\sigma_i=r_{s_i}$,
+
+  ```math
+  \sum_i\alpha^{\sigma_i}y_i3^{m_i}
+  \left(\Lambda_{n,u}^{m_i/u}-1\right)
+  =2^M\left[1-(\alpha-1)\mathcal A_\alpha(L)\right].
+  ```
+
+  Weighted coarea and rearrangement give a rank-sensitive upper bound and a
+  span-sensitive lower bound, including the explicit inequality CBR-R13.9.
+
+- **CRT amplitude pins and neutral-segment restrictions (CBR-R14).** —
+  *Proved for every positive integral CBR-R9 contracted system, with the
+  stated low-height source alphabets.*  The two adjacent mixed-radix pins
+  define a least positive amplitude $\mu_i$ and yield the exact
+  pin–rearrangement necessary inequality.  Adjacent unit amplitudes admit
+  only three transition motifs; an $M=1$ circuit cannot be all-unit and has
+  no nonempty proper neutral segment.  The only two-internal-source neutral
+  motif for $M=2$ is $(A,m,q_1,q_2)=\pm(1,1,3,-2)$.
+
+- **Exact chord order and low-cardinality coset criteria (CBR-R15).** —
+  *Proved for every coprime positive-$D$ CBR row and every $p\mid D$.*  The
+  Knight subgroup is
+  $\mathsf K_p=\langle\overline\gamma_p\rangle=\langle2,3\rangle$, with
+  order
+  $o_p^{\mathrm K}=\operatorname{lcm}(\operatorname{ord}_p(2),
+  \operatorname{ord}_p(3))$.  A chord is resonant exactly when its length is
+  divisible by this order.  Anchored one-chord and homogeneous two-chord
+  relations satisfy the exact multiplicative-coset tests CBR-R15.5--R15.6;
+  equal-length cancellation occurs exactly when $o_p^{\mathrm K}$ is even.
+
+- **Exact pin-lift system and gap quantization (CBR-R16).** — *Proved for
+  every positive integral CBR-R9 contracted system.*  Writing each amplitude
+  as its least adjacent CRT representative plus
+  $\mathcal N_i^{\mathrm{pin}}t_i$ produces a second cyclic mixed-radix
+  system with determinant $D$.  The actual-oriented base gap obeys
+
+  ```math
+  \mathfrak G_0+\sum_iW_i^{\mathrm{lift}}t_i=0,
+  \qquad
+  W_i^{\mathrm{lift}}\ge
+  18(\Lambda_{n,u}^{1/u}-1).
+  ```
+
+  Hence an integral repayment has either $\mathfrak G_0=0$ or
+  $\mathfrak G_0\le-18(\Lambda_{n,u}^{1/u}-1)$.
+
+- **Defect-block propagation and bounded-window determination (CBR-R17).**
+  — *Proved for every positive integral CBR-R9 contracted system.*  The sign
+  of each pin-lift defect forces a correction on a specified adjacent
+  amplitude.  Corrections propagate through every zero-defect block in an
+  explicit primitive power-of-two/power-of-three profile, giving the signed
+  lower bound $\mathfrak L_1^{\mathrm{pin}}$ and the exact exclusion
+  $\mathfrak G_0+\mathfrak L_1^{\mathrm{pin}}>0$.  Vanishing of all defects
+  is equivalent to the adjacent CRT minima themselves forming the exact
+  integral solution.  Radius-$r$ two-sided windows determine every amplitude
+  once
+
+  ```math
+  6^r>\frac{2^M}{3(\Lambda_{n,u}^{1/u}-1)}.
+  ```
+
+- **Low-height closest-row theorem (CBR-R18).** — *Proved for every
+  coprime, least-period, integer-admissible nonzero legal bridge in the
+  positive-$D$ CBR domain with $M(L)\le2$.*  Positive repayment gives
+  $x_{\min}\ge u/2^M$.  Torus closure handles $M=1$; for $M=2$, exact span
+  cost, source divisibility, and layer-area incidence give
+
+  ```math
+  0<\varepsilon_{n,u}<1,
+  \qquad
+  n=\lceil u\log_2 3\rceil.
+  ```
+
+- **Closest-row grammar and span-locality bounds (CBR-R19).** — *Proved
+  under CBR-R18, with the all-row estimate importing Gouillon's RBN-R9.3
+  bound.*  For $u\ge67$, the lower-mechanical word has isolated zeroes and
+  one-runs of length at most two.  Every span satisfies
+
+  ```math
+  m_i3^{m_i}(\Lambda_{n,u}^{1/u}-1)\le4.
+  ```
+
+  Nonconvergent rows have $m_{\max}\le2\log_3u+O(1)$ directly; Gouillon's
+  bound gives $m_{\max}=O(\log u)$ and $K=\Omega(u/\log u)$ throughout the
+  closest-row low-height domain.
+
+- **Exact counterexamples to the universal span–pin target (CBR-C2).** —
+  *Computer-assisted proved on the 5,874-record CBR-E2 sampled domain.*
+  Exact CRT minima and certified algebraic-root sign evaluation give 5,844
+  positive and 30 negative rearranged span–pin gaps.  Hence the provisional
+  universal strict inequality in IA-03 Section 9 is false for legal
+  low-height bridges.  Restoring actual Knight exponents rescues eight but
+  leaves 22 negative height-two cases on rows $(46,29)$ and $(65,41)$.
+  Zero nonempty proper neutral contracted segments occur in the full panel.
+  The result does not assert integer admissibility of any sampled residual.
 
 ### 3.2 Triangular address and shadow
 

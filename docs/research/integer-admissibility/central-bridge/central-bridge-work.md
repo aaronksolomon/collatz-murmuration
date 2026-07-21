@@ -458,3 +458,499 @@ The computation therefore exposes strong denominator-row heterogeneity but
 does not supply an admissible bridge or a new theorem.  The factual two-run
 comparison and complete artifact links are in
 `working_data/central_bridge/cbr_r7_low_height_multi_run_summary.md`.
+
+## Entry 12: Low-Height Rigidity Theory Return And Audit
+
+**Status: audited 2026-07-20; exact claims promoted as CBR-R9--CBR-R11.**
+
+The complete received synthesis is preserved byte-for-byte as the dated
+[`low-height rigidity theory snapshot`](./snapshots/central-bridge-low-height-rigidity-theory-return-2026-07-20.txt).
+It uses the completed CBR-E2 panels to isolate the positive low-height
+repayment residual and proposes exact span, chord, and octave reductions.
+
+The audit checked every theorem-level claim against CBR-R2, CBR-R4--CBR-R7,
+RBN-R7, and the canonical symbol glossary.  The following exact mathematics
+survived and is now proved in
+[`central-bridge-results.md`](./central-bridge-results.md):
+
+- **CBR-R9:** the $M=1,2$ nested-layer normal forms; exact contraction of all
+  zero-source spans to a cyclic rank-$K$ integral circuit; determinant $D$,
+  Smith form $\operatorname{diag}(1,\ldots,1,D)$, mixed-radix pins, adjacent
+  gcd restriction, and signed $K$-term closure;
+- **CBR-R10:** exact Knight-chord determinants and the prime-power resonance
+  bound
+  $\gcd(D,D_k^{\mathrm{ch}})\mid\gcd(2^k-1,3^k-1)$; and
+- **CBR-R11:** the rational chord-block identity and all-chord octave
+  discrepancy for every coefficientwise positive rational repayment, without
+  assuming exact boundary integrality.
+
+Notation and scope were repaired during promotion.  The canonical dyadic
+profile is $d_r(L)$, not the received $c_r$; Knight height is
+$H_r^{\mathrm K}(L)$; total row excess is $\varepsilon_{n,u}$; the received
+$A_i$ was replaced by the local span exponent $\alpha_i$ because $A_i$ is the
+mechanical rooted numerator; and the received $\kappa_k,N_k,D_k$ were replaced
+by $j_k^{\mathrm{ch}},N_k^{\mathrm{ch}},D_k^{\mathrm{ch}}$ to avoid collision
+with carry sources and the row denominator.  The integral rank-$K$ circuit
+applies only when $B_{Q_L^\partial}$ is integral.  CBR-R11 instead uses the
+always-existing rational repayment $D^{-1}[Q_L^\partial W_2]$, so it applies
+directly to the positive sampled residual; only a true admissible bridge
+upgrades its rational coordinates to positive odd integers.
+
+The received exclusion program remains conjectural and is retained here
+without promotion:
+
+1. classify the short-edge transition grammar for the exact maps in CBR-R9,
+   retaining the pair $(m_i,m_{i+1})$, $\nu_i$, source type, signs, residues,
+   positivity, and ratio monotonicity;
+2. prove a dense short-edge no-cycle theorem forcing a controlled population
+   of long repayment spans;
+3. prove an $M=1$ paired-chord cancellation theorem from CBR-R10;
+4. localize every exceptional shared prime to the order spectrum of the
+   actual layer-chord lengths; and
+5. combine CBR-R9 and CBR-R11 into a low-height integral-octave rigidity
+   theorem.
+
+The received compute recommendation is also retained: enrich the existing
+positive residual records with contracted tuples
+$(m_i,m_{i+1},\nu_i,\alpha_i,q_{s_{i+1}})$, short-edge frequencies, nested
+layer interval lengths, $D_k^{\mathrm{ch}}$ and
+$\gcd(D,D_k^{\mathrm{ch}})$, shared-prime/order-spectrum incidence, exact
+octave discrepancies, and the signed factors of CBR-R9.10.  This entry does
+not launch that computation or promote the proposed ordering into canonical
+directions.
+
+## Entry 13: Structured Low-Height Residual Enrichment
+
+**Status: specification accepted; implementation beginning 2026-07-20.**
+
+The next computation reuses every coefficientwise positive record from both
+completed CBR-E2 panels; it does not generate new bridges.  For each record it
+will reconstruct the CBR-R9 contracted source cycle, retain the ordered tuples
+
+```math
+(m_i,m_{i+1},\nu_i,\alpha_i,q_{s_{i+1}}),
+```
+
+the exact signed closure factors, and aggregate the short-edge transition
+types.  It will independently reconstruct every linear interval in the
+$M=1$ layer or the two nested $M=2$ layers and retain its length,
+$D_k^{\mathrm{ch}}$, and $\gcd(D,D_k^{\mathrm{ch}})$.
+
+For every prime dividing a positive residual's $G_D>1$, the panel will test
+whether that prime occurs in the order spectrum of at least one actual layer
+chord, equivalently whether both $2^k\equiv1$ and $3^k\equiv1\pmod p$ for
+one recorded interval length $k$.  Failure is a counterexample to the
+proposed exceptional-prime localization lemma, not to CBR-R10.
+
+The existing exact inverse-boundary vectors already determine all octave
+ratios.  To avoid duplicating hundreds of megabytes, the enrichment will
+retain exact adjacent-ratio extrema and floating logarithmic renderings per
+bridge, while the original JSONL remains the source for reconstructing the
+full sequence.  The CBR-R9 contraction, signed closure, and CBR-R10 resonance
+identities will be checked exactly; CBR-R11 logarithmic discrepancies will be
+checked from the retained exact ratios.  Any identity disagreement is a
+priority witness.
+
+Planned durable outputs are a bridge summary CSV, exact contracted-circuit
+JSONL, exact layer-chord JSONL, aggregate edge-type CSV, shared-prime check
+CSV, witness stream, metadata, detached log, and one factual summary under
+`working_data/central_bridge/`.
+
+Launch configuration:
+
+- session: `ia_cbr_low_height_structure_20260720`
+- script: `working_data/central_bridge/run_cbr_low_height_structure_20260720.zsh`
+- source panels: `cbr_r7_low_height_n40_n300_20260719` and
+  `cbr_r7_factor_n301_n600_20260719`
+- artifact prefix: `working_data/central_bridge/cbr_low_height_structure_20260720`
+- log: `working_data/central_bridge/cbr_low_height_structure_20260720.log`
+- status check: `screen -ls | rg ia_cbr_low_height_structure_20260720`
+
+### Completion
+
+The detached derived pass completed in 7.0 seconds and processed all 5,874
+positive CBR-E2 residuals.  It reconstructed 407,037 contracted edges and
+240,973 nested-layer intervals with zero CBR-R9 contraction/closure, CBR-R10
+resonance, or CBR-R11 adjacent-discrepancy failures.
+
+The edge population is strongly short: 259,090 spans have $m_i=1$, 88.47%
+have $m_i\le3$, and 318,898 transitions (`78.35%`) have both
+$m_i,m_{i+1}\le3$.  Every bridge has maximum span at most 10, although only
+164 bridges have every adjacent span pair in the $\{1,2,3\}$ grammar.  The
+407,037 sources split into 205,563 positive and 201,474 negative sources,
+including exactly one anchor per bridge.  The exact aggregate contains 1,353
+observed transition types after retaining both span lengths, $\nu_i$,
+$\alpha_i$, source value, and height-transition type.
+
+Only 1,254 of 240,973 actual layer intervals (`0.5204%`) have
+$\gcd(D,D_k^{\mathrm{ch}})>1$.  The 264 positive residuals with $G_D>1$
+produce 265 distinct-prime checks.  An actual individual layer chord explains
+113 checks; 152 checks across 151 bridges are unexplained.  Thus the proposed
+single-chord exceptional-prime localization lemma is false on the sampled
+population.  All four $(317,200)$ cases are counterexamples: their layer
+lengths are at most seven, while the joint order lengths are 648 for
+$p=2{,}593$ and 3,395 for $p=6{,}791$.  The earlier $(43,27)$ factors $43$
+and $53$ are also unexplained by an individual chord.
+
+The exact signed factors are retained for every circuit.  Their positive and
+negative logarithmic masses cancel strongly: the observed total-variation to
+net-row-excess ratio ranges from $5.9703\ldots$ to $333.9515\ldots$.  No
+record approaches the full CBR-R11 discrepancy allowance more closely than
+$0.2738$ of $\varepsilon_{n,u}$.
+
+These are exact derived classifications of the two deterministic sampled
+panels, except for displayed logarithmic renderings.  They do not prove a
+population law.  The individual-chord localization proposal is retired;
+multi-chord combinations and the contracted transition circuit remain live.
+All raw and aggregate artifacts are linked from
+`working_data/central_bridge/cbr_low_height_structure_20260720_summary.md`.
+
+## Entry 14: Multi-Chord And Prime-Local Circuit Decomposition
+
+**Status: specification accepted; implementation beginning 2026-07-20.**
+
+The next derived panel restricts to the 265 prime occurrences in the 264
+positive residuals with $G_D>1$.  For each prime $p$, it will evaluate every
+actual weighted layer chord modulo $p$ and solve the exact finite subset
+problem for the smallest number of those contributions whose sum cancels the
+constant low-height anchor $2^M$.  The retained witness will identify its
+layers, interval lengths, endpoints, and residues.  This tests whether the
+observed multi-chord cancellation is pairwise, bounded-order, or genuinely
+distributed; it does not assert that an arbitrary cancelling subset is itself
+a legal bridge.
+
+The same record will be normalized at
+
+```math
+d_p=v_p(G_D),
+\qquad
+e_p=v_p(D).
+```
+
+Dividing the exact scaled CBR-R9 amplitudes by $p^{d_p}$ gives
+
+```math
+2^{\alpha_i}\widetilde Y_i
+-3^{m_{i+1}}\widetilde Y_{i+1}
+=\frac{D}{p^{d_p}}q_{s_{i+1}}.
+```
+
+The panel will retain the complete reduced residue cycle modulo $p$, verify
+every transition, and distinguish the partial-depth homogeneous case
+$d_p<e_p$ from the full local-depth source-driven case $d_p=e_p$.  Exact
+subset or circuit disagreements are priority witnesses.  Outputs will stream
+to a prime-case CSV, exact witness JSONL, failure JSONL, metadata, detached
+log, and factual summary under `working_data/central_bridge/`.
+
+Launch configuration:
+
+- session: `ia_cbr_multi_chord_20260720`
+- script: `working_data/central_bridge/run_cbr_multi_chord_20260720.zsh`
+- source prefix: `working_data/central_bridge/cbr_low_height_structure_20260720`
+- artifact prefix: `working_data/central_bridge/cbr_multi_chord_20260720`
+- log: `working_data/central_bridge/cbr_multi_chord_20260720.log`
+- status check: `screen -ls | rg ia_cbr_multi_chord_20260720`
+
+### Completion
+
+The detached exact pass completed in 1.5 seconds and resolved all 265
+shared-prime cases with zero subset, chord-decomposition, amplitude-division,
+or circuit-congruence failures.  Minimum anchor-cancelling chord-subset size
+is one in 228 cases, two in 30, three in five, and four in two.  Thus the
+sampled cancellation is uniformly low-order (at most four), not distributed
+over a growing fraction of the available chords.  This is a finite sampled
+finding, not a population bound, and the selected subset need not itself be a
+legal bridge.
+
+The 152 cases missed by individual-chord resonance split as 115 singleton
+anchor cancellations, 30 pairs, five triples, and two quadruples.  The four
+$(317,200)$ cases require two or three chords: the $p=6{,}791$ witness has
+lengths $[2,6]$, while the $p=2{,}593$ witnesses have lengths $[1,1]$,
+$[3,1]$, and $[1,1,4]$.  The two size-four cases are $(43,27,M=1,p=53)$
+with lengths $[2,2,4,1]$ and $(65,41,M=1,p=19)$ with four length-one
+chords.
+
+The valuation split is 191 full-depth and 74 partial-depth cases.  Exact
+pairs $(v_p(G_D),v_p(D))$ are $(1,1)$ in 187 cases, $(1,2)$ in 18, $(1,3)$
+in 48, $(2,2)$ in three, $(2,3)$ in eight, and $(3,3)$ in one.  Every
+partial-depth system becomes homogeneous modulo $p$ and has no zero reduced
+amplitude.  Complete residue cycles and minimum subsets are retained in the
+artifacts linked from
+`working_data/central_bridge/cbr_multi_chord_20260720_summary.md`.
+
+## Entry 15: Span–Pin Closure Theory Return And Audit
+
+**Status: theory return preserved and audited 2026-07-20; exact claims
+promoted, closure targets open.**
+
+The complete received packet is preserved byte-for-byte as the
+[`span–pin closure theory snapshot`](./snapshots/central-bridge-span-pin-theory-return-2026-07-20.txt),
+SHA-256
+`57342e88bd59bdbf52f62b2d229096af6b95c7cad379dc290bd4034ef16512da`.
+It synthesizes Entries 13--14 into a primary Archimedean span–pin branch for
+all positive low-height repayments and a secondary prime-local additive-chord
+branch for the 265 shared-prime cases.
+
+Audit against CBR-R9--CBR-R11 and RBN-R7 validates, after canonical
+reindexing, four new exact blocks:
+
+1. CBR-R12 proves the one-dimensional local obstruction, nonvanishing of
+   every coordinate in a partial-depth reduced circuit, equality of all
+   partial valuations, and an explicit scalar span obstruction.
+2. CBR-R13 proves the exact positive span decomposition, weighted layer-area
+   identity, rank-sensitive area upper bound, and rearranged span lower bound.
+3. CBR-R14 combines the two adjacent mixed-radix pins into CRT-minimal
+   amplitudes, proves the pin–rearrangement inequality, classifies adjacent
+   unit-amplitude transitions, and excludes proper neutral $M=1$ segments.
+4. CBR-R15 identifies the exact Knight subgroup order and gives exact
+   anchored one-chord, homogeneous two-chord, and equal-length coset tests.
+
+Notation was repaired before promotion.  The packet's scalar $\rho$ is the
+canonical $\Lambda_{n,u}^{1/u}$, not the translation numerator $\rho(w)$;
+$\mathcal C_{\mathrm{span}}(L)$ replaces its overloaded $\mathcal C_L$;
+$\alpha_i$ replaces its local exponent $A_i$; and
+$\mathsf K_p,o_p^{\mathrm K},\Theta_0^{\mathrm{span}}$ replace its colliding
+$H_p,N_p,\Omega_0$.  The byte-exact snapshot retains the received notation.
+
+The empirical four-chord localization statement remains conjectural: the
+run proves only that all 265 sampled shared-prime cases have a cancelling
+subset of size at most four.  The logarithmic-moment Hensel hierarchy and
+sparse-discriminant program remain proposed secondary work and were not
+promoted as a completed closure theorem.  No claim that a cancelling subset
+is itself a legal bridge was adopted.
+
+The user accepted the packet's Section 17 low-height span–pin closure theorem
+as the primary IA-03/D2 target.  It has been added compactly to active
+`ia-directions-03.md`.  Its supporting open chain is quantitative CRT-pin
+density, joint endpoint/area rearrangement, then unit-skeleton exclusion.
+The bounded local chord/Hensel chain is reserved for any exceptional
+near-equality family.  This is a direction adoption, not a proof of the target
+inequality.
+
+As an indexing audit, the 5,874 retained exact circuits were replayed from the
+Entry 13 JSONL.  In every record, the explicit scalar
+$\Theta_0^{\mathrm{span}}$ equaled the reconstructed zeroth adjugate
+numerator exactly.  Independently reconstructing each layer profile and
+evaluating both sides of CBR-R13.5 at 70-decimal precision gave zero failures;
+the maximum relative discrepancy was
+$1.916\times10^{-65}$, consistent with numerical rendering error.  This
+diagnostic checks the cyclic indexing against the existing exact artifacts;
+the proofs of CBR-R12--CBR-R15 remain algebraic.
+
+## Entry 16: Exact Span–Pin Gap And Unit-Skeleton Census
+
+**Status: specification accepted; implementation beginning 2026-07-20.**
+
+The primary follow-on evaluates the accepted IA-03/D2 target on all 5,874
+positive low-height residuals from Entries 10--11.  For every contracted
+amplitude it will combine CBR-R14.1--CBR-R14.2 by CRT, retain the least
+positive representative $\mu_i$, and aggregate the 407,037 transitions by
+their complete adjacent pin data.  It will record pin-density counts,
+including $\mu_i=1$, $\mu_i\ge2$, and $\mu_i\ge3$.
+
+For each bridge it will form the Section 17 gap
+
+```math
+\mathfrak G_{\mathrm{pin}}(L)
+=
+\sum_{j=1}^{K}\alpha^{j-1}
+\left[
+\mu_i3^{m_i}
+\left(\Lambda_{n,u}^{m_i/u}-1\right)
+\right]_{(j)}^\downarrow
+-2^M\left[1-(\alpha-1)\mathcal A_\alpha(L)\right].
+```
+
+Using $\alpha^u=2$, every term will be reduced to an integer polynomial of
+degree below $u$.  The sign at $\alpha=2^{1/u}$ will be certified with exact
+rational root brackets and directed-rounding interval evaluation.  Thus a
+nonpositive record is a genuine counterexample to the target as stated, not
+a floating-point near miss.
+
+The same pass will count the three CBR-R14 unit-amplitude motifs, maximal
+cyclic runs of those motifs, and every exact proper neutral contracted
+segment.  Any $M=1$ neutral segment or any noncanonical two-internal-source
+$M=2$ neutral motif is an identity failure.  Outputs will stream to bridge
+and edge CSVs, a transition-type aggregate, exact witness JSONL, metadata,
+detached log, and one factual summary under `working_data/central_bridge/`.
+
+Launch configuration:
+
+- session: `ia_cbr_span_pin_20260720`
+- script: `working_data/central_bridge/run_cbr_span_pin_20260720.zsh`
+- source prefix: `working_data/central_bridge/cbr_low_height_structure_20260720`
+- artifact prefix: `working_data/central_bridge/cbr_span_pin_20260720`
+- log: `working_data/central_bridge/cbr_span_pin_20260720.log`
+- status check: `screen -ls | rg ia_cbr_span_pin_20260720`
+
+Actual-orientation refinement configuration:
+
+- session: `ia_cbr_span_pin_orientation_20260720`
+- script: `working_data/central_bridge/run_cbr_span_pin_orientation_20260720.zsh`
+- source prefix: `working_data/central_bridge/cbr_span_pin_20260720`
+- artifact prefix: `working_data/central_bridge/cbr_span_pin_orientation_20260720`
+- log: `working_data/central_bridge/cbr_span_pin_orientation_20260720.log`
+- status check: `screen -ls | rg ia_cbr_span_pin_orientation_20260720`
+
+### Completion
+
+The primary detached pass completed all 5,874 bridges and 407,037 edges in
+33.5 seconds with zero verification failures or uncertain algebraic signs.
+CRT minima satisfy $\mu_i=1$ on 29,640 edges (`7.2819%`), $\mu_i\ge2$ on
+377,397 (`92.7181%`), and $\mu_i\ge3$ on 344,952 (`84.7471%`).  The complete
+adjacent pin tuple has 17,023 observed types.
+
+The three unit motifs occur on 28,451 edges (`6.9898%`): 11,748 of type
+$(2,1,1)$, 15,468 of type $(1,1,-1)$, and 1,235 of type $(3,2,-1)$.  Maximum
+cyclic unit-run length is zero on 642 bridges, one on 3,814, two on 1,252,
+and three on 166.  No nonempty proper neutral contracted segment occurs in
+the population.
+
+The accepted rearranged span–pin target is positive on 5,844 records and
+negative on 30, with no zero or uncertain sign.  The negative records occur
+only on $(46,29)$, $(65,41)$, and $(317,200)$, with counts 12, 17, and one;
+one is height one and 29 are height two.  Their signs are exact certificates,
+so the universal Section 17 target is false as stated.
+
+The actual-orientation refinement completed the 30 failures in 0.4 seconds.
+It rescues eight, including the only height-one failure and the only
+$(317,200)$ failure.  Twenty-two height-two cases remain negative: nine on
+$(46,29)$ and 13 on $(65,41)$.  The closest has
+$(n,u,M,K)=(46,29,2,22)$ and certified gap interval
+
+```math
+[-0.013439008067167340437470289885060701,
+ -0.013439008067167340437470289885060696].
+```
+
+CBR-C2 records the exact counterexamples, the empirical results file records
+the finite census, and IA-03 Section 9 now marks the universal target retired.
+CBR-R12--CBR-R15 remain valid.  IA-03/D2 remains open, and no replacement
+closure inequality is adopted here; the 22 cases and full pin/unit tables are
+the factual handoff for the next theory synthesis.  Complete artifacts are
+linked from `working_data/central_bridge/cbr_span_pin_20260720_summary.md` and
+`working_data/central_bridge/cbr_span_pin_orientation_20260720_summary.md`.
+
+## Entry 17: Pin–Lift Theory Return And Audit
+
+**Status: corrected theory return preserved and audited 2026-07-20; exact
+claims promoted as CBR-R16--CBR-R17, closure target open.**
+
+The complete corrected first packet is preserved byte-for-byte as the
+[`pin-lift theory snapshot`](./snapshots/central-bridge-pin-lift-theory-return-2026-07-20.txt),
+SHA-256
+`198d935b11d5245581eafda51d0a2adccbc1b470f1f88973aaa3982d417740f3`.
+The attachment initially supplied in its place was byte-identical to the
+already preserved Entry 15 span--pin packet (SHA-256
+`57342e88bd59bdbf52f62b2d229096af6b95c7cad379dc290bd4034ef16512da`),
+so it required no duplicate snapshot or result promotion.
+
+The packet identifies the exact information discarded by independent CRT
+minimization.  Writing each actual amplitude as its least adjacent CRT
+representative plus a nonnegative correction produces a second cyclic
+mixed-radix circuit.  Audit against CBR-R9, CBR-R13, and CBR-R14 validates,
+after repairing the span/edge index shift, the following exact chain:
+
+1. CBR-R16 proves that the correction circuit again has determinant $D$ and
+   gives the exact actual-orientation budget
+   $\mathfrak G_0+\sum_iW_i^{\mathrm{lift}}t_i=0$.
+2. Every nonzero correction costs at least
+   $18(\Lambda_{n,u}^{1/u}-1)$, so the open negative interval above that
+   first-lift quantum is forbidden.
+3. CBR-R17 proves the one-sided correction forced by each signed defect and
+   the primitive power-of-two/power-of-three propagation across every proper
+   maximal zero-defect block.  Summing its signed block demands gives the
+   exact sufficient exclusion
+   $\mathfrak G_0+\mathfrak L_1^{\mathrm{pin}}>0$.
+4. Vanishing of every defect is exactly the pin-perfect branch in which the
+   adjacent minima themselves solve the contracted system; there is no
+   nonzero homogeneous correction because $D\ne0$.
+5. Exact segment elimination supplies two-sided multi-window pins.  A radius
+   $r$ with
+   $6^r>2^M/[3(\Lambda_{n,u}^{1/u}-1)]$ uniquely determines every admissible
+   amplitude.
+
+Canonical notation separates the edge coefficient
+$b_i=3^{m_{i+1}}$ from the cost span $m_i$.  The packet's generic
+$N_i,d_i,\Phi_i,W_i,\Lambda_1$ become
+$\mathcal N_i^{\mathrm{pin}},d_i^{\mathrm{pin}},
+\Phi_i^{\mathrm{span}},W_i^{\mathrm{lift}},
+\mathfrak L_1^{\mathrm{pin}}$.  Its $A_i$, $\rho$, $\lambda$, and bare
+$\varepsilon$ are respectively the canonical $\alpha_i$,
+$\Lambda_{n,u}^{1/u}$, $\lambda_3$, and $\varepsilon_{n,u}$.
+
+The proposed universal implication
+
+```math
+d^{\mathrm{pin}}\ne0
+\Longrightarrow
+\mathfrak L_1^{\mathrm{pin}}> -\mathfrak G_0
+```
+
+is not proved and is retained as the packet's primary algebraic target.  The
+pin-perfect forbidden-window theorem and its suggested bounded-chord finish
+also remain conjectural.  The requested evaluation of defect sequences,
+zero-defect blocks, signed first-lift bounds, pin-perfect counts, and radius
+$2$--$5$ window minima on the existing 5,874 records is recorded as the next
+neutral computation; it has not been run in this integration pass.  No active
+directions file is changed here.
+
+## Entry 18: Closest–Row Theory Return And Audit
+
+**Status: theory return preserved and audited 2026-07-20; exact claims
+promoted as CBR-R18--CBR-R19, proposed architecture retained without
+directions reconciliation.**
+
+The complete second packet is preserved byte-for-byte as the
+[`closest-row theory snapshot`](./snapshots/central-bridge-closest-row-theory-return-2026-07-20.txt),
+SHA-256
+`3da28037d6d57198c620224cada0d56873cf7f087ba46e473140335750f4ad16`.
+
+The principal theorem survives audit.  CBR-R7 positivity makes the $u$
+integral repayment coefficients sum to $U_0\ge u$, hence
+$x_{\min}\ge u/2^M$.  Torus closure then gives
+$\varepsilon_{n,u}<1$ directly for $M=1$.  For $M=2$, assuming
+$\varepsilon_{n,u}>1$ makes the per-step row ratio exceed $2^{1/u}$.
+The exact CBR-R13 span identity then combines with:
+
+- a coarse cost $2(u-K)$ for nonunit spans;
+- CBR-R14.6's even/ternary amplitude costs; and
+- the exact three-level area/incidence inequality
+  $3(E_2+2E_3)+4A_0\ge(5/2)(K-1)$
+
+to force
+
+```math
+4>3+\frac52(2^{1/u}-1)(u-1)>4,
+```
+
+a contradiction.  CBR-R18 therefore proves
+
+```math
+M\le2
+\Longrightarrow
+0<\varepsilon_{n,u}<1,
+\qquad
+n=\lceil u\lambda_3\rceil
+```
+
+throughout the least-period integer-admissible CBR domain.
+
+CBR-R19 records the immediate exact reduction.  For $u\ge67$ the mechanical
+slope lies in $(1/2,3/5)$, so the increment word has no `00` and no `111`.
+Each repayment span obeys
+$m_i3^{m_i}(\Lambda_{n,u}^{1/u}-1)\le4$.  Legendre gives
+$m_i3^{m_i}\le8u^2/\log2$ off the convergent rows, while the imported
+Gouillon row bound supplies $m_{\max}=O(\log u)$ and
+$K=\Omega(u/\log u)$ on all closest rows.
+
+The packet's further claims are separated by status.  Exact multi-window
+determination is already CBR-R17.  Stabilization to the fixed Sturmian factor
+language of slope $\lambda_3-1$, the embedding of that local cylinder into a
+macroscopic reciprocal cut, the explicit reciprocal-band threshold check,
+and the generic-versus-upper-convergent division of the final closure proof
+remain proposed program architecture.  The interpretation that the 22
+small-row actual-orientation failures should not control the live-cycle proof
+is consistent with the imported finite front, but is strategic rather than a
+new theorem.  These proposals are recorded here for the next theory handoff;
+no canonical directions reconciliation is performed.
