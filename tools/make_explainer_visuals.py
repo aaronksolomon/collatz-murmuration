@@ -31,10 +31,8 @@ from collatz.cycles import (
 )
 from tools.generate_ia_explainer_figure6 import main as generate_figure6
 
-OUT = Path(__file__).parent.parent / "docs" / "integer_admissibility_explainer"
-OUT.mkdir(exist_ok=True)
-EXPLANATIONS_OUT = Path(__file__).parent.parent / "docs" / "explanations" / "integer_admissibility_explainer"
-EXPLANATIONS_OUT.mkdir(exist_ok=True)
+OUT = Path(__file__).parent.parent / "docs" / "explanations" / "integer_admissibility_explainer"
+OUT.mkdir(parents=True, exist_ok=True)
 WORKING_DATA = Path(__file__).parent.parent / "working_data"
 DATA = Path(__file__).parent.parent / "data"
 
@@ -217,7 +215,7 @@ def fig1_parity_word_and_near_return() -> None:
     )
     plt.tight_layout()
     fig.subplots_adjust(bottom=0.22)
-    for _d in (OUT, EXPLANATIONS_OUT):
+    for _d in (OUT,):
         fig.savefig(_d / "fig1_parity_word.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig1_parity_word.png")
@@ -328,7 +326,7 @@ def fig2_ab_floor_and_symbolic_bound() -> None:
         y=1.01,
     )
     plt.tight_layout()
-    for _d in (OUT, EXPLANATIONS_OUT):
+    for _d in (OUT,):
         fig.savefig(_d / "fig2_ab_floor.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print(f"Saved fig2_ab_floor.png  (AB floor = {ab_floor:.5f}, D = {D})")
@@ -454,7 +452,7 @@ def fig3_supply_gap() -> None:
         y=1.01,
     )
     plt.tight_layout()
-    for _d in (OUT, EXPLANATIONS_OUT):
+    for _d in (OUT,):
         fig.savefig(_d / "fig3_supply_gap.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig3_supply_gap.png")
@@ -579,7 +577,7 @@ def fig4_two_orbits() -> None:
         y=1.01,
     )
     plt.tight_layout()
-    for _d in (OUT, EXPLANATIONS_OUT):
+    for _d in (OUT,):
         fig.savefig(
             _d / "fig4_two_orbits.png",
             dpi=130,
@@ -761,7 +759,7 @@ def fig5_ej_cj_separation() -> None:
         y=1.01,
     )
     plt.tight_layout()
-    for _d in (OUT, EXPLANATIONS_OUT):
+    for _d in (OUT,):
         fig.savefig(_d / "fig5_ej_cj.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig5_ej_cj.png")
@@ -867,7 +865,7 @@ def fig11_proof_roadmap() -> None:
         fontweight="bold",
         y=1.01,
     )
-    for _d in (OUT, EXPLANATIONS_OUT):
+    for _d in (OUT,):
         fig.savefig(_d / "fig11_proof_roadmap.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig11_proof_roadmap.png")
@@ -1006,7 +1004,7 @@ def fig7_triangular_address() -> None:
         y=1.01,
     )
     plt.tight_layout()
-    for _d in (OUT, EXPLANATIONS_OUT):
+    for _d in (OUT,):
         fig.savefig(_d / "fig7_triangular_address.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig7_triangular_address.png")
@@ -1109,7 +1107,7 @@ def fig8_shadow_decomposition() -> None:
         y=1.01,
     )
     plt.tight_layout()
-    for _d in (OUT, EXPLANATIONS_OUT):
+    for _d in (OUT,):
         fig.savefig(_d / "fig8_shadow.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig8_shadow.png")
@@ -1237,7 +1235,7 @@ def fig9_phase_picture() -> None:
         y=1.01,
     )
     plt.tight_layout()
-    for _d in (OUT, EXPLANATIONS_OUT):
+    for _d in (OUT,):
         fig.savefig(_d / "fig9_phase_picture.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig9_phase_picture.png")
@@ -1330,7 +1328,7 @@ def fig10_centered_green() -> None:
         y=1.01,
     )
     plt.tight_layout()
-    for _d in (OUT, EXPLANATIONS_OUT):
+    for _d in (OUT,):
         fig.savefig(_d / "fig10_centered_green.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig10_centered_green.png")
@@ -1670,7 +1668,7 @@ def fig_divisibility_null() -> None:  # noqa: C901
         fontweight="bold",
     )
     fig.subplots_adjust(left=0.08, right=0.97, bottom=0.28, top=0.88, wspace=0.32)
-    for output_dir in (OUT, EXPLANATIONS_OUT):
+    for output_dir in (OUT,):
         fig.savefig(output_dir / "fig_div_null.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig_div_null.png")
@@ -1756,7 +1754,7 @@ def fig_poisson_residual_extended() -> None:
     ax.set_title("Figure 3: Extended Poisson occupancy residual trend", fontsize=12, fontweight="bold")
     ax.legend(fontsize=8.5, loc="upper center", bbox_to_anchor=(0.5, -0.18), ncol=3, frameon=True)
     fig.subplots_adjust(left=0.08, right=0.97, bottom=0.26, top=0.90)
-    for output_dir in (OUT, EXPLANATIONS_OUT):
+    for output_dir in (OUT,):
         fig.savefig(output_dir / "fig_div_null_poisson_residual.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig_div_null_poisson_residual.png")
@@ -1773,7 +1771,7 @@ def fig_divisibility_epoch() -> None:
         y=0.98,
     )
     fig.subplots_adjust(left=0.08, right=0.97, bottom=0.28, top=0.82)
-    for output_dir in (OUT, EXPLANATIONS_OUT):
+    for output_dir in (OUT,):
         fig.savefig(output_dir / "fig_div_null_epoch.png", dpi=130, bbox_inches="tight")
     plt.close(fig)
     print("Saved fig_div_null_epoch.png")

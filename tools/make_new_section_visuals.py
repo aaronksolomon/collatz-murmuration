@@ -25,8 +25,8 @@ from collatz.cycles import (
     uniform_ab_parity_vector,
 )
 
-OUT = Path(__file__).parent.parent / "docs" / "integer_admissibility_explainer"
-OUT.mkdir(exist_ok=True)
+OUT = Path(__file__).parent.parent / "docs" / "explanations" / "integer_admissibility_explainer"
+OUT.mkdir(parents=True, exist_ok=True)
 
 plt.rcParams.update(
     {

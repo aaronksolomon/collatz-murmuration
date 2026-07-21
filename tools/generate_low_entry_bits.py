@@ -4,8 +4,8 @@
 Run:
     uv run python tools/generate_low_entry_bits.py
 
-The PNG is written to both explainer image directories.  Each export uses a
-fresh Chrome driver, matching the repository rendering rule for Bokeh figures.
+The PNG is written to the canonical explainer image directory using a fresh
+Chrome driver, matching the repository rendering rule for Bokeh figures.
 """
 
 from __future__ import annotations
@@ -20,10 +20,7 @@ from selenium.webdriver.chrome.service import Service
 from webdriver_manager.chrome import ChromeDriverManager
 
 ROOT = Path(__file__).parent.parent
-OUTPUT_DIRS = (
-    ROOT / "docs" / "explanations" / "integer_admissibility_explainer",
-    ROOT / "docs" / "integer_admissibility_explainer",
-)
+OUTPUT_DIR = ROOT / "docs" / "explanations" / "integer_admissibility_explainer"
 OUTPUT_NAME = "fig9_low_entry_bits.png"
 
 N = 12
@@ -258,8 +255,7 @@ def export_to(path: Path) -> None:
 
 
 def main() -> None:
-    for directory in OUTPUT_DIRS:
-        export_to(directory / OUTPUT_NAME)
+    export_to(OUTPUT_DIR / OUTPUT_NAME)
 
 
 if __name__ == "__main__":
