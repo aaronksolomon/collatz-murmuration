@@ -7,8 +7,8 @@ import argparse
 import csv
 import json
 import time
-from collections import Counter, defaultdict
-from decimal import Decimal, localcontext
+from collections import Counter
+from decimal import localcontext
 from pathlib import Path
 
 try:
@@ -172,18 +172,12 @@ def refined_pin_minimum(
 ) -> tuple[int, int]:
     """Return the least positive radius-(r,r) CRT representative and modulus."""
     count = len(a)
-    forward_a, forward_b, forward_r = composed_residual(
-        start=index, length=radius, a=a, b=b, q=q
-    )
+    forward_a, forward_b, forward_r = composed_residual(start=index, length=radius, a=a, b=b, q=q)
     backward_start = (index - radius) % count
-    backward_a, backward_b, backward_r = composed_residual(
-        start=backward_start, length=radius, a=a, b=b, q=q
-    )
+    backward_a, backward_b, backward_r = composed_residual(start=backward_start, length=radius, a=a, b=b, q=q)
     residue_forward = (pow(forward_a, -1, forward_b) * forward_r) % forward_b
     residue_backward = (-pow(backward_b, -1, backward_a) * backward_r) % backward_a
-    correction = (
-        (residue_forward - residue_backward) * pow(backward_a, -1, forward_b)
-    ) % forward_b
+    correction = ((residue_forward - residue_backward) * pow(backward_a, -1, forward_b)) % forward_b
     value = residue_backward + backward_a * correction
     modulus = backward_a * forward_b
     return (value if value else modulus), modulus
@@ -201,7 +195,7 @@ def _write_json_atomic(path: Path, payload: dict[str, object]) -> None:
 
 
 def _summary_text(metadata: dict[str, object]) -> str:
-    return f"""# CBR Pin–Lift Diagnostic
+    return rf"""# CBR Pin–Lift Diagnostic
 
 Date: 2026-07-20  
 Status: {metadata["status"]}
@@ -355,15 +349,16 @@ def run_probe(  # noqa: C901, PLR0915
                             left = nodes[position]
                             right = nodes[position + 1]
                             checks_ok = checks_ok and defects[left] == 0
-                            checks_ok = checks_ok and a[(left - 1) % count] * tau[position] == b[right] * tau[position + 1]
+                            checks_ok = (
+                                checks_ok and a[(left - 1) % count] * tau[position] == b[right] * tau[position + 1]
+                            )
 
                 radius_data: dict[str, object] = {}
                 radius_signs = {radius: "not_run" for radius in range(2, 6)}
                 if survives:
                     for radius in range(2, 6):
                         refined = tuple(
-                            refined_pin_minimum(index=index, radius=radius, a=a, b=b, q=q)[0]
-                            for index in range(count)
+                            refined_pin_minimum(index=index, radius=radius, a=a, b=b, q=q)[0] for index in range(count)
                         )
                         refined_polynomial = actual_orientation_gap_polynomial(
                             pins=refined,

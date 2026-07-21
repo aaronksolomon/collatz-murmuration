@@ -68,8 +68,7 @@ def test_pin_lift_probe_writes_streamed_outputs(tmp_path) -> None:
     }
     circuit_path.write_text(json.dumps(circuit) + "\n", encoding="utf-8")
     chord_path.write_text(
-        json.dumps({"panel": "toy", "ordinal": 1, "chords": [{"layer": 1, "start": 0, "end": 0}]})
-        + "\n",
+        json.dumps({"panel": "toy", "ordinal": 1, "chords": [{"layer": 1, "start": 0, "end": 0}]}) + "\n",
         encoding="utf-8",
     )
 
@@ -84,6 +83,9 @@ def test_pin_lift_probe_writes_streamed_outputs(tmp_path) -> None:
     assert metadata["status"] == "complete exact derived computation"
     assert metadata["bridges"] == 1
     assert (tmp_path / "pin_lift_bridges.csv").exists()
+    summary = (tmp_path / "pin_lift_summary.md").read_text(encoding="utf-8")
+    assert "\\alpha^u-2" in summary
+    assert "\x07" not in summary
     with (tmp_path / "pin_lift_bridges.csv").open(newline="", encoding="utf-8") as handle:
         rows = list(csv.DictReader(handle))
     assert len(rows) == 1
