@@ -2,7 +2,8 @@
 
 Date: 2026-07-19
 
-Status: active accepted IA direction; research program, not a proof claim
+Status: frozen; superseded by
+[`ia-directions-04.md`](./ia-directions-04.md)
 
 Supersedes:
 [`ia-directions-02.md`](./ia-directions-02.md)
@@ -148,3 +149,36 @@ slower explicit-checkpoint cadence.
 - [Theory result index](../../theory-result-index.md)
 - [RBN results](../reciprocal-band-norm/reciprocal-band-norm-results.md)
 - [IA state packet 02](../state-packets/ia-state-packet-02.md)
+
+## 9. Accepted Low-Height Span–Pin Target
+
+**Accepted 2026-07-20, then retired the same day after exact
+counterexamples.**
+
+For a nonzero legal coprime-row bridge with $M\le2$, let $m_i$ be its
+repayment-span lengths, $\mu_i$ its CRT-minimal contracted amplitudes, and
+$\mathcal A_\alpha(L)$ its weighted layer area, with $\alpha=2^{1/u}$.
+The target is
+
+```math
+\sum_{j=1}^{K}\alpha^{j-1}
+\left[
+\mu_i3^{m_i}
+\left(\Lambda_{n,u}^{m_i/u}-1\right)
+\right]_{(j)}^\downarrow
+>
+2^M\left[1-(\alpha-1)\mathcal A_\alpha(L)\right].
+```
+
+CBR-R13--CBR-R14 prove that positive integral repayment forces the reverse
+nonstrict inequality.  The exact CBR-C2 pass found 30 legal sampled bridges
+with certified negative displayed gap, so bridge legality alone does not
+force the proposed strict inequality.  Retaining the actual Knight exponents
+rescues eight, but leaves 22 certified negative height-two cases on rows
+$(46,29)$ and $(65,41)$.  This universal target must not be reused.
+
+IA-03/D2 remains open.  The computation establishes strong CRT-pin density
+and short unit-skeleton runs, but no replacement closure inequality is
+promoted pending a new theory synthesis.  Any replacement must add structure
+beyond independent rearrangement and beyond merely restoring the actual
+span-start exponents.

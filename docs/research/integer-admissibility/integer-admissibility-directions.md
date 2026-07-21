@@ -1,14 +1,14 @@
 # Integer Admissibility — Current Directions
 
-Date: 2026-07-19
+Date: 2026-07-20
 
 Status: stable pointer; not a theorem statement
 
 The active IA strategy is
-[`directions/ia-directions-03.md`](./directions/ia-directions-03.md).
+[`directions/ia-directions-04.md`](./directions/ia-directions-04.md).
 
 The preceding frozen strategy is
-[`directions/ia-directions-02.md`](./directions/ia-directions-02.md).
+[`directions/ia-directions-03.md`](./directions/ia-directions-03.md).
 
 Canonical results and the
 [`theory result index`](../theory-result-index.md) govern mathematical claims.

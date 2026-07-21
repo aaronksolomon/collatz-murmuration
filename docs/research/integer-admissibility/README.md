@@ -42,14 +42,14 @@
 
 **[`integer-admissibility-directions.md`](./integer-admissibility-directions.md)**
 
-Stable pointer to the active sequential direction epoch.  IA-03 starts from
-CBR-R2--CBR-R8: every least-period admissible coprime bridge has a canonical
-content-one boundary, full-support repayment, all-gap packing, and unit-free
-row-uniform support/height complexity.  The live closure branches are the
-CBR-R7 low-height octave ordering, the CBR-R6 isolated-versus-diffuse
-boundary-work problem, the CBR-R3 two-order high-rank problem, and the
-RBN-R12d noncoprime cyclotomic remainder.  Frozen direction epochs remain
-under [`directions/`](./directions/).
+Stable pointer to the active sequential direction epoch.  IA-04 starts from
+CBR-R16--CBR-R19: the coprime low-height branch lies on the closest row and
+has an exact pin--lift circuit, signed defect-block bound, fixed short
+mechanical grammar, and polylogarithmic determining windows.  Its immediate
+work is the bounded pin--lift diagnostic followed by a requested strategy
+reconciliation of the signed-lift and local-to-reciprocal-cut architectures.
+The sign-changing, high-rank, and noncoprime branches remain open.  Frozen
+direction epochs remain under [`directions/`](./directions/).
 
 **[`ia-current-debt-matrix.md`](./ia-current-debt-matrix.md)**
 
@@ -67,6 +67,15 @@ Task-neutral, reusable mathematical state captures. The current capture is
 
 Prompt objects that combine state or context with a requested task. The
 legacy `ia-state-prompt-template.md` remains here as prompt provenance.
+
+### Private-circulation manuscript
+
+**[`manuscript/`](./manuscript/)**
+
+Planning workspace for a modest, contained manuscript on canonical boundary
+and repayment structure in integer admissibility. The folder governs draft
+style, attribution quality, and a proposed dependency-closed result nucleus
+before prose drafting or private expert circulation.
 
 ### Canonical AB-rooted constrained-$\rho$ module
 
