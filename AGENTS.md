@@ -214,6 +214,10 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   Central open conjectures may be included when clearly labeled; retain
   falsified or discarded results when they materially clarify the surviving
   problem or prevent reuse of a failed route.
+  Before creating a research workspace or its results file, read
+  `docs/research/results-file-standard.md`.  State at the top of every new
+  results file that it follows that standard, including its stable-label,
+  status, scope, derivation, and reusable-named-subresult rules.
 - **Empirical-results files** are named
   `<workspace-folder-name>-emp-results.md` and contain only empirical findings
   important enough to shape the research program over the long term.  Each
