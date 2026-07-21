@@ -10,6 +10,10 @@ cyclic operator and cokernel, triangular monodromy, the canonical carry as a
 $2$-adic Bockstein representative, the lifted Christoffel path, and a universal
 toric specialization.
 
+The exact RE-R1--RE-R6 package uses rooted words with
+$1\le u<n$ and $D=2^n-3^u>0$. Coprime Knight statements and legal-bridge
+statements retain their additional displayed hypotheses.
+
 The user accepted the framework as the current IA program organization on
 2026-07-18.  The subsequent audit promoted the exact class-level package as
 RE-R1--RE-R6.  Legal inverse theorems, representative-level complexity

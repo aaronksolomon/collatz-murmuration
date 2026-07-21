@@ -466,8 +466,11 @@ $\bar\varepsilon > \eta_{71}$ into a finite rational certificate.
 
 ## References
 
-**[Lagarias 1990]** J. C. Lagarias, "The set of rational cycles for the
-$3x+1$ problem," *Acta Arithmetica* LVI (1990), 33–53.  Primary reference for
+**[Lagarias 1990]** Jeffrey C. Lagarias, “The set of rational cycles for the
+$3x+1$ problem,” *Acta Arithmetica* **56**(1) (1990), 33–53. DOI:
+[10.4064/aa-56-1-33-53](https://doi.org/10.4064/aa-56-1-33-53). Online full
+text: [publisher record and download](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/en/publishing-house/journals-and-series/acta-arithmetica/all/56/1/106574/the-set-of-rational-cycles-for-the-3x-1-problem),
+[EuDML](https://eudml.org/doc/206298). Primary reference for
 the rational-cycle framework: existence and uniqueness of rational cycles
 (Theorem 2.1), the denominator $\delta(v) = D(v)/\gcd(N(v), D(v))$, the
 Baker lower bound $|2^n - 3^\ell| \ge \frac{1}{2} n^{-c_1} 2^n$, and the

@@ -9,10 +9,32 @@ canonical carry recurrence, the legal-bridge reconstruction, R35, R38, R47,
 and R50 under their stated hypotheses.  These results organize existing
 integer-admissibility coordinates; they do not exclude a new cycle family.
 
-Fix a rooted binary word $w=(w_0,\ldots,w_{n-1})$ with $u$ one-bits and
+Fix a rooted binary word $w=(w_0,\ldots,w_{n-1})$ with
 
 ```math
+1\le u<n,
+\qquad
+z=n-u,
+\qquad
 D=2^n-3^u>0.
+```
+
+Use the branch maps
+
+```math
+T_0(x)=\frac x2,
+\qquad
+T_1(x)=\frac{3x+1}{2},
+```
+
+and define the rooted translation numerator by
+
+```math
+\rho(w)
+=\sum_{j=0}^{n-1}
+w_j2^j3^{\sum_{m=j+1}^{n-1}w_m},
+\qquad
+2^nT_w(x)=3^ux+\rho(w).
 ```
 
 Physical phase indices are cyclic modulo $n$.  When odd-step coordinates are
@@ -22,8 +44,8 @@ zero-gap word.
 
 ## RE-R1 — Cyclic obstruction and canonical carry class
 
-**Status: Proved for every positive-$D$ rooted word.**  Define the physical
-cyclic branch operator
+**Status: Proved for every positive-$D$ rooted word in the common
+$1\le u<n$ domain.**  Define the physical cyclic branch operator
 
 ```math
 (A_wv)_j=2v_{j+1}-3^{w_j}v_j
@@ -102,8 +124,10 @@ of
 A_wX=\mathbf w.
 ```
 
-Thus $\mathfrak o(w)=0$ exactly when $X$ is integral, which is ML-R5's
-criterion $D\mid\rho(w)$.  Multiplying the carry recurrence by $2$ gives
+The determinant is nonzero, so this solution is unique.  The class
+$[\mathbf w]$ vanishes exactly when an integral solution exists, which is
+ML-R5's criterion $D\mid\rho(w)$.  Multiplying the carry recurrence by $2$
+gives
 
 ```math
 2R_{j+1}-3^{w_j}R_j=w_j+2^n\kappa_j,
@@ -148,7 +172,8 @@ surjective; ML-R4 supplies the equal finite orders.
 
 ## RE-R2 — Integral splitting of triangular monodromy
 
-**Status: Proved for every positive-$D$ rooted word.**  Put
+**Status: Proved for every positive-$D$ rooted word in the common
+$1\le u<n$ domain.**  Put
 
 ```math
 B_0=
@@ -361,8 +386,9 @@ Y=Y^{q_{\mathrm K}u-k_{\mathrm K}n}
 Hence the natural map $\mathbb Z/D\mathbb Z\to\mathscr K_{n,u}$ is
 surjective.  Evaluation $Y\mapsto\gamma$ is an inverse because
 $\gamma^u=2$ and $\gamma^n=3$ modulo $D$.  Its kernel is
-$(D,Y-\widetilde\gamma)$, proving the ideal identity and membership test.
-$\square$
+$(D,Y-\widetilde\gamma)$.  Since the original quotient map has kernel
+$(Y^u-2,Y^n-3)$, the two kernels agree, proving the ideal identity and
+membership test. $\square$
 
 The quotient contains only the distinguished Knight fiber.  Circuit and
 Graver language belongs to a finite integer relation lattice, not directly to
@@ -528,8 +554,26 @@ For the bridge gauge, direct substitution gives
 $\mathcal B_{\boldsymbol\gamma}D_L=D_L\mathcal G_a$.  If
 $y\in\Lambda_L$, then $D_Ly\in\mathbb Z^u$; the gauge identity implies
 $D_L\mathcal G_ay\in\mathbb Z^u$, so $\mathcal G_a$ preserves the weighted
-lattice.  The displayed cokernel isomorphisms and source transport follow.
+lattice.  The gauge gives the first cokernel isomorphism and transports
+$[\mathbf1]$ to $[D_L^{-1}\mathbf1]=[2^{-L}]$.
+
+For the inclusion of the standard lattice, apply the snake lemma to the
+$\mathcal G_a$-equivariant sequence
+
+```math
+0\longrightarrow\mathbb Z^u
+\longrightarrow\Lambda_L
+\longrightarrow\Lambda_L/\mathbb Z^u
+\longrightarrow0.
+```
+
+The kernel and cokernel of the induced map between the first two cokernels
+are subquotients of groups on the finite $2$-group
+$\Lambda_L/\mathbb Z^u$, hence are $2$-primary.  Both cokernels have order
+$|\det\mathcal G_a|=D$, which is odd, so the induced map is an isomorphism.
 $\square$
+
+### Further Exact Consequences
 
 For the candidate profile, $x=D_Ly$ gives
 
@@ -584,6 +628,27 @@ $A_w\upsilon=-\kappa$ becomes
 =-D_L^{-1}E_{\boldsymbol\gamma}\kappa.
 ```
 
+### Proof Of The Further Exact Consequences
+
+The odd-phase candidate equation is
+$\mathcal B_{\boldsymbol\gamma}x=\mathbf1$.  Substituting $x=D_Ly$ into the
+gauge identity gives
+$D_L\mathcal G_ay=\mathbf1$, hence
+$\mathcal G_ay=2^{-L}$.  Subtracting this equation from
+$\mathcal G_a\alpha=\mathbf1$ proves the equation for $Z$.
+
+Iterating $\mathcal G_ay=b$ once around the mechanical cycle gives
+
+```math
+Dy_0=\sum_{t=0}^{u-1}\omega_tb_t=\lambda_a(b).
+```
+
+Substitution of $b=2^{-L}$, $\mathbf1$, and
+$\mathbf1-2^{-L}$ gives the three displayed character identities.  Finally,
+$A_wX=\mathbf w$ and $A_wR=\mathbf w+2^n\kappa$ imply
+$A_w\upsilon=-\kappa$.  Integral gap elimination followed by the bridge
+gauge gives the displayed carry equation. $\square$
+
 The small physical carry alphabet is first aggregated by powers of two across
 each gap and then rescaled by the bridge-dependent gauge.  Exact compression
 therefore does not preserve small support, bounded coefficients, or a simple
@@ -620,7 +685,9 @@ the following are exact realizations of the same obstruction class:
 ```
 
 and the triangular monodromy extension class
-$\rho(w)\bmod D$.  All vanish exactly when $D\mid\rho(w)$.
+$\rho(w)\bmod D$.  Under the displayed natural isomorphisms and scalar
+coordinates, all these classes and residues vanish exactly when
+$D\mid\rho(w)$.
 
 The comparison source $\mathbf1-2^{-L}$ is not another independent
 obstruction.  It is the affine difference between the mechanical and

@@ -19,8 +19,11 @@ required to use the results.
 
 This part isolates the classical rational-cycle framework used throughout the
 repository. The primary external source is Jeffrey C. Lagarias, “The set of
-rational cycles for the $3x+1$ problem,” *Acta Arithmetica* **56** (1990),
-33–53, especially Theorem 2.1 and the denominator discussion. The older
+rational cycles for the $3x+1$ problem,” *Acta Arithmetica* **56**(1) (1990),
+33–53, DOI [10.4064/aa-56-1-33-53](https://doi.org/10.4064/aa-56-1-33-53),
+especially Theorem 2.1 and equation (2.1), printed p. 36. See the
+[publisher record and download](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/en/publishing-house/journals-and-series/acta-arithmetica/all/56/1/106574/the-set-of-rational-cycles-for-the-3x-1-problem)
+or the [EuDML record and full text](https://eudml.org/doc/206298). The older
 repository synthesis is [`cycles.md`](./cycles.md).
 
 ### 1. Setting And Affine Numerator
@@ -288,7 +291,8 @@ exponential margin.
 ### 7. Source Map
 
 - External theorem and denominator source: Lagarias (1990), Theorem 2.1 and
-  pp. 38–39.
+  equation (2.1), p. 36, with later denominator discussion; see the DOI and
+  online full-text links in Part I.
 - Explicit two-log source: [Simons–de Weger (2005/2007), Lemma 12](https://www.deweger.net/papers/%5B35a%5DSidW-3n%2B1-v1.43%5B2007%5D.pdf),
   deriving their bound from Rhin.
 - Repository notation and historical synthesis:

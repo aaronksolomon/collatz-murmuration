@@ -789,10 +789,24 @@ R_3(Q)=\pm D\operatorname{Res}(C_Q,X^n-3).
 
 ### Proof
 
-RBN-R3 gives $\operatorname{Res}(f,h)=\pm D$.  Evaluation at the Knight unit
-induces a surjection $A/hA\to\mathbb Z/D\mathbb Z$; both groups have order
-$D$, proving (RBN-R7.1).  This proves (RBN-R7.2), while Euclidean degree
-comparison proves (RBN-R7.3).
+RBN-R3 gives
+$\det(m_h)=\operatorname{Res}(f,h)=\pm D$, so $A/hA$ is finite of order
+$D$.  Evaluation at the Knight unit defines
+
+```math
+\phi:A/hA\longrightarrow\mathbb Z/D\mathbb Z,
+\qquad
+[Q]\longmapsto Q(\gamma).
+```
+
+It is well defined because $f(\gamma)=h(\gamma)=0$ modulo $D$, and it is
+surjective on constants.  Equal finite orders make $\phi$ an isomorphism.
+Thus $A/hA$ is cyclic, proving the Smith form (RBN-R7.1), and
+$Q(\gamma)\equiv0\pmod D$ exactly when $Q\in hA$.  Since
+$\det(m_h)\ne0$, multiplication
+by $h$ is injective on the free group $A$, proving existence and uniqueness
+in (RBN-R7.2).  Lifting the equality from $A$ to $\mathbb Z[X]$ and comparing
+degrees proves (RBN-R7.3).
 
 The geometric-series identity
 
@@ -800,7 +814,8 @@ The geometric-series identity
 hW_2=(2X^z)^u-3^u\equiv2^{u+z}-3^u=D\pmod f
 ```
 
-proves (RBN-R7.4)--(RBN-R7.5).  If $Q=hB+mE$ in $A$, then
+proves (RBN-R7.4).  If $Q=hB_Q$ in $A$, multiplication by $W_2$ gives
+$QW_2=DB_Q$, proving (RBN-R7.5).  If $Q=hB+mE$ in $A$, then
 $QW_2=DB+mEW_2$ is coefficientwise divisible by $m$.  Conversely, if
 $QW_2=mE$, multiplication by $h$ gives $DQ=mhE$.  Writing $D=md$ and using
 that $A$ is torsion-free gives $dQ=hE$.  In

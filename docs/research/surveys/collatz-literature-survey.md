@@ -344,7 +344,142 @@ plus exact quotient-amplitude constraints.
 
 ---
 
-## 9. Summary of Novelty Positions
+## 9. Knight-Facing Literature Scan (2026-07-20)
+
+This scan asked two narrower questions:
+
+1. Has Knight's reversal/difference method been extended from the exact
+   upper-Christoffel high cycle toward nearby or more complicated parity
+   words?
+2. Do indexed papers, preprints, or substantial informal notes contain the
+   repo's recent Knight-unit, defect-polynomial, low-rank cap, or canonical
+   boundary results?
+
+The search covered the DOI and citation trail for Knight's paper, Google
+Scholar, Semantic Scholar, Crossref, OpenAlex, arXiv through 2026-07-20,
+targeted full-text phrase searches, and the indexed Collatz World discussions.
+Citation databases disagreed because of indexing lag: Google Scholar displayed
+three citations, Semantic Scholar identified two, Crossref counted one, and
+OpenAlex none.  Absence statements below therefore mean **not found in the
+sources searched**, not a proof of worldwide novelty.
+
+### Direct citation trail
+
+- **Kevin Knight, "Collatz high cycles do not exist," *Discrete Mathematics*
+  349(3), 2026, 114812.**  The final paper proves nonintegrality of the exact
+  upper-Christoffel high cycle by combining two rotations whose numerator
+  difference has only a power-of-two obstruction.  Its summary explicitly
+  observes that the method may apply to other pairs of parity vectors.
+  <https://doi.org/10.1016/j.disc.2025.114812>
+- **Olivier Rozier and Claude Terracol, "Paradoxical behavior in Collatz
+  sequences," *Discrete Mathematics* 349(10), 2026, 115167.**  This paper
+  cites Knight for a denominator lower bound and gives a more general version
+  from Ellison.  Its substantive parity-word result is an unordered-
+  majorization order: moving a `1` left across a `0` changes the affine
+  remainder monotonically.  That is relevant local-transfer background, but
+  it does not extend Knight's high-cycle integrality proof to defects.
+  <https://doi.org/10.1016/j.disc.2026.115167>
+- **Jennifer Williams, "A Coordinate System for Collatz Dynamics,"
+  arXiv:2607.01718.**  This cites Knight's Christoffel characterization but
+  organizes alternating-parity chains by the factorization
+  $n+1=\lambda2^a3^b$.  It explicitly leaves the relation between Knight
+  parity vectors and its skeleton paths as future work; it contains no
+  Knight-facing extension used here. <https://arxiv.org/abs/2607.01718>
+
+Knight also published **"A Small Collatz Rule without the Plus One"** in
+*Complex Systems* 35(1), 2026.  It gives a smaller multiplication-only rule
+simulating Collatz and is not an extension of the high-cycle/Christoffel
+argument. <https://doi.org/10.25088/ComplexSystems.35.1.1>
+
+### Informal extensions and near overlaps
+
+The strongest actual extension located is informal:
+
+- **X0rr0, "Rotation swaps, numerator gaps, and central structure in Collatz
+  parity vectors" (Collatz World, 2026-01-27).**  It derives the local
+  `01`--`10` numerator-gap identity and extends Knight's pure-power difference
+  mechanism from Christoffel words to central/palindromic-bispecial words.
+  Prefix placement gives a power of $3$ and terminal placement a power of $2$.
+  This is a genuine conceptual extension of Knight, but not a peer-reviewed
+  theorem and not a treatment of a defect from the high word.
+  <https://forum.collatzworld.com/t/rotation-swaps-numerator-gaps-and-central-structure-in-collatz-parity-vectors/173>
+- **Collatz World notes by `mathkook`, the alias credited there with Knight's
+  paper.**  The June 2025 "Baker-hard" discussion uses the high Christoffel
+  word as a base and flips
+  selected `10` occurrences to `01`, recording the resulting individual
+  $2$-$3$ monomial changes.  January 2026 posts study rotation-difference
+  bounds by longest repeated substring and by $m$-cycle/run-count bins.  These
+  overlap the broad ideas "perturb the high word," "compare several
+  rotations," and "measure word complexity," so none of those broad slogans
+  should be claimed as novel.  They do not derive the repo's legal-bridge
+  coordinate, Knight unit, sparse defect polynomial, dual resultants, or
+  interval-rank theorems.
+  <https://forum.collatzworld.com/t/proving-collatz-is-baker-hard-self-contained/77>
+  <https://forum.collatzworld.com/t/maximum-odd-part-beta-difference-at-different-lrs/171>
+  <https://forum.collatzworld.com/t/maximum-odd-part-beta-difference-for-different-m-cycles/175>
+- **Yagub N. Aliyev, "On integer linear combinations of terms of rational
+  cycles for the generalized 3x+1 problem," *Notes on Number Theory and
+  Discrete Mathematics* 31(3), 2025.**  This studies integral linear
+  combinations of rational-cycle members and common denominators.  It is
+  relevant precedent for using more than one cycle member, but its coefficient
+  criterion is not Knight's rotation cancellation or the repo's defect
+  arithmetic. <https://doi.org/10.7546/nntdm.2025.31.3.658-666>
+- **Oliver Kramer, "Adaptive Search in Collatz Exponent-Code Space via
+  2-adic and 3-adic Constraints," arXiv:2607.10041.**  This compares random,
+  mechanical, and adaptively searched near-critical exponent codes using
+  separate real, $2$-adic, and $3$-adic diagnostics.  Its mechanical baseline
+  is close in vocabulary to the balanced frontier, but it does not cite or
+  extend Knight and does not impose cyclic denominator divisibility.
+  <https://arxiv.org/abs/2607.10041>
+- **Maxwell Siegel, "Fourier Analysis of the Parity-Vector Parameterization
+  of the Generalized Collatz $px+1$ maps," arXiv:2002.12762.**  This is real
+  Collatz/Fourier prior art: it Fourier-analyzes a self-embedded $2$-adic
+  parity-vector characteristic function and derives periodic-point bounds.
+  The author withdrew it as obsolete in 2023.  Its transform and theorem are
+  different from CBR-R6's finite cyclic repayment operator and positive
+  boundary-work identity, but the broad slogan "apply Fourier analysis to a
+  Collatz parity parameterization" is not novel.
+  <https://arxiv.org/abs/2002.12762>
+
+Katharina Lodders's 2026 arXiv preprint **"Selection Rules and Channel
+Structure in a Base Octave Model of Collatz Dynamics"** was also checked as a
+lexical near match.  Its "octaves" are consecutive residue blocks of eight;
+they are unrelated to CBR-R7's factor-two Knight ordering.
+<https://arxiv.org/abs/2604.20181>
+
+Rozier--Terracol's unordered-majorization theorem and the Collatz World swap
+identity are the most relevant prior art for local adjacent transfers.  The
+general combinatorics of Christoffel conjugates, central words, and Ostrowski
+coordinates remains prior art as already recorded in section 6.  What was not
+located is a source composing those facts with positive-integer cycle
+divisibility in the same way as the recent repo results.
+
+### Claim-by-claim placement
+
+| Repo layer | Closest located prior art | Scan verdict |
+|---|---|---|
+| Exact balanced/high-cycle frontier | Halbeisen--Hungerbuehler and Knight | Published prior art; no novelty claim. |
+| Adjacent `01`--`10` numerator change | Classical affine numerator formula; Rozier--Terracol majorization; Collatz World swap note | The local monomial-change mechanism is prior art. |
+| Compare two or more rotations to force a small numerator difference | Knight; Aliyev; Collatz World repeated-substring notes | Broad method is prior art. |
+| R37 exact one-defect reverse-root residual $2^{n-1}-3E_0+E_q$ | Knight plus the generic swap identity | **No exact published or informal match found.** |
+| R38--R39 Bézout Knight unit and the one-variable defect polynomials | Classical Bézout arithmetic is background | **No Collatz source with these formulas found.** |
+| R40--R45 cyclotomic/resultant filters and complete singleton-bridge exclusion | General resultant and Mahler-measure tools | **No direct Collatz precedent found.** |
+| R47--R52 Laurent bridge, Knight ordering, endpoint derivative, and one-interval exclusion | Christoffel conjugacy/Ostrowski literature; generic difference method | **No matching composition or theorem found.** |
+| RBN-R8--RBN-R11 sparse repayment spans and uniform two-Knight-cap exclusion | Baker-type cycle bounds; Knight difference bounds | **No two-interval or plateau-rank result found.** |
+| CBR-R2--CBR-R11 canonical boundary, nested layers, full-support repayment, Fourier/Green identities, and octave ordering | General cyclic boundary, Smith-form, and Green machinery; Siegel's withdrawn Collatz/Fourier preprint | Fourier-on-Collatz is prior art, but **no publication with this operator, package, or its named consequences was found.** |
+
+The defensible novelty position is therefore narrow but strong: the literature
+already contains the high Christoffel word, local swap monomials, and the idea
+of taking differences between rotations.  The apparently new contribution is
+their composition with the legal-bridge geometry and cyclic denominator into
+the exact Knight-unit polynomials, resultant exclusions, low-rank Knight-cap
+theorems, and canonical repayment/boundary structure.  Before external use,
+each theorem should still receive a conventional mathematical novelty review,
+especially against non-indexed theses and older French/German Syracuse notes.
+
+---
+
+## 10. Summary of Novelty Positions
 
 | Area | Literature status | Repo status |
 |---|---|---|
@@ -361,7 +496,7 @@ plus exact quotient-amplitude constraints.
 
 ---
 
-## 10. Search Phrases for Future Updates
+## 11. Search Phrases for Future Updates
 
 ```
 3x+1 parity vector cyclic numerator residue distribution modular
@@ -377,6 +512,10 @@ Cobham theorem automatic generalized polynomial Sturmian word
 Ostrowski numeration Christoffel conjugates finite Sturmian
 Sturmian optimizing measures max-plus topical IFS calibrated subaction
 tropical convexity lower envelope affine cells min-plus separation
+Collatz Christoffel defect adjacent swap rotation numerator difference
+Collatz central word bispecial parity vector integer cycle
+Collatz Bezout unit sparse polynomial resultant 2^n-3^u
+Collatz high cycle nearby parity words interval rank plateau boundary
 ```
 
 ---

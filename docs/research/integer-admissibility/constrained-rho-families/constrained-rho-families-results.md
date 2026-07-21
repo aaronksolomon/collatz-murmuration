@@ -67,8 +67,11 @@ corresponding numerator divided by $D$.  The reduced denominator is
 $D/\gcd(D,F_i)$.
 
 Source: Jeffrey C. Lagarias, “The set of rational cycles for the $3x+1$
-problem,” *Acta Arithmetica* **56** (1990), 33–53, Theorem 2.1 and its
-denominator discussion, [doi:10.4064/aa-56-1-33-53](https://doi.org/10.4064/aa-56-1-33-53).
+problem,” *Acta Arithmetica* **56**(1) (1990), 33–53, Theorem 2.1 and
+equation (2.1), printed p. 36, with its denominator discussion;
+[DOI](https://doi.org/10.4064/aa-56-1-33-53),
+[publisher record and download](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/en/publishing-house/journals-and-series/acta-arithmetica/all/56/1/106574/the-set-of-rational-cycles-for-the-3x-1-problem),
+[EuDML record and full text](https://eudml.org/doc/206298).
 See also
 [`../../cycle-bounds/cycle-bounds-results.md`](../../cycle-bounds/cycle-bounds-results.md).
 
@@ -495,7 +498,7 @@ L_{t+1}\le L_t+a_t.
 
 **Proof.**  From $P(t)=\lfloor tz/u\rfloor-L_t$, take first differences to
 obtain the boxed inverse.  The displayed step inequality is exactly $\gamma_t\ge0$,
-and telescoping gives $\sum_tg_t=\sum_ta_t=z$.  Conversely these facts recover
+and telescoping gives $\sum_t\gamma_t=\sum_ta_t=z$.  Conversely these facts recover
 a nonnegative gap word and its prefix sums.  Nonnegativity of $L$ says
 $P(t)\le\lfloor tz/u\rfloor$, equivalently the centered prefix walk never
 rises above its value at the chosen root, so the root is a cyclic maximum.
@@ -3521,8 +3524,8 @@ D\mid F(L)
 ```
 
 If $\kappa_{\mathrm K}(L)$ is the number of maximal Knight-order plateaux,
-the endpoint expression has exactly $2\kappa_{\mathrm K}(L)$ terms before
-any accidental cancellation.
+the displayed endpoint sum has exactly $2\kappa_{\mathrm K}(L)$ signed tokens
+before equal Laurent exponents are collected across cyclic closure.
 
 **Proof.** Coprimality gives
 $\gcd(z,u)=\gcd(n-u,u)=1$, so the residue ordering is a permutation. Reindex

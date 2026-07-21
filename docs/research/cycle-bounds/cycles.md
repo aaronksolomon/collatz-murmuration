@@ -574,9 +574,11 @@ to justify treating it as an active path to substantially stronger bounds.
 
 ## References
 
-**[Lagarias 1990]** J. C. Lagarias, "The set of rational cycles for the
-3x+1 problem," *Acta Arithmetica* LVI (1990), 33–53.
-PDF: `docs/research/The_set_of_rational_cycles_for_the_.pdf`
+**[Lagarias 1990]** Jeffrey C. Lagarias, “The set of rational cycles for the
+$3x+1$ problem,” *Acta Arithmetica* **56**(1) (1990), 33–53.
+DOI: [10.4064/aa-56-1-33-53](https://doi.org/10.4064/aa-56-1-33-53).
+Online full text: [publisher record and download](https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/en/publishing-house/journals-and-series/acta-arithmetica/all/56/1/106574/the-set-of-rational-cycles-for-the-3x-1-problem),
+[EuDML](https://eudml.org/doc/206298).
 
 This is the primary reference for the rational-cycle framework.  Key results:
 
