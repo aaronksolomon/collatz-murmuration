@@ -11,7 +11,7 @@ Active append-only ledger:
 The standalone objective is closed negatively in the terminal critical rows.
 AB-normalized floor loss remains useful for describing word populations and
 for intermediate finite-basin discharge, but it cannot be the final IA
-obstruction. W7 proves that the exact fixed-row minimum already has relative
+obstruction. WFE-W7 proves that the exact fixed-row minimum already has relative
 scale $\Theta(1/n)$, so no nonempty class can gain the additional critical-row
 factor needed for uniform basin entry. E4 also falsifies the first uniform
 Mahler-size continuation of the two-Knight-interval arithmetic handoff.
@@ -84,20 +84,20 @@ statement. It can still add class-specific basin discharge inside the Layer 0
 survivor strip: $C/n$ works while $\varepsilon$ exceeds a constant multiple of
 $2^{-71}$. In the terminal ultra-critical tail,
 $m_A=\Theta(u/\varepsilon)$ would require $O(\varepsilon/n)$ relative decay, but
-W7 proves that the fixed-row minimum itself is only $\Theta(1/n)$. No
+WFE-W7 proves that the fixed-row minimum itself is only $\Theta(1/n)$. No
 nonempty word class can supply the extra factor there.
 
 ## 3. Existing exact algebraic interface
 
-R35–R36 of the constrained-$\rho$ results provide an immediate bulk
-coordinate.  The formal audit is now complete as W1 in the
+CRF-R35–CRF-R36 of the constrained-$\rho$ results provide an immediate bulk
+coordinate.  The formal audit is now complete as WFE-W1 in the
 [`word-floor exclusion results`](./word-floor-exclusion-results.md). Put
 
 ```math
 Q_2(L)=\sum_{p=0}^{u-1}2^{-L_p}.
 ```
 
-With $\pi_i(p)$ the Green-column probability weights, R35 gives the exact
+With $\pi_i(p)$ the Green-column probability weights, CRF-R35 gives the exact
 mixture identity
 
 ```math
@@ -106,7 +106,7 @@ mixture identity
 \sum_p2^{-L_p}\pi_i(p).
 ```
 
-At the canonical mechanical trough, $L_0=0$ and $\alpha_0=m_A$, so R36 implies
+At the canonical mechanical trough, $L_0=0$ and $\alpha_0=m_A$, so CRF-R36 implies
 
 ```math
 \boxed{
@@ -118,7 +118,7 @@ At the canonical mechanical trough, $L_0=0$ and $\alpha_0=m_A$, so R36 implies
 }
 ```
 
-W8 now identifies the canonical-root measure exactly as
+WFE-W8 now identifies the canonical-root measure exactly as
 $\pi_0(t)=\omega_t/M_{u,z}$ and sharpens the convenient row bound. Any class
 with $Q_2(L)\le K$ has
 
@@ -126,9 +126,9 @@ with $Q_2(L)\le K$ has
 \frac{m(L)}{m_A}<\frac{4\Lambda_{n,u}}nK.
 ```
 
-W2 gives the cardinal conversion
-$Q_2(L)=\sum_{h\ge1}2^{-h}N_h(L)$, while W9 gives its exact weighted analogue
-in the actual Green measure. W10 also proves $Q_2(L)<4k$ for cyclic one-run
+WFE-W2 gives the cardinal conversion
+$Q_2(L)=\sum_{h\ge1}2^{-h}N_h(L)$, while WFE-W9 gives its exact weighted analogue
+in the actual Green measure. WFE-W10 also proves $Q_2(L)<4k$ for cyclic one-run
 count $k$, making the block and bridge-mass coordinates directly comparable.
 
 Singletons occupy the opposite endpoint: for $L=e_p$, almost every bridge
@@ -171,16 +171,16 @@ show how the observed maximum changes with budget.
 
 ## 5. Deferred theorem ladder
 
-1. **Dyadic-mass ceiling.** Apply proved W1–W2 to concrete deterministic
+1. **Dyadic-mass ceiling.** Apply proved WFE-W1–WFE-W2 to concrete deterministic
    bridge classes, sharpen their $1/n$ constants, and tabulate the exact
    interval of $\varepsilon$ on which those constants imply basin entry.
 2. **Easy bulk classes.** Bound $Q_2(L)$ through finite low-level counts
-   $N_h(L)=|\{p:L_p<h\}|$. W6 closes the class with boundedly many contacts
-   below $\lceil\log_2u\rceil+s$ at the $C/n$ relative scale. W7 rules out an
+   $N_h(L)=|\{p:L_p<h\}|$. WFE-W6 closes the class with boundedly many contacts
+   below $\lceil\log_2u\rceil+s$ at the $C/n$ relative scale. WFE-W7 rules out an
    additional asymptotic factor $\varepsilon$ for any nonempty class, so beyond
    the clumped-floor cutoff the task is classification for a non-basin
    obstruction.
-3. **Growing block count.** Use W5 to discharge all sublinear-block families
+3. **Growing block count.** Use WFE-W5 to discharge all sublinear-block families
    allowed by the basin product, then seek bridge/discrepancy control in the
    linear-block regime.
 4. **High-floor localization.** Prove that $r(w)>C/n$ forces large low-height
@@ -190,8 +190,8 @@ show how the observed maximum changes with budget.
    when the localization theorem identifies it as necessary, and quantify
    accumulated deficit by shell.
 6. **Tail handoff.** Singletons are now completely excluded by constrained-
-   $\rho$ R45. Map the remaining interval and higher-rank families into the
-   R46 noncoprime cofactor gate or R47 coprime Laurent-polynomial coordinate.
+   $\rho$ CRF-R45. Map the remaining interval and higher-rank families into the
+   CRF-R46 noncoprime cofactor gate or CRF-R47 coprime Laurent-polynomial coordinate.
 
 RLL is supporting infrastructure for Steps 3–4.  A full global local-ladder
 theorem is not required before proving useful bulk ceilings.
@@ -209,7 +209,7 @@ $\varepsilon>(n-u)/X$ using the AB envelope. Inside the remaining strip, the
 proved bound $m_A\le u/[3(\log 2)\varepsilon]$ shows that a class ceiling $C/n$
 still enters the basin whenever
 $\varepsilon>C/[3(\log 2)X]$. Thus $C/n$ genuinely enlarges the discharged
-domain, but it leaves a terminal tail. W7 identifies the exact fixed-row
+domain, but it leaves a terminal tail. WFE-W7 identifies the exact fixed-row
 minimum
 
 ```math

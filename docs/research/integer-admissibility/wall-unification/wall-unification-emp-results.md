@@ -86,7 +86,7 @@ controls signed carry support or separates its two signs on this domain.
 - boundary: all records in the declared canonical census through $n=18$;
   nothing is claimed for larger rows or a conditioned cycle family.
 
-### Signed carry coefficients do not uniformly compress R47
+### Signed carry coefficients do not uniformly compress CRF-R47
 
 Restricting the same census to all `14,206` coprime rows, exact integer
 Laurent collection after multiplication by $1-Y^{-1}$ gives:
@@ -110,7 +110,7 @@ ordinal `26911`, row $(18,11)$:
 ```
 
 with unsigned/signed supports `2/12`, a ratio of `6`. Hence raw signed support
-is not a uniform compression of the R47 polynomial on this domain.
+is not a uniform compression of the CRF-R47 polynomial on this domain.
 
 - rows:
   [`signed_knight_compression_n18_20260717.csv`](../../../../working_data/wall_unification/signed_knight_compression_n18_20260717.csv)

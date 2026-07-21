@@ -18,10 +18,12 @@ raw artifact, reproducibility command, and boundary beyond which nothing is
 claimed.
 
 The governing strategy is
-[`IA Directions 03`](../directions/ia-directions-03.md).  Work provenance and
-unpromoted observations remain in
-[`central-bridge-work.md`](./central-bridge-work.md)
-and `working_data/central_bridge_falsification/`.
+[`IA Directions 04`](../directions/ia-directions-04.md).  Current work
+provenance and unpromoted observations belong in
+[`central-bridge-work-02.md`](./central-bridge-work-02.md); its
+[`predecessor`](./central-bridge-work.md) preserves Entries 1--19.  Raw
+artifacts remain under `working_data/central_bridge/` and the earlier
+`working_data/central_bridge_falsification/` set.
 
 ## Result Register
 
@@ -43,28 +45,28 @@ and `working_data/central_bridge_falsification/`.
 - [CBR-R14 — CRT amplitude pins and neutral-segment restrictions](#cbr-r14--crt-amplitude-pins-and-neutral-segment-restrictions)
 - [CBR-R15 — Exact chord order and low-cardinality coset criteria](#cbr-r15--exact-chord-order-and-low-cardinality-coset-criteria)
 - [CBR-R16 — Exact pin-lift system and gap quantization](#cbr-r16--exact-pin-lift-system-and-gap-quantization)
-  - [R16.1 — Adjacent CRT correction normal form](#cbr-r161--adjacent-crt-correction-normal-form)
-  - [R16.2 — Exact self-similar pin-lift circuit](#cbr-r162--exact-self-similar-pin-lift-circuit)
-  - [R16.3 — Exact pin-lift budget](#cbr-r163--exact-pin-lift-budget)
-  - [R16.4 — First-lift gap quantization](#cbr-r164--first-lift-gap-quantization)
+  - [CBR-R16.1 — Adjacent CRT correction normal form](#cbr-r161--adjacent-crt-correction-normal-form)
+  - [CBR-R16.2 — Exact self-similar pin-lift circuit](#cbr-r162--exact-self-similar-pin-lift-circuit)
+  - [CBR-R16.3 — Exact pin-lift budget](#cbr-r163--exact-pin-lift-budget)
+  - [CBR-R16.4 — First-lift gap quantization](#cbr-r164--first-lift-gap-quantization)
 - [CBR-R17 — Defect-block propagation and bounded-window determination](#cbr-r17--defect-block-propagation-and-bounded-window-determination)
-  - [R17.1 — Signed defect demand](#cbr-r171--signed-defect-demand)
-  - [R17.2 — Primitive zero-defect block lift](#cbr-r172--primitive-zero-defect-block-lift)
-  - [R17.3 — Signed one-lift exclusion](#cbr-r173--signed-one-lift-exclusion)
-  - [R17.4 — Pin-perfect equivalence](#cbr-r174--pin-perfect-equivalence)
-  - [R17.5 — Exact multi-window composition and CRT refinement](#cbr-r175--exact-multi-window-composition-and-crt-refinement)
-  - [R17.6 — Bounded-window amplitude determination](#cbr-r176--bounded-window-amplitude-determination)
+  - [CBR-R17.1 — Signed defect demand](#cbr-r171--signed-defect-demand)
+  - [CBR-R17.2 — Primitive zero-defect block lift](#cbr-r172--primitive-zero-defect-block-lift)
+  - [CBR-R17.3 — Signed one-lift exclusion](#cbr-r173--signed-one-lift-exclusion)
+  - [CBR-R17.4 — Pin-perfect equivalence](#cbr-r174--pin-perfect-equivalence)
+  - [CBR-R17.5 — Exact multi-window composition and CRT refinement](#cbr-r175--exact-multi-window-composition-and-crt-refinement)
+  - [CBR-R17.6 — Bounded-window amplitude determination](#cbr-r176--bounded-window-amplitude-determination)
 - [CBR-R18 — Low-height closest-row theorem](#cbr-r18--low-height-closest-row-theorem)
-  - [R18.1 — Repayment-mass coordinate floor](#cbr-r181--repayment-mass-coordinate-floor)
-  - [R18.2 — Height-one closest-row bound](#cbr-r182--height-one-closest-row-bound)
-  - [R18.3 — Baseline span and divisibility cost](#cbr-r183--baseline-span-and-divisibility-cost)
-  - [R18.4 — Three-level area–pin incidence](#cbr-r184--three-level-areapin-incidence)
-  - [R18.5 — Low-height closest-row theorem](#cbr-r185--low-height-closest-row-theorem)
+  - [CBR-R18.1 — Repayment-mass coordinate floor](#cbr-r181--repayment-mass-coordinate-floor)
+  - [CBR-R18.2 — Height-one closest-row bound](#cbr-r182--height-one-closest-row-bound)
+  - [CBR-R18.3 — Baseline span and divisibility cost](#cbr-r183--baseline-span-and-divisibility-cost)
+  - [CBR-R18.4 — Three-level area–pin incidence](#cbr-r184--three-level-areapin-incidence)
+  - [CBR-R18.5 — Low-height closest-row theorem](#cbr-r185--low-height-closest-row-theorem)
 - [CBR-R19 — Closest-row grammar and span-locality bounds](#cbr-r19--closest-row-grammar-and-span-locality-bounds)
-  - [R19.1 — Closest-row short mechanical grammar](#cbr-r191--closest-row-short-mechanical-grammar)
-  - [R19.2 — Individual span and amplitude bounds](#cbr-r192--individual-span-and-amplitude-bounds)
-  - [R19.3 — Nonconvergent closest-row locality](#cbr-r193--nonconvergent-closest-row-locality)
-  - [R19.4 — All-row Gouillon span locality](#cbr-r194--all-row-gouillon-span-locality)
+  - [CBR-R19.1 — Closest-row short mechanical grammar](#cbr-r191--closest-row-short-mechanical-grammar)
+  - [CBR-R19.2 — Individual span and amplitude bounds](#cbr-r192--individual-span-and-amplitude-bounds)
+  - [CBR-R19.3 — Nonconvergent closest-row locality](#cbr-r193--nonconvergent-closest-row-locality)
+  - [CBR-R19.4 — All-row Gouillon span locality](#cbr-r194--all-row-gouillon-span-locality)
 
 ## CBR-R1 — Singleton Counterfamily To The Universal Loss Bounds
 
@@ -207,7 +209,7 @@ $F_0=\rho_{\min}$ and $\Delta_{\mathrm{rot}}=0$.  Substitution of
 $K=3$, $M=1$, and (CBR-R1.2) proves (CBR-R1.3)--(CBR-R1.4). $\square$
 
 **Boundary.**  This counterfamily is not integer admissible and singleton
-bridges are already excluded by constrained-$\rho$ R42--R45.  CBR-R1 does not
+bridges are already excluded by constrained-$\rho$ CRF-R42--CRF-R45.  CBR-R1 does not
 refute a loss theorem restricted to the admissible or high-complexity residual
 branch; it proves that the proposed universal all-legal formulations are too
 strong.
@@ -322,7 +324,7 @@ Q_L^\partial(X)
 \tag{CBR-R2.3}
 ```
 
-The R50 criterion becomes the exact equivalence
+The CRF-R50 criterion becomes the exact equivalence
 
 ```math
 D\mid F(L)
@@ -477,8 +479,8 @@ Q_L^\partial(\gamma)
 \pmod D.
 ```
 
-R50 proves that every factor outside $\mathcal P_L(\gamma)$ is a unit.
-This proves (CBR-R2.4).  Collecting the endpoint tokens of R50 by maximal
+CRF-R50 proves that every factor outside $\mathcal P_L(\gamma)$ is a unit.
+This proves (CBR-R2.4).  Collecting the endpoint tokens of CRF-R50 by maximal
 plateau gives (CBR-R2.3).
 
 Adjacent maximal plateaux have distinct dyadic values.  Every internal
@@ -563,7 +565,7 @@ intervals.  If it is one interval $[a,b]$, then
 \tag{CBR-R3.4}
 ```
 
-so it is exactly an R51 one-cap support.
+so it is exactly a CRF-R51 one-cap support.
 
 For $J\subseteq\{0,\ldots,u-1\}$ with $0\notin J$, put
 

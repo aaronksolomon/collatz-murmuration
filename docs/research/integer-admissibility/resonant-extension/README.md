@@ -45,7 +45,7 @@ The master audit then proved that the obstruction, carry, triangular
 monodromy, candidate Green source, rooted numerator, and Knight character are
 realizations of one cyclic $D$-torsion class.  Integral physical-to-odd
 elimination is exact, while the bridge gauge lives on the weighted lattice
-$\Lambda_L=D_L^{-1}\mathbb Z^u$.  R35's comparison source
+$\Lambda_L=D_L^{-1}\mathbb Z^u$.  CRF-R35's comparison source
 $\mathbf1-2^{-L}$ is the affine complement of the obstruction source
 $2^{-L}$, not a second independent class.
 

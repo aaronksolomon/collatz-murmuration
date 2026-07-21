@@ -24,8 +24,10 @@ or a choice between them as a proved or final proof architecture.
 
 Exact theorem statements and hypotheses are in
 [`central-bridge-results.md`](../central-bridge/central-bridge-results.md).
-Theory provenance, audits, and computation history are in
-[`central-bridge-work.md`, Entries 17--18](../central-bridge/central-bridge-work.md#entry-17-pinlift-theory-return-and-audit).
+Theory provenance and audits are in
+[`central-bridge-work.md`, Entries 17--18](../central-bridge/central-bridge-work.md#entry-17-pinlift-theory-return-and-audit);
+active computation and reconciliation work continues in
+[`central-bridge-work-02.md`](../central-bridge/central-bridge-work-02.md).
 No all-bridge contradiction is currently proved.
 
 ## 2. Established Low-Height Reduction
@@ -148,7 +150,8 @@ exactly.
 ## 8. Handoff And Update Discipline
 
 Substantial theory pushes and completed compute rounds append to
-[`central-bridge-work.md`](../central-bridge/central-bridge-work.md).  Exact
+[`central-bridge-work-02.md`](../central-bridge/central-bridge-work-02.md).
+Exact
 proved results belong in the central-bridge results file and theory result
 index.  This direction file should next change only after the requested
 strategy reconciliation is explicitly reviewed and accepted.

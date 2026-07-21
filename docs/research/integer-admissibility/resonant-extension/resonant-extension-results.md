@@ -5,8 +5,8 @@ Date: 2026-07-18
 
 This note promotes the exact class-level content of IA-F1--IA-F5.  It imports
 the cyclic Smith theorem ML-R4, the complete lattice obstruction ML-R5, the
-canonical carry recurrence, the legal-bridge reconstruction, R35, R38, R47,
-and R50 under their stated hypotheses.  These results organize existing
+canonical carry recurrence, the legal-bridge reconstruction, CRF-R35, CRF-R38, CRF-R47,
+and CRF-R50 under their stated hypotheses.  These results organize existing
 integer-admissibility coordinates; they do not exclude a new cycle family.
 
 Fix a rooted binary word $w=(w_0,\ldots,w_{n-1})$ with
@@ -246,7 +246,7 @@ The word “integral” is essential: rational diagonalization, splitting after
 passing to a finite-index lattice, or conjugacy by a nonunimodular rational
 matrix is weaker and does not imply integer admissibility.
 
-## RE-R3 — Lifted determinant height and R47 character
+## RE-R3 — Lifted determinant height and CRF-R47 character
 
 **Status: Proved for every legal canonical bridge, with the arithmetic
 criterion in coprime rows.**  Let $L$ be a legal bridge and let $j_t$ be the
@@ -278,7 +278,7 @@ then
 \mathfrak h_t=r_t+uL_t.}
 ```
 
-Consequently R47's Laurent section is exactly the lifted-height character
+Consequently CRF-R47's Laurent section is exactly the lifted-height character
 
 ```math
 \boxed{
@@ -286,7 +286,7 @@ Consequently R47's Laurent section is exactly the lifted-height character
 =\sum_{t=0}^{u-1}Y^{-\mathfrak h_t}.}
 ```
 
-When $\gcd(n,u)=1$, let $\gamma$ be the R38 Knight unit.  Then
+When $\gcd(n,u)=1$, let $\gamma$ be the CRF-R38 Knight unit.  Then
 
 ```math
 \boxed{
@@ -323,7 +323,7 @@ $D$,
 Multiplication by $3^{u-1}$ and summation gives the rooted numerator $F(L)$.
 $\square$
 
-R50 is the discrete boundary of this lifted-height occupation character:
+CRF-R50 is the discrete boundary of this lifted-height occupation character:
 multiplication by $1-Y^{-1}$ telescopes every maximal constant-height run to
 its two endpoints.
 
@@ -583,7 +583,7 @@ For the candidate profile, $x=D_Ly$ gives
 ```
 
 The mechanical profile $\alpha$ satisfies $\mathcal G_a\alpha=\mathbf1$.
-Therefore $Z=\alpha-y$ satisfies exactly R35's equation
+Therefore $Z=\alpha-y$ satisfies exactly CRF-R35's equation
 
 ```math
 \boxed{
@@ -614,7 +614,7 @@ three distinguished sources,
 ```
 
 Thus the candidate source $2^{-L}$ carries the physical obstruction class,
-while R35's nonnegative comparison source is its affine complement relative
+while CRF-R35's nonnegative comparison source is its affine complement relative
 to the mechanical source.  The cokernel modulo $D$ does not retain the
 canonical-root refinement modulo $2D$.
 
@@ -656,7 +656,7 @@ sign pattern.
 
 ## RE-R6 — Master class-level unification and representative boundary
 
-**Status: Proved from RE-R1--RE-R5 and R47.**  At a canonical odd-step root,
+**Status: Proved from RE-R1--RE-R5 and CRF-R47.**  At a canonical odd-step root,
 the following are exact realizations of the same obstruction class:
 
 ```math

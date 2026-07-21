@@ -33,6 +33,19 @@ A results file must be:
 6. **Separated from strategy.** Research recommendations belong in a current
    directions file; chronological development belongs in a work ledger.
 
+### Result-Code Namespaces
+
+Canonical external result codes must be globally unambiguous.  Use a short
+workspace prefix followed by the workspace's stable local family and ordinal,
+for example `CBR-R18`, `CRF-R14`, `RLL-R3`, or `WFE-W8`.  A namespace-only
+migration preserves the existing family letter and ordinal; semantic changes
+such as `F` to `N` or `W` to `R` require a separate reviewed migration.
+
+When modernizing a legacy bare-code results file, state the namespaced codes
+at the top of the file and retain the former bare codes as explicit legacy
+aliases.  Update current theorem-facing documents, but do not rewrite frozen
+packets, archives, snapshots, or earlier append-only work-ledger entries.
+
 ## 2. Canonical Layout
 
 Use this order, omitting only sections that genuinely do not apply:

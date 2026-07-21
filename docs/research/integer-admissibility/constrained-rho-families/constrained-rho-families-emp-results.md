@@ -53,7 +53,7 @@ counts.
   `working_data/run_singleton_knight_census_20260716.zsh`.
 
 **Boundary.** This is bounded evidence and a regression panel, not the finite
-certificate used by R45. Complete singleton closure instead uses the explicit
+certificate used by CRF-R45. Complete singleton closure instead uses the explicit
 $n=3423$ asymptotic onset and the much larger standalone cycle-length theorem
 CB-R8 below that onset.
 
@@ -75,7 +75,7 @@ z\le u<2z,
 z\ge4,
 ```
 
-and every R51 cap $J\subseteq\{1,\ldots,z-1\}$ having exactly two maximal
+and every CRF-R51 cap $J\subseteq\{1,\ldots,z-1\}$ having exactly two maximal
 Knight intervals.  This is `141` rows and
 
 ```math
@@ -103,7 +103,7 @@ the two distinct intersections
 ```
 
 All operations use exact integer arithmetic.  Focused tests verify the row
-predicate, complete interval count, R51 polynomial construction, Knight
+predicate, complete interval count, CRF-R51 polynomial construction, Knight
 evaluation, and the reported row-$(12,7)$ maximum.
 
 **Result.** No cap violates the sufficient size inequality:

@@ -12,15 +12,18 @@ returns are checkpointed separately so the ledger can remain compact.
 ## Documents
 
 - [`central-bridge-results.md`](./central-bridge-results.md) — canonical exact
-  results CBR-R1--CBR-R8 and finite certificate CBR-C1.
-- [`central-bridge-work.md`](./central-bridge-work.md) — active append-only work
-  ledger, including compact theory-return handoffs and computation rounds.
+  results CBR-R1--CBR-R19 and finite certificates CBR-C1--CBR-C2.
+- [`central-bridge-work-02.md`](./central-bridge-work-02.md) — active
+  append-only work ledger.
+- [`central-bridge-work.md`](./central-bridge-work.md) — closed predecessor
+  ledger through CBR-R19.
 - [`central-bridge-emp-results.md`](./central-bridge-emp-results.md) — durable
   direction-shaping empirical findings.
 - [`snapshots/README.md`](./snapshots/README.md) — dated full theory-return
   checkpoints and their audit status.
-- [`../state-packets/ia-state-packet-02.md`](../state-packets/ia-state-packet-02.md)
-  — current task-neutral IA handoff incorporating CBR-R1--CBR-R8.
+- [`../state-packets/ia-state-packet-03.md`](../state-packets/ia-state-packet-03.md)
+  — current task-neutral IA handoff incorporating CBR-R1--CBR-R19 and
+  CBR-C1--CBR-C2.
 
 Raw probe records, logs, metadata, and consolidated reports remain under
 `working_data/central_bridge_falsification/`.  That historical path and the

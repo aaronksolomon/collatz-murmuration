@@ -13,7 +13,7 @@ power, prove a direct sparse nonvanishing statement, or force the remaining
 arithmetic hard core into an incompatible bridge/Green or cylinder/address
 configuration.
 
-The program begins with legal two-Knight-interval caps because R51 gives a
+The program begins with legal two-Knight-interval caps because CRF-R51 gives a
 five-term polynomial, E1 exhausts the exact family through $n=60$, and the
 observed root switches expose the precise information lost by complementary
 resultants.
@@ -27,8 +27,8 @@ degree of freedom.
 
 ## 2. Imported Exact Structure
 
-For a coprime positive-$D$ row and a legal two-interval cap $J$, R51 gives a
-five-term polynomial $Q_J$.  RE-R4 and R51 give
+For a coprime positive-$D$ row and a legal two-interval cap $J$, CRF-R51 gives a
+five-term polynomial $Q_J$.  RE-R4 and CRF-R51 give
 
 ```math
 D\mid F(L)
@@ -45,7 +45,7 @@ where
 \pmod D.
 ```
 
-Define the canonical R54 norm projection
+Define the canonical CRF-R54 norm projection
 
 ```math
 R_2(Q_J)=\operatorname{Res}(Q_J,X^u-2).

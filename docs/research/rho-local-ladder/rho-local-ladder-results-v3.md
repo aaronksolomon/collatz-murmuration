@@ -12,6 +12,13 @@ numerator.
 
 Date: 2026-07-14  
 Active work ledger: [`rho-ll-work.md`](./rho-ll-work.md)
+
+Namespace: canonical external result codes are `RLL-R1`--`RLL-R33` and
+`RLL-F1`--`RLL-F6`.  The former bare codes `R*` and `F*` remain legacy
+aliases for historical packets, ledgers, and snapshots.  Here `F*` is the
+file's legacy falsified-claim family; any future status-code normalization is
+a separate migration.
+
 Historical work and result ledgers:
 [`../rho-cascade/rho-monodromy-work.md`](../rho-cascade/rho-monodromy-work.md),
 [`rho-local-ladder-results.md`](./rho-local-ladder-results.md) and
@@ -152,7 +159,7 @@ The intended interface is
 \text{RLL comparison and rigidity results}.
 ```
 
-The transfer in R3 is a comparison operation on the fixed-row word space.
+The transfer in RLL-R3 is a comparison operation on the fixed-row word space.
 There is no claim that applying it to a divisible word produces another
 divisible word.  What IA imports from RLL is structural information about the
 candidate's location and neighboring comparison geometry, together with
@@ -172,7 +179,7 @@ proved closure modules for families identified by the IA entrance theorem.
 
 ## 2. Foundational Fixed-Row Results
 
-### R1 — Rooted $\rho$ Formula And Adjacent-Root Recurrence
+### RLL-R1 — Rooted $\rho$ Formula And Adjacent-Root Recurrence
 
 For the binary word represented by $\boldsymbol\gamma$, rooted at its $i$-th one-bit,
 
@@ -206,7 +213,7 @@ Division by $D$ gives the normalized form.
 
 **Status:** Proved.  This combines historical RLL-1 and RLL-2.
 
-### R2 — Balanced Mechanical Necklace Is The Global Endpoint
+### RLL-R2 — Balanced Mechanical Necklace Is The Global Endpoint
 
 If $r\in\arg\max S$, then for $1\le t<u$,
 
@@ -237,7 +244,7 @@ prefixes simultaneously.
 
 **Status:** Proved.  Historical RLL-3.
 
-### R3 — Exact Oriented-Transfer Criterion
+### RLL-R3 — Exact Oriented-Transfer Criterion
 
 Suppose $\gamma_q>0$, and let $\boldsymbol\gamma'$ be obtained by moving one zero from after the
 $q$-th one to before it:
@@ -272,7 +279,7 @@ $S_{q+1}-S_q=\gamma_q-z/u\ge0$ and integrality imply $\gamma_q\ge1$.
 
 **Status:** Proved.  Historical RLL-4 and RLL-5.
 
-### R4 — Extremal-Pair Slack Identity
+### RLL-R4 — Extremal-Pair Slack Identity
 
 Choose the plateau-optimized extremal pair
 
@@ -310,7 +317,7 @@ $\widetilde F_r$, substitute $P_q(t)=P_r(t)+\Delta_t$, and factor out $W_t$.
 
 **Status:** Proved.  Historical RLL-6.
 
-### R5 — Zero-Free And Coprime Rows Close
+### RLL-R5 — Zero-Free And Coprime Rows Close
 
 If
 
@@ -327,7 +334,7 @@ then every nonbalanced word satisfies
 
 In particular, this holds whenever $\gcd(u,z)=1$.
 
-**Proof.**  Under the zero-free hypothesis every summand in R4 is
+**Proof.**  Under the zero-free hypothesis every summand in RLL-R4 is
 nonnegative.  Equality would force $\Delta_t=1$ for every $t$, which is the
 tight balanced corridor.  In a coprime row, $tz/u$ is nonintegral for
 $1\le t<u$, so the extremal prefix bounds differ by at least one and give
@@ -335,7 +342,7 @@ $\Delta_t\ge1$.
 
 **Status:** Closed subcase.  Historical RLL-7 and RLL-8.
 
-### R6 — Primitive-Root Descent
+### RLL-R6 — Primitive-Root Descent
 
 If a cyclic gap word is an exact repetition $\boldsymbol\gamma=v^k$ with $k>1$, then its
 primitive root belongs to the lower row
@@ -359,7 +366,7 @@ primitive cases in the higher row.  Historical RLL-9.
 The remaining hard case has both zero returns $\Delta_t=0$ and active sites
 $\Delta_t\ge2$.
 
-### R7 — Exact Zero-Return Block Ledger
+### RLL-R7 — Exact Zero-Return Block Ledger
 
 Let
 
@@ -405,14 +412,14 @@ then
 C_j=W_{a_j}(E_j-\mathbf 1_{j\ge1}).
 ```
 
-**Proof.**  Partition the exact sum in R4 into the open intervals between
+**Proof.**  Partition the exact sum in RLL-R4 into the open intervals between
 successive zero returns and assign each noninitial zero-return debt to the
 block that follows it.
 
 **Status:** Proved identity.  Individual $C_j$ need not be positive;
 pointwise block repayment is falsified.  Historical RLL-10.
 
-### R8 — Shifted Returns And Barycentric Transport
+### RLL-R8 — Shifted Returns And Barycentric Transport
 
 If $a$ is a zero return, then $(q+a,r+a)$ is again a simultaneous extremal
 pair and plateau optimization gives
@@ -475,7 +482,7 @@ which rearranges to the stated bound.
 
 **Status:** Proved.  Historical RLL-11 through RLL-13.
 
-### R9 — Barrier Coordinates And Support-Level Sufficient Criterion
+### RLL-R9 — Barrier Coordinates And Support-Level Sufficient Criterion
 
 Define the distances above and below the two extremal plateaus by
 
@@ -506,14 +513,14 @@ Writing $\theta=\Lambda_{n,u}^{1/u}$, the support inequality
 is sufficient for $\widetilde F_q-2\widetilde F_r>0$.
 
 **Proof.**  Substitute
-$P_q(t)=tz/u+h_t$ and $P_r(t)=tz/u-k_t$ in R4.  On every active site,
+$P_q(t)=tz/u+h_t$ and $P_r(t)=tz/u-k_t$ in RLL-R4.  On every active site,
 $Z_t\ge(3/4)B\theta^t$; the displayed support inequality makes this active
 mass exceed the total zero-return debt.
 
 **Status:** Proved sufficient criterion.  It is not necessary and is not a
 universal theorem.  Historical RLL-14 through RLL-16.
 
-### R10 — Corridor-Defect And Binary-Endpoint Forms
+### RLL-R10 — Corridor-Defect And Binary-Endpoint Forms
 
 Define
 
@@ -589,7 +596,7 @@ u=mN,
 
 The $\tau$-orbits are the residue columns modulo $m$.
 
-### R11 — Terminal-Full Cohomology And Plateau Filter
+### RLL-R11 — Terminal-Full Cohomology And Plateau Filter
 
 In terminal-full form,
 
@@ -618,7 +625,7 @@ S_i\le S_r.
 
 These are affine-linear constraints in $K$.
 
-**Proof.**  Terminal-full means $E=C$, so the corridor equation in R10 gives
+**Proof.**  Terminal-full means $E=C$, so the corridor equation in RLL-R10 gives
 $\gamma_i-\gamma_{i+\tau}=2c_{i-q}$.  Integrating this cyclic difference equation
 leaves one additive constant on each $\tau$-orbit.  Every walk difference is
 affine-linear in these constants.
@@ -627,7 +634,7 @@ affine-linear in these constants.
 alone is insufficient; plateau realizability is essential.  Historical
 RLL-19 and RLL-20.
 
-### R12 — Return-Equality Matrix
+### RLL-R12 — Return-Equality Matrix
 
 For a zero return $a$ and $x\in\{q,r\}$, the equality
 $S_{x+a}=S_x$ becomes
@@ -665,7 +672,7 @@ two right-hand sides equal.
 
 **Status:** Proved linear reduction.  Historical RLL-21.
 
-### R13 — Orbitwise Defect Conservation, Residue Coverage, And Rank
+### RLL-R13 — Orbitwise Defect Conservation, Residue Coverage, And Rank
 
 Translate so $q=0$ and $r=\tau$, and write
 
@@ -705,7 +712,7 @@ spans the codimension-one zero-sum subspace.
 **Status:** Proved in the terminal-full all-active subfamily.  Historical
 RLL-22 and v2 Result 5.
 
-### R14 — Zero-Transversal Stabilizer Descent
+### RLL-R14 — Zero-Transversal Stabilizer Descent
 
 Let the genuine simultaneous-return transversal be
 
@@ -740,13 +747,13 @@ Thus $\boldsymbol\gamma$ is imprimitive.
 **Proof.**  Stabilizer invariance makes
 $h_a=\gamma_{a+p}-\gamma_a$ constant on each $\tau$-orbit.  Translation by $p$ also
 preserves all simultaneous-return equalities, so the vector of orbit
-constants lies in the return-matrix kernel.  R13 makes this the all-ones
+constants lies in the return-matrix kernel.  RLL-R13 makes this the all-ones
 line.  Summing $h_a$ around the word forces the common constant to be zero.
 
 **Status:** Proved.  A stabilizer is a sufficient descent mechanism; its
 existence is not universal.  Historical RLL-25 and RLL-27; v2 Result 6.
 
-### R15 — Long-Orbit Baseline Coordinates
+### RLL-R15 — Long-Orbit Baseline Coordinates
 
 In the one-zero-per-column long-orbit normal form, assume
 
@@ -816,7 +823,7 @@ floor walk lies on the lattice $(1/m')\mathbb Z$.
 fractional-center narrow-strip case remains open.  Historical RLL-23 and
 RLL-26.
 
-### R16 — Ordinary Translation Is A Skew/Carry Action
+### RLL-R16 — Ordinary Translation Is A Skew/Carry Action
 
 Write every phase uniquely as $i=s+k\tau$ with
 $0\le s<m$, $0\le k<N$.  For an ordinary translation
@@ -855,7 +862,7 @@ $u=mN$.
 coordinates is not the correct form of ordinary periodicity.  Historical
 RLL-24.
 
-### R17 — Constant-Baseline Two-Level Columns
+### RLL-R17 — Constant-Baseline Two-Level Columns
 
 In the constant-baseline branch with $z=2mt$, every column has the form
 
@@ -886,7 +893,7 @@ or
 B_N=\left(1,\frac N2-1\right).
 ```
 
-**Proof.**  The reconstruction in R14 has one $+2$ event and one $-2$
+**Proof.**  The reconstruction in RLL-R14 has one $+2$ event and one $-2$
 event per column; integrating gives a low level plus one high cyclic
 interval.  Summing the column gives $NK_s+2\ell_s=2t$.  At $t=N-1$, solve
 $N\mid2(N-1-\ell_s)$ in the ranges $K_s\ge0$ and
@@ -895,7 +902,7 @@ $0\le\ell_s<N$.
 **Status:** Proved in the terminal-full constant-baseline normal form.
 Historical RLL-28 and RLL-29.
 
-### R18 — Signed Events: Odd Closure And Even Antipodal Reduction
+### RLL-R18 — Signed Events: Odd Closure And Even Antipodal Reduction
 
 Let $z_s=s+\zeta_s\tau$ be the zero return in column $s$.  Keeping the
 residue-wrap carry, define the signed event displacement $r_s\pmod N$.  Then
@@ -911,7 +918,7 @@ N\mid2(1+mdr_s).
 ```
 
 For odd $N>2$, all columns must have one common orientation.  This gives a
-nontrivial translation stabilizer of $Z$, so R14 implies that $\boldsymbol\gamma$ is
+nontrivial translation stabilizer of $Z$, so RLL-R14 implies that $\boldsymbol\gamma$ is
 imprimitive.
 
 For even $N=2M\ge6$, after a possible reversal the ordinary zero-return
@@ -932,7 +939,7 @@ to an open binary antipodal-step problem.  Historical RLL-30 and RLL-31.
 
 ## 5. Closed Terminal-Full Low-Order Families
 
-### R19 — Terminal-Full $N=2$ Pair-Mass Rigidity
+### RLL-R19 — Terminal-Full $N=2$ Pair-Mass Rigidity
 
 Let
 
@@ -974,15 +981,15 @@ and hence
 
 **Proof.**  The uniform profile $p_t=1$ realizes the prescribed simultaneous
 returns.  Any other realization differs by an orbit-constant vector
-$a_t=p_t-1$ lying in the return-matrix kernel.  By R13 this vector is
+$a_t=p_t-1$ lying in the return-matrix kernel.  By RLL-R13 this vector is
 constant, and $\sum_ta_t=0$ makes it zero.
 
 **Status:** Proved under the terminal-full $N=2$ simultaneous-return
 hypotheses.  Historical RLL-32.
 
-### R20 — Exact Weighted-Phase Closure For $N=2$
+### RLL-R20 — Exact Weighted-Phase Closure For $N=2$
 
-For the realization in R19, define
+For the realization in RLL-R19, define
 
 ```math
 Y_i=2^{-z_i}X_i.
@@ -1015,7 +1022,7 @@ then $M\ge11/14$, and for the plateau-optimized antipodal pair
 >0.
 ```
 
-**Proof.**  The conjugated recurrence follows from R1 and
+**Proof.**  The conjugated recurrence follows from RLL-R1 and
 $\gamma_i=1+z_i-z_{i+1}$.  Compose over a half-turn and use
 $z_{i+m}=1-z_i$ to obtain the reflection.  At a cyclic $0\to1$ boundary,
 both phase-$1$ values are at most $M$, so
@@ -1034,7 +1041,7 @@ Finally,
 even when support-level geometric dominance fails.  Historical RLL-33 and v2
 Result 15.
 
-### R21 — Known $N=4$ Exceptional Family Closes
+### RLL-R21 — Known $N=4$ Exceptional Family Closes
 
 For the representative
 
@@ -1114,7 +1121,7 @@ Entries 2–3.
 These are the current theorem-facing coordinates for the unresolved
 terminal-full branch.
 
-### R22 — General Affine Conjugation
+### RLL-R22 — General Affine Conjugation
 
 Suppose
 
@@ -1151,11 +1158,11 @@ A[i,L]
 ```
 
 **Proof.**  Substitute $X_i=2^{h_i}Y_i$ and the coboundary decomposition of
-$\gamma_i$ into R1.  Segment composition multiplies the one-step slopes.
+$\gamma_i$ into RLL-R1.  Segment composition multiplies the one-step slopes.
 
 **Status:** Proved identity.  Historical RLL-34 and v2 Result 7.
 
-### R23 — Column-Floor Baseline
+### RLL-R23 — Column-Floor Baseline
 
 For each residue column define
 
@@ -1196,7 +1203,7 @@ residue modulo $m$.
 **Status:** Proved.  This is the canonical baseline for the current
 monodromy program.  V2 Result 8.
 
-### R24 — Constant $\tau$-Block Slope
+### RLL-R24 — Constant $\tau$-Block Slope
 
 Let $i_j=i_0+j\tau$.  Every $\tau$-block has the same baseline mass:
 
@@ -1228,11 +1235,11 @@ a^N=\Lambda_{n,u}^{-d}<1.
 
 **Proof.**  A block of length $\tau=md$ contains each entry of the
 $m$-periodic baseline exactly $d$ times.  Its mass is therefore
-$d\sum_{s=0}^{m-1}b_s=\tau z/u$.  Apply the segment-slope formula in R22.
+$d\sum_{s=0}^{m-1}b_s=\tau z/u$.  Apply the segment-slope formula in RLL-R22.
 
 **Status:** Proved.  V2 Result 9.
 
-### R25 — Constant-Slope Cyclic Green Formula
+### RLL-R25 — Constant-Slope Cyclic Green Formula
 
 The $\tau$-orbit recurrence has the form
 
@@ -1262,7 +1269,7 @@ $Y_j=a^NY_j+\sum_{t=0}^{N-1}a^{N-1-t}C_{j+t}$.
 
 **Status:** Proved.  V2 Result 10.
 
-### R26 — Exact Scalar Repayment Invariant
+### RLL-R26 — Exact Scalar Repayment Invariant
 
 For the optimized edge
 
@@ -1288,7 +1295,7 @@ Then
 \Gamma_jY_j-2w_{j+1}C_j.
 ```
 
-Substitution of R25 yields
+Substitution of RLL-R25 yields
 
 ```math
 (1-a^N)\Phi_j=\mathscr S_j,
@@ -1324,7 +1331,7 @@ the coefficient of $C_j$.
 **Status:** Proved identity; positivity is open in general.  Historical
 RLL-38 and v2 Result 11.
 
-### R27 — Height Is Centered Block-Mass Deviation
+### RLL-R27 — Height Is Centered Block-Mass Deviation
 
 The two optimized endpoints lie in the same residue column, so their column
 floors agree.  Hence
@@ -1366,14 +1373,14 @@ so
 ```
 
 **Proof.**  Sum $\gamma_i=b_i+h_i-h_{i+1}$ across the distinguished block and
-use R24 for its baseline mass.  The formula for $\Gamma_j$ follows from
+use RLL-R24 for its baseline mass.  The formula for $\Gamma_j$ follows from
 $w_j/w_{j+1}=2^H$.
 
 **Status:** Proved identity.  The proposed universal height bound $H\ge1$
 is stronger than necessary.  The exact discrete classification of the
-$\Gamma_j\le0$ branch is given in R33.  V2 Result 12 and monodromy Entry 1.
+$\Gamma_j\le0$ branch is given in RLL-R33.  V2 Result 12 and monodromy Entry 1.
 
-### R28 — Forcing-Ratio Reformulation
+### RLL-R28 — Forcing-Ratio Reformulation
 
 Assume $\Gamma_j>0$ and define
 
@@ -1417,7 +1424,7 @@ Then the exact threshold is
 \frac{\varepsilon_j}{2^H-2a}.
 ```
 
-**Proof.**  Divide the identity in R26 by $w_{j+1}C_j$ and use
+**Proof.**  Divide the identity in RLL-R26 by $w_{j+1}C_j$ and use
 $w_j/w_{j+1}=2^H$:
 
 ```math
@@ -1432,7 +1439,7 @@ Solve for $\mathcal R_j$; include the exact $B$ term for the second formula.
 **Status:** Proved equivalence under $\Gamma_j>0$.  The universal optimized
 Green-margin inequality is open.  V2 Result 13.
 
-### R29 — Block-Translation Comparison Calculus
+### RLL-R29 — Block-Translation Comparison Calculus
 
 For affine segments
 
@@ -1476,7 +1483,7 @@ composition on each side.
 terminal-full predecessor and distinguished blocks is false without further
 edge selection.  V2 Result 14 and monodromy Entry 3.
 
-### R30 — Even-Order Center/Displacement Reduction
+### RLL-R30 — Even-Order Center/Displacement Reduction
 
 For an even orbit $N=2r$, allow temporarily varying block slopes:
 
@@ -1505,7 +1512,7 @@ and
 Z_{j+1}=A_jZ_j+\frac{C_j-C_{j+r}}2.
 ```
 
-In the column-floor baseline, R24 gives the stronger fact that all slopes
+In the column-floor baseline, RLL-R24 gives the stronger fact that all slopes
 agree, so this decoupling always applies.
 
 For $N=4$, a single half-orbit reflection center occurs precisely when
@@ -1514,19 +1521,19 @@ For $N=4$, a single half-orbit reflection center occurs precisely when
 C_0+C_2=C_1+C_3.
 ```
 
-Otherwise two parity-dependent centers remain, as in R21.
+Otherwise two parity-dependent centers remain, as in RLL-R21.
 
 **Proof.**  Add and subtract the recurrences at $j$ and $j+r$.  The
 reflection criterion is the equality of the two center forcings in the
 resulting two-state system.
 
 **Status:** Proved affine reduction.  It is an interpretive low-order tool;
-the scalar invariant R26 is the more direct positivity test.  Historical
+the scalar invariant RLL-R26 is the more direct positivity test.  Historical
 RLL-35 and RLL-37.
 
 ## 7. Exact Post-Monodromy Simplifications
 
-### R31 — Exact Terminal-Full Height Repayment
+### RLL-R31 — Exact Terminal-Full Height Repayment
 
 In terminal-full geometry, let
 
@@ -1534,7 +1541,7 @@ In terminal-full geometry, let
 Z=\{t:\Delta_t=0\}.
 ```
 
-Then the barrier-coordinate identity in R9 reduces exactly to
+Then the barrier-coordinate identity in RLL-R9 reduces exactly to
 
 ```math
 \boxed{
@@ -1561,17 +1568,17 @@ Equivalently, the local-ladder target is the height-repayment inequality
 ```
 
 **Proof.**  By plateau extremality, $h_t,k_t\ge0$.  If $\Delta_t=0$, then
-$h_t=k_t=0$ and the R9 summand is $1-2=-1$.  If $\Delta_t=2$, then
+$h_t=k_t=0$ and the RLL-R9 summand is $1-2=-1$.  If $\Delta_t=2$, then
 $k_t=2-h_t$ and the summand is
-$2^{h_t}-2^{1-k_t}=2^{h_t-1}$.  Substitution in R9 gives the formula.
+$2^{h_t}-2^{1-k_t}=2^{h_t-1}$.  Substitution in RLL-R9 gives the formula.
 
 **Status:** Proved in terminal-full geometry.  This is the simplest exact
 theorem-facing repayment form; the Green system reorganizes the same debt
 across $\tau$-blocks.
 
-### R32 — Common Baseline-Tail Kernel
+### RLL-R32 — Common Baseline-Tail Kernel
 
-For the column-floor baseline in R23, every aligned $\tau$-block has the same
+For the column-floor baseline in RLL-R23, every aligned $\tau$-block has the same
 baseline word.  More precisely, if $i_j=i_0+j\tau$, then
 
 ```math
@@ -1607,9 +1614,9 @@ Thus successive block translations are evaluations of one fixed positive
 linear functional on their height profiles.  The baseline constructs the
 kernel but is not an independent comparison variable.
 
-**Proof.**  R23 makes $b$ $m$-periodic, while $\tau=md$ is divisible by $m$.
+**Proof.**  RLL-R23 makes $b$ $m$-periodic, while $\tau=md$ is divisible by $m$.
 Hence $b_{i_j+t}=b_{i_k+t}$.  Expanding the composed translation term in the
-$\tau$-step recurrence from R22 gives
+$\tau$-step recurrence from RLL-R22 gives
 
 ```math
 C_j
@@ -1626,17 +1633,17 @@ and the common-baseline identity yields the displayed kernel.
 **Status:** Proved.  This closes the former empirical baseline-tail identity
 and explains all zero baseline-tail differences in the audited panels.
 
-### R33 — Orbit Density And The Exact $\Gamma$ Criterion
+### RLL-R33 — Orbit Density And The Exact $\Gamma$ Criterion
 
 In terminal-full geometry, let $p$ be the number of active phases
-$\Delta_a=2$ on any $\tau$-orbit.  R13 implies that $p$ is independent of
+$\Delta_a=2$ on any $\tau$-orbit.  RLL-R13 implies that $p$ is independent of
 the orbit and
 
 ```math
 \boxed{H=\frac{2p}{N}.}
 ```
 
-Since $a=\Lambda_{n,u}^{-d/N}$, the positivity condition in R27 becomes
+Since $a=\Lambda_{n,u}^{-d/N}$, the positivity condition in RLL-R27 becomes
 
 ```math
 \boxed{
@@ -1655,7 +1662,7 @@ terminal-full profiles satisfying
 
 not the stronger sufficient condition $H\ge1$.
 
-**Proof.**  On each orbit, R13 gives
+**Proof.**  On each orbit, RLL-R13 gives
 $\sum_a\Delta_a=NH$.  Each of the $p$ active phases contributes $2$, so
 $2p=NH$.  Substitute this identity and $a=\Lambda_{n,u}^{-d/N}$ into
 $2^{H-1}>a$ and take base-$2$ logarithms.
@@ -1669,7 +1676,7 @@ The claims in this section are deliberately separated from the proved
 results above.  They come from the abstract-state probes summarized in
 [`../rho-cascade/rho-monodromy-work.md`](../rho-cascade/rho-monodromy-work.md),
 Entries 6–11.
-The former empirical baseline-tail identity is now proved as R32.
+The former empirical baseline-tail identity is now proved as RLL-R32.
 
 ### E1 — Raw Predecessor Dominance Is Not Universal
 
@@ -1701,7 +1708,7 @@ The surviving theorem target is
 In the larger selector panel, all $150/150$ optimized edges with
 $\Gamma>0$ satisfied this inequality.  The three optimized-pair failures
 before the $\Gamma>0$ filter were `no_integer_shift` rational artifacts with
-$\Gamma<0$, outside the hypotheses of R28.
+$\Gamma<0$, outside the hypotheses of RLL-R28.
 
 **Status:** Empirical conjecture.  This is the current main monodromy sign
 target, not a proved result.  The panel contains rational abstract states as
@@ -1727,22 +1734,22 @@ debt and later weighted recovery.
 
 ## 9. Falsified Or Superseded Routes
 
-### F1 — Pointwise Zero-Return Block Positivity
+### RLL-F1 — Pointwise Zero-Return Block Positivity
 
-The claim $C_j\ge0$ for every block in R7 is false, including after primitive
+The claim $C_j\ge0$ for every block in RLL-R7 is false, including after primitive
 filtering.
 
 **Status:** Falsified.  Repayment is global.
 
-### F2 — Blanket Rooted-Suffix Positivity
+### RLL-F2 — Blanket Rooted-Suffix Positivity
 
 Arbitrary rooted suffix cuts need not have positive slack.
 
 **Status:** Falsified.  Only structurally admissible tight cuts can be used.
 
-### F3 — Universal Support Dominance
+### RLL-F3 — Universal Support Dominance
 
-The support polynomial criterion in R9 can fail for a primitive optimized
+The support polynomial criterion in RLL-R9 can fail for a primitive optimized
 terminal-full $N=2$ word while exact weighted slack is positive.  One exact
 witness has $u=z=16$ and
 
@@ -1758,7 +1765,7 @@ For its optimized pair, support dominance fails but
 
 **Status:** Falsified as a universal theorem; retained as a sufficient test.
 
-### F4 — Equal Orbit Constants Or Primitive $K$-Lift Alone
+### RLL-F4 — Equal Orbit Constants Or Primitive $K$-Lift Alone
 
 Plateau optimization does not force all orbit constants $K_s$ equal, and
 primitive plus positive-multiplier filtering does not remove every false
@@ -1767,16 +1774,16 @@ $K$-choice.
 **Status:** Falsified.  The return equalities and plateau barriers are
 essential.
 
-### F5 — Constant Baseline Forces A Stabilizer
+### RLL-F5 — Constant Baseline Forces A Stabilizer
 
 Constant-baseline optimized terminal-full geometry does not always imply
 $\operatorname{Stab}(Z)\ne\{0\}$.  The known primitive $N=4$ family has a
 trivial stabilizer.
 
-**Status:** Falsified as a universal descent route.  R14 remains valid when a
+**Status:** Falsified as a universal descent route.  RLL-R14 remains valid when a
 stabilizer is actually present.
 
-### F6 — Raw Plateau Edge Forces Predecessor Dominance
+### RLL-F6 — Raw Plateau Edge Forces Predecessor Dominance
 
 Some abstract lower-to-upper plateau edges have
 $C_{j-1}\le C_j$.  Even optimized $\Gamma>0$ edges can miss this stronger
@@ -1790,12 +1797,12 @@ inequality while satisfying the distributed Green inequality.
 
 Prove $\widetilde F_q-2\widetilde F_r>0$ for every primitive plateau-optimized mixed zero-return
 case, or find an exact counterexample.  This is the main RLL conjecture after
-R1–R6.
+RLL-R1–RLL-R6.
 
 ### O2 — Nonterminal-Full Corridor Classification
 
 Close the general corridor-defect families not covered by terminal-full
-$\Delta\in\{0,2\}$ geometry.  The binary-$E$ endpoint inequality in R10 is a
+$\Delta\in\{0,2\}$ geometry.  The binary-$E$ endpoint inequality in RLL-R10 is a
 sufficient route, not a complete theorem.
 
 ### O3 — Terminal-Full Long-Orbit Classification
@@ -1814,7 +1821,7 @@ Classify or exclude legal plateau-optimized terminal-full profiles satisfying
 2p+d\log_2\Lambda_{n,u}\le N.
 ```
 
-R33 replaces the stronger proposed $H\ge1$ target with this exact discrete
+RLL-R33 replaces the stronger proposed $H\ge1$ target with this exact discrete
 condition.
 
 ### O5 — Optimized Distributed Green Inequality
@@ -1832,7 +1839,7 @@ the sole mechanism in general.
 ### O6 — Exceptional-Family Completeness
 
 Determine whether the known $N=4$ family exhausts all legal primitive
-terminal-full $N=4$ cases under the full plateau audit.  R21 proves closure
+terminal-full $N=4$ cases under the full plateau audit.  RLL-R21 proves closure
 of the known family, not completeness of the census.
 
 ## 11. Current Proof Map
@@ -1858,7 +1865,7 @@ flowchart TD
     O --> Q
 ```
 
-The algebraic ingredients represented by R1–R33 are proved under their stated
+The algebraic ingredients represented by RLL-R1–RLL-R33 are proved under their stated
 hypotheses.  The route is not a complete proof of the main conjecture: the
 missing classification and positivity implications are listed in O1–O6.
 
@@ -1868,30 +1875,30 @@ This table records where the historical results appear in v3.
 
 | Historical item | v3 location | Disposition |
 |---|---|---|
-| RLL-1–2 | R1 | Proved foundational identities |
-| RLL-3 | R2 | Proved global endpoint |
-| RLL-4–5 | R3 | Proved transfer/slack criterion |
-| RLL-6 | R4 | Proved weighted slack identity |
-| RLL-7–8 | R5 | Closed zero-free and coprime cases |
-| RLL-9 | R6 | Proved primitive-root descent |
-| RLL-10 | R7 | Proved block ledger; local positivity false |
-| RLL-11–13 | R8 | Proved shifted-return transport |
-| RLL-14–16 | R9, F3 | Exact coordinates; support theorem demoted |
-| RLL-17–18 | R10 | Proved reduction; sign open |
-| RLL-19–20 | R11 | Proved terminal-full cohomology/filter |
-| RLL-21–22 | R12–R13 | Proved return rank and conservation |
-| RLL-23, RLL-26 | R15 | Conditional long-orbit reduction |
-| RLL-24 | R16 | Proved skew/carry action |
-| RLL-25, RLL-27 | R14 | Proved stabilizer descent |
-| RLL-28–29 | R17 | Proved two-level column classification |
-| RLL-30–31 | R18 | Odd closure; even reduction open |
-| RLL-32–33 | R19–R20 | Closed $N=2$ branch |
-| RLL-34 | R22 | Proved affine conjugation |
-| RLL-35, RLL-37 | R30 | Proved even-order reduction |
-| RLL-36 | R21 | Closed known $N=4$ family |
-| RLL-38 | R24–R28 | Strengthened to constant-slope Green form |
-| v2 Results 1–16 | R6, R8, R11–R29 | Retained and placed in dependency order |
-| Monodromy Entries 1–11 | R27–R33, E1–E3 | Exact algebra promoted; data labeled empirical |
+| RLL-1–2 | RLL-R1 | Proved foundational identities |
+| RLL-3 | RLL-R2 | Proved global endpoint |
+| RLL-4–5 | RLL-R3 | Proved transfer/slack criterion |
+| RLL-6 | RLL-R4 | Proved weighted slack identity |
+| RLL-7–8 | RLL-R5 | Closed zero-free and coprime cases |
+| RLL-9 | RLL-R6 | Proved primitive-root descent |
+| RLL-10 | RLL-R7 | Proved block ledger; local positivity false |
+| RLL-11–13 | RLL-R8 | Proved shifted-return transport |
+| RLL-14–16 | RLL-R9, RLL-F3 | Exact coordinates; support theorem demoted |
+| RLL-17–18 | RLL-R10 | Proved reduction; sign open |
+| RLL-19–20 | RLL-R11 | Proved terminal-full cohomology/filter |
+| RLL-21–22 | RLL-R12–RLL-R13 | Proved return rank and conservation |
+| RLL-23, RLL-26 | RLL-R15 | Conditional long-orbit reduction |
+| RLL-24 | RLL-R16 | Proved skew/carry action |
+| RLL-25, RLL-27 | RLL-R14 | Proved stabilizer descent |
+| RLL-28–29 | RLL-R17 | Proved two-level column classification |
+| RLL-30–31 | RLL-R18 | Odd closure; even reduction open |
+| RLL-32–33 | RLL-R19–RLL-R20 | Closed $N=2$ branch |
+| RLL-34 | RLL-R22 | Proved affine conjugation |
+| RLL-35, RLL-37 | RLL-R30 | Proved even-order reduction |
+| RLL-36 | RLL-R21 | Closed known $N=4$ family |
+| RLL-38 | RLL-R24–RLL-R28 | Strengthened to constant-slope Green form |
+| v2 Results 1–16 | RLL-R6, RLL-R8, RLL-R11–RLL-R29 | Retained and placed in dependency order |
+| Monodromy Entries 1–11 | RLL-R27–RLL-R33, E1–E3 | Exact algebra promoted; data labeled empirical |
 
 This crosswalk is a coverage aid, not an assertion that every historical
 formulation remains an active proof route.  The falsified claims are retained

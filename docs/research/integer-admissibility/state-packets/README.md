@@ -17,9 +17,10 @@ Each current packet should be:
   current research architecture;
 - **status-disciplined:** proved, imported, conditional, finite empirical,
   open, and negative statements are visibly distinguished;
-- **result-addressable:** a display linked to a canonical result uses that
-  result identifier in its equation tag; definitions or synthesis displays
-  not owned by one result may use section-decimal tags;
+- **result-addressable:** a display linked to a canonical result uses one
+  complete canonical result identifier in its equation tag; compressed
+  ranges, semantic suffixes, and invented local labels are not tags;
+  definitions and synthesis displays not owned by one result remain untagged;
 - **derivation-visible:** every significant repository-proved, imported-proved,
   or computer-assisted-proved result is followed immediately by a standalone
   italicized `*By ...*` line naming the proof mechanism, exact imported
@@ -43,8 +44,10 @@ open interface; do not edit that request into the reusable state packet.
 
 | File | Role |
 |---|---|
-| [`ia-state-packet-02.md`](./ia-state-packet-02.md) | Current preferred packet. It uses the normalized symbol policy, the Resonant Extension framework, RBN-R1--RBN-R12, CBR-R1--CBR-R8, and visible `By` derivations for significant proved results. |
-| [`ia-state-provenance-02.md`](./ia-state-provenance-02.md) | Source lineage, historical selector vocabulary, and finite-population genealogy removed from the live packet. |
+| [`ia-state-packet-03.md`](./ia-state-packet-03.md) | Current preferred packet. It preserves packet 02's structure and visible `By` derivations while advancing the canonical boundary module through CBR-R19 and CBR-C2. |
+| [`ia-state-provenance-03.md`](./ia-state-provenance-03.md) | Packet 03 source lineage, update rationale, and reconciliation boundary. |
+| [`ia-state-packet-02.md`](./ia-state-packet-02.md) | Frozen predecessor current through CBR-R8. |
+| [`ia-state-provenance-02.md`](./ia-state-provenance-02.md) | Packet 02 source lineage, historical selector vocabulary, and finite-population genealogy removed from the live packets. |
 | [`ia-result-state-packet.md`](./ia-result-state-packet.md) | Canonical predecessor and correctness baseline for packet 02. It reflects the Resonant Extension reorganization, WU-R19--WU-R20, RBN-R1--RBN-R5, and the corrected finite prime-local state, but predates CBR-R1--CBR-R8. |
 
 ## Updating A State Packet

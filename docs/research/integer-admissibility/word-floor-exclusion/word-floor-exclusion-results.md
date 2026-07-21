@@ -3,6 +3,11 @@
 Date: 2026-07-16  
 Status: active standalone results file
 
+Namespace: canonical external result codes are `WFE-W1`--`WFE-W10`.  The
+former bare codes `W1`--`W10` remain legacy aliases for historical packets,
+ledgers, and snapshots.  Renaming the family letter from `W` to `R`, if ever
+adopted, is a separate migration.
+
 Notation repair (2026-07-17): when an odd-step zero-gap component is needed,
 this file uses $\gamma_t$. Earlier source notes use $g_t$ for the same
 quantity; $g_j$ is reserved in current IA documents for the closure gap
@@ -12,7 +17,7 @@ This file records theorem-oriented word-floor results for the parallel
 Archimedean exclusion program. Empirical findings are kept separately in
 [`word-floor-exclusion-emp-results.md`](./word-floor-exclusion-emp-results.md).
 The active development ledger is
-[`word-floor-exclusion-work.md`](./word-floor-exclusion-work.md).  R35–R36 are
+[`word-floor-exclusion-work.md`](./word-floor-exclusion-work.md).  CRF-R35–CRF-R36 are
 imported from the
 [`constrained-$\rho$ results`](../constrained-rho-families/constrained-rho-families-results.md).
 
@@ -36,9 +41,9 @@ In the AB strip $0<z\le u$, let $m_A$ be the mechanical AB necklace floor.
 
 ## Deterministic results
 
-### W1 — Exact dyadic bridge-mass ceiling
+### WFE-W1 — Exact dyadic bridge-mass ceiling
 
-**Status: Proved from R35–R36.**  Let
+**Status: Proved from CRF-R35–CRF-R36.**  Let
 $L=(L_0,\ldots,L_u)$ be any legal canonical bridge in the AB strip, with
 $L_u=L_0=0$, and define
 
@@ -48,7 +53,7 @@ Q_2(L)=\sum_{p=0}^{u-1}2^{-L_p},
 S_u(\Lambda)=\sum_{t=0}^{u-1}\Lambda^{t/u}.
 ```
 
-Then, with $\pi_i(p)$ the R36 Green-column probability weights,
+Then, with $\pi_i(p)$ the CRF-R36 Green-column probability weights,
 
 ```math
 \boxed{
@@ -70,8 +75,8 @@ In particular, since $S_u(\Lambda)\ge u$ and $n\le2u$ in the AB strip,
 }
 ```
 
-**Proof.**  In R35 notation, $\mathcal G_a\alpha=\mathbf1$ and
-$\mathcal G_a y=(2^{-L_p})_p$.  R36 defines
+**Proof.**  In CRF-R35 notation, $\mathcal G_a\alpha=\mathbf1$ and
+$\mathcal G_a y=(2^{-L_p})_p$.  CRF-R36 defines
 
 ```math
 \pi_i(p)
@@ -95,7 +100,7 @@ this particular coordinate, hence
 =\sum_p2^{-L_p}\pi_0(p).
 ```
 
-Apply R36's strict column bound
+Apply CRF-R36's strict column bound
 $\pi_0(p)<4\Lambda_{n,u}/S_u(\Lambda_{n,u})$ and sum.  Finally,
 $\Lambda>1$ makes every term of $S_u(\Lambda)$ at least $1$, with at least
 one strict inequality when $u>1$; the AB-strip relation $z\le u$ gives
@@ -111,7 +116,7 @@ This is a deterministic $C/n$ relative-floor ceiling whenever $K$ and
 $\Lambda_{n,u}$ are bounded.  It is not by itself an asymptotic basin theorem:
 the product with $m_A$ must still satisfy the displayed predicate.
 
-### W2 — Low-height mass identity
+### WFE-W2 — Low-height mass identity
 
 **Status: Proved.**  For $h\ge1$, put
 
@@ -128,14 +133,14 @@ Q_2(L)=\sum_{h\ge1}2^{-h}N_h(L).
 ```
 
 Consequently any deterministic profile $N_h(L)\le B_h$ gives
-$Q_2(L)\le\sum_{h\ge1}2^{-h}B_h$ and may be inserted directly into W1.
+$Q_2(L)\le\sum_{h\ge1}2^{-h}B_h$ and may be inserted directly into WFE-W1.
 
 **Proof.**  For every nonnegative integer $\ell$,
 $2^{-\ell}=\sum_{h>\ell}2^{-h}$.  Sum this identity over the bridge phases
 and exchange the finite phase sum with the nonnegative geometric series.
 $\square$
 
-### W3 — Exact two-block necklace floor
+### WFE-W3 — Exact two-block necklace floor
 
 **Status: Proved.**  Let $a,b,c,d$ be positive integers and consider the
 two-one-run necklace
@@ -193,10 +198,10 @@ $0,\ldots,a-1$ and $a+b,\ldots,a+b+c-1$.  The rooted numerator is therefore
 
 The other boundary gives $R(c,d,a)$ by the same calculation. $\square$
 
-### W4 — Uniform two-block floor ceiling
+### WFE-W4 — Uniform two-block floor ceiling
 
-**Status: Proved from W3 and the mechanical weight bound.**  Every two-block
-necklace in W3 satisfies
+**Status: Proved from WFE-W3 and the mechanical weight bound.**  Every two-block
+necklace in WFE-W3 satisfies
 
 ```math
 \boxed{
@@ -224,7 +229,7 @@ Thus the entire two-block family is discharged by the finite basin whenever
 \frac{1+\sqrt{\Lambda_{n,u}}}{\Lambda_{n,u}-1}<X_{\mathrm{IA}}.
 ```
 
-**Proof.**  Put $r=2/3$ and normalize W3's two boundary numerators:
+**Proof.**  Put $r=2/3$ and normalize WFE-W3's two boundary numerators:
 
 ```math
 \frac{R(a,b,c)}{3^u}
@@ -253,7 +258,7 @@ boundary expression and discard the two negative terms to obtain
 $\rho_{\min}(w)/3^u\le1+\sqrt{\Lambda_{n,u}}$.
 
 Since $D=3^u(\Lambda_{n,u}-1)$, division by $D$ gives the absolute ceiling.
-The balanced mechanical-weight estimate used in R36 gives
+The balanced mechanical-weight estimate used in CRF-R36 gives
 
 ```math
 M_{u,z}=Dm_A
@@ -263,12 +268,12 @@ M_{u,z}=Dm_A
 Dividing the numerator ceiling by this lower bound gives the first relative
 ceiling.  Finally $S_u(\Lambda)>u\ge n/2$ in the AB strip. $\square$
 
-For bounded $\Lambda_{n,u}$, W4 is the desired deterministic $C/n$ theorem
+For bounded $\Lambda_{n,u}$, WFE-W4 is the desired deterministic $C/n$ theorem
 for a complete rotation-invariant family.  Its absolute form also makes the
 remaining obstruction explicit: rows with exceptionally small
 $\Lambda_{n,u}-1$ may still escape a fixed basin.
 
-### W5 — Cyclic block-count ceiling
+### WFE-W5 — Cyclic block-count ceiling
 
 **Status: Proved.**  Let $w$ have $k\ge1$ cyclic one-runs, and write it from
 any `01` boundary as
@@ -343,12 +348,12 @@ $\square$
 
 For every family with bounded $\Lambda_{n,u}$ and $k=o(u)$,
 $S_k(\Lambda_{n,u})/S_u(\Lambda_{n,u})=O(k/u)=o(1)$.  Fixed block count is
-the simplest case.  W4 is exactly the $k=2$ specialization; $k=1$ recovers
+the simplest case.  WFE-W4 is exactly the $k=2$ specialization; $k=1$ recovers
 the clumped scale up to the discarded factor $1-(2/3)^u$.
 
-### W6 — Few-low-contact bridge ceiling
+### WFE-W6 — Few-low-contact bridge ceiling
 
-**Status: Proved from W1–W2.**  Fix integers $H\ge1$ and $1\le B\le u$.  Every
+**Status: Proved from WFE-W1–WFE-W2.**  Fix integers $H\ge1$ and $1\le B\le u$.  Every
 legal canonical bridge satisfying
 
 ```math
@@ -393,8 +398,8 @@ m_A\left(B+(u-B)2^{-H}\right)<X_{\mathrm{IA}}.
 
 **Proof.**  At most $B$ phases have height below $H$, and each contributes at
 most $1$ to $Q_2$.  Every other phase contributes at most $2^{-H}$.  This
-proves the first bound; W1 gives the floor ceiling.  If
-$H=\lceil\log_2u\rceil+s$, then $u2^{-H}\le2^{-s}$, and W1's
+proves the first bound; WFE-W1 gives the floor ceiling.  If
+$H=\lceil\log_2u\rceil+s$, then $u2^{-H}\le2^{-s}$, and WFE-W1's
 $S_u(\Lambda)\ge u\ge n/2$ consequence gives the final display. $\square$
 
 Equivalently, failure of the displayed floor ceiling forces more than $B$
@@ -402,7 +407,7 @@ bridge contacts below height $H$.  This is a deterministic first localization
 of the high-floor tail: a survivor cannot have both a logarithmically high
 bridge interior and only boundedly many low contacts.
 
-### W7 — Exact clumped endpoint
+### WFE-W7 — Exact clumped endpoint
 
 **Status: Imported proved.**  The clumped necklace has
 
@@ -427,10 +432,10 @@ cyclic endpoint statement. The logarithmic formula follows by factoring
 $3^u$ from the numerator and $2^n$ from the denominator. The associated
 finite-catalog basin evaluation is E3 in the empirical-results file.
 
-### W8 — Exact canonical-root Green measure and sharpened dyadic ceiling
+### WFE-W8 — Exact canonical-root Green measure and sharpened dyadic ceiling
 
-**Status: Proved from R36.** Put $d=gcd(u,z)$. At the canonical mechanical
-trough, the R36 Green probability is exactly
+**Status: Proved from CRF-R36.** Put $d=gcd(u,z)$. At the canonical mechanical
+trough, the CRF-R36 Green probability is exactly
 
 ```math
 \boxed{
@@ -473,11 +478,11 @@ Hence
 }
 ```
 
-This improves W1's convenient $8\Lambda_{n,u}/n$ coefficient by a factor of
+This improves WFE-W1's convenient $8\Lambda_{n,u}/n$ coefficient by a factor of
 two. The exact $c_{u,z}$ coefficient is stronger than either simplified row
 bound.
 
-**Proof.** In R36, under $t=(p-i)\bmod u$,
+**Proof.** In CRF-R36, under $t=(p-i)\bmod u$,
 
 ```math
 \pi_i(p)=\frac{w_{i,t}}{A_i},
@@ -486,7 +491,7 @@ w_{i,t}=2^{t+P_i^a(t)}3^{u-1-t}.
 ```
 
 At $i=0$, $P_0^a(t)=\lfloor tz/u\rfloor$, so $w_{0,t}=\omega_t$ and
-$A_0=M_{u,z}$. This proves the exact measure identity. W1 supplies the floor
+$A_0=M_{u,z}$. This proves the exact measure identity. WFE-W1 supplies the floor
 comparison.
 
 The mechanical weights satisfy
@@ -510,9 +515,9 @@ M_{u,z}
 This proves the $c_{u,z}$ bound. Finally $c_{u,z}<2\Lambda/S_u(\Lambda)$,
 $S_u(\Lambda)>u$, and $n\le2u$, giving the last strict inequality. $\square$
 
-### W9 — Exact weighted low-height localization
+### WFE-W9 — Exact weighted low-height localization
 
-**Status: Proved from W8.** For a phase set $E$, define
+**Status: Proved from WFE-W8.** For a phase set $E$, define
 
 ```math
 \mu_0(E)=\sum_{t\in E}\pi_0(t),
@@ -572,7 +577,7 @@ $\mu_0(E_H)$ gives the converse. Among sets of at most $J$ phases,
 $\mu_0$ is maximized by the $J$ largest atoms, proving the last statement.
 $\square$
 
-### W10 — Plateau compression and the block-to-dyadic bridge
+### WFE-W10 — Plateau compression and the block-to-dyadic bridge
 
 **Status: Proved.** Define the staircase
 
@@ -606,7 +611,7 @@ Q_2(L)<4k.
 }
 ```
 
-Thus W5's bit-block coordinate and W1/W8's bridge-mass coordinate are not
+Thus WFE-W5's bit-block coordinate and WFE-W1/WFE-W8's bridge-mass coordinate are not
 independent: every $k$-block word automatically lies in the deterministic
 $Q_2<4k$ class.
 
@@ -620,7 +625,7 @@ $Q_2<4k$ class.
 \left(1-\left(\frac23\right)^{\ell_j}\right).
 ```
 
-Divide the sum over all plateaus by $M_{u,z}$ and apply W8. This gives the
+Divide the sum over all plateaus by $M_{u,z}$ and apply WFE-W8. This gives the
 exact formula and the weighted bound.
 
 For the unweighted bound, on one plateau

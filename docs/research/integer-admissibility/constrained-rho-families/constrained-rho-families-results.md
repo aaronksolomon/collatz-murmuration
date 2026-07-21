@@ -3,6 +3,10 @@
 Date: 2026-07-16
 Status: active standalone results file; established claims are labeled below
 
+Namespace: canonical external result codes are `CRF-F1`--`CRF-F8` and
+`CRF-R1`--`CRF-R54` (with no `CRF-R27`).  The former bare codes `F*` and
+`R*` remain legacy aliases for historical packets, ledgers, and snapshots.
+
 Notation repair (2026-07-17): the odd-step zero-gap word is now
 $\boldsymbol\gamma=(\gamma_i)_i$, and its minimum rooted numerator is
 $\rho_{\min}([\boldsymbol\gamma])$. Earlier work ledgers and archived packets
@@ -59,7 +63,7 @@ arithmetic coordinate.
 
 ## 2. Imported Classical And Repository Foundations
 
-### F1 — Lagarias rational-cycle theorem
+### CRF-F1 — Lagarias rational-cycle theorem
 
 **Status: Imported proved theorem.**  For every parity vector with $D\ne0$,
 there is a unique associated rational cycle, and a rooted coordinate is the
@@ -75,7 +79,7 @@ equation (2.1), printed p. 36, with its denominator discussion;
 See also
 [`../../cycle-bounds/cycle-bounds-results.md`](../../cycle-bounds/cycle-bounds-results.md).
 
-### F2 — Integer-cycle criterion and rotation invariance
+### CRF-F2 — Integer-cycle criterion and rotation invariance
 
 **Status: Imported proved result.**  A cyclic word realizes its associated
 positive integer cycle exactly when its rational cycle coordinates are
@@ -101,7 +105,7 @@ supplies the complete parity realization, not only a necessary test.  This is
 the gap-root form of the classical Lagarias criterion already indexed in
 [`../../theory-result-index.md`](../../theory-result-index.md).
 
-### F3 — Cyclic Smith normal form
+### CRF-F3 — Cyclic Smith normal form
 
 **Status: Repository proved theorem.**  For the sparse cyclic parity matrix
 $A_b$,
@@ -120,10 +124,10 @@ Thus
 
 and $D\mid F_i$ is the complete integer-lattice obstruction.  This is an
 independent repository rederivation of the single cyclic denominator
-obstruction, not a new obstruction beyond F1–F2.  Source:
+obstruction, not a new obstruction beyond CRF-F1–CRF-F2.  Source:
 [`../../cycle-bounds/cycle-bounds-results.md`](../../cycle-bounds/cycle-bounds-results.md).
 
-### F4 — Canonical AB-floor root
+### CRF-F4 — Canonical AB-floor root
 
 **Status: Imported repository result.**  Let the centered gap walk be rooted
 at a cyclic maximum.  Every maximum-walk root $r$ obeys
@@ -141,10 +145,10 @@ r_{\mathrm{AB}}(\boldsymbol\gamma)
 \arg\min_{S_i=\max S}F_i.
 ```
 
-Any fixed maximum-root tie-break is arithmetically lossless by F2; this choice
+Any fixed maximum-root tie-break is arithmetically lossless by CRF-F2; this choice
 maximizes visible canonical rooted AB loss within the upper plateau.
 
-### F5 — Mechanical trough identity
+### CRF-F5 — Mechanical trough identity
 
 **Status: Imported proved repository result.**  Let
 
@@ -169,7 +173,7 @@ Source: [`../../ab-minimax/ab-minimax-results.md`](../../ab-minimax/ab-minimax-r
 Lemma 5 and Proposition 6, together with the odd-step gap representation in
 Section 1 above.
 
-### F6 — Minimal-cycle primitive reduction
+### CRF-F6 — Minimal-cycle primitive reduction
 
 **Status: Proved.**  The parity necklace of a cycle written with its least
 positive period is primitive.
@@ -188,11 +192,11 @@ closes already after $v$, contradicting least period. $\square$
 
 Consequently a hypothetical nontrivial cycle may be studied through primitive
 necklaces without loss.  Singleton primitivity is established separately in
-R12 below.
+CRF-R12 below.
 
-### F7 — Zero-bridge cycle exclusion
+### CRF-F7 — Zero-bridge cycle exclusion
 
-**Status: Proved from F5–F6 and the imported Knight no-high-cycle theorem.**
+**Status: Proved from CRF-F5–CRF-F6 and the imported Knight no-high-cycle theorem.**
 The zero bridge $L=0$ cannot be the least-period parity necklace of a
 nontrivial positive integer cycle.
 
@@ -209,7 +213,7 @@ Put $d=\gcd(n,u)=\gcd(u,z)$.  If $d=1$, this is exactly the upper-Christoffel
 high-cycle parity vector excluded by Knight's theorem for a nontrivial cycle.
 If $d>1$, its
 mechanical increment word has period $u/d$, so the parity necklace is a
-$d$-fold repetition and is imprimitive.  That contradicts F6 for a cycle
+$d$-fold repetition and is imprimitive.  That contradicts CRF-F6 for a cycle
 written with its least positive period.  Thus neither case can realize a
 least-period nontrivial positive integer cycle. $\square$
 
@@ -217,9 +221,9 @@ This exclusion is independent of the unfinished canonical ABC parent-anchor
 proof.  The latter remains a potentially reusable obstruction module, but it
 is not needed to close the rank-zero bridge family.
 
-### F8 — Explicit canonical-root low entry and singleton suffix
+### CRF-F8 — Explicit canonical-root low entry and singleton suffix
 
-**Status: Proved from R1, F5, and the imported SP-R1--SP-R5 and SP-R9
+**Status: Proved from CRF-R1, CRF-F5, and the imported SP-R1--SP-R5 and SP-R9
 low-entry chain in
 [`selector-phase-results.md`](../selector-phase/selector-phase-results.md).**
 Fix $\alpha>0$ and an integer cap function $B(n)$ satisfying
@@ -284,7 +288,7 @@ and, in coordinates rooted at $r_{\mathrm{AB}}$,
 X_B=y_B=r_2(w_B\cdots w_{n-1}).
 ```
 
-**Proof.**  R1 and F5 give
+**Proof.**  CRF-R1 and CRF-F5 give
 
 ```math
 F_{r_{\mathrm{AB}}}
@@ -333,7 +337,7 @@ Hence a sufficient explicit condition for a cap $B(n)\ge\alpha n$ is
 Here the sharper constant uses $u<n/\log_2 3$, which follows from $D>0$.
 For the quarter cap, the function
 $n/4-\log_2(0.211)-14.3\log_2n$ is positive at $505$ and increasing
-thereafter. Thus F8 and its R18 uses have the explicit sufficient onset
+thereafter. Thus CRF-F8 and its CRF-R18 uses have the explicit sufficient onset
 $n=505$ for this cap.
 
 ## 3. Exact Canonical Floor-Loss Coordinates
@@ -357,7 +361,7 @@ and the mechanical weights and endpoint
 M_{u,z}=\sum_{t=0}^{u-1}\omega_t.
 ```
 
-### R1 — Exact rooted defect formula
+### CRF-R1 — Exact rooted defect formula
 
 **Status: Proved.**
 
@@ -379,7 +383,7 @@ M_{u,z}-F_{r_{\mathrm{AB}}}(\boldsymbol\gamma)
 $P_{r_{\mathrm{AB}}}(t)=\lfloor tz/u\rfloor-L_t$ into the rooted numerator
 formula term by term.
 
-### R2 — Separable discrete convexity
+### CRF-R2 — Separable discrete convexity
 
 **Status: Proved.**  The rooted value is separable discrete convex in the
 formal defect heights:
@@ -401,7 +405,7 @@ This is a convexity statement in the canonical defect coordinates, not
 M-concavity of $R$ on rooted gap vectors.  Legal bridges remain constrained
 by their word origin.
 
-### R3 — Weighted support bounds
+### CRF-R3 — Weighted support bounds
 
 **Status: Proved.**  If $L_t\ge h$ on a phase set $I$, then
 
@@ -423,9 +427,9 @@ $\Lambda_{n,u}=2^{u+z}/3^u$,
 \frac12\Lambda_{n,u}^{t/u}<\frac{\omega_t}{B}\le\Lambda_{n,u}^{t/u}.
 ```
 
-### R4 — Exact rooted-loss congruence
+### CRF-R4 — Exact rooted-loss congruence
 
-**Status: Proved from F2 and R1.**  Integer admissibility of the necklace is
+**Status: Proved from CRF-F2 and CRF-R1.**  Integer admissibility of the necklace is
 equivalent to
 
 ```math
@@ -447,7 +451,7 @@ M_{u,z}-D
 Positive canonical rooted AB loss alone is not an exclusion.  The arithmetic question is
 whether a legal canonical loss can attain this one residue class.
 
-### R5 — Injectivity of canonical rooted AB loss
+### CRF-R5 — Injectivity of canonical rooted AB loss
 
 **Status: Proved from the Lagarias rational-cycle framework.**  At fixed
 $(n,u)$, the map from canonically rooted words to
@@ -469,7 +473,7 @@ This result makes the loss spectrum a lossless encoding, not a quotient by
 value collisions.  Useful compression must come from parameterized family
 formulas, recurrences, or residue structure.
 
-### R6 — Exact legal maximum-rooted bridge language
+### CRF-R6 — Exact legal maximum-rooted bridge language
 
 **Status: Proved.**  Define the mechanical increments
 
@@ -510,9 +514,9 @@ rise by at most one at a one phase, and may make an arbitrary downward jump
 consistent with nonnegative gaps.  This theorem does not impose primitivity or
 the canonical minimum-$F$ tie-break among several maximum roots.
 
-### R7 — Universal isolation and support walls
+### CRF-R7 — Universal isolation and support walls
 
-**Status: Proved from R1 and R3.**  Put
+**Status: Proved from CRF-R1 and CRF-R3.**  Put
 
 ```math
 B=3^{u-1},
@@ -554,7 +558,7 @@ In the binary-increment strip, reaching height $H$ requires at least $H$
 unit rises, and every positive excursion requires a distinct rise.  Hence both
 maximum height and excursion count are at most $s$.
 
-By F5 and $\rho_{\min}([\boldsymbol\gamma])\le F_r(\boldsymbol\gamma)$,
+By CRF-F5 and $\rho_{\min}([\boldsymbol\gamma])\le F_r(\boldsymbol\gamma)$,
 
 ```math
 m_A-m(\boldsymbol\gamma)
@@ -566,7 +570,7 @@ Thus if $\Lambda_{n,u}-1<1/12$, every non-AB necklace lies more than one integer
 unit below $m_A$; in particular the exact AB floor-preserving window contains
 only the AB mechanical necklace.
 
-### R8 — Exact laminar interval-token decomposition
+### CRF-R8 — Exact laminar interval-token decomposition
 
 **Status: Proved.**  Expanding each dyadic height contribution gives
 
@@ -578,11 +582,11 @@ only the AB mechanical necklace.
 ```
 
 **Proof.**  Substitute
-$1-2^{-L_t}=\sum_{h=1}^{L_t}2^{-h}$ into R1 and interchange the finite sums.
+$1-2^{-L_t}=\sum_{h=1}^{L_t}2^{-h}$ into CRF-R1 and interchange the finite sums.
 $\square$
 
 Because $L_0=L_u=0$, every level set $\{t:L_t\ge h\}$ is a disjoint union of
-ordinary intervals $[p,q)$.  For a unit interval $L=\mathbf 1_{[p,q)}$, R6
+ordinary intervals $[p,q)$.  For a unit interval $L=\mathbf 1_{[p,q)}$, CRF-R6
 shows that the mechanical gaps change only at the two boundaries:
 
 ```math
@@ -600,9 +604,9 @@ weights
 ```
 
 The individual token weights are dyadic rationals; legality makes their total
-the integral loss in R1.
+the integral loss in CRF-R1.
 
-### R9 — Unrestricted rooted rank-one minimum
+### CRF-R9 — Unrestricted rooted rank-one minimum
 
 **Status: Proved.**  Over all nonzero legal maximum-rooted bridges,
 
@@ -614,19 +618,19 @@ the integral loss in R1.
 ```
 
 **Proof.**  Let $p$ be the first positive phase of a nonzero legal bridge.
-Then $L_{p-1}=0$, and R6 forces $L_p=1$ and $a_{p-1}=1$.  Its phase-$p$
+Then $L_{p-1}=0$, and CRF-R6 forces $L_p=1$ and $a_{p-1}=1$.  Its phase-$p$
 contribution alone is at least $\omega_p/2$.  Conversely, for every phase with
-$a_{p-1}=1$, the singleton bridge $L=e_p$ satisfies the R6 constraints and
+$a_{p-1}=1$, the singleton bridge $L=e_p$ satisfies the CRF-R6 constraints and
 has exact loss $\omega_p/2$.  Minimizing proves the claim. $\square$
 
-Primitivity of every legal singleton is established separately in R12.  This
+Primitivity of every legal singleton is established separately in CRF-R12.  This
 theorem does not assert that a minimizing singleton is the representative
 selected by the canonical maximum-plateau tie-break; C2 certifies that
 stronger statement only in its stated finite range.
 
-### R10 — Scaling and band-depth laws
+### CRF-R10 — Scaling and band-depth laws
 
-**Status: Proved from F5 and R7.**  Define
+**Status: Proved from CRF-F5 and CRF-R7.**  Define
 
 ```math
 S_u(\Lambda_{n,u})
@@ -640,7 +644,7 @@ The weight bounds give
 \frac B2S_u(\Lambda_{n,u})<M_{u,z}\le BS_u(\Lambda_{n,u}),
 ```
 
-and F5 therefore gives
+and CRF-F5 therefore gives
 
 ```math
 \boxed{
@@ -675,7 +679,7 @@ r_{u,z}=(M_{u,z}-D)\bmod 2D,
 
 every admissible loss has
 $\Delta_{\mathrm{AB}}^{\mathrm{root}}/D=\alpha_{u,z}+2j$ for some
-$j\in\mathbb Z_{\ge0}$.  R7 then gives the band-depth/support law
+$j\in\mathbb Z_{\ge0}$.  CRF-R7 then gives the band-depth/support law
 
 ```math
 \boxed{
@@ -686,7 +690,7 @@ s<12(\Lambda_{n,u}-1)(\alpha_{u,z}+2j).
 This is a necessary complexity bound at each arithmetic band, not a claim
 that any band is attained.
 
-### R11 — Exact one-interval and two-token syndromes
+### CRF-R11 — Exact one-interval and two-token syndromes
 
 **Status: Proved for legal maximum-rooted bridges.**  For
 $1\le p<q\le u$, put
@@ -723,7 +727,7 @@ W[p,q)
 ```
 
 Define the **token rank** of a bridge to be the number of connected interval
-components across all positive level sets in R8.  Every rank-two legal bridge
+components across all positive level sets in CRF-R8.  Every rank-two legal bridge
 has exactly one of the following forms.
 
 1. Two disjoint level-one intervals,
@@ -758,10 +762,10 @@ has exactly one of the following forms.
    \equiv4(M_{u,z}-D)\pmod{8D}.
    ```
 
-**Proof.**  For a unit interval, every R6 step inequality is automatic except
+**Proof.**  For a unit interval, every CRF-R6 step inequality is automatic except
 the rise from $L_{p-1}=0$ to $L_p=1$, which is equivalent to $a_{p-1}=1$.
-The inverse formula in R6 gives the two boundary perturbations, and R8 gives
-the loss.  Multiplying the R4 congruence by two gives the modulus-$4D$
+The inverse formula in CRF-R6 gives the two boundary perturbations, and CRF-R8 gives
+the loss.  Multiplying the CRF-R4 congruence by two gives the modulus-$4D$
 condition.  Factoring the displayed weights and using
 $t+\lfloor tz/u\rfloor=\lfloor tn/u\rfloor$ proves the mechanical-factor
 formula.
@@ -771,21 +775,21 @@ first level set or one component at each of the first two levels.  In the
 first case they are strictly disjoint; touching intervals would be one
 component.  In the second they are nested, and their left endpoints are
 strictly separated because the binary-increment strip forbids a rise of two
-in one step.  Conversely, the stated endpoint and rise conditions satisfy R6.
-R8 gives the two loss formulas.  Multiplication of R4 by two or four gives the
+in one step.  Conversely, the stated endpoint and rise conditions satisfy CRF-R6.
+CRF-R8 gives the two loss formulas.  Multiplication of CRF-R4 by two or four gives the
 stated integral congruences. $\square$
 
-R11 classifies the unrestricted legal maximum-rooted families.  The canonical
-maximum-plateau tie-break remains an additional filter; R12 closes
+CRF-R11 classifies the unrestricted legal maximum-rooted families.  The canonical
+maximum-plateau tie-break remains an additional filter; CRF-R12 closes
 primitivity for the singleton subfamily only.  No syndrome is asserted to be
 attainable merely because it meets its congruence.
 
-### R12 — Every legal singleton bridge is primitive
+### CRF-R12 — Every legal singleton bridge is primitive
 
 **Status: Proved.**  If $L=e_p$ is a legal singleton bridge, then its rooted
 gap word is primitive.  Consequently its cyclic parity word is primitive.
 
-**Proof.**  Legality gives $a_{p-1}=1$, and R6 gives
+**Proof.**  Legality gives $a_{p-1}=1$, and CRF-R6 gives
 
 ```math
 \boldsymbol\gamma-a=-e_{p-1}+e_p
@@ -804,11 +808,11 @@ Thus $\boldsymbol\gamma$ is primitive.  Repetition of a cyclic binary parity wor
 the same repetition of its odd-step gap word, so the parity word is primitive
 as well. $\square$
 
-R12 removes primitivity from the rank-one refinement debt.  R13 next resolves
+CRF-R12 removes primitivity from the rank-one refinement debt.  CRF-R13 next resolves
 the fixed minimum-$F$ tie-break when a singleton necklace has more than one
 maximum-walk root.
 
-### R13 — Exact canonical rerooting of singleton bridges
+### CRF-R13 — Exact canonical rerooting of singleton bridges
 
 **Status: Proved.**  Put $d=\gcd(u,z)$ and $u_0=u/d$.  If $L=e_p$ is a legal
 singleton bridge at one maximum-walk root, then every maximum-walk rerooting
@@ -858,7 +862,7 @@ where the final inequality is $D>0$.  At each maximum root,
 $F=M_{u,z}-\omega_r/2$.  Minimizing $F$ therefore uniquely maximizes $r$,
 which is $p^*$. $\square$
 
-R13 closes the singleton plateau-selection debt.  It does not by itself prove
+CRF-R13 closes the singleton plateau-selection debt.  It does not by itself prove
 that the minimum positive canonical loss among all bridge families is a
 singleton; that stronger canonical rank-one statement remains open outside
 the certified range C2.
@@ -873,7 +877,7 @@ $2D$, all repetitions of the all-one gap word representing the trivial cycle;
 there are no nontrivial hits.  The only primitive hit is the base word
 $\boldsymbol\gamma=(1)$ at $(n,u,z)=(2,1,1)$.
 
-The computation also confirms R5 on all $608$ records and finds one zero-loss
+The computation also confirms CRF-R5 on all $608$ records and finds one zero-loss
 necklace in each row.  These finite facts are an implementation and
 low-order structural audit, not an asymptotic cycle exclusion.  Artifacts:
 [`working_data summary`](../../../../working_data/constrained_rho_families/canonical_floor_loss_n12_20260714.md),
@@ -931,7 +935,7 @@ and
 
 ## 4. Root Competition And Paired AB Defects
 
-### R14 — Exact total-loss decomposition
+### CRF-R14 — Exact total-loss decomposition
 
 **Status: Proved.**  Define the root-competition loss by
 
@@ -957,12 +961,12 @@ $F_{r_{\mathrm{AB}}}(\boldsymbol\gamma)$ and applying the definition of canonica
 The arithmetic program needs only the canonical numerator, while cycle-facing
 basin exclusion may use both nonnegative terms.
 
-### R15 — Cycle-facing total-wall inequality
+### CRF-R15 — Cycle-facing total-wall inequality
 
 **Status: Proved necessary condition, conditional on the imported Barina
 verification.**  If $\boldsymbol\gamma$ encodes a least-period nontrivial positive integer
 cycle, every cycle coordinate is at least $2^{71}$, hence
-$\rho_{\min}([\boldsymbol\gamma])/D\ge2^{71}$.  Since $M_{u,z}=Dm_A$, R14 gives
+$\rho_{\min}([\boldsymbol\gamma])/D\ge2^{71}$.  Since $M_{u,z}=Dm_A$, CRF-R14 gives
 
 ```math
 \boxed{
@@ -977,7 +981,7 @@ Thus violation of this inequality puts at least one rotation below the
 verified basin even when canonical rooted loss alone does not span the full
 width.
 
-### R16 — Universal first-defect valuation
+### CRF-R16 — Universal first-defect valuation
 
 **Status: Proved for every nonzero legal maximum-rooted bridge.**  Let
 
@@ -1029,9 +1033,9 @@ $\square$
 This theorem requires no singleton, interval, support, or token-rank
 hypothesis.
 
-### R17 — Exact arithmetic-band and first-loss-cylinder pinning
+### CRF-R17 — Exact arithmetic-band and first-loss-cylinder pinning
 
-**Status: Proved from R4 and R16.**  Put
+**Status: Proved from CRF-R4 and CRF-R16.**  Put
 
 ```math
 r_{u,z}=(M_{u,z}-D)\bmod 2D=2r_0
@@ -1058,7 +1062,7 @@ If $e\ge1$, let
 \eta_e^{\mathrm{band}}\equiv-r_0D^{-1}\pmod{2^e}.
 ```
 
-Then exact admissibility and the R16 valuation require
+Then exact admissibility and the CRF-R16 valuation require
 
 ```math
 \boxed{
@@ -1069,20 +1073,20 @@ j\equiv \eta_e^{\mathrm{band}}+2^{e-1}\pmod{2^e}.
 The added $2^{e-1}$ selects valuation exactly $e-1$ for $r_0+jD$, rather
 than divisibility by $2^e$.
 
-**Proof.**  R16 and the factor $2$ in
+**Proof.**  CRF-R16 and the factor $2$ in
 $\Delta=2(r_0+jD)$ give
 $v_2(r_0+jD)=e-1$. Since $D$ is odd, $j=\eta_e^{\mathrm{band}}$ is the unique class modulo
 $2^e$ for which $r_0+jD$ is divisible by $2^e$. The other lift of its class
 modulo $2^{e-1}$ is $\eta_e^{\mathrm{band}}+2^{e-1}$, and it has valuation exactly $e-1$.
 
-In the IA AB strip, $p=1$ gives $e=0$, so the loss would be odd; R4 requires
+In the IA AB strip, $p=1$ gives $e=0$, so the loss would be odd; CRF-R4 requires
 every admissible loss to be even. Therefore
 
 ```math
 \boxed{p=1\Longrightarrow\text{inadmissible}.}
 ```
 
-The same result has an exact cylinder form. R16 gives
+The same result has an exact cylinder form. CRF-R16 gives
 
 ```math
 F_{r_{\mathrm{AB}}}(L)\equiv M_{u,z}\pmod{2^e}.
@@ -1106,7 +1110,7 @@ The modulus $2^e$ does not by itself lower-bound the least nonnegative pinned
 band representative. That representative may be small; its behavior along
 continued-fraction or determinant rays remains a separate problem.
 
-### R18 — Pinned-suffix prefix-completion identity
+### CRF-R18 — Pinned-suffix prefix-completion identity
 
 **Status: Proved, conditional only on the stated contact-cut and integer-cycle
 hypotheses.** Let the mechanical word be cut at its $k$-th one-position
@@ -1187,13 +1191,13 @@ equation and $D=2^n-3^u$ yields its quotient form. The concatenation law for
 $sa$ gives the rotated-numerator form of $K_B$. The strict range is necessary
 for a nonzero canonical bridge prefix. $\square$
 
-When R18 is used with F8, it inherits F8's proved scope at the canonical AB
+When CRF-R18 is used with CRF-F8, it inherits CRF-F8's proved scope at the canonical AB
 root for a fixed linear cap. A sufficient onset is defined by
 $0.211n^{14.3}<2^{\alpha n}$; for $B(n)=\lceil n/4\rceil$, it is $n\ge505$.
 
-### R19 — Contact-cut first-defect and support reduction
+### CRF-R19 — Contact-cut first-defect and support reduction
 
-**Status: Proved from R16 and R18.** Under R18, suppose the prefix bridge is
+**Status: Proved from CRF-R16 and CRF-R18.** Under CRF-R18, suppose the prefix bridge is
 nonzero and let
 
 ```math
@@ -1249,7 +1253,7 @@ rank-one case, the valuation-forced phase must satisfy
 \boxed{K_B=\frac{\omega_p^{(k)}}2.}
 ```
 
-**Proof.** R18 factors the full loss by the odd number $3^{u-k}$, so R16 gives
+**Proof.** CRF-R18 factors the full loss by the odd number $3^{u-k}$, so CRF-R16 gives
 the valuation identity. Dividing the rooted-loss expansion by $3^{u-k}$ gives
 the local-weight formula. Positivity of $D$ gives
 
@@ -1261,7 +1265,7 @@ and every positive bridge coordinate contributes a factor at least $1/2$.
 Summing over the support proves the strict bound. Rank one has $L_p=1$ by
 first-defect legality, giving the final equality. $\square$
 
-### R20 — Dual ternary-cylinder address and backward block recurrence
+### CRF-R20 — Dual ternary-cylinder address and backward block recurrence
 
 **Status: Proved.** For the mechanical word, put
 
@@ -1339,9 +1343,9 @@ $y=r_{k+1}+q_k2^{\ell_{k+1}}$ gives the endpoint recurrence. Its iteration
 proves the ternary expansion and the bound $h_k<3^{m_k}$. Reducing the defining
 formula for $h_k$ modulo $3^{m_k}$ proves the dual congruence. $\square$
 
-### R21 — Cap validity forces a zero-carry interval
+### CRF-R21 — Cap validity forces a zero-carry interval
 
-**Status: Proved from R20.** Define
+**Status: Proved from CRF-R20.** Define
 
 ```math
 c_k
@@ -1375,13 +1379,13 @@ where the interval is empty if $t_k\le k$.
 3^{u-1-i}\ge3^{c_k}\ge2^{B_k}.
 ```
 
-Every digit in R20 is nonnegative. Hence any $q_i>0$ in this interval would
+Every digit in CRF-R20 is nonnegative. Hence any $q_i>0$ in this interval would
 force $h_k\ge2^{B_k}$. All such digits therefore vanish, and iteration of the
 endpoint recurrence gives $h_k=h_{t_k}$. $\square$
 
-### R22 — Dual singleton and exact cross-radix pinning
+### CRF-R22 — Dual singleton and exact cross-radix pinning
 
-**Status: Proved from R20–R21 under the stated modulus-domination
+**Status: Proved from CRF-R20–CRF-R21 under the stated modulus-domination
 hypothesis.** Put
 
 ```math
@@ -1393,7 +1397,7 @@ d=B_t-B_k,
 ```
 
 and let $v_{k,t}$ be the mechanical segment from cut $k$ to cut $t$. If the
-R21 zero-carry interval holds, then
+CRF-R21 zero-carry interval holds, then
 
 ```math
 T_{v_{k,t}}(r_k)=r_t
@@ -1460,10 +1464,10 @@ The real-valued margin for a cap fraction $\alpha$ is
 Its right side is greater than $1/4$ throughout the IA AB strip. WU-R5 now
 supplies the uniform explicit quarter-cap onset $n=505$.
 
-### R23 — Direct backward-recurrence precision law
+### CRF-R23 — Direct backward-recurrence precision law
 
-**Status: Proved implementation law for the R20 recurrence; not an
-impossibility theorem for other representations.** Suppose the R20 backward
+**Status: Proved implementation law for the CRF-R20 recurrence; not an
+impossibility theorem for other representations.** Suppose the CRF-R20 backward
 recurrence is used modularly to compute $r_t\bmod 3^J$ through
 $c=u-t$ remaining odd blocks. Each recurrence step divides its numerator by
 $3$, so a residue modulo $3^j$ at the earlier phase requires the input residue
@@ -1481,7 +1485,7 @@ the remaining $c=u-t$ blocks therefore requires working exponent
 \boxed{L+c=u-k.}
 ```
 
-**Proof.** In the R20 recurrence, exact division by $3$ maps knowledge modulo
+**Proof.** In the CRF-R20 recurrence, exact division by $3$ maps knowledge modulo
 $3^{j+1}$ of the numerator to knowledge modulo $3^j$ of the quotient. Iterating
 over $c$ backward blocks changes the required exponent from $J$ to $J+c$.
 Substitution of $J=L=t-k$ gives $J+c=(t-k)+(u-t)=u-k$. $\square$
@@ -1490,7 +1494,7 @@ Thus a fixed trial depth does not make this direct modular architecture
 sublinear in $u$. A compressed first-nonzero-carry evaluator, if available,
 must use a different representation or additional family structure.
 
-### R24 — Mixed-radix cylinder-pair composition
+### CRF-R24 — Mixed-radix cylinder-pair composition
 
 **Status: Proved.** For a binary word $W$, let $R(W)$ be its least parity-
 cylinder residue and define $H(W)=T_W(R(W))$. If $n_W=|W|$ and
@@ -1546,9 +1550,9 @@ If $u_U=J$, the leading $J$ ternary digits contributed by $U$ are the digits
 of $b$. Thus the corresponding whole carry block vanishes exactly when
 $b=0$.
 
-### R25 — Mixed-radix no-lift factorization
+### CRF-R25 — Mixed-radix no-lift factorization
 
-**Status: Proved from R24.** If
+**Status: Proved from CRF-R24.** If
 
 ```math
 b=0,
@@ -1571,17 +1575,17 @@ and consequently
 **Proof.** The equation $b=0$ gives
 $H(U)+3^{u_U}a=R(V)$. Since
 $R(V)<2^{n_V}<3^{u_U}$ and $H(U)\ge0$, any $a\ge1$ is impossible. Hence
-$a=0$ and $H(U)=R(V)$. Substitute into R24. $\square$
+$a=0$ and $H(U)=R(V)$. Substitute into CRF-R24. $\square$
 
-Under the R21–R22 contact factorization, $U$ is the forced zero-carry segment
-and $V$ the terminal suffix. R25 therefore strengthens the double pin to an
+Under the CRF-R21–CRF-R22 contact factorization, $U$ is the forced zero-carry segment
+and $V$ the terminal suffix. CRF-R25 therefore strengthens the double pin to an
 exact entrance–endpoint cylinder match.
 
-### R26 — Cross-determinant prefix completion
+### CRF-R26 — Cross-determinant prefix completion
 
-**Status: Proved from R18–R19 and R25 under the stated contact-factorization
+**Status: Proved from CRF-R18–CRF-R19 and CRF-R25 under the stated contact-factorization
 hypotheses.** Let a cap-valid mechanical suffix factor as $W=UV$ and satisfy
-R25. Let $P$ be a candidate prefix of length $B$ with $k$ one-bits. Cyclic
+CRF-R25. Let $P$ be a candidate prefix of length $B$ with $k$ one-bits. Cyclic
 closure requires
 
 ```math
@@ -1605,7 +1609,7 @@ AB-floor completion must satisfy
 \boxed{K_B=A-\Xi(U,V).}
 ```
 
-All valuation, eligibility, and support conclusions of R19 therefore apply
+All valuation, eligibility, and support conclusions of CRF-R19 therefore apply
 to $A-\Xi(U,V)$. In particular, if $p<k$ is the first positive bridge phase,
 
 ```math
@@ -1623,12 +1627,12 @@ forces $H(V)$ to be odd. More generally, mechanical agreement through bit
 position $e$ requires $\Xi(U,V)\equiv A\pmod{2^e}$.
 
 **Proof.** Multiply the affine equation for $T_P(H(V))=R(U)$ by $2^B$ to
-obtain the formula for $\rho(P)$. The range and residual are exactly R18's
-prefix-completion conditions after R25 replaces $R(W),H(W)$ by $R(U),H(V)$.
-R19 supplies the valuation and support conclusions. The congruences follow by
+obtain the formula for $\rho(P)$. The range and residual are exactly CRF-R18's
+prefix-completion conditions after CRF-R25 replaces $R(W),H(W)$ by $R(U),H(V)$.
+CRF-R19 supplies the valuation and support conclusions. The congruences follow by
 reduction modulo $2$ and $2^e$. $\square$
 
-### R28 — Ordered Christoffel cross-determinant recurrence
+### CRF-R28 — Ordered Christoffel cross-determinant recurrence
 
 **Status: Proved.** For a binary word $W$, put
 
@@ -1710,11 +1714,11 @@ first ordered move multiplies $\Omega$ by $A_V=3^{u_V}$; the second multiplies
 it by $B_U=2^{n_U}$. Induction from the neighboring base pair gives the signed
 monomial and exponent recurrences. $\square$
 
-### R29 — Favorable-node no-lift exclusion
+### CRF-R29 — Favorable-node no-lift exclusion
 
-**Status: Proved conditional exclusion from R25 and R28, with the terminal
+**Status: Proved conditional exclusion from CRF-R25 and CRF-R28, with the terminal
 child discharged by the imported mechanical-cycle exclusions.** Suppose an
-R25 contact factorization $W=UV$ has $b=0$ and define
+CRF-R25 contact factorization $W=UV$ has $b=0$ and define
 
 ```math
 N=H(U)=R(V),
@@ -1782,9 +1786,9 @@ forces $3^{u_U}\mid t$. Meanwhile
 using $A_U>B_V$ and $u_U>u_V$. Therefore $t=0$. The remaining exclusions are
 the stated imported results. $\square$
 
-### R30 — Standard-pair favorable-node incompatibility
+### CRF-R30 — Standard-pair favorable-node incompatibility
 
-**Status: Proved from the R28 ordered grammar.** In the ordered standard-pair
+**Status: Proved from the CRF-R28 ordered grammar.** In the ordered standard-pair
 trace based at the parity blocks $(1,10)$, write
 
 ```math
@@ -1810,7 +1814,7 @@ u_U>u_V
 v_3(\Omega(U,V))\ge u_U.
 ```
 
-Thus the R29 $3$-favorable criterion has no coverage on the ordered
+Thus the CRF-R29 $3$-favorable criterion has no coverage on the ordered
 neighboring standard-pair grammar itself.
 
 **Proof.** At the base pair,
@@ -1820,18 +1824,18 @@ preserving the first identity while changing neither $U_{\mathrm L}$ nor
 $\beta$. A left update replaces
 $U_{\mathrm L}$ by $U_{\mathrm L}U_{\mathrm R}$ and adds
 $u(U_{\mathrm R})$ to $\beta$, preserving the second identity while changing
-neither $U_{\mathrm R}$ nor $\alpha$. If the R29 orientation takes
+neither $U_{\mathrm R}$ nor $\alpha$. If the CRF-R29 orientation takes
 $U=U_{\mathrm L}$, then $\beta=u_U-1<u_U$. If it takes
 $U=U_{\mathrm R}$ and $\beta\ge u_U$, then
 $u(U_{\mathrm L})-1\ge u(U_{\mathrm R})$, so $u_U<u_V$. $\square$
 
 This incompatibility is specific to the neighboring standard-pair trace and
-the R29 threshold. It does not exclude a different intercept-aware factor
+the CRF-R29 threshold. It does not exclude a different intercept-aware factor
 grammar or a different structured obstruction.
 
-### R31 — One-ternary-digit residual confinement
+### CRF-R31 — One-ternary-digit residual confinement
 
-**Status: Proved from R25, R29's cross equation, and R30.** Consider the
+**Status: Proved from CRF-R25, CRF-R29's cross equation, and CRF-R30.** Consider the
 ordered standard-pair orientation
 
 ```math
@@ -1840,7 +1844,7 @@ U=U_{\mathrm L},
 V=U_{\mathrm R},
 ```
 
-and suppose the R25 no-lift and size hypotheses hold:
+and suppose the CRF-R25 no-lift and size hypotheses hold:
 
 ```math
 b=0,
@@ -1878,8 +1882,8 @@ c(U,V)\in
 \end{cases}
 ```
 
-**Proof.** R30 gives
-$\Omega(U,V)=2^{n_V-1}3^{u_U-1}$. The R29 cross equation reduced modulo
+**Proof.** CRF-R30 gives
+$\Omega(U,V)=2^{n_V-1}3^{u_U-1}$. The CRF-R29 cross equation reduced modulo
 $3^{u_U}$ is
 
 ```math
@@ -1905,13 +1909,13 @@ c\equiv
 
 The parity cases follow. $\square$
 
-R31 confines the boundary mismatch to two signed possibilities but does not
+CRF-R31 confines the boundary mismatch to two signed possibilities but does not
 determine its sign. No cycle exclusion follows from this result alone.
 
-### R32 — Cycle-facing weighted-support budget
+### CRF-R32 — Cycle-facing weighted-support budget
 
-**Status: Proved from R3 and R14–R15, conditional on the imported Barina
-verification used by R15.** Put
+**Status: Proved from CRF-R3 and CRF-R14–CRF-R15, conditional on the imported Barina
+verification used by CRF-R15.** Put
 
 ```math
 X=2^{71},
@@ -1946,10 +1950,10 @@ s(L)\le r.
 ```
 
 Thus thresholds $1$, $2$, and $3$ respectively force rank zero, rank at most
-one, and rank at most two. Rank zero is excluded for a nontrivial cycle by F7;
-the latter two cases are exhausted by the corresponding R11 formulas.
+one, and rank at most two. Rank zero is excluded for a nontrivial cycle by CRF-F7;
+the latter two cases are exhausted by the corresponding CRF-R11 formulas.
 
-**Proof.** R15 and nonnegativity of $\Delta_{\mathrm{rot}}$ give
+**Proof.** CRF-R15 and nonnegativity of $\Delta_{\mathrm{rot}}$ give
 
 ```math
 \Delta_{\mathrm{AB}}^{\mathrm{root}}
@@ -1957,10 +1961,10 @@ the latter two cases are exhausted by the corresponding R11 formulas.
 =M_{u,z}\beta_{\mathrm{basin}}.
 ```
 
-R3 gives
+CRF-R3 gives
 $\Delta_{\mathrm{AB}}^{\mathrm{root}}\ge
 \frac12\sum_{L_t>0}\omega_t$, proving the weighted bound. Since
-$\omega_t>3^{u-1}/2$ and R10 gives
+$\omega_t>3^{u-1}/2$ and CRF-R10 gives
 $M_{u,z}\le3^{u-1}S_u(\Lambda_{n,u})$, the weighted bound implies
 $s(L)<4S_u(\Lambda_{n,u})\beta_{\mathrm{basin}}$. The integer-rank
 consequences follow from strictness. $\square$
@@ -1969,10 +1973,10 @@ The weighted inequality is the primary statement. For any specified legal
 support family, comparison of its minimum exact total weight with
 $2M_{u,z}\beta_{\mathrm{basin}}$ can improve the cardinality corollary.
 
-### R33 — Standard-pair residual divisibility
+### CRF-R33 — Standard-pair residual divisibility
 
-**Status: Proved from R29–R31.** Under the hypotheses and standard orientation
-of R31, put
+**Status: Proved from CRF-R29–CRF-R31.** Under the hypotheses and standard orientation
+of CRF-R31, put
 
 ```math
 s=R(U)-H(U),
@@ -1995,7 +1999,7 @@ and hence
 \boxed{D_V\mid 2c(U,V)D_U-1.}
 ```
 
-If $D_V<0$, then $R(V)-H(V)<0$. Therefore R31's two-element signed class
+If $D_V<0$, then $R(V)-H(V)<0$. Therefore CRF-R31's two-element signed class
 collapses to
 
 ```math
@@ -2006,8 +2010,8 @@ c(U,V)=
 \end{cases}
 ```
 
-**Proof.** Substitute R31's expression for $t$ and R30's expression
-$\Omega(U,V)=2^{n_V-1}3^{u_U-1}$ into R29's cross equation, then divide by
+**Proof.** Substitute CRF-R31's expression for $t$ and CRF-R30's expression
+$\Omega(U,V)=2^{n_V-1}3^{u_U-1}$ into CRF-R29's cross equation, then divide by
 $3^{u_U-1}$. Since $D_V$ is coprime to $6$, the displayed divisibility
 follows. Finally,
 
@@ -2015,13 +2019,13 @@ follows. Finally,
 H(V)-R(V)=\frac{\rho_V-D_VR(V)}{2^{n_V}}>0
 ```
 
-when $D_V<0$, which fixes the negative member of R31's parity class.
+when $D_V<0$, which fixes the negative member of CRF-R31's parity class.
 $\square$
 
-R33 is an exact residual filter. It does not assert that its divisibility is
+CRF-R33 is an exact residual filter. It does not assert that its divisibility is
 impossible along the standard-pair grammar.
 
-### R34 — Exact complete cyclic response of a legal singleton
+### CRF-R34 — Exact complete cyclic response of a legal singleton
 
 **Status: Proved.** Let
 
@@ -2167,11 +2171,11 @@ gives the amplitude transport. Subtracting the centered mechanical recurrence
 from it gives the contrast recurrence and its two displayed branches.
 $\square$
 
-R34 reduces the singleton Green problem to classifying the maximizing phases
+CRF-R34 reduces the singleton Green problem to classifying the maximizing phases
 of $C_i^{(p)}$. It does not assert a clearance sign, equality classification,
 or integer-cycle exclusion.
 
-### R35 — Exact bridge gauge and Green superposition
+### CRF-R35 — Exact bridge gauge and Green superposition
 
 **Status: Proved.** Let $L=(L_0,\ldots,L_u)$ be any legal canonical bridge,
 with $L_u=L_0=0$, and let
@@ -2254,9 +2258,9 @@ cyclic solution and positivity for nonnegative forcing. The level-set formula
 then follows from the finite geometric decomposition of $1-2^{-L_i}$ and
 linearity. $\square$
 
-### R36 — Green-column partition and singleton relative-floor bounds
+### CRF-R36 — Green-column partition and singleton relative-floor bounds
 
-**Status: Proved from R35.** For every phase $p$, let $Z^{(p)}$ be the formal
+**Status: Proved from CRF-R35.** For every phase $p$, let $Z^{(p)}$ be the formal
 half-strength point-source column
 
 ```math
@@ -2339,7 +2343,7 @@ $O(1/u)$.
 **Proof.** The mechanical forcing is
 $\mathbf1=\sum_pe_p$. Apply $\mathcal G_a^{-1}$ and compare with
 $\mathcal G_a\alpha=\mathbf1$ to obtain the partition. Positivity of the
-inverse makes every column positive, so $0<\pi_i(p)<1$ when $u>1$. R35's
+inverse makes every column positive, so $0<\pi_i(p)<1$ when $u>1$. CRF-R35's
 inverse gauge gives the two normalized singleton formulas and hence the
 half-floor bound.
 
@@ -2375,15 +2379,15 @@ The floor and relative-loss statements follow from the normalized singleton
 formulas and $\alpha_i\ge m_A$. Finally,
 $S_u(\Lambda_{n,u})\sim u$ along the stated near-critical family. $\square$
 
-R36 proves that the exact singleton Green response cannot force entry into a
+CRF-R36 proves that the exact singleton Green response cannot force entry into a
 fixed finite basin along any family with $m_A\to\infty$. It does not exclude
 singleton cycles and does not rule out every possible Archimedean structural
 argument. Within the present two-front program, it makes arithmetic
 nonattainment or a cylinder incompatibility an essential part of closure.
 
-### R37 — Knight one-defect reverse-root residual
+### CRF-R37 — Knight one-defect reverse-root residual
 
-**Status: Proved from Knight's exact high-cycle cancellation and R34.** Assume
+**Status: Proved from Knight's exact high-cycle cancellation and CRF-R34.** Assume
 $0<z\le u$ and $\gcd(n,u)=1$. Let $h$ be the upper-Christoffel high-cycle parity word, rooted
 with one-positions
 
@@ -2480,14 +2484,14 @@ Substitution into Knight's identity proves the displayed equality. If $s_p$
 is integer admissible, $D$ divides the numerator at every rotation, including
 roots zero and $q$, and therefore divides the right-hand residual. $\square$
 
-R37 is the exact perturbative extension of Knight's proof to a singleton. It
+CRF-R37 is the exact perturbative extension of Knight's proof to a singleton. It
 is not a positive-margin estimate and does not itself exclude the singleton.
 It converts Knight's pure power-of-two contradiction into a three-monomial
 modular obstruction.
 
-### R38 — One-variable Knight polynomial and reversal discrepancy
+### CRF-R38 — One-variable Knight polynomial and reversal discrepancy
 
-**Status: Proved from R37.** Retain R37's coprime-row hypotheses and choose the
+**Status: Proved from CRF-R37.** Retain CRF-R37's coprime-row hypotheses and choose the
 unique integers $q,k$ with
 
 ```math
@@ -2529,7 +2533,7 @@ For a legal singleton phase $p$, put
 =pz\bmod u.
 ```
 
-At Knight's reverse-aligned root, R37's corresponding discrepancy is exactly
+At Knight's reverse-aligned root, CRF-R37's corresponding discrepancy is exactly
 
 ```math
 \boxed{
@@ -2544,7 +2548,7 @@ Moreover, singleton legality is equivalent to
 ```
 
 As $p$ ranges over the legal singleton phases, $\delta$ ranges bijectively over
-$\{1,\ldots,z-1\}$. R37's necessary congruence therefore collapses to
+$\{1,\ldots,z-1\}$. CRF-R37's necessary congruence therefore collapses to
 
 ```math
 \boxed{
@@ -2618,7 +2622,7 @@ $\eta=nr-u\ell$, its one-dimensional exponent is
 u(\ell-1)+n(u-1-r)=u(n-1)-n-\eta.
 ```
 
-Apply this to $E_0,E_q$ in R37, divide by the unit corresponding to $E_q$,
+Apply this to $E_0,E_q$ in CRF-R37, divide by the unit corresponding to $E_q$,
 and substitute $\delta_q=\delta+1-n$. The normalized residual is
 
 ```math
@@ -2632,15 +2636,15 @@ the nonzero residues, proving the legal-phase bijection. If a prime
 $r\mid D$ also divided $\gamma^\delta-1$, the normalized polynomial would be
 $1\pmod r$, a contradiction. $\square$
 
-R38 removes the reverse phase and both monomial exponent pairs from the
+CRF-R38 removes the reverse phase and both monomial exponent pairs from the
 coprime Knight obstruction. The open coprime singleton problem is now whether
 the canonical unit $\gamma$ can satisfy the displayed polynomial for any
 $1\le\delta<z$. This remains a compressed consequence of the complete
 one-root divisibility criterion, not an independent lattice obstruction.
 
-### R39 — Short-side Knight polynomial and opposite-edge filter
+### CRF-R39 — Short-side Knight polynomial and opposite-edge filter
 
-**Status: Proved from R38.** Put
+**Status: Proved from CRF-R38.** Put
 
 ```math
 m=z-\delta,
@@ -2648,7 +2652,7 @@ m=z-\delta,
 1\le m<z.
 ```
 
-R38's necessary polynomial is equivalent, using
+CRF-R38's necessary polynomial is equivalent, using
 $\gamma^z\equiv3/2\pmod D$, to
 
 ```math
@@ -2690,7 +2694,7 @@ $m+\delta=z$:
 ```
 
 Since $\gamma^z=\gamma^{n-u}\equiv3/2$, the complementary polynomial follows.
-Choosing the smaller of its degree $m$ and R38's degree $\delta+1$ gives the
+Choosing the smaller of its degree $m$ and CRF-R38's degree $\delta+1$ gives the
 degree bound. When $m=1$, $2\gamma-5\equiv0$. For every prime $r\mid D$,
 raising $\gamma=5/2$ to powers $u$ and $n$ and using
 $\gamma^u=2$, $\gamma^n=3$ gives
@@ -2704,22 +2708,22 @@ $\gamma^u=2$, $\gamma^n=3$ gives
 
 Taking all prime divisors of $D$ proves the radical divisibility. $\square$
 
-R39 pairs the legal remainders by distance from the two boundaries. Its
+CRF-R39 pairs the legal remainders by distance from the two boundaries. Its
 opposite-edge statement is an exact filter, not yet an exclusion.
 
-### R40 — Complete exclusion of the coprime $\delta=1$ singleton family
+### CRF-R40 — Complete exclusion of the coprime $\delta=1$ singleton family
 
-**Status: Proved from R38.** No integer-admissible legal singleton exists in a
+**Status: Proved from CRF-R38.** No integer-admissible legal singleton exists in a
 coprime positive-denominator row with
 
 ```math
 \delta=pz\bmod u=1.
 ```
 
-Equivalently, the unique legal singleton phase corresponding under R38 to the
+Equivalently, the unique legal singleton phase corresponding under CRF-R38 to the
 first post-crossing mechanical remainder is excluded for every such row.
 
-**Proof.** Suppose an admissible singleton had $\delta=1$. R38 gives
+**Proof.** Suppose an admissible singleton had $\delta=1$. CRF-R38 gives
 
 ```math
 \gamma^2-\gamma+1\equiv0\pmod D.
@@ -2773,16 +2777,16 @@ n\equiv5\pmod6.
 Both cases make $n$ odd, contradicting the preceding parity conclusion.
 $\square$
 
-R40 is the first complete coprime singleton remainder family excluded by the
+CRF-R40 is the first complete coprime singleton remainder family excluded by the
 new Knight-polynomial mechanism. It is a genuine one-defect extension of
-Knight's reversal arithmetic and is distinct from R17's earlier universal
+Knight's reversal arithmetic and is distinct from CRF-R17's earlier universal
 $p=1$ exclusion. It covers only coprime singleton rows with $\delta=1$; it
 does not exclude the other $z-2$ legal remainder families or noncoprime
 singleton rows.
 
-### R41 — Exact fixed-boundary-distance resultant divisibility
+### CRF-R41 — Exact fixed-boundary-distance resultant divisibility
 
-**Status: Proved from R38–R39.** Let a legal singleton be integer-admissible in
+**Status: Proved from CRF-R38–CRF-R39.** Let a legal singleton be integer-admissible in
 a coprime positive-denominator row, and put
 
 ```math
@@ -2829,7 +2833,7 @@ D
 }
 ```
 
-**Proof.** R39 gives $P_m(\gamma)=0$ modulo $D$. The canonical unit also
+**Proof.** CRF-R39 gives $P_m(\gamma)=0$ modulo $D$. The canonical unit also
 satisfies
 
 ```math
@@ -2859,10 +2863,10 @@ Also $\gamma^n=3$, so
 
 Thus $D$ divides both displayed residuals and their gcd. $\square$
 
-R41 is an exact necessary condition, not by itself an exclusion. R43 below
+CRF-R41 is an exact necessary condition, not by itself an exclusion. CRF-R43 below
 supersedes the proposed recurrence-gcd route for asymptotic singleton closure.
 
-### R42 — Exact exclusion of every noncoprime singleton row
+### CRF-R42 — Exact exclusion of every noncoprime singleton row
 
 **Status: Proved.** Let $d=\gcd(n,u)=\gcd(u,z)>1$ and write
 
@@ -2927,7 +2931,7 @@ and therefore
 Summing first over $j$ and then over $s$ gives the displayed identity.
 $\square$
 
-### R43 — Dual resultant divisibility and uniform size bounds
+### CRF-R43 — Dual resultant divisibility and uniform size bounds
 
 **Status: Proved for coprime positive-denominator AB rows.** Define
 
@@ -2937,7 +2941,7 @@ f_\delta(X)=X^{\delta+1}-X+1,
 R_\delta(u)=\operatorname{Res}_X(f_\delta(X),X^u-2),
 ```
 
-and retain $P_m,V_m$ from R41 with $m=z-\delta$. Every
+and retain $P_m,V_m$ from CRF-R41 with $m=z-\delta$. Every
 integer-admissible legal singleton satisfies
 
 ```math
@@ -2987,7 +2991,7 @@ V_1(z)=2\left(5^z-3\cdot2^{z-1}\right),
 \boxed{D\mid5^z-3\cdot2^{z-1}}.
 ```
 
-**Proof.** For a legal coprime singleton, R38 and R39 give
+**Proof.** For a legal coprime singleton, CRF-R38 and CRF-R39 give
 
 ```math
 f_\delta(\gamma)\equiv0,
@@ -3089,7 +3093,7 @@ V_1(z)
 Since $D=2^n-3^u$ is odd and $D\mid V_1(z)$, the factor $2$ is invertible
 modulo $D$, proving the displayed $m=1$ divisibility. $\square$
 
-### R44 — Complete coprime singleton exclusion
+### CRF-R44 — Complete coprime singleton exclusion
 
 **Status: Proved conditional on the imported Barina $2^{71}$ basin.** Put
 
@@ -3120,7 +3124,7 @@ In particular,
 \lambda_3<\frac nu<1.585.
 ```
 
-Split at $\theta=0.451$. If $\theta\le0.451$, R43 gives
+Split at $\theta=0.451$. If $\theta\le0.451$, CRF-R43 gives
 
 ```math
 |R_\delta(u)|
@@ -3182,7 +3186,7 @@ and its left-minus-right derivative is positive thereafter. Hence
 D,
 ```
 
-contradicting R43 divisibility. Therefore no coprime cycle-compatible
+contradicting CRF-R43 divisibility. Therefore no coprime cycle-compatible
 singleton exists for $n\ge3423$.
 
 For $n<3423$, the standalone cycle-length theorem CB-R8 applies: conditional
@@ -3190,17 +3194,17 @@ on the same Barina verification, no nontrivial positive cycle exists for any
 $n\le114{,}208{,}327{,}603$. This covers the entire finite front.
 $\square$
 
-### R45 — Complete singleton-bridge exclusion
+### CRF-R45 — Complete singleton-bridge exclusion
 
-**Status: Proved conditional on the imported Barina $2^{71}$ basin.** R42
-excludes every noncoprime singleton exactly. R44 excludes every coprime
+**Status: Proved conditional on the imported Barina $2^{71}$ basin.** CRF-R42
+excludes every noncoprime singleton exactly. CRF-R44 excludes every coprime
 singleton. Therefore no legal singleton bridge can encode a nontrivial
 positive integer Collatz cycle. $\square$
 
-### R46 — Universal noncoprime geometric-cofactor gate
+### CRF-R46 — Universal noncoprime geometric-cofactor gate
 
 **Status: Proved for every legal canonical bridge.** Retain the notation of
-R42 with $d=\gcd(n,u)>1$. For an arbitrary legal bridge $L$, put
+CRF-R42 with $d=\gcd(n,u)>1$. For an arbitrary legal bridge $L$, put
 
 ```math
 \Delta(L)=M_{u,z}-F(L)\in\mathbb Z_{\ge0}.
@@ -3217,15 +3221,15 @@ S_d\mid\Delta(L).
 ```
 
 Thus every noncoprime bridge family inherits an exact cancellation gate modulo
-the geometric cofactor. R42 is the rank-one case in which
+the geometric cofactor. CRF-R42 is the rank-one case in which
 $\Delta(e_p)=\omega_p/2$ is a single $2$-$3$ monomial and cancellation is
 impossible. At higher rank the gate remains exact, but sums of monomials may
 cancel modulo $S_d$. $\square$
 
-### R47 — Universal coprime bridge Laurent polynomial
+### CRF-R47 — Universal coprime bridge Laurent polynomial
 
 **Status: Proved for every legal canonical bridge in a coprime row.** Assume
-$\gcd(n,u)=1$, retain the R38 unit $\gamma$, and define
+$\gcd(n,u)=1$, retain the CRF-R38 unit $\gamma$, and define
 
 ```math
 r_t=tz-u\left\lfloor\frac{tz}{u}\right\rfloor
@@ -3281,16 +3285,16 @@ n(u-1)+uP(t)-zt
 
 Summing and factoring the common unit gives the result. $\square$
 
-R47 is a lossless one-variable arithmetic representation for every coprime
+CRF-R47 is a lossless one-variable arithmetic representation for every coprime
 bridge, but it is not yet a useful low-degree obstruction: it has $u$ terms
 before cancellations or structural compression. The singleton proof succeeds
 because Knight reversal compresses its perturbation to two complementary
 three-term polynomials. A higher-rank program must obtain comparable
-compression or combine R47 with geometric/contact restrictions.
+compression or combine CRF-R47 with geometric/contact restrictions.
 
-### R48 — Noncoprime block-loss and Fourier decomposition
+### CRF-R48 — Noncoprime block-loss and Fourier decomposition
 
-Provenance for R48–R54:
+Provenance for CRF-R48–CRF-R54:
 [`constrained-rho-families-work-03.md`](constrained-rho-families-work-03.md),
 Entries 18–19.
 
@@ -3398,13 +3402,13 @@ sum into its $d$ blocks proves the first boxed decomposition. Subtract the
 common baseline contribution $S_d\Delta_0(K)$, factor the unit $B^{d-1}$
 modulo $S_d$, and use $A^jB^{-j}=\vartheta^j$. $\square$
 
-R48 removes an arbitrarily complicated common reduced background exactly.
+CRF-R48 removes an arbitrarily complicated common reduced background exactly.
 The remaining arithmetic object is the defect polynomial
 $\sum_j\delta_jY^j$ evaluated at $\vartheta$.
 
-### R49 — Identical unit-cell defects over arbitrary repeated backgrounds
+### CRF-R49 — Identical unit-cell defects over arbitrary repeated backgrounds
 
-**Status: Proved.** Retain R48. Let $K$ be any legal reduced bridge and assume
+**Status: Proved.** Retain CRF-R48. Let $K$ be any legal reduced bridge and assume
 $K+e_p$ is legal. For any nonempty proper subset
 $E\subsetneq\{0,\ldots,d-1\}$, form $L$ using $K+e_p$ in the blocks indexed by
 $E$ and $K$ in every other block. Then
@@ -3434,7 +3438,7 @@ count.
 ```
 
 Legality of $K+e_p$ makes this an integer $2$-$3$ monomial, hence a unit
-modulo $S_d$. R48 gives
+modulo $S_d$. CRF-R48 gives
 
 ```math
 \Delta(L)
@@ -3456,13 +3460,13 @@ S_d.
 ```
 
 The proper subsum is nonzero modulo $S_d$; multiplication by the unit
-$\delta$ preserves nonvanishing. R46 then excludes $D\mid F(L)$. $\square$
+$\delta$ preserves nonvanishing. CRF-R46 then excludes $D\mid F(L)$. $\square$
 
 The one-defective-block theorem is the case $|E|=1$. The proper-subset
 hypothesis is essential: changing every block merely replaces the repeated
 background $K$ by the repeated background $K+e_p$.
 
-### R50 — Coprime Knight-order endpoint derivative
+### CRF-R50 — Coprime Knight-order endpoint derivative
 
 **Status: Proved.** Assume $\gcd(n,u)=1$. Then
 
@@ -3477,7 +3481,7 @@ Knight-order height profile
 H_r=L_{\pi(r)}.
 ```
 
-R47 becomes
+CRF-R47 becomes
 
 ```math
 \mathcal P_L(Y)
@@ -3529,7 +3533,7 @@ before equal Laurent exponents are collected across cyclic closure.
 
 **Proof.** Coprimality gives
 $\gcd(z,u)=\gcd(n-u,u)=1$, so the residue ordering is a permutation. Reindex
-R47. On a constant run, the finite geometric identity gives
+CRF-R47. On a constant run, the finite geometric identity gives
 
 ```math
 (1-Y^{-1})
@@ -3540,12 +3544,12 @@ Y^{-a_j-uh_j}-Y^{-(b_j+1)-uh_j}.
 
 If a prime $q$ divided both $\gamma-1$ and $D$, then
 $2\equiv\gamma^u\equiv1\pmod q$, impossible. Thus
-$1-\gamma^{-1}$ is a unit modulo $D$, and R47 gives the criterion. $\square$
+$1-\gamma^{-1}$ is a unit modulo $D$, and CRF-R47 gives the criterion. $\square$
 
-R50 is uniform in bridge-order support and interval-token count. Its
+CRF-R50 is uniform in bridge-order support and interval-token count. Its
 complexity parameter is Knight-order plateau count, not bridge-order rank.
 
-### R51 — Legal low-rank caps and signed endpoint polynomials
+### CRF-R51 — Legal low-rank caps and signed endpoint polynomials
 
 **Status: Proved.** Assume $\gcd(n,u)=1$ and let
 
@@ -3632,7 +3636,7 @@ Using the full geometric sum and telescoping each interval gives
 \left(\gamma^{-a_\nu}-\gamma^{-(b_\nu+1)}\right).
 ```
 
-Multiply by the unit $\gamma^{B_*}$ and use R47 and R50. Maximal disjoint
+Multiply by the unit $\gamma^{B_*}$ and use CRF-R47 and CRF-R50. Maximal disjoint
 intervals have distinct endpoints, so the displayed coefficients do not
 cancel. The alternative form follows by telescoping
 $(X-1)A_J(X)$ over the intervals. $\square$
@@ -3640,7 +3644,7 @@ $(X-1)A_J(X)$ over the intervals. $\square$
 The family is exponentially large as $J$ varies and includes subfamilies of
 unbounded support, even though its Knight-order description is elementary.
 
-### R52 — Complete coprime exclusion of one low-rank Knight interval
+### CRF-R52 — Complete coprime exclusion of one low-rank Knight interval
 
 **Status: Proved conditional on the imported Barina $2^{71}$ basin.** Assume
 $\gcd(n,u)=1$ and
@@ -3649,7 +3653,7 @@ $\gcd(n,u)=1$ and
 J=[a,b]\subseteq\{1,\ldots,z-1\}.
 ```
 
-For the R51 bridge,
+For the CRF-R51 bridge,
 
 ```math
 Q_{a,b}(X)
@@ -3694,18 +3698,18 @@ $\log_2 3<r<1.585$,
 <0.929.
 ```
 
-Thus the resultant lies below the R44 envelope
-$3\cdot2^{0.951n}$. R44's Rhin–Simons–de Weger comparison excludes
+Thus the resultant lies below the CRF-R44 envelope
+$3\cdot2^{0.951n}$. CRF-R44's Rhin–Simons–de Weger comparison excludes
 divisibility for $n\ge3423$, and the standalone cycle bound CB-R8 covers
 $n<3423$. $\square$
 
 The coprime and low-rank-cap hypotheses are essential to the proved scope.
-R52 does not exclude arbitrary Knight-order intervals with $b\ge z$, nor does
+CRF-R52 does not exclude arbitrary Knight-order intervals with $b\ge z$, nor does
 it address the corresponding noncoprime family.
 
-### R53 — Cyclotomic component gates for noncoprime multi-defects
+### CRF-R53 — Cyclotomic component gates for noncoprime multi-defects
 
-**Status: Proved.** Retain R48 and put
+**Status: Proved.** Retain CRF-R48 and put
 
 ```math
 f(Y)=\sum_{j=0}^{d-1}\delta_jY^j,
@@ -3765,7 +3769,7 @@ S_d
 
 **Proof.** Since $B$ is a unit modulo every displayed modulus,
 $B^{d-1}\Psi_d(A/B)=S_d$ gives $\Psi_d(\vartheta)=0\pmod{S_d}$.
-R48 gives $f(\vartheta)=0\pmod{S_d}$. Modulo
+CRF-R48 gives $f(\vartheta)=0\pmod{S_d}$. Modulo
 $C_e=\Phi_e(A,B)$, the same element is a common root of $f$ and $\Phi_e$;
 the standard resultant Bézout identity gives the component divisibility.
 
@@ -3776,13 +3780,13 @@ $(\vartheta^h)^q=1$. Raising
 $\vartheta^h=-\delta_i\delta_j^{-1}$ to the $q$th power and clearing the unit
 $\delta_j^q$ proves the scalar gate. $\square$
 
-R53 is an exact architecture, not a general exclusion. Its next debt is to
+CRF-R53 is an exact architecture, not a general exclusion. Its next debt is to
 bound a nonzero component resultant or classify the zero-resultant support
 patterns.
 
-### R54 — Low-rank-cap resultant and Mahler gates
+### CRF-R54 — Low-rank-cap resultant and Mahler gates
 
-**Status: Proved.** Retain R51. For every nonempty
+**Status: Proved.** Retain CRF-R51. For every nonempty
 $J\subseteq\{1,\ldots,z-1\}$, define
 
 ```math
@@ -3825,8 +3829,8 @@ then also
 }
 ```
 
-**Proof.** Nonvanishing is the algebraic-unit argument from R52, valid for
-every monic $Q_J$ with constant term $1$. R51 supplies the modular common root
+**Proof.** Nonvanishing is the algebraic-unit argument from CRF-R52, valid for
+every monic $Q_J$ with constant term $1$. CRF-R51 supplies the modular common root
 and hence the divisibility.
 
 Let $R=2^{1/u}$. The roots of $X^u-2$ are $R\zeta$ with $\zeta^u=1$. A
@@ -3864,7 +3868,7 @@ Alternatively, if $\alpha$ runs over the $B_*$ roots of $Q_J$, then
 
 Multiplication gives the Mahler bound. $\square$
 
-For $k=1$, the first bound improves R52's exponent because, with $r=n/u$,
+For $k=1$, the first bound improves CRF-R52's exponent because, with $r=n/u$,
 
 ```math
 \frac1n\log_2\left(2^z3^{u/2}\right)

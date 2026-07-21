@@ -257,7 +257,7 @@ DKW nor the sample maximum gives a worst-case word ceiling.
 **Finite domain and method.**  The domain is all 101 rows marked `D_positive`
 in the tracked continued-fraction and semiconvergent catalog
 [`../../../../data/convergents_log2_3.csv`](../../../../data/convergents_log2_3.csv).
-For the exact W7 clumped floor, the evaluation uses
+For the exact WFE-W7 clumped floor, the evaluation uses
 
 ```math
 \log_2m(1^u0^z)
@@ -307,7 +307,7 @@ PY
 
 ### Interpretation boundary
 
-The symbolic W7 predicate is exact, but these 101 classifications use the
+The symbolic WFE-W7 predicate is exact, but these 101 classifications use the
 catalog's stored floating-point approximation to $\varepsilon$ and are not a new
 Diophantine certificate.  The result establishes that even the absolute
 fixed-row minimum is not discharged uniformly by the present finite basin on
@@ -317,7 +317,7 @@ the reviewed row catalog.
 
 **Status: reviewed finite numerical census plus reproducible samples.**
 
-**Finite domain and method.** For the legal coprime R51 class
+**Finite domain and method.** For the legal coprime CRF-R51 class
 
 ```math
 L_t=\mathbf1_J(r_t),
@@ -346,13 +346,13 @@ The two diagnostic cap-edge targets are
 \mathcal M(Q_J)<1.577671605
 ```
 
-for making R54's coarse bound sub-$2^n$, and
+for making CRF-R54's coarse bound sub-$2^n$, and
 
 ```math
 \mathcal M(Q_J)<1.494985962
 ```
 
-for fitting the proved R44 $0.951n$ envelope asymptotically. Both fail already
+for fitting the proved CRF-R44 $0.951n$ envelope asymptotically. Both fail already
 for
 
 ```math
@@ -370,7 +370,7 @@ Q(X)=X^{16}-X^{10}+X^6-X^5+1,
 \mathcal M(Q)=1.90179579265795\ldots .
 ```
 
-For every integer $s\ge1$, $Q(X^s)$ is again a two-interval R51 polynomial,
+For every integer $s\ge1$, $Q(X^s)$ is again a two-interval CRF-R51 polynomial,
 with endpoints $(6s,10s,11s)$ and the same Mahler measure. Numerically, the
 uniform target therefore fails along an arbitrarily large legal polynomial
 family, not merely on the finite census front.
@@ -400,10 +400,10 @@ rare small-degree anomaly:
 
 ### Program-level interpretation
 
-Together, E0--E3, W7, and this screen support a durable narrowing:
+Together, E0--E3, WFE-W7, and this screen support a durable narrowing:
 **AB-normalized floor loss is not the terminal obstruction in integer
 admissibility.** The random and supplied bulk exhibit a $C/n$ relative-floor
-scale, but W7 proves that even the exact fixed-row minimum cannot gain the
+scale, but WFE-W7 proves that even the exact fixed-row minimum cannot gain the
 extra critical-row factor needed for uniform finite-basin entry. The present
 screen further shows that the first uniform Mahler-size continuation beyond
 one Knight interval also fails.
@@ -449,7 +449,7 @@ exclusion in the terminal critical rows.
 The screen does not show that a displayed polynomial is cycle-admissible, that
 its row-specific resultant is divisible by $D$, or that every arithmetic
 obstruction for two Knight intervals fails. It closes the coarse **uniform
-Mahler-measure** continuation of R54. A row-specific complementary/reversal
+Mahler-measure** continuation of CRF-R54. A row-specific complementary/reversal
 resultant or a different modular mechanism remains possible.
 
 ## Source map

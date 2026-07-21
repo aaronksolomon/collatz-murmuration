@@ -354,7 +354,7 @@ $R_{j_{t+1}}\ge0$. The balance identities use
 $|\widehat\kappa_t|\le2$ on $N$ and
 $\widehat\kappa_t\ge1$ on $P$. $\square$
 
-## 4. Coprime Carry--Knight Syzygy And R47 Transfer
+## 4. Coprime Carry--Knight Syzygy And CRF-R47 Transfer
 
 ### WU-R7 — Signed carry--Knight summation by parts
 
@@ -421,8 +421,8 @@ $\gamma^u=2$. $\square$
 
 WU-R7 by itself is a syzygy satisfied by the linked word/carry data, not an
 admissibility condition. Because $2^n$ is a unit modulo odd $D$, combining
-WU-R7 with R47 shows that R47 admissibility is equivalent to vanishing of the
-associated signed carry polynomial at $\gamma$. Thus WU-R7 transfers R47 but
+WU-R7 with CRF-R47 shows that CRF-R47 admissibility is equivalent to vanishing of the
+associated signed carry polynomial at $\gamma$. Thus WU-R7 transfers CRF-R47 but
 does not replace it or supply an independent modular gate. The full polynomial
 $\mathcal K_w$ is projectively root-free under arbitrary cyclic phase shifts;
 the gap-compressed form is immediately projective under odd-step rerooting.
@@ -529,7 +529,7 @@ Uniform control of this ratio on cycle-facing row families remains open.
 ### WU-R9 — Exact Green-to-carry change of measure
 
 **Status: Proved.** Let $\pi_0(t)=\omega_t/M_{u,z}$ be the canonical-root
-Green measure from W8 and put
+Green measure from WFE-W8 and put
 
 ```math
 Q_{2,\pi_0}(L)
@@ -565,7 +565,7 @@ and canonical lift-zero is equivalent to
 **Proof.** Substitute $\pi_0(t)=\omega_t/M_{u,z}$ and
 $Q_{2,\pi_0}(L)=F(L)/M_{u,z}$ into the definition of $\pi_L$. $\square$
 
-WU-R9 is the exact interface to W8--W9. Those results control Green mass by
+WU-R9 is the exact interface to WFE-W8--WFE-W9. Those results control Green mass by
 height, but they do not control membership in the signed carry sets
 $N=\{t:\widehat\kappa_t<0\}$ and $P=\{t:\widehat\kappa_t>0\}$. Such a
 sign/contact theorem remains an additional hypothesis, not a consequence of
@@ -701,7 +701,7 @@ Along near-critical rows with $\Lambda_{n,u}\to1$ and
 $u/n\to1/\log_2 3$, the forced loss fraction tends to
 $\log_2 3/8=0.19812\ldots$.
 
-**Proof.** F8 gives $\upsilon_{B_{\text{tail}}}=0$ and
+**Proof.** CRF-F8 gives $\upsilon_{B_{\text{tail}}}=0$ and
 $X_{B_{\text{tail}}}<2^{n-B_{\text{tail}}}$. Let $j_s$ be the first odd
 phase at or after $B_{\text{tail}}$ and $j_t$ the odd phase immediately before
 the first later overflow. WU-R10 gives
@@ -789,7 +789,7 @@ On a zero step,
 \kappa_j=\upsilon_j\bmod2.
 ```
 
-**Proof.** Take the contrapositive of WU-R11. Starting from the F8 lift-zero
+**Proof.** Take the contrapositive of WU-R11. Starting from the CRF-F8 lift-zero
 phase, nonnegativity of integral lifts then forces every later lift to remain
 zero, and the recurrence forces every suffix carry to vanish. Iterate the
 same recurrence from phase $0$ to $B_{\text{tail}}$ to obtain the prefix
@@ -857,7 +857,7 @@ then every such candidate satisfies
 \boxed{e\le\tau_B(n,u).}
 ```
 
-*By R17's first-loss cylinder congruence, F8's bound $0<x<2^B$, and uniqueness
+*By CRF-R17's first-loss cylinder congruence, CRF-F8's bound $0<x<2^B$, and uniqueness
 of the least representative modulo $2^e$.*
 
 ### WU-R14 — Forced completion of the late-depth branch
@@ -891,7 +891,7 @@ is the canonical maximum-walk root with first defect depth $e\ge B$, and
 \boxed{T_{W_*}(x_B)=x_B.}
 ```
 
-*By WU-R13 for the prefix, parity-cylinder uniqueness modulo $2^B$, and F8's
+*By WU-R13 for the prefix, parity-cylinder uniqueness modulo $2^B$, and CRF-F8's
 exact suffix pin $y_B=R(V)<2^{n-B}$.*
 
 ## 9. Ascent-Weighted Overflow And Hensel Localization
@@ -1070,7 +1070,7 @@ gives the displayed interval and count. $\square$
 
 ### WU-R17 — First-loss prefix weight and binary-to-ternary transport
 
-**Status: Proved under the R17 first-loss, exact-cycle, and F8 selected-root
+**Status: Proved under the CRF-R17 first-loss, exact-cycle, and CRF-F8 selected-root
 low-entry hypotheses.** Let
 
 ```math
@@ -1155,16 +1155,16 @@ $Q_V=T_V(H_{\mathrm{loss}}+3^{p_{\mathrm{loss}}}s_V)$.
 \nu_t-\nu_{t-1}=1+a_{t-1}.
 ```
 
-R16 gives $a_{p_{\mathrm{loss}}-1}=1$. Hence
+CRF-R16 gives $a_{p_{\mathrm{loss}}-1}=1$. Hence
 $\nu_{p_{\mathrm{loss}}}-\nu_{p_{\mathrm{loss}}-1}=2$, while
 $e_{\mathrm{loss}}=\nu_{p_{\mathrm{loss}}}-1$. Therefore
 $\nu_{p_{\mathrm{loss}}-1}=e_{\mathrm{loss}}-1$, so the prefix positions
 $0,\ldots,e_{\mathrm{loss}}-1$ contain exactly
 $\nu_0,\ldots,\nu_{p_{\mathrm{loss}}-1}$.
 
-R17 pins $x\equiv D^{-1}M_{u,z}\pmod{2^{e_{\mathrm{loss}}}}$, and the
+CRF-R17 pins $x\equiv D^{-1}M_{u,z}\pmod{2^{e_{\mathrm{loss}}}}$, and the
 mechanical cylinder has the same residue. Its least representative is
-$R_{\mathrm{loss}}<2^{e_{\mathrm{loss}}}$, so positivity and F8's
+$R_{\mathrm{loss}}<2^{e_{\mathrm{loss}}}$, so positivity and CRF-F8's
 $x<2^B$ give the finite $s$-range. The prefix affine identity and the proved
 prefix weight give
 
@@ -1362,7 +1362,7 @@ exact coupled interface for an early-branch meeting theorem.
 ### WU-R19 — Global phasewise lift-zero and carry-free reduction
 
 **Status: Proved for every hypothetical positive integer cycle with
-$n\ge505$.** Work at the canonical maximum-walk root supplied by F8 and put
+$n\ge505$.** Work at the canonical maximum-walk root supplied by CRF-F8 and put
 
 ```math
 B=\left\lceil\frac n4\right\rceil,
@@ -1386,7 +1386,7 @@ $\widehat\kappa_t$ vanishes. This is a phasewise statement: no rerooting is
 needed to locate a lift-zero representative on the final positive-cycle
 branch.
 
-**Proof.** F8 gives the positive integer $x<2^B$, hence $x+1\le2^B$.
+**Proof.** CRF-F8 gives the positive integer $x<2^B$, hence $x+1\le2^B$.
 Both accelerated branches obey
 
 ```math
@@ -1400,7 +1400,7 @@ The elementary residue-class comparison
 2^{\lceil n/4\rceil}<\left(\frac43\right)^n
 ```
 
-holds for every $n\ge3$. Iteration from the F8 root therefore gives, for
+holds for every $n\ge3$. Iteration from the CRF-F8 root therefore gives, for
 $0\le j<n$,
 
 ```math
@@ -1426,8 +1426,8 @@ arithmetic constraints intact.
 
 ### WU-R20 — Reciprocal quarter-cylinder contact
 
-**Status: Proved from F8 for every hypothetical positive integer cycle with
-$n\ge505$.** At the F8 canonical root, split
+**Status: Proved from CRF-F8 for every hypothetical positive integer cycle with
+$n\ge505$.** At the CRF-F8 canonical root, split
 
 ```math
 w=UV,
@@ -1467,17 +1467,17 @@ Equivalently,
 }
 ```
 
-The binary and ternary composition lifts $a,b$ of R24 both vanish for the
+The binary and ternary composition lifts $a,b$ of CRF-R24 both vanish for the
 factorization $w=UV$.
 
-**Proof.** F8 gives $0<x<2^B$ and pins the suffix entrance to
+**Proof.** CRF-F8 gives $0<x<2^B$ and pins the suffix entrance to
 $y=R(V)<2^{n-B}$. Since $x$ follows $U$ and lies in the least length-$B$
 cylinder range, $x=R(U)$ and $H(U)=y$. Exact return gives $H(V)=x$, proving
 the reciprocal pairs and the two affine identities. Also
-$R(w)=x=R(U)$ and $H(w)=x=H(V)$, so both nonnegative R24 composition lifts
+$R(w)=x=R(U)$ and $H(w)=x=H(V)$, so both nonnegative CRF-R24 composition lifts
 are zero. $\square$
 
-WU-R20 is independent of the extra phasewise conclusion in WU-R19: F8's
+WU-R20 is independent of the extra phasewise conclusion in WU-R19: CRF-F8's
 selected-root low entry and suffix singleton already suffice. WU-R19
 strengthens the interpretation by identifying the actual orbit with its
 least full parity-cylinder representative at every cyclic root.

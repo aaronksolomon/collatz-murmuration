@@ -13,7 +13,7 @@ the full $\rho$ local-ladder conjecture is not required for this program.
 
 - [`constrained-rho-families-results.md`](./constrained-rho-families-results.md)
   — standalone problem definition, imported foundations, and established
-  results through R54, including complete singleton-bridge exclusion
+  results through CRF-R54, including complete singleton-bridge exclusion
   conditional on Barina, universal higher-rank arithmetic gates, and one
   excluded low-rank coprime Knight interval.
 - [`constrained-rho-families-directions.md`](./constrained-rho-families-directions.md)
@@ -30,7 +30,7 @@ the full $\rho$ local-ladder conjecture is not required for this program.
   — prior append-only ledger, Entries 1–24.
 - [`prompts/singleton-theory-agent-context-2026-07-16.md`](./prompts/singleton-theory-agent-context-2026-07-16.md)
   — compact pre-closure theory-agent packet, retained as provenance for
-  R42–R45; now superseded.
+  CRF-R42–CRF-R45; now superseded.
 - [`prompts/post-singleton-2026-07-16.md`](./prompts/post-singleton-2026-07-16.md)
   — preserved compact packet for independent generalization beyond singleton
   bridges; use the repository-wide IA state template for a new theory pass.
@@ -39,7 +39,7 @@ The governing repository-wide program is
 [`../integer-admissibility-directions.md`](../integer-admissibility-directions.md).
 Prime-local development of E1 now lives in
 [`../prime-local-coordination/`](../prime-local-coordination/); this workspace
-retains the canonical R47--R54 theorem stack and E1 empirical source.
+retains the canonical CRF-R47--CRF-R54 theorem stack and E1 empirical source.
 
 ## Upstream Foundations
 

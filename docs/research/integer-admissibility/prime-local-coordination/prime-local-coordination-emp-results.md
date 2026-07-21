@@ -21,7 +21,7 @@ z\le u<2z,
 z\ge4,
 ```
 
-and every R51 cap having exactly two maximal Knight intervals.  This is `141`
+and every CRF-R51 cap having exactly two maximal Knight intervals.  This is `141`
 rows and `738,963` legal cap polynomials.
 
 **Method.** For every cap $Q_J$, exact integer arithmetic computes

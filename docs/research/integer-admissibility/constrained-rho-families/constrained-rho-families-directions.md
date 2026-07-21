@@ -44,7 +44,7 @@ $\rho$-loss spectra, not ascent of $\rho_{\min}([\boldsymbol\gamma])$ across the
 
 ### Priority A — Cycle-facing row routing
 
-R32 supplies the first row-specific family reduction. Put
+CRF-R32 supplies the first row-specific family reduction. Put
 
 ```math
 \beta_{\mathrm{basin}}=1-\frac{2^{71}}{m_A}.
@@ -60,7 +60,7 @@ s(L)<4S_u(\Lambda_{n,u})\beta_{\mathrm{basin}}.
 ```
 
 Use the exact weighted budget before invoking a general obstruction module.
-When it forces support at most one or two, R11 already exhausts the rooted-loss
+When it forces support at most one or two, CRF-R11 already exhausts the rooted-loss
 families and the remaining target is their total rooted-plus-rotation response.
 Canonical rank-one optimality is not required for this reduction.
 
@@ -86,7 +86,7 @@ L_t\in\mathbb Z_{\ge0},
 L_{t+1}\le L_t+a_t.
 ```
 
-Primitivity remains a refinement for general bridge families, although R12
+Primitivity remains a refinement for general bridge families, although CRF-R12
 closes it for every singleton.  The chosen canonical maximum-plateau tie-break
 also remains a refinement.  Neither is required for the lossless one-root
 divisibility criterion.
@@ -108,13 +108,13 @@ for legal canonical bridges, retaining:
 - primitive/imprimitive status and canonical-root tie type;
 - distance to the required residue class.
 
-The canonical loss is injective on canonical rooted words (Results R5), so
+The canonical loss is injective on canonical rooted words (Results CRF-R5), so
 equal-loss collisions do not provide compression.  The aim is not an
 undifferentiated word census: group residue behavior and exact loss formulas
 by bridge family, local factor language, return skeleton, and sparse defect
 template.
 
-`mechanical_interval_weight_sum` now evaluates every R11 interval syndrome
+`mechanical_interval_weight_sum` now evaluates every CRF-R11 interval syndrome
 from a compressed Christoffel increment program, either exactly or modulo a
 requested modulus.  Future interval computation should use this primitive and
 must still be tied to a stated family-exhaustion or obstruction question.
@@ -142,7 +142,7 @@ The unrestricted rooted minimum is now proved to be a single unit spike:
 =\min_{a_{p-1}=1}\frac{\omega_p}{2}.
 ```
 
-R12 proves that every legal singleton bridge is primitive.  R13 proves that
+CRF-R12 proves that every legal singleton bridge is primitive.  CRF-R13 proves that
 all of its maximum-walk rerootings remain singleton bridges and identifies the
 unique root selected by the canonical minimum-$F$ rule.  The $n\le18$ panel
 proves more only in its finite domain: the minimum positive canonically rooted
@@ -152,9 +152,9 @@ optimality remains open; primitivity and singleton rerooting do not.
 ## 5. Priority D — Closed Singleton Gate And Rank Propagation
 
 The legal singleton bridge $L=e_p$ is now excluded completely, conditional on
-the imported Barina $2^{71}$ basin. R42 excludes every noncoprime singleton by
-the exact geometric cofactor $S_d$. R43 supplies dual nonzero resultants in
-coprime rows, and R44 combines their uniform size bounds, the explicit
+the imported Barina $2^{71}$ basin. CRF-R42 excludes every noncoprime singleton by
+the exact geometric cofactor $S_d$. CRF-R43 supplies dual nonzero resultants in
+coprime rows, and CRF-R44 combines their uniform size bounds, the explicit
 two-log denominator estimate CC-R11, and the standalone finite cycle theorem
 CB-R8. The explicit asymptotic onset is
 
@@ -162,10 +162,10 @@ CB-R8. The explicit asymptotic onset is
 n\ge3423.
 ```
 
-CB-R8 covers the entire domain below that onset. R45 is therefore the complete
+CB-R8 covers the entire domain below that onset. CRF-R45 is therefore the complete
 singleton-bridge exclusion theorem.
 
-R34 still gives the complete cyclic singleton response. In R34 notation,
+CRF-R34 still gives the complete cyclic singleton response. In CRF-R34 notation,
 
 ```math
 M_{u,z}-\rho_{\min}([e_p])=\max_{i\ne p}C_i^{(p)},
@@ -174,9 +174,9 @@ M_{u,z}-\rho_{\min}([e_p])=\max_{i\ne p}C_i^{(p)},
 =\max_{i\ne p}C_i^{(p)}-\frac{\omega_p}{2}.
 ```
 
-R35 shows that the singleton is simultaneously an adjacent dipole in gap
+CRF-R35 shows that the singleton is simultaneously an adjacent dipole in gap
 coordinates and one positive point source after the exact diagonal gauge.
-R36 then proves
+CRF-R36 then proves
 
 ```math
 m(e_p)>
@@ -187,19 +187,19 @@ so its relative floor loss is $O(1/u)$ near criticality. Green structure alone
 does not explain the exclusion; the decisive obstruction is modular-algebraic.
 Singleton maximizer classification is no longer a closure debt.
 
-R35 also settles algebraic interaction for higher bridge rank: level-set
+CRF-R35 also settles algebraic interaction for higher bridge rank: level-set
 interval responses superpose exactly. The unresolved rank effects lie in the
 inverse gauge, cyclic minimum, and arithmetic gate, not in Green-source
 interaction.
 
 The next sparse gate is rank two: one interval or two laminar singleton
-sources. Use R35's exact source superposition to seek either a two-defect
+sources. Use CRF-R35's exact source superposition to seek either a two-defect
 resultant/cofactor reduction or a proved compression to finitely many
 interaction types. Layer 2 clearance and quarter/no-lift arithmetic are
 optional interfaces for those higher-rank families, not prerequisites inherited
 from singleton closure.
 
-R46–R47 provide the universal arithmetic starting point. In noncoprime rows,
+CRF-R46–CRF-R47 provide the universal arithmetic starting point. In noncoprime rows,
 admissibility forces $S_d\mid\Delta(L)$. In coprime rows, it is equivalent to
 vanishing of the $u$-term Laurent polynomial
 
@@ -214,7 +214,7 @@ construction of another nominal congruence coordinate.
 
 ## 6. Rank-Two Nonattainment And Meeting Interface
 
-R16–R17 now supply a universal first-defect factor before any family split. If
+CRF-R16–CRF-R17 now supply a universal first-defect factor before any family split. If
 $p$ is the first positive bridge phase and
 $e=\lfloor pn/u\rfloor-1$, then every nonzero legal bridge satisfies
 
@@ -283,7 +283,7 @@ RLL results may rigidify a residual family after this import.  No ladder path
 is required to preserve integer admissibility, and no full RLL theorem is
 assumed.
 
-F8 also supplies an aligned explicit low-entry interface. The Rhin
+CRF-F8 also supplies an aligned explicit low-entry interface. The Rhin
 two-logarithm import gives $m_A<0.211n^{14.3}$ after retaining
 $u<n/\log_2 3$; canonical lift-zero holds from $n=91$, and for the quarter cap
 the canonical bridge root has a zero-address tail for every $n\ge505$. When $3B+C<n$, its
@@ -291,11 +291,11 @@ long suffix entrance is pinned to a single integer residue. The remaining work
 is to connect that pinned suffix to a residual sparse/contact family.
 
 The retained residual formulation is a prefix–bulk–suffix wall: late first
-loss is pinned by R17 and F8; early return to $L=0$ leaves a pinned long
+loss is pinned by CRF-R17 and CRF-F8; early return to $L=0$ leaves a pinned long
 mechanical suffix; and central defect support is charged through rooted loss
 and root competition.  WU-R13--WU-R17 now govern the repository-wide
 first-loss split; the contact-cut objects below remain possible exact
-connectors, not a separate current architecture.  R18 replaces the proposed
+connectors, not a separate current architecture.  CRF-R18 replaces the proposed
 suffix-branch upper bound by an exact prefix-completion residual. At a contact
 cut $B=b_k$,
 
@@ -305,12 +305,12 @@ h_s=\frac{3^{u-k}r_2(s)+\rho(s)}{2^{n-B}},
 K_B=\frac{\rho(sa)-Dr_2(s)}{2^{n-B}}.
 ```
 
-R19 then forces at most one first-defect phase from $v_2(K_B)$ and bounds the
+CRF-R19 then forces at most one first-defect phase from $v_2(K_B)$ and bounds the
 prefix support by $s_{<k}<4K_B/3^{k-1}$. The remaining suffix-branch question
 is exact representability of this pinned $K_B$ by a legal AB-prefix bridge,
 but only after the suffix endpoint passes the cap gate.
 
-R20–R22 expose that earlier gate. The mechanical suffix endpoint has a ternary
+CRF-R20–CRF-R22 expose that earlier gate. The mechanical suffix endpoint has a ternary
 carry address
 
 ```math
@@ -336,13 +336,13 @@ The retained suffix obstruction is therefore the cross-radix gap predicate
 ```
 
 Prefix completion through $K_B$ is downstream of a cut surviving this gate.
-R23 shows that direct modular use of the R20 backward recurrence is not the
+CRF-R23 shows that direct modular use of the CRF-R20 backward recurrence is not the
 needed compressed evaluator: testing a length-$L$ zero interval through the
 remaining $c$ blocks requires exponent $L+c=u-k$. Any scalable evaluator must
 therefore use a different representation or exploit specified family
 structure.
 
-R24–R26 replace the four separate endpoint quantities by the mixed-radix
+CRF-R24–CRF-R26 replace the four separate endpoint quantities by the mixed-radix
 cylinder pair
 
 ```math
@@ -350,7 +350,7 @@ cylinder pair
 ```
 
 and its binary and ternary lift quotients $(a,b)$. For $W=UV$, a zero ternary
-block is the scalar condition $b=0$. Under $3^{u_U}>2^{n_V}$, R25 forces the
+block is the scalar condition $b=0$. Under $3^{u_U}>2^{n_V}$, CRF-R25 forces the
 exact no-lift match
 
 ```math
@@ -359,22 +359,22 @@ a=0,
 \qquad \mathcal C(UV)=(R(U),H(V)).
 ```
 
-R26 then compresses residual prefix completion to
+CRF-R26 then compresses residual prefix completion to
 
 ```math
 \Xi(U,V)=2^BR(U)-3^kH(V),
 \qquad K_B=A-\Xi(U,V).
 ```
 
-Proposed R27, iterated cap descent, is not a theorem and is currently deferred.
+Proposed CRF-R27, iterated cap descent, is not a theorem and is currently deferred.
 Ignoring ceilings, its inherited fractions are
 
 ```math
 \alpha_j=\frac{1}{\alpha^{-1}-2j}.
 ```
 
-R30–R31 close the neighboring standard-pair implementation that was intended
-to supply its compressed block witness. Reopen R27 only after a distinct
+CRF-R30–CRF-R31 close the neighboring standard-pair implementation that was intended
+to supply its compressed block witness. Reopen CRF-R27 only after a distinct
 factor theorem explains how its recursion avoids that incompatibility.
 
 ## 9. Bounded Ordered-Grammar Excursion
@@ -382,7 +382,7 @@ factor theorem explains how its recursion avoids that incompatibility.
 Status: bounded investigation completed on 2026-07-15; no IA reorientation
 decision is recorded here
 
-R28 introduces the ordered fixed-point cross determinant
+CRF-R28 introduces the ordered fixed-point cross determinant
 
 ```math
 \Omega(U,V)=D_V\rho_U-D_U\rho_V.
@@ -390,7 +390,7 @@ R28 introduces the ordered fixed-point cross determinant
 
 Under the two ordered Christoffel moves, it remains a signed monomial
 $\pm2^\alpha3^\beta$, with $(\alpha,\beta)$ updated additively from block
-metadata. R29 turns a $3$-favorable node into a hard no-lift exclusion when
+metadata. CRF-R29 turns a $3$-favorable node into a hard no-lift exclusion when
 
 ```math
 3^{u_U}>2^{n_V},
@@ -406,7 +406,7 @@ $a$, or $b$.
 
 The excursion had three bounded stages:
 
-1. establish the ordered recurrence and favorable-node theorem (R28–R29);
+1. establish the ordered recurrence and favorable-node theorem (CRF-R28–CRF-R29);
 2. parse forced cap segments using only grammar metadata and record the first
    favorable node, its depth, directive prefix, and failure class;
 3. test whether favorable-node depth is uniformly bounded on the declared
@@ -414,7 +414,7 @@ The excursion had three bounded stages:
 
 The metadata audit covered all $101$ positive-denominator catalog rows at four
 caps and found no abstract favorable node among $94{,}672$ oriented grammar
-nodes. R30 explains the zero coverage exactly:
+nodes. CRF-R30 explains the zero coverage exactly:
 
 ```math
 \beta=u(U_{\mathrm L})-1
@@ -427,8 +427,8 @@ intercept-aware factor grammar would be a new theorem object, not a reason to
 extend this computation automatically. No broader IA reorientation is decided
 or recorded here.
 
-R31 records the strongest exact boundary statement left by this closed route.
-In the standard orientation $U=U_{\mathrm L}$, whenever $b=0$ and the R29
+CRF-R31 records the strongest exact boundary statement left by this closed route.
+In the standard orientation $U=U_{\mathrm L}$, whenever $b=0$ and the CRF-R29
 size conditions hold,
 
 ```math
@@ -478,7 +478,7 @@ verifies $D\nmid R_2$ and $D\nmid R_3$ separately for every cap in this finite
 domain.  The corrected `2,064,674` local records have `18,093` cases with
 $a_p<b_p$, `18,035` with $a_p>b_p$, and `2,028,546` equalities, so neither
 resultant is uniformly locally stronger.  Every tested cap nevertheless has
-a common deficient prime power for both resultants.  The canonical R54
+a common deficient prime power for both resultants.  The canonical CRF-R54
 statement $D\nmid R_2$ remains the first arithmetic target as the simplest
 sufficient one-resultant gate; the common-prime paired statement, $R_3$, and
 complementary prime-local deficiency are fallbacks.
@@ -499,10 +499,10 @@ complementary prime-local deficiency are fallbacks.
    counting.  ER9 rules out another uniform Mahler-size route but not exact
    dual-fiber nonvanishing.
 4. In noncoprime rows, classify zero component resultants and bound nonzero
-   components through R46, R48, and R53.
+   components through CRF-R46, CRF-R48, and CRF-R53.
 5. Extend the successful formulation to one bridge interval and two laminar
    tokens.
-6. Use R35's inverse gauge and cyclic minimum only when they localize the same
+6. Use CRF-R35's inverse gauge and cyclic minimum only when they localize the same
    family or define an exact interval for the arithmetic progression.
 7. Use WU-R17--WU-R20, Green, Christoffel, ABC, selector, or RLL to prove an
    exact general-bridge to bounded-circuit reduction; do not join modules

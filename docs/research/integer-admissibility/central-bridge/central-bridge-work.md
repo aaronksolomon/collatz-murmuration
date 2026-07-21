@@ -2,7 +2,8 @@
 
 Date opened: 2026-07-19
 
-Status: active append-only work ledger
+Status: closed append-only work ledger; succeeded by
+[`central-bridge-work-02.md`](./central-bridge-work-02.md)
 
 ## Seed Context
 
@@ -954,3 +955,26 @@ small-row actual-orientation failures should not control the live-cycle proof
 is consistent with the imported finite front, but is strategic rather than a
 new theorem.  These proposals are recorded here for the next theory handoff;
 no canonical directions reconciliation is performed.
+
+## Entry 19: Ledger Closure And IA-04 Handoff
+
+**Status: closed 2026-07-20; active work continues in
+[`central-bridge-work-02.md`](./central-bridge-work-02.md).**
+
+This ledger began as the IA-02 A1/A2 and B3 falsification workspace.  Across
+Entries 1--18 it instead established the canonical boundary/repayment
+reduction, falsified the universal loss and independent span--pin shortcuts,
+and promoted the exact low-height contraction, pin--lift, closest-row, and
+span-locality packages through CBR-R19.  Its original seed no longer gives a
+compact current handoff.
+
+The accepted active strategy is now
+[`IA Directions 04`](../directions/ia-directions-04.md).  The immediate work
+is one exact derived pin--lift diagnostic on the existing 5,874 CBR-E2
+records, followed by a self-contained theory reconciliation packet combining
+that diagnostic with separately prepared baseline information.  No broad
+sampling, generic high-height probe, or upper-convergent arithmetic search is
+authorized by this handoff.
+
+Earlier entries remain unchanged as provenance.  Entry numbering restarts at
+1 in the successor ledger.

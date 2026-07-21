@@ -19,7 +19,7 @@
 > stated scope; the canonical merged proof retains named Layer 2 debts, so the
 > ABC parent-anchor contradiction is not yet an unconditional theorem.  The
 > program is a worked model of IA obstruction mechanics, not a Collatz proof.
-> Independently, constrained-$\rho$ result F7 now excludes the exact AB
+> Independently, constrained-$\rho$ result CRF-F7 now excludes the exact AB
 > mechanical / zero-bridge necklace for a least-period nontrivial cycle by
 > Knight's theorem in the coprime case and primitivity in the non-coprime case.
 >
@@ -61,7 +61,8 @@ live, and to the frozen pre-refactor debt matrix.
 **[`state-packets/`](./state-packets/)**
 
 Task-neutral, reusable mathematical state captures. The current capture is
-`ia-state-packet-02.md`; `ia-result-state-packet.md` is its predecessor.
+`ia-state-packet-03.md`; packet 02 and `ia-result-state-packet.md` are frozen
+predecessors.
 
 **[`prompts/`](./prompts/)**
 
@@ -159,6 +160,12 @@ Active propagation ledger for canonical IA terms and symbols.  It distinguishes
 the available basin ceiling and current IA target, optional theorem onsets and
 finite remainders, and notation collisions before they spread into new
 theorem-facing documents.
+
+**[`result-namespace-normalization-todo.md`](./result-namespace-normalization-todo.md)**
+
+Short migration tracker for globally unambiguous result codes, compatibility
+aliases, current-document propagation, and the deferred ABC Layer 1 and
+parity-cylinder/closure-gap namespace decisions.
 
 ### Conditional narrow proof — AB mechanical word obstruction
 

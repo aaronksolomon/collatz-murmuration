@@ -1,0 +1,173 @@
+# Central Bridge Work 02
+
+Date opened: 2026-07-20
+
+Status: active append-only work ledger
+
+Predecessor:
+[`central-bridge-work.md`](./central-bridge-work.md)
+
+## Seed Context
+
+This ledger begins after the audited promotion of CBR-R16--CBR-R19 and the
+acceptance of
+[`IA Directions 04`](../directions/ia-directions-04.md).  It remains inside
+the central-bridge workspace because its governing objects are the exact
+CBR-R9 contracted repayment circuit, adjacent CRT amplitudes, pin defects,
+zero-defect blocks, determining windows, and closest-row mechanical grammar.
+
+The established coprime low-height entrance is:
+
+1. a least-period integer-admissible bridge with $M(L)\le2$ has positive
+   integral repayment and strict octave ordering (CBR-R7);
+2. every contracted amplitude has the unique form
+
+   ```math
+   y_i=\mu_i+\mathcal N_i^{\mathrm{pin}}t_i,
+   \qquad t_i\ge0,
+   ```
+
+   and satisfies the exact budget
+
+   ```math
+   \mathfrak G_0+\sum_iW_i^{\mathrm{lift}}t_i=0
+   ```
+
+   (CBR-R16);
+3. signed defects and primitive zero-defect blocks give the rigorous
+   sufficient exclusion
+
+   ```math
+   \mathfrak G_0+\mathfrak L_1^{\mathrm{pin}}>0
+   ```
+
+   while $d_i^{\mathrm{pin}}=0$ for all $i$ is exactly the pin-perfect branch
+   (CBR-R17);
+4. every such hypothetical cycle lies on
+   $n=\lceil u\log_2 3\rceil$ (CBR-R18); and
+5. the closest-row branch has fixed short mechanical grammar, logarithmic
+   spans, dense boundary rank, and polylogarithmic determining windows
+   (CBR-R19).
+
+Two proposed closures are not yet reconciled.  The pin--lift packet asks for
+the uniform implication
+
+```math
+d^{\mathrm{pin}}\ne0
+\Longrightarrow
+\mathfrak G_0+\mathfrak L_1^{\mathrm{pin}}>0,
+```
+
+whereas the closest-row packet proposes a fixed-Sturmian local-window to
+reciprocal-cut theorem with an upper-convergent arithmetic exception.  The
+proved CBR-R17 criterion does not by itself justify the stronger statement
+that every positive-lift branch has been removed.
+
+The 5,874 CBR-E2 positive rational repayments are deterministic structural
+diagnostics below the imported finite cycle front.  They can falsify proposed
+all-legal algebraic statements and distinguish residual mechanisms, but they
+are neither live cycle candidates nor a population model.
+
+Canonical theorem statements remain in
+[`central-bridge-results.md`](./central-bridge-results.md), durable promoted
+empirical findings in
+[`central-bridge-emp-results.md`](./central-bridge-emp-results.md), and raw
+derived artifacts under `working_data/central_bridge/`.  Substantial theory
+returns and completed compute rounds append here.  Earlier strategy and
+compute provenance remains in the predecessor ledger.
+
+## Entry 1: Exact Pin–Lift And Bounded-Window Diagnostic
+
+**Status: specification accepted and implementation prepared 2026-07-20;
+validation and detached launch pending.**
+
+The first work set reuses all 5,874 exact circuit and chord records from
+CBR-E2 without generating new bridges.  For each record it will compute:
+
+1. the adjacent CRT minima $\mu_i$ and exact defect digits
+
+   ```math
+   d_i^{\mathrm{pin}}
+   =\frac{q_i-a_i\mu_i+b_i\mu_{i+1}}{a_ib_i};
+   ```
+2. every proper maximal zero-defect block, its primitive profile $\tau_v$,
+   signed demand $\lambda_B$, and contribution to
+   $\mathfrak L_1^{\mathrm{pin}}$;
+3. certified signs of $\mathfrak G_0$ and
+   $\mathfrak G_0+\mathfrak L_1^{\mathrm{pin}}$ at the exact positive root
+   $\alpha=2^{1/u}$;
+4. pin-perfect counts and closest-row status; and
+5. radius-$2$ through radius-$5$ two-sided CRT refinements and their
+   actual-orientation gap signs only for records not excluded by the base or
+   signed first-lift criteria.
+
+The exact falsification questions are:
+
+- does the signed first-lift bound exclude every record with nonzero defect;
+- if not, are its survivors pin-perfect or nonzero-defect systems requiring
+  a stronger bound; and
+- do bounded-window refinements exclude the remaining sampled systems?
+
+The pass is diagnostic only.  A surviving or excluded sample does not prove a
+uniform closest-row theorem.  The implementation is
+`tools/probe_cbr_pin_lift.py`, with focused tests in
+`tests/test_probe_cbr_pin_lift.py`.
+
+Planned detached launch:
+
+- session: `ia_cbr_pin_lift_20260720`
+- script: `working_data/central_bridge/run_cbr_pin_lift_20260720.zsh`
+- source prefix:
+  `working_data/central_bridge/cbr_low_height_structure_20260720`
+- artifact prefix: `working_data/central_bridge/cbr_pin_lift_20260720`
+- log: `working_data/central_bridge/cbr_pin_lift_20260720.log`
+- status check: `screen -ls | rg ia_cbr_pin_lift_20260720`
+
+### Validation And Launch
+
+Before launch, the focused test file passed all three tests and Ruff passed
+on both the implementation and test:
+
+```text
+uv run ruff check tools/probe_cbr_pin_lift.py tests/test_probe_cbr_pin_lift.py
+uv run pytest tests/test_probe_cbr_pin_lift.py -v
+```
+
+The tests cover exact defect integrality, maximal zero-defect block profiles,
+signed first-lift multipliers, multi-window composition and endpoint
+congruences, and streamed output/checkpoint creation.
+
+### Completion
+
+The detached exact pass completed all 5,874 bridges in 6.1 seconds with zero
+verification failures.  Every record satisfies the exact closest-row
+predicate.  The actual-orientation base gap is positive on 5,852 records and
+negative on 22; there are no zero or uncertain signs and no pin-perfect
+records.
+
+The CBR-R17.3 signed first-lift bound makes 20 of the 22 negative base gaps
+positive.  Two height-two records survive, both on $(n,u)=(65,41)$:
+
+- base ordinal 2770 has $K=37$, 30 nonzero defects, and seven zero defects;
+- base ordinal 2841 has $K=35$, 27 nonzero defects, and eight zero defects.
+
+Their certified first-lift gap midpoints are respectively
+$-0.6274987139\ldots$ and $-0.6762645454\ldots$.  Neither is pin-perfect.
+The radius-two refined CRT minima make both gap signs positive, with certified
+positive lower endpoints $15.2491546533\ldots$ and
+$5.7560054287\ldots$.  Radius three through five also remain positive.
+
+This finite result answers the diagnostic branching question.  The signed
+one-lift bound is not uniformly decisive on the sampled legal
+positive-rational population, so legality alone cannot prove the proposed
+one-lift implication in that generality.  A two-sided radius-two refinement
+closes the complete sampled residual.  Because these records are not
+integer-admissible bridges, the pass neither refutes a theorem using stronger
+admissibility structure nor proves a uniform radius-two theorem on the live
+closest-row domain.
+
+Complete artifacts and reproduction data are in
+[`cbr_pin_lift_20260720_summary.md`](../../../../working_data/central_bridge/cbr_pin_lift_20260720_summary.md),
+with bridge classifications, exact defect/block records, survivor records,
+metadata, and the detached log beside it.  This completed round is the
+compute input to the pending strategy-reconciliation packet.

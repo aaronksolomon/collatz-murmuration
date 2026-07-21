@@ -48,7 +48,7 @@ Repository-wide priority and module roles are governed by the
 - Rows with $\varepsilon>(n-u)/2^{71}$ are already excluded wholesale by Layer
   0. A $C/n$ class theorem adds an intermediate discharge inside the Layer 0
   survivor strip whenever $\varepsilon$ is still larger than a constant multiple
-  of $2^{-71}$. In the terminal ultra-critical tail, W7's fixed-row minimum
+  of $2^{-71}$. In the terminal ultra-critical tail, WFE-W7's fixed-row minimum
   itself has relative scale $\Theta(1/n)$, so no nonempty class can attain the
   formally required $O(\varepsilon/n)$ scale. Basin exclusion ends there.
 - The eventual cycle-facing target is deterministic coverage: an easy bulk

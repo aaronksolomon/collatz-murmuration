@@ -969,7 +969,7 @@ C_G=7200(3.409+1.705)\log3<40{,}452.
 \tag{RBN-R9.3}
 ```
 
-Consequently, any admissible R51 height-one cap satisfies asymptotically
+Consequently, any admissible CRF-R51 height-one cap satisfies asymptotically
 
 ```math
 s_Q=\Omega\left(\frac{u}{\log u}\right).
@@ -997,7 +997,7 @@ $\Lambda_{\mathrm{row}}=-\log(1-\delta)<2\delta<2C$; comparison with the
 Laurent lower bound again gives (RBN-R9.2).
 
 Applying the same comparison with Gouillon's imported estimate gives
-(RBN-R9.3).  Every nonzero coefficient of an R51 height-one cap is $1$ or
+(RBN-R9.3).  Every nonzero coefficient of an CRF-R51 height-one cap is $1$ or
 $-1$, so the RBN-R8 hypothesis holds and the cyclic support bound gives
 (RBN-R9.4). $\square$
 
@@ -1021,7 +1021,7 @@ J=[a,a+r-1]\sqcup[a+r+g,a+r+g+t-1],
 \qquad a,r,g,t\ge1,\quad B=a+r+g+t\le z,
 ```
 
-R51's polynomial is
+CRF-R51's polynomial is
 
 ```math
 Q_J(X)=1-X^t+X^{t+g}-X^{t+g+r}+X^B.
@@ -1042,7 +1042,7 @@ Conditional on Hercher's Corollary 29 and an imported verification through
 $3\cdot2^{69}$, no legal two-Knight cap is integer admissible on any row
 capable of supporting a hypothetical nontrivial positive cycle.  Barina's
 verification below $2^{71}$ supplies the required range.  More generally, a
-R51 height-one cap on that same imported domain must have at least
+CRF-R51 height-one cap on that same imported domain must have at least
 
 ```math
 \boxed{5{,}091{,}963\text{ Knight intervals}.}
@@ -1063,7 +1063,7 @@ once
 
 At $u=15{,}430$ the two sides are respectively greater than
 $3389.2189$ and less than $3389.0271$; their difference is increasing from
-that point onward.  This proves (RBN-R10.2), and R51 converts nonvanishing
+that point onward.  This proves (RBN-R10.2), and CRF-R51 converts nonvanishing
 into cap exclusion.  Hercher's Corollary 29 says that verification through
 $1536\cdot2^{60}=3\cdot2^{69}$ forces
 $u>1.375\times10^{11}$ for every hypothetical nontrivial cycle.  Barina's
@@ -1154,7 +1154,7 @@ M\ge\frac{\log_2 3}{K}u-O_K((\log u)^2).
 
 ### Proof
 
-Multiply R50's endpoint relation by $2^M\gamma^u$ and use
+Multiply CRF-R50's endpoint relation by $2^M\gamma^u$ and use
 $\gamma^u=2$ modulo $D$.  Adjacent interval endpoints telescope to
 (RBN-R11.1), and the coefficient bounds are immediate.  The valuation formula
 is the standard lifting-the-exponent identity for $2^{|A-B|}-1$.  Under the
