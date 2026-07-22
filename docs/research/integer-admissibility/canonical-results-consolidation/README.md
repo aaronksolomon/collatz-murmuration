@@ -1,0 +1,43 @@
+# IA Canonical Results Consolidation
+
+Date opened: 2026-07-22
+
+Status: active non-destructive pilot workspace
+
+This workspace implements the authorized narrow pilot in
+[`ia-canonical-results-consolidation-todo.md`](../ia-canonical-results-consolidation-todo.md).
+It audits whether selected Integer Admissibility results can be expressed as
+a small theorem spine in resonant-transfer language without weakening source
+hypotheses or replacing the existing canonical results files.
+
+The permanent theorem foundation remains the original RE, RT, CRF, RBN, and
+CBR results files. Nothing in this workspace supersedes, renumbers, aliases,
+or changes the status of a source theorem. Proposed `IA-R*` labels are pilot
+targets only until their translation lemmas and compact proofs pass review.
+
+## Files
+
+- [`canonical-results-consolidation-work.md`](./canonical-results-consolidation-work.md)
+  — append-only audit and derivation ledger.
+- [`pilot-crosswalk.md`](./pilot-crosswalk.md) — active bidirectional source
+  inventory and proposed four-family grouping.
+- [`pilot-translation-audit.md`](./pilot-translation-audit.md) — canonical
+  order map, proved translation lemmas, and unresolved normalization debts.
+- [`pilot-dependency-dag.md`](./pilot-dependency-dag.md) — proposed acyclic
+  dependency graph for the four-family spine.
+
+The eventual theorem-facing file remains
+`../ia-canonical-results.md`, but the pilot does not create or promote it.
+
+## Pilot Boundary
+
+The pilot covers only RE-R1--RE-R6, RT-R1--RT-R8, CRF-R35 and
+CRF-R47--CRF-R50, RBN-R7 and RBN-R12d, and CBR-R2--CBR-R4 plus
+CBR-R16--CBR-R17. It stops after the crosswalk, order/symbol map,
+translation audit, dependency DAG, proposed four-theorem spine, and pilot
+audit report are reviewable.
+
+It does not update IA-04, state packets, manuscript claims, the theory-result
+index, or any source results file. It does not infer legal noncoprime
+realizability, pin-perfect exclusion, high-rank closure, or global cycle
+exclusion.

@@ -1,0 +1,351 @@
+# IA Canonical Results Consolidation TODO
+
+Date: 2026-07-22  
+Status: accepted handoff plan for a non-destructive consolidation pilot; no
+theorem source will be superseded
+
+## 1. Decision And Intended Artifact
+
+Create a new theorem-facing file at
+`docs/research/integer-admissibility/ia-canonical-results.md`.  Its purpose is
+to express the current valuable Integer Admissibility results in the
+resonant-transfer formalism, compress equivalent realizations into general
+theorems with named corollaries, and expose the smallest exact open boundary.
+
+The new file is a **consolidation layer on top of the existing canonical
+results files**.  Those files remain in place as the complete theorem
+foundation, retain their current labels and authority for their original
+statements, and continue to provide detailed derivations and workspace-local
+context.  Consolidation changes neither their contents nor their status.
+
+This is a good consolidation point because RE-R1--RE-R6 and RT-R1--RT-R8 now
+supply a common integral transfer language for obstruction, carry, Green,
+boundary, repayment, noncoprime sheets, and pin descent.  It is not yet safe
+to assemble the file mechanically: several older results use coprimality,
+legality, positivity, least period, or low-height hypotheses that are not
+properties of the abstract transfer circuit.  Those hypotheses must survive
+translation visibly.
+
+The proposed file is not:
+
+- a replacement for the append-only work ledgers;
+- a chronological state packet or strategy document;
+- a duplicate of the repository-wide theory-result index;
+- a manuscript selection, although the existing manuscript result nucleus
+  should become a dependency-closed subset of it; or
+- authority to modify IA-04 or adopt a new research direction.
+
+The source result files remain canonical provenance and continue to govern
+their original labels after the consolidation is promoted.  A new `IA-R*`
+statement governs only the consolidated statement it actually proves.
+
+## 2. Governing Standard And Compression Rule
+
+The target must follow
+[`results-file-standard.md`](../results-file-standard.md): every retained
+claim needs a stable label, exact status, complete hypotheses, a checkable
+derivation, and a precise scope boundary.
+
+For every existing result label, record exactly one disposition:
+
+1. **Imported unchanged:** useful in the canonical dependency graph but not
+   naturally generalized by the new formalism.
+2. **Equivalent realization:** proved equivalent to a new master statement
+   by an explicit coordinate or gauge map.
+3. **Corollary:** follows from a new master theorem with all original
+   hypotheses displayed.
+4. **Retained separate:** mathematically valuable, but compression would hide
+   a distinct hypothesis, representative property, or proof mechanism.
+5. **Historical or diagnostic only:** valid but absent from the live theorem
+   spine; preserved in its source file and index.
+6. **Negative boundary:** retained compactly because it prevents reuse of a
+   falsified implication or search architecture.
+
+No source result may be called *subsumed* merely because its formulas can be
+written in sheet or transfer notation.  Subsumption requires a proof that the
+new result implies the complete old statement.  A strengthening or changed
+semantic claim receives a new `IA-R*` label rather than an alias.  Original
+workspace labels remain in the source map and as theorem-level provenance.
+
+When a full source result needs an additional reusable lemma for recovery,
+add that lemma at the mathematically appropriate point in the owning result
+series, normally as a decimal subresult such as `RT-R7.x`. The crosswalk must
+then cite the source result directly; do not create consolidation-only bridge
+theorems merely to connect two established result series.
+
+The consolidation must carry a bidirectional cross-link table.  A reader
+starting from an old workspace result must be able to find its canonical IA
+disposition, while a reader starting from an `IA-R*` theorem must be able to
+recover every source result and proof surface used to establish it.
+
+Use at least these fields in the audit and final source map:
+
+| Field | Required content |
+|---|---|
+| Source result | Globally namespaced original label. |
+| Source path | Direct link to the governing results or proof file. |
+| Exact source status | Repository-standard theorem status copied from the source. |
+| Source scope | Row domain and all coprime, legal, admissible, least-period, height, or finite-domain hypotheses. |
+| Canonical disposition | Imported unchanged, equivalent realization, corollary, retained separate, historical/diagnostic, or negative boundary. |
+| Canonical target | Proposed or accepted `IA-R*` theorem/subresult, or an explicit reason no target exists. |
+| Relation proof | Section, equation, or audit note proving equivalence or implication; never merely “same formalism.” |
+| Dependency role | Foundation, translation, representative refinement, exclusion corollary, negative boundary, or unused in the pilot. |
+| Notes | Normalization, unit, reversal, root, order, or status caveats. |
+
+The final canonical file may present a compact version, but the complete
+crosswalk must remain available as a durable handoff artifact.
+
+## 3. Scope Criterion: What Counts As Currently Valuable
+
+Retain a result when at least one of the following holds:
+
+- it lies in the dependency graph of a live exclusion theorem or current IA
+  debt;
+- it defines a canonical coordinate or an exact equivalence needed to move
+  among transfer, Green, Knight, carry, boundary, and sheet views;
+- it supplies a reusable legality, positivity, least-period, or finite-state
+  restriction not present in the abstract algebra;
+- it excludes an infinite or exactly declared finite candidate family; or
+- it is a negative theorem or counterexample that materially constrains the
+  surviving proof architecture.
+
+Routine empirical observations, superseded intermediate lemmas, proof-search
+recommendations, and finite panels without theorem status stay outside.  An
+exact computer-assisted theorem may enter only with its complete finite
+domain, checker, artifacts, and reproducibility boundary.
+
+## 4. Proposed Canonical Theorem Spine
+
+The following is a candidate partition, not a claim that the listed sources
+are already mutually absorbed.
+
+| Canonical family | Candidate source results | Intended compression |
+|---|---|---|
+| Fixed-row obstruction and transfer | RE-R1--RE-R6; RT-R1--RT-R2 and RT-R5; selected WU-R3--WU-R7 | One master cyclic-transfer theorem, followed by explicit obstruction, carry, Knight, and weighted-Green realizations. |
+| Legal bridge, boundary, and Green geometry | CRF-R6, CRF-R8, CRF-R35, CRF-R47--CRF-R50; CBR-R2--CBR-R3; RT-R3 and RT-R8 | One legal-source/boundary theorem with coprime and sheeted block-derivative corollaries; keep representative positivity and order hypotheses visible. |
+| Integral repayment and orbit representative | RBN-R7 and relevant parts of RBN-R12; CBR-R4--CBR-R6; RT-R4 and RT-R6 | One repayment-complex theorem separating scalar divisibility, integral quotient, two-boundary reconstruction, augmentation, cofactor, positivity, and full support. |
+| Noncoprime sheet structure | CRF-R46, CRF-R48--CRF-R49, CRF-R53; RBN-R12d; RT-R2--RT-R6 and RT-R8 | One all-row sheet theorem with tame/wild and legal/unrestricted boundaries stated separately.  Do not promote unrestricted lift surjectivity into legal realizability. |
+| Low-height contraction and pin descent | CBR-R7, CBR-R9, CBR-R13--CBR-R19; RT-R7 | One dependency-ordered low-height theorem family: positive repayment, contracted circuit, CRT pins, finite descent, closest-row localization, and local grammar.  Pin-perfect exclusion remains open. |
+| Quantitative complexity and exact exclusion corollaries | CRF-F7, CRF-R40, CRF-R42, CRF-R44--CRF-R45, CRF-R52; RBN-R8--RBN-R10; CBR-R5 and CBR-R8; any indispensable WFE inputs | Preserve exact domains and external imports.  Combine only exclusions that become literal corollaries of the same canonical theorem. |
+| Architectural boundaries | CBR-R1, CBR-C2, the signed-sheet caveats of RT-R4, and other proved countermechanisms selected by audit | A short negative-results section stating exactly which tempting uniform implications are false or unavailable. |
+
+The canonical file should aim for roughly eight to twelve major named theorem
+families with subordinate lemmas and corollaries, rather than reproduce the
+hundreds of source labels as independent top-level statements.
+
+## 5. Phase A — Exact Result Inventory
+
+- [ ] Enumerate every current IA theorem code from the theory-result index and
+  canonical result files.
+- [ ] Record source path, status, exact domain, hypotheses, conclusion,
+  dependencies, and whether the claim is used by IA-04, the resonant-transfer
+  program, or a live exclusion theorem.
+- [ ] Give every label one disposition from Section 2.
+- [ ] Distinguish theorem dependencies from explanatory cross-references and
+  empirical motivation.
+- [ ] Flag duplicate formulas whose normalizations, roots, cyclic orders, or
+  unit factors differ.
+- [ ] Produce a machine-checkable reference audit showing that every source
+  label named by the proposed canonical file resolves uniquely.
+
+Deliverable: a tracked audit workspace under
+[`canonical-results-consolidation/`](./canonical-results-consolidation/), not
+an artifact under `working_data/`.  The authoritative Phase A disposition
+dataset belongs at
+`canonical-results-consolidation/pilot-dispositions.csv`; the reviewable
+forward and reverse views belong in
+`canonical-results-consolidation/pilot-crosswalk.md` and must be generated
+from that one dataset.  The append-only audit history belongs in
+`canonical-results-consolidation/canonical-results-consolidation-work.md`.
+
+Use one disposition record per stable source label.  In particular,
+CBR-R16.1--CBR-R16.4 and CBR-R17.1--CBR-R17.6 receive individual records;
+the CBR-R16 and CBR-R17 family headings are grouping containers rather than
+additional theorem records.
+
+## 6. Phase B — Formalism And Hypothesis Translation
+
+- [ ] Fix the canonical row variables and the hierarchy
+  `arbitrary positive-D row` → `legal bridge` → `integer admissible` →
+  `least period`, with coprime, noncoprime, low-height, and closest-row
+  branches represented as explicit refinements.
+- [ ] Define the transfer circuit, obstruction class, sheet ring, temporal
+  basis, Green factors, scalar character, boundary maps, and carry extension
+  once.
+- [ ] Build a symbol map from physical phase, odd phase, temporal order,
+  Knight order, reduced-block order, and sheet order.  No implicit
+  reindexing is allowed in a proof.
+- [ ] Prove compact translation lemmas for each old-to-new coordinate map,
+  including all units, reversals, background subtractions, and wrap terms.
+- [ ] State which properties live on the abstract class and which require a
+  distinguished representative: legality, sign, positivity, support,
+  valuation, locality, and norm information must not be pushed through a
+  quotient without proof.
+- [ ] Treat RT-R8 as the normalization bridge from CRF block defects to the
+  sheet boundary, not as a proof of legal sheet rigidity.
+
+Gate B: no theorem-family compression begins until each of its source results
+has a checked translation lemma or is explicitly retained in its original
+notation.
+
+## 7. Phase C — Dependency And Generalization Audit
+
+- [ ] Draw the proposed theorem dependency DAG and reject any circular
+  compression.
+- [ ] For each proposed master theorem, rederive the statement independently
+  from declared imports rather than concatenating source prose.
+- [ ] Prove every claimed source corollary, line by line where hypotheses
+  change.
+- [ ] Separate class-level equivalence from representative-level transfer.
+- [ ] Separate unrestricted algebraic sheet statements from legal-source
+  statements.
+- [ ] Separate coprime unit-character arguments from noncoprime
+  augmentation--cofactor arguments.
+- [ ] Separate admissibility from least-period consequences, especially
+  positivity, full support, and primitive-cycle exclusions.
+- [ ] Preserve finite-front and imported external theorems with their exact
+  stated numerical and logical scope.
+- [ ] Mark any failed compression as `retained separate`; do not weaken a
+  source theorem merely to make the file shorter.
+
+Gate C: every old label described as equivalent or subsumed must have an
+explicit derivation from a proposed `IA-R*` statement.
+
+## 8. Phase D — Draft The Canonical Results File
+
+- [ ] Create `ia-canonical-results.md` with the required results-file-standard
+  declaration and a source/status register near the front.
+- [ ] Use new `IA-R*` labels only for genuinely reviewed semantic statements;
+  preserve source labels in provenance and corollary annotations.
+- [ ] Order the file from general transfer algebra to legal representative
+  geometry, repayment, noncoprime sheets, low-height pins, and exclusion
+  corollaries.
+- [ ] Include compact proofs sufficient for independent checking.  Link to a
+  formal proof file for audit detail, never as a substitute for derivation.
+- [ ] End with the exact open boundary: legal noncoprime lift rigidity,
+  pin-perfect no-acceptance, uniform high-rank closure, and global cycle
+  exclusion must remain visibly open unless separately proved.
+- [ ] Include a complete source map and a reverse disposition table from every
+  reviewed workspace result to the canonical family that imports, implies,
+  retains, or omits it.
+- [ ] Link each consolidated theorem back to the exact source theorem and,
+  where distinct, its formal proof file; link each reviewed source result
+  forward through the crosswalk to its canonical disposition.
+
+The existing
+[`manuscript/result-nucleus.md`](./manuscript/result-nucleus.md) should remain
+the narrower circulation selection.  After consolidation it may cite a
+dependency-closed subset of the canonical IA results, but it should not
+govern what is mathematically canonical for the full program.
+
+## 9. Phase E — Verification And Promotion
+
+- [ ] Check every internal result reference and equation reference.
+- [ ] Run the repository math-notation checker on the new file.
+- [ ] Independently verify the smallest exact examples for every coordinate
+  translation; keep these as focused regression tests, not empirical claims.
+- [ ] Audit theorem status words against the source files and imported
+  hypotheses.
+- [ ] Confirm that no empirical result appears in a proof dependency chain.
+- [ ] Update the theory-result index and IA README only after the canonical
+  file passes review.
+- [ ] Keep original result files and historical ledgers intact; add status
+  pointers rather than rewriting provenance.
+- [ ] Do not update IA-04, its debt matrix, state packets, manuscript claims,
+  or other strategy documents unless the user separately requests a strategy
+  reconciliation.
+
+Promotion is complete only when every reviewed source label has a disposition,
+every claimed compression has a proof, the canonical file is independently
+readable, and its open boundary agrees with the surviving IA debts.
+
+## 10. Authorized Narrow Pilot
+
+Begin with a narrow pilot covering only:
+
+1. RE-R1--RE-R6;
+2. RT-R1--RT-R8;
+3. CRF-R35, CRF-R47--CRF-R50;
+4. RBN-R7 and RBN-R12d; and
+5. CBR-R2--CBR-R4 and CBR-R16--CBR-R17.
+
+This pilot contains the common formal language and the principal
+representative interfaces without yet absorbing the full exclusion catalog.
+Its output should be the inventory/disposition table and a proposed first
+four-theorem spine.  Only after that audit should the low-height,
+complexity-bound, historical WU/SP/WFE, and exact family-exclusion results be
+admitted or intentionally left as referenced modules.
+
+### Pilot Inputs
+
+Read the governing results-file standard and the complete statements and
+proofs of every listed pilot result.  Use the theory-result index for
+discovery and reference validation, not as a substitute for the source
+statements.  The resonant-transfer work ledger and theory snapshots are
+provenance aids; they are not theorem imports.
+
+### Pilot Deliverables
+
+1. The complete bidirectional pilot crosswalk with every listed source label
+   assigned a disposition.
+2. A canonical symbol/order map covering physical phase, odd phase, temporal
+   order, Knight order, reduced-block order, and sheet order.
+3. A dependency DAG for the proposed consolidated statements.
+4. Exact translation lemmas sufficient to justify every proposed equivalence
+   or corollary.
+5. A proposed four-theorem `IA-R*` spine, with statuses, hypotheses, source
+   maps, and compact proofs or clearly identified remaining proof debts.
+6. A short pilot audit report listing accepted compressions, rejected
+   compressions, normalization repairs, and results retained separately.
+
+### Pilot Artifact Layout
+
+All pilot work is tracked in
+[`canonical-results-consolidation/`](./canonical-results-consolidation/):
+
+- `README.md` — workspace boundary and navigation;
+- `canonical-results-consolidation-work.md` — append-only work ledger;
+- `pilot-dispositions.csv` — authoritative one-row-per-source disposition
+  dataset;
+- `pilot-crosswalk.md` — generated source-to-canonical and
+  canonical-to-source views;
+- `pilot-translation-audit.md` — symbol/order map, translation lemmas, and
+  normalization debts;
+- `pilot-dependency-dag.md` — acyclic dependency proposal; and
+- `pilot-audit-report.md` — stopping-point review and completion check.
+
+The generator and its focused tests belong under `tools/` and `tests/` so
+reference coverage and deterministic rendering can be rerun.  The proposed
+theorem prose may be drafted inside the translation audit during the pilot;
+`ia-canonical-results.md` is created only when Phase D begins after Gates B
+and C pass review.
+
+### Pilot Stopping Point
+
+The pilot stops after the crosswalk, translation audit, and proposed
+four-theorem spine are reviewable.  It does not automatically:
+
+- promote `ia-canonical-results.md` as complete;
+- dispose of results outside the named pilot;
+- rewrite, archive, demote, or replace any existing results file;
+- renumber or alias existing workspace theorem codes;
+- update IA-04, the debt matrix, state packets, manuscript claims, or program
+  strategy; or
+- infer legal noncoprime realizability, pin-perfect exclusion, high-rank
+  closure, or global cycle exclusion from the transfer formalism.
+
+### Handoff Completion Check
+
+Before returning the pilot, confirm:
+
+- every pilot source label appears exactly once in the source-to-canonical
+  crosswalk;
+- every proposed `IA-R*` result has a canonical-to-source dependency list;
+- every implication has a proof pointer and every unproved identification is
+  labeled as a debt rather than a compression;
+- original hypotheses and statuses agree with the source files;
+- all file and result-code references resolve;
+- the new mathematics passes notation checks and focused exact regression
+  tests where coordinate translations are executable; and
+- the handoff states plainly that all pre-existing result files remain the
+  permanent foundation beneath the new consolidation layer.

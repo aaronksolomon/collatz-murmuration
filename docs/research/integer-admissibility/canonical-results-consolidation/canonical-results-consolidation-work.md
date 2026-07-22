@@ -1,0 +1,125 @@
+# IA Canonical Results Consolidation Work
+
+Date opened: 2026-07-22
+
+Status: active append-only work ledger
+
+## Seed Context
+
+This ledger governs the narrow non-destructive pilot accepted in
+[`ia-canonical-results-consolidation-todo.md`](../ia-canonical-results-consolidation-todo.md).
+The target is a reviewable consolidation layer above the permanent source
+results, not a rewrite of those results and not a strategy reconciliation.
+
+Every proposed compression must preserve the source theorem's exact status,
+row domain, coprimality, legality, admissibility, least-period, positivity,
+height, and finite-domain hypotheses. A common formula or shared determinant
+does not establish equivalence. Until a translation lemma proves the complete
+implication, the source remains separate in the crosswalk.
+
+The governing documentation standard is
+[`results-file-standard.md`](../../results-file-standard.md). The authorized
+pilot sources are:
+
+1. RE-R1--RE-R6;
+2. RT-R1--RT-R8;
+3. CRF-R35 and CRF-R47--CRF-R50;
+4. RBN-R7 and RBN-R12d; and
+5. CBR-R2--CBR-R4 and CBR-R16--CBR-R17.
+
+## Entry 1: Pilot Source Read And Initial Compression Boundary
+
+**Status: completed source read 2026-07-22; Phase A inventory opened.**
+
+The results-file standard and the complete statements and proofs of every
+pilot source were read from their governing results files. The theory-result
+index was not used as a substitute for those proofs.
+
+The first audit establishes these safe starting points:
+
+1. **Class versus representative is a hard boundary.** RE-R1--RE-R2 and the
+   scalar quotient of RT-R2 identify a cyclic order-$D$ obstruction, but
+   legality, sign, positivity, support, bounded carry, and locality live on
+   distinguished representatives and do not descend automatically.
+2. **Coprime and sheeted boundary maps differ.** CBR-R2 uses the unimodular
+   coprime boundary `\partial_u`; RT-R4 uses the split pair
+   `((Y-1)V,(S-1)V)`. RT-R4 reconstructs the source but explicitly does not
+   identify legal positivity with separate positive boundary cones.
+3. **The Green formulas have an explicit proven overlap.** RE-R5 proves the
+   weighted bridge gauge and recovers CRF-R35's mechanical Green equation.
+   This is a translation proof candidate, not permission to absorb CRF-R35's
+   legal level-set geometry into an abstract cokernel statement.
+4. **The lifted-height formula has an explicit proven overlap.** RE-R3
+   identifies CRF-R47's Laurent section with the lifted determinant-height
+   character, including the indispensable unit factor `3^{u-1}`.
+5. **Repayment has distinct layers.** RBN-R7 proves the coprime integral
+   quotient and Green inverse; CBR-R4 adds the positive primitive
+   representative, odd-orbit recovery, and least-period full support. RT-R3
+   gives all-row inner/outer factorization, while RT-R4 warns that its signed
+   boundaries do not separately inherit positivity.
+6. **The old noncoprime block operator is not the full sheet theorem.**
+   RBN-R12d sees `d` copies of the reduced modulus `D_0`; RT-R2--RT-R6 retain
+   the full determinant `D=D_0S_d` and isolate the augmentation/cofactor
+   extension. The two statements must remain separately visible.
+7. **Finite pin descent is not no-acceptance.** RT-R7 proves termination of
+   bounded nonnegative CRT descent. CBR-R16--CBR-R17 add the positive
+   contracted-system budget, defect blocks, pin-perfect equivalence, and
+   window determination. Neither proves pin-perfect exclusion or a uniform
+   bounded pin radius.
+8. **The CRF sheet derivative is exact but restricted.** RT-R8 proves that
+   the sheet boundary is the cyclic derivative of CRF-R48 block loss in the
+   concatenated reduced-block domain. It does not prove legal sheet rigidity.
+
+The initial crosswalk therefore uses conservative dispositions. A source is
+not marked equivalent or a corollary merely because it is assigned to a
+proposed `IA-R*` family. Gate B translation lemmas must discharge every
+listed relation debt before the disposition can be strengthened.
+
+## Entry 2: Machine Crosswalk And First Translation Audit
+
+**Status: Phase A infrastructure complete and Gate B opened 2026-07-22.**
+
+The pilot crosswalk now derives both directions from the authoritative
+one-row-per-label dataset `pilot-dispositions.csv`. A focused validator checks
+the exact 34-label pilot population, unique labels, allowed dispositions and
+targets, source-path existence, and source-label resolution before rendering
+`pilot-crosswalk.md`.
+
+The first Gate B pass fixed the physical, odd-phase, temporal, Knight,
+reduced-block, and sheet orders and proved five source-backed translations:
+
+1. physical-to-odd integral elimination (RE-R5);
+2. legal bridge gauge to CRF-R35 Green form (RE-R5);
+3. lifted determinant height to CRF-R47 Laurent character (RE-R3);
+4. the exact $d=1$ RT basis and CBR boundary normalization (RT-R2 plus
+   CBR-R2.14); and
+5. sheet boundary to CRF-R48 block-loss derivative (RT-R8).
+
+The pin comparison exposed a material unresolved normalization: RT-R7 uses
+least nonnegative CRT representatives, whereas CBR-R16 uses least positive
+representatives. Zero residue classes therefore require either an
+impossibility proof or an explicit affine digit shift before CBR-R16--CBR-R17
+can be compressed under RT-R7. Gate B remains open.
+
+## Entry 3: RT Pin Lemmas And Direct CBR Corollaries
+
+**Status: normalization debt closed 2026-07-22; Gate B remains open on the
+unrelated transfer and boundary comparisons.**
+
+The reusable mathematics needed to recover the complete CBR-R16--CBR-R17 pin
+package was added at its natural generality to the RT-R7 result sequence:
+
+1. RT-R7.7 proves positive CRT normalization and the affine conjugacy between
+   least-nonnegative and least-positive digit systems, including the exact
+   defect and budget shifts.
+2. RT-R7.8 proves signed defect demands, primitive zero-defect block profiles,
+   positive-cost exclusion, and generic one-lift gap quantization.
+3. RT-R7.9 proves exact multi-edge composition, two-sided CRT refinement, and
+   cap-based coordinate uniqueness.
+
+The authoritative crosswalk now records CBR-R16.1--CBR-R16.4 and
+CBR-R17.1--CBR-R17.6 as direct corollaries. Their CBR-specific span identity,
+weight lower bound, and amplitude cap remain explicit imports rather than
+being hidden inside an intermediary consolidation lemma. This keeps both
+crosswalk directions source-to-source and eliminates the former normalization
+debt.
