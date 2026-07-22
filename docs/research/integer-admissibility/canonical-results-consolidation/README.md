@@ -22,9 +22,12 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`pilot-crosswalk.md`](./pilot-crosswalk.md) — active bidirectional source
   inventory and proposed four-family grouping.
 - [`pilot-translation-audit.md`](./pilot-translation-audit.md) — canonical
-  order map, proved translation lemmas, and unresolved normalization debts.
+  order map, completed Gate B translations, and explicit non-compression
+  decisions.
 - [`pilot-dependency-dag.md`](./pilot-dependency-dag.md) — proposed acyclic
   dependency graph for the four-family spine.
+- [`pilot-theorem-spine.md`](./pilot-theorem-spine.md) — Gate C draft of the
+  four proposed families and their retained canonical companions.
 
 The eventual theorem-facing file remains
 `../ia-canonical-results.md`, but the pilot does not create or promote it.
@@ -37,7 +40,8 @@ CBR-R16--CBR-R17. It stops after the crosswalk, order/symbol map,
 translation audit, dependency DAG, proposed four-theorem spine, and pilot
 audit report are reviewable.
 
-It does not update IA-04, state packets, manuscript claims, the theory-result
-index, or any source results file. It does not infer legal noncoprime
+It does not update IA-04, state packets, manuscript claims, or program
+strategy. Source-result additions and theory-index entries remain governed by
+the repository results standard. It does not infer legal noncoprime
 realizability, pin-perfect exclusion, high-rank closure, or global cycle
 exclusion.

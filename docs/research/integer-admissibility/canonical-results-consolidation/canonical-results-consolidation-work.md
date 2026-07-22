@@ -123,3 +123,32 @@ weight lower bound, and amplitude cap remain explicit imports rather than
 being hidden inside an intermediary consolidation lemma. This keeps both
 crosswalk directions source-to-source and eliminates the former normalization
 debt.
+
+## Entry 4: Gate B Closure And Four-Family Spine Draft
+
+**Status: Gate B closed 2026-07-22; Gate C opened.**
+
+The remaining comparison list was resolved into exact translations and
+intentional non-compressions:
+
+1. At $d=1$, the RT quotient by $h=2Y^z-3$ is exactly RE-R4's quotient by
+   $(Y^u-2,Y^n-3)$ because $Y^n-3\equiv h\pmod{Y^u-2}$.
+2. RT-R4 reconstructs every source from its compatible two-boundary pair;
+   the $d=1$ specialization is the CBR boundary class after its explicit wrap
+   normalization. The signed boundary components do not transfer positivity
+   or legality separately.
+3. CRF-R50 is the direct endpoint derivative of RE-R3's lifted-height
+   character, including the cyclic closing term and the unit criterion.
+4. RBN-R12d is not the RT sheet quotient: its determinant and cokernel retain
+   only $d$ reduced $D_0$ blocks, whereas RT-R2--RT-R6 retain the cyclic
+   order-$D_0S_d$ sheet extension.
+
+RE-R1, RE-R2, RE-R4, RE-R6, CBR-R2--CBR-R4, CRF-R48, and RBN-R12d remain
+canonical companion results where their full rooted-word scope, filtered
+splitting, finite relation lattices, legality, positive representative,
+legal-block, or reduced-operator semantics are not direct RT corollaries.
+Canonical retention is therefore broader than RT absorption.
+
+The first four-family statement draft is recorded in
+`pilot-theorem-spine.md`. It is a Gate C audit surface, not a promoted
+`IA-R*` theorem file.

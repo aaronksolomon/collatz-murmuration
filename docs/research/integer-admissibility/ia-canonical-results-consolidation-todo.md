@@ -73,6 +73,12 @@ series, normally as a decimal subresult such as `RT-R7.x`. The crosswalk must
 then cite the source result directly; do not create consolidation-only bridge
 theorems merely to connect two established result series.
 
+Canonical retention does not require a direct RT corollary. A valuable source
+result whose hypotheses, representative semantics, or proof mechanism are not
+carried by RT remains in the canonical list as an explicit retained companion
+result. The consolidation must make that status visible rather than either
+omitting the result or weakening it to fit the RT formalism.
+
 The consolidation must carry a bidirectional cross-link table.  A reader
 starting from an old workspace result must be able to find its canonical IA
 disposition, while a reader starting from an `IA-R*` theorem must be able to
@@ -310,8 +316,10 @@ All pilot work is tracked in
 - `pilot-crosswalk.md` — generated source-to-canonical and
   canonical-to-source views;
 - `pilot-translation-audit.md` — symbol/order map, translation lemmas, and
-  normalization debts;
-- `pilot-dependency-dag.md` — acyclic dependency proposal; and
+  explicit non-compression decisions;
+- `pilot-dependency-dag.md` — acyclic dependency proposal;
+- `pilot-theorem-spine.md` — Gate C statement draft with direct RT results and
+  retained canonical companions kept visibly distinct;
 - `pilot-audit-report.md` — stopping-point review and completion check.
 
 The generator and its focused tests belong under `tools/` and `tests/` so

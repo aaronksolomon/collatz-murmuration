@@ -2,7 +2,8 @@
 
 Date: 2026-07-22
 
-Status: active Gate B audit; no proposed `IA-R*` statement is canonical
+Status: Gate B translation audit complete; Gate C theorem audit remains open;
+no proposed `IA-R*` statement is canonical
 
 This note fixes the pilot's order conventions and records only translations
 that can be checked from the canonical source proofs. Existing RE, RT, CRF,
@@ -250,16 +251,155 @@ RT-R7.8 supplies CBR-R16.4 and CBR-R17.1--CBR-R17.3 after importing the CBR
 span weights, and RT-R7.9 supplies CBR-R17.5--CBR-R17.6 after importing the
 CBR amplitude cap.
 
-## 9. Remaining Gate B Debts
+## 9. Translation Lemma T7 — Exact Coprime Quotient Identification
 
-1. Identify the RT-R2 scalar quotient with RE-R1's explicit physical
-   character, including the root convention.
-2. Relate RE-R2 filtered monodromy splitting to the transfer circuit by an
-   explicit functor rather than a shared scalar residue.
-3. Prove the full $d=1$ comparison between RE-R4's two-relation Laurent
-   quotient and the RT-R2 repayment quotient.
-4. Record the exact reconstruction map from the signed RT-R4 boundary pair
-   to the legal source and state which positive-cone claims fail to transfer.
-5. Keep RBN-R12d's reduced $D_0$ blocks separate from the full
-   augmentation/cofactor quotient of RT-R6.
-Gate B remains open.
+**Status: Proved from RE-R4 and the $d=1$ specialization of RT-R2.**
+
+When $d=1$, the RT sheet relation $S=1$ gives
+
+```math
+\mathscr K_1=\mathbb Z[Y,Y^{-1}]/(Y^u-2),
+\qquad
+h=2Y^z-3.
+```
+
+Since $n=u+z$, one has
+
+```math
+Y^n-3=Y^zY^u-3\equiv2Y^z-3=h\pmod{Y^u-2}.
+```
+
+Therefore the two quotient presentations agree exactly:
+
+```math
+\boxed{
+\mathscr K_1/h\mathscr K_1
+\cong
+\mathbb Z[Y,Y^{-1}]/(Y^u-2,Y^n-3)
+=\mathscr K_{n,u}.}
+```
+
+Both scalar evaluations send $Y$ to the unique class satisfying
+$Y^u=2$ and $Y^n=3$ modulo $D$, so their Knight units agree independently
+of the chosen Bézout presentation. This identifies RE-R4's arithmetic
+quotient with RT-R2, but RE-R4's finite-support relation lattices remain a
+separate refinement because RT-R2 states no legal or conformal realization
+theorem.
+
+## 10. Translation Lemma T8 — Boundary Reconstruction And Cone Boundary
+
+**Status: Proved by RT-R4, with the $d=1$ polynomial normalization fixed by
+CBR-R2.14.**
+
+For every positive-$D$ row, RT-R4 reconstructs a sheet representative from
+its two signed boundaries:
+
+```math
+V=J_YQ_Y-2J_SQ_S,
+\qquad
+(Q_Y,Q_S)=((Y-1)V,(S-1)V).
+```
+
+The pair is in the image exactly when
+
+```math
+(S-1)Q_Y=(Y-1)Q_S.
+```
+
+Thus no information is lost by retaining the compatible pair. When $d=1$,
+$Q_S=0$, $J_Y(Y-1)=1$ in $\mathbb Z[Y]/(Y^u-2)$, and T4 identifies $Q_Y$
+with the quotient class of $Q_L^\partial$. The term
+$-d_0(Y^u-2)$ in CBR-R2.14 selects the degree-$<u$ polynomial representative
+used by the legality decoder.
+
+This is an exact integral reconstruction, not a cone isomorphism. The maps
+$Y-1$ and $S-1$ are signed differences, so positivity, support, valuation,
+and legal-source realizability cannot be inferred independently from either
+component. CBR-R2 and CBR-R3 therefore remain representative refinements.
+
+## 11. Translation Lemma T9 — CRF Endpoint Derivative
+
+**Status: Proved directly from T3; this recovers CRF-R50.**
+
+On a coprime row, write the lifted-height character in Knight order as
+
+```math
+\mathcal P_L(Y)=\sum_{r=0}^{u-1}Y^{-r-uH_r}.
+```
+
+On every maximal constant-height run $[a_j,b_j]$ of height $h_j$,
+
+```math
+(1-Y^{-1})
+\sum_{r=a_j}^{b_j}Y^{-r-uh_j}
+=Y^{-a_j-uh_j}-Y^{-(b_j+1)-uh_j}.
+```
+
+Summing the runs gives the complete CRF-R50 endpoint formula, including the
+cyclic closing endpoint. Since a prime dividing both $\gamma-1$ and $D$
+would force $2\equiv\gamma^u\equiv1$, one has
+$\gcd(\gamma-1,D)=1$. Multiplication by $1-\gamma^{-1}$ therefore preserves
+the vanishing criterion. CRF-R50 is a direct endpoint corollary of the
+lifted-height character; its pre-collection token count remains its stated
+representative-level complexity measure.
+
+## 12. Negative Translation T10 — Reduced Blocks Are Not Full Sheets
+
+**Status: Proved by comparing RBN-R12d with RT-R2 and RT-R6.**
+
+For $d>1$, RBN-R12d decomposes multiplication by $2X^z-3$ into $d$
+independent reduced blocks and obtains
+
+```math
+\operatorname{coker}(m_{2X^z-3})
+\cong(\mathbb Z/D_0\mathbb Z)^d,
+\qquad
+|\det|=D_0^d.
+```
+
+RT-R2 instead retains the sheet coordinate and has one cyclic cokernel of
+order
+
+```math
+D=D_0S_d.
+```
+
+RT-R6 identifies the missing part as the augmentation--cofactor extension
+
+```math
+0\longrightarrow\mathbb Z/S_d\mathbb Z
+\longrightarrow\mathbb Z/D\mathbb Z
+\longrightarrow\mathbb Z/D_0\mathbb Z
+\longrightarrow0.
+```
+
+The determinant and cokernel structures are different, so RBN-R12d is not a
+coordinate realization of the RT sheet quotient. It remains a negative
+boundary result recording exactly what immediate residue-class folding
+forgets.
+
+## 13. Closed Non-Compression Decisions
+
+The following former debts close by retaining distinct source semantics:
+
+1. **RE-R1 and RE-R6.** T1 and RE-R5 transport the physical obstruction to
+   the mechanical class on the legal-bridge overlap, and RE-R6 already proves
+   equality of the scalar coordinates. RE-R1 still applies to every rooted
+   word and retains the distinguished bounded carry; it remains separate.
+2. **RE-R2.** Integral unipotent splitting is equivalent to $D\mid\rho(w)$
+   by its own direct conjugacy calculation. No transfer-circuit functor is
+   needed to state that shared vanishing criterion, and none is claimed.
+   Filtered integral splitting remains a separate representative refinement.
+3. **RE-R4.** T7 identifies its quotient exactly with RT-R2 at $d=1$, while
+   its finite-support relation lattices and legal-inverse warning remain
+   separate.
+4. **RT-R4, CBR-R2, and CBR-R3.** T4 and T8 prove the common boundary class
+   and exact reconstruction. The CBR legality decoder, valuation formulas,
+   nested layers, and Green ledgers remain separate representative geometry.
+5. **RBN-R12d.** T10 proves non-equivalence to the full sheet quotient; it is
+   retained as a negative boundary.
+
+Every pilot disposition now has either a proved direct translation/corollary
+pointer or an explicit non-compression reason. Gate B is closed. Gate C must
+still audit the proposed four-family statements as statements, rather than
+assuming that grouping proved a new theorem.

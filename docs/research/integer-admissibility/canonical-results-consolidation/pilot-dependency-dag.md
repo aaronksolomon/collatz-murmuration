@@ -79,3 +79,8 @@ proof imports CRF-R46, which is not part of the narrow pilot.
 The graph remains provisional until every edge into a proposed `IA-R*` node
 has either a proved translation lemma or an explicit retained-separate
 annotation in the final pilot audit.
+
+Nodes marked `Retained separate`, `Representative refinement`, or `Negative
+boundary` in the crosswalk remain members of the proposed canonical list.
+Their arrows record dependency or family placement; they do not assert that
+RT absorbs their full statements.
