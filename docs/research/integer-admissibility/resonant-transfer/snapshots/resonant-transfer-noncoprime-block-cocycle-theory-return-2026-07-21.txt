@@ -1,0 +1,973 @@
+# A block-cocycle reorganization of the noncoprime branch
+
+IA State Packet 03 treats the Resonant Extension as the accepted organizing framework, while explicitly leaving the noncoprime cyclotomic cofactor and heterogeneous multi-defect cancellation open. It also warns that the common obstruction class does not transport signs, positivity, support, locality, or representative complexity between the bridge, Knight, and address realizations.   
+
+The strongest reorganization suggested by the proved identities is:
+
+> **The noncoprime problem is a legal lifting problem in a twisted augmentation extension.**
+> The geometric cofactor is the obstruction to gluing reduced block extensions around the block circle. Cyclotomic factors are spectral pieces of that single gluing module. Carry data are the integral gauges implementing the gluing. The genuinely difficult information is the legal representative language from which those gauges must arise.
+
+This perspective produces several fairly strong algebraic theorems that appear derivable directly from the accepted formulas.
+
+---
+
+## 1. Blocking is functorial for the Resonant Extension
+
+Partition a rooted word cyclically into (m) consecutive blocks
+[
+W_0,\ldots,W_{m-1},
+\qquad
+|W_j|=n_j,\quad |W_j|*1=u_j,
+]
+and put
+[
+U_j=2^{n_j},\qquad V_j=3^{u_j}.
+]
+Write each block map as
+[
+U_jT*{W_j}(x)=V_jx+\rho_j.
+]
+
+At the block boundaries an orbit must satisfy
+[
+U_jx_{j+1}-V_jx_j=\rho_j,\qquad j\pmod m.
+]
+Let (B_{\mathcal P}) be this cyclic block matrix.
+
+### Blocked Resonant Extension theorem
+
+The following should be promotable as a direct blocking form of RE-R1–RE-R2:
+
+[
+\det B_{\mathcal P}
+===================
+
+(-1)^{m-1}
+\left(
+\prod_jU_j-\prod_jV_j
+\right)
+=======
+
+(-1)^{m-1}(2^n-3^u).
+]
+
+Moreover,
+[
+\operatorname{SNF}(B_{\mathcal P})
+==================================
+
+\operatorname{diag}(1,\ldots,1,D),
+\qquad D=2^n-3^u.
+]
+
+A short proof of the Smith assertion is available. For every (k<m), there is a (k\times k) minor that is a pure power of (2), obtained from (k) forward block coefficients (U_j), and another that is a pure power of (3), obtained from (k) diagonal coefficients (V_j). Hence every proper determinantal divisor is (1); the determinant supplies the last invariant.
+
+Boundary-dependent unipotent gauges act by
+[
+\rho_j\longmapsto
+\rho_j+V_jc_j-U_jc_{j+1}.
+]
+Thus the blocked source vector is a cocycle modulo block coboundaries, and
+[
+[\rho]\in\operatorname{coker}B_{\mathcal P}\cong\mathbb Z/D\mathbb Z
+]
+is exactly the global extension obstruction. Vanishing means that all block extensions can be split simultaneously using integral boundary representatives.
+
+This is the natural multi-object version of the triangular splitting in RE-R2 and the exact block composition law in CRF-R24.  
+
+After inverting (6), which does not change the (D)-torsion, the equal-block operator below becomes a rank-one local-system coboundary on a circle. That makes the cocycle terminology literal rather than metaphorical.
+
+---
+
+## 2. Equal repeated blocks and the augmentation–cofactor exact sequence
+
+Now take
+[
+n=dn_0,\qquad u=du_0,\qquad
+U=2^{n_0},\qquad V=3^{u_0},
+]
+with
+[
+D_0=U-V,\qquad
+D=U^d-V^d=D_0S_d,
+]
+and
+[
+S_d=\sum_{j=0}^{d-1}U^jV^{d-1-j}.
+]
+
+Let (P) be cyclic block shift:
+[
+(Px)*j=x*{j+1},
+]
+and define
+[
+B=UP-VI.
+]
+
+Equivalently, in the cyclic group ring
+[
+\Lambda_d=\mathbb Z[\tau]/(\tau^d-1),
+]
+the operator is multiplication by
+[
+b=U\tau-V.
+]
+
+### Augmentation–cofactor theorem
+
+Let
+[
+\epsilon:\Lambda_d\to\mathbb Z,\qquad \epsilon(\tau)=1,
+]
+and let (I=\ker\epsilon=(\tau-1)\Lambda_d). Then there is an exact sequence
+[
+0
+\longrightarrow
+I/bI
+\longrightarrow
+\Lambda_d/b\Lambda_d
+\xrightarrow{\ \epsilon\ }
+\mathbb Z/D_0\mathbb Z
+\longrightarrow0,
+]
+with
+[
+\Lambda_d/b\Lambda_d\cong\mathbb Z/D\mathbb Z
+]
+and
+[
+I/bI\cong\mathbb Z/S_d\mathbb Z.
+]
+
+The key point is that if (bf\in I), then
+[
+0=\epsilon(bf)=D_0\epsilon(f),
+]
+so (f\in I). Hence the kernel really is (I/bI), without a saturation correction.
+
+Under the identification with (\mathbb Z/D\mathbb Z),
+[
+[\tau-1]
+\longmapsto
+VU^{-1}-1
+=========
+
+-D_0U^{-1}.
+]
+It therefore has order (S_d), so a single adjacent block difference generates the entire cofactor module.
+
+This yields the intrinsic interpretation
+[
+S_d
+===
+
+\left|\det(B|_{I})\right|.
+]
+Over (\mathbb C),
+[
+\det(B|_I)
+==========
+
+\prod_{\substack{\zeta^d=1\\zeta\ne1}}
+(U\zeta-V),
+]
+and hence
+[
+S_d
+===
+
+\prod_{\substack{e\mid d\e>1}}
+\Phi_e(U,V).
+]
+
+Thus:
+
+* the **geometric cofactor** is the determinant on augmentation-zero block modes;
+* the **cyclotomic cofactors** are its character factors;
+* the **cokernel cofactor** is (I/bI);
+* the **carry interpretation** below is integral solvability in this same module.
+
+CRF-R48–CRF-R53 already provide the corresponding weighted loss and cyclotomic formulas. 
+
+### The reduced blocks are not independent global obstructions
+
+Abstractly, RBN-R12 gives the local module
+[
+(\mathbb Z/D_0\mathbb Z)^d
+\cong
+\Lambda_d/D_0\Lambda_d.
+]
+But
+[
+U\tau-V
+=======
+
+D_0+U(\tau-1).
+]
+
+So the full block operator is not “(d) reduced blocks plus an appended cofactor.” It is the diagonal reduced operator deformed by the cyclic difference (U(\tau-1)). On the constant mode this remains (D_0); on every nonconstant mode, (D_0) is replaced by (U\zeta-V). This replacement, not a direct sum, produces (S_d).
+
+Modulo (D_0),
+[
+B\equiv U(P-I).
+]
+Since (U) is a unit modulo (D_0),
+[
+\operatorname{coker}\bigl(B\bmod D_0\bigr)
+\cong
+\operatorname{coker}(P-I)
+\cong
+\mathbb Z/D_0\mathbb Z,
+]
+with augmentation as the quotient map. Thus the (d) reduced residues have only one gauge-invariant combination after block-boundary representatives are allowed to vary: their total augmentation.
+
+The RBN decomposition into (d) reduced cokernels and its failure to control the full cofactor are recorded explicitly in the packet. 
+
+---
+
+## 3. An intrinsic nonsplitting phenomenon
+
+The exact sequence above splits precisely when
+[
+\gcd(D_0,S_d)=1.
+]
+But
+[
+S_d\equiv dV^{d-1}\pmod{D_0},
+]
+and (\gcd(V,D_0)=1), so
+[
+\boxed{\gcd(D_0,S_d)=\gcd(D_0,d).}
+]
+
+Therefore:
+
+[
+0\to\mathbb Z/S_d\to\mathbb Z/D\to\mathbb Z/D_0\to0
+]
+splits if and only if
+[
+\gcd(D_0,d)=1.
+]
+
+This gives a precise tame/wild division.
+
+* When (\gcd(D_0,d)=1), the reduced augmentation obstruction and the cofactor obstruction may be separated by CRT, although such a separation is still not naturally compatible with all legal representatives.
+* When a prime (p) divides both (D_0) and (d), the local and cofactor parts form an intrinsically nonsplit (p)-primary extension. No canonical coordinate system can separate them without choosing representative lifts.
+
+At such a prime, LTE gives
+[
+v_p(D)=v_p(D_0)+v_p(d),
+\qquad
+v_p(S_d)=v_p(d).
+]
+The extra (p)-depth is not another independent cyclotomic test; it is the higher extension depth of the same class.
+
+This appears to be an important reason that a purely “reduced block plus separate resultant” formulation can become misleading.
+
+---
+
+## 4. The cofactor is exactly a periodic carry-solvability condition
+
+Define the block weight functional
+[
+\Theta(\delta)
+==============
+
+\sum_{j=0}^{d-1}
+U^jV^{d-1-j}\delta_j.
+]
+
+CRF-R48 is exactly such a functional applied to the reduced block losses:
+[
+\Delta(L)=\Theta\bigl(\Delta_0(K^{(0)}),\ldots,\Delta_0(K^{(d-1)})\bigr).
+]
+
+After subtracting a repeated background, CRF-R49 asks for
+[
+S_d\mid\Theta(\delta).
+]
+
+There is a more intrinsic formulation that does not require choosing a defect polynomial.
+
+### Cofactor carry theorem
+
+For (\delta\in\mathbb Z^d), the following are equivalent:
+
+[
+S_d\mid\Theta(\delta);
+]
+
+[
+\text{there exists }m\in\mathbb Z^d
+\text{ satisfying }
+Um_{j+1}-Vm_j=D_0\delta_j;
+]
+
+[
+m_r:=
+\frac{1}{S_d}
+\sum_{j=0}^{d-1}
+U^jV^{d-1-j}\delta_{r+j}
+\quad
+\text{is integral for every }r.
+]
+
+The integral solution (m), when it exists, is unique.
+
+Indeed,
+[
+B m=D_0\delta
+]
+is integrally solvable exactly when
+[
+D\mid D_0\Theta(\delta),
+]
+which is equivalent to
+[
+S_d\mid\Theta(\delta).
+]
+
+The rotating weighted averages satisfy the exact recurrence
+[
+\boxed{
+Um_{r+1}=Vm_r+D_0\delta_r.
+}
+]
+
+Because (\gcd(U,V)=1), there are then unique integral carries (h_r) with
+[
+\boxed{
+m_r-\delta_r=Uh_r,
+\qquad
+m_{r+1}-\delta_r=Vh_r.
+}
+]
+
+Equivalently,
+[
+m_{r+1}-m_r=-D_0h_r,
+\qquad
+\sum_{r=0}^{d-1}h_r=0.
+]
+
+Every block defect is therefore subject to two mixed-radix pins:
+[
+\boxed{
+\delta_r\equiv m_r\pmod U,
+\qquad
+\delta_r\equiv m_{r+1}\pmod V.
+}
+]
+
+This is the cofactor analogue of the CRT pins and correction circuits appearing in the canonical-boundary theory. It is also invariant under changing the repeated background: adding a constant to every (\delta_j) adds the same constant to every (m_j) and leaves (h) unchanged.
+
+So the canonical background-independent object is not (f(Y)) itself, but the cyclic carry profile (h).
+
+---
+
+## 5. Complete normal form for heterogeneous cancellation
+
+Fix a block origin and let
+[
+k=\frac{\Theta(\delta)}{S_d}.
+]
+Then
+[
+S_d\mid\Theta(\delta)
+]
+if and only if there are unique integers (g_0,\ldots,g_{d-2}) such that
+[
+\delta_0=k-Ug_0,
+]
+[
+\delta_j
+========
+
+k+Vg_{j-1}-Ug_j,
+\qquad 1\le j\le d-2,
+]
+[
+\delta_{d-1}=k+Vg_{d-2}.
+]
+
+In vector form,
+[
+\boxed{
+\delta
+======
+
+k\mathbf1
++
+\sum_{j=0}^{d-2}
+g_j\left(Ve_{j+1}-Ue_j\right).
+}
+]
+
+A proof uses the rational-root theorem. The polynomial
+[
+\sum_{j=0}^{d-1}(\delta_j-k)Y^j
+]
+vanishes at (Y=U/V), so the primitive polynomial (VY-U) divides it in (\mathbb Z[Y]). Reading coefficients gives the displayed carry chain.
+
+This is a complete classification of algebraic heterogeneous cofactor cancellation:
+
+> **Every heterogeneous cancellation is generated by adjacent mixed-radix carries**
+> [
+> -U\quad\text{in one block},\qquad +V\quad\text{in the next}.
+> ]
+
+The unresolved issue is not generation of the integer relation lattice. It is **legal conformal generation**: whether such moves can be realized by actual legal reduced bridges, with all intermediate representative, positivity, and primitivity conditions intact. That distinction aligns with the packet’s warning that no legal conformal generation theorem is known. 
+
+---
+
+## 6. A strong nonvanishing theorem: the defect-oscillation gap
+
+Because the coefficients defining every (m_r) are positive and sum to (S_d),
+[
+\min_j\delta_j\le m_r\le\max_j\delta_j.
+]
+If (\delta) is nonconstant, every such weighted average lies strictly between its minimum and maximum.
+
+But if some carry (h_r\ne0), then
+[
+|m_r-\delta_r|
+==============
+
+U|h_r|
+\ge U.
+]
+
+Hence:
+
+### Defect-oscillation theorem
+
+[
+\boxed{
+S_d\mid\Theta(\delta)
+\quad\Longrightarrow\quad
+\delta\text{ is constant}
+\ \text{or}
+\max_j\delta_j-\min_j\delta_j>U.
+}
+]
+
+Since all defects are integral, the second alternative gives
+[
+\max_j\delta_j-\min_j\delta_j\ge U+1.
+]
+
+More quantitatively,
+[
+|h_r|
+\le
+\left\lfloor
+\frac{\max\delta-\min\delta}{U}
+\right\rfloor.
+]
+
+Consequences include:
+
+1. If the relevant legal reduced-block defect spectrum has diameter (<U), the cofactor forces all block defects to be equal.
+
+2. If its diameter is (<2U), every carry lies in
+   [
+   h_r\in{-1,0,1}.
+   ]
+   The entire heterogeneous branch reduces to a finite carry grammar.
+
+3. Every genuine heterogeneous survivor must exhibit a large blockwise defect excursion on the natural scale (2^{n_0}). This is a concrete nonvanishing interface for Green-loss, support-budget, or cylinder arguments.
+
+### The (d=2) sharpening
+
+For two blocks,
+[
+S_2=U+V
+]
+and
+[
+S_2\mid V\delta_0+U\delta_1
+\quad\Longleftrightarrow\quad
+\delta_0\equiv\delta_1\pmod{U+V}.
+]
+
+Thus
+[
+\boxed{
+\delta_0=\delta_1
+\quad\text{or}\quad
+|\delta_1-\delta_0|\ge U+V.
+}
+]
+
+The two-block case is therefore substantially more rigid than the general oscillation theorem suggests.
+
+---
+
+## 7. Why a stronger unconditional statement fails
+
+The carry normal form identifies the structured exceptional families that any stronger theorem must address.
+
+### Constant or isodefect families
+
+A constant defect vector
+[
+\delta_j=k
+]
+always satisfies the cofactor condition. If the actual blocks are identical, the full word is a proper power and least-period primitivity excludes it; this is the mechanism already used for repeated mechanical words. 
+
+But equal scalar defect does **not** by itself imply equal legal blocks. Distinct legal bridges could conceivably share the same loss or rooted numerator. Such isodefect heterogeneity is invisible to the geometric and cyclotomic cofactor. It requires additional cylinder, carry, or injectivity information.
+
+### Elementary adjacent-carry families
+
+For any baseline (k), a tuple containing
+[
+k-U
+\quad\text{in block }j,
+\qquad
+k+V
+\quad\text{in block }j+1,
+]
+and (k) elsewhere satisfies the cofactor condition exactly, provided these values are legal. This is the primitive heterogeneous algebraic exception.
+
+More complicated exceptions are superpositions of these adjacent carries. Therefore an unconditional statement of the form
+
+[
+\text{“heterogeneous block defects never cancel”}
+]
+
+is false at the level of the integer relation lattice. The theorem that could still be true is:
+
+[
+\text{“the legal reduced-block defect language contains no nonzero carry cycle.”}
+]
+
+That is a much sharper and more representative-sensitive claim.
+
+---
+
+## 8. Reduced classes do not determine the cofactor—even remotely
+
+There is a precise secondary-obstruction formula.
+
+Let an actual block source vector be written
+[
+c=r+D_0\ell,
+]
+where (r) is a chosen system of representatives of the reduced classes modulo (D_0).
+
+Since
+[
+U^jV^{d-1-j}\equiv V^{d-1}\pmod{D_0},
+]
+the local compatibility condition is
+[
+D_0\mid\Theta(r)
+\quad\Longleftrightarrow\quad
+\sum_jr_j\equiv0\pmod{D_0}.
+]
+
+Once this holds, define
+[
+\beta(r)
+========
+
+\frac{\Theta(r)}{D_0}
+\pmod{S_d}.
+]
+Then
+[
+\boxed{
+D\mid\Theta(c)
+\quad\Longleftrightarrow\quad
+\beta(r)+\Theta(\ell)\equiv0\pmod{S_d}.
+}
+]
+
+This is the natural Bockstein or secondary gluing class associated with the augmentation–cofactor exact sequence.
+
+It also proves a strong negative result:
+
+### Surjectivity of unrestricted representative lifts
+
+For fixed reduced classes (r), unrestricted integer lifts realize every cofactor class modulo (S_d).
+
+Indeed, varying only (\ell_0) changes the secondary class by
+[
+V^{d-1}\ell_0,
+]
+and (V^{d-1}) is a unit modulo (S_d).
+
+Therefore:
+
+> **No theorem based only on the vector of reduced cokernel classes can control the cofactor.**
+
+Legality must severely restrict the allowed integer representatives. Those restrictions are not an auxiliary complication; they are the whole possible source of a cofactor obstruction.
+
+At wild primes (p\mid\gcd(D_0,d)), the nonsplit exact sequence shows that even the separation into “primary reduced class” and “secondary cofactor class” intrinsically depends on a section.
+
+---
+
+## 9. Cylinder pairs give a representative-aware block cocycle
+
+For each reduced block (W_j), let
+[
+\mathcal C(W_j)=(R_j,H_j)
+]
+be its least binary cylinder residue and least ternary endpoint. The exact cylinder composition laws are already available in CRF-R24–CRF-R26. 
+
+Suppose (X_j) is an actual positive integer boundary coordinate following (W_j). Then for a unique (t_j\ge0),
+[
+X_j=R_j+Ut_j.
+]
+Affine block transport gives
+[
+X_{j+1}=H_j+Vt_j.
+]
+But (X_{j+1}) must also enter the next block in its cylinder:
+[
+X_{j+1}=R_{j+1}+Ut_{j+1}.
+]
+
+Hence the block lifts satisfy
+[
+\boxed{
+Ut_{j+1}-Vt_j
+=============
+
+H_j-R_{j+1}.
+}
+]
+
+Define the block contact cocycle
+[
+c_j=H_j-R_{j+1}.
+]
+Then
+[
+Bt=c.
+]
+
+Moreover, since
+[
+\rho_j=UH_j-VR_j,
+]
+one has
+[
+\rho=BR+Uc,
+]
+and therefore
+[
+\boxed{
+[\rho]=U[c]\in\operatorname{coker}B.
+}
+]
+
+Because (U) is a unit modulo (D), the affine source and the contact source carry exactly the same obstruction class.
+
+This is a more representative-sensitive coordinate than the reduced defect vector:
+
+* (R_j,H_j) retain the actual cylinder section;
+* (t_j\ge0) retains positive lift information;
+* (Bt=c) retains global block compatibility;
+* least period and canonical-root requirements remain separate legal constraints.
+
+It also clarifies an apparent tension with WU-R19. WU-R19 proves phasewise lift-zero and zero fine carry on the final hypothetical-cycle branch.  But a coarse block lift
+[
+t_j=\frac{X_j-R(W_j)}{U}
+]
+can still be positive: the least residue for the full length-(n) word is not the least residue for a length-(n_0) block. In other words:
+
+> **Blocking and canonical representative selection do not commute.**
+
+The cyclotomic cofactor can live precisely in this nonfunctoriality of least representatives, even when the fine-scale canonical carries vanish.
+
+---
+
+## 10. Cyclotomic factors are tame character coordinates; wild primes require jets
+
+The cyclotomic resultants in CRF-R53 are natural when the block-shift representation is semisimple. They are not always the best integral coordinates.
+
+Let
+[
+q=UV^{-1}\in\mathbb Z_p^\times
+]
+and suppose (p\mid S_d). Put
+[
+e=\operatorname{ord}_p(q).
+]
+Then (e\mid d).
+
+For
+[
+f(Y)=\sum_{j=0}^{d-1}\delta_jY^j,
+]
+group coefficients by their index modulo (e):
+[
+f(Y)
+====
+
+\sum_{r=0}^{e-1}
+Y^r f_r(Y^e),
+\qquad
+f_r(Z)=\sum_\ell\delta_{r+e\ell}Z^\ell.
+]
+
+Set
+[
+\eta=q^e-1.
+]
+Then the exact binomial expansion gives
+[
+f(q)
+====
+
+\sum_{r=0}^{e-1}
+q^r
+\sum_{m\ge0}
+M_{r,m}\eta^m,
+]
+where
+[
+M_{r,m}
+=======
+
+\sum_\ell
+\binom{\ell}{m}\delta_{r+e\ell}.
+]
+
+If
+[
+N=v_p(S_d),
+\qquad
+a=v_p(\eta),
+]
+then modulo (p^N) only
+[
+m<\left\lceil\frac Na\right\rceil
+]
+can contribute.
+
+This yields an exact **character–jet decomposition**:
+
+* The (m=0) terms are the ordinary tame character projections.
+* The (m\ge1) terms are higher binomial moments describing the nilpotent thickening of that character at a ramified prime.
+
+When (p\nmid d), LTE gives (N=a), so only (m=0) survives. This is the semisimple regime in which separate cyclotomic/resultant coordinates are especially natural.
+
+When (p\mid d), higher jets can occur. In the particularly important local/cofactor overlap
+[
+p\mid D_0,\qquad p\mid d,
+]
+one has (e=1),
+[
+q=1+\frac{D_0}{V},
+\qquad
+v_p(S_d)=v_p(d),
+]
+and
+[
+f(q)
+====
+
+\sum_{m\ge0}
+\left(
+\sum_j\binom jm\delta_j
+\right)
+\left(\frac{D_0}{V}\right)^m.
+]
+
+Thus the natural wild coordinates are the augmentation moment
+[
+\sum_j\delta_j,
+]
+the first binomial moment
+[
+\sum_jj\delta_j,
+]
+and only finitely many higher moments. Individual cyclotomic components have coalesced into a nonsemisimple augmentation filtration.
+
+This explains why zero component resultants can correctly identify exact cyclotomic support while still failing to describe the integral gluing behavior; the packet already distinguishes these two roles. 
+
+---
+
+## 11. Strongest natural theorem targets
+
+The algebra above suggests a fairly focused theorem program.
+
+### A. Block-functorial Resonant Extension
+
+Formalize blocking and refinement as natural maps between the physical, odd-phase, bridge, and block-boundary extension complexes. The main statements—blocked SNF, gauge action, and invariance of the (D)-class—appear elementary enough to prove without new computation.
+
+This would give an exact meaning to “the same obstruction at every scale” while explicitly acknowledging that canonical sections and carries change under blocking.
+
+### B. Legal narrow-spectrum theorem
+
+For a reduced row, let
+[
+\mathscr D
+==========
+
+{\Delta_0(K):K\text{ is a legal reduced bridge in the relevant class}}.
+]
+
+If one can prove
+[
+\operatorname{diam}\mathscr D<U,
+]
+perhaps only on a cycle-facing low-height or low-support subclass, then the oscillation theorem forces every cofactor-admissible tuple to be isodefect.
+
+The remaining theorem would be an **isodefect synchronization theorem**:
+
+> Legal blocks of equal defect that occur in one positive block-contact circuit must have the same relevant cylinder or extension decoration.
+
+Identical decorated blocks would then give a proper power and be excluded by least-period primitivity. Equal scalar defect without such synchronization is the principal structured exception.
+
+### C. Legal carry-jump exclusion
+
+If the legal spectrum is not narrow, every heterogeneous cancellation contains a nonzero carry and hence an excursion exceeding (U). The right question is then not whether a resultant is nonzero, but whether a jump
+[
+\Delta_0(K')-\Delta_0(K)
+========================
+
+Vh_{\mathrm{in}}-Uh_{\mathrm{out}}
+]
+can coexist with:
+
+* the exact Green/loss budget;
+* the block cylinder pins;
+* positive block lifts;
+* the full modulo-(2D) representative refinement;
+* least period.
+
+This could convert cofactor cancellation into a local forbidden-motif theorem.
+
+### D. Wild character–jet nonvanishing
+
+At each (p\mid d), first determine the tame order (e=\operatorname{ord}_p(U/V)), then test the short sequence of binomial moments required by the character–jet expansion.
+
+A plausible legal theorem would say that the first nonzero legal moment cannot be repaid at the required (p)-depth. This is more intrinsic than separately comparing several cyclotomic resultants that share a ramified prime.
+
+### E. The (d=2) branch as a separate theorem
+
+For (d=2), heterogeneous defects must differ by a multiple of (U+V), and the half-period cut is also the only equal-block cut lying asymptotically inside the reciprocal central band. The packet’s reciprocal-band theorem supplies exact cylinder pairs on such central cuts for sufficiently large rows. 
+
+This makes the two-block branch a particularly promising place to combine:
+
+[
+\delta_0\equiv\delta_1\pmod{U+V}
+]
+with exact mutual cylinder-pair gluing.
+
+---
+
+## 12. Tractable exact explorations
+
+The following computations would test sharply formulated mathematical questions rather than search blindly for cycles.
+
+1. **Legal carry graph.**
+   For a fixed reduced row, enumerate legal block defects (\mathscr D). Make a directed graph whose states are possible cofactor averages (m), with an edge (m\to m') labeled by (\delta\in\mathscr D) when
+   [
+   m-\delta=Uh,\qquad m'-\delta=Vh
+   ]
+   for an integer (h). Cofactor-admissible (d)-tuples are exactly length-(d) closed walks. The question is whether every closed walk is constant or corresponds to a proper power.
+
+2. **Isodefect collision audit.**
+   Group legal reduced bridges by (\Delta_0), then refine by
+   [
+   (\Delta_0,R,H),\qquad
+   (\Delta_0,\rho,R,H),
+   ]
+   and by compressed carry data. The question is whether scalar collisions disappear after a small natural decoration is added.
+
+3. **Elementary carry realizability.**
+   Test whether the legal defect spectrum contains the basic relation
+   [
+   (k-U,\ k+V)
+   ]
+   or short superpositions of adjacent carry moves. This directly tests the structured exceptions that defeat a universal noncancellation theorem.
+
+4. **Wild moment depth.**
+   For rows with (p\mid d), compute only the finitely many binomial moments required by
+   [
+   m<\left\lceil
+   \frac{v_p(S_d)}{v_p(q^e-1)}
+   \right\rceil.
+   ]
+   The question is whether legality kills the obstruction at augmentation, first moment, or a later jet.
+
+5. **Representative-lift image.**
+   Fix a vector of reduced classes modulo (D_0), enumerate only the legal representatives of those classes, and determine their image in (\mathbb Z/S_d). Unrestricted representatives hit every class; the mathematical issue is whether the legal image omits zero.
+
+---
+
+## Synthesis
+
+The geometric sum, cyclotomic factors, defect polynomial, resultant divisibilities, cokernel, and Fourier characters are not competing explanations. They are different shadows of the same augmentation-zero block extension:
+
+[
+\boxed{
+0
+\longrightarrow
+\mathbb Z/S_d
+\longrightarrow
+\mathbb Z/D
+\longrightarrow
+\mathbb Z/D_0
+\longrightarrow0.
+}
+]
+
+What is not captured by this abstract sequence is the legal section:
+
+[
+\text{reduced bridge}
+\longmapsto
+(\Delta_0,\rho,R,H,\text{carry and lift representatives}).
+]
+
+The strongest exact new conclusions are:
+
+[
+\boxed{
+S_d\mid\Theta(\delta)
+\iff
+B m=D_0\delta
+\text{ has an integral periodic solution};
+}
+]
+
+[
+\boxed{
+\delta\text{ cofactor-admissible}
+\iff
+\delta
+======
+
+k\mathbf1+
+\sum_jg_j(Ve_{j+1}-Ue_j);
+}
+]
+
+[
+\boxed{
+\delta\text{ heterogeneous}
+\Longrightarrow
+\operatorname{osc}(\delta)>U;
+}
+]
+
+and
+
+[
+\boxed{
+\text{reduced classes alone permit every cofactor class under unrestricted lifts.}
+}
+]
+
+Thus the unresolved noncoprime mathematics can be stated quite narrowly:
+
+> Determine whether the legal decorated reduced-block language admits a nonconstant mixed-radix carry cycle, and, if it does, classify the isodefect, adjacent-carry, and ramified character–jet families that realize it.
+
+That formulation retains both sides the packet requires: a strong genuine nonvanishing mechanism—the oscillation/carry gap—and explicit structured exceptional families explaining why unrestricted heterogeneous noncancellation is false.

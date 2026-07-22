@@ -1,0 +1,867 @@
+## Conclusion
+
+State Packet 03 explicitly limits RE-R6 to identification of a common (D)-torsion obstruction class: it does not transfer sign, support, positivity, locality, or representative complexity.  The packet’s accepted results nevertheless contain the ingredients for a stronger representative-level statement.
+
+The most natural exact theorem is a **carry-completed cyclic transfer theorem**. Its central assertion is:
+
+> The canonical bridge source, the weighted carry source, the rational profile, the parity-cylinder residue profile, the canonical boundary, and the repayment vectors are related before quotienting by (D) through one exact first-order transfer equation. Green inversion, interval contraction, reciprocal cutting, CRT pinning, Knight evaluation, and noncoprime Fourier decomposition are different functorial operations on that equation.
+
+This is substantive because it retains the entire source and potential vectors. The scalar residue is only one specialization.
+
+The all-row weighted Green identity and its coprime Knight-boundary form are direct consequences of results already in the packet. The exact noncoprime extension points to one precise missing connector: an **integral sheeted Knight/repayment gluing map** that retains the (d=\gcd(n,u)) sheet index and is compatible with the legal positive cone.
+
+---
+
+# 1. The underlying object: a determinant-(D) cyclic transfer circuit
+
+Consider a cyclic first-order system
+
+[
+A_i y_{i+1}-B_i y_i=q_i,
+\qquad i\pmod m,
+]
+
+with
+
+[
+A=\prod_i A_i,\qquad B=\prod_i B_i,\qquad D=A-B.
+]
+
+For a directed interval (I=[r,s)), iteration gives the exact transfer equation
+
+[
+A_Iy_s-B_Iy_r=\Theta_I(q),
+]
+
+where
+
+[
+A_I=\prod_{i=r}^{s-1}A_i,\qquad
+B_I=\prod_{i=r}^{s-1}B_i,
+]
+
+and
+
+[
+\Theta_I(q)
+===========
+
+\sum_{j=r}^{s-1}
+\left(\prod_{i=r}^{j-1}A_i\right)
+\left(\prod_{i=j+1}^{s-1}B_i\right)q_j .
+]
+
+Three consequences are immediate.
+
+First, interval contraction is associative: contracting small intervals and then larger ones gives the same source numerators as contracting the large intervals directly.
+
+Second, a two-arc partition (U,V) gives
+
+[
+A_Uy_{\mathrm{mid}}-B_Uy_{\mathrm{in}}=\Theta_U,
+]
+
+[
+A_Vy_{\mathrm{in}}-B_Vy_{\mathrm{mid}}=\Theta_V,
+]
+
+hence
+
+[
+Dy_{\mathrm{in}}
+================
+
+B_V\Theta_U+A_U\Theta_V,
+]
+
+[
+Dy_{\mathrm{mid}}
+=================
+
+A_V\Theta_U+B_U\Theta_V.
+]
+
+These are simultaneously:
+
+* formulas for the cyclic Green inverse;
+* reciprocal two-arc closure formulas;
+* exact-return numerator formulas.
+
+Third, reducing one arc equation modulo its coprime endpoint multipliers gives
+
+[
+y_{\mathrm{mid}}
+\equiv A_U^{-1}\Theta_U\pmod{B_U},
+]
+
+[
+y_{\mathrm{in}}
+\equiv -B_U^{-1}\Theta_U\pmod{A_U}.
+]
+
+These are precisely the two mixed-radix pins. Choosing least positive representatives and writing every solution as “least representative plus modulus times a nonnegative lift” produces the pin–lift correction circuit.
+
+Thus Green inversion, reciprocal cutting, and pin–lift are not merely analogous. They are three readings of the same interval-transfer identity. The packet already proves this determinant and Smith-form persistence for the canonical contracted repayment circuit, including its two pins and multiplicative closure law.  CBR-R16 then shows that selecting the least CRT representatives produces another self-similar determinant-(D) circuit. 
+
+This suggests treating the pair
+
+[
+(\text{cyclic transfer operator},\ \text{full source vector})
+]
+
+as the primary Resonant Extension object. RE-R6 is its cokernel shadow.
+
+---
+
+# 2. Exact carry-completed Green conservation
+
+Let (j_t) be the phase of the (t)-th odd step, and abbreviate
+
+[
+R_t=R_{j_t},\qquad x_t=X_{j_t},\qquad
+s_t=2^{-L_t}.
+]
+
+Let (\widehat\kappa_t) be the odd-gap compressed carry from WU-R4, and put
+
+[
+\widetilde R_t=s_tR_t,\qquad
+\widetilde x_t=s_tx_t,\qquad
+c_t=s_t\widehat\kappa_t.
+]
+
+The legal bridge identity is
+
+[
+\gamma_t=a_t+L_t-L_{t+1}.
+]
+
+WU-R4 gives
+
+[
+2^{\gamma_t+1}R_{t+1}
+=====================
+
+3R_t+1+2^n\widehat\kappa_t.
+]
+
+Therefore
+
+[
+\begin{aligned}
+(\mathcal G_a\widetilde R)*t
+&=
+2^{a_t+1}\widetilde R*{t+1}-3\widetilde R_t\
+&=
+2^{-L_t}
+\left(
+2^{\gamma_t+1}R_{t+1}-3R_t
+\right)\
+&=
+s_t(1+2^n\widehat\kappa_t).
+\end{aligned}
+]
+
+The rational profile satisfies the same odd-step recurrence without the carry term, so
+
+[
+\boxed{
+\mathcal G_a\widetilde R
+========================
+
+s+2^nc,
+\qquad
+\mathcal G_a\widetilde x=s.
+}
+\tag{T1}
+]
+
+Consequently,
+
+[
+\boxed{
+\widetilde R-\widetilde x
+=========================
+
+2^n\mathcal G_a^{-1}c.
+}
+\tag{T2}
+]
+
+This is already a representative-level carry–Green theorem. It says that the weighted carry vector is exactly the source whose Green response moves the rational canonical profile to the integral parity-cylinder residue profile. WU-R3, WU-R5, and WU-R7 are scalar, weighted, or character projections of this fuller identity. 
+
+There is also an exact three-source decomposition. Let (\boldsymbol\alpha^{\mathrm{mech}}) denote the mechanical response, so that
+
+[
+\mathcal G_a\boldsymbol\alpha^{\mathrm{mech}}=\mathbf 1.
+]
+
+Since the packet’s Green comparison vector satisfies
+
+[
+Z=\mathcal G_a^{-1}(\mathbf1-s),
+\qquad
+\widetilde x=\boldsymbol\alpha^{\mathrm{mech}}-Z,
+]
+
+one obtains
+
+[
+\boxed{
+\widetilde R
+============
+
+## \boldsymbol\alpha^{\mathrm{mech}}
+
+\mathcal G_a^{-1}(\mathbf1-s)
++
+2^n\mathcal G_a^{-1}(s\odot\widehat\kappa).
+}
+\tag{T3}
+]
+
+The three terms are:
+
+1. mechanical response;
+2. bridge-loss response;
+3. carry correction.
+
+The first two sources already have a common superlevel decomposition: CBR-R3 states that the same nested legal height-one layers give the canonical boundary coarea expansion and the rooted Green loss.  Equation (T3) inserts the carry source into that same Green calculus.
+
+This gives a more precise interpretation of the carry:
+
+> The carry is the canonical integral source correction that makes the parity-cylinder residue section an exact integral response of the weighted Green operator.
+
+That is stronger than saying the carry has the opposite cokernel class.
+
+---
+
+# 3. The coprime Knight–boundary commuting square
+
+Assume now (\gcd(n,u)=1), so that
+
+[
+r_t=tz\bmod u
+]
+
+is a permutation. Define the polynomial transform
+
+[
+\Psi(v)(Y)
+==========
+
+\sum_{t=0}^{u-1}v_tY^{u-1-r_t}
+]
+
+in
+
+[
+\mathcal R_u=\mathbb Z[Y,Y^{-1}]/(Y^u-2),
+]
+
+and put
+
+[
+h(Y)=2Y^z-3.
+]
+
+Because
+
+[
+r_{t+1}=r_t+z-ua_t,
+]
+
+one has
+
+[
+2Y^zY^{u-1-r_{t+1}}
+\equiv
+2^{a_t+1}Y^{u-1-r_t}
+\pmod{Y^u-2}.
+]
+
+Hence the exact intertwining identity is
+
+[
+\boxed{
+h,\Psi(v)=\Psi(\mathcal G_av)
+\quad\text{in }\mathcal R_u.
+}
+\tag{T4}
+]
+
+This is the representative-level form underlying the Knight character. It is an operator identity, not an evaluation at (\gamma).
+
+Let (M=\max L), and define
+
+[
+\mathcal V_L
+============
+
+# \Psi(2^Ms)
+
+\sum_{r=0}^{u-1}2^{M-H_r^{\mathrm K}}Y^{u-1-r},
+]
+
+the positive dense canonical representative. Define the signed carry representative
+
+[
+\mathcal V_{\kappa,L}
+=====================
+
+# \Psi(2^Mc)
+
+\sum_{t=0}^{u-1}
+2^{M-L_t}\widehat\kappa_tY^{u-1-r_t}.
+]
+
+Likewise, set
+
+[
+\mathcal U_R=\Psi(2^M\widetilde R),
+\qquad
+\mathcal U_X=\Psi(2^M\widetilde x).
+]
+
+Equations (T1) and (T4) give
+
+[
+\boxed{
+h\mathcal U_R
+=============
+
+\mathcal V_L+2^n\mathcal V_{\kappa,L},
+\qquad
+h\mathcal U_X
+=============
+
+\mathcal V_L
+}
+\tag{T5}
+]
+
+in (\mathcal R_u).
+
+Here (\mathcal U_R) is integral because its coefficients are
+(2^{M-L_t}R_t). The second response is the rational canonical repayment; its integrality is the admissibility issue.
+
+Now apply the canonical boundary map. CBR-R2 defines the unimodular map (\partial_u), while CBR-R4 gives
+
+[
+Q_L^\partial
+============
+
+\partial_u\mathcal V_L
+]
+
+and
+
+[
+B_{Q_L^\partial}
+================
+
+(Y-1)B_{\mathcal V_L}.
+]
+
+Modulo (Y^u-2), (\partial_u) is multiplication by (Y-1). It therefore commutes with multiplication by (h). 
+
+Define
+
+[
+Q_{\kappa,L}^\partial
+=====================
+
+\partial_u\mathcal V_{\kappa,L}.
+]
+
+Then (T5) becomes the commuting square
+
+[
+\boxed{
+\begin{array}{ccc}
+\mathcal U_R
+&
+\xrightarrow{\ h\ }
+&
+\mathcal V_L+2^n\mathcal V_{\kappa,L}
+[2mm]
+\downarrow\partial_u
+&&
+\downarrow\partial_u
+[2mm]
+\mathcal B_R
+&
+\xrightarrow{\ h\ }
+&
+Q_L^\partial+2^nQ_{\kappa,L}^\partial ,
+\end{array}}
+\tag{T6}
+]
+
+where
+
+[
+\mathcal B_R=\partial_u\mathcal U_R.
+]
+
+The no-carry version replaces (\mathcal U_R,\mathcal B_R) by the rational canonical repayments and removes the (2^n)-terms.
+
+Several points matter.
+
+* The carry boundary (Q_{\kappa,L}^\partial) retains the full compressed carry vector: (\partial_u) is unimodular, and the known diagonal weights (2^{M-L_t}) can be divided back out.
+* The total boundary source
+  [
+  Q_L^\partial+2^nQ_{\kappa,L}^\partial
+  ]
+  always has the explicit integral repayment (\mathcal B_R).
+* The canonical boundary alone has an integral repayment precisely on the admissible branch.
+* Thus the carry is not merely homologous to the negative canonical source. It supplies an explicit integral completion of that source.
+
+This is the strongest exact transverse statement latent in the packet.
+
+---
+
+# 4. One spectral identity, several views
+
+For any coefficient ring and any (\xi) satisfying
+
+[
+\xi^u=2,
+]
+
+(T6) gives
+
+[
+\boxed{
+(2\xi^z-3)\mathcal B_R(\xi)
+===========================
+
+Q_L^\partial(\xi)
++
+2^nQ_{\kappa,L}^\partial(\xi).
+}
+\tag{T7}
+]
+
+Different choices of (\xi) recover different parts of the program without discarding the underlying polynomial identity.
+
+### Positive real place
+
+For
+
+[
+\alpha=2^{1/u},\qquad
+\eta=2^{\varepsilon/u},
+]
+
+one has
+
+[
+2\alpha^z-3
+===========
+
+# 2^{n/u}-3
+
+3(\eta-1)>0.
+]
+
+Thus
+
+[
+Q_L^\partial(\alpha)
++
+2^nQ_{\kappa,L}^\partial(\alpha)
+================================
+
+3(\eta-1)\mathcal B_R(\alpha).
+]
+
+When the carry vanishes, this is the real-place repayment identity underlying the CBR-R13 span-area law and, after choosing least CRT representatives, the exact CBR-R16 lift budget.  
+
+### Full complex Fourier family
+
+For (\zeta^u=1), take (\xi=\alpha\zeta). Then
+
+[
+2\xi^z-3
+========
+
+2^{n/u}\zeta^z-3.
+]
+
+In coprime rows, (\zeta\mapsto\zeta^z) permutes the (u)-th roots of unity. Thus the complete family of values (h(\alpha\zeta)) is exactly the spectrum of the constant-coefficient scaled repayment operator. Parseval and summation by parts applied to this family produce the CBR-R6 energy identity
+
+[
+\sum_t\bar q_{t+1}\bar\beta_t
+=============================
+
+(2^{n/u}-3)|\bar\beta|_2^2
++
+\frac32|\nabla\bar\beta|_2^2.
+]
+
+So CBR-R6 is the full Fourier-energy reading of the same polynomial repayment equation whose (\zeta=1) reading is CBR-R13. 
+
+### Modular Knight place
+
+At the Knight unit (\gamma),
+
+[
+\gamma^u\equiv2,\qquad
+\gamma^n\equiv3\pmod D,
+]
+
+and hence
+
+[
+2\gamma^z-3
+===========
+
+\gamma^n-3
+\equiv0\pmod D.
+]
+
+Equation (T7) reduces to
+
+[
+Q_L^\partial(\gamma)
++
+2^nQ_{\kappa,L}^\partial(\gamma)
+\equiv0\pmod D.
+]
+
+Up to the fixed unit and reversal connecting (\mathcal V_L) with (\mathcal P_L), this is WU-R7. If the canonical boundary is admissible, the carry character vanishes separately. The scalar Knight relation is therefore one resonant specialization of the full carry-boundary repayment equation, rather than the principal theorem itself.
+
+The roles can be summarized as follows.
+
+| Program view       | Operation on the transfer equation                                      |
+| ------------------ | ----------------------------------------------------------------------- |
+| Carry/cocycle      | Difference of the integral residue source and rational canonical source |
+| Weighted Green     | Invert the fine cyclic operator                                         |
+| Canonical boundary | Apply the commuting discrete derivative (\partial_u)                    |
+| Repayment          | Integral or rational potential of the boundary source                   |
+| Pin–lift           | Contract source-free arcs, then choose a CRT section                    |
+| Reciprocal         | Retain both endpoint equations in a two-arc contraction                 |
+| Knight character   | Evaluate the source equation at the resonant modular character          |
+| Fourier/cyclotomic | Diagonalize a repeated outer transfer circuit                           |
+
+---
+
+# 5. Pin–lift and reciprocal are local forms of repayment
+
+Once a boundary equation has been contracted to its nonzero source locations, it has the form
+
+[
+2^{\alpha_i}y_i-3^{m_{i+1}}y_{i+1}=q_{s_{i+1}}.
+]
+
+This is exactly the transfer circuit above. The determinant and Smith form remain
+
+[
+\det\mathcal C_{\mathrm{span}}=D,
+\qquad
+\operatorname{SNF}\mathcal C_{\mathrm{span}}
+============================================
+
+\operatorname{diag}(1,\ldots,1,D).
+]
+
+The two reductions of each edge give the CBR-R14 pins. Choosing the least positive CRT point (\mu_i) and writing
+
+[
+y_i=\mu_i+\mathcal N_i^{\mathrm{pin}}t_i
+]
+
+is simply choosing a fundamental-domain section of the affine integral solution torsor. Substitution necessarily gives another determinant-(D) circuit for (t). Thus the apparent self-similarity of CBR-R16 is a general transfer phenomenon, not an accident of height two.
+
+Conversely, retaining two complementary arc equations rather than reducing them modulo their coefficients gives the reciprocal cylinder pairs and the additive closure identities. WU-R20 supplies exact complementary cylinder pairs at the canonical cut, and RBN-R1 makes them all-phase over a central asymptotic band; RBN-R2 is the logarithmic conservation law obtained from these same two transfer equations.  
+
+Therefore:
+
+> Pin–lift is the local arithmetic section of repayment; reciprocal closure is the two-arc geometric section of repayment; the Green inverse is the globally eliminated section.
+
+---
+
+# 6. The noncoprime form should be sheeted, not scalar
+
+The coprime Knight transform works because (t\mapsto r_t=tz\bmod u) is a permutation. When
+
+[
+d=\gcd(n,u)>1,
+\qquad
+n=dn_0,\quad u=du_0,
+]
+
+that map becomes (d)-to-one. Immediate Knight folding therefore loses a sheet coordinate. This gives a structural explanation for why the multiplication operator in RBN-R12 decomposes into (d) reduced (D_0)-blocks while leaving the cyclotomic cofactor of (D) outside those blocks. 
+
+The appropriate replacement is a sheeted or Floquet transfer.
+
+Write
+
+[
+t=\sigma u_0+\tau,
+\qquad
+0\le \sigma<d,\quad 0\le\tau<u_0.
+]
+
+The mechanical coefficient sequence (a_t) has period (u_0). Contract each length-(u_0) block of the fine Green equation. Since the products over one block are
+
+[
+\mathsf U=2^{n_0},
+\qquad
+\mathsf V=3^{u_0},
+]
+
+one obtains, after a harmless cyclic orientation choice,
+
+[
+\boxed{
+\mathsf U,Y_\sigma
+------------------
+
+# \mathsf V,Y_{\sigma+1}
+
+\mathcal Q_\sigma.
+}
+\tag{T8}
+]
+
+Here (\mathcal Q_\sigma) is the exact transfer numerator of the chosen fine source. The source may be:
+
+[
+s,\qquad
+\mathbf1-s,\qquad
+s\odot\widehat\kappa,
+\qquad
+\text{or a boundary source}.
+]
+
+Thus the same outer circuit accepts bridge, loss, carry, or repayment data.
+
+Let (S) be the cyclic sheet shift. Then (T8) is
+
+[
+(\mathsf U I-\mathsf V S)Y=\mathcal Q.
+]
+
+Its determinant is
+
+[
+\det(\mathsf U I-\mathsf V S)
+=============================
+
+# \mathsf U^d-\mathsf V^d
+
+D.
+]
+
+Fourier transformation in the sheet variable gives the exact mode equations
+
+[
+\boxed{
+(\mathsf U-\mathsf V\zeta)\widehat Y(\zeta)
+===========================================
+
+\widehat{\mathcal Q}(\zeta),
+\qquad
+\zeta^d=1.
+}
+\tag{T9}
+]
+
+The determinant factorization is
+
+[
+D
+=
+
+# \prod_{\zeta^d=1}(\mathsf U-\mathsf V\zeta)
+
+\prod_{e\mid d}\Phi_e(\mathsf U,\mathsf V).
+]
+
+The (\zeta=1) factor is
+
+[
+D_0=\mathsf U-\mathsf V.
+]
+
+The nontrivial sheet modes have product
+
+[
+S_d
+===
+
+\frac{\mathsf U^d-\mathsf V^d}{\mathsf U-\mathsf V}.
+]
+
+This is exactly the division between the reduced mode and the cyclotomic cofactor appearing in CRF-R48–R53. After subtracting a repeated background, the nonconstant Fourier amplitudes are the defect polynomial (f), and the cyclotomic divisibility conditions are its resonant mode conditions. The packet currently gives the weighted scalar block-loss identity, its evaluation modulo (S_d), and its component resultants, while heterogeneous multi-defect cancellation remains open. 
+
+The outer circuit also has its own exact Green energy:
+
+[
+\boxed{
+\operatorname{Re}\langle\mathcal Q,Y\rangle
+===========================================
+
+(\mathsf U-\mathsf V)|Y|_2^2
++
+\frac{\mathsf V}{2}|(I-S)Y|_2^2.
+}
+\tag{T10}
+]
+
+This is the noncoprime block analogue of CBR-R6. It says that the full Fourier decomposition, positive boundary work, and block Green response are again one identity.
+
+Every outer edge also supplies two CRT pins modulo (\mathsf U) and (\mathsf V). Thus, at the sheet level:
+
+* physical-space reading: pin–lift;
+* two-block reading: reciprocal transfer;
+* Fourier reading: cyclotomic alternatives;
+* energy reading: positive work.
+
+This is probably the correct transverse framework for the noncoprime branch.
+
+---
+
+# 7. Asymptotic degeneration of the carry view
+
+For every hypothetical positive integer cycle with (n\ge505), WU-R19 proves
+
+[
+X_j=R_j<2^n,
+\qquad
+\upsilon_j=\kappa_j=0
+\quad\text{at every phase}.
+]
+
+Thus the carry-completed theorem degenerates exactly to
+
+[
+\mathcal G_a\widetilde R=s,
+]
+
+[
+h\mathcal U_R=\mathcal V_L,
+]
+
+[
+h\mathcal B_R=Q_L^\partial.
+]
+
+The rational profile, parity-cylinder profile, dense repayment, and actual orbit coincide. Carry should therefore not be forced to participate symmetrically in an asymptotic cycle theorem: its exact role is to measure off-branch failure, and it vanishes on the final branch. 
+
+For sufficiently large (n), RBN-R1 additionally gives reciprocal cylinder pairs at every phase throughout a central interval of cut lengths. Thus the asymptotic cycle-facing object is simultaneously:
+
+* a global positive repayment;
+* a weighted Green response;
+* an all-phase reciprocal transfer system;
+* a canonical-boundary circuit.
+
+On the coprime (M(L)\le2) branch, the search space contracts further:
+
+[
+n=\lceil u\log_2 3\rceil,
+]
+
+the mechanical increment word avoids `00` and `111` for (u\ge67),
+
+[
+m_{\max}=O(\log u),
+\qquad
+K=\Omega(u/\log u),
+]
+
+and the exact pin determining radius is polylogarithmic. 
+
+So an asymptotic transverse theorem may legitimately split into three asymmetric branches:
+
+1. **Coprime, (M\le2):** positive local pin–lift plus reciprocal repayment.
+2. **Coprime, (M\ge3):** sign-changing boundary work and full Fourier/Green energy.
+3. **Noncoprime:** sheeted outer transfer and cyclotomic modes.
+
+Nonzero carry need not be retained in any of these final hypothetical-cycle branches.
+
+---
+
+# 8. The precise missing connector
+
+The packet supports a substantive transfer theorem through the coprime representative systems. The missing connector for a full theorem is:
+
+## Integral sheeted Knight–repayment gluing
+
+One needs a canonical injective transform
+
+[
+\Psi_d:
+\mathbb Z^u_{\mathrm{weighted}}
+\longrightarrow
+\mathcal M_d
+]
+
+into a (d)-sheet module (\mathcal M_d), with the following properties.
+
+1. **Fine-operator compatibility.**
+   It intertwines the weighted odd-step Green operator with a block-circulant sheeted operator.
+
+2. **Block contraction compatibility.**
+   Endpoint trace reduces that operator to
+
+   [
+   \mathsf U I-\mathsf V S.
+   ]
+
+3. **Boundary compatibility.**
+   Applying the reduced canonical boundary in each sheet and then taking endpoint trace agrees with tracing first and taking the outer boundary.
+
+4. **Repayment compatibility.**
+   Blockwise rational repayment potentials glue to the outer potential (Y), with global integrality characterized by the combined inner and outer lattice conditions.
+
+5. **Pin compatibility.**
+   The CBR least-CRT sections and correction variables map to the outer CRT sections and lifts.
+
+6. **Integral saturation and cone compatibility.**
+   The transform must retain the legal nested-boundary cone and positivity information, rather than merely commute over (\mathbb Q).
+
+The raw block transfer and Fourier equations are elementary. The difficult missing part is clauses 3–6: an integral and sign-sensitive comparison between block canonical repayments and outer cyclotomic modes.
+
+This pinpoints why the existing noncoprime results do not yet close. RBN-R12 sees (d) reduced operator blocks but not the full cofactor; CRF-R48–R53 see the cofactor through scalar block defects, but not the canonical repayment, pin, or positive-work representatives that generated those defects. The missing theorem must identify those representatives before evaluating the defect polynomial.
+
+The need for cone compatibility is essential. CBR-C2 has already disproved a universal span–pin inequality over all legal low-height bridges, so a successful connector must use admissibility, exact local grammar, cyclotomic mode information, or some combination—not merely an Archimedean rearrangement.  The packet likewise records the absence of low-height pin closure, high-height sign localization, noncoprime cofactor control, and legal conformal generation. 
+
+A useful weaker asymptotic form would be:
+
+> **Pin-perfect rigidity alternative.**
+> On sufficiently large closest coprime rows with (M\le2), either a nonzero pin-defect block has enough forced work to make
+> [
+> \mathfrak G_0+\mathfrak L_1^{\mathrm{pin}}>0,
+> ]
+> or every local pin defect vanishes and the bounded-window grammar forces a periodic/repeated global pattern.
+
+The first branch would close through CBR-R17. The second would route naturally to primitivity or to the sheeted noncoprime Fourier/cyclotomic circuit. This would be a genuine exhaustive transverse alternative.
+
+---
+
+# 9. Tractable explorations
+
+Several exact, modest computations could test the relevant mathematical statements without undertaking a numerical cycle search.
+
+1. **Symbolic commuting-square audit.**
+   For symbolic or small exact legal bridges, verify
+   [
+   \Psi\mathcal G_a=h\Psi,
+   \qquad
+   \partial_uh=h\partial_u,
+   ]
+   and the full carry-completed square (T6). The question is not whether examples satisfy it—the derivation says they must—but whether the canonical orientations and normalization produce a clean theorem statement without hidden units.
+
+2. **Pin-perfect local automaton.**
+   On the (M\le2), closest-row grammar, use states consisting of the bounded determining window, local sources, CRT minima, and pin defects. Classify strongly connected zero-defect components. The mathematical question is whether every zero-defect cycle is periodic/repeated or one of finitely many neutral motifs.
+
+3. **Integral sheet-gluing index.**
+   For fixed small (d), construct the exact block endpoint map and compute its Smith form symbolically in (\mathsf U,\mathsf V), or exactly for representative rows. The question is whether the only failure of saturation is accounted for by the known factors (D_0) and (\Phi_e(\mathsf U,\mathsf V)), especially at primes dividing (d).
+
+4. **Outer work versus pin defects.**
+   Evaluate the exact identity (T10) after substituting least CRT representatives. Search for a sum-of-squares or blockwise decomposition whose zero cases are precisely the pin-perfect configurations. This would test whether the missing span–pin theorem should be a global rearrangement inequality or instead an exact energy decomposition with classified neutral blocks.
+
+The principal theoretical target is therefore not another scalar congruence. It is the promotion of the Resonant Extension from a common obstruction class to a **functorial determinant-(D) transfer system**, together with an integral, cone-compatible sheeted Knight transform in the noncoprime case.

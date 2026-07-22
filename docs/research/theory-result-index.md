@@ -240,6 +240,84 @@ Source:
   and norm information, so collapsing to the abstract class neither yields a
   legal inverse theorem nor transfers low complexity between representations.
 
+### 1.2b Resonant-transfer representative system
+
+Source:
+[`resonant-transfer-results.md`](integer-admissibility/resonant-transfer/resonant-transfer-results.md).
+
+- **Functorial cyclic transfer circuit (RT-R1).** — *Proved.*  A cyclic
+  dyadic--ternary first-order system has associative interval contraction,
+  exact complementary-arc Green formulas, endpoint CRT pins, determinant the
+  difference of the two full products, and Smith form
+  $\operatorname{diag}(1,\ldots,1,|D|)$.
+
+- **Twisted-sheet Knight intertwiner and cyclic quotient (RT-R2).** — *Proved
+  for every positive-$D$ row.*  The rank-$u$ ring $\mathscr K_d$ retains all
+  $d=\gcd(n,u)$ temporal sheets.  Its temporal monomial basis is unimodular,
+  multiplication by $h$ intertwines with $\mathcal G_a$, and
+  $\mathscr K_d/h\mathscr K_d\cong\mathbb Z/D\mathbb Z$ with cyclic Smith
+  form.  The construction is independent up to integral gauge of the chosen
+  Bézout pair.
+
+- **Inner--outer Green factorization (RT-R3).** — *Proved.*  The exact Green
+  numerator factors into reduced-Knight and outer-sheet geometric factors,
+  satisfies $hW=D$, gives an iff integral repayment criterion, and produces
+  the determinant-$D$ outer sheet circuit.
+
+- **Split two-boundary complex and primewise completeness (RT-R4).** —
+  *Proved.*  The boundary pair
+  $\partial_dV=((Y-1)V,(S-1)V)$ is a saturated split injection with an exact
+  curl complex.  Integral repayment of $V$ is equivalent to simultaneous
+  integral repayment of both boundaries.  At every prime power dividing $D$,
+  the inner boundary controls primes dividing $D_0$ and the sheet boundary
+  controls the complementary primes.  The theorem does not split the legal
+  positive cone componentwise.
+
+- **Carry-completed representative transfer (RT-R5).** — *Proved from WU-R4
+  and RT-R2.*  The rational profile, parity-cylinder residue profile, positive
+  dense bridge source, and weighted carry source satisfy one exact all-row
+  sheeted transfer equation before quotienting; applying $\partial_d$ gives
+  the carry-completed boundary equation.  The $d=1$ specialization is the
+  coprime canonical-boundary square.
+
+- **Augmentation--cofactor and periodic carry structure (RT-R6).** — *Proved.*
+  The outer sheet operator has the exact extension
+  $0\to\mathbb Z/S_d\to\mathbb Z/D\to\mathbb Z/D_0\to0$, splitting exactly
+  when $\gcd(D_0,d)=1$.  Cofactor cancellation is equivalent to an integral
+  periodic mixed-radix carry, admits a unique adjacent-carry normal form, and
+  forces every nonconstant defect vector to have oscillation greater than
+  $2^{n_0}$.  Unrestricted lifts of fixed reduced classes realize every
+  cofactor class, so legality remains essential.
+
+- **Finite pin--lift descent (RT-R7).** — *Proved for bounded nonnegative
+  dyadic--ternary circuits.*  Iterated least-CRT decomposition preserves the
+  determinant and decides bounded integral solvability after at most
+  $\lceil\log_6(1+Y_{\max})\rceil$ levels.  This is an equivalence, not a
+  uniform no-acceptance or radius-two theorem.
+
+- **Positive CRT normalization and affine digit conjugacy (RT-R7.7).** —
+  *Proved for strictly positive integral solutions of RT-R7 circuits.*  The
+  least-positive and least-nonnegative CRT normal forms are related by an
+  explicit full-modulus shift, with conjugate defect circuits and identical
+  exact budgets after the induced base correction.
+
+- **Signed defect blocks and positive-cost exclusion (RT-R7.8).** — *Proved
+  for positive RT-R7 solutions with an exact positive-weight budget.*  Signed
+  defects force one-sided digit demands, zero-defect blocks have primitive
+  dyadic--ternary profiles, and their forced costs give exact sufficient
+  exclusions and a generic first-lift gap.
+
+- **Two-sided window pins and cap-based uniqueness (RT-R7.9).** — *Proved for
+  RT-R7 circuits.*  Multi-edge elimination gives nested two-sided CRT pins;
+  a symmetric radius-$r$ window uniquely determines a coordinate whenever
+  its modulus lower bound $6^r$ exceeds the declared coordinate cap.
+
+- **Sheet boundary as CRF block-defect derivative (RT-R8).** — *Proved in the
+  CRF-R48 concatenated reduced-block domain.*  In temporal coordinates the
+  sheet boundary is $v_{j+1,s}-v_{j,s}$, and its reduced mechanical weighted
+  trace is exactly $-2^M(\Delta_{j+1}-\Delta_j)$.  Thus the sheet boundary
+  retains precisely the augmentation-zero part of the CRF block-loss vector.
+
 ### 1.3 AB minimax
 
 Source: [`ab-minimax-results.md`](ab-minimax/ab-minimax-results.md).

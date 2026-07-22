@@ -142,6 +142,18 @@ inverse routes and representative-level transfer remain open.  The workspace
 preserves the received theory, accepted reset, exact results, and active audit
 ledger; ABC remains predecessor provenance and a local module.
 
+### Resonant transfer workspace
+
+**[`resonant-transfer/`](./resonant-transfer/)**
+
+Active connector-first theory audit for a possible representative-level
+unification of transfer, Green, Knight, carry, noncoprime sheet, and pin views.
+RT-R1--RT-R8 now prove the formal integral transfer package, including the
+all-row sheeted connector, split two-boundary repayment, augmentation--cofactor
+carry structure, finite pin descent, and the exact CRF block-defect derivative.
+Legal sheet rigidity and pin-language no-acceptance remain open.  No new
+strategy epoch has been promoted; the active IA directions remain IA-04.
+
 ### Word-floor exclusion module
 
 **[`word-floor-exclusion/`](./word-floor-exclusion/)**
