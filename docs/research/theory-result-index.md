@@ -323,8 +323,8 @@ Source:
 Source:
 [`ia-canonical-results.md`](integer-admissibility/ia-canonical-results.md).
 The source is an explicitly partial canonical draft; results outside its
-reviewed pilot remain authoritative in their existing results files pending
-the broader survey.
+reviewed pilot and first live-dependency wave remain authoritative in their
+existing results files pending the broader survey.
 
 - **Cyclic transfer and obstruction (IA-R1).** — *Proved for nondegenerate
   cyclic dyadic--ternary circuits and their positive-$D$ Collatz row
@@ -337,11 +337,12 @@ the broader survey.
 
 - **Legal transfer, boundary, and Green geometry (IA-R2).** — *Proved on the
   displayed legal-bridge, coprime, and concatenated reduced-block branches.*
-  The bridge gauge gives the mechanical Green equation, the lifted-height
-  character gives the lossless endpoint derivative, the two sheet boundaries
-  reconstruct the source integrally, and the sheet boundary is the CRF-R48
-  block-loss derivative on their exact shared domain.  Signed boundaries do
-  not independently imply positivity or legality.
+  The exact bridge language gives the mechanical Green equation and laminar
+  interval-token loss, the lifted-height character gives the lossless
+  endpoint derivative, the two sheet boundaries reconstruct the source
+  integrally, and the sheet boundary is the CRF-R48 block-loss derivative on
+  their exact shared domain. Signed boundaries do not independently imply
+  positivity or legality.
 
 - **Integral repayment and noncoprime sheets (IA-R3).** — *Proved for every
   positive-$D$ row, with coprime quotient conclusions on the displayed
@@ -358,6 +359,18 @@ the broader survey.
   give positive-cost exclusions, and two-sided windows give cap-based
   uniqueness.  CBR-R16.1--CBR-R17.6 are named direct corollaries with the
   CBR-R13.5 geometric imports retained explicitly.
+
+- **Low-height span circuits and closest-row localization (IA-R5).** —
+  *Proved for coprime, least-period, integer-admissible nonzero legal bridges
+  under the positive-$D$ CBR-R2 hypotheses with $M(L)\le2$.*  Full-support
+  repayment is positive and octave ordered, contracts to a determinant-$D$
+  positive span circuit with adjacent CRT pins, and obeys the exact
+  span--area budget. Consequently
+  $0<\varepsilon_{n,u}<1$ and $n=\lceil u\log_2 3\rceil$; closest rows have
+  the short mechanical grammar and logarithmic span locality. The full CBR
+  packing, energy, rearrangement, neutral-segment, and row-uniform complexity
+  results remain named canonical companions, while CBR-C2 retains the exact
+  finite counterexample boundary.
 
 ### 1.3 AB minimax
 

@@ -2,8 +2,9 @@
 
 Date: 2026-07-22
 
-Status: active partial canonical results draft; IA-R1--IA-R4 are proved on the
-reviewed pilot scope; the repository-wide IA result survey is incomplete
+Status: active partial canonical results draft; IA-R1--IA-R5 are proved on
+the reviewed pilot and wave-1 scopes; the repository-wide IA result survey is
+incomplete
 
 This file follows
 [`results-file-standard.md`](../results-file-standard.md), including its
@@ -13,11 +14,11 @@ replacement for them. A source theorem retains authority for its original
 statement and hypotheses.
 
 The current draft covers the completed 37-label pilot recorded in
-[`canonical-results-consolidation/pilot-audit-report.md`](./canonical-results-consolidation/pilot-audit-report.md).
-Results outside that pilot have not been declared noncanonical; they enter in
-later dependency-ordered survey waves. The complete pilot disposition data
-and reverse map are in
-[`pilot-crosswalk.md`](./canonical-results-consolidation/pilot-crosswalk.md).
+[`canonical-results-consolidation/pilot-audit-report.md`](./canonical-results-consolidation/pilot-audit-report.md)
+and the nineteen-label live-dependency wave recorded in
+[`canonical-results-consolidation/wave-1-dependency-report.md`](./canonical-results-consolidation/wave-1-dependency-report.md).
+Results outside those audits have not been declared noncanonical; they enter
+in later dependency-ordered survey waves.
 
 ## 1. Setting And Canonical Coordinates
 
@@ -90,15 +91,16 @@ The following source files are imported under their exact local hypotheses:
 - [Resonant Transfer](./resonant-transfer/resonant-transfer-results.md):
   RT-R1--RT-R8, including RT-R7.7--RT-R7.9;
 - [Constrained Rho Families](./constrained-rho-families/constrained-rho-families-results.md):
-  CRF-R35 and CRF-R47--CRF-R50;
+  CRF-R6, CRF-R8, CRF-R35, and CRF-R47--CRF-R50;
 - [Reciprocal Band And Norm](./reciprocal-band-norm/reciprocal-band-norm-results.md):
-  RBN-R7 and RBN-R12d; and
-- [Central Bridge](./central-bridge/central-bridge-results.md): CBR-R2--CBR-R4
-  and CBR-R16.1--CBR-R17.6.
+  RBN-R7, RBN-R9.3, and RBN-R12d; and
+- [Central Bridge](./central-bridge/central-bridge-results.md): CBR-R2--CBR-R4,
+  CBR-R5--CBR-R9, CBR-R13--CBR-R14, CBR-R16.1--CBR-R17.6,
+  CBR-R18.1--CBR-R19.4, and CBR-C2 on its exact finite domain.
 
 CBR-R13.5 supplies the geometric span weights and amplitude cap for the
-quantitative CBR pin corollaries. RT-R5 imports WU-R4. These dependencies are
-visible imports rather than members of the pilot disposition population.
+quantitative CBR pin corollaries. RT-R5 imports WU-R4. These dependencies
+remain visible rather than being hidden inside a canonical statement.
 
 ## 3. IA-R1 — Cyclic Transfer And Obstruction
 
@@ -311,6 +313,52 @@ q_{j,s}=v_{j+1,s}-v_{j,s},
 \tag{IA-R2.9}
 ```
 
+The legal maximum-rooted bridge language itself is exact. With
+
+```math
+a_t=
+\left\lfloor\frac{(t+1)z}{u}\right\rfloor
+-\left\lfloor\frac{tz}{u}\right\rfloor,
+```
+
+a height array comes from a legal maximum-walk rooted gap word exactly when
+
+```math
+\boxed{
+L_0=L_u=0,
+\qquad
+L_t\in\mathbb Z_{\ge0},
+\qquad
+L_{t+1}\le L_t+a_t,}
+\tag{IA-R2.10}
+```
+
+and then
+
+```math
+\boxed{\gamma_t=a_t+L_t-L_{t+1}.}
+\tag{IA-R2.10a}
+```
+
+Put
+
+```math
+\omega_t=2^{t+\lfloor tz/u\rfloor}3^{u-1-t}.
+```
+
+The rooted loss has the exact laminar coarea decomposition
+
+```math
+\boxed{
+\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)
+=\sum_{h\ge1}2^{-h}\sum_{t:L_t\ge h}\omega_t.}
+\tag{IA-R2.11}
+```
+
+Every superlevel set is a disjoint union of ordinary intervals. A unit
+interval $[p,q)$ changes the mechanical gap word only at its two endpoints,
+so (IA-R2.11) is an exact additive syndrome of legal laminar interval tokens.
+
 ### Proof
 
 The bridge identity $\gamma_t=a_t+L_t-L_{t+1}$ gives (IA-R2.1) by direct
@@ -327,7 +375,15 @@ $J_Y(Y-1)-2J_S(S-1)=1$, which proves (IA-R2.6). The same Bézout identity
 splits the two-term boundary complex and yields (IA-R2.7). At $d=1$, T4 and
 CBR-R2.14 give (IA-R2.8). Finally, multiplication by $S-1$ is the cyclic
 block difference in temporal coordinates; pairing it with the reduced
-mechanical weights proves (IA-R2.9). $\square$
+mechanical weights proves (IA-R2.9).
+
+Taking first differences of
+$P(t)=\lfloor tz/u\rfloor-L_t$ proves (IA-R2.10a); nonnegative gaps are
+equivalent to the step inequality in (IA-R2.10), and nonnegative $L$ is
+equivalent to maximum rooting. Expanding
+$1-2^{-L_t}=\sum_{h=1}^{L_t}2^{-h}$ and interchanging the finite sums proves
+(IA-R2.11). The endpoint statement follows by taking first differences of a
+unit interval. $\square$
 
 ### Canonical companions retained unchanged
 
@@ -339,6 +395,9 @@ mechanical weights proves (IA-R2.9). $\square$
   Fourier decomposition, rather than only its cyclic derivative.
 - **RT-R5 — Imported proved from WU-R4 and RT-R2.** Carry-completed
   representative transfer with its sign, support, and locality boundary.
+- **CRF-R6 and CRF-R8 — Imported proved.** Equations IA-R2.10--IA-R2.11
+  retain their exact legal-language and laminar-token conclusions; they do
+  not impose primitivity or the canonical maximum-plateau tie-break.
 
 The signed boundary pair reconstructs $V$ but does not make either component
 a positive or legal source independently.
@@ -712,7 +771,244 @@ quantities and hypotheses are directly recoverable.
 Finite descent is an algorithmic equivalence, not a no-acceptance theorem.
 It proves neither pin-perfect exclusion nor a row-uniform determining radius.
 
-## 7. Pilot Source Map
+## 7. IA-R5 — Low-Height Span Circuits And Closest-Row Localization
+
+**Status: Proved from CBR-R4--CBR-R5, CBR-R7, CBR-R9, CBR-R13--CBR-R14,
+CBR-R18.1--CBR-R19.4, and RBN-R9.3 under the hypotheses displayed below.**
+
+Let $L$ be a coprime, least-period, integer-admissible nonzero legal bridge
+under the positive-$D$ CBR-R2 row hypotheses, and assume $M=M(L)\le2$. In
+Knight order write
+
+```math
+q_t=[X^{r_t}]Q_L^\partial,
+\qquad
+\beta_t=[X^{r_t}]B_{Q_L^\partial}.
+```
+
+The repayment recurrence is
+
+```math
+\boxed{q_{t+1}=2^{1+a_t}\beta_t-3\beta_{t+1}.}
+\tag{IA-R5.1}
+```
+
+Every source-free run of length $\ell$ forces
+
+```math
+\boxed{3^\ell\mid\beta_t,
+\qquad |\beta_t|\ge3^\ell.}
+\tag{IA-R5.2}
+```
+
+All repayment coefficients are positive. If
+
+```math
+U_r=2^{M-H_r^{\mathrm K}}x_{\pi(r)},
+```
+
+then positivity is equivalent to the octave ordering
+
+```math
+\boxed{U_0<U_1<\cdots<U_{u-1}<2U_0.}
+\tag{IA-R5.3}
+```
+
+List the $K=K(L)$ nonzero source positions cyclically as $s_i$, and put
+
+```math
+m_i=s_{i+1}-s_i,
+\qquad
+\alpha_i=m_i+\sum_{t=s_i}^{s_{i+1}-1}a_t,
+\qquad
+y_i=\frac{\beta_{s_i}}{3^{m_i-1}}.
+```
+
+Then every $y_i$ is a positive integer and the repayment contracts exactly
+to
+
+```math
+\boxed{
+2^{\alpha_i}y_i-3^{m_{i+1}}y_{i+1}=q_{s_{i+1}},
+\qquad i\pmod K.}
+\tag{IA-R5.4}
+```
+
+Its cyclic matrix has
+
+```math
+\boxed{
+\det\mathcal C_{\mathrm{span}}=D,
+\qquad
+\operatorname{SNF}(\mathcal C_{\mathrm{span}})
+=\operatorname{diag}(1,\ldots,1,D),}
+\tag{IA-R5.5}
+```
+
+and the adjacent pins are
+
+```math
+\boxed{
+\begin{aligned}
+y_i&\equiv2^{-\alpha_i}q_{s_{i+1}}
+&&\pmod{3^{m_{i+1}}},\\
+y_i&\equiv-3^{-m_i}q_{s_i}
+&&\pmod{2^{\alpha_{i-1}}}.
+\end{aligned}}
+\tag{IA-R5.6}
+```
+
+Put
+
+```math
+\alpha=2^{1/u},
+\qquad
+\Lambda_{n,u}=\frac{2^n}{3^u},
+\qquad
+\eta=\Lambda_{n,u}^{1/u},
+```
+
+and define
+
+```math
+\mathcal A_\alpha(L)
+=\sum_{r=0}^{u-1}
+\left(1-2^{-H_r^{\mathrm K}}\right)\alpha^{u-1-r}.
+```
+
+The exact positive span-area budget is
+
+```math
+\boxed{
+\sum_{i=1}^K
+\alpha^{r_{s_i}}y_i3^{m_i}(\eta^{m_i}-1)
+=2^M\left[1-(\alpha-1)\mathcal A_\alpha(L)\right].}
+\tag{IA-R5.7}
+```
+
+It implies the repayment-mass floor
+
+```math
+\boxed{U_0\ge u,
+\qquad x_{\min}\ge\frac{u}{2^M}.}
+\tag{IA-R5.8}
+```
+
+Writing
+
+```math
+\varepsilon_{n,u}=n-u\log_2 3,
+```
+
+the low-height closest-row conclusion is
+
+```math
+\boxed{
+0<\varepsilon_{n,u}<1,
+\qquad
+n=\lceil u\log_2 3\rceil.}
+\tag{IA-R5.9}
+```
+
+For $u\ge67$, its lower-mechanical increment word contains neither `00` nor
+`111`. Every contracted span satisfies
+
+```math
+\boxed{
+m_i3^{m_i}(\eta-1)\le4,
+\qquad
+y_i\le\frac{4}{3(\eta-1)}.}
+\tag{IA-R5.10}
+```
+
+If $n/u$ is not a continued-fraction convergent of $\log_2 3$, then
+
+```math
+\boxed{
+\eta-1\ge\frac{\log2}{2u^2},
+\qquad
+m_i3^{m_i}\le\frac{8u^2}{\log2}.}
+\tag{IA-R5.11}
+```
+
+For every closest row, including upper convergents, the imported Gouillon
+estimate RBN-R9.3 gives, with its exact source constants,
+
+```math
+\boxed{
+\eta-1\ge\frac{e^{-\mathcal L_G(u)}}u,
+\qquad
+m_i3^{m_i}\le4u e^{\mathcal L_G(u)}.}
+\tag{IA-R5.12}
+```
+
+Hence $m_{\max}=O(\log u)$ and $K=\Omega(u/\log u)$ throughout this
+low-height closest-row domain.
+
+### Proof
+
+Coefficient comparison in
+$Q_L^\partial=(2X^z-3)B_{Q_L^\partial}$ gives (IA-R5.1). Iteration across a
+zero-source run, coprimality of two and three, and CBR-R4 full support give
+(IA-R5.2). A sign change in (IA-R5.1) costs a distinct source coefficient of
+magnitude at least five. The $M\le2$ boundary alphabet has at most one such
+coefficient, so cyclic parity of sign changes and
+$B_{Q_L^\partial}(1)>0$ prove positivity. Since
+$B_{Q_L^\partial}=\partial_uU$, this is exactly (IA-R5.3).
+
+Dividing the first repayment coefficient of each span by its forced
+$3^{m_i-1}$ factor and eliminating the internal zero sources proves
+(IA-R5.4). The determinant has only its dyadic and ternary cyclic terms;
+coprime complementary minors give (IA-R5.5), and reduction of adjacent
+equations gives (IA-R5.6).
+
+Evaluating the repayment at $\alpha^u=2$ and summing the geometric response
+on every span gives the left side of (IA-R5.7). Evaluating the canonical
+boundary by weighted scalar coarea gives its right side. Positivity and
+integrality make all $u$ repayment coefficients at least one, proving
+(IA-R5.8).
+
+For $M=1$, torus closure and (IA-R5.8) give
+$\varepsilon_{n,u}<2/(3\log2)<1$. For $M=2$, CBR-R18 combines the baseline
+span cost from (IA-R5.7), the divisibility costs from (IA-R5.6), and the
+three-level area--pin incidence inequality to rule out
+$\varepsilon_{n,u}>1$; irrationality rules out equality. This proves
+(IA-R5.9).
+
+Balancedness gives the two forbidden mechanical factors. Each positive term
+in (IA-R5.7) is at most its right side, proving (IA-R5.10). Legendre's
+theorem gives (IA-R5.11) off the convergents, while RBN-R9.3 gives
+(IA-R5.12). Taking logarithms and using $\sum_i m_i=u$ gives the final
+locality bounds. $\square$
+
+### Canonical companions retained unchanged
+
+- **CBR-R5 — Imported proved.** Full $\ell^p$ all-gap packing and the
+  asymptotic plateau-rank obstruction beyond IA-R5.1--IA-R5.2.
+- **CBR-R6 — Imported proved.** Constant-coefficient Fourier repayment
+  energy and boundary work; this remains a live sign-changing/high-rank
+  input.
+- **CBR-R8 — Imported proved using RBN-R9.3.** Explicit unit-free row-uniform
+  boundary-complexity inequalities.
+- **CBR-R13 and CBR-R14 — Imported proved.** Full rearrangement bounds,
+  amplitude lower bounds, divisibility costs, source motifs, and
+  neutral-segment restrictions beyond IA-R5.6--IA-R5.7.
+- **CBR-R9 — Imported proved.** Exact low-height boundary normal forms,
+  adjacent gcd restriction, and signed compressed closure beyond
+  IA-R5.4--IA-R5.6.
+- **CBR-R18.3 and CBR-R18.4 — Imported proved.** Exact baseline-span,
+  divisibility-cost, and three-level area--pin incidence inequalities used by
+  the closest-row proof.
+- **CBR-C2 — Computer-assisted proved on its exact declared 5,874-record
+  domain.** The universal strict span--pin target is false; restoring actual
+  Knight exponents still leaves 22 negative height-two cases. No sampled
+  residual is thereby asserted integer admissible.
+
+Closest-row localization is not a cycle exclusion. The family supplies no
+pin-perfect exclusion, row-uniform determining radius, or high-rank sign
+control.
+
+## 8. Canonical Source Map Through Wave 1
 
 | Canonical family | Direct foundations and realizations | Retained companions | Deferred pilot label |
 |---|---|---|---|
@@ -720,13 +1016,17 @@ It proves neither pin-perfect exclusion nor a row-uniform determining radius.
 | IA-R2 | RE-R3, RE-R5, RT-R4, RT-R5, RT-R8, CRF-R35, CRF-R47, CRF-R50 | CBR-R2, CBR-R3, CRF-R48 | none |
 | IA-R3 | RT-R3, RT-R4, RT-R6, RBN-R7 | CBR-R4, CRF-R48, RBN-R12d | none |
 | IA-R4 | RT-R7, RT-R7.7--RT-R7.9, CBR-R16.1--CBR-R17.6 | named CBR corollaries remain visible | none |
+| IA-R5 | CBR-R5, CBR-R7, CBR-R9, CBR-R13, CBR-R14, CBR-R18, CBR-R19 | CBR-R5, CBR-R6, CBR-R8, CBR-R9, CBR-R13, CBR-R14, CBR-R18.3--CBR-R18.4, CBR-C2 | none |
 | No pilot target | none | none | CRF-R49 pending its CRF-R46 dependency wave |
 
 The one-row-per-label authoritative map, including exact source status,
 scope, disposition, relation proof, role, and notes, remains
-[`pilot-dispositions.csv`](./canonical-results-consolidation/pilot-dispositions.csv).
+[`pilot-dispositions.csv`](./canonical-results-consolidation/pilot-dispositions.csv)
+for the pilot and
+[`wave-1-dispositions.csv`](./canonical-results-consolidation/wave-1-dispositions.csv)
+for the first post-pilot wave.
 
-## 8. Exact Open Boundary
+## 9. Exact Open Boundary
 
 The reviewed pilot proves no:
 
@@ -738,6 +1038,6 @@ The reviewed pilot proves no:
 - completion of the quantitative exclusion catalog; or
 - global exclusion of nontrivial Collatz cycles.
 
-The next expansion surveys remaining results in dependency order: live
-exclusion dependencies and current IA debts first, quantitative and external
-imports second, and historical, diagnostic, and negative results third.
+The next expansion surveys the remaining arithmetic-obstruction and
+noncoprime inputs, followed by quantitative and external imports, and then
+historical, diagnostic, and negative results.

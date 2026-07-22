@@ -194,3 +194,29 @@ the pilot has been demoted or omitted from the eventual canonical list. The
 next expansion begins with live exclusion dependencies and current IA debts,
 then admits quantitative/external-import results, and finally reviews
 historical, diagnostic, and negative results.
+
+## Entry 7: Live-Dependency Wave 1 And IA-R5
+
+**Status: dependency-closed wave admitted 2026-07-22; repository-wide survey
+remains incomplete.**
+
+The first post-pilot survey records nineteen stable source labels in
+`wave-1-dispositions.csv` and traces their exact imports in
+`wave-1-dependency-report.md`. The wave covers CRF-R6, CRF-R8, CBR-R5--CBR-R9,
+CBR-R13, CBR-R14, CBR-R18.1--CBR-R18.5, CBR-R19.1--CBR-R19.4, and CBR-C2.
+CBR-R10--CBR-R12 and CBR-R15 remain intentionally deferred to the
+arithmetic-obstruction wave because they are not dependencies of the
+closest-row or live pin-perfect surface.
+
+CRF-R6 and CRF-R8 now appear directly in IA-R2 as the exact legal bridge
+language and laminar interval-token loss. IA-R5 consolidates the
+dependency-closed low-height chain: repayment recurrence, positivity, span
+contraction, CRT pins, positive span-area budget, closest-row localization,
+and span locality.
+
+CBR-R5, CBR-R6, CBR-R8, CBR-R13, and CBR-R14 remain named canonical
+companions where their complete packing, Fourier-energy, quantitative,
+rearrangement, or neutral-segment conclusions are not reproduced by IA-R5.
+CBR-C2 remains a canonical negative theorem on its exact finite domain. This
+wave records the current inputs to the signed/high-rank and pin-perfect debts
+but closes neither debt.

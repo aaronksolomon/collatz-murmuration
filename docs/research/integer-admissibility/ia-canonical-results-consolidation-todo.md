@@ -1,8 +1,9 @@
 # IA Canonical Results Consolidation TODO
 
 Date: 2026-07-22  
-Status: narrow pilot complete and partial canonical draft active; full
-dependency-ordered result survey remains open; no theorem source is superseded
+Status: narrow pilot and live-dependency wave 1 complete; partial canonical
+draft active; full dependency-ordered result survey remains open; no theorem
+source is superseded
 
 ## 1. Decision And Intended Artifact
 

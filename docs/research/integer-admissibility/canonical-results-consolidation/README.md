@@ -30,6 +30,11 @@ targets only until their translation lemmas and compact proofs pass review.
   four proposed families and their retained canonical companions.
 - [`pilot-audit-report.md`](./pilot-audit-report.md) — completed pilot review,
   gate decisions, verification boundary, and Phase D handoff.
+- [`wave-1-dispositions.csv`](./wave-1-dispositions.csv) — authoritative
+  post-pilot disposition data for the live low-height dependency wave.
+- [`wave-1-dependency-report.md`](./wave-1-dependency-report.md) — exact
+  dependency closure, canonical admissions, retained companions, and open
+  boundary for wave 1.
 
 The pilot is complete, and its reviewed statements now seed the explicitly
 partial theorem-facing file
