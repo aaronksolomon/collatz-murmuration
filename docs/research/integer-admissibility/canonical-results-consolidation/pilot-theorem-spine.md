@@ -2,7 +2,8 @@
 
 Date: 2026-07-22
 
-Status: Gate C statement draft; proposed `IA-R*` labels are not canonical
+Status: Gate C statement audit complete; approved as the Phase D pilot input;
+proposed `IA-R*` labels are not canonical until stated in the canonical file
 
 This draft follows the stable-label, status, scope, derivation, and reusable
 named-subresult rules of
@@ -19,8 +20,8 @@ set. Each family distinguishes:
 
 ## Proposed IA-R1 — Cyclic Transfer And Obstruction
 
-**Proposed status:** synthesis of proved source results; Gate C proof audit
-open.
+**Proposed status:** proved synthesis candidate; Gate C source and hypothesis
+audit complete.
 
 **Domain:** an abstract nondegenerate cyclic dyadic--ternary transfer circuit;
 for Collatz realizations, a row $1\le u<n$ with $D=2^n-3^u>0$. Physical-word
@@ -68,8 +69,8 @@ realizability, or norm information through the abstract cyclic quotient.
 
 ## Proposed IA-R2 — Legal Source, Boundary, And Green Geometry
 
-**Proposed status:** synthesis of proved source results; Gate C proof audit
-open.
+**Proposed status:** proved synthesis candidate; Gate C source and hypothesis
+audit complete.
 
 **Domain:** legal canonical bridges. Coprime Knight-order statements require
 $\gcd(n,u)=1$; CRF block-loss statements require the CRF-R48 concatenated
@@ -113,8 +114,8 @@ sheet realizability. RT-R8 forgets the constant block-loss background.
 
 ## Proposed IA-R3 — Integral Repayment And Noncoprime Sheets
 
-**Proposed status:** synthesis of proved source results; Gate C proof audit
-open.
+**Proposed status:** proved synthesis candidate; Gate C source and hypothesis
+audit complete.
 
 **Domain:** the RT sheet ring on every positive-$D$ row; coprime positive
 representative and orbit conclusions add the CBR-R2 hypotheses, integer
@@ -159,8 +160,8 @@ identify independent positive boundary cones.
 
 ## Proposed IA-R4 — Positive Circuits And Finite Pin Descent
 
-**Proposed status:** dependency-closed pilot synthesis modulo the explicitly
-declared CBR-R13.5 geometric import; Gate C wording audit open.
+**Proposed status:** dependency-closed proved synthesis candidate modulo the
+explicitly declared CBR-R13.5 geometric import; Gate C audit complete.
 
 **Domain:** bounded nonnegative cyclic dyadic--ternary circuits; positive
 normalization statements require strictly positive integral solutions. CBR
@@ -213,9 +214,8 @@ The pilot adopts these structural decisions:
 4. Every quantitative IA-R4 corollary names CBR-R13.5 as an explicit import
    rather than presenting its geometric weights as abstract RT data.
 
-Before any proposed label is promoted, Gate C must still verify the final
-wording of each core statement against every source hypothesis, confirm the
-dependency list is complete, and produce the pilot audit report.
-
-Until those checks pass, this file is a proposed theorem spine and not the
-canonical `ia-canonical-results.md`.
+The final wording of each core statement was checked against the pilot source
+hypotheses, and the dependency lists were accepted in
+[`pilot-audit-report.md`](./pilot-audit-report.md). This file remains the
+audited design surface; theorem authority begins only when the statements are
+written with proofs and statuses in `ia-canonical-results.md`.

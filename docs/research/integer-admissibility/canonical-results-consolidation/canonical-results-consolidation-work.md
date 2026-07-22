@@ -152,3 +152,45 @@ Canonical retention is therefore broader than RT absorption.
 The first four-family statement draft is recorded in
 `pilot-theorem-spine.md`. It is a Gate C audit surface, not a promoted
 `IA-R*` theorem file.
+
+## Entry 5: Gate C Pilot Review And Phase D Handoff
+
+**Status: Gate C passed for the narrow pilot 2026-07-22; Phase D authorized
+for an explicitly partial canonical file.**
+
+The four-family spine was checked against the exact source scopes and the
+completed translation audit. The accepted architecture is a short proved
+RT-centered core in each family followed by an explicit canonical companion
+register. Retained companion results remain theorem-level members of the
+canonical list; they are not demoted to commentary and are not described as
+RT corollaries.
+
+The pilot audit found no circular dependency. Every `Equivalent realization`
+or `Corollary` disposition has a proved translation pointer. Imported results
+are used under their exact source hypotheses, and every failed compression is
+marked `Retained separate` or `Negative boundary`. CBR-R13.5 and WU-R4 remain
+visible imports outside the 37-label disposition population where the pilot
+uses them.
+
+Phase D may now create `ia-canonical-results.md` with the four reviewed
+families. The file must state that its canonical survey is incomplete and
+must not imply that results outside the pilot have been omitted from the final
+canonical list. Full promotion remains gated on the dependency-ordered survey
+of the remaining IA result files.
+
+## Entry 6: Partial Canonical Results Draft Opened
+
+**Status: first Phase D checkpoint drafted 2026-07-22; repository-wide survey
+incomplete.**
+
+The theorem-facing file `ia-canonical-results.md` now states and proves the
+four reviewed pilot families IA-R1--IA-R4. Each family contains an exact
+domain, compact proof, misuse boundary, direct source map, and canonical
+companion register. The file also includes a pilot source map and explicitly
+defers CRF-R49 until its CRF-R46 dependency wave.
+
+The document is labeled as a partial canonical draft. No source result outside
+the pilot has been demoted or omitted from the eventual canonical list. The
+next expansion begins with live exclusion dependencies and current IA debts,
+then admits quantitative/external-import results, and finally reviews
+historical, diagnostic, and negative results.

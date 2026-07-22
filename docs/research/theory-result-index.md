@@ -318,6 +318,47 @@ Source:
   trace is exactly $-2^M(\Delta_{j+1}-\Delta_j)$.  Thus the sheet boundary
   retains precisely the augmentation-zero part of the CRF block-loss vector.
 
+### 1.2c Integer-admissibility canonical consolidation
+
+Source:
+[`ia-canonical-results.md`](integer-admissibility/ia-canonical-results.md).
+The source is an explicitly partial canonical draft; results outside its
+reviewed pilot remain authoritative in their existing results files pending
+the broader survey.
+
+- **Cyclic transfer and obstruction (IA-R1).** — *Proved for nondegenerate
+  cyclic dyadic--ternary circuits and their positive-$D$ Collatz row
+  realizations.*  Interval contraction is associative, the cyclic Smith
+  cokernel has order equal to the difference of the two coefficient products,
+  and the sheeted mechanical realization has cyclic cokernel
+  $\mathbb Z/D\mathbb Z$.  At $d=1$ it is exactly the RE-R4 two-relation
+  Knight quotient.  Rooted carry, filtered splitting, finite relation
+  lattices, and representative boundaries remain named canonical companions.
+
+- **Legal transfer, boundary, and Green geometry (IA-R2).** — *Proved on the
+  displayed legal-bridge, coprime, and concatenated reduced-block branches.*
+  The bridge gauge gives the mechanical Green equation, the lifted-height
+  character gives the lossless endpoint derivative, the two sheet boundaries
+  reconstruct the source integrally, and the sheet boundary is the CRF-R48
+  block-loss derivative on their exact shared domain.  Signed boundaries do
+  not independently imply positivity or legality.
+
+- **Integral repayment and noncoprime sheets (IA-R3).** — *Proved for every
+  positive-$D$ row, with coprime quotient conclusions on the displayed
+  branch.*  Inner--outer factorization gives $hW=D$, exact integral repayment,
+  simultaneous boundary repayment, and the augmentation--cofactor extension
+  $0\to\mathbb Z/S_d\to\mathbb Z/D\to\mathbb Z/D_0\to0$.  Positive primitive
+  orbit repayment and legal block geometry remain retained companions; the
+  reduced RBN-R12d operator is an explicit negative boundary.
+
+- **Positive circuits and finite pin descent (IA-R4).** — *Proved for bounded
+  nonnegative dyadic--ternary circuits, with positive statements on strictly
+  positive solutions.*  Least-CRT descent terminates, positive and
+  nonnegative normalizations are affinely conjugate, signed defect blocks
+  give positive-cost exclusions, and two-sided windows give cap-based
+  uniqueness.  CBR-R16.1--CBR-R17.6 are named direct corollaries with the
+  CBR-R13.5 geometric imports retained explicitly.
+
 ### 1.3 AB minimax
 
 Source: [`ab-minimax-results.md`](ab-minimax/ab-minimax-results.md).

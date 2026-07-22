@@ -1,8 +1,8 @@
 # IA Canonical Results Consolidation TODO
 
 Date: 2026-07-22  
-Status: accepted handoff plan for a non-destructive consolidation pilot; no
-theorem source will be superseded
+Status: narrow pilot complete and partial canonical draft active; full
+dependency-ordered result survey remains open; no theorem source is superseded
 
 ## 1. Decision And Intended Artifact
 
@@ -219,8 +219,9 @@ explicit derivation from a proposed `IA-R*` statement.
 
 ## 8. Phase D — Draft The Canonical Results File
 
-- [ ] Create `ia-canonical-results.md` with the required results-file-standard
-  declaration and a source/status register near the front.
+- [x] Create `ia-canonical-results.md` with the required results-file-standard
+  declaration and a pilot source/status register near the front. The file is
+  explicitly partial until the remaining result survey is complete.
 - [ ] Use new `IA-R*` labels only for genuinely reviewed semantic statements;
   preserve source labels in provenance and corollary annotations.
 - [ ] Order the file from general transfer algebra to legal representative

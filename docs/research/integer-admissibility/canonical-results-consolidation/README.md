@@ -28,9 +28,14 @@ targets only until their translation lemmas and compact proofs pass review.
   dependency graph for the four-family spine.
 - [`pilot-theorem-spine.md`](./pilot-theorem-spine.md) — Gate C draft of the
   four proposed families and their retained canonical companions.
+- [`pilot-audit-report.md`](./pilot-audit-report.md) — completed pilot review,
+  gate decisions, verification boundary, and Phase D handoff.
 
-The eventual theorem-facing file remains
-`../ia-canonical-results.md`, but the pilot does not create or promote it.
+The pilot is complete, and its reviewed statements now seed the explicitly
+partial theorem-facing file
+[`../ia-canonical-results.md`](../ia-canonical-results.md). That file is not a
+complete canonical survey until the remaining dependency-ordered waves are
+audited.
 
 ## Pilot Boundary
 
