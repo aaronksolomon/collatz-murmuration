@@ -144,3 +144,78 @@ appending a common zero suffix.  No collision occurs among 944,784 and
 1,534,626 prefixes, respectively.  Exactness applies to those prefix
 languages and that sufficient completion construction only.  Further scale is
 not warranted until the collision condition is structurally enlarged.
+
+## 8. RT-R9 Decoder And RT-R10 Interval Hull
+
+The RT-R9 decoder reuses all 7,392 RT-C9 sources without generating a new
+language.  For each source it computes the exact height-dependent carry bound,
+tests $4C_H^{\mathrm{sh}}<D_0$, decodes centered differences of
+$\chi_{\mathrm{sh}}$, integrates the carry, and tests constancy of the
+intercept vector.  The direct RT-R6 cofactor class is retained as an
+independent equivalence check.
+
+The RT-R10 interval hull reuses the complete 5,874-record CBR-E2 structural
+population.  Base-positive records remain radius-zero classifications.  On
+each of the 22 base-negative records it enumerates all proper cyclic intervals,
+accumulates their simultaneous coordinate bounds through radius $K-1$, and
+stops at the first exactly certified positive weighted gap.  The finite result
+does not define a uniform radius outside this population.
+
+## 9. RT-C17 Exact Legal-Loss Wall
+
+The height-two wall scan covers every reduced closest positive row with
+$2\le u_0\le306$.  A three-state dynamic program computes the exact maximum
+legal loss, so this stage does not enumerate exponentially many bridges and
+is exhaustive on the displayed domain.
+
+The first exact crossing, $(23,14)$, is then enumerated completely.  Its 11,169
+legal endpoint-zero bridges are indexed by exact loss, translated code, full
+cylinder pair, endpoint states, and support endpoints.  Because the exact
+short-carry bound is one, only translated-code differences of absolute value
+at most two are paired; all such unordered pairs are retained as JSONL
+certificates and passed through the exact RT-R9 decoder.  This two-stage scale
+separates failure of the global wall from the much thinner arithmetic
+near-collision language.
+
+## 10. RT-C18 Complete Reduced-Code Fibers
+
+The first enlargement after the wall crossing uses reduced rows $(27,17)$,
+$(29,18)$, and $(31,19)$.  Their height-two languages contain 74,709,
+209,034, and 567,693 legal bridges.  A legality-aware recursive generator
+streams only accepted bridges rather than scanning raw interior words.
+
+The pass retains every legal bridge and exact loss, every non-singleton code
+fiber with cylinder decorations, and every unordered pair at centered code
+distance at most $2C_2^{\mathrm{sh}}=6$.  The affine-potential search then
+uses the complete defect dictionary to exhaust primitive heterogeneous cycles
+through length 13.  The same protocol on three larger neighboring languages
+tests whether code-fiber multiplicity persists with scale.  The length bound
+is explicit: no absence claim applies to longer cycles.
+
+## 11. RT-C19 Local Fiber-Equation Transfer
+
+The complete RT-E5 fibers on $(27,17)$ have contiguous difference support of
+length 13, 14, or 15.  The transfer probe therefore fixes one interval at a
+time, enumerates every legal internal word for each globally completable pair
+of boundary heights, and hashes the local loss numerator modulo $4D_0$.
+A collision is promoted only after reconstruction with a common legal
+exterior and direct verification of the full fiber equation.
+
+On $(46,29)$ this reduces the declared exact search from 831,061,215 complete
+bridges to 16,300,071 legal segment paths across 45 windows.  The scope is
+deliberately limited to the support lengths observed at $(27,17)$; longer and
+disconnected difference supports remain outside the dataset.
+
+## 12. Post-Quantization Data Boundary
+
+RT-R13 supersedes blind enlargement of the height-two fiber datasets as a
+closure search. Rows $(27,17)$, $(29,18)$, $(31,19)$, $(34,21)$, and
+$(46,29)$ all lie below the exact four-quantum wall. Their retained artifacts
+remain valid reduced-code and local-spectrum data.
+
+The first meaningful height-two closure dataset is now the reduced row
+$(78,49)$. Its exact seam carries belong to $\{-4,0,4\}$, and RT-R14 bounds
+where two adjacent distinct bridges may first diverge. A future dataset must
+therefore enumerate the eligible lifted-cylinder states and deterministic
+seam edges directly, stream all accepted states and pruning counters, and
+carry an independent completeness check. No $(78,49)$ run has been started.

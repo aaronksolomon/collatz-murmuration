@@ -1,6 +1,6 @@
 # Resonant Transfer Results
 
-Status: canonical exact-results note for RT-R1--RT-R8  
+Status: canonical exact-results note for RT-R1--RT-R15
 Date: 2026-07-22
 
 This file follows
@@ -10,10 +10,12 @@ The source theory returns are preserved byte-exactly under
 [`snapshots/`](./snapshots/); all displayed formulas below have been
 independently reconstructed and checked.
 
-RT-R1--RT-R8 establish the formal representative-level transfer framework.
-They do not prove legal sheet-boundary rigidity, noncoprime exclusion,
-pin-perfect rigidity, a uniform bounded pin radius, or Collatz cycle
-nonexistence.
+RT-R1--RT-R10 establish the formal representative-level transfer framework,
+RT-R11 records an exact finite height-two wall certificate, and RT-R12--RT-R15
+give lifted cylinder gluing, the legal four-quantum wall, its finite
+compatibility state, and an exact positive top-layer peel.  They do not prove
+the remaining lifted-cylinder cycle rigidity, pin-perfect rigidity, a uniform
+bounded pin radius, peel absorption, or Collatz cycle nonexistence.
 
 ## 1. Setting And Imported Foundations
 
@@ -1290,7 +1292,980 @@ replacements on the closest wild row $(104,65)=13(8,5)$.  See
 The proof above, not the finite panel, establishes the unrestricted displayed
 identity.
 
-## 10. Surviving Interfaces And Open Boundary
+## 10. RT-R9 — Integral Sheet Potential, Work, And Short Decoder
+
+**Status: Proved for every integral block-defect vector satisfying the RT-R6
+cofactor criterion; the boundary identities additionally use the RT-R8
+concatenated legal-block domain.**
+
+Retain the notation of Sections 1, 7, and 9.  On cyclic sheet vectors define
+
+```math
+(\mathcal T_d\mathbf r)_j
+=\mathsf U r_{j+1}-\mathsf V r_j,
+\qquad
+(\nabla\mathbf r)_j=r_{j+1}-r_j.
+\tag{RT-R9.1}
+```
+
+### RT-R9.1 — Affine Sheet-Potential Normal Form
+
+For $\boldsymbol\delta\in\mathbb Z^d$,
+
+```math
+\boxed{
+S_d\mid\Theta(\boldsymbol\delta)
+\iff
+\boldsymbol\delta=q\mathbf1+\mathcal T_d\mathbf r
+\quad
+(q\in\mathbb Z,\ \mathbf r\in\mathbb Z^d).
+}
+\tag{RT-R9.2}
+```
+
+The only ambiguity is
+
+```math
+\mathbf r\longmapsto\mathbf r+k\mathbf1,
+\qquad
+q\longmapsto q-D_0k.
+\tag{RT-R9.3}
+```
+
+Thus $r_0=0$ or $\min_jr_j=0$ fixes a unique sheet potential.
+
+**Proof.**  RT-R6.4 gives the unique integral vector $\mathbf m$ satisfying
+
+```math
+\mathsf U m_{j+1}-\mathsf V m_j=D_0\delta_j.
+```
+
+Since $\gcd(\mathsf U,D_0)=1$, there are unique integers
+$c_j^{\mathrm{sh}}$ with
+
+```math
+\delta_j-m_j=\mathsf Uc_j^{\mathrm{sh}},
+\qquad
+m_{j+1}-m_j=D_0c_j^{\mathrm{sh}}.
+```
+
+Their cyclic sum is zero.  Integrate
+$c_j^{\mathrm{sh}}=r_{j+1}-r_j$ and write
+$m_j=q+D_0r_j$ to obtain (RT-R9.2).  Conversely, direct substitution gives
+RT-R6.4.  If two pairs represent the same vector, their difference solves
+$\mathcal T_d\mathbf x=a\mathbf1$; invertibility over $\mathbb Q$ forces
+$\mathbf x$ to be constant and $a=-D_0x_0$, proving (RT-R9.3). $\square$
+
+### RT-R9.2 — Quantized Sheet Work And Oscillation
+
+For every representation (RT-R9.2),
+
+```math
+\boxed{
+\left\langle\boldsymbol\delta,\nabla\mathbf r\right\rangle
+=\frac{\mathsf U+\mathsf V}{2}
+\left\|\nabla\mathbf r\right\|_2^2.
+}
+\tag{RT-R9.4}
+```
+
+Consequently, if $\mathbf r$ is nonconstant, then
+
+```math
+\boxed{
+\operatorname{osc}(\boldsymbol\delta)
+:=\max_j\delta_j-\min_j\delta_j
+\ge\mathsf U+\mathsf V.
+}
+\tag{RT-R9.5}
+```
+
+Equality holds exactly when, after an integral gauge shift,
+$\mathbf r=\mathbf1_A$ for a nonempty proper cyclic sheet set $A$.  The
+nonconstant part $\mathcal T_d\mathbf1_A$ has values
+
+```math
+\mathsf U\ \text{at entrances into }A,
+\quad
+D_0\ \text{inside }A,
+\quad
+-\mathsf V\ \text{at exits from }A,
+\quad
+0\ \text{outside }A.
+\tag{RT-R9.6}
+```
+
+**Proof.**  The constant term pairs to zero with a cyclic gradient.  Expanding
+the remaining product and shifting indices gives
+
+```math
+\sum_j(\mathsf U r_{j+1}-\mathsf V r_j)(r_{j+1}-r_j)
+=\frac{\mathsf U+\mathsf V}{2}
+\sum_j(r_{j+1}-r_j)^2.
+```
+
+For an integral zero-sum vector $\mathbf c=\nabla\mathbf r$,
+
+```math
+\langle\boldsymbol\delta,\mathbf c\rangle
+\le\frac{\operatorname{osc}(\boldsymbol\delta)}2\|\mathbf c\|_1,
+\qquad
+\|\mathbf c\|_1\le\|\mathbf c\|_2^2.
+```
+
+Canceling the nonzero squared norm proves (RT-R9.5).  Equality forces every
+nonzero $c_j^{\mathrm{sh}}$ to be $\pm1$, every positive step to occur at the
+maximum defect, and every negative step at the minimum defect.  Because
+$D_0>0$, the affine formula forces all upward steps to start at one potential
+level $L$ and all downward steps at one level $L'$.  Equality of the
+oscillation with $\mathsf U+\mathsf V$ gives
+$D_0(L-L')+2\mathsf U=\mathsf U+\mathsf V$, hence $L'=L+1$.
+Cyclic connectivity leaves only these two levels.  Gauge normalization
+therefore gives $\mathbf r=\mathbf1_A$; substitution proves (RT-R9.6).
+$\square$
+
+### RT-R9.3 — Boundary Work And Binary-Cut Localization
+
+In the RT-R8 domain put
+
+```math
+B_j=\sum_s\omega_s^{(0)}q_{j,s}
+=-2^M(\delta_{j+1}-\delta_j).
+```
+
+Then
+
+```math
+\boxed{
+\mathbf B=-2^M\mathcal T_d\nabla\mathbf r,
+\qquad
+\langle S\mathbf r,\mathbf B\rangle
+=2^{M-1}(\mathsf U+\mathsf V)
+\|\nabla\mathbf r\|_2^2.
+}
+\tag{RT-R9.7}
+```
+
+If $\mathbf r$ is nonconstant, there is a nonempty proper superlevel set
+$A$ satisfying
+
+```math
+\boxed{
+\langle\boldsymbol\delta,\nabla\mathbf1_A\rangle
+\ge\frac{\mathsf U+\mathsf V}{2}|\partial A|.
+}
+\tag{RT-R9.8}
+```
+
+Hence some cyclic component $[a,b)$ of $A$ obeys the oriented chord bound
+
+```math
+\boxed{\delta_{a-1}-\delta_{b-1}\ge\mathsf U+\mathsf V.}
+\tag{RT-R9.9}
+```
+
+**Proof.**  Cyclic difference commutes with $\mathcal T_d$, and summation by
+parts converts $\langle S\mathbf r,\mathbf B\rangle$ into
+$2^M\langle\boldsymbol\delta,\nabla\mathbf r\rangle$; apply (RT-R9.4).
+After fixing $\min r_j=0$, write
+$\mathbf r=\sum_{h\ge1}\mathbf1_{\{r\ge h\}}$.  Discrete coarea gives
+$\sum_h|\partial\{r\ge h\}|=\|\nabla\mathbf r\|_1
+\le\|\nabla\mathbf r\|_2^2$.  Combining this with (RT-R9.4) proves that at
+least one level satisfies (RT-R9.8).  Its pairing is the sum of its oriented
+entry-minus-exit defect chords, so one of its $|\partial A|/2$ components
+satisfies (RT-R9.9). $\square$
+
+### RT-R9.4 — Bounded Carry And Exact Short Decoder
+
+Assume the legal reduced blocks have height at most $H$, and put
+
+```math
+\mathcal M_0=\sum_{s=0}^{u_0-1}\omega_s^{(0)},
+\qquad
+B_H=(1-2^{-H})\mathcal M_0,
+\qquad
+C_H^{\mathrm{sh}}=\left\lfloor\frac{B_H}{\mathsf U}\right\rfloor.
+\tag{RT-R9.10}
+```
+
+Every cofactor-admissible legal loss vector has sheet carries satisfying
+
+```math
+\boxed{|c_j^{\mathrm{sh}}|\le C_H^{\mathrm{sh}}<u_0/3.}
+\tag{RT-R9.11}
+```
+
+Define the normalized reduced code
+
+```math
+\chi_{\mathrm{sh}}(K)
+=\left[\mathsf U^{-1}\Delta_0(K)\right]_{D_0}.
+\tag{RT-R9.12}
+```
+
+If $4C_H^{\mathrm{sh}}<D_0$, set
+
+```math
+h_j=\operatorname{cent}_{D_0}
+\left(\chi_{\mathrm{sh}}(K^{(j)})
+-\chi_{\mathrm{sh}}(K^{(0)})\right).
+```
+
+Then cofactor closure is equivalent to all of the following exact checks:
+
+```math
+d\mid\sum_jh_j,
+\qquad
+c_0^{\mathrm{sh}}=-\frac1d\sum_jh_j,
+\qquad
+c_j^{\mathrm{sh}}=c_0^{\mathrm{sh}}+h_j,
+\qquad
+|c_j^{\mathrm{sh}}|\le C_H^{\mathrm{sh}},
+\tag{RT-R9.13}
+```
+
+```math
+r_0=0,
+\qquad
+r_{j+1}=r_j+c_j^{\mathrm{sh}},
+\qquad
+r_d=0,
+\tag{RT-R9.14}
+```
+
+and constancy in $j$ of
+
+```math
+\boxed{
+q_j=\Delta_0(K^{(j)})
+-(\mathsf U r_{j+1}-\mathsf V r_j).
+}
+\tag{RT-R9.15}
+```
+
+Finally, for the cylinder pair $(R(K),H(K))$ and
+$\tau(K)=H(K)-R(K)$,
+
+```math
+\boxed{
+\chi_{\mathrm{sh}}(K)-\chi_{\mathrm{sh}}(K')
+\equiv\tau(K')-\tau(K)\pmod{D_0}.
+}
+\tag{RT-R9.16}
+```
+
+**Proof.**  RT-R6.4c expresses every $m_j$ as a positive weighted average of
+the $\delta_j\in[0,B_H]$.  Since
+$\delta_j-m_j=\mathsf Uc_j^{\mathrm{sh}}$, the first bound follows.  Also
+
+```math
+\frac{\omega_s^{(0)}}{\mathsf U}
+\le\frac13
+\left(\frac{\mathsf U}{\mathsf V}\right)^{s/u_0-1}
+<\frac13,
+```
+
+which proves the strict row bound.  Reducing
+$\delta_j=q+D_0r_j+\mathsf Uc_j^{\mathrm{sh}}$ modulo $D_0$ gives
+$\chi_{\mathrm{sh}}(K^{(j)})=a+c_j^{\mathrm{sh}}$.  Under
+$4C_H^{\mathrm{sh}}<D_0$, centered differences recover
+$h_j=c_j^{\mathrm{sh}}-c_0^{\mathrm{sh}}$ uniquely.  Zero sum determines
+(RT-R9.13), integration gives (RT-R9.14), and (RT-R9.2) is then exactly the
+constant-intercept test (RT-R9.15).  Lastly,
+$\rho(K)=\mathsf U H(K)-\mathsf V R(K)$ and
+$\Delta_0(K)=\mathcal M_0-\rho(K)$; reduce modulo $D_0$ to obtain
+(RT-R9.16). $\square$
+
+## 11. RT-R10 — Interval-Transfer Hull And Positive-Cost Exclusion
+
+**Status: Proved for every nonnegative cyclic transfer circuit with an exact
+positive-weight budget.**
+
+Consider
+
+```math
+A_it_i-B_it_{i+1}=d_i,
+\qquad
+t_i\in\mathbb Z_{\ge0},
+\qquad
+i\pmod m,
+\tag{RT-R10.1}
+```
+
+with positive integers $A_i,B_i$.  For a directed interval $I=[r,s)$ put
+
+```math
+A_I=\prod_{i=r}^{s-1}A_i,
+\qquad
+B_I=\prod_{i=r}^{s-1}B_i,
+```
+
+```math
+\Theta_I(\mathbf d)
+=\sum_{j=r}^{s-1}d_j
+\left(\prod_{h=r}^{j-1}B_h\right)
+\left(\prod_{h=j+1}^{s-1}A_h\right).
+\tag{RT-R10.2}
+```
+
+Then exact elimination gives
+
+```math
+\boxed{A_It_r-B_It_s=\Theta_I(\mathbf d).}
+\tag{RT-R10.3}
+```
+
+Consequently
+
+```math
+\Theta_I>0
+\Longrightarrow
+t_r\ge\left\lceil\frac{\Theta_I}{A_I}\right\rceil,
+\qquad
+\Theta_I<0
+\Longrightarrow
+t_s\ge\left\lceil\frac{-\Theta_I}{B_I}\right\rceil.
+\tag{RT-R10.4}
+```
+
+Let $\ell_i^{(R)}$ be the maximum of zero and all bounds in (RT-R10.4)
+forced at endpoint $i$ by intervals of length at most $R$.  If the circuit
+also has an exact budget
+
+```math
+\mathfrak G_0+\sum_iW_it_i=0,
+\qquad
+W_i>0,
+```
+
+then
+
+```math
+\boxed{
+\mathfrak G_0+\mathfrak L_R^{\mathrm{int}}>0,
+\qquad
+\mathfrak L_R^{\mathrm{int}}
+:=\sum_iW_i\ell_i^{(R)},
+\quad\Longrightarrow\quad
+\text{no nonnegative integral solution}.
+}
+\tag{RT-R10.5}
+```
+
+For $R=1$, (RT-R10.4) is the signed one-edge demand of RT-R7.8 and
+CBR-R17.1.  For $R=2$ its exact numerator is
+
+```math
+\Theta_{[i,i+2)}=A_{i+1}d_i+B_id_{i+1},
+\tag{RT-R10.6}
+```
+
+the radius-two Schur numerator used in RT-C1.
+
+**Proof.**  Multiply successive equations to eliminate every interior
+coordinate; induction gives (RT-R10.2)--(RT-R10.3).  Nonnegativity gives
+(RT-R10.4).  Every solution therefore satisfies
+$t_i\ge\ell_i^{(R)}$ simultaneously.  Multiply by the positive weights, sum,
+and compare with the exact budget to prove (RT-R10.5). $\square$
+
+## 12. RT-R11 — First Exact Height-Two Legal-Loss Wall Crossing
+
+**Status: Computer-assisted proved on every reduced closest positive row with
+$2\le u_0\le306$, with exhaustive short-code classification at $(23,14)$.**
+
+For a reduced row $(n_0,u_0)$ let
+
+```math
+\Delta_{\max}^{(2)}(n_0,u_0)
+=
+\max_{\substack{
+K_0=K_{u_0}=0\\
+0\le K_s\le2\\
+K_{s+1}\le K_s+\epsilon_s
+}}
+\sum_{s=0}^{u_0-1}
+\omega_s^{(0)}\left(1-\frac1{2^{K_s}}\right).
+\tag{RT-R11.1}
+```
+
+The exact maximum is computed by retaining, after each phase, the maximum
+partial loss for each terminal height in $\{0,1,2\}$.  Direct recurrence
+verification and exhaustive small-language regression give
+
+```math
+\Delta_{\max}^{(2)}(21,13)=3{,}492{,}780
+<2^{21}+3^{13}=3{,}691{,}475,
+\tag{RT-R11.2}
+```
+
+whereas
+
+```math
+\boxed{
+\Delta_{\max}^{(2)}(23,14)=13{,}682{,}436
+>2^{23}+3^{14}=13{,}171{,}577.
+}
+\tag{RT-R11.3}
+```
+
+Thus $(23,14)$ is the first exact wall crossing in the declared reduced
+closest-row domain.
+
+The complete $(23,14)$ height-two language contains 11,169 bridges, with
+11,169 distinct losses and 11,169 distinct translated codes
+$\chi_{\mathrm{sh}}$.  Here $C_2^{\mathrm{sh}}=1$.  Exactly 12 unordered
+pairs satisfy the RT-R9 short-code range and reach its carry/intercept test.
+Every one satisfies
+
+```math
+\chi_{\mathrm{sh}}(K')-\chi_{\mathrm{sh}}(K)=2,
+\qquad
+\Delta_0(K')-\Delta_0(K)=2{,}354{,}660,
+\qquad
+\tau(K')-\tau(K)=-2,
+\tag{RT-R11.4}
+```
+
+with decoded carry $(-1,1)$ and intercept oscillation
+
+```math
+\boxed{
+(2^{23}+3^{14})-2{,}354{,}660
+=10{,}816{,}917>0.
+}
+\tag{RT-R11.5}
+```
+
+Hence none of the 12 pairs has constant intercept.  The certificate proves
+only the stated finite height-two result; it does not prove uniform
+translated-code rigidity.
+
+**Verification.**  The recurrence tests every legal transition among the
+three height states and therefore computes (RT-R11.1) exactly.  At $(23,14)$,
+the raw language is independently enumerated by the defining gap inequalities.
+Hashing by $\chi_{\mathrm{sh}}$ exhausts all code differences of absolute
+value at most $2C_2^{\mathrm{sh}}$ without a quadratic scan, and each retained
+pair is checked by RT-R9.13--RT-R9.15.  The raw certificate and reproducibility
+command are recorded in
+[`rt_legal_loss_wall_20260722_summary.md`](../../../../working_data/resonant_transfer/rt_legal_loss_wall_20260722_summary.md).
+
+## 13. RT-R12 — Lifted Cylinder Seam Factorization
+
+**Status: Proved for legal reduced-block tuples; the full-modulus statement
+uses the ordinary positive fixed-point interpretation of the concatenated
+word.**
+
+Let $K^{(j)}$ have least cylinder pair $(R_j,H_j)$, so
+
+```math
+0\le R_j<\mathsf U,
+\qquad
+0\le H_j<\mathsf V,
+\qquad
+\rho_j=\mathsf U H_j-\mathsf V R_j,
+\qquad
+\delta_j=\mathcal M_0-\rho_j.
+\tag{RT-R12.1}
+```
+
+Every integral lift of this cylinder pair is uniquely
+
+```math
+\widehat R_j=R_j+\mathsf U k_j,
+\qquad
+\widehat H_j=H_j+\mathsf V k_j,
+\qquad
+k_j\in\mathbb Z.
+\tag{RT-R12.2}
+```
+
+Then the RT-R6 cofactor class vanishes if and only if there are integral lifts
+and an integer $a$ satisfying the constant-seam equations
+
+```math
+\boxed{
+\widehat H_j-\widehat R_{j+1}=a
+\qquad(j\bmod d).
+}
+\tag{RT-R12.3}
+```
+
+Equivalently,
+
+```math
+H_j+\mathsf V k_j
+=R_{j+1}+\mathsf U k_{j+1}+a.
+\tag{RT-R12.4}
+```
+
+A common lift-gauge change $k_j\mapsto k_j+t$ sends
+$a\mapsto a-D_0t$.  Hence the seam class $[a]_{D_0}$ is invariant.  The full
+integer obstruction vanishes exactly when the cofactor class vanishes and
+
+```math
+\boxed{a\equiv0\pmod{D_0}.}
+\tag{RT-R12.5}
+```
+
+In that case a common gauge makes $a=0$, giving exact cyclic gluing:
+
+```math
+\boxed{
+H_j+\mathsf V k_j
+=R_{j+1}+\mathsf U k_{j+1}.
+}
+\tag{RT-R12.6}
+```
+
+### Proof
+
+By RT-R9.2, cofactor closure is equivalent to
+
+```math
+\delta_j=q+\mathsf U r_{j+1}-\mathsf V r_j.
+```
+
+Choose $a,b\in\mathbb Z$ with
+
+```math
+\mathcal M_0-q=\mathsf U a+D_0b,
+```
+
+which is possible because $\gcd(\mathsf U,D_0)=1$, and set
+
+```math
+\widehat R_j=b-r_j,
+\qquad
+\widehat H_j=b-r_{j+1}+a.
+```
+
+Then
+
+```math
+\mathsf U\widehat H_j-\mathsf V\widehat R_j
+=\mathcal M_0-q-\mathsf U r_{j+1}+\mathsf V r_j
+=\rho_j,
+```
+
+so (RT-R12.2) holds for unique $k_j$, and
+(RT-R12.3) is immediate.  Conversely, (RT-R12.3) gives
+
+```math
+\delta_j
+=\mathcal M_0-\mathsf U a
++\mathsf U(-\widehat R_{j+1})
+-\mathsf V(-\widehat R_j),
+```
+
+which is the RT-R9.2 normal form.
+
+The rational boundary orbit associated with a constant seam is
+
+```math
+x_j=\widehat R_j+s,
+\qquad
+s=\frac{\mathsf U a}{D_0}.
+```
+
+Indeed, the block map sends $x_j$ to $x_{j+1}$ precisely when
+$a+(\mathsf V/\mathsf U)s=s$.  It is an integral orbit in the prescribed
+binary cylinders exactly when $s\in\mathsf U\mathbb Z$, equivalently
+$D_0\mid a$.  This proves (RT-R12.5)--(RT-R12.6). $\square$
+
+### Scope note
+
+The theorem is integral and remains valid when $D_0$ and $S_d$ share primes;
+it uses no semisimple CRT splitting.  The raw least-cylinder quantities
+$H_j-R_j$ determine the seam only modulo $D_0$ until a lift gauge is chosen.
+
+## 14. RT-R13 — Legal Carry Quantization And Four-Quantum Closure
+
+**Status: Proved for maximum-walk legal reduced blocks.  The basin corollary
+is conditional on the imported verification below $2^{71}$.**
+
+### RT-R13.1 — Universal legal carry quantization
+
+Let $a_t^{(0)}$ be the reduced mechanical increment word.  Since
+$z_0<u_0$,
+
+```math
+a_0^{(0)}=0,
+\qquad
+K_0=0,
+\qquad
+K_1\le K_0+a_0^{(0)}=0.
+```
+
+Thus $K_1=0$, the first reconstructed odd gap is zero, and every rooted legal
+block begins with parity bits `11`.  Its cylinder start therefore satisfies
+
+```math
+\boxed{R(K)\equiv3\pmod4.}
+\tag{RT-R13.1}
+```
+
+In a constant-seam tuple put
+
+```math
+c_j=r_{j+1}-r_j
+=\widehat R_j-\widehat R_{j+1}.
+\tag{RT-R13.2}
+```
+
+Because $\mathsf U\equiv0\pmod4$, (RT-R13.1) gives
+
+```math
+\boxed{c_j\in4\mathbb Z\quad\text{for every }j.}
+\tag{RT-R13.3}
+```
+
+### RT-R13.2 — Four-quantum primitive alternative
+
+RT-R9.4 and $\sum_jc_j=0$ give
+
+```math
+\frac{\mathsf U+\mathsf V}{2}\|\mathbf c\|_2^2
+=\langle\boldsymbol\delta,\mathbf c\rangle
+\le
+\frac{\operatorname{osc}(\boldsymbol\delta)}2
+\|\mathbf c\|_1.
+```
+
+If $\mathbf c\ne0$, (RT-R13.3) implies
+$\|\mathbf c\|_2^2\ge4\|\mathbf c\|_1$, hence
+
+```math
+\boxed{
+\operatorname{osc}(\boldsymbol\delta)
+\ge4(\mathsf U+\mathsf V).
+}
+\tag{RT-R13.4}
+```
+
+If $\mathbf c=0$, RT-R9.2 makes every $\delta_j$ equal.  Equal losses give
+equal $\rho_j$, while
+
+```math
+\rho_j\equiv-\mathsf V R_j\pmod{\mathsf U}.
+```
+
+Since $\mathsf V$ is a unit modulo $\mathsf U$ and
+$0\le R_j<\mathsf U$, all $R_j$ coincide.  Cylinder uniqueness makes the
+rooted blocks identical.  Therefore every cofactor-closed legal tuple obeys
+the exact alternative
+
+```math
+\boxed{
+\begin{array}{ll}
+\text{either}&
+K^{(0)}=\cdots=K^{(d-1)}
+\text{ and the concatenated word is a proper power},\\[1mm]
+\text{or}&
+\operatorname{osc}(\boldsymbol\delta)
+\ge4(\mathsf U+\mathsf V).
+\end{array}
+}
+\tag{RT-R13.5}
+```
+
+### RT-R13.3 — Exact legal envelope
+
+For height cap $H$, define
+
+```math
+K_t^{\max,H}
+=
+\min\left\{
+H,\left\lfloor\frac{tz_0}{u_0}\right\rfloor
+\right\}.
+\tag{RT-R13.6}
+```
+
+Every legal bridge satisfies $K_t\le K_t^{\max,H}$, and
+$K^{\max,H}$ itself is legal, including its terminal drop to
+$K_{u_0}=0$.  Since the loss is coordinatewise increasing,
+
+```math
+\boxed{
+B_H^{\mathrm{leg}}
+=
+\max_K\Delta_0(K)
+=
+\sum_{t=0}^{u_0-1}
+\omega_t^{(0)}
+\left(
+1-2^{-\min\{H,\lfloor tz_0/u_0\rfloor\}}
+\right).
+}
+\tag{RT-R13.7}
+```
+
+The unrestricted envelope is obtained by omitting $H$ from the minimum.
+Consequently,
+
+```math
+\boxed{
+B_H^{\mathrm{leg}}<4(\mathsf U+\mathsf V)
+\Longrightarrow
+\text{no least-period noncoprime integer-admissible bridge of height }\le H.
+}
+\tag{RT-R13.8}
+```
+
+Exact evaluation on reduced closest positive rows leaves the first rows
+shown below after combining (RT-R13.8) with the lift ceiling in RT-R13.4:
+
+| Height cap | First row surviving both gates |
+|---:|---:|
+| $2$ | $(78,49)$ |
+| $3$ | $(73,46)$ |
+| $4$ | $(65,41)$ |
+| unrestricted | $(65,41)$ |
+
+At $(78,49)$,
+
+```math
+\left\lfloor
+\frac{B_2^{\mathrm{leg}}}{\mathsf U}
+\right\rfloor=7.
+```
+
+Together with (RT-R13.3), the only possible carries there are
+
+```math
+\boxed{c_j\in\{-4,0,4\}.}
+\tag{RT-R13.9}
+```
+
+### RT-R13.4 — Positive lift ceiling
+
+Under full integer gluing, write the positive block-boundary orbit as
+
+```math
+x_j=R_j+\mathsf U k_j,
+\qquad
+k_j\ge0.
+```
+
+If $K=\max_jk_j$, the incoming seam at an index attaining $K$ gives
+
+```math
+R_j+\mathsf U K
+=H_{j-1}+\mathsf V k_{j-1}
+\le(\mathsf V-1)+\mathsf V K.
+```
+
+Hence
+
+```math
+\boxed{
+K\le
+\left\lfloor\frac{\mathsf V-1}{D_0}\right\rfloor,
+\qquad
+x_j<\frac{\mathsf U^2}{D_0}.
+}
+\tag{RT-R13.10}
+```
+
+Using the imported verified basin,
+
+```math
+\boxed{
+\frac{\mathsf U^2}{D_0}\le2^{71}
+\Longrightarrow
+\text{no nontrivial positive cycle on this reduced row}.
+}
+\tag{RT-R13.11}
+```
+
+The first reduced closest row where this ceiling exceeds the basin is
+$(65,41)$, with
+
+```math
+\log_2\left(\frac{\mathsf U^2}{D_0}\right)
+=71.4551448\ldots.
+```
+
+### Scope note
+
+The four-quantum wall concerns cofactor closure and already excludes every
+heterogeneous tuple below it.  Full integer admissibility additionally
+requires zero seam class as in RT-R12.5.  The displayed first-row table is an
+exact evaluation of closed formulas, not enumeration of bridge languages.
+
+## 15. RT-R14 — Early Divergence And The Finite Lifted-Cylinder Graph
+
+**Status: Proved for bounded-height legal reduced blocks satisfying the
+constant-seam equations.**
+
+Let $K\ne K'$ and
+
+```math
+p=\min\{t:K_t\ne K_t'\}.
+```
+
+The physical position of their $p$-th odd bit is
+
+```math
+j_p(K)
+=
+\left\lfloor\frac{pn_0}{u_0}\right\rfloor-K_p.
+\tag{RT-R14.1}
+```
+
+The parity words first differ at the earlier of $j_p(K)$ and $j_p(K')$.
+Cylinder uniqueness therefore gives the exact valuation
+
+```math
+\boxed{
+v_2(R(K)-R(K'))
+=
+\left\lfloor\frac{pn_0}{u_0}\right\rfloor
+-\max\{K_p,K_p'\}.
+}
+\tag{RT-R14.2}
+```
+
+If the height is at most $H$, the exact legal envelope sharpens the carry
+bound to
+
+```math
+|c_j|
+\le
+\left\lfloor\frac{B_H^{\mathrm{leg}}}{\mathsf U}\right\rfloor
+<\frac{u_0}{3}.
+\tag{RT-R14.3}
+```
+
+For two adjacent distinct blocks in a constant-seam tuple,
+$c_j\equiv R_j-R_{j+1}\pmod{\mathsf U}$.  Since
+$|c_j|<\mathsf U$, (RT-R14.2)--(RT-R14.3) force their first differing phase
+to satisfy
+
+```math
+\boxed{
+p<
+\frac{u_0}{n_0}
+\left(
+H+\log_2\frac{u_0}{3}+1
+\right).
+}
+\tag{RT-R14.4}
+```
+
+Thus every heterogeneous accepted low-height seam diverges within
+$O(\log u_0)$ odd phases.
+
+Under full gluing, RT-R13.10 bounds the state set
+
+```math
+(K,k),
+\qquad
+0\le k\le
+\left\lfloor\frac{\mathsf V-1}{D_0}\right\rfloor.
+```
+
+The edge equation is
+
+```math
+\boxed{
+H(K)+\mathsf V k
+=R(K')+\mathsf U k'.
+}
+\tag{RT-R14.5}
+```
+
+For a fixed state $(K,k)$, the next residue and lift are forced:
+
+```math
+R(K')
+\equiv H(K)+\mathsf V k\pmod{\mathsf U},
+\qquad
+k'=
+\left\lfloor
+\frac{H(K)+\mathsf V k}{\mathsf U}
+\right\rfloor.
+\tag{RT-R14.6}
+```
+
+Parity-cylinder uniqueness supplies at most one legal $K'$ with that residue.
+Hence (RT-R14.5) is a deterministic finite partial map.  The remaining
+noncoprime theorem is exclusion of its nontrivial directed cycles on rows
+surviving RT-R13.
+
+## 16. RT-R15 — Positive Top-Layer Peel
+
+**Status: Proved identity under the CBR-R4 positive dense repayment.  Peel
+absorption preserving positivity and integrality remains conjectural.**
+
+Let
+
+```math
+(\mathcal G_aU)_t
+=2^{a_t+1}U_{t+1}-3U_t
+=d_t,
+\qquad
+d_t=2^{M-L_t},
+\tag{RT-R15.1}
+```
+
+where CBR-R4 gives
+
+```math
+U_t>0,
+\qquad
+v_2(U_t)=M-L_t.
+\tag{RT-R15.2}
+```
+
+Put
+
+```math
+J=\{t:L_t=M\},
+\qquad
+e_t=\mathbf1_J(t).
+```
+
+Then $U_t\equiv e_t\pmod2$, so
+
+```math
+U_t'=\frac{U_t-e_t}{2}\in\mathbb Z_{\ge0}.
+\tag{RT-R15.3}
+```
+
+Define
+
+```math
+L_t^-=\min\{L_t,M-1\},
+\qquad
+d_t^-=2^{M-1-L_t^-}.
+```
+
+Substitution in (RT-R15.1) gives the exact peel identity
+
+```math
+\boxed{
+(\mathcal G_aU')_t
+=d_t^-+b_t^J,
+\qquad
+b_t^J=e_t-2^{a_t}e_{t+1}.
+}
+\tag{RT-R15.4}
+```
+
+Since the reduced mechanical gaps satisfy $a_t\in\{0,1\}$,
+
+```math
+\boxed{b_t^J\in\{-2,-1,0,1\}.}
+\tag{RT-R15.5}
+```
+
+Thus removing the top binary digit of the positive dense repayment lowers the
+bridge height by one and introduces a bounded signed legal boundary debt.
+What remains unproved is that this debt can always be excluded by interval
+transfer or absorbed while preserving positive integral repayment.
+
+## 17. Surviving Interfaces And Open Boundary
 
 The audit produces the following exact separation.
 
@@ -1305,6 +2280,23 @@ The audit produces the following exact separation.
 - RT-R8 identifies the sheet boundary exactly with the cyclic derivative of
   the established CRF block-defect language; the remaining noncoprime issue is
   which decorated legal derivatives admit global repayment.
+- RT-R9 converts every cofactor hit into an integral sheet potential with
+  quantized positive work, an oscillation/chord alternative, and—under its
+  explicit no-wrap hypothesis—an exact bounded carry/intercept decoder.
+- RT-R10 replaces fixed-radius motif matching by the exact interval-transfer
+  hull and its monotone positive-cost exclusion hierarchy.
+- RT-R11 shows that the coarse loss wall genuinely disappears already at
+  $(23,14)$, while the translated-code slice there remains exactly rigid; the
+  missing information is arithmetic compatibility, not merely loss size.
+- RT-R12 identifies cofactor closure with constant lifted cylinder seams and
+  full integer admissibility with zero seam class.
+- RT-R13 proves that legal seams carry in multiples of four, strengthens the
+  first work wall to $4(\mathsf U+\mathsf V)$, supplies the exact legal loss
+  envelope, and adds the reduced-row lift ceiling.
+- RT-R14 reduces every surviving low-height noncoprime problem to primitive
+  cycles of a deterministic finite lifted-cylinder map with early divergence.
+- RT-R15 gives an exact positive top-layer peel for high bridges, but not the
+  positivity-preserving absorption needed for induction.
 
 The missing theorem is not another formal connector.  It is a legal rigidity
 statement coupling the reconstructed positive source to the two signed sheet
@@ -1313,7 +2305,7 @@ accepted coupled repayment except through a repeated configuration or through
 a correction whose exact cost violates the available positive-work budget.
 Neither split exactness nor primewise completeness proves that statement.
 
-## 11. Source Map
+## 18. Source Map
 
 - Byte-exact transverse theory return:
   [`resonant-transfer-transverse-theory-return-2026-07-21.txt`](./snapshots/resonant-transfer-transverse-theory-return-2026-07-21.txt)
@@ -1323,5 +2315,9 @@ Neither split exactness nor primewise completeness proves that statement.
   [`resonant-transfer-noncoprime-block-cocycle-theory-return-2026-07-21.txt`](./snapshots/resonant-transfer-noncoprime-block-cocycle-theory-return-2026-07-21.txt)
 - Byte-exact pin return:
   [`resonant-transfer-pin-descent-theory-return-2026-07-21.txt`](./snapshots/resonant-transfer-pin-descent-theory-return-2026-07-21.txt)
+- Byte-exact legal-intercept return:
+  [`resonant-transfer-legal-intercept-rigidity-theory-return-2026-07-22.txt`](./snapshots/resonant-transfer-legal-intercept-rigidity-theory-return-2026-07-22.txt)
+- Byte-exact lifted-cylinder/quantized-wall return:
+  [`resonant-transfer-lifted-cylinder-quantized-wall-theory-return-2026-07-22.txt`](./snapshots/resonant-transfer-lifted-cylinder-quantized-wall-theory-return-2026-07-22.txt)
 - Audit and development history:
   [`resonant-transfer-work.md`](./resonant-transfer-work.md)

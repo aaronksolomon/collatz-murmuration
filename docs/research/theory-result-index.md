@@ -318,6 +318,59 @@ Source:
   trace is exactly $-2^M(\Delta_{j+1}-\Delta_j)$.  Thus the sheet boundary
   retains precisely the augmentation-zero part of the CRF block-loss vector.
 
+- **Integral sheet potential, work, and short decoder (RT-R9).** — *Proved
+  for cofactor-admissible integral defect vectors, with boundary statements in
+  the RT-R8 domain.*  Cofactor closure is equivalent to
+  $\boldsymbol\delta=q\mathbf1+\mathcal T_d\mathbf r$ and satisfies
+  $\langle\boldsymbol\delta,\nabla\mathbf r\rangle
+  =(\mathsf U+\mathsf V)\|\nabla\mathbf r\|_2^2/2$.  Every nonconstant
+  potential forces defect oscillation and an oriented sheet chord of size at
+  least $\mathsf U+\mathsf V$; equality is exactly a binary sheet cut.  Under
+  the displayed height and no-wrap bounds, centered reduced-code differences
+  decode the integral carry and reduce closure to a constant-intercept check.
+
+- **Interval-transfer hull and positive-cost exclusion (RT-R10).** — *Proved
+  for nonnegative cyclic transfer circuits with an exact positive-weight
+  budget.*  Exact interval elimination yields simultaneous endpoint lower
+  bounds; their coordinatewise hull gives a monotone sufficient exclusion.
+  Radius one recovers signed defect demand, while radius two has Schur
+  numerator $A_{i+1}d_i+B_id_{i+1}$.
+
+- **First exact height-two legal-loss wall crossing (RT-R11).** —
+  *Computer-assisted proved on the 187 reduced closest positive rows with
+  $2\le u_0\le306$, and exhaustive at the first crossing $(23,14)$.*  The
+  exact legal maximum remains below $\mathsf U+\mathsf V$ at $(21,13)$ and
+  first exceeds it at $(23,14)$.  The complete first-crossing language has
+  11,169 distinct translated codes; its 12 decoder-reaching short pairs all
+  have one common nonzero intercept oscillation and none closes.
+
+- **Lifted cylinder seam factorization (RT-R12).** — *Proved for integral
+  reduced-cylinder tuples.*  The cofactor class vanishes exactly when the
+  cylinder pair admits integral lifts with one constant cyclic seam.  The seam
+  is gauge-invariant modulo $D_0$, and the full integer obstruction vanishes
+  exactly when its class is zero.
+
+- **Legal carry quantization and four-quantum closure (RT-R13).** — *Proved
+  for maximum-walk legal reduced blocks; the basin corollary imports the
+  verified Collatz basin below $2^{71}$.*  Every legal cylinder begins in
+  residue $3\bmod4$, so every seam carry is divisible by four.  A cofactor
+  closure is therefore either a repeated proper power or has defect
+  oscillation at least $4(\mathsf U+\mathsf V)$.  The exact legal loss
+  envelope and positive-lift ceiling give finite reduced-row exclusion gates.
+
+- **Early divergence and finite lifted-cylinder graph (RT-R14).** — *Proved
+  for bounded-height legal blocks satisfying the constant-seam equations.*
+  The first bridge-height difference gives the exact $2$-adic valuation of
+  the cylinder-start difference.  Every surviving low-height heterogeneous
+  seam diverges within $O(\log u_0)$ phases, and full gluing is a deterministic
+  finite partial map on the bounded lifted-cylinder states.
+
+- **Positive top-layer peel (RT-R15).** — *Proved identity under the CBR-R4
+  positive dense repayment.*  Removing the top binary layer preserves
+  nonnegative integrality and lowers the target height while adding a signed
+  boundary debt in $\{-2,-1,0,1\}$.  Absorption of that debt while preserving
+  positive integral repayment is not part of the result.
+
 ### 1.2c Integer-admissibility canonical consolidation
 
 Source:

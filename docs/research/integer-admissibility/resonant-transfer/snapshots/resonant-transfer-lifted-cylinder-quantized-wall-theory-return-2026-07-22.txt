@@ -1,0 +1,1107 @@
+The update changes the next target materially. The ten deep decoder cases are not near integral sheet solutions; they are all rejected by a stronger congruence that is already latent in the legal cylinder coordinates.
+
+I would promote the following four results, subject only to checking cyclic orientation conventions against the repository. The first gives a representative-level algebraic closure of the coprime/noncoprime obstruction. The second closes a substantial noncoprime region. The third identifies the exact finite legal state needed beyond that region. The fourth gives a cleaner entry into the (M\ge3) branch.
+
+State Packet 03 remains the authoritative baseline through CBR-R19 and the earlier Resonant Extension stack; its stated open branches were low-height pin closure, sign-changing boundary work, and the noncoprime cofactor.  
+
+# 1. Lifted cylinder gluing closes the algebraic obstruction
+
+Write
+
+[
+(n,u)=d(n_0,u_0),\qquad
+\mathsf U=2^{n_0},\qquad
+\mathsf V=3^{u_0},
+]
+
+[
+D_0=\mathsf U-\mathsf V,\qquad
+D=\mathsf U^d-\mathsf V^d=D_0S_d.
+]
+
+For the (j)-th reduced legal block (K^{(j)}), let
+
+[
+(R_j,H_j)
+]
+
+be its least binary/ternary cylinder pair and let
+
+[
+\rho_j=\mathsf U H_j-\mathsf V R_j,
+\qquad
+\delta_j=\mathcal M_0-\rho_j.
+]
+
+The cylinder pair is characterized by
+
+[
+0\le R_j<\mathsf U,\qquad
+0\le H_j<\mathsf V,
+]
+
+and every integral lift of that same block cylinder has the form
+
+[
+\widehat R_j=R_j+\mathsf U k_j,\qquad
+\widehat H_j=H_j+\mathsf V k_j,
+\qquad k_j\in\mathbb Z.
+]
+
+This is the usual mixed-radix cylinder lifting law.  The noncoprime block-loss decomposition already expresses the full loss through these reduced blocks. 
+
+## Candidate RT-R11 — Lifted Cylinder Seam Factorization
+
+The RT-R9 cofactor condition is equivalent to constant gluing of lifted cylinder pairs:
+
+[
+\boxed{
+S_d\mid\Theta(\delta)
+\iff
+\exists,a\in\mathbb Z,\ k_0,\ldots,k_{d-1}\in\mathbb Z:
+\quad
+\widehat H_j-\widehat R_{j+1}=a
+\quad(j\bmod d).
+}
+\tag{1}
+]
+
+Equivalently,
+
+[
+\boxed{
+H_j+\mathsf V k_j
+=================
+
+R_{j+1}+\mathsf U k_{j+1}+a.
+}
+\tag{2}
+]
+
+The residue
+
+[
+[a]_{D_0}
+]
+
+is independent of the common lift gauge. Indeed, replacing every (k_j) by (k_j+t) replaces (a) by
+
+[
+a-D_0t.
+]
+
+The full integer obstruction vanishes exactly when the seam can be gauged to zero:
+
+[
+\boxed{
+D\mid\rho(W)
+\iff
+S_d\mid\Theta(\delta)
+\ \text{and}\
+a\equiv0\pmod{D_0}.
+}
+\tag{3}
+]
+
+When (a=D_0\ell), replacing (k_j) by (k_j+\ell) gives
+
+[
+\boxed{
+H_j+\mathsf V k_j
+=================
+
+R_{j+1}+\mathsf U k_{j+1}.
+}
+\tag{4}
+]
+
+Thus full integer admissibility is exactly cyclic gluing of integral cylinder lifts.
+
+## Proof from RT-R9
+
+RT-R9 gives
+
+[
+\delta_j=q+\mathsf U r_{j+1}-\mathsf V r_j.
+]
+
+Hence
+
+[
+\rho_j
+======
+
+\mathcal M_0-q-\mathsf U r_{j+1}+\mathsf V r_j.
+]
+
+Since (\gcd(\mathsf U,D_0)=1), choose integers (a,b) such that
+
+[
+\mathcal M_0-q=\mathsf U a+D_0b.
+]
+
+Set
+
+[
+\widehat R_j=b-r_j,
+\qquad
+\widehat H_j=b-r_{j+1}+a.
+]
+
+Then
+
+[
+\mathsf U\widehat H_j-\mathsf V\widehat R_j
+===========================================
+
+\rho_j,
+]
+
+so ((\widehat R_j,\widehat H_j)) is an integral lift of ((R_j,H_j)), and
+
+[
+\widehat H_j-\widehat R_{j+1}=a.
+]
+
+Conversely, if (1) holds, then
+
+[
+\rho_j
+======
+
+\mathsf U(\widehat R_{j+1}+a)
+-\mathsf V\widehat R_j,
+]
+
+and therefore
+
+[
+\delta_j
+========
+
+\mathcal M_0-\mathsf U a
++\mathsf U(-\widehat R_{j+1})
+-\mathsf V(-\widehat R_j),
+]
+
+which is precisely the RT-R9 normal form.
+
+For the full obstruction, the unique rational block-boundary orbit is
+
+[
+x_j=\widehat R_j+s,
+\qquad
+s=\frac{\mathsf U a}{D_0}.
+]
+
+It is an integer in the correct binary cylinder exactly when (s\in\mathsf U\mathbb Z), equivalently when (D_0\mid a).
+
+This remains valid when (D_0) and (S_d) share primes. It therefore handles the wild (13\mid D_0) situation without a semisimple CRT decomposition.
+
+## Coprime degeneration
+
+When (d=1), (S_1=1), and the only seam is
+
+[
+a=H-R
+]
+
+up to (D=D_0). Equation (3) becomes
+
+[
+D\mid H-R,
+]
+
+which is equivalent to the ordinary fixed-point obstruction. Thus (1)–(4) give one cylinder-gluing theorem for both coprime and noncoprime rows.
+
+This is, in my assessment, the clean algebraic closure of the common obstruction. The remaining issue is no longer how to represent the cofactor. It is whether the legal cylinder language can support a nonconstant lifted gluing cycle.
+
+# 2. The ten decoder failures are seam failures—and violate a universal mod-(4) law
+
+Let
+
+[
+c_j=r_{j+1}-r_j.
+]
+
+In the lifted-cylinder normalization above,
+
+[
+\boxed{
+c_j=\widehat R_j-\widehat R_{j+1}
+=\widehat H_{j-1}-\widehat H_j.
+}
+\tag{5}
+]
+
+Thus the RT-R9 sheet carry is literally the change of lifted binary cylinder start, and simultaneously the opposite change of lifted ternary endpoint.
+
+In the no-wrap decoder gauge, put
+
+[
+\tau_j=H_j-R_j.
+]
+
+The reduced code fixes a common integer (a) with
+
+[
+a=\tau_j+c_j.
+]
+
+The decoded intercepts satisfy
+
+[
+\boxed{
+q^{\mathrm{dec}}_{j+1}-q^{\mathrm{dec}}_j
+=========================================
+
+D_0\bigl[(H_j-R_{j+1})-a\bigr].
+}
+\tag{6}
+]
+
+Consequently, an intercept failure is exactly a failure of constant cylinder seam, measured in integral units and magnified by (D_0).
+
+For the ten ((13,8)) cases,
+
+[
+17941=11D_0,\qquad
+11417=7D_0.
+]
+
+They miss constant lifted gluing by (11) or (7) cylinder units. This explains why their reduced displacement code can look close while the integral transfer equation is not close.
+
+There is a still earlier rejection.
+
+Every legal maximum-walk reduced block begins with the same two parity bits. Indeed,
+
+[
+a_0=0,\qquad K_0=0,\qquad K_1\le K_0+a_0=0,
+]
+
+so (K_1=0), and hence the first odd gap is
+
+[
+\gamma_0=a_0+K_0-K_1=0.
+]
+
+The rooted parity word therefore begins with `11`. The bridge and gap reconstruction supporting this calculation is exact.  Thus
+
+[
+R_j\equiv3\pmod4.
+]
+
+Since (\mathsf U\equiv0\pmod4),
+
+[
+\widehat R_j\equiv3\pmod4
+]
+
+for every lift. Equation (5) yields the universal quantization
+
+[
+\boxed{
+c_j\in4\mathbb Z
+\quad\text{for every cofactor-closed legal block tuple.}
+}
+\tag{7}
+]
+
+The ten cases have
+
+[
+c=(1,-1)\quad\text{or}\quad(-1,1),
+]
+
+so constant intercept closure was already impossible by (7). The final intercept calculation was detecting this universal incompatibility.
+
+# 3. The work wall strengthens from one quantum to four
+
+RT-R9 gives
+
+[
+\langle\delta,c\rangle
+======================
+
+\frac{\mathsf U+\mathsf V}{2}|c|_2^2.
+\tag{8}
+]
+
+Since (\sum_jc_j=0),
+
+[
+\langle\delta,c\rangle
+\le
+\frac{\operatorname{osc}(\delta)}2|c|_1.
+\tag{9}
+]
+
+If (c\ne0), equation (7) gives
+
+[
+|c|_2^2\ge4|c|_1.
+]
+
+Combining (8) and (9),
+
+[
+\boxed{
+c\ne0
+\Longrightarrow
+\operatorname{osc}(\delta)
+\ge4(\mathsf U+\mathsf V).
+}
+\tag{10}
+]
+
+This is the correct first legal work wall. The earlier wall
+
+[
+\operatorname{osc}(\delta)\ge\mathsf U+\mathsf V
+]
+
+did not yet use the common `11` cylinder prefix.
+
+If (c=0), then (r) is constant, so RT-R9 gives (\delta_j) constant. Constant defect already forces identical blocks; no separate isodefect theorem is needed:
+
+[
+\delta_j=\delta_k
+\Longrightarrow
+\rho_j=\rho_k.
+]
+
+But
+
+[
+\rho_j\equiv-\mathsf V R_j\pmod{\mathsf U},
+]
+
+and (\mathsf V) is a unit modulo (\mathsf U). Hence (R_j=R_k), and parity-cylinder uniqueness gives the same rooted block word. Finite parity-cylinder uniqueness is already exact in the packet.  Therefore all blocks are identical and the full word is a proper power.
+
+We obtain:
+
+## Candidate RT-R12 — Four-Quantized Primitive Alternative
+
+For a cofactor-closed legal noncoprime block tuple, exactly one of the following holds:
+
+[
+\boxed{
+\begin{array}{ll}
+\text{(i)}&
+K^{(0)}=\cdots=K^{(d-1)},
+\quad\text{so the full word is a proper power};[1mm]
+\text{(ii)}&
+\operatorname{osc}(\delta)
+\ge4(\mathsf U+\mathsf V).
+\end{array}
+}
+\tag{11}
+]
+
+This is already a primitive exclusion theorem whenever the legal loss range is below the four-quantum wall.
+
+# 4. The exact legal loss envelope gives a clean infinite closure region
+
+For a reduced legal bridge (K),
+
+[
+K_{t+1}\le K_t+a_t,\qquad K_0=0,
+]
+
+so induction gives
+
+[
+K_t\le\sum_{s<t}a_s
+===================
+
+\left\lfloor\frac{tz_0}{u_0}\right\rfloor.
+]
+
+If (M(K)\le H), define
+
+[
+K_t^{\max,H}
+============
+
+\min\left{
+H,\left\lfloor\frac{tz_0}{u_0}\right\rfloor
+\right}.
+]
+
+This is itself legal, with the terminal drop to (K_{u_0}=0). Therefore the exact maximum block loss under height cap (H) is
+
+[
+\boxed{
+B_H^{\mathrm{leg}}
+==================
+
+\sum_{t=0}^{u_0-1}
+\omega_t^{(0)}
+\left(
+1-
+2^{-\min{H,\lfloor tz_0/u_0\rfloor}}
+\right).
+}
+\tag{12}
+]
+
+It is not merely an upper estimate; it is attained by the coordinatewise maximal legal bridge.
+
+Combining (11) and (12):
+
+## Noncoprime height-(H) closure
+
+[
+\boxed{
+B_H^{\mathrm{leg}}
+<
+4(\mathsf U+\mathsf V)
+\Longrightarrow
+\text{no least-period noncoprime integer-admissible bridge with }M\le H.
+}
+\tag{13}
+]
+
+For unrestricted height, use
+
+[
+B_\infty^{\mathrm{leg}}
+=======================
+
+\sum_t
+\omega_t^{(0)}
+\left(
+1-2^{-\lfloor tz_0/u_0\rfloor}
+\right).
+\tag{14}
+]
+
+This closes an infinite family in the repetition parameter (d), not just a finite block inventory.
+
+## The first scale moves substantially
+
+For ((21,13)),
+
+[
+B_2^{\mathrm{leg}}=3{,}492{,}780
+<
+3{,}691{,}475
+=============
+
+\mathsf U+\mathsf V.
+]
+
+Thus even the original one-quantum wall closes the entire legal height-two language there. The coarse ceiling
+
+[
+\frac34\mathcal M_0
+]
+
+crossed too early because it allowed height two at positions that cannot yet have reached height two.
+
+For ((23,14)),
+
+[
+B_2^{\mathrm{leg}}=13{,}682{,}436
+
+>
+
+# 13{,}171{,}577
+
+\mathsf U+\mathsf V,
+]
+
+so the one-quantum wall has genuinely crossed, but
+
+[
+B_2^{\mathrm{leg}}
+<
+4(\mathsf U+\mathsf V),
+]
+
+and the legal mod-(4) wall still closes it.
+
+Evaluating the exact formulas along closest coprime reduced rows gives the following first rows not eliminated by both the reduced lift ceiling below and the four-quantum wall:
+
+| Reduced height cap  | First closest reduced row left by these two gates |
+| ------------------- | ------------------------------------------------: |
+| (H=2)               |                                         ((78,49)) |
+| (H=3)               |                                         ((73,46)) |
+| (H=4)               |                                         ((65,41)) |
+| unrestricted height |                                         ((65,41)) |
+
+These are evaluations of closed formulas, not searches over block tuples.
+
+At ((78,49)),
+
+[
+\left\lfloor
+\frac{B_2^{\mathrm{leg}}}{\mathsf U}
+\right\rfloor=7.
+]
+
+Since legal carries are multiples of four, the complete nonzero carry alphabet at the first height-two wall is only
+
+[
+\boxed{c_j\in{-4,0,4}.}
+\tag{15}
+]
+
+That is the appropriate first nontrivial compute scale, rather than ((21,13)).
+
+# 5. Full integer gluing also gives a reduced-row lift ceiling
+
+Under full integer admissibility, gauge the seam to zero:
+
+[
+H_j+\mathsf V k_j
+=================
+
+R_{j+1}+\mathsf U k_{j+1}.
+\tag{16}
+]
+
+For a positive orbit, (k_j\ge0). Let (K=\max_jk_j), attained at (j). Using the incoming edge,
+
+[
+R_j+\mathsf U K
+===============
+
+H_{j-1}+\mathsf V k_{j-1}
+\le
+(\mathsf V-1)+\mathsf V K.
+]
+
+Therefore
+
+[
+\boxed{
+K\le
+\left\lfloor
+\frac{\mathsf V-1}{D_0}
+\right\rfloor.
+}
+\tag{17}
+]
+
+Every reduced block-boundary coordinate satisfies
+
+[
+x_j=R_j+\mathsf U k_j
+<
+\mathsf U+
+\frac{\mathsf U\mathsf V}{D_0}
+==============================
+
+\boxed{\frac{\mathsf U^2}{D_0}}.
+\tag{18}
+]
+
+The verified Collatz basin below (2^{71}) therefore gives the exact reduced-row exclusion
+
+[
+\boxed{
+\frac{\mathsf U^2}{D_0}\le2^{71}
+\Longrightarrow
+\text{no nontrivial positive cycle with this reduced row}.
+}
+\tag{19}
+]
+
+The imported basin statement is part of the accepted baseline. 
+
+Along closest reduced rows, the first one for which (19) ceases to apply is
+
+[
+(65,41),
+]
+
+where
+
+[
+\log_2\frac{\mathsf U^2}{D_0}
+\approx71.455.
+]
+
+This explains why ((65,41)) repeatedly appears as the first difficult model row. For noncoprime height two, however, the four-quantum wall continues to close the channel until ((78,49)).
+
+The combined necessary conditions for a primitive noncoprime height-(H) candidate are therefore
+
+[
+\boxed{
+\frac{\mathsf U^2}{D_0}>2^{71},
+\qquad
+B_H^{\mathrm{leg}}\ge4(\mathsf U+\mathsf V).
+}
+\tag{20}
+]
+
+This is a considerably narrower channel than Legal Intercept Rigidity in its original form.
+
+# 6. The exact finite legal state beyond the wall
+
+The remaining noncoprime problem can now be localized to an early bridge prefix.
+
+Let (K,K') be distinct reduced legal bridges and let
+
+[
+p=\min{t:K_t\ne K'_t}.
+]
+
+The physical position of the (p)-th odd bit in the word reconstructed from (K) is
+
+[
+j_p(K)
+======
+
+# p+\left\lfloor\frac{pz_0}{u_0}\right\rfloor-K_p
+
+\left\lfloor\frac{pn_0}{u_0}\right\rfloor-K_p.
+]
+
+The two words agree before the earlier of (j_p(K)) and (j_p(K')), and at that position one has an odd bit while the other is still in the preceding zero gap. Consequently,
+
+[
+\boxed{
+v_2\bigl(R(K)-R(K')\bigr)
+=========================
+
+## \left\lfloor\frac{pn_0}{u_0}\right\rfloor
+
+\max{K_p,K'_p}.
+}
+\tag{21}
+]
+
+This is a two-bridge extension of the first-loss address valuation.
+
+For a constant-seam tuple,
+
+[
+c_j
+\equiv
+R_j-R_{j+1}
+\pmod{\mathsf U}.
+]
+
+The sheet-carry bound from RT-R9 can be sharpened using the legal envelope:
+
+[
+|c_j|
+\le
+\left\lfloor\frac{B_H^{\mathrm{leg}}}{\mathsf U}\right\rfloor
+<
+\frac{u_0}{3}.
+\tag{22}
+]
+
+The last inequality follows from
+
+[
+\frac{\omega_t^{(0)}}{\mathsf U}
+<
+\frac13.
+]
+
+Since (|c_j|<\mathsf U), equations (21) and (22) give, for the first differing coordinate (p_j),
+
+[
+2^{\lfloor p_jn_0/u_0\rfloor-H}
+\le |c_j|
+<
+\frac{u_0}{3}.
+]
+
+Hence
+
+[
+\boxed{
+p_j
+<
+\frac{u_0}{n_0}
+\left(
+H+\log_2\frac{u_0}{3}+1
+\right).
+}
+\tag{23}
+]
+
+For (H=2), every heterogeneous accepted seam must therefore diverge within (O(\log u_0)) odd phases.
+
+This establishes the finite compatibility grammar at the theoretical level:
+
+> A noncoprime low-height survivor is determined by an early bridge-prefix divergence, a carry in (4\mathbb Z), the exact cylinder pair, and the constant lifted seam.
+
+The reduced residue class by itself was too coarse; the required state is now precise.
+
+## The remaining theorem A
+
+The broad Legal Intercept Rigidity statement can be replaced by the narrower:
+
+### Lifted-Cylinder Cycle Rigidity
+
+For every primitive legal reduced-block tuple satisfying (20), the finite lifted-cylinder graph
+
+[
+(K,k)\longrightarrow(K',k')
+]
+
+with edge equation
+
+[
+\boxed{
+H(K)+\mathsf V k
+================
+
+R(K')+\mathsf U k'
+}
+\tag{24}
+]
+
+has no nontrivial directed cycle.
+
+The lift coordinate is already bounded by (17). Given ((K,k)), the next actual boundary value is
+
+[
+x^+=H(K)+\mathsf V k.
+]
+
+Its next residue and lift are forced:
+
+[
+R(K')=x^+\bmod\mathsf U,
+\qquad
+k'=\left\lfloor\frac{x^+}{\mathsf U}\right\rfloor.
+]
+
+Parity-cylinder uniqueness therefore makes this a deterministic finite map after restricting to legal block states.
+
+At the first height-two row ((78,49)), only carries (0,\pm4) occur. Thus a first exhaustive probe needs only blocks whose cylinder starts differ by (4) modulo (\mathsf U), with first bridge divergence satisfying (21). It does not require an all-pairs block census.
+
+## Near-wall stability
+
+Define
+
+[
+\delta_{\min}=\min_j\delta_j,
+\qquad
+\delta_{\max}=\max_j\delta_j.
+]
+
+The failure of perfect alignment between loss and carry is
+
+[
+\begin{aligned}
+E_{\mathrm{align}}
+={}&
+\sum_{c_j>0}c_j(\delta_{\max}-\delta_j)\
+&+
+\sum_{c_j<0}(-c_j)(\delta_j-\delta_{\min}).
+\end{aligned}
+]
+
+Using RT-R9 work,
+
+[
+\boxed{
+E_{\mathrm{align}}
+==================
+
+\frac12
+\left[
+\operatorname{osc}(\delta)|c|_1
+-------------------------------
+
+(\mathsf U+\mathsf V)|c|_2^2
+\right].
+}
+\tag{25}
+]
+
+At ((78,49)), where every nonzero carry is (\pm4),
+
+[
+E_{\mathrm{align}}
+==================
+
+\frac12
+\left[
+\operatorname{osc}(\delta)-4(\mathsf U+\mathsf V)
+\right]|c|_1.
+]
+
+Because the legal envelope is only about (4.179) work quanta, every possible survivor must place positive-carry sheets very near the maximal-loss bridge and negative-carry sheets very near the minimal-loss bridge. This gives a second substantial reduction: enumerate only the two tails of the legal loss language and test pure (4)-address seams between them.
+
+# 7. What is now closed on the noncoprime side
+
+The following can be stated cleanly.
+
+1. **The algebraic cofactor/full-modulus connector is closed** by the lifted seam factorization (1)–(4).
+
+2. **Isodefect rigidity is closed**: equal block loss implies the same block word.
+
+3. **All heterogeneous cofactor closure below the four-quantum wall is excluded**.
+
+4. **All reduced rows satisfying the lift ceiling (19) are excluded**, independently of height.
+
+5. **The RT-C15 inventory is fully closed.** Its 106 accepted cofactor cases are constant block tuples and therefore proper powers. The five unordered heterogeneous near-hit pairs violate the mod-(4) carry law before the intercept stage.
+
+The remaining noncoprime channel begins only where both inequalities in (20) fail and is governed by the finite lifted-cylinder graph (24).
+
+# 8. Coprime low-height branch B
+
+RT-C16 cleanly closes the declared (5{,}874)-circuit population:
+
+[
+5{,}852
+]
+
+are excluded by the base gap, and all remaining
+
+[
+22
+]
+
+are excluded by interval-transfer certificates of radius at most (6). That is a complete finite certified result for that population.
+
+It is not yet a row-uniform proof of the (M\le2) branch. The packet already gives the exact determinant-(D) pin-lift circuit, the positive budget, defect propagation, and polylogarithmic determining windows.  Closest-row grammar and span bounds reduce the determining radius to polylogarithmic size. 
+
+The interval hull permits a sharper exact reduction than the current sufficient lower bound.
+
+For an interval (I=[r,s)),
+
+[
+A_I t_r-B_I t_s=\Theta_I(d)
+]
+
+also gives the endpoint congruences
+
+[
+A_I t_r\equiv\Theta_I(d)\pmod{B_I},
+]
+
+[
+B_I t_s\equiv-\Theta_I(d)\pmod{A_I}.
+]
+
+Combining radius-(R) information from both sides pins (t_i) modulo at least (6^R). Let (C_i) be the exact cap supplied by the positive budget. Once
+
+[
+6^R>C_i,
+]
+
+the two-sided window contains at most one integral candidate for (t_i).
+
+This gives an exact local decision theorem:
+
+## Window CRT completeness
+
+At any radius for which all window moduli exceed the corresponding caps, positive integral repayment exists exactly when:
+
+1. every local CRT window has a candidate in its cap;
+2. overlapping windows assign the same value;
+3. the assigned values satisfy every correction edge.
+
+The remaining branch B is therefore not an unbounded integer problem. It is the absence of a primitive cycle in the exact window-candidate automaton.
+
+The theoretical debt can be divided into two specific lemmas.
+
+### B1. Nonneutral interval positivity
+
+Every closest-row (M\le2) circuit with a nonzero pin defect has a proper interval (I), preferably of uniformly bounded radius and at worst of the known polylogarithmic radius, whose forced endpoint cost makes
+
+[
+\mathfrak G_0+\mathfrak L_I>0.
+]
+
+RT-C16 supports the stronger conjecture (R\le6), but the current population is not a theorem-defined exhaustive language.
+
+### B2. Pin-perfect neutral-core exclusion
+
+If all pin defects vanish, or if all exact window candidates survive, prove that the source circuit is tiled by the unique neutral height-two motif
+
+[
+(A,m,q_1,q_2)=\pm(1,1,3,-2).
+]
+
+Then prove that overlapping neutral motifs force a periodic source/mechanical pattern, contradicting coprimality or least period. Height one has no nonempty proper neutral segment, so this debt is purely height two.
+
+This is substantially narrower than “Window-Descent Rigidity.” The exact target is now:
+
+[
+\boxed{
+\text{nonneutral interval certificate}
+\quad\text{or}\quad
+\text{neutral proper-power tiling}.
+}
+\tag{26}
+]
+
+A useful proof strategy is to establish a symbolic long-span positivity lemma first. That would bound every negative or neutral core to finitely many small span parameters; the remaining radius-six grammar could then be certified exhaustively over a theorem-defined language rather than a sampled population.
+
+# 9. A positive layer-peeling entry into (M\ge3)
+
+The signed canonical boundary remains difficult for (M\ge3). A cleaner route is to work first with the positive dense repayment rather than its signed derivative.
+
+On a hypothetical nontrivial cycle with (n\ge505), WU-R19 gives phasewise lift zero and zero carry.  At odd-step phase (t), define
+
+[
+U_t=2^{M-L_t}X_t,
+\qquad
+d_t=2^{M-L_t},
+\qquad
+A_t=2^{a_t+1}.
+]
+
+The odd-step recurrence and bridge equation give
+
+[
+\boxed{
+A_tU_{t+1}-3U_t=d_t.
+}
+\tag{27}
+]
+
+Since (X_t) is odd,
+
+[
+\boxed{
+v_2(U_t)=M-L_t,
+\qquad
+d_t=2^{v_2(U_t)}.
+}
+\tag{28}
+]
+
+Thus the entire bridge is encoded in the (2)-adic valuation profile of one positive integral repayment.
+
+Let
+
+[
+J={t:L_t=M},
+\qquad
+e_t=\mathbf1_J(t).
+]
+
+Modulo two, (27) gives
+
+[
+U_t\equiv e_t\pmod2.
+]
+
+Hence
+
+[
+U'_t=\frac{U_t-e_t}{2}
+]
+
+is a nonnegative integer vector. Put
+
+[
+L^-_t=\min{L_t,M-1},
+\qquad
+d^-_t=2^{M-1-L^-_t}.
+]
+
+Substitution into (27) gives the exact peel identity
+
+[
+\boxed{
+A_tU'_{t+1}-3U'_t
+=================
+
+d^-_t
++
+e_t
+---
+
+2^{a_t}e_{t+1}.
+}
+\tag{29}
+]
+
+The correction
+
+[
+b_t^J=e_t-2^{a_t}e_{t+1}
+]
+
+has the bounded alphabet
+
+[
+\boxed{
+b_t^J\in{-2,-1,0,1}.
+}
+\tag{30}
+]
+
+More specifically:
+
+* a top-layer entrance contributes (-2);
+* an exit contributes (+1);
+* remaining on the top layer across an ascent contributes (-1);
+* all other positions contribute (0).
+
+The canonical superlevel sets are already known to be nested legal height-one layers with controlled Knight and temporal boundary ledgers.  Equation (29) adds an integral positive-potential interpretation:
+
+> Removing the top binary digit of the dense repayment lowers the bridge height by one and introduces only a bounded legal boundary debt.
+
+This appears to be the right high-height induction interface. It converts an unbounded dyadic source into:
+
+1. a height-((M-1)) positive dense source;
+2. a bounded signed correction drawn from ({-2,-1,0,1}).
+
+The same interval-transfer machinery used in branch B can therefore be applied to the top-layer correction.
+
+## Precise remaining high-height lemma
+
+A useful induction theorem would be:
+
+> **Positive peel absorption.**
+> For every nonempty proper legal top layer (J), if
+> [
+> \mathcal G_aU'=d^-+b^J
+> ]
+> has a positive integral solution compatible with the canonical bridge, then either:
+>
+> 1. (b^J) supplies an interval-transfer exclusion; or
+> 2. the correction can be removed while preserving positivity and integrality, producing an admissible height-((M-1)) dense repayment.
+
+Iteration would reach the (M\le2) branch. The exact unresolved point is that
+
+[
+\mathcal G_a^{-1}b^J
+]
+
+need not be integral or sign-compatible separately; the correction and the truncated dense source can cancel. That is the remaining algebraic debt, not the construction of another representative module.
+
+For very large (M), the canonical boundary ledger guarantees a superlevel layer of low interval rank. This makes a hybrid plausible: apply peel absorption when the layer is diffuse, and existing one-/two-interval cap exclusions when it is sparse.
+
+# 10. Resulting closure ledger
+
+| Channel                                              | Status after this push                                 |
+| ---------------------------------------------------- | ------------------------------------------------------ |
+| Coprime/noncoprime representative obstruction        | Algebraically closed by lifted cylinder seams          |
+| Wild shared-prime (D_0,S_d) cases                    | Covered integrally; no semisimple factorization needed |
+| Constant block defects                               | Identical blocks; proper-power exclusion               |
+| Noncoprime loss range below (4(\mathsf U+\mathsf V)) | Closed                                                 |
+| Reduced lift ceiling (\mathsf U^2/D_0\le2^{71})      | Closed                                                 |
+| RT-C15 declared inventory                            | Closed                                                 |
+| RT-C16 declared pin inventory                        | Closed                                                 |
+| General noncoprime branch beyond both gates          | Finite lifted-cylinder cycle rigidity                  |
+| General coprime (M\le2)                              | Nonneutral interval lemma plus neutral-core exclusion  |
+| Coprime (M\ge3)                                      | Positive layer-peeling/absorption debt                 |
+
+The most consequential narrowing is:
+
+[
+\boxed{
+\text{integer exclusion}
+\quad\longrightarrow\quad
+\text{absence of primitive cycles in a quantized lifted-cylinder grammar}.
+}
+]
+
+For noncoprime height two, the first meaningful closest-row probe is ((78,49)), with carry alphabet ({-4,0,4}), early divergence forced by (21), and near-extremal loss alignment forced by (25). For unrestricted or (M\ge4) noncoprime work, the first closest reduced model is ((65,41)), where the lift ceiling has only just passed the verified basin and the carry alphabet begins with (\pm4,\pm8).
+
+The low-height coprime branch is now a separate finite-window neutral-core problem. The high-height coprime branch admits the exact positive peel (29), which converts its unbounded source into a tower of bounded legal boundary debts.

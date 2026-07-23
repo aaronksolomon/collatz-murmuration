@@ -1,6 +1,7 @@
 # IA Resonant Transfer Workspace
 
-Status: active theory workspace; RT-R1--RT-R8 proved  
+Status: active theory workspace; RT-R1--RT-R10 and RT-R12--RT-R15 proved,
+with RT-R11 finite exact
 Opened: 2026-07-21
 
 This workspace tests whether the representative-level transfer, Green,
@@ -16,7 +17,12 @@ circuit, the all-row twisted-sheet Knight intertwiner, inner--outer Green
 factorization, a split two-component boundary complex, carry-completed
 representative transfer, exact augmentation--cofactor carry structure, finite
 pin--lift descent, and the exact sheet-boundary/CRF block-defect derivative.
-The missing theorem is now legal rigidity, not a formal algebraic connector.
+The lifted-cylinder audit has now made that legal-rigidity target finite on
+each reduced row: legal carries are multiples of four, heterogeneous closure
+requires defect oscillation at least $4(\mathsf U+\mathsf V)$, and full
+gluing is a deterministic finite partial map.  The remaining theorem is
+exclusion of its nontrivial cycles on the rows surviving the exact loss and
+positive-lift gates.
 
 The active IA strategy remains
 [`IA Directions 04`](../directions/ia-directions-04.md).  Opening this workspace
@@ -27,7 +33,10 @@ does not promote a new direction epoch or alter the current debt register.
 - [`resonant-transfer-work.md`](./resonant-transfer-work.md) — active
   append-only audit and development ledger.
 - [`resonant-transfer-results.md`](./resonant-transfer-results.md) — canonical
-  RT-R1--RT-R8 statements, proofs, scope boundaries, and surviving interfaces.
+  RT-R1--RT-R15 statements, proofs, scope boundaries, and surviving interfaces.
+- [`resonant-transfer-emp-results.md`](./resonant-transfer-emp-results.md) —
+  reviewed program-shaping finite and sampled findings with exact domains,
+  artifacts, reproduction commands, and claim boundaries.
 - [`resonant-transfer-compute-todo.md`](./resonant-transfer-compute-todo.md) —
   evaluated and enlarged compute backlog, with packet proposals classified as
   immediate, gated, reformulated, or closed.
@@ -35,7 +44,7 @@ does not promote a new direction epoch or alter the current debt register.
   first-round exhaustive and targeted dataset domains, scale choices, and
   claim boundaries.
 - [`snapshots/README.md`](./snapshots/README.md) — provenance register for the
-  four byte-exact GPT returns.
+  six byte-exact GPT returns.
 - [`../resonant-extension/`](../resonant-extension/) — proved class-level
   obstruction, carry, splitting, Knight, and weighted Green framework.
 - [`../central-bridge/`](../central-bridge/) — contracted repayment and pin
@@ -47,8 +56,8 @@ does not promote a new direction epoch or alter the current debt register.
 
 ## Scope Discipline
 
-- Snapshot preservation is provenance, not mathematical acceptance; only the
-  independently proved RT-R1--RT-R8 statements are promoted.
+- Snapshot preservation is provenance, not mathematical acceptance; promoted
+  statements are limited to the independently audited results file.
 - Reconstruct formatting-damaged formulas from surrounding derivations before
   checking them; never silently treat a repaired transcription as byte-exact.
 - Audit the connector before using it to reinterpret the noncoprime or pin

@@ -317,19 +317,150 @@ This is the corrected form of the transverse packet's outer-work proposal.
 
 Priority: **P2 after the legal signed section is defined.**
 
-## 6. Recommended Execution Order
+## 6. Post-RT-R9--RT-R10 Exact Probes
 
-1. RT-C1 and RT-C7 can begin independently.
-2. RT-C2 follows RT-C1 and completes the current coprime finite-data reading.
-3. RT-C8 follows RT-C7 and fixes the noncoprime normalization.
-4. RT-C3 and RT-C9 are the two specification gates for the pin and sheet
-   branches.
-5. RT-C4--RT-C6 develop the pin-language branch; RT-C10--RT-C12 develop the
-   legal sheet branch.
-6. RT-C13--RT-C14 begin only if the earlier computations expose a finite,
-   correctly typed coupled problem.
+### RT-C15 — Short-carry and constant-intercept decoder
 
-The smallest high-information first round is therefore RT-C1 plus RT-C7--RT-C8:
-one extracts the actual radius-two mechanism already present in the data,
-while the other makes the new all-row theory computationally usable and fixes
-its interface to the established CRF noncoprime language.
+- [x] Compute $C_H^{\mathrm{sh}}$ and verify the RT-R9 no-wrap condition on
+  every RT-C9 source.
+- [x] Decode centered reduced-code differences, the zero-sum carry, sheet
+  potential, and intercept vector.
+- [x] Compare constant-intercept acceptance with the direct RT-R6 cofactor
+  class and retain the first failed decoder stage.
+
+Status: **completed exact on RT-C9.**  All 7,392 sources satisfy no-wrap; the
+decoder and direct cofactor class agree with zero failures.  First failure
+counts are 3,944 at carry-sum divisibility, 3,332 at carry range, and 10 at
+intercept constancy.  All 106 acceptances are constant block tuples.  The 10
+intercept failures are exhaustive $d=2$ pairs on reduced row $(13,8)$ with
+$C_H^{\mathrm{sh}}=1$.  See the
+[`RT-C15 summary`](../../../../working_data/resonant_transfer/rt_short_carry_decoder_20260722_summary.md).
+
+Disposition after RT-R13: **closed uniformly.** Every one of the 10 intercept
+failures has decoded carry $\pm1$, while every legal constant seam has carry
+in $4\mathbb Z$. No enlargement is needed for this question.
+
+### RT-C16 — Full proper-interval pin hull
+
+- [x] Form every proper cyclic RT-R10 interval residual on each negative-base
+  CBR-E2 circuit.
+- [x] Accumulate simultaneous endpoint lower bounds by radius and certify the
+  exact weighted gap sign.
+- [x] Retain the minimum exclusion radius and every maximizing interval
+  witness.
+
+Status: **completed exact on the 5,874-record CBR-E2 population.**  The 5,852
+positive base gaps have radius zero.  All 22 negative base gaps are excluded:
+17 at radius one, two at radius two, two at radius four, and one at radius
+six.  Ordinals 2770 and 2841 on $(65,41)$ require radii four and six,
+respectively.  See the
+[`RT-C16 summary`](../../../../working_data/resonant_transfer/rt_interval_hull_20260722_summary.md).
+
+Disposition: do not enlarge the same sampled population.  The next useful
+object is the exact interval-transfer state/transition grammar needed for a
+uniform window-descent theorem.
+
+### RT-C17 — Exact legal-loss wall and first short-code crossing
+
+- [x] Replace the coefficient-free height-two ceiling by an exact
+  three-height dynamic program on reduced closest positive rows.
+- [x] Locate the first row where the attainable legal-loss span reaches
+  $\mathsf U+\mathsf V$.
+- [x] Exhaust the first-crossing legal language and index it by the translated
+  code $\chi_{\mathrm{sh}}$.
+- [x] Retain every unordered pair with translated-code distance at most
+  $2C_2^{\mathrm{sh}}$, together with loss chord, cylinder displacement,
+  boundary states, decoded carry, potential, and intercepts.
+
+Status: **completed exact.**  Among the 187 reduced closest positive rows with
+$2\le u_0\le306$, $(21,13)$ is still below the exact wall and $(23,14)$ is the
+first crossing.  The complete $(23,14)$ height-two language has 11,169
+distinct losses and 11,169 distinct translated codes.  Exactly 12 unordered
+short-code pairs reach the decoder; all have code difference $2$, loss chord
+$2{,}354{,}660$, cylinder-displacement difference $-2$, and intercept
+oscillation $10{,}816{,}917$.  None closes.  See the
+[`RT-C17 summary`](../../../../working_data/resonant_transfer/rt_legal_loss_wall_20260722_summary.md).
+
+Next target: explain the common chord and boundary displacement of the 12
+pairs symbolically, then test the resulting replacement class rather than
+enlarging an unconditioned bridge population.
+
+### RT-C18 — Complete reduced-code fibers and bounded carry cycles
+
+- [x] Replace raw-word enumeration by a legality-aware height-two generator.
+- [x] Exhaust the next tractable reduced closest row $(27,17)$.
+- [x] Retain every non-singleton translated-code fiber with complete bridge
+  and cylinder decorations.
+- [x] Decode every unordered short-code pair under
+  $C_2^{\mathrm{sh}}=3$.
+- [x] Search the exact affine-potential graph for primitive heterogeneous
+  cycles through length 13.
+
+Status: **completed exact three-row series and promoted as RT-E5.**  The
+74,709 bridges on $(27,17)$ produce 187 size-two fibers, while all 209,034
+codes on $(29,18)$, all 567,693 codes on $(31,19)$, and all 2,455,272 codes on
+$(34,21)$ are distinct.  The respective decoder-reaching pair counts are
+3,593, 432, 184, and 956; none closes.  No row has a primitive heterogeneous
+carry cycle of length at most 13.  See the
+[`RT-C18 summary`](../../../../working_data/resonant_transfer/rt_reduced_code_fibers_20260722_summary.md).
+
+Disposition after RT-R13: retain as reduced-code spectrum data, but do not
+enlarge for closure. All four rows lie below the exact height-two
+four-quantum wall and cannot support a heterogeneous cofactor closure.
+
+### RT-C19 — Local fiber-equation transfer
+
+- [x] Classify the minimal contiguous difference support of every RT-E5
+  $(27,17)$ fiber.
+- [x] Build a boundary-conditioned local loss hash modulo $4D_0$.
+- [x] Verify that the local solver reconstructs all 187 known fibers.
+- [x] Exhaust every length-13--15 replacement window on the next
+  near-resonant row $(46,29)$.
+
+Status: **completed exact and promoted as RT-E6.**  Every $(27,17)$ fiber has
+contiguous difference span 13, 14, or 15.  On $(46,29)$, the exact local
+solver checks 45 windows, 333 globally completable boundary cases, and
+16,300,071 legal internal paths.  There are zero residue collisions modulo
+$4D_0$ and zero reconstructed full fibers.  See the
+[`RT-C19 summary`](../../../../working_data/resonant_transfer/rt_local_fiber_windows_46_29_20260722_summary.md).
+
+Disposition after RT-R13: closed as a closure-search branch. $(46,29)$ lies
+below the exact height-two four-quantum wall; longer or disconnected windows
+may remain interesting as spectrum questions, but are not current
+integer-admissibility probes.
+
+### RT-C20 — Quantized-wall formula regression
+
+- [x] Verify $R(K)\equiv3\pmod4$ on an exhaustive legal language.
+- [x] Compare the closed legal-envelope formula with exhaustive maximization.
+- [x] Reproduce the first rows surviving the height and positive-lift gates.
+- [x] Check the positive top-layer peel algebra on its one-phase atoms.
+
+Status: **completed exact.** The focused regression is
+`tests/test_rt_lifted_cylinder_quantization.py`. It verifies the legal
+cylinder residue law on all $(13,8)$ height-two bridges, the envelope formula
+against exhaustive maxima, the threshold rows $(78,49)$, $(73,46)$, and
+$(65,41)$, and the peel atoms.
+
+### RT-C21 — First surviving height-two lifted-cylinder map
+
+- [ ] Specify a streaming generator for the legal height-two states on
+  $(78,49)$ without materializing the full raw language.
+- [ ] Use the carry alphabet $\{-4,0,4\}$ and the early-divergence bound to
+  construct only states and edges eligible for the exact seam equation.
+- [ ] Retain every state, edge, pruning count, and directed-cycle certificate.
+- [ ] Prove the generator complete against the exact RT-R13 and RT-R14 bounds
+  before treating a null result as an exclusion.
+
+Priority: **P0 after specification.** This is the first probe that tests a row
+surviving both current exclusion gates. No run has been started.
+
+## 7. Current Execution Order
+
+1. Treat RT-C15's ten deep failures as closed by RT-R13.
+2. Retain RT-C18--RT-C19 as spectrum evidence; do not enlarge them for
+   closure.
+3. Complete the RT-C21 generator specification and completeness argument.
+4. Run RT-C21 only after that review.
+5. Keep RT-C12--RT-C14 theory-gated; the new return does not supply their
+   missing legal signed-section or coupled-cone theorem.

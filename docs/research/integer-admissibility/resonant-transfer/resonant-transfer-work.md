@@ -302,3 +302,229 @@ scope are recorded in the
 [`RT-C10 height-one summary`](../../../../working_data/resonant_transfer/rt_reduced_class_collisions_h1_20260722_summary.md),
 and
 [`RT-C10 height-two summary`](../../../../working_data/resonant_transfer/rt_reduced_class_collisions_h2_20260722_summary.md).
+
+## Entry 9: Legal Intercept Return, Sheet Work, And Interval Hull
+
+**Status: audited 2026-07-22; RT-R9--RT-R10 promoted and two exact probes
+completed.**
+
+The received legal-intercept theory return is preserved byte-exactly in
+[`resonant-transfer-legal-intercept-rigidity-theory-return-2026-07-22.txt`](./snapshots/resonant-transfer-legal-intercept-rigidity-theory-return-2026-07-22.txt),
+SHA-256
+`44ffc9c2665007afe899e80627337d08796e348fcd3aaed5eaf21f3853fd7604`.
+
+The exact algebra survives in two promoted families.  RT-R9 reparameterizes
+RT-R6 cofactor closure as an affine integral sheet potential, proves the
+positive quadratic work identity, the $\mathsf U+\mathsf V$ oscillation gap
+and binary equality classification, the RT-R8 boundary-work law, binary-cut
+localization, the height-dependent carry bound, the no-wrap short decoder,
+and the cylinder-displacement code.  RT-R10 proves the generic directed
+interval contraction, simultaneous endpoint hull, and positive-cost exclusion
+hierarchy for nonnegative transfer circuits.
+
+The packet's Legal Intercept Rigidity and Window-Descent Rigidity statements
+remain conjectural.  Its claim that these would close the noncoprime and
+coprime low-height branches is a correct conditional consequence, not a
+proved closure.  The asserted asymptotic no-wrap reduction was not needed for
+promotion: RT-R9 states the exact finite hypothesis $4C_H^{\mathrm{sh}}<D_0$.
+The Primitive Legal-Image Principle is retained as framing, not as a theorem.
+
+RT-C15 applied the exact short decoder to all 7,392 RT-C9 sources.  Every
+source satisfies no-wrap, and decoder acceptance agrees with the direct
+cofactor class on every record.  There are 3,944 carry-sum failures, 3,332
+carry-range failures, 10 nonconstant-intercept failures, and 106 acceptances;
+all acceptances are constant block tuples.  The 10 deepest heterogeneous
+near-hits are exhaustive $d=2$ pairs over $(13,8)$ with
+$C_H^{\mathrm{sh}}=1$ and carry $(1,-1)$ or $(-1,1)$.  Their intercept
+oscillations are 17,941 in six cases and 11,417 in four cases.  Source 193 has
+$\boldsymbol\delta=(1024,4212)$, $\mathbf c^{\mathrm{sh}}=(1,-1)$,
+$\mathbf r=(0,1)$, and intercepts $(-7168,10773)$.
+
+RT-C16 applied the full proper-interval hull to the CBR-E2 population.  The
+5,852 base-positive records remain radius-zero exclusions.  All 22 negative
+base gaps are excluded, with minimum-radius counts 17 at radius one, two at
+radius two, two at radius four, and one at radius six.  The former $(65,41)$
+survivors 2770 and 2841 require radii four and six and have certified final
+lower gaps $0.0688118534\ldots$ and $0.2356300100\ldots$.  This is an exact
+finite-population result, not a uniform window theorem.
+
+The next theory-facing objects are now concrete: explain the two intercept
+oscillation values through legal block compatibility, and prove a finite
+interval-transfer state grammar whose neutral cycles are proper-power tilings.
+Raw outputs and commands are in the
+[`RT-C15 summary`](../../../../working_data/resonant_transfer/rt_short_carry_decoder_20260722_summary.md)
+and
+[`RT-C16 summary`](../../../../working_data/resonant_transfer/rt_interval_hull_20260722_summary.md).
+
+## Entry 10: Exact Legal-Loss Wall And First Realized Crossing
+
+**Status: completed 2026-07-22; computer-assisted exact finite result promoted
+as RT-R11.**
+
+RT-C17 replaced the coarse height-two ceiling by a three-state dynamic program
+for the exact maximum legal reduced loss.  On all 187 reduced closest
+positive rows with $2\le u_0\le306$, the recurrence retains the best partial
+loss ending at each height in $\{0,1,2\}$.  The coarse ceiling first ceases to
+decide the wall at $(21,13)$, but the exact language remains below it:
+
+```math
+\Delta_{\max}^{(2)}(21,13)=3{,}492{,}780
+<2^{21}+3^{13}=3{,}691{,}475.
+```
+
+The first exact wall crossing in the declared reduced closest-row domain is
+$(23,14)$:
+
+```math
+\Delta_{\max}^{(2)}(23,14)=13{,}682{,}436
+>2^{23}+3^{14}=13{,}171{,}577.
+```
+
+The complete $(23,14)$ height-two language has 11,169 bridges.  Their 11,169
+losses are distinct, and their 11,169 translated codes
+$[\mathsf U^{-1}\Delta_0]_{D_0}$ are also distinct.  Since
+$C_2^{\mathrm{sh}}=1$, the exhaustive unordered short-code screen has only 12
+pairs reaching the RT-R9 decoder.  In every pair,
+
+```math
+h=2,\qquad
+\Delta_0(K')-\Delta_0(K)=2{,}354{,}660,
+\qquad
+\tau(K')-\tau(K)=-2,
+```
+
+and the decoded intercept oscillation is
+
+```math
+(2^{23}+3^{14})-2{,}354{,}660=10{,}816{,}917.
+```
+
+None has constant intercept.  Thus the global legal-loss wall genuinely
+disappears at $(23,14)$ while the short translated-code slice remains rigid
+for a much sharper arithmetic reason.  This is not a uniform theorem: it is
+exact only for height two, the displayed scan domain, and the exhaustive
+first-crossing language.
+
+Raw language rows, all 12 pair certificates, the wall scan, checkpoints, and
+the detached command are in
+[`rt_legal_loss_wall_20260722_summary.md`](../../../../working_data/resonant_transfer/rt_legal_loss_wall_20260722_summary.md).
+
+## Entry 11: Complete Reduced-Code Fibers At $(27,17)$
+
+**Status: completed 2026-07-22; promoted as empirical result RT-E5.**
+
+The common loss chord in the 12 $(23,14)$ near-pairs is not an independent
+local motif: it is the least positive residue
+
+```math
+2\mathsf U\bmod D_0=2{,}354{,}660.
+```
+
+The next probe therefore enlarged the exact translated-code language rather
+than transporting those 12 bridge differences as a motif.
+
+On reduced row $(27,17)$, the legality-aware generator exhausts 74,709
+endpoint-zero height-two bridges.  Every loss is distinct, but the translated
+code map has 74,522 images: 187 fibers have size two.  This is the first
+completed RT dataset containing distinct decorated legal representatives of
+one reduced class.  Same-fiber loss differences are $kD_0$ for
+
+```math
+k\in\{-16,-12,-8,-4,8,12,16,20,24,28\}.
+```
+
+Here $C_2^{\mathrm{sh}}=3$.  Of all unordered pairs with centered code
+distance at most six, 3,593 reach the carry/intercept stage and none has
+constant intercept.  An exact recurrence search over the complete loss
+dictionary finds no primitive heterogeneous carry cycle through length 13.
+
+The source-language limitation behind the first RT-C10 pass is therefore
+removed, but fiber multiplicity by itself remains insufficient.  The finite
+finding and full claim boundary are recorded as RT-E5 in
+[`resonant-transfer-emp-results.md`](./resonant-transfer-emp-results.md).
+Raw artifacts and the detached command are in
+[`rt_reduced_code_fibers_27_17_20260722_summary.md`](../../../../working_data/resonant_transfer/rt_reduced_code_fibers_27_17_20260722_summary.md).
+
+## Entry 12: Reduced-Code Fiber Replication
+
+**Status: completed 2026-07-22; incorporated into empirical result RT-E5.**
+
+The identical exhaustive protocol was applied to the next two tractable
+reduced closest rows.  On $(29,18)$ all 209,034 legal losses and translated
+codes are distinct; 432 unordered pairs reach the decoder, none closes, and
+there is no primitive heterogeneous cycle through length 13.  On $(31,19)$
+all 567,693 losses and codes are distinct; 184 pairs reach the decoder, none
+closes, and again there is no primitive heterogeneous cycle through length
+13.
+
+The $(27,17)$ multiplicity is therefore not a monotone effect of legal-language
+size.  The reviewed three-row record is in RT-E5, with one combined raw-data
+summary:
+[`rt_reduced_code_fibers_20260722_summary.md`](../../../../working_data/resonant_transfer/rt_reduced_code_fibers_20260722_summary.md).
+
+## Entry 13: Fiber-Equation Calibration And Local Transfer
+
+**Status: completed 2026-07-22; local transfer promoted as empirical result
+RT-E6.**
+
+The full exact fiber protocol was extended to $(34,21) as a calibration before
+constructing a larger meet-in-the-middle search.  All 2,455,272 height-two
+legal losses and translated codes are distinct.  Exactly 956 unordered
+short-code pairs reach the intercept test, none closes, and there is no
+primitive heterogeneous carry cycle through length 13.
+
+The 187 $(27,17)$ fibers were then classified by their difference support:
+every pair differs inside one contiguous interval of length 13, 14, or 15.
+This yielded an exact local solver that hashes internal loss numerators modulo
+$4D_0$ at fixed exterior boundary heights.  As a regression, it reconstructs
+all 187 $(27,17)$ fibers and their exact quotient set.
+
+On the next near-resonant row $(46,29)$, the solver exhausts 45 windows, 333
+globally completable boundary cases, and 16,300,071 legal internal paths.  It
+finds zero local residue collisions and therefore zero full fibers supported
+inside a length-13--15 replacement window.  This excludes transfer of the
+observed $(27,17)$ mechanism at fixed support scale; it does not test growing
+or disconnected support.  The reviewed result is RT-E6, with raw artifacts in
+[`rt_local_fiber_windows_46_29_20260722_summary.md`](../../../../working_data/resonant_transfer/rt_local_fiber_windows_46_29_20260722_summary.md).
+
+## Entry 14: Lifted Cylinders, Quantized Carries, And The New Finite Wall
+
+**Status: audited and promoted 2026-07-22 as RT-R12--RT-R15.**
+
+The sixth GPT return was preserved byte-exact at
+[`resonant-transfer-lifted-cylinder-quantized-wall-theory-return-2026-07-22.txt`](./snapshots/resonant-transfer-lifted-cylinder-quantized-wall-theory-return-2026-07-22.txt),
+25,479 bytes with SHA-256
+`6c176d83ef926f6ff9b6ad51212aedd83f79fb75a14f3a5a4c579dd4e1c63479`.
+
+The audit promoted four results. RT-R12 identifies cofactor closure with a
+constant seam between integral cylinder lifts and full obstruction vanishing
+with the zero seam class modulo $D_0$. RT-R13 proves
+$R(K)\equiv3\pmod4$, hence $c_j\in4\mathbb Z$, and strengthens the
+heterogeneous work wall to $4(\mathsf U+\mathsf V)$; it also gives the exact
+legal envelope and positive-lift ceiling. RT-R14 gives the exact
+first-difference cylinder valuation and reduces full gluing to a deterministic
+finite partial map. RT-R15 proves the positive top-layer peel with boundary
+alphabet $\{-2,-1,0,1\}$; positivity-preserving absorption remains
+conjectural.
+
+One formula required correction during promotion. The packet's raw equality
+between seam, local intercept, and carry is not invariant under a common lift
+gauge. The canonical result therefore states the constant-seam theorem and
+the invariant class $[a]_{D_0}$, and does not promote the unqualified raw
+equality.
+
+The exact envelope and lift ceiling leave first surviving rows $(78,49)$ at
+height two, $(73,46)$ at height three, and $(65,41)$ at height four or without
+a height cap. At $(78,49)$ the carry alphabet is exactly
+$\{-4,0,4\}$. A focused exact regression verified the universal
+$3\bmod4$ cylinder law, the legal-envelope maximizer and threshold rows, and
+the one-phase peel algebra.
+
+This result changes the interpretation of the preceding probes. All ten
+RT-E2 intercept failures have decoded carries $\pm1$ and are now excluded by
+the universal $4\mathbb Z$ carry law. The RT-E5 and RT-E6 rows lie below the
+new height-two closure wall, so their fiber data remain valid spectrum facts
+but no longer represent possible heterogeneous closures. Probe enlargement
+is paused. The next meaningful computation, if requested, is construction of
+the finite lifted-cylinder map at $(78,49)$ rather than further local-fiber
+volume below the wall.
