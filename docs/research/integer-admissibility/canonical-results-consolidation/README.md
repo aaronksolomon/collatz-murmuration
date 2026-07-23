@@ -48,6 +48,9 @@ targets only until their translation lemmas and compact proofs pass review.
   theorem dispositions plus provisional compatibility-audit metadata.
 - [`wave-3-dependency-report.md`](./wave-3-dependency-report.md) — closure,
   seam, interval, finite-state, and peel dependency audit.
+- [`wave-3-minimality-audit.md`](./wave-3-minimality-audit.md) — reciprocal
+  non-duplication check assigning the verified wave to IA-R3, IA-R4, and
+  retained companions rather than creating IA-R7.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

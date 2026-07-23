@@ -17,6 +17,15 @@ EXPECTED_LABELS = {
     "RT-R14",
     "RT-R15",
 }
+EXPECTED_TARGETS = {
+    **{f"RT-R9.{index}": "IA-R3" for index in range(1, 5)},
+    "RT-R10": "IA-R4",
+    "RT-R11": "IA-R3",
+    "RT-R12": "IA-R3",
+    **{f"RT-R13.{index}": "IA-R3" for index in range(1, 5)},
+    "RT-R14": "IA-R3",
+    "RT-R15": "IA-R3",
+}
 COMPATIBILITY_FIELDS = {
     "generic_exclusion",
     "exception_class",
@@ -46,7 +55,7 @@ def test_wave_3_has_exact_coverage_compatibility_metadata_and_sources() -> None:
     assert len(labels) == len(set(labels)) == 13
 
     for row in rows:
-        assert row["canonical_target"] == "IA-R7"
+        assert row["canonical_target"] == EXPECTED_TARGETS[row["source_result"]]
         assert all(row[field] for field in COMPATIBILITY_FIELDS)
         source = ROOT / row["source_path"]
         assert source.is_file()
@@ -90,3 +99,20 @@ def test_canonical_results_have_verified_statuses_and_conjectures_are_not_indexe
 
     index = (ROOT / "docs/research/theory-result-index.md").read_text(encoding="utf-8")
     assert "IA-CJ1" not in index
+
+
+def test_wave_3_minimality_audit_rejects_a_duplicate_ia_r7() -> None:
+    audit = ROOT / (
+        "docs/research/integer-admissibility/canonical-results-consolidation/"
+        "wave-3-minimality-audit.md"
+    )
+    text = audit.read_text(encoding="utf-8")
+    compact = " ".join(text.split())
+
+    assert "Do not create IA-R7 for this wave." in text
+    assert "The IA-R7 number remains unused." in text
+    assert "arbitrary positive integral coefficients" in compact
+
+    with DATA.open(newline="", encoding="utf-8") as handle:
+        targets = {row["canonical_target"] for row in csv.DictReader(handle)}
+    assert targets == {"IA-R3", "IA-R4"}

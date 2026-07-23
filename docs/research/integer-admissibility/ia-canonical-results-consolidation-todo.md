@@ -327,9 +327,12 @@ post-baseline delta wave.
   and every current IA source results file, excluding this consolidation
   layer; subtract the pilot and wave-1--2 disposition populations
   mechanically.
-- [ ] Admit RT-R9--RT-R15 as the next wave, including the exact dependencies
+- [x] Audit RT-R9--RT-R15 as the next wave, including the exact dependencies
   of sheet work, interval transfer, lifted-cylinder seams, carry
   quantization, the finite lifted-cylinder map, and top-layer peel.
+- [ ] Absorb the verified Wave 3 statements into IA-R3 and IA-R4 and retain
+  RT-R11 and the proved RT-R15 core as named companions. The reciprocal
+  minimality audit rejects a separate IA-R7 family.
 - [ ] Survey the remaining noncoprime CRF inputs and their exact dependencies.
 - [ ] Survey the remaining quantitative, complexity, finite-exclusion, and
   external-import inputs without weakening their numerical or logical scope.
@@ -379,8 +382,9 @@ unresolved members.
   adequate canonical family. Add a new canonical family only when the
   reciprocal minimality audit rules out an existing result plus a natural
   source-series connector.
-- [ ] Fold RT-R9--RT-R15 into the common coordinates rather than leaving them
-  as a detached RT appendix.
+- [ ] Fold RT-R9 and RT-R12--RT-R14 into IA-R3, fold RT-R10 into IA-R4, and
+  retain RT-R11 and the proved RT-R15 core as named companions rather than
+  leaving a detached RT appendix or creating a duplicate IA-R7 family.
 - [ ] Complete the forward and reverse source maps for the full disposition
   population.
 - [ ] Replace the partial-status header only after every stable label has a

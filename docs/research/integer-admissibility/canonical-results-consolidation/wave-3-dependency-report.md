@@ -2,8 +2,8 @@
 
 Date: 2026-07-23
 
-Status: disposition and dependency audit complete; IA-R7 canonical drafting
-pending
+Status: disposition, dependency, and reciprocal minimality audits complete;
+canonical absorption into IA-R3 and IA-R4 pending
 
 This wave covers the thirteen theorem-level records under RT-R9--RT-R15.
 RT-R9 and RT-R13 are family containers and are resolved by their decimal
@@ -38,7 +38,7 @@ corollary.
 
 ## Canonical Architecture
 
-The proposed IA-R7 family has four branches:
+The initial IA-R7 grouping had four branches:
 
 1. sheet potential, work, boundary localization, and short decoding;
 2. interval-transfer endpoint cost as a multiscale extension of IA-R4;
@@ -46,11 +46,12 @@ The proposed IA-R7 family has four branches:
    and finite lifted-cylinder dynamics; and
 4. the retained proved top-layer peel identity.
 
-This grouping is not yet authority for a new IA-R7 label. Drafting must first
-show that the complete verified statement is not already a corollary of
-IA-R1--IA-R6 plus a natural decimal connector in the RT series. If that check
-succeeds, the earlier RT statements should enter as direct corollaries rather
-than as duplicate canonical results.
+The completed
+[reciprocal minimality audit](./wave-3-minimality-audit.md) shows that this
+grouping is organizational rather than semantic. No IA-R7 label is
+justified. The noncoprime sheet chain belongs in IA-R3, RT-R10 is an IA-R4
+extension whose dyadic/ternary radius-one specialization is already present,
+and RT-R11 and RT-R15 remain named companions.
 
 RT-R11 remains a named computer-assisted finite boundary. The proved
 RT-R15.1--RT-R15.5 core remains a named companion rather than being presented

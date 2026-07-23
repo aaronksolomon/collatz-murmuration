@@ -319,3 +319,22 @@ Every row also records provisional compatibility metadata so the later audit
 can compare sharp binary cuts, proper powers, nonzero seam classes,
 finite-graph cycles, and the proved bounded peel-debt alphabet without
 rereading the source proofs.
+
+## Entry 12: Wave 3 Reciprocal Minimality Audit
+
+**Status: complete 2026-07-23; no IA-R7 label admitted.**
+
+The reciprocal audit compared every RT-R9--RT-R15 theorem-level statement
+against IA-R1--IA-R6 and rejected the provisional IA-R7 grouping as
+organizational rather than semantic. The noncoprime potential, seam,
+quantization, envelope, lift, and finite-map chain extends IA-R3. RT-R10's
+radius-one dyadic/ternary specialization is already present, while its
+arbitrary-positive-coefficient all-radius theorem is a direct verified
+extension of IA-R4 rather than a new family. The exact finite RT-R11 theorem
+and proved RT-R15 peel identity remain named companions; IA-CJ1 remains
+outside the results spine.
+
+No additional decimal RT connector is needed: the apparent cross-family
+steps are already proved in IA-R2.9, RT-R9.1, RT-R12, RT-R13, and RT-R10.
+Canonical drafting must stop and add a source-series connector if recovery of
+any complete source statement later exposes an unstated implication.
