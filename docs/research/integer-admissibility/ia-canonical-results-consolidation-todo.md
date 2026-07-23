@@ -336,7 +336,7 @@ post-baseline delta wave.
 - [x] Survey the remaining noncoprime CRF inputs and their exact dependencies:
   CRF-R42, CRF-R46, CRF-R49, and CRF-R53 form Wave 4, with CRF-R48 already
   admitted as their shared dependency.
-- [ ] Absorb Wave 4 into IA-R3 without promoting the universal cofactor or
+- [x] Absorb Wave 4 into IA-R3 without promoting the universal cofactor or
   cyclotomic necessary gates into general exclusions.
 - [ ] Survey the remaining quantitative, complexity, finite-exclusion, and
   external-import inputs without weakening their numerical or logical scope.

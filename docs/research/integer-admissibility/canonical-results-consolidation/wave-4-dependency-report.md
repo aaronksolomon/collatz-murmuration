@@ -3,7 +3,7 @@
 Date: 2026-07-23
 
 Status: three-label disposition and four-result noncoprime CRF dependency
-audit complete; canonical IA-R3 absorption pending
+audit complete; canonical IA-R3 absorption complete
 
 This wave covers the remaining explicitly noncoprime CRF results:
 CRF-R42, CRF-R46, CRF-R49, and CRF-R53. CRF-R48 was admitted in the pilot and

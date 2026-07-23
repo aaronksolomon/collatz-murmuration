@@ -127,7 +127,7 @@ def test_wave_3_is_absorbed_into_existing_canonical_families() -> None:
     assert len(tags) == len(set(tags))
     assert {f"IA-R3.{index}" for index in range(8, 29)} <= set(tags)
     assert {f"IA-R4.{index}" for index in range(13, 18)} <= set(tags)
-    assert "## 9. Canonical Source Map Through Wave 3" in canonical
+    assert "## 9. Canonical Source Map Through Wave 4" in canonical
     assert "## 9. IA-R7" not in canonical
     assert "For IA-R3.20--IA-R3.23 assume additionally that $z_0<u_0$" in canonical
     assert "RT-R11 — Computer-assisted proved" in canonical

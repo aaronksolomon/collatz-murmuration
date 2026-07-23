@@ -376,7 +376,7 @@ Source:
 Source:
 [`ia-canonical-results.md`](integer-admissibility/ia-canonical-results.md).
 The source is an explicitly partial canonical draft; results outside its
-reviewed pilot and first three dependency waves remain authoritative in
+reviewed pilot and first four dependency waves remain authoritative in
 their existing results files pending the broader survey.
 
 - **Cyclic transfer and obstruction (IA-R1).** — *Proved for nondegenerate
@@ -404,8 +404,11 @@ their existing results files pending the broader survey.
   an integral sheet potential with quantized work, exact short decoding,
   constant lifted-cylinder seams, four-quantum legal carries, an exact legal
   envelope and lift ceiling, logarithmic early divergence, and a
-  deterministic finite partial map. RT-R11 remains an exact finite companion,
-  and RT-R15 contributes only its proved peel identity.
+  deterministic finite partial map. The universal geometric-cofactor gate
+  exactly excludes noncoprime singletons and proper-subset identical
+  unit-cell defects, while cyclotomic resultants give necessary multi-defect
+  gates. RT-R11 remains an exact finite companion, and RT-R15 contributes
+  only its proved peel identity.
 
 - **Positive circuits and finite pin descent (IA-R4).** — *Proved for bounded
   nonnegative dyadic--ternary circuits, with positive statements on strictly

@@ -35,3 +35,20 @@ def test_wave_4_has_exact_non_coprime_crf_coverage() -> None:
         assert row["exception_class"]
         assert row["locality_scale"]
         assert row["lost_information"]
+
+
+def test_wave_4_is_absorbed_into_ia_r3_and_resolves_crf_r49() -> None:
+    canonical = (
+        ROOT / "docs/research/integer-admissibility/ia-canonical-results.md"
+    ).read_text(encoding="utf-8")
+    tags = set(re.findall(r"\\tag\{(IA-R3\.[^}]+)\}", canonical))
+    assert {f"IA-R3.{index}" for index in range(29, 34)} <= tags
+    assert "## 9. Canonical Source Map Through Wave 4" in canonical
+    assert "necessary gates" in canonical
+
+    pilot = DATA.with_name("pilot-dispositions.csv")
+    with pilot.open(newline="", encoding="utf-8") as handle:
+        rows = {row["source_result"]: row for row in csv.DictReader(handle)}
+    assert rows["CRF-R49"]["canonical_disposition"] == "Corollary"
+    assert rows["CRF-R49"]["canonical_target"] == "IA-R3"
+    assert "IA-R3.31" in rows["CRF-R49"]["relation_proof"]

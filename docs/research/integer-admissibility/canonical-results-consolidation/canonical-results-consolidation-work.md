@@ -367,3 +367,14 @@ All four belong in IA-R3; no new canonical family or decimal source connector
 is justified. The audit preserves the distinction between the exact
 singleton and repeated-background exclusions and the merely necessary
 universal cofactor and cyclotomic component gates.
+
+## Entry 15: Wave 4 Canonical Absorption
+
+**Status: complete 2026-07-23.**
+
+IA-R3 now contains the CRF-R46 universal cofactor gate, the CRF-R42 exact
+noncoprime singleton exclusion, the CRF-R49 proper-subset repeated-background
+exclusion, and the CRF-R53 cyclotomic component and two-defect scalar gates.
+The CRF-R49 pilot row is dependency closed and now points to IA-R3.31.
+CRF-R46 and CRF-R53 remain explicitly necessary conditions rather than
+general exclusions.

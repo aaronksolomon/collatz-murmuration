@@ -3,7 +3,7 @@
 Date: 2026-07-22
 
 Status: active partial canonical results draft; IA-R1--IA-R6 are proved on
-the reviewed pilot and first three wave scopes; the repository-wide IA result
+the reviewed pilot and first four wave scopes; the repository-wide IA result
 survey is incomplete
 
 This file follows
@@ -31,6 +31,8 @@ recorded in
 [`canonical-results-consolidation/wave-3-dependency-report.md`](./canonical-results-consolidation/wave-3-dependency-report.md)
 and
 [`canonical-results-consolidation/wave-3-minimality-audit.md`](./canonical-results-consolidation/wave-3-minimality-audit.md).
+The noncoprime CRF wave is recorded in
+[`canonical-results-consolidation/wave-4-dependency-report.md`](./canonical-results-consolidation/wave-4-dependency-report.md).
 Results outside those audits have not been declared noncanonical; they enter
 in later dependency-ordered survey waves.
 
@@ -106,7 +108,7 @@ The following source files are imported under their exact local hypotheses:
   RT-R1--RT-R14 and the proved RT-R15.1--RT-R15.5 identity, including
   RT-R7.7--RT-R7.9;
 - [Constrained Rho Families](./constrained-rho-families/constrained-rho-families-results.md):
-  CRF-R6, CRF-R8, CRF-R35, and CRF-R47--CRF-R50;
+  CRF-R6, CRF-R8, CRF-R35, CRF-R42, CRF-R46--CRF-R50, and CRF-R53;
 - [Reciprocal Band And Norm](./reciprocal-band-norm/reciprocal-band-norm-results.md):
   RBN-R7, RBN-R9.3, and RBN-R12d; and
 - [Central Bridge](./central-bridge/central-bridge-results.md): CBR-R2--CBR-R4,
@@ -419,8 +421,9 @@ a positive or legal source independently.
 
 ## 5. IA-R3 — Integral Repayment And Noncoprime Sheets
 
-**Status: Proved from RT-R3, RT-R4, RT-R6, RT-R9, RT-R12--RT-R14, RBN-R7,
-IA-R2.9--IA-R2.11, and negative translation T10.**
+**Status: Proved from RT-R3, RT-R4, RT-R6, RT-R9, RT-R12--RT-R14, CRF-R42,
+CRF-R46, CRF-R48--CRF-R49, CRF-R53, RBN-R7, IA-R2.9--IA-R2.11, and
+negative translation T10.**
 
 Put $A=2S^cY^{z_0}$ and define
 
@@ -809,6 +812,128 @@ The residue of $R(K')$ modulo $\mathsf U$ is forced by the first equation.
 Cylinder uniqueness therefore makes (IA-R3.28) a deterministic finite
 partial map, not an exclusion of its nontrivial directed cycles.
 
+### Universal cofactor and cyclotomic gates
+
+Let $M_{u,z}$ be the mechanical numerator and, for a legal canonical bridge
+$L$ on a noncoprime row, put
+
+```math
+\Delta(L)=M_{u,z}-F(L)\in\mathbb Z_{\ge0}.
+```
+
+The exact factorization
+
+```math
+M_{u,z}=S_dM_{u_0,z_0}
+```
+
+gives the universal necessary gate
+
+```math
+\boxed{
+D\mid F(L)\Longrightarrow S_d\mid\Delta(L).
+}
+\tag{IA-R3.29}
+```
+
+For a legal singleton $e_p$,
+
+```math
+\Delta(e_p)=\frac{\omega_p}{2}.
+```
+
+Since $S_d>1$, $\gcd(S_d,6)=1$, and $\omega_p/2$ is a positive
+$2$-$3$ monomial,
+
+```math
+\boxed{
+\gcd(n,u)>1
+\Longrightarrow
+D\nmid F(e_p)
+\quad\text{for every legal singleton }e_p.
+}
+\tag{IA-R3.30}
+```
+
+Now retain the CRF-R48 concatenated reduced-block domain. Let $K$ be any
+legal reduced bridge for which $K+e_p$ is legal. Form $L$ by using $K+e_p$
+in the blocks indexed by a nonempty proper subset
+$E\subsetneq\{0,\ldots,d-1\}$ and $K$ elsewhere. With
+
+```math
+\delta
+=\Delta_0(K+e_p)-\Delta_0(K)
+=\omega_p^{(0)}2^{-K_p-1},
+```
+
+one has
+
+```math
+\boxed{
+\Delta(L)
+=S_d\Delta_0(K)
++\delta\sum_{j\in E}\mathsf U^j\mathsf V^{d-1-j},
+\qquad
+S_d\nmid\Delta(L).
+}
+\tag{IA-R3.31}
+```
+
+Consequently $D\nmid F(L)$. The background and the number of defective
+blocks are unrestricted; the proper-subset and common-unit-defect hypotheses
+are essential.
+
+For a general CRF-R48 defect polynomial
+
+```math
+f(Y)=\sum_{j=0}^{d-1}\delta_jY^j,
+```
+
+write
+
+```math
+\Phi_e(\mathsf U,\mathsf V)
+=\mathsf V^{\varphi(e)}\Phi_e(\mathsf U/\mathsf V).
+```
+
+Then
+
+```math
+S_d=\prod_{\substack{e\mid d\\e>1}}\Phi_e(\mathsf U,\mathsf V),
+```
+
+and cofactor closure implies, for every $e\mid d$ with $e>1$,
+
+```math
+\boxed{
+\Phi_e(\mathsf U,\mathsf V)
+\mid
+\operatorname{Res}_Y(f(Y),\Phi_e(Y)).
+}
+\tag{IA-R3.32}
+```
+
+If exactly two defect coefficients $\delta_i,\delta_j$ are nonzero units
+modulo $S_d$, with $i<j$ and
+
+```math
+q=\frac d{\gcd(d,j-i)},
+```
+
+then cofactor closure also implies
+
+```math
+\boxed{
+S_d\mid\delta_j^q-(-1)^q\delta_i^q.
+}
+\tag{IA-R3.33}
+```
+
+Equations (IA-R3.32)--(IA-R3.33) are necessary gates. A zero component
+resultant is an exact cyclotomic cancellation pattern, not an exclusion, and
+divisibility of a nonzero resultant is not sufficient for legal
+admissibility.
+
 ### Proof
 
 The two geometric-series identities give
@@ -856,7 +981,21 @@ $\mathsf U k\le(\mathsf V-1)+\mathsf V k$, proving (IA-R3.24); the imported
 verified basin gives (IA-R3.25). Cylinder uniqueness at the first differing
 parity bit proves (IA-R3.26), and comparison with (IA-R3.13) proves
 (IA-R3.27). The gluing equation then forces both the next residue and lift,
-proving the deterministic finite-map statement (IA-R3.28). $\square$
+proving the deterministic finite-map statement (IA-R3.28).
+
+Splitting the mechanical sum into $d$ reduced periods proves
+$M_{u,z}=S_dM_{u_0,z_0}$ and hence (IA-R3.29). For a singleton the loss is a
+single $2$-$3$ monomial, while $S_d$ is coprime to six, proving
+(IA-R3.30). CRF-R48 splits the repeated-background loss as in (IA-R3.31);
+the remaining geometric sum is positive and strictly smaller than $S_d$,
+and $\delta$ is a unit modulo $S_d$, proving nondivisibility.
+
+Modulo each homogeneous cyclotomic factor, the CRF-R48 Fourier root is a
+common root of $f$ and $\Phi_e$; the integral resultant Bézout identity gives
+(IA-R3.32). In the two-defect case, divide by the unit
+$\delta_i\vartheta^i$, raise
+$\vartheta^{j-i}=-\delta_i\delta_j^{-1}$ to its order
+$q=d/\gcd(d,j-i)$, and clear $\delta_j^q$ to obtain (IA-R3.33). $\square$
 
 ### Canonical companions retained unchanged
 
@@ -1809,13 +1948,13 @@ not bridge legality or positivity. The coset criteria decide only the
 displayed one-chord and two-chord equations, not arbitrary many-chord legal
 sources.
 
-## 9. Canonical Source Map Through Wave 3
+## 9. Canonical Source Map Through Wave 4
 
 | Canonical family | Direct foundations and realizations | Retained companions | Deferred pilot label |
 |---|---|---|---|
 | IA-R1 | RT-R1, RT-R2, RE-R3, RE-R5 | RE-R1, RE-R2, RE-R4, RE-R6 | none |
 | IA-R2 | RE-R3, RE-R5, RT-R4, RT-R5, RT-R8, CRF-R35, CRF-R47, CRF-R50 | CBR-R2, CBR-R3, CRF-R48 | none |
-| IA-R3 | RT-R3, RT-R4, RT-R6, RT-R9.1--RT-R9.4, RT-R12, RT-R13.1--RT-R13.4, RT-R14, RBN-R7 | CBR-R4, CRF-R48, RBN-R12d, RT-R11, proved RT-R15.1--RT-R15.5 core | none |
+| IA-R3 | RT-R3, RT-R4, RT-R6, RT-R9.1--RT-R9.4, RT-R12, RT-R13.1--RT-R13.4, RT-R14, CRF-R42, CRF-R46, CRF-R49, CRF-R53, RBN-R7 | CBR-R4, CRF-R48, RBN-R12d, RT-R11, proved RT-R15.1--RT-R15.5 core | none |
 | IA-R4 | RT-R7, RT-R7.7--RT-R7.9, RT-R10, CBR-R16.1--CBR-R17.6 | named CBR corollaries remain visible | none |
 | IA-R5 | CBR-R5, CBR-R7, CBR-R9, CBR-R13, CBR-R14, CBR-R18, CBR-R19 | CBR-R5, CBR-R6, CBR-R8, CBR-R9, CBR-R13, CBR-R14, CBR-R18.3--CBR-R18.4, CBR-C2 | none |
 | IA-R6 | CBR-R10, CBR-R11, CBR-R12, CBR-R15 | none; all four complete source statements are direct canonical corollaries | none |
@@ -1830,7 +1969,9 @@ for the first post-pilot wave, and
 [`wave-2-dispositions.csv`](./canonical-results-consolidation/wave-2-dispositions.csv)
 for the arithmetic-obstruction wave, and
 [`wave-3-dispositions.csv`](./canonical-results-consolidation/wave-3-dispositions.csv)
-for the noncoprime closure and interval-hull wave.
+for the noncoprime closure and interval-hull wave, and
+[`wave-4-dispositions.csv`](./canonical-results-consolidation/wave-4-dispositions.csv)
+for the remaining noncoprime CRF wave. CRF-R49 retains its updated pilot row.
 
 ## 10. Exact Open Boundary
 
