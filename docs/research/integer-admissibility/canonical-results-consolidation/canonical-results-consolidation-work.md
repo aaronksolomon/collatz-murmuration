@@ -353,3 +353,17 @@ companions with their exact finite and positivity boundaries.
 
 The canonical source map now runs through Wave 3. No conjectural absorption
 claim was admitted, and IA-R7 remains unused.
+
+## Entry 14: Noncoprime CRF Wave 4 Audit
+
+**Status: three new dispositions and a four-result minimality audit complete
+2026-07-23; canonical absorption pending.**
+
+The remaining explicit noncoprime CRF slice is CRF-R42, CRF-R46, CRF-R49,
+and CRF-R53, with already admitted CRF-R48 as the shared structured-block
+dependency. CRF-R49 already had a pilot disposition deferred on CRF-R46, so
+Wave 4 adds only the other three records and closes that existing dependency.
+All four belong in IA-R3; no new canonical family or decimal source connector
+is justified. The audit preserves the distinction between the exact
+singleton and repeated-background exclusions and the merely necessary
+universal cofactor and cyclotomic component gates.

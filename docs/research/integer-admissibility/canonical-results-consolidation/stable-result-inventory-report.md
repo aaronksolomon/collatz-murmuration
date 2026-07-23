@@ -24,13 +24,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 73 |
+| `disposed` | 76 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 232 |
+| `unresolved` | 229 |
 
-Disposition-bearing coverage is `73` disposed and
-`232` unresolved.
+Disposition-bearing coverage is `76` disposed and
+`229` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -42,10 +42,11 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-RT-R9--RT-R15 are disposed in Wave 3. The remaining noncoprime CRF
-inputs and their exact dependencies are the next dependency-ordered
-population. The inventory remains frozen at the baseline commit; later
-theorem additions require a named delta wave.
+The remaining noncoprime CRF slice is audited through Wave 4. The
+remaining quantitative, complexity, finite-exclusion, and external-import
+inputs are the next dependency-ordered population. The inventory remains
+frozen at the baseline commit; later theorem additions require a named
+delta wave.
 
 ## Unresolved Disposition-Bearing Labels
 
@@ -129,15 +130,12 @@ theorem additions require a named delta wave.
 - `CRF-R4` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R40` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R41` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R42` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R43` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R44` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R45` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R46` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R5` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R51` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R52` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R53` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R54` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R7` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R9` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`

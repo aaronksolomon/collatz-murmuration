@@ -51,6 +51,11 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`wave-3-minimality-audit.md`](./wave-3-minimality-audit.md) — reciprocal
   non-duplication check assigning the verified wave to IA-R3, IA-R4, and
   retained companions rather than creating IA-R7.
+- [`wave-4-dispositions.csv`](./wave-4-dispositions.csv) — three new
+  noncoprime CRF dispositions and compatibility metadata; CRF-R49 retains its
+  existing pilot row.
+- [`wave-4-dependency-report.md`](./wave-4-dependency-report.md) — cofactor,
+  repeated-background, singleton, and cyclotomic dependency audit.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.
