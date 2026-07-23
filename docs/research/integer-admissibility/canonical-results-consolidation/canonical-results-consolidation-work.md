@@ -243,3 +243,33 @@ does not imply bridge legality.
 All four complete source results are direct canonical corollaries. No RT
 decimal recovery lemma is needed because the results are native arithmetic
 refinements rather than missing transfer consequences.
+
+## Entry 9: Full-Survey And Unified-Theory Handoff Order
+
+**Status: workflow revised 2026-07-23; no new theorem or computation
+promoted.**
+
+The remaining canonicalization will now finish the full dependency-ordered
+stable-result survey before requesting another broad theory synthesis.
+RT-R9--RT-R15 form the next required wave but will be folded into the common
+IA coordinates rather than retained as a detached closure appendix. The later
+waves will complete the remaining noncoprime, quantitative, selector,
+prime-local, wall, word-floor, historical, diagnostic, and negative
+dispositions. Mechanical coverage of the complete stable-label inventory is
+the survey gate.
+
+After the canonical theorem spine is complete, a separate
+`closure-compatibility-audit.md` will compare the generic exclusions,
+equality cases, exceptional configurations, locality scales, and
+information-losing projections of every closure-relevant theorem. The audit
+will ask whether the surviving exceptions can coexist on one nonconstant
+legal representative. It will not use empirical observations as proof
+dependencies.
+
+Only then will a self-contained theory packet ask for an open-ended unified
+compression or linkage of the obstructive forces. The prompt will not
+prescribe interval peel, a preferred functional, or an output architecture.
+Complex computation will be forbidden, though the theory agent may propose
+small discriminating computations with explicit falsification targets.
+RT-C21 and other new structural probes remain gated until that return is
+audited.

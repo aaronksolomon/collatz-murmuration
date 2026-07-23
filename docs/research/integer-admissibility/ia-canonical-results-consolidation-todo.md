@@ -1,9 +1,10 @@
 # IA Canonical Results Consolidation TODO
 
-Date: 2026-07-22  
+Date: 2026-07-23
 Status: narrow pilot and dependency waves 1--2 complete; partial canonical
-draft active; full dependency-ordered result survey remains open; no theorem
-source is superseded
+draft active; full dependency-ordered result survey is the current task;
+theory synthesis and new structural computation wait on survey completion;
+no theorem source is superseded
 
 ## 1. Decision And Intended Artifact
 
@@ -19,13 +20,14 @@ foundation, retain their current labels and authority for their original
 statements, and continue to provide detailed derivations and workspace-local
 context.  Consolidation changes neither their contents nor their status.
 
-This is a good consolidation point because RE-R1--RE-R6 and RT-R1--RT-R8 now
+This is a good consolidation point because RE-R1--RE-R6 and RT-R1--RT-R15 now
 supply a common integral transfer language for obstruction, carry, Green,
-boundary, repayment, noncoprime sheets, and pin descent.  It is not yet safe
-to assemble the file mechanically: several older results use coprimality,
-legality, positivity, least period, or low-height hypotheses that are not
-properties of the abstract transfer circuit.  Those hypotheses must survive
-translation visibly.
+boundary, repayment, noncoprime sheets, pin descent, interval transfer,
+lifted-cylinder seams, legal carry quantization, finite seam dynamics, and
+top-layer peel. It is not yet safe to assemble the file mechanically: several
+older results use coprimality, legality, positivity, least period, or
+low-height hypotheses that are not properties of the abstract transfer
+circuit. Those hypotheses must survive translation visibly.
 
 The proposed file is not:
 
@@ -132,6 +134,7 @@ are already mutually absorbed.
 | Legal bridge, boundary, and Green geometry | CRF-R6, CRF-R8, CRF-R35, CRF-R47--CRF-R50; CBR-R2--CBR-R3; RT-R3 and RT-R8 | One legal-source/boundary theorem with coprime and sheeted block-derivative corollaries; keep representative positivity and order hypotheses visible. |
 | Integral repayment and orbit representative | RBN-R7 and relevant parts of RBN-R12; CBR-R4--CBR-R6; RT-R4 and RT-R6 | One repayment-complex theorem separating scalar divisibility, integral quotient, two-boundary reconstruction, augmentation, cofactor, positivity, and full support. |
 | Noncoprime sheet structure | CRF-R46, CRF-R48--CRF-R49, CRF-R53; RBN-R12d; RT-R2--RT-R6 and RT-R8 | One all-row sheet theorem with tame/wild and legal/unrestricted boundaries stated separately.  Do not promote unrestricted lift surjectivity into legal realizability. |
+| Legal closure, seam dynamics, and multiscale repayment | RT-R9--RT-R15; CRF-R48; CBR-R3--CBR-R4 and CBR-R9--CBR-R19; retained interval, chord, and prime-depth inputs | One dependency-ordered closure family separating cofactor closure, zero-seam integer closure, quantized legal carries, interval endpoint cost, finite lifted-cylinder dynamics, and top-layer peel. Preserve the distinction between proved peel algebra and conjectural debt absorption. |
 | Low-height contraction and pin descent | CBR-R7, CBR-R9, CBR-R13--CBR-R19; RT-R7 | One dependency-ordered low-height theorem family: positive repayment, contracted circuit, CRT pins, finite descent, closest-row localization, and local grammar.  Pin-perfect exclusion remains open. |
 | Quantitative complexity and exact exclusion corollaries | CRF-F7, CRF-R40, CRF-R42, CRF-R44--CRF-R45, CRF-R52; RBN-R8--RBN-R10; CBR-R5 and CBR-R8; any indispensable WFE inputs | Preserve exact domains and external imports.  Combine only exclusions that become literal corollaries of the same canonical theorem. |
 | Architectural boundaries | CBR-R1, CBR-C2, the signed-sheet caveats of RT-R4, and other proved countermechanisms selected by audit | A short negative-results section stating exactly which tempting uniform implications are false or unavailable. |
@@ -267,7 +270,149 @@ Promotion is complete only when every reviewed source label has a disposition,
 every claimed compression has a proof, the canonical file is independently
 readable, and its open boundary agrees with the surviving IA debts.
 
-## 10. Authorized Narrow Pilot
+## 10. Current Completion Sequence After Wave 2
+
+The remaining survey is bounded and mechanically enumerable, but it is not
+assumed small. The canonical results file must be completed before the next
+broad theory request. Do not stop after a closure-only RT appendix, and do
+not begin a new structural probe merely because RT-R14 supplies a finite
+state space.
+
+### 10.1 Complete the dependency-ordered source survey
+
+- [ ] Freeze the survey baseline at a committed repository state and record
+  that commit in the inventory. Results added after that baseline belong to a
+  named delta wave rather than silently moving the completion target.
+- [ ] Generate the unresolved stable-label inventory from the theorem index
+  and every current IA source results file, excluding this consolidation
+  layer; subtract the pilot and wave-1--2 disposition populations
+  mechanically.
+- [ ] Admit RT-R9--RT-R15 as the next wave, including the exact dependencies
+  of sheet work, interval transfer, lifted-cylinder seams, carry
+  quantization, the finite lifted-cylinder map, and top-layer peel.
+- [ ] Survey the remaining noncoprime CRF inputs and their exact dependencies.
+- [ ] Survey the remaining quantitative, complexity, finite-exclusion, and
+  external-import inputs without weakening their numerical or logical scope.
+- [ ] Survey the remaining selector, prime-local, wall-unification,
+  word-floor, historical, diagnostic, and negative results.
+- [ ] Give every stable theorem label exactly one disposition, including a
+  reason for every historical/diagnostic or negative-boundary placement.
+- [ ] Confirm mechanically that the union of all disposition waves equals the
+  current stable-label inventory.
+
+Each wave must have one authoritative disposition dataset and one
+dependency report. Wave boundaries are organizational only: the completed
+survey, not the number of waves, is the gate.
+
+The inventory must classify every extracted label as one of:
+
+1. **Disposition-bearing theorem:** a stable proved, imported proved,
+   computer-assisted proved, conditional, conjectural, or negative result
+   requiring one disposition record.
+2. **Decimal subresult:** a stable theorem-level child requiring its own
+   disposition when the parent is only a grouping container.
+3. **Family container:** a heading grouping separately labeled children; it
+   is resolved by those children and must not be double-counted as another
+   theorem disposition.
+4. **Empirical result:** governed by an empirical-results file and excluded
+   from the theorem-disposition equality unless separately promoted as an
+   exact computer-assisted theorem.
+5. **Local or legacy alias:** normalized to one globally stable source label
+   before coverage is computed.
+
+The coverage checker must report containers, empirical labels, aliases, and
+unparsed candidates separately. It may declare theorem coverage complete
+only when the disposition-bearing set is exact and the other classes have no
+unresolved members.
+
+### 10.2 Finish the canonical theorem spine
+
+- [ ] Reconsider the provisional IA-R1--IA-R6 partition after the full survey;
+  add or refactor an `IA-R*` family only when it gives genuine semantic
+  compression.
+- [ ] Fold RT-R9--RT-R15 into the common coordinates rather than leaving them
+  as a detached RT appendix.
+- [ ] Complete the forward and reverse source maps for the full disposition
+  population.
+- [ ] Replace the partial-status header only after every stable label has a
+  checked disposition and every admitted implication has a proof pointer.
+- [ ] Rewrite the exact open boundary from the completed canonical spine,
+  without importing strategy recommendations into the results file.
+
+IA-R1--IA-R6 are stable proved labels. Refactoring means reorganizing or
+extending their content without silent renumbering or scope change. Any
+genuine replacement requires an explicit supersession and source-migration
+map.
+
+### 10.3 Audit compatibility of the surviving exceptional classes
+
+Create
+`canonical-results-consolidation/closure-compatibility-audit.md` after the
+theorem spine is complete. For every closure-relevant canonical result,
+record:
+
+| Field | Required content |
+|---|---|
+| Canonical object | The legal representative, boundary, seam, repayment, pin, chord, or interval object being constrained. |
+| Measured quantity | Work, oscillation, lift, valuation, interval demand, span area, depth, or other exact quantity. |
+| Generic exclusion | The class removed by the theorem. |
+| Equality/exception class | Every configuration surviving the sharp or limiting case. |
+| Locality scale | Point, edge, interval, laminar family, prime-local, or global. |
+| Lost information | Positivity, legality, order, support, locality, or representative data forgotten by the projection. |
+| Compatibility debt | Whether the exception is known to coexist with the exceptions of the other canonical results. |
+
+- [ ] Compare the exception classes, not only theorem conclusions.
+- [ ] Test whether several canonical projections can be simultaneously sharp
+  on one nonconstant legal representative.
+- [ ] Separate an actual compatibility theorem from a suggestive overlap.
+- [ ] Distill the smallest exact residual geometric problem after all proved
+  incompatibilities are removed.
+
+This is a theorem audit, not an empirical census. It may identify precise
+falsification computations, but it does not authorize running them.
+
+To avoid rereading the full corpus, each remaining disposition wave should
+record candidate compatibility metadata while its source proofs are open:
+generic exclusion, equality or exception class, locality scale, and lost
+information. These fields remain provisional audit inputs until the completed
+canonical spine fixes the final objects and theorem boundaries.
+
+### 10.4 Prepare the unified-theory handoff
+
+Only after Sections 10.1--10.3 are complete, prepare a self-contained theory
+packet containing:
+
+1. the canonical objects and coordinate map;
+2. the compact proved theorem spine with exact hypotheses;
+3. the compatibility table of generic exclusions and surviving exceptions;
+4. the smallest exact open geometric boundary;
+5. known false implications and information-losing projections; and
+6. the strict boundary between finite evidence and proved mathematics.
+
+The request to the theory agent should be open-ended: seek a unified
+compression or linkage of the obstructive forces and determine whether their
+exceptional configurations are jointly realizable. Do not prescribe
+multiscale peel, interval transfer, a particular functional, or a desired
+output architecture. Complex computation is forbidden; the agent may propose
+small discriminating computations and state what each would falsify.
+
+### 10.5 Gate all new structural computation
+
+- [ ] Do not start RT-C21 or another theorem-discovery census before the
+  theory return is audited.
+- [ ] After the theory return, compute only against a stated residual
+  hypothesis, exact domain, and falsification target.
+- [ ] If the synthesis leaves several inequivalent geometric mechanisms,
+  design the smallest probe that distinguishes them rather than enlarging the
+  existing fiber languages.
+- [ ] Preserve the existing RT empirical results as valid bounded findings;
+  canonical theorem compression does not promote them into proof inputs.
+
+## 11. Completed Narrow Pilot Protocol
+
+The protocol below is retained as the historical specification of the
+completed narrow pilot. It is not the current execution order; Section 10
+governs the remaining work.
 
 Begin with a narrow pilot covering only:
 
