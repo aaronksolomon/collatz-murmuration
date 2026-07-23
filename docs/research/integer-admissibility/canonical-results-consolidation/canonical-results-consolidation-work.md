@@ -220,3 +220,26 @@ rearrangement, or neutral-segment conclusions are not reproduced by IA-R5.
 CBR-C2 remains a canonical negative theorem on its exact finite domain. This
 wave records the current inputs to the signed/high-rank and pin-perfect debts
 but closes neither debt.
+
+## Entry 8: Arithmetic-Obstruction Wave 2 And IA-R6
+
+**Status: dependency-closed wave admitted 2026-07-22; repository-wide survey
+remains incomplete.**
+
+The second post-pilot survey records CBR-R10--CBR-R12 and CBR-R15 in
+`wave-2-dispositions.csv` and traces their dependencies in
+`wave-2-dependency-report.md`. No new RBN disposition was required: CBR-R11
+uses RBN-R7.4 and CBR-R12 uses RBN-R7.6b, both inside the RBN-R7 family
+already admitted by the pilot.
+
+IA-R6 preserves four distinct branches under one determinant-$D$ arithmetic
+family: coprime-row chord determinants and prime-power resonance; positive
+rational chord geometry; contracted rank-one prime-depth rigidity and scalar
+integrality; and finite-field one-chord/two-chord coset criteria. The branches
+share the Knight unit but do not exchange hypotheses. In particular, row
+arithmetic does not imply rational positivity, and contracted integrality
+does not imply bridge legality.
+
+All four complete source results are direct canonical corollaries. No RT
+decimal recovery lemma is needed because the results are native arithmetic
+refinements rather than missing transfer consequences.

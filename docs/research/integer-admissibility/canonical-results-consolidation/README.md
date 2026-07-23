@@ -35,6 +35,10 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`wave-1-dependency-report.md`](./wave-1-dependency-report.md) — exact
   dependency closure, canonical admissions, retained companions, and open
   boundary for wave 1.
+- [`wave-2-dispositions.csv`](./wave-2-dispositions.csv) — authoritative
+  disposition data for the arithmetic-obstruction wave.
+- [`wave-2-dependency-report.md`](./wave-2-dependency-report.md) — exact
+  chord, prime-depth, and finite-field dependency closure for wave 2.
 
 The pilot is complete, and its reviewed statements now seed the explicitly
 partial theorem-facing file

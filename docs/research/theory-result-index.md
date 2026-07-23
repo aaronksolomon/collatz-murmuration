@@ -323,7 +323,7 @@ Source:
 Source:
 [`ia-canonical-results.md`](integer-admissibility/ia-canonical-results.md).
 The source is an explicitly partial canonical draft; results outside its
-reviewed pilot and first live-dependency wave remain authoritative in their
+reviewed pilot and first two dependency waves remain authoritative in their
 existing results files pending the broader survey.
 
 - **Cyclic transfer and obstruction (IA-R1).** — *Proved for nondegenerate
@@ -371,6 +371,17 @@ existing results files pending the broader survey.
   packing, energy, rearrangement, neutral-segment, and row-uniform complexity
   results remain named canonical companions, while CBR-C2 retains the exact
   finite counterexample boundary.
+
+- **Chord resonance and prime-depth span obstruction (IA-R6).** — *Proved on
+  the displayed coprime-row, positive-rational, contracted-system, and
+  prime-field branches.*  Knight chords factor through exact smaller
+  determinants with full prime-power resonance restrictions. Positive
+  rational repayment gives exact block identities and all-chord octave
+  discrepancy; every contracted span circuit has rank-one modular kernels,
+  uniform distinguished-depth numerators, and one scalar integrality
+  obstruction. The Knight subgroup order gives exact anchored one-chord and
+  homogeneous two-chord coset criteria. Positivity, admissibility, and
+  low-cardinality hypotheses remain confined to their declared branches.
 
 ### 1.3 AB minimax
 

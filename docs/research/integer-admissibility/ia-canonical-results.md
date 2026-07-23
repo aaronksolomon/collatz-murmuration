@@ -2,9 +2,9 @@
 
 Date: 2026-07-22
 
-Status: active partial canonical results draft; IA-R1--IA-R5 are proved on
-the reviewed pilot and wave-1 scopes; the repository-wide IA result survey is
-incomplete
+Status: active partial canonical results draft; IA-R1--IA-R6 are proved on
+the reviewed pilot and first two wave scopes; the repository-wide IA result
+survey is incomplete
 
 This file follows
 [`results-file-standard.md`](../results-file-standard.md), including its
@@ -17,6 +17,8 @@ The current draft covers the completed 37-label pilot recorded in
 [`canonical-results-consolidation/pilot-audit-report.md`](./canonical-results-consolidation/pilot-audit-report.md)
 and the nineteen-label live-dependency wave recorded in
 [`canonical-results-consolidation/wave-1-dependency-report.md`](./canonical-results-consolidation/wave-1-dependency-report.md).
+The four-label arithmetic-obstruction wave is recorded in
+[`canonical-results-consolidation/wave-2-dependency-report.md`](./canonical-results-consolidation/wave-2-dependency-report.md).
 Results outside those audits have not been declared noncanonical; they enter
 in later dependency-ordered survey waves.
 
@@ -95,8 +97,8 @@ The following source files are imported under their exact local hypotheses:
 - [Reciprocal Band And Norm](./reciprocal-band-norm/reciprocal-band-norm-results.md):
   RBN-R7, RBN-R9.3, and RBN-R12d; and
 - [Central Bridge](./central-bridge/central-bridge-results.md): CBR-R2--CBR-R4,
-  CBR-R5--CBR-R9, CBR-R13--CBR-R14, CBR-R16.1--CBR-R17.6,
-  CBR-R18.1--CBR-R19.4, and CBR-C2 on its exact finite domain.
+  CBR-R5--CBR-R15, CBR-R16.1--CBR-R17.6, CBR-R18.1--CBR-R19.4, and CBR-C2
+  on its exact finite domain.
 
 CBR-R13.5 supplies the geometric span weights and amplitude cap for the
 quantitative CBR pin corollaries. RT-R5 imports WU-R4. These dependencies
@@ -1008,7 +1010,378 @@ Closest-row localization is not a cycle exclusion. The family supplies no
 pin-perfect exclusion, row-uniform determining radius, or high-rank sign
 control.
 
-## 8. Canonical Source Map Through Wave 1
+## 8. IA-R6 — Chord Resonance And Prime-Depth Span Obstruction
+
+**Status: Proved from CBR-R10--CBR-R12 and CBR-R15, with RBN-R7 and the
+already admitted CBR-R2, CBR-R4, and CBR-R9 foundations.**
+
+### Coprime row chord arithmetic
+
+Assume $gcd(n,u)=1$ and let $gamma$ be the Knight unit satisfying
+
+```math
+\gamma^u=2,
+\qquad
+\gamma^n=3
+\quad\text{in }(\mathbb Z/D\mathbb Z)^\times.
+```
+
+For $1\le k<u$, define
+
+```math
+j_k^{\mathrm{ch}}z\equiv k\pmod u,
+\qquad
+1\le j_k^{\mathrm{ch}}<u,
+```
+
+and
+
+```math
+N_k^{\mathrm{ch}}
+=\frac{nj_k^{\mathrm{ch}}-k}{u},
+\qquad
+D_k^{\mathrm{ch}}
+=2^{N_k^{\mathrm{ch}}}-3^{j_k^{\mathrm{ch}}}.
+\tag{IA-R6.1}
+```
+
+Then
+
+```math
+\boxed{
+2^{N_k^{\mathrm{ch}}}\gamma^k
+\equiv3^{j_k^{\mathrm{ch}}}\pmod D,}
+\tag{IA-R6.1a}
+```
+
+and
+
+```math
+\boxed{
+1-\gamma^k
+\equiv2^{-N_k^{\mathrm{ch}}}D_k^{\mathrm{ch}}
+\pmod D,}
+\tag{IA-R6.2}
+```
+
+and every chord with exponent separation $k$ obeys
+
+```math
+\boxed{
+\gamma^a-\gamma^{a+k}
+\equiv
+2^{-N_k^{\mathrm{ch}}}D_k^{\mathrm{ch}}\gamma^a
+\pmod D.}
+\tag{IA-R6.3}
+```
+
+At full prime-power depth,
+
+```math
+\boxed{
+\gcd(D,D_k^{\mathrm{ch}})
+\mid\gcd(2^k-1,3^k-1).}
+\tag{IA-R6.4}
+```
+
+In particular the shared gcd is one for $k=1,2,3$, and it divides five for
+$k=4$.
+
+### Positive rational chord geometry
+
+Let $L$ be a legal CBR bridge whose rational boundary repayment
+
+```math
+B_Q^{\mathbb Q}
+=\frac1D[Q_L^\partial W_2]_{X^u=2}
+```
+
+is coefficientwise positive. If
+$B_Q^{\mathbb Q}=\partial_uU$, then
+
+```math
+\boxed{U_0<U_1<\cdots<U_{u-1}<2U_0.}
+\tag{IA-R6.5}
+```
+
+With $d_r=2^{M-H_r^{\mathrm K}}$ and
+$x_{\pi(r)}=U_r/d_r$, these are positive rational odd-phase coordinates
+satisfying the exact odd-step recurrence. They are positive odd integers if
+$L$ is integer admissible.
+
+For the physical block $W_{r,k}$ of $j_k^{\mathrm{ch}}$ odd steps, put
+
+```math
+\widetilde U_{r+k}
+=2^{\lfloor(r+k)/u\rfloor}U_{(r+k)\bmod u}.
+```
+
+Then
+
+```math
+\boxed{
+2^{N_k^{\mathrm{ch}}}\widetilde U_{r+k}
+=3^{j_k^{\mathrm{ch}}}U_r+d_r\rho(W_{r,k}),}
+\tag{IA-R6.6}
+```
+
+and
+
+```math
+\boxed{
+2^{N_k^{\mathrm{ch}}}(\widetilde U_{r+k}-U_r)
+=d_r\rho(W_{r,k})-D_k^{\mathrm{ch}}U_r.}
+\tag{IA-R6.7}
+```
+
+The exact partial closure budget is
+
+```math
+\boxed{
+\mathscr E(W_{r,k};x_{\pi(r)})
+=\log_2\frac{\widetilde U_{r+k}}{U_r}
++\frac{j_k^{\mathrm{ch}}\varepsilon_{n,u}-k}{u},
+\qquad
+0<\mathscr E(W_{r,k};x_{\pi(r)})<\varepsilon_{n,u}.}
+\tag{IA-R6.7a}
+```
+
+Every proper chord and its complement have positive closure mass, giving
+
+```math
+\boxed{
+\left|
+\log_2\frac{\widetilde U_{r+k}}{U_r}-\frac ku
+\right|<\varepsilon_{n,u}.}
+\tag{IA-R6.8}
+```
+
+Consequently
+
+```math
+\boxed{
+2^{k/u-\varepsilon_{n,u}}
+<\frac{U_k}{U_0}
+<2^{k/u+\varepsilon_{n,u}}.}
+\tag{IA-R6.9}
+```
+
+If
+
+```math
+\Delta_r=
+\begin{cases}
+U_{r+1}-U_r,&0\le r<u-1,\\
+2U_0-U_{u-1},&r=u-1,
+\end{cases}
+```
+
+then the adjacent specialization is
+
+```math
+\boxed{
+\left|
+\log_2\left(1+\frac{\Delta_r}{U_r}\right)-\frac1u
+\right|<\varepsilon_{n,u}.}
+\tag{IA-R6.9a}
+```
+
+### Contracted prime-depth obstruction
+
+Now take any CBR-R9 contracted system, without assuming boundary
+admissibility:
+
+```math
+a_iy_i-b_iy_{i+1}=q_i,
+\qquad
+a_i=2^{\alpha_i},
+\quad
+b_i=3^{m_{i+1}}.
+\tag{IA-R6.10}
+```
+
+Let $mathcal C_{\mathrm{span}}$ be its matrix and set
+
+```math
+\mathbf N^{\mathrm{span}}
+=\operatorname{adj}(\mathcal C_{\mathrm{span}})\mathbf q.
+```
+
+For every $p\mid D$,
+
+```math
+\boxed{
+\operatorname{rank}_{\mathbb F_p}
+\overline{\mathcal C_{\mathrm{span}}}=K-1.}
+\tag{IA-R6.11}
+```
+
+Its left and right kernels are one-dimensional, and every nonzero kernel
+vector has full coordinate support. If $p^e\parallel D$, define
+
+```math
+d_p=\min\left\{e,\min_i v_p(N_i^{\mathrm{span}})\right\}.
+```
+
+This is the RBN-R7 distinguished Knight depth and equals $v_p(G_D)$. If
+$d_p<e$, then
+
+```math
+\boxed{
+\mathcal C_{\mathrm{span}}
+\frac{\mathbf N^{\mathrm{span}}}{p^{d_p}}
+\equiv0\pmod p,
+\qquad
+v_p(N_i^{\mathrm{span}})=d_p\ \text{for every }i.}
+\tag{IA-R6.12}
+```
+
+Define the scalar elimination numerator
+
+```math
+\Theta_0^{\mathrm{span}}(\mathbf q)
+=\sum_{j=0}^{K-1}
+q_j
+\left(\prod_{t=0}^{j-1}b_t\right)
+\left(\prod_{t=j+1}^{K-1}a_t\right).
+\tag{IA-R6.13}
+```
+
+Then
+
+```math
+\boxed{
+D y_0=\Theta_0^{\mathrm{span}}(\mathbf q),
+\qquad
+\mathcal C_{\mathrm{span}}\mathbf y=\mathbf q
+\text{ has an integral solution}
+\iff D\mid\Theta_0^{\mathrm{span}}(\mathbf q).}
+\tag{IA-R6.14}
+```
+
+Moreover
+
+```math
+\boxed{
+d_p=\min\{e,v_p(\Theta_0^{\mathrm{span}}(\mathbf q))\}.}
+\tag{IA-R6.14a}
+```
+
+### Finite-field chord order and cosets
+
+For $p\mid D$, let $overline\gamma_p$ be the Knight unit modulo $p$. Then
+
+```math
+\boxed{
+\mathsf K_p
+=\langle\overline\gamma_p\rangle
+=\langle2,3\rangle,
+\qquad
+o_p^{\mathrm K}
+=\operatorname{lcm}(\operatorname{ord}_p(2),
+\operatorname{ord}_p(3)).}
+\tag{IA-R6.15}
+```
+
+A length-$d$ chord is resonant modulo $p$ exactly when
+
+```math
+\boxed{o_p^{\mathrm K}\mid d.}
+\tag{IA-R6.16}
+```
+
+For a $p$-adic unit lift $\widehat\gamma$ and
+$o_p^{\mathrm K}\mid d$,
+
+```math
+\boxed{
+v_p(\widehat\gamma^d-1)
+=v_p(\widehat\gamma^{o_p^{\mathrm K}}-1)
++v_p(d/o_p^{\mathrm K}).}
+\tag{IA-R6.17}
+```
+
+A nonresonant chord of length $d$, phase $a$, and dyadic layer weight $w$
+has value
+
+```math
+\boxed{
+w\overline\gamma_p^a(1-\overline\gamma_p^d)
+\in(1-\overline\gamma_p^d)\mathsf K_p.}
+\tag{IA-R6.17a}
+```
+
+An anchored one-chord equation
+
+```math
+A+w\overline\gamma_p^a(1-\overline\gamma_p^d)=0
+```
+
+with a nonresonant chord has a phase solution exactly when
+
+```math
+\boxed{
+-\frac{A}{w(1-\overline\gamma_p^d)}\in\mathsf K_p.}
+\tag{IA-R6.18}
+```
+
+If $A,w\in\mathsf K_p$, this is equivalent to
+$-(1-\overline\gamma_p^d)\in\mathsf K_p$.
+
+Two nonresonant homogeneous chords have a relative-phase solution exactly
+when
+
+```math
+\boxed{
+-\frac{1-\overline\gamma_p^{d_2}}
+{1-\overline\gamma_p^{d_1}}
+\in\mathsf K_p.}
+\tag{IA-R6.19}
+```
+
+For equal lengths this is equivalent to
+$-1\in\mathsf K_p$, or equivalently to even $o_p^{\mathrm K}$.
+
+### Proof
+
+The definition of $j_k^{\mathrm{ch}}$ gives
+$uN_k^{\mathrm{ch}}=nj_k^{\mathrm{ch}}-k$. Substitution of
+$\gamma^u=2$ and $\gamma^n=3$ proves IA-R6.2--IA-R6.3. At a prime power
+dividing both $D$ and $D_k^{\mathrm{ch}}$, raising the two defining
+equalities in the two cross-orders gives $2^k=3^k=1$, proving IA-R6.4 at
+full prime-power depth.
+
+RBN-R7 gives $Q_L^\partial=(2X^z-3)B_Q^{\mathbb Q}$. Canceling the unit
+$X-1$ against the CBR-R2 inverse-boundary identities gives the exact rational
+odd-step recurrence and IA-R6.5. Exact branch composition gives IA-R6.6;
+subtraction gives IA-R6.7. A proper block and its complement both have
+positive closure mass, so subtracting their proportional row-excess shares
+gives IA-R6.8 and its specializations IA-R6.9--IA-R6.9a. CBR-R4 supplies the
+odd-integral upgrade only under admissibility.
+
+The Smith form in IA-R5.5 gives rank $K-1$ modulo every $p\mid D$.
+The kernel recurrences have only powers of two and three as coefficients, so
+nonzero kernel vectors have full support. Dividing the adjugate identity by
+the minimal depth proves IA-R6.12; span reconstruction uses only $p$-adic
+units, identifying this depth with RBN-R7. Eliminating all but $y_0$ gives
+IA-R6.13--IA-R6.14a, and unit propagation makes its one scalar divisibility
+condition sufficient for every coordinate.
+
+Finally, Bézout for $gcd(n,u)=1$ expresses the Knight unit as a product of
+powers of two and three, proving IA-R6.15. Multiplicative order and odd-prime
+LTE prove IA-R6.16--IA-R6.17. Dividing each declared chord equation by its
+nonzero chord factor reduces solvability to membership in the cyclic Knight
+subgroup, proving IA-R6.18--IA-R6.19. $\square$
+
+### Exact boundary
+
+The rational chord branch assumes coefficientwise positivity; row arithmetic
+does not supply it. The scalar contracted obstruction decides integrality,
+not bridge legality or positivity. The coset criteria decide only the
+displayed one-chord and two-chord equations, not arbitrary many-chord legal
+sources.
+
+## 9. Canonical Source Map Through Wave 2
 
 | Canonical family | Direct foundations and realizations | Retained companions | Deferred pilot label |
 |---|---|---|---|
@@ -1017,6 +1390,7 @@ control.
 | IA-R3 | RT-R3, RT-R4, RT-R6, RBN-R7 | CBR-R4, CRF-R48, RBN-R12d | none |
 | IA-R4 | RT-R7, RT-R7.7--RT-R7.9, CBR-R16.1--CBR-R17.6 | named CBR corollaries remain visible | none |
 | IA-R5 | CBR-R5, CBR-R7, CBR-R9, CBR-R13, CBR-R14, CBR-R18, CBR-R19 | CBR-R5, CBR-R6, CBR-R8, CBR-R9, CBR-R13, CBR-R14, CBR-R18.3--CBR-R18.4, CBR-C2 | none |
+| IA-R6 | CBR-R10, CBR-R11, CBR-R12, CBR-R15 | none; all four complete source statements are direct canonical corollaries | none |
 | No pilot target | none | none | CRF-R49 pending its CRF-R46 dependency wave |
 
 The one-row-per-label authoritative map, including exact source status,
@@ -1024,9 +1398,11 @@ scope, disposition, relation proof, role, and notes, remains
 [`pilot-dispositions.csv`](./canonical-results-consolidation/pilot-dispositions.csv)
 for the pilot and
 [`wave-1-dispositions.csv`](./canonical-results-consolidation/wave-1-dispositions.csv)
-for the first post-pilot wave.
+for the first post-pilot wave, and
+[`wave-2-dispositions.csv`](./canonical-results-consolidation/wave-2-dispositions.csv)
+for the arithmetic-obstruction wave.
 
-## 9. Exact Open Boundary
+## 10. Exact Open Boundary
 
 The reviewed pilot proves no:
 
@@ -1038,6 +1414,6 @@ The reviewed pilot proves no:
 - completion of the quantitative exclusion catalog; or
 - global exclusion of nontrivial Collatz cycles.
 
-The next expansion surveys the remaining arithmetic-obstruction and
-noncoprime inputs, followed by quantitative and external imports, and then
-historical, diagnostic, and negative results.
+The next expansion surveys the remaining noncoprime inputs, followed by
+quantitative and external imports, and then historical, diagnostic, and
+negative results.
