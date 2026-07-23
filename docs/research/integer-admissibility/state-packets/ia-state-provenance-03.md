@@ -61,4 +61,9 @@ The 2026-07-20 reconciliation:
 - refactored equation tags document-wide so every remaining tag is one full
   canonical result code, while definitions and synthesis displays are
   untagged; and
+- completed a display-level derivation audit: split the Resonant Extension
+  master module into tagged RE-R1--RE-R6 statements, restored the canonical
+  WU-R1/WU-R2 and WU-R8/WU-R9 theorem displays, moved WFE-W1 from its
+  definition to its actual ceiling, and attached a compact `By` outline to
+  each standalone result or coherent tagged result group; and
 - found no additional promoted non-CBR theorem family requiring expansion.

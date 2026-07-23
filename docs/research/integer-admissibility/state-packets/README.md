@@ -22,10 +22,13 @@ Each current packet should be:
   ranges, semantic suffixes, and invented local labels are not tags;
   definitions and synthesis displays not owned by one result remain untagged;
 - **derivation-visible:** every significant repository-proved, imported-proved,
-  or computer-assisted-proved result is followed immediately by a standalone
-  italicized `*By ...*` line naming the proof mechanism, exact imported
-  theorem, or exhaustive method and domain; a status tag or source code alone
-  is not sufficient;
+  or computer-assisted-proved result, or coherent group of related results,
+  is followed after its full contextual statement by a standalone italicized
+  derivation line naming the proof mechanism, exact imported theorem, or
+  exhaustive method and domain; use `*By ...*` for a single nearby result and
+  `*CODE-1, CODE-2 by ...*` for a grouped derivation. Every tagged display
+  must be covered exactly once, but the derivation line need not interrupt
+  each display, and a status tag or source code alone is not sufficient;
 - **scope-exact:** finite results state their full population and make no
   extrapolation beyond it;
 - **internally consumable:** the theory agent is not expected to inspect

@@ -141,8 +141,8 @@ equations has
 \tag{CRF-F3}
 ```
 
-*By affine branch composition, parity-cylinder uniqueness, rotation of the
-fixed-point equation, and the cyclic Smith reduction of $A_w$.*
+*CRF-F2, CRF-F3 by affine branch composition, parity-cylinder uniqueness, rotation of
+the fixed-point equation, and the cyclic Smith reduction of $A_w$.*
 
 Every positive integer cycle also satisfies the global torus closure identity
 
@@ -168,10 +168,7 @@ T_{w^{(j)}}(R_j)-R_j,\ D\mathbb Z_{\ge0}
 \right)
 =
 2^{-n}\min_{k\ge0}|E_j+D2^nk|.
-\tag{WU-R1}
 ```
-
-*By the phasewise divisibility criterion (CRF-F2).*
 
 Define the scale-free integral-return quality
 
@@ -180,7 +177,6 @@ Q_j^{\mathrm{int}}
 =
 \log_2
 \frac{\min(R_j,T_{w^{(j)}}(R_j))}{\mathfrak d_j},
-\tag{WU-R2}
 ```
 
 with $Q_j^{\mathrm{int}}=+\infty$ when $\mathfrak d_j=0$.
@@ -303,6 +299,9 @@ a_t
 \tag{AB-R6}
 ```
 
+*By differencing consecutive mechanical floors; the increment is binary
+because $0<z/u<1$.*
+
 ```math
 \omega_t
 =
@@ -314,17 +313,20 @@ m_A=\frac{M_{u,z}}D.
 \tag{CRF-F5}
 ```
 
+*By substituting the mechanical gaps into the exact rooted-numerator formula
+at its canonical trough.*
+
+For every word in the row, with equality precisely for the mechanical AB
+necklace up to rotation,
+
 ```math
 [\mathrm P]\qquad
-m(w)\le m_A
+m(w)\le m_A.
 \tag{AB-R8}
 ```
 
-for every word in the row; equality is the mechanical AB necklace up to
-rotation.
-
-*By AB-R1--AB-R8: eliminate zero defects and long one-runs by local ascents,
-then use mechanical balancing for equality in (AB-R8).*
+*By eliminating zero defects and long one-runs through local ascents, then
+using mechanical balancing to characterize equality.*
 
 For a rooted word, let $\gamma_t$ be the number of zero steps following its
 $t$-th one and put $P(t)=\sum_{s<t}\gamma_s$. A **maximum-walk root** is a
@@ -341,6 +343,9 @@ L_t\in\mathbb Z_{\ge0},
 L_{t+1}\le L_t+a_t,
 \tag{CRF-R6}
 ```
+
+*By the maximum-walk prefix inequalities, with telescoping of
+$\gamma_t=a_t+L_t-L_{t+1}$ and the endpoint conditions $L_0=L_u=0$.*
 
 ```math
 \gamma_t=a_t+L_t-L_{t+1},
@@ -379,8 +384,8 @@ D\mid F(L)
 \tag{CRF-R4}
 ```
 
-*By substituting the legal-bridge reconstruction into the translation
-numerator, expanding $1-2^{-L_t}$ by dyadic superlevels, and reducing the
+*CRF-R1, CRF-R3, CRF-R4 by substituting the legal-bridge reconstruction into the
+translation numerator, expanding $1-2^{-L_t}$ by dyadic superlevels, and reducing the
 integer-admissibility congruence modulo $2D$.*
 
 For the rooted AB loss and the rotation-competition loss,
@@ -405,6 +410,9 @@ M_{u,z}-\rho_{\min}([\boldsymbol\gamma])
 \tag{CRF-R14}
 ```
 
+*By adding the loss from the mechanical numerator to the canonical root and
+the loss from that root to the minimum over rotations.*
+
 Hence any least-period nontrivial positive cycle must satisfy the cycle-facing
 loss bound
 
@@ -418,10 +426,8 @@ D(m_A-2^{71}),
 \tag{CRF-R15}
 ```
 
-because every cycle coordinate lies above the verified basin.
-
-*By CRF-R14--CRF-R15: the exact decomposition (CRF-R14) and Barina's imported
-basin bound stated above.*
+*By CRF-R14 and Barina's imported lower bound on every coordinate of a
+hypothetical nontrivial cycle.*
 
 If $p=\min\{t:L_t>0\}$, then
 
@@ -477,8 +483,8 @@ x\equiv D^{-1}M_{u,z}\pmod{2^e}.
 \tag{CRF-R17}
 ```
 
-*By CRF-R16--CRF-R17: isolate the unique least-valuation summand in (CRF-R16), then combine
-it with the loss progression (CRF-R17) and residue band (CRF-R4).*
+*CRF-R16, CRF-R17 by isolating the unique least-valuation summand, then
+combining it with the loss progression and the CRF-R4 residue band.*
 
 ## 4. Green Response, Contact Mass, And Local Ladder
 
@@ -545,8 +551,22 @@ With
 
 ```math
 Q_2(L)=\sum_t2^{-L_t},
+\qquad
+S_u(\Lambda)=\sum_{t=0}^{u-1}\Lambda^{t/u}.
+```
+
+The exact dyadic bridge-mass ceiling is
+
+```math
+[\mathrm P]\qquad
+\frac{m(L)}{m_A}
+\le Q_{2,\pi_0}(L)
+<\frac{4\Lambda_{n,u}}{S_u(\Lambda_{n,u})}Q_2(L).
 \tag{WFE-W1}
 ```
+
+*By the CRF-R35 Green representation and CRF-R36's strict mechanical
+Green-column bound, summed over the dyadic bridge source.*
 
 ```math
 [\mathrm P]\qquad
@@ -554,13 +574,19 @@ Q_2(L)=\sum_{h\ge1}2^{-h}|\{t:L_t<h\}|,
 \tag{WFE-W2}
 ```
 
-and if the binary word has $k$ cyclic one-runs,
+*By the finite dyadic layer-cake identity applied pointwise to
+$2^{-L_t}$ and then summed over bridge positions.*
+
+If the binary word has $k$ cyclic one-runs, then
 
 ```math
 [\mathrm P]\qquad
 Q_2(L)<4k.
 \tag{WFE-W10}
 ```
+
+*By compressing each positive bridge plateau to its entering one-run and
+summing the resulting strict dyadic geometric bounds.*
 
 The weighted low-height localization sharpened from the mechanical weight
 $\pi_0(t)=\omega_t/M_{u,z}$ is:
@@ -600,8 +626,9 @@ and conversely, if $Q_{2,\pi_0}(L)\ge\kappa>2^{-H}$, then
 This is the exact weighted localization principle for forcing substantial
 mechanical mass into low bridge height.
 
-*By CRF-R35--CRF-R36 and WFE-W8--WFE-W9: use the gauge recurrence (CRF-R35), Green superposition
-(CRF-R35), and weighted superlevel expansion (WFE-W9).*
+*CRF-R35, WFE-W8, WFE-W9 by subtracting the candidate and mechanical cyclic
+recurrences, applying the positive-$D$ Green inverse, and expanding the
+normalized mechanical measure by dyadic superlevels.*
 
 The $\rho$ local-ladder program uses
 $\rho_{\min}([\boldsymbol\gamma])=\min_iF_i(\boldsymbol\gamma)$ and
@@ -646,8 +673,9 @@ numerator $A_i$ in (CRF-R35).
 The general primitive mixed zero-return local-ladder case remains open. These
 Archimedean ascent coordinates do not themselves impose $D\mid F_i$.
 
-*By the exact cyclic numerator recurrence, the oriented-transfer comparison,
-and the proved coprime nonbalanced ascent theorem RLL-R5.*
+*RLL-R1, RLL-R3, RLL-R5 by the exact cyclic numerator recurrence, the
+oriented-transfer comparison, and the proved coprime nonbalanced ascent
+theorem.*
 
 ## 5. Exact Floor Boundary: A Non-Mechanism
 
@@ -708,8 +736,9 @@ bounded $\Lambda_{n,u}$,
 This is useful before the terminal cutoff, but not a terminal exact-return
 obstruction.
 
-*By the imported exact clumped-word row minimum, its near-critical asymptotic,
-and the cyclic partial-product bound for words with $k$ one-runs.*
+*WFE-W7, WFE-W5 by direct evaluation of the imported clumped-word row minimum,
+its near-critical asymptotic, and the cyclic partial-product bound for words
+with $k$ one-runs.*
 
 ## 6. Parity Cylinder, Carry Cocycle, And Low Entry
 
@@ -788,10 +817,12 @@ R<2^B
 \tag{SP-R1}
 ```
 
+*By iterating the triangular address recurrence and reading the zero-tail
+condition modulo the matching power of two.*
+
 Let $q_0=R$ and $q_{t+1}=T_{w_t}(q_t)$ be the integer shadow. On the
 zero-address suffix, the triangular quotients in (SP-R1) coincide with this
-shadow,
-and
+shadow. Therefore
 
 ```math
 [\mathrm P]\qquad
@@ -801,7 +832,10 @@ q_{t+1}=T_{w_t}(q_t),
 \tag{SP-R2}
 ```
 
-so the suffix is an actual integer Collatz itinerary. If
+*By parity-cylinder uniqueness and forward iteration from the integral
+zero-tail address.*
+
+Thus the suffix is an actual integer Collatz itinerary. If
 
 ```math
 s_t=\sum_{i=B}^{B+t-1}w_i,
@@ -818,6 +852,8 @@ then
 X_{B+t}=q_{B+t}+P_t\delta_B.
 \tag{SP-R4}
 ```
+
+*By exact affine composition along the pinned zero-address suffix.*
 
 The whole-cycle version of (SP-R4) is obtained by putting
 
@@ -846,8 +882,8 @@ selected root is $E_{\mathrm{sh}}=0$. The superscript distinguishes the
 homogeneous multiplier $A_t^{\mathrm{hom}}$ from the mechanical numerator
 $A_i$ in Section 4.
 
-*By SP-R5, proved by induction on $t$: the rational profile and integer shadow
-follow the same affine branches, giving (SP-R5).*
+*SP-R5 by induction on $t$: the rational profile and integer shadow follow the
+same affine branches.*
 
 Low entry alone gives only
 
@@ -856,6 +892,9 @@ Low entry alone gives only
 q_B<2^{2B}.
 \tag{SP-R3}
 ```
+
+*By reducing the affine suffix identity modulo its terminal power and
+isolating the singleton residue class.*
 
 Placing $q_B$, $\delta_B$, or the phase of the profile minimum on the floor
 scale requires additional selector/contact hypotheses.
@@ -892,9 +931,8 @@ $\Lambda=n\log2-u\log3>\exp[-13.3(0.46057+\log u)]$, the AB envelope, and
 $u<n/\log_2 3$ give $m_A<0.211n^{14.3}$; this is below
 $2^{\lceil n/4\rceil}$ for every $n\ge505$.
 
-*By CRF-F8 and SP-R5: combine the address equivalence
-(SP-R1)--(SP-R2), suffix propagation (SP-R4), global shadow
-identity (SP-R5), and the explicit Rhin estimate.*
+*CRF-F8 by combining the SP-R1--SP-R2 address equivalence, SP-R4 suffix
+propagation, SP-R5 global shadow identity, and the explicit Rhin estimate.*
 
 ## 7. Established Arithmetic Compression
 
@@ -911,8 +949,8 @@ L=0
 using Knight's high-cycle theorem in coprime rows and primitivity in repeated
 rows.
 
-*By CRF-F6--CRF-F7: use Knight's high-cycle theorem in coprime rows; in repeated rows
-the mechanical necklace is a proper power, contradicting primitivity.*
+*CRF-F7 by Knight's high-cycle theorem in coprime rows; in repeated rows the
+mechanical necklace is a proper power, contradicting CRF-F6 primitivity.*
 
 ```math
 [\mathrm P/\mathrm I]\qquad
@@ -929,8 +967,8 @@ $\gcd(n,u)>1$, and Knight-order sparse polynomials, dual nonzero resultants,
 explicit exponential bounds, and the finite cycle front for $\gcd(n,u)=1$.
 It does not show that bridge rank is a general induction parameter.
 
-*By CRF-R42 and CRF-R44--CRF-R45: combine noncoprime geometric-cofactor divisibility with
-the coprime sparse-polynomial/resultant argument and finite front (CB-R8).*
+*CRF-R45 by combining noncoprime geometric-cofactor divisibility with the
+coprime sparse-polynomial/resultant argument and finite front CB-R8.*
 
 More generally, the cycle-facing weighted-support budget gives
 
@@ -962,9 +1000,8 @@ forces physical support size $s(L)$ at most $r$; in particular the thresholds
 $r=0,1,2$ reduce the cycle problem to support size $0$, $1$, or $2$
 respectively. This does not bound token rank or Knight-interval rank.
 
-*By CRF-R32: combine the superlevel loss (CRF-R3), total-loss bound
-(CRF-R14)--(CRF-R15), and the row-weight lower bound encoded by
-$S_u(\Lambda_{n,u})$.*
+*CRF-R32 by combining CRF-R3 superlevel loss, the CRF-R14--CRF-R15 total-loss
+bound, and the row-weight lower bound encoded by $S_u(\Lambda_{n,u})$.*
 
 ### Mixed-radix contact bridge
 
@@ -1015,8 +1052,8 @@ has residual $K_B=A_{\mathrm{pref}}-\Xi(U,V)$; the same unique
 least-valuation and prefix-support argument used in
 (CRF-R16)--(CRF-R17) applies.
 
-*By CRF-R24--CRF-R26: use CRF-R24's lift formulas, no-lift
-consequence (CRF-R25), and cross-determinant completion (CRF-R26).*
+*CRF-R24, CRF-R25, CRF-R26 by the exact lift formulas, their no-lift
+consequence, and cross-determinant completion.*
 
 ### Noncoprime repeated blocks
 
@@ -1041,7 +1078,7 @@ Then
 \tag{CRF-R48}
 ```
 
-and integer admissibility requires
+Integer admissibility also requires
 
 ```math
 S_d\mid\Delta(L).
@@ -1085,9 +1122,8 @@ Zero component resultants classify exact cyclotomic support, not failure of
 the component decomposition. Heterogeneous multi-defect cancellation remains
 open.
 
-*By CRF-R48--CRF-R49 and CRF-R53: use block-loss decomposition (CRF-R48),
-subtract the repeated background using the CRF-R49 defect polynomial, and apply
-cyclotomic projection (CRF-R53).*
+*CRF-R48, CRF-R49, CRF-R53 by block-loss decomposition, subtraction of the
+repeated background through the defect polynomial, and cyclotomic projection.*
 
 ### Coprime Knight order
 
@@ -1177,10 +1213,9 @@ D\mid F(L)
 \tag{CRF-R47}
 ```
 
-*By CRF-R47 and CRF-R50--CRF-R51: use Bézout--Knight reindexing
-(CRF-R50)--(CRF-R47), endpoint differentiation (CRF-R50), and
-equal-height collection in (CRF-R51) and (CRF-R47). CRF-R47 consists
-of the definition (CRF-R47) and equivalence (CRF-R47).*
+*CRF-R50, CRF-R51, CRF-R47 by Bézout--Knight reindexing, endpoint
+differentiation, and equal-height collection in the Laurent character and cap
+polynomial.*
 
 For low-rank caps this yields the universal resultant gate
 
@@ -1192,7 +1227,7 @@ D\mid F(L)\Longrightarrow D\mid R_J(u),
 \tag{CRF-R54}
 ```
 
-and the Mahler-size bound
+It also gives the Mahler-size bound
 
 ```math
 [\mathrm P]\qquad
@@ -1206,9 +1241,9 @@ when $J$ is the union of $k$ rank intervals and $B_*=1+\max J$.
 For a polynomial $Q(X)=a\prod_i(X-\alpha_i)$, its Mahler measure is
 $\mathcal M(Q)=|a|\prod_i\max(1,|\alpha_i|)$.
 
-*By CRF-R52 and CRF-R54: apply the sparse cap gate (CRF-R51) and resultant/Mahler bounds
-the CRF-R54 resultant identities and bounds; for one interval, combine with the finite front
-(CB-R8).*
+*CRF-R54 by the CRF-R51 sparse-cap gate, CRF-R52 nonvanishing, the resultant
+identity, and a product bound over the $u$ roots of $X^u-2$; the one-interval
+exclusion also uses the finite front CB-R8.*
 
 Every coprime legal cap of the form (CRF-R51) with one Knight interval is
 excluded. RBN-R10 also excludes $k=2$ on the hypothetical-cycle domain.
@@ -1244,7 +1279,7 @@ all-start population $G=\Omega_{233,147;24}$ with $|G|=62$,
 Other tested rows and cuts contain zero- or near-separation witnesses.
 No row-uniform phase-transfer law follows.
 
-*By exact cyclic-index evaluation on the six declared panels.*
+*ER10 by exact cyclic-index evaluation on the six declared panels.*
 
 **ER1 $[\mathrm E/\mathrm N]$.** Exact small-row censuses and the declared
 larger samples show no special zero-residue signature; aggregate occupancy is
@@ -1277,7 +1312,7 @@ the proposed two-interval Mahler thresholds fail, and
 gives unbounded-degree two-interval counterexamples. Uniform Mahler size alone
 does not extend the one-interval exclusion.
 
-*By the explicit two-interval witness and invariance of Mahler measure under
+*ER9 by the explicit two-interval witness and invariance of Mahler measure under
 $X\mapsto X^s$.*
 
 ## 9. Current Survivors And Non-Mechanisms
@@ -1368,54 +1403,109 @@ For the physical operator
 (A_wv)_j=2v_{j+1}-3^{w_j}v_j,
 ```
 
-RE-R1--RE-R6 prove
+**RE-R1 $[\mathrm P]$.** The cyclic obstruction and canonical carry classes
+coincide up to the unit $-2^n$:
 
 ```math
 \mathfrak o(w):=[\mathbf w]
 =-2^n[\kappa]
 \in\operatorname{coker}A_w,
 \qquad
-\mathfrak o(w)=0\iff D\mid\rho(w),
+\mathfrak o(w)=0
+\Longleftrightarrow D\mid\rho(w).
+\tag{RE-R1}
 ```
 
-integral filtered splitting of
+*By solving the cyclic branch system, applying the canonical carry
+recurrence, and using the cyclic Smith form
+$\operatorname{coker}A_w\cong\mathbb Z/D\mathbb Z$.*
+
+**RE-R2 $[\mathrm P]$.** For
 $M_w=\left(\begin{smallmatrix}3^u&\rho(w)\\0&2^n\end{smallmatrix}\right)$
-exactly when $D\mid\rho(w)$, and
+and $U_x=\left(\begin{smallmatrix}1&x\\0&1\end{smallmatrix}\right)$,
+
+```math
+U_x^{-1}M_wU_x
+=
+\begin{pmatrix}3^u&\rho(w)-Dx\\0&2^n\end{pmatrix},
+\qquad
+D\mid\rho(w)
+\Longleftrightarrow
+M_w\text{ splits by an integral unipotent conjugacy}.
+\tag{RE-R2}
+```
+
+*By direct triangular conjugation; the unique splitting parameter is
+$x=\rho(w)/D$, equivalently the filtered extension class vanishes modulo
+$D$.*
+
+**RE-R3 $[\mathrm P]$.** For every legal canonical bridge, the determinant
+height and lifted-height character satisfy
 
 ```math
 \mathfrak h_t=nt-uj_t=r_t+uL_t,
 \qquad
 F(L)\equiv3^{u-1}\mathcal P_L(\gamma)\pmod D.
+\tag{RE-R3}
 ```
 
-In coprime rows,
+*By substituting the exact bridge reconstruction into $nt-uj_t$ and using
+$\gamma^u\equiv2$, $\gamma^n\equiv3\pmod D$ termwise in the lifted-height
+occupation character.*
+
+**RE-R4 $[\mathrm P]$.** In coprime rows, evaluation at the Knight unit gives
+the exact arithmetic quotient
 
 ```math
 (Y^u-2,Y^n-3)=(D,Y-\widetilde\gamma),
 \qquad
 \mathbb Z[Y,Y^{-1}]/(Y^u-2,Y^n-3)
 \cong\mathbb Z/D\mathbb Z.
+\tag{RE-R4}
 ```
 
-Physical zero-phase elimination is unimodular and gives
-$A_w\sim I_z\oplus\mathcal B_{\boldsymbol\gamma}$.  The bridge gauge obeys
+*By Bézout reconstruction of $Y$ from $Y^u=2$ and $Y^n=3$, followed by
+evaluation at $\gamma$ and equality of the two Laurent-ideal kernels.*
+
+**RE-R5 $[\mathrm P]$.** Physical zero-phase elimination and the exact bridge
+gauge give
 
 ```math
-\mathcal B_{\boldsymbol\gamma}D_L=D_L\mathcal G_a
+A_w\sim I_z\oplus\mathcal B_{\boldsymbol\gamma},
+\qquad
+\mathcal B_{\boldsymbol\gamma}D_L=D_L\mathcal G_a,
+\qquad
+[\mathbf w]\longmapsto[\mathbf1]\longmapsto[2^{-L}].
+\tag{RE-R5}
 ```
 
-on the weighted lattice $\Lambda_L=D_L^{-1}\mathbb Z^u$.  The obstruction
-source $2^{-L}$ maps to $F(L)$; CRF-R35's comparison source
-$\mathbf1-2^{-L}$ is its affine complement and maps to
-$M_{u,z}-F(L)$.  Inclusion $\mathbb Z^u\subseteq\Lambda_L$ induces an
-abstract cokernel isomorphism because the lattice quotient is $2$-primary and
-$D$ is odd, but it does not preserve simple representatives.  The class-level
-identification does not transfer bounded carry support, signs, sparse support,
-positivity, or the canonical modulo-$2D$ refinement.
+*By unimodular elimination across every zero gap and conjugation by $D_L$ on
+the weighted lattice $\Lambda_L=D_L^{-1}\mathbb Z^u$; odd cokernel order
+removes the $2$-primary inclusion kernel and cokernel.*
 
-*By RE-R1--RE-R6: compute the cyclic cokernel class, split the triangular
-extension, eliminate zero phases unimodularly, conjugate on the weighted
-lattice, and compare the obstruction and affine-complement sources.*
+**RE-R6 $[\mathrm P]$.** The physical source, carry, odd-phase source,
+weighted bridge source, lifted-height character, and triangular extension are
+natural realizations of one obstruction class:
+
+```math
+[\mathbf w]
+=-2^n[\kappa]
+\longleftrightarrow[\mathbf1]
+\longleftrightarrow[2^{-L}]
+\longleftrightarrow
+F(L)\equiv3^{u-1}\mathcal P_L(\gamma)\pmod D,
+\qquad
+\text{all vanish}\Longleftrightarrow D\mid\rho(w).
+\tag{RE-R6}
+```
+
+*By composing the natural isomorphisms and scalar characters of RE-R1 through
+RE-R5.*
+
+The obstruction source $2^{-L}$ maps to $F(L)$; CRF-R35's comparison source
+$\mathbf1-2^{-L}$ is its affine complement and maps to $M_{u,z}-F(L)$.
+The class-level identification does not transfer bounded carry support,
+signs, sparse support, positivity, or the canonical modulo-$2D$ refinement.
 
 The canonical WU result stack uses
 
@@ -1440,17 +1530,22 @@ The symbol $K_j$ is reserved elsewhere and is not used for this lift.
 ```math
 \max_j\operatorname{dist}(\upsilon_j,\mathbb Z_{\ge0})\ge\frac15
 \quad\text{for every nonintegral profile},
+\tag{WU-R1}
 ```
+
+*By nearest-integer decomposition in the exact lift recurrence and one-period
+closure.*
 
 ```math
 \min_jQ_j^{\mathrm{int}}>
 \log_2\frac5{1-2^{-\varepsilon}}
 \Longrightarrow
 \upsilon_j\in\mathbb Z_{\ge0}\quad(0\le j<n).
+\tag{WU-R2}
 ```
 
-*By nearest-integer decomposition in the exact lift recurrence and one-period
-closure; WU-R2 is the contrapositive distance-to-return estimate.*
+*By contraposing WU-R1's universal lift gap and translating the displacement
+bound into the scale-free integral-return quality.*
 
 **WU-R3--WU-R4 $[\mathrm P]$.**
 
@@ -1473,7 +1568,7 @@ closure; WU-R2 is the contrapositive distance-to-return estimate.*
 If $\widehat\kappa_t<0$, then
 $\widehat\kappa_t\in\{-2,-1\}$ and every zero-step carry in that gap is zero.
 
-*By period-summing the phase recurrence, then compressing each odd step and
+*WU-R3, WU-R4 by period-summing the phase recurrence, then compressing each odd step and
 its following zero gap.*
 
 **WU-R5--WU-R6 $[\mathrm P/\mathrm I]$.** For $n\ge91$ on the integer-cycle
@@ -1497,7 +1592,7 @@ R_{j_t}\ge\frac{q2^n-1}{3},
 \tag{WU-R6}
 ```
 
-*By the explicit canonical AB envelope, WU-R3 weighted balance, and the
+*WU-R5, WU-R6 by the explicit canonical AB envelope, WU-R3 weighted balance, and the
 WU-R4 local carry recurrence.*
 
 **WU-R7 $[\mathrm P]$.** If $\gcd(n,u)=1$, then
@@ -1513,15 +1608,44 @@ WU-R4 local carry recurrence.*
 Together with CRF-R47, this is equivalent to signed-carry vanishing at $\gamma$;
 alone it is only the linked word--carry syzygy.
 
-*By Knight-order summation by parts in the exact residue recurrence.*
+*WU-R7 by Knight-order summation by parts in the exact residue recurrence.*
 
-**WU-R8--WU-R9 $[\mathrm P/\mathrm I]$.** WU-R8 gives the exact
-minimum-root locking threshold; WU-R9 gives the exact Green-to-carry
-change of measure. Neither implies a row-uniform selector or signed-contact
-theorem.
+**WU-R8 $[\mathrm P/\mathrm I]$.** Put
 
-*By mechanical prefix-discrepancy minimization and the cyclic Green inverse
-applied to the normalized carry source.*
+```math
+\mu_{n,u}
+=\min_{1\le t<u}
+\frac{\lfloor tn/u\rfloor+1-t\log_2 3}{t}.
+```
+
+Then the exact minimum-root locking criterion is
+
+```math
+x_{\min}>
+\frac1{3(2^{\mu_{n,u}}-1)}
+\Longrightarrow
+r_{\min}=r_{\mathrm{AB}}.
+\tag{WU-R8}
+```
+
+*By comparing exact orbit multiplication from the minimum coordinate with
+the first failed maximum-walk prefix inequality.*
+
+**WU-R9 $[\mathrm P]$.** The carry-balance measure is the Green measure
+tilted by the bridge source:
+
+```math
+\pi_L(t)
+=\frac{\pi_0(t)2^{-L_t}}{Q_{2,\pi_0}(L)},
+\qquad
+Q_{2,\pi_0}(L)=\sum_t\pi_0(t)2^{-L_t}.
+\tag{WU-R9}
+```
+
+*By substituting the normalized mechanical weights into the exact WU-R5
+carry-balance weights.*
+
+Neither result implies a row-uniform selector or signed-contact theorem.
 
 ### Terminal overflow and its scaling boundary
 
@@ -1547,8 +1671,8 @@ On zero steps,
 On odd steps, the carry is determined exactly by $\upsilon_j\bmod2$ and the
 residue cuts $(2^n-1)/3$ and $(2^{n+1}-1)/3$.
 
-*By substituting the integral lift into the two branch recurrences and using
-the canonical residue interval $0\le R_j<2^n$.*
+*WU-R10 by substituting the integral lift into the two branch recurrences and using the
+canonical residue interval $0\le R_j<2^n$.*
 
 **WU-R11 $[\mathrm P/\mathrm I]$.** For a hypothetical nontrivial positive
 integer cycle in the IA AB strip with $n\ge505$, put
@@ -1598,8 +1722,8 @@ Along near-critical coprime rows this loss fraction tends to $\ln3/3$. This
 strengthens the overflow inverse theorem; it does not supply WU-R12's missing
 row-uniform high-floor premise.
 
-*By the exact lower bound for every mechanical ascent weight and summation
-over the overflow-forced ascent chain.*
+*WU-R15 by the exact lower bound for every mechanical ascent weight and summation over
+the overflow-forced ascent chain.*
 
 **WU-R12 $[\mathrm P/\mathrm I]$.** Above the complementary return threshold,
 the terminal suffix is lift-zero and carry-free and the exact carry source is
@@ -1626,9 +1750,9 @@ The right side tends to zero as $m_A$ grows, whereas WU-R12 requires a ratio
 near a fixed positive threshold. Thus a fixed verified basin does not scale
 with the terminal AB envelope and cannot instantiate WU-R12 uniformly.
 
-*By contraposing WU-R11's rooted-loss lower bound and applying the exact
-rooted-plus-rotation floor relation; Barina supplies only the displayed
-relative-floor input.*
+*WU-R12 by contraposing WU-R11's rooted-loss lower bound and applying the exact
+rooted-plus-rotation floor relation; Barina supplies only the displayed relative-floor
+input.*
 
 WU-R19 below now proves the stronger final-branch conclusion directly:
 positive phase lift never occurs on a hypothetical positive integer cycle in
@@ -1664,7 +1788,7 @@ e_{\mathrm{loss}}\le\tau_B(n,u),
 where $\tau_B$ is the final prefix depth over which the mechanical address
 remains equal to its depth-$B$ value.
 
-*By CRF-R17, CRF-F8, and uniqueness of the least residue modulo
+*WU-R13 by CRF-R17, CRF-F8, and uniqueness of the least residue modulo
 $2^{e_{\mathrm{loss}}}$.*
 
 **WU-R14 $[\mathrm P/\mathrm I]$.** Put $U=U_{\mathrm{AB}}$ for the length-$B$
@@ -1688,7 +1812,7 @@ W_*=U\operatorname{Itin}_{n-B}(y_B).
 It still must have odd count $u$, the required canonical maximum-walk root
 and first-defect depth, and exact return $T_{W_*}(x_B)=x_B$.
 
-*By WU-R13, parity-cylinder uniqueness, and CRF-F8's suffix pin.*
+*WU-R14 by WU-R13, parity-cylinder uniqueness, and CRF-F8's suffix pin.*
 
 **WU-R16 $[\mathrm P/\mathrm I]$.** With
 
@@ -1710,7 +1834,7 @@ C_B=\min\{n-B,v_2(\chi_B)\}.
 Every WU-R13 candidate has $e_{\mathrm{loss}}-B\le C_B$ and at most
 $\lceil u(C_B+1)/n\rceil$ possible first positive bridge indices.
 
-*By factoring the mechanical address difference at depth $B$ and reading its
+*WU-R16 by factoring the mechanical address difference at depth $B$ and reading its
 $2$-adic valuation.*
 
 **WU-R17 $[\mathrm P/\mathrm I]$.** With the same first-loss coordinates, let
@@ -1764,7 +1888,7 @@ The displayed upper bound on $s$ is part of the theorem interface: a negative
 upper bound gives no candidate, zero gives a singleton, and a positive bound
 gives a finite truncated progression.
 
-*By parity-cylinder lifting at the CRF-R17 first-loss depth, the legal
+*WU-R17 by parity-cylinder lifting at the CRF-R17 first-loss depth, the legal
 prefix-weight identity, and exact affine transport through the continuation.*
 
 **WU-R18 $[\mathrm P]$.**  For any positive-$D$ prefix $U$ of length $B$,
@@ -1819,7 +1943,7 @@ This closes the scalar mechanism, not the coupled requirement that the
 cross-determinant belong to the legal suffix-numerator language for the same
 itinerary, root, first-loss, address, and carry data.
 
-*By exact prefix composition, the mechanical one-position formula, elementary
+*WU-R18 by exact prefix composition, the mechanical one-position formula, elementary
 logarithmic bounds, and the complementary suffix return equation.*
 
 **WU-R19 $[\mathrm P/\mathrm I]$.** For every hypothetical positive integer
@@ -1836,8 +1960,8 @@ X_j=R_j<2^n,
 
 This is phasewise lift-zero and zero carry; it does not imply $L=0$.
 
-*By CRF-F8 low entry at the canonical root, the bound
-$T_b(q)+1\le3(q+1)/2$, and cyclic propagation below $2^n$.*
+*WU-R19 by CRF-F8 low entry at the canonical root, the bound $T_b(q)+1\le3(q+1)/2$, and
+cyclic propagation below $2^n$.*
 
 **WU-R20 $[\mathrm P/\mathrm I]$.** At the canonical AB root, split
 $w=UV$ at $B=\lceil n/4\rceil$, put $x=X_0$, $y=T_U(x)$, and $k=|U|_1$.
@@ -1850,7 +1974,7 @@ Then
 \tag{WU-R20}
 ```
 
-and
+The complementary affine identities are
 
 ```math
 2^By=3^kx+\rho(U),
@@ -1860,7 +1984,7 @@ and
 
 The CRF-R24 binary and ternary composition lifts vanish for $w=UV$.
 
-*By WU-R19 phasewise lift-zero together with exact affine composition of the
+*WU-R20 by WU-R19 phasewise lift-zero together with exact affine composition of the
 prefix and complementary suffix.*
 
 ### Reciprocal-band and local-norm consequences
@@ -1905,8 +2029,9 @@ $n$, this holds for every integer cut in
 The limiting maximal normalized width is
 $1-2\beta_{\mathrm{rec}}\approx0.261859507$.
 
-*By the all-phase orbit-height ceiling, phasewise lift-zero, and applying the
-two endpoint size inequalities uniformly across the stated central cut band.*
+*RBN-R1.1, RBN-R1.3, RBN-R1.5 by the all-phase orbit-height ceiling, phasewise
+lift-zero, and applying the two endpoint size inequalities uniformly across the stated
+central cut band.*
 
 **RBN-R2 $[\mathrm P]$.** Define
 
@@ -1958,8 +2083,8 @@ On an RBN-R1 reciprocal cut,
 
 These are positive identities, not a concentration or contradiction theorem.
 
-*By telescoping the logarithmic branch ratios on a block and its complement,
-then subtracting adjacent cyclic windows.*
+*RBN-R2.1, RBN-R2.2, RBN-R2.3, RBN-R2.4, RBN-R2.5 by telescoping the logarithmic branch
+ratios on a block and its complement, then subtracting adjacent cyclic windows.*
 
 **RBN-R3 $[\mathrm P]$.** In a coprime row, put
 
@@ -1991,9 +2116,9 @@ b_p=\min\{e,d_p+s_{3,p}\}.
 
 This does not compare $s_{2,p}$ and $s_{3,p}$ or cover $p\mid un$.
 
-*By the exact resultant identity
-$\operatorname{Res}(X^u-2,2X^z-3)=\pm D$, tame Hensel lifting, and separation
-of the distinguished root from all off-diagonal roots.*
+*RBN-R3.2, RBN-R3.3 by the exact resultant identity
+$\operatorname{Res}(X^u-2,2X^z-3)=\pm D$, tame Hensel lifting, and separation of the
+distinguished root from all off-diagonal roots.*
 
 **RBN-R4 $[\mathrm P]$.** For a monic $Q\in\mathbb Z[X]$ and any prime $p$,
 
@@ -2017,8 +2142,8 @@ p\nmid R_2(Q).
 In particular, $p\mid D$ and $\mu_p(u,2)>z$ kill every legal cap of degree
 at most $z$ in that row. No tame-prime hypothesis is required.
 
-*By the resultant/common-factor criterion over $\mathbb F_p$ and the degree
-of any common irreducible factor.*
+*RBN-R4.1, RBN-R4.2 by the resultant/common-factor criterion over $\mathbb F_p$ and the
+degree of any common irreducible factor.*
 
 ### RBN-R5--RBN-R12 Arithmetic Continuation
 
@@ -2037,9 +2162,9 @@ $\deg Q-\epsilon_p$, where
 $\epsilon_p=\mathbf1_{\{\overline Q(\overline\gamma)=0\}}$; this gives the
 RBN-R5 degree budgets and the capped-depth alternatives for $a_p,b_p,d_p$.
 
-*By scaling $X=\overline\gamma Y$, using
-$\gcd(Y^u-1,Y^n-1)=Y-1$ in every characteristic, and applying separability
-and root-of-unity degree bounds only for the tame consequences.*
+*RBN-R5.1 by scaling $X=\overline\gamma Y$, using $\gcd(Y^u-1,Y^n-1)=Y-1$ in every
+characteristic, and applying separability and root-of-unity degree bounds only for the
+tame consequences.*
 
 **RBN-R6 $[\mathrm P]$.** At every modulus prime $p\mid D$,
 
@@ -2048,13 +2173,12 @@ and root-of-unity degree bounds only for the tame consequences.*
 \tag{RBN-R6.2}
 ```
 
-so the unmodified least-factor-degree row gate in RBN-R4 is vacuous at the
+Thus the unmodified least-factor-degree row gate in RBN-R4 is vacuous at the
 very primes needed to divide $D$. The cap-specific coprimality test remains
 valid.
 
-*By reducing the Knight congruences
-$\gamma^u\equiv2$ and $\gamma^n\equiv3$ modulo $p$, which supplies the
-linear factor $X-\overline\gamma$ on both sides.*
+*RBN-R6.2 by reducing the Knight congruences $\gamma^u\equiv2$ and $\gamma^n\equiv3$
+modulo $p$, which supplies the linear factor $X-\overline\gamma$ on both sides.*
 
 **RBN-R7 $[\mathrm P]$.** In a coprime positive-$D$ row, put
 
@@ -2073,7 +2197,7 @@ Q\equiv hB_Q\pmod f
 \tag{RBN-R7.2}
 ```
 
-for a unique integral quotient $B_Q$ of degree $<u$. With
+Here $B_Q$ is the unique integral quotient of degree $<u$. With
 
 ```math
 W_2=\sum_{t=0}^{u-1}3^{u-1-t}(2X^z)^t,
@@ -2097,9 +2221,9 @@ DC_Q=-[QW_3]_{X^n=3}.
 Divisibility modulo every $m\mid D$ is equivalent to coefficientwise content
 divisibility of either displayed repayment vector.
 
-*By the Smith form of multiplication by $h$ in
-$\mathbb Z[X]/(X^u-2)$, the exact geometric-series inverses $W_2,W_3$, and
-torsion-freeness of the quotient lattices.*
+*RBN-R7.2, RBN-R7.5, RBN-R7.6a by the Smith form of multiplication by $h$ in $\mathbb
+Z[X]/(X^u-2)$, the exact geometric-series inverses $W_2,W_3$, and torsion-freeness of
+the quotient lattices.*
 
 **RBN-R8 $[\mathrm P]$.** Write
 $Q=\sum_rq_rX^r$, let $s_Q$ be its support size and $H_Q$ its coefficient
@@ -2121,8 +2245,8 @@ $\ell_3(Q)$ is the longest Knight-ordered zero run, admissibility forces
 The dual dyadic statement assumes every nonzero coefficient is odd. Content
 primitivity alone is not sufficient for either coefficientwise hypothesis.
 
-*By iterating the integral quotient recurrence across a zero run, using the
-unit impulse to prevent a zero entrance coefficient, and comparing the
+*RBN-R8.3, RBN-R8.4 by iterating the integral quotient recurrence across a zero run,
+using the unit impulse to prevent a zero entrance coefficient, and comparing the
 resulting divisibility with the exact Green inverse bound.*
 
 **RBN-R9 $[\mathrm P/\mathrm I]$.** Under the same coefficientwise
@@ -2144,9 +2268,9 @@ of circuit coefficients, Gouillon gives the row-only estimate
 \tag{RBN-R9.3}
 ```
 
-*By Laurent's Corollary 2 combined with RBN-R8 for the first inequality, and
-by Gouillon's Corollary 2.3 specialized to $(2,3;n,u)$ for the coefficient-free
-row estimate.*
+*RBN-R9.2, RBN-R9.3 by Laurent's Corollary 2 combined with RBN-R8 for the first
+inequality, and by Gouillon's Corollary 2.3 specialized to $(2,3;n,u)$ for the
+coefficient-free row estimate.*
 
 **RBN-R10 $[\mathrm P/\mathrm I]$.** Every legal two-Knight-interval cap has
 the five-term polynomial
@@ -2170,9 +2294,9 @@ $u>1.375\times10^{11}$. Hence no such cycle has a two-Knight cap, and any
 admissible height-one cap on that imported domain has at least
 $5{,}091{,}963$ Knight intervals.
 
-*By applying RBN-R9 to the five $\{\pm1\}$ coefficients and their longest
-zero gap; the universal cycle specialization then uses exactly the
-Hercher--Barina odd-count import.*
+*RBN-R10.2 by applying RBN-R9 to the five $\{\pm1\}$ coefficients and their longest zero
+gap; the universal cycle specialization then uses exactly the Hercher--Barina odd-count
+import.*
 
 **RBN-R11 $[\mathrm P]$.** A Knight-height profile with $K$ maximal linear
 plateaus and height $M$ has an endpoint polynomial $Q_H^\partial$ with at
@@ -2189,9 +2313,9 @@ coefficient is a $3$-adic unit, then
 Fixed $K$ therefore forces
 $M\ge(\log_2 3)u/K-O_K((\log u)^2)$ under the displayed unit hypothesis.
 
-*By telescoping adjacent dyadic plateau values into the endpoint polynomial,
-using LTE for its exact $3$-adic coefficient valuations, and applying RBN-R9
-only after the coefficientwise-unit condition is verified.*
+*RBN-R11.3 by telescoping adjacent dyadic plateau values into the endpoint polynomial,
+using LTE for its exact $3$-adic coefficient valuations, and applying RBN-R9 only after
+the coefficientwise-unit condition is verified.*
 
 **RBN-R12 $[\mathrm P]$.** The auxiliary exact decompositions establish:
 
@@ -2208,8 +2332,11 @@ only after the coefficientwise-unit condition is verified.*
    \operatorname{coker}(m_{2X^z-3})
    \cong(\mathbb Z/D_0\mathbb Z)^d,
    \qquad D_0=2^{n/d}-3^{u/d},
-\tag{RBN-R12.7}
+   \tag{RBN-R12.7}
    ```
+
+   *By decomposing the multiplication operator into exponent classes modulo
+   $d$ and identifying each reduced block's cokernel.*
 
    which leaves the cyclotomic cofactor of $D$ outside these reduced blocks.
 
@@ -2253,8 +2380,8 @@ Thus both proposed universal positive lower bounds tying relative loss to
 $K/u$, $M^2/u^2$, or $K(M+1)/u$ are false over all nonzero legal bridges.
 This family is not integer admissible.
 
-*By explicit evaluation of the singleton bridge, its Knight plateaus, its
-mechanical mass, and its full cyclic numerator profile.*
+*CBR-R1.1, CBR-R1.3 by explicit evaluation of the singleton bridge, its Knight plateaus,
+its mechanical mass, and its full cyclic numerator profile.*
 
 **CBR-C1 $[\mathrm E]$.** Exact enumeration of all nonzero maximum-walk roots
 in the $19$ coprime IA rows with $3\le n\le22$ gives `72,168` records, no
@@ -2298,9 +2425,9 @@ For nonzero $L$, its support equals the plateau rank $K(L)$, its content is
 one, and its coefficient valuations are the exact valuations of adjacent
 dyadic height jumps.
 
-*By the identity
-$\partial_uv=(X-1)\mathcal R_v-v_0(X^u-2)$, inversion of $X-1$ modulo
-$X^u-2$, telescoping of plateau boundaries, and the CRF-R50 Knight evaluation.*
+*CBR-R2.1, CBR-R2.2, CBR-R2.4 by the identity $\partial_uv=(X-1)\mathcal
+R_v-v_0(X^u-2)$, inversion of $X-1$ modulo $X^u-2$, telescoping of plateau boundaries,
+and the CRF-R50 Knight evaluation.*
 
 **CBR-R3 $[\mathrm P]$.** The superlevel sets of every nonzero legal bridge
 form strictly nested legal height-one layers. They satisfy
@@ -2321,9 +2448,9 @@ boundary ledgers obey
 \tag{CBR-R3.16}
 ```
 
-*By thresholding bridge legality at every height, applying linearity of
-$\partial_u$, using the dyadic superlevel identity for loss, and counting
-temporal rises and exits on each cyclic layer.*
+*CBR-R3.3, CBR-R3.16 by thresholding bridge legality at every height, applying linearity
+of $\partial_u$, using the dyadic superlevel identity for loss, and counting temporal
+rises and exits on each cyclic layer.*
 
 **CBR-R4 $[\mathrm P]$.** The positive dense representative
 
@@ -2340,13 +2467,12 @@ B_{Q_L^\partial}=(X-1)B_{\mathcal V_L},
 \tag{CBR-R4.9}
 ```
 
-and least period forces
+Least period additionally forces
 $\#\operatorname{supp}B_{Q_L^\partial}=u$.
 
-*By the boundary identity
-$Q_L^\partial=(X-1)\mathcal V_L-2^M(X^u-2)$, positivity of the RBN-R7 Green
-inverse, valuation induction in the odd-step recurrence, and exclusion of a
-repeated odd coordinate by least period.*
+*CBR-R4.9 by the boundary identity $Q_L^\partial=(X-1)\mathcal V_L-2^M(X^u-2)$,
+positivity of the RBN-R7 Green inverse, valuation induction in the odd-step recurrence,
+and exclusion of a repeated odd coordinate by least period.*
 
 **CBR-R5 $[\mathrm P]$.** Every source-free Knight gap of length $\ell$
 forces a repayment coefficient divisible by $3^\ell$. If the $K$ source
@@ -2366,11 +2492,11 @@ In particular,
 \tag{CBR-R5.5}
 ```
 
-and $K(L)\ge(\sqrt{\log_2 3}-o(1))\sqrt u$ whenever
+Consequently, $K(L)\ge(\sqrt{\log_2 3}-o(1))\sqrt u$ whenever
 $\log(1/\delta)=o(\sqrt u)$.
 
-*By iterating the exact repayment recurrence across every zero-source gap,
-summing the resulting geometric divisibility ladders, applying convexity, and
+*CBR-R5.3, CBR-R5.5 by iterating the exact repayment recurrence across every zero-source
+gap, summing the resulting geometric divisibility ladders, applying convexity, and
 combining the longest gap with the RBN-R7 Green bound and CBR-R3 envelope.*
 
 **CBR-R6 $[\mathrm P]$.** After scaling
@@ -2388,9 +2514,8 @@ coefficients. Its exact energy and boundary-work identities include
 At least one of the $K(L)$ source boundaries carries at least the average
 positive work.
 
-*By the identity
-$2^{r_{t+1}/u}2^{1+a_t}=2^{n/u}2^{r_t/u}$, Fourier diagonalization of the
-constant-coefficient operator, and cyclic summation by parts.*
+*CBR-R6.4 by the identity $2^{r_{t+1}/u}2^{1+a_t}=2^{n/u}2^{r_t/u}$, Fourier
+diagonalization of the constant-coefficient operator, and cyclic summation by parts.*
 
 **CBR-R7 $[\mathrm P]$.** Every sign change in the repayment quotient occurs
 at a boundary impulse with magnitude at least five. Therefore
@@ -2403,16 +2528,16 @@ B_{Q_L^\partial}>0
 \tag{CBR-R7.2}
 ```
 
-equivalently the scaled odd orbit satisfies
+Equivalently, the scaled odd orbit satisfies
 
 ```math
 U_0<U_1<\cdots<U_{u-1}<2U_0.
 \tag{CBR-R7.3}
 ```
 
-*By the zero-source recurrence, which preserves sign, the lower bound
-$2^{1+a_t}|\beta_t|+3|\beta_{t+1}|\ge5$ at a sign change, parity of cyclic
-sign changes, and the identity $B_{Q_L^\partial}=\partial_uU$.*
+*CBR-R7.2, CBR-R7.3 by the zero-source recurrence, which preserves sign, the lower bound
+$2^{1+a_t}|\beta_t|+3|\beta_{t+1}|\ge5$ at a sign change, parity of cyclic sign changes,
+and the identity $B_{Q_L^\partial}=\partial_uU$.*
 
 **CBR-R8 $[\mathrm P/\mathrm I]$.** Without any coefficientwise
 $3$-adic-unit hypothesis, every least-period admissible canonical boundary
@@ -2425,7 +2550,7 @@ obeys
 \tag{CBR-R8.1}
 ```
 
-and consequently
+Consequently,
 
 ```math
 K(L)(\log H_Q+\log u)=\Omega(u),
@@ -2434,10 +2559,9 @@ K(L)(M(L)+\log u)=\Omega(u).
 \tag{CBR-R8.4}
 ```
 
-*By Gouillon's coefficient-free row estimate RBN-R9.3, the elementary
-comparison between $\delta=1-e^{-\Lambda}$ and
-$\Lambda=n\log2-u\log3$, CBR-R5 all-gap packing, and the CBR-R3
-$\ell^1$/height envelope.*
+*CBR-R8.1, CBR-R8.4 by Gouillon's coefficient-free row estimate RBN-R9.3, the elementary
+comparison between $\delta=1-e^{-\Lambda}$ and $\Lambda=n\log2-u\log3$, CBR-R5 all-gap
+packing, and the CBR-R3 $\ell^1$/height envelope.*
 
 For CBR-R9--CBR-R19, retain the CBR-R2 hypotheses and write
 $\varepsilon=\varepsilon_{n,u}=n-u\log_2 3>0$.  Results involving a
@@ -2455,7 +2579,7 @@ M=1:\quad Q_L^\partial=2-\partial_u\mathbf1_J,
 \tag{CBR-R9.1}
 ```
 
-and
+For height two,
 
 ```math
 M=2:\quad
@@ -2516,10 +2640,11 @@ Equivalently,
 \tag{CBR-R9.11}
 ```
 
-*By applying the unimodular boundary map to the height-one and height-two
-profiles, iterating the zero-source repayment recurrence over each span,
-computing the two surviving determinant permutations and coprime maximal
-minors, and multiplying the positive contracted equations cyclically.*
+*CBR-R9.1, CBR-R9.2, CBR-R9.4, CBR-R9.5, CBR-R9.6, CBR-R9.10, CBR-R9.11 by applying the
+unimodular boundary map to the height-one and height-two profiles, iterating the
+zero-source repayment recurrence over each span, computing the two surviving determinant
+permutations and coprime maximal minors, and multiplying the positive contracted
+equations cyclically.*
 
 **CBR-R10 $[\mathrm P]$.**  For $1\le k<u$, let
 $j_k^{\mathrm{ch}}z\equiv k\pmod u$ and set
@@ -2552,9 +2677,9 @@ Thus a common prime-power divisor forces simultaneous length-$k$ resonance
 of both two and three; in particular the chord determinants for
 $k=1,2,3$ are coprime to $D$, while the $k=4$ gcd divides five.
 
-*By the Bézout/Knight exponent identity
-$uN_k^{\mathrm{ch}}=nj_k^{\mathrm{ch}}-k$ and elimination of the two
-row congruences at every common prime-power depth.*
+*CBR-R10.3, CBR-R10.5 by the Bézout/Knight exponent identity
+$uN_k^{\mathrm{ch}}=nj_k^{\mathrm{ch}}-k$ and elimination of the two row congruences at
+every common prime-power depth.*
 
 **CBR-R11 $[\mathrm P]$.**  Whenever the rational canonical-boundary
 repayment $B_Q^{\mathbb Q}=D^{-1}[QW_2]_{X^u=2}$ is coefficientwise
@@ -2585,10 +2710,10 @@ The exact underlying block identity is
 \tag{CBR-R11.4}
 ```
 
-*By cancellation of the unit $X-1$ in the rational repayment identity,
-coefficient comparison with the odd-step recurrence, exact branch
-composition across the chord block, and strict positivity of the block and
-complement closure masses.*
+*CBR-R11.2, CBR-R11.7, CBR-R11.4 by cancellation of the unit $X-1$ in the rational
+repayment identity, coefficient comparison with the odd-step recurrence, exact branch
+composition across the chord block, and strict positivity of the block and complement
+closure masses.*
 
 **CBR-R12 $[\mathrm P]$.**  For every contracted system and every
 $p\mid D$, the matrix $\mathcal C_{\mathrm{span}}$ has rank $K-1$ modulo
@@ -2630,8 +2755,8 @@ d_p=\min\{e,v_p(\Theta_0^{\mathrm{span}})\}.
 \tag{CBR-R12.10}
 ```
 
-*By the Smith form in CBR-R9, unit-coefficient kernel propagation modulo
-$p$, the adjugate identity, and cyclic elimination to one scalar numerator.*
+*CBR-R12.9, CBR-R12.10 by the Smith form in CBR-R9, unit-coefficient kernel propagation
+modulo $p$, the adjugate identity, and cyclic elimination to one scalar numerator.*
 
 **CBR-R13 $[\mathrm P]$.**  Put
 $\alpha=2^{1/u}$, $\eta=2^{\varepsilon/u}$,
@@ -2671,10 +2796,10 @@ u3^{u/K}(2^{\varepsilon/u}-1)
 \tag{CBR-R13.9}
 ```
 
-*By evaluating the repayment identity at the positive root of $X^u-2$,
-summing each source-free span geometrically, evaluating the boundary
-representative at that root, applying scalar coarea, and rearranging the
-distinct Knight exponents.*
+*CBR-R13.5, CBR-R13.6, CBR-R13.9 by evaluating the repayment identity at the positive
+root of $X^u-2$, summing each source-free span geometrically, evaluating the boundary
+representative at that root, applying scalar coarea, and rearranging the distinct Knight
+exponents.*
 
 **CBR-R14 $[\mathrm P]$.**  Every positive integral contracted amplitude is
 pinned simultaneously by
@@ -2684,7 +2809,7 @@ y_i\equiv2^{-\alpha_i}q_{s_{i+1}}\pmod{3^{m_{i+1}}},
 \tag{CBR-R14.1}
 ```
 
-and
+The second pin is
 
 ```math
 y_i\equiv-3^{-m_i}q_{s_i}\pmod{2^{\alpha_{i-1}}}.
@@ -2706,8 +2831,8 @@ No nonempty proper $M=1$ contracted segment is neutral.  For $M=2$, the
 only neutral two-internal-source motif is
 $(A,m,q_1,q_2)=(1,1,3,-2)$ or its simultaneous sign reverse.
 
-*By reducing adjacent contracted equations modulo their coprime
-prime-power coefficients, applying CRT and CBR-R13, and eliminating across a
+*CBR-R14.1, CBR-R14.2, CBR-R14.6 by reducing adjacent contracted equations modulo their
+coprime prime-power coefficients, applying CRT and CBR-R13, and eliminating across a
 segment while tracking its first three-adic and last dyadic source terms.*
 
 **CBR-R15 $[\mathrm P]$.**  For every prime $p\mid D$,
@@ -2730,7 +2855,7 @@ solvability are exactly the coset tests
 \tag{CBR-R15.5}
 ```
 
-and
+The homogeneous two-chord test is
 
 ```math
 -\frac{1-\overline\gamma_p^{d_2}}
@@ -2738,8 +2863,8 @@ and
 \tag{CBR-R15.6}
 ```
 
-*By Bézout reconstruction of the Knight generator from two and three,
-multiplicative order and odd-prime LTE, followed by division of the chord
+*CBR-R15.1, CBR-R15.5, CBR-R15.6 by Bézout reconstruction of the Knight generator from
+two and three, multiplicative order and odd-prime LTE, followed by division of the chord
 equations by their nonzero factors.*
 
 **CBR-R16 $[\mathrm P]$.**  Write the contracted circuit as
@@ -2787,11 +2912,10 @@ Thus $\mathfrak G_0>0$ excludes repayment,
 $\mathfrak G_0=0$ forces $t=0$, and any nonzero lift obeys the quantized gap
 $\mathfrak G_0\le-18(\eta-1)$.
 
-*By combining the adjacent coprime pins with CRT, substituting their unique
-positive representatives into the contracted circuit and the CBR-R13
-span-area identity, and using the elementary lower bounds
-$\mathcal N_i^{\mathrm{pin}}\ge6$ and
-$\Phi_i^{\mathrm{span}}\ge3(\eta-1)$.*
+*CBR-R16.1, CBR-R16.2, CBR-R16.3 by combining the adjacent coprime pins with CRT,
+substituting their unique positive representatives into the contracted circuit and the
+CBR-R13 span-area identity, and using the elementary lower bounds $\mathcal
+N_i^{\mathrm{pin}}\ge6$ and $\Phi_i^{\mathrm{span}}\ge3(\eta-1)$.*
 
 **CBR-R17 $[\mathrm P]$.**  Every nonzero pin defect forces a correction on
 its specified side:
@@ -2829,9 +2953,9 @@ y_i\text{ is uniquely determined by its radius-}r\text{ window}.
 \tag{CBR-R17.6}
 ```
 
-*By signwise rearrangement of the pin-lift circuit, coprime propagation on
-zero-defect blocks, the exact positive lift budget, repeated multi-edge
-elimination, and the individual amplitude bound from CBR-R13.*
+*CBR-R17.1, CBR-R17.3, CBR-R17.6 by signwise rearrangement of the pin-lift circuit,
+coprime propagation on zero-defect blocks, the exact positive lift budget, repeated
+multi-edge elimination, and the individual amplitude bound from CBR-R13.*
 
 **CBR-R18 $[\mathrm P]$.**  Assume now a coprime least-period
 integer-admissible nonzero legal bridge with $M(L)\le2$.  Positive repayment
@@ -2855,8 +2979,8 @@ n=\lceil u\log_2 3\rceil.
 \tag{CBR-R18.5}
 ```
 
-*By the positive integral repayment-mass floor; torus closure in height one;
-and, in height two, the exact span-area identity combined with source
+*CBR-R18.1, CBR-R18.5 by the positive integral repayment-mass floor; torus closure in
+height one; and, in height two, the exact span-area identity combined with source
 divisibility, transition incidence, and the contradiction obtained from
 $\varepsilon>1$.*
 
@@ -2867,7 +2991,7 @@ $\varepsilon>1$.*
 \tag{CBR-R19.1}
 ```
 
-so the cyclic lower-mechanical increment word contains neither `00` nor
+Thus the cyclic lower-mechanical increment word contains neither `00` nor
 `111`.  Every repayment span also satisfies
 
 ```math
@@ -2892,9 +3016,9 @@ K=\Omega(u/\log u).
 Together with CBR-R17.6, the exact determining radius is polylogarithmic in
 $u$ on this domain.
 
-*By closest-row slope bounds and mechanical balancedness, termwise positivity
-in the CBR-R13 span identity, Legendre's theorem off convergents, and the
-imported Gouillon lower bound RBN-R9.3 on all closest rows.*
+*CBR-R19.1, CBR-R19.2, CBR-R19.4 by closest-row slope bounds and mechanical
+balancedness, termwise positivity in the CBR-R13 span identity, Legendre's theorem off
+convergents, and the imported Gouillon lower bound RBN-R9.3 on all closest rows.*
 
 **CBR-C2 $[\mathrm{CAP}/\mathrm N]$.**  On the complete declared CBR-E2
 sample of 5,874 coefficientwise positive rational low-height repayments
@@ -2917,10 +3041,9 @@ low-height bridges.  No sampled residual is asserted integer admissible, and
 the certificate does not rule out a stronger condition derived from
 admissibility.
 
-*By exact-integer construction of the algebraic cost polynomial, certified
-rational bracketing of the positive root of $X^u-2$, and directed-rounding
-evaluation of every ordering and sign on the full stated deterministic
-sample.*
+*CBR-C2.2 by exact-integer construction of the algebraic cost polynomial, certified
+rational bracketing of the positive root of $X^u-2$, and directed-rounding evaluation of
+every ordering and sign on the full stated deterministic sample.*
 
 ### Selector-Phase Results
 
@@ -2988,9 +3111,8 @@ The certificate contains $109$ candidate edges: $107$ admitted and $2$
 rejected nonbad unobserved-gap-factor transitions. No claim extends beyond
 the certified rows and language.
 
-*By exhaustive state-language extraction, decreasing-rank verification on
-every bad edge, and exact rowwise verification of both terminal boundary
-flags.*
+*SP-R29 by exhaustive state-language extraction, decreasing-rank verification on every
+bad edge, and exact rowwise verification of both terminal boundary flags.*
 
 WU-R17 and SP-R13 use different coordinates. No proved theorem identifies
 their depths, odd counts, residue classes, truncation ranges, or targets.
@@ -3028,6 +3150,7 @@ per row,
 \qquad
 \mathscr E(U;R)<\varepsilon
 \quad\text{on all }130\text{ row/cut records}.
+\tag{WU-E3}
 ```
 
 *By exact forced completion, weight comparison, address-continuation
@@ -3039,13 +3162,14 @@ and the eligible catalog rows,
 
 ```math
 \max C_B=12.
+\tag{WU-E4}
 ```
-
-The observed tail is close to $2^{-c}$; no universal or asymptotic bound
-follows.
 
 *By exact $2$-adic valuation of the WU-R16 mechanical Hensel quotient on all
 $9{,}548$ records.*
+
+The observed tail is close to $2^{-c}$; no universal or asymptotic bound
+follows.
 
 **PLC-E1 $[\mathrm E]$.** For all $738{,}963$ legal two-Knight-interval caps
 in the $141$ eligible coprime rows through $n=60$,
@@ -3063,8 +3187,8 @@ The $2{,}064{,}674$ prime-power records comprise $2{,}023{,}198$ clean
 killers, $41{,}403$ exact hits, $73$ switch-filled primes, and no
 partial-switch killers. Neither ordering of $a_p,b_p$ holds on this domain.
 
-*By exhaustive exact enumeration of the stated caps, integer resultants,
-complete factorization of $D$, and direct prime-power depth comparison.*
+*PLC-E1 by exhaustive exact enumeration of the stated caps, integer resultants, complete
+factorization of $D$, and direct prime-power depth comparison.*
 
 ## 13. Known Open Facts
 
