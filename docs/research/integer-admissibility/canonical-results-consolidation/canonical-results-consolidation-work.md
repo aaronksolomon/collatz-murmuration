@@ -273,3 +273,28 @@ Complex computation will be forbidden, though the theory agent may propose
 small discriminating computations with explicit falsification targets.
 RT-C21 and other new structural probes remain gated until that return is
 audited.
+
+## Entry 10: Frozen Stable-Label Inventory Baseline
+
+**Status: inventory baseline established 2026-07-23; theorem coverage
+incomplete.**
+
+The blocking survey is frozen at commit `29a30c5`. The generated
+`stable-result-inventory.csv` classifies every coded heading in the IA theorem
+and empirical results files plus the AB minimax and cycle-bounds foundations
+imported by IA. At this baseline it contains 305 disposition-bearing theorem
+labels, seven family containers, and 22 empirical-result labels. The pilot
+and waves 1--2 dispose 60 theorem labels, leaving 245. There are no unparsed
+coded candidates or duplicate normalized theorem labels.
+
+The inventory distinguishes theorem dispositions from containers and
+empirical findings, and normalizes locally scoped CRF, closure-gap, ABC Layer
+1, and WFE empirical labels without changing their source headings. Later
+theorem additions require a named delta wave rather than silently moving the
+baseline.
+
+Parallel manuscript drafting is explicitly allowed during the blocking
+survey only when every change remains under
+`docs/research/integer-admissibility/manuscript/`. Manuscript work does not
+alter the frozen inventory and may not update theorem sources, the result
+index, consolidation artifacts, strategy/state files, tools, tests, or data.

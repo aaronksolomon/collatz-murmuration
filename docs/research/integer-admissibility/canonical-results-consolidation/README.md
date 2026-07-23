@@ -39,6 +39,11 @@ targets only until their translation lemmas and compact proofs pass review.
   disposition data for the arithmetic-obstruction wave.
 - [`wave-2-dependency-report.md`](./wave-2-dependency-report.md) — exact
   chord, prime-depth, and finite-field dependency closure for wave 2.
+- [`stable-result-inventory.csv`](./stable-result-inventory.csv) — frozen
+  classified stable-label population at survey baseline `29a30c5`.
+- [`stable-result-inventory-report.md`](./stable-result-inventory-report.md) —
+  generated disposition coverage, container, empirical, and unresolved-label
+  report.
 
 The pilot is complete, and its reviewed statements now seed the explicitly
 partial theorem-facing file

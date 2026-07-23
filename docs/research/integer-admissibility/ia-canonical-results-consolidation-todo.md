@@ -278,12 +278,21 @@ broad theory request. Do not stop after a closure-only RT appendix, and do
 not begin a new structural probe merely because RT-R14 supplies a finite
 state space.
 
+This gate blocks new theory pushes and structural computation, not parallel
+manuscript drafting. Manuscript work may continue concurrently provided every
+change remains under
+`docs/research/integer-admissibility/manuscript/`. It must not modify theorem
+sources, the theory-result index, consolidation artifacts, directions, state
+packets, tools, tests, or data. Any manuscript discovery that would change a
+proved result or the stable-label population waits for an explicit
+post-baseline delta wave.
+
 ### 10.1 Complete the dependency-ordered source survey
 
-- [ ] Freeze the survey baseline at a committed repository state and record
+- [x] Freeze the survey baseline at committed state `29a30c5` and record
   that commit in the inventory. Results added after that baseline belong to a
   named delta wave rather than silently moving the completion target.
-- [ ] Generate the unresolved stable-label inventory from the theorem index
+- [x] Generate the unresolved stable-label inventory from the theorem index
   and every current IA source results file, excluding this consolidation
   layer; subtract the pilot and wave-1--2 disposition populations
   mechanically.
