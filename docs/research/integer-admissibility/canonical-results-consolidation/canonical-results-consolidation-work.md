@@ -298,3 +298,24 @@ survey only when every change remains under
 `docs/research/integer-admissibility/manuscript/`. Manuscript work does not
 alter the frozen inventory and may not update theorem sources, the result
 index, consolidation artifacts, strategy/state files, tools, tests, or data.
+
+## Entry 11: RT Closure Wave 3 Audit
+
+**Status: thirteen-label disposition audit complete 2026-07-23; canonical
+IA-R7 statement pending.**
+
+Wave 3 audits RT-R9.1--RT-R9.4, RT-R10--RT-R12, RT-R13.1--RT-R13.4, RT-R14,
+and RT-R15. RT-R9 and RT-R13 remain non-disposition family containers. The
+wave is dependency closed against already reviewed RT-R6, RT-R8, CRF-R6,
+CBR-R4, and IA-R4 foundations, apart from RT-R11's exact finite certificate
+and RT-R13.4's explicitly imported basin corollary.
+
+The proposed IA-R7 architecture separates sheet work and decoding,
+multiscale interval cost, legal seam quantization and finite dynamics, the
+finite RT-R11 boundary, and the proved RT-R15.1--RT-R15.5 peel identity. Its
+open positive-integral absorption claim is excluded from the results spine
+and recorded only as IA-CJ1 in the separate canonical conjectures registry.
+Every row also records provisional compatibility metadata so the later audit
+can compare sharp binary cuts, proper powers, nonzero seam classes,
+finite-graph cycles, and the proved bounded peel-debt alphabet without
+rereading the source proofs.

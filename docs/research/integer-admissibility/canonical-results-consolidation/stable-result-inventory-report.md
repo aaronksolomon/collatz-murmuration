@@ -24,25 +24,28 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 60 |
+| `disposed` | 73 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 245 |
+| `unresolved` | 232 |
 
-Disposition-bearing coverage is `60` disposed and
-`245` unresolved.
+Disposition-bearing coverage is `73` disposed and
+`232` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
-Family containers and empirical-result labels are tracked but excluded from
-the theorem-disposition equality. Local labels are normalized in the
-`normalized_result` column without changing their source headings.
+Family containers, empirical-result labels, and conjectures are excluded
+from the verified-result disposition equality. A mixed heading is counted
+only for its proved portion; its conjectural tail must be split into the
+separate canonical conjectures registry. Local labels are normalized in
+the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-RT-R9--RT-R15 and their theorem-level decimal children are the next
-dependency-ordered disposition population. The inventory remains frozen at
-the baseline commit; later theorem additions require a named delta wave.
+RT-R9--RT-R15 are disposed in Wave 3. The remaining noncoprime CRF
+inputs and their exact dependencies are the next dependency-ordered
+population. The inventory remains frozen at the baseline commit; later
+theorem additions require a named delta wave.
 
 ## Unresolved Disposition-Bearing Labels
 
@@ -210,19 +213,6 @@ the baseline commit; later theorem additions require a named delta wave.
 - `RBN-R6` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
 - `RBN-R8` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
 - `RBN-R9` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
-- `RT-R10` — `docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md`
-- `RT-R11` — `docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md`
-- `RT-R12` — `docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md`
-- `RT-R13.1` — `docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md`
-- `RT-R13.2` — `docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md`
-- `RT-R13.3` — `docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md`
-- `RT-R13.4` — `docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md`
-- `RT-R14` — `docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md`
-- `RT-R15` — `docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md`
-- `RT-R9.1` — `docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md`
-- `RT-R9.2` — `docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md`
-- `RT-R9.3` — `docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md`
-- `RT-R9.4` — `docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md`
 - `SP-N1` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R1` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
 - `SP-R10` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`

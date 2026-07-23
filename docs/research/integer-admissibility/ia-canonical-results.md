@@ -13,6 +13,13 @@ It is a consolidation layer above the permanent source results files, not a
 replacement for them. A source theorem retains authority for its original
 statement and hypotheses.
 
+This file contains only theoretically proved, imported proved, or exact
+computer-assisted proved claims. Conjectures and other unproved positive
+claims are maintained separately in
+[`ia-canonical-conjectures.md`](./ia-canonical-conjectures.md) and are not
+available as theorem dependencies. Exact statements that a proved theorem
+does not establish an open consequence may remain here as scope boundaries.
+
 The current draft covers the completed 37-label pilot recorded in
 [`canonical-results-consolidation/pilot-audit-report.md`](./canonical-results-consolidation/pilot-audit-report.md)
 and the nineteen-label live-dependency wave recorded in

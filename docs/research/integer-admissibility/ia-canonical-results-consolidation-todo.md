@@ -14,6 +14,16 @@ to express the current valuable Integer Admissibility results in the
 resonant-transfer formalism, compress equivalent realizations into general
 theorems with named corollaries, and expose the smallest exact open boundary.
 
+Maintain conjectures and other unproved positive claims separately in
+`docs/research/integer-admissibility/ia-canonical-conjectures.md`. The
+canonical results file may contain only theoretically proved, imported
+proved, or exact computer-assisted proved claims. A proved conditional
+implication may appear with its premise displayed, but the unproved premise
+may not be asserted there. Results may state the exact negative boundary of
+what they do not prove and may link to a conjecture as an external debt; the
+conjectural claim itself belongs only in the conjectures registry and is
+never available as a theorem dependency.
+
 The new file is a **consolidation layer on top of the existing canonical
 results files**.  Those files remain in place as the complete theorem
 foundation, retain their current labels and authority for their original
@@ -49,6 +59,14 @@ The target must follow
 claim needs a stable label, exact status, complete hypotheses, a checkable
 derivation, and a precise scope boundary.
 
+Canonical admission is restricted to statuses `Proved`, `Imported proved`,
+and `Computer-assisted proved`, including proved implications whose
+conditions are explicit. If a source heading combines a proved identity with
+a conjectural consequence, split the disposition: admit only the proved
+identity and register the conjectural consequence under a non-result
+`IA-CJ*` label. No `IA-CJ*` label may appear in the theory-result index or in
+a proof dependency chain.
+
 For every existing result label, record exactly one disposition:
 
 1. **Imported unchanged:** useful in the canonical dependency graph but not
@@ -69,6 +87,14 @@ written in sheet or transfer notation.  Subsumption requires a proof that the
 new result implies the complete old statement.  A strengthening or changed
 semantic claim receives a new `IA-R*` label rather than an alias.  Original
 workspace labels remain in the source map and as theorem-level provenance.
+
+The reciprocal minimality check is also required. Before assigning a new
+`IA-R*` label, test whether the proposed statement is already a complete
+corollary of the admitted canonical spine, possibly after proving one natural
+connecting lemma in the owning source series. A new canonical label is
+justified only by a distinct verified semantic statement or by genuine
+compression of several results; notation changes, reordered proof steps, and
+consolidation-only glue do not justify another result.
 
 When a full source result needs an additional reusable lemma for recovery,
 add that lemma at the mathematically appropriate point in the owning result
@@ -134,7 +160,7 @@ are already mutually absorbed.
 | Legal bridge, boundary, and Green geometry | CRF-R6, CRF-R8, CRF-R35, CRF-R47--CRF-R50; CBR-R2--CBR-R3; RT-R3 and RT-R8 | One legal-source/boundary theorem with coprime and sheeted block-derivative corollaries; keep representative positivity and order hypotheses visible. |
 | Integral repayment and orbit representative | RBN-R7 and relevant parts of RBN-R12; CBR-R4--CBR-R6; RT-R4 and RT-R6 | One repayment-complex theorem separating scalar divisibility, integral quotient, two-boundary reconstruction, augmentation, cofactor, positivity, and full support. |
 | Noncoprime sheet structure | CRF-R46, CRF-R48--CRF-R49, CRF-R53; RBN-R12d; RT-R2--RT-R6 and RT-R8 | One all-row sheet theorem with tame/wild and legal/unrestricted boundaries stated separately.  Do not promote unrestricted lift surjectivity into legal realizability. |
-| Legal closure, seam dynamics, and multiscale repayment | RT-R9--RT-R15; CRF-R48; CBR-R3--CBR-R4 and CBR-R9--CBR-R19; retained interval, chord, and prime-depth inputs | One dependency-ordered closure family separating cofactor closure, zero-seam integer closure, quantized legal carries, interval endpoint cost, finite lifted-cylinder dynamics, and top-layer peel. Preserve the distinction between proved peel algebra and conjectural debt absorption. |
+| Legal closure, seam dynamics, and multiscale repayment | RT-R9--RT-R15; CRF-R48; CBR-R3--CBR-R4 and CBR-R9--CBR-R19; retained interval, chord, and prime-depth inputs | One dependency-ordered closure family separating cofactor closure, zero-seam integer closure, quantized legal carries, interval endpoint cost, finite lifted-cylinder dynamics, and the proved top-layer peel identity. Record conjectural debt absorption only in the separate conjectures registry. |
 | Low-height contraction and pin descent | CBR-R7, CBR-R9, CBR-R13--CBR-R19; RT-R7 | One dependency-ordered low-height theorem family: positive repayment, contracted circuit, CRT pins, finite descent, closest-row localization, and local grammar.  Pin-perfect exclusion remains open. |
 | Quantitative complexity and exact exclusion corollaries | CRF-F7, CRF-R40, CRF-R42, CRF-R44--CRF-R45, CRF-R52; RBN-R8--RBN-R10; CBR-R5 and CBR-R8; any indispensable WFE inputs | Preserve exact domains and external imports.  Combine only exclusions that become literal corollaries of the same canonical theorem. |
 | Architectural boundaries | CBR-R1, CBR-C2, the signed-sheet caveats of RT-R4, and other proved countermechanisms selected by audit | A short negative-results section stating exactly which tempting uniform implications are false or unavailable. |
@@ -206,6 +232,9 @@ notation.
   from declared imports rather than concatenating source prose.
 - [ ] Prove every claimed source corollary, line by line where hypotheses
   change.
+- [ ] For every proposed new `IA-R*` label, prove a minimality note showing
+  that the complete statement is not already subsumed by an admitted
+  canonical theorem plus an appropriately placed source-series lemma.
 - [ ] Separate class-level equivalence from representative-level transfer.
 - [ ] Separate unrestricted algebraic sheet statements from legal-source
   statements.
@@ -219,7 +248,8 @@ notation.
   source theorem merely to make the file shorter.
 
 Gate C: every old label described as equivalent or subsumed must have an
-explicit derivation from a proposed `IA-R*` statement.
+explicit derivation from a proposed `IA-R*` statement, and every proposed new
+canonical label must pass the reciprocal non-duplication check.
 
 ## 8. Phase D — Draft The Canonical Results File
 
@@ -233,9 +263,10 @@ explicit derivation from a proposed `IA-R*` statement.
   corollaries.
 - [ ] Include compact proofs sufficient for independent checking.  Link to a
   formal proof file for audit detail, never as a substitute for derivation.
-- [ ] End with the exact open boundary: legal noncoprime lift rigidity,
-  pin-perfect no-acceptance, uniform high-rank closure, and global cycle
-  exclusion must remain visibly open unless separately proved.
+- [ ] End with the exact negative boundary: state that legal noncoprime lift
+  rigidity, pin-perfect no-acceptance, uniform high-rank closure, and global
+  cycle exclusion have not been proved. Put any positive conjectural
+  formulations only in `ia-canonical-conjectures.md`.
 - [ ] Include a complete source map and a reverse disposition table from every
   reviewed workspace result to the canonical family that imports, implies,
   retains, or omits it.
@@ -315,9 +346,11 @@ survey, not the number of waves, is the gate.
 
 The inventory must classify every extracted label as one of:
 
-1. **Disposition-bearing theorem:** a stable proved, imported proved,
-   computer-assisted proved, conditional, conjectural, or negative result
-   requiring one disposition record.
+1. **Disposition-bearing verified result:** a stable proved, imported proved,
+   computer-assisted proved, proved conditional implication, or proved
+   negative result requiring one disposition record. A mixed source heading
+   such as RT-R15 is disposition-bearing only for its proved portion; its
+   conjectural tail is split into the conjectures registry.
 2. **Decimal subresult:** a stable theorem-level child requiring its own
    disposition when the parent is only a grouping container.
 3. **Family container:** a heading grouping separately labeled children; it
@@ -326,7 +359,10 @@ The inventory must classify every extracted label as one of:
 4. **Empirical result:** governed by an empirical-results file and excluded
    from the theorem-disposition equality unless separately promoted as an
    exact computer-assisted theorem.
-5. **Local or legacy alias:** normalized to one globally stable source label
+5. **Conjecture or open positive claim:** excluded from theorem-disposition
+   equality, recorded in `ia-canonical-conjectures.md`, and forbidden as a
+   proof dependency.
+6. **Local or legacy alias:** normalized to one globally stable source label
    before coverage is computed.
 
 The coverage checker must report containers, empirical labels, aliases, and
@@ -339,6 +375,10 @@ unresolved members.
 - [ ] Reconsider the provisional IA-R1--IA-R6 partition after the full survey;
   add or refactor an `IA-R*` family only when it gives genuine semantic
   compression.
+- [ ] Prefer absorbing earlier work as direct corollaries of the smallest
+  adequate canonical family. Add a new canonical family only when the
+  reciprocal minimality audit rules out an existing result plus a natural
+  source-series connector.
 - [ ] Fold RT-R9--RT-R15 into the common coordinates rather than leaving them
   as a detached RT appendix.
 - [ ] Complete the forward and reverse source maps for the full disposition
@@ -346,7 +386,11 @@ unresolved members.
 - [ ] Replace the partial-status header only after every stable label has a
   checked disposition and every admitted implication has a proof pointer.
 - [ ] Rewrite the exact open boundary from the completed canonical spine,
-  without importing strategy recommendations into the results file.
+  without importing strategy recommendations or positive conjectural claims
+  into the results file.
+- [ ] Confirm that every live conjecture and unproved positive claim has been
+  removed from the canonical results file and placed in
+  `ia-canonical-conjectures.md`.
 
 IA-R1--IA-R6 are stable proved labels. Refactoring means reorganizing or
 extending their content without silent renumbering or scope change. Any

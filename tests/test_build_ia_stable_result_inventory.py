@@ -23,7 +23,9 @@ def test_inventory_classifies_dispositions_containers_and_empirical_results() ->
     by_label = {row.normalized_result: row for row in rows}
 
     assert by_label["RT-R8"].coverage_state == "disposed"
-    assert by_label["RT-R10"].coverage_state == "unresolved"
+    assert by_label["RT-R10"].coverage_state == "disposed"
+    assert by_label["RT-R15"].coverage_state == "disposed"
+    assert by_label["RT-R15"].status_summary.startswith("Proved identity")
     assert by_label["RT-R9"].record_kind == "family_container"
     assert by_label["RT-E1"].record_kind == "empirical_result"
     assert by_label["L1-R0"].source_result == "R0"
@@ -64,8 +66,8 @@ def test_frozen_inventory_matches_generator_and_has_unique_theorem_labels() -> N
         "family_container": 7,
     }
     assert states == {
-        "disposed": 60,
-        "unresolved": 245,
+        "disposed": 73,
+        "unresolved": 232,
         "excluded_empirical": 22,
         "resolved_container": 7,
     }

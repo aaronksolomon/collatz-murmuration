@@ -44,6 +44,13 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`stable-result-inventory-report.md`](./stable-result-inventory-report.md) —
   generated disposition coverage, container, empirical, and unresolved-label
   report.
+- [`wave-3-dispositions.csv`](./wave-3-dispositions.csv) — RT-R9--RT-R15
+  theorem dispositions plus provisional compatibility-audit metadata.
+- [`wave-3-dependency-report.md`](./wave-3-dependency-report.md) — closure,
+  seam, interval, finite-state, and peel dependency audit.
+- [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
+  non-result registry for conjectures and unproved positive claims excluded
+  from the canonical theorem spine.
 
 The pilot is complete, and its reviewed statements now seed the explicitly
 partial theorem-facing file
