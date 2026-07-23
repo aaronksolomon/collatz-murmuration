@@ -2,8 +2,8 @@
 
 Date: 2026-07-23
 
-Status: disposition, dependency, and reciprocal minimality audits complete;
-canonical absorption into IA-R3 and IA-R4 pending
+Status: disposition, dependency, reciprocal minimality, and canonical
+absorption complete
 
 This wave covers the thirteen theorem-level records under RT-R9--RT-R15.
 RT-R9 and RT-R13 are family containers and are resolved by their decimal

@@ -3,7 +3,7 @@
 Date: 2026-07-22
 
 Status: active partial canonical results draft; IA-R1--IA-R6 are proved on
-the reviewed pilot and first two wave scopes; the repository-wide IA result
+the reviewed pilot and first three wave scopes; the repository-wide IA result
 survey is incomplete
 
 This file follows
@@ -26,6 +26,11 @@ and the nineteen-label live-dependency wave recorded in
 [`canonical-results-consolidation/wave-1-dependency-report.md`](./canonical-results-consolidation/wave-1-dependency-report.md).
 The four-label arithmetic-obstruction wave is recorded in
 [`canonical-results-consolidation/wave-2-dependency-report.md`](./canonical-results-consolidation/wave-2-dependency-report.md).
+The thirteen-label closure wave and its reciprocal minimality audit are
+recorded in
+[`canonical-results-consolidation/wave-3-dependency-report.md`](./canonical-results-consolidation/wave-3-dependency-report.md)
+and
+[`canonical-results-consolidation/wave-3-minimality-audit.md`](./canonical-results-consolidation/wave-3-minimality-audit.md).
 Results outside those audits have not been declared noncanonical; they enter
 in later dependency-ordered survey waves.
 
@@ -98,7 +103,8 @@ The following source files are imported under their exact local hypotheses:
 - [Resonant Extension](./resonant-extension/resonant-extension-results.md):
   RE-R1--RE-R6;
 - [Resonant Transfer](./resonant-transfer/resonant-transfer-results.md):
-  RT-R1--RT-R8, including RT-R7.7--RT-R7.9;
+  RT-R1--RT-R14 and the proved RT-R15.1--RT-R15.5 identity, including
+  RT-R7.7--RT-R7.9;
 - [Constrained Rho Families](./constrained-rho-families/constrained-rho-families-results.md):
   CRF-R6, CRF-R8, CRF-R35, and CRF-R47--CRF-R50;
 - [Reciprocal Band And Norm](./reciprocal-band-norm/reciprocal-band-norm-results.md):
@@ -413,8 +419,8 @@ a positive or legal source independently.
 
 ## 5. IA-R3 — Integral Repayment And Noncoprime Sheets
 
-**Status: Proved from RT-R3, RT-R4, RT-R6, RBN-R7, and negative translation
-T10.**
+**Status: Proved from RT-R3, RT-R4, RT-R6, RT-R9, RT-R12--RT-R14, RBN-R7,
+IA-R2.9--IA-R2.11, and negative translation T10.**
 
 Put $A=2S^cY^{z_0}$ and define
 
@@ -501,6 +507,308 @@ The exact Green numerator gives
 \tag{IA-R3.7}
 ```
 
+### Noncoprime potential, seams, and legal closure
+
+On cyclic sheet vectors define
+
+```math
+(\mathcal T_d\mathbf r)_j=\mathsf U r_{j+1}-\mathsf V r_j,
+\qquad
+(\nabla\mathbf r)_j=r_{j+1}-r_j.
+```
+
+For every integral block-defect vector $\boldsymbol\delta$,
+
+```math
+\boxed{
+S_d\mid\Theta(\boldsymbol\delta)
+\iff
+\boldsymbol\delta=q\mathbf1+\mathcal T_d\mathbf r
+\quad(q\in\mathbb Z,\ \mathbf r\in\mathbb Z^d).
+}
+\tag{IA-R3.8}
+```
+
+Its only ambiguity is
+$\mathbf r\mapsto\mathbf r+k\mathbf1$,
+$q\mapsto q-D_0k$. Every representation satisfies
+
+```math
+\boxed{
+\langle\boldsymbol\delta,\nabla\mathbf r\rangle
+=\frac{\mathsf U+\mathsf V}{2}\|\nabla\mathbf r\|_2^2.
+}
+\tag{IA-R3.9}
+```
+
+If $\mathbf r$ is nonconstant, then
+
+```math
+\boxed{\operatorname{osc}(\boldsymbol\delta)\ge\mathsf U+\mathsf V.}
+\tag{IA-R3.10}
+```
+
+Equality holds exactly when a gauge shift makes
+$\mathbf r=\mathbf1_A$ for a nonempty proper cyclic sheet set $A$; the
+nonconstant defect values are $\mathsf U$ at entrances, $D_0$ inside,
+$-\mathsf V$ at exits, and zero outside.
+
+In the IA-R2.9 concatenated legal-block domain, put
+$B_j=-2^M(\delta_{j+1}-\delta_j)$, with $S$ acting as the cyclic sheet
+shift. Then
+
+```math
+\boxed{
+\mathbf B=-2^M\mathcal T_d\nabla\mathbf r,
+\qquad
+\langle S\mathbf r,\mathbf B\rangle
+=2^{M-1}(\mathsf U+\mathsf V)\|\nabla\mathbf r\|_2^2.
+}
+\tag{IA-R3.11}
+```
+
+If $\mathbf r$ is nonconstant, some nonempty proper superlevel set $A$
+satisfies
+
+```math
+\langle\boldsymbol\delta,\nabla\mathbf1_A\rangle
+\ge\frac{\mathsf U+\mathsf V}{2}|\partial A|,
+```
+
+and some cyclic component $[a,b)$ of $A$ obeys
+
+```math
+\boxed{\delta_{a-1}-\delta_{b-1}\ge\mathsf U+\mathsf V.}
+\tag{IA-R3.12}
+```
+
+For legal reduced blocks of height at most $H$, define
+
+```math
+\mathcal M_0=\sum_s\omega_s^{(0)},
+\quad
+B_H=(1-2^{-H})\mathcal M_0,
+\quad
+C_H^{\mathrm{sh}}=\left\lfloor B_H/\mathsf U\right\rfloor.
+```
+
+Every cofactor-admissible legal loss vector has
+
+```math
+\boxed{|c_j^{\mathrm{sh}}|\le C_H^{\mathrm{sh}}<u_0/3.}
+\tag{IA-R3.13}
+```
+
+Put
+$\chi_{\mathrm{sh}}(K)=[\mathsf U^{-1}\Delta_0(K)]_{D_0}$. If
+$4C_H^{\mathrm{sh}}<D_0$, centered code differences recover the carries
+uniquely: with
+
+```math
+h_j=\operatorname{cent}_{D_0}
+\left(\chi_{\mathrm{sh}}(K^{(j)})
+-\chi_{\mathrm{sh}}(K^{(0)})\right),
+```
+
+cofactor closure is equivalent to
+
+```math
+\boxed{
+d\mid\sum_jh_j,\quad
+c_0^{\mathrm{sh}}=-\frac1d\sum_jh_j,\quad
+c_j^{\mathrm{sh}}=c_0^{\mathrm{sh}}+h_j,\quad
+|c_j^{\mathrm{sh}}|\le C_H^{\mathrm{sh}},
+}
+\tag{IA-R3.14}
+```
+
+```math
+\boxed{
+r_0=0,\quad
+r_{j+1}=r_j+c_j^{\mathrm{sh}},\quad
+r_d=0,
+}
+\tag{IA-R3.15}
+```
+
+and constancy in $j$ of
+
+```math
+\boxed{
+q_j=\Delta_0(K^{(j)})
+-(\mathsf U r_{j+1}-\mathsf V r_j).
+}
+\tag{IA-R3.16}
+```
+
+For the least cylinder pair $(R(K),H(K))$ and
+$\tau(K)=H(K)-R(K)$,
+
+```math
+\boxed{
+\chi_{\mathrm{sh}}(K)-\chi_{\mathrm{sh}}(K')
+\equiv\tau(K')-\tau(K)\pmod{D_0}.
+}
+\tag{IA-R3.17}
+```
+
+Write the integral lifts of the least cylinder pairs as
+
+```math
+\widehat R_j=R_j+\mathsf U k_j,
+\qquad
+\widehat H_j=H_j+\mathsf V k_j.
+```
+
+The cofactor class vanishes exactly when some $a\in\mathbb Z$ gives constant
+seams
+
+```math
+\boxed{\widehat H_j-\widehat R_{j+1}=a\qquad(j\bmod d).}
+\tag{IA-R3.18}
+```
+
+A common lift-gauge shift sends $a\mapsto a-D_0t$. The full integer
+obstruction vanishes exactly when
+
+```math
+\boxed{a\equiv0\pmod{D_0},}
+\tag{IA-R3.19}
+```
+
+in which case a common gauge gives exact cyclic gluing
+$\widehat H_j=\widehat R_{j+1}$.
+
+For IA-R3.20--IA-R3.23 assume additionally that $z_0<u_0$, the condition used
+by the RT-R13 legal-quantization branch. Every maximum-walk legal reduced
+block then begins with parity bits `11`, hence
+
+```math
+\boxed{
+R(K)\equiv3\pmod4,
+\qquad
+c_j=\widehat R_j-\widehat R_{j+1}\in4\mathbb Z.
+}
+\tag{IA-R3.20}
+```
+
+Combining (IA-R3.9) with this quantization gives the exact alternative
+
+```math
+\boxed{
+\begin{array}{ll}
+\text{either}&K^{(0)}=\cdots=K^{(d-1)}
+\text{ and the concatenated word is a proper power},\\[1mm]
+\text{or}&
+\operatorname{osc}(\boldsymbol\delta)\ge4(\mathsf U+\mathsf V).
+\end{array}}
+\tag{IA-R3.21}
+```
+
+For height cap $H$, every legal bridge is bounded coordinatewise by the legal
+bridge
+
+```math
+K_t^{\max,H}
+=\min\left\{H,\left\lfloor\frac{tz_0}{u_0}\right\rfloor\right\}.
+```
+
+Thus the exact legal envelope is
+
+```math
+\boxed{
+B_H^{\mathrm{leg}}
+=\sum_{t=0}^{u_0-1}\omega_t^{(0)}
+\left(
+1-2^{-\min\{H,\lfloor tz_0/u_0\rfloor\}}
+\right).
+}
+\tag{IA-R3.22}
+```
+
+Therefore
+
+```math
+\boxed{
+B_H^{\mathrm{leg}}<4(\mathsf U+\mathsf V)
+\Longrightarrow
+\text{no least-period noncoprime integer-admissible bridge of height }\le H.
+}
+\tag{IA-R3.23}
+```
+
+Exact formula evaluation on reduced closest positive rows gives first
+survivors $(78,49)$ for $H=2$, $(73,46)$ for $H=3$, and $(65,41)$ for
+$H=4$ or unrestricted height. At $(78,49)$ the carry alphabet is
+$\{-4,0,4\}$.
+
+Under full integer gluing, the positive block-boundary orbit
+$x_j=R_j+\mathsf U k_j$ satisfies
+
+```math
+\boxed{
+\max_jk_j\le
+\left\lfloor\frac{\mathsf V-1}{D_0}\right\rfloor,
+\qquad
+x_j<\frac{\mathsf U^2}{D_0}.
+}
+\tag{IA-R3.24}
+```
+
+Using the imported verification below $2^{71}$,
+
+```math
+\boxed{
+\frac{\mathsf U^2}{D_0}\le2^{71}
+\Longrightarrow
+\text{no nontrivial positive cycle on this reduced row}.
+}
+\tag{IA-R3.25}
+```
+
+The first reduced closest row where this ceiling exceeds the verified basin
+is $(65,41)$, where
+$\log_2(\mathsf U^2/D_0)=71.4551448\ldots$.
+
+Finally, if distinct legal blocks $K,K'$ first differ at phase $p$, then
+
+```math
+\boxed{
+v_2(R(K)-R(K'))
+=\left\lfloor\frac{pn_0}{u_0}\right\rfloor
+-\max\{K_p,K_p'\}.
+}
+\tag{IA-R3.26}
+```
+
+Adjacent distinct height-$H$ blocks in a constant-seam tuple satisfy
+
+```math
+\boxed{
+p<
+\frac{u_0}{n_0}
+\left(H+\log_2\frac{u_0}{3}+1\right).
+}
+\tag{IA-R3.27}
+```
+
+Under full gluing, states
+$(K,k)$ with
+$0\le k\le\lfloor(\mathsf V-1)/D_0\rfloor$ form a finite set, and
+
+```math
+\boxed{
+H(K)+\mathsf V k=R(K')+\mathsf U k',
+\quad
+k'=\left\lfloor\frac{H(K)+\mathsf V k}{\mathsf U}\right\rfloor.
+}
+\tag{IA-R3.28}
+```
+
+The residue of $R(K')$ modulo $\mathsf U$ is forced by the first equation.
+Cylinder uniqueness therefore makes (IA-R3.28) a deterministic finite
+partial map, not an exclusion of its nontrivial directed cycles.
+
 ### Proof
 
 The two geometric-series identities give
@@ -522,7 +830,33 @@ kernel is cyclic of order $S_d$ and its target is cyclic of order $D_0$,
 which proves (IA-R3.4); the standard cyclic-extension criterion gives
 (IA-R3.5). At $d=1$, IA-R1.6 identifies evaluation at $\gamma$ with the
 quotient by $h$, proving (IA-R3.6). Multiplying by the geometric cofactor and
-using $hW_{\mathrm{in}}=D$ proves (IA-R3.7). $\square$
+using $hW_{\mathrm{in}}=D$ proves (IA-R3.7).
+
+RT-R9.1 integrates the RT-R6 sheet carries to prove (IA-R3.8) and its exact
+gauge ambiguity. Expanding
+$\langle\mathcal T_d\mathbf r,\nabla\mathbf r\rangle$ proves (IA-R3.9);
+integer coarea gives (IA-R3.10), its equality classification, and the
+superlevel chord (IA-R3.12). IA-R2.9 and cyclic summation by parts give
+(IA-R3.11). The height envelope bounds the RT-R6 weighted averages and hence
+the carries in (IA-R3.13). Reduction modulo $D_0$, centered decoding,
+zero-sum integration, and the constant-intercept test prove
+(IA-R3.14)--(IA-R3.17).
+
+RT-R12 converts (IA-R3.8) in both directions to the constant-seam equations.
+Its fixed-point calculation shows that the seam is integrally absorbable
+exactly modulo $D_0$, proving (IA-R3.18)--(IA-R3.19). IA-R2.10 forces the
+initial parity bits `11`; reduction modulo four proves (IA-R3.20).
+Substitution in (IA-R3.9) gives the four-quantum alternative
+(IA-R3.21), including identical-block recovery in the zero-carry case.
+Coordinatewise monotonicity on the exact IA-R2.10 legal envelope proves
+(IA-R3.22)--(IA-R3.23).
+
+At a maximal lift, the incoming seam gives
+$\mathsf U k\le(\mathsf V-1)+\mathsf V k$, proving (IA-R3.24); the imported
+verified basin gives (IA-R3.25). Cylinder uniqueness at the first differing
+parity bit proves (IA-R3.26), and comparison with (IA-R3.13) proves
+(IA-R3.27). The gluing equation then forces both the next residue and lift,
+proving the deterministic finite-map statement (IA-R3.28). $\square$
 
 ### Canonical companions retained unchanged
 
@@ -533,14 +867,25 @@ using $hW_{\mathrm{in}}=D$ proves (IA-R3.7). $\square$
 - **RBN-R12d — Imported proved negative boundary.** The folded operator has
   cokernel $(\mathbb Z/D_0\mathbb Z)^d$ and determinant $D_0^d$, not the
   cyclic order-$D$ sheet quotient.
+- **RT-R11 — Computer-assisted proved.** On every reduced closest positive
+  row with $2\le u_0\le306$, $(23,14)$ is the first height-two legal-loss
+  wall crossing. Its 11,169 bridges have distinct losses and translated
+  codes; all 12 decoder-reaching unordered pairs fail the constant-intercept
+  test. The exact certificate, checker, and finite boundary remain
+  source-authoritative.
+- **RT-R15 — Imported proved identity.** Under the CBR-R4 positive dense
+  repayment, top-layer peel produces a nonnegative integral vector and the
+  exact boundary debt
+  $b_t^J=\mathbf1_J(t)-2^{a_t}\mathbf1_J(t+1)\in\{-2,-1,0,1\}$.
+  No positive-integral absorption claim is part of this result.
 
 Unrestricted cofactor lifts do not prove legal noncoprime realizability, and
 integral repayment alone does not prove positivity or full support.
 
 ## 6. IA-R4 — Positive Circuits And Finite Pin Descent
 
-**Status: Proved from RT-R7 and RT-R7.7--RT-R7.9. The named CBR corollaries
-also import CBR-R13.5 under their original CBR-R9 hypotheses.**
+**Status: Proved from RT-R7, RT-R7.7--RT-R7.9, and RT-R10. The named CBR
+corollaries also import CBR-R13.5 under their original CBR-R9 hypotheses.**
 
 Consider a bounded cyclic circuit
 
@@ -741,6 +1086,76 @@ N_i^{(s,r)}
 A symmetric radius-$r$ window uniquely determines $v_i$ whenever
 $6^r>Y_i$.
 
+The positive-cost principle has the following all-radius extension, which
+allows arbitrary positive integral coefficients. Consider
+
+```math
+A_it_i-B_it_{i+1}=d_i,
+\qquad
+t_i\in\mathbb Z_{\ge0}.
+\tag{IA-R4.13}
+```
+
+For $I=[r,s)$, put
+
+```math
+A_I=\prod_{i=r}^{s-1}A_i,
+\quad
+B_I=\prod_{i=r}^{s-1}B_i,
+\quad
+\Theta_I(\mathbf d)
+=\sum_{j=r}^{s-1}d_j
+\left(\prod_{h=r}^{j-1}B_h\right)
+\left(\prod_{h=j+1}^{s-1}A_h\right).
+```
+
+Then
+
+```math
+\boxed{A_It_r-B_It_s=\Theta_I(\mathbf d).}
+\tag{IA-R4.14}
+```
+
+and
+
+```math
+\boxed{
+\Theta_I>0\Longrightarrow
+t_r\ge\left\lceil\frac{\Theta_I}{A_I}\right\rceil,
+\qquad
+\Theta_I<0\Longrightarrow
+t_s\ge\left\lceil\frac{-\Theta_I}{B_I}\right\rceil.
+}
+\tag{IA-R4.15}
+```
+
+Let $\ell_i^{(R)}$ be the maximum of zero and all bounds in (IA-R4.15)
+forced at endpoint $i$ by intervals of length at most $R$. If
+
+```math
+\mathfrak G_0+\sum_iW_it_i=0,
+\qquad
+W_i>0,
+```
+
+then
+
+```math
+\boxed{
+\mathfrak G_0+\sum_iW_i\ell_i^{(R)}>0
+\Longrightarrow
+\text{no nonnegative integral solution}.
+}
+\tag{IA-R4.16}
+```
+
+At $R=1$ this recovers IA-R4.9. At $R=2$,
+
+```math
+\boxed{\Theta_{[i,i+2)}=A_{i+1}d_i+B_id_{i+1}.}
+\tag{IA-R4.17}
+```
+
 ### Proof
 
 The two adjacent equations in (IA-R4.1) give coprime dyadic and ternary pins,
@@ -759,7 +1174,13 @@ The definition of $d_i^+$ gives (IA-R4.8a), while the nonzero determinant
 makes the homogeneous correction unique. Repeated elimination gives
 (IA-R4.11), and the coprime endpoint coefficients give the CRT modulus
 (IA-R4.12). Its symmetric value is at least $6^r$, proving uniqueness under
-the cap. $\square$
+the cap.
+
+For (IA-R4.13), successive substitution eliminates every interior coordinate
+and proves (IA-R4.14). Nonnegativity gives (IA-R4.15). Every solution
+simultaneously satisfies $t_i\ge\ell_i^{(R)}$; multiplying by the positive
+weights and comparing with the exact budget proves (IA-R4.16). Radius-two
+substitution gives (IA-R4.17). $\square$
 
 ### Named CBR corollaries retained in the canonical list
 
@@ -1388,14 +1809,14 @@ not bridge legality or positivity. The coset criteria decide only the
 displayed one-chord and two-chord equations, not arbitrary many-chord legal
 sources.
 
-## 9. Canonical Source Map Through Wave 2
+## 9. Canonical Source Map Through Wave 3
 
 | Canonical family | Direct foundations and realizations | Retained companions | Deferred pilot label |
 |---|---|---|---|
 | IA-R1 | RT-R1, RT-R2, RE-R3, RE-R5 | RE-R1, RE-R2, RE-R4, RE-R6 | none |
 | IA-R2 | RE-R3, RE-R5, RT-R4, RT-R5, RT-R8, CRF-R35, CRF-R47, CRF-R50 | CBR-R2, CBR-R3, CRF-R48 | none |
-| IA-R3 | RT-R3, RT-R4, RT-R6, RBN-R7 | CBR-R4, CRF-R48, RBN-R12d | none |
-| IA-R4 | RT-R7, RT-R7.7--RT-R7.9, CBR-R16.1--CBR-R17.6 | named CBR corollaries remain visible | none |
+| IA-R3 | RT-R3, RT-R4, RT-R6, RT-R9.1--RT-R9.4, RT-R12, RT-R13.1--RT-R13.4, RT-R14, RBN-R7 | CBR-R4, CRF-R48, RBN-R12d, RT-R11, proved RT-R15.1--RT-R15.5 core | none |
+| IA-R4 | RT-R7, RT-R7.7--RT-R7.9, RT-R10, CBR-R16.1--CBR-R17.6 | named CBR corollaries remain visible | none |
 | IA-R5 | CBR-R5, CBR-R7, CBR-R9, CBR-R13, CBR-R14, CBR-R18, CBR-R19 | CBR-R5, CBR-R6, CBR-R8, CBR-R9, CBR-R13, CBR-R14, CBR-R18.3--CBR-R18.4, CBR-C2 | none |
 | IA-R6 | CBR-R10, CBR-R11, CBR-R12, CBR-R15 | none; all four complete source statements are direct canonical corollaries | none |
 | No pilot target | none | none | CRF-R49 pending its CRF-R46 dependency wave |
@@ -1407,13 +1828,15 @@ for the pilot and
 [`wave-1-dispositions.csv`](./canonical-results-consolidation/wave-1-dispositions.csv)
 for the first post-pilot wave, and
 [`wave-2-dispositions.csv`](./canonical-results-consolidation/wave-2-dispositions.csv)
-for the arithmetic-obstruction wave.
+for the arithmetic-obstruction wave, and
+[`wave-3-dispositions.csv`](./canonical-results-consolidation/wave-3-dispositions.csv)
+for the noncoprime closure and interval-hull wave.
 
 ## 10. Exact Open Boundary
 
 The reviewed pilot proves no:
 
-- legal noncoprime lift or sheet-rigidity theorem;
+- uniform legal noncoprime lift-rigidity or exclusion theorem;
 - transfer of positivity, locality, support, or bounded carry through an
   abstract quotient;
 - pin-perfect exclusion or row-uniform pin radius;
@@ -1421,6 +1844,6 @@ The reviewed pilot proves no:
 - completion of the quantitative exclusion catalog; or
 - global exclusion of nontrivial Collatz cycles.
 
-The next expansion surveys the remaining noncoprime inputs, followed by
+The next expansion surveys the remaining noncoprime CRF inputs, followed by
 quantitative and external imports, and then historical, diagnostic, and
 negative results.

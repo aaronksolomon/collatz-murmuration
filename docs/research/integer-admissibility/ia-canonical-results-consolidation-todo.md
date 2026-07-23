@@ -330,7 +330,7 @@ post-baseline delta wave.
 - [x] Audit RT-R9--RT-R15 as the next wave, including the exact dependencies
   of sheet work, interval transfer, lifted-cylinder seams, carry
   quantization, the finite lifted-cylinder map, and top-layer peel.
-- [ ] Absorb the verified Wave 3 statements into IA-R3 and IA-R4 and retain
+- [x] Absorb the verified Wave 3 statements into IA-R3 and IA-R4 and retain
   RT-R11 and the proved RT-R15 core as named companions. The reciprocal
   minimality audit rejects a separate IA-R7 family.
 - [ ] Survey the remaining noncoprime CRF inputs and their exact dependencies.

@@ -2,7 +2,8 @@
 
 Date: 2026-07-23
 
-Status: reciprocal non-duplication audit complete; no IA-R7 label justified
+Status: reciprocal non-duplication audit complete; no IA-R7 label justified;
+canonical absorption into IA-R3 and IA-R4 complete
 
 This audit tests whether the verified RT-R9--RT-R15 material requires a new
 top-level canonical result or is more naturally absorbed by IA-R1--IA-R6.
@@ -109,13 +110,12 @@ the crosswalk is promoted.
 
 ## Required Canonical Edits
 
-The next drafting pass should:
+The completed drafting pass:
 
-1. extend IA-R3 with the verified RT-R9 and RT-R12--RT-R14 chain;
-2. extend IA-R4 with the RT-R10 all-radius interval-hull corollary;
-3. retain RT-R11 and the proved RT-R15 core as named companions;
-4. add Wave 3 to the IA-R3 and IA-R4 source maps; and
-5. keep IA-CJ1 entirely outside the canonical results file except for an
-   optional negative scope link.
+1. extended IA-R3 with the verified RT-R9 and RT-R12--RT-R14 chain;
+2. extended IA-R4 with the RT-R10 all-radius interval hull;
+3. retained RT-R11 and the proved RT-R15 core as named companions;
+4. added Wave 3 to the IA-R3 and IA-R4 source maps; and
+5. kept IA-CJ1 outside the canonical results file.
 
 The IA-R7 number remains unused.

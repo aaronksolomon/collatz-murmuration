@@ -338,3 +338,18 @@ No additional decimal RT connector is needed: the apparent cross-family
 steps are already proved in IA-R2.9, RT-R9.1, RT-R12, RT-R13, and RT-R10.
 Canonical drafting must stop and add a source-series connector if recovery of
 any complete source statement later exposes an unstated implication.
+
+## Entry 13: Wave 3 Canonical Absorption
+
+**Status: complete 2026-07-23.**
+
+The verified Wave 3 chain is now absorbed without creating IA-R7. IA-R3
+contains the integral sheet potential, quantized work, boundary chord,
+short decoder, lifted seam, legal four-quantum alternative, exact envelope,
+positive lift ceiling, early divergence, and deterministic finite-map
+statements. IA-R4 contains RT-R10's arbitrary-positive-coefficient all-radius
+interval hull. RT-R11 and the proved RT-R15.1--RT-R15.5 core remain named
+companions with their exact finite and positivity boundaries.
+
+The canonical source map now runs through Wave 3. No conjectural absorption
+claim was admitted, and IA-R7 remains unused.

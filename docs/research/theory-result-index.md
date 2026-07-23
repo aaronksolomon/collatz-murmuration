@@ -376,8 +376,8 @@ Source:
 Source:
 [`ia-canonical-results.md`](integer-admissibility/ia-canonical-results.md).
 The source is an explicitly partial canonical draft; results outside its
-reviewed pilot and first two dependency waves remain authoritative in their
-existing results files pending the broader survey.
+reviewed pilot and first three dependency waves remain authoritative in
+their existing results files pending the broader survey.
 
 - **Cyclic transfer and obstruction (IA-R1).** — *Proved for nondegenerate
   cyclic dyadic--ternary circuits and their positive-$D$ Collatz row
@@ -398,20 +398,24 @@ existing results files pending the broader survey.
   positivity or legality.
 
 - **Integral repayment and noncoprime sheets (IA-R3).** — *Proved for every
-  positive-$D$ row, with coprime quotient conclusions on the displayed
-  branch.*  Inner--outer factorization gives $hW=D$, exact integral repayment,
-  simultaneous boundary repayment, and the augmentation--cofactor extension
-  $0\to\mathbb Z/S_d\to\mathbb Z/D\to\mathbb Z/D_0\to0$.  Positive primitive
-  orbit repayment and legal block geometry remain retained companions; the
-  reduced RBN-R12d operator is an explicit negative boundary.
+  positive-$D$ row, with coprime quotient and legal-sheet conclusions on
+  their displayed branches.* Inner--outer factorization gives exact integral
+  repayment and the augmentation--cofactor extension. Cofactor closure has
+  an integral sheet potential with quantized work, exact short decoding,
+  constant lifted-cylinder seams, four-quantum legal carries, an exact legal
+  envelope and lift ceiling, logarithmic early divergence, and a
+  deterministic finite partial map. RT-R11 remains an exact finite companion,
+  and RT-R15 contributes only its proved peel identity.
 
 - **Positive circuits and finite pin descent (IA-R4).** — *Proved for bounded
   nonnegative dyadic--ternary circuits, with positive statements on strictly
-  positive solutions.*  Least-CRT descent terminates, positive and
+  positive solutions and an all-radius cost extension for arbitrary positive
+  integral coefficients.* Least-CRT descent terminates, positive and
   nonnegative normalizations are affinely conjugate, signed defect blocks
-  give positive-cost exclusions, and two-sided windows give cap-based
-  uniqueness.  CBR-R16.1--CBR-R17.6 are named direct corollaries with the
-  CBR-R13.5 geometric imports retained explicitly.
+  give positive-cost exclusions, directed intervals give simultaneous
+  endpoint-cost exclusions, and two-sided windows give cap-based uniqueness.
+  CBR-R16.1--CBR-R17.6 are named direct corollaries with the CBR-R13.5
+  geometric imports retained explicitly.
 
 - **Low-height span circuits and closest-row localization (IA-R5).** —
   *Proved for coprime, least-period, integer-admissible nonzero legal bridges
