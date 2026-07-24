@@ -875,3 +875,22 @@ scope and missing cycle-witness transport remain explicit.
 Coverage is now 269 of 308 theoretical labels. The live independent queue
 contains 99 statements, the historical register remains at ten entries, and
 no empirical result or new canonical number is admitted.
+
+## Entry 39: ABC Layer 1 Arrival And Parent-Anchor Wave 25
+
+**Status: five-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 25 disposes L1-R8--L1-R12 and completes Layer 1. L1-R8 compresses as the
+Layer 0 deficit/slack corollary. L1-R9 retains the exact determinant-ray
+arrival regions, and L1-R10 retains the CF-small bounded-defect and
+Diophantine-ray classification.
+
+L1-R11--L1-R12 form `family:parent-anchor-endpoint-interface` and retain the
+conditional integer-slack reduction and exact parent-anchor factorization.
+Endpoint dominance, universal parent selection, and cycle-witness transport
+remain explicit open interfaces rather than imported hypotheses.
+
+Coverage is now 274 of 308 theoretical labels. The live independent queue
+contains 103 statements, the historical register remains at ten entries, and
+no empirical result or new canonical number is admitted.

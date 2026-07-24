@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated crosswalk through Wave 24 plus the 2026-07-24 source delta; canonical survey incomplete
+Status: generated crosswalk through Wave 25 plus the 2026-07-24 source delta; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -29,10 +29,10 @@ a reserved result number.
 | Promotion class | Count |
 |---|---:|
 | absorbed | 8 |
-| corollary | 136 |
+| corollary | 137 |
 | historical reference | 10 |
 | imported dependency | 16 |
-| independent IA code required | 99 |
+| independent IA code required | 103 |
 
 ## Source-To-Canonical View
 
@@ -180,12 +180,17 @@ a reserved result number.
 | [L0.4](../../../../docs/research/integer-admissibility/abc/layer0/abc-layer0-results.md#l04--program-interpretation) | wave-23 | Established program handoff | The ABC workflow after applying L0.1–L0.3 | Historical or diagnostic only | historical reference | `historical:L0.4` | This heading restates the survivor strip as program routing and contains no additional verified mathematical claim beyond L0.1–L0.3 |
 | [L1-R0](../../../../docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md#r0--layer-0-survivor-window-entry) | wave-24 | Proved in IAP-L1-FP, L1.14. This is the discharged I01.a window-entry obligation | Every Layer 0 survivor row | Corollary | corollary | `family:verified-basin-cycle-exclusion` | Dividing the L0.3 survivor inequality by u and applying the displayed exact rational bounds places every survivor slope strictly between 3/2 and 8/5 |
 | [L1-R1](../../../../docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md#r1--gap-word-rotation-coding) | wave-24 | Proved (standard Sturmian / rotation coding) | Every AB mechanical support-gap word with 1<n/u<2 and every finite centered local factor | Retained separate | independent IA code required | `family:sturmian-wall-geometry` | Mechanical floor differences give the exact rotation coding, and every finite local factor is represented by a connected phase-cylinder interval with an integral residue coordinate |
+| [L1-R10](../../../../docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md#r10--cf-small-bounded-defect-classification) | wave-25 | Proved | Every main-cylinder occurrence satisfying delta J<u; survivor inheritance additionally assumes the Layer 0 survivor band | Retained separate | independent IA code required | `family:cf-small-determinant-classification` | The CF-small inequality bounds the determinant defect, places P/J at convergent or intermediate-convergent quality, and identifies every fixed coprime pair and defect with an affine Diophantine ray |
+| [L1-R11](../../../../docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md#r11--dominant-endpoint-slack) | wave-25 | Proved as an algebraic reduction | Every displayed entrance, active phase, and comparison phase with positive A_{p,t} when the center lower endpoint and cap upper endpoint dominate | Retained separate | independent IA code required | `family:parent-anchor-endpoint-interface` | Clearing denominators turns active emission into one exact integer slack and an equivalent real endpoint comparison |
+| [L1-R12](../../../../docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md#r12--parent-anchor-factorization) | wave-25 | Proved | Every determinant-one parent row with active phase U_par+2 comparison phase 2 and displayed entrance offset | Retained separate | independent IA code required | `family:parent-anchor-endpoint-interface` | Exact affine transport through the fixed parent-anchor segment factors the comparison endpoint and its coefficient, making the endpoint sign depend on the parent data rather than the entrance offset |
 | [L1-R2](../../../../docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md#r2--general-wall-depth-lemma) | wave-24 | Proved | Every connected local-word cylinder supplied by L1-R1 | Corollary | corollary | `family:sturmian-wall-geometry` | Substituting the integral phase residue into the cylinder inequalities translates occurrence exactly to integer depth between zero and the scaled width; adjacent boundaries are the two equality walls |
 | [L1-R3](../../../../docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md#r3--main-cylinder-determinant-theorem) | wave-24 | Proved | Every AB mechanical row with 1/2<s<3/5 and every support index j | Retained separate | independent IA code required | `family:sturmian-wall-geometry` | The exact radius-three cylinder for 2212121 becomes the intrinsic determinant interval 0<=Jn-Pu<8u-5n, attaching a canonical defect pair to every occurrence |
 | [L1-R4](../../../../docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md#r4--radius-3-wall-neighborhood-theorem) | wave-24 | Proved | Every AB mechanical row with 1/2<s<3/5 in the displayed three adjacent radius-three cylinders | Retained separate | independent IA code required | `family:sturmian-wall-geometry` | Exact rotation-cylinder endpoints partition the complete wall neighborhood into three named words and two determinant-depth walls |
 | [L1-R5](../../../../docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md#r5--determinant-one-cylinder-forcing) | wave-24 | Proved | Every determinant-one parent row with M=8u-5n>1 at support index V_par+1 | Corollary | corollary | `family:determinant-ray-geometry` | The determinant-one identity sets L1-R3 depth to one inside the main cylinder and directly gives the active support adjacency and phase formula |
 | [L1-R6](../../../../docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md#r6--semiconvergent-chain-determinant-invariance) | wave-24 | Proved | Every displayed semiconvergent affine chain based on a determinant-one parent and seed | Corollary | corollary | `family:determinant-ray-geometry` | Bilinearity preserves determinant one under translation by the parent vector, while substitution into 8u-5n gives the exact linearly growing margin |
 | [L1-R7](../../../../docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md#r7--positive-delta-determinant-perturbation) | wave-24 | Proved | Every displayed positive one-count deficit from a determinant-one boundary row and its semiconvergent chain | Retained separate | independent IA code required | `family:determinant-ray-geometry` | The one-count perturbation changes determinant and cylinder margin by exact affine amounts, yielding the precise no-wrap same-cylinder survival threshold along the ray |
+| [L1-R8](../../../../docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md#r8--epsilon-boundary-sign-identity) | wave-25 | Proved | Every top positive-D row and one-count deficit Delta in the displayed Layer 0 slack coordinates | Corollary | corollary | `family:determinant-ray-arrival` | Substitution of u=u_max-Delta into epsilon and z gives the exact affine slack identity; the Layer 0 gate then yields the displayed necessary scale for positive-defect survivor rows |
+| [L1-R9](../../../../docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md#r9--arrival-region-theorem-for-determinant-rays) | wave-25 | Proved | Every displayed determinant-one parent ray with fixed boundary offset Delta | Retained separate | independent IA code required | `family:determinant-ray-arrival` | The exact same-cylinder and CF-small inequalities give two explicit arrival indices, partitioning the selected ray into a long wide-window handoff and a later bounded-defect branch |
 | [ML-R1](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r1--cyclic-determinant) | wave-8 | Proved | Every nonempty binary parity word | Corollary | corollary | `family:affine-cycle-foundations` | The determinant expansion of CC-R8's cyclic system gives \|D\|; it is the matrix form of the affine fixed-point denominator |
 | [ML-R2](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r2--forced-chain-cofactor-form) | wave-8 | Proved | Every nonzero penultimate minor of the cyclic parity matrix | Corollary | corollary | `family:affine-cycle-foundations` | Deleting one row and column breaks the support cycle and forces a 2^a3^b matching; this is the first SNF proof lemma |
 | [ML-R3](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r3--unit-penultimate-determinant-divisor) | wave-8 | Proved | Cyclic parity matrices with n>=2 | Corollary | corollary | `family:affine-cycle-foundations` | ML-R2 restricts cofactor primes and explicit odd and power-of-two cofactors force their gcd to one |
@@ -501,6 +506,12 @@ a reserved result number.
 | SP-R7 | Corollary | corollary | Representative refinement |
 | SP-R8 | Corollary | corollary | Representative refinement |
 
+### `family:cf-small-determinant-classification`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| L1-R10 | Retained separate | independent IA code required | Arithmetic refinement |
+
 ### `family:christoffel-rho-cylinder-residual`
 
 | Source | Disposition | Promotion class | Role |
@@ -523,6 +534,13 @@ a reserved result number.
 | Source | Disposition | Promotion class | Role |
 |---|---|---|---|
 | CRF-R32 | Retained separate | independent IA code required | Quantitative refinement |
+
+### `family:determinant-ray-arrival`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| L1-R8 | Corollary | corollary | Arithmetic refinement |
+| L1-R9 | Retained separate | independent IA code required | Arithmetic refinement |
 
 ### `family:determinant-ray-geometry`
 
@@ -645,6 +663,13 @@ a reserved result number.
 | CRF-R24 | Retained separate | independent IA code required | Foundational algebra |
 | CRF-R25 | Corollary | corollary | Representative refinement |
 | CRF-R26 | Retained separate | independent IA code required | Representative refinement |
+
+### `family:parent-anchor-endpoint-interface`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| L1-R11 | Retained separate | independent IA code required | Representative refinement |
+| L1-R12 | Retained separate | independent IA code required | Representative refinement |
 
 ### `family:parity-cylinder-shadow`
 
@@ -899,9 +924,13 @@ theoretical coverage and dependency ordering.
 | CRF-R5 | `family:mechanical-root-bridge-geometry` | Representative refinement | The loss recovers F and the rational start F/D; deterministic parity iteration recovers the rooted word and canonical necklace |
 | CRF-R6a | `family:mechanical-root-bridge-geometry` | Representative refinement | The coprime centered prefix values C_t=uP(t)-tz are pairwise distinct, so their unique maximum gives the unique rotation satisfying the legal floor inequalities; CRF-R6 supplies the inverse bridge map |
 | L1-R1 | `family:sturmian-wall-geometry` | Foundational algebra | Mechanical floor differences give the exact rotation coding, and every finite local factor is represented by a connected phase-cylinder interval with an integral residue coordinate |
+| L1-R10 | `family:cf-small-determinant-classification` | Arithmetic refinement | The CF-small inequality bounds the determinant defect, places P/J at convergent or intermediate-convergent quality, and identifies every fixed coprime pair and defect with an affine Diophantine ray |
+| L1-R11 | `family:parent-anchor-endpoint-interface` | Representative refinement | Clearing denominators turns active emission into one exact integer slack and an equivalent real endpoint comparison |
+| L1-R12 | `family:parent-anchor-endpoint-interface` | Representative refinement | Exact affine transport through the fixed parent-anchor segment factors the comparison endpoint and its coefficient, making the endpoint sign depend on the parent data rather than the entrance offset |
 | L1-R3 | `family:sturmian-wall-geometry` | Representative refinement | The exact radius-three cylinder for 2212121 becomes the intrinsic determinant interval 0<=Jn-Pu<8u-5n, attaching a canonical defect pair to every occurrence |
 | L1-R4 | `family:sturmian-wall-geometry` | Representative refinement | Exact rotation-cylinder endpoints partition the complete wall neighborhood into three named words and two determinant-depth walls |
 | L1-R7 | `family:determinant-ray-geometry` | Arithmetic refinement | The one-count perturbation changes determinant and cylinder margin by exact affine amounts, yielding the precise no-wrap same-cylinder survival threshold along the ray |
+| L1-R9 | `family:determinant-ray-arrival` | Arithmetic refinement | The exact same-cylinder and CF-small inequalities give two explicit arrival indices, partitioning the selected ray into a long wide-window handoff and a later bounded-defect branch |
 | RBN-R1 | `family:reciprocal-cut-closure-geometry` | Representative refinement | The AB minimum bound propagates through at most u one-steps to bound every phase; two-sided cut lengths then identify both least cylinder representatives with the actual phase coordinates |
 | RBN-R11 | `family:sparse-cap-complexity-exclusion` | Exclusion corollary | The endpoint relation compresses to at most K coefficients of height at most 2^(M+1); exact 3-adic valuations identify the unit case and RBN-R9 then forces the displayed height-or-complexity cost |
 | RBN-R12a | `family:integral-repayment` | Representative refinement | Splitting the unique RBN-R7 quotient at u-z gives the exact two-wall identity, resultant and Smith form; evaluation at the two positive wall roots gives representative-level sign restrictions |

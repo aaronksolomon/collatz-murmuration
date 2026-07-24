@@ -26,13 +26,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 269 |
+| `disposed` | 274 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 39 |
+| `unresolved` | 34 |
 
-Disposition-bearing coverage is `269` disposed and
-`39` unresolved.
+Disposition-bearing coverage is `274` disposed and
+`34` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -44,19 +44,14 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-ABC Layer 1 wall and determinant-ray geometry is audited through Wave 24.
-Layer 1 boundary and parent-anchor results L1-R8--L1-R12 are next,
-followed by the Layer 2 profile chains.
+ABC Layer 1 is fully audited through Wave 25.
+The ABC Layer 2 profile and endpoint chains are the remaining
+theoretical disposition population.
 The original population remains frozen at the baseline commit;
 post-baseline additions enter only through an explicit named delta.
 
 ## Unresolved Disposition-Bearing Labels
 
-- `L1-R10` — `docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md`
-- `L1-R11` — `docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md`
-- `L1-R12` — `docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md`
-- `L1-R8` — `docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md`
-- `L1-R9` — `docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md`
 - `L2-R1` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R10` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R11` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`

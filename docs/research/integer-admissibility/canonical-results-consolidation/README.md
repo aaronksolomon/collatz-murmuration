@@ -151,6 +151,10 @@ targets only until their translation lemmas and compact proofs pass review.
   Sturmian wall and determinant-ray dispositions.
 - [`wave-24-dependency-report.md`](./wave-24-dependency-report.md) —
   mechanical-cylinder, wall-neighborhood, and positive-defect audit.
+- [`wave-25-dispositions.csv`](./wave-25-dispositions.csv) — ABC Layer 1
+  arrival-region, CF-small, and parent-anchor endpoint dispositions.
+- [`wave-25-dependency-report.md`](./wave-25-dependency-report.md) —
+  bounded-defect classification and conditional endpoint-interface audit.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

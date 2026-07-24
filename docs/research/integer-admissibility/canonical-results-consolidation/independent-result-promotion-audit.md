@@ -5,7 +5,7 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 99 reviewed live results whose
+The unified provenance crosswalk identifies 103 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
 this does not imply 68 new top-level result families. A result may become a
@@ -112,6 +112,10 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | WU-R17 | first-loss-cylinder-localization | 3 | CRF-R17; CRF-F8; parity-cylinder lifting | The finite binary parameter and ternary endpoint progression retain a distinct transport interface and its six-condition selector boundary |
 | WU-R18 | partial-closure-budget | 3 | affine prefix identity; mechanical positions | The exact cross comparison, mechanical residue bounds, and reciprocal budget additivity expose the surviving coupled suffix problem |
 | L1-R7 | determinant-ray-geometry | 3 | L1-R3; determinant-one parent chain | Positive one-count deficit has an exact determinant/margin perturbation and no-wrap cylinder-survival threshold |
+| L1-R9 | determinant-ray-arrival | 3 | L1-R7; continued-fraction threshold | Exact same-cylinder and CF-small arrival indices expose a long parametric wide-window handoff region |
+| L1-R10 | cf-small-determinant-classification | 3 | L1-R3; CF-small inequality; Layer 0 survivor strip | Bounded defect, approximation quality, survivor-tree inheritance, and affine-ray structure form a reusable classification |
+| L1-R11 | parent-anchor-endpoint-interface | 3 | cleared endpoint inequalities under explicit dominance | Active emission reduces to one exact integer slack without asserting the still-open dominance premise |
+| L1-R12 | parent-anchor-endpoint-interface | 3 | determinant-one parent segment | Exact parent-anchor transport factors the endpoint coefficient and separates its sign from the entrance offset |
 | CB-R3 | row-arithmetic-finite-bounds | 3 | AB-R8; CB-R2 | The direct AB analytic envelope is a reusable row-uniform inequality with explicit Diophantine dependence |
 | CB-R5 | row-arithmetic-finite-bounds | 3 | CB-R4 | The exact rational continued-fraction certificate is independently reproducible |
 | CB-R6 | row-arithmetic-finite-bounds | 3 | CB-R3; CB-R5 | The exact $2^{71}$ threshold theorem has a distinct declared finite top-row domain |
