@@ -5,7 +5,7 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 103 reviewed live results whose
+The unified provenance crosswalk identifies 106 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
 this does not imply 68 new top-level result families. A result may become a
@@ -47,6 +47,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CRF-R28 | christoffel-rho-cylinder-residual | 1 | ordered numerator concatenation | The exact cross-determinant multipliers reduce the neighboring Christoffel trace to a signed two-prime exponent state |
 | WU-R1 | integral-lift-rigidity | 1 | canonical closure-gap recurrence | The universal one-fifth separation is a quantitative lattice theorem for every nonintegral cyclic fixed profile |
 | L1-R1 | sturmian-wall-geometry | 1 | mechanical floor differences | The exact rotation coding and connected local-factor cylinders define the Layer 1 mechanical wall coordinate system |
+| L2-R4A | profile-green-response | 1 | affine-cycle recurrence | The exact arbitrary aligned same-row response extends beyond the legal mechanical bridge domain while preserving full word mismatch data |
 | RE-R1 | rooted-obstruction-and-carry | 1 | cyclic extension foundation | IA-R1 does not preserve the distinguished bounded carry representative |
 | RE-R2 | integral-monodromy | 1 | RE-R1 | The filtered splitting parameter is not a transfer-circuit corollary |
 | RE-R4 | finite-relation-lattices | 1 | RE-R1--RE-R3 | IA-R1.6 identifies the quotient but not the finite-support legal relation lattices |
@@ -70,6 +71,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | WU-R10 | terminal-overflow-geometry | 2 | canonical integral lift recurrence; carry alphabet | The complete quantized skew product and unique first-overflow transition are representative dynamics not preserved by the carry class |
 | L1-R3 | sturmian-wall-geometry | 2 | L1-R1 mechanical rotation coding | The main radius-three context has an intrinsic determinant interval and canonical defect pair |
 | L1-R4 | sturmian-wall-geometry | 2 | L1-R1 cylinder endpoints | The complete adjacent three-word wall partition retains explicit finite mechanical context geometry |
+| L2-R4 | profile-green-response | 2 | L2-R3 cyclic profile recurrence | Cross-row mechanical word flips are the exact forcing support for the positive-defect Green response |
 | CRF-R36 | green-floor-geometry | 2 | IA-R2 / CRF-R35 | The positive Green probability partition and singleton response bounds are not contained in the Green equation alone |
 | CBR-R2 | legal-boundary-reconstruction | 2 | CRF-R35; RT-R3--RT-R5 | Valuation, primitive content, and legality decoding are representative properties |
 | CBR-R3 | legal-boundary-reconstruction | 2 | CBR-R2; RBN-R7 | The full coarea and two-ledger geometry exceeds IA-R2's compressed statement |
@@ -116,6 +118,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | L1-R10 | cf-small-determinant-classification | 3 | L1-R3; CF-small inequality; Layer 0 survivor strip | Bounded defect, approximation quality, survivor-tree inheritance, and affine-ray structure form a reusable classification |
 | L1-R11 | parent-anchor-endpoint-interface | 3 | cleared endpoint inequalities under explicit dominance | Active emission reduces to one exact integer slack without asserting the still-open dominance premise |
 | L1-R12 | parent-anchor-endpoint-interface | 3 | determinant-one parent segment | Exact parent-anchor transport factors the endpoint coefficient and separates its sign from the entrance offset |
+| L2-R6 | profile-clearance-obstruction | 3 | L2-R4; exact old/new minima; parent-anchor clearance | The exact three-term clearance decomposition separates linear response, tropical switching, and local drift without assuming favorable signs |
 | CB-R3 | row-arithmetic-finite-bounds | 3 | AB-R8; CB-R2 | The direct AB analytic envelope is a reusable row-uniform inequality with explicit Diophantine dependence |
 | CB-R5 | row-arithmetic-finite-bounds | 3 | CB-R4 | The exact rational continued-fraction certificate is independently reproducible |
 | CB-R6 | row-arithmetic-finite-bounds | 3 | CB-R3; CB-R5 | The exact $2^{71}$ threshold theorem has a distinct declared finite top-row domain |

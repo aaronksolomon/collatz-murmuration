@@ -894,3 +894,24 @@ remain explicit open interfaces rather than imported hypotheses.
 Coverage is now 274 of 308 theoretical labels. The live independent queue
 contains 103 statements, the historical register remains at ten entries, and
 no empirical result or new canonical number is admitted.
+
+## Entry 40: ABC Layer 2 Profile-Response Wave 26
+
+**Status: twelve-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 26 disposes L2-R1--L2-R11, including L2-R4A. L2-R1--L2-R3 compress
+into the parent-anchor and affine-cycle foundations. L2-R4 and L2-R4A form
+`family:profile-green-response` and retain the cross-row mechanical and
+arbitrary same-row exact response theorems.
+
+L2-R6 retains the exact `family:profile-clearance-obstruction`
+decomposition. Its tropical, regrouped, repointed, and arbitrary-witness
+forms are complete corollaries; observed component signs are excluded.
+L2-R9 compresses as affine transport composition. The superseded L2-R5
+old-minimizer bound moves to the historical register because L2-R6 and
+L2-R11 wholly strengthen it.
+
+Coverage is now 286 of 308 theoretical labels. The live independent queue
+contains 106 statements, the historical register contains eleven entries,
+and no empirical result or new canonical number is admitted.

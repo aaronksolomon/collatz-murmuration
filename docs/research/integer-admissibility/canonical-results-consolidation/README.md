@@ -155,6 +155,10 @@ targets only until their translation lemmas and compact proofs pass review.
   arrival-region, CF-small, and parent-anchor endpoint dispositions.
 - [`wave-25-dependency-report.md`](./wave-25-dependency-report.md) —
   bounded-defect classification and conditional endpoint-interface audit.
+- [`wave-26-dispositions.csv`](./wave-26-dispositions.csv) — ABC Layer 2
+  gate, Green-response, clearance, and witness dispositions.
+- [`wave-26-dependency-report.md`](./wave-26-dependency-report.md) — exact
+  profile-response compression and superseded-witness routing.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

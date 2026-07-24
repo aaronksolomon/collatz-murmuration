@@ -26,13 +26,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 274 |
+| `disposed` | 286 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 34 |
+| `unresolved` | 22 |
 
-Disposition-bearing coverage is `274` disposed and
-`34` unresolved.
+Disposition-bearing coverage is `286` disposed and
+`22` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -44,17 +44,14 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-ABC Layer 1 is fully audited through Wave 25.
-The ABC Layer 2 profile and endpoint chains are the remaining
-theoretical disposition population.
+ABC Layer 2 profile response is audited through Wave 26.
+The two-arc, run-skeleton, and endpoint-root results L2-R12--L2-R33
+are the remaining theoretical disposition population.
 The original population remains frozen at the baseline commit;
 post-baseline additions enter only through an explicit named delta.
 
 ## Unresolved Disposition-Bearing Labels
 
-- `L2-R1` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R10` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R11` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R12` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R13` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R14` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
@@ -63,7 +60,6 @@ post-baseline additions enter only through an explicit named delta.
 - `L2-R17` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R18` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R19` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R2` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R20` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R21` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R22` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
@@ -74,18 +70,10 @@ post-baseline additions enter only through an explicit named delta.
 - `L2-R27` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R28` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R29` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R3` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R30` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R31` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R32` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R33` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R4` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R4A` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R5` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R6` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R7` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R8` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R9` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 
 ## Coded Candidates Requiring Classification
 

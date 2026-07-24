@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated crosswalk through Wave 25 plus the 2026-07-24 source delta; canonical survey incomplete
+Status: generated crosswalk through Wave 26 plus the 2026-07-24 source delta; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -29,10 +29,10 @@ a reserved result number.
 | Promotion class | Count |
 |---|---:|
 | absorbed | 8 |
-| corollary | 137 |
-| historical reference | 10 |
+| corollary | 145 |
+| historical reference | 11 |
 | imported dependency | 16 |
-| independent IA code required | 103 |
+| independent IA code required | 106 |
 
 ## Source-To-Canonical View
 
@@ -191,6 +191,18 @@ a reserved result number.
 | [L1-R7](../../../../docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md#r7--positive-delta-determinant-perturbation) | wave-24 | Proved | Every displayed positive one-count deficit from a determinant-one boundary row and its semiconvergent chain | Retained separate | independent IA code required | `family:determinant-ray-geometry` | The one-count perturbation changes determinant and cylinder margin by exact affine amounts, yielding the precise no-wrap same-cylinder survival threshold along the ray |
 | [L1-R8](../../../../docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md#r8--epsilon-boundary-sign-identity) | wave-25 | Proved | Every top positive-D row and one-count deficit Delta in the displayed Layer 0 slack coordinates | Corollary | corollary | `family:determinant-ray-arrival` | Substitution of u=u_max-Delta into epsilon and z gives the exact affine slack identity; the Layer 0 gate then yields the displayed necessary scale for positive-defect survivor rows |
 | [L1-R9](../../../../docs/research/integer-admissibility/abc/layer1/abc-layer1-results.md#r9--arrival-region-theorem-for-determinant-rays) | wave-25 | Proved | Every displayed determinant-one parent ray with fixed boundary offset Delta | Retained separate | independent IA code required | `family:determinant-ray-arrival` | The exact same-cylinder and CF-small inequalities give two explicit arrival indices, partitioning the selected ray into a long wide-window handoff and a later bounded-defect branch |
+| [L2-R1](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r1--gate-gap-and-integer-slack-equivalence) | wave-26 | Proved (algebraic identity from the endpoint definitions) | Every center-to-cap endpoint comparison with positive cleared coefficient A_{p,t} | Corollary | corollary | `family:parent-anchor-endpoint-interface` | Moving the integral cap endpoint inside the ceiling converts L1-R11's integer slack exactly into the gate gap and makes their signs equivalent |
+| [L2-R10](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r10--repointing-identity) | wave-26 | Proved algebraically for any chosen positive-defect minimizer | Every L2-R6 comparison with any selected positive-defect minimizer | Corollary | corollary | `family:profile-clearance-obstruction` | Evaluating L2-R7 at a true new minimizer and substituting into L2-R6 cancels the old-witness response and yields the exact repointed closure inequality |
+| [L2-R11](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r11--witness-version-of-the-repointed-inequality) | wave-26 | Proved | Every L2-R6 comparison and any fixed witness phase | Corollary | corollary | `family:profile-clearance-obstruction` | The tropical maximum in L2-R7 dominates every fixed switch margin, so the same cancellation gives a sufficient witness inequality without identifying the true minimizer |
+| [L2-R2](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r2--parent-anchor-clearance-formula-and-obstruction-ladder) | wave-26 | Proved (algebraic derivation from R12 of Layer 1 and L2-R1) | Every canonical determinant-one parent-anchor candidate under the displayed center-to-cap endpoint setup | Corollary | corollary | `family:parent-anchor-endpoint-interface` | L1-R12 evaluates the real parent-anchor cap clearance; flooring subtracts a nonnegative fractional term, and L2-R1 converts negative real clearance through integer slack to an empty active interval |
+| [L2-R3](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r3--profile-cyclic-affine-recurrence) | wave-26 | Proved (standard cyclic affine recurrence; Green form is a direct consequence) | Every rooted AB mechanical word on a positive-denominator row | Corollary | corollary | `family:affine-cycle-foundations` | The branch recurrence, cyclic fixed solution, and pairwise Green form are direct scalar specializations of the already audited affine-cycle and Green foundations |
+| [L2-R4](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r4--positive-defect-response-equation) | wave-26 | Proved (algebraic derivation from the recurrence and standard cyclic inversion) | Every aligned baseline and positive-one-count-defect AB mechanical profile pair in the declared row convention | Retained separate | independent IA code required | `family:profile-green-response` | Subtracting the two row profiles localizes forcing exactly to AB word flips and cyclic inversion gives the full response and every pairwise Green contrast |
+| [L2-R4A](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r4a--arbitrary-same-row-green-response) | wave-26 | Proved | Every aligned pair of rooted binary words in the same positive-denominator row | Retained separate | independent IA code required | `family:profile-green-response` | The candidate word supplies the homogeneous cyclic transport while mismatch forcing is expressed entirely in the reference profile, giving an exact all-word same-row response beyond the legal-bridge Green theorem |
+| [L2-R5](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r5--old-minimizer-witness-bound) | wave-26 | Superseded (underlying bound proved) | Every baseline and positive-defect profile pair with a selected old minimizer | Historical or diagnostic only | historical reference | `historical:L2-R5` | The proved witness inequality is exactly the special case of L2-R6 obtained by dropping its nonnegative minimum-switch term and of L2-R11 with witness s_*=r_0 |
+| [L2-R6](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r6--exact-three-term-clearance-decomposition) | wave-26 | Proved (algebraic identity) | Every declared baseline and positive-defect parent-anchor profile pair with old witness and exact new minimum | Retained separate | independent IA code required | `family:profile-clearance-obstruction` | Exact substitution separates clearance change into the linear profile response, nonnegative tropical minimum switch, local transport drift, and baseline coefficient drift, with closure equivalent to exceeding the baseline clearance |
+| [L2-R7](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r7--tropical-minimum-form-of-sigma_delta) | wave-26 | Proved (algebraic identity from the minimum definition) | Every L2-R6 baseline and positive-defect profile pair | Corollary | corollary | `family:profile-clearance-obstruction` | Writing the new minimum as a minimum over phases turns its drop below the old witness into the exact maximum of Green contrasts minus baseline heights |
+| [L2-R8](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r8--unified-word-perturbation-obstruction-functional) | wave-26 | Proved as an algebraic identity (L2-R6) | Every L2-R6 word perturbation and parent-anchor comparison | Corollary | corollary | `family:profile-clearance-obstruction` | This is L2-R6 regrouped using L2-R7 and the transport drift notation; only the exact functional and closure equivalence are retained |
+| [L2-R9](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r9--transport-cocycle-formula) | wave-26 | Proved (algebraic consequence of transport composition) | Every finite binary segment and the displayed parent-anchor drift specialization | Corollary | corollary | `family:parent-anchor-endpoint-interface` | Ordinary affine composition gives the finite transport numerator cocycle; substitution into the definitions of mu and chi gives the drift formula |
 | [ML-R1](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r1--cyclic-determinant) | wave-8 | Proved | Every nonempty binary parity word | Corollary | corollary | `family:affine-cycle-foundations` | The determinant expansion of CC-R8's cyclic system gives \|D\|; it is the matrix form of the affine fixed-point denominator |
 | [ML-R2](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r2--forced-chain-cofactor-form) | wave-8 | Proved | Every nonzero penultimate minor of the cyclic parity matrix | Corollary | corollary | `family:affine-cycle-foundations` | Deleting one row and column breaks the support cycle and forces a 2^a3^b matching; this is the first SNF proof lemma |
 | [ML-R3](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r3--unit-penultimate-determinant-divisor) | wave-8 | Proved | Cyclic parity matrices with n>=2 | Corollary | corollary | `family:affine-cycle-foundations` | ML-R2 restricts cofactor primes and explicit odd and power-of-two cofactors force their gcd to one |
@@ -444,6 +456,7 @@ a reserved result number.
 | CC-R8 | Corollary | corollary | Translation |
 | CRF-F1 | Corollary | corollary | Foundation |
 | CRF-F2 | Corollary | corollary | Foundation |
+| L2-R3 | Corollary | corollary | Translation |
 | ML-R1 | Corollary | corollary | Translation |
 | ML-R2 | Corollary | corollary | Foundation |
 | ML-R3 | Corollary | corollary | Foundation |
@@ -670,6 +683,9 @@ a reserved result number.
 |---|---|---|---|
 | L1-R11 | Retained separate | independent IA code required | Representative refinement |
 | L1-R12 | Retained separate | independent IA code required | Representative refinement |
+| L2-R1 | Corollary | corollary | Translation |
+| L2-R2 | Corollary | corollary | Exclusion corollary |
+| L2-R9 | Corollary | corollary | Translation |
 
 ### `family:parity-cylinder-shadow`
 
@@ -696,6 +712,23 @@ a reserved result number.
 | RBN-R4 | Corollary | corollary | Exclusion corollary |
 | RBN-R5 | Retained separate | independent IA code required | Foundation |
 | RBN-R6 | Negative boundary | independent IA code required | Negative boundary |
+
+### `family:profile-clearance-obstruction`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| L2-R10 | Corollary | corollary | Translation |
+| L2-R11 | Corollary | corollary | Exclusion corollary |
+| L2-R6 | Retained separate | independent IA code required | Representative refinement |
+| L2-R7 | Corollary | corollary | Translation |
+| L2-R8 | Corollary | corollary | Translation |
+
+### `family:profile-green-response`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| L2-R4 | Retained separate | independent IA code required | Representative refinement |
+| L2-R4A | Retained separate | independent IA code required | Representative refinement |
 
 ### `family:rank-zero-singleton-exclusion`
 
@@ -850,6 +883,12 @@ a reserved result number.
 |---|---|---|---|
 | L0.4 | Historical or diagnostic only | historical reference | Program interpretation |
 
+### `historical:L2-R5`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| L2-R5 | Historical or diagnostic only | historical reference | Superseded proof step |
+
 ### No current target
 
 | Source | Disposition | Promotion class | Role |
@@ -931,6 +970,9 @@ theoretical coverage and dependency ordering.
 | L1-R4 | `family:sturmian-wall-geometry` | Representative refinement | Exact rotation-cylinder endpoints partition the complete wall neighborhood into three named words and two determinant-depth walls |
 | L1-R7 | `family:determinant-ray-geometry` | Arithmetic refinement | The one-count perturbation changes determinant and cylinder margin by exact affine amounts, yielding the precise no-wrap same-cylinder survival threshold along the ray |
 | L1-R9 | `family:determinant-ray-arrival` | Arithmetic refinement | The exact same-cylinder and CF-small inequalities give two explicit arrival indices, partitioning the selected ray into a long wide-window handoff and a later bounded-defect branch |
+| L2-R4 | `family:profile-green-response` | Representative refinement | Subtracting the two row profiles localizes forcing exactly to AB word flips and cyclic inversion gives the full response and every pairwise Green contrast |
+| L2-R4A | `family:profile-green-response` | Representative refinement | The candidate word supplies the homogeneous cyclic transport while mismatch forcing is expressed entirely in the reference profile, giving an exact all-word same-row response beyond the legal-bridge Green theorem |
+| L2-R6 | `family:profile-clearance-obstruction` | Representative refinement | Exact substitution separates clearance change into the linear profile response, nonnegative tropical minimum switch, local transport drift, and baseline coefficient drift, with closure equivalent to exceeding the baseline clearance |
 | RBN-R1 | `family:reciprocal-cut-closure-geometry` | Representative refinement | The AB minimum bound propagates through at most u one-steps to bound every phase; two-sided cut lengths then identify both least cylinder representatives with the actual phase coordinates |
 | RBN-R11 | `family:sparse-cap-complexity-exclusion` | Exclusion corollary | The endpoint relation compresses to at most K coefficients of height at most 2^(M+1); exact 3-adic valuations identify the unit case and RBN-R9 then forces the displayed height-or-complexity cost |
 | RBN-R12a | `family:integral-repayment` | Representative refinement | Splitting the unique RBN-R7 quotient at u-z gives the exact two-wall identity, resultant and Smith form; evaluation at the two positive wall roots gives representative-level sign restrictions |
@@ -986,6 +1028,7 @@ theoretical coverage and dependency ordering.
 - `CRF-C1` — Finite implementation audit only; source explicitly disclaims asymptotic exclusion
 - `CRF-C2` — Finite-range structural diagnostic; source explicitly states it is not a general minimizer theorem
 - `L0.4` — Preserved as ABC workflow provenance rather than a live theorem dependency
+- `L2-R5` — Preserved for proof-history provenance; no live theorem dependency needs the weaker formulation
 - `ML-R7` — Retained as generalized-map reference under its source code
 - `ML-R8` — Classification criterion, not a finiteness theorem
 - `SP-R10` — Historical routing map for the frozen centered-stability architecture
