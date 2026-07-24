@@ -1,0 +1,293 @@
+# IA Canonical Provenance And Crosswalk
+
+Date: 2026-07-24
+
+Status: generated unified crosswalk through Wave 5; canonical survey incomplete
+
+This file is generated from every authoritative `*dispositions.csv` file in
+`canonical-results-consolidation/`. It owns promotion history, source-to-IA
+relations, retained-result coding decisions, and historical-reference routing.
+The canonical results file contains mathematical statements and proofs, not
+this provenance narrative.
+
+## Promotion Rule
+
+A verified result retained for live mathematical use receives a stable
+`IA-R*` code unless its complete statement is an absorbed equivalent or a
+proved corollary of another canonical IA result. Imported foundations remain
+named proof dependencies. A result deliberately removed from the live
+canonical set is listed in `../ia-historical-result-reference.md` under its
+historical source code.
+
+## Coverage Summary
+
+| Promotion class | Count |
+|---|---:|
+| absorbed | 5 |
+| corollary | 52 |
+| imported dependency | 16 |
+| independent IA code required | 21 |
+
+## Source-To-Canonical View
+
+| Source | Wave | Exact status | Scope | Disposition | Promotion class | Current target | Relation proof |
+|---|---|---|---|---|---|---|---|
+| [AB-R5](../../../../docs/research/ab-minimax/ab-minimax-results.md#ab-r5--ceiling-root-lemma) | wave-5 | Proved | Every row maximizer in the AB minimax domain | Imported unchanged | imported dependency | `IA-R7` | AB-R5 supplies the ceiling root used by the mechanical equality chain |
+| [AB-R6](../../../../docs/research/ab-minimax/ab-minimax-results.md#ab-r6--mechanical-equality-profile) | wave-5 | Proved | AB-minimax ceiling-root equality domain | Imported unchanged | imported dependency | `IA-R7` | AB-R6 identifies the mechanical equality profile used by CRF-F5 |
+| [AB-R7](../../../../docs/research/ab-minimax/ab-minimax-results.md#ab-r7--sharp-inner-ab-minimax) | wave-5 | Proved | Sharp inner AB minimax domain | Imported unchanged | imported dependency | `IA-R7` | AB-R7 supplies the sharp minimax inequality behind the floor foundation |
+| [AB-R8](../../../../docs/research/ab-minimax/ab-minimax-results.md#ab-r8--ab-minimax-theorem) | wave-5 | Proved | Every positive-denominator row in the AB minimax theorem | Imported unchanged | imported dependency | `IA-R7` | AB-R8 supplies the row floor used by CRF-F5 and the finite-front chain |
+| [CB-R8](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cb-r8--finite-positive-cycle-exclusion) | wave-5 | Proved conditional on the imported 2^71 verified basin | Positive integer cycles with parity length n<=114208327603 | Imported unchanged | imported dependency | `IA-R7` | CB-R8 discharges the finite n<3423 front used by CRF-R44 |
+| [CBR-C2](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-c2--exact-counterexamples-to-the-universal-spanpin-target) | wave-1 | Computer-assisted proved on the declared CBR-E2 sampled domain | Exactly 5874 positive rational-repayment residuals from the two deterministic CBR-E2 panels; exact checker and artifacts declared in source | Negative boundary | independent IA code required | `IA-R5` | IA-R5 canonical boundary records that the universal strict span-pin implication is false on the exact declared finite domain |
+| [CBR-R10](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r10--knight-chord-determinants-and-prime-resonance) | wave-2 | Proved for every coprime positive-D CBR row | Every coprime positive-D CBR row | Corollary | corollary | `IA-R6` | IA-R6.1--IA-R6.4 reproduce the exact chord determinant factorization and full prime-power resonance restriction |
+| [CBR-R11](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r11--rational-chord-blocks-and-all-chord-octave-discrepancy) | wave-2 | Proved for every legal CBR bridge with coefficientwise positive rational boundary repayment | Legal CBR bridges with coefficientwise positive rational boundary repayment; odd-integrality additionally assumes integer admissibility | Corollary | corollary | `IA-R6` | IA-R6.5--IA-R6.9 retain the rational inverse-boundary orbit exact chord-block identities and all-chord discrepancy bounds |
+| [CBR-R12](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r12--rank-one-span-obstruction-and-partial-depth-rigidity) | wave-2 | Proved for every CBR-R9 contracted system with no boundary-admissibility assumption | Every CBR-R9 contracted system | Corollary | corollary | `IA-R6` | IA-R6.10--IA-R6.14 retain rank-one modular kernels distinguished-depth rigidity and the scalar integrality obstruction |
+| [CBR-R13](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r13--exact-positive-span-area-identity-and-rearrangement-bound) | wave-1 | Proved with positivity and integrality refinements | Coefficientwise positive rational repayment; integral rearrangement bounds require positive integral repayment | Retained separate | independent IA code required | `IA-R5` | IA-R5.4 retains the exact span-area budget used by IA-R4 and closest-row localization; the full rearrangement hierarchy remains canonical in CBR-R13 |
+| [CBR-R14](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r14--crt-amplitude-pins-and-neutral-segment-restrictions) | wave-1 | Proved for every positive integral CBR-R9 contracted system with low-height alphabet refinements | Positive integral CBR-R9 contracted systems | Retained separate | independent IA code required | `IA-R5` | IA-R5.4 records the adjacent CRT pins; divisibility costs neutral-segment restrictions and low-height motifs remain canonical in CBR-R14 |
+| [CBR-R15](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r15--exact-chord-order-and-low-cardinality-coset-criteria) | wave-2 | Proved for every coprime positive-D CBR row and every prime p dividing D | Every coprime positive-D CBR row and every prime p dividing D | Corollary | corollary | `IA-R6` | IA-R6.15--IA-R6.19 retain exact Knight subgroup order p-adic resonance depth and one-chord and two-chord coset criteria |
+| [CBR-R16.1](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r161--adjacent-crt-correction-normal-form) | pilot | Proved | Every positive integral CBR-R9 contracted system | Corollary | corollary | `IA-R4` | Direct specialization of RT-R7.7a under A_i=a_i B_i=b_i and v_i=y_i |
+| [CBR-R16.2](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r162--exact-self-similar-pin-lift-circuit) | pilot | Proved | Every positive integral CBR-R9 contracted system | Corollary | corollary | `IA-R4` | Direct specialization of RT-R7.7b--RT-R7.7c with the CBR cyclic orientation |
+| [CBR-R16.3](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r163--exact-pin-lift-budget) | pilot | Proved | Every positive integral CBR-R9 contracted system | Corollary | corollary | `IA-R4` | Apply RT-R7.7d with Phi_i=Phi_i^span G_raw=-R_L and W_i=N_i^pin Phi_i^span |
+| [CBR-R16.4](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r164--first-lift-gap-quantization) | pilot | Proved | Every positive integral CBR-R9 contracted system | Corollary | corollary | `IA-R4` | Apply RT-R7.8d with the CBR bound W_min=18(eta-1) |
+| [CBR-R17.1](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r171--signed-defect-demand) | pilot | Proved | Every positive integral CBR-R9 contracted system | Corollary | corollary | `IA-R4` | Direct specialization of RT-R7.8a |
+| [CBR-R17.2](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r172--primitive-zero-defect-block-lift) | pilot | Proved | Every proper maximal zero-defect block when the defect vector is nonzero | Corollary | corollary | `IA-R4` | Direct specialization of RT-R7.8b |
+| [CBR-R17.3](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r173--signed-one-lift-exclusion) | pilot | Proved | Every positive integral CBR-R9 contracted system with nonzero defect | Corollary | corollary | `IA-R4` | Apply RT-R7.8c with the CBR-R16.3 exact budget and CBR block weights |
+| [CBR-R17.4](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r174--pin-perfect-equivalence) | pilot | Proved | Every positive integral CBR-R9 contracted system | Corollary | corollary | `IA-R4` | Direct specialization of RT-R7.7e plus the CBR exact budget |
+| [CBR-R17.5](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r175--exact-multi-window-composition-and-crt-refinement) | pilot | Proved | Every CBR-R9 contracted system without positivity | Corollary | corollary | `IA-R4` | Direct specialization of RT-R7.9a--RT-R7.9b |
+| [CBR-R17.6](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r176--bounded-window-amplitude-determination) | pilot | Proved | Every positive integral CBR-R9 contracted system | Corollary | corollary | `IA-R4` | Apply RT-R7.9c with the CBR-R13.5 amplitude cap |
+| [CBR-R18.1](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r181--repayment-mass-coordinate-floor) | wave-1 | Proved under the CBR-R18 family hypotheses | Coprime, least-period, integer-admissible, nonzero legal CBR-R2 bridge with M<=2 | Corollary | corollary | `IA-R5` | IA-R5.8 is the exact repayment-mass and minimum-coordinate floor |
+| [CBR-R18.2](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r182--height-one-closest-row-bound) | wave-1 | Proved under the CBR-R18 family hypotheses with M=1 | CBR-R18 hypotheses with M=1 | Corollary | corollary | `IA-R5` | The IA-R5 proof records the same torus-closure bound epsilon<=u log_2(1+2/(3u))<2/(3 log 2) |
+| [CBR-R18.3](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r183--baseline-span-and-divisibility-cost) | wave-1 | Proved under the CBR-R18 family hypotheses with M=2 | CBR-R18 hypotheses with M=2 | Retained separate | independent IA code required | `IA-R5` | IA-R5.7 and IA-R5.6 supply its two inputs but the explicit baseline and E_2 E_3 cost inequalities remain canonical in CBR-R18.3 |
+| [CBR-R18.4](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r184--three-level-areapin-incidence) | wave-1 | Proved under the CBR-R18 family hypotheses with M=2 | CBR-R18 hypotheses with M=2 | Retained separate | independent IA code required | `IA-R5` | The IA-R5 proof imports the exact three-level incidence inequality while its transition-count statement remains canonical in CBR-R18.4 |
+| [CBR-R18.5](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r185--low-height-closest-row-theorem) | wave-1 | Proved under the full CBR-R18 family hypotheses | Coprime, least-period, integer-admissible, nonzero legal CBR-R2 bridge with M<=2 | Corollary | corollary | `IA-R5` | IA-R5.9 is the exact closest-row conclusion |
+| [CBR-R19.1](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r191--closest-row-short-mechanical-grammar) | wave-1 | Proved under CBR-R18.5 for u>=67 | CBR-R18.5 closest row with u>=67 | Corollary | corollary | `IA-R5` | The grammar statement following IA-R5.9 records the same forbidden factors |
+| [CBR-R19.2](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r192--individual-span-and-amplitude-bounds) | wave-1 | Proved under CBR-R18.5 | Every CBR-R18.5 closest row | Corollary | corollary | `IA-R5` | IA-R5.10 records the individual span bound and positive amplitude cap |
+| [CBR-R19.3](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r193--nonconvergent-closest-row-locality) | wave-1 | Proved under CBR-R18.5 off the continued-fraction convergents | CBR-R18.5 closest row whose reduced n/u is not a convergent of log_2 3 | Corollary | corollary | `IA-R5` | IA-R5.11 records the same eta and individual-span bounds |
+| [CBR-R19.4](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r194--all-row-gouillon-span-locality) | wave-1 | Proved under CBR-R18.5 using RBN-R9.3 | Every CBR-R18.5 closest row including upper convergents | Corollary | corollary | `IA-R5` | IA-R5.12 records the same Gouillon-dependent eta and span bounds |
+| [CBR-R2](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r2--canonical-boundary-reconstruction-and-legality) | pilot | Proved | Legal bridges on coprime positive-D rows with 0<z<u | Retained separate | independent IA code required | `IA-R2` | T4 and T8 prove the d=1 boundary class and wrap normalization; the legality decoder remains separate |
+| [CBR-R3](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r3--nested-legal-layers-coarea-and-green-pairing) | pilot | Proved | Every nonzero legal bridge under CBR-R2 hypotheses | Retained separate | independent IA code required | `IA-R2` | Candidate legal-geometry corollaries require the CBR-R2 decoded representative |
+| [CBR-R4](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r4--positive-representative-and-full-support-repayment) | pilot | Proved | CBR-R2 rows; orbit claims require admissibility; full support additionally requires least period | Retained separate | independent IA code required | `IA-R3` | The IA-R3 companion register retains CBR-R4 wholly unchanged because its positivity orbit and least-period conclusions are not abstract RT consequences |
+| [CBR-R5](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r5--all-gap-packing-and-plateau-rank-obstruction) | wave-1 | Proved for least-period integer-admissible legal bridges under the CBR-R2 row hypotheses | Least-period, integer-admissible, nonzero legal bridges on coprime positive-D CBR-R2 rows | Retained separate | independent IA code required | `IA-R5` | IA-R5.1 retains the recurrence and gap divisibility used downstream; the full norm packing and asymptotic plateau-rank bounds remain canonical in CBR-R5 |
+| [CBR-R6](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r6--constant-coefficient-repayment-energy) | wave-1 | Proved for every integer-admissible canonical boundary polynomial under the CBR-R2 row hypotheses | Integer-admissible canonical boundaries on coprime positive-D CBR-R2 rows | Retained separate | independent IA code required | `IA-R5` | The weighted Fourier energy and boundary-work identities use a distinct analytic mechanism and are retained as a canonical companion |
+| [CBR-R7](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r7--low-height-positive-repayment-and-octave-ordering) | wave-1 | Proved for least-period integer-admissible legal bridges under the CBR-R2 row hypotheses | Least-period, integer-admissible, nonzero legal bridges on coprime positive-D CBR-R2 rows; low-height conclusion when M<=2 | Corollary | corollary | `IA-R5` | IA-R5.2 derives positivity from full support and the CBR-R5 recurrence and records the equivalent octave ordering |
+| [CBR-R8](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r8--unit-free-row-uniform-boundary-complexity) | wave-1 | Proved under the CBR-R2 hypotheses using Gouillon RBN-R9.3 | Least-period, integer-admissible, nonzero legal bridges on coprime positive-D CBR-R2 rows | Retained separate | independent IA code required | `IA-R5` | The row-uniform complexity theorem remains a canonical quantitative companion with its imported Gouillon constant |
+| [CBR-R9](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r9--low-height-normal-forms-and-exact-span-contraction) | wave-1 | Proved under the displayed CBR-R2 hypotheses with admissibility and least-period refinements | Nonzero legal CBR-R2 bridge; integral contraction assumes boundary admissibility; positive amplitudes assume least period and M<=2 | Retained separate | independent IA code required | `IA-R5` | IA-R5.4--IA-R5.6 retain the contracted circuit determinant Smith form and pins; the exact low-height normal forms gcd restriction and signed closure remain canonical in CBR-R9 |
+| [CC-R11](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cc-r11--explicit-two-log-denominator-lower-bound) | wave-5 | Imported proved | Positive integers n u with n log 2-u log 3>0 | Imported unchanged | imported dependency | `IA-R7` | CC-R11 gives D>10^-3 n^-13.3 2^n for the asymptotic resultant comparison |
+| [CRF-F5](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f5--mechanical-trough-identity) | wave-5 | Imported proved repository result | Lower-mechanical word at its displayed trough root | Corollary | corollary | `IA-R7` | AB-R5--AB-R8 identify M_u_z as the mechanical necklace minimum |
+| [CRF-F6](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f6--minimal-cycle-primitive-reduction) | wave-5 | Proved | Every cycle written with least positive period | Corollary | corollary | `IA-R7` | Affine branch iteration proves a least-period cycle word is primitive |
+| [CRF-F7](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f7--zero-bridge-cycle-exclusion) | wave-5 | Proved from CRF-F5 CRF-F6 and imported Knight theorem | Zero bridge as a least-period positive integer cycle candidate | Corollary | corollary | `IA-R7` | Coprime rows are Knight high-cycle words and noncoprime rows are imprimitive |
+| [CRF-R34](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r34--exact-complete-cyclic-response-of-a-legal-singleton) | wave-5 | Proved | Every legal singleton phase on the lower-mechanical trough word | Corollary | corollary | `IA-R7` | CRF-R34 gives the complete rotated numerator response and root competition |
+| [CRF-R35](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r35--exact-bridge-gauge-and-green-superposition) | pilot | Proved | Every legal canonical bridge | Equivalent realization | absorbed | `IA-R2` | RE-R5 derives the same fixed mechanical Green equation after the weighted gauge |
+| [CRF-R37](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r37--knight-one-defect-reverse-root-residual) | wave-5 | Proved from Knight cancellation and CRF-R34 | Coprime row with 0<z<=u and a legal singleton | Corollary | corollary | `IA-R7` | Knight reversal plus CRF-R34 gives the exact three-monomial residual |
+| [CRF-R38](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r38--one-variable-knight-polynomial-and-reversal-discrepancy) | wave-5 | Proved from CRF-R37 | Coprime positive-denominator row with 0<z<=u | Corollary | corollary | `IA-R7` | The canonical Knight unit converts CRF-R37 to gamma^(delta+1)-gamma+1=0 |
+| [CRF-R39](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r39--short-side-knight-polynomial-and-opposite-edge-filter) | wave-5 | Proved from CRF-R38 | Coprime legal singleton with complementary distance m=z-delta | Corollary | corollary | `IA-R7` | CRF-R39 gives the complementary polynomial and opposite-edge radical filter |
+| [CRF-R40](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r40--complete-exclusion-of-the-coprime-delta1-singleton-family) | wave-5 | Proved from CRF-R38 | Coprime positive-denominator legal singleton with delta=1 | Corollary | corollary | `IA-R7` | Order-six reduction forces all primes of D to be 7 and parity gives a contradiction |
+| [CRF-R41](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r41--exact-fixed-boundary-distance-resultant-divisibility) | wave-5 | Proved from CRF-R38 CRF-R39 | Coprime integer-admissible legal singleton | Corollary | corollary | `IA-R7` | Resultant Bezout identities give the two exact divisibilities |
+| [CRF-R42](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r42--exact-exclusion-of-every-noncoprime-singleton-row) | wave-4 | Proved | Every legal singleton on a row with gcd(n u)>1 | Corollary | corollary | `IA-R3` | CRF-R46 reduces admissibility to the cofactor gate and the CRF-R42 factorization makes the singleton loss a cofactor unit |
+| [CRF-R43](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r43--dual-resultant-divisibility-and-uniform-size-bounds) | wave-5 | Proved for coprime positive-denominator AB rows | Coprime integer-admissible legal singleton with 1<=delta<z<u | Corollary | corollary | `IA-R7` | Dual resultants are nonzero and obey explicit Mahler bounds |
+| [CRF-R44](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r44--complete-coprime-singleton-exclusion) | wave-5 | Proved conditional on imported Barina 2^71 basin | Coprime legal singleton proposed to encode a nontrivial positive cycle | Corollary | corollary | `IA-R7` | CRF-R43 plus CC-R11 excludes n>=3423 and CB-R8 excludes the finite front |
+| [CRF-R45](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r45--complete-singleton-bridge-exclusion) | wave-5 | Proved conditional on imported Barina 2^71 basin | Every legal singleton proposed to encode a nontrivial positive cycle | Corollary | corollary | `IA-R7` | CRF-R44 handles coprime rows and IA-R3.30 handles noncoprime rows |
+| [CRF-R46](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r46--universal-noncoprime-geometric-cofactor-gate) | wave-4 | Proved for every legal canonical bridge | Every legal canonical bridge on a row with gcd(n u)>1 | Corollary | corollary | `IA-R3` | The mechanical numerator factorization gives D\|F(L) only if S_d\|Delta(L) |
+| [CRF-R47](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r47--universal-coprime-bridge-laurent-polynomial) | pilot | Proved | Every legal canonical bridge in a coprime row | Equivalent realization | absorbed | `IA-R2` | RE-R3 proves the lifted-height identity and modular character formula |
+| [CRF-R48](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r48--noncoprime-block-loss-and-fourier-decomposition) | pilot | Proved | Concatenated endpoint-zero legal reduced bridges on a noncoprime row | Retained separate | independent IA code required | `IA-R3` | RT-R8 identifies the cyclic derivative but not the complete legal concatenation and cofactor theorem |
+| [CRF-R49](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r49--identical-unit-cell-defects-over-arbitrary-repeated-backgrounds) | pilot | Proved | Legal repeated backgrounds with one identical legal unit-cell defect on a nonempty proper block subset | Corollary | corollary | `IA-R3` | IA-R3.31 combines CRF-R48 loss decomposition with the Wave 4 CRF-R46 cofactor gate |
+| [CRF-R50](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r50--coprime-knight-order-endpoint-derivative) | pilot | Proved | Every coprime row | Corollary | corollary | `IA-R2` | T9 derives the complete endpoint formula and lossless criterion from the lifted-height character |
+| [CRF-R53](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r53--cyclotomic-component-gates-for-noncoprime-multi-defects) | wave-4 | Proved | CRF-R48 integral defect polynomial on a noncoprime concatenated reduced-block tuple | Corollary | corollary | `IA-R3` | CRF-R48 gives a common modular root with every homogeneous cyclotomic factor; resultant Bezout identities and the two-defect order calculation give the stated gates |
+| [CRF-R6](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r6--exact-legal-maximum-rooted-bridge-language) | wave-1 | Proved | Every legal maximum-walk rooted gap word and conversely every displayed nonnegative bridge array | Corollary | corollary | `IA-R2` | IA-R2.10 restates the exact bridge-language equivalence with the same endpoint and step constraints |
+| [CRF-R8](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r8--exact-laminar-interval-token-decomposition) | wave-1 | Proved | Every legal bridge in the CRF maximum-rooted language | Corollary | corollary | `IA-R2` | IA-R2.11 applies scalar coarea to the CRF loss and retains the interval-token boundary interpretation |
+| [RBN-R12d](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#rbn-r12d-noncoprime-operator-blocks) | pilot | Proved | Every noncoprime positive-D row | Negative boundary | independent IA code required | `IA-R3` | T10 proves by determinant and cokernel comparison that reduced D_0 blocks omit the RT sheet cofactor |
+| [RBN-R7](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#8-rbn-r7--exact-integral-repayment-quotient-and-content-test) | pilot | Proved | Every coprime positive-D row | Imported unchanged | imported dependency | `IA-R3` | The source is the candidate coprime repayment foundation |
+| [RE-R1](../../../../docs/research/integer-admissibility/resonant-extension/resonant-extension-results.md#re-r1--cyclic-obstruction-and-canonical-carry-class) | pilot | Proved | Every positive-D rooted word with 1<=u<n | Retained separate | independent IA code required | `IA-R1` | T1 and RE-R5 identify the physical and mechanical obstruction classes on the legal-bridge overlap; Section 13 preserves the full rooted-word scope |
+| [RE-R2](../../../../docs/research/integer-admissibility/resonant-extension/resonant-extension-results.md#re-r2--integral-splitting-of-triangular-monodromy) | pilot | Proved | Every positive-D rooted word with 1<=u<n | Retained separate | independent IA code required | `IA-R1` | Section 13 retains filtered integral splitting as a distinct realization with the same exact vanishing criterion |
+| [RE-R3](../../../../docs/research/integer-admissibility/resonant-extension/resonant-extension-results.md#re-r3--lifted-determinant-height-and-crf-r47-character) | pilot | Proved | Every legal canonical bridge; arithmetic criterion in coprime rows | Equivalent realization | absorbed | `IA-R2` | RE-R3 proves h_t=r_t+uL_t and identifies the CRF-R47 Laurent character including the unit 3^(u-1) |
+| [RE-R4](../../../../docs/research/integer-admissibility/resonant-extension/resonant-extension-results.md#re-r4--exact-coprime-arithmetic-quotient-and-legal-relation-lattices) | pilot | Proved | Every coprime positive-D row | Retained separate | independent IA code required | `IA-R1` | T7 proves the exact d=1 quotient identification; the finite-support relation lattices remain a separate refinement |
+| [RE-R5](../../../../docs/research/integer-admissibility/resonant-extension/resonant-extension-results.md#re-r5--integral-odd-phase-elimination-and-weighted-green-gauge) | pilot | Proved | Every legal canonical bridge rooted at an odd step | Equivalent realization | absorbed | `IA-R2` | RE-R5 proves integral gap elimination and recovers the CRF-R35 Green equation and characters |
+| [RE-R6](../../../../docs/research/integer-admissibility/resonant-extension/resonant-extension-results.md#re-r6--master-class-level-unification-and-representative-boundary) | pilot | Proved | From RE-R1--RE-R5 and CRF-R47 | Retained separate | independent IA code required | `IA-R1` | Section 13 preserves its explicit class-versus-representative boundary |
+| [RT-R1](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#2-rt-r1--functorial-cyclic-transfer-circuit) | pilot | Proved | Every nondegenerate cyclic dyadic and ternary transfer circuit | Imported unchanged | imported dependency | `IA-R1` | The source already states and proves the formalism-general contraction and Smith theorem |
+| [RT-R10](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#11-rt-r10--interval-transfer-hull-and-positive-cost-exclusion) | wave-3 | Proved for every nonnegative cyclic transfer circuit with an exact positive-weight budget | Nonnegative cyclic transfer circuits with positive integer coefficients and exact positive weights | Corollary | corollary | `IA-R4` | The dyadic or ternary radius-one specialization is already in IA-R1 and IA-R4; RT-R10 directly proves the broader arbitrary-positive-coefficient all-radius extension |
+| [RT-R11](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#12-rt-r11--first-exact-height-two-legal-loss-wall-crossing) | wave-3 | Computer-assisted proved on the declared reduced closest-row domain | Every reduced closest positive row with 2<=u_0<=306 with exhaustive short-code classification at (23 14) | Retained separate | independent IA code required | `IA-R3` | The exact finite theorem remains a named IA-R3 decoder companion and is not generalized by the symbolic closure family |
+| [RT-R12](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#13-rt-r12--lifted-cylinder-seam-factorization) | wave-3 | Proved for legal reduced-block tuples with the full-modulus statement using the positive fixed-point interpretation | Legal reduced-block tuples and their integral cylinder lifts | Corollary | corollary | `IA-R3` | The IA-R3 noncoprime-sheet refinement retains constant-seam factorization gauge invariance and the exact zero-seam full-obstruction criterion |
+| [RT-R13.1](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r131--universal-legal-carry-quantization) | wave-3 | Proved under the RT-R13 family status | Maximum-walk legal reduced blocks with z_0<u_0 in a constant-seam tuple | Corollary | corollary | `IA-R3` | The IA-R3 legal-sheet refinement retains the initial 11 cylinder residue and four-quantum carry law |
+| [RT-R13.2](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r132--four-quantum-primitive-alternative) | wave-3 | Proved under the RT-R13 family status | Cofactor-closed tuples of maximum-walk legal reduced blocks with z_0<u_0 | Corollary | corollary | `IA-R3` | The IA-R3 legal-sheet refinement retains the proper-power versus four-quantum oscillation alternative |
+| [RT-R13.3](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r133--exact-legal-envelope) | wave-3 | Proved under the RT-R13 family status | Maximum-walk legal reduced bridges with z_0<u_0 under a declared height cap | Corollary | corollary | `IA-R3` | The IA-R3 legal-sheet refinement retains the exact coordinatewise legal envelope exclusion gate and {-4 0 4} first-survivor carry alphabet |
+| [RT-R13.4](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r134--positive-lift-ceiling) | wave-3 | Proved under the RT-R13 family status with basin corollary conditional on imported verification | Positive full integer gluing of legal reduced blocks | Corollary | corollary | `IA-R3` | The IA-R3 legal-sheet refinement retains the lift ceiling coordinate bound and imported-basin exclusion |
+| [RT-R14](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#15-rt-r14--early-divergence-and-the-finite-lifted-cylinder-graph) | wave-3 | Proved for bounded-height legal reduced blocks satisfying the constant-seam equations | Bounded-height legal reduced blocks on constant seams with full-gluing refinement | Corollary | corollary | `IA-R3` | The IA-R3 legal-sheet refinement retains exact first-difference valuation logarithmic early divergence and the deterministic finite partial map |
+| [RT-R15](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#16-rt-r15--positive-top-layer-peel) | wave-3 | Proved identity under the CBR-R4 positive dense repayment | CBR-R4 positive dense repayment with its exact dyadic valuations | Retained separate | independent IA code required | `IA-R3` | The proved RT-R15.1--RT-R15.5 core remains a named IA-R3 repayment companion; conjectural absorption is excluded and recorded as IA-CJ1 |
+| [RT-R2](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#3-rt-r2--twisted-sheet-knight-intertwiner-and-cyclic-quotient) | pilot | Proved | Every positive-D row | Imported unchanged | imported dependency | `IA-R1` | The source is the candidate all-row transfer algebra |
+| [RT-R3](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#4-rt-r3--innerouter-green-factorization) | pilot | Proved | Every positive-D row in the RT sheet ring | Imported unchanged | imported dependency | `IA-R3` | The source is the candidate all-row repayment algebra |
+| [RT-R4](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#5-rt-r4--split-two-boundary-complex-and-primewise-completeness) | pilot | Proved | Every positive-D row in the RT sheet ring | Imported unchanged | imported dependency | `IA-R2` | T8 records exact split reconstruction and T4 proves the d=1 CBR boundary normalization |
+| [RT-R5](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#6-rt-r5--carry-completed-representative-transfer) | pilot | Proved | Legal bridges using WU-R4 and RT-R2 | Retained separate | independent IA code required | `IA-R2` | WU-R4 is outside the pilot and remains an explicit import |
+| [RT-R6](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#7-rt-r6--augmentationcofactor-and-periodic-carry-structure) | pilot | Proved | Unrestricted integral sheet vectors | Imported unchanged | imported dependency | `IA-R3` | The source is the candidate noncoprime augmentation and cofactor algebra |
+| [RT-R7](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#8-rt-r7--finite-pinlift-descent) | pilot | Proved | Bounded nonnegative cyclic dyadic and ternary circuits | Imported unchanged | imported dependency | `IA-R4` | The source is the candidate algorithmic descent master |
+| [RT-R7.7](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r77--positive-crt-normalization-and-affine-digit-conjugacy) | pilot | Proved | Strictly positive integral solutions of bounded RT-R7 circuits | Imported unchanged | imported dependency | `IA-R4` | Proves the positive CRT normal form and exact affine conjugacy to RT-R7's nonnegative digits |
+| [RT-R7.8](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r78--signed-defect-blocks-and-positive-cost-exclusion) | pilot | Proved | Strictly positive integral RT-R7 solutions with an exact positive-weight budget | Imported unchanged | imported dependency | `IA-R4` | Proves signed demands primitive zero-defect blocks and positive-cost exclusion |
+| [RT-R7.9](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r79--two-sided-window-pins-and-cap-based-uniqueness) | pilot | Proved | Every RT-R7 circuit with uniqueness under a nonnegative coordinate cap | Imported unchanged | imported dependency | `IA-R4` | Proves exact multi-edge elimination two-sided CRT refinement and cap-based uniqueness |
+| [RT-R8](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#9-rt-r8--sheet-boundary-is-the-crf-block-defect-derivative) | pilot | Proved | The CRF-R48 concatenated reduced-block domain | Equivalent realization | absorbed | `IA-R2` | RT-R8.1--RT-R8.2 prove the coefficient and weighted-loss derivative identities |
+| [RT-R9.1](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r91--affine-sheet-potential-normal-form) | wave-3 | Proved under the RT-R9 family status | Every integral block-defect vector satisfying the RT-R6 cofactor criterion | Corollary | corollary | `IA-R3` | The IA-R3 noncoprime-sheet refinement retains the affine sheet-potential normal form and exact gauge ambiguity |
+| [RT-R9.2](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r92--quantized-sheet-work-and-oscillation) | wave-3 | Proved under the RT-R9 family status | Every affine sheet-potential representation from RT-R9.1 | Corollary | corollary | `IA-R3` | The IA-R3 refinement retains the exact work identity oscillation wall and binary-cut equality case |
+| [RT-R9.3](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r93--boundary-work-and-binary-cut-localization) | wave-3 | Proved in the RT-R8 concatenated legal-block domain | RT-R8 concatenated legal reduced blocks whose defect vector satisfies RT-R9.1 | Corollary | corollary | `IA-R3` | The IA-R3 refinement imports IA-R2.9 and retains boundary work superlevel localization and the oriented sheet chord |
+| [RT-R9.4](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r94--bounded-carry-and-exact-short-decoder) | wave-3 | Proved under the RT-R9 family status | Height-capped cofactor-admissible legal reduced blocks with the displayed short-code inequality | Corollary | corollary | `IA-R3` | The IA-R3 legal-sheet refinement retains the carry cap centered-code decoder potential integration and constant-intercept test |
+
+## Canonical-To-Source View
+
+### `IA-R1`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| RE-R1 | Retained separate | independent IA code required | Foundation |
+| RE-R2 | Retained separate | independent IA code required | Representative refinement |
+| RE-R4 | Retained separate | independent IA code required | Foundation |
+| RE-R6 | Retained separate | independent IA code required | Negative boundary |
+| RT-R1 | Imported unchanged | imported dependency | Foundation |
+| RT-R2 | Imported unchanged | imported dependency | Foundation |
+
+### `IA-R2`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CBR-R2 | Retained separate | independent IA code required | Representative refinement |
+| CBR-R3 | Retained separate | independent IA code required | Representative refinement |
+| CRF-R35 | Equivalent realization | absorbed | Representative refinement |
+| CRF-R47 | Equivalent realization | absorbed | Translation |
+| CRF-R50 | Corollary | corollary | Translation |
+| CRF-R6 | Corollary | corollary | Translation |
+| CRF-R8 | Corollary | corollary | Representative refinement |
+| RE-R3 | Equivalent realization | absorbed | Translation |
+| RE-R5 | Equivalent realization | absorbed | Translation |
+| RT-R4 | Imported unchanged | imported dependency | Translation |
+| RT-R5 | Retained separate | independent IA code required | Representative refinement |
+| RT-R8 | Equivalent realization | absorbed | Translation |
+
+### `IA-R3`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CBR-R4 | Retained separate | independent IA code required | Representative refinement |
+| CRF-R42 | Corollary | corollary | Exclusion corollary |
+| CRF-R46 | Corollary | corollary | Foundation |
+| CRF-R48 | Retained separate | independent IA code required | Representative refinement |
+| CRF-R49 | Corollary | corollary | Exclusion corollary |
+| CRF-R53 | Corollary | corollary | Representative refinement |
+| RBN-R12d | Negative boundary | independent IA code required | Negative boundary |
+| RBN-R7 | Imported unchanged | imported dependency | Foundation |
+| RT-R11 | Retained separate | independent IA code required | Negative boundary |
+| RT-R12 | Corollary | corollary | Translation |
+| RT-R13.1 | Corollary | corollary | Representative refinement |
+| RT-R13.2 | Corollary | corollary | Exclusion corollary |
+| RT-R13.3 | Corollary | corollary | Exclusion corollary |
+| RT-R13.4 | Corollary | corollary | Exclusion corollary |
+| RT-R14 | Corollary | corollary | Representative refinement |
+| RT-R15 | Retained separate | independent IA code required | Representative refinement |
+| RT-R3 | Imported unchanged | imported dependency | Foundation |
+| RT-R6 | Imported unchanged | imported dependency | Negative boundary |
+| RT-R9.1 | Corollary | corollary | Foundation |
+| RT-R9.2 | Corollary | corollary | Exclusion corollary |
+| RT-R9.3 | Corollary | corollary | Exclusion corollary |
+| RT-R9.4 | Corollary | corollary | Translation |
+
+### `IA-R4`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CBR-R16.1 | Corollary | corollary | Translation |
+| CBR-R16.2 | Corollary | corollary | Translation |
+| CBR-R16.3 | Corollary | corollary | Representative refinement |
+| CBR-R16.4 | Corollary | corollary | Exclusion corollary |
+| CBR-R17.1 | Corollary | corollary | Exclusion corollary |
+| CBR-R17.2 | Corollary | corollary | Representative refinement |
+| CBR-R17.3 | Corollary | corollary | Exclusion corollary |
+| CBR-R17.4 | Corollary | corollary | Negative boundary |
+| CBR-R17.5 | Corollary | corollary | Translation |
+| CBR-R17.6 | Corollary | corollary | Exclusion corollary |
+| RT-R10 | Corollary | corollary | Exclusion corollary |
+| RT-R7 | Imported unchanged | imported dependency | Foundation |
+| RT-R7.7 | Imported unchanged | imported dependency | Translation |
+| RT-R7.8 | Imported unchanged | imported dependency | Exclusion corollary |
+| RT-R7.9 | Imported unchanged | imported dependency | Translation |
+
+### `IA-R5`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CBR-C2 | Negative boundary | independent IA code required | Negative boundary |
+| CBR-R13 | Retained separate | independent IA code required | Foundation |
+| CBR-R14 | Retained separate | independent IA code required | Representative refinement |
+| CBR-R18.1 | Corollary | corollary | Exclusion corollary |
+| CBR-R18.2 | Corollary | corollary | Exclusion corollary |
+| CBR-R18.3 | Retained separate | independent IA code required | Exclusion corollary |
+| CBR-R18.4 | Retained separate | independent IA code required | Exclusion corollary |
+| CBR-R18.5 | Corollary | corollary | Exclusion corollary |
+| CBR-R19.1 | Corollary | corollary | Exclusion corollary |
+| CBR-R19.2 | Corollary | corollary | Exclusion corollary |
+| CBR-R19.3 | Corollary | corollary | Exclusion corollary |
+| CBR-R19.4 | Corollary | corollary | Exclusion corollary |
+| CBR-R5 | Retained separate | independent IA code required | Foundation |
+| CBR-R6 | Retained separate | independent IA code required | Representative refinement |
+| CBR-R7 | Corollary | corollary | Representative refinement |
+| CBR-R8 | Retained separate | independent IA code required | Exclusion corollary |
+| CBR-R9 | Retained separate | independent IA code required | Translation |
+
+### `IA-R6`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CBR-R10 | Corollary | corollary | Foundation |
+| CBR-R11 | Corollary | corollary | Representative refinement |
+| CBR-R12 | Corollary | corollary | Exclusion corollary |
+| CBR-R15 | Corollary | corollary | Exclusion corollary |
+
+### `IA-R7`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| AB-R5 | Imported unchanged | imported dependency | Foundation |
+| AB-R6 | Imported unchanged | imported dependency | Foundation |
+| AB-R7 | Imported unchanged | imported dependency | Foundation |
+| AB-R8 | Imported unchanged | imported dependency | Foundation |
+| CB-R8 | Imported unchanged | imported dependency | Exclusion corollary |
+| CC-R11 | Imported unchanged | imported dependency | Foundation |
+| CRF-F5 | Corollary | corollary | Foundation |
+| CRF-F6 | Corollary | corollary | Representative refinement |
+| CRF-F7 | Corollary | corollary | Exclusion corollary |
+| CRF-R34 | Corollary | corollary | Translation |
+| CRF-R37 | Corollary | corollary | Translation |
+| CRF-R38 | Corollary | corollary | Translation |
+| CRF-R39 | Corollary | corollary | Representative refinement |
+| CRF-R40 | Corollary | corollary | Exclusion corollary |
+| CRF-R41 | Corollary | corollary | Representative refinement |
+| CRF-R43 | Corollary | corollary | Exclusion corollary |
+| CRF-R44 | Corollary | corollary | Exclusion corollary |
+| CRF-R45 | Corollary | corollary | Exclusion corollary |
+
+## Independent IA-Code Promotion Queue
+
+These reviewed live results are not yet wholly absorbed or proved
+corollaries. Each requires an independent stable `IA-R*` statement before
+the provenance blocks can be removed from the canonical results file.
+
+| Source | Current association | Role | Retained content/debt |
+|---|---|---|---|
+| CBR-C2 | `IA-R5` | Negative boundary | IA-R5 canonical boundary records that the universal strict span-pin implication is false on the exact declared finite domain |
+| CBR-R13 | `IA-R5` | Foundation | IA-R5.4 retains the exact span-area budget used by IA-R4 and closest-row localization; the full rearrangement hierarchy remains canonical in CBR-R13 |
+| CBR-R14 | `IA-R5` | Representative refinement | IA-R5.4 records the adjacent CRT pins; divisibility costs neutral-segment restrictions and low-height motifs remain canonical in CBR-R14 |
+| CBR-R18.3 | `IA-R5` | Exclusion corollary | IA-R5.7 and IA-R5.6 supply its two inputs but the explicit baseline and E_2 E_3 cost inequalities remain canonical in CBR-R18.3 |
+| CBR-R18.4 | `IA-R5` | Exclusion corollary | The IA-R5 proof imports the exact three-level incidence inequality while its transition-count statement remains canonical in CBR-R18.4 |
+| CBR-R2 | `IA-R2` | Representative refinement | T4 and T8 prove the d=1 boundary class and wrap normalization; the legality decoder remains separate |
+| CBR-R3 | `IA-R2` | Representative refinement | Candidate legal-geometry corollaries require the CBR-R2 decoded representative |
+| CBR-R4 | `IA-R3` | Representative refinement | The IA-R3 companion register retains CBR-R4 wholly unchanged because its positivity orbit and least-period conclusions are not abstract RT consequences |
+| CBR-R5 | `IA-R5` | Foundation | IA-R5.1 retains the recurrence and gap divisibility used downstream; the full norm packing and asymptotic plateau-rank bounds remain canonical in CBR-R5 |
+| CBR-R6 | `IA-R5` | Representative refinement | The weighted Fourier energy and boundary-work identities use a distinct analytic mechanism and are retained as a canonical companion |
+| CBR-R8 | `IA-R5` | Exclusion corollary | The row-uniform complexity theorem remains a canonical quantitative companion with its imported Gouillon constant |
+| CBR-R9 | `IA-R5` | Translation | IA-R5.4--IA-R5.6 retain the contracted circuit determinant Smith form and pins; the exact low-height normal forms gcd restriction and signed closure remain canonical in CBR-R9 |
+| CRF-R48 | `IA-R3` | Representative refinement | RT-R8 identifies the cyclic derivative but not the complete legal concatenation and cofactor theorem |
+| RBN-R12d | `IA-R3` | Negative boundary | T10 proves by determinant and cokernel comparison that reduced D_0 blocks omit the RT sheet cofactor |
+| RE-R1 | `IA-R1` | Foundation | T1 and RE-R5 identify the physical and mechanical obstruction classes on the legal-bridge overlap; Section 13 preserves the full rooted-word scope |
+| RE-R2 | `IA-R1` | Representative refinement | Section 13 retains filtered integral splitting as a distinct realization with the same exact vanishing criterion |
+| RE-R4 | `IA-R1` | Foundation | T7 proves the exact d=1 quotient identification; the finite-support relation lattices remain a separate refinement |
+| RE-R6 | `IA-R1` | Negative boundary | Section 13 preserves its explicit class-versus-representative boundary |
+| RT-R11 | `IA-R3` | Negative boundary | The exact finite theorem remains a named IA-R3 decoder companion and is not generalized by the symbolic closure family |
+| RT-R15 | `IA-R3` | Representative refinement | The proved RT-R15.1--RT-R15.5 core remains a named IA-R3 repayment companion; conjectural absorption is excluded and recorded as IA-CJ1 |
+| RT-R5 | `IA-R2` | Representative refinement | WU-R4 is outside the pilot and remains an explicit import |
+
+## Historical-Reference Routing
+
+No reviewed result through Wave 5 is currently classified historical-only.

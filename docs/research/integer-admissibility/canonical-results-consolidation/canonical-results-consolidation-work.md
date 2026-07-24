@@ -391,3 +391,22 @@ new canonical family: rank-zero and all-row singleton exclusion are not
 implied by IA-R1--IA-R6 plus a natural connector. Proposed IA-R7 must retain
 the necessary-filter status of the Knight polynomial and resultant steps and
 the imported-basin condition on the complete coprime and all-row exclusions.
+
+## Entry 17: Canonical Presentation Boundary And Independent-Code Audit
+
+**Status: policy and IA-code allocation complete 2026-07-24; theorem drafting
+and provenance removal pending.**
+
+The canonical file currently duplicates provenance through companion
+registers and its source-map table. The new governing boundary moves those
+relations to one generated crosswalk. Every live verified statement that is
+not wholly absorbed or a proved corollary now requires its own IA code;
+historical-only results retain their source codes in a separate reference
+file.
+
+The unified audit covers 94 disposed theorem labels and finds 21 live
+independent results. IA-R8--IA-R28 are allocated to those statements in
+dependency order, while IA-R7 remains allocated to Wave 5 rank-zero and
+singleton exclusion. No reviewed result through Wave 5 is historical-only.
+The empirical population remains deferred to a separate second pass after
+the theoretical canonical set is complete.

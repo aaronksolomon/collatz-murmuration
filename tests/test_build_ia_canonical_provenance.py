@@ -1,0 +1,31 @@
+from pathlib import Path
+
+from tools.build_ia_canonical_provenance import load_workspace, render
+
+ROOT = Path(__file__).resolve().parents[1]
+WORKSPACE = ROOT / "docs/research/integer-admissibility/canonical-results-consolidation"
+
+
+def test_unified_crosswalk_has_unique_coverage_and_promotion_queue() -> None:
+    rows = load_workspace(WORKSPACE, ROOT)
+    labels = [row.source_result for row in rows]
+    assert len(labels) == len(set(labels)) == 94
+
+    queue = [row for row in rows if row.promotion_class == "independent IA code required"]
+    assert len(queue) == 21
+    assert {row.source_result for row in queue} >= {
+        "RE-R1",
+        "CBR-R4",
+        "RBN-R12d",
+        "RT-R11",
+        "RT-R15",
+    }
+
+
+def test_generated_crosswalk_has_bidirectional_and_historical_views() -> None:
+    rendered = render(load_workspace(WORKSPACE, ROOT))
+    assert "## Source-To-Canonical View" in rendered
+    assert "## Canonical-To-Source View" in rendered
+    assert "## Independent IA-Code Promotion Queue" in rendered
+    assert "## Historical-Reference Routing" in rendered
+    assert "No reviewed result through Wave 5 is currently classified historical-only." in rendered

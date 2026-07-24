@@ -59,6 +59,29 @@ The target must follow
 claim needs a stable label, exact status, complete hypotheses, a checkable
 derivation, and a precise scope boundary.
 
+Every verified result retained for live mathematical use must receive a
+stable `IA-R*` code unless its complete statement is proved equivalent to or
+a corollary of another canonical IA result. A partial absorption does not
+remove the need for an IA code for the surviving independent statement.
+Results deliberately classified as historical or diagnostic only retain
+their source codes in `ia-historical-result-reference.md` and do not appear
+as live canonical theorem dependencies.
+
+Promotion history, source-to-canonical relations, and disposition rationale
+belong in the generated
+`canonical-results-consolidation/canonical-provenance-crosswalk.md`, not in
+the canonical results file. The canonical file may retain exact theorem
+dependencies needed for a standalone proof, but not companion registers,
+promotion narratives, or source-map tables.
+
+The consolidation runs in two passes. Pass 1 completes the verified
+theoretical canonical set, including exact computer-assisted proofs on their
+fully declared finite domains. Pass 2 begins only after the theoretical file
+and provenance crosswalk are complete; it reviews empirical-results files
+into a separate canonical empirical artifact. Finite observations, sampled
+patterns, and exploratory panels never enter the theoretical canonical file
+or a theorem dependency chain.
+
 Canonical admission is restricted to statuses `Proved`, `Imported proved`,
 and `Computer-assisted proved`, including proved implications whose
 conditions are explicit. If a source heading combines a proved identity with
@@ -300,6 +323,20 @@ govern what is mathematically canonical for the full program.
 Promotion is complete only when every reviewed source label has a disposition,
 every claimed compression has a proof, the canonical file is independently
 readable, and its open boundary agrees with the surviving IA debts.
+
+## 9.1 Deferred Pass 2 — Canonical Empirical Review
+
+- [ ] Begin only after theoretical disposition coverage, canonical theorem
+  coding, provenance extraction, and proof validation are complete.
+- [ ] Review the 22 tracked empirical labels separately from theorem
+  dispositions.
+- [ ] Promote only durable program-shaping empirical findings with exact
+  finite or sampled domain, arithmetic model, raw artifacts, reproducibility
+  command, and scope boundary.
+- [ ] Write promoted findings to a separate canonical empirical-results file;
+  do not place them in `ia-canonical-results.md`.
+- [ ] Confirm mechanically that no empirical label is cited in a theoretical
+  proof dependency.
 
 ## 10. Current Completion Sequence After Wave 2
 

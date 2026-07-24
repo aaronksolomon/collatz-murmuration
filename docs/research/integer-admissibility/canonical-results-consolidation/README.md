@@ -19,6 +19,11 @@ targets only until their translation lemmas and compact proofs pass review.
 
 - [`canonical-results-consolidation-work.md`](./canonical-results-consolidation-work.md)
   — append-only audit and derivation ledger.
+- [`canonical-provenance-crosswalk.md`](./canonical-provenance-crosswalk.md)
+  — generated unified source-to-canonical, canonical-to-source, independent
+  IA-code queue, and historical-routing views through all audited waves.
+- [`independent-result-promotion-audit.md`](./independent-result-promotion-audit.md)
+  — reviewed IA-R8--IA-R28 allocation for the 21 live independent results.
 - [`pilot-crosswalk.md`](./pilot-crosswalk.md) — active bidirectional source
   inventory and proposed four-family grouping.
 - [`pilot-translation-audit.md`](./pilot-translation-audit.md) — canonical
