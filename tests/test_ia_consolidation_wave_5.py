@@ -27,7 +27,9 @@ def test_wave_5_has_exact_dependency_closed_population() -> None:
         rows = list(csv.DictReader(handle))
     assert {row["source_result"] for row in rows} == EXPECTED
     assert len(rows) == len(EXPECTED)
-    assert {row["canonical_target"] for row in rows} == {"IA-R7"}
+    assert {row["canonical_target"] for row in rows} == {
+        "family:rank-zero-singleton-exclusion"
+    }
     for row in rows:
         source = ROOT / row["source_path"]
         assert row["source_anchor"] in _anchors(source.read_text(encoding="utf-8"))

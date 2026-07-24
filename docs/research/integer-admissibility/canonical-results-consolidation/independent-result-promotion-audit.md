@@ -2,46 +2,60 @@
 
 Date: 2026-07-24
 
-Status: reviewed code allocation; statements not admitted until drafted and
-validated in the canonical results file
+Status: reviewed unnumbered promotion queue; final family clustering and
+dependency-ordered numbering wait on complete theoretical coverage
 
 The unified provenance crosswalk identifies 21 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
-of IA-R1--IA-R6. Under the governing promotion rule, each requires its own
-stable IA result code. IA-R7 remains allocated to the audited rank-zero and
-singleton-exclusion family from Wave 5.
+of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
+this does not imply 21 new top-level result families. A result may become a
+decimal member of a cohesive family or, when genuinely independent, a
+standalone top-level result.
 
-The following allocation preserves dependency order and keeps related
-representative, quantitative, and finite-boundary results adjacent:
+The earlier provisional IA-R8--IA-R28 allocation is withdrawn. The audited
+rank-zero and singleton-exclusion family from Wave 5 is likewise retained
+under an unnumbered semantic token rather than reserving IA-R7. Final codes
+will be assigned once the complete theoretical disposition map can be
+clustered by semantic cohesion and topologically ordered from foundations to
+dependent exclusions.
 
-| Proposed IA code | Source result | Canonical role | Why it remains independent |
-|---|---|---|---|
-| IA-R8 | RE-R1 | Rooted obstruction and bounded carry | IA-R1 does not preserve the distinguished bounded carry representative |
-| IA-R9 | RE-R2 | Filtered integral monodromy splitting | The filtered splitting parameter is not a transfer-circuit corollary |
-| IA-R10 | RE-R4 | Coprime relation lattices | IA-R1.6 identifies the quotient but not the finite-support legal relation lattices |
-| IA-R11 | RE-R6 | Class-level unification boundary | The class-versus-representative theorem remains a live negative boundary |
-| IA-R12 | RT-R5 | Carry-completed representative transfer | Sign, support, locality, and weighted carry data are not preserved by IA-R2's abstract boundary |
-| IA-R13 | CRF-R48 | Legal block-loss and Fourier decomposition | IA-R2/IA-R3 use its derivative and cofactor consequences but not its full legal concatenation theorem |
-| IA-R14 | CBR-R2 | Canonical boundary reconstruction and legality | Valuation, primitive content, and legality decoding are representative properties |
-| IA-R15 | CBR-R3 | Nested legal layers and Green ledgers | The full coarea and two-ledger geometry exceeds IA-R2's compressed statement |
-| IA-R16 | CBR-R4 | Positive full-support repayment | Positivity, orbit recovery, and least-period full support are not abstract repayment consequences |
-| IA-R17 | CBR-R5 | All-gap packing and plateau-rank obstruction | IA-R5 imports only part of the norm-packing theorem |
-| IA-R18 | CBR-R6 | Repayment Fourier energy | This is a distinct analytic high-rank/sign-changing mechanism |
-| IA-R19 | CBR-R8 | Row-uniform boundary complexity | The theorem retains its explicit Gouillon constants and unit-free scope |
-| IA-R20 | CBR-R9 | Low-height normal forms and contraction | IA-R5 absorbs the contracted circuit but not the complete alphabets and signed closure |
-| IA-R21 | CBR-R13 | Span-area rearrangement hierarchy | IA-R5 uses the budget but not the full rearrangement and amplitude hierarchy |
-| IA-R22 | CBR-R14 | CRT amplitude and neutral-segment restrictions | The source-alphabet and motif conclusions are not RT pin-descent corollaries |
-| IA-R23 | CBR-R18.3 | Baseline-span and divisibility cost | This reusable quantitative inequality is an imported premise of IA-R5 |
-| IA-R24 | CBR-R18.4 | Three-level area--pin incidence | This reusable incidence theorem is an imported premise of IA-R5 |
-| IA-R25 | RBN-R12d | Folded-operator negative boundary | The distinct cokernel proves that the reduced folded operator is not the full sheet theorem |
-| IA-R26 | CBR-C2 | Exact span--pin counterexample boundary | The exact computer-assisted counterexamples remain a live architectural boundary |
-| IA-R27 | RT-R11 | Exact height-two legal-loss wall crossing | Its finite certificate and first-crossing claim are not symbolic decoder corollaries |
-| IA-R28 | RT-R15 | Positive top-layer peel identity | The proved peel identity is independent; conjectural absorption remains excluded |
+## Flat Promotion Map
 
-## Admission Rule
+The dependency tier is provisional ordering metadata, not a theorem status:
 
-This table allocates codes but does not itself promote theorem statements.
-Each code becomes canonical only when `ia-canonical-results.md` contains:
+1. foundational algebra or an architectural boundary;
+2. legal representative geometry and translation;
+3. repayment, sheet, complexity, or localization refinement;
+4. finite or multiscale consequence.
+
+| Source result | Provisional semantic family | Tier | Principal prerequisites | Why independently citable content remains |
+|---|---|---:|---|---|
+| RE-R1 | rooted-obstruction-and-carry | 1 | cyclic extension foundation | IA-R1 does not preserve the distinguished bounded carry representative |
+| RE-R2 | integral-monodromy | 1 | RE-R1 | The filtered splitting parameter is not a transfer-circuit corollary |
+| RE-R4 | finite-relation-lattices | 1 | RE-R1--RE-R3 | IA-R1.6 identifies the quotient but not the finite-support legal relation lattices |
+| RE-R6 | class-representative-boundaries | 1 | RE-R1--RE-R5 | The class-versus-representative theorem remains a live negative boundary |
+| RT-R5 | representative-transfer | 2 | IA-R1; RT-R1--RT-R4 | Sign, support, locality, and weighted carry data are not preserved by IA-R2's abstract boundary |
+| CBR-R2 | legal-boundary-reconstruction | 2 | CRF-R35; RT-R3--RT-R5 | Valuation, primitive content, and legality decoding are representative properties |
+| CBR-R3 | legal-boundary-reconstruction | 2 | CBR-R2; RBN-R7 | The full coarea and two-ledger geometry exceeds IA-R2's compressed statement |
+| CRF-R48 | noncoprime-sheet-algebra | 2 | CRF-R47; RT-R2 | IA-R2/IA-R3 use derivative and cofactor consequences but not the full legal concatenation theorem |
+| CBR-R4 | integral-repayment | 3 | CBR-R2--CBR-R3; RBN-R7 | Positivity, orbit recovery, and least-period full support are not abstract repayment consequences |
+| CBR-R5 | repayment-complexity | 3 | CBR-R3--CBR-R4 | IA-R5 imports only part of the norm-packing and plateau-rank theorem |
+| CBR-R6 | repayment-complexity | 3 | CBR-R3--CBR-R4 | Repayment Fourier energy is a distinct analytic high-rank/sign-changing mechanism |
+| CBR-R8 | quantitative-boundary-complexity | 3 | CBR-R2--CBR-R4; Gouillon import | The theorem retains explicit Gouillon constants and unit-free scope |
+| CBR-R9 | low-height-localization | 3 | CBR-R2--CBR-R7 | IA-R5 absorbs the contracted circuit but not the complete alphabets and signed closure |
+| CBR-R13 | low-height-localization | 3 | CBR-R9--CBR-R12 | IA-R5 uses the budget but not the full rearrangement and amplitude hierarchy |
+| CBR-R14 | low-height-localization | 3 | CBR-R9--CBR-R13 | The source-alphabet and motif conclusions are not RT pin-descent corollaries |
+| CBR-R18.3 | low-height-localization | 3 | CBR-R13--CBR-R17 | This reusable quantitative inequality is an imported premise of IA-R5 |
+| CBR-R18.4 | low-height-localization | 3 | CBR-R13--CBR-R17 | This reusable incidence theorem is an imported premise of IA-R5 |
+| RBN-R12d | noncoprime-sheet-algebra | 3 | RBN-R12a--RBN-R12c | Its distinct cokernel proves that the reduced folded operator is not the full sheet theorem |
+| CBR-C2 | architectural-negative-boundaries | 4 | CBR-R9--CBR-R18 | Exact computer-assisted counterexamples constrain the span--pin architecture |
+| RT-R11 | legal-seam-dynamics | 4 | RT-R9--RT-R10 | Its finite certificate and first-crossing claim are not symbolic decoder corollaries |
+| RT-R15 | multiscale-repayment | 4 | RT-R12--RT-R14 | The proved peel identity is independent; conjectural absorption remains excluded |
+
+## Admission And Numbering Rule
+
+This map does not promote theorem statements or reserve result numbers. Each
+entry becomes canonical only when `ia-canonical-results.md` contains:
 
 1. the exact verified status;
 2. complete hypotheses and conclusion;
@@ -50,9 +64,21 @@ Each code becomes canonical only when `ia-canonical-results.md` contains:
 4. a scope boundary; and
 5. no conjectural consequence.
 
-After all 21 statements are admitted, the companion registers, promotion
-narrative, imported-foundation roster, and source-map table can be removed
-from the canonical results file. Their provenance remains in
+After all theoretical labels have dispositions:
+
+1. cluster the full map by semantic cohesion;
+2. construct the family dependency DAG;
+3. order families and children from foundations to dependent consequences;
+4. assign `IA-Rk` to each cohesive family or standalone theorem;
+5. assign `IA-Rk.x` to independently citable results inside a family; and
+6. check reciprocal minimality again before admission.
+
+Before decimal result codes are introduced, canonical display equations must
+move from the ambiguous `IA-Rk.x` form to `IA-EQk.x`.
+
+Once every live statement has canonical coverage, the companion registers,
+promotion narrative, imported-foundation roster, and source-map table can be
+removed from the canonical results file. Their provenance remains in
 `canonical-provenance-crosswalk.md`.
 
 No reviewed result through Wave 5 is routed to the historical-reference file.

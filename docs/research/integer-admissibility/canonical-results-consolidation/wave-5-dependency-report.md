@@ -3,7 +3,7 @@
 Date: 2026-07-23
 
 Status: eighteen-label rank-zero and singleton exclusion audit complete;
-proposed IA-R7 drafting pending
+unnumbered canonical-family drafting pending
 
 Wave 5 closes the rank-zero and complete singleton-exclusion chain. It
 contains AB-R5--AB-R8, CC-R11, CB-R8, CRF-F5--CRF-F7, CRF-R34,
@@ -39,7 +39,7 @@ theorem dependency.
 
 ## Reciprocal Minimality
 
-Wave 5 justifies a new canonical family, proposed as IA-R7. IA-R1--IA-R6
+Wave 5 justifies a new canonical family. IA-R1--IA-R6
 provide obstruction, bridge geometry, repayment, positive circuits,
 low-height localization, and chord arithmetic, but none implies either the
 rank-zero exclusion or the complete singleton exclusion. The missing content
@@ -47,13 +47,18 @@ is not a natural decimal connector: it is the distinct Knight
 one-defect-to-resultant architecture plus a finite-front discharge.
 
 AB-R5--AB-R8, CC-R11, CB-R8, and the imported Knight theorems remain named
-foundations rather than being relabeled as IA results. IA-R7 should compress
+foundations rather than being relabeled as IA results. The eventual canonical
+family should compress
 CRF-F5--CRF-F7 and CRF-R34/CRF-R37--CRF-R45 into:
 
 1. a rank-zero exclusion;
 2. a coprime singleton polynomial/resultant chain with exact constants;
 3. the conditional complete coprime singleton exclusion; and
 4. the all-row singleton corollary using IA-R3.30.
+
+No result number is reserved at this stage. The family carries the semantic
+token `family:rank-zero-singleton-exclusion` until the complete theoretical
+map is clustered and ordered.
 
 ## Exact Boundary
 

@@ -67,6 +67,29 @@ Results deliberately classified as historical or diagnostic only retain
 their source codes in `ia-historical-result-reference.md` and do not appear
 as live canonical theorem dependencies.
 
+Final canonical numbering is assigned only after the complete theoretical
+disposition map exists. The map first records semantic family affinity and
+theorem dependencies without reserving numbers. At finalization:
+
+- `IA-Rk` names one cohesive theorem family or one genuinely standalone
+  result;
+- `IA-Rk.x` names an independently citable verified result within that
+  family; and
+- the top-level families and their children are ordered from foundations and
+  basic translations toward dependent geometry, arithmetic, and exclusions.
+
+Number proximity alone never supplies a dependency or an absorption claim.
+Existing IA-R1--IA-R6 remain stable while the survey tests their final family
+boundaries. No IA-R7 or later code is reserved before the flat map is
+complete and topologically clustered.
+
+The current display-equation tags use forms such as `IA-R3.29`, which would
+collide with the decimal result namespace. Before the first decimal theorem
+code is admitted, migrate canonical display equations to the separate
+`IA-EQk.x` namespace and mechanically verify all references. Until that
+migration, existing equation tags retain their present referents and must not
+be interpreted as theorem codes.
+
 Promotion history, source-to-canonical relations, and disposition rationale
 belong in the generated
 `canonical-results-consolidation/canonical-provenance-crosswalk.md`, not in
@@ -145,7 +168,9 @@ Use at least these fields in the audit and final source map:
 | Exact source status | Repository-standard theorem status copied from the source. |
 | Source scope | Row domain and all coprime, legal, admissible, least-period, height, or finite-domain hypotheses. |
 | Canonical disposition | Imported unchanged, equivalent realization, corollary, retained separate, historical/diagnostic, or negative boundary. |
-| Canonical target | Proposed or accepted `IA-R*` theorem/subresult, or an explicit reason no target exists. |
+| Semantic family | Unnumbered cohesive family, standalone-result candidate, or historical-reference route. |
+| Dependencies | Stable source or admitted canonical results needed by the complete statement. |
+| Canonical target | Accepted `IA-R*` theorem/subresult only after final numbering, otherwise an unnumbered semantic-family token or an explicit reason no target exists. |
 | Relation proof | Section, equation, or audit note proving equivalence or implication; never merely “same formalism.” |
 | Dependency role | Foundation, translation, representative refinement, exclusion corollary, negative boundary, or unused in the pilot. |
 | Notes | Normalization, unit, reversal, root, order, or status caveats. |
@@ -380,13 +405,16 @@ post-baseline delta wave.
 - [x] Audit the dependency-closed rank-zero and singleton-exclusion Wave 5:
   AB-R5--AB-R8, CC-R11, CB-R8, CRF-F5--CRF-F7, CRF-R34,
   CRF-R37--CRF-R41, and CRF-R43--CRF-R45.
-- [ ] Draft proposed IA-R7 only after retaining the necessary-filter status
-  of the Knight/resultant chain and the imported-basin condition on
-  CRF-R44--CRF-R45.
+- [ ] Draft the unnumbered rank-zero and singleton-exclusion family only
+  after retaining the necessary-filter status of the Knight/resultant chain
+  and the imported-basin condition on CRF-R44--CRF-R45; assign its final
+  result number only after the full theoretical map is clustered.
 - [ ] Survey the remaining selector, prime-local, wall-unification,
   word-floor, historical, diagnostic, and negative results.
 - [ ] Give every stable theorem label exactly one disposition, including a
   reason for every historical/diagnostic or negative-boundary placement.
+- [ ] Record an unnumbered semantic-family affinity and explicit dependency
+  set for every live independent result while its source proof is open.
 - [ ] Confirm mechanically that the union of all disposition waves equals the
   current stable-label inventory.
 
@@ -425,6 +453,12 @@ unresolved members.
 - [ ] Reconsider the provisional IA-R1--IA-R6 partition after the full survey;
   add or refactor an `IA-R*` family only when it gives genuine semantic
   compression.
+- [ ] Cluster the complete flat theoretical map by semantic cohesion, then
+  topologically order families and independently citable decimal subresults
+  from foundations to advanced consequences before assigning any new code.
+- [ ] Migrate display equations from the ambiguous `IA-Rk.x` form to
+  `IA-EQk.x` and verify every equation reference before decimal result labels
+  are introduced.
 - [ ] Prefer absorbing earlier work as direct corollaries of the smallest
   adequate canonical family. Add a new canonical family only when the
   reciprocal minimality audit rules out an existing result plus a natural

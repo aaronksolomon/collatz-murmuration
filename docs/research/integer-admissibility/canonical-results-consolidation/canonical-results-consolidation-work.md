@@ -410,3 +410,27 @@ dependency order, while IA-R7 remains allocated to Wave 5 rank-zero and
 singleton exclusion. No reviewed result through Wave 5 is historical-only.
 The empirical population remains deferred to a separate second pass after
 the theoretical canonical set is complete.
+
+## Entry 18: Grouped Dependency-Ordered Numbering Policy
+
+**Status: accepted 2026-07-24; Entry 17's provisional IA-R7--IA-R28
+allocations withdrawn before theorem admission.**
+
+Canonical numbering now follows the completed semantic and dependency map
+rather than the order in which sources were reviewed. A top-level `IA-Rk`
+will name one cohesive theorem family or one genuinely standalone theorem;
+independently citable members of a family will use `IA-Rk.x`. Families and
+children will be topologically ordered from foundations and basic
+translations toward dependent geometry, arithmetic, and exclusions.
+
+The 21 reviewed live independent statements remain in an unnumbered flat
+promotion map with provisional family affinity, dependency tier, and
+prerequisites. Wave 5's rank-zero and singleton-exclusion family likewise
+uses the semantic token `family:rank-zero-singleton-exclusion`. No IA-R7 or
+later number is reserved while 211 theoretical labels remain unresolved.
+
+The existing `IA-Rk.x` display-equation tags conflict with the decimal result
+namespace. Before decimal theorem codes are admitted, equation tags will move
+mechanically to `IA-EQk.x` and all references will be checked. This policy
+change does not alter any proved statement, existing IA-R1--IA-R6 label, or
+source disposition.

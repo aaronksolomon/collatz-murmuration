@@ -28,4 +28,5 @@ def test_generated_crosswalk_has_bidirectional_and_historical_views() -> None:
     assert "## Canonical-To-Source View" in rendered
     assert "## Independent IA-Code Promotion Queue" in rendered
     assert "## Historical-Reference Routing" in rendered
+    assert "assigned only after the complete theoretical" in rendered
     assert "No reviewed result through Wave 5 is currently classified historical-only." in rendered
