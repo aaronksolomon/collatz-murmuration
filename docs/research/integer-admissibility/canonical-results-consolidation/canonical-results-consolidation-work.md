@@ -378,3 +378,16 @@ exclusion, and the CRF-R53 cyclotomic component and two-defect scalar gates.
 The CRF-R49 pilot row is dependency closed and now points to IA-R3.31.
 CRF-R46 and CRF-R53 remain explicitly necessary conditions rather than
 general exclusions.
+
+## Entry 16: Rank-Zero And Singleton Wave 5 Audit
+
+**Status: eighteen-label dependency and minimality audit complete 2026-07-23;
+IA-R7 drafting pending.**
+
+Wave 5 closes AB-R5--AB-R8, CC-R11, CB-R8, CRF-F5--CRF-F7, CRF-R34,
+CRF-R37--CRF-R41, and CRF-R43--CRF-R45 against the already admitted
+noncoprime singleton exclusion IA-R3.30. The reciprocal audit finds a genuine
+new canonical family: rank-zero and all-row singleton exclusion are not
+implied by IA-R1--IA-R6 plus a natural connector. Proposed IA-R7 must retain
+the necessary-filter status of the Knight polynomial and resultant steps and
+the imported-basin condition on the complete coprime and all-row exclusions.

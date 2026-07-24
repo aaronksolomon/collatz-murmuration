@@ -340,6 +340,12 @@ post-baseline delta wave.
   cyclotomic necessary gates into general exclusions.
 - [ ] Survey the remaining quantitative, complexity, finite-exclusion, and
   external-import inputs without weakening their numerical or logical scope.
+- [x] Audit the dependency-closed rank-zero and singleton-exclusion Wave 5:
+  AB-R5--AB-R8, CC-R11, CB-R8, CRF-F5--CRF-F7, CRF-R34,
+  CRF-R37--CRF-R41, and CRF-R43--CRF-R45.
+- [ ] Draft proposed IA-R7 only after retaining the necessary-filter status
+  of the Knight/resultant chain and the imported-basin condition on
+  CRF-R44--CRF-R45.
 - [ ] Survey the remaining selector, prime-local, wall-unification,
   word-floor, historical, diagnostic, and negative results.
 - [ ] Give every stable theorem label exactly one disposition, including a

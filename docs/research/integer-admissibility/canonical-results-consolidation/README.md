@@ -56,6 +56,10 @@ targets only until their translation lemmas and compact proofs pass review.
   existing pilot row.
 - [`wave-4-dependency-report.md`](./wave-4-dependency-report.md) — cofactor,
   repeated-background, singleton, and cyclotomic dependency audit.
+- [`wave-5-dispositions.csv`](./wave-5-dispositions.csv) — dependency-closed
+  rank-zero and singleton-exclusion dispositions.
+- [`wave-5-dependency-report.md`](./wave-5-dependency-report.md) — AB floor,
+  Knight polynomial, resultant, finite-front, and minimality audit.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

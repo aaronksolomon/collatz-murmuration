@@ -24,13 +24,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 76 |
+| `disposed` | 94 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 229 |
+| `unresolved` | 211 |
 
-Disposition-bearing coverage is `76` disposed and
-`229` unresolved.
+Disposition-bearing coverage is `94` disposed and
+`211` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -42,8 +42,8 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-The remaining noncoprime CRF slice is audited through Wave 4. The
-remaining quantitative, complexity, finite-exclusion, and external-import
+The rank-zero and singleton-exclusion chain is audited through Wave 5.
+The remaining quantitative complexity and higher-rank finite-exclusion
 inputs are the next dependency-ordered population. The inventory remains
 frozen at the baseline commit; later theorem additions require a named
 delta wave.
@@ -54,10 +54,6 @@ delta wave.
 - `AB-R2` — `docs/research/ab-minimax/ab-minimax-results.md`
 - `AB-R3` — `docs/research/ab-minimax/ab-minimax-results.md`
 - `AB-R4` — `docs/research/ab-minimax/ab-minimax-results.md`
-- `AB-R5` — `docs/research/ab-minimax/ab-minimax-results.md`
-- `AB-R6` — `docs/research/ab-minimax/ab-minimax-results.md`
-- `AB-R7` — `docs/research/ab-minimax/ab-minimax-results.md`
-- `AB-R8` — `docs/research/ab-minimax/ab-minimax-results.md`
 - `CB-R1` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `CB-R10` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `CB-R11` — `docs/research/cycle-bounds/cycle-bounds-results.md`
@@ -67,13 +63,11 @@ delta wave.
 - `CB-R5` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `CB-R6` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `CB-R7` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CB-R8` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `CB-R9` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `CBR-C1` — `docs/research/integer-admissibility/central-bridge/central-bridge-results.md`
 - `CBR-R1` — `docs/research/integer-admissibility/central-bridge/central-bridge-results.md`
 - `CC-R1` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `CC-R10` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CC-R11` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `CC-R2` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `CC-R3` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `CC-R4` — `docs/research/cycle-bounds/cycle-bounds-results.md`
@@ -92,9 +86,6 @@ delta wave.
 - `CRF-F2` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-F3` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-F4` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-F5` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-F6` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-F7` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-F8` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R1` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R10` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
@@ -122,17 +113,8 @@ delta wave.
 - `CRF-R31` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R32` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R33` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R34` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R36` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R37` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R38` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R39` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R4` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R40` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R41` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R43` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R44` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R45` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R5` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R51` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R52` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
