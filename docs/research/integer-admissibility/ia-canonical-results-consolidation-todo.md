@@ -411,8 +411,12 @@ post-baseline delta wave.
 - [x] Route the exact finite diagnostics CRF-C1, CRF-C2, and CBR-C1 to the
   historical-reference register with their verified scopes and original
   codes.
-- [ ] Survey the remaining foundational affine-cycle, mechanical-coordinate,
-  row-arithmetic, and external-import inputs without weakening scope.
+- [x] Survey CC-R1--CC-R10, ML-R1--ML-R8, and CRF-F1--CRF-F3 as the
+  affine-cycle, denominator, and cyclic-lattice foundation; compress duplicate
+  gap-root and Smith-normal-form realizations into the smallest live scalar
+  foundation.
+- [ ] Survey the remaining mechanical-coordinate, row-arithmetic, and
+  external-import inputs without weakening scope.
 - [x] Audit the dependency-closed rank-zero and singleton-exclusion Wave 5:
   AB-R5--AB-R8, CC-R11, CB-R8, CRF-F5--CRF-F7, CRF-R34,
   CRF-R37--CRF-R41, and CRF-R43--CRF-R45.

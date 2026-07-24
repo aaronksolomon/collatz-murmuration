@@ -76,6 +76,10 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`wave-7-dependency-report.md`](./wave-7-dependency-report.md) — Green
   measure, block geometry, weighted localization, and historical-routing
   audit.
+- [`wave-8-dispositions.csv`](./wave-8-dispositions.csv) — affine-cycle,
+  denominator, cyclic-lattice, and generalized-map dispositions.
+- [`wave-8-dependency-report.md`](./wave-8-dependency-report.md) — scalar
+  cycle foundation, Smith-normal-form overlap, and historical-routing audit.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

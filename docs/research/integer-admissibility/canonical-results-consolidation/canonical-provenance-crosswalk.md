@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated unified crosswalk through Wave 7; canonical survey incomplete
+Status: generated unified crosswalk through Wave 8; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -28,11 +28,11 @@ a reserved result number.
 
 | Promotion class | Count |
 |---|---:|
-| absorbed | 5 |
-| corollary | 62 |
-| historical reference | 3 |
+| absorbed | 8 |
+| corollary | 73 |
+| historical reference | 7 |
 | imported dependency | 16 |
-| independent IA code required | 28 |
+| independent IA code required | 31 |
 
 ## Source-To-Canonical View
 
@@ -78,9 +78,22 @@ a reserved result number.
 | [CBR-R7](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r7--low-height-positive-repayment-and-octave-ordering) | wave-1 | Proved for least-period integer-admissible legal bridges under the CBR-R2 row hypotheses | Least-period, integer-admissible, nonzero legal bridges on coprime positive-D CBR-R2 rows; low-height conclusion when M<=2 | Corollary | corollary | `IA-R5` | IA-R5.2 derives positivity from full support and the CBR-R5 recurrence and records the equivalent octave ordering |
 | [CBR-R8](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r8--unit-free-row-uniform-boundary-complexity) | wave-1 | Proved under the CBR-R2 hypotheses using Gouillon RBN-R9.3 | Least-period, integer-admissible, nonzero legal bridges on coprime positive-D CBR-R2 rows | Retained separate | independent IA code required | `IA-R5` | The row-uniform complexity theorem remains a canonical quantitative companion with its imported Gouillon constant |
 | [CBR-R9](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r9--low-height-normal-forms-and-exact-span-contraction) | wave-1 | Proved under the displayed CBR-R2 hypotheses with admissibility and least-period refinements | Nonzero legal CBR-R2 bridge; integral contraction assumes boundary admissibility; positive amplitudes assume least period and M<=2 | Retained separate | independent IA code required | `IA-R5` | IA-R5.4--IA-R5.6 retain the contracted circuit determinant Smith form and pins; the exact low-height normal forms gcd restriction and signed closure remain canonical in CBR-R9 |
+| [CC-R1](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cc-r1--exact-affine-composition) | wave-8 | Proved | Every finite binary parity word | Retained separate | independent IA code required | `family:affine-cycle-foundations` | Direct branch composition gives the exact numerator formula and supplies the common scalar coordinate for all later cycle criteria |
+| [CC-R10](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cc-r10--effective-denominator-lower-bound) | wave-8 | Imported proved using Baker theorem | All n>=2 and every integer u | Historical or diagnostic only | historical reference | none | The effective polynomial-loss denominator bound is superseded on the live positive-D IA domain by the explicit CC-R11 bound already imported in Wave 5 |
 | [CC-R11](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cc-r11--explicit-two-log-denominator-lower-bound) | wave-5 | Imported proved | Positive integers n u with n log 2-u log 3>0 | Imported unchanged | imported dependency | `family:rank-zero-singleton-exclusion` | CC-R11 gives D>10^-3 n^-13.3 2^n for the asymptotic resultant comparison |
+| [CC-R2](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cc-r2--adjacent-root-recurrence) | wave-8 | Proved | Every cyclic binary parity word | Corollary | corollary | `family:affine-cycle-foundations` | Rotating the CC-R1 affine fixed-point equation by one branch gives 2 rho_{j+1}=3^{w_j}rho_j+w_jD |
+| [CC-R3](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cc-r3--unique-rational-cycle-for-every-parity-vector) | wave-8 | Imported proved; also elementary from CC-R1 | Every nonempty binary parity word | Retained separate | independent IA code required | `family:affine-cycle-foundations` | CC-R1 makes T_w affine with multiplier 3^u/2^n !=1, yielding the unique fixed coordinate and all rotations |
+| [CC-R4](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cc-r4--reduced-denominator) | wave-8 | Imported proved; elementary from CC-R3 | Every rooted coordinate of the CC-R3 rational cycle | Corollary | corollary | `family:affine-cycle-foundations` | Reducing rho_j/D gives the exact denominator \|D\|/gcd(\|D\|,rho_j) and the integral-root criterion |
+| [CC-R5](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cc-r5--one-root-integer-cycle-criterion) | wave-8 | Proved from CC-R2--CC-R4; equivalent to Lagarias criterion | Every nonempty binary parity word | Retained separate | independent IA code required | `family:affine-cycle-foundations` | CC-R4 gives one-root integrality; CC-R2 propagates divisibility and the divided recurrence enforces the prescribed parities |
+| [CC-R6](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cc-r6--sign-and-the-positive-denominator-condition) | wave-8 | Proved | Every nonzero binary word | Corollary | corollary | `family:affine-cycle-foundations` | Positivity of every CC-R1 numerator makes the rational profile sign equal to the sign of D |
+| [CC-R7](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cc-r7--repetition-does-not-create-a-new-primitive-cycle) | wave-8 | Proved | Every repeated binary word q^k | Corollary | corollary | `family:affine-cycle-foundations` | CC-R3 uniqueness makes the fixed profile of T_q^k equal the repeated profile of T_q |
+| [CC-R8](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cc-r8--cyclic-linear-system-formulation) | wave-8 | Proved | Every nonempty binary parity word | Corollary | corollary | `family:affine-cycle-foundations` | The branch recurrences form the displayed cyclic system; its determinant is the affine denominator and CC-R5 is its integral-solvability criterion |
+| [CC-R9](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cc-r9--irreducible-rational-cycle-count) | wave-8 | Imported proved | Primitive binary parity necklaces of length n | Historical or diagnostic only | historical reference | none | Möbius inversion counts primitive rational parity necklaces but supplies no integer-admissibility restriction or live theorem dependency |
 | [CRF-C1](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#c1--exact-low-order-canonical-loss-census) | wave-7 | Certified exhaustive computation | Every gap necklace on all 43 positive-D rows with 2<=n<=12; 608 necklaces | Historical or diagnostic only | historical reference | none | The exact census validates bridge reconstruction, weighted loss, and CRF-R5 and finds only trivial-cycle repetitions; uniform symbolic results now govern each live statement |
 | [CRF-C2](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#c2--low-loss-primitive-template-census-through-n18) | wave-7 | Certified exhaustive computation | Every gap necklace on all 99 positive-D rows with 2<=n<=18; 26911 necklaces and the declared AB-strip low-loss records | Historical or diagnostic only | historical reference | none | The finite singleton-minimizer and template frequencies are overtaken for live use by the complete symbolic rank-zero/singleton chain and retain no theorem dependency role |
+| [CRF-F1](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f1--lagarias-rational-cycle-theorem) | wave-8 | Imported proved theorem | Every parity vector with D!=0 | Corollary | corollary | `family:affine-cycle-foundations` | CC-R3 and CC-R4 give the same unique rational-cycle and reduced-denominator statement; odd-step gap roots are a coordinate restriction |
+| [CRF-F2](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f2--integer-cycle-criterion-and-rotation-invariance) | wave-8 | Imported proved result | Every cyclic odd-step gap word with positive D | Corollary | corollary | `family:affine-cycle-foundations` | CC-R5 gives one-root divisibility and parity realization; compressing zero runs yields the displayed odd-step recurrence and root invariance |
+| [CRF-F3](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f3--cyclic-smith-normal-form) | wave-8 | Repository proved theorem | Every sparse cyclic parity matrix | Equivalent realization | absorbed | `IA-R1` | CRF-F3 explicitly imports ML-R4 and ML-R5; IA-R1 contains the same single cyclic obstruction quotient after the transfer-basis identification |
 | [CRF-F5](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f5--mechanical-trough-identity) | wave-5 | Imported proved repository result | Lower-mechanical word at its displayed trough root | Corollary | corollary | `family:rank-zero-singleton-exclusion` | AB-R5--AB-R8 identify M_u_z as the mechanical necklace minimum |
 | [CRF-F6](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f6--minimal-cycle-primitive-reduction) | wave-5 | Proved | Every cycle written with least positive period | Corollary | corollary | `family:rank-zero-singleton-exclusion` | Affine branch iteration proves a least-period cycle word is primitive |
 | [CRF-F7](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f7--zero-bridge-cycle-exclusion) | wave-5 | Proved from CRF-F5 CRF-F6 and imported Knight theorem | Zero bridge as a least-period positive integer cycle candidate | Corollary | corollary | `family:rank-zero-singleton-exclusion` | Coprime rows are Knight high-cycle words and noncoprime rows are imprimitive |
@@ -107,6 +120,14 @@ a reserved result number.
 | [CRF-R54](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r54--low-rank-cap-resultant-and-mahler-gates) | wave-6 | Proved | Every coprime CRF-R51 cap for nonempty J subset of {1,...,z-1} | Corollary | corollary | `family:sparse-cap-complexity-exclusion` | CRF-R51 gives the modular common root; the algebraic-unit argument and Euclidean/Mahler bounds give nonzero resultant divisibility and size gates |
 | [CRF-R6](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r6--exact-legal-maximum-rooted-bridge-language) | wave-1 | Proved | Every legal maximum-walk rooted gap word and conversely every displayed nonnegative bridge array | Corollary | corollary | `IA-R2` | IA-R2.10 restates the exact bridge-language equivalence with the same endpoint and step constraints |
 | [CRF-R8](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r8--exact-laminar-interval-token-decomposition) | wave-1 | Proved | Every legal bridge in the CRF maximum-rooted language | Corollary | corollary | `IA-R2` | IA-R2.11 applies scalar coarea to the CRF loss and retains the interval-token boundary interpretation |
+| [ML-R1](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r1--cyclic-determinant) | wave-8 | Proved | Every nonempty binary parity word | Corollary | corollary | `family:affine-cycle-foundations` | The determinant expansion of CC-R8's cyclic system gives \|D\|; it is the matrix form of the affine fixed-point denominator |
+| [ML-R2](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r2--forced-chain-cofactor-form) | wave-8 | Proved | Every nonzero penultimate minor of the cyclic parity matrix | Corollary | corollary | `family:affine-cycle-foundations` | Deleting one row and column breaks the support cycle and forces a 2^a3^b matching; this is the first SNF proof lemma |
+| [ML-R3](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r3--unit-penultimate-determinant-divisor) | wave-8 | Proved | Cyclic parity matrices with n>=2 | Corollary | corollary | `family:affine-cycle-foundations` | ML-R2 restricts cofactor primes and explicit odd and power-of-two cofactors force their gcd to one |
+| [ML-R4](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r4--cyclic-smith-normal-form) | wave-8 | Proved | Every nonempty binary parity word | Equivalent realization | absorbed | `IA-R1` | ML-R1 and ML-R3 give SNF diag(1,...,1,\|D\|); IA-R1.5 is the same cyclic obstruction quotient in the canonical transfer basis |
+| [ML-R5](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r5--complete-lattice-membership-obstruction) | wave-8 | Proved | Every cyclic parity system A_w x=w | Corollary | corollary | `family:affine-cycle-foundations` | Solving once around gives D x_0=rho(w), exactly CC-R5; ML-R4 explains why the lattice obstruction is scalar |
+| [ML-R6](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r6--adjugate-cokernel-character) | wave-8 | Proved | Every nonsingular cyclic parity matrix and every primitive adjugate row | Equivalent realization | absorbed | `IA-R1` | The adjugate character identifies the cyclic cokernel with Z/\|D\|Z; it is the physical-basis realization of IA-R1's scalar obstruction character |
+| [ML-R7](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r7--generalized-affine-divisor-criterion) | wave-8 | Proved | Accelerated mx+d maps with odd m and d and D_m !=0 | Historical or diagnostic only | historical reference | none | The exact generalized divisor criterion is mathematically valid but lies outside the active Collatz m=3 d=1 IA dependency graph |
+| [ML-R8](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r8--generalized-primitive-cycle-classification) | wave-8 | Proved as an exact criterion | Accelerated mx+d maps under ML-R7 with explicit parity and sign checks | Historical or diagnostic only | historical reference | none | The generalized primitive-cycle classification is outside the active Collatz IA theorem spine and supplies no current dependency |
 | [RBN-R10](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#11-rbn-r10--uniform-two-knight-cap-exclusion) | wave-6 | Proved row threshold; hypothetical-cycle specialization conditional on Hercher and imported verified basin | Coprime legal two-Knight-interval CRF-R51 caps; u>=15430 unconditionally for positive-D rows; cycle-domain conclusions use the declared imports | Corollary | corollary | `family:sparse-cap-complexity-exclusion` | CRF-R51 gives the five-term polynomial and RBN-R9 excludes it above the exact threshold; Hercher--Barina places hypothetical cycles beyond that threshold and gives the interval-count floor |
 | [RBN-R12d](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#rbn-r12d-noncoprime-operator-blocks) | pilot | Proved | Every noncoprime positive-D row | Negative boundary | independent IA code required | `IA-R3` | T10 proves by determinant and cokernel comparison that reduced D_0 blocks omit the RT sheet cofactor |
 | [RBN-R7](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#8-rbn-r7--exact-integral-repayment-quotient-and-content-test) | pilot | Proved | Every coprime positive-D row | Imported unchanged | imported dependency | `IA-R3` | The source is the candidate coprime repayment foundation |
@@ -159,6 +180,9 @@ a reserved result number.
 
 | Source | Disposition | Promotion class | Role |
 |---|---|---|---|
+| CRF-F3 | Equivalent realization | absorbed | Foundation |
+| ML-R4 | Equivalent realization | absorbed | Foundation |
+| ML-R6 | Equivalent realization | absorbed | Translation |
 | RE-R1 | Retained separate | independent IA code required | Foundation |
 | RE-R2 | Retained separate | independent IA code required | Representative refinement |
 | RE-R4 | Retained separate | independent IA code required | Foundation |
@@ -261,6 +285,25 @@ a reserved result number.
 | CBR-R12 | Corollary | corollary | Exclusion corollary |
 | CBR-R15 | Corollary | corollary | Exclusion corollary |
 
+### `family:affine-cycle-foundations`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CC-R1 | Retained separate | independent IA code required | Foundation |
+| CC-R2 | Corollary | corollary | Translation |
+| CC-R3 | Retained separate | independent IA code required | Foundation |
+| CC-R4 | Corollary | corollary | Foundation |
+| CC-R5 | Retained separate | independent IA code required | Foundation |
+| CC-R6 | Corollary | corollary | Representative refinement |
+| CC-R7 | Corollary | corollary | Representative refinement |
+| CC-R8 | Corollary | corollary | Translation |
+| CRF-F1 | Corollary | corollary | Foundation |
+| CRF-F2 | Corollary | corollary | Foundation |
+| ML-R1 | Corollary | corollary | Translation |
+| ML-R2 | Corollary | corollary | Foundation |
+| ML-R3 | Corollary | corollary | Foundation |
+| ML-R5 | Corollary | corollary | Foundation |
+
 ### `family:green-floor-geometry`
 
 | Source | Disposition | Promotion class | Role |
@@ -316,8 +359,12 @@ a reserved result number.
 | Source | Disposition | Promotion class | Role |
 |---|---|---|---|
 | CBR-C1 | Historical or diagnostic only | historical reference | Unused in live spine |
+| CC-R10 | Historical or diagnostic only | historical reference | Unused in live spine |
+| CC-R9 | Historical or diagnostic only | historical reference | Unused in live spine |
 | CRF-C1 | Historical or diagnostic only | historical reference | Unused in live spine |
 | CRF-C2 | Historical or diagnostic only | historical reference | Unused in live spine |
+| ML-R7 | Historical or diagnostic only | historical reference | Unused in live spine |
+| ML-R8 | Historical or diagnostic only | historical reference | Unused in live spine |
 
 ## Independent IA-Code Promotion Queue
 
@@ -341,6 +388,9 @@ theoretical coverage and dependency ordering.
 | CBR-R6 | `IA-R5` | Representative refinement | The weighted Fourier energy and boundary-work identities use a distinct analytic mechanism and are retained as a canonical companion |
 | CBR-R8 | `IA-R5` | Exclusion corollary | The row-uniform complexity theorem remains a canonical quantitative companion with its imported Gouillon constant |
 | CBR-R9 | `IA-R5` | Translation | IA-R5.4--IA-R5.6 retain the contracted circuit determinant Smith form and pins; the exact low-height normal forms gcd restriction and signed closure remain canonical in CBR-R9 |
+| CC-R1 | `family:affine-cycle-foundations` | Foundation | Direct branch composition gives the exact numerator formula and supplies the common scalar coordinate for all later cycle criteria |
+| CC-R3 | `family:affine-cycle-foundations` | Foundation | CC-R1 makes T_w affine with multiplier 3^u/2^n !=1, yielding the unique fixed coordinate and all rotations |
+| CC-R5 | `family:affine-cycle-foundations` | Foundation | CC-R4 gives one-root integrality; CC-R2 propagates divisibility and the divided recurrence enforces the prescribed parities |
 | CRF-R36 | `family:green-floor-geometry` | Foundation | CRF-R35 gives the positive Green inverse; partition of the mechanical forcing yields the probability measure and exact singleton coordinate formulas, while balanced weights give the row-uniform bounds |
 | CRF-R48 | `IA-R3` | Representative refinement | RT-R8 identifies the cyclic derivative but not the complete legal concatenation and cofactor theorem |
 | RBN-R12d | `IA-R3` | Negative boundary | T10 proves by determinant and cokernel comparison that reduced D_0 blocks omit the RT sheet cofactor |
@@ -361,5 +411,9 @@ theoretical coverage and dependency ordering.
 ## Historical-Reference Routing
 
 - `CBR-C1` — Retained as a reproducible implementation audit; later symbolic results govern the live interfaces
+- `CC-R10` — Retained as classical provenance for the non-explicit effective result
+- `CC-R9` — Classical combinatorial context retained under its source code
 - `CRF-C1` — Finite implementation audit only; source explicitly disclaims asymptotic exclusion
 - `CRF-C2` — Finite-range structural diagnostic; source explicitly states it is not a general minimizer theorem
+- `ML-R7` — Retained as generalized-map reference under its source code
+- `ML-R8` — Classification criterion, not a finiteness theorem

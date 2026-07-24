@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: active historical-reference register; three entries through Wave 7
+Status: active historical-reference register; seven entries through Wave 8
 
 This file lists verified results deliberately removed from the live canonical
 IA theorem set because they are useful only as historical or diagnostic
@@ -19,9 +19,13 @@ proved corollary of a canonical IA theorem, it must receive its own stable
 
 | Source result | Exact verified scope | Historical role | Source |
 |---|---|---|---|
+| CC-R9 | Imported proved count of primitive binary parity necklaces of every length $n$ | Classical rational-cycle population count with no integer-admissibility restriction or live IA dependency | [Cycle-bounds results](../cycle-bounds/cycle-bounds-results.md#cc-r9--irreducible-rational-cycle-count) |
+| CC-R10 | Imported effective lower bound for $|2^n-3^u|$ for every $n\ge2$ and integer $u$ | Non-explicit Baker-theorem denominator bound superseded on the positive-$D$ IA domain by the explicit CC-R11 import | [Cycle-bounds results](../cycle-bounds/cycle-bounds-results.md#cc-r10--effective-denominator-lower-bound) |
 | CRF-C1 | Certified exhaustive computation over all 608 gap necklaces on the 43 positive-$D$ rows with $2\le n\le12$ | Low-order bridge-reconstruction, weighted-loss, and implementation audit; no asymptotic exclusion role | [Constrained-$\rho$ results](./constrained-rho-families/constrained-rho-families-results.md#c1--exact-low-order-canonical-loss-census) |
 | CRF-C2 | Certified exhaustive computation over all 26,911 gap necklaces on the 99 positive-$D$ rows with $2\le n\le18$, including the declared finite low-loss template panels | Finite template and singleton-minimizer diagnostic later overtaken for live use by the complete symbolic rank-zero/singleton chain | [Constrained-$\rho$ results](./constrained-rho-families/constrained-rho-families-results.md#c2--low-loss-primitive-template-census-through-n18) |
 | CBR-C1 | Computer-assisted proof over 72,168 nonzero legal maximum roots on the declared $3\le n\le22$ coprime IA domain | Exact reconstruction and repayment-interface audit; the domain contains no nonzero admissible record, so admissibility implications receive no nonvacuous test | [Central-bridge results](./central-bridge/central-bridge-results.md#cbr-c1--exact-maximum-root-census-through-n22) |
+| ML-R7 | Exact divisor criterion for accelerated $mx+d$ maps with odd $m,d$ and $2^n-m^u\ne0$ | Valid generalized-map result outside the active Collatz $m=3,d=1$ IA dependency graph | [Cycle-bounds results](../cycle-bounds/cycle-bounds-results.md#ml-r7--generalized-affine-divisor-criterion) |
+| ML-R8 | Exact primitive-cycle classification for the generalized maps covered by ML-R7 | Generalized-map classification criterion, not a Collatz nonattainment or finiteness theorem | [Cycle-bounds results](../cycle-bounds/cycle-bounds-results.md#ml-r8--generalized-primitive-cycle-classification) |
 
 These results remain proved at their exact finite scopes and remain indexed in
 the repository theory-result index. Historical routing changes only their

@@ -5,10 +5,10 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 28 reviewed live results whose
+The unified provenance crosswalk identifies 31 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
-this does not imply 28 new top-level result families. A result may become a
+this does not imply 31 new top-level result families. A result may become a
 decimal member of a cohesive family or, when genuinely independent, a
 standalone top-level result.
 
@@ -30,6 +30,9 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 
 | Source result | Provisional semantic family | Tier | Principal prerequisites | Why independently citable content remains |
 |---|---|---:|---|---|
+| CC-R1 | affine-cycle-foundations | 1 | binary parity-word definition | The exact affine numerator composition defines the scalar coordinate used by every later IA obstruction |
+| CC-R3 | affine-cycle-foundations | 1 | CC-R1 | The unique rational-cycle theorem defines the cyclic fixed profile before any transfer or bridge refinement |
+| CC-R5 | affine-cycle-foundations | 1 | CC-R2--CC-R4 | The one-root divisibility equivalence includes integrality propagation and prescribed parity realization |
 | RE-R1 | rooted-obstruction-and-carry | 1 | cyclic extension foundation | IA-R1 does not preserve the distinguished bounded carry representative |
 | RE-R2 | integral-monodromy | 1 | RE-R1 | The filtered splitting parameter is not a transfer-circuit corollary |
 | RE-R4 | finite-relation-lattices | 1 | RE-R1--RE-R3 | IA-R1.6 identifies the quotient but not the finite-support legal relation lattices |
@@ -88,6 +91,8 @@ promotion narrative, imported-foundation roster, and source-map table can be
 removed from the canonical results file. Their provenance remains in
 `canonical-provenance-crosswalk.md`.
 
-CRF-C1, CRF-C2, and CBR-C1 are routed to the historical-reference file
-through Wave 7 because they are exact finite implementation or template
-diagnostics with no surviving live theorem dependency.
+Seven results are routed to the historical-reference file through Wave 8:
+CRF-C1, CRF-C2, and CBR-C1 are exact finite implementation or template
+diagnostics; CC-R9 is a rational-necklace count; CC-R10 is a superseded
+non-explicit denominator bound; and ML-R7--ML-R8 concern generalized maps
+outside the active Collatz IA dependency graph.

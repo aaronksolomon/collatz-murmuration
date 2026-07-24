@@ -479,3 +479,26 @@ live role, and no canonical proof depends on them. They now appear in
 Coverage is 114 of 305 theoretical labels. The flat live independent queue
 contains 28 statements, empirical Pass 2 remains deferred, and no new result
 number is reserved.
+
+## Entry 21: Affine-Cycle And Cyclic-Lattice Wave 8
+
+**Status: twenty-one-label dependency, overlap, and historical-routing audit
+complete 2026-07-24; canonical foundation family unnumbered.**
+
+Wave 8 disposes CC-R1--CC-R10, ML-R1--ML-R8, and CRF-F1--CRF-F3. The live
+`family:affine-cycle-foundations` retains three independently citable
+statements: exact affine composition, unique rational-cycle realization, and
+the complete one-root integer-cycle criterion. Adjacent recurrence, reduced
+denominator, sign, primitivity, cyclic-system, and subordinate lattice
+statements are direct consequences.
+
+ML-R4, ML-R6, and CRF-F3 are absorbed physical-basis realizations of IA-R1's
+single cyclic obstruction quotient and character. CRF-F1--CRF-F2 duplicate
+the rational-cycle and integer-criterion foundation in odd-step gap
+coordinates. No additional source-series connector is needed.
+
+CC-R9, CC-R10, and ML-R7--ML-R8 join the historical register. The first is a
+rational-necklace count, the second is superseded on the live positive-$D$
+domain by CC-R11, and the last two concern generalized maps outside Collatz
+IA. Coverage is now 135 of 305 theoretical labels, with 31 live independent
+statements and seven historical routes. No new result number is reserved.

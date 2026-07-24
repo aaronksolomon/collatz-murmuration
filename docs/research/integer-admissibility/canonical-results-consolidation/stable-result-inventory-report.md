@@ -24,13 +24,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 114 |
+| `disposed` | 135 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 191 |
+| `unresolved` | 170 |
 
-Disposition-bearing coverage is `114` disposed and
-`191` unresolved.
+Disposition-bearing coverage is `135` disposed and
+`170` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -42,9 +42,9 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-The Green-floor and exact finite-diagnostic population is audited through
-Wave 7. Foundational affine-cycle, mechanical-coordinate, row-arithmetic,
-and external-import results are the next dependency-ordered population.
+The affine-cycle and cyclic-lattice foundation is audited through Wave 8.
+Mechanical-coordinate, row-arithmetic, and remaining external-import
+results are the next dependency-ordered population.
 The inventory remains
 frozen at the baseline commit; later theorem additions require a named
 delta wave.
@@ -66,23 +66,10 @@ delta wave.
 - `CB-R7` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `CB-R9` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `CBR-R1` — `docs/research/integer-admissibility/central-bridge/central-bridge-results.md`
-- `CC-R1` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CC-R10` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CC-R2` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CC-R3` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CC-R4` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CC-R5` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CC-R6` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CC-R7` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CC-R8` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CC-R9` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `CG-R1` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
 - `CG-R2` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
 - `CG-R3` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
 - `CG-R4` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
-- `CRF-F1` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-F2` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-F3` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-F4` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-F8` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R1` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
@@ -166,14 +153,6 @@ delta wave.
 - `L2-R7` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R8` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R9` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `ML-R1` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `ML-R2` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `ML-R3` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `ML-R4` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `ML-R5` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `ML-R6` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `ML-R7` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `ML-R8` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `RBN-R1` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
 - `RBN-R11` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
 - `RBN-R12a` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
