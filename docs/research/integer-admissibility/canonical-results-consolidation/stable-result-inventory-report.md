@@ -24,13 +24,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 94 |
+| `disposed` | 100 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 211 |
+| `unresolved` | 205 |
 
-Disposition-bearing coverage is `94` disposed and
-`211` unresolved.
+Disposition-bearing coverage is `100` disposed and
+`205` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -42,9 +42,10 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-The rank-zero and singleton-exclusion chain is audited through Wave 5.
-The remaining quantitative complexity and higher-rank finite-exclusion
-inputs are the next dependency-ordered population. The inventory remains
+The sparse-cap complexity and one-/two-interval exclusion chain is audited
+through Wave 6. Remaining Green-floor quantitative results, exact finite
+diagnostics, and their external foundations are the next dependency-ordered
+population. The inventory remains
 frozen at the baseline commit; later theorem additions require a named
 delta wave.
 
@@ -116,9 +117,6 @@ delta wave.
 - `CRF-R36` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R4` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R5` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R51` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R52` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R54` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R7` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R9` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `L0.1` — `docs/research/integer-admissibility/abc/layer0/abc-layer0-results.md`
@@ -181,7 +179,6 @@ delta wave.
 - `ML-R7` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `ML-R8` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `RBN-R1` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
-- `RBN-R10` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
 - `RBN-R11` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
 - `RBN-R12a` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
 - `RBN-R12b` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
@@ -191,8 +188,6 @@ delta wave.
 - `RBN-R4` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
 - `RBN-R5` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
 - `RBN-R6` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
-- `RBN-R8` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
-- `RBN-R9` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
 - `SP-N1` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R1` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
 - `SP-R10` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`

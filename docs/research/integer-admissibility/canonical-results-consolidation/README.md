@@ -66,6 +66,11 @@ targets only until their translation lemmas and compact proofs pass review.
   rank-zero and singleton-exclusion dispositions.
 - [`wave-5-dependency-report.md`](./wave-5-dependency-report.md) — AB floor,
   Knight polynomial, resultant, finite-front, and minimality audit.
+- [`wave-6-dispositions.csv`](./wave-6-dispositions.csv) — sparse-cap,
+  quantitative-complexity, and higher-rank exclusion dispositions.
+- [`wave-6-dependency-report.md`](./wave-6-dependency-report.md) — cap
+  polynomial, repayment-span, resultant, and one-/two-interval dependency
+  audit.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

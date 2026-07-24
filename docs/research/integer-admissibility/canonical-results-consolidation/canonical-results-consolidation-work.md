@@ -434,3 +434,24 @@ namespace. Before decimal theorem codes are admitted, equation tags will move
 mechanically to `IA-EQk.x` and all references will be checked. This policy
 change does not alter any proved statement, existing IA-R1--IA-R6 label, or
 source disposition.
+
+## Entry 19: Sparse-Cap Complexity And Exclusion Wave 6
+
+**Status: six-label dependency and minimality audit complete 2026-07-24;
+canonical family unnumbered.**
+
+Wave 6 disposes CRF-R51, CRF-R52, CRF-R54, and RBN-R8--RBN-R10 as one
+cohesive `family:sparse-cap-complexity-exclusion` population. It preserves
+the exact legal height-one cap construction, general resultant and Mahler
+gates, sparse repayment-span inequality, explicit two-logarithm complexity
+comparison, and the one- and two-Knight-interval exclusions.
+
+RBN-R8 and RBN-R9 enter the flat independent promotion queue because their
+complete unit-coefficient circuit statements apply beyond the cap
+specializations. The remaining four source results are direct members of the
+same future family. The audit separates RBN-R10's unconditional
+$u\ge15{,}430$ row threshold from its Hercher--Barina hypothetical-cycle
+specialization and retains the Barina dependence of CRF-R52.
+
+Coverage is now 100 of 305 theoretical labels. No empirical result is used as
+a theorem dependency, and no new result number is reserved.

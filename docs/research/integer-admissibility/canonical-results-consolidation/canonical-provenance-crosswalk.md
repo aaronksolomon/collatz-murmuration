@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated unified crosswalk through Wave 5; canonical survey incomplete
+Status: generated unified crosswalk through Wave 6; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -29,9 +29,9 @@ a reserved result number.
 | Promotion class | Count |
 |---|---:|
 | absorbed | 5 |
-| corollary | 52 |
+| corollary | 56 |
 | imported dependency | 16 |
-| independent IA code required | 21 |
+| independent IA code required | 23 |
 
 ## Source-To-Canonical View
 
@@ -96,11 +96,17 @@ a reserved result number.
 | [CRF-R48](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r48--noncoprime-block-loss-and-fourier-decomposition) | pilot | Proved | Concatenated endpoint-zero legal reduced bridges on a noncoprime row | Retained separate | independent IA code required | `IA-R3` | RT-R8 identifies the cyclic derivative but not the complete legal concatenation and cofactor theorem |
 | [CRF-R49](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r49--identical-unit-cell-defects-over-arbitrary-repeated-backgrounds) | pilot | Proved | Legal repeated backgrounds with one identical legal unit-cell defect on a nonempty proper block subset | Corollary | corollary | `IA-R3` | IA-R3.31 combines CRF-R48 loss decomposition with the Wave 4 CRF-R46 cofactor gate |
 | [CRF-R50](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r50--coprime-knight-order-endpoint-derivative) | pilot | Proved | Every coprime row | Corollary | corollary | `IA-R2` | T9 derives the complete endpoint formula and lossless criterion from the lifted-height character |
+| [CRF-R51](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r51--legal-low-rank-caps-and-signed-endpoint-polynomials) | wave-6 | Proved | Coprime positive-D rows and nonempty J subset of {1,...,z-1} | Corollary | corollary | `family:sparse-cap-complexity-exclusion` | CRF-R47 and CRF-R50 prove legality, endpoint compression, and the exact Q_J(gamma) criterion |
+| [CRF-R52](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r52--complete-coprime-exclusion-of-one-low-rank-knight-interval) | wave-6 | Proved conditional on the imported Barina 2^71 basin | Coprime CRF-R51 cap with one interval J=[a,b] inside {1,...,z-1} | Corollary | corollary | `family:sparse-cap-complexity-exclusion` | CRF-R51 supplies the trinomial and resultant divisibility; CRF-R44 plus CB-R8 give the asymptotic and finite-front discharge |
 | [CRF-R53](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r53--cyclotomic-component-gates-for-noncoprime-multi-defects) | wave-4 | Proved | CRF-R48 integral defect polynomial on a noncoprime concatenated reduced-block tuple | Corollary | corollary | `IA-R3` | CRF-R48 gives a common modular root with every homogeneous cyclotomic factor; resultant Bezout identities and the two-defect order calculation give the stated gates |
+| [CRF-R54](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r54--low-rank-cap-resultant-and-mahler-gates) | wave-6 | Proved | Every coprime CRF-R51 cap for nonempty J subset of {1,...,z-1} | Corollary | corollary | `family:sparse-cap-complexity-exclusion` | CRF-R51 gives the modular common root; the algebraic-unit argument and Euclidean/Mahler bounds give nonzero resultant divisibility and size gates |
 | [CRF-R6](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r6--exact-legal-maximum-rooted-bridge-language) | wave-1 | Proved | Every legal maximum-walk rooted gap word and conversely every displayed nonnegative bridge array | Corollary | corollary | `IA-R2` | IA-R2.10 restates the exact bridge-language equivalence with the same endpoint and step constraints |
 | [CRF-R8](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r8--exact-laminar-interval-token-decomposition) | wave-1 | Proved | Every legal bridge in the CRF maximum-rooted language | Corollary | corollary | `IA-R2` | IA-R2.11 applies scalar coarea to the CRF loss and retains the interval-token boundary interpretation |
+| [RBN-R10](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#11-rbn-r10--uniform-two-knight-cap-exclusion) | wave-6 | Proved row threshold; hypothetical-cycle specialization conditional on Hercher and imported verified basin | Coprime legal two-Knight-interval CRF-R51 caps; u>=15430 unconditionally for positive-D rows; cycle-domain conclusions use the declared imports | Corollary | corollary | `family:sparse-cap-complexity-exclusion` | CRF-R51 gives the five-term polynomial and RBN-R9 excludes it above the exact threshold; Hercher--Barina places hypothetical cycles beyond that threshold and gives the interval-count floor |
 | [RBN-R12d](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#rbn-r12d-noncoprime-operator-blocks) | pilot | Proved | Every noncoprime positive-D row | Negative boundary | independent IA code required | `IA-R3` | T10 proves by determinant and cokernel comparison that reduced D_0 blocks omit the RT sheet cofactor |
 | [RBN-R7](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#8-rbn-r7--exact-integral-repayment-quotient-and-content-test) | pilot | Proved | Every coprime positive-D row | Imported unchanged | imported dependency | `IA-R3` | The source is the candidate coprime repayment foundation |
+| [RBN-R8](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#9-rbn-r8--sparse-repayment-span-obstruction) | wave-6 | Proved with coefficient-unit hypotheses | Coprime positive-D rows; primal statement requires every nonzero coefficient of Q to be a 3-adic unit and dual statement requires every nonzero coefficient odd | Retained separate | independent IA code required | `family:sparse-cap-complexity-exclusion` | RBN-R7 supplies the integral repayment quotient and distinguished recurrences; zero-run divisibility plus repayment mass yields the exact sparse-span inequalities |
+| [RBN-R9](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#10-rbn-r9--row-uniform-sparse-circuit-inequality) | wave-6 | Proved using imported Laurent and Gouillon bounds | Coprime IA strip z<=u; admissible circuits with every nonzero coefficient a 3-adic unit | Retained separate | independent IA code required | `family:sparse-cap-complexity-exclusion` | RBN-R8 combines with Laurent's explicit two-logarithm theorem; Gouillon gives the displayed row-uniform specialization and CRF-R51 gives the height-one asymptotic corollary |
 | [RE-R1](../../../../docs/research/integer-admissibility/resonant-extension/resonant-extension-results.md#re-r1--cyclic-obstruction-and-canonical-carry-class) | pilot | Proved | Every positive-D rooted word with 1<=u<n | Retained separate | independent IA code required | `IA-R1` | T1 and RE-R5 identify the physical and mechanical obstruction classes on the legal-bridge overlap; Section 13 preserves the full rooted-word scope |
 | [RE-R2](../../../../docs/research/integer-admissibility/resonant-extension/resonant-extension-results.md#re-r2--integral-splitting-of-triangular-monodromy) | pilot | Proved | Every positive-D rooted word with 1<=u<n | Retained separate | independent IA code required | `IA-R1` | Section 13 retains filtered integral splitting as a distinct realization with the same exact vanishing criterion |
 | [RE-R3](../../../../docs/research/integer-admissibility/resonant-extension/resonant-extension-results.md#re-r3--lifted-determinant-height-and-crf-r47-character) | pilot | Proved | Every legal canonical bridge; arithmetic criterion in coprime rows | Equivalent realization | absorbed | `IA-R2` | RE-R3 proves h_t=r_t+uL_t and identifies the CRF-R47 Laurent character including the unit 3^(u-1) |
@@ -263,6 +269,17 @@ a reserved result number.
 | CRF-R44 | Corollary | corollary | Exclusion corollary |
 | CRF-R45 | Corollary | corollary | Exclusion corollary |
 
+### `family:sparse-cap-complexity-exclusion`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CRF-R51 | Corollary | corollary | Translation |
+| CRF-R52 | Corollary | corollary | Exclusion corollary |
+| CRF-R54 | Corollary | corollary | Representative refinement |
+| RBN-R10 | Corollary | corollary | Exclusion corollary |
+| RBN-R8 | Retained separate | independent IA code required | Representative refinement |
+| RBN-R9 | Retained separate | independent IA code required | Exclusion corollary |
+
 ## Independent IA-Code Promotion Queue
 
 These reviewed live results are not yet wholly absorbed or proved
@@ -287,6 +304,8 @@ theoretical coverage and dependency ordering.
 | CBR-R9 | `IA-R5` | Translation | IA-R5.4--IA-R5.6 retain the contracted circuit determinant Smith form and pins; the exact low-height normal forms gcd restriction and signed closure remain canonical in CBR-R9 |
 | CRF-R48 | `IA-R3` | Representative refinement | RT-R8 identifies the cyclic derivative but not the complete legal concatenation and cofactor theorem |
 | RBN-R12d | `IA-R3` | Negative boundary | T10 proves by determinant and cokernel comparison that reduced D_0 blocks omit the RT sheet cofactor |
+| RBN-R8 | `family:sparse-cap-complexity-exclusion` | Representative refinement | RBN-R7 supplies the integral repayment quotient and distinguished recurrences; zero-run divisibility plus repayment mass yields the exact sparse-span inequalities |
+| RBN-R9 | `family:sparse-cap-complexity-exclusion` | Exclusion corollary | RBN-R8 combines with Laurent's explicit two-logarithm theorem; Gouillon gives the displayed row-uniform specialization and CRF-R51 gives the height-one asymptotic corollary |
 | RE-R1 | `IA-R1` | Foundation | T1 and RE-R5 identify the physical and mechanical obstruction classes on the legal-bridge overlap; Section 13 preserves the full rooted-word scope |
 | RE-R2 | `IA-R1` | Representative refinement | Section 13 retains filtered integral splitting as a distinct realization with the same exact vanishing criterion |
 | RE-R4 | `IA-R1` | Foundation | T7 proves the exact d=1 quotient identification; the finite-support relation lattices remain a separate refinement |
@@ -297,4 +316,4 @@ theoretical coverage and dependency ordering.
 
 ## Historical-Reference Routing
 
-No reviewed result through Wave 5 is currently classified historical-only.
+No reviewed result through Wave 6 is currently classified historical-only.

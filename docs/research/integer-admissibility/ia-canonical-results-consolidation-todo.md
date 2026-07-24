@@ -400,7 +400,11 @@ post-baseline delta wave.
   admitted as their shared dependency.
 - [x] Absorb Wave 4 into IA-R3 without promoting the universal cofactor or
   cyclotomic necessary gates into general exclusions.
-- [ ] Survey the remaining quantitative, complexity, finite-exclusion, and
+- [x] Survey the sparse-cap quantitative-complexity and higher-rank
+  finite-exclusion chain CRF-R51, CRF-R52, CRF-R54, and RBN-R8--RBN-R10
+  without weakening numerical, coefficient-unit, coprime, or imported-basin
+  scope.
+- [ ] Survey the remaining quantitative, Green-floor, finite-diagnostic, and
   external-import inputs without weakening their numerical or logical scope.
 - [x] Audit the dependency-closed rank-zero and singleton-exclusion Wave 5:
   AB-R5--AB-R8, CC-R11, CB-R8, CRF-F5--CRF-F7, CRF-R34,

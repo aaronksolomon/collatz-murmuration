@@ -5,7 +5,7 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 21 reviewed live results whose
+The unified provenance crosswalk identifies 23 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
 this does not imply 21 new top-level result families. A result may become a
@@ -42,6 +42,8 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CBR-R5 | repayment-complexity | 3 | CBR-R3--CBR-R4 | IA-R5 imports only part of the norm-packing and plateau-rank theorem |
 | CBR-R6 | repayment-complexity | 3 | CBR-R3--CBR-R4 | Repayment Fourier energy is a distinct analytic high-rank/sign-changing mechanism |
 | CBR-R8 | quantitative-boundary-complexity | 3 | CBR-R2--CBR-R4; Gouillon import | The theorem retains explicit Gouillon constants and unit-free scope |
+| RBN-R8 | sparse-cap-complexity-exclusion | 3 | RBN-R7 | The complete sparse repayment-span theorem applies beyond height-one cap polynomials and retains coefficientwise unit hypotheses |
+| RBN-R9 | sparse-cap-complexity-exclusion | 3 | RBN-R8; Laurent and Gouillon imports | The complete row-uniform sparse-circuit inequality and constants apply beyond the cap exclusions |
 | CBR-R9 | low-height-localization | 3 | CBR-R2--CBR-R7 | IA-R5 absorbs the contracted circuit but not the complete alphabets and signed closure |
 | CBR-R13 | low-height-localization | 3 | CBR-R9--CBR-R12 | IA-R5 uses the budget but not the full rearrangement and amplitude hierarchy |
 | CBR-R14 | low-height-localization | 3 | CBR-R9--CBR-R13 | The source-alphabet and motif conclusions are not RT pin-descent corollaries |
@@ -81,4 +83,4 @@ promotion narrative, imported-foundation roster, and source-map table can be
 removed from the canonical results file. Their provenance remains in
 `canonical-provenance-crosswalk.md`.
 
-No reviewed result through Wave 5 is routed to the historical-reference file.
+No reviewed result through Wave 6 is routed to the historical-reference file.
