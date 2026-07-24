@@ -26,13 +26,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 199 |
+| `disposed` | 205 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 109 |
+| `unresolved` | 103 |
 
-Disposition-bearing coverage is `199` disposed and
-`109` unresolved.
+Disposition-bearing coverage is `205` disposed and
+`103` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -44,10 +44,9 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-Selector alignment and dyadic-deficit arithmetic are audited through
-Wave 13. The terminal-carry certificate and its dependent
-constrained-rho cylinder chains are the next dependency-ordered
-population.
+The terminal-carry certificate is audited through Wave 14.
+Selector endpoint/cap algebra and the dependent constrained-rho
+cylinder chains are the next dependency-ordered population.
 The original population remains frozen at the baseline commit;
 post-baseline additions enter only through an explicit named delta.
 
@@ -128,12 +127,6 @@ post-baseline additions enter only through an explicit named delta.
 - `L2-R7` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R8` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R9` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `SP-R24` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
-- `SP-R25` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
-- `SP-R26` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
-- `SP-R27` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
-- `SP-R28` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
-- `SP-R29` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R30` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R31` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R32` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`

@@ -105,6 +105,10 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`delta-2026-07-24-dependency-report.md`](./delta-2026-07-24-dependency-report.md)
   — source-delta closure, CBR correction reconciliation, and deferred LRX.1
   boundary.
+- [`wave-14-dispositions.csv`](./wave-14-dispositions.csv) — terminal-carry
+  recurrence, boundary localization, and finite-certificate dispositions.
+- [`wave-14-dependency-report.md`](./wave-14-dependency-report.md) — symbolic
+  carry compression and exact 19-row certificate scope.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

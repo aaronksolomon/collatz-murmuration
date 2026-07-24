@@ -1,0 +1,56 @@
+import csv
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / (
+    "docs/research/integer-admissibility/canonical-results-consolidation/"
+    "wave-14-dispositions.csv"
+)
+EXPECTED = {f"SP-R{i}" for i in range(24, 30)}
+INDEPENDENT = {"SP-R26", "SP-R27", "SP-R29"}
+
+
+def _anchors(markdown: str) -> set[str]:
+    anchors = set()
+    for heading in re.findall(r"^#{1,6}\s+(.+?)\s*$", markdown, flags=re.MULTILINE):
+        anchor = re.sub(r"[^\w\- ]", "", heading.strip().lower())
+        anchors.add(re.sub(r"\s", "-", anchor))
+    return anchors
+
+
+def test_wave_14_has_exact_terminal_carry_population() -> None:
+    with DATA.open(newline="", encoding="utf-8") as handle:
+        rows = list(csv.DictReader(handle))
+    assert {row["source_result"] for row in rows} == EXPECTED
+    assert len(rows) == 6
+    by_result = {row["source_result"]: row for row in rows}
+
+    assert {
+        result
+        for result in EXPECTED
+        if by_result[result]["canonical_disposition"]
+        in {"Retained separate", "Negative boundary"}
+    } == INDEPENDENT
+    assert {
+        by_result[result]["canonical_target"]
+        for result in {"SP-R25", "SP-R26", "SP-R27"}
+    } == {"family:terminal-carry-dynamics"}
+    assert {
+        by_result[result]["canonical_target"] for result in {"SP-R28", "SP-R29"}
+    } == {"family:finite-terminal-certificate"}
+    assert by_result["SP-R28"]["canonical_disposition"] == "Corollary"
+
+    for row in rows:
+        source = ROOT / row["source_path"]
+        assert row["source_anchor"] in _anchors(source.read_text(encoding="utf-8"))
+        assert all(
+            row[field]
+            for field in (
+                "relation_proof",
+                "generic_exclusion",
+                "exception_class",
+                "locality_scale",
+                "lost_information",
+            )
+        )

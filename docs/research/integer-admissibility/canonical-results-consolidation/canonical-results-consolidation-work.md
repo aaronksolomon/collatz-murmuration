@@ -659,3 +659,25 @@ The named delta raises the theoretical population from 305 to 308. Coverage
 is now 199 of 308 labels, with 109 unresolved. The live independent queue
 contains 63 statements, the historical register remains at nine entries,
 and no empirical result or new canonical number is admitted.
+
+## Entry 28: Terminal-Carry And Finite-Certificate Wave 14
+
+**Status: six-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 14 disposes SP-R24--SP-R29. SP-R24 is the signed-coordinate corollary of
+the already audited defect-residue event. In
+`family:terminal-carry-dynamics`, SP-R25 is the direct terminal Beatty split,
+while SP-R26 and SP-R27 independently retain the exact carry recurrence and
+the two-boundary localization with forced extreme suffixes.
+
+SP-R28--SP-R29 form `family:finite-terminal-certificate`. The exact symbolic
+graph certificate is retained as the proof mechanism for SP-R29 rather than
+as a second independent theorem. SP-R29 retains the exact exclusion of the
+19 certified positive-$D$ canonical convergent rows. No conclusion is
+extrapolated beyond the declared language, row envelope, state bits, or
+certificate bound.
+
+Coverage is now 205 of 308 theoretical labels. The live independent queue
+contains 66 statements, the historical register remains at nine entries,
+and no empirical result or new canonical number is admitted.
