@@ -113,6 +113,10 @@ targets only until their translation lemmas and compact proofs pass review.
   endpoint, contact, and reset-geometry dispositions.
 - [`wave-15-dependency-report.md`](./wave-15-dependency-report.md) — affine
   contact compression and conditional reset-bound audit.
+- [`wave-16-dispositions.csv`](./wave-16-dispositions.csv) — root-competition,
+  first-loss, and pinned-suffix contact-cylinder dispositions.
+- [`wave-16-dependency-report.md`](./wave-16-dependency-report.md) — exact
+  first-defect valuation, dyadic-cylinder, and prefix-completion audit.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

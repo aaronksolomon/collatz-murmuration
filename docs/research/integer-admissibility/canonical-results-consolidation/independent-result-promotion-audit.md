@@ -5,7 +5,7 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 68 reviewed live results whose
+The unified provenance crosswalk identifies 72 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
 this does not imply 68 new top-level result families. A result may become a
@@ -40,6 +40,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | SP-R17 | selector-alignment-arithmetic | 1 | mechanical Beatty support | The corrected exact dyadic expansion and oddness statement replace a false historical valuation route |
 | SP-R20 | dyadic-deficit-arithmetic | 1 | bounded dyadic deficit interval | The low-bit Hensel reduction leaves at most one candidate with an exact full-depth valuation test |
 | SP-R22 | dyadic-deficit-arithmetic | 1 | dyadic unit subgroup | The subgroup-membership and discrete-log classification is distinct from bounded-candidate reduction |
+| CRF-R16 | first-loss-cylinder | 1 | canonical rooted-loss expansion; bridge legality | The first positive bridge phase determines the exact loss valuation without any support-rank hypothesis |
 | RE-R1 | rooted-obstruction-and-carry | 1 | cyclic extension foundation | IA-R1 does not preserve the distinguished bounded carry representative |
 | RE-R2 | integral-monodromy | 1 | RE-R1 | The filtered splitting parameter is not a transfer-circuit corollary |
 | RE-R4 | finite-relation-lattices | 1 | RE-R1--RE-R3 | IA-R1.6 identifies the quotient but not the finite-support legal relation lattices |
@@ -53,6 +54,8 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CRF-F4 | mechanical-root-bridge-geometry | 2 | affine-cycle foundation | The maximum-walk root and minimum-$F$ plateau tie-break define the canonical representative used by all rooted-loss results |
 | CRF-R6a | mechanical-root-bridge-geometry | 2 | CRF-R6; coprime centered-prefix lemma | Unique maximum-walk rooting on coprime rows removes a representative ambiguity not resolved by the bridge language alone |
 | CRF-R5 | mechanical-root-bridge-geometry | 2 | CRF-F4; CRF-R1; affine-cycle foundation | The injectivity theorem proves that canonical rooted loss is a lossless coordinate rather than a quotient |
+| CRF-R17 | first-loss-cylinder | 2 | CRF-R4; CRF-R16 | Exact valuation selects the proper arithmetic-band lift and pins the integer candidate to the mechanical dyadic prefix cylinder |
+| CRF-R18 | contact-cut-completion | 2 | affine concatenation; suffix-cylinder residue | The unique completing prefix numerator and rotated-numerator quotient retain cut and representative data absent from abstract transfer |
 | CRF-R36 | green-floor-geometry | 2 | IA-R2 / CRF-R35 | The positive Green probability partition and singleton response bounds are not contained in the Green equation alone |
 | CBR-R2 | legal-boundary-reconstruction | 2 | CRF-R35; RT-R3--RT-R5 | Valuation, primitive content, and legality decoding are representative properties |
 | CBR-R3 | legal-boundary-reconstruction | 2 | CBR-R2; RBN-R7 | The full coarea and two-ledger geometry exceeds IA-R2's compressed statement |
@@ -85,6 +88,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CBR-R18.4 | low-height-localization | 3 | CBR-R13--CBR-R17 | This reusable incidence theorem is an imported premise of IA-R5 |
 | CRF-R12 | rank-zero-singleton-exclusion | 3 | IA-R2 / CRF-R6 | Primitivity of every legal singleton is a distinct representative theorem not supplied by the polynomial exclusion |
 | CRF-R13 | rank-zero-singleton-exclusion | 3 | CRF-F4; CRF-R12 | Exact maximum-plateau singleton rerooting closes a distinct canonical-representative question |
+| CRF-R19 | contact-cut-completion | 3 | CRF-R16; CRF-R18 | The cut-local valuation and positive support budget give reusable rank reductions not implied by the completion identity alone |
 | CB-R3 | row-arithmetic-finite-bounds | 3 | AB-R8; CB-R2 | The direct AB analytic envelope is a reusable row-uniform inequality with explicit Diophantine dependence |
 | CB-R5 | row-arithmetic-finite-bounds | 3 | CB-R4 | The exact rational continued-fraction certificate is independently reproducible |
 | CB-R6 | row-arithmetic-finite-bounds | 3 | CB-R3; CB-R5 | The exact $2^{71}$ threshold theorem has a distinct declared finite top-row domain |

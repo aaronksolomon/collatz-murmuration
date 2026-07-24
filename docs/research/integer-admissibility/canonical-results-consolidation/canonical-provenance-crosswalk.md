@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated crosswalk through Wave 15 plus the 2026-07-24 source delta; canonical survey incomplete
+Status: generated crosswalk through Wave 16 plus the 2026-07-24 source delta; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -29,10 +29,10 @@ a reserved result number.
 | Promotion class | Count |
 |---|---:|
 | absorbed | 8 |
-| corollary | 112 |
+| corollary | 114 |
 | historical reference | 9 |
 | imported dependency | 16 |
-| independent IA code required | 68 |
+| independent IA code required | 72 |
 
 ## Source-To-Canonical View
 
@@ -120,6 +120,12 @@ a reserved result number.
 | [CRF-R11](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r11--exact-one-interval-and-two-token-syndromes) | wave-9 | Proved for legal maximum-rooted bridges | Every legal token-rank-one or token-rank-two bridge in the binary-increment AB strip | Retained separate | independent IA code required | `family:mechanical-root-bridge-geometry` | IA-R2.10 classifies legal rises, IA-R2.11 gives interval costs, and CRF-R4 gives the exact modulus-4D and modulus-8D syndromes |
 | [CRF-R12](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r12--every-legal-singleton-bridge-is-primitive) | wave-9 | Proved | Every legal singleton bridge on any positive-D AB-strip row | Retained separate | independent IA code required | `family:rank-zero-singleton-exclusion` | The singleton gap defect has one +1 and one -1; it cannot be periodic relative to the repeated mechanical increment word |
 | [CRF-R13](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r13--exact-canonical-rerooting-of-singleton-bridges) | wave-9 | Proved | Every legal singleton bridge with d=gcd(u z) | Retained separate | independent IA code required | `family:rank-zero-singleton-exclusion` | Maximum-walk reroots lie in one phase class modulo u/d; monotonic mechanical weights make the final occurrence the unique minimum-F canonical root |
+| [CRF-R14](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r14--exact-total-loss-decomposition) | wave-16 | Proved | Every canonical maximum-rooted bridge and its rotation class | Corollary | corollary | `family:root-competition-wall` | Adding and subtracting the canonical rooted numerator splits total loss exactly into nonnegative rooted bridge loss and root-competition loss |
+| [CRF-R15](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r15--cycle-facing-total-wall-inequality) | wave-16 | Proved necessary condition, conditional on the imported Barina verification | Every least-period nontrivial positive integer cycle under the imported verified basin | Corollary | corollary | `family:root-competition-wall` | CRF-R14 and rho_min/D>=2^71 immediately give the displayed total-wall upper bound after using M_{u,z}=D m_A |
+| [CRF-R16](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r16--universal-first-defect-valuation) | wave-16 | Proved for every nonzero legal maximum-rooted bridge | Every nonzero legal bridge at the canonical maximum root | Retained separate | independent IA code required | `family:first-loss-cylinder` | The first positive bridge phase has unit height and contributes the unique least dyadic exponent in the exact positive loss expansion, fixing v_2(Delta) exactly |
+| [CRF-R17](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r17--exact-arithmetic-band-and-first-loss-cylinder-pinning) | wave-16 | Proved from CRF-R4 and CRF-R16 | Every admissible nonzero maximum-rooted bridge with the displayed first phase and e>=1 for the congruence; the p=1 exclusion is in the IA AB strip | Retained separate | independent IA code required | `family:first-loss-cylinder` | Combining the exact admissible loss band with CRF-R16 selects the unique exact-valuation lift for j and pins every integer candidate to the mechanical dyadic prefix cylinder |
+| [CRF-R18](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r18--pinned-suffix-prefix-completion-identity) | wave-16 | Proved conditional only on the stated contact-cut and integer-cycle hypotheses | A legal bridge permanently returned to zero at the mechanical kth-one cut and an integer-cycle completion through the common suffix | Retained separate | independent IA code required | `family:contact-cut-completion` | Affine concatenation and the unique suffix-cylinder residue give the exact prefix loss factorization, unique completing numerator, rotated-numerator quotient, and strict completion range |
+| [CRF-R19](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r19--contact-cut-first-defect-and-support-reduction) | wave-16 | Proved from CRF-R16 and CRF-R18 | Every nonzero prefix bridge under the CRF-R18 contact-cut hypotheses | Retained separate | independent IA code required | `family:contact-cut-completion` | Odd factorization transfers the universal first-defect valuation to K_B; the localized positive loss expansion yields exact support bounds and the rank-one identity |
 | [CRF-R2](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r2--separable-discrete-convexity) | wave-9 | Proved | Formal nonnegative integral defect heights in the CRF-R1 coordinate | Corollary | corollary | `IA-R2` | The second difference and marginal loss follow termwise from the IA-R2/CRF-R1 dyadic weighted formula |
 | [CRF-R3](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r3--weighted-support-bounds) | wave-9 | Proved | Every nonnegative bridge-height profile with the declared positive phase set | Corollary | corollary | `IA-R2` | IA-R2.11 bounds every height-h phase by its first h coarea layers; the mechanical-weight identity gives the displayed row bounds |
 | [CRF-R34](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r34--exact-complete-cyclic-response-of-a-legal-singleton) | wave-5 | Proved | Every legal singleton phase on the lower-mechanical trough word | Corollary | corollary | `family:rank-zero-singleton-exclusion` | CRF-R34 gives the complete rotated numerator response and root competition |
@@ -405,6 +411,13 @@ a reserved result number.
 | SP-R7 | Corollary | corollary | Representative refinement |
 | SP-R8 | Corollary | corollary | Representative refinement |
 
+### `family:contact-cut-completion`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CRF-R18 | Retained separate | independent IA code required | Representative refinement |
+| CRF-R19 | Retained separate | independent IA code required | Quantitative refinement |
+
 ### `family:dyadic-deficit-arithmetic`
 
 | Source | Disposition | Promotion class | Role |
@@ -426,6 +439,13 @@ a reserved result number.
 |---|---|---|---|
 | SP-R28 | Corollary | corollary | Exclusion corollary |
 | SP-R29 | Retained separate | independent IA code required | Exclusion corollary |
+
+### `family:first-loss-cylinder`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CRF-R16 | Retained separate | independent IA code required | Representative refinement |
+| CRF-R17 | Retained separate | independent IA code required | Arithmetic refinement |
 
 ### `family:green-floor-geometry`
 
@@ -522,6 +542,13 @@ a reserved result number.
 |---|---|---|---|
 | RBN-R12b | Retained separate | independent IA code required | Representative refinement |
 | RBN-R12c | Retained separate | independent IA code required | Exclusion corollary |
+
+### `family:root-competition-wall`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CRF-R14 | Corollary | corollary | Translation |
+| CRF-R15 | Corollary | corollary | Exclusion corollary |
 
 ### `family:row-arithmetic-finite-bounds`
 
@@ -641,6 +668,10 @@ theoretical coverage and dependency ordering.
 | CRF-R11 | `family:mechanical-root-bridge-geometry` | Representative refinement | IA-R2.10 classifies legal rises, IA-R2.11 gives interval costs, and CRF-R4 gives the exact modulus-4D and modulus-8D syndromes |
 | CRF-R12 | `family:rank-zero-singleton-exclusion` | Representative refinement | The singleton gap defect has one +1 and one -1; it cannot be periodic relative to the repeated mechanical increment word |
 | CRF-R13 | `family:rank-zero-singleton-exclusion` | Representative refinement | Maximum-walk reroots lie in one phase class modulo u/d; monotonic mechanical weights make the final occurrence the unique minimum-F canonical root |
+| CRF-R16 | `family:first-loss-cylinder` | Representative refinement | The first positive bridge phase has unit height and contributes the unique least dyadic exponent in the exact positive loss expansion, fixing v_2(Delta) exactly |
+| CRF-R17 | `family:first-loss-cylinder` | Arithmetic refinement | Combining the exact admissible loss band with CRF-R16 selects the unique exact-valuation lift for j and pins every integer candidate to the mechanical dyadic prefix cylinder |
+| CRF-R18 | `family:contact-cut-completion` | Representative refinement | Affine concatenation and the unique suffix-cylinder residue give the exact prefix loss factorization, unique completing numerator, rotated-numerator quotient, and strict completion range |
+| CRF-R19 | `family:contact-cut-completion` | Quantitative refinement | Odd factorization transfers the universal first-defect valuation to K_B; the localized positive loss expansion yields exact support bounds and the rank-one identity |
 | CRF-R36 | `family:green-floor-geometry` | Foundation | CRF-R35 gives the positive Green inverse; partition of the mechanical forcing yields the probability measure and exact singleton coordinate formulas, while balanced weights give the row-uniform bounds |
 | CRF-R48 | `IA-R3` | Representative refinement | RT-R8 identifies the cyclic derivative but not the complete legal concatenation and cofactor theorem |
 | CRF-R5 | `family:mechanical-root-bridge-geometry` | Representative refinement | The loss recovers F and the rational start F/D; deterministic parity iteration recovers the rooted word and canonical necklace |

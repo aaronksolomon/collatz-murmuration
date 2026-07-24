@@ -696,3 +696,23 @@ floor-loss, transport, and contact hypotheses explicit.
 Coverage is now 213 of 308 theoretical labels. The live independent queue
 contains 68 statements, the historical register remains at nine entries,
 and no empirical result or new canonical number is admitted.
+
+## Entry 30: First-Loss And Contact-Cylinder Wave 16
+
+**Status: six-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 16 disposes CRF-R14--CRF-R19. CRF-R14--CRF-R15 compress into
+`family:root-competition-wall` as the exact total-loss decomposition and its
+verified-basin corollary. CRF-R16--CRF-R17 form
+`family:first-loss-cylinder` and retain the universal first-defect valuation
+and exact arithmetic-band/dyadic-cylinder pin.
+
+CRF-R18--CRF-R19 form `family:contact-cut-completion` and retain the unique
+pinned-suffix prefix completion together with its localized valuation and
+support-rank reduction. Their contact-cut and integer-cycle hypotheses remain
+explicit; no global contact-supply conclusion is inferred.
+
+Coverage is now 219 of 308 theoretical labels. The live independent queue
+contains 72 statements, the historical register remains at nine entries,
+and no empirical result or new canonical number is admitted.
