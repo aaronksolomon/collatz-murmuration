@@ -418,8 +418,12 @@ post-baseline delta wave.
 - [x] Survey AB-R1--AB-R4, CRF-F4, CRF-R1--CRF-R5, CRF-R7, and
   CRF-R9--CRF-R13 as the mechanical-root, rooted-loss, early bridge, and
   singleton-representative layer against the already admitted IA-R2 geometry.
-- [ ] Survey the remaining row-arithmetic and external-import inputs without
-  weakening scope.
+- [x] Survey CB-R1--CB-R7 and CB-R9--CB-R11 as the direct AB row-bound
+  certificate and the independent external cycle-length imports, preserving
+  unconditional, computer-assisted, negative-boundary, and verified-basin
+  scopes.
+- [ ] Survey the remaining reciprocal-band algebra/norm foundations and
+  external imports without weakening scope.
 - [x] Audit the dependency-closed rank-zero and singleton-exclusion Wave 5:
   AB-R5--AB-R8, CC-R11, CB-R8, CRF-F5--CRF-F7, CRF-R34,
   CRF-R37--CRF-R41, and CRF-R43--CRF-R45.

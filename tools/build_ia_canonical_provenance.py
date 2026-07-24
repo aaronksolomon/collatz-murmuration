@@ -92,7 +92,7 @@ def render(rows: tuple[Row, ...]) -> str:
         "",
         "Date: 2026-07-24",
         "",
-        "Status: generated unified crosswalk through Wave 9; canonical survey incomplete",
+        "Status: generated unified crosswalk through Wave 10; canonical survey incomplete",
         "",
         "This file is generated from every authoritative `*dispositions.csv` file in",
         "`canonical-results-consolidation/`. It owns promotion history, source-to-IA",
@@ -197,7 +197,7 @@ def render(rows: tuple[Row, ...]) -> str:
         for row in historical:
             lines.append(f"- `{row.source_result}` — {_cell(row.notes)}")
     else:
-        lines.append("No reviewed result through Wave 9 is currently classified historical-only.")
+        lines.append("No reviewed result through Wave 10 is currently classified historical-only.")
     lines.append("")
     return "\n".join(lines)
 

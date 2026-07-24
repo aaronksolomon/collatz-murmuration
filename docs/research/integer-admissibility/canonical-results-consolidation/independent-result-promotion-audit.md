@@ -5,10 +5,10 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 37 reviewed live results whose
+The unified provenance crosswalk identifies 45 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
-this does not imply 37 new top-level result families. A result may become a
+this does not imply 45 new top-level result families. A result may become a
 decimal member of a cohesive family or, when genuinely independent, a
 standalone top-level result.
 
@@ -33,6 +33,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CC-R1 | affine-cycle-foundations | 1 | binary parity-word definition | The exact affine numerator composition defines the scalar coordinate used by every later IA obstruction |
 | CC-R3 | affine-cycle-foundations | 1 | CC-R1 | The unique rational-cycle theorem defines the cyclic fixed profile before any transfer or bridge refinement |
 | CC-R5 | affine-cycle-foundations | 1 | CC-R2--CC-R4 | The one-root divisibility equivalence includes integrality propagation and prescribed parity realization |
+| CB-R1 | row-arithmetic-finite-bounds | 1 | affine-cycle foundation | Strict one-count monotonicity is the exact reduction from all positive rows to the top row |
 | RE-R1 | rooted-obstruction-and-carry | 1 | cyclic extension foundation | IA-R1 does not preserve the distinguished bounded carry representative |
 | RE-R2 | integral-monodromy | 1 | RE-R1 | The filtered splitting parameter is not a transfer-circuit corollary |
 | RE-R4 | finite-relation-lattices | 1 | RE-R1--RE-R3 | IA-R1.6 identifies the quotient but not the finite-support legal relation lattices |
@@ -63,10 +64,17 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CBR-R18.4 | low-height-localization | 3 | CBR-R13--CBR-R17 | This reusable incidence theorem is an imported premise of IA-R5 |
 | CRF-R12 | rank-zero-singleton-exclusion | 3 | IA-R2 / CRF-R6 | Primitivity of every legal singleton is a distinct representative theorem not supplied by the polynomial exclusion |
 | CRF-R13 | rank-zero-singleton-exclusion | 3 | CRF-F4; CRF-R12 | Exact maximum-plateau singleton rerooting closes a distinct canonical-representative question |
+| CB-R3 | row-arithmetic-finite-bounds | 3 | AB-R8; CB-R2 | The direct AB analytic envelope is a reusable row-uniform inequality with explicit Diophantine dependence |
+| CB-R5 | row-arithmetic-finite-bounds | 3 | CB-R4 | The exact rational continued-fraction certificate is independently reproducible |
+| CB-R6 | row-arithmetic-finite-bounds | 3 | CB-R3; CB-R5 | The exact $2^{71}$ threshold theorem has a distinct declared finite top-row domain |
+| CB-R7 | row-arithmetic-finite-bounds | 3 | CB-R2--CB-R6 | The unconditional finite row-floor theorem is distinct from the basin-dependent cycle exclusion |
 | RBN-R12d | noncoprime-sheet-algebra | 3 | RBN-R12a--RBN-R12c | Its distinct cokernel proves that the reduced folded operator is not the full sheet theorem |
 | CBR-C2 | architectural-negative-boundaries | 4 | CBR-R9--CBR-R18 | Exact computer-assisted counterexamples constrain the span--pin architecture |
 | RT-R11 | legal-seam-dynamics | 4 | RT-R9--RT-R10 | Its finite certificate and first-crossing claim are not symbolic decoder corollaries |
 | RT-R15 | multiscale-repayment | 4 | RT-R12--RT-R14 | The proved peel identity is independent; conjectural absorption remains excluded |
+| CB-R9 | row-arithmetic-finite-bounds | 4 | CB-R5 | The exact endpoint is a live negative boundary on the present direct-envelope certificate |
+| CB-R10 | external-cycle-length-bounds | 4 | Simons--de Weger import | The unconditional cycle-length theorem has a proof mechanism independent of AB minimax and verified basins |
+| CB-R11 | external-cycle-length-bounds | 4 | Hercher theorem; Barina verification | The stronger combined bound retains a distinct imported computational premise |
 
 ## Admission And Numbering Rule
 

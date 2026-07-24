@@ -84,6 +84,10 @@ targets only until their translation lemmas and compact proofs pass review.
   rooted-loss, low-token, and singleton-representative dispositions.
 - [`wave-9-dependency-report.md`](./wave-9-dependency-report.md) — overlap
   with IA-R2 legal/coarea geometry and the surviving representative results.
+- [`wave-10-dispositions.csv`](./wave-10-dispositions.csv) — row arithmetic,
+  exact continued-fraction certificates, and external length bounds.
+- [`wave-10-dependency-report.md`](./wave-10-dependency-report.md) — direct
+  AB certificate dependencies, exact endpoint, and imported-bound comparison.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

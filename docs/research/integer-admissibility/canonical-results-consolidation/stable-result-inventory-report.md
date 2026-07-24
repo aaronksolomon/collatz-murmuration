@@ -24,13 +24,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 151 |
+| `disposed` | 161 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 154 |
+| `unresolved` | 144 |
 
-Disposition-bearing coverage is `151` disposed and
-`154` unresolved.
+Disposition-bearing coverage is `161` disposed and
+`144` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -42,25 +42,16 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-The mechanical-root and early bridge geometry is audited through Wave 9.
-Row-arithmetic and remaining external-import results are the next
-dependency-ordered population.
+The row-arithmetic certificate and external cycle-length bounds are
+audited through Wave 10. Reciprocal-band algebra/norm foundations and
+their remaining external imports are the next dependency-ordered
+population.
 The inventory remains
 frozen at the baseline commit; later theorem additions require a named
 delta wave.
 
 ## Unresolved Disposition-Bearing Labels
 
-- `CB-R1` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CB-R10` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CB-R11` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CB-R2` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CB-R3` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CB-R4` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CB-R5` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CB-R6` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CB-R7` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CB-R9` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `CBR-R1` — `docs/research/integer-admissibility/central-bridge/central-bridge-results.md`
 - `CG-R1` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
 - `CG-R2` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`

@@ -533,3 +533,26 @@ population to 308. The generator now reads both source files and the theorem
 index from commit `29a30c5`; coverage is again exactly 151 of the frozen 305.
 The three later results remain untouched and are reserved for a named delta
 wave after baseline closure.
+
+## Entry 23: Row-Arithmetic And External Length-Bound Wave 10
+
+**Status: ten-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 10 disposes CB-R1--CB-R7 and CB-R9--CB-R11 around the already audited
+CB-R8 finite cycle exclusion. The direct
+`family:row-arithmetic-finite-bounds` retains strict one-count monotonicity,
+the AB analytic envelope, exact continued-fraction certificate, certified
+$2^{71}$ threshold, unconditional finite row-floor theorem, and the exact
+negative endpoint of the present certificate. CB-R2 and CB-R4 are subordinate
+domain and classical-approximation reductions.
+
+CB-R10 and CB-R11 form the distinct
+`family:external-cycle-length-bounds`. The former is unconditional and
+independent of verified basins; the latter is stronger numerically but
+retains the Hercher--Barina imported verification interface. Neither is
+absorbed into the direct AB certificate.
+
+Coverage is now 161 of 305 theoretical labels. The live independent queue
+contains 45 statements, the historical register remains at seven entries,
+and no empirical result or new canonical number is admitted.

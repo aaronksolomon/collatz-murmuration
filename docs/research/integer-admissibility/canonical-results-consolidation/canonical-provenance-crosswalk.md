@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated unified crosswalk through Wave 9; canonical survey incomplete
+Status: generated unified crosswalk through Wave 10; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -29,10 +29,10 @@ a reserved result number.
 | Promotion class | Count |
 |---|---:|
 | absorbed | 8 |
-| corollary | 83 |
+| corollary | 85 |
 | historical reference | 7 |
 | imported dependency | 16 |
-| independent IA code required | 37 |
+| independent IA code required | 45 |
 
 ## Source-To-Canonical View
 
@@ -46,7 +46,17 @@ a reserved result number.
 | [AB-R6](../../../../docs/research/ab-minimax/ab-minimax-results.md#ab-r6--mechanical-equality-profile) | wave-5 | Proved | AB-minimax ceiling-root equality domain | Imported unchanged | imported dependency | `family:rank-zero-singleton-exclusion` | AB-R6 identifies the mechanical equality profile used by CRF-F5 |
 | [AB-R7](../../../../docs/research/ab-minimax/ab-minimax-results.md#ab-r7--sharp-inner-ab-minimax) | wave-5 | Proved | Sharp inner AB minimax domain | Imported unchanged | imported dependency | `family:rank-zero-singleton-exclusion` | AB-R7 supplies the sharp minimax inequality behind the floor foundation |
 | [AB-R8](../../../../docs/research/ab-minimax/ab-minimax-results.md#ab-r8--ab-minimax-theorem) | wave-5 | Proved | Every positive-denominator row in the AB minimax theorem | Imported unchanged | imported dependency | `family:rank-zero-singleton-exclusion` | AB-R8 supplies the row floor used by CRF-F5 and the finite-front chain |
+| [CB-R1](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cb-r1--strict-monotonicity-in-one-count) | wave-10 | Proved | Fixed n>=2 and positive-D rows 1<=u'<u<=floor(n/log_2 3) | Retained separate | independent IA code required | `family:row-arithmetic-finite-bounds` | Changing a zero bit to one strictly increases every numerator while decreasing the positive denominator, so the row-maximal floor strictly increases with u |
+| [CB-R10](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cb-r10--simonsde-weger-unconditional-cycle-length-bound) | wave-10 | Imported proved | Every nontrivial positive integer Collatz cycle | Retained separate | independent IA code required | `family:external-cycle-length-bounds` | Simons and de Weger's linear-forms argument gives total parity length greater than 17087915 independently of AB minimax and verified-basin computation |
+| [CB-R11](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cb-r11--hercherbarina-combined-lower-bound) | wave-10 | Imported proved theorem combined with imported exact verification | Every nontrivial positive integer cycle under Hercher's verification premise supplied by Barina below 2^71 | Retained separate | independent IA code required | `family:external-cycle-length-bounds` | Hercher forces more than 1.375e11 odd members from the verified range; D>0 converts this to total length greater than 2.179e11 |
+| [CB-R2](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cb-r2--top-row-ab-strip-placement) | wave-10 | Proved | Every top positive row u(n) with n>=4 | Corollary | corollary | `family:row-arithmetic-finite-bounds` | Elementary bounds on log_2 3 place u(n) in the exact AB minimax strip |
+| [CB-R3](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cb-r3--direct-ab-envelope) | wave-10 | Proved | Every positive-D AB-strip row with 3/2<n/u<2 | Retained separate | independent IA code required | `family:row-arithmetic-finite-bounds` | The lower-mechanical rooted numerator is bounded by a geometric series and AB-R8 transfers that bound to the row-maximal cyclic floor |
+| [CB-R4](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cb-r4--one-sided-best-approximation-reduction) | wave-10 | Imported classical theorem with repository application | Rationals p/q>log_2 3 with q<=U and all top-row ratios n/u(n) for n<=N | Corollary | corollary | `family:row-arithmetic-finite-bounds` | The classical upper convergent/semiconvergent theorem reduces the minimum positive gap to the last admissible upper approximant; CB-R5 supplies the exact instance |
+| [CB-R5](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cb-r5--exact-approximant-certificate) | wave-10 | Computer-assisted proved by exact rational arithmetic | The declared N=114208327603, U=floor(N/log_2 3), and 40-term rational log enclosures | Retained separate | independent IA code required | `family:row-arithmetic-finite-bounds` | Exact atanh-series intervals certify U, the continued-fraction prefix, P/Q, and the next upper semiconvergent denominator |
+| [CB-R6](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cb-r6--certified-threshold-inequality) | wave-10 | Computer-assisted proved by exact rational arithmetic | Every top row with 4<=n<=114208327603 | Retained separate | independent IA code required | `family:row-arithmetic-finite-bounds` | CB-R3 plus the CB-R4--CB-R5 exact one-sided gap and rational log lower enclosure prove M(n,u(n))<2^71 |
+| [CB-R7](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cb-r7--finite-row-floor-bound) | wave-10 | Computer-assisted proved | Every top positive row with 2<=n<=114208327603 | Retained separate | independent IA code required | `family:row-arithmetic-finite-bounds` | CB-R2--CB-R6 handle n>=4 and direct exact values handle n=2,3, giving the unconditional finite row-floor theorem |
 | [CB-R8](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cb-r8--finite-positive-cycle-exclusion) | wave-5 | Proved conditional on the imported 2^71 verified basin | Positive integer cycles with parity length n<=114208327603 | Imported unchanged | imported dependency | `family:rank-zero-singleton-exclusion` | CB-R8 discharges the finite n<3423 front used by CRF-R44 |
+| [CB-R9](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cb-r9--exact-endpoint-of-the-present-direct-envelope-certificate) | wave-10 | Computer-assisted proved by exact rational arithmetic | The CB-R3 direct-envelope certificate at the 2^71 basin threshold | Negative boundary | independent IA code required | `family:row-arithmetic-finite-bounds` | The next upper semiconvergent begins at N+1 and the exact threshold quantity falls below one, proving the present certificate cannot extend farther |
 | [CBR-C1](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-c1--exact-maximum-root-census-through-n22) | wave-7 | Computer-assisted proved on the displayed finite domain | Every maximum-walk root in 3<=n<=22, z<=u<2z, gcd(n,u)=1, and D>1; 72168 nonzero legal roots | Historical or diagnostic only | historical reference | none | Exact integer census verifies reconstruction and repayment equivalence but has no nonzero admissible record, so its admissibility implications receive no nonvacuous test |
 | [CBR-C2](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-c2--exact-counterexamples-to-the-universal-spanpin-target) | wave-1 | Computer-assisted proved on the declared CBR-E2 sampled domain | Exactly 5874 positive rational-repayment residuals from the two deterministic CBR-E2 panels; exact checker and artifacts declared in source | Negative boundary | independent IA code required | `IA-R5` | IA-R5 canonical boundary records that the universal strict span-pin implication is false on the exact declared finite domain |
 | [CBR-R10](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r10--knight-chord-determinants-and-prime-resonance) | wave-2 | Proved for every coprime positive-D CBR row | Every coprime positive-D CBR row | Corollary | corollary | `IA-R6` | IA-R6.1--IA-R6.4 reproduce the exact chord determinant factorization and full prime-power resonance restriction |
@@ -324,6 +334,13 @@ a reserved result number.
 | ML-R3 | Corollary | corollary | Foundation |
 | ML-R5 | Corollary | corollary | Foundation |
 
+### `family:external-cycle-length-bounds`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CB-R10 | Retained separate | independent IA code required | Exclusion corollary |
+| CB-R11 | Retained separate | independent IA code required | Exclusion corollary |
+
 ### `family:green-floor-geometry`
 
 | Source | Disposition | Promotion class | Role |
@@ -380,6 +397,19 @@ a reserved result number.
 | CRF-R45 | Corollary | corollary | Exclusion corollary |
 | CRF-R9 | Corollary | corollary | Representative refinement |
 
+### `family:row-arithmetic-finite-bounds`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CB-R1 | Retained separate | independent IA code required | Foundation |
+| CB-R2 | Corollary | corollary | Foundation |
+| CB-R3 | Retained separate | independent IA code required | Exclusion corollary |
+| CB-R4 | Corollary | corollary | Foundation |
+| CB-R5 | Retained separate | independent IA code required | Foundation |
+| CB-R6 | Retained separate | independent IA code required | Exclusion corollary |
+| CB-R7 | Retained separate | independent IA code required | Exclusion corollary |
+| CB-R9 | Negative boundary | independent IA code required | Negative boundary |
+
 ### `family:sparse-cap-complexity-exclusion`
 
 | Source | Disposition | Promotion class | Role |
@@ -413,6 +443,14 @@ theoretical coverage and dependency ordering.
 
 | Source | Current association | Role | Retained content/debt |
 |---|---|---|---|
+| CB-R1 | `family:row-arithmetic-finite-bounds` | Foundation | Changing a zero bit to one strictly increases every numerator while decreasing the positive denominator, so the row-maximal floor strictly increases with u |
+| CB-R10 | `family:external-cycle-length-bounds` | Exclusion corollary | Simons and de Weger's linear-forms argument gives total parity length greater than 17087915 independently of AB minimax and verified-basin computation |
+| CB-R11 | `family:external-cycle-length-bounds` | Exclusion corollary | Hercher forces more than 1.375e11 odd members from the verified range; D>0 converts this to total length greater than 2.179e11 |
+| CB-R3 | `family:row-arithmetic-finite-bounds` | Exclusion corollary | The lower-mechanical rooted numerator is bounded by a geometric series and AB-R8 transfers that bound to the row-maximal cyclic floor |
+| CB-R5 | `family:row-arithmetic-finite-bounds` | Foundation | Exact atanh-series intervals certify U, the continued-fraction prefix, P/Q, and the next upper semiconvergent denominator |
+| CB-R6 | `family:row-arithmetic-finite-bounds` | Exclusion corollary | CB-R3 plus the CB-R4--CB-R5 exact one-sided gap and rational log lower enclosure prove M(n,u(n))<2^71 |
+| CB-R7 | `family:row-arithmetic-finite-bounds` | Exclusion corollary | CB-R2--CB-R6 handle n>=4 and direct exact values handle n=2,3, giving the unconditional finite row-floor theorem |
+| CB-R9 | `family:row-arithmetic-finite-bounds` | Negative boundary | The next upper semiconvergent begins at N+1 and the exact threshold quantity falls below one, proving the present certificate cannot extend farther |
 | CBR-C2 | `IA-R5` | Negative boundary | IA-R5 canonical boundary records that the universal strict span-pin implication is false on the exact declared finite domain |
 | CBR-R13 | `IA-R5` | Foundation | IA-R5.4 retains the exact span-area budget used by IA-R4 and closest-row localization; the full rearrangement hierarchy remains canonical in CBR-R13 |
 | CBR-R14 | `IA-R5` | Representative refinement | IA-R5.4 records the adjacent CRT pins; divisibility costs neutral-segment restrictions and low-height motifs remain canonical in CBR-R14 |
