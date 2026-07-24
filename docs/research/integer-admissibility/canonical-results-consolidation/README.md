@@ -147,6 +147,10 @@ targets only until their translation lemmas and compact proofs pass review.
   envelope, verified-basin, survivor-strip, and program-handoff dispositions.
 - [`wave-23-dependency-report.md`](./wave-23-dependency-report.md) — exact
   compression into the cycle-bound foundation and diagnostic routing.
+- [`wave-24-dispositions.csv`](./wave-24-dispositions.csv) — ABC Layer 1
+  Sturmian wall and determinant-ray dispositions.
+- [`wave-24-dependency-report.md`](./wave-24-dependency-report.md) —
+  mechanical-cylinder, wall-neighborhood, and positive-defect audit.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

@@ -5,7 +5,7 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 95 reviewed live results whose
+The unified provenance crosswalk identifies 99 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
 this does not imply 68 new top-level result families. A result may become a
@@ -46,6 +46,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CRF-R24 | mixed-radix-rho-cylinder-composition | 1 | affine word concatenation | The two-coordinate cylinder-pair composition law preserves both entrance and endpoint addresses |
 | CRF-R28 | christoffel-rho-cylinder-residual | 1 | ordered numerator concatenation | The exact cross-determinant multipliers reduce the neighboring Christoffel trace to a signed two-prime exponent state |
 | WU-R1 | integral-lift-rigidity | 1 | canonical closure-gap recurrence | The universal one-fifth separation is a quantitative lattice theorem for every nonintegral cyclic fixed profile |
+| L1-R1 | sturmian-wall-geometry | 1 | mechanical floor differences | The exact rotation coding and connected local-factor cylinders define the Layer 1 mechanical wall coordinate system |
 | RE-R1 | rooted-obstruction-and-carry | 1 | cyclic extension foundation | IA-R1 does not preserve the distinguished bounded carry representative |
 | RE-R2 | integral-monodromy | 1 | RE-R1 | The filtered splitting parameter is not a transfer-circuit corollary |
 | RE-R4 | finite-relation-lattices | 1 | RE-R1--RE-R3 | IA-R1.6 identifies the quotient but not the finite-support legal relation lattices |
@@ -67,6 +68,8 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | WU-R4 | canonical-carry-compression | 2 | canonical branch carries and odd-gap compression | The exact local recurrence and compressed alphabet are distinguished-representative data imported by RT-R5 |
 | WU-R8 | minimum-root-locking | 2 | exact orbit multiplication; row discrepancy spacing | The exact and gcd-sensitive thresholds identify when the physical minimum root is the canonical AB representative |
 | WU-R10 | terminal-overflow-geometry | 2 | canonical integral lift recurrence; carry alphabet | The complete quantized skew product and unique first-overflow transition are representative dynamics not preserved by the carry class |
+| L1-R3 | sturmian-wall-geometry | 2 | L1-R1 mechanical rotation coding | The main radius-three context has an intrinsic determinant interval and canonical defect pair |
+| L1-R4 | sturmian-wall-geometry | 2 | L1-R1 cylinder endpoints | The complete adjacent three-word wall partition retains explicit finite mechanical context geometry |
 | CRF-R36 | green-floor-geometry | 2 | IA-R2 / CRF-R35 | The positive Green probability partition and singleton response bounds are not contained in the Green equation alone |
 | CBR-R2 | legal-boundary-reconstruction | 2 | CRF-R35; RT-R3--RT-R5 | Valuation, primitive content, and legality decoding are representative properties |
 | CBR-R3 | legal-boundary-reconstruction | 2 | CBR-R2; RBN-R7 | The full coarea and two-ledger geometry exceeds IA-R2's compressed statement |
@@ -108,6 +111,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | WU-R16 | first-loss-cylinder-localization | 3 | WU-R13; mechanical Hensel address | The exact continuation quotient and transported valuation localize the first-loss phase to an explicit finite window |
 | WU-R17 | first-loss-cylinder-localization | 3 | CRF-R17; CRF-F8; parity-cylinder lifting | The finite binary parameter and ternary endpoint progression retain a distinct transport interface and its six-condition selector boundary |
 | WU-R18 | partial-closure-budget | 3 | affine prefix identity; mechanical positions | The exact cross comparison, mechanical residue bounds, and reciprocal budget additivity expose the surviving coupled suffix problem |
+| L1-R7 | determinant-ray-geometry | 3 | L1-R3; determinant-one parent chain | Positive one-count deficit has an exact determinant/margin perturbation and no-wrap cylinder-survival threshold |
 | CB-R3 | row-arithmetic-finite-bounds | 3 | AB-R8; CB-R2 | The direct AB analytic envelope is a reusable row-uniform inequality with explicit Diophantine dependence |
 | CB-R5 | row-arithmetic-finite-bounds | 3 | CB-R4 | The exact rational continued-fraction certificate is independently reproducible |
 | CB-R6 | row-arithmetic-finite-bounds | 3 | CB-R3; CB-R5 | The exact $2^{71}$ threshold theorem has a distinct declared finite top-row domain |

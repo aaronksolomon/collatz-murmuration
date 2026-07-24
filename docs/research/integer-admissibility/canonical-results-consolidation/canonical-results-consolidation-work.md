@@ -855,3 +855,23 @@ code and is not admitted as a theorem or conjecture.
 Coverage is now 261 of 308 theoretical labels. The live independent queue
 remains at 95 statements, the historical register contains ten entries, and
 no empirical result or new canonical number is admitted.
+
+## Entry 38: ABC Layer 1 Wall And Determinant-Ray Wave 24
+
+**Status: eight-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 24 disposes L1-R0--L1-R7. L1-R0 compresses as the Layer 0 survivor
+window corollary. L1-R1--L1-R4 form `family:sturmian-wall-geometry`; L1-R1,
+L1-R3, and L1-R4 retain the rotation coding, intrinsic determinant cylinder,
+and complete radius-three wall partition, while L1-R2 is their coordinate
+translation.
+
+L1-R5--L1-R7 form `family:determinant-ray-geometry`. The determinant-one and
+chain-invariance statements compress into their inputs, while L1-R7 retains
+the exact positive-defect same-cylinder threshold. The mechanical-word-only
+scope and missing cycle-witness transport remain explicit.
+
+Coverage is now 269 of 308 theoretical labels. The live independent queue
+contains 99 statements, the historical register remains at ten entries, and
+no empirical result or new canonical number is admitted.
