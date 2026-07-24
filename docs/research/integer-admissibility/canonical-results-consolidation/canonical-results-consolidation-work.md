@@ -797,3 +797,22 @@ that transfers CRF-R47 without adding a modular gate.
 Coverage is now 244 of 308 theoretical labels. The live independent queue
 contains 87 statements, the historical register remains at nine entries,
 and no empirical result or new canonical number is admitted.
+
+## Entry 35: Minimum-Root And Terminal-Overflow Wave 21
+
+**Status: five-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 21 disposes WU-R8--WU-R12. WU-R8 forms
+`family:minimum-root-locking` and retains its exact and gcd-sensitive
+thresholds. WU-R9 compresses into `family:green-carry-interface` as the exact
+dyadically tilted Green measure, without inferring a sign/contact theorem.
+
+WU-R10--WU-R12 form `family:terminal-overflow-geometry`. WU-R10 and WU-R11
+retain the quantized lift skew product and the explicit bridge loss forced by
+terminal overflow. WU-R12 compresses as their conditional high-return
+contrapositive and preserves the prefix-excursion boundary.
+
+Coverage is now 249 of 308 theoretical labels. The live independent queue
+contains 90 statements, the historical register remains at nine entries,
+and no empirical result or new canonical number is admitted.

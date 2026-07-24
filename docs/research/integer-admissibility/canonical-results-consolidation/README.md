@@ -134,6 +134,10 @@ targets only until their translation lemmas and compact proofs pass review.
   rigidity, gap-carry compression, and Knight-syzygy dispositions.
 - [`wave-20-dependency-report.md`](./wave-20-dependency-report.md) —
   representative carry alphabet, canonical lift-zero, and balance audit.
+- [`wave-21-dispositions.csv`](./wave-21-dispositions.csv) — minimum-root
+  locking, Green/carry interface, and terminal-overflow dispositions.
+- [`wave-21-dependency-report.md`](./wave-21-dependency-report.md) — exact
+  lift skew product, overflow loss, and carry-free suffix audit.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

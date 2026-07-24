@@ -26,13 +26,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 244 |
+| `disposed` | 249 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 64 |
+| `unresolved` | 59 |
 
-Disposition-bearing coverage is `244` disposed and
-`64` unresolved.
+Disposition-bearing coverage is `249` disposed and
+`59` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -44,8 +44,8 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-Wall Unification lift and carry foundations are audited through Wave 20.
-Minimum-root locking and terminal-overflow results WU-R8--WU-R12
+Wall Unification root locking and terminal overflow are audited through Wave 21.
+First-loss address and reciprocal-contact results WU-R13--WU-R20
 are the next dependency-ordered population.
 The original population remains frozen at the baseline commit;
 post-baseline additions enter only through an explicit named delta.
@@ -103,9 +103,6 @@ post-baseline additions enter only through an explicit named delta.
 - `L2-R7` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R8` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R9` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `WU-R10` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
-- `WU-R11` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
-- `WU-R12` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R13` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R14` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R15` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
@@ -114,8 +111,6 @@ post-baseline additions enter only through an explicit named delta.
 - `WU-R18` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R19` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R20` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
-- `WU-R8` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
-- `WU-R9` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 
 ## Coded Candidates Requiring Classification
 

@@ -5,7 +5,7 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 87 reviewed live results whose
+The unified provenance crosswalk identifies 90 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
 this does not imply 68 new top-level result families. A result may become a
@@ -65,6 +65,8 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CRF-R26 | mixed-radix-rho-cylinder-composition | 2 | CRF-R18--CRF-R19; CRF-R25 | The forced cross-determinant prefix numerator inherits exact completion, valuation, support, parity, and prefix tests |
 | CRF-R30 | christoffel-rho-cylinder-residual | 2 | CRF-R28 ordered standard-pair grammar | The exact exponent identities prove a live negative boundary on the favorable-node exclusion criterion |
 | WU-R4 | canonical-carry-compression | 2 | canonical branch carries and odd-gap compression | The exact local recurrence and compressed alphabet are distinguished-representative data imported by RT-R5 |
+| WU-R8 | minimum-root-locking | 2 | exact orbit multiplication; row discrepancy spacing | The exact and gcd-sensitive thresholds identify when the physical minimum root is the canonical AB representative |
+| WU-R10 | terminal-overflow-geometry | 2 | canonical integral lift recurrence; carry alphabet | The complete quantized skew product and unique first-overflow transition are representative dynamics not preserved by the carry class |
 | CRF-R36 | green-floor-geometry | 2 | IA-R2 / CRF-R35 | The positive Green probability partition and singleton response bounds are not contained in the Green equation alone |
 | CBR-R2 | legal-boundary-reconstruction | 2 | CRF-R35; RT-R3--RT-R5 | Valuation, primitive content, and legality decoding are representative properties |
 | CBR-R3 | legal-boundary-reconstruction | 2 | CBR-R2; RBN-R7 | The full coarea and two-ledger geometry exceeds IA-R2's compressed statement |
@@ -101,6 +103,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CRF-R31 | christoffel-rho-cylinder-residual | 3 | CRF-R25; CRF-R29--CRF-R30 | The residual is confined to two signed one-digit ternary possibilities even where the favorable exclusion has no coverage |
 | CRF-R33 | christoffel-rho-cylinder-residual | 3 | CRF-R29--CRF-R31 | The exact divisibility filter and negative-child sign collapse sharpen residual confinement without claiming global impossibility |
 | WU-R5 | canonical-root-lift-zero | 3 | explicit Rhin import; AB envelope; WU-R3 | Exact full- and quarter-cap onsets turn a canonical integer candidate into lift zero and a weighted compressed-carry balance |
+| WU-R11 | terminal-overflow-geometry | 3 | CRF-F8; WU-R10; positive bridge weights | A terminal lift overflow forces an explicit macroscopic bridge rise and normalized loss under the declared cycle-facing hypotheses |
 | CB-R3 | row-arithmetic-finite-bounds | 3 | AB-R8; CB-R2 | The direct AB analytic envelope is a reusable row-uniform inequality with explicit Diophantine dependence |
 | CB-R5 | row-arithmetic-finite-bounds | 3 | CB-R4 | The exact rational continued-fraction certificate is independently reproducible |
 | CB-R6 | row-arithmetic-finite-bounds | 3 | CB-R3; CB-R5 | The exact $2^{71}$ threshold theorem has a distinct declared finite top-row domain |

@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated crosswalk through Wave 20 plus the 2026-07-24 source delta; canonical survey incomplete
+Status: generated crosswalk through Wave 21 plus the 2026-07-24 source delta; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -29,10 +29,10 @@ a reserved result number.
 | Promotion class | Count |
 |---|---:|
 | absorbed | 8 |
-| corollary | 124 |
+| corollary | 126 |
 | historical reference | 9 |
 | imported dependency | 16 |
-| independent IA code required | 87 |
+| independent IA code required | 90 |
 
 ## Source-To-Canonical View
 
@@ -276,12 +276,17 @@ a reserved result number.
 | [WFE-W8](../../../../docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md#wfe-w8--exact-canonical-root-green-measure-and-sharpened-dyadic-ceiling) | wave-7 | Proved from CRF-R36 | Every legal canonical bridge in the positive-D AB strip | Retained separate | independent IA code required | `family:green-floor-geometry` | CRF-R36's transport formula identifies pi_0 with normalized mechanical weights; the gcd-sensitive atom bound yields the sharp c_u_z coefficient and strengthened dyadic ceiling |
 | [WFE-W9](../../../../docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md#wfe-w9--exact-weighted-low-height-localization) | wave-7 | Proved from WFE-W8 | Every legal canonical bridge in the positive-D AB strip with the WFE-W8 canonical Green measure | Retained separate | independent IA code required | `family:green-floor-geometry` | Weighted layer-cake decomposition gives both the forward floor ceiling and converse contact-mass lower bound, with the exact largest-atom finite-row refinement |
 | [WU-R1](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r1--universal-integral-lift-gap) | wave-20 | Proved | Every cyclic rooted word on a positive-denominator row | Retained separate | independent IA code required | `family:integral-lift-rigidity` | Nearest-nonnegative-integer errors below one fifth obey the homogeneous cyclic lift recurrence and must vanish because the one-period multiplier is below one, giving the universal nonintegral gap |
+| [WU-R10](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r10--first-lift-overflow-rigidity) | wave-21 | Proved on the positive integral branch | Every phase transition of a positive integral fixed profile in canonical least-residue coordinates | Retained separate | independent IA code required | `family:terminal-overflow-geometry` | The exact integral lift recurrence and branch-specific carry alphabet force the unique first-overflow transition and give the complete quantized zero- and odd-step skew product |
+| [WU-R11](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r11--terminal-overflow-forces-macroscopic-bridge-loss) | wave-21 | Proved for a hypothetical nontrivial positive integer cycle in the IA AB strip with n>=505 | Every hypothetical nontrivial positive integer cycle in the IA AB strip with n>=505 having a positive lift after the quarter-tail cut | Retained separate | independent IA code required | `family:terminal-overflow-geometry` | CRF-F8 supplies quarter-tail lift zero, WU-R10 makes the first later overflow macroscopically large, and exact odd-step transport plus positive bridge weights converts it to an explicit height rise and loss fraction |
+| [WU-R12](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r12--high-return-carry-free-suffix-and-prefix-localization) | wave-21 | Proved under the hypotheses of WU-R11 | Every WU-R11 cycle candidate whose relative rooted numerator exceeds the displayed loss threshold | Corollary | corollary | `family:terminal-overflow-geometry` | The contrapositive of WU-R11 eliminates terminal overflow; nonnegative integral lifts and WU-R10 then force a zero-lift zero-carry suffix and the exact closing-prefix source and excursion rules |
 | [WU-R2](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r2--uniform-integral-return-quality-threshold) | wave-20 | Proved from WU-R1 | Every cyclic rooted word on a positive-denominator row with the displayed orbit-wide minimum quality | Corollary | corollary | `family:integral-lift-rigidity` | WU-R1 supplies a phase with defect at least D/5 for every nonintegral profile; the universal numerator bound converts this directly to the stated quality threshold by contraposition |
 | [WU-R3](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r3--phase-source-and-gap-source-identities) | wave-20 | Proved | Every positive-denominator cyclic word; the gap-compressed identity uses the canonical maximum-walk bridge coordinates | Corollary | corollary | `family:canonical-carry-compression` | Iteration of RE-R1's phase carry recurrence gives its explicit scalar carry coordinate, and grouping one odd step with its zero gap rewrites the same coordinate in canonical bridge weights |
 | [WU-R4](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r4--local-gap-carry-recurrence-and-alphabet) | wave-20 | Proved | Every odd gap of every cyclic word in canonical least-residue coordinates | Retained separate | independent IA code required | `family:canonical-carry-compression` | Exact iteration across an odd step and its zero gap yields the compressed recurrence; the branch carry alphabets give its sharp interval and the rigid negative-digit alternatives |
 | [WU-R5](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r5--explicit-canonical-lift-zero-and-weighted-balance) | wave-20 | Proved from the explicit Rhin two-logarithm import and the canonical AB envelope | Every positive-denominator row for the envelope; integer-cycle conclusions use the canonical maximum-walk root and n>=91 or n>=505 as displayed | Retained separate | independent IA code required | `family:canonical-root-lift-zero` | The explicit polynomial AB envelope gives exact lift-zero on the canonical integer candidate, and WU-R3 then converts it into a probability-weighted compressed-carry balance with explicit full- and quarter-cap onsets |
 | [WU-R6](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r6--negative-carry-address-threshold) | wave-20 | Proved from WU-R4 | Every negative compressed carry; the mass conclusions additionally assume WU-R5 weighted balance | Corollary | corollary | `family:canonical-carry-compression` | WU-R4 and nonnegativity of the next residue give the address threshold, while its two-valued negative alphabet and weighted balance give the positive-versus-negative mass inequalities |
 | [WU-R7](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r7--signed-carry--knight-summation-by-parts) | wave-20 | Proved for gcd(n u)=1 | Every coprime positive-denominator cyclic word with its linked canonical carry and bridge data | Corollary | corollary | `family:carry-knight-translation` | Knight-weighted summation of RE-R1's carry recurrence telescopes, and odd-gap grouping gives the projective compressed form; combined with CRF-R47 it transfers rather than strengthens the existing admissibility gate |
+| [WU-R8](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r8--exact-minimum-root-locking-threshold) | wave-21 | Proved for a hypothetical positive integer cycle with u>=2 | Every hypothetical positive integer cycle with u>=2 satisfying the exact or displayed sufficient minimum-coordinate threshold | Retained separate | independent IA code required | `family:minimum-root-locking` | Exact orbit multiplication bounds any failure of the maximum-walk inequalities; the row gap and gcd spacing produce explicit thresholds forcing the minimum-coordinate root to equal the canonical minimum-numerator maximum-walk root |
+| [WU-R9](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r9--exact-green-to-carry-change-of-measure) | wave-21 | Proved | Every canonical legal bridge with its Green weights; lift-zero equivalence additionally uses WU-R5 | Corollary | corollary | `family:green-carry-interface` | Substitution of the normalized mechanical Green weights and dyadic bridge tilt gives the exact Radon–Nikodym formula; WU-R5 balance becomes its unnormalized Green form |
 
 ## Canonical-To-Source View
 
@@ -531,6 +536,12 @@ a reserved result number.
 | CRF-R16 | Retained separate | independent IA code required | Representative refinement |
 | CRF-R17 | Retained separate | independent IA code required | Arithmetic refinement |
 
+### `family:green-carry-interface`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| WU-R9 | Corollary | corollary | Translation |
+
 ### `family:green-floor-geometry`
 
 | Source | Disposition | Promotion class | Role |
@@ -571,6 +582,12 @@ a reserved result number.
 | CRF-R5 | Retained separate | independent IA code required | Representative refinement |
 | CRF-R6a | Retained separate | independent IA code required | Representative refinement |
 | CRF-R7 | Corollary | corollary | Exclusion corollary |
+
+### `family:minimum-root-locking`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| WU-R8 | Retained separate | independent IA code required | Representative refinement |
 
 ### `family:mixed-radix-rho-cylinder-composition`
 
@@ -715,6 +732,14 @@ a reserved result number.
 | SP-R26 | Retained separate | independent IA code required | Foundation |
 | SP-R27 | Retained separate | independent IA code required | Representative refinement |
 
+### `family:terminal-overflow-geometry`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| WU-R10 | Retained separate | independent IA code required | Representative refinement |
+| WU-R11 | Retained separate | independent IA code required | Quantitative refinement |
+| WU-R12 | Corollary | corollary | Representative refinement |
+
 ### No current target
 
 | Source | Disposition | Promotion class | Role |
@@ -824,8 +849,11 @@ theoretical coverage and dependency ordering.
 | WFE-W8 | `family:green-floor-geometry` | Exclusion corollary | CRF-R36's transport formula identifies pi_0 with normalized mechanical weights; the gcd-sensitive atom bound yields the sharp c_u_z coefficient and strengthened dyadic ceiling |
 | WFE-W9 | `family:green-floor-geometry` | Representative refinement | Weighted layer-cake decomposition gives both the forward floor ceiling and converse contact-mass lower bound, with the exact largest-atom finite-row refinement |
 | WU-R1 | `family:integral-lift-rigidity` | Quantitative refinement | Nearest-nonnegative-integer errors below one fifth obey the homogeneous cyclic lift recurrence and must vanish because the one-period multiplier is below one, giving the universal nonintegral gap |
+| WU-R10 | `family:terminal-overflow-geometry` | Representative refinement | The exact integral lift recurrence and branch-specific carry alphabet force the unique first-overflow transition and give the complete quantized zero- and odd-step skew product |
+| WU-R11 | `family:terminal-overflow-geometry` | Quantitative refinement | CRF-F8 supplies quarter-tail lift zero, WU-R10 makes the first later overflow macroscopically large, and exact odd-step transport plus positive bridge weights converts it to an explicit height rise and loss fraction |
 | WU-R4 | `family:canonical-carry-compression` | Representative refinement | Exact iteration across an odd step and its zero gap yields the compressed recurrence; the branch carry alphabets give its sharp interval and the rigid negative-digit alternatives |
 | WU-R5 | `family:canonical-root-lift-zero` | Quantitative refinement | The explicit polynomial AB envelope gives exact lift-zero on the canonical integer candidate, and WU-R3 then converts it into a probability-weighted compressed-carry balance with explicit full- and quarter-cap onsets |
+| WU-R8 | `family:minimum-root-locking` | Representative refinement | Exact orbit multiplication bounds any failure of the maximum-walk inequalities; the row gap and gcd spacing produce explicit thresholds forcing the minimum-coordinate root to equal the canonical minimum-numerator maximum-walk root |
 
 ## Historical-Reference Routing
 
