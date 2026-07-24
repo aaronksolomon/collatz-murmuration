@@ -514,6 +514,46 @@ rise by at most one at a one phase, and may make an arbitrary downward jump
 consistent with nonnegative gaps.  This theorem does not impose primitivity or
 the canonical minimum-$F$ tie-break among several maximum roots.
 
+### CRF-R6a — Unique coprime maximum root
+
+**Status: Proved from CRF-R6 and the coprime cycle lemma.** Let
+$\boldsymbol\gamma=(\gamma_t)_{t\in\mathbb Z/u\mathbb Z}$ be a cyclic
+nonnegative gap word of total weight $z$ with $\gcd(u,z)=1$. Exactly one
+odd-rooted rotation satisfies
+
+```math
+\sum_{i=0}^{t-1}\gamma_i
+\le
+\left\lfloor\frac{tz}{u}\right\rfloor
+\qquad(0\le t\le u).
+```
+
+Thus, on a coprime row, cyclic gap words of weight $z$ are in bijection with
+legal bridges after the unique maximum-walk odd rooting.
+
+**Proof.** For any provisional root put
+
+```math
+P(t)=\sum_{i=0}^{t-1}\gamma_i,
+\qquad
+C_t=uP(t)-tz.
+```
+
+If $C_i=C_j$ with $0\le i<j<u$, then
+$u(P(j)-P(i))=(j-i)z$. Coprimality gives $u\mid j-i$, a contradiction.
+Hence the $C_t$ are pairwise distinct and have a unique maximum at an index
+$s$. After rotation to $s$, periodic extension of $P$ gives
+
+```math
+uP_s(t)-tz=C_{s+t}-C_s<0
+\qquad(1\le t<u).
+```
+
+Since $tz/u$ is nonintegral for every proper prefix, this is the displayed
+floor inequality. Conversely, any root satisfying that inequality is a
+strict maximum of the $C_t$ and therefore equals $s$. CRF-R6 supplies the
+unique legal bridge and its inverse gap word. $\square$
+
 ### CRF-R7 — Universal isolation and support walls
 
 **Status: Proved from CRF-R1 and CRF-R3.**  Put

@@ -35,7 +35,7 @@ artifacts remain under `working_data/central_bridge/` and the earlier
 - [CBR-R4 — Positive representative and full-support repayment](#cbr-r4--positive-representative-and-full-support-repayment)
 - [CBR-R5 — All-gap packing and plateau-rank obstruction](#cbr-r5--all-gap-packing-and-plateau-rank-obstruction)
 - [CBR-R6 — Constant-coefficient repayment energy](#cbr-r6--constant-coefficient-repayment-energy)
-- [CBR-R7 — Low-height positive repayment and octave ordering](#cbr-r7--low-height-positive-repayment-and-octave-ordering)
+- [CBR-R7 — Low-height positive quotient and strict factor-two ordering](#cbr-r7--low-height-positive-quotient-and-strict-factor-two-ordering)
 - [CBR-R8 — Unit-free row-uniform boundary complexity](#cbr-r8--unit-free-row-uniform-boundary-complexity)
 - [CBR-R9 — Low-height normal forms and exact span contraction](#cbr-r9--low-height-normal-forms-and-exact-span-contraction)
 - [CBR-R10 — Knight-chord determinants and prime resonance](#cbr-r10--knight-chord-determinants-and-prime-resonance)
@@ -1037,19 +1037,57 @@ The CBR-R3 envelope gives the further necessary inequality
 \tag{CBR-R5.5}
 ```
 
-Consequently, on any row family for which
+Consequently, let $(n_j,u_j,L_j)_{j\ge1}$ be any sequence satisfying the
+CBR-R5 hypotheses, with
 
 ```math
-\log(1/\delta)=o(\sqrt u),
+u_j\longrightarrow\infty.
 ```
 
-least-period admissibility requires
+Put
 
 ```math
-K(L)\ge
-\left(\sqrt{\log_2 3}-o(1)\right)\sqrt u.
+D_j=2^{n_j}-3^{u_j},
+\qquad
+\delta_j=\frac{D_j}{2^{n_j}},
+\qquad
+K_j=K(L_j).
+```
+
+If
+
+```math
+\log(1/\delta_j)=o(\sqrt{u_j}),
+```
+
+then
+
+```math
+K_j\ge
+\left(\sqrt{\log_2 3}-o(1)\right)\sqrt{u_j}.
 \tag{CBR-R5.6}
 ```
+
+If, in addition, every $L_j$ encodes a hypothetical nontrivial positive
+integer cycle, Laurent's Corollary 2 with $m=10$ and $C_2(10)=25.2$ gives
+
+```math
+\log(1/\delta_j)
+=O((\log u_j)^2)
+=o(\sqrt{u_j}),
+```
+
+and hence
+
+```math
+K_j\ge
+\left(\sqrt{\log_2 3}-o(1)\right)\sqrt{u_j}.
+\tag{CBR-R5.7}
+```
+
+The externally dependent cycle-sequence corollary (CBR-R5.7) is separate from
+the internal finite results (CBR-R5.1)--(CBR-R5.5) and the conditional
+asymptotic result (CBR-R5.6).
 
 ### Proof
 
@@ -1116,20 +1154,39 @@ first repayment coefficient and (CBR-R5.2) give
 The bound $\|Q_L^\partial\|_1\le KH_Q$ proves (CBR-R5.4a), and CBR-R3.7
 proves (CBR-R5.5).
 
-For the asymptotic statement, take logarithms in (CBR-R5.5) and use
-$M\le K-2$ to obtain
+For the asymptotic statement, apply (CBR-R5.5) to the $j$th triple, take
+logarithms, and use $M_j\le K_j-2$ to obtain
 
 ```math
-u\log3
-<K^2\log2
-+K\log(1/\delta)
-+O(K\log K+K).
+u_j\log3
+<K_j^2\log2
++K_j\log(1/\delta_j)
++O(K_j\log K_j+K_j).
 ```
 
-If $K\ge2\sqrt{\log_2 3}\sqrt u$, (CBR-R5.6) is immediate.  Otherwise
-$K=O(\sqrt u)$; the row hypothesis makes the second term $o(u)$, and
-$K\log K=o(u)$.  Thus
-$K^2\log2\ge u\log3-o(u)$, which is (CBR-R5.6). $\square$
+On indices for which
+$K_j\ge2\sqrt{\log_2 3}\sqrt{u_j}$, (CBR-R5.6) is immediate. Along the
+complementary subsequence $K_j=O(\sqrt{u_j})$; the sequence hypothesis makes
+the second term $o(u_j)$, and $K_j\log K_j=o(u_j)$. Thus
+$K_j^2\log2\ge u_j\log3-o(u_j)$, which is (CBR-R5.6). $\square$
+
+For (CBR-R5.7), put $\Lambda_j=n_j\log2-u_j\log3>0$. Laurent's specialized
+bound gives
+
+```math
+\log\Lambda_j
+\ge
+-25.2\log3
+\left[\max\{\log(cu_j)+0.38,10\}\right]^2,
+\qquad
+c=1+\frac2{\log3}.
+```
+
+Since $\delta_j=1-e^{-\Lambda_j}$, one has
+$\delta_j\ge\Lambda_j/2$ for $0<\Lambda_j\le1$ and
+$\delta_j>1/2$ for $\Lambda_j>1$. Therefore
+$\log(1/\delta_j)=O((\log u_j)^2)=o(\sqrt{u_j})$, and (CBR-R5.6) applies.
+$\square$
 
 ## CBR-R6 — Constant-Coefficient Repayment Energy
 
@@ -1214,7 +1271,7 @@ Multiplying (CBR-R6.1) by $\bar\beta_t$, summing cyclically, and using
 proves (CBR-R6.4).  The left side is supported on the $K(L)$ source
 boundaries, so one term is at least its average. $\square$
 
-## CBR-R7 — Low-Height Positive Repayment And Octave Ordering
+## CBR-R7 — Low-Height Positive Quotient And Strict Factor-Two Ordering
 
 **Status: Proved for least-period integer-admissible legal bridges under the
 CBR-R2 row hypotheses.**
@@ -1249,7 +1306,7 @@ For the scaled orbit vector from CBR-R4,
 U_r=2^{M-H_r^{\mathrm K}}x_{\pi(r)},
 ```
 
-this is equivalent to the octave ordering
+this is equivalent to the strict factor-two ordering
 
 ```math
 U_0<U_1<\cdots<U_{u-1}<2U_0.
@@ -2725,8 +2782,8 @@ x_{\min}\ge\frac{u}{2^M}.}
 \tag{CBR-R18.1}
 ```
 
-**Proof.** CBR-R7 makes all $u$ integral repayment coefficients positive;
-they sum to $B_{Q_L^\partial}(1)=U_0$.  The octave ordering and
+**Proof.** CBR-R7 makes all $u$ integral quotient coefficients positive;
+they sum to $B_{Q_L^\partial}(1)=U_0$.  The factor-two ordering and
 $U_r=2^{M-H_r^{\mathrm K}}x_{\pi(r)}$ give
 $x_{\pi(r)}\ge U_0/2^M$, with equality at $r=0$. $\square$
 

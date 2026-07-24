@@ -181,6 +181,44 @@ encoded by $w$ is primitive only if its necklace is primitive.
 $T_q$ whenever its multiplier is not one. CC-R3 supplies uniqueness, and the
 intermediate rotations repeat with period $|q|$. $\square$
 
+#### CC-R7a — Cycle-relevant strip
+
+**Status: Proved from CC-R3 and CC-R6.** Every nontrivial positive cycle of
+least period $n$ with $u$ odd members satisfies
+
+```math
+u<n<2u,
+\qquad
+0<n-u<u,
+\qquad
+D=2^n-3^u>0.
+```
+
+**Proof.** Positivity and CC-R6 give $D>0$, hence
+$n>u\log_2 3>u$. Enumerate the odd members as $y_t$, and let $\gamma_t$ be
+the number of even steps between $y_t$ and $y_{t+1}$. No $y_t$ equals $1$,
+because the forward orbit of $1$ is the trivial cycle. Therefore
+
+```math
+2^{\gamma_t+1}y_{t+1}=3y_t+1<4y_t.
+```
+
+Multiplication over all odd phases, followed by cancellation of the cyclic
+product of the $y_t$, gives $2^n<4^u$. Hence $n<2u$. $\square$
+
+#### CC-R7b — Odd-coordinate least-period criterion
+
+**Status: Proved.** Let a positive integral cyclic profile of length $n$
+contain $u\ge1$ odd coordinates. The profile has least period $n$ if and only
+if its $u$ odd coordinates are pairwise distinct.
+
+**Proof.** Distinct full-profile coordinates imply distinct odd coordinates.
+Conversely, suppose the least period is $d<n$. The minimal return time divides
+$n$. Its $d$-term period contains an odd coordinate, since an all-even period
+would give $T^d(x)=2^{-d}x\ne x$. That odd coordinate repeats after $d$ steps
+inside the length-$n$ representation. Thus pairwise distinct odd coordinates
+force least period $n$. $\square$
+
 ### 4. Matrix Equivalence
 
 #### CC-R8 — Cyclic linear-system formulation

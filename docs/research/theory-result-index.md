@@ -99,6 +99,21 @@ Source: [`cycle-bounds-results.md`](cycle-bounds/cycle-bounds-results.md), Part 
 
   for one, equivalently every, $j\in\{0,\ldots,n-1\}$.
 
+- **Cycle-relevant strip (CC-R7a).** — *Proved.* Every nontrivial positive
+  cycle of least period $n$ with $u$ odd members satisfies
+
+  ```math
+  u<n<2u,
+  \qquad
+  0<n-u<u,
+  \qquad
+  2^n-3^u>0.
+  ```
+
+- **Odd-coordinate least-period criterion (CC-R7b).** — *Proved.* A positive
+  integral cyclic profile of length $n$ and with at least one odd coordinate
+  has least period $n$ iff its odd coordinates are pairwise distinct.
+
 ### 1.2 Cyclic lattice theorem
 
 Source: [`cycle-bounds-results.md`](cycle-bounds/cycle-bounds-results.md), Part II.
@@ -632,6 +647,20 @@ L_0=L_u=0.
   ```math
   \gamma_t=a_t+L_t-L_{t+1}.
   ```
+
+- **Unique coprime maximum root (CRF-R6a).** — *Proved.* If a cyclic
+  nonnegative zero-gap word has length $u$, weight $z$, and
+  $\gcd(u,z)=1$, exactly one odd-rooted rotation satisfies
+
+  ```math
+  \sum_{i=0}^{t-1}\gamma_i
+  \le
+  \left\lfloor\frac{tz}{u}\right\rfloor
+  \qquad(0\le t\le u).
+  ```
+
+  Hence cyclic zero-gap words on a coprime row are in bijection with legal
+  bridges after their unique maximum-walk odd rooting.
 
 - **Isolation and support walls (CRF-R7).** — *Proved.* Put $B_0=3^{u-1}$ and
   $s(L)=|\{t:L_t>0\}|$. For every nonzero legal bridge,
@@ -2187,8 +2216,14 @@ Canonical source:
   <\frac{2}{3\delta}\left((K+1)2^{K-2}-K\right),
   ```
 
-  and $\log(1/\delta)=o(\sqrt u)$ forces
-  $K(L)\ge(\sqrt{\log_2 3}-o(1))\sqrt u$.
+  For every sequence of such bridges with $u_j\to\infty$, if
+  $\log(1/\delta_j)=o(\sqrt{u_j})$, then
+  $K(L_j)\ge(\sqrt{\log_2 3}-o(1))\sqrt{u_j}$. For sequences encoding
+  hypothetical nontrivial positive cycles, Laurent's Corollary 2 gives
+  $\log(1/\delta_j)=O((\log u_j)^2)=o(\sqrt{u_j})$, so the same bound follows
+  without an additional asymptotic hypothesis. This last clause is proved
+  conditional on the imported Laurent theorem; the finite and conditional
+  asymptotic statements are internal.
 
 - **Constant-coefficient repayment energy (CBR-R6).** — *Proved under
   admissibility.*  Scaling Knight coefficients by $2^{r/u}$ converts the
@@ -2197,8 +2232,8 @@ Canonical source:
   identity force at least one of the $K(L)$ source boundaries to carry the
   average total repayment work.
 
-- **Low-height positive repayment and octave ordering (CBR-R7).** — *Proved
-  for least-period admissible bridges.*  Repayment sign changes require a
+- **Low-height positive quotient and strict factor-two ordering (CBR-R7).** —
+  *Proved for least-period admissible bridges.* Quotient sign changes require a
   source coefficient of magnitude at least five.  Hence $M(L)\le2$ forces
   coefficientwise positive repayment, equivalently the scaled odd orbit is
   strictly Knight-ordered inside one factor-two interval.
