@@ -716,3 +716,22 @@ explicit; no global contact-supply conclusion is inferred.
 Coverage is now 219 of 308 theoretical labels. The live independent queue
 contains 72 statements, the historical register remains at nine entries,
 and no empirical result or new canonical number is admitted.
+
+## Entry 31: Dual And Mixed-Radix Rho-Cylinder Wave 17
+
+**Status: seven-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 17 disposes CRF-R20--CRF-R26. CRF-R20--CRF-R23 form
+`family:dual-rho-cylinder-address`: CRF-R20, CRF-R22, and CRF-R23 retain the
+dual ternary address, exact cross-radix pin, and direct-recurrence precision
+boundary, while CRF-R21 is the cap-valid zero-carry corollary.
+
+CRF-R24--CRF-R26 form `family:mixed-radix-rho-cylinder-composition`.
+CRF-R24 retains the general cylinder-pair composition law, CRF-R25 compresses
+as its no-lift corollary, and CRF-R26 retains the forced cross-determinant
+prefix completion with the contact-cut filters intact.
+
+Coverage is now 226 of 308 theoretical labels. The live independent queue
+contains 77 statements, the historical register remains at nine entries,
+and no empirical result or new canonical number is admitted.

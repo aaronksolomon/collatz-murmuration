@@ -5,7 +5,7 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 72 reviewed live results whose
+The unified provenance crosswalk identifies 77 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
 this does not imply 68 new top-level result families. A result may become a
@@ -41,6 +41,9 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | SP-R20 | dyadic-deficit-arithmetic | 1 | bounded dyadic deficit interval | The low-bit Hensel reduction leaves at most one candidate with an exact full-depth valuation test |
 | SP-R22 | dyadic-deficit-arithmetic | 1 | dyadic unit subgroup | The subgroup-membership and discrete-log classification is distinct from bounded-candidate reduction |
 | CRF-R16 | first-loss-cylinder | 1 | canonical rooted-loss expansion; bridge legality | The first positive bridge phase determines the exact loss valuation without any support-rank hypothesis |
+| CRF-R20 | dual-rho-cylinder-address | 1 | mechanical suffix cuts; affine iteration | The least binary entrance and ternary endpoint residues satisfy a complete dual-address and block-recurrence theorem |
+| CRF-R23 | dual-rho-cylinder-address | 1 | CRF-R20 direct backward recurrence | Exact ternary precision consumption is a live boundary on the direct modular implementation architecture |
+| CRF-R24 | mixed-radix-rho-cylinder-composition | 1 | affine word concatenation | The two-coordinate cylinder-pair composition law preserves both entrance and endpoint addresses |
 | RE-R1 | rooted-obstruction-and-carry | 1 | cyclic extension foundation | IA-R1 does not preserve the distinguished bounded carry representative |
 | RE-R2 | integral-monodromy | 1 | RE-R1 | The filtered splitting parameter is not a transfer-circuit corollary |
 | RE-R4 | finite-relation-lattices | 1 | RE-R1--RE-R3 | IA-R1.6 identifies the quotient but not the finite-support legal relation lattices |
@@ -56,6 +59,8 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CRF-R5 | mechanical-root-bridge-geometry | 2 | CRF-F4; CRF-R1; affine-cycle foundation | The injectivity theorem proves that canonical rooted loss is a lossless coordinate rather than a quotient |
 | CRF-R17 | first-loss-cylinder | 2 | CRF-R4; CRF-R16 | Exact valuation selects the proper arithmetic-band lift and pins the integer candidate to the mechanical dyadic prefix cylinder |
 | CRF-R18 | contact-cut-completion | 2 | affine concatenation; suffix-cylinder residue | The unique completing prefix numerator and rotated-numerator quotient retain cut and representative data absent from abstract transfer |
+| CRF-R22 | dual-rho-cylinder-address | 2 | CRF-R20--CRF-R21; modulus domination | The zero-carry congruence becomes an exact cross-radix singleton inside the binary suffix range |
+| CRF-R26 | mixed-radix-rho-cylinder-composition | 2 | CRF-R18--CRF-R19; CRF-R25 | The forced cross-determinant prefix numerator inherits exact completion, valuation, support, parity, and prefix tests |
 | CRF-R36 | green-floor-geometry | 2 | IA-R2 / CRF-R35 | The positive Green probability partition and singleton response bounds are not contained in the Green equation alone |
 | CBR-R2 | legal-boundary-reconstruction | 2 | CRF-R35; RT-R3--RT-R5 | Valuation, primitive content, and legality decoding are representative properties |
 | CBR-R3 | legal-boundary-reconstruction | 2 | CBR-R2; RBN-R7 | The full coarea and two-ledger geometry exceeds IA-R2's compressed statement |

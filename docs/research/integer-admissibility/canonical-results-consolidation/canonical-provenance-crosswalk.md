@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated crosswalk through Wave 16 plus the 2026-07-24 source delta; canonical survey incomplete
+Status: generated crosswalk through Wave 17 plus the 2026-07-24 source delta; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -29,10 +29,10 @@ a reserved result number.
 | Promotion class | Count |
 |---|---:|
 | absorbed | 8 |
-| corollary | 114 |
+| corollary | 116 |
 | historical reference | 9 |
 | imported dependency | 16 |
-| independent IA code required | 72 |
+| independent IA code required | 77 |
 
 ## Source-To-Canonical View
 
@@ -127,6 +127,13 @@ a reserved result number.
 | [CRF-R18](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r18--pinned-suffix-prefix-completion-identity) | wave-16 | Proved conditional only on the stated contact-cut and integer-cycle hypotheses | A legal bridge permanently returned to zero at the mechanical kth-one cut and an integer-cycle completion through the common suffix | Retained separate | independent IA code required | `family:contact-cut-completion` | Affine concatenation and the unique suffix-cylinder residue give the exact prefix loss factorization, unique completing numerator, rotated-numerator quotient, and strict completion range |
 | [CRF-R19](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r19--contact-cut-first-defect-and-support-reduction) | wave-16 | Proved from CRF-R16 and CRF-R18 | Every nonzero prefix bridge under the CRF-R18 contact-cut hypotheses | Retained separate | independent IA code required | `family:contact-cut-completion` | Odd factorization transfers the universal first-defect valuation to K_B; the localized positive loss expansion yields exact support bounds and the rank-one identity |
 | [CRF-R2](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r2--separable-discrete-convexity) | wave-9 | Proved | Formal nonnegative integral defect heights in the CRF-R1 coordinate | Corollary | corollary | `IA-R2` | The second difference and marginal loss follow termwise from the IA-R2/CRF-R1 dyadic weighted formula |
+| [CRF-R20](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r20--dual-ternary-cylinder-address-and-backward-block-recurrence) | wave-17 | Proved | Every suffix cut of the mechanical parity word | Retained separate | independent IA code required | `family:dual-rho-cylinder-address` | The suffix parity residue has a least ternary endpoint residue whose unique block quotients satisfy exact backward binary and forward ternary recurrences |
+| [CRF-R21](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r21--cap-validity-forces-a-zero-carry-interval) | wave-17 | Proved from CRF-R20 | Every CRF-R20 cut satisfying h_k<2^{B_k} | Corollary | corollary | `family:dual-rho-cylinder-address` | Nonnegative ternary digits at places at least 2^{B_k} must vanish, so cap validity gives the displayed zero-carry interval and constant endpoint |
+| [CRF-R22](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r22--dual-singleton-and-exact-cross-radix-pinning) | wave-17 | Proved from CRF-R20–CRF-R21 under the stated modulus-domination hypothesis | Every zero-carry cut interval with 3^L>2^{ell_t} | Retained separate | independent IA code required | `family:dual-rho-cylinder-address` | Composition across the zero-carry interval gives a ternary congruence; the exact suffix-length identity and modulus domination make its binary-range representative unique |
+| [CRF-R23](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r23--direct-backward-recurrence-precision-law) | wave-17 | Proved implementation law for the CRF-R20 recurrence; not an impossibility theorem for other representations | Direct modular evaluation of the CRF-R20 backward recurrence through the stated remaining blocks | Negative boundary | independent IA code required | `family:dual-rho-cylinder-address` | Each exact division by three consumes one ternary digit of precision, forcing terminal exponent J+c and exponent u-k for the stated zero-carry test |
+| [CRF-R24](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r24--mixed-radix-cylinder-pair-composition) | wave-17 | Proved | Every concatenation W=UV of binary words | Retained separate | independent IA code required | `family:mixed-radix-rho-cylinder-composition` | The unique binary lift a and ternary quotient b compose the least entrance and endpoint residues exactly, giving a two-coordinate cylinder monoid law |
+| [CRF-R25](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r25--mixed-radix-no-lift-factorization) | wave-17 | Proved from CRF-R24 | Every CRF-R24 concatenation with b=0 and 3^{u_U}>2^{n_V} | Corollary | corollary | `family:mixed-radix-rho-cylinder-composition` | The zero ternary quotient and strict radix domination force the binary lift a=0 and exact entrance-endpoint matching, after which CRF-R24 factors the cylinder pair |
+| [CRF-R26](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r26--cross-determinant-prefix-completion) | wave-17 | Proved from CRF-R18–CRF-R19 and CRF-R25 under the stated contact-factorization hypotheses | Every cap-valid no-lift suffix factorization with a candidate prefix closing cyclically | Retained separate | independent IA code required | `family:mixed-radix-rho-cylinder-composition` | The factored cylinder endpoints force the prefix numerator to the cross determinant Xi(U,V); contact completion then transfers strict range, valuation, support, parity, and prefix-agreement tests to A-Xi |
 | [CRF-R3](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r3--weighted-support-bounds) | wave-9 | Proved | Every nonnegative bridge-height profile with the declared positive phase set | Corollary | corollary | `IA-R2` | IA-R2.11 bounds every height-h phase by its first h coarea layers; the mechanical-weight identity gives the displayed row bounds |
 | [CRF-R34](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r34--exact-complete-cyclic-response-of-a-legal-singleton) | wave-5 | Proved | Every legal singleton phase on the lower-mechanical trough word | Corollary | corollary | `family:rank-zero-singleton-exclusion` | CRF-R34 gives the complete rotated numerator response and root competition |
 | [CRF-R35](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r35--exact-bridge-gauge-and-green-superposition) | pilot | Proved | Every legal canonical bridge | Equivalent realization | absorbed | `IA-R2` | RE-R5 derives the same fixed mechanical Green equation after the weighted gauge |
@@ -418,6 +425,15 @@ a reserved result number.
 | CRF-R18 | Retained separate | independent IA code required | Representative refinement |
 | CRF-R19 | Retained separate | independent IA code required | Quantitative refinement |
 
+### `family:dual-rho-cylinder-address`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CRF-R20 | Retained separate | independent IA code required | Foundational algebra |
+| CRF-R21 | Corollary | corollary | Exclusion corollary |
+| CRF-R22 | Retained separate | independent IA code required | Arithmetic refinement |
+| CRF-R23 | Negative boundary | independent IA code required | Architectural boundary |
+
 ### `family:dyadic-deficit-arithmetic`
 
 | Source | Disposition | Promotion class | Role |
@@ -480,6 +496,14 @@ a reserved result number.
 | CRF-R5 | Retained separate | independent IA code required | Representative refinement |
 | CRF-R6a | Retained separate | independent IA code required | Representative refinement |
 | CRF-R7 | Corollary | corollary | Exclusion corollary |
+
+### `family:mixed-radix-rho-cylinder-composition`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CRF-R24 | Retained separate | independent IA code required | Foundational algebra |
+| CRF-R25 | Corollary | corollary | Representative refinement |
+| CRF-R26 | Retained separate | independent IA code required | Representative refinement |
 
 ### `family:parity-cylinder-shadow`
 
@@ -672,6 +696,11 @@ theoretical coverage and dependency ordering.
 | CRF-R17 | `family:first-loss-cylinder` | Arithmetic refinement | Combining the exact admissible loss band with CRF-R16 selects the unique exact-valuation lift for j and pins every integer candidate to the mechanical dyadic prefix cylinder |
 | CRF-R18 | `family:contact-cut-completion` | Representative refinement | Affine concatenation and the unique suffix-cylinder residue give the exact prefix loss factorization, unique completing numerator, rotated-numerator quotient, and strict completion range |
 | CRF-R19 | `family:contact-cut-completion` | Quantitative refinement | Odd factorization transfers the universal first-defect valuation to K_B; the localized positive loss expansion yields exact support bounds and the rank-one identity |
+| CRF-R20 | `family:dual-rho-cylinder-address` | Foundational algebra | The suffix parity residue has a least ternary endpoint residue whose unique block quotients satisfy exact backward binary and forward ternary recurrences |
+| CRF-R22 | `family:dual-rho-cylinder-address` | Arithmetic refinement | Composition across the zero-carry interval gives a ternary congruence; the exact suffix-length identity and modulus domination make its binary-range representative unique |
+| CRF-R23 | `family:dual-rho-cylinder-address` | Architectural boundary | Each exact division by three consumes one ternary digit of precision, forcing terminal exponent J+c and exponent u-k for the stated zero-carry test |
+| CRF-R24 | `family:mixed-radix-rho-cylinder-composition` | Foundational algebra | The unique binary lift a and ternary quotient b compose the least entrance and endpoint residues exactly, giving a two-coordinate cylinder monoid law |
+| CRF-R26 | `family:mixed-radix-rho-cylinder-composition` | Representative refinement | The factored cylinder endpoints force the prefix numerator to the cross determinant Xi(U,V); contact completion then transfers strict range, valuation, support, parity, and prefix-agreement tests to A-Xi |
 | CRF-R36 | `family:green-floor-geometry` | Foundation | CRF-R35 gives the positive Green inverse; partition of the mechanical forcing yields the probability measure and exact singleton coordinate formulas, while balanced weights give the row-uniform bounds |
 | CRF-R48 | `IA-R3` | Representative refinement | RT-R8 identifies the cyclic derivative but not the complete legal concatenation and cofactor theorem |
 | CRF-R5 | `family:mechanical-root-bridge-geometry` | Representative refinement | The loss recovers F and the rational start F/D; deterministic parity iteration recovers the rooted word and canonical necklace |

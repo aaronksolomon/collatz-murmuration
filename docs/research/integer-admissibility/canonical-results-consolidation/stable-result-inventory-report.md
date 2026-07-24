@@ -26,13 +26,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 219 |
+| `disposed` | 226 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 89 |
+| `unresolved` | 82 |
 
-Disposition-bearing coverage is `219` disposed and
-`89` unresolved.
+Disposition-bearing coverage is `226` disposed and
+`82` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -44,8 +44,8 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-Constrained-rho first-loss and contact cuts are audited through Wave 16.
-The dual ternary and mixed-radix rho-cylinder chains are the next
+Dual and mixed-radix rho-cylinder composition is audited through Wave 17.
+The Christoffel residual and cycle-facing support chains are the next
 dependency-ordered population.
 The original population remains frozen at the baseline commit;
 post-baseline additions enter only through an explicit named delta.
@@ -57,13 +57,6 @@ post-baseline additions enter only through an explicit named delta.
 - `CG-R2` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
 - `CG-R3` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
 - `CG-R4` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
-- `CRF-R20` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R21` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R22` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R23` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R24` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R25` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R26` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R28` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R29` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R30` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
