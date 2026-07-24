@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated crosswalk through Wave 22 plus the 2026-07-24 source delta; canonical survey incomplete
+Status: generated crosswalk through Wave 23 plus the 2026-07-24 source delta; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -29,8 +29,8 @@ a reserved result number.
 | Promotion class | Count |
 |---|---:|
 | absorbed | 8 |
-| corollary | 129 |
-| historical reference | 9 |
+| corollary | 132 |
+| historical reference | 10 |
 | imported dependency | 16 |
 | independent IA code required | 95 |
 
@@ -174,6 +174,10 @@ a reserved result number.
 | [CRF-R7](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r7--universal-isolation-and-support-walls) | wave-9 | Proved from CRF-R1 and CRF-R3 | Every nonzero legal bridge in the positive-D AB strip | Corollary | corollary | `family:mechanical-root-bridge-geometry` | CRF-R3's phase cost and the mechanical weight lower bound give the absolute and support walls; CRF-F5 transfers the rooted wall to cyclic floor loss |
 | [CRF-R8](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r8--exact-laminar-interval-token-decomposition) | wave-1 | Proved | Every legal bridge in the CRF maximum-rooted language | Corollary | corollary | `IA-R2` | IA-R2.11 applies scalar coarea to the CRF loss and retains the interval-token boundary interpretation |
 | [CRF-R9](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r9--unrestricted-rooted-rank-one-minimum) | wave-9 | Proved | Every nonzero legal maximum-rooted bridge in the AB strip | Corollary | corollary | `family:rank-zero-singleton-exclusion` | IA-R2.10 forces the first positive height to be a legal unit rise and IA-R2.11 gives its cost; legal singleton bridges attain every candidate minimum |
+| [L0.1](../../../../docs/research/integer-admissibility/abc/layer0/abc-layer0-results.md#l01--direct-ab-envelope-input) | wave-23 | Proved | Every positive-denominator AB row in the Layer 0 notation | Corollary | corollary | `family:row-arithmetic-finite-bounds` | CB-R3 is the governing stronger Direct AB Envelope; its exact exponential denominator bound and the AB-strip relation imply the displayed z/epsilon estimate after the standard exponential lower bound |
+| [L0.2](../../../../docs/research/integer-admissibility/abc/layer0/abc-layer0-results.md#l02--barina-basin-closure) | wave-23 | Certified, using the canonical proof plus external verification | Every positive integer cycle row whose AB minimum is below 2^71 under the imported Barina verification | Corollary | corollary | `family:verified-basin-cycle-exclusion` | This is the local ABC restatement of the same imported Barina basin implication already used and scoped in CB-R8 and CB-R11 |
+| [L0.3](../../../../docs/research/integer-admissibility/abc/layer0/abc-layer0-results.md#l03--layer-0-exclusion-criterion) | wave-23 | Proved/certified as an imported Layer 0 result | Every positive-denominator AB row satisfying epsilon>z/2^71 under the imported Barina verification | Corollary | corollary | `family:verified-basin-cycle-exclusion` | Substitution of the displayed epsilon inequality into L0.1 puts the AB minimum below 2^71, after which L0.2 gives the exclusion; both governing inputs are already canonical |
+| [L0.4](../../../../docs/research/integer-admissibility/abc/layer0/abc-layer0-results.md#l04--program-interpretation) | wave-23 | Established program handoff | The ABC workflow after applying L0.1–L0.3 | Historical or diagnostic only | historical reference | `historical:L0.4` | This heading restates the survivor strip as program routing and contains no additional verified mathematical claim beyond L0.1–L0.3 |
 | [ML-R1](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r1--cyclic-determinant) | wave-8 | Proved | Every nonempty binary parity word | Corollary | corollary | `family:affine-cycle-foundations` | The determinant expansion of CC-R8's cyclic system gives \|D\|; it is the matrix form of the affine fixed-point denominator |
 | [ML-R2](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r2--forced-chain-cofactor-form) | wave-8 | Proved | Every nonzero penultimate minor of the cyclic parity matrix | Corollary | corollary | `family:affine-cycle-foundations` | Deleting one row and column breaks the support cycle and forces a 2^a3^b matching; this is the first SNF proof lemma |
 | [ML-R3](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r3--unit-penultimate-determinant-divisor) | wave-8 | Proved | Cyclic parity matrices with n>=2 | Corollary | corollary | `family:affine-cycle-foundations` | ML-R2 restricts cofactor primes and explicit odd and power-of-two cofactors force their gcd to one |
@@ -720,6 +724,7 @@ a reserved result number.
 | CB-R6 | Retained separate | independent IA code required | Exclusion corollary |
 | CB-R7 | Retained separate | independent IA code required | Exclusion corollary |
 | CB-R9 | Negative boundary | independent IA code required | Negative boundary |
+| L0.1 | Corollary | corollary | Translation |
 
 ### `family:selector-alignment-arithmetic`
 
@@ -780,6 +785,19 @@ a reserved result number.
 | WU-R10 | Retained separate | independent IA code required | Representative refinement |
 | WU-R11 | Retained separate | independent IA code required | Quantitative refinement |
 | WU-R12 | Corollary | corollary | Representative refinement |
+
+### `family:verified-basin-cycle-exclusion`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| L0.2 | Corollary | corollary | Exclusion corollary |
+| L0.3 | Corollary | corollary | Exclusion corollary |
+
+### `historical:L0.4`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| L0.4 | Historical or diagnostic only | historical reference | Program interpretation |
 
 ### No current target
 
@@ -908,6 +926,7 @@ theoretical coverage and dependency ordering.
 - `CC-R9` — Classical combinatorial context retained under its source code
 - `CRF-C1` — Finite implementation audit only; source explicitly disclaims asymptotic exclusion
 - `CRF-C2` — Finite-range structural diagnostic; source explicitly states it is not a general minimizer theorem
+- `L0.4` — Preserved as ABC workflow provenance rather than a live theorem dependency
 - `ML-R7` — Retained as generalized-map reference under its source code
 - `ML-R8` — Classification criterion, not a finiteness theorem
 - `SP-R10` — Historical routing map for the frozen centered-stability architecture

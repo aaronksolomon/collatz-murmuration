@@ -837,3 +837,21 @@ exclusion.
 Coverage is now 257 of 308 theoretical labels. The live independent queue
 contains 95 statements, the historical register remains at nine entries,
 and no empirical result or new canonical number is admitted.
+
+## Entry 37: ABC Layer 0 Wave 23
+
+**Status: four-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 23 disposes L0.1--L0.4. L0.1 compresses into the stronger CB-R3 Direct
+AB Envelope. L0.2--L0.3 compress into
+`family:verified-basin-cycle-exclusion` as local restatements of the imported
+Barina implication and its off-critical survivor-strip consequence.
+
+L0.4 is an established workflow handoff rather than a proved mathematical
+result. It moves to the historical/diagnostic register under its original
+code and is not admitted as a theorem or conjecture.
+
+Coverage is now 261 of 308 theoretical labels. The live independent queue
+remains at 95 statements, the historical register contains ten entries, and
+no empirical result or new canonical number is admitted.

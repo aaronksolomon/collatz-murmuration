@@ -143,6 +143,10 @@ targets only until their translation lemmas and compact proofs pass review.
   dispositions.
 - [`wave-22-dependency-report.md`](./wave-22-dependency-report.md) —
   completion, binary-to-ternary transport, and global carry-free audit.
+- [`wave-23-dispositions.csv`](./wave-23-dispositions.csv) — ABC Layer 0
+  envelope, verified-basin, survivor-strip, and program-handoff dispositions.
+- [`wave-23-dependency-report.md`](./wave-23-dependency-report.md) — exact
+  compression into the cycle-bound foundation and diagnostic routing.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.
