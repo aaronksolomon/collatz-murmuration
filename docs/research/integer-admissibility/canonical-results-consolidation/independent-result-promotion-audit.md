@@ -5,10 +5,10 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 66 reviewed live results whose
+The unified provenance crosswalk identifies 68 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
-this does not imply 66 new top-level result families. A result may become a
+this does not imply 68 new top-level result families. A result may become a
 decimal member of a cohesive family or, when genuinely independent, a
 standalone top-level result.
 
@@ -70,6 +70,8 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CRF-F8 | canonical-root-low-entry | 3 | CRF-R1; CRF-F5; SP-R1--SP-R5; Rhin import | Canonical-root lift zero and the pinned long suffix strengthen the older minimum-root low-entry theorem |
 | SP-R26 | terminal-carry-dynamics | 3 | SP-R17; SP-R25 | The exact carry recurrence is reusable symbolic dynamics beyond the static Beatty expansion |
 | SP-R27 | terminal-carry-dynamics | 3 | SP-R24--SP-R26 | Two-boundary localization and forced extreme suffixes are not consequences of the recurrence statement alone |
+| SP-R36 | selector-reset-geometry | 3 | signed-kernel recurrence; conditional floor-loss bound | The negative-reset exit gives a distinct quantitative centered-damage theorem |
+| SP-R37 | selector-reset-geometry | 3 | signed-kernel recurrence; conditional transport bounds | The positive-reset shield identity and entrance-gap bound retain distinct mismatch geometry |
 | CRF-R10 | mechanical-root-bridge-geometry | 3 | CRF-F5; CRF-R7 | The two-sided mechanical scale and arithmetic-band support law retain a distinct quantitative statement |
 | CRF-R11 | mechanical-root-bridge-geometry | 3 | IA-R2; CRF-R4 | The exact rank-one/rank-two interval classification and congruence syndromes are independently reusable |
 | WFE-W5 | green-floor-geometry | 3 | mechanical floor bound | The arbitrary-block root selection and $S_k(\Lambda)$ ceiling are distinct rotation-invariant geometry |

@@ -681,3 +681,18 @@ certificate bound.
 Coverage is now 205 of 308 theoretical labels. The live independent queue
 contains 66 statements, the historical register remains at nine entries,
 and no empirical result or new canonical number is admitted.
+
+## Entry 29: Selector Endpoint And Reset Wave 15
+
+**Status: eight-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 15 disposes SP-R30--SP-R37. SP-R30--SP-R35 compress into
+`family:selector-contact-algebra` as exact affine, interval, and elimination
+corollaries. SP-R36 and SP-R37 form `family:selector-reset-geometry` and
+retain independent negative-reset and positive-reset bounds with their
+floor-loss, transport, and contact hypotheses explicit.
+
+Coverage is now 213 of 308 theoretical labels. The live independent queue
+contains 68 statements, the historical register remains at nine entries,
+and no empirical result or new canonical number is admitted.

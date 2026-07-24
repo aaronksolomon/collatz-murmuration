@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated crosswalk through Wave 14 plus the 2026-07-24 source delta; canonical survey incomplete
+Status: generated crosswalk through Wave 15 plus the 2026-07-24 source delta; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -29,10 +29,10 @@ a reserved result number.
 | Promotion class | Count |
 |---|---:|
 | absorbed | 8 |
-| corollary | 106 |
+| corollary | 112 |
 | historical reference | 9 |
 | imported dependency | 16 |
-| independent IA code required | 66 |
+| independent IA code required | 68 |
 
 ## Source-To-Canonical View
 
@@ -227,6 +227,14 @@ a reserved result number.
 | [SP-R28](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r28--symbolic-finite-state-descent-certificate) | wave-14 | Computer-assisted proved over the exact certified finite language | The 19 positive-D canonical convergent rows with 4<=n<=10000, observed Beatty-factor language, 12 state bits, certificate bound 12, both branches, and declared terminal radius | Corollary | corollary | `family:finite-terminal-certificate` | The extracted 26-node bad subgraph has seven rank-decreasing edges and no bad cycle; the deterministic checker verifies the exact JSON certificate and rejected-edge boundary |
 | [SP-R29](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r29--finite-terminal-boundary-exclusion) | wave-14 | Computer-assisted proved in the exact SP-R28 scope | The 19 positive-D canonical convergent rows in the SP-R28 certificate with 4<=n<=10000 | Retained separate | independent IA code required | `family:finite-terminal-certificate` | SP-R24--SP-R27 reduce a selector hit to the two terminal boundary flags; the exact row verifier checks both flags vanish and validates every SP-R28 scope parameter row by row |
 | [SP-R3](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r3--suffix-residue-and-singleton-upgrade) | wave-12 | Proved | Every binary suffix; equality additionally assumes R<2^B and suffix length L>2B | Corollary | corollary | `family:parity-cylinder-shadow` | One-bit lifting gives the suffix residue class; SP-R2 and the elementary q_B<2^(2B)<2^L bound select its unique least representative |
+| [SP-R30](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r30--transport-collapse-identity) | wave-15 | Proved identity | Every displayed affine transport from an AB phase to the entrance coordinate | Corollary | corollary | `family:selector-contact-algebra` | Solving the exact affine transport equation for its inhomogeneous term collapses every endpoint residual to the common entrance, slope, and centered height |
+| [SP-R31](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r31--primary-floor-d1-and-harmless-ties) | wave-15 | Proved for the exact floor-minimum primary phase | Every exact AB floor-minimum primary phase; the finite floor-gate front is external | Corollary | corollary | `family:selector-contact-algebra` | SP-R30 with primary height zero makes every order and center competitor residual nonnegative; a second zero-height phase has the same rational cap and floor |
+| [SP-R32](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r32--cap-contact-height-identity) | wave-15 | Proved identity | Every displayed positive-D cap contact setup | Corollary | corollary | `family:selector-contact-algebra` | Direct substitution of the affine phase coordinate and rho_A^min=Dm_A factors the cap polynomial as a positive scalar times q_p(Y_b)-m_A |
+| [SP-R33](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r33--singleton-range-right-side-exclusion) | wave-15 | Proved under the one-window hypotheses | Every entrance and active cell lying in one fundamental interval [0 M) | Corollary | corollary | `family:selector-contact-algebra` | Ordinary order in the fundamental interval makes Y_b>beta imply the exact complementary distance and exclusion from the active cell |
+| [SP-R34](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r34--p-side-interval-equivalence) | wave-15 | Proved equivalence | Every SP-R33 one-window setup with N=d beta+s and 0<=s<d | Corollary | corollary | `family:selector-contact-algebra` | Multiplying the circular offset by d and retaining the exact remainder converts interval exclusion to the cap-residue interval |
+| [SP-R35](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r35--two-contact-elimination-identity) | wave-15 | Proved identity | Every pair of displayed cap contacts sharing one entrance | Corollary | corollary | `family:selector-contact-algebra` | Multiplication by the opposite dyadic factors and subtraction eliminate the common entrance and give the exact Xi identity |
+| [SP-R36](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r36--negative-reset-exit) | wave-15 | Proved conditional on the displayed floor-loss hypothesis | A small positive contact whose last mismatch is a negative reset, followed by a same-branch segment, under m_A-m(w)<=K_Delta m_A/n | Retained separate | independent IA code required | `family:selector-reset-geometry` | Reversing the signed-kernel recurrence at the last negative reset and converting the profile gap to centered damage gives G_A^->2/3-K_Delta/n |
+| [SP-R37](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r37--positive-reset-shield-identity) | wave-15 | Proved identity and conditional bound | A small positive contact whose last mismatch is a positive reset and intervening segment is same-branch; the bound additionally assumes the displayed transport and sigma estimates | Retained separate | independent IA code required | `family:selector-reset-geometry` | Homogeneous transport of sigma back to the positive reset gives the exact shield identity; the declared lower transport and upper contact bounds yield the explicit entrance gap |
 | [SP-R4](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r4--affine-zero-address-suffix) | wave-12 | Proved | Every zero-address suffix | Corollary | corollary | `family:parity-cylinder-shadow` | SP-R2 puts the rational profile and integer shadow through the same affine branch composition; subtracting gives the homogeneous difference formula |
 | [SP-R5](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r5--global-shadow-and-integral-lift) | wave-12 | Proved | Every rooted positive-D word; the lift quantization assumes a positive integral fixed coordinate | Retained separate | independent IA code required | `family:parity-cylinder-shadow` | The affine fixed-point identity gives the exact global shadow decomposition; parity-cylinder uniqueness quantizes an integral coordinate as R+2^n k and the shadow defect as Dk |
 | [SP-R6](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r6--centered-stability-cell-fence) | wave-12 | Proved | Every candidate satisfying the displayed normalized floor and centered-gap bounds | Corollary | corollary | `family:centered-damage-localization` | Expanding the definition of the centered damage G_A^- and adding the assumed floor bound gives the pointwise fence |
@@ -542,6 +550,24 @@ a reserved result number.
 | SP-R19 | Corollary | corollary | Translation |
 | SP-R24 | Corollary | corollary | Translation |
 
+### `family:selector-contact-algebra`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| SP-R30 | Corollary | corollary | Translation |
+| SP-R31 | Corollary | corollary | Representative refinement |
+| SP-R32 | Corollary | corollary | Translation |
+| SP-R33 | Corollary | corollary | Exclusion corollary |
+| SP-R34 | Corollary | corollary | Translation |
+| SP-R35 | Corollary | corollary | Translation |
+
+### `family:selector-reset-geometry`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| SP-R36 | Retained separate | independent IA code required | Representative refinement |
+| SP-R37 | Retained separate | independent IA code required | Representative refinement |
+
 ### `family:sparse-cap-complexity-exclusion`
 
 | Source | Disposition | Promotion class | Role |
@@ -647,6 +673,8 @@ theoretical coverage and dependency ordering.
 | SP-R26 | `family:terminal-carry-dynamics` | Foundation | Euclidean division of the old prefix at the new support depth and subtraction of the new inverse-power block give the exact beta and kappa recurrence |
 | SP-R27 | `family:terminal-carry-dynamics` | Representative refinement | The low-residue and complement update formulas show danger can occur only at the zero or top terminal boundary pair and force all subsequent active blocks to the corresponding extreme |
 | SP-R29 | `family:finite-terminal-certificate` | Exclusion corollary | SP-R24--SP-R27 reduce a selector hit to the two terminal boundary flags; the exact row verifier checks both flags vanish and validates every SP-R28 scope parameter row by row |
+| SP-R36 | `family:selector-reset-geometry` | Representative refinement | Reversing the signed-kernel recurrence at the last negative reset and converting the profile gap to centered damage gives G_A^->2/3-K_Delta/n |
+| SP-R37 | `family:selector-reset-geometry` | Representative refinement | Homogeneous transport of sigma back to the positive reset gives the exact shield identity; the declared lower transport and upper contact bounds yield the explicit entrance gap |
 | SP-R5 | `family:parity-cylinder-shadow` | Representative refinement | The affine fixed-point identity gives the exact global shadow decomposition; parity-cylinder uniqueness quantizes an integral coordinate as R+2^n k and the shadow defect as Dk |
 | WFE-W10 | `family:green-floor-geometry` | Translation | Exact geometric summation on the k staircase plateaux gives the weighted identity and Q2<4k, linking block count to dyadic mass |
 | WFE-W5 | `family:green-floor-geometry` | Exclusion corollary | The centered log-prefix root selection proves the exact block-boundary formula and the S_k(Lambda) ceiling for arbitrary k |

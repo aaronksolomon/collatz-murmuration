@@ -26,13 +26,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 205 |
+| `disposed` | 213 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 103 |
+| `unresolved` | 95 |
 
-Disposition-bearing coverage is `205` disposed and
-`103` unresolved.
+Disposition-bearing coverage is `213` disposed and
+`95` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -44,9 +44,9 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-The terminal-carry certificate is audited through Wave 14.
-Selector endpoint/cap algebra and the dependent constrained-rho
-cylinder chains are the next dependency-ordered population.
+Selector endpoint/cap algebra is audited through Wave 15.
+The constrained-rho first-loss, contact, and mixed-radix cylinder
+chains are the next dependency-ordered population.
 The original population remains frozen at the baseline commit;
 post-baseline additions enter only through an explicit named delta.
 
@@ -127,14 +127,6 @@ post-baseline additions enter only through an explicit named delta.
 - `L2-R7` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R8` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R9` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `SP-R30` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
-- `SP-R31` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
-- `SP-R32` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
-- `SP-R33` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
-- `SP-R34` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
-- `SP-R35` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
-- `SP-R36` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
-- `SP-R37` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `WU-R1` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R10` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R11` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`

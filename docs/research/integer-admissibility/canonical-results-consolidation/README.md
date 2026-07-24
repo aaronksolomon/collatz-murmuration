@@ -109,6 +109,10 @@ targets only until their translation lemmas and compact proofs pass review.
   recurrence, boundary localization, and finite-certificate dispositions.
 - [`wave-14-dependency-report.md`](./wave-14-dependency-report.md) — symbolic
   carry compression and exact 19-row certificate scope.
+- [`wave-15-dispositions.csv`](./wave-15-dispositions.csv) — selector
+  endpoint, contact, and reset-geometry dispositions.
+- [`wave-15-dependency-report.md`](./wave-15-dependency-report.md) — affine
+  contact compression and conditional reset-bound audit.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.
