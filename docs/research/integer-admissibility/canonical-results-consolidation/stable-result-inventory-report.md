@@ -26,13 +26,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 232 |
+| `disposed` | 237 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 76 |
+| `unresolved` | 71 |
 
-Disposition-bearing coverage is `232` disposed and
-`76` unresolved.
+Disposition-bearing coverage is `237` disposed and
+`71` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -44,19 +44,14 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-The rho-cylinder and Christoffel residual chains are audited through Wave 18.
-The complete cyclic singleton-response chain is the next
-dependency-ordered population.
+The singleton counterfamily and closure-gap infrastructure are audited through Wave 19.
+The Wall Unification result chain is the next dependency-ordered
+population; CRF-R34--CRF-R46 already have earlier dispositions.
 The original population remains frozen at the baseline commit;
 post-baseline additions enter only through an explicit named delta.
 
 ## Unresolved Disposition-Bearing Labels
 
-- `CBR-R1` — `docs/research/integer-admissibility/central-bridge/central-bridge-results.md`
-- `CG-R1` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
-- `CG-R2` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
-- `CG-R3` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
-- `CG-R4` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
 - `L0.1` — `docs/research/integer-admissibility/abc/layer0/abc-layer0-results.md`
 - `L0.2` — `docs/research/integer-admissibility/abc/layer0/abc-layer0-results.md`
 - `L0.3` — `docs/research/integer-admissibility/abc/layer0/abc-layer0-results.md`

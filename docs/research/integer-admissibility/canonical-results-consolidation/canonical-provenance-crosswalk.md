@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated crosswalk through Wave 18 plus the 2026-07-24 source delta; canonical survey incomplete
+Status: generated crosswalk through Wave 19 plus the 2026-07-24 source delta; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -29,10 +29,10 @@ a reserved result number.
 | Promotion class | Count |
 |---|---:|
 | absorbed | 8 |
-| corollary | 116 |
+| corollary | 120 |
 | historical reference | 9 |
 | imported dependency | 16 |
-| independent IA code required | 83 |
+| independent IA code required | 84 |
 
 ## Source-To-Canonical View
 
@@ -59,6 +59,7 @@ a reserved result number.
 | [CB-R9](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cb-r9--exact-endpoint-of-the-present-direct-envelope-certificate) | wave-10 | Computer-assisted proved by exact rational arithmetic | The CB-R3 direct-envelope certificate at the 2^71 basin threshold | Negative boundary | independent IA code required | `family:row-arithmetic-finite-bounds` | The next upper semiconvergent begins at N+1 and the exact threshold quantity falls below one, proving the present certificate cannot extend farther |
 | [CBR-C1](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-c1--exact-maximum-root-census-through-n22) | wave-7 | Computer-assisted proved on the displayed finite domain | Every maximum-walk root in 3<=n<=22, z<=u<2z, gcd(n,u)=1, and D>1; 72168 nonzero legal roots | Historical or diagnostic only | historical reference | none | Exact integer census verifies reconstruction and repayment equivalence but has no nonzero admissible record, so its admissibility implications receive no nonvacuous test |
 | [CBR-C2](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-c2--exact-counterexamples-to-the-universal-spanpin-target) | wave-1 | Computer-assisted proved on the declared CBR-E2 sampled domain | Exactly 5874 positive rational-repayment residuals from the two deterministic CBR-E2 panels; exact checker and artifacts declared in source | Negative boundary | independent IA code required | `IA-R5` | IA-R5 canonical boundary records that the universal strict span-pin implication is false on the exact declared finite domain |
+| [CBR-R1](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r1--singleton-counterfamily-to-the-universal-loss-bounds) | wave-19 | Proved | Every member u>=4 of the displayed coprime positive-D legal singleton family | Negative boundary | independent IA code required | `family:architectural-negative-boundaries` | The explicit legal singleton family has exact rooted loss, zero rotation loss, fixed low complexity, and normalized loss ratios tending to zero, disproving both proposed universal all-legal lower bounds |
 | [CBR-R10](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r10--knight-chord-determinants-and-prime-resonance) | wave-2 | Proved for every coprime positive-D CBR row | Every coprime positive-D CBR row | Corollary | corollary | `IA-R6` | IA-R6.1--IA-R6.4 reproduce the exact chord determinant factorization and full prime-power resonance restriction |
 | [CBR-R11](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r11--rational-chord-blocks-and-all-chord-octave-discrepancy) | wave-2 | Proved for every legal CBR bridge with coefficientwise positive rational boundary repayment | Legal CBR bridges with coefficientwise positive rational boundary repayment; odd-integrality additionally assumes integer admissibility | Corollary | corollary | `IA-R6` | IA-R6.5--IA-R6.9 retain the rational inverse-boundary orbit exact chord-block identities and all-chord discrepancy bounds |
 | [CBR-R12](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r12--rank-one-span-obstruction-and-partial-depth-rigidity) | wave-2 | Proved for every CBR-R9 contracted system with no boundary-admissibility assumption | Every CBR-R9 contracted system | Corollary | corollary | `IA-R6` | IA-R6.10--IA-R6.14 retain rank-one modular kernels distinguished-depth rigidity and the scalar integrality obstruction |
@@ -105,6 +106,10 @@ a reserved result number.
 | [CC-R7b](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cc-r7b--odd-coordinate-least-period-criterion) | delta-2026-07-24 | Proved | Every positive integral cyclic profile with at least one odd coordinate | Corollary | corollary | `family:affine-cycle-foundations` | Determinism makes a repeated coordinate a shorter return; conversely any shorter period contains an odd coordinate that repeats in the length-n representation |
 | [CC-R8](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cc-r8--cyclic-linear-system-formulation) | wave-8 | Proved | Every nonempty binary parity word | Corollary | corollary | `family:affine-cycle-foundations` | The branch recurrences form the displayed cyclic system; its determinant is the affine denominator and CC-R5 is its integral-solvability criterion |
 | [CC-R9](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cc-r9--irreducible-rational-cycle-count) | wave-8 | Imported proved | Primitive binary parity necklaces of length n | Historical or diagnostic only | historical reference | none | Möbius inversion counts primitive rational parity necklaces but supplies no integer-admissibility restriction or live theorem dependency |
+| [CG-R1](../../../../docs/research/integer-admissibility/wall-unification/closure-gap-results.md#r1--finite-parity-cylinder-theorem) | wave-19 | Proved | Every finite rooted binary parity word | Corollary | corollary | `family:parity-cylinder-shadow` | This is exactly the existence-and-uniqueness component of SP-R1's one-bit parity-cylinder lifting theorem |
+| [CG-R2](../../../../docs/research/integer-admissibility/wall-unification/closure-gap-results.md#r2--one-step-modulus-loss-identity) | wave-19 | Proved | Every phase of every cyclic binary word with canonical least rotation residues | Corollary | corollary | `family:canonical-carry-cocycle` | Applying the first affine branch to the parity cylinder and invoking CG-R1 at length n-1 gives the next residue modulo 2^{n-1}; this is the congruence underlying RE-R1's canonical carry representative |
+| [CG-R3](../../../../docs/research/integer-admissibility/wall-unification/closure-gap-results.md#r3--carry-alphabet) | wave-19 | Proved | Every phase of every cyclic binary word with least residues in [0 2^n) | Corollary | corollary | `family:canonical-carry-cocycle` | CG-R2 plus the exact branch-image and least-residue ranges leaves precisely the displayed finite carry alphabets; it specializes RE-R1's bounded canonical carry representative |
+| [CG-R4](../../../../docs/research/integer-admissibility/wall-unification/closure-gap-results.md#r4--periodic-closure-gap-recurrence) | wave-19 | Proved | Every cyclic binary word on a positive-denominator row | Corollary | corollary | `family:canonical-carry-cocycle` | Subtracting the rational fixed-profile recurrence from RE-R1's canonical carry recurrence and scaling by 2^{n-1} gives the periodic affine gap equation; positive D makes its periodic solution unique |
 | [CRF-C1](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#c1--exact-low-order-canonical-loss-census) | wave-7 | Certified exhaustive computation | Every gap necklace on all 43 positive-D rows with 2<=n<=12; 608 necklaces | Historical or diagnostic only | historical reference | none | The exact census validates bridge reconstruction, weighted loss, and CRF-R5 and finds only trivial-cycle repetitions; uniform symbolic results now govern each live statement |
 | [CRF-C2](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#c2--low-loss-primitive-template-census-through-n18) | wave-7 | Certified exhaustive computation | Every gap necklace on all 99 positive-D rows with 2<=n<=18; 26911 necklaces and the declared AB-strip low-loss records | Historical or diagnostic only | historical reference | none | The finite singleton-minimizer and template frequencies are overtaken for live use by the complete symbolic rank-zero/singleton chain and retain no theorem dependency role |
 | [CRF-F1](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f1--lagarias-rational-cycle-theorem) | wave-8 | Imported proved theorem | Every parity vector with D!=0 | Corollary | corollary | `family:affine-cycle-foundations` | CC-R3 and CC-R4 give the same unique rational-cycle and reduced-denominator statement; odd-step gap roots are a coordinate restriction |
@@ -408,6 +413,20 @@ a reserved result number.
 | ML-R5 | Corollary | corollary | Foundation |
 | SP-R11 | Corollary | corollary | Translation |
 
+### `family:architectural-negative-boundaries`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CBR-R1 | Negative boundary | independent IA code required | Architectural boundary |
+
+### `family:canonical-carry-cocycle`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CG-R2 | Corollary | corollary | Translation |
+| CG-R3 | Corollary | corollary | Representative refinement |
+| CG-R4 | Corollary | corollary | Translation |
+
 ### `family:canonical-root-low-entry`
 
 | Source | Disposition | Promotion class | Role |
@@ -531,6 +550,7 @@ a reserved result number.
 
 | Source | Disposition | Promotion class | Role |
 |---|---|---|---|
+| CG-R1 | Corollary | corollary | Foundation |
 | SP-R1 | Retained separate | independent IA code required | Foundation |
 | SP-R2 | Corollary | corollary | Representative refinement |
 | SP-R3 | Corollary | corollary | Representative refinement |
@@ -694,6 +714,7 @@ theoretical coverage and dependency ordering.
 | CB-R7 | `family:row-arithmetic-finite-bounds` | Exclusion corollary | CB-R2--CB-R6 handle n>=4 and direct exact values handle n=2,3, giving the unconditional finite row-floor theorem |
 | CB-R9 | `family:row-arithmetic-finite-bounds` | Negative boundary | The next upper semiconvergent begins at N+1 and the exact threshold quantity falls below one, proving the present certificate cannot extend farther |
 | CBR-C2 | `IA-R5` | Negative boundary | IA-R5 canonical boundary records that the universal strict span-pin implication is false on the exact declared finite domain |
+| CBR-R1 | `family:architectural-negative-boundaries` | Architectural boundary | The explicit legal singleton family has exact rooted loss, zero rotation loss, fixed low complexity, and normalized loss ratios tending to zero, disproving both proposed universal all-legal lower bounds |
 | CBR-R13 | `IA-R5` | Foundation | IA-R5.4 retains the exact span-area budget used by IA-R4 and closest-row localization; the full rearrangement hierarchy remains canonical in CBR-R13 |
 | CBR-R14 | `IA-R5` | Representative refinement | IA-R5.4 records the adjacent CRT pins; divisibility costs neutral-segment restrictions and low-height motifs remain canonical in CBR-R14 |
 | CBR-R18.3 | `IA-R5` | Exclusion corollary | IA-R5.7 and IA-R5.6 supply its two inputs but the explicit baseline and E_2 E_3 cost inequalities remain canonical in CBR-R18.3 |

@@ -126,6 +126,10 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`wave-18-dependency-report.md`](./wave-18-dependency-report.md) —
   cross-determinant recurrence, residual confinement, and support-budget
   audit.
+- [`wave-19-dispositions.csv`](./wave-19-dispositions.csv) — singleton
+  counterfamily and elementary closure-gap dispositions.
+- [`wave-19-dependency-report.md`](./wave-19-dependency-report.md) —
+  architectural loss-bound failure and canonical carry-cocycle audit.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

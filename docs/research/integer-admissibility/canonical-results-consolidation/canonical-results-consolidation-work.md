@@ -756,3 +756,24 @@ divisibility contradiction remain explicit.
 Coverage is now 232 of 308 theoretical labels. The live independent queue
 contains 83 statements, the historical register remains at nine entries,
 and no empirical result or new canonical number is admitted.
+
+## Entry 33: Architectural Boundary And Closure-Gap Wave 19
+
+**Status: five-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+The planned singleton-response pass was unnecessary: CRF-R34--CRF-R46 were
+already disposed across the pilot and Waves 4, 5, and 7. Wave 19 instead
+disposes the first genuinely unresolved boundary block, CBR-R1 and
+CG-R1--CG-R4.
+
+CBR-R1 joins `family:architectural-negative-boundaries` as an infinite legal
+singleton counterfamily to two universal all-legal loss bounds. CG-R1
+compresses into the stronger SP-R1 parity-cylinder theorem, while
+CG-R2--CG-R4 compress into `family:canonical-carry-cocycle` as elementary
+representative-level consequences of parity lifting and RE-R1's canonical
+carry recurrence.
+
+Coverage is now 237 of 308 theoretical labels. The live independent queue
+contains 84 statements, the historical register remains at nine entries,
+and no empirical result or new canonical number is admitted.

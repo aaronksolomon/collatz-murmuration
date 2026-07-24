@@ -5,7 +5,7 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 83 reviewed live results whose
+The unified provenance crosswalk identifies 84 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
 this does not imply 68 new top-level result families. A result may become a
@@ -104,6 +104,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CB-R7 | row-arithmetic-finite-bounds | 3 | CB-R2--CB-R6 | The unconditional finite row-floor theorem is distinct from the basin-dependent cycle exclusion |
 | RBN-R12d | noncoprime-sheet-algebra | 3 | RBN-R12a--RBN-R12c | Its distinct cokernel proves that the reduced folded operator is not the full sheet theorem |
 | CBR-C2 | architectural-negative-boundaries | 4 | CBR-R9--CBR-R18 | Exact computer-assisted counterexamples constrain the span--pin architecture |
+| CBR-R1 | architectural-negative-boundaries | 4 | explicit legal singleton family; RBN-R11 | The exact infinite counterfamily disproves universal all-legal loss-versus-complexity bounds without making an integer-cycle claim |
 | RT-R11 | legal-seam-dynamics | 4 | RT-R9--RT-R10 | Its finite certificate and first-crossing claim are not symbolic decoder corollaries |
 | RT-R15 | multiscale-repayment | 4 | RT-R12--RT-R14 | The proved peel identity is independent; conjectural absorption remains excluded |
 | RBN-R12c | reciprocal-repayment-representatives | 4 | cyclotomic resultant evaluation | The exact all-row exclusion of the legal $J=\{1,3\}$ cap is stronger in domain than the large-row two-interval theorem |
