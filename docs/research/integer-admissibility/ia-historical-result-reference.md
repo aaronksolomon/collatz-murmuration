@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: active historical-reference register; seven entries through Wave 8
+Status: active historical-reference register; eight entries through Wave 12
 
 This file lists verified results deliberately removed from the live canonical
 IA theorem set because they are useful only as historical or diagnostic
@@ -26,6 +26,7 @@ proved corollary of a canonical IA theorem, it must receive its own stable
 | CBR-C1 | Computer-assisted proof over 72,168 nonzero legal maximum roots on the declared $3\le n\le22$ coprime IA domain | Exact reconstruction and repayment-interface audit; the domain contains no nonzero admissible record, so admissibility implications receive no nonvacuous test | [Central-bridge results](./central-bridge/central-bridge-results.md#cbr-c1--exact-maximum-root-census-through-n22) |
 | ML-R7 | Exact divisor criterion for accelerated $mx+d$ maps with odd $m,d$ and $2^n-m^u\ne0$ | Valid generalized-map result outside the active Collatz $m=3,d=1$ IA dependency graph | [Cycle-bounds results](../cycle-bounds/cycle-bounds-results.md#ml-r7--generalized-affine-divisor-criterion) |
 | ML-R8 | Exact primitive-cycle classification for the generalized maps covered by ML-R7 | Generalized-map classification criterion, not a Collatz nonattainment or finiteness theorem | [Cycle-bounds results](../cycle-bounds/cycle-bounds-results.md#ml-r8--generalized-primitive-cycle-classification) |
+| SP-R10 | Proved exhaustive partition of the frozen L1B routing predicates | Valid proof-search routing identity with no restriction on any residual branch and no live IA theorem dependency | [Selector-phase results](./selector-phase/selector-phase-results.md#sp-r10--exact-l1b-branch-partition) |
 
 These results remain proved at their exact finite scopes and remain indexed in
 the repository theory-result index. Historical routing changes only their

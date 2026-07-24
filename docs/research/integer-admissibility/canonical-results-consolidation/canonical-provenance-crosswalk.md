@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated unified crosswalk through Wave 11; canonical survey incomplete
+Status: generated unified crosswalk through Wave 12; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -29,10 +29,10 @@ a reserved result number.
 | Promotion class | Count |
 |---|---:|
 | absorbed | 8 |
-| corollary | 86 |
-| historical reference | 7 |
+| corollary | 94 |
+| historical reference | 8 |
 | imported dependency | 16 |
-| independent IA code required | 54 |
+| independent IA code required | 58 |
 
 ## Source-To-Canonical View
 
@@ -112,6 +112,7 @@ a reserved result number.
 | [CRF-F5](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f5--mechanical-trough-identity) | wave-5 | Imported proved repository result | Lower-mechanical word at its displayed trough root | Corollary | corollary | `family:rank-zero-singleton-exclusion` | AB-R5--AB-R8 identify M_u_z as the mechanical necklace minimum |
 | [CRF-F6](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f6--minimal-cycle-primitive-reduction) | wave-5 | Proved | Every cycle written with least positive period | Corollary | corollary | `family:rank-zero-singleton-exclusion` | Affine branch iteration proves a least-period cycle word is primitive |
 | [CRF-F7](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f7--zero-bridge-cycle-exclusion) | wave-5 | Proved from CRF-F5 CRF-F6 and imported Knight theorem | Zero bridge as a least-period positive integer cycle candidate | Corollary | corollary | `family:rank-zero-singleton-exclusion` | Coprime rows are Knight high-cycle words and noncoprime rows are imprimitive |
+| [CRF-F8](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f8--explicit-canonical-root-low-entry-and-singleton-suffix) | wave-12 | Proved from CRF and selector foundations | Every sufficiently long positive integer-cycle candidate at the canonical maximum-walk AB-floor root; singleton suffix additionally assumes 0<alpha<1/3 and 3B+C<n | Retained separate | independent IA code required | `family:canonical-root-low-entry` | CRF-R1 and CRF-F5 bound the canonical-root coordinate by m_A; the explicit Rhin estimate forces lift zero through SP-R1 and SP-R5, while SP-R3 pins the long suffix entrance |
 | [CRF-R1](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r1--exact-rooted-defect-formula) | wave-9 | Proved | Every CRF-F4 canonically rooted gap word | Corollary | corollary | `IA-R2` | Substituting the bridge prefix defect into the rooted numerator gives the exact weighted value and loss; IA-R2.11 is its level-set coarea expansion |
 | [CRF-R10](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r10--scaling-and-band-depth-laws) | wave-9 | Proved from CRF-F5 and CRF-R7 | Every positive-D AB-strip row and every admissible rooted-loss band | Retained separate | independent IA code required | `family:mechanical-root-bridge-geometry` | Mechanical weight summation gives the two-sided m_A scale; combining the exact admissible residue with CRF-R7 gives the support bound at each arithmetic band |
 | [CRF-R11](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r11--exact-one-interval-and-two-token-syndromes) | wave-9 | Proved for legal maximum-rooted bridges | Every legal token-rank-one or token-rank-two bridge in the binary-increment AB strip | Retained separate | independent IA code required | `family:mechanical-root-bridge-geometry` | IA-R2.10 classifies legal rises, IA-R2.11 gives interval costs, and CRF-R4 gives the exact modulus-4D and modulus-8D syndromes |
@@ -199,6 +200,18 @@ a reserved result number.
 | [RT-R9.2](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r92--quantized-sheet-work-and-oscillation) | wave-3 | Proved under the RT-R9 family status | Every affine sheet-potential representation from RT-R9.1 | Corollary | corollary | `IA-R3` | The IA-R3 refinement retains the exact work identity oscillation wall and binary-cut equality case |
 | [RT-R9.3](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r93--boundary-work-and-binary-cut-localization) | wave-3 | Proved in the RT-R8 concatenated legal-block domain | RT-R8 concatenated legal reduced blocks whose defect vector satisfies RT-R9.1 | Corollary | corollary | `IA-R3` | The IA-R3 refinement imports IA-R2.9 and retains boundary work superlevel localization and the oriented sheet chord |
 | [RT-R9.4](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r94--bounded-carry-and-exact-short-decoder) | wave-3 | Proved under the RT-R9 family status | Height-capped cofactor-admissible legal reduced blocks with the displayed short-code inequality | Corollary | corollary | `IA-R3` | The IA-R3 legal-sheet refinement retains the carry cap centered-code decoder potential integration and constant-intercept test |
+| [SP-R1](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r1--triangular-address-recurrence-and-zero-tail-equivalence) | wave-12 | Proved | Every rooted binary word and every prefix address | Retained separate | independent IA code required | `family:parity-cylinder-shadow` | One-bit parity-cylinder lifting gives the unique least binary entrance residue and the triangular address-bit recurrence; binary expansion then makes a linear cap equivalent to an exact zero tail |
+| [SP-R10](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r10--exact-l1b-branch-partition) | wave-12 | Proved exhaustive split with no exclusion theorem | The frozen L1B routing predicates | Historical or diagnostic only | historical reference | none | Successive applications of the law of excluded middle partition the former proof search but impose no mathematical restriction and have no live IA dependency |
+| [SP-R11](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r11--same-branch-cancellation) | wave-12 | Proved local identity | Every local V-step comparison in which both profiles traverse the same branch word | Corollary | corollary | `family:affine-cycle-foundations` | CC-R1 exact affine composition gives the same inhomogeneous term for identical branch words, so subtraction cancels it and only branch mismatches contribute |
+| [SP-R12](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r12--local-shifted-margin-lemma) | wave-12 | Proved under the displayed local transition tables | Consecutive suffix of length at least two with positive slopes, nonnegative AB heights, nonempty gate interval, K<(1-M)/2, and both exact transition tables | Retained separate | independent IA code required | `family:centered-damage-localization` | Monotonicity reduces the margin to the upper-contact endpoint; the exact forward or backward transition at a contact forces an adjacent excess above K |
+| [SP-R2](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r2--zero-tail-integer-itinerary) | wave-12 | Proved | Every zero-address suffix supplied by SP-R1 | Corollary | corollary | `family:parity-cylinder-shadow` | SP-R1 makes every high address correction zero, so the triangular quotient is exactly the ordinary accelerated integer itinerary on the suffix |
+| [SP-R3](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r3--suffix-residue-and-singleton-upgrade) | wave-12 | Proved | Every binary suffix; equality additionally assumes R<2^B and suffix length L>2B | Corollary | corollary | `family:parity-cylinder-shadow` | One-bit lifting gives the suffix residue class; SP-R2 and the elementary q_B<2^(2B)<2^L bound select its unique least representative |
+| [SP-R4](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r4--affine-zero-address-suffix) | wave-12 | Proved | Every zero-address suffix | Corollary | corollary | `family:parity-cylinder-shadow` | SP-R2 puts the rational profile and integer shadow through the same affine branch composition; subtracting gives the homogeneous difference formula |
+| [SP-R5](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r5--global-shadow-and-integral-lift) | wave-12 | Proved | Every rooted positive-D word; the lift quantization assumes a positive integral fixed coordinate | Retained separate | independent IA code required | `family:parity-cylinder-shadow` | The affine fixed-point identity gives the exact global shadow decomposition; parity-cylinder uniqueness quantizes an integral coordinate as R+2^n k and the shadow defect as Dk |
+| [SP-R6](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r6--centered-stability-cell-fence) | wave-12 | Proved | Every candidate satisfying the displayed normalized floor and centered-gap bounds | Corollary | corollary | `family:centered-damage-localization` | Expanding the definition of the centered damage G_A^- and adding the assumed floor bound gives the pointwise fence |
+| [SP-R7](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r7--pullback-fence) | wave-12 | Proved | Every profile satisfying SP-R6 | Corollary | corollary | `family:centered-damage-localization` | Substitution of SP-R5 into the SP-R6 pointwise fence and division by the positive homogeneous multiplier gives the maximum pullback threshold |
+| [SP-R8](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r8--witness-implies-centered-damage) | wave-12 | Proved | Every candidate with the displayed floor lower bound and one upper witness | Corollary | corollary | `family:centered-damage-localization` | The witness upper bound and the floor lower bound give the displayed height deficit directly from the definition of G_A^- |
+| [SP-R9](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r9--explicit-low-entry-supply-for-linear-caps) | wave-12 | Proved for fixed linear caps | Every integer-cycle candidate once 0.211 n^14.3 < 2^(alpha n); explicitly every n>=505 for the quarter cap | Corollary | corollary | `family:canonical-root-low-entry` | The Rhin bound gives m_A<0.211 n^14.3; CRF-F8 repeats this argument at the canonical maximum-walk root and therefore implies the minimum-root low-entry and zero-tail statement |
 | [WFE-W1](../../../../docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md#wfe-w1--exact-dyadic-bridge-mass-ceiling) | wave-7 | Proved from CRF-R35--CRF-R36 | Every legal canonical bridge in the positive-D AB strip | Corollary | corollary | `family:green-floor-geometry` | CRF-R36 gives the Green probability measure; WFE-W8 identifies its exact canonical weights and proves a strictly sharper row coefficient while retaining WFE-W1's exact floor comparison |
 | [WFE-W10](../../../../docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md#wfe-w10--plateau-compression-and-the-block-to-dyadic-bridge) | wave-7 | Proved | Every legal canonical bridge in the positive-D AB strip; k is the cyclic one-run count | Retained separate | independent IA code required | `family:green-floor-geometry` | Exact geometric summation on the k staircase plateaux gives the weighted identity and Q2<4k, linking block count to dyadic mass |
 | [WFE-W2](../../../../docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md#wfe-w2--low-height-mass-identity) | wave-7 | Proved | Every nonnegative integral bridge-height profile | Corollary | corollary | `family:green-floor-geometry` | The geometric layer-cake identity is the unweighted specialization used by the canonical low-height localization member and directly supplies WFE-W6 |
@@ -343,6 +356,23 @@ a reserved result number.
 | ML-R2 | Corollary | corollary | Foundation |
 | ML-R3 | Corollary | corollary | Foundation |
 | ML-R5 | Corollary | corollary | Foundation |
+| SP-R11 | Corollary | corollary | Translation |
+
+### `family:canonical-root-low-entry`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CRF-F8 | Retained separate | independent IA code required | Representative refinement |
+| SP-R9 | Corollary | corollary | Representative refinement |
+
+### `family:centered-damage-localization`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| SP-R12 | Retained separate | independent IA code required | Representative refinement |
+| SP-R6 | Corollary | corollary | Representative refinement |
+| SP-R7 | Corollary | corollary | Representative refinement |
+| SP-R8 | Corollary | corollary | Representative refinement |
 
 ### `family:external-cycle-length-bounds`
 
@@ -383,6 +413,16 @@ a reserved result number.
 | CRF-R4 | Corollary | corollary | Translation |
 | CRF-R5 | Retained separate | independent IA code required | Representative refinement |
 | CRF-R7 | Corollary | corollary | Exclusion corollary |
+
+### `family:parity-cylinder-shadow`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| SP-R1 | Retained separate | independent IA code required | Foundation |
+| SP-R2 | Corollary | corollary | Representative refinement |
+| SP-R3 | Corollary | corollary | Representative refinement |
+| SP-R4 | Corollary | corollary | Translation |
+| SP-R5 | Retained separate | independent IA code required | Representative refinement |
 
 ### `family:prime-local-norm-arithmetic`
 
@@ -472,6 +512,7 @@ a reserved result number.
 | CRF-C2 | Historical or diagnostic only | historical reference | Unused in live spine |
 | ML-R7 | Historical or diagnostic only | historical reference | Unused in live spine |
 | ML-R8 | Historical or diagnostic only | historical reference | Unused in live spine |
+| SP-R10 | Historical or diagnostic only | historical reference | Unused in live spine |
 
 ## Independent IA-Code Promotion Queue
 
@@ -507,6 +548,7 @@ theoretical coverage and dependency ordering.
 | CC-R3 | `family:affine-cycle-foundations` | Foundation | CC-R1 makes T_w affine with multiplier 3^u/2^n !=1, yielding the unique fixed coordinate and all rotations |
 | CC-R5 | `family:affine-cycle-foundations` | Foundation | CC-R4 gives one-root integrality; CC-R2 propagates divisibility and the divided recurrence enforces the prescribed parities |
 | CRF-F4 | `family:mechanical-root-bridge-geometry` | Foundation | The centered-walk maximum gives the mechanical prefix inequality; the minimum-F tie-break among maximum roots defines the canonical loss coordinate without changing arithmetic by CRF-F2 |
+| CRF-F8 | `family:canonical-root-low-entry` | Representative refinement | CRF-R1 and CRF-F5 bound the canonical-root coordinate by m_A; the explicit Rhin estimate forces lift zero through SP-R1 and SP-R5, while SP-R3 pins the long suffix entrance |
 | CRF-R10 | `family:mechanical-root-bridge-geometry` | Exclusion corollary | Mechanical weight summation gives the two-sided m_A scale; combining the exact admissible residue with CRF-R7 gives the support bound at each arithmetic band |
 | CRF-R11 | `family:mechanical-root-bridge-geometry` | Representative refinement | IA-R2.10 classifies legal rises, IA-R2.11 gives interval costs, and CRF-R4 gives the exact modulus-4D and modulus-8D syndromes |
 | CRF-R12 | `family:rank-zero-singleton-exclusion` | Representative refinement | The singleton gap defect has one +1 and one -1; it cannot be periodic relative to the repeated mechanical increment word |
@@ -533,6 +575,9 @@ theoretical coverage and dependency ordering.
 | RT-R11 | `IA-R3` | Negative boundary | The exact finite theorem remains a named IA-R3 decoder companion and is not generalized by the symbolic closure family |
 | RT-R15 | `IA-R3` | Representative refinement | The proved RT-R15.1--RT-R15.5 core remains a named IA-R3 repayment companion; conjectural absorption is excluded and recorded as IA-CJ1 |
 | RT-R5 | `IA-R2` | Representative refinement | WU-R4 is outside the pilot and remains an explicit import |
+| SP-R1 | `family:parity-cylinder-shadow` | Foundation | One-bit parity-cylinder lifting gives the unique least binary entrance residue and the triangular address-bit recurrence; binary expansion then makes a linear cap equivalent to an exact zero tail |
+| SP-R12 | `family:centered-damage-localization` | Representative refinement | Monotonicity reduces the margin to the upper-contact endpoint; the exact forward or backward transition at a contact forces an adjacent excess above K |
+| SP-R5 | `family:parity-cylinder-shadow` | Representative refinement | The affine fixed-point identity gives the exact global shadow decomposition; parity-cylinder uniqueness quantizes an integral coordinate as R+2^n k and the shadow defect as Dk |
 | WFE-W10 | `family:green-floor-geometry` | Translation | Exact geometric summation on the k staircase plateaux gives the weighted identity and Q2<4k, linking block count to dyadic mass |
 | WFE-W5 | `family:green-floor-geometry` | Exclusion corollary | The centered log-prefix root selection proves the exact block-boundary formula and the S_k(Lambda) ceiling for arbitrary k |
 | WFE-W8 | `family:green-floor-geometry` | Exclusion corollary | CRF-R36's transport formula identifies pi_0 with normalized mechanical weights; the gcd-sensitive atom bound yields the sharp c_u_z coefficient and strengthened dyadic ceiling |
@@ -547,3 +592,4 @@ theoretical coverage and dependency ordering.
 - `CRF-C2` — Finite-range structural diagnostic; source explicitly states it is not a general minimizer theorem
 - `ML-R7` — Retained as generalized-map reference under its source code
 - `ML-R8` — Classification criterion, not a finiteness theorem
+- `SP-R10` — Historical routing map for the frozen centered-stability architecture

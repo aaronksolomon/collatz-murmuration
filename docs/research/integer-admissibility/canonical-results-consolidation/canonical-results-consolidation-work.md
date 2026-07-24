@@ -583,3 +583,29 @@ subsumed receives canonical coverage.
 Coverage is now 171 of 305 theoretical labels. The live independent queue
 contains 54 statements, the historical register remains at seven entries,
 and no empirical result or new canonical number is admitted.
+
+## Entry 25: Selector Core And Canonical-Root Low-Entry Wave 12
+
+**Status: thirteen-label dependency and minimality audit complete
+2026-07-24; canonical families unnumbered.**
+
+Wave 12 disposes SP-R1--SP-R12 and CRF-F8. The
+`family:parity-cylinder-shadow` compression retains SP-R1's exact triangular
+address recurrence and SP-R5's global shadow/integral-lift decomposition.
+SP-R2--SP-R4 are complete representative and affine corollaries.
+
+CRF-F8 forms `family:canonical-root-low-entry`: it imports the explicit Rhin
+bound directly, strengthens SP-R9 from minimum-root supply to the canonical
+maximum-walk root, and adds the pinned long-suffix entrance. SP-R9 therefore
+needs no second independent code.
+
+SP-R6--SP-R8 are exact but subordinate centered-damage corollaries. SP-R12
+retains independent local shifted-margin content with its transition-table
+and scale hypotheses visible. SP-R11 is a local affine-composition
+corollary. SP-R10 is routed to historical reference because it is only an
+exhaustive partition of the frozen L1B proof search and proves no restriction
+on any branch.
+
+Coverage is now 184 of 305 theoretical labels. The live independent queue
+contains 58 statements, the historical register contains eight entries, and
+no empirical result or new canonical number is admitted.

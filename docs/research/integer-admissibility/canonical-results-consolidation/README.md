@@ -92,6 +92,10 @@ targets only until their translation lemmas and compact proofs pass review.
   local-norm, endpoint-compression, and reciprocal-repayment dispositions.
 - [`wave-11-dependency-report.md`](./wave-11-dependency-report.md) — all-root
   geometry, prime-local minimality, and auxiliary repayment dependency audit.
+- [`wave-12-dispositions.csv`](./wave-12-dispositions.csv) — selector address,
+  shadow, centered-damage, and canonical-root low-entry dispositions.
+- [`wave-12-dependency-report.md`](./wave-12-dependency-report.md) — selector
+  core compression, low-entry dependency closure, and historical routing.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

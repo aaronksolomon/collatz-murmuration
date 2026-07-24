@@ -5,10 +5,10 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 54 reviewed live results whose
+The unified provenance crosswalk identifies 58 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
-this does not imply 54 new top-level result families. A result may become a
+this does not imply 58 new top-level result families. A result may become a
 decimal member of a cohesive family or, when genuinely independent, a
 standalone top-level result.
 
@@ -42,6 +42,8 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | RE-R4 | finite-relation-lattices | 1 | RE-R1--RE-R3 | IA-R1.6 identifies the quotient but not the finite-support legal relation lattices |
 | RE-R6 | class-representative-boundaries | 1 | RE-R1--RE-R5 | The class-versus-representative theorem remains a live negative boundary |
 | RT-R5 | representative-transfer | 2 | IA-R1; RT-R1--RT-R4 | Sign, support, locality, and weighted carry data are not preserved by IA-R2's abstract boundary |
+| SP-R1 | parity-cylinder-shadow | 2 | affine-cycle foundation | The unique digital entrance address and triangular bit recurrence are representative data absent from the scalar cycle criterion |
+| SP-R5 | parity-cylinder-shadow | 2 | SP-R1; affine-cycle foundation | The global shadow decomposition and nonnegative integral lift retain more than divisibility modulo $D$ |
 | RBN-R1 | reciprocal-cut-closure-geometry | 2 | AB mechanical floor; cycle legality | The all-root orbit bound and complementary least-cylinder identities are representative statements outside abstract transfer |
 | RBN-R2 | reciprocal-cut-closure-geometry | 2 | RBN-R1 for numerator realization | The positive sliding closure measure and exact cyclic window laws are not the signed Green equation |
 | CRF-F4 | mechanical-root-bridge-geometry | 2 | affine-cycle foundation | The maximum-walk root and minimum-$F$ plateau tie-break define the canonical representative used by all rooted-loss results |
@@ -59,6 +61,8 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | RBN-R11 | sparse-cap-complexity-exclusion | 3 | CRF-R50; RBN-R9 | Endpoint compression and exact jump valuations remain independently useful even where the unit-cost conclusion does not apply |
 | RBN-R12a | integral-repayment | 3 | RBN-R7 | The folded two-wall Smith form and positive-root sign restrictions are not part of abstract repayment |
 | RBN-R12b | reciprocal-repayment-representatives | 3 | cap admissibility; Knight inverse | Positive reciprocal representatives and exact resultant transformations preserve additional representative structure |
+| SP-R12 | centered-damage-localization | 3 | exact local transition tables | The shifted-margin endpoint theorem is substantive local content even though its global selector lift remains open |
+| CRF-F8 | canonical-root-low-entry | 3 | CRF-R1; CRF-F5; SP-R1--SP-R5; Rhin import | Canonical-root lift zero and the pinned long suffix strengthen the older minimum-root low-entry theorem |
 | CRF-R10 | mechanical-root-bridge-geometry | 3 | CRF-F5; CRF-R7 | The two-sided mechanical scale and arithmetic-band support law retain a distinct quantitative statement |
 | CRF-R11 | mechanical-root-bridge-geometry | 3 | IA-R2; CRF-R4 | The exact rank-one/rank-two interval classification and congruence syndromes are independently reusable |
 | WFE-W5 | green-floor-geometry | 3 | mechanical floor bound | The arbitrary-block root selection and $S_k(\Lambda)$ ceiling are distinct rotation-invariant geometry |

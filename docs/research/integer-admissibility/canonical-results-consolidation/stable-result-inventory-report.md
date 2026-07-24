@@ -24,13 +24,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 171 |
+| `disposed` | 184 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 134 |
+| `unresolved` | 121 |
 
-Disposition-bearing coverage is `171` disposed and
-`134` unresolved.
+Disposition-bearing coverage is `184` disposed and
+`121` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -42,9 +42,9 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-The reciprocal-band and local-norm results are audited through Wave
-11. Selector-phase and the remaining constrained-rho arithmetic are
-the next dependency-ordered population.
+The selector core and canonical-root low-entry chain are audited
+through Wave 12. Selector arithmetic and the dependent constrained-rho
+wall/cylinder chains are the next dependency-ordered population.
 The inventory remains
 frozen at the baseline commit; later theorem additions require a named
 delta wave.
@@ -56,7 +56,6 @@ delta wave.
 - `CG-R2` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
 - `CG-R3` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
 - `CG-R4` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
-- `CRF-F8` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R14` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R15` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R16` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
@@ -128,10 +127,6 @@ delta wave.
 - `L2-R8` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R9` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `SP-N1` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
-- `SP-R1` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
-- `SP-R10` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
-- `SP-R11` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
-- `SP-R12` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
 - `SP-R13` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R14` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R15` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
@@ -139,7 +134,6 @@ delta wave.
 - `SP-R17` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R18` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R19` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
-- `SP-R2` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
 - `SP-R20` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R21` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R22` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
@@ -150,7 +144,6 @@ delta wave.
 - `SP-R27` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R28` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R29` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
-- `SP-R3` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
 - `SP-R30` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R31` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R32` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
@@ -159,12 +152,6 @@ delta wave.
 - `SP-R35` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R36` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R37` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
-- `SP-R4` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
-- `SP-R5` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
-- `SP-R6` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
-- `SP-R7` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
-- `SP-R8` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
-- `SP-R9` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
 - `WU-R1` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R10` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R11` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
