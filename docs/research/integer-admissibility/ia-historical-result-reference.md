@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: active historical-reference register; eight entries through Wave 12
+Status: active historical-reference register; nine entries through Wave 13
 
 This file lists verified results deliberately removed from the live canonical
 IA theorem set because they are useful only as historical or diagnostic
@@ -27,6 +27,7 @@ proved corollary of a canonical IA theorem, it must receive its own stable
 | ML-R7 | Exact divisor criterion for accelerated $mx+d$ maps with odd $m,d$ and $2^n-m^u\ne0$ | Valid generalized-map result outside the active Collatz $m=3,d=1$ IA dependency graph | [Cycle-bounds results](../cycle-bounds/cycle-bounds-results.md#ml-r7--generalized-affine-divisor-criterion) |
 | ML-R8 | Exact primitive-cycle classification for the generalized maps covered by ML-R7 | Generalized-map classification criterion, not a Collatz nonattainment or finiteness theorem | [Cycle-bounds results](../cycle-bounds/cycle-bounds-results.md#ml-r8--generalized-primitive-cycle-classification) |
 | SP-R10 | Proved exhaustive partition of the frozen L1B routing predicates | Valid proof-search routing identity with no restriction on any residual branch and no live IA theorem dependency | [Selector-phase results](./selector-phase/selector-phase-results.md#sp-r10--exact-l1b-branch-partition) |
+| SP-R23 | Proved sufficient selector exclusion under $D<M$, $LD\le M$, and nonzero remainder | Valid residue gate that closed no tested theorem-scope row, is not a primary route, and has no live IA dependency | [Selector arithmetic results](./selector-phase/selector-phase-arithmetic-results.md#sp-r23--ldm-sufficient-exclusion) |
 
 These results remain proved at their exact finite scopes and remain indexed in
 the repository theory-result index. Historical routing changes only their

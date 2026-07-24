@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated unified crosswalk through Wave 12; canonical survey incomplete
+Status: generated unified crosswalk through Wave 13; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -29,10 +29,10 @@ a reserved result number.
 | Promotion class | Count |
 |---|---:|
 | absorbed | 8 |
-| corollary | 94 |
-| historical reference | 8 |
+| corollary | 101 |
+| historical reference | 9 |
 | imported dependency | 16 |
-| independent IA code required | 58 |
+| independent IA code required | 62 |
 
 ## Source-To-Canonical View
 
@@ -200,11 +200,23 @@ a reserved result number.
 | [RT-R9.2](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r92--quantized-sheet-work-and-oscillation) | wave-3 | Proved under the RT-R9 family status | Every affine sheet-potential representation from RT-R9.1 | Corollary | corollary | `IA-R3` | The IA-R3 refinement retains the exact work identity oscillation wall and binary-cut equality case |
 | [RT-R9.3](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r93--boundary-work-and-binary-cut-localization) | wave-3 | Proved in the RT-R8 concatenated legal-block domain | RT-R8 concatenated legal reduced blocks whose defect vector satisfies RT-R9.1 | Corollary | corollary | `IA-R3` | The IA-R3 refinement imports IA-R2.9 and retains boundary work superlevel localization and the oriented sheet chord |
 | [RT-R9.4](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r94--bounded-carry-and-exact-short-decoder) | wave-3 | Proved under the RT-R9 family status | Height-capped cofactor-admissible legal reduced blocks with the displayed short-code inequality | Corollary | corollary | `IA-R3` | The IA-R3 legal-sheet refinement retains the carry cap centered-code decoder potential integration and constant-intercept test |
+| [SP-N1](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-n1--corrected-floor-phase-valuation) | wave-13 | Falsified historical claim with corrected theorem proved | Every corrected SP-R17 Beatty expansion | Corollary | corollary | `family:selector-alignment-arithmetic` | SP-R17's q_0=0 contribution is odd and every later contribution is even, so X is odd and v_2(X)=0; the older positive-valuation claim is false |
 | [SP-R1](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r1--triangular-address-recurrence-and-zero-tail-equivalence) | wave-12 | Proved | Every rooted binary word and every prefix address | Retained separate | independent IA code required | `family:parity-cylinder-shadow` | One-bit parity-cylinder lifting gives the unique least binary entrance residue and the triangular address-bit recurrence; binary expansion then makes a linear cap equivalent to an exact zero tail |
 | [SP-R10](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r10--exact-l1b-branch-partition) | wave-12 | Proved exhaustive split with no exclusion theorem | The frozen L1B routing predicates | Historical or diagnostic only | historical reference | none | Successive applications of the law of excluded middle partition the former proof search but impose no mathematical restriction and have no live IA dependency |
 | [SP-R11](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r11--same-branch-cancellation) | wave-12 | Proved local identity | Every local V-step comparison in which both profiles traverse the same branch word | Corollary | corollary | `family:affine-cycle-foundations` | CC-R1 exact affine composition gives the same inhomogeneous term for identical branch words, so subtraction cancels it and only branch mismatches contribute |
 | [SP-R12](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r12--local-shifted-margin-lemma) | wave-12 | Proved under the displayed local transition tables | Consecutive suffix of length at least two with positive slopes, nonnegative AB heights, nonempty gate interval, K<(1-M)/2, and both exact transition tables | Retained separate | independent IA code required | `family:centered-damage-localization` | Monotonicity reduces the margin to the upper-contact endpoint; the exact forward or backward transition at a contact forces an adjacent excess above K |
+| [SP-R13](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r13--selector-alignment-equivalence) | wave-13 | Proved equivalence | Every one-residue active-window selector cell satisfying the displayed setup | Retained separate | independent IA code required | `family:selector-alignment-arithmetic` | Backward parametrization from the active-cell endpoint proves harmful-middle emptiness exactly equivalent to the offset inequality tau_p>=W_p |
+| [SP-R14](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r14--floor-phase-normal-form) | wave-13 | Proved | The exact AB floor-minimum phase under the selector setup | Corollary | corollary | `family:selector-alignment-arithmetic` | Specializing SP-R13's active cell and entrance congruence at p* reduces emptiness to the exact residue threshold T>=L |
+| [SP-R15](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r15--top-interval-and-defect-residue-forms) | wave-13 | Proved | The SP-R14 floor phase with h<M for the top-interval form | Corollary | corollary | `family:selector-alignment-arithmetic` | Expanding the modular wrap in T=[X+h]_M and using 3^u=-D mod M gives the equivalent top interval and defect-residue equations |
+| [SP-R16](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r16--no-wrap-lemma) | wave-13 | Proved | Every SP-R14 floor phase with X+h<M | Corollary | corollary | `family:selector-alignment-arithmetic` | The no-wrap equality T=X+h and the elementary bound L<=h show that selector failure requires modular wrap |
+| [SP-R17](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r17--corrected-beatty-formula) | wave-13 | Proved | Every mechanical floor-phase numerator reduced modulo 2^ell | Retained separate | independent IA code required | `family:selector-alignment-arithmetic` | Expanding the mechanical numerator at the corrected Beatty support positions gives the exact dyadic residue formula; the q_0=0 term proves X odd |
+| [SP-R18](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r18--christoffel-concatenation-recurrence) | wave-13 | Proved for X only | Every Christoffel concatenation at a fixed reduction depth ell | Corollary | corollary | `family:selector-alignment-arithmetic` | Splitting SP-R17's Beatty-supported numerator into the first factor and shifted second factor gives the displayed X recurrence |
+| [SP-R19](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r19--dm-criterion) | wave-13 | Proved equivalence | Every positive-D row at its AB floor-minimum phase | Corollary | corollary | `family:selector-alignment-arithmetic` | Dividing D<2^(n-p*) by 2^n and using D/2^n=1-2^(-epsilon) gives the exact p* threshold |
 | [SP-R2](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r2--zero-tail-integer-itinerary) | wave-12 | Proved | Every zero-address suffix supplied by SP-R1 | Corollary | corollary | `family:parity-cylinder-shadow` | SP-R1 makes every high address correction zero, so the triangular quotient is exactly the ordinary accelerated integer itinerary on the suffix |
+| [SP-R20](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r20--hensel-one-candidate-reduction) | wave-13 | Proved intrinsic congruence reduction | Every m>=1, 1<=H<2^m, odd 3^u, and integer numerator N | Retained separate | independent IA code required | `family:dyadic-deficit-arithmetic` | Reduction modulo 2^ceil(log_2(H+1)) leaves at most one deficit e in [1,H], and full depth is exactly the displayed valuation test |
+| [SP-R21](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r21--backward-deficit-ray) | wave-13 | Proved | Every dyadic deficit residue E_u=e<=H and backward shift r satisfying 3^r e<2^m | Corollary | corollary | `family:dyadic-deficit-arithmetic` | Multiplication of the defining congruence by 3^r and the no-wrap size hypothesis give E_(u-r)=3^r e |
+| [SP-R22](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r22--forbidden-discrete-log-set) | wave-13 | Proved in the displayed subgroup domain | Every m>=3 with odd N and odd deficits 1<=e<=H | Retained separate | independent IA code required | `family:dyadic-deficit-arithmetic` | A fixed-deficit congruence is solvable exactly when -Ne^(-1) lies in the cyclic subgroup generated by 3; the subgroup isomorphism then gives the unique exponent class modulo 2^(m-2) |
+| [SP-R23](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md#sp-r23--ldm-sufficient-exclusion) | wave-13 | Proved sufficient lemma | The SP-R15 floor phase under D<M, LD<=M, and r nonzero | Historical or diagnostic only | historical reference | none | The residue comparison is valid but closed none of the tested theorem-scope rows, is not a live dependency, and is explicitly not a primary route |
 | [SP-R3](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r3--suffix-residue-and-singleton-upgrade) | wave-12 | Proved | Every binary suffix; equality additionally assumes R<2^B and suffix length L>2B | Corollary | corollary | `family:parity-cylinder-shadow` | One-bit lifting gives the suffix residue class; SP-R2 and the elementary q_B<2^(2B)<2^L bound select its unique least representative |
 | [SP-R4](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r4--affine-zero-address-suffix) | wave-12 | Proved | Every zero-address suffix | Corollary | corollary | `family:parity-cylinder-shadow` | SP-R2 puts the rational profile and integer shadow through the same affine branch composition; subtracting gives the homogeneous difference formula |
 | [SP-R5](../../../../docs/research/integer-admissibility/selector-phase/selector-phase-results.md#sp-r5--global-shadow-and-integral-lift) | wave-12 | Proved | Every rooted positive-D word; the lift quantization assumes a positive integral fixed coordinate | Retained separate | independent IA code required | `family:parity-cylinder-shadow` | The affine fixed-point identity gives the exact global shadow decomposition; parity-cylinder uniqueness quantizes an integral coordinate as R+2^n k and the shadow defect as Dk |
@@ -374,6 +386,14 @@ a reserved result number.
 | SP-R7 | Corollary | corollary | Representative refinement |
 | SP-R8 | Corollary | corollary | Representative refinement |
 
+### `family:dyadic-deficit-arithmetic`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| SP-R20 | Retained separate | independent IA code required | Foundation |
+| SP-R21 | Corollary | corollary | Translation |
+| SP-R22 | Retained separate | independent IA code required | Exclusion corollary |
+
 ### `family:external-cycle-length-bounds`
 
 | Source | Disposition | Promotion class | Role |
@@ -489,6 +509,19 @@ a reserved result number.
 | CB-R7 | Retained separate | independent IA code required | Exclusion corollary |
 | CB-R9 | Negative boundary | independent IA code required | Negative boundary |
 
+### `family:selector-alignment-arithmetic`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| SP-N1 | Corollary | corollary | Negative boundary |
+| SP-R13 | Retained separate | independent IA code required | Translation |
+| SP-R14 | Corollary | corollary | Translation |
+| SP-R15 | Corollary | corollary | Translation |
+| SP-R16 | Corollary | corollary | Exclusion corollary |
+| SP-R17 | Retained separate | independent IA code required | Foundation |
+| SP-R18 | Corollary | corollary | Translation |
+| SP-R19 | Corollary | corollary | Translation |
+
 ### `family:sparse-cap-complexity-exclusion`
 
 | Source | Disposition | Promotion class | Role |
@@ -513,6 +546,7 @@ a reserved result number.
 | ML-R7 | Historical or diagnostic only | historical reference | Unused in live spine |
 | ML-R8 | Historical or diagnostic only | historical reference | Unused in live spine |
 | SP-R10 | Historical or diagnostic only | historical reference | Unused in live spine |
+| SP-R23 | Historical or diagnostic only | historical reference | Unused in live spine |
 
 ## Independent IA-Code Promotion Queue
 
@@ -577,6 +611,10 @@ theoretical coverage and dependency ordering.
 | RT-R5 | `IA-R2` | Representative refinement | WU-R4 is outside the pilot and remains an explicit import |
 | SP-R1 | `family:parity-cylinder-shadow` | Foundation | One-bit parity-cylinder lifting gives the unique least binary entrance residue and the triangular address-bit recurrence; binary expansion then makes a linear cap equivalent to an exact zero tail |
 | SP-R12 | `family:centered-damage-localization` | Representative refinement | Monotonicity reduces the margin to the upper-contact endpoint; the exact forward or backward transition at a contact forces an adjacent excess above K |
+| SP-R13 | `family:selector-alignment-arithmetic` | Translation | Backward parametrization from the active-cell endpoint proves harmful-middle emptiness exactly equivalent to the offset inequality tau_p>=W_p |
+| SP-R17 | `family:selector-alignment-arithmetic` | Foundation | Expanding the mechanical numerator at the corrected Beatty support positions gives the exact dyadic residue formula; the q_0=0 term proves X odd |
+| SP-R20 | `family:dyadic-deficit-arithmetic` | Foundation | Reduction modulo 2^ceil(log_2(H+1)) leaves at most one deficit e in [1,H], and full depth is exactly the displayed valuation test |
+| SP-R22 | `family:dyadic-deficit-arithmetic` | Exclusion corollary | A fixed-deficit congruence is solvable exactly when -Ne^(-1) lies in the cyclic subgroup generated by 3; the subgroup isomorphism then gives the unique exponent class modulo 2^(m-2) |
 | SP-R5 | `family:parity-cylinder-shadow` | Representative refinement | The affine fixed-point identity gives the exact global shadow decomposition; parity-cylinder uniqueness quantizes an integral coordinate as R+2^n k and the shadow defect as Dk |
 | WFE-W10 | `family:green-floor-geometry` | Translation | Exact geometric summation on the k staircase plateaux gives the weighted identity and Q2<4k, linking block count to dyadic mass |
 | WFE-W5 | `family:green-floor-geometry` | Exclusion corollary | The centered log-prefix root selection proves the exact block-boundary formula and the S_k(Lambda) ceiling for arbitrary k |
@@ -593,3 +631,4 @@ theoretical coverage and dependency ordering.
 - `ML-R7` — Retained as generalized-map reference under its source code
 - `ML-R8` — Classification criterion, not a finiteness theorem
 - `SP-R10` — Historical routing map for the frozen centered-stability architecture
+- `SP-R23` — Historical sufficient gate from the abandoned floor-phase route

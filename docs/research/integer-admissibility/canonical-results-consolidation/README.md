@@ -96,6 +96,10 @@ targets only until their translation lemmas and compact proofs pass review.
   shadow, centered-damage, and canonical-root low-entry dispositions.
 - [`wave-12-dependency-report.md`](./wave-12-dependency-report.md) — selector
   core compression, low-entry dependency closure, and historical routing.
+- [`wave-13-dispositions.csv`](./wave-13-dispositions.csv) — selector
+  alignment, corrected floor arithmetic, and dyadic-deficit dispositions.
+- [`wave-13-dependency-report.md`](./wave-13-dependency-report.md) — floor
+  specialization, discrete-log minimality, and inactive-gate routing.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

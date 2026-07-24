@@ -9,10 +9,10 @@ WORKSPACE = ROOT / "docs/research/integer-admissibility/canonical-results-consol
 def test_unified_crosswalk_has_unique_coverage_and_promotion_queue() -> None:
     rows = load_workspace(WORKSPACE, ROOT)
     labels = [row.source_result for row in rows]
-    assert len(labels) == len(set(labels)) == 184
+    assert len(labels) == len(set(labels)) == 196
 
     queue = [row for row in rows if row.promotion_class == "independent IA code required"]
-    assert len(queue) == 58
+    assert len(queue) == 62
     assert {row.source_result for row in queue} >= {
         "RE-R1",
         "CBR-R4",
@@ -56,6 +56,10 @@ def test_unified_crosswalk_has_unique_coverage_and_promotion_queue() -> None:
         "SP-R5",
         "SP-R12",
         "CRF-F8",
+        "SP-R13",
+        "SP-R17",
+        "SP-R20",
+        "SP-R22",
     }
 
 

@@ -5,10 +5,10 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 58 reviewed live results whose
+The unified provenance crosswalk identifies 62 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
-this does not imply 58 new top-level result families. A result may become a
+this does not imply 62 new top-level result families. A result may become a
 decimal member of a cohesive family or, when genuinely independent, a
 standalone top-level result.
 
@@ -37,6 +37,9 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | RBN-R3 | prime-local-norm-arithmetic | 1 | Knight congruences; coprime tame row | The distinguished Hensel-branch norm decomposition retains exact capped valuation data absent from the repayment cokernel |
 | RBN-R5 | prime-local-norm-arithmetic | 1 | RBN-R3; Knight congruences | The all-prime diagonal/off-diagonal split and tame degree budget strictly contain the one-resultant clean-killer criterion |
 | RBN-R6 | prime-local-norm-arithmetic | 1 | Knight congruences | The forced distinguished linear factor is a live negative boundary on row-wide least-factor gates |
+| SP-R17 | selector-alignment-arithmetic | 1 | mechanical Beatty support | The corrected exact dyadic expansion and oddness statement replace a false historical valuation route |
+| SP-R20 | dyadic-deficit-arithmetic | 1 | bounded dyadic deficit interval | The low-bit Hensel reduction leaves at most one candidate with an exact full-depth valuation test |
+| SP-R22 | dyadic-deficit-arithmetic | 1 | dyadic unit subgroup | The subgroup-membership and discrete-log classification is distinct from bounded-candidate reduction |
 | RE-R1 | rooted-obstruction-and-carry | 1 | cyclic extension foundation | IA-R1 does not preserve the distinguished bounded carry representative |
 | RE-R2 | integral-monodromy | 1 | RE-R1 | The filtered splitting parameter is not a transfer-circuit corollary |
 | RE-R4 | finite-relation-lattices | 1 | RE-R1--RE-R3 | IA-R1.6 identifies the quotient but not the finite-support legal relation lattices |
@@ -44,6 +47,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | RT-R5 | representative-transfer | 2 | IA-R1; RT-R1--RT-R4 | Sign, support, locality, and weighted carry data are not preserved by IA-R2's abstract boundary |
 | SP-R1 | parity-cylinder-shadow | 2 | affine-cycle foundation | The unique digital entrance address and triangular bit recurrence are representative data absent from the scalar cycle criterion |
 | SP-R5 | parity-cylinder-shadow | 2 | SP-R1; affine-cycle foundation | The global shadow decomposition and nonnegative integral lift retain more than divisibility modulo $D$ |
+| SP-R13 | selector-alignment-arithmetic | 2 | one-residue active-window setup | The exact harmful-middle emptiness equivalence remains the selector-side interface for a possible wall connector |
 | RBN-R1 | reciprocal-cut-closure-geometry | 2 | AB mechanical floor; cycle legality | The all-root orbit bound and complementary least-cylinder identities are representative statements outside abstract transfer |
 | RBN-R2 | reciprocal-cut-closure-geometry | 2 | RBN-R1 for numerator realization | The positive sliding closure measure and exact cyclic window laws are not the signed Green equation |
 | CRF-F4 | mechanical-root-bridge-geometry | 2 | affine-cycle foundation | The maximum-walk root and minimum-$F$ plateau tie-break define the canonical representative used by all rooted-loss results |

@@ -609,3 +609,27 @@ on any branch.
 Coverage is now 184 of 305 theoretical labels. The live independent queue
 contains 58 statements, the historical register contains eight entries, and
 no empirical result or new canonical number is admitted.
+
+## Entry 26: Selector Alignment And Dyadic-Deficit Wave 13
+
+**Status: twelve-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 13 disposes SP-R13--SP-R23 and SP-N1.
+`family:selector-alignment-arithmetic` retains SP-R13's exact one-residue
+emptiness equivalence and SP-R17's corrected Beatty expansion. SP-R14--SP-R16
+are successive floor-phase specializations; SP-R18 and SP-N1 are direct
+SP-R17 corollaries; and SP-R19 is an elementary denominator/phase
+equivalence.
+
+`family:dyadic-deficit-arithmetic` retains SP-R20's one-candidate Hensel
+reduction and SP-R22's dyadic subgroup/discrete-log classification. SP-R21
+is the exact no-wrap propagation corollary.
+
+SP-R23 is routed to historical reference. Its sufficient inequality is
+valid, but the source records that it closed no tested theorem-scope row, is
+not a primary route, and has no live theorem dependency.
+
+Coverage is now 196 of 305 theoretical labels. The live independent queue
+contains 62 statements, the historical register contains nine entries, and
+no empirical result or new canonical number is admitted.
