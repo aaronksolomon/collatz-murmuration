@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated crosswalk through Wave 17 plus the 2026-07-24 source delta; canonical survey incomplete
+Status: generated crosswalk through Wave 18 plus the 2026-07-24 source delta; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -32,7 +32,7 @@ a reserved result number.
 | corollary | 116 |
 | historical reference | 9 |
 | imported dependency | 16 |
-| independent IA code required | 77 |
+| independent IA code required | 83 |
 
 ## Source-To-Canonical View
 
@@ -134,7 +134,13 @@ a reserved result number.
 | [CRF-R24](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r24--mixed-radix-cylinder-pair-composition) | wave-17 | Proved | Every concatenation W=UV of binary words | Retained separate | independent IA code required | `family:mixed-radix-rho-cylinder-composition` | The unique binary lift a and ternary quotient b compose the least entrance and endpoint residues exactly, giving a two-coordinate cylinder monoid law |
 | [CRF-R25](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r25--mixed-radix-no-lift-factorization) | wave-17 | Proved from CRF-R24 | Every CRF-R24 concatenation with b=0 and 3^{u_U}>2^{n_V} | Corollary | corollary | `family:mixed-radix-rho-cylinder-composition` | The zero ternary quotient and strict radix domination force the binary lift a=0 and exact entrance-endpoint matching, after which CRF-R24 factors the cylinder pair |
 | [CRF-R26](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r26--cross-determinant-prefix-completion) | wave-17 | Proved from CRF-R18–CRF-R19 and CRF-R25 under the stated contact-factorization hypotheses | Every cap-valid no-lift suffix factorization with a candidate prefix closing cyclically | Retained separate | independent IA code required | `family:mixed-radix-rho-cylinder-composition` | The factored cylinder endpoints force the prefix numerator to the cross determinant Xi(U,V); contact completion then transfers strict range, valuation, support, parity, and prefix-agreement tests to A-Xi |
+| [CRF-R28](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r28--ordered-christoffel-cross-determinant-recurrence) | wave-18 | Proved | Every ordered binary-word pair and in particular the neighboring Christoffel trace under the two stated Stern–Brocot moves | Retained separate | independent IA code required | `family:christoffel-rho-cylinder-residual` | Exact numerator concatenation makes the ordered fixed-point cross determinant multiply only by a pure power of two or three, yielding a compact exponent recurrence from neighboring base pairs |
+| [CRF-R29](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r29--favorable-node-no-lift-exclusion) | wave-18 | Proved conditional exclusion from CRF-R25 and CRF-R28, with the terminal child discharged by the imported mechanical-cycle exclusions | Every CRF-R25 no-lift contact factorization satisfying the displayed size and ternary-valuation inequalities | Retained separate | independent IA code required | `family:christoffel-rho-cylinder-residual` | The cross equation and favorable valuation force zero terminal residual; the resulting child fixed point is excluded by sign, imported Knight, or least-period primitivity |
 | [CRF-R3](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r3--weighted-support-bounds) | wave-9 | Proved | Every nonnegative bridge-height profile with the declared positive phase set | Corollary | corollary | `IA-R2` | IA-R2.11 bounds every height-h phase by its first h coarea layers; the mechanical-weight identity gives the displayed row bounds |
+| [CRF-R30](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r30--standard-pair-favorable-node-incompatibility) | wave-18 | Proved from the CRF-R28 ordered grammar | Every node of the ordered standard-pair trace based at parity blocks (1 10) | Negative boundary | independent IA code required | `family:christoffel-rho-cylinder-residual` | The exact determinant exponents equal the opposite word length and one-count minus one, so neither orientation can satisfy both favorable-node inequalities |
+| [CRF-R31](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r31--one-ternary-digit-residual-confinement) | wave-18 | Proved from CRF-R25, CRF-R29's cross equation, and CRF-R30 | Every standard left-right orientation satisfying the no-lift and displayed size inequalities | Retained separate | independent IA code required | `family:christoffel-rho-cylinder-residual` | The exact standard-pair determinant leaves terminal mismatch valuation u_U-1; the strict size window confines it to two signed one-digit ternary possibilities fixed by length parity |
+| [CRF-R32](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r32--cycle-facing-weighted-support-budget) | wave-18 | Proved from CRF-R3 and CRF-R14–CRF-R15, conditional on the imported Barina verification used by CRF-R15 | Every hypothetical least-period nontrivial positive integer cycle under the imported verified basin | Retained separate | independent IA code required | `family:cycle-facing-support-budget` | The total-wall inequality bounds canonical rooted loss; the positive exact loss weights then give a weighted support budget and strict rank thresholds |
+| [CRF-R33](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r33--standard-pair-residual-divisibility) | wave-18 | Proved from CRF-R29–CRF-R31 | Every CRF-R31 standard orientation; the sign collapse additionally assumes D_V<0 | Retained separate | independent IA code required | `family:christoffel-rho-cylinder-residual` | Substitution of the confined residual and exact standard-pair determinant into the cross equation yields a sharp divisibility filter; negative child determinant fixes the residual sign |
 | [CRF-R34](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r34--exact-complete-cyclic-response-of-a-legal-singleton) | wave-5 | Proved | Every legal singleton phase on the lower-mechanical trough word | Corollary | corollary | `family:rank-zero-singleton-exclusion` | CRF-R34 gives the complete rotated numerator response and root competition |
 | [CRF-R35](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r35--exact-bridge-gauge-and-green-superposition) | pilot | Proved | Every legal canonical bridge | Equivalent realization | absorbed | `IA-R2` | RE-R5 derives the same fixed mechanical Green equation after the weighted gauge |
 | [CRF-R36](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r36--green-column-partition-and-singleton-relative-floor-bounds) | wave-7 | Proved from CRF-R35 | Every positive-D AB-strip mechanical row; singleton conclusions require a legal singleton | Retained separate | independent IA code required | `family:green-floor-geometry` | CRF-R35 gives the positive Green inverse; partition of the mechanical forcing yields the probability measure and exact singleton coordinate formulas, while balanced weights give the row-uniform bounds |
@@ -418,12 +424,28 @@ a reserved result number.
 | SP-R7 | Corollary | corollary | Representative refinement |
 | SP-R8 | Corollary | corollary | Representative refinement |
 
+### `family:christoffel-rho-cylinder-residual`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CRF-R28 | Retained separate | independent IA code required | Foundational algebra |
+| CRF-R29 | Retained separate | independent IA code required | Exclusion theorem |
+| CRF-R30 | Negative boundary | independent IA code required | Architectural boundary |
+| CRF-R31 | Retained separate | independent IA code required | Arithmetic refinement |
+| CRF-R33 | Retained separate | independent IA code required | Arithmetic refinement |
+
 ### `family:contact-cut-completion`
 
 | Source | Disposition | Promotion class | Role |
 |---|---|---|---|
 | CRF-R18 | Retained separate | independent IA code required | Representative refinement |
 | CRF-R19 | Retained separate | independent IA code required | Quantitative refinement |
+
+### `family:cycle-facing-support-budget`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CRF-R32 | Retained separate | independent IA code required | Quantitative refinement |
 
 ### `family:dual-rho-cylinder-address`
 
@@ -701,6 +723,12 @@ theoretical coverage and dependency ordering.
 | CRF-R23 | `family:dual-rho-cylinder-address` | Architectural boundary | Each exact division by three consumes one ternary digit of precision, forcing terminal exponent J+c and exponent u-k for the stated zero-carry test |
 | CRF-R24 | `family:mixed-radix-rho-cylinder-composition` | Foundational algebra | The unique binary lift a and ternary quotient b compose the least entrance and endpoint residues exactly, giving a two-coordinate cylinder monoid law |
 | CRF-R26 | `family:mixed-radix-rho-cylinder-composition` | Representative refinement | The factored cylinder endpoints force the prefix numerator to the cross determinant Xi(U,V); contact completion then transfers strict range, valuation, support, parity, and prefix-agreement tests to A-Xi |
+| CRF-R28 | `family:christoffel-rho-cylinder-residual` | Foundational algebra | Exact numerator concatenation makes the ordered fixed-point cross determinant multiply only by a pure power of two or three, yielding a compact exponent recurrence from neighboring base pairs |
+| CRF-R29 | `family:christoffel-rho-cylinder-residual` | Exclusion theorem | The cross equation and favorable valuation force zero terminal residual; the resulting child fixed point is excluded by sign, imported Knight, or least-period primitivity |
+| CRF-R30 | `family:christoffel-rho-cylinder-residual` | Architectural boundary | The exact determinant exponents equal the opposite word length and one-count minus one, so neither orientation can satisfy both favorable-node inequalities |
+| CRF-R31 | `family:christoffel-rho-cylinder-residual` | Arithmetic refinement | The exact standard-pair determinant leaves terminal mismatch valuation u_U-1; the strict size window confines it to two signed one-digit ternary possibilities fixed by length parity |
+| CRF-R32 | `family:cycle-facing-support-budget` | Quantitative refinement | The total-wall inequality bounds canonical rooted loss; the positive exact loss weights then give a weighted support budget and strict rank thresholds |
+| CRF-R33 | `family:christoffel-rho-cylinder-residual` | Arithmetic refinement | Substitution of the confined residual and exact standard-pair determinant into the cross equation yields a sharp divisibility filter; negative child determinant fixes the residual sign |
 | CRF-R36 | `family:green-floor-geometry` | Foundation | CRF-R35 gives the positive Green inverse; partition of the mechanical forcing yields the probability measure and exact singleton coordinate formulas, while balanced weights give the row-uniform bounds |
 | CRF-R48 | `IA-R3` | Representative refinement | RT-R8 identifies the cyclic derivative but not the complete legal concatenation and cofactor theorem |
 | CRF-R5 | `family:mechanical-root-bridge-geometry` | Representative refinement | The loss recovers F and the rational start F/D; deterministic parity iteration recovers the rooted word and canonical necklace |

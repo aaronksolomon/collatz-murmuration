@@ -121,6 +121,11 @@ targets only until their translation lemmas and compact proofs pass review.
   address, precision-boundary, and mixed-radix cylinder dispositions.
 - [`wave-17-dependency-report.md`](./wave-17-dependency-report.md) — dual
   $\rho$-address, cross-radix pin, and cylinder-pair composition audit.
+- [`wave-18-dispositions.csv`](./wave-18-dispositions.csv) — ordered
+  Christoffel residual, divisibility, and cycle-facing support dispositions.
+- [`wave-18-dependency-report.md`](./wave-18-dependency-report.md) —
+  cross-determinant recurrence, residual confinement, and support-budget
+  audit.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

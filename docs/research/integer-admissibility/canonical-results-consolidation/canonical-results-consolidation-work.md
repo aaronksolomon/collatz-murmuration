@@ -735,3 +735,24 @@ prefix completion with the contact-cut filters intact.
 Coverage is now 226 of 308 theoretical labels. The live independent queue
 contains 77 statements, the historical register remains at nine entries,
 and no empirical result or new canonical number is admitted.
+
+## Entry 32: Christoffel Residual And Support-Budget Wave 18
+
+**Status: six-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 18 disposes CRF-R28--CRF-R33; CRF-R27 is absent from the frozen
+population. CRF-R28--CRF-R31 and CRF-R33 form
+`family:christoffel-rho-cylinder-residual`. They retain the ordered
+cross-determinant recurrence, conditional favorable-node exclusion, the
+proved incompatibility of that criterion with the standard-pair trace, and
+the surviving residual-confinement and divisibility filters.
+
+CRF-R32 forms `family:cycle-facing-support-budget` and retains the weighted
+support inequality and strict rank thresholds under the imported verified
+basin. The external premise and the absence of a global residual
+divisibility contradiction remain explicit.
+
+Coverage is now 232 of 308 theoretical labels. The live independent queue
+contains 83 statements, the historical register remains at nine entries,
+and no empirical result or new canonical number is admitted.
