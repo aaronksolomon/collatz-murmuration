@@ -415,8 +415,11 @@ post-baseline delta wave.
   affine-cycle, denominator, and cyclic-lattice foundation; compress duplicate
   gap-root and Smith-normal-form realizations into the smallest live scalar
   foundation.
-- [ ] Survey the remaining mechanical-coordinate, row-arithmetic, and
-  external-import inputs without weakening scope.
+- [x] Survey AB-R1--AB-R4, CRF-F4, CRF-R1--CRF-R5, CRF-R7, and
+  CRF-R9--CRF-R13 as the mechanical-root, rooted-loss, early bridge, and
+  singleton-representative layer against the already admitted IA-R2 geometry.
+- [ ] Survey the remaining row-arithmetic and external-import inputs without
+  weakening scope.
 - [x] Audit the dependency-closed rank-zero and singleton-exclusion Wave 5:
   AB-R5--AB-R8, CC-R11, CB-R8, CRF-F5--CRF-F7, CRF-R34,
   CRF-R37--CRF-R41, and CRF-R43--CRF-R45.
@@ -432,6 +435,9 @@ post-baseline delta wave.
   set for every live independent result while its source proof is open.
 - [ ] Confirm mechanically that the union of all disposition waves equals the
   current stable-label inventory.
+- [ ] After the frozen 305-label survey closes, audit the known post-baseline
+  delta labels CC-R7a, CC-R7b, and CRF-R6a in a named delta wave; do not fold
+  concurrent source edits silently into baseline coverage.
 
 Each wave must have one authoritative disposition dataset and one
 dependency report. Wave boundaries are organizational only: the completed

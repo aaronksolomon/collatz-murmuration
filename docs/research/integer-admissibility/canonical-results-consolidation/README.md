@@ -80,6 +80,10 @@ targets only until their translation lemmas and compact proofs pass review.
   denominator, cyclic-lattice, and generalized-map dispositions.
 - [`wave-8-dependency-report.md`](./wave-8-dependency-report.md) — scalar
   cycle foundation, Smith-normal-form overlap, and historical-routing audit.
+- [`wave-9-dispositions.csv`](./wave-9-dispositions.csv) — mechanical-root,
+  rooted-loss, low-token, and singleton-representative dispositions.
+- [`wave-9-dependency-report.md`](./wave-9-dependency-report.md) — overlap
+  with IA-R2 legal/coarea geometry and the surviving representative results.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

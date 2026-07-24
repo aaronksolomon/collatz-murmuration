@@ -5,10 +5,10 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 31 reviewed live results whose
+The unified provenance crosswalk identifies 37 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
-this does not imply 31 new top-level result families. A result may become a
+this does not imply 37 new top-level result families. A result may become a
 decimal member of a cohesive family or, when genuinely independent, a
 standalone top-level result.
 
@@ -38,6 +38,8 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | RE-R4 | finite-relation-lattices | 1 | RE-R1--RE-R3 | IA-R1.6 identifies the quotient but not the finite-support legal relation lattices |
 | RE-R6 | class-representative-boundaries | 1 | RE-R1--RE-R5 | The class-versus-representative theorem remains a live negative boundary |
 | RT-R5 | representative-transfer | 2 | IA-R1; RT-R1--RT-R4 | Sign, support, locality, and weighted carry data are not preserved by IA-R2's abstract boundary |
+| CRF-F4 | mechanical-root-bridge-geometry | 2 | affine-cycle foundation | The maximum-walk root and minimum-$F$ plateau tie-break define the canonical representative used by all rooted-loss results |
+| CRF-R5 | mechanical-root-bridge-geometry | 2 | CRF-F4; CRF-R1; affine-cycle foundation | The injectivity theorem proves that canonical rooted loss is a lossless coordinate rather than a quotient |
 | CRF-R36 | green-floor-geometry | 2 | IA-R2 / CRF-R35 | The positive Green probability partition and singleton response bounds are not contained in the Green equation alone |
 | CBR-R2 | legal-boundary-reconstruction | 2 | CRF-R35; RT-R3--RT-R5 | Valuation, primitive content, and legality decoding are representative properties |
 | CBR-R3 | legal-boundary-reconstruction | 2 | CBR-R2; RBN-R7 | The full coarea and two-ledger geometry exceeds IA-R2's compressed statement |
@@ -48,6 +50,8 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CBR-R8 | quantitative-boundary-complexity | 3 | CBR-R2--CBR-R4; Gouillon import | The theorem retains explicit Gouillon constants and unit-free scope |
 | RBN-R8 | sparse-cap-complexity-exclusion | 3 | RBN-R7 | The complete sparse repayment-span theorem applies beyond height-one cap polynomials and retains coefficientwise unit hypotheses |
 | RBN-R9 | sparse-cap-complexity-exclusion | 3 | RBN-R8; Laurent and Gouillon imports | The complete row-uniform sparse-circuit inequality and constants apply beyond the cap exclusions |
+| CRF-R10 | mechanical-root-bridge-geometry | 3 | CRF-F5; CRF-R7 | The two-sided mechanical scale and arithmetic-band support law retain a distinct quantitative statement |
+| CRF-R11 | mechanical-root-bridge-geometry | 3 | IA-R2; CRF-R4 | The exact rank-one/rank-two interval classification and congruence syndromes are independently reusable |
 | WFE-W5 | green-floor-geometry | 3 | mechanical floor bound | The arbitrary-block root selection and $S_k(\Lambda)$ ceiling are distinct rotation-invariant geometry |
 | WFE-W8 | green-floor-geometry | 3 | CRF-R36 | The exact canonical Green measure and gcd-sensitive atom bound strictly strengthen the earlier dyadic ceiling |
 | WFE-W9 | green-floor-geometry | 3 | WFE-W8 | The weighted layer-cake theorem includes a converse contact-mass localization not implied by a one-sided floor bound |
@@ -57,6 +61,8 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CBR-R14 | low-height-localization | 3 | CBR-R9--CBR-R13 | The source-alphabet and motif conclusions are not RT pin-descent corollaries |
 | CBR-R18.3 | low-height-localization | 3 | CBR-R13--CBR-R17 | This reusable quantitative inequality is an imported premise of IA-R5 |
 | CBR-R18.4 | low-height-localization | 3 | CBR-R13--CBR-R17 | This reusable incidence theorem is an imported premise of IA-R5 |
+| CRF-R12 | rank-zero-singleton-exclusion | 3 | IA-R2 / CRF-R6 | Primitivity of every legal singleton is a distinct representative theorem not supplied by the polynomial exclusion |
+| CRF-R13 | rank-zero-singleton-exclusion | 3 | CRF-F4; CRF-R12 | Exact maximum-plateau singleton rerooting closes a distinct canonical-representative question |
 | RBN-R12d | noncoprime-sheet-algebra | 3 | RBN-R12a--RBN-R12c | Its distinct cokernel proves that the reduced folded operator is not the full sheet theorem |
 | CBR-C2 | architectural-negative-boundaries | 4 | CBR-R9--CBR-R18 | Exact computer-assisted counterexamples constrain the span--pin architecture |
 | RT-R11 | legal-seam-dynamics | 4 | RT-R9--RT-R10 | Its finite certificate and first-crossing claim are not symbolic decoder corollaries |

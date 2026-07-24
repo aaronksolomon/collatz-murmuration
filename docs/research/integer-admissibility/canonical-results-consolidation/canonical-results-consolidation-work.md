@@ -502,3 +502,34 @@ rational-necklace count, the second is superseded on the live positive-$D$
 domain by CC-R11, and the last two concern generalized maps outside Collatz
 IA. Coverage is now 135 of 305 theoretical labels, with 31 live independent
 statements and seven historical routes. No new result number is reserved.
+
+## Entry 22: Mechanical-Root And Early Bridge Wave 9
+
+**Status: sixteen-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 9 disposes AB-R1--AB-R4, CRF-F4, CRF-R1--CRF-R5, CRF-R7, and
+CRF-R9--CRF-R13 against the admitted affine foundation and IA-R2
+legal/coarea geometry. The exact loss formula, convexity, support bounds,
+loss congruence, isolation wall, and unrestricted rank-one minimum are direct
+canonical corollaries. AB-R1--AB-R4 remain subordinate affine/AB-minimax
+proof results and require no separate IA code.
+
+Six distinct statements enter the flat promotion map. CRF-F4, CRF-R5,
+CRF-R10, and CRF-R11 form the
+`family:mechanical-root-bridge-geometry` representative, injectivity,
+scaling, and low-token core. CRF-R12 and CRF-R13 attach to
+`family:rank-zero-singleton-exclusion` as the exact singleton primitivity and
+canonical-rerooting refinements.
+
+Coverage is now 151 of 305 theoretical labels. The live independent queue
+contains 37 statements, the historical register remains at seven entries,
+and no empirical result or new canonical number is admitted.
+
+Focused validation exposed that the inventory generator still read live
+source contents despite carrying a frozen baseline label. Concurrent
+post-baseline headings CC-R7a, CC-R7b, and CRF-R6a therefore inflated the
+population to 308. The generator now reads both source files and the theorem
+index from commit `29a30c5`; coverage is again exactly 151 of the frozen 305.
+The three later results remain untouched and are reserved for a named delta
+wave after baseline closure.

@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated unified crosswalk through Wave 8; canonical survey incomplete
+Status: generated unified crosswalk through Wave 9; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -29,15 +29,19 @@ a reserved result number.
 | Promotion class | Count |
 |---|---:|
 | absorbed | 8 |
-| corollary | 73 |
+| corollary | 83 |
 | historical reference | 7 |
 | imported dependency | 16 |
-| independent IA code required | 31 |
+| independent IA code required | 37 |
 
 ## Source-To-Canonical View
 
 | Source | Wave | Exact status | Scope | Disposition | Promotion class | Current target | Relation proof |
 |---|---|---|---|---|---|---|---|
+| [AB-R1](../../../../docs/research/ab-minimax/ab-minimax-results.md#ab-r1--minima-occur-at-01-boundaries) | wave-9 | Proved | Every positive rational cyclic profile | Corollary | corollary | `family:affine-cycle-foundations` | The accelerated branch inequalities applied to the positive CC-R3 cyclic profile force minima to 01 boundaries and maxima to 10 boundaries |
+| [AB-R2](../../../../docs/research/ab-minimax/ab-minimax-results.md#ab-r2--zero-defect-ascent) | wave-9 | Proved | Positive-D rows in the AB strip v<=u<2v containing a zero-run of length at least two | Corollary | corollary | `family:rank-zero-singleton-exclusion` | The explicit same-multiplier local replacements strictly raise the entrance fixed point and all unaffected boundaries; this is a subordinate ascent lemma in the AB-R8 proof |
+| [AB-R3](../../../../docs/research/ab-minimax/ab-minimax-results.md#ab-r3--long-one-run-ascent-after-zero-cleanup) | wave-9 | Proved | Positive-D AB-strip rows with every zero-run of length one and some one-run of length at least three | Corollary | corollary | `family:rank-zero-singleton-exclusion` | The displayed forward one-bit transfer preserves counts and multiplier while strictly raising the local and complementary floors; this is a subordinate AB-R8 ascent lemma |
+| [AB-R4](../../../../docs/research/ab-minimax/ab-minimax-results.md#ab-r4--reduction-of-every-row-maximizer-to-ab) | wave-9 | Proved from AB-R2--AB-R3 | Every floor maximizer in the positive-D strip v<=u<2v | Corollary | corollary | `family:rank-zero-singleton-exclusion` | Iterating AB-R2 and AB-R3 leaves only forced counts of 10 and 110 blocks; AB-R8 then applies the inner mechanical minimax |
 | [AB-R5](../../../../docs/research/ab-minimax/ab-minimax-results.md#ab-r5--ceiling-root-lemma) | wave-5 | Proved | Every row maximizer in the AB minimax domain | Imported unchanged | imported dependency | `family:rank-zero-singleton-exclusion` | AB-R5 supplies the ceiling root used by the mechanical equality chain |
 | [AB-R6](../../../../docs/research/ab-minimax/ab-minimax-results.md#ab-r6--mechanical-equality-profile) | wave-5 | Proved | AB-minimax ceiling-root equality domain | Imported unchanged | imported dependency | `family:rank-zero-singleton-exclusion` | AB-R6 identifies the mechanical equality profile used by CRF-F5 |
 | [AB-R7](../../../../docs/research/ab-minimax/ab-minimax-results.md#ab-r7--sharp-inner-ab-minimax) | wave-5 | Proved | Sharp inner AB minimax domain | Imported unchanged | imported dependency | `family:rank-zero-singleton-exclusion` | AB-R7 supplies the sharp minimax inequality behind the floor foundation |
@@ -94,15 +98,24 @@ a reserved result number.
 | [CRF-F1](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f1--lagarias-rational-cycle-theorem) | wave-8 | Imported proved theorem | Every parity vector with D!=0 | Corollary | corollary | `family:affine-cycle-foundations` | CC-R3 and CC-R4 give the same unique rational-cycle and reduced-denominator statement; odd-step gap roots are a coordinate restriction |
 | [CRF-F2](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f2--integer-cycle-criterion-and-rotation-invariance) | wave-8 | Imported proved result | Every cyclic odd-step gap word with positive D | Corollary | corollary | `family:affine-cycle-foundations` | CC-R5 gives one-root divisibility and parity realization; compressing zero runs yields the displayed odd-step recurrence and root invariance |
 | [CRF-F3](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f3--cyclic-smith-normal-form) | wave-8 | Repository proved theorem | Every sparse cyclic parity matrix | Equivalent realization | absorbed | `IA-R1` | CRF-F3 explicitly imports ML-R4 and ML-R5; IA-R1 contains the same single cyclic obstruction quotient after the transfer-basis identification |
+| [CRF-F4](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f4--canonical-ab-floor-root) | wave-9 | Imported repository result | Every cyclic nonnegative odd-step gap word on a positive-D row | Retained separate | independent IA code required | `family:mechanical-root-bridge-geometry` | The centered-walk maximum gives the mechanical prefix inequality; the minimum-F tie-break among maximum roots defines the canonical loss coordinate without changing arithmetic by CRF-F2 |
 | [CRF-F5](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f5--mechanical-trough-identity) | wave-5 | Imported proved repository result | Lower-mechanical word at its displayed trough root | Corollary | corollary | `family:rank-zero-singleton-exclusion` | AB-R5--AB-R8 identify M_u_z as the mechanical necklace minimum |
 | [CRF-F6](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f6--minimal-cycle-primitive-reduction) | wave-5 | Proved | Every cycle written with least positive period | Corollary | corollary | `family:rank-zero-singleton-exclusion` | Affine branch iteration proves a least-period cycle word is primitive |
 | [CRF-F7](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f7--zero-bridge-cycle-exclusion) | wave-5 | Proved from CRF-F5 CRF-F6 and imported Knight theorem | Zero bridge as a least-period positive integer cycle candidate | Corollary | corollary | `family:rank-zero-singleton-exclusion` | Coprime rows are Knight high-cycle words and noncoprime rows are imprimitive |
+| [CRF-R1](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r1--exact-rooted-defect-formula) | wave-9 | Proved | Every CRF-F4 canonically rooted gap word | Corollary | corollary | `IA-R2` | Substituting the bridge prefix defect into the rooted numerator gives the exact weighted value and loss; IA-R2.11 is its level-set coarea expansion |
+| [CRF-R10](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r10--scaling-and-band-depth-laws) | wave-9 | Proved from CRF-F5 and CRF-R7 | Every positive-D AB-strip row and every admissible rooted-loss band | Retained separate | independent IA code required | `family:mechanical-root-bridge-geometry` | Mechanical weight summation gives the two-sided m_A scale; combining the exact admissible residue with CRF-R7 gives the support bound at each arithmetic band |
+| [CRF-R11](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r11--exact-one-interval-and-two-token-syndromes) | wave-9 | Proved for legal maximum-rooted bridges | Every legal token-rank-one or token-rank-two bridge in the binary-increment AB strip | Retained separate | independent IA code required | `family:mechanical-root-bridge-geometry` | IA-R2.10 classifies legal rises, IA-R2.11 gives interval costs, and CRF-R4 gives the exact modulus-4D and modulus-8D syndromes |
+| [CRF-R12](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r12--every-legal-singleton-bridge-is-primitive) | wave-9 | Proved | Every legal singleton bridge on any positive-D AB-strip row | Retained separate | independent IA code required | `family:rank-zero-singleton-exclusion` | The singleton gap defect has one +1 and one -1; it cannot be periodic relative to the repeated mechanical increment word |
+| [CRF-R13](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r13--exact-canonical-rerooting-of-singleton-bridges) | wave-9 | Proved | Every legal singleton bridge with d=gcd(u z) | Retained separate | independent IA code required | `family:rank-zero-singleton-exclusion` | Maximum-walk reroots lie in one phase class modulo u/d; monotonic mechanical weights make the final occurrence the unique minimum-F canonical root |
+| [CRF-R2](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r2--separable-discrete-convexity) | wave-9 | Proved | Formal nonnegative integral defect heights in the CRF-R1 coordinate | Corollary | corollary | `IA-R2` | The second difference and marginal loss follow termwise from the IA-R2/CRF-R1 dyadic weighted formula |
+| [CRF-R3](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r3--weighted-support-bounds) | wave-9 | Proved | Every nonnegative bridge-height profile with the declared positive phase set | Corollary | corollary | `IA-R2` | IA-R2.11 bounds every height-h phase by its first h coarea layers; the mechanical-weight identity gives the displayed row bounds |
 | [CRF-R34](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r34--exact-complete-cyclic-response-of-a-legal-singleton) | wave-5 | Proved | Every legal singleton phase on the lower-mechanical trough word | Corollary | corollary | `family:rank-zero-singleton-exclusion` | CRF-R34 gives the complete rotated numerator response and root competition |
 | [CRF-R35](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r35--exact-bridge-gauge-and-green-superposition) | pilot | Proved | Every legal canonical bridge | Equivalent realization | absorbed | `IA-R2` | RE-R5 derives the same fixed mechanical Green equation after the weighted gauge |
 | [CRF-R36](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r36--green-column-partition-and-singleton-relative-floor-bounds) | wave-7 | Proved from CRF-R35 | Every positive-D AB-strip mechanical row; singleton conclusions require a legal singleton | Retained separate | independent IA code required | `family:green-floor-geometry` | CRF-R35 gives the positive Green inverse; partition of the mechanical forcing yields the probability measure and exact singleton coordinate formulas, while balanced weights give the row-uniform bounds |
 | [CRF-R37](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r37--knight-one-defect-reverse-root-residual) | wave-5 | Proved from Knight cancellation and CRF-R34 | Coprime row with 0<z<=u and a legal singleton | Corollary | corollary | `family:rank-zero-singleton-exclusion` | Knight reversal plus CRF-R34 gives the exact three-monomial residual |
 | [CRF-R38](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r38--one-variable-knight-polynomial-and-reversal-discrepancy) | wave-5 | Proved from CRF-R37 | Coprime positive-denominator row with 0<z<=u | Corollary | corollary | `family:rank-zero-singleton-exclusion` | The canonical Knight unit converts CRF-R37 to gamma^(delta+1)-gamma+1=0 |
 | [CRF-R39](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r39--short-side-knight-polynomial-and-opposite-edge-filter) | wave-5 | Proved from CRF-R38 | Coprime legal singleton with complementary distance m=z-delta | Corollary | corollary | `family:rank-zero-singleton-exclusion` | CRF-R39 gives the complementary polynomial and opposite-edge radical filter |
+| [CRF-R4](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r4--exact-rooted-loss-congruence) | wave-9 | Proved from CRF-F2 and CRF-R1 | Every canonically rooted legal gap word | Corollary | corollary | `family:mechanical-root-bridge-geometry` | CC-R5/CRF-F2 gives D\|F at the canonical root and CRF-R1 gives F=M-Delta; oddness yields the exact modulus-2D refinement |
 | [CRF-R40](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r40--complete-exclusion-of-the-coprime-delta1-singleton-family) | wave-5 | Proved from CRF-R38 | Coprime positive-denominator legal singleton with delta=1 | Corollary | corollary | `family:rank-zero-singleton-exclusion` | Order-six reduction forces all primes of D to be 7 and parity gives a contradiction |
 | [CRF-R41](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r41--exact-fixed-boundary-distance-resultant-divisibility) | wave-5 | Proved from CRF-R38 CRF-R39 | Coprime integer-admissible legal singleton | Corollary | corollary | `family:rank-zero-singleton-exclusion` | Resultant Bezout identities give the two exact divisibilities |
 | [CRF-R42](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r42--exact-exclusion-of-every-noncoprime-singleton-row) | wave-4 | Proved | Every legal singleton on a row with gcd(n u)>1 | Corollary | corollary | `IA-R3` | CRF-R46 reduces admissibility to the cofactor gate and the CRF-R42 factorization makes the singleton loss a cofactor unit |
@@ -113,13 +126,16 @@ a reserved result number.
 | [CRF-R47](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r47--universal-coprime-bridge-laurent-polynomial) | pilot | Proved | Every legal canonical bridge in a coprime row | Equivalent realization | absorbed | `IA-R2` | RE-R3 proves the lifted-height identity and modular character formula |
 | [CRF-R48](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r48--noncoprime-block-loss-and-fourier-decomposition) | pilot | Proved | Concatenated endpoint-zero legal reduced bridges on a noncoprime row | Retained separate | independent IA code required | `IA-R3` | RT-R8 identifies the cyclic derivative but not the complete legal concatenation and cofactor theorem |
 | [CRF-R49](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r49--identical-unit-cell-defects-over-arbitrary-repeated-backgrounds) | pilot | Proved | Legal repeated backgrounds with one identical legal unit-cell defect on a nonempty proper block subset | Corollary | corollary | `IA-R3` | IA-R3.31 combines CRF-R48 loss decomposition with the Wave 4 CRF-R46 cofactor gate |
+| [CRF-R5](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r5--injectivity-of-canonical-rooted-ab-loss) | wave-9 | Proved from the Lagarias rational-cycle framework | Canonically rooted gap words at fixed (n u) | Retained separate | independent IA code required | `family:mechanical-root-bridge-geometry` | The loss recovers F and the rational start F/D; deterministic parity iteration recovers the rooted word and canonical necklace |
 | [CRF-R50](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r50--coprime-knight-order-endpoint-derivative) | pilot | Proved | Every coprime row | Corollary | corollary | `IA-R2` | T9 derives the complete endpoint formula and lossless criterion from the lifted-height character |
 | [CRF-R51](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r51--legal-low-rank-caps-and-signed-endpoint-polynomials) | wave-6 | Proved | Coprime positive-D rows and nonempty J subset of {1,...,z-1} | Corollary | corollary | `family:sparse-cap-complexity-exclusion` | CRF-R47 and CRF-R50 prove legality, endpoint compression, and the exact Q_J(gamma) criterion |
 | [CRF-R52](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r52--complete-coprime-exclusion-of-one-low-rank-knight-interval) | wave-6 | Proved conditional on the imported Barina 2^71 basin | Coprime CRF-R51 cap with one interval J=[a,b] inside {1,...,z-1} | Corollary | corollary | `family:sparse-cap-complexity-exclusion` | CRF-R51 supplies the trinomial and resultant divisibility; CRF-R44 plus CB-R8 give the asymptotic and finite-front discharge |
 | [CRF-R53](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r53--cyclotomic-component-gates-for-noncoprime-multi-defects) | wave-4 | Proved | CRF-R48 integral defect polynomial on a noncoprime concatenated reduced-block tuple | Corollary | corollary | `IA-R3` | CRF-R48 gives a common modular root with every homogeneous cyclotomic factor; resultant Bezout identities and the two-defect order calculation give the stated gates |
 | [CRF-R54](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r54--low-rank-cap-resultant-and-mahler-gates) | wave-6 | Proved | Every coprime CRF-R51 cap for nonempty J subset of {1,...,z-1} | Corollary | corollary | `family:sparse-cap-complexity-exclusion` | CRF-R51 gives the modular common root; the algebraic-unit argument and Euclidean/Mahler bounds give nonzero resultant divisibility and size gates |
 | [CRF-R6](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r6--exact-legal-maximum-rooted-bridge-language) | wave-1 | Proved | Every legal maximum-walk rooted gap word and conversely every displayed nonnegative bridge array | Corollary | corollary | `IA-R2` | IA-R2.10 restates the exact bridge-language equivalence with the same endpoint and step constraints |
+| [CRF-R7](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r7--universal-isolation-and-support-walls) | wave-9 | Proved from CRF-R1 and CRF-R3 | Every nonzero legal bridge in the positive-D AB strip | Corollary | corollary | `family:mechanical-root-bridge-geometry` | CRF-R3's phase cost and the mechanical weight lower bound give the absolute and support walls; CRF-F5 transfers the rooted wall to cyclic floor loss |
 | [CRF-R8](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r8--exact-laminar-interval-token-decomposition) | wave-1 | Proved | Every legal bridge in the CRF maximum-rooted language | Corollary | corollary | `IA-R2` | IA-R2.11 applies scalar coarea to the CRF loss and retains the interval-token boundary interpretation |
+| [CRF-R9](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r9--unrestricted-rooted-rank-one-minimum) | wave-9 | Proved | Every nonzero legal maximum-rooted bridge in the AB strip | Corollary | corollary | `family:rank-zero-singleton-exclusion` | IA-R2.10 forces the first positive height to be a legal unit rise and IA-R2.11 gives its cost; legal singleton bridges attain every candidate minimum |
 | [ML-R1](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r1--cyclic-determinant) | wave-8 | Proved | Every nonempty binary parity word | Corollary | corollary | `family:affine-cycle-foundations` | The determinant expansion of CC-R8's cyclic system gives \|D\|; it is the matrix form of the affine fixed-point denominator |
 | [ML-R2](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r2--forced-chain-cofactor-form) | wave-8 | Proved | Every nonzero penultimate minor of the cyclic parity matrix | Corollary | corollary | `family:affine-cycle-foundations` | Deleting one row and column breaks the support cycle and forces a 2^a3^b matching; this is the first SNF proof lemma |
 | [ML-R3](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r3--unit-penultimate-determinant-divisor) | wave-8 | Proved | Cyclic parity matrices with n>=2 | Corollary | corollary | `family:affine-cycle-foundations` | ML-R2 restricts cofactor primes and explicit odd and power-of-two cofactors force their gcd to one |
@@ -196,6 +212,9 @@ a reserved result number.
 |---|---|---|---|
 | CBR-R2 | Retained separate | independent IA code required | Representative refinement |
 | CBR-R3 | Retained separate | independent IA code required | Representative refinement |
+| CRF-R1 | Corollary | corollary | Translation |
+| CRF-R2 | Corollary | corollary | Representative refinement |
+| CRF-R3 | Corollary | corollary | Exclusion corollary |
 | CRF-R35 | Equivalent realization | absorbed | Representative refinement |
 | CRF-R47 | Equivalent realization | absorbed | Translation |
 | CRF-R50 | Corollary | corollary | Translation |
@@ -289,6 +308,7 @@ a reserved result number.
 
 | Source | Disposition | Promotion class | Role |
 |---|---|---|---|
+| AB-R1 | Corollary | corollary | Representative refinement |
 | CC-R1 | Retained separate | independent IA code required | Foundation |
 | CC-R2 | Corollary | corollary | Translation |
 | CC-R3 | Retained separate | independent IA code required | Foundation |
@@ -320,10 +340,24 @@ a reserved result number.
 | WFE-W8 | Retained separate | independent IA code required | Exclusion corollary |
 | WFE-W9 | Retained separate | independent IA code required | Representative refinement |
 
+### `family:mechanical-root-bridge-geometry`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CRF-F4 | Retained separate | independent IA code required | Foundation |
+| CRF-R10 | Retained separate | independent IA code required | Exclusion corollary |
+| CRF-R11 | Retained separate | independent IA code required | Representative refinement |
+| CRF-R4 | Corollary | corollary | Translation |
+| CRF-R5 | Retained separate | independent IA code required | Representative refinement |
+| CRF-R7 | Corollary | corollary | Exclusion corollary |
+
 ### `family:rank-zero-singleton-exclusion`
 
 | Source | Disposition | Promotion class | Role |
 |---|---|---|---|
+| AB-R2 | Corollary | corollary | Foundation |
+| AB-R3 | Corollary | corollary | Foundation |
+| AB-R4 | Corollary | corollary | Foundation |
 | AB-R5 | Imported unchanged | imported dependency | Foundation |
 | AB-R6 | Imported unchanged | imported dependency | Foundation |
 | AB-R7 | Imported unchanged | imported dependency | Foundation |
@@ -333,6 +367,8 @@ a reserved result number.
 | CRF-F5 | Corollary | corollary | Foundation |
 | CRF-F6 | Corollary | corollary | Representative refinement |
 | CRF-F7 | Corollary | corollary | Exclusion corollary |
+| CRF-R12 | Retained separate | independent IA code required | Representative refinement |
+| CRF-R13 | Retained separate | independent IA code required | Representative refinement |
 | CRF-R34 | Corollary | corollary | Translation |
 | CRF-R37 | Corollary | corollary | Translation |
 | CRF-R38 | Corollary | corollary | Translation |
@@ -342,6 +378,7 @@ a reserved result number.
 | CRF-R43 | Corollary | corollary | Exclusion corollary |
 | CRF-R44 | Corollary | corollary | Exclusion corollary |
 | CRF-R45 | Corollary | corollary | Exclusion corollary |
+| CRF-R9 | Corollary | corollary | Representative refinement |
 
 ### `family:sparse-cap-complexity-exclusion`
 
@@ -391,8 +428,14 @@ theoretical coverage and dependency ordering.
 | CC-R1 | `family:affine-cycle-foundations` | Foundation | Direct branch composition gives the exact numerator formula and supplies the common scalar coordinate for all later cycle criteria |
 | CC-R3 | `family:affine-cycle-foundations` | Foundation | CC-R1 makes T_w affine with multiplier 3^u/2^n !=1, yielding the unique fixed coordinate and all rotations |
 | CC-R5 | `family:affine-cycle-foundations` | Foundation | CC-R4 gives one-root integrality; CC-R2 propagates divisibility and the divided recurrence enforces the prescribed parities |
+| CRF-F4 | `family:mechanical-root-bridge-geometry` | Foundation | The centered-walk maximum gives the mechanical prefix inequality; the minimum-F tie-break among maximum roots defines the canonical loss coordinate without changing arithmetic by CRF-F2 |
+| CRF-R10 | `family:mechanical-root-bridge-geometry` | Exclusion corollary | Mechanical weight summation gives the two-sided m_A scale; combining the exact admissible residue with CRF-R7 gives the support bound at each arithmetic band |
+| CRF-R11 | `family:mechanical-root-bridge-geometry` | Representative refinement | IA-R2.10 classifies legal rises, IA-R2.11 gives interval costs, and CRF-R4 gives the exact modulus-4D and modulus-8D syndromes |
+| CRF-R12 | `family:rank-zero-singleton-exclusion` | Representative refinement | The singleton gap defect has one +1 and one -1; it cannot be periodic relative to the repeated mechanical increment word |
+| CRF-R13 | `family:rank-zero-singleton-exclusion` | Representative refinement | Maximum-walk reroots lie in one phase class modulo u/d; monotonic mechanical weights make the final occurrence the unique minimum-F canonical root |
 | CRF-R36 | `family:green-floor-geometry` | Foundation | CRF-R35 gives the positive Green inverse; partition of the mechanical forcing yields the probability measure and exact singleton coordinate formulas, while balanced weights give the row-uniform bounds |
 | CRF-R48 | `IA-R3` | Representative refinement | RT-R8 identifies the cyclic derivative but not the complete legal concatenation and cofactor theorem |
+| CRF-R5 | `family:mechanical-root-bridge-geometry` | Representative refinement | The loss recovers F and the rational start F/D; deterministic parity iteration recovers the rooted word and canonical necklace |
 | RBN-R12d | `IA-R3` | Negative boundary | T10 proves by determinant and cokernel comparison that reduced D_0 blocks omit the RT sheet cofactor |
 | RBN-R8 | `family:sparse-cap-complexity-exclusion` | Representative refinement | RBN-R7 supplies the integral repayment quotient and distinguished recurrences; zero-run divisibility plus repayment mass yields the exact sparse-span inequalities |
 | RBN-R9 | `family:sparse-cap-complexity-exclusion` | Exclusion corollary | RBN-R8 combines with Laurent's explicit two-logarithm theorem; Gouillon gives the displayed row-uniform specialization and CRF-R51 gives the height-one asymptotic corollary |

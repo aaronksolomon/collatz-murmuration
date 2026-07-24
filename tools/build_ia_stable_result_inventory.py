@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import csv
 import re
+import subprocess
 from collections import Counter
 from dataclasses import asdict, dataclass
 from pathlib import Path
@@ -123,17 +124,46 @@ def disposition_map(workspace: Path) -> dict[str, str]:
     return result
 
 
-def source_paths(repo_root: Path) -> tuple[Path, ...]:
-    """Return theorem and empirical IA result sources plus declared external imports."""
-    ia_root = repo_root / "docs/research/integer-admissibility"
-    paths = [path for path in ia_root.rglob("*results.md") if path.name != "ia-canonical-results.md"]
-    paths.extend(repo_root / relative for relative in EXTERNAL_THEOREM_PATHS)
-    return tuple(sorted(set(paths)))
+def git_text(repo_root: Path, baseline_commit: str, relative_path: str) -> str:
+    """Read one UTF-8 file from the frozen baseline rather than the worktree."""
+    completed = subprocess.run(
+        ["git", "show", f"{baseline_commit}:{relative_path}"],
+        cwd=repo_root,
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    return completed.stdout
 
 
-def indexed_codes(repo_root: Path) -> set[str]:
-    """Return globally coded labels mentioned by the repository theorem index."""
-    text = (repo_root / "docs/research/theory-result-index.md").read_text(encoding="utf-8")
+def source_paths(repo_root: Path, baseline_commit: str) -> tuple[Path, ...]:
+    """Return result sources present in the frozen baseline plus external imports."""
+    completed = subprocess.run(
+        [
+            "git",
+            "ls-tree",
+            "-r",
+            "--name-only",
+            baseline_commit,
+            "docs/research/integer-admissibility",
+        ],
+        cwd=repo_root,
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    relative_paths = {
+        line
+        for line in completed.stdout.splitlines()
+        if line.endswith("results.md") and not line.endswith("ia-canonical-results.md")
+    }
+    relative_paths.update(EXTERNAL_THEOREM_PATHS)
+    return tuple(repo_root / relative for relative in sorted(relative_paths))
+
+
+def indexed_codes(repo_root: Path, baseline_commit: str) -> set[str]:
+    """Return globally coded labels mentioned by the frozen theorem index."""
+    text = git_text(repo_root, baseline_commit, "docs/research/theory-result-index.md")
     return set(ANY_CODE_RE.findall(text))
 
 
@@ -217,10 +247,10 @@ def extract_rows(
 ) -> tuple[InventoryRow, ...]:
     """Extract and classify every coded result heading in the source registry."""
     rows: list[InventoryRow] = []
-    index_codes = indexed_codes(repo_root)
-    for path in source_paths(repo_root):
+    index_codes = indexed_codes(repo_root, baseline_commit)
+    for path in source_paths(repo_root, baseline_commit):
         relative = path.relative_to(repo_root).as_posix()
-        text = path.read_text(encoding="utf-8")
+        text = git_text(repo_root, baseline_commit, relative)
         headings = list(HEADING_RE.finditer(text))
         empirical_file = path.name.endswith("-emp-results.md")
         parent_statuses = container_statuses(
@@ -338,9 +368,9 @@ def render_report(rows: tuple[InventoryRow, ...], baseline_commit: str) -> str:
             "",
             "## Next Required Wave",
             "",
-            "The affine-cycle and cyclic-lattice foundation is audited through Wave 8.",
-            "Mechanical-coordinate, row-arithmetic, and remaining external-import",
-            "results are the next dependency-ordered population.",
+            "The mechanical-root and early bridge geometry is audited through Wave 9.",
+            "Row-arithmetic and remaining external-import results are the next",
+            "dependency-ordered population.",
             "The inventory remains",
             "frozen at the baseline commit; later theorem additions require a named",
             "delta wave.",

@@ -30,6 +30,9 @@ def test_inventory_classifies_dispositions_containers_and_empirical_results() ->
     assert by_label["RT-E1"].record_kind == "empirical_result"
     assert by_label["L1-R0"].source_result == "R0"
     assert by_label["CG-R1"].source_result == "R1"
+    assert "CC-R7a" not in by_label
+    assert "CC-R7b" not in by_label
+    assert "CRF-R6a" not in by_label
     assert FAMILY_CONTAINERS <= {row.normalized_result for row in rows if row.record_kind == "family_container"}
 
 
@@ -66,8 +69,8 @@ def test_frozen_inventory_matches_generator_and_has_unique_theorem_labels() -> N
         "family_container": 7,
     }
     assert states == {
-        "disposed": 135,
-        "unresolved": 170,
+        "disposed": 151,
+        "unresolved": 154,
         "excluded_empirical": 22,
         "resolved_container": 7,
     }
