@@ -24,13 +24,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 100 |
+| `disposed` | 114 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 205 |
+| `unresolved` | 191 |
 
-Disposition-bearing coverage is `100` disposed and
-`205` unresolved.
+Disposition-bearing coverage is `114` disposed and
+`191` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -42,10 +42,10 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-The sparse-cap complexity and one-/two-interval exclusion chain is audited
-through Wave 6. Remaining Green-floor quantitative results, exact finite
-diagnostics, and their external foundations are the next dependency-ordered
-population. The inventory remains
+The Green-floor and exact finite-diagnostic population is audited through
+Wave 7. Foundational affine-cycle, mechanical-coordinate, row-arithmetic,
+and external-import results are the next dependency-ordered population.
+The inventory remains
 frozen at the baseline commit; later theorem additions require a named
 delta wave.
 
@@ -65,7 +65,6 @@ delta wave.
 - `CB-R6` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `CB-R7` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `CB-R9` — `docs/research/cycle-bounds/cycle-bounds-results.md`
-- `CBR-C1` — `docs/research/integer-admissibility/central-bridge/central-bridge-results.md`
 - `CBR-R1` — `docs/research/integer-admissibility/central-bridge/central-bridge-results.md`
 - `CC-R1` — `docs/research/cycle-bounds/cycle-bounds-results.md`
 - `CC-R10` — `docs/research/cycle-bounds/cycle-bounds-results.md`
@@ -81,8 +80,6 @@ delta wave.
 - `CG-R2` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
 - `CG-R3` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
 - `CG-R4` — `docs/research/integer-admissibility/wall-unification/closure-gap-results.md`
-- `CRF-C1` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-C2` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-F1` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-F2` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-F3` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
@@ -114,7 +111,6 @@ delta wave.
 - `CRF-R31` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R32` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R33` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
-- `CRF-R36` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R4` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R5` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `CRF-R7` — `docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
@@ -226,16 +222,6 @@ delta wave.
 - `SP-R7` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
 - `SP-R8` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
 - `SP-R9` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
-- `WFE-W1` — `docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md`
-- `WFE-W10` — `docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md`
-- `WFE-W2` — `docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md`
-- `WFE-W3` — `docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md`
-- `WFE-W4` — `docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md`
-- `WFE-W5` — `docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md`
-- `WFE-W6` — `docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md`
-- `WFE-W7` — `docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md`
-- `WFE-W8` — `docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md`
-- `WFE-W9` — `docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md`
 - `WU-R1` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R10` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R11` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`

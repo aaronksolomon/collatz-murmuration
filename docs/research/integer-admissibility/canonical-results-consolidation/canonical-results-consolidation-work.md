@@ -455,3 +455,27 @@ specialization and retains the Barina dependence of CRF-R52.
 
 Coverage is now 100 of 305 theoretical labels. No empirical result is used as
 a theorem dependency, and no new result number is reserved.
+
+## Entry 20: Green-Floor And Finite-Diagnostic Wave 7
+
+**Status: fourteen-label dependency, minimality, and historical-routing audit
+complete 2026-07-24; canonical family unnumbered.**
+
+Wave 7 disposes CRF-R36 and WFE-W1--WFE-W10 as the cohesive
+`family:green-floor-geometry`. Reciprocal minimality retains five
+independently citable statements: the Green probability partition, arbitrary
+block-count theorem, exact canonical Green measure, weighted low-height
+localization, and block-to-dyadic compression. WFE-W1--WFE-W4, WFE-W6, and
+WFE-W7 are complete strengthened or specialized corollaries within that
+family and require no independent canonical code.
+
+The exact finite results CRF-C1, CRF-C2, and CBR-C1 are the first reviewed
+historical-only routes. They remain verified and reproducible under their
+original codes, but their source statements identify them as implementation
+or finite-template diagnostics, later symbolic theorems have overtaken their
+live role, and no canonical proof depends on them. They now appear in
+`ia-historical-result-reference.md`.
+
+Coverage is 114 of 305 theoretical labels. The flat live independent queue
+contains 28 statements, empirical Pass 2 remains deferred, and no new result
+number is reserved.

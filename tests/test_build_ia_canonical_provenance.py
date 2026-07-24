@@ -9,10 +9,10 @@ WORKSPACE = ROOT / "docs/research/integer-admissibility/canonical-results-consol
 def test_unified_crosswalk_has_unique_coverage_and_promotion_queue() -> None:
     rows = load_workspace(WORKSPACE, ROOT)
     labels = [row.source_result for row in rows]
-    assert len(labels) == len(set(labels)) == 100
+    assert len(labels) == len(set(labels)) == 114
 
     queue = [row for row in rows if row.promotion_class == "independent IA code required"]
-    assert len(queue) == 23
+    assert len(queue) == 28
     assert {row.source_result for row in queue} >= {
         "RE-R1",
         "CBR-R4",
@@ -21,6 +21,11 @@ def test_unified_crosswalk_has_unique_coverage_and_promotion_queue() -> None:
         "RT-R15",
         "RBN-R8",
         "RBN-R9",
+        "CRF-R36",
+        "WFE-W5",
+        "WFE-W8",
+        "WFE-W9",
+        "WFE-W10",
     }
 
 
@@ -31,4 +36,6 @@ def test_generated_crosswalk_has_bidirectional_and_historical_views() -> None:
     assert "## Independent IA-Code Promotion Queue" in rendered
     assert "## Historical-Reference Routing" in rendered
     assert "assigned only after the complete theoretical" in rendered
-    assert "No reviewed result through Wave 6 is currently classified historical-only." in rendered
+    assert "CRF-C1" in rendered
+    assert "CRF-C2" in rendered
+    assert "CBR-C1" in rendered

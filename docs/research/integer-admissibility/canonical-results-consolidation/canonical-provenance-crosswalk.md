@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated unified crosswalk through Wave 6; canonical survey incomplete
+Status: generated unified crosswalk through Wave 7; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -29,9 +29,10 @@ a reserved result number.
 | Promotion class | Count |
 |---|---:|
 | absorbed | 5 |
-| corollary | 56 |
+| corollary | 62 |
+| historical reference | 3 |
 | imported dependency | 16 |
-| independent IA code required | 23 |
+| independent IA code required | 28 |
 
 ## Source-To-Canonical View
 
@@ -42,6 +43,7 @@ a reserved result number.
 | [AB-R7](../../../../docs/research/ab-minimax/ab-minimax-results.md#ab-r7--sharp-inner-ab-minimax) | wave-5 | Proved | Sharp inner AB minimax domain | Imported unchanged | imported dependency | `family:rank-zero-singleton-exclusion` | AB-R7 supplies the sharp minimax inequality behind the floor foundation |
 | [AB-R8](../../../../docs/research/ab-minimax/ab-minimax-results.md#ab-r8--ab-minimax-theorem) | wave-5 | Proved | Every positive-denominator row in the AB minimax theorem | Imported unchanged | imported dependency | `family:rank-zero-singleton-exclusion` | AB-R8 supplies the row floor used by CRF-F5 and the finite-front chain |
 | [CB-R8](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cb-r8--finite-positive-cycle-exclusion) | wave-5 | Proved conditional on the imported 2^71 verified basin | Positive integer cycles with parity length n<=114208327603 | Imported unchanged | imported dependency | `family:rank-zero-singleton-exclusion` | CB-R8 discharges the finite n<3423 front used by CRF-R44 |
+| [CBR-C1](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-c1--exact-maximum-root-census-through-n22) | wave-7 | Computer-assisted proved on the displayed finite domain | Every maximum-walk root in 3<=n<=22, z<=u<2z, gcd(n,u)=1, and D>1; 72168 nonzero legal roots | Historical or diagnostic only | historical reference | none | Exact integer census verifies reconstruction and repayment equivalence but has no nonzero admissible record, so its admissibility implications receive no nonvacuous test |
 | [CBR-C2](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-c2--exact-counterexamples-to-the-universal-spanpin-target) | wave-1 | Computer-assisted proved on the declared CBR-E2 sampled domain | Exactly 5874 positive rational-repayment residuals from the two deterministic CBR-E2 panels; exact checker and artifacts declared in source | Negative boundary | independent IA code required | `IA-R5` | IA-R5 canonical boundary records that the universal strict span-pin implication is false on the exact declared finite domain |
 | [CBR-R10](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r10--knight-chord-determinants-and-prime-resonance) | wave-2 | Proved for every coprime positive-D CBR row | Every coprime positive-D CBR row | Corollary | corollary | `IA-R6` | IA-R6.1--IA-R6.4 reproduce the exact chord determinant factorization and full prime-power resonance restriction |
 | [CBR-R11](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r11--rational-chord-blocks-and-all-chord-octave-discrepancy) | wave-2 | Proved for every legal CBR bridge with coefficientwise positive rational boundary repayment | Legal CBR bridges with coefficientwise positive rational boundary repayment; odd-integrality additionally assumes integer admissibility | Corollary | corollary | `IA-R6` | IA-R6.5--IA-R6.9 retain the rational inverse-boundary orbit exact chord-block identities and all-chord discrepancy bounds |
@@ -77,11 +79,14 @@ a reserved result number.
 | [CBR-R8](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r8--unit-free-row-uniform-boundary-complexity) | wave-1 | Proved under the CBR-R2 hypotheses using Gouillon RBN-R9.3 | Least-period, integer-admissible, nonzero legal bridges on coprime positive-D CBR-R2 rows | Retained separate | independent IA code required | `IA-R5` | The row-uniform complexity theorem remains a canonical quantitative companion with its imported Gouillon constant |
 | [CBR-R9](../../../../docs/research/integer-admissibility/central-bridge/central-bridge-results.md#cbr-r9--low-height-normal-forms-and-exact-span-contraction) | wave-1 | Proved under the displayed CBR-R2 hypotheses with admissibility and least-period refinements | Nonzero legal CBR-R2 bridge; integral contraction assumes boundary admissibility; positive amplitudes assume least period and M<=2 | Retained separate | independent IA code required | `IA-R5` | IA-R5.4--IA-R5.6 retain the contracted circuit determinant Smith form and pins; the exact low-height normal forms gcd restriction and signed closure remain canonical in CBR-R9 |
 | [CC-R11](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#cc-r11--explicit-two-log-denominator-lower-bound) | wave-5 | Imported proved | Positive integers n u with n log 2-u log 3>0 | Imported unchanged | imported dependency | `family:rank-zero-singleton-exclusion` | CC-R11 gives D>10^-3 n^-13.3 2^n for the asymptotic resultant comparison |
+| [CRF-C1](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#c1--exact-low-order-canonical-loss-census) | wave-7 | Certified exhaustive computation | Every gap necklace on all 43 positive-D rows with 2<=n<=12; 608 necklaces | Historical or diagnostic only | historical reference | none | The exact census validates bridge reconstruction, weighted loss, and CRF-R5 and finds only trivial-cycle repetitions; uniform symbolic results now govern each live statement |
+| [CRF-C2](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#c2--low-loss-primitive-template-census-through-n18) | wave-7 | Certified exhaustive computation | Every gap necklace on all 99 positive-D rows with 2<=n<=18; 26911 necklaces and the declared AB-strip low-loss records | Historical or diagnostic only | historical reference | none | The finite singleton-minimizer and template frequencies are overtaken for live use by the complete symbolic rank-zero/singleton chain and retain no theorem dependency role |
 | [CRF-F5](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f5--mechanical-trough-identity) | wave-5 | Imported proved repository result | Lower-mechanical word at its displayed trough root | Corollary | corollary | `family:rank-zero-singleton-exclusion` | AB-R5--AB-R8 identify M_u_z as the mechanical necklace minimum |
 | [CRF-F6](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f6--minimal-cycle-primitive-reduction) | wave-5 | Proved | Every cycle written with least positive period | Corollary | corollary | `family:rank-zero-singleton-exclusion` | Affine branch iteration proves a least-period cycle word is primitive |
 | [CRF-F7](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f7--zero-bridge-cycle-exclusion) | wave-5 | Proved from CRF-F5 CRF-F6 and imported Knight theorem | Zero bridge as a least-period positive integer cycle candidate | Corollary | corollary | `family:rank-zero-singleton-exclusion` | Coprime rows are Knight high-cycle words and noncoprime rows are imprimitive |
 | [CRF-R34](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r34--exact-complete-cyclic-response-of-a-legal-singleton) | wave-5 | Proved | Every legal singleton phase on the lower-mechanical trough word | Corollary | corollary | `family:rank-zero-singleton-exclusion` | CRF-R34 gives the complete rotated numerator response and root competition |
 | [CRF-R35](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r35--exact-bridge-gauge-and-green-superposition) | pilot | Proved | Every legal canonical bridge | Equivalent realization | absorbed | `IA-R2` | RE-R5 derives the same fixed mechanical Green equation after the weighted gauge |
+| [CRF-R36](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r36--green-column-partition-and-singleton-relative-floor-bounds) | wave-7 | Proved from CRF-R35 | Every positive-D AB-strip mechanical row; singleton conclusions require a legal singleton | Retained separate | independent IA code required | `family:green-floor-geometry` | CRF-R35 gives the positive Green inverse; partition of the mechanical forcing yields the probability measure and exact singleton coordinate formulas, while balanced weights give the row-uniform bounds |
 | [CRF-R37](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r37--knight-one-defect-reverse-root-residual) | wave-5 | Proved from Knight cancellation and CRF-R34 | Coprime row with 0<z<=u and a legal singleton | Corollary | corollary | `family:rank-zero-singleton-exclusion` | Knight reversal plus CRF-R34 gives the exact three-monomial residual |
 | [CRF-R38](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r38--one-variable-knight-polynomial-and-reversal-discrepancy) | wave-5 | Proved from CRF-R37 | Coprime positive-denominator row with 0<z<=u | Corollary | corollary | `family:rank-zero-singleton-exclusion` | The canonical Knight unit converts CRF-R37 to gamma^(delta+1)-gamma+1=0 |
 | [CRF-R39](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r39--short-side-knight-polynomial-and-opposite-edge-filter) | wave-5 | Proved from CRF-R38 | Coprime legal singleton with complementary distance m=z-delta | Corollary | corollary | `family:rank-zero-singleton-exclusion` | CRF-R39 gives the complementary polynomial and opposite-edge radical filter |
@@ -137,6 +142,16 @@ a reserved result number.
 | [RT-R9.2](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r92--quantized-sheet-work-and-oscillation) | wave-3 | Proved under the RT-R9 family status | Every affine sheet-potential representation from RT-R9.1 | Corollary | corollary | `IA-R3` | The IA-R3 refinement retains the exact work identity oscillation wall and binary-cut equality case |
 | [RT-R9.3](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r93--boundary-work-and-binary-cut-localization) | wave-3 | Proved in the RT-R8 concatenated legal-block domain | RT-R8 concatenated legal reduced blocks whose defect vector satisfies RT-R9.1 | Corollary | corollary | `IA-R3` | The IA-R3 refinement imports IA-R2.9 and retains boundary work superlevel localization and the oriented sheet chord |
 | [RT-R9.4](../../../../docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md#rt-r94--bounded-carry-and-exact-short-decoder) | wave-3 | Proved under the RT-R9 family status | Height-capped cofactor-admissible legal reduced blocks with the displayed short-code inequality | Corollary | corollary | `IA-R3` | The IA-R3 legal-sheet refinement retains the carry cap centered-code decoder potential integration and constant-intercept test |
+| [WFE-W1](../../../../docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md#wfe-w1--exact-dyadic-bridge-mass-ceiling) | wave-7 | Proved from CRF-R35--CRF-R36 | Every legal canonical bridge in the positive-D AB strip | Corollary | corollary | `family:green-floor-geometry` | CRF-R36 gives the Green probability measure; WFE-W8 identifies its exact canonical weights and proves a strictly sharper row coefficient while retaining WFE-W1's exact floor comparison |
+| [WFE-W10](../../../../docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md#wfe-w10--plateau-compression-and-the-block-to-dyadic-bridge) | wave-7 | Proved | Every legal canonical bridge in the positive-D AB strip; k is the cyclic one-run count | Retained separate | independent IA code required | `family:green-floor-geometry` | Exact geometric summation on the k staircase plateaux gives the weighted identity and Q2<4k, linking block count to dyadic mass |
+| [WFE-W2](../../../../docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md#wfe-w2--low-height-mass-identity) | wave-7 | Proved | Every nonnegative integral bridge-height profile | Corollary | corollary | `family:green-floor-geometry` | The geometric layer-cake identity is the unweighted specialization used by the canonical low-height localization member and directly supplies WFE-W6 |
+| [WFE-W3](../../../../docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md#wfe-w3--exact-two-block-necklace-floor) | wave-7 | Proved | Every positive-denominator necklace with two positive one-runs and two positive zero-runs | Corollary | corollary | `family:green-floor-geometry` | The exact cyclic block-boundary numerator formula used in WFE-W5 specializes at k=2 to the two displayed R expressions; monotonicity along runs restricts the minimum to those two boundaries |
+| [WFE-W4](../../../../docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md#wfe-w4--uniform-two-block-floor-ceiling) | wave-7 | Proved from WFE-W3 and the mechanical weight bound | Every positive-denominator two-block necklace; relative bound in the AB strip | Corollary | corollary | `family:green-floor-geometry` | WFE-W5 at k=2 gives S_2(Lambda)=1+sqrt(Lambda) and exactly the displayed absolute and relative ceilings |
+| [WFE-W5](../../../../docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md#wfe-w5--cyclic-block-count-ceiling) | wave-7 | Proved | Every positive-denominator necklace with k>=1 positive cyclic one-runs; relative bound in the AB strip | Retained separate | independent IA code required | `family:green-floor-geometry` | The centered log-prefix root selection proves the exact block-boundary formula and the S_k(Lambda) ceiling for arbitrary k |
+| [WFE-W6](../../../../docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md#wfe-w6--few-low-contact-bridge-ceiling) | wave-7 | Proved from WFE-W1--WFE-W2 | Every legal canonical AB-strip bridge with at most B phases below height H | Corollary | corollary | `family:green-floor-geometry` | WFE-W2 bounds Q2 from the low-contact hypothesis and the stronger WFE-W8 ceiling gives the floor conclusion |
+| [WFE-W7](../../../../docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md#wfe-w7--exact-clumped-endpoint) | wave-7 | Imported proved | Every positive-denominator clumped necklace 1^u 0^z | Corollary | corollary | `family:green-floor-geometry` | The exact block-boundary formula underlying WFE-W5 at k=1 gives rho_min=3^u-2^u; factoring numerator and denominator gives the stable logarithmic expression |
+| [WFE-W8](../../../../docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md#wfe-w8--exact-canonical-root-green-measure-and-sharpened-dyadic-ceiling) | wave-7 | Proved from CRF-R36 | Every legal canonical bridge in the positive-D AB strip | Retained separate | independent IA code required | `family:green-floor-geometry` | CRF-R36's transport formula identifies pi_0 with normalized mechanical weights; the gcd-sensitive atom bound yields the sharp c_u_z coefficient and strengthened dyadic ceiling |
+| [WFE-W9](../../../../docs/research/integer-admissibility/word-floor-exclusion/word-floor-exclusion-results.md#wfe-w9--exact-weighted-low-height-localization) | wave-7 | Proved from WFE-W8 | Every legal canonical bridge in the positive-D AB strip with the WFE-W8 canonical Green measure | Retained separate | independent IA code required | `family:green-floor-geometry` | Weighted layer-cake decomposition gives both the forward floor ceiling and converse contact-mass lower bound, with the exact largest-atom finite-row refinement |
 
 ## Canonical-To-Source View
 
@@ -246,6 +261,22 @@ a reserved result number.
 | CBR-R12 | Corollary | corollary | Exclusion corollary |
 | CBR-R15 | Corollary | corollary | Exclusion corollary |
 
+### `family:green-floor-geometry`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CRF-R36 | Retained separate | independent IA code required | Foundation |
+| WFE-W1 | Corollary | corollary | Exclusion corollary |
+| WFE-W10 | Retained separate | independent IA code required | Translation |
+| WFE-W2 | Corollary | corollary | Translation |
+| WFE-W3 | Corollary | corollary | Translation |
+| WFE-W4 | Corollary | corollary | Exclusion corollary |
+| WFE-W5 | Retained separate | independent IA code required | Exclusion corollary |
+| WFE-W6 | Corollary | corollary | Exclusion corollary |
+| WFE-W7 | Corollary | corollary | Exclusion corollary |
+| WFE-W8 | Retained separate | independent IA code required | Exclusion corollary |
+| WFE-W9 | Retained separate | independent IA code required | Representative refinement |
+
 ### `family:rank-zero-singleton-exclusion`
 
 | Source | Disposition | Promotion class | Role |
@@ -280,6 +311,14 @@ a reserved result number.
 | RBN-R8 | Retained separate | independent IA code required | Representative refinement |
 | RBN-R9 | Retained separate | independent IA code required | Exclusion corollary |
 
+### No current target
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| CBR-C1 | Historical or diagnostic only | historical reference | Unused in live spine |
+| CRF-C1 | Historical or diagnostic only | historical reference | Unused in live spine |
+| CRF-C2 | Historical or diagnostic only | historical reference | Unused in live spine |
+
 ## Independent IA-Code Promotion Queue
 
 These reviewed live results are not yet wholly absorbed or proved
@@ -302,6 +341,7 @@ theoretical coverage and dependency ordering.
 | CBR-R6 | `IA-R5` | Representative refinement | The weighted Fourier energy and boundary-work identities use a distinct analytic mechanism and are retained as a canonical companion |
 | CBR-R8 | `IA-R5` | Exclusion corollary | The row-uniform complexity theorem remains a canonical quantitative companion with its imported Gouillon constant |
 | CBR-R9 | `IA-R5` | Translation | IA-R5.4--IA-R5.6 retain the contracted circuit determinant Smith form and pins; the exact low-height normal forms gcd restriction and signed closure remain canonical in CBR-R9 |
+| CRF-R36 | `family:green-floor-geometry` | Foundation | CRF-R35 gives the positive Green inverse; partition of the mechanical forcing yields the probability measure and exact singleton coordinate formulas, while balanced weights give the row-uniform bounds |
 | CRF-R48 | `IA-R3` | Representative refinement | RT-R8 identifies the cyclic derivative but not the complete legal concatenation and cofactor theorem |
 | RBN-R12d | `IA-R3` | Negative boundary | T10 proves by determinant and cokernel comparison that reduced D_0 blocks omit the RT sheet cofactor |
 | RBN-R8 | `family:sparse-cap-complexity-exclusion` | Representative refinement | RBN-R7 supplies the integral repayment quotient and distinguished recurrences; zero-run divisibility plus repayment mass yields the exact sparse-span inequalities |
@@ -313,7 +353,13 @@ theoretical coverage and dependency ordering.
 | RT-R11 | `IA-R3` | Negative boundary | The exact finite theorem remains a named IA-R3 decoder companion and is not generalized by the symbolic closure family |
 | RT-R15 | `IA-R3` | Representative refinement | The proved RT-R15.1--RT-R15.5 core remains a named IA-R3 repayment companion; conjectural absorption is excluded and recorded as IA-CJ1 |
 | RT-R5 | `IA-R2` | Representative refinement | WU-R4 is outside the pilot and remains an explicit import |
+| WFE-W10 | `family:green-floor-geometry` | Translation | Exact geometric summation on the k staircase plateaux gives the weighted identity and Q2<4k, linking block count to dyadic mass |
+| WFE-W5 | `family:green-floor-geometry` | Exclusion corollary | The centered log-prefix root selection proves the exact block-boundary formula and the S_k(Lambda) ceiling for arbitrary k |
+| WFE-W8 | `family:green-floor-geometry` | Exclusion corollary | CRF-R36's transport formula identifies pi_0 with normalized mechanical weights; the gcd-sensitive atom bound yields the sharp c_u_z coefficient and strengthened dyadic ceiling |
+| WFE-W9 | `family:green-floor-geometry` | Representative refinement | Weighted layer-cake decomposition gives both the forward floor ceiling and converse contact-mass lower bound, with the exact largest-atom finite-row refinement |
 
 ## Historical-Reference Routing
 
-No reviewed result through Wave 6 is currently classified historical-only.
+- `CBR-C1` — Retained as a reproducible implementation audit; later symbolic results govern the live interfaces
+- `CRF-C1` — Finite implementation audit only; source explicitly disclaims asymptotic exclusion
+- `CRF-C2` — Finite-range structural diagnostic; source explicitly states it is not a general minimizer theorem

@@ -5,10 +5,10 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 23 reviewed live results whose
+The unified provenance crosswalk identifies 28 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
-this does not imply 21 new top-level result families. A result may become a
+this does not imply 28 new top-level result families. A result may become a
 decimal member of a cohesive family or, when genuinely independent, a
 standalone top-level result.
 
@@ -35,6 +35,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | RE-R4 | finite-relation-lattices | 1 | RE-R1--RE-R3 | IA-R1.6 identifies the quotient but not the finite-support legal relation lattices |
 | RE-R6 | class-representative-boundaries | 1 | RE-R1--RE-R5 | The class-versus-representative theorem remains a live negative boundary |
 | RT-R5 | representative-transfer | 2 | IA-R1; RT-R1--RT-R4 | Sign, support, locality, and weighted carry data are not preserved by IA-R2's abstract boundary |
+| CRF-R36 | green-floor-geometry | 2 | IA-R2 / CRF-R35 | The positive Green probability partition and singleton response bounds are not contained in the Green equation alone |
 | CBR-R2 | legal-boundary-reconstruction | 2 | CRF-R35; RT-R3--RT-R5 | Valuation, primitive content, and legality decoding are representative properties |
 | CBR-R3 | legal-boundary-reconstruction | 2 | CBR-R2; RBN-R7 | The full coarea and two-ledger geometry exceeds IA-R2's compressed statement |
 | CRF-R48 | noncoprime-sheet-algebra | 2 | CRF-R47; RT-R2 | IA-R2/IA-R3 use derivative and cofactor consequences but not the full legal concatenation theorem |
@@ -44,6 +45,10 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CBR-R8 | quantitative-boundary-complexity | 3 | CBR-R2--CBR-R4; Gouillon import | The theorem retains explicit Gouillon constants and unit-free scope |
 | RBN-R8 | sparse-cap-complexity-exclusion | 3 | RBN-R7 | The complete sparse repayment-span theorem applies beyond height-one cap polynomials and retains coefficientwise unit hypotheses |
 | RBN-R9 | sparse-cap-complexity-exclusion | 3 | RBN-R8; Laurent and Gouillon imports | The complete row-uniform sparse-circuit inequality and constants apply beyond the cap exclusions |
+| WFE-W5 | green-floor-geometry | 3 | mechanical floor bound | The arbitrary-block root selection and $S_k(\Lambda)$ ceiling are distinct rotation-invariant geometry |
+| WFE-W8 | green-floor-geometry | 3 | CRF-R36 | The exact canonical Green measure and gcd-sensitive atom bound strictly strengthen the earlier dyadic ceiling |
+| WFE-W9 | green-floor-geometry | 3 | WFE-W8 | The weighted layer-cake theorem includes a converse contact-mass localization not implied by a one-sided floor bound |
+| WFE-W10 | green-floor-geometry | 3 | WFE-W5; WFE-W8 | The exact plateau formula proves a distinct bridge between block count and dyadic mass |
 | CBR-R9 | low-height-localization | 3 | CBR-R2--CBR-R7 | IA-R5 absorbs the contracted circuit but not the complete alphabets and signed closure |
 | CBR-R13 | low-height-localization | 3 | CBR-R9--CBR-R12 | IA-R5 uses the budget but not the full rearrangement and amplitude hierarchy |
 | CBR-R14 | low-height-localization | 3 | CBR-R9--CBR-R13 | The source-alphabet and motif conclusions are not RT pin-descent corollaries |
@@ -83,4 +88,6 @@ promotion narrative, imported-foundation roster, and source-map table can be
 removed from the canonical results file. Their provenance remains in
 `canonical-provenance-crosswalk.md`.
 
-No reviewed result through Wave 6 is routed to the historical-reference file.
+CRF-C1, CRF-C2, and CBR-C1 are routed to the historical-reference file
+through Wave 7 because they are exact finite implementation or template
+diagnostics with no surviving live theorem dependency.

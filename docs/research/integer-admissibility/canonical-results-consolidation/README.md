@@ -71,6 +71,11 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`wave-6-dependency-report.md`](./wave-6-dependency-report.md) — cap
   polynomial, repayment-span, resultant, and one-/two-interval dependency
   audit.
+- [`wave-7-dispositions.csv`](./wave-7-dispositions.csv) — Green-floor
+  symbolic results and exact finite-diagnostic routing.
+- [`wave-7-dependency-report.md`](./wave-7-dependency-report.md) — Green
+  measure, block geometry, weighted localization, and historical-routing
+  audit.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

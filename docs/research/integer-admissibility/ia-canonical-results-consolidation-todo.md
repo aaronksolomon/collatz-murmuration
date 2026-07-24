@@ -404,8 +404,15 @@ post-baseline delta wave.
   finite-exclusion chain CRF-R51, CRF-R52, CRF-R54, and RBN-R8--RBN-R10
   without weakening numerical, coefficient-unit, coprime, or imported-basin
   scope.
-- [ ] Survey the remaining quantitative, Green-floor, finite-diagnostic, and
-  external-import inputs without weakening their numerical or logical scope.
+- [x] Survey the Green-floor quantitative chain CRF-R36 and WFE-W1--WFE-W10;
+  compress strengthened and specialized results while retaining the distinct
+  Green-measure, block-count, weighted-localization, and block-to-dyadic
+  statements.
+- [x] Route the exact finite diagnostics CRF-C1, CRF-C2, and CBR-C1 to the
+  historical-reference register with their verified scopes and original
+  codes.
+- [ ] Survey the remaining foundational affine-cycle, mechanical-coordinate,
+  row-arithmetic, and external-import inputs without weakening scope.
 - [x] Audit the dependency-closed rank-zero and singleton-exclusion Wave 5:
   AB-R5--AB-R8, CC-R11, CB-R8, CRF-F5--CRF-F7, CRF-R34,
   CRF-R37--CRF-R41, and CRF-R43--CRF-R45.
