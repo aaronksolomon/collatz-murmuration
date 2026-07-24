@@ -26,13 +26,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 237 |
+| `disposed` | 244 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 71 |
+| `unresolved` | 64 |
 
-Disposition-bearing coverage is `237` disposed and
-`71` unresolved.
+Disposition-bearing coverage is `244` disposed and
+`64` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -44,9 +44,9 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-The singleton counterfamily and closure-gap infrastructure are audited through Wave 19.
-The Wall Unification result chain is the next dependency-ordered
-population; CRF-R34--CRF-R46 already have earlier dispositions.
+Wall Unification lift and carry foundations are audited through Wave 20.
+Minimum-root locking and terminal-overflow results WU-R8--WU-R12
+are the next dependency-ordered population.
 The original population remains frozen at the baseline commit;
 post-baseline additions enter only through an explicit named delta.
 
@@ -103,7 +103,6 @@ post-baseline additions enter only through an explicit named delta.
 - `L2-R7` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R8` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R9` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `WU-R1` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R10` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R11` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R12` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
@@ -114,13 +113,7 @@ post-baseline additions enter only through an explicit named delta.
 - `WU-R17` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R18` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R19` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
-- `WU-R2` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R20` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
-- `WU-R3` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
-- `WU-R4` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
-- `WU-R5` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
-- `WU-R6` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
-- `WU-R7` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R8` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 - `WU-R9` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 

@@ -777,3 +777,23 @@ carry recurrence.
 Coverage is now 237 of 308 theoretical labels. The live independent queue
 contains 84 statements, the historical register remains at nine entries,
 and no empirical result or new canonical number is admitted.
+
+## Entry 34: Lift-Rigidity And Carry-Compression Wave 20
+
+**Status: seven-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 20 disposes WU-R1--WU-R7. WU-R1 retains the universal integral-lift
+gap, while WU-R2 compresses as its orbit-wide quality corollary. WU-R3,
+WU-R4, and WU-R6 form `family:canonical-carry-compression`; only WU-R4
+requires independent coverage because its exact local representative
+alphabet is an explicit input to RT-R5.
+
+WU-R5 forms `family:canonical-root-lift-zero` and retains the explicit
+Rhin/AB envelope, lift-zero onsets, and weighted carry balance. WU-R7
+compresses into `family:carry-knight-translation` as a linked-data syzygy
+that transfers CRF-R47 without adding a modular gate.
+
+Coverage is now 244 of 308 theoretical labels. The live independent queue
+contains 87 statements, the historical register remains at nine entries,
+and no empirical result or new canonical number is admitted.

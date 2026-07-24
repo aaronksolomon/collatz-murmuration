@@ -5,7 +5,7 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 84 reviewed live results whose
+The unified provenance crosswalk identifies 87 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
 this does not imply 68 new top-level result families. A result may become a
@@ -45,6 +45,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CRF-R23 | dual-rho-cylinder-address | 1 | CRF-R20 direct backward recurrence | Exact ternary precision consumption is a live boundary on the direct modular implementation architecture |
 | CRF-R24 | mixed-radix-rho-cylinder-composition | 1 | affine word concatenation | The two-coordinate cylinder-pair composition law preserves both entrance and endpoint addresses |
 | CRF-R28 | christoffel-rho-cylinder-residual | 1 | ordered numerator concatenation | The exact cross-determinant multipliers reduce the neighboring Christoffel trace to a signed two-prime exponent state |
+| WU-R1 | integral-lift-rigidity | 1 | canonical closure-gap recurrence | The universal one-fifth separation is a quantitative lattice theorem for every nonintegral cyclic fixed profile |
 | RE-R1 | rooted-obstruction-and-carry | 1 | cyclic extension foundation | IA-R1 does not preserve the distinguished bounded carry representative |
 | RE-R2 | integral-monodromy | 1 | RE-R1 | The filtered splitting parameter is not a transfer-circuit corollary |
 | RE-R4 | finite-relation-lattices | 1 | RE-R1--RE-R3 | IA-R1.6 identifies the quotient but not the finite-support legal relation lattices |
@@ -63,6 +64,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CRF-R22 | dual-rho-cylinder-address | 2 | CRF-R20--CRF-R21; modulus domination | The zero-carry congruence becomes an exact cross-radix singleton inside the binary suffix range |
 | CRF-R26 | mixed-radix-rho-cylinder-composition | 2 | CRF-R18--CRF-R19; CRF-R25 | The forced cross-determinant prefix numerator inherits exact completion, valuation, support, parity, and prefix tests |
 | CRF-R30 | christoffel-rho-cylinder-residual | 2 | CRF-R28 ordered standard-pair grammar | The exact exponent identities prove a live negative boundary on the favorable-node exclusion criterion |
+| WU-R4 | canonical-carry-compression | 2 | canonical branch carries and odd-gap compression | The exact local recurrence and compressed alphabet are distinguished-representative data imported by RT-R5 |
 | CRF-R36 | green-floor-geometry | 2 | IA-R2 / CRF-R35 | The positive Green probability partition and singleton response bounds are not contained in the Green equation alone |
 | CBR-R2 | legal-boundary-reconstruction | 2 | CRF-R35; RT-R3--RT-R5 | Valuation, primitive content, and legality decoding are representative properties |
 | CBR-R3 | legal-boundary-reconstruction | 2 | CBR-R2; RBN-R7 | The full coarea and two-ledger geometry exceeds IA-R2's compressed statement |
@@ -98,6 +100,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CRF-R19 | contact-cut-completion | 3 | CRF-R16; CRF-R18 | The cut-local valuation and positive support budget give reusable rank reductions not implied by the completion identity alone |
 | CRF-R31 | christoffel-rho-cylinder-residual | 3 | CRF-R25; CRF-R29--CRF-R30 | The residual is confined to two signed one-digit ternary possibilities even where the favorable exclusion has no coverage |
 | CRF-R33 | christoffel-rho-cylinder-residual | 3 | CRF-R29--CRF-R31 | The exact divisibility filter and negative-child sign collapse sharpen residual confinement without claiming global impossibility |
+| WU-R5 | canonical-root-lift-zero | 3 | explicit Rhin import; AB envelope; WU-R3 | Exact full- and quarter-cap onsets turn a canonical integer candidate into lift zero and a weighted compressed-carry balance |
 | CB-R3 | row-arithmetic-finite-bounds | 3 | AB-R8; CB-R2 | The direct AB analytic envelope is a reusable row-uniform inequality with explicit Diophantine dependence |
 | CB-R5 | row-arithmetic-finite-bounds | 3 | CB-R4 | The exact rational continued-fraction certificate is independently reproducible |
 | CB-R6 | row-arithmetic-finite-bounds | 3 | CB-R3; CB-R5 | The exact $2^{71}$ threshold theorem has a distinct declared finite top-row domain |

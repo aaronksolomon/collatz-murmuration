@@ -130,6 +130,10 @@ targets only until their translation lemmas and compact proofs pass review.
   counterfamily and elementary closure-gap dispositions.
 - [`wave-19-dependency-report.md`](./wave-19-dependency-report.md) —
   architectural loss-bound failure and canonical carry-cocycle audit.
+- [`wave-20-dispositions.csv`](./wave-20-dispositions.csv) — integral-lift
+  rigidity, gap-carry compression, and Knight-syzygy dispositions.
+- [`wave-20-dependency-report.md`](./wave-20-dependency-report.md) —
+  representative carry alphabet, canonical lift-zero, and balance audit.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.
