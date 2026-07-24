@@ -37,7 +37,7 @@ flowchart TD
     CBR2[CBR-R2 canonical boundary] --> CBR4[CBR-R4 repayment and full support]
     CBR3[CBR-R3 legal layers] --> CBR5[CBR-R5 gap divisibility and packing]
     CBR4 --> CBR5
-    CBR5 --> CBR7[CBR-R7 low-height positivity]
+    CBR5 --> CBR7[CBR-R7 low-height quotient positivity]
     CBR5 --> CBR9[CBR-R9 span contraction]
     CBR7 --> CBR9
     RBN7[RBN-R7 Green inverse] --> CBR5
@@ -65,7 +65,7 @@ requires a new canonical family.
 The dependency-closed low-height chain becomes IA-R5. Its compact core is:
 
 1. the Knight-order repayment recurrence and zero-gap divisibility;
-2. low-height positivity and octave ordering;
+2. low-height quotient positivity and strict factor-two ordering;
 3. exact span contraction, determinant, Smith form, and adjacent pins;
 4. the positive span-area budget;
 5. the closest-row theorem; and
@@ -76,8 +76,9 @@ turning the canonical file into a copy of the CBR source.
 
 ## 4. Results Retained As Canonical Companions
 
-- CBR-R5 retains its full norm packing and asymptotic plateau-rank
-  obstruction. IA-R5 uses only its recurrence and gap-divisibility core.
+- CBR-R5 retains its full norm packing, correctly sequence-quantified
+  asymptotic plateau-rank obstruction, and Laurent-dependent hypothetical-
+  cycle corollary. IA-R5 uses only its recurrence and gap-divisibility core.
 - CBR-R6 retains the constant-coefficient Fourier energy and boundary-work
   identities. It is a live sign-changing/high-rank input, not a consequence
   of positive pin descent.

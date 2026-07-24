@@ -62,6 +62,10 @@ EXTERNAL_THEOREM_PATHS = (
     "docs/research/cycle-bounds/cycle-bounds-results.md",
 )
 
+DELTA_INVENTORY_COMMITS = (
+    ("f8e2309", frozenset({"CC-R7a", "CC-R7b", "CRF-R6a"})),
+)
+
 
 @dataclass(frozen=True)
 class InventoryRow:
@@ -244,8 +248,9 @@ def extract_rows(
     repo_root: Path,
     baseline_commit: str,
     disposed: dict[str, str],
+    include_deltas: bool = True,
 ) -> tuple[InventoryRow, ...]:
-    """Extract and classify every coded result heading in the source registry."""
+    """Extract and classify the baseline registry plus named source deltas."""
     rows: list[InventoryRow] = []
     index_codes = indexed_codes(repo_root, baseline_commit)
     for path in source_paths(repo_root, baseline_commit):
@@ -301,6 +306,23 @@ def extract_rows(
                 )
             )
 
+    if include_deltas:
+        for delta_commit, delta_labels in DELTA_INVENTORY_COMMITS:
+            delta_rows = extract_rows(
+                repo_root=repo_root,
+                baseline_commit=delta_commit,
+                disposed=disposed,
+                include_deltas=False,
+            )
+            selected = [row for row in delta_rows if row.normalized_result in delta_labels]
+            found = {row.normalized_result for row in selected}
+            if found != delta_labels:
+                raise ValueError(
+                    f"delta inventory mismatch at {delta_commit}: "
+                    f"expected {sorted(delta_labels)}, found {sorted(found)}"
+                )
+            rows.extend(selected)
+
     keys = [row.inventory_key for row in rows]
     if len(keys) != len(set(keys)):
         duplicates = sorted(key for key, count in Counter(keys).items() if count > 1)
@@ -332,9 +354,11 @@ def render_report(rows: tuple[InventoryRow, ...], baseline_commit: str) -> str:
         "",
         "Date: 2026-07-23",
         "",
-        "Status: frozen baseline inventory; canonical disposition coverage incomplete",
+        "Status: frozen baseline plus named source delta; canonical disposition coverage incomplete",
         "",
         f"Survey baseline commit: `{baseline_commit}`.",
+        "",
+        "Named source delta: `f8e2309` (CC-R7a, CC-R7b, and CRF-R6a).",
         "",
         "This report is generated from",
         "[`stable-result-inventory.csv`](./stable-result-inventory.csv) by",
@@ -372,9 +396,8 @@ def render_report(rows: tuple[InventoryRow, ...], baseline_commit: str) -> str:
             "Wave 13. The terminal-carry certificate and its dependent",
             "constrained-rho cylinder chains are the next dependency-ordered",
             "population.",
-            "The inventory remains",
-            "frozen at the baseline commit; later theorem additions require a named",
-            "delta wave.",
+            "The original population remains frozen at the baseline commit;",
+            "post-baseline additions enter only through an explicit named delta.",
             "",
             "## Unresolved Disposition-Bearing Labels",
             "",

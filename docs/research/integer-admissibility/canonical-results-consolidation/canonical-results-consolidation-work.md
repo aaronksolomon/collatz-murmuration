@@ -633,3 +633,29 @@ not a primary route, and has no live theorem dependency.
 Coverage is now 196 of 305 theoretical labels. The live independent queue
 contains 62 statements, the historical register contains nine entries, and
 no empirical result or new canonical number is admitted.
+
+## Entry 27: Manuscript-Discovered Source Delta
+
+**Status: three-label named delta and two prior-disposition corrections
+complete 2026-07-24; strengthened manuscript-local LRX.1 deferred.**
+
+Source commit `f8e2309` adds CC-R7a, CC-R7b, and CRF-R6a. The two CC results
+are complete affine-cycle corollaries: the strict $u<n<2u$ cycle strip and
+the odd-coordinate least-period criterion. CRF-R6a remains independently
+citable because it proves unique maximum-walk rooting on coprime rows, while
+CRF-R6 supplies only the legal bridge language.
+
+The same source commit repairs CBR-R5.6 to quantify over sequences with
+$u_j\to\infty$ and adds the Laurent-dependent hypothetical-cycle corollary
+CBR-R5.7. CBR-R5 remains an independent canonical companion with the external
+dependency visible. CBR-R7 retains its corollary disposition under the
+correct terminology “positive quotient and strict factor-two ordering.”
+
+The strengthened all-row LRX.1 result remains uncommitted in the manuscript
+derivation, so its matching theory-index hunk is deliberately not published
+or admitted in this delta.
+
+The named delta raises the theoretical population from 305 to 308. Coverage
+is now 199 of 308 labels, with 109 unresolved. The live independent queue
+contains 63 statements, the historical register remains at nine entries,
+and no empirical result or new canonical number is admitted.

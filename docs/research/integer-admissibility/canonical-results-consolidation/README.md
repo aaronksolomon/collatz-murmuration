@@ -100,6 +100,11 @@ targets only until their translation lemmas and compact proofs pass review.
   alignment, corrected floor arithmetic, and dyadic-deficit dispositions.
 - [`wave-13-dependency-report.md`](./wave-13-dependency-report.md) — floor
   specialization, discrete-log minimality, and inactive-gate routing.
+- [`delta-2026-07-24-dispositions.csv`](./delta-2026-07-24-dispositions.csv)
+  — named post-baseline dispositions for CC-R7a, CC-R7b, and CRF-R6a.
+- [`delta-2026-07-24-dependency-report.md`](./delta-2026-07-24-dependency-report.md)
+  — source-delta closure, CBR correction reconciliation, and deferred LRX.1
+  boundary.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

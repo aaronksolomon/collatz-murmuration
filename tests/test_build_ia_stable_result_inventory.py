@@ -3,6 +3,7 @@ from collections import Counter
 from pathlib import Path
 
 from tools.build_ia_stable_result_inventory import (
+    DELTA_INVENTORY_COMMITS,
     FAMILY_CONTAINERS,
     disposition_map,
     extract_rows,
@@ -30,9 +31,9 @@ def test_inventory_classifies_dispositions_containers_and_empirical_results() ->
     assert by_label["RT-E1"].record_kind == "empirical_result"
     assert by_label["L1-R0"].source_result == "R0"
     assert by_label["CG-R1"].source_result == "R1"
-    assert "CC-R7a" not in by_label
-    assert "CC-R7b" not in by_label
-    assert "CRF-R6a" not in by_label
+    assert by_label["CC-R7a"].coverage_state == "disposed"
+    assert by_label["CC-R7b"].coverage_state == "disposed"
+    assert by_label["CRF-R6a"].coverage_state == "disposed"
     assert FAMILY_CONTAINERS <= {row.normalized_result for row in rows if row.record_kind == "family_container"}
 
 
@@ -59,17 +60,20 @@ def test_frozen_inventory_matches_generator_and_has_unique_theorem_labels() -> N
         frozen = list(csv.DictReader(handle))
 
     assert [row.inventory_key for row in generated] == [row["inventory_key"] for row in frozen]
-    assert {row.baseline_commit for row in generated} == {BASELINE}
+    assert {row.baseline_commit for row in generated} == {
+        BASELINE,
+        *(commit for commit, _ in DELTA_INVENTORY_COMMITS),
+    }
 
     kinds = Counter(row.record_kind for row in generated)
     states = Counter(row.coverage_state for row in generated)
     assert kinds == {
-        "disposition_theorem": 305,
+        "disposition_theorem": 308,
         "empirical_result": 22,
         "family_container": 7,
     }
     assert states == {
-        "disposed": 196,
+        "disposed": 199,
         "unresolved": 109,
         "excluded_empirical": 22,
         "resolved_container": 7,

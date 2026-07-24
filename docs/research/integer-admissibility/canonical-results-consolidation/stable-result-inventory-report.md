@@ -2,9 +2,11 @@
 
 Date: 2026-07-23
 
-Status: frozen baseline inventory; canonical disposition coverage incomplete
+Status: frozen baseline plus named source delta; canonical disposition coverage incomplete
 
 Survey baseline commit: `29a30c5`.
+
+Named source delta: `f8e2309` (CC-R7a, CC-R7b, and CRF-R6a).
 
 This report is generated from
 [`stable-result-inventory.csv`](./stable-result-inventory.csv) by
@@ -16,7 +18,7 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Record kind | Count |
 |---|---:|
-| `disposition_theorem` | 305 |
+| `disposition_theorem` | 308 |
 | `empirical_result` | 22 |
 | `family_container` | 7 |
 
@@ -24,12 +26,12 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 196 |
+| `disposed` | 199 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
 | `unresolved` | 109 |
 
-Disposition-bearing coverage is `196` disposed and
+Disposition-bearing coverage is `199` disposed and
 `109` unresolved.
 
 There are no unparsed coded candidates at this baseline.
@@ -46,9 +48,8 @@ Selector alignment and dyadic-deficit arithmetic are audited through
 Wave 13. The terminal-carry certificate and its dependent
 constrained-rho cylinder chains are the next dependency-ordered
 population.
-The inventory remains
-frozen at the baseline commit; later theorem additions require a named
-delta wave.
+The original population remains frozen at the baseline commit;
+post-baseline additions enter only through an explicit named delta.
 
 ## Unresolved Disposition-Bearing Labels
 

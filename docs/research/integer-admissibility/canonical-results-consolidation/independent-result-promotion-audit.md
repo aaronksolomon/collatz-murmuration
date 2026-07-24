@@ -5,10 +5,10 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 62 reviewed live results whose
+The unified provenance crosswalk identifies 63 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
-this does not imply 62 new top-level result families. A result may become a
+this does not imply 63 new top-level result families. A result may become a
 decimal member of a cohesive family or, when genuinely independent, a
 standalone top-level result.
 
@@ -51,6 +51,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | RBN-R1 | reciprocal-cut-closure-geometry | 2 | AB mechanical floor; cycle legality | The all-root orbit bound and complementary least-cylinder identities are representative statements outside abstract transfer |
 | RBN-R2 | reciprocal-cut-closure-geometry | 2 | RBN-R1 for numerator realization | The positive sliding closure measure and exact cyclic window laws are not the signed Green equation |
 | CRF-F4 | mechanical-root-bridge-geometry | 2 | affine-cycle foundation | The maximum-walk root and minimum-$F$ plateau tie-break define the canonical representative used by all rooted-loss results |
+| CRF-R6a | mechanical-root-bridge-geometry | 2 | CRF-R6; coprime centered-prefix lemma | Unique maximum-walk rooting on coprime rows removes a representative ambiguity not resolved by the bridge language alone |
 | CRF-R5 | mechanical-root-bridge-geometry | 2 | CRF-F4; CRF-R1; affine-cycle foundation | The injectivity theorem proves that canonical rooted loss is a lossless coordinate rather than a quotient |
 | CRF-R36 | green-floor-geometry | 2 | IA-R2 / CRF-R35 | The positive Green probability partition and singleton response bounds are not contained in the Green equation alone |
 | CBR-R2 | legal-boundary-reconstruction | 2 | CRF-R35; RT-R3--RT-R5 | Valuation, primitive content, and legality decoding are representative properties |

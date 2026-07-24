@@ -108,7 +108,7 @@ The following source files are imported under their exact local hypotheses:
   RT-R1--RT-R14 and the proved RT-R15.1--RT-R15.5 identity, including
   RT-R7.7--RT-R7.9;
 - [Constrained Rho Families](./constrained-rho-families/constrained-rho-families-results.md):
-  CRF-R6, CRF-R8, CRF-R35, CRF-R42, CRF-R46--CRF-R50, and CRF-R53;
+  CRF-R6, CRF-R6a, CRF-R8, CRF-R35, CRF-R42, CRF-R46--CRF-R50, and CRF-R53;
 - [Reciprocal Band And Norm](./reciprocal-band-norm/reciprocal-band-norm-results.md):
   RBN-R7, RBN-R9.3, and RBN-R12d; and
 - [Central Bridge](./central-bridge/central-bridge-results.md): CBR-R2--CBR-R4,
@@ -413,8 +413,10 @@ unit interval. $\square$
 - **RT-R5 — Imported proved from WU-R4 and RT-R2.** Carry-completed
   representative transfer with its sign, support, and locality boundary.
 - **CRF-R6 and CRF-R8 — Imported proved.** Equations IA-R2.10--IA-R2.11
-  retain their exact legal-language and laminar-token conclusions; they do
-  not impose primitivity or the canonical maximum-plateau tie-break.
+  retain their exact legal-language and laminar-token conclusions.
+- **CRF-R6a — Imported proved.** On coprime rows the maximum-walk odd root is
+  unique, so no maximum-plateau tie-break is needed. Noncoprime canonical
+  rooting retains its separate tie-break.
 
 The signed boundary pair reconstructs $V$ but does not make either component
 a positive or legal source independently.
@@ -1370,13 +1372,13 @@ Every source-free run of length $\ell$ forces
 \tag{IA-R5.2}
 ```
 
-All repayment coefficients are positive. If
+All quotient coefficients are positive. If
 
 ```math
 U_r=2^{M-H_r^{\mathrm K}}x_{\pi(r)},
 ```
 
-then positivity is equivalent to the octave ordering
+then positivity is equivalent to the strict factor-two ordering
 
 ```math
 \boxed{U_0<U_1<\cdots<U_{u-1}<2U_0.}
@@ -1552,8 +1554,12 @@ locality bounds. $\square$
 
 ### Canonical companions retained unchanged
 
-- **CBR-R5 — Imported proved.** Full $\ell^p$ all-gap packing and the
-  asymptotic plateau-rank obstruction beyond IA-R5.1--IA-R5.2.
+- **CBR-R5 — Imported proved through CBR-R5.6, with externally dependent
+  CBR-R5.7.** Full $\ell^p$ all-gap packing and the correctly
+  sequence-quantified asymptotic plateau-rank obstruction remain beyond
+  IA-R5.1--IA-R5.2. For sequences encoding hypothetical nontrivial positive
+  cycles, CBR-R5.7 imports Laurent to prove
+  $\log(1/\delta_j)=O((\log u_j)^2)$ and discharge the CBR-R5.6 hypothesis.
 - **CBR-R6 — Imported proved.** Constant-coefficient Fourier repayment
   energy and boundary work; this remains a live sign-changing/high-rank
   input.
