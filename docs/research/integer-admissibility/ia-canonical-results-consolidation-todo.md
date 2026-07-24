@@ -422,7 +422,7 @@ post-baseline delta wave.
   certificate and the independent external cycle-length imports, preserving
   unconditional, computer-assisted, negative-boundary, and verified-basin
   scopes.
-- [ ] Survey the remaining reciprocal-band algebra/norm foundations and
+- [x] Survey the remaining reciprocal-band algebra/norm foundations and
   external imports without weakening scope.
 - [x] Audit the dependency-closed rank-zero and singleton-exclusion Wave 5:
   AB-R5--AB-R8, CC-R11, CB-R8, CRF-F5--CRF-F7, CRF-R34,
@@ -439,9 +439,16 @@ post-baseline delta wave.
   set for every live independent result while its source proof is open.
 - [ ] Confirm mechanically that the union of all disposition waves equals the
   current stable-label inventory.
-- [ ] After the frozen 305-label survey closes, audit the known post-baseline
-  delta labels CC-R7a, CC-R7b, and CRF-R6a in a named delta wave; do not fold
-  concurrent source edits silently into baseline coverage.
+- [x] Audit the known post-baseline delta labels CC-R7a, CC-R7b, and CRF-R6a
+  in the named 2026-07-24 delta without silently moving the frozen baseline;
+  the explicit theoretical population is now 308.
+- [ ] **Pre-restructuring blocker — revisit LRX.1.** After the strengthened
+  all-row LRX.1 manuscript derivation and its theory-index entry are
+  committed, audit it against CRF-F7 and the rank-zero family in a named
+  source delta. Update the stable inventory, provenance crosswalk, canonical
+  theorem coverage, and focused equality tests before family clustering,
+  final numbering, equation-label migration, or any larger canonical
+  restructuring.
 
 Each wave must have one authoritative disposition dataset and one
 dependency report. Wave boundaries are organizational only: the completed
