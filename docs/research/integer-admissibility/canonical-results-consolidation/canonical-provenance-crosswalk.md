@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated crosswalk through Wave 21 plus the 2026-07-24 source delta; canonical survey incomplete
+Status: generated crosswalk through Wave 22 plus the 2026-07-24 source delta; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -29,10 +29,10 @@ a reserved result number.
 | Promotion class | Count |
 |---|---:|
 | absorbed | 8 |
-| corollary | 126 |
+| corollary | 129 |
 | historical reference | 9 |
 | imported dependency | 16 |
-| independent IA code required | 90 |
+| independent IA code required | 95 |
 
 ## Source-To-Canonical View
 
@@ -279,7 +279,15 @@ a reserved result number.
 | [WU-R10](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r10--first-lift-overflow-rigidity) | wave-21 | Proved on the positive integral branch | Every phase transition of a positive integral fixed profile in canonical least-residue coordinates | Retained separate | independent IA code required | `family:terminal-overflow-geometry` | The exact integral lift recurrence and branch-specific carry alphabet force the unique first-overflow transition and give the complete quantized zero- and odd-step skew product |
 | [WU-R11](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r11--terminal-overflow-forces-macroscopic-bridge-loss) | wave-21 | Proved for a hypothetical nontrivial positive integer cycle in the IA AB strip with n>=505 | Every hypothetical nontrivial positive integer cycle in the IA AB strip with n>=505 having a positive lift after the quarter-tail cut | Retained separate | independent IA code required | `family:terminal-overflow-geometry` | CRF-F8 supplies quarter-tail lift zero, WU-R10 makes the first later overflow macroscopically large, and exact odd-step transport plus positive bridge weights converts it to an explicit height rise and loss fraction |
 | [WU-R12](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r12--high-return-carry-free-suffix-and-prefix-localization) | wave-21 | Proved under the hypotheses of WU-R11 | Every WU-R11 cycle candidate whose relative rooted numerator exceeds the displayed loss threshold | Corollary | corollary | `family:terminal-overflow-geometry` | The contrapositive of WU-R11 eliminates terminal overflow; nonnegative integral lifts and WU-R10 then force a zero-lift zero-carry suffix and the exact closing-prefix source and excursion rules |
+| [WU-R13](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r13--first-loss-mechanical-address-localization) | wave-22 | Proved for a hypothetical nontrivial positive integer cycle in the IA AB strip with n>=505 | Every hypothetical nontrivial positive integer cycle in the IA AB strip with n>=505 whose first-loss cylinder depth e is at least B=ceil(n/4) | Corollary | corollary | `family:first-loss-cylinder-localization` | CRF-R17 pins the candidate to the mechanical residue modulo 2^e and CRF-F8 places its least representative below 2^B; uniqueness immediately fixes the address through depth e and gives e<=tau_B |
+| [WU-R14](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r14--forced-completion-of-the-late-depth-branch) | wave-22 | Proved under WU-R13's hypotheses | Every WU-R13 late-depth candidate after splitting at B=ceil(n/4) | Corollary | corollary | `family:first-loss-cylinder-localization` | WU-R13 fixes the mechanical prefix and CRF-F8 pins the suffix entrance; parity-cylinder uniqueness leaves either no continuation or one deterministic itinerary whose row count, root, defect depth, and return can be checked exactly |
+| [WU-R15](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r15--ascent-weighted-terminal-overflow-wall) | wave-22 | Proved under WU-R11's hypotheses | Every WU-R11 bridge ascent and terminal overflow; the cycle exclusion additionally uses the imported verified basin | Retained separate | independent IA code required | `family:ascent-weighted-overflow` | Exact mechanical residue classes give a uniform lower weight for ascent phases, strengthening the generic minimum-weight loss bound and yielding the ln(3)/3 near-critical overflow constant |
+| [WU-R16](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r16--hensel-quotient-and-first-loss-window) | wave-22 | Proved under WU-R13's setup | Every WU-R13 mechanical quarter-prefix and late-depth candidate | Retained separate | independent IA code required | `family:first-loss-cylinder-localization` | The exact Hensel quotient valuation equals the mechanical address continuation length; affine prefix transport gives the dual endpoint valuation and converts e<=tau_B into an explicit first-loss phase interval and count |
+| [WU-R17](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r17--first-loss-prefix-weight-and-binary-to-ternary-transport) | wave-22 | Proved under the CRF-R17 first-loss, exact-cycle, and CRF-F8 selected-root low-entry hypotheses | Every exact candidate with the stated first-loss cylinder and selected-root cap; continuation cells use a fixed compatible binary word V | Retained separate | independent IA code required | `family:first-loss-cylinder-localization` | First-defect legality fixes the prefix odd count; the dyadic cylinder parameter then transports to an exact ternary arithmetic progression, with each continuation selecting one finite congruence cell |
+| [WU-R18](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r18--exact-partial-closure-budget-comparison-and-mechanical-bound) | wave-22 | Exact comparison proved for every positive-D prefix with positive cylinder residue; mechanical bounds proved for the displayed lower-mechanical prefix | Every positive-D prefix cylinder with R>0 for the exact comparison and every displayed lower-mechanical prefix for the bounds | Retained separate | independent IA code required | `family:partial-closure-budget` | The affine prefix identity turns budget minus row excess into an exact integer cross comparison; mechanical positions give sharp and coarse residue bounds, while an exact returning suffix gives additive complementary budgets |
+| [WU-R19](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r19--global-phasewise-lift-zero-and-carry-free-reduction) | wave-22 | Proved for every hypothetical positive integer cycle with n>=505 | Every hypothetical positive integer cycle with n>=505 at the CRF-F8 canonical root and all of its cyclic phases | Retained separate | independent IA code required | `family:global-carry-free-cycle-reduction` | CRF-F8's quarter-cap root and a uniform branch-growth estimate keep every physical coordinate below 2^n; integrality then identifies every coordinate with its least cylinder residue and annihilates all phase and gap carries |
 | [WU-R2](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r2--uniform-integral-return-quality-threshold) | wave-20 | Proved from WU-R1 | Every cyclic rooted word on a positive-denominator row with the displayed orbit-wide minimum quality | Corollary | corollary | `family:integral-lift-rigidity` | WU-R1 supplies a phase with defect at least D/5 for every nonintegral profile; the universal numerator bound converts this directly to the stated quality threshold by contraposition |
+| [WU-R20](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r20--reciprocal-quarter-cylinder-contact) | wave-22 | Proved from CRF-F8 for every hypothetical positive integer cycle with n>=505 | Every hypothetical positive integer cycle with n>=505 split at B=ceil(n/4) at the CRF-F8 canonical root | Corollary | corollary | `family:reciprocal-cylinder-contact` | CRF-F8 places the root and suffix entrance in their least cylinder ranges; exact return therefore identifies the prefix and suffix as reciprocal cylinder pairs and forces both CRF-R24 composition lifts to zero |
 | [WU-R3](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r3--phase-source-and-gap-source-identities) | wave-20 | Proved | Every positive-denominator cyclic word; the gap-compressed identity uses the canonical maximum-walk bridge coordinates | Corollary | corollary | `family:canonical-carry-compression` | Iteration of RE-R1's phase carry recurrence gives its explicit scalar carry coordinate, and grouping one odd step with its zero gap rewrites the same coordinate in canonical bridge weights |
 | [WU-R4](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r4--local-gap-carry-recurrence-and-alphabet) | wave-20 | Proved | Every odd gap of every cyclic word in canonical least-residue coordinates | Retained separate | independent IA code required | `family:canonical-carry-compression` | Exact iteration across an odd step and its zero gap yields the compressed recurrence; the branch carry alphabets give its sharp interval and the rigid negative-digit alternatives |
 | [WU-R5](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r5--explicit-canonical-lift-zero-and-weighted-balance) | wave-20 | Proved from the explicit Rhin two-logarithm import and the canonical AB envelope | Every positive-denominator row for the envelope; integer-cycle conclusions use the canonical maximum-walk root and n>=91 or n>=505 as displayed | Retained separate | independent IA code required | `family:canonical-root-lift-zero` | The explicit polynomial AB envelope gives exact lift-zero on the canonical integer candidate, and WU-R3 then converts it into a probability-weighted compressed-carry balance with explicit full- and quarter-cap onsets |
@@ -431,6 +439,12 @@ a reserved result number.
 |---|---|---|---|
 | CBR-R1 | Negative boundary | independent IA code required | Architectural boundary |
 
+### `family:ascent-weighted-overflow`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| WU-R15 | Retained separate | independent IA code required | Quantitative refinement |
+
 ### `family:canonical-carry-cocycle`
 
 | Source | Disposition | Promotion class | Role |
@@ -536,6 +550,21 @@ a reserved result number.
 | CRF-R16 | Retained separate | independent IA code required | Representative refinement |
 | CRF-R17 | Retained separate | independent IA code required | Arithmetic refinement |
 
+### `family:first-loss-cylinder-localization`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| WU-R13 | Corollary | corollary | Representative refinement |
+| WU-R14 | Corollary | corollary | Exclusion corollary |
+| WU-R16 | Retained separate | independent IA code required | Arithmetic refinement |
+| WU-R17 | Retained separate | independent IA code required | Representative refinement |
+
+### `family:global-carry-free-cycle-reduction`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| WU-R19 | Retained separate | independent IA code required | Exclusion reduction |
+
 ### `family:green-carry-interface`
 
 | Source | Disposition | Promotion class | Role |
@@ -608,6 +637,12 @@ a reserved result number.
 | SP-R4 | Corollary | corollary | Translation |
 | SP-R5 | Retained separate | independent IA code required | Representative refinement |
 
+### `family:partial-closure-budget`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| WU-R18 | Retained separate | independent IA code required | Arithmetic refinement |
+
 ### `family:prime-local-norm-arithmetic`
 
 | Source | Disposition | Promotion class | Role |
@@ -652,6 +687,12 @@ a reserved result number.
 |---|---|---|---|
 | RBN-R1 | Retained separate | independent IA code required | Representative refinement |
 | RBN-R2 | Retained separate | independent IA code required | Representative refinement |
+
+### `family:reciprocal-cylinder-contact`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| WU-R20 | Corollary | corollary | Translation |
 
 ### `family:reciprocal-repayment-representatives`
 
@@ -851,6 +892,11 @@ theoretical coverage and dependency ordering.
 | WU-R1 | `family:integral-lift-rigidity` | Quantitative refinement | Nearest-nonnegative-integer errors below one fifth obey the homogeneous cyclic lift recurrence and must vanish because the one-period multiplier is below one, giving the universal nonintegral gap |
 | WU-R10 | `family:terminal-overflow-geometry` | Representative refinement | The exact integral lift recurrence and branch-specific carry alphabet force the unique first-overflow transition and give the complete quantized zero- and odd-step skew product |
 | WU-R11 | `family:terminal-overflow-geometry` | Quantitative refinement | CRF-F8 supplies quarter-tail lift zero, WU-R10 makes the first later overflow macroscopically large, and exact odd-step transport plus positive bridge weights converts it to an explicit height rise and loss fraction |
+| WU-R15 | `family:ascent-weighted-overflow` | Quantitative refinement | Exact mechanical residue classes give a uniform lower weight for ascent phases, strengthening the generic minimum-weight loss bound and yielding the ln(3)/3 near-critical overflow constant |
+| WU-R16 | `family:first-loss-cylinder-localization` | Arithmetic refinement | The exact Hensel quotient valuation equals the mechanical address continuation length; affine prefix transport gives the dual endpoint valuation and converts e<=tau_B into an explicit first-loss phase interval and count |
+| WU-R17 | `family:first-loss-cylinder-localization` | Representative refinement | First-defect legality fixes the prefix odd count; the dyadic cylinder parameter then transports to an exact ternary arithmetic progression, with each continuation selecting one finite congruence cell |
+| WU-R18 | `family:partial-closure-budget` | Arithmetic refinement | The affine prefix identity turns budget minus row excess into an exact integer cross comparison; mechanical positions give sharp and coarse residue bounds, while an exact returning suffix gives additive complementary budgets |
+| WU-R19 | `family:global-carry-free-cycle-reduction` | Exclusion reduction | CRF-F8's quarter-cap root and a uniform branch-growth estimate keep every physical coordinate below 2^n; integrality then identifies every coordinate with its least cylinder residue and annihilates all phase and gap carries |
 | WU-R4 | `family:canonical-carry-compression` | Representative refinement | Exact iteration across an odd step and its zero gap yields the compressed recurrence; the branch carry alphabets give its sharp interval and the rigid negative-digit alternatives |
 | WU-R5 | `family:canonical-root-lift-zero` | Quantitative refinement | The explicit polynomial AB envelope gives exact lift-zero on the canonical integer candidate, and WU-R3 then converts it into a probability-weighted compressed-carry balance with explicit full- and quarter-cap onsets |
 | WU-R8 | `family:minimum-root-locking` | Representative refinement | Exact orbit multiplication bounds any failure of the maximum-walk inequalities; the row gap and gcd spacing produce explicit thresholds forcing the minimum-coordinate root to equal the canonical minimum-numerator maximum-walk root |

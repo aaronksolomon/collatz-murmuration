@@ -816,3 +816,24 @@ contrapositive and preserves the prefix-excursion boundary.
 Coverage is now 249 of 308 theoretical labels. The live independent queue
 contains 90 statements, the historical register remains at nine entries,
 and no empirical result or new canonical number is admitted.
+
+## Entry 36: First-Loss And Reciprocal-Contact Wave 22
+
+**Status: eight-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 22 disposes WU-R13--WU-R20 and completes Wall Unification. WU-R13,
+WU-R14, and WU-R20 compress as complete CRF-R17/CRF-F8 cylinder
+corollaries. WU-R16--WU-R17 remain independent in
+`family:first-loss-cylinder-localization` because they add the exact Hensel
+window and finite binary-to-ternary progression with the SP-R13
+non-identification boundary explicit.
+
+WU-R15 retains the ascent-weighted overflow wall, WU-R18 the exact partial
+closure budget and suffix additivity, and WU-R19 the global phasewise
+lift-zero/carry-free cycle reduction. None is promoted into a global
+exclusion.
+
+Coverage is now 257 of 308 theoretical labels. The live independent queue
+contains 95 statements, the historical register remains at nine entries,
+and no empirical result or new canonical number is admitted.

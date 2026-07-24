@@ -26,13 +26,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 249 |
+| `disposed` | 257 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 59 |
+| `unresolved` | 51 |
 
-Disposition-bearing coverage is `249` disposed and
-`59` unresolved.
+Disposition-bearing coverage is `257` disposed and
+`51` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -44,9 +44,9 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-Wall Unification root locking and terminal overflow are audited through Wave 21.
-First-loss address and reciprocal-contact results WU-R13--WU-R20
-are the next dependency-ordered population.
+Wall Unification is fully audited through Wave 22.
+ABC Layer 0 foundations are the next dependency-ordered population,
+followed by the Layer 1 determinant and Layer 2 profile chains.
 The original population remains frozen at the baseline commit;
 post-baseline additions enter only through an explicit named delta.
 
@@ -103,14 +103,6 @@ post-baseline additions enter only through an explicit named delta.
 - `L2-R7` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R8` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R9` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `WU-R13` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
-- `WU-R14` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
-- `WU-R15` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
-- `WU-R16` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
-- `WU-R17` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
-- `WU-R18` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
-- `WU-R19` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
-- `WU-R20` — `docs/research/integer-admissibility/wall-unification/wall-unification-results.md`
 
 ## Coded Candidates Requiring Classification
 

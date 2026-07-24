@@ -138,6 +138,11 @@ targets only until their translation lemmas and compact proofs pass review.
   locking, Green/carry interface, and terminal-overflow dispositions.
 - [`wave-21-dependency-report.md`](./wave-21-dependency-report.md) — exact
   lift skew product, overflow loss, and carry-free suffix audit.
+- [`wave-22-dispositions.csv`](./wave-22-dispositions.csv) — first-loss
+  address, Hensel transport, partial closure, and reciprocal-contact
+  dispositions.
+- [`wave-22-dependency-report.md`](./wave-22-dependency-report.md) —
+  completion, binary-to-ternary transport, and global carry-free audit.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

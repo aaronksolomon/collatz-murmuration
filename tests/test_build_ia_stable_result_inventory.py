@@ -73,8 +73,8 @@ def test_frozen_inventory_matches_generator_and_has_unique_theorem_labels() -> N
         "family_container": 7,
     }
     assert states == {
-        "disposed": 249,
-        "unresolved": 59,
+        "disposed": 257,
+        "unresolved": 51,
         "excluded_empirical": 22,
         "resolved_container": 7,
     }

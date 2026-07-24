@@ -5,7 +5,7 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 90 reviewed live results whose
+The unified provenance crosswalk identifies 95 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
 this does not imply 68 new top-level result families. A result may become a
@@ -104,6 +104,10 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CRF-R33 | christoffel-rho-cylinder-residual | 3 | CRF-R29--CRF-R31 | The exact divisibility filter and negative-child sign collapse sharpen residual confinement without claiming global impossibility |
 | WU-R5 | canonical-root-lift-zero | 3 | explicit Rhin import; AB envelope; WU-R3 | Exact full- and quarter-cap onsets turn a canonical integer candidate into lift zero and a weighted compressed-carry balance |
 | WU-R11 | terminal-overflow-geometry | 3 | CRF-F8; WU-R10; positive bridge weights | A terminal lift overflow forces an explicit macroscopic bridge rise and normalized loss under the declared cycle-facing hypotheses |
+| WU-R15 | ascent-weighted-overflow | 3 | WU-R11; exact mechanical residue distribution | Ascent phases have a sharper uniform Green weight, improving the terminal-overflow loss constant and deterministic exclusion range |
+| WU-R16 | first-loss-cylinder-localization | 3 | WU-R13; mechanical Hensel address | The exact continuation quotient and transported valuation localize the first-loss phase to an explicit finite window |
+| WU-R17 | first-loss-cylinder-localization | 3 | CRF-R17; CRF-F8; parity-cylinder lifting | The finite binary parameter and ternary endpoint progression retain a distinct transport interface and its six-condition selector boundary |
+| WU-R18 | partial-closure-budget | 3 | affine prefix identity; mechanical positions | The exact cross comparison, mechanical residue bounds, and reciprocal budget additivity expose the surviving coupled suffix problem |
 | CB-R3 | row-arithmetic-finite-bounds | 3 | AB-R8; CB-R2 | The direct AB analytic envelope is a reusable row-uniform inequality with explicit Diophantine dependence |
 | CB-R5 | row-arithmetic-finite-bounds | 3 | CB-R4 | The exact rational continued-fraction certificate is independently reproducible |
 | CB-R6 | row-arithmetic-finite-bounds | 3 | CB-R3; CB-R5 | The exact $2^{71}$ threshold theorem has a distinct declared finite top-row domain |
@@ -117,6 +121,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | SP-R29 | finite-terminal-certificate | 4 | SP-R24--SP-R28; exact row verifier | The exact 19-row terminal boundary exclusion is a theorem-facing finite result with fully declared certificate scope |
 | CRF-R29 | christoffel-rho-cylinder-residual | 4 | CRF-R25; CRF-R28; imported child exclusions | The favorable-node criterion gives a substantive conditional no-lift exclusion before its standard-grammar coverage boundary is applied |
 | CRF-R32 | cycle-facing-support-budget | 4 | CRF-R3; CRF-R14--CRF-R15; imported basin | The weighted bridge-support inequality and strict rank thresholds are stronger than the scalar total-wall bound |
+| WU-R19 | global-carry-free-cycle-reduction | 4 | CRF-F8; elementary branch-growth bound | Every phase of a hypothetical large cycle is its least parity-cylinder representative, eliminating all phase and gap carries without eliminating the bridge |
 | CB-R9 | row-arithmetic-finite-bounds | 4 | CB-R5 | The exact endpoint is a live negative boundary on the present direct-envelope certificate |
 | CB-R10 | external-cycle-length-bounds | 4 | Simons--de Weger import | The unconditional cycle-length theorem has a proof mechanism independent of AB minimax and verified basins |
 | CB-R11 | external-cycle-length-bounds | 4 | Hercher theorem; Barina verification | The stronger combined bound retains a distinct imported computational premise |
