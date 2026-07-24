@@ -24,13 +24,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 161 |
+| `disposed` | 171 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 144 |
+| `unresolved` | 134 |
 
-Disposition-bearing coverage is `161` disposed and
-`144` unresolved.
+Disposition-bearing coverage is `171` disposed and
+`134` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -42,10 +42,9 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-The row-arithmetic certificate and external cycle-length bounds are
-audited through Wave 10. Reciprocal-band algebra/norm foundations and
-their remaining external imports are the next dependency-ordered
-population.
+The reciprocal-band and local-norm results are audited through Wave
+11. Selector-phase and the remaining constrained-rho arithmetic are
+the next dependency-ordered population.
 The inventory remains
 frozen at the baseline commit; later theorem additions require a named
 delta wave.
@@ -128,16 +127,6 @@ delta wave.
 - `L2-R7` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R8` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R9` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `RBN-R1` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
-- `RBN-R11` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
-- `RBN-R12a` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
-- `RBN-R12b` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
-- `RBN-R12c` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
-- `RBN-R2` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
-- `RBN-R3` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
-- `RBN-R4` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
-- `RBN-R5` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
-- `RBN-R6` — `docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md`
 - `SP-N1` — `docs/research/integer-admissibility/selector-phase/selector-phase-arithmetic-results.md`
 - `SP-R1` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`
 - `SP-R10` — `docs/research/integer-admissibility/selector-phase/selector-phase-results.md`

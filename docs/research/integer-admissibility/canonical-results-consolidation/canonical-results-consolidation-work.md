@@ -556,3 +556,30 @@ absorbed into the direct AB certificate.
 Coverage is now 161 of 305 theoretical labels. The live independent queue
 contains 45 statements, the historical register remains at seven entries,
 and no empirical result or new canonical number is admitted.
+
+## Entry 24: Reciprocal-Band And Local-Norm Wave 11
+
+**Status: ten-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 11 disposes RBN-R1--RBN-R6, RBN-R11, and RBN-R12a--RBN-R12c. The
+all-root reciprocal cut and positive sliding closure measure form
+`family:reciprocal-cut-closure-geometry`. The tame distinguished-root norm
+decomposition, all-prime diagonal/off-diagonal split, and forced-linear-factor
+negative boundary form `family:prime-local-norm-arithmetic`.
+
+RBN-R4 receives no independent code: its clean-killer statement is RBN-R5.4
+specialized to the $X^u-2$ resultant, and its factor-degree criterion follows
+immediately. RBN-R11 joins `family:sparse-cap-complexity-exclusion`, while
+RBN-R12a joins `family:integral-repayment`.
+
+RBN-R12b and RBN-R12c form
+`family:reciprocal-repayment-representatives`. RBN-R12c remains independent
+rather than being called a corollary because the exact cyclotomic resultant
+evaluation and uniform legal-domain exclusion are additional verified
+content. This preserves the user's rule that every live statement not wholly
+subsumed receives canonical coverage.
+
+Coverage is now 171 of 305 theoretical labels. The live independent queue
+contains 54 statements, the historical register remains at seven entries,
+and no empirical result or new canonical number is admitted.

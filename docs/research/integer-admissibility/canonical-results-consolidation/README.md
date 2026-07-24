@@ -88,6 +88,10 @@ targets only until their translation lemmas and compact proofs pass review.
   exact continued-fraction certificates, and external length bounds.
 - [`wave-10-dependency-report.md`](./wave-10-dependency-report.md) — direct
   AB certificate dependencies, exact endpoint, and imported-bound comparison.
+- [`wave-11-dispositions.csv`](./wave-11-dispositions.csv) — reciprocal-cut,
+  local-norm, endpoint-compression, and reciprocal-repayment dispositions.
+- [`wave-11-dependency-report.md`](./wave-11-dependency-report.md) — all-root
+  geometry, prime-local minimality, and auxiliary repayment dependency audit.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

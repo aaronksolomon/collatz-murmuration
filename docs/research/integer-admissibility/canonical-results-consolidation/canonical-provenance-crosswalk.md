@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated unified crosswalk through Wave 10; canonical survey incomplete
+Status: generated unified crosswalk through Wave 11; canonical survey incomplete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -29,10 +29,10 @@ a reserved result number.
 | Promotion class | Count |
 |---|---:|
 | absorbed | 8 |
-| corollary | 85 |
+| corollary | 86 |
 | historical reference | 7 |
 | imported dependency | 16 |
-| independent IA code required | 45 |
+| independent IA code required | 54 |
 
 ## Source-To-Canonical View
 
@@ -154,8 +154,18 @@ a reserved result number.
 | [ML-R6](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r6--adjugate-cokernel-character) | wave-8 | Proved | Every nonsingular cyclic parity matrix and every primitive adjugate row | Equivalent realization | absorbed | `IA-R1` | The adjugate character identifies the cyclic cokernel with Z/\|D\|Z; it is the physical-basis realization of IA-R1's scalar obstruction character |
 | [ML-R7](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r7--generalized-affine-divisor-criterion) | wave-8 | Proved | Accelerated mx+d maps with odd m and d and D_m !=0 | Historical or diagnostic only | historical reference | none | The exact generalized divisor criterion is mathematically valid but lies outside the active Collatz m=3 d=1 IA dependency graph |
 | [ML-R8](../../../../docs/research/cycle-bounds/cycle-bounds-results.md#ml-r8--generalized-primitive-cycle-classification) | wave-8 | Proved as an exact criterion | Accelerated mx+d maps under ML-R7 with explicit parity and sign checks | Historical or diagnostic only | historical reference | none | The generalized primitive-cycle classification is outside the active Collatz IA theorem spine and supplies no current dependency |
+| [RBN-R1](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#2-rbn-r1--all-root-reciprocal-cut-band) | wave-11 | Proved for hypothetical positive integer cycles in positive-D rows | Every phase of a hypothetical positive integer cycle; reciprocal cuts satisfying both displayed orbit-height bounds | Retained separate | independent IA code required | `family:reciprocal-cut-closure-geometry` | The AB minimum bound propagates through at most u one-steps to bound every phase; two-sided cut lengths then identify both least cylinder representatives with the actual phase coordinates |
 | [RBN-R10](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#11-rbn-r10--uniform-two-knight-cap-exclusion) | wave-6 | Proved row threshold; hypothetical-cycle specialization conditional on Hercher and imported verified basin | Coprime legal two-Knight-interval CRF-R51 caps; u>=15430 unconditionally for positive-D rows; cycle-domain conclusions use the declared imports | Corollary | corollary | `family:sparse-cap-complexity-exclusion` | CRF-R51 gives the five-term polynomial and RBN-R9 excludes it above the exact threshold; Hercher--Barina places hypothetical cycles beyond that threshold and gives the interval-count floor |
+| [RBN-R11](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#12-rbn-r11--plateau-endpoint-compression-and-cost-alternative) | wave-11 | Exact compression proved with conditional cost conclusion | Nonnegative Knight height profiles with K maximal constant-height intervals; the cost bound additionally requires every nonzero endpoint coefficient to be a 3-adic unit | Retained separate | independent IA code required | `family:sparse-cap-complexity-exclusion` | The endpoint relation compresses to at most K coefficients of height at most 2^(M+1); exact 3-adic valuations identify the unit case and RBN-R9 then forces the displayed height-or-complexity cost |
+| [RBN-R12a](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#rbn-r12a-folded-two-wall-quotient) | wave-11 | Proved under the displayed row and cap hypotheses | Coprime positive-D rows with z<u; sign restrictions additionally use cap positivity on the positive real axis | Retained separate | independent IA code required | `family:integral-repayment` | Splitting the unique RBN-R7 quotient at u-z gives the exact two-wall identity, resultant and Smith form; evaluation at the two positive wall roots gives representative-level sign restrictions |
+| [RBN-R12b](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#rbn-r12b-reciprocal-positive-representatives) | wave-11 | Proved under the displayed row and cap hypotheses | Every admissible cap J on a coprime positive-D row | Retained separate | independent IA code required | `family:reciprocal-repayment-representatives` | Reciprocal reversal converts cap admissibility into exact finite geometric identities and positive-coefficient representatives, with exact transformations of both resultant norms |
+| [RBN-R12c](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#rbn-r12c-the-j13-two-cap) | wave-11 | Proved under the displayed legal cap hypotheses | Every row on which the cap J={1,3} is legal | Retained separate | independent IA code required | `family:reciprocal-repayment-representatives` | The cap polynomial is Phi_10; exact cyclotomic resultant evaluation by gcd(u,10), followed by the forced row congruences, proves D does not divide R_2 uniformly on the legal domain |
 | [RBN-R12d](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#rbn-r12d-noncoprime-operator-blocks) | pilot | Proved | Every noncoprime positive-D row | Negative boundary | independent IA code required | `IA-R3` | T10 proves by determinant and cokernel comparison that reduced D_0 blocks omit the RT sheet cofactor |
+| [RBN-R2](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#3-rbn-r2--sliding-positive-closure-measure) | wave-11 | Proved for hypothetical positive integer cycles | Every cyclic window of every hypothetical positive integer cycle; the numerator formula additionally assumes the RBN-R1 cut bound | Retained separate | independent IA code required | `family:reciprocal-cut-closure-geometry` | Multiplying the exact one-step ratios gives the positive window mass; cyclic counting gives complement, total-mass, and sliding-difference identities, while RBN-R1 supplies the numerator realization |
+| [RBN-R3](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#4-rbn-r3--tame-distinguished-root-norm-decomposition) | wave-11 | Proved for coprime rows at tame modulus prime powers | Coprime rows and p^e exactly dividing D with p not dividing un; monic integral Q for the capped resultant-depth formulas | Retained separate | independent IA code required | `family:prime-local-norm-arithmetic` | The exact resultant Res(X^u-2,2X^z-3)=+-D concentrates all tame intersection valuation on the distinguished Hensel branch and decomposes both capped resultant depths into distinguished and off-diagonal terms |
+| [RBN-R4](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#5-rbn-r4--clean-killer-and-factor-degree-criteria) | wave-11 | Proved for monic integral cap polynomials | Every prime p and monic integral cap polynomial Q | Corollary | corollary | `family:prime-local-norm-arithmetic` | RBN-R5.4 is the exact all-prime common-factor criterion for each resultant; if the least factor degree of X^u-2 exceeds deg Q then the required common factor cannot exist |
+| [RBN-R5](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#6-rbn-r5--all-prime-diagonaloff-diagonal-decomposition-and-degree-budget) | wave-11 | Proved all-prime common-factor decomposition with tame degree and valuation consequences | Every coprime row and p dividing D for common-factor statements; p not dividing un for degree-budget and capped-depth consequences | Retained separate | independent IA code required | `family:prime-local-norm-arithmetic` | Scaling by the Knight root reduces the binomials to Y^u-1 and Y^n-1, whose gcd is Y-1; removing the distinguished factor makes the two off-diagonal gcds coprime and yields the tame degree budgets |
+| [RBN-R6](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#7-rbn-r6--modulus-prime-linear-factor-and-row-gate-vacuity) | wave-11 | Proved for every coprime row and every modulus prime | Every coprime row and every prime p dividing D | Negative boundary | independent IA code required | `family:prime-local-norm-arithmetic` | The Knight unit supplies a distinguished linear factor of both binomials modulo every p dividing D, so the unmodified least factor degree is always one and cannot give a row-wide modulus-prime gate |
 | [RBN-R7](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#8-rbn-r7--exact-integral-repayment-quotient-and-content-test) | pilot | Proved | Every coprime positive-D row | Imported unchanged | imported dependency | `IA-R3` | The source is the candidate coprime repayment foundation |
 | [RBN-R8](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#9-rbn-r8--sparse-repayment-span-obstruction) | wave-6 | Proved with coefficient-unit hypotheses | Coprime positive-D rows; primal statement requires every nonzero coefficient of Q to be a 3-adic unit and dual statement requires every nonzero coefficient odd | Retained separate | independent IA code required | `family:sparse-cap-complexity-exclusion` | RBN-R7 supplies the integral repayment quotient and distinguished recurrences; zero-run divisibility plus repayment mass yields the exact sparse-span inequalities |
 | [RBN-R9](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#10-rbn-r9--row-uniform-sparse-circuit-inequality) | wave-6 | Proved using imported Laurent and Gouillon bounds | Coprime IA strip z<=u; admissible circuits with every nonzero coefficient a 3-adic unit | Retained separate | independent IA code required | `family:sparse-cap-complexity-exclusion` | RBN-R8 combines with Laurent's explicit two-logarithm theorem; Gouillon gives the displayed row-uniform specialization and CRF-R51 gives the height-one asymptotic corollary |
@@ -357,6 +367,12 @@ a reserved result number.
 | WFE-W8 | Retained separate | independent IA code required | Exclusion corollary |
 | WFE-W9 | Retained separate | independent IA code required | Representative refinement |
 
+### `family:integral-repayment`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| RBN-R12a | Retained separate | independent IA code required | Representative refinement |
+
 ### `family:mechanical-root-bridge-geometry`
 
 | Source | Disposition | Promotion class | Role |
@@ -367,6 +383,15 @@ a reserved result number.
 | CRF-R4 | Corollary | corollary | Translation |
 | CRF-R5 | Retained separate | independent IA code required | Representative refinement |
 | CRF-R7 | Corollary | corollary | Exclusion corollary |
+
+### `family:prime-local-norm-arithmetic`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| RBN-R3 | Retained separate | independent IA code required | Foundation |
+| RBN-R4 | Corollary | corollary | Exclusion corollary |
+| RBN-R5 | Retained separate | independent IA code required | Foundation |
+| RBN-R6 | Negative boundary | independent IA code required | Negative boundary |
 
 ### `family:rank-zero-singleton-exclusion`
 
@@ -397,6 +422,20 @@ a reserved result number.
 | CRF-R45 | Corollary | corollary | Exclusion corollary |
 | CRF-R9 | Corollary | corollary | Representative refinement |
 
+### `family:reciprocal-cut-closure-geometry`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| RBN-R1 | Retained separate | independent IA code required | Representative refinement |
+| RBN-R2 | Retained separate | independent IA code required | Representative refinement |
+
+### `family:reciprocal-repayment-representatives`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| RBN-R12b | Retained separate | independent IA code required | Representative refinement |
+| RBN-R12c | Retained separate | independent IA code required | Exclusion corollary |
+
 ### `family:row-arithmetic-finite-bounds`
 
 | Source | Disposition | Promotion class | Role |
@@ -418,6 +457,7 @@ a reserved result number.
 | CRF-R52 | Corollary | corollary | Exclusion corollary |
 | CRF-R54 | Corollary | corollary | Representative refinement |
 | RBN-R10 | Corollary | corollary | Exclusion corollary |
+| RBN-R11 | Retained separate | independent IA code required | Exclusion corollary |
 | RBN-R8 | Retained separate | independent IA code required | Representative refinement |
 | RBN-R9 | Retained separate | independent IA code required | Exclusion corollary |
 
@@ -474,7 +514,16 @@ theoretical coverage and dependency ordering.
 | CRF-R36 | `family:green-floor-geometry` | Foundation | CRF-R35 gives the positive Green inverse; partition of the mechanical forcing yields the probability measure and exact singleton coordinate formulas, while balanced weights give the row-uniform bounds |
 | CRF-R48 | `IA-R3` | Representative refinement | RT-R8 identifies the cyclic derivative but not the complete legal concatenation and cofactor theorem |
 | CRF-R5 | `family:mechanical-root-bridge-geometry` | Representative refinement | The loss recovers F and the rational start F/D; deterministic parity iteration recovers the rooted word and canonical necklace |
+| RBN-R1 | `family:reciprocal-cut-closure-geometry` | Representative refinement | The AB minimum bound propagates through at most u one-steps to bound every phase; two-sided cut lengths then identify both least cylinder representatives with the actual phase coordinates |
+| RBN-R11 | `family:sparse-cap-complexity-exclusion` | Exclusion corollary | The endpoint relation compresses to at most K coefficients of height at most 2^(M+1); exact 3-adic valuations identify the unit case and RBN-R9 then forces the displayed height-or-complexity cost |
+| RBN-R12a | `family:integral-repayment` | Representative refinement | Splitting the unique RBN-R7 quotient at u-z gives the exact two-wall identity, resultant and Smith form; evaluation at the two positive wall roots gives representative-level sign restrictions |
+| RBN-R12b | `family:reciprocal-repayment-representatives` | Representative refinement | Reciprocal reversal converts cap admissibility into exact finite geometric identities and positive-coefficient representatives, with exact transformations of both resultant norms |
+| RBN-R12c | `family:reciprocal-repayment-representatives` | Exclusion corollary | The cap polynomial is Phi_10; exact cyclotomic resultant evaluation by gcd(u,10), followed by the forced row congruences, proves D does not divide R_2 uniformly on the legal domain |
 | RBN-R12d | `IA-R3` | Negative boundary | T10 proves by determinant and cokernel comparison that reduced D_0 blocks omit the RT sheet cofactor |
+| RBN-R2 | `family:reciprocal-cut-closure-geometry` | Representative refinement | Multiplying the exact one-step ratios gives the positive window mass; cyclic counting gives complement, total-mass, and sliding-difference identities, while RBN-R1 supplies the numerator realization |
+| RBN-R3 | `family:prime-local-norm-arithmetic` | Foundation | The exact resultant Res(X^u-2,2X^z-3)=+-D concentrates all tame intersection valuation on the distinguished Hensel branch and decomposes both capped resultant depths into distinguished and off-diagonal terms |
+| RBN-R5 | `family:prime-local-norm-arithmetic` | Foundation | Scaling by the Knight root reduces the binomials to Y^u-1 and Y^n-1, whose gcd is Y-1; removing the distinguished factor makes the two off-diagonal gcds coprime and yields the tame degree budgets |
+| RBN-R6 | `family:prime-local-norm-arithmetic` | Negative boundary | The Knight unit supplies a distinguished linear factor of both binomials modulo every p dividing D, so the unmodified least factor degree is always one and cannot give a row-wide modulus-prime gate |
 | RBN-R8 | `family:sparse-cap-complexity-exclusion` | Representative refinement | RBN-R7 supplies the integral repayment quotient and distinguished recurrences; zero-run divisibility plus repayment mass yields the exact sparse-span inequalities |
 | RBN-R9 | `family:sparse-cap-complexity-exclusion` | Exclusion corollary | RBN-R8 combines with Laurent's explicit two-logarithm theorem; Gouillon gives the displayed row-uniform specialization and CRF-R51 gives the height-one asymptotic corollary |
 | RE-R1 | `IA-R1` | Foundation | T1 and RE-R5 identify the physical and mechanical obstruction classes on the legal-bridge overlap; Section 13 preserves the full rooted-word scope |

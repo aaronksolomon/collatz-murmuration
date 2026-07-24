@@ -5,10 +5,10 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 45 reviewed live results whose
+The unified provenance crosswalk identifies 54 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
-this does not imply 45 new top-level result families. A result may become a
+this does not imply 54 new top-level result families. A result may become a
 decimal member of a cohesive family or, when genuinely independent, a
 standalone top-level result.
 
@@ -34,11 +34,16 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CC-R3 | affine-cycle-foundations | 1 | CC-R1 | The unique rational-cycle theorem defines the cyclic fixed profile before any transfer or bridge refinement |
 | CC-R5 | affine-cycle-foundations | 1 | CC-R2--CC-R4 | The one-root divisibility equivalence includes integrality propagation and prescribed parity realization |
 | CB-R1 | row-arithmetic-finite-bounds | 1 | affine-cycle foundation | Strict one-count monotonicity is the exact reduction from all positive rows to the top row |
+| RBN-R3 | prime-local-norm-arithmetic | 1 | Knight congruences; coprime tame row | The distinguished Hensel-branch norm decomposition retains exact capped valuation data absent from the repayment cokernel |
+| RBN-R5 | prime-local-norm-arithmetic | 1 | RBN-R3; Knight congruences | The all-prime diagonal/off-diagonal split and tame degree budget strictly contain the one-resultant clean-killer criterion |
+| RBN-R6 | prime-local-norm-arithmetic | 1 | Knight congruences | The forced distinguished linear factor is a live negative boundary on row-wide least-factor gates |
 | RE-R1 | rooted-obstruction-and-carry | 1 | cyclic extension foundation | IA-R1 does not preserve the distinguished bounded carry representative |
 | RE-R2 | integral-monodromy | 1 | RE-R1 | The filtered splitting parameter is not a transfer-circuit corollary |
 | RE-R4 | finite-relation-lattices | 1 | RE-R1--RE-R3 | IA-R1.6 identifies the quotient but not the finite-support legal relation lattices |
 | RE-R6 | class-representative-boundaries | 1 | RE-R1--RE-R5 | The class-versus-representative theorem remains a live negative boundary |
 | RT-R5 | representative-transfer | 2 | IA-R1; RT-R1--RT-R4 | Sign, support, locality, and weighted carry data are not preserved by IA-R2's abstract boundary |
+| RBN-R1 | reciprocal-cut-closure-geometry | 2 | AB mechanical floor; cycle legality | The all-root orbit bound and complementary least-cylinder identities are representative statements outside abstract transfer |
+| RBN-R2 | reciprocal-cut-closure-geometry | 2 | RBN-R1 for numerator realization | The positive sliding closure measure and exact cyclic window laws are not the signed Green equation |
 | CRF-F4 | mechanical-root-bridge-geometry | 2 | affine-cycle foundation | The maximum-walk root and minimum-$F$ plateau tie-break define the canonical representative used by all rooted-loss results |
 | CRF-R5 | mechanical-root-bridge-geometry | 2 | CRF-F4; CRF-R1; affine-cycle foundation | The injectivity theorem proves that canonical rooted loss is a lossless coordinate rather than a quotient |
 | CRF-R36 | green-floor-geometry | 2 | IA-R2 / CRF-R35 | The positive Green probability partition and singleton response bounds are not contained in the Green equation alone |
@@ -51,6 +56,9 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CBR-R8 | quantitative-boundary-complexity | 3 | CBR-R2--CBR-R4; Gouillon import | The theorem retains explicit Gouillon constants and unit-free scope |
 | RBN-R8 | sparse-cap-complexity-exclusion | 3 | RBN-R7 | The complete sparse repayment-span theorem applies beyond height-one cap polynomials and retains coefficientwise unit hypotheses |
 | RBN-R9 | sparse-cap-complexity-exclusion | 3 | RBN-R8; Laurent and Gouillon imports | The complete row-uniform sparse-circuit inequality and constants apply beyond the cap exclusions |
+| RBN-R11 | sparse-cap-complexity-exclusion | 3 | CRF-R50; RBN-R9 | Endpoint compression and exact jump valuations remain independently useful even where the unit-cost conclusion does not apply |
+| RBN-R12a | integral-repayment | 3 | RBN-R7 | The folded two-wall Smith form and positive-root sign restrictions are not part of abstract repayment |
+| RBN-R12b | reciprocal-repayment-representatives | 3 | cap admissibility; Knight inverse | Positive reciprocal representatives and exact resultant transformations preserve additional representative structure |
 | CRF-R10 | mechanical-root-bridge-geometry | 3 | CRF-F5; CRF-R7 | The two-sided mechanical scale and arithmetic-band support law retain a distinct quantitative statement |
 | CRF-R11 | mechanical-root-bridge-geometry | 3 | IA-R2; CRF-R4 | The exact rank-one/rank-two interval classification and congruence syndromes are independently reusable |
 | WFE-W5 | green-floor-geometry | 3 | mechanical floor bound | The arbitrary-block root selection and $S_k(\Lambda)$ ceiling are distinct rotation-invariant geometry |
@@ -72,6 +80,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CBR-C2 | architectural-negative-boundaries | 4 | CBR-R9--CBR-R18 | Exact computer-assisted counterexamples constrain the span--pin architecture |
 | RT-R11 | legal-seam-dynamics | 4 | RT-R9--RT-R10 | Its finite certificate and first-crossing claim are not symbolic decoder corollaries |
 | RT-R15 | multiscale-repayment | 4 | RT-R12--RT-R14 | The proved peel identity is independent; conjectural absorption remains excluded |
+| RBN-R12c | reciprocal-repayment-representatives | 4 | cyclotomic resultant evaluation | The exact all-row exclusion of the legal $J=\{1,3\}$ cap is stronger in domain than the large-row two-interval theorem |
 | CB-R9 | row-arithmetic-finite-bounds | 4 | CB-R5 | The exact endpoint is a live negative boundary on the present direct-envelope certificate |
 | CB-R10 | external-cycle-length-bounds | 4 | Simons--de Weger import | The unconditional cycle-length theorem has a proof mechanism independent of AB minimax and verified basins |
 | CB-R11 | external-cycle-length-bounds | 4 | Hercher theorem; Barina verification | The stronger combined bound retains a distinct imported computational premise |
