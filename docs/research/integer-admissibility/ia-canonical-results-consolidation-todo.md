@@ -507,8 +507,9 @@ unresolved members.
   lemma need, or a genuinely independent canonical family/standalone result.
   - [x] Band 1 — affine-cycle foundation: CC-R1, CC-R3, and CC-R5 are wholly
     subsumed by an expanded IA-R1 and need no independent canonical codes.
-  - [x] Band 2 — RE-R1, RE-R2, RE-R4, and RE-R6 are wholly subsumed by
-    expanded IA-R1; RT-R5 is wholly subsumed by expanded IA-R2.
+  - [x] Band 2 — RE-R2 and RE-R6 are wholly subsumed by IA-R1; RE-R1 and
+    RE-R4 remain addressable IA-R1 family results, and RT-R5 remains an
+    addressable IA-R2 family result.
   - [ ] Band 3 — legal boundary, repayment, sheets, and representative carry.
   - [ ] Band 4 — mechanical-root and Green geometry.
   - [ ] Band 5 — four parallel refinement lanes.
@@ -522,6 +523,13 @@ unresolved members.
   the complete source statement and hypotheses, map provenance directly to
   that master and assign no independent decimal code. Use `IA-Rk.x` only for
   verified semantic content that survives full-statement subsumption.
+- [ ] Do not enlarge a master theorem merely to reduce the number of result
+  codes. Related but logically unreduced representative, support, locality,
+  norm, or finite-lattice statements remain clean addressable family results.
+- [ ] Use three explicit audit outcomes: no decimal code for a fully subsumed
+  theorem; a later `IA-Rk.x` code for logically unreduced content that fits
+  the `IA-Rk` family; and a new top-level family only for a genuinely distinct
+  canonical object or theorem architecture.
 - [ ] Reconsider the provisional IA-R1--IA-R6 partition against that complete
   ordered map; add or refactor an `IA-R*` family only when it gives genuine
   semantic compression.

@@ -129,7 +129,7 @@ def test_band_1_sources_are_subsumed_without_new_codes() -> None:
     assert all(row["reason"] for row in rows)
 
 
-def test_band_2_sources_are_subsumed_without_new_codes() -> None:
+def test_band_2_distinguishes_reduction_from_family_attachment() -> None:
     rows = [row for row in _decision_rows() if row["audit_pass"] == "2"]
 
     assert {row["source_result"] for row in rows} == {
@@ -139,7 +139,23 @@ def test_band_2_sources_are_subsumed_without_new_codes() -> None:
         "RE-R6",
         "RT-R5",
     }
-    assert all(row["outcome"] == "subsumed" for row in rows)
     assert {row["canonical_target"] for row in rows} == {"IA-R1", "IA-R2"}
-    assert all(row["independent_code_required"] == "no" for row in rows)
+    outcomes = {row["source_result"]: row["outcome"] for row in rows}
+    assert outcomes == {
+        "RE-R1": "retained-attached",
+        "RE-R2": "subsumed",
+        "RE-R4": "retained-attached",
+        "RE-R6": "subsumed",
+        "RT-R5": "retained-attached",
+    }
+    code_requirements = {
+        row["source_result"]: row["independent_code_required"] for row in rows
+    }
+    assert code_requirements == {
+        "RE-R1": "yes",
+        "RE-R2": "no",
+        "RE-R4": "yes",
+        "RE-R6": "no",
+        "RT-R5": "yes",
+    }
     assert all(row["reason"] for row in rows)

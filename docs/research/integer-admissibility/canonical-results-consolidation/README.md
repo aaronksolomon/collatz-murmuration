@@ -37,8 +37,8 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`independent-result-attachment-passes.csv`](./independent-result-attachment-passes.csv)
   — exact cluster-to-pass schedule for Bands 1--6, 7A, 7B, 8, and 9.
 - [`independent-result-attachment-decisions.csv`](./independent-result-attachment-decisions.csv)
-  — accepted source-to-master subsumption decisions; independent codes are
-  reserved only for content surviving complete attachment.
+  — accepted source-to-master decisions distinguishing actual subsumption
+  from addressable attachment within an existing family.
 - [`independent-result-family-organization.md`](./independent-result-family-organization.md)
   — complete 117-result first-pass clustering, dependency order, and
   family-boundary review instructions.
@@ -48,8 +48,8 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`band-1-affine-attachment-audit.md`](./band-1-affine-attachment-audit.md)
   — complete absorption of CC-R1, CC-R3, and CC-R5 into expanded IA-R1.
 - [`band-2-obstruction-attachment-audit.md`](./band-2-obstruction-attachment-audit.md)
-  — complete absorption of RE obstruction realizations into IA-R1 and RT-R5
-  representative transfer into IA-R2.
+  — strict reduction audit: RE-R2/RE-R6 subsume into IA-R1, while RE-R1,
+  RE-R4, and RT-R5 remain addressable family refinements.
 - [`pilot-crosswalk.md`](./pilot-crosswalk.md) — active bidirectional source
   inventory and proposed four-family grouping.
 - [`pilot-translation-audit.md`](./pilot-translation-audit.md) — canonical

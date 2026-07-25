@@ -1129,3 +1129,22 @@ Its exact boundary square and its sign, support, locality, and weighted-carry
 scope remain explicit. No source-series connector or independent decimal
 code is required. Bands 1 and 2 have now wholly subsumed eight of the 117
 initial independent candidates.
+
+## Entry 51: Band 2 Strict-Reduction Correction
+
+**Status: Band 2 corrected 2026-07-24; clean addressability restored for
+three logically unreduced results.**
+
+The first Band 2 pass conflated common-family placement with logical
+subsumption. Under the corrected standard, RE-R2 and RE-R6 are genuinely
+subsumed by IA-R1's obstruction equivalence and class-level unification.
+RE-R1 retains its bounded canonical carry representative, RE-R4 retains its
+finite-support relation lattices and legality boundary, and RT-R5 retains
+its carry-completed representative square with sign, support, locality, and
+weighted-carry data. Those three results attach to IA-R1 or IA-R2 but remain
+independently addressable family members.
+
+No new top-level family is required. The governing rule is now explicit:
+canonical compression requires an actual implication, equivalence, or
+generalization recovering the full source statement. Merely collecting
+related statements inside a larger theorem is not subsumption.

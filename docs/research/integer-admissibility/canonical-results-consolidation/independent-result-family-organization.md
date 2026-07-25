@@ -109,6 +109,14 @@ For each pass, every independent result must be classified as an attachment to a
 
 Attachment means complete canonical compression. When an existing master theorem recovers a source result's full hypotheses and conclusion, the source result maps to that master code and receives no independent canonical number. Descriptive clauses and equation labels may preserve readability without creating `IA-Rk.x` results. A decimal result code is reserved for verified content that survives this full-statement subsumption test.
 
+The audit therefore has three outcomes:
+
+1. **Subsumed by the master:** the complete source theorem is a proved specialization, corollary, or equivalent clause of `IA-Rk`; no decimal result code is needed.
+2. **Addressable family member:** the theorem shares the canonical object and logical family of `IA-Rk` but retains content not implied by the master; it receives a later `IA-Rk.x` code.
+3. **Independent family or standalone theorem:** the theorem has a distinct canonical object, hypothesis architecture, or proof mechanism and cannot be placed coherently under an existing top-level family.
+
+This preserves clean theorem addresses while minimizing only genuine top-level and theorem-level duplication.
+
 ## Next Family-Boundary Pass
 
 For each cluster, the next pass must:
