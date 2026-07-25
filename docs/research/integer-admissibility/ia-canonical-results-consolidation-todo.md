@@ -520,7 +520,10 @@ unresolved members.
     attach to IA-R6; singleton and rooted-loss refinements attach to IA-R2;
     boundary complexity/exclusion, mixed-radix cylinder/Christoffel, and
     Sturmian determinant geometry form three distinct new families.
-  - [ ] Band 6 — selector and terminal arithmetic.
+  - [x] Band 6 — parity-cylinder shadow results attach to the mixed-radix
+    cylinder family; seven results form selector/terminal arithmetic; three
+    local shifted-margin and reset results form a separate centered-damage
+    family with no global selector lift asserted.
   - [x] Band 7A — RT/carry/closure routing complete; final cross-band
     compression of the low-entry specialization remains with Bands 4 and 6.
   - [ ] Band 7B — profile, run-skeleton, and endpoint geometry.

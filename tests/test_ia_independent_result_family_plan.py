@@ -261,6 +261,38 @@ def test_band_5_splits_refinements_without_artificial_subsumption() -> None:
     )
 
 
+def test_band_6_separates_selector_arithmetic_from_reset_geometry() -> None:
+    rows = [row for row in _decision_rows() if row["audit_pass"] == "6"]
+
+    assert len(rows) == 12
+    assert {row["source_result"] for row in rows} == {
+        "SP-R1",
+        "SP-R5",
+        "SP-R12",
+        "SP-R13",
+        "SP-R17",
+        "SP-R20",
+        "SP-R22",
+        "SP-R26",
+        "SP-R27",
+        "SP-R29",
+        "SP-R36",
+        "SP-R37",
+    }
+    assert Counter(row["canonical_target"] for row in rows) == Counter(
+        {
+            "new-family:rho-cylinder-christoffel": 2,
+            "new-family:selector-terminal-arithmetic": 7,
+            "new-family:centered-damage-reset": 3,
+        }
+    )
+    assert Counter(row["outcome"] for row in rows) == Counter(
+        {"retained-attached": 2, "retained-new-family": 10}
+    )
+    assert all(row["independent_code_required"] == "yes" for row in rows)
+    assert all(row["reason"] for row in rows)
+
+
 def test_band_4_keeps_clean_mechanical_and_green_addresses() -> None:
     rows = [row for row in _decision_rows() if row["audit_pass"] == "4"]
 

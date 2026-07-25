@@ -3,8 +3,8 @@
 Date: 2026-07-24
 
 Status: reviewed unnumbered theoretical promotion queue; low-rank delta
-reconciled; Bands 1--5 remove six candidates from the independent-code queue
-and retain 65 addressable family results; 46 initial candidates remain
+reconciled; Bands 1--6 remove six candidates from the independent-code queue
+and retain 77 addressable family results; 34 initial candidates remain
 unaudited
 
 The unified provenance crosswalk initially identified 117 reviewed live
@@ -38,6 +38,14 @@ Sturmian determinant families. The already-counted RBN-R12c deferral is
 placed as a twenty-fifth member of those new families without changing the
 queue count. Thus six of the first 71 audited candidates have left the
 independent-code queue, 65 survive as family results, and 46 initial
+candidates remain unaudited.
+
+Band 6 retains all twelve newly audited candidates. SP-R1 and SP-R5 attach
+to the mixed-radix cylinder/Christoffel family. Seven results populate a new
+selector/terminal arithmetic family, while SP-R12, SP-R36, and SP-R37 form a
+separate centered-damage/reset family whose global selector lift remains
+open. Thus six of the first 83 audited candidates have left the
+independent-code queue, 77 survive as family results, and 34 initial
 candidates remain unaudited.
 
 The earlier provisional IA-R8--IA-R28 allocation is withdrawn. The audited

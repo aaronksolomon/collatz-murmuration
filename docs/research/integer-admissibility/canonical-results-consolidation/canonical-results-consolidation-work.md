@@ -1208,3 +1208,27 @@ separate Sturmian determinant family because their invariant is the slope
 defect $Jn-Pu$, not the fixed-point cross determinant used in the
 Christoffel chain. Band 5 therefore preserves twenty-four new queue members
 in three new families and resolves RBN-R12c as a twenty-fifth placement.
+
+## Entry 55: Band 6 Selector And Terminal Family Split
+
+**Status: Band 6 complete 2026-07-24; twelve addressable results retained
+and two new top-level families admitted.**
+
+SP-R1 and SP-R5 attach to the mixed-radix $\rho$-cylinder/Christoffel
+family. Their triangular bit recurrence, zero-tail criterion, global shadow,
+and nonnegative integral lift are not implied by CRF-R24's cylinder-pair
+composition, but they use the same entrance-address object and do not
+justify another top-level family.
+
+SP-R13, SP-R17, SP-R20, SP-R22, SP-R26, SP-R27, and SP-R29 form a new
+selector/terminal arithmetic family. The fixed-depth Hensel candidate
+reduction and the fixed-candidate discrete-log classification remain
+separate addressable results. The terminal recurrence likewise does not
+subsume the boundary-pair localization. SP-R29 preserves only its exact
+nineteen-row computer-assisted certificate scope.
+
+SP-R12, SP-R36, and SP-R37 form a separate centered-damage/reset family.
+They use affine contact profiles and last-mismatch signed-kernel geometry
+rather than dyadic selector residues. Their local transition,
+floor-loss, and transport hypotheses remain explicit, and no missing global
+selector lift is promoted.
