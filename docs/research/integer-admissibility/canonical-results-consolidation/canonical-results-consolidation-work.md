@@ -1346,3 +1346,34 @@ sparse complexity remains outside low-height IA-R5, and the cylinder,
 Sturmian, selector, centered-damage, run-skeleton, and direct row-floor
 objects remain genuinely distinct. The next operation is the canonical
 symbol glossary and symbol-collision audit.
+
+## Entry 61: Canonical Symbol Glossary And Collision Audit
+
+**Status: Reopened 2026-07-25; the first glossary draft exposed a larger
+collision set requiring distinct-base evaluation.**
+
+The new IA canonical glossary records shared row scope, coordinate order,
+stable IA-R1--IA-R6 objects, and persistent objects owned by the seven new
+families and three standalones. Historical aliases and source provenance stay
+outside the glossary.
+
+The audit found that the existing project glossary already resolved the
+largest row-ratio, row-excess, height, determinant, and span-pin collisions,
+but the planned spine still needed an explicit separation of mechanical wall
+positions, run valleys, and triangular quotients. Canonical prose therefore
+uses $q_j^{\mathrm{wall}}$, $q_i^{\mathrm{run}}$, and
+$q_j^{\mathrm{tri}}$. It likewise separates scalar $\gamma$, bold
+$\boldsymbol\gamma$, and run multipliers
+$\Gamma_i^{\mathrm{run}}$.
+
+Generic coefficient, index, interval, and proof-parameter letters remain
+available only as locally defined roles. This avoids manufacturing decorated
+global notation for variables that do not persist while preventing local
+uses from silently acquiring canonical identity.
+
+The first repair used semantic superscripts too freely for unrelated objects.
+That is insufficient in dense canonical algebra. The exact 109 retained
+source sections were therefore scanned, and a separate collision audit now
+evaluates descriptive operators, fresh glyphs, established scripted forms,
+and alternate terminology. Equation-label migration remains blocked until
+that replacement set is complete.

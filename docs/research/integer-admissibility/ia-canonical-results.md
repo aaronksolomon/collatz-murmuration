@@ -1269,7 +1269,7 @@ Closest-row localization is not a cycle exclusion. The family supplies no pin-pe
 
 ### Coprime row chord arithmetic
 
-Assume $gcd(n,u)=1$ and let $gamma$ be the Knight unit satisfying
+Assume $\gcd(n,u)=1$ and let $\gamma$ be the Knight unit satisfying
 
 ```math
 \gamma^u=2,
@@ -1446,7 +1446,7 @@ b_i=3^{m_{i+1}}.
 \tag{IA-R6.10}
 ```
 
-Let $mathcal C_{\mathrm{span}}$ be its matrix and set
+Let $\mathcal C_{\mathrm{span}}$ be its matrix and set
 
 ```math
 \mathbf N^{\mathrm{span}}
@@ -1513,7 +1513,7 @@ d_p=\min\{e,v_p(\Theta_0^{\mathrm{span}}(\mathbf q))\}.}
 
 ### Finite-field chord order and cosets
 
-For $p\mid D$, let $overline\gamma_p$ be the Knight unit modulo $p$. Then
+For $p\mid D$, let $\overline\gamma_p$ be the Knight unit modulo $p$. Then
 
 ```math
 \boxed{
@@ -1589,7 +1589,7 @@ The rational repayment identity gives $Q_L^\partial=(2X^z-3)B_Q^{\mathbb Q}$. Ca
 
 The Smith form in IA-R5.5 gives rank $K-1$ modulo every $p\mid D$. The kernel recurrences have only powers of two and three as coefficients, so nonzero kernel vectors have full support. Dividing the adjugate identity by the minimal depth proves IA-R6.12; span reconstruction uses only $p$-adic units, identifying this depth with the distinguished Knight depth. Eliminating all but $y_0$ gives IA-R6.13--IA-R6.14a, and unit propagation makes its one scalar divisibility condition sufficient for every coordinate.
 
-Finally, Bézout for $gcd(n,u)=1$ expresses the Knight unit as a product of powers of two and three, proving IA-R6.15. Multiplicative order and odd-prime LTE prove IA-R6.16--IA-R6.17. Dividing each declared chord equation by its nonzero chord factor reduces solvability to membership in the cyclic Knight subgroup, proving IA-R6.18--IA-R6.19. $\square$
+Finally, Bézout for $\gcd(n,u)=1$ expresses the Knight unit as a product of powers of two and three, proving IA-R6.15. Multiplicative order and odd-prime LTE prove IA-R6.16--IA-R6.17. Dividing each declared chord equation by its nonzero chord factor reduces solvability to membership in the cyclic Knight subgroup, proving IA-R6.18--IA-R6.19. $\square$
 
 ### Exact boundary
 

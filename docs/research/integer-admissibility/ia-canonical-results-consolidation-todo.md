@@ -3,9 +3,9 @@
 Date: 2026-07-23
 Status: theoretical survey complete through Wave 29 and the named low-rank delta;
 independent-result family clustering and dependency ordering are complete;
-the canonical symbol glossary is next and precedes equation migration and
-numbering; theory synthesis and new structural computation remain paused; no
-theorem source is superseded
+the canonical symbol collision set is under distinct-base review and precedes
+display-equation migration and numbering; theory synthesis and new structural
+computation remain paused; no theorem source is superseded
 
 ## 1. Decision And Intended Artifact
 

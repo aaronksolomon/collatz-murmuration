@@ -53,6 +53,15 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`canonical-child-topology.csv`](./canonical-child-topology.csv)
   — generated exact order of all 109 independently citable children within
   the final family order.
+- [`../ia-canonical-symbol-glossary.md`](../ia-canonical-symbol-glossary.md)
+  — draft canonical meanings, coordinate scopes, first owning families, and
+  local-role policy for the complete unnumbered spine.
+- [`canonical-symbol-collision-audit.md`](./canonical-symbol-collision-audit.md)
+  — active semantic collision set and evaluation of fresh glyphs, descriptive
+  operators, scripted variants, and alternate terminology.
+- [`canonical-symbol-lexical-inventory.csv`](./canonical-symbol-lexical-inventory.csv)
+  — raw collision pressure measured across the exact 109 retained source
+  sections.
 - [`band-7a-rt-attachment-audit.md`](./band-7a-rt-attachment-audit.md)
   — RT attachment and reciprocal-minimality audit for carry, lift, overflow,
   seams, multiscale peel, and downstream cylinder localization.
