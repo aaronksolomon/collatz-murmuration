@@ -3,8 +3,8 @@
 Date opened: 2026-07-22
 
 Status: theoretical survey, named low-rank delta audit, and first complete
-independent-result clustering pass complete; Bands 1--4 and 7A attachment
-audits complete; five attachment-audit passes remain
+independent-result clustering pass complete; Bands 1--5 and 7A attachment
+audits complete; four attachment-audit passes remain
 
 This workspace implements the authorized narrow pilot in
 [`ia-canonical-results-consolidation-todo.md`](../ia-canonical-results-consolidation-todo.md).
@@ -56,6 +56,9 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`band-4-mechanical-green-attachment-audit.md`](./band-4-mechanical-green-attachment-audit.md)
   — definitional compression and IA-R2 placement for mechanical-root,
   reciprocal-cut, rooted-loss, and Green geometry.
+- [`band-5-refinement-attachment-audit.md`](./band-5-refinement-attachment-audit.md)
+  — strict placement for low-height, complexity/exclusion, mixed-radix
+  cylinder, Christoffel, and Sturmian determinant refinements.
 - [`pilot-crosswalk.md`](./pilot-crosswalk.md) — active bidirectional source
   inventory and proposed four-family grouping.
 - [`pilot-translation-audit.md`](./pilot-translation-audit.md) — canonical

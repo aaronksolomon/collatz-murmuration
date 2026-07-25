@@ -182,12 +182,83 @@ def test_band_3_preserves_addressable_repayment_results() -> None:
     }
     assert all(row["independent_code_required"] == "yes" for row in rows)
     assert Counter(row["canonical_target"] for row in rows) == Counter(
-        {"IA-R2": 5, "IA-R3": 7, "pending-band-5": 1}
+        {
+            "IA-R2": 5,
+            "IA-R3": 7,
+            "new-family:boundary-complexity-exclusion": 1,
+        }
     )
     assert Counter(row["outcome"] for row in rows) == Counter(
         {"retained-attached": 12, "rerouted-addressable": 1}
     )
     assert all(row["reason"] for row in rows)
+
+
+def test_band_5_splits_refinements_without_artificial_subsumption() -> None:
+    rows = [row for row in _decision_rows() if row["audit_pass"] == "5"]
+
+    assert len(rows) == 37
+    assert {row["source_result"] for row in rows} == {
+        "CBR-R9",
+        "CBR-R13",
+        "CBR-R14",
+        "CBR-R18.3",
+        "CBR-R18.4",
+        "RBN-R3",
+        "RBN-R5",
+        "RBN-R6",
+        "CBR-R8",
+        "RBN-R8",
+        "RBN-R9",
+        "RBN-R11",
+        "CRF-R12",
+        "CRF-R13",
+        "CRF-R16",
+        "CRF-R17",
+        "CRF-R18",
+        "CRF-R19",
+        "CRF-R20",
+        "CRF-R22",
+        "CRF-R23",
+        "CRF-R24",
+        "CRF-R26",
+        "CRF-R28",
+        "CRF-R29",
+        "CRF-R30",
+        "CRF-R31",
+        "CRF-R32",
+        "CRF-R33",
+        "L1-R1",
+        "L1-R3",
+        "L1-R4",
+        "L1-R7",
+        "L1-R9",
+        "L1-R10",
+        "L1-R11",
+        "L1-R12",
+    }
+    assert Counter(row["canonical_target"] for row in rows) == Counter(
+        {
+            "IA-R2": 5,
+            "IA-R5": 5,
+            "IA-R6": 3,
+            "new-family:boundary-complexity-exclusion": 4,
+            "new-family:rho-cylinder-christoffel": 12,
+            "new-family:sturmian-determinant": 8,
+        }
+    )
+    assert Counter(row["outcome"] for row in rows) == Counter(
+        {"retained-attached": 13, "retained-new-family": 24}
+    )
+    assert all(row["independent_code_required"] == "yes" for row in rows)
+    assert all(row["reason"] for row in rows)
+
+    deferred = next(
+        row for row in _decision_rows() if row["source_result"] == "RBN-R12c"
+    )
+    assert deferred["canonical_target"] == (
+        "new-family:boundary-complexity-exclusion"
+    )
 
 
 def test_band_4_keeps_clean_mechanical_and_green_addresses() -> None:

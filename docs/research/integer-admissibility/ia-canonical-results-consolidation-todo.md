@@ -516,7 +516,10 @@ unresolved members.
   - [x] Band 4 — CRF-F4 moves into IA-R2 definitional scope; twelve
     mechanical-root, reciprocal-cut, rooted-loss, and Green results remain
     addressable IA-R2 decimal members.
-  - [ ] Band 5 — four parallel refinement lanes.
+  - [x] Band 5 — low-height results attach to IA-R5; prime-local norms
+    attach to IA-R6; singleton and rooted-loss refinements attach to IA-R2;
+    boundary complexity/exclusion, mixed-radix cylinder/Christoffel, and
+    Sturmian determinant geometry form three distinct new families.
   - [ ] Band 6 — selector and terminal arithmetic.
   - [x] Band 7A — RT/carry/closure routing complete; final cross-band
     compression of the low-entry specialization remains with Bands 4 and 6.

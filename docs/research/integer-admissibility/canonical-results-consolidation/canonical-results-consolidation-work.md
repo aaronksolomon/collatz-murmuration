@@ -1182,3 +1182,29 @@ uses CRF-R36 but does not recover its probability partition or singleton
 response formulas, while CRF-R36 does not give WFE-W8's general bridge and
 gcd-sensitive atom bounds. No new top-level family or source-series
 connector is required.
+
+## Entry 54: Band 5 Refinement Family Split
+
+**Status: Band 5 complete 2026-07-24; 37 scheduled results retained, one
+deferred exclusion placed, and three genuinely new families admitted.**
+
+The five low-height span and pin results remain addressable under IA-R5.
+RBN-R3, RBN-R5, and RBN-R6 remain addressable under IA-R6, while CRF-R12,
+CRF-R13, CRF-R16, CRF-R17, and CRF-R32 remain addressable under IA-R2.
+Each contains verified content beyond its master; none is removed merely
+because IA-R5 imports it in a proof or a downstream cylinder argument uses
+it.
+
+The general sparse-boundary scope of CBR-R8, RBN-R8, RBN-R9, and RBN-R11
+requires a boundary-complexity/exclusion family distinct from the
+height-two IA-R5 master. The deferred exact cyclotomic exclusion RBN-R12c
+joins that family as a separately addressable exceptional result.
+RBN-R8.6 and RBN-R9.5 remain direct corollaries of RBN-R8 and RBN-R9 and
+therefore require no extra codes.
+
+Twelve contact, dual-address, composition, and residual results form a
+mixed-radix $\rho$-cylinder/Christoffel family. Eight Layer 1 results form a
+separate Sturmian determinant family because their invariant is the slope
+defect $Jn-Pu$, not the fixed-point cross determinant used in the
+Christoffel chain. Band 5 therefore preserves twenty-four new queue members
+in three new families and resolves RBN-R12c as a twenty-fifth placement.

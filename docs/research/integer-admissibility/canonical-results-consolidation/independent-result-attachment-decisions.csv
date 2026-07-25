@@ -19,7 +19,7 @@ CBR-R6,3,retained-attached,IA-R3,yes,Constant-coefficient Fourier energy and bou
 RBN-R12a,3,retained-attached,IA-R3,yes,Folded two-wall Smith form and positive-root sign restrictions retain a distinct exact repayment realization
 RBN-R12b,3,retained-attached,IA-R3,yes,Reciprocal positive representatives and exact resultant transforms retain additional representative structure
 RBN-R12d,3,retained-attached,IA-R3,yes,The reduced folded operator cokernel is an addressable negative boundary distinguishing it from the full sheet theorem
-RBN-R12c,3,rerouted-addressable,pending-band-5,yes,The exact all-row two-cap exclusion belongs with canonical complexity and exclusion results rather than the repayment master
+RBN-R12c,3,rerouted-addressable,new-family:boundary-complexity-exclusion,yes,The exact all-row cyclotomic two-cap exclusion is an addressable exceptional member of the boundary complexity and exclusion family
 RBN-R1,4,retained-attached,IA-R2,yes,The all-root reciprocal-cut band preserves physical cylinder entrances and complementary endpoints beyond abstract legal transfer
 RBN-R2,4,retained-attached,IA-R2,yes,The positive sliding closure measure and exact cyclic window laws are distinct representative geometry
 CRF-F4,4,subsumed-definitional,IA-R2,no,Maximum-walk rooting and its deterministic plateau tie-break belong to canonical representative definitions and scope
@@ -33,3 +33,40 @@ WFE-W5,4,retained-attached,IA-R2,yes,The rotation-invariant block-count ceiling 
 WFE-W8,4,retained-attached,IA-R2,yes,The exact canonical Green measure and gcd-sensitive atom ceiling strengthen but do not subsume the Green partition theorem
 WFE-W9,4,retained-attached,IA-R2,yes,Weighted layer-cake localization and its converse are not implied by a one-sided Green ceiling
 WFE-W10,4,retained-attached,IA-R2,yes,The exact plateau formula links run count to dyadic Green mass and remains independently addressable
+CBR-R9,5,retained-attached,IA-R5,yes,Low-height source alphabets exact reconstruction gcd pins and signed closure exceed the contracted circuit in IA-R5
+CBR-R13,5,retained-attached,IA-R5,yes,Rearrangement bounds and the amplitude-free span inequality exceed the exact span-area identity imported by IA-R5
+CBR-R14,5,retained-attached,IA-R5,yes,CRT amplitude floors unit-transition classification and neutral-segment restrictions remain distinct low-height pin geometry
+CBR-R18.3,5,retained-attached,IA-R5,yes,The baseline span and divisibility-cost inequality is a reusable quantitative input rather than a consequence stated by IA-R5
+CBR-R18.4,5,retained-attached,IA-R5,yes,The three-level area-pin incidence theorem is a reusable combinatorial input rather than a consequence stated by IA-R5
+RBN-R3,5,retained-attached,IA-R6,yes,Tame distinguished-branch intersection multiplicity and diagonal versus off-diagonal resultant depths exceed the contracted prime-depth obstruction
+RBN-R5,5,retained-attached,IA-R6,yes,The all-prime common-factor split and tame off-diagonal degree budget are separate prime-local norm structure
+RBN-R6,5,retained-attached,IA-R6,yes,The forced modulus-prime linear factor and resulting row-gate vacuity are a clean negative boundary on prime-local criteria
+CBR-R8,5,retained-new-family,new-family:boundary-complexity-exclusion,yes,The unit-free row-uniform support-height complexity theorem has broader height and coefficient scope than IA-R5
+RBN-R8,5,retained-new-family,new-family:boundary-complexity-exclusion,yes,The sparse repayment-span obstruction is the natural coefficientwise-unit foundation of a separate complexity family
+RBN-R9,5,retained-new-family,new-family:boundary-complexity-exclusion,yes,Explicit Laurent and Gouillon bounds convert sparse repayment into a distinct row-uniform quantitative theorem
+RBN-R11,5,retained-new-family,new-family:boundary-complexity-exclusion,yes,Endpoint compression and exact jump valuations retain useful content even when the sparse unit-cost hypothesis fails
+CRF-R12,5,retained-attached,IA-R2,yes,Primitivity of every legal singleton is a representative theorem not implied by legal bridge reconstruction
+CRF-R13,5,retained-attached,IA-R2,yes,Exact singleton rerooting and the unique canonical phase close a distinct representative-selection question
+CRF-R16,5,retained-attached,IA-R2,yes,The universal first-defect valuation strengthens the rooted-loss formula without any cylinder or admissibility hypothesis
+CRF-R17,5,retained-attached,IA-R2,yes,Exact arithmetic-band lift selection and mechanical prefix pinning are rooted-loss refinements not implied by the valuation alone
+CRF-R18,5,retained-new-family,new-family:rho-cylinder-christoffel,yes,The contact-cut completion and unique prefix numerator introduce the mixed-radix cylinder interface
+CRF-R19,5,retained-new-family,new-family:rho-cylinder-christoffel,yes,Cut-local valuation and weighted support reduction remain distinct consequences of contact completion
+CRF-R20,5,retained-new-family,new-family:rho-cylinder-christoffel,yes,The dual binary entrance and ternary endpoint address with its digit recurrence is the cylinder-family foundation
+CRF-R22,5,retained-new-family,new-family:rho-cylinder-christoffel,yes,Zero-carry modulus domination turns the dual congruence into an exact cross-radix singleton
+CRF-R23,5,retained-new-family,new-family:rho-cylinder-christoffel,yes,The exact precision-consumption law is a live implementation boundary for the direct cylinder recurrence
+CRF-R24,5,retained-new-family,new-family:rho-cylinder-christoffel,yes,The mixed-radix cylinder-pair composition law is a general address algebra independent of legal bridge transfer
+CRF-R26,5,retained-new-family,new-family:rho-cylinder-christoffel,yes,Cross-determinant prefix completion preserves exact valuation support parity and prefix filters
+CRF-R28,5,retained-new-family,new-family:rho-cylinder-christoffel,yes,Ordered Christoffel concatenation reduces fixed-point cross determinants to an exact two-prime exponent state
+CRF-R29,5,retained-new-family,new-family:rho-cylinder-christoffel,yes,The favorable-node no-lift criterion is a substantive conditional cylinder exclusion with explicit imported boundaries
+CRF-R30,5,retained-new-family,new-family:rho-cylinder-christoffel,yes,Standard-pair incompatibility is a necessary negative coverage theorem for the favorable-node criterion
+CRF-R31,5,retained-new-family,new-family:rho-cylinder-christoffel,yes,One-ternary-digit residual confinement retains signed information not recovered by the incompatibility theorem
+CRF-R33,5,retained-new-family,new-family:rho-cylinder-christoffel,yes,Residual divisibility and the negative-child sign collapse sharpen but do not subsume residual confinement
+CRF-R32,5,retained-attached,IA-R2,yes,The cycle-facing weighted support budget is a conditional rooted-loss consequence rather than cylinder address algebra
+L1-R1,5,retained-new-family,new-family:sturmian-determinant,yes,Exact rotation coding and connected local-word cylinders define a distinct Sturmian wall coordinate system
+L1-R3,5,retained-new-family,new-family:sturmian-determinant,yes,The main radius-three cylinder has an intrinsic determinant interval and canonical defect pair
+L1-R4,5,retained-new-family,new-family:sturmian-determinant,yes,The complete adjacent wall partition retains explicit finite context geometry beyond the main cylinder
+L1-R7,5,retained-new-family,new-family:sturmian-determinant,yes,Positive determinant perturbations have exact margin change and no-wrap cylinder-survival thresholds
+L1-R9,5,retained-new-family,new-family:sturmian-determinant,yes,Exact arrival indices expose the wide-window handoff between cylinder and continued-fraction regimes
+L1-R10,5,retained-new-family,new-family:sturmian-determinant,yes,The CF-small theorem classifies bounded defects approximation quality survivor inheritance and affine rays
+L1-R11,5,retained-new-family,new-family:sturmian-determinant,yes,Dominant endpoint emission reduces to one exact integer slack while preserving the open dominance premise
+L1-R12,5,retained-new-family,new-family:sturmian-determinant,yes,Parent-anchor transport factors the endpoint coefficient and separates its sign from the entrance offset
