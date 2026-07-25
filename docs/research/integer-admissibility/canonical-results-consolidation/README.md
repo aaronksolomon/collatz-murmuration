@@ -3,8 +3,8 @@
 Date opened: 2026-07-22
 
 Status: theoretical survey, named low-rank delta audit, and first complete
-independent-result clustering pass complete; family-boundary and reciprocal-
-minimality review next
+independent-result clustering pass complete; Band 7A RT attachment audit
+complete; nine attachment-audit passes remain
 
 This workspace implements the authorized narrow pilot in
 [`ia-canonical-results-consolidation-todo.md`](../ia-canonical-results-consolidation-todo.md).
@@ -31,11 +31,17 @@ targets only until their translation lemmas and compact proofs pass review.
   — unnumbered semantic-family and dependency queue for the reviewed live
   independent results.
 - [`independent-result-family-plan.csv`](./independent-result-family-plan.csv)
-  — machine-checkable assignment of all 58 provisional semantic families to
-  thirteen unnumbered organization clusters.
+  — machine-checkable assignment of all 59 provisional semantic families to
+  sixteen unnumbered organization clusters reviewed in ten ordered band
+  passes.
+- [`independent-result-attachment-passes.csv`](./independent-result-attachment-passes.csv)
+  — exact cluster-to-pass schedule for Bands 1--6, 7A, 7B, 8, and 9.
 - [`independent-result-family-organization.md`](./independent-result-family-organization.md)
   — complete 117-result first-pass clustering, dependency order, and
   family-boundary review instructions.
+- [`band-7a-rt-attachment-audit.md`](./band-7a-rt-attachment-audit.md)
+  — RT attachment and reciprocal-minimality audit for carry, lift, overflow,
+  seams, multiscale peel, and downstream cylinder localization.
 - [`pilot-crosswalk.md`](./pilot-crosswalk.md) — active bidirectional source
   inventory and proposed four-family grouping.
 - [`pilot-translation-audit.md`](./pilot-translation-audit.md) — canonical

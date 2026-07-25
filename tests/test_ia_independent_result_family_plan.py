@@ -15,6 +15,7 @@ WORKSPACE = (
 )
 AUDIT = WORKSPACE / "independent-result-promotion-audit.md"
 PLAN = WORKSPACE / "independent-result-family-plan.csv"
+PASSES = WORKSPACE / "independent-result-attachment-passes.csv"
 
 
 def _audit_rows() -> list[tuple[str, str]]:
@@ -32,6 +33,11 @@ def _plan_rows() -> list[dict[str, str]]:
         return list(csv.DictReader(handle))
 
 
+def _pass_rows() -> list[dict[str, str]]:
+    with PASSES.open(newline="", encoding="utf-8") as handle:
+        return list(csv.DictReader(handle))
+
+
 def test_family_plan_covers_the_independent_queue_exactly_once() -> None:
     audit_rows = _audit_rows()
     plan_rows = _plan_rows()
@@ -39,7 +45,7 @@ def test_family_plan_covers_the_independent_queue_exactly_once() -> None:
     planned_families = Counter(row["provisional_family"] for row in plan_rows)
 
     assert len(audit_rows) == 117
-    assert len(audit_families) == 58
+    assert len(audit_families) == 59
     assert planned_families == Counter({family: 1 for family in audit_families})
 
 
@@ -60,7 +66,7 @@ def test_family_plan_is_unnumbered_and_dependency_ordered() -> None:
     )
 
     assert bands == set(range(1, 10))
-    assert len(clusters) == 13
+    assert len(clusters) == 16
     assert all(not cluster.startswith("IA-R") for cluster in clusters)
     assert all(row["organization_role"] for row in plan_rows)
     assert cluster_counts == Counter(
@@ -74,9 +80,34 @@ def test_family_plan_is_unnumbered_and_dependency_ordered() -> None:
             "cylinder-address-and-christoffel-geometry": 15,
             "sturmian-determinant-geometry": 8,
             "selector-and-terminal-arithmetic": 12,
-            "closure-carry-and-overflow": 13,
+            "representative-carry-and-lift": 3,
+            "cycle-facing-low-entry-and-overflow": 5,
+            "rt-closure-companions": 2,
+            "cycle-facing-cylinder-localization": 3,
             "profile-run-and-endpoint-geometry": 14,
             "row-and-cycle-bounds": 8,
             "architectural-boundary-register": 2,
         }
     )
+
+
+def test_every_cluster_has_one_of_the_ten_attachment_passes() -> None:
+    clusters = {row["organization_cluster"] for row in _plan_rows()}
+    pass_rows = _pass_rows()
+
+    assert Counter(row["organization_cluster"] for row in pass_rows) == Counter(
+        {cluster: 1 for cluster in clusters}
+    )
+    assert {row["audit_pass"] for row in pass_rows} == {
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7A",
+        "7B",
+        "8",
+        "9",
+    }
+    assert all(row["review_scope"] for row in pass_rows)

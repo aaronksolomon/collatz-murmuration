@@ -1073,3 +1073,21 @@ must compare each cluster against IA-R1--IA-R6, split incohesive groups,
 prove any genuine compression, and rerun reciprocal minimality before codes
 are assigned. The canonical symbol glossary is intentionally deferred until
 that complete unnumbered spine is fixed.
+
+## Entry 48: Band 7A RT Attachment Audit
+
+**Status: carry/lift/overflow/seam attachment audit complete 2026-07-24; the
+same audit remains required for every other organization band.**
+
+The original thirteen-result closure/carry/overflow bin splits under direct
+comparison with RT-R5 and RT-R9--RT-R15. WU-R1, WU-R4, and WU-R10 attach to
+the IA-R2 representative-transfer side as retained physical lift/carry
+children. CRF-F8, WU-R5, WU-R11, WU-R15, and WU-R19 form a downstream
+cycle-facing low-entry/overflow specialization. RT-R11 and the proved RT-R15
+core remain named IA-R3 companions. WU-R16--WU-R18 route instead to
+cycle-facing cylinder localization.
+
+No new top-level family, result number, or consolidation-only bridge is
+introduced. No source-series decimal connector is presently needed. The
+organization workflow now makes ten attachment-audit passes explicit:
+Bands 1--6, 7A, 7B, 8, and 9.

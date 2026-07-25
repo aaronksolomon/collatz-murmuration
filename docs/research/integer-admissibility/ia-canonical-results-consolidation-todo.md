@@ -500,6 +500,11 @@ unresolved members.
 - [ ] Construct the family dependency DAG and topologically order the
   unnumbered families and independently citable children from foundations to
   dependent exclusions.
+- [ ] Complete the same attachment and reciprocal-minimality audit across ten
+  ordered work passes: Bands 1--6, Band 7A (RT/carry/closure), Band 7B
+  (profile/run/endpoint), Band 8, and Band 9. In every pass classify each
+  result as an existing IA/RT-family attachment, a source-series decimal
+  lemma need, or a genuinely independent canonical family/standalone result.
 - [ ] Reconsider the provisional IA-R1--IA-R6 partition against that complete
   ordered map; add or refactor an `IA-R*` family only when it gives genuine
   semantic compression.

@@ -2,10 +2,10 @@ provisional_family,organization_cluster,order_band,organization_role
 ab-run-skeleton-bridge,profile-run-and-endpoint-geometry,7,dependent bridge
 affine-cycle-foundations,affine-cycle-foundation,1,foundation
 architectural-negative-boundaries,architectural-boundary-register,9,standalone negative results
-ascent-weighted-overflow,closure-carry-and-overflow,7,dependent refinement
-canonical-carry-compression,closure-carry-and-overflow,7,representative refinement
-canonical-root-lift-zero,closure-carry-and-overflow,7,dependent exclusion
-canonical-root-low-entry,closure-carry-and-overflow,7,dependent exclusion
+ascent-weighted-overflow,cycle-facing-low-entry-and-overflow,7,dependent refinement
+canonical-carry-compression,representative-carry-and-lift,3,direct RT-R5 input
+canonical-root-lift-zero,cycle-facing-low-entry-and-overflow,7,low-entry and balance interface
+canonical-root-low-entry,cycle-facing-low-entry-and-overflow,7,low-entry foundation
 centered-damage-localization,selector-and-terminal-arithmetic,6,localization refinement
 cf-small-determinant-classification,sturmian-determinant-geometry,5,arithmetic refinement
 christoffel-rho-cylinder-residual,cylinder-address-and-christoffel-geometry,5,residual refinement
@@ -21,23 +21,23 @@ external-cycle-length-bounds,row-and-cycle-bounds,8,external bound
 finite-relation-lattices,obstruction-carry-and-representatives,2,lattice refinement
 finite-terminal-certificate,selector-and-terminal-arithmetic,6,finite exact consequence
 first-loss-cylinder,cylinder-address-and-christoffel-geometry,5,valuation foundation
-first-loss-cylinder-localization,closure-carry-and-overflow,7,cylinder-to-closure interface
-global-carry-free-cycle-reduction,closure-carry-and-overflow,7,cycle-facing consequence
+first-loss-cylinder-localization,cycle-facing-cylinder-localization,8,downstream cylinder localization
+global-carry-free-cycle-reduction,cycle-facing-low-entry-and-overflow,7,carry-free RT-R5 specialization
 green-floor-geometry,mechanical-root-and-green-geometry,4,Green refinement
-integral-lift-rigidity,closure-carry-and-overflow,7,lattice foundation
+integral-lift-rigidity,representative-carry-and-lift,3,lift-rigidity foundation
 integral-monodromy,obstruction-carry-and-representatives,2,monodromy refinement
 integral-repayment,legal-boundary-repayment-and-sheets,3,repayment foundation
 legal-boundary-reconstruction,legal-boundary-repayment-and-sheets,3,boundary foundation
-legal-seam-dynamics,closure-carry-and-overflow,7,finite exact consequence
+legal-seam-dynamics,rt-closure-companions,7,finite RT-R9--RT-R14 companion
 low-height-localization,low-height-span-and-pin-geometry,5,localization family
 mechanical-root-bridge-geometry,mechanical-root-and-green-geometry,4,representative foundation
 minimum-root-locking,mechanical-root-and-green-geometry,4,root refinement
 mixed-radix-rho-cylinder-composition,cylinder-address-and-christoffel-geometry,5,composition foundation
-multiscale-repayment,closure-carry-and-overflow,7,multiscale refinement
+multiscale-repayment,rt-closure-companions,7,proved RT-R15 companion
 noncoprime-sheet-algebra,legal-boundary-repayment-and-sheets,3,sheet refinement
 parent-anchor-endpoint-interface,sturmian-determinant-geometry,5,endpoint interface
 parity-cylinder-shadow,selector-and-terminal-arithmetic,6,digital-address foundation
-partial-closure-budget,closure-carry-and-overflow,7,closure interface
+partial-closure-budget,cycle-facing-cylinder-localization,8,prefix-budget interface
 prime-local-norm-arithmetic,complexity-and-exclusion-arithmetic,5,prime-local foundation
 profile-clearance-obstruction,profile-run-and-endpoint-geometry,7,clearance refinement
 profile-green-response,profile-run-and-endpoint-geometry,7,response foundation
@@ -47,6 +47,7 @@ reciprocal-cut-closure-geometry,mechanical-root-and-green-geometry,4,reciprocal 
 reciprocal-repayment-representatives,legal-boundary-repayment-and-sheets,3,representative refinement
 repayment-complexity,legal-boundary-repayment-and-sheets,3,analytic refinement
 representative-transfer,obstruction-carry-and-representatives,2,transfer interface
+representative-lift-skew-product,representative-carry-and-lift,3,physical-phase RT-R5 refinement
 rooted-obstruction-and-carry,obstruction-carry-and-representatives,2,obstruction foundation
 row-arithmetic-finite-bounds,row-and-cycle-bounds,8,row-bound family
 run-skeleton-minimum,profile-run-and-endpoint-geometry,7,run refinement
@@ -55,5 +56,5 @@ selector-reset-geometry,selector-and-terminal-arithmetic,6,reset refinement
 sparse-cap-complexity-exclusion,complexity-and-exclusion-arithmetic,5,sparse exclusion family
 sturmian-wall-geometry,sturmian-determinant-geometry,5,wall foundation
 terminal-carry-dynamics,selector-and-terminal-arithmetic,6,carry refinement
-terminal-overflow-geometry,closure-carry-and-overflow,7,overflow refinement
+terminal-overflow-geometry,cycle-facing-low-entry-and-overflow,7,overflow refinement
 two-arc-green-factorization,profile-run-and-endpoint-geometry,7,response refinement

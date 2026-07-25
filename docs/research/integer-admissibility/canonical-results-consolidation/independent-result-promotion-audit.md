@@ -68,7 +68,7 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | CRF-R30 | christoffel-rho-cylinder-residual | 2 | CRF-R28 ordered standard-pair grammar | The exact exponent identities prove a live negative boundary on the favorable-node exclusion criterion |
 | WU-R4 | canonical-carry-compression | 2 | canonical branch carries and odd-gap compression | The exact local recurrence and compressed alphabet are distinguished-representative data imported by RT-R5 |
 | WU-R8 | minimum-root-locking | 2 | exact orbit multiplication; row discrepancy spacing | The exact and gcd-sensitive thresholds identify when the physical minimum root is the canonical AB representative |
-| WU-R10 | terminal-overflow-geometry | 2 | canonical integral lift recurrence; carry alphabet | The complete quantized skew product and unique first-overflow transition are representative dynamics not preserved by the carry class |
+| WU-R10 | representative-lift-skew-product | 2 | canonical integral lift recurrence; carry alphabet | The complete quantized skew product and unique first-overflow transition are representative dynamics not preserved by the carry class |
 | L1-R3 | sturmian-wall-geometry | 2 | L1-R1 mechanical rotation coding | The main radius-three context has an intrinsic determinant interval and canonical defect pair |
 | L1-R4 | sturmian-wall-geometry | 2 | L1-R1 cylinder endpoints | The complete adjacent three-word wall partition retains explicit finite mechanical context geometry |
 | L2-R4 | profile-green-response | 2 | L2-R3 cyclic profile recurrence | Cross-row mechanical word flips are the exact forcing support for the positive-defect Green response |

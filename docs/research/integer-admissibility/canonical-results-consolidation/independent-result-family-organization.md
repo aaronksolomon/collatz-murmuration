@@ -2,9 +2,9 @@
 
 Date: 2026-07-24
 
-Status: first complete unnumbered organization pass; exact 117-result coverage; family-boundary and reciprocal-minimality review next
+Status: first complete unnumbered organization pass; exact 117-result coverage; Band 7A RT attachment audit complete; nine attachment-audit passes remain
 
-This document groups the flat promotion queue in [`independent-result-promotion-audit.md`](./independent-result-promotion-audit.md) before any final `IA-R*` numbering. The machine-checkable [`independent-result-family-plan.csv`](./independent-result-family-plan.csv) assigns each of the 58 audited provisional semantic families to exactly one of thirteen organization clusters. Because the provisional families cover all 117 retained independent results, this supplies complete queue coverage without repeating source-level statements here.
+This document groups the flat promotion queue in [`independent-result-promotion-audit.md`](./independent-result-promotion-audit.md) before any final `IA-R*` numbering. The machine-checkable [`independent-result-family-plan.csv`](./independent-result-family-plan.csv) assigns each of the 59 audited provisional semantic families to exactly one of sixteen organization clusters. [`independent-result-attachment-passes.csv`](./independent-result-attachment-passes.csv) assigns those clusters to the ten ordered review passes. Because the provisional families cover all 117 retained independent results, this supplies complete queue coverage without repeating source-level statements here.
 
 An organization cluster is not automatically one canonical theorem family. It is the smallest useful review unit for deciding which statements form a cohesive family, which attach to IA-R1--IA-R6, and which remain standalone. In particular, the architectural-boundary register is a terminal review section, not a claim that its two counterresults share one theorem.
 
@@ -23,7 +23,10 @@ flowchart TD
     G[Cylinder address and Christoffel geometry]
     H[Sturmian determinant geometry]
     I[Selector and terminal arithmetic]
-    J[Closure carry and overflow]
+    N[Representative carry and lift]
+    O[Cycle-facing low entry and overflow]
+    P[RT closure companions]
+    Q[Cycle-facing cylinder localization]
     K[Profile run and endpoint geometry]
     L[Row and cycle bounds]
     M[Architectural boundary register]
@@ -44,11 +47,15 @@ flowchart TD
     D --> H
     A --> I
     D --> I
-    B --> J
-    C --> J
-    D --> J
-    G --> J
-    I --> J
+    B --> N
+    C --> N
+    D --> O
+    I --> O
+    N --> O
+    C --> P
+    E --> P
+    G --> Q
+    O --> Q
     D --> K
     H --> K
     A --> L
@@ -67,18 +74,38 @@ The arrows state only known prerequisite direction among review clusters. They d
 | 1 | `affine-cycle-foundation` | 3 | `affine-cycle-foundations` | Scalar numerator composition, rational cyclic fixed points, and the one-root divisibility/realization criterion. |
 | 2 | `obstruction-carry-and-representatives` | 5 | `rooted-obstruction-and-carry`; `integral-monodromy`; `finite-relation-lattices`; `class-representative-boundaries`; `representative-transfer` | Separate obstruction classes from bounded carries, filtered splittings, finite-support relations, and representative data. |
 | 3 | `legal-boundary-repayment-and-sheets` | 10 | `legal-boundary-reconstruction`; `integral-repayment`; `repayment-complexity`; `reciprocal-repayment-representatives`; `noncoprime-sheet-algebra` | Preserve legality, positivity, support, Fourier data, reciprocal representatives, and noncoprime sheet structure around the repayment core. |
+| 3 | `representative-carry-and-lift` | 3 | `integral-lift-rigidity`; `canonical-carry-compression`; `representative-lift-skew-product` | Attach physical lift rigidity, the exact gap-carry alphabet, and the quantized lift/cylinder skew product to the RT-R5 representative-transfer side rather than creating a detached carry family. |
 | 4 | `mechanical-root-and-green-geometry` | 13 | `mechanical-root-bridge-geometry`; `reciprocal-cut-closure-geometry`; `green-floor-geometry`; `minimum-root-locking` | Fix the distinguished mechanical representative and its reciprocal, Green, plateau, and locking refinements. |
 | 5 | `low-height-span-and-pin-geometry` | 5 | `low-height-localization` | Review the contracted low-height alphabet, span budget, incidence, and pin-localization stack against IA-R4--IA-R6. |
 | 5 | `complexity-and-exclusion-arithmetic` | 9 | `prime-local-norm-arithmetic`; `quantitative-boundary-complexity`; `sparse-cap-complexity-exclusion`; `rank-zero-singleton-exclusion` | Keep prime-local norm gates, sparse repayment bounds, explicit linear-form imports, and singleton representative claims distinct until minimality is checked. |
 | 5 | `cylinder-address-and-christoffel-geometry` | 15 | `first-loss-cylinder`; `contact-cut-completion`; `dual-rho-cylinder-address`; `mixed-radix-rho-cylinder-composition`; `christoffel-rho-cylinder-residual`; `cycle-facing-support-budget` | Assemble the exact binary/ternary address, completion, composition, residual, and conditional cycle-facing chain. |
 | 5 | `sturmian-determinant-geometry` | 8 | `sturmian-wall-geometry`; `determinant-ray-geometry`; `determinant-ray-arrival`; `cf-small-determinant-classification`; `parent-anchor-endpoint-interface` | Assemble the Layer 1 wall, determinant-ray, continued-fraction arrival, and parent-anchor interface without importing Layer 2 conjectures. |
 | 6 | `selector-and-terminal-arithmetic` | 12 | `parity-cylinder-shadow`; `selector-alignment-arithmetic`; `dyadic-deficit-arithmetic`; `centered-damage-localization`; `terminal-carry-dynamics`; `selector-reset-geometry`; `finite-terminal-certificate` | Separate exact digital addresses and arithmetic filters from local damage/reset geometry and the finite certificate. |
-| 7 | `closure-carry-and-overflow` | 13 | `integral-lift-rigidity`; `canonical-carry-compression`; `canonical-root-low-entry`; `canonical-root-lift-zero`; `terminal-overflow-geometry`; `ascent-weighted-overflow`; `first-loss-cylinder-localization`; `partial-closure-budget`; `legal-seam-dynamics`; `multiscale-repayment`; `global-carry-free-cycle-reduction` | Follow the representative carry and lift chain through first-loss localization, overflow, seams, multiscale peel, and the global carry-free reduction. |
+| 7 | `cycle-facing-low-entry-and-overflow` | 5 | `canonical-root-low-entry`; `canonical-root-lift-zero`; `terminal-overflow-geometry`; `ascent-weighted-overflow`; `global-carry-free-cycle-reduction` | Keep the selected-root cap and its overflow/loss consequences as a downstream cycle-facing specialization of representative transfer, not part of the abstract RT core. |
+| 7 | `rt-closure-companions` | 2 | `legal-seam-dynamics`; `multiscale-repayment` | Attach RT-R11 and the proved RT-R15 core directly to the existing IA-R3/RT-R9--RT-R15 closure sequence as named companions. |
 | 7 | `profile-run-and-endpoint-geometry` | 14 | `profile-green-response`; `profile-clearance-obstruction`; `two-arc-green-factorization`; `run-skeleton-minimum`; `ab-run-skeleton-bridge`; `endpoint-root-clearance` | Assemble the Layer 2 response, clearance, run-skeleton, and conditional endpoint-root results while leaving conjectural coding and row-uniform premises outside. |
+| 8 | `cycle-facing-cylinder-localization` | 3 | `first-loss-cylinder-localization`; `partial-closure-budget` | Preserve the Hensel window, binary-to-ternary continuation cells, and prefix closure budget as a downstream cylinder family rather than treating them as RT seam statements. |
 | 8 | `row-and-cycle-bounds` | 8 | `row-arithmetic-finite-bounds`; `external-cycle-length-bounds` | Separate direct AB/continued-fraction row bounds from externally imported cycle-length and verified-basin consequences. |
 | 9 | `architectural-boundary-register` | 2 | `architectural-negative-boundaries` | Route CBR-R1 and CBR-C2 as separately citable negative results; do not manufacture a common positive theorem around them. |
 
 The counts sum to 117. No empirical result, conjecture, historical-only result, or already absorbed corollary enters this map.
+
+## Ten Attachment-Audit Passes
+
+Every organization lane receives the same attachment and reciprocal-minimality audit. The dependency bands define ten ordered work passes:
+
+1. Band 1 — affine-cycle foundation;
+2. Band 2 — obstruction, carry classes, and representatives;
+3. Band 3 — legal boundary/repayment/sheets together with the representative carry/lift lane;
+4. Band 4 — mechanical-root and Green geometry;
+5. Band 5 — the four parallel low-height, complexity, cylinder/Christoffel, and Sturmian/determinant lanes;
+6. Band 6 — selector and terminal arithmetic;
+7. Band 7A — representative-transfer consequences and direct RT closure companions;
+8. Band 7B — profile, run-skeleton, and endpoint geometry;
+9. Band 8 — downstream cylinder localization and row/cycle bounds; and
+10. Band 9 — standalone architectural negative results.
+
+For each pass, every independent result must be classified as an attachment to an existing IA/RT family, a result needing a natural decimal lemma in its owning source series, or a genuinely independent canonical family/standalone theorem. A repeated band is a separate audit lane, while the four parallel Band 5 clusters are reviewed together because none depends on another at the organization level.
 
 ## Next Family-Boundary Pass
 
