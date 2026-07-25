@@ -22,25 +22,26 @@ The graph contains only proved theorem dependencies. Definitions and external im
 ## Canonical Family DAG
 
 ```mermaid
+%%{init: {"themeVariables": {"lineColor": "#d8dee9"}}}%%
 flowchart TD
-    R1[IA-R1 cyclic transfer and obstruction]
-    R2[IA-R2 legal transfer boundary and Green geometry]
-    R3[IA-R3 integral repayment and noncoprime sheets]
-    R4[IA-R4 positive circuits and finite pin descent]
-    R5[IA-R5 low-height span circuits]
-    R6[IA-R6 chord resonance and prime depth]
+    R1["IA-R1 cyclic transfer<br/>and obstruction"]
+    R2["IA-R2 legal transfer boundary<br/>and Green geometry"]
+    R3["IA-R3 integral repayment<br/>and noncoprime sheets"]
+    R4["IA-R4 positive circuits<br/>and finite pin descent"]
+    R5["IA-R5 low-height<br/>span circuits"]
+    R6["IA-R6 chord resonance<br/>and prime depth"]
 
-    ROW[Direct AB row-floor bounds]
-    RHO[Mixed-radix rho cylinders]
-    STU[Sturmian determinant geometry]
-    CDR[Centered-damage and reset geometry]
-    RUN[Run-skeleton and endpoint clearance]
-    BCE[Boundary complexity and exclusion]
-    SEL[Selector and terminal arithmetic]
+    ROW["Direct AB<br/>row-floor bounds"]
+    RHO["Mixed-radix rho cylinders<br/>and Christoffel residuals"]
+    STU["Sturmian determinant<br/>geometry"]
+    CDR["Centered-damage<br/>and reset geometry"]
+    RUN["Run-skeleton<br/>and endpoint clearance"]
+    BCE["Boundary complexity<br/>and exclusion"]
+    SEL["Selector<br/>and terminal arithmetic"]
 
-    EXT[External cycle-length bound]
-    LOSS[Universal-loss counterfamily]
-    PIN[Span-pin counterexample certificate]
+    EXT["External cycle-length<br/>bound"]
+    LOSS["Universal-loss<br/>counterfamily"]
+    PIN["Span-pin counterexample<br/>certificate"]
 
     R1 --> R2
     R1 --> R4
@@ -59,6 +60,8 @@ flowchart TD
 
     BCE --> LOSS
     R5 --> PIN
+
+    linkStyle default stroke:#d8dee9,stroke-width:2px,color:#d8dee9
 ```
 
 The external cycle-length theorem is intentionally disconnected. It is an imported proved conclusion and is not derived from the direct AB row-floor family.
