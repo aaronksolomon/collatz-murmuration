@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: first complete unnumbered organization pass; exact 117-result initial coverage; Bands 1, 2, and 7A attachment audits complete; seven attachment-audit passes remain
+Status: first complete unnumbered organization pass; exact 117-result initial coverage; Bands 1--3 and 7A attachment audits complete; six attachment-audit passes remain
 
 This document groups the flat promotion queue in [`independent-result-promotion-audit.md`](./independent-result-promotion-audit.md) before any final `IA-R*` numbering. The machine-checkable [`independent-result-family-plan.csv`](./independent-result-family-plan.csv) assigns each of the 59 audited provisional semantic families to exactly one of sixteen organization clusters. [`independent-result-attachment-passes.csv`](./independent-result-attachment-passes.csv) assigns those clusters to the ten ordered review passes. Because the provisional families cover all 117 retained independent results, this supplies complete queue coverage without repeating source-level statements here.
 

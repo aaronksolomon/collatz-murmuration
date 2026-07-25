@@ -3,8 +3,8 @@
 Date opened: 2026-07-22
 
 Status: theoretical survey, named low-rank delta audit, and first complete
-independent-result clustering pass complete; Bands 1, 2, and 7A attachment
-audits complete; seven attachment-audit passes remain
+independent-result clustering pass complete; Bands 1--3 and 7A attachment
+audits complete; six attachment-audit passes remain
 
 This workspace implements the authorized narrow pilot in
 [`ia-canonical-results-consolidation-todo.md`](../ia-canonical-results-consolidation-todo.md).
@@ -50,6 +50,9 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`band-2-obstruction-attachment-audit.md`](./band-2-obstruction-attachment-audit.md)
   — strict reduction audit: RE-R2/RE-R6 subsume into IA-R1, while RE-R1,
   RE-R4, and RT-R5 remain addressable family refinements.
+- [`band-3-repayment-attachment-audit.md`](./band-3-repayment-attachment-audit.md)
+  — strict IA-R2/IA-R3 placement for boundary, carry, repayment, Fourier,
+  sheet, and auxiliary-operator results.
 - [`pilot-crosswalk.md`](./pilot-crosswalk.md) — active bidirectional source
   inventory and proposed four-family grouping.
 - [`pilot-translation-audit.md`](./pilot-translation-audit.md) — canonical

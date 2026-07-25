@@ -510,7 +510,9 @@ unresolved members.
   - [x] Band 2 — RE-R2 and RE-R6 are wholly subsumed by IA-R1; RE-R1 and
     RE-R4 remain addressable IA-R1 family results, and RT-R5 remains an
     addressable IA-R2 family result.
-  - [ ] Band 3 — legal boundary, repayment, sheets, and representative carry.
+  - [x] Band 3 — twelve results remain addressable IA-R2/IA-R3 decimal
+    members; RBN-R12c remains addressable and routes to Band 5 exclusion
+    placement; no new top-level family is required.
   - [ ] Band 4 — mechanical-root and Green geometry.
   - [ ] Band 5 — four parallel refinement lanes.
   - [ ] Band 6 — selector and terminal arithmetic.

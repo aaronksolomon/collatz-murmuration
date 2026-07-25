@@ -1148,3 +1148,19 @@ No new top-level family is required. The governing rule is now explicit:
 canonical compression requires an actual implication, equivalence, or
 generalization recovering the full source statement. Merely collecting
 related statements inside a larger theorem is not subsumption.
+
+## Entry 52: Band 3 Repayment And Sheet Placement
+
+**Status: Band 3 complete 2026-07-24; twelve addressable IA-R2/IA-R3 family
+members retained and one exact exclusion routed to Band 5.**
+
+WU-R1, WU-R4, WU-R10, CBR-R2, and CBR-R3 retain quantitative lift,
+representative carry, boundary reconstruction, legality, valuation, nested
+layer, and coarea content under IA-R2. CRF-R48, CBR-R4--CBR-R6, RBN-R12a,
+RBN-R12b, and RBN-R12d retain legal block, positive repayment, complexity,
+energy, reciprocal, and folded-operator content under IA-R3. Each becomes a
+later decimal family member rather than another top-level family.
+
+RBN-R12c remains addressable but routes to the Band 5 exclusion audit. No
+Band 3 theorem is wholly subsumed, no new top-level family is introduced,
+and no source-series connector is needed.

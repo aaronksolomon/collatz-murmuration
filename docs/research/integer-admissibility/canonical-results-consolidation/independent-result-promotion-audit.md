@@ -3,8 +3,8 @@
 Date: 2026-07-24
 
 Status: reviewed unnumbered theoretical promotion queue; low-rank delta
-reconciled; Bands 1 and 2 subsume five candidates and retain three
-addressable family results; 109 initial candidates remain unaudited
+reconciled; Bands 1--3 subsume five candidates and retain sixteen
+addressable family results; 96 initial candidates remain unaudited
 
 The unified provenance crosswalk initially identified 117 reviewed live
 results whose complete statements were neither absorbed equivalents nor
@@ -18,6 +18,12 @@ RE-R4, and RT-R5 retain addressable representative or finite-lattice content
 inside IA-R1 or IA-R2. Thus five of the first eight audited candidates are
 subsumed, three survive as family results, and 109 initial candidates remain
 unaudited.
+
+Band 3 performs no further logical subsumption. Twelve results remain
+addressable IA-R2 or IA-R3 family members, while RBN-R12c remains addressable
+and routes to the Band 5 exclusion audit. Thus five of the first 21 audited
+candidates are subsumed, sixteen survive as family results, and 96 initial
+candidates remain unaudited.
 
 The earlier provisional IA-R8--IA-R28 allocation is withdrawn. The audited
 rank-zero and singleton-exclusion family from Wave 5 is likewise retained

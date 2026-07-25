@@ -159,3 +159,32 @@ def test_band_2_distinguishes_reduction_from_family_attachment() -> None:
         "RT-R5": "yes",
     }
     assert all(row["reason"] for row in rows)
+
+
+def test_band_3_preserves_addressable_repayment_results() -> None:
+    rows = [row for row in _decision_rows() if row["audit_pass"] == "3"]
+
+    assert len(rows) == 13
+    assert {row["source_result"] for row in rows} == {
+        "WU-R1",
+        "WU-R4",
+        "WU-R10",
+        "CBR-R2",
+        "CBR-R3",
+        "CRF-R48",
+        "CBR-R4",
+        "CBR-R5",
+        "CBR-R6",
+        "RBN-R12a",
+        "RBN-R12b",
+        "RBN-R12c",
+        "RBN-R12d",
+    }
+    assert all(row["independent_code_required"] == "yes" for row in rows)
+    assert Counter(row["canonical_target"] for row in rows) == Counter(
+        {"IA-R2": 5, "IA-R3": 7, "pending-band-5": 1}
+    )
+    assert Counter(row["outcome"] for row in rows) == Counter(
+        {"retained-attached": 12, "rerouted-addressable": 1}
+    )
+    assert all(row["reason"] for row in rows)
