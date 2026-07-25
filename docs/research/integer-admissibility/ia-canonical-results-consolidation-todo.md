@@ -500,7 +500,7 @@ unresolved members.
 - [ ] Construct the family dependency DAG and topologically order the
   unnumbered families and independently citable children from foundations to
   dependent exclusions.
-- [ ] Complete the same attachment and reciprocal-minimality audit across ten
+- [x] Complete the same attachment and reciprocal-minimality audit across ten
   ordered work passes: Bands 1--6, Band 7A (RT/carry/closure), Band 7B
   (profile/run/endpoint), Band 8, and Band 9. In every pass classify each
   result as an existing IA/RT-family attachment, a source-series decimal
@@ -534,15 +534,16 @@ unresolved members.
   - [x] Band 8 — three WU results attach to mixed-radix cylinders; five CB
     results form a direct row-floor family; CB-R11 remains standalone;
     CB-R6 and CB-R10 are strictly subsumed by stronger same-domain results.
-  - [ ] Band 9 — standalone architectural negative results.
-- [ ] Minimize the canonical list in every pass: if a master theorem recovers
+  - [x] Band 9 — CBR-R1 and CBR-C2 remain two independent standalone
+    negative results; no artificial common family is introduced.
+- [x] Minimize the canonical list in every pass: if a master theorem recovers
   the complete source statement and hypotheses, map provenance directly to
   that master and assign no independent decimal code. Use `IA-Rk.x` only for
   verified semantic content that survives full-statement subsumption.
-- [ ] Do not enlarge a master theorem merely to reduce the number of result
+- [x] Do not enlarge a master theorem merely to reduce the number of result
   codes. Related but logically unreduced representative, support, locality,
   norm, or finite-lattice statements remain clean addressable family results.
-- [ ] Use three explicit audit outcomes: no decimal code for a fully subsumed
+- [x] Use three explicit audit outcomes: no decimal code for a fully subsumed
   theorem; a later `IA-Rk.x` code for logically unreduced content that fits
   the `IA-Rk` family; and a new top-level family only for a genuinely distinct
   canonical object or theorem architecture.

@@ -401,6 +401,35 @@ def test_band_7a_final_cross_band_placement_needs_no_bridge_family() -> None:
     assert all(row["reason"] for row in rows)
 
 
+def test_band_9_keeps_architectural_boundaries_standalone() -> None:
+    rows = [row for row in _decision_rows() if row["audit_pass"] == "9"]
+
+    assert len(rows) == 2
+    assert {row["source_result"] for row in rows} == {"CBR-R1", "CBR-C2"}
+    assert {row["canonical_target"] for row in rows} == {
+        "new-standalone:universal-loss-bound-counterfamily",
+        "new-standalone:span-pin-counterexample-certificate",
+    }
+    assert all(row["outcome"] == "retained-standalone" for row in rows)
+    assert all(row["independent_code_required"] == "yes" for row in rows)
+    assert all(row["reason"] for row in rows)
+
+
+def test_completed_attachment_map_covers_the_queue_exactly_once() -> None:
+    audit_results = [result for result, _ in _audit_rows()]
+    decision_rows = _decision_rows()
+
+    assert len(decision_rows) == 117
+    assert Counter(row["source_result"] for row in decision_rows) == Counter(
+        {result: 1 for result in audit_results}
+    )
+    assert Counter(
+        row["independent_code_required"] for row in decision_rows
+    ) == Counter({"yes": 109, "no": 8})
+    assert all(row["canonical_target"] for row in decision_rows)
+    assert all(row["reason"] for row in decision_rows)
+
+
 def test_band_4_keeps_clean_mechanical_and_green_addresses() -> None:
     rows = [row for row in _decision_rows() if row["audit_pass"] == "4"]
 

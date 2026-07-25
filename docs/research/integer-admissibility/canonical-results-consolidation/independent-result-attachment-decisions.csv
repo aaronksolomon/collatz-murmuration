@@ -114,3 +114,5 @@ WU-R15,7A,retained-attached,IA-R2,yes,Ascent-specific Green weights sharpen the 
 WU-R19,7A,retained-attached,IA-R2,yes,Global phasewise lift zero removes all representative carries on the final cycle branch while leaving the bridge constraints intact
 RT-R11,7A,retained-attached,IA-R3,yes,The exact finite height-two wall crossing and short-code certificate are a computer-assisted closure companion rather than a decoder corollary
 RT-R15,7A,retained-attached,IA-R3,yes,The exact positive top-layer peel identity is an integral repayment refinement while conjectural peel absorption remains excluded
+CBR-R1,9,retained-standalone,new-standalone:universal-loss-bound-counterfamily,yes,The exact infinite singleton family refutes universal all-legal loss-versus-complexity bounds without asserting integer admissibility
+CBR-C2,9,retained-standalone,new-standalone:span-pin-counterexample-certificate,yes,The exact finite computer-assisted witnesses refute the universal span-pin target only on its declared legal low-height sampled domain

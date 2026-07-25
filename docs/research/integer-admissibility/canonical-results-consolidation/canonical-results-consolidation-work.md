@@ -1294,3 +1294,24 @@ RT-R11 and RT-R15 attach to IA-R3 as finite and symbolic repayment/closure
 companions. RT-R11 retains only its exact certificate domain, while RT-R15
 retains the positive peel identity and bounded debt but not conjectural
 positivity-preserving absorption.
+
+## Entry 59: Band 9 Architectural Boundaries
+
+**Status: Band 9 and the ten-pass attachment audit complete 2026-07-25; two
+standalone negative results retained.**
+
+CBR-R1 remains a standalone infinite symbolic counterfamily. Its exact legal
+singletons force the two proposed normalized loss-versus-complexity ratios
+to zero, but the theorem makes no integer-admissibility or cycle claim.
+
+CBR-C2 remains a separate standalone computer-assisted theorem. Its exact
+5,874-residual certificate gives finite legal low-height counterexamples to
+the universal span--pin target, including 22 negative actual-orientation
+gaps. It is not an empirical trend and is not routed to the later empirical
+pass, but its finite certificate and lack of an integer-admissibility claim
+remain explicit.
+
+The two results do not share hypotheses, conclusions, or a proof mechanism,
+so no architectural-boundary family is manufactured. The complete ten-pass
+map now gives final dispositions to all 117 initial candidates: 109 remain
+addressable and eight require no independent canonical code.

@@ -3,9 +3,9 @@
 Date: 2026-07-24
 
 Status: reviewed unnumbered theoretical promotion queue; low-rank delta
-reconciled; Bands 1--8 remove eight candidates from the independent-code
-queue and retain 107 addressable family results; two initial candidates
-remain unaudited
+reconciled; all ten attachment audits complete; eight candidates removed
+from the independent-code queue; 109 addressable results retained; no
+initial candidate remains unaudited
 
 The unified provenance crosswalk initially identified 117 reviewed live
 results whose complete statements were neither absorbed equivalents nor
@@ -74,6 +74,15 @@ selector-coordinate identification, and bridge-vanishing consequences
 remain excluded. Thus eight of the first 115 audited candidates have left
 the independent-code queue, 107 survive as family results, and only the two
 Band 9 architectural boundaries remain unaudited.
+
+Band 9 retains both final candidates as independent standalone negative
+theorems. CBR-R1 is an infinite symbolic counterfamily to universal
+loss-versus-complexity bounds. CBR-C2 is an exact finite computer-assisted
+counterexample certificate against the universal span--pin target. Their
+objects and conclusions differ, so no umbrella family is introduced. The
+complete attachment map therefore contains 109 addressable results and eight
+results needing no independent canonical code, with exact coverage of all
+117 initial candidates.
 
 The earlier provisional IA-R8--IA-R28 allocation is withdrawn. The audited
 rank-zero and singleton-exclusion family from Wave 5 is likewise retained

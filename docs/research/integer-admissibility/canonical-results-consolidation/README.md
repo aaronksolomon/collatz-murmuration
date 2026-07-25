@@ -2,9 +2,9 @@
 
 Date opened: 2026-07-22
 
-Status: theoretical survey, named low-rank delta audit, and first complete
-independent-result clustering pass complete; Bands 1--8 including final 7A
-cross-band placement complete; only Band 9 remains
+Status: theoretical survey, named low-rank delta audit, first complete
+independent-result clustering pass, and all ten attachment audits complete;
+all 117 initial promotion candidates have final dispositions
 
 This workspace implements the authorized narrow pilot in
 [`ia-canonical-results-consolidation-todo.md`](../ia-canonical-results-consolidation-todo.md).
@@ -68,6 +68,9 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`band-8-cylinder-row-bound-attachment-audit.md`](./band-8-cylinder-row-bound-attachment-audit.md)
   — downstream cylinder attachment, direct AB row-floor organization, and
   strict subsumption of two narrower bound statements.
+- [`band-9-architectural-boundary-audit.md`](./band-9-architectural-boundary-audit.md)
+  — independent standalone placement for the infinite loss-bound
+  counterfamily and exact finite span-pin counterexample certificate.
 - [`pilot-crosswalk.md`](./pilot-crosswalk.md) — active bidirectional source
   inventory and proposed four-family grouping.
 - [`pilot-translation-audit.md`](./pilot-translation-audit.md) — canonical
