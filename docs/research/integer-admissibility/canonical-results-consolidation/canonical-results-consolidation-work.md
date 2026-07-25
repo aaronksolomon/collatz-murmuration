@@ -934,3 +934,23 @@ handled separately at L2-R21.
 Coverage is now 291 of 308 theoretical labels. The live independent queue
 contains 108 statements, the historical register contains twelve entries,
 and no empirical result or new canonical number is admitted.
+
+## Entry 42: ABC Layer 2 Run-Skeleton Wave 28
+
+**Status: nine-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 28 disposes L2-R17--L2-R25. L2-R19, L2-R22, and L2-R24 retain the
+valley band, positive affine run recurrence, and proved contraction-gap stack
+in `family:run-skeleton-minimum`. The surrounding order, interval, and
+weighted-walk formulas compress as corollaries. L2-R18's all-phase route is
+superseded and moves to historical provenance.
+
+L2-R21 is the first source heading routed with the explicit `Conjectural
+only` disposition. Its noncircular reflected-boundary/minimizer target is
+IA-CJ2; it enters neither the theorem queue nor the verified historical
+register.
+
+Coverage is now 300 of 308 theoretical labels. The live independent queue
+contains 111 statements, the historical register contains thirteen entries,
+and one source heading is routed exclusively to the conjecture registry.

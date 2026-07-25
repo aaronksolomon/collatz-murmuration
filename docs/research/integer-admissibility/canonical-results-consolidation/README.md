@@ -163,6 +163,10 @@ targets only until their translation lemmas and compact proofs pass review.
   two-arc, reflected-product, discrepancy, and circular-target dispositions.
 - [`wave-27-dependency-report.md`](./wave-27-dependency-report.md) —
   conditional source-mass boundary and reflected-target routing.
+- [`wave-28-dispositions.csv`](./wave-28-dispositions.csv) — ABC Layer 2
+  valley, run-skeleton, contraction-gap, and conjectural routing dispositions.
+- [`wave-28-dependency-report.md`](./wave-28-dependency-report.md) —
+  run-minimum compression and noncircular reflected-target audit.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

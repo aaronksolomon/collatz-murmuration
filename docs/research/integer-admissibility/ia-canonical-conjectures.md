@@ -48,3 +48,36 @@ debt alphabet. RT-R10 supplies sufficient interval-cost exclusions, not a
 proof that every remaining debt is absorbable.
 
 **Source:** [RT-R15](./resonant-transfer/resonant-transfer-results.md#16-rt-r15--positive-top-layer-peel).
+
+## IA-CJ2 — Noncircular Reflected AB-Boundary Minimizer
+
+**Status: Conjectural interface; local transition cylinder proved, reflected
+eligibility and global minimality open.**
+
+In the ABC Layer 2 parent-anchor setting, let $q_h$ be a reflected cut defined
+independently from the unknown positive-defect minimizer by the
+parent-anchor/triangular-address geometry. The open claims are:
+
+```math
+w^\Delta_{q_h-2:q_h+2}=10110
+```
+
+so that $q_h$ is an eligible $A\to B$ transition valley, and
+
+```math
+x^\Delta_{q_h}\le x^\Delta_q
+\qquad\text{for every }A\to B\text{ transition valley }q.
+```
+
+Equivalently, $q_h$ is the positive-defect profile minimizer. Local
+eligibility alone is insufficient because a row generally has many
+$A\to B$ transitions; the cut must be constructed from independent global
+reflection data.
+
+**Verified boundary.** L2-R20 proves the exact `10110` characterization of
+eligible transition valleys. L2-R22--L2-R25 prove the run recurrence,
+contracting-interval reductions, contraction-gap identities, and weighted
+walk dictionary once a cut is supplied. They do not construct the reflected
+cut or prove that it is the global minimum.
+
+**Source:** [L2-R21](./abc/layer2/abc-layer2-results.md#l2-r21--reflected-ab-boundary-offset-non-circular-reformulation).

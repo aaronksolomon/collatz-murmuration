@@ -26,13 +26,13 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 291 |
+| `disposed` | 300 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
-| `unresolved` | 17 |
+| `unresolved` | 8 |
 
-Disposition-bearing coverage is `291` disposed and
-`17` unresolved.
+Disposition-bearing coverage is `300` disposed and
+`8` unresolved.
 
 There are no unparsed coded candidates at this baseline.
 
@@ -44,23 +44,14 @@ the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave
 
-ABC Layer 2 two-arc machinery is audited through Wave 27.
-The run-skeleton and endpoint-root results L2-R17--L2-R33 are the
-remaining theoretical disposition population.
+ABC Layer 2 run-skeleton machinery is audited through Wave 28.
+The endpoint-root results L2-R26--L2-R33 are the remaining
+theoretical disposition population.
 The original population remains frozen at the baseline commit;
 post-baseline additions enter only through an explicit named delta.
 
 ## Unresolved Disposition-Bearing Labels
 
-- `L2-R17` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R18` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R19` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R20` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R21` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R22` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R23` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R24` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
-- `L2-R25` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R26` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R27` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`
 - `L2-R28` — `docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md`

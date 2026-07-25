@@ -127,6 +127,9 @@ For every existing result label, record exactly one disposition:
    spine; preserved in its source file and index.
 6. **Negative boundary:** retained compactly because it prevents reuse of a
    falsified implication or search architecture.
+7. **Conjectural only:** contains no independently retained proved statement;
+   route its exact open claim to `ia-canonical-conjectures.md` and exclude it
+   from theorem dependencies and the historical verified-result register.
 
 No source result may be called *subsumed* merely because its formulas can be
 written in sheet or transfer notation.  Subsumption requires a proof that the

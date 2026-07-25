@@ -29,6 +29,7 @@ ALLOWED_DISPOSITIONS = {
     "Retained separate",
     "Historical or diagnostic only",
     "Negative boundary",
+    "Conjectural only",
 }
 
 TARGETS = {

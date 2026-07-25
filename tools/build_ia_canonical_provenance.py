@@ -16,6 +16,7 @@ PROMOTION_CLASS = {
     "Retained separate": "independent IA code required",
     "Negative boundary": "independent IA code required",
     "Historical or diagnostic only": "historical reference",
+    "Conjectural only": "conjecture registry",
 }
 
 
@@ -84,6 +85,24 @@ def _cell(value: str) -> str:
     return value.replace("|", "\\|").replace("\n", " ")
 
 
+def _append_conjecture_routing(lines: list[str], rows: list[Row]) -> None:
+    lines.extend(["", "## Conjecture-Registry Routing", ""])
+    if not rows:
+        lines.append("No reviewed source heading is routed only to the conjecture registry.")
+        return
+    for row in rows:
+        lines.append(f"- `{row.source_result}` → `{row.current_target}` — {_cell(row.notes)}")
+
+
+def _append_historical_routing(lines: list[str], rows: list[Row]) -> None:
+    lines.extend(["", "## Historical-Reference Routing", ""])
+    if not rows:
+        lines.append("No reviewed result is classified historical-only.")
+        return
+    for row in rows:
+        lines.append(f"- `{row.source_result}` — {_cell(row.notes)}")
+
+
 def render(rows: tuple[Row, ...]) -> str:
     """Render unified source, target, promotion-queue, and historical views."""
     classes = Counter(row.promotion_class for row in rows)
@@ -92,7 +111,7 @@ def render(rows: tuple[Row, ...]) -> str:
         "",
         "Date: 2026-07-24",
         "",
-        "Status: generated crosswalk through Wave 27 plus the 2026-07-24 source delta; canonical survey incomplete",
+        "Status: generated crosswalk through Wave 28 plus the 2026-07-24 source delta; canonical survey incomplete",
         "",
         "This file is generated from every authoritative `*dispositions.csv` file in",
         "`canonical-results-consolidation/`. It owns promotion history, source-to-IA",
@@ -192,12 +211,9 @@ def render(rows: tuple[Row, ...]) -> str:
         )
 
     historical = [row for row in rows if row.promotion_class == "historical reference"]
-    lines.extend(["", "## Historical-Reference Routing", ""])
-    if historical:
-        for row in historical:
-            lines.append(f"- `{row.source_result}` — {_cell(row.notes)}")
-    else:
-        lines.append("No reviewed result through Wave 27 and the named delta is classified historical-only.")
+    conjectural = [row for row in rows if row.promotion_class == "conjecture registry"]
+    _append_conjecture_routing(lines, conjectural)
+    _append_historical_routing(lines, historical)
     lines.append("")
     return "\n".join(lines)
 
