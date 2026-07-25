@@ -1053,3 +1053,23 @@ LRX theorem namespace. CRF-F7.1, RBN-R8.6, and RBN-R9.5 remain the stable
 source labels, the inventory remains exactly 311 of 311, and CRF-R45 remains
 the sole complete singleton exclusion theorem with the repayment/Laurent
 route recorded only as an alternative proof.
+
+## Entry 47: Independent Result Organization Pass
+
+**Status: first complete unnumbered clustering pass recorded 2026-07-24;
+family-boundary and reciprocal-minimality review next.**
+
+The 117-result independent promotion queue is organized without assigning
+`IA-R*` numbers. Its 58 audited provisional semantic families map exactly
+once into thirteen dependency-ordered review clusters. The organization
+separates affine foundations; obstruction and representative data; legal
+boundary, repayment, and sheets; mechanical-root and Green geometry; four
+parallel geometric/arithmetic refinement clusters; selector arithmetic;
+closure and overflow; Layer 2 profile/run geometry; row/cycle bounds; and a
+terminal architectural-boundary register.
+
+The clusters are review units, not asserted theorem families. The next pass
+must compare each cluster against IA-R1--IA-R6, split incohesive groups,
+prove any genuine compression, and rerun reciprocal minimality before codes
+are assigned. The canonical symbol glossary is intentionally deferred until
+that complete unnumbered spine is fixed.

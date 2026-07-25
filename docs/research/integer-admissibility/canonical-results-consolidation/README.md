@@ -2,8 +2,9 @@
 
 Date opened: 2026-07-22
 
-Status: theoretical survey and named low-rank delta audit complete; ready for
-final family clustering and restructuring
+Status: theoretical survey, named low-rank delta audit, and first complete
+independent-result clustering pass complete; family-boundary and reciprocal-
+minimality review next
 
 This workspace implements the authorized narrow pilot in
 [`ia-canonical-results-consolidation-todo.md`](../ia-canonical-results-consolidation-todo.md).
@@ -29,6 +30,12 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`independent-result-promotion-audit.md`](./independent-result-promotion-audit.md)
   — unnumbered semantic-family and dependency queue for the reviewed live
   independent results.
+- [`independent-result-family-plan.csv`](./independent-result-family-plan.csv)
+  — machine-checkable assignment of all 58 provisional semantic families to
+  thirteen unnumbered organization clusters.
+- [`independent-result-family-organization.md`](./independent-result-family-organization.md)
+  — complete 117-result first-pass clustering, dependency order, and
+  family-boundary review instructions.
 - [`pilot-crosswalk.md`](./pilot-crosswalk.md) — active bidirectional source
   inventory and proposed four-family grouping.
 - [`pilot-translation-audit.md`](./pilot-translation-audit.md) — canonical

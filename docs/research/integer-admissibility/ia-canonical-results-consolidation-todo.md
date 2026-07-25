@@ -2,9 +2,10 @@
 
 Date: 2026-07-23
 Status: theoretical survey complete through Wave 29 and the named low-rank delta;
-final family clustering, numbering, and canonical drafting are next; theory
-synthesis and new structural computation remain paused; no theorem source is
-superseded
+independent-result family clustering and dependency ordering are next; the
+canonical symbol glossary follows that organization pass and precedes equation
+migration and numbering; theory synthesis and new structural computation
+remain paused; no theorem source is superseded
 
 ## 1. Decision And Intended Artifact
 
@@ -493,15 +494,29 @@ unresolved members.
 
 ### 10.2 Finish the canonical theorem spine
 
-- [ ] Reconsider the provisional IA-R1--IA-R6 partition after the full survey;
-  add or refactor an `IA-R*` family only when it gives genuine semantic
-  compression.
-- [ ] Cluster the complete flat theoretical map by semantic cohesion, then
-  topologically order families and independently citable decimal subresults
-  from foundations to advanced consequences before assigning any new code.
+- [x] Cluster all 117 retained independent results by semantic cohesion,
+  without assigning numbers or drafting around the provisional IA-R1--IA-R6
+  partition.
+- [ ] Construct the family dependency DAG and topologically order the
+  unnumbered families and independently citable children from foundations to
+  dependent exclusions.
+- [ ] Reconsider the provisional IA-R1--IA-R6 partition against that complete
+  ordered map; add or refactor an `IA-R*` family only when it gives genuine
+  semantic compression.
+- [ ] Create `ia-canonical-symbol-glossary.md` from the complete unnumbered
+  theorem spine and the project-wide `symbol-glossary.md`. Include canonical
+  meanings, scope, coordinate order, and first defining family, but keep
+  historical aliases and provenance outside the canonical glossary.
+- [ ] Audit every symbol used by the planned canonical spine for exactly one
+  canonical definition or an explicitly local role; resolve collisions
+  before theorem numbering.
 - [ ] Migrate display equations from the ambiguous `IA-Rk.x` form to
   `IA-EQk.x` and verify every equation reference before decimal result labels
   are introduced.
+- [ ] Assign final `IA-Rk` family and `IA-Rk.x` child numbers only after the
+  semantic order, symbol audit, and equation-label migration are complete.
+- [ ] Expand and validate the canonical results file against the final
+  numbered spine.
 - [ ] Prefer absorbing earlier work as direct corollaries of the smallest
   adequate canonical family. Add a new canonical family only when the
   reciprocal minimality audit rules out an existing result plus a natural
@@ -520,6 +535,9 @@ unresolved members.
 - [ ] Confirm that every live conjecture and unproved positive claim has been
   removed from the canonical results file and placed in
   `ia-canonical-conjectures.md`.
+- [ ] Synchronize the finalized theorem file, canonical symbol glossary,
+  provenance companion, generated crosswalk, and conjecture registry before
+  beginning the exceptional-class compatibility audit.
 
 IA-R1--IA-R6 are stable proved labels. Refactoring means reorganizing or
 extending their content without silent renumbering or scope change. Any
