@@ -2,7 +2,8 @@
 
 Date opened: 2026-07-22
 
-Status: active non-destructive pilot workspace
+Status: frozen-baseline theoretical survey complete; LRX.1 delta audit blocks
+final clustering and restructuring
 
 This workspace implements the authorized narrow pilot in
 [`ia-canonical-results-consolidation-todo.md`](../ia-canonical-results-consolidation-todo.md).
@@ -167,15 +168,21 @@ targets only until their translation lemmas and compact proofs pass review.
   valley, run-skeleton, contraction-gap, and conjectural routing dispositions.
 - [`wave-28-dependency-report.md`](./wave-28-dependency-report.md) —
   run-minimum compression and noncircular reflected-target audit.
+- [`wave-29-dispositions.csv`](./wave-29-dispositions.csv) — ABC Layer 2
+  Christoffel-count, endpoint-root, finite-window, and conditional top-cut
+  dispositions.
+- [`wave-29-dependency-report.md`](./wave-29-dependency-report.md) —
+  verified endpoint-clearance chain, conjectural bridge routing, and exact
+  frozen-baseline completion boundary.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.
 
-The pilot is complete, and its reviewed statements now seed the explicitly
-partial theorem-facing file
-[`../ia-canonical-results.md`](../ia-canonical-results.md). That file is not a
-complete canonical survey until the remaining dependency-ordered waves are
-audited.
+The pilot and frozen-baseline theoretical disposition survey are complete,
+and their reviewed statements seed the explicitly partial theorem-facing
+file [`../ia-canonical-results.md`](../ia-canonical-results.md). Final family
+clustering, dependency-ordered numbering, and equation migration remain
+blocked on the named LRX.1 post-baseline audit.
 
 ## Pilot Boundary
 

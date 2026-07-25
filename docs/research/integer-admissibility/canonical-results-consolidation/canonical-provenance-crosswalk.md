@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated crosswalk through Wave 28 plus the 2026-07-24 source delta; canonical survey incomplete
+Status: generated crosswalk through Wave 29 plus the 2026-07-24 source delta; frozen-baseline survey complete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -29,11 +29,11 @@ a reserved result number.
 | Promotion class | Count |
 |---|---:|
 | absorbed | 8 |
-| conjecture registry | 1 |
+| conjecture registry | 3 |
 | corollary | 151 |
 | historical reference | 13 |
 | imported dependency | 16 |
-| independent IA code required | 111 |
+| independent IA code required | 117 |
 
 ## Source-To-Canonical View
 
@@ -210,7 +210,15 @@ a reserved result number.
 | [L2-R23](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r23--forward-interval-comparison-and-automatic-expansion) | wave-28 | Proved (identities and case split) | Every forward interval of an L2-R22 run skeleton rooted at a proposed reflected cut | Corollary | corollary | `family:run-skeleton-minimum` | Subtracting the cut value from the affine interval transport makes every noncontracting interval automatically safe and converts each contracting interval to an exact source-dominance inequality |
 | [L2-R24](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r24--contraction-gap-algebra-cg-stack) | wave-28 | Indexed theorem status; exact scope requires disposition audit | Every L2-R22 run skeleton rooted at the reflected cut under the formal Layer 2 sequence hypotheses | Retained separate | independent IA code required | `family:run-skeleton-minimum` | CG-1--CG-3 and full-cycle closure give the exact pinned gap recurrence and complement duality; CG-4 is a proved necessity and formal L2-F24 proves CG-5 source dominance under its stated reflected-cut hypotheses |
 | [L2-R25](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r25--multiplier-walk-critical-slope-and-centered-walk-dictionary) | wave-28 | Proved (dictionary and equivalences) | Every L2-R24 run skeleton rooted at a proposed reflected cut | Corollary | corollary | `family:run-skeleton-minimum` | Taking logarithms converts run multipliers to a weighted discrepancy walk and translates multiplier extremality to an endpoint-record condition and the gap theorem to a normalized-tail maximum principle |
+| [L2-R26](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r26--ab-christoffel-lemma-from-layer-1-support-gaps) | wave-29 | Mixed: block counts proved; balance and rooted coding open | Every near-critical Layer 1 support-gap word satisfying the isolated-gap AB grouping | Retained separate | independent IA code required | `family:ab-run-skeleton-bridge` | Counting 1- and 2-gaps and grouping 2 as A and 1,2 as B gives the displayed exact A/B block counts and density |
+| [L2-R27](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r27--binary-run-skeleton-reduction) | wave-29 | Open as a formal lemma | The theorem slope window conditional on the unproved AB balance bridge L2-R26 | Conjectural only | conjecture registry | `conjecture:IA-CJ3` | The arithmetic window and count manipulations are recorded in L2-R26--L2-R27, but the source retains formal-lemma status because the balanced rooted AB coding has not been proved |
+| [L2-R28](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r28--endpoint-root-set-and-centered-walk-characterization) | wave-29 | Open; existence later proved by L2-R29 and reflected membership remains open | Every primitive AB Christoffel run skeleton in the declared critical regime | Conjectural only | conjecture registry | `conjecture:IA-CJ2` | L2-R29 supersedes the existence target for all negative-drift binary skeletons; the surviving new positive claim is reflected-cut membership in the endpoint-root set |
+| [L2-R29](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r29--endpoint-root-existence-and-suffix-clearance-dictionary) | wave-29 | Proved | Every cyclic binary skeleton of irrational centered slope and negative full drift | Retained separate | independent IA code required | `family:endpoint-root-clearance` | The unique minimum finite-prefix cut is a strict endpoint root, and reversing a proper prefix gives the exact equivalence between endpoint roots and positive cyclic suffix clearance |
 | [L2-R3](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r3--profile-cyclic-affine-recurrence) | wave-26 | Proved (standard cyclic affine recurrence; Green form is a direct consequence) | Every rooted AB mechanical word on a positive-denominator row | Corollary | corollary | `family:affine-cycle-foundations` | The branch recurrence, cyclic fixed solution, and pairwise Green form are direct scalar specializations of the already audited affine-cycle and Green foundations |
+| [L2-R30](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r30--finite-critical-window-maximin-criterion) | wave-29 | Proved as a conditional maximin criterion | Every cyclic binary skeleton and proposed reflected cut satisfying the three displayed active-pair count hypotheses | Retained separate | independent IA code required | `family:endpoint-root-clearance` | The universal active-length lower count bounds every cut's clearance above, while the reflected affine barrier supplies the matching lower bound and equality |
+| [L2-R31](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r31--active-lower-approximant-pair) | wave-29 | Proved as finite-range arithmetic; row-reported identification data-supported | Every rational slope alpha below lambda_* and finite range 1<=L<m; interval-count consequence assumes balance | Retained separate | independent IA code required | `family:endpoint-root-clearance` | Finite minimization gives positive clearance and the last-admissible lower-record rule; balanced interval counts give the universal lower-count hypothesis of L2-R30 |
+| [L2-R32](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r32--dangerous-set-saturation-from-the-modular-farey-neighbor) | wave-29 | Proved as conditional Lemma N | Every coprime rational slope below lambda_* satisfying the displayed modular upper-neighbor bound | Retained separate | independent IA code required | `family:endpoint-root-clearance` | Farey denominator exclusion makes K maximize the finite discrepancy; the width bound then gives the exact floor identity and saturation of all proper suffix lengths |
+| [L2-R33](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r33--singleton-barrier-orbit-and-parent-anchor-top-cut-reduction) | wave-29 | Proved as conditional Lemma P | Every coprime lower-mechanical skeleton satisfying L2-R32 and the displayed parent-anchor top-cut congruence | Retained separate | independent IA code required | `family:endpoint-root-clearance` | Dangerous-set saturation leaves the unique top mechanical orbit point; the parent-anchor congruence identifies the reflected cut with it and L2-R30 gives endpoint-root membership |
 | [L2-R4](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r4--positive-defect-response-equation) | wave-26 | Proved (algebraic derivation from the recurrence and standard cyclic inversion) | Every aligned baseline and positive-one-count-defect AB mechanical profile pair in the declared row convention | Retained separate | independent IA code required | `family:profile-green-response` | Subtracting the two row profiles localizes forcing exactly to AB word flips and cyclic inversion gives the full response and every pairwise Green contrast |
 | [L2-R4A](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r4a--arbitrary-same-row-green-response) | wave-26 | Proved | Every aligned pair of rooted binary words in the same positive-denominator row | Retained separate | independent IA code required | `family:profile-green-response` | The candidate word supplies the homogeneous cyclic transport while mismatch forcing is expressed entirely in the reference profile, giving an exact all-word same-row response beyond the legal-bridge Green theorem |
 | [L2-R5](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r5--old-minimizer-witness-bound) | wave-26 | Superseded (underlying bound proved) | Every baseline and positive-defect profile pair with a selected old minimizer | Historical or diagnostic only | historical reference | `historical:L2-R5` | The proved witness inequality is exactly the special case of L2-R6 obtained by dropping its nonnegative minimum-switch term and of L2-R11 with witness s_*=r_0 |
@@ -459,6 +467,19 @@ a reserved result number.
 | Source | Disposition | Promotion class | Role |
 |---|---|---|---|
 | L2-R21 | Conjectural only | conjecture registry | Open proof target |
+| L2-R28 | Conjectural only | conjecture registry | Open proof target |
+
+### `conjecture:IA-CJ3`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| L2-R27 | Conjectural only | conjecture registry | Open proof target |
+
+### `family:ab-run-skeleton-bridge`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| L2-R26 | Retained separate | independent IA code required | Representative refinement |
 
 ### `family:affine-cycle-foundations`
 
@@ -600,6 +621,16 @@ a reserved result number.
 | SP-R20 | Retained separate | independent IA code required | Foundation |
 | SP-R21 | Corollary | corollary | Translation |
 | SP-R22 | Retained separate | independent IA code required | Exclusion corollary |
+
+### `family:endpoint-root-clearance`
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| L2-R29 | Retained separate | independent IA code required | Representative refinement |
+| L2-R30 | Retained separate | independent IA code required | Exclusion corollary |
+| L2-R31 | Retained separate | independent IA code required | Representative refinement |
+| L2-R32 | Retained separate | independent IA code required | Representative refinement |
+| L2-R33 | Retained separate | independent IA code required | Representative refinement |
 
 ### `family:external-cycle-length-bounds`
 
@@ -1029,6 +1060,12 @@ theoretical coverage and dependency ordering.
 | L2-R19 | `family:run-skeleton-minimum` | Representative refinement | Exact A and B valley maps shifted by the A fixed point have nonnegative transport and strictly positive B source, so every cyclic valley lies strictly above one |
 | L2-R22 | `family:run-skeleton-minimum` | Representative refinement | Exact B-run and A-run maps become a positive affine recurrence whose source depends only on the A-run and whose cyclic potential has full-cycle multiplier 3^u/2^n |
 | L2-R24 | `family:run-skeleton-minimum` | Representative refinement | CG-1--CG-3 and full-cycle closure give the exact pinned gap recurrence and complement duality; CG-4 is a proved necessity and formal L2-F24 proves CG-5 source dominance under its stated reflected-cut hypotheses |
+| L2-R26 | `family:ab-run-skeleton-bridge` | Representative refinement | Counting 1- and 2-gaps and grouping 2 as A and 1,2 as B gives the displayed exact A/B block counts and density |
+| L2-R29 | `family:endpoint-root-clearance` | Representative refinement | The unique minimum finite-prefix cut is a strict endpoint root, and reversing a proper prefix gives the exact equivalence between endpoint roots and positive cyclic suffix clearance |
+| L2-R30 | `family:endpoint-root-clearance` | Exclusion corollary | The universal active-length lower count bounds every cut's clearance above, while the reflected affine barrier supplies the matching lower bound and equality |
+| L2-R31 | `family:endpoint-root-clearance` | Representative refinement | Finite minimization gives positive clearance and the last-admissible lower-record rule; balanced interval counts give the universal lower-count hypothesis of L2-R30 |
+| L2-R32 | `family:endpoint-root-clearance` | Representative refinement | Farey denominator exclusion makes K maximize the finite discrepancy; the width bound then gives the exact floor identity and saturation of all proper suffix lengths |
+| L2-R33 | `family:endpoint-root-clearance` | Representative refinement | Dangerous-set saturation leaves the unique top mechanical orbit point; the parent-anchor congruence identifies the reflected cut with it and L2-R30 gives endpoint-root membership |
 | L2-R4 | `family:profile-green-response` | Representative refinement | Subtracting the two row profiles localizes forcing exactly to AB word flips and cyclic inversion gives the full response and every pairwise Green contrast |
 | L2-R4A | `family:profile-green-response` | Representative refinement | The candidate word supplies the homogeneous cyclic transport while mismatch forcing is expressed entirely in the reference profile, giving an exact all-word same-row response beyond the legal-bridge Green theorem |
 | L2-R6 | `family:profile-clearance-obstruction` | Representative refinement | Exact substitution separates clearance change into the linear profile response, nonnegative tropical minimum switch, local transport drift, and baseline coefficient drift, with closure equivalent to exceeding the baseline clearance |
@@ -1082,6 +1119,8 @@ theoretical coverage and dependency ordering.
 ## Conjecture-Registry Routing
 
 - `L2-R21` → `conjecture:IA-CJ2` — Local eligibility does not select a unique cut; the offset must come from independent parent-anchor geometry
+- `L2-R27` → `conjecture:IA-CJ3` — No conditional derivation is promoted past the source result's open status
+- `L2-R28` → `conjecture:IA-CJ2` — The centered-walk definitions are a dictionary, while the reflected membership panels are empirical and excluded from this pass
 
 ## Historical-Reference Routing
 

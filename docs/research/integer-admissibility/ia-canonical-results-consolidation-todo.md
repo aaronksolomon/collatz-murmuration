@@ -1,10 +1,10 @@
 # IA Canonical Results Consolidation TODO
 
 Date: 2026-07-23
-Status: narrow pilot and dependency waves 1--2 complete; partial canonical
-draft active; full dependency-ordered result survey is the current task;
-theory synthesis and new structural computation wait on survey completion;
-no theorem source is superseded
+Status: frozen-baseline theoretical survey complete through Wave 29; LRX.1
+named delta audit is the pre-restructuring blocker; final family clustering,
+numbering, and canonical drafting follow that audit; theory synthesis and new
+structural computation remain paused; no theorem source is superseded
 
 ## 1. Decision And Intended Artifact
 
@@ -34,10 +34,11 @@ This is a good consolidation point because RE-R1--RE-R6 and RT-R1--RT-R15 now
 supply a common integral transfer language for obstruction, carry, Green,
 boundary, repayment, noncoprime sheets, pin descent, interval transfer,
 lifted-cylinder seams, legal carry quantization, finite seam dynamics, and
-top-layer peel. It is not yet safe to assemble the file mechanically: several
-older results use coprimality, legality, positivity, least period, or
-low-height hypotheses that are not properties of the abstract transfer
-circuit. Those hypotheses must survive translation visibly.
+top-layer peel. The completed disposition survey shows that several older
+results use coprimality, legality, positivity, least period, or low-height
+hypotheses that are not properties of the abstract transfer circuit. Those
+hypotheses must survive final clustering and translation visibly. Mechanical
+assembly remains blocked until the named LRX.1 delta is reconciled.
 
 The proposed file is not:
 
@@ -434,13 +435,13 @@ post-baseline delta wave.
   after retaining the necessary-filter status of the Knight/resultant chain
   and the imported-basin condition on CRF-R44--CRF-R45; assign its final
   result number only after the full theoretical map is clustered.
-- [ ] Survey the remaining selector, prime-local, wall-unification,
+- [x] Survey the remaining selector, prime-local, wall-unification,
   word-floor, historical, diagnostic, and negative results.
-- [ ] Give every stable theorem label exactly one disposition, including a
+- [x] Give every stable theorem label exactly one disposition, including a
   reason for every historical/diagnostic or negative-boundary placement.
-- [ ] Record an unnumbered semantic-family affinity and explicit dependency
+- [x] Record an unnumbered semantic-family affinity and explicit dependency
   set for every live independent result while its source proof is open.
-- [ ] Confirm mechanically that the union of all disposition waves equals the
+- [x] Confirm mechanically that the union of all disposition waves equals the
   current stable-label inventory.
 - [x] Audit the known post-baseline delta labels CC-R7a, CC-R7b, and CRF-R6a
   in the named 2026-07-24 delta without silently moving the frozen baseline;

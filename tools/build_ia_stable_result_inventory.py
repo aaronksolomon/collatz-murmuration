@@ -349,12 +349,35 @@ def render_report(rows: tuple[InventoryRow, ...], baseline_commit: str) -> str:
         if review
         else "There are no unparsed coded candidates at this baseline."
     )
+    complete = not unresolved and not review
+    status = (
+        "Status: frozen baseline plus named source delta; theoretical disposition coverage complete"
+        if complete
+        else "Status: frozen baseline plus named source delta; canonical disposition coverage incomplete"
+    )
+    next_wave = (
+        [
+            "Frozen-baseline theoretical coverage is complete through Wave 29.",
+            "LRX.1 remains the named post-baseline delta blocker before family",
+            "clustering, final numbering, equation migration, or restructuring.",
+            "The original population remains frozen at the baseline commit;",
+            "post-baseline additions enter only through an explicit named delta.",
+        ]
+        if complete
+        else [
+            "ABC Layer 2 run-skeleton machinery is audited through Wave 28.",
+            "The endpoint-root results L2-R26--L2-R33 are the remaining",
+            "theoretical disposition population.",
+            "The original population remains frozen at the baseline commit;",
+            "post-baseline additions enter only through an explicit named delta.",
+        ]
+    )
     lines = [
         "# IA Stable-Result Inventory And Coverage",
         "",
         "Date: 2026-07-23",
         "",
-        "Status: frozen baseline plus named source delta; canonical disposition coverage incomplete",
+        status,
         "",
         f"Survey baseline commit: `{baseline_commit}`.",
         "",
@@ -392,11 +415,7 @@ def render_report(rows: tuple[InventoryRow, ...], baseline_commit: str) -> str:
             "",
             "## Next Required Wave",
             "",
-            "ABC Layer 2 run-skeleton machinery is audited through Wave 28.",
-            "The endpoint-root results L2-R26--L2-R33 are the remaining",
-            "theoretical disposition population.",
-            "The original population remains frozen at the baseline commit;",
-            "post-baseline additions enter only through an explicit named delta.",
+            *next_wave,
             "",
             "## Unresolved Disposition-Bearing Labels",
             "",
@@ -404,6 +423,8 @@ def render_report(rows: tuple[InventoryRow, ...], baseline_commit: str) -> str:
     )
     for row in unresolved:
         lines.append(f"- `{row.normalized_result}` — `{row.source_path}`")
+    if not unresolved:
+        lines.append("None.")
     lines.extend(["", "## Coded Candidates Requiring Classification", ""])
     if review:
         for row in review:

@@ -2,10 +2,10 @@
 
 Date: 2026-07-24
 
-Status: reviewed unnumbered promotion queue; final family clustering and
-dependency-ordered numbering wait on complete theoretical coverage
+Status: reviewed unnumbered frozen-baseline promotion queue; final family
+clustering and dependency-ordered numbering wait on the LRX.1 delta audit
 
-The unified provenance crosswalk identifies 111 reviewed live results whose
+The unified provenance crosswalk identifies 117 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
 this does not imply 68 new top-level result families. A result may become a
@@ -124,6 +124,12 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | L2-R19 | run-skeleton-minimum | 3 | exact AB valley maps; at least one B block | The positive valley band compresses every global minimum to the transition skeleton without numerical premises |
 | L2-R22 | run-skeleton-minimum | 3 | L2-R19--L2-R20 | The positive affine run recurrence and cyclic potential retain exact run-length source and multiplier data |
 | L2-R24 | run-skeleton-minimum | 3 | L2-R22; formal Layer 2 reflected-cut hypotheses | The contraction-gap recurrence, complement duality, endpoint closure, extremal necessity, and formal source dominance form a reusable proved stack |
+| L2-R26 | ab-run-skeleton-bridge | 2 | Layer 1 support-gap counts; isolated-gap AB grouping | The exact A/B block counts and density are proved independently of the still-open rooted mechanical-coding bridge |
+| L2-R29 | endpoint-root-clearance | 3 | cyclic binary skeleton; negative centered drift | Endpoint-root existence and the exact suffix-clearance dictionary require no Christoffel hypothesis |
+| L2-R30 | endpoint-root-clearance | 3 | active-pair count hypotheses; L2-R29 | The exact conditional maximin criterion isolates the finite hypotheses sufficient for reflected endpoint-root membership |
+| L2-R31 | endpoint-root-clearance | 3 | finite rational slope below $\lambda_*$; balance for interval counts | The finite lower-approximant minimization and balanced lower-count consequence are exact arithmetic inputs |
+| L2-R32 | endpoint-root-clearance | 3 | L2-R31; modular upper-neighbor bound | Conditional Farey saturation gives an exact all-length floor identity without promoting the row-uniform bound |
+| L2-R33 | endpoint-root-clearance | 3 | L2-R30; L2-R32; parent-anchor top-cut congruence | The singleton top-orbit reduction is exact while preserving its unproved row-uniform congruence as a hypothesis |
 | CB-R3 | row-arithmetic-finite-bounds | 3 | AB-R8; CB-R2 | The direct AB analytic envelope is a reusable row-uniform inequality with explicit Diophantine dependence |
 | CB-R5 | row-arithmetic-finite-bounds | 3 | CB-R4 | The exact rational continued-fraction certificate is independently reproducible |
 | CB-R6 | row-arithmetic-finite-bounds | 3 | CB-R3; CB-R5 | The exact $2^{71}$ threshold theorem has a distinct declared finite top-row domain |
@@ -171,8 +177,7 @@ promotion narrative, imported-foundation roster, and source-map table can be
 removed from the canonical results file. Their provenance remains in
 `canonical-provenance-crosswalk.md`.
 
-Seven results are routed to the historical-reference file through Wave 8:
-CRF-C1, CRF-C2, and CBR-C1 are exact finite implementation or template
-diagnostics; CC-R9 is a rational-necklace count; CC-R10 is a superseded
-non-explicit denominator bound; and ML-R7--ML-R8 concern generalized maps
-outside the active Collatz IA dependency graph.
+Thirteen verified results are routed to the historical-reference file through
+Wave 28. Their complete scopes and reasons remain in
+[`ia-historical-result-reference.md`](../ia-historical-result-reference.md);
+they are not members of this live promotion queue.

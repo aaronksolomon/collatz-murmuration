@@ -9,10 +9,10 @@ WORKSPACE = ROOT / "docs/research/integer-admissibility/canonical-results-consol
 def test_unified_crosswalk_has_unique_coverage_and_promotion_queue() -> None:
     rows = load_workspace(WORKSPACE, ROOT)
     labels = [row.source_result for row in rows]
-    assert len(labels) == len(set(labels)) == 300
+    assert len(labels) == len(set(labels)) == 308
 
     queue = [row for row in rows if row.promotion_class == "independent IA code required"]
-    assert len(queue) == 111
+    assert len(queue) == 117
     assert {row.source_result for row in queue} >= {
         "RE-R1",
         "CBR-R4",
@@ -109,6 +109,12 @@ def test_unified_crosswalk_has_unique_coverage_and_promotion_queue() -> None:
         "L2-R19",
         "L2-R22",
         "L2-R24",
+        "L2-R26",
+        "L2-R29",
+        "L2-R30",
+        "L2-R31",
+        "L2-R32",
+        "L2-R33",
     }
 
 
@@ -120,6 +126,7 @@ def test_generated_crosswalk_has_bidirectional_and_historical_views() -> None:
     assert "## Historical-Reference Routing" in rendered
     assert "## Conjecture-Registry Routing" in rendered
     assert "conjecture:IA-CJ2" in rendered
+    assert "conjecture:IA-CJ3" in rendered
     assert "assigned only after the complete theoretical" in rendered
     assert "CRF-C1" in rendered
     assert "CRF-C2" in rendered

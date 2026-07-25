@@ -954,3 +954,28 @@ register.
 Coverage is now 300 of 308 theoretical labels. The live independent queue
 contains 111 statements, the historical register contains thirteen entries,
 and one source heading is routed exclusively to the conjecture registry.
+
+## Entry 43: ABC Layer 2 Endpoint-Root Wave 29
+
+**Status: final eight-label frozen-baseline dependency and minimality audit
+complete 2026-07-24; canonical families unnumbered.**
+
+Wave 29 disposes L2-R26--L2-R33 and completes the frozen theoretical
+population. The proved count portion of L2-R26 remains independently
+citable, while its rooted Christoffel-coding claim and the open L2-R27 formal
+lemma route to IA-CJ3. L2-R28's existence target is superseded by L2-R29;
+its surviving reflected-membership claim routes to IA-CJ2.
+
+L2-R29--L2-R33 form `family:endpoint-root-clearance`. They retain the
+negative-drift endpoint-root and suffix-clearance theorem, the conditional
+finite-window maximin criterion, finite active-pair arithmetic, and the two
+conditional Farey/top-cut lemmas. The modular upper-neighbor bound and
+parent-anchor congruence remain explicit hypotheses; numerical support is
+not promoted.
+
+Coverage is exactly 308 of 308 theoretical labels with zero unresolved
+headings. The live independent queue contains 117 statements, the historical
+register contains thirteen entries, and three source headings in total route
+exclusively to the conjecture registry. The frozen-baseline survey is
+complete. LRX.1 remains the named post-baseline blocker before family
+clustering, numbering, equation-label migration, or broader restructuring.

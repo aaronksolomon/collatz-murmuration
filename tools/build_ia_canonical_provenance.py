@@ -111,7 +111,7 @@ def render(rows: tuple[Row, ...]) -> str:
         "",
         "Date: 2026-07-24",
         "",
-        "Status: generated crosswalk through Wave 28 plus the 2026-07-24 source delta; canonical survey incomplete",
+        "Status: generated crosswalk through Wave 29 plus the 2026-07-24 source delta; frozen-baseline survey complete",
         "",
         "This file is generated from every authoritative `*dispositions.csv` file in",
         "`canonical-results-consolidation/`. It owns promotion history, source-to-IA",

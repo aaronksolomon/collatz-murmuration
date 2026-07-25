@@ -77,7 +77,48 @@ reflection data.
 **Verified boundary.** L2-R20 proves the exact `10110` characterization of
 eligible transition valleys. L2-R22--L2-R25 prove the run recurrence,
 contracting-interval reductions, contraction-gap identities, and weighted
-walk dictionary once a cut is supplied. They do not construct the reflected
-cut or prove that it is the global minimum.
+walk dictionary once a cut is supplied. L2-R29 proves endpoint-root existence
+and the suffix-clearance dictionary, while L2-R30--L2-R33 give an exact
+conditional route from finite active-pair, Farey-neighbor, and top-cut
+hypotheses to reflected endpoint-root membership. They do not prove the
+uniform parent-anchor top-cut hypothesis or that the reflected cut is the
+global minimum.
 
 **Source:** [L2-R21](./abc/layer2/abc-layer2-results.md#l2-r21--reflected-ab-boundary-offset-non-circular-reformulation).
+
+## IA-CJ3 — Rooted Christoffel Run-Skeleton Bridge
+
+**Status: Conjectural interface; block counts and conditional arithmetic
+proved, rooted coding bridge open.**
+
+In the near-critical Layer 1 window, group each isolated support-gap pattern
+by
+
+```math
+2\mapsto A,
+\qquad
+1,2\mapsto B.
+```
+
+The open claim is that the resulting cyclic AB word agrees, with the endpoint
+and root conventions required by Layer 2, with the abstract upper mechanical
+AB necklace. Consequently it is balanced and, on coprime rows, primitive
+Christoffel. In the theorem slope window this would give the binary
+run-skeleton form
+
+```math
+B^{2+c_i}A,
+\qquad
+c_i\in\{0,1\},
+```
+
+with the exact length and one-count stated in L2-R27.
+
+**Verified boundary.** L2-R26 proves the A/B block counts and density from the
+support-gap counts. L2-R27 records the window arithmetic and binary
+run-skeleton calculation conditional on AB balance. Neither result proves
+the required rooted equality between the inherited support-gap coding and
+the abstract mechanical necklace.
+
+**Sources:** [L2-R26](./abc/layer2/abc-layer2-results.md#l2-r26--ab-christoffel-lemma-from-layer-1-support-gaps)
+and [L2-R27](./abc/layer2/abc-layer2-results.md#l2-r27--binary-run-skeleton-reduction).
