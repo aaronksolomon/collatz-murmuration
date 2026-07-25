@@ -2,8 +2,8 @@
 
 Date opened: 2026-07-22
 
-Status: frozen-baseline theoretical survey complete; LRX.1 delta audit blocks
-final clustering and restructuring
+Status: theoretical survey and named LRX.1 delta audit complete; ready for
+final family clustering and restructuring
 
 This workspace implements the authorized narrow pilot in
 [`ia-canonical-results-consolidation-todo.md`](../ia-canonical-results-consolidation-todo.md).
@@ -104,8 +104,11 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`delta-2026-07-24-dispositions.csv`](./delta-2026-07-24-dispositions.csv)
   — named post-baseline dispositions for CC-R7a, CC-R7b, and CRF-R6a.
 - [`delta-2026-07-24-dependency-report.md`](./delta-2026-07-24-dependency-report.md)
-  — source-delta closure, CBR correction reconciliation, and deferred LRX.1
-  boundary.
+  — first source-delta closure and CBR correction reconciliation.
+- [`delta-2026-07-24-lrx1-dispositions.csv`](./delta-2026-07-24-lrx1-dispositions.csv)
+  — all-row zero-bridge disposition promoted from LRX.1 to CRF-F7.1.
+- [`delta-2026-07-24-lrx1-dependency-report.md`](./delta-2026-07-24-lrx1-dependency-report.md)
+  — rank-zero dependency, non-duplication, and canonical promotion audit.
 - [`wave-14-dispositions.csv`](./wave-14-dispositions.csv) — terminal-carry
   recurrence, boundary localization, and finite-certificate dispositions.
 - [`wave-14-dependency-report.md`](./wave-14-dependency-report.md) — symbolic
@@ -178,11 +181,12 @@ targets only until their translation lemmas and compact proofs pass review.
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.
 
-The pilot and frozen-baseline theoretical disposition survey are complete,
-and their reviewed statements seed the explicitly partial theorem-facing
-file [`../ia-canonical-results.md`](../ia-canonical-results.md). Final family
-clustering, dependency-ordered numbering, and equation migration remain
-blocked on the named LRX.1 post-baseline audit.
+The pilot, frozen-baseline theoretical disposition survey, and named LRX.1
+post-baseline audit are complete. Their reviewed statements seed the
+explicitly partial theorem-facing file
+[`../ia-canonical-results.md`](../ia-canonical-results.md). Final family
+clustering, dependency-ordered numbering, and equation migration are now the
+next authorized consolidation stage.
 
 ## Pilot Boundary
 

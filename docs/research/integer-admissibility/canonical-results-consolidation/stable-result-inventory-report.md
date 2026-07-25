@@ -6,7 +6,8 @@ Status: frozen baseline plus named source delta; theoretical disposition coverag
 
 Survey baseline commit: `29a30c5`.
 
-Named source delta: `f8e2309` (CC-R7a, CC-R7b, and CRF-R6a).
+Named source deltas: `f8e2309` (CC-R7a, CC-R7b, and CRF-R6a) and
+`1cba0f5` (CRF-F7.1, promoted from manuscript LRX.1).
 
 This report is generated from
 [`stable-result-inventory.csv`](./stable-result-inventory.csv) by
@@ -18,7 +19,7 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Record kind | Count |
 |---|---:|
-| `disposition_theorem` | 308 |
+| `disposition_theorem` | 309 |
 | `empirical_result` | 22 |
 | `family_container` | 7 |
 
@@ -26,11 +27,11 @@ minimax and cycle-bounds theorem foundations imported by IA.
 
 | Coverage state | Count |
 |---|---:|
-| `disposed` | 308 |
+| `disposed` | 309 |
 | `excluded_empirical` | 22 |
 | `resolved_container` | 7 |
 
-Disposition-bearing coverage is `308` disposed and
+Disposition-bearing coverage is `309` disposed and
 `0` unresolved.
 
 There are no unparsed coded candidates at this baseline.
@@ -44,8 +45,8 @@ the `normalized_result` column without changing their source headings.
 ## Next Required Wave
 
 Frozen-baseline theoretical coverage is complete through Wave 29.
-LRX.1 remains the named post-baseline delta blocker before family
-clustering, final numbering, equation migration, or restructuring.
+The named LRX.1 delta is reconciled as CRF-F7.1; no known
+post-baseline theorem delta remains before family clustering.
 The original population remains frozen at the baseline commit;
 post-baseline additions enter only through an explicit named delta.
 

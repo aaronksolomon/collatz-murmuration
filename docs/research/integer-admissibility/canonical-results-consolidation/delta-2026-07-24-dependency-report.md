@@ -49,14 +49,12 @@ CBR-R7 remains a corollary of IA-R5. Its corrected terminology is “positive
 quotient and strict factor-two ordering”; no mathematical disposition
 changes.
 
-## Deferred Manuscript-Local Result
+## Resolved Follow-On Delta
 
-The strengthened all-row LRX.1 zero-bridge exclusion is not included in this
-delta. Its governing manuscript derivation is still uncommitted and contains
-the strengthening from least-period exclusion to all-row exclusion. The
-matching theory-index hunk remains unstaged. Once that manuscript theorem is
-checkpointed, it should receive its own named delta audit against CRF-F7 and
-the rank-zero family.
+The strengthened all-row LRX.1 zero-bridge exclusion was intentionally
+deferred from this source commit. It is now promoted as CRF-F7.1 and audited
+in
+[`delta-2026-07-24-lrx1-dependency-report.md`](./delta-2026-07-24-lrx1-dependency-report.md).
 
 ## Exact Boundary
 

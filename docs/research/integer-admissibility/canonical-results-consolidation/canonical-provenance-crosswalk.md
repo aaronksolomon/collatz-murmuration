@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: generated crosswalk through Wave 29 plus the 2026-07-24 source delta; frozen-baseline survey complete
+Status: generated crosswalk through Wave 29 plus both 2026-07-24 source deltas; theoretical survey complete
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
@@ -30,7 +30,7 @@ a reserved result number.
 |---|---:|
 | absorbed | 8 |
 | conjecture registry | 3 |
-| corollary | 151 |
+| corollary | 152 |
 | historical reference | 13 |
 | imported dependency | 16 |
 | independent IA code required | 117 |
@@ -120,6 +120,7 @@ a reserved result number.
 | [CRF-F5](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f5--mechanical-trough-identity) | wave-5 | Imported proved repository result | Lower-mechanical word at its displayed trough root | Corollary | corollary | `family:rank-zero-singleton-exclusion` | AB-R5--AB-R8 identify M_u_z as the mechanical necklace minimum |
 | [CRF-F6](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f6--minimal-cycle-primitive-reduction) | wave-5 | Proved | Every cycle written with least positive period | Corollary | corollary | `family:rank-zero-singleton-exclusion` | Affine branch iteration proves a least-period cycle word is primitive |
 | [CRF-F7](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f7--zero-bridge-cycle-exclusion) | wave-5 | Proved from CRF-F5 CRF-F6 and imported Knight theorem | Zero bridge as a least-period positive integer cycle candidate | Corollary | corollary | `family:rank-zero-singleton-exclusion` | Coprime rows are Knight high-cycle words and noncoprime rows are imprimitive |
+| [CRF-F7.1](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f71--all-row-zero-bridge-cycle-exclusion) | delta-2026-07-24-lrx1 | Proved from CRF-F6--CRF-F7 and affine fixed-point reduction | Every row with 1<=u<n and D=2^n-3^u>0, without a least-period hypothesis on the displayed zero word | Corollary | corollary | `family:rank-zero-singleton-exclusion` | The mechanical zero word is the gcd-fold power of its reduced coprime zero word; their affine compositions have the same unique fixed point, and primitivity makes the reduced word the least-period representation excluded by CRF-F7 |
 | [CRF-F8](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-f8--explicit-canonical-root-low-entry-and-singleton-suffix) | wave-12 | Proved from CRF and selector foundations | Every sufficiently long positive integer-cycle candidate at the canonical maximum-walk AB-floor root; singleton suffix additionally assumes 0<alpha<1/3 and 3B+C<n | Retained separate | independent IA code required | `family:canonical-root-low-entry` | CRF-R1 and CRF-F5 bound the canonical-root coordinate by m_A; the explicit Rhin estimate forces lift zero through SP-R1 and SP-R5, while SP-R3 pins the long suffix entrance |
 | [CRF-R1](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r1--exact-rooted-defect-formula) | wave-9 | Proved | Every CRF-F4 canonically rooted gap word | Corollary | corollary | `IA-R2` | Substituting the bridge prefix defect into the rooted numerator gives the exact weighted value and loss; IA-R2.11 is its level-set coarea expansion |
 | [CRF-R10](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r10--scaling-and-band-depth-laws) | wave-9 | Proved from CRF-F5 and CRF-R7 | Every positive-D AB-strip row and every admissible rooted-loss band | Retained separate | independent IA code required | `family:mechanical-root-bridge-geometry` | Mechanical weight summation gives the two-sided m_A scale; combining the exact admissible residue with CRF-R7 gives the support bound at each arithmetic band |
@@ -798,6 +799,7 @@ a reserved result number.
 | CRF-F5 | Corollary | corollary | Foundation |
 | CRF-F6 | Corollary | corollary | Representative refinement |
 | CRF-F7 | Corollary | corollary | Exclusion corollary |
+| CRF-F7.1 | Corollary | corollary | Exclusion corollary |
 | CRF-R12 | Retained separate | independent IA code required | Representative refinement |
 | CRF-R13 | Retained separate | independent IA code required | Representative refinement |
 | CRF-R34 | Corollary | corollary | Translation |

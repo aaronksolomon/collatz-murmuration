@@ -34,6 +34,7 @@ def test_inventory_classifies_dispositions_containers_and_empirical_results() ->
     assert by_label["CC-R7a"].coverage_state == "disposed"
     assert by_label["CC-R7b"].coverage_state == "disposed"
     assert by_label["CRF-R6a"].coverage_state == "disposed"
+    assert by_label["CRF-F7.1"].coverage_state == "disposed"
     assert FAMILY_CONTAINERS <= {row.normalized_result for row in rows if row.record_kind == "family_container"}
 
 
@@ -68,12 +69,12 @@ def test_frozen_inventory_matches_generator_and_has_unique_theorem_labels() -> N
     kinds = Counter(row.record_kind for row in generated)
     states = Counter(row.coverage_state for row in generated)
     assert kinds == {
-        "disposition_theorem": 308,
+        "disposition_theorem": 309,
         "empirical_result": 22,
         "family_container": 7,
     }
     assert states == {
-        "disposed": 308,
+        "disposed": 309,
         "excluded_empirical": 22,
         "resolved_container": 7,
     }

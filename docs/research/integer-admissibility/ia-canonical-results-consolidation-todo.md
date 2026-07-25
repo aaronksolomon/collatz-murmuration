@@ -1,10 +1,10 @@
 # IA Canonical Results Consolidation TODO
 
 Date: 2026-07-23
-Status: frozen-baseline theoretical survey complete through Wave 29; LRX.1
-named delta audit is the pre-restructuring blocker; final family clustering,
-numbering, and canonical drafting follow that audit; theory synthesis and new
-structural computation remain paused; no theorem source is superseded
+Status: theoretical survey complete through Wave 29 and the named LRX.1 delta;
+final family clustering, numbering, and canonical drafting are next; theory
+synthesis and new structural computation remain paused; no theorem source is
+superseded
 
 ## 1. Decision And Intended Artifact
 
@@ -38,7 +38,7 @@ top-layer peel. The completed disposition survey shows that several older
 results use coprimality, legality, positivity, least period, or low-height
 hypotheses that are not properties of the abstract transfer circuit. Those
 hypotheses must survive final clustering and translation visibly. Mechanical
-assembly remains blocked until the named LRX.1 delta is reconciled.
+assembly may now proceed from the reconciled theoretical map.
 
 The proposed file is not:
 
@@ -445,8 +445,8 @@ post-baseline delta wave.
   current stable-label inventory.
 - [x] Audit the known post-baseline delta labels CC-R7a, CC-R7b, and CRF-R6a
   in the named 2026-07-24 delta without silently moving the frozen baseline;
-  the explicit theoretical population is now 308.
-- [ ] **Pre-restructuring blocker — revisit LRX.1.** After the strengthened
+  the explicit theoretical population at that checkpoint is 308.
+- [x] **Pre-restructuring blocker — revisit LRX.1.** After the strengthened
   all-row LRX.1 manuscript derivation and its theory-index entry are
   committed, audit it against CRF-F7 and the rank-zero family in a named
   source delta. Update the stable inventory, provenance crosswalk, canonical

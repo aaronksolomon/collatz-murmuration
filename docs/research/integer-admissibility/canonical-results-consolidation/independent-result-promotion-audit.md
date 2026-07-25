@@ -2,8 +2,8 @@
 
 Date: 2026-07-24
 
-Status: reviewed unnumbered frozen-baseline promotion queue; final family
-clustering and dependency-ordered numbering wait on the LRX.1 delta audit
+Status: reviewed unnumbered theoretical promotion queue; LRX.1 delta
+reconciled; ready for final family clustering and dependency-ordered numbering
 
 The unified provenance crosswalk identifies 117 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries

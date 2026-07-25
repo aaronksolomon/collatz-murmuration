@@ -979,3 +979,29 @@ register contains thirteen entries, and three source headings in total route
 exclusively to the conjecture registry. The frozen-baseline survey is
 complete. LRX.1 remains the named post-baseline blocker before family
 clustering, numbering, equation-label migration, or broader restructuring.
+
+## Entry 44: LRX.1 Promotion And Named Delta Reconciliation
+
+**Status: post-baseline theorem promotion complete 2026-07-24;
+pre-restructuring blocker cleared.**
+
+The manuscript's all-row zero-bridge exclusion LRX.1 is promoted to the
+constrained-$\rho$ results series as CRF-F7.1. The stable theorem proves that
+for every $1\le u<n$ with $D>0$, the zero bridge encodes no nontrivial
+positive integer cycle, without assuming the displayed word has least
+period. The proof reduces the mechanical word to its coprime primitive block,
+uses equality of the affine fixed points of a word and its power, and applies
+CRF-F7 at least period.
+
+The exact overlap audit classifies CRF-F7.1 as a corollary in
+`family:rank-zero-singleton-exclusion`, not as an independent canonical
+result. It strengthens the family scope but adds no new proof architecture,
+so the independent promotion queue remains at 117 statements. Manuscript
+label LRX.1 remains alternative-proof provenance; the manuscript singleton
+derivation remains an alternative proof of CRF-R45 and receives no new
+result code.
+
+The second named source delta raises the explicit theoretical population from
+308 to 309. Coverage is exactly 309 of 309 with zero unresolved headings.
+The LRX.1 blocker is cleared, so final semantic clustering,
+dependency-ordered numbering, and equation-label migration may begin.
