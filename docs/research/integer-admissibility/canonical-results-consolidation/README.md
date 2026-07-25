@@ -3,8 +3,8 @@
 Date opened: 2026-07-22
 
 Status: theoretical survey, named low-rank delta audit, and first complete
-independent-result clustering pass complete; Bands 1 and 7A attachment
-audits complete; eight attachment-audit passes remain
+independent-result clustering pass complete; Bands 1, 2, and 7A attachment
+audits complete; seven attachment-audit passes remain
 
 This workspace implements the authorized narrow pilot in
 [`ia-canonical-results-consolidation-todo.md`](../ia-canonical-results-consolidation-todo.md).
@@ -47,6 +47,9 @@ targets only until their translation lemmas and compact proofs pass review.
   seams, multiscale peel, and downstream cylinder localization.
 - [`band-1-affine-attachment-audit.md`](./band-1-affine-attachment-audit.md)
   — complete absorption of CC-R1, CC-R3, and CC-R5 into expanded IA-R1.
+- [`band-2-obstruction-attachment-audit.md`](./band-2-obstruction-attachment-audit.md)
+  — complete absorption of RE obstruction realizations into IA-R1 and RT-R5
+  representative transfer into IA-R2.
 - [`pilot-crosswalk.md`](./pilot-crosswalk.md) — active bidirectional source
   inventory and proposed four-family grouping.
 - [`pilot-translation-audit.md`](./pilot-translation-audit.md) — canonical

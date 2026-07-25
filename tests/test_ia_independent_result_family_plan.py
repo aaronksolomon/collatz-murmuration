@@ -127,3 +127,19 @@ def test_band_1_sources_are_subsumed_without_new_codes() -> None:
     assert all(row["canonical_target"] == "IA-R1" for row in rows)
     assert all(row["independent_code_required"] == "no" for row in rows)
     assert all(row["reason"] for row in rows)
+
+
+def test_band_2_sources_are_subsumed_without_new_codes() -> None:
+    rows = [row for row in _decision_rows() if row["audit_pass"] == "2"]
+
+    assert {row["source_result"] for row in rows} == {
+        "RE-R1",
+        "RE-R2",
+        "RE-R4",
+        "RE-R6",
+        "RT-R5",
+    }
+    assert all(row["outcome"] == "subsumed" for row in rows)
+    assert {row["canonical_target"] for row in rows} == {"IA-R1", "IA-R2"}
+    assert all(row["independent_code_required"] == "no" for row in rows)
+    assert all(row["reason"] for row in rows)

@@ -507,7 +507,8 @@ unresolved members.
   lemma need, or a genuinely independent canonical family/standalone result.
   - [x] Band 1 — affine-cycle foundation: CC-R1, CC-R3, and CC-R5 are wholly
     subsumed by an expanded IA-R1 and need no independent canonical codes.
-  - [ ] Band 2 — obstruction classes, carry classes, and representatives.
+  - [x] Band 2 — RE-R1, RE-R2, RE-R4, and RE-R6 are wholly subsumed by
+    expanded IA-R1; RT-R5 is wholly subsumed by expanded IA-R2.
   - [ ] Band 3 — legal boundary, repayment, sheets, and representative carry.
   - [ ] Band 4 — mechanical-root and Green geometry.
   - [ ] Band 5 — four parallel refinement lanes.

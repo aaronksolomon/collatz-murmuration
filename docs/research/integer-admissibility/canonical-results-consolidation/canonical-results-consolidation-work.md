@@ -1111,3 +1111,21 @@ new top-level family or source-series connector is introduced. This pass
 fixes the governing compactness rule: descriptive clauses do not become
 decimal canonical results unless verified content survives complete
 full-statement subsumption.
+
+## Entry 50: Band 2 Obstruction And Representative Subsumption
+
+**Status: Band 2 complete 2026-07-24; five independent candidates removed by
+complete attachment to IA-R1 and IA-R2.**
+
+RE-R1, RE-R2, RE-R4, and RE-R6 become complete clauses of expanded IA-R1.
+They supply the physical obstruction and carry classes, integral triangular
+monodromy splitting, the coprime Knight ideal and finite-support relation
+lattices, and the exact class-realization diagram with its
+class-versus-representative boundary. These are realizations and scope of the
+same cyclic obstruction theorem, not separate canonical families.
+
+RT-R5 becomes the carry-completed representative clause of expanded IA-R2.
+Its exact boundary square and its sign, support, locality, and weighted-carry
+scope remain explicit. No source-series connector or independent decimal
+code is required. Bands 1 and 2 have now wholly subsumed eight of the 117
+initial independent candidates.

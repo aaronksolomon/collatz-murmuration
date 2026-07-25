@@ -3,8 +3,8 @@
 Date: 2026-07-24
 
 Status: reviewed unnumbered theoretical promotion queue; low-rank delta
-reconciled; Band 1 removes three candidates by complete IA-R1 subsumption;
-114 initial independent candidates remain unresolved
+reconciled; Bands 1 and 2 remove eight candidates by complete IA-R1/IA-R2
+subsumption; 109 initial independent candidates remain unresolved
 
 The unified provenance crosswalk initially identified 117 reviewed live
 results whose complete statements were neither absorbed equivalents nor
@@ -13,7 +13,9 @@ input population. Accepted attachment decisions are recorded separately in
 [`independent-result-attachment-decisions.csv`](./independent-result-attachment-decisions.csv)
 and remove a source result from the independent-code queue whenever an
 expanded master theorem recovers it completely. Band 1 removes CC-R1, CC-R3,
-and CC-R5 in this way, leaving 114 unresolved initial candidates.
+and CC-R5 in this way. Band 2 removes RE-R1, RE-R2, RE-R4, RE-R6, and RT-R5
+by complete attachment to IA-R1 or IA-R2, leaving 109 unresolved initial
+candidates.
 
 The earlier provisional IA-R8--IA-R28 allocation is withdrawn. The audited
 rank-zero and singleton-exclusion family from Wave 5 is likewise retained

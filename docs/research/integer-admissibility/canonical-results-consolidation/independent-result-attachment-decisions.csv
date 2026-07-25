@@ -2,3 +2,8 @@ source_result,audit_pass,outcome,canonical_target,independent_code_required,reas
 CC-R1,1,subsumed,IA-R1,no,Physical specialization of cyclic interval contraction gives the complete affine numerator formula
 CC-R3,1,subsumed,IA-R1,no,The full-period contraction with nonzero denominator gives the unique rational cyclic profile
 CC-R5,1,subsumed,IA-R1,no,The physical obstruction criterion plus the divided branch recurrence gives integrality propagation and prescribed parities
+RE-R1,2,subsumed,IA-R1,no,The cyclic obstruction carry class and scalar character are exact clauses of the master cyclic obstruction theorem
+RE-R2,2,subsumed,IA-R1,no,Integral triangular-monodromy splitting is an equivalent realization of the same scalar obstruction
+RE-R4,2,subsumed,IA-R1,no,The coprime Knight quotient ideal identity and finite-support relation lattice fit as the exact arithmetic-lattice clause of IA-R1
+RE-R6,2,subsumed,IA-R1,no,The class-level unification and representative boundary summarize the realizations and scope clauses already owned by IA-R1
+RT-R5,2,subsumed,IA-R2,no,Carry-completed representative transfer is the representative form of the legal transfer and boundary theorem
