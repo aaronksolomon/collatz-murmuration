@@ -565,7 +565,7 @@ L_0=L_u=0.
   necklace is a proper power and contradicts minimal-cycle primitivity. Hence
   $L=0$ cannot encode a least-period nontrivial positive integer cycle.
 
-- **All-row zero-bridge cycle exclusion (CRF-F7.1; manuscript LRX.1).** —
+- **All-row zero-bridge cycle exclusion (CRF-F7.1).** —
   *Proved from CRF-F6--CRF-F7 and affine fixed-point reduction.* For every row
   with $1\le u<n$ and $D=2^n-3^u>0$, the zero bridge is excluded without a
   least-period hypothesis on the displayed word. If
@@ -584,7 +584,8 @@ L_0=L_u=0.
   Source: [`constrained-rho-families-results.md`](integer-admissibility/constrained-rho-families/constrained-rho-families-results.md), CRF-F7.1.
   The manuscript's
   [`formal-derivation-exclusion.md`](integer-admissibility/manuscript/low-rank-extensions/formal-derivation-exclusion.md)
-  retains the alternative boundary-character derivation under label LRX.1.
+  retains an alternative boundary-character derivation under the canonical
+  theorem label.
 
 - **Explicit canonical-root low entry and singleton suffix (CRF-F8).** —
   *Proved from canonical rooted loss and SP-R1--SP-R5 plus SP-R9.* Fix $\alpha>0$ and an
@@ -1431,7 +1432,9 @@ L_0=L_u=0.
 - **Complete singleton-bridge exclusion (CRF-R45).** — *Proved conditional on the
   imported Barina basin.* CRF-R42 excludes all noncoprime singleton rows and CRF-R44
   excludes all coprime singleton rows. No legal singleton bridge can encode a
-  nontrivial positive integer Collatz cycle.
+  nontrivial positive integer Collatz cycle. Alternatively, CRF-R12,
+  CRF-R42, the Hercher--Bařina odd-count domain, and RBN-R9.5 give the same
+  conclusion through sparse repayment.
 
 - **Universal noncoprime geometric-cofactor gate (CRF-R46).** — *Proved.* For
   every legal bridge in a row with $d=\gcd(n,u)>1$, admissibility forces
@@ -2119,6 +2122,17 @@ Canonical source:
   The dual odd-coefficient statement gives the analogous $2$-adic span
   bound.
 
+- **Singleton sparse-repayment specialization (RBN-R8.6).** — *Proved for
+  admissible legal singletons on coprime positive-$D$ rows.* The three-term
+  boundary has a mechanically ordered zero run of length
+  $\ell_3\ge\lceil(u-3)/3\rceil$, and admissibility forces
+
+  ```math
+  \|B_Q\|_\infty\ge3^{\ell_3},
+  \qquad
+  \frac D{2^n}<4\cdot3^{-\ell_3}.
+  ```
+
 - **Row-uniform sparse-circuit inequality (RBN-R9).** — *Proved in the
   coprime IA strip for circuits whose every nonzero coefficient is a
   $3$-adic unit, using imported explicit two-logarithm estimates of Laurent
@@ -2132,6 +2146,19 @@ Canonical source:
   with the explicit Laurent constants stated in the source.  Gouillon's
   asymptotic refinement forces $s_Q=\Omega(u/\log u)$ for admissible CRF-R51
   height-one caps, whose nonzero coefficients are all $1$ or $-1$.
+
+- **Coprime singleton large-row exclusion (RBN-R9.5).** — *Proved using
+  Laurent's imported explicit two-logarithm theorem.* On a coprime row in
+  the strip $1\le u<n<2u$, every legal singleton satisfies
+
+  ```math
+  u>137{,}500{,}000{,}000
+  \Longrightarrow
+  D\nmid F(e_p).
+  ```
+
+  The proof specializes RBN-R8.6 and RBN-R9, then closes the displayed
+  threshold with exact rational logarithm bounds and a monotonicity estimate.
 
 - **Uniform two-Knight-cap exclusion (RBN-R10).** — *Row threshold proved
   using RBN-R9; its cycle-domain specialization additionally imports

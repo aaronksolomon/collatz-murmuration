@@ -236,6 +236,8 @@ D=2^n-3^u>0,
 the zero bridge $L=0$ encodes no nontrivial positive integer cycle. No
 least-period hypothesis is imposed on the displayed row or word.
 
+*By CRF-F6--CRF-F7 and affine reduction to the primitive coprime row.*
+
 **Proof.** Put $d=\gcd(n,u)$ and
 
 ```math
@@ -269,10 +271,10 @@ earlier, its parity word would make $v$ a proper power, so $v$ is the
 least-period representation. CRF-F7 excludes a nontrivial positive cycle
 with zero bridge at least period. Therefore $w_0$ cannot encode one. $\square$
 
-This is the results-file promotion of manuscript result LRX.1. The
-manuscript's boundary-character derivation supplies an alternative proof;
-the theorem above records the smaller dependency path and supersedes the
-least-period scope restriction of CRF-F7 for downstream use.
+The manuscript's boundary-character derivation supplies an alternative proof
+of this canonical theorem. The theorem above records the smaller dependency
+path and supersedes the least-period scope restriction of CRF-F7 for
+downstream use.
 
 ### CRF-F8 — Explicit canonical-root low entry and singleton suffix
 
@@ -881,6 +883,9 @@ attainable merely because it meets its congruence.
 
 **Status: Proved.**  If $L=e_p$ is a legal singleton bridge, then its rooted
 gap word is primitive.  Consequently its cyclic parity word is primitive.
+
+*By mechanical-word periodicity and the unique signed perturbation
+$-e_{p-1}+e_p$.*
 
 **Proof.**  Legality gives $a_{p-1}=1$, and CRF-R6 gives
 
@@ -3006,6 +3011,9 @@ D\nmid F(e_p)
 }
 ```
 
+*By the geometric-cofactor factorization and the $2$-$3$-smoothness of
+$\omega_p/2$.*
+
 **Derivation of the factorization.** Put $t=ju_0+s$, $0\le s<u_0$.
 Then
 
@@ -3289,10 +3297,21 @@ $\square$
 
 ### CRF-R45 — Complete singleton-bridge exclusion
 
-**Status: Proved conditional on the imported Barina $2^{71}$ basin.** CRF-R42
-excludes every noncoprime singleton exactly. CRF-R44 excludes every coprime
-singleton. Therefore no legal singleton bridge can encode a nontrivial
-positive integer Collatz cycle. $\square$
+**Status: Proved conditional on the imported Bařina $2^{71}$ basin.** No legal
+singleton bridge can encode a nontrivial positive integer Collatz cycle.
+
+*By CRF-R42 and CRF-R44; alternatively by CRF-R12, CRF-R42, RBN-R9.5,
+and the Hercher--Bařina odd-count domain.*
+
+**Proof.** CRF-R42 excludes every noncoprime singleton exactly. CRF-R44
+excludes every coprime singleton. $\square$
+
+**Alternative repayment proof.** CRF-R12 makes every legal singleton word
+primitive. CRF-R42 excludes the noncoprime rows. In the coprime case,
+Hercher's Corollary 29 and Bařina's verified-convergence limit give
+$u>1.375\times10^{11}$ for any hypothetical nontrivial cycle, while
+RBN-R9.5 excludes every coprime singleton above that threshold. This yields
+the same complete conclusion without creating a second theorem label.
 
 ### CRF-R46 — Universal noncoprime geometric-cofactor gate
 

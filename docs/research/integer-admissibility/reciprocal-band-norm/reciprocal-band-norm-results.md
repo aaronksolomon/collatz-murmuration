@@ -927,6 +927,37 @@ Combine this with (RBN-R8.2) and the cyclic pigeonhole bound for
 $\ell_3(Q)$.  The dual $W_3$ recurrence gives (RBN-R8.5) by the same
 argument with $2$ and $3$ interchanged. $\square$
 
+### RBN-R8.6 — Singleton sparse-repayment specialization
+
+**Status: Proved for every admissible legal singleton on a coprime
+positive-$D$ row in the strip $0<z<u$.** For $L=e_p$, put
+$Q=Q_{e_p}^{\partial}$ and let $\ell_3$ be the longest cyclic zero run in
+its mechanically ordered coefficient sequence. Then
+
+```math
+Q=2-X^{u-r_p}+X^{u-r_p-1},
+\qquad
+\ell_3\ge\left\lceil\frac{u-3}{3}\right\rceil,
+```
+
+and admissibility implies
+
+```math
+\boxed{
+\|B_Q\|_\infty\ge3^{\ell_3},
+\qquad
+\frac{D}{2^n}<4\cdot3^{-\ell_3}.}
+\tag{RBN-R8.6}
+```
+
+*By the three-term singleton boundary, cyclic pigeonhole, and
+RBN-R8.2--RBN-R8.3.*
+
+**Proof.** The displayed singleton boundary has three nonzero coefficients,
+each of absolute value at most $2$ and coprime to $3$. The three occupied
+positions leave $u-3$ zeros in three cyclic gaps, proving the bound on
+$\ell_3$. Apply RBN-R8.2 and RBN-R8.3 with $s_Q=3$ and $H_Q=2$. $\square$
+
 ## 10. RBN-R9 — Row-Uniform Sparse-Circuit Inequality
 
 **Status: Proved in the coprime IA strip $z\le u$ for admissible circuits
@@ -936,7 +967,7 @@ explicit two-logarithm theorem.**
 Put
 
 ```math
-\Lambda_{\mathrm{row}}=n\log2-u\log3>0,
+\mathcal L_{n,u}=n\log2-u\log3>0,
 \qquad
 c=1+\frac2{\log3}.
 ```
@@ -962,7 +993,7 @@ Every admissible $Q$ with $3\nmid q_r$ for every nonzero coefficient obeys
 Gouillon's explicit two-logarithm estimate also specializes to
 
 ```math
-\log\Lambda_{\mathrm{row}}
+\log\mathcal L_{n,u}
 \ge-C_G\max\{\log(cu)+3.1,1000\},
 \qquad
 C_G=7200(3.409+1.705)\log3<40{,}452.
@@ -980,26 +1011,116 @@ s_Q=\Omega\left(\frac{u}{\log u}\right).
 
 Apply Corollary 2 of Michel Laurent, “Linear forms in two logarithms and
 interpolation determinants II,” *Acta Arithmetica* 133 (2008), to
-$\Lambda_{\mathrm{row}}=n\log2-u\log3$.  Here the field degree is $1$,
+$\mathcal L_{n,u}=n\log2-u\log3$.  Here the field degree is $1$,
 $\log A_2=1$, $\log A_1=\log3$, and
 $b'=u+n/\log3\le cu$ because $n\le2u$.  It gives
-$\log\Lambda_{\mathrm{row}}\ge-\mathcal L_m(u)$.
+$\log\mathcal L_{n,u}\ge-\mathcal L_m(u)$.
 
 The coefficientwise $3$-adic-unit hypothesis is essential here: it is exactly
 the hypothesis used by RBN-R8 to obtain the repayment-span lower bound.  It is
 strictly stronger than content-primitivity, which only says that not all
 coefficients are divisible by $3$.
 
-Since $\delta=1-e^{-\Lambda_{\mathrm{row}}}$, put
+Since $\delta=1-e^{-\mathcal L_{n,u}}$, put
 $C=(2s_QH_Q/3)3^{-\ell_3(Q)}$.  RBN-R8 gives $\delta<C$.  If $C\ge1/2$,
 (RBN-R9.2) is immediate.  If $C<1/2$, then
-$\Lambda_{\mathrm{row}}=-\log(1-\delta)<2\delta<2C$; comparison with the
+$\mathcal L_{n,u}=-\log(1-\delta)<2\delta<2C$; comparison with the
 Laurent lower bound again gives (RBN-R9.2).
 
 Applying the same comparison with Gouillon's imported estimate gives
 (RBN-R9.3).  Every nonzero coefficient of an CRF-R51 height-one cap is $1$ or
 $-1$, so the RBN-R8 hypothesis holds and the cyclic support bound gives
 (RBN-R9.4). $\square$
+
+### RBN-R9.5 — Coprime singleton large-row exclusion
+
+**Status: Proved using Laurent's imported explicit two-logarithm theorem.**
+Let $1\le u<n<2u$, $\gcd(n,u)=1$, and $D=2^n-3^u>0$. If
+
+```math
+u>137{,}500{,}000{,}000,
+```
+
+then no legal singleton $e_p$ is integer admissible:
+
+```math
+\boxed{D\nmid F(e_p).}
+\tag{RBN-R9.5}
+```
+
+*By RBN-R8.6, RBN-R9.2 with Laurent's $C_2(10)=25.2$, and the exact
+threshold monotonicity estimate below.*
+
+**Proof.** If $D\mid F(e_p)$, RBN-R8.6 and RBN-R9.2 with
+$s_Q=3$, $H_Q=2$, $m=10$, and $C_2(10)=25.2$ give
+
+```math
+\frac{u-3}{3}\log3
+<
+\frac{126}{5}\log3
+\left[\max\{\log(cu)+0.38,10\}\right]^2
++\log8,
+\qquad
+c=1+\frac2{\log3}.
+```
+
+Put $U=137{,}500{,}000{,}000$ and
+$h(u)=\log(cu)+19/50$. The elementary bounds
+
+```math
+\frac23<\log2<\frac7{10},
+\qquad
+1<\log3,
+\qquad
+c<3,
+\qquad
+U>2^{15},
+\qquad
+3U<2^{39}
+```
+
+give $10<h(U)<28$. Hence the maximum above equals $h(u)$ for $u\ge U$.
+Define
+
+```math
+G(u)
+=\frac{u-3}{3}\log3
+-\frac{126}{5}\log3\,h(u)^2
+-\log8.
+```
+
+Because $\log8/\log3<2$,
+
+```math
+\frac{G(U)}{\log3}
+>
+\frac{U-3}{3}
+-\frac{126}{5}\,28^2
+-2
+>0.
+```
+
+Moreover $h(u)/u$ decreases for $u\ge U$, and
+
+```math
+\frac{252h(u)}{5u}
+\le
+\frac{252\cdot28}{5U}
+<\frac13.
+```
+
+Thus
+
+```math
+G'(u)
+=\frac{\log3}{3}
+-\frac{252\log3\,h(u)}{5u}
+>0
+\qquad(u\ge U).
+```
+
+Therefore $G(u)>0$ for $u>U$, contradicting the necessary strict inequality.
+$\square$
 
 The imported sources are Laurent,
 [*Linear forms in two logarithms and interpolation determinants II*](../../references/laurent-linear-forms-two-logarithms-interpolation-determinants-ii.pdf),
