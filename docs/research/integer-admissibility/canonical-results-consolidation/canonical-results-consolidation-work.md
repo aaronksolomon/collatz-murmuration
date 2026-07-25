@@ -915,3 +915,22 @@ L2-R11 wholly strengthen it.
 Coverage is now 286 of 308 theoretical labels. The live independent queue
 contains 106 statements, the historical register contains eleven entries,
 and no empirical result or new canonical number is admitted.
+
+## Entry 41: ABC Layer 2 Two-Arc Wave 27
+
+**Status: five-label dependency and minimality audit complete 2026-07-24;
+canonical families unnumbered.**
+
+Wave 27 disposes L2-R12--L2-R16. L2-R12--L2-R15 form
+`family:two-arc-green-factorization`; L2-R12 and L2-R13 retain the exact
+kernel and conditional good-sign factorization, while L2-R14--L2-R15
+compress as product/discrepancy translations. The unproved source-mass
+alignment remains outside the canonical theorem graph.
+
+L2-R16 moves to historical provenance because its operational offset makes
+the displayed minimizer law circular; the noncircular open formulation is
+handled separately at L2-R21.
+
+Coverage is now 291 of 308 theoretical labels. The live independent queue
+contains 108 statements, the historical register contains twelve entries,
+and no empirical result or new canonical number is admitted.

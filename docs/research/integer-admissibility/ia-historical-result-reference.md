@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: active historical-reference register; eleven entries through Wave 26
+Status: active historical-reference register; twelve entries through Wave 27
 
 This file lists verified results deliberately removed from the live canonical
 IA theorem set because they are useful only as historical or diagnostic
@@ -30,6 +30,7 @@ proved corollary of a canonical IA theorem, it must receive its own stable
 | SP-R23 | Proved sufficient selector exclusion under $D<M$, $LD\le M$, and nonzero remainder | Valid residue gate that closed no tested theorem-scope row, is not a primary route, and has no live IA dependency | [Selector arithmetic results](./selector-phase/selector-phase-arithmetic-results.md#sp-r23--ldm-sufficient-exclusion) |
 | L0.4 | Established ABC program handoff after the Layer 0 survivor-strip reduction | Workflow interpretation that adds no mathematical content beyond L0.1--L0.3 and is not a theorem dependency | [ABC Layer 0 results](./abc/layer0/abc-layer0-results.md#l04--program-interpretation) |
 | L2-R5 | Proved old-minimizer witness bound for the declared baseline/positive-defect profile comparison | Superseded proof-chain step wholly strengthened by L2-R6's exact decomposition and L2-R11's arbitrary-witness form | [ABC Layer 2 results](./abc/layer2/abc-layer2-results.md#l2-r5--old-minimizer-witness-bound) |
+| L2-R16 | Operational reflected-minimizer identity on the tested parent-anchor panels | Circular proof target superseded by L2-R21's noncircular reflected-boundary formulation; retained only as pattern provenance | [ABC Layer 2 results](./abc/layer2/abc-layer2-results.md#l2-r16--reflected-minimizer-law--theorem-target) |
 
 These results remain proved at their exact finite scopes and remain indexed in
 the repository theory-result index. Historical routing changes only their

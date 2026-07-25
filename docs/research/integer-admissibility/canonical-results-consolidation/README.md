@@ -159,6 +159,10 @@ targets only until their translation lemmas and compact proofs pass review.
   gate, Green-response, clearance, and witness dispositions.
 - [`wave-26-dependency-report.md`](./wave-26-dependency-report.md) — exact
   profile-response compression and superseded-witness routing.
+- [`wave-27-dispositions.csv`](./wave-27-dispositions.csv) — ABC Layer 2
+  two-arc, reflected-product, discrepancy, and circular-target dispositions.
+- [`wave-27-dependency-report.md`](./wave-27-dependency-report.md) —
+  conditional source-mass boundary and reflected-target routing.
 - [`../ia-canonical-conjectures.md`](../ia-canonical-conjectures.md) —
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.

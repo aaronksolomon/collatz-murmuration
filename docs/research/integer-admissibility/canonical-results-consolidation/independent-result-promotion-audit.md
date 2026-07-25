@@ -5,7 +5,7 @@ Date: 2026-07-24
 Status: reviewed unnumbered promotion queue; final family clustering and
 dependency-ordered numbering wait on complete theoretical coverage
 
-The unified provenance crosswalk identifies 106 reviewed live results whose
+The unified provenance crosswalk identifies 108 reviewed live results whose
 complete statements are neither absorbed equivalents nor proved corollaries
 of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
 this does not imply 68 new top-level result families. A result may become a
@@ -119,6 +119,8 @@ The dependency tier is provisional ordering metadata, not a theorem status:
 | L1-R11 | parent-anchor-endpoint-interface | 3 | cleared endpoint inequalities under explicit dominance | Active emission reduces to one exact integer slack without asserting the still-open dominance premise |
 | L1-R12 | parent-anchor-endpoint-interface | 3 | determinant-one parent segment | Exact parent-anchor transport factors the endpoint coefficient and separates its sign from the entrance offset |
 | L2-R6 | profile-clearance-obstruction | 3 | L2-R4; exact old/new minima; parent-anchor clearance | The exact three-term clearance decomposition separates linear response, tropical switching, and local drift without assuming favorable signs |
+| L2-R12 | two-arc-green-factorization | 3 | L2-R4 cyclic Green response | The moving repointed kernel splits into two exact arc factors with constant sign on each arc |
+| L2-R13 | two-arc-green-factorization | 3 | L2-R12; explicit good-sign and source-mass hypotheses | The exact positive two-mass factorization remains reusable while its unproved alignment premise stays visible |
 | CB-R3 | row-arithmetic-finite-bounds | 3 | AB-R8; CB-R2 | The direct AB analytic envelope is a reusable row-uniform inequality with explicit Diophantine dependence |
 | CB-R5 | row-arithmetic-finite-bounds | 3 | CB-R4 | The exact rational continued-fraction certificate is independently reproducible |
 | CB-R6 | row-arithmetic-finite-bounds | 3 | CB-R3; CB-R5 | The exact $2^{71}$ threshold theorem has a distinct declared finite top-row domain |
