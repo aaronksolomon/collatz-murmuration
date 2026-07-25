@@ -1028,3 +1028,28 @@ The named low-rank delta now covers CRF-F7.1, RBN-R8.6, and RBN-R9.5.
 The explicit theoretical population rises from 309 to 311, with coverage
 exactly 311 of 311 and zero unresolved headings. No new canonical family,
 empirical result, or top-level `IA-R*` number is introduced.
+
+## Entry 46: Theorem And Provenance Separation
+
+**Status: canonical-document cleanup complete 2026-07-24; organization and
+renumbering remain deferred.**
+
+`ia-canonical-results.md` is now restricted to definitions, exact scope,
+proved `IA-R*` statements, and their derivations. Construction history,
+source/status material, retained-companion registers, source maps, and the
+program-level open boundary move to the unified
+`ia-canonical-results-provenance.md` companion. The generated
+`canonical-provenance-crosswalk.md` remains the authoritative row-level
+forward and reverse map.
+
+The theorem file no longer carries source theorem codes or administrative
+survey narrative. Its prose is unwrapped, and a focused cleanliness test
+guards the allowed section structure, source-label exclusion, and line
+format. The reusable Markdown unwrapping tool preserves fenced blocks,
+tables, and list structure.
+
+The low-rank delta is recorded under descriptive filenames rather than an
+LRX theorem namespace. CRF-F7.1, RBN-R8.6, and RBN-R9.5 remain the stable
+source labels, the inventory remains exactly 311 of 311, and CRF-R45 remains
+the sole complete singleton exclusion theorem with the repayment/Laurent
+route recorded only as an alternative proof.

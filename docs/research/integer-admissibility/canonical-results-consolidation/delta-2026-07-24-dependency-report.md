@@ -54,7 +54,7 @@ changes.
 The strengthened all-row LRX.1 zero-bridge exclusion was intentionally
 deferred from this source commit. It is now promoted as CRF-F7.1 and audited
 in
-[`delta-2026-07-24-lrx1-dependency-report.md`](./delta-2026-07-24-lrx1-dependency-report.md).
+[`delta-2026-07-24-low-rank-dependency-report.md`](./delta-2026-07-24-low-rank-dependency-report.md).
 
 ## Exact Boundary
 

@@ -1,42 +1,6 @@
 # Integer Admissibility Canonical Results
 
-Date: 2026-07-22
-
-Status: active partial canonical results draft; IA-R1--IA-R6 are proved on
-the reviewed pilot and first four wave scopes; the repository-wide IA result
-survey is incomplete
-
-This file follows
-[`results-file-standard.md`](../results-file-standard.md), including its
-stable-label, status, scope, derivation, and reusable named-subresult rules.
-It is a consolidation layer above the permanent source results files, not a
-replacement for them. A source theorem retains authority for its original
-statement and hypotheses.
-
-This file contains only theoretically proved, imported proved, or exact
-computer-assisted proved claims. Conjectures and other unproved positive
-claims are maintained separately in
-[`ia-canonical-conjectures.md`](./ia-canonical-conjectures.md) and are not
-available as theorem dependencies. Exact statements that a proved theorem
-does not establish an open consequence may remain here as scope boundaries.
-
-The current draft covers the completed 37-label pilot recorded in
-[`canonical-results-consolidation/pilot-audit-report.md`](./canonical-results-consolidation/pilot-audit-report.md)
-and the nineteen-label live-dependency wave recorded in
-[`canonical-results-consolidation/wave-1-dependency-report.md`](./canonical-results-consolidation/wave-1-dependency-report.md).
-The four-label arithmetic-obstruction wave is recorded in
-[`canonical-results-consolidation/wave-2-dependency-report.md`](./canonical-results-consolidation/wave-2-dependency-report.md).
-The thirteen-label closure wave and its reciprocal minimality audit are
-recorded in
-[`canonical-results-consolidation/wave-3-dependency-report.md`](./canonical-results-consolidation/wave-3-dependency-report.md)
-and
-[`canonical-results-consolidation/wave-3-minimality-audit.md`](./canonical-results-consolidation/wave-3-minimality-audit.md).
-The noncoprime CRF wave is recorded in
-[`canonical-results-consolidation/wave-4-dependency-report.md`](./canonical-results-consolidation/wave-4-dependency-report.md).
-Results outside those audits have not been declared noncanonical; they enter
-in later dependency-ordered survey waves.
-
-## 1. Setting And Canonical Coordinates
+## Definitions And Scope
 
 Fix integers
 
@@ -72,8 +36,7 @@ D_0=\mathsf U-\mathsf V,
 S_d=\frac{\mathsf U^d-\mathsf V^d}{\mathsf U-\mathsf V}.
 ```
 
-Thus $D=D_0S_d$. Choose $c,k\in\mathbb Z$ with
-$cu_0+kz_0=1$, and define the sheet ring and transfer element
+Thus $D=D_0S_d$. Choose $c,k\in\mathbb Z$ with $cu_0+kz_0=1$, and define the sheet ring and transfer element
 
 ```math
 \mathscr K_d
@@ -94,37 +57,13 @@ The canonical coordinate order is:
 \text{Knight or sheet order}.
 ```
 
-Every map between these orders is explicit in
-[`pilot-translation-audit.md`](./canonical-results-consolidation/pilot-translation-audit.md).
-In particular, no proof below uses an implicit cyclic reversal or root change.
+No coordinate-order change, cyclic reversal, or root change is implicit.
 
-## 2. Imported Proved Foundations
+## IA-R1 — Cyclic Transfer And Obstruction
 
-The following source files are imported under their exact local hypotheses:
+**Status: Proved.**
 
-- [Resonant Extension](./resonant-extension/resonant-extension-results.md):
-  RE-R1--RE-R6;
-- [Resonant Transfer](./resonant-transfer/resonant-transfer-results.md):
-  RT-R1--RT-R14 and the proved RT-R15.1--RT-R15.5 identity, including
-  RT-R7.7--RT-R7.9;
-- [Constrained Rho Families](./constrained-rho-families/constrained-rho-families-results.md):
-  CRF-R6, CRF-R6a, CRF-R8, CRF-R35, CRF-R42, CRF-R46--CRF-R50, and CRF-R53;
-- [Reciprocal Band And Norm](./reciprocal-band-norm/reciprocal-band-norm-results.md):
-  RBN-R7, RBN-R9.3, and RBN-R12d; and
-- [Central Bridge](./central-bridge/central-bridge-results.md): CBR-R2--CBR-R4,
-  CBR-R5--CBR-R15, CBR-R16.1--CBR-R17.6, CBR-R18.1--CBR-R19.4, and CBR-C2
-  on its exact finite domain.
-
-CBR-R13.5 supplies the geometric span weights and amplitude cap for the
-quantitative CBR pin corollaries. RT-R5 imports WU-R4. These dependencies
-remain visible rather than being hidden inside a canonical statement.
-
-## 3. IA-R1 — Cyclic Transfer And Obstruction
-
-**Status: Proved from RT-R1--RT-R2 and translation lemmas T1, T2, and T7.**
-
-Let $m\ge1$, let $A_i$ be positive powers of $2$, let $B_i$ be positive
-powers of $3$, and consider
+Let $m\ge1$, let $A_i$ be positive powers of $2$, let $B_i$ be positive powers of $3$, and consider
 
 ```math
 A_iy_{i+1}-B_iy_i=q_i,
@@ -132,8 +71,7 @@ A_iy_{i+1}-B_iy_i=q_i,
 \tag{IA-R1.1}
 ```
 
-Write $A=\prod_iA_i$, $B=\prod_iB_i$, and assume $A\ne B$. For a directed
-interval $I=[r,s)$, put
+Write $A=\prod_iA_i$, $B=\prod_iB_i$, and assume $A\ne B$. For a directed interval $I=[r,s)$, put
 
 ```math
 \Theta_I(q)
@@ -149,8 +87,7 @@ Then
 \tag{IA-R1.2}
 ```
 
-interval contraction is associative, and the cyclic matrix $C$ of
-(IA-R1.1) satisfies
+interval contraction is associative, and the cyclic matrix $C$ of (IA-R1.1) satisfies
 
 ```math
 \boxed{
@@ -161,8 +98,7 @@ interval contraction is associative, and the cyclic matrix $C$ of
 \tag{IA-R1.3}
 ```
 
-For a positive-$D$ Collatz row, the temporal mechanical circuit has
-$A=2^n$ and $B=3^u$. The unimodular temporal-to-sheet map $\Psi_d$ satisfies
+For a positive-$D$ Collatz row, the temporal mechanical circuit has $A=2^n$ and $B=3^u$. The unimodular temporal-to-sheet map $\Psi_d$ satisfies
 
 ```math
 \boxed{h\Psi_d(v)=\Psi_d(\mathcal G_av),}
@@ -181,7 +117,7 @@ and
 \tag{IA-R1.5}
 ```
 
-When $d=1$, this quotient is exactly the RE-R4 Knight quotient:
+When $d=1$, this quotient is exactly the Knight quotient:
 
 ```math
 \boxed{
@@ -193,17 +129,9 @@ When $d=1$, this quotient is exactly the RE-R4 Knight quotient:
 
 ### Proof
 
-Multiply the equation at $j$ by the earlier $A_i$ and later $B_i$ products
-in $\Theta_I$; all interior terms cancel, proving (IA-R1.2) and associativity.
-The cyclic determinant has only the all-$A_i$ and all-$B_i$ permutations.
-Every proper determinantal divisor is one because suitable proper minors are
-respectively powers of two and powers of three. This proves (IA-R1.3).
+Multiply the equation at $j$ by the earlier $A_i$ and later $B_i$ products in $\Theta_I$; all interior terms cancel, proving (IA-R1.2) and associativity. The cyclic determinant has only the all-$A_i$ and all-$B_i$ permutations. Every proper determinantal divisor is one because suitable proper minors are respectively powers of two and powers of three. This proves (IA-R1.3).
 
-RT-R2 constructs a permutation monomial basis of $\mathscr K_d$ in which
-multiplication by $h$ is $\mathcal G_a$, giving (IA-R1.4). Evaluation at the
-RT scalar character is a surjection onto $\mathbb Z/D\mathbb Z$, while the
-determinant of $m_h$ has absolute value $D$; equal finite orders give
-(IA-R1.5). If $d=1$, then $S=1$, $Y^u=2$, and
+In the permutation monomial basis of $\mathscr K_d$, multiplication by $h$ is $\mathcal G_a$, giving (IA-R1.4). Evaluation at the scalar character is a surjection onto $\mathbb Z/D\mathbb Z$, while the determinant of $m_h$ has absolute value $D$; equal finite orders give (IA-R1.5). If $d=1$, then $S=1$, $Y^u=2$, and
 
 ```math
 Y^n-3=Y^{u+z}-3\equiv2Y^z-3=h\pmod{Y^u-2},
@@ -211,28 +139,11 @@ Y^n-3=Y^{u+z}-3\equiv2Y^z-3=h\pmod{Y^u-2},
 
 which proves (IA-R1.6). $\square$
 
-### Canonical companions retained unchanged
+## IA-R2 — Legal Transfer, Boundary, And Green Geometry
 
-- **RE-R1 — Imported proved.** All-rooted-word obstruction and canonical
-  bounded carry representative.
-- **RE-R2 — Imported proved.** Filtered integral monodromy splitting and its
-  unique unipotent splitting parameter.
-- **RE-R4 — Imported proved.** Finite-support arithmetic relation lattices
-  and their legal-realization boundary.
-- **RE-R6 — Imported proved.** Exact class-level unification and the explicit
-  class-versus-representative boundary.
+**Status: Proved.**
 
-These statements remain canonical because (IA-R1.5) alone does not preserve
-bounded carry, filtered splitting, legality, support, locality, or norm data.
-
-## 4. IA-R2 — Legal Transfer, Boundary, And Green Geometry
-
-**Status: Proved from RE-R3, RE-R5, RT-R4, RT-R8, CRF-R35, CRF-R47,
-CRF-R50, and translation lemmas T2--T5 and T8--T9.**
-
-Let $L=(L_t)_{t\bmod u}$ be a legal canonical bridge rooted at an odd step,
-let $\boldsymbol\gamma=(\gamma_t)_t$ be its zero-gap word, and let $a_t$ be
-the mechanical increment word. With
+Let $L=(L_t)_{t\bmod u}$ be a legal canonical bridge rooted at an odd step, let $\boldsymbol\gamma=(\gamma_t)_t$ be its zero-gap word, and let $a_t$ be the mechanical increment word. With
 
 ```math
 D_L=\operatorname{diag}(2^{L_t}),
@@ -256,10 +167,9 @@ If $\mathcal G_a\alpha=\mathbf1$, then
 \tag{IA-R2.2}
 ```
 
-which is the CRF-R35 mechanical Green equation.
+which is the mechanical Green equation.
 
-On a coprime row, let $r_t=tz\bmod u$ and let $H_{r_t}=L_t$. The lifted
-height $\mathfrak h_t=nt-uj_t$ satisfies
+On a coprime row, let $r_t=tz\bmod u$ and let $H_{r_t}=L_t$. The lifted height $\mathfrak h_t=nt-uj_t$ satisfies
 
 ```math
 \boxed{
@@ -310,16 +220,14 @@ and a pair $(P,Q)$ is a boundary pair exactly when
 \tag{IA-R2.7}
 ```
 
-When $d=1$, $Q_S=0$, and the inner boundary class is the class of the CBR
-polynomial
+When $d=1$, $Q_S=0$, and the inner boundary class is the class of the CBR polynomial
 
 ```math
 Q_L^\partial=(Y-1)\mathcal V_L-d_0(Y^u-2).
 \tag{IA-R2.8}
 ```
 
-On the CRF-R48 concatenated reduced-block domain, the sheet boundary has
-temporal coefficients and weighted trace
+On the concatenated reduced-block domain, the sheet boundary has temporal coefficients and weighted trace
 
 ```math
 \boxed{
@@ -372,60 +280,21 @@ The rooted loss has the exact laminar coarea decomposition
 \tag{IA-R2.11}
 ```
 
-Every superlevel set is a disjoint union of ordinary intervals. A unit
-interval $[p,q)$ changes the mechanical gap word only at its two endpoints,
-so (IA-R2.11) is an exact additive syndrome of legal laminar interval tokens.
+Every superlevel set is a disjoint union of ordinary intervals. A unit interval $[p,q)$ changes the mechanical gap word only at its two endpoints, so (IA-R2.11) is an exact additive syndrome of legal laminar interval tokens.
 
 ### Proof
 
-The bridge identity $\gamma_t=a_t+L_t-L_{t+1}$ gives (IA-R2.1) by direct
-substitution; subtracting from $\mathcal G_a\alpha=\mathbf1$ gives
-(IA-R2.2). Bridge reconstruction gives
-$j_t=\lfloor tn/u\rfloor-L_t$, hence
-$nt-uj_t=r_t+uL_t$ and (IA-R2.3). Evaluation using $\gamma^u=2$ and
-$\gamma^n=3$ gives (IA-R2.4). Multiplying each constant run by
-$1-Y^{-1}$ telescopes to its two endpoints, proving (IA-R2.5); the closing
-endpoint is included before equal exponents are collected.
+The bridge identity $\gamma_t=a_t+L_t-L_{t+1}$ gives (IA-R2.1) by direct substitution; subtracting from $\mathcal G_a\alpha=\mathbf1$ gives (IA-R2.2). Bridge reconstruction gives $j_t=\lfloor tn/u\rfloor-L_t$, hence $nt-uj_t=r_t+uL_t$ and (IA-R2.3). Evaluation using $\gamma^u=2$ and $\gamma^n=3$ gives (IA-R2.4). Multiplying each constant run by $1-Y^{-1}$ telescopes to its two endpoints, proving (IA-R2.5); the closing endpoint is included before equal exponents are collected.
 
-The sheet relation gives
-$J_Y(Y-1)-2J_S(S-1)=1$, which proves (IA-R2.6). The same Bézout identity
-splits the two-term boundary complex and yields (IA-R2.7). At $d=1$, T4 and
-CBR-R2.14 give (IA-R2.8). Finally, multiplication by $S-1$ is the cyclic
-block difference in temporal coordinates; pairing it with the reduced
-mechanical weights proves (IA-R2.9).
+The sheet relation gives $J_Y(Y-1)-2J_S(S-1)=1$, which proves (IA-R2.6). The same Bézout identity splits the two-term boundary complex and yields (IA-R2.7). At $d=1$, the inverse-boundary identity gives (IA-R2.8). Finally, multiplication by $S-1$ is the cyclic block difference in temporal coordinates; pairing it with the reduced mechanical weights proves (IA-R2.9).
 
-Taking first differences of
-$P(t)=\lfloor tz/u\rfloor-L_t$ proves (IA-R2.10a); nonnegative gaps are
-equivalent to the step inequality in (IA-R2.10), and nonnegative $L$ is
-equivalent to maximum rooting. Expanding
-$1-2^{-L_t}=\sum_{h=1}^{L_t}2^{-h}$ and interchanging the finite sums proves
-(IA-R2.11). The endpoint statement follows by taking first differences of a
-unit interval. $\square$
+Taking first differences of $P(t)=\lfloor tz/u\rfloor-L_t$ proves (IA-R2.10a); nonnegative gaps are equivalent to the step inequality in (IA-R2.10), and nonnegative $L$ is equivalent to maximum rooting. Expanding $1-2^{-L_t}=\sum_{h=1}^{L_t}2^{-h}$ and interchanging the finite sums proves (IA-R2.11). The endpoint statement follows by taking first differences of a unit interval. $\square$
 
-### Canonical companions retained unchanged
+The signed boundary pair reconstructs $V$ but does not make either component a positive or legal source independently.
 
-- **CBR-R2 — Imported proved.** Degree-$<u$ boundary reconstruction, legality
-  decoder, valuation formulas, and primitive content.
-- **CBR-R3 — Imported proved.** Nested legal layers, coarea, Green pairing,
-  and two exact boundary ledgers.
-- **CRF-R48 — Imported proved.** Full legal concatenation, block loss, and
-  Fourier decomposition, rather than only its cyclic derivative.
-- **RT-R5 — Imported proved from WU-R4 and RT-R2.** Carry-completed
-  representative transfer with its sign, support, and locality boundary.
-- **CRF-R6 and CRF-R8 — Imported proved.** Equations IA-R2.10--IA-R2.11
-  retain their exact legal-language and laminar-token conclusions.
-- **CRF-R6a — Imported proved.** On coprime rows the maximum-walk odd root is
-  unique, so no maximum-plateau tie-break is needed. Noncoprime canonical
-  rooting retains its separate tie-break.
+## IA-R3 — Integral Repayment And Noncoprime Sheets
 
-The signed boundary pair reconstructs $V$ but does not make either component
-a positive or legal source independently.
-
-## 5. IA-R3 — Integral Repayment And Noncoprime Sheets
-
-**Status: Proved from RT-R3, RT-R4, RT-R6, RT-R9, RT-R12--RT-R14, CRF-R42,
-CRF-R46, CRF-R48--CRF-R49, CRF-R53, RBN-R7, IA-R2.9--IA-R2.11, and
-negative translation T10.**
+**Status: Proved.**
 
 Put $A=2S^cY^{z_0}$ and define
 
@@ -461,8 +330,7 @@ U=WV/D.}
 \tag{IA-R3.2}
 ```
 
-Repayment is equivalent to simultaneous integral repayment of the compatible
-boundaries:
+Repayment is equivalent to simultaneous integral repayment of the compatible boundaries:
 
 ```math
 \boxed{
@@ -493,8 +361,7 @@ It splits exactly when
 \tag{IA-R3.5}
 ```
 
-When $d=1$, put $f=Y^u-2$ and $h=2Y^z-3$. For
-$Q\in\mathbb Z[Y]_{<u}$,
+When $d=1$, put $f=Y^u-2$ and $h=2Y^z-3$. For $Q\in\mathbb Z[Y]_{<u}$,
 
 ```math
 \boxed{
@@ -534,9 +401,7 @@ S_d\mid\Theta(\boldsymbol\delta)
 \tag{IA-R3.8}
 ```
 
-Its only ambiguity is
-$\mathbf r\mapsto\mathbf r+k\mathbf1$,
-$q\mapsto q-D_0k$. Every representation satisfies
+Its only ambiguity is $\mathbf r\mapsto\mathbf r+k\mathbf1$, $q\mapsto q-D_0k$. Every representation satisfies
 
 ```math
 \boxed{
@@ -553,14 +418,9 @@ If $\mathbf r$ is nonconstant, then
 \tag{IA-R3.10}
 ```
 
-Equality holds exactly when a gauge shift makes
-$\mathbf r=\mathbf1_A$ for a nonempty proper cyclic sheet set $A$; the
-nonconstant defect values are $\mathsf U$ at entrances, $D_0$ inside,
-$-\mathsf V$ at exits, and zero outside.
+Equality holds exactly when a gauge shift makes $\mathbf r=\mathbf1_A$ for a nonempty proper cyclic sheet set $A$; the nonconstant defect values are $\mathsf U$ at entrances, $D_0$ inside, $-\mathsf V$ at exits, and zero outside.
 
-In the IA-R2.9 concatenated legal-block domain, put
-$B_j=-2^M(\delta_{j+1}-\delta_j)$, with $S$ acting as the cyclic sheet
-shift. Then
+In the IA-R2.9 concatenated legal-block domain, put $B_j=-2^M(\delta_{j+1}-\delta_j)$, with $S$ acting as the cyclic sheet shift. Then
 
 ```math
 \boxed{
@@ -572,8 +432,7 @@ shift. Then
 \tag{IA-R3.11}
 ```
 
-If $\mathbf r$ is nonconstant, some nonempty proper superlevel set $A$
-satisfies
+If $\mathbf r$ is nonconstant, some nonempty proper superlevel set $A$ satisfies
 
 ```math
 \langle\boldsymbol\delta,\nabla\mathbf1_A\rangle
@@ -604,10 +463,7 @@ Every cofactor-admissible legal loss vector has
 \tag{IA-R3.13}
 ```
 
-Put
-$\chi_{\mathrm{sh}}(K)=[\mathsf U^{-1}\Delta_0(K)]_{D_0}$. If
-$4C_H^{\mathrm{sh}}<D_0$, centered code differences recover the carries
-uniquely: with
+Put $\chi_{\mathrm{sh}}(K)=[\mathsf U^{-1}\Delta_0(K)]_{D_0}$. If $4C_H^{\mathrm{sh}}<D_0$, centered code differences recover the carries uniquely: with
 
 ```math
 h_j=\operatorname{cent}_{D_0}
@@ -646,8 +502,7 @@ q_j=\Delta_0(K^{(j)})
 \tag{IA-R3.16}
 ```
 
-For the least cylinder pair $(R(K),H(K))$ and
-$\tau(K)=H(K)-R(K)$,
+For the least cylinder pair $(R(K),H(K))$ and $\tau(K)=H(K)-R(K)$,
 
 ```math
 \boxed{
@@ -665,28 +520,23 @@ Write the integral lifts of the least cylinder pairs as
 \widehat H_j=H_j+\mathsf V k_j.
 ```
 
-The cofactor class vanishes exactly when some $a\in\mathbb Z$ gives constant
-seams
+The cofactor class vanishes exactly when some $a\in\mathbb Z$ gives constant seams
 
 ```math
 \boxed{\widehat H_j-\widehat R_{j+1}=a\qquad(j\bmod d).}
 \tag{IA-R3.18}
 ```
 
-A common lift-gauge shift sends $a\mapsto a-D_0t$. The full integer
-obstruction vanishes exactly when
+A common lift-gauge shift sends $a\mapsto a-D_0t$. The full integer obstruction vanishes exactly when
 
 ```math
 \boxed{a\equiv0\pmod{D_0},}
 \tag{IA-R3.19}
 ```
 
-in which case a common gauge gives exact cyclic gluing
-$\widehat H_j=\widehat R_{j+1}$.
+in which case a common gauge gives exact cyclic gluing $\widehat H_j=\widehat R_{j+1}$.
 
-For IA-R3.20--IA-R3.23 assume additionally that $z_0<u_0$, the condition used
-by the RT-R13 legal-quantization branch. Every maximum-walk legal reduced
-block then begins with parity bits `11`, hence
+For IA-R3.20--IA-R3.23 assume additionally that $z_0<u_0$. Every maximum-walk legal reduced block then begins with parity bits `11`, hence
 
 ```math
 \boxed{
@@ -710,8 +560,7 @@ Combining (IA-R3.9) with this quantization gives the exact alternative
 \tag{IA-R3.21}
 ```
 
-For height cap $H$, every legal bridge is bounded coordinatewise by the legal
-bridge
+For height cap $H$, every legal bridge is bounded coordinatewise by the legal bridge
 
 ```math
 K_t^{\max,H}
@@ -742,13 +591,9 @@ B_H^{\mathrm{leg}}<4(\mathsf U+\mathsf V)
 \tag{IA-R3.23}
 ```
 
-Exact formula evaluation on reduced closest positive rows gives first
-survivors $(78,49)$ for $H=2$, $(73,46)$ for $H=3$, and $(65,41)$ for
-$H=4$ or unrestricted height. At $(78,49)$ the carry alphabet is
-$\{-4,0,4\}$.
+Exact formula evaluation on reduced closest positive rows gives first survivors $(78,49)$ for $H=2$, $(73,46)$ for $H=3$, and $(65,41)$ for $H=4$ or unrestricted height. At $(78,49)$ the carry alphabet is $\{-4,0,4\}$.
 
-Under full integer gluing, the positive block-boundary orbit
-$x_j=R_j+\mathsf U k_j$ satisfies
+Under full integer gluing, the positive block-boundary orbit $x_j=R_j+\mathsf U k_j$ satisfies
 
 ```math
 \boxed{
@@ -760,7 +605,7 @@ x_j<\frac{\mathsf U^2}{D_0}.
 \tag{IA-R3.24}
 ```
 
-Using the imported verification below $2^{71}$,
+Every positive integer below $2^{71}$ reaches the trivial cycle. Consequently,
 
 ```math
 \boxed{
@@ -771,9 +616,7 @@ Using the imported verification below $2^{71}$,
 \tag{IA-R3.25}
 ```
 
-The first reduced closest row where this ceiling exceeds the verified basin
-is $(65,41)$, where
-$\log_2(\mathsf U^2/D_0)=71.4551448\ldots$.
+The first reduced closest row where this ceiling exceeds the verified basin is $(65,41)$, where $\log_2(\mathsf U^2/D_0)=71.4551448\ldots$.
 
 Finally, if distinct legal blocks $K,K'$ first differ at phase $p$, then
 
@@ -797,9 +640,7 @@ p<
 \tag{IA-R3.27}
 ```
 
-Under full gluing, states
-$(K,k)$ with
-$0\le k\le\lfloor(\mathsf V-1)/D_0\rfloor$ form a finite set, and
+Under full gluing, states $(K,k)$ with $0\le k\le\lfloor(\mathsf V-1)/D_0\rfloor$ form a finite set, and
 
 ```math
 \boxed{
@@ -810,14 +651,11 @@ k'=\left\lfloor\frac{H(K)+\mathsf V k}{\mathsf U}\right\rfloor.
 \tag{IA-R3.28}
 ```
 
-The residue of $R(K')$ modulo $\mathsf U$ is forced by the first equation.
-Cylinder uniqueness therefore makes (IA-R3.28) a deterministic finite
-partial map, not an exclusion of its nontrivial directed cycles.
+The residue of $R(K')$ modulo $\mathsf U$ is forced by the first equation. Cylinder uniqueness therefore makes (IA-R3.28) a deterministic finite partial map, not an exclusion of its nontrivial directed cycles.
 
 ### Universal cofactor and cyclotomic gates
 
-Let $M_{u,z}$ be the mechanical numerator and, for a legal canonical bridge
-$L$ on a noncoprime row, put
+Let $M_{u,z}$ be the mechanical numerator and, for a legal canonical bridge $L$ on a noncoprime row, put
 
 ```math
 \Delta(L)=M_{u,z}-F(L)\in\mathbb Z_{\ge0}.
@@ -844,8 +682,7 @@ For a legal singleton $e_p$,
 \Delta(e_p)=\frac{\omega_p}{2}.
 ```
 
-Since $S_d>1$, $\gcd(S_d,6)=1$, and $\omega_p/2$ is a positive
-$2$-$3$ monomial,
+Since $S_d>1$, $\gcd(S_d,6)=1$, and $\omega_p/2$ is a positive $2$-$3$ monomial,
 
 ```math
 \boxed{
@@ -857,10 +694,7 @@ D\nmid F(e_p)
 \tag{IA-R3.30}
 ```
 
-Now retain the CRF-R48 concatenated reduced-block domain. Let $K$ be any
-legal reduced bridge for which $K+e_p$ is legal. Form $L$ by using $K+e_p$
-in the blocks indexed by a nonempty proper subset
-$E\subsetneq\{0,\ldots,d-1\}$ and $K$ elsewhere. With
+On the concatenated reduced-block domain, let $K$ be any legal reduced bridge for which $K+e_p$ is legal. Form $L$ by using $K+e_p$ in the blocks indexed by a nonempty proper subset $E\subsetneq\{0,\ldots,d-1\}$ and $K$ elsewhere. With
 
 ```math
 \delta
@@ -881,11 +715,9 @@ S_d\nmid\Delta(L).
 \tag{IA-R3.31}
 ```
 
-Consequently $D\nmid F(L)$. The background and the number of defective
-blocks are unrestricted; the proper-subset and common-unit-defect hypotheses
-are essential.
+Consequently $D\nmid F(L)$. The background and the number of defective blocks are unrestricted; the proper-subset and common-unit-defect hypotheses are essential.
 
-For a general CRF-R48 defect polynomial
+For a general defect polynomial
 
 ```math
 f(Y)=\sum_{j=0}^{d-1}\delta_jY^j,
@@ -915,8 +747,7 @@ and cofactor closure implies, for every $e\mid d$ with $e>1$,
 \tag{IA-R3.32}
 ```
 
-If exactly two defect coefficients $\delta_i,\delta_j$ are nonzero units
-modulo $S_d$, with $i<j$ and
+If exactly two defect coefficients $\delta_i,\delta_j$ are nonzero units modulo $S_d$, with $i<j$ and
 
 ```math
 q=\frac d{\gcd(d,j-i)},
@@ -931,10 +762,7 @@ S_d\mid\delta_j^q-(-1)^q\delta_i^q.
 \tag{IA-R3.33}
 ```
 
-Equations (IA-R3.32)--(IA-R3.33) are necessary gates. A zero component
-resultant is an exact cyclotomic cancellation pattern, not an exclusion, and
-divisibility of a nonzero resultant is not sufficient for legal
-admissibility.
+Equations (IA-R3.32)--(IA-R3.33) are necessary gates. A zero component resultant is an exact cyclotomic cancellation pattern, not an exclusion, and divisibility of a nonzero resultant is not sufficient for legal admissibility.
 
 ### Proof
 
@@ -946,87 +774,25 @@ hW_{\mathrm{in}}=\mathsf U S-\mathsf V,
 (\mathsf U S-\mathsf V)W_{\mathrm{out}}=D,
 ```
 
-and hence (IA-R3.1). If $hU=V$, then $WV=DU$. Conversely, if $WV=DZ$,
-multiplication by $h$ gives $DV=DhZ$; torsion-freeness of $\mathscr K_d$
-gives $V=hZ$, proving (IA-R3.2). Commutativity gives the forward direction
-of (IA-R3.3). In the reverse direction, injectivity of multiplication by $h$
-makes the two repayments curl-free, and IA-R2.6 reconstructs $U$.
+and hence (IA-R3.1). If $hU=V$, then $WV=DU$. Conversely, if $WV=DZ$, multiplication by $h$ gives $DV=DhZ$; torsion-freeness of $\mathscr K_d$ gives $V=hZ$, proving (IA-R3.2). Commutativity gives the forward direction of (IA-R3.3). In the reverse direction, injectivity of multiplication by $h$ makes the two repayments curl-free, and IA-R2.6 reconstructs $U$.
 
-RT-R6 applies augmentation $S\mapsto1$ to the outer sheet circuit. Its
-kernel is cyclic of order $S_d$ and its target is cyclic of order $D_0$,
-which proves (IA-R3.4); the standard cyclic-extension criterion gives
-(IA-R3.5). At $d=1$, IA-R1.6 identifies evaluation at $\gamma$ with the
-quotient by $h$, proving (IA-R3.6). Multiplying by the geometric cofactor and
-using $hW_{\mathrm{in}}=D$ proves (IA-R3.7).
+Apply augmentation $S\mapsto1$ to the outer sheet circuit. Its kernel is cyclic of order $S_d$ and its target is cyclic of order $D_0$, which proves (IA-R3.4); the standard cyclic-extension criterion gives (IA-R3.5). At $d=1$, IA-R1.6 identifies evaluation at $\gamma$ with the quotient by $h$, proving (IA-R3.6). Multiplying by the geometric cofactor and using $hW_{\mathrm{in}}=D$ proves (IA-R3.7).
 
-RT-R9.1 integrates the RT-R6 sheet carries to prove (IA-R3.8) and its exact
-gauge ambiguity. Expanding
-$\langle\mathcal T_d\mathbf r,\nabla\mathbf r\rangle$ proves (IA-R3.9);
-integer coarea gives (IA-R3.10), its equality classification, and the
-superlevel chord (IA-R3.12). IA-R2.9 and cyclic summation by parts give
-(IA-R3.11). The height envelope bounds the RT-R6 weighted averages and hence
-the carries in (IA-R3.13). Reduction modulo $D_0$, centered decoding,
-zero-sum integration, and the constant-intercept test prove
-(IA-R3.14)--(IA-R3.17).
+Integrating the sheet carries proves (IA-R3.8) and its exact gauge ambiguity. Expanding $\langle\mathcal T_d\mathbf r,\nabla\mathbf r\rangle$ proves (IA-R3.9); integer coarea gives (IA-R3.10), its equality classification, and the superlevel chord (IA-R3.12). IA-R2.9 and cyclic summation by parts give (IA-R3.11). The height envelope bounds the weighted averages and hence the carries in (IA-R3.13). Reduction modulo $D_0$, centered decoding, zero-sum integration, and the constant-intercept test prove (IA-R3.14)--(IA-R3.17).
 
-RT-R12 converts (IA-R3.8) in both directions to the constant-seam equations.
-Its fixed-point calculation shows that the seam is integrally absorbable
-exactly modulo $D_0$, proving (IA-R3.18)--(IA-R3.19). IA-R2.10 forces the
-initial parity bits `11`; reduction modulo four proves (IA-R3.20).
-Substitution in (IA-R3.9) gives the four-quantum alternative
-(IA-R3.21), including identical-block recovery in the zero-carry case.
-Coordinatewise monotonicity on the exact IA-R2.10 legal envelope proves
-(IA-R3.22)--(IA-R3.23).
+The carry equations convert (IA-R3.8) in both directions to the constant-seam equations. Their fixed-point calculation shows that the seam is integrally absorbable exactly modulo $D_0$, proving (IA-R3.18)--(IA-R3.19). IA-R2.10 forces the initial parity bits `11`; reduction modulo four proves (IA-R3.20). Substitution in (IA-R3.9) gives the four-quantum alternative (IA-R3.21), including identical-block recovery in the zero-carry case. Coordinatewise monotonicity on the exact IA-R2.10 legal envelope proves (IA-R3.22)--(IA-R3.23).
 
-At a maximal lift, the incoming seam gives
-$\mathsf U k\le(\mathsf V-1)+\mathsf V k$, proving (IA-R3.24); the imported
-verified basin gives (IA-R3.25). Cylinder uniqueness at the first differing
-parity bit proves (IA-R3.26), and comparison with (IA-R3.13) proves
-(IA-R3.27). The gluing equation then forces both the next residue and lift,
-proving the deterministic finite-map statement (IA-R3.28).
+At a maximal lift, the incoming seam gives $\mathsf U k\le(\mathsf V-1)+\mathsf V k$, proving (IA-R3.24); the verified-basin theorem gives (IA-R3.25). Cylinder uniqueness at the first differing parity bit proves (IA-R3.26), and comparison with (IA-R3.13) proves (IA-R3.27). The gluing equation then forces both the next residue and lift, proving the deterministic finite-map statement (IA-R3.28).
 
-Splitting the mechanical sum into $d$ reduced periods proves
-$M_{u,z}=S_dM_{u_0,z_0}$ and hence (IA-R3.29). For a singleton the loss is a
-single $2$-$3$ monomial, while $S_d$ is coprime to six, proving
-(IA-R3.30). CRF-R48 splits the repeated-background loss as in (IA-R3.31);
-the remaining geometric sum is positive and strictly smaller than $S_d$,
-and $\delta$ is a unit modulo $S_d$, proving nondivisibility.
+Splitting the mechanical sum into $d$ reduced periods proves $M_{u,z}=S_dM_{u_0,z_0}$ and hence (IA-R3.29). For a singleton the loss is a single $2$-$3$ monomial, while $S_d$ is coprime to six, proving (IA-R3.30). Splitting the repeated-background loss as in (IA-R3.31), the remaining geometric sum is positive and strictly smaller than $S_d$, and $\delta$ is a unit modulo $S_d$, proving nondivisibility.
 
-Modulo each homogeneous cyclotomic factor, the CRF-R48 Fourier root is a
-common root of $f$ and $\Phi_e$; the integral resultant Bézout identity gives
-(IA-R3.32). In the two-defect case, divide by the unit
-$\delta_i\vartheta^i$, raise
-$\vartheta^{j-i}=-\delta_i\delta_j^{-1}$ to its order
-$q=d/\gcd(d,j-i)$, and clear $\delta_j^q$ to obtain (IA-R3.33). $\square$
+Modulo each homogeneous cyclotomic factor, the Fourier root is a common root of $f$ and $\Phi_e$; the integral resultant Bézout identity gives (IA-R3.32). In the two-defect case, divide by the unit $\delta_i\vartheta^i$, raise $\vartheta^{j-i}=-\delta_i\delta_j^{-1}$ to its order $q=d/\gcd(d,j-i)$, and clear $\delta_j^q$ to obtain (IA-R3.33). $\square$
 
-### Canonical companions retained unchanged
+Unrestricted cofactor lifts do not prove legal noncoprime realizability, and integral repayment alone does not prove positivity or full support.
 
-- **CBR-R4 — Imported proved.** Coefficientwise positive primitive
-  repayment, exact odd-orbit recovery, and least-period full-support boundary
-  repayment under its successively stronger hypotheses.
-- **CRF-R48 — Imported proved.** Legal noncoprime block loss and Fourier data.
-- **RBN-R12d — Imported proved negative boundary.** The folded operator has
-  cokernel $(\mathbb Z/D_0\mathbb Z)^d$ and determinant $D_0^d$, not the
-  cyclic order-$D$ sheet quotient.
-- **RT-R11 — Computer-assisted proved.** On every reduced closest positive
-  row with $2\le u_0\le306$, $(23,14)$ is the first height-two legal-loss
-  wall crossing. Its 11,169 bridges have distinct losses and translated
-  codes; all 12 decoder-reaching unordered pairs fail the constant-intercept
-  test. The exact certificate, checker, and finite boundary remain
-  source-authoritative.
-- **RT-R15 — Imported proved identity.** Under the CBR-R4 positive dense
-  repayment, top-layer peel produces a nonnegative integral vector and the
-  exact boundary debt
-  $b_t^J=\mathbf1_J(t)-2^{a_t}\mathbf1_J(t+1)\in\{-2,-1,0,1\}$.
-  No positive-integral absorption claim is part of this result.
+## IA-R4 — Positive Circuits And Finite Pin Descent
 
-Unrestricted cofactor lifts do not prove legal noncoprime realizability, and
-integral repayment alone does not prove positivity or full support.
-
-## 6. IA-R4 — Positive Circuits And Finite Pin Descent
-
-**Status: Proved from RT-R7, RT-R7.7--RT-R7.9, and RT-R10. The named CBR
-corollaries also import CBR-R13.5 under their original CBR-R9 hypotheses.**
+**Status: Proved.**
 
 Consider a bounded cyclic circuit
 
@@ -1037,10 +803,7 @@ A_iv_i-B_iv_{i+1}=q_i,
 \tag{IA-R4.1}
 ```
 
-where every $A_i\ge2$ is a power of two and every $B_i\ge3$ is a power of
-three. Let $\bar\mu_i$ be the least nonnegative solution of the two adjacent
-CRT pins and put $N_i=A_{i-1}B_i$. Every nonnegative integral solution has
-the unique form
+where every $A_i\ge2$ is a power of two and every $B_i\ge3$ is a power of three. Let $\bar\mu_i$ be the least nonnegative solution of the two adjacent CRT pins and put $N_i=A_{i-1}B_i$. Every nonnegative integral solution has the unique form
 
 ```math
 \boxed{
@@ -1059,8 +822,7 @@ A_{i-1}v_i'-B_{i+1}v_{i+1}'
 \tag{IA-R4.3}
 ```
 
-The residual circuit has the same determinant. Iteration decides bounded
-nonnegative solvability after at most
+The residual circuit has the same determinant. Iteration decides bounded nonnegative solvability after at most
 
 ```math
 \boxed{
@@ -1096,8 +858,7 @@ d_i^+=d_i^0-A_{i-1}\epsilon_i+B_{i+1}\epsilon_{i+1}.}
 \tag{IA-R4.6}
 ```
 
-If $\Phi_i>0$ are coordinate weights, $W_i=\Phi_iN_i$, and
-$G_{\mathrm{raw}}+\sum_i\Phi_iv_i=0$, then
+If $\Phi_i>0$ are coordinate weights, $W_i=\Phi_iN_i$, and $G_{\mathrm{raw}}+\sum_i\Phi_iv_i=0$, then
 
 ```math
 G^0=G_{\mathrm{raw}}+\sum_i\Phi_i\bar\mu_i,
@@ -1147,8 +908,7 @@ t_{i+1}\ge\left\lceil\frac{-d_i^+}{B_{i+1}}\right\rceil.}
 \tag{IA-R4.9}
 ```
 
-Assume the defect vector is nonzero. For a proper maximal zero-defect block
-$\mathcal I=(v_0,\ldots,v_\ell)$, define
+Assume the defect vector is nonzero. For a proper maximal zero-defect block $\mathcal I=(v_0,\ldots,v_\ell)$, define
 
 ```math
 \tau_{v_j}
@@ -1156,9 +916,7 @@ $\mathcal I=(v_0,\ldots,v_\ell)$, define
 \left(\prod_{h=j}^{\ell-1}B_{v_h+1}\right).
 ```
 
-The correction on $\mathcal I$ is either zero or has the unique form
-$t_v=s_{\mathcal I}\tau_v$ with $s_{\mathcal I}\ge1$. Let
-$\lambda_{\mathcal I}$ be the maximum of zero and all applicable demands
+The correction on $\mathcal I$ is either zero or has the unique form $t_v=s_{\mathcal I}\tau_v$ with $s_{\mathcal I}\ge1$. Let $\lambda_{\mathcal I}$ be the maximum of zero and all applicable demands
 
 ```math
 \left\lceil
@@ -1224,11 +982,9 @@ N_i^{(s,r)}
 \tag{IA-R4.12}
 ```
 
-A symmetric radius-$r$ window uniquely determines $v_i$ whenever
-$6^r>Y_i$.
+A symmetric radius-$r$ window uniquely determines $v_i$ whenever $6^r>Y_i$.
 
-The positive-cost principle has the following all-radius extension, which
-allows arbitrary positive integral coefficients. Consider
+The positive-cost principle has the following all-radius extension, which allows arbitrary positive integral coefficients. Consider
 
 ```math
 A_it_i-B_it_{i+1}=d_i,
@@ -1270,8 +1026,7 @@ t_s\ge\left\lceil\frac{-\Theta_I}{B_I}\right\rceil.
 \tag{IA-R4.15}
 ```
 
-Let $\ell_i^{(R)}$ be the maximum of zero and all bounds in (IA-R4.15)
-forced at endpoint $i$ by intervals of length at most $R$. If
+Let $\ell_i^{(R)}$ be the maximum of zero and all bounds in (IA-R4.15) forced at endpoint $i$ by intervals of length at most $R$. If
 
 ```math
 \mathfrak G_0+\sum_iW_it_i=0,
@@ -1299,57 +1054,29 @@ At $R=1$ this recovers IA-R4.9. At $R=2$,
 
 ### Proof
 
-The two adjacent equations in (IA-R4.1) give coprime dyadic and ternary pins,
-so CRT yields (IA-R4.2). Substitution and division by $A_iB_i$ gives
-(IA-R4.3). Every $N_i\ge6$, so the caps decrease by at least a factor of six
-at each iteration, proving (IA-R4.4).
+The two adjacent equations in (IA-R4.1) give coprime dyadic and ternary pins, so CRT yields (IA-R4.2). Substitution and division by $A_iB_i$ gives (IA-R4.3). Every $N_i\ge6$, so the caps decrease by at least a factor of six at each iteration, proving (IA-R4.4).
 
-If $\bar\mu_i=0$, positivity replaces it by the full modulus $N_i$ and shifts
-the digit by one; otherwise nothing changes. Substitution gives
-(IA-R4.5)--(IA-R4.7). Rearranging (IA-R4.8) and dropping the remaining
-nonnegative term proves (IA-R4.9). On a zero-defect edge, coprimality gives
-$A_{i-1}t_i=B_{i+1}t_{i+1}$, so propagation produces one primitive block
-profile; its forced positive cost proves (IA-R4.10). The exact budget gives
-(IA-R4.10a) according as every digit vanishes or at least one is positive.
-The definition of $d_i^+$ gives (IA-R4.8a), while the nonzero determinant
-makes the homogeneous correction unique. Repeated elimination gives
-(IA-R4.11), and the coprime endpoint coefficients give the CRT modulus
-(IA-R4.12). Its symmetric value is at least $6^r$, proving uniqueness under
-the cap.
+If $\bar\mu_i=0$, positivity replaces it by the full modulus $N_i$ and shifts the digit by one; otherwise nothing changes. Substitution gives (IA-R4.5)--(IA-R4.7). Rearranging (IA-R4.8) and dropping the remaining nonnegative term proves (IA-R4.9). On a zero-defect edge, coprimality gives $A_{i-1}t_i=B_{i+1}t_{i+1}$, so propagation produces one primitive block profile; its forced positive cost proves (IA-R4.10). The exact budget gives (IA-R4.10a) according as every digit vanishes or at least one is positive. The definition of $d_i^+$ gives (IA-R4.8a), while the nonzero determinant makes the homogeneous correction unique. Repeated elimination gives (IA-R4.11), and the coprime endpoint coefficients give the CRT modulus (IA-R4.12). Its symmetric value is at least $6^r$, proving uniqueness under the cap.
 
-For (IA-R4.13), successive substitution eliminates every interior coordinate
-and proves (IA-R4.14). Nonnegativity gives (IA-R4.15). Every solution
-simultaneously satisfies $t_i\ge\ell_i^{(R)}$; multiplying by the positive
-weights and comparing with the exact budget proves (IA-R4.16). Radius-two
-substitution gives (IA-R4.17). $\square$
+For (IA-R4.13), successive substitution eliminates every interior coordinate and proves (IA-R4.14). Nonnegativity gives (IA-R4.15). Every solution simultaneously satisfies $t_i\ge\ell_i^{(R)}$; multiplying by the positive weights and comparing with the exact budget proves (IA-R4.16). Radius-two substitution gives (IA-R4.17). $\square$
 
-### Named CBR corollaries retained in the canonical list
+Finite descent is an algorithmic equivalence, not a no-acceptance theorem. It proves neither pin-perfect exclusion nor a row-uniform determining radius.
 
-Under $A_i=a_i$, $B_i=b_i$, $v_i=y_i$, and the CBR-R9 contracted-system
-hypotheses:
+## IA-R5 — Low-Height Span Circuits And Closest-Row Localization
 
-- CBR-R16.1--CBR-R16.3 and CBR-R17.4 follow from
-  IA-R4.5--IA-R4.8a;
-- CBR-R16.4 and CBR-R17.1--CBR-R17.3 follow from
-  IA-R4.7--IA-R4.10a after
-  importing the CBR-R13.5 span weights and their lower bound; and
-- CBR-R17.5--CBR-R17.6 follow from IA-R4.11--IA-R4.12 after importing the
-  CBR amplitude cap.
+**Status: Proved.**
 
-These named source statements remain canonical so their exact geometric
-quantities and hypotheses are directly recoverable.
+Assume
 
-Finite descent is an algorithmic equivalence, not a no-acceptance theorem.
-It proves neither pin-perfect exclusion nor a row-uniform determining radius.
+```math
+\gcd(n,u)=1,
+\qquad
+0<z=n-u<u,
+\qquad
+D=2^n-3^u>0.
+```
 
-## 7. IA-R5 — Low-Height Span Circuits And Closest-Row Localization
-
-**Status: Proved from CBR-R4--CBR-R5, CBR-R7, CBR-R9, CBR-R13--CBR-R14,
-CBR-R18.1--CBR-R19.4, and RBN-R9.3 under the hypotheses displayed below.**
-
-Let $L$ be a coprime, least-period, integer-admissible nonzero legal bridge
-under the positive-$D$ CBR-R2 row hypotheses, and assume $M=M(L)\le2$. In
-Knight order write
+Let $L$ be a least-period, integer-admissible nonzero legal bridge, and assume $M=M(L)\le2$. In Knight order write
 
 ```math
 q_t=[X^{r_t}]Q_L^\partial,
@@ -1395,8 +1122,7 @@ m_i=s_{i+1}-s_i,
 y_i=\frac{\beta_{s_i}}{3^{m_i-1}}.
 ```
 
-Then every $y_i$ is a positive integer and the repayment contracts exactly
-to
+Then every $y_i$ is a positive integer and the repayment contracts exactly to
 
 ```math
 \boxed{
@@ -1481,8 +1207,7 @@ n=\lceil u\log_2 3\rceil.}
 \tag{IA-R5.9}
 ```
 
-For $u\ge67$, its lower-mechanical increment word contains neither `00` nor
-`111`. Every contracted span satisfies
+For $u\ge67$, its lower-mechanical increment word contains neither `00` nor `111`. Every contracted span satisfies
 
 ```math
 \boxed{
@@ -1502,8 +1227,17 @@ m_i3^{m_i}\le\frac{8u^2}{\log2}.}
 \tag{IA-R5.11}
 ```
 
-For every closest row, including upper convergents, the imported Gouillon
-estimate RBN-R9.3 gives, with its exact source constants,
+Put
+
+```math
+c=1+\frac2{\log3},
+\qquad
+C_G=7200(3.409+1.705)\log3,
+\qquad
+\mathcal L_G(u)=C_G\max\{\log(cu)+3.1,1000\}.
+```
+
+For every closest row, including upper convergents, the Gouillon estimate gives
 
 ```math
 \boxed{
@@ -1513,80 +1247,25 @@ m_i3^{m_i}\le4u e^{\mathcal L_G(u)}.}
 \tag{IA-R5.12}
 ```
 
-Hence $m_{\max}=O(\log u)$ and $K=\Omega(u/\log u)$ throughout this
-low-height closest-row domain.
+Hence $m_{\max}=O(\log u)$ and $K=\Omega(u/\log u)$ throughout this low-height closest-row domain.
 
 ### Proof
 
-Coefficient comparison in
-$Q_L^\partial=(2X^z-3)B_{Q_L^\partial}$ gives (IA-R5.1). Iteration across a
-zero-source run, coprimality of two and three, and CBR-R4 full support give
-(IA-R5.2). A sign change in (IA-R5.1) costs a distinct source coefficient of
-magnitude at least five. The $M\le2$ boundary alphabet has at most one such
-coefficient, so cyclic parity of sign changes and
-$B_{Q_L^\partial}(1)>0$ prove positivity. Since
-$B_{Q_L^\partial}=\partial_uU$, this is exactly (IA-R5.3).
+Coefficient comparison in $Q_L^\partial=(2X^z-3)B_{Q_L^\partial}$ gives (IA-R5.1). Iteration across a zero-source run, coprimality of two and three, and full support give (IA-R5.2). A sign change in (IA-R5.1) costs a distinct source coefficient of magnitude at least five. The $M\le2$ boundary alphabet has at most one such coefficient, so cyclic parity of sign changes and $B_{Q_L^\partial}(1)>0$ prove positivity. Since $B_{Q_L^\partial}=\partial_uU$, this is exactly (IA-R5.3).
 
-Dividing the first repayment coefficient of each span by its forced
-$3^{m_i-1}$ factor and eliminating the internal zero sources proves
-(IA-R5.4). The determinant has only its dyadic and ternary cyclic terms;
-coprime complementary minors give (IA-R5.5), and reduction of adjacent
-equations gives (IA-R5.6).
+Dividing the first repayment coefficient of each span by its forced $3^{m_i-1}$ factor and eliminating the internal zero sources proves (IA-R5.4). The determinant has only its dyadic and ternary cyclic terms; coprime complementary minors give (IA-R5.5), and reduction of adjacent equations gives (IA-R5.6).
 
-Evaluating the repayment at $\alpha^u=2$ and summing the geometric response
-on every span gives the left side of (IA-R5.7). Evaluating the canonical
-boundary by weighted scalar coarea gives its right side. Positivity and
-integrality make all $u$ repayment coefficients at least one, proving
-(IA-R5.8).
+Evaluating the repayment at $\alpha^u=2$ and summing the geometric response on every span gives the left side of (IA-R5.7). Evaluating the canonical boundary by weighted scalar coarea gives its right side. Positivity and integrality make all $u$ repayment coefficients at least one, proving (IA-R5.8).
 
-For $M=1$, torus closure and (IA-R5.8) give
-$\varepsilon_{n,u}<2/(3\log2)<1$. For $M=2$, CBR-R18 combines the baseline
-span cost from (IA-R5.7), the divisibility costs from (IA-R5.6), and the
-three-level area--pin incidence inequality to rule out
-$\varepsilon_{n,u}>1$; irrationality rules out equality. This proves
-(IA-R5.9).
+For $M=1$, torus closure and (IA-R5.8) give $\varepsilon_{n,u}<2/(3\log2)<1$. For $M=2$, combine the baseline span cost from (IA-R5.7), the divisibility costs from (IA-R5.6), and the three-level area--pin incidence inequality to rule out $\varepsilon_{n,u}>1$; irrationality rules out equality. This proves (IA-R5.9).
 
-Balancedness gives the two forbidden mechanical factors. Each positive term
-in (IA-R5.7) is at most its right side, proving (IA-R5.10). Legendre's
-theorem gives (IA-R5.11) off the convergents, while RBN-R9.3 gives
-(IA-R5.12). Taking logarithms and using $\sum_i m_i=u$ gives the final
-locality bounds. $\square$
+Balancedness gives the two forbidden mechanical factors. Each positive term in (IA-R5.7) is at most its right side, proving (IA-R5.10). Legendre's theorem gives (IA-R5.11) off the convergents, while the displayed Gouillon estimate gives (IA-R5.12). Taking logarithms and using $\sum_i m_i=u$ gives the final locality bounds. $\square$
 
-### Canonical companions retained unchanged
+Closest-row localization is not a cycle exclusion. The family supplies no pin-perfect exclusion, row-uniform determining radius, or high-rank sign control.
 
-- **CBR-R5 — Imported proved through CBR-R5.6, with externally dependent
-  CBR-R5.7.** Full $\ell^p$ all-gap packing and the correctly
-  sequence-quantified asymptotic plateau-rank obstruction remain beyond
-  IA-R5.1--IA-R5.2. For sequences encoding hypothetical nontrivial positive
-  cycles, CBR-R5.7 imports Laurent to prove
-  $\log(1/\delta_j)=O((\log u_j)^2)$ and discharge the CBR-R5.6 hypothesis.
-- **CBR-R6 — Imported proved.** Constant-coefficient Fourier repayment
-  energy and boundary work; this remains a live sign-changing/high-rank
-  input.
-- **CBR-R8 — Imported proved using RBN-R9.3.** Explicit unit-free row-uniform
-  boundary-complexity inequalities.
-- **CBR-R13 and CBR-R14 — Imported proved.** Full rearrangement bounds,
-  amplitude lower bounds, divisibility costs, source motifs, and
-  neutral-segment restrictions beyond IA-R5.6--IA-R5.7.
-- **CBR-R9 — Imported proved.** Exact low-height boundary normal forms,
-  adjacent gcd restriction, and signed compressed closure beyond
-  IA-R5.4--IA-R5.6.
-- **CBR-R18.3 and CBR-R18.4 — Imported proved.** Exact baseline-span,
-  divisibility-cost, and three-level area--pin incidence inequalities used by
-  the closest-row proof.
-- **CBR-C2 — Computer-assisted proved on its exact declared 5,874-record
-  domain.** The universal strict span--pin target is false; restoring actual
-  Knight exponents still leaves 22 negative height-two cases. No sampled
-  residual is thereby asserted integer admissible.
+## IA-R6 — Chord Resonance And Prime-Depth Span Obstruction
 
-Closest-row localization is not a cycle exclusion. The family supplies no
-pin-perfect exclusion, row-uniform determining radius, or high-rank sign
-control.
-
-## 8. IA-R6 — Chord Resonance And Prime-Depth Span Obstruction
-
-**Status: Proved from CBR-R10--CBR-R12 and CBR-R15, with RBN-R7 and the
-already admitted CBR-R2, CBR-R4, and CBR-R9 foundations.**
+**Status: Proved.**
 
 ### Coprime row chord arithmetic
 
@@ -1657,8 +1336,7 @@ At full prime-power depth,
 \tag{IA-R6.4}
 ```
 
-In particular the shared gcd is one for $k=1,2,3$, and it divides five for
-$k=4$.
+In particular the shared gcd is one for $k=1,2,3$, and it divides five for $k=4$.
 
 ### Positive rational chord geometry
 
@@ -1669,18 +1347,14 @@ B_Q^{\mathbb Q}
 =\frac1D[Q_L^\partial W_2]_{X^u=2}
 ```
 
-is coefficientwise positive. If
-$B_Q^{\mathbb Q}=\partial_uU$, then
+is coefficientwise positive. If $B_Q^{\mathbb Q}=\partial_uU$, then
 
 ```math
 \boxed{U_0<U_1<\cdots<U_{u-1}<2U_0.}
 \tag{IA-R6.5}
 ```
 
-With $d_r=2^{M-H_r^{\mathrm K}}$ and
-$x_{\pi(r)}=U_r/d_r$, these are positive rational odd-phase coordinates
-satisfying the exact odd-step recurrence. They are positive odd integers if
-$L$ is integer admissible.
+With $d_r=2^{M-H_r^{\mathrm K}}$ and $x_{\pi(r)}=U_r/d_r$, these are positive rational odd-phase coordinates satisfying the exact odd-step recurrence. They are positive odd integers if $L$ is integer admissible.
 
 For the physical block $W_{r,k}$ of $j_k^{\mathrm{ch}}$ odd steps, put
 
@@ -1761,8 +1435,7 @@ then the adjacent specialization is
 
 ### Contracted prime-depth obstruction
 
-Now take any CBR-R9 contracted system, without assuming boundary
-admissibility:
+Now take any contracted system, without assuming boundary admissibility:
 
 ```math
 a_iy_i-b_iy_{i+1}=q_i,
@@ -1789,15 +1462,13 @@ For every $p\mid D$,
 \tag{IA-R6.11}
 ```
 
-Its left and right kernels are one-dimensional, and every nonzero kernel
-vector has full coordinate support. If $p^e\parallel D$, define
+Its left and right kernels are one-dimensional, and every nonzero kernel vector has full coordinate support. If $p^e\parallel D$, define
 
 ```math
 d_p=\min\left\{e,\min_i v_p(N_i^{\mathrm{span}})\right\}.
 ```
 
-This is the RBN-R7 distinguished Knight depth and equals $v_p(G_D)$. If
-$d_p<e$, then
+This distinguished Knight depth equals $v_p(G_D)$. If $d_p<e$, then
 
 ```math
 \boxed{
@@ -1863,8 +1534,7 @@ A length-$d$ chord is resonant modulo $p$ exactly when
 \tag{IA-R6.16}
 ```
 
-For a $p$-adic unit lift $\widehat\gamma$ and
-$o_p^{\mathrm K}\mid d$,
+For a $p$-adic unit lift $\widehat\gamma$ and $o_p^{\mathrm K}\mid d$,
 
 ```math
 \boxed{
@@ -1874,8 +1544,7 @@ v_p(\widehat\gamma^d-1)
 \tag{IA-R6.17}
 ```
 
-A nonresonant chord of length $d$, phase $a$, and dyadic layer weight $w$
-has value
+A nonresonant chord of length $d$, phase $a$, and dyadic layer weight $w$ has value
 
 ```math
 \boxed{
@@ -1898,11 +1567,9 @@ with a nonresonant chord has a phase solution exactly when
 \tag{IA-R6.18}
 ```
 
-If $A,w\in\mathsf K_p$, this is equivalent to
-$-(1-\overline\gamma_p^d)\in\mathsf K_p$.
+If $A,w\in\mathsf K_p$, this is equivalent to $-(1-\overline\gamma_p^d)\in\mathsf K_p$.
 
-Two nonresonant homogeneous chords have a relative-phase solution exactly
-when
+Two nonresonant homogeneous chords have a relative-phase solution exactly when
 
 ```math
 \boxed{
@@ -1912,85 +1579,18 @@ when
 \tag{IA-R6.19}
 ```
 
-For equal lengths this is equivalent to
-$-1\in\mathsf K_p$, or equivalently to even $o_p^{\mathrm K}$.
+For equal lengths this is equivalent to $-1\in\mathsf K_p$, or equivalently to even $o_p^{\mathrm K}$.
 
 ### Proof
 
-The definition of $j_k^{\mathrm{ch}}$ gives
-$uN_k^{\mathrm{ch}}=nj_k^{\mathrm{ch}}-k$. Substitution of
-$\gamma^u=2$ and $\gamma^n=3$ proves IA-R6.2--IA-R6.3. At a prime power
-dividing both $D$ and $D_k^{\mathrm{ch}}$, raising the two defining
-equalities in the two cross-orders gives $2^k=3^k=1$, proving IA-R6.4 at
-full prime-power depth.
+The definition of $j_k^{\mathrm{ch}}$ gives $uN_k^{\mathrm{ch}}=nj_k^{\mathrm{ch}}-k$. Substitution of $\gamma^u=2$ and $\gamma^n=3$ proves IA-R6.2--IA-R6.3. At a prime power dividing both $D$ and $D_k^{\mathrm{ch}}$, raising the two defining equalities in the two cross-orders gives $2^k=3^k=1$, proving IA-R6.4 at full prime-power depth.
 
-RBN-R7 gives $Q_L^\partial=(2X^z-3)B_Q^{\mathbb Q}$. Canceling the unit
-$X-1$ against the CBR-R2 inverse-boundary identities gives the exact rational
-odd-step recurrence and IA-R6.5. Exact branch composition gives IA-R6.6;
-subtraction gives IA-R6.7. A proper block and its complement both have
-positive closure mass, so subtracting their proportional row-excess shares
-gives IA-R6.8 and its specializations IA-R6.9--IA-R6.9a. CBR-R4 supplies the
-odd-integral upgrade only under admissibility.
+The rational repayment identity gives $Q_L^\partial=(2X^z-3)B_Q^{\mathbb Q}$. Canceling the unit $X-1$ against the inverse-boundary identities gives the exact rational odd-step recurrence and IA-R6.5. Exact branch composition gives IA-R6.6; subtraction gives IA-R6.7. A proper block and its complement both have positive closure mass, so subtracting their proportional row-excess shares gives IA-R6.8 and its specializations IA-R6.9--IA-R6.9a. Odd-integral recovery holds only under admissibility.
 
-The Smith form in IA-R5.5 gives rank $K-1$ modulo every $p\mid D$.
-The kernel recurrences have only powers of two and three as coefficients, so
-nonzero kernel vectors have full support. Dividing the adjugate identity by
-the minimal depth proves IA-R6.12; span reconstruction uses only $p$-adic
-units, identifying this depth with RBN-R7. Eliminating all but $y_0$ gives
-IA-R6.13--IA-R6.14a, and unit propagation makes its one scalar divisibility
-condition sufficient for every coordinate.
+The Smith form in IA-R5.5 gives rank $K-1$ modulo every $p\mid D$. The kernel recurrences have only powers of two and three as coefficients, so nonzero kernel vectors have full support. Dividing the adjugate identity by the minimal depth proves IA-R6.12; span reconstruction uses only $p$-adic units, identifying this depth with the distinguished Knight depth. Eliminating all but $y_0$ gives IA-R6.13--IA-R6.14a, and unit propagation makes its one scalar divisibility condition sufficient for every coordinate.
 
-Finally, Bézout for $gcd(n,u)=1$ expresses the Knight unit as a product of
-powers of two and three, proving IA-R6.15. Multiplicative order and odd-prime
-LTE prove IA-R6.16--IA-R6.17. Dividing each declared chord equation by its
-nonzero chord factor reduces solvability to membership in the cyclic Knight
-subgroup, proving IA-R6.18--IA-R6.19. $\square$
+Finally, Bézout for $gcd(n,u)=1$ expresses the Knight unit as a product of powers of two and three, proving IA-R6.15. Multiplicative order and odd-prime LTE prove IA-R6.16--IA-R6.17. Dividing each declared chord equation by its nonzero chord factor reduces solvability to membership in the cyclic Knight subgroup, proving IA-R6.18--IA-R6.19. $\square$
 
 ### Exact boundary
 
-The rational chord branch assumes coefficientwise positivity; row arithmetic
-does not supply it. The scalar contracted obstruction decides integrality,
-not bridge legality or positivity. The coset criteria decide only the
-displayed one-chord and two-chord equations, not arbitrary many-chord legal
-sources.
-
-## 9. Canonical Source Map Through Wave 4
-
-| Canonical family | Direct foundations and realizations | Retained companions | Deferred pilot label |
-|---|---|---|---|
-| IA-R1 | RT-R1, RT-R2, RE-R3, RE-R5 | RE-R1, RE-R2, RE-R4, RE-R6 | none |
-| IA-R2 | RE-R3, RE-R5, RT-R4, RT-R5, RT-R8, CRF-R35, CRF-R47, CRF-R50 | CBR-R2, CBR-R3, CRF-R48 | none |
-| IA-R3 | RT-R3, RT-R4, RT-R6, RT-R9.1--RT-R9.4, RT-R12, RT-R13.1--RT-R13.4, RT-R14, CRF-R42, CRF-R46, CRF-R49, CRF-R53, RBN-R7 | CBR-R4, CRF-R48, RBN-R12d, RT-R11, proved RT-R15.1--RT-R15.5 core | none |
-| IA-R4 | RT-R7, RT-R7.7--RT-R7.9, RT-R10, CBR-R16.1--CBR-R17.6 | named CBR corollaries remain visible | none |
-| IA-R5 | CBR-R5, CBR-R7, CBR-R9, CBR-R13, CBR-R14, CBR-R18, CBR-R19 | CBR-R5, CBR-R6, CBR-R8, CBR-R9, CBR-R13, CBR-R14, CBR-R18.3--CBR-R18.4, CBR-C2 | none |
-| IA-R6 | CBR-R10, CBR-R11, CBR-R12, CBR-R15 | none; all four complete source statements are direct canonical corollaries | none |
-| No pilot target | none | none | CRF-R49 pending its CRF-R46 dependency wave |
-
-The one-row-per-label authoritative map, including exact source status,
-scope, disposition, relation proof, role, and notes, remains
-[`pilot-dispositions.csv`](./canonical-results-consolidation/pilot-dispositions.csv)
-for the pilot and
-[`wave-1-dispositions.csv`](./canonical-results-consolidation/wave-1-dispositions.csv)
-for the first post-pilot wave, and
-[`wave-2-dispositions.csv`](./canonical-results-consolidation/wave-2-dispositions.csv)
-for the arithmetic-obstruction wave, and
-[`wave-3-dispositions.csv`](./canonical-results-consolidation/wave-3-dispositions.csv)
-for the noncoprime closure and interval-hull wave, and
-[`wave-4-dispositions.csv`](./canonical-results-consolidation/wave-4-dispositions.csv)
-for the remaining noncoprime CRF wave. CRF-R49 retains its updated pilot row.
-
-## 10. Exact Open Boundary
-
-The reviewed pilot proves no:
-
-- uniform legal noncoprime lift-rigidity or exclusion theorem;
-- transfer of positivity, locality, support, or bounded carry through an
-  abstract quotient;
-- pin-perfect exclusion or row-uniform pin radius;
-- high-rank closure theorem;
-- completion of the quantitative exclusion catalog; or
-- global exclusion of nontrivial Collatz cycles.
-
-The next expansion surveys the remaining noncoprime CRF inputs, followed by
-quantitative and external imports, and then historical, diagnostic, and
-negative results.
+The rational chord branch assumes coefficientwise positivity; row arithmetic does not supply it. The scalar contracted obstruction decides integrality, not bridge legality or positivity. The coset criteria decide only the displayed one-chord and two-chord equations, not arbitrary many-chord legal sources.

@@ -363,20 +363,20 @@ $\square$
 
 This closes the root-alignment issue: low entry need not be transported from
 the minimum-coordinate root to the canonical bridge root. It also has an
-explicit onset. Put $\Lambda=n\log2-u\log3>0$. The imported Rhin
+explicit onset. Put $\mathcal L_{n,u}=n\log2-u\log3>0$. The imported Rhin
 two-logarithm estimate gives
 
 ```math
-\Lambda>\exp[-13.3(0.46057+\log u)].
+\mathcal L_{n,u}>\exp[-13.3(0.46057+\log u)].
 ```
 
-Since $2^{n/u}/3=e^{\Lambda/u}$, the direct AB envelope and
+Since $2^{n/u}/3=e^{\mathcal L_{n,u}/u}$, the direct AB envelope and
 $e^x-1>x$ give
 
 ```math
 m_A
-\le\frac1{3(e^{\Lambda/u}-1)}
-<\frac{u}{3\Lambda}
+\le\frac1{3(e^{\mathcal L_{n,u}/u}-1)}
+<\frac{u}{3\mathcal L_{n,u}}
 <
 \frac{e^{13.3\cdot0.46057}}
 {3(\log_2 3)^{14.3}}n^{14.3}

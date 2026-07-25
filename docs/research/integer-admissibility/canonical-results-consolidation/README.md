@@ -20,6 +20,9 @@ targets only until their translation lemmas and compact proofs pass review.
 
 - [`canonical-results-consolidation-work.md`](./canonical-results-consolidation-work.md)
   — append-only audit and derivation ledger.
+- [`../ia-canonical-results-provenance.md`](../ia-canonical-results-provenance.md)
+  — unified construction history, proof provenance, retained-companion
+  registers, and audit-boundary companion to the theorem-only canonical file.
 - [`canonical-provenance-crosswalk.md`](./canonical-provenance-crosswalk.md)
   — generated unified source-to-canonical, canonical-to-source, independent
   IA-code queue, and historical-routing views through all audited waves.
@@ -105,9 +108,9 @@ targets only until their translation lemmas and compact proofs pass review.
   — named post-baseline dispositions for CC-R7a, CC-R7b, and CRF-R6a.
 - [`delta-2026-07-24-dependency-report.md`](./delta-2026-07-24-dependency-report.md)
   — first source-delta closure and CBR correction reconciliation.
-- [`delta-2026-07-24-lrx1-dispositions.csv`](./delta-2026-07-24-lrx1-dispositions.csv)
+- [`delta-2026-07-24-low-rank-dispositions.csv`](./delta-2026-07-24-low-rank-dispositions.csv)
   — low-rank dispositions for CRF-F7.1, RBN-R8.6, and RBN-R9.5.
-- [`delta-2026-07-24-lrx1-dependency-report.md`](./delta-2026-07-24-lrx1-dependency-report.md)
+- [`delta-2026-07-24-low-rank-dependency-report.md`](./delta-2026-07-24-low-rank-dependency-report.md)
   — rank-zero/singleton dependency, non-duplication, and canonical promotion audit.
 - [`wave-14-dispositions.csv`](./wave-14-dispositions.csv) — terminal-carry
   recurrence, boundary localization, and finite-certificate dispositions.

@@ -56,22 +56,23 @@ direction epochs remain under [`directions/`](./directions/).
 Compatibility pointer to the active direction epoch, where current debts now
 live, and to the frozen pre-refactor debt matrix.
 
-### Partial canonical results consolidation
+### Canonical results consolidation
 
 **[`ia-canonical-results.md`](./ia-canonical-results.md)**
 
-Active theorem-facing consolidation of the reviewed RE/RT/CRF/RBN/CBR pilot.
-IA-R1--IA-R4 give the proved transfer, legal-boundary, repayment-sheet, and
-positive pin-descent cores while retaining canonical companion results whose
-full semantics are not RT corollaries. The document is explicitly partial;
-results outside the pilot remain canonical in their source files pending the
-dependency-ordered survey.
+Theorem-facing consolidation containing only definitions, proved statements,
+derivations, and exact mathematical scope.
+
+**[`ia-canonical-results-provenance.md`](./ia-canonical-results-provenance.md)**
+
+Unified construction history, imported-foundation record, retained-companion
+registers, early source map, and links to the generated full crosswalk.
 
 **[`canonical-results-consolidation/`](./canonical-results-consolidation/)**
 
-Audit workspace containing the authoritative pilot dispositions, generated
-bidirectional crosswalk, translation proofs, dependency DAG, theorem-spine
-design, and completed pilot report.
+Audit workspace containing the authoritative disposition waves, generated
+bidirectional crosswalk, translation proofs, dependency reports, and complete
+311-result theoretical inventory.
 
 ### State packets and prompts
 

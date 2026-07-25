@@ -306,25 +306,30 @@ canonical label must pass the reciprocal non-duplication check.
 ## 8. Phase D — Draft The Canonical Results File
 
 - [x] Create `ia-canonical-results.md` with the required results-file-standard
-  declaration and a pilot source/status register near the front. The file is
-  explicitly partial until the remaining result survey is complete.
+  declaration. Restrict it to definitions, exact scope, proved statements,
+  and their derivations.
+- [x] Move construction history, source/status registers, retained-companion
+  registers, and audit boundaries to
+  `ia-canonical-results-provenance.md`; keep the generated crosswalk as the
+  authoritative row-level forward and reverse map.
 - [ ] Use new `IA-R*` labels only for genuinely reviewed semantic statements;
-  preserve source labels in provenance and corollary annotations.
+  preserve source labels in provenance and the crosswalk, not in the
+  theorem-facing file.
 - [ ] Order the file from general transfer algebra to legal representative
   geometry, repayment, noncoprime sheets, low-height pins, and exclusion
   corollaries.
 - [ ] Include compact proofs sufficient for independent checking.  Link to a
   formal proof file for audit detail, never as a substitute for derivation.
-- [ ] End with the exact negative boundary: state that legal noncoprime lift
-  rigidity, pin-perfect no-acceptance, uniform high-rank closure, and global
-  cycle exclusion have not been proved. Put any positive conjectural
-  formulations only in `ia-canonical-conjectures.md`.
-- [ ] Include a complete source map and a reverse disposition table from every
-  reviewed workspace result to the canonical family that imports, implies,
-  retains, or omits it.
-- [ ] Link each consolidated theorem back to the exact source theorem and,
-  where distinct, its formal proof file; link each reviewed source result
-  forward through the crosswalk to its canonical disposition.
+- [ ] State exact mathematical scope boundaries locally where they constrain a
+  result. Keep program-level negative boundaries in the provenance companion
+  and put positive conjectural formulations only in
+  `ia-canonical-conjectures.md`.
+- [x] Maintain a complete generated source map and reverse disposition table
+  from every reviewed workspace result to the canonical family that imports,
+  implies, retains, or omits it.
+- [ ] Link each reviewed source result forward through the crosswalk to its
+  canonical disposition. Keep proof-source links in the provenance companion
+  or a formal proof file so the theorem-facing file remains source-neutral.
 
 The existing
 [`manuscript/result-nucleus.md`](./manuscript/result-nucleus.md) should remain
@@ -351,7 +356,8 @@ govern what is mathematically canonical for the full program.
 
 Promotion is complete only when every reviewed source label has a disposition,
 every claimed compression has a proof, the canonical file is independently
-readable, and its open boundary agrees with the surviving IA debts.
+readable, and the provenance companion records an open boundary consistent
+with the surviving IA debts.
 
 ## 9.1 Deferred Pass 2 — Canonical Empirical Review
 
@@ -503,13 +509,14 @@ unresolved members.
 - [ ] Fold RT-R9 and RT-R12--RT-R14 into IA-R3, fold RT-R10 into IA-R4, and
   retain RT-R11 and the proved RT-R15 core as named companions rather than
   leaving a detached RT appendix or creating a duplicate IA-R7 family.
-- [ ] Complete the forward and reverse source maps for the full disposition
+- [x] Complete the forward and reverse source maps for the full disposition
   population.
 - [ ] Replace the partial-status header only after every stable label has a
-  checked disposition and every admitted implication has a proof pointer.
-- [ ] Rewrite the exact open boundary from the completed canonical spine,
-  without importing strategy recommendations or positive conjectural claims
-  into the results file.
+  checked disposition and every admitted implication has a proof pointer in
+  provenance.
+- [ ] Rewrite the exact open boundary in the provenance companion from the
+  completed canonical spine, without importing strategy recommendations or
+  positive conjectural claims into the results file.
 - [ ] Confirm that every live conjecture and unproved positive claim has been
   removed from the canonical results file and placed in
   `ia-canonical-conjectures.md`.

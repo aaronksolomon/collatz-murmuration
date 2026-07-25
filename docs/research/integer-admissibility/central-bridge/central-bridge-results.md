@@ -2993,10 +2993,10 @@ In particular $m_{\max}=O(\log u)$ and $K=\Omega(u/\log u)$ along every
 sequence in this domain.
 
 **Proof.** RBN-R9.3 gives
-$\Lambda_{\mathrm{row}}=\varepsilon_{n,u}\log2
+$\mathcal L_{n,u}=\varepsilon_{n,u}\log2
 \ge e^{-\mathcal L_G(u)}$.  Since
-$\eta-1=e^{\Lambda_{\mathrm{row}}/u}-1\ge
-\Lambda_{\mathrm{row}}/u$, apply CBR-R19.2 and take logarithms. $\square$
+$\eta-1=e^{\mathcal L_{n,u}/u}-1\ge
+\mathcal L_{n,u}/u$, apply CBR-R19.2 and take logarithms. $\square$
 
 ## CBR-C2 — Exact Counterexamples To The Universal Span–Pin Target
 
