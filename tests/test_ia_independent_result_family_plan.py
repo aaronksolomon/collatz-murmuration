@@ -188,3 +188,33 @@ def test_band_3_preserves_addressable_repayment_results() -> None:
         {"retained-attached": 12, "rerouted-addressable": 1}
     )
     assert all(row["reason"] for row in rows)
+
+
+def test_band_4_keeps_clean_mechanical_and_green_addresses() -> None:
+    rows = [row for row in _decision_rows() if row["audit_pass"] == "4"]
+
+    assert len(rows) == 13
+    assert {row["source_result"] for row in rows} == {
+        "RBN-R1",
+        "RBN-R2",
+        "CRF-F4",
+        "CRF-R6a",
+        "CRF-R5",
+        "WU-R8",
+        "CRF-R36",
+        "CRF-R10",
+        "CRF-R11",
+        "WFE-W5",
+        "WFE-W8",
+        "WFE-W9",
+        "WFE-W10",
+    }
+    assert all(row["canonical_target"] == "IA-R2" for row in rows)
+    outcomes = Counter(row["outcome"] for row in rows)
+    assert outcomes == Counter(
+        {"retained-attached": 12, "subsumed-definitional": 1}
+    )
+    assert Counter(row["independent_code_required"] for row in rows) == Counter(
+        {"yes": 12, "no": 1}
+    )
+    assert all(row["reason"] for row in rows)

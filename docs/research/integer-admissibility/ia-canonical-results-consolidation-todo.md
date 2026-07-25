@@ -513,7 +513,9 @@ unresolved members.
   - [x] Band 3 — twelve results remain addressable IA-R2/IA-R3 decimal
     members; RBN-R12c remains addressable and routes to Band 5 exclusion
     placement; no new top-level family is required.
-  - [ ] Band 4 — mechanical-root and Green geometry.
+  - [x] Band 4 — CRF-F4 moves into IA-R2 definitional scope; twelve
+    mechanical-root, reciprocal-cut, rooted-loss, and Green results remain
+    addressable IA-R2 decimal members.
   - [ ] Band 5 — four parallel refinement lanes.
   - [ ] Band 6 — selector and terminal arithmetic.
   - [x] Band 7A — RT/carry/closure routing complete; final cross-band

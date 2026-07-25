@@ -3,8 +3,9 @@
 Date: 2026-07-24
 
 Status: reviewed unnumbered theoretical promotion queue; low-rank delta
-reconciled; Bands 1--3 subsume five candidates and retain sixteen
-addressable family results; 96 initial candidates remain unaudited
+reconciled; Bands 1--4 remove six candidates from the independent-code queue
+and retain 28 addressable family results; 83 initial candidates remain
+unaudited
 
 The unified provenance crosswalk initially identified 117 reviewed live
 results whose complete statements were neither absorbed equivalents nor
@@ -24,6 +25,11 @@ addressable IA-R2 or IA-R3 family members, while RBN-R12c remains addressable
 and routes to the Band 5 exclusion audit. Thus five of the first 21 audited
 candidates are subsumed, sixteen survive as family results, and 96 initial
 candidates remain unaudited.
+
+Band 4 moves CRF-F4 into IA-R2 definitional scope and retains twelve
+addressable IA-R2 family results. Thus six of the first 34 audited candidates
+have left the independent-code queue, 28 survive as family results, and 83
+initial candidates remain unaudited.
 
 The earlier provisional IA-R8--IA-R28 allocation is withdrawn. The audited
 rank-zero and singleton-exclusion family from Wave 5 is likewise retained

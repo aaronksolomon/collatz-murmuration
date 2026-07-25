@@ -1164,3 +1164,21 @@ later decimal family member rather than another top-level family.
 RBN-R12c remains addressable but routes to the Band 5 exclusion audit. No
 Band 3 theorem is wholly subsumed, no new top-level family is introduced,
 and no source-series connector is needed.
+
+## Entry 53: Band 4 Mechanical-Root And Green Placement
+
+**Status: Band 4 complete 2026-07-24; one definition absorbed and twelve
+addressable IA-R2 family members retained.**
+
+CRF-F4's maximum-walk root and deterministic plateau tie-break move into
+IA-R2's canonical representative definitions and need no theorem code.
+RBN-R1--RBN-R2, CRF-R5, CRF-R6a, CRF-R10--CRF-R11, CRF-R36, WU-R8, and
+WFE-W5/W8--W10 retain exact reciprocal-cut, root-uniqueness, loss,
+low-rank, locking, Green-measure, localization, and plateau content as later
+IA-R2 decimal results.
+
+The audit checks the apparent CRF-R36/WFE-W8 strengthening directly: WFE-W8
+uses CRF-R36 but does not recover its probability partition or singleton
+response formulas, while CRF-R36 does not give WFE-W8's general bridge and
+gcd-sensitive atom bounds. No new top-level family or source-series
+connector is required.
