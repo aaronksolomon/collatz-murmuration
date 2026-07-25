@@ -1232,3 +1232,26 @@ They use affine contact profiles and last-mismatch signed-kernel geometry
 rather than dyadic selector residues. Their local transition,
 floor-loss, and transport hypotheses remain explicit, and no missing global
 selector lift is promoted.
+
+## Entry 56: Band 7B Profile, Run, And Endpoint Placement
+
+**Status: Band 7B complete 2026-07-24; fourteen addressable results retained
+and one new top-level family admitted.**
+
+L2-R4, L2-R4A, L2-R6, L2-R12, and L2-R13 attach to IA-R2 as distinct
+Green/profile results. The same-row and cross-row response theorems have
+different domains, the clearance decomposition adds minimizer switching and
+drift, and the unconditional moving-kernel factorization is not subsumed by
+the good-sign conditional two-mass theorem.
+
+L2-R26 attaches to the Sturmian determinant family only through its exact
+AB support-gap counts and density. The source's open balance, Christoffel,
+and rooted-coding continuation remains outside the canonical result.
+
+L2-R19, L2-R22, L2-R24, and L2-R29--L2-R33 form a cohesive
+run-skeleton/endpoint-clearance family. The first three reduce positive
+profile minima to an affine run recurrence and cyclic contraction gap. The
+last five supply endpoint-root existence, maximin clearance, finite
+lower-approximant arithmetic, conditional Farey saturation, and the exact
+parent-anchor top-cut interface. Good-sign alignment, row-uniform
+upper-neighbor bounds, and external reflected-cut premises are not promoted.

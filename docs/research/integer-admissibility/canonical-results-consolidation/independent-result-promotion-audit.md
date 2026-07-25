@@ -3,9 +3,9 @@
 Date: 2026-07-24
 
 Status: reviewed unnumbered theoretical promotion queue; low-rank delta
-reconciled; Bands 1--6 remove six candidates from the independent-code queue
-and retain 77 addressable family results; 34 initial candidates remain
-unaudited
+reconciled; Bands 1--6 and 7B remove six candidates from the
+independent-code queue and retain 91 addressable family results; 20 initial
+candidates remain unaudited
 
 The unified provenance crosswalk initially identified 117 reviewed live
 results whose complete statements were neither absorbed equivalents nor
@@ -47,6 +47,16 @@ separate centered-damage/reset family whose global selector lift remains
 open. Thus six of the first 83 audited candidates have left the
 independent-code queue, 77 survive as family results, and 34 initial
 candidates remain unaudited.
+
+Band 7B retains all fourteen newly audited candidates. Five attach to
+IA-R2's Green/profile side. L2-R26 contributes only its proved AB
+support-gap count-and-density core to the Sturmian determinant family; its
+open rooted coding claim remains excluded. Eight results populate one new
+run-skeleton/endpoint-clearance family with all good-sign, Farey,
+parent-anchor, and reflected-cut hypotheses preserved. Thus six of the first
+97 audited candidates have left the independent-code queue, 91 survive as
+family results, and 20 initial candidates remain unaudited. Seven of those
+twenty are the final Band 7A placements awaiting cross-band reconciliation.
 
 The earlier provisional IA-R8--IA-R28 allocation is withdrawn. The audited
 rank-zero and singleton-exclusion family from Wave 5 is likewise retained

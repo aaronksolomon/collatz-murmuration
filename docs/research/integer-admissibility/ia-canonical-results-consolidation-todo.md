@@ -526,7 +526,10 @@ unresolved members.
     family with no global selector lift asserted.
   - [x] Band 7A — RT/carry/closure routing complete; final cross-band
     compression of the low-entry specialization remains with Bands 4 and 6.
-  - [ ] Band 7B — profile, run-skeleton, and endpoint geometry.
+  - [x] Band 7B — five profile-response results attach to IA-R2; L2-R26
+    contributes only its proved count-and-density core to Sturmian geometry;
+    eight results form a run-skeleton/endpoint-clearance family with all
+    conditional interfaces preserved.
   - [ ] Band 8 — downstream cylinder localization and row/cycle bounds.
   - [ ] Band 9 — standalone architectural negative results.
 - [ ] Minimize the canonical list in every pass: if a master theorem recovers

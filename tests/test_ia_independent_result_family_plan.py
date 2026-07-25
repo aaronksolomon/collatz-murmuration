@@ -293,6 +293,44 @@ def test_band_6_separates_selector_arithmetic_from_reset_geometry() -> None:
     assert all(row["reason"] for row in rows)
 
 
+def test_band_7b_keeps_profile_and_endpoint_scope_exact() -> None:
+    rows = [row for row in _decision_rows() if row["audit_pass"] == "7B"]
+
+    assert len(rows) == 14
+    assert {row["source_result"] for row in rows} == {
+        "L2-R4",
+        "L2-R4A",
+        "L2-R6",
+        "L2-R12",
+        "L2-R13",
+        "L2-R19",
+        "L2-R22",
+        "L2-R24",
+        "L2-R26",
+        "L2-R29",
+        "L2-R30",
+        "L2-R31",
+        "L2-R32",
+        "L2-R33",
+    }
+    assert Counter(row["canonical_target"] for row in rows) == Counter(
+        {
+            "IA-R2": 5,
+            "new-family:sturmian-determinant": 1,
+            "new-family:run-skeleton-endpoint-clearance": 8,
+        }
+    )
+    assert Counter(row["outcome"] for row in rows) == Counter(
+        {
+            "retained-attached": 5,
+            "retained-new-family": 8,
+            "retained-proved-scope": 1,
+        }
+    )
+    assert all(row["independent_code_required"] == "yes" for row in rows)
+    assert all(row["reason"] for row in rows)
+
+
 def test_band_4_keeps_clean_mechanical_and_green_addresses() -> None:
     rows = [row for row in _decision_rows() if row["audit_pass"] == "4"]
 
