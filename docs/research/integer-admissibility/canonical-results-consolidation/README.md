@@ -3,8 +3,8 @@
 Date opened: 2026-07-22
 
 Status: theoretical survey, named low-rank delta audit, and first complete
-independent-result clustering pass complete; Band 7A RT attachment audit
-complete; nine attachment-audit passes remain
+independent-result clustering pass complete; Bands 1 and 7A attachment
+audits complete; eight attachment-audit passes remain
 
 This workspace implements the authorized narrow pilot in
 [`ia-canonical-results-consolidation-todo.md`](../ia-canonical-results-consolidation-todo.md).
@@ -36,12 +36,17 @@ targets only until their translation lemmas and compact proofs pass review.
   passes.
 - [`independent-result-attachment-passes.csv`](./independent-result-attachment-passes.csv)
   — exact cluster-to-pass schedule for Bands 1--6, 7A, 7B, 8, and 9.
+- [`independent-result-attachment-decisions.csv`](./independent-result-attachment-decisions.csv)
+  — accepted source-to-master subsumption decisions; independent codes are
+  reserved only for content surviving complete attachment.
 - [`independent-result-family-organization.md`](./independent-result-family-organization.md)
   — complete 117-result first-pass clustering, dependency order, and
   family-boundary review instructions.
 - [`band-7a-rt-attachment-audit.md`](./band-7a-rt-attachment-audit.md)
   — RT attachment and reciprocal-minimality audit for carry, lift, overflow,
   seams, multiscale peel, and downstream cylinder localization.
+- [`band-1-affine-attachment-audit.md`](./band-1-affine-attachment-audit.md)
+  — complete absorption of CC-R1, CC-R3, and CC-R5 into expanded IA-R1.
 - [`pilot-crosswalk.md`](./pilot-crosswalk.md) — active bidirectional source
   inventory and proposed four-family grouping.
 - [`pilot-translation-audit.md`](./pilot-translation-audit.md) — canonical

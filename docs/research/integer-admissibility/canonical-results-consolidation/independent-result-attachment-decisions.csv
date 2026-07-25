@@ -1,0 +1,4 @@
+source_result,audit_pass,outcome,canonical_target,independent_code_required,reason
+CC-R1,1,subsumed,IA-R1,no,Physical specialization of cyclic interval contraction gives the complete affine numerator formula
+CC-R3,1,subsumed,IA-R1,no,The full-period contraction with nonzero denominator gives the unique rational cyclic profile
+CC-R5,1,subsumed,IA-R1,no,The physical obstruction criterion plus the divided branch recurrence gives integrality propagation and prescribed parities

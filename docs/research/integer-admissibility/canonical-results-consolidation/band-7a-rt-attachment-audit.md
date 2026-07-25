@@ -6,6 +6,8 @@ Status: first attachment and reciprocal-minimality audit complete; no new top-le
 
 This audit revisits the original carry, lift, overflow, seam, and multiscale organization bin against the broader Resonant Transfer framework. It applies the attachment test required for every organization band: attach complete content to an existing IA/RT family when possible, identify any missing natural source-series lemma, and retain a genuinely independent family only when neither route recovers the result.
 
+The roles below identify mathematical attachment, not automatic decimal result codes. During final cross-band compression, several source results may become clauses or direct corollaries of one master theorem and disappear from the independent-code queue, as in the completed Band 1 audit.
+
 ## Main Finding
 
 The original thirteen-result bin is not one cohesive canonical family. It splits into four routes:

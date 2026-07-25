@@ -3,14 +3,17 @@
 Date: 2026-07-24
 
 Status: reviewed unnumbered theoretical promotion queue; low-rank delta
-reconciled; ready for final family clustering and dependency-ordered numbering
+reconciled; Band 1 removes three candidates by complete IA-R1 subsumption;
+114 initial independent candidates remain unresolved
 
-The unified provenance crosswalk identifies 117 reviewed live results whose
-complete statements are neither absorbed equivalents nor proved corollaries
-of IA-R1--IA-R6. Each requires independently citable canonical coverage, but
-this does not imply 68 new top-level result families. A result may become a
-decimal member of a cohesive family or, when genuinely independent, a
-standalone top-level result.
+The unified provenance crosswalk initially identified 117 reviewed live
+results whose complete statements were neither absorbed equivalents nor
+proved corollaries of IA-R1--IA-R6. The flat map below preserves that frozen
+input population. Accepted attachment decisions are recorded separately in
+[`independent-result-attachment-decisions.csv`](./independent-result-attachment-decisions.csv)
+and remove a source result from the independent-code queue whenever an
+expanded master theorem recovers it completely. Band 1 removes CC-R1, CC-R3,
+and CC-R5 in this way, leaving 114 unresolved initial candidates.
 
 The earlier provisional IA-R8--IA-R28 allocation is withdrawn. The audited
 rank-zero and singleton-exclusion family from Wave 5 is likewise retained
@@ -18,6 +21,10 @@ under an unnumbered semantic token rather than reserving IA-R7. Final codes
 will be assigned once the complete theoretical disposition map can be
 clustered by semantic cohesion and topologically ordered from foundations to
 dependent exclusions.
+
+A decimal code is not created merely to preserve a source heading:
+provenance retains the old label when its full statement maps directly to a
+master theorem.
 
 ## Flat Promotion Map
 

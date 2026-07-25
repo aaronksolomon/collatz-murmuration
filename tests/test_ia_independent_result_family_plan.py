@@ -16,6 +16,7 @@ WORKSPACE = (
 AUDIT = WORKSPACE / "independent-result-promotion-audit.md"
 PLAN = WORKSPACE / "independent-result-family-plan.csv"
 PASSES = WORKSPACE / "independent-result-attachment-passes.csv"
+DECISIONS = WORKSPACE / "independent-result-attachment-decisions.csv"
 
 
 def _audit_rows() -> list[tuple[str, str]]:
@@ -35,6 +36,11 @@ def _plan_rows() -> list[dict[str, str]]:
 
 def _pass_rows() -> list[dict[str, str]]:
     with PASSES.open(newline="", encoding="utf-8") as handle:
+        return list(csv.DictReader(handle))
+
+
+def _decision_rows() -> list[dict[str, str]]:
+    with DECISIONS.open(newline="", encoding="utf-8") as handle:
         return list(csv.DictReader(handle))
 
 
@@ -111,3 +117,13 @@ def test_every_cluster_has_one_of_the_ten_attachment_passes() -> None:
         "9",
     }
     assert all(row["review_scope"] for row in pass_rows)
+
+
+def test_band_1_sources_are_subsumed_without_new_codes() -> None:
+    rows = [row for row in _decision_rows() if row["audit_pass"] == "1"]
+
+    assert {row["source_result"] for row in rows} == {"CC-R1", "CC-R3", "CC-R5"}
+    assert all(row["outcome"] == "subsumed" for row in rows)
+    assert all(row["canonical_target"] == "IA-R1" for row in rows)
+    assert all(row["independent_code_required"] == "no" for row in rows)
+    assert all(row["reason"] for row in rows)

@@ -505,6 +505,22 @@ unresolved members.
   (profile/run/endpoint), Band 8, and Band 9. In every pass classify each
   result as an existing IA/RT-family attachment, a source-series decimal
   lemma need, or a genuinely independent canonical family/standalone result.
+  - [x] Band 1 — affine-cycle foundation: CC-R1, CC-R3, and CC-R5 are wholly
+    subsumed by an expanded IA-R1 and need no independent canonical codes.
+  - [ ] Band 2 — obstruction classes, carry classes, and representatives.
+  - [ ] Band 3 — legal boundary, repayment, sheets, and representative carry.
+  - [ ] Band 4 — mechanical-root and Green geometry.
+  - [ ] Band 5 — four parallel refinement lanes.
+  - [ ] Band 6 — selector and terminal arithmetic.
+  - [x] Band 7A — RT/carry/closure routing complete; final cross-band
+    compression of the low-entry specialization remains with Bands 4 and 6.
+  - [ ] Band 7B — profile, run-skeleton, and endpoint geometry.
+  - [ ] Band 8 — downstream cylinder localization and row/cycle bounds.
+  - [ ] Band 9 — standalone architectural negative results.
+- [ ] Minimize the canonical list in every pass: if a master theorem recovers
+  the complete source statement and hypotheses, map provenance directly to
+  that master and assign no independent decimal code. Use `IA-Rk.x` only for
+  verified semantic content that survives full-statement subsumption.
 - [ ] Reconsider the provisional IA-R1--IA-R6 partition against that complete
   ordered map; add or refactor an `IA-R*` family only when it gives genuine
   semantic compression.

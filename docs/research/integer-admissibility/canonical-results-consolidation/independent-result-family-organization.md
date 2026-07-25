@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: first complete unnumbered organization pass; exact 117-result coverage; Band 7A RT attachment audit complete; nine attachment-audit passes remain
+Status: first complete unnumbered organization pass; exact 117-result initial coverage; Bands 1 and 7A attachment audits complete; eight attachment-audit passes remain
 
 This document groups the flat promotion queue in [`independent-result-promotion-audit.md`](./independent-result-promotion-audit.md) before any final `IA-R*` numbering. The machine-checkable [`independent-result-family-plan.csv`](./independent-result-family-plan.csv) assigns each of the 59 audited provisional semantic families to exactly one of sixteen organization clusters. [`independent-result-attachment-passes.csv`](./independent-result-attachment-passes.csv) assigns those clusters to the ten ordered review passes. Because the provisional families cover all 117 retained independent results, this supplies complete queue coverage without repeating source-level statements here.
 
@@ -106,6 +106,8 @@ Every organization lane receives the same attachment and reciprocal-minimality a
 10. Band 9 — standalone architectural negative results.
 
 For each pass, every independent result must be classified as an attachment to an existing IA/RT family, a result needing a natural decimal lemma in its owning source series, or a genuinely independent canonical family/standalone theorem. A repeated band is a separate audit lane, while the four parallel Band 5 clusters are reviewed together because none depends on another at the organization level.
+
+Attachment means complete canonical compression. When an existing master theorem recovers a source result's full hypotheses and conclusion, the source result maps to that master code and receives no independent canonical number. Descriptive clauses and equation labels may preserve readability without creating `IA-Rk.x` results. A decimal result code is reserved for verified content that survives this full-statement subsumption test.
 
 ## Next Family-Boundary Pass
 

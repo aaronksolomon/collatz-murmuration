@@ -1091,3 +1091,23 @@ No new top-level family, result number, or consolidation-only bridge is
 introduced. No source-series decimal connector is presently needed. The
 organization workflow now makes ten attachment-audit passes explicit:
 Bands 1--6, 7A, 7B, 8, and 9.
+
+## Entry 49: Band 1 Affine Foundation Subsumption
+
+**Status: Band 1 complete 2026-07-24; three independent candidates removed
+by complete attachment to IA-R1.**
+
+CC-R1, CC-R3, and CC-R5 are wholly recovered by expanding IA-R1 to state its
+physical affine specialization before the general transfer and sheet
+realizations. IA-R1 interval contraction with
+$A_j=2$, $B_j=3^{w_j}$, and $q_j=w_j$ gives the exact translation numerator
+$\rho(w)$. Full-period closure gives the unique rational profile, while the
+physical obstruction criterion and divided branch recurrence give one-root
+integer admissibility with the prescribed parities.
+
+All three source labels therefore map directly to IA-R1 and require no
+independent `IA-R1.x` codes. CC-R2 and CC-R4 remain direct proof steps. No
+new top-level family or source-series connector is introduced. This pass
+fixes the governing compactness rule: descriptive clauses do not become
+decimal canonical results unless verified content survives complete
+full-statement subsumption.
