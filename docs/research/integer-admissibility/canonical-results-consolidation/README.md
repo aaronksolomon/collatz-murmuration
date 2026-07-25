@@ -3,8 +3,8 @@
 Date opened: 2026-07-22
 
 Status: theoretical survey, named low-rank delta audit, and first complete
-independent-result clustering pass complete; Bands 1--6, 7A routing, and 7B
-attachment audits complete; two attachment-audit passes remain
+independent-result clustering pass complete; Bands 1--6, 7A routing, 7B, and
+8 attachment audits complete; Band 7A final placement and Band 9 remain
 
 This workspace implements the authorized narrow pilot in
 [`ia-canonical-results-consolidation-todo.md`](../ia-canonical-results-consolidation-todo.md).
@@ -65,6 +65,9 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`band-7b-profile-run-endpoint-attachment-audit.md`](./band-7b-profile-run-endpoint-attachment-audit.md)
   — IA-R2 profile-response attachment, proved-scope filtering for the AB
   support-gap result, and a cohesive run-skeleton/endpoint-clearance family.
+- [`band-8-cylinder-row-bound-attachment-audit.md`](./band-8-cylinder-row-bound-attachment-audit.md)
+  — downstream cylinder attachment, direct AB row-floor organization, and
+  strict subsumption of two narrower bound statements.
 - [`pilot-crosswalk.md`](./pilot-crosswalk.md) — active bidirectional source
   inventory and proposed four-family grouping.
 - [`pilot-translation-audit.md`](./pilot-translation-audit.md) — canonical

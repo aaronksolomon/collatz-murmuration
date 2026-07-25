@@ -331,6 +331,51 @@ def test_band_7b_keeps_profile_and_endpoint_scope_exact() -> None:
     assert all(row["reason"] for row in rows)
 
 
+def test_band_8_subsumes_only_strictly_weaker_bounds() -> None:
+    rows = [row for row in _decision_rows() if row["audit_pass"] == "8"]
+
+    assert len(rows) == 11
+    assert {row["source_result"] for row in rows} == {
+        "WU-R16",
+        "WU-R17",
+        "WU-R18",
+        "CB-R1",
+        "CB-R3",
+        "CB-R5",
+        "CB-R6",
+        "CB-R7",
+        "CB-R9",
+        "CB-R10",
+        "CB-R11",
+    }
+    assert Counter(row["canonical_target"] for row in rows) == Counter(
+        {
+            "new-family:rho-cylinder-christoffel": 3,
+            "new-family:direct-row-floor-bounds": 6,
+            "new-standalone:external-cycle-length-bound": 2,
+        }
+    )
+    assert Counter(row["outcome"] for row in rows) == Counter(
+        {
+            "retained-attached": 3,
+            "retained-new-family": 5,
+            "retained-standalone": 1,
+            "subsumed": 2,
+        }
+    )
+    code_requirements = {
+        row["source_result"]: row["independent_code_required"] for row in rows
+    }
+    assert code_requirements["CB-R6"] == "no"
+    assert code_requirements["CB-R10"] == "no"
+    assert all(
+        requirement == "yes"
+        for result, requirement in code_requirements.items()
+        if result not in {"CB-R6", "CB-R10"}
+    )
+    assert all(row["reason"] for row in rows)
+
+
 def test_band_4_keeps_clean_mechanical_and_green_addresses() -> None:
     rows = [row for row in _decision_rows() if row["audit_pass"] == "4"]
 

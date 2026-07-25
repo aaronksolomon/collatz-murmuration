@@ -1255,3 +1255,21 @@ last five supply endpoint-root existence, maximin clearance, finite
 lower-approximant arithmetic, conditional Farey saturation, and the exact
 parent-anchor top-cut interface. Good-sign alignment, row-uniform
 upper-neighbor bounds, and external reflected-cut premises are not promoted.
+
+## Entry 57: Band 8 Cylinder And Bound Placement
+
+**Status: Band 8 complete 2026-07-24; nine addressable results retained and
+two narrower theorems genuinely subsumed.**
+
+WU-R16--WU-R18 attach to the mixed-radix $\rho$-cylinder family. They retain
+the Hensel continuation window, binary-to-ternary progression, exact partial
+closure comparison, and reciprocal budget interface while leaving the six
+selector-coordinate matches and suffix numerator-language problem open.
+
+CB-R1, CB-R3, CB-R5, CB-R7, and CB-R9 form a direct AB row-floor family.
+CB-R6 needs no code because CB-R7 proves its identical inequality on the
+strictly larger domain including $n=2,3$. CB-R11 remains a standalone
+external cycle-length theorem. Its proved $n>2.179\cdot10^{11}$ conclusion
+has the same cycle hypotheses as CB-R10 and strictly implies CB-R10's weaker
+$n>17{,}087{,}915$ conclusion, so CB-R10 remains provenance and an
+alternative proof route rather than another canonical theorem.

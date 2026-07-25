@@ -530,7 +530,9 @@ unresolved members.
     contributes only its proved count-and-density core to Sturmian geometry;
     eight results form a run-skeleton/endpoint-clearance family with all
     conditional interfaces preserved.
-  - [ ] Band 8 — downstream cylinder localization and row/cycle bounds.
+  - [x] Band 8 — three WU results attach to mixed-radix cylinders; five CB
+    results form a direct row-floor family; CB-R11 remains standalone;
+    CB-R6 and CB-R10 are strictly subsumed by stronger same-domain results.
   - [ ] Band 9 — standalone architectural negative results.
 - [ ] Minimize the canonical list in every pass: if a master theorem recovers
   the complete source statement and hypotheses, map provenance directly to

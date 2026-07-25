@@ -3,9 +3,9 @@
 Date: 2026-07-24
 
 Status: reviewed unnumbered theoretical promotion queue; low-rank delta
-reconciled; Bands 1--6 and 7B remove six candidates from the
-independent-code queue and retain 91 addressable family results; 20 initial
-candidates remain unaudited
+reconciled; Bands 1--6, 7B, and 8 remove eight candidates from the
+independent-code queue and retain 100 addressable family results; nine
+initial candidates remain unaudited
 
 The unified provenance crosswalk initially identified 117 reviewed live
 results whose complete statements were neither absorbed equivalents nor
@@ -57,6 +57,15 @@ parent-anchor, and reflected-cut hypotheses preserved. Thus six of the first
 97 audited candidates have left the independent-code queue, 91 survive as
 family results, and 20 initial candidates remain unaudited. Seven of those
 twenty are the final Band 7A placements awaiting cross-band reconciliation.
+
+Band 8 genuinely subsumes two of its eleven candidates. CB-R7 strictly
+generalizes CB-R6's identical top-row floor inequality, and the proved
+Hercher--Barina bound CB-R11 strictly implies CB-R10's weaker cycle-length
+conclusion on the same domain. Three WU results attach to the mixed-radix
+cylinder family, five CB results populate a direct AB row-floor family, and
+CB-R11 remains standalone. Thus eight of the first 108 audited candidates
+have left the independent-code queue, 100 survive as family results, and
+nine initial candidates remain unaudited.
 
 The earlier provisional IA-R8--IA-R28 allocation is withdrawn. The audited
 rank-zero and singleton-exclusion family from Wave 5 is likewise retained
