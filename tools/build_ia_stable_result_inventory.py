@@ -65,6 +65,7 @@ EXTERNAL_THEOREM_PATHS = (
 DELTA_INVENTORY_COMMITS = (
     ("f8e2309", frozenset({"CC-R7a", "CC-R7b", "CRF-R6a"})),
     ("1cba0f5", frozenset({"CRF-F7.1"})),
+    ("06d1497", frozenset({"RBN-R8.6", "RBN-R9.5"})),
 )
 
 
@@ -359,8 +360,9 @@ def render_report(rows: tuple[InventoryRow, ...], baseline_commit: str) -> str:
     next_wave = (
         [
             "Frozen-baseline theoretical coverage is complete through Wave 29.",
-            "The named LRX.1 delta is reconciled as CRF-F7.1; no known",
-            "post-baseline theorem delta remains before family clustering.",
+            "The named low-rank delta is reconciled as CRF-F7.1, RBN-R8.6,",
+            "and RBN-R9.5; no known post-baseline theorem delta remains before",
+            "family clustering.",
             "The original population remains frozen at the baseline commit;",
             "post-baseline additions enter only through an explicit named delta.",
         ]
@@ -382,8 +384,8 @@ def render_report(rows: tuple[InventoryRow, ...], baseline_commit: str) -> str:
         "",
         f"Survey baseline commit: `{baseline_commit}`.",
         "",
-        "Named source deltas: `f8e2309` (CC-R7a, CC-R7b, and CRF-R6a) and",
-        "`1cba0f5` (CRF-F7.1, promoted from manuscript LRX.1).",
+        "Named source deltas: `f8e2309` (CC-R7a, CC-R7b, and CRF-R6a),",
+        "`1cba0f5` (CRF-F7.1), and `06d1497` (RBN-R8.6 and RBN-R9.5).",
         "",
         "This report is generated from",
         "[`stable-result-inventory.csv`](./stable-result-inventory.csv) by",

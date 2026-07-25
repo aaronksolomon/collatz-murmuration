@@ -1005,3 +1005,26 @@ The second named source delta raises the explicit theoretical population from
 308 to 309. Coverage is exactly 309 of 309 with zero unresolved headings.
 The LRX.1 blocker is cleared, so final semantic clustering,
 dependency-ordered numbering, and equation-label migration may begin.
+
+## Entry 45: Low-Rank Sequence Canonical Dispatch
+
+**Status: remaining manuscript low-rank sequence promoted and reconciled
+2026-07-24; canonical families unnumbered.**
+
+The manuscript exclusion chains now use stable labels directly. Singleton
+primitivity maps to CRF-R12, the noncoprime cofactor exclusion maps to
+CRF-R42, and the complete singleton conclusion remains CRF-R45. The
+repayment proof is recorded as an alternative derivation of CRF-R45 rather
+than a duplicate theorem.
+
+Two reusable intermediate results receive decimal canonical labels inside
+the existing sparse-cap-complexity family. RBN-R8.6 is the exact three-term
+singleton specialization of the sparse repayment-span obstruction.
+RBN-R9.5 combines that specialization with Laurent's explicit bound and
+exact threshold monotonicity to exclude coprime singleton rows for
+$u>137{,}500{,}000{,}000$.
+
+The named low-rank delta now covers CRF-F7.1, RBN-R8.6, and RBN-R9.5.
+The explicit theoretical population rises from 309 to 311, with coverage
+exactly 311 of 311 and zero unresolved headings. No new canonical family,
+empirical result, or top-level `IA-R*` number is introduced.

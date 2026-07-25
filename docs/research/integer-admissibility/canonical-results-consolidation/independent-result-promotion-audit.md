@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: reviewed unnumbered theoretical promotion queue; LRX.1 delta
+Status: reviewed unnumbered theoretical promotion queue; low-rank delta
 reconciled; ready for final family clustering and dependency-ordered numbering
 
 The unified provenance crosswalk identifies 117 reviewed live results whose

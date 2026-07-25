@@ -2,7 +2,7 @@
 
 Date opened: 2026-07-22
 
-Status: theoretical survey and named LRX.1 delta audit complete; ready for
+Status: theoretical survey and named low-rank delta audit complete; ready for
 final family clustering and restructuring
 
 This workspace implements the authorized narrow pilot in
@@ -106,9 +106,9 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`delta-2026-07-24-dependency-report.md`](./delta-2026-07-24-dependency-report.md)
   — first source-delta closure and CBR correction reconciliation.
 - [`delta-2026-07-24-lrx1-dispositions.csv`](./delta-2026-07-24-lrx1-dispositions.csv)
-  — all-row zero-bridge disposition promoted from LRX.1 to CRF-F7.1.
+  — low-rank dispositions for CRF-F7.1, RBN-R8.6, and RBN-R9.5.
 - [`delta-2026-07-24-lrx1-dependency-report.md`](./delta-2026-07-24-lrx1-dependency-report.md)
-  — rank-zero dependency, non-duplication, and canonical promotion audit.
+  — rank-zero/singleton dependency, non-duplication, and canonical promotion audit.
 - [`wave-14-dispositions.csv`](./wave-14-dispositions.csv) — terminal-carry
   recurrence, boundary localization, and finite-certificate dispositions.
 - [`wave-14-dependency-report.md`](./wave-14-dependency-report.md) — symbolic
@@ -181,7 +181,7 @@ targets only until their translation lemmas and compact proofs pass review.
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.
 
-The pilot, frozen-baseline theoretical disposition survey, and named LRX.1
+The pilot, frozen-baseline theoretical disposition survey, and named low-rank
 post-baseline audit are complete. Their reviewed statements seed the
 explicitly partial theorem-facing file
 [`../ia-canonical-results.md`](../ia-canonical-results.md). Final family

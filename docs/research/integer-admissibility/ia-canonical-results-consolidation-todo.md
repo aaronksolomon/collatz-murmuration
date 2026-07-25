@@ -1,7 +1,7 @@
 # IA Canonical Results Consolidation TODO
 
 Date: 2026-07-23
-Status: theoretical survey complete through Wave 29 and the named LRX.1 delta;
+Status: theoretical survey complete through Wave 29 and the named low-rank delta;
 final family clustering, numbering, and canonical drafting are next; theory
 synthesis and new structural computation remain paused; no theorem source is
 superseded
@@ -446,13 +446,14 @@ post-baseline delta wave.
 - [x] Audit the known post-baseline delta labels CC-R7a, CC-R7b, and CRF-R6a
   in the named 2026-07-24 delta without silently moving the frozen baseline;
   the explicit theoretical population at that checkpoint is 308.
-- [x] **Pre-restructuring blocker — revisit LRX.1.** After the strengthened
-  all-row LRX.1 manuscript derivation and its theory-index entry are
-  committed, audit it against CRF-F7 and the rank-zero family in a named
-  source delta. Update the stable inventory, provenance crosswalk, canonical
-  theorem coverage, and focused equality tests before family clustering,
-  final numbering, equation-label migration, or any larger canonical
-  restructuring.
+- [x] **Pre-restructuring blocker — dispatch the manuscript low-rank
+  sequence.** CRF-F7.1 now carries the all-row zero-bridge theorem; CRF-R12
+  and CRF-R42 carry singleton primitivity and the noncoprime exclusion;
+  RBN-R8.6 and RBN-R9.5 carry the reusable repayment and large-row
+  specializations; CRF-R45 retains the complete exclusion with the repayment
+  route as an alternative proof. The named source delta, stable inventory,
+  theorem index, canonical coverage, and focused equality test are
+  synchronized at 311 of 311.
 
 Each wave must have one authoritative disposition dataset and one
 dependency report. Wave boundaries are organizational only: the completed

@@ -30,7 +30,7 @@ a reserved result number.
 |---|---:|
 | absorbed | 8 |
 | conjecture registry | 3 |
-| corollary | 152 |
+| corollary | 154 |
 | historical reference | 13 |
 | imported dependency | 16 |
 | independent IA code required | 117 |
@@ -249,7 +249,9 @@ a reserved result number.
 | [RBN-R6](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#7-rbn-r6--modulus-prime-linear-factor-and-row-gate-vacuity) | wave-11 | Proved for every coprime row and every modulus prime | Every coprime row and every prime p dividing D | Negative boundary | independent IA code required | `family:prime-local-norm-arithmetic` | The Knight unit supplies a distinguished linear factor of both binomials modulo every p dividing D, so the unmodified least factor degree is always one and cannot give a row-wide modulus-prime gate |
 | [RBN-R7](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#8-rbn-r7--exact-integral-repayment-quotient-and-content-test) | pilot | Proved | Every coprime positive-D row | Imported unchanged | imported dependency | `IA-R3` | The source is the candidate coprime repayment foundation |
 | [RBN-R8](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#9-rbn-r8--sparse-repayment-span-obstruction) | wave-6 | Proved with coefficient-unit hypotheses | Coprime positive-D rows; primal statement requires every nonzero coefficient of Q to be a 3-adic unit and dual statement requires every nonzero coefficient odd | Retained separate | independent IA code required | `family:sparse-cap-complexity-exclusion` | RBN-R7 supplies the integral repayment quotient and distinguished recurrences; zero-run divisibility plus repayment mass yields the exact sparse-span inequalities |
+| [RBN-R8.6](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#rbn-r86--singleton-sparse-repayment-specialization) | delta-2026-07-24-lrx1 | Proved for every admissible legal singleton on a coprime positive-D row in the strip 0<z<u | Coprime positive-D rows in the IA strip; admissible legal singleton bridges | Corollary | corollary | `family:sparse-cap-complexity-exclusion` | The three-term singleton boundary has three mechanically ordered zero gaps; cyclic pigeonhole and RBN-R8.2--RBN-R8.3 give the exact repayment norm and denominator bounds |
 | [RBN-R9](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#10-rbn-r9--row-uniform-sparse-circuit-inequality) | wave-6 | Proved using imported Laurent and Gouillon bounds | Coprime IA strip z<=u; admissible circuits with every nonzero coefficient a 3-adic unit | Retained separate | independent IA code required | `family:sparse-cap-complexity-exclusion` | RBN-R8 combines with Laurent's explicit two-logarithm theorem; Gouillon gives the displayed row-uniform specialization and CRF-R51 gives the height-one asymptotic corollary |
+| [RBN-R9.5](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#rbn-r95--coprime-singleton-large-row-exclusion) | delta-2026-07-24-lrx1 | Proved using Laurent's imported explicit two-logarithm theorem | Coprime rows with 1<=u<n<2u and u>137500000000 | Corollary | corollary | `family:sparse-cap-complexity-exclusion` | RBN-R8.6 and RBN-R9.2 specialize with s_Q=3 and H_Q=2; exact rational logarithm bounds and monotonicity close the displayed threshold |
 | [RE-R1](../../../../docs/research/integer-admissibility/resonant-extension/resonant-extension-results.md#re-r1--cyclic-obstruction-and-canonical-carry-class) | pilot | Proved | Every positive-D rooted word with 1<=u<n | Retained separate | independent IA code required | `IA-R1` | T1 and RE-R5 identify the physical and mechanical obstruction classes on the legal-bridge overlap; Section 13 preserves the full rooted-word scope |
 | [RE-R2](../../../../docs/research/integer-admissibility/resonant-extension/resonant-extension-results.md#re-r2--integral-splitting-of-triangular-monodromy) | pilot | Proved | Every positive-D rooted word with 1<=u<n | Retained separate | independent IA code required | `IA-R1` | Section 13 retains filtered integral splitting as a distinct realization with the same exact vanishing criterion |
 | [RE-R3](../../../../docs/research/integer-admissibility/resonant-extension/resonant-extension-results.md#re-r3--lifted-determinant-height-and-crf-r47-character) | pilot | Proved | Every legal canonical bridge; arithmetic criterion in coprime rows | Equivalent realization | absorbed | `IA-R2` | RE-R3 proves h_t=r_t+uL_t and identifies the CRF-R47 Laurent character including the unit 3^(u-1) |
@@ -908,7 +910,9 @@ a reserved result number.
 | RBN-R10 | Corollary | corollary | Exclusion corollary |
 | RBN-R11 | Retained separate | independent IA code required | Exclusion corollary |
 | RBN-R8 | Retained separate | independent IA code required | Representative refinement |
+| RBN-R8.6 | Corollary | corollary | Representative refinement |
 | RBN-R9 | Retained separate | independent IA code required | Exclusion corollary |
+| RBN-R9.5 | Corollary | corollary | Exclusion corollary |
 
 ### `family:sturmian-wall-geometry`
 
