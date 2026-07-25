@@ -1273,3 +1273,24 @@ external cycle-length theorem. Its proved $n>2.179\cdot10^{11}$ conclusion
 has the same cycle hypotheses as CB-R10 and strictly implies CB-R10's weaker
 $n>17{,}087{,}915$ conclusion, so CB-R10 remains provenance and an
 alternative proof route rather than another canonical theorem.
+
+## Entry 58: Band 7A Final Cross-Band Placement
+
+**Status: Band 7A final placement complete 2026-07-24; seven addressable
+results retained and no new top-level family admitted.**
+
+After the Band 4 mechanical-root, Band 6 parity-cylinder, and Band 8
+continuation-cylinder audits, CRF-F8 belongs to the mixed-radix
+$\rho$-cylinder family through its canonical-root lift zero, triangular
+zero tail, and exact suffix residue.
+
+WU-R5, WU-R11, WU-R15, and WU-R19 attach to IA-R2. They retain respectively
+the full-cap onset and weighted carry balance, terminal-overflow bridge loss,
+the ascent-weighted sharpening, and the final phasewise carry-free
+reduction. WU-R15 does not subsume WU-R11's more general overflow theorem,
+and WU-R19 does not force the bridge to vanish.
+
+RT-R11 and RT-R15 attach to IA-R3 as finite and symbolic repayment/closure
+companions. RT-R11 retains only its exact certificate domain, while RT-R15
+retains the positive peel identity and bounded debt but not conjectural
+positivity-preserving absorption.

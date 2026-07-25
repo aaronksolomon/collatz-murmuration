@@ -3,9 +3,9 @@
 Date: 2026-07-24
 
 Status: reviewed unnumbered theoretical promotion queue; low-rank delta
-reconciled; Bands 1--6, 7B, and 8 remove eight candidates from the
-independent-code queue and retain 100 addressable family results; nine
-initial candidates remain unaudited
+reconciled; Bands 1--8 remove eight candidates from the independent-code
+queue and retain 107 addressable family results; two initial candidates
+remain unaudited
 
 The unified provenance crosswalk initially identified 117 reviewed live
 results whose complete statements were neither absorbed equivalents nor
@@ -66,6 +66,14 @@ cylinder family, five CB results populate a direct AB row-floor family, and
 CB-R11 remains standalone. Thus eight of the first 108 audited candidates
 have left the independent-code queue, 100 survive as family results, and
 nine initial candidates remain unaudited.
+
+Final Band 7A placement retains all seven deferred candidates. CRF-F8 joins
+the mixed-radix cylinder family; WU-R5, WU-R11, WU-R15, and WU-R19 attach to
+IA-R2; and RT-R11 and RT-R15 attach to IA-R3. Conjectural peel absorption,
+selector-coordinate identification, and bridge-vanishing consequences
+remain excluded. Thus eight of the first 115 audited candidates have left
+the independent-code queue, 107 survive as family results, and only the two
+Band 9 architectural boundaries remain unaudited.
 
 The earlier provisional IA-R8--IA-R28 allocation is withdrawn. The audited
 rank-zero and singleton-exclusion family from Wave 5 is likewise retained

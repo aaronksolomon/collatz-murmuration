@@ -3,8 +3,8 @@
 Date opened: 2026-07-22
 
 Status: theoretical survey, named low-rank delta audit, and first complete
-independent-result clustering pass complete; Bands 1--6, 7A routing, 7B, and
-8 attachment audits complete; Band 7A final placement and Band 9 remain
+independent-result clustering pass complete; Bands 1--8 including final 7A
+cross-band placement complete; only Band 9 remains
 
 This workspace implements the authorized narrow pilot in
 [`ia-canonical-results-consolidation-todo.md`](../ia-canonical-results-consolidation-todo.md).

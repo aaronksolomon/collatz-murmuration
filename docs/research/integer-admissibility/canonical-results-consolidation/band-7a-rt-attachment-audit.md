@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: first attachment and reciprocal-minimality audit complete; no new top-level canonical family or source-series connector admitted
+Status: final cross-band placement complete after Bands 4, 6, and 8; no new top-level canonical family or source-series connector admitted
 
 This audit revisits the original carry, lift, overflow, seam, and multiscale organization bin against the broader Resonant Transfer framework. It applies the attachment test required for every organization band: attach complete content to an existing IA/RT family when possible, identify any missing natural source-series lemma, and retain a genuinely independent family only when neither route recovers the result.
 
@@ -73,8 +73,30 @@ flowchart TD
 
 This is an attachment graph, not a final numbering proposal. WU-R16--WU-R18 also retain their exact CRF and affine-prefix prerequisites, which will be audited with the cylinder lanes.
 
+## Final Cross-Band Placement
+
+The Band 4 mechanical-root audit, Band 6 parity-cylinder audit, and Band 8 continuation-cylinder audit resolve the seven deferred results:
+
+| Result | Final canonical target | Scope retained |
+|---|---|---|
+| CRF-F8 | Mixed-radix $\rho$-cylinder/Christoffel family. | Canonical-root lift zero, aligned address tail, and exact suffix residue under the explicit asymptotic or $n\ge505$ onset. |
+| WU-R5 | IA-R2 representative-transfer side. | Full-cap onset at $n\ge91$, quarter-cap onset at $n\ge505$, and exact weighted compressed-carry balance. |
+| WU-R11 | IA-R2 rooted-loss/representative side. | Terminal overflow implies macroscopic bridge rise and quantitative loss under its cycle-facing hypotheses. |
+| WU-R15 | IA-R2 rooted-loss/representative side. | Ascent-specific Green weight and sharper overflow-loss bound. |
+| WU-R19 | IA-R2 representative-transfer side. | Phasewise lift zero and carry-free reduction for hypothetical positive cycles with $n\ge505$. |
+| RT-R11 | IA-R3 repayment/closure side. | Exact finite height-two wall crossing and exhaustive short-code certificate in its declared reduced-row scope. |
+| RT-R15 | IA-R3 repayment/closure side. | Exact positive top-layer peel identity and bounded signed debt; conjectural absorption excluded. |
+
+CRF-F8 joins the cylinder family rather than IA-R2 because its conclusions are statements about the least parity-cylinder representative, triangular zero tail, and suffix address. WU-R5 remains under IA-R2 because its surviving distinctive conclusion is the weighted representative-carry balance; CRF-F8 does not recover its $n\ge91$ full-cap onset or balance identity.
+
+WU-R11 and WU-R15 both remain addressable. WU-R15 sharpens the ascent weights but assumes WU-R11's overflow setup and does not replace WU-R11's general terminal-overflow rise theorem. WU-R19 removes every phase lift and carry on the final hypothetical-cycle branch but explicitly does not force the bridge to vanish.
+
+RT-R11 remains a computer-assisted proved finite theorem. RT-R15 contributes only its proved peel identity; the proposed positivity-preserving debt absorption stays conjectural and outside canonical results.
+
 ## Reciprocal-Minimality Decision
 
-The expanded IA-R2 representative-transfer family can own WU-R1, WU-R4, and WU-R10 as independently citable children without claiming that RT-R5 alone implies their complete representative statements. CRF-F8, WU-R5, WU-R11, WU-R15, and WU-R19 form a dependent cycle-facing specialization whose final attachment must be reconciled with the Band 4 mechanical-root and Band 6 selector families. RT-R11 and RT-R15 stay direct IA-R3 companions. WU-R16--WU-R18 remain outside the RT family.
+Band 7A removes no theorem from the independent-code queue. CRF-F8 becomes an addressable mixed-radix cylinder member; WU-R5, WU-R11, WU-R15, and WU-R19 become addressable IA-R2 members; and RT-R11 and RT-R15 become addressable IA-R3 members. No intermediary carry, overflow, or seam family is introduced.
 
-The audit therefore reduces the apparent four-way carry/lift/overflow/seam cluster without erasing representative hypotheses or introducing an intermediary canonical bridge.
+The earlier routing of WU-R1, WU-R4, and WU-R10 was finalized in Band 3 under IA-R2. WU-R16--WU-R18 were finalized in Band 8 under mixed-radix cylinders. The complete thirteen-result routing table above is therefore resolved without erasing representative hypotheses or manufacturing a consolidation-only bridge.
+
+After Bands 1--8 including final Band 7A placement, eight of the first 115 audited candidates have left the independent-code queue, 107 remain addressable, and only the two Band 9 architectural boundaries remain unaudited.

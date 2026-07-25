@@ -524,8 +524,9 @@ unresolved members.
     cylinder family; seven results form selector/terminal arithmetic; three
     local shifted-margin and reset results form a separate centered-damage
     family with no global selector lift asserted.
-  - [x] Band 7A — RT/carry/closure routing complete; final cross-band
-    compression of the low-entry specialization remains with Bands 4 and 6.
+  - [x] Band 7A — final cross-band placement complete: CRF-F8 joins
+    mixed-radix cylinders; four WU consequences attach to IA-R2; RT-R11 and
+    RT-R15 attach to IA-R3; no intermediary carry/overflow family is needed.
   - [x] Band 7B — five profile-response results attach to IA-R2; L2-R26
     contributes only its proved count-and-density core to Sturmian geometry;
     eight results form a run-skeleton/endpoint-clearance family with all

@@ -376,6 +376,31 @@ def test_band_8_subsumes_only_strictly_weaker_bounds() -> None:
     assert all(row["reason"] for row in rows)
 
 
+def test_band_7a_final_cross_band_placement_needs_no_bridge_family() -> None:
+    rows = [row for row in _decision_rows() if row["audit_pass"] == "7A"]
+
+    assert len(rows) == 7
+    assert {row["source_result"] for row in rows} == {
+        "CRF-F8",
+        "WU-R5",
+        "WU-R11",
+        "WU-R15",
+        "WU-R19",
+        "RT-R11",
+        "RT-R15",
+    }
+    assert Counter(row["canonical_target"] for row in rows) == Counter(
+        {
+            "new-family:rho-cylinder-christoffel": 1,
+            "IA-R2": 4,
+            "IA-R3": 2,
+        }
+    )
+    assert all(row["outcome"] == "retained-attached" for row in rows)
+    assert all(row["independent_code_required"] == "yes" for row in rows)
+    assert all(row["reason"] for row in rows)
+
+
 def test_band_4_keeps_clean_mechanical_and_green_addresses() -> None:
     rows = [row for row in _decision_rows() if row["audit_pass"] == "4"]
 
