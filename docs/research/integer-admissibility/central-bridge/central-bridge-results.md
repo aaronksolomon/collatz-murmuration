@@ -1104,7 +1104,7 @@ $q_{t+1}=\cdots=q_{t+\ell}=0$ gives
 The powers of $2$ and $3$ are coprime, so $3^\ell\mid\beta_t$.
 CBR-R4.11 makes $\beta_t$ nonzero, proving (CBR-R5.2).
 
-List the cyclic source positions as $s_1,ldots,s_K$, with
+List the cyclic source positions as $s_1,\ldots,s_K$, with
 $s_{K+1}=s_1+u$, and put $m_i=s_{i+1}-s_i$.  The $i$th repayment block is
 
 ```math
@@ -1170,11 +1170,11 @@ complementary subsequence $K_j=O(\sqrt{u_j})$; the sequence hypothesis makes
 the second term $o(u_j)$, and $K_j\log K_j=o(u_j)$. Thus
 $K_j^2\log2\ge u_j\log3-o(u_j)$, which is (CBR-R5.6). $\square$
 
-For (CBR-R5.7), put $\Lambda_j=n_j\log2-u_j\log3>0$. Laurent's specialized
+For (CBR-R5.7), put $\mathcal L_j=n_j\log2-u_j\log3>0$. Laurent's specialized
 bound gives
 
 ```math
-\log\Lambda_j
+\log\mathcal L_j
 \ge
 -25.2\log3
 \left[\max\{\log(cu_j)+0.38,10\}\right]^2,
@@ -1182,9 +1182,9 @@ bound gives
 c=1+\frac2{\log3}.
 ```
 
-Since $\delta_j=1-e^{-\Lambda_j}$, one has
-$\delta_j\ge\Lambda_j/2$ for $0<\Lambda_j\le1$ and
-$\delta_j>1/2$ for $\Lambda_j>1$. Therefore
+Since $\delta_j=1-e^{-\mathcal L_j}$, one has
+$\delta_j\ge\mathcal L_j/2$ for $0<\mathcal L_j\le1$ and
+$\delta_j>1/2$ for $\mathcal L_j>1$. Therefore
 $\log(1/\delta_j)=O((\log u_j)^2)=o(\sqrt{u_j})$, and (CBR-R5.6) applies.
 $\square$
 
@@ -1444,9 +1444,9 @@ nonzero coefficients are divisible by $3$.
 Put
 
 ```math
-\Lambda=n\log2-u\log3>0,
+\mathcal L=n\log2-u\log3>0,
 \qquad
-\delta=\frac D{2^n}=1-e^{-\Lambda}.
+\delta=\frac D{2^n}=1-e^{-\mathcal L}.
 ```
 
 The CBR-R2 hypothesis $0<z<u$ places the row in the RBN-R9 strip
@@ -1454,14 +1454,14 @@ $z\le u$.  The row-only estimate RBN-R9.3 is independent of the circuit
 coefficient hypothesis and gives
 
 ```math
-\log\Lambda
+\log\mathcal L
 \ge
 -C_G\max\{\log(cu)+3.1,1000\}.
 \tag{CBR-R8.6}
 ```
 
-If $0<\Lambda\le1$, then $1-e^{-\Lambda}\ge\Lambda/2$; if
-$\Lambda\ge1$, then $1-e^{-\Lambda}>1/2$.  Therefore
+If $0<\mathcal L\le1$, then $1-e^{-\mathcal L}\ge\mathcal L/2$; if
+$\mathcal L\ge1$, then $1-e^{-\mathcal L}>1/2$.  Therefore
 
 ```math
 \log\frac1\delta

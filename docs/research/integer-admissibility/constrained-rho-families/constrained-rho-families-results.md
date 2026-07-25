@@ -3,9 +3,10 @@
 Date: 2026-07-16
 Status: active standalone results file; established claims are labeled below
 
-Namespace: canonical external result codes are `CRF-F1`--`CRF-F8` and
-`CRF-R1`--`CRF-R54` (with no `CRF-R27`).  The former bare codes `F*` and
-`R*` remain legacy aliases for historical packets, ledgers, and snapshots.
+Namespace: canonical external result codes are `CRF-F1`--`CRF-F8`, including
+the decimal refinement `CRF-F7.1`, and `CRF-R1`--`CRF-R54` (with no
+`CRF-R27`). The former bare codes `F*` and `R*` remain legacy aliases for
+historical packets, ledgers, and snapshots.
 
 Notation repair (2026-07-17): the odd-step zero-gap word is now
 $\boldsymbol\gamma=(\gamma_i)_i$, and its minimum rooted numerator is
@@ -220,6 +221,58 @@ least-period nontrivial positive integer cycle. $\square$
 This exclusion is independent of the unfinished canonical ABC parent-anchor
 proof.  The latter remains a potentially reusable obstruction module, but it
 is not needed to close the rank-zero bridge family.
+
+### CRF-F7.1 — All-row zero-bridge cycle exclusion
+
+**Status: Proved from CRF-F6--CRF-F7 and affine fixed-point reduction.** For
+every row
+
+```math
+1\le u<n,
+\qquad
+D=2^n-3^u>0,
+```
+
+the zero bridge $L=0$ encodes no nontrivial positive integer cycle. No
+least-period hypothesis is imposed on the displayed row or word.
+
+**Proof.** Put $d=\gcd(n,u)$ and
+
+```math
+n=dn_0,
+\qquad
+u=du_0.
+```
+
+The zero-bridge one-positions satisfy
+
+```math
+\left\lfloor\frac{tn}{u}\right\rfloor
+=
+jn_0+\left\lfloor\frac{sn_0}{u_0}\right\rfloor
+\qquad
+(t=ju_0+s,\ 0\le s<u_0),
+```
+
+so its parity word is $w_0=v^d$, where $v$ is the coprime-row zero word for
+$(n_0,u_0)$. Write its affine branch composition as
+$T_v(x)=ax+b$. Since $D>0$,
+
+```math
+a=\frac{3^{u_0}}{2^{n_0}}<1.
+```
+
+Thus $T_v$ and $T_v^d$ have the same unique fixed point. If $w_0$ encoded a
+positive integer cycle, then $v$ would encode the same cycle. Because
+$\gcd(n_0,u_0)=1$, the word $v$ is primitive. If the encoded orbit closed
+earlier, its parity word would make $v$ a proper power, so $v$ is the
+least-period representation. CRF-F7 excludes a nontrivial positive cycle
+with zero bridge at least period. Therefore $w_0$ cannot encode one. $\square$
+
+This is the results-file promotion of manuscript result LRX.1. The
+manuscript's boundary-character derivation supplies an alternative proof;
+the theorem above records the smaller dependency path and supersedes the
+least-period scope restriction of CRF-F7 for downstream use.
 
 ### CRF-F8 — Explicit canonical-root low entry and singleton suffix
 

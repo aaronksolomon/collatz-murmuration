@@ -565,6 +565,27 @@ L_0=L_u=0.
   necklace is a proper power and contradicts minimal-cycle primitivity. Hence
   $L=0$ cannot encode a least-period nontrivial positive integer cycle.
 
+- **All-row zero-bridge cycle exclusion (CRF-F7.1; manuscript LRX.1).** —
+  *Proved from CRF-F6--CRF-F7 and affine fixed-point reduction.* For every row
+  with $1\le u<n$ and $D=2^n-3^u>0$, the zero bridge is excluded without a
+  least-period hypothesis on the displayed word. If
+  $d=\gcd(n,u)$, its mechanical word is $v^d$ for the reduced coprime row.
+  Since the affine maps $T_v$ and $T_v^d$ have the same unique fixed point,
+  any positive cycle encoded by the displayed word is already encoded by the
+  primitive word $v$. Earlier closure would make $v$ a proper power, so it is
+  the least-period representation; CRF-F7 excludes it. Hence
+
+  ```math
+  L=0
+  \Longrightarrow
+  L\text{ encodes no nontrivial positive integer cycle}.
+  ```
+
+  Source: [`constrained-rho-families-results.md`](integer-admissibility/constrained-rho-families/constrained-rho-families-results.md), CRF-F7.1.
+  The manuscript's
+  [`formal-derivation-exclusion.md`](integer-admissibility/manuscript/low-rank-extensions/formal-derivation-exclusion.md)
+  retains the alternative boundary-character derivation under label LRX.1.
+
 - **Explicit canonical-root low entry and singleton suffix (CRF-F8).** —
   *Proved from canonical rooted loss and SP-R1--SP-R5 plus SP-R9.* Fix $\alpha>0$ and an
   integer cap $B(n)$ with $\alpha n\le B(n)\le n$ eventually. Then for some
@@ -2854,8 +2875,8 @@ Sources: [`hercher.md`](hercher/hercher.md),
 - **Hercher local-minimum bound.** — *Imported proved.* Every nontrivial
   positive integer Collatz cycle has at least $92$ local minima.
 
-- **Hercher odd-count bound.** — *Imported proved conditional on Barina's
-  verification through $2^{71}$.* Every nontrivial positive integer Collatz
+- **Hercher odd-count bound.** — *Imported proved conditional on Bařina's
+  verified-convergence limit $2^{71}$.* Every nontrivial positive integer Collatz
   cycle has more than $1.375\times10^{11}$ odd elements.
 
 - **Knight no-high-cycle theorem.** — *Imported proved.* Apart from the

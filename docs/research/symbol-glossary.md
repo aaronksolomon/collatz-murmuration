@@ -35,6 +35,7 @@ add the symbol here if it is meant to persist beyond local scratch work.
 | $D$ | Row denominator | Cycle equation | $D=2^n-3^u$; positive iff $u/n<1/\log_2 3$. |
 | $\lambda_3$ | Critical Collatz slope | Cycle bounds | $\lambda_3=\log_2 3$.  Replaces ambiguous bare $\lambda$ in new cycle-bound prose. |
 | $\Lambda_{n,u}$ | Row expansion ratio | IA / RLL | $\Lambda_{n,u}=2^n/3^u$.  Positive-denominator rows have $\Lambda_{n,u}>1$. |
+| $\mathcal L_{n,u}$ | Logarithmic row separation | IA / linear forms | $\mathcal L_{n,u}=n\log2-u\log3=\log\Lambda_{n,u}$. Use $\mathcal L$ after fixing the row; do not use bare $\Lambda$ for this linear form. |
 | $\varepsilon_{n,u}$ | Total row excess | Cycle bounds / IA | $n-u\lambda_3=\log_2\Lambda_{n,u}$. Bare $\varepsilon$ may be used after the row is fixed; the functional form $\varepsilon(n,u)$ is acceptable when the row arguments vary inside a theorem. |
 | $\bar\varepsilon_{n,u}$ | Normalized slope excess | Cycle bounds | $n/u-\lambda_3=\varepsilon_{n,u}/u$. This is the exponent in the direct AB envelope $1/[3(2^{\bar\varepsilon_{n,u}}-1)]$; $\bar\varepsilon(n,u)$ is the accepted functional form. |
 | $X_{\mathrm{known}}$ | Available verified-basin ceiling | Cycle exclusion | Largest imported starting-value threshold used by this repo; currently $X_{\mathrm{known}}=2^{71}$ from Barina. |
