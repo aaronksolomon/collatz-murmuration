@@ -2,7 +2,7 @@
 
 Date: 2026-07-24
 
-Status: first complete unnumbered organization and attachment pass; exact 117-result initial coverage; all ten audits complete; family dependency DAG and topological ordering are next
+Status: complete unnumbered organization and attachment pass; exact 117-result initial coverage; all ten audits and the final sixteen-node family DAG plus 109-child topological order complete
 
 This document groups the flat promotion queue in [`independent-result-promotion-audit.md`](./independent-result-promotion-audit.md) before any final `IA-R*` numbering. The machine-checkable [`independent-result-family-plan.csv`](./independent-result-family-plan.csv) assigns each of the 59 audited provisional semantic families to exactly one of sixteen organization clusters. [`independent-result-attachment-passes.csv`](./independent-result-attachment-passes.csv) assigns those clusters to the ten ordered review passes. Because the provisional families cover all 117 retained independent results, this supplies complete queue coverage without repeating source-level statements here.
 

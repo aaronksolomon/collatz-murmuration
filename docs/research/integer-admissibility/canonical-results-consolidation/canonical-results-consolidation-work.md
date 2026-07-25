@@ -1315,3 +1315,34 @@ The two results do not share hypotheses, conclusions, or a proof mechanism,
 so no architectural-boundary family is manufactured. The complete ten-pass
 map now gives final dispositions to all 117 initial candidates: 109 remain
 addressable and eight require no independent canonical code.
+
+## Entry 60: Final Family DAG And Topological Order
+
+**Status: Complete 2026-07-25; sixteen unnumbered top-level nodes and an
+exact child order cover all 109 addressable results.**
+
+The completed disposition map yields six stable IA families, seven new
+families, and three standalone theorems. The machine-readable topology
+records exact child counts, proved interfamily edges, dependency depths, and
+a stable-core-compatible topological order without reserving IA-R7 or later.
+The generated child topology then orders every independently citable result
+within its final family by the reviewed dependency tier and frozen source-map
+position. The latter is only a deterministic tie-break and does not create
+unsupported theorem edges.
+
+The established core is IA-R1 to IA-R2 and IA-R3, with IA-R1 also feeding
+the generic IA-R4 circuit family; IA-R3 and IA-R4 meet at IA-R5, and IA-R5
+feeds the contracted prime-depth portion of IA-R6. The new families attach
+only through proved interfaces.
+
+Three missing connectors are preserved as deliberate non-edges: the open
+Layer 1-to-Layer 2 rooted coding, the missing centered-damage global selector
+lift, and WU-R17's unresolved first-loss-cylinder/selector-coordinate
+identification. The direct row-floor family likewise has no edge to the
+imported Hercher--Barina cycle-length theorem.
+
+The IA-R1--IA-R6 boundaries survive reconsideration. In particular, general
+sparse complexity remains outside low-height IA-R5, and the cylinder,
+Sturmian, selector, centered-damage, run-skeleton, and direct row-floor
+objects remain genuinely distinct. The next operation is the canonical
+symbol glossary and symbol-collision audit.

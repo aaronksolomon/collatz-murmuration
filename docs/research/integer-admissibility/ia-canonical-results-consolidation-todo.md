@@ -2,10 +2,10 @@
 
 Date: 2026-07-23
 Status: theoretical survey complete through Wave 29 and the named low-rank delta;
-independent-result family clustering and dependency ordering are next; the
-canonical symbol glossary follows that organization pass and precedes equation
-migration and numbering; theory synthesis and new structural computation
-remain paused; no theorem source is superseded
+independent-result family clustering and dependency ordering are complete;
+the canonical symbol glossary is next and precedes equation migration and
+numbering; theory synthesis and new structural computation remain paused; no
+theorem source is superseded
 
 ## 1. Decision And Intended Artifact
 
@@ -497,7 +497,7 @@ unresolved members.
 - [x] Cluster all 117 retained independent results by semantic cohesion,
   without assigning numbers or drafting around the provisional IA-R1--IA-R6
   partition.
-- [ ] Construct the family dependency DAG and topologically order the
+- [x] Construct the family dependency DAG and topologically order the
   unnumbered families and independently citable children from foundations to
   dependent exclusions.
 - [x] Complete the same attachment and reciprocal-minimality audit across ten
@@ -547,7 +547,7 @@ unresolved members.
   theorem; a later `IA-Rk.x` code for logically unreduced content that fits
   the `IA-Rk` family; and a new top-level family only for a genuinely distinct
   canonical object or theorem architecture.
-- [ ] Reconsider the provisional IA-R1--IA-R6 partition against that complete
+- [x] Reconsider the provisional IA-R1--IA-R6 partition against that complete
   ordered map; add or refactor an `IA-R*` family only when it gives genuine
   semantic compression.
 - [ ] Create `ia-canonical-symbol-glossary.md` from the complete unnumbered

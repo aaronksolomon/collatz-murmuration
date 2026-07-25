@@ -2,9 +2,9 @@
 
 Date opened: 2026-07-22
 
-Status: theoretical survey, named low-rank delta audit, first complete
-independent-result clustering pass, and all ten attachment audits complete;
-all 117 initial promotion candidates have final dispositions
+Status: theoretical survey, named low-rank delta audit, all ten attachment
+audits, and the final unnumbered family-and-child DAG/topological order
+complete; all 117 initial promotion candidates have final dispositions
 
 This workspace implements the authorized narrow pilot in
 [`ia-canonical-results-consolidation-todo.md`](../ia-canonical-results-consolidation-todo.md).
@@ -42,6 +42,17 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`independent-result-family-organization.md`](./independent-result-family-organization.md)
   — complete 117-result first-pass clustering, dependency order, and
   family-boundary review instructions.
+- [`canonical-family-dag-and-topology.md`](./canonical-family-dag-and-topology.md)
+  — final sixteen-node unnumbered family DAG, stable-core-compatible
+  topological order, and deliberate non-edges.
+- [`canonical-family-topology.csv`](./canonical-family-topology.csv)
+  — machine-checkable family nodes, child counts, dependency depths, and
+  topological order.
+- [`canonical-family-dependencies.csv`](./canonical-family-dependencies.csv)
+  — machine-checkable proved interfamily edges and their exact bases.
+- [`canonical-child-topology.csv`](./canonical-child-topology.csv)
+  — generated exact order of all 109 independently citable children within
+  the final family order.
 - [`band-7a-rt-attachment-audit.md`](./band-7a-rt-attachment-audit.md)
   — RT attachment and reciprocal-minimality audit for carry, lift, overflow,
   seams, multiscale peel, and downstream cylinder localization.

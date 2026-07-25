@@ -5,7 +5,9 @@ Date: 2026-07-24
 Status: reviewed unnumbered theoretical promotion queue; low-rank delta
 reconciled; all ten attachment audits complete; eight candidates removed
 from the independent-code queue; 109 addressable results retained; no
-initial candidate remains unaudited
+initial candidate remains unaudited; final family DAG and exact 109-child
+topological order recorded in
+[`canonical-family-dag-and-topology.md`](./canonical-family-dag-and-topology.md)
 
 The unified provenance crosswalk initially identified 117 reviewed live
 results whose complete statements were neither absorbed equivalents nor

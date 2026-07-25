@@ -1,0 +1,16 @@
+predecessor,successor,dependency_basis
+IA-R1,IA-R2,Legal transfer and rooted Green geometry specialize the affine cycle system
+IA-R1,IA-R4,Positive bounded circuits use affine transfer composition and cyclic closure
+IA-R2,IA-R3,Integral repayment is defined for compatible legal boundaries and representatives
+IA-R3,IA-R5,Low-height span contraction uses positive integral boundary repayment
+IA-R4,IA-R5,Low-height localization uses mixed-radix pins and positive circuit descent
+IA-R5,IA-R6,The contracted prime-depth obstruction uses the span circuit and its scalar elimination
+IA-R1,new-family:direct-row-floor-bounds,The row floor is defined from affine cyclic coordinates and AB minimax
+IA-R2,new-family:rho-cylinder-christoffel,First-loss completion and cycle-facing cylinder members use canonical rooted loss
+IA-R2,new-family:sturmian-determinant,Endpoint and wall members use the canonical mechanical profile and its rooted coordinates
+IA-R2,new-family:centered-damage-reset,Shifted-margin and reset members compare candidates with the canonical AB profile
+IA-R2,new-family:run-skeleton-endpoint-clearance,The positive valley recurrence is the run-level compression of canonical profile geometry
+IA-R3,new-family:boundary-complexity-exclusion,Sparse and unit-free complexity theorems use exact integral repayment
+new-family:rho-cylinder-christoffel,new-family:selector-terminal-arithmetic,Selector residues and terminal carries use the least parity-cylinder address and shadow lift
+new-family:boundary-complexity-exclusion,new-standalone:universal-loss-bound-counterfamily,The counterfamily evaluates and refutes universal loss-versus-complexity conclusions in the boundary setting
+IA-R5,new-standalone:span-pin-counterexample-certificate,The exact certificate tests the low-height contracted span and CRT pin architecture
