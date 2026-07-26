@@ -1377,3 +1377,22 @@ source sections were therefore scanned, and a separate collision audit now
 evaluates descriptive operators, fresh glyphs, established scripted forms,
 and alternate terminology. Equation-label migration remains blocked until
 that replacement set is complete.
+
+## Entry 62: Dedicated Symbol-Strategy Ledger
+
+**Status: Opened 2026-07-25; strategy recording separated from migration.**
+
+Canonical notation design now has its own append-only ledger,
+`canonical-symbol-work.md`. This keeps accepted semantic decisions stable
+while preventing a notation discussion from silently editing theorem files,
+source results, equation labels, or the project-wide glossary.
+
+The first accepted decision reserves $\mathbf g=(g_t)_t$ for the foundational
+temporal zero-gap word and retains $\upsilon_j$ as the physical lift
+coordinate. The historical closure gap is redundant:
+$g_j^{\mathrm{old}}=-2\upsilon_j$. It remains a provenance alias rather than
+a third canonical state variable.
+
+The next recorded decisions will address the transfer element, the
+transfer/Green operator family, and the Knight subgroup. Canonical migration
+remains deferred until that first-order collision set closes.

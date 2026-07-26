@@ -557,6 +557,17 @@ unresolved members.
 - [ ] Audit every symbol used by the planned canonical spine for exactly one
   canonical definition or an explicitly local role; resolve collisions
   before theorem numbering.
+  - [x] Open the append-only `canonical-symbol-work.md` strategy and decision
+    ledger; notation decisions do not authorize theorem-file migration.
+  - [x] Reserve $\mathbf g=(g_t)_t$ for the temporal zero-gap word, retain
+    $\upsilon_j$ as the physical lift coordinate, and demote the historical
+    closure gap to the provenance identity
+    $g_j^{\mathrm{old}}=-2\upsilon_j$.
+  - [ ] Rename the transfer element currently denoted $h$.
+  - [ ] Reconcile the transfer-operator family and reserve Green notation for
+    genuine inverse or response operators.
+  - [ ] Rename the Knight subgroup without colliding with Knight rings or
+    Green notation.
 - [ ] Migrate display equations from the ambiguous `IA-Rk.x` form to
   `IA-EQk.x` and verify every equation reference before decimal result labels
   are introduced.

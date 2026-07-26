@@ -59,6 +59,9 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`canonical-symbol-collision-audit.md`](./canonical-symbol-collision-audit.md)
   — active semantic collision set and evaluation of fresh glyphs, descriptive
   operators, scripted variants, and alternate terminology.
+- [`canonical-symbol-work.md`](./canonical-symbol-work.md)
+  — append-only strategy and decision ledger for the core notation redesign;
+  accepted decisions do not authorize migration by themselves.
 - [`canonical-symbol-lexical-inventory.csv`](./canonical-symbol-lexical-inventory.csv)
   — raw collision pressure measured across the exact 109 retained source
   sections.
