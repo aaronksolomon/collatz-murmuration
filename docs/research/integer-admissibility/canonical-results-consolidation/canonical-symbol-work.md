@@ -148,3 +148,108 @@ No source result file is renamed. Later migration must update only the canonical
 3. Rename the Knight subgroup without colliding with Knight rings or the Green-operator family.
 4. Complete the core-only glossary after those decisions.
 5. Prepare, but do not yet execute, the exact old-to-new migration map for IA-R1--IA-R6.
+
+## Entry 3: Transfer Factor, Principal Ideal, And The Reserved F-Family
+
+**Status: Accepted semantic decision 2026-07-25; migration deferred.**
+
+### Canonical object
+
+The element historically denoted
+
+```math
+h=2S^cY^{z_0}-3
+```
+
+is the distinguished transfer factor in the sheet Knight ring. It is foundational to:
+
+- representation of the mechanical transfer by ring multiplication;
+- the cyclic obstruction quotient and Smith form;
+- the exact cofactor identity;
+- integral repayment and simultaneous boundary repayment; and
+- the coprime polynomial quotient.
+
+The accepted canonical notation is
+
+```math
+\boxed{
+f_d:=2S^cY^{z_0}-3
+\in\mathscr K_d.}
+```
+
+Its principal transfer ideal is
+
+```math
+\boxed{
+\mathfrak f_d:=(f_d)\subseteq\mathscr K_d.}
+```
+
+These are related forms of one semantic family: $f_d$ is the ring element and $\mathfrak f_d$ is the principal ideal it generates. Multiplication by the element remains provisionally $m_{f_d}$ until the transfer/Green operator decision fixes the canonical operator family.
+
+The core identities will eventually read
+
+```math
+f_dW=D,
+\qquad
+f_dU=V,
+\qquad
+\mathscr K_d/\mathfrak f_d
+\cong\mathbb Z/D\mathbb Z.
+```
+
+The coprime specialization is
+
+```math
+\boxed{f_1=2Y^z-3.}
+```
+
+The historical transfer-element alias $h$ remains unchanged in source files and is recorded only in provenance after migration. This releases $h$ for the bridge-superlevel index required by the fixed coordinate namespace.
+
+### F-family cleanup
+
+The base $f$ is reserved for the transfer-factor family. The following conflicting uses must move during canonical migration:
+
+1. The coprime modulus polynomial
+
+   ```math
+   f=Y^u-2
+   ```
+
+   becomes
+
+   ```math
+   P_2(Y):=Y^u-2.
+   ```
+
+2. A local sheet-defect polynomial
+
+   ```math
+   f(Y)=\sum_j\delta_jY^j
+   ```
+
+   becomes
+
+   ```math
+   \delta(Y):=\sum_j\delta_jY^j.
+   ```
+
+3. The uppercase quantity $F(L)$ and the rooted family $F_i(\mathbf g)$ are translation numerators. They must join the canonical $\rho$-family rather than remain unrelated objects distinguished from $f_d$ only by capitalization:
+
+   ```math
+   F(L)\longrightarrow\rho(L),
+   \qquad
+   F_i(\mathbf g)\longrightarrow\rho_i(\mathbf g).
+   ```
+
+The exact argument conventions for $\rho(L)$ and $\rho_i(\mathbf g)$ will be checked during the migration-map pass so that they remain visibly compatible with the physical translation numerators $\rho_j(w)$.
+
+### Rejected alternatives
+
+- $\digamma_d$ was source-text free but rejected because its spoken name is too close to the scalar Knight unit $\gamma$ and its renderer portability is less certain.
+- $\mathfrak f_d$ alone was rejected for the element because fraktur is better used for the generated principal ideal.
+- $\mathsf f_d$ and $\mathrm f_d$ were rejected because they distinguish the object only by font.
+- $\phi_d$, $\varphi_d$, and $\mathcal F_d$ were rejected because their families already carry phase, cyclotomic, Fourier, or function-space meanings.
+
+No canonical or source theorem file is changed by this strategy decision.
+
+The first item in the earlier active decision queue is now closed. The remaining queue begins with transfer/Green operator reconciliation, followed by the Knight subgroup.

@@ -1396,3 +1396,18 @@ a third canonical state variable.
 The next recorded decisions will address the transfer element, the
 transfer/Green operator family, and the Knight subgroup. Canonical migration
 remains deferred until that first-order collision set closes.
+
+## Entry 63: Transfer-Factor Symbol Strategy
+
+**Status: Accepted 2026-07-25; migration deferred.**
+
+The dedicated symbol ledger now reserves $f_d$ for the distinguished
+transfer-factor element and $\mathfrak f_d=(f_d)$ for its principal ideal.
+The multiplication operator remains provisional until the transfer/Green
+operator family is reconciled.
+
+To make the base genuinely exclusive, later canonical migration will rename
+the local modulus polynomial $f=Y^u-2$ as $P_2(Y)$, the local defect
+polynomial $f(Y)$ as $\delta(Y)$, and the translation numerators $F(L)$ and
+$F_i(\mathbf g)$ into the $\rho$-family. Source result files remain
+unchanged.

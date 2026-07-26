@@ -563,7 +563,11 @@ unresolved members.
     $\upsilon_j$ as the physical lift coordinate, and demote the historical
     closure gap to the provenance identity
     $g_j^{\mathrm{old}}=-2\upsilon_j$.
-  - [ ] Rename the transfer element currently denoted $h$.
+  - [x] Reserve $f_d=2S^cY^{z_0}-3$ for the transfer-factor element and
+    $\mathfrak f_d=(f_d)$ for its principal ideal. During later canonical
+    migration move $f=Y^u-2$ to $P_2(Y)$, the local defect polynomial $f(Y)$
+    to $\delta(Y)$, and translation numerators $F(L),F_i(\mathbf g)$ into the
+    $\rho$-family.
   - [ ] Reconcile the transfer-operator family and reserve Green notation for
     genuine inverse or response operators.
   - [ ] Rename the Knight subgroup without colliding with Knight rings or
