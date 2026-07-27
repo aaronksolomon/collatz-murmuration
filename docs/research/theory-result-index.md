@@ -458,6 +458,59 @@ their existing results files pending the broader survey.
   homogeneous two-chord coset criteria. Positivity, admissibility, and
   low-cardinality hypotheses remain confined to their declared branches.
 
+### 1.2d Cap-tower first-return geometry
+
+Source:
+[`cap-tower-first-return-results.md`](integer-admissibility/cap-tower-first-return/cap-tower-first-return-results.md).
+
+- **Exact cap descent and modular cap determination (CTF-R1).** — *Proved for
+  coprime positive-$D$ legal bridges with positive integral dense repayment.*
+  Every nonempty superlevel deletion is legal, and it preserves positive
+  integral repayment exactly when its weighted cap source has zero mechanical
+  obstruction. The descended repayment is strictly smaller and has the exact
+  required dyadic valuation profile.
+
+- **Minimal-height proper-cap nonvanishing (CTF-R1a).** — *Proved on a fixed
+  coprime nontrivial row after the established height-zero exclusion.* A
+  primitive admissible object of minimal bridge height has no vanishing proper
+  cap obstruction.
+
+- **Modular cap window (CTF-R1b).** — *Proved.* Modulo $2^B$, the dense
+  repayment is determined by the top $B$ codistance layers through an exact
+  forward window of radius at most $B$.
+
+- **Exact top absorption (CTF-R1c).** — *Proved.* The top layer can be
+  absorbed into a positive integral height descent exactly when its temporal
+  indicator has zero mechanical obstruction. The source and peel-debt terms
+  carry opposite half-indicator obstruction classes; the peel-debt Green
+  response is coordinatewise negative.
+
+- **Top-peel sign localization and canonical cap pins (CTF-R2).** — *Proved
+  in the binary increment strip.* The combined peel has isolated unit debts
+  exactly at top entrances. Each is strictly over-repaid inside its top
+  component, creates no neutral entrance span, and yields one of three exact
+  binary--ternary pin factorizations.
+
+- **Conditional closest-row pin inventory (CTF-R2a).** — *Proved for rows
+  independently known to be closest with $u\ge67$.* The first-repayment
+  alphabet consists of exactly five displayed local cap types. This does not
+  assert that arbitrary high-height rows are closest.
+
+- **Positive first-return circuit and height--rank duality (CTF-R3).** —
+  *Proved in the binary increment strip.* Contracting between successive top
+  entrances gives a positive integral circuit with exact determinant
+  products, explicit adjacent binary--ternary congruence pins, multiplicative
+  closure, and
+  $q_i^{\mathrm{FR}}/B_i\ge1/9$. Its rank is the temporal top-component count,
+  and the shifted-boundary coarea ledger gives
+  $m_{\mathrm{top}}+H\le z+1$.
+
+- **Prefix-weighted noncoprime sheet energy (CTF-R4).** — *Proved in the
+  cofactor-closed noncoprime sheet setting.* Pointwise dyadic divisibility of
+  sheet carry strengthens the oscillation wall by its carry-mass-weighted
+  average divisibility. Turning this into graph exclusion still requires a
+  separate depth-to-divisibility theorem.
+
 ### 1.3 AB minimax
 
 Source: [`ab-minimax-results.md`](ab-minimax/ab-minimax-results.md).

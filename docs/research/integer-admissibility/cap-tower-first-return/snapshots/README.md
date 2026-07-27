@@ -1,0 +1,16 @@
+# Cap-Tower First-Return Theory Snapshots
+
+Status: byte-exact provenance register  
+Captured: 2026-07-27
+
+These files are byte-exact copies of theory-agent responses supplied by the
+user. Formatting damage and unaudited claims are intentionally retained.
+Checksum agreement proves source fidelity only.
+
+| Return | File | Bytes | Lines | SHA-256 |
+|---|---|---:|---:|---|
+| Cap-tower descent and positive first return | [`cap-tower-first-return-theory-return-2026-07-27.txt`](./cap-tower-first-return-theory-return-2026-07-27.txt) | 26,039 | 1,336 | `225506bd5e912d5f6ea163c36f4d2353af1bc8dcc4f24f08374eda3c602e6870` |
+| Wall assessment, prefix locking, and adjacent-minimum reduction | [`cap-tower-wall-assessment-theory-return-2026-07-27.txt`](./cap-tower-wall-assessment-theory-return-2026-07-27.txt) | 19,129 | 952 | `3d1f5365ab4d5a88778c2babe9ce579007d80c5df5c4494a6b3caf2a6226f008` |
+
+Any repaired transcription or promoted theorem must be recorded separately
+and linked back to this snapshot.

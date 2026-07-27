@@ -1,0 +1,1336 @@
+Taking State Packet 04 as authoritative, the high-height problem can be sharpened substantially. The most useful change is to replace the present informal dichotomy
+
+[
+\text{“peel debt is excluded”}\quad\text{or}\quad
+\text{“the peel is absorbed”}
+]
+
+by two exact constructions:
+
+1. a **cap-tower descent criterion**, which characterizes every possible one-layer height reduction; and
+2. an **all-height positive first-return circuit**, which removes every negative top-peel source by canonical local contraction.
+
+These deductions use only the integral transfer, its cyclic cokernel, the layer structure, and the exact top peel already in the packet. The packet currently identifies the full class obstruction but warns that legality and positivity do not pass automatically between representatives; that distinction remains essential here. 
+
+I regard the statements below as direct deductions that should be independently checked and then assigned repository status, rather than as already audited results.
+
+---
+
+# 1. The exact obstruction functional
+
+Write
+
+[
+c_t:=2^{a_t+1},
+\qquad
+(\mathsf A U)*t=c_tU*{t+1}-3U_t,
+]
+
+and retain the canonical root (t=0). Define
+
+[
+\omega_t
+========
+
+2^{t+\lfloor tz/u\rfloor}3^{u-1-t},
+\qquad
+\Phi(q):=\sum_{t=0}^{u-1}\omega_tq_t.
+]
+
+For (0\le t<u-1),
+
+[
+\omega_tc_t=3\omega_{t+1},
+]
+
+while
+
+[
+\omega_{u-1}c_{u-1}=2^n.
+]
+
+Consequently, for every rational vector (X),
+
+[
+\boxed{
+\Phi(\mathsf A X)=DX_0.
+}
+\tag{1.1}
+]
+
+Indeed, all interior terms telescope and only
+
+[
+(2^n-3^u)X_0=DX_0
+]
+
+remains.
+
+Moreover, the reduction
+
+[
+\bar\Phi:\mathbb Z^u\longrightarrow \mathbb Z/D\mathbb Z
+]
+
+is surjective because (\omega_0=3^{u-1}) is invertible modulo (D). Since the cokernel of (\mathsf A) has exact order (D), by IA-R1.3,
+
+[
+\boxed{
+q\in\mathsf A(\mathbb Z^u)
+\quad\Longleftrightarrow\quad
+D\mid\Phi(q).
+}
+\tag{1.2}
+]
+
+Thus (\Phi) is not merely a necessary weighted congruence: it is an exact coordinate on the cyclic obstruction group.
+
+This gives a particularly clean interpretation of every cap or peel source.
+
+---
+
+# 2. A general legal layer-deletion theorem
+
+Let
+
+[
+d_t:=2^{M-L_t},
+\qquad
+\mathsf A U=d,
+\qquad
+U_t>0,
+]
+
+and, for any (1\le h\le M), put
+
+[
+J_h:={t:L_t\ge h},
+\qquad
+e^{(h)}:=\mathbf 1_{J_h},
+\qquad
+s^{(h)}:=d,e^{(h)}.
+]
+
+Now delete the entire horizontal layer at height (h):
+
+[
+\widetilde L:=L-e^{(h)}.
+]
+
+## Deduction A — exact layer deletion
+
+The path (\widetilde L) is a legal bridge of height (M-1), and its source is
+
+[
+\boxed{
+\widetilde d
+============
+
+# 2^{(M-1)-\widetilde L}
+
+\frac{d+s^{(h)}}2.
+}
+\tag{2.1}
+]
+
+Furthermore, the following are equivalent:
+
+[
+\begin{aligned}
+& D\mid\Phi(s^{(h)}),\
+& E^{(h)}:=\mathsf A^{-1}s^{(h)}\in\mathbb Z^u,\
+& \widetilde U:=\frac{U+E^{(h)}}2\in\mathbb Z_{>0}^u
+\quad\text{and}\quad
+\mathsf A\widetilde U=\widetilde d.
+\end{aligned}
+\tag{2.2}
+]
+
+When these conditions hold, (\widetilde U) has the exact valuations required by (\widetilde L):
+
+[
+v_2(\widetilde U_t)=(M-1)-\widetilde L_t.
+\tag{2.3}
+]
+
+### Proof
+
+Legality follows directly at the boundaries of (J_h). If (e_t^{(h)}=1) and (e_{t+1}^{(h)}=0), then (L_t-L_{t+1}\ge1), so decreasing (L_t) by one leaves the gap nonnegative. At a (0\to1) boundary the new gap increases by one.
+
+The source identity is pointwise:
+
+* on (J_h), both (M) and (L_t) decrease by one, so (d_t) is unchanged;
+* outside (J_h), only (M) decreases, so (d_t) is halved.
+
+This is exactly ((d+s^{(h)})/2).
+
+If (E^{(h)}) is integral, then
+
+[
+\mathsf A\frac{U+E^{(h)}}2
+==========================
+
+\frac{d+s^{(h)}}2.
+]
+
+There is no parity obstruction. Modulo (2),
+
+[
+\mathsf A\equiv I,
+]
+
+and both (U) and (E^{(h)}) have parity equal to the top-level indicator (\mathbf 1_{{L=M}}). Hence (U+E^{(h)}) is even.
+
+Finally, exact valuation rigidity follows from legality. More generally, if a legal path (K) of height (H) and a nonzero integral vector (X) satisfy
+
+[
+c_tX_{t+1}-3X_t=2^{H-K_t},
+]
+
+then necessarily
+
+[
+v_2(X_t)=H-K_t.
+]
+
+To see this, put (r_t=H-K_t) and suppose
+
+[
+m=\min_t\bigl(v_2(X_t)-r_t\bigr)<0.
+]
+
+At a minimizing index, the first term has valuation at least (r_t+m+1), while (3X_t) has valuation (r_t+m). The left side would therefore have valuation (r_t+m<r_t), contradicting the source valuation (r_t).
+
+The converse in (2.2) follows by setting
+
+[
+E^{(h)}=2\widetilde U-U.
+]
+
+---
+
+## Strict descent
+
+Because (s^{(h)}\le d), with strict inequality somewhere, positivity of the Green operator gives
+
+[
+0<E^{(h)}<U
+]
+
+coordinatewise. Consequently,
+
+[
+0<\widetilde U<U.
+]
+
+Thus a compatible layer deletion produces both:
+
+* a bridge of height (M-1); and
+* a strictly smaller positive repayment profile.
+
+This is stronger than top-layer absorption alone.
+
+---
+
+# 3. The cap tower: the natural all-rank coordinate
+
+Put
+
+[
+K_r:={t:M-L_t=r},
+\qquad
+0\le r\le M.
+]
+
+For (0\le k\le M), define the top-depth-(k) cap source
+
+[
+\boxed{
+S_k
+:=
+\sum_{r=0}^{k}2^r\mathbf 1_{K_r}.
+}
+\tag{3.1}
+]
+
+Equivalently,
+
+[
+S_k=d,\mathbf 1_{{L\ge M-k}}.
+]
+
+The full source is
+
+[
+S_M=d.
+]
+
+Deleting the layer (h=M-k) is possible exactly when
+
+[
+D\mid\Phi(S_k).
+\tag{3.2}
+]
+
+Therefore, if a nontrivial coprime counterexample is chosen with minimal bridge height, then its cap tower satisfies
+
+[
+\boxed{
+\Phi(S_k)\not\equiv0\pmod D
+\quad(0\le k<M),
+\qquad
+\Phi(S_M)\equiv0\pmod D.
+}
+\tag{3.3}
+]
+
+This is a precise **primitive cap zero-sum condition**. The complete compatible source first returns to zero in the obstruction group only at full depth.
+
+That appears to be the cleanest all-rank replacement for the current separation between low height, top peeling, and bounded determining windows.
+
+## Strong universal closure target
+
+The strongest possible descent theorem would be:
+
+[
+\boxed{
+[d]=0,\ L\ne0
+\quad\Longrightarrow\quad
+[S_k]=0
+\text{ for some }k<M.
+}
+\tag{3.4}
+]
+
+If true, repeated legal layer deletion would reduce every bridge to the low-height or height-zero branch.
+
+The statement is certainly false for arbitrary unconstrained zero-sum sequences in (\mathbb Z/D\mathbb Z). Its plausibility must come entirely from:
+
+* the nested legal level sets;
+* the dyadic coefficients (2^r);
+* the mechanical weighting;
+* positivity of the full Green response; and
+* the distinguished canonical representative.
+
+A counterexample-first check of (3.4) is therefore important before investing in a proof attempt.
+
+---
+
+# 4. The cap tower also gives universal determining windows
+
+For (B\ge1), let
+
+[
+S^{[B]}
+:=
+\sum_{r=0}^{B-1}2^r\mathbf 1_{K_r}.
+]
+
+Then
+
+[
+d\equiv S^{[B]}\pmod{2^B}.
+]
+
+Since (\mathsf A) is invertible over (\mathbb Z/2^B\mathbb Z),
+
+[
+\boxed{
+U\equiv \mathsf A^{-1}S^{[B]}
+\pmod{2^B}.
+}
+\tag{4.1}
+]
+
+Thus the first (B) binary digits of the repayment vector depend only on the top (B) codistance levels of (L), regardless of the total bridge height.
+
+More locally, iteration of
+
+[
+U_t=3^{-1}c_tU_{t+1}-3^{-1}d_t
+]
+
+gives
+
+[
+\boxed{
+U_t
+\equiv
+-\sum_{j=0}^{B-1}
+3^{-(j+1)}
+\left(\prod_{\ell=0}^{j-1}c_{t+\ell}\right)
+S^{[B]}_{t+j}
+\pmod{2^B}.
+}
+\tag{4.2}
+]
+
+The omitted tail contains at least (B) factors of (2), so a window of at most (B) forward phases suffices.
+
+This shows that bounded determining windows are not intrinsically a height-one or height-two phenomenon. Their modular part applies to the top (B)-layer cap of every bridge. What remains height-dependent is the global Archimedean budget and the possibility of cancellation by deeper layers.
+
+---
+
+# 5. Exact resolution of the top absorption branch
+
+For the top layer, write
+
+[
+e:=\mathbf 1_{{L=M}}.
+]
+
+The packet proves
+
+[
+U'=\frac{U-e}{2},
+\qquad
+\mathsf A U'=d^-+b,
+\qquad
+b=e-2^ae_{\mathrm{next}}.
+]
+
+The exact peel is the current high-height closure boundary. 
+
+But one can rewrite both terms as
+
+[
+d^-=\frac{d+e}{2},
+\qquad
+b=-\frac{\mathsf A e+e}{2}.
+\tag{5.1}
+]
+
+Therefore, in the cyclic cokernel,
+
+[
+\boxed{
+[d^-]=\frac12[e],
+\qquad
+[b]=-\frac12[e].
+}
+\tag{5.2}
+]
+
+The “cancellation under the inverse transfer” is thus cancellation of one precisely identified obstruction class. It is not an unspecified interaction between two large sources.
+
+Let
+
+[
+E:=\mathsf A^{-1}e.
+]
+
+Then
+
+[
+\boxed{
+\mathsf A^{-1}d^-=\frac{U+E}{2},
+\qquad
+\mathsf A^{-1}b=-\frac{e+E}{2}.
+}
+\tag{5.3}
+]
+
+Because (E>0),
+
+[
+\mathsf A^{-1}b<0
+]
+
+at every coordinate.
+
+Most importantly,
+
+[
+\boxed{
+\begin{aligned}
+d^- \text{ has a positive integral repayment}
+&\Longleftrightarrow E\in\mathbb Z^u\
+&\Longleftrightarrow D\mid\Phi(e)\
+&\Longleftrightarrow
+D\mid\sum_{t\in J_M}\omega_t.
+\end{aligned}
+}
+\tag{5.4}
+]
+
+Thus the absorption branch is completely characterized by one top-layer divisibility.
+
+The current open implication can therefore be sharpened to:
+
+[
+\begin{cases}
+D\mid\Phi(e)
+&
+\Longrightarrow
+\text{exact positive height-}(M-1)\text{ descent},[1mm]
+D\nmid\Phi(e)
+&
+\Longrightarrow
+[d^-]\ne0,\ [b]\ne0,\ [d^-]+[b]=0.
+\end{cases}
+\tag{5.5}
+]
+
+No further ambiguity remains about when pure absorption is possible.
+
+---
+
+# 6. The combined peel source has only isolated unit debts
+
+Put
+
+[
+q:=d^-+b=\mathsf A U'.
+]
+
+The sign pattern of (q) is completely rigid.
+
+## Deduction B — exact sign localization
+
+In the binary-increment strip (a_t\in{0,1}),
+
+[
+\boxed{
+q_t=-1
+\quad\Longleftrightarrow\quad
+e_t=0,\ e_{t+1}=1.
+}
+\tag{6.1}
+]
+
+At every other index,
+
+[
+q_t\ge0.
+]
+
+More explicitly:
+
+[
+\begin{array}{c|c|c|c}
+(e_t,e_{t+1})&\text{additional condition}&b_t&q_t\ \hline
+(0,0)& &0&d_t^-\ge1\
+(0,1)&a_t=1,\ L_t=M-1&-2&-1\
+(1,1)&a_t=0&0&1\
+(1,1)&a_t=1&-1&0\
+(1,0)& &1&2.
+\end{array}
+\tag{6.2}
+]
+
+At a (0\to1) entrance, legality forces
+
+[
+a_t=1,\qquad L_t=M-1,\qquad g_t=0.
+]
+
+Thus every negative source is:
+
+* exactly (-1);
+* located immediately before a top plateau;
+* associated with a physical single-division phase (g_t=0).
+
+This is considerably more rigid than (b_t\in{-2,-1,0,1}).
+
+---
+
+# 7. Every top debt is canonically and strictly over-repaid
+
+Let (p) be an entrance to a top component:
+
+[
+e_p=0,\qquad e_{p+1}=1.
+]
+
+Starting at (p+1), move through the top component until the first index (p+r), (r\ge1), at which either
+
+* (a_{p+r}=0) while the top component continues, or
+* (p+r) is the final vertex of the top component.
+
+Before that index,
+
+[
+a_p=a_{p+1}=\cdots=a_{p+r-1}=1
+]
+
+and the corresponding peel sources after (q_p=-1) are all zero.
+
+At the first positive site,
+
+[
+q_{p+r}=
+\begin{cases}
+1,&a_{p+r}=0\text{ internally},\
+2,&p+r\text{ is the top exit}.
+\end{cases}
+]
+
+Let this value be (\sigma\in{1,2}).
+
+For an interval (I=[p,p+r+1)), interval elimination gives
+
+[
+\boxed{
+\Theta_I(q)
+===========
+
+\sigma,4^r-3^r>0.
+}
+\tag{7.1}
+]
+
+Every proper prefix ending before (p+r) has residual
+
+[
+-3^j<0.
+]
+
+Therefore (I) is the unique first repayment interval for that debt.
+
+This has two important consequences.
+
+## No neutral top-debt spans
+
+The local repayment residual is never zero:
+
+[
+4^r-3^r>0,
+\qquad
+2\cdot4^r-3^r>0.
+]
+
+Hence the high-height top peel does **not** generate the arbitrary neutral cores that remain open in the height-two theory. Those neutral cores are a separate low-height phenomenon. The low-height branch and its remaining neutral-core problem are summarized in the packet at IA-R5. 
+
+## Local interval nonrepayment cannot be the universal mechanism
+
+Every negative top-peel source is repaid before the associated top component ends. Therefore a universal argument of the form
+
+[
+\text{“some top debt cannot find repayment”}
+]
+
+cannot work.
+
+Any successful interval argument must instead show that the collection of locally valid repayments is globally incompatible with:
+
+* the cyclic determinant;
+* adjacent binary/ternary pins;
+* the positive budget;
+* least-cylinder representatives; or
+* primitive cap residues.
+
+---
+
+# 8. Exact cap edges and their pin factorization
+
+Contract the first repayment interval (I). Let
+
+[
+x:=U'*p,\qquad
+y:=U'*{p+r+1}.
+]
+
+The contracted equation is one of three forms.
+
+## Internal first zero
+
+Here (a_{p+r}=0), (\sigma=1):
+
+[
+\boxed{
+2\cdot4^r,y-3^{r+1}x=4^r-3^r.
+}
+\tag{8.1}
+]
+
+Equivalently,
+
+[
+4^r(2y-1)=3^r(3x-1).
+]
+
+Hence there is a positive integer (k) such that
+
+[
+\boxed{
+3x-1=4^rk,
+\qquad
+2y-1=3^rk.
+}
+\tag{8.2}
+]
+
+Necessarily (k\equiv5\pmod6).
+
+## Exit with (a_{p+r}=0)
+
+[
+\boxed{
+2\cdot4^r,y-3^{r+1}x
+====================
+
+2\cdot4^r-3^r.
+}
+\tag{8.3}
+]
+
+Thus
+
+[
+\boxed{
+3x-1=2\cdot4^rk,
+\qquad
+y-1=3^rk
+}
+\tag{8.4}
+]
+
+for some positive (k\equiv1\pmod3).
+
+## Exit with (a_{p+r}=1)
+
+[
+\boxed{
+4^{r+1}y-3^{r+1}x
+=================
+
+2\cdot4^r-3^r,
+}
+\tag{8.5}
+]
+
+and therefore
+
+[
+\boxed{
+3x-1=2\cdot4^rk,
+\qquad
+2y-1=3^rk
+}
+\tag{8.6}
+]
+
+with (k\equiv1\pmod6).
+
+These are exact pin-lift factorizations. Each cap produces:
+
+* a high binary divisibility condition on (3x-1);
+* a high ternary divisibility condition on (y) or (2y-1);
+* one smaller positive latent integer (k).
+
+The binomials
+
+[
+4^r-3^r,
+\qquad
+2\cdot4^r-3^r
+]
+
+are therefore not incidental residuals. They are the canonical cap determinants. They are the natural objects for the existing cyclotomic, resultant, chord, and prime-order machinery.
+
+---
+
+# 9. Closest rows give only five local cap types
+
+For closest positive rows with (u\ge67), the mechanical word contains neither `00` nor `111`. 
+
+Because an entrance already has (a_p=1), the first positive repayment site occurs at most two phases later. The complete list of contracted cap edges is then
+
+[
+\boxed{
+\begin{aligned}
+&(A,B,Q)=(8,9,1),\
+&(A,B,Q)=(32,27,7),\
+&(A,B,Q)=(8,9,5),\
+&(A,B,Q)=(16,9,5),\
+&(A,B,Q)=(32,27,23).
+\end{aligned}
+}
+\tag{9.1}
+]
+
+The first two are internal caps; the last three are exit caps.
+
+Thus, on closest rows, **every arbitrary-height top peel can be made nonnegative using only five bounded-radius cap replacements**.
+
+This appears to be the most direct way to transfer the existing radius-one/radius-two pin machinery from height two to arbitrary height:
+
+* the local signed geometry is now finite;
+* the bridge height has disappeared from the cap alphabet;
+* only the global positive tails remain unbounded.
+
+---
+
+# 10. An all-height positive first-return circuit
+
+Let
+
+[
+\mathcal P
+==========
+
+{p:e_p=0,\ e_{p+1}=1}
+]
+
+be the set of top entrances. List them cyclically as
+
+[
+p_0,p_1,\ldots,p_{C-1}.
+]
+
+For each (j), take the interval
+
+[
+I_j=[p_j,p_{j+1}),
+]
+
+where the next negative entrance (p_{j+1}) is excluded.
+
+The interval begins with (q_{p_j}=-1). By the preceding result, its residual becomes strictly positive inside the first top component. Every subsequent source before (p_{j+1}) is nonnegative. The interval recurrence
+
+[
+\Theta_{[p,s+1)}(q)
+===================
+
+3\Theta_{[p,s)}(q)
++
+A_{[p,s)}q_s
+]
+
+shows that once positive, the residual stays positive.
+
+Therefore
+
+[
+\boxed{
+Q_j:=\Theta_{I_j}(q)>0
+\quad\text{for every }j.
+}
+\tag{10.1}
+]
+
+Contracting every (I_j) gives
+
+[
+\boxed{
+A_jx_{j+1}-B_jx_j=Q_j,
+\qquad
+x_j:=U'_{p_j}>0,
+}
+\tag{10.2}
+]
+
+with
+
+[
+A_j=2^{n(I_j)},
+\qquad
+B_j=3^{u(I_j)},
+]
+
+and
+
+[
+\prod_jA_j=2^n,
+\qquad
+\prod_jB_j=3^u.
+\tag{10.3}
+]
+
+Because (L_{p_j}=M-1),
+
+[
+x_j=U'*{p_j}=\frac{U*{p_j}}2
+]
+
+is exactly the normalized odd cycle value at that top entrance.
+
+## All-height positive span theorem
+
+Every arbitrary-height coprime dense-repayment candidate therefore induces a positive integral span circuit
+
+[
+A_jx_{j+1}-B_jx_j=Q_j>0
+]
+
+whose rank is exactly the number (C) of temporal top components.
+
+This extends three central features of the low-height theory to every height:
+
+* a positive contracted circuit;
+* adjacent CRT pins;
+* an exact positive span-area budget.
+
+The remaining height dependence lies in the admissible (Q_j) and arc geometry, not in signed repayment.
+
+---
+
+# 11. Universal adjacent pins and span-area identity
+
+Each first-return edge gives
+
+[
+B_jx_j\equiv -Q_j\pmod{A_j},
+\qquad
+A_jx_{j+1}\equiv Q_j\pmod{B_j}.
+\tag{11.1}
+]
+
+Thus the all-height circuit has the same adjacent binary/ternary pin structure as the low-height span circuit.
+
+Multiplying
+
+[
+A_jx_{j+1}=B_jx_j+Q_j
+]
+
+around the cycle yields
+
+[
+\boxed{
+\frac{2^n}{3^u}
+===============
+
+\prod_{j=0}^{C-1}
+\left(
+1+\frac{Q_j}{B_jx_j}
+\right).
+}
+\tag{11.2}
+]
+
+Equivalently,
+
+[
+\boxed{
+\varepsilon_{n,u}\log2
+======================
+
+\sum_{j=0}^{C-1}
+\log\left(
+1+\frac{Q_j}{B_jx_j}
+\right).
+}
+\tag{11.3}
+]
+
+There is also a universal local area lower bound. At the first positive cap,
+
+[
+\frac{\Theta_I(q)}{3^{|I|}}
+===========================
+
+\begin{cases}
+\dfrac{4^r-3^r}{3^{r+1}},[3mm]
+\dfrac{2\cdot4^r-3^r}{3^{r+1}},
+\end{cases}
+]
+
+whose minimum is (1/9). Extending an interval by a nonnegative source cannot decrease (\Theta_I/3^{|I|}). Consequently,
+
+[
+\boxed{
+\frac{Q_j}{B_j}\ge\frac19.
+}
+\tag{11.4}
+]
+
+Hence
+
+[
+\boxed{
+\varepsilon_{n,u}\log2
+\ge
+\sum_{j=0}^{C-1}
+\log\left(1+\frac1{9x_j}\right).
+}
+\tag{11.5}
+]
+
+This is an all-height positive span-area inequality indexed only by top entrances.
+
+It is not yet strong enough by itself, because the (x_j) may be large. But it gives a precise interface for:
+
+* low-entry bounds;
+* closest-row estimates;
+* Baker-type row separation;
+* pin-forced lower or upper bounds on the (x_j); and
+* density estimates when (C) is large.
+
+---
+
+# 12. Height–rank duality from the coarea ledger
+
+Let (C_h) be the number of temporal components of (J_h). In the Knight coordinates of the packet,
+
+[
+2C_h=|\partial_zJ_h|.
+]
+
+The exact coarea identity gives
+
+[
+\sum_{h=1}^{M}C_h
+=================
+
+\operatorname{rise}(L)
+\le z.
+]
+
+This follows from the proved layer boundary ledger. 
+
+Since every (J_h) is nonempty and proper,
+
+[
+C_h\ge1.
+]
+
+Therefore
+
+[
+\boxed{
+C_M\le z-M+1.
+}
+\tag{12.1}
+]
+
+The rank of the positive first-return circuit is thus bounded by
+
+[
+\boxed{
+\operatorname{rank}_{\mathrm{FR}}+M\le z+1.
+}
+\tag{12.2}
+]
+
+More generally,
+
+[
+\boxed{
+\min_hC_h\le\frac zM.
+}
+\tag{12.3}
+]
+
+This gives a genuine all-rank dichotomy:
+
+* low (M): attack by low-height/cap-depth methods;
+* high (M): some legal cap has low temporal interval rank;
+* high top rank: many first-return arcs, hence many short arcs and dense adjacent pins;
+* low top rank: a small positive circuit suitable for exact chord/resultant analysis.
+
+The difficulty is no longer “arbitrary height” in an undifferentiated sense. It is a controlled interaction between vertical height and horizontal cap rank.
+
+---
+
+# 13. A revised universal coprime closure target
+
+The present packet states the unresolved high-height implication as peel absorption or interval exclusion. 
+
+The exact deductions above suggest replacing it with the following induction.
+
+## Step 1: legal cap descent
+
+For any superlevel cap (S_k),
+
+[
+[S_k]=0
+\quad\Longrightarrow\quad
+\text{a positive legal bridge of height }M-1.
+]
+
+This part is now exact.
+
+## Step 2: primitive cap normal form
+
+Choose a minimal-height counterexample. Then
+
+[
+[S_k]\ne0
+\qquad(0\le k<M).
+]
+
+Its cap tower is primitive.
+
+## Step 3: positive first-return exclusion
+
+The top peel of a primitive bridge induces a positive integral circuit
+
+[
+A_jx_{j+1}-B_jx_j=Q_j>0
+]
+
+with:
+
+* exact mechanical interval factors;
+* canonical local caps (4^r-3^r) or (2\cdot4^r-3^r);
+* adjacent CRT pins;
+* the positive budget (11.3);
+* the lower area bound (Q_j/B_j\ge1/9);
+* phasewise lift-zero and least-cylinder constraints.
+
+The natural universal theorem is therefore:
+
+[
+\boxed{
+\text{No primitive legal cap tower supports its canonical
+positive first-return circuit.}
+}
+\tag{13.1}
+]
+
+That single statement is independent of bridge height and contains the low-height circuits as special cases.
+
+---
+
+# 14. The likely proof dichotomy inside the first-return circuit
+
+Let (C) be the number of top components.
+
+## Small (C)
+
+A small-rank circuit has only a few cap entrances. The exact local factors
+
+[
+4^r-3^r,
+\qquad
+2\cdot4^r-3^r
+]
+
+should be attacked by:
+
+* chord determinants;
+* multiplicative-order separation;
+* prime-power resonance;
+* the existing all-row cyclotomic cap exclusions;
+* exact binary/ternary endpoint pins;
+* latent-(k) incompatibility between adjacent caps.
+
+This is the natural generalization of the singleton and two-cap work.
+
+## Large (C)
+
+The (C) first-return arcs partition (u) phases. Many therefore have length (O(u/C)). On closest rows, every initial cap has one of only five types. Large (C) gives:
+
+* many short determining windows;
+* many adjacent CRT pins;
+* a positive area contribution from every top component;
+* substantial incidence between binary and ternary endpoint constraints.
+
+This is the natural generalization of the low-height span–pin–area argument.
+
+Thus the universal rank program should not seek one estimate that is uniformly strongest for every (C). It should prove that:
+
+[
+\text{small rank is cyclotomically impossible,}
+\qquad
+\text{large rank is pin-area impossible.}
+]
+
+The difficult range is the transition between them, but both sides now live in one exact circuit category.
+
+---
+
+# 15. A multiscale strengthening for noncoprime sheets
+
+The noncoprime theory already has the exact energy identity
+
+[
+\langle\boldsymbol\delta,\mathbf c^{\mathrm{sh}}\rangle
+=======================================================
+
+\frac{\mathsf U+\mathsf V}{2}
+|\mathbf c^{\mathrm{sh}}|_2^2,
+]
+
+and the common initial bits `11` force four-divisible carries, yielding the current oscillation wall.  
+
+There is an immediate multiscale extension.
+
+Suppose every sheet carry is divisible by (q):
+
+[
+c_s^{\mathrm{sh}}\in q\mathbb Z.
+]
+
+Since (\sum_sc_s^{\mathrm{sh}}=0),
+
+[
+\langle\boldsymbol\delta,\mathbf c^{\mathrm{sh}}\rangle
+\le
+\frac{\operatorname{osc}(\boldsymbol\delta)}2
+|\mathbf c^{\mathrm{sh}}|_1.
+]
+
+Also,
+
+[
+|\mathbf c^{\mathrm{sh}}|_2^2
+\ge
+q|\mathbf c^{\mathrm{sh}}|_1.
+]
+
+Hence every nonconstant sheet tuple satisfies
+
+[
+\boxed{
+\operatorname{osc}(\boldsymbol\delta)
+\ge
+q(\mathsf U+\mathsf V).
+}
+\tag{15.1}
+]
+
+The existing result is (q=4).
+
+More locally, let (b_s) be a binary prefix depth for which
+
+[
+2^{b_s}\mid c_s^{\mathrm{sh}}.
+]
+
+Then
+
+[
+\boxed{
+\operatorname{osc}(\boldsymbol\delta)
+\ge
+(\mathsf U+\mathsf V)
+\frac{
+\sum_s2^{b_s}|c_s^{\mathrm{sh}}|
+}{
+\sum_s|c_s^{\mathrm{sh}}|
+}.
+}
+\tag{15.2}
+]
+
+Consequently, a primitive nonconstant cycle of the lifted-cylinder map must route a substantial proportion of its carry through edges on which adjacent blocks diverge very early in their binary cylinders. Long-common-prefix transitions are too energetically expensive.
+
+This turns the noncoprime closure problem into a more precise graph statement:
+
+> Every primitive directed cycle must contain enough early-prefix-divergence edges to carry the sheet flow, but those same edges are subject to the strongest bounded-window seam and cylinder constraints.
+
+That is a sharper target than merely proving that the deterministic partial map has no cycle. The packet currently leaves primitive nonconstant map cycles open. 
+
+---
+
+# 16. Highest-leverage next work
+
+The following order appears most likely to produce actual closure progress.
+
+### 1. Verify and promote the cap-tower descent theorem
+
+The layer-deletion equivalence (2.2) should be checked first. It is elementary, exact, and reorganizes the induction on height.
+
+The central object should then be
+
+[
+S_k=\sum_{r=0}^k2^r\mathbf 1_{K_r}
+]
+
+together with both of its coordinates:
+
+[
+[S_k]\in\mathbb Z/D\mathbb Z,
+\qquad
+\mathsf A^{-1}S_k\pmod{2^{k+1}}.
+]
+
+This packages global obstruction and bounded local pinning in one object.
+
+### 2. Extend the existing radius-two pin system to the five closest-row cap edges
+
+On closest rows, arbitrary height introduces no new local negative configurations beyond
+
+[
+(8,9,1),\ (32,27,7),
+(8,9,5),\ (16,9,5),\ (32,27,23).
+]
+
+The existing height-two pin machinery can therefore be generalized without enumerating arbitrary-height bridges. The correct question is whether these cap edges can coexist with arbitrary positive tails and still close the adjacent pin circuit.
+
+### 3. Search for primitive cap towers, not merely bridges
+
+A tractable exact probe would compute, for each available legal candidate,
+
+[
+\Phi(S_0),\Phi(S_1),\ldots,\Phi(S_M)
+\pmod D.
+]
+
+The key questions are:
+
+* Does a proper zero always occur?
+* If not, which prime powers prevent it?
+* At what cap depth does each (p^e\mid D) first become canceled?
+* Are primitive towers confined to a small set of multiplicative-order patterns?
+
+This is only (M) incremental weighted sums per bridge and can be made factor-aware. It is much more directly aligned with height descent than another broad bridge census.
+
+### 4. Attack first-return circuits by rank
+
+For small (C), retain the exact cap binomials and use resultants or order arguments.
+
+For large (C), contract to the (C)-node positive circuit and combine:
+
+[
+\frac{Q_j}{B_j}\ge\frac19,
+]
+
+short-arc density, adjacent pins, and the phasewise least-cylinder bounds.
+
+### 5. Apply prefix-weighted energy to the noncoprime map graph
+
+Each transition can be annotated by:
+
+* carry magnitude;
+* common-prefix depth;
+* defect change;
+* legal loss envelope.
+
+The inequality (15.2) can then exclude entire strongly connected components without enumerating their directed cycles individually.
+
+---
+
+# Bottom line
+
+The clearest new theoretical progress is:
+
+[
+\boxed{
+\text{Any compatible superlevel cap can be deleted exactly,
+lowering the bridge height by one.}
+}
+]
+
+[
+\boxed{
+\text{A minimal-height candidate therefore has a primitive
+nonzero cap tower.}
+}
+]
+
+[
+\boxed{
+\text{After the top peel, negative sources are exactly isolated
+unit debts at top entrances.}
+}
+]
+
+[
+\boxed{
+\text{Every such debt has a unique local positive repayment
+with residual }4^r-3^r
+\text{ or }2\cdot4^r-3^r.
+}
+]
+
+[
+\boxed{
+\text{Contracting between successive top entrances gives an
+all-height positive span circuit with exact pins and area budget.}
+}
+]
+
+Thus the central high-height obstruction is not failure of local repayment. It is the existence of a **primitive legal cap tower whose locally valid positive repayments close globally**. That is a narrower, cleaner, height-independent target, and it gives a plausible route for making the low-rank, low-height, pin, cyclotomic, interval, and noncoprime energy results parts of one closure theorem rather than parallel special theories.

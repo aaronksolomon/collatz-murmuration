@@ -1,0 +1,69 @@
+# Cap-Tower First-Return Workspace
+
+Status: active results workspace; `CTF-R1`--`CTF-R4` formally audited  
+Opened: 2026-07-27
+
+This workspace audits a proposed height-independent organization of the
+coprime high-bridge branch. Its primary objects are the nested cap sources
+
+```math
+\operatorname{Cap}_k(L)
+=
+\sum_{r=0}^k
+2^r\mathbf1_{\{H-L=r\}},
+```
+
+their exact obstruction classes, and the positive first-return circuit
+obtained by contracting the signed top peel between successive top-layer
+entrances.
+
+The workspace is downstream of the canonical `IA-R1`--`IA-R9` families. It
+does not replace the canonical results, Resonant Transfer, Central Bridge, or
+the low-height span circuit. Its purpose is to decide which claims in the
+received theory return are new proved consequences, which are reformulations,
+and which remain conjectural closure targets.
+
+The return also proposes a prefix-weighted strengthening of noncoprime sheet
+energy. That claim is audited here as a secondary interface to `IA-R3`; the
+workspace remains centered on cap towers and first-return contraction.
+
+## Documents
+
+- [`cap-tower-first-return-work.md`](./cap-tower-first-return-work.md) —
+  active append-only theory audit and development ledger.
+- [`cap-tower-first-return-audit-todo.md`](./cap-tower-first-return-audit-todo.md)
+  — claim-by-claim verification and promotion gates.
+- [`cap-tower-first-return-symbol-audit.md`](./cap-tower-first-return-symbol-audit.md)
+  — collision audit and canonical notation translation.
+- [`cap-tower-first-return-proof-audit.md`](./cap-tower-first-return-proof-audit.md)
+  — formal disposition, scope corrections, and promotion decision.
+- [`cap-tower-wall-assessment-proof-audit.md`](./cap-tower-wall-assessment-proof-audit.md)
+  — second-return wall, prefix-locking, adjacent-minimum, and dependency audit.
+- [`cap-tower-first-return-results.md`](./cap-tower-first-return-results.md)
+  — standalone proved `CTF-R1`--`CTF-R4` results and conjectural boundary.
+- [`cap-tower-first-return-emp-results.md`](./cap-tower-first-return-emp-results.md)
+  — durable exact finite cap-tower and first-return graph findings.
+- [`snapshots/README.md`](./snapshots/README.md) — byte-exact theory-return
+  provenance.
+
+The results and empirical-results files follow the repository results-file
+standard. CTF-E1--CTF-E4 record the authorized exact finite probe round;
+further computation requires a separately stated structural question and
+scope.
+
+## Scope Boundary
+
+- A class-level obstruction identity is not a new legal-representative
+  theorem merely because it is expressed by the cap tower.
+- A compatible layer deletion must preserve the exact positive integral
+  repayment and must be checked separately for the least-period/nontrivial
+  consequence used in a minimal-counterexample argument.
+- Temporal cap-component rank
+  $|\partial_zJ_h|/2$ is distinct from ordinary Knight interval rank
+  $|\partial_1J_h|/2$.
+- The positive first-return product identity is not called the full
+  low-height span-area budget unless the additive weighted identity is
+  separately derived.
+- Proposed primitive-cap exclusion and absence of positive first-return
+  circuits remain conjectural until proved.
+- No computation is authorized merely by opening this workspace.
