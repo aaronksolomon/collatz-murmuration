@@ -47,7 +47,14 @@ open interface; do not edit that request into the reusable state packet.
 
 | File | Role |
 |---|---|
-| [`ia-state-packet-03.md`](./ia-state-packet-03.md) | Current preferred packet. It preserves packet 02's structure and visible `By` derivations while advancing the canonical boundary module through CBR-R19 and CBR-C2. |
+| [`ia-state-packet-06.md`](./ia-state-packet-06.md) | Draft standalone packet under active repair; not yet handoff-ready. Canonical `IA-R1`--`IA-R9` first, post-canonical CTF results second, unabsorbed historical interfaces third, and compressed finite state last. |
+| [`ia-state-packet-06-repair-todo.md`](./ia-state-packet-06-repair-todo.md) | Active correctness, completeness, notation, and acceptance audit required before Packet 06 can become the current handoff packet. |
+| [`ia-state-provenance-06.md`](./ia-state-provenance-06.md) | Packet 06 canonical source lineage, notation migration, compression boundary, and negative-certificate audit. |
+| [`ia-state-packet-05.md`](./ia-state-packet-05.md) | Abandoned construction draft; superseded before use by Packet 06. |
+| [`ia-state-provenance-05.md`](./ia-state-provenance-05.md) | Provenance of the abandoned Packet 05 construction. |
+| [`ia-state-packet-04.md`](./ia-state-packet-04.md) | Current handoff-ready packet. Frozen pre-CTF compact canonical packet used for the cap-tower theory push. |
+| [`ia-state-provenance-04.md`](./ia-state-provenance-04.md) | Packet 04 source lineage, closure-ledger audit, compression boundary, and the post-use cap-tower context audit defining requirements for Packet 05. |
+| [`ia-state-packet-03.md`](./ia-state-packet-03.md) | Frozen predecessor through the pre-canonical CBR-R19 and CBR-C2 state. |
 | [`ia-state-provenance-03.md`](./ia-state-provenance-03.md) | Packet 03 source lineage, update rationale, and reconciliation boundary. |
 | [`ia-state-packet-02.md`](./ia-state-packet-02.md) | Frozen predecessor current through CBR-R8. |
 | [`ia-state-provenance-02.md`](./ia-state-provenance-02.md) | Packet 02 source lineage, historical selector vocabulary, and finite-population genealogy removed from the live packets. |

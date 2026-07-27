@@ -74,13 +74,21 @@ Audit workspace containing the authoritative disposition waves, generated
 bidirectional crosswalk, translation proofs, dependency reports, and complete
 311-result theoretical inventory.
 
+### Active closure workspace
+
+**[`cap-tower-first-return/`](./cap-tower-first-return/)**
+
+Audited results workspace for arbitrary-height cap deletion, primitive cap
+towers, positive first-return contraction, and the height–rank interface.
+No theorem or computation is promoted merely by opening the workspace.
+
 ### State packets and prompts
 
 **[`state-packets/`](./state-packets/)**
 
 Task-neutral, reusable mathematical state captures. The current capture is
-`ia-state-packet-03.md`; packet 02 and `ia-result-state-packet.md` are frozen
-predecessors.
+`ia-state-packet-04.md`; packets 02--03 and `ia-result-state-packet.md` are
+frozen predecessors.
 
 **[`prompts/`](./prompts/)**
 
