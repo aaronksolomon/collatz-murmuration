@@ -2,12 +2,20 @@
 
 Date: 2026-07-24
 
-Status: active historical-reference register; thirteen entries through Wave 28
+Status: active historical-reference register; thirteen source-level entries
+through Wave 28 plus the 47-result semantic `IAH` family route
 
 This file lists verified results deliberately removed from the live canonical
 IA theorem set because they are useful only as historical or diagnostic
 reference. Such entries retain their original source result codes and links.
 They are not canonical theorem dependencies.
+
+The later binary family-role decision routes seven complete semantic families
+containing 47 further addressable results out of the live symbol and numbering
+pass. Their authoritative grouping is
+[`iah-family-register.md`](./canonical-results-consolidation/iah-family-register.md).
+Those results retain their original source labels; numeric `IAH-R*` labels are
+deferred.
 
 A live verified result does not belong here merely because it is expressed in
 an older formalism. If its complete statement is neither absorbed nor a

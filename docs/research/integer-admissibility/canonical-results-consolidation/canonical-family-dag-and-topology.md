@@ -2,9 +2,9 @@
 
 Date: 2026-07-25
 
-Status: complete unnumbered family DAG and stable-core-compatible family-and-child topological order; exact coverage of 109 addressable results in sixteen top-level nodes; final `IA-R*` numbering remains deferred until symbol and equation-label migration
+Status: complete family DAG and stable-core-compatible family-and-child topological order; exact binary classification of 109 addressable results as 62 live and 47 historical; live `IA-R7`--`IA-R9` allocation, uniform `.0` policy, and exact 62-row live numbering map complete; historical `IAH-R*` numbering remains pending
 
-This document replaces the provisional sixteen-bin review graph with the final family graph derived from all 117 attachment decisions. Eight source results are fully subsumed or definitional and require no independent canonical address. The remaining 109 independently addressable results occupy six existing IA families, seven new families, and three standalone theorem nodes.
+This document replaces the provisional sixteen-bin review graph with the family graph derived from all 117 attachment decisions. Eight source results are fully subsumed or definitional and require no independent address. The remaining 109 independently addressable results occupy six existing IA families, seven new families, and three standalone theorem nodes. The later binary role decision keeps nine nodes live and routes seven nodes to the historical `IAH` register without reopening IA-R1--IA-R6.
 
 The machine-readable node and edge tables are:
 
@@ -61,33 +61,51 @@ flowchart TD
     BCE --> LOSS
     R5 --> PIN
 
+    class RHO,STU,CDR,RUN,SEL,LOSS,PIN historical
+    classDef historical fill:#3b4252,stroke:#d8dee9,color:#eceff4,stroke-width:2px,stroke-dasharray:5 3
     linkStyle default stroke:#d8dee9,stroke-width:2px,color:#d8dee9
 ```
 
-The external cycle-length theorem is intentionally disconnected. It is an imported proved conclusion and is not derived from the direct AB row-floor family.
+Dashed boxes are historical families. Their arrows preserve proved survey dependencies but are not edges in the live theorem graph. The external cycle-length theorem is intentionally disconnected. It is an imported proved conclusion and is not derived from the direct AB row-floor family.
+
+## Binary Canonical Role
+
+The role rule is family-wide and has no child-level exceptions in this pass:
+
+- **live** nodes participate in canonical symbol restructuring and later live `IA-R*` numbering;
+- **historical** nodes retain source-local notation and are organized in [`iah-family-register.md`](./iah-family-register.md).
+
+IA-R1--IA-R6 are closed live families. The binary split is exact:
+
+```math
+\boxed{
+9\text{ live nodes with }62\text{ children},
+\qquad
+7\text{ historical nodes with }47\text{ children}.}
+```
 
 ## Stable-Core-Compatible Topological Order
 
-| Order | Family key | Kind | Addressable children | Dependency role |
-|---:|---|---|---:|---|
-| 1 | `IA-R1` | Existing family | 2 | Affine cycle and obstruction foundation. |
-| 2 | `IA-R2` | Existing family | 32 | Legal representatives, rooted loss, boundary, and Green foundation. |
-| 3 | `IA-R3` | Existing family | 9 | Integral repayment and noncoprime sheet foundation. |
-| 4 | `IA-R4` | Existing family | 0 | Generic positive circuit, CRT pin, and finite-descent foundation. |
-| 5 | `IA-R5` | Existing family | 5 | Low-height span contraction and closest-row localization. |
-| 6 | `IA-R6` | Existing family | 3 | Chord and prime-depth arithmetic. |
-| 7 | `new-family:direct-row-floor-bounds` | New family | 5 | Direct AB minimax and continued-fraction bounds. |
-| 8 | `new-family:rho-cylinder-christoffel` | New family | 18 | Binary/ternary addresses, composition, localization, and Christoffel residuals. |
-| 9 | `new-family:sturmian-determinant` | New family | 9 | Mechanical walls, determinant rays, and parent-anchor interfaces. |
-| 10 | `new-family:centered-damage-reset` | New family | 3 | Local shifted-margin and last-reset geometry. |
-| 11 | `new-family:run-skeleton-endpoint-clearance` | New family | 8 | Positive run recurrence and endpoint-root arithmetic. |
-| 12 | `new-family:boundary-complexity-exclusion` | New family | 5 | Sparse repayment, unit-free complexity, and exact cap exclusion. |
-| 13 | `new-family:selector-terminal-arithmetic` | New family | 7 | Dyadic selector filters, terminal carries, and the finite certificate. |
-| 14 | `new-standalone:external-cycle-length-bound` | Standalone | 1 | Strongest retained imported positive-cycle length bound. |
-| 15 | `new-standalone:universal-loss-bound-counterfamily` | Standalone | 1 | Infinite symbolic negative theorem. |
-| 16 | `new-standalone:span-pin-counterexample-certificate` | Standalone | 1 | Exact finite computer-assisted negative theorem. |
+| Order | Family key | Kind | Addressable children | Canonical status | Dependency role |
+|---:|---|---|---:|---|---|
+| 1 | `IA-R1` | Existing family | 2 | Live | Affine cycle and obstruction foundation. |
+| 2 | `IA-R2` | Existing family | 32 | Live | Legal representatives, rooted loss, boundary, and Green foundation. |
+| 3 | `IA-R3` | Existing family | 9 | Live | Integral repayment and noncoprime sheet foundation. |
+| 4 | `IA-R4` | Existing family | 0 | Live | Generic positive circuit, CRT pin, and finite-descent foundation. |
+| 5 | `IA-R5` | Existing family | 5 | Live | Low-height span contraction and closest-row localization. |
+| 6 | `IA-R6` | Existing family | 3 | Live | Chord and prime-depth arithmetic. |
+| 7 | `new-family:direct-row-floor-bounds` | New family | 5 | Live | Direct AB minimax and continued-fraction bounds. |
+| 8 | `new-family:rho-cylinder-christoffel` | New family | 18 | Historical | Binary/ternary addresses, composition, localization, and Christoffel residuals. |
+| 9 | `new-family:sturmian-determinant` | New family | 9 | Historical | Mechanical walls, determinant rays, and parent-anchor interfaces. |
+| 10 | `new-family:centered-damage-reset` | New family | 3 | Historical | Local shifted-margin and last-reset geometry. |
+| 11 | `new-family:run-skeleton-endpoint-clearance` | New family | 8 | Historical | Positive run recurrence and endpoint-root arithmetic. |
+| 12 | `new-family:boundary-complexity-exclusion` | New family | 5 | Live | Sparse repayment, unit-free complexity, and exact cap exclusion. |
+| 13 | `new-family:selector-terminal-arithmetic` | New family | 7 | Historical | Dyadic selector filters, terminal carries, and the finite certificate. |
+| 14 | `new-standalone:external-cycle-length-bound` | Standalone | 1 | Live | Strongest retained imported positive-cycle length bound. |
+| 15 | `new-standalone:universal-loss-bound-counterfamily` | Standalone | 1 | Historical | Infinite symbolic negative theorem. |
+| 16 | `new-standalone:span-pin-counterexample-certificate` | Standalone | 1 | Historical | Exact finite computer-assisted negative theorem. |
 
-The order is a valid topological sort with the stable IA-R1--IA-R6 block preserved. Within the unnumbered additions, established foundations and reusable geometry precede dependent arithmetic and negative results. The order does not assign `IA-R7` or later labels.
+The order remains a valid survey-topology sort with the stable IA-R1--IA-R6 block preserved. Historical placement does not challenge any proved edge or theorem status; it removes those nodes from the live symbol and numbering workflow. The later accepted numbering decision assigns the three remaining live nodes to `IA-R7`, `IA-R8`, and `IA-R9`; historical `IAH-R*` labels remain deferred.
 
 IA-R4 has zero children from the 117-result promotion queue because its present master theorem already contains its accepted pin-descent content. It remains a required top-level canonical family and a predecessor of IA-R5.
 
@@ -132,7 +150,7 @@ These non-edges prevent conditional or conjectural interfaces from becoming hidd
 
 ## Family-Boundary Reconsideration
 
-The completed DAG supports the existing IA-R1--IA-R6 boundaries:
+The completed DAG and the binary decision preserve the existing IA-R1--IA-R6 boundaries:
 
 - IA-R1 remains the affine and obstruction foundation.
 - IA-R2 remains broad but cohesive: every one of its 32 retained children concerns a legal representative, rooted loss, boundary, Green response, or representative carry consequence.
@@ -141,14 +159,13 @@ The completed DAG supports the existing IA-R1--IA-R6 boundaries:
 - IA-R5 remains specifically low-height and closest-row; general sparse complexity is correctly separated.
 - IA-R6 remains chord and prime-depth arithmetic; global resultant refinements fit as addressable children without merging the separate sparse-complexity family.
 
-The seven new families each have a distinct canonical object. None is an alias for an existing master, and no additional consolidation-only connector is required.
+The seven new families each have a distinct surveyed object. Two remain live and five move to the historical register; historical placement reflects current research role rather than semantic duplication.
 
 ## Next Sequence
 
-The unnumbered theoretical spine is now topologically fixed. The next authorized sequence is:
+The live theoretical spine, family allocation, uniform `.0` policy, occupied-range audit, and exact numbering map are now fixed. The next authorized sequence is:
 
-1. build `ia-canonical-symbol-glossary.md` from these sixteen families and audit every planned symbol for a unique canonical meaning or explicitly local scope;
-2. migrate display equations from `IA-Rk.x` to `IA-EQk.x` and verify all references;
-3. assign final family and decimal child codes while preserving IA-R1--IA-R6;
-4. expand and validate the theorem-only canonical results file; and
-5. synchronize provenance, crosswalk, conjecture, and navigation artifacts.
+1. build the exact historical-to-canonical symbol replacement map;
+2. open and validate the one-file-per-family theorem drafts;
+3. apply the uniform `.0` master labels within those controlled drafts; and
+4. synchronize provenance, crosswalk, historical register, conjecture, and navigation artifacts.

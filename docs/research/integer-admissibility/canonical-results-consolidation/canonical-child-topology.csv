@@ -1,110 +1,110 @@
-global_child_order,family_key,family_child_order,source_result,dependency_tier,source_map_order,principal_prerequisites,canonical_role
-1,IA-R1,1,RE-R1,1,19,cyclic extension foundation,The bounded canonical carry representative and its class relation are not recovered by the abstract cyclic obstruction alone
-2,IA-R1,2,RE-R4,1,21,RE-R1--RE-R3,The finite-support relation lattices and their legality boundary retain structure absent from the cyclic quotient
-3,IA-R2,1,CRF-R16,1,11,canonical rooted-loss expansion; bridge legality,The universal first-defect valuation strengthens the rooted-loss formula without any cylinder or admissibility hypothesis
-4,IA-R2,2,WU-R1,1,16,canonical closure-gap recurrence,The universal one-fifth lift gap is quantitative representative rigidity not implied by the abstract transfer equation
-5,IA-R2,3,L2-R4A,1,18,affine-cycle recurrence,The arbitrary aligned same-row Green response preserves full word-mismatch forcing beyond the legal mechanical bridge domain
-6,IA-R2,4,RT-R5,2,23,IA-R1; RT-R1--RT-R4,The carry-completed square preserves representative sign support locality and weighted-carry data beyond the abstract boundary theorem
-7,IA-R2,5,RBN-R1,2,27,AB mechanical floor; cycle legality,The all-root reciprocal-cut band preserves physical cylinder entrances and complementary endpoints beyond abstract legal transfer
-8,IA-R2,6,RBN-R2,2,28,RBN-R1 for numerator realization,The positive sliding closure measure and exact cyclic window laws are distinct representative geometry
-9,IA-R2,7,CRF-R6a,2,30,CRF-R6; coprime centered-prefix lemma,Unique coprime maximum rooting removes a genuine representative ambiguity by a proved centered-prefix argument
-10,IA-R2,8,CRF-R5,2,31,CRF-F4; CRF-R1; affine-cycle foundation,Injectivity proves canonical rooted loss is a lossless coordinate and is not implied by the loss definition
-11,IA-R2,9,CRF-R17,2,32,CRF-R4; CRF-R16,Exact arithmetic-band lift selection and mechanical prefix pinning are rooted-loss refinements not implied by the valuation alone
-12,IA-R2,10,WU-R4,2,37,canonical branch carries and odd-gap compression,The exact odd-gap carry recurrence and bounded alphabet are direct representative data used but not implied by RT-R5
-13,IA-R2,11,WU-R8,2,38,exact orbit multiplication; row discrepancy spacing,Exact and gcd-sensitive locking thresholds connect the physical minimum root to the canonical representative
-14,IA-R2,12,WU-R10,2,39,canonical integral lift recurrence; carry alphabet,The physical lift-cylinder skew product and first-overflow transition remain a clean representative-dynamics theorem
-15,IA-R2,13,L2-R4,2,42,L2-R3 cyclic profile recurrence,The cross-row positive-defect response has exact mechanical word-flip support and a distinct cyclic Green solution
-16,IA-R2,14,CRF-R36,2,43,IA-R2 / CRF-R35,The positive Green probability partition and singleton response bounds exceed the Green equation itself
-17,IA-R2,15,CBR-R2,2,44,CRF-R35; RT-R3--RT-R5,Unimodular boundary reconstruction legality decoding and coefficient valuations exceed the compressed boundary identity
-18,IA-R2,16,CBR-R3,2,45,CBR-R2; RBN-R7,Strict nested layers height-rank coarea norm bounds and dual boundary ledgers exceed the basic laminar loss formula
-19,IA-R2,17,CRF-R10,3,62,CRF-F5; CRF-R7,Mechanical scaling arithmetic-band depth and support laws retain a distinct quantitative theorem
-20,IA-R2,18,CRF-R11,3,63,IA-R2; CRF-R4,Exact rank-one and rank-two interval syndromes retain reusable classification and congruence content
-21,IA-R2,19,WFE-W5,3,64,mechanical floor bound,The rotation-invariant block-count ceiling uses a distinct root-selection theorem for arbitrary run decompositions
-22,IA-R2,20,WFE-W8,3,65,CRF-R36,The exact canonical Green measure and gcd-sensitive atom ceiling strengthen but do not subsume the Green partition theorem
-23,IA-R2,21,WFE-W9,3,66,WFE-W8,Weighted layer-cake localization and its converse are not implied by a one-sided Green ceiling
-24,IA-R2,22,WFE-W10,3,67,WFE-W5; WFE-W8,The exact plateau formula links run count to dyadic Green mass and remains independently addressable
-25,IA-R2,23,CRF-R12,3,73,IA-R2 / CRF-R6,Primitivity of every legal singleton is a representative theorem not implied by legal bridge reconstruction
-26,IA-R2,24,CRF-R13,3,74,CRF-F4; CRF-R12,Exact singleton rerooting and the unique canonical phase close a distinct representative-selection question
-27,IA-R2,25,WU-R5,3,78,explicit Rhin import; AB envelope; WU-R3,The full-cap onset and weighted compressed-carry balance retain representative-transfer content beyond CRF-F8's quarter-cylinder conclusion
-28,IA-R2,26,WU-R11,3,79,CRF-F8; WU-R10; positive bridge weights,Terminal lift overflow forces a macroscopic bridge rise and quantitative rooted loss only under the declared cycle-facing hypotheses
-29,IA-R2,27,WU-R15,3,80,WU-R11; exact mechanical residue distribution,Ascent-specific Green weights sharpen the overflow loss constant without subsuming the general terminal-overflow theorem
-30,IA-R2,28,L2-R6,3,89,L2-R4; exact old/new minima; parent-anchor clearance,The exact three-term clearance decomposition separates linear response minimizer switching and local drift without favorable-sign assumptions
-31,IA-R2,29,L2-R12,3,90,L2-R4 cyclic Green response,The moving repointed Green kernel splits unconditionally into two arcs with constant sign on each arc
-32,IA-R2,30,L2-R13,3,91,L2-R12; explicit good-sign and source-mass hypotheses,The positive two-mass factorization remains a clean conditional Green theorem with its alignment hypotheses explicit
-33,IA-R2,31,CRF-R32,4,113,CRF-R3; CRF-R14--CRF-R15; imported basin,The cycle-facing weighted support budget is a conditional rooted-loss consequence rather than cylinder address algebra
-34,IA-R2,32,WU-R19,4,114,CRF-F8; elementary branch-growth bound,Global phasewise lift zero removes all representative carries on the final cycle branch while leaving the bridge constraints intact
-35,IA-R3,1,CRF-R48,2,46,CRF-R47; RT-R2,Full legal reduced-block concatenation loss decomposition and Fourier congruence exceed the admitted sheet derivative
-36,IA-R3,2,CBR-R4,3,47,CBR-R2--CBR-R3; RBN-R7,Positive primitive repayment exact orbit recovery valuations and least-period full support exceed abstract integral repayment
-37,IA-R3,3,CBR-R5,3,48,CBR-R3--CBR-R4,All-gap packing and plateau-rank complexity are clean theorems about the IA-R3 repayment quotient
-38,IA-R3,4,CBR-R6,3,49,CBR-R3--CBR-R4,Constant-coefficient Fourier energy and boundary work are analytic repayment refinements not implied by the master quotient
-39,IA-R3,5,RBN-R12a,3,54,RBN-R7,Folded two-wall Smith form and positive-root sign restrictions retain a distinct exact repayment realization
-40,IA-R3,6,RBN-R12b,3,55,cap admissibility; Knight inverse,Reciprocal positive representatives and exact resultant transforms retain additional representative structure
-41,IA-R3,7,RBN-R12d,3,105,RBN-R12a--RBN-R12c,The reduced folded operator cokernel is an addressable negative boundary distinguishing it from the full sheet theorem
-42,IA-R3,8,RT-R11,4,108,RT-R9--RT-R10,The exact finite height-two wall crossing and short-code certificate are a computer-assisted closure companion rather than a decoder corollary
-43,IA-R3,9,RT-R15,4,109,RT-R12--RT-R14,The exact positive top-layer peel identity is an integral repayment refinement while conjectural peel absorption remains excluded
-44,IA-R5,1,CBR-R9,3,68,CBR-R2--CBR-R7,Low-height source alphabets exact reconstruction gcd pins and signed closure exceed the contracted circuit in IA-R5
-45,IA-R5,2,CBR-R13,3,69,CBR-R9--CBR-R12,Rearrangement bounds and the amplitude-free span inequality exceed the exact span-area identity imported by IA-R5
-46,IA-R5,3,CBR-R14,3,70,CBR-R9--CBR-R13,CRT amplitude floors unit-transition classification and neutral-segment restrictions remain distinct low-height pin geometry
-47,IA-R5,4,CBR-R18.3,3,71,CBR-R13--CBR-R17,The baseline span and divisibility-cost inequality is a reusable quantitative input rather than a consequence stated by IA-R5
-48,IA-R5,5,CBR-R18.4,3,72,CBR-R13--CBR-R17,The three-level area-pin incidence theorem is a reusable combinatorial input rather than a consequence stated by IA-R5
-49,IA-R6,1,RBN-R3,1,5,Knight congruences; coprime tame row,Tame distinguished-branch intersection multiplicity and diagonal versus off-diagonal resultant depths exceed the contracted prime-depth obstruction
-50,IA-R6,2,RBN-R5,1,6,RBN-R3; Knight congruences,The all-prime common-factor split and tame off-diagonal degree budget are separate prime-local norm structure
-51,IA-R6,3,RBN-R6,1,7,Knight congruences,The forced modulus-prime linear factor and resulting row-gate vacuity are a clean negative boundary on prime-local criteria
-52,new-family:direct-row-floor-bounds,1,CB-R1,1,4,affine-cycle foundation,Strict one-count monotonicity reduces every positive row at fixed length to the top positive row
-53,new-family:direct-row-floor-bounds,2,CB-R3,3,101,AB-R8; CB-R2,The direct AB analytic envelope is a row-uniform inequality with explicit Diophantine dependence
-54,new-family:direct-row-floor-bounds,3,CB-R5,3,102,CB-R4,The exact rational continued-fraction certificate preserves reproducible approximant and endpoint data
-55,new-family:direct-row-floor-bounds,4,CB-R7,3,104,CB-R2--CB-R6,The exact finite top-row floor theorem is the completed direct-envelope conclusion independent of basin-based cycle exclusion
-56,new-family:direct-row-floor-bounds,5,CB-R9,4,115,CB-R5,The exact next-semiconvergent endpoint is a live negative boundary on the present direct-envelope certificate
-57,new-family:rho-cylinder-christoffel,1,CRF-R20,1,12,mechanical suffix cuts; affine iteration,The dual binary entrance and ternary endpoint address with its digit recurrence is the cylinder-family foundation
-58,new-family:rho-cylinder-christoffel,2,CRF-R23,1,13,CRF-R20 direct backward recurrence,The exact precision-consumption law is a live implementation boundary for the direct cylinder recurrence
-59,new-family:rho-cylinder-christoffel,3,CRF-R24,1,14,affine word concatenation,The mixed-radix cylinder-pair composition law is a general address algebra independent of legal bridge transfer
-60,new-family:rho-cylinder-christoffel,4,CRF-R28,1,15,ordered numerator concatenation,Ordered Christoffel concatenation reduces fixed-point cross determinants to an exact two-prime exponent state
-61,new-family:rho-cylinder-christoffel,5,SP-R1,2,24,affine-cycle foundation,The triangular parity-address recurrence and zero-tail equivalence refine the general binary entrance address without following from cylinder composition
-62,new-family:rho-cylinder-christoffel,6,SP-R5,2,25,SP-R1; affine-cycle foundation,The global shadow decomposition and exact nonnegative integral lift connect parity-cylinder representatives to cyclic fixed points
-63,new-family:rho-cylinder-christoffel,7,CRF-R18,2,33,affine concatenation; suffix-cylinder residue,The contact-cut completion and unique prefix numerator introduce the mixed-radix cylinder interface
-64,new-family:rho-cylinder-christoffel,8,CRF-R22,2,34,CRF-R20--CRF-R21; modulus domination,Zero-carry modulus domination turns the dual congruence into an exact cross-radix singleton
-65,new-family:rho-cylinder-christoffel,9,CRF-R26,2,35,CRF-R18--CRF-R19; CRF-R25,Cross-determinant prefix completion preserves exact valuation support parity and prefix filters
-66,new-family:rho-cylinder-christoffel,10,CRF-R30,2,36,CRF-R28 ordered standard-pair grammar,Standard-pair incompatibility is a necessary negative coverage theorem for the favorable-node criterion
-67,new-family:rho-cylinder-christoffel,11,CRF-F8,3,57,CRF-R1; CRF-F5; SP-R1--SP-R5; Rhin import,Canonical-root lift zero aligned address tail and exact suffix residue are mixed-radix cylinder data under the explicit onset
-68,new-family:rho-cylinder-christoffel,12,CRF-R19,3,75,CRF-R16; CRF-R18,Cut-local valuation and weighted support reduction remain distinct consequences of contact completion
-69,new-family:rho-cylinder-christoffel,13,CRF-R31,3,76,CRF-R25; CRF-R29--CRF-R30,One-ternary-digit residual confinement retains signed information not recovered by the incompatibility theorem
-70,new-family:rho-cylinder-christoffel,14,CRF-R33,3,77,CRF-R29--CRF-R31,Residual divisibility and the negative-child sign collapse sharpen but do not subsume residual confinement
-71,new-family:rho-cylinder-christoffel,15,WU-R16,3,81,WU-R13; mechanical Hensel address,The Hensel continuation quotient and transported valuation localize first loss to an explicit finite cylinder window
-72,new-family:rho-cylinder-christoffel,16,WU-R17,3,82,CRF-R17; CRF-F8; parity-cylinder lifting,The finite binary parameter and ternary endpoint progression retain an exact transport interface with six unresolved selector matches
-73,new-family:rho-cylinder-christoffel,17,WU-R18,3,83,affine prefix identity; mechanical positions,The exact partial closure comparison mechanical prefix bound and reciprocal additivity expose the surviving coupled suffix interface
-74,new-family:rho-cylinder-christoffel,18,CRF-R29,4,112,CRF-R25; CRF-R28; imported child exclusions,The favorable-node no-lift criterion is a substantive conditional cylinder exclusion with explicit imported boundaries
-75,new-family:sturmian-determinant,1,L1-R1,1,17,mechanical floor differences,Exact rotation coding and connected local-word cylinders define a distinct Sturmian wall coordinate system
-76,new-family:sturmian-determinant,2,L1-R3,2,40,L1-R1 mechanical rotation coding,The main radius-three cylinder has an intrinsic determinant interval and canonical defect pair
-77,new-family:sturmian-determinant,3,L1-R4,2,41,L1-R1 cylinder endpoints,The complete adjacent wall partition retains explicit finite context geometry beyond the main cylinder
-78,new-family:sturmian-determinant,4,L2-R26,2,95,Layer 1 support-gap counts; isolated-gap AB grouping,The exact AB block counts and density follow from Layer 1 support gaps while the open rooted coding bridge remains excluded
-79,new-family:sturmian-determinant,5,L1-R7,3,84,L1-R3; determinant-one parent chain,Positive determinant perturbations have exact margin change and no-wrap cylinder-survival thresholds
-80,new-family:sturmian-determinant,6,L1-R9,3,85,L1-R7; continued-fraction threshold,Exact arrival indices expose the wide-window handoff between cylinder and continued-fraction regimes
-81,new-family:sturmian-determinant,7,L1-R10,3,86,L1-R3; CF-small inequality; Layer 0 survivor strip,The CF-small theorem classifies bounded defects approximation quality survivor inheritance and affine rays
-82,new-family:sturmian-determinant,8,L1-R11,3,87,cleared endpoint inequalities under explicit dominance,Dominant endpoint emission reduces to one exact integer slack while preserving the open dominance premise
-83,new-family:sturmian-determinant,9,L1-R12,3,88,determinant-one parent segment,Parent-anchor transport factors the endpoint coefficient and separates its sign from the entrance offset
-84,new-family:centered-damage-reset,1,SP-R12,3,56,exact local transition tables,The local shifted-margin endpoint theorem is continuous profile geometry with an explicit unresolved global lift
-85,new-family:centered-damage-reset,2,SP-R36,3,60,signed-kernel recurrence; conditional floor-loss bound,The negative-reset exit gives a quantitative centered-damage lower bound under its declared floor-loss hypothesis
-86,new-family:centered-damage-reset,3,SP-R37,3,61,signed-kernel recurrence; conditional transport bounds,The positive-reset shield identity and conditional entrance-gap bound retain distinct mismatch geometry
-87,new-family:run-skeleton-endpoint-clearance,1,L2-R19,3,92,exact AB valley maps; at least one B block,The positive valley band compresses every profile minimum to the exact AB transition skeleton
-88,new-family:run-skeleton-endpoint-clearance,2,L2-R22,3,93,L2-R19--L2-R20,The affine run recurrence and cyclic potential preserve exact run-length sources and multipliers
-89,new-family:run-skeleton-endpoint-clearance,3,L2-R24,3,94,L2-R22; formal Layer 2 reflected-cut hypotheses,Contraction-gap transport complement duality closure extremal necessity and formal source dominance form a reusable proved stack
-90,new-family:run-skeleton-endpoint-clearance,4,L2-R29,3,96,cyclic binary skeleton; negative centered drift,Negative centered drift gives endpoint-root existence and an exact suffix-clearance dictionary
-91,new-family:run-skeleton-endpoint-clearance,5,L2-R30,3,97,active-pair count hypotheses; L2-R29,The finite critical-window maximin criterion isolates exact sufficient hypotheses for reflected endpoint membership
-92,new-family:run-skeleton-endpoint-clearance,6,L2-R31,3,98,finite rational slope below $\lambda_*$; balance for interval counts,Finite lower-approximant minimization and balanced interval counts provide distinct arithmetic inputs
-93,new-family:run-skeleton-endpoint-clearance,7,L2-R32,3,99,L2-R31; modular upper-neighbor bound,The modular Farey upper-neighbor hypothesis yields exact dangerous-set saturation and an all-length floor identity
-94,new-family:run-skeleton-endpoint-clearance,8,L2-R33,3,100,L2-R30; L2-R32; parent-anchor top-cut congruence,The singleton barrier orbit reduces reflected membership to the exact parent-anchor top-cut congruence
-95,new-family:boundary-complexity-exclusion,1,CBR-R8,3,50,CBR-R2--CBR-R4; Gouillon import,The unit-free row-uniform support-height complexity theorem has broader height and coefficient scope than IA-R5
-96,new-family:boundary-complexity-exclusion,2,RBN-R8,3,51,RBN-R7,The sparse repayment-span obstruction is the natural coefficientwise-unit foundation of a separate complexity family
-97,new-family:boundary-complexity-exclusion,3,RBN-R9,3,52,RBN-R8; Laurent and Gouillon imports,Explicit Laurent and Gouillon bounds convert sparse repayment into a distinct row-uniform quantitative theorem
-98,new-family:boundary-complexity-exclusion,4,RBN-R11,3,53,CRF-R50; RBN-R9,Endpoint compression and exact jump valuations retain useful content even when the sparse unit-cost hypothesis fails
-99,new-family:boundary-complexity-exclusion,5,RBN-R12c,4,110,cyclotomic resultant evaluation,The exact all-row cyclotomic two-cap exclusion is an addressable exceptional member of the boundary complexity and exclusion family
-100,new-family:selector-terminal-arithmetic,1,SP-R17,1,8,mechanical Beatty support,The corrected Beatty expansion and oddness theorem provide exact floor-phase arithmetic while preserving the false-route correction
-101,new-family:selector-terminal-arithmetic,2,SP-R20,1,9,bounded dyadic deficit interval,Low-bit Hensel reduction leaves at most one bounded deficit candidate and an exact full-depth valuation test
-102,new-family:selector-terminal-arithmetic,3,SP-R22,1,10,dyadic unit subgroup,Dyadic subgroup membership and discrete logarithms classify the surviving fixed-deficit exponent classes
-103,new-family:selector-terminal-arithmetic,4,SP-R13,2,26,one-residue active-window setup,The one-residue harmful-middle emptiness equivalence is the exact selector-family foundation
-104,new-family:selector-terminal-arithmetic,5,SP-R26,3,58,SP-R17; SP-R25,The exact prefix-carry transition is reusable terminal symbolic dynamics beyond the static Beatty formula
-105,new-family:selector-terminal-arithmetic,6,SP-R27,3,59,SP-R24--SP-R26,Two-boundary localization and forced extreme suffixes are not consequences of the carry recurrence alone
-106,new-family:selector-terminal-arithmetic,7,SP-R29,4,111,SP-R24--SP-R28; exact row verifier,The exact nineteen-row computer-assisted terminal exclusion has a finite declared certificate scope and remains independently citable
-107,new-standalone:external-cycle-length-bound,1,CB-R11,4,117,Hercher theorem; Barina verification,The strongest retained imported cycle-length bound combines Hercher's theorem with Barina's exact verified basin
-108,new-standalone:universal-loss-bound-counterfamily,1,CBR-R1,4,107,explicit legal singleton family; RBN-R11,The exact infinite singleton family refutes universal all-legal loss-versus-complexity bounds without asserting integer admissibility
-109,new-standalone:span-pin-counterexample-certificate,1,CBR-C2,4,106,CBR-R9--CBR-R18,The exact finite computer-assisted witnesses refute the universal span-pin target only on its declared legal low-height sampled domain
+global_child_order,family_key,family_child_order,source_result,dependency_tier,source_map_order,principal_prerequisites,retention_rationale,canonical_status,role_target
+1,IA-R1,1,RE-R1,1,19,cyclic extension foundation,The bounded canonical carry representative and its class relation are not recovered by the abstract cyclic obstruction alone,live,IA-R1
+2,IA-R1,2,RE-R4,1,21,RE-R1--RE-R3,The finite-support relation lattices and their legality boundary retain structure absent from the cyclic quotient,live,IA-R1
+3,IA-R2,1,CRF-R16,1,11,canonical rooted-loss expansion; bridge legality,The universal first-defect valuation strengthens the rooted-loss formula without any cylinder or admissibility hypothesis,live,IA-R2
+4,IA-R2,2,WU-R1,1,16,canonical closure-gap recurrence,The universal one-fifth lift gap is quantitative representative rigidity not implied by the abstract transfer equation,live,IA-R2
+5,IA-R2,3,L2-R4A,1,18,affine-cycle recurrence,The arbitrary aligned same-row Green response preserves full word-mismatch forcing beyond the legal mechanical bridge domain,live,IA-R2
+6,IA-R2,4,RT-R5,2,23,IA-R1; RT-R1--RT-R4,The carry-completed square preserves representative sign support locality and weighted-carry data beyond the abstract boundary theorem,live,IA-R2
+7,IA-R2,5,RBN-R1,2,27,AB mechanical floor; cycle legality,The all-root reciprocal-cut band preserves physical cylinder entrances and complementary endpoints beyond abstract legal transfer,live,IA-R2
+8,IA-R2,6,RBN-R2,2,28,RBN-R1 for numerator realization,The positive sliding closure measure and exact cyclic window laws are distinct representative geometry,live,IA-R2
+9,IA-R2,7,CRF-R6a,2,30,CRF-R6; coprime centered-prefix lemma,Unique coprime maximum rooting removes a genuine representative ambiguity by a proved centered-prefix argument,live,IA-R2
+10,IA-R2,8,CRF-R5,2,31,CRF-F4; CRF-R1; affine-cycle foundation,Injectivity proves canonical rooted loss is a lossless coordinate and is not implied by the loss definition,live,IA-R2
+11,IA-R2,9,CRF-R17,2,32,CRF-R4; CRF-R16,Exact arithmetic-band lift selection and mechanical prefix pinning are rooted-loss refinements not implied by the valuation alone,live,IA-R2
+12,IA-R2,10,WU-R4,2,37,canonical branch carries and odd-gap compression,The exact odd-gap carry recurrence and bounded alphabet are direct representative data used but not implied by RT-R5,live,IA-R2
+13,IA-R2,11,WU-R8,2,38,exact orbit multiplication; row discrepancy spacing,Exact and gcd-sensitive locking thresholds connect the physical minimum root to the canonical representative,live,IA-R2
+14,IA-R2,12,WU-R10,2,39,canonical integral lift recurrence; carry alphabet,The physical lift-cylinder skew product and first-overflow transition remain a clean representative-dynamics theorem,live,IA-R2
+15,IA-R2,13,L2-R4,2,42,L2-R3 cyclic profile recurrence,The cross-row positive-defect response has exact mechanical word-flip support and a distinct cyclic Green solution,live,IA-R2
+16,IA-R2,14,CRF-R36,2,43,IA-R2 / CRF-R35,The positive Green probability partition and singleton response bounds exceed the Green equation itself,live,IA-R2
+17,IA-R2,15,CBR-R2,2,44,CRF-R35; RT-R3--RT-R5,Unimodular boundary reconstruction legality decoding and coefficient valuations exceed the compressed boundary identity,live,IA-R2
+18,IA-R2,16,CBR-R3,2,45,CBR-R2; RBN-R7,Strict nested layers height-rank coarea norm bounds and dual boundary ledgers exceed the basic laminar loss formula,live,IA-R2
+19,IA-R2,17,CRF-R10,3,62,CRF-F5; CRF-R7,Mechanical scaling arithmetic-band depth and support laws retain a distinct quantitative theorem,live,IA-R2
+20,IA-R2,18,CRF-R11,3,63,IA-R2; CRF-R4,Exact rank-one and rank-two interval syndromes retain reusable classification and congruence content,live,IA-R2
+21,IA-R2,19,WFE-W5,3,64,mechanical floor bound,The rotation-invariant block-count ceiling uses a distinct root-selection theorem for arbitrary run decompositions,live,IA-R2
+22,IA-R2,20,WFE-W8,3,65,CRF-R36,The exact canonical Green measure and gcd-sensitive atom ceiling strengthen but do not subsume the Green partition theorem,live,IA-R2
+23,IA-R2,21,WFE-W9,3,66,WFE-W8,Weighted layer-cake localization and its converse are not implied by a one-sided Green ceiling,live,IA-R2
+24,IA-R2,22,WFE-W10,3,67,WFE-W5; WFE-W8,The exact plateau formula links run count to dyadic Green mass and remains independently addressable,live,IA-R2
+25,IA-R2,23,CRF-R12,3,73,IA-R2 / CRF-R6,Primitivity of every legal singleton is a representative theorem not implied by legal bridge reconstruction,live,IA-R2
+26,IA-R2,24,CRF-R13,3,74,CRF-F4; CRF-R12,Exact singleton rerooting and the unique canonical phase close a distinct representative-selection question,live,IA-R2
+27,IA-R2,25,WU-R5,3,78,explicit Rhin import; AB envelope; WU-R3,The full-cap onset and weighted compressed-carry balance retain representative-transfer content beyond CRF-F8's quarter-cylinder conclusion,live,IA-R2
+28,IA-R2,26,WU-R11,3,79,CRF-F8; WU-R10; positive bridge weights,Terminal lift overflow forces a macroscopic bridge rise and quantitative rooted loss only under the declared cycle-facing hypotheses,live,IA-R2
+29,IA-R2,27,WU-R15,3,80,WU-R11; exact mechanical residue distribution,Ascent-specific Green weights sharpen the overflow loss constant without subsuming the general terminal-overflow theorem,live,IA-R2
+30,IA-R2,28,L2-R6,3,89,L2-R4; exact old/new minima; parent-anchor clearance,The exact three-term clearance decomposition separates linear response minimizer switching and local drift without favorable-sign assumptions,live,IA-R2
+31,IA-R2,29,L2-R12,3,90,L2-R4 cyclic Green response,The moving repointed Green kernel splits unconditionally into two arcs with constant sign on each arc,live,IA-R2
+32,IA-R2,30,L2-R13,3,91,L2-R12; explicit good-sign and source-mass hypotheses,The positive two-mass factorization remains a clean conditional Green theorem with its alignment hypotheses explicit,live,IA-R2
+33,IA-R2,31,CRF-R32,4,113,CRF-R3; CRF-R14--CRF-R15; imported basin,The cycle-facing weighted support budget is a conditional rooted-loss consequence rather than cylinder address algebra,live,IA-R2
+34,IA-R2,32,WU-R19,4,114,CRF-F8; elementary branch-growth bound,Global phasewise lift zero removes all representative carries on the final cycle branch while leaving the bridge constraints intact,live,IA-R2
+35,IA-R3,1,CRF-R48,2,46,CRF-R47; RT-R2,Full legal reduced-block concatenation loss decomposition and Fourier congruence exceed the admitted sheet derivative,live,IA-R3
+36,IA-R3,2,CBR-R4,3,47,CBR-R2--CBR-R3; RBN-R7,Positive primitive repayment exact orbit recovery valuations and least-period full support exceed abstract integral repayment,live,IA-R3
+37,IA-R3,3,CBR-R5,3,48,CBR-R3--CBR-R4,All-gap packing and plateau-rank complexity are clean theorems about the IA-R3 repayment quotient,live,IA-R3
+38,IA-R3,4,CBR-R6,3,49,CBR-R3--CBR-R4,Constant-coefficient Fourier energy and boundary work are analytic repayment refinements not implied by the master quotient,live,IA-R3
+39,IA-R3,5,RBN-R12a,3,54,RBN-R7,Folded two-wall Smith form and positive-root sign restrictions retain a distinct exact repayment realization,live,IA-R3
+40,IA-R3,6,RBN-R12b,3,55,cap admissibility; Knight inverse,Reciprocal positive representatives and exact resultant transforms retain additional representative structure,live,IA-R3
+41,IA-R3,7,RBN-R12d,3,105,RBN-R12a--RBN-R12c,The reduced folded operator cokernel is an addressable negative boundary distinguishing it from the full sheet theorem,live,IA-R3
+42,IA-R3,8,RT-R11,4,108,RT-R9--RT-R10,The exact finite height-two wall crossing and short-code certificate are a computer-assisted closure companion rather than a decoder corollary,live,IA-R3
+43,IA-R3,9,RT-R15,4,109,RT-R12--RT-R14,The exact positive top-layer peel identity is an integral repayment refinement while conjectural peel absorption remains excluded,live,IA-R3
+44,IA-R5,1,CBR-R9,3,68,CBR-R2--CBR-R7,Low-height source alphabets exact reconstruction gcd pins and signed closure exceed the contracted circuit in IA-R5,live,IA-R5
+45,IA-R5,2,CBR-R13,3,69,CBR-R9--CBR-R12,Rearrangement bounds and the amplitude-free span inequality exceed the exact span-area identity imported by IA-R5,live,IA-R5
+46,IA-R5,3,CBR-R14,3,70,CBR-R9--CBR-R13,CRT amplitude floors unit-transition classification and neutral-segment restrictions remain distinct low-height pin geometry,live,IA-R5
+47,IA-R5,4,CBR-R18.3,3,71,CBR-R13--CBR-R17,The baseline span and divisibility-cost inequality is a reusable quantitative input rather than a consequence stated by IA-R5,live,IA-R5
+48,IA-R5,5,CBR-R18.4,3,72,CBR-R13--CBR-R17,The three-level area-pin incidence theorem is a reusable combinatorial input rather than a consequence stated by IA-R5,live,IA-R5
+49,IA-R6,1,RBN-R3,1,5,Knight congruences; coprime tame row,Tame distinguished-branch intersection multiplicity and diagonal versus off-diagonal resultant depths exceed the contracted prime-depth obstruction,live,IA-R6
+50,IA-R6,2,RBN-R5,1,6,RBN-R3; Knight congruences,The all-prime common-factor split and tame off-diagonal degree budget are separate prime-local norm structure,live,IA-R6
+51,IA-R6,3,RBN-R6,1,7,Knight congruences,The forced modulus-prime linear factor and resulting row-gate vacuity are a clean negative boundary on prime-local criteria,live,IA-R6
+52,new-family:direct-row-floor-bounds,1,CB-R1,1,4,affine-cycle foundation,Strict one-count monotonicity reduces every positive row at fixed length to the top positive row,live,new-family:direct-row-floor-bounds
+53,new-family:direct-row-floor-bounds,2,CB-R3,3,101,AB-R8; CB-R2,The direct AB analytic envelope is a row-uniform inequality with explicit Diophantine dependence,live,new-family:direct-row-floor-bounds
+54,new-family:direct-row-floor-bounds,3,CB-R5,3,102,CB-R4,The exact rational continued-fraction certificate preserves reproducible approximant and endpoint data,live,new-family:direct-row-floor-bounds
+55,new-family:direct-row-floor-bounds,4,CB-R7,3,104,CB-R2--CB-R6,The exact finite top-row floor theorem is the completed direct-envelope conclusion independent of basin-based cycle exclusion,live,new-family:direct-row-floor-bounds
+56,new-family:direct-row-floor-bounds,5,CB-R9,4,115,CB-R5,The exact next-semiconvergent endpoint is a live negative boundary on the present direct-envelope certificate,live,new-family:direct-row-floor-bounds
+57,new-family:rho-cylinder-christoffel,1,CRF-R20,1,12,mechanical suffix cuts; affine iteration,The dual binary entrance and ternary endpoint address with its digit recurrence is the cylinder-family foundation,historical,IAH:rho-cylinder-christoffel
+58,new-family:rho-cylinder-christoffel,2,CRF-R23,1,13,CRF-R20 direct backward recurrence,The exact precision-consumption law is a live implementation boundary for the direct cylinder recurrence,historical,IAH:rho-cylinder-christoffel
+59,new-family:rho-cylinder-christoffel,3,CRF-R24,1,14,affine word concatenation,The mixed-radix cylinder-pair composition law is a general address algebra independent of legal bridge transfer,historical,IAH:rho-cylinder-christoffel
+60,new-family:rho-cylinder-christoffel,4,CRF-R28,1,15,ordered numerator concatenation,Ordered Christoffel concatenation reduces fixed-point cross determinants to an exact two-prime exponent state,historical,IAH:rho-cylinder-christoffel
+61,new-family:rho-cylinder-christoffel,5,SP-R1,2,24,affine-cycle foundation,The triangular parity-address recurrence and zero-tail equivalence refine the general binary entrance address without following from cylinder composition,historical,IAH:rho-cylinder-christoffel
+62,new-family:rho-cylinder-christoffel,6,SP-R5,2,25,SP-R1; affine-cycle foundation,The global shadow decomposition and exact nonnegative integral lift connect parity-cylinder representatives to cyclic fixed points,historical,IAH:rho-cylinder-christoffel
+63,new-family:rho-cylinder-christoffel,7,CRF-R18,2,33,affine concatenation; suffix-cylinder residue,The contact-cut completion and unique prefix numerator introduce the mixed-radix cylinder interface,historical,IAH:rho-cylinder-christoffel
+64,new-family:rho-cylinder-christoffel,8,CRF-R22,2,34,CRF-R20--CRF-R21; modulus domination,Zero-carry modulus domination turns the dual congruence into an exact cross-radix singleton,historical,IAH:rho-cylinder-christoffel
+65,new-family:rho-cylinder-christoffel,9,CRF-R26,2,35,CRF-R18--CRF-R19; CRF-R25,Cross-determinant prefix completion preserves exact valuation support parity and prefix filters,historical,IAH:rho-cylinder-christoffel
+66,new-family:rho-cylinder-christoffel,10,CRF-R30,2,36,CRF-R28 ordered standard-pair grammar,Standard-pair incompatibility is a necessary negative coverage theorem for the favorable-node criterion,historical,IAH:rho-cylinder-christoffel
+67,new-family:rho-cylinder-christoffel,11,CRF-F8,3,57,CRF-R1; CRF-F5; SP-R1--SP-R5; Rhin import,Canonical-root lift zero aligned address tail and exact suffix residue are mixed-radix cylinder data under the explicit onset,historical,IAH:rho-cylinder-christoffel
+68,new-family:rho-cylinder-christoffel,12,CRF-R19,3,75,CRF-R16; CRF-R18,Cut-local valuation and weighted support reduction remain distinct consequences of contact completion,historical,IAH:rho-cylinder-christoffel
+69,new-family:rho-cylinder-christoffel,13,CRF-R31,3,76,CRF-R25; CRF-R29--CRF-R30,One-ternary-digit residual confinement retains signed information not recovered by the incompatibility theorem,historical,IAH:rho-cylinder-christoffel
+70,new-family:rho-cylinder-christoffel,14,CRF-R33,3,77,CRF-R29--CRF-R31,Residual divisibility and the negative-child sign collapse sharpen but do not subsume residual confinement,historical,IAH:rho-cylinder-christoffel
+71,new-family:rho-cylinder-christoffel,15,WU-R16,3,81,WU-R13; mechanical Hensel address,The Hensel continuation quotient and transported valuation localize first loss to an explicit finite cylinder window,historical,IAH:rho-cylinder-christoffel
+72,new-family:rho-cylinder-christoffel,16,WU-R17,3,82,CRF-R17; CRF-F8; parity-cylinder lifting,The finite binary parameter and ternary endpoint progression retain an exact transport interface with six unresolved selector matches,historical,IAH:rho-cylinder-christoffel
+73,new-family:rho-cylinder-christoffel,17,WU-R18,3,83,affine prefix identity; mechanical positions,The exact partial closure comparison mechanical prefix bound and reciprocal additivity expose the surviving coupled suffix interface,historical,IAH:rho-cylinder-christoffel
+74,new-family:rho-cylinder-christoffel,18,CRF-R29,4,112,CRF-R25; CRF-R28; imported child exclusions,The favorable-node no-lift criterion is a substantive conditional cylinder exclusion with explicit imported boundaries,historical,IAH:rho-cylinder-christoffel
+75,new-family:sturmian-determinant,1,L1-R1,1,17,mechanical floor differences,Exact rotation coding and connected local-word cylinders define a distinct Sturmian wall coordinate system,historical,IAH:sturmian-determinant
+76,new-family:sturmian-determinant,2,L1-R3,2,40,L1-R1 mechanical rotation coding,The main radius-three cylinder has an intrinsic determinant interval and canonical defect pair,historical,IAH:sturmian-determinant
+77,new-family:sturmian-determinant,3,L1-R4,2,41,L1-R1 cylinder endpoints,The complete adjacent wall partition retains explicit finite context geometry beyond the main cylinder,historical,IAH:sturmian-determinant
+78,new-family:sturmian-determinant,4,L2-R26,2,95,Layer 1 support-gap counts; isolated-gap AB grouping,The exact AB block counts and density follow from Layer 1 support gaps while the open rooted coding bridge remains excluded,historical,IAH:sturmian-determinant
+79,new-family:sturmian-determinant,5,L1-R7,3,84,L1-R3; determinant-one parent chain,Positive determinant perturbations have exact margin change and no-wrap cylinder-survival thresholds,historical,IAH:sturmian-determinant
+80,new-family:sturmian-determinant,6,L1-R9,3,85,L1-R7; continued-fraction threshold,Exact arrival indices expose the wide-window handoff between cylinder and continued-fraction regimes,historical,IAH:sturmian-determinant
+81,new-family:sturmian-determinant,7,L1-R10,3,86,L1-R3; CF-small inequality; Layer 0 survivor strip,The CF-small theorem classifies bounded defects approximation quality survivor inheritance and affine rays,historical,IAH:sturmian-determinant
+82,new-family:sturmian-determinant,8,L1-R11,3,87,cleared endpoint inequalities under explicit dominance,Dominant endpoint emission reduces to one exact integer slack while preserving the open dominance premise,historical,IAH:sturmian-determinant
+83,new-family:sturmian-determinant,9,L1-R12,3,88,determinant-one parent segment,Parent-anchor transport factors the endpoint coefficient and separates its sign from the entrance offset,historical,IAH:sturmian-determinant
+84,new-family:centered-damage-reset,1,SP-R12,3,56,exact local transition tables,The local shifted-margin endpoint theorem is continuous profile geometry with an explicit unresolved global lift,historical,IAH:centered-damage-reset
+85,new-family:centered-damage-reset,2,SP-R36,3,60,signed-kernel recurrence; conditional floor-loss bound,The negative-reset exit gives a quantitative centered-damage lower bound under its declared floor-loss hypothesis,historical,IAH:centered-damage-reset
+86,new-family:centered-damage-reset,3,SP-R37,3,61,signed-kernel recurrence; conditional transport bounds,The positive-reset shield identity and conditional entrance-gap bound retain distinct mismatch geometry,historical,IAH:centered-damage-reset
+87,new-family:run-skeleton-endpoint-clearance,1,L2-R19,3,92,exact AB valley maps; at least one B block,The positive valley band compresses every profile minimum to the exact AB transition skeleton,historical,IAH:run-skeleton-endpoint-clearance
+88,new-family:run-skeleton-endpoint-clearance,2,L2-R22,3,93,L2-R19--L2-R20,The affine run recurrence and cyclic potential preserve exact run-length sources and multipliers,historical,IAH:run-skeleton-endpoint-clearance
+89,new-family:run-skeleton-endpoint-clearance,3,L2-R24,3,94,L2-R22; formal Layer 2 reflected-cut hypotheses,Contraction-gap transport complement duality closure extremal necessity and formal source dominance form a reusable proved stack,historical,IAH:run-skeleton-endpoint-clearance
+90,new-family:run-skeleton-endpoint-clearance,4,L2-R29,3,96,cyclic binary skeleton; negative centered drift,Negative centered drift gives endpoint-root existence and an exact suffix-clearance dictionary,historical,IAH:run-skeleton-endpoint-clearance
+91,new-family:run-skeleton-endpoint-clearance,5,L2-R30,3,97,active-pair count hypotheses; L2-R29,The finite critical-window maximin criterion isolates exact sufficient hypotheses for reflected endpoint membership,historical,IAH:run-skeleton-endpoint-clearance
+92,new-family:run-skeleton-endpoint-clearance,6,L2-R31,3,98,finite rational slope below $\lambda_*$; balance for interval counts,Finite lower-approximant minimization and balanced interval counts provide distinct arithmetic inputs,historical,IAH:run-skeleton-endpoint-clearance
+93,new-family:run-skeleton-endpoint-clearance,7,L2-R32,3,99,L2-R31; modular upper-neighbor bound,The modular Farey upper-neighbor hypothesis yields exact dangerous-set saturation and an all-length floor identity,historical,IAH:run-skeleton-endpoint-clearance
+94,new-family:run-skeleton-endpoint-clearance,8,L2-R33,3,100,L2-R30; L2-R32; parent-anchor top-cut congruence,The singleton barrier orbit reduces reflected membership to the exact parent-anchor top-cut congruence,historical,IAH:run-skeleton-endpoint-clearance
+95,new-family:boundary-complexity-exclusion,1,CBR-R8,3,50,CBR-R2--CBR-R4; Gouillon import,The unit-free row-uniform support-height complexity theorem has broader height and coefficient scope than IA-R5,live,new-family:boundary-complexity-exclusion
+96,new-family:boundary-complexity-exclusion,2,RBN-R8,3,51,RBN-R7,The sparse repayment-span obstruction is the natural coefficientwise-unit foundation of a separate complexity family,live,new-family:boundary-complexity-exclusion
+97,new-family:boundary-complexity-exclusion,3,RBN-R9,3,52,RBN-R8; Laurent and Gouillon imports,Explicit Laurent and Gouillon bounds convert sparse repayment into a distinct row-uniform quantitative theorem,live,new-family:boundary-complexity-exclusion
+98,new-family:boundary-complexity-exclusion,4,RBN-R11,3,53,CRF-R50; RBN-R9,Endpoint compression and exact jump valuations retain useful content even when the sparse unit-cost hypothesis fails,live,new-family:boundary-complexity-exclusion
+99,new-family:boundary-complexity-exclusion,5,RBN-R12c,4,110,cyclotomic resultant evaluation,The exact all-row cyclotomic two-cap exclusion is an addressable exceptional member of the boundary complexity and exclusion family,live,new-family:boundary-complexity-exclusion
+100,new-family:selector-terminal-arithmetic,1,SP-R17,1,8,mechanical Beatty support,The corrected Beatty expansion and oddness theorem provide exact floor-phase arithmetic while preserving the false-route correction,historical,IAH:selector-terminal-arithmetic
+101,new-family:selector-terminal-arithmetic,2,SP-R20,1,9,bounded dyadic deficit interval,Low-bit Hensel reduction leaves at most one bounded deficit candidate and an exact full-depth valuation test,historical,IAH:selector-terminal-arithmetic
+102,new-family:selector-terminal-arithmetic,3,SP-R22,1,10,dyadic unit subgroup,Dyadic subgroup membership and discrete logarithms classify the surviving fixed-deficit exponent classes,historical,IAH:selector-terminal-arithmetic
+103,new-family:selector-terminal-arithmetic,4,SP-R13,2,26,one-residue active-window setup,The one-residue harmful-middle emptiness equivalence is the exact selector-family foundation,historical,IAH:selector-terminal-arithmetic
+104,new-family:selector-terminal-arithmetic,5,SP-R26,3,58,SP-R17; SP-R25,The exact prefix-carry transition is reusable terminal symbolic dynamics beyond the static Beatty formula,historical,IAH:selector-terminal-arithmetic
+105,new-family:selector-terminal-arithmetic,6,SP-R27,3,59,SP-R24--SP-R26,Two-boundary localization and forced extreme suffixes are not consequences of the carry recurrence alone,historical,IAH:selector-terminal-arithmetic
+106,new-family:selector-terminal-arithmetic,7,SP-R29,4,111,SP-R24--SP-R28; exact row verifier,The exact nineteen-row computer-assisted terminal exclusion has a finite declared certificate scope and remains independently citable,historical,IAH:selector-terminal-arithmetic
+107,new-standalone:external-cycle-length-bound,1,CB-R11,4,117,Hercher theorem; Barina verification,The strongest retained imported cycle-length bound combines Hercher's theorem with Barina's exact verified basin,live,new-standalone:external-cycle-length-bound
+108,new-standalone:universal-loss-bound-counterfamily,1,CBR-R1,4,107,explicit legal singleton family; RBN-R11,The exact infinite singleton family refutes universal all-legal loss-versus-complexity bounds without asserting integer admissibility,historical,IAH:universal-loss-counterfamily
+109,new-standalone:span-pin-counterexample-certificate,1,CBR-C2,4,106,CBR-R9--CBR-R18,The exact finite computer-assisted witnesses refute the universal span-pin target only on its declared legal low-height sampled domain,historical,IAH:span-pin-counterexample-certificate

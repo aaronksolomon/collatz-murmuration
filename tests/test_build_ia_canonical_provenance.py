@@ -1,134 +1,77 @@
+from __future__ import annotations
+
+import csv
+from collections import Counter
 from pathlib import Path
 
 from tools.build_ia_canonical_provenance import load_workspace, render
 
 ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE = ROOT / "docs/research/integer-admissibility/canonical-results-consolidation"
+CHILDREN = WORKSPACE / "canonical-child-topology.csv"
+CROSSWALK = WORKSPACE / "canonical-provenance-crosswalk.md"
 
 
-def test_unified_crosswalk_has_unique_coverage_and_promotion_queue() -> None:
+def _child_rows() -> list[dict[str, str]]:
+    with CHILDREN.open(newline="", encoding="utf-8") as handle:
+        return list(csv.DictReader(handle))
+
+
+def test_unified_crosswalk_applies_attachment_and_role_overlays() -> None:
     rows = load_workspace(WORKSPACE, ROOT)
     labels = [row.source_result for row in rows]
     assert len(labels) == len(set(labels)) == 311
 
-    queue = [row for row in rows if row.promotion_class == "independent IA code required"]
-    assert len(queue) == 117
-    assert {row.source_result for row in queue} >= {
-        "RE-R1",
-        "CBR-R4",
-        "RBN-R12d",
-        "RT-R11",
-        "RT-R15",
-        "RBN-R8",
-        "RBN-R9",
-        "CRF-R36",
-        "WFE-W5",
-        "WFE-W8",
-        "WFE-W9",
-        "WFE-W10",
+    classes = Counter(row.promotion_class for row in rows)
+    assert classes == Counter(
+        {
+            "absorbed": 8,
+            "conjecture registry": 3,
+            "corollary": 154,
+            "historical reference": 13,
+            "imported dependency": 16,
+            "independent IA code required": 62,
+            "IAH historical family": 47,
+            "subsumed after attachment audit": 8,
+        }
+    )
+
+    children = _child_rows()
+    expected_live = {row["source_result"] for row in children if row["canonical_status"] == "live"}
+    expected_historical = {row["source_result"] for row in children if row["canonical_status"] == "historical"}
+    actual_live = {row.source_result for row in rows if row.promotion_class == "independent IA code required"}
+    actual_historical = {row.source_result for row in rows if row.promotion_class == "IAH historical family"}
+
+    assert actual_live == expected_live
+    assert actual_historical == expected_historical
+    assert {row.source_result for row in rows if row.promotion_class == "subsumed after attachment audit"} == {
         "CC-R1",
         "CC-R3",
         "CC-R5",
+        "RE-R2",
+        "RE-R6",
         "CRF-F4",
-        "CRF-R5",
-        "CRF-R10",
-        "CRF-R11",
-        "CRF-R12",
-        "CRF-R13",
-        "CB-R1",
-        "CB-R3",
-        "CB-R5",
         "CB-R6",
-        "CB-R7",
-        "CB-R9",
         "CB-R10",
-        "CB-R11",
-        "RBN-R1",
-        "RBN-R2",
-        "RBN-R3",
-        "RBN-R5",
-        "RBN-R6",
-        "RBN-R11",
-        "RBN-R12a",
-        "RBN-R12b",
-        "RBN-R12c",
-        "SP-R1",
-        "SP-R5",
-        "SP-R12",
-        "CRF-F8",
-        "SP-R13",
-        "SP-R17",
-        "SP-R20",
-        "SP-R22",
-        "CRF-R6a",
-        "SP-R26",
-        "SP-R27",
-        "SP-R29",
-        "SP-R36",
-        "SP-R37",
-        "CRF-R16",
-        "CRF-R17",
-        "CRF-R18",
-        "CRF-R19",
-        "CRF-R20",
-        "CRF-R22",
-        "CRF-R23",
-        "CRF-R24",
-        "CRF-R26",
-        "CRF-R28",
-        "CRF-R29",
-        "CRF-R30",
-        "CRF-R31",
-        "CRF-R32",
-        "CRF-R33",
-        "CBR-R1",
-        "WU-R1",
-        "WU-R4",
-        "WU-R5",
-        "WU-R8",
-        "WU-R10",
-        "WU-R11",
-        "WU-R15",
-        "WU-R16",
-        "WU-R17",
-        "WU-R18",
-        "WU-R19",
-        "L1-R1",
-        "L1-R3",
-        "L1-R4",
-        "L1-R7",
-        "L1-R9",
-        "L1-R10",
-        "L1-R11",
-        "L1-R12",
-        "L2-R4",
-        "L2-R4A",
-        "L2-R6",
-        "L2-R12",
-        "L2-R13",
-        "L2-R19",
-        "L2-R22",
-        "L2-R24",
-        "L2-R26",
-        "L2-R29",
-        "L2-R30",
-        "L2-R31",
-        "L2-R32",
-        "L2-R33",
     }
 
 
-def test_generated_crosswalk_has_bidirectional_and_historical_views() -> None:
+def test_generated_crosswalk_matches_tracked_file_and_has_all_views() -> None:
     rendered = render(load_workspace(WORKSPACE, ROOT))
+    assert rendered == CROSSWALK.read_text(encoding="utf-8")
     assert "## Source-To-Canonical View" in rendered
     assert "## Canonical-To-Source View" in rendered
     assert "## Independent IA-Code Promotion Queue" in rendered
+    assert "## Post-Attachment Subsumption" in rendered
+    assert "## IAH Historical-Family Routing" in rendered
     assert "## Historical-Reference Routing" in rendered
     assert "## Conjecture-Registry Routing" in rendered
+    assert "62 live promotions, 47 IAH routes, and 8 post-audit subsumptions" in rendered
+    assert "`IAH:rho-cylinder-christoffel` (18)" in rendered
+    assert "`IAH:selector-terminal-arithmetic` (7)" in rendered
+    assert "`new-family:boundary-complexity-exclusion`" in rendered
     assert "conjecture:IA-CJ2" in rendered
     assert "conjecture:IA-CJ3" in rendered
-    assert "CRF-F7.1" in rendered
-    assert "assigned only after the complete theoretical" in rendered
     assert "CRF-C1" in rendered
     assert "CRF-C2" in rendered
     assert "CBR-C1" in rendered

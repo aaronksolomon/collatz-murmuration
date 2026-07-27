@@ -6,7 +6,7 @@ from __future__ import annotations
 import argparse
 import csv
 from collections import Counter, defaultdict
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 
 PROMOTION_CLASS = {
@@ -33,9 +33,18 @@ class Row:
     relation_proof: str
     dependency_role: str
     notes: str
+    attachment_outcome: str = ""
+    canonical_status: str = "not-applicable"
 
     @property
     def promotion_class(self) -> str:
+        if self.attachment_outcome:
+            if self.canonical_status == "no-code":
+                return "subsumed after attachment audit"
+            if self.canonical_status == "historical":
+                return "IAH historical family"
+            if self.canonical_status != "live":
+                raise ValueError(f"invalid role overlay for {self.source_result}: {self.canonical_status}")
         return PROMOTION_CLASS[self.disposition]
 
     @property
@@ -43,8 +52,12 @@ class Row:
         return f"../../../../{self.source_path}#{self.source_anchor}"
 
 
-def load_workspace(workspace: Path, repo_root: Path) -> tuple[Row, ...]:
-    """Load all authoritative disposition CSVs and reject duplicate labels."""
+def _csv_rows(path: Path) -> list[dict[str, str]]:
+    with path.open(newline="", encoding="utf-8") as handle:
+        return list(csv.DictReader(handle))
+
+
+def _load_dispositions(workspace: Path, repo_root: Path) -> list[Row]:
     rows: list[Row] = []
     for path in sorted(workspace.glob("*dispositions.csv")):
         wave = path.stem.removesuffix("-dispositions")
@@ -52,9 +65,7 @@ def load_workspace(workspace: Path, repo_root: Path) -> tuple[Row, ...]:
             for source in csv.DictReader(handle):
                 disposition = source["canonical_disposition"]
                 if disposition not in PROMOTION_CLASS:
-                    raise ValueError(
-                        f"invalid disposition for {source['source_result']}: {disposition}"
-                    )
+                    raise ValueError(f"invalid disposition for {source['source_result']}: {disposition}")
                 source_path = repo_root / source["source_path"]
                 if not source_path.is_file():
                     raise FileNotFoundError(source_path)
@@ -73,12 +84,67 @@ def load_workspace(workspace: Path, repo_root: Path) -> tuple[Row, ...]:
                         notes=source["notes"],
                     )
                 )
+    return rows
 
+
+def _validate_unique_labels(rows: list[Row]) -> None:
     labels = [row.source_result for row in rows]
     duplicates = sorted(label for label, count in Counter(labels).items() if count > 1)
     if duplicates:
         raise ValueError(f"duplicate source labels across disposition waves: {duplicates}")
-    return tuple(sorted(rows, key=lambda row: row.source_result))
+
+
+def load_workspace(workspace: Path, repo_root: Path) -> tuple[Row, ...]:
+    """Load disposition waves and apply the final attachment/role overlays."""
+    rows = _load_dispositions(workspace, repo_root)
+    _validate_unique_labels(rows)
+    decisions = {
+        row["source_result"]: row for row in _csv_rows(workspace / "independent-result-attachment-decisions.csv")
+    }
+    children = {row["source_result"]: row for row in _csv_rows(workspace / "canonical-child-topology.csv")}
+    independent = {
+        row.source_result for row in rows if PROMOTION_CLASS[row.disposition] == "independent IA code required"
+    }
+    if set(decisions) != independent:
+        missing = sorted(independent - set(decisions))
+        extra = sorted(set(decisions) - independent)
+        raise ValueError(f"independent/attachment mismatch: missing={missing}, extra={extra}")
+
+    required = {
+        source_result for source_result, decision in decisions.items() if decision["independent_code_required"] == "yes"
+    }
+    if set(children) != required:
+        missing = sorted(required - set(children))
+        extra = sorted(set(children) - required)
+        raise ValueError(f"attachment/child mismatch: missing={missing}, extra={extra}")
+
+    overlaid: list[Row] = []
+    for row in rows:
+        decision = decisions.get(row.source_result)
+        if decision is None:
+            overlaid.append(row)
+            continue
+        if decision["independent_code_required"] == "no":
+            overlaid.append(
+                replace(
+                    row,
+                    current_target=decision["canonical_target"],
+                    attachment_outcome=decision["outcome"],
+                    canonical_status="no-code",
+                )
+            )
+            continue
+        child = children[row.source_result]
+        overlaid.append(
+            replace(
+                row,
+                current_target=child["role_target"],
+                attachment_outcome=decision["outcome"],
+                canonical_status=child["canonical_status"],
+            )
+        )
+
+    return tuple(sorted(overlaid, key=lambda row: row.source_result))
 
 
 def _cell(value: str) -> str:
@@ -103,19 +169,52 @@ def _append_historical_routing(lines: list[str], rows: list[Row]) -> None:
         lines.append(f"- `{row.source_result}` — {_cell(row.notes)}")
 
 
+def _append_iah_routing(lines: list[str], rows: list[Row]) -> None:
+    lines.extend(["", "## IAH Historical-Family Routing", ""])
+    lines.extend(
+        [
+            "These proved addressable results are preserved in semantic `IAH`",
+            "families with their source labels and source-local notation. They do not",
+            "participate in live symbol restructuring or live `IA-R*` numbering.",
+            "",
+        ]
+    )
+    grouped: dict[str, list[Row]] = defaultdict(list)
+    for row in rows:
+        grouped[row.current_target].append(row)
+    for target in sorted(grouped):
+        labels = ", ".join(f"`{row.source_result}`" for row in grouped[target])
+        lines.append(f"- `{target}` ({len(grouped[target])}): {labels}")
+
+
+def _append_attachment_subsumption(lines: list[str], rows: list[Row]) -> None:
+    lines.extend(["", "## Post-Attachment Subsumption", ""])
+    lines.extend(
+        [
+            "These results entered the original 117-item independent queue but require",
+            "no independent code after full-statement attachment and minimality review:",
+            "",
+        ]
+    )
+    for row in rows:
+        lines.append(f"- `{row.source_result}` → `{row.current_target}` ({row.attachment_outcome})")
+
+
 def render(rows: tuple[Row, ...]) -> str:
     """Render unified source, target, promotion-queue, and historical views."""
     classes = Counter(row.promotion_class for row in rows)
     lines = [
         "# IA Canonical Provenance And Crosswalk",
         "",
-        "Date: 2026-07-24",
+        "Date: 2026-07-26",
         "",
-        "Status: generated crosswalk through Wave 29 plus both 2026-07-24 source deltas; theoretical survey complete",
+        "Status: generated crosswalk through Wave 29 and the completed attachment "
+        "audit; 62 live promotions, 47 IAH routes, and 8 post-audit subsumptions",
         "",
         "This file is generated from every authoritative `*dispositions.csv` file in",
         "`canonical-results-consolidation/`. It owns promotion history, source-to-IA",
-        "relations, retained-result coding decisions, and historical-reference routing.",
+        "relations, retained-result coding decisions, binary family roles, and",
+        "historical-reference routing.",
         "The canonical results file contains mathematical statements and proofs, not",
         "this provenance narrative.",
         "",
@@ -125,13 +224,12 @@ def render(rows: tuple[Row, ...]) -> str:
         "`IA-R*` code unless its complete statement is an absorbed equivalent or a",
         "proved corollary of another canonical IA result. Imported foundations remain",
         "named proof dependencies. A result deliberately removed from the live",
-        "canonical set is listed in `../ia-historical-result-reference.md` under its",
-        "historical source code.",
+        "canonical set is routed either to the source-level historical reference or",
+        "to the semantic `IAH` family register under its historical source code.",
         "",
-        "Codes not already admitted are assigned only after the complete theoretical",
-        "map is clustered by semantic family and ordered by dependency. Until then,",
-        "`current_target` may contain an unnumbered `family:*` association rather than",
-        "a reserved result number.",
+        "The completed attachment audit reduces the original 117-item independent",
+        "queue to 109 addressable results. The binary role overlay retains 62 in the",
+        "live queue and routes 47 to `IAH`; eight require no independent code.",
         "",
         "## Coverage Summary",
         "",
@@ -147,11 +245,12 @@ def render(rows: tuple[Row, ...]) -> str:
             "## Source-To-Canonical View",
             "",
             "| Source | Wave | Exact status | Scope | Disposition | Promotion class | "
-            "Current target | Relation proof |",
-            "|---|---|---|---|---|---|---|---|",
+            "Role overlay | Current target | Relation proof |",
+            "|---|---|---|---|---|---|---|---|---|",
         ]
     )
     for row in rows:
+        role_overlay = "—" if row.canonical_status == "not-applicable" else row.canonical_status
         lines.append(
             "| "
             + " | ".join(
@@ -162,6 +261,7 @@ def render(rows: tuple[Row, ...]) -> str:
                     _cell(row.source_scope),
                     row.disposition,
                     row.promotion_class,
+                    role_overlay,
                     f"`{row.current_target}`" if row.current_target != "none" else "none",
                     _cell(row.relation_proof),
                 )
@@ -184,8 +284,7 @@ def render(rows: tuple[Row, ...]) -> str:
         )
         for row in grouped[target]:
             lines.append(
-                f"| {row.source_result} | {row.disposition} | "
-                f"{row.promotion_class} | {_cell(row.dependency_role)} |"
+                f"| {row.source_result} | {row.disposition} | {row.promotion_class} | {_cell(row.dependency_role)} |"
             )
         lines.append("")
 
@@ -194,7 +293,7 @@ def render(rows: tuple[Row, ...]) -> str:
         [
             "## Independent IA-Code Promotion Queue",
             "",
-            "These reviewed live results are not yet wholly absorbed or proved",
+            "These 62 reviewed live results are not yet wholly absorbed or proved",
             "corollaries. Each requires independently citable canonical coverage before",
             "the provenance blocks can be removed from the canonical results file.",
             "The final result family and decimal code are assigned only after full",
@@ -210,8 +309,12 @@ def render(rows: tuple[Row, ...]) -> str:
             f"{_cell(row.dependency_role)} | {_cell(row.relation_proof)} |"
         )
 
+    iah = [row for row in rows if row.promotion_class == "IAH historical family"]
+    subsumed = [row for row in rows if row.promotion_class == "subsumed after attachment audit"]
     historical = [row for row in rows if row.promotion_class == "historical reference"]
     conjectural = [row for row in rows if row.promotion_class == "conjecture registry"]
+    _append_attachment_subsumption(lines, subsumed)
+    _append_iah_routing(lines, iah)
     _append_conjecture_routing(lines, conjectural)
     _append_historical_routing(lines, historical)
     lines.append("")

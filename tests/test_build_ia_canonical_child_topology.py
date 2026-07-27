@@ -17,6 +17,7 @@ AUDIT = WORKSPACE / "independent-result-promotion-audit.md"
 DECISIONS = WORKSPACE / "independent-result-attachment-decisions.csv"
 FAMILIES = WORKSPACE / "canonical-family-topology.csv"
 CHILDREN = WORKSPACE / "canonical-child-topology.csv"
+IAH_REGISTER = WORKSPACE / "iah-family-register.md"
 
 
 def _tracked_rows() -> list[dict[str, str]]:
@@ -64,3 +65,29 @@ def test_child_order_respects_family_order_tiers_and_counts() -> None:
         assert [int(row["family_child_order"]) for row in children] == list(range(1, len(children) + 1))
         ordering_keys = [(int(row["dependency_tier"]), int(row["source_map_order"])) for row in children]
         assert ordering_keys == sorted(ordering_keys), family_key
+
+
+def test_children_inherit_binary_family_status() -> None:
+    rows = _tracked_rows()
+    families = csv_rows(FAMILIES)
+    family_status = {row["family_key"]: row["canonical_status"] for row in families}
+    role_target = {row["family_key"]: row["role_target"] for row in families}
+
+    assert set(family_status.values()) == {"live", "historical"}
+    assert {row["canonical_status"] for row in rows} == {"live", "historical"}
+    assert all(row["canonical_status"] == family_status[row["family_key"]] for row in rows)
+    assert all(row["role_target"] == role_target[row["family_key"]] for row in rows)
+    assert Counter(row["canonical_status"] for row in rows) == Counter({"live": 62, "historical": 47})
+    assert all(row["role_target"].startswith("IAH:") for row in rows if row["canonical_status"] == "historical")
+
+
+def test_iah_register_exactly_covers_historical_children() -> None:
+    historical = {row["source_result"] for row in _tracked_rows() if row["canonical_status"] == "historical"}
+    registered: set[str] = set()
+    for line in IAH_REGISTER.read_text(encoding="utf-8").splitlines():
+        if not line.startswith("| `IAH:"):
+            continue
+        cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
+        registered.update(label.strip() for label in cells[3].split(","))
+
+    assert registered == historical

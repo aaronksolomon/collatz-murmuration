@@ -1,17 +1,17 @@
-family_key,family_kind,family_title,addressable_children,dependency_depth,topological_order,canonical_role
-IA-R1,existing-family,Cyclic transfer and obstruction,2,0,1,affine and obstruction foundation
-IA-R2,existing-family,Legal transfer boundary and Green geometry,32,1,2,legal representative and Green foundation
-IA-R3,existing-family,Integral repayment and noncoprime sheets,9,2,3,integral repayment foundation
-IA-R4,existing-family,Positive circuits and finite pin descent,0,1,4,positive bounded-circuit foundation
-IA-R5,existing-family,Low-height span circuits and closest-row localization,5,3,5,low-height contraction and localization
-IA-R6,existing-family,Chord resonance and prime-depth span obstruction,3,4,6,chord and prime-local arithmetic
-new-family:direct-row-floor-bounds,new-family,Direct AB row-floor bounds,5,1,7,direct minimax and continued-fraction bound family
-new-family:rho-cylinder-christoffel,new-family,Mixed-radix rho cylinders and Christoffel residuals,18,2,8,address composition and residual family
-new-family:sturmian-determinant,new-family,Sturmian determinant geometry,9,2,9,mechanical wall and determinant family
-new-family:centered-damage-reset,new-family,Centered-damage and reset geometry,3,2,10,local affine mismatch family
-new-family:run-skeleton-endpoint-clearance,new-family,Run-skeleton and endpoint-clearance geometry,8,2,11,positive run and endpoint family
-new-family:boundary-complexity-exclusion,new-family,Boundary complexity and exclusion,5,3,12,sparse and unit-free complexity family
-new-family:selector-terminal-arithmetic,new-family,Selector and terminal arithmetic,7,3,13,dyadic selector and terminal-carry family
-new-standalone:external-cycle-length-bound,standalone,External positive-cycle length bound,1,0,14,imported strongest cycle-length theorem
-new-standalone:universal-loss-bound-counterfamily,standalone,Universal-loss counterfamily,1,4,15,infinite symbolic negative theorem
-new-standalone:span-pin-counterexample-certificate,standalone,Span-pin counterexample certificate,1,4,16,exact finite computer-assisted negative theorem
+family_key,family_kind,family_title,addressable_children,dependency_depth,topological_order,role_summary,canonical_status,role_target
+IA-R1,existing-family,Cyclic transfer and obstruction,2,0,1,affine and obstruction foundation,live,IA-R1
+IA-R2,existing-family,Legal transfer boundary and Green geometry,32,1,2,legal representative and Green foundation,live,IA-R2
+IA-R3,existing-family,Integral repayment and noncoprime sheets,9,2,3,integral repayment foundation,live,IA-R3
+IA-R4,existing-family,Positive circuits and finite pin descent,0,1,4,positive bounded-circuit foundation,live,IA-R4
+IA-R5,existing-family,Low-height span circuits and closest-row localization,5,3,5,low-height contraction and localization,live,IA-R5
+IA-R6,existing-family,Chord resonance and prime-depth span obstruction,3,4,6,chord and prime-local arithmetic,live,IA-R6
+new-family:direct-row-floor-bounds,new-family,Direct AB row-floor bounds,5,1,7,direct minimax and continued-fraction bound family,live,new-family:direct-row-floor-bounds
+new-family:rho-cylinder-christoffel,new-family,Mixed-radix rho cylinders and Christoffel residuals,18,2,8,address composition and residual family,historical,IAH:rho-cylinder-christoffel
+new-family:sturmian-determinant,new-family,Sturmian determinant geometry,9,2,9,mechanical wall and determinant family,historical,IAH:sturmian-determinant
+new-family:centered-damage-reset,new-family,Centered-damage and reset geometry,3,2,10,local affine mismatch family,historical,IAH:centered-damage-reset
+new-family:run-skeleton-endpoint-clearance,new-family,Run-skeleton and endpoint-clearance geometry,8,2,11,positive run and endpoint family,historical,IAH:run-skeleton-endpoint-clearance
+new-family:boundary-complexity-exclusion,new-family,Boundary complexity and exclusion,5,3,12,sparse and unit-free complexity family,live,new-family:boundary-complexity-exclusion
+new-family:selector-terminal-arithmetic,new-family,Selector and terminal arithmetic,7,3,13,dyadic selector and terminal-carry family,historical,IAH:selector-terminal-arithmetic
+new-standalone:external-cycle-length-bound,standalone,External positive-cycle length bound,1,0,14,imported strongest cycle-length theorem,live,new-standalone:external-cycle-length-bound
+new-standalone:universal-loss-bound-counterfamily,standalone,Universal-loss counterfamily,1,4,15,infinite symbolic negative theorem,historical,IAH:universal-loss-counterfamily
+new-standalone:span-pin-counterexample-certificate,standalone,Span-pin counterexample certificate,1,4,16,exact finite computer-assisted negative theorem,historical,IAH:span-pin-counterexample-certificate

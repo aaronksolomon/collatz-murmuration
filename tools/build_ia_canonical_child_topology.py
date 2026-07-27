@@ -17,7 +17,9 @@ FIELDS = (
     "dependency_tier",
     "source_map_order",
     "principal_prerequisites",
-    "canonical_role",
+    "retention_rationale",
+    "canonical_status",
+    "role_target",
 )
 
 
@@ -38,7 +40,9 @@ class ChildTopologyRow:
     dependency_tier: int
     source_map_order: int
     principal_prerequisites: str
-    canonical_role: str
+    retention_rationale: str
+    canonical_status: str
+    role_target: str
 
 
 def csv_rows(path: Path) -> list[dict[str, str]]:
@@ -90,6 +94,11 @@ def build_rows(
         raise ValueError("promotion audit contains duplicate source results")
 
     family_order = {row["family_key"]: int(row["topological_order"]) for row in families}
+    family_status = {row["family_key"]: row["canonical_status"] for row in families}
+    role_target = {row["family_key"]: row["role_target"] for row in families}
+    invalid_statuses = sorted(set(family_status.values()) - {"live", "historical"})
+    if invalid_statuses:
+        raise ValueError(f"invalid canonical statuses: {invalid_statuses}")
     addressable = [row for row in decisions if row["independent_code_required"] == "yes"]
     decision_results = {row["source_result"] for row in decisions}
     if decision_results != set(audit_by_result):
@@ -121,7 +130,9 @@ def build_rows(
                 dependency_tier=audit_row.dependency_tier,
                 source_map_order=audit_row.source_map_order,
                 principal_prerequisites=audit_row.principal_prerequisites,
-                canonical_role=decision["reason"],
+                retention_rationale=decision["reason"],
+                canonical_status=family_status[family_key],
+                role_target=role_target[family_key],
             )
         )
     return result
