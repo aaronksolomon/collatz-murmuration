@@ -3,9 +3,13 @@
 Date: 2026-07-23
 Status: theoretical survey complete through Wave 29 and the named low-rank delta;
 independent-result family clustering and dependency ordering are complete;
-the canonical symbol collision set is under distinct-base review and precedes
-display-equation migration and numbering; theory synthesis and new structural
-computation remain paused; no theorem source is superseded
+the sixteen nodes and 109 addressable results have been split into a 62-result
+live symbol/numbering set and a 47-result historical `IAH` set; the reviewed
+live symbol system is promoted into the canonical glossary; live layout,
+numbering, and the exact 62-row numbering map are complete; direct contained
+family conversion and comparison audit are complete for all nine live
+families; theory synthesis and new structural computation remain paused; no
+theorem source is superseded
 
 ## 1. Decision And Intended Artifact
 
@@ -73,24 +77,26 @@ Final canonical numbering is assigned only after the complete theoretical
 disposition map exists. The map first records semantic family affinity and
 theorem dependencies without reserving numbers. At finalization:
 
-- `IA-Rk` names one cohesive theorem family or one genuinely standalone
+- bare `IA-Rk` names one cohesive theorem family namespace;
+- `IA-Rk.0` names that family's core, foundational first, or standalone
   result;
-- `IA-Rk.x` names an independently citable verified result within that
-  family; and
+- `IA-Rk.x` for $x>0$ names another independently citable verified result
+  within that family; and
 - the top-level families and their children are ordered from foundations and
   basic translations toward dependent geometry, arithmetic, and exclusions.
 
 Number proximity alone never supplies a dependency or an absorption claim.
 Existing IA-R1--IA-R6 remain stable while the survey tests their final family
-boundaries. No IA-R7 or later code is reserved before the flat map is
-complete and topologically clustered.
+boundaries. No IA-R7 or later code was reserved before the flat map was
+completed and topologically clustered.
 
-The current display-equation tags use forms such as `IA-R3.29`, which would
-collide with the decimal result namespace. Before the first decimal theorem
-code is admitted, migrate canonical display equations to the separate
-`IA-EQk.x` namespace and mechanically verify all references. Until that
-migration, existing equation tags retain their present referents and must not
-be interpreted as theorem codes.
+The current `IA-Rk.x` display tags are citable result components, not a
+separate equation-only namespace. They label equalities, inequalities,
+recurrences, congruences, and other displayed parts of the proved master
+results. Preserve those labels and append newly promoted decimal results
+after each family's highest occupied integer suffix. Before admitting the new
+codes, mechanically verify every existing tag and reference and freeze the
+occupied ranges.
 
 Promotion history, source-to-canonical relations, and disposition rationale
 belong in the generated
@@ -550,13 +556,52 @@ unresolved members.
 - [x] Reconsider the provisional IA-R1--IA-R6 partition against that complete
   ordered map; add or refactor an `IA-R*` family only when it gives genuine
   semantic compression.
-- [ ] Create `ia-canonical-symbol-glossary.md` from the complete unnumbered
-  theorem spine and the project-wide `symbol-glossary.md`. Include canonical
-  meanings, scope, coordinate order, and first defining family, but keep
-  historical aliases and provenance outside the canonical glossary.
-- [ ] Audit every symbol used by the planned canonical spine for exactly one
-  canonical definition or an explicitly local role; resolve collisions
-  before theorem numbering.
+- [x] Freeze IA-R1--IA-R6 as closed live families for this pass; do not
+  reconsider older results already attached to them.
+- [x] Apply the binary family-role split to the complete topology: nine live
+  nodes with 62 addressable results and seven historical nodes with 47
+  addressable results.
+- [x] Route the seven historical nodes to the semantic `IAH` family register,
+  preserve their source labels and artifact-local notation, and exclude them
+  from canonical symbol restructuring. Numeric `IAH-R*` labels remain
+  deferred until historical ordering is fixed.
+- [x] Reconcile the generated provenance crosswalk against the completed
+  attachment decisions and binary family-role overlay: the original
+  117-result independent queue is now 62 live results, 47 semantic `IAH`
+  results, and 8 results requiring no independent code.
+- [x] Create the live-only draft `ia-canonical-symbol-glossary.md` from the
+  unnumbered live theorem spine and the project-wide `symbol-glossary.md`;
+  keep historical-family symbols, aliases, and provenance outside it.
+- [x] Assemble `proposed-live-canonical-symbols.md` as the review-facing
+  object-definition-first proposal derived from accepted symbol-work Entries
+  1--20.
+- [x] Apply the first proposal review corrections: use
+  $\Delta_{\mathrm{mech}}^{\mathrm{root}}$, define
+  $r_t=[tz]_u$ before temporal coefficient extraction, eliminate
+  $\operatorname{nsrc}(Q)$, and repair the cyclic-interval definition.
+- [x] Evaluate the second external symbol review and record its dispositions,
+  mathematical checks, coverage audit, and promotion gates in
+  `canonical-results-consolidation/canonical-symbol-review-todo.md`.
+- [x] Complete the dedicated symbol-review TODO before promoting the proposal
+  into the canonical glossary or beginning theorem migration.
+- [x] Classify the residual live-core items exposed by the proposal coverage
+  audit as family-local rather than global canonical objects: monodromy in
+  IA-R1; lifted height and the Laurent section in IA-R2; sheet potential,
+  carries, and block code in IA-R3; and the contracted matrix/numerator pair
+  in IA-R6.
+- [x] Resolve the IA-R3-local sheet conventions: assign no base glyph to the
+  affine potential class; use anchored and minimum-normalized
+  $\operatorname{Pot}^{\mathrm{sh}}$ representatives; make
+  $\mathbf c^{\mathrm{sh}}$ the gauge-invariant carry; and define
+  $L_t^{[s]}=L_{su_0+t}$ with inherited root, forward sheet orientation, and
+  no independent block rerooting or reversal.
+- [x] Promote the reviewed proposal into a finished
+  `ia-canonical-symbol-glossary.md`, including canonical meanings, scope,
+  coordinate order, and first defining live family.
+- [x] Audit every symbol used by the planned live canonical spine for exactly
+  one canonical definition or an explicitly local role; resolve live
+  collisions before theorem numbering. Do not normalize symbols used only by
+  `IAH` families.
   - [x] Open the append-only `canonical-symbol-work.md` strategy and decision
     ledger; notation decisions do not authorize theorem-file migration.
   - [x] Reserve $\mathbf g=(g_t)_t$ for the temporal zero-gap word, retain
@@ -568,22 +613,58 @@ unresolved members.
     migration move $f=Y^u-2$ to $P_2(Y)$, the local defect polynomial $f(Y)$
     to $\delta(Y)$, and translation numerators $F(L),F_i(\mathbf g)$ into the
     $\rho$-family.
-  - [ ] Reconcile the transfer-operator family and reserve Green notation for
-    genuine inverse or response operators.
-  - [ ] Rename the Knight subgroup without colliding with Knight rings or
+  - [x] Reconcile the forward transfer family under $\mathsf A$ and reserve
+    $\mathsf G$ for genuine inverse or response operators.
+  - [x] Represent the Knight subgroup directly as
+    $\langle\overline\gamma_p\rangle$, without colliding with Knight rings or
     Green notation.
-- [ ] Migrate display equations from the ambiguous `IA-Rk.x` form to
-  `IA-EQk.x` and verify every equation reference before decimal result labels
-  are introduced.
-- [ ] Assign final `IA-Rk` family and `IA-Rk.x` child numbers only after the
-  semantic order, symbol audit, and equation-label migration are complete.
+- [x] Use one contained results file per live canonical family under
+  `canonical-results-consolidation/family-drafts/`; keep the six stable
+  `IA-R1`--`IA-R6` labels, leave the three new live nodes semantically named
+  until numbering, and defer any merge into `ia-canonical-results.md` to an
+  explicit integration pass.
+- [x] Review and adopt the nine-family layout and the `IA-R7`
+  direct-row-floor, `IA-R8` boundary-complexity, and one-result `IA-R9`
+  external-bound family numbering in
+  `canonical-results-consolidation/canonical-live-numbering-proposal.md`
+  before the exact symbol replacement map.
+- [x] Reserve bare `IA-Rk` for the family namespace and use `IA-Rk.0` for
+  every family's core, foundational first, or standalone result, so every
+  addressed live result has the uniform `IA-Rk.q` form.
+- [x] Superseded 2026-07-26 — Do not build a separate historical-to-canonical
+  replacement table. Convert one contained family at a time by direct lookup
+  in the promoted glossary, compare against unchanged source text, and audit
+  each completed family before integration.
+- [x] Freeze the existing `IA-Rk.x` result-component labels, verify every tag
+  and reference, and append promoted results only after each family's highest
+  occupied integer suffix.
+- [x] Assign final `IA-Rk` family and `IA-Rk.x` child numbers only after the
+  semantic order, symbol audit, and occupied-range verification are complete.
+- [x] Apply `IA-R1.0`--`IA-R6.0` to the six existing master statements when
+  opening their family drafts; preserve bare `IA-Rk` as the family namespace
+  and do not rewrite the monolithic theorem file ahead of the controlled
+  migration.
+- [x] Open and comparison-audit the contained IA-R1 family draft directly
+  against RT-R1--RT-R2, RE-R1--RE-R4, the subsumed affine-cycle statements,
+  and the canonical symbol glossary; preserve the source and monolithic files
+  unchanged.
+- [x] Convert and audit IA-R2 in its own family file using the same direct
+  glossary lookup and source-comparison process.
+- [x] Convert and comparison-audit IA-R3--IA-R6 in their own contained family
+  files, preserving the source and monolithic files unchanged.
+- [x] Open and comparison-audit the contained IA-R7 direct-row-floor family
+  against CB-R1--CB-R7, CB-R9, the AB minimax import, the exact rational
+  certificate implementation, and the canonical symbol glossary; preserve
+  the source and monolithic files unchanged.
+- [x] Open and comparison-audit the contained IA-R8 boundary-complexity family
+  and the standalone IA-R9 external positive-cycle length result.
 - [ ] Expand and validate the canonical results file against the final
   numbered spine.
 - [ ] Prefer absorbing earlier work as direct corollaries of the smallest
   adequate canonical family. Add a new canonical family only when the
   reciprocal minimality audit rules out an existing result plus a natural
   source-series connector.
-- [ ] Fold RT-R9 and RT-R12--RT-R14 into IA-R3, fold RT-R10 into IA-R4, and
+- [x] Fold RT-R9 and RT-R12--RT-R14 into IA-R3, fold RT-R10 into IA-R4, and
   retain RT-R11 and the proved RT-R15 core as named companions rather than
   leaving a detached RT appendix or creating a duplicate IA-R7 family.
 - [x] Complete the forward and reverse source maps for the full disposition

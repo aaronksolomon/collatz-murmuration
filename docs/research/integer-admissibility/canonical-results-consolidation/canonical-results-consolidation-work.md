@@ -1411,3 +1411,605 @@ the local modulus polynomial $f=Y^u-2$ as $P_2(Y)$, the local defect
 polynomial $f(Y)$ as $\delta(Y)$, and the translation numerators $F(L)$ and
 $F_i(\mathbf g)$ into the $\rho$-family. Source result files remain
 unchanged.
+
+## Entry 64: Binary Live And Historical Family Split
+
+**Status: Accepted and initial organization complete 2026-07-26; 62 live
+addressable results and 47 historical addressable results.**
+
+IA-R1--IA-R6 are closed live families for this pass. Older results already
+attached to those families are not reopened. Direct AB row-floor bounds,
+boundary complexity and exclusion, and the external positive-cycle length
+bound also remain live because they directly support meaningful row
+conditioning or exclusion.
+
+Seven terminal or currently noncontributing families move to the historical
+side: mixed-radix rho cylinders and Christoffel residuals, Sturmian
+determinant geometry, centered-damage/reset geometry,
+run-skeleton/endpoint-clearance geometry, selector/terminal arithmetic, the
+universal-loss counterfamily, and the span-pin counterexample certificate.
+Their results remain true at their exact source scopes and may return to live
+status if a later proved theorem imports them into an active exclusion or
+conditioning chain.
+
+The machine-readable family topology now carries a binary
+`canonical_status`, and the generated 109-child topology inherits it without
+exceptions. The exact count is nine live nodes with 62 children and seven
+historical nodes with 47 children. The initial
+`iah-family-register.md` preserves the seven semantic groups and all original
+source labels while deferring numeric `IAH-R*` labels.
+
+Canonical symbol restructuring is now limited to the nine live nodes. The
+draft canonical symbol glossary has been narrowed accordingly; historical
+families retain source-local notation. Entries 1--19 of the dedicated symbol
+ledger remain on the live side of the cutoff, so no accepted symbol decision
+is discarded.
+
+## Entry 65: Provenance Crosswalk Reconciliation
+
+**Status: Complete 2026-07-26; the generated crosswalk now enforces the
+attachment and binary-role decisions.**
+
+The crosswalk generator now joins the complete disposition population to the
+accepted attachment-decision table and the generated child topology. It
+requires all 117 originally independent results to have an attachment
+decision and all 109 surviving addressable results to have exactly one child
+topology row.
+
+The reconciled promotion views distinguish 62 live `IA-R*` candidates, 47
+proved results routed to the seven semantic `IAH` families, and 8 results
+that require no independent code after full-statement subsumption. The
+source-level historical-reference and conjecture routes remain separate;
+they are not counted in the 47-result `IAH` register.
+
+The generated document now owns the current role target for every surviving
+independent result, an explicit post-attachment subsumption register, and an
+explicit `IAH` family-routing register. Tests compare the rendered crosswalk
+to the tracked artifact and require exact agreement with the child topology
+and historical register, preventing the old 117-result queue from silently
+reappearing.
+
+## Entry 66: Live Symbol Proposal Prepared For Review
+
+**Status: Complete 2026-07-26; symbol adoption review pending.**
+
+The accepted live-only notation decisions are now collected in
+`proposed-live-canonical-symbols.md` as an object-definition-first review
+document. It covers the 62 live results and excludes the 47 `IAH` results.
+The document separates proposed persistent notation, standard expressions
+that intentionally receive no alias, historical migration aliases, and
+review-needed items.
+
+The coverage audit found a residual live-core review set: triangular
+monodromy, lifted determinant height, the coprime Laurent section, sheet
+potential and carries, reduced-block obstruction-code rooting, and the
+contracted span matrix/numerator pair. They remain visible review debts
+rather than being assigned by unreviewed inference.
+
+Tracking documents now reflect that the transfer/Green and Knight-subgroup
+collisions are closed. The old glossary is labeled a stale pre-adoption
+draft, and the collision audit is labeled a retained problem inventory.
+Theorem prose, source files, equation labels, and result numbers remain
+unchanged until the proposal is reviewed.
+
+## Entry 67: First Symbol-Proposal Review
+
+**Status: Incorporated 2026-07-26; broader review remains open.**
+
+The review proposal now uses
+$\Delta_{\mathrm{mech}}^{\mathrm{root}}$ for the rooted mechanical loss,
+defines the temporal-to-Knight residue $r_t=[tz]_u$ before coefficient
+extraction, uses $\#\operatorname{Src}(Q)$ without an `nsrc` alias, and
+repairs the longest cyclic-interval definition with delimiter-safe LaTeX.
+The exact rationale and migration aliases are recorded in symbol-work Entry
+22.
+
+## Entry 68: Canonical Symbol Admission Threshold
+
+**Status: Accepted 2026-07-26; residual names demoted to family-local scope.**
+
+Global canonical notation is now limited to foundational shared objects and
+objects referenced across multiple live canonical result families. The
+remaining monodromy, lifted-height/Laurent, sheet-potential/code, and
+contracted-circuit names each live within exactly one IA-R family and
+therefore do not require global glossary reservations.
+
+The superlevel $h$ remains a theorem-local threshold index. The derived
+identity $nt-uj_t=r_t+uL_t$ is written directly in IA-R2 rather than receiving
+a renamed lifted-height symbol. Symbol-work Entry 23 records the complete
+family-local classification and the two remaining IA-R3 migration checks.
+
+## Entry 69: IA-R3 Sheet Conventions Closed
+
+**Status: Accepted 2026-07-26; theorem migration remains deferred.**
+
+The sheet potential is now treated as an affine gauge class with anchored and
+minimum-normalized `Pot` representatives rather than receiving another base
+glyph. Its cyclic gradient $\mathbf c^{\mathrm{sh}}$ is the primary
+gauge-invariant carry object.
+
+Reduced blocks use the exact rooted extraction
+$L_t^{[s]}=L_{su_0+t}$, inherit sheet zero and forward orientation from the
+full bridge, and are never independently rerooted or reversed. The
+sheet-code definition now uses the corresponding reduced rooted mechanical
+loss modulo $D_{\mathrm{red}}$. Symbol-work Entry 24 and the review proposal
+contain the exact definitions.
+
+## Entry 70: Second Symbol Review Routed To Active TODO
+
+**Status: Complete 2026-07-26; remediation work remains open.**
+
+The second external review is preserved as an evaluated active checklist in
+`canonical-symbol-review-todo.md`. The checklist separates accepted
+definitional repairs from mathematical orientation/indexing audits,
+readability decisions, live-object coverage, and the final glossary-promotion
+gate.
+
+The proposal is now explicitly labeled architecturally ready but not
+migration-ready. No theorem, source result, equation label, result number, or
+canonical glossary content was migrated during this evaluation.
+
+## Entry 71: Canonical Symbol Review A1 Closed
+
+**Status: Complete 2026-07-26; A2 is next.**
+
+The live symbol proposal now defines the twisted sheet Knight ring and the exact temporal-to-sheet transform before any ring transfer or Green operator uses them. It distinguishes the coprime ambient ring $\mathscr K_1$ from the finite arithmetic quotient $\mathscr K_{n,u}\cong\mathscr K_1/(f_1)$.
+
+The foundational IA-R1 obstruction and carry classes were also restored, with the canonical carry vector explicitly separated from its lift-independent cokernel class. No source theorem or canonical glossary was migrated.
+
+## Entry 72: Canonical Symbol Review A2 Closed
+
+**Status: Complete 2026-07-26; A3 is next.**
+
+The polynomial-coordinate namespace is now fixed as $X$ for coprime repayment, $Y$ for reduced Knight coordinates, and $S$ for sheets. The sheet-defect polynomial uses inverse sheet powers because the CRF character is evaluated at $\mathsf U/\mathsf V$, the inverse of the root selected by the outer factor $\mathsf U S-\mathsf V$.
+
+The sheet boundary was also repaired to use a neutral element $\xi$ and its full typed complex. No source theorem or canonical glossary was migrated.
+
+## Entry 73: Canonical Symbol Review A3 Closed
+
+**Status: Complete 2026-07-26; A4 is next.**
+
+The proposal now treats every reduced sheet block $L^{[s]}$ as a rooted path with $u_0+1$ displayed values and repeated zero endpoints. Its first $u_0$ values form the cyclic vector consumed by operators, coefficient arrays, maxima, and sums; the terminal zero records closure and concatenation only.
+
+The full bridge determines sheet zero, the local temporal root, and forward orientation. Independent block rerooting, reversal, and necklace identification remain prohibited. No source theorem or canonical glossary was migrated.
+
+## Entry 74: Canonical Symbol Review A4 Closed
+
+**Status: Complete 2026-07-26; A5 is next.**
+
+The exact inner--outer cofactor factorization is now defined before use. Its three integral factors remain IA-R3-local because the audit found no cofactor use in IA-R1 or another live canonical family.
+
+The proposal distinguishes these integral Green numerators from rational inverse operators. Unused global names for the ring and outer transported inverses were removed in favor of the explicit expressions $D^{-1}m_W$ and $D^{-1}m_{W_{\mathrm{out}}}$. No source theorem or canonical glossary was migrated.
+
+## Entry 75: Canonical Symbol Review A5 Closed
+
+**Status: Complete 2026-07-26; A6 is next.**
+
+The proposal now separates the global Knight unit, its prime-power image, its finite-field reduction, and the two exact tame-prime Hensel lifts. Distinguished Knight depth is defined using an intrinsic capped valuation on $\mathbb Z/p^e\mathbb Z$, so it is meaningful at every prime power dividing $D$ and never evaluates a polynomial at a finite-field element.
+
+The tame hypothesis $p\nmid un$ is confined to the off-distinguished-root resultant decomposition, where it guarantees the separate dyadic and ternary Hensel lifts. No source theorem or canonical glossary was migrated.
+
+## Entry 76: Canonical Symbol Review A6 Closed
+
+**Status: Complete 2026-07-26; A7 is next.**
+
+The proposal now gives exact coefficient-extraction maps for the dyadic and ternary repayment representatives. Its contracted-span amplitude uses the Knight coordinate $r_i^\star=[zt_i^\star]_u$ selected by the occupied temporal source, matching CBR-R9.
+
+The previously undefined temporal component notation was removed. Any temporal repayment array must now be introduced through an explicit reindexing of the Knight-coordinate coefficient vector. No source theorem or canonical glossary was migrated.
+
+## Entry 77: Canonical Symbol Review A7 Closed
+
+**Status: Complete 2026-07-26; A8 is next.**
+
+The affine sheet-potential class remains unnamed and IA-R3-local. Its anchored and minimum-normalized representatives now define the common carry vector through an explicit equality of cyclic gradients, which states gauge independence directly.
+
+The proposal no longer uses the undeclared generic sheet-potential operator. No source theorem or canonical glossary was migrated.
+
+## Entry 78: Canonical Symbol Review A8 Closed
+
+**Status: Complete 2026-07-26; migration-blocker group A is closed.**
+
+The cap rerooting now includes a one-interval orientation checksum and explicit comparisons to every live CRF/RBN cap convention. The contracted pin substitution is also displayed, confirming that the edge defect uses $\ell_{i+1}$ while the shifted correction coefficient uses $\ell_{i+2}$.
+
+This closes A1--A8 of the symbol-review TODO. No source theorem or canonical glossary was migrated.
+
+## Entry 79: Canonical Symbol Review B1 Closed
+
+**Status: Complete 2026-07-26; B2 is next.**
+
+The principal transfer ideal has no independent live or cross-family role, so its persistent alias was removed. Standard principal-ideal notation $(f_d)$ will be used directly, and no replacement alias was introduced.
+
+No source theorem or canonical glossary was migrated.
+
+## Entry 80: Canonical Symbol Review B2 Closed
+
+**Status: Complete 2026-07-26; B3 is next.**
+
+The unused repayment-ring aliases were removed in favor of the direct quotient expressions $\mathbb Z[X]/(P_2)$ and $\mathbb Z[X]/(P_3)$. The proposal now states explicitly that the dyadic Green map inverts $f_1$, whereas the ternary Green map inverts $P_2$ and therefore carries a minus sign.
+
+No source theorem or canonical glossary was migrated.
+
+## Entry 81: Canonical Symbol Review B3 Closed
+
+**Status: Complete 2026-07-26; B4 is next.**
+
+The descriptive weighted-lattice notation $\operatorname{Lat}(L)$ is retained. The ordered zero sets also remain $\mathcal Z_3(Q)$ and $\mathcal Z_2(Q)$ because their subscripts identify the power-of-three and power-of-two repayment recurrences governing their zero-run bounds.
+
+No source theorem or canonical glossary was migrated.
+
+## Entry 82: Canonical Symbol Review B3 Partially Reopened
+
+**Status: Open 2026-07-26; weighted lattice settled, zero-set names pending.**
+
+User review agrees with the external assessment that $\mathcal Z_3,\mathcal Z_2$ remain opaque. The preferred revised names are $\mathcal Z_{\mathrm K}$ and $\mathcal Z_{\mathrm{dual}}$, with descriptive `Zero` operators retained as a more verbose alternative.
+
+B4 does not begin until this B3 naming choice is closed. No proposal notation, source theorem, or canonical glossary was migrated during the reopening.
+
+## Entry 83: Canonical Symbol Review B3 Reclosed
+
+**Status: Complete 2026-07-26; B4 is next.**
+
+The user accepted $\mathcal Z_{\mathrm K}(Q)$ and $\mathcal Z_{\mathrm{dual}}(Q)$ for the two ordered coefficient-zero sets. Their longest cyclic zero runs use the common derived functional $\ell_\circ$.
+
+The recurrence bases remain explicit in theorem prose. No source theorem or canonical glossary was migrated.
+
+## Entry 84: Canonical Symbol Review B4 Closed
+
+**Status: Complete 2026-07-26; B5 is next.**
+
+The reduced sheet loss now uses the same row-parametric functional $\Delta_{\mathrm{mech}}^{\mathrm{root}}$ as the full row. The reduced-row arguments are implicit when $(n_0,u_0)$ is the only declared row and explicit only when multiple rows are in scope.
+
+The separate reduced-loss decoration was removed, and the sheet-code definition was updated. No source theorem or canonical glossary was migrated.
+
+## Entry 85: Canonical Symbol Review B5 Closed
+
+**Status: Complete 2026-07-26; definitional-simplification group B is closed.**
+
+The proposal now distinguishes least-nonnegative scalar residues, centered scalar representatives, polynomial reductions, and coefficient extraction. The even-modulus centered tie uses the positive endpoint, matching the existing computational convention; the live sheet decoder itself has odd modulus.
+
+This closes B1--B5. No source theorem or canonical glossary was migrated.
+
+## Entry 86: Canonical Symbol Review C1 Closed
+
+**Status: Complete 2026-07-26; C2 is next.**
+
+The proposal now fixes the zero-gap off-by-one convention through the exact identity $j_{t+1}-j_t=g_t+1$. The temporal gap $g_t$ counts only the zero steps following an odd phase; the associated physical odd-to-odd segment has length $g_t+1$.
+
+The explicit boundary case $g_t=0$ gives consecutive odd phases and physical segment length $1$. No source theorem or canonical glossary was migrated.
+
+## Entry 87: Canonical Symbol Review C2 Object Checks And C3 Closed
+
+**Status: Complete 2026-07-26; only the final 62-result coverage table remains in C2.**
+
+The carry trace retains physical $\kappa_j$ and compressed $\widehat\kappa_t$ as global live objects and keeps both distinct from the carry class $\mathfrak c(w)$. The exact block cylinder pair survives only as an RBN-R1 family-local interface, with the historical $\mathcal C(W)=(R(W),H(W))$ form excluded from migration.
+
+The theorem-local radii $b_-,b_+$ are retained provisionally because their current defining scope contains no competing ternary coefficient family $b_i$. The completed A1--A8 and B1--B5 prerequisite is also marked closed. No source theorem or canonical glossary was migrated.
+
+## Entry 88: Canonical Symbol Coverage Gate Closed
+
+**Status: Complete 2026-07-26; structural proposal reordering is next.**
+
+The completed live coverage matrix reconciles exactly against all 62 live source rows and their role targets. It classifies persistent notation through closed global and family-local dictionaries and records theorem-local/explicit and historical-only dispositions without importing any of the 47 `IAH` results.
+
+The audit found and repaired one stale family scope: $\mathcal C_{\mathrm{span}}$ crosses IA-R5 and IA-R6 and is therefore a global shared interface, while its adjugate numerator vector and scalar elimination numerator remain IA-R6-local.
+
+The proposal is now definitionally migration-ready. No source theorem, canonical glossary, equation label, or result number was migrated.
+
+## Entry 89: Canonical Symbol Proposal In Final Review Order
+
+**Status: Complete 2026-07-26; awaiting final user review before glossary promotion.**
+
+The review proposal now has exactly the accepted fifteen top-level sections. Mixed word/transfer material was separated, ambient rings and $\Psi_d$ precede transfer elements and operators, and the remaining blocks follow their mathematical dependencies through the migration checklist.
+
+The reorder preserved the completed 62-result coverage dispositions and all accepted definitions. No source theorem, canonical glossary, equation label, or result number was migrated.
+
+## Entry 90: Canonical Symbol Proposal Promotion Gate Passed
+
+**Status: Complete 2026-07-26; glossary promotion is next.**
+
+The final review cleanup is complete. The CRF-R48 orientation checksum confirms the inverse sheet polynomial in the accepted outer coordinate, reserved indices now match their declared coordinate roles, and the sheet boundary complex is explicitly split exact.
+
+Minor typing and scope clarifications define $\mathbf v(L)$, root $\rho(L)$ explicitly, identify the sheet defect vector, and restate reduced-row scope. The proposal is promotion-ready. No source theorem, canonical glossary, equation label, or result number was migrated.
+
+## Entry 91: Canonical Glossary Promoted And Family Draft Boundary Fixed
+
+**Status: Complete 2026-07-26; exact symbol replacement mapping is next.**
+
+The approved 62-result live notation system now replaces the stale pre-adoption draft in `ia-canonical-symbol-glossary.md`. The promoted registry preserves the reviewed dependency order, exact definitions, coordinate and residue conventions, global-versus-family-local admission rule, and explicit no-symbol decisions. Historical spellings remain only as migration notes; no source theorem text, equation label, or result number was changed.
+
+New canonical theorem work will be drafted in one contained results file per live family under `canonical-results-consolidation/family-drafts/`. The six closed families retain `IA-R1`--`IA-R6` in their filenames; the direct row-floor, boundary-complexity, and external-length nodes remain semantically named until final numbering. Integration into `ia-canonical-results.md` is deferred to a separate explicit pass after the family files stabilize.
+
+## Entry 92: Live Layout And Numbering Proposal Opened
+
+**Status: Proposed 2026-07-26; awaiting user review before number reservation.**
+
+The proposed modular layout preserves the six proved master families and assigns the three remaining live nodes in induced live order: `IA-R7` for direct row-floor bounds, `IA-R8` for boundary complexity and exclusion, and `IA-R9` for the standalone external positive-cycle length bound.
+
+Every retained theorem in the two new cohesive families receives a decimal code, `IA-R7.1`--`IA-R7.5` and `IA-R8.1`--`IA-R8.5`; no artificial umbrella theorem is created. The external bound receives bare `IA-R9` because it is genuinely standalone. Existing-family decimals follow the frozen `family_child_order` without re-sorting.
+
+The proposal also makes equation migration precede decimal theorem labels. No code is reserved and no theorem text is changed until review accepts the layout.
+
+## Entry 93: Existing `R` Result-Component Labels Retained
+
+**Status: Proposed 2026-07-26; supersedes Entry 92's `IA-EQ` migration step.**
+
+User review rejected a separate `EQ` namespace as an unnecessary and semantically narrow relabeling. Repository audit confirms that the existing `IA-Rk.x` tags identify citable theorem components of many forms, including inequalities, recurrences, congruences, and structural statements, rather than equations in a narrow equality-only sense.
+
+The revised proposal preserves every existing `IA-R1.1`--`IA-R6.19` tag, including alphabetic refinements, and appends the 51 promoted children of the six stable families after their highest occupied integer suffix. The resulting proposed ranges are `IA-R1.7`--`IA-R1.8`, `IA-R2.12`--`IA-R2.43`, `IA-R3.34`--`IA-R3.42`, no new `IA-R4` children, `IA-R5.13`--`IA-R5.17`, and `IA-R6.20`--`IA-R6.22`. The proposed `IA-R7.1`--`IA-R8.5` and standalone `IA-R9` allocation is unchanged.
+
+Before reservation, a mechanical audit must freeze the existing occupied ranges and verify all references. No existing label, new code, or theorem text is changed by this proposal.
+
+## Entry 94: Uniform `.0` Result Convention Accepted
+
+**Status: Complete 2026-07-26; exact 62-row numbering map is next.**
+
+User review accepted the nine-family layout with one final normalization: bare `IA-Rk` names only the family namespace, and every addressed result uses `IA-Rk.q`. The six existing masters become `IA-R1.0`--`IA-R6.0`; the first actual results of the two new cohesive families become `IA-R7.0` and `IA-R8.0`; and the standalone external theorem becomes `IA-R9.0`.
+
+No artificial master is introduced for `IA-R7` or `IA-R8`. Their remaining results run through `.4`. Existing `.1` and later component labels in `IA-R1`--`IA-R6` remain unchanged, and the appended promotion ranges from Entry 93 remain unchanged.
+
+This decision fixes the live layout and numbering policy. Assigning the `.0` labels in theorem text and generating the exact 62-row source map remain separate implementation steps.
+
+## Entry 95: Exact Live Numbering Map Generated
+
+**Status: Complete 2026-07-26; exact symbol replacement mapping is next.**
+
+The generated `canonical-live-numbering.csv` assigns one unique canonical code to each of the 62 live promotion rows. It implements the accepted appended ranges for `IA-R1`--`IA-R6`, `IA-R7.0`--`IA-R7.4`, `IA-R8.0`--`IA-R8.4`, and standalone `IA-R9.0`.
+
+The generator first audits `ia-canonical-results.md`. It verifies 106 unique existing result-component tags, complete integer ranges through the accepted family boundaries, the exact eight alphabetic refinements, and resolution of every in-file decimal `IA-Rk.x` reference. It refuses to render if those occupied ranges drift.
+
+Focused tests verify deterministic generation, exact 62-result live coverage, unique codes and sources, family counts and ranges, and the accepted new-family endpoints. The monolithic theorem file remains unchanged; `.0` master labels will be applied only in the controlled family drafts.
+
+## Entry 96: IA-R1 Family Draft Converted And Audited
+
+**Status: Complete 2026-07-26; IA-R2 is next.**
+
+The first contained family file, `family-drafts/ia-r1-cyclic-transfer-and-obstruction-results.md`, now uses the canonical glossary directly. No intermediate replacement table was created. Source result files and the monolithic canonical file remain unchanged for side-by-side comparison.
+
+IA-R1.0 retains the cyclic interval, complementary-arc, Smith, twisted-sheet intertwining, quotient, and Bézout-pair-independence statements with canonical transfer notation. IA-R1.7 retains the all-root obstruction and bounded carry representative, the exact rational and integer-cycle criteria absorbed from the affine-cycle series, the explicit cokernel character, and the integral triangular-monodromy realization absorbed from RE-R2. IA-R1.8 retains the exact coprime quotient, Laurent ideal test, finite relation lattice, and legal-inverse boundary.
+
+The audit checks the full IA-R1 source closure rather than only the two promoted children. It also removes the retired transfer, Green, Laurent-section, and relation-map spellings, preserves all six existing component tags, introduces the accepted IA-R1.0 master label, and records the representative-information boundary summarized by RE-R6.
+
+## Entry 97: IA-R4 Family Draft Converted And Audited
+
+**Status: Complete 2026-07-26; IA-R2 and IA-R3 remain independently in progress.**
+
+The contained family file
+`family-drafts/ia-r4-positive-circuits-and-pin-descent-results.md` now
+converts the complete positive-circuit and finite pin-descent package to the
+accepted canonical notation. Source result files and the monolithic canonical
+file remain unchanged for side-by-side comparison.
+
+IA-R4.0 retains the adjacent CRT descent, exact residual caps and determinant,
+iterated positive-budget chain, positive affine digit conjugacy, signed
+zero-defect-block costs, two-sided window pins, and the arbitrary-radius
+interval-transfer hull from RT-R7, RT-R7.7--RT-R7.9, and RT-R10. All nineteen
+existing IA-R4 component tags remain unchanged, with the accepted IA-R4.0
+master label added.
+
+The canonical contracted-span specialization preserves
+CBR-R16.1--CBR-R17.6 under their source hypotheses. It uses
+$t_i^\star,r_i^\star,\ell_i,n_i^{\mathrm{sp}}$,
+$\mu_i^{\mathrm{pin}}$, $\tau_i^{\mathrm{pin}}$,
+$\delta_i^{\mathrm{pin}}$, the canonical span and lift costs, the pin-base
+budget gap, and the certified first-lift lower estimate. The comparison audit
+checks the contracted-edge orientation, the $q_{t_{i+1}^\star}$ source
+index, the adjacent modulus
+$2^{n_{i-1}^{\mathrm{sp}}}3^{\ell_{i+1}}$, and the shifted correction
+coefficient $3^{\ell_{i+2}}$. It also preserves the exact algorithmic
+boundary: finite descent and sufficient cost exclusions do not prove
+universal pin-perfectness, a row-uniform determining radius, or global
+cycle exclusion.
+
+## Entry 98: IA-R7 Family Draft Converted And Audited
+
+**Status: Complete 2026-07-26; IA-R2--IA-R3 and IA-R5--IA-R6 remain
+independently in progress.**
+
+The contained family file
+`family-drafts/ia-r7-direct-row-floor-bounds-results.md` now converts the
+complete five-result direct row-floor family to the accepted canonical
+notation. Source result files and the monolithic canonical file remain
+unchanged for side-by-side comparison.
+
+IA-R7.0 retains CB-R1's strict one-count monotonicity and top-row reduction.
+IA-R7.1 retains CB-R3's direct AB envelope with the canonical mechanical
+floor and normalized row excess. IA-R7.2 retains CB-R5's exact rational
+continued-fraction certificate, including its reproducibility paths.
+IA-R7.3 retains CB-R7's finite top-row theorem and makes the subsumed CB-R2,
+CB-R4, and CB-R6 steps explicit in its proof. IA-R7.4 retains CB-R9's exact
+next-semiconvergent boundary without turning certificate failure into a
+lower bound for the true mechanical floor.
+
+The comparison audit checks all five numbered source dispositions, the AB-R8
+minimax import, the top-row AB-strip hypotheses, the exceptional initial
+rows, the strict rational threshold margin, and the exact limitation at the
+next semiconvergent. Family-local symbols are used only for top-row and
+certificate data; the persistent row floor, slope, and normalized excess use
+the promoted glossary. The focused exact-certificate tests pass. The family
+boundary keeps the unconditional finite row-floor theorem separate from any
+verified-basin cycle exclusion and from the independent IA-R9 external
+length bound.
+
+## Entry 99: IA-R3 Family Draft Converted And Audited
+
+**Status: Complete 2026-07-26; IA-R5--IA-R6 remain independently in progress,
+and IA-R9 remains unopened.**
+
+The contained family file
+`family-drafts/ia-r3-integral-repayment-and-sheets-results.md` now converts
+the full integral-repayment and noncoprime-sheet family to the accepted
+canonical notation. Source result files, the monolithic canonical file, and
+the independently edited IA-R2 draft remain unchanged.
+
+IA-R3.0 preserves the occupied IA-R3.1--IA-R3.33 component range: exact
+inner--outer cofactor repayment, compatible sheet boundaries, the
+augmentation/cofactor extension, coprime integral repayment, sheet
+potentials and decoding, lifted-cylinder seams, legal carry quantization,
+the finite lifted-cylinder map, and the universal cofactor and cyclotomic
+gates. The nine accepted companions appear in live order as IA-R3.34--
+IA-R3.42, retaining CRF-R48, CBR-R4--CBR-R6, RBN-R12a, RBN-R12b,
+RBN-R12d, RT-R11, and the proved RT-R15 peel identity.
+
+The comparison audit preserves every hypothesis ladder: positivity and
+least-period support are not inferred from abstract repayment; the
+plateau-rank statement retains its sequence quantifiers and Laurent import;
+the two-wall sign restrictions remain cap-specific; the ordinary
+noncoprime folded operator is kept distinct from the full sheet quotient;
+and RT-R11 remains computer-assisted only on its exact 187-row height-two
+domain with its durable certificate. The RT-R15 absorption claim remains an
+explicit conjectural non-result. All inherited component tags occur exactly
+once, the canonical math-format check passes, local links resolve, and the
+family boundary does not claim general legal realizability or cycle
+exclusion.
+
+## Entry 100: IA-R2 Family Draft Converted And Audited
+
+**Status: Complete 2026-07-26; IA-R5--IA-R6 remain independently in progress and IA-R9 remains unopened.**
+
+The contained family file `family-drafts/ia-r2-legal-transfer-boundary-and-green-results.md` now converts the complete legal-transfer, boundary, and Green-geometry family to the accepted canonical notation. Source result files and the monolithic canonical file remain unchanged for side-by-side comparison.
+
+IA-R2.0 retains the exact bridge language, integral physical-to-odd gap elimination, weighted lattice $\operatorname{Lat}(L)$, mechanical gauge and Green layer cake, coprime Laurent section, split sheet boundary, coprime Knight boundary, noncoprime sheet derivative, and rooted-loss coarea package. IA-R2.12--IA-R2.43 retain the 32 accepted representatives in live dependency order: first-defect valuation; lift-gap, profile-response, carry-transfer, reciprocal-cut, and sliding-closure geometry; canonical rooting, injective rooted loss, arithmetic-band and carry dynamics; full boundary/coarea refinements; mechanical scaling, interval syndromes, block count, Green measure, localization, and plateau compression; singleton structure; lift-zero and overflow walls; Layer-2 clearance and two-arc response; the conditional weighted-support budget; and global phasewise carry elimination.
+
+The comparison audit found one genuine scope defect in the historical CRF-R16 presentation: its displayed floor-minus-one valuation uses binary mechanical increments, although its heading reads as all-row. The canonical theorem repairs this without weakening the result. For every nonzero legal bridge it proves
+
+```math
+v_2
+\left(
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L)
+\right)
+=
+j_{t_*},
+```
+
+and only in the binary-increment strip specializes this to $\lfloor t_*n/u\rfloor-1$. The dependent arithmetic-band and rank-two syndrome statements retain the strip hypothesis. A later explicit source-migration pass should reconcile the historical CRF-R16 wording; this contained conversion does not edit the source theorem.
+
+The symbol audit removes the retired zero-gap, transfer, Green, rooted-loss, boundary, profile, cylinder, and geometric-sum spellings. It also enforces typed physical, temporal, Knight, and sheet indices; reserves $Q$ for source and boundary polynomials; uses descriptive family-local operators where no global glyph is warranted; and keeps conditional basin and cycle-facing hypotheses visible. All 33 addressed IA-R2 headings are unique and ordered as IA-R2.0 and IA-R2.12--IA-R2.43.
+
+## Entry 101: IA-R8 Family Draft Converted And Audited
+
+**Status: Complete 2026-07-26; IA-R5--IA-R6 remain independently in progress,
+and IA-R9 remains unopened.**
+
+The contained family file
+`family-drafts/ia-r8-boundary-complexity-and-exclusion-results.md` now
+converts the complete five-result boundary-complexity and exclusion family
+to the accepted canonical notation. Source result files and the monolithic
+canonical file remain unchanged for side-by-side comparison.
+
+IA-R8.0 retains CBR-R8's unit-free row-uniform support-height complexity
+theorem and imports the canonical all-gap packing interface from IA-R3.36.
+IA-R8.1 retains RBN-R8's coefficientwise-unit sparse repayment obstruction,
+its dual odd-coefficient form, and the legal-singleton specialization.
+IA-R8.2 retains the Laurent and Gouillon row bounds, height-one support
+consequence, and explicit coprime singleton exclusion above
+$u=137{,}500{,}000{,}000$. IA-R8.3 retains RBN-R11's unconditional endpoint
+compression and exact jump valuations while keeping its cost alternative
+conditional on coefficientwise $3$-adic units. IA-R8.4 retains RBN-R12c's
+exact $\Phi_{10}$ resultant table and all-row exclusion of the legal
+$J=\{1,3\}$ cap.
+
+The comparison audit checks the coprime positive-$D$ IA strip, least-period
+scope, the distinction between unit-free and coefficientwise-unit
+conclusions, both ordered coefficient-zero sets, all Laurent/Gouillon
+constants, the singleton threshold monotonicity proof, the wrapped endpoint
+jump, and the congruence elimination of the cyclotomic resultant cases.
+Historical repayment, boundary, support-count, coefficient-height, and
+zero-run aliases are removed in favor of the promoted glossary. The
+canonical math-format check passes, and the family boundary does not infer a
+general sparse reduction, noncoprime exclusion, bounded-height exclusion, or
+global cycle exclusion.
+
+## Entry 102: IA-R6 Family Draft Converted And Audited
+
+**Status: Complete 2026-07-26; IA-R5 remains independently in progress and
+IA-R9 remains unopened.**
+
+The contained family file
+`family-drafts/ia-r6-chord-resonance-and-prime-depth-results.md` now
+converts the complete chord-resonance and prime-depth arithmetic family to
+the accepted canonical notation. Source result files and the monolithic
+canonical file remain unchanged for side-by-side comparison.
+
+IA-R6.0 preserves the occupied IA-R6.1--IA-R6.19 component range: coprime
+row chord determinants and full prime-power resonance, positive rational
+inverse-boundary chord geometry, low-height contracted rank-one kernels and
+scalar integrality, and exact finite-field one-chord and two-chord coset
+criteria. The three accepted companions appear as IA-R6.20--IA-R6.22,
+retaining RBN-R3's tame distinguished-root norm decomposition, RBN-R5's
+all-prime diagonal/off-diagonal factorization and tame degree budget, and
+RBN-R6's negative boundary for an unmodified least-factor row gate.
+
+The comparison audit repairs two scope defects in the monolithic
+presentation without changing the governing source results. The contracted
+depth statement is now explicitly restricted to the source-linked CBR-R9
+span circuit rather than an arbitrary cyclic system, with the exact
+contracted-to-Green numerator reconstruction displayed. The small-chord
+specializations now mention $D_k^{\mathrm{ch}}$ only when $1\le k<u$, so
+the positive-$D$ row with $u=3$ no longer invokes undefined
+$D_3^{\mathrm{ch}}$ or $D_4^{\mathrm{ch}}$.
+
+The symbol audit distinguishes global, prime-power, and finite-field Knight
+units; uses the canonical boundary, repayment, chord, span, depth, and
+resultant families; and keeps the adjugate numerator, scalar elimination
+numerator, gcd factors, and degree counters local to IA-R6. Every inherited
+component tag occurs exactly once, the canonical math-format check passes,
+the accepted IA-R6.20--IA-R6.22 numbering test passes, and the family
+boundary preserves the rational-positivity, repayment-integrality,
+contracted-legality, wild-prime, low-cardinality-coset, and row-gate
+limitations.
+
+## Entry 103: IA-R5 Family Draft Converted And Audited
+
+**Status: Complete 2026-07-27; IA-R9 remains unopened.**
+
+The contained family file
+`family-drafts/ia-r5-low-height-span-and-localization-results.md` converts the
+complete low-height span-circuit and closest-row family to the accepted
+canonical notation. Source result files and the monolithic canonical file
+remain unchanged for side-by-side comparison.
+
+IA-R5.0 preserves the occupied IA-R5.1--IA-R5.12 component range: exact
+low-height recurrence, positivity, span contraction, Smith form, mixed-radix
+pins, the positive span-area budget, closest-row localization, local grammar,
+and locality bounds. IA-R5.13--IA-R5.17 retain the five accepted companions:
+low-height normal forms and exact reverse reconstruction, span-area
+rearrangement, CRT amplitude floors and neutral-segment restrictions, the
+baseline span/divisibility cost, and the three-level area--pin incidence
+bound.
+
+The comparison audit keeps the coprime positive-$D$, least-period,
+integer-admissible, height-at-most-two hypotheses visible; does not infer
+positivity from the contracted circuit alone; and exports only the exact
+integral span matrix to IA-R6. Every addressed heading has an allowed proved
+status, the source links resolve, and the family boundary preserves the
+pin-perfect, row-uniform-radius, high-rank-sign, and cycle-exclusion debts.
+
+## Entry 104: IA-R9 Closed And Nine-Family Draft Layer Audited
+
+**Status: Complete 2026-07-27; all nine live canonical family drafts are
+converted and comparison-audited.**
+
+The contained file
+`family-drafts/ia-r9-external-cycle-length-bound-results.md` now gives the
+one-result IA-R9 family. IA-R9.0 states Hercher's exact Corollary 29 premise
+and odd-member conclusion, imports Bařina's published strict verification
+domain below $2^{71}$, checks
+$3\cdot2^{69}<2^{71}$, and derives
+
+```math
+u>1.375\cdot10^{11},
+\qquad
+n>u\log_2 3>2.179\cdot10^{11}.
+```
+
+It remains explicitly independent of the IA-R7 direct row-floor certificate
+and the internal transfer framework. CB-R10 remains numerically subsumed and
+receives no second IA-R9 code.
+
+The final draft-layer audit covers all nine files. It finds 68 unique
+addressed result headings, including IA-R1.0--IA-R9.0, and resolves every one
+of the 62 accepted live-numbering rows. Every result section has an allowed
+proved status, all math fences are balanced, local links resolve, the
+canonical math-format check passes, and the focused numbering suite passes.
+The audit also normalizes IA-R6.21's prose status to the required `Proved`
+class without changing its hypotheses or conclusion.

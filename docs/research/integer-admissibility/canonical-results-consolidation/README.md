@@ -3,8 +3,8 @@
 Date opened: 2026-07-22
 
 Status: theoretical survey, named low-rank delta audit, all ten attachment
-audits, and the final unnumbered family-and-child DAG/topological order
-complete; all 117 initial promotion candidates have final dispositions
+audits, and the unnumbered family-and-child DAG/topological order complete;
+the 109 addressable results are split into 62 live and 47 historical results
 
 This workspace implements the authorized narrow pilot in
 [`ia-canonical-results-consolidation-todo.md`](../ia-canonical-results-consolidation-todo.md).
@@ -26,7 +26,9 @@ targets only until their translation lemmas and compact proofs pass review.
   registers, and audit-boundary companion to the theorem-only canonical file.
 - [`canonical-provenance-crosswalk.md`](./canonical-provenance-crosswalk.md)
   — generated unified source-to-canonical, canonical-to-source, independent
-  IA-code queue, and historical-routing views through all audited waves.
+  IA-code queue, post-attachment subsumption, and historical-routing views
+  through all audited waves; its role overlay enforces the final 62 live,
+  47 `IAH`, and 8 no-code decisions.
 - [`independent-result-promotion-audit.md`](./independent-result-promotion-audit.md)
   — unnumbered semantic-family and dependency queue for the reviewed live
   independent results.
@@ -46,22 +48,48 @@ targets only until their translation lemmas and compact proofs pass review.
   — final sixteen-node unnumbered family DAG, stable-core-compatible
   topological order, and deliberate non-edges.
 - [`canonical-family-topology.csv`](./canonical-family-topology.csv)
-  — machine-checkable family nodes, child counts, dependency depths, and
-  topological order.
+  — machine-checkable family nodes, child counts, dependency depths,
+  topological order, and binary live/historical status.
 - [`canonical-family-dependencies.csv`](./canonical-family-dependencies.csv)
   — machine-checkable proved interfamily edges and their exact bases.
 - [`canonical-child-topology.csv`](./canonical-child-topology.csv)
   — generated exact order of all 109 independently citable children within
-  the final family order.
+  the final family order, including inherited live/historical status.
+- [`canonical-live-numbering.csv`](./canonical-live-numbering.csv)
+  — generated exact source-to-canonical map for all 62 live promotion rows
+  under the accepted `.0` and appended-range policy.
+- [`iah-family-register.md`](./iah-family-register.md)
+  — initial seven-family historical register for the 47 results excluded from
+  live symbol restructuring and numbering.
 - [`../ia-canonical-symbol-glossary.md`](../ia-canonical-symbol-glossary.md)
-  — draft canonical meanings, coordinate scopes, first owning families, and
-  local-role policy for the complete unnumbered spine.
+  — promoted canonical meanings, coordinate scopes, first owning live
+  families, and local-role policy for the 62-result live spine.
 - [`canonical-symbol-collision-audit.md`](./canonical-symbol-collision-audit.md)
   — active semantic collision set and evaluation of fresh glyphs, descriptive
   operators, scripted variants, and alternate terminology.
 - [`canonical-symbol-work.md`](./canonical-symbol-work.md)
   — append-only strategy and decision ledger for the core notation redesign;
   accepted decisions do not authorize migration by themselves.
+- [`proposed-live-canonical-symbols.md`](./proposed-live-canonical-symbols.md)
+  — approved object-definition-first review artifact from which the
+  canonical glossary was promoted.
+- [`canonical-symbol-review-todo.md`](./canonical-symbol-review-todo.md)
+  — active point-by-point evaluation of the second external symbol review,
+  with migration blockers, mathematical audits, coverage checks, and the
+  glossary-promotion gate.
+- [`canonical-live-symbol-coverage.md`](./canonical-live-symbol-coverage.md)
+  — readable disposition dictionary and completed audit for every persistent
+  object used by the 62 live source results.
+- [`canonical-live-symbol-coverage.csv`](./canonical-live-symbol-coverage.csv)
+  — machine-checkable 62-row coverage matrix in exact live topological order,
+  classifying global, family-local, theorem-local/explicit, and historical-only
+  notation.
+- [`family-drafts/`](./family-drafts/)
+  — contained one-file-per-family theorem-drafting layer; integration into
+  the current monolithic canonical results file is explicitly deferred.
+- [`canonical-live-numbering-proposal.md`](./canonical-live-numbering-proposal.md)
+  — accepted nine-family file layout, `IA-R7`--`IA-R9` allocation, uniform
+  `.0` convention, and appended ranges for the six stable families.
 - [`canonical-symbol-lexical-inventory.csv`](./canonical-symbol-lexical-inventory.csv)
   — raw collision pressure measured across the exact 109 retained source
   sections.
@@ -253,8 +281,9 @@ The pilot, frozen-baseline theoretical disposition survey, and named low-rank
 post-baseline audit are complete. Their reviewed statements seed the
 explicitly partial theorem-facing file
 [`../ia-canonical-results.md`](../ia-canonical-results.md). Final family
-clustering, dependency-ordered numbering, and equation migration are now the
-next authorized consolidation stage.
+clustering, canonical symbol review, and dependency-ordered live numbering
+are complete. The exact historical-to-canonical symbol replacement map is
+the next authorized consolidation stage.
 
 ## Pilot Boundary
 
