@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import csv
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -8,27 +7,44 @@ IA = ROOT / "docs" / "research" / "integer-admissibility"
 WORKSPACE = IA / "canonical-results-consolidation"
 GLOSSARY = IA / "ia-canonical-symbol-glossary.md"
 RESULTS = IA / "ia-canonical-results.md"
-TOPOLOGY = WORKSPACE / "canonical-family-topology.csv"
 
 
-def test_glossary_covers_every_top_level_family() -> None:
+def test_glossary_covers_live_symbol_architecture() -> None:
     text = GLOSSARY.read_text(encoding="utf-8")
-    with TOPOLOGY.open(newline="", encoding="utf-8") as handle:
-        family_keys = [row["family_key"] for row in csv.DictReader(handle)]
+    required_sections = (
+        "## Coordinate Indices, Indeterminates, And Residues",
+        "## Row Arithmetic",
+        "## Word, Cylinder, Gap, Lift, And Carry Data",
+        "## Bridge And Coordinate Realizations",
+        "## Twisted Knight And Sheet Ambient Algebra",
+        "## Transfer Operators And Green Inverses",
+        "## Boundary Complexes And Source Polynomials",
+        "## Repayment Rings And Representatives",
+        "## Contracted Spans And Pin-Lift Data",
+        "## Prime-Local And Chord Data",
+        "## Mechanical Bounds And Complexity Statistics",
+        "## Family-Local Resolution Items",
+        "## Explicit No-Symbol Decisions",
+        "## Use And Migration Rules",
+    )
 
-    assert all(family_key in text for family_key in family_keys)
+    assert all(section in text for section in required_sections)
+    assert "canonical-live-symbol-coverage.md" in text
+    assert "exact 62-result classification" in text
 
 
 def test_collision_candidates_are_synchronized_project_wide() -> None:
     canonical = GLOSSARY.read_text(encoding="utf-8")
     audit = (WORKSPACE / "canonical-symbol-collision-audit.md").read_text(encoding="utf-8")
-    required = (
+    required_canonical = (
         r"\lambda_3",
         r"\Lambda_{n,u}",
         r"\mathcal L_{n,u}",
         r"\varepsilon_{n,u}",
         r"\bar\varepsilon_{n,u}",
         r"\boldsymbol\gamma",
+    )
+    historical_only = (
         r"\operatorname{wall}(j)",
         r"\operatorname{val}(i)",
         r"\operatorname{tquo}(j)",
@@ -40,8 +56,10 @@ def test_collision_candidates_are_synchronized_project_wide() -> None:
         r"\operatorname{xdet}(U,V)",
     )
 
-    assert all(symbol in canonical for symbol in required)
-    assert all(symbol in audit for symbol in required)
+    assert all(symbol in canonical for symbol in required_canonical)
+    assert all(symbol in audit for symbol in required_canonical)
+    assert all(symbol not in canonical for symbol in historical_only)
+    assert all(symbol in audit for symbol in historical_only)
     assert all(symbol in audit for symbol in distinct_base_candidates)
 
 

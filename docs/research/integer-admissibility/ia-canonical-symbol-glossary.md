@@ -1,189 +1,1100 @@
 # Integer Admissibility Canonical Symbol Glossary
 
-Date: 2026-07-25
+Date: 2026-07-26
 
-Status: draft canonical symbol inventory; collision set reopened for distinct-base evaluation; final theorem numbers remain unassigned
+Status: canonical live-symbol registry for the 62 addressable results in the nine live IA families; theorem-text migration remains pending
 
-This glossary governs new theorem-facing prose in `ia-canonical-results.md`. It is a canonical-meaning registry, not a provenance record. Historical aliases remain in [`symbol-glossary.md`](../symbol-glossary.md), source files, and the consolidation crosswalk.
+## Purpose And Scope
 
-Every symbol in the planned canonical spine must be either:
+This is the canonical notation registry for the 62 addressable results in the nine live IA families. It presents each mathematical object and definition before its notation so that the notation remains subordinate to mathematical meaning rather than historical spelling.
 
-1. reserved below for one persistent meaning;
-2. an explicitly scoped variant of a reserved symbol; or
-3. a theorem-local variable defined in the statement where it occurs.
+This promotion changes the canonical registry only. It does not migrate theorem statements, source result files, the project-wide glossary, equation labels, or result numbers. Historical aliases are included only as migration notes for the later exact replacement map. The 47 `IAH` results are outside its scope and retain source-local notation.
 
-A symbol absent from this glossary is not thereby available for a new persistent meaning. Check the project-wide glossary first.
+The governing rules are:
 
-## Coordinate Order
+1. one persistent base glyph denotes one semantic family;
+2. decorated forms share a base only when an explicit map, reindexing, factorization, or specialization relates them;
+3. secondary scalar invariants use descriptive operators when a new glyph would add no structure;
+4. standard expressions are preferred when a persistent alias is unnecessary;
+5. theorem-local variables remain local and cannot reuse a reserved persistent base in the same statement or proof block; and
+6. a symbol enters the global canonical glossary only when it is foundational shared scope or is referenced across multiple live canonical result families. Repeated use inside one `IA-Rk` family creates family-local notation, not another global canonical object.
 
-The canonical coordinate order is
+## Coordinate Indices, Indeterminates, And Residues
+
+### Coordinate Indices
+
+| Object | Definition or domain | Canonical notation |
+|---|---|---|
+| Physical phase | Element of $\mathbb Z/n\mathbb Z$ | $j$ |
+| Temporal odd-step or bridge phase | Element of $\mathbb Z/u\mathbb Z$ | $t$ |
+| Knight rank | Element of $\mathbb Z/u\mathbb Z$ after the canonical Knight permutation | $r$ |
+| Sheet index | Element of $\mathbb Z/d\mathbb Z$ | $s$ |
+| Contracted source or span index | Index in the ordered occupied-source set | $i$ |
+| Bridge superlevel | Positive height level in the layer decomposition | $h$ |
+| Rational prime | Prime divisor or theorem-local rational prime | $p$ |
+| Prime-power depth | Valuation depth, normally with $p^e\parallel D$ | $e$ |
+| Other theorem-local integers | Locally declared integers with explicit domains | $k,\ell,m$ |
+
+The letters $j,t,r,s,i,h,p,e$ are not interchangeable generic indices in canonical prose.
+
+The polynomial-coordinate namespace is fixed: $X$ is the coprime repayment indeterminate, $Y$ is the reduced Knight coordinate, and $S$ is the sheet coordinate. A theorem-local change of indeterminate must be explicit rather than inferred from context.
+
+### Residue, Reduction, And Coefficient Conventions
+
+For every positive integer $m$ and integer $x$, the scalar bracket
 
 ```math
-\text{physical phase}
-\longrightarrow
-\text{odd phase}
-\longrightarrow
-\text{temporal bridge order}
-\longrightarrow
-\text{Knight or sheet order}.
+[x]_m
+\in
+\{0,\ldots,m-1\}
 ```
 
-Decorations are retained only when they distinguish coordinate realizations of the same kind of object, such as Knight-order height $H_r^{\mathrm K}$, sheet carry $c_j^{\mathrm{sh}}$, or the contracted-span numerator $\mathbf N^{\mathrm{span}}$. Unrelated objects do not become distinct merely by receiving semantic superscripts; they receive different base symbols or descriptive operators. No cyclic reversal, rerooting, or coordinate permutation is implicit.
+denotes the unique least nonnegative residue congruent to $x$ modulo $m$.
 
-## Shared Row, Word, And Cycle Scope
+The centered representative is a distinct operator:
 
-These definitions precede every result family.
+```math
+\operatorname{cent}_m(x)
+:=
+\text{the unique }c\in\mathbb Z
+\text{ such that }
+c\equiv x\pmod m
+\text{ and }
+-\frac m2<c\le\frac m2.
+```
 
-| Symbol | Canonical meaning | Scope and coordinate | First defining family |
+For even $m$, the endpoint class is represented by $+m/2$, not $-m/2$. For odd $m$, this reduces to the usual symmetric interval $\{-(m-1)/2,\ldots,(m-1)/2\}$.
+
+These scalar conventions are distinct from polynomial notation. The expression $[F]_{P_i}$ denotes the unique degree-bounded representative of $F$ modulo the monic polynomial $P_i$; $[F]_{X^u=2}$ is the same reduction written by its defining relation; and $[X^r]F$ denotes coefficient extraction. None of these polynomial brackets is a scalar residue operator.
+
+## Row Arithmetic
+
+| Object | Mathematical definition | Canonical notation | Historical alias or disposition |
 |---|---|---|---|
-| $(n,u)$ | Row with length $n$ and one-count $u$ | Ordered rooted binary words; rotations remain distinct | Shared scope |
-| $z$ | Zero-step count $n-u$ | Row scalar; never a gap vector | Shared scope |
-| $d,n_0,u_0,z_0$ | Reduced-row data with $(n,u,z)=d(n_0,u_0,z_0)$ | Sheet decomposition | Shared scope |
-| $D$ | Row denominator $2^n-3^u$ | Positive throughout the canonical IA domain | Shared scope |
-| $\mathsf U,\mathsf V$ | Reduced powers $2^{n_0},3^{u_0}$ | Noncoprime sheet coordinates | Shared scope |
-| $D_0,S_d$ | Reduced determinant $\mathsf U-\mathsf V$ and cofactor $D/D_0$ | Noncoprime sheet coordinates | Shared scope |
-| $\lambda_3$ | Critical slope $\log_2 3$ | Row arithmetic | Shared scope |
-| $\Lambda_{n,u}$ | Expansion ratio $2^n/3^u$ | Row arithmetic; never the logarithmic form | Shared scope |
-| $\mathcal L_{n,u}$ | Logarithmic separation $n\log2-u\log3=\log\Lambda_{n,u}$ | Linear-form estimates | Shared scope |
-| $\varepsilon_{n,u}$ | Total row excess $n-u\lambda_3$ | Row arithmetic | Shared scope |
-| $\bar\varepsilon_{n,u}$ | Normalized excess $n/u-\lambda_3$ | Direct row-floor bounds | Direct row-floor family |
-| $w$ | Rooted parity word | Physical or explicitly declared block coordinate | Shared scope |
-| $[w]$ | Necklace of $w$ | Rotation class; never an obstruction class | Shared scope |
-| $\boldsymbol\gamma=(\gamma_t)_t$ | Odd-step zero-gap word | Odd-phase temporal order | IA-R2 |
-| $\rho(w),\rho_j(w)$ | Translation numerator and its phase-$j$ rotation | Physical rooted-word order | IA-R1 |
-| $\rho_{\min}([\boldsymbol\gamma])$ | Minimum rooted translation numerator | Rotation invariant | IA-R2 |
-| $x_{\mathrm{cyc}},X_j$ | Selected rational cycle coordinate and phase profile | Physical phase | IA-R1 |
+| Row | Length and odd-step count | $(n,u)$ | Retained |
+| Zero-step count | $z:=n-u$ | $z$ | Retained |
+| Sheet divisor and reduced row | $(n,u,z)=d(n_0,u_0,z_0)$ with $d=\gcd(n,u)$ | $d,n_0,u_0,z_0$ | Retained |
+| Full row determinant | $2^n-3^u$ | $D$ | Retained |
+| Reduced dyadic and ternary powers | $2^{n_0}$ and $3^{u_0}$ | $\mathsf U,\mathsf V$ | Retained; bare persistent $U,V$ are prohibited in the same sheet-theory block |
+| Reduced determinant | $\mathsf U-\mathsf V$ | $D_{\mathrm{red}}$ | $D_0$ |
+| Sheet cofactor determinant | $D/D_{\mathrm{red}}=\sum_{s=0}^{d-1}\mathsf U^s\mathsf V^{d-1-s}$ | $D_{\mathrm{cof}}$ | $S_d$ |
+| Determinant factorization | $D=D_{\mathrm{red}}D_{\mathrm{cof}}$ | No additional symbol | Explicit identity |
+| Universal Collatz slope | $\log_2 3$ | $\lambda_3$ | Retained |
+| Additive row separation | $n-u\lambda_3$ | $\varepsilon_{n,u}$ | Total row excess |
+| Multiplicative row expansion | $2^n/3^u=2^{\varepsilon_{n,u}}$ | $\Lambda_{n,u}$ | Retained |
+| Separation per odd step | $\varepsilon_{n,u}/u=n/u-\lambda_3$ | $\bar\varepsilon_{n,u}$ | Normalized row excess |
+| Natural-log separation | $n\log2-u\log3=(\log2)\varepsilon_{n,u}=\log\Lambda_{n,u}$ | No persistent symbol | Historical $\mathcal L_{n,u}$ becomes an explicitly defined theorem-local abbreviation when needed |
+| Per-odd-step expansion | $\Lambda_{n,u}^{1/u}=2^{\bar\varepsilon_{n,u}}$ | No persistent symbol | Historical bare $\eta$ retired |
+| Normalized determinant gap | $D/2^n=1-\Lambda_{n,u}^{-1}=1-2^{-\varepsilon_{n,u}}$ | No persistent symbol | Historical bare $\delta$ retired |
 
-## Stable IA-R1--IA-R6 Core
+## Word, Cylinder, Gap, Lift, And Carry Data
 
-| Symbol | Canonical meaning | Scope and coordinate | First defining family |
+For a rooted parity word $w=(w_j)_{j\in\mathbb Z/n\mathbb Z}$, use the branch maps $T_0(x)=x/2$ and $T_1(x)=(3x+1)/2$. Let $R=(R_j)_j$ be its canonical least parity-cylinder residue profile, let $X=(X_j)_j$ be its rational fixed-point profile, and define the canonical physical carry representative $\kappa=(\kappa_j)_j$ by
+
+```math
+R_{j+1}
+=
+T_{w_j}(R_j)
++
+\kappa_j2^{n-1}.
+```
+
+| Object | Mathematical definition | Canonical notation | Historical alias or disposition |
 |---|---|---|---|
-| $A_w$ | Physical cyclic branch operator | Physical phase | IA-R1 |
-| $\mathfrak o(w),\mathfrak c(w)$ | Cyclic obstruction class and invariant carry class | Cokernel of $A_w$; distinct from representatives | IA-R1 |
-| $M_w$ | Triangular branch monodromy | Rooted word | IA-R1 |
-| $\mathscr K_d$ | Twisted sheet Knight ring | Sheet order | IA-R1 |
-| $h$ | Transfer element $2S^cY^{z_0}-3$ | Local only after the Bézout pair $(c,k)$ is fixed | IA-R1 |
-| $\Psi_d$ | Temporal-to-sheet unimodular transform | Temporal bridge order to sheet order | IA-R1 |
-| $\mathscr K_{n,u}$ | Coprime Knight quotient | Coprime Knight order | IA-R1 |
-| $\mathcal B_{\boldsymbol\gamma}$ | Odd-phase physical operator | Odd-phase temporal order | IA-R1 |
-| $L=(L_t)$ | Legal canonical bridge height vector | Temporal bridge order | IA-R2 |
-| $a=(a_t)$ | Mechanical increment word | Odd-phase temporal order | IA-R2 |
-| $\mathcal G_a$ | Mechanical odd-phase Green operator | Temporal bridge order | IA-R2 |
-| $D_L,\Lambda_L$ | Diagonal bridge gauge and weighted bridge lattice | Bridge-gauge interface | IA-R2 |
-| $\mathfrak h_t$ | Lifted determinant height $nt-uj_t$ | Temporal bridge order | IA-R2 |
-| $H_r^{\mathrm K}(L)$ | Knight-order bridge height | Knight order; superscript required | IA-R2 |
-| $K(L),M(L)$ | Knight plateau rank and maximum bridge height | Knight order | IA-R2 |
-| $\partial_d$ | Split sheet boundary | Sheet order | IA-R2 |
-| $Q_L^\partial,\mathcal V_L$ | Canonical boundary polynomial and dense bridge representative | Knight polynomial order | IA-R2 |
-| $\mathcal P_L(Y)$ | Coprime Knight Laurent section | Coprime Knight order | IA-R2 |
-| $\mathcal T_d$ | Outer sheet-transfer operator | Sheet index order | IA-R3 |
-| $\mathbf r^{\mathrm{sh}},c_j^{\mathrm{sh}}$ | Integral sheet potential and sheet carry | Sheet index order; superscript required | IA-R3 |
-| $\chi_{\mathrm{sh}}(K)$ | Normalized reduced obstruction code | Reduced-block sheet coordinate | IA-R3 |
-| $B_Q,C_Q$ | Dyadic and ternary integral repayment quotients | Polynomial quotient coordinates | IA-R3 |
-| $W_2,W_3$ | Repayment Green inverses | Polynomial quotient coordinates | IA-R3 |
-| $Q_J$ | Legal cap endpoint circuit | Declared legal cap $J$ | IA-R3 |
-| $R_2(Q),R_3(Q)$ | Dyadic and ternary resultant norms | Polynomial arithmetic | IA-R3 |
-| $\mathcal C_{\mathrm{span}}(L)$ | Contracted span matrix | Contracted source order | IA-R5 |
-| $s_i,m_i,\nu_i,\alpha_i,y_i$ | Contracted span position, temporal length, zero count, binary exponent, and amplitude | Contracted source order | IA-R5 |
-| $\sigma_i$ | Span-start Knight exponent | Contracted source order to Knight order | IA-R5 |
-| $\mathbf N^{\mathrm{span}},\Theta_0^{\mathrm{span}}$ | Span numerator vector and scalar obstruction | Contracted span circuit | IA-R5 |
-| $\mu_i$ | CRT-minimal positive span amplitude | Contracted source order | IA-R5 |
-| $\mathcal N_i^{\mathrm{pin}},t_i,d_i^{\mathrm{pin}}$ | Pin modulus, lift correction, and pin defect | Contracted source order | IA-R5 |
-| $\Phi_i^{\mathrm{span}},W_i^{\mathrm{lift}}$ | Oriented span cost and pin-lift cost | Contracted source order | IA-R5 |
-| $\mathfrak G_0,\mathfrak L_1^{\mathrm{pin}}$ | Actual pin-base gap and first-lift lower bound | Span-pin budget | IA-R5 |
-| $j_k^{\mathrm{ch}},N_k^{\mathrm{ch}},\mathfrak D_k$ | Knight-chord step, exponent, and determinant | Coprime Knight order; the fraktur determinant is distinct from row denominator $D$ | IA-R6 |
-| $G_D(Q)$ | Distinguished repayment gcd | Prime-local repayment | IA-R6 |
-| $d_p$ | Distinguished Knight depth at $p$ | Prime-local repayment; never a position | IA-R6 |
-| $a_p,b_p$ | Capped dyadic and ternary resultant depths | Prime-local repayment | IA-R6 |
-| $\mathsf K_p,o_p^{\mathrm K}$ | Knight subgroup and its order | Finite-field Knight coordinate | IA-R6 |
-| $\overline\gamma_p$ | Knight unit modulo $p$ | Finite-field Knight coordinate | IA-R6 |
+| Rooted parity word and necklace | Binary rooted word and its cyclic rotation class | $w,[w]$ | Retained |
+| Temporal zero-gap word | $g_t$ is the number of zero steps following temporal odd step $t$; when the bridge coordinates below are declared, equivalently $g_t=a_t+L_t-L_{t+1}$ | $\mathbf g=(g_t)_{t\in\mathbb Z/u\mathbb Z}$ | $\boldsymbol\gamma=(\gamma_t)_t$ |
+| Physical lift coordinate | $\upsilon_j:=(X_j-R_j)/2^n$, so $X_j=R_j+2^n\upsilon_j$ | $\upsilon_j$ | Retained; historical closure gap is the derived value $-2\upsilon_j$ |
+| Canonical carry representative | The vector determined by the displayed parity-cylinder recurrence | $\kappa=(\kappa_j)_j$ | Concrete representative, not the cokernel class $\mathfrak c(w)$ |
+| Gap-compressed carry | $\kappa_{j_t}+\sum_{\ell=1}^{g_t}2^\ell\kappa_{j_t+\ell}$ across odd step $t$ and its following zero gap | $\widehat\kappa_t$ | Exact compression of $\kappa_j$, not a second carry class |
+| Translation numerator of a rooted word, bridge, or gap word | The established integral translation numerator evaluated on the declared rooted object; $\rho(L)$ is the numerator of the rooted word reconstructed from $L$ and is not rerooting-invariant | $\rho(w),\rho_j(w),\rho(L),\rho_i(\mathbf g)$ | $F(L),F_i(\mathbf g)$ migrate into the $\rho$-family after argument checks |
+| Exact binary cylinder pair | For a binary block $W$ of length $N$, the least entrance $\operatorname{ent}(W)\in[0,2^N)$ and endpoint $\operatorname{end}(W):=T_W(\operatorname{ent}(W))$ | $\operatorname{Cyl}(W):=(\operatorname{ent}(W),\operatorname{end}(W))$ | RBN-R1 family-local; historical $\mathcal C(W)=(R(W),H(W))$ is retired in live migration |
 
-IA-R4 introduces no additional persistent symbols: its generic cyclic coefficients, CRT residues, digit corrections, intervals, and finite-window bounds are theorem-local roles governed by the local-role table below.
+If $j_t$ is the physical position of temporal odd step $t$, then
 
-## New Families And Standalone Results
+```math
+j_{t+1}-j_t
+=
+1+a_t+L_t-L_{t+1}
+=
+g_t+1.
+```
 
-The family keys remain unnumbered. They are the stable semantic owners until final `IA-R*` assignment.
+Thus $g_t$ counts only the zero steps after odd step $t$, whereas the physical segment from odd phase $t$ to odd phase $t+1$ has length $g_t+1$. In particular, $g_t=0$ means $j_{t+1}=j_t+1$: the two odd phases are consecutive, and the intervening physical segment has length $1$.
 
-| Symbol | Canonical meaning | Scope and coordinate | First defining family |
+## Bridge And Coordinate Realizations
+
+| Object | Mathematical definition | Canonical notation | Historical alias |
 |---|---|---|---|
-| $M(n,u)$ | Fixed-row minimax ceiling | All rooted words on row $(n,u)$ | `new-family:direct-row-floor-bounds` |
-| $M_{u,z}$ | Mechanical trough numerator $Dm_A$ | Canonical AB root | `new-family:direct-row-floor-bounds` |
-| $m(w),m_A$ | Word floor and AB mechanical floor | Physical phase profile | `new-family:direct-row-floor-bounds` |
-| $X_{\mathrm{known}}$ | Imported verified-basin ceiling | External finite verification interface | `new-standalone:external-cycle-length-bound` |
-| $\mathcal C(W)=(\operatorname{ent}(W),\operatorname{end}(W))$ | Mixed-radix cylinder pair | Binary entrance and ternary endpoint coordinates | `new-family:rho-cylinder-christoffel` |
-| $\Xi(U,V)$ | Cross-determinant prefix numerator | Contact factorization | `new-family:rho-cylinder-christoffel` |
-| $\Omega(U,V)$ | Ordered fixed-point cross determinant | Ordered Christoffel word pair | `new-family:rho-cylinder-christoffel` |
-| $\eta_e^{\mathrm{band}}$ | First-loss band representative | Dyadic arithmetic band | `new-family:rho-cylinder-christoffel` |
-| $\chi_B,C_B$ | Mechanical Hensel carry quotient and continuation length | Binary cylinder depth $B$ | `new-family:rho-cylinder-christoffel` |
-| $\mathscr E(U;R)$ | Partial closure budget | Declared prefix $U$ and entrance $R$ | `new-family:rho-cylinder-christoffel` |
-| $\operatorname{wall}(j)$ | Mechanical wall/support position $\lfloor jn/u\rfloor$ | Sturmian support order | `new-family:sturmian-determinant` |
-| $\mathfrak g_j$ | Mechanical support gap $\operatorname{wall}(j+1)-\operatorname{wall}(j)$ | Sturmian support order | `new-family:sturmian-determinant` |
-| $U_{\mathrm{par}}/V_{\mathrm{par}}$ | Determinant parent | Parent-anchor coordinate | `new-family:sturmian-determinant` |
-| $\delta_\lambda$ | Local Farey slope gap | Declared rational approximation | `new-family:sturmian-determinant` |
-| $h_A(t),h_A^0(t),h_A^{\mathrm{cmp}}(t)$ | AB height, baseline clearance, and comparison height | Physical phase | `new-family:sturmian-determinant` |
-| $\varsigma_t$ | Centered-damage profile mismatch | Physical phase | `new-family:centered-damage-reset` |
-| $G_A^-(w)$ | Centered AB defect | Physical phase profile | `new-family:centered-damage-reset` |
-| $\operatorname{val}(i)$ | Physical phase of the $i$th run-skeleton valley | Run order to physical phase | `new-family:run-skeleton-endpoint-clearance` |
-| $\psi_i$ | Shifted positive valley coordinate | Run order | `new-family:run-skeleton-endpoint-clearance` |
-| $\Gamma_i,\mathfrak s_i$ | Run-pair multiplier and additive source | Run order | `new-family:run-skeleton-endpoint-clearance` |
-| $\widehat\Gamma_t,\widehat{\mathfrak s}_t$ | Reindexed run multiplier and source | Same run objects after rooting at the declared cut | `new-family:run-skeleton-endpoint-clearance` |
-| $s_Q,H_Q$ | Circuit support and coefficient height | Reduced repayment polynomial | `new-family:boundary-complexity-exclusion` |
-| $\ell_3(Q),\ell_2(Q)$ | Repayment zero spans | Knight and dual polynomial order respectively | `new-family:boundary-complexity-exclusion` |
-| $\mathcal M(P)$ | Multiplicative Mahler measure | Polynomial arithmetic | `new-family:boundary-complexity-exclusion` |
-| $I_p,W_p$ | Centered selector active cell and width | Selector phase $p$ | `new-family:selector-terminal-arithmetic` |
-| $\mathcal M_p$ | Selector harmful-middle interval | Selector phase $p$ | `new-family:selector-terminal-arithmetic` |
-| $\Pi_p$ | Selector odd modulus $3^{o_p}$ | Selector phase $p$ | `new-family:selector-terminal-arithmetic` |
-| $r_Q,\tau_p$ | Selector residue and backward offset | Selector phase $p$ | `new-family:selector-terminal-arithmetic` |
-| $\eta_m,\eta_m^\pm$ | Unsigned and signed terminal residues | Dyadic terminal depth $m$ | `new-family:selector-terminal-arithmetic` |
-| $a_t^{\mathrm{tr}},b_t^{\mathrm{tr}}$ | Selector transport coefficients | Selector transport order | `new-family:selector-terminal-arithmetic` |
+| Temporal canonical bridge | Legal bridge height vector in temporal order | $L=(L_t)_{t\in\mathbb Z/u\mathbb Z}$ | Retained |
+| Mechanical increment word | $\left\lfloor (t+1)z/u\right\rfloor-\left\lfloor tz/u\right\rfloor$ | $a=(a_t)_t$ | Retained |
+| Knight-ordered bridge | $L_r^{\mathrm K}:=L_{\pi(r)}$, where $\pi$ inverts $t\mapsto[tz]_u$ | $L_r^{\mathrm K}$ | $H_r^{\mathrm K}$ |
+| Rooted reduced bridge on sheet $s$ | The endpoint-marked path $(L_t^{[s]})_{0\le t\le u_0}$ with $L_0^{[s]}=L_{u_0}^{[s]}=0$ in the proved reduced-block decomposition domain | $L^{[s]}$ | $K^{(j)}$ |
+| Bridge height | $\max_tL_t=\max_rL_r^{\mathrm K}$ | $\operatorname{ht}(L)$ | $M(L)$ |
+| Linear Knight jump set | $\{r\in\{1,\ldots,u-1\}:L_r^{\mathrm K}\ne L_{r-1}^{\mathrm K}\}$ | $\operatorname{Jump}_{\mathrm K}^{\mathrm{lin}}(L)$ | Makes the plateau definition precise |
+| Linear Knight plateau count | $1+\#\operatorname{Jump}_{\mathrm K}^{\mathrm{lin}}(L)$ | $\operatorname{plat}_{\mathrm K}(L)$ | $K(L)$ |
+| Dyadic bridge-profile coefficient | $2^{\operatorname{ht}(L)-L_r^{\mathrm K}}$ | $v_r(L)$ | $d_r(L)$ |
+| Dense bridge-profile polynomial | $\sum_{r=0}^{u-1}v_r(L)X^{u-1-r}$ | $\mathcal V_L(X)$ | Retained and clarified |
+| Diagonal bridge gauge | $\operatorname{diag}(2^{L_0},\ldots,2^{L_{u-1}})$ | Use $\operatorname{diag}(2^L)$ directly | $D_L$ retired |
+| Weighted bridge lattice | $\operatorname{diag}(2^{-L})\mathbb Z^u=\{y\in\mathbb Q^u:2^{L_t}y_t\in\mathbb Z\ \forall t\}$ | $\operatorname{Lat}(L)$ | $\Lambda_L$ |
+| Mechanical rooted-loss weight | $2^{t+\lfloor tz/u\rfloor}3^{u-1-t}$ | $\omega_t$ | Retained and reserved for the rooted-loss weight family |
+| Rooted mechanical loss | $\sum_{h\ge1}2^{-h}\sum_{t:L_t\ge h}\omega_t$ | $\Delta_{\mathrm{mech}}^{\mathrm{root}}(L)$ | $\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)$; `mech` names the mechanical baseline rather than the narrower AB presentation |
 
-The architectural standalones `new-standalone:universal-loss-bound-counterfamily` and `new-standalone:span-pin-counterexample-certificate` introduce no persistent symbols. Their exact quantified families and certificate fields remain theorem-local.
+The full bridge-profile vector is
 
-## Explicitly Local Roles
+```math
+\mathbf v(L)
+:=
+\left(
+v_0(L),\ldots,v_{u-1}(L)
+\right).
+```
 
-The following symbols may recur only after a statement defines their local role. Their reuse does not create a canonical identity.
+The rooted mechanical loss is one row-parametric functional, not separate full-row and reduced-row objects. On a declared row $(n_\ast,u_\ast)$ with $z_\ast=n_\ast-u_\ast$, define
 
-| Local symbols | Permitted roles | Required qualification |
-|---|---|---|
-| $i,j,k,r,s,t,p,q$ | Indices, phases, residues, or local integers | State the index set or modulus |
-| $A_i,B_i,A,B,C$ | Generic cyclic coefficients, products, or a local matrix | Do not identify them with $A_w$, mechanical numerators, or a canonical family object |
-| $P,Q,U,V,W$ | Local polynomials, words, products, or potentials | Use the decorated canonical forms when the object persists beyond one statement |
-| $x,y,v,\mathbf q,\boldsymbol\delta$ | Local coordinates, solutions, sources, or defects | Declare coordinate order |
-| $\alpha,\beta,\epsilon,\eta,\kappa,\mu,\nu$ | Local constants or proof parameters | Bare $\epsilon$ is never row excess; bare $\kappa$ is never a persistent carry family |
-| $I,J,E$ | Local intervals, cap sets, or sheet subsets | Define endpoints or ambient set |
-| $L,M,N,H,K$ | Local bounds or finite parameters | Never replace $\mathcal L_{n,u}$, $M(L)$, $M(n,u)$, $H_r^{\mathrm K}$, or $K(L)$ |
-| $\operatorname{tquo}(j)$ | Triangular parity-cylinder quotient | The descriptive operator is required in canonical prose |
-| $R_j$ | Least binary cylinder residue of a rooted word | A phase-indexed instance of the entrance-residue family; do not use for generic responses |
+```math
+\Delta_{\mathrm{mech}}^{\mathrm{root}}
+(L;n_\ast,u_\ast)
+:=
+\sum_{t=0}^{u_\ast-1}
+2^{t+\lfloor tz_\ast/u_\ast\rfloor}
+3^{u_\ast-1-t}
+\left(1-2^{-L_t}\right).
+```
 
-## Provisional Collision Resolutions
+When one row is in scope, suppress the row arguments and write $\Delta_{\mathrm{mech}}^{\mathrm{root}}(L)$. When the full row and reduced row occur together, write the arguments explicitly; in particular, the reduced evaluation is $\Delta_{\mathrm{mech}}^{\mathrm{root}}(L^{[s]};n_0,u_0)$.
 
-The authoritative active evaluation is [`canonical-symbol-collision-audit.md`](./canonical-results-consolidation/canonical-symbol-collision-audit.md). The table below is provisional and must be replaced from that audit before this glossary is marked complete.
+The type convention for a reduced block is fixed. The symbol $L^{[s]}$ always denotes the rooted path with indices $0\le t\le u_0$, including its repeated terminal endpoint. Every cyclic operator, coefficient vector, maximum, and weighted sum uses the restriction
 
-| Collision | Canonical resolution |
-|---|---|
-| Bare $\lambda$ used for $\log_2 3$, $2^n/3^u$, and local affine factors | Use $\lambda_3$, $\Lambda_{n,u}$, and an explicitly local decorated factor respectively. |
-| Bare $\Lambda$ used for the row ratio and logarithmic form | Use $\Lambda_{n,u}$ for the ratio and $\mathcal L_{n,u}$ for its logarithm. |
-| $\epsilon$ or $\varepsilon$ used for normalized and total row excess | Use $\varepsilon_{n,u}$ for total excess, $\bar\varepsilon_{n,u}$ for normalized excess, and $\epsilon$ only locally. |
-| $\gamma$ used as a scalar Knight unit, a zero-gap vector, and a run multiplier | Use scalar $\gamma$ only after a coprime Bézout definition, bold $\boldsymbol\gamma$ for the zero-gap word, and capital $\Gamma_i$ or $\widehat\Gamma_t$ for run multipliers. These are different base glyphs, not superscript variants. |
-| $q_j$ used for a mechanical support position, run valley, triangular quotient, and local comparison coordinate | Use $\operatorname{wall}(j)$, $\operatorname{val}(i)$, and $\operatorname{tquo}(j)$. Comparison coordinates remain theorem-local and must use another letter when one of these objects occurs. |
-| $H$ used for Knight height, cylinder endpoint, run source, and local caps | Retain $H_r^{\mathrm K}$ only because it is explicitly the bridge height in Knight coordinates; use $\operatorname{end}(W)$ for cylinder endpoints and $\mathfrak s_i$ for run sources. Bare $H$ is local only. |
-| $M$ used for bridge height, row minimax, trough numerator, orbit ceiling, and Mahler measure | Use $M(L)$, $M(n,u)$, $M_{u,z}$, $M_{n,u}^{\mathrm{orb}}$, and $\mathcal M(P)$. |
-| $A_i$ used for a mechanical rooted numerator, contracted exponent, and generic circuit coefficient | The canonical mechanical numerator retains $A_i$ only in its defining family; contracted exponents use $\alpha_i$; generic $A_i$ is explicitly local. |
-| $C$ used for the Collatz map, a cyclic matrix, cylinder continuation, and atlas cells | Use $T$ for branch maps, local $C$ only inside a statement, $C_B$ for continuation, and $\mathcal C_i$ for atlas cells. |
-| $D$ used for the row denominator and chord or local determinants | Reserve $D$ for $2^n-3^u$; use $\mathfrak D_k$ for the canonical chord determinant and another locally defined glyph for unrelated determinants. |
-| $d_p$ used for mechanical positions and prime depth | Use $\operatorname{pos}(p)$ or $\operatorname{wall}(p)$ for positions and reserve $d_p$ for distinguished Knight depth. |
-| $R$ and $H$ used for cylinder residues and endpoints beside unrelated responses and heights | Use $\operatorname{ent}(W)$ and $\operatorname{end}(W)$ for the persistent cylinder pair. Retain phase-indexed $R_j$ only as an established instance of the same entrance-residue concept. |
-| $\rho$ used for translation numerators and a per-step expansion ratio | Reserve $\rho$ for translation numerators; use $\Lambda_{n,u}^{1/u}$ for per-step expansion. |
-| $L$ used for a bridge, lattice, logarithmic separation, and local interval length | Use $L$ for the declared bridge, $\Lambda_L$ for its lattice, $\mathcal L_{n,u}$ for logarithmic separation, and decorate local lengths when ambiguity is possible. |
+```math
+\left(L_t^{[s]}\right)_{0\le t<u_0}
+```
 
-## Admission Rule
+unless the endpoint is explicitly displayed. The value $L_{u_0}^{[s]}=L_0^{[s]}=0$ certifies closure and legal concatenation; it is not an additional cyclic coordinate.
 
-Before a final theorem or decimal child is numbered:
+## Twisted Knight And Sheet Ambient Algebra
 
-1. every persistent symbol in its statement must occur exactly once in the canonical tables above;
-2. every other symbol must be defined locally with its coordinate order or domain;
-3. no historical alias may be introduced into canonical prose;
-4. a new persistent symbol requires a collision check against both this file and the project-wide glossary, and an unrelated collision must be resolved with a different base glyph or descriptive operator rather than a semantic superscript; and
-5. a source theorem whose notation conflicts with this glossary is translated in provenance rather than copied verbatim.
+Choose $c,k\in\mathbb Z$ with
 
-The later equation-label migration and result-numbering pass may change labels, but it must not change these semantic symbol assignments without reopening this audit.
+```math
+cu_0+kz_0=1.
+```
+
+The all-row twisted sheet Knight ring is
+
+```math
+\mathscr K_d
+=
+\mathbb Z[S,S^{-1},Y]\big/(S^d-1,\;Y^{u_0}-2S^k).
+```
+
+It is free of rank $du_0=u$ as an abelian group, with basis $S^sY^r$ for $0\le s<d$ and $0\le r<u_0$. For $0\le t<u$, define
+
+```math
+\lambda_t=\left\lfloor\frac{tz_0}{u_0}\right\rfloor,
+\qquad
+\bar r_t=tz_0-u_0\lambda_t,
+\qquad
+s_t\equiv-ct-k\lambda_t\pmod d,
+```
+
+and
+
+```math
+e_t=S^{s_t}Y^{u_0-1-\bar r_t}.
+```
+
+The elements $e_t$ permute the monomial basis, so the temporal-to-sheet coordinate transform
+
+```math
+\Psi_d:\mathbb Z^u\overset{\sim}{\longrightarrow}\mathscr K_d,
+\qquad
+\Psi_d(v)=\sum_{t=0}^{u-1}v_te_t,
+```
+
+is a unimodular abelian-group isomorphism.
+
+Define the sheet and coprime transfer factors before forming their quotients:
+
+```math
+f_d:=2S^cY^{z_0}-3\in\mathscr K_d,
+\qquad
+f_1:=2Y^z-3\in\mathscr K_1.
+```
+
+The two coprime objects have different types and both remain canonical. When $d=1$,
+
+```math
+\mathscr K_1
+=
+\mathbb Z[Y,Y^{-1}]/(Y^u-2)
+```
+
+is the ambient Laurent ring on which multiplication by the coprime transfer factor acts. The finite arithmetic Knight quotient is
+
+```math
+\mathscr K_{n,u}
+:=
+\mathbb Z[Y,Y^{-1}]/(Y^u-2,Y^n-3)
+\cong
+\mathscr K_1/(f_1)
+\cong
+\mathbb Z/D\mathbb Z,
+```
+
+because $Y^n-3\equiv2Y^z-3=f_1\pmod{Y^u-2}$. Thus $\mathscr K_1$ is not an alias for $\mathscr K_{n,u}$: the first is the ambient rank-$u$ ring and the second is its finite transfer quotient.
+
+| Object | Mathematical definition | Canonical notation | Historical alias or disposition |
+|---|---|---|---|
+| Twisted sheet Knight ring | $\mathbb Z[S,S^{-1},Y]/(S^d-1,Y^{u_0}-2S^k)$ after choosing $cu_0+kz_0=1$ | $\mathscr K_d$ | Retained |
+| Temporal-to-sheet transform | $\Psi_d(v)=\sum_{t=0}^{u-1}v_tS^{s_t}Y^{u_0-1-\bar r_t}$ with $\lambda_t,\bar r_t,s_t$ as above | $\Psi_d$ | Retained |
+| Coprime ambient Knight ring | $\mathbb Z[Y,Y^{-1}]/(Y^u-2)$ | $\mathscr K_1$ | The $d=1$ specialization of $\mathscr K_d$ |
+| Coprime arithmetic Knight quotient | $\mathbb Z[Y,Y^{-1}]/(Y^u-2,Y^n-3)\cong\mathscr K_1/(f_1)\cong\mathbb Z/D\mathbb Z$ | $\mathscr K_{n,u}$ | Retained as distinct from $\mathscr K_1$ |
+
+### Transfer Elements And Sheet Defect
+
+| Object | Mathematical definition | Canonical notation | Historical alias or disposition |
+|---|---|---|---|
+| Transfer factor in the sheet Knight ring | $2S^cY^{z_0}-3\in\mathscr K_d$ | $f_d$ | $h$ |
+| Coprime transfer factor | $2Y^z-3$ | $f_1$ | Coprime specialization of $f_d$ |
+| Coprime dyadic modulus polynomial | $X^u-2$ | $P_2(X)$ | Historical local $f$ |
+| Sheet-defect polynomial | $\sum_{s=0}^{d-1}\delta_s^{\mathrm{sh}}S^{-s}$, where $\delta_s^{\mathrm{sh}}$ is the reduced block-loss defect relative to the declared common baseline | $\delta^{\mathrm{sh}}(S)$ | Historical positive-power polynomial transported into the outer sheet orientation $S=\mathsf V/\mathsf U$ |
+
+The sheet defect vector is
+
+```math
+\boldsymbol\delta^{\mathrm{sh}}
+:=
+\left(
+\delta_s^{\mathrm{sh}}
+\right)_{s\in\mathbb Z/d\mathbb Z}.
+```
+
+IA-R3 abbreviates this vector to $\boldsymbol\delta$ once sheet scope is declared. The orientation checksum against CRF-R48 is
+
+```math
+\Theta
+\left(
+\boldsymbol\delta^{\mathrm{sh}}
+\right)
+:=
+\sum_{s=0}^{d-1}
+\mathsf U^s
+\mathsf V^{d-1-s}
+\delta_s^{\mathrm{sh}}
+=
+\mathsf V^{d-1}
+\delta^{\mathrm{sh}}
+\left(
+\frac{\mathsf V}{\mathsf U}
+\right).
+```
+
+Thus the inverse exponents are forced by the outer factor $\mathsf U S-\mathsf V$, whose distinguished value is $S=\mathsf V/\mathsf U$. For $d=3$,
+
+```math
+\mathsf V^2
+\left[
+\delta_0^{\mathrm{sh}}
++
+\delta_1^{\mathrm{sh}}S^{-1}
++
+\delta_2^{\mathrm{sh}}S^{-2}
+\right]_{S=\mathsf V/\mathsf U}
+=
+\delta_0^{\mathrm{sh}}\mathsf V^2
++
+\delta_1^{\mathrm{sh}}\mathsf U\mathsf V
++
+\delta_2^{\mathrm{sh}}\mathsf U^2.
+```
+
+This is the same weighting as the positive-power CRF polynomial evaluated at $\mathsf U/\mathsf V$; no defect-index reversal is present.
+
+## Transfer Operators And Green Inverses
+
+### Forward Transfer Operators
+
+All members of this table are connected by proved elimination, gauge transport, unimodular intertwining, or exact factorization and therefore share the base $\mathsf A$.
+
+| Object | Mathematical definition | Canonical notation | Historical alias |
+|---|---|---|---|
+| Physical cyclic branch transfer | $(\mathsf A_w^{\mathrm{ph}}v)_j:=2v_{j+1}-3^{w_j}v_j$ on $\mathbb Z^n$ | $\mathsf A_w^{\mathrm{ph}}$ | $A_w$ |
+| Odd-phase zero-gap transfer | $(\mathsf A_{\mathbf g}^{\mathrm{odd}}x)_t:=2^{g_t+1}x_{t+1}-3x_t$ on $\mathbb Z^u$ | $\mathsf A_{\mathbf g}^{\mathrm{odd}}$ | $\mathcal B_{\boldsymbol\gamma}$ |
+| Mechanical bridge transfer | $(\mathsf A_a^{\mathrm{br}}y)_t:=2^{a_t+1}y_{t+1}-3y_t$ | $\mathsf A_a^{\mathrm{br}}$ | $\mathcal G_a$ |
+| Ring transfer | Multiplication by $f_d$ on $\mathscr K_d$ | $\mathsf A_{f_d}^{\mathrm{ring}}:=m_{f_d}$ | $m_h$ |
+| Outer sheet transfer | $(\mathsf A_d^{\mathrm{out}}\mathbf r)_s:=\mathsf U r_{s+1}-\mathsf V r_s$ on $\mathbb Z^d$ | $\mathsf A_d^{\mathrm{out}}$ | $\mathcal T_d$ |
+
+### Obstruction And Carry Classes
+
+For the physical operator $\mathsf A_w^{\mathrm{ph}}$, let $\mathbf w=(w_0,\ldots,w_{n-1})^{\mathsf T}$. The concrete residue and carry profiles defined above satisfy
+
+```math
+\mathsf A_w^{\mathrm{ph}}R
+=
+\mathbf w+2^n\kappa.
+```
+
+The foundational lift-independent classes are
+
+```math
+\mathfrak o(w):=[\mathbf w],
+\qquad
+\mathfrak c(w):=[\kappa]
+\quad\text{in}\quad
+\operatorname{coker}\mathsf A_w^{\mathrm{ph}},
+```
+
+and satisfy
+
+```math
+\mathfrak o(w)=-2^n\mathfrak c(w),
+\qquad
+\mathfrak o(w)=0
+\Longleftrightarrow
+\mathfrak c(w)=0
+\Longleftrightarrow
+D\mid\rho(w).
+```
+
+| Object | Mathematical definition | Canonical notation | Historical alias or disposition |
+|---|---|---|---|
+| Cyclic obstruction class | $[\mathbf w]\in\operatorname{coker}\mathsf A_w^{\mathrm{ph}}$ | $\mathfrak o(w)$ | Retained as foundational shared IA-R1 notation |
+| Lift-independent carry class | $[\kappa]\in\operatorname{coker}\mathsf A_w^{\mathrm{ph}}$ | $\mathfrak c(w)$ | Retained as foundational shared IA-R1 notation |
+
+### Genuine Green Operators
+
+The base $\mathsf G$ is reserved exclusively for rational source-to-response inverse operators. Integral cofactors such as $W,W^{(2)},W^{(3)}$ are not Green operators.
+
+| Object | Mathematical definition | Canonical notation | Historical alias or disposition |
+|---|---|---|---|
+| Mechanical bridge Green operator | $(\mathsf A_a^{\mathrm{br}}\otimes\mathbb Q)^{-1}$ | $\mathsf G_a^{\mathrm{br}}$ | $\mathcal G_a^{-1}$ |
+| Mechanical response vector | $\sum_{h\ge1}2^{-h}\mathsf G_a^{\mathrm{br}}\mathbf1_{\{L\ge h\}}$ | No persistent symbol proposed | Historical $Z$ retired |
+| Point-source response at temporal phase $t$ | $\frac12\mathsf G_a^{\mathrm{br}}e_t$ | No persistent symbol proposed | Historical $Z^{(p)}$ retired; $p$ is reserved for primes |
+
+### IA-R3 Integral Cofactor Factorization
+
+The following integral cofactor elements are local to IA-R3:
+
+```math
+W_{\mathrm{in}}
+:=
+\sum_{r=0}^{u_0-1}
+3^{u_0-1-r}
+\left(
+2S^cY^{z_0}
+\right)^r,
+```
+
+```math
+W_{\mathrm{out}}
+:=
+\sum_{\ell=0}^{d-1}
+(\mathsf U S)^\ell
+\mathsf V^{d-1-\ell},
+\qquad
+W:=W_{\mathrm{in}}W_{\mathrm{out}}.
+```
+
+Their exact inner--outer factorization is
+
+```math
+f_dW_{\mathrm{in}}
+=
+\mathsf U S-\mathsf V,
+\qquad
+(\mathsf U S-\mathsf V)W_{\mathrm{out}}
+=
+D,
+\qquad
+f_dW=D.
+```
+
+These three names are retained because they identify the inner reduction, outer sheet cofactor, and total repayment cofactor separately inside IA-R3. They do not enter the global canonical glossary: IA-R1 defines the ring transfer and its cokernel but does not use these cofactor elements.
+
+The cofactors are integral Green numerators, not Green operators. The associated rational inverses are written directly as
+
+```math
+\left(
+\mathsf A_{f_d}^{\mathrm{ring}}\otimes\mathbb Q
+\right)^{-1}
+=
+\frac1D m_W,
+\qquad
+\left(
+\mathsf A_d^{\mathrm{out}}\otimes\mathbb Q
+\right)^{-1}
+=
+\frac1D m_{W_{\mathrm{out}}}.
+```
+
+No persistent $\mathsf G$ aliases are assigned to these IA-R3-local transported inverses.
+
+## Boundary Complexes And Source Polynomials
+
+Persistent capital $Q$ is reserved for source, boundary, or cap polynomials in the canonical circuit-polynomial family.
+
+| Object | Mathematical definition | Canonical notation | Historical alias |
+|---|---|---|---|
+| Twisted Knight boundary map | $\partial^{\mathrm K}v:=(2v_0-v_{u-1})+\sum_{r=1}^{u-1}(v_r-v_{r-1})X^{u-r}$ | $\partial^{\mathrm K}$ | $\partial_u$ |
+| Canonical bridge boundary polynomial | $\partial^{\mathrm K}\mathbf v(L)$ | $Q_L^{\mathrm K}$ | $Q_L^\partial$ |
+| Sheet boundary inclusion | $\xi\mapsto((Y-1)\xi,(S-1)\xi)$ for $\xi\in\mathscr K_d$ | $\partial_0^{\mathrm{sh}}$ | Historical $\partial_d$ |
+| Sheet compatibility map | $(Q_Y,Q_S)\mapsto(S-1)Q_Y-(Y-1)Q_S$ | $\partial_1^{\mathrm{sh}}$ | Historical compatibility $\delta$ |
+| Height-one cap bridge | $(L_J)_r^{\mathrm K}:=\mathbf1_J(r)$ | $L_J$ | Clarified |
+| Cap boundary polynomial | $[X^{B-u}Q_{L_J}^{\mathrm K}]_{X^u=2}$, where $B:=1+\max J$ | $Q_J^{\mathrm K}$ | $Q_J$ |
+| Reciprocal cap boundary | $X^BQ_J^{\mathrm K}(X^{-1})=1-(1-X)\sum_{r\in J}X^r$ | $\widetilde Q_J^{\mathrm K}$ | $P_J$ |
+
+The cap orientation has the following one-interval checksum. For
+
+```math
+J=[a,b]\subseteq\{1,\ldots,u-1\},
+\qquad
+B=b+1,
+```
+
+one has
+
+```math
+\partial^{\mathrm K}\mathbf1_J
+=
+X^{u-a}-X^{u-B},
+\qquad
+Q_{L_J}^{\mathrm K}
+=
+2-X^{u-a}+X^{u-B}.
+```
+
+Therefore
+
+```math
+Q_J^{\mathrm K}(X)
+=
+\left[
+X^{B-u}Q_{L_J}^{\mathrm K}
+\right]_{X^u=2}
+=
+1-X^{B-a}+X^B,
+```
+
+and its reciprocal representative is
+
+```math
+\widetilde Q_J^{\mathrm K}(X)
+=
+X^BQ_J^{\mathrm K}(X^{-1})
+=
+1-X^a+X^B.
+```
+
+The first polynomial is exactly the live CRF one-interval orientation $X^{b+1}-X^{b+1-a}+1$. More generally, for $J=\bigsqcup_\nu[a_\nu,b_\nu]$,
+
+```math
+Q_J^{\mathrm K}(X)
+=
+X^B
+-
+\sum_\nu X^{B-a_\nu}
++
+\sum_\nu X^{B-b_\nu-1},
+```
+
+which agrees with CRF-R51 and specializes to the retained RBN two-interval cap. The reciprocal identity agrees with RBN-R12b.
+
+The sheet boundary maps form the split exact sequence
+
+```math
+0
+\longrightarrow
+\mathscr K_d
+\xrightarrow{\partial_0^{\mathrm{sh}}}
+\mathscr K_d^2
+\xrightarrow{\partial_1^{\mathrm{sh}}}
+\mathscr K_d
+\longrightarrow
+0,
+```
+
+with
+
+```math
+\partial_0^{\mathrm{sh}}\xi
+=
+((Y-1)\xi,(S-1)\xi),
+\qquad
+\partial_1^{\mathrm{sh}}(Q_Y,Q_S)
+=
+(S-1)Q_Y-(Y-1)Q_S.
+```
+
+For $m\in\mathbb Z$, let $J_m(X):=(X^m-1)/(X-1)\in\mathbb Z[X,X^{-1}]$. With
+
+```math
+J_Y:=J_{u_0}(Y)=1+Y+\cdots+Y^{u_0-1},
+\qquad
+J_S:=J_k(S),
+```
+
+the contracting identity is
+
+```math
+J_Y(Y-1)-2J_S(S-1)=1.
+```
+
+## Repayment Rings And Representatives
+
+| Object | Mathematical definition | Canonical notation | Historical alias |
+|---|---|---|---|
+| Dyadic quotient ring and modulus | $\mathbb Z[X]/(P_2)$ with $P_2(X):=X^u-2$ | Use $\mathbb Z[X]/(P_2)$ directly; retain $P_2$ | Ring alias $\mathscr A_2$ retired; modulus formerly denoted locally by $f$ |
+| Ternary quotient ring and modulus | $\mathbb Z[X]/(P_3)$ with $P_3(X):=X^n-3$ | Use $\mathbb Z[X]/(P_3)$ directly; retain $P_3$ | Ring alias $\mathscr A_3$ retired |
+| Dyadic scaled-inverse cofactor | $\sum_{r=0}^{u-1}3^{u-1-r}(2X^z)^r$ | $W^{(2)}$ | $W_2$ |
+| Ternary scaled-inverse cofactor | $\sum_{j=0}^{n-1}2^{n-1-j}X^{uj}$ | $W^{(3)}$ | $W_3$ |
+| Dyadic repayment Green map | $D^{-1}m_{W^{(2)}}$ on $(\mathbb Z[X]/(P_2))\otimes\mathbb Q$ | $\mathsf G_{f_1}^{(2)}$ | $W_2$ was historically called a Green inverse |
+| Ternary repayment Green map | $-D^{-1}m_{W^{(3)}}$ on $(\mathbb Z[X]/(P_3))\otimes\mathbb Q$ | $\mathsf G_{P_2}^{(3)}$ | $W_3$ was historically called a Green inverse |
+| Dyadic rational repayment representative | $\mathsf G_{f_1}^{(2)}Q=D^{-1}[QW^{(2)}]_{P_2}$ | $\beta_Q^{(2)}$ | $B_Q$ |
+| Ternary rational repayment representative | $\mathsf G_{P_2}^{(3)}Q=-D^{-1}[QW^{(3)}]_{P_3}$ | $\beta_Q^{(3)}$ | $C_Q$ |
+| Dyadic repayment coefficient vector | $\boldsymbol\beta^{(2)}[Q]_r:=[X^r]\beta_Q^{(2)}$ for $0\le r<u$ | $\boldsymbol\beta^{(2)}[Q]\in\mathbb Q^u$ | Knight-coordinate coefficient vector |
+| Ternary repayment coefficient vector | $\boldsymbol\beta^{(3)}[Q]_j:=[X^j]\beta_Q^{(3)}$ for $0\le j<n$ | $\boldsymbol\beta^{(3)}[Q]\in\mathbb Q^n$ | Physical-length coefficient vector |
+| Dyadic resultant | $\operatorname{Res}(Q,P_2)$ | $\operatorname{Res}_2(Q)$ | $R_2(Q)$ |
+| Ternary resultant | $\operatorname{Res}(Q,P_3)$ | $\operatorname{Res}_3(Q)$ | $R_3(Q)$ |
+
+No persistent glyph is assigned to either repayment quotient ring. The modulus names already make the direct expressions $\mathbb Z[X]/(P_2)$ and $\mathbb Z[X]/(P_3)$ short and type-complete, while avoiding collisions with the reserved transfer base $\mathsf A$, physical-residue base $R$, and Knight-ring base $\mathscr K$.
+
+The two Green maps intentionally invert different elements. In the dyadic quotient, put $f_1(X):=2X^z-3$. Then
+
+```math
+f_1W^{(2)}
+=
+D
+\quad\text{in}\quad
+\mathbb Z[X]/(P_2),
+```
+
+so
+
+```math
+\mathsf G_{f_1}^{(2)}
+=
+\frac1D m_{W^{(2)}}.
+```
+
+In the ternary quotient,
+
+```math
+P_2W^{(3)}
+=
+-D
+\quad\text{in}\quad
+\mathbb Z[X]/(P_3),
+```
+
+so the minus sign is required:
+
+```math
+\mathsf G_{P_2}^{(3)}
+=
+-\frac1D m_{W^{(3)}}.
+```
+
+Thus the superscripts $(2)$ and $(3)$ identify the dyadic and ternary quotient interfaces; they do not claim that the same element is inverted in both rings.
+
+The polynomial representatives and their coefficient vectors have different types. In particular,
+
+```math
+\beta_Q^{(2)}
+=
+\sum_{r=0}^{u-1}
+\boldsymbol\beta^{(2)}[Q]_rX^r,
+\qquad
+\beta_Q^{(3)}
+=
+\sum_{j=0}^{n-1}
+\boldsymbol\beta^{(3)}[Q]_jX^j.
+```
+
+No component notation with a temporal subscript is implicit.
+
+## Contracted Spans And Pin-Lift Data
+
+### Contracted Sources And Spans
+
+For a Knight-boundary source polynomial $Q$, define the Knight rank associated with temporal phase $t$ by
+
+```math
+r_t:=[tz]_u\in\{0,\ldots,u-1\},
+```
+
+and define its coefficient in temporal order by
+
+```math
+q_t:=[X^{r_t}]Q.
+```
+
+Thus $[X^{r_t}]Q$ means the coefficient of $X^{r_t}$ in $Q$; $r_t$ is the canonical temporal-to-Knight permutation, not an informal expression “$tz$ mod $u$.”
+
+| Object | Mathematical definition | Canonical notation | Historical alias |
+|---|---|---|---|
+| Occupied temporal source set | $\{t\in\{0,\ldots,u-1\}:q_t\ne0\}$ | $\operatorname{Src}(Q)$ | Replaces prose-only enumeration |
+| Number of occupied sources | $\#\operatorname{Src}(Q)$ | Use the cardinality expression directly | Proposed $\operatorname{nsrc}(Q)$ rejected as an unhelpful alias |
+| Ordered occupied temporal source | Increasing enumeration $0\le t_1^\star<\cdots<t_{\#\operatorname{Src}(Q)}^\star<u$, extended by $t_{\#\operatorname{Src}(Q)+1}^\star=t_1^\star+u$ | $t_i^\star$ | $s_i$ |
+| Corresponding Knight source coordinate | $[zt_i^\star]_u$ | $r_i^\star$ | $\sigma_i$ |
+| Span odd-step count | $t_{i+1}^\star-t_i^\star$ | $\ell_i$ | $m_i$ |
+| Span zero-step count | $\sum_{t=t_i^\star}^{t_{i+1}^\star-1}a_t$ | $z_i$ | $\nu_i$ |
+| Span physical length | $\ell_i+z_i$ | $n_i^{\mathrm{sp}}$ | $\alpha_i$ |
+| Primitive repayment amplitude | $\boldsymbol\beta^{(2)}[Q]_{r_i^\star}/3^{\ell_i-1}$ | $y_i$ | Undefined historical temporal-component alias retired |
+| Contracted span transfer matrix | Cyclic matrix defined by $(\mathcal C_{\mathrm{span}}\mathbf y)_i:=2^{n_i^{\mathrm{sp}}}y_i-3^{\ell_{i+1}}y_{i+1}$ | $\mathcal C_{\mathrm{span}}$ | Retained as the shared IA-R5/IA-R6 interface |
+
+When repeated endpoint subscripts would make a proof unreadable, that proof may set the theorem-local integer $m:=\#\operatorname{Src}(Q)$. This does not create another persistent source-count symbol.
+
+The transport from the polynomial coefficient vector to temporal source order is explicit:
+
+```math
+\beta_t^{\mathrm{temp}}[Q]
+:=
+\boldsymbol\beta^{(2)}[Q]_{r_t},
+\qquad
+r_t=[zt]_u.
+```
+
+This theorem-local abbreviation may be used only after it is declared. At an occupied temporal source $t_i^\star$,
+
+```math
+y_i
+=
+\frac{
+\boldsymbol\beta^{(2)}[Q]_{r_i^\star}
+}{
+3^{\ell_i-1}
+},
+\qquad
+r_i^\star=[zt_i^\star]_u.
+```
+
+Thus $t_i^\star$ indexes the temporal source and $r_i^\star$ indexes the corresponding coefficient of the dyadic repayment polynomial.
+
+### CRT Pins And Correction Circuit
+
+| Object | Mathematical definition | Canonical notation | Historical alias |
+|---|---|---|---|
+| Adjacent CRT pin modulus | $2^{n_{i-1}^{\mathrm{sp}}}3^{\ell_{i+1}}$ | $\mathcal N_i^{\mathrm{pin}}$ | Retained with strict modulus-family reservation |
+| Refined window modulus | $\left(\prod_{k=1}^{b_-}2^{n_{i-k}^{\mathrm{sp}}}\right)\left(\prod_{k=0}^{b_+-1}3^{\ell_{i+k+1}}\right)$ for backward and forward radii $b_-,b_+\ge1$ | $\mathcal N_i^{(b_-,b_+)}$ | New related modulus form; avoids reusing Knight-rank $r$ as a radius |
+| Least positive adjacent-pin representative | Unique integer in $[1,\mathcal N_i^{\mathrm{pin}}]$ satisfying the two adjacent CRT congruences | $\mu_i^{\mathrm{pin}}$ | $\mu_i$ |
+| Nonnegative lift correction | Unique $\tau_i^{\mathrm{pin}}\ge0$ satisfying $y_i=\mu_i^{\mathrm{pin}}+\mathcal N_i^{\mathrm{pin}}\tau_i^{\mathrm{pin}}$ | $\tau_i^{\mathrm{pin}}$ | $t_i$ |
+| Integral pin defect | $\dfrac{q_{t_{i+1}^\star}-2^{n_i^{\mathrm{sp}}}\mu_i^{\mathrm{pin}}+3^{\ell_{i+1}}\mu_{i+1}^{\mathrm{pin}}}{2^{n_i^{\mathrm{sp}}}3^{\ell_{i+1}}}$ | $\delta_i^{\mathrm{pin}}$ | $d_i^{\mathrm{pin}}$ |
+
+The exact correction circuit is
+
+```math
+2^{n_{i-1}^{\mathrm{sp}}}\tau_i^{\mathrm{pin}}
+-3^{\ell_{i+2}}\tau_{i+1}^{\mathrm{pin}}
+=\delta_i^{\mathrm{pin}}.
+```
+
+To make the shifted exponent explicit, set
+
+```math
+A_i:=2^{n_i^{\mathrm{sp}}},
+\qquad
+B_i:=3^{\ell_{i+1}},
+\qquad
+q_i:=q_{t_{i+1}^\star},
+\qquad
+\mathcal N_i^{\mathrm{pin}}=A_{i-1}B_i.
+```
+
+Substitution into $A_iy_i-B_iy_{i+1}=q_i$ gives
+
+```math
+A_i\mathcal N_i^{\mathrm{pin}}\tau_i^{\mathrm{pin}}
+-
+B_i\mathcal N_{i+1}^{\mathrm{pin}}\tau_{i+1}^{\mathrm{pin}}
+=
+q_i-A_i\mu_i^{\mathrm{pin}}+B_i\mu_{i+1}^{\mathrm{pin}}.
+```
+
+After division by $A_iB_i$,
+
+```math
+\frac{\mathcal N_i^{\mathrm{pin}}}{B_i}
+=
+A_{i-1}
+=
+2^{n_{i-1}^{\mathrm{sp}}},
+\qquad
+\frac{\mathcal N_{i+1}^{\mathrm{pin}}}{A_i}
+=
+B_{i+1}
+=
+3^{\ell_{i+2}}.
+```
+
+Thus the correction-edge ternary exponent is $\ell_{i+2}$, while the defect denominator and numerator on edge $i$ correctly use $B_i=3^{\ell_{i+1}}$.
+
+### Area, Costs, And Lift Budget
+
+| Object | Mathematical definition | Canonical notation | Historical alias |
+|---|---|---|---|
+| Weighted bridge area | $\sum_{r=0}^{u-1}(1-2^{-L_r^{\mathrm K}})\theta^{u-1-r}$ | $\operatorname{area}(L;\theta)$ | $\mathcal A_\alpha(L)$ |
+| Exact available bridge budget | $2^{\operatorname{ht}(L)}[1-(2^{1/u}-1)\operatorname{area}(L;2^{1/u})]$ | $\operatorname{budget}(L)$ | $R_L$ |
+| Span cost coefficient | $2^{r_i^\star/u}3^{\ell_i}(\Lambda_{n,u}^{\ell_i/u}-1)$ | $\operatorname{cost}_i^{\mathrm{sp}}$ | $\Phi_i^{\mathrm{span}}$ |
+| One-unit pin-lift cost | $\mathcal N_i^{\mathrm{pin}}\operatorname{cost}_i^{\mathrm{sp}}$ | $\operatorname{cost}_i^{\mathrm{lift}}$ | $W_i^{\mathrm{lift}}$ |
+| Pin-base budget gap | $\sum_i\operatorname{cost}_i^{\mathrm{sp}}\mu_i^{\mathrm{pin}}-\operatorname{budget}(L)$ | $\operatorname{gap}_0^{\mathrm{pin}}(L)$ | $\mathfrak G_0(L)$ |
+| Certified first-lift lower estimate | $\sum_B\lambda_B\mathcal W_B$ over proper maximal zero-defect blocks | $\underline{\operatorname{cost}}_1^{\mathrm{pin}}(L)$ | $\mathfrak L_1^{\mathrm{pin}}(L)$ |
+
+The underlined first-lift quantity is a proved lower estimate, not an asserted minimum or infimum.
+
+## Prime-Local And Chord Data
+
+### Knight Unit, Subgroup, And Order
+
+On a coprime row, choose $q_{\mathrm K},k_{\mathrm K}\in\mathbb Z$ with
+
+```math
+q_{\mathrm K}u-k_{\mathrm K}n=1.
+```
+
+The global Knight unit is
+
+```math
+\gamma
+:=
+2^{q_{\mathrm K}}3^{-k_{\mathrm K}}
+\in
+(\mathbb Z/D\mathbb Z)^\times.
+```
+
+It is the unique class satisfying $\gamma^u=2$ and $\gamma^n=3$ modulo $D$. For every $p^e\parallel D$, let $\gamma_{p^e}$ be its image in $(\mathbb Z/p^e\mathbb Z)^\times$, and let $\overline\gamma_p$ be the further reduction in $\mathbb F_p^\times$. Equivalently, $\gamma_{p^e}$ is the unique simultaneous solution of
+
+```math
+\gamma_{p^e}^u=2,
+\qquad
+\gamma_{p^e}^n=3
+\quad\text{in}\quad
+\mathbb Z/p^e\mathbb Z.
+```
+
+| Object | Mathematical definition | Canonical notation | Historical alias or disposition |
+|---|---|---|---|
+| Global Knight unit | The unique $\gamma\in(\mathbb Z/D\mathbb Z)^\times$ satisfying $\gamma^u=2$ and $\gamma^n=3$ | $\gamma$ | Retained |
+| Prime-power Knight unit | Image of $\gamma$ in $(\mathbb Z/p^e\mathbb Z)^\times$ for $p^e\parallel D$ | $\gamma_{p^e}$ | Historical $\gamma_p\pmod{p^e}$ |
+| Finite-field Knight unit | Reduction of $\gamma_{p^e}$ in $\mathbb F_p^\times$ | $\overline\gamma_p$ | Reserved for finite-field statements |
+| Knight subgroup | Cyclic subgroup generated by $\overline\gamma_p$; it equals $\langle2,3\rangle$ for $p\mid D$ in the stated coprime domain | $\langle\overline\gamma_p\rangle=\langle2,3\rangle$ | $\mathsf K_p,H_p,N_p$ retired |
+| Knight subgroup order | $\operatorname{lcm}(\operatorname{ord}_p(2),\operatorname{ord}_p(3))$ | $\operatorname{ord}_p(\overline\gamma_p)$ | $o_p^{\mathrm K}$ retired |
+
+No independent glyph is assigned to the subgroup.
+
+### Prime-Local Repayment Data
+
+Assume $p^e\parallel D$.
+
+For a residue class $x\in\mathbb Z/p^e\mathbb Z$, define its intrinsic capped valuation by
+
+```math
+v_{p,e}(x)
+:=
+\min\{e,v_p(\widetilde x)\},
+```
+
+where $\widetilde x\in\mathbb Z$ is any lift. This is independent of the lift, with $v_{p,e}(0)=e$.
+
+| Object | Mathematical definition | Canonical notation | Historical alias |
+|---|---|---|---|
+| Distinguished Knight depth | $v_{p,e}(Q(\gamma_{p^e}))$ | $\operatorname{depth}_p^{\mathrm K}(Q)$ | $d_p$; historical $\min\{e,v_p(Q(\gamma_p))\}$ repaired |
+| Dyadic all-root depth | $\min\{e,v_p(\operatorname{Res}_2(Q))\}$ | $\operatorname{depth}_p^{(2)}(Q)$ | $a_p$ |
+| Ternary all-root depth | $\min\{e,v_p(\operatorname{Res}_3(Q))\}$ | $\operatorname{depth}_p^{(3)}(Q)$ | $b_p$ |
+| Dyadic off-distinguished-root contribution | Tame-prime valuation contribution from roots other than the distinguished dyadic Hensel lift | $\operatorname{off}_p^{(2)}(Q)$ | $s_{2,p}$ |
+| Ternary off-distinguished-root contribution | Tame-prime valuation contribution from roots other than the distinguished ternary Hensel lift | $\operatorname{off}_p^{(3)}(Q)$ | $s_{3,p}$ |
+| Aggregate admissible divisor | $\prod_{p^e\parallel D}p^{\operatorname{depth}_p^{\mathrm K}(Q)}$, equivalently $\gcd(D,\widetilde{Q(\gamma)})$ for any integer lift | No independent symbol | $G_D(Q)$ retired |
+
+The Knight depth is defined at every $p^e\parallel D$ and does not require a tame-prime hypothesis. For the off-root decomposition only, assume $p\nmid un$ and define the two distinct Hensel lifts
+
+```math
+\widetilde\gamma_p^{(2)},
+\widetilde\gamma_p^{(3)}
+\in\mathbb Z_p
+```
+
+by
+
+```math
+\left(
+\widetilde\gamma_p^{(2)}
+\right)^u
+=2,
+\qquad
+\left(
+\widetilde\gamma_p^{(3)}
+\right)^n
+=3,
+\qquad
+\widetilde\gamma_p^{(2)}
+\equiv
+\widetilde\gamma_p^{(3)}
+\equiv
+\gamma_{p^e}
+\pmod{p^e}.
+```
+
+Hensel's lemma gives each lift uniquely because $p\nmid u$ and $p\nmid n$, respectively. They generally differ beyond modulus $p^e$ and must not be identified. In a common finite extension of $\mathbb Q_p$ containing the relevant roots of unity, with all valuations normalized by $v_p(p)=1$, the theorem-local off-root terms are
+
+```math
+\operatorname{off}_p^{(2)}(Q)
+:=
+\sum_{\zeta\in\mu_u\setminus\{1\}}
+v_p
+\left(
+Q(\widetilde\gamma_p^{(2)}\zeta)
+\right),
+```
+
+```math
+\operatorname{off}_p^{(3)}(Q)
+:=
+\sum_{\xi\in\mu_n\setminus\{1\}}
+v_p
+\left(
+Q(\widetilde\gamma_p^{(3)}\xi)
+\right).
+```
+
+Thus $\overline\gamma_p$ is reserved for finite-field subgroup, chord, and reduction statements; prime-power valuations use $\gamma_{p^e}$ or the explicitly typed Hensel lifts.
+
+### Knight-Chord Row Data
+
+Assume $1\le k<u$ on a coprime row and use the global least-residue convention above.
+
+| Object | Mathematical definition | Canonical notation | Historical alias |
+|---|---|---|---|
+| Chord odd-step count | $[kz^{-1}]_u$ | $u_k^{\mathrm{ch}}$ | $j_k^{\mathrm{ch}}$ |
+| Chord physical length | $(nu_k^{\mathrm{ch}}-k)/u$ | $n_k^{\mathrm{ch}}$ | $N_k^{\mathrm{ch}}$ |
+| Chord determinant | $2^{n_k^{\mathrm{ch}}}-3^{u_k^{\mathrm{ch}}}$ | $D_k^{\mathrm{ch}}$ | Retained with determinant-family status |
+
+## Mechanical Bounds And Complexity Statistics
+
+### Mechanical Row Bounds
+
+| Object | Mathematical definition | Canonical notation | Historical alias |
+|---|---|---|---|
+| Mechanical row floor | $\min_jX_j(w_{\mathrm{mech}})=\max_w\min_jX_j(w)$ | $m_{\mathrm{mech}}(n,u)$ | $M(n,u),m_A$ |
+| Mechanical translation numerator | $\rho_{\min}(w_{\mathrm{mech}})=D\,m_{\mathrm{mech}}(n,u)$ | $\rho_{\mathrm{mech}}(n,u)$ | $M_{u,z}$ |
+| Proved all-orbit ceiling | $(3/2)^u(m_{\mathrm{mech}}(n,u)+1)-1$ | $\overline X_{\mathrm{orb}}(n,u)$ | $M_{n,u}^{\mathrm{orb}}$ |
+| Imported verified-basin ceiling | Exact externally verified upper bound declared by the imported verification theorem | $X_{\mathrm{known}}$ | Retained |
+
+The overline denotes a proved upper bound; it does not assert that the ceiling is attained.
+
+### Polynomial Support And Ordered Zero Sets
+
+For a reduced circuit polynomial $Q(X)=\sum_kq_kX^k$:
+
+| Object | Mathematical definition | Canonical notation | Historical alias |
+|---|---|---|---|
+| Coefficient support | $\{k:q_k\ne0\}$ | $\operatorname{supp}(Q)$ | Retained standard notation |
+| Support cardinality | $\lvert\operatorname{supp}(Q)\rvert$ | Use the standard expression directly | $s_Q$ |
+| Coefficient height | $\max_k\lvert q_k\rvert$ | $\lVert Q\rVert_\infty$ | $H_Q$ |
+| Knight-ordered coefficient-zero set | $\{t\in\mathbb Z/u\mathbb Z:[X^{[tz]_u}]Q=0\}$ | $\mathcal Z_{\mathrm K}(Q)$ | Replaces the opaque $\mathcal Z_3(Q)$; underlies historical $\ell_3(Q)$ |
+| Dual dyadic coefficient-zero set | $\{t\in\mathbb Z/n\mathbb Z:[X^{[tu]_n}]Q=0\}$ | $\mathcal Z_{\mathrm{dual}}(Q)$ | Replaces the opaque $\mathcal Z_2(Q)$; underlies historical $\ell_2(Q)$ |
+| Longest cyclic-interval length | $\max\{\lvert I\rvert:I\subseteq S\text{ is a cyclic interval}\}$ | $\ell_\circ(S)$ | New precise statistic |
+| Knight-order zero-run length | $\ell_\circ(\mathcal Z_{\mathrm K}(Q))$ | Use the composed expression directly | $\ell_3(Q)$ |
+| Dual-order zero-run length | $\ell_\circ(\mathcal Z_{\mathrm{dual}}(Q))$ | Use the composed expression directly | $\ell_2(Q)$ |
+| Multiplicative Mahler measure | Standard Mahler measure of $P$ | $\mathcal M(P)$ | Retained standard notation |
+
+The subscripts on $\mathcal Z_{\mathrm K}$ and $\mathcal Z_{\mathrm{dual}}$ identify the ordering directly. In Knight temporal order, a zero source run in $\mathcal Z_{\mathrm K}(Q)$ iterates the homogeneous relation
+
+```math
+3\beta_{t+1}
+=
+2^{1+a_t}\beta_t
+```
+
+and produces the power-of-$3$ divisibility bound. In the dual order, a zero run in $\mathcal Z_{\mathrm{dual}}(Q)$ produces the power-of-$2$ bound from the ternary quotient recurrence. These recurrence bases remain part of the mathematical statement rather than being encoded opaquely in the zero-set names.
+
+## Family-Local Resolution Items
+
+The coverage audit found older live-core names that require clean notation inside one canonical family but do not meet the threshold for global canonical objects:
+
+| Object | Exact current definition | Canonical-family scope | Proposed treatment |
+|---|---|---|---|
+| Triangular branch monodromy | $\left(\begin{smallmatrix}3^u&\rho(w)\\0&2^n\end{smallmatrix}\right)$ | IA-R1 only | Use the family-local descriptive form $\operatorname{Mon}(w)$ if repeated; otherwise display the matrix directly. |
+| Lifted determinant height | $nt-uj_t=r_t+uL_t$ on a coprime row | IA-R2 only | Introduce no named object. State the identity directly where the Laurent representation is derived. |
+| Coprime Knight Laurent section | $\sum_tY^{-(r_t+uL_t)}$ | IA-R2 only | If repetition requires a local name, use the family-local descriptive form $\operatorname{Laur}(L;Y)$; do not reserve another global $P$- or $L$-family glyph. |
+| Integral sheet-potential class | Gauge class of pairs $(q,\mathbf r)$ satisfying $\boldsymbol\delta=q\mathbf1+\mathsf A_d^{\mathrm{out}}\mathbf r$, with $(q,\mathbf r)\sim(q-D_{\mathrm{red}}k,\mathbf r+k\mathbf1)$ | IA-R3 only | Assign no base glyph to the class. Use the normalized operators $\operatorname{Pot}_0^{\mathrm{sh}}$ and $\operatorname{Pot}_{\min}^{\mathrm{sh}}$ when a representative is required. |
+| Sheet carries | Common cyclic gradient of the anchored and minimum-normalized sheet potentials | IA-R3 only | Use the family-local identity $\mathbf c^{\mathrm{sh}}(\boldsymbol\delta)=\nabla\operatorname{Pot}_0^{\mathrm{sh}}(\boldsymbol\delta)=\nabla\operatorname{Pot}_{\min}^{\mathrm{sh}}(\boldsymbol\delta)$ and coordinates $c_s^{\mathrm{sh}}(\boldsymbol\delta)$. |
+| Reduced-block obstruction code | Reduced rooted mechanical loss modulo $D_{\mathrm{red}}$, after the exact rooted block extraction below | IA-R3 only | Use the family-local code $\chi_{\mathrm{sh}}(L^{[s]})$ with no implicit rerooting or reversal. |
+| Contracted span numerator vector | Adjugate of the locally defined contracted matrix applied to $\mathbf q$ | IA-R6 only | Define it locally only if repeated; otherwise use the adjugate expression directly. |
+
+The scalar elimination numerator currently written $\Theta_0^{\mathrm{span}}(\mathbf q)$ is likewise IA-R6-local. Its displayed sum and its relationship to the vector adjugate expression should be stated in that family rather than promoted into the global glossary.
+
+### Accepted IA-R3 sheet conventions
+
+For a cofactor-admissible defect vector $\boldsymbol\delta=\boldsymbol\delta^{\mathrm{sh}}\in\mathbb Z^d$, the underlying potential object is the gauge class of pairs satisfying
+
+```math
+\boldsymbol\delta
+=
+q\mathbf1
++
+\mathsf A_d^{\mathrm{out}}\mathbf r,
+\qquad
+(q,\mathbf r)
+\sim
+(q-D_{\mathrm{red}}k,\mathbf r+k\mathbf1).
+```
+
+No persistent base glyph is assigned to this affine class. Its two useful normalized potential vectors are
+
+```math
+\operatorname{Pot}_0^{\mathrm{sh}}(\boldsymbol\delta),
+\qquad
+\left(
+\operatorname{Pot}_0^{\mathrm{sh}}(\boldsymbol\delta)
+\right)_0=0,
+```
+
+for the anchored short decoder, and
+
+```math
+\operatorname{Pot}_{\min}^{\mathrm{sh}}(\boldsymbol\delta),
+\qquad
+\min_s
+\left(
+\operatorname{Pot}_{\min}^{\mathrm{sh}}(\boldsymbol\delta)
+\right)_s
+=0,
+```
+
+for coarea and superlevel arguments. Their common gauge-invariant cyclic gradient is
+
+```math
+\mathbf c^{\mathrm{sh}}(\boldsymbol\delta)
+:=
+\nabla
+\operatorname{Pot}_0^{\mathrm{sh}}(\boldsymbol\delta)
+=
+\nabla
+\operatorname{Pot}_{\min}^{\mathrm{sh}}(\boldsymbol\delta),
+\qquad
+c_s^{\mathrm{sh}}(\boldsymbol\delta)
+=
+\left(
+\operatorname{Pot}_0^{\mathrm{sh}}(\boldsymbol\delta)
+\right)_{s+1}
+-
+\left(
+\operatorname{Pot}_0^{\mathrm{sh}}(\boldsymbol\delta)
+\right)_s.
+```
+
+The same coordinate formula holds with $\operatorname{Pot}_{\min}^{\mathrm{sh}}$ in place of $\operatorname{Pot}_0^{\mathrm{sh}}$. No undeclared generic potential operator is used.
+
+For a full bridge in the proved concatenated reduced-block domain, sheet $s$ is the rooted ordered block
+
+```math
+L^{[s]}
+:=
+\left(L_t^{[s]}\right)_{0\le t\le u_0},
+\qquad
+L_t^{[s]}
+:=
+L_{su_0+t},
+\qquad
+0\le t\le u_0,
+\qquad
+L_0^{[s]}=L_{u_0}^{[s]}=0.
+```
+
+The local temporal root $t=0$ is inherited from the chosen root of the full bridge. Individual blocks are not identified under cyclic rotation or reversal. Sheet $0$ is inherited from the full root, and the forward successor $s\mapsto s+1$ is the orientation used by
+
+```math
+\left(
+\mathsf A_d^{\mathrm{out}}\mathbf v
+\right)_s
+=
+\mathsf Uv_{s+1}
+-
+\mathsf Vv_s.
+```
+
+All reduced-row operators, coefficient vectors, and sums below act on the cyclic restriction $(L_t^{[s]})_{0\le t<u_0}$. The terminal zero is used only when the endpoint or concatenation is part of the statement. Throughout this IA-R3 subsection, $\Delta_{\mathrm{mech}}^{\mathrm{root}}(L^{[s]})$ means evaluation on the reduced row $(n_0,u_0)$.
+
+With reduced-row mechanical weights
+
+```math
+\omega_t^{(0)}
+:=
+2^{t+\lfloor tz_0/u_0\rfloor}
+3^{u_0-1-t},
+```
+
+define
+
+```math
+\Delta_{\mathrm{mech}}^{\mathrm{root}}
+\left(
+L^{[s]}
+\right)
+:=
+\sum_{t=0}^{u_0-1}
+\omega_t^{(0)}
+\left(
+1-2^{-L_t^{[s]}}
+\right).
+```
+
+The normalized reduced obstruction code is then
+
+```math
+\chi_{\mathrm{sh}}
+\left(
+L^{[s]}
+\right)
+:=
+\left[
+\mathsf U^{-1}
+\Delta_{\mathrm{mech}}^{\mathrm{root}}
+\left(
+L^{[s]}
+\right)
+\right]_{D_{\mathrm{red}}}.
+```
+
+The bracket in this definition is the least nonnegative residue in $\{0,\ldots,D_{\mathrm{red}}-1\}$. Centered decoder differences use
+
+```math
+\operatorname{cent}_{D_{\mathrm{red}}}
+\left(
+\chi_{\mathrm{sh}}(L^{[s]})
+-
+\chi_{\mathrm{sh}}(L^{[0]})
+\right).
+```
+
+Here $D_{\mathrm{red}}=\mathsf U-\mathsf V$ is odd, so the even-modulus endpoint convention does not arise in the live sheet decoder.
+
+This code is root-sensitive. Treating $L^{[s]}$ as a necklace or rerooting a block independently would generally change the weighted loss and invalidate the sheet-boundary derivative and short decoder.
+
+## Explicit No-Symbol Decisions
+
+This glossary intentionally assigns no new persistent symbol to:
+
+- the historical physical closure gap, because it equals $-2\upsilon_j$;
+- the principal transfer ideal, because the standard notation $(f_d)\subseteq\mathscr K_d$ is already unambiguous;
+- the two repayment quotient rings, because $\mathbb Z[X]/(P_2)$ and $\mathbb Z[X]/(P_3)$ are already concise and avoid another persistent ring base;
+- another scripted bridge-lattice glyph, because $\operatorname{Lat}(L)$ is descriptive and avoids collision with the established $\Lambda$-family;
+- the natural-log row separation, per-step expansion, and normalized determinant gap, because each has a short exact expression;
+- the diagonal gauge, because $\operatorname{diag}(2^L)$ states its mathematical structure exactly;
+- the Knight subgroup, because generated-subgroup notation is standard and shorter;
+- the aggregate admissible divisor, because its exact gcd/product expression is clearer;
+- the mechanical and point-source response vectors, pending evidence that a repeated alias improves canonical statements; and
+- extremal formulas that characterize an already named floor or ceiling.
+
+## Use And Migration Rules
+
+Final review confirmed that:
+
+1. each object definition has the intended theorem scope;
+2. each shared base is justified by an explicit structural relation;
+3. the canonical descriptive operators are readable in dense proofs;
+4. each family-local treatment above is readable without adding a global reservation; and
+5. no live persistent object is absent.
+
+The object-coverage, structural-order, orientation, namespace, exactness, and typing gates are closed. The exact 62-result classification is recorded in [`canonical-live-symbol-coverage.md`](./canonical-results-consolidation/canonical-live-symbol-coverage.md) and its machine-readable companion.
+
+New canonical family drafts use this glossary from their first line. Existing theorem text retains its historical notation until the exact source replacement map is built and checked. No source theorem may be migrated by an inferred search-and-replace: every replacement must preserve type, coordinate order, rooting, hypotheses, and equation references.

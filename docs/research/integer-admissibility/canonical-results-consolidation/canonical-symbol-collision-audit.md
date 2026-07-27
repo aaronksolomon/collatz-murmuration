@@ -2,7 +2,15 @@
 
 Date: 2026-07-25
 
-Status: active reviewed collision set; candidate replacements evaluated but not yet promoted as a finished glossary
+Status: pre-adoption collision inventory; semantic decisions are recorded in `canonical-symbol-work.md`, the current review surface is `proposed-live-canonical-symbols.md`, and open review work is tracked in `canonical-symbol-review-todo.md`
+
+## Current Disposition
+
+Entries 1--20 of the symbol-work ledger resolve the first-order collision set and restrict migration to the 62 results in the nine live families. The object-definition-first proposal in [`proposed-live-canonical-symbols.md`](./proposed-live-canonical-symbols.md) supersedes the candidate recommendations below for review purposes.
+
+The tables below remain useful as the lexical and semantic problem inventory, but they are not the current proposed namespace. In particular, later accepted decisions replace several early candidates, including `zgap` by $\mathbf g$, $D_0,S_d$ by $D_{\mathrm{red}},D_{\mathrm{cof}}$, and historical transfer/Green/Knight names by the typed structures recorded in the proposal.
+
+The proposal's coverage audit exposed residual names in IA-R1, IA-R2, IA-R3, and IA-R6. They are now classified as family-local rather than global canonical objects because none crosses canonical-family boundaries. The IA-R3 sheet conventions are also closed: the potential is a gauge class represented by normalized `Pot` operators, carries are its invariant gradient, and reduced blocks inherit their exact root and forward orientation from the full bridge. No theorem migration begins until proposal coverage is reviewed.
 
 ## Source Boundary
 
