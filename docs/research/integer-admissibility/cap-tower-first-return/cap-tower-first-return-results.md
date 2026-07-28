@@ -780,6 +780,74 @@ $3x_i-1\ge2\cdot4^{\ell_i}$ in every case and
 $3x_i-1\ge5\cdot4^{\ell_i}$ for an internal repayment. Substitute
 $x_i\le Y_{n,u,H}$ and take logarithms. ∎
 
+### CTF-R3c. Exact five-arc minimum gate
+
+**Status:** Proved under the CTF-R2a closest-row hypotheses, including
+$u\ge67$.
+
+Every positive integral circuit in the five-arc language of CTF-R2a
+satisfies
+
+```math
+\boxed{x_{\min}\ge155.}
+```
+
+Consequently,
+
+```math
+Y_{n,u,H}<155
+\Longrightarrow
+\text{no positive integral five-arc CTF circuit}.
+```
+
+**Proof.** Let $x=x_{\min}$ and consider the incoming and outgoing arcs at
+that vertex. CTF-R3a makes the incoming arc supercritical, so it is one of
+
+```math
+(32,27,7),
+\qquad
+(16,9,5),
+\qquad
+(32,27,23).
+```
+
+The outgoing arc cannot be supercritical. Indeed, minimum monotonicity would
+give
+
+```math
+x\le\frac q{A-B},
+```
+
+whose thresholds for these three arcs are respectively $7/5$, $5/7$, and
+$23/5$, below their positive odd endpoint domains. Thus the outgoing arc is
+$(8,9,1)$ or $(8,9,5)$.
+
+Requiring both neighboring amplitudes to be odd gives the exact classes
+
+| Incoming arc | Outgoing arc | Class of $x$ |
+|---|---|---:|
+| $(32,27,7)$ | $(8,9,1)$ | $x\equiv239\pmod{432}$ |
+| $(32,27,7)$ | $(8,9,5)$ | $x\equiv347\pmod{432}$ |
+| $(16,9,5)$ | $(8,9,1)$ | $x\equiv47\pmod{144}$ |
+| $(16,9,5)$ | $(8,9,5)$ | $x\equiv11\pmod{144}$ |
+| $(32,27,23)$ | $(8,9,1)$ | $x\equiv415\pmod{432}$ |
+| $(32,27,23)$ | $(8,9,5)$ | $x\equiv91\pmod{432}$ |
+
+The only candidates below $155$ are $11$, $47$, and $91$. Their corresponding
+outgoing successors are
+
+```math
+11\longmapsto13,
+\qquad
+47\longmapsto53,
+\qquad
+91\longmapsto103.
+```
+
+Direct substitution in the five arc equations shows that none of
+$13,53,103$ has an odd integral successor in the language. Hence no circuit
+has $x_{\min}<155$. CTF-R3b gives the displayed consequence. ∎
+
 ## CTF-R4. Prefix-weighted noncoprime sheet energy
 
 **Status:** Proved.
@@ -830,6 +898,233 @@ Substitution and division by the nonzero $\ell^1$ mass prove the result.
 The uniform-divisor consequence is identical with
 $2^{b_s}$ replaced by $q$. ∎
 
+## CTF-R5. Multidigit coupled peel and ordered excursions
+
+**Status:** Proved under the CTF-R3 hypotheses.
+
+For any integer $B\ge1$, define the coordinatewise low- and high-digit
+vectors
+
+```math
+\eta_{\mathrm{lo},t}^{(B)}
+:=
+[\eta_t]_{2^B},
+\qquad
+\eta_{\mathrm{hi},t}^{(B)}
+:=
+\frac{\eta_t-\eta_{\mathrm{lo},t}^{(B)}}{2^B}.
+```
+
+Thus
+
+```math
+\eta
+=
+\eta_{\mathrm{lo}}^{(B)}
++2^B\eta_{\mathrm{hi}}^{(B)},
+\qquad
+0\le\eta_{\mathrm{lo},t}^{(B)}<2^B,
+\qquad
+\eta_{\mathrm{hi},t}^{(B)}\ge0.
+```
+
+Put
+
+```math
+q_{\mathrm{dig}}^{(B)}
+:=
+\mathsf A_a^{\mathrm{br}}\eta_{\mathrm{hi}}^{(B)}.
+```
+
+Then the exact digit decomposition is
+
+```math
+\boxed{
+v^{\mathrm{temp}}(L)
+=
+\mathsf A_a^{\mathrm{br}}\eta_{\mathrm{lo}}^{(B)}
++2^Bq_{\mathrm{dig}}^{(B)}.}
+\tag{CTF-R5.1}
+```
+
+Coordinatewise,
+
+```math
+q_{\mathrm{dig},t}^{(B)}
+=
+\frac{
+v_t^{\mathrm{temp}}(L)
+-2^{a_t+1}\eta_{\mathrm{lo},t+1}^{(B)}
++3\eta_{\mathrm{lo},t}^{(B)}
+}{2^B}.
+\tag{CTF-R5.2}
+```
+
+For $B=1$, valuation rigidity gives
+
+```math
+\eta_{\mathrm{lo}}^{(1)}=e^{\mathrm{top}},
+\qquad
+\eta_{\mathrm{hi}}^{(1)}=\eta',
+\qquad
+q_{\mathrm{dig}}^{(1)}=q^{\mathrm{peel}}.
+```
+
+Thus (CTF-R5.1) is a genuine multidigit extension of the coupled top peel,
+not a separation of the two nonintegral CTF-R1d debt classes.
+
+Choose the digit depth
+
+```math
+B_{\mathrm{dig}}
+:=
+1+\left\lfloor\log_2(2Y_{n,u,H})\right\rfloor.
+\tag{CTF-R5.3}
+```
+
+Since $u\ge2$, $0<z<u$, and
+
+```math
+2^{1/u}-1\le\sqrt2-1,
+\qquad
+2^{\varepsilon_{n,u}/u}-1<\frac13,
+```
+
+the CTF-R3b denominator is less than $1/2$. Hence
+
+```math
+Y_{n,u,H}>2^H,
+\qquad
+B_{\mathrm{dig}}\ge H+2.
+\tag{CTF-R5.4}
+```
+
+Using $v_t^{\mathrm{temp}}(L)\le2^H$ in (CTF-R5.2) gives the uniform digit
+carry bound
+
+```math
+\boxed{
+-3\le q_{\mathrm{dig},t}^{(B_{\mathrm{dig}})}\le3.}
+\tag{CTF-R5.5}
+```
+
+When $a_t=0$, the lower bound improves to $-1$.
+
+At every top entrance $t_i^{\mathrm{top}}$,
+
+```math
+\eta_{t_i^{\mathrm{top}}}
+=2x_i
+\le2Y_{n,u,H}
+<2^{B_{\mathrm{dig}}},
+```
+
+so
+
+```math
+\eta_{\mathrm{hi},t_i^{\mathrm{top}}}^{(B_{\mathrm{dig}})}=0.
+\tag{CTF-R5.6}
+```
+
+Every top-to-top interval $I_i$ is therefore a zero-boundary segment:
+
+```math
+\boxed{
+\Theta_{I_i}
+\left(q_{\mathrm{dig}}^{(B_{\mathrm{dig}})}\right)
+=0.}
+\tag{CTF-R5.7}
+```
+
+For every prefix $[t_i,s)\subseteq I_i$ and complementary suffix,
+
+```math
+\Theta_{[t_i,s)}
+\left(q_{\mathrm{dig}}^{(B_{\mathrm{dig}})}\right)
+=
+A_{[t_i,s)}
+\eta_{\mathrm{hi},s}^{(B_{\mathrm{dig}})}
+\ge0,
+\tag{CTF-R5.8}
+```
+
+```math
+\Theta_{[s,t_{i+1})}
+\left(q_{\mathrm{dig}}^{(B_{\mathrm{dig}})}\right)
+=
+-B_{[s,t_{i+1})}
+\eta_{\mathrm{hi},s}^{(B_{\mathrm{dig}})}
+\le0.
+\tag{CTF-R5.9}
+```
+
+Splitting whenever $\eta_{\mathrm{hi}}^{(B_{\mathrm{dig}})}$ returns to zero
+gives a unique ordered decomposition into primitive nonnegative excursions.
+The carry bound forces every departure from zero to have
+
+```math
+a_t=0,
+\qquad
+q_{\mathrm{dig},t}^{(B_{\mathrm{dig}})}=2,
+\qquad
+\eta_{\mathrm{hi},t}^{(B_{\mathrm{dig}})}=0,
+\qquad
+\eta_{\mathrm{hi},t+1}^{(B_{\mathrm{dig}})}=1,
+\tag{CTF-R5.10}
+```
+
+and every return to zero to have
+
+```math
+q_{\mathrm{dig},t}^{(B_{\mathrm{dig}})}=-3,
+\qquad
+\eta_{\mathrm{hi},t}^{(B_{\mathrm{dig}})}=1,
+\qquad
+\eta_{\mathrm{hi},t+1}^{(B_{\mathrm{dig}})}=0.
+\tag{CTF-R5.11}
+```
+
+Finally, either
+$\eta_{\mathrm{hi}}^{(B_{\mathrm{dig}})}\equiv0$, in which case
+
+```math
+\max_t\eta_t
+<2^{B_{\mathrm{dig}}}
+\le4Y_{n,u,H},
+\tag{CTF-R5.12}
+```
+
+or at least one primitive bounded-carry excursion occurs.
+
+**Proof.** Euclidean division of $\eta$ by $2^B$ and linearity of
+$\mathsf A_a^{\mathrm{br}}$ give (CTF-R5.1)--(CTF-R5.2). The estimates above
+give the selected depth and carry alphabet. CTF-R3b bounds the top-entrance
+values, proving (CTF-R5.6). RT-R1 interval composition with zero high-digit
+endpoints proves (CTF-R5.7)--(CTF-R5.9).
+
+At a departure, the recurrence is
+
+```math
+2^{a_t+1}\eta_{\mathrm{hi},t+1}^{(B_{\mathrm{dig}})}
+=q_{\mathrm{dig},t}^{(B_{\mathrm{dig}})};
+```
+
+the carry alphabet leaves only (CTF-R5.10). At a return it is
+
+```math
+q_{\mathrm{dig},t}^{(B_{\mathrm{dig}})}
+=-3\eta_{\mathrm{hi},t}^{(B_{\mathrm{dig}})},
+```
+
+which leaves only (CTF-R5.11). The final dichotomy follows because the
+top-to-top intervals cover the temporal cycle. ∎
+
+The excursion decomposition preserves temporal order, endpoint matching,
+nonnegative high-digit state, and the original legal word. It does **not**
+prove that deleting an excursion preserves the low-digit cap equation,
+canonical normalization, cap primitivity, or bridge admissibility. No
+legality-preserving descent or CTF-C2 exclusion is claimed.
+
 ## 2. Open boundary
 
 ### CTF-C1. Universal proper-cap descent
@@ -862,6 +1157,8 @@ constraints, the CTF-R3 closure identity, and the canonical boundary budget.
 
 The proved results reduce high-height exclusion to this coupled finite-rank
 geometric-arithmetic problem, but do not yet rule out its circuits.
+CTF-R5 reorganizes the same circuit into ordered bounded-carry excursions,
+but does not yet classify or legally remove those excursions.
 
 ### Conditional noncoprime interface
 
@@ -884,7 +1181,11 @@ here.
 | CTF-R3 | CTF-R2 plus the canonical shifted boundary ledger |
 | CTF-R3a | CTF-R3 block composition, extremality, and endpoint CRT |
 | CTF-R3b | CTF-R3, the positive mechanical eigenfunctional, and RT-R7.9 |
+| CTF-R3c | CTF-R2a, CTF-R3a, and exact odd endpoint CRT |
 | CTF-R4 | Canonical noncoprime sheet-energy identity plus pointwise divisibility |
+| CTF-R5 | CTF-R1b, CTF-R3b, binary digit decomposition, and RT-R1 interval composition |
 
-The byte-exact received source is
-[`snapshots/cap-tower-first-return-theory-return-2026-07-27.txt`](snapshots/cap-tower-first-return-theory-return-2026-07-27.txt).
+The byte-exact received sources are:
+
+- [`snapshots/cap-tower-first-return-theory-return-2026-07-27.txt`](snapshots/cap-tower-first-return-theory-return-2026-07-27.txt);
+- [`snapshots/positive-closure-theory-return-2026-07-28.txt`](snapshots/positive-closure-theory-return-2026-07-28.txt).

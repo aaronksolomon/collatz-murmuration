@@ -1,0 +1,1034 @@
+# Assessment
+
+The strongest new deduction is a **reduced mechanical maximum principle** for the noncoprime fully glued branch. It appears to replace the earlier lifted-cylinder bound (\widehat R_s<\mathsf U^2/D_0) by the much sharper
+
+[
+\max_s \widehat R_s
+\le
+m_{\mathrm{mech}}(n_0,u_0)
+==========================
+
+\frac{\rho_{\mathrm{mech}}(n_0,u_0)}{D_0}.
+]
+
+Combined with IA-R7.3 and the verified positive basin below (2^{71}), this excludes every noncoprime fully glued cycle whose reduced length satisfies
+
+[
+n_0\le 114{,}208{,}327{,}603.
+]
+
+For the remaining, extraordinarily large reduced rows, RT-R14a admits a useful strengthening into a positive smoothing system, an energy inequality depending on the cycle length, and a block-free scalar sieve.
+
+On the coprime CTF branch, the most promising new reorganization is a **multidigit (2)-adic carry peel**. Choosing the digit depth just above the CTF-R3b amplitude bound converts every top-to-top arc into a zero-boundary neutral segment with carry alphabet contained in ({-3,\ldots,3}). This gives an ordered excursion decomposition that preserves the legality information lost by ordinary Graver decomposition.
+
+---
+
+# 1. Reduced mechanical maximum principle
+
+Put
+
+[
+\mathsf U=2^{n_0},\qquad
+\mathsf V=3^{u_0},\qquad
+D_0=\mathsf U-\mathsf V,
+]
+
+and abbreviate
+
+[
+\rho_0:=\rho_{\mathrm{mech}}(n_0,u_0),
+\qquad
+m_0:=\frac{\rho_0}{D_0}.
+]
+
+For a reduced bridge (K_s=L^{[s]}), the rooted-defect definition gives
+
+[
+\rho(K_s)
+=========
+
+# \sum_{t=0}^{u_0-1}\omega_t^{(0)}2^{-L_t^{[s]}}
+
+\rho_0-\delta_s.
+\tag{1.1}
+]
+
+This follows directly from the physical-position formula (j_t=j_t^{\rm mech}-L_t) and the packet’s definition of the rooted loss. The packet defines (\rho_{\rm mech}), the rooted loss, and the reduced defect vector in precisely these coordinates.  
+
+Let a fully glued tuple have lifted entrances and endpoints
+
+[
+x_s:=\widehat R_s,
+\qquad
+\widehat H_s=x_{s+1}.
+]
+
+The affine word identity gives
+
+[
+\mathsf Ux_{s+1}-\mathsf Vx_s
+=============================
+
+# \rho(K_s)
+
+\rho_0-\delta_s
+\le \rho_0.
+\tag{1.2}
+]
+
+Choose (s) so that (x_{s+1}=M:=\max_jx_j). Since (x_s\le M),
+
+[
+D_0M
+====
+
+(\mathsf U-\mathsf V)M
+\le
+\mathsf UM-\mathsf Vx_s
+=======================
+
+\rho_0-\delta_s
+\le
+\rho_0.
+]
+
+Therefore:
+
+[
+\boxed{
+\max_s\widehat R_s\le m_0.
+}
+\tag{RT-R15a}
+]
+
+This argument does not need fixed lift, the scalar-map reduction, or the sheet-energy inequality. It uses only full gluing and nonnegativity of the rooted defects. The packet’s lifted-cylinder coordinates and the congruence (\operatorname{ent}_s\equiv3\pmod4) are recorded in IA-R3.18–IA-R3.20. 
+
+## Verified-basin consequence
+
+IA-R7.0 and IA-R7.3 give, for every positive-(D_0) reduced row with (n_0\le n_{\rm cert}),
+
+[
+m_0<2^{71},
+\qquad
+n_{\rm cert}=114{,}208{,}327{,}603.
+]
+
+The monotonicity in (u) extends the certificate from the top row to every positive-(D) row at that length. 
+
+But a fully glued tuple is an actual positive Collatz orbit at its lifted entrances. RT-R15a places every one of those entrances below (2^{71}), so the imported verified-basin theorem excludes a nontrivial return. This uses exactly the same external verified-convergence premise already accepted in IA-R3.25. 
+
+Thus:
+
+[
+\boxed{
+n_0\le n_{\rm cert}
+\Longrightarrow
+\text{no nontrivial fully glued noncoprime cycle.}
+}
+\tag{RT-R15b}
+]
+
+This appears to subsume IA-R3.25 on the fully glued branch: the sufficient basin condition
+
+[
+\frac{\mathsf U^2}{D_0}\le2^{71}
+]
+
+can be replaced by
+
+[
+m_{\mathrm{mech}}(n_0,u_0)<2^{71}.
+]
+
+Consequently, any remaining noncoprime integer-admissible candidate must satisfy
+
+[
+n_0\ge114{,}208{,}327{,}604.
+]
+
+Since (d\ge2),
+
+[
+\boxed{
+n=dn_0\ge228{,}416{,}655{,}208.
+}
+]
+
+That is a stronger lower bound specifically for the noncoprime branch than the packet’s general (n>2.179\cdot10^{11}) bound.
+
+## Sharpening the fixed-lift range
+
+Under RT-R14a, (x_s=R_s+\mathsf U\bar k), while (R_s\ge3) because (R_s\equiv3\pmod4). Hence RT-R15a also gives
+
+[
+\boxed{
+\bar k
+\le
+\left\lfloor
+\frac{m_0-3}{\mathsf U}
+\right\rfloor.
+}
+\tag{1.3}
+]
+
+This is generally much smaller than
+
+[
+\left\lfloor\frac{\mathsf V-4}{D_0}\right\rfloor.
+]
+
+A small exact check of the (205) coprime reduced rows with (0<z_0<u_0) and (n_0\le71) gives
+
+[
+\max\frac{m_0}{\mathsf U}
+=========================
+
+\frac{23}{160},
+]
+
+attained at ((n_0,u_0)=(5,3)). For (72\le n_0\le n_{\rm cert}), IA-R7.3 gives (m_0<2^{71}<\mathsf U). Thus
+
+[
+\bar k=0
+]
+
+throughout the entire certified reduced-length range, although the basin argument already excludes the cycle without needing this additional conclusion.
+
+---
+
+# 2. Fixed-lift cycles as a positive smoothing system
+
+For reduced rows beyond the certified range, RT-R14a remains useful. Let
+
+[
+R_j:=R(K^{(j)}),\qquad
+\delta_j:=\delta(K^{(j)}),
+\qquad
+Q_{\bar k}:=\rho_0-\mathsf U D_0\bar k.
+]
+
+The fixed-lift transition gives
+
+[
+\mathsf U R_{j+1}-\mathsf V R_j
+===============================
+
+Q_{\bar k}-\delta_j.
+\tag{2.1}
+]
+
+Taking (r_j=-R_j) rewrites this as
+
+[
+\delta_j
+========
+
+Q_{\bar k}
++
+\mathsf U r_{j+1}
+-----------------
+
+\mathsf V r_j.
+\tag{2.2}
+]
+
+Thus the outer potential in IA-R3.8 may be chosen to be the negative cylinder entrance itself. In particular,
+
+[
+c_j^{\mathrm{sh}}
+=================
+
+# r_{j+1}-r_j
+
+R_j-R_{j+1}.
+\tag{2.3}
+]
+
+The sheet-energy identity therefore becomes the scalar displacement identity
+
+[
+\boxed{
+\sum_j\delta_j(R_j-R_{j+1})
+===========================
+
+\frac{\mathsf U+\mathsf V}{2}
+\sum_j(R_j-R_{j+1})^2.
+}
+\tag{RT-R15c}
+]
+
+This identifies the previously abstract sheet potential directly with scalar entrance displacement. IA-R3.9 supplies the energy identity, while IA-R3.20 supplies its four-divisibility.  
+
+## Headroom variables
+
+Define the mechanical headroom
+
+[
+N_j:=Q_{\bar k}-D_0R_j.
+\tag{2.4}
+]
+
+Equation (2.1) gives
+
+[
+\boxed{
+\mathsf U N_{j+1}-\mathsf V N_j
+===============================
+
+D_0\delta_j.
+}
+\tag{2.5}
+]
+
+For a length-(p) cycle, put
+
+[
+C_p
+:=
+\frac{\mathsf U^p-\mathsf V^p}{D_0}
+===================================
+
+\sum_{h=0}^{p-1}\mathsf U^h\mathsf V^{p-1-h}.
+]
+
+Cyclic composition of (2.5) yields
+
+[
+\boxed{
+N_j
+===
+
+\frac1{C_p}
+\sum_{h=0}^{p-1}
+\mathsf U^h\mathsf V^{p-1-h}
+\delta_{j+h}.
+}
+\tag{2.6}
+]
+
+Thus every (N_j) is a positive weighted average of all the defects. Several consequences follow immediately.
+
+First,
+
+[
+\min_j\delta_j\le N_i\le\max_j\delta_j.
+\tag{2.7}
+]
+
+If the cycle is nonconstant, then (\boldsymbol\delta) is nonconstant, all the weights in (2.6) are positive, and hence
+
+[
+\min_j\delta_j<N_i<\max_j\delta_j.
+\tag{2.8}
+]
+
+Second,
+
+[
+\frac1p\sum_jN_j
+================
+
+\frac1p\sum_j\delta_j.
+\tag{2.9}
+]
+
+Third, all (N_j) lie in a single residue class modulo (4D_0), since
+
+[
+N_j=Q_{\bar k}-D_0R_j,
+\qquad
+R_j\equiv3\pmod4.
+]
+
+This converts the fixed-lift problem into:
+
+> Find a nonnegative defect profile whose positive Green smoothing consists of distinct integers in one prescribed class modulo (4D_0), while the same profile is realizable by legal reduced bridges.
+
+That is substantially more rigid than a generic zero-sum or Graver relation.
+
+---
+
+# 3. Length-dependent defect oscillation
+
+Suppose the scalar partial-map cycle has least period (p\ge2). Then the (R_j) are distinct: a repeated scalar state in a directed cycle of a partial function would give a shorter period. Since all (R_j\equiv3\pmod4),
+
+[
+\max R_j-\min R_j\ge4(p-1).
+\tag{3.1}
+]
+
+Because (N_j=Q_{\bar k}-D_0R_j),
+
+[
+\operatorname{osc}(\mathbf N)
+=============================
+
+D_0\operatorname{osc}(\mathbf R)
+\ge4D_0(p-1).
+]
+
+Using strict convexity (2.8) and integrality,
+
+[
+\operatorname{osc}(\boldsymbol\delta)
+\ge
+\operatorname{osc}(\mathbf N)+2.
+]
+
+Therefore
+
+[
+\boxed{
+\operatorname{osc}(\boldsymbol\delta)
+\ge
+4D_0(p-1)+2.
+}
+\tag{3.2}
+]
+
+There is a second, complementary bound from the energy identity.
+
+Let
+
+[
+c_j:=R_j-R_{j+1}.
+]
+
+The vertices (R_j) are distinct and (c_j\in4\mathbb Z\setminus{0}). Write (|c_j|=4d_j), (d_j\ge1). A cyclic tour through (p) distinct integers has total variation
+
+[
+\sum_jd_j\ge2(p-1).
+]
+
+For every positive integer (d),
+
+[
+d^2\ge3d-2.
+]
+
+Consequently,
+
+[
+\frac{\sum_jc_j^2}{\sum_j|c_j|}
+\ge
+4\left(2-\frac1{p-1}\right).
+\tag{3.3}
+]
+
+Since (\sum c_j=0),
+
+[
+\sum_j\delta_jc_j
+\le
+\frac{\operatorname{osc}(\boldsymbol\delta)}2
+\sum_j|c_j|.
+]
+
+Combining with RT-R15c gives
+
+[
+\boxed{
+\operatorname{osc}(\boldsymbol\delta)
+\ge
+4(\mathsf U+\mathsf V)
+\left(2-\frac1{p-1}\right).
+}
+\tag{3.4}
+]
+
+Thus:
+
+[
+\boxed{
+\operatorname{osc}(\boldsymbol\delta)
+\ge
+\max\left{
+4D_0(p-1)+2,,
+4(\mathsf U+\mathsf V)
+\left(2-\frac1{p-1}\right)
+\right}.
+}
+\tag{RT-R15d}
+]
+
+For (p=2), the recurrence gives the exact identity
+
+[
+\boxed{
+\delta_0-\delta_1
+=================
+
+(\mathsf U+\mathsf V)(R_0-R_1).
+}
+\tag{3.5}
+]
+
+Hence a two-cycle requires a defect difference divisible by (4(\mathsf U+\mathsf V)).
+
+This strengthens IA-R3.21 in two directions:
+
+* the (\mathsf U+\mathsf V) lower bound rises from (4(\mathsf U+\mathsf V)) to (6(\mathsf U+\mathsf V)) at period (3), approaching (8(\mathsf U+\mathsf V));
+* the independent (4D_0(p-1)+2) bound grows linearly with the period.
+
+---
+
+# 4. A block-free scalar sieve
+
+The preceding identities produce a necessary test depending only on the reduced row, (\bar k), and the proposed period (p).
+
+At a global minimum (R_j), the successor is at least (R_j+4). From (2.1),
+
+[
+Q_{\bar k}-\delta_j
+===================
+
+\mathsf UR_{j+1}-\mathsf VR_j
+\ge
+D_0R_j+4\mathsf U
+\ge
+3D_0+4\mathsf U.
+]
+
+Therefore
+
+[
+\boxed{
+Q_{\bar k}\ge7\mathsf U-3\mathsf V.
+}
+\tag{4.1}
+]
+
+At a global maximum (R_{j+1}), its predecessor is at most (R_{j+1}-4). Since (p) distinct residues congruent to (3\pmod4) have maximum at least (4p-1),
+
+[
+\boxed{
+Q_{\bar k}
+\ge
+D_0(4p-1)+4\mathsf V.
+}
+\tag{4.2}
+]
+
+Summing (2.1) gives
+
+[
+\sum_j\delta_j
+==============
+
+pQ_{\bar k}-D_0\sum_jR_j.
+]
+
+The smallest possible sum of (p) distinct positive integers congruent to (3\pmod4) is
+
+[
+3+7+\cdots+(4p-1)=p(2p+1).
+]
+
+Hence
+
+[
+\sum_j\delta_j
+\le
+p\bigl(Q_{\bar k}-D_0(2p+1)\bigr).
+\tag{4.3}
+]
+
+Since (\operatorname{osc}\boldsymbol\delta\le\sum\delta_j), (3.4) gives the necessary inequality
+
+[
+\boxed{
+4(\mathsf U+\mathsf V)
+\left(2-\frac1{p-1}\right)
+\le
+p\bigl(Q_{\bar k}-D_0(2p+1)\bigr).
+}
+\tag{4.4}
+]
+
+Thus a fixed-lift cycle of period (p\ge2) can exist only if the three purely row-level conditions (4.1), (4.2), and (4.4) all hold.
+
+In particular,
+
+[
+0\le\bar k
+\le
+\left\lfloor
+\frac{\rho_0-(7\mathsf U-3\mathsf V)}
+{\mathsf U D_0}
+\right\rfloor.
+\tag{4.5}
+]
+
+No legal-block enumeration is required.
+
+### Example: the reduced row ((13,8))
+
+Here
+
+[
+\mathsf U=8192,\quad
+\mathsf V=6561,\quad
+D_0=1631,\quad
+\rho_0=14501.
+]
+
+But
+
+[
+7\mathsf U-3\mathsf V
+=====================
+
+37661
+
+>
+
+14501.
+
+]
+
+Therefore (4.1) fails even at (\bar k=0), and there is no nonconstant fixed-lift cycle on this reduced row. In particular, any local decoder or intercept exceptions on ((13,8)) cannot assemble into an actual directed cycle.
+
+The same first barrier excludes ((27,17)):
+
+[
+\rho_0=548{,}440{,}271
+<
+7\mathsf U-3\mathsf V
+=====================
+
+552{,}103{,}607.
+]
+
+For rows that survive this barrier, (4.2) and (4.4) often leave only a short finite list of possible periods.
+
+---
+
+# 5. Multidigit coupled peel and bounded carry
+
+CTF-R1d shows that on the minimal-height branch the top source and top debt cannot be solved separately; only their signed sum is integral. The natural extension is not another attempt at pure absorption, but a full base-(2^B) digit decomposition.
+
+Let
+
+[
+\mathsf A_a^{\mathrm{br}}\eta=v,
+\qquad
+v_t=2^{H-L_t},
+]
+
+and choose any (B\ge1). Write coordinatewise
+
+[
+\eta=P^{(B)}+2^BZ^{(B)},
+\qquad
+0\le P_t^{(B)}<2^B,
+\qquad
+Z_t^{(B)}\ge0.
+\tag{5.1}
+]
+
+Thus (P^{(B)}) is the vector of low (B) binary digits of (\eta). CTF-R1b identifies these low digits from the cap source modulo (2^B). The packet’s valuation rigidity and cap congruence are recorded in CTF-R1–CTF-R1b.  
+
+Define the carry vector
+
+[
+q^{(B)}
+:=
+\mathsf A_a^{\mathrm{br}}Z^{(B)}.
+]
+
+Then
+
+[
+\boxed{
+v
+=
+
+\mathsf A_a^{\mathrm{br}}P^{(B)}
++
+2^Bq^{(B)},
+}
+\tag{5.2}
+]
+
+or coordinatewise,
+
+[
+q_t^{(B)}
+=========
+
+\frac{
+v_t
+---
+
+2^{a_t+1}P_{t+1}^{(B)}
++
+3P_t^{(B)}
+}{2^B}.
+\tag{5.3}
+]
+
+For (B=1), valuation rigidity gives (P^{(1)}=e^{\rm top}), and (5.2) is exactly the CTF-R1c/CTF-R2 coupled top peel:
+
+[
+q^{(1)}
+=======
+
+# \frac{v-\mathsf A_a^{\mathrm{br}}e^{\rm top}}2
+
+q^{\rm peel}.
+]
+
+Thus (q^{(B)}) is the genuine multidigit version of the coupled top debt.
+
+## Choosing the digit depth from the amplitude cap
+
+Assume (a_t\in{0,1}), and let (Y=Y_{n,u,H}) be the CTF-R3b amplitude cap. Put
+
+[
+B_Y
+:=
+1+\left\lfloor\log_2(2Y)\right\rfloor.
+\tag{5.4}
+]
+
+Under (0<z<u) and (u\ge2),
+
+[
+\alpha-1\le\sqrt2-1,
+\qquad
+\vartheta-1<\frac13.
+]
+
+Hence
+
+[
+3(\alpha-1)(\vartheta-1)<\frac12,
+\qquad
+Y>2^H.
+]
+
+Therefore
+
+[
+B_Y\ge H+2.
+\tag{5.5}
+]
+
+Since (v_t\le2^H), (5.3), (0\le P_t<2^{B_Y}), and (a_t\in{0,1}) imply the uniform carry bound
+
+[
+\boxed{
+-3\le q_t^{(B_Y)}\le3.
+}
+\tag{CTF-R5a}
+]
+
+More precisely, when (a_t=0), the lower bound improves to (q_t^{(B_Y)}\ge-1).
+
+## Every top arc becomes neutral
+
+At a top entrance (t_i^{\rm top}), the packet gives
+
+[
+L_{t_i}=H-1,\qquad e_{t_i}^{\rm top}=0.
+]
+
+Valuation rigidity implies (\eta_{t_i}=2x_i). Since (x_i\le Y),
+
+[
+0<\eta_{t_i}\le2Y<2^{B_Y}.
+]
+
+Consequently,
+
+[
+Z_{t_i}^{(B_Y)}=0
+]
+
+at every top entrance.
+
+For every top-to-top interval
+
+[
+I_i=[t_i^{\rm top},t_{i+1}^{\rm top}),
+]
+
+interval composition now gives
+
+[
+\boxed{
+\Theta_{I_i}!\left(q^{(B_Y)}\right)=0.
+}
+\tag{CTF-R5b}
+]
+
+The original positive first-return circuit has therefore been transformed into a family of **nonnegative zero-boundary neutral segments with source alphabet ([-3,3])**.
+
+For every prefix ([t_i,s)\subseteq I_i),
+
+[
+\Theta_{[t_i,s)}(q^{(B_Y)})
+===========================
+
+A_{[t_i,s)}Z_s^{(B_Y)}
+\ge0,
+\tag{5.6}
+]
+
+while for every suffix ([s,t_{i+1})),
+
+[
+\Theta_{[s,t_{i+1})}(q^{(B_Y)})
+===============================
+
+-B_{[s,t_{i+1})}Z_s^{(B_Y)}
+\le0.
+\tag{5.7}
+]
+
+Thus these are weighted Dyck excursions, not arbitrary signed relations.
+
+## Ordered primitive excursions
+
+Split an interval whenever (Z^{(B_Y)}) returns to zero. This gives a unique ordered decomposition into primitive excursions with
+
+[
+Z_{\rm start}=Z_{\rm end}=0,
+\qquad
+Z_t>0
+\quad\text{internally}.
+]
+
+The bounded carry alphabet rigidifies their endpoints:
+
+* A positive excursion can leave zero only through
+
+  [
+  a_t=0,\qquad
+  q_t^{(B_Y)}=2,\qquad
+  Z_t=0,\quad Z_{t+1}=1.
+  \tag{5.8}
+  ]
+
+* It can return to zero only through
+
+  [
+  q_t^{(B_Y)}=-3,\qquad
+  Z_t=1,\quad Z_{t+1}=0.
+  \tag{5.9}
+  ]
+
+Indeed, at (Z_t=0),
+
+[
+2^{a_t+1}Z_{t+1}=q_t^{(B_Y)},
+]
+
+and at (Z_{t+1}=0),
+
+[
+q_t^{(B_Y)}=-3Z_t.
+]
+
+This produces an ordered analogue of a Graver decomposition that preserves:
+
+[
+\text{temporal order},\quad
+\text{endpoint matching},\quad
+\text{nonnegativity},\quad
+\text{the actual legal word}.
+]
+
+That is exactly what RE-R4a says an ordinary relation-lattice decomposition does not preserve. The packet explicitly identifies legality, endpoint order, cap normalization, and bridge realizability as the missing inverse-theorem data. 
+
+There is also a useful dichotomy. Since the top intervals cover the entire temporal cycle, either
+
+[
+Z^{(B_Y)}\equiv0,
+]
+
+in which case
+
+[
+\max_t\eta_t<2^{B_Y}\le4Y,
+]
+
+so the entrance amplitude cap becomes a global amplitude cap; or at least one bounded-carry primitive excursion exists.
+
+This seems a more promising CTF closure coordinate than trying to solve (v^-) and (b^{\rm top}) separately.
+
+---
+
+# 6. An exact five-arc minimum gate
+
+On the closest-row branch of CTF-R2a, the only contracted arc types are
+
+[
+(8,9,1),\quad
+(32,27,7),\quad
+(8,9,5),\quad
+(16,9,5),\quad
+(32,27,23).
+]
+
+The packet derives these types and the positive circuit equations from the coupled peel.  
+
+Every top-entrance amplitude (x_i) is odd: at a top entrance (L_t=H-1), so (\nu_2(\eta_t)=1) and (x_i=\eta_t/2).
+
+Let (x=x_{i_\star}) be a global minimum.
+
+By CTF-R3a, the incoming arc must be supercritical (A>B). Thus it is one of
+
+[
+(32,27,7),\quad
+(16,9,5),\quad
+(32,27,23).
+]
+
+The outgoing arc cannot be supercritical. For such an outgoing arc, minimum monotonicity would require
+
+[
+x\le\frac q{A-B},
+]
+
+but the three thresholds are (7/5), (5/7), and (23/5), while their odd integrality domains begin at (27), (19), and (43), respectively. Hence the outgoing arc is one of
+
+[
+(8,9,1),\qquad(8,9,5).
+]
+
+Requiring both neighboring amplitudes to be odd gives the following exact CRT classes:
+
+| incoming arc | outgoing arc |           class of (x) |
+| ------------ | ------------ | ---------------------: |
+| ((32,27,7))  | ((8,9,1))    | (x\equiv239\pmod{432}) |
+| ((32,27,7))  | ((8,9,5))    | (x\equiv347\pmod{432}) |
+| ((16,9,5))   | ((8,9,1))    |  (x\equiv47\pmod{144}) |
+| ((16,9,5))   | ((8,9,5))    |  (x\equiv11\pmod{144}) |
+| ((32,27,23)) | ((8,9,1))    | (x\equiv415\pmod{432}) |
+| ((32,27,23)) | ((8,9,5))    |  (x\equiv91\pmod{432}) |
+
+Below (155), the only possibilities are
+
+[
+x=11,\qquad47,\qquad91.
+]
+
+Their forced successors are respectively
+
+[
+11\longmapsto13,\qquad
+47\longmapsto53,\qquad
+91\longmapsto103.
+]
+
+But none of (13,53,103) lies in the odd source domain of any of the five arc types. Therefore:
+
+[
+\boxed{
+x_{\min}\ge155
+}
+\tag{CTF-R3c}
+]
+
+for every positive integral circuit in the CTF-R2a five-arc language.
+
+Consequently,
+
+[
+\boxed{
+Y_{n,u,H}<155
+\Longrightarrow
+\text{no five-arc CTF circuit.}
+}
+\tag{6.1}
+]
+
+The numerical threshold is not by itself asymptotic closure, but the method is important: exact odd endpoint conditions roughly double the immediate CRT modulus, and radius lifting can be performed symbolically on local arc words rather than by enumerating amplitudes in a state box.
+
+---
+
+# 7. The correct minimum-root dichotomy
+
+CTF-R3a also gives a useful structural split at a global minimum.
+
+Every backward block ending at the minimum is supercritical. For a proper forward block (I) starting at the minimum, either:
+
+[
+A_I>B_I,
+]
+
+in which case the backward and forward congruences give a genuine two-sided CRT pin; or
+
+[
+A_I\le B_I,
+]
+
+in which case
+
+[
+A_Ix_{\rm end}-B_Ix_{\min}=q_I>0
+]
+
+implies
+
+[
+x_{\rm end}>x_{\min}.
+]
+
+Thus every proposed circuit lies in one of two regimes:
+
+1. **Proper supercritical cut:** some proper forward block is supercritical, and the exact interval/CRT hierarchy applies.
+
+2. **Terminal-crossing normal form:** every proper forward block from the minimum is subcritical, so the multiplier-discrepancy path remains nonpositive at every proper prefix and crosses to its positive full-lap value only on the final arc.
+
+On a row that is indecomposable in the positive semigroup
+
+[
+\mathcal S_+
+============
+
+{(p,d)\in\mathbb Z_{\ge0}^2:2^p>3^d},
+]
+
+the terminal-crossing form is forced: a proper supercritical forward block and its supercritical backward complement would decompose ((n,u)) into two elements of (\mathcal S_+). In two-dimensional lattice language, the indecomposable rows are the upper Hilbert-basis or continued-fraction boundary rows.
+
+This suggests treating the terminal-crossing branch with Christoffel/Hilbert-basis geometry rather than attempting to force a forward CRT block that cannot exist there.
+
+---
+
+# 8. Recommended next steps
+
+The first formal patch should be RT-R15a–RT-R15b. The proof is short and appears to close the fully glued noncoprime branch throughout the entire IA-R7.3 certified reduced-length range.
+
+For reduced rows above (n_{\rm cert}), the next computation should be a **row-only sieve**, not a bridge census. For each convergent or semiconvergent reduced row, compute (\rho_0), then test (4.1), (4.2), and (4.4). Only surviving pairs ((\bar k,p)) should reach any block-level search. The mechanical/Sturmian recurrence should allow (\rho_0) to be evaluated by Euclidean recursion rather than (O(u_0)) term enumeration.
+
+For CTF, the next proof target should be:
+
+> **Bounded-carry excursion theorem.** Classify primitive nonnegative zero-to-zero paths
+> [
+> 2^{a_t+1}Z_{t+1}-3Z_t=q_t,
+> \qquad
+> q_t\in[-3,3],
+> ]
+> that also satisfy the cap-digit compatibility equation (5.3), the legal (a)-word constraints, and the top-component boundary data.
+
+The search should enumerate primitive excursions by length and maximum (Z), retaining the full digit compatibility rather than allowing arbitrary (q\in[-3,3]). The immediate questions are whether every excursion contains a forced elementary (0\to1\to0) cell, whether removing such a cell preserves cap legality, and whether any non-elementary excursion forces a positive IA-R4 interval gap.
+
+In parallel, the five-arc closest-row branch should use a **symbolic local-CRT tree**. Starting from the six minimum classes above, extend legal predecessor and successor windows one radius at a time, retaining exact residue classes and interval bounds. This directly implements CTF-R3a/R3b and avoids the freely mixed-arc defect exhibited by CTF-N1.
+
+The main conceptual conclusion is that the two unresolved regimes now have different natural coordinates:
+
+[
+\begin{array}{c|c}
+\text{noncoprime RT branch}
+&
+\text{mechanical ceiling, scalar headroom, Green smoothing}
+[2mm]
+\text{coprime CTF branch}
+&
+\text{multidigit carry, ordered neutral excursions, local CRT}
+\end{array}
+]
+
+Generic relation-lattice or Graver coordinates should be secondary screens inside these ordered structures, not the primary closure mechanism.

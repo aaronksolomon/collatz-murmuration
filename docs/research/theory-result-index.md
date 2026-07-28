@@ -407,6 +407,17 @@ Source:
   boundary debt in $\{-2,-1,0,1\}$.  Absorption of that debt while preserving
   positive integral repayment is not part of the result.
 
+- **Reduced mechanical ceiling and fixed-lift smoothing (RT-R16).** —
+  *Proved in the fully glued positive reduced-block setting; the
+  reduced-length exclusion additionally imports IA-R7.3 and the verified
+  basin below $2^{71}$.* Every lifted block-boundary value is at most
+  $m_{\mathrm{mech}}(n_0,u_0)$. Hence no nontrivial fully glued noncoprime
+  cycle has
+  $n_0\le114{,}208{,}327{,}603$. In a fixed-lift layer, the scalar entrance
+  displacement is exactly the RT-R9 sheet potential; the resulting positive
+  headroom smoothing gives length-dependent defect-oscillation bounds and
+  block-free necessary row conditions.
+
 ### 1.2c Integer-admissibility canonical consolidation
 
 Source:
@@ -585,11 +596,27 @@ Source:
   The same cap gives an explicit row- and height-dependent bound on the first
   positive-repayment distance.
 
+- **Exact five-arc minimum gate (CTF-R3c).** — *Proved under the CTF-R2a
+  closest-row hypotheses, including $u\ge67$.* Exact odd endpoint CRT at a
+  global minimum leaves only three candidates below $155$, and each has a
+  forced successor with no outgoing arc in the five-type language. Hence
+  $x_{\min}\ge155$, and $Y_{n,u,H}<155$ excludes the five-arc circuit.
+
 - **Prefix-weighted noncoprime sheet energy (CTF-R4).** — *Proved in the
   cofactor-closed noncoprime sheet setting.* Pointwise dyadic divisibility of
   sheet carry strengthens the oscillation wall by its carry-mass-weighted
   average divisibility. Turning this into graph exclusion still requires a
   separate depth-to-divisibility theorem.
+
+- **Multidigit coupled peel and ordered excursions (CTF-R5).** — *Proved
+  under the CTF-R3 hypotheses.* Splitting the canonical dense repayment at a
+  binary digit depth chosen from the CTF-R3b amplitude cap gives an integral
+  high-digit recurrence with carry alphabet contained in
+  $\{-3,\ldots,3\}$. Every top-to-top interval is a zero-boundary segment and
+  decomposes uniquely into ordered nonnegative primitive excursions, whose
+  departures and returns have forced carries $2$ and $-3$. The result does
+  not prove that an excursion can be removed while preserving cap legality or
+  admissibility.
 
 ### 1.3 AB minimax
 

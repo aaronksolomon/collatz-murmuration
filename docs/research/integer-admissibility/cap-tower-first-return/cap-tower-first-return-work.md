@@ -489,3 +489,108 @@ one open-ended task paragraph. The redundant standalone definitions,
 derivations, empirical boundary, and output-format constraints were removed.
 Simple calculations and small tests remain permitted; only complex
 computation and large-scale search are excluded.
+
+## Entry 10: GPT Pro Positive-Closure Return And Audit
+
+**Status: completed 2026-07-28; selected claims promoted, proposed directions
+retained without strategy reconciliation.**
+
+The user supplied the GPT Pro return requested in Entry 9. Its byte-exact
+snapshot is
+[`positive-closure-theory-return-2026-07-28.txt`](./snapshots/positive-closure-theory-return-2026-07-28.txt),
+with SHA-256 digest
+`010bdd5608d1b8ac5733ce3a329c62b46b399fbdfbc028b312487df3ac1c160e`.
+The claim-by-claim and symbol audit is
+[`positive_closure_theory_audit_20260728.md`](../../../../working_data/ia05_theory_push_20260727/positive_closure_theory_audit_20260728.md).
+
+Three theorem packages survived audit:
+
+1. **RT-R16** proves the reduced mechanical maximum principle
+
+   ```math
+   \max_s\widehat R_s
+   \le
+   m_{\mathrm{mech}}(n_0,u_0)
+   ```
+
+   for every fully glued positive reduced-block tuple. With IA-R7.3 and the
+   imported basin below $2^{71}$, this excludes nontrivial noncoprime cycles
+   for
+
+   ```math
+   n_0\le114{,}208{,}327{,}603.
+   ```
+
+   In a fixed-lift layer, RT-R16 also identifies scalar entrance displacement
+   with the RT-R9 sheet potential, gives a positive headroom smoothing
+   formula, strengthens defect oscillation as a function of cycle length,
+   and supplies block-free necessary row conditions. The received
+   `RT-R15a`--`RT-R15d` labels were replaced because RT-R15 already denotes
+   the positive top-layer peel.
+2. **CTF-R3c** proves $x_{\min}\ge155$ in the conditional CTF-R2a five-arc
+   language by exact odd endpoint CRT and a successor obstruction.
+3. **CTF-R5** decomposes the canonical dense repayment at a digit depth
+   selected from $Y_{n,u,H}$. The high-digit recurrence has carry alphabet
+   $\{-3,\ldots,3\}$, every top-to-top interval has zero high-digit boundary,
+   and its nonnegative state decomposes into ordered primitive excursions
+   with forced departure carry $2$ and return carry $-3$.
+
+The small exact checks in the return were independently reproduced: the 205
+coprime reduced rows with $0<z_0<u_0$ and $n_0\le71$ have
+
+```math
+\max
+\frac{m_{\mathrm{mech}}(n_0,u_0)}{2^{n_0}}
+=
+\frac{23}{160}
+```
+
+at $(5,3)$; the mechanical numerators at $(13,8)$ and $(27,17)$ are
+$14{,}501$ and $548{,}440{,}271$; and the six CTF minimum CRT classes and
+their three sub-$155$ candidates agree with the return. These checks support
+displayed exact examples and were not promoted as a separate computational
+result.
+
+The audit did **not** promote the interpretation of CTF-R5 as a
+legality-preserving Graver inverse. Excursion decomposition occurs inside one
+existing legal solution, but removing an excursion is not known to preserve
+the low-digit cap equation, canonical rooting, cap primitivity, or
+admissibility. The claimed identification of positive-semigroup
+indecomposables with the relevant continued-fraction boundary also lacked a
+complete definition and proof.
+
+The hard edge exposed by this round is branch-specific:
+
+```math
+\begin{array}{c|c}
+\text{noncoprime}
+&
+\text{no all-row comparison between legal defect supply and the
+RT-R16 required oscillation}
+\\
+\text{coprime}
+&
+\text{no contraction, removal, or ranking of a bounded-carry excursion
+that preserves the full cap/legal image}
+\end{array}
+```
+
+Thus the return improves scale control on the noncoprime branch and gives a
+more faithful ordered coordinate on the coprime branch, but proves neither
+all-row fixed-lift exclusion nor CTF-C2.
+
+The highest-value follow-up questions are:
+
+1. whether RT-R16.6 becomes universally inconsistent after an exact all-row
+   upper bound on legal defect oscillation, or whether an asymptotic scalar
+   survivor family exists;
+2. whether CTF-R5 primitive excursions admit a cap-compatible removal or a
+   counterexample to every such removal;
+3. whether the seven-symbol carry alphabet yields a length or state bound
+   independent of the scale-dependent digit depth; and
+4. whether the actual closest-row language makes the CTF-R3c symbolic CRT
+   tree finite or empty.
+
+This entry updates the RT and CTF results files and the theorem index only.
+It does not update IA Directions 05, canonical conjectures, debts, State
+Packet 06, root TODOs, or broader navigation.

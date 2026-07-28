@@ -1,7 +1,7 @@
 # Resonant Transfer Results
 
-Status: canonical exact-results note for RT-R1--RT-R15
-Date: 2026-07-22
+Status: canonical exact-results note for RT-R1--RT-R16
+Date: 2026-07-28
 
 This file follows
 [`results-file-standard.md`](../../results-file-standard.md), including its
@@ -11,11 +11,13 @@ The source theory returns are preserved byte-exactly under
 independently reconstructed and checked.
 
 RT-R1--RT-R10 establish the formal representative-level transfer framework,
-RT-R11 records an exact finite height-two wall certificate, and RT-R12--RT-R15
+RT-R11 records an exact finite height-two wall certificate, RT-R12--RT-R15
 give lifted cylinder gluing, the legal four-quantum wall, its finite
-compatibility state, and an exact positive top-layer peel.  They do not prove
-the remaining lifted-cylinder cycle rigidity, pin-perfect rigidity, a uniform
-bounded pin radius, peel absorption, or Collatz cycle nonexistence.
+compatibility state, and an exact positive top-layer peel, and RT-R16 adds a
+reduced mechanical ceiling and fixed-lift scalar consequences. They do not
+prove the remaining all-row lifted-cylinder cycle rigidity, pin-perfect
+rigidity, a uniform bounded pin radius, peel absorption, or Collatz cycle
+nonexistence.
 
 ## 1. Setting And Imported Foundations
 
@@ -2391,7 +2393,370 @@ bridge height by one and introduces a bounded signed legal boundary debt.
 What remains unproved is that this debt can always be excluded by interval
 transfer or absorbed while preserving positive integral repayment.
 
-## 17. Surviving Interfaces And Open Boundary
+## 17. RT-R16 — Reduced Mechanical Ceiling And Fixed-Lift Smoothing
+
+**Status: RT-R16.1 and RT-R16.3--RT-R16.6 are proved in the fully glued
+positive reduced-block setting. RT-R16.2 additionally imports IA-R7.3 and
+the verified positive basin below $2^{71}$.**
+
+Let a fully glued tuple of legal reduced bridges have lifted block-boundary
+values
+
+```math
+x_s:=\widehat R_s,
+\qquad
+x_{s+1}:=\widehat H_s.
+```
+
+Write
+
+```math
+\delta_s
+:=
+\rho_{\mathrm{mech}}(n_0,u_0)-\rho(K^{(s)})
+\ge0.
+```
+
+The block equation is
+
+```math
+\mathsf Ux_{s+1}-\mathsf Vx_s
+=
+\rho_{\mathrm{mech}}(n_0,u_0)-\delta_s.
+\tag{RT-R16.1a}
+```
+
+### RT-R16.1 — Reduced mechanical maximum principle
+
+The entire lifted boundary orbit lies below the reduced mechanical floor:
+
+```math
+\boxed{
+\max_s x_s
+\le
+m_{\mathrm{mech}}(n_0,u_0)
+=
+\frac{\rho_{\mathrm{mech}}(n_0,u_0)}{D_0}.}
+\tag{RT-R16.1}
+```
+
+**Proof.** Choose $s$ such that
+$x_{s+1}=M:=\max_jx_j$. Since $x_s\le M$ and $\delta_s\ge0$,
+
+```math
+D_0M
+\le
+\mathsf UM-\mathsf Vx_s
+=
+\rho_{\mathrm{mech}}(n_0,u_0)-\delta_s
+\le
+\rho_{\mathrm{mech}}(n_0,u_0).
+```
+
+Divide by $D_0>0$. $\square$
+
+### RT-R16.2 — Certified reduced-length exclusion
+
+Conditional on the imported verified positive basin below $2^{71}$,
+
+```math
+\boxed{
+n_0\le114{,}208{,}327{,}603
+\Longrightarrow
+\text{no nontrivial fully glued noncoprime positive cycle}.}
+\tag{RT-R16.2}
+```
+
+Consequently every remaining fully glued noncoprime candidate satisfies
+
+```math
+n_0\ge114{,}208{,}327{,}604,
+\qquad
+n=dn_0\ge228{,}416{,}655{,}208.
+\tag{RT-R16.2a}
+```
+
+**Proof.** IA-R7.3 and IA-R7.0 give
+$m_{\mathrm{mech}}(n_0,u_0)<2^{71}$ throughout the displayed reduced-length
+range. RT-R16.1 then places every block-boundary orbit value below $2^{71}$.
+A positive periodic orbit containing such a value reaches the verified
+trivial cycle and is therefore itself trivial. For a noncoprime row,
+$d\ge2$, giving the full-length lower bound. $\square$
+
+### RT-R16.3 — Mechanical fixed-lift ceiling
+
+On a fixed-lift cycle, $x_s=R_s+\mathsf U\bar k$ and
+$R_s\equiv3\pmod4$. Hence
+
+```math
+\boxed{
+\bar k
+\le
+\left\lfloor
+\frac{m_{\mathrm{mech}}(n_0,u_0)-3}{\mathsf U}
+\right\rfloor.}
+\tag{RT-R16.3}
+```
+
+This sharpens RT-R14a.4 whenever the right side is smaller.
+
+### RT-R16.4 — Scalar smoothing normal form
+
+For a fixed lift $\bar k$, put
+
+```math
+\rho_{\bar k}^{\mathrm{eff}}
+:=
+\rho_{\mathrm{mech}}(n_0,u_0)-\mathsf U D_0\bar k.
+```
+
+Writing $R_j:=R(K^{(j)})$ and $\delta_j:=\delta(K^{(j)})$, every edge obeys
+
+```math
+\mathsf U R_{j+1}-\mathsf V R_j
+=
+\rho_{\bar k}^{\mathrm{eff}}-\delta_j.
+\tag{RT-R16.4a}
+```
+
+The RT-R9 sheet potential may therefore be chosen as $r_j=-R_j$, so
+
+```math
+c_j^{\mathrm{sh}}
+=r_{j+1}-r_j
+=R_j-R_{j+1}.
+```
+
+The sheet-energy identity becomes
+
+```math
+\boxed{
+\sum_j\delta_j(R_j-R_{j+1})
+=
+\frac{\mathsf U+\mathsf V}{2}
+\sum_j(R_j-R_{j+1})^2.}
+\tag{RT-R16.4b}
+```
+
+Define the mechanical headroom
+
+```math
+\mathcal N_j^{\mathrm{room}}
+:=
+\rho_{\bar k}^{\mathrm{eff}}-D_0R_j.
+```
+
+Then
+
+```math
+\boxed{
+\mathsf U\mathcal N_{j+1}^{\mathrm{room}}
+-\mathsf V\mathcal N_j^{\mathrm{room}}
+=D_0\delta_j.}
+\tag{RT-R16.4c}
+```
+
+For a length-$p$ directed cycle, put
+
+```math
+S_p^{\mathrm{cyc}}
+:=
+\frac{\mathsf U^p-\mathsf V^p}{D_0}
+=
+\sum_{h=0}^{p-1}\mathsf U^h\mathsf V^{p-1-h}.
+```
+
+Cyclic composition gives the positive smoothing formula
+
+```math
+\boxed{
+\mathcal N_j^{\mathrm{room}}
+=
+\frac1{S_p^{\mathrm{cyc}}}
+\sum_{h=0}^{p-1}
+\mathsf U^h\mathsf V^{p-1-h}\delta_{j+h}.}
+\tag{RT-R16.4d}
+```
+
+Consequently,
+
+```math
+\min_j\delta_j
+\le
+\mathcal N_i^{\mathrm{room}}
+\le
+\max_j\delta_j,
+\qquad
+\sum_j\mathcal N_j^{\mathrm{room}}
+=
+\sum_j\delta_j.
+\tag{RT-R16.4e}
+```
+
+If the cycle is nonconstant, both inequalities in the first relation are
+strict. Moreover, all $\mathcal N_j^{\mathrm{room}}$ lie in one residue
+class modulo $4D_0$.
+
+**Proof.** Equation (RT-R16.4a) follows by substituting the fixed lift into
+the fully glued block equation. The potential and energy identities are the
+resulting specialization of RT-R9.2 and RT-R9.4. Direct substitution gives
+(RT-R16.4c); one cyclic iteration proves (RT-R16.4d). Its coefficients are
+positive and sum to $S_p^{\mathrm{cyc}}$, proving the convexity statements.
+Summing (RT-R16.4c) proves the mean identity. Finally,
+$R_j\equiv3\pmod4$ makes every headroom difference divisible by $4D_0$.
+$\square$
+
+### RT-R16.5 — Length-dependent defect oscillation
+
+If a fixed-lift scalar cycle has least period $p\ge2$, then
+
+```math
+\boxed{
+\operatorname{osc}(\boldsymbol\delta)
+\ge
+\max\left\{
+4D_0(p-1)+2,\
+4(\mathsf U+\mathsf V)
+\left(2-\frac1{p-1}\right)
+\right\}.}
+\tag{RT-R16.5}
+```
+
+For $p=2$, one has the exact identity
+
+```math
+\boxed{
+\delta_0-\delta_1
+=
+(\mathsf U+\mathsf V)(R_0-R_1).}
+\tag{RT-R16.5a}
+```
+
+**Proof.** The deterministic scalar map has distinct $R_j$ on a least-period
+cycle. Since all are $3\bmod4$,
+
+```math
+\operatorname{osc}(\mathbf R)\ge4(p-1).
+```
+
+The headroom has oscillation
+$D_0\operatorname{osc}(\mathbf R)$. Strict integral convexity in
+(RT-R16.4d) leaves at least one integer unit at each end, giving the first
+bound.
+
+For the second, put $c_j=R_j-R_{j+1}=4d_j$ in absolute value, with
+$d_j\ge1$. A cyclic tour through $p$ distinct integers has
+$\sum_jd_j\ge2(p-1)$. Since $d^2\ge3d-2$,
+
+```math
+\frac{\sum_jc_j^2}{\sum_j|c_j|}
+\ge
+4\left(2-\frac1{p-1}\right).
+```
+
+Combine this with (RT-R16.4b) and
+
+```math
+\sum_j\delta_jc_j
+\le
+\frac{\operatorname{osc}(\boldsymbol\delta)}2
+\sum_j|c_j|.
+```
+
+Direct subtraction of the two edge equations proves (RT-R16.5a).
+$\square$
+
+### RT-R16.6 — Block-free scalar sieve
+
+Every least-period fixed-lift cycle of length $p\ge2$ necessarily satisfies
+
+```math
+\boxed{
+\rho_{\bar k}^{\mathrm{eff}}
+\ge7\mathsf U-3\mathsf V,}
+\tag{RT-R16.6a}
+```
+
+```math
+\boxed{
+\rho_{\bar k}^{\mathrm{eff}}
+\ge D_0(4p-1)+4\mathsf V,}
+\tag{RT-R16.6b}
+```
+
+and
+
+```math
+\boxed{
+4(\mathsf U+\mathsf V)
+\left(2-\frac1{p-1}\right)
+\le
+p\left(
+\rho_{\bar k}^{\mathrm{eff}}-D_0(2p+1)
+\right).}
+\tag{RT-R16.6c}
+```
+
+In particular,
+
+```math
+\bar k
+\le
+\left\lfloor
+\frac{
+\rho_{\mathrm{mech}}(n_0,u_0)-(7\mathsf U-3\mathsf V)
+}{
+\mathsf U D_0
+}
+\right\rfloor.
+\tag{RT-R16.6d}
+```
+
+**Proof.** At a global minimum $R_j$, its distinct successor is at least
+$R_j+4$. Since $\delta_j\ge0$ and $R_j\ge3$, (RT-R16.4a) gives
+(RT-R16.6a). At a global maximum $R_{j+1}$, its predecessor is at most
+$R_{j+1}-4$, while $p$ distinct positive residues congruent to $3\bmod4$
+have maximum at least $4p-1$; this gives (RT-R16.6b).
+
+Summing (RT-R16.4a) gives
+
+```math
+\sum_j\delta_j
+=
+p\rho_{\bar k}^{\mathrm{eff}}-D_0\sum_jR_j.
+```
+
+The least possible sum of the $p$ distinct residues is $p(2p+1)$. Since
+$\boldsymbol\delta\ge0$,
+$\operatorname{osc}(\boldsymbol\delta)\le\sum_j\delta_j$. Combine this with
+the second RT-R16.5 bound to obtain (RT-R16.6c). Equation (RT-R16.6d) is
+(RT-R16.6a) solved for $\bar k$. $\square$
+
+For example, the reduced row $(13,8)$ has
+
+```math
+\mathsf U=8192,
+\quad
+\mathsf V=6561,
+\quad
+\rho_{\mathrm{mech}}(13,8)=14501
+<
+7\mathsf U-3\mathsf V=37661.
+```
+
+The row $(27,17)$ similarly has
+
+```math
+\rho_{\mathrm{mech}}(27,17)=548{,}440{,}271
+<
+7\mathsf U-3\mathsf V=552{,}103{,}607.
+```
+
+Thus neither row supports a nonconstant fixed-lift cycle. These scalar
+conditions are necessary, not sufficient. Beyond the IA-R7.3 certificate no
+proved all-row comparison makes them universally inconsistent.
+
+## 18. Surviving Interfaces And Open Boundary
 
 The audit produces the following exact separation.
 
@@ -2423,6 +2788,11 @@ The audit produces the following exact separation.
   cycles of a deterministic finite lifted-cylinder map with early divergence.
 - RT-R15 gives an exact positive top-layer peel for high bridges, but not the
   positivity-preserving absorption needed for induction.
+- RT-R16 bounds every fully glued reduced-block orbit by the reduced
+  mechanical floor, excludes the complete IA-R7.3 reduced-length range under
+  the verified basin, and gives fixed-lift smoothing, oscillation, and
+  row-only necessary conditions. It does not exclude every reduced row above
+  that certificate.
 
 The missing theorem is not another formal connector.  It is a legal rigidity
 statement coupling the reconstructed positive source to the two signed sheet
@@ -2431,7 +2801,7 @@ accepted coupled repayment except through a repeated configuration or through
 a correction whose exact cost violates the available positive-work budget.
 Neither split exactness nor primewise completeness proves that statement.
 
-## 18. Source Map
+## 19. Source Map
 
 - Byte-exact transverse theory return:
   [`resonant-transfer-transverse-theory-return-2026-07-21.txt`](./snapshots/resonant-transfer-transverse-theory-return-2026-07-21.txt)
@@ -2445,5 +2815,7 @@ Neither split exactness nor primewise completeness proves that statement.
   [`resonant-transfer-legal-intercept-rigidity-theory-return-2026-07-22.txt`](./snapshots/resonant-transfer-legal-intercept-rigidity-theory-return-2026-07-22.txt)
 - Byte-exact lifted-cylinder/quantized-wall return:
   [`resonant-transfer-lifted-cylinder-quantized-wall-theory-return-2026-07-22.txt`](./snapshots/resonant-transfer-lifted-cylinder-quantized-wall-theory-return-2026-07-22.txt)
+- Byte-exact positive-closure return supplying RT-R16:
+  [`positive-closure-theory-return-2026-07-28.txt`](../cap-tower-first-return/snapshots/positive-closure-theory-return-2026-07-28.txt)
 - Audit and development history:
   [`resonant-transfer-work.md`](./resonant-transfer-work.md)
