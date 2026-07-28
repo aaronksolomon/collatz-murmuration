@@ -4,6 +4,10 @@ This folder contains actual prompt objects: state or context plus a requested
 task. Reusable task-neutral mathematical state belongs in
 [`../state-packets/`](../state-packets/).
 
+The current external-theory workflow is direct user submission to GPT Pro:
+Codex prepares prompt files but does not submit them or create runner
+artifacts.
+
 ## Files
 
 | File | Role |
