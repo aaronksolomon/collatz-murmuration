@@ -1,14 +1,14 @@
 # Integer Admissibility Canonical Symbol Glossary
 
-Date: 2026-07-26
+Date: 2026-07-27
 
-Status: canonical live-symbol registry for the 62 addressable results in the nine live IA families; theorem-text migration remains pending
+Status: canonical symbol registry used by the integrated live spine and first Phase C historical companion; full historical-family symbol audit remains Phase D
 
 ## Purpose And Scope
 
 This is the canonical notation registry for the 62 addressable results in the nine live IA families. It presents each mathematical object and definition before its notation so that the notation remains subordinate to mathematical meaning rather than historical spelling.
 
-This promotion changes the canonical registry only. It does not migrate theorem statements, source result files, the project-wide glossary, equation labels, or result numbers. Historical aliases are included only as migration notes for the later exact replacement map. The 47 `IAH` results are outside its scope and retain source-local notation.
+The integrated [`ia-canonical-results.md`](./ia-canonical-results.md) uses this registry. The Phase C [`ia-canonical-historical-results.md`](./ia-canonical-historical-results.md) uses existing canonical bridge, loss, span, pin, row, and residue notation where the translation is exact, and defines selector- or grammar-local objects in place. The promotion does not rewrite source result files, the project-wide glossary, or historical equation labels. Historical aliases remain migration notes rather than authorization for inferred replacement. The complete typed symbol audit for the other historical-family rows remains Phase D work.
 
 The governing rules are:
 
@@ -1097,4 +1097,4 @@ Final review confirmed that:
 
 The object-coverage, structural-order, orientation, namespace, exactness, and typing gates are closed. The exact 62-result classification is recorded in [`canonical-live-symbol-coverage.md`](./canonical-results-consolidation/canonical-live-symbol-coverage.md) and its machine-readable companion.
 
-New canonical family drafts use this glossary from their first line. Existing theorem text retains its historical notation until the exact source replacement map is built and checked. No source theorem may be migrated by an inferred search-and-replace: every replacement must preserve type, coordinate order, rooting, hypotheses, and equation references.
+The integrated canonical theorem, its retained family-draft build inputs, and the exact translated objects in the Phase C historical companion use this glossary. Existing source theorem text retains its historical notation. No source theorem or historical family may be migrated by an inferred search-and-replace: every replacement must preserve type, coordinate order, rooting, hypotheses, and equation references. A Phase C row marked `pending Phase D translation audit` makes no symbol or RT/RE-equivalence claim.

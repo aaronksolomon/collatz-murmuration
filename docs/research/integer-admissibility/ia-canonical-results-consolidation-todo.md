@@ -1,15 +1,16 @@
 # IA Canonical Results Consolidation TODO
 
-Date: 2026-07-23
-Status: theoretical survey complete through Wave 29 and the named low-rank delta;
-independent-result family clustering and dependency ordering are complete;
-the sixteen nodes and 109 addressable results have been split into a 62-result
-live symbol/numbering set and a 47-result historical `IAH` set; the reviewed
-live symbol system is promoted into the canonical glossary; live layout,
-numbering, and the exact 62-row numbering map are complete; direct contained
-family conversion and comparison audit are complete for all nine live
-families; theory synthesis and new structural computation remain paused; no
-theorem source is superseded
+Date: 2026-07-27
+Status: completed live-spine consolidation process; nine-family integration
+validated; remaining historical canonicalization and workspace cleanup moved
+to `ia-workspace-cleanup-and-canonicalization-todo.md`
+
+Completion note added 2026-07-27: Sections 10.3--10.5 are retained as
+historical IA-04-era proposals, not current execution gates. Their still-useful
+exception-class, translation-loss, and falsification-boundary concerns are
+carried by Phases C--D and G of
+[`ia-workspace-cleanup-and-canonicalization-todo.md`](./ia-workspace-cleanup-and-canonicalization-todo.md).
+Current Direction 05 research may proceed in parallel with that cleanup.
 
 ## 1. Decision And Intended Artifact
 
@@ -380,22 +381,12 @@ with the surviving IA debts.
 - [ ] Confirm mechanically that no empirical label is cited in a theoretical
   proof dependency.
 
-## 10. Current Completion Sequence After Wave 2
+## 10. Completed IA-04-Era Sequence After Wave 2
 
-The remaining survey is bounded and mechanically enumerable, but it is not
-assumed small. The canonical results file must be completed before the next
-broad theory request. Do not stop after a closure-only RT appendix, and do
-not begin a new structural probe merely because RT-R14 supplies a finite
-state space.
-
-This gate blocks new theory pushes and structural computation, not parallel
-manuscript drafting. Manuscript work may continue concurrently provided every
-change remains under
-`docs/research/integer-admissibility/manuscript/`. It must not modify theorem
-sources, the theory-result index, consolidation artifacts, directions, state
-packets, tools, tests, or data. Any manuscript discovery that would change a
-proved result or the stable-label population waits for an explicit
-post-baseline delta wave.
+This sequence records how the live-spine consolidation was completed. Its
+former block on theory pushes and structural computation is retired. Direction
+05 and Packet 06 now govern research, while the cleanup TODO governs the
+remaining historical canonicalization and artifact work.
 
 ### 10.1 Complete the dependency-ordered source survey
 
@@ -658,9 +649,9 @@ unresolved members.
   the source and monolithic files unchanged.
 - [x] Open and comparison-audit the contained IA-R8 boundary-complexity family
   and the standalone IA-R9 external positive-cycle length result.
-- [ ] Expand and validate the canonical results file against the final
+- [x] Expand and validate the canonical results file against the final
   numbered spine.
-- [ ] Prefer absorbing earlier work as direct corollaries of the smallest
+- [x] Prefer absorbing earlier work as direct corollaries of the smallest
   adequate canonical family. Add a new canonical family only when the
   reciprocal minimality audit rules out an existing result plus a natural
   source-series connector.
@@ -669,16 +660,16 @@ unresolved members.
   leaving a detached RT appendix or creating a duplicate IA-R7 family.
 - [x] Complete the forward and reverse source maps for the full disposition
   population.
-- [ ] Replace the partial-status header only after every stable label has a
+- [x] Replace the partial-status header only after every stable label has a
   checked disposition and every admitted implication has a proof pointer in
   provenance.
-- [ ] Rewrite the exact open boundary in the provenance companion from the
+- [x] Rewrite the exact open boundary in the provenance companion from the
   completed canonical spine, without importing strategy recommendations or
   positive conjectural claims into the results file.
-- [ ] Confirm that every live conjecture and unproved positive claim has been
+- [x] Confirm that every live conjecture and unproved positive claim has been
   removed from the canonical results file and placed in
   `ia-canonical-conjectures.md`.
-- [ ] Synchronize the finalized theorem file, canonical symbol glossary,
+- [x] Synchronize the finalized theorem file, canonical symbol glossary,
   provenance companion, generated crosswalk, and conjecture registry before
   beginning the exceptional-class compatibility audit.
 
@@ -688,6 +679,11 @@ genuine replacement requires an explicit supersession and source-migration
 map.
 
 ### 10.3 Audit compatibility of the surviving exceptional classes
+
+Retired as a blocking IA-04 gate on 2026-07-27. The material below is
+historical planning provenance; Phase C preserves negative and closed
+exception classes, Phase D audits translation loss, and Phase G validates the
+resulting canonical bundle.
 
 Create
 `canonical-results-consolidation/closure-compatibility-audit.md` after the
@@ -722,6 +718,9 @@ canonical spine fixes the final objects and theorem boundaries.
 
 ### 10.4 Prepare the unified-theory handoff
 
+Retired as a blocking IA-04 gate on 2026-07-27. Direction 05 and Packet 06
+govern current theory handoffs.
+
 Only after Sections 10.1--10.3 are complete, prepare a self-contained theory
 packet containing:
 
@@ -741,6 +740,10 @@ small discriminating computations and state what each would falsify.
 
 ### 10.5 Gate all new structural computation
 
+Retired as a blocking IA-04 gate on 2026-07-27. Current probe authorization
+and research coordination follow Direction 05 and the repository workflow
+rules.
+
 - [ ] Do not start RT-C21 or another theorem-discovery census before the
   theory return is audited.
 - [ ] After the theory return, compute only against a stated residual
@@ -754,8 +757,9 @@ small discriminating computations and state what each would falsify.
 ## 11. Completed Narrow Pilot Protocol
 
 The protocol below is retained as the historical specification of the
-completed narrow pilot. It is not the current execution order; Section 10
-governs the remaining work.
+completed narrow pilot. It is not the current execution order; the IA
+workspace cleanup and canonicalization TODO governs remaining consolidation
+work.
 
 Begin with a narrow pilot covering only:
 

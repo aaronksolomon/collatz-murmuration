@@ -26,6 +26,10 @@ FIELDS = (
 
 TAG_PATTERN = re.compile(r"\\tag\{(IA-R([1-6])\.(\d+)([a-z]?))\}")
 REFERENCE_PATTERN = re.compile(r"(?<![\w-])(IA-R[1-6]\.\d+[a-z]?)(?![\w.])")
+RESULT_HEADING_PATTERN = re.compile(
+    r"^### (IA-R[1-6]\.\d+[a-z]?)\b",
+    re.MULTILINE,
+)
 
 
 @dataclass(frozen=True)
@@ -61,13 +65,13 @@ NUMBERING_RULES = {
     "new-standalone:external-cycle-length-bound": NumberingRule("IA-R9", 9, -1),
 }
 
-EXPECTED_INTEGER_BOUNDARIES = {
-    1: 6,
-    2: 11,
-    3: 33,
-    4: 17,
-    5: 12,
-    6: 19,
+EXPECTED_INTEGER_TAGS = {
+    1: set(range(1, 7)),
+    2: set(range(1, 12)),
+    3: set(range(1, 34)),
+    4: set(range(1, 18)),
+    5: set(range(1, 13)) | {17},
+    6: set(range(1, 20)),
 }
 
 EXPECTED_ALPHA_REFINEMENTS = {
@@ -75,7 +79,28 @@ EXPECTED_ALPHA_REFINEMENTS = {
     2: {"IA-R2.10a"},
     3: set(),
     4: {"IA-R4.8a", "IA-R4.10a"},
-    5: set(),
+    5: {
+        "IA-R5.13a",
+        "IA-R5.13b",
+        "IA-R5.13c",
+        "IA-R5.13d",
+        "IA-R5.13e",
+        "IA-R5.14a",
+        "IA-R5.14b",
+        "IA-R5.14c",
+        "IA-R5.14d",
+        "IA-R5.14e",
+        "IA-R5.14f",
+        "IA-R5.15a",
+        "IA-R5.15b",
+        "IA-R5.15c",
+        "IA-R5.15d",
+        "IA-R5.15e",
+        "IA-R5.15f",
+        "IA-R5.16a",
+        "IA-R5.16b",
+        "IA-R5.16c",
+    },
     6: {"IA-R6.1a", "IA-R6.7a", "IA-R6.9a", "IA-R6.14a", "IA-R6.17a"},
 }
 
@@ -94,16 +119,15 @@ def audit_existing_labels(text: str) -> tuple[str, ...]:
     if duplicates:
         raise ValueError(f"duplicate canonical result-component tags: {duplicates}")
 
-    tag_set = set(tags)
+    defined_codes = set(tags) | set(RESULT_HEADING_PATTERN.findall(text))
     references = set(REFERENCE_PATTERN.findall(text))
-    unknown_references = sorted(references - tag_set)
+    unknown_references = sorted(references - defined_codes)
     if unknown_references:
         raise ValueError(f"unresolved canonical result-component references: {unknown_references}")
 
-    for family, boundary in EXPECTED_INTEGER_BOUNDARIES.items():
+    for family, expected_integers in EXPECTED_INTEGER_TAGS.items():
         family_matches = [match for match in matches if int(match.group(2)) == family]
         integer_tags = {int(match.group(3)) for match in family_matches if not match.group(4)}
-        expected_integers = set(range(1, boundary + 1))
         if integer_tags != expected_integers:
             missing = sorted(expected_integers - integer_tags)
             extra = sorted(integer_tags - expected_integers)

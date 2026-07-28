@@ -24,11 +24,11 @@ def _tracked_rows() -> list[dict[str, str]]:
         return list(csv.DictReader(handle))
 
 
-def test_existing_result_component_labels_are_contiguous_and_resolved() -> None:
+def test_existing_result_component_labels_are_exact_and_resolved() -> None:
     tags = audit_existing_labels(CANONICAL_RESULTS.read_text(encoding="utf-8"))
 
-    assert len(tags) == 106
-    assert len(set(tags)) == 106
+    assert len(tags) == 127
+    assert len(set(tags)) == 127
 
 
 def test_generated_numbering_matches_tracked_csv() -> None:

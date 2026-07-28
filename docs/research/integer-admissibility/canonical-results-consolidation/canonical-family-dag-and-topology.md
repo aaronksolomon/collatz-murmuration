@@ -2,9 +2,9 @@
 
 Date: 2026-07-25
 
-Status: complete family DAG and stable-core-compatible family-and-child topological order; exact binary classification of 109 addressable results as 62 live and 47 historical; live `IA-R7`--`IA-R9` allocation, uniform `.0` policy, and exact 62-row live numbering map complete; historical `IAH-R*` numbering remains pending
+Status: complete frozen live-spine DAG and topology; its 62-live/47-historical overlay is construction provenance superseded for historical admission by the Phase C multi-axis classification
 
-This document replaces the provisional sixteen-bin review graph with the family graph derived from all 117 attachment decisions. Eight source results are fully subsumed or definitional and require no independent address. The remaining 109 independently addressable results occupy six existing IA families, seven new families, and three standalone theorem nodes. The later binary role decision keeps nine nodes live and routes seven nodes to the historical `IAH` register without reopening IA-R1--IA-R6.
+This document replaces the provisional sixteen-bin review graph with the family graph derived from all 117 attachment decisions. Eight source results are fully subsumed or definitional and require no independent address. The remaining 109 independently addressable results occupy six existing IA families, seven new families, and three standalone theorem nodes. The construction-era binary role decision kept nine nodes in the numbered live spine and routed seven nodes to the historical `IAH` register without reopening IA-R1--IA-R6. Phase C preserves that topology while superseding binary admission with a separate multi-axis treatment.
 
 The machine-readable node and edge tables are:
 
@@ -68,14 +68,14 @@ flowchart TD
 
 Dashed boxes are historical families. Their arrows preserve proved survey dependencies but are not edges in the live theorem graph. The external cycle-length theorem is intentionally disconnected. It is an imported proved conclusion and is not derived from the direct AB row-floor family.
 
-## Binary Canonical Role
+## Frozen Binary Live-Spine Overlay
 
-The role rule is family-wide and has no child-level exceptions in this pass:
+The construction rule was family-wide and had no child-level exceptions:
 
 - **live** nodes participate in canonical symbol restructuring and later live `IA-R*` numbering;
 - **historical** nodes retain source-local notation and are organized in [`iah-family-register.md`](./iah-family-register.md).
 
-IA-R1--IA-R6 are closed live families. The binary split is exact:
+IA-R1--IA-R6 are closed live families. The frozen split is exact:
 
 ```math
 \boxed{
@@ -105,7 +105,7 @@ IA-R1--IA-R6 are closed live families. The binary split is exact:
 | 15 | `new-standalone:universal-loss-bound-counterfamily` | Standalone | 1 | Historical | Infinite symbolic negative theorem. |
 | 16 | `new-standalone:span-pin-counterexample-certificate` | Standalone | 1 | Historical | Exact finite computer-assisted negative theorem. |
 
-The order remains a valid survey-topology sort with the stable IA-R1--IA-R6 block preserved. Historical placement does not challenge any proved edge or theorem status; it removes those nodes from the live symbol and numbering workflow. The later accepted numbering decision assigns the three remaining live nodes to `IA-R7`, `IA-R8`, and `IA-R9`; historical `IAH-R*` labels remain deferred.
+The order remains a valid survey-topology sort with the stable IA-R1--IA-R6 block preserved. Historical placement does not challenge any proved edge or theorem status; it records which nodes were omitted from the frozen live numbering workflow. The accepted numbering decision assigns the three remaining live nodes to `IA-R7`, `IA-R8`, and `IA-R9`. Phase C retains the globally unique source codes for historical-origin results and introduces no duplicate `IAH-R*` labels.
 
 IA-R4 has zero children from the 117-result promotion queue because its present master theorem already contains its accepted pin-descent content. It remains a required top-level canonical family and a predecessor of IA-R5.
 
@@ -159,13 +159,13 @@ The completed DAG and the binary decision preserve the existing IA-R1--IA-R6 bou
 - IA-R5 remains specifically low-height and closest-row; general sparse complexity is correctly separated.
 - IA-R6 remains chord and prime-depth arithmetic; global resultant refinements fit as addressable children without merging the separate sparse-complexity family.
 
-The seven new families each have a distinct surveyed object. Two remain live and five move to the historical register; historical placement reflects current research role rather than semantic duplication.
+The seven new families each have a distinct surveyed object. The construction-era overlay placed two in the live spine and five in the historical register. Phase C preserves those placements as provenance while independently assigning current role and canonical treatment in [`canonical-historical-classification.md`](./canonical-historical-classification.md).
 
-## Next Sequence
+## Successor Sequence
 
-The live theoretical spine, family allocation, uniform `.0` policy, occupied-range audit, and exact numbering map are now fixed. The next authorized sequence is:
+The live theoretical spine, family allocation, uniform `.0` policy, occupied-range audit, and exact numbering map are fixed. Phase C has completed the historical multi-axis classification and first five full companion statements. The successor sequence is:
 
-1. build the exact historical-to-canonical symbol replacement map;
-2. open and validate the one-file-per-family theorem drafts;
-3. apply the uniform `.0` master labels within those controlled drafts; and
-4. synchronize provenance, crosswalk, historical register, conjecture, and navigation artifacts.
+1. audit typed symbols and RT/RE translation loss for admitted historical families;
+2. extend the canonical glossary only where a persistent object is justified;
+3. preserve source-local notation where no lossless translation exists; and
+4. perform artifact cleanup only after the canonical bundle and inbound links validate.

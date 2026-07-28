@@ -1,28 +1,34 @@
 # IA Canonical Provenance And Crosswalk
 
-Date: 2026-07-26
+Date: 2026-07-27
 
-Status: generated crosswalk through Wave 29 and the completed attachment audit; 62 live promotions, 47 IAH routes, and 8 post-audit subsumptions
+Status: generated crosswalk through Wave 29 and the completed attachment audit; frozen 62-live/47-IAH construction overlay and 8 post-audit subsumptions
 
 This file is generated from every authoritative `*dispositions.csv` file in
 `canonical-results-consolidation/`. It owns promotion history, source-to-IA
-relations, retained-result coding decisions, binary family roles, and
-historical-reference routing.
+relations, retained-result coding decisions, the frozen binary family roles,
+and historical-reference routing. Current treatment of the 47 IAH and 13
+source-historical rows is governed by
+`canonical-historical-classification.csv`.
 The canonical results file contains mathematical statements and proofs, not
 this provenance narrative.
 
 ## Promotion Rule
 
-A verified result retained for live mathematical use receives a stable
+For construction of the frozen live spine, a verified result retained for
+live mathematical use received a stable
 `IA-R*` code unless its complete statement is an absorbed equivalent or a
 proved corollary of another canonical IA result. Imported foundations remain
-named proof dependencies. A result deliberately removed from the live
-canonical set is routed either to the source-level historical reference or
-to the semantic `IAH` family register under its historical source code.
+named proof dependencies. Results omitted from that numbered spine were routed
+either to the source-level historical reference or to a semantic `IAH` family
+under their historical source codes. Phase C no longer treats that routing as
+a canonical-admission decision.
 
 The completed attachment audit reduces the original 117-item independent
-queue to 109 addressable results. The binary role overlay retains 62 in the
-live queue and routes 47 to `IAH`; eight require no independent code.
+queue to 109 addressable results. The frozen binary overlay retains 62 in the
+live queue and routes 47 to `IAH`; eight require no independent code. The
+separate Phase C overlay classifies 60 historical-origin rows across status,
+role, treatment, and formalism axes.
 
 ## Coverage Summary
 
@@ -953,11 +959,11 @@ live queue and routes 47 to `IAH`; eight require no independent code.
 
 ## Independent IA-Code Promotion Queue
 
-These 62 reviewed live results are not yet wholly absorbed or proved
-corollaries. Each requires independently citable canonical coverage before
-the provenance blocks can be removed from the canonical results file.
-The final result family and decimal code are assigned only after full
-theoretical coverage and dependency ordering.
+These 62 reviewed results required independent canonical coverage.
+Their accepted family and decimal codes are recorded in
+`canonical-live-numbering.csv` and exposed in the integrated
+`ia-canonical-results.md`. This table preserves the source association
+and construction-era promotion reason.
 
 | Source | Current association | Role | Retained content/debt |
 |---|---|---|---|
@@ -1038,11 +1044,12 @@ no independent code after full-statement attachment and minimality review:
 - `RE-R2` → `IA-R1` (subsumed)
 - `RE-R6` → `IA-R1` (subsumed)
 
-## IAH Historical-Family Routing
+## Frozen IAH Historical-Family Routing
 
-These proved addressable results are preserved in semantic `IAH`
-families with their source labels and source-local notation. They do not
-participate in live symbol restructuring or live `IA-R*` numbering.
+These addressable source results were routed into semantic `IAH`
+families during construction of the frozen live spine. The Phase C
+multi-axis classification now governs their current canonical treatment;
+this section preserves the original family routing and numbering boundary.
 
 - `IAH:centered-damage-reset` (3): `SP-R12`, `SP-R36`, `SP-R37`
 - `IAH:rho-cylinder-christoffel` (18): `CRF-F8`, `CRF-R18`, `CRF-R19`, `CRF-R20`, `CRF-R22`, `CRF-R23`, `CRF-R24`, `CRF-R26`, `CRF-R28`, `CRF-R29`, `CRF-R30`, `CRF-R31`, `CRF-R33`, `SP-R1`, `SP-R5`, `WU-R16`, `WU-R17`, `WU-R18`

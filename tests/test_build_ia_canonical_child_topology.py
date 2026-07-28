@@ -83,11 +83,15 @@ def test_children_inherit_binary_family_status() -> None:
 
 def test_iah_register_exactly_covers_historical_children() -> None:
     historical = {row["source_result"] for row in _tracked_rows() if row["canonical_status"] == "historical"}
+    lines = IAH_REGISTER.read_text(encoding="utf-8").splitlines()
+    header = next(line for line in lines if line.startswith("| Provenance family key |"))
+    headings = [cell.strip() for cell in header.strip().strip("|").split("|")]
+    source_labels_index = headings.index("Source labels")
     registered: set[str] = set()
-    for line in IAH_REGISTER.read_text(encoding="utf-8").splitlines():
+    for line in lines:
         if not line.startswith("| `IAH:"):
             continue
         cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
-        registered.update(label.strip() for label in cells[3].split(","))
+        registered.update(label.strip() for label in cells[source_labels_index].split(","))
 
     assert registered == historical

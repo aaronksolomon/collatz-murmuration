@@ -2,9 +2,8 @@
 
 Date opened: 2026-07-22
 
-Status: theoretical survey, named low-rank delta audit, all ten attachment
-audits, and the unnumbered family-and-child DAG/topological order complete;
-the 109 addressable results are split into 62 live and 47 historical results
+Status: complete nine-family frozen-baseline theorem integration and Phase C
+multi-axis classification of 47 legacy `IAH` plus 13 source-historical results
 
 This workspace implements the authorized narrow pilot in
 [`ia-canonical-results-consolidation-todo.md`](../ia-canonical-results-consolidation-todo.md).
@@ -12,10 +11,11 @@ It audits whether selected Integer Admissibility results can be expressed as
 a small theorem spine in resonant-transfer language without weakening source
 hypotheses or replacing the existing canonical results files.
 
-The permanent theorem foundation remains the original RE, RT, CRF, RBN, and
-CBR results files. Nothing in this workspace supersedes, renumbers, aliases,
-or changes the status of a source theorem. Proposed `IA-R*` labels are pilot
-targets only until their translation lemmas and compact proofs pass review.
+The permanent theorem foundation remains the original source results files.
+Nothing in this workspace supersedes or changes the status of a source
+theorem. The accepted `IA-R1`--`IA-R9` labels identify the integrated
+canonical live spine; the source labels and exact original hypotheses remain
+recoverable through the crosswalk and provenance companion.
 
 ## Files
 
@@ -27,8 +27,16 @@ targets only until their translation lemmas and compact proofs pass review.
 - [`canonical-provenance-crosswalk.md`](./canonical-provenance-crosswalk.md)
   — generated unified source-to-canonical, canonical-to-source, independent
   IA-code queue, post-attachment subsumption, and historical-routing views
-  through all audited waves; its role overlay enforces the final 62 live,
-  47 `IAH`, and 8 no-code decisions.
+  through all audited waves; its 62-live/47-`IAH` role overlay is the frozen
+  live-spine construction input, not the current historical-admission rule.
+- [`canonical-historical-classification.md`](./canonical-historical-classification.md)
+  and [`canonical-historical-classification.csv`](./canonical-historical-classification.csv)
+  — current Phase C authority for the independent mathematical-status,
+  current-role, canonical-treatment, and formalism axes of all 60 historical
+  rows.
+- [`../ia-canonical-historical-results.md`](../ia-canonical-historical-results.md)
+  — theorem-facing companion with full bounded statements for the five
+  direction-shaping priority results.
 - [`independent-result-promotion-audit.md`](./independent-result-promotion-audit.md)
   — unnumbered semantic-family and dependency queue for the reviewed live
   independent results.
@@ -49,7 +57,7 @@ targets only until their translation lemmas and compact proofs pass review.
   topological order, and deliberate non-edges.
 - [`canonical-family-topology.csv`](./canonical-family-topology.csv)
   — machine-checkable family nodes, child counts, dependency depths,
-  topological order, and binary live/historical status.
+  topological order, and frozen live-spine construction status.
 - [`canonical-family-dependencies.csv`](./canonical-family-dependencies.csv)
   — machine-checkable proved interfamily edges and their exact bases.
 - [`canonical-child-topology.csv`](./canonical-child-topology.csv)
@@ -59,8 +67,8 @@ targets only until their translation lemmas and compact proofs pass review.
   — generated exact source-to-canonical map for all 62 live promotion rows
   under the accepted `.0` and appended-range policy.
 - [`iah-family-register.md`](./iah-family-register.md)
-  — initial seven-family historical register for the 47 results excluded from
-  live symbol restructuring and numbering.
+  — retained seven-family provenance grouping for the 47 legacy `IAH` rows,
+  now governed by the multi-axis Phase C classification.
 - [`../ia-canonical-symbol-glossary.md`](../ia-canonical-symbol-glossary.md)
   — promoted canonical meanings, coordinate scopes, first owning live
   families, and local-role policy for the 62-result live spine.
@@ -85,8 +93,8 @@ targets only until their translation lemmas and compact proofs pass review.
   classifying global, family-local, theorem-local/explicit, and historical-only
   notation.
 - [`family-drafts/`](./family-drafts/)
-  — contained one-file-per-family theorem-drafting layer; integration into
-  the current monolithic canonical results file is explicitly deferred.
+  — comparison-audited one-file-per-family theorem layer retained as the
+  deterministic build input for the integrated canonical results file.
 - [`canonical-live-numbering-proposal.md`](./canonical-live-numbering-proposal.md)
   — accepted nine-family file layout, `IA-R7`--`IA-R9` allocation, uniform
   `.0` convention, and appended ranges for the six stable families.
@@ -277,15 +285,15 @@ targets only until their translation lemmas and compact proofs pass review.
   non-result registry for conjectures and unproved positive claims excluded
   from the canonical theorem spine.
 
-The pilot, frozen-baseline theoretical disposition survey, and named low-rank
-post-baseline audit are complete. Their reviewed statements seed the
-explicitly partial theorem-facing file
-[`../ia-canonical-results.md`](../ia-canonical-results.md). Final family
-clustering, canonical symbol review, and dependency-ordered live numbering
-are complete. The exact historical-to-canonical symbol replacement map is
-the next authorized consolidation stage.
+The pilot, frozen-baseline theoretical disposition survey, named low-rank
+delta audit, final family clustering, symbol review, live numbering, and
+nine-family theorem integration are complete. The theorem-facing
+[`../ia-canonical-results.md`](../ia-canonical-results.md) exposes all 62
+accepted live results. Negative, closed, and reusable historical results are
+the next cleanup/canonicalization stage; later RE/RT/CTF deltas remain
+source-authoritative until an explicit integration checkpoint.
 
-## Pilot Boundary
+## Historical Pilot Boundary
 
 The pilot covers only RE-R1--RE-R6, RT-R1--RT-R8, CRF-R35 and
 CRF-R47--CRF-R50, RBN-R7 and RBN-R12d, and CBR-R2--CBR-R4 plus
@@ -293,8 +301,7 @@ CBR-R16--CBR-R17. It stops after the crosswalk, order/symbol map,
 translation audit, dependency DAG, proposed four-theorem spine, and pilot
 audit report are reviewable.
 
-It does not update IA-04, state packets, manuscript claims, or program
-strategy. Source-result additions and theory-index entries remain governed by
-the repository results standard. It does not infer legal noncoprime
-realizability, pin-perfect exclusion, high-rank closure, or global cycle
-exclusion.
+This boundary records the original pilot authorization; it no longer
+describes the completed integration scope. The completed spine still does not
+infer legal noncoprime realizability, pin-perfect exclusion, high-rank
+closure, or global cycle exclusion.

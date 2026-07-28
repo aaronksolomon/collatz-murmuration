@@ -2,21 +2,25 @@
 
 Date opened: 2026-07-22
 
-Status: active provenance companion; theoretical source survey complete through 311 disposition-bearing results
+Status: active provenance companion for the complete live spine and Phase C historical companion
 
-This file owns the provenance, source-history, retained-companion, audit-scope, and open-boundary narrative removed from [`ia-canonical-results.md`](./ia-canonical-results.md). The theorem-facing file is restricted to definitions, proved statements, derivations, and exact mathematical scope.
+This file owns the provenance, source-history, retained-companion, audit-scope, and open-boundary narrative for [`ia-canonical-results.md`](./ia-canonical-results.md) and [`ia-canonical-historical-results.md`](./ia-canonical-historical-results.md). The theorem-facing files are restricted to definitions, status-explicit statements, derivations, and exact mathematical scope.
 
-The generated [`canonical-provenance-crosswalk.md`](./canonical-results-consolidation/canonical-provenance-crosswalk.md) remains the authoritative one-row-per-source forward and reverse map. This companion explains the construction history and the early canonical-family decisions without duplicating the full generated crosswalk.
+The generated [`canonical-provenance-crosswalk.md`](./canonical-results-consolidation/canonical-provenance-crosswalk.md) remains the authoritative one-row-per-source forward and reverse map for the frozen survey. The Phase C [`canonical-historical-classification.csv`](./canonical-results-consolidation/canonical-historical-classification.csv) supersedes its binary live/historical overlay for the 60 historical-origin rows. This companion explains the construction history without duplicating either machine-readable authority.
 
 ## 1. Document Role And Construction History
 
 The canonical results file follows [`results-file-standard.md`](../results-file-standard.md), including its stable-label, status, scope, derivation, and reusable named-subresult rules. It is a consolidation layer above the permanent source results files, not a replacement for them. A source theorem retains authority for its original statement and hypotheses.
 
-Only theoretically proved, imported proved, or exact computer-assisted proved claims may enter the canonical results file. Conjectures and other unproved positive claims are maintained separately in [`ia-canonical-conjectures.md`](./ia-canonical-conjectures.md) and are not available as theorem dependencies.
+Only theoretically proved, imported proved, exact computer-assisted proved, or precisely falsified claims may enter the canonical results bundle. Conjectures and other unproved positive claims are maintained separately in [`ia-canonical-conjectures.md`](./ia-canonical-conjectures.md) and are not available as theorem dependencies.
 
 The initial draft covered the completed 37-label pilot recorded in [`pilot-audit-report.md`](./canonical-results-consolidation/pilot-audit-report.md), the nineteen-label live-dependency wave recorded in [`wave-1-dependency-report.md`](./canonical-results-consolidation/wave-1-dependency-report.md), the four-label arithmetic-obstruction wave recorded in [`wave-2-dependency-report.md`](./canonical-results-consolidation/wave-2-dependency-report.md), the thirteen-label closure wave and reciprocal minimality audit recorded in [`wave-3-dependency-report.md`](./canonical-results-consolidation/wave-3-dependency-report.md) and [`wave-3-minimality-audit.md`](./canonical-results-consolidation/wave-3-minimality-audit.md), and the noncoprime CRF wave recorded in [`wave-4-dependency-report.md`](./canonical-results-consolidation/wave-4-dependency-report.md).
 
 The dependency-ordered survey subsequently continued through Wave 29 and the named 2026-07-24 source deltas, including the low-rank promotions CRF-F7.1, RBN-R8.6, and RBN-R9.5. The current inventory and exact 311/311 coverage boundary are recorded in [`stable-result-inventory-report.md`](./canonical-results-consolidation/stable-result-inventory-report.md). The append-only audit history is [`canonical-results-consolidation-work.md`](./canonical-results-consolidation/canonical-results-consolidation-work.md).
+
+The nine comparison-audited family drafts were integrated on 2026-07-27 into the theorem-facing file. The integration exposes all 62 accepted live results under `IA-R1`--`IA-R9`; the contained family files remain deterministic build inputs and side-by-side audit artifacts. The integration boundary is the frozen 311-result survey plus its named 2026-07-24 low-rank delta. Later `RE-R4a`, `RT-R14a`, and post-Packet-06 CTF results remain authoritative in their source results files and theorem-index entries pending a separate reconciliation.
+
+Phase C then reaudited all 47 legacy `IAH` rows and thirteen source-level historical entries without using current dependency as an admission test. Five direction-shaping statements receive full canonical companion treatment under their existing source codes: the falsified universal claims `CBR-R1` and `CBR-C2`, the closed mechanisms `CRF-R23` and `CRF-R30`, and the reusable selector interface `SP-R13`. The other 55 rows receive explicit companion, source-summary, or provenance-only treatments in the multi-axis classification. No strategy recommendation or conjectural premise is introduced.
 
 ## 2. Imported Proved Foundations
 
@@ -40,6 +44,9 @@ CBR-R13.5 supplies the geometric span weights and amplitude cap for the quantita
 | IA-R4 | Proved from RT-R7, RT-R7.7--RT-R7.9, and RT-R10. The named CBR corollaries also import CBR-R13.5 under their original CBR-R9 hypotheses. |
 | IA-R5 | Proved from CBR-R4--CBR-R5, CBR-R7, CBR-R9, CBR-R13--CBR-R14, CBR-R18.1--CBR-R19.4, and RBN-R9.3 under the displayed hypotheses. |
 | IA-R6 | Proved from CBR-R10--CBR-R12 and CBR-R15, with RBN-R7 and the already admitted CBR-R2, CBR-R4, and CBR-R9 foundations. |
+| IA-R7 | Proved from CB-R1, CB-R3, CB-R5, CB-R7, and CB-R9, including the AB minimax import and exact rational certificate at its declared endpoint. |
+| IA-R8 | Proved from CBR-R8, RBN-R8, RBN-R9, RBN-R11, and RBN-R12c under their exact unit, coprime-row, and legal-cap hypotheses. |
+| IA-R9 | Imported from CB-R11, combining Hercher's odd-member theorem with Bařina's published computer-assisted convergence verification and the positive-$D$ length conversion. |
 
 ## 4. Retained Companion Registers
 
@@ -107,9 +114,9 @@ This table preserves the initial pilot-era source map. It is superseded for curr
 
 The original one-row-per-label maps are [`pilot-dispositions.csv`](./canonical-results-consolidation/pilot-dispositions.csv), [`wave-1-dispositions.csv`](./canonical-results-consolidation/wave-1-dispositions.csv), [`wave-2-dispositions.csv`](./canonical-results-consolidation/wave-2-dispositions.csv), [`wave-3-dispositions.csv`](./canonical-results-consolidation/wave-3-dispositions.csv), and [`wave-4-dispositions.csv`](./canonical-results-consolidation/wave-4-dispositions.csv). CRF-R49 retains its updated pilot row.
 
-## 6. Open Boundary At The Initial Draft
+## 6. Current Integration Boundary
 
-The reviewed pilot proved no:
+The complete frozen-baseline nine-family spine proves no:
 
 - uniform legal noncoprime lift-rigidity or exclusion theorem;
 - transfer of positivity, locality, support, or bounded carry through an abstract quotient;
@@ -118,4 +125,4 @@ The reviewed pilot proved no:
 - completion of the quantitative exclusion catalog; or
 - global exclusion of nontrivial Collatz cycles.
 
-The later survey classified the remaining noncoprime, quantitative, external, historical, diagnostic, and negative results. Current open claims belong in [`ia-canonical-conjectures.md`](./ia-canonical-conjectures.md); current promotion routing belongs in the generated crosswalk.
+IA-R7 is a direct row-floor theorem, not by itself a cycle exclusion; IA-R8 excludes only its displayed singleton and cap classes; and IA-R9 is an externally imported lower bound, not a global exclusion. The later survey classified the remaining noncoprime, quantitative, external, historical, diagnostic, and negative results. Current open claims belong in [`ia-canonical-conjectures.md`](./ia-canonical-conjectures.md); current promotion routing belongs in the generated crosswalk. Results added after the frozen integration boundary remain source-authoritative until a later explicit reconciliation.

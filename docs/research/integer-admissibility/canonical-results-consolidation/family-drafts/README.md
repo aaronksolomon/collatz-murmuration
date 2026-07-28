@@ -3,9 +3,9 @@
 Date opened: 2026-07-26
 
 Status: all nine live canonical families converted and comparison-audited;
-integration into the final canonical presentation remains deferred
+retained as deterministic inputs to the integrated canonical presentation
 
-This directory is the contained theorem-drafting layer for the live Integer Admissibility consolidation. Each live family receives its own results file so its definitions, imports, dependency order, proofs, and exact open boundary can stabilize without enlarging or prematurely reorganizing `ia-canonical-results.md`.
+This directory is the contained theorem layer for the live Integer Admissibility consolidation. Each live family has its own results file so its definitions, imports, dependency order, proofs, and exact open boundary remain independently auditable. [`tools/build_ia_canonical_results.py`](../../../../../tools/build_ia_canonical_results.py) deterministically integrates these files into [`ia-canonical-results.md`](../../ia-canonical-results.md).
 
 Every family results file must follow [`results-file-standard.md`](../../../results-file-standard.md), use [`ia-canonical-symbol-glossary.md`](../../ia-canonical-symbol-glossary.md), and contain only theoretically proved, imported proved, or exact computer-assisted proved results. Conjectures remain in [`ia-canonical-conjectures.md`](../../ia-canonical-conjectures.md). Construction history, source mappings, and promotion decisions remain in the consolidation work ledger and provenance files.
 
@@ -23,4 +23,4 @@ The planned files, in dependency order, are:
 
 All nine filenames use the accepted family namespaces. Bare `IA-Rk` names the family; every addressed result uses a decimal code, with `.0` reserved for the core, foundational first, or standalone result.
 
-Integration is deferred. A later explicit pass may keep these as the canonical modular presentation, assemble a compact index, or merge selected families into `ia-canonical-results.md`; no such outcome is assumed by this directory structure.
+The nine-family integration was completed on 2026-07-27. These files remain side-by-side comparison and build inputs; their source-map sections stay here while the theorem-facing integration keeps provenance in its dedicated companion.

@@ -63,10 +63,11 @@ def test_generated_crosswalk_matches_tracked_file_and_has_all_views() -> None:
     assert "## Canonical-To-Source View" in rendered
     assert "## Independent IA-Code Promotion Queue" in rendered
     assert "## Post-Attachment Subsumption" in rendered
-    assert "## IAH Historical-Family Routing" in rendered
+    assert "## Frozen IAH Historical-Family Routing" in rendered
     assert "## Historical-Reference Routing" in rendered
     assert "## Conjecture-Registry Routing" in rendered
-    assert "62 live promotions, 47 IAH routes, and 8 post-audit subsumptions" in rendered
+    assert "frozen 62-live/47-IAH construction overlay" in rendered
+    assert "canonical-historical-classification.csv" in rendered
     assert "`IAH:rho-cylinder-christoffel` (18)" in rendered
     assert "`IAH:selector-terminal-arithmetic` (7)" in rendered
     assert "`new-family:boundary-complexity-exclusion`" in rendered

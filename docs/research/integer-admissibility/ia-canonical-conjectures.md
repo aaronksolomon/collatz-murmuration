@@ -1,6 +1,6 @@
 # Integer Admissibility Canonical Conjectures
 
-Date: 2026-07-23
+Date: 2026-07-27
 
 Status: active registry of unproved IA claims; not a results file
 
@@ -122,3 +122,104 @@ the abstract mechanical necklace.
 
 **Sources:** [L2-R26](./abc/layer2/abc-layer2-results.md#l2-r26--ab-christoffel-lemma-from-layer-1-support-gaps)
 and [L2-R27](./abc/layer2/abc-layer2-results.md#l2-r27--binary-run-skeleton-reduction).
+
+## IA-CJ4 — Noncoprime Lifted-Cylinder Cycle Rigidity
+
+**Status: Conjectural interface; deterministic finite partial map proved on
+each reduced row.**
+
+For the IA-R3.28/RT-R14 state consisting of the fully glued pair
+$(L^{[s]},k_s)$, the open claim is
+
+```math
+\text{every directed cycle of the legal finite partial map}
+\Longrightarrow
+\text{a constant-block proper power}.
+```
+
+**Verified boundary.** IA-R3.28 and RT-R14 prove the legal update, lift
+ceiling, early divergence, and finiteness on each reduced row. They do not
+classify directed cycles or prove the proper-power conclusion.
+
+**Source:** [RT-R14](./resonant-transfer/resonant-transfer-results.md#15-rt-r14--early-divergence-and-the-finite-lifted-cylinder-graph).
+
+## IA-CJ5 — Universal Proper-Cap Descent
+
+**Status: Conjectural; CTF-C1.**
+
+Every nonzero canonically rooted legal coprime bridge with positive integral
+dense repayment has a proper compatible obstruction-zero cap:
+
+```math
+\exists\,k\in\{0,\ldots,H-1\}
+\quad
+D\mid
+\operatorname{Char}_a(\operatorname{Cap}_k(L)).
+```
+
+Equivalently, a full obstruction-zero cap tower first returns to zero before
+its full depth.
+
+**Verified boundary.** CTF-R1 proves exact cap deletion and obstruction
+classes; CTF-R1a proves that a minimal-height counterexample has no proper cap
+zero. CTF-E1 finds neither a proper cap zero nor a full cap zero on its exact
+finite domain, so the conjecture's antecedent is unpopulated there. The panel
+neither proves nor refutes this implication.
+
+**Source:** [CTF-C1](./cap-tower-first-return/cap-tower-first-return-results.md#ctf-c1-universal-proper-cap-descent).
+
+## IA-CJ6 — Primitive First-Return Exclusion
+
+**Status: Conjectural; CTF-C2 and lead IA-05 coprime closure target.**
+
+No cap-primitive legal tower supports a positive entrance-to-entrance circuit
+satisfying simultaneously the CTF-R2 pin constraints, the CTF-R3 closure
+identity, and the canonical boundary budget.
+
+**Verified boundary.** CTF-R2--CTF-R3 construct the positive first-return
+circuit and prove its exact local identities. CTF-E2--CTF-E3 find no bounded
+cycle in two exact finite graph languages, and CTF-E4 excludes
+state-unbounded ranks one and two on its finite tower-derived arc catalog.
+They do not exclude new arc types, rank at least three, or arbitrary-row
+same-bridge circuits. CTF-N1 also rules out promoting freely mixed local
+minimum monotonicity.
+
+**Source:** [CTF-C2](./cap-tower-first-return/cap-tower-first-return-results.md#ctf-c2-primitive-first-return-exclusion).
+
+## IA-CJ7 — Legal Inverse For Finite Relation Lattices
+
+**Status: Open structural interface; ordinary lattice generation is
+insufficient.**
+
+For a declared finite exponent set $\mathcal E$, let
+
+```math
+\mathcal L_{\mathcal E}
+:=
+\ker\left[
+(c_\ell)_{\ell\in\mathcal E}
+\longmapsto
+\sum_{\ell\in\mathcal E}c_\ell\gamma^\ell
+\pmod D
+\right].
+```
+
+The open claim is that every bridge-realizable relation needed by the IA
+closure admits a conformal circuit extraction or decomposition whose
+summands preserve
+
+```math
+\left\{
+\text{interval legality},\
+\text{endpoint order},\
+\text{cap normalization},\
+\text{bridge realizability}
+\right\}.
+```
+
+**Verified boundary.** Because $\mathcal E$ is finite,
+$\mathcal L_{\mathcal E}$ is a finite-rank integral lattice and has ordinary
+circuits and a Graver basis. Those facts alone preserve none of the four
+displayed legal conditions.
+
+**Source:** [State Packet 06, active open interfaces](./state-packets/ia-state-packet-06.md#active-open-interfaces).
