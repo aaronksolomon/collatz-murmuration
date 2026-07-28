@@ -2,8 +2,8 @@
 
 Date: 2026-07-20
 
-Status: active accepted IA direction; narrow pre-reconciliation epoch, not a
-proof claim
+Status: frozen; superseded by
+[`ia-directions-05.md`](./ia-directions-05.md)
 
 Supersedes:
 [`ia-directions-03.md`](./ia-directions-03.md)

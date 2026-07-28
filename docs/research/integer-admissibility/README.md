@@ -42,14 +42,13 @@
 
 **[`integer-admissibility-directions.md`](./integer-admissibility-directions.md)**
 
-Stable pointer to the active sequential direction epoch.  IA-04 starts from
-CBR-R16--CBR-R19: the coprime low-height branch lies on the closest row and
-has an exact pin--lift circuit, signed defect-block bound, fixed short
-mechanical grammar, and polylogarithmic determining windows.  Its immediate
-work is the bounded pin--lift diagnostic followed by a requested strategy
-reconciliation of the signed-lift and local-to-reciprocal-cut architectures.
-The sign-changing, high-rank, and noncoprime branches remain open.  Frozen
-direction epochs remain under [`directions/`](./directions/).
+Stable pointer to the active sequential direction epoch. IA-05 starts from
+the completed post-Packet-06 reconciliation: the formal transverse
+obstruction calculus is mature, while legal-positive closure is not.
+Primitive cap-tower first-return exclusion is the lead coprime target,
+interval-transfer and peel-debt control are its companion mechanisms, and
+lifted-cylinder finite-map rigidity remains the exact noncoprime branch.
+Frozen direction epochs remain under [`directions/`](./directions/).
 
 **[`ia-current-debt-matrix.md`](./ia-current-debt-matrix.md)**
 
@@ -60,8 +59,22 @@ live, and to the frozen pre-refactor debt matrix.
 
 **[`ia-canonical-results.md`](./ia-canonical-results.md)**
 
-Theorem-facing consolidation containing only definitions, proved statements,
-derivations, and exact mathematical scope.
+Theorem-facing nine-family consolidation of the 62 accepted live results,
+containing only definitions, proved statements, derivations, and exact
+mathematical scope.
+
+**[`ia-canonical-historical-results.md`](./ia-canonical-historical-results.md)**
+
+Canonical companion for direction-shaping negative, closed, and reusable
+historical statements. Phase C gives full bounded statements to `CBR-R1`,
+`CBR-C2`, `CRF-R23`, `CRF-R30`, and `SP-R13`; the complete 60-result
+classification remains linked from the consolidation workspace.
+
+**[`ia-canonical-conjectures.md`](./ia-canonical-conjectures.md)**
+
+Active registry of unproved IA interfaces. IA-CJ4--IA-CJ7 record the
+post-Packet-06 lifted-cylinder, cap-tower, first-return, and legal-inverse
+debts; conjecture labels are never theorem premises.
 
 **[`ia-canonical-results-provenance.md`](./ia-canonical-results-provenance.md)**
 
@@ -80,15 +93,18 @@ bidirectional crosswalk, translation proofs, dependency reports, and complete
 
 Audited results workspace for arbitrary-height cap deletion, primitive cap
 towers, positive first-return contraction, and the height–rank interface.
-No theorem or computation is promoted merely by opening the workspace.
+IA-05 makes primitive same-bridge first-return exclusion the lead coprime
+closure target. No conjecture or computation is promoted merely by that
+strategy choice.
 
 ### State packets and prompts
 
 **[`state-packets/`](./state-packets/)**
 
 Task-neutral, reusable mathematical state captures. The current capture is
-`ia-state-packet-04.md`; packets 02--03 and `ia-result-state-packet.md` are
-frozen predecessors.
+[`ia-state-packet-06.md`](./state-packets/ia-state-packet-06.md); Packet 05 is
+an abandoned construction draft, while packets 02--04 and
+`ia-result-state-packet.md` are frozen predecessors.
 
 **[`prompts/`](./prompts/)**
 
@@ -172,13 +188,12 @@ ledger; ABC remains predecessor provenance and a local module.
 
 **[`resonant-transfer/`](./resonant-transfer/)**
 
-Active connector-first theory audit for a possible representative-level
-unification of transfer, Green, Knight, carry, noncoprime sheet, and pin views.
-RT-R1--RT-R8 now prove the formal integral transfer package, including the
-all-row sheeted connector, split two-boundary repayment, augmentation--cofactor
-carry structure, finite pin descent, and the exact CRF block-defect derivative.
-Legal sheet rigidity and pin-language no-acceptance remain open.  No new
-strategy epoch has been promoted; the active IA directions remain IA-04.
+Formal transverse and representative-level workspace for transfer, Green,
+Knight, carry, noncoprime sheet, interval, cylinder, and pin views.
+RT-R1--RT-R15 prove the audited integral transfer package and its exact
+top-peel and lifted-cylinder extensions. IA-05 imports this calculus while
+identifying legal-positive rigidity, controlled interval closure, and
+noncoprime cycle rigidity as the remaining interfaces.
 
 ### Word-floor exclusion module
 

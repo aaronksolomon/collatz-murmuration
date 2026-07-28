@@ -18,7 +18,7 @@ raw artifact, reproducibility command, and boundary beyond which nothing is
 claimed.
 
 The governing strategy is
-[`IA Directions 04`](../directions/ia-directions-04.md).  Current work
+[`IA Directions 05`](../directions/ia-directions-05.md).  Current work
 provenance and unpromoted observations belong in
 [`central-bridge-work-02.md`](./central-bridge-work-02.md); its
 [`predecessor`](./central-bridge-work.md) preserves Entries 1--19.  Raw

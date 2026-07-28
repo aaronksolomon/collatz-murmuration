@@ -1,7 +1,7 @@
 # Integer-Supply Attrition Survey
 
 Status: cross-program empirical synthesis; no new theorem or pooled statistic  
-Date: 2026-07-18
+Date: 2026-07-27
 
 This survey makes precise a recurring repository observation: proposed
 integer-supply restrictions usually leave very few candidates, no candidates,
@@ -11,10 +11,12 @@ always means empty on the stated finite domain.
 
 ## 1. Reporting Coordinates
 
-For a nested finite filtration
+For exact predicates $P_1,\ldots,P_k$, define the nested finite filtration
 
 ```math
-\Omega_0\supseteq\Omega_1\supseteq\cdots\supseteq\Omega_k,
+\Omega_0=\Omega,
+\qquad
+\Omega_i=\{x\in\Omega_{i-1}:P_i(x)\}.
 ```
 
 record
@@ -27,12 +29,17 @@ s_i=\frac{N_i}{N_{i-1}},
 S_i=\frac{N_i}{N_0}.
 ```
 
-When $N_i=0$, also record a nearest-miss margin
+For a sparse or empty gate, declare an exact nonnegative defect
+$d_i:\Omega_{i-1}\to\mathbb R_{\ge0}$ satisfying
 
 ```math
-\delta_i
-=
-\min_{x\in\Omega_{i-1}}d_i(x,\Omega_i),
+P_i(x)\iff d_i(x)=0.
+```
+
+Then record the nearest-miss margin
+
+```math
+\delta_i=\min_{x\in\Omega_{i-1}}d_i(x).
 ```
 
 in the natural exact or logarithmic coordinate. A useful scarcity claim must
@@ -52,6 +59,10 @@ survival probability.
 | ER8 singleton Knight gate | `39,826` coprime rows and `11,501,261` legal singleton phases through $n\le1000$ | `0` congruence hits | Exact zero count; singleton closure is proved separately by CRF-R45 and the finite-front theorem | Exhaustive stated domain only |
 | ER10 exact low-entry/shadow supply | Exhaustive $1\le x<2^B$ on the six declared row/cap panels | Accepted counts `3065, 191, 4, 13, 62, 189` | Near-AB-well counts can be zero or sparse, but vary strongly with cap | Exact cap populations; panels are not one monotone filtration |
 | WU-E3 forced late-depth completion | One deterministic WU-R14 word on each of `26` positive-$D$ catalog rows with $505\le n\le10^6$ | `0/26` words have the required odd count | Odd-count deficits `146` through `29399`; all return defects are negative; address continuation at five caps has maximum `8` | Exact declared catalog panel; no rows above $10^6$ or missing row families |
+| RT-E1 interval-transfer hull | All `5,874` records in the CBR-E2 structural population, including `22` negative-base-gap records | Every negative-base-gap record is excluded at radius at most six | Radius counts are `17, 2, 2, 1` at radii `1, 2, 4, 6`; the two hardest certified lower gaps are `0.0688118534...` and `0.2356300100...` | Exhaustive only on the declared structural population; no row-uniform radius |
+| CTF-E1 cap-tower census | `1,552,622` legal bridges and `5,347,050` proper-cap tests on ten complete small-row languages | No proper cap zero and no full cap zero | The full-zero antecedent of CTF-C1 is unpopulated | Exhaustive only on the ten declared rows; neither proves nor refutes CTF-C1 |
+| CTF-E2--CTF-E3 positive first return | Separate exact bounded graphs through state `2,000,000`; CTF-E3 uses `1,080,226` distinct freely mixable full-arc types | No directed cycle in either bounded graph | CTF-E3 remains empty after relaxing rowwise and bridgewise assembly | Finite state bound and ten-row arc catalog; paths may leave and re-enter the box |
+| CTF-E4 low-rank full arcs | Every full-arc type in the CTF-E3 catalog and all `576` ordered multiplier-group pairs | No state-unbounded rank-one or rank-two positive circuit | Removes the state cutoff for ranks one and two | Finite ten-row arc language; no claim for rank at least three |
 
 ### Selector-phase v4 funnel detail
 
@@ -134,14 +145,58 @@ The reviewed data support four bounded statements.
 This is empirical evidence for a severe integer-supply wall, not proof that a
 single universal wall coordinate exists.
 
-## 5. Minimum Schema For Future Probes
+## 5. Pre-Operator Wall Caution
+
+The strategy-level phrase **pre-operator wall** refers to the local condition
+
+```math
+|\Omega_{i-1}|>0,
+\qquad
+|\Omega_i|=0,
+```
+
+when $\Omega_i$ is the intended antecedent of a downstream implication. It is
+not the selected-root normalized closure error $\mathfrak e_0(L)$. The
+wall-assessment alias $W(L)=r(L)-h(L)=\mathfrak e_0(L)$ is a theorem-local
+reformulation and does not define a new invariant or canonical symbol.
+
+The logical consequence
+
+```math
+\Omega_i=\varnothing
+\quad\Longrightarrow\quad
+(\forall x\in\Omega_i)\,Q(x)
+\text{ is vacuous}
+```
+
+prevents an empty antecedent from being counted as support for the downstream
+mechanism. A finite pre-operator wall may instead motivate the upstream
+theorem
+
+```math
+(\forall x\in\Omega_{i-1})\,\neg P_i(x).
+```
+
+It excludes hypothetical admissible objects only after a proved coverage map
+places them in $\Omega_{i-1}$ and a proved necessity statement forces them to
+satisfy $P_i$.
+
+Accordingly, **severity** means joint attrition, normalized defect margin,
+stability under declared relaxations, and scale stability. It does not mean
+that every individual coordinate is scarce, that one universal wall
+coordinate exists, or that the downstream conjecture has been tested.
+[`IA Directions 05`](./directions/ia-directions-05.md) gives the governing
+strategy interpretation.
+
+## 6. Minimum Schema For Future Probes
 
 Every future integer-supply probe should emit one attrition table with:
 
 1. exact definition and size of $\Omega_0$;
 2. ordered filter names and survivor counts $N_i$;
 3. conditional and cumulative rates $s_i,S_i$ where meaningful;
-4. nearest-miss witness and normalized margin at each empty or sparse stage;
+4. exact defect predicate, nearest-miss witness, and normalized margin at each
+   empty or sparse stage;
 5. row, cap, root, arithmetic model, seed, and stopping boundary;
 6. a flag distinguishing exhaustive, deterministic-catalog, sampled, and
    selected-top-$k$ populations;
@@ -151,12 +206,16 @@ This schema allows future work to ask whether scarcity is stable under scale,
 which filter supplies the actual loss, and whether a zero-survivor result has
 a growing deterministic margin.
 
-## 6. Sources
+## 7. Sources
 
 - [`../empirical-result-index.md`](../empirical-result-index.md) — ER1,
   ER5--ER6, ER8, ER10, and ER11/WU-E3.
 - [`wall-unification/wall-unification-emp-results.md`](./wall-unification/wall-unification-emp-results.md)
   — corrected forced-completion and address panel.
+- [`resonant-transfer/resonant-transfer-emp-results.md`](./resonant-transfer/resonant-transfer-emp-results.md)
+  — finite interval-hull and lifted-cylinder panels.
+- [`cap-tower-first-return/cap-tower-first-return-emp-results.md`](./cap-tower-first-return/cap-tower-first-return-emp-results.md)
+  — complete small-row cap towers and bounded or low-rank first-return graphs.
 - [`selector-phase/selector-phase-emp-results.md`](./selector-phase/selector-phase-emp-results.md)
   — SP-ER1--SP-ER2 canonical finite panels and provenance.
 - [`selector-phase/lemma5-work/lemma5-crux-ledger.md`](./selector-phase/lemma5-work/lemma5-crux-ledger.md)

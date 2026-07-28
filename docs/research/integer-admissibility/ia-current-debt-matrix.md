@@ -1,11 +1,11 @@
 # Integer Admissibility — Debt Register Pointer
 
-Date: 2026-07-20
+Date: 2026-07-27
 
 Status: compatibility pointer; no longer a live debt matrix
 
 Current IA debts are embedded in the
-[`active direction epoch`](./directions/ia-directions-04.md#4-live-debts).
+[`active direction epoch`](./directions/ia-directions-05.md#7-active-debts).
 
 The former live matrix is frozen at
 [`archive/ia-debt-matrix-through-2026-07-19.md`](./archive/ia-debt-matrix-through-2026-07-19.md).

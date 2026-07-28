@@ -394,6 +394,16 @@ here.
 - [x] Added 2026-07-15 — Replace the interim singleton-first directions with
   the user-accepted 2026-07-18 resonant-extension localization/arithmetic
   framework; preserve the earlier synthesis as dated provenance.
+- [x] Added 2026-07-27 — Reconcile the post-Packet-06 IA program in
+  Directions 05 around legal-positive transverse closure: primitive
+  first-return exclusion is the lead coprime target, interval transfer and
+  peel-debt control are companion mechanisms, and lifted-cylinder cycle
+  rigidity remains the exact noncoprime branch.
+- [ ] Added 2026-07-27 — Prepare the self-contained IA-05/D2 theory packet
+  for arbitrary-rank same-bridge first-return acyclicity; include CTF-N1,
+  CTF-E2--CTF-E4 boundaries, and the RT-R10 interval hull, and require an
+  exact ranking, proof, or minimal obstruction before authorizing another
+  probe.
 
 ## P1 — Research Document Integrity
 
