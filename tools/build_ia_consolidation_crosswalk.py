@@ -137,7 +137,8 @@ def render_crosswalk(rows: tuple[Disposition, ...]) -> str:
         "",
         "Status: active Phase A audit; proposed targets are not canonical theorems",
         "",
-        "This file is generated from [`pilot-dispositions.csv`](./pilot-dispositions.csv).",
+        "This file is generated from the archived "
+        "[`pilot-dispositions.csv`](./archive/process-through-2026-07-27/pilot-dispositions.csv).",
         "Existing results files remain the permanent theorem foundation. A proposed",
         "target groups dependencies for audit; it does not prove equivalence or implication.",
         "",

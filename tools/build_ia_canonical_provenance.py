@@ -16,8 +16,21 @@ PROMOTION_CLASS = {
     "Retained separate": "independent IA code required",
     "Negative boundary": "independent IA code required",
     "Historical or diagnostic only": "historical reference",
-    "Conjectural only": "conjecture registry",
+    "Conjectural only": "Direction 05 conjecture disposition",
 }
+
+DIRECTION_TARGETS = {
+    "conjecture:IA-CJ2": (
+        "IA-05/CJ2-discarded",
+        "../directions/ia-directions-05.md#ia-cj2--noncircular-reflected-ab-boundary-minimizer",
+    ),
+    "conjecture:IA-CJ3": (
+        "IA-05/CJ3-discarded",
+        "../directions/ia-directions-05.md#ia-cj3--rooted-christoffel-run-skeleton-bridge",
+    ),
+}
+
+PROCESS_ARCHIVE = Path("archive/process-through-2026-07-27")
 
 
 @dataclass(frozen=True)
@@ -59,7 +72,7 @@ def _csv_rows(path: Path) -> list[dict[str, str]]:
 
 def _load_dispositions(workspace: Path, repo_root: Path) -> list[Row]:
     rows: list[Row] = []
-    for path in sorted(workspace.glob("*dispositions.csv")):
+    for path in sorted((workspace / PROCESS_ARCHIVE).glob("*dispositions.csv")):
         wave = path.stem.removesuffix("-dispositions")
         with path.open(newline="", encoding="utf-8") as handle:
             for source in csv.DictReader(handle):
@@ -98,8 +111,10 @@ def load_workspace(workspace: Path, repo_root: Path) -> tuple[Row, ...]:
     """Load disposition waves and apply the final attachment/role overlays."""
     rows = _load_dispositions(workspace, repo_root)
     _validate_unique_labels(rows)
+    process_archive = workspace / PROCESS_ARCHIVE
     decisions = {
-        row["source_result"]: row for row in _csv_rows(workspace / "independent-result-attachment-decisions.csv")
+        row["source_result"]: row
+        for row in _csv_rows(process_archive / "independent-result-attachment-decisions.csv")
     }
     children = {row["source_result"]: row for row in _csv_rows(workspace / "canonical-child-topology.csv")}
     independent = {
@@ -144,20 +159,41 @@ def load_workspace(workspace: Path, repo_root: Path) -> tuple[Row, ...]:
             )
         )
 
-    return tuple(sorted(overlaid, key=lambda row: row.source_result))
+    current = [
+        replace(row, current_target=DIRECTION_TARGETS[row.current_target][0])
+        if row.current_target in DIRECTION_TARGETS
+        else row
+        for row in overlaid
+    ]
+    return tuple(sorted(current, key=lambda row: row.source_result))
 
 
 def _cell(value: str) -> str:
     return value.replace("|", "\\|").replace("\n", " ")
 
 
+def _target_cell(target: str) -> str:
+    for current_target, link in DIRECTION_TARGETS.values():
+        if target == current_target:
+            return f"[`{target}`]({link})"
+    return f"`{target}`" if target != "none" else "none"
+
+
 def _append_conjecture_routing(lines: list[str], rows: list[Row]) -> None:
-    lines.extend(["", "## Conjecture-Registry Routing", ""])
+    lines.extend(["", "## Direction-05 Conjecture Routing", ""])
     if not rows:
-        lines.append("No reviewed source heading is routed only to the conjecture registry.")
+        lines.append("No reviewed source heading is routed to a Direction 05 conjecture disposition.")
         return
+    lines.extend(
+        [
+            "These construction-era conjectural rows now point to their explicit",
+            "Direction 05 dispositions. The legacy `conjecture:IA-CJ*` tokens remain",
+            "only in the frozen disposition CSVs.",
+            "",
+        ]
+    )
     for row in rows:
-        lines.append(f"- `{row.source_result}` → `{row.current_target}` — {_cell(row.notes)}")
+        lines.append(f"- `{row.source_result}` → {_target_cell(row.current_target)} — {_cell(row.notes)}")
 
 
 def _append_historical_routing(lines: list[str], rows: list[Row]) -> None:
@@ -212,8 +248,9 @@ def render(rows: tuple[Row, ...]) -> str:
         "Status: generated crosswalk through Wave 29 and the completed attachment "
         "audit; frozen 62-live/47-IAH construction overlay and 8 post-audit subsumptions",
         "",
-        "This file is generated from every authoritative `*dispositions.csv` file in",
-        "`canonical-results-consolidation/`. It owns promotion history, source-to-IA",
+        "This file is generated from every frozen `*dispositions.csv` file in the",
+        "`canonical-results-consolidation/archive/process-through-2026-07-27/`",
+        "process archive. It owns promotion history, source-to-IA",
         "relations, retained-result coding decisions, the frozen binary family roles,",
         "and historical-reference routing. Current treatment of the 47 IAH and 13",
         "source-historical rows is governed by",
@@ -269,7 +306,7 @@ def render(rows: tuple[Row, ...]) -> str:
                     row.disposition,
                     row.promotion_class,
                     role_overlay,
-                    f"`{row.current_target}`" if row.current_target != "none" else "none",
+                    _target_cell(row.current_target),
                     _cell(row.relation_proof),
                 )
             )
@@ -283,7 +320,7 @@ def render(rows: tuple[Row, ...]) -> str:
     for target in sorted(grouped, key=lambda value: (value == "none", value)):
         lines.extend(
             [
-                f"### {f'`{target}`' if target != 'none' else 'No current target'}",
+                f"### {_target_cell(target) if target != 'none' else 'No current target'}",
                 "",
                 "| Source | Disposition | Promotion class | Role |",
                 "|---|---|---|---|",
@@ -319,7 +356,9 @@ def render(rows: tuple[Row, ...]) -> str:
     iah = [row for row in rows if row.promotion_class == "IAH historical family"]
     subsumed = [row for row in rows if row.promotion_class == "subsumed after attachment audit"]
     historical = [row for row in rows if row.promotion_class == "historical reference"]
-    conjectural = [row for row in rows if row.promotion_class == "conjecture registry"]
+    conjectural = [
+        row for row in rows if row.promotion_class == "Direction 05 conjecture disposition"
+    ]
     _append_attachment_subsumption(lines, subsumed)
     _append_iah_routing(lines, iah)
     _append_conjecture_routing(lines, conjectural)

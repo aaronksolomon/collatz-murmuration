@@ -1,6 +1,8 @@
 # IA Resonant Extension And Integral Splitting
 
-Status: accepted IA organizing framework; class-level master theorem proved  
+Status: retained source workspace and accepted organizing framework;
+class-level master theorem proved; current closure work is governed by
+Direction 05
 Opened: 2026-07-18
 
 This workspace studies the proposal that bridge/Green, Knight arithmetic, and
@@ -58,7 +60,7 @@ $2^{-L}$, not a second independent class.
   canonical RE-R1--RE-R6 master-module theorems and remaining interfaces.
 - [`resonant-extension-work.md`](./resonant-extension-work.md) — active
   append-only audit and development ledger.
-- [`../state-packets/ia-state-packet-02.md`](../state-packets/ia-state-packet-02.md)
+- [`../state-packets/ia-state-packet-02.md`](../state-packets/archive/pre-06-and-packet-06-process/ia-state-packet-02.md)
   — current self-contained handoff packet through RBN-R12 and CBR-R8.
 - [`../reciprocal-band-norm/`](../reciprocal-band-norm/)
   — contained work ledger and canonical RBN-R1--RBN-R12 results for the

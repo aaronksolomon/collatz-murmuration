@@ -1,5 +1,7 @@
 # Word-Floor Exclusion Program
 
+Status: frozen source workspace; standalone floor-exclusion route closed
+
 This thread records the structural decomposition of fixed-row words by
 Archimedean floor and canonical bridge mass, including RLL and dyadic
 mechanisms. Its standalone floor-exclusion route is now closed in terminal

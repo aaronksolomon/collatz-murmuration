@@ -2,6 +2,12 @@
 
 Date: 2026-07-27
 
+Current-governance note, 2026-07-28: the conjecture source used during Packet
+06 construction has been absorbed into the
+[Direction 05 conjecture dispositions](../directions/ia-directions-05.md#8-active-and-discarded-conjecture-dispositions).
+This note updates the successor path without changing Packet 06's frozen
+mathematical content.
+
 ## Governing Sources
 
 - `ia-canonical-symbol-glossary.md`;
@@ -16,7 +22,7 @@ Date: 2026-07-27
 - `prime-local-coordination/prime-local-coordination-emp-results.md`;
 - `word-floor-exclusion/word-floor-exclusion-results.md`;
 - `word-floor-exclusion/word-floor-exclusion-emp-results.md`;
-- `ia-canonical-conjectures.md`;
+- `directions/ia-directions-05.md`, Section 8 (current successor);
 - `state-packets/README.md`.
 
 ## Construction Boundary
@@ -193,7 +199,7 @@ not a directed circuit.
 ## Second-Pass Internal-Context Audit
 
 Completed 2026-07-27. The audit record is
-[`ia-state-packet-06-context-audit-todo.md`](./ia-state-packet-06-context-audit-todo.md).
+[`ia-state-packet-06-context-audit-todo.md`](archive/pre-06-and-packet-06-process/ia-state-packet-06-context-audit-todo.md).
 This pass treated result identifiers as provenance only: whenever a retained
 statement depended on a source result, Packet 06 now states the required
 formula or predicate locally.
@@ -234,7 +240,7 @@ interval concepts rather than importing a second source-local notation stack.
 ## Compactness Repair
 
 Completed 2026-07-27. The review and acceptance record is
-[`ia-state-packet-06-compactness-review.md`](./ia-state-packet-06-compactness-review.md).
+[`ia-state-packet-06-compactness-review.md`](archive/pre-06-and-packet-06-process/ia-state-packet-06-compactness-review.md).
 The pass compacted the canonical, external/historical, and empirical sections
 without changing result status or scope.
 
@@ -258,7 +264,7 @@ classes, and explicit status/boundary pairs for all $16$ empirical entries.
 ## Broad Results Survey
 
 Completed 2026-07-27. The audit record is
-[`ia-state-packet-06-broad-results-survey.md`](./ia-state-packet-06-broad-results-survey.md).
+[`ia-state-packet-06-broad-results-survey.md`](archive/pre-06-and-packet-06-process/ia-state-packet-06-broad-results-survey.md).
 It compared Packet 06 with the canonical family drafts and crosswalk, all
 seven historical families, all thirteen source-level historical entries,
 State Packets 02--05, the current results and promoted empirical-results

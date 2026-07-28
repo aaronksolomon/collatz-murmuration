@@ -48,20 +48,8 @@ open interface; do not edit that request into the reusable state packet.
 | File | Role |
 |---|---|
 | [`ia-state-packet-06.md`](./ia-state-packet-06.md) | Current handoff-ready, internal-context-audited task-neutral packet. Canonical `IA-R1`--`IA-R9` first, exact open interfaces next, post-canonical CTF results, unabsorbed historical tried-route interfaces, scoped finite/empirical records, and an explicit open/negative disposition. |
-| [`ia-state-packet-06-repair-todo.md`](./ia-state-packet-06-repair-todo.md) | Completed Packet 06 correctness, completeness, notation, and acceptance-audit record. |
-| [`ia-state-packet-06-context-audit-todo.md`](./ia-state-packet-06-context-audit-todo.md) | Completed second-pass audit of locally undefined labels, source codes, predicates, constructions, and backward references. |
-| [`ia-state-packet-06-compactness-review.md`](./ia-state-packet-06-compactness-review.md) | Completed three-stage compactness review and repair record for canonical, external/historical, and empirical state. |
-| [`ia-state-packet-06-broad-results-survey.md`](./ia-state-packet-06-broad-results-survey.md) | Completed survey of canonical results, historical registers, prior packets, and promoted empirical files; no missing direction-shaping context found. |
 | [`ia-state-provenance-06.md`](./ia-state-provenance-06.md) | Packet 06 canonical source lineage, notation migration, compression boundary, and negative-certificate audit. |
-| [`ia-state-packet-05.md`](./ia-state-packet-05.md) | Abandoned construction draft; superseded before use by Packet 06. |
-| [`ia-state-provenance-05.md`](./ia-state-provenance-05.md) | Provenance of the abandoned Packet 05 construction. |
-| [`ia-state-packet-04.md`](./ia-state-packet-04.md) | Frozen pre-CTF handoff packet used for the cap-tower theory push; superseded by Packet 06. |
-| [`ia-state-provenance-04.md`](./ia-state-provenance-04.md) | Packet 04 source lineage, closure-ledger audit, compression boundary, and the post-use cap-tower context audit defining requirements for Packet 05. |
-| [`ia-state-packet-03.md`](./ia-state-packet-03.md) | Frozen predecessor through the pre-canonical CBR-R19 and CBR-C2 state. |
-| [`ia-state-provenance-03.md`](./ia-state-provenance-03.md) | Packet 03 source lineage, update rationale, and reconciliation boundary. |
-| [`ia-state-packet-02.md`](./ia-state-packet-02.md) | Frozen predecessor current through CBR-R8. |
-| [`ia-state-provenance-02.md`](./ia-state-provenance-02.md) | Packet 02 source lineage, historical selector vocabulary, and finite-population genealogy removed from the live packets. |
-| [`ia-result-state-packet.md`](./ia-result-state-packet.md) | Canonical predecessor and correctness baseline for packet 02. It reflects the Resonant Extension reorganization, WU-R19--WU-R20, RBN-R1--RBN-R5, and the corrected finite prime-local state, but predates CBR-R1--CBR-R8. |
+| [`archive/pre-06-and-packet-06-process/`](./archive/pre-06-and-packet-06-process/) | Frozen predecessor packets and completed Packet 06 construction/audit provenance. |
 
 ## Updating A State Packet
 

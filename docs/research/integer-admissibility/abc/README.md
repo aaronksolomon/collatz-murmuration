@@ -1,5 +1,7 @@
 # ABC Program — Results, Work Ledgers, and Supporting Docs
 
+Status: frozen source workspace; not an active Direction 05 research front
+
 Layer-by-layer results summaries, work ledgers, debt ledgers, and supporting
 subfolders for the Layer 0 → Layer 1 → Layer 2 obstruction proof program.
 

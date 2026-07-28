@@ -2,7 +2,7 @@
 
 Date: 2026-07-18  
 Append to
-[`ia-state-prompt-template.md`](../../prompts/ia-state-prompt-template.md);
+[`ia-state-prompt-template.md`](../../archive/phase-e/root-prompts-pre-direction-05/ia-state-prompt-template.md);
 the preceding packet is the complete evidence boundary.
 
 ## Objective

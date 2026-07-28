@@ -1,6 +1,7 @@
 # IA Central Bridge
 
-Status: active central-bridge work and theorem workspace  
+Status: retained source workspace and bounded Direction 05 low-height
+testbed; not a standalone active architecture
 Opened: 2026-07-19
 
 This workspace develops and stress-tests the general bridge reduction joining
@@ -13,7 +14,7 @@ returns are checkpointed separately so the ledger can remain compact.
 
 - [`central-bridge-results.md`](./central-bridge-results.md) — canonical exact
   results CBR-R1--CBR-R19 and finite certificates CBR-C1--CBR-C2.
-- [`central-bridge-work-02.md`](./central-bridge-work-02.md) — active
+- [`central-bridge-work-02.md`](./central-bridge-work-02.md) — retained
   append-only work ledger.
 - [`central-bridge-work.md`](./central-bridge-work.md) — closed predecessor
   ledger through CBR-R19.

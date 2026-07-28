@@ -57,7 +57,7 @@ RT-R11 remains a named computer-assisted finite boundary. The proved
 RT-R15.1--RT-R15.5 core remains a named companion rather than being presented
 as a closure theorem. Its unproved positive-integral absorption claim is
 excluded from IA-R7 and recorded only as
-[IA-CJ1](../ia-canonical-conjectures.md#ia-cj1--positive-top-layer-peel-debt-absorption).
+[IA-CJ1](../directions/ia-directions-05.md#ia-cj1--positive-top-layer-peel-debt-absorption).
 
 ## Compatibility Inputs
 

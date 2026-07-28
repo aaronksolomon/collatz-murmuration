@@ -87,7 +87,7 @@ the result. It remains a `Computer-assisted proved` companion.
 RT-R15 is not a closure corollary. Its proved peel identity is retained as a
 companion to the positive repayment imported by IA-R3. The open absorption
 claim remains only
-[IA-CJ1](../ia-canonical-conjectures.md#ia-cj1--positive-top-layer-peel-debt-absorption)
+[IA-CJ1](../directions/ia-directions-05.md#ia-cj1--positive-top-layer-peel-debt-absorption)
 and is unavailable as a theorem dependency.
 
 ## Connector Audit

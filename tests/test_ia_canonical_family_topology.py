@@ -8,7 +8,12 @@ ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE = ROOT / "docs" / "research" / "integer-admissibility" / "canonical-results-consolidation"
 TOPOLOGY = WORKSPACE / "canonical-family-topology.csv"
 DEPENDENCIES = WORKSPACE / "canonical-family-dependencies.csv"
-DECISIONS = WORKSPACE / "independent-result-attachment-decisions.csv"
+DECISIONS = (
+    WORKSPACE
+    / "archive"
+    / "process-through-2026-07-27"
+    / "independent-result-attachment-decisions.csv"
+)
 
 
 def _rows(path: Path) -> list[dict[str, str]]:

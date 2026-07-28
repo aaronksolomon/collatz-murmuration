@@ -11,7 +11,7 @@ The machine-readable node and edge tables are:
 - [`canonical-family-topology.csv`](./canonical-family-topology.csv);
 - [`canonical-family-dependencies.csv`](./canonical-family-dependencies.csv); and
 - [`canonical-child-topology.csv`](./canonical-child-topology.csv), which gives the exact order of all 109 independently citable children; and
-- [`independent-result-attachment-decisions.csv`](./independent-result-attachment-decisions.csv), which assigns every source result to exactly one target or no-code disposition.
+- [`independent-result-attachment-decisions.csv`](archive/process-through-2026-07-27/independent-result-attachment-decisions.csv), which assigns every source result to exactly one target or no-code disposition.
 
 ## Edge Semantics
 

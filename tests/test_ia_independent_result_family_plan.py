@@ -13,10 +13,11 @@ WORKSPACE = (
     / "integer-admissibility"
     / "canonical-results-consolidation"
 )
-AUDIT = WORKSPACE / "independent-result-promotion-audit.md"
-PLAN = WORKSPACE / "independent-result-family-plan.csv"
-PASSES = WORKSPACE / "independent-result-attachment-passes.csv"
-DECISIONS = WORKSPACE / "independent-result-attachment-decisions.csv"
+PROCESS_ARCHIVE = WORKSPACE / "archive" / "process-through-2026-07-27"
+AUDIT = PROCESS_ARCHIVE / "independent-result-promotion-audit.md"
+PLAN = PROCESS_ARCHIVE / "independent-result-family-plan.csv"
+PASSES = PROCESS_ARCHIVE / "independent-result-attachment-passes.csv"
+DECISIONS = PROCESS_ARCHIVE / "independent-result-attachment-decisions.csv"
 
 
 def _audit_rows() -> list[tuple[str, str]]:

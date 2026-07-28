@@ -1,9 +1,9 @@
 # Integer-Admissibility Wall Unification
 
-Status: proved localization/carry source workspace inside the accepted IA
-framework; opened 2026-07-17
+Status: retained source workspace for proved localization/carry results; not
+an active Direction 05 research front; opened 2026-07-17
 
-This workspace studies exact coordinates that can connect the three active
+This workspace preserves exact coordinates connecting three
 integer-admissibility orders:
 
 1. canonical bridge / Green-response order;
@@ -31,7 +31,7 @@ in this append-only workspace.
 
 ## Current Documents
 
-- [`wall-unification-work.md`](./wall-unification-work.md) — active
+- [`wall-unification-work.md`](./wall-unification-work.md) — retained
   append-only theory and verification ledger.
 - [`wall-unification-results.md`](./wall-unification-results.md) — audited
   exact lift-gap, gap-carry, carry--Knight, first-loss, global carry-free, and
@@ -40,8 +40,8 @@ in this append-only workspace.
   parity-cylinder, carry-alphabet, and periodic closure-gap identities.
 - [`wall-unification-emp-results.md`](./wall-unification-emp-results.md) —
   canonical direction-shaping finite findings and non-mechanisms.
-- [`wall-unification-todo.md`](./wall-unification-todo.md) — live claim,
-  synchronization, theorem, and probe register.
+- [`archive/wall-unification-todo.md`](archive/wall-unification-todo.md) —
+  superseded claim, synchronization, theorem, and probe register.
 - [`prompts/`](./prompts/) — preserved theory packets.
 
 The user accepted the cross-program synthesis on 2026-07-18.  The canonical
@@ -55,9 +55,8 @@ resonant-extension reset snapshot.
 
 - [`prompts/ia-wall-2026-07-17.md`](./prompts/ia-wall-2026-07-17.md) —
   preserved original theory packet that elicited the initial return.
-- [`../state-packets/ia-state-packet-02.md`](../state-packets/ia-state-packet-02.md)
-  — direction-neutral current state packet, to be combined with a separate
-  prompt task.
+- [`../state-packets/ia-state-packet-02.md`](../state-packets/archive/pre-06-and-packet-06-process/ia-state-packet-02.md)
+  — frozen historical state packet used by the original round.
 - [`closure-gap-results.md`](./closure-gap-results.md) — canonical residue,
   carry-alphabet, and closure-gap recurrence.
 - [`../constrained-rho-families/constrained-rho-families-results.md`](../constrained-rho-families/constrained-rho-families-results.md)

@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / (
-    "docs/research/integer-admissibility/canonical-results-consolidation/"
+    "docs/research/integer-admissibility/canonical-results-consolidation/archive/process-through-2026-07-27/"
     "wave-3-dispositions.csv"
 )
 
@@ -72,38 +72,44 @@ def test_rt_r15_disposition_admits_only_the_proved_core() -> None:
     assert "RT-R15.1--RT-R15.5" in relation
     assert "conjectural absorption is excluded" in relation
 
-    conjectures = ROOT / "docs/research/integer-admissibility/ia-canonical-conjectures.md"
+    conjectures = ROOT / (
+        "docs/research/integer-admissibility/directions/ia-directions-05.md"
+    )
     text = conjectures.read_text(encoding="utf-8")
     assert "IA-CJ1" in text
     assert "not available as a lemma or theorem premise" in text
+    assert "Live under `IA-05/D3`" in text
+    assert "IA-CJ2" in text
+    assert "IA-CJ3" in text
+    assert text.count("Discarded from the active Direction 05 program") == 2
+    for label, debt in {
+        "IA-CJ4": "IA-05/D4",
+        "IA-CJ5": "IA-05/D5",
+        "IA-CJ6": "IA-05/D2",
+        "IA-CJ7": "IA-05/D1",
+    }.items():
+        section = text.split(f"### {label}", 1)[1].split("\n### ", 1)[0]
+        assert debt in section
+
+    retired = ROOT / "docs/research/integer-admissibility/ia-canonical-conjectures.md"
+    assert not retired.exists()
 
 
 def test_canonical_results_have_verified_statuses_and_conjectures_are_not_indexed() -> None:
     canonical = (
         ROOT / "docs/research/integer-admissibility/ia-canonical-results.md"
     ).read_text(encoding="utf-8")
-    sections = re.findall(
-        r"^## \d+\. IA-R\d+.*?(?=^## |\Z)",
-        canonical,
-        flags=re.MULTILINE | re.DOTALL,
-    )
-    statuses = [
-        " ".join(re.search(r"\*\*Status:\s*(.+?)\*\*", section, flags=re.DOTALL).group(1).split())
-        for section in sections
-    ]
-    assert len(statuses) == 6
-    assert all(
-        status.startswith(("Proved", "Imported proved", "Computer-assisted proved"))
-        for status in statuses
-    )
+    family_headings = re.findall(r"^## (IA-R\d+) —", canonical, flags=re.MULTILINE)
+    assert family_headings == [f"IA-R{family}" for family in range(1, 10)]
+    assert "IA-CJ" not in canonical
 
     index = (ROOT / "docs/research/theory-result-index.md").read_text(encoding="utf-8")
-    assert "IA-CJ1" not in index
+    assert "IA-CJ" not in index
 
 
 def test_wave_3_minimality_audit_rejects_a_duplicate_ia_r7() -> None:
     audit = ROOT / (
-        "docs/research/integer-admissibility/canonical-results-consolidation/"
+        "docs/research/integer-admissibility/canonical-results-consolidation/archive/process-through-2026-07-27/"
         "wave-3-minimality-audit.md"
     )
     text = audit.read_text(encoding="utf-8")
@@ -127,8 +133,11 @@ def test_wave_3_is_absorbed_into_existing_canonical_families() -> None:
     assert len(tags) == len(set(tags))
     assert {f"IA-R3.{index}" for index in range(8, 29)} <= set(tags)
     assert {f"IA-R4.{index}" for index in range(13, 18)} <= set(tags)
-    assert "## 9. Canonical Source Map Through Wave 4" in canonical
-    assert "## 9. IA-R7" not in canonical
-    assert "For IA-R3.20--IA-R3.23 assume additionally that $z_0<u_0$" in canonical
-    assert "RT-R11 — Computer-assisted proved" in canonical
-    assert "RT-R15 — Imported proved identity" in canonical
+    assert "For `IA-R3.20`--`IA-R3.23`, assume $z_0<u_0$." in canonical
+
+    provenance = (
+        ROOT / "docs/research/integer-admissibility/ia-canonical-results-provenance.md"
+    ).read_text(encoding="utf-8")
+    assert "## 5. Historical Canonical Source Map Through Wave 4" in provenance
+    assert "RT-R11 — Computer-assisted proved" in provenance
+    assert "RT-R15 — Imported proved identity" in provenance

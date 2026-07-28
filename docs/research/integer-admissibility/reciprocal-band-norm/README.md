@@ -1,9 +1,10 @@
 # Reciprocal-Band And Local-Norm Round
 
-Status: active contained theory round  
+Status: retained source workspace; contained theory round closed as a
+standalone Direction 05 front
 Opened: 2026-07-18
 
-This workspace contains the current cross-front theory round in one
+This workspace preserves the completed cross-front theory round in one
 self-contained work ledger and one canonical results file.  It joins the
 all-root reciprocal-cylinder consequences of wall unification to the tame
 prime-local norm decomposition suggested by PLC-E1, without merging either
@@ -31,5 +32,5 @@ hypothetical-cycle domain under the stated Hercher--Barina import, compress
 plateau endpoints, and isolate the noncoprime reduced blocks.
 
 RBN-R10 closes the two-Knight family but does not prove full cycle exclusion.
-The canonical-boundary residual and current closure debts are stated in IA
-Directions 03 and CBR-R2--CBR-R8.
+The canonical-boundary residual and current closure debts are stated in
+[IA Directions 05](../directions/ia-directions-05.md) and CBR-R2--CBR-R8.

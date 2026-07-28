@@ -3,7 +3,10 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-WORKSPACE = ROOT / "docs/research/integer-admissibility/canonical-results-consolidation"
+WORKSPACE = ROOT / (
+    "docs/research/integer-admissibility/canonical-results-consolidation/"
+    "archive/process-through-2026-07-27"
+)
 DATA = WORKSPACE / "delta-2026-07-24-low-rank-dispositions.csv"
 EXPECTED = {"CRF-F7.1", "RBN-R8.6", "RBN-R9.5"}
 

@@ -4,8 +4,9 @@ Date: 2026-07-27
 
 Status: generated crosswalk through Wave 29 and the completed attachment audit; frozen 62-live/47-IAH construction overlay and 8 post-audit subsumptions
 
-This file is generated from every authoritative `*dispositions.csv` file in
-`canonical-results-consolidation/`. It owns promotion history, source-to-IA
+This file is generated from every frozen `*dispositions.csv` file in the
+`canonical-results-consolidation/archive/process-through-2026-07-27/`
+process archive. It owns promotion history, source-to-IA
 relations, retained-result coding decisions, the frozen binary family roles,
 and historical-reference routing. Current treatment of the 47 IAH and 13
 source-historical rows is governed by
@@ -34,9 +35,9 @@ role, treatment, and formalism axes.
 
 | Promotion class | Count |
 |---|---:|
+| Direction 05 conjecture disposition | 3 |
 | IAH historical family | 47 |
 | absorbed | 8 |
-| conjecture registry | 3 |
 | corollary | 154 |
 | historical reference | 13 |
 | imported dependency | 16 |
@@ -214,14 +215,14 @@ role, treatment, and formalism axes.
 | [L2-R19](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r19--valley-band-lemma) | wave-28 | Proved | Every near-critical AB mechanical block skeleton containing at least one B block | Retained separate | IAH historical family | historical | `IAH:run-skeleton-endpoint-clearance` | Exact A and B valley maps shifted by the A fixed point have nonnegative transport and strictly positive B source, so every cyclic valley lies strictly above one |
 | [L2-R2](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r2--parent-anchor-clearance-formula-and-obstruction-ladder) | wave-26 | Proved (algebraic derivation from R12 of Layer 1 and L2-R1) | Every canonical determinant-one parent-anchor candidate under the displayed center-to-cap endpoint setup | Corollary | corollary | — | `family:parent-anchor-endpoint-interface` | L1-R12 evaluates the real parent-anchor cap clearance; flooring subtracts a nonnegative fractional term, and L2-R1 converts negative real clearance through integer slack to an empty active interval |
 | [L2-R20](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r20--ab-transition-corollary-and-local-cylinder) | wave-28 | Proved (consequence of L2-R19 and the exact block maps) | Every L2-R19 AB block skeleton | Corollary | corollary | — | `family:run-skeleton-minimum` | Above the valley band A blocks strictly decrease and B blocks strictly increase, so every global valley minimum lies at an A-to-B transition characterized by the exact 10110 window |
-| [L2-R21](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r21--reflected-ab-boundary-offset-non-circular-reformulation) | wave-28 | Open (definition/proof target) | The reflected parent-anchor AB-boundary construction; RAB-1 is proved but RAB-3 and RAB-5 remain open | Conjectural only | conjecture registry | — | `conjecture:IA-CJ2` | The proved local transition cylinder is already L2-R20; the surviving noncircular claim is that parent-anchor reflection selects an eligible boundary q_h and that q_h is the profile minimizer |
+| [L2-R21](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r21--reflected-ab-boundary-offset-non-circular-reformulation) | wave-28 | Open (definition/proof target) | The reflected parent-anchor AB-boundary construction; RAB-1 is proved but RAB-3 and RAB-5 remain open | Conjectural only | Direction 05 conjecture disposition | — | [`IA-05/CJ2-discarded`](../directions/ia-directions-05.md#ia-cj2--noncircular-reflected-ab-boundary-minimizer) | The proved local transition cylinder is already L2-R20; the surviving noncircular claim is that parent-anchor reflection selects an eligible boundary q_h and that q_h is the profile minimizer |
 | [L2-R22](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r22--run-level-recurrence-on-the-a---b-skeleton) | wave-28 | Proved (recurrence coordinate change cyclic potential form) | Every cyclic AB run skeleton indexed at its A-to-B transition valleys | Retained separate | IAH historical family | historical | `IAH:run-skeleton-endpoint-clearance` | Exact B-run and A-run maps become a positive affine recurrence whose source depends only on the A-run and whose cyclic potential has full-cycle multiplier 3^u/2^n |
 | [L2-R23](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r23--forward-interval-comparison-and-automatic-expansion) | wave-28 | Proved (identities and case split) | Every forward interval of an L2-R22 run skeleton rooted at a proposed reflected cut | Corollary | corollary | — | `family:run-skeleton-minimum` | Subtracting the cut value from the affine interval transport makes every noncontracting interval automatically safe and converts each contracting interval to an exact source-dominance inequality |
 | [L2-R24](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r24--contraction-gap-algebra-cg-stack) | wave-28 | Indexed theorem status; exact scope requires disposition audit | Every L2-R22 run skeleton rooted at the reflected cut under the formal Layer 2 sequence hypotheses | Retained separate | IAH historical family | historical | `IAH:run-skeleton-endpoint-clearance` | CG-1--CG-3 and full-cycle closure give the exact pinned gap recurrence and complement duality; CG-4 is a proved necessity and formal L2-F24 proves CG-5 source dominance under its stated reflected-cut hypotheses |
 | [L2-R25](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r25--multiplier-walk-critical-slope-and-centered-walk-dictionary) | wave-28 | Proved (dictionary and equivalences) | Every L2-R24 run skeleton rooted at a proposed reflected cut | Corollary | corollary | — | `family:run-skeleton-minimum` | Taking logarithms converts run multipliers to a weighted discrepancy walk and translates multiplier extremality to an endpoint-record condition and the gap theorem to a normalized-tail maximum principle |
 | [L2-R26](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r26--ab-christoffel-lemma-from-layer-1-support-gaps) | wave-29 | Mixed: block counts proved; balance and rooted coding open | Every near-critical Layer 1 support-gap word satisfying the isolated-gap AB grouping | Retained separate | IAH historical family | historical | `IAH:sturmian-determinant` | Counting 1- and 2-gaps and grouping 2 as A and 1,2 as B gives the displayed exact A/B block counts and density |
-| [L2-R27](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r27--binary-run-skeleton-reduction) | wave-29 | Open as a formal lemma | The theorem slope window conditional on the unproved AB balance bridge L2-R26 | Conjectural only | conjecture registry | — | `conjecture:IA-CJ3` | The arithmetic window and count manipulations are recorded in L2-R26--L2-R27, but the source retains formal-lemma status because the balanced rooted AB coding has not been proved |
-| [L2-R28](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r28--endpoint-root-set-and-centered-walk-characterization) | wave-29 | Open; existence later proved by L2-R29 and reflected membership remains open | Every primitive AB Christoffel run skeleton in the declared critical regime | Conjectural only | conjecture registry | — | `conjecture:IA-CJ2` | L2-R29 supersedes the existence target for all negative-drift binary skeletons; the surviving new positive claim is reflected-cut membership in the endpoint-root set |
+| [L2-R27](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r27--binary-run-skeleton-reduction) | wave-29 | Open as a formal lemma | The theorem slope window conditional on the unproved AB balance bridge L2-R26 | Conjectural only | Direction 05 conjecture disposition | — | [`IA-05/CJ3-discarded`](../directions/ia-directions-05.md#ia-cj3--rooted-christoffel-run-skeleton-bridge) | The arithmetic window and count manipulations are recorded in L2-R26--L2-R27, but the source retains formal-lemma status because the balanced rooted AB coding has not been proved |
+| [L2-R28](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r28--endpoint-root-set-and-centered-walk-characterization) | wave-29 | Open; existence later proved by L2-R29 and reflected membership remains open | Every primitive AB Christoffel run skeleton in the declared critical regime | Conjectural only | Direction 05 conjecture disposition | — | [`IA-05/CJ2-discarded`](../directions/ia-directions-05.md#ia-cj2--noncircular-reflected-ab-boundary-minimizer) | L2-R29 supersedes the existence target for all negative-drift binary skeletons; the surviving new positive claim is reflected-cut membership in the endpoint-root set |
 | [L2-R29](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r29--endpoint-root-existence-and-suffix-clearance-dictionary) | wave-29 | Proved | Every cyclic binary skeleton of irrational centered slope and negative full drift | Retained separate | IAH historical family | historical | `IAH:run-skeleton-endpoint-clearance` | The unique minimum finite-prefix cut is a strict endpoint root, and reversing a proper prefix gives the exact equivalence between endpoint roots and positive cyclic suffix clearance |
 | [L2-R3](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r3--profile-cyclic-affine-recurrence) | wave-26 | Proved (standard cyclic affine recurrence; Green form is a direct consequence) | Every rooted AB mechanical word on a positive-denominator row | Corollary | corollary | — | `family:affine-cycle-foundations` | The branch recurrence, cyclic fixed solution, and pairwise Green form are direct scalar specializations of the already audited affine-cycle and Green foundations |
 | [L2-R30](../../../../docs/research/integer-admissibility/abc/layer2/abc-layer2-results.md#l2-r30--finite-critical-window-maximin-criterion) | wave-29 | Proved as a conditional maximin criterion | Every cyclic binary skeleton and proposed reflected cut satisfying the three displayed active-pair count hypotheses | Retained separate | IAH historical family | historical | `IAH:run-skeleton-endpoint-clearance` | The universal active-length lower count bounds every cut's clearance above, while the reflected affine barrier supplies the matching lower bound and equality |
@@ -360,6 +361,19 @@ role, treatment, and formalism axes.
 | [WU-R9](../../../../docs/research/integer-admissibility/wall-unification/wall-unification-results.md#wu-r9--exact-green-to-carry-change-of-measure) | wave-21 | Proved | Every canonical legal bridge with its Green weights; lift-zero equivalence additionally uses WU-R5 | Corollary | corollary | — | `family:green-carry-interface` | Substitution of the normalized mechanical Green weights and dyadic bridge tilt gives the exact Radon–Nikodym formula; WU-R5 balance becomes its unnormalized Green form |
 
 ## Canonical-To-Source View
+
+### [`IA-05/CJ2-discarded`](../directions/ia-directions-05.md#ia-cj2--noncircular-reflected-ab-boundary-minimizer)
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| L2-R21 | Conjectural only | Direction 05 conjecture disposition | Open proof target |
+| L2-R28 | Conjectural only | Direction 05 conjecture disposition | Open proof target |
+
+### [`IA-05/CJ3-discarded`](../directions/ia-directions-05.md#ia-cj3--rooted-christoffel-run-skeleton-bridge)
+
+| Source | Disposition | Promotion class | Role |
+|---|---|---|---|
+| L2-R27 | Conjectural only | Direction 05 conjecture disposition | Open proof target |
 
 ### `IA-R1`
 
@@ -590,19 +604,6 @@ role, treatment, and formalism axes.
 | Source | Disposition | Promotion class | Role |
 |---|---|---|---|
 | CBR-R1 | Negative boundary | IAH historical family | Architectural boundary |
-
-### `conjecture:IA-CJ2`
-
-| Source | Disposition | Promotion class | Role |
-|---|---|---|---|
-| L2-R21 | Conjectural only | conjecture registry | Open proof target |
-| L2-R28 | Conjectural only | conjecture registry | Open proof target |
-
-### `conjecture:IA-CJ3`
-
-| Source | Disposition | Promotion class | Role |
-|---|---|---|---|
-| L2-R27 | Conjectural only | conjecture registry | Open proof target |
 
 ### `family:affine-cycle-foundations`
 
@@ -1059,11 +1060,15 @@ this section preserves the original family routing and numbering boundary.
 - `IAH:sturmian-determinant` (9): `L1-R1`, `L1-R10`, `L1-R11`, `L1-R12`, `L1-R3`, `L1-R4`, `L1-R7`, `L1-R9`, `L2-R26`
 - `IAH:universal-loss-counterfamily` (1): `CBR-R1`
 
-## Conjecture-Registry Routing
+## Direction-05 Conjecture Routing
 
-- `L2-R21` → `conjecture:IA-CJ2` — Local eligibility does not select a unique cut; the offset must come from independent parent-anchor geometry
-- `L2-R27` → `conjecture:IA-CJ3` — No conditional derivation is promoted past the source result's open status
-- `L2-R28` → `conjecture:IA-CJ2` — The centered-walk definitions are a dictionary, while the reflected membership panels are empirical and excluded from this pass
+These construction-era conjectural rows now point to their explicit
+Direction 05 dispositions. The legacy `conjecture:IA-CJ*` tokens remain
+only in the frozen disposition CSVs.
+
+- `L2-R21` → [`IA-05/CJ2-discarded`](../directions/ia-directions-05.md#ia-cj2--noncircular-reflected-ab-boundary-minimizer) — Local eligibility does not select a unique cut; the offset must come from independent parent-anchor geometry
+- `L2-R27` → [`IA-05/CJ3-discarded`](../directions/ia-directions-05.md#ia-cj3--rooted-christoffel-run-skeleton-bridge) — No conditional derivation is promoted past the source result's open status
+- `L2-R28` → [`IA-05/CJ2-discarded`](../directions/ia-directions-05.md#ia-cj2--noncircular-reflected-ab-boundary-minimizer) — The centered-walk definitions are a dictionary, while the reflected membership panels are empirical and excluded from this pass
 
 ## Historical-Reference Routing
 

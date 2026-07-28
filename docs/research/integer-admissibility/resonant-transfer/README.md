@@ -38,12 +38,10 @@ closure, and noncoprime finite-map rigidity explicit program debts.
 - [`resonant-transfer-emp-results.md`](./resonant-transfer-emp-results.md) —
   reviewed program-shaping finite and sampled findings with exact domains,
   artifacts, reproduction commands, and claim boundaries.
-- [`resonant-transfer-compute-todo.md`](./resonant-transfer-compute-todo.md) —
-  evaluated and enlarged compute backlog, with packet proposals classified as
-  immediate, gated, reformulated, or closed.
-- [`resonant-transfer-data-plan.md`](./resonant-transfer-data-plan.md) —
-  first-round exhaustive and targeted dataset domains, scale choices, and
-  claim boundaries.
+- [`archive/resonant-transfer-compute-todo.md`](archive/resonant-transfer-compute-todo.md) —
+  superseded IA-04-era compute backlog.
+- [`archive/resonant-transfer-data-plan.md`](archive/resonant-transfer-data-plan.md) —
+  archived first-round dataset specification and claim boundaries.
 - [`snapshots/README.md`](./snapshots/README.md) — provenance register for the
   six byte-exact GPT returns.
 - [`../resonant-extension/`](../resonant-extension/) — proved class-level
@@ -52,7 +50,7 @@ closure, and noncoprime finite-map rigidity explicit program debts.
   circuit, including the completed bounded pin diagnostic.
 - [`../reciprocal-band-norm/`](../reciprocal-band-norm/) — integral repayment
   quotients, Green inverses, and prime-local norm structure.
-- [`../state-packets/ia-state-packet-03.md`](../state-packets/ia-state-packet-03.md)
+- [`../state-packets/ia-state-packet-03.md`](../state-packets/archive/pre-06-and-packet-06-process/ia-state-packet-03.md)
   — baseline state packet used by the theory rounds.
 
 ## Scope Discipline

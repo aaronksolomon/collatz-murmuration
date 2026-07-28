@@ -18,7 +18,7 @@ with the canonical integer-admissibility results before promotion.
 - $\operatorname{Cap}_k(L)$ and
   $\operatorname{comp}_{\mathrm{temp}}(h)$ are family-local notation recorded
   in the accompanying
-  [`cap-tower-first-return-symbol-audit.md`](cap-tower-first-return-symbol-audit.md).
+  [`cap-tower-first-return-symbol-audit.md`](archive/cap-tower-first-return-symbol-audit.md).
 
 ## Claim dispositions
 

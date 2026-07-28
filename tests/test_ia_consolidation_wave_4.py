@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / (
-    "docs/research/integer-admissibility/canonical-results-consolidation/"
+    "docs/research/integer-admissibility/canonical-results-consolidation/archive/process-through-2026-07-27/"
     "wave-4-dispositions.csv"
 )
 EXPECTED = {"CRF-R42", "CRF-R46", "CRF-R53"}
@@ -43,7 +43,7 @@ def test_wave_4_is_absorbed_into_ia_r3_and_resolves_crf_r49() -> None:
     ).read_text(encoding="utf-8")
     tags = set(re.findall(r"\\tag\{(IA-R3\.[^}]+)\}", canonical))
     assert {f"IA-R3.{index}" for index in range(29, 34)} <= tags
-    assert "## 9. Canonical Source Map Through Wave 4" in canonical
+    assert "## IA-R3 — Integral Repayment And Noncoprime Sheets" in canonical
     assert "necessary gates" in canonical
 
     pilot = DATA.with_name("pilot-dispositions.csv")

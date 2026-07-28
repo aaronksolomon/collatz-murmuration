@@ -4,7 +4,7 @@ Date: 2026-07-22
 
 Status: active Phase A audit; proposed targets are not canonical theorems
 
-This file is generated from [`pilot-dispositions.csv`](./pilot-dispositions.csv).
+This file is generated from the archived [`pilot-dispositions.csv`](./archive/process-through-2026-07-27/pilot-dispositions.csv).
 Existing results files remain the permanent theorem foundation. A proposed
 target groups dependencies for audit; it does not prove equivalence or implication.
 
@@ -41,7 +41,7 @@ target groups dependencies for audit; it does not prove equivalence or implicati
 | CRF-R35 | [source](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r35--exact-bridge-gauge-and-green-superposition) | Proved | Every legal canonical bridge | Equivalent realization | `IA-R2` | RE-R5 derives the same fixed mechanical Green equation after the weighted gauge | Representative refinement | Laminar level sets require legality |
 | CRF-R47 | [source](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r47--universal-coprime-bridge-laurent-polynomial) | Proved | Every legal canonical bridge in a coprime row | Equivalent realization | `IA-R2` | RE-R3 proves the lifted-height identity and modular character formula | Translation | Vanishing and value comparison differ by a retained unit |
 | CRF-R48 | [source](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r48--noncoprime-block-loss-and-fourier-decomposition) | Proved | Concatenated endpoint-zero legal reduced bridges on a noncoprime row | Retained separate | `IA-R3` | RT-R8 identifies the cyclic derivative but not the complete legal concatenation and cofactor theorem | Representative refinement | Repeated baseline and legal block language remain visible |
-| CRF-R49 | [source](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r49--identical-unit-cell-defects-over-arbitrary-repeated-backgrounds) | Proved | Legal repeated backgrounds with one identical legal unit-cell defect on a nonempty proper block subset | Retained separate | none | The exact exclusion also uses CRF-R46 outside the pilot | Exclusion corollary | No dependency-closed pilot target |
+| CRF-R49 | [source](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r49--identical-unit-cell-defects-over-arbitrary-repeated-backgrounds) | Proved | Legal repeated backgrounds with one identical legal unit-cell defect on a nonempty proper block subset | Corollary | `IA-R3` | IA-R3.31 combines CRF-R48 loss decomposition with the Wave 4 CRF-R46 cofactor gate | Exclusion corollary | Dependency closed and canonically admitted in Wave 4 |
 | CRF-R50 | [source](../../../../docs/research/integer-admissibility/constrained-rho-families/constrained-rho-families-results.md#crf-r50--coprime-knight-order-endpoint-derivative) | Proved | Every coprime row | Corollary | `IA-R2` | T9 derives the complete endpoint formula and lossless criterion from the lifted-height character | Translation | Token count is before equal-exponent collection |
 | RBN-R7 | [source](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#8-rbn-r7--exact-integral-repayment-quotient-and-content-test) | Proved | Every coprime positive-D row | Imported unchanged | `IA-R3` | The source is the candidate coprime repayment foundation | Foundation | Content depth is distinguished-root depth and not full norm depth |
 | RBN-R12d | [source](../../../../docs/research/integer-admissibility/reciprocal-band-norm/reciprocal-band-norm-results.md#rbn-r12d-noncoprime-operator-blocks) | Proved | Every noncoprime positive-D row | Negative boundary | `IA-R3` | T10 proves by determinant and cokernel comparison that reduced D_0 blocks omit the RT sheet cofactor | Negative boundary | This operator is not the full sheet theorem |
@@ -94,6 +94,7 @@ target groups dependencies for audit; it does not prove equivalence or implicati
 | RT-R3 | Imported unchanged | Foundation | The source is the candidate all-row repayment algebra |
 | RT-R6 | Imported unchanged | Negative boundary | The source is the candidate noncoprime augmentation and cofactor algebra |
 | CRF-R48 | Retained separate | Representative refinement | RT-R8 identifies the cyclic derivative but not the complete legal concatenation and cofactor theorem |
+| CRF-R49 | Corollary | Exclusion corollary | IA-R3.31 combines CRF-R48 loss decomposition with the Wave 4 CRF-R46 cofactor gate |
 | RBN-R7 | Imported unchanged | Foundation | The source is the candidate coprime repayment foundation |
 | RBN-R12d | Negative boundary | Negative boundary | T10 proves by determinant and cokernel comparison that reduced D_0 blocks omit the RT sheet cofactor |
 | CBR-R4 | Retained separate | Representative refinement | The IA-R3 companion register retains CBR-R4 wholly unchanged because its positivity orbit and least-period conclusions are not abstract RT consequences |
@@ -116,12 +117,6 @@ target groups dependencies for audit; it does not prove equivalence or implicati
 | CBR-R17.4 | Corollary | Negative boundary | Direct specialization of RT-R7.7e plus the CBR exact budget |
 | CBR-R17.5 | Corollary | Translation | Direct specialization of RT-R7.9a--RT-R7.9b |
 | CBR-R17.6 | Corollary | Exclusion corollary | Apply RT-R7.9c with the CBR-R13.5 amplitude cap |
-
-### No proposed target
-
-| Source result | Disposition | Dependency role | Relation proof/debt |
-|---|---|---|---|
-| CRF-R49 | Retained separate | Exclusion corollary | The exact exclusion also uses CRF-R46 outside the pilot |
 
 ## Coverage
 

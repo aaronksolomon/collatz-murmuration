@@ -38,7 +38,7 @@ retaining vertical cap descent as an alternate open theorem.
   active append-only theory audit and development ledger.
 - [`cap-tower-first-return-audit-todo.md`](./cap-tower-first-return-audit-todo.md)
   — claim-by-claim verification and promotion gates.
-- [`cap-tower-first-return-symbol-audit.md`](./cap-tower-first-return-symbol-audit.md)
+- [`cap-tower-first-return-symbol-audit.md`](archive/cap-tower-first-return-symbol-audit.md)
   — collision audit and canonical notation translation.
 - [`cap-tower-first-return-proof-audit.md`](./cap-tower-first-return-proof-audit.md)
   — formal disposition, scope corrections, and promotion decision.

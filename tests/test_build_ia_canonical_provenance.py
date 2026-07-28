@@ -26,7 +26,7 @@ def test_unified_crosswalk_applies_attachment_and_role_overlays() -> None:
     assert classes == Counter(
         {
             "absorbed": 8,
-            "conjecture registry": 3,
+            "Direction 05 conjecture disposition": 3,
             "corollary": 154,
             "historical reference": 13,
             "imported dependency": 16,
@@ -65,14 +65,16 @@ def test_generated_crosswalk_matches_tracked_file_and_has_all_views() -> None:
     assert "## Post-Attachment Subsumption" in rendered
     assert "## Frozen IAH Historical-Family Routing" in rendered
     assert "## Historical-Reference Routing" in rendered
-    assert "## Conjecture-Registry Routing" in rendered
+    assert "## Direction-05 Conjecture Routing" in rendered
     assert "frozen 62-live/47-IAH construction overlay" in rendered
     assert "canonical-historical-classification.csv" in rendered
     assert "`IAH:rho-cylinder-christoffel` (18)" in rendered
     assert "`IAH:selector-terminal-arithmetic` (7)" in rendered
     assert "`new-family:boundary-complexity-exclusion`" in rendered
-    assert "conjecture:IA-CJ2" in rendered
-    assert "conjecture:IA-CJ3" in rendered
+    assert "`IA-05/CJ2-discarded`" in rendered
+    assert "`IA-05/CJ3-discarded`" in rendered
+    assert "conjecture:IA-CJ2" not in rendered
+    assert "conjecture:IA-CJ3" not in rendered
     assert "CRF-C1" in rendered
     assert "CRF-C2" in rendered
     assert "CBR-C1" in rendered

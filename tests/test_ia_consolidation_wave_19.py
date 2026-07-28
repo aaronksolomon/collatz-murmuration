@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / (
-    "docs/research/integer-admissibility/canonical-results-consolidation/"
+    "docs/research/integer-admissibility/canonical-results-consolidation/archive/process-through-2026-07-27/"
     "wave-19-dispositions.csv"
 )
 EXPECTED = {"CBR-R1", *(f"CG-R{i}" for i in range(1, 5))}

@@ -1,5 +1,11 @@
 # IA Canonical Results Consolidation TODO
 
+Current-successor note, 2026-07-28: this completed construction tracker uses
+`ia-canonical-conjectures.md` as a historical path. The exact `IA-CJ1`--`IA-CJ7`
+statements and current dispositions now live in
+[`directions/ia-directions-05.md`](./directions/ia-directions-05.md#8-active-and-discarded-conjecture-dispositions).
+The historical references below are not current routing instructions.
+
 Date: 2026-07-27
 Status: completed live-spine consolidation process; nine-family integration
 validated; remaining historical canonicalization and workspace cleanup moved

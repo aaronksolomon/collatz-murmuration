@@ -1,7 +1,8 @@
 # Constrained Word–$\rho$ Families
 
-Status: active Integer Admissibility algebra module, branched from the $\rho$
-local-ladder program on 2026-07-14 and relocated under IA on 2026-07-14
+Status: retained source workspace for exact arithmetic gates; not a
+standalone active Direction 05 front. Branched from the $\rho$ local-ladder
+program on 2026-07-14 and relocated under IA on 2026-07-14.
 
 This directory studies canonically AB-rooted gap words through their exact
 $\rho$ values, AB-relative floor-defect bridges, and attainable floor-loss
@@ -23,7 +24,7 @@ the full $\rho$ local-ladder conjecture is not required for this program.
   — durable exact and sampled computational evidence, including the
   exhaustive two-Knight complementary-resultant census E1.
 - [`constrained-rho-families-work-03.md`](./constrained-rho-families-work-03.md)
-  — active append-only dipole/response continuation ledger.
+  — retained append-only dipole/response continuation ledger.
 - [`constrained-rho-families-work-02.md`](./constrained-rho-families-work-02.md)
   — closed continuation ledger, Entries 25–29.
 - [`constrained-rho-families-work.md`](./constrained-rho-families-work.md)

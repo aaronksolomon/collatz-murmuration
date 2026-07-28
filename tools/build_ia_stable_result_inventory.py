@@ -119,7 +119,8 @@ def section_status(text: str) -> str:
 def disposition_map(workspace: Path) -> dict[str, str]:
     """Return stable label -> disposition wave from every authoritative CSV."""
     result: dict[str, str] = {}
-    for path in sorted(workspace.glob("*dispositions.csv")):
+    process_archive = workspace / "archive/process-through-2026-07-27"
+    for path in sorted(process_archive.glob("*dispositions.csv")):
         wave = path.stem.removesuffix("-dispositions")
         with path.open(newline="", encoding="utf-8") as handle:
             for row in csv.DictReader(handle):
@@ -413,8 +414,8 @@ def render_report(rows: tuple[InventoryRow, ...], baseline_commit: str) -> str:
             "",
             "Family containers, empirical-result labels, and conjectures are excluded",
             "from the verified-result disposition equality. A mixed heading is counted",
-            "only for its proved portion; its conjectural tail must be split into the",
-            "separate canonical conjectures registry. Local labels are normalized in",
+            "only for its proved portion; its conjectural tail must be routed to the",
+            "current Direction 05 conjecture dispositions. Local labels are normalized in",
             "the `normalized_result` column without changing their source headings.",
             "",
             "## Next Required Wave",

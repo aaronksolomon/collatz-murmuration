@@ -1,6 +1,7 @@
 # Prime-Local Coordination
 
-Status: retained arithmetic module; governing role superseded by IA Directions 03
+Status: retained source workspace; governing role superseded by IA Directions
+05
 Opened: 2026-07-18
 
 This workspace searches for the simplest exact obstruction that coordinates
@@ -16,7 +17,8 @@ Accordingly, this workspace preserves the arithmetic endpoint of the earlier
 Occam target. RBN-R10 has since closed the two-Knight family, while
 CBR-R2--CBR-R8 replace bounded-cap reduction as the governing IA entrance.
 The prime-local data and RBN-R3--RBN-R7 decompositions remain reusable on any
-canonical-boundary subfamily selected by IA Directions 03.
+canonical-boundary subfamily selected by
+[IA Directions 05](../directions/ia-directions-05.md).
 
 The first phase is deliberately narrow.  It keeps the exhaustive E1 family of
 legal two-Knight-interval caps and changes the unit of observation from a row
@@ -29,7 +31,7 @@ is justified until that table distinguishes the simplest theorem candidates.
   — frozen 2026-07-18 module objective, exact data model, theorem ladder,
   escalation gates, and stop criteria.
 - [`prime-local-coordination-work.md`](./prime-local-coordination-work.md) —
-  active append-only program and computation ledger.
+  retained append-only program and computation ledger.
 - [`prime-local-coordination-emp-results.md`](./prime-local-coordination-emp-results.md)
   — exact finite prime-local refinement of the E1 two-Knight census.
 - [`../reciprocal-band-norm/reciprocal-band-norm-results.md`](../reciprocal-band-norm/reciprocal-band-norm-results.md)

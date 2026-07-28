@@ -9,7 +9,7 @@ from tools.build_ia_consolidation_crosswalk import (
 )
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "docs/research/integer-admissibility/canonical-results-consolidation/pilot-dispositions.csv"
+DATA = ROOT / "docs/research/integer-admissibility/canonical-results-consolidation/archive/process-through-2026-07-27/pilot-dispositions.csv"
 
 
 def test_real_pilot_dataset_has_exact_unique_coverage() -> None:

@@ -74,11 +74,12 @@ remain linked from the consolidation workspace. Phase D found shared affine,
 Green, carry, pin, and interval connectors but promoted no unproved
 theorem-for-theorem RT/RE equivalence.
 
-**[`ia-canonical-conjectures.md`](./ia-canonical-conjectures.md)**
+**[Direction 05 conjecture dispositions](./directions/ia-directions-05.md#8-active-and-discarded-conjecture-dispositions)**
 
-Active registry of unproved IA interfaces. IA-CJ4--IA-CJ7 record the
-post-Packet-06 lifted-cylinder, cap-tower, first-return, and legal-inverse
-debts; conjecture labels are never theorem premises.
+Current home of unproved IA interfaces. `IA-CJ1` and `IA-CJ4`--`IA-CJ7`
+remain live under explicit `IA-05/D*` debts; `IA-CJ2`--`IA-CJ3` are retained
+there as mathematically open but discarded program routes. Conjecture labels
+are never theorem premises.
 
 **[`ia-canonical-results-provenance.md`](./ia-canonical-results-provenance.md)**
 
@@ -211,12 +212,10 @@ through an exact arithmetic or return connector.
 
 ### Terminology and symbol audit
 
-**[`terminology-cleanup.md`](./terminology-cleanup.md)**
+**[`terminology-cleanup.md`](archive/phase-e/completed-process/terminology-cleanup.md)**
 
-Active propagation ledger for canonical IA terms and symbols.  It distinguishes
-the available basin ceiling and current IA target, optional theorem onsets and
-finite remainders, and notation collisions before they spread into new
-theorem-facing documents.
+Archived terminology and symbol audit whose surviving decisions have been
+absorbed into the canonical glossaries.
 
 **[`result-namespace-normalization-todo.md`](./result-namespace-normalization-todo.md)**
 

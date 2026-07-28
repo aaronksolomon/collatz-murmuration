@@ -5,7 +5,7 @@ from pathlib import Path
 from tools.build_ia_consolidation_crosswalk import ALLOWED_DISPOSITIONS, REQUIRED_FIELDS
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / ("docs/research/integer-admissibility/canonical-results-consolidation/wave-2-dispositions.csv")
+DATA = ROOT / ("docs/research/integer-admissibility/canonical-results-consolidation/archive/process-through-2026-07-27/wave-2-dispositions.csv")
 
 EXPECTED_LABELS = {"CBR-R10", "CBR-R11", "CBR-R12", "CBR-R15"}
 

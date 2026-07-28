@@ -150,9 +150,10 @@ def render_csv(rows: list[ChildTopologyRow]) -> str:
 def default_paths(repo_root: Path) -> dict[str, Path]:
     """Return repository-default input and output paths."""
     workspace = repo_root / "docs" / "research" / "integer-admissibility" / "canonical-results-consolidation"
+    process_archive = workspace / "archive" / "process-through-2026-07-27"
     return {
-        "audit": workspace / "independent-result-promotion-audit.md",
-        "decisions": workspace / "independent-result-attachment-decisions.csv",
+        "audit": process_archive / "independent-result-promotion-audit.md",
+        "decisions": process_archive / "independent-result-attachment-decisions.csv",
         "families": workspace / "canonical-family-topology.csv",
         "output": workspace / "canonical-child-topology.csv",
     }

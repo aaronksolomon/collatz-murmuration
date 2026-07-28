@@ -13,8 +13,9 @@ from tools.build_ia_canonical_child_topology import (
 
 ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE = ROOT / "docs" / "research" / "integer-admissibility" / "canonical-results-consolidation"
-AUDIT = WORKSPACE / "independent-result-promotion-audit.md"
-DECISIONS = WORKSPACE / "independent-result-attachment-decisions.csv"
+PROCESS_ARCHIVE = WORKSPACE / "archive" / "process-through-2026-07-27"
+AUDIT = PROCESS_ARCHIVE / "independent-result-promotion-audit.md"
+DECISIONS = PROCESS_ARCHIVE / "independent-result-attachment-decisions.csv"
 FAMILIES = WORKSPACE / "canonical-family-topology.csv"
 CHILDREN = WORKSPACE / "canonical-child-topology.csv"
 IAH_REGISTER = WORKSPACE / "iah-family-register.md"
