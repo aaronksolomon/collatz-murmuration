@@ -73,7 +73,7 @@ def test_generated_outputs_match_tracked_files() -> None:
     assert len(list(csv.DictReader(render_csv(rows).splitlines()))) == 60
 
 
-def test_classification_does_not_claim_unaudited_rt_re_equivalence() -> None:
+def test_classification_records_completed_phase_d_rt_re_dispositions() -> None:
     rows = _rows()
 
     assert not any(row.formalism_relation == "exact equivalent realization" for row in rows)
@@ -82,11 +82,11 @@ def test_classification_does_not_claim_unaudited_rt_re_equivalence() -> None:
         in {
             "retained source-form companion",
             "no lossless translation",
-            "pending Phase D translation audit",
             "not applicable",
         }
         for row in rows
     )
+    assert not any("pending Phase D" in row.formalism_relation for row in rows)
 
 
 def test_canonical_historical_results_are_bounded_and_theorem_facing() -> None:
@@ -104,6 +104,8 @@ def test_canonical_historical_results_are_bounded_and_theorem_facing() -> None:
     assert "Conjectural" not in text
     assert "next priority" not in text.lower()
     assert "should pursue" not in text.lower()
+    assert r"\boldsymbol\gamma" not in text
+    assert r"\mathbf g_u" in text
     assert unwrap_markdown(text) == text
 
 

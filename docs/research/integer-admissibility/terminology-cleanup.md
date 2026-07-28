@@ -1,7 +1,7 @@
 # IA Terminology And Symbol Audit
 
 Date: 2026-07-15
-Status: active repo-wide audit and propagation ledger
+Status: closed terminology audit; superseded by the canonical glossaries and retained as a Phase E archive candidate
 
 The current IA explainer and
 [`../symbol-glossary.md`](../symbol-glossary.md) are the first clean baseline.
@@ -94,3 +94,23 @@ domain. A genuine Layer 0 survivor row is not a default computational target.
 Append-only work ledgers and the dated synthesis snapshot retain the original
 symbols for provenance.  Later ledger entries should state the canonical
 mapping once and then use the new notation.
+
+## Phase D Closure — 2026-07-27
+
+Every still-valid collision and terminology decision above is represented in
+the project-wide [`symbol-glossary.md`](../symbol-glossary.md), the completed
+IA [`ia-canonical-symbol-glossary.md`](./ia-canonical-symbol-glossary.md), or
+the typed
+[`canonical-historical-symbol-translation.md`](./canonical-results-consolidation/canonical-historical-symbol-translation.md)
+audit.
+
+The propagation order was a construction plan rather than a continuing
+research obligation. Current theorem, provenance, and glossary files now
+govern new prose; source results, archives, snapshots, and append-only work
+entries retain their original notation. No unresolved item in this ledger
+requires a new canonical glyph.
+
+This file is therefore closed as process provenance. The workspace cleanup
+may move it to a documented archive during Phase E, after the link and
+approval gates are applied. Phase D does not move it because the cleanup TODO
+does not authorize file moves.

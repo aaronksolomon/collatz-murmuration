@@ -2,9 +2,8 @@
 
 Added 2026-07-27.
 
-Status: survey, Phase A inventory, Phase B live-spine integration, and Phase C
-historical-result canonicalization complete; Phase D next; no cleanup move or
-deletion executed
+Status: survey and Phases A--D complete; Phase E artifact classification and
+cleanup next; no cleanup move or deletion executed
 
 ## 1. Purpose
 
@@ -23,7 +22,6 @@ The governing current state is:
 - the existing canonical
   [`results`](./ia-canonical-results.md),
   [`provenance`](./ia-canonical-results-provenance.md),
-  [`conjectures`](./ia-canonical-conjectures.md), and
   [`symbol glossary`](./ia-canonical-symbol-glossary.md).
 
 This is a documentation, classification, and canonical-integration project.
@@ -103,7 +101,7 @@ one broad move.
 
 | Class | Examples | Proposed treatment |
 |---|---|---|
-| Current governing surfaces | Direction 05 and its pointer, Packet 06 and provenance, canonical results/provenance/conjectures/glossary, theory result index | Keep at stable paths and make mutually consistent. |
+| Current governing surfaces | Direction 05 and its pointer, Packet 06 and provenance, canonical results/provenance/glossary, theory result index | Keep at stable paths and make mutually consistent. Retire the separate canonical-conjectures registry after migrating its exact content into Direction 05. |
 | Permanent source theorem library | CRF, CBR, RE, RT, RBN, WU, SP, ABC, WFE, PLC, and CTF results/proof files used by the crosswalk | Keep addressable; label each workspace as active, retained source, or frozen source. Do not move until canonical provenance and inbound links are stable. |
 | Completed process provenance | 29 disposition-wave pairs, ten attachment audits, pilot artifacts, completed symbol reviews, completed Packet 06 audits, superseded plans and TODOs | Archive after extracting all authoritative maps and repairing links. |
 | Disposable generated or duplicate material | ignored `.DS_Store`, `__pycache__`, reproducible ignored PDFs, and any exact duplicate draft proven to have no unique content or inbound reference | Remove only after explicit approval and a reproducibility or uniqueness check. |
@@ -153,7 +151,9 @@ The cleaned IA workspace should expose five roles clearly:
 1. **Current state:** Direction 05, its debt table, Packet 06, and the active
    CTF/RT work ledgers.
 2. **Canonical mathematics:** complete canonical results, negative/closed
-   results, conjectures, provenance, symbols, and repository theorem index.
+   results, provenance, symbols, and repository theorem index. Active open
+   claims belong to the current directions epoch rather than a separate
+   canonical-conjectures registry.
 3. **Source theorem library:** stable result/proof files grouped by module,
    with each README labeled active, retained, or frozen.
 4. **Empirical evidence:** reviewed empirical-results files and their
@@ -173,7 +173,8 @@ presuming that its earlier historical disposition is final.
 Phase C completed this reassessment in
 [`canonical-historical-classification.md`](./canonical-results-consolidation/canonical-historical-classification.md).
 The table below is retained as the audit rationale and as the input boundary
-for the still-open Phase D symbol and RT/RE translation work.
+for the completed Phase D
+[`symbol and RT/RE translation audit`](./canonical-results-consolidation/canonical-historical-symbol-translation.md).
 
 | Family | Why it now merits review | Required RT/RE and symbol question |
 |---|---|---|
@@ -275,32 +276,55 @@ that decision must be recorded result by result.
 
 ### Phase D — Extend the symbol map and test RT/RE absorption
 
-- [ ] Added 2026-07-27 — Build a lexical and typed symbol inventory for
+- [x] Added 2026-07-27 — Build a lexical and typed symbol inventory for
   every historical family admitted in Phase C, including roots, cyclic
   orders, interval orientation, coefficient rings, positivity, legality,
   endpoint conventions, and finite-population fields.
-- [ ] Added 2026-07-27 — For each admitted statement, record one RT/RE
+- [x] Added 2026-07-27 — For each admitted statement, record one RT/RE
   outcome: exact equivalent realization, proved corollary, retained
   source-form companion, or no lossless translation.
-- [ ] Added 2026-07-27 — Require an explicit translation proof for every
+- [x] Added 2026-07-27 — Require an explicit translation proof for every
   claimed RT/RE equivalence. Shared vocabulary or similar formulas are not
   enough.
-- [ ] Added 2026-07-27 — Record what RT/RE projection forgets when a source
+- [x] Added 2026-07-27 — Record what RT/RE projection forgets when a source
   result depends on mechanical intercept, canonical root, ordered grammar,
   positivity, local contact, endpoint order, or bridge realizability.
-- [ ] Added 2026-07-27 — Extend the canonical glossary to every newly
+- [x] Added 2026-07-27 — Extend the canonical glossary to every newly
   admitted persistent object, while leaving theorem-local and genuinely
   source-local symbols local.
-- [ ] Added 2026-07-27 — Reconcile
+- [x] Added 2026-07-27 — Reconcile
   [`terminology-cleanup.md`](./terminology-cleanup.md) against the completed
-  glossary; archive the old ledger after migrating still-valid unresolved
-  items and documenting superseded decisions.
-- [ ] Added 2026-07-27 — Do not force the two counterexample families into
+  glossary; close it as a Phase E archive candidate after migrating still-valid
+  unresolved items and documenting superseded decisions. No Phase D move is
+  authorized by this TODO's no-move gate.
+- [x] Added 2026-07-27 — Do not force the two counterexample families into
   RT/RE notation when current canonical bridge/loss or pin/circuit notation
   is more exact and readable.
 
 ### Phase E — Classify and clean workspace artifacts
 
+- [ ] Added 2026-07-28 — Retire
+  [`ia-canonical-conjectures.md`](./ia-canonical-conjectures.md) as a current
+  authority. Move the exact statements and dispositions of `IA-CJ1`--`IA-CJ7`
+  into a dedicated Direction 05 section: map live claims to their governing
+  `IA-05/D*` debts and retain discarded, demoted, or superseded claims with
+  the exact rationale that prevents their reuse.
+- [ ] Added 2026-07-28 — In that Direction 05 migration, explicitly reconcile
+  `IA-CJ4` with `IA-05/D4`, `IA-CJ5` with `IA-05/D5`, `IA-CJ6` with
+  `IA-05/D2`, and `IA-CJ7` with `IA-05/D1`. Classify `IA-CJ1`--`IA-CJ3`
+  individually as live, demoted, or discarded under the current cap-tower,
+  interval-transfer, peel-debt, and candidate-universe program, preserving
+  their hypotheses and failure rationale.
+- [ ] Added 2026-07-28 — Replace current README, provenance, family guidance,
+  generated-crosswalk, and navigation references to `IA-CJ*` with Direction
+  05 debt/disposition anchors. Historical disposition CSVs and append-only
+  ledgers may retain legacy `IA-CJ*` tokens as provenance, but must not point
+  to a missing current registry.
+- [ ] Added 2026-07-28 — After the Direction 05 migration and link audit,
+  remove `ia-canonical-conjectures.md` rather than create a separate archive
+  copy. Git history, the Direction 05 disposition section, and frozen process
+  provenance together preserve the legacy statements. Do not remove the file
+  before every unique statement and inbound link has a verified successor.
 - [ ] Added 2026-07-27 — Preserve stable paths for governing documents and
   every source result/proof file still used by canonical provenance.
 - [ ] Added 2026-07-27 — In `state-packets/`, keep Packet 06 and provenance

@@ -10,6 +10,13 @@ This glossary is seeded from
 cleanup rounds. When introducing a new central symbol, check this file first and
 add the symbol here if it is meant to persist beyond local scratch work.
 
+For Integer Admissibility, the completed typed companion registry is
+[`integer-admissibility/ia-canonical-symbol-glossary.md`](./integer-admissibility/ia-canonical-symbol-glossary.md),
+with statement-level historical and RT/RE dispositions in the
+[`Phase D audit`](./integer-admissibility/canonical-results-consolidation/canonical-historical-symbol-translation.md).
+Historical source-local symbols listed below do not become global merely
+because they appear in that audit.
+
 ## Usage Rules
 
 - Reserve central symbols for one canonical meaning across current docs.

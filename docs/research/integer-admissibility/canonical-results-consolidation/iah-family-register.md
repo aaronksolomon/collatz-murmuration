@@ -36,7 +36,7 @@ The family keys record semantic grouping and historical origin. They no longer e
 
 The remaining rows are classified as canonical companion-register entries, source-linked role summaries, or provenance-only entries. A companion or summary remains importable by its source code and exact source scope; it is not silently available as an `IA-R1`--`IA-R9` dependency.
 
-The full historical-family symbol and RT/RE translation audit remains Phase D work. No unproved equivalence is inferred from family placement.
+The completed Phase D [`symbol and RT/RE translation audit`](./canonical-historical-symbol-translation.md) records the typed boundary and final formalism disposition of every admitted statement. It promotes no theorem-for-theorem equivalence or corollary; no unproved equivalence is inferred from family placement.
 
 ## Live Complement
 

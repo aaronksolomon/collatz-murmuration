@@ -64,7 +64,9 @@ duplicating its proof. `Archive-only provenance` applies only to
 superseded or workflow-only entries and does not authorize moving or
 deleting their source artifacts.
 
-Rows marked `pending Phase D translation audit` make no RT/RE
-equivalence claim. Empirical observations remain outside theorem
-dependencies; exact finite certificates retain their
-computer-assisted-proved status and declared finite domains.
+The completed Phase D
+[`symbol and RT/RE translation audit`](./canonical-historical-symbol-translation.md)
+promotes no theorem-for-theorem equivalence or corollary. Empirical
+observations remain outside theorem dependencies; exact finite
+certificates retain their computer-assisted-proved status and
+declared finite domains.

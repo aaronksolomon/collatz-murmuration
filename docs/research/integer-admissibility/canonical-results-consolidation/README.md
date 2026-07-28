@@ -2,8 +2,9 @@
 
 Date opened: 2026-07-22
 
-Status: complete nine-family frozen-baseline theorem integration and Phase C
-multi-axis classification of 47 legacy `IAH` plus 13 source-historical results
+Status: complete nine-family frozen-baseline theorem integration, Phase C
+multi-axis classification, and Phase D typed symbol/RT/RE audit of 47 legacy
+`IAH` plus 13 source-historical results
 
 This workspace implements the authorized narrow pilot in
 [`ia-canonical-results-consolidation-todo.md`](../ia-canonical-results-consolidation-todo.md).
@@ -34,6 +35,11 @@ recoverable through the crosswalk and provenance companion.
   — current Phase C authority for the independent mathematical-status,
   current-role, canonical-treatment, and formalism axes of all 60 historical
   rows.
+- [`canonical-historical-symbol-translation.md`](./canonical-historical-symbol-translation.md)
+  and [`canonical-historical-symbol-translation.csv`](./canonical-historical-symbol-translation.csv)
+  — Phase D typed lexical, root/order, coefficient-domain, endpoint,
+  legality/positivity, finite-population, RT/RE-connector, projection-loss,
+  and glossary audit for all 60 historical rows.
 - [`../ia-canonical-historical-results.md`](../ia-canonical-historical-results.md)
   — theorem-facing companion with full bounded statements for the five
   direction-shaping priority results.
@@ -70,8 +76,9 @@ recoverable through the crosswalk and provenance companion.
   — retained seven-family provenance grouping for the 47 legacy `IAH` rows,
   now governed by the multi-axis Phase C classification.
 - [`../ia-canonical-symbol-glossary.md`](../ia-canonical-symbol-glossary.md)
-  — promoted canonical meanings, coordinate scopes, first owning live
-  families, and local-role policy for the 62-result live spine.
+  — completed canonical meanings, coordinate scopes, persistent historical
+  companion objects, and local-role policy for the 62-result live spine plus
+  the admitted historical companions.
 - [`canonical-symbol-collision-audit.md`](./canonical-symbol-collision-audit.md)
   — active semantic collision set and evaluation of fresh glyphs, descriptive
   operators, scripted variants, and alternate terminology.

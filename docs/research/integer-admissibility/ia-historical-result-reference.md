@@ -3,7 +3,7 @@
 Date: 2026-07-27
 
 Status: provenance register for thirteen source-level entries, reconciled with
-the complete 60-result Phase C multi-axis classification
+the complete Phase C classification and Phase D typed symbol audit
 
 This file records the thirteen results that were routed outside the frozen
 live-spine topology at source level. Historical origin is now provenance
@@ -14,6 +14,8 @@ Together with the 47 semantic-family rows in
 [`iah-family-register.md`](./canonical-results-consolidation/iah-family-register.md),
 these entries are classified row by row in
 [`canonical-historical-classification.md`](./canonical-results-consolidation/canonical-historical-classification.md).
+Their typed symbol and RT/RE dispositions are recorded in
+[`canonical-historical-symbol-translation.md`](./canonical-results-consolidation/canonical-historical-symbol-translation.md).
 All retain their globally unique source codes; no duplicate numeric `IAH-R*`
 namespace is needed.
 

@@ -8,7 +8,7 @@ This file follows [`results-file-standard.md`](../results-file-standard.md), inc
 
 Historical is provenance metadata, not a truth status. The five statements below retain their globally unique source codes as canonical import names; no duplicate `IAH-R*` aliases are created. Their source files remain authoritative for the original formulations, detailed derivations, and computation artifacts.
 
-The complete 60-result Phase C treatment is recorded in [`canonical-historical-classification.md`](./canonical-results-consolidation/canonical-historical-classification.md) and its machine-readable companion.
+The complete 60-result Phase C treatment is recorded in [`canonical-historical-classification.md`](./canonical-results-consolidation/canonical-historical-classification.md) and its machine-readable companion. The completed Phase D [`typed symbol and RT/RE audit`](./canonical-results-consolidation/canonical-historical-symbol-translation.md) records the exact connector and projection boundary for every admitted historical statement. It promotes no theorem-for-theorem equivalence or corollary.
 
 ## CBR-R1 — Universal All-Legal Loss Bounds Are False
 
@@ -27,7 +27,7 @@ D=2^{2u-1}-3^u>0,
 and take the rooted zero-gap word and legal singleton bridge
 
 ```math
-\boldsymbol\gamma_u=(0,0,2,1,\ldots,1),
+\mathbf g_u=(0,0,2,1,\ldots,1),
 \qquad
 L_u=e_2=(0,0,1,0,\ldots,0).
 ```

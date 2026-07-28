@@ -2,13 +2,13 @@
 
 Date: 2026-07-27
 
-Status: canonical symbol registry used by the integrated live spine and first Phase C historical companion; full historical-family symbol audit remains Phase D
+Status: complete canonical symbol registry for the integrated live spine and the Phase C historical companions
 
 ## Purpose And Scope
 
-This is the canonical notation registry for the 62 addressable results in the nine live IA families. It presents each mathematical object and definition before its notation so that the notation remains subordinate to mathematical meaning rather than historical spelling.
+This is the canonical notation registry for the 62 addressable results in the nine live IA families and the persistent objects admitted by the Phase C historical companions. It presents each mathematical object and definition before its notation so that the notation remains subordinate to mathematical meaning rather than historical spelling.
 
-The integrated [`ia-canonical-results.md`](./ia-canonical-results.md) uses this registry. The Phase C [`ia-canonical-historical-results.md`](./ia-canonical-historical-results.md) uses existing canonical bridge, loss, span, pin, row, and residue notation where the translation is exact, and defines selector- or grammar-local objects in place. The promotion does not rewrite source result files, the project-wide glossary, or historical equation labels. Historical aliases remain migration notes rather than authorization for inferred replacement. The complete typed symbol audit for the other historical-family rows remains Phase D work.
+The integrated [`ia-canonical-results.md`](./ia-canonical-results.md) uses this registry. The Phase C [`ia-canonical-historical-results.md`](./ia-canonical-historical-results.md) uses existing canonical bridge, loss, span, pin, row, and residue notation where the translation is exact, and defines selector- or grammar-local objects in place. The complete typed audit and RT/RE disposition of all 60 historical rows is recorded in [`canonical-historical-symbol-translation.md`](./canonical-results-consolidation/canonical-historical-symbol-translation.md). The promotion does not rewrite source result files, the project-wide glossary, or historical equation labels. Historical aliases remain migration notes rather than authorization for inferred replacement.
 
 The governing rules are:
 
@@ -906,6 +906,46 @@ The subscripts on $\mathcal Z_{\mathrm K}$ and $\mathcal Z_{\mathrm{dual}}$ iden
 
 and produces the power-of-$3$ divisibility bound. In the dual order, a zero run in $\mathcal Z_{\mathrm{dual}}(Q)$ produces the power-of-$2$ bound from the ternary quotient recurrence. These recurrence bases remain part of the mathematical statement rather than being encoded opaquely in the zero-set names.
 
+## Historical Companion Symbol Boundary
+
+Phase D distinguishes persistent companion objects from theorem-local source notation. A companion symbol is promoted here only when it recurs across admitted statements or is required to state a canonical historical result without ambiguity. The typed statement-level decision remains in the [Phase D audit](./canonical-results-consolidation/canonical-historical-symbol-translation.md).
+
+### Mixed-Radix And Ordered-Grammar Objects
+
+| Object | Mathematical definition | Canonical notation | Historical alias or disposition |
+|---|---|---|---|
+| Exact binary cylinder pair | Least binary entrance and its endpoint under the declared rooted block $W$ | $\operatorname{Cyl}(W):=(\operatorname{ent}(W),\operatorname{end}(W))$ | Historical $\mathcal C(W)=(R(W),H(W))$; source statements retain the alias |
+| Contact-factor prefix numerator | $2^B\operatorname{ent}(U)-3^k\operatorname{end}(V)$ for the declared no-lift factorization $W=UV$ | $\Xi(U,V)$ | Persistent only with the cut lengths $B,k$ explicitly declared |
+| Ordered fixed-point cross determinant | $D_V\rho(U)-D_U\rho(V)$ for an ordered rooted pair $(U,V)$ | $\Omega(U,V)$ | Order-sensitive; $\Omega(V,U)=-\Omega(U,V)$ |
+
+The mechanical cuts $B_k$, suffix lengths $\ell_k$, suffix weights $m_k$, binary residues $r_k$, ternary endpoints $h_k$, carry digits $q_k$, contact residuals $K_B$, and one-digit coefficients $c(U,V)$ remain source-local. Their definitions depend on a declared cut, root, or ordered grammar node and do not create additional global symbol families.
+
+### Selector And Terminal Objects
+
+| Object | Mathematical definition | Canonical notation | Historical alias or disposition |
+|---|---|---|---|
+| Selector odd modulus | $3^{o_p}$ at the declared selector phase $p$ | $\Pi_p$ | Retained |
+| Selector residue class | $2^{-\ell_p}c_p\pmod{\Pi_p}$ in the one-residue active-window regime | $r_Q$ | The subscript is a selector label, not a polynomial |
+| Active-cell width | $\beta_p-\alpha_p+1$ for $I_p=[\alpha_p,\beta_p]\cap\mathbb Z$ | $W_p$ | Retained |
+| Backward selector offset | $[\beta_p-r_Q]_{\Pi_p}$ | $\tau_p$ | Endpoint orientation is backward from $\beta_p$ |
+| Unsigned terminal residue | $[rD^{-1}]_{2^m}$ | $\eta_m$ | Least nonnegative representative |
+| Signed terminal residue | Centered representative of $\eta_m$ in $(-2^{m-1},2^{m-1}]$ | $\eta_m^{\pm}$ | The positive endpoint convention is mandatory |
+
+Beatty support indices, Hensel candidates, prefix-carry states, and terminal zero/top boundary pairs remain source-local. The canonical selector symbols do not imply that an RT/RE transfer hull preserves the selected active cell or its endpoint orientation.
+
+### Explicit Historical No-Promotion Decisions
+
+No additional persistent glyph is assigned to:
+
+- the Sturmian wall cylinders, determinant-ray depths, or continued-fraction arrival thresholds;
+- centered reset contacts and their theorem-local shifted margins;
+- run-skeleton potentials, reflected-cut maps, critical slopes, suffix clearances, or Farey neighbors;
+- the partial closure budget $\mathscr E(U;R)$ or its complementary suffix instance;
+- the two span--pin certificate gap functions; or
+- finite-panel record fields and diagnostic branch partitions.
+
+These objects remain fully importable through their stable source result codes and exact local definitions. Their omission from the persistent glossary is a type decision, not a claim that the results are obsolete.
+
 ## Family-Local Resolution Items
 
 The coverage audit found older live-core names that require clean notation inside one canonical family but do not meet the threshold for global canonical objects:
@@ -1093,8 +1133,8 @@ Final review confirmed that:
 2. each shared base is justified by an explicit structural relation;
 3. the canonical descriptive operators are readable in dense proofs;
 4. each family-local treatment above is readable without adding a global reservation; and
-5. no live persistent object is absent.
+5. no live or admitted historical-companion persistent object is absent.
 
-The object-coverage, structural-order, orientation, namespace, exactness, and typing gates are closed. The exact 62-result classification is recorded in [`canonical-live-symbol-coverage.md`](./canonical-results-consolidation/canonical-live-symbol-coverage.md) and its machine-readable companion.
+The object-coverage, structural-order, orientation, namespace, exactness, and typing gates are closed. The exact 62-result live classification is recorded in [`canonical-live-symbol-coverage.md`](./canonical-results-consolidation/canonical-live-symbol-coverage.md) and its machine-readable companion. The 56 admitted historical statements and four archive-only provenance rows are covered by [`canonical-historical-symbol-translation.md`](./canonical-results-consolidation/canonical-historical-symbol-translation.md) and its CSV companion.
 
-The integrated canonical theorem, its retained family-draft build inputs, and the exact translated objects in the Phase C historical companion use this glossary. Existing source theorem text retains its historical notation. No source theorem or historical family may be migrated by an inferred search-and-replace: every replacement must preserve type, coordinate order, rooting, hypotheses, and equation references. A Phase C row marked `pending Phase D translation audit` makes no symbol or RT/RE-equivalence claim.
+The integrated canonical theorem, its retained family-draft build inputs, and the exact translated objects in the Phase C historical companion use this glossary. Existing source theorem text retains its historical notation. No source theorem or historical family may be migrated by an inferred search-and-replace: every replacement must preserve type, coordinate order, rooting, hypotheses, and equation references. Phase D promotes no theorem-for-theorem RT/RE equivalence or corollary; its shared connectors do not authorize notation replacement.

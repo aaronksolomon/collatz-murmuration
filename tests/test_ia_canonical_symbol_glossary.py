@@ -23,6 +23,7 @@ def test_glossary_covers_live_symbol_architecture() -> None:
         "## Contracted Spans And Pin-Lift Data",
         "## Prime-Local And Chord Data",
         "## Mechanical Bounds And Complexity Statistics",
+        "## Historical Companion Symbol Boundary",
         "## Family-Local Resolution Items",
         "## Explicit No-Symbol Decisions",
         "## Use And Migration Rules",
@@ -30,7 +31,7 @@ def test_glossary_covers_live_symbol_architecture() -> None:
 
     assert all(section in text for section in required_sections)
     assert "canonical-live-symbol-coverage.md" in text
-    assert "exact 62-result classification" in text
+    assert "exact 62-result live classification" in text
 
 
 def test_collision_candidates_are_synchronized_project_wide() -> None:

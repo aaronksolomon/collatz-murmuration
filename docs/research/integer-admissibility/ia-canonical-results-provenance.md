@@ -2,11 +2,11 @@
 
 Date opened: 2026-07-22
 
-Status: active provenance companion for the complete live spine and Phase C historical companion
+Status: active provenance companion for the complete live spine and Phase C/D historical companion
 
 This file owns the provenance, source-history, retained-companion, audit-scope, and open-boundary narrative for [`ia-canonical-results.md`](./ia-canonical-results.md) and [`ia-canonical-historical-results.md`](./ia-canonical-historical-results.md). The theorem-facing files are restricted to definitions, status-explicit statements, derivations, and exact mathematical scope.
 
-The generated [`canonical-provenance-crosswalk.md`](./canonical-results-consolidation/canonical-provenance-crosswalk.md) remains the authoritative one-row-per-source forward and reverse map for the frozen survey. The Phase C [`canonical-historical-classification.csv`](./canonical-results-consolidation/canonical-historical-classification.csv) supersedes its binary live/historical overlay for the 60 historical-origin rows. This companion explains the construction history without duplicating either machine-readable authority.
+The generated [`canonical-provenance-crosswalk.md`](./canonical-results-consolidation/canonical-provenance-crosswalk.md) remains the authoritative one-row-per-source forward and reverse map for the frozen survey. The Phase C [`canonical-historical-classification.csv`](./canonical-results-consolidation/canonical-historical-classification.csv) supersedes its binary live/historical overlay for the 60 historical-origin rows. The Phase D [`canonical-historical-symbol-translation.csv`](./canonical-results-consolidation/canonical-historical-symbol-translation.csv) records their typed symbol boundaries and final RT/RE dispositions. This companion explains the construction history without duplicating those machine-readable authorities.
 
 ## 1. Document Role And Construction History
 
@@ -21,6 +21,8 @@ The dependency-ordered survey subsequently continued through Wave 29 and the nam
 The nine comparison-audited family drafts were integrated on 2026-07-27 into the theorem-facing file. The integration exposes all 62 accepted live results under `IA-R1`--`IA-R9`; the contained family files remain deterministic build inputs and side-by-side audit artifacts. The integration boundary is the frozen 311-result survey plus its named 2026-07-24 low-rank delta. Later `RE-R4a`, `RT-R14a`, and post-Packet-06 CTF results remain authoritative in their source results files and theorem-index entries pending a separate reconciliation.
 
 Phase C then reaudited all 47 legacy `IAH` rows and thirteen source-level historical entries without using current dependency as an admission test. Five direction-shaping statements receive full canonical companion treatment under their existing source codes: the falsified universal claims `CBR-R1` and `CBR-C2`, the closed mechanisms `CRF-R23` and `CRF-R30`, and the reusable selector interface `SP-R13`. The other 55 rows receive explicit companion, source-summary, or provenance-only treatments in the multi-axis classification. No strategy recommendation or conjectural premise is introduced.
+
+Phase D typed the 56 admitted statements and left the four archive-only provenance rows outside translation scope. Thirty-four statements remain source-form companions with exact partial RT/RE connectors; twenty-two have no lossless translation because a projection would discard essential root, intercept, order, endpoint, generalized-map, or finite-population data. No theorem-for-theorem exact equivalence or corollary is promoted.
 
 ## 2. Imported Proved Foundations
 

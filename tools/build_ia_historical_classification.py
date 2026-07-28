@@ -72,7 +72,12 @@ FORMALISM_OVERRIDES = {
     "SP-R13": "retained source-form companion",
     "ML-R7": "no lossless translation",
     "ML-R8": "no lossless translation",
+    "CC-R9": "no lossless translation",
+    "CC-R10": "no lossless translation",
     "L0.4": "not applicable",
+    "L2-R5": "not applicable",
+    "L2-R16": "not applicable",
+    "L2-R18": "not applicable",
 }
 
 STATUS_OVERRIDES = {
@@ -130,31 +135,31 @@ FAMILY_POLICIES = {
         "canonical companion register",
         "reusable interface",
         "canonical companion register",
-        "pending Phase D translation audit",
+        "retained source-form companion",
     ),
     "IAH:sturmian-determinant": FamilyPolicy(
         "source-linked role summary",
         "reusable interface",
         "source-linked role summary",
-        "pending Phase D translation audit",
+        "no lossless translation",
     ),
     "IAH:centered-damage-reset": FamilyPolicy(
         "source-linked role summary",
         "reusable interface",
         "source-linked role summary",
-        "pending Phase D translation audit",
+        "retained source-form companion",
     ),
     "IAH:run-skeleton-endpoint-clearance": FamilyPolicy(
         "source-linked role summary",
         "reusable interface",
         "source-linked role summary",
-        "pending Phase D translation audit",
+        "no lossless translation",
     ),
     "IAH:selector-terminal-arithmetic": FamilyPolicy(
         "canonical companion register",
         "reusable interface",
         "canonical companion register",
-        "pending Phase D translation audit",
+        "retained source-form companion",
     ),
     "IAH:universal-loss-counterfamily": FamilyPolicy(
         "canonical negative/closed family",
@@ -172,7 +177,7 @@ FAMILY_POLICIES = {
         "source-linked role summary",
         "diagnostic only",
         "source-linked role summary",
-        "pending Phase D translation audit",
+        "retained source-form companion",
     ),
 }
 
@@ -406,10 +411,12 @@ def render_markdown(rows: list[HistoricalRow]) -> str:
             "superseded or workflow-only entries and does not authorize moving or",
             "deleting their source artifacts.",
             "",
-            "Rows marked `pending Phase D translation audit` make no RT/RE",
-            "equivalence claim. Empirical observations remain outside theorem",
-            "dependencies; exact finite certificates retain their",
-            "computer-assisted-proved status and declared finite domains.",
+            "The completed Phase D",
+            "[`symbol and RT/RE translation audit`](./canonical-historical-symbol-translation.md)",
+            "promotes no theorem-for-theorem equivalence or corollary. Empirical",
+            "observations remain outside theorem dependencies; exact finite",
+            "certificates retain their computer-assisted-proved status and",
+            "declared finite domains.",
             "",
         ]
     )
