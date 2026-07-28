@@ -21,9 +21,9 @@ returns are checkpointed separately so the ledger can remain compact.
   direction-shaping empirical findings.
 - [`snapshots/README.md`](./snapshots/README.md) — dated full theory-return
   checkpoints and their audit status.
-- [`../state-packets/ia-state-packet-03.md`](../state-packets/ia-state-packet-03.md)
-  — current task-neutral IA handoff incorporating CBR-R1--CBR-R19 and
-  CBR-C1--CBR-C2.
+- [`../state-packets/ia-state-packet-06.md`](../state-packets/ia-state-packet-06.md)
+  — current task-neutral IA handoff, including the canonical consolidation
+  and the retained CBR negative and low-height interfaces.
 
 Raw probe records, logs, metadata, and consolidated reports remain under
 `working_data/central_bridge_falsification/`.  That historical path and the

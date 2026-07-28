@@ -47,12 +47,15 @@ open interface; do not edit that request into the reusable state packet.
 
 | File | Role |
 |---|---|
-| [`ia-state-packet-06.md`](./ia-state-packet-06.md) | Draft standalone packet under active repair; not yet handoff-ready. Canonical `IA-R1`--`IA-R9` first, post-canonical CTF results second, unabsorbed historical interfaces third, and compressed finite state last. |
-| [`ia-state-packet-06-repair-todo.md`](./ia-state-packet-06-repair-todo.md) | Active correctness, completeness, notation, and acceptance audit required before Packet 06 can become the current handoff packet. |
+| [`ia-state-packet-06.md`](./ia-state-packet-06.md) | Current handoff-ready, internal-context-audited task-neutral packet. Canonical `IA-R1`--`IA-R9` first, exact open interfaces next, post-canonical CTF results, unabsorbed historical tried-route interfaces, scoped finite/empirical records, and an explicit open/negative disposition. |
+| [`ia-state-packet-06-repair-todo.md`](./ia-state-packet-06-repair-todo.md) | Completed Packet 06 correctness, completeness, notation, and acceptance-audit record. |
+| [`ia-state-packet-06-context-audit-todo.md`](./ia-state-packet-06-context-audit-todo.md) | Completed second-pass audit of locally undefined labels, source codes, predicates, constructions, and backward references. |
+| [`ia-state-packet-06-compactness-review.md`](./ia-state-packet-06-compactness-review.md) | Completed three-stage compactness review and repair record for canonical, external/historical, and empirical state. |
+| [`ia-state-packet-06-broad-results-survey.md`](./ia-state-packet-06-broad-results-survey.md) | Completed survey of canonical results, historical registers, prior packets, and promoted empirical files; no missing direction-shaping context found. |
 | [`ia-state-provenance-06.md`](./ia-state-provenance-06.md) | Packet 06 canonical source lineage, notation migration, compression boundary, and negative-certificate audit. |
 | [`ia-state-packet-05.md`](./ia-state-packet-05.md) | Abandoned construction draft; superseded before use by Packet 06. |
 | [`ia-state-provenance-05.md`](./ia-state-provenance-05.md) | Provenance of the abandoned Packet 05 construction. |
-| [`ia-state-packet-04.md`](./ia-state-packet-04.md) | Current handoff-ready packet. Frozen pre-CTF compact canonical packet used for the cap-tower theory push. |
+| [`ia-state-packet-04.md`](./ia-state-packet-04.md) | Frozen pre-CTF handoff packet used for the cap-tower theory push; superseded by Packet 06. |
 | [`ia-state-provenance-04.md`](./ia-state-provenance-04.md) | Packet 04 source lineage, closure-ledger audit, compression boundary, and the post-use cap-tower context audit defining requirements for Packet 05. |
 | [`ia-state-packet-03.md`](./ia-state-packet-03.md) | Frozen predecessor through the pre-canonical CBR-R19 and CBR-C2 state. |
 | [`ia-state-provenance-03.md`](./ia-state-provenance-03.md) | Packet 03 source lineage, update rationale, and reconciliation boundary. |

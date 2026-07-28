@@ -21,15 +21,13 @@ Current through: 2026-07-27
 [\mathrm H]=\text{heuristic}.
 ```
 
-```math
-\mathcal F_{\mathrm{canonical}}
-=
-\{\mathrm{IA\!-\!R1},\ldots,\mathrm{IA\!-\!R9}\},
-\qquad
-\mathcal F_{\mathrm{post}}
-=
-\{\mathrm{CTF\!-\!R1},\ldots,\mathrm{CTF\!-\!R4}\}.
-```
+Result-code prefixes retain provenance while the statements themselves remain
+standalone: IA means **integer admissibility**, CTF **cap-tower first return**,
+CBR **central bridge**, CRF **constrained word--$\rho$ families**, SP
+**selector phase**, WU **wall unification**, PLC **prime-local coordination**,
+RT **resonant transfer**, and WFE **word-floor exclusion**. A code used only
+in a historical disposition is a source identifier, not an unstated packet
+premise.
 
 ## 1. Canonical Row, Bridge, And Sheet Coordinates
 
@@ -82,8 +80,27 @@ a_t
 \left\lfloor\frac{tz}{u}\right\rfloor.
 ```
 
+Temporal indices are cyclic modulo $u$. A **maximum-rooted legal bridge** is
+an endpoint-displayed height array
+
 ```math
-g_t=a_t+L_t-L_{t+1}\ge0.
+L=(L_t)_{t\in\mathbb Z/u\mathbb Z},
+\qquad
+L_0=L_u=0,
+\qquad
+L_t\in\mathbb Z_{\ge0},
+\qquad
+L_{t+1}\le L_t+a_t.
+```
+
+Its temporal zero-gap word and odd-phase physical positions are
+
+```math
+g_t:=a_t+L_t-L_{t+1}\ge0,
+\qquad
+j_t:=t+\left\lfloor\frac{tz}{u}\right\rfloor-L_t,
+\qquad
+j_{t+1}-j_t=g_t+1.
 ```
 
 ```math
@@ -107,6 +124,34 @@ T_{w_{n-1}}\circ\cdots\circ T_{w_0}(x)
 \qquad
 \rho_j(w):=\rho(w^{(j)}).
 ```
+
+For a rooted binary block $W$ of length $N$, $\operatorname{ent}(W)$ is the
+unique least residue in $[0,2^N)$ whose first $N$ accelerated parities are
+$W$, and
+
+```math
+\operatorname{end}(W):=T_W(\operatorname{ent}(W)).
+```
+
+For a cyclic row word, let $R_j:=\operatorname{ent}(w^{(j)})$ be this
+least-cylinder entrance at physical phase $j$, let
+
+```math
+X_j:=\frac{\rho_j(w)}D,
+\qquad
+\upsilon_j:=\frac{X_j-R_j}{2^n},
+```
+
+and define the canonical physical carry $\kappa_j$ by
+
+```math
+R_{j+1}=T_{w_j}(R_j)+\kappa_j2^{n-1}.
+```
+
+A bridge is **integer-admissible** when $D\mid\rho(L)$. A cyclic word is
+**least-period** or **primitive** when it is not a proper power of a shorter
+cyclic word. These terms apply to a bridge through its reconstructed word
+$w(L)$.
 
 ```math
 \left(\mathsf A_a^{\mathrm{br}}x\right)_t
@@ -157,10 +202,24 @@ Q_L^{\mathrm K}:=\partial^{\mathrm K}v(L).
 ```
 
 ```math
+\omega_t
+:=
+2^{t+\lfloor tz/u\rfloor}3^{u-1-t},
+\qquad
+\rho_{\mathrm{mech}}(n,u)
+:=
+\sum_{t=0}^{u-1}\omega_t,
+\qquad
+m_{\mathrm{mech}}(n,u)
+:=
+\frac{\rho_{\mathrm{mech}}(n,u)}D.
+```
+
+```math
 \Delta_{\mathrm{mech}}^{\mathrm{root}}(L;n,u)
 =
 \sum_{t=0}^{u-1}
-2^{t+\lfloor tz/u\rfloor}3^{u-1-t}
+\omega_t
 \left(1-2^{-L_t}\right).
 ```
 
@@ -172,7 +231,12 @@ L_0^{[s]}=L_{u_0}^{[s]}=0,
 s\in\mathbb Z/d\mathbb Z.
 ```
 
+Each $L^{[s]}$ is a maximum-rooted legal reduced bridge on $(n_0,u_0)$;
+cyclic operators and sums use its restriction to $0\le t<u_0$. Define
+
 ```math
+\begin{gathered}
+w^{[s]}:=w(L^{[s]}),\\
 \operatorname{ent}_s
 :=
 \operatorname{ent}(w^{[s]}),
@@ -180,6 +244,18 @@ s\in\mathbb Z/d\mathbb Z.
 \operatorname{end}_s
 :=
 \operatorname{end}(w^{[s]}).
+\end{gathered}
+```
+
+For a reduced-block tuple, its integral defect vector is the reduced
+rooted-loss vector
+
+```math
+\delta_s
+:=
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L^{[s]};n_0,u_0),
+\qquad
+\boldsymbol\delta=(\delta_s)_{s\in\mathbb Z/d\mathbb Z}.
 ```
 
 ```math
@@ -189,7 +265,9 @@ cu_0+kz_0=1,
 :=
 \mathbb Z[S,S^{-1},Y]\big/(S^d-1,\ Y^{u_0}-2S^k),
 \qquad
-f_d:=2S^cY^{z_0}-3.
+f_d:=2S^cY^{z_0}-3,
+\qquad
+\mathsf A_{f_d}^{\mathrm{ring}}:=m_{f_d}.
 ```
 
 ```math
@@ -206,6 +284,18 @@ A_iy_{i+1}-B_iy_i=q_i,
 \qquad
 i\pmod m,
 ```
+
+Here $C:\mathbb Z^m\to\mathbb Z^m$ is the cyclic transfer matrix
+$(Cy)_i=A_iy_{i+1}-B_iy_i$, and
+
+```math
+A:=\prod_{i=0}^{m-1}A_i,
+\qquad
+B:=\prod_{i=0}^{m-1}B_i.
+```
+
+Assume $m\ge1$, every $A_i$ is a nonnegative power of $2$, every $B_i$ is a
+nonnegative power of $3$, and $A\ne B$.
 
 ```math
 A_I:=\prod_{i=r}^{s-1}A_i,
@@ -233,17 +323,28 @@ A_Iy_s-B_Iy_r
 
 ```math
 [\mathrm P]\qquad
+\det C=(-1)^{m-1}(A-B),
+\qquad
 \operatorname{SNF}(C)
 =
 \operatorname{diag}(1,\ldots,1,|A-B|).
 \tag{IA-R1.3}
 ```
 
+Here $\operatorname{SNF}$ denotes Smith normal form.
+
 ```math
 [\mathrm P]\qquad
 \mathscr K_d/(f_d)
 \cong
-\mathbb Z/D\mathbb Z.
+\mathbb Z/D\mathbb Z,
+\qquad
+\operatorname{SNF}
+\left(
+\mathsf A_{f_d}^{\mathrm{ring}}
+\right)
+=
+\operatorname{diag}(1,\ldots,1,D).
 \tag{IA-R1.5}
 ```
 
@@ -252,6 +353,8 @@ A_Iy_s-B_Iy_r
 ## 3. IA-R2 — Legal Transfer, Boundary, And Green Geometry
 
 ```math
+M:=\operatorname{ht}(L),
+\qquad
 \mathsf G_a^{\mathrm{br}}
 :=
 (\mathsf A_a^{\mathrm{br}})^{-1},
@@ -289,8 +392,6 @@ y:=\mathsf G_a^{\mathrm{br}}2^{-L}.
 *IA-R2.1, IA-R2.2 by integral zero-gap elimination, diagonal bridge conjugacy, and Green inversion of the exact layer-cake source.*
 
 ```math
-M:=\operatorname{ht}(L),
-\qquad
 J_h:=\{r:L_r^{\mathrm K}\ge h\},
 \qquad
 1\le h\le M.
@@ -316,13 +417,9 @@ M\le\operatorname{plat}_{\mathrm K}(L)-2.
 ```
 
 ```math
-\omega_t
-:=
-2^{t+\lfloor tz/u\rfloor}3^{u-1-t},
-\qquad
 \operatorname{wt}_\omega(J)
 :=
-\sum_{r\in J}\omega_{\pi(r)},
+\sum_{r\in J}\omega_{\pi(r)}.
 ```
 
 ```math
@@ -391,6 +488,8 @@ M\le\operatorname{plat}_{\mathrm K}(L)-2.
 [\mathrm P]\qquad
 D_{\mathrm{cof}}\mid\Theta(\boldsymbol\delta)
 \Longleftrightarrow
+\exists\,
+q\in\mathbb Z,\ \mathbf r\in\mathbb Z^d:
 \boldsymbol\delta
 =
 q\mathbf1
@@ -405,7 +504,10 @@ q\mathbf1
 
 ```math
 \mathbf c^{\mathrm{sh}}
-:=\nabla\mathbf r.
+:=\nabla\mathbf r,
+\qquad
+c_s^{\mathrm{sh}}:=r_{s+1}-r_s
+\quad(s\bmod d).
 ```
 
 ```math
@@ -430,6 +532,13 @@ q\mathbf1
 *IA-R3.8, IA-R3.9 by solving the integral outer-sheet recurrence and cyclic expansion of its potential work.*
 
 ### IA-R3 — Lifted Cylinders And Quantized Closure
+
+In IA-R3.18--IA-R3.28 assume $d>1$ and use a cyclic tuple of the
+maximum-rooted legal reduced blocks defined above. Call the tuple
+**cofactor-closed** when
+$D_{\mathrm{cof}}\mid\Theta(\boldsymbol\delta)$, and **fully glued** when a
+common lift gauge gives
+$\widehat H_s=\widehat R_{s+1}$ for every $s$.
 
 ```math
 \widehat R_s=\operatorname{ent}_s+\mathsf U k_s,
@@ -471,7 +580,9 @@ a\equiv0\pmod{D_{\mathrm{red}}}
 
 ```math
 [\mathrm P]\qquad
-z_0<u_0
+z_0<u_0,
+\quad
+L^{[s]}\text{ maximum-rooted and legal for every }s
 \Longrightarrow
 \operatorname{ent}_s\equiv3\pmod4,
 \qquad
@@ -483,7 +594,7 @@ z_0<u_0
 [\mathrm P]\qquad
 z_0<u_0,
 \quad
-D_{\mathrm{cof}}\mid\Theta(\boldsymbol\delta)
+\text{the reduced-block tuple is cofactor-closed}
 \Longrightarrow
 \left[
 \left(
@@ -525,7 +636,7 @@ B_H^{\mathrm{leg}}
 \left[
 \begin{gathered}
 \gcd(n,u)>1,\quad
-L\ne0,\quad
+L\ne0,\quad L\text{ maximum-rooted and legal},\quad
 \operatorname{ht}(L)\le H,\\
 D\mid\rho(L),\quad
 w(L)\text{ least-period}
@@ -535,23 +646,6 @@ w(L)\text{ least-period}
 ```
 
 *By IA-R3.23: coordinatewise maximal legal bridge, exact mechanical loss, and the four-quantum alternative.*
-
-```math
-\left\{
-\bigl(2,(78,49)\bigr),
-\bigl(3,(73,46)\bigr),
-\bigl(4,(65,41)\bigr),
-\bigl(\infty,(65,41)\bigr)
-\right\}.
-```
-
-```math
-(n_0,u_0,H)=(78,49,2)
-\Longrightarrow
-c_s^{\mathrm{sh}}\in\{-4,0,4\}.
-```
-
-*By exact formula evaluation of the legal loss envelope and positive-lift gate on reduced closest positive rows.*
 
 ```math
 [\mathrm P]\qquad
@@ -571,8 +665,11 @@ k_s\ge0
 \tag{IA-R3.24}
 ```
 
+The next statement is conditional on the imported computer-assisted theorem
+that every positive integer below $2^{71}$ reaches the trivial cycle.
+
 ```math
-[\mathrm P/\mathrm I]\qquad
+[\mathrm C]\qquad
 \frac{\mathsf U^2}{D_{\mathrm{red}}}
 \le2^{71}
 \Longrightarrow
@@ -584,6 +681,8 @@ k_s\ge0
 
 ```math
 [\mathrm P]\qquad
+\text{the reduced-block tuple is fully glued}
+\Longrightarrow
 \operatorname{end}_s+\mathsf V k_s
 =
 \operatorname{ent}_{s+1}+\mathsf U k_{s+1},
@@ -637,13 +736,13 @@ e_t-2^{a_t}e_{t+1}
 \tag{IA-R3.42}
 ```
 
-*By IA-R3.42: the exact dyadic valuations of positive dense repayment and direct substitution after removing its top binary digit.*
-
-```math
-\sum_{h=1}^M|\partial_zJ_h|\le2z,
-```
+*By IA-R3.42: the exact dyadic valuations of positive dense repayment and
+direct substitution after removing its top binary digit.*
 
 ## 5. IA-R4 — Positive Circuits And Interval Exclusion
+
+Fix $m\ge1$, positive integers $A_i,B_i$, and integral
+$\delta_i$, with indices cyclic modulo $m$.
 
 ```math
 A_it_i-B_it_{i+1}=\delta_i,
@@ -671,6 +770,8 @@ A_It_r-B_It_s
 ```
 
 ```math
+b\ge1,
+\qquad
 \ell_i^{[b]}
 :=
 \max\left(
@@ -713,6 +814,8 @@ A_It_r-B_It_s
 [\mathrm P]\qquad
 \gcd(n,u)=1,
 \quad
+0<z<u,
+\quad
 L\ne0,
 \quad
 \operatorname{ht}(L)\le2,
@@ -729,10 +832,24 @@ n=\lceil u\log_2 3\rceil.
 
 *By IA-R5.9: positive low-height repayment, the exact span-area budget, the height-one torus estimate, and the height-two area–pin incidence contradiction.*
 
-*By IA-R5.10--IA-R5.12: closest-row slope localization, the span budget, continued-fraction separation, and the imported Gouillon estimate.*
+For a nonempty segment $I$ of consecutive contracted edges, let $n(I)$ and
+$\ell(I)$ be its summed physical and odd-step lengths, and define its integral
+source by
+
+```math
+2^{n(I)}y_{\mathrm{in}}
+-
+3^{\ell(I)}y_{\mathrm{out}}
+=
+\operatorname{source}(I).
+```
+
+The segment is **neutral** exactly when $\operatorname{source}(I)=0$.
 
 ```math
 [\mathrm P]\qquad
+\text{a positive integral contracted height-two system},
+\quad
 \operatorname{ht}(L)=2,
 \quad
 I\text{ neutral with two internal sources}
@@ -742,6 +859,8 @@ n(I),\ell(I),q_{\mathrm{first}},q_{\mathrm{last}}
 \right)
 =
 (1,1,3,-2)
+\quad\text{or}\quad
+(1,1,-3,2).
 \tag{IA-R5.15f}
 ```
 
@@ -760,8 +879,11 @@ q_{\mathrm K}u-k_{\mathrm K}n=1,
 ```
 
 ```math
+1\le k<u,
+\qquad
 u_k^{\mathrm{ch}}
-:=[kz^{-1}]_u,
+:=[kz^{-1}]_u
+\in\{1,\ldots,u-1\},
 \qquad
 n_k^{\mathrm{ch}}
 :=\frac{nu_k^{\mathrm{ch}}-k}{u},
@@ -791,7 +913,7 @@ D_k^{\mathrm{ch}}
 
 ```math
 m_{\mathrm{mech}}(n,u)
-:=
+=
 \max_{\substack{w\in\{0,1\}^n\\\sum_jw_j=u}}
 \min_{0\le j<n}\frac{\rho_j(w)}D,
 \qquad
@@ -828,40 +950,28 @@ n_{\mathrm{cert}}=114{,}208{,}327{,}603,
 \qquad
 2\le n\le n_{\mathrm{cert}}
 \Longrightarrow
-m_{\mathrm{mech}}(n,u)<2^{71}
-\quad
-(1\le u\le u_{\mathrm{top}}(n)).
+m_{\mathrm{mech}}
+\left(n,u_{\mathrm{top}}(n)\right)
+<2^{71}.
 \tag{IA-R7.3}
+```
+
+By IA-R7.0, on the same finite length domain,
+
+```math
+1\le u\le u_{\mathrm{top}}(n)
+\Longrightarrow
+m_{\mathrm{mech}}(n,u)<2^{71}.
 ```
 
 ### IA-R8
 
 ```math
-\begin{aligned}
-\mathcal A_{\mathrm{IA}}
-=\{&
-\mathrm{IA\!-\!R1.0{:}R1.8},
-\mathrm{IA\!-\!R2.0{:}R2.43},
-\mathrm{IA\!-\!R3.0{:}R3.42},
-\\
-&
-\mathrm{IA\!-\!R4.0{:}R4.16},
-\mathrm{IA\!-\!R5.0{:}R5.17},
-\mathrm{IA\!-\!R6.0{:}R6.22},
-\\
-&
-\mathrm{IA\!-\!R7.0{:}R7.4},
-\mathrm{IA\!-\!R8.0{:}R8.4},
-\mathrm{IA\!-\!R9.0}
-\}.
-\end{aligned}
-```
-
-```math
 [\mathrm P]\qquad
 \begin{gathered}
+\text{along every sequence with }u\to\infty\text{ satisfying}\\
 \gcd(n,u)=1,\quad
-D>0,\quad
+D>0,\quad 0<z<u,\quad
 L\ne0,\quad
 L\text{ legal},\\
 D\mid\rho(L),\quad
@@ -883,6 +993,7 @@ K(M+\log u)&=\Omega(u).
 ```math
 [\mathrm P]\qquad
 M=1
+\quad\text{along such a sequence}
 \Longrightarrow
 K=\Omega\!\left(\frac{u}{\log u}\right).
 \tag{IA-R8.0e}
@@ -890,6 +1001,8 @@ K=\Omega\!\left(\frac{u}{\log u}\right).
 
 ```math
 J=\{1,3\},
+\qquad
+L_{J,t}:=\mathbf1_J(tz\bmod u),
 \qquad
 Q_J^{\mathrm K}(X)
 =X^4-X^3+X^2-X+1
@@ -902,22 +1015,26 @@ Q_J^{\mathrm K}(X)
 \quad
 D>0,
 \quad
+0<z<u,
+\quad
 J=\{1,3\}\text{ legal}
 \Longrightarrow
 D\nmid\rho(L_J).
-\tag{IA-R8.4}
+\tag{IA-R8.4c}
 ```
 
-*IA-R6--IA-R8 by exact chord/resultant arithmetic, direct row-floor
-certificates, unit-free boundary complexity, and exact cyclotomic two-cap
-exclusion under their displayed family hypotheses.*
-
-*By the proved IA-R3.29--IA-R3.33, IA-R6, IA-R7, and IA-R8 families under their displayed coprime, noncoprime, unit, low-height, prime-local, finite-field, and imported-estimate hypotheses.*
+*IA-R6.2, IA-R6.4, IA-R7.0, IA-R7.1, IA-R7.3, IA-R8.0d, IA-R8.0e, and
+IA-R8.4c by exact chord/resultant arithmetic, direct row-floor certificates,
+unit-free boundary complexity, and exact cyclotomic two-cap exclusion under
+their displayed family hypotheses.*
 
 ## 8. IA-R9 With Retained IA-R2.43 Companion
 
+The following is an imported theorem whose premise uses the imported
+computer-assisted verification through $2^{71}$.
+
 ```math
-[\mathrm I/\mathrm{CAP}]\qquad
+[\mathrm I]\qquad
 \text{nontrivial positive integer cycle}
 \Longrightarrow
 u>1.375\cdot10^{11},
@@ -948,31 +1065,52 @@ n\ge505
 
 ## 9. Canonical Open Boundary
 
-```math
-[\mathrm O]\qquad
-\mathsf A_a^{\mathrm{br}}U'
-=
-d^-+b^J
-\text{ with positive integral compatibility}
-\Longrightarrow
-\begin{cases}
-\text{an interval-transfer exclusion, or}\\
-\text{a positive integral height-}(M-1)\text{ repayment}.
-\end{cases}
-```
+Under IA-R3.42, write $\mathbf d=(d_t)_t$ and
+$\mathbf d^-=(d_t^-)_t$. Then $U\in\mathbb Z_{>0}^u$ satisfies
+$\mathsf A_a^{\mathrm{br}}U=\mathbf d$, while the exact top peel
+$U'=(U-\mathbf1_J)/2\in\mathbb Z_{\ge0}^u$ satisfies
+$\mathsf A_a^{\mathrm{br}}U'=\mathbf d^-+b^J$. The open absorption
+interface is:
 
 ```math
 [\mathrm O]\qquad
-\text{every directed cycle of the legal quantized lifted-cylinder map}
+\mathsf A_a^{\mathrm{br}}U'=\mathbf d^-+b^J
+\Longrightarrow
+\begin{cases}
+\text{the debt-bearing system is excluded by an exact}\\
+\text{interval-transfer inequality, or}\\
+\exists\,\widetilde U\in\mathbb Z_{>0}^u:
+\mathsf A_a^{\mathrm{br}}\widetilde U=\mathbf d^- .
+\end{cases}
+```
+
+IA-R3.42 proves neither alternative universally.
+
+For IA-R3.28, a state is the fully glued pair $(L^{[s]},k_s)$ and the next
+state is the unique legal reduced block and lift satisfying its deterministic
+entrance-residue update. The open finite-map rigidity claim is:
+
+```math
+[\mathrm O]\qquad
+\text{every directed cycle of the IA-R3.28 legal finite partial map}
 \Longrightarrow
 \text{a constant-block proper power}.
 ```
 
+With neutrality as defined before IA-R5.15f, the remaining open problem is:
+
 ```math
 [\mathrm O]\qquad
-\text{every accepted height-two neutral core}
-\Longrightarrow
-\text{one of the already excluded local configurations}.
+\text{the classification of }
+\left\{
+I:
+\begin{array}{l}
+I\text{ is a nonempty proper segment of a positive integral}\\
+\text{height-two contracted system, and }
+\operatorname{source}(I)=0
+\end{array}
+\right\}
+\text{ is open.}
 ```
 
 ## 10. CTF-R1--CTF-R4 — Cap-Tower First Return
@@ -982,6 +1120,9 @@ D=2^n-3^u>0,
 \qquad
 \gcd(n,u)=1,
 ```
+
+Let $L$ be a canonically maximum-rooted legal temporal bridge in the shared
+sense of Section 1, with
 
 ```math
 \min_tL_t=0,
@@ -1007,6 +1148,9 @@ q\in\mathsf A_a^{\mathrm{br}}\mathbb Z^u
 D\mid\operatorname{Char}_a(q).
 ```
 
+Throughout the CTF family, $[q]$ denotes the cokernel class declared in
+Section 1; it is not a scalar least-residue bracket.
+
 ```math
 \operatorname{Cap}_k(L)
 =
@@ -1020,8 +1164,12 @@ e^{(h)}=\mathbf1_{\{L\ge h\}},
 \qquad
 s^{(h)}=v^{\mathrm{temp}}(L)e^{(h)},
 \qquad
-\widetilde L=L-e^{(h)}.
+\widetilde L=L-e^{(h)},
+\qquad
+1\le h\le H.
 ```
+
+$\widetilde L$ is legal and has height $H-1$.
 
 ```math
 v^{\mathrm{temp}}(\widetilde L)
@@ -1058,6 +1206,10 @@ D\mid\operatorname{Char}_a(s^{(h)})
 \nu_2(\widetilde\eta_t)=H-1-\widetilde L_t.
 ```
 
+For CTF-R1a, a **primitive nontrivial admissible object** means a nonzero
+maximum-rooted legal bridge $K$ with $D\mid\rho(K)$ and primitive
+reconstructed word $w(K)$; the established height-zero branch is excluded.
+
 ```math
 [\mathrm P]\qquad
 L\in
@@ -1074,6 +1226,9 @@ D\nmid
 \qquad(0\le k<H).
 \tag{CTF-R1a}
 ```
+
+In CTF-R1b, $\operatorname{Cap}_{B-1}(L)$ means the full source
+$v^{\mathrm{temp}}(L)$ when $B-1\ge H$.
 
 ```math
 [\mathrm P]\qquad
@@ -1118,6 +1273,20 @@ b^{\mathrm{top}}
 =-\frac{e^{\mathrm{top}}+\xi^{\mathrm{top}}}{2}<0.
 ```
 
+```math
+(\mathsf A_a^{\mathrm{br}})^{-1}v^-
+=
+\frac{\eta+\xi^{\mathrm{top}}}{2}>0.
+```
+
+Since $D$ is odd, top-layer deletion is possible exactly when
+
+```math
+D\mid\operatorname{Char}_a(e^{\mathrm{top}}).
+```
+
+Otherwise the nonzero classes $[v^-]$ and $[b^{\mathrm{top}}]$ cancel.
+
 *CTF-R1, CTF-R1a, CTF-R1b, and CTF-R1c by legal superlevel deletion, the
 cyclic-character criterion, parity and valuation rigidity, minimal-height
 descent, and exact cokernel splitting of the top peel.*
@@ -1139,9 +1308,30 @@ e_t^{\mathrm{top}}=0,\quad e_{t+1}^{\mathrm{top}}=1.
 ```math
 t\in
 \{r:e_r^{\mathrm{top}}=0,\ e_{r+1}^{\mathrm{top}}=1\},
-\qquad
-\ell\ge1,
 ```
+
+At such a top entrance,
+
+```math
+a_t=1,
+\qquad
+L_t=H-1,
+\qquad
+g_t=0.
+```
+
+All other entries of $q^{\mathrm{peel}}$ are nonnegative. Let $\ell\ge1$ be
+the distance from this entrance to the first positive source inside the
+entered top component. Put $A_r=2^{a_r+1}$ and $B_r=3$, and define
+
+```math
+\Theta_j
+:=
+\Theta_{[t,t+j)}(q^{\mathrm{peel}})
+```
+
+by the interval functional in Section 2. Then the proper prefix residuals and
+first repayment residual are
 
 ```math
 \Theta_j=-3^j<0
@@ -1150,6 +1340,8 @@ t\in
 
 ```math
 [\mathrm C]\qquad
+\left(\forall r,\ a_r\in\{0,1\}\right)
+\Longrightarrow
 \Theta_{\ell+1}
 =\sigma4^\ell-3^\ell>0,
 \qquad
@@ -1185,13 +1377,18 @@ k&\equiv1\pmod6.
 \end{aligned}
 ```
 
+The first factorization is the internal-repayment case. The second and third
+are exit cases with final increment $a=0$ and $a=1$, respectively.
+
 ```math
 [\mathrm C]\qquad
 \gcd(n,u)=1,
 \quad
 n=\lceil u\log_2 3\rceil,
 \quad
-u\ge67
+u\ge67,
+\quad
+a\text{ contains neither }00\text{ nor }111
 \Longrightarrow
 (A,B,q^{\mathrm{FR}})
 \in
@@ -1205,9 +1402,14 @@ u\ge67
 \tag{CTF-R2a}
 ```
 
-*CTF-R2 by exact top-peel sign localization and interval contraction;
+The first two listed cap types are internal and the last three are exits.
+Here $(A,B,q^{\mathrm{FR}})$ denotes one contracted cap's dyadic multiplier,
+ternary multiplier, and source; these local $A,B$ are not the full cyclic
+products from Section 2.
 
-CTF-R2a by the closest-row prohibitions of $00$ and $111$.*
+*CTF-R2 by exact top-peel sign localization and interval contraction.*
+
+*CTF-R2a by the closest-row prohibitions of $00$ and $111$.*
 
 ```math
 \left(\forall t,\ a_t\in\{0,1\}\right),
@@ -1220,7 +1422,7 @@ CTF-R2a by the closest-row prohibitions of $00$ and $111$.*
 ```math
 I_i:=[t_i^{\mathrm{top}},t_{i+1}^{\mathrm{top}}),
 \qquad
-x_i:=\eta'_{t_i^{\mathrm{top}}},
+x_i:=\eta'_{t_i^{\mathrm{top}}}>0,
 \qquad
 A_i:=\prod_{t\in I_i}2^{a_t+1},
 \qquad
@@ -1241,6 +1443,8 @@ A_ix_{i+1}-B_ix_i=q_i^{\mathrm{FR}}>0.
 
 ```math
 [\mathrm C]\qquad
+\left(\forall r,\ a_r\in\{0,1\}\right)
+\Longrightarrow
 \prod_{i=1}^m
 \left(
 1+\frac{q_i^{\mathrm{FR}}}{B_ix_i}
@@ -1261,11 +1465,17 @@ A_ix_{i+1}\equiv q_i^{\mathrm{FR}}\pmod{B_i},
 \#\operatorname{Comp}_{\mathrm{cyc}}\{t:L_t\ge h\}.
 ```
 
+Here $\operatorname{Comp}_{\mathrm{cyc}}$ is the set of connected components
+in the cyclic temporal adjacency graph.
+
 ```math
 \sum_{h=1}^H\operatorname{comp}_{\mathrm{temp}}(h)
 \le z,
 \qquad
-m+H\le z+1.
+m+H\le z+1,
+\qquad
+\min_{1\le h\le H}\operatorname{comp}_{\mathrm{temp}}(h)
+\le\frac zH.
 ```
 
 *CTF-R3 by positive first-return contraction, cyclic telescoping, and the
@@ -1296,6 +1506,8 @@ b_s\in\mathbb Z_{\ge0},
 ```
 
 ```math
+q\in\mathbb Z_{\ge1},
+\qquad
 q\mid c_s^{\mathrm{sh}}
 \quad(c_s^{\mathrm{sh}}\ne0)
 \Longrightarrow
@@ -1303,8 +1515,8 @@ q\mid c_s^{\mathrm{sh}}
 \ge q(\mathsf U+\mathsf V).
 ```
 
-*CTF-R4 by the RT-R9 sheet-energy identity, the oscillation pairing bound,
-and pointwise carry divisibility.*
+*CTF-R4 by the exact sheet-energy identity IA-R3.9, the oscillation pairing
+bound, and pointwise carry divisibility.*
 
 ```math
 [\mathrm O]\qquad
@@ -1318,6 +1530,7 @@ and pointwise carry divisibility.*
 ```math
 [\mathrm O]\qquad
 \left(
+\,[v^{\mathrm{temp}}(L)]=0,\quad L\ne0,\quad
 \forall\,k<H:
 [\operatorname{Cap}_k(L)]\ne0
 \right)
@@ -1327,371 +1540,913 @@ and pointwise carry divisibility.*
 \tag{CTF-C2}
 ```
 
+*CTF-C1 and CTF-C2 are conjectural cap-descent and primitive
+first-return-exclusion interfaces; CTF-R1--CTF-R3 establish their reductions
+but not either implication.*
+
 ## 11. Unabsorbed Historical Interfaces
 
-```math
-\mathcal H_{\mathrm{IAH}}
-=
-\left\{
-\begin{aligned}
-&
-\mathrm{CRF\!-\!F8},
-\mathrm{CRF\!-\!R18},
-\mathrm{CRF\!-\!R19},
-\mathrm{CRF\!-\!R20},
-\mathrm{CRF\!-\!R22},
-\mathrm{CRF\!-\!R23},
-\\
-&
-\mathrm{CRF\!-\!R24},
-\mathrm{CRF\!-\!R26},
-\mathrm{CRF\!-\!R28},
-\mathrm{CRF\!-\!R29},
-\mathrm{CRF\!-\!R30},
-\mathrm{CRF\!-\!R31},
-\mathrm{CRF\!-\!R33},
-\\
-&
-\mathrm{WU\!-\!R16},
-\mathrm{WU\!-\!R17},
-\mathrm{WU\!-\!R18},
-\\
-&
-\mathrm{SP\!-\!R1},
-\mathrm{SP\!-\!R5},
-\mathrm{SP\!-\!R12},
-\mathrm{SP\!-\!R13},
-\mathrm{SP\!-\!R17},
-\mathrm{SP\!-\!R20},
-\mathrm{SP\!-\!R22},
-\\
-&
-\mathrm{SP\!-\!R26},
-\mathrm{SP\!-\!R27},
-\mathrm{SP\!-\!R29},
-\mathrm{SP\!-\!R36},
-\mathrm{SP\!-\!R37},
-\\
-&
-\mathrm{L1\!-\!R1},
-\mathrm{L1\!-\!R3},
-\mathrm{L1\!-\!R4},
-\mathrm{L1\!-\!R7},
-\mathrm{L1\!-\!R9},
-\mathrm{L1\!-\!R10},
-\mathrm{L1\!-\!R11},
-\mathrm{L1\!-\!R12},
-\\
-&
-\mathrm{L2\!-\!R19},
-\mathrm{L2\!-\!R22},
-\mathrm{L2\!-\!R24},
-\mathrm{L2\!-\!R26},
-\mathrm{L2\!-\!R29},
-\mathrm{L2\!-\!R30},
-\mathrm{L2\!-\!R31},
-\mathrm{L2\!-\!R32},
-\mathrm{L2\!-\!R33},
-\\
-&
-\mathrm{CBR\!-\!R1},
-\mathrm{CBR\!-\!C2}
-\end{aligned}
-\right\}.
-```
+Historical status changes a result's role, not its truth status. The results
+below are retained because they expose exact interfaces or prevent reuse of a
+failed route; none is a dependency of IA-R1--IA-R9 unless explicitly stated.
+
+### CBR-R1 — Universal All-Legal Loss Bounds Are False
+
+For every $u\ge4$, set
 
 ```math
-\mathcal H_{\mathrm{IAH}}
-\centernot\Longrightarrow
-\text{new canonical theorem family},
+n=2u-1,
 \qquad
-\mathcal H_{\mathrm{IAH}}
-\centernot\Longrightarrow
-\text{general legal representative exclusion}.
+z=u-1,
+\qquad
+L_u=e_2=(0,0,1,0,\ldots,0).
+```
+
+Then $(n,u)$ is coprime with $D>0$, $L_u$ is a legal singleton bridge, and
+
+```math
+\Delta_{\mathrm{rot}}(L)
+:=
+\rho(L)-\min_j\rho_j(w(L))
+\ge0
+```
+
+is the loss caused by competition among cyclic roots. For this family,
+
+```math
+\operatorname{plat}_{\mathrm K}(L_u)=3,
+\qquad
+\operatorname{ht}(L_u)=1,
+\qquad
+\rho_{\mathrm{mech}}(n,u)=2\cdot4^{u-1}-3^{u-1},
 ```
 
 ```math
 [\mathrm P]\qquad
-W_{p_{\mathrm{sel}}}\le\Pi_{\mathrm{sel}}
-\Longrightarrow
-\left(
-I_{p_{\mathrm{sel}}}
-\cap(r_Q+\Pi_{\mathrm{sel}}\mathbb Z)=\varnothing
-\iff
-[\beta_{p_{\mathrm{sel}}}-r_Q]_{\Pi_{\mathrm{sel}}}
-\ge W_{p_{\mathrm{sel}}}
-\right).
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L_u)
+=4\cdot3^{u-3},
+\qquad
+\Delta_{\mathrm{rot}}(L_u)=0.
+\tag{CBR-R1.2}
+```
+
+Consequently,
+
+```math
+[\mathrm N]\qquad
+\frac{\Delta_{\mathrm{mech}}^{\mathrm{root}}(L_u)}
+{\rho_{\mathrm{mech}}(n,u)}
+\left[
+\min\left\{
+\frac{\operatorname{plat}_{\mathrm K}(L_u)}u,
+\frac{\operatorname{ht}(L_u)^2}{u^2}
+\right\}
+\right]^{-1}
+\longrightarrow0,
+\tag{CBR-R1.3}
+```
+
+and
+
+```math
+[\mathrm N]\qquad
+\frac{
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L_u)
++\Delta_{\mathrm{rot}}(L_u)
+}{
+\rho_{\mathrm{mech}}(n,u)
+}
+\left[
+\min\left\{
+1,
+\frac{
+\operatorname{plat}_{\mathrm K}(L_u)
+(\operatorname{ht}(L_u)+1)
+}{u}
+\right\}
+\right]^{-1}
+\longrightarrow0.
+\tag{CBR-R1.4}
+```
+
+*CBR-R1.2, CBR-R1.3, and CBR-R1.4 by the explicit singleton bridge, its exact mechanical
+weight, direct cyclic-numerator comparison, and asymptotic evaluation.*
+
+Thus neither bound has an absolute positive constant on all nonzero legal
+bridges. Since the family is not integer-admissible, admissible-only and
+independently high-complexity bounds remain unrefuted.
+
+### CBR-C2 — The Universal Strict Span–Pin Target Is False
+
+Let $\mathcal P_{\mathrm{LH}}$ denote the following deterministic low-height
+population:
+
+- seed `20260719`: 155,220 unique exact-height-one-or-two legal bridges on the
+  closest coprime positive-$D$ row at every $40\le n\le300$, generated by 100
+  requests per row from each of the height-one sparse, dense, and sticky
+  policies and the height-two dense, sticky, and reset policies;
+- seed `20260720`: 144,000 unique bridges from the same six named policies on
+  24 rows with $301\le n\le600$, selected as the top four rows in each
+  width-$50$ band by the exact fraction of $D$ supported on primes at most
+  $10{,}000$.
+
+For this coprime low-height population, let $Q_L^{\mathrm K}$ be the canonical
+Knight boundary polynomial from Section 1, and let $B_L^{\mathbb Q}$ be the
+unique degree-$<u$ rational polynomial satisfying
+
+```math
+(2X^z-3)B_L^{\mathbb Q}
+\equiv
+Q_L^{\mathrm K}
+\pmod{X^u-2}.
+```
+
+Define the retained-response predicate
+
+```math
+\operatorname{PosResp}(L)
+:\Longleftrightarrow
+[X^r]B_L^{\mathbb Q}>0
+\quad(0\le r<u).
+```
+
+The source-profile and response-sign filters leave $5{,}874$ residuals
+satisfying $\operatorname{PosResp}(L)$: $1{,}345$ height-one and $4{,}529$
+height-two bridges with $407{,}037$ contracted edges. Let
+$\operatorname{gap}_{\mathrm{span-pin}}(L)$ denote the proposed strict gap between the
+rearranged least-positive adjacent-CRT pin cost and the exact available
+span-area budget.
+
+```math
+[\mathrm{CAP}]\qquad
+\#\{\operatorname{gap}_{\mathrm{span-pin}}>0\}=5{,}844,
+\quad
+\#\{\operatorname{gap}_{\mathrm{span-pin}}<0\}=30,
+\quad
+\#\{\operatorname{gap}_{\mathrm{span-pin}}=0\}=0.
+\tag{CBR-C2.2}
+```
+
+After restoring every pin cost to its actual Knight exponent, 22 negative
+height-two cases remain: nine on $(46,29)$ and thirteen on $(65,41)$.
+
+```math
+[\mathrm N]\qquad
+\text{legal low height}
+\centernot\Longrightarrow
+\text{the proposed strict span--pin budget inequality}.
+\tag{CBR-C2}
+```
+
+*CBR-C2.2 and CBR-C2 by exact bridge generation, exact Chinese-remainder
+(CRT) reconstruction, integer-polynomial reduction modulo $X^u-2$, and
+certified directed rounding on the two stated deterministic seeded panels.*
+
+No sampled residual is asserted integer-admissible. The certificate refutes
+the universal all-legal theorem that was proposed; it does not refute a
+stronger inequality derived from integer admissibility.
+
+### CRF-R23 — Direct Backward Evaluation Has Linear Precision Cost
+
+For the mechanical suffix after odd block $k$, write $r_k$ for its binary
+cylinder entrance and let $d_k$ be the intervening physical length. The
+direct ternary backward recurrence is
+
+```math
+r_k
+=
+\frac{
+2^{d_k}\left(r_{k+1}+q_k2^{\ell_{k+1}}\right)-1
+}{3},
+\qquad
+q_k\in\{0,1,2\},
+```
+
+where $\ell_{k+1}$ is the remaining physical length. To compute a residue
+modulo $3^J$ through $c=u-t$ remaining odd blocks, each exact division by
+$3$ consumes one ternary digit, so the terminal working modulus must be
+
+```math
+3^{J+c}.
+```
+
+For a proposed zero-carry interval from $k$ through $t-1$ of length
+$L=t-k$, direct evaluation requires
+
+```math
+[\mathrm P]\qquad
+J+c=L+(u-t)=u-k.
+\tag{CRF-R23}
+```
+
+*By iterating the one-digit precision loss at every exact division by three.*
+
+This linear-cost law applies only to the direct recurrence; it is not an
+impossibility theorem for other representations.
+
+### CRF-R30 — The Standard-Pair Favorable-Node Route Has No Coverage
+
+In the ordered standard-pair trace based at parity blocks $(1,10)$, write
+
+```math
+n(W):=|W|,
+\qquad
+u(W):=|W|_1,
+\qquad
+\mathsf A_W:=3^{u(W)},
+\qquad
+\mathsf B_W:=2^{n(W)},
+\qquad
+D_W:=\mathsf B_W-\mathsf A_W.
+```
+
+The ordered fixed-point cross determinant is
+
+```math
+\Omega(U,V)
+:=
+D_V\rho(U)-D_U\rho(V),
+\qquad
+\Omega(U_{\mathrm L},U_{\mathrm R})=2^\alpha3^\beta.
+```
+
+Every grammar node satisfies
+
+```math
+[\mathrm P]\qquad
+\alpha=n(U_{\mathrm R})-1,
+\qquad
+\beta=u(U_{\mathrm L})-1.
+\tag{CRF-R30}
+```
+
+Hence neither orientation of the neighboring pair can satisfy both
+
+```math
+u_U>u_V,
+\qquad
+v_3(\Omega(U,V))\ge u_U.
+```
+
+*By induction under the two ordered standard-pair updates from the base pair
+$(1,10)$.*
+
+Thus the two displayed predicates have no joint coverage on this grammar;
+other intercept-aware grammars or structured obstructions remain open.
+
+### SP-R13 — One-Residue Selector Alignment
+
+Let
+
+```math
+0\le\alpha_p\le\beta_p,
+\qquad
+o_p,\ell_p\in\mathbb Z_{\ge0},
+\qquad
+c_p\in\mathbb Z,
+```
+
+and define
+
+```math
+I_p=[\alpha_p,\beta_p]\cap\mathbb Z,
+\qquad
+W_p=\beta_p-\alpha_p+1,
+\qquad
+\Pi_p=3^{o_p},
+```
+
+```math
+r_Q\equiv2^{-\ell_p}c_p\pmod{\Pi_p},
+\qquad
+\tau_p=[\beta_p-r_Q]_{\Pi_p}.
+```
+
+Here $r_Q$ and $\tau_p$ are the least nonnegative residues. In the
+one-residue active-window regime, the selector harmful-middle set is
+
+```math
+\mathcal M_p=I_p\cap(r_Q+\Pi_p\mathbb Z).
+```
+
+Therefore
+
+```math
+[\mathrm P]\qquad
+\mathcal M_p=\varnothing
+\Longleftrightarrow
+\tau_p\ge W_p.
 \tag{SP-R13}
 ```
 
+*By parametrizing the active cell backward from $\beta_p$ and checking
+whether an offset in $\{0,\ldots,W_p-1\}$ is congruent to $\tau_p$.*
+
+This is not an exclusion theorem: an application must establish the
+one-residue regime and $\tau_p\ge W_p$.
+
+### Omitted Historical Family Roles
+
+The other source results are retained only as non-premise decision records;
+bare source codes add no standalone state. Their lessons fall into four
+nonterminal roles:
+
+- **Mixed-radix cylinders and Christoffel residuals.** Exact entrance/end
+  composition, ordered cross-determinants, contact, and prefix-residue
+  transport extend the explicit CRF-R23 and CRF-R30 interfaces above. They
+  become reusable only after a live candidate is placed in the same ordered
+  prefix/suffix grammar; they do not strengthen the legal lifted-cylinder
+  conclusions IA-R3.18--IA-R3.21 or IA-R3.28 by themselves.
+- **Sturmian determinants and run skeletons.** Exact local comparison can
+  reduce comparisons of the canonical profile $L^{\mathrm K}$ and boundary
+  polynomial $Q_L^{\mathrm K}$ to valley, run, or endpoint-clearance tests.
+  No global routing theorem turns those tests into an improvement of
+  IA-R2.27 or the complexity alternatives IA-R8.0d--IA-R8.0e.
+- **Centered damage and reset geometry.** Localized profile damage has exact
+  identities for the resulting change in $L$, its rooted loss
+  $\Delta_{\mathrm{mech}}^{\mathrm{root}}$, and later reset after specified
+  contacts. These are reusable once a live argument forces those contacts;
+  neither bridge legality nor the CTF-R1 cap identities force them.
+- **Selector and terminal arithmetic.** Once an active integer interval and
+  one residue class are supplied, exact interval arithmetic reduces the
+  harmful set $\mathcal M_p$ to zero or one candidate and then to finite
+  carry/residue checks. Reuse requires a connector supplying the same
+  $I_p$, $\Pi_p$, and $r_Q$ as SP-R13; the terminal certificate itself
+  remains finite.
+
+### Superseded And Diagnostic Routes
+
+The following older results remain valid at their stated scopes but should
+not be mistaken for missing pieces of the canonical theorem spine:
+
+- **CC-R10 — imported proved, superseded strength.** Its effective
+  Baker-theorem lower bound for $|2^n-3^u|$, valid for every $n\ge2$ and
+  integer $u$, is weaker on the positive-$D$ IA domain than the explicit
+  two-logarithm input already used in IA-R5.9 and
+  IA-R8.0d--IA-R8.0e.
+- **CRF-C1 and CRF-C2 — computer-assisted finite diagnostics.** They
+  exhaustively cover legal cyclic gap profiles on the positive-$D$ rows with
+  $2\le n\le12$ and $2\le n\le18$, respectively. They cross-check
+  $L\leftrightarrow\mathbf g\leftrightarrow w(L)$ reconstruction, exact
+  $\Delta_{\mathrm{mech}}^{\mathrm{root}}$, and the declared low-loss
+  templates, but provide no asymptotic exclusion.
+- **CBR-C1 — computer-assisted but vacuous for admissibility.** The exact
+  census of nonzero legal maximum roots on the coprime IA domain
+  $3\le n\le22$ finds no nonzero admissible record. It validates
+  $L\leftrightarrow\mathbf g\leftrightarrow w(L)$ reconstruction and exact
+  evaluation of $D\mid\rho(L)$, but gives no nonvacuous test of an implication
+  whose premise is admissibility.
+- **SP-R10 — proved routing partition only.** It splits candidates first by
+  low floor versus large supply gap and then, on the remaining zero-address
+  suffix branch, by an upper gate versus high-suffix escape. These are
+  exhaustive complementary predicates: they only route a candidate toward
+  interfaces such as SP-R13 and exclude none themselves.
+- **SP-R23 — proved sufficient gate with no observed coverage.** It gives an
+  exact special-case sufficient condition for
+  $\mathcal M_p=\varnothing$, the SP-R13 conclusion, but its source-local
+  inequalities held on none of the tested theorem-scope rows. It therefore
+  supplies no uniform proof of $\tau_p\ge W_p$.
+- **L2-R5 — proved but strictly subsumed.** Its bound for one distinguished
+  phase compares a perturbed cyclic fixed profile to the value at one
+  minimizer of its baseline profile. Allowing any witness phase strictly
+  contains this case, which adds no restriction on the canonical minimum
+  $\min_jX_j$.
+- **L2-R16 — circular as a proof target.** The proposed reflected-minimizer
+  law selected a reflected phase by defining its offset from the observed
+  minimizer of the perturbed profile $(X_j)_j$. Using that law to locate
+  $\arg\min_jX_j$ was therefore circular; a usable reflected-boundary
+  predicate must fix its candidate phase independently.
+- **L2-R18 — proved but oversized.** Its all-pairs interval comparison is
+  an exact affine-transport test for the sign of $X_b-X_a$ between any two
+  physical phases. Restricting the same test to valley/run endpoints preserves
+  the minimizer comparison with a smaller state space; neither form alone
+  excludes an integer-admissible bridge.
+
+ML-R7--ML-R8 concern accelerated $mx+d$ branch maps rather than the declared
+$T_0,T_1$, and CC-R9 counts primitive binary necklaces without imposing
+$D\mid\rho(w)$. They are valid but supply no Collatz integer-admissibility
+restriction. The Layer-0 handoff L0.4 is workflow provenance rather than
+additional mathematics.
+
+## 12. Finite And Empirical Records
+
+Every entry in this section has status $[\mathrm E]$ unless explicitly marked
+$[\mathrm N]$. Here $[\mathrm E]$ means reviewed finite evidence at exactly
+the stated exhaustive, deterministic-catalog, or sampled scope. Exact integer
+arithmetic does not by itself promote an entry to a row-uniform theorem.
+The low-height population $\mathcal P_{\mathrm{LH}}$ is stated once in
+Section 11 and is not duplicated here.
+
+### WU-E1 — Three finite compression mechanisms fail
+
+**Status: $[\mathrm E]$; exact finite censuses and a deterministic catalog.**
+For a positive-$D$ row, set
+
 ```math
-\mathrm{SP\!-\!R13}
-\centernot\Longleftrightarrow
-\mathrm{WU\!-\!R17}.
-```
-
-*SP-R13 by exact one-residue interval arithmetic; the remaining IAH codes
-
-retain only source-local interfaces not absorbed by IA-R1--IA-R9.*
-
-```math
-\begin{aligned}
-\mathcal H_{\mathrm{comp}}
-=\{&
-\mathrm{CB\!-\!R1},
-\mathrm{CB\!-\!R3},
-\mathrm{CB\!-\!R5},
-\mathrm{CB\!-\!R7},
-\mathrm{CB\!-\!R9},
-\mathrm{CB\!-\!R11},
-\\
-&
-\mathrm{CBR\!-\!R2},
-\mathrm{CBR\!-\!R3},
-\mathrm{CBR\!-\!R4},
-\mathrm{CBR\!-\!R5},
-\mathrm{CBR\!-\!R6},
-\mathrm{CBR\!-\!R8},
-\mathrm{CBR\!-\!R9},
-\\
-&
-\mathrm{CBR\!-\!R13},
-\mathrm{CBR\!-\!R14},
-\mathrm{CBR\!-\!R18.3},
-\mathrm{CBR\!-\!R18.4},
-\\
-&
-\mathrm{CRF\!-\!R5},
-\mathrm{CRF\!-\!R6a},
-\mathrm{CRF\!-\!R10},
-\mathrm{CRF\!-\!R11},
-\mathrm{CRF\!-\!R12},
-\mathrm{CRF\!-\!R13},
-\\
-&
-\mathrm{CRF\!-\!R16},
-\mathrm{CRF\!-\!R17},
-\mathrm{CRF\!-\!R32},
-\mathrm{CRF\!-\!R36},
-\mathrm{CRF\!-\!R48},
-\\
-&
-\mathrm{L2\!-\!R4},
-\mathrm{L2\!-\!R4A},
-\mathrm{L2\!-\!R6},
-\mathrm{L2\!-\!R12},
-\mathrm{L2\!-\!R13},
-\\
-&
-\mathrm{RBN\!-\!R1},
-\mathrm{RBN\!-\!R2},
-\mathrm{RBN\!-\!R3},
-\mathrm{RBN\!-\!R5},
-\mathrm{RBN\!-\!R6},
-\mathrm{RBN\!-\!R8},
-\mathrm{RBN\!-\!R9},
-\mathrm{RBN\!-\!R11},
-\\
-&
-\mathrm{RBN\!-\!R12a},
-\mathrm{RBN\!-\!R12b},
-\mathrm{RBN\!-\!R12c},
-\mathrm{RBN\!-\!R12d},
-\\
-&
-\mathrm{RE\!-\!R1},
-\mathrm{RE\!-\!R4},
-\mathrm{RT\!-\!R5},
-\mathrm{RT\!-\!R11},
-\mathrm{RT\!-\!R15},
-\\
-&
-\mathrm{WFE\!-\!W5},
-\mathrm{WFE\!-\!W8},
-\mathrm{WFE\!-\!W9},
-\mathrm{WFE\!-\!W10},
-\\
-&
-\mathrm{WU\!-\!R1},
-\mathrm{WU\!-\!R4},
-\mathrm{WU\!-\!R5},
-\mathrm{WU\!-\!R8},
-\mathrm{WU\!-\!R10},
-\mathrm{WU\!-\!R11},
-\mathrm{WU\!-\!R15},
-\mathrm{WU\!-\!R19}
-\}.
-\end{aligned}
-```
-
-```math
-\mathcal H_{\mathrm{comp}}
-\cap
-\mathcal H_{\mathrm{IAH}}
-=\varnothing,
+\mu_{n,u}
+:=
+\min_{1\le t<u}
+\frac{\lfloor tn/u\rfloor+1-t\log_2 3}{t},
 \qquad
-\mathcal H_{\mathrm{comp}}
-\centernot\subseteq
-\{\text{statements wholly absorbed by }\mathcal A_{\mathrm{IA}}\}.
+X_{\mathrm{lock}}^{\mathrm{exact}}
+:=
+\frac1{3(2^{\mu_{n,u}}-1)},
 ```
 
-## 12. Compressed Finite Records
+and define the locking ratio
 
 ```math
-\begin{aligned}
-\mathrm{WU\!-\!E1}:&
-\quad
-(n\le10^6),
-\quad
-(N_{\mathrm{catalog}},N_{\theta_{\mathrm{lock}}<1})
-=(36,19),
-\quad
-(n\le18),
-\quad
-(N_{<},N_{=},N_{>})
-=(8{,}413,2{,}331,3{,}462),
-\\
-\mathrm{WU\!-\!E2}:&
-\quad
-N_{\mathrm{primitive,\ nonintegral},\,n\le18}=26{,}787,
-\quad
-\min\max_j
-\operatorname{dist}(\upsilon_j,\mathbb Z_{\ge0})
-=\frac{128156}{255583}>\frac12,
-\\
-\mathrm{CBR\!-\!E2}:&
-\quad
-M\in\{1,2\},
-\quad
-\left[
-\begin{aligned}
-40\le n\le300:&\quad
-(N_{\mathrm{sample}},N_{\mathrm{positive}})
-=(155{,}220,3{,}739),\\
-301\le n\le600:&\quad
-(N_{\mathrm{sample}},N_{\mathrm{positive}})
-=(144{,}000,2{,}135)
-\end{aligned}
-\right],
-\quad
-(N_{\mathrm{shared\ prime}},
-N_{\mathrm{single\ chord}},
-N_{\mathrm{not\ single\ chord}})
-=(265,113,152),
-\\
-\mathrm{RT\!-\!E1}:&
-\quad
-N=5{,}874,
-\quad
-(\#R_{\min}^{-1}(0),\#R_{\min}^{-1}(1),
-\#R_{\min}^{-1}(2),\#R_{\min}^{-1}(4),\#R_{\min}^{-1}(6))
-=(5{,}852,17,2,2,1),
-\\
-\mathrm{RT\!-\!E2}:&
-\quad
-N=7{,}392,
-\quad
-(N_{\Sigma},N_c,N_{q\not\equiv\mathrm{const}},
-N_{q\equiv\mathrm{const}})
-=(3{,}944,3{,}332,10,106),
-\quad
-N_{\mathrm{heterogeneous\ closure}}=0.
-\end{aligned}
+\theta_{\mathrm{lock}}(n,u)
+:=
+\frac{X_{\mathrm{lock}}^{\mathrm{exact}}(n,u)}
+{m_{\mathrm{mech}}(n,u)},
 ```
 
+The deterministic catalog is the $36$ positive-$D$ continued-fraction
+convergents and intermediate semiconvergents to $\log_2 3$ with
+$1<u<n\le1{,}000{,}000$ in the pinned row table. The grid in $\mu_{n,u}$ was
+exact, $\varepsilon_{n,u}$ used its stored precision, and
+$m_{\mathrm{mech}}$ used the exact reciprocal-prefix recurrence. On this
+catalog,
+
 ```math
-\begin{aligned}
-\mathrm{WU\!-\!E3}:&
-\quad
-505\le n\le10^6,\quad
-N_{\mathrm{rows}}=26,\quad
-N_{\mathrm{cuts}}=130,
-\\
-&
-\quad
-N_{\mathrm{correct\ odd\ count}}=0,\quad
--29{,}399\le\Delta u\le-146,\quad
+\#\{\theta_{\mathrm{lock}}<1\}=19,
+\qquad
+0.010160369946\ldots
+\le
+\theta_{\mathrm{lock}}
+\le
+1.172300702718\ldots,
+```
+
+with the endpoints at $(301994,190537)$ and $(13133,8286)$, respectively.
+
+On the complete $26{,}911$-bridge canonical census through $n=18$, write
+
+```math
+g_t=j_{t+1}-j_t-1,
+\qquad
+\widehat\kappa_t
+:=
+\kappa_{j_t}
++
+\sum_{\ell=1}^{g_t}2^\ell\kappa_{j_t+\ell},
+```
+
+where $j_t$ and $\kappa_j$ are the Section 1 odd-step positions and exact
+binary carries. The record at ordinal $26881$ on $(18,11)$ satisfies
+
+```math
+\#\{t:L_t>0\}=2,
+\qquad
+\operatorname{ht}(L)=1,
+\qquad
+\#\{t:\widehat\kappa_t\ne0\}=11.
+```
+
+Restricting the same census to all $14{,}206$ coprime records, exact integer
+Laurent collection after multiplication by $1-Y^{-1}$ gives signed
+compressed-carry support smaller than, equal to, and larger than the
+corresponding unsigned derivative support in
+
+```math
+8{,}413,\qquad 2{,}331,\qquad 3{,}462
+```
+
+records, respectively, for the Laurent obstruction
+
+```math
+\sum_{t=0}^{u-1}Y^{-(tz\bmod u)-uL_t}
+```
+
+**Boundary.** The locking statement concerns only the fixed row catalog; the
+two carry statements concern only the complete declared censuses through
+$n=18$. They imply nothing for all cycle-facing rows or for a separately
+localized or carry-free subfamily.
+
+### WU-E2 — Finite primitive lift-gap minimum
+
+**Status: $[\mathrm E]$; exhaustive exact primitive-necklace census.** At
+phase $j$, let $R_j$ be the canonical cylinder residue, $X_j$ the corresponding
+fixed coordinate, and
+
+```math
+\upsilon_j
+:=
+\frac{X_j-R_j}{2^n}.
+```
+
+The orbit-wide lift gap is
+
+```math
+G_{\mathrm{lift}}
+:=
+\max_j
+\operatorname{dist}(\upsilon_j,\mathbb Z_{\ge0}).
+```
+
+Exact Python integers and rational arithmetic evaluated $G_{\mathrm{lift}}$
+on all $26{,}787$ primitive nonintegral canonical necklaces through $n=18$.
+The exact finite minimum is
+
+```math
+\min G_{\mathrm{lift}}
+=
+\frac{128156}{255583}
+=0.50142\ldots>\frac12,
+```
+
+attained at ordinal $19023$ on $(18,8)$.
+
+**Boundary.** This is a finite minimum only. It supplies no universal
+$1/2$ lift-gap theorem beyond primitive nonintegral necklaces through $n=18$.
+
+### WU-E3 — Catalogued late-depth completions fail by weight
+
+**Status: $[\mathrm E]$; exact deterministic catalog evidence.** The domain
+is all $26$ positive-$D$ catalog rows with
+$505\le n\le1{,}000{,}000$; the largest eligible row is
+$(301994,190537)$. Exact integer arithmetic computed the quarter-prefix
+entrance $R(U)$, endpoint $T_U(R(U))$, and forced suffix itinerary. For all
+$26$ resulting words,
+
+```math
+-29{,}399
+\le
+\#\{\text{one-bits}\}-u
+\le
+-146.
+```
+
+Thus all $26$ branches with first-loss depth $e\ge\lceil n/4\rceil$ fail
+$\#\{\text{one-bits}\}=u$.
+
+At the five caps
+
+```math
+B
+=
+\lceil\alpha n\rceil,
+\qquad
+\alpha\in\{0.10,0.15,0.20,0.25,0.30\},
+```
+
+let $U$ be the mechanical prefix, $k$ its number of one-bits,
+$R=R(U)>0$ its cylinder residue, $H=T_U(R)$ its endpoint, and
+$\tau_B$ the maximal depth $h\in[B,n]$ for which the depth-$h$ mechanical
+residue still equals its depth-$B$ residue. Across all $130$ row/cap records,
+
+```math
 \max(\tau_B-B)=8,
-\\
-\mathrm{WU\!-\!E4}:&
-\quad
-N_{\mathrm{row/cut}}=9{,}548,\quad
-\max C_B=12,
-\\
-\mathrm{PLC\!-\!E1}:&
-\quad
-n\le60,\quad z\le u<2z,\quad
-\gcd(n,u)=1,\quad z\ge4,\quad
-N_{\mathrm{rows}}=141,\quad
-N_{\mathrm{caps}}=738{,}963,
-\\
-&
-\quad
-D\nmid R_2(Q_J),\quad
-D\nmid R_3(Q_J),\quad
-\forall J\ \exists p^e\parallel D:
-a_p<e\ \land\ b_p<e,
-\\
-&
-\quad
-(N_{a_p<b_p},N_{a_p>b_p},N_{\mathrm{switch}})
-=(18{,}093,18{,}035,73).
-\end{aligned}
+\qquad
+3^{u-k}H<2^{n-B}R.
 ```
 
+**Boundary.** The result covers only the declared catalog and five
+proportional caps. It gives no asymptotic address bound and no statement for
+uncatalogued, repeated-gcd, or larger cycle-facing rows.
+
+### WU-E4 — Finite mechanical Hensel-valuation panel
+
+**Status: $[\mathrm E]$; exact deterministic finite panel.** With mechanical
+prefix residue $R_B$, define
+
 ```math
-\begin{aligned}
-\mathrm{RT\!-\!E3}:&
-\quad
-(n,u)=(485,306),\quad
-N_{\mathrm{sample}}=10{,}000,\quad
-N_{\mathrm{positive}}=6{,}087,
-\\
-&
-\quad
-(N_{\mathrm{coarse\ match}},N_{\mathrm{complete\ key}},
-N_{\mathrm{pin\ perfect}})
-=(6{,}087,976,0),
-\\
-\mathrm{RT\!-\!E4}:&
-\quad
-(n,u)=(65,41),\quad
-(M,\ell,N_{\mathrm{prefix}},N_{\mathrm{collision}})
-\\
-&
-\quad
-\in
-\{(1,26,944{,}784,0),(2,21,1{,}534{,}626,0)\},
-\\
-\mathrm{RT\!-\!E5}:&
-\quad
-(n_0,u_0,N_L,N_{\chi},N_{\mathrm{nonsingleton}},
-N_{\mathrm{closure},\,d\le13})
-\\
-&
-\quad
-\in
-\left\{
-\begin{aligned}
-&(27,17,74{,}709,74{,}522,187,0),\\
-&(29,18,209{,}034,209{,}034,0,0),\\
-&(31,19,567{,}693,567{,}693,0,0),\\
-&(34,21,2{,}455{,}272,2{,}455{,}272,0,0)
-\end{aligned}
-\right\},
-\\
-\mathrm{RT\!-\!E6}:&
-\quad
-(n_0,u_0)=(46,29),\quad
-N_{\mathrm{windows}}=45,\quad
-N_{\mathrm{boundary}}=333,
-\\
-&
-\quad
-N_{\mathrm{paths}}=16{,}300{,}071,\quad
-N_{\mathrm{collision}\ (4D_{\mathrm{red}})}=0.
-\end{aligned}
+\chi_B
+:=
+\frac{\rho_{\mathrm{mech}}(n,u)-DR_B}{2^B}
+\in\mathbb Z,
+\qquad
+C_B:=\min\{n-B,v_2(\chi_B)\},
 ```
+
+$C_B$ is the mechanical address continuation $\tau_B-B$. The domain uses the
+maximal positive-$D$ row for each $n\in\mathcal N_{\mathrm{grid}}$, where
+
+```math
+u=\left\lfloor\frac n{\log_2 3}\right\rfloor,
+\qquad
+\mathcal N_{\mathrm{grid}}
+:=
+\{505,\ldots,5000\}
+\cup
+\left\{
+\operatorname{round}
+\exp\left(
+\log(5001)
++
+\frac{i}{255}\bigl(\log(10^6)-\log(5001)\bigr)
+\right):
+0\le i<256
+\right\}.
+```
+
+Removing the four rows
+$(1539,971)$, $(2593,1636)$, $(3647,2301)$, and $(4701,2966)$ already present
+in the $26$-row catalog leaves $4{,}748$ generic rows. Each of those rows and
+the $26$ catalog rows is tested at $B=\lceil0.10n\rceil$ and
+$B=\lceil0.25n\rceil$, giving $9{,}548$ row/cap records. Exact
+parity-cylinder lifting and bounded modular Hensel residues give
+
+```math
+\max C_B=12
+```
+
+at $(4533,2860)$ with the quarter cap.
+
+**Boundary.** This deterministic finite panel proves neither
+$C_B=O(\log n)$ nor any universal valuation bound.
+
+### PLC-E1 — Prime-local two-Knight census
+
+**Status: $[\mathrm E]$; exhaustive exact finite arithmetic census.** The
+domain is every row under the displayed conditions and every set
+$J\subseteq\{1,\ldots,z-1\}$ having exactly two maximal consecutive Knight
+intervals. Such a set defines the legal height-one cap
+$L_t=\mathbf1_J(tz\bmod u)$ and its signed endpoint polynomial
+$Q_J^{\mathrm K}$. The row conditions are
+
+```math
+n\le60,
+\qquad
+D>0,
+\qquad
+z\le u<2z,
+\qquad
+\gcd(n,u)=1,
+\qquad
+z\ge4.
+```
+
+There are $141$ rows and $738{,}963$ caps. For each canonical cap polynomial
+$Q_J^{\mathrm K}$, define
+
+```math
+\operatorname{Res}_2(Q_J^{\mathrm K})
+:=
+\operatorname{Res}(Q_J^{\mathrm K},X^u-2),
+\qquad
+\operatorname{Res}_3(Q_J^{\mathrm K})
+:=
+\operatorname{Res}(Q_J^{\mathrm K},X^n-3).
+```
+
+For every $p^e\parallel D$, exact integer arithmetic and exact factorization
+of $D$ compute
+
+```math
+\operatorname{depth}_p^{(2)}(Q_J^{\mathrm K})
+:=
+\min\{e,v_p(\operatorname{Res}_2(Q_J^{\mathrm K}))\},
+\qquad
+\operatorname{depth}_p^{(3)}(Q_J^{\mathrm K})
+:=
+\min\{e,v_p(\operatorname{Res}_3(Q_J^{\mathrm K}))\}.
+```
+
+Across all $2{,}064{,}674$ prime-power records,
+
+```math
+\#\{\operatorname{depth}_p^{(2)}<\operatorname{depth}_p^{(3)}\}
+=18{,}093,
+\qquad
+\#\{\operatorname{depth}_p^{(2)}>\operatorname{depth}_p^{(3)}\}
+=18{,}035,
+\qquad
+\#\{\operatorname{depth}_p^{(2)}=\operatorname{depth}_p^{(3)}\}
+=2{,}028{,}546.
+```
+
+For every cap,
+
+```math
+D\nmid\operatorname{Res}_2(Q_J^{\mathrm K}),
+\qquad
+D\nmid\operatorname{Res}_3(Q_J^{\mathrm K}),
+```
+
+and, with
+
+```math
+K_2(J)
+:=
+\{p^e\parallel D:
+\operatorname{depth}_p^{(2)}(Q_J^{\mathrm K})<e\},
+\qquad
+K_3(J)
+:=
+\{p^e\parallel D:
+\operatorname{depth}_p^{(3)}(Q_J^{\mathrm K})<e\},
+```
+
+one has $K_2(J)\cap K_3(J)\ne\varnothing$.
+
+**Boundary.** These statements are exact only on the displayed finite
+two-Knight-cap population. They imply no all-row or higher-rank resultant
+theorem and select neither norm projection as universally stronger.
+
+### RT-E1 — Finite interval-hull exclusion hierarchy
+
+**Status: $[\mathrm E]$; exhaustive on the stated structural population.**
+On the $5{,}874$ repayment circuits in $\mathcal P_{\mathrm{LH}}$ surviving
+the two Section 11 filters, let $R_{\min}$ be the first radius for which the
+IA-R4.14 interval residuals make the exact IA-R4.16 weighted lower gap
+positive; set $R_{\min}=0$ when the unrefined gap is positive. Exact integer
+interval elimination and algebraic sign certification at
+$\alpha=2^{1/u}$ give
+
+```math
+\begin{array}{c|rrrrr}
+a&0&1&2&4&6\\ \hline
+\#\{R_{\min}=a\}&5{,}852&17&2&2&1
+\end{array}
+```
+
+Thus all $22$ negative-base-gap records are excluded.
+
+**Boundary.** These $5{,}874$ records are not the complete language of all
+legal bridges. This gives neither a row-uniform radius nor an exclusion
+outside $\mathcal P_{\mathrm{LH}}$.
+
+### RT-E2 — Finite short-decoder stratification
+
+**Status: $[\mathrm E]$; exhaustive on the stated finite/template
+languages.** The exact source population consists of:
+
+- all $6{,}614$ ordered $d=2$ pairs from the height-two languages on
+  $(5,3)$, $(8,5)$, and $(13,8)$;
+- all eight $d=3$ tuples over the $(5,3)$ language;
+- all $217$ tame $d=5$ repeated-background and single-replacement sources
+  over $(8,5)$; and
+- all $553$ analogous wild $d=13$ sources.
+
+The last two families are exhaustive only inside those templates. Exact
+integer no-wrap decoder arithmetic classifies the first failed predicate. On
+all $7{,}392$ sources,
+
+```math
+\text{the no-wrap decoder accepts }\boldsymbol\delta
+\Longleftrightarrow
+D_{\mathrm{cof}}\mid\Theta(\boldsymbol\delta)
+```
+
+holds. The first failed predicates are
+
+```math
+\begin{array}{c|r}
+\text{outcome}&\text{sources}\\ \hline
+\text{centered code-sum failure}&3{,}944\\
+\text{carry-range failure}&3{,}332\\
+\text{nonconstant intercept}&10\\
+\text{constant intercept}&106
+\end{array}
+```
+
+All $106$ acceptances are constant proper powers; there is no heterogeneous
+closure in this population.
+
+**Boundary.** The absence of heterogeneous closure holds only on the
+displayed finite/template languages. Their singleton lift fibers do not
+establish general representative-lift rigidity.
+
+### RT-E3 — Seeded motif-transport calibration
+
+**Status: $[\mathrm E]$; seeded random sample.** The sample contains $10{,}000$
+unique primitive exact-height-two legal bridges on $(485,306)$, generated
+with seed $20260722$. For its contracted circuit let $m_i$ be the consecutive
+zero-source span lengths and $m_{\max}:=\max_i m_i$. The exact base-survival
+predicate is
+
+```math
+3^{m_{\max}}D
+<
+2^{n+1}\lVert Q_L^{\mathrm K}\rVert_1.
+```
+
+Exactly $3{,}913$ bridges fail this predicate. Every one of the remaining
+$6{,}087$ also satisfies the coefficientwise response predicate
+
+```math
+[X^r]B_L^{\mathbb Q}>0
+\qquad(0\le r<u)
+```
+
+defined in Section 11.
+
+Let $\Sigma_{\mathrm{coarse}}(L)$ be the set of mechanically transported
+local height/source patterns in the contracted circuit of $L$, and let
+$\Sigma_{\mathrm{source}}$ be the corresponding finite pattern set extracted
+from the two $(65,41)$ source circuits. Every survivor satisfies
+
+```math
+\Sigma_{\mathrm{coarse}}(L)
+\cap
+\Sigma_{\mathrm{source}}
+\ne\varnothing.
+```
+
+This coarse relation discards boundary, pin, and correction data. Let
+$\mathcal K_{\mathrm{full}}(L)$ contain the full tuples
+
+```math
+(\text{motif word},\text{boundary data},\text{pin fields},
+\text{correction fields})
+```
+
+over embeddings in $L$, and let $\mathcal K_{\mathrm{source}}$ be the source
+tuple catalog. The exact counts are
+
+```math
+\sum_L
+\#\left(
+\mathcal K_{\mathrm{full}}(L)
+\cap
+\mathcal K_{\mathrm{source}}
+\right)
+=976,
+```
+
+**Boundary.** Sampling proves neither motif non-realizability nor a uniform
+congruence-window radius.
+
+### RT-E4 — Common-suffix collision pilots
+
+**Status: $[\mathrm E]$; exhaustive on two finite prefix languages.** On
+reduced row $(65,41)$, every legal prefix was keyed by endpoint height and
+scaled partial defect modulo $2^M D_{\mathrm{red}}$. Equal keys would be
+sufficient for distinct prefixes to share one common zero suffix. Exact
+integer hashing examined
+
+```math
+\begin{array}{c|r|r}
+\text{height cap }M&\text{prefix length}&\text{legal prefixes}\\ \hline
+1&26&944{,}784\\
+2&21&1{,}534{,}626
+\end{array}
+```
+
+and found zero key collisions in either language.
+
+**Boundary.** Key equality is sufficient, not necessary, for complete
+reduced-class coincidence. The result does not prove injectivity of the
+complete reduced-code map.
+
+### RT-E5 — Complete height-two reduced-code fibers
+
+**Status: $[\mathrm E]$; exhaustive on four finite languages and through
+cycle length $13$.** For an endpoint-zero legal height-two reduced bridge
+$L_{\mathrm{red}}$, define its reduced code
+
+```math
+\chi_{\mathrm{sh}}(L_{\mathrm{red}})
+:=
+[
+\mathsf U^{-1}
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L_{\mathrm{red}};n_0,u_0)
+]_{D_{\mathrm{red}}},
+```
+
+where brackets denote the least nonnegative residue modulo
+$D_{\mathrm{red}}$. Exact legality-aware enumeration and exact
+decoder/potential arithmetic give
+
+```math
+\begin{array}{c|r|r|r|r}
+(n_0,u_0)&\text{bridges}&\text{codes}&
+\text{nonsingleton fibers}&\text{decoder pairs}\\ \hline
+(27,17)&74{,}709&74{,}522&187&3{,}593\\
+(29,18)&209{,}034&209{,}034&0&432\\
+(31,19)&567{,}693&567{,}693&0&184\\
+(34,21)&2{,}455{,}272&2{,}455{,}272&0&956
+\end{array}
+```
+
+Every displayed loss is distinct. All $187$ nonsingleton fibers on $(27,17)$
+have size two. No primitive heterogeneous potential cycle closes for
+$2\le d\le13$.
+
+**Boundary.** The absence statement is confined to height two on the four
+rows and cycle length at most $13$. It neither bounds fiber size or support
+in general nor excludes longer heterogeneous closures.
+
+### RT-E6 — Local fiber transfer fails at observed support scale
+
+**Status: $[\mathrm E]$; exhaustive on the stated finite window language.**
+On height-two row $(46,29)$, exact integer enumeration hashed the local loss
+numerator modulo $4D_{\mathrm{red}}$ over every length-$13$, $14$, or $15$
+cyclic interval and every boundary-height pair admitting a common legal
+exterior: $45$ windows, $333$ boundary cases, and $16{,}300{,}071$ legal
+segment paths. It found no residue collision, hence no reconstructed full
+fiber with one connected difference window of those lengths.
+
+**Boundary.** The search does not cover longer or disconnected difference
+supports, nor arbitrary pairs among all $831{,}061{,}215$ complete
+height-two bridges on $(46,29)$.
+
+### CTF-E1 — Complete small-row cap-tower census
+
+**Status: $[\mathrm E]$; exhaustive on the stated finite legal languages.**
+Let
 
 ```math
 \mathcal R_{\mathrm{CTF}}
@@ -1700,114 +2455,260 @@ N_{\mathrm{collision}\ (4D_{\mathrm{red}})}=0.
 (18,11),(21,13),(23,14),(27,17),(29,18)\}.
 ```
 
+Exact integer enumeration is exhaustive at height $11$ because
+$\operatorname{ht}(L)\le z\le11$. Testing every nonzero endpoint-zero legal
+bridge, every proper cap, and the full cap by the temporal character modulo
+$D$ gives
+
 ```math
 \begin{aligned}
-\mathrm{CTF\!-\!E1}:&
-\quad
-(H\le11),
-\quad
-(N_L,N_{\mathrm{proper}},N_{\mathrm{proper}=0},N_{\mathrm{full}=0})
-=(1{,}552{,}622,5{,}347{,}050,0,0),
-\\
-\mathrm{CTF\!-\!E2}:&
-\quad
-1\le x\le2{,}000{,}000,
-\quad
-1\le\ell\le16,
-\quad
-(N_{\mathrm{edge}},N_{\mathrm{cycle}})
-=(777{,}777,0),
-\\
-\mathrm{CTF\!-\!E3}:&
-\quad
-1\le x\le2{,}000{,}000,
-\quad
-(N_{\mathrm{occ}},N_{(A,B,Q)},N_{\mathrm{edge}},
-N_{\mathrm{cycle}})
-\\
-&\quad
-=(2{,}390{,}970,1{,}080{,}226,1{,}031{,}982,0),
-\\
-\mathrm{CTF\!-\!E4}:&
-\quad
-(N_{(A,B)},N_{\mathrm{pair}},N_{\det>0},N_{r=1},N_{r=2})
-=(24,576,475,0,0).
+\#\{L\ne0\}&=1{,}552{,}622,\\
+\#\{\text{proper cap tests}\}&=5{,}347{,}050,\\
+\#\{\text{proper cap zeros}\}&=0,\\
+\#\{\text{full cap zeros}\}&=0.
 \end{aligned}
 ```
 
-```math
-\mathrm{CTF\!-\!N1}:
-\quad
-32\cdot155-27\cdot183=19,
-\quad
-8\cdot175-9\cdot155=5,
-\quad
-183\ge155\le175,
-```
+**Boundary.** No bridge in the census satisfies the full-zero antecedent of
+CTF-C1. The result therefore neither proves nor falsifies CTF-C1 and says
+nothing about other rows.
+
+### CTF-E2 — Bounded exact first-return graph
+
+**Status: $[\mathrm E]$; exhaustive on the stated finite state box.** For
+each of the three exact CTF-R2 cap families, retain every edge
 
 ```math
-(n,u)=(12,7),
+A x_{\mathrm{next}}-Bx=Q
+```
+
+with positive integral source and target under
+
+```math
+1\le x,x_{\mathrm{next}}\le2{,}000{,}000,
 \qquad
+1\le\ell\le16.
+```
+
+Exact integer construction and exact directed-cycle search scan $2{,}000{,}000$
+states, find $472{,}222$ source states and $777{,}777$ edges, and find no
+directed cycle.
+
+**Boundary.** A cycle may use depth above $16$, a state above the box, or
+leave and re-enter the box. This is not global cap-edge acyclicity or CTF-C2.
+
+### CTF-E3 — Complete-language full-arc relaxation
+
+**Status: $[\mathrm E]$; exhaustive on a finite arc catalog and state box.**
+Contract every top-entrance-to-next-top-entrance interval from every CTF-E1
+bridge, deduplicate its exact $(A,B,Q)$ relation, and then freely combine the
+catalogued arc types on $1\le x\le2{,}000{,}000$. Free combination is a
+relaxation: paths need not remain on one row or arise from one bridge. Exact
+integer contraction and directed-cycle search give
+
+```math
+\begin{aligned}
+\#\{\text{arc occurrences}\}&=2{,}390{,}970,\\
+\#\{\text{distinct }(A,B,Q)\}&=1{,}080{,}226,\\
+\#\{\text{bounded graph edges}\}&=1{,}031{,}982,\\
+\#\{\text{source states}\}&=343{,}997,\\
+\#\{\text{directed cycles}\}&=0.
+\end{aligned}
+```
+
+**Boundary.** The arc catalog comes only from the ten CTF-E1 rows. New rows,
+larger states, or paths leaving and re-entering the box remain untested;
+global full-arc acyclicity and CTF-C2 remain open.
+
+### CTF-E4 — State-unbounded rank-one/rank-two arc exclusion
+
+**Status: $[\mathrm E]$; exhaustive on the finite CTF-E3 arc language.** The
+$1{,}080{,}226$ arc types form $24$ multiplier groups. Exact integer
+arithmetic tests every rank-one arc and every ordered pair. A rank-one circuit
+requires
+
+```math
+A-B>0,
+\qquad
+(A-B)\mid Q.
+```
+
+For two arcs it requires positive states solving
+
+```math
+A_1x_2-B_1x_1=Q_1,
+\qquad
+A_2x_1-B_2x_2=Q_2,
+```
+
+so in particular
+
+```math
+A_1A_2-B_1B_2>0,
+\qquad
+A_1A_2-B_1B_2\mid A_2Q_1+B_1Q_2.
+```
+
+All $24^2=576$ ordered multiplier-group pairs were tested; $475$ have
+positive determinant. There are zero rank-one and zero ordered rank-two
+positive integral circuits.
+
+**Boundary.** This state-unbounded exclusion still uses only the finite
+ten-row arc catalog. It says nothing about new arc types, rank at least three,
+or the vertical implication CTF-C1.
+
+### CTF-N1 — Relaxed adjacent-minimum certificate
+
+**Status: $[\mathrm N]$; exact negative certificate against a stronger local
+claim.** On row $(12,7)$,
+
+```math
 L_+=(0,0,0,1,0,1,0,0),
 \qquad
-L_-=(0,0,0,1,1,0,1,0).
+L_-=(0,0,0,1,1,0,1,0)
 ```
 
-*WU-E1--WU-E4, CBR-E2, PLC-E1, RT-E1--RT-E6, CTF-E1--CTF-E4, and CTF-N1
-by the displayed finite domains, exact arithmetic, exhaustive enumeration
-where stated, and the declared seeded samples only.*
-
-## 13. Disposition
+produce arc types for which
 
 ```math
-\begin{aligned}
-\mathcal O
-=\{&
-\text{positive absorption of the IA-R3.42 debt},
-\text{ nonconstant cycles of the IA-R3.28 map},
-\\
-&
-\text{general accepted height-two neutral cores},
-\mathrm{CTF\!-\!C1},
-\mathrm{CTF\!-\!C2},
-\\
-&
-\text{row-uniform closure of the IA-R4 interval hull},
-\text{ legal conformal generation in finite relation lattices}
-\}.
-\end{aligned}
-```
-
-```math
-\begin{aligned}
-\mathcal N
-=\{&
-\text{unconstrained direct-loss lower bounds},
-\text{ terminal floor plus a fixed basin},
-\\
-&
-\text{Mahler measure alone},
-\text{ coarse transported motifs},
-\text{ fixed-radius universal pins},
-\\
-&
-\text{legality or cap nesting without full obstruction zero},
-\text{ freely mixed adjacent-minimum exclusion}
-\}.
-\end{aligned}
-```
-
-```math
-[\mathrm H]\qquad
-\mathcal C_0\subseteq\mathcal C_1\subseteq\cdots\subseteq\mathcal C_r,
+32(155)-27(183)=19,
 \qquad
-\mathcal C_0=\varnothing
-\quad\text{may precede every test of a closure map on }\mathcal C_r.
-\tag{Wall Effect}
+8(175)-9(155)=5,
+\qquad
+183\ge155\le175.
 ```
 
-```math
-\text{Wall Effect}
-\centernot\Longrightarrow
-\text{an unbounded theorem}.
-```
+Thus a freely assembled relaxed two-edge path can have a local minimum at
+$155$.
+
+**Boundary.** The two arc types come from different bridges: they are not
+adjacent arcs of one bridge and do not form a directed circuit. The
+certificate therefore refutes only relaxed adjacent-minimum monotonicity, not
+CTF-C2.
+
+## 13. Open And Negative Disposition
+
+### Active open interfaces
+
+The open boundary consists of the following exact debts. None is available as
+a theorem premise.
+
+1. $[\mathrm O]$ **IA-R3.42 peel-debt absorption.** It remains open whether
+   the exact alternative in Section 9 holds. IA-R3.42 proves only the peel
+   identity, integrality of $U'$, and $b_t^J\in\{-2,-1,0,1\}$.
+
+2. $[\mathrm O]$ **IA-R3.28 finite-map rigidity.** The directed-cycle
+   implication is stated exactly in Section 9; IA-R3.28 proves only the state
+   update.
+
+3. $[\mathrm O]$ **Height-two neutral segments.** The classification
+   problem is stated exactly in Section 9. IA-R5.15f handles only two
+   internal sources, yielding $(1,1,3,-2)$ or its simultaneous sign reverse.
+
+4. $[\mathrm O]$ **CTF-C1 vertical cap descent.** The exact conjectural
+   implication is stated in CTF-C1. CTF-R1 gives the deletion and obstruction
+   identities, not the implication.
+
+5. $[\mathrm O]$ **CTF-C2 first-return circuit exclusion.** The exact
+   conjectural implication is stated in CTF-C2. CTF-R2 and CTF-R3 construct
+   and constrain the circuit but do not prove its global nonexistence.
+
+6. $[\mathrm O]$ **IA-R4 interval-hull closure.** It remains open whether
+   every remaining legal positive-circuit family satisfies, at some
+   controlled radius $b$, the sufficient inequality
+
+   ```math
+   \operatorname{gap}_0
+   +
+   \sum_i\operatorname{wt}_i\ell_i^{[b]}
+   >0.
+   ```
+
+   IA-R4.14--IA-R4.16 prove the interval residuals, coordinatewise lower hull,
+   and the resulting exclusion once this inequality holds; they supply no
+   row-uniform radius or universal verification of the inequality.
+
+7. $[\mathrm O]$ **Legal inverse theorem for finite relation lattices.** For a declared
+   finite exponent set $\mathcal E$, let
+
+   ```math
+   \mathcal L_{\mathcal E}
+   :=
+   \ker\left[
+   (c_\ell)_{\ell\in\mathcal E}
+   \longmapsto
+   \sum_{\ell\in\mathcal E}c_\ell\gamma^\ell
+   \pmod D
+   \right].
+   ```
+
+   Because $\mathcal E$ is finite, this kernel is a finite-rank integral
+   lattice and therefore has circuits and a Graver basis. What remains open
+   is whether a bridge-realizable relation
+   admits a conformal circuit decomposition whose summands all preserve
+   interval legality, endpoint order, cap normalization, and bridge
+   realizability. Ordinary lattice conformal generation preserves none of
+   those four conditions automatically.
+
+### Exact negative and insufficient mechanisms
+
+Each item below states only the weakest implication actually refuted by its
+certificate or finite panel.
+
+1. $[\mathrm N]$ **Unconstrained all-legal direct loss.** By CBR-R1, neither
+   CBR-R1.3 nor CBR-R1.4 admits an absolute positive lower-bound constant on
+   every nonzero legal bridge. The counterfamily is not integer-admissible,
+   so admissible-only and independently high-complexity bounds remain
+   unrefuted.
+
+2. $[\mathrm N]$ **Floor loss into a fixed basin.** The exact fixed-row minimum is
+
+   ```math
+   m_{\min}(n,u)
+   =
+   \frac{3^u-2^u}{2^n-3^u}.
+   ```
+
+   Along positive-$D$ near-critical rows with
+   $\varepsilon_{n,u}\to0^+$, this minimum is unbounded. Therefore minimizing
+   the word floor alone cannot place every row below one fixed positive basin
+   threshold. This does not refute a basin argument supplemented by an
+   arithmetic or localization restriction.
+
+3. $[\mathrm E]$ **Uniform Mahler-size continuation of the two-Knight screen.** The legal
+   two-interval polynomial family
+
+   ```math
+   Q_s(X)
+   :=
+   X^{16s}-X^{10s}+X^{6s}-X^{5s}+1
+   ```
+
+   has
+   $\mathcal M(Q_s)=1.90179579265795\ldots$ for every $s\ge1$. It therefore
+   exceeds the required uniform threshold
+   $\mathcal M(Q)<1.5777\ldots$ at arbitrarily large degrees. Thus the direct
+   Mahler-size continuation of the two-Knight resultant gate fails. This does not
+   exclude a row-specific factor, residue-field, or reciprocal-band argument.
+
+4. $[\mathrm E]$ **Coarse transported motifs as a selective screen.** By
+   RT-E3, the coarse-key intersection predicate holds for all $6{,}087$
+   conditioned survivors on $(485,306)$ and selects no proper subpopulation.
+   This sampled nonselectivity says nothing about all rows or fully decorated
+   motif tuples.
+
+5. $[\mathrm E]$ **Radius at most two for the low-height interval hull.** RT-E1 contains five
+   negative-base-gap records with $R_{\min}>1$, of which three have
+   $R_{\min}>2$ and one has $R_{\min}=6$. Hence radii one and two do not
+   exclude every negative record in that finite population. The panel does
+   not refute the existence of some larger universal radius.
+
+6. $[\mathrm E]$ **Legality or cap nesting without the full-zero premise.**
+   CTF-E1 finds no proper cap zero, so legality and cap nesting alone do not
+   imply the CTF-C1 conclusion. It also finds no full cap zero and therefore
+   does not test CTF-C1 itself.
+
+7. $[\mathrm N]$ **Freely mixed adjacent-minimum monotonicity.** CTF-N1
+   gives a relaxed two-edge interior minimum using arcs from different
+   $(12,7)$ bridges. They are not same-bridge adjacent and do not close a
+   circuit, so CTF-C2 remains unrefuted.
