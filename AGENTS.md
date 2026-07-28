@@ -109,18 +109,34 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   a precise computation and its intended falsification target; Codex must
   implement and rerun accepted probes reproducibly inside the repository.
 
-**`tnh-gen` (proof review)**
+**External GPT Pro theory handoff (current)**
 
-- Use explicit path: `../tnh-scholar/.venv/bin/tnh-gen`
-- Prompt dir: `--prompt-dir working_data/tnh_gen_prompts`; active proof prompt: `--prompt collatz_algebra_review`
-- Every input packet must be self-contained; do not assume the agent can see repo files, prior chat, or local shorthand.
-- A self-contained Collatz proof/review packet need not include the canonical
-  problem-space primer. Use
-  `working_data/tnh_gen_notes/tnh_gen_problem_space_primer_20260622.md` only
-  when its broader context is needed; do not append it mechanically to an
-  already self-contained focused packet.
-- Defaults: `--reasoning medium`; `--max-tokens 128000` for GPT-5.5; use `--reasoning high/max` only for important proof rounds.
-- For long calls: `--output-file working_data/*.md` + separate `.stdout.log`/`.stderr.log`; put the full command in a reusable `working_data/run_tnh_gen_TOPIC_DATE.zsh` script; launch detached with `screen`.
+- The current default is direct user submission to GPT Pro. Codex prepares a
+  dated prompt under the relevant research workspace's `prompts/` subfolder;
+  it does not submit the prompt or invoke an external model.
+- “Prepare,” “draft,” or “package” means create or update prompt artifacts
+  only. “Run,” “execute,” or “launch” means actually start a model or process,
+  or execute a shell command, and requires an explicit user request.
+- A handoff may be a standalone prompt or a compact task prompt supplied with
+  an explicitly named current state packet. The complete material supplied to
+  GPT Pro must define the current symbols and problem, exact proved imports
+  with hypotheses, open claims, known false routes, finite-data scope, and
+  relevant artifact references. It must not assume repository access, prior
+  chat, or local shorthand.
+- Prefer a compact task prompt plus the current canonical state packet when
+  that packet already supplies the needed context. Do not copy or edit the
+  canonical packet merely to package a handoff.
+- Do not create runner scripts, process logs, output placeholders, or detached
+  sessions for a direct prompt handoff.
+
+**`tnh-gen` (deprecated)**
+
+- The `tnh-gen` workflow is dormant. Do not invoke it or create `tnh-gen`
+  launch artifacts unless the user explicitly reactivates it for the named
+  task.
+- If reactivated, use `../tnh-scholar/.venv/bin/tnh-gen`, confirm the
+  then-current prompt and model settings, and follow the repository's
+  long-running-job rules.
 
 **Theory-agent / Codex coordination**
 
@@ -141,10 +157,11 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   Existing theorems may only be invoked under their proved hypotheses, while
   theory work may freely propose stronger statements or replacement
   architectures with new proof debts made explicit.
-- Theory-agent handoff packets must be self-contained.  Include current symbols
-  and problem definition, exact proved imports with hypotheses, open claims,
-  known false routes, finite-data scope, and links or embedded summaries for
-  the relevant raw artifacts.  Do not assume the theory agent can inspect the
+- The complete theory-agent handoff—prompt alone or prompt plus its explicitly
+  named state packet—must be self-contained. Include current symbols and
+  problem definition, exact proved imports with hypotheses, open claims, known
+  false routes, finite-data scope, and links or embedded summaries for the
+  relevant raw artifacts. Do not assume the theory agent can inspect the
   repository or reconstruct prior conversation.
 - Keep computation agnostic.  A probe answers a stated structural question and
   reports exact definitions, domain, outputs, and counterexamples; its report
@@ -157,11 +174,12 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 - Record each substantial theory-agent push as its own sequential work-ledger
   entry when it has historical or practical value.  Preserve the mathematical
   content compactly, label proved/conditional/conjectural claims, and preserve
-  its proposed research directions in the active work ledger.  The active work
-  ledger is the single complete handoff interface to the theory agent; it must
-  not require the agent to reconstruct unrecorded strategy from chat or from a
-  directions file.  Keep research recommendations out of results files.  Do
-  not put interpretive questions into a factual compute entry.
+  its proposed research directions in the active work ledger. The active work
+  ledger is the single complete persistent research record for later
+  handoffs; it must not require reconstruction of unrecorded strategy from
+  chat or from a directions file. Keep research recommendations out of
+  results files. Do not put interpretive questions into a factual compute
+  entry.
 - Do not update a canonical directions file merely because a theory-agent push
   proposes a promising route.  Record the route and its proof debts in the
   active work ledger first.  Promote it into current directions only after it
