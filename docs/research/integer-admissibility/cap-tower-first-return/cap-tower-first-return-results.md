@@ -4,7 +4,9 @@
 **Status:** Active proved-results layer with explicit conjectural boundary  
 **Scope:** Coprime cap descent and first-return geometry; weighted noncoprime energy  
 **Governing work ledger:** [`cap-tower-first-return-work.md`](cap-tower-first-return-work.md)  
-**Proof audit:** [`cap-tower-first-return-proof-audit.md`](cap-tower-first-return-proof-audit.md)
+**Initial proof audit:** [`cap-tower-first-return-proof-audit.md`](cap-tower-first-return-proof-audit.md)
+
+**IA-05 local theory audit:** [`ia05_local_theory_audit.md`](../../../../working_data/ia05_theory_push_20260727/ia05_local_theory_audit.md)
 
 This file follows
 [`docs/research/results-file-standard.md`](../../results-file-standard.md),
@@ -287,6 +289,52 @@ and cancel exactly. Thus pure top absorption is completely characterized by
 one top-layer obstruction class. The descent criterion itself is CTF-R1 with
 $k=0$.
 
+### CTF-R1d. Minimal-height coupled top-debt normal form
+
+**Status:** Proved.
+
+Under the CTF-R1a minimal-height hypotheses with $H>0$, the top indicator
+$e^{\mathrm{top}}=\operatorname{Cap}_0(L)$ satisfies
+
+```math
+D\nmid\operatorname{Char}_a(e^{\mathrm{top}}).
+```
+
+Consequently,
+
+```math
+[v^-]\ne0,
+\qquad
+[b^{\mathrm{top}}]\ne0,
+\qquad
+[v^-]+[b^{\mathrm{top}}]=0.
+```
+
+Neither of the separate systems
+
+```math
+\mathsf A_a^{\mathrm{br}}X=v^-,
+\qquad
+\mathsf A_a^{\mathrm{br}}Y=b^{\mathrm{top}}
+```
+
+has an integral solution, while their coupled sum has the explicit
+nonnegative integral solution
+
+```math
+\mathsf A_a^{\mathrm{br}}\eta'
+=v^-+b^{\mathrm{top}}.
+```
+
+Thus pure top absorption is unavailable on the minimal-height branch. Any
+top-peel closure there must control the coupled signed debt rather than
+replace it by a separate integral repayment.
+
+**Proof.** CTF-R1a with $k=0$ gives the displayed nondivisibility. CTF-R1c
+then gives the two nonzero opposite half-indicator classes. The cokernel
+criterion excludes the two separate integral systems, while CTF-R2 supplies
+the coupled solution $\eta'$. ∎
+
 ## CTF-R2. Top-peel sign localization and canonical cap pins
 
 **Status:** Proved conditional — in the binary increment strip
@@ -492,6 +540,246 @@ their sum is at most $z$. Each nonempty superlevel has at least one component,
 while the top level has exactly $m$ components; the two consequences follow.
 ∎
 
+### CTF-R3a. Extremal block and CRT hierarchy
+
+**Status:** Proved under the CTF-R3 hypotheses.
+
+Write the CTF-R3 circuit as
+
+```math
+A_ix_{i+1}-B_ix_i=q_i^{\mathrm{FR}}>0,
+\qquad
+A_i=2^{p_i},
+\qquad
+B_i=3^{d_i}.
+```
+
+For a consecutive block $I=[p,q)$, put
+
+```math
+A_I=\prod_{j=p}^{q-1}A_j,
+\qquad
+B_I=\prod_{j=p}^{q-1}B_j,
+```
+
+```math
+q_I
+=
+\sum_{j=p}^{q-1}
+\left(\prod_{\ell=p}^{j-1}A_\ell\right)
+q_j^{\mathrm{FR}}
+\left(\prod_{\ell=j+1}^{q-1}B_\ell\right).
+```
+
+Then
+
+```math
+A_Ix_q-B_Ix_p=q_I>0.
+```
+
+Choose $i_\star$ with $x_{i_\star}=\min_i x_i$. For every backward radius
+$1\le r\le m$, let
+$I_r^-=[i_\star-r,i_\star)$. Then
+
+```math
+A_{I_r^-}>B_{I_r^-},
+```
+
+```math
+x_{i_\star}
+\ge
+\left\lceil
+\frac{q_{I_r^-}}{A_{I_r^-}-B_{I_r^-}}
+\right\rceil,
+\qquad
+x_{i_\star}
+\equiv
+A_{I_r^-}^{-1}q_{I_r^-}
+\pmod{B_{I_r^-}}.
+```
+
+For every forward block
+$I_s^+=[i_\star,i_\star+s)$ satisfying
+$A_{I_s^+}>B_{I_s^+}$,
+
+```math
+x_{i_\star}
+\le
+\left\lfloor
+\frac{q_{I_s^+}}{A_{I_s^+}-B_{I_s^+}}
+\right\rfloor,
+\qquad
+x_{i_\star}
+\equiv
+-B_{I_s^+}^{-1}q_{I_s^+}
+\pmod{A_{I_s^+}}.
+```
+
+Such a forward block always exists: at $s=m$ its determinant is
+$2^n-3^u=D>0$. The backward and forward congruences determine one CRT class
+modulo
+
+```math
+B_{I_r^-}A_{I_s^+}.
+```
+
+Moreover,
+
+```math
+x_{i_\star}\in2\mathbb Z+1.
+```
+
+On the hypothetical positive-cycle branch with $n\ge505$, IA-R2.43 also
+gives $1\le x_{i_\star}<2^n$.
+
+**Proof.** Successive substitution gives the block identity, and every term
+in $q_I$ is positive. Since
+$x_{i_\star-r}\ge x_{i_\star}$,
+
+```math
+0<q_{I_r^-}
+\le
+(A_{I_r^-}-B_{I_r^-})x_{i_\star},
+```
+
+which proves backward supercriticality and the lower bound. Similarly,
+$x_{i_\star+s}\ge x_{i_\star}$ gives
+
+```math
+q_{I_s^+}
+\ge
+(A_{I_s^+}-B_{I_s^+})x_{i_\star},
+```
+
+and hence the upper bound on every supercritical forward block. Reduction of
+the two block equations modulo their ternary and dyadic endpoint products
+gives the congruences and CRT class.
+
+At a top entrance, $e_t^{\mathrm{top}}=0$ and
+$\nu_2(\eta_t)=1$, so
+$x_i=\eta'_t=\eta_t/2$ is odd. The final bound is the phasewise lift-zero
+conclusion of IA-R2.43. ∎
+
+The full-lap choices $r=m$ or $s=m$ recover
+$Dx_{i_\star}=q_{[i_\star,i_\star+m)}$ and are therefore tautological. The
+useful open consequence is a proper, controlled-radius nonintersection of
+the extremal interval and CRT class using same-bridge block sources.
+
+### CTF-R3b. Amplitude cap and proper-window dichotomy
+
+**Status:** Proved under the CTF-R3 hypotheses.
+
+Put
+
+```math
+\varepsilon_{n,u}=n-u\log_2 3,
+\qquad
+\alpha=2^{1/u},
+\qquad
+\vartheta=2^{\varepsilon_{n,u}/u}
+=\frac{2^{n/u}}3,
+```
+
+and define
+
+```math
+Y_{n,u,H}
+:=
+\frac{2^{H-1}}
+{3(\alpha-1)(\vartheta-1)}.
+```
+
+Every first-return entrance amplitude satisfies
+
+```math
+1\le x_i\le Y_{n,u,H}.
+```
+
+Consequently, for
+
+```math
+r_\star
+:=
+\max\left\{
+1,\
+1+\left\lfloor\log_6Y_{n,u,H}\right\rfloor
+\right\},
+```
+
+exactly one of the following structural alternatives holds:
+
+```math
+m\le2r_\star,
+```
+
+or every $x_i$ is uniquely determined by its proper same-bridge
+radius-$r_\star$ two-sided CRT window.
+
+If $\ell_i\ge1$ is the distance from entrance $i$ to its first positive
+repayment, then
+
+```math
+\ell_i
+\le
+\left\lfloor
+\log_4\left(\frac{3Y_{n,u,H}-1}{2}\right)
+\right\rfloor.
+```
+
+For an internal repayment, the denominator $2$ in this bound may be replaced
+by $5$.
+
+**Proof.** Let $r_t=tz\bmod u$ and
+$\lambda_t=\alpha^{-r_t}$. Since
+$r_{t+1}=r_t+z-ua_t$,
+
+```math
+\lambda_t2^{a_t+1}
+=2\alpha^z\lambda_{t+1}.
+```
+
+Thus every real vector $y$ satisfies the positive eigenfunctional identity
+
+```math
+\sum_t\lambda_t
+(\mathsf A_a^{\mathrm{br}}y)_t
+=
+3(\vartheta-1)
+\sum_t\lambda_ty_t.
+```
+
+Coprimality makes $(r_t)_t$ a permutation of
+$\{0,\ldots,u-1\}$, so
+
+```math
+\sum_t\lambda_t=\frac{\alpha}{2(\alpha-1)},
+\qquad
+\min_t\lambda_t=\frac\alpha2.
+```
+
+Apply the identity to
+$\mathsf A_a^{\mathrm{br}}\eta=v^{\mathrm{temp}}(L)$ and use
+$v_t^{\mathrm{temp}}(L)\le2^H$. It gives
+
+```math
+\eta_t
+\le
+\frac{2^H}
+{3(\alpha-1)(\vartheta-1)}.
+```
+
+Because $\eta'=(\eta-e^{\mathrm{top}})/2\le\eta/2$, the displayed bound for
+$x_i=\eta'_{t_i^{\mathrm{top}}}$ follows.
+
+The choice of $r_\star$ gives $6^{r_\star}>Y_{n,u,H}$. RT-R7.9 therefore
+pins each $x_i$ uniquely from its radius-$r_\star$ two-sided window. If
+$m>2r_\star$, that window is proper; otherwise the first alternative holds.
+
+Finally, the CTF-R2 pin factorizations give
+$3x_i-1\ge2\cdot4^{\ell_i}$ in every case and
+$3x_i-1\ge5\cdot4^{\ell_i}$ for an internal repayment. Substitute
+$x_i\le Y_{n,u,H}$ and take logarithms. ∎
+
 ## CTF-R4. Prefix-weighted noncoprime sheet energy
 
 **Status:** Proved.
@@ -589,9 +877,13 @@ here.
 | CTF-R1 | 2026-07-27 theory return, audited against canonical dense-repayment and cyclic-cokernel results |
 | CTF-R1a | CTF-R1, fixed-row coprimality, and CRF-F7 |
 | CTF-R1b | CTF-R1 source filtration plus odd determinant |
+| CTF-R1c | CTF-R1 top-cap criterion and the canonical top peel |
+| CTF-R1d | CTF-R1a and CTF-R1c |
 | CTF-R2 | Canonical top peel plus audited local recurrence |
 | CTF-R2a | CTF-R2 plus the independently proved closest-row word restrictions |
 | CTF-R3 | CTF-R2 plus the canonical shifted boundary ledger |
+| CTF-R3a | CTF-R3 block composition, extremality, and endpoint CRT |
+| CTF-R3b | CTF-R3, the positive mechanical eigenfunctional, and RT-R7.9 |
 | CTF-R4 | Canonical noncoprime sheet-energy identity plus pointwise divisibility |
 
 The byte-exact received source is

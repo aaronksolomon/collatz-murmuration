@@ -423,6 +423,98 @@ integral syzygies
 Q=A(Y)(Y^u-2)+B(Y)(Y^n-3).
 ```
 
+### RE-R4a — Axis collapse and the boxed Graver boundary
+
+**Status: Proved for every finite exponent set in the RE-R4 coprime
+quotient.**
+
+Write $e_s$ for the coordinate vector at $s\in S$. For every $s$,
+
+```math
+\boxed{
+\mathcal L_{n,u,S}\cap\mathbb Ze_s
+=D\mathbb Ze_s.}
+\tag{RE-R4a.1}
+```
+
+Consequently, no relation supported on at least two coordinates is
+support-minimal: $De_s$ is a nonzero relation on a proper subset of its
+support.
+
+This conclusion is independent of circuit convention. Under the
+lattice-primitive support-minimal convention, the only circuits are
+$\pm De_s$. Under the ambient-gcd convention, when $D>1$ the saturation is
+
+```math
+\operatorname{sat}(\mathcal L_{n,u,S})=\mathbb Z^S,
+```
+
+so the normalized axis vectors $\pm e_s$ lie in the saturation but not in
+$\mathcal L_{n,u,S}$; the modular lattice itself has no ambient-primitive
+support-minimal element. In neither convention is there a multi-support
+ordinary circuit to extract.
+
+For the conformal order $\sqsubseteq$, let
+$\mathcal G(\mathcal L_{n,u,S})$ be the Graver basis. Then
+
+```math
+\boxed{
+\mathcal G(\mathcal L_{n,u,S})
+=
+\{\pm De_s:s\in S\}
+\cup
+\mathcal G_{\mathrm{mix}},}
+\tag{RE-R4a.2}
+```
+
+where every $g\in\mathcal G_{\mathrm{mix}}$ satisfies
+
+```math
+|\operatorname{supp}g|\ge2,
+\qquad
+|g_s|<D
+\quad(s\in S).
+\tag{RE-R4a.3}
+```
+
+Every $c\in\mathcal L_{n,u,S}\setminus\{0\}$ decomposes conformally into
+Graver elements $g^{(j)}\sqsubseteq c$. Hence coordinate signs, support
+containment, and any coordinate box containing $c$ pass to the extracted
+atoms. If $|c_s|<D$ for every $s$, none of those atoms is an axis relation.
+
+On the positive cone, every
+$c\in\mathcal L_{n,u,S}\cap\mathbb N^S$ is a sum of minimal positive
+zero-sum vectors $h^{(j)}$, each obeying
+
+```math
+\sum_{s\in S}h_s^{(j)}\le D.
+\tag{RE-R4a.4}
+```
+
+**Proof.** Since $\gamma^s$ is a unit modulo $D$,
+$m\gamma^s\equiv0\pmod D$ exactly when $D\mid m$, proving
+(RE-R4a.1) and the support-minimal conclusions. The same axis relations show
+that the saturation is all of $\mathbb Z^S$.
+
+If a non-axis Graver element had $|g_s|\ge D$, then
+$\operatorname{sgn}(g_s)De_s\sqsubseteq g$ would be a proper nonzero
+conformal lattice element, contradicting Graver minimality. This proves
+(RE-R4a.2)--(RE-R4a.3). Repeatedly split any non-Graver relation into two
+nonzero conformal relations; the $\ell^1$ norm strictly decreases, so the
+process terminates in a conformal Graver decomposition.
+
+For a positive relation, repeatedly remove a minimal nonempty positive
+zero-sum subvector. In a minimal zero-sum sequence in
+$\mathbb Z/D\mathbb Z$, the proper partial sums are distinct; otherwise
+their difference is a proper zero-sum subsequence. There are only $D$
+residues, so its length is at most $D$, proving (RE-R4a.4). $\square$
+
+The preserved box data are not bridge legality. Cyclic endpoint order,
+canonical rooting, nested caps, least period, and bridge realizability are
+not conformally hereditary. A Hilbert-basis inverse would preserve them only
+after an additive homogeneous encoding of those conditions is proved; no
+such encoding is currently known.
+
 ## RE-R5 — Integral odd-phase elimination and weighted Green gauge
 
 **Status: Proved for every legal canonical bridge rooted at an odd step.**
@@ -712,7 +804,8 @@ immediately to $\mathbb Z/D\mathbb Z$.
 
 The audited master package leaves the following claims open:
 
-1. a legal circuit, Graver, Hilbert-basis, or sparse-syzygy inverse theorem;
+1. a legal Graver, Hilbert-basis, decorated-path, or sparse-syzygy inverse
+   theorem after an exact legality encoding;
 2. representative-level transfer of positivity, support, sign, or bounded
    carry complexity through the weighted bridge gauge;
 3. the noncoprime cyclotomic synthesis IA-F6;

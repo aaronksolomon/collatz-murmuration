@@ -27,6 +27,11 @@ The return also proposes a prefix-weighted strengthening of noncoprime sheet
 energy. That claim is audited here as a secondary interface to `IA-R3`; the
 workspace remains centered on cap towers and first-return contraction.
 
+The active program direction is
+[`IA Directions 05`](../directions/ia-directions-05.md). It makes primitive
+same-bridge first-return exclusion the lead coprime closure target while
+retaining vertical cap descent as an alternate open theorem.
+
 ## Documents
 
 - [`cap-tower-first-return-work.md`](./cap-tower-first-return-work.md) —
@@ -43,6 +48,8 @@ workspace remains centered on cap towers and first-return contraction.
   — standalone proved `CTF-R1`--`CTF-R4` results and conjectural boundary.
 - [`cap-tower-first-return-emp-results.md`](./cap-tower-first-return-emp-results.md)
   — durable exact finite cap-tower and first-return graph findings.
+- [`prompts/positive-closure-2026-07-27.md`](./prompts/positive-closure-2026-07-27.md)
+  — post-Packet-06 results and an open-ended GPT Pro theory task.
 - [`snapshots/README.md`](./snapshots/README.md) — byte-exact theory-return
   provenance.
 

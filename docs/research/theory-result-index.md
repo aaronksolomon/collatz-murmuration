@@ -223,6 +223,16 @@ Source:
   relation lattice $\ker\Phi_{n,u,S}$ or a bounded-support integral syzygy
   matrix; the theorem does not supply a legal conformal decomposition.
 
+- **Axis collapse and boxed Graver boundary (RE-R4a).** — *Proved for every
+  finite exponent set in the coprime quotient.* Each coordinate-axis
+  intersection is exactly $D\mathbb Ze_s$, so no multi-support modular
+  relation is support-minimal. Ordinary circuits are therefore axis-only
+  under the lattice-primitive convention and absent from the modular lattice
+  under the ambient-gcd convention. Non-axis Graver elements have every
+  coefficient strictly smaller than $D$ in absolute value; conformal Graver
+  extraction preserves signs, support containment, and coefficient boxes,
+  but not bridge legality, cap normalization, rooting, or endpoint order.
+
 - **Integral odd-phase elimination and weighted Green gauge (RE-R5).** —
   *Proved.*  Unimodular elimination of physical zero phases gives
 
@@ -380,6 +390,17 @@ Source:
   seam diverges within $O(\log u_0)$ phases, and full gluing is a deterministic
   finite partial map on the bounded lifted-cylinder states.
 
+- **Cyclewise lift constancy and fixed-slab reduction (RT-R14a).** — *Proved
+  in the fully glued positive lifted-cylinder state space.* The lift
+  coordinate is nonincreasing on every edge and therefore constant on every
+  directed cycle. Each cycle lies in one dyadic slab and reduces to a scalar
+  partial map $F_{\bar k}(R)=H-D_0\bar k$ with
+  $\bar k\le\lfloor(\mathsf V-4)/D_0\rfloor$. A fixed point is a
+  constant-block proper power; only cycles of length at least two inside a
+  fixed-lift map remain open. The exact wall sum and the sufficient
+  state-conditioned ranking predicate
+  $W(K)\ge-D_0\bar k$ are proved.
+
 - **Positive top-layer peel (RT-R15).** — *Proved identity under the CBR-R4
   positive dense repayment.*  Removing the top binary layer preserves
   nonnegative integrality and lowers the target height while adding a signed
@@ -390,9 +411,10 @@ Source:
 
 Source:
 [`ia-canonical-results.md`](integer-admissibility/ia-canonical-results.md).
-The source is an explicitly partial canonical draft; results outside its
-reviewed pilot and first four dependency waves remain authoritative in
-their existing results files pending the broader survey.
+The source is the complete nine-family integration of the 62 accepted live
+results from the frozen 311-result survey and named 2026-07-24 low-rank
+delta. Later RE/RT/CTF results remain authoritative in their source files
+until an explicit reconciliation.
 
 - **Cyclic transfer and obstruction (IA-R1).** — *Proved for nondegenerate
   cyclic dyadic--ternary circuits and their positive-$D$ Collatz row
@@ -458,6 +480,40 @@ their existing results files pending the broader survey.
   homogeneous two-chord coset criteria. Positivity, admissibility, and
   low-cardinality hypotheses remain confined to their declared branches.
 
+- **Direct row-floor bounds (IA-R7).** — *Proved and exact
+  computer-assisted proved on the displayed row and certificate domains.*
+  Fixed-length row floors decrease strictly with one-count, the mechanical
+  floor has an analytic lower envelope, and exact rational arithmetic proves
+  the $2^{71}$ row-floor bound through
+  $n=114{,}208{,}327{,}603$. The next semiconvergent is the exact endpoint
+  of this particular sufficient certificate, not a counterexample to the
+  desired row-floor inequality and not by itself a cycle exclusion.
+
+- **Boundary complexity and exclusion (IA-R8).** — *Proved on the displayed
+  coprime legal-bridge, unit-coefficient, singleton, and cap branches.*
+  Canonical Knight boundaries obey unit-free support-height complexity;
+  sparse unit repayment incurs exact arithmetic costs; large legal
+  singletons are excluded above the stated threshold; and the cap
+  $J=\{1,3\}$ is excluded on every coprime row by its exact cyclotomic
+  resultant. No reduction of arbitrary bridges to those excluded classes is
+  proved.
+
+- **External positive-cycle length bound (IA-R9).** — *Imported proved
+  theorem combined with imported computer-assisted proved verification.*
+  Hercher's odd-member theorem and Bařina's verified convergence range imply
+  that every nontrivial positive integer cycle has
+  $u>1.375\cdot10^{11}$ and $n>2.179\cdot10^{11}$. This is an external lower
+  bound, not a global cycle exclusion.
+
+Canonical historical companion:
+[`ia-canonical-historical-results.md`](integer-admissibility/ia-canonical-historical-results.md).
+It exposes complete bounded statements for the already indexed source codes
+CBR-R1, CBR-C2, CRF-R23, CRF-R30, and SP-R13. Their original index entries
+remain the single discovery records; historical provenance no longer
+excludes negative, closed, or reusable statements from the canonical bundle.
+The complete 47-plus-13 treatment is recorded in the linked Phase C
+classification rather than duplicated here.
+
 ### 1.2d Cap-tower first-return geometry
 
 Source:
@@ -485,6 +541,13 @@ Source:
   carry opposite half-indicator obstruction classes; the peel-debt Green
   response is coordinatewise negative.
 
+- **Minimal-height coupled top-debt normal form (CTF-R1d).** — *Proved on
+  the CTF-R1a minimal-height branch.* The top indicator has nonzero
+  obstruction, so neither the debt-free source nor the peel debt is
+  separately integrally repayable, although their sum has the explicit
+  nonnegative integral peeled response. Pure top absorption is therefore
+  unavailable on this branch.
+
 - **Top-peel sign localization and canonical cap pins (CTF-R2).** — *Proved
   in the binary increment strip.* The combined peel has isolated unit debts
   exactly at top entrances. Each is strictly over-repaid inside its top
@@ -504,6 +567,23 @@ Source:
   $q_i^{\mathrm{FR}}/B_i\ge1/9$. Its rank is the temporal top-component count,
   and the shifted-boundary coarea ledger gives
   $m_{\mathrm{top}}+H\le z+1$.
+
+- **Extremal block and CRT hierarchy (CTF-R3a).** — *Proved under the CTF-R3
+  hypotheses.* At a global minimum of any same-bridge first-return circuit,
+  every backward block is dyadic-supercritical and gives an exact lower
+  bound and ternary congruence. Every supercritical forward block gives an
+  upper bound and dyadic congruence; together they determine one CRT class.
+  The entrance amplitude is odd, and the phasewise lift-zero theorem adds
+  $x<2^n$ on its $n\ge505$ cycle branch.
+
+- **Amplitude cap and proper-window dichotomy (CTF-R3b).** — *Proved under
+  the CTF-R3 hypotheses.* A positive mechanical eigenfunctional bounds every
+  entrance amplitude by
+  $2^{H-1}/[3(2^{1/u}-1)(2^{\varepsilon_{n,u}/u}-1)]$. Consequently the
+  first-return rank is bounded by twice an explicit CRT radius, or every
+  entrance is uniquely pinned by a proper same-bridge window of that radius.
+  The same cap gives an explicit row- and height-dependent bound on the first
+  positive-repayment distance.
 
 - **Prefix-weighted noncoprime sheet energy (CTF-R4).** — *Proved in the
   cofactor-closed noncoprime sheet setting.* Pointwise dyadic divisibility of

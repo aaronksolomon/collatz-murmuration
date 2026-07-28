@@ -2189,9 +2189,135 @@ k'=
 ```
 
 Parity-cylinder uniqueness supplies at most one legal $K'$ with that residue.
-Hence (RT-R14.5) is a deterministic finite partial map.  The remaining
-noncoprime theorem is exclusion of its nontrivial directed cycles on rows
-surviving RT-R13.
+Hence (RT-R14.5) is a deterministic finite partial map. RT-R14a further
+stratifies its nontrivial directed-cycle problem by lift.
+
+### RT-R14a — Cyclewise lift constancy and fixed-slab reduction
+
+**Status: Proved in the RT-R14 fully glued positive state space.**
+
+Every edge of the lifted-cylinder map satisfies
+
+```math
+\boxed{k'\le k.}
+\tag{RT-R14a.1}
+```
+
+Consequently, the lift coordinate is constant on every directed cycle. If
+its common value is $\bar k$, each cycle edge reduces to
+
+```math
+\boxed{
+R(K')=H(K)-D_0\bar k,}
+\qquad
+D_0=\mathsf U-\mathsf V,
+\tag{RT-R14a.2}
+```
+
+and every block-boundary orbit value lies in the same dyadic slab:
+
+```math
+\boxed{
+x_j
+=R(K^{(j)})+\mathsf U\bar k
+\in
+[\mathsf U\bar k,\mathsf U(\bar k+1)).}
+\tag{RT-R14a.3}
+```
+
+The legal prefix $R(K')\equiv3\pmod4$ sharpens the cycle-compatible lift
+ceiling to
+
+```math
+\boxed{
+\bar k
+\le
+\left\lfloor
+\frac{\mathsf V-4}{D_0}
+\right\rfloor.}
+\tag{RT-R14a.4}
+```
+
+For each allowed $\bar k$, cylinder uniqueness therefore gives a scalar
+finite partial map on legal starts,
+
+```math
+F_{\bar k}(R(K))
+:=
+H(K)-D_0\bar k.
+\tag{RT-R14a.5}
+```
+
+A fixed point of $F_{\bar k}$ has $K'=K$ and yields a constant-block proper
+power. Hence the unresolved part of the noncoprime cycle problem is exactly
+the exclusion of directed cycles of length at least two inside the finitely
+many fixed-lift maps $F_{\bar k}$.
+
+If
+
+```math
+W(K):=R(K)-H(K),
+```
+
+then every fixed-lift edge obeys
+
+```math
+F_{\bar k}(R(K))-R(K)
+=-W(K)-D_0\bar k,
+\tag{RT-R14a.6}
+```
+
+and every length-$p$ directed cycle obeys
+
+```math
+\boxed{
+\sum_{j=0}^{p-1}W(K^{(j)})
+=-pD_0\bar k.}
+\tag{RT-R14a.7}
+```
+
+In particular, the state-conditioned inequality
+
+```math
+W(K)\ge-D_0\bar k
+\tag{RT-R14a.8}
+```
+
+on every compatible edge of a fixed-lift layer makes $R$ nonincreasing and
+forces every directed cycle in that layer to be a fixed point.
+
+**Proof.** From RT-R14.6 and $0\le H(K)<\mathsf V$,
+
+```math
+k'
+=
+\left\lfloor
+\frac{H(K)+\mathsf Vk}{\mathsf U}
+\right\rfloor
+\le k,
+```
+
+because
+
+```math
+H(K)+\mathsf Vk
+\le
+\mathsf V(k+1)-1
+<
+\mathsf U(k+1).
+```
+
+A nonincreasing integer coordinate must be constant around a directed cycle.
+Substitution of $k=k'=\bar k$ into RT-R14.5 gives (RT-R14a.2), while
+$0\le R(K)<\mathsf U$ gives the slab. Since
+$3\le R(K')=H(K)-D_0\bar k\le\mathsf V-1-D_0\bar k$,
+(RT-R14a.4) follows.
+
+Cylinder uniqueness proves the fixed-point statement. Equation
+(RT-R14a.6) is direct subtraction, and summing it around a directed cycle
+gives (RT-R14a.7). Under (RT-R14a.8), every edge weakly decreases $R$;
+cyclic closure forces equality on every edge and hence a fixed point.
+$\square$
 
 ## 16. RT-R15 — Positive Top-Layer Peel
 

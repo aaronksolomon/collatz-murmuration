@@ -285,3 +285,207 @@ The symbol extension is recorded in
 The received $R/H$, $W$, $\rho_\star$, $\Delta$, $\Lambda_M$, and
 $\kappa_{\mathrm{wall}}$ notation is not promoted. No canonical directions,
 debt matrix, state packet, or strategy summary is changed by this entry.
+
+## Entry 6: Post-Packet-06 Strategy Reconciliation And IA-05 Handoff
+
+**Status: completed 2026-07-27; strategy change, not a theorem promotion.**
+
+The user requested a broad program evaluation after the completed State
+Packet 06 review and accepted its central diagnosis: IA has a mature
+obstruction and reduction calculus, but lacks a legal-positive transverse
+closure theorem. The received and repository-proved coordinate systems do
+not need another formal equivalence; they need a coercive extraction,
+rigidity, or descent statement preserving positivity, endpoint order, cap
+normalization, and bridge realizability.
+
+The dated synthesis is preserved in
+[`ia-post-packet-06-strategy-reconciliation-2026-07-27.md`](../snapshots/ia-post-packet-06-strategy-reconciliation-2026-07-27.md),
+and the active working epoch is
+[`IA Directions 05`](../directions/ia-directions-05.md).
+
+The lead coprime route is now:
+
+```math
+\begin{aligned}
+\text{least-height admissible bridge}
+&\xRightarrow{\mathrm{CTF\text{-}R1a}}
+\text{cap-primitive tower}\\
+&\xRightarrow{\mathrm{CTF\text{-}R2,\ \mathrm{CTF\text{-}R3}}
+\text{positive first-return circuit}\\
+&\xRightarrow{\mathrm{CTF\text{-}C2}}
+\bot.
+\end{aligned}
+```
+
+CTF-C2, or an equivalent arbitrary-rank same-bridge acyclicity theorem, is
+the lead open implication. RT-R10 interval transfer and RT-R15 peel-debt
+control are its companion analytic mechanisms. CTF-C1 remains a valid
+alternate vertical-descent theorem, but CTF-E1 does not test it because the
+finite population contains no full obstruction zero. The IA-R3.28/RT-R14
+lifted-cylinder map remains the separate exact noncoprime closure branch.
+
+The strategy retains the phrase **pre-operator wall** only as a heuristic of
+antecedent attrition. For exact predicates,
+
+```math
+\Omega_0=\Omega,
+\qquad
+\Omega_j=\{x\in\Omega_{j-1}:P_j(x)\},
+```
+
+the observed wall condition is
+
+```math
+|\Omega_{j-1}|>0,
+\qquad
+|\Omega_j|=0.
+```
+
+This does not support a downstream implication on $\Omega_j$, which is then
+vacuous. It may identify a stronger upstream theorem only after a proved
+coverage map and necessity predicate connect the filtration to hypothetical
+admissibility. This heuristic is distinct from the selected-root normalized
+closure error $\mathfrak e_0(L)$; the wall-assessment alias
+$W(L)=r(L)-h(L)=\mathfrak e_0(L)$ remains theorem-local.
+
+The next substantial theory request must be self-contained and centered on
+arbitrary-rank same-bridge first-return exclusion. It must include
+CTF-R1a--CTF-R3, CTF-N1, the exact CTF-E2--CTF-E4 evidence boundaries, and
+the RT-R10 interval hull. The requested output is an exact ranking or
+acyclicity proof, or a sharply stated minimal obstruction to one. No new
+probe is authorized until that return supplies a theorem predicate and
+falsification witness.
+
+## Entry 7: IA-05 Local Theory Push And External Handoff
+
+**Status: local noncomputational round completed 2026-07-27; external
+high-reasoning packet prepared for manual launch but not launched by Codex.**
+
+Three independent local theory passes examined cap-tower first return,
+top-peel/interval transfer, and transverse plus noncoprime extraction. Their
+audited synthesis is
+[`ia05_local_theory_audit.md`](../../../../working_data/ia05_theory_push_20260727/ia05_local_theory_audit.md).
+The self-contained external input and manual run instructions are in
+[`ia05_theory_push_summary.md`](../../../../working_data/ia05_theory_push_20260727/ia05_theory_push_summary.md).
+No computation or data generation was performed.
+
+Five exact results were promoted after sign, scope, and overlap checks:
+
+1. **CTF-R1d** combines CTF-R1a with CTF-R1c. A minimal-height candidate has
+   nonzero top-cap class, so neither $v^-$ nor $b^{\mathrm{top}}$ is
+   separately integrally repayable; only their coupled source has the peeled
+   solution $\eta'$. Pure top absorption is unavailable on the branch that
+   must be excluded.
+2. **CTF-R3a** extends the audited adjacent-minimum condition to every
+   backward and forward block. At a global minimum, all backward blocks are
+   dyadic-supercritical and give exact lower bounds and ternary pins; every
+   supercritical forward block gives an upper bound and dyadic pin. The two
+   sides determine one same-bridge CRT class.
+3. **CTF-R3b** uses the positive mechanical eigenfunctional to bound every
+   entrance amplitude by
+
+   ```math
+   Y_{n,u,H}
+   =
+   \frac{2^{H-1}}
+   {3(2^{1/u}-1)(2^{\varepsilon_{n,u}/u}-1)}.
+   ```
+
+   Hence the first-return rank is bounded by twice an explicit radius, or
+   every entrance is pinned by a proper same-bridge window. The same bound
+   controls the first positive-repayment distance.
+4. **RE-R4a** proves that the unaugmented modular relation lattice has no
+   multi-support support-minimal relation. Ordinary circuits collapse to
+   axes; only boxed Graver, positive Hilbert, or a future decorated-path
+   language can carry nontrivial transverse information.
+5. **RT-R14a** proves that the lift coordinate is nonincreasing on every
+   lifted-cylinder edge and constant on every directed cycle. Each
+   noncoprime cycle lies in one dyadic slab and reduces to a fixed-lift scalar
+   map $F_{\bar k}(R)=H-D_0\bar k$. Fixed points are constant-block proper
+   powers; only higher cycles within a fixed layer remain.
+
+The repeated-full-lap RT-R10 certificate for the debt-free response was
+proved but not promoted as closure. It detects nonintegrality at an explicit
+row- and height-dependent radius, yet it is a global restatement of the
+existing cokernel obstruction and says nothing against the actual coupled
+peeled solution. Likewise, every abstract positive affine first-return
+system with $\prod A_i>\prod B_i$ has a unique positive real circuit, so
+Archimedean positivity, product imbalance, and logarithmic closure alone
+cannot prove CTF-C2.
+
+The strongest remaining coprime target is now a precise connector:
+
+```math
+[\operatorname{Cap}_k(L)]\ne0
+\quad(k<H)
+\Longrightarrow
+\text{a restriction on an extremal CTF-R3a block source or CRT class}.
+```
+
+Combined with CTF-R3b, the desired conclusion is a proper controlled-radius
+interval--CRT nonintersection, or a reduction to bounded first-return rank.
+This is where vertical cap primitivity must constrain horizontal
+first-return geometry. The isolated noncoprime target is a within-layer
+ranking for $F_{\bar k}$, with
+$W(K)\ge-D_0\bar k$ the first exact sufficient predicate.
+
+One returned draft reversed the before/after coefficient products in block
+composition. The promoted CTF-R3a formula uses the audited orientation
+
+```math
+q_{[p,q)}
+=
+\sum_{j=p}^{q-1}
+\left(\prod_{\ell=p}^{j-1}A_\ell\right)
+q_j
+\left(\prod_{\ell=j+1}^{q-1}B_\ell\right).
+```
+
+The full-lap extremal specialization is also recorded explicitly as
+tautological rather than counted as a short-radius exclusion. The phase bound
+$x_i<2^n$ is retained only in the IA-R2.43 $n\ge505$ cycle scope.
+
+This entry changes the governing results files and theory result index only.
+It does not reconcile IA Directions 05, the canonical conjecture registry,
+the active debt table, a state packet, or navigation. In a future explicit
+reconciliation, IA-CJ7 should retire ordinary circuit extraction, IA-CJ4
+should import the fixed-lift reduction, and the peel debt should be stated as
+necessarily coupled on the minimal-height branch.
+
+## Entry 8: Direct GPT Pro Handoff Workflow Correction
+
+**Status: completed 2026-07-27; workflow correction only.**
+
+The user clarified that the intended external theory workflow is direct
+submission of a copy-ready prompt to GPT Pro, not execution of a local shell
+runner. The `tnh-gen` workflow is currently deprecated and may be reactivated
+only by an explicit later request.
+
+The current prompt is now
+[`ia05-legal-positive-closure-theory-prompt-2026-07-27.md`](./prompts/ia05-legal-positive-closure-theory-prompt-2026-07-27.md).
+It is usable either as a standalone focused packet or after
+[`ia-state-packet-06.md`](../state-packets/ia-state-packet-06.md) for broader
+historical context. The prompt declares that its explicit CTF-R1d,
+CTF-R3a, CTF-R3b, RE-R4a, and RT-R14a updates are later than Packet 06.
+
+The obsolete IA-05 shell runner was removed, and its command-oriented summary
+was replaced by a relocation note. No external model was invoked and no
+external theory return is recorded by this entry. The mathematical audit and
+promotions in Entry 7 are unchanged.
+
+`AGENTS.md` now makes user-run GPT Pro prompts under workspace-local
+`prompts/` directories the default, distinguishes file preparation from
+actual execution, and marks `tnh-gen` dormant.
+
+## Entry 9: State-Packet Companion Prompt Simplification
+
+**Status: completed 2026-07-27; workflow refinement only.**
+
+The external theory prompt was simplified on the understanding that State
+Packet 06 will always be supplied first. The current prompt is
+[`positive-closure-2026-07-27.md`](./prompts/positive-closure-2026-07-27.md).
+It contains only the five proved post-Packet updates recorded in Entry 7 and
+one open-ended task paragraph. The redundant standalone definitions,
+derivations, empirical boundary, and output-format constraints were removed.
+Simple calculations and small tests remain permitted; only complex
+computation and large-scale search are excluded.
