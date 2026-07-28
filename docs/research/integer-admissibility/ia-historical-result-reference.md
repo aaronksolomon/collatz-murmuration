@@ -1,27 +1,27 @@
 # Integer Admissibility Historical Result Reference
 
-Date: 2026-07-24
+Date: 2026-07-27
 
-Status: active historical-reference register; thirteen source-level entries
-through Wave 28 plus the 47-result semantic `IAH` family route
+Status: provenance register for thirteen source-level entries, reconciled with
+the complete 60-result Phase C multi-axis classification
 
-This file lists verified results deliberately removed from the live canonical
-IA theorem set because they are useful only as historical or diagnostic
-reference. Such entries retain their original source result codes and links.
-They are not canonical theorem dependencies.
+This file records the thirteen results that were routed outside the frozen
+live-spine topology at source level. Historical origin is now provenance
+metadata, not a conclusion that a result is mathematically unimportant,
+symbol-ineligible, or unavailable to theorem-facing documents.
 
-The later binary family-role decision routes seven complete semantic families
-containing 47 further addressable results out of the live symbol and numbering
-pass. Their authoritative grouping is
-[`iah-family-register.md`](./canonical-results-consolidation/iah-family-register.md).
-Those results retain their original source labels; numeric `IAH-R*` labels are
-deferred.
+Together with the 47 semantic-family rows in
+[`iah-family-register.md`](./canonical-results-consolidation/iah-family-register.md),
+these entries are classified row by row in
+[`canonical-historical-classification.md`](./canonical-results-consolidation/canonical-historical-classification.md).
+All retain their globally unique source codes; no duplicate numeric `IAH-R*`
+namespace is needed.
 
-A live verified result does not belong here merely because it is expressed in
-an older formalism. If its complete statement is neither absorbed nor a
-proved corollary of a canonical IA theorem, it must receive its own stable
-`IA-R*` result code in
-[`ia-canonical-results.md`](./ia-canonical-results.md).
+Canonical treatment is independent of this register. Five direction-shaping
+statements now have full canonical exposure in
+[`ia-canonical-historical-results.md`](./ia-canonical-historical-results.md);
+other entries remain source-linked summaries or provenance-only records under
+their exact classification.
 
 ## Verified Historical And Diagnostic Results
 
@@ -41,6 +41,7 @@ proved corollary of a canonical IA theorem, it must receive its own stable
 | L2-R16 | Operational reflected-minimizer identity on the tested parent-anchor panels | Circular proof target superseded by L2-R21's noncircular reflected-boundary formulation; retained only as pattern provenance | [ABC Layer 2 results](./abc/layer2/abc-layer2-results.md#l2-r16--reflected-minimizer-law--theorem-target) |
 | L2-R18 | Proved pairwise interval-cocycle identity and minimizer equivalence | Valid all-phase comparison route superseded by the smaller valley/run-skeleton compression L2-R19--L2-R24 | [ABC Layer 2 results](./abc/layer2/abc-layer2-results.md#l2-r18--pairwise-interval-cocycle-comparison) |
 
-These results remain proved at their exact finite scopes and remain indexed in
-the repository theory-result index. Historical routing changes only their
-role in the live IA canonical dependency graph.
+The exact status axis distinguishes imported, proved, computer-assisted,
+superseded-role, mixed, and non-theorem provenance entries. In particular,
+this register does not promote empirical observations into theorem
+dependencies or treat workflow-only `L0.4` as an independent theorem.
