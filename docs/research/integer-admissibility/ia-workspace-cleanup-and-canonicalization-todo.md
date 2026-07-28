@@ -2,8 +2,7 @@
 
 Added 2026-07-27.
 
-Status: survey and Phases A--D complete; Phase E artifact classification and
-cleanup next; no cleanup move or deletion executed
+Status: survey and Phases A--E complete; Phase F navigation rebuild next
 
 ## 1. Purpose
 
@@ -45,7 +44,7 @@ At the Phase A baseline, the canonical surfaces disagreed:
 | [`IA Directions 05`](./directions/ia-directions-05.md) and [`State Packet 06`](./state-packets/ia-state-packet-06.md) | Treat `IA-R1`--`IA-R9` as the canonical consolidation. | Current handoff and strategy documents are ahead of the canonical theorem file and theory index. |
 | [`ia-canonical-symbol-glossary.md`](./ia-canonical-symbol-glossary.md) | Covers the 62 results classified as live and explicitly excludes all 47 `IAH` results. | Direction-shaping historical and negative families have no canonical symbol treatment. |
 | [`iah-family-register.md`](./canonical-results-consolidation/iah-family-register.md) | Routes seven complete families out of canonical symbols, numbering, and the live dependency graph. | “Historical” was used as a binary exclusion category rather than as provenance metadata independent of mathematical value. |
-| [`ia-canonical-results-consolidation-todo.md`](./ia-canonical-results-consolidation-todo.md) | Still has 55 unchecked items, including integration and final-status work, and contains IA-04-era gates. | It is both unfinished and stale as an active execution plan. |
+| [`ia-canonical-results-consolidation-todo.md`](./archive/phase-e/completed-process/ia-canonical-results-consolidation-todo.md) | Still has 55 unchecked items, including integration and final-status work, and contains IA-04-era gates. | It is both unfinished and stale as an active execution plan. |
 
 Phase B resolved this mismatch by deterministically integrating all nine
 comparison-audited families, synchronizing the theorem index, provenance and
@@ -110,14 +109,14 @@ one broad move.
 
 The following require explicit disposition:
 
-- [`terminology-cleanup.md`](./terminology-cleanup.md) still calls itself the
+- [`terminology-cleanup.md`](./archive/phase-e/completed-process/terminology-cleanup.md) still calls itself the
   active symbol baseline, predates the canonical glossary, and includes
   symbol decisions that conflict with the later canonical consolidation.
 - [`result-namespace-normalization-todo.md`](./result-namespace-normalization-todo.md)
   has two deferred decisions but remains on the main IA navigation surface.
-- [`wall-unification-todo.md`](./wall-unification/wall-unification-todo.md)
+- [`wall-unification-todo.md`](./wall-unification/archive/wall-unification-todo.md)
   has 24 unchecked items from an older program stage.
-- [`resonant-transfer-compute-todo.md`](./resonant-transfer/resonant-transfer-compute-todo.md)
+- [`resonant-transfer-compute-todo.md`](./resonant-transfer/archive/resonant-transfer-compute-todo.md)
   has 32 unchecked items and still describes itself against IA-04.
 - completed audit TODOs remain beside live results, including the CTF audit,
   Packet 06 repair/context audits, and most of the canonical symbol review.
@@ -293,7 +292,7 @@ that decision must be recorded result by result.
   admitted persistent object, while leaving theorem-local and genuinely
   source-local symbols local.
 - [x] Added 2026-07-27 — Reconcile
-  [`terminology-cleanup.md`](./terminology-cleanup.md) against the completed
+  [`terminology-cleanup.md`](./archive/phase-e/completed-process/terminology-cleanup.md) against the completed
   glossary; close it as a Phase E archive candidate after migrating still-valid
   unresolved items and documenting superseded decisions. No Phase D move is
   authorized by this TODO's no-move gate.
@@ -303,60 +302,60 @@ that decision must be recorded result by result.
 
 ### Phase E — Classify and clean workspace artifacts
 
-- [ ] Added 2026-07-28 — Retire
-  [`ia-canonical-conjectures.md`](./ia-canonical-conjectures.md) as a current
+- [x] Added 2026-07-28 — Retire
+  `ia-canonical-conjectures.md` as a current
   authority. Move the exact statements and dispositions of `IA-CJ1`--`IA-CJ7`
   into a dedicated Direction 05 section: map live claims to their governing
   `IA-05/D*` debts and retain discarded, demoted, or superseded claims with
   the exact rationale that prevents their reuse.
-- [ ] Added 2026-07-28 — In that Direction 05 migration, explicitly reconcile
+- [x] Added 2026-07-28 — In that Direction 05 migration, explicitly reconcile
   `IA-CJ4` with `IA-05/D4`, `IA-CJ5` with `IA-05/D5`, `IA-CJ6` with
   `IA-05/D2`, and `IA-CJ7` with `IA-05/D1`. Classify `IA-CJ1`--`IA-CJ3`
   individually as live, demoted, or discarded under the current cap-tower,
   interval-transfer, peel-debt, and candidate-universe program, preserving
   their hypotheses and failure rationale.
-- [ ] Added 2026-07-28 — Replace current README, provenance, family guidance,
+- [x] Added 2026-07-28 — Replace current README, provenance, family guidance,
   generated-crosswalk, and navigation references to `IA-CJ*` with Direction
   05 debt/disposition anchors. Historical disposition CSVs and append-only
   ledgers may retain legacy `IA-CJ*` tokens as provenance, but must not point
   to a missing current registry.
-- [ ] Added 2026-07-28 — After the Direction 05 migration and link audit,
+- [x] Added 2026-07-28 — After the Direction 05 migration and link audit,
   remove `ia-canonical-conjectures.md` rather than create a separate archive
   copy. Git history, the Direction 05 disposition section, and frozen process
   provenance together preserve the legacy statements. Do not remove the file
   before every unique statement and inbound link has a verified successor.
-- [ ] Added 2026-07-27 — Preserve stable paths for governing documents and
+- [x] Added 2026-07-27 — Preserve stable paths for governing documents and
   every source result/proof file still used by canonical provenance.
-- [ ] Added 2026-07-27 — In `state-packets/`, keep Packet 06 and provenance
+- [x] Added 2026-07-27 — In `state-packets/`, keep Packet 06 and provenance
   06 primary; propose an archive location for Packets 02--04 and their
   provenance, the abandoned Packet 05 pair, the predecessor result packet,
   and the completed Packet 06 repair/context/compactness/survey records.
-- [ ] Added 2026-07-27 — In
+- [x] Added 2026-07-27 — In
   `canonical-results-consolidation/`, separate durable authorities
   (crosswalk, final topology, numbering, symbol coverage, and final family
   proofs) from process provenance (pilot, waves, bands, review TODOs, and
   append-only construction ledgers); archive process provenance only after
   the final canonical bundle validates.
-- [ ] Added 2026-07-27 — Keep canonical family drafts until the integrated
+- [x] Added 2026-07-27 — Keep canonical family drafts until the integrated
   theorem file has a proof-equivalent comparison checksum or other explicit
   verification; then decide whether to archive or remove each draft.
-- [ ] Added 2026-07-27 — Mark SP, ABC, WU, RBN, PLC, WFE, CBR, CRF, and RE
+- [x] Added 2026-07-27 — Mark SP, ABC, WU, RBN, PLC, WFE, CBR, CRF, and RE
   workspaces accurately as active, retained source, or frozen source.
   Preserve their result files even when their old work plans are archived.
-- [ ] Added 2026-07-27 — For the AB obstruction workspace, keep the canonical
+- [x] Added 2026-07-27 — For the AB obstruction workspace, keep the canonical
   narrow proof and source results; archive or remove V1/formal-draft
   duplicates only after a line-level unique-content and inbound-reference
   audit.
-- [ ] Added 2026-07-27 — Keep the V1 manuscript as a frozen proof-
+- [x] Added 2026-07-27 — Keep the V1 manuscript as a frozen proof-
   development source for V2. Reduce primary navigation clutter by labeling
   its status, not by moving it while V2 links to it.
-- [ ] Added 2026-07-27 — Move completed or superseded local TODOs and compute
+- [x] Added 2026-07-27 — Move completed or superseded local TODOs and compute
   plans to module-local archives after transferring every current item to
   Direction 05, this TODO, or the correct active work ledger.
-- [ ] Added 2026-07-27 — Review ignored `.DS_Store`, `__pycache__`, and
+- [x] Added 2026-07-27 — Review ignored `.DS_Store`, `__pycache__`, and
   reproducible PDFs separately from tracked research artifacts. Request
   explicit approval before removing any generated-looking file.
-- [ ] Added 2026-07-27 — Prefer removal to archival duplication only for a
+- [x] Added 2026-07-27 — Prefer removal to archival duplication only for a
   file proven to have no unique content, no live inbound reference, no
   required provenance role, and an adequate history or reproducible source.
 

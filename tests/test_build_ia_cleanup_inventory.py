@@ -41,8 +41,30 @@ def test_artifact_dispositions_preserve_current_and_source_surfaces() -> None:
         rows["canonical-results-consolidation/canonical-historical-symbol-translation.md"].proposed_disposition
         == "keep-source"
     )
-    assert rows["state-packets/ia-state-packet-05.md"].proposed_disposition == "archive-candidate"
-    assert rows["state-packets/ia-state-packet-05.md"].approval_required == "yes"
+    archived_packet = (
+        "state-packets/archive/pre-06-and-packet-06-process/ia-state-packet-05.md"
+    )
+    assert rows[archived_packet].proposed_disposition == "keep-archive"
+    assert rows[archived_packet].approval_required == "no"
+    assert (
+        rows["canonical-results-consolidation/family-drafts/ia-r1-cyclic-transfer-and-obstruction-results.md"]
+        .proposed_disposition
+        == "keep-source"
+    )
+    assert (
+        rows["archive/phase-e/completed-process/terminology-cleanup.md"].proposed_disposition
+        == "keep-archive"
+    )
+    assert (
+        rows["archive/phase-e/root-prompts-pre-direction-05/ia-pin-theory-prompt-2026-07-21.txt"]
+        .proposed_disposition
+        == "keep-archive"
+    )
+    assert rows["result-namespace-normalization-todo.md"].proposed_disposition == "review"
+    assert {row.path for row in rows.values() if row.proposed_disposition == "review"} == {
+        "manuscript/manuscript-draft.pdf",
+        "result-namespace-normalization-todo.md",
+    }
 
 
 def test_result_delta_exactly_recovers_canonical_and_source_delta_populations() -> None:

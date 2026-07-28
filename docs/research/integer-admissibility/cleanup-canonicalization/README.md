@@ -19,7 +19,10 @@ The generated inventories are:
 - `phase-a-baseline.md` — starting commit, dirty worktree, counts, and the
   non-blocking delta policy; and
 - `phase-a-proposed-manifest.md` — proposed keep/archive/remove/review
-  classifications only.
+  classifications only; and
+- `phase-e-artifact-disposition.md` — executed governance cleanup, final
+  retention decisions, duplicate audit, and approval-gated archive/removal
+  batches.
 
 Regenerate them with:
 

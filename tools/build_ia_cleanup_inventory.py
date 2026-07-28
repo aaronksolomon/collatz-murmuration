@@ -66,10 +66,10 @@ CURRENT_PATHS = {
     "directions/ia-directions-05.md",
     "state-packets/ia-state-packet-06.md",
     "state-packets/ia-state-provenance-06.md",
+    "state-packets/README.md",
     "ia-canonical-results.md",
     "ia-canonical-historical-results.md",
     "ia-canonical-results-provenance.md",
-    "ia-canonical-conjectures.md",
     "ia-canonical-symbol-glossary.md",
     "ia-workspace-cleanup-and-canonicalization-todo.md",
 }
@@ -77,6 +77,7 @@ CURRENT_PATHS = {
 PACKET06_PRIORITY = {"CBR-R1", "CBR-C2", "CRF-R23", "CRF-R30", "SP-R13"}
 
 CANONICAL_DURABLE_PATHS = {
+    "canonical-results-consolidation/README.md",
     "canonical-results-consolidation/canonical-child-topology.csv",
     "canonical-results-consolidation/canonical-family-dag-and-topology.md",
     "canonical-results-consolidation/canonical-family-dependencies.csv",
@@ -92,6 +93,32 @@ CANONICAL_DURABLE_PATHS = {
     "canonical-results-consolidation/iah-family-register.md",
     "canonical-results-consolidation/stable-result-inventory-report.md",
     "canonical-results-consolidation/stable-result-inventory.csv",
+    "ia-historical-result-reference.md",
+    "integer-supply-attrition-survey.md",
+}
+
+SOURCE_WORKSPACE_PREFIXES = {
+    "ab-mechanical-obstruction-proof",
+    "abc",
+    "central-bridge",
+    "constrained-rho-families",
+    "manuscript",
+    "manuscript-v2",
+    "prime-local-coordination",
+    "reciprocal-band-norm",
+    "resonant-extension",
+    "selector-phase",
+    "wall-unification",
+    "word-floor-exclusion",
+}
+
+EXPLICIT_ARCHIVE_CANDIDATES = {
+    "cap-tower-first-return/cap-tower-first-return-symbol-audit.md",
+    "ia-canonical-results-consolidation-todo.md",
+    "resonant-transfer/resonant-transfer-compute-todo.md",
+    "resonant-transfer/resonant-transfer-data-plan.md",
+    "terminology-cleanup.md",
+    "wall-unification/wall-unification-todo.md",
 }
 
 
@@ -258,7 +285,7 @@ def structural_disposition(
             "no",
             "Current direction, state, canonical, navigation, or cleanup authority.",
         )
-    if rel.startswith("archive/"):
+    if rel.startswith("archive/") or "/archive/" in rel:
         return (
             "existing-archive",
             "provenance",
@@ -281,6 +308,22 @@ def structural_disposition(
             "keep-source",
             "no",
             "Durable topology, numbering, coverage, inventory, or provenance authority.",
+        )
+    if rel.startswith("canonical-results-consolidation/family-drafts/"):
+        return (
+            "canonical-build-input",
+            "source-provenance",
+            "keep-source",
+            "no",
+            "Deterministic proof-equivalent inputs for the integrated canonical results file.",
+        )
+    if rel in EXPLICIT_ARCHIVE_CANDIDATES or rel.startswith("prompts/"):
+        return (
+            "completed-or-superseded-process",
+            "provenance",
+            "archive-candidate",
+            "yes",
+            "Completed audit, superseded plan, or inactive root prompt retained for archival provenance.",
         )
     return None
 
@@ -351,10 +394,7 @@ def artifact_disposition(
     path_disposition = structural_disposition(rel, kind) or state_packet_disposition(rel)
     if path_disposition:
         return path_disposition
-    if rel.startswith("canonical-results-consolidation/") and kind not in {
-        "results",
-        "provenance",
-    }:
+    if rel.startswith("canonical-results-consolidation/"):
         return (
             "canonicalization-process",
             "review-required",
@@ -374,6 +414,14 @@ def artifact_disposition(
             "keep-live",
             "no",
             "Active CTF/RT theorem or ledger surface under Direction 05.",
+        )
+    if rel.startswith(("cap-tower-first-return/", "resonant-transfer/")):
+        return (
+            "direction05-module-provenance",
+            "provenance",
+            "keep-source",
+            "no",
+            "Prompt, snapshot, or supporting provenance for an active Direction 05 module.",
         )
     if kind in {"results", "proof", "empirical-results"}:
         return (
@@ -406,6 +454,34 @@ def artifact_disposition(
             "archive-candidate",
             "yes",
             "Completed or superseded process tracker.",
+        )
+    if relative.parts[0] in SOURCE_WORKSPACE_PREFIXES:
+        role = (
+            "frozen-source-workspace"
+            if relative.parts[0]
+            in {
+                "ab-mechanical-obstruction-proof",
+                "abc",
+                "manuscript",
+                "selector-phase",
+                "word-floor-exclusion",
+            }
+            else "retained-source-workspace"
+        )
+        return (
+            role,
+            "source-provenance",
+            "keep-source",
+            "no",
+            "Retained theorem, proof-development, manuscript, snapshot, or module provenance.",
+        )
+    if rel.startswith("snapshots/"):
+        return (
+            "strategy-snapshot",
+            "provenance",
+            "keep-source",
+            "no",
+            "Dated strategy snapshot retained at its stable source path.",
         )
     return (
         "unclassified-research",
