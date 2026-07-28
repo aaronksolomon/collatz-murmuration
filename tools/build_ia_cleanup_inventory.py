@@ -86,6 +86,8 @@ CANONICAL_DURABLE_PATHS = {
     "canonical-results-consolidation/canonical-live-symbol-coverage.md",
     "canonical-results-consolidation/canonical-historical-classification.csv",
     "canonical-results-consolidation/canonical-historical-classification.md",
+    "canonical-results-consolidation/canonical-historical-symbol-translation.csv",
+    "canonical-results-consolidation/canonical-historical-symbol-translation.md",
     "canonical-results-consolidation/canonical-provenance-crosswalk.md",
     "canonical-results-consolidation/iah-family-register.md",
     "canonical-results-consolidation/stable-result-inventory-report.md",
@@ -627,7 +629,7 @@ def apply_phase_c_classification(
     classification: dict[str, dict[str, str]],
     canonical_historical_text: str,
 ) -> list[ResultRow]:
-    """Overlay the current Phase C status, role, treatment, and exposure."""
+    """Overlay the current Phase C treatment and Phase D formalism disposition."""
     updated: list[ResultRow] = []
     for row in rows:
         phase_c = classification.get(row.source_result)
@@ -636,7 +638,7 @@ def apply_phase_c_classification(
             continue
         treatment = phase_c["canonical_treatment"]
         exposed = "yes" if f"## {row.source_result} —" in canonical_historical_text else "no"
-        note = f"Phase C: {phase_c['current_role']}; {treatment}; {phase_c['formalism_relation']}."
+        note = f"Phase C/D: {phase_c['current_role']}; {treatment}; {phase_c['formalism_relation']}."
         updated.append(
             replace(
                 row,

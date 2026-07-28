@@ -5,9 +5,9 @@ Added 2026-07-27.
 Status: generated non-destructive inventory baseline
 
 - Branch: `main`
-- Starting commit: `6a634fd7f7707f37d79a085f4875b4a8f0817e08`
-- IA artifacts present: `394`
-- Result-delta rows: `363`
+- Starting commit: `1548ac26e3b8b55f70c7411b20c51294bd53952e`
+- IA artifacts present: `397`
+- Result-delta rows: `365`
 
 ## Non-Blocking Research Policy
 
@@ -22,61 +22,38 @@ initiative. A later inventory regeneration is expected before any move.
 
 ## Inventory Worktree Snapshot
 
-- ` M AGENTS.md`
-- ` M TODO.md`
 - ` M docs/research/integer-admissibility/README.md`
 - ` M docs/research/integer-admissibility/canonical-results-consolidation/README.md`
-- ` M docs/research/integer-admissibility/canonical-results-consolidation/canonical-family-dag-and-topology.md`
-- ` M docs/research/integer-admissibility/canonical-results-consolidation/canonical-provenance-crosswalk.md`
-- ` M docs/research/integer-admissibility/canonical-results-consolidation/family-drafts/README.md`
+- ` M docs/research/integer-admissibility/canonical-results-consolidation/canonical-historical-classification.csv`
+- ` M docs/research/integer-admissibility/canonical-results-consolidation/canonical-historical-classification.md`
 - ` M docs/research/integer-admissibility/canonical-results-consolidation/iah-family-register.md`
-- ` M docs/research/integer-admissibility/cap-tower-first-return/README.md`
 - ` M docs/research/integer-admissibility/cap-tower-first-return/cap-tower-first-return-results.md`
 - ` M docs/research/integer-admissibility/cap-tower-first-return/cap-tower-first-return-work.md`
-- ` M docs/research/integer-admissibility/central-bridge/README.md`
-- ` M docs/research/integer-admissibility/central-bridge/central-bridge-results.md`
-- ` M docs/research/integer-admissibility/directions/ia-directions-04.md`
-- ` M docs/research/integer-admissibility/ia-canonical-conjectures.md`
-- ` M docs/research/integer-admissibility/ia-canonical-results-consolidation-todo.md`
+- ` M docs/research/integer-admissibility/cap-tower-first-return/snapshots/README.md`
+- ` M docs/research/integer-admissibility/cleanup-canonicalization/README.md`
+- ` M docs/research/integer-admissibility/cleanup-canonicalization/ia-artifact-inventory.csv`
+- ` M docs/research/integer-admissibility/cleanup-canonicalization/ia-result-delta-inventory.csv`
+- ` M docs/research/integer-admissibility/cleanup-canonicalization/phase-a-baseline.md`
+- ` M docs/research/integer-admissibility/cleanup-canonicalization/phase-a-proposed-manifest.md`
+- ` M docs/research/integer-admissibility/ia-canonical-historical-results.md`
 - ` M docs/research/integer-admissibility/ia-canonical-results-provenance.md`
-- ` M docs/research/integer-admissibility/ia-canonical-results.md`
 - ` M docs/research/integer-admissibility/ia-canonical-symbol-glossary.md`
-- ` M docs/research/integer-admissibility/ia-current-debt-matrix.md`
 - ` M docs/research/integer-admissibility/ia-historical-result-reference.md`
-- ` M docs/research/integer-admissibility/integer-admissibility-directions.md`
-- ` M docs/research/integer-admissibility/integer-supply-attrition-survey.md`
-- ` M docs/research/integer-admissibility/prompts/README.md`
-- ` M docs/research/integer-admissibility/resonant-extension/resonant-extension-results.md`
-- ` M docs/research/integer-admissibility/resonant-transfer/README.md`
+- ` M docs/research/integer-admissibility/ia-workspace-cleanup-and-canonicalization-todo.md`
 - ` M docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md`
-- ` M docs/research/integer-admissibility/state-packets/README.md`
-- ` M docs/research/integer-admissibility/state-packets/ia-state-packet-06-repair-todo.md`
-- ` M docs/research/integer-admissibility/state-packets/ia-state-packet-06.md`
-- ` M docs/research/integer-admissibility/state-packets/ia-state-provenance-06.md`
+- ` M docs/research/integer-admissibility/terminology-cleanup.md`
+- ` M docs/research/symbol-glossary.md`
 - ` M docs/research/theory-result-index.md`
-- ` M tests/test_build_ia_canonical_child_topology.py`
-- ` M tests/test_build_ia_canonical_numbering.py`
-- ` M tests/test_build_ia_canonical_provenance.py`
-- ` M tests/test_ia_canonical_results_cleanliness.py`
-- ` M tools/build_ia_canonical_numbering.py`
-- ` M tools/build_ia_canonical_provenance.py`
-- `?? docs/research/integer-admissibility/canonical-results-consolidation/canonical-historical-classification.csv`
-- `?? docs/research/integer-admissibility/canonical-results-consolidation/canonical-historical-classification.md`
-- `?? docs/research/integer-admissibility/cap-tower-first-return/prompts/`
-- `?? docs/research/integer-admissibility/cleanup-canonicalization/`
-- `?? docs/research/integer-admissibility/directions/ia-directions-05.md`
-- `?? docs/research/integer-admissibility/ia-canonical-historical-results.md`
-- `?? docs/research/integer-admissibility/ia-workspace-cleanup-and-canonicalization-todo.md`
-- `?? docs/research/integer-admissibility/snapshots/ia-post-packet-06-strategy-reconciliation-2026-07-27.md`
-- `?? docs/research/integer-admissibility/state-packets/ia-state-packet-06-broad-results-survey.md`
-- `?? docs/research/integer-admissibility/state-packets/ia-state-packet-06-compactness-review.md`
-- `?? docs/research/integer-admissibility/state-packets/ia-state-packet-06-context-audit-todo.md`
-- `?? tests/test_build_ia_canonical_results.py`
-- `?? tests/test_build_ia_cleanup_inventory.py`
-- `?? tests/test_build_ia_historical_classification.py`
-- `?? tools/build_ia_canonical_results.py`
-- `?? tools/build_ia_cleanup_inventory.py`
-- `?? tools/build_ia_historical_classification.py`
+- ` M tests/test_build_ia_cleanup_inventory.py`
+- ` M tests/test_build_ia_historical_classification.py`
+- ` M tests/test_ia_canonical_symbol_glossary.py`
+- ` M tools/build_ia_cleanup_inventory.py`
+- ` M tools/build_ia_historical_classification.py`
+- `?? docs/research/integer-admissibility/canonical-results-consolidation/canonical-historical-symbol-translation.csv`
+- `?? docs/research/integer-admissibility/canonical-results-consolidation/canonical-historical-symbol-translation.md`
+- `?? docs/research/integer-admissibility/cap-tower-first-return/snapshots/positive-closure-theory-return-2026-07-28.txt`
+- `?? tests/test_build_ia_historical_symbol_translation.py`
+- `?? tools/build_ia_historical_symbol_translation.py`
 
 ## Artifact Disposition Counts
 
@@ -85,9 +62,9 @@ initiative. A later inventory regeneration is expected before any move.
 | `archive-candidate` | 108 |
 | `keep-archive` | 39 |
 | `keep-live` | 27 |
-| `keep-source` | 88 |
+| `keep-source` | 90 |
 | `remove-candidate` | 4 |
-| `review` | 128 |
+| `review` | 129 |
 
 ## Result Population Counts
 
@@ -96,7 +73,7 @@ initiative. A later inventory regeneration is expected before any move.
 | `13-source-historical` | 13 |
 | `47-IAH` | 47 |
 | `62-live-numbered` | 62 |
-| `post-baseline-source-delta` | 13 |
+| `post-baseline-source-delta` | 15 |
 | `stable-inventory-other` | 228 |
 
 ## Generated Authorities

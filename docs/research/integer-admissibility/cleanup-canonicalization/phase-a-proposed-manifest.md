@@ -16,9 +16,9 @@ Count: `27`
 
 ## keep-source
 
-Count: `88`
+Count: `90`
 
-- `canonicalization-authority`: 13
+- `canonicalization-authority`: 15
 - `frozen-direction-epoch`: 4
 - `source-theorem-library`: 51
 - `source-work-provenance`: 20
@@ -153,10 +153,10 @@ Count: `4`
 
 ## review
 
-Count: `128`
+Count: `129`
 
 - `generated-artifact`: 1
-- `unclassified-research`: 127
+- `unclassified-research`: 128
 
 ## Execution Gate
 

@@ -68,7 +68,11 @@ mathematical scope.
 Canonical companion for direction-shaping negative, closed, and reusable
 historical statements. Phase C gives full bounded statements to `CBR-R1`,
 `CBR-C2`, `CRF-R23`, `CRF-R30`, and `SP-R13`; the complete 60-result
-classification remains linked from the consolidation workspace.
+classification and Phase D typed
+[symbol/RT/RE audit](./canonical-results-consolidation/canonical-historical-symbol-translation.md)
+remain linked from the consolidation workspace. Phase D found shared affine,
+Green, carry, pin, and interval connectors but promoted no unproved
+theorem-for-theorem RT/RE equivalence.
 
 **[`ia-canonical-conjectures.md`](./ia-canonical-conjectures.md)**
 

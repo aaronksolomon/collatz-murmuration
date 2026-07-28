@@ -33,6 +33,14 @@ def test_artifact_dispositions_preserve_current_and_source_surfaces() -> None:
     assert rows["directions/ia-directions-05.md"].proposed_disposition == "keep-live"
     assert rows["state-packets/ia-state-packet-06.md"].proposed_disposition == "keep-live"
     assert rows["constrained-rho-families/constrained-rho-families-results.md"].proposed_disposition == "keep-source"
+    assert (
+        rows["canonical-results-consolidation/canonical-historical-symbol-translation.csv"].proposed_disposition
+        == "keep-source"
+    )
+    assert (
+        rows["canonical-results-consolidation/canonical-historical-symbol-translation.md"].proposed_disposition
+        == "keep-source"
+    )
     assert rows["state-packets/ia-state-packet-05.md"].proposed_disposition == "archive-candidate"
     assert rows["state-packets/ia-state-packet-05.md"].approval_required == "yes"
 
@@ -44,7 +52,7 @@ def test_result_delta_exactly_recovers_canonical_and_source_delta_populations() 
     assert counts["62-live-numbered"] == 62
     assert counts["47-IAH"] == 47
     assert counts["13-source-historical"] == 13
-    assert counts["post-baseline-source-delta"] == 13
+    assert counts["post-baseline-source-delta"] == 15
     assert {row.source_result for row in rows if row.inventory_population == "post-baseline-source-delta"} == {
         "RE-R4a",
         "RT-R14a",
@@ -58,7 +66,9 @@ def test_result_delta_exactly_recovers_canonical_and_source_delta_populations() 
         "CTF-R3",
         "CTF-R3a",
         "CTF-R3b",
+        "CTF-R3c",
         "CTF-R4",
+        "CTF-R5",
     }
     assert {row.source_result for row in rows if row.packet06_priority == "yes"} >= {
         "CBR-R1",
@@ -76,7 +86,7 @@ def test_result_delta_exactly_recovers_canonical_and_source_delta_populations() 
     assert len({row.source_result for row in topology_rows}) == 109
 
 
-def test_phase_c_historical_overlay_records_current_treatment_and_exposure() -> None:
+def test_phase_c_d_historical_overlay_records_treatment_formalism_and_exposure() -> None:
     rows = {row.source_result: row for row in build_result_rows(ROOT, IA_ROOT, "test-baseline")}
 
     for code in {"CBR-R1", "CBR-C2", "CRF-R23", "CRF-R30", "SP-R13"}:
@@ -84,6 +94,8 @@ def test_phase_c_historical_overlay_records_current_treatment_and_exposure() -> 
         assert rows[code].canonical_file_exposure == "yes"
         assert rows[code].proposed_reaudit == "complete"
     assert rows["L2-R26"].canonical_status.startswith("Mixed")
+    assert "no lossless translation" in rows["L2-R26"].notes
+    assert "retained source-form companion" in rows["SP-R13"].notes
     assert rows["L0.4"].canonical_status.startswith("Provenance only")
     assert rows["L0.4"].canonical_file_exposure == "no"
 

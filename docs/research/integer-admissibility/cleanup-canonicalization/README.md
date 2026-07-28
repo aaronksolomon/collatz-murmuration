@@ -2,13 +2,13 @@
 
 Added 2026-07-27.
 
-Status: active non-destructive inventory workspace with Phase C result overlay
+Status: active non-destructive inventory workspace with completed Phase C/D result and symbol overlays
 
 This folder began with Phase A of
 [`ia-workspace-cleanup-and-canonicalization-todo.md`](../ia-workspace-cleanup-and-canonicalization-todo.md).
 It records the moving repository baseline and now overlays the completed
-Phase C historical-result treatment while Direction 05 RT/CTF research
-continues independently.
+Phase C historical-result treatment and Phase D typed symbol/RT/RE
+dispositions while Direction 05 RT/CTF research continues independently.
 
 The generated inventories are:
 
