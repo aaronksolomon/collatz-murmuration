@@ -323,15 +323,55 @@ def fig02():
             r"$\rho(w)=23$,  $23\,\mathrm{mod}\,5=3\neq0$",
             ha="center", color=GREY, fontsize=9)
 
-    # Color legend
-    for xleg, lbl, col in [(6.0, r"$-3$: odd step", RED),
-                            (7.1, r"$-1$: even step", TEAL),
-                            (8.2, r"$+2$: shift", GREEN)]:
-        ax.add_patch(FancyBboxPatch((xleg - 0.48, 4.75), 0.96, 0.42,
+    # Color legend (compact, upper left of right panel)
+    for xleg, lbl, col in [(6.2, r"$-3$: odd", RED),
+                            (7.1, r"$-1$: even", TEAL),
+                            (8.0, r"$+2$: shift", GREEN)]:
+        ax.add_patch(FancyBboxPatch((xleg - 0.42, 5.18), 0.84, 0.40,
                                     boxstyle="round,pad=0.03",
                                     lw=0.8, edgecolor=col, facecolor=BG))
-        ax.text(xleg, 4.96, lbl, ha="center", va="center",
-                color=col, fontsize=8.5)
+        ax.text(xleg, 5.38, lbl, ha="center", va="center",
+                color=col, fontsize=8)
+
+    # ── Coset strip: the 5 cosets of coker A_w ──────────────────────
+    cx_c, bw_c, bh_c = 7.5, 3.2, 0.52
+    ax.text(cx_c, 4.70,
+            r"$\mathrm{coker}\,A_w \cong \mathbb{Z}/5\mathbb{Z}$",
+            ha="center", color=AX, fontsize=9.5, fontweight="bold")
+    ax.text(cx_c, 4.37,
+            r"five cosets  —  $[0]$ = admissible",
+            ha="center", color=GREY, fontsize=8.5, style="italic")
+
+    coset_ys    = [3.80, 3.10, 2.40, 1.70, 1.00]
+    coset_lbls  = [r"$[0]$", r"$[1]$", r"$[2]$", r"$[3]$", r"$[4]$"]
+    coset_cols  = [GREEN,    GREY,     GREY,     RED,       GREY   ]
+    coset_notes = [
+        r"$\equiv0\;\Rightarrow$ admissible",
+        r"$\equiv1$",
+        r"$\equiv2$",
+        r"$\equiv3$  $\leftarrow[\mathbf{w}]$",
+        r"$\equiv4$",
+    ]
+    for k, (cy, lbl, col, note) in enumerate(
+            zip(coset_ys, coset_lbls, coset_cols, coset_notes)):
+        lw_c = 2.0 if k == 3 else (1.5 if k == 0 else 0.8)
+        ax.add_patch(FancyBboxPatch(
+            (cx_c - bw_c/2, cy - bh_c/2), bw_c, bh_c,
+            boxstyle="round,pad=0.04", lw=lw_c,
+            edgecolor=col, facecolor=BG))
+        ax.text(cx_c - 1.2, cy, lbl,
+                ha="center", va="center",
+                color=col, fontsize=12, fontweight="bold")
+        ax.text(cx_c - 0.55, cy, note,
+                ha="left", va="center", color=col, fontsize=8.5)
+
+    # Thin vertical separator between matrix and coset strip
+    ax.plot([6.0, 6.0], [0.3, 4.55], color=GRID, lw=0.9, alpha=0.55)
+    # Arrow from w vector to class [3] box, indicating which class [w] lands in
+    ax.annotate("", xy=(cx_c - bw_c/2 - 0.08, 1.70),
+                xytext=(bx + 0.28, 1.70),
+                arrowprops=dict(arrowstyle="-|>", color=RED, lw=1.4,
+                                mutation_scale=11))
 
     save(fig, "fig02_cokernel_matrix")
 
@@ -683,19 +723,43 @@ def fig07():
              f"$M={M}$,  $K={K}$ plateaux",
              ha="center", color=GOLD, fontsize=9.5)
 
-    # ── Panel 2: d_r ──────────────────────────────────────────────
+    # ── Panel 2: d_r with jump annotations ────────────────────────
     ax2 = axes[1]
     ax2.bar(rs, d, color=GOLD, width=0.55, zorder=3,
             linewidth=0.8, edgecolor=BG)
     ax2.set_xticks(rs)
     ax2.set_xticklabels([f"$r={r}$" for r in rs], color=AX, fontsize=9)
     ax2.set_ylabel(r"$d_r=2^{M-H_r}$", color=AX, fontsize=10)
-    ax2.set_title(r"Dyadic profile $d_r$", color=AX, fontsize=9.5)
+    ax2.set_title(r"Dyadic profile $d_r$" + "\n"
+                  r"jumps $d_r-d_{r-1}$ become coefficients of $Q_L^\partial$",
+                  color=AX, fontsize=9.5)
     ax2.grid(axis="y", color=GRID, lw=0.5, alpha=0.6)
     for r, dv in enumerate(d):
         ax2.text(r, dv + 0.06, str(dv),
                  ha="center", va="bottom", color=AX, fontsize=10.5)
     ax2.set_ylim(0, max(d) + 0.9)
+
+    # Annotate nonzero jumps with their polynomial consequence
+    for r in range(1, u):
+        delta = d[r] - d[r - 1]
+        if delta != 0:
+            col_j = GREEN if delta > 0 else RED
+            power = u - r
+            sign_str = f"+{delta}" if delta > 0 else str(delta)
+            mid_x = r - 0.5
+            y_lo = min(d[r - 1], d[r]) + 0.08
+            y_hi = max(d[r - 1], d[r]) - 0.08
+            ax2.annotate("", xy=(mid_x, y_hi + 0.12),
+                         xytext=(mid_x, y_lo - 0.12),
+                         arrowprops=dict(arrowstyle="<->", color=col_j,
+                                         lw=1.5, mutation_scale=11))
+            ax2.text(mid_x + 0.15, (y_lo + y_hi) / 2,
+                     f"${sign_str}$",
+                     ha="left", va="center",
+                     color=col_j, fontsize=10, fontweight="bold")
+            ax2.text(mid_x + 0.15, (y_lo + y_hi) / 2 - 0.38,
+                     fr"$\to X^{{{power}}}$",
+                     ha="left", va="center", color=col_j, fontsize=8.5)
 
     # ── Panel 3: Q_L^∂ ────────────────────────────────────────────
     ax3 = axes[2]
