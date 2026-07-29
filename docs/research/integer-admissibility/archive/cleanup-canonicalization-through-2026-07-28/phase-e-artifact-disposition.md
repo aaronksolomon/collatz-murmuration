@@ -5,6 +5,8 @@ Added 2026-07-28.
 Status: Phase E complete; conjecture-registry retirement and four approved
 archive batches executed; regenerating system outputs intentionally retained
 
+Archived 2026-07-28 after the Phase F top-level navigation cleanup.
+
 This record converts the Phase A proposal into the executed Phase E boundary.
 Ongoing Direction 05 CTF/RT research remains non-blocking, and the untracked
 2026-07-28 positive-closure theory-return snapshot is outside every move batch.
@@ -12,7 +14,7 @@ Ongoing Direction 05 CTF/RT research remains non-blocking, and the untracked
 ## 1. Executed Current-Governance Cleanup
 
 The exact `IA-CJ1`--`IA-CJ7` statements now live in
-[Direction 05](../directions/ia-directions-05.md#8-active-and-discarded-conjecture-dispositions).
+[Direction 05](../../directions/ia-directions-05.md#8-active-and-discarded-conjecture-dispositions).
 `IA-CJ1` and `IA-CJ4`--`IA-CJ7` remain live under explicit `IA-05/D*` debts.
 `IA-CJ2`--`IA-CJ3` are retained as mathematically open but discarded
 Direction 05 routes, with exact boundaries and discard rationales.
@@ -170,8 +172,9 @@ They remain ignored and outside repository history. No removal was performed.
 
 ## 9. Hold Points
 
-- `result-namespace-normalization-todo.md` remains at its current path for the
-  Phase F decision on its two deferred namespace questions.
+- The Phase E hold on `result-namespace-normalization-todo.md` was resolved in
+  Phase F; the completed decision record is archived under
+  `archive/phase-f/completed-process/`.
 - `manuscript/manuscript-draft.pdf` remains untouched pending a specific
   generated-file decision.
 - No archive move may include a file changed by ongoing research after this

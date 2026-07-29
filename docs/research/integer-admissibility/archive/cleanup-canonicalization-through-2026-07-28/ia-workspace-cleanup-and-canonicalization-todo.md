@@ -2,7 +2,10 @@
 
 Added 2026-07-27.
 
-Status: survey and Phases A--E complete; Phase F navigation rebuild next
+Status: completed and archived; Phases A--G closed 2026-07-28
+
+Archive note: moved from the IA root during Phase G. The checks below record
+the final frozen verification boundary.
 
 ## 1. Purpose
 
@@ -14,14 +17,14 @@ materially constrain current research.
 
 The governing current state is:
 
-- [`IA Directions 05`](./directions/ia-directions-05.md);
-- [`State Packet 06`](./state-packets/ia-state-packet-06.md) and its
-  [`provenance companion`](./state-packets/ia-state-provenance-06.md);
-- the [`results-file standard`](../results-file-standard.md); and
+- [`IA Directions 05`](../../directions/ia-directions-05.md);
+- [`State Packet 06`](../../state-packets/ia-state-packet-06.md) and its
+  [`provenance companion`](../../state-packets/ia-state-provenance-06.md);
+- the [`results-file standard`](../../../results-file-standard.md); and
 - the existing canonical
-  [`results`](./ia-canonical-results.md),
-  [`provenance`](./ia-canonical-results-provenance.md),
-  [`symbol glossary`](./ia-canonical-symbol-glossary.md).
+  [`results`](../../ia-canonical-results.md),
+  [`provenance`](../../ia-canonical-results-provenance.md),
+  [`symbol glossary`](../../ia-canonical-symbol-glossary.md).
 
 This is a documentation, classification, and canonical-integration project.
 It is not a new strategy reconciliation, a proof claim, or authority to
@@ -39,12 +42,12 @@ At the Phase A baseline, the canonical surfaces disagreed:
 
 | Surface | Current state | Consequence |
 |---|---|---|
-| [`ia-canonical-results.md`](./ia-canonical-results.md) | Contains only `IA-R1`--`IA-R6`, while presenting itself as a proved canonical results file. | It is not the complete numbered spine now assumed by current IA documents. |
-| [`family-drafts/`](./canonical-results-consolidation/family-drafts/) | Contains comparison-audited `IA-R1`--`IA-R9` family drafts. | `IA-R7`--`IA-R9` remain outside the theorem-facing canonical file. |
-| [`IA Directions 05`](./directions/ia-directions-05.md) and [`State Packet 06`](./state-packets/ia-state-packet-06.md) | Treat `IA-R1`--`IA-R9` as the canonical consolidation. | Current handoff and strategy documents are ahead of the canonical theorem file and theory index. |
-| [`ia-canonical-symbol-glossary.md`](./ia-canonical-symbol-glossary.md) | Covers the 62 results classified as live and explicitly excludes all 47 `IAH` results. | Direction-shaping historical and negative families have no canonical symbol treatment. |
-| [`iah-family-register.md`](./canonical-results-consolidation/iah-family-register.md) | Routes seven complete families out of canonical symbols, numbering, and the live dependency graph. | “Historical” was used as a binary exclusion category rather than as provenance metadata independent of mathematical value. |
-| [`ia-canonical-results-consolidation-todo.md`](./archive/phase-e/completed-process/ia-canonical-results-consolidation-todo.md) | Still has 55 unchecked items, including integration and final-status work, and contains IA-04-era gates. | It is both unfinished and stale as an active execution plan. |
+| [`ia-canonical-results.md`](../../ia-canonical-results.md) | Contains only `IA-R1`--`IA-R6`, while presenting itself as a proved canonical results file. | It is not the complete numbered spine now assumed by current IA documents. |
+| [`family-drafts/`](../../canonical-results-consolidation/family-drafts/) | Contains comparison-audited `IA-R1`--`IA-R9` family drafts. | `IA-R7`--`IA-R9` remain outside the theorem-facing canonical file. |
+| [`IA Directions 05`](../../directions/ia-directions-05.md) and [`State Packet 06`](../../state-packets/ia-state-packet-06.md) | Treat `IA-R1`--`IA-R9` as the canonical consolidation. | Current handoff and strategy documents are ahead of the canonical theorem file and theory index. |
+| [`ia-canonical-symbol-glossary.md`](../../ia-canonical-symbol-glossary.md) | Covers the 62 results classified as live and explicitly excludes all 47 `IAH` results. | Direction-shaping historical and negative families have no canonical symbol treatment. |
+| [`iah-family-register.md`](../../canonical-results-consolidation/iah-family-register.md) | Routes seven complete families out of canonical symbols, numbering, and the live dependency graph. | “Historical” was used as a binary exclusion category rather than as provenance metadata independent of mathematical value. |
+| [`ia-canonical-results-consolidation-todo.md`](../../archive/phase-e/completed-process/ia-canonical-results-consolidation-todo.md) | Still has 55 unchecked items, including integration and final-status work, and contains IA-04-era gates. | It is both unfinished and stale as an active execution plan. |
 
 Phase B resolved this mismatch by deterministically integrating all nine
 comparison-audited families, synchronizing the theorem index, provenance and
@@ -109,14 +112,14 @@ one broad move.
 
 The following require explicit disposition:
 
-- [`terminology-cleanup.md`](./archive/phase-e/completed-process/terminology-cleanup.md) still calls itself the
+- [`terminology-cleanup.md`](../../archive/phase-e/completed-process/terminology-cleanup.md) still calls itself the
   active symbol baseline, predates the canonical glossary, and includes
   symbol decisions that conflict with the later canonical consolidation.
-- [`result-namespace-normalization-todo.md`](./result-namespace-normalization-todo.md)
+- [`result-namespace-normalization-todo.md`](../../archive/phase-f/completed-process/result-namespace-normalization-todo.md)
   has two deferred decisions but remains on the main IA navigation surface.
-- [`wall-unification-todo.md`](./wall-unification/archive/wall-unification-todo.md)
+- [`wall-unification-todo.md`](../../wall-unification/archive/wall-unification-todo.md)
   has 24 unchecked items from an older program stage.
-- [`resonant-transfer-compute-todo.md`](./resonant-transfer/archive/resonant-transfer-compute-todo.md)
+- [`resonant-transfer-compute-todo.md`](../../resonant-transfer/archive/resonant-transfer-compute-todo.md)
   has 32 unchecked items and still describes itself against IA-04.
 - completed audit TODOs remain beside live results, including the CTF audit,
   Packet 06 repair/context audits, and most of the canonical symbol review.
@@ -170,10 +173,10 @@ Every result in the seven current `IAH` families must be reconsidered without
 presuming that its earlier historical disposition is final.
 
 Phase C completed this reassessment in
-[`canonical-historical-classification.md`](./canonical-results-consolidation/canonical-historical-classification.md).
+[`canonical-historical-classification.md`](../../canonical-results-consolidation/canonical-historical-classification.md).
 The table below is retained as the audit rationale and as the input boundary
 for the completed Phase D
-[`symbol and RT/RE translation audit`](./canonical-results-consolidation/canonical-historical-symbol-translation.md).
+[`symbol and RT/RE translation audit`](../../canonical-results-consolidation/canonical-historical-symbol-translation.md).
 
 | Family | Why it now merits review | Required RT/RE and symbol question |
 |---|---|---|
@@ -185,11 +188,11 @@ for the completed Phase D
 | Universal-loss counterfamily | Directly rules out two tempting all-legal coercive inequalities. | Canonicalize as a negative result in current bridge/loss symbols; no forced RT/RE restatement is needed if it adds no clarity. |
 | Span--pin counterexample certificate | Directly rules out a proposed universal strict span--pin target on an exact deterministic population. | Canonicalize its finite population, arithmetic method, and boundary; distinguish it from admissible-only statements. |
 
-The thirteen source-level entries in
-[`ia-historical-result-reference.md`](./ia-historical-result-reference.md)
-require the same review. Generalized-map results, workflow handoffs, strictly
-subsumed lemmas, and finite regression panels may remain provenance-only, but
-that decision must be recorded result by result.
+The thirteen source-level entries are now included directly in the readable
+and machine-readable
+[`canonical historical classification`](../../canonical-results-consolidation/canonical-historical-classification.md).
+Generalized-map results, workflow handoffs, strictly subsumed lemmas, and
+finite regression panels retain their explicit result-by-result dispositions.
 
 ## 5. Execution Plan
 
@@ -221,7 +224,7 @@ that decision must be recorded result by result.
   unchanged source results and the canonical glossary at the current
   worktree state.
 - [x] Added 2026-07-27 — Integrate `IA-R7`, `IA-R8`, and `IA-R9` into
-  [`ia-canonical-results.md`](./ia-canonical-results.md), preserving exact
+  [`ia-canonical-results.md`](../../ia-canonical-results.md), preserving exact
   statuses, hypotheses, proof pointers, finite domains, and boundaries.
 - [x] Added 2026-07-27 — Reconcile the integrated `IA-R1`--`IA-R6` prose
   against the comparison-audited family drafts rather than assuming the
@@ -265,8 +268,8 @@ that decision must be recorded result by result.
 - [x] Added 2026-07-27 — State the weakest implication actually refuted by
   every negative result; preserve admissible-only, same-bridge, row-domain,
   coprime, positivity, and finite-population boundaries.
-- [x] Added 2026-07-27 — Update
-  [`ia-historical-result-reference.md`](./ia-historical-result-reference.md)
+- [x] Added 2026-07-27 — Update the
+  [`canonical historical classification`](../../canonical-results-consolidation/canonical-historical-classification.md)
   so “historical” records provenance rather than automatically excluding a
   result from canonical symbols or theorem-facing use.
 - [x] Added 2026-07-27 — Ensure canonical negative/closed results contain no
@@ -292,7 +295,7 @@ that decision must be recorded result by result.
   admitted persistent object, while leaving theorem-local and genuinely
   source-local symbols local.
 - [x] Added 2026-07-27 — Reconcile
-  [`terminology-cleanup.md`](./archive/phase-e/completed-process/terminology-cleanup.md) against the completed
+  [`terminology-cleanup.md`](../../archive/phase-e/completed-process/terminology-cleanup.md) against the completed
   glossary; close it as a Phase E archive candidate after migrating still-valid
   unresolved items and documenting superseded decisions. No Phase D move is
   authorized by this TODO's no-move gate.
@@ -361,48 +364,48 @@ that decision must be recorded result by result.
 
 ### Phase F — Rebuild navigation and status surfaces
 
-- [ ] Added 2026-07-27 — Rewrite the main IA README around the five roles in
+- [x] Added 2026-07-27 — Rewrite the main IA README around the five roles in
   Section 3, with one clear path to current state and one to canonical
   mathematics.
-- [ ] Added 2026-07-27 — Keep the stable direction and debt-pointer paths,
+- [x] Added 2026-07-27 — Keep the stable direction and debt-pointer paths,
   but remove stale descriptions of superseded priorities from current
   navigation.
-- [ ] Added 2026-07-27 — Give every non-archived workspace README one
+- [x] Added 2026-07-27 — Give every non-archived workspace README one
   explicit role and one governing current link.
-- [ ] Added 2026-07-27 — Close or archive
-  [`result-namespace-normalization-todo.md`](./result-namespace-normalization-todo.md)
+- [x] Added 2026-07-27 — Close and archive
+  [`result-namespace-normalization-todo.md`](../../archive/phase-f/completed-process/result-namespace-normalization-todo.md)
   after deciding whether its two deferred namespace questions remain useful
   under the completed canonical family map.
-- [ ] Added 2026-07-27 — Add concise archive READMEs describing immutable
+- [x] Added 2026-07-27 — Add concise archive READMEs describing immutable
   contents, successor paths, and whether old links are intentionally
   preserved.
-- [ ] Added 2026-07-27 — Add only one compact pointer to this initiative in
-  the root `TODO.md` if root-level tracking is still useful; keep the detailed
-  execution plan local.
+- [x] Added 2026-07-27 — Do not add a root `TODO.md` pointer: the local
+  initiative is complete enough to archive after Phase G, so a new active
+  root-level maintenance item would be misleading.
 
 ### Phase G — Verification and completion gates
 
-- [ ] Added 2026-07-27 — Run a Markdown link audit before and after every
+- [x] Added 2026-07-27 — Run a Markdown link audit before and after every
   move; distinguish broken current links from intentionally external,
   archived, ignored, or `working_data/` references.
-- [ ] Added 2026-07-27 — Validate canonical result labels, equation tags,
+- [x] Added 2026-07-27 — Validate canonical result labels, equation tags,
   forward/reverse provenance, source statuses, and theory-index coverage.
-- [ ] Added 2026-07-27 — Validate that every canonical persistent symbol has
+- [x] Added 2026-07-27 — Validate that every canonical persistent symbol has
   one definition and that coordinate order, rooting, sign, and type agree
   across the canonical results, glossary, and Packet 06.
-- [ ] Added 2026-07-27 — Run only the focused canonical numbering,
+- [x] Added 2026-07-27 — Run only the focused canonical numbering,
   provenance, topology, symbol-glossary, and cleanliness tests affected by
   the changes; do not run the full suite without explicit user instruction.
-- [ ] Added 2026-07-27 — Run `git diff --check` and review the final move
+- [x] Added 2026-07-27 — Run `git diff --check` and review the final move
   manifest for accidental edits to append-only ledgers, frozen direction
   epochs, snapshots, or unrelated dirty-worktree files.
-- [ ] Added 2026-07-27 — Confirm that the active IA surface has one direction
+- [x] Added 2026-07-27 — Confirm that the active IA surface has one direction
   epoch, one current packet, one complete canonical bundle, one current
   symbol map, and no obsolete file still labeled active.
-- [ ] Added 2026-07-27 — Confirm that every direction-shaping negative or
+- [x] Added 2026-07-27 — Confirm that every direction-shaping negative or
   closed result is discoverable from the canonical bundle without requiring
   reconstruction from Packet 06.
-- [ ] Added 2026-07-27 — Present the final archive and deletion manifest for
+- [x] Added 2026-07-27 — Present the final archive and deletion manifest for
   user approval before any destructive cleanup.
 
 ## 6. Completion Definition
@@ -423,3 +426,22 @@ This initiative is complete only when:
    broken;
 7. no unique mathematical or provenance content has been removed; and
 8. all deletion decisions have received explicit user approval.
+
+## 7. Final Outcome
+
+The active IA root now contains only the README, stable direction and debt
+pointers, and the four-file canonical mathematics bundle. The historical
+source-level register is generated inside the consolidation workspace, the
+namespace TODO is archived with explicit closure decisions, and the
+cross-program integer-supply survey is frozen in the research-level
+integer-supply archive.
+
+The cleanup inventory workspace and its one-shot generator/test were removed
+after their final tracked state was preserved in Git history. The Phase E
+disposition and this completed execution record remain in the dated cleanup
+archive.
+
+The affected-document link audit found no broken links. A broader current IA
+audit identified only pre-existing equation-text false positives, unavailable
+historical `working_data` links, and legacy AB proof-sequence links outside
+this cleanup. The focused Phase G canonicalization suite passed 46 tests.
