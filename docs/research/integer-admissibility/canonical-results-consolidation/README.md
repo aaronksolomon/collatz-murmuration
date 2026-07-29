@@ -35,6 +35,9 @@ recoverable through the crosswalk and provenance companion.
   — current Phase C authority for the independent mathematical-status,
   current-role, canonical-treatment, and formalism axes of all 60 historical
   rows.
+- [`canonical-source-historical-codes.csv`](./canonical-source-historical-codes.csv)
+  — compact deterministic seed identifying the thirteen source-level
+  historical entries included beside the 47 legacy `IAH` rows.
 - [`canonical-historical-symbol-translation.md`](./canonical-historical-symbol-translation.md)
   and [`canonical-historical-symbol-translation.csv`](./canonical-historical-symbol-translation.csv)
   — Phase D typed lexical, root/order, coefficient-domain, endpoint,
@@ -296,9 +299,9 @@ The pilot, frozen-baseline theoretical disposition survey, named low-rank
 delta audit, final family clustering, symbol review, live numbering, and
 nine-family theorem integration are complete. The theorem-facing
 [`../ia-canonical-results.md`](../ia-canonical-results.md) exposes all 62
-accepted live results. Negative, closed, and reusable historical results are
-the next cleanup/canonicalization stage; later RE/RT/CTF deltas remain
-source-authoritative until an explicit integration checkpoint.
+accepted live results. The Phase C/D companion treatment of negative, closed,
+and reusable historical results is also complete. Later RE/RT/CTF deltas
+remain source-authoritative until an explicit integration checkpoint.
 
 ## Historical Pilot Boundary
 

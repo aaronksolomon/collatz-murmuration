@@ -9,10 +9,10 @@ from tools.build_ia_historical_classification import (
     PRIORITY_CODES,
     build_rows,
     csv_rows,
-    historical_reference_codes,
     parse_crosswalk,
     render_csv,
     render_markdown,
+    source_historical_codes,
 )
 from tools.unwrap_markdown import unwrap_markdown
 
@@ -29,7 +29,7 @@ def _rows():
         csv_rows(WORKSPACE / "stable-result-inventory.csv"),
         csv_rows(WORKSPACE / "canonical-child-topology.csv"),
         parse_crosswalk(WORKSPACE / "canonical-provenance-crosswalk.md"),
-        historical_reference_codes(IA_ROOT / "ia-historical-result-reference.md"),
+        source_historical_codes(WORKSPACE / "canonical-source-historical-codes.csv"),
     )
 
 

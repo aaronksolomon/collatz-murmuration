@@ -1044,8 +1044,8 @@ it does not establish a universal integer-supply wall.
 
 - canonical selector-phase result:
   [`selector-phase-emp-results.md`](./integer-admissibility/selector-phase/selector-phase-emp-results.md)
-- cross-program attrition survey:
-  [`integer-supply-attrition-survey.md`](./integer-admissibility/integer-supply-attrition-survey.md)
+- frozen cross-program attrition synthesis:
+  [`integer-supply-attrition-survey-2026-07-27.md`](./archive/integer-supply/integer-supply-attrition-survey-2026-07-27.md)
 - frozen synthesis and provenance: linked by SP-ER2
 - boundary: the exact, adversarial, and sampled populations declared in
   SP-ER2; no theorem-scale or all-row extrapolation.

@@ -30,7 +30,6 @@ FIELDS = (
 
 PRIORITY_CODES = {"CBR-R1", "CBR-C2", "CRF-R23", "CRF-R30", "SP-R13"}
 
-HISTORICAL_REFERENCE_PATTERN = re.compile(r"^\|\s*([A-Z][A-Z0-9.-]*)\s*\|")
 LINK_PATTERN = re.compile(r"^\[([^\]]+)\]\(([^)]+)\)$")
 
 ROLE_OVERRIDES = {
@@ -242,16 +241,20 @@ def parse_crosswalk(path: Path) -> dict[str, CrosswalkRow]:
     return result
 
 
-def historical_reference_codes(path: Path) -> list[str]:
-    """Return source-level historical codes in table order."""
-    codes: list[str] = []
-    for line in path.read_text(encoding="utf-8").splitlines():
-        match = HISTORICAL_REFERENCE_PATTERN.match(line)
-        if match and match.group(1) != "Source":
-            codes.append(match.group(1))
-    if len(codes) != 13:
+def source_historical_codes(path: Path) -> list[str]:
+    """Return source-level historical codes from the canonical seed register."""
+    rows = csv_rows(path)
+    if not rows or set(rows[0]) != {"source_result"}:
+        raise ValueError("source historical register must contain only source_result")
+    codes = [row["source_result"] for row in rows]
+    if len(codes) != 13 or len(set(codes)) != 13:
         raise ValueError(f"expected 13 source-level historical codes, found {len(codes)}")
     return codes
+
+
+def markdown_cell(value: str) -> str:
+    """Escape a value for a compact Markdown table cell."""
+    return value.replace("|", "\\|").replace("\n", " ")
 
 
 def normalized_status(code: str, exact_status: str) -> str:
@@ -384,6 +387,29 @@ def render_markdown(rows: list[HistoricalRow]) -> str:
         ]
     )
     lines.extend(f"| {key} | {treatments[key]} |" for key in sorted(treatments))
+    source_rows = [row for row in rows if row.inventory_population == "13-source-historical"]
+    lines.extend(
+        [
+            "",
+            "## Source-Level Historical Entries",
+            "",
+            "These thirteen entries were routed outside the frozen live-spine topology",
+            "at source level. This readable table is generated from the canonical",
+            "classification; the CSV remains authoritative for the full multi-axis",
+            "record. Historical origin does not change truth status or prevent import",
+            "under the globally unique source code.",
+            "",
+            "| Source result | Exact verified scope | Current role | Classification reason | Source |",
+            "|---|---|---|---|---|",
+        ]
+    )
+    for row in source_rows:
+        source_link = f"../../../../{row.source_path}#{row.source_anchor}"
+        lines.append(
+            f"| {row.source_result} | {markdown_cell(row.exact_scope)} | "
+            f"{row.current_role} | {markdown_cell(row.classification_reason)} | "
+            f"[source]({source_link}) |"
+        )
     lines.extend(
         [
             "",
@@ -431,7 +457,7 @@ def default_paths(repo_root: Path) -> dict[str, Path]:
         "stable": workspace / "stable-result-inventory.csv",
         "children": workspace / "canonical-child-topology.csv",
         "crosswalk": workspace / "canonical-provenance-crosswalk.md",
-        "historical_reference": ia_root / "ia-historical-result-reference.md",
+        "source_historical_codes": workspace / "canonical-source-historical-codes.csv",
         "csv_output": workspace / "canonical-historical-classification.csv",
         "markdown_output": workspace / "canonical-historical-classification.md",
     }
@@ -446,9 +472,9 @@ def main() -> int:
     parser.add_argument("--children", type=Path, default=defaults["children"])
     parser.add_argument("--crosswalk", type=Path, default=defaults["crosswalk"])
     parser.add_argument(
-        "--historical-reference",
+        "--source-historical-codes",
         type=Path,
-        default=defaults["historical_reference"],
+        default=defaults["source_historical_codes"],
     )
     parser.add_argument("--csv-output", type=Path, default=defaults["csv_output"])
     parser.add_argument(
@@ -463,7 +489,7 @@ def main() -> int:
         csv_rows(args.stable),
         csv_rows(args.children),
         parse_crosswalk(args.crosswalk),
-        historical_reference_codes(args.historical_reference),
+        source_historical_codes(args.source_historical_codes),
     )
     csv_text = render_csv(rows)
     markdown_text = render_markdown(rows)

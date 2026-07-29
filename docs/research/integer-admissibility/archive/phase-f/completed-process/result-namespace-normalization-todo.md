@@ -2,6 +2,8 @@
 
 Added 2026-07-20.
 
+Status: completed and archived 2026-07-28
+
 Objective: make every current theorem reference globally unambiguous without
 renumbering stable local result sequences or rewriting historical provenance.
 
@@ -20,8 +22,13 @@ renumbering stable local result sequences or rewriting historical provenance.
 
 ## Follow-On Audit
 
-- [ ] Decide namespace aliases for ABC Layer 1's bare `R*` family and the
-  parity-cylinder/closure-gap bare `R*` family before changing either.
-- [ ] Decide separately whether legacy family letters should ever be
-  status-normalized (`RLL-F*` to `RLL-N*`, `WFE-W*` to `WFE-R*`).  Do not
-  combine that semantic renaming with the namespace-only pass.
+- [x] Retain the stable bare headings in ABC Layer 1 and the closure-gap
+  source files while using the already established global aliases `L1-R*`
+  and `CG-R*` in inventories, crosswalks, and external references. No source
+  heading rewrite is required.
+- [x] Preserve the stable legacy family letters `RLL-F*` and `WFE-W*`.
+  Status remains an explicit claim attribute rather than an encoded label
+  rewrite, so no `RLL-N*` or `WFE-R*` migration is authorized.
+
+The canonical stable-result inventory and provenance crosswalk are the
+successor authorities for global result-code normalization.

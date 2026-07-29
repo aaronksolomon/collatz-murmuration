@@ -1,7 +1,11 @@
 # Integer-Supply Attrition Survey
 
-Status: cross-program empirical synthesis; no new theorem or pooled statistic  
+Status: frozen historical cross-program empirical synthesis; no new theorem
+or pooled statistic  
 Date: 2026-07-27
+
+Archived 2026-07-28 after Direction 05 absorbed the governing
+pre-operator-wall interpretation and reporting boundary.
 
 This survey makes precise a recurring repository observation: proposed
 integer-supply restrictions usually leave very few candidates, no candidates,
@@ -185,7 +189,8 @@ Accordingly, **severity** means joint attrition, normalized defect margin,
 stability under declared relaxations, and scale stability. It does not mean
 that every individual coordinate is scarce, that one universal wall
 coordinate exists, or that the downstream conjecture has been tested.
-[`IA Directions 05`](./directions/ia-directions-05.md) gives the governing
+[`IA Directions 05`](../../integer-admissibility/directions/ia-directions-05.md)
+gives the governing
 strategy interpretation.
 
 ## 6. Minimum Schema For Future Probes
@@ -208,19 +213,19 @@ a growing deterministic margin.
 
 ## 7. Sources
 
-- [`../empirical-result-index.md`](../empirical-result-index.md) — ER1,
+- [`empirical-result-index.md`](../../empirical-result-index.md) — ER1,
   ER5--ER6, ER8, ER10, and ER11/WU-E3.
-- [`wall-unification/wall-unification-emp-results.md`](./wall-unification/wall-unification-emp-results.md)
+- [`wall-unification-emp-results.md`](../../integer-admissibility/wall-unification/wall-unification-emp-results.md)
   — corrected forced-completion and address panel.
-- [`resonant-transfer/resonant-transfer-emp-results.md`](./resonant-transfer/resonant-transfer-emp-results.md)
+- [`resonant-transfer-emp-results.md`](../../integer-admissibility/resonant-transfer/resonant-transfer-emp-results.md)
   — finite interval-hull and lifted-cylinder panels.
-- [`cap-tower-first-return/cap-tower-first-return-emp-results.md`](./cap-tower-first-return/cap-tower-first-return-emp-results.md)
+- [`cap-tower-first-return-emp-results.md`](../../integer-admissibility/cap-tower-first-return/cap-tower-first-return-emp-results.md)
   — complete small-row cap towers and bounded or low-rank first-return graphs.
-- [`selector-phase/selector-phase-emp-results.md`](./selector-phase/selector-phase-emp-results.md)
+- [`selector-phase-emp-results.md`](../../integer-admissibility/selector-phase/selector-phase-emp-results.md)
   — SP-ER1--SP-ER2 canonical finite panels and provenance.
-- [`selector-phase/lemma5-work/lemma5-crux-ledger.md`](./selector-phase/lemma5-work/lemma5-crux-ledger.md)
+- [`lemma5-crux-ledger.md`](../../integer-admissibility/selector-phase/lemma5-work/lemma5-crux-ledger.md)
   — historical active-interval counts and nearest misses.
-- [`abc/layer2/d1-d3-work/d3-bridge-harmful-middle.md`](./abc/layer2/d1-d3-work/d3-bridge-harmful-middle.md)
+- [`d3-bridge-harmful-middle.md`](../../integer-admissibility/abc/layer2/d1-d3-work/d3-bridge-harmful-middle.md)
   — historical $H_p$/harmful-middle pivot and row-1024 regression boundary.
-- [`../archive/integer-supply/integer-tree-cylinder-program.md`](../archive/integer-supply/integer-tree-cylinder-program.md)
+- [`integer-tree-cylinder-program.md`](./integer-tree-cylinder-program.md)
   — legacy cylinder-supply provenance.

@@ -5,6 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 IA = ROOT / "docs" / "research" / "integer-admissibility"
 WORKSPACE = IA / "canonical-results-consolidation"
+PROCESS_ARCHIVE = WORKSPACE / "archive" / "process-through-2026-07-27"
 GLOSSARY = IA / "ia-canonical-symbol-glossary.md"
 RESULTS = IA / "ia-canonical-results.md"
 
@@ -36,7 +37,9 @@ def test_glossary_covers_live_symbol_architecture() -> None:
 
 def test_collision_candidates_are_synchronized_project_wide() -> None:
     canonical = GLOSSARY.read_text(encoding="utf-8")
-    audit = (WORKSPACE / "canonical-symbol-collision-audit.md").read_text(encoding="utf-8")
+    audit = (PROCESS_ARCHIVE / "canonical-symbol-collision-audit.md").read_text(
+        encoding="utf-8"
+    )
     required_canonical = (
         r"\lambda_3",
         r"\Lambda_{n,u}",

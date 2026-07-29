@@ -61,7 +61,7 @@ The governing mathematical sources are:
 | [`resonant-transfer-results.md`](../resonant-transfer/resonant-transfer-results.md) | Formal transverse calculus, noncoprime sheets, interval transfer, lifted cylinders, and top peel. |
 | [`cap-tower-first-return-results.md`](../cap-tower-first-return/cap-tower-first-return-results.md) | Exact cap deletion, cap pins, positive first-return circuit, and height--rank structure. |
 | [`cap-tower-first-return-emp-results.md`](../cap-tower-first-return/cap-tower-first-return-emp-results.md) | CTF-E1--CTF-E4 finite evidence with exact domains and boundaries. |
-| [`integer-supply-attrition-survey.md`](../integer-supply-attrition-survey.md) | Cross-program attrition reporting and counterweights. |
+| [`empirical-result-index.md`](../../empirical-result-index.md) | Canonical index of promoted empirical findings and their exact finite boundaries. |
 | [`theory-result-index.md`](../../theory-result-index.md) | Canonical index of named proved results and hypotheses. |
 
 State Packet 06 is the current task-neutral handoff. It is not a substitute
@@ -276,6 +276,10 @@ Programmatically, a pre-operator wall has two uses:
    when coverage is available; or
 2. demote a downstream mechanism whose only support is vacuous on all
    observable theorem-facing populations.
+
+The frozen cross-program synthesis that preceded this formulation is archived
+as the
+[`2026-07-27 integer-supply attrition survey`](../../archive/integer-supply/integer-supply-attrition-survey-2026-07-27.md).
 
 ## 7. Active Debts
 
