@@ -12,6 +12,7 @@ Checksum agreement proves source fidelity only.
 | Cap-tower descent and positive first return | [`cap-tower-first-return-theory-return-2026-07-27.txt`](./cap-tower-first-return-theory-return-2026-07-27.txt) | 26,039 | 1,336 | `225506bd5e912d5f6ea163c36f4d2353af1bc8dcc4f24f08374eda3c602e6870` |
 | Wall assessment, prefix locking, and adjacent-minimum reduction | [`cap-tower-wall-assessment-theory-return-2026-07-27.txt`](./cap-tower-wall-assessment-theory-return-2026-07-27.txt) | 19,129 | 952 | `3d1f5365ab4d5a88778c2babe9ce579007d80c5df5c4494a6b3caf2a6226f008` |
 | Positive-closure follow-up using State Packet 06 | [`positive-closure-theory-return-2026-07-28.txt`](./positive-closure-theory-return-2026-07-28.txt) | 21,483 | 1,034 | `010bdd5608d1b8ac5733ce3a329c62b46b399fbdfbc028b312487df3ac1c160e` |
+| CTF-R5 rigidity and proposed decorated exchange | [`ctf-r5-rigidity-theory-return-2026-07-28.txt`](./ctf-r5-rigidity-theory-return-2026-07-28.txt) | 16,314 | 911 | `a20b19408bd7bb8777701cfd81f84e61325a207365db0d586006cb2709216cf3` |
 
 Any repaired transcription or promoted theorem must be recorded separately
 and linked back to this snapshot.

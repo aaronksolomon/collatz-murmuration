@@ -1,8 +1,10 @@
 # Cap-Tower First-Return Empirical Results
 
-**Date:** 2026-07-27  
-**Status:** Active empirical-results layer  
-**Scope:** Exact finite cap residues and bounded first-return graph cycles
+**Date:** 2026-07-28
+
+**Status:** Active empirical-results layer
+
+**Scope:** Exact finite cap, return, exchange, and scale-mechanics findings
 
 This file follows the empirical-results standard in
 [`docs/research/results-file-standard.md`](../../results-file-standard.md).
@@ -284,3 +286,717 @@ CTF-E1 rows. The result makes no claim about a new arc type appearing on
 another row, circuits of rank at least three, or the vertical CTF-C1
 cap-residue implication. In particular, it does not explain why a full-zero
 tower must have a proper cap zero.
+
+## CTF-E5. Globally glued rational top-scale overshoot census
+
+**Status:** Empirical — exhaustive on the CTF-E1 domain.
+
+**Question.** Does the unique positive rational global response
+
+```math
+y=(\mathsf A_a^{\mathrm{br}})^{-1}v^{\mathrm{temp}}(L)
+```
+
+cross the top-adaptive digit wall
+
+```math
+B_{\mathrm{top}}
+=
+1+\left\lfloor
+\log_2\max\left\{
+2^H,\max_i y_{t_i^{\mathrm{top}}}
+\right\}
+\right\rfloor?
+```
+
+**Domain.** Every $L$ in the complete $1{,}552{,}622$-bridge CTF-E1
+census.
+
+**Method and arithmetic.** `tools/probe_ctf_global_scale_wall.py` composes
+the full cyclic bridge with exact Python integers to obtain
+$y_t=N_t/D$. All dyadic-wall comparisons, high states, carries, and
+excursion decompositions use integer numerators and denominators; no
+floating-point arithmetic is used. The same run evaluates the modular
+digit-debt predicate at an exact depth above $\max\{2^H,\max_ty_t\}$.
+
+**Finding.**
+
+```math
+\begin{aligned}
+\#\{\text{overshooting bridges}\}&=339{,}136,\\
+\#\{\text{primitive excursions}\}&=1{,}198{,}812,\\
+\#\{\text{non-elementary excursions}\}&=11{,}800,\\
+\#\{\text{decorated }(011,111,(2,1,-3))\text{ atoms}\}&=6.
+\end{aligned}
+```
+
+The maximum observed excursion length is $5$ and the maximum high state is
+$1$. The modular digit debt vanished exactly on the input full-zero
+population; both counts were zero, with no predicate mismatch.
+
+**Artifacts.**
+
+- [round summary](../../../../working_data/cap_tower_first_return/ctf_scale_exchange_probe_round_20260728.md)
+- [all overshoot records](../../../../working_data/cap_tower_first_return/ctf_global_scale_wall_full_20260728_overshoots.csv)
+- [non-elementary witnesses](../../../../working_data/cap_tower_first_return/ctf_global_scale_wall_full_20260728_witnesses.jsonl)
+- [aggregate rows](../../../../working_data/cap_tower_first_return/ctf_global_scale_wall_full_20260728_rows.csv)
+- [metadata](../../../../working_data/cap_tower_first_return/ctf_global_scale_wall_full_20260728_metadata.json)
+- [run log](../../../../working_data/cap_tower_first_return/ctf_global_scale_wall_full_20260728.log)
+- [launch script](../../../../working_data/cap_tower_first_return/run_ctf_global_scale_wall_full_20260728.zsh)
+
+**Reproducibility.**
+
+```text
+screen -dmS ctf_global_scale_full_20260728 /bin/zsh working_data/cap_tower_first_return/run_ctf_global_scale_wall_full_20260728.zsh
+```
+
+**Research significance.** The adaptive overshoot branch is nonempty in the
+full cyclic positive rational geometry; legality and global rational gluing
+alone do not force a top-maximum theorem. Any exclusion of this branch must
+use information absent from the nonzero obstruction classes, such as
+integrality or a stronger zero-class constraint.
+
+**Boundary.** CTF-E1 has no full-zero profile, so every response in this
+census is nonintegral. The result neither supplies an actual CTF-R5b
+excursion on an integral tower nor tests CTF-C1 or CTF-C2.
+
+## CTF-E6. Finite obstruction-class height-exchange incidence
+
+**Status:** Empirical — exhaustive on the CTF-E1 domain.
+
+**Question.** How often does a legal profile have a lower positive-height
+profile in the same exact obstruction class?
+
+**Domain.** Every CTF-E1 bridge, grouped on each indexed row by
+
+```math
+\operatorname{Char}_a(v^{\mathrm{temp}}(L))\pmod D.
+```
+
+The height-zero bridge is checked separately as a control and is not counted
+as a positive-height target.
+
+**Method and arithmetic.** `tools/probe_ctf_exchange_incidence.py` builds an
+on-disk exact class index. For each vertex with a lower target, it records the
+lexicographically least profile at the class's minimum positive height and
+verifies
+
+```math
+(\mathsf A_a^{\mathrm{br}})^{-1}
+\left(
+v^{\mathrm{temp}}(\widetilde L)
+-v^{\mathrm{temp}}(L)
+\right)
+\in\mathbb Z^u
+```
+
+by exact recurrence.
+
+**Finding.**
+
+```math
+\begin{aligned}
+\#\{\text{obstruction classes}\}&=1{,}541{,}084,\\
+\#\{\text{singleton classes}\}&=1{,}529{,}673,\\
+\#\{\text{mixed-height classes}\}&=10{,}442,\\
+\#\{L:\exists\widetilde L,\ 0<H(\widetilde L)<H(L)\}&=10{,}543,\\
+\#\{\text{height-drop-one vertices}\}&=6{,}260.
+\end{aligned}
+```
+
+There were zero class-zero vertices and zero exchange-integrality
+verification failures. The deterministic witnesses had source support and
+cyclic span between $4$ and $18$ phases.
+
+**Artifacts.**
+
+- [round summary](../../../../working_data/cap_tower_first_return/ctf_scale_exchange_probe_round_20260728.md)
+- [class database](../../../../working_data/cap_tower_first_return/ctf_exchange_incidence_full_20260728_classes.sqlite)
+- [lower-target records](../../../../working_data/cap_tower_first_return/ctf_exchange_incidence_full_20260728_vertices.csv)
+- [aggregate rows](../../../../working_data/cap_tower_first_return/ctf_exchange_incidence_full_20260728_rows.csv)
+- [metadata](../../../../working_data/cap_tower_first_return/ctf_exchange_incidence_full_20260728_metadata.json)
+- [run log](../../../../working_data/cap_tower_first_return/ctf_exchange_incidence_full_20260728.log)
+- [launch script](../../../../working_data/cap_tower_first_return/run_ctf_exchange_incidence_full_20260728.zsh)
+
+**Reproducibility.**
+
+```text
+screen -dmS ctf_exchange_full_20260728 /bin/zsh working_data/cap_tower_first_return/run_ctf_exchange_incidence_full_20260728.zsh
+```
+
+**Research significance.** Same-class lower-height exchanges exist but are
+sparse in the surrounding finite legal language and are usually
+broad-support. This supplies a concrete global-image diagnostic rather than
+a free local atom mixture.
+
+**Boundary.** The zero obstruction class is empty, so the
+integer-admissible theorem track is not exercised. The displayed target is
+class-minimal and lexicographically deterministic, not support-minimizing.
+No claim is made beyond the ten rows and their complete legal heights.
+
+## CTF-E7. Complete same-class exchange anatomy
+
+**Status:** Empirical — exhaustive on the CTF-E1 domain.
+
+**Question.** What is the complete positive same-class pair population, and
+which exchanges are support-minimal or conformally indecomposable relative
+to the exchanges realized on one indexed row?
+
+**Domain.** Every unordered pair of distinct positive-height CTF-E1 profiles
+in one exact fiber
+
+```math
+(n,u,\operatorname{Char}_a(v^{\mathrm{temp}}(L))\bmod D).
+```
+
+The two realized incidences between a height-zero control and a positive
+profile are retained separately and do not enter the positive pair count.
+Simultaneous sign is quotiented only in the structural classification.
+
+**Method and arithmetic.** `tools/probe_ctf_exchange_pairs.py` streams the
+raw CTF-E1 records into an exact on-disk class index, emits every unordered
+positive pair in every repeated fiber, and checks exchange integrality,
+rational common-refinement contraction, full-lap exchange holonomy, and
+rational divided closure with exact integer or rational arithmetic.
+`tools/analyze_ctf_m3_pairs.py` then classifies every sign-quotiented response
+difference by exact support inclusion, minimum support cardinality, and
+conformal decomposition. Realized decompositions use the signed exchange set
+on the same indexed row; ambient decompositions use all of $\mathbb Z^u$.
+
+**Finding.**
+
+```math
+\begin{aligned}
+\#\{\text{positive pair records}\}&=11{,}667,\\
+\#\{\text{unique exchanges up to sign}\}&=7{,}193,\\
+\#\{\text{support-inclusion minimal}\}&=399,\\
+\#\{\text{row-minimum-cardinality}\}&=13,\\
+\#\{\text{realized conformally indecomposable}\}&=6{,}339,\\
+\#\{\text{ambient-}\mathbb Z^u\text{ conformally indecomposable}\}&=0.
+\end{aligned}
+```
+
+The minimum source-support cardinality ranges from $4$ to $9$ across the
+seven rows containing positive pairs. All $11{,}667$ positive exchanges and
+both controls pass every exact validation. The analyzer records $11{,}658$
+distinct row-local structural signatures on the positive pairs and two more
+on the controls.
+
+**Artifacts.**
+
+- [authoritative multi-run summary](../../../../working_data/cap_tower_first_return/ctf_m3_exchange_pair_round_20260728.md)
+- [complete positive-pair table](../../../../working_data/cap_tower_first_return/ctf_m3_exchange_pairs_full_20260728_pairs.csv)
+- [control incidences](../../../../working_data/cap_tower_first_return/ctf_m3_exchange_pairs_full_20260728_controls.csv)
+- [pair-index database](../../../../working_data/cap_tower_first_return/ctf_m3_exchange_pairs_full_20260728_members.sqlite)
+- [complete sign-quotiented classification](../../../../working_data/cap_tower_first_return/ctf_m3_pair_analysis_full_20260728_minimal_exchanges.csv)
+- [structural-signature aggregates](../../../../working_data/cap_tower_first_return/ctf_m3_pair_analysis_full_20260728_signatures.csv)
+- [pair metadata](../../../../working_data/cap_tower_first_return/ctf_m3_exchange_pairs_full_20260728_metadata.json)
+- [analyzer metadata](../../../../working_data/cap_tower_first_return/ctf_m3_pair_analysis_full_20260728_metadata.json)
+- [pair log](../../../../working_data/cap_tower_first_return/ctf_m3_exchange_pairs_full_20260728.log)
+- [analyzer log](../../../../working_data/cap_tower_first_return/ctf_m3_pair_analysis_full_20260728.log)
+- [pair launch script](../../../../working_data/cap_tower_first_return/run_ctf_m3_exchange_pairs_full_20260728.zsh)
+- [analyzer launch script](../../../../working_data/cap_tower_first_return/run_ctf_m3_pair_analysis_full_20260728.zsh)
+
+**Reproducibility.**
+
+```text
+screen -dmS ctf_m3_pairs_full_20260728 /bin/zsh working_data/cap_tower_first_return/run_ctf_m3_exchange_pairs_full_20260728.zsh
+screen -dmS ctf_m3_pair_analysis_full_20260728 /bin/zsh working_data/cap_tower_first_return/run_ctf_m3_pair_analysis_full_20260728.zsh
+```
+
+The tools refuse to overwrite existing outputs; a rerun must use fresh
+prefixes, logs, and session names.
+
+**Research significance.** Same-class legal exchanges are sparse and almost
+all retain pair-specific detailed signatures. Most are indecomposable
+relative to the realized exchange population, while every response
+difference has an ambient conformal split. This distinguishes scarcity of
+realized legal moves from indecomposability in the response lattice.
+
+**Boundary.** An ambient or realized vector decomposition is not a legal edit
+path. The detailed signatures are factual keys, not a frozen motif
+dictionary, generator set, or grammar. The zero obstruction class is empty,
+and no claim is made beyond the ten complete CTF-E1 row languages.
+
+## CTF-E8. Shared scale-orbit pilot and literal-atlas resource gate
+
+**Status:** Empirical — exhaustive on the selected pilot domain, with a
+full-input algebraic preflight and calibrated resource projections.
+
+**Question.** On the first three staged rows, how much exact state sharing
+occurs in the modular-debt and synchronized dual-orbit atlas, do compact cycle
+certificates reconstruct every source, and is literal full-panel expansion
+within the declared resource gates?
+
+**Domain.** All eleven positive legal CTF-E1 profiles on
+
+```math
+(n,u)\in\{(5,3),(7,4),(8,5)\},
+```
+
+together with the frozen U0--U4 control families, producing $1{,}402$ unique
+indexed sources. The algebraic period preflight additionally scans all
+$1{,}552{,}622$ CTF-E1 profiles. The literal-orbit measurements and sharing
+rates apply only to the three-row pilot.
+
+**Method and arithmetic.** `tools/probe_ctf_scale_orbits.py` stores every
+row-local debt state once in SQLite, records paired modular/Archimedean states
+separately, and emits compact exact transient/cycle certificates. It verifies
+source reconstruction, inverse-two class rotation, Archimedean extinction,
+the synchronization criterion, vector-period agreement with the algebraic
+class-shadow period, and the $4u+H$ transient warning bound. All state updates
+and period calculations use exact integer arithmetic. The full-panel output
+projection is calibrated from the observed pilot work and a declared
+$117.514$-second full-input response baseline; it is a scenario estimate, not
+a measured full run.
+
+**Finding.** On the eleven legal profiles, $324$ logical modular/carry visits
+reduce to $193$ distinct states, and $255$ logical paired visits reduce to
+$147$ distinct paired states. Thus the legal single-state reuse fraction is
+$0.404321$, and the attempted-to-distinct ratio is $1.678756$. The legal row
+maxima are:
+
+| row | legal profiles | maximum transient | vector period | class-shadow period |
+|---|---:|---:|---:|---:|
+| $(5,3)$ | 1 | 6 | 4 | 4 |
+| $(7,4)$ | 4 | 8 | 23 | 23 |
+| $(8,5)$ | 6 | 10 | 12 | 12 |
+
+There are no period/shadow or transient-bound failures. One of the eleven
+legal profiles has a compact reference larger than its short explicit orbit,
+supporting a hybrid representation for very small cycles.
+
+The full-input preflight finds $1{,}545{,}942$ profiles above the literal
+period cap $100{,}000$, a maximum shadow period of $12{,}363{,}284$, and
+
+```math
+\sum_L \operatorname{period}_{\mathrm{shadow}}(L)
+=14{,}916{,}382{,}980{,}943.
+```
+
+Under the preregistered stable-sharing projection, literal full-panel output
+is approximately $9.82$ GB in $1{,}782$ seconds. The projected runtime remains
+below two hours, but output crosses the declared $5$ GiB gate. The
+no-cross-profile-sharing sensitivity projection is approximately $16.51$ GB.
+
+**Artifacts.**
+
+- [pilot summary](../../../../working_data/cap_tower_first_return/ctf_scale_orbits_pilot_20260728_summary.md)
+- [shared state database](../../../../working_data/cap_tower_first_return/ctf_scale_orbits_pilot_20260728_states.sqlite)
+- [cycle certificates](../../../../working_data/cap_tower_first_return/ctf_scale_orbits_pilot_20260728_cycles.jsonl)
+- [row aggregates](../../../../working_data/cap_tower_first_return/ctf_scale_orbits_pilot_20260728_rows.csv)
+- [universe aggregates](../../../../working_data/cap_tower_first_return/ctf_scale_orbits_pilot_20260728_universes.csv)
+- [metadata and resource estimates](../../../../working_data/cap_tower_first_return/ctf_scale_orbits_pilot_20260728_metadata.json)
+- [run log](../../../../working_data/cap_tower_first_return/ctf_scale_orbits_pilot_20260728.log)
+- [launch script](../../../../working_data/cap_tower_first_return/run_ctf_scale_orbits_pilot_20260728.zsh)
+
+**Reproducibility.**
+
+```text
+screen -dmS ctf_scale_orbits_pilot_20260728 /bin/zsh working_data/cap_tower_first_return/run_ctf_scale_orbits_pilot_20260728.zsh
+```
+
+The probe refuses to overwrite existing outputs; a rerun must use a fresh
+prefix, log, and session name.
+
+**Research significance.** Exact state sharing is substantial on the pilot,
+and the algebraic period certificates avoid materializing extremely long
+tails. The output-size gate, rather than measured pilot runtime or recurrence
+failure, is the active obstruction to a literal full-panel atlas.
+
+**Boundary.** The resource projections assume either stable observed sharing
+or the stated sensitivity models; they are not measurements of a full run.
+Rows $(12,7)$ and $(13,8)$ have not yet received the required prospective M1
+prefix. No motif-count warning was evaluated, and this result neither freezes
+a motif dictionary nor authorizes full-panel expansion.
+
+## CTF-E9. Root and indexed-phase transport pilot
+
+**Status:** Empirical — exhaustive on the selected M1 pilot atlas.
+
+**Question.** Do the proved indexed phase-conjugacy and fixed-clock physical
+reroot maps reconstruct every staged object, and what quotient do the typed
+normalized profiles induce?
+
+**Domain.** All $1{,}402$ unique M1 pilot objects on
+
+```math
+(n,u)\in\{(5,3),(7,4),(8,5)\}.
+```
+
+Every object is checked at every cyclic phase. Of these objects, $58$ have a
+typed normalized legal profile in the U4 height box; the remaining $1{,}344$
+are source-only controls and receive an explicit not-applicable physical-root
+status. The eleven canonical U5 legal profiles are retained through their U4
+objects.
+
+**Method and arithmetic.** `tools/probe_ctf_root_phase_transport.py` checks
+the CTF-R8 operator, source, response, character-unit, scale-state,
+cap-component, and typed return-arc transports without materializing rotated
+copies of the M1 state graph. For every typed profile it independently
+constructs the CTF-R8a centered-walk root, clock coboundary, inverse phase,
+rooted source and annotations, and the separate physical-reroot character
+unit. All calculations use exact integer or modular arithmetic. The output
+keeps indexed phase keys and physical rooted keys in separate tables.
+
+**Finding.**
+
+```math
+\begin{aligned}
+\#\{\text{object/shift checks}\}&=6{,}593,\\
+\#\{\text{whole-row shift checks}\}&=12,\\
+\#\{\text{state transport checks}\}&=23{,}486,\\
+\#\{\text{paired-state transport checks}\}&=24{,}314,\\
+\#\{\text{transport failures}\}&=0.
+\end{aligned}
+```
+
+The fixed-clock quotient is:
+
+| row | typed profiles | physical roots | already canonical | root-to-zero profiles |
+|---|---:|---:|---:|---:|
+| $(5,3)$ | 6 | 2 | 2 | 3 |
+| $(7,4)$ | 19 | 5 | 5 | 4 |
+| $(8,5)$ | 33 | 7 | 7 | 5 |
+| **Total** | **58** | **14** | **14** | **12** |
+
+All $58$ inverse reconstructions and physical character-unit checks pass.
+Every physical root has multiple U4 presentations in the selected height
+box. Each of the eleven positive U5 profiles is already its unique canonical
+physical representative; the other three already-canonical objects are the
+one height-zero root on each row.
+
+**Artifacts.**
+
+- [pilot summary](../../../../working_data/cap_tower_first_return/ctf_m4a_root_phase_pilot_20260728_summary.md)
+- [transport and quotient database](../../../../working_data/cap_tower_first_return/ctf_m4a_root_phase_pilot_20260728_transport.sqlite)
+- [indexed-object stream](../../../../working_data/cap_tower_first_return/ctf_m4a_root_phase_pilot_20260728_objects.csv)
+- [root/collision table](../../../../working_data/cap_tower_first_return/ctf_m4a_root_phase_pilot_20260728_collisions.csv)
+- [row aggregates](../../../../working_data/cap_tower_first_return/ctf_m4a_root_phase_pilot_20260728_rows.csv)
+- [failure witnesses](../../../../working_data/cap_tower_first_return/ctf_m4a_root_phase_pilot_20260728_failures.jsonl)
+- [metadata](../../../../working_data/cap_tower_first_return/ctf_m4a_root_phase_pilot_20260728_metadata.json)
+- [run log](../../../../working_data/cap_tower_first_return/ctf_m4a_root_phase_pilot_20260728.log)
+- [launch script](../../../../working_data/cap_tower_first_return/run_ctf_m4a_root_phase_pilot_20260728.zsh)
+
+**Reproducibility.**
+
+```text
+screen -dmS ctf_m4a_root_phase_pilot_20260728 /bin/zsh working_data/cap_tower_first_return/run_ctf_m4a_root_phase_pilot_20260728.zsh
+```
+
+The probe refuses to overwrite existing outputs; a rerun must use a fresh
+prefix, log, and session name.
+
+**Research significance.** The fixed-clock height-box language contains
+several presentations of the same physical necklace, and plain rotation
+would not reconstruct their derived fields. The exact two-map interface
+therefore removes a real source of false graph distinctions while preserving
+the phase needed to reconstruct every normalized endpoint.
+
+**Boundary.** The U4 height box is truncated and need not contain all $u$
+fixed-clock presentations of every root. Source-only objects have no physical
+root, cap tree, or return partition. The quotient counts do not establish a
+motif grammar, compression law across rows, cap-deletion composition law, or
+cell-graph connectivity.
+
+## CTF-E10. Fixed-index cap-deletion and diamond pilot
+
+**Status:** Empirical — exhaustive on the selected M1 pilot profiles and all
+of their cap layers.
+
+**Question.** On the staged typed profile language, do fixed-index cap
+deletions reconstruct the exact fixed-index geometry and source-response
+layers, and how many exact two-layer deletion diamonds and class-neutral
+edges occur?
+
+**Domain.** Every positive-height typed normalized profile in the completed
+M1 U4/U5 pilot on
+
+```math
+(n,u)\in\{(5,3),(7,4),(8,5)\}.
+```
+
+The U5 profiles overlap the U4 language. There are $55$ distinct starting
+profiles: $5$, $18$, and $32$ by row. Every threshold
+$1\le h\le\operatorname{ht}(L)$ is retained, as is every unordered pair of
+original layers for the two-step diamond audit. All targets remain on the
+same fixed indexed clock; no rotation or physical rerooting is applied.
+
+**Method and arithmetic.** `tools/probe_ctf_cap_deletions.py` memoizes exact
+profile nodes and separates each transition into the fixed-height addition
+
+```math
+v_H(\mathcal D_hL)=v(L)+s^{(h)}
+```
+
+and the target-height normalization
+
+```math
+v(\mathcal D_hL)
+=
+\frac{v(L)+s^{(h)}}2.
+```
+
+It verifies legality, source and response factorization, positive rational
+contraction, obstruction charge, cap-tree superlevel reindexing, top-support
+typing, every adjusted two-layer deletion diamond, and the closed original-
+layer subset endpoint formula with exact integer or rational arithmetic.
+The CTF-R1 integral criterion is evaluated only at integral source responses.
+
+**Finding.**
+
+| row | positive starts | deletion edges | diamonds | distinct edge charges | neutral edges |
+|---|---:|---:|---:|---:|---:|
+| $(5,3)$ | 5 | 6 | 1 | 5 | 2 |
+| $(7,4)$ | 18 | 26 | 8 | 21 | 0 |
+| $(8,5)$ | 32 | 48 | 16 | 13 | 3 |
+| **Total** | **55** | **80** | **25** | — | **5** |
+
+The $80$ edge targets complete a memoized $58$-node typed language, with no
+derived target absent from M1. All $80$ edge validations and all $25$
+diamonds pass. Top-return typing gives $25$ unchanged partitions, $25$
+top-layer expansions, and $30$ height-zero targets.
+
+All $58$ node responses are nonintegral, so all $80$ integral-criterion
+annotations are explicitly not applicable. Nevertheless, five edge charges
+vanish modulo $D$: two on $(5,3)$ and three on $(8,5)$. Thus the endpoint
+response difference is integral on those edges even though neither endpoint
+response is integral.
+
+**Artifacts.**
+
+- [round summary](../../../../working_data/cap_tower_first_return/ctf_m4b_cap_deletion_round_20260728.md)
+- [authoritative v2 run summary](../../../../working_data/cap_tower_first_return/ctf_m4b_cap_deletions_pilot_v2_20260728_summary.md)
+- [cap-deletion database](../../../../working_data/cap_tower_first_return/ctf_m4b_cap_deletions_pilot_v2_20260728_cap_deletions.sqlite)
+- [node table](../../../../working_data/cap_tower_first_return/ctf_m4b_cap_deletions_pilot_v2_20260728_nodes.csv)
+- [edge stream](../../../../working_data/cap_tower_first_return/ctf_m4b_cap_deletions_pilot_v2_20260728_edges.jsonl)
+- [diamond stream](../../../../working_data/cap_tower_first_return/ctf_m4b_cap_deletions_pilot_v2_20260728_diamonds.jsonl)
+- [row aggregates](../../../../working_data/cap_tower_first_return/ctf_m4b_cap_deletions_pilot_v2_20260728_rows.csv)
+- [failure witnesses](../../../../working_data/cap_tower_first_return/ctf_m4b_cap_deletions_pilot_v2_20260728_failures.jsonl)
+- [metadata](../../../../working_data/cap_tower_first_return/ctf_m4b_cap_deletions_pilot_v2_20260728_metadata.json)
+- [run log](../../../../working_data/cap_tower_first_return/ctf_m4b_cap_deletions_pilot_v2_20260728.log)
+- [launch script](../../../../working_data/cap_tower_first_return/run_ctf_m4b_cap_deletions_pilot_v2_20260728.zsh)
+
+**Reproducibility.**
+
+```text
+screen -dmS ctf_m4b_cap_deletions_pilot_v2_20260728 /bin/zsh working_data/cap_tower_first_return/run_ctf_m4b_cap_deletions_pilot_v2_20260728.zsh
+```
+
+The probe refuses to overwrite existing outputs; a rerun must use a fresh
+prefix, log, and session name. The original and authoritative v2 runs have
+byte-identical node, edge, diamond, and row artifacts; the v2 rerun adds
+durable stream/database transactions, signal-safe partial checkpoints,
+completed-M1 provenance enforcement, and log preflight protection.
+
+**Research significance.** The staged cap-deletion system has an exact
+endpoint calculus and exposes class-neutral one-step cap-deletion edges in
+the extended legal height box. Separating fixed-height support from global
+height normalization prevents the normalized source change from being
+misclassified as a local edit.
+
+**Boundary.** The finite counts apply only to the three-row U4/U5 pilot.
+Adjusted deletion diamonds prove endpoint order-independence; they do not by
+themselves establish a finite motif grammar for intermediate scale or return
+histories. No integral-to-integral deletion occurs in this domain. Rooted
+edge semantics and common-refinement first-return annotations belong to M4c
+and M4d, respectively.
+
+## CTF-E11. Normalized and rooted cell-edit charge landscape
+
+**Status:** Empirical — exhaustive in the selected three-row U4 height box.
+
+**Question.** What are the exact normalized and physically rooted
+unit-cell-edit graphs on the frozen pilot, and do their charge subgroups,
+components, same-class paths, or bounded lift failures expose a local legal
+mechanism?
+
+**Domain.** Every normalized U4 profile on
+
+```math
+(n,u)\in\{(5,3),(7,4),(8,5)\},
+```
+
+with levels in $\{0,1,2\}^u$, exact profile legality, and both signs of one
+unit edit at every indexed phase. This gives $58$ normalized vertices and all
+$518$ directed edit attempts. Accepted opposite directed attempts are paired
+into undirected normalized edge occurrences. The rooted graph is their M4a
+physical-root multigraph image; it retains each edge occurrence, including
+self-loops and parallel endpoint classes, and is not recomputed as an induced
+root adjacency graph.
+
+**Method and arithmetic.** `tools/probe_ctf_cell_edit_charge.py` reconstructs
+every attempted target, applies the fixed U4 and profile-legality predicates,
+and verifies exact source, rational response, obstruction residue, and edge
+charge data. It computes normalized and rooted components, residue fibers,
+charge spectra and generated subgroups, fundamental-cycle telescopes,
+shortest same-residue paths, and deterministic ambient Cayley words with
+bounded legal-lift attempts. All arithmetic is exact integer or rational
+arithmetic. A legal target absent from the completed U4 input is a fatal
+completeness failure.
+
+**Graph finding.**
+
+| row | normalized vertices | attempts | accepted / edges | rooted vertices | rooted edges | loops | parallel classes |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| $(5,3)$ | 6 | 36 | 12 / 6 | 2 | 6 | 2 | 2 |
+| $(7,4)$ | 19 | 152 | 58 / 29 | 5 | 29 | 3 | 7 |
+| $(8,5)$ | 33 | 330 | 116 / 58 | 7 | 58 | 4 | 14 |
+| **Total** | **58** | **518** | **186 / 93** | **14** | **93** | **9** | **23** |
+
+Every normalized and rooted row graph is connected. All $120$ recorded
+fundamental cycles telescope exactly in source, response, and class charge.
+No displayed vertex lies in the zero residue fiber.
+
+**Neutral-path and lift finding.**
+
+| row | graph | residue image | charge subgroup | same-residue pairs | neutral path lengths |
+|---|---|---:|---:|---:|---|
+| $(5,3)$ | normalized | $4/5$ | $5/5$ | 2 | $1,1$ |
+| $(5,3)$ | rooted | $1/5$ | $1/5$ | 1 | $1$ |
+| $(7,4)$ | normalized | $17/47$ | $47/47$ | 2 | $2,4$ |
+| $(7,4)$ | rooted | $5/47$ | $47/47$ | 0 | — |
+| $(8,5)$ | normalized | $12/13$ | $13/13$ | 35 | $1$--$7$ |
+| $(8,5)$ | rooted | $5/13$ | $13/13$ | 2 | $1,1$ |
+
+All $42$ same-residue pairs are connected in their displayed graphs. The
+normalized paths comprise five class-neutral edges and $34$ neutral
+composites; the rooted paths comprise three class-neutral edge occurrences.
+
+Except on rooted row $(5,3)$, the observed edge charges generate the full
+ambient cyclic class group. This algebraic generation does not supply a legal
+path to a missing residue: all $82$ algebraically reachable missing residues
+across the other five graph rows fail at the first required bounded graph
+step. Thus the pilot separates charge-subgroup reachability from legal graph
+lifting; it does not prove global disconnection or impossibility.
+
+**Artifacts.**
+
+- [factual round summary](../../../../working_data/cap_tower_first_return/ctf_m4c_cell_edit_charge_round_20260728.md)
+- [authoritative v2 run summary](../../../../working_data/cap_tower_first_return/ctf_m4c_cell_edit_charge_pilot_v2_20260728_summary.md)
+- [graph database](../../../../working_data/cap_tower_first_return/ctf_m4c_cell_edit_charge_pilot_v2_20260728_graphs.sqlite)
+- [row aggregates](../../../../working_data/cap_tower_first_return/ctf_m4c_cell_edit_charge_pilot_v2_20260728_rows.csv)
+- [residue fibers](../../../../working_data/cap_tower_first_return/ctf_m4c_cell_edit_charge_pilot_v2_20260728_residues.csv)
+- [charge spectra](../../../../working_data/cap_tower_first_return/ctf_m4c_cell_edit_charge_pilot_v2_20260728_charges.csv)
+- [components](../../../../working_data/cap_tower_first_return/ctf_m4c_cell_edit_charge_pilot_v2_20260728_components.csv)
+- [neutral paths](../../../../working_data/cap_tower_first_return/ctf_m4c_cell_edit_charge_pilot_v2_20260728_neutral_paths.csv)
+- [failure witnesses](../../../../working_data/cap_tower_first_return/ctf_m4c_cell_edit_charge_pilot_v2_20260728_failures.jsonl)
+- [metadata](../../../../working_data/cap_tower_first_return/ctf_m4c_cell_edit_charge_pilot_v2_20260728_metadata.json)
+- [run log](../../../../working_data/cap_tower_first_return/ctf_m4c_cell_edit_charge_pilot_v2_20260728.log)
+- [launch script](../../../../working_data/cap_tower_first_return/run_ctf_m4c_cell_edit_charge_pilot_v2_20260728.zsh)
+
+**Reproducibility.**
+
+```text
+screen -dmS ctf_m4c_cell_edit_charge_pilot_v2_20260728 /bin/zsh working_data/cap_tower_first_return/run_ctf_m4c_cell_edit_charge_pilot_v2_20260728.zsh
+```
+
+The launcher and probe refuse to overwrite existing artifacts. A rerun
+requires fresh prefix, log, and session names.
+
+**Research significance.** Charged cell edits connect each finite normalized
+and rooted pilot language, and neutral composites are genuinely required on
+rows $(7,4)$ and $(8,5)$. Full charge-subgroup generation still fails to
+lift missing ambient residues even one legal step. The rooted quotient also
+creates substantial multigraph structure, so physical roots cannot replace
+indexed edge occurrences in later return-edit analysis.
+
+**Boundary.** These are exact finite facts only for the three-row U4 box.
+They neither prove connectivity on larger languages nor establish a finite
+motif grammar. The Cayley lift is a deterministic bounded diagnostic, not a
+complete search over all charge words. Common-refinement first-return
+annotations belong to M4d.
+
+## CTF-E12. Three-row first-return common-refinement atlas
+
+**Status:** Empirical — exhaustive for the accepted M4b/M4c transitions and
+declared rejected controls in the selected three-row pilot.
+
+**Question.** After preserving the cap-deletion, normalized-cell, and
+rooted-cell namespaces, what exact first-return partition edits occur, and
+does weighted common refinement reconstruct both endpoint return systems
+without assigning rational-only records an integral conclusion?
+
+**Domain.** The frozen rows
+
+```math
+(n,u)\in\{(5,3),(7,4),(8,5)\}
+```
+
+with 58 M4b cap endpoints, the same 58 normalized M4c endpoints, and 14
+occurrence-preserving M4a-rooted endpoints. The transition panel contains
+all 80 accepted cap deletions, all 93 normalized cell-edge occurrences,
+their 93 rooted multigraph occurrences, and all 332 rejected normalized
+cell attempts retained as controls. Height-zero accepted transitions remain
+typed N/A cases.
+
+**Method and arithmetic.** `tools/probe_ctf_first_return_refinement.py`
+validates the authoritative M4b and M4c input hashes and schemas, reconstructs
+every indexed endpoint, forms the sorted union of the two top-entrance
+boundary sets, and stores the exact weighted refinement of both native arc
+systems. It verifies CTF-R10's dense and peeled exchange holonomies,
+top-indicator correction, rational divided closure, source and response
+differences, and native-arc reconstruction. All calculations use exact
+integer or rational arithmetic. Integral adjacent-congruence fields are
+computed only when their endpoint hypotheses hold; proper block CRT windows
+remain explicitly unevaluated.
+
+**Transition and refinement finding.**
+
+| namespace | accepted | positive refinements | height-zero N/A | rejected controls | intervals |
+|---|---:|---:|---:|---:|---:|
+| cap deletion | 80 | 50 | 30 | 0 | 78 |
+| normalized cell | 93 | 85 | 8 | 332 | 136 |
+| rooted cell occurrence | 93 | 54 | 39 | 0 | 92 |
+| **Total** | **266** | **189** | **77** | **332** | **306** |
+
+The database contains 130 typed endpoint records, 134 native
+positive-height return arcs, 598 transition/control records, 306
+common-refinement intervals, and 423 native-refinement checks. The database,
+stream, checkpoint, metadata, and summary reconcile exactly, every stored
+validation flag is true, and the failure stream is empty.
+
+Among the 189 positive refinements, 79 leave the partition unchanged, 76
+have mixed split/merge anatomy, 18 concatenate source arcs, and 16 subdivide
+source arcs. The exact common refinement has one interval on 76 transitions,
+two on 109, and three on four. These four labels classify partition anatomy;
+they are not reconstructive motif definitions.
+
+**Integral-scope finding.** The 130 endpoint records comprise nine
+height-zero records and 121 positive-height records with nonintegral
+responses. Therefore every accepted transition is either height-zero N/A
+($77$ records) or has nonintegral endpoint scope ($189$ records). All
+integral-only adjacent-congruence fields are correctly NULL, and the pilot
+contains no proper-window CRT evidence.
+
+**Artifacts.**
+
+- [factual round summary](../../../../working_data/cap_tower_first_return/ctf_m4d_first_return_refinement_round_20260728.md)
+- [run summary](../../../../working_data/cap_tower_first_return/ctf_m4d_first_return_refinement_pilot_20260728_summary.md)
+- [refinement database](../../../../working_data/cap_tower_first_return/ctf_m4d_first_return_refinement_pilot_20260728_refinement.sqlite)
+- [streaming transition records](../../../../working_data/cap_tower_first_return/ctf_m4d_first_return_refinement_pilot_20260728_transitions.jsonl)
+- [failure stream](../../../../working_data/cap_tower_first_return/ctf_m4d_first_return_refinement_pilot_20260728_failures.jsonl)
+- [row aggregates](../../../../working_data/cap_tower_first_return/ctf_m4d_first_return_refinement_pilot_20260728_rows.csv)
+- [metadata](../../../../working_data/cap_tower_first_return/ctf_m4d_first_return_refinement_pilot_20260728_metadata.json)
+- [run log](../../../../working_data/cap_tower_first_return/ctf_m4d_first_return_refinement_pilot_20260728.log)
+- [detached launcher](../../../../working_data/cap_tower_first_return/run_ctf_m4d_first_return_refinement_pilot_20260728.zsh)
+
+**Reproducibility.**
+
+```text
+screen -dmS ctf_m4d_first_return_refinement_pilot_20260728 /bin/zsh working_data/cap_tower_first_return/run_ctf_m4d_first_return_refinement_pilot_20260728.zsh
+```
+
+The launcher and probe refuse to overwrite existing artifacts. A rerun
+requires fresh prefix, log, and session names.
+
+**Research significance.** Common refinement remains small throughout the
+finite pilot and exposes four recurring return-partition edit types while
+preserving exact arithmetic reconstruction. This supports a controlled
+Step 5 decoder search, but does not itself show that the annotations admit a
+compressed motif grammar.
+
+**Boundary.** The census is exact only on the frozen three-row M4 panel.
+Neither the four edit labels nor the small observed refinement counts imply
+stability on another row. No integral pin or proper CRT conclusion is
+available because the necessary integral endpoint scope is absent.

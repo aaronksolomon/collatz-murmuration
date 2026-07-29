@@ -589,8 +589,9 @@ Source:
 
 - **Amplitude cap and proper-window dichotomy (CTF-R3b).** — *Proved under
   the CTF-R3 hypotheses.* A positive mechanical eigenfunctional bounds every
-  entrance amplitude by
+  repayment coordinate by twice
   $2^{H-1}/[3(2^{1/u}-1)(2^{\varepsilon_{n,u}/u}-1)]$. Consequently the
+  entrance amplitudes obey the displayed half-size bound, and the
   first-return rank is bounded by twice an explicit CRT radius, or every
   entrance is uniquely pinned by a proper same-bridge window of that radius.
   The same cap gives an explicit row- and height-dependent bound on the first
@@ -609,14 +610,103 @@ Source:
   separate depth-to-divisibility theorem.
 
 - **Multidigit coupled peel and ordered excursions (CTF-R5).** — *Proved
-  under the CTF-R3 hypotheses.* Splitting the canonical dense repayment at a
-  binary digit depth chosen from the CTF-R3b amplitude cap gives an integral
-  high-digit recurrence with carry alphabet contained in
-  $\{-3,\ldots,3\}$. Every top-to-top interval is a zero-boundary segment and
-  decomposes uniquely into ordered nonnegative primitive excursions, whose
-  departures and returns have forced carries $2$ and $-3$. The result does
-  not prove that an excursion can be removed while preserving cap legality or
-  admissibility.
+  under the CTF-R3 hypotheses.* Binary digit splitting gives an exact
+  multidigit coupled peel. At the originally selected uniform depth, CTF-R3b
+  actually places the whole repayment below the digit wall, so its high
+  digit and carry are identically zero.
+
+- **Canonical digit-wall exactness and code rigidity (CTF-R5a).** — *Proved
+  in the coprime positive-determinant binary strip with
+  $u\ge2$ and $0<z<u$.* At the CTF-R5 uniform depth, full obstruction zero is
+  equivalent to vanishing signed digit debt.
+  At any common depth above two canonical profile heights, equality of their
+  modular low-digit codes forces equality of the profiles; every nonidentity
+  same-row move must change that code.
+
+- **Top-adaptive ordered excursions (CTF-R5b).** — *Proved under the CTF-R3
+  hypotheses.* Choosing the digit wall just above both the source scale and
+  the actual top-entrance maximum retains zero top boundaries and the
+  seven-symbol carry alphabet without forcing the whole high digit to zero.
+  Nontrivial ordered excursions occur exactly on an entrance-to-interior
+  dyadic-overshoot branch. No legality-preserving removal is claimed.
+
+- **Debt renormalization, class rotation, and the positive terminating basin
+  (CTF-R6).** — *Proved for odd-determinant bridge division, with the stated
+  legal binary-strip specializations.* The exact digit-debt recurrence is
+  lossless, begins at the coupled top peel, enters a seven-symbol
+  post-height alphabet, propagates support by at most one phase per scale,
+  rotates the cokernel class by $2^{-1}$, and terminates on the positive
+  rational-response locus exactly in class zero. Inside the integral bridge
+  image its full terminating basin is
+  $\mathsf A_a^{\mathrm{br}}\mathbb Z_{\ge0}^u$.
+
+- **Dual-orbit synchronization (CTF-R6a).** — *Proved on the positive
+  rational-response locus of a fixed indexed row.* The Archimedean
+  high-quotient carry follows the same debt step and always terminates. It
+  agrees with the modular debt at one scale, equivalently every scale,
+  exactly when the rational response is integral; the synchronization defect
+  obeys the exact signed-bit recurrence.
+
+- **Same-class scale coalescence (CTF-R7).** — *Proved for positive rational
+  responses on one fixed indexed odd-determinant row.* A class-neutral source
+  exchange has an exact integral signed-digit recurrence, and the two modular
+  debt orbits become identical after finitely many scales. This arithmetic
+  coalescence does not construct a legal-edit path.
+
+- **Interval boundary contraction of the scale fields (CTF-R7a).** —
+  *Proved for every nonempty fixed interval on one indexed row.* Contracted
+  modular debt, Archimedean carry, and synchronization defect each obey an
+  exact update involving only their two boundary bits. Different return
+  partitions must first be commonly refined.
+
+- **Rational cap-deletion contraction (CTF-R7b).** — *Proved for every
+  positive-height legal profile on a fixed positive-$D$ indexed row in the
+  binary increment strip.* Every superlevel deletion is a strict positive
+  rational-response contraction, independently of obstruction class.
+  CTF-R1's zero-charge criterion remains the additional condition for
+  integral-to-integral descent.
+
+- **Rational first-return contraction and divided closure (CTF-R7c).** —
+  *Proved for every positive-height legal profile on a fixed positive-$D$
+  indexed row in the binary increment strip.* Top-entrance and
+  first-repayment endpoint positivity, positive affine arc contraction, and
+  multiplicative divided closure extend over the rational branch. Full
+  peeled-vector nonnegativity, pin congruences, and CRT windows remain
+  integral-only.
+
+- **Indexed phase conjugacy and unit character transport (CTF-R8).** —
+  *Proved on a fixed positive-$D$ binary indexed row, with typed downstream
+  scopes.* Simultaneous cyclic rotation conjugates the indexed bridge
+  operator and transports source, response, modular debt, Archimedean carry,
+  synchronization, cap components, and positive-height return arcs. The
+  scalar obstruction label is multiplied by the explicit unit
+  $3^s2^{-E_s(a)}$; zero status, gcd, and additive class order are invariant.
+
+- **Fixed-clock canonical rerooting and physical class unit (CTF-R8a).** —
+  *Proved for normalized legal profiles on a fixed coprime lower-mechanical
+  clock.* The unique centered-walk maximum rotates the physical gap necklace
+  and resets the clock through an explicit nonconstant coboundary. The rooted
+  gap plus inverse phase reconstructs the input, both coprime stabilizers are
+  trivial, and the obstruction residue transports by the separate exact
+  bridge-gauge unit $\nu_{\mathrm{root}}(L)$.
+
+- **Fixed-index cap-layer face algebra and Boolean deletion closure
+  (CTF-R9).** — *Proved for normalized legal profiles on a fixed
+  binary-increment indexed row.* Superlevel deletion removes one cap rank,
+  adjusted deletion operators satisfy the exact face relation, and every
+  original-layer subset has a unique order-independent endpoint. Because a
+  binary legal profile attains every intermediate height, its fixed-profile
+  deletion closure is an oriented Boolean lattice; source, response, and
+  total obstruction charge telescope to the subset endpoint.
+
+- **Weighted common-refinement return calculus and exchange holonomy
+  (CTF-R10).** — *Proved on one fixed positive-determinant binary indexed
+  row, with positive height required for return data.* Weighted common
+  refinement reconstructs both native top-return systems, dense and peeled
+  holonomies are exact, and their dense-to-peeled conversion includes the
+  required top-indicator correction. Divided closure is rational; adjacent
+  congruences require an integral response and do not by themselves
+  establish CTF-R2 pins or a proper block CRT window.
 
 ### 1.3 AB minimax
 

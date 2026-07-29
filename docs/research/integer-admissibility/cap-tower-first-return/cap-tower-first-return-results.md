@@ -1,12 +1,26 @@
 # Cap-Tower First-Return Results
 
-**Date:** 2026-07-27  
-**Status:** Active proved-results layer with explicit conjectural boundary  
-**Scope:** Coprime cap descent and first-return geometry; weighted noncoprime energy  
-**Governing work ledger:** [`cap-tower-first-return-work.md`](cap-tower-first-return-work.md)  
+**Date:** 2026-07-28
+
+**Status:** Active proved-results layer with explicit conjectural boundary
+
+**Scope:** Coprime cap, scale, first-return, and root/phase geometry; weighted noncoprime energy
+
+**Governing work ledger:** [`cap-tower-first-return-work-02.md`](cap-tower-first-return-work-02.md)
+
 **Initial proof audit:** [`cap-tower-first-return-proof-audit.md`](cap-tower-first-return-proof-audit.md)
 
 **IA-05 local theory audit:** [`ia05_local_theory_audit.md`](../../../../working_data/ia05_theory_push_20260727/ia05_local_theory_audit.md)
+
+**CTF-R5 rigidity audit:** [`ctf_r5_rigidity_theory_audit_20260728.md`](../../../../working_data/cap_tower_first_return/ctf_r5_rigidity_theory_audit_20260728.md)
+
+**CTF-R6 scale-mechanics audit:** [`ctf-scale-mechanics-proof-audit.md`](ctf-scale-mechanics-proof-audit.md)
+
+**CTF-R7 mechanics-extension audit:** [`ctf-mechanics-extension-proof-audit.md`](ctf-mechanics-extension-proof-audit.md)
+
+**CTF-R8 root/phase audit:** [`ctf-root-phase-transport-proof-audit.md`](ctf-root-phase-transport-proof-audit.md)
+
+**CTF-R10 return-refinement audit:** [`ctf-first-return-refinement-proof-audit.md`](ctf-first-return-refinement-proof-audit.md)
 
 This file follows
 [`docs/research/results-file-standard.md`](../../results-file-standard.md),
@@ -227,7 +241,8 @@ $B-1\ge H$. More explicitly,
 ```
 
 **Proof.** The source outside the top $B$ levels is divisible by $2^B$.
-Since $\det(\mathsf A_a^{\mathrm{br}})=D$ is odd, the bridge is invertible
+Since
+$|\det(\mathsf A_a^{\mathrm{br}})|=D$ is odd, the bridge is invertible
 modulo $2^B$. Iterating the bridge recurrence gives the displayed finite
 window; its tail contains at least $B$ powers of $2$. ∎
 
@@ -689,7 +704,14 @@ Y_{n,u,H}
 {3(\alpha-1)(\vartheta-1)}.
 ```
 
-Every first-return entrance amplitude satisfies
+The positive eigenfunctional bounds the full repayment coordinatewise:
+
+```math
+0<\eta_t\le2Y_{n,u,H}
+\qquad(t\in\mathbb Z/u\mathbb Z).
+```
+
+Every first-return entrance amplitude therefore satisfies
 
 ```math
 1\le x_i\le Y_{n,u,H}.
@@ -1125,6 +1147,1639 @@ prove that deleting an excursion preserves the low-digit cap equation,
 canonical normalization, cap primitivity, or bridge admissibility. No
 legality-preserving descent or CTF-C2 exclusion is claimed.
 
+The selected-depth alternative is sharpened by CTF-R5a below: CTF-R3b
+already places every repayment coordinate below $2^{B_{\mathrm{dig}}}$.
+Thus the excursion branch at this particular depth is empty. The formal
+excursion mechanism becomes nonvacuous only after the adaptive rescaling in
+CTF-R5b.
+
+### CTF-R5a. Canonical digit-wall exactness and code rigidity
+
+**Status:** Proved in the coprime positive-determinant binary strip with
+$u\ge2$ and $0<z<u$.
+
+For a canonically rooted legal profile $L$, let
+
+```math
+y(L)
+:=
+(\mathsf A_a^{\mathrm{br}})^{-1}v^{\mathrm{temp}}(L)
+\in\mathbb Q_{>0}^u
+```
+
+be its unique global rational repayment, and define
+
+```math
+\operatorname{Code}_B(L)
+:=
+\left[
+(\mathsf A_a^{\mathrm{br}})^{-1}
+v^{\mathrm{temp}}(L)
+\right]_{2^B}
+\in\{0,\ldots,2^B-1\}^u
+```
+
+where the bracket denotes the unique coordinate representative of the
+modular solution
+$\mathsf A_a^{\mathrm{br}}\operatorname{Code}_B(L)
+\equiv v^{\mathrm{temp}}(L)\pmod{2^B}$,
+and its signed digit debt
+
+```math
+\operatorname{Debt}_B(L)
+:=
+\frac{
+v^{\mathrm{temp}}(L)
+-\mathsf A_a^{\mathrm{br}}\operatorname{Code}_B(L)
+}{2^B}
+\in\mathbb Z^u.
+```
+
+At the CTF-R5 depth $B=B_{\mathrm{dig}}$,
+
+```math
+\boxed{
+D\mid\operatorname{Char}_a(v^{\mathrm{temp}}(L))
+\iff
+\operatorname{Debt}_{B_{\mathrm{dig}}}(L)=0.}
+```
+
+On the integral branch,
+
+```math
+\operatorname{Code}_{B_{\mathrm{dig}}}(L)=\eta,
+\qquad
+\eta_{\mathrm{hi}}^{(B_{\mathrm{dig}})}=0,
+\qquad
+q_{\mathrm{dig}}^{(B_{\mathrm{dig}})}=0.
+```
+
+More generally, let $L,\widetilde L$ be profiles on the same indexed row,
+with a common phase alignment, and let
+
+```math
+B>\max\{\operatorname{ht}(L),\operatorname{ht}(\widetilde L)\}.
+```
+
+Then
+
+```math
+\operatorname{Code}_B(L)=\operatorname{Code}_B(\widetilde L)
+\quad\Longrightarrow\quad
+L=\widetilde L.
+```
+
+If both profiles support integral repayment, their repayment vectors and
+all digit carries are also equal. Thus every nonidentity same-row move must
+change the low-digit code.
+
+**Proof.** The positive eigenfunctional calculation in the CTF-R3b proof
+does not use integrality and gives
+
+```math
+0<y_t(L)\le2Y_{n,u,H}<2^{B_{\mathrm{dig}}}
+```
+
+at every coordinate. If the full obstruction vanishes, the unique rational
+repayment is integral and lies in the fundamental digit box, so it equals
+$\operatorname{Code}_{B_{\mathrm{dig}}}(L)$ and has zero debt. Conversely,
+zero debt gives an integral solution of the bridge equation; the positive
+Green kernel makes it positive.
+
+For injectivity, equality of the two codes gives
+
+```math
+v^{\mathrm{temp}}(L)
+\equiv
+v^{\mathrm{temp}}(\widetilde L)
+\pmod{2^B}.
+```
+
+Every source coordinate lies in $\{1,\ldots,2^B-1\}$, so the source vectors
+are equal. Canonical normalization gives
+
+```math
+2^{\operatorname{ht}(L)}
+=
+\max_t v_t^{\mathrm{temp}}(L)
+=
+\max_t v_t^{\mathrm{temp}}(\widetilde L)
+=
+2^{\operatorname{ht}(\widetilde L)}.
+```
+
+The heights agree, and
+$L_t=H-\nu_2(v_t^{\mathrm{temp}}(L))$ gives profile equality.
+Nonsingularity of $\mathsf A_a^{\mathrm{br}}$ gives the remaining claims.
+∎
+
+### CTF-R5b. Top-adaptive ordered excursions
+
+**Status:** Proved under the CTF-R3 hypotheses.
+
+Let
+
+```math
+M_{\mathrm{top}}
+:=
+\max_i\eta_{t_i^{\mathrm{top}}},
+\qquad
+B_{\mathrm{top}}
+:=
+1+\left\lfloor
+\log_2\max\{2^H,M_{\mathrm{top}}\}
+\right\rfloor.
+```
+
+Then
+
+```math
+H<B_{\mathrm{top}}\le B_{\mathrm{dig}},
+```
+
+every top entrance has zero high digit at depth $B_{\mathrm{top}}$, and
+
+```math
+-3
+\le
+q_{\mathrm{dig},t}^{(B_{\mathrm{top}})}
+\le
+3.
+```
+
+When $a_t=0$, the lower bound improves to $-1$. Every top-to-top interval
+therefore has zero high-digit boundary and decomposes uniquely into ordered
+primitive nonnegative excursions. Departures and returns obey the same
+forced carry laws as (CTF-R5.10)--(CTF-R5.11), with
+$B_{\mathrm{dig}}$ replaced by $B_{\mathrm{top}}$.
+
+The coordinate is nontrivial exactly when
+
+```math
+\max_t\eta_t\ge2^{B_{\mathrm{top}}},
+```
+
+which forces the entrance-to-interior dyadic separation
+
+```math
+\max_t\eta_t
+\ge2^{B_{\mathrm{top}}}
+>
+\max\{2^H,M_{\mathrm{top}}\}.
+```
+
+**Proof.** The definition gives
+$2^{B_{\mathrm{top}}}>\max\{2^H,M_{\mathrm{top}}\}$, so the top high digits
+vanish. Substitution in (CTF-R5.2) gives the same seven-symbol carry bound;
+the $a_t=0$ lower estimate is unchanged. RT-R1 interval composition and the
+departure/return argument from CTF-R5 give the ordered decomposition.
+CTF-R3b gives $M_{\mathrm{top}}\le2Y_{n,u,H}$ and CTF-R5.4 gives
+$2^H<2Y_{n,u,H}$, proving
+$B_{\mathrm{top}}\le B_{\mathrm{dig}}$. The last equivalence is the
+definition of the coordinatewise high digit. ∎
+
+This adaptive coordinate repairs the scale without supplying a descent.
+CTF-R5a still forbids a nonidentity move that preserves its complete
+low-digit code.
+
+## CTF-R6. Debt renormalization, class rotation, and the positive terminating basin
+
+**Status:** Proved. The recurrence and reconstruction statements hold for
+every integral matrix $A$ of odd determinant with $A\equiv I\pmod2$. The
+alphabet, cap, causal, and positive-basin statements use the displayed CTF
+binary-strip and positive-response hypotheses.
+
+For the canonical bridge operator
+$A:=\mathsf A_a^{\mathrm{br}}$, put
+
+```math
+v:=v^{\mathrm{temp}}(L),
+\qquad
+y:=A^{-1}v,
+```
+
+and write
+
+```math
+\operatorname{cl}_A(q):=q+A\mathbb Z^u.
+```
+
+For $B\ge1$, let $P_B\in\{0,\ldots,2^B-1\}^u$ be the unique solution of
+
+```math
+AP_B\equiv v\pmod{2^B},
+```
+
+and put
+
+```math
+Q_B^{\mathrm{mod}}
+:=
+\frac{v-AP_B}{2^B}.
+```
+
+Initialize $P_0=0$ and $Q_0^{\mathrm{mod}}=v$. Then the
+unique scale bit
+
+```math
+b_B:=[Q_B^{\mathrm{mod}}]_2\in\{0,1\}^u
+```
+
+gives the exact deterministic update
+
+```math
+\boxed{
+P_{B+1}=P_B+2^Bb_B,
+\qquad
+Q_{B+1}^{\mathrm{mod}}
+=
+\frac{Q_B^{\mathrm{mod}}-Ab_B}{2}.}
+\tag{CTF-R6.1}
+```
+
+At every depth,
+
+```math
+\boxed{
+v
+=
+A\sum_{j=0}^{B-1}2^jb_j
++2^BQ_B^{\mathrm{mod}}.}
+\tag{CTF-R6.2}
+```
+
+Thus the emitted bits and current debt state reconstruct the source exactly.
+For a legal dyadic profile,
+
+```math
+b_0=e^{\mathrm{top}},
+\qquad
+Q_1^{\mathrm{mod}}=q^{\mathrm{peel}}.
+\tag{CTF-R6.3}
+```
+
+The top $B$ codistance layers determine $P_B$ through
+
+```math
+P_B
+\equiv
+A^{-1}\operatorname{Cap}_{B-1}(L)
+\pmod{2^B},
+\tag{CTF-R6.4}
+```
+
+using the convention that $\operatorname{Cap}_{B-1}(L)$ is the full source
+when $B-1\ge H$. They need not determine the full debt state, whose lower
+source layers remain present.
+
+If $a_t\in\{0,1\}$ and $B>H$, then
+
+```math
+-3\le Q_{B,t}^{\mathrm{mod}}\le3,
+\qquad
+Q_{B,t}^{\mathrm{mod}}\ge-1
+\quad\text{when }a_t=0.
+\tag{CTF-R6.5}
+```
+
+For two debt states on the same indexed row, an initial difference supported
+on $S$ has its one-step difference supported on
+
+```math
+S\cup(S-1).
+\tag{CTF-R6.6}
+```
+
+Hence dependence expands by at most one cyclic phase per scale step until
+its causal cone wraps. This statement does not localize an edit that changes
+the indexed row or globally renormalizes the profile height.
+
+In the odd-order cokernel,
+
+```math
+\boxed{
+\operatorname{cl}_A(Q_B^{\mathrm{mod}})
+=
+2^{-B}\operatorname{cl}_A(v).}
+\tag{CTF-R6.7}
+```
+
+If the source class has additive order $o>1$, its class shadow has exact
+period $\operatorname{ord}_o(2)$. Every eventual vector-cycle period is a
+multiple of that class-shadow period; the converse is not asserted.
+
+On the positive rational-response locus,
+
+```math
+\boxed{
+\operatorname{cl}_A(v)=0
+\iff
+Q_B^{\mathrm{mod}}=0
+\text{ for some }B.}
+\tag{CTF-R6.8}
+```
+
+More generally, for every $z\in\mathbb Z^u$,
+
+```math
+\operatorname{Step}_a^{\mathrm{debt}}(Az)
+=
+A\left\lfloor\frac z2\right\rfloor,
+\qquad
+\operatorname{Step}_a^{\mathrm{debt}}(q)
+:=
+\frac{q-A[q]_2}{2}.
+\tag{CTF-R6.9}
+```
+
+Therefore the complete terminating basin inside $A\mathbb Z^u$ is exactly
+
+```math
+A\mathbb Z_{\ge0}^u.
+\tag{CTF-R6.10}
+```
+
+**Proof.** Odd determinant makes $A$ invertible modulo every $2^B$.
+Compatibility of the unique modular solutions defines $b_B$; subtraction of
+the depth-$B$ and depth-$(B+1)$ source decompositions gives
+(CTF-R6.1), and $A\equiv I\pmod2$ identifies $b_B$ with the coordinatewise
+parity of the current debt. Iteration gives (CTF-R6.2). The source parity of
+a legal dyadic profile is its top indicator, proving (CTF-R6.3), while
+source congruence modulo $2^B$ proves (CTF-R6.4).
+
+For $B>H$, substitute
+$1\le v_t<2^B$ and $0\le P_{B,t}<2^B$ into the coordinate bridge equation;
+its strict bounds give (CTF-R6.5). The update at phase $t$ uses only the
+current phases $t$ and $t+1$, which proves (CTF-R6.6). Passing
+(CTF-R6.2) to the cokernel and inverting multiplication by $2^B$ proves
+(CTF-R6.7) and the period divisibility.
+
+If $v=Ay$ with $y\in\mathbb Z_{>0}^u$, then $P_B=y$ and
+$Q_B^{\mathrm{mod}}=0$ once $2^B>\max_ty_t$. Conversely, zero debt gives
+$v=AP_B$; positive Green geometry makes the response strictly positive.
+Finally, direct substitution gives (CTF-R6.9), whose iterates reach zero
+exactly when $z$ is coordinatewise nonnegative. ∎
+
+### CTF-R6a. Dual-orbit synchronization
+
+**Status:** Proved on the positive rational-response locus of a fixed indexed
+row.
+
+Let $y=A^{-1}v\in\mathbb Q_{>0}^u$ and define
+
+```math
+Z_B^{\mathrm{ar}}
+:=
+\left\lfloor\frac y{2^B}\right\rfloor,
+\qquad
+\operatorname{Carry}_B^{\mathrm{ar}}
+:=
+AZ_B^{\mathrm{ar}}.
+```
+
+With
+
+```math
+\beta_B
+:=
+Z_B^{\mathrm{ar}}-2Z_{B+1}^{\mathrm{ar}}
+\in\{0,1\}^u,
+```
+
+the Archimedean carry follows the same scale map:
+
+```math
+\boxed{
+\operatorname{Carry}_{B+1}^{\mathrm{ar}}
+=
+\operatorname{Step}_a^{\mathrm{debt}}
+\left(\operatorname{Carry}_B^{\mathrm{ar}}\right).}
+\tag{CTF-R6a.1}
+```
+
+It always terminates. The positive supports
+$\{t:Z_{B,t}^{\mathrm{ar}}>0\}$ are nested decreasing, so their
+forward-scale components may shrink, split, and die but cannot be born or
+merge. No corresponding monotonicity is asserted for the signed support of
+$\operatorname{Carry}_B^{\mathrm{ar}}$.
+
+The modular and Archimedean orbits synchronize exactly on the integral
+response sheet:
+
+```math
+\boxed{
+Q_B^{\mathrm{mod}}
+=
+\operatorname{Carry}_B^{\mathrm{ar}}
+\text{ for one }B
+\iff
+y\in\mathbb Z_{>0}^u
+\iff
+\text{equality holds for every }B.}
+\tag{CTF-R6a.2}
+```
+
+For the synchronization defect
+
+```math
+\operatorname{Sync}_B
+:=
+Q_B^{\mathrm{mod}}
+-\operatorname{Carry}_B^{\mathrm{ar}},
+```
+
+one has
+
+```math
+\boxed{
+\operatorname{Sync}_{B+1}
+=
+\frac{
+\operatorname{Sync}_B-A(b_B-\beta_B)
+}{2}.}
+\tag{CTF-R6a.3}
+```
+
+**Proof.** Coordinatewise binary division gives
+$Z_{B+1}^{\mathrm{ar}}=\lfloor Z_B^{\mathrm{ar}}/2\rfloor$; applying
+(CTF-R6.9) proves (CTF-R6a.1) and finite termination. If the two scale states
+agree at depth $B$, then
+
+```math
+y=P_B+2^B\left\lfloor y/2^B\right\rfloor
+```
+
+is integral. Conversely, for integral $y$, the modular solution $P_B$ is its
+coordinatewise residue modulo $2^B$, so the displayed decomposition holds
+at every depth. Subtracting the modular and Archimedean recurrences proves
+(CTF-R6a.3). ∎
+
+This theorem identifies the exact synchronization wall but does not explain
+why the canonically normalized legal dyadic family avoids it.
+
+## CTF-R7. Same-class scale coalescence
+
+**Status:** Proved for two positive rational responses on one fixed indexed
+odd-determinant row.
+
+Let $v,\widetilde v\in\mathbb Z^u$ have responses
+$y=A^{-1}v$ and $\widetilde y=A^{-1}\widetilde v$, and use
+tilde-minus-untilded differences. At every scale,
+
+```math
+\boxed{
+\Delta Q_{B+1}^{\mathrm{mod}}
+=
+\frac{
+\Delta Q_B^{\mathrm{mod}}-A\Delta b_B
+}{2}.}
+\tag{CTF-R7.1}
+```
+
+If the pair is class-neutral, equivalently
+
+```math
+\Delta y:=\widetilde y-y\in\mathbb Z^u,
+```
+
+then
+
+```math
+\Delta y_B^{\mathrm{mod}}
+:=
+A^{-1}\Delta Q_B^{\mathrm{mod}}
+\in\mathbb Z^u
+```
+
+and
+
+```math
+\boxed{
+\Delta y_{B+1}^{\mathrm{mod}}
+=
+\frac{
+\Delta y_B^{\mathrm{mod}}-\Delta b_B
+}{2},
+\qquad
+\Delta y_0^{\mathrm{mod}}=\Delta y.}
+\tag{CTF-R7.2}
+```
+
+Moreover, every such positive class-neutral pair has a finite common modular
+tail:
+
+```math
+\boxed{
+\exists B_0\ \forall B\ge B_0:
+\quad
+\Delta P_B=\Delta y,\qquad
+\Delta Q_B^{\mathrm{mod}}=0,\qquad
+\Delta b_B=0.}
+\tag{CTF-R7.3}
+```
+
+**Proof.** Subtracting the two CTF-R6 recurrences proves (CTF-R7.1).
+Class neutrality makes $A^{-1}\Delta Q_B^{\mathrm{mod}}$ integral because
+$A\Delta P_B\equiv A\Delta y\pmod{2^B}$ and $A$ is invertible modulo
+$2^B$; applying $A^{-1}$ gives (CTF-R7.2).
+
+For one coordinate, write the positive rational response as $p/d$ in lowest
+terms with odd $d$. When $d>1$, its least residue $r_B$ modulo $2^B$
+satisfies
+
+```math
+dr_B=p+k_B2^B,
+\qquad
+1\le k_B\le d-1
+```
+
+for all sufficiently large $B$. Hence both $r_B$ and $2^B-r_B$ tend to
+infinity. Adding the fixed integer response difference eventually causes no
+wrap, so the two modular representatives differ by that integer. The
+integral case is immediate after both positive coordinates lie below
+$2^B$. Apply this argument coordinatewise to obtain (CTF-R7.3). ∎
+
+Finite coalescence is an arithmetic tail statement. It neither identifies
+the legal profiles nor constructs a path between them in a legal-edit graph.
+
+### CTF-R7a. Interval boundary contraction of the scale fields
+
+**Status:** Proved for every nonempty fixed interval on one indexed row.
+
+For a cyclic interval $I=[s,t)$ of length $\ell$, define
+
+```math
+A_I
+:=
+\prod_{r=0}^{\ell-1}2^{a_{s+r}+1},
+\qquad
+B_I:=3^\ell,
+```
+
+and
+
+```math
+\Theta_I(w)
+:=
+\sum_{r=0}^{\ell-1}
+3^{\ell-1-r}
+\left(
+\prod_{j=0}^{r-1}2^{a_{s+j}+1}
+\right)
+w_{s+r}.
+```
+
+For every $z$ and $w=Az$,
+
+```math
+\boxed{
+A_Iz_t-B_Iz_s=\Theta_I(w).}
+\tag{CTF-R7a.1}
+```
+
+Consequently the three scale fields contract to boundary-bit recurrences:
+
+```math
+\boxed{
+\Theta_I(Q_{B+1}^{\mathrm{mod}})
+=
+\frac{
+\Theta_I(Q_B^{\mathrm{mod}})
+-A_Ib_{B,t}
++B_Ib_{B,s}
+}{2},}
+\tag{CTF-R7a.2}
+```
+
+```math
+\boxed{
+\Theta_I(\operatorname{Carry}_{B+1}^{\mathrm{ar}})
+=
+\frac{
+\Theta_I(\operatorname{Carry}_B^{\mathrm{ar}})
+-A_I\beta_{B,t}
++B_I\beta_{B,s}
+}{2},}
+\tag{CTF-R7a.3}
+```
+
+and
+
+```math
+\boxed{
+\Theta_I(\operatorname{Sync}_{B+1})
+=
+\frac{
+\Theta_I(\operatorname{Sync}_B)
+-A_I(b_B-\beta_B)_t
++B_I(b_B-\beta_B)_s
+}{2}.}
+\tag{CTF-R7a.4}
+```
+
+**Proof.** Successive substitution in $Az=w$ proves
+(CTF-R7a.1). In particular,
+$\Theta_I(Ac)=A_Ic_t-B_Ic_s$. Apply this identity to the three
+CTF-R6--R6a scale recurrences; every interior bit term cancels. ∎
+
+When two profiles have different return partitions, these identities apply
+only after passing to their common refinement.
+
+### CTF-R7b. Rational cap-deletion contraction
+
+**Status:** Proved for every positive-height legal profile on a fixed
+positive-$D$ indexed row in the binary increment strip; no
+integral-repayment hypothesis is required.
+
+Put
+
+```math
+v:=v^{\mathrm{temp}}(L),
+\qquad
+y:=A^{-1}v\in\mathbb Q_{>0}^u.
+```
+
+For $1\le h\le H$, put
+
+```math
+e^{(h)}:=\mathbf1_{\{L\ge h\}},
+\qquad
+s^{(h)}:=ve^{(h)},
+\qquad
+\widetilde L:=L-e^{(h)}.
+```
+
+Then $\widetilde L$ is legal, has height $H-1$, and
+
+```math
+\boxed{
+v^{\mathrm{temp}}(\widetilde L)
+=
+\frac{v+s^{(h)}}2,
+\qquad
+y(\widetilde L)
+=
+\frac{
+y+A^{-1}s^{(h)}
+}{2}.}
+\tag{CTF-R7b.1}
+```
+
+Positive Green geometry gives the strict coordinatewise contraction
+
+```math
+\boxed{
+0<y(\widetilde L)<y.}
+\tag{CTF-R7b.2}
+```
+
+The target obstruction class is
+
+```math
+\operatorname{cl}_A(v^{\mathrm{temp}}(\widetilde L))
+=
+\frac12
+\left(
+\operatorname{cl}_A(v)
++\operatorname{cl}_A(s^{(h)})
+\right).
+\tag{CTF-R7b.3}
+```
+
+Consequently the oriented edge charge is
+
+```math
+\boxed{
+\kappa_h(L)
+:=
+\operatorname{cl}_A
+\left(
+v^{\mathrm{temp}}(\widetilde L)-v
+\right)
+=
+\frac12
+\left(
+\operatorname{cl}_A(s^{(h)})
+-
+\operatorname{cl}_A(v)
+\right).}
+\tag{CTF-R7b.4}
+```
+
+**Proof.** The legal step inequalities survive superlevel deletion, and a
+coordinate check proves the source identity. Applying $A^{-1}$ proves the
+response identity. Both $s^{(h)}$ and $v-s^{(h)}$ are nonzero and
+nonnegative; strict positive Green response therefore places
+$A^{-1}s^{(h)}$ strictly between zero and $y$. The cokernel identity follows
+from the source identity because multiplication by two is invertible in the
+odd-order cokernel. Subtracting $\operatorname{cl}_A(v)$ gives the edge charge.
+∎
+
+CTF-R1's obstruction criterion remains the exact additional condition for
+an already integral input response to descend to another positive integral
+response.
+
+### CTF-R7c. Rational first-return contraction and divided closure
+
+**Status:** Proved for every positive-height legal profile on a fixed
+positive-$D$ indexed row in the binary increment strip. Full peeled-state
+nonnegativity, pin congruences, and CRT windows retain their integral-sheet
+hypotheses.
+
+Put
+
+```math
+v:=v^{\mathrm{temp}}(L),
+\qquad
+y:=A^{-1}v\in\mathbb Q_{>0}^u.
+```
+
+Put
+
+```math
+e:=e^{\mathrm{top}},
+\qquad
+q^{\mathrm{peel}}
+:=
+\frac{v-Ae}{2},
+\qquad
+x:=A^{-1}q^{\mathrm{peel}}
+=
+\frac{y-e}{2}.
+```
+
+The source $q^{\mathrm{peel}}$ has value $-1$ exactly at top entrances and
+is nonnegative elsewhere. At every top entrance $t_i$, one has
+
+```math
+x_i:=x_{t_i}=\frac{y_{t_i}}2>0.
+```
+
+Let $I_i=[t_i,t_{i+1})$ be the cyclic top-to-top intervals and put
+
+```math
+q_i^{\mathrm{FR}}
+:=
+\Theta_{I_i}(q^{\mathrm{peel}}).
+```
+
+Then
+
+```math
+\boxed{
+A_ix_{i+1}-B_ix_i=q_i^{\mathrm{FR}}>0,
+\qquad
+\frac{q_i^{\mathrm{FR}}}{B_i}\ge\frac19.}
+\tag{CTF-R7c.1}
+```
+
+The positive rational entrance states obey the exact divided closure
+
+```math
+\boxed{
+\prod_i
+\left(
+1+\frac{q_i^{\mathrm{FR}}}{B_ix_i}
+\right)
+=
+\frac{2^n}{3^u}.}
+\tag{CTF-R7c.2}
+```
+
+**Proof.** The CTF-R2 top-peel sign and first-repayment calculation is
+source-only: the proper prefix residuals are negative powers of three, while
+the first repayment residual is
+$\sigma4^\ell-3^\ell>0$ for $\sigma\in\{1,2\}$. At an entrance,
+$e_{t_i}=0$, so $x_i=y_{t_i}/2>0$. Contracting through the first repayment
+and then through the remaining nonnegative sources gives
+(CTF-R7c.1). The CTF-R3 normalized minimum is the internal
+$\ell=1$ repayment $(4-3)/3^2=1/9$; appending nonnegative sources cannot
+lower it. Divide each affine arc equation by $B_ix_i$ and multiply
+around the lap; the endpoint ratios telescope to prove
+(CTF-R7c.2). ∎
+
+Over the rational branch, the affine equations and positive real
+inequalities survive. The complete vector
+$x\in\mathbb Z_{\ge0}^u$, its valuations, the integer pin classes, adjacent
+congruences, and proper block CRT windows are asserted only on the
+synchronized integral branch.
+
+## CTF-R8. Indexed phase conjugacy and unit character transport
+
+**Status:** Proved on a fixed positive-$D$ binary indexed row. The scale-field
+statements use the corresponding CTF-R6--CTF-R6a domains; cap and return
+annotations retain the typed legal-profile scopes stated below.
+
+Let $a\in\{0,1\}^u$ have weight $z$, put $n=u+z$, and assume
+
+```math
+D:=2^n-3^u>1.
+```
+
+For a cyclic vector $x$ define the left phase shift
+
+```math
+(\mathcal R_sx)_t:=x_{t+s},
+```
+
+with indices in $\mathbb Z/u\mathbb Z$. Write
+
+```math
+(A_ax)_t:=2^{a_t+1}x_{t+1}-3x_t.
+```
+
+Then every shift $s$ gives the exact indexed conjugacy
+
+```math
+\boxed{
+A_{\mathcal R_sa}\mathcal R_s
+=
+\mathcal R_sA_a,
+\qquad
+A_{\mathcal R_sa}
+=
+\mathcal R_sA_a\mathcal R_{-s}.}
+\tag{CTF-R8.1}
+```
+
+Consequently, source and response transport together:
+
+```math
+\boxed{
+A_{\mathcal R_sa}^{-1}(\mathcal R_sq)
+=
+\mathcal R_s(A_a^{-1}q).}
+\tag{CTF-R8.2}
+```
+
+Within the CTF-R6--CTF-R6a scopes, the modular solution, digit debt,
+Archimedean quotient and carry, and synchronization defect all rotate
+coordinatewise:
+
+```math
+\begin{aligned}
+\widetilde P_B&=\mathcal R_sP_B,
+&
+\widetilde Q_B^{\mathrm{mod}}&=\mathcal R_sQ_B^{\mathrm{mod}},
+&
+\widetilde b_B&=\mathcal R_sb_B,\\
+\widetilde Z_B^{\mathrm{ar}}&=\mathcal R_sZ_B^{\mathrm{ar}},
+&
+\widetilde{\operatorname{Carry}}_B^{\mathrm{ar}}
+&=\mathcal R_s\operatorname{Carry}_B^{\mathrm{ar}},
+&
+\widetilde{\operatorname{Sync}}_B&=\mathcal R_s\operatorname{Sync}_B.
+\end{aligned}
+\tag{CTF-R8.3}
+```
+
+Thus transient length, vector period, class-shadow period, Archimedean
+extinction depth, synchronization, support cardinality, and cyclic
+support-component count are indexed-phase invariants.
+
+The scalar character label does not remain literally fixed. Define
+
+```math
+\vartheta_{a,t}
+:=
+2^{\,t+\sum_{j=0}^{t-1}a_j}3^{u-1-t},
+\qquad
+\operatorname{Char}_a(q)
+:=
+\sum_{t=0}^{u-1}\vartheta_{a,t}q_t,
+```
+
+and, for $0\le s\le u$,
+
+```math
+E_s(a):=\sum_{j=0}^{s-1}(a_j+1),
+\qquad
+\mu_s(a):=3^s2^{-E_s(a)}\pmod D.
+```
+
+Then $\mu_s(a)$ is a unit modulo $D$, and
+
+```math
+\boxed{
+\operatorname{Char}_{\mathcal R_sa}(\mathcal R_sq)
+\equiv
+\mu_s(a)\operatorname{Char}_a(q)
+\pmod D.}
+\tag{CTF-R8.4}
+```
+
+For $r,s\ge0$ with $r+s\le u$, the units satisfy the cocycle and full-lap
+identities
+
+```math
+\boxed{
+\mu_{r+s}(a)
+\equiv
+\mu_r(\mathcal R_sa)\mu_s(a)
+\pmod D,
+\qquad
+\mu_u(a)\equiv1\pmod D.}
+\tag{CTF-R8.5}
+```
+
+Hence indexed phase transport preserves zero-class status, equality of
+simultaneously transported classes, $\gcd(\operatorname{Char}_a(q),D)$, and
+additive class order, while usually changing the chosen integer residue
+label.
+
+For a normalized legal profile, serialize each cyclic cap component by
+$(h,p,\ell)$: height, cyclic start, and cyclic length. Under
+$\mathcal R_s$, this token becomes
+
+```math
+(h,p-s,\ell).
+\tag{CTF-R8.6}
+```
+
+For a positive-height legal profile, top entrances and return arcs transport
+by the same cyclic rule. A height-zero profile has no top-entrance return
+partition, and a source-only object has neither cap nor return data.
+
+**Proof.** At phase $t$,
+
+```math
+(A_{\mathcal R_sa}\mathcal R_sx)_t
+=
+2^{a_{t+s}+1}x_{t+s+1}-3x_{t+s}
+=
+(\mathcal R_sA_ax)_t,
+```
+
+which proves (CTF-R8.1)--(CTF-R8.2). Rotation preserves the unique modular
+box representative and commutes with coordinatewise parity, floor, and the
+debt step; this proves (CTF-R8.3).
+
+Direct coefficient cancellation gives
+
+```math
+\operatorname{Char}_a(A_ax)=Dx_0.
+```
+
+If $y=A_a^{-1}q$, the bridge recurrence gives
+
+```math
+Dy_{t+1}
+\equiv
+3\,2^{-(a_t+1)}Dy_t
+\pmod D.
+```
+
+Here $Dy_t\in\mathbb Z$ because IA-R1.0 gives
+$DA_a^{-1}\in M_u(\mathbb Z)$.
+Iterating through $s$ phases proves (CTF-R8.4). Since
+$E_u(a)=n$ and $2^n\equiv3^u\pmod D$, the full-lap relation follows; splitting
+the phase path proves the cocycle on the displayed domain. The full-lap
+identity closes its cyclic extension. Multiplication by a unit preserves the
+listed class invariants. Level sets, top sets, and their cyclic component
+lengths rotate coordinatewise, proving (CTF-R8.6) and the typed return
+statement. ∎
+
+### CTF-R8a. Fixed-clock canonical rerooting and physical class unit
+
+**Status:** Proved for normalized legal profiles on a fixed coprime
+lower-mechanical clock.
+
+Assume additionally $\gcd(u,z)=1$ and freeze
+
+```math
+a_t^{\mathrm{ref}}
+:=
+\left\lfloor\frac{(t+1)z}{u}\right\rfloor
+-
+\left\lfloor\frac{tz}{u}\right\rfloor.
+```
+
+Let $L\in\mathbb Z_{\ge0}^u$ satisfy
+
+```math
+\min_tL_t=0,
+\qquad
+L_{t+1}\le L_t+a_t^{\mathrm{ref}},
+```
+
+and define the physical gap word
+
+```math
+\gamma_t
+:=
+a_t^{\mathrm{ref}}+L_t-L_{t+1}.
+\tag{CTF-R8a.1}
+```
+
+Put
+
+```math
+C_k
+:=
+u\sum_{t=0}^{k-1}\gamma_t-kz,
+\qquad
+0\le k<u.
+```
+
+Extend this centered walk periodically by $C_{k+u}:=C_k$. The $C_k$ on one
+period are pairwise distinct. Let $s_*$ be their unique maximizer and set
+
+```math
+\gamma_t^{\mathrm{root}}
+:=
+\gamma_{t+s_*}.
+```
+
+The canonical fixed-clock rooted profile is
+
+```math
+\boxed{
+L_t^{\mathrm{root}}
+:=
+\left\lfloor\frac{tz}{u}\right\rfloor
+-
+\sum_{r=0}^{t-1}\gamma_{r+s_*},
+\qquad
+0\le t\le u.}
+\tag{CTF-R8a.2}
+```
+
+It is nonnegative, has
+$L_0^{\mathrm{root}}=L_u^{\mathrm{root}}=0$, and reconstructs
+$\gamma^{\mathrm{root}}$. In terms of the input profile,
+
+```math
+\boxed{
+L_t^{\mathrm{root}}
+=
+L_{s_*+t}-L_{s_*}
++
+\left(
+\left\lfloor\frac{tz}{u}\right\rfloor
+-
+\sum_{r=0}^{t-1}a_{r+s_*}^{\mathrm{ref}}
+\right).}
+\tag{CTF-R8a.3}
+```
+
+The parenthesized mechanical-clock coboundary is generally nonconstant.
+Fixed-clock rerooting is therefore not plain coordinate rotation and can
+change height, normalized source, cap tree, top-return partition, and all
+derived scale seeds.
+
+The quotient is exactly reconstructive. Given
+$\gamma^{\mathrm{root}}$ and a phase $p$, put
+
+```math
+\gamma_t^{(p)}
+:=
+(\mathcal R_p\gamma^{\mathrm{root}})_t,
+\qquad
+d_0:=0,
+\qquad
+d_{t+1}:=d_t+a_t^{\mathrm{ref}}-\gamma_t^{(p)},
+```
+
+and normalize
+
+```math
+\boxed{
+L_t^{(p)}
+:=
+d_t-\min_{0\le j<u}d_j.}
+\tag{CTF-R8a.4}
+```
+
+This is the unique normalized fixed-clock presentation with gap word
+$\gamma^{(p)}$. The input profile is recovered at
+
+```math
+\boxed{
+p\equiv-s_*\pmod u.}
+\tag{CTF-R8a.5}
+```
+
+The fixed clock and every nonnegative length-$u$ gap word of weight $z$ have
+trivial cyclic stabilizer.
+
+Finally, put $H:=\max_tL_t$, $H':=\max_tL_t^{\mathrm{root}}$, and
+
+```math
+\chi^{\mathrm{src}}(L)
+:=
+\operatorname{Char}_{a^{\mathrm{ref}}}(v^{\mathrm{temp}}(L)).
+```
+
+Physical rerooting has its own exact character unit:
+
+```math
+\boxed{
+\chi^{\mathrm{src}}(L^{\mathrm{root}})
+\equiv
+\nu_{\mathrm{root}}(L)\,
+\chi^{\mathrm{src}}(L)
+\pmod D,
+\qquad
+\nu_{\mathrm{root}}(L)
+:=
+2^{H'-H+L_{s_*}}\mu_{s_*}(a^{\mathrm{ref}}).}
+\tag{CTF-R8a.6}
+```
+
+Negative exponents are interpreted in the unit group modulo the odd integer
+$D$. Hence physical rerooting preserves zero-class status, residue gcd with
+$D$, and additive obstruction-class order, though the literal residue
+usually changes.
+
+**Proof.** Legality makes $\gamma_t\ge0$, and telescoping gives
+$\sum_t\gamma_t=z$. If $C_i=C_j$ for $0\le i<j<u$, then
+
+```math
+u\sum_{t=i}^{j-1}\gamma_t=(j-i)z.
+```
+
+Coprimality forces $u\mid j-i$, a contradiction. At the unique maximizer,
+every proper rooted prefix satisfies
+
+```math
+\sum_{r=0}^{t-1}\gamma_{r+s_*}
+\le
+\left\lfloor\frac{tz}{u}\right\rfloor,
+```
+
+which proves nonnegativity in (CTF-R8a.2). Substitution of
+(CTF-R8a.1) gives the coboundary formula (CTF-R8a.3).
+
+The recurrence in (CTF-R8a.4) closes because the clock and gap word both
+have weight $z$. It reconstructs the requested gaps, and any two solutions
+of the first-difference equation differ by a constant, so minimum-zero
+normalization is unique. Since
+$\gamma^{\mathrm{root}}=\mathcal R_{s_*}\gamma$, the inverse phase is
+$-s_*$. A proper period repeated $k>1$ times would make $k$ divide both $u$
+and the total weight $z$, proving the stabilizer claim.
+
+For the character law, the IA-R2.1 bridge gauge gives the physical response
+coordinate
+
+```math
+x_t=2^{L_t-H}y_t.
+```
+
+Rerooting sends $x_0^{\mathrm{root}}$ to $x_{s_*}$. Since
+$L_0^{\mathrm{root}}=0$,
+
+```math
+y_0^{\mathrm{root}}
+=
+2^{H'-H+L_{s_*}}y_{s_*}.
+```
+
+Apply
+$\operatorname{Char}_{a^{\mathrm{ref}}}(q)\equiv Dy_0\pmod D$ and the
+phase recurrence from CTF-R8.4 to obtain (CTF-R8a.6). Its multiplier is a
+unit, proving the class invariants. ∎
+
+CTF-R8 and CTF-R8a provide two different durable maps. Indexed phase
+conjugacy transports stored fields by coordinate rotation. Fixed-clock
+physical rerooting transports the gap necklace, resets the mechanical clock,
+and then requires recomputation of derived source, cap, return, and scale
+fields. The physical unit (CTF-R8a.6) checks the recomputed obstruction
+class but does not turn the whole reroot map into coordinate transport.
+
+## CTF-R9. Fixed-index cap-layer face algebra and Boolean deletion closure
+
+**Status:** Proved for every normalized legal profile on a fixed
+binary-increment indexed row. The source, response, and class statements use
+the corresponding fixed odd-determinant bridge operator.
+
+Let $K\in\mathbb Z_{\ge0}^u$ be normalized and legal, and for
+$1\le h\le\operatorname{ht}(K)$ define
+
+```math
+\mathcal D_hK
+:=
+K-\mathbf1_{\{K\ge h\}}.
+\tag{CTF-R9.1}
+```
+
+Every $\mathcal D_hK$ is normalized and legal and has height one less. If
+
+```math
+\mathcal S_r(K):=\{t:K_t\ge r\},
+```
+
+then
+
+```math
+\boxed{
+\mathcal S_r(\mathcal D_hK)
+=
+\mathcal S_{\iota_h(r)}(K),
+\qquad
+\iota_h(r)
+:=
+\begin{cases}
+r,&r<h,\\
+r+1,&r\ge h.
+\end{cases}}
+\tag{CTF-R9.2}
+```
+
+Thus the cap tree of $\mathcal D_hK$ is obtained by deleting original rank
+$h$ and contracting parent chains across that rank. A height-one input maps
+to the empty height-zero cap tree.
+
+With standard right-to-left operator composition, for
+$1\le j<k\le\operatorname{ht}(K)$,
+
+```math
+\boxed{
+\mathcal D_{k-1}\circ\mathcal D_j
+=
+\mathcal D_j\circ\mathcal D_k.}
+\tag{CTF-R9.3}
+```
+
+More generally, fix a normalized legal profile $L$ of height $H$ and a
+subset $S\subseteq\{1,\ldots,H\}$. Put
+
+```math
+c_S(x)
+:=
+\left|S\cap\{1,\ldots,x\}\right|,
+\qquad
+L_t^S
+:=
+L_t-c_S(L_t).
+\tag{CTF-R9.4}
+```
+
+For any ordering $(h_1,\ldots,h_m)$ of $S$, define the dynamic threshold
+
+```math
+\widehat h_i
+:=
+h_i-
+\left|
+\{q<i:h_q<h_i\}
+\right|.
+\tag{CTF-R9.5}
+```
+
+Every $\widehat h_i$ is a valid current layer, and
+
+```math
+\boxed{
+\mathcal D_{\widehat h_m}\circ\cdots\circ
+\mathcal D_{\widehat h_1}(L)
+=
+L^S.}
+\tag{CTF-R9.6}
+```
+
+The endpoint is therefore independent of deletion order. If
+$\iota_S(r)$ is the $r$-th undeleted original rank, then
+
+```math
+\boxed{
+\mathcal S_r(L^S)
+=
+\mathcal S_{\iota_S(r)}(L).}
+\tag{CTF-R9.7}
+```
+
+The binary step inequality forces $L$ to attain every height
+$0,1,\ldots,H$. Hence $S\mapsto L^S$ is injective, and the deletion closure
+of one fixed profile is an oriented Boolean lattice.
+
+Writing $v(L)_t:=2^{H-L_t}$, the normalized endpoint source is
+
+```math
+\boxed{
+v(L^S)_t
+=
+2^{c_S(L_t)-|S|}v(L)_t.}
+\tag{CTF-R9.8}
+```
+
+For any adjusted deletion path from $L$ to $L^S$, its normalized source
+differences, exact response-numerator differences
+$\Delta N_i:=D A^{-1}\Delta v_i$, and actual oriented edge charges telescope:
+
+```math
+\boxed{
+\sum_i\Delta v_i
+=
+v(L^S)-v(L),}
+\tag{CTF-R9.9}
+```
+
+```math
+\boxed{
+\sum_i\Delta N_i
+=
+N(L^S)-N(L),}
+\tag{CTF-R9.10}
+```
+
+and
+
+```math
+\boxed{
+\sum_i\kappa_i
+=
+\operatorname{cl}_A
+\left(
+v(L^S)-v(L)
+\right).}
+\tag{CTF-R9.11}
+```
+
+**Proof.** CTF-R7b proves that every one-step deletion is normalized and
+legal and lowers the height by one. Coordinatewise,
+
+```math
+\mathcal D_hK_t
+=
+\begin{cases}
+K_t,&K_t<h,\\
+K_t-1,&K_t\ge h,
+\end{cases}
+```
+
+which proves (CTF-R9.2), including its cap-tree interpretation. Applying
+this formula twice gives (CTF-R9.3).
+
+For the general subset, suppose $T$ is the set of original layers already
+deleted and $h\notin T$. Then
+
+```math
+\mathbf1_{\{
+L_t-c_T(L_t)\ge h-c_T(h-1)
+\}}
+=
+\mathbf1_{\{L_t\ge h\}}.
+\tag{CTF-R9.12}
+```
+
+Thus deleting original layer $h$ at its adjusted current threshold subtracts
+exactly its original superlevel indicator. Induction proves
+(CTF-R9.5)--(CTF-R9.7).
+
+Along a cyclic path from a minimum site to a maximum site, binary legality
+allows upward increments of at most one, so every intermediate height is
+attained. The sequence $c_S(0),\ldots,c_S(H)$ therefore reconstructs $S$,
+proving injectivity and the Boolean-lattice statement. The endpoint height
+is $H-|S|$, so direct substitution into the dyadic source definition gives
+(CTF-R9.8). Equations (CTF-R9.9)--(CTF-R9.11) are the ordinary telescoping
+identities along a path with the already proved common endpoint. ∎
+
+The Boolean normal form is fixed-profile and height-dependent. Individual
+edge charges and intermediate states can depend on the deletion order; only
+the endpoint and total charge are fixed. Total zero charge does not make
+intermediate responses integral. Without the binary-increment hypothesis,
+the profile may skip heights and the Boolean injectivity conclusion can
+fail. CTF-R9 does not establish a height-uniform finite motif grammar for
+scale or first-return histories.
+
+## CTF-R10. Weighted common-refinement return calculus and exchange holonomy
+
+**Status:** Proved on one fixed positive-$D$ binary indexed row. Return and
+closure statements require positive-height legal profiles. The dense
+calculus is rational; adjacent congruences require a separate integral
+response hypothesis.
+
+Fix $a\in\{0,1\}^u$ of weight $z$, put $n=u+z$, and assume
+
+```math
+D=2^n-3^u>0
+```
+
+and the corresponding indexed bridge operator
+$\mathsf A_a^{\mathrm{br}}$. For a legal profile $L$, put
+
+```math
+v:=v^{\mathrm{temp}}(L),
+\qquad
+y:=(\mathsf A_a^{\mathrm{br}})^{-1}v,
+\qquad
+M:=Dy.
+```
+
+For a nonempty cyclic interval $I=[s,t)$ of length $\ell$, define
+
+```math
+A_I
+:=
+\prod_{r=0}^{\ell-1}2^{a_{s+r}+1},
+\qquad
+B_I:=3^\ell,
+```
+
+and
+
+```math
+\Theta_I(w)
+:=
+\sum_{r=0}^{\ell-1}
+3^{\ell-1-r}
+\left(
+\prod_{j=0}^{r-1}2^{a_{s+j}+1}
+\right)
+w_{s+r}.
+```
+
+Then
+
+```math
+\boxed{
+A_IM_t-B_IM_s
+=D\Theta_I(v).}
+\tag{CTF-R10.1}
+```
+
+For a second profile on the same indexed row, with target-minus-source
+difference $\Delta$, subtraction gives
+
+```math
+\boxed{
+A_I\Delta M_t-B_I\Delta M_s
+=D\Delta\Theta_I(v).}
+\tag{CTF-R10.2}
+```
+
+If $I$ is subdivided in cyclic order as
+$I=J_1\cdots J_r$, put
+
+```math
+W_k
+:=
+\left(\prod_{j<k}A_{J_j}\right)
+\left(\prod_{j>k}B_{J_j}\right).
+```
+
+The native interval data are reconstructed exactly by
+
+```math
+\boxed{
+A_I=\prod_kA_{J_k},
+\qquad
+B_I=\prod_kB_{J_k},
+\qquad
+\Theta_I(w)=\sum_kW_k\Theta_{J_k}(w).}
+\tag{CTF-R10.3}
+```
+
+Consequently, the sorted union of two positive-height legal profiles'
+top-entrance boundaries gives a common-refinement table from which both
+native return systems are recovered. An unweighted sum is not valid.
+
+Let $I_0,\ldots,I_{m-1}$ be the common-refinement intervals in cyclic order,
+starting at $t_0$, and put
+
+```math
+W_i
+:=
+\left(\prod_{j<i}A_{I_j}\right)
+\left(\prod_{j>i}B_{I_j}\right).
+```
+
+Full-lap composition of (CTF-R10.2), followed by cancellation of
+$D=2^n-3^u$, gives the dense exchange holonomy
+
+```math
+\boxed{
+\Delta M_{t_0}
+=
+\sum_iW_i\Delta\Theta_{I_i}(v).}
+\tag{CTF-R10.4}
+```
+
+Let $e$ be the top-level indicator and define the peeled source and response
+numerator by
+
+```math
+p:=\frac{v-\mathsf A_a^{\mathrm{br}}e}{2},
+\qquad
+M^{\mathrm p}:=\frac{M-De}{2}.
+```
+
+For
+
+```math
+T_I(\Delta e)
+:=
+A_I\Delta e_t-B_I\Delta e_s,
+```
+
+one has
+
+```math
+\boxed{
+2\Delta\Theta_I(p)
+=
+\Delta\Theta_I(v)-T_I(\Delta e)}
+\tag{CTF-R10.5}
+```
+
+and hence
+
+```math
+\boxed{
+A_I\Delta M_t^{\mathrm p}
+-
+B_I\Delta M_s^{\mathrm p}
+=
+D\Delta\Theta_I(p).}
+\tag{CTF-R10.6}
+```
+
+The full-lap peeled holonomy is
+
+```math
+\boxed{
+\Delta M_{t_0}^{\mathrm p}
+=
+\sum_iW_i\Delta\Theta_{I_i}(p).}
+\tag{CTF-R10.7}
+```
+
+The correction in (CTF-R10.5) is essential when the two top sets differ.
+
+For either positive-height profile separately, let its native top-to-top
+arcs have contraction factors $A_i,B_i$, positive peeled entrance
+numerators $M_i^{\mathrm p}$, and positive first-return contractions
+$q_i^{\mathrm{FR}}\in\mathbb Z_{>0}$. Then
+
+```math
+A_iM_{i+1}^{\mathrm p}
+-
+B_iM_i^{\mathrm p}
+=
+Dq_i^{\mathrm{FR}},
+```
+
+and the rational divided closure is
+
+```math
+\boxed{
+\prod_i
+\frac{
+B_iM_i^{\mathrm p}+Dq_i^{\mathrm{FR}}
+}{
+B_iM_i^{\mathrm p}
+}
+=
+\frac{2^n}{3^u}.}
+\tag{CTF-R10.8}
+```
+
+Only when $M\in D\mathbb Z^u$ may one set
+$x_i=M_i^{\mathrm p}/D\in\mathbb Z_{\ge0}$ and infer
+
+```math
+\boxed{
+B_ix_i\equiv-q_i^{\mathrm{FR}}\pmod{A_i},
+\qquad
+A_ix_{i+1}\equiv q_i^{\mathrm{FR}}\pmod{B_i}.}
+\tag{CTF-R10.9}
+```
+
+These are adjacent congruences, not the stronger CTF-R2 pin classes, and
+they do not by themselves certify a proper block CRT window.
+
+**Proof.** CTF-R7a applied to
+$\mathsf A_a^{\mathrm{br}}M=Dv$ gives (CTF-R10.1), and subtraction gives
+(CTF-R10.2). The two-segment identity
+
+```math
+\Theta_{J_1J_2}(w)
+=
+B_{J_2}\Theta_{J_1}(w)
++
+A_{J_1}\Theta_{J_2}(w)
+```
+
+proves (CTF-R10.3) by induction. Composing the interval equations around
+the indexed cycle proves (CTF-R10.4). The identities
+
+```math
+2\Delta M^{\mathrm p}=\Delta M-D\Delta e,
+\qquad
+\Theta_I(\mathsf A_a^{\mathrm{br}}\Delta e)=T_I(\Delta e)
+```
+
+give (CTF-R10.5)--(CTF-R10.7). CTF-R7c supplies positive rational
+first-return contraction and multiplication around the lap, proving
+(CTF-R10.8). Under the additional integral-response hypothesis, reduction
+of the arc equation modulo $A_i$ and $B_i$ proves (CTF-R10.9). ∎
+
+A height-zero profile has no top entrance or native return partition, so
+all return, refinement, peel, closure, and congruence fields are
+inapplicable. A rooted edge occurrence enters this calculus only after its
+indexed presentation has been reconstructed exactly. CTF-R10 neither
+constructs a legal edit nor identifies a finite motif grammar.
+
 ## 2. Open boundary
 
 ### CTF-C1. Universal proper-cap descent
@@ -1157,8 +2812,10 @@ constraints, the CTF-R3 closure identity, and the canonical boundary budget.
 
 The proved results reduce high-height exclusion to this coupled finite-rank
 geometric-arithmetic problem, but do not yet rule out its circuits.
-CTF-R5 reorganizes the same circuit into ordered bounded-carry excursions,
-but does not yet classify or legally remove those excursions.
+CTF-R5a shows that the original uniform digit depth has zero carry before
+any operator acts. CTF-R5b gives a nonvacuous ordered coordinate only on an
+entrance-to-interior overshoot branch, but does not exclude that branch or
+legally remove its excursions.
 
 ### Conditional noncoprime interface
 
@@ -1184,8 +2841,21 @@ here.
 | CTF-R3c | CTF-R2a, CTF-R3a, and exact odd endpoint CRT |
 | CTF-R4 | Canonical noncoprime sheet-energy identity plus pointwise divisibility |
 | CTF-R5 | CTF-R1b, CTF-R3b, binary digit decomposition, and RT-R1 interval composition |
+| CTF-R5a | CTF-R3b's coordinatewise amplitude bound, odd-determinant modular inversion, and canonical source normalization |
+| CTF-R5b | CTF-R5 digit decomposition at the top-adaptive depth and RT-R1 interval composition |
+| CTF-R6 | Odd-determinant modular inversion and the audited scale-mechanics derivation |
+| CTF-R6a | CTF-R6 plus coordinatewise Archimedean binary division |
+| CTF-R7 | CTF-R6 and the audited same-class scale-difference derivation |
+| CTF-R7a | Universal interval contraction applied to CTF-R6--CTF-R6a |
+| CTF-R7b | CRF-R6 legal deletion, positive Green geometry, and source linearity |
+| CTF-R7c | CTF-R2--CTF-R3 source-side repayment plus rational interval contraction |
+| CTF-R8 | Indexed bridge conjugacy, IA-R1.0 character isomorphism, and CTF-R6--CTF-R7 typed state fields |
+| CTF-R8a | CRF-R6--CRF-R6a maximum rooting, IA-R2.1 bridge gauge, and CTF-R8 character transport |
+| CTF-R9 | CTF-R7b plus exact superlevel reindexing and adjusted layer-subset induction |
+| CTF-R10 | CTF-R7a--CTF-R7c plus weighted common-refinement composition and top-indicator transport |
 
 The byte-exact received sources are:
 
 - [`snapshots/cap-tower-first-return-theory-return-2026-07-27.txt`](snapshots/cap-tower-first-return-theory-return-2026-07-27.txt);
-- [`snapshots/positive-closure-theory-return-2026-07-28.txt`](snapshots/positive-closure-theory-return-2026-07-28.txt).
+- [`snapshots/positive-closure-theory-return-2026-07-28.txt`](snapshots/positive-closure-theory-return-2026-07-28.txt);
+- [`snapshots/ctf-r5-rigidity-theory-return-2026-07-28.txt`](snapshots/ctf-r5-rigidity-theory-return-2026-07-28.txt).

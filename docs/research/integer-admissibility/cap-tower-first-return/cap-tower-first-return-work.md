@@ -2,7 +2,8 @@
 
 Date opened: 2026-07-27
 
-Status: active append-only theory audit ledger
+Status: closed after Entry 13; continued by
+[`cap-tower-first-return-work-02.md`](./cap-tower-first-return-work-02.md)
 
 ## Seed Context
 
@@ -594,3 +595,205 @@ The highest-value follow-up questions are:
 This entry updates the RT and CTF results files and the theorem index only.
 It does not update IA Directions 05, canonical conjectures, debts, State
 Packet 06, root TODOs, or broader navigation.
+
+## Entry 11: Post-Return Exact Probe Round
+
+**Status: completed 2026-07-28; exact finite probes recorded without results
+promotion or strategy reconciliation.**
+
+Three streaming, detached-ready probes were implemented with focused tests:
+same-bridge CTF-R3a CRT windows, local CTF-R5 digit excursions, and the
+block-free RT-R16 scalar sieve. The commands, raw artifacts, arithmetic
+predicates, and boundaries are consolidated in
+[`ctf_post_return_probe_round_20260728.md`](../../../../working_data/cap_tower_first_return/ctf_post_return_probe_round_20260728.md).
+
+On all $1{,}552{,}622$ bridges in CTF-E1's existing exact census, the CRT
+probe tested $618{,}879$ candidate roots: $444{,}326$ were excluded by a
+proper same-bridge window and the remaining $174{,}553$ were
+terminal-crossing. No proper finite CRT intersection survived. This panel
+contains no CTF-R2a closest-row row or wholly five-arc contracted bridge, so
+it isolates the terminal-crossing boundary but does not discharge the
+closest-row symbolic-tree question.
+
+At the declared depths $B=H+2,H+3$, the local CTF-R5 probe retained
+$922{,}462$ exact bounded-carry paths and $3{,}167$ primitive excursions.
+Every excursion was elementary:
+
+```math
+(Z_t)=(0,1,0),
+\qquad
+(q_t)=(2,-3).
+```
+
+This excludes non-elementary excursions only in the displayed finite local
+relaxation; it does not supply global dense repayment or a cap-compatible
+removal. Finally, the RT-R16 calibration rejected every fixed lift on twelve
+small reduced rows but retained the scalar candidate
+$(n_0,u_0,\bar k,p)=(46,29,0,31)$. That witness confirms that the block-free
+necessary inequalities alone do not furnish universal row closure.
+
+## Entry 12: Canonical Digit-Wall Collapse and Adaptive-Scale Probe Round
+
+**Status: completed 2026-07-28; corrected proved result and exact finite
+diagnostics recorded without strategy reconciliation.**
+
+The received rigidity return is preserved byte-exactly as
+[`ctf-r5-rigidity-theory-return-2026-07-28.txt`](./snapshots/ctf-r5-rigidity-theory-return-2026-07-28.txt),
+with SHA-256 digest
+`a20b19408bd7bb8777701cfd81f84e61325a207365db0d586006cb2709216cf3`.
+Its claim audit and symbol reconciliation are
+[`ctf_r5_rigidity_theory_audit_20260728.md`](../../../../working_data/cap_tower_first_return/ctf_r5_rigidity_theory_audit_20260728.md).
+
+The decisive deduction is a correction to Entry 10's CTF-R5 interpretation.
+CTF-R3b already proves
+
+```math
+0<\eta_t\le2Y_{n,u,H}
+\qquad\text{for every }t.
+```
+
+Since
+
+```math
+B_{\mathrm{dig}}
+=
+1+\left\lfloor\log_2(2Y_{n,u,H})\right\rfloor,
+```
+
+the canonical-depth high digit and carry are identically zero. CTF-R5's
+ordered-excursion alternative is therefore empty at that depth. CTF-R5a
+records the resulting exact wall predicate
+
+```math
+D\mid\operatorname{Char}_a(v^{\mathrm{temp}}(L))
+\iff
+\operatorname{Debt}_{B_{\mathrm{dig}}}(L)=0
+```
+
+and proves that a common low-digit code above two profile heights determines
+the canonical profile. The received fixed-code rigidity and entrance-wall
+claims are correct, but the latter has empty antecedent at the canonical
+depth.
+
+The received $(011;2,1,-3)$ atom is an exact local affine-lattice
+countermodel to fixed-code contraction, not an actual CTF-R5 excursion. Its
+displayed internal states exceed the global CTF-R3b bound; its bridge also
+has nonzero full obstruction and lies outside the CTF-R2a $u\ge67$ scope.
+
+CTF-R5b repairs the coordinate at the actual top-adaptive depth
+
+```math
+B_{\mathrm{top}}
+=
+1+\left\lfloor
+\log_2\max\{2^H,\max_i\eta_{t_i^{\mathrm{top}}}\}
+\right\rfloor.
+```
+
+This retains zero top boundaries and the seven-symbol carry alphabet without
+forcing the whole high digit to vanish. It becomes nontrivial only under an
+entrance-to-interior dyadic overshoot and still supplies no fixed-code
+descent.
+
+The exact finite follow-up is consolidated in
+[`ctf_scale_exchange_probe_round_20260728.md`](../../../../working_data/cap_tower_first_return/ctf_scale_exchange_probe_round_20260728.md).
+On all $1{,}552{,}622$ bridges in CTF-E1's census, $339{,}136$ globally
+glued rational responses overshot their top-adaptive scale. They contained
+$1{,}198{,}812$ primitive excursions, including $11{,}800$ non-elementary
+ones and six decorated $011$ atoms. Thus legality, positive rational gluing,
+and adaptive scaling do not themselves eliminate the overshoot branch.
+Every witness remained outside the integral zero-obstruction class.
+
+The exact obstruction-class incidence audit found $1{,}541{,}084$ classes,
+of which $1{,}529{,}673$ were singletons. Only $10{,}543$ profiles had a
+lower positive-height representative in the same class; the zero class was
+empty. The finite theorem track therefore remains untested, while the
+surrounding language shows that class-preserving height exchanges are sparse
+and typically broad-support.
+
+The surviving hard edge is a code-changing, full-modulus source exchange on
+the zero obstruction class, or a different direct exclusion of that class.
+Canonical-depth atom classification cannot supply it. This entry updates the
+CTF results, theorem index, workspace navigation, and the two factual probe
+summaries only. It does not update IA Directions 05, State Packet 06,
+canonical debts, root TODOs, or broader strategy documents.
+
+**Recording note.** The two complete finite panels were also promoted as
+CTF-E5 and CTF-E6 in the empirical-results file; no additional computation
+or strategy reconciliation was performed.
+
+## Entry 13: Geometry-And-Mechanics Research Proposal
+
+**Status: completed 2026-07-28; standalone mechanism-first proposal recorded
+without canonical strategy reconciliation or probe launch.**
+
+The user redirected the next CTF phase from immediate closure or exclusion
+toward the full geometry and mechanics, with the zero obstruction class
+retained as one distinguished diagnostic fiber. The resulting proposal is
+[`ctf-geometry-mechanics-proposal-2026-07-28.md`](./ctf-geometry-mechanics-proposal-2026-07-28.md).
+
+The review distinguishes three scopes. Over $\mathbb Q$, every positive legal
+source has a unique positive rational response and the cokernel obstruction
+disappears. In the unrestricted positive integral source lattice, the zero
+fiber is abundant; if $o_A(v)$ is the additive order of the document-local
+class $\operatorname{cl}_A(v)$, then $o_A(v)v$ has positive integral
+repayment. The open intersection is with the
+canonically normalized legal dyadic sources. CTF-E1 contains no such
+positive-height specimen, while the known $(2,1)$ cycle remains the
+$D=1$, height-zero boundary calibration.
+
+The proposal's leading working mechanism is the modular digit-debt ladder.
+With $P_0=0$, $Q_0^{\mathrm{mod}}=v$, and
+$b_B=[Q_B^{\mathrm{mod}}]_2$,
+
+```math
+P_{B+1}=P_B+2^Bb_B,
+\qquad
+Q_{B+1}^{\mathrm{mod}}
+=
+\frac{
+Q_B^{\mathrm{mod}}-\mathsf A_a^{\mathrm{br}}b_B
+}{2}.
+```
+
+Here $P_B=\operatorname{Code}_B(L)$,
+$Q_B^{\mathrm{mod}}=\operatorname{Debt}_B(L)$, and
+$Q_1^{\mathrm{mod}}=q^{\mathrm{peel}}$. Above the profile height,
+$Q_B^{\mathrm{mod}}$ lies in the CTF seven-symbol alphabet; its cokernel
+class is $2^{-B}\operatorname{cl}_A(v)$, where $2^{-B}$ means
+multiplication by the inverse of $2^B$ in the odd-order cokernel. On the
+positive legal-source locus, zero obstruction is equivalent to eventual
+absorption at
+$Q_B^{\mathrm{mod}}=0$.
+
+The Archimedean carry
+
+```math
+\mathsf A_a^{\mathrm{br}}
+\left\lfloor
+\frac{(\mathsf A_a^{\mathrm{br}})^{-1}v}{2^B}
+\right\rfloor
+```
+
+follows the same scale map but always terminates. It agrees with the modular
+debt at one, equivalently every, scale exactly when the rational repayment is
+integral. This makes integer admissibility a synchronization condition
+between two full dynamics and places the CTF-E5 rational excursions in the
+Archimedean orbit rather than the modular zero-class orbit.
+
+A read-only aggregation of the existing CTF-E6 class database gives
+$11{,}286$ classes of size two, $123$ of size three, and two of size four,
+for exactly $11{,}667$ unordered within-class pairs. The proposal therefore
+prioritizes a staged mechanics atlas, full positive-height pair anatomy,
+cap-deletion and charged legal-edit dynamics, interval-holonomy motifs, and
+reverse terminating-basin analysis before any renewed closure assessment.
+
+The digit-debt and synchronization identities are working exact deductions,
+not yet stable `CTF-R*` results. They require a separate proof/scope audit
+before results-file or theory-index promotion. That audit must also repair
+the harmless determinant-orientation shorthand in CTF-R1b: for the displayed
+bridge operator,
+$\det\mathsf A_a^{\mathrm{br}}=(-1)^{u-1}(2^n-3^u)$, while all cited
+invertibility and cokernel arguments use its magnitude $D$. No probe,
+canonical directions update, state-packet update, debt-table update, or
+root-TODO update is part of this entry.

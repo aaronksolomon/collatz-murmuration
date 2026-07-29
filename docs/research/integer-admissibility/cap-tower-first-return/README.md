@@ -1,6 +1,6 @@
 # Cap-Tower First-Return Workspace
 
-Status: active results workspace; `CTF-R1`--`CTF-R4` formally audited  
+Status: active results workspace; `CTF-R1`--`CTF-R7c` formally audited
 Opened: 2026-07-27
 
 This workspace audits a proposed height-independent organization of the
@@ -34,8 +34,10 @@ retaining vertical cap descent as an alternate open theorem.
 
 ## Documents
 
+- [`cap-tower-first-return-work-02.md`](./cap-tower-first-return-work-02.md) —
+  active append-only geometry-and-mechanics work ledger.
 - [`cap-tower-first-return-work.md`](./cap-tower-first-return-work.md) —
-  active append-only theory audit and development ledger.
+  predecessor theory-audit and development ledger, closed after Entry 13.
 - [`cap-tower-first-return-audit-todo.md`](./cap-tower-first-return-audit-todo.md)
   — claim-by-claim verification and promotion gates.
 - [`cap-tower-first-return-symbol-audit.md`](archive/cap-tower-first-return-symbol-audit.md)
@@ -44,8 +46,17 @@ retaining vertical cap descent as an alternate open theorem.
   — formal disposition, scope corrections, and promotion decision.
 - [`cap-tower-wall-assessment-proof-audit.md`](./cap-tower-wall-assessment-proof-audit.md)
   — second-return wall, prefix-locking, adjacent-minimum, and dependency audit.
+- [`ctf_r5_rigidity_theory_audit_20260728.md`](../../../../working_data/cap_tower_first_return/ctf_r5_rigidity_theory_audit_20260728.md)
+  — canonical-depth collapse, received-return audit, and adaptive-scale repair.
+- [`ctf-geometry-mechanics-proposal-2026-07-28.md`](./ctf-geometry-mechanics-proposal-2026-07-28.md)
+  — standalone mechanism-first program and staged work order.
+- [`ctf-scale-mechanics-proof-audit.md`](./ctf-scale-mechanics-proof-audit.md)
+  — completed proof and symbol audit for the digit-debt and dual-orbit package.
+- [`ctf-mechanics-extension-proof-audit.md`](./ctf-mechanics-extension-proof-audit.md)
+  — same-class, interval, rational cap-deletion, and rational first-return
+  scope audit.
 - [`cap-tower-first-return-results.md`](./cap-tower-first-return-results.md)
-  — standalone proved `CTF-R1`--`CTF-R4` results and conjectural boundary.
+  — standalone proved `CTF-R1`--`CTF-R7c` results and conjectural boundary.
 - [`cap-tower-first-return-emp-results.md`](./cap-tower-first-return-emp-results.md)
   — durable exact finite cap-tower and first-return graph findings.
 - [`prompts/positive-closure-2026-07-27.md`](./prompts/positive-closure-2026-07-27.md)
@@ -54,7 +65,7 @@ retaining vertical cap descent as an alternate open theorem.
   provenance.
 
 The results and empirical-results files follow the repository results-file
-standard. CTF-E1--CTF-E4 record the authorized exact finite probe round;
+standard. CTF-E1--CTF-E6 record the completed exact finite probe rounds;
 further computation requires a separately stated structural question and
 scope.
 
