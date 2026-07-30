@@ -12,6 +12,11 @@ of Part I; the polynomial consequences occupy Part II; Part III extends the
 same construction beyond coprime rows. A short reconstruction of the V1
 starting point is therefore more useful than a list of imported symbols.
 
+Labels such as ML-R4, RE-R1, and RT-R4 are stable identifiers for results in
+the source files linked at the end of the document. They provide
+cross-references and provenance; knowing the labels is not a prerequisite
+for following the explanation.
+
 The shortcut Collatz branches are
 
 ```math

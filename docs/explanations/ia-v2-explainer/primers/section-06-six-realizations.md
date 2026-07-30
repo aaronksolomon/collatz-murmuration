@@ -68,7 +68,7 @@ $\gamma^u=2$ and $\gamma^n=3$ modulo $D$. Negative powers cause no
 difficulty here: $\gamma$ is a unit modulo $D$, so
 $\gamma^{-m}$ means the inverse of $\gamma^m$.
 
-The exact scalar identity joining the final two columns is
+The exact scalar identity joining the last two scalar realizations is
 
 ```math
 \rho(w)=F(L)
@@ -115,6 +115,8 @@ All six entries vanish simultaneously:
 ```math
 \boxed{
 [\mathbf w]=0
+\quad\Longleftrightarrow\quad
+-2^n[\kappa]=0
 \quad\Longleftrightarrow\quad
 [\mathbf1]=0
 \quad\Longleftrightarrow\quad

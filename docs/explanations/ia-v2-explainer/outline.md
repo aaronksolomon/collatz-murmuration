@@ -1,5 +1,10 @@
 # IA V2 Explainer — Working Outline
 
+> **Superseded drafting provenance.** The approved foundational expansion and
+> current reader contract are recorded in
+> [`primer-reintegration-plan.md`](primer-reintegration-plan.md). This outline
+> is retained as the compact draft's historical design record.
+
 Date: 2026-07-26 (reset)
 Status: revised outline — previous version was scoped to v2 manuscript alone
 

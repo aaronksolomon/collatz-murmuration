@@ -1,5 +1,11 @@
 # IA V2 Explainer — Working Todo
 
+> **Superseded drafting provenance.** The foundational expansion was governed
+> by [`primer-reintegration-plan.md`](primer-reintegration-plan.md) and
+> assembled into the canonical explainer on 2026-07-30. This older todo is
+> retained to document the compact draft's development; its audience
+> assumptions and open phases are not current.
+
 Date opened: 2026-07-26 (reset 2026-07-26; expansion plan added 2026-07-26)
 
 ## Purpose

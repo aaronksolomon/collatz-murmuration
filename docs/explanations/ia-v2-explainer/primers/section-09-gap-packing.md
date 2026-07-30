@@ -280,8 +280,9 @@ the first packing bound:
 ```
 
 The second bound removes the individual gap lengths. For $p\ge1$, the
-function $x\mapsto3^{px}$ is convex. Jensen’s inequality applied to the
-average spacing $u/K$ gives
+function $x\mapsto3^{px}$ is convex. Jensen’s inequality says that the
+average of a convex function is at least its value at the average. Applied
+to the spacing average $u/K$, it gives
 
 ```math
 \frac1K\sum_{i=1}^K3^{pm_i}

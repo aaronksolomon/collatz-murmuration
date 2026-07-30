@@ -359,7 +359,11 @@ provide.
 ### Four coefficient regimes
 
 Part III uses the same formulas over several coefficient rings, but their
-roles are not interchangeable.
+roles are not interchangeable. The notation
+$\mathscr K_d\otimes\mathbb Q$ or
+$\mathscr K_d\otimes\mathbb C$ means that the same finite basis is retained
+while its coefficients are allowed to be rational or complex,
+respectively.
 
 | Object | What changes | What it is used for |
 |---|---|---|

@@ -1,7 +1,7 @@
 # IA V2 §2 Primer Pilot — Comparison
 
 Date: 2026-07-29
-Status: reviewed pilot; no integration into the explainer
+Status: reviewed pilot; local candidate accepted and assembled into the explainer
 
 ## Scope and independence
 
