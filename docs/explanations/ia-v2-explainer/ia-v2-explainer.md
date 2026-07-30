@@ -146,8 +146,9 @@ Part III then develops its transfer framework on every positive-$D$ row.
 
 ### The mechanical reference and legal bridges
 
-On a coprime row, list the $u$ odd steps cyclically and record the number of
-intervening zero-steps. The balanced reference distribution is encoded by
+On a coprime row in the cycle strip $0<z<u$, list the $u$ odd steps
+cyclically and record the number of intervening zero-steps. The balanced
+reference distribution is encoded by
 
 ```math
 a_t
@@ -1890,8 +1891,11 @@ a_i
 \left\lfloor\frac{(i+1)z}{u}\right\rfloor
 -
 \left\lfloor\frac{iz}{u}\right\rfloor
-\in\{0,1\}.
+\in\mathbb Z_{\geq0}.
 ```
+
+In the cycle strip $0<z<u$, these increments specialize to $0$ or $1$.
+The general RE-R5 gauge below needs only their nonnegativity.
 
 A legal canonical bridge $L=(L_0,\ldots,L_u)$ satisfies
 
@@ -2575,8 +2579,8 @@ H_r=L_{\pi(r)}.
 
 No height has been added or removed; only its position has changed. This
 reordering matters because multiplication by $X^z$ in the quotient ring of
-§8 advances one temporal step. Residue order turns that algebraic action into
-an ordinary permutation of coefficient positions.
+§8 couples consecutive temporal slots. With the reverse-exponent convention
+used here, it carries slot $t+1$ into slot $t$, not $t$ into $t+1$.
 
 The mechanical increment records the possible wrap in this permutation:
 
@@ -2586,10 +2590,19 @@ r_{t+1}=r_t+z-ua_t.
 
 If $r_t+z<u$, then $a_t=0$ and the next rank is obtained by ordinary
 addition. If $r_t+z\ge u$, then $a_t=1$ and one copy of $u$ is removed.
-In §8, these are exactly the two cases in which multiplying a monomial by
-$X^z$ either stays below degree $u$ or uses $X^u=2$ once. The
-temporal-to-residue permutation is therefore adapted to the algebra rather
-than chosen only to make the height plot look simpler.
+Writing $e_t=u-1-r_t$, the exact monomial identity is
+
+```math
+X^zX^{e_{t+1}}
+=
+X^{e_t+ua_t}
+=
+2^{a_t}X^{e_t}
+\qquad\text{in }\mathbb Z[X]/(X^u-2).
+```
+
+The temporal-to-residue permutation is therefore adapted to the algebra
+rather than chosen only to make the height plot look simpler.
 
 Let
 
@@ -6379,10 +6392,10 @@ The results used in Parts I and II have the following scope.
 | RE-R4 | exact Knight quotient and Laurent-ideal membership test | every coprime positive-$D$ row |
 | RE-R5 | odd-phase elimination and the bridge-gauge representative | legal canonical bridges in the canonical odd-step root |
 | RE-R6 | six exact realizations of one obstruction class | the legal, canonical, coprime positive-$D$ overlap, at a canonical odd-step root |
-| V2 boundary theorem | primitive lossless boundary and unique integral quotient when admissible | nonzero legal bridge on a coprime positive-$D$ row |
-| V2 orbit recovery | a separate positive quotient recovers the odd orbit by exact $2$-valuations | integer-admissible coprime bridge |
-| V2 packing theorem | gap divisibility and coefficient-norm lower bounds | integer-admissible coprime bridge of least period |
-| V2 Corollary 5.7 | $\liminf K/\sqrt u\ge\sqrt{\log_2 3}$, conditional on $\log(1/\delta)=o(\sqrt u)$ | a sequence of coprime positive-$D$, nonzero, least-period integer-admissible legal bridges with $u\to\infty$ |
+| V2 boundary theorem | primitive lossless boundary and unique integral quotient when admissible | nonzero legal bridge on a coprime row with $0<z<u$ and $D>0$ |
+| V2 orbit recovery | a separate positive quotient recovers the odd orbit by exact $2$-valuations | nonzero integer-admissible legal bridge on a coprime row with $0<z<u$ and $D>0$ |
+| V2 packing theorem | gap divisibility and coefficient-norm lower bounds | nonzero least-period integer-admissible legal bridge on a coprime row with $0<z<u$ and $D>0$ |
+| V2 Corollary 5.7 | $\liminf K/\sqrt u\ge\sqrt{\log_2 3}$, conditional on $\log(1/\delta)=o(\sqrt u)$ | a sequence of coprime rows with $0<z<u$ and $D>0$, carrying nonzero least-period integer-admissible legal bridges, with $u\to\infty$ |
 | V2 Corollary 5.8 | the same asymptotic lower bound, with the $\delta$ hypothesis verified by Laurent's estimate | a hypothetical sequence of coprime nontrivial positive cycles of least period, with $u\to\infty$ |
 | V2 low-rank theorem | zero and legal singleton bridges do not give nontrivial positive cycles | every positive-$D$ row, with separate coprime and noncoprime proofs |
 
@@ -6414,10 +6427,10 @@ out because they locate the finite fixed-lift frontier summarized below.
 | RT-R8 | sheet boundary equals the cyclic derivative of the block-defect language | concatenated endpoint-zero legal reduced blocks |
 | RT-R9 | integral sheet potential, quantized work, and a short decoder | cofactor-admissible defect vectors; boundary clauses use the RT-R8 domain |
 | RT-R10 | interval-transfer hull and positive-cost exclusions | nonnegative circuits with an exact positive-weight budget |
-| RT-R11 | first exact height-two wall crossing | computer-assisted proved on 187 reduced closest rows, with exhaustive $(23,14)$ classification |
+| RT-R11 | first exact height-two wall crossing | computer-assisted proved on every reduced closest positive row with $2\le u_0\le306$ (187 rows), with exhaustive $(23,14)$ classification |
 | RT-R12 | lifted-cylinder seam factorization | legal reduced-block tuples; full modulus uses the positive fixed-point interpretation |
 | RT-R13 | four-quantum legal carry closure and envelope | maximum-walk legal blocks; basin corollary imports verification below $2^{71}$ |
-| RT-R14 | early divergence and a deterministic finite constant-seam map | bounded-height legal reduced blocks satisfying the constant-seam equations |
+| RT-R14 | early divergence; under full gluing, a deterministic finite constant-seam map | bounded-height legal reduced blocks satisfying the constant-seam equations; the finite-map clause additionally uses the bounded fully glued positive lift state |
 | RT-R14a | cyclewise lift constancy and reduction to finitely many fixed-lift maps | the narrower RT-R14 fully glued positive state space |
 | RT-R15 | exact positive top-layer peel identity | positive dense repayment; positivity-preserving absorption remains conjectural |
 | RT-R16 | reduced mechanical ceiling and fixed-lift smoothing consequences | fully glued positive states; one exclusion clause imports IA-R7.3 and the verified basin |

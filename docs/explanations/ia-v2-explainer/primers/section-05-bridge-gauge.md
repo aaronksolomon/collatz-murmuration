@@ -130,8 +130,11 @@ a_i
 \left\lfloor\frac{(i+1)z}{u}\right\rfloor
 -
 \left\lfloor\frac{iz}{u}\right\rfloor
-\in\{0,1\}.
+\in\mathbb Z_{\geq0}.
 ```
+
+In the cycle strip $0<z<u$, these increments specialize to $0$ or $1$.
+The general RE-R5 gauge below needs only their nonnegativity.
 
 A legal canonical bridge $L=(L_0,\ldots,L_u)$ satisfies
 

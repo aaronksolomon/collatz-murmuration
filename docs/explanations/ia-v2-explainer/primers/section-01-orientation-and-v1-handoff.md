@@ -122,8 +122,9 @@ Part III then develops its transfer framework on every positive-$D$ row.
 
 ### The mechanical reference and legal bridges
 
-On a coprime row, list the $u$ odd steps cyclically and record the number of
-intervening zero-steps. The balanced reference distribution is encoded by
+On a coprime row in the cycle strip $0<z<u$, list the $u$ odd steps
+cyclically and record the number of intervening zero-steps. The balanced
+reference distribution is encoded by
 
 ```math
 a_t

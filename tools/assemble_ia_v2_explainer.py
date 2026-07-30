@@ -120,7 +120,10 @@ def read_section(section_number: int) -> str:
     expected_heading = f"## §{section_number}."
     if not text.startswith(expected_heading):
         raise ValueError(f"{section_path} must start with {expected_heading!r}")
-    return text.replace("](../figures/", "](figures/")
+    return text.replace("](../figures/", "](figures/").replace(
+        "](../ia-v2-explainer.md#section-",
+        "](#section-",
+    )
 
 
 def anchored_section(section_number: int) -> str:

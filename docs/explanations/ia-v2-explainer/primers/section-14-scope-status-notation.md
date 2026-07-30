@@ -64,10 +64,10 @@ The results used in Parts I and II have the following scope.
 | RE-R4 | exact Knight quotient and Laurent-ideal membership test | every coprime positive-$D$ row |
 | RE-R5 | odd-phase elimination and the bridge-gauge representative | legal canonical bridges in the canonical odd-step root |
 | RE-R6 | six exact realizations of one obstruction class | the legal, canonical, coprime positive-$D$ overlap, at a canonical odd-step root |
-| V2 boundary theorem | primitive lossless boundary and unique integral quotient when admissible | nonzero legal bridge on a coprime positive-$D$ row |
-| V2 orbit recovery | a separate positive quotient recovers the odd orbit by exact $2$-valuations | integer-admissible coprime bridge |
-| V2 packing theorem | gap divisibility and coefficient-norm lower bounds | integer-admissible coprime bridge of least period |
-| V2 Corollary 5.7 | $\liminf K/\sqrt u\ge\sqrt{\log_2 3}$, conditional on $\log(1/\delta)=o(\sqrt u)$ | a sequence of coprime positive-$D$, nonzero, least-period integer-admissible legal bridges with $u\to\infty$ |
+| V2 boundary theorem | primitive lossless boundary and unique integral quotient when admissible | nonzero legal bridge on a coprime row with $0<z<u$ and $D>0$ |
+| V2 orbit recovery | a separate positive quotient recovers the odd orbit by exact $2$-valuations | nonzero integer-admissible legal bridge on a coprime row with $0<z<u$ and $D>0$ |
+| V2 packing theorem | gap divisibility and coefficient-norm lower bounds | nonzero least-period integer-admissible legal bridge on a coprime row with $0<z<u$ and $D>0$ |
+| V2 Corollary 5.7 | $\liminf K/\sqrt u\ge\sqrt{\log_2 3}$, conditional on $\log(1/\delta)=o(\sqrt u)$ | a sequence of coprime rows with $0<z<u$ and $D>0$, carrying nonzero least-period integer-admissible legal bridges, with $u\to\infty$ |
 | V2 Corollary 5.8 | the same asymptotic lower bound, with the $\delta$ hypothesis verified by Laurent's estimate | a hypothetical sequence of coprime nontrivial positive cycles of least period, with $u\to\infty$ |
 | V2 low-rank theorem | zero and legal singleton bridges do not give nontrivial positive cycles | every positive-$D$ row, with separate coprime and noncoprime proofs |
 
@@ -99,10 +99,10 @@ out because they locate the finite fixed-lift frontier summarized below.
 | RT-R8 | sheet boundary equals the cyclic derivative of the block-defect language | concatenated endpoint-zero legal reduced blocks |
 | RT-R9 | integral sheet potential, quantized work, and a short decoder | cofactor-admissible defect vectors; boundary clauses use the RT-R8 domain |
 | RT-R10 | interval-transfer hull and positive-cost exclusions | nonnegative circuits with an exact positive-weight budget |
-| RT-R11 | first exact height-two wall crossing | computer-assisted proved on 187 reduced closest rows, with exhaustive $(23,14)$ classification |
+| RT-R11 | first exact height-two wall crossing | computer-assisted proved on every reduced closest positive row with $2\le u_0\le306$ (187 rows), with exhaustive $(23,14)$ classification |
 | RT-R12 | lifted-cylinder seam factorization | legal reduced-block tuples; full modulus uses the positive fixed-point interpretation |
 | RT-R13 | four-quantum legal carry closure and envelope | maximum-walk legal blocks; basin corollary imports verification below $2^{71}$ |
-| RT-R14 | early divergence and a deterministic finite constant-seam map | bounded-height legal reduced blocks satisfying the constant-seam equations |
+| RT-R14 | early divergence; under full gluing, a deterministic finite constant-seam map | bounded-height legal reduced blocks satisfying the constant-seam equations; the finite-map clause additionally uses the bounded fully glued positive lift state |
 | RT-R14a | cyclewise lift constancy and reduction to finitely many fixed-lift maps | the narrower RT-R14 fully glued positive state space |
 | RT-R15 | exact positive top-layer peel identity | positive dense repayment; positivity-preserving absorption remains conjectural |
 | RT-R16 | reduced mechanical ceiling and fixed-lift smoothing consequences | fully glued positive states; one exclusion clause imports IA-R7.3 and the verified basin |
@@ -155,18 +155,18 @@ links back to the section where its objects are first explained in full.
 
 | Layer | Symbols |
 |---|---|
-| [Row and word](#section-1) | $(n,u)$: row length and odd-step count; $z=n-u$: zero-step count; $D=2^n-3^u$; $w$: rooted binary word; $\rho(w)$: translation numerator |
-| [Physical obstruction](#section-2) | $A_w$: cyclic branch operator; $\mathfrak o(w)=[\mathbf w]$; $\kappa$: physical carry; $\operatorname{coker}A_w$ |
-| [Monodromy](#section-3) | $M_w$: triangular affine monodromy with off-diagonal entry $\rho(w)$; an integral invariant complement exists exactly when $D\mid\rho(w)$ |
-| [Coprime Knight coordinate](#section-4) | $\gamma$ in RE and $\xi$ in V2: the scalar Knight unit; $\mathscr K_{n,u}=\mathbb Z[Y,Y^{-1}]/(Y^u-2,Y^n-3)\cong\mathbb Z/D\mathbb Z$; $\mathcal P_L$: Laurent section |
-| [Bridge gauge](#section-5) | $L=(L_t)_{t=0}^{u}$ with terminal anchors $L_0=L_u=0$; $a_t$: mechanical increments; $\boldsymbol\gamma=(\gamma_t)$: actual zero-gap vector; $\mathfrak h_t=r_t+uL_t$: lifted determinant height; $F(L)$: bridge numerator; $M_{u,z}=F(\mathbf0)$: mechanical numerator |
-| [Coprime profile and boundary](#section-7) | $r_t=tz\bmod u$; $\pi$: inverse residue permutation; $H_r=L_{\pi(r)}$; $M=\max H_r$; $d_r=2^{M-H_r}$; $K$: number of linear plateaux; $\mathcal V_L(X)$: positive profile; $Q_L^\partial(X)$: signed boundary |
-| [Integral factorization](#section-8) | $\mathcal A=\mathbb Z[X]/(X^u-2)$; $\mathfrak r_{n,u}=2X^z-3$; $W(X)$: explicit cofactor with $\mathfrak r_{n,u}W=D$; $B_{Q_L^\partial}$: signed boundary quotient used in packing; $B_{\mathcal V_L}$: positive profile quotient used in orbit recovery |
-| [Scalar row size and packing](#section-9) | $\delta=D/2^n$; $m_i$: occupied-to-occupied spacings; $\lVert B\rVert_p$: coefficient norms |
-| [Reduced row and sheets](#section-11) | $d=\gcd(n,u)$; $(n_0,u_0,z_0)=(n,u,z)/d$; $\mathsf U=2^{n_0}$; $\mathsf V=3^{u_0}$; $D_0=\mathsf U-\mathsf V$; $S_d=D/D_0$ |
-| [Twisted-sheet ring](#section-11) | $\mathscr K_d$; $S$: formal sheet variable; $Y$: reduced-position variable; $c u_0+k z_0=1$; $S^\sigma Y^r$: integral sheet/residue basis; $h=2S^cY^{z_0}-3$; evaluation sends $S\mapsto\sigma_D=\mathsf V\mathsf U^{-1}$ and $Y\mapsto\gamma=2^{c-k}3^k\pmod D$ |
-| [Green factorization](#section-12) | $W_{\mathrm{in}},W_{\mathrm{out}}$; $W=W_{\mathrm{in}}W_{\mathrm{out}}$; $hW=D$ |
-| [Two-boundary complex](#section-13) | $Q_Y=(Y-1)V$; $Q_S=(S-1)V$; $\delta_{\mathrm{curl}}(P,Q)=(S-1)P-(Y-1)Q$ |
+| [Row and word](../ia-v2-explainer.md#section-1) | $(n,u)$: row length and odd-step count; $z=n-u$: zero-step count; $D=2^n-3^u$; $w$: rooted binary word; $\rho(w)$: translation numerator |
+| [Physical obstruction](../ia-v2-explainer.md#section-2) | $A_w$: cyclic branch operator; $\mathfrak o(w)=[\mathbf w]$; $\kappa$: physical carry; $\operatorname{coker}A_w$ |
+| [Monodromy](../ia-v2-explainer.md#section-3) | $M_w$: triangular affine monodromy with off-diagonal entry $\rho(w)$; an integral invariant complement exists exactly when $D\mid\rho(w)$ |
+| [Coprime Knight coordinate](../ia-v2-explainer.md#section-4) | $\gamma$ in RE and $\xi$ in V2: the scalar Knight unit; $\mathscr K_{n,u}=\mathbb Z[Y,Y^{-1}]/(Y^u-2,Y^n-3)\cong\mathbb Z/D\mathbb Z$; $\mathcal P_L$: Laurent section |
+| [Bridge gauge](../ia-v2-explainer.md#section-5) | $L=(L_t)_{t=0}^{u}$ with terminal anchors $L_0=L_u=0$; $a_t$: mechanical increments; $\boldsymbol\gamma=(\gamma_t)$: actual zero-gap vector; $\mathfrak h_t=r_t+uL_t$: lifted determinant height; $F(L)$: bridge numerator; $M_{u,z}=F(\mathbf0)$: mechanical numerator |
+| [Coprime profile and boundary](../ia-v2-explainer.md#section-7) | $r_t=tz\bmod u$; $\pi$: inverse residue permutation; $H_r=L_{\pi(r)}$; $M=\max H_r$; $d_r=2^{M-H_r}$; $K$: number of linear plateaux; $\mathcal V_L(X)$: positive profile; $Q_L^\partial(X)$: signed boundary |
+| [Integral factorization](../ia-v2-explainer.md#section-8) | $\mathcal A=\mathbb Z[X]/(X^u-2)$; $\mathfrak r_{n,u}=2X^z-3$; $W(X)$: explicit cofactor with $\mathfrak r_{n,u}W=D$; $B_{Q_L^\partial}$: signed boundary quotient used in packing; $B_{\mathcal V_L}$: positive profile quotient used in orbit recovery |
+| [Scalar row size and packing](../ia-v2-explainer.md#section-9) | $\delta=D/2^n$; $m_i$: occupied-to-occupied spacings; $\lVert B\rVert_p$: coefficient norms |
+| [Reduced row and sheets](../ia-v2-explainer.md#section-11) | $d=\gcd(n,u)$; $(n_0,u_0,z_0)=(n,u,z)/d$; $\mathsf U=2^{n_0}$; $\mathsf V=3^{u_0}$; $D_0=\mathsf U-\mathsf V$; $S_d=D/D_0$ |
+| [Twisted-sheet ring](../ia-v2-explainer.md#section-11) | $\mathscr K_d$; $S$: formal sheet variable; $Y$: reduced-position variable; $c u_0+k z_0=1$; $S^\sigma Y^r$: integral sheet/residue basis; $h=2S^cY^{z_0}-3$; evaluation sends $S\mapsto\sigma_D=\mathsf V\mathsf U^{-1}$ and $Y\mapsto\gamma=2^{c-k}3^k\pmod D$ |
+| [Green factorization](../ia-v2-explainer.md#section-12) | $W_{\mathrm{in}},W_{\mathrm{out}}$; $W=W_{\mathrm{in}}W_{\mathrm{out}}$; $hW=D$ |
+| [Two-boundary complex](../ia-v2-explainer.md#section-13) | $Q_Y=(Y-1)V$; $Q_S=(S-1)V$; $\delta_{\mathrm{curl}}(P,Q)=(S-1)P-(Y-1)Q$ |
 
 Several collisions deserve explicit attention. The scalar Knight unit
 $\gamma$ is not the zero-gap vector $\boldsymbol\gamma$. The formal sheet

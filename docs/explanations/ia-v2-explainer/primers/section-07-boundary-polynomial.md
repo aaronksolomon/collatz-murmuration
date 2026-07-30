@@ -68,8 +68,8 @@ H_r=L_{\pi(r)}.
 
 No height has been added or removed; only its position has changed. This
 reordering matters because multiplication by $X^z$ in the quotient ring of
-§8 advances one temporal step. Residue order turns that algebraic action into
-an ordinary permutation of coefficient positions.
+§8 couples consecutive temporal slots. With the reverse-exponent convention
+used here, it carries slot $t+1$ into slot $t$, not $t$ into $t+1$.
 
 The mechanical increment records the possible wrap in this permutation:
 
@@ -79,10 +79,19 @@ r_{t+1}=r_t+z-ua_t.
 
 If $r_t+z<u$, then $a_t=0$ and the next rank is obtained by ordinary
 addition. If $r_t+z\ge u$, then $a_t=1$ and one copy of $u$ is removed.
-In §8, these are exactly the two cases in which multiplying a monomial by
-$X^z$ either stays below degree $u$ or uses $X^u=2$ once. The
-temporal-to-residue permutation is therefore adapted to the algebra rather
-than chosen only to make the height plot look simpler.
+Writing $e_t=u-1-r_t$, the exact monomial identity is
+
+```math
+X^zX^{e_{t+1}}
+=
+X^{e_t+ua_t}
+=
+2^{a_t}X^{e_t}
+\qquad\text{in }\mathbb Z[X]/(X^u-2).
+```
+
+The temporal-to-residue permutation is therefore adapted to the algebra
+rather than chosen only to make the height plot look simpler.
 
 Let
 
