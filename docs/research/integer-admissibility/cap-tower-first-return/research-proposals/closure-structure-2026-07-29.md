@@ -2,9 +2,9 @@
 
 **Date:** 2026-07-29
 
-**Status:** Draft standalone CTF research proposal; noncanonical
+**Status:** Accepted local CTF research proposal; noncanonical
 
-**Decision requested:** Whether to adopt this as the next local CTF work
+**Decision:** Accepted by the user on 2026-07-29 as the next local CTF work
 unit, beginning with its first proof-and-schema horizon
 
 **Primary scope:** Coprime positive-$D$ cap-tower first-return geometry on
@@ -23,7 +23,7 @@ program, and no enlargement of the literal debt atlas
 
 **Finite evidence:** [`cap-tower-first-return-emp-results.md`](../cap-tower-first-return-emp-results.md)
 
-**Active provenance ledger:** [`cap-tower-first-return-work-03.md`](../cap-tower-first-return-work-03.md)
+**Active provenance ledger:** [`cap-tower-first-return-work-04.md`](../cap-tower-first-return-work-04.md)
 
 **Originating theory returns:**
 [`post-pilot review`](../snapshots/ctf-post-pilot-review-theory-return-2026-07-29.txt)
@@ -304,14 +304,15 @@ not sibling collisions between two cap depths of the same source.
 | RQ1 | **External recommendation** | Broaden the intrinsic constrained object while narrowing each question, with approximately two structural packets per closure synthesis. |
 | RQ2 | **External recommendation** | Deprioritize literal debt atlases, flat rooted dictionaries, and unrestricted ambient Graver decompositions. |
 
-The proposal adopts neither D1--D7 nor RQ1--RQ2 as established direction.
-It packages them for an explicit local decision.
+D1--D7 are accepted as open local work debts, and RQ1--RQ2 are accepted as
+local sequencing principles. None is thereby a theorem or canonical IA
+direction.
 
 ## 7. Work packages
 
 ### WP-A — Legal ideal interfaces
 
-**Status:** Proposed work.
+**Status:** Completed 2026-07-29; Gate A passed.
 
 **Input.** CTF-R8--CTF-R9 and CTF-R13.
 
@@ -333,9 +334,10 @@ minimal-zero profiles?
 5. Formulate the minimal-zero-ideal lemma with primitive-period and
    height hypotheses explicit.
 
-**Artifact.** A short proof audit, separate from this proposal. Any new
-proved named result is promoted only after the usual results-file and theory
-index checks.
+**Artifact.**
+[`ctf-legal-ideal-interfaces-proof-audit.md`](../ctf-legal-ideal-interfaces-proof-audit.md).
+The passed reusable statements were promoted as CTF-R13a--CTF-R13b after
+results-file and theory-index checks.
 
 **Gate A.** Pass only when each formula is either proved under exact
 hypotheses or rejected with a counterexample. No topology probe may use a
@@ -353,7 +355,8 @@ charges and narrow WP-B to fixed-row fiber geometry.
 
 ### WP-B — Fixed-height fibers and legal exchange atoms
 
-**Status:** Proposed work.
+**Status:** Initial CS-1/CS-2 inputs retired at nonvacuity preflight; WP-B
+requires a reviewed input amendment before implementation.
 
 **Input.** Gate A, CTF-R12a, CTF-R13, CTF-E1, CTF-E7, and the limited E11
 graph evidence.
@@ -387,9 +390,14 @@ topology or a small recursively generated class of legal exchanges?
    have prime determinants and cannot supply this diagnostic. Report
    failure to lift as a quotient fact, not a full-zero theorem.
 
-**Artifacts.** A new read-only analyzer over the frozen E1/E7 artifacts, a
-focused test file, durable streaming records, and one multi-run factual
-summary under `working_data/cap_tower_first_return/`.
+**Artifacts.** The frozen first schema is
+[`ctf-closure-structure-preregistration.md`](../ctf-closure-structure-preregistration.md).
+Its exact preflight found that none of the 13 M3 representatives is
+fixed-height neutral and none of the 25 M4b same-source depth pairs is a raw
+cap collision. No analyzer was implemented. Any replacement calibration
+set must be reviewed against the original resource boundaries before the
+remaining analyzer, focused test, durable-record, and summary artifacts are
+created.
 
 **Gate B.** Pass to closure checkpoint I only if:
 
@@ -546,6 +554,12 @@ obstruction to one branch counts as a genuine result.
 
 ### CS-1 — Thirteen exchange cones
 
+**Preflight disposition:** Retired on the pinned input before analyzer
+implementation. All 13 selected pairs have native heights differing by one
+and nonzero native class, so zero remain equal after common-height
+homogenization. The reconstruction schema is preserved, but this input
+cannot evaluate the preregistered fixed-height seam split.
+
 **Inputs.**
 
 - `working_data/cap_tower_first_return/ctf_m3_exchange_pairs_full_20260728_pairs.csv`;
@@ -575,6 +589,11 @@ they define a stable program-shaping empirical result. A symbolic
 decomposition theorem requires a proof audit.
 
 ### CS-2 — Raw cap-collision annotation
+
+**Preflight disposition:** Retired on the pinned input before analyzer
+implementation. The 80 stored edges yield 25 unordered same-source proper
+depth pairs and zero equal raw-cap residues. The CTF-R14a reconstruction
+schema is preserved, but this input contains no collision instance.
 
 **Input.**
 `working_data/cap_tower_first_return/ctf_m4b_cap_deletions_pilot_v2_20260728_cap_deletions.sqlite`
@@ -732,9 +751,9 @@ over two decision horizons.
 
 | Order | Unit | Gate status | Permitted next action |
 |---:|---|---|---|
-| 0 | Proposal review | **Pending** | Acceptance authorizes drafting the Gate A proof audit, not a computation |
-| 1 | WP-A legal ideal interfaces | **Pending** | Passed formulas permit frozen schemas for WP-B |
-| 2 | WP-B fibers and exchange atoms | **Pending** | A reconciled finite round permits closure checkpoint I |
+| 0 | Proposal review | **Passed 2026-07-29** | Gate A proof audit and schema preparation may begin; no computation is implied |
+| 1 | WP-A legal ideal interfaces | **Passed 2026-07-29** | CTF-R13a--CTF-R13b govern the frozen WP-B schemas |
+| 2 | WP-B fibers and exchange atoms | **Preflight stop: initial domains vacuous** | Review a nonvacuous replacement calibration set before implementation; no automatic expansion |
 | 3 | Closure checkpoint I | **Pending** | Proved descent, exact obstruction, or defined seam residual selects the next branch |
 | 4 | WP-C child-clock gluing | **Pending** | A proved seam interface permits bounded replay or a lower-bound result |
 | 5 | WP-D vertical gaps | **Pending** | A selective discriminator permits closure synthesis II |
@@ -819,18 +838,24 @@ reconciliation.
 ## 12. Immediate work order after acceptance
 
 1. Write and audit the WP-A cover-charge, cap-deletion, root-transport, and
-   minimal-zero-ideal statements.
+   minimal-zero-ideal statements. **Completed 2026-07-29.**
 2. Freeze the CS-1 exchange split/rank schema and CS-2 raw-collision schema
-   against the authoritative column definitions.
-3. Implement focused tests before either read-only analyzer.
-4. If a computation is separately authorized, run CS-1 and CS-2 on their
-   frozen small domains and record one factual structural-round summary.
-5. Conduct closure checkpoint I before extending to all 399 exchanges,
+   against the authoritative column definitions. **Completed 2026-07-29.**
+3. Run the nonvacuity preflight before implementation. **Completed
+   2026-07-29: zero of 13 CS-1 pairs are fixed-height eligible and zero of
+   25 CS-2 depth pairs are raw collisions; implementation stopped.**
+4. Review and accept a bounded nonvacuous replacement calibration set; no
+   automatic expansion is permitted.
+5. Implement focused tests before either read-only analyzer.
+6. If a computation is separately authorized, run CS-1 and CS-2 on their
+   reviewed nonvacuous small domains and record one factual
+   structural-round summary.
+7. Conduct closure checkpoint I before extending to all 399 exchanges,
    additional rows, vertical-gap enumeration, or deeper genealogy.
 
 ## 13. Recording boundary
 
-Creating or accepting this proposal does not alter:
+Acceptance of this proposal does not alter:
 
 - [`IA Directions 05`](../../directions/ia-directions-05.md);
 - CTF-C1 or CTF-C2;
@@ -841,8 +866,43 @@ Creating or accepting this proposal does not alter:
 - the empirical status of E1--E14; or
 - the theorem status of R1--R14a.
 
-No computation is authorized by this document. A later explicit acceptance
-would authorize the bounded local work unit and its proof preparation;
-actual runs still require a direct user request. A later strategy
-reconciliation may promote the surviving proposal outcomes into canonical
-directions, but that is a separate operation.
+Acceptance authorizes the bounded local work unit and its proof
+preparation. Actual runs remain separately gated by the phase sequence and a
+direct run decision. A later strategy reconciliation may promote the
+surviving proposal outcomes into canonical directions, but that is a
+separate operation.
+
+The acceptance event itself made no theorem change. Subsequent execution of
+WP-A promoted CTF-R13a--CTF-R13b on 2026-07-29; no other item in the list
+above was reconciled.
+
+## 14. Adaptive execution amendment — accepted 2026-07-30
+
+The initial proposal was deliberately gated, but its instruction to pause
+again after every empty calibration set was too rigid for the now-authorized
+computation round. The user accepted an adaptive execution policy: exact
+incidence determines the next bounded analyzer, and locally empty or
+reconstructive branches are retired without pausing the remaining round.
+
+The governing execution contract is
+[`ctf-closure-adaptive-preregistration.md`](../ctf-closure-adaptive-preregistration.md).
+It authorizes:
+
+1. one complete, independently reconstructed common-height census of the
+   frozen E1 legal lattices, including the omitted zero profile on every row;
+2. one complete raw proper-cap collision census on the same profiles;
+3. exact proper-primary quotient diagnostics after the full-cokernel counts
+   are stable;
+4. complete member recovery and a separately frozen intrinsic
+   neutral-composite analysis for every populated full fixed-height fiber;
+   and
+5. exact CTF-R14a reconstruction if and only if a full raw collision is
+   found.
+
+This amendment supersedes the small-calibration and repeated run-decision
+boundaries only for the named adaptive round. It does not authorize new
+rows, random or fitted searches, a deeper genealogy, generic vertical-gap
+enumeration, theory-agent submission, or canonical strategy reconciliation.
+The round ends when all populated full branches have exact dispositions and
+the next progress requires a new proof invariant rather than a larger
+undirected search.

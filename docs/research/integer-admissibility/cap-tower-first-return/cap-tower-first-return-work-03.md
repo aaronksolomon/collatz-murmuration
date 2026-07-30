@@ -2,7 +2,8 @@
 
 Date opened: 2026-07-29
 
-Status: active append-only larger-row genealogy work ledger
+Status: closed after Entry 14; continued by
+[`cap-tower-first-return-work-04.md`](./cap-tower-first-return-work-04.md)
 
 Predecessor:
 [`cap-tower-first-return-work-02.md`](./cap-tower-first-return-work-02.md)
@@ -716,3 +717,26 @@ native cokernel classes across rows.
 The proposal is noncanonical and launches nothing. IA Directions 05,
 CTF-C1--CTF-C2, the TODO/state/navigation stack, and all theorem and
 empirical statuses remain unchanged pending explicit review.
+
+## Entry 14: Acceptance And Handoff To The Closure-Structure Ledger
+
+**Status: accepted and closed 2026-07-29; continued in
+[`cap-tower-first-return-work-04.md`](./cap-tower-first-return-work-04.md).**
+
+The user accepted
+[`research-proposals/closure-structure-2026-07-29.md`](./research-proposals/closure-structure-2026-07-29.md)
+as the next local CTF work unit and authorized beginning its specified work.
+The proposal lifecycle therefore moves from Draft to Accepted. No theorem,
+conjecture, empirical-result, or canonical IA direction changes merely from
+that decision.
+
+The first active horizon is WP-A legal-ideal proof and schema preparation.
+Under the accepted proposal's gates, acceptance does not itself launch
+CS-1 or CS-2: their execution remains downstream of the Gate A audit,
+frozen schemas, focused tests, and a direct run decision.
+
+This ledger closes after preserving the larger-row genealogy round, the two
+theory returns, CTF-R12--CTF-R14a promotion, symbol reconciliation, and the
+proposal decision. All further CTF closure-structure work belongs in the
+successor. IA Directions 05 and the state, TODO, debt, and navigation stack
+remain unchanged.

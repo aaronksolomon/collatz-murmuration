@@ -17,7 +17,7 @@ The governing mathematical and historical records remain:
 - the
   [`cap-tower-first-return-emp-results.md`](../cap-tower-first-return-emp-results.md);
 - the append-only
-  [`cap-tower-first-return-work-03.md`](../cap-tower-first-return-work-03.md);
+  [`cap-tower-first-return-work-04.md`](../cap-tower-first-return-work-04.md);
   and
 - the canonical
   [`IA Directions 05`](../../directions/ia-directions-05.md).
@@ -45,7 +45,7 @@ the completed-round status.
 | Proposal | Date | Status | Scope |
 |---|---|---|---|
 | [`CTF Geometry and Mechanics`](../ctf-geometry-mechanics-proposal-2026-07-28.md) | 2026-07-28 | **Completed** | First mechanism-development round through the formal audits, M1--M4, Step 5, and the controlled M7 genealogy pass; this does not assert that every optional probe in the original proposal ran. |
-| [`Closure Structure`](closure-structure-2026-07-29.md) | 2026-07-29 | **Draft** | Intrinsic legal geometry, legal exchange atoms, vertical cap structure, standard-word seams, and recurring closure synthesis. |
+| [`Closure Structure`](closure-structure-2026-07-29.md) | 2026-07-29 | **Accepted** | Active local unit for intrinsic legal geometry, legal exchange atoms, vertical cap structure, standard-word seams, and recurring closure synthesis. |
 
 ## Preservation and promotion
 

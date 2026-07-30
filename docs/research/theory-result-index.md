@@ -746,6 +746,22 @@ Source:
   weighted order-ideal equation in the bridge cokernel. Fiber connectivity
   or generation by legal atoms is not asserted.
 
+- **Legal covers, join-irreducibles, and full-order charges (CTF-R13a).** —
+  *Proved on the CTF-R13 endpoint-displayed fixed-clock lattice.* Legal covers
+  add one minimal complementary cell, nonzero join-irreducibles are exactly
+  principal ideals, and every one-cell fixed-height obstruction charge has
+  exact additive order $D$. For $D>1$, every fixed-height fiber has a
+  discrete inherited Hasse graph; nontrivial fiber topology requires a
+  separately defined multi-cell adjacency.
+
+- **Cap-deletion ribbons and minimal-zero ideals (CTF-R13b).** — *Proved on
+  the CTF-R13 fixed-clock lattice, with the minimal-zero statement
+  conditional on a nonempty zero fiber and nonzero empty-ideal class.* A
+  proper cap deletion removes an upper boundary ribbon, and its fixed-height
+  charge is a unit multiple of the raw cap class. Every inclusion-minimal
+  nonempty zero ideal is cap-primitive; coprime gap-word primitivity is
+  automatic rather than a separate tie-breaker.
+
 - **Scale-free vertical cap calculus and positive transfer lift (CTF-R14).**
   — *Proved for normalized legal profiles on a fixed positive-determinant
   binary indexed row, with integral terminal claims on the positive integral
