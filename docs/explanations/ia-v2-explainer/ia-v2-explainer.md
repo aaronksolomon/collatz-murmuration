@@ -9,7 +9,7 @@
 > **How to read this document.** This is a sequel to the V1 explainer
 > *Collatz Cycle Obstructions via Integer Admissibility*. That document built up
 > the AB mechanical framework and several serial obstructions; this one starts
-> where V1 ends, unifies those obstructions into a single algebraic object,
+> where V1 ends, identifies a common algebraic core among several of those tests,
 > and extracts concrete cycle constraints from it. Familiarity with parity words,
 > the translation numerator $\rho(w)$, and the mechanical floor is assumed.
 > Figures are generated from `generate_figures.py`.
@@ -45,9 +45,8 @@ ran into exactly this fragmentation.
 
 ### The unification insight
 
-The ABC → RE handoff (July 2026) identified that the serial structure is not
-fragmentation. Every obstruction in V1 is a **coordinate realization** of a single
-rank-one resonant extension class.
+The ABC → RE handoff (July 2026) identified a common arithmetic core inside several
+of those apparently separate tests: a single rank-one resonant extension class.
 
 The precise statement is RE-R6: the cokernel class of $A_w$, the monodromy extension
 class, the odd-phase class, the bridge gauge class, the Laurent section, and the carry
@@ -56,7 +55,11 @@ under exactly one condition:
 
 $$\mathfrak{o}(w) = 0 \iff D \mid \rho(w).$$
 
-Treating them as independent barriers was unnecessary — and misleading.
+These six class-level tests therefore cannot be counted as independent obstructions.
+Their distinguished representatives are not interchangeable, however: carry bounds,
+bridge positivity, sparse Laurent support, and the canonical-root refinement remain
+different sources of information. The triangular-address, shadow, and selector
+programs from V1 also retain claims and debts beyond RE-R6.
 
 ### Three-part roadmap
 
@@ -64,27 +67,27 @@ This document develops three bodies of machinery, each attacking the cycle probl
 from the unified obstruction class.
 
 **Part I — Resonant Extension (§§2–6).** Define the obstruction class precisely
-via five equivalent realizations (cokernel, monodromy, Knight ring, bridge gauge,
-Laurent). The workhorse example is row $(5,3)$ for the matrix picture and row $(8,5,3)$
-for the Knight ring.
+through its six equivalent realizations. The workhorse examples are row $(5,3)$ for
+the matrix picture and row $(8,5,3)$ for the Knight ring.
 
 **Part II — Polynomial Realization (§§7–10).** Pick one realization — the bridge
 gauge / Laurent section — and work out its polynomial form. The boundary polynomial
-$Q_L^\partial$ and the repayment equation $\mathfrak{r}_{n,u} B = Q_L^\partial$ turn
-the admissibility criterion into a concrete polynomial identity. This is the content
-of the V2 manuscript. Worked example: the bridge $L=(0,0,1,0,1)$ on row $(8,5,3)$
-(manuscript Example 3.6) threads through Part II.
+$Q_L^\partial$ and its integral quotient $B_{Q_L^\partial}$ turn admissibility into a
+concrete polynomial identity; the separate positive-profile quotient
+$B_{\mathcal V_L}$ recovers the orbit. This is the content of the V2 manuscript.
+Worked example: the bridge $L=(0,0,1,0,1,0)$ on row $(8,5,3)$ (with the terminal
+anchor shown) threads through Part II.
 
 **Part III — Resonant Transfer (§§11–13).** Extend the machinery to all rows by
 replacing the single Knight ring $\mathscr{K}_{n,u}$ with a twisted-sheet ring
 $\mathscr{K}_d$. Worked example: row $(6,2)$ with $d=2$, $D=55=5 \cdot 11$.
 
-![Arc overview: V1 serial obstructions unify into RE obstruction class, which branches into polynomial realization and multi-sheet extension.](figures/fig01_arc_overview.png)
+![Framework overview: selected V1 class-level tests meet in the RE obstruction class, with V2 and RT developments alongside.](figures/fig01_arc_overview.png)
 
-*Figure 1. Arc overview. Left: V1 serial barriers (each a separate-looking mechanism).
-Center: Resonant Extension unification into the single class $\mathfrak{o}(w)$ and its
-five coordinate realizations. Right: two paths forward — the polynomial boundary
-realization (Part II) and the multi-sheet twisted ring (Part III).*
+*Figure 1. Framework overview. RE identifies six exact realizations of
+$\mathfrak{o}(w)$ without collapsing their representative-level geometry. Part II
+develops the coprime polynomial boundary; Part III adds the transverse sheet
+coordinate required on noncoprime rows.*
 
 ---
 
@@ -97,23 +100,18 @@ realization (Part II) and the multi-sheet twisted ring (Part III).*
 > **Status: Proved.** RE-R1. The cokernel isomorphism is a consequence of ML-R4
 > (cyclic Smith theorem). The carry class identity is an algebraic identity.
 
-### Primer: Smith Normal Form and the cokernel
+### Integral coordinate
 
-Every integer matrix $A$ can be put into **Smith Normal Form (SNF)**: a diagonal matrix $\mathrm{diag}(d_1,\ldots,d_n)$ reached by integer row and column operations (swapping, adding integer multiples). These operations preserve the structure of $\mathbb{Z}^n/\mathrm{im}(A)$.
+Smith normal form records an integer matrix up to unimodular row and column
+operations. For $A_w$ it is $\operatorname{diag}(1,\ldots,1,D)$, so the cokernel has
+one nontrivial cyclic coordinate:
 
-The diagonal entries are called **invariant factors**. For $A_w$, Smith theory gives $\mathrm{diag}(1,1,\ldots,1,D)$ — the first $n-1$ entries are $1$ (trivially zero quotient) and the last entry is $D = 2^n-3^u$.
+$$\operatorname{coker}A_w=\mathbb Z^n/\operatorname{im}A_w
+\cong\mathbb Z/D\mathbb Z.$$
 
-The **cokernel** is $\mathrm{coker}\,A = \mathbb{Z}^n/\mathrm{im}(A)$: the set of cosets $[\mathbf{v}] = \mathbf{v} + \mathrm{im}(A)$. Two vectors land in the same coset iff their difference $\mathbf{v}-\mathbf{v}' = A\mathbf{x}$ has an integer solution. Since the only nontrivial invariant factor is $D$, there are exactly $D$ cosets:
-
-$$\mathrm{coker}\,A_w \cong \mathbb{Z}/D\mathbb{Z}.$$
-
-The **zero class** is $\mathbf{v} \in \mathrm{im}(A)$, i.e., $A\mathbf{x}=\mathbf{v}$ is solvable over $\mathbb{Z}$. A vector $\mathbf{v}$ has class $[k] \in \mathbb{Z}/D\mathbb{Z}$ iff $k \equiv \rho(\mathbf{v}) \pmod D$ for a suitable representative $\rho$.
-
-*Micro-example.* Take the $2\times2$ matrix $\left(\begin{smallmatrix}-3&2\\2&-1\end{smallmatrix}\right)$ with $\det=3-4=-1$. SNF is $\mathrm{diag}(1,1)$, cokernel trivial. Change one entry to $\left(\begin{smallmatrix}-3&2\\2&-3\end{smallmatrix}\right)$: $\det=9-4=5$, SNF is $\mathrm{diag}(1,5)$, cokernel $\cong\mathbb{Z}/5\mathbb{Z}$. The $5$ is the whole story.
-
-![SNF reduction steps: A_w matrix for (5,3) on the left, SNF = diag(1,1,1,1,5) on the right.](figures/fig_snf_steps.png)
-
-*Primer figure: SNF for $A_w$ on row $(5,3)$. The last diagonal entry $5 = D = 2^5-3^3$ is the only nontrivial invariant factor; the cokernel has exactly $5$ cosets.*
+The zero class is exactly the condition that the relevant inhomogeneous system has an
+integral solution. The canonical scalar coordinate is the functional $\lambda_w$ from
+RE-R1; modulo $D$ it sends $\mathfrak o(w)$ to $\rho(w)$.
 
 ### The operator
 
@@ -121,13 +119,14 @@ The **cyclic branch operator** $A_w$ acts on $\mathbb{Z}^n$ by
 
 $$(A_w v)_j = 2v_{j+1} - 3^{w_j}v_j, \quad j \bmod n.$$
 
-Think of it as an $n \times n$ matrix: along the diagonal, $-3$ at odd positions
+In matrix form, the diagonal has $-3$ at odd positions
 ($w_j=1$) and $-1$ at even positions ($w_j=0$); above the diagonal, $+2$ at each step
 (with wraparound). This operator encodes the Collatz step structure for the word $w$.
 
 ### The Smith normal form and cokernel
 
-**Theorem (ML-R4).** For any parity word $w$ with $n$ steps and $u$ odd steps,
+**Theorem (ML-R4).** For a rooted parity word with $1\leq u<n$ and
+$D=2^n-3^u>0$,
 
 $$\mathrm{SNF}(A_w) = \mathrm{diag}(1,1,\ldots,1,D), \quad D = 2^n - 3^u.$$
 
@@ -171,16 +170,23 @@ unit in $\mathbb{Z}/D\mathbb{Z}$, the two classes vanish simultaneously.
 For row $(n,u)=(5,3)$, $z=2$, $D=2^5-3^3=5$. The mechanical word (Beatty sequence)
 is $w=(1,1,0,1,0)$. Writing $A_w$ explicitly:
 
-$$A_w = \begin{pmatrix} -3&0&0&0&2\\ 2&-3&0&0&0\\ 0&2&-1&0&0\\ 0&0&2&-3&0\\ 0&0&0&2&-1 \end{pmatrix}.$$
+$$A_w = \begin{pmatrix}
+-3&2&0&0&0\\
+0&-3&2&0&0\\
+0&0&-1&2&0\\
+0&0&0&-3&2\\
+2&0&0&0&-1
+\end{pmatrix}.$$
 
 Each row encodes one step: diagonal entry $-3$ (odd) or $-1$ (even), off-diagonal $+2$
 pointing to the next position. The source vector is $\mathbf{w}=(1,1,0,1,0)^T$.
 
-$\det A_w = -(2^5-3^3) = -5 = -D$. The Smith normal form is $\mathrm{diag}(1,1,1,1,5)$.
+$\det A_w=2^5-3^3=5=D$. The Smith normal form is
+$\operatorname{diag}(1,1,1,1,5)$.
 
 The translation numerator is $\rho(w) = 23$, and $23 \bmod 5 = 3 \neq 0$, confirming
 that $\mathfrak{o}(w) = [3] \neq 0 \in \mathbb{Z}/5\mathbb{Z}$. The mechanical orbit
-is not a cycle.
+is not an integer Collatz cycle.
 
 ![The 5x5 matrix A_w for row (5,3) with colored entries and the cokernel conclusion.](figures/fig02_cokernel_matrix.png)
 
@@ -198,19 +204,12 @@ class $\mathfrak{o}(w) = [23 \bmod 5] = [3]$.*
 > **Status: Proved.** RE-R2. The monodromy matrix identity and the Ext class
 > identification are algebraic. The equivalence with integer admissibility is proved.
 
-### Primer: Short exact sequences and what splitting means
+### Integral splitting coordinate
 
-A **short exact sequence** of abelian groups $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ says: $f$ is injective, $g$ is surjective, and $\ker g = \mathrm{im}\,f$ — the image of the left map is exactly the kernel of the right. The middle group $B$ "extends" $A$ by $C$.
-
-The simplest example: $0 \to \mathbb{Z} \xrightarrow{\times 2} \mathbb{Z} \to \mathbb{Z}/2\mathbb{Z} \to 0$. Here $B = \mathbb{Z}$, $A = 2\mathbb{Z}$, $C = \mathbb{Z}/2\mathbb{Z}$.
-
-The sequence **splits** if $B \cong A \oplus C$ as groups — the middle object is a direct product with no twist. If it does not split, the twist is measured by an element of $\mathrm{Ext}^1(C,A)$. For our $B = \mathbb{Z}^2$ acted on by $M_w$, the two "factors" are a $\mathbb{Z}_{3^u}$-eigenspace and a $\mathbb{Z}_{2^n}$-eigenspace, and $\mathrm{Ext}^1(\mathbb{Z}_{2^n}, \mathbb{Z}_{3^u}) \cong \mathbb{Z}/D\mathbb{Z}$. The twist is a single number mod $D$: it is $\rho(w) \bmod D$.
-
-**Key point:** "splitting" means finding an integer matrix $U_x$ that conjugates $M_w$ to diagonal form. If $x = \rho(w)/D$ is an integer, the sequence splits and the cycle exists. If $x$ is not an integer, there is no integer diagonalization and no cycle for that word.
-
-![Non-split (sheared) vs split (orthogonal) lattice picture for the monodromy extension.](figures/fig_extension_twist.png)
-
-*Primer figure: Monodromy extension as a lattice. Non-split (left): the combined $\mathbb{Z}_{3^u}$–$\mathbb{Z}_{2^n}$ lattice is sheared by $\rho(w)/D$. Split (right): $D \mid \rho(w)$, the lattice is orthogonal, the extension is a direct product.*
+The relevant object is a short exact sequence of $\mathbb Z[T]$-modules, not merely
+of abelian groups. Its class records whether the filtered rank-two lattice admits a
+$T$-equivariant integral section. Rational splitting is automatic; integral splitting
+is the arithmetic condition.
 
 ### The triangular monodromy
 
@@ -234,7 +233,7 @@ It sits in a short exact sequence of $\mathbb{Z}[T]$-modules:
 
 $$0 \longrightarrow \mathbb{Z}_{3^u} \longrightarrow (\mathbb{Z}^2, M_w) \longrightarrow \mathbb{Z}_{2^n} \longrightarrow 0,$$
 
-where $\mathbb{Z}_{3^u}$ is the top eigenspace and $\mathbb{Z}_{2^n}$ the bottom.
+where $\mathbb Z_a$ denotes the rank-one module on which $T$ acts by $a$.
 The Ext class of this extension lives in
 $\mathrm{Ext}^1_{\mathbb{Z}[T]}(\mathbb{Z}_{2^n},\mathbb{Z}_{3^u}) \cong \mathbb{Z}/D\mathbb{Z}$,
 and is represented by $\rho(w) \bmod D$.
@@ -261,20 +260,20 @@ integral unipotent conjugacy, $\iff$ $D \mid \rho(w)$, $\iff$ $\mathfrak{o}(w) =
 The word "integral" is essential: rational splitting ($x \in \mathbb{Q}$) is always
 possible, but only integer splitting forces a genuine Collatz cycle.
 
-### Worked example: row $(8,5,3)$
+### Worked example: row $(n,u,z)=(8,5,3)$
 
 Row $(n,u)=(8,5,3)$, $z=3$, $D=2^8-3^5=256-243=13$.
-The mechanical word has translation numerator $\rho = M_{5,3}$ (the minimal positive
-numerator for the Beatty word). Since $D=13$ and the mechanical orbit is not a cycle,
+The mechanical word has translation numerator $\rho=M_{5,3}$. Since $D=13$ and
+the mechanical orbit is not an integer Collatz cycle,
 $M_{5,3} \bmod 13 \neq 0$: the monodromy extension for the mechanical word does not split
 integrally. Any admissible word on this row must have $\rho(w) \equiv 0 \pmod{13}$.
 
 ![Two-panel monodromy splitting diagram: non-split (ρ ≢ 0) vs split (D | ρ).](figures/fig03_monodromy_splitting.png)
 
-*Figure 3. Monodromy splitting. Left: non-split extension — $M_w$ is upper triangular
-with $\rho(w) \not\equiv 0 \pmod D$; no integer change of basis can diagonalize it.
-Right: split extension — $D \mid \rho(w)$, so $U_x^{-1}M_wU_x = \mathrm{diag}(3^u,2^n)$
-with integer $x = \rho(w)/D$.*
+*Figure 3. Integral monodromy splitting. The allowed unipotent conjugacies translate
+the upper-right entry through the arithmetic progression $\rho(w)-Dx$. The progression
+reaches zero exactly when $D\mid\rho(w)$; a rational zero outside the integral lattice
+does not split the original extension.*
 
 ---
 
@@ -285,19 +284,12 @@ with integer $x = \rho(w)/D$.*
 > **Status: Proved.** RE-R4. The ring isomorphism is proved via Bézout-based
 > evaluation. The ideal membership criterion is a theorem.
 
-### Primer: Polynomial quotient rings and two constraints pinning one element
+### Quotient-ring coordinate
 
-The ring $\mathbb{Z}[Y]/(Y^u-2)$ consists of polynomials in $Y$ where we apply the rule $Y^u = 2$ to reduce any power $\geq u$. So $Y^{u+1} = Y \cdot Y^u = 2Y$, $Y^{2u} = 4$, etc. Every element reduces to a unique polynomial of degree $< u$ with integer coefficients — a $u$-dimensional free $\mathbb{Z}$-module with basis $\{1, Y, Y^2, \ldots, Y^{u-1}\}$.
-
-*Micro-example in $\mathbb{Z}[Y]/(Y^3-2)$:* $Y^4 = Y \cdot Y^3 = 2Y$; $\; Y^7 = (Y^3)^2 \cdot Y = 4Y$; $\; Y^3+Y^2 = 2+Y^2$. Every power of $Y$ loops back into degree $\leq 2$.
-
-Adding the second constraint $Y^n = 3$: since $Y^n$ can be reduced mod $Y^u-2$ to a polynomial of degree $< u$, the constraint $Y^n = 3$ pins the value of that reduced polynomial. For coprime $(n,u)$, the two constraints together force $Y$ to a unique element $\gamma \in \mathbb{Z}/D\mathbb{Z}$.
-
-**Laurent polynomials** $\mathbb{Z}[Y, Y^{-1}]$ allow negative powers. Once $Y^u = 2$, the inverse is $Y^{-1} = Y^{u-1}/2$. We need them because the lifted heights $\mathfrak{h}_t$ can be large, making $Y^{-\mathfrak{h}_t}$ the natural notation for the Laurent section.
-
-![5-position clock for Z[Y]/(Y^5-2); two constraints pin γ=6 mod 13.](figures/fig_quotient_ring_clock.png)
-
-*Primer figure: The ring $\mathbb{Z}[Y]/(Y^5-2)$ as a 5-clock. $Y^5$ wraps back to $2$. Adding $Y^8=3$ forces $2Y^3\equiv3$, uniquely pinning $Y \equiv \gamma = 6 \pmod{13}$.*
+In the polynomial quotient, $Y^u=2$ reduces nonnegative powers to a rank-$u$ integer
+basis. RE works in the two-relation Laurent quotient because the lifted-height section
+has negative exponents; there both $2=Y^u$ and $3=Y^n$ are units. Coprimality then
+pins $Y$ to a single residue class modulo $D$.
 
 ### The ring
 
@@ -308,6 +300,9 @@ $$\mathscr{K}_{n,u} = \mathbb{Z}[Y,Y^{-1}]\big/(Y^u-2,\, Y^n-3\big).$$
 The name comes from the two toric constraints: $Y^u=2$ and $Y^n=3$. Together they
 define a unique element $\gamma \in \mathbb{Z}/D\mathbb{Z}$ satisfying both — the
 **Knight unit**.
+
+The V2 manuscript calls this same distinguished unit $\xi$; Part II follows that name
+to avoid a collision with the zero-gap vector $\boldsymbol\gamma$.
 
 ### The Knight unit
 
@@ -321,10 +316,12 @@ where $3^{-k}$ denotes the modular inverse of $3^k$ in $\mathbb{Z}/D\mathbb{Z}$.
 It satisfies $\gamma^u = 2$ and $\gamma^n = 3$ in $\mathbb{Z}/D\mathbb{Z}$. For the
 first: $su-kn=1$ gives $su=1+kn$, so $su-1=kn$, hence $2^{su-1} = (2^n)^k \equiv (3^u)^k = 3^{ku}
 \pmod{D}$ (using $2^n \equiv 3^u \pmod{D}$), and therefore $\gamma^u = 2^{su}3^{-ku} = 2 \cdot 2^{su-1}\cdot 3^{-ku} \equiv 2
-\pmod{D}$ ✓. The second is symmetric.
+\pmod{D}$. The second identity is symmetric.
 
-**RE-R4:** Evaluation at $Y = \gamma$ gives $\mathscr{K}_{n,u} \cong \mathbb{Z}/D\mathbb{Z}$.
-The two ideals agree: $(Y^u-2, Y^n-3) = (D,\, Y-\gamma)$ in $\mathbb{Z}[Y,Y^{-1}]$.
+**RE-R4:** Evaluation at $Y=\gamma$ gives
+$\mathscr{K}_{n,u}\cong\mathbb Z/D\mathbb Z$. For any integer lift
+$\widetilde\gamma$ of $\gamma$, the ideals agree:
+$(Y^u-2,Y^n-3)=(D,Y-\widetilde\gamma)$ in $\mathbb Z[Y,Y^{-1}]$.
 
 Consequently, for any Laurent polynomial $Q$:
 
@@ -335,16 +332,14 @@ divisibility in the toric ring.
 
 ### Worked example: row $(8,5,3)$
 
-Solve $5s - 8k = 1$. Try $s=5, k=3$: $25-24=1$ ✓. So
+Take the Bézout pair $(s,k)=(5,3)$, since $5s-8k=1$. Then
 
 $$\gamma = 2^5 \cdot 3^{-3} \bmod 13.$$
 
-Compute: $3^3 = 27 \equiv 1 \pmod{13}$, so $3^{-3} \equiv 1 \pmod{13}$.
-Thus $\gamma \equiv 2^5 = 32 \equiv 6 \pmod{13}$.
+Since $3^3\equiv1$ and $2^5\equiv6\pmod{13}$, one gets
+$\gamma=6$. Directly,
 
-Verify the two conditions:
-- $6^5 = 7776$. Divide: $7776 / 13 = 598.15\ldots$, $598 \times 13 = 7774$, remainder $2$. So $6^5 \equiv 2 \pmod{13}$ ✓
-- $6^8 = 6^5 \cdot 6^3 = 2 \cdot 216 = 432$. $432 / 13 = 33.23\ldots$, $33 \times 13 = 429$, remainder $3$. So $6^8 \equiv 3 \pmod{13}$ ✓
+$$6^5\equiv2,\qquad6^8\equiv3\pmod{13}.$$
 
 The Knight unit is $\gamma = 6$. The ring $\mathscr{K}_{8,5} \cong \mathbb{Z}/13\mathbb{Z}$.
 
@@ -363,19 +358,20 @@ toric constraints $\gamma^u=2$ and $\gamma^n=3$.*
 
 > **Status: Proved.** RE-R3 and RE-R5. The Laurent section identity and the bridge
 > gauge cokernel isomorphism are proved. The mechanical source character identities
-> connect the AB mechanical floor and the AB defect to the obstruction class.
+> connect the AB mechanical numerator and root defect to the obstruction class.
 
-### Primer: Weighted lattices and bridge cosets
+Let $L$ be the legal canonical bridge of its rooted word $w(L)$, and write
+$F(L)=\rho(w(L))$. The lifted-height identity is all-row; the evaluation criterion
+below uses a coprime positive-$D$ row.
 
-The **weighted lattice** $\Lambda_L = D_L^{-1}\mathbb{Z}^u$ (where $D_L = \mathrm{diag}(2^{L_0},\ldots,2^{L_{u-1}})$) is the set of rational vectors $y \in \mathbb{Q}^u$ such that $2^{L_t} y_t \in \mathbb{Z}$ for every $t$. Where $L_t = 0$, $y_t$ must be an integer. Where $L_t = 1$, $y_t$ must be a half-integer. Where $L_t = 2$, $y_t$ must be a quarter-integer. A taller bridge makes the lattice *finer* — it admits more vectors.
+### Weighted-lattice coordinate
 
-*Micro-example:* $u=2$, $L=(0,1)$. Then $\Lambda_L = \{(a, b/2) : a,b \in \mathbb{Z}\}$. The basis vector in the $y_1$-direction is $\tfrac{1}{2}$ rather than $1$.
-
-A **coset** $[v] = v + \mathcal{G}_a\Lambda_L$ is the translate of the sublattice by $v$. Two vectors are in the same coset iff their difference is in $\mathcal{G}_a\Lambda_L$. The obstruction class $[2^{-L}]$ is the coset of the diagonal rescaling vector $(2^{-L_0},\ldots,2^{-L_{u-1}})$. A linear functional $\lambda_a$ (the **mechanical source character**, defined in the next main subsection) evaluated on this coset gives $F(L)$ — the translation numerator — which is the number we want to divide by $D$.
-
-![Weighted lattice for L=(0,0) vs L=(0,1): standard integer grid vs finer grid in y_1.](figures/fig_weighted_lattice.png)
-
-*Primer figure: Weighted lattice $\Lambda_L$ for $u=2$. Left: $L=(0,0)$, both axes have integer steps. Right: $L=(0,1)$, the $y_1$-axis has half-integer steps. The coset representative $(1, \tfrac{1}{2})$ is the bridge gauge class $[2^{-L}]$.*
+The bridge rescales the odd-phase lattice to
+$\Lambda_L=D_L^{-1}\mathbb Z^u$, where
+$D_L=\operatorname{diag}(2^{L_0},\ldots,2^{L_{u-1}})$. The candidate source becomes
+$2^{-L}=(2^{-L_t})_t$, and its coset modulo $\mathcal G_a\Lambda_L$ is the bridge
+gauge realization of the obstruction. This coordinate retains the nonnegative bridge
+heights that disappear from the abstract cyclic cokernel.
 
 ### Lifted determinant height
 
@@ -403,8 +399,9 @@ at $\gamma$.
 ### Bridge gauge
 
 The bridge gauge view (RE-R5) comes from eliminating the $z$ zero-step equations
-from the system $A_w v = b$. The result is the odd-phase operator $\mathcal{B}_\gamma$
-on $\mathbb{Z}^u$, with $\mathrm{coker}\,\mathcal{B}_\gamma \cong \mathrm{coker}\,A_w$.
+from the system $A_wv=b$. The result is the odd-phase operator
+$\mathcal B_{\boldsymbol\gamma}$ on $\mathbb Z^u$, with
+$\operatorname{coker}\mathcal B_{\boldsymbol\gamma}\cong\operatorname{coker}A_w$.
 
 On the weighted lattice $\Lambda_L = D_L^{-1}\mathbb{Z}^u$, where
 $D_L = \mathrm{diag}(2^{L_0},\ldots,2^{L_{u-1}})$, the reduced operator $\mathcal{G}_a$
@@ -423,15 +420,16 @@ $$\lambda_a(2^{-L}) = F(L), \qquad
   \lambda_a(\mathbf{1}) = M_{u,z}, \qquad
   \lambda_a(\mathbf{1} - 2^{-L}) = \Delta_{\mathrm{AB}}^{\mathrm{root}}(L).$$
 
-The first identity says the translation numerator $F(L)$ is the character of the bridge
-coset. The second says the mechanical floor $M_{u,z}$ is the character of the unit
-element. The third says the AB root defect from V1 §10 is the affine complement — not
-an independent object, but the difference of two cosets.
+These are exact identities on the distinguished representatives. Reduction modulo
+$D$ descends to the cokernel coordinate. The third identity makes the AB root defect
+an affine complement of the candidate source relative to the mechanical source, not
+another independent class obstruction.
 
 ### Worked example: row $(8,5,3)$, Example 3.6 bridge
 
-Take $L=(0,0,1,0,1)$ (the five steps $t=0,1,2,3,4$; this is bridge $L$ of Example 3.6
-in the manuscript). The residue permutation $r_t = 3t \bmod 5$:
+Take the legal bridge $L=(0,0,1,0,1,0)$, where the last entry is the terminal anchor
+$L_5=0$. The five cyclic coordinates $L_0,\ldots,L_4$ are those of Example 3.6 in
+the manuscript. The residue permutation $r_t=3t\bmod5$ is:
 
 | $t$ | $r_t = 3t\bmod5$ | $L_t$ | $\mathfrak{h}_t = r_t + 5L_t$ |
 |-----|-------------------|--------|-------------------------------|
@@ -449,38 +447,36 @@ lifts steps $t=2$ and $t=4$ by $5$, giving heights $(0,3,6,4,7)$.
 *Figure 5. Lifted determinant heights for row $(8,5,3)$. Left: mechanical bridge
 $L=\mathbf{0}$, heights $\mathfrak{h}_t = r_t \in \{0,1,2,3,4\}$. Right: Example 3.6
 bridge $L=(0,0,1,0,1)$, heights $(0,3,6,4,7)$. Bridge-lifted steps ($L_t>0$) are
-shown in a lighter color.*
+hatched, diamond-marked, and labeled by their $+5$ lift.*
 
 ---
 
 <a id="section-6"></a>
 
-## §6. The five equivalent faces
+## §6. Six equivalent realizations
 
 > **Status: Proved.** RE-R6. All six realizations are proved equivalent. The
 > master class-level unification is the central theorem of the RE framework.
 
-### Primer: What it means for different descriptions to be "the same object"
+### Class and representatives
 
-The number $6$ can be written as $110_2$ in binary, VI in Roman numerals, $2 \times 3$ as a product, and $2^{\log_2 6}$ as a power. All look different; all denote the same abstract integer. None of these representations is "more fundamental" than the others — each encodes the same value in a coordinate system that makes certain properties visible.
-
-The obstruction class $\mathfrak{o}(w) \in \mathbb{Z}/D\mathbb{Z}$ is one element, described six different ways. The cokernel coordinate makes integrality visible; the monodromy coordinate makes the extension height $\rho(w)/D$ visible; the Laurent coordinate makes sparsity of the lifted support visible. Switching coordinates does not change the underlying object — it changes which constraints you can read off easily.
-
-This is why RE-R6 is a unification rather than a new theorem. It does not prove something new about cycles; it shows the six existing descriptions are redundant, and replaces six separate checks with one.
+RE-R6 is a class-level identification. It replaces six duplicate vanishing tests by
+one, while preserving the reason for working with different representatives: each
+coordinate exposes structure that the residue class alone does not retain.
 
 ### The table of realizations
 
-At a canonical odd-step root, the following six objects are realizations of the
-same element $\mathfrak{o}(w)$:
+At a canonical odd-step root, the following six objects realize the same obstruction
+after the displayed natural identifications and unit rescalings:
 
 | Realization | Object | Extra information |
 |---|---|---|
 | Cokernel class | $\mathfrak{o}(w) = [\mathbf{w}] \in \mathrm{coker}\,A_w$ | exact class label |
 | Carry class | $\mathfrak{c}(w) = [\kappa]$, with $\mathfrak{o}(w) = -2^n\mathfrak{c}(w)$ | bounded 2-adic carry |
-| Odd-phase class | $[\mathbf{1}] \in \mathrm{coker}\,\mathcal{B}_\gamma$ | gap structure |
+| Odd-phase class | $[\mathbf{1}] \in \mathrm{coker}\,\mathcal{B}_{\boldsymbol\gamma}$ | zero-gap structure |
 | Bridge gauge class | $[2^{-L}] \in \Lambda_L/\mathcal{G}_a\Lambda_L$ | bridge height, positivity |
 | Laurent section | $\mathcal{P}_L(\gamma) \equiv F(L)\cdot 3^{1-u} \pmod D$ | sparse lifted support |
-| Monodromy Ext class | $\rho(w) \bmod D$ in $\mathrm{Ext}^1 \cong \mathbb{Z}/D\mathbb{Z}$ | triangular extension |
+| Monodromy Ext class | $\rho(w)\bmod D$ in $\mathrm{Ext}^1_{\mathbb Z[T]}\cong\mathbb Z/D\mathbb Z$ | triangular extension |
 
 **RE-R6:** All six vanish simultaneously, iff $D \mid \rho(w)$.
 
@@ -491,8 +487,9 @@ unification says: these barriers all witness the same non-vanishing of $\mathfra
 They are all asking the same yes/no question.
 
 But the representative-level geometry remains distinct and useful:
+
 - The **carry realization** retains bounded 2-adic data — the carry entries are small.
-- The **bridge gauge** retains positivity — the bridge heights are non-negative and law-bounded.
+- The **bridge gauge** retains positivity — the nonnegative heights are constrained by bridge legality.
 - The **Laurent section** retains sparsity — only $u$ terms appear in the sum.
 - The **monodromy** retains the triangular structure — the extension height is $\rho(w)/D$.
 
@@ -504,18 +501,17 @@ coordinate to non-coprime rows.
 
 ### The key conceptual shift
 
-From V1's perspective, the triangular address, carry mismatch, and AB mechanical floor
-were three separate barriers that all had to be overcome simultaneously. The RE
-framework says: they were never separate. They are one obstruction, viewed from
-three different coordinate windows. The question is not "can they be combined?"
-but "which window gives the sharpest constraints on hypothetical admissible bridges?"
+The RE framework identifies the exact six realizations above. It does not absorb every
+V1 construction: triangular addresses, shadow transport, and selector geometry have
+additional representative-level content and conditional debts. Within the RE list,
+the productive question is which representative exposes a constraint that survives
+the class-level identification.
 
 ![Hub-and-spoke diagram: obstruction class at center, six realizations as spokes.](figures/fig06_five_faces.png)
 
-*Figure 6. The five equivalent faces (plus monodromy = six total) of the obstruction
-class $\mathfrak{o}(w)$. Hub at center; each spoke ends at one realization with a
-one-line summary of its extra geometric content. None of the six implies the others —
-they are coordinates, not implications.*
+*Figure 6. Six exact realizations of the obstruction class $\mathfrak{o}(w)$. The
+undirected links indicate equivalence of the vanishing tests; the outer labels record
+representative-level information that is not erased by that equivalence.*
 
 ---
 
@@ -526,24 +522,32 @@ Laurent section. Starting from the lifted heights $\mathfrak{h}_t$, we build the
 boundary polynomial $Q_L^\partial$ and use it to extract concrete cycle constraints.
 The source is the V2 manuscript, §§2–6.*
 
+Unless §10 explicitly says otherwise, fix a coprime positive-denominator row
+
+$$\gcd(n,u)=1,\qquad 0<z=n-u<u,\qquad D=2^n-3^u>0,$$
+
+and a nonzero legal bridge $L=(L_t)_{t=0}^{u}$ satisfying, for $0\leq t<u$,
+
+$$L_0=L_u=0,\qquad L_t\in\mathbb Z_{\geq0},\qquad
+L_{t+1}\leq L_t+a_t.$$
+
+Here
+$a_t=\lfloor (t+1)z/u\rfloor-\lfloor tz/u\rfloor$ is the mechanical increment and
+$\gamma_t=a_t+L_t-L_{t+1}$ is the actual zero gap after odd step $t$.
+
 <a id="section-7"></a>
 
 ## §7. Dyadic profile and boundary polynomial
 
-> **Status: Proved.** Manuscript Theorem 3.1, Lemmas 3.2–3.5. The three key
-> properties (primitive, support = $K$, admissibility criterion) are proved.
+> **Status: Proved.** Manuscript Theorem 3.1, Lemmas 3.2–3.5. Lossless boundary
+> reconstruction, primitivity, support, and the admissibility criterion are proved.
 
-### Primer: Plateaux, discrete jumps, and what makes a polynomial primitive
+### Linear plateau coordinate
 
-A **plateau** in a step function is a maximal run of constant values. For the cyclic height profile $H_r = (0,1,1,0,0)$ (reading around the cycle): there are three plateaux — a run of $1$ at positions $\{1,2\}$ and two separate runs of $0$ at positions $\{3,4\}$ and $\{0\}$ (wrapping). The plateau count $K$ counts distinct constant pieces of the cycle.
-
-The **twisted discrete derivative** records where the profile changes. For $r \geq 1$, the jump $d_r - d_{r-1}$ becomes the coefficient of $X^{u-r}$ in the boundary polynomial: a flat run ($d_r = d_{r-1}$) contributes zero; a transition contributes a nonzero value. The constant term is different: it is $2d_0 - d_{u-1}$, not the naive cyclic difference $d_0 - d_{u-1}$. The factor of $2$ comes from the relation $X^u = 2$ in the ambient ring, making the wrap boundary an **algebraic twist** rather than a simple cyclic jump. As a result, the constant term can be nonzero even when $d_0 = d_{u-1}$ (no height change at the wrap). The number of nonzero coefficients of $Q_L^\partial$ equals $K$, the plateau count — but $K$ includes this twisted wrap contribution and is typically one larger than the number of cyclic transitions in $H_r$.
-
-The **content** of a polynomial is $\mathrm{cont}(Q) = \gcd$ of all coefficients. A polynomial is **primitive** if $\mathrm{cont} = 1$. For $Q_L^\partial$: since at least one $d_r = 1$ (the maximum of $H_r$ is achieved), the profile always contains a $1$, and the jumps from that $1$ ensure the gcd of all coefficients stays $1$. This matters because a common factor in the coefficients would fake a divisibility signal at $\gamma$.
-
-![Pipeline figure: height profile → dyadic profile with jumps → boundary polynomial coefficients.](figures/fig_height_to_poly.png)
-
-*Primer figure: The boundary polynomial pipeline on a small example ($u=4$, $H=(0,1,1,0)$). Left: step-function height profile with 3 plateaux. Middle: dyadic profile $d_r$ and jump annotations. Right: $Q_L^\partial = 2+X-X^3$ — nonzero only where jumps occur.*
+The plateau count $K(L)$ is the number of maximal constant intervals of
+$H_0,\ldots,H_{u-1}$ in the **linear** residue order. The endpoints are not
+identified. The boundary has $K(L)-1$ interior transition coefficients and one
+always-nonzero twisted closing coefficient, so its support has size $K(L)$.
 
 ### From heights to profile
 
@@ -566,26 +570,34 @@ $$Q_L^\partial = (2d_0 - d_{u-1}) + \sum_{r=1}^{u-1}(d_r - d_{r-1})X^{u-r}.$$
 The coefficient of $X^{u-r}$ (for $r \geq 1$) is the jump $d_r - d_{r-1}$, and the
 constant term involves the boundary wrap $2d_0 - d_{u-1}$.
 
-**Three key properties (Theorem 3.1):**
+**Boundary representation (Theorem 3.1):**
 
 1. **Primitive.** $\mathrm{cont}(Q_L^\partial) = 1$: the content is $1$ because
-   $\min_r d_r = 1$ (at least one height achieves the maximum $M$).
+   $\min_r d_r=1$ and the twisted boundary operator is unimodular, so it preserves
+   content.
 
-2. **Support equals plateau count.** The number of nonzero coefficients of $Q_L^\partial$
-   equals the number of plateaux $K(L)$ of the bridge — the number of distinct constant
-   pieces of the height profile $H_r$ in residue order.
+2. **Lossless with support $K$.** The map $L\mapsto Q_L^\partial$ is injective on
+   legal bridges of the fixed row, $Q_L^\partial(1)=2^M$, and
+   $\#\operatorname{supp}Q_L^\partial=K(L)$.
 
-3. **Admissibility criterion.** In the ring $\mathcal{A} = \mathbb{Z}[X]/(X^u-2)$:
-   $$D \mid F(L) \iff Q_L^\partial(\gamma) \equiv 0 \pmod D \iff
-     Q_L^\partial = \mathfrak{r}_{n,u} B \text{ for some } B \in \mathcal{A},$$
+3. **Admissibility criterion.** With $\xi$ the V2 name for the Knight unit, in
+   $\mathcal A=\mathbb Z[X]/(X^u-2)$:
+   $$D\mid F(L)\iff Q_L^\partial(\xi)\equiv0\pmod D
+   \iff Q_L^\partial=\mathfrak r_{n,u}B_{Q_L^\partial},$$
    where $\mathfrak{r}_{n,u} = 2X^z - 3$ is the transfer polynomial.
 
-Property 3 is the polynomial form of integer admissibility: a bridge is admissible
-iff its boundary polynomial factors through the transfer polynomial in $\mathcal{A}$.
+4. **Two quotient conclusions.** Integer admissibility also gives a distinct positive
+   quotient $\mathcal V_L=\mathfrak r_{n,u}B_{\mathcal V_L}$. Under least period,
+   $$B_{Q_L^\partial}=(X-1)B_{\mathcal V_L}\quad\text{in }\mathcal A,
+   \qquad\#\operatorname{supp}B_{Q_L^\partial}=u.$$
+
+The distinction between $B_{Q_L^\partial}$ and $B_{\mathcal V_L}$ is essential:
+the first supports gap packing; the second is positive and recovers the orbit.
 
 ### Worked example: $(8,5,3)$, Example 3.6
 
-Recall from §5: bridge $L=(0,0,1,0,1)$, residue permutation $r_t=(0,3,1,4,2)$,
+Recall from §5: the cyclic coordinates are $(L_0,\ldots,L_4)=(0,0,1,0,1)$,
+with terminal anchor $L_5=0$. The residue permutation is $r_t=(0,3,1,4,2)$,
 inverse $\pi$: $\pi(0)=0,\, \pi(1)=2,\, \pi(2)=4,\, \pi(3)=1,\, \pi(4)=3$.
 
 The height profile in residue order:
@@ -611,9 +623,11 @@ So
 
 $$Q_L^\partial = 2 + X^2 - X^4.$$
 
-Three nonzero coefficients, $K=3$ plateaux ✓. Checksum: $Q_L^\partial(1) = 2+1-1 = 2 = 2^M = 2^1$ ✓.
+Thus $\#\operatorname{supp}Q_L^\partial=K=3$, and
+$Q_L^\partial(1)=2=2^M$ as required.
 
-Evaluate at the Knight unit $\gamma=6$ (with $6^2 \equiv 10$, $6^4 \equiv 9 \pmod{13}$):
+Evaluate at the distinguished unit $\xi=6$ (with
+$6^2\equiv10$ and $6^4\equiv9\pmod{13}$):
 
 $$Q_L^\partial(6) \equiv 2 + 10 - 9 = 3 \pmod{13}.$$
 
@@ -622,10 +636,10 @@ on row $(8,5,3)$.
 
 ![Three-panel figure: H_r bar chart, dyadic profile d_r, boundary polynomial Q coefficients.](figures/fig07_boundary_polynomial.png)
 
-*Figure 7. Boundary polynomial construction for Example 3.6 bridge on row $(8,5,3)$.
-Left: height profile $H_r$ in residue order; shaded plateaux count $K=3$. Middle:
-dyadic profile $d_r = 2^{1-H_r}$. Right: boundary coefficients $Q_L^\partial$ (green
-for positive, red for negative, absent for zero); $Q_L^\partial = 2+X^2-X^4$.*
+*Figure 7. Boundary polynomial construction for Example 3.6 on row $(8,5,3)$.
+The linear residue-order profile has $K=3$ plateaux. Its twisted derivative is
+$Q_L^\partial=2+X^2-X^4$; signs and zero coefficients are shown by both marker shape
+and color.*
 
 ---
 
@@ -633,26 +647,21 @@ for positive, red for negative, absent for zero); $Q_L^\partial = 2+X^2-X^4$.*
 
 ## §8. Integral factorization and orbit recovery
 
-> **Status: Proved.** Manuscript Theorem 3.1 (parts 4–5) and Lemma 4.3.
-> The repayment identity and orbit recovery recurrence are proved.
+> **Status: Proved.** Manuscript Theorem 3.1 (parts 3–5) and Lemmas 4.1–4.4.
+> The explicit inverse and the two quotient conclusions are proved.
 
-### Primer: The resultant and the 2-adic valuation
+### Algebraic inverse
 
-The **resultant** $\mathrm{Res}(f,g)$ of two polynomials is zero iff they share a common root (over $\mathbb{C}$). It is computed as the determinant of the Sylvester matrix — a square matrix built from the coefficients of $f$ and $g$. For our purposes: $\mathrm{Res}(X^u-2,\; 2X^z-3) = \pm D$. This says $2X^z-3$ has no common factor with $X^u-2$ over $\mathbb{Q}$ (since $D \neq 0$), and the size of that non-overlap is exactly $D$ — the same $D$ that controls admissibility.
+For the coprime row fixed above,
 
-The **2-adic valuation** $v_2(m)$ counts how many times $2$ divides $m$:
-- $v_2(12) = 2$ because $12 = 4 \times 3 = 2^2 \times 3$
-- $v_2(7) = 0$ (odd)
-- $v_2(16) = 4$
-- $v_2(0) = +\infty$ (convention)
+$$\operatorname{Res}(X^u-2,2X^z-3)=\pm D.$$
 
-In orbit recovery, the identity $v_2(\eta_t) = M - L_t$ reads: the coefficient $\eta_t$ of the quotient polynomial $B$ is divisible by exactly $2^{M-L_t}$. A taller bridge step ($L_t$ large) means less 2-adic depth in $\eta_t$ — the orbit member $x_t = \eta_t/2^{M-L_t}$ is odd regardless.
+Equivalently, evaluation at $\xi$ identifies
+$\mathcal A/\mathfrak r_{n,u}\mathcal A$ with $\mathbb Z/D\mathbb Z$. Every
+degree-$<u$ polynomial $Q$ satisfying $Q(\xi)=0$ therefore has a unique integral
+quotient $B_Q$ with $Q=\mathfrak r_{n,u}B_Q$ in $\mathcal A$.
 
-![Vertical depth tower for v_2(m), m=1..16; orbit recovery annotation.](figures/fig_2adic_depth.png)
-
-*Primer figure: 2-adic depth diagram. Depth 0 = odd numbers; depth 1 = $2\times$odd; depth 2 = $4\times$odd, etc. Annotation: bridge step with $M=2$, $L_t=1$ forces $\eta_t$ to depth $\geq 1$, so $x_t = \eta_t/2$ is the odd orbit member.*
-
-### The transfer polynomial and repayment
+### The transfer polynomial and explicit inverse
 
 In the ring $\mathcal{A} = \mathbb{Z}[X]/(X^u-2)$, the **transfer polynomial** is
 
@@ -662,52 +671,52 @@ Its key property: $\mathcal{A}/\mathfrak{r}_{n,u}\mathcal{A} \cong \mathbb{Z}/D\
 because $\mathrm{Res}(X^u-2,\, 2X^z-3) = \pm D$ (the resultant is the obstruction
 determinant). Admissibility is exactly $Q_L^\partial \in (\mathfrak{r}_{n,u})$ in $\mathcal{A}$.
 
-The **repayment polynomial** is the geometric sum
+The explicit inverse cofactor (called the repayment polynomial in the earlier RE
+vocabulary) is the geometric sum
 
 $$W = \sum_{k=0}^{u-1} 3^{u-1-k}(2X^z)^k.$$
 
-It satisfies the exact identity $\mathfrak{r}_{n,u} \cdot W = D$ in $\mathcal{A}$ — think
-of it as the cofactor of $\mathfrak{r}_{n,u}$ in the ring. This is the integral "Green
-function" for division by $\mathfrak{r}_{n,u}$.
+It satisfies the exact identity $\mathfrak r_{n,u}W=D$ in $\mathcal A$.
 
-**The repayment formula.** If $Q_L^\partial$ is admissible ($D \mid Q_L^\partial(\gamma)$),
-then the quotient polynomial $B$ — defined by $Q_L^\partial = \mathfrak{r}_{n,u} B$ in
-$\mathcal{A}$ — is recovered by:
+For every degree-$<u$ polynomial $Q$ satisfying $Q(\xi)=0$, its quotient is
+recovered by
 
-$$D \cdot B = \big[Q_L^\partial \cdot W\big]_{X^u = 2},$$
+$$D B_Q=[QW]_{X^u=2}.$$
 
-where $[\,\cdot\,]_{X^u=2}$ denotes reduction modulo $X^u-2$ in $\mathbb{Z}[X]$.
-Integrality of $B$ is guaranteed because admissibility forces $D \mid Q_L^\partial(\gamma)$,
-which in turn forces $D$ to divide the reduction.
+Thus the same multiplication–reduction–division mechanism computes both
+$B_{Q_L^\partial}$ and $B_{\mathcal V_L}$, but their inputs and conclusions differ.
 
 ### Orbit recovery
 
-**Lemma 4.3 (orbit recovery).** On an admissible bridge, write $B = \sum_{r=0}^{u-1} \eta_r X^r$
-in $\mathcal{A}$. The coefficients $\eta_r$ satisfy the recurrence
+**Lemma 4.3 (orbit recovery).** On an integer-admissible bridge, write
 
-$$2^{1+a_t}\eta_{t+1} - 3\eta_t = 2^{M-L_t}, \quad t \bmod u,$$
+$$\mathcal V_L=\mathfrak r_{n,u}B_{\mathcal V_L},\qquad
+\eta_t=[X^{u-1-r_t}]B_{\mathcal V_L}.$$
 
-where $a_t \in \{0,1\}$ is the number of zero steps between odd step $t$ and odd step $t+1$
-(the mechanical increment word from V1) and the index is the temporal-to-residue
-permutation applied to $\eta$. Moreover,
+The quotient $B_{\mathcal V_L}$ is coefficientwise positive and primitive, and
 
 $$v_2(\eta_t) = M - L_t \geq 0,$$
 
-so the values $x_t = \eta_t / 2^{M-L_t}$ are positive odd integers — the odd members
-of the hypothetical Collatz orbit.
+so $x_t=\eta_t/2^{M-L_t}$ is a positive odd integer. The actual bridge zero gap
+$\gamma_t=a_t+L_t-L_{t+1}$ appears in the recovered orbit recurrence:
 
-This is a full orbit recovery theorem: given the boundary polynomial $Q_L^\partial$ of
-an admissible bridge, the repayment formula computes $B$, and $B$'s coefficients (after
-rescaling by $2^{M-L_t}$) are the orbit members. The bridge $L$ determines the orbit
-uniquely, not just its existence.
+$$2^{\gamma_t+1}x_{t+1}-3x_t=1,\qquad t\bmod u.$$
 
-![Repayment circuit flow: Q_L → times W in A → divide D → B → orbit.](figures/fig08_repayment_circuit.png)
+The bridge therefore determines the unique positive integral orbit realizing its word.
+The boundary quotient is related but different:
 
-*Figure 8. Repayment circuit. Input: boundary polynomial $Q_L^\partial$. Step 1:
-multiply by $W$ in $\mathcal{A} = \mathbb{Z}[X]/(X^u-2)$. Step 2: check $D \mid [QW]$
-(integrality check = admissibility). Step 3: divide by $D$ to get $B$. Step 4: read
-off orbit members $x_t = \eta_t/2^{M-L_t}$. The repayment identity $\mathfrak{r}\cdot W=D$
-sits above the multiplication arrow.*
+$$B_{Q_L^\partial}=(X-1)B_{\mathcal V_L}\quad\text{in }\mathcal A$$
+
+under the least-period hypothesis. Its coefficients are signed boundary differences,
+not the recovered orbit values.
+
+![Two synchronized quotient paths from the positive profile and boundary polynomial through the same integral inverse.](figures/fig08_repayment_circuit.png)
+
+*Figure 8. Two synchronized integral-quotient paths. The positive profile produces
+$B_{\mathcal V_L}$, whose exact $2$-adic valuations recover the orbit. Its twisted
+boundary produces $B_{Q_L^\partial}$, whose least-period full support drives gap
+packing. The vertical identities commute with the common inverse
+$DB_Q=[QW]_{X^u=2}$.*
 
 ---
 
@@ -716,81 +725,94 @@ sits above the multiplication arrow.*
 ## §9. Gap packing and plateau complexity
 
 > **Status: Proved.** Manuscript Theorem 5.1, Lemma 5.3, Corollary 5.7. The packing
-> inequality and plateau complexity bound are proved. Corollary 5.7 uses Laurent's
-> two-logarithm theorem for coprime rows.
+> inequality is finite. Corollary 5.7 is an asymptotic statement under an explicit
+> small-$\delta$ hypothesis; Corollary 5.8 verifies that hypothesis for hypothetical
+> coprime cycle sequences using Laurent's two-logarithm estimate.
 
-### Primer: ℓ^p norms of polynomials and Laurent's bound
+Write
 
-For a polynomial $B = \sum_{r=0}^{u-1} \eta_r X^r$, the **$\ell^p$ norm** is $\|B\|_p^p = \sum_r |\eta_r|^p$. The $\ell^1$ norm is the sum of absolute values of coefficients; the $\ell^2$ norm is the square root of the sum of squares. Example: $B = 2 + 3X - X^2$ gives $\|B\|_1 = 6$ and $\|B\|_2^2 = 14$.
+$$Q=Q_L^\partial,\qquad B=B_{Q_L^\partial},\qquad
+q_t=[X^{r_t}]Q,\qquad\beta_t=[X^{r_t}]B.$$
 
-These norms appear because the orbit recovery formula turns admissibility into a size constraint: if $B$ exists, its coefficients are the (rescaled) orbit members, and orbit members cannot be too large (Eliahou's bound $n \geq 17{,}087{,}915$ limits the orbit length, giving a ceiling on the total weight) nor too small (the gap divisibility forces large coefficients at occupied sources).
-
-**Laurent's two-logarithm theorem** (a result in analytic number theory about linear forms $a\log 2 - b\log 3$) gives an upper bound on the translation numerator $F(L)$ for any admissible bridge. Corollary 5.7 converts this analytic bound into a floor on the plateau count $K$: if $F(L) \leq C(u)$ and the packing bound gives $\|B\|_1 \geq f(K,u)$, then combining the two forces $K \geq \sqrt{\log_2 3}\,\sqrt{u}$. No proof of Laurent's theorem is needed here — it enters as an imported estimate from the theory of linear forms in logarithms of algebraic numbers.
-
-![Timeline for (8,5,3) Example 3.6: occupied sources, zero run of length 2, forcing arrows.](figures/fig_gap_recurrence_tree.png)
-
-*Primer figure: Gap divisibility on $(8,5,3)$, $Q = 2+X^2-X^4$. Temporal positions $t=0,\ldots,4$; occupied sources (nonzero $q_t$) in color; zero run at $t=1,2$ of length $\ell=2$; arrow shows $3^2 \mid \eta_0$ forced by the recurrence.*
+From this point through the packing theorem, assume least-period admissibility. That
+hypothesis supplies the full support $\beta_t\ne0$ needed to convert divisibility into
+a coefficient-size lower bound.
 
 ### Gap divisibility
 
-Write the orbit recovery recurrence in temporal residue order. If a run of $\ell$
-consecutive odd steps $t_0, t_0+1, \ldots, t_0+\ell-1$ all have zero $q$-coefficient
-($q_{t_j} = [X^{r_{t_j}}]Q_L^\partial = 0$), the recurrence
+Multiplying the boundary factorization in temporal residue order gives
 
-$$2^{1+a_t}\eta_{t+1} = 3\eta_t$$
+$$q_{t+1}=2^{1+a_t}\beta_t-3\beta_{t+1}.$$
 
-iterates with factors of $3$ on the right. After $\ell$ steps, this forces $3^\ell \mid \eta_{t_0}$.
+If $q_{t+1}=\cdots=q_{t+\ell}=0$, iterating this recurrence and using
+$\gcd(2,3)=1$ gives
 
-**Lemma 5.3 (gap divisibility).** A run of $\ell$ consecutive zero $q$-coefficients
-in temporal order forces $3^\ell \mid \eta$ at the leading coefficient.
+$$3^\ell\mid\beta_t,\qquad |\beta_t|\geq3^\ell.$$
 
-Geometrically: zero plateau boundaries in $Q_L^\partial$ are zero-sources in the
-repayment sequence. Each zero-source step multiplies by $3$, and $\ell$ consecutive
-zero-source steps force a factor of $3^\ell$ in the adjacent $B$-coefficient.
+The second conclusion uses full support. The nonadmissible Example 3.6 from §7 is not
+an instance of this lemma; it only illustrates the boundary construction.
 
 ### The packing inequality
 
 Let $K = K(L)$ be the plateau count and $m_1, \ldots, m_K$ be the temporal gap
-spacings between occupied sources of $Q_L^\partial$. The integrality of the $\eta_t$
+spacings between occupied sources of $Q_L^\partial$. The integrality of the $\beta_t$
 values combined with Lemma 5.3 yields:
 
-**Theorem 5.1 (packing inequality).** For any norm $p \geq 1$:
+**Theorem 5.1 (packing inequality).** For every real $p\geq1$:
 
 $$\|B\|_p^p \geq \sum_{i=1}^K \frac{3^{pm_i}-1}{3^p-1} \geq \frac{K}{3^p-1}(3^{pu/K}-1).$$
 
-The right-hand side uses the AM-GM inequality on the $m_i$: since $\sum m_i = u$
-and all $m_i \geq 1$, the product $\prod 3^{m_i}$ is minimized (and the sum
-$\sum 3^{pm_i}$ is minimized) when the $m_i$ are equal, giving the uniform bound
-$3^{pu/K}$.
+The second inequality is the convexity bound for $x\mapsto3^{px}$ subject to
+$\sum_i m_i=u$. The product $\prod_i3^{m_i}=3^u$ is fixed; it is the sum of the
+exponentials that is minimized by equal spacing.
+
+The dyadic threshold layers also give
+
+$$M\leq K-2,\qquad
+\|Q\|_1\leq(K+1)2^{K-2}-K.$$
+
+With $\delta=D/2^n$, the resulting finite necessary inequality is
+
+$$3^{\lceil u/K\rceil-1}
+<
+\frac{2}{3\delta}\|Q\|_1
+\leq
+\frac{2}{3\delta}\big((K+1)2^{K-2}-K\big).$$
 
 ### Asymptotic plateau complexity
 
-The packing bound places a lower constraint on $\|B\|_p^p$. An upper bound comes from
-the orbit recovery itself: if a Collatz orbit exists with $x_t = \eta_t / 2^{M-L_t}$,
-then the orbit members $x_t$ are bounded by existing results (the Eliahou size bound
-and the Barina computational verification). Combining upper and lower:
+**Corollary 5.7 (plateau complexity).** Let
+$(n_j,u_j,L_j)$ be coprime positive-denominator rows with nonzero least-period
+integer-admissible legal bridges. If
 
-**Corollary 5.7 (plateau complexity).** For any family of hypothetical cycles satisfying
-the analytic bound supplied by Laurent's two-logarithm theorem (a verified estimate for
-coprime rows):
+$$u_j\longrightarrow\infty,\qquad
+\log(1/\delta_j)=o(\sqrt{u_j}),\qquad
+\delta_j=\frac{2^{n_j}-3^{u_j}}{2^{n_j}},$$
 
-$$\liminf_{u \to \infty} \frac{K(L)}{\sqrt{u}} \geq \sqrt{\log_2 3} \approx 0.793.$$
+then
 
-**What this says:** Any hypothetical cycle family must have boundary polynomials with
-at least $\sim 0.793\sqrt{u}$ nonzero coefficients. Bridges with fewer plateaux —
-too "smooth" — cannot support cycles.
+$$\liminf_{j\to\infty}\frac{K(L_j)}{\sqrt{u_j}}
+\geq\sqrt{\log_2 3}\approx1.259.$$
 
-**What this does not say:** It does not show that high-$K$ bridges are ruled out. It
-removes one end of the spectrum (low-complexity boundaries) but does not yet close the
-high-complexity end. See §14 for the open problem.
+Laurent's specialized lower bound for
+$n\log2-u\log3$ implies
+$\log(1/\delta_j)=O((\log u_j)^2)=o(\sqrt{u_j})$ for a hypothetical coprime cycle
+sequence. It verifies the analytic hypothesis; it is not an upper bound on $F(L)$ or
+on an orbit member. Neither Eliahou's length bound nor finite computational
+verification is used in Corollary 5.7.
 
-![Gap spacings and 3^ℓ divisibility on (8,5,3); K/√u threshold plot.](figures/fig09_gap_complexity.png)
+This is a family-level necessary condition with a vanishing error term, not a finite
+horizontal exclusion line. It rules out asymptotically low-plateau families; it does
+not exclude an individual bridge merely because $K/\sqrt u<1.259$.
 
-*Figure 9. Left: gap spacings for the Example 3.6 bridge on $(8,5,3)$. Occupied
-sources (nonzero $q_t$) are shown in color; zero-source runs labeled with their length
-$\ell$ and the forced $3^\ell$ divisibility. Right: schematic $K/\sqrt{u}$ vs $\sqrt{u}$
-with the threshold $\sqrt{\log_2 3} \approx 0.793$ as a dashed line. Bridges below the
-threshold cannot support cycles.*
+![Cyclic occupied-source gaps, forced powers of three, and the asymptotic pressure balance.](figures/fig09_gap_complexity.png)
+
+*Figure 9. Gap packing mechanism. An occupied-to-occupied spacing $m_i$ contains a
+zero run that forces a geometric $3$-adic cascade in the full-support boundary
+quotient. Convexity favors equal spacings. In the asymptotic balance
+$K=c\sqrt u$, gap pressure $\log3/c$ meets dyadic boundary capacity $c\log2$ at
+$c=\sqrt{\log_2 3}\approx1.259$; the conclusion remains conditional on the stated
+sequence hypotheses.*
 
 ---
 
@@ -799,22 +821,9 @@ threshold cannot support cycles.*
 ## §10. Low-rank exclusions
 
 > **Status: Proved.** Manuscript Theorem 6.6. The zero bridge exclusion is an
-> immediate computation. The singleton exclusion combines Corollary 5.6 (finite
-> packing), the Eliahou lower bound, and Laurent's two-logarithm theorem.
-
-### Primer: The Eliahou bound and the singleton exclusion chain
-
-**Eliahou's bound (1993):** Any nontrivial Collatz cycle with $u$ odd steps has $n \geq 17{,}087{,}915$. This is proved, unconditional, and gives a concrete lower bound on cycle length. It does not rule out cycles — it says any cycle must be very long.
-
-In our setting, Eliahou implies $u \geq u_{\min}$ for a specific minimum computed from the row structure. For singleton bridges ($K=3$), the orbit recovery forces $\|B\|_1 \geq (3^{\lceil u/3 \rceil}-1)/2$, which grows roughly as $3^{u/3}$. Eliahou makes $u$ large, so this lower bound becomes enormous. But the analytic bound from Laurent (an upper bound on $F(L)$ in terms of $D$) simultaneously limits $\|B\|_1$ from above. For large enough $u$ (guaranteed by Eliahou), the two bounds contradict each other for singletons.
-
-The **three-link exclusion chain** for singletons is:
-
-1. Orbit recovery + packing bound → $\|B\|_1 \geq f(u, K=3)$ (grows with $u$).
-2. Eliahou → $u \geq u_{\min}$ (so $f(u_{\min},3)$ is concretely large).
-3. Laurent analytic bound → $\|B\|_1 \leq g(D)$ (bounded above).
-
-For large enough $u$: $f > g$, contradiction. Singletons are excluded.
+> all-row conclusion. Its coprime singleton branch uses the finite plateau inequality,
+> singleton primitivity, Eliahou's length bound, and Laurent's lower bound for
+> $n\log2-u\log3$; its noncoprime branch is a separate cofactor argument.
 
 ### The zero bridge
 
@@ -823,12 +832,15 @@ The boundary polynomial:
 
 $$Q_0^\partial = 2\cdot1 - 1 + \sum_{r=1}^{u-1}(1-1)X^{u-r} = 1.$$
 
-(The telescoping sum is zero; the constant term $2d_0-d_{u-1}=2-1=1$.) So $Q_0^\partial(\gamma) = 1$.
-Since $D > 1$ for any nontrivial row, $1 \not\equiv 0 \pmod D$, and the zero bridge
-is never admissible.
+(The telescoping sum is zero; the constant term $2d_0-d_{u-1}=2-1=1$.)
+In the coprime branch, $Q_0^\partial(\xi)=1$, which cannot vanish modulo $D>1$.
+The exceptional equation $D=1$ forces
+$(n,u)=(2,1)$ and yields only the trivial cycle $(1,2)$. If $\gcd(n,u)>1$, the zero
+word is a proper power of the reduced-row zero word, and the reduced coprime exclusion
+applies.
 
-**Proposition 6.2 (zero bridge exclusion).** No coprime row has $L=\mathbf{0}$ as
-an admissible bridge.
+**Proposition 6.2 (zero bridge exclusion).** On every positive-denominator row, the
+zero bridge encodes no nontrivial positive integer cycle.
 
 ### Singleton bridges
 
@@ -837,81 +849,113 @@ $L = e_{t_0}$ ($L_{t_0}=1$, all others $0$). The height profile in residue order
 has $H_{r_{t_0}} = 1$ and $H_r = 0$ elsewhere. With $M=1$, the dyadic profile has
 $d_{r_{t_0}} = 1$ and $d_r = 2$ elsewhere.
 
-Working out the boundary polynomial, the singleton $e_p$ at residue position $p$
-produces:
+Here $p$ is a temporal index and $r_p=pz\bmod u$ is its residue index. In a coprime
+row, legality is equivalent to $1\leq r_p<z$, and
 
-$$Q_{e_p}^\partial = 2 - X^{u-p+1} + X^{u-p}, \quad \|Q_{e_p}^\partial\|_1 = 4, \quad K=3.$$
+$$Q_{e_p}^\partial=2-X^{u-r_p}+X^{u-r_p-1},\qquad
+\|Q_{e_p}^\partial\|_1=4,\qquad K=3.$$
 
 (Three nonzero coefficients; $\ell_1$ norm $= 2+1+1=4$.)
 
-The finite packing inequality (Corollary 5.6, a finite-$u$ form of Theorem 5.1 with
-$K=3$) forces:
+Every legal singleton word is primitive, so a singleton cycle would have least period
+$n$ and the full-support packing theorem applies. Corollary 5.6 then gives
 
-$$\|B\|_1 \geq \frac{3^{\lceil u/3 \rceil}-1}{2}.$$
+$$3^{\lceil u/3\rceil-1}<\frac{8}{3\delta},
+\qquad\delta=\frac{D}{2^n}.$$
 
-The Eliahou lower bound says $n \geq 17{,}087{,}915$, hence $u \geq u_{\min}(n)$. For
-large enough $u$, this forced norm exceeds any orbit size consistent with the analytic
-bound from Laurent's theorem. Combining these:
+For the coprime branch, Eliahou's bound
+$n\geq17{,}087{,}915$ and the cycle strip imply $u\geq8{,}543{,}958$. The displayed
+finite inequality would make the positive linear form
+$n\log2-u\log3$ exponentially small, contradicting Laurent's lower bound (the
+manuscript proves the transparent sufficient contradiction for $u\geq10^6$).
+For the separate noncoprime branch, put
 
-**Theorem 6.6 (zero and singleton exclusion).** No coprime-row cycle has $Q_0^\partial$
-(zero bridge) or any singleton $Q_{e_p}^\partial$ as its boundary polynomial. In other
-words, no coprime-row Collatz cycle has a bridge of height $0$ or a bridge with only
-a single odd step at nonzero height.
+$$d=\gcd(n,u),\qquad(n,u,z)=d(n_0,u_0,z_0),\qquad
+\mathsf U=2^{n_0},\qquad\mathsf V=3^{u_0}.$$
 
-![Side-by-side: Q_0^∂, Q_{e_2}^∂, Example 3.6 Q_L^∂ for (8,5,3).](figures/fig10_exclusions.png)
+The geometric cofactor
 
-*Figure 10. Three boundary polynomials for row $(8,5,3)$. Left: zero bridge
-$Q_0^\partial = 1$ (constant; excluded immediately by $Q(\gamma)=1\neq0$). Middle:
-singleton $Q_{e_2}^\partial = 2-X^4+X^3$ ($K=3$, excluded by packing + Eliahou).
-Right: Example 3.6 $Q_L^\partial = 2+X^2-X^4$ ($K=3$, nonzero $Q(\gamma)=3$, not
-admissible on this row).*
+$$S_d=\sum_{j=0}^{d-1}\mathsf U^j\mathsf V^{d-1-j}$$
+
+would have to divide a positive $2$-$3$ monomial. Since $S_d>1$ is coprime to both
+$2$ and $3$, that is impossible.
+
+**Theorem 6.6 (complete zero and singleton exclusion).** On every row with
+$1\leq u<n$ and $2^n-3^u>0$, neither the zero bridge nor any legal singleton bridge
+encodes a nontrivial positive integer Collatz cycle.
+
+![Branching proof architecture for the all-row zero- and legal-singleton exclusions.](figures/fig10_exclusions.png)
+
+*Figure 10. Complete low-rank exclusion architecture. The zero bridge separates into
+the coprime boundary argument and the reduced-word argument. Singleton primitivity
+first supplies least period; the proof then separates into the coprime
+packing–Eliahou–Laurent contradiction and the noncoprime geometric-cofactor
+contradiction. The two branches do not share a one-component boundary theorem.*
 
 ---
 
 ## Part III — Resonant Transfer: Transverse Connections
 
-*The polynomial machinery in Part II required $\gcd(n,u)=1$ for the Knight ring to be
-a domain and $\gamma$ to be well-defined. Part III extends the machinery to all rows
-via a twisted-sheet ring.*
+*Part II used coprimality to obtain one residue permutation and one distinguished
+finite evaluation. Part III keeps the full rank-$u$ integral representative by adding
+a cyclic sheet coordinate. RT-R1–RT-R4 establish the all-row formal algebra; RT-R5 is
+the proved connector back to legal bridge and carry representatives. Signed boundaries
+do not separately preserve positivity, support, or locality.*
 
 <a id="section-11"></a>
 
 ## §11. The multi-row problem and the twisted-sheet ring
 
-> **Status: Proved.** RT-R2. The ring definition, unimodularity of $\Psi_d$,
-> and the quotient isomorphism are proved.
+> **Status: Proved.** RT-R2 on every positive-$D$ row. The ring definition,
+> unimodularity of $\Psi_d$, and the quotient isomorphism are proved.
 
-### Primer: What d = gcd(n,u) changes, and why D factors
+### Reduced row and sheet coordinate
 
-For a coprime row, one fundamental period of $u$ odd steps covers the full orbit. For $d = \gcd(n,u) > 1$: write $(n,u) = d(n_0,u_0)$ — the row repeats $d$ times. The orbit has $d$ "sheets," each a copy of the fundamental $(n_0,u_0)$ period with a sheet twist between them.
+Put
 
-**Why $D$ factors.** The algebraic identity $a^d - b^d = (a-b)(a^{d-1}+a^{d-2}b+\cdots+b^{d-1})$ applies with $a = 2^{n_0}$, $b = 3^{u_0}$:
+$$d=\gcd(n,u),\qquad(n,u,z)=d(n_0,u_0,z_0),\qquad
+\mathsf U=2^{n_0},\qquad\mathsf V=3^{u_0}.$$
 
-$$D = 2^n - 3^u = (2^{n_0})^d - (3^{u_0})^d = D_0 \cdot D_{\mathrm{cof}}.$$
+The mechanical skeleton has reduced period $u_0$. In the concatenated endpoint-zero
+reduced-block domain used by RT-R8 onward, the $d$ legal blocks may differ; identical
+blocks give the exceptional proper-power case. The determinant factors as
 
-For $(6,2)$: $D = 2^6-3^2 = (2^3-3)(2^3+3) = 5 \times 11 = 55$.
+$$D=\mathsf U^d-\mathsf V^d
+=D_0S_d,\qquad
+D_0=\mathsf U-\mathsf V,\qquad
+S_d=\sum_{\sigma=0}^{d-1}\mathsf U^\sigma\mathsf V^{d-1-\sigma}.$$
 
-Each factor of $D$ corresponds to one "level" of the sheet structure. On sheet $\sigma$, the transfer element $h$ evaluates to something related to $D_0$ or $D_{\mathrm{cof}}$ — not the full $D$ — and the product over all sheets gives $D$.
+RT-R6 later makes this an exact augmentation–cofactor extension
 
-**The $S$ coordinate** tracks which sheet you are on. $S^d = 1$ in $\mathscr{K}_d$, so $S$ is a primitive $d$-th root of unity. Multiplying by $S$ shifts the sheet index by $1$ cyclically. For $d=2$: $S=+1$ on sheet $0$ and $S=-1$ on sheet $1$ (the two square roots of $1$).
+$$0\longrightarrow\mathbb Z/S_d\mathbb Z
+\longrightarrow\mathbb Z/D\mathbb Z
+\longrightarrow\mathbb Z/D_0\mathbb Z
+\longrightarrow0,$$
 
-![Two-sheet diagram for (6,2): h=8S-3 gives D_0=5 on sheet 0 and -D_cof=-11 on sheet 1.](figures/fig_sheet_necklace.png)
+which splits exactly when
+$\gcd(D_0,S_d)=\gcd(D_0,d)=1$. The two factors are therefore linked levels of one
+cyclic obstruction, not independent coordinates.
 
-*Primer figure: Sheet structure for $(6,2)$. Two sheets (blue and purple), transfer element $h=8S-3$, sheet evaluations $h|_{S=+1}=5=D_0$ and $h|_{S=-1}=-11=-D_{\mathrm{cof}}$. Product $5 \times 11 = D = 55$.*
+The formal variable $S$ shifts the integral sheet basis:
+$S^\sigma Y^r\mapsto S^{\sigma+1}Y^r$. The relation $S^d=1$ closes that basis; it
+does not declare $S$ to be one particular primitive complex root of unity.
+After complexification, the characters $S=\zeta$ diagonalize the outer action with
+factors $\mathsf U\zeta-\mathsf V$. The trivial character gives $D_0$; the product
+over all nontrivial characters gives $S_d$ up to sign. Only for $d=2$ is that cofactor
+a single nontrivial-character value.
 
 ### Why coprimality was needed — and what replaces it
 
 In Parts I–II, $\gcd(n,u)=1$ ensured that the two toric constraints $Y^u=2$ and
 $Y^n=3$ defined a unique simultaneous solution $\gamma$ in $\mathbb{Z}/D\mathbb{Z}$.
-For $d = \gcd(n,u) > 1$, the denominator $D = 2^n - 3^u$ factors:
+For $d=\gcd(n,u)>1$, the denominator factors:
 
-$$D = D_0 \cdot D_{\mathrm{cof}}, \quad D_0 = 2^{n_0}-3^{u_0}, \quad
-  D_{\mathrm{cof}} = \frac{D}{D_0} = \sum_{\sigma=0}^{d-1} \mathsf{U}^\sigma \mathsf{V}^{d-1-\sigma},$$
+$$D=D_0S_d,\qquad D_0=2^{n_0}-3^{u_0},\qquad
+S_d=\frac D{D_0}.$$
 
-where $(n,u) = d(n_0,u_0)$ and $\mathsf{U} = 2^{n_0}$, $\mathsf{V} = 3^{u_0}$.
-The Knight ring $\mathscr{K}_{n,u}$ is no longer a domain: it has zero divisors
-corresponding to each factor of $D$. A single unit $\gamma$ does not capture the
-full factored structure.
+The coprime construction collapses directly to the distinguished finite quotient.
+For $d>1$, that single coordinate does not retain the rank-$u$ sheet structure needed
+to transport representatives. The twisted-sheet ring does.
 
 ### The twisted-sheet ring
 
@@ -933,58 +977,71 @@ satisfies $h \cdot \Psi_d(v) = \Psi_d(\mathcal{G}_a v)$: multiplication by $h$
 intertwines with the mechanical bridge gauge operator on $\mathbb{Z}^u$.
 
 The quotient $\mathscr{K}_d/h\mathscr{K}_d \cong \mathbb{Z}/D\mathbb{Z}$ for all $d \geq 1$.
-This is the generalization of RE-R4: the toric ring controls admissibility for any row.
+This generalizes the formal integral obstruction in RE-R4 to every positive-$D$ row.
+RT-R5 supplies the later legal representative connector; RT-R2 alone does not preserve
+positivity coordinatewise.
 
-For $d=1$: $\mathscr{K}_1 = \mathbb{Z}[Y,Y^{-1}]/(Y^u-2)$ is the ambient
+For $d=1$: $\mathscr{K}_1=\mathbb Z[Y]/(Y^u-2)$ is the ambient
 rank-$u$ coprime ring (not the same as $\mathscr{K}_{n,u}$, which is the finite
 arithmetic quotient).
 
 ### Worked example: row $(6,2)$
 
-Row $(n,u)=(6,2)$: $d=\gcd(6,2)=2$, $(n_0,u_0)=(3,1)$, $z_0=2$, $D_0=2^3-3^1=5$,
-$D_{\mathrm{cof}}=\mathsf{U}+\mathsf{V}=8+3=11$, $D=55$.
+Row $(n,u)=(6,2)$ is a compact algebraic example (outside the cycle-relevant strip):
+$d=2$, $(n_0,u_0,z_0)=(3,1,2)$, $D_0=5$, $S_2=8+3=11$, and $D=55$.
 
 Bézout for reduced row: $c\cdot1 + k\cdot2 = 1$ gives $c=1, k=0$.
 The twisted-sheet ring:
 
 $$\mathscr{K}_2 = \mathbb{Z}[S,S^{-1},Y]\big/(S^2-1,\; Y^1-2S^0\big) = \mathbb{Z}[S,S^{-1},Y]/(S^2-1,\; Y-2).$$
 
-Since $Y=2$ in this ring, $\mathscr{K}_2 = \mathbb{Z}[S]/(S^2-1)$. The two sheets
-are labeled by $S = +1$ and $S = -1$.
+Since $Y=2$ in this ring, $\mathscr K_2=\mathbb Z[S]/(S^2-1)$ with integral basis
+$(1,S)$.
 
 The element $h = 2S^1 Y^2 - 3 = 2S \cdot 4 - 3 = 8S - 3$.
 
-Check the quotient: on sheet $S=+1$, $h=8-3=5=D_0$; on sheet $S=-1$, $h=-8-3=-11=-D_{\mathrm{cof}}$.
-The product $5 \cdot 11 = 55 = D$ ✓. The norm of $h$ in $\mathscr{K}_2$ is $|{-55}|=55$,
-consistent with $\mathscr{K}_2/h\mathscr{K}_2 \cong \mathbb{Z}/55\mathbb{Z}$.
+On the integral basis,
+
+$$h\cdot1=-3+8S,\qquad h\cdot S=8-3S,$$
+
+so multiplication by $h$ has matrix
+
+$$\begin{pmatrix}-3&8\\8&-3\end{pmatrix},\qquad
+\det=-55,\qquad\operatorname{SNF}=\operatorname{diag}(1,55).$$
+
+Only after extending scalars and evaluating the two characters $S=\pm1$ does this
+matrix diagonalize with eigenvalues $h(1)=5$ and $h(-1)=-11$. Their product is the
+determinant; the integral Smith form gives
+$\mathscr K_2/h\mathscr K_2\cong\mathbb Z/55\mathbb Z$. In this example
+$\gcd(D_0,S_2)=\gcd(5,11)=1$, so the augmentation–cofactor extension happens to split.
 
 ![Schematic of two-sheet K_2 ring for (6,2).](figures/fig11_multisheet_ring.png)
 
-*Figure 11. Twisted-sheet ring $\mathscr{K}_2$ for row $(6,2)$. Two sheets
-($\sigma=0$: $S=+1$; $\sigma=1$: $S=-1$), each with basis $Y^r = 2^r$ (since $Y=2$).
-The transfer element $h = 8S-3$ evaluates to $D_0=5$ on sheet $0$ and $-D_{\mathrm{cof}}=-11$
-on sheet $1$, with product giving $D=55$.*
+*Figure 11. Integral and character coordinates for $\mathscr K_2$. Multiplication by
+$h=8S-3$ first acts on the integral basis $(1,S)$ through the displayed integer
+matrix and Smith form. The dashed character specialization over $\mathbb C$ then
+produces the eigenvalues $5$ and $-11$; those values are not integral-basis products.*
 
 ---
 
 <a id="section-12"></a>
 
-## §12. Inner-outer repayment
+## §12. Inner–outer Green factorization
 
-> **Status: Proved.** RT-R3. The inner-outer factorization and the repayment
-> equation $hW = D$ in $\mathscr{K}_d$ are proved.
+> **Status: Proved.** RT-R3. The inner–outer factorization, the equation
+> $hW=D$, and its exact integral divisibility criterion are proved.
 
-### Primer: Why the repayment factors into inner and outer parts
+### Two scales
 
-In the coprime case ($d=1$), the repayment polynomial $W = \sum_{k=0}^{u-1}3^{u-1-k}(2X^z)^k$ is a geometric sum of length $u$ satisfying $\mathfrak{r}_{n,u} \cdot W = D$ in $\mathcal{A}$. It "covers" one full orbit of $u$ odd steps.
+The inner factor closes one reduced block of $u_0$ odd steps and lands on the outer
+transfer element $\mathsf US-\mathsf V$. The outer factor closes the $d$-sheet circuit
+and lands on $D$. For $d=1$ the outer factor is $1$, so this is exactly the coprime
+inverse from Part II.
 
-For $d > 1$: one full orbit has $u = d \cdot u_0$ steps. The inner period of $u_0$ steps has its own geometric sum $W_{\mathrm{in}}$, satisfying $h \cdot W_{\mathrm{in}} = \mathsf{U}S - \mathsf{V}$ — it closes one fundamental period and lands on the outer sheet transfer element $\mathsf{U}S-\mathsf{V}$. Then the outer sum $W_{\mathrm{out}}$ covers the $d$ sheets and satisfies $(\mathsf{U}S-\mathsf{V}) \cdot W_{\mathrm{out}} = D$. Together: $h \cdot W_{\mathrm{in}} \cdot W_{\mathrm{out}} = D$.
+### The factored Green inverse
 
-Think of it as: the inner sum closes the period; the outer sum assembles the periods across sheets; their product gives the full repayment. For $d=1$: $W_{\mathrm{out}} = 1$ (no sheets to assemble), $\mathsf{U}S-\mathsf{V} = D$ (the full determinant), and everything collapses to the coprime case.
-
-### The factored repayment
-
-**RT-R3.** In $\mathscr{K}_d$, the total repayment $W$ factors as $W = W_{\mathrm{in}} \cdot W_{\mathrm{out}}$, where:
+**RT-R3.** In $\mathscr K_d$, the total Green inverse factors as
+$W=W_{\mathrm{in}}W_{\mathrm{out}}$, where:
 
 $$W_{\mathrm{in}} = \sum_{j=0}^{u_0-1} 3^{u_0-1-j}(2S^c Y^{z_0})^j,$$
 
@@ -996,18 +1053,25 @@ $$h \cdot W_{\mathrm{in}} = \mathsf{U}S - \mathsf{V}, \qquad
   (\mathsf{U}S - \mathsf{V}) \cdot W_{\mathrm{out}} = D, \qquad
   h \cdot W = D.$$
 
-The **inner repayment** $W_{\mathrm{in}}$ is a geometric sum over one fundamental period
-($u_0$ odd steps). It is the exact analogue of the coprime repayment polynomial $W$
+The operational form is
+
+$$hU=V\text{ for some }U\in\mathscr K_d
+\iff WV\in D\mathscr K_d,$$
+
+and then $U=WV/D$. This is the all-row integral-quotient test.
+
+The **inner factor** $W_{\mathrm{in}}$ is a geometric sum over one fundamental period
+($u_0$ odd steps). It is the exact analogue of the coprime inverse cofactor $W$
 from Part II — it closes one period and lands on the outer transfer element $\mathsf{U}S-\mathsf{V}$.
 
-The **outer repayment** $W_{\mathrm{out}}$ runs around the $d$ sheets. It is the
-Vandermonde-type sum for the outer sheet operator $\mathsf{A}_d^{\mathrm{out}}$, whose
+The **outer factor** $W_{\mathrm{out}}$ runs around the $d$ sheets. It is the
+geometric cofactor sum for the outer sheet operator $\mathsf{A}_d^{\mathrm{out}}$, whose
 Smith normal form is $\mathrm{diag}(1,\ldots,1,D)$ (RT-R1 functorial transfer circuit).
 
 ### Connecting to the coprime case
 
 When $d=1$: $W_{\mathrm{out}} = \mathsf{V}^0 = 1$, and $W_{\mathrm{in}}$ reduces to
-the coprime repayment polynomial $W = \sum_{k=0}^{u-1}3^{u-1-k}(2X^z)^k$ from Part II.
+the coprime inverse cofactor $W=\sum_{k=0}^{u-1}3^{u-1-k}(2X^z)^k$ from Part II.
 The outer circuit collapses to the trivial identity.
 
 When $d>1$: the outer sheet circuit is the equation
@@ -1016,7 +1080,7 @@ $$\mathsf{U} U_{\sigma-1} - \mathsf{V} U_\sigma = Q_\sigma, \quad \sigma \pmod d
 
 Its Smith form $\mathrm{diag}(1,\ldots,1,D)$ is the bridge between RE-R1 (cokernel of
 $A_w$) and RT-R1 (functorial cyclic transfer): the same $D$ controls both the full
-cycle obstruction and the sheet-level factored repayment.
+cycle obstruction and the sheet-level factored inverse.
 
 ### Interpretation
 
@@ -1025,9 +1089,16 @@ The inner-outer split reflects the two-scale structure of non-coprime rows:
 - **Inner:** one fundamental period $u_0$ odd steps — the same structure as a coprime row.
 - **Outer:** periodicity across $d$ sheets — the new structure that $d>1$ introduces.
 
-Each inner period contributes a reduced-row obstruction code; the outer circuit
-assembles these $d$ codes into the full $D$-level obstruction. The repayment equation
-$hW = D$ is the canonical certificate of this assembly.
+Each inner period contributes a reduced-row code; the outer circuit assembles the
+$d$ codes into the full $D$-level obstruction. This is an exact extension through
+the $D_0$ and $S_d$ factors, not a claim that they are independent obstructions.
+
+![Inner residue circuit followed by the outer sheet circuit in the RT-R3 Green factorization.](figures/fig_inner_outer_repayment.png)
+
+*Figure 12. Two-scale Green factorization. The inner circuit closes one reduced
+residue block and changes $h$ into $\mathsf US-\mathsf V$; the outer circuit closes
+the sheet coordinate and changes that factor into $D$. Their product gives the exact
+criterion $hU=V\iff WV\in D\mathscr K_d$.*
 
 ---
 
@@ -1036,19 +1107,15 @@ $hW = D$ is the canonical certificate of this assembly.
 ## §13. The two-boundary complex
 
 > **Status: Proved.** RT-R4. The split exact sequence and primewise completeness
-> identity are proved. The transverse connection to Part II is proved.
+> identity are proved. RT-R5 supplies the legal/carry representative connection.
 
-### Primer: Split exact sequences and what (Y−1)V measures
+### Twisted cylinder
 
-A split exact sequence $0 \to A \to B \to C \to 0$ is one where $B \cong A \oplus C$, and there exist maps going *both ways* between $B$ and each factor — so any element of $B$ can be reconstructed from its two projections. "Split" means no hidden twist; the middle object is a direct product.
-
-RT-R4's sequence $0 \to \mathscr{K}_d \xrightarrow{\partial_d} \mathscr{K}_d^2 \xrightarrow{\delta} \mathscr{K}_d \to 0$ splits because the reconstruction operators $J_Y, J_S$ are explicitly given: $V = J_Y Q_Y - 2 J_S Q_S$. In practice this means: if you know the two boundary components $(Q_Y, Q_S)$ of $V$, you can recover $V$ exactly.
-
-**What $(Y-1)V$ measures.** Multiplying by $(Y-1)$ takes a discrete difference in the $Y$-direction:
-
-$$(Y-1)\sum_{r} v_r Y^r = \sum_r v_r(Y^{r+1} - Y^r).$$
-
-This records the transition profile — how $V$ changes as the Knight rank $r$ increments. In the coprime case $d=1$, $(Y-1)V$ reduces to the boundary polynomial $Q_L^\partial$ from Part II: the $Y$-boundary is exactly the polynomial realization we computed there. Similarly $(S-1)V$ records transitions as the sheet index increments — this is the new boundary direction that RT-R4 introduces for $d>1$.
+The basis $S^\sigma Y^r$ forms a $d\times u_0$ cylinder. Multiplication by $Y$
+moves in the reduced-position direction; the closing edge uses
+$Y^{u_0}=2S^k$, so it doubles and shifts the sheet. Multiplication by $S$ moves in
+the sheet direction. The two signed boundary components record differences along
+these directions.
 
 ### The double boundary
 
@@ -1069,7 +1136,20 @@ boundary pair. The reconstruction is
 $$V = J_Y Q_Y - 2 J_S Q_S,$$
 
 where $J_Y$ and $J_S$ are explicit reconstruction operators satisfying
-$J_Y(Y-1) - 2J_S(S-1) = 1$ (primewise completeness certificate).
+$J_Y(Y-1)-2J_S(S-1)=1$.
+
+The same square commutes with integral quotienting:
+
+$$hU=V
+\iff
+\begin{cases}
+hB_Y=Q_Y,\\
+hB_S=Q_S,
+\end{cases}
+\qquad
+U=J_YB_Y-2J_SB_S.$$
+
+The two quotient equations must be compatible; they are not independent tests.
 
 ### Two coordinates of one boundary
 
@@ -1081,21 +1161,52 @@ for $V$:
 - **The $S$-boundary** $Q_S = (S-1)V$ extracts information in the sheet direction
   (indexed by $\sigma$, the sheet index).
 
+They are jointly complete and primewise complementary. For each prime power
+$p^e\mid D$, the $Y$-boundary is a complete obstruction coordinate when $p\mid D_0$;
+the $S$-boundary is complete when $p\nmid D_0$.
+
 ### Transverse connection to Part II
 
-In the coprime case $d=1$: $S=1$ everywhere, so $Q_S = (1-1)V = 0$. The $Y$-boundary
-$Q_Y = (Y-1)V$ is exactly the polynomial boundary from Part II — the boundary polynomial
-$Q_L^\partial$ lives in the $Y$-direction.
+In the coprime case $d=1$, $Q_S=0$. For the specific dense positive representative
+$\mathcal V_L^{(1)}$ supplied by RT-R5, the remaining $Y$-boundary is the canonical
+boundary from Part II. This is a representative-level statement, not an identity
+between an arbitrary element of $\mathscr K_1$ and a legal bridge.
 
 For $d>1$: the $S$-boundary is non-trivial. It records how the height profile interacts
 across the $d$ sheets — the "transverse" information that is new in the non-coprime case.
-The two-boundary complex is the canonical framework that contains Part II's polynomial
-realization as its $d=1$ specialization.
+Thus the $d=1$ specialization recovers the canonical-boundary/integral-quotient square
+used in Part II. It does not, by itself, transfer Part II's primitivity, positivity,
+orbit recovery, full support, or packing conclusions to $d>1$.
+
+### Legal and carry representatives
+
+RT-R5 applies the twisted-sheet intertwiner to the legal rational profile and to the
+canonical parity-cylinder residue. With $\widehat\kappa_t$ the gap-compressed carry,
+it gives
+
+$$h\mathcal U_X^{(d)}=\mathcal V_L^{(d)},$$
+
+$$h\mathcal U_R^{(d)}
+=\mathcal V_L^{(d)}+2^n\mathcal C_L^{(d)},$$
+
+and the same identities after applying $\partial_d$. This is the proved connection
+between the formal all-row algebra and the legal/carry representatives. It does not
+make $Q_Y$ and $Q_S$ separately positive, nor does it transfer support or locality
+through scalar evaluation.
+
+![Twisted sheet-residue cylinder, compatible boundaries, split reconstruction, and the commuting quotient square.](figures/fig_rt_two_boundary.png)
+
+*Figure 13. The RT-R4 two-boundary mechanism. Horizontal $Y$-steps and vertical
+$S$-steps live on one twisted cylinder; the wrap
+$Y^{u_0}=2S^k$ couples them. Curl compatibility identifies genuine boundary pairs,
+the Bézout reconstruction recovers $V$, and multiplication by $h$ commutes with the
+two boundary components. RT-R5 supplies the legal/carry representatives used in that
+formal square.*
 
 ### What RT adds
 
-RT-R1 through RT-R4 together establish that the bridge gauge, repayment, and factorization
-machinery from Parts I–II works for **all rows** — not just coprime rows. The key steps:
+RT-R1 through RT-R5 establish the all-row formal framework and its exact representative
+connector:
 
 1. **RT-R1** (functorial cyclic transfer): the outer sheet operator has the same Smith
    structure $\mathrm{diag}(1,\ldots,1,D)$ as $A_w$, making the transfer circuit canonical.
@@ -1103,11 +1214,26 @@ machinery from Parts I–II works for **all rows** — not just coprime rows. Th
 2. **RT-R2** (twisted-sheet ring): provides the right ambient ring for all $d$, with a
    unimodular intertwiner from $\mathbb{Z}^u$.
 
-3. **RT-R3** (inner-outer repayment): the full repayment equation $hW=D$ is proved for
+3. **RT-R3** (inner–outer Green factorization): the equation $hW=D$ is proved for
    all $d$, with the inner-outer factorization making the two-scale structure explicit.
 
-4. **RT-R4** (two-boundary complex): provides the universal framework; Part II's
-   polynomial realization is its $d=1$ specialization.
+4. **RT-R4** (two-boundary complex): gives integral reconstruction, compatible
+   boundary quotients, and primewise routing.
+
+5. **RT-R5** (carry-completed representative transfer): places legal rational,
+   residue, positive-source, and carry representatives in the same commuting square.
+
+The later RT results push this framework further: RT-R6 separates augmentation and
+cofactor closure; RT-R8 identifies the exact sheet derivative for concatenated
+endpoint-zero reduced blocks; RT-R9 introduces integral sheet potential and work;
+RT-R12 gives seam factorization; RT-R13 proves four-quantum legal closure;
+RT-R14/RT-R14a reduce full gluing to finite fixed-lift maps; and RT-R16 adds reduced
+mechanical ceilings and smoothing identities. Companion results provide bounded
+nonnegative pin descent (RT-R7), interval-transfer exclusions (RT-R10), an exact
+computer-assisted height-two certificate on its finite domain (RT-R11), and a positive
+top-layer peel identity whose absorption step remains conjectural (RT-R15). These
+results retain their source-specific domains; they do not yet supply the missing
+universal legal-positive transverse exclusion.
 
 ---
 
@@ -1115,8 +1241,9 @@ machinery from Parts I–II works for **all rows** — not just coprime rows. Th
 
 ## §14. Scope and open questions
 
-> **Status: Mixed.** The results in the status table below are all proved.
-> The open problems identify exactly where the current approach stops.
+> **Status: Mixed.** The positive claims below are proved or computer-assisted under
+> their stated domains; named extensions such as RT-R15 peel absorption remain open.
+> The open problems identify the principal boundaries where the current approach stops.
 
 ### What is proved
 
@@ -1129,57 +1256,53 @@ machinery from Parts I–II works for **all rows** — not just coprime rows. Th
 | RE-R4: Knight toric ring isomorphism $\mathscr{K}_{n,u} \cong \mathbb{Z}/D\mathbb{Z}$ | RE results | Proved |
 | RE-R5: odd-phase elimination, bridge gauge cokernel | RE results | Proved |
 | RE-R6: master class-level unification of all six realizations | RE results | Proved |
-| Thm 3.1 (1–3): boundary polynomial primitive, support $= K$, admissibility | manuscript | Proved |
-| Thm 3.1 (4–5): orbit recovery, full support characterization | manuscript | Proved |
-| Thm 5.1: gap packing inequality | manuscript | Proved |
-| Cor 5.7: asymptotic $K \geq \sqrt{\log_2 3}\sqrt{u}$ (uses Laurent) | manuscript | Proved |
-| Thm 6.6: zero and singleton boundary polynomials excluded | manuscript | Proved |
-| RT-R1–RT-R4: functorial transfer, twisted-sheet ring, inner-outer repayment, two-boundary complex | RT results | Proved |
+| Thm 3.1: lossless primitive boundary and unique boundary quotient | V2 manuscript | Proved, coprime scope |
+| Thm 3.1: separate positive quotient, orbit recovery, least-period full support | V2 manuscript | Proved, coprime scope |
+| Thm 5.1: gap packing inequality | V2 manuscript | Proved, coprime least-period scope |
+| Cor 5.7: conditional asymptotic $K/\sqrt u\geq\sqrt{\log_2 3}$ | V2 manuscript | Proved under the $\delta$ hypothesis |
+| Cor 5.8: Laurent verifies the hypothesis for hypothetical coprime cycle sequences | V2 manuscript | Proved |
+| Thm 6.6: zero and legal singleton bridges excluded | V2 manuscript | Proved on every positive-$D$ row |
+| RT-R1–RT-R5: transfer, twisted-sheet ring, Green factorization, double boundary, representative connector | RT results | Proved, formal positive-$D$ all-row scope |
+| RT-R6–RT-R16: cofactor, legal derivative, potential/work, seam, finite-lift and smoothing results | RT results | Exact or computer-assisted under stated domains; RT-R15 absorption remains conjectural |
 
 ### Open problems
 
 | Problem | Status |
 |---------|--------|
-| Uniform $\|B\|_p$ lower bound matching Eliahou across all admissible bridges | Open |
-| Exclusion of all bridge families beyond singletons | Open |
-| Lifted-cylinder cycle rigidity for the full non-coprime case | Open |
-| Non-coprime analogue of the polynomial realization and plateau complexity | Open |
+| Exclusion of general coprime bridge families beyond the proved low-rank cases | Open |
+| A noncoprime boundary theory retaining legality, positivity, reconstruction, and packing strength simultaneously | Open |
+| Exclusion of nontrivial directed cycles in the remaining finite fixed-lift maps | Open |
+| Universal legal-positive transverse closure across the RT framework | Open |
 
 ### What the plateau bound does not say
 
-The Corollary 5.7 bound $K \geq \sqrt{\log_2 3}\sqrt{u}$ removes one end of the
-spectrum: bridges with too few plateaux cannot support cycles. But it does not say:
+Corollary 5.7 is asymptotic and carries its sequence hypotheses. It says that a
+qualifying family cannot have normalized plateau count below
+$\sqrt{\log_2 3}$. It does not say:
 
 - that bridges with many plateaux are rare;
 - that any specific high-$K$ bridge is excluded;
-- that the remaining high-$K$ bridges are contradicted by the Eliahou size bound.
+- that every finite bridge below the limiting constant is excluded;
+- that the remaining high-$K$ bridges contradict any known cycle-length bound.
 
-The missing step is to show that the plateau constraint, combined with orbit recovery,
-forces a contradiction with Eliahou across **all** admissible bridge families — not
-just the zero and singleton extremes. This is the main open problem for the polynomial
-realization program.
+The theorem is a necessary complexity condition, not a cycle-exclusion theorem.
 
 ### The open problems in perspective
 
-The proof strategy is not a single-step argument. Each result in the status table
-reduces the problem:
+The current stack has two distinct frontiers. In the coprime V2 branch, the boundary
+quotient has full support and strong finite packing, but the permitted high-complexity
+range remains broad. In the transverse RT branch, the algebra and several legal
+finite-state reductions are exact, but the signed boundary coordinates do not by
+themselves preserve the positive cone needed for a universal exclusion. Keeping those
+frontiers separate prevents a formal all-row transfer result from being mistaken for
+a completed legal-positive argument.
 
-1. RE-R6 reduces the six parallel barriers to one object.
-2. The polynomial realization gives a concrete admissibility test.
-3. Theorem 6.6 removes the simplest families.
-4. Corollary 5.7 places a complexity lower bound on the rest.
-5. The orbit recovery (Lemma 4.3) in principle gives an exact recipe for any
-   admissible bridge — the challenge is showing no bridge simultaneously satisfies
-   admissibility, orbit bounds, and size constraints.
+![Selected result-and-scope map connecting V1, RE, V2, and RT, with open interfaces marked.](figures/fig12_proof_roadmap.png)
 
-The current open problems are precisely the gap between step 4 and a complete exclusion.
-
-![Full dependency graph: V1 results → RE → polynomial → RT; dashed = open.](figures/fig12_proof_roadmap.png)
-
-*Figure 12. Proof dependency roadmap. Grey: V1 results (AB minimax, carry mismatch,
-triangular address). Blue: RE results (RE-R1 through RE-R6). Green: polynomial
-realization (Thm 3.1, Thm 5.1, Cor 5.7, Thm 6.6). Orange: RT results (RT-R1 through
-RT-R4). Dashed border: open problems. Arrows show proof dependencies.*
+*Figure 14. Result and scope map. RE identifies the shared class-level obstruction;
+V2 develops the coprime legal boundary and its finite/asymptotic consequences; RT
+develops the all-row formal transfer and its legal finite-state frontier. Connectors
+denote proved interfaces, while dashed boundaries mark scope that remains open.*
 
 ---
 
@@ -1193,23 +1316,32 @@ RT-R4). Dashed border: open problems. Arrows show proof dependencies.*
 | $\rho(w)$ | Translation numerator of parity word $w$ |
 | $A_w$ | Cyclic branch operator on $\mathbb{Z}^n$ |
 | $\mathfrak{o}(w)$, $\mathfrak{c}(w)$ | Obstruction class and carry class in $\mathrm{coker}\,A_w$ |
-| $\gamma$ | Knight unit: unique element of $(\mathbb{Z}/D\mathbb{Z})^\times$ with $\gamma^u=2$, $\gamma^n=3$ |
-| $\mathscr{K}_{n,u}$ | Knight toric ring $\mathbb{Z}[Y,Y^{-1}]/(Y^u-2,Y^n-3) \cong \mathbb{Z}/D\mathbb{Z}$ |
-| $L = (L_t)$ | Bridge: non-negative height vector, length $u$ |
-| $r_t = tz \bmod u$ | Residue permutation (temporal to Knight order) |
+| $\gamma$ / $\xi$ | Coprime-only distinguished Knight unit in RE / V2 notation, with $\xi^u=2$ and $\xi^n=3$ |
+| $\boldsymbol\gamma=(\gamma_t)$ | Actual zero-gap vector of a legal bridge |
+| $\mathscr{K}_{n,u}$ | Coprime-only Knight toric ring $\mathbb{Z}[Y,Y^{-1}]/(Y^u-2,Y^n-3)\cong\mathbb Z/D\mathbb Z$ |
+| $L=(L_t)_{t=0}^{u}$ | Legal bridge with terminal anchors $L_0=L_u=0$ |
+| $r_t=tz\bmod u$ | Residue sequence; a permutation only when $\gcd(n,u)=1$ |
 | $\mathfrak{h}_t = r_t + uL_t$ | Lifted determinant height |
-| $H_r = L_{\pi(r)}$ | Residue-order height profile ($\pi$ inverts $t\mapsto r_t$) |
+| $H_r=L_{\pi(r)}$ | Coprime-only residue-order height profile ($\pi$ inverts $t\mapsto r_t$) |
 | $M = \max_r H_r$ | Bridge height |
-| $K = K(L)$ | Plateau count (support of $Q_L^\partial$) |
+| $K=K(L)$ | Number of maximal constant intervals in linear residue order; support of $Q_L^\partial$ |
 | $d_r = 2^{M-H_r}$ | Dyadic profile coefficient |
-| $Q_L^\partial$ | Boundary polynomial |
-| $\mathcal{A} = \mathbb{Z}[X]/(X^u-2)$ | Repayment ring |
+| $Q_L^\partial$ | Coprime V2 boundary polynomial |
+| $\mathcal{A} = \mathbb{Z}[X]/(X^u-2)$ | Coprime integral-quotient ring |
 | $\mathfrak{r}_{n,u} = 2X^z-3$ | Transfer polynomial in $\mathcal{A}$ |
-| $W$ | Repayment polynomial: $\mathfrak{r}_{n,u} W = D$ in $\mathcal{A}$ |
+| $B_{Q_L^\partial}$ | Boundary quotient; full support under least period; used in gap packing |
+| $B_{\mathcal V_L}$ | Positive profile quotient; exact valuations recover the odd orbit |
+| $W$ | Explicit inverse cofactor: $\mathfrak{r}_{n,u}W=D$ in $\mathcal A$ |
+| $\delta=D/2^n$ | Normalized row denominator in the finite and asymptotic bounds |
 | $F(L)$ | Translation numerator of the bridge (admissibility: $D\mid F(L)$) |
 | $\mathscr{K}_d$ | Twisted-sheet ring for row with sheet divisor $d$ |
+| $\mathsf U=2^{n_0}$, $\mathsf V=3^{u_0}$ | Reduced-row multipliers |
+| $D_0=\mathsf U-\mathsf V$, $S_d=D/D_0$ | Augmentation and geometric cofactor |
+| $c,k$ | Reduced-row Bézout pair satisfying $cu_0+kz_0=1$ |
+| $S^\sigma Y^r$ | Integral sheet/residue basis of $\mathscr K_d$ |
 | $h = 2S^c Y^{z_0} - 3$ | Transfer element in $\mathscr{K}_d$ |
-| $W_{\mathrm{in}}, W_{\mathrm{out}}$ | Inner and outer repayment factors: $hW_{\mathrm{in}}W_{\mathrm{out}} = D$ |
+| $W_{\mathrm{in}},W_{\mathrm{out}}$ | Inner and outer Green factors: $hW_{\mathrm{in}}W_{\mathrm{out}}=D$ |
+| $Q_Y=(Y-1)V$, $Q_S=(S-1)V$ | Compatible position and sheet boundaries |
 
 ---
 
@@ -1220,5 +1352,4 @@ RT-R4). Dashed border: open problems. Arrows show proof dependencies.*
 - **RE results:** `docs/research/integer-admissibility/resonant-extension/resonant-extension-results.md`
 - **V2 manuscript:** `docs/research/integer-admissibility/manuscript-v2/manuscript-draft.md`
 - **RT results:** `docs/research/integer-admissibility/resonant-transfer/resonant-transfer-results.md`
-- **Canonical symbols:** `docs/research/integer-admissibility/canonical-results-consolidation/`
-  (notation migration in progress, not yet authorized)
+- **Canonical IA results:** `docs/research/integer-admissibility/ia-canonical-results.md`
