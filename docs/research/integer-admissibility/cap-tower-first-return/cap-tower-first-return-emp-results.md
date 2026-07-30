@@ -1000,3 +1000,236 @@ compressed motif grammar.
 Neither the four edit labels nor the small observed refinement counts imply
 stability on another row. No integral pin or proper CRT conclusion is
 available because the necessary integral endpoint scope is absent.
+
+## CTF-E13. Frozen three-row return-patch replay and flat-gate failure
+
+**Status:** Empirical — exhaustive for the frozen candidate library on the
+completed three-row M4d panel; independently audited.
+
+**Question.** Do the predeclared source-only cap and normalized
+top-indicator rewrites, together with the deliberately empty rooted flat
+dictionary, survive a nested row-$(5,3)$ fit, row-$(7,4)$ score and
+activation-only augmentation, and row-$(8,5)$ score under the frozen Step 5
+compression, residual, causality, and false-reconstruction gates?
+
+**Domain.** The rows
+
+```math
+(n,u)\in\{(5,3),(7,4),(8,5)\},
+```
+
+using all 598 records in the completed M4d panel: 80 cap-deletion
+transitions, 93 normalized cell-edge occurrences, 93 rooted multigraph
+occurrences, and 332 rejected normalized controls. Of the 266 accepted
+transitions, 189 have positive return height and 77 are height-zero controls.
+The positive panel contains 50 cap, 85 normalized, and 54 rooted
+occurrences.
+
+**Method and arithmetic.** `tools/probe_ctf_return_patch_motifs.py` validates
+the pinned M4d database and metadata, exactly replays all endpoint/control
+records, and applies the Entry 16 indexed source-only indicator formulas.
+Each predicted-indicator digest is made durable before any target query.
+The target endpoint then enters only the universal arithmetic verification
+kernels. Candidate exceptions become residuals; endpoint, provenance, or
+barrier violations are fatal. The physical-root family is scored with no
+flat motif, while its exact inverse-phase/edit/reroot operation remains a
+separate hierarchical baseline. Canonical framed byte accounting, dictionary
+hashes, residual payloads, source provenance widths, operations, timing
+scopes, and checkpoint state are durable. All arithmetic and comparisons are
+exact, and false reconstruction tolerance is zero.
+
+**Integrity finding.** The run produced 1,111 records, three dictionary
+records, 787 operations, and an empty failure stream. The exact baseline
+reconstructed all $598/598$ M4d records. Its rooted audit reconciled all
+$93/93$ rooted occurrence records, 25 unordered endpoint classes, unique
+occurrence keys, and every stored multiplicity. Two independent
+recomputations checked all 1,111 records, all 189 nested scores, all 54
+rooted residual payloads, all canonical byte and hash arithmetic, all 21
+baseline cells, the checkpoint, metadata, and gates, finding zero
+discrepancies.
+
+**Nested finding.**
+
+| scored row | family | transitions | residuals | charged / raw bytes | required width | cell gate |
+|---|---|---:|---:|---:|---:|---|
+| $(7,4)$ | cap deletion | 16 | 0 | 1,957 / 13,298 | 4 | pass |
+| $(7,4)$ | normalized cell edit | 26 | 0 | 2,765 / 22,012 | 4 | pass |
+| $(7,4)$ | rooted occurrence | 15 | 15 | 12,670 / 12,670 | 4 | fail |
+| $(8,5)$ | cap deletion | 32 | 0 | 3,141 / 27,565 | 5 | pass |
+| $(8,5)$ | normalized cell edit | 55 | 0 | 4,992 / 48,253 | 5 | pass |
+| $(8,5)$ | rooted occurrence | 39 | 39 | 33,972 / 33,972 | 5 | fail |
+
+Across all three rows, the source-only cap rule reconstructs $50/50$
+positive cap transitions and the source-only normalized rule reconstructs
+$85/85$ positive normalized transitions. All 54 positive rooted occurrences
+are residuals, and there are zero false reconstructions. The two-motif
+row-$(5,3)$ dictionary and the post-row-$(7,4)$ dictionary have the same
+SHA-256,
+`c7d2879128771aed27b59d5d5f53092b66deab48d5549f6672b93e00d1486593`;
+no activation-only augmentation occurred.
+
+Every activated motif has required end-to-end causal width $u$. Hence no
+surviving motif is subglobal. The frozen flat candidate fails both because
+the rooted family cells fail and because the global subglobal-width gate
+fails.
+
+**Artifacts.**
+
+- [factual round summary](../../../../working_data/cap_tower_first_return/ctf_step5_return_patch_round_20260728.md)
+- [generated run summary](../../../../working_data/cap_tower_first_return/ctf_step5_return_patch_nested_20260728_summary.md)
+- [record stream](../../../../working_data/cap_tower_first_return/ctf_step5_return_patch_nested_20260728_records.jsonl)
+- [dictionary stream](../../../../working_data/cap_tower_first_return/ctf_step5_return_patch_nested_20260728_dictionaries.jsonl)
+- [failure stream](../../../../working_data/cap_tower_first_return/ctf_step5_return_patch_nested_20260728_failures.jsonl)
+- [checkpoint](../../../../working_data/cap_tower_first_return/ctf_step5_return_patch_nested_20260728_checkpoint.json)
+- [metadata](../../../../working_data/cap_tower_first_return/ctf_step5_return_patch_nested_20260728_metadata.json)
+- [run log](../../../../working_data/cap_tower_first_return/ctf_step5_return_patch_nested_20260728.log)
+- [detached launcher](../../../../working_data/cap_tower_first_return/run_ctf_step5_return_patch_nested_20260728.zsh)
+
+**Reproducibility.**
+
+```text
+screen -dmS ctf_step5_return_patch_nested_20260728 /bin/zsh working_data/cap_tower_first_return/run_ctf_step5_return_patch_nested_20260728.zsh
+```
+
+The launcher and probe refuse to overwrite existing artifacts. A rerun
+requires fresh prefix, log, and session names.
+
+**Research significance.** The indexed cap and normalized return patches
+survive exact nested scoring with substantial byte compression, but their
+full-lap output remains globally causal and the rooted family is not flat
+under the frozen library. This satisfies the preregistered condition for the
+separate hierarchical/block measurement; it does not by itself select a
+universal grammar.
+
+**Boundary.** This is a retrospective replay on the frozen three-row M4d
+panel, not prospective M6 validation. It proves neither that the two indexed
+rules persist on another row nor that every possible flat grammar fails.
+The absence of a subglobal motif in this library is not an intrinsic-memory
+or unbounded-memory theorem.
+
+## CTF-E14. Frozen rooted prefix-extrema block replay
+
+**Status:** Empirical — exhaustive hierarchical-recomputation measurement
+on the accepted rooted occurrences in the frozen three-row M4c/M4d panel;
+independently audited.
+
+**Question.** Does the proved CTF-R11 rooted unit-edit decoder exhibit exact
+reconstruction, cross-occurrence block reuse, and cross-row frozen-dictionary
+transfer when rows $(5,3)$ and $(7,4)$ calibrate a source-only dictionary
+before row $(8,5)$ is replayed?
+
+**Domain.** Every accepted rooted multigraph edge occurrence in
+
+```math
+(n,u)\in\{(5,3),(7,4),(8,5)\}.
+```
+
+The exact row counts are $6$, $29$, and $58$, totaling 93 occurrences. Of
+these, 54 have positive return height and 39 are height-zero N/A controls.
+The M4c and M4d occurrence sets and identifiers match one-to-one.
+
+**Method and arithmetic.** `tools/probe_ctf_rooted_edit_blocks.py` receives
+only the fixed row, source rooted levels and inverse phase, and normalized
+edit phase/sign during its structural stage. It applies the CTF-R11
+two-leaf gap update and associative prefix-extrema tree, reconstructs the
+target normalized and rooted geometry, and fsyncs a source-only structural
+digest before any target or return truth is queried. After the barrier, the
+independently formed target core enters the universal CTF-R10 return
+kernels. A structural mismatch is fatal; a return-only mismatch emits an
+exact raw fallback. All arithmetic and comparisons are exact.
+
+Rows $(5,3)$ and $(7,4)$ form the calibration prefix. Its sorted unique
+target-specific nodes freeze one exact content-addressed dictionary before
+row $(8,5)$. The raw and compressed baselines exclude source and row context
+identically. Every header, node, operation, root reference, and possible
+fallback is materialized as a canonical framed record. Reuse counts distinct
+target occurrences per target-specific digest and excludes source-shared
+nodes and repetition within one tree.
+
+The source-root tree leaves are $x_t=u\bar\gamma_t-z$, and a
+length-$\ell>1$ block splits after its first $\lfloor\ell/2\rfloor$ leaves.
+A leaf payload stores its exact integer and $\mathcal E$ summary; a branch
+payload stores exact ordered child digests and its composed summary. A node
+digest therefore commits recursively to exact leaf values, tree shape,
+order, and descendants. “Target-specific” means that exact target digest is
+absent from the same occurrence's source tree. Frozen coverage is exact
+digest identity, not merely equal block length, phase, or
+$\mathcal E$ summary.
+
+**Integrity finding.** The authoritative v3 run has schema
+`ctf-rooted-edit-blocks-v2` and emitted 93 structural barriers, one freeze
+record, 93 comparisons, and no failure. Every structural barrier precedes
+truth access. All ten checks pass on all $93/93$ comparisons; there are zero
+false reconstructions, pending truth records, or actual fallback frames.
+The compressed stream contains 264 exact frames and 43,980 bytes; the raw
+stream contains 93 frames and 114,151 bytes; the frozen dictionary contains
+31 nodes and 10,832 bytes. The M4c, M4d, and output databases pass SQLite
+`quick_check`. An independent final audit executed 2,942 reconciliation
+assertions without discrepancy.
+
+**Reconstruction and byte finding.**
+
+| stage | transitions | positive return | exact | false | residual transitions | charged / raw bytes |
+|---|---:|---:|---:|---:|---:|---:|
+| calibration $(5,3)+(7,4)$ | 35 | 15 | 35 | 0 | 0 | 18,168 / 37,847 |
+| frozen replay $(8,5)$ | 58 | 39 | 58 | 0 | 58 | 36,644 / 76,304 |
+
+The corresponding charged/raw ratios are $0.480038$ and $0.480237$.
+“Residual transition” here means that at least one new target-specific node
+must be emitted beyond the frozen dictionary. It is not a reconstruction or
+truth fallback: every one of those 58 transitions is exact.
+
+**Reuse and transfer finding.**
+
+| stage | unique nontrivial branch nodes | reused nodes | distinct-occurrence uses | reuse excess | reused bytes |
+|---|---:|---:|---:|---:|---:|
+| calibration $(5,3)+(7,4)$ | 27 | 18 | 81 | 54 | 16,524 |
+| frozen replay $(8,5)$ | 44 | 26 | 171 | 127 | 38,853 |
+
+Exact content-addressed branch subtrees therefore recur across distinct
+occurrences within each measured stage. Frozen exact-digest cross-row
+transfer is nearly absent: row $(8,5)$ has 47 unique target-specific
+digests, only one target reference is covered by the calibration dictionary,
+and 46 new digest payloads cost 13,649 first-emission bytes. All 58 replay
+transitions contain at least one of the 190 residual-node references.
+
+**Artifacts.**
+
+- [factual round summary](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_round_20260728.md)
+- [generated run summary](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_nested_v3_20260728_summary.md)
+- [block database](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_nested_v3_20260728_blocks.sqlite)
+- [structural stream](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_nested_v3_20260728_structural.jsonl)
+- [comparison stream](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_nested_v3_20260728_comparisons.jsonl)
+- [failure stream](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_nested_v3_20260728_failures.jsonl)
+- [compressed stream](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_nested_v3_20260728_compressed.bin)
+- [raw stream](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_nested_v3_20260728_raw.bin)
+- [frozen dictionary](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_nested_v3_20260728_dictionary.bin)
+- [metadata](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_nested_v3_20260728_metadata.json)
+- [run log](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_nested_v3_20260728.log)
+- [detached launcher](../../../../working_data/cap_tower_first_return/run_ctf_step5_rooted_edit_blocks_nested_v3_20260728.zsh)
+
+**Reproducibility.**
+
+```text
+screen -dmS ctf_step5_rooted_edit_blocks_nested_v3_20260728 /bin/zsh working_data/cap_tower_first_return/run_ctf_step5_rooted_edit_blocks_nested_v3_20260728.zsh
+```
+
+The launcher and probe refuse to overwrite existing artifacts. A rerun
+requires fresh prefix, log, and session names.
+
+**Research significance.** CTF-R11 supplies an exact hierarchical
+recomputation interface, and the finite population contains substantial
+same-stage block reuse with strict charged-byte compression. The frozen
+dictionary nevertheless transfers essentially no exact target-specific
+subtree digest to the next row. Because digest equality is stricter than
+summary equality, this does not rule out a coarser lossless quotient,
+normalization, or row-substitution law. The replay therefore supplies a
+rigorous baseline and a sharply typed codec residual family for structural
+review, not an accepted empirical grammar.
+
+**Boundary.** This result is retrospective and exact only on the 93 rooted
+occurrences in the frozen three-row panel. It is not prospective M6
+validation. It does not prove cross-row stability, subglobal causality, a
+finite phase transducer, a nontrivial return motif beyond CTF-R11 plus
+CTF-R10, or intrinsic/unbounded memory. No integral pin or proper CRT
+evidence is available.

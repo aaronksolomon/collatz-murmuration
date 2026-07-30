@@ -2,7 +2,8 @@
 
 Date opened: 2026-07-28
 
-Status: active append-only geometry-and-mechanics work ledger
+Status: closed after Entry 20; continued by
+[`cap-tower-first-return-work-03.md`](./cap-tower-first-return-work-03.md)
 
 Predecessor:
 [`cap-tower-first-return-work.md`](./cap-tower-first-return-work.md)
@@ -848,3 +849,251 @@ The rooted hierarchical baseline is also global through its centered-walk
 argmax. Thus no source scalar is allowed to disguise whole-row provenance,
 and the subglobal hard gate is expected to fail unless a genuinely narrower
 future layer is declared prospectively.
+
+## Entry 17: Step 5 Frozen Flat Replay And Hierarchical Pivot
+
+**Status: completed and independently audited 2026-07-28.**
+
+The frozen nested replay was launched detached as
+`ctf_step5_return_patch_nested_20260728` and completed cleanly in under one
+second. It emitted 1,111 records, three dictionary records, 787 recorded
+operations, and no failure record. The record census is 598 endpoint/control
+baselines, 135 source-only predictions, 189 candidate audits, and 189 nested
+family scores. Two independent post-run recomputations reconciled every
+record, all canonical byte and dictionary-hash calculations, all 54 rooted
+residual payloads, all 21 baseline cells, the checkpoint and metadata, and
+the frozen gates with zero discrepancies.
+
+The row-$(5,3)$ fit activated exactly the predeclared whole-family cap and
+normalized rules. The compact dictionary hash was
+`c7d2879128771aed27b59d5d5f53092b66deab48d5549f6672b93e00d1486593`.
+No activation-only augmentation occurred after row $(7,4)$, so the
+row-$(8,5)$ dictionary retained the same hash.
+
+The exact scored-family result is:
+
+| row | family | positive transitions | residuals | raw bytes | charged bytes | required width | cell gate |
+|---|---|---:|---:|---:|---:|---:|---|
+| $(7,4)$ | cap deletion | 16 | 0 | 13,298 | 1,957 | 4 | pass |
+| $(7,4)$ | normalized cell edit | 26 | 0 | 22,012 | 2,765 | 4 | pass |
+| $(7,4)$ | rooted occurrence | 15 | 15 | 12,670 | 12,670 | 4 | fail |
+| $(8,5)$ | cap deletion | 32 | 0 | 27,565 | 3,141 | 5 | pass |
+| $(8,5)$ | normalized cell edit | 55 | 0 | 48,253 | 4,992 | 5 | pass |
+| $(8,5)$ | rooted occurrence | 39 | 39 | 33,972 | 33,972 | 5 | fail |
+
+Thus the source-only indexed candidates reconstruct all $50/50$ positive cap
+transitions and all $85/85$ positive normalized transitions, with zero false
+reconstructions. The rooted flat dictionary remains empty, and all 54
+positive rooted occurrences are honest residuals. The exact baseline also
+reconstructs all 598 M4d records and reconciles all 93 rooted occurrences,
+25 unordered endpoint classes, unique occurrence keys, and multiplicities.
+
+The frozen flat candidate fails. The rooted family fails both scored
+increments, and every surviving activated motif has required end-to-end
+width $u$, so no motif satisfies the subglobal-width gate. This invokes the
+preregistered hierarchical/block pivot. The next measurement is the explicit
+rooted composition
+
+```text
+inverse fixed-clock lift
+  -> normalized edit
+  -> canonical physical reroot
+  -> prefix-extrema return-block reconstruction
+```
+
+with global dependencies, target-independent calibration, exact byte
+materialization, and cross-occurrence reuse charged explicitly. The failure
+is scoped to this candidate library and retrospective three-row panel; it
+does not show that another flat grammar is impossible or that intrinsic
+memory is unbounded.
+
+Artifacts:
+
+- [factual round summary](../../../../working_data/cap_tower_first_return/ctf_step5_return_patch_round_20260728.md)
+- [generated run summary](../../../../working_data/cap_tower_first_return/ctf_step5_return_patch_nested_20260728_summary.md)
+- [record stream](../../../../working_data/cap_tower_first_return/ctf_step5_return_patch_nested_20260728_records.jsonl)
+- [dictionary stream](../../../../working_data/cap_tower_first_return/ctf_step5_return_patch_nested_20260728_dictionaries.jsonl)
+- [metadata](../../../../working_data/cap_tower_first_return/ctf_step5_return_patch_nested_20260728_metadata.json)
+- [run log](../../../../working_data/cap_tower_first_return/ctf_step5_return_patch_nested_20260728.log)
+- [detached launcher](../../../../working_data/cap_tower_first_return/run_ctf_step5_return_patch_nested_20260728.zsh)
+
+The factual round summary preserves the exact hashes, launch command,
+protocol boundary, and both independent audit conclusions.
+
+## Entry 18: Rooted Block Baseline, CTF-R11, And Step 5 Disposition
+
+**Status: completed and independently audited 2026-07-28; Section 13 Step 5
+closed without an accepted empirical grammar.**
+
+The hierarchical pivot first received a formal proof audit. For an accepted
+normalized unit edit on a fixed coprime lower-mechanical clock, the source
+rooted gap, stored inverse phase, and edit phase/sign determine the complete
+normalized and physically rooted target geometry. The edit is an oriented
+two-leaf gap update, and the exact associative summary
+
+```math
+\mathcal E
+=
+(\ell,\operatorname{Tot},\operatorname{Lo},
+\operatorname{Hi},\operatorname{ArgHi})
+```
+
+supports a persistent target-root query in $O(\log u)$ after $O(u)$
+build/storage. Explicit rooted levels and the full top mask remain $O(u)$
+and row-global. This algebraic result has been promoted as CTF-R11 in the
+CTF results file and theory result index. It proves a hierarchical decoder,
+not compression or a grammar.
+
+The authoritative production replay is
+`ctf_step5_rooted_edit_blocks_nested_v3_20260728`. It uses output schema
+`ctf-rooted-edit-blocks-v2` and dependency-manifest SHA-256
+`a7af78b7aca3eb481813b31edf53a21c7cf552f40844da0d514c97630596d5de`.
+The manifest agrees under launcher import, alternate module loading, and
+direct production execution. The 18 focused tests and targeted Ruff pass.
+The final independent artifact audit executed 2,942 reconciliation
+assertions without discrepancy.
+
+The run committed 93 source-only structural barriers before truth access,
+one dictionary freeze before row $(8,5)$, and 93 truth comparisons. The M4c
+and M4d occurrence sets agree one-to-one as $6+29+58=93$. Every structural
+and return comparison is exact, including all 54 positive-return
+occurrences. There are zero false reconstructions, failures, pending truth
+records, or actual fallback frames.
+
+The exact stage scores are:
+
+| stage | transitions | positive return | charged bytes | raw bytes | ratio |
+|---|---:|---:|---:|---:|---:|
+| calibration $(5,3)+(7,4)$ | 35 | 15 | 18,168 | 37,847 | 0.480038 |
+| frozen replay $(8,5)$ | 58 | 39 | 36,644 | 76,304 | 0.480237 |
+
+The calibration dictionary has 31 nodes and 10,832 bytes. Genuine
+target-specific cross-occurrence reuse exists after excluding source-shared
+and within-tree repetition: calibration has 27 unique nontrivial branch
+nodes, 18 reused, and reuse excess 54; row $(8,5)$ has 44, 26, and 127
+respectively.
+
+The node identity in this measurement is the exact recursive codec digest:
+leaves contain $u\bar\gamma_t-z$, branches contain their ordered child
+digests, and each node also carries its $\mathcal E$ summary. Equality is
+therefore stricter than equal block length, phase, or five-field summary.
+
+The exact-digest cross-row transfer gate fails decisively. Row $(8,5)$ has
+47 unique target-specific digests; only one target reference is covered by
+the frozen calibration dictionary. Forty-six new digest payloads cost
+13,649 first-emission bytes, and all 58 replay transitions require at least
+one residual-node reference. Thus the replay residual-transition fraction
+is $1$, despite exact reconstruction and a charged/raw ratio below one.
+This is within-row content-addressed reuse of a generic CTF-R11 recomputation
+tree, not a transferred bounded vocabulary. It does not prove that a
+coarser quotient of $\mathcal E$, an affine leaf normalization, or a
+row-substitution interface cannot transfer.
+
+Two earlier prefixes remain non-authoritative provenance. The first exposed
+an execution-context-dependent manifest label. V2 fixed that label and
+passed a full scientific audit, which then identified ambiguous names for
+hypothetical fallbacks and codec-header fields in secondary records. V3
+separates actual from prospective fallback fields and distinguishes the
+codec header from the bare opcode specification. Its scientific metrics are
+identical to the fully audited v2 metrics.
+
+Step 5 therefore ends with:
+
+1. exact flat cap and normalized source-only rewrites, both globally causal;
+2. no rooted flat rewrite in the frozen library;
+3. a proved exact rooted hierarchical decoder;
+4. substantial same-stage block reuse and strict finite-panel byte
+   compression; but
+5. no exact-digest frozen-dictionary transfer to row $(8,5)$ and no accepted
+   empirical flat or hierarchical grammar under the tested codecs.
+
+This does not prove that another grammar is impossible or that memory is
+intrinsically unbounded. Under Section 13, the next authorized action is the
+focused Step 6 structural theory review of the frozen flat dictionary,
+rooted residual family, and failed cross-row transfer. No full-panel M1--M4
+expansion or prospective M6--M7 choice is made before that review.
+
+Artifacts:
+
+- [factual round summary](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_round_20260728.md)
+- [generated v3 summary](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_nested_v3_20260728_summary.md)
+- [v3 block database](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_nested_v3_20260728_blocks.sqlite)
+- [v3 structural stream](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_nested_v3_20260728_structural.jsonl)
+- [v3 comparison stream](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_nested_v3_20260728_comparisons.jsonl)
+- [v3 metadata](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_nested_v3_20260728_metadata.json)
+- [v3 run log](../../../../working_data/cap_tower_first_return/ctf_step5_rooted_edit_blocks_nested_v3_20260728.log)
+- [v3 detached launcher](../../../../working_data/cap_tower_first_return/run_ctf_step5_rooted_edit_blocks_nested_v3_20260728.zsh)
+- [CTF-R11 proof audit](ctf-rooted-edit-block-proof-audit.md)
+
+The factual round summary preserves all authoritative hashes, exact stream
+and reuse counts, supersession history, launch command, and result boundary.
+
+## Entry 19: Section 13 Step 6 Structural-Review Handoff
+
+**Status: prepared and independently audited 2026-07-28; awaiting direct
+user submission and theory return.**
+
+The self-contained focused review prompt is
+[`prompts/ctf-step6-structural-review-2026-07-28.md`](prompts/ctf-step6-structural-review-2026-07-28.md).
+Its SHA-256 is
+`261b1d4476f8310e0bae5cc377c1cdca5ac6f23362683b2950dee7c7f6c4c3ac`.
+Under the repository's current theory-handoff policy, this artifact is
+prepared for direct user submission to GPT Pro; Codex has not submitted it,
+invoked an external model, created a runner, or opened a placeholder result.
+
+The prompt defines the fixed mechanical row, legal profile, rooted gap and
+phase, bridge response, CTF-R8a rerooting, CTF-R10 weighted return calculus,
+and CTF-R11 prefix-extrema decoder without assuming repository access. It
+then supplies:
+
+1. the exact three-row M4d population and rational-only scope;
+2. the frozen cap, normalized, and empty-rooted flat protocol and gates;
+3. the authoritative flat replay metrics;
+4. the exact rooted block codec, raw and charged baselines, and authoritative
+   hierarchical replay metrics;
+5. the distinction between exact subtree-digest novelty and novelty of the
+   abstract five-field summary;
+6. the adjacent M1--M2 resource stop and M3 signature boundary;
+7. the known false and forbidden routes; and
+8. the prospective M1--M4, M6, and M7 options, each conditioned on a theory
+   justification rather than preauthorized.
+
+The requested return asks for a proof-oriented structural diagnosis, labeled
+new deductions, a separation of codec-induced from invariant novelty,
+lossless residual-family interfaces or precise obstructions, prospective
+falsification targets, and a ranked Step 7 recommendation. It explicitly
+forbids numerical search in the theory pass and asks only for proposed
+computations with stated falsification targets.
+
+An independent final audit returned GO. It verified self-containment,
+notation and hypothesis scope, exact metric fidelity, byte-accounting
+semantics, height-zero typing, neutrality between a quotient, normalization,
+row substitution, memory-growth obstruction, or stopping the
+representation, and the rule that no Step 7 run is authorized by the prompt
+itself.
+
+Section 13 Step 6 cannot be closed until the theory return is received and
+audited. Consequently M6 remains blocked, no M7 genealogy is adopted, the
+declared next M1 rows are not launched, and reverse zero-basin work does not
+begin. The theory return should be recorded as the next sequential ledger
+entry before any Step 7 decision.
+
+## Entry 20: Handoff To The Larger-Row Genealogy Ledger
+
+**Status: closed 2026-07-29; continued in
+[`cap-tower-first-return-work-03.md`](./cap-tower-first-return-work-03.md).**
+
+The user opened a successor ledger for a controlled larger-row investigation
+motivated by the exact CTF-R11 hierarchy, continued-fraction row relations,
+and the arithmetic role of $D=2^n-3^u$. The first declared targets are
+$(65,41)$, a close mixed-sign-parent row, and $(100,63)$, a comparable-size
+positive-parent control. The authorized first pass is row-only plus a small
+explicit legal-profile family; it does not enumerate either legal population
+or materialize long modular cycles.
+
+The outstanding Section 13 Step 6 handoff remains outstanding. No theory
+return has been received, M6 remains blocked, and this user-directed
+exploration does not by itself adopt a universal M7 transport law, authorize
+full-panel M1--M4 expansion, begin reverse zero-basin analysis, or reconcile
+the canonical IA direction stack. All subsequent planning, probe provenance,
+and interpretation for this thread belong in the successor ledger.

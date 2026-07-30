@@ -1,12 +1,12 @@
 # Cap-Tower First-Return Results
 
-**Date:** 2026-07-28
+**Date:** 2026-07-29
 
 **Status:** Active proved-results layer with explicit conjectural boundary
 
 **Scope:** Coprime cap, scale, first-return, and root/phase geometry; weighted noncoprime energy
 
-**Governing work ledger:** [`cap-tower-first-return-work-02.md`](cap-tower-first-return-work-02.md)
+**Governing work ledger:** [`cap-tower-first-return-work-03.md`](cap-tower-first-return-work-03.md)
 
 **Initial proof audit:** [`cap-tower-first-return-proof-audit.md`](cap-tower-first-return-proof-audit.md)
 
@@ -21,6 +21,8 @@
 **CTF-R8 root/phase audit:** [`ctf-root-phase-transport-proof-audit.md`](ctf-root-phase-transport-proof-audit.md)
 
 **CTF-R10 return-refinement audit:** [`ctf-first-return-refinement-proof-audit.md`](ctf-first-return-refinement-proof-audit.md)
+
+**CTF-R11 rooted edit-block audit:** [`ctf-rooted-edit-block-proof-audit.md`](ctf-rooted-edit-block-proof-audit.md)
 
 This file follows
 [`docs/research/results-file-standard.md`](../../results-file-standard.md),
@@ -2780,6 +2782,1122 @@ inapplicable. A rooted edge occurrence enters this calculus only after its
 indexed presentation has been reconstructed exactly. CTF-R10 neither
 constructs a legal edit nor identifies a finite motif grammar.
 
+## CTF-R11. Exact rooted unit-cell prefix-extrema decoder
+
+**Status:** Proved for accepted normalized unit edits on a fixed coprime
+lower-mechanical clock in the binary strip. The result is a row-global
+hierarchical decoder, not a flat motif or finite grammar.
+
+Fix
+
+```math
+u\ge2,
+\qquad
+0<z<u,
+\qquad
+\gcd(u,z)=1,
+```
+
+and the fixed lower-mechanical clock
+
+```math
+a_t^{\mathrm{ref}}
+:=
+\left\lfloor\frac{(t+1)z}{u}\right\rfloor
+-
+\left\lfloor\frac{tz}{u}\right\rfloor.
+```
+
+Let $L$ and
+
+```math
+L'=L+\sigma\mathbf1_{\{j\}},
+\qquad
+\sigma\in\{-1,+1\},
+```
+
+both be normalized legal fixed-clock profiles. Suppose the source is stored
+as its CTF-R8a canonical rooted gap word
+$\bar{\boldsymbol\gamma}$ together with its inverse phase $p_0$. Then the
+row context, $\bar{\boldsymbol\gamma}$, $p_0$, and $(j,\sigma)$ reconstruct
+exactly:
+
+1. the normalized target gap word and normalized target levels;
+2. the target centered-walk root shift;
+3. the target canonical rooted gap word and inverse phase;
+4. the target rooted levels and height; and
+5. the complete rooted top indicator.
+
+No target endpoint field is an input to this construction.
+
+By CTF-R8a, the source normalized gap is
+
+```math
+\boldsymbol\gamma
+=
+\mathcal R_{p_0}\bar{\boldsymbol\gamma}.
+```
+
+The accepted cell edit gives the exact two-point update
+
+```math
+\boxed{
+\gamma'_t
+=
+\gamma_t
++
+\sigma
+\left(
+\mathbf1_{\{t=j\}}
+-
+\mathbf1_{\{t=j-1\}}
+\right).}
+\tag{CTF-R11.1}
+```
+
+In source-root storage coordinates, the changed leaves are
+$j+p_0$ and $j-1+p_0$ modulo $u$, with changes $+\sigma$ and $-\sigma$.
+Putting
+
+```math
+d_t^{\mathrm{norm}}
+:=
+a_t^{\mathrm{ref}}-\gamma'_t,
+\qquad
+P_k^{\mathrm{norm}}
+:=
+\sum_{t=0}^{k-1}d_t^{\mathrm{norm}},
+```
+
+recovers the normalized target as
+
+```math
+\boxed{
+L'_k
+=
+P_k^{\mathrm{norm}}
+-
+\min_{0\le r<u}P_r^{\mathrm{norm}}.}
+\tag{CTF-R11.2}
+```
+
+Define the target centered prefixes
+
+```math
+C'_k
+:=
+u\sum_{t=0}^{k-1}\gamma'_t-kz,
+\qquad
+0\le k<u.
+```
+
+They are pairwise distinct, and hence
+
+```math
+\boxed{
+s'
+:=
+\operatorname*{arg\,max}_{0\le k<u}C'_k}
+\tag{CTF-R11.3}
+```
+
+is unique. The target rooted gap and inverse phase are
+
+```math
+\boxed{
+\bar{\boldsymbol\gamma}'
+=
+\mathcal R_{s'}\boldsymbol\gamma',
+\qquad
+p'=-s'\pmod u.}
+\tag{CTF-R11.4}
+```
+
+Writing $\beta_t:=\bar\gamma'_t$, the rooted levels, height, and full top
+mask are
+
+```math
+\boxed{
+L_t^{\prime,\mathrm{root}}
+=
+\left\lfloor\frac{tz}{u}\right\rfloor
+-
+\sum_{r=0}^{t-1}\beta_r,}
+\tag{CTF-R11.5}
+```
+
+```math
+H^{\prime,\mathrm{root}}
+:=
+\max_tL_t^{\prime,\mathrm{root}},
+\qquad
+\boxed{
+e_t^{\prime,\mathrm{root}}
+=
+\mathbf1_{\{
+L_t^{\prime,\mathrm{root}}
+=H^{\prime,\mathrm{root}}
+\}}.}
+\tag{CTF-R11.6}
+```
+
+The top may occur at several phases; the unique-root tie rule in
+(CTF-R11.3) must not be applied to (CTF-R11.6).
+
+For a finite integer word $w$, define the constant-dimensional
+prefix-extrema summary
+
+```math
+\mathcal E(w)
+:=
+\left(
+\ell,\
+\operatorname{Tot},\
+\operatorname{Lo},\
+\operatorname{Hi},\
+\operatorname{ArgHi}
+\right),
+\tag{CTF-R11.7}
+```
+
+where $\operatorname{ArgHi}$ is the earliest maximizing prefix. If
+
+```math
+E_i=(\ell_i,T_i,m_i,M_i,r_i),
+```
+
+then concatenation is represented exactly by
+
+```math
+\boxed{
+E_1\otimes E_2
+=
+\left(
+\ell_1+\ell_2,\
+T_1+T_2,\
+\min\{m_1,T_1+m_2\},\
+\max\{M_1,T_1+M_2\},\
+r
+\right),}
+\tag{CTF-R11.8}
+```
+
+with
+
+```math
+r
+=
+\begin{cases}
+r_1,&M_1\ge T_1+M_2,\\
+\ell_1+r_2,&M_1<T_1+M_2.
+\end{cases}
+```
+
+This law is associative with identity $(0,0,0,0,0)$. It is sufficient for
+the centered-root and level-extrema queries above. No absolute minimality
+among all possible interfaces is claimed.
+
+**Proof.** Substitution of the unit edit into the gap definition proves
+(CTF-R11.1); the two changes cancel, preserving total gap weight $z$.
+The gap recurrence and minimum-zero normalization prove (CTF-R11.2). For
+$0\le i<k<u$, equality $C'_i=C'_k$ would give
+
+```math
+u\sum_{t=i}^{k-1}\gamma'_t=(k-i)z,
+```
+
+so coprimality would force $u\mid k-i$, a contradiction. This proves
+(CTF-R11.3). CTF-R8a then proves (CTF-R11.4)--(CTF-R11.6), including
+nonnegativity and exact inverse phase. Prefixes of a concatenation are
+either left-block prefixes or the left total plus right-block prefixes,
+which proves (CTF-R11.8), its tie convention, and associativity. ∎
+
+A direct construction takes $O(u)$ time and $O(1)$ auxiliary arithmetic
+memory apart from the required outputs. A balanced tree of
+$\mathcal E$ summaries takes $O(u)$ build time and storage; the two leaf
+updates, persistent ancestor recomposition, and target-root query take
+$O(\log u)$ time and $O(\log u)$ new nodes. Explicit rooted levels and a
+complete $u$-bit top mask still require $O(u)$ time, with an
+$\Omega(u)$ output-time lower bound for that mask. Each summary integer
+uses $O(\log(uz+1))$ bits.
+
+The displayed decoder depends on the whole source row: its declared cyclic
+input-window width is $u$. The logarithmic dynamic root query is a
+data-structure bound, not local causality, and no universal lower bound
+against a different decoder is claimed.
+
+The structural output must be frozen before target source parity, response,
+top, return, or identifier fields are read. After that barrier, a separately
+formed target source/response core may enter CTF-R10. Positive-height and
+integral return annotations retain CTF-R10's hypotheses. CTF-R11 itself
+requires neither $D>0$ nor response integrality, and it neither proves edit
+acceptance nor supplies a flat motif, compression theorem, finite phase
+transducer, row-substitution law, or stable cross-row grammar.
+
+## CTF-R12. Canonical debt representatives and exact cycle classification
+
+**Status:** Proved. The representative and step-conjugacy statements hold
+for every invertible integral $A$ with odd determinant and
+$A\equiv I\pmod2$. Eventual identification and the displayed alphabet use
+the positive rational-response locus of the canonical binary bridge
+operator. The cycle count uses the canonical cyclic cokernel of order $D$.
+
+For an integral matrix $A$ of odd determinant, put
+
+```math
+\operatorname{FD}_A^-
+:=
+\left\{
+q\in\mathbb Z^u:
+A^{-1}q\in(-1,0]^u
+\right\}.
+\tag{CTF-R12.1}
+```
+
+Every class in $\operatorname{coker}A$ has a unique representative in this
+half-open fundamental domain. Write it as
+
+```math
+\operatorname{rep}_A^-:
+\operatorname{coker}A
+\longrightarrow
+\operatorname{FD}_A^-.
+\tag{CTF-R12.2}
+```
+
+For the CTF-R6 debt step
+
+```math
+\operatorname{Step}_A^{\mathrm{debt}}(q)
+:=
+\frac{q-A[q]_2}{2},
+```
+
+one has the exact conjugacy
+
+```math
+\boxed{
+\operatorname{Step}_A^{\mathrm{debt}}
+\left(
+\operatorname{rep}_A^-(c)
+\right)
+=
+\operatorname{rep}_A^-\left(2^{-1}c\right).}
+\tag{CTF-R12.3}
+```
+
+Now specialize to
+$A=\mathsf A_a^{\mathrm{br}}$ on a positive-$D$ binary row and let
+$y=A^{-1}v\in\mathbb Q_{>0}^u$. With the modular debts of CTF-R6,
+
+```math
+\boxed{
+Q_B^{\mathrm{mod}}
+=
+\operatorname{rep}_A^-
+\left(
+2^{-B}\operatorname{cl}_A(v)
+\right)}
+\tag{CTF-R12.4}
+```
+
+for all sufficiently large $B$. On this eventual canonical domain, the
+coordinate alphabet sharpens to
+
+```math
+\boxed{
+a_t=0
+\Longrightarrow
+Q_{B,t}^{\mathrm{mod}}\in\{-1,0,1,2\},}
+\tag{CTF-R12.5}
+```
+
+```math
+\boxed{
+a_t=1
+\Longrightarrow
+Q_{B,t}^{\mathrm{mod}}\in\{-3,-2,-1,0,1,2\}.}
+\tag{CTF-R12.6}
+```
+
+In particular, the value $+3$ allowed by CTF-R6's general post-height
+estimate is transient.
+
+For the canonical bridge,
+
+```math
+\operatorname{coker}A
+\cong
+\mathbb Z/D\mathbb Z.
+```
+
+If a class $c$ has additive order $m\mid D$, the vector orbit of
+$\operatorname{rep}_A^-(c)$ has exact period
+
+```math
+\boxed{
+\operatorname{per}(c)=\operatorname{ord}_m(2).}
+\tag{CTF-R12.7}
+```
+
+With the convention $\operatorname{ord}_1(2)=1$, the whole canonical domain
+decomposes into
+
+```math
+\boxed{
+\operatorname{FD}_A^-
+=
+\bigsqcup_{m\mid D}
+\frac{\varphi(m)}{\operatorname{ord}_m(2)}
+\text{ cycles of length }
+\operatorname{ord}_m(2).}
+\tag{CTF-R12.8}
+```
+
+Hence the vector period equals the class-shadow period on the eventual
+canonical orbit. The debt step restricted to $\operatorname{FD}_A^-$ is a
+permutation, so no rank can strictly decrease at every nonzero step of that
+restricted dynamics.
+
+**Proof.** For $q\in\mathbb Z^u$, let $x=A^{-1}q$. There is a unique
+$z\in\mathbb Z^u$ with $x-z\in(-1,0]^u$, so $q-Az$ is the unique
+representative of $\operatorname{cl}_A(q)$ in $\operatorname{FD}_A^-$.
+
+Take $q=\operatorname{rep}_A^-(c)$, put $x=A^{-1}q$, and let
+$b=[q]_2\in\{0,1\}^u$. Since $A\equiv I\pmod2$,
+$q-Ab\in2\mathbb Z^u$, and
+
+```math
+A^{-1}
+\operatorname{Step}_A^{\mathrm{debt}}(q)
+=
+\frac{x-b}{2}.
+```
+
+When $b_t=0$, the last coordinate lies in $(-1/2,0]$; when $b_t=1$, it lies
+in $(-1,-1/2]$. Thus the step remains in
+$\operatorname{FD}_A^-$ and represents $2^{-1}c$, proving
+(CTF-R12.3).
+
+For (CTF-R12.4), write each positive response coordinate in lowest terms as
+$y_t=N_t/d_t$ with $d_t$ odd. Since $A$ is invertible over
+$\mathbb Z/2^B\mathbb Z$, the source congruence implies
+$P_B\equiv y\pmod{2^B}$ in the $2$-local coordinates. Thus
+$d_tP_{B,t}\equiv N_t\pmod{2^B}$ and
+$0\le P_{B,t}<2^B$. Once $2^B>N_t$, either $y_t$ is an integer and
+$P_{B,t}=y_t$, or $d_tP_{B,t}>N_t$. In both cases
+
+```math
+\frac{y_t-P_{B,t}}{2^B}\in(-1,0].
+```
+
+Since
+$A^{-1}Q_B^{\mathrm{mod}}=(y-P_B)/2^B$ and CTF-R6 gives its class,
+uniqueness of the representative proves (CTF-R12.4). If
+$x=A^{-1}Q_B^{\mathrm{mod}}\in(-1,0]^u$, then
+
+```math
+Q_{B,t}^{\mathrm{mod}}
+=
+2^{a_t+1}x_{t+1}-3x_t.
+```
+
+The strict interval bounds are $-2<Q_{B,t}^{\mathrm{mod}}<3$ for $a_t=0$
+and $-4<Q_{B,t}^{\mathrm{mod}}<3$ for $a_t=1$, which give
+(CTF-R12.5)--(CTF-R12.6) by integrality.
+
+Finally, (CTF-R12.3) identifies the restricted debt step with multiplication
+by $2^{-1}$ on the cyclic cokernel. A class of additive order $m$ therefore
+has exact period $\operatorname{ord}_m(2)$. There are $\varphi(m)$ classes
+of order $m$, proving (CTF-R12.7)--(CTF-R12.8) and the permutation
+conclusion. ∎
+
+For the three CTF-E8 pilot rows, (CTF-R12.8) gives the exact vector-cycle
+counts
+
+```math
+(5,3):\ 1+\frac4{4}=2,
+\qquad
+(7,4):\ 1+\frac{46}{23}=3,
+\qquad
+(8,5):\ 1+\frac{12}{12}=2.
+```
+
+Thus the observed total of seven cycles and the equality of vector and
+class-shadow periods on those rows are consequences of the theorem, not
+additional empirical regularities.
+
+This result classifies the eventual debt arithmetic. It does not classify
+which canonical states are reached by legal profiles, bound the finite
+transient uniformly across rows, or prove cap descent.
+
+### CTF-R12a. Finite space--scale code for same-class exchanges
+
+**Status:** Proved for the CTF-R7 positive class-neutral pairs on one fixed
+indexed bridge row.
+
+Let
+
+```math
+z:=\widetilde y-y\in\mathbb Z^u.
+```
+
+Choose any $B_0$ for which CTF-R7's coalescence conclusion holds. Then
+
+```math
+\boxed{
+z
+=
+\sum_{B=0}^{B_0-1}
+2^B
+\left(
+\widetilde b_B-b_B
+\right),
+\qquad
+\widetilde b_B-b_B\in\{-1,0,1\}^u.}
+\tag{CTF-R12a.1}
+```
+
+If
+$S=\operatorname{supp}(\Delta Q_0^{\mathrm{mod}})$, then
+
+```math
+\boxed{
+\operatorname{supp}(\Delta Q_B^{\mathrm{mod}})
+\subseteq
+\bigcup_{j=0}^B(S-j),
+\qquad
+\operatorname{supp}(\Delta b_B)
+\subseteq
+\operatorname{supp}(\Delta Q_B^{\mathrm{mod}}).}
+\tag{CTF-R12a.2}
+```
+
+Thus every same-class exchange has a finite signed-digit code and a finite
+backward causal cone before coalescence.
+
+**Proof.** CTF-R6 reconstructs
+$P_B=\sum_{j=0}^{B-1}2^jb_j$, while CTF-R7 gives
+$\Delta P_{B_0}=z$; subtraction proves (CTF-R12a.1). Iterating CTF-R6's
+one-step causal-support inclusion proves the first part of
+(CTF-R12a.2). A differing parity bit at a coordinate requires a nonzero debt
+difference there, proving the second. ∎
+
+The finite cone is an exact arithmetic object. CTF-R12a does not prove that
+it splits into smaller legal exchanges or define a well-founded legal
+exchange rank.
+
+## CTF-R13. Legal-profile lattice and cokernel valuation
+
+**Status:** Proved for endpoint-displayed normalized legal profiles on one
+fixed binary bridge clock. The cokernel statements additionally use the
+fixed positive-$D$ bridge operator.
+
+Display the root twice and define
+
+```math
+\operatorname{Legal}(a)
+:=
+\left\{
+L:
+L_0=L_u=0,\quad
+L_t\in\mathbb Z_{\ge0},\quad
+L_{t+1}\le L_t+a_t
+\quad(0\le t<u)
+\right\}.
+\tag{CTF-R13.1}
+```
+
+Pointwise minimum and maximum make this a finite distributive lattice:
+
+```math
+\boxed{
+(L\wedge M)_t=\min\{L_t,M_t\},
+\qquad
+(L\vee M)_t=\max\{L_t,M_t\}.}
+\tag{CTF-R13.2}
+```
+
+It is also an order-ideal lattice. Put
+$U_t=\sum_{r=0}^{t-1}a_r$ and let
+$\operatorname{Poset}(a)$ have cells
+
+```math
+(t,h),
+\qquad
+1\le t<u,
+\qquad
+1\le h\le U_t,
+```
+
+with vertical predecessor relations
+$(t,h-1)\prec(t,h)$ for $h>1$ and slanted predecessor relations
+
+```math
+(t,h-a_t)\prec(t+1,h)
+\qquad
+\left(
+1\le t<u-1,\ h>a_t
+\right).
+\tag{CTF-R13.3}
+```
+
+Then
+
+```math
+\boxed{
+L
+\longmapsto
+\operatorname{Ideal}(L)
+:=
+\{(t,h):1\le h\le L_t\}
+}
+\tag{CTF-R13.4}
+```
+
+is a lattice isomorphism from
+$\operatorname{Legal}(a)$ to the order ideals of
+$\operatorname{Poset}(a)$.
+
+Fix $H\ge z$ and homogenize the source by
+
+```math
+v_t^{\mathrm{temp},[H]}(L):=2^{H-L_t}.
+\tag{CTF-R13.5}
+```
+
+Since every $L\in\operatorname{Legal}(a)$ has
+$\operatorname{ht}(L)\le z$ and $D$ is odd,
+
+```math
+\operatorname{cl}_A\left(v^{\mathrm{temp},[H]}(L)\right)=0
+\iff
+\operatorname{cl}_A\left(v^{\mathrm{temp}}(L)\right)=0.
+\tag{CTF-R13.6}
+```
+
+Define the family-local obstruction valuation
+
+```math
+\operatorname{Obs}_H(L)
+:=
+\operatorname{cl}_A\left(v^{\mathrm{temp},[H]}(L)\right).
+\tag{CTF-R13.7}
+```
+
+It obeys
+
+```math
+\boxed{
+\operatorname{Obs}_H(L\wedge M)
++
+\operatorname{Obs}_H(L\vee M)
+=
+\operatorname{Obs}_H(L)
++
+\operatorname{Obs}_H(M).}
+\tag{CTF-R13.8}
+```
+
+The exact cell expansion is
+
+```math
+\boxed{
+v^{\mathrm{temp},[H]}(L)
+=
+2^H\mathbf1
+-
+\sum_{(t,h)\in\operatorname{Ideal}(L)}
+2^{H-h}e_t.}
+\tag{CTF-R13.9}
+```
+
+Consequently obstruction zero is equivalent to the weighted ideal equation
+
+```math
+\boxed{
+\sum_{(t,h)\in\operatorname{Ideal}(L)}
+2^{-h}\operatorname{cl}_A(e_t)
+=
+\operatorname{cl}_A(\mathbf1)
+\quad\text{in }\operatorname{coker}A.}
+\tag{CTF-R13.10}
+```
+
+**Proof.** If $L,M$ satisfy the legal step inequality, then
+
+```math
+\max\{L_{t+1},M_{t+1}\}
+\le
+\max\{L_t,M_t\}+a_t,
+```
+
+and the same calculation with minimum proves closure under meet and join.
+The bound $L_t\le U_t\le z$ gives finiteness, and coordinatewise
+min/max is distributive.
+
+Vertical ideal closure is equivalent to each column having the form
+$\{1,\ldots,L_t\}$. Slanted ideal closure is equivalent to
+$L_{t+1}\le L_t+a_t$. This proves (CTF-R13.4), including preservation of
+meet and join.
+
+If $h=\operatorname{ht}(L)$, then
+$v^{\mathrm{temp},[H]}(L)=2^{H-h}v^{\mathrm{temp}}(L)$. Multiplication by
+$2$ is a
+cokernel automorphism, proving (CTF-R13.6). At each coordinate, the pair
+$L_t\wedge M_t,L_t\vee M_t$ is a reordering of $L_t,M_t$, so the two
+corresponding powers of two have the same sum. Passing that coordinatewise
+identity to the cokernel proves (CTF-R13.8).
+
+Finally,
+
+```math
+2^{H-L_t}
+=
+2^H-\sum_{h=1}^{L_t}2^{H-h},
+```
+
+which proves (CTF-R13.9). Set its cokernel class to zero and multiply by the
+unit $2^{-H}$ to obtain (CTF-R13.10). ∎
+
+CTF-R13 makes legality intrinsic to the finite domain, but it does not prove
+that an obstruction fiber is connected, convex, or generated by a finite
+family of legal exchanges.
+
+## CTF-R14. Scale-free vertical cap calculus and positive transfer lift
+
+**Status:** Proved for normalized legal profiles on a fixed positive-$D$
+binary indexed row. First-return endpoint statements require full
+obstruction zero and cap-primitivity; the terminal transfer sum requires
+positive integral dense repayment.
+
+Let $L$ have height $H$, put
+$A=\mathsf A_a^{\mathrm{br}}$, and for $0\le k\le H$ define the codistance
+layer
+
+```math
+e^{[k]}:=\mathbf1_{\{H-L=k\}}.
+\tag{CTF-R14.1}
+```
+
+With $\operatorname{Cap}_{-1}(L):=0$, the cap filtration is
+
+```math
+\operatorname{Cap}_k(L)
+=
+\operatorname{Cap}_{k-1}(L)
++
+2^ke^{[k]}.
+\tag{CTF-R14.2}
+```
+
+Normalize its cokernel class by
+
+```math
+\operatorname{NCap}_k(L)
+:=
+2^{-k}
+\operatorname{cl}_A
+\left(
+\operatorname{Cap}_k(L)
+\right),
+\qquad
+\operatorname{NCap}_{-1}(L):=0.
+\tag{CTF-R14.3}
+```
+
+Then the powers of two disappear:
+
+```math
+\boxed{
+\operatorname{NCap}_k(L)
+=
+2^{-1}\operatorname{NCap}_{k-1}(L)
++
+\operatorname{cl}_A(e^{[k]}).}
+\tag{CTF-R14.4}
+```
+
+Use CTF-R12's representative and put
+
+```math
+\operatorname{RepCap}_k(L)
+:=
+\operatorname{rep}_A^-
+\left(
+\operatorname{NCap}_k(L)
+\right),
+```
+
+```math
+\operatorname{LayerRep}_k(L)
+:=
+\operatorname{rep}_A^-
+\left(
+\operatorname{cl}_A(e^{[k]})
+\right).
+```
+
+There is a unique
+$\operatorname{WallCarry}_k(L)\in\{0,1\}^u$ such that
+
+```math
+\boxed{
+\operatorname{RepCap}_k(L)
+=
+\operatorname{Step}_A^{\mathrm{debt}}
+\left(
+\operatorname{RepCap}_{k-1}(L)
+\right)
++
+\operatorname{LayerRep}_k(L)
++
+A\operatorname{WallCarry}_k(L).}
+\tag{CTF-R14.5}
+```
+
+If $\operatorname{cl}_A(v^{\mathrm{temp}}(L))=0$ and the tower is
+cap-primitive,
+then
+
+```math
+\operatorname{RepCap}_{-1}(L)
+=
+\operatorname{RepCap}_H(L)
+=0,
+\qquad
+\operatorname{RepCap}_k(L)\ne0
+\quad(0\le k<H).
+\tag{CTF-R14.6}
+```
+
+The level coloring $k_t:=H-L_t$ reconstructs $L$ and translates legality
+exactly to
+
+```math
+\boxed{
+k_{t+1}\ge k_t-a_t.}
+\tag{CTF-R14.7}
+```
+
+There is also a positivity-preserving lift. Define
+
+```math
+\operatorname{RespCap}_k(L)
+:=
+A^{-1}\operatorname{Cap}_k(L),
+\qquad
+\operatorname{CeilCap}_k(L)
+:=
+\left\lceil
+\operatorname{RespCap}_k(L)
+\right\rceil,
+```
+
+```math
+\operatorname{Flow}_k(L)
+:=
+\operatorname{CeilCap}_k(L)
+-
+\operatorname{CeilCap}_{k-1}(L),
+```
+
+and
+
+```math
+\operatorname{Debt}_k^+(L)
+:=
+A\operatorname{CeilCap}_k(L)
+-
+\operatorname{Cap}_k(L),
+```
+
+with every $k=-1$ object set to zero. Positive Green geometry and monotonicity
+of the cap filtration give
+
+```math
+\boxed{
+\operatorname{Flow}_k(L)\in\mathbb Z_{\ge0}^u.}
+\tag{CTF-R14.8}
+```
+
+Moreover,
+
+```math
+A^{-1}\operatorname{Debt}_k^+(L)
+\in[0,1)^u,
+```
+
+so
+
+```math
+\operatorname{Debt}_k^+(L)
+\in
+\operatorname{FD}_A^+
+:=
+\left\{
+q\in\mathbb Z^u:
+A^{-1}q\in[0,1)^u
+\right\}.
+\tag{CTF-R14.9}
+```
+
+The exact positive transfer identity is
+
+```math
+\boxed{
+2^ke^{[k]}
+=
+A\operatorname{Flow}_k(L)
++
+\operatorname{Debt}_{k-1}^+(L)
+-
+\operatorname{Debt}_k^+(L).}
+\tag{CTF-R14.10}
+```
+
+If $A^{-1}v^{\mathrm{temp}}(L)=\eta\in\mathbb Z_{>0}^u$, then
+
+```math
+\boxed{
+\sum_{k=0}^H
+\operatorname{Flow}_k(L)
+=
+\eta.}
+\tag{CTF-R14.11}
+```
+
+For every $k$,
+
+```math
+\boxed{
+\operatorname{Debt}_k^+(L)=0
+\iff
+A^{-1}\operatorname{Cap}_k(L)\in\mathbb Z^u
+\iff
+\operatorname{cl}_A(\operatorname{Cap}_k(L))=0.}
+\tag{CTF-R14.12}
+```
+
+The bounded ceiling-debt alphabet is
+
+```math
+\boxed{
+a_t=0
+\Longrightarrow
+\operatorname{Debt}_{k,t}^+(L)\in\{-2,-1,0,1\},}
+\tag{CTF-R14.13}
+```
+
+```math
+\boxed{
+a_t=1
+\Longrightarrow
+\operatorname{Debt}_{k,t}^+(L)
+\in\{-2,-1,0,1,2,3\}.}
+\tag{CTF-R14.14}
+```
+
+For a nonempty cyclic temporal interval $I=[s,t)$, define the family-local
+contracted ceiling debt
+
+```math
+\operatorname{GapDebt}_{k,I}(L)
+:=
+\Theta_I\left(\operatorname{Debt}_k^+(L)\right).
+\tag{CTF-R14.15}
+```
+
+It satisfies
+
+```math
+\boxed{
+-B_I
+<
+\operatorname{GapDebt}_{k,I}(L)
+<
+A_I.}
+\tag{CTF-R14.16}
+```
+
+If $e^{[k]}$ vanishes on $I$, contraction of (CTF-R14.10) gives the
+source-free gap equation
+
+```math
+\boxed{
+A_I\operatorname{Flow}_{k,t}(L)
+-
+B_I\operatorname{Flow}_{k,s}(L)
+=
+\operatorname{GapDebt}_{k,I}(L)
+-
+\operatorname{GapDebt}_{k-1,I}(L).}
+\tag{CTF-R14.17}
+```
+
+Hence
+
+```math
+\boxed{
+B_I\operatorname{Flow}_{k,s}(L)
+\equiv
+-
+\left(
+\operatorname{GapDebt}_{k,I}(L)
+-
+\operatorname{GapDebt}_{k-1,I}(L)
+\right)
+\pmod{A_I},}
+\tag{CTF-R14.18}
+```
+
+```math
+\boxed{
+A_I\operatorname{Flow}_{k,t}(L)
+\equiv
+\operatorname{GapDebt}_{k,I}(L)
+-
+\operatorname{GapDebt}_{k-1,I}(L)
+\pmod{B_I}.}
+\tag{CTF-R14.19}
+```
+
+**Proof.** Equations (CTF-R14.2)--(CTF-R14.4) are direct from the disjoint
+codistance-layer decomposition. By CTF-R12, the first two terms on the
+right of (CTF-R14.5) represent the class in (CTF-R14.4). Their
+$A^{-1}$-coordinates lie in $(-2,0]^u$, so adding one $A$-column exactly in
+coordinates at or below the excluded wall $-1$ produces the unique
+representative in $(-1,0]^u$. This proves (CTF-R14.5).
+Full obstruction zero gives the endpoint in (CTF-R14.6), while
+cap-primitivity gives its nonzero proper states. Substitution of
+$L_t=H-k_t$ proves (CTF-R14.7).
+
+The cap responses increase coordinatewise because the caps do and $A^{-1}$
+has strictly positive entries. Their coordinatewise ceilings therefore
+increase, proving (CTF-R14.8). The definition of the ceiling debt gives
+(CTF-R14.9); subtracting two consecutive identities
+$A\operatorname{CeilCap}_k=\operatorname{Cap}_k+\operatorname{Debt}_k^+$
+proves (CTF-R14.10). On the positive integral sheet,
+$\operatorname{CeilCap}_H=A^{-1}v^{\mathrm{temp}}(L)=\eta$, so telescoping
+proves
+(CTF-R14.11). The three conditions in (CTF-R14.12) are equivalent by the
+definition of the ceiling and invertibility of $A$ over $\mathbb Q$.
+
+Write $x=A^{-1}\operatorname{Debt}_k^+(L)\in[0,1)^u$. Then
+
+```math
+\operatorname{Debt}_{k,t}^+(L)
+=
+2^{a_t+1}x_{t+1}-3x_t.
+```
+
+The strict ranges are $-3<\operatorname{Debt}_{k,t}^+<2$ for $a_t=0$
+and $-3<\operatorname{Debt}_{k,t}^+<4$ for $a_t=1$, proving
+(CTF-R14.13)--(CTF-R14.14).
+
+Finally, CTF-R7a gives
+
+```math
+\Theta_I(Ac)=A_Ic_t-B_Ic_s.
+```
+
+Applied to
+$\operatorname{Debt}_k^+=Ax$ with $x\in[0,1)^u$, this proves
+(CTF-R14.16). Apply the same contraction to (CTF-R14.10), use the
+source-free hypothesis, and reduce the resulting equality modulo $A_I$ and
+$B_I$ to obtain (CTF-R14.17)--(CTF-R14.19). ∎
+
+CTF-R14 is a bounded, scale-free reformulation with nonnegative transfer.
+It is not a finite-state theorem uniform in the row because
+$\lvert\operatorname{FD}_A^\pm\rvert=D$, and it does not prove that the
+source-free congruences are incompatible with a cap-primitive full-zero
+tower.
+
+### CTF-R14a. Raw cap-class collision gives a strict sibling exchange
+
+**Status:** Proved for proper cap deletions of a positive-height normalized
+legal profile on a fixed positive-$D$ binary indexed row.
+
+Suppose
+
+```math
+0\le i<j<H,
+\qquad
+\operatorname{cl}_A(\operatorname{Cap}_i(L))
+=
+\operatorname{cl}_A(\operatorname{Cap}_j(L)).
+\tag{CTF-R14a.1}
+```
+
+Delete the two corresponding superlevels:
+
+```math
+L^{\langle k\rangle}
+:=
+L-\mathbf1_{\{L\ge H-k\}},
+\qquad
+k\in\{i,j\}.
+\tag{CTF-R14a.2}
+```
+
+The children are legal, have height $H-1$, and belong to the same
+obstruction class. With
+
+```math
+Z
+:=
+A^{-1}
+\left(
+\operatorname{Cap}_j(L)
+-
+\operatorname{Cap}_i(L)
+\right),
+```
+
+one has
+
+```math
+\boxed{
+Z\in2\mathbb Z_{>0}^u,}
+\tag{CTF-R14a.3}
+```
+
+and their responses satisfy the strict coordinatewise order
+
+```math
+\boxed{
+A^{-1}v^{\mathrm{temp}}\left(L^{\langle j\rangle}\right)
+-
+A^{-1}v^{\mathrm{temp}}\left(L^{\langle i\rangle}\right)
+=
+\frac Z2
+\in\mathbb Z_{>0}^u.}
+\tag{CTF-R14a.4}
+```
+
+**Proof.** CTF-R7b gives
+
+```math
+v^{\mathrm{temp}}\left(L^{\langle k\rangle}\right)
+=
+\frac{
+v^{\mathrm{temp}}(L)+\operatorname{Cap}_k(L)
+}{2}.
+```
+
+The raw cap-class equality and invertibility of multiplication by two in the
+odd cokernel show that the children have the same class. The cap difference
+is nonzero and coordinatewise nonnegative; strict positive Green geometry
+therefore gives $Z\in\mathbb Z_{>0}^u$. Every layer in the difference has
+weight $2^r$ with $r\ge i+1\ge1$, so the cap difference is even. Since
+$A\equiv I\pmod2$, $AZ$ even implies $Z$ even. Applying $A^{-1}$ to the two
+child sources proves (CTF-R14a.4). ∎
+
+This collision is between the raw cap classes in (CTF-R14a.1), not merely
+between two normalized classes in (CTF-R14.3). The strict sibling exchange
+does not by itself admit a legality-preserving decomposition or prove
+descent.
+
 ## 2. Open boundary
 
 ### CTF-C1. Universal proper-cap descent
@@ -2853,9 +3971,17 @@ here.
 | CTF-R8a | CRF-R6--CRF-R6a maximum rooting, IA-R2.1 bridge gauge, and CTF-R8 character transport |
 | CTF-R9 | CTF-R7b plus exact superlevel reindexing and adjusted layer-subset induction |
 | CTF-R10 | CTF-R7a--CTF-R7c plus weighted common-refinement composition and top-indicator transport |
+| CTF-R11 | CTF-R8a plus the audited two-point gap update and associative prefix-extrema block decoder |
+| CTF-R12 | CTF-R6 plus the canonical half-open fundamental-domain section and cyclic-cokernel arithmetic |
+| CTF-R12a | CTF-R6--CTF-R7 causal support, reconstruction, and same-class coalescence |
+| CTF-R13 | Fixed-root bridge legality, coordinatewise lattice operations, and the canonical cokernel source class |
+| CTF-R14 | CTF-R7a, CTF-R12, the exact cap filtration, and positive Green geometry |
+| CTF-R14a | CTF-R7b, raw cap-class equality, and positive Green geometry |
 
 The byte-exact received sources are:
 
 - [`snapshots/cap-tower-first-return-theory-return-2026-07-27.txt`](snapshots/cap-tower-first-return-theory-return-2026-07-27.txt);
 - [`snapshots/positive-closure-theory-return-2026-07-28.txt`](snapshots/positive-closure-theory-return-2026-07-28.txt);
-- [`snapshots/ctf-r5-rigidity-theory-return-2026-07-28.txt`](snapshots/ctf-r5-rigidity-theory-return-2026-07-28.txt).
+- [`snapshots/ctf-r5-rigidity-theory-return-2026-07-28.txt`](snapshots/ctf-r5-rigidity-theory-return-2026-07-28.txt);
+- [`snapshots/ctf-post-pilot-review-theory-return-2026-07-29.txt`](snapshots/ctf-post-pilot-review-theory-return-2026-07-29.txt);
+- [`snapshots/ctf-structural-phase-followup-theory-return-2026-07-29.txt`](snapshots/ctf-structural-phase-followup-theory-return-2026-07-29.txt).

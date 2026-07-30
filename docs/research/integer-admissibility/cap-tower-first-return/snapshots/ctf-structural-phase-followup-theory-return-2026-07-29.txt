@@ -1,0 +1,554 @@
+## Recommendation
+
+Yes. This is the right moment for a deliberate structural phase before another concentrated attempt at row closure.
+
+The qualification is important:
+
+> **Broaden the mathematical object, but narrow the questions asked of it.**
+
+I would not broaden into many additional obstruction mechanisms, inequalities, or motif languages. I would study one coupled object—the legal-profile geometry together with its cokernel valuation, cap filtration, positive response, and standard-word recursion—until its symmetries, irreducibles, composition laws, and reachable states are substantially clearer.
+
+The present evidence suggests that the difficulty is not simply that one existing estimate needs sharpening. Several apparently natural closure mechanisms fail for exact structural reasons:
+
+* the post-transient debt dynamics is a permutation of cokernel classes rather than a descent;
+* unrestricted lattice decomposition destroys legality;
+* flat motif transfer fails across rows even when hierarchical reconstruction is exact;
+* local bounded-carry excursions can be rigid and cannot generally be peeled while retaining positivity;
+* physical rooting behaves more like a global gauge transformation than a local combinatorial invariant.
+
+The computations reinforce this diagnosis. There are millions of legal profiles and extremely long class periods, yet ambient conformal decomposition is abundant while legal realized decomposition is often absent. Flat rooted dictionaries transfer poorly, whereas hierarchical prefix reconstruction is exact.   The larger-row genealogy also shows localized, translated seam residuals rather than arbitrary full-row disorder.
+
+That is a strong signal that the correct theorem is likely to be about the **intrinsic category of legal objects**, not about the ambient relation lattice or a universal scalar inequality. The packet already identifies the missing legal inverse theorem as exactly this issue: ordinary circuit or Graver decompositions do not preserve interval legality, endpoint order, cap normalization, or bridge realizability.
+
+---
+
+# A concrete intrinsic structure is already visible
+
+The broad program need not be vague. There is a natural central object that appears to unify much of the recent work.
+
+Fix a rooted row (a=(a_t)), and define the set of legal profiles
+
+[
+\mathcal L_a
+:=
+\left{
+L:
+L_0=L_u=0,\quad
+L_t\ge0,\quad
+L_{t+1}\le L_t+a_t
+\right}.
+]
+
+These are exactly the legal bridges in the packet’s endpoint-displayed coordinates.
+
+## 1. Legal profiles form a finite distributive lattice
+
+For (L,M\in\mathcal L_a), define pointwise meet and join:
+
+[
+(L\wedge M)_t:=\min{L_t,M_t},
+\qquad
+(L\vee M)_t:=\max{L_t,M_t}.
+]
+
+Then
+
+[
+\begin{aligned}
+(L\vee M)_{t+1}
+&\le
+\max{L_t+a_t,M_t+a_t}\
+&=
+(L\vee M)_t+a_t,
+\end{aligned}
+]
+
+and the identical argument applies to (L\wedge M). Therefore both are legal.
+
+Moreover,
+
+[
+L_t
+\le
+\sum_{r=0}^{t-1}a_r
+\le z,
+]
+
+so the rooted legal lattice is finite. Since meet and join are inherited coordinatewise, it is distributive.
+
+This can equivalently be represented as a lattice of order ideals. Associate to (L) its cell diagram
+
+[
+I(L)
+:=
+{(t,h):1\le h\le L_t}.
+]
+
+Vertical predecessor relations encode column closure, while slanted predecessor relations encode
+
+[
+L_{t+1}\le L_t+a_t.
+]
+
+Thus legality is not an external predicate attached after an arithmetic relation is found. It is built into an order-ideal poset.
+
+This immediately organizes several existing constructions:
+
+* legal unit edits are cover relations;
+* the normalized cell graph is a Hasse-type graph;
+* commuting cap deletions are faces or diamonds;
+* superlevel sets are horizontal slices of the ideal;
+* standard-word concatenation glues legality posets along a seam.
+
+The cap-layer face and subset algebra in CTF-R9 is already evidence of this lattice structure.
+
+## 2. The obstruction is a group-valued lattice valuation
+
+Fix one ambient height (H\ge z), and define the homogenized source
+
+[
+v_H(L)_t:=2^{H-L_t}.
+]
+
+If (h=\operatorname{ht}(L)), then
+
+[
+v_H(L)
+======
+
+2^{H-h}v^{\mathrm{temp}}(L).
+]
+
+Since (D) is odd, multiplication by (2^{H-h}) is invertible in
+
+[
+G_a:=\mathbb Z^u/\mathsf A_a^{\mathrm{br}}\mathbb Z^u
+\cong\mathbb Z/D\mathbb Z.
+]
+
+Hence
+
+[
+[v_H(L)]=0
+\iff
+[v^{\mathrm{temp}}(L)]=0.
+]
+
+We may therefore put every legal profile on the row into one fixed lattice and use one class map
+
+[
+\Phi_H:\mathcal L_a\longrightarrow G_a,
+\qquad
+\Phi_H(L):=[v_H(L)].
+]
+
+Coordinatewise, the pair
+
+[
+L_t\wedge M_t,\quad L_t\vee M_t
+]
+
+is merely a reordering of (L_t,M_t). Consequently,
+
+[
+\boxed{
+v_H(L\wedge M)+v_H(L\vee M)
+===========================
+
+v_H(L)+v_H(M)
+}
+]
+
+and therefore
+
+[
+\boxed{
+\Phi_H(L\wedge M)+\Phi_H(L\vee M)
+=================================
+
+\Phi_H(L)+\Phi_H(M).
+}
+\tag{1}
+]
+
+Thus the obstruction class is a **group-valued valuation on a finite distributive lattice**.
+
+There is also an exact cell expansion:
+
+[
+2^{H-L_t}
+=========
+
+2^H-\sum_{h=1}^{L_t}2^{H-h},
+]
+
+so
+
+[
+\boxed{
+v_H(L)
+======
+
+## 2^H\mathbf1
+
+\sum_{(t,h)\in I(L)}
+2^{H-h}e_t.
+}
+\tag{2}
+]
+
+Integer admissibility becomes the weighted ideal equation
+
+[
+\boxed{
+\sum_{(t,h)\in I(L)}
+2^{H-h}[e_t]
+============
+
+2^H[\mathbf1]
+\quad\text{in }G_a.
+}
+\tag{3}
+]
+
+After division by the unit (2^H),
+
+[
+\sum_{(t,h)\in I(L)}
+2^{-h}[e_t]
+===========
+
+[\mathbf1].
+\tag{4}
+]
+
+This is a much cleaner formulation of the hard problem:
+
+> Find—or exclude—a nonempty primitive order ideal in a row-dependent periodic poset whose fixed cell weights sum to a prescribed element of a cyclic group, while its top-boundary filtration is cap-primitive.
+
+The open finite-relation-lattice problem is therefore more naturally a **weighted zero-sum order-ideal problem**. Legality no longer has to be recovered by an inverse theorem after decomposition; it is part of the domain from the beginning.
+
+That alone is enough reason to invest in the underlying structure before forcing another closure mechanism.
+
+---
+
+# What should be explored broadly
+
+I would organize the broad phase around four closely coupled subjects.
+
+## 1. Geometry of obstruction fibers
+
+For each (c\in G_a), study
+
+[
+\mathcal F_c
+:=
+{L\in\mathcal L_a:\Phi_H(L)=c}.
+]
+
+The important questions are not merely fiber sizes.
+
+* Are fibers connected under legal cover moves?
+* Are they convex in any lattice or interval sense?
+* How do meet and join move classes through identity (1)?
+* What are the minimal pairs in one class?
+* Which same-class exchanges are supported on one standard-word block or one seam?
+* Are legally indecomposable exchanges exactly indecomposable differences of order ideals?
+
+The E7 computation says there are many realized conformally indecomposable exchanges even though none is indecomposable in the ambient lattice.  The order-ideal model gives a natural place to define the correct notion of an atom.
+
+A particularly important object is a **minimal zero ideal**. Choose (L\ne0) with
+
+[
+\Phi_H(L)=0
+]
+
+minimal under the lattice order, possibly refined by primitive period and height. Every proper legal subideal then has nonzero class. That places the full-zero premise at the start of the argument rather than trying to strengthen a theorem valid for every legal bridge.
+
+This may be a more natural minimal-counterexample framework than height minimality alone.
+
+## 2. The vertical cap filtration
+
+The cap path should be studied as a filtration of one order ideal, rather than as a sequence of unrelated source vectors.
+
+The normalized vertical recurrence
+
+[
+d_k
+===
+
+2^{-1}d_{k-1}+[E_k]
+]
+
+and its canonical fundamental-domain form turn CTF-C1 into a constrained first-return problem. CTF-C1 and CTF-C2 remain the exact open vertical interfaces.
+
+The questions to investigate intrinsically are:
+
+* Which class paths can arise from a single legal ideal?
+* What distinguishes legal label sequences (E_0,\ldots,E_H) from arbitrary partitions of the temporal coordinates?
+* What is the topology of a cap path that repeats a nonzero state?
+* What does an injective cap path force geometrically in the ideal?
+* How do the positive ceiling transfers (C_k) distribute over the components of each horizontal slice?
+* Is there a conserved or submodular quantity on the full two-dimensional diagram, even though no rank exists along the post-height debt orbit?
+
+The collision-versus-injective dichotomy remains an especially good closure interface:
+
+[
+\begin{array}{ll}
+\text{cap-state collision}
+&\Longrightarrow
+\text{directed same-class sibling exchange},[1mm]
+\text{injective cap path}
+&\Longrightarrow
+\text{many distinct bounded states plus source-free gap equations}.
+\end{array}
+]
+
+That dichotomy is worth understanding in its own right before insisting that either branch immediately close.
+
+## 3. Standard-word and continued-fraction renormalization
+
+The cross-row structure is likely at least as important as the within-row state space.
+
+The larger-row experiments show that parent-child block composition is exact, while carry discrepancies are localized at a few seam phases and propagate inside causal cones. Translated seam differences agreed across all four tested blocks through the computed depth.
+
+The appropriate broad question is not “which motif repeats?” It is:
+
+> What is the smallest boundary state that makes the legal-profile lattice, its valuation, and its vertical cap dynamics compositional under standard-word concatenation?
+
+A strong theorem would have the form
+
+[
+\mathfrak S(UV)
+===============
+
+\mathfrak S(U)\star_{\mathrm{seam}}\mathfrak S(V),
+]
+
+where (\mathfrak S(W)) contains only bounded boundary information, and where all interior legal ideals have been summed, classified, or quotiented out.
+
+Possible outcomes are all useful:
+
+1. **Bounded seam state.**
+   The system is genuinely finite-state under Sturmian renormalization.
+
+2. **Controlled growing seam state.**
+   One identifies the exact invariant responsible for growth.
+
+3. **Finite family of primitive seam kernels.**
+   Every cross-row discrepancy is assembled from a small set of translated atoms.
+
+4. **No finite compression.**
+   A precise lower-bound invariant explains why; that itself would redirect closure efforts.
+
+The exact success of hierarchical replay and failure of flat replay strongly favor this direction.
+
+## 4. Legal exchange theory
+
+The right decomposition theory should be developed for differences of legal ideals, not for arbitrary lattice relations.
+
+An exchange
+
+[
+L\rightsquigarrow \widetilde L,
+\qquad
+\Phi_H(L)=\Phi_H(\widetilde L),
+]
+
+is represented by a signed symmetric difference of two order ideals. Its positive and negative cells are constrained by two compatible ideal boundaries. That is much stronger than an arbitrary conformal vector.
+
+The intrinsic questions are:
+
+* What are the primitive exchanges under interval or seam decomposition?
+* Can every exchange be split along a standard-word node unless it crosses one seam?
+* Does every seam-crossing exchange belong to a finite renormalized family?
+* Are cap-sibling exchanges special generators?
+* Is there a well-founded rank on finite exchange cones, even though there is no rank on the eventual debt cycle?
+
+This is where the legal inverse theorem should be rebuilt. Generic Graver theory can remain an arithmetic shadow, but the primary atoms should be **legal bicolored ideals** or **finite causal exchange cones**.
+
+---
+
+# What should remain focused
+
+Broad exploration should not be distributed equally over every structure.
+
+## Debt attractors: largely understood
+
+The ambient post-height debt state space should not receive much more exploratory effort. CTF-R6 already gives the exact recurrence and class rotation, and the finite experiments show periods controlled by large class orders.
+
+The useful unresolved part is:
+
+* legal reachability of attractor states;
+* the finite transient;
+* interactions between two legal sources;
+* how vertical cap layers enter the attractor.
+
+A larger literal debt atlas would mostly enumerate arithmetic already encoded by (\mathbb Z/D\mathbb Z).
+
+## Rooting: treat as gauge
+
+Indexed phase and physical rerooting transport the character by units.  Rooting should be implemented exactly but quotient out of the conceptual state whenever possible. It is unlikely to be the source of row closure.
+
+## Noncoprime branch: keep the current focused program
+
+The noncoprime branch has recently become much more scalar:
+
+* mechanical maximum principle;
+* fixed-lift reduction;
+* headroom smoothing;
+* row-only period and oscillation sieves.
+
+I would not reopen that branch broadly. Continue the focused scalar-map and row-level obstruction program there.
+
+The broad structural investment should be concentrated primarily in the coprime cap-tower branch.
+
+---
+
+# A useful research cadence
+
+I would use approximately a **two-to-one cadence**:
+
+* two structural packets developing the intrinsic system;
+* one closure-synthesis packet testing whether those structures now force CTF-C1, CTF-C2, or a weaker but genuine row theorem.
+
+This avoids both extremes:
+
+* repeatedly coercing immature mechanisms toward closure;
+* developing an indefinitely expanding theory with no pressure from the original problem.
+
+Every new structural direction should satisfy at least one of these conditions:
+
+1. It makes legality intrinsic rather than an after-the-fact filter.
+2. It composes under cap deletion, meet/join, or standard-word concatenation.
+3. It reduces the reachable state space by an exact quotient.
+4. It identifies a finite or recursively generated family of legal atoms.
+5. It turns the full-zero premise into a usable minimality condition.
+6. It produces a discriminator that is absent on generic legal profiles but mandatory for admissible ones.
+
+A direction should be deprioritized when it provides only:
+
+* exact reconstruction;
+* compression without selectivity;
+* another ambient relation decomposition;
+* a larger census of already classified arithmetic states;
+* a local inequality that does not use full-zero or same-bridge information.
+
+---
+
+# Suggested next sequence
+
+## Structural Packet A — Legal ideal and valuation theory
+
+Formalize:
+
+[
+\mathcal L_a
+\cong
+J(P_a),
+]
+
+where (J(P_a)) is the distributive lattice of ideals of the legality poset.
+
+Promote the exact valuation identities
+
+[
+\Phi_H(L\wedge M)+\Phi_H(L\vee M)
+=================================
+
+\Phi_H(L)+\Phi_H(M),
+]
+
+and
+
+[
+\Phi_H(L)
+=========
+
+## 2^H[\mathbf1]
+
+\sum_{(t,h)\in I(L)}2^{H-h}[e_t].
+]
+
+Then characterize:
+
+* join-irreducible ideals;
+* cover-edge character charges;
+* cap deletion as an operation on the ideal diagram;
+* phase/root transport of cell weights;
+* primitive-period action on ideals.
+
+This would give one canonical language encompassing cell edits, deletion diamonds, cap layers, and obstruction classes.
+
+## Structural Packet B — Fiber topology and legal atoms
+
+On the already complete rows, compute structural properties rather than larger counts:
+
+* connected components of same-class fibers;
+* minimal exchange cones;
+* whether exchanges split at standard-word seams;
+* meet/join class behavior;
+* relation between cap-state collisions and neutral deletion edges;
+* join-irreducible support of the thirteen row-minimum-support exchanges.
+
+Because full-zero profiles are absent on the small rows, also study projections modulo prime powers (p^e\mid D). This gives nontrivial zero fibers without pretending they are full admissible towers. The question is which quotient-zero ideals fail to lift and what invariant blocks the lift.
+
+## Structural Packet C — Standard-word gluing
+
+Derive parent-child formulas for:
+
+* the legality poset;
+* the cell-weight valuation;
+* the vertical cap state;
+* positive ceiling debt;
+* exchange-cone support.
+
+The central target should be a seam-state theorem:
+
+[
+\text{child summary}
+====================
+
+\text{left summary}
+\star
+\text{right summary}
+\star
+\text{bounded seam correction}.
+]
+
+The existing ((65,41)) and ((100,63)) data are enough to design this without a large new search.
+
+## Closure synthesis
+
+Return to a minimal zero ideal and split:
+
+1. **Repeated cap state:** obtain the structured sibling exchange and attempt seam or ideal decomposition.
+2. **Injective cap path:** select a controlled-component level and apply the positive source-free gap equations and two-sided CRT constraints.
+3. **Renormalized seam atom:** classify the remaining indecomposable boundary kernel and attack its scalar character arithmetically.
+
+---
+
+# Overall judgment
+
+I would currently bias the work toward structural exploration, perhaps roughly **two-thirds structural and one-third direct closure pressure**.
+
+The strongest reason is not simply that the state space is interesting. It is that the right intrinsic object has only recently become visible. The raw state space is enormous, but the evidence indicates that it has:
+
+* a finite distributive legality geometry;
+* a cyclic arithmetic valuation;
+* a vertical cap filtration;
+* a positive conservation-law lift;
+* an (S)-adic or standard-word renormalization;
+* seam-local rather than arbitrary cross-row defects.
+
+A clean closure theorem may well be a corollary of a more natural result about this coupled system—for example:
+
+> A nonempty primitive weighted ideal cannot attain the baseline cokernel value while its proper top filtration avoids zero.
+
+That statement is essentially CTF-C1/CTF-C2, but it is posed in a setting where legality, decomposition, and recursion are intrinsic rather than added as repair conditions.
+
+So my recommendation is:
+
+> **Study the constrained state space broadly; study the ambient state space minimally; and keep closure attached as a recurring test rather than the immediate organizing principle.**
+
+That is more likely to expose the clean invariant than another attempt to force a local peel, a universal interval radius, or a finite motif dictionary.

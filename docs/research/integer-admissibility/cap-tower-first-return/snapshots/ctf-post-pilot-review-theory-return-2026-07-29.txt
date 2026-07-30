@@ -1,0 +1,1022 @@
+# Main assessment
+
+The review points to a substantially cleaner architecture than “find recurring motifs in the debt traces.”
+
+The most important fact is that the post-height debt dynamics is **completely determined by the cyclic cokernel**. After a finite transient, it is not a contracting dynamical system and does not contain additional legal-bridge information: it is multiplication by (2^{-1}) on (\mathbb Z/D\mathbb Z), written in a canonical bounded fundamental domain. This fully explains the vector periods, the class-shadow periods, the seven observed cycles, and same-class coalescence. The recurrence and class rotation are already proved in CTF-R6, while CTF-R7 proves eventual coalescence of same-class sources.
+
+That shifts the hard closure problem to two places:
+
+1. the **finite transient** by which legal sources enter their common class orbit;
+2. the **vertical cap-class path** by which successive legal cap layers combine to give the zero class.
+
+The second admits a new scale-uniform, positivity-preserving formulation that appears more promising than CTF-R5’s local excursion contraction.
+
+---
+
+# 1. Canonical fundamental-domain theorem for debt renormalization
+
+Let
+
+[
+A=\mathsf A_a^{\mathrm{br}},
+\qquad
+G_A:=\mathbb Z^u/A\mathbb Z^u.
+]
+
+The bridge Smith form gives
+
+[
+G_A\cong \mathbb Z/D\mathbb Z.
+]
+
+The packet establishes the corresponding cyclic character criterion.
+
+Define the half-open negative fundamental domain
+
+[
+\mathcal F_A^-
+:=
+\left{
+q\in\mathbb Z^u:
+A^{-1}q\in(-1,0]^u
+\right}.
+]
+
+## Proposed CTF-R12 — Canonical debt attractor
+
+There is a unique section
+
+[
+\sigma_A:G_A\longrightarrow\mathcal F_A^-
+]
+
+such that
+
+[
+[\sigma_A(c)]=c.
+]
+
+Moreover, for
+
+[
+\operatorname{Step}(q)
+:=
+\frac{q-A[q]_2}{2},
+]
+
+one has
+
+[
+\boxed{
+\operatorname{Step}(\sigma_A(c))
+================================
+
+\sigma_A(2^{-1}c).
+}
+\tag{1.1}
+]
+
+### Proof
+
+For (q\in\mathbb Z^u), put (x=A^{-1}q). There is a unique (z\in\mathbb Z^u) such that
+
+[
+x-z\in(-1,0]^u.
+]
+
+Then (q-Az) is the unique representative of ([q]) in (\mathcal F_A^-).
+
+Now take (q=\sigma_A(c)), write (x=A^{-1}q\in(-1,0]^u), and let (b=[q]_2\in{0,1}^u). Since (A\equiv I\pmod2),
+
+[
+q-Ab\in2\mathbb Z^u.
+]
+
+Also,
+
+[
+A^{-1}\operatorname{Step}(q)
+============================
+
+\frac{x-b}{2}.
+]
+
+Coordinatewise,
+
+[
+x_t\in(-1,0],\quad b_t=0
+\Longrightarrow
+\frac{x_t-b_t}{2}\in\left(-\frac12,0\right],
+]
+
+and
+
+[
+x_t\in(-1,0],\quad b_t=1
+\Longrightarrow
+\frac{x_t-b_t}{2}\in\left(-1,-\frac12\right].
+]
+
+Thus (\operatorname{Step}(q)\in\mathcal F_A^-), and its class is (2^{-1}c). Uniqueness proves (1.1). ∎
+
+## Eventual identification of every debt orbit
+
+Let
+
+[
+y=A^{-1}v\in\mathbb Q_{>0}^u
+]
+
+and let (P_B,Q_B) be the CTF-R6 modular digits and debts. Then
+
+[
+\boxed{
+Q_B=\sigma_A!\left(2^{-B}[v]\right)
+}
+\tag{1.2}
+]
+
+for all sufficiently large (B).
+
+To see this, write each coordinate as (y_t=N_t/D) with (N_t>0). Once (2^B>\max_tN_t), the canonical residue (P_{B,t}) satisfies:
+
+* (P_{B,t}=y_t) when (y_t\in\mathbb Z);
+* (P_{B,t}>y_t) when (y_t\notin\mathbb Z).
+
+Therefore
+
+[
+A^{-1}Q_B
+=========
+
+\frac{y-P_B}{2^B}
+\in(-1,0]^u,
+]
+
+and the class identity in CTF-R6 gives (1.2).
+
+This sharpens the post-height bound. On the eventual attractor,
+
+[
+q_t=2^{a_t+1}x_{t+1}-3x_t,
+\qquad
+x\in(-1,0]^u,
+]
+
+so
+
+[
+\boxed{
+a_t=0
+\Longrightarrow
+q_t\in{-1,0,1,2},
+}
+]
+
+and
+
+[
+\boxed{
+a_t=1
+\Longrightarrow
+q_t\in{-3,-2,-1,0,1,2}.
+}
+\tag{1.3}
+]
+
+Thus the value (+3), allowed by the general post-height estimate, is transient and cannot occur on the canonical attractor. The broader bounds and the terminating zero basin are proved in CTF-R6.
+
+---
+
+# 2. Exact classification of all debt cycles
+
+Let (c\in G_A) have additive order (m\mid D). Since the attractor map is multiplication by (2^{-1}),
+
+[
+\sigma_A(c)
+\mapsto
+\sigma_A(2^{-1}c)
+\mapsto
+\sigma_A(2^{-2}c)
+\mapsto\cdots.
+]
+
+Its exact period is
+
+[
+\boxed{
+\operatorname{per}(c)=\operatorname{ord}_m(2).
+}
+\tag{2.1}
+]
+
+Consequently, the attractor decomposes as
+
+[
+\boxed{
+\mathcal F_A^-
+==============
+
+\bigsqcup_{m\mid D}
+\frac{\varphi(m)}{\operatorname{ord}_m(2)}
+\text{ cycles of length }
+\operatorname{ord}_m(2).
+}
+\tag{2.2}
+]
+
+The (m=1) component is the fixed point (0).
+
+This explains all seven cycles in CTF-E8 exactly:
+
+[
+\begin{array}{c|c|c|c}
+(n,u)&D&\operatorname{ord}_D(2)&\text{cycles}\ \hline
+(5,3)&5&4&1+4/4=2\
+(7,4)&47&23&1+46/23=3\
+(8,5)&13&12&1+12/12=2
+\end{array}
+]
+
+giving
+
+[
+2+3+2=7
+]
+
+vector cycles, exactly as observed. The equality of vector period and class period in all three rows is therefore a theorem, not empirical regularity.
+
+## Consequences
+
+First, a complete exact debt atlas has (D) canonical states. Long class-shadow periods are unavoidable arithmetic structure, not a failure to find a good motif dictionary. The large projected atlas sizes and periods above (10^5) are manifestations of this fact.
+
+Second:
+
+[
+\boxed{
+\operatorname{Step}\big|_{\mathcal F_A^-}
+\text{ is a permutation.}
+}
+]
+
+Hence there is no well-founded rank that strictly decreases along every nonzero post-transient debt step. This gives a definitive reason that a CTF-R5 descent cannot be obtained merely by iterating the debt renormalization.
+
+The only closure information in the scale orbit is:
+
+* whether the class is zero;
+* the finite transient before the canonical class cycle is reached.
+
+---
+
+# 3. Same-class exchanges are finite space–scale cones
+
+Suppose
+
+[
+\widetilde y-y=z\in\mathbb Z^u,
+]
+
+so (v) and (\widetilde v) belong to the same obstruction class. CTF-R7 gives a scale (B_0) after which
+
+[
+\Delta Q_B=0,\qquad
+\Delta b_B=0,\qquad
+\Delta P_B=z.
+]
+
+Since
+
+[
+P_B=\sum_{j=0}^{B-1}2^jb_j,
+]
+
+we obtain the exact finite signed-digit expansion
+
+[
+\boxed{
+z
+=
+
+\sum_{j=0}^{B_0-1}
+2^j\bigl(\widetilde b_j-b_j\bigr),
+\qquad
+\widetilde b_j-b_j\in{-1,0,1}^u.
+}
+\tag{3.1}
+]
+
+This is a complete scale-transient code for the exchange.
+
+The causal-support theorem adds spatial geometry. If
+
+[
+S=\operatorname{supp}(\Delta Q_0),
+]
+
+then
+
+[
+\operatorname{supp}(\Delta Q_B)
+\subseteq
+S\cup(S-1)\cup\cdots\cup(S-B),
+]
+
+and
+
+[
+\operatorname{supp}(\Delta b_B)
+\subseteq
+\operatorname{supp}(\Delta Q_B).
+\tag{3.2}
+]
+
+Thus every same-class exchange is a finite **backward light cone in space–scale coordinates**. The support propagation premise is CTF-R6’s causal-support result.
+
+This reorganizes CTF-E7:
+
+* ambient lattice conformal indecomposability is always absent;
+* legal realized indecomposability remains common.
+
+The (6{,}339) realized conformally indecomposable exchanges are therefore not arithmetic atoms of the cokernel. They are atoms of the constrained light-cone language produced by legality and rooting.
+
+A meaningful well-founded rank may consequently exist for an **exchange**, even though none exists for the post-transient debt orbit. A natural candidate is
+
+[
+\mathfrak R_{\mathrm{ex}}
+=========================
+
+\left(
+B_{\mathrm{coal}},
+\operatorname{span}_{\mathrm{std}}(\Delta Q),
+\sum_B|\operatorname{supp}\Delta Q_B|,
+|z|_1
+\right),
+\tag{3.3}
+]
+
+ordered lexicographically, where (\operatorname{span}_{\mathrm{std}}) is measured in the standard-word factorization tree. A legal inverse theorem should attempt to split these finite cones, not arbitrary Graver vectors.
+
+---
+
+# 4. A scale-uniform vertical cap automaton
+
+The strongest closure-facing reorganization comes from normalizing the cap classes themselves.
+
+Let
+
+[
+E_k:=\mathbf1_{{H-L=k}},
+\qquad
+\ell_k:=2^kE_k,
+]
+
+and
+
+[
+V_k:=\operatorname{Cap}_k(L)
+============================
+
+\sum_{r=0}^k\ell_r.
+]
+
+The (E_k) are disjoint and partition the temporal coordinates. The packet defines these caps and proves that a minimal-height admissible bridge has no proper zero cap.
+
+Put
+
+[
+c_k:=[V_k]\in G_A,
+\qquad
+d_k:=2^{-k}c_k.
+]
+
+Since
+
+[
+V_k=V_{k-1}+2^kE_k,
+]
+
+one has the exact scale-free recurrence
+
+[
+\boxed{
+d_k
+===
+
+2^{-1}d_{k-1}+[E_k],
+\qquad
+d_{-1}=0.
+}
+\tag{4.1}
+]
+
+The powers (2^k) have disappeared.
+
+Now define the canonical bounded state
+
+[
+q_k:=\sigma_A(d_k)\in\mathcal F_A^-.
+]
+
+Let
+
+[
+s_k:=\sigma_A([E_k]).
+]
+
+Using the fundamental-domain addition carry, there is a unique
+
+[
+\varepsilon_k\in{0,1}^u
+]
+
+such that
+
+[
+\boxed{
+q_k
+===
+
+\operatorname{Step}(q_{k-1})
++
+s_k
++
+A\varepsilon_k.
+}
+\tag{4.2}
+]
+
+Coordinatewise, (\varepsilon_{k,t}=1) exactly when the two negative fundamental-domain coordinates cross the wall (-1).
+
+## Exact interpretation of CTF-C1
+
+A full admissible cap tower satisfies
+
+[
+q_H=0.
+]
+
+Cap-primitivity says
+
+[
+q_k\ne0
+\qquad
+(0\le k<H).
+]
+
+Therefore CTF-C1 is equivalent to excluding a first-return path
+
+[
+\boxed{
+0=q_{-1}\longrightarrow q_0\longrightarrow\cdots
+\longrightarrow q_{H-1}\longrightarrow q_H=0
+}
+\tag{4.3}
+]
+
+in the bounded automaton (4.2), where the labels (E_k) come from one legal bridge.
+
+The bridge can be recovered from its level coloring
+
+[
+k_t:=H-L_t,
+\qquad
+E_k(t)=\mathbf1_{{k_t=k}},
+]
+
+and legality becomes the local constraint
+
+[
+\boxed{
+k_{t+1}\ge k_t-a_t.
+}
+\tag{4.4}
+]
+
+Thus (4.1)–(4.4) preserve:
+
+* the exact obstruction class;
+* every cap layer;
+* fixed-clock bridge legality;
+* the same bridge;
+* cap-primitivity;
+* the full zero condition.
+
+This is the scale-uniform finite-alphabet object that CTF-R5 was seeking. It is not itself a descent, but it removes the artificial scale variable (B) and isolates the genuine first-return problem.
+
+---
+
+# 5. A positivity-preserving lift of the cap automaton
+
+There is a second representation with an important advantage: every transfer vector is nonnegative.
+
+Set
+
+[
+Y_k:=A^{-1}V_k,
+\qquad
+Y_{-1}:=0,
+]
+
+and take coordinatewise ceilings
+
+[
+W_k:=\lceil Y_k\rceil.
+]
+
+Because (A^{-1}) has positive Green entries and (V_k) increases coordinatewise,
+
+[
+W_k-W_{k-1}\in\mathbb Z_{\ge0}^u.
+]
+
+Define
+
+[
+C_k:=W_k-W_{k-1}\in\mathbb Z_{\ge0}^u,
+]
+
+and the bounded ceiling debt
+
+[
+R_k:=AW_k-V_k.
+]
+
+Then
+
+[
+A^{-1}R_k=W_k-Y_k\in[0,1)^u.
+]
+
+Thus
+
+[
+R_k\in\mathcal F_A^+
+:=
+{q\in\mathbb Z^u:A^{-1}q\in[0,1)^u}
+===================================
+
+-\mathcal F_A^-.
+]
+
+The exact transition is
+
+[
+\boxed{
+\ell_k
+======
+
+AC_k+R_{k-1}-R_k.
+}
+\tag{5.1}
+]
+
+Also,
+
+[
+\boxed{
+\sum_{k=0}^HC_k=\eta.
+}
+\tag{5.2}
+]
+
+For a bridge row with (a_t\in{0,1}), the ceiling-debt alphabet is
+
+[
+a_t=0
+\Longrightarrow
+R_{k,t}\in{-2,-1,0,1},
+]
+
+[
+a_t=1
+\Longrightarrow
+R_{k,t}\in{-2,-1,0,1,2,3}.
+\tag{5.3}
+]
+
+Moreover,
+
+[
+R_k=0
+\iff
+Y_k\in\mathbb Z^u
+\iff
+[V_k]=0.
+]
+
+Hence a cap-primitive admissible tower gives
+
+[
+R_{-1}=R_H=0,
+\qquad
+R_k\ne0
+\quad(0\le k<H).
+\tag{5.4}
+]
+
+This is a bounded-state first-return circuit with an actual nonnegative integral transfer (C_k) at every level. Unlike a local CTF-R5 excursion peel, it does not manufacture a negative entrance debt.
+
+---
+
+# 6. Vertical source-free gap equations
+
+The positivity lift gives a new interval system.
+
+For a temporal interval (I=[s,t)), put
+
+[
+\mathcal H_{k,I}:=\Theta_I(R_k).
+]
+
+Applying interval contraction to (5.1) yields
+
+[
+\boxed{
+\Theta_I(\ell_k)
+================
+
+A_IC_{k,t}-B_IC_{k,s}
++
+\mathcal H_{k-1,I}-\mathcal H_{k,I}.
+}
+\tag{6.1}
+]
+
+Since (A^{-1}R_k\in[0,1)^u),
+
+[
+\boxed{
+-B_I<\mathcal H_{k,I}<A_I.
+}
+\tag{6.2}
+]
+
+If (I) contains no coordinate of the level set (E_k), then
+
+[
+\Theta_I(\ell_k)=0,
+]
+
+and therefore
+
+[
+\boxed{
+A_IC_{k,t}-B_IC_{k,s}
+=====================
+
+\mathcal H_{k,I}-\mathcal H_{k-1,I}.
+}
+\tag{6.3}
+]
+
+The right side belongs to the fixed window
+
+[
+-(A_I+B_I)
+<
+\mathcal H_{k,I}-\mathcal H_{k-1,I}
+<
+A_I+B_I.
+\tag{6.4}
+]
+
+Equation (6.3) gives the exact congruences
+
+[
+\boxed{
+B_IC_{k,s}
+\equiv
+-\bigl(\mathcal H_{k,I}-\mathcal H_{k-1,I}\bigr)
+\pmod{A_I},
+}
+\tag{6.5}
+]
+
+[
+\boxed{
+A_IC_{k,t}
+\equiv
+\mathcal H_{k,I}-\mathcal H_{k-1,I}
+\pmod{B_I}.
+}
+\tag{6.6}
+]
+
+This is a vertical analogue of CTF-R3a, but with three improvements:
+
+1. (C_k) is genuinely nonnegative and integral.
+2. The correction is uniformly bounded in canonical fundamental windows.
+3. The interval is guaranteed to come from the same legal bridge and one actual cap level.
+
+The common-refinement and adjacent-congruence calculus already establishes the corresponding horizontal identities.
+
+This appears to be the strongest immediate route toward closure:
+
+> Select a cap level or superlevel boundary with controlled component count; apply (6.3) on its source-free gaps; combine the resulting two-sided CRT windows with the complementary intervals and positivity of (C_k).
+
+The existing coarea ledger guarantees controlled cap-component complexity,
+
+[
+\sum_h\operatorname{comp}_{\mathrm{temp}}(h)\le z,
+\qquad
+m+H\le z+1,
+]
+
+so the vertical gap equations and the coarea theorem are naturally matched.
+
+---
+
+# 7. Repeated cap states force a strict legal sibling exchange
+
+The vertical class path also gives an exact bridge to CTF-E7’s same-class exchanges.
+
+Suppose
+
+[
+0\le i<j<H,
+\qquad
+[V_i]=[V_j].
+]
+
+Then
+
+[
+Z:=A^{-1}(V_j-V_i)\in\mathbb Z_{>0}^u.
+]
+
+Because every term of (V_j-V_i) is divisible by (2), and (A\equiv I\pmod2),
+
+[
+Z\in2\mathbb Z_{>0}^u.
+]
+
+For each (k<H), delete the superlevel corresponding to (\operatorname{Cap}_k). Its source and response are
+
+[
+v_k^-=\frac{v+V_k}{2},
+\qquad
+y_k^-=\frac{\eta+Y_k}{2},
+]
+
+by the rational cap-deletion formula.
+
+The two deletion children associated with (i) and (j) then satisfy
+
+[
+[v_i^-]=[v_j^-],
+]
+
+and
+
+[
+\boxed{
+y_j^- - y_i^-
+=============
+
+\frac Z2
+\in\mathbb Z_{>0}^u.
+}
+\tag{7.1}
+]
+
+Thus:
+
+[
+\boxed{
+\text{a repeated nonzero cap class produces two legal height-}(H-1)
+\text{ siblings in the same class, with strict coordinatewise response order.}
+}
+\tag{7.2}
+]
+
+This gives a useful dichotomy for a cap-primitive candidate:
+
+1. the proper cap classes are all distinct; or
+2. the candidate produces a highly structured directed same-class exchange between sibling deletions.
+
+The second branch is much more constrained than a generic E7 exchange: its source difference is exactly
+
+[
+\frac12(V_j-V_i),
+]
+
+supported on a consecutive band of cap levels.
+
+This is a plausible place for a legality-preserving exchange descent. The descent object would be the finite exchange cone from Section 3, not a single CTF-R5 excursion.
+
+---
+
+# 8. Canonical rooting should be quotiented out
+
+CTF-R8 and CTF-R8a show that indexed rotation and physical rerooting multiply the source character by a unit modulo (D). Therefore they preserve:
+
+[
+[q]=0,
+\qquad
+[q]\ne0,
+\qquad
+\operatorname{ord}([q]).
+]
+
+The exact transport formulas are proved in CTF-R8–R8a.
+
+Consequently, CTF-C1 and CTF-C2 should be studied on a convenient fixed clock or a convenient standard-word seam. Canonical physical rooting can be restored afterward.
+
+This changes the interpretation of CTF-E13–E14:
+
+* source-only cap and normalized-cell transitions transferred exactly;
+* flat rooted transitions all remained residual;
+* the hierarchical prefix-extrema representation reconstructed them exactly, but most target digests were new.
+
+That is evidence that physical rooting is a global gauge computation, not that the obstruction itself requires full-width motifs.
+
+The prefix-extrema monoid is therefore useful as an exact implementation of the gauge, but a closure proof should not carry rooted motif identities as its main invariant.
+
+---
+
+# 9. Standard-word genealogy becomes a boundary recursion
+
+For a concatenation (I=J_1J_2), the common-refinement formula gives
+
+[
+\boxed{
+\Theta_I(q)
+===========
+
+B_{J_2}\Theta_{J_1}(q)
++
+A_{J_1}\Theta_{J_2}(q).
+}
+\tag{9.1}
+]
+
+Meanwhile CTF-R7a gives, for either block,
+
+[
+\boxed{
+2\Theta_J(Q_{B+1})
+==================
+
+## \Theta_J(Q_B)
+
+A_Jb_{B,\mathrm{end}}
++
+B_Jb_{B,\mathrm{start}}.
+}
+\tag{9.2}
+]
+
+Thus a block’s debt evolution depends on:
+
+* its initial contracted holonomy;
+* the two boundary bit streams.
+
+Its interior disappears from the scale recurrence.
+
+This is the exact “holographic” principle suggested by the larger-row genealogy. The child summaries reconstructed exactly from parent blocks, while the nonzero carry residuals were confined to three local phases and their translated difference vectors were identical through depth (8).
+
+The causal-support theorem explains why translated seam kernels persist until their backward light cones meet another seam. The next genealogical object should therefore be a **seam impulse kernel**, not a dictionary of complete row traces.
+
+A standard-word proof can recursively store at each node:
+
+[
+(A_I,B_I,\Theta_I,\text{two boundary digit streams},
+\text{prefix-extrema summary}),
+]
+
+and compose these fields associatively. This is consistent with the exact hierarchical replay and avoids the frozen flat-dictionary failure.
+
+---
+
+# 10. What the computation has effectively ruled out
+
+Three approaches should now be deprioritized.
+
+## Full debt-state atlases
+
+The attractor has exactly (D) states, with cycle lengths dictated by (\operatorname{ord}_m(2)). Large periods and poor literal-atlas resource scaling are mathematically unavoidable.
+
+## Flat rooted motif dictionaries
+
+Physical rerooting is global but unit-equivariant. Its exact hierarchical compressibility does not imply a finite transferable motif alphabet.
+
+## Ambient Graver decomposition
+
+Every E7 exchange was decomposable in the unrestricted ambient lattice, while thousands were indecomposable in the realized legal category. The remaining problem is precisely the legal inverse theorem already identified in the packet: interval legality, endpoint order, cap normalization, and bridge realizability are not preserved by ordinary lattice decomposition.
+
+---
+
+# 11. Strongest next theorem target
+
+The best target now appears to be the following two-branch result.
+
+## Vertical gap-or-exchange theorem
+
+For every cap-primitive legal zero-class tower, one of the following holds:
+
+### A. Cap-state collision
+
+There exist (0\le i<j<H) with
+
+[
+[V_i]=[V_j].
+]
+
+Then the two corresponding deletion children give the strict directed sibling exchange (7.1). Prove that its finite light cone admits a legal decomposition lowering
+
+[
+\mathfrak R_{\mathrm{ex}}
+=========================
+
+\left(
+B_{\mathrm{coal}},
+\operatorname{standard\mbox{-}tree\ span},
+\text{cone volume},
+|Z|_1
+\right).
+]
+
+### B. Injective cap path
+
+All proper cap states are distinct. Use a level with controlled component geometry and apply the source-free equations
+
+[
+A_IC_{k,t}-B_IC_{k,s}
+=====================
+
+\mathcal H_{k,I}-\mathcal H_{k-1,I}
+]
+
+on its gaps. Prove that some proper two-sided interval/CRT window is incompatible with:
+
+[
+C_k\ge0,
+\qquad
+R_{k-1},R_k\in\mathcal F_A^+,
+\qquad
+\sum_kC_k=\eta,
+]
+
+and the complementary same-bridge interval.
+
+This target preserves all of the structures that defeated the local CTF-R5 contraction:
+
+* positivity;
+* cap layering;
+* fixed-clock legality;
+* same-bridge realization;
+* exact obstruction class;
+* finite-scale carry data.
+
+---
+
+# 12. Focused computation that would clarify the proof
+
+The most informative next computations are small reorganizations of existing data, rather than larger enumerations.
+
+1. **Recode the 13 row-minimum-support E7 exchanges as transient cones.** Record
+
+   [
+   B_{\mathrm{coal}},
+   \quad
+   (\Delta Q_B,\Delta b_B)*{B<B*{\mathrm{coal}}},
+   \quad
+   \text{standard-tree node first containing the cone}.
+   ]
+
+   Test whether every one either splits at a standard seam or belongs to a short list of genuine seam atoms.
+
+2. **Identify cap-state collisions in the existing deletion graphs.** For every profile already in CTF-E10, compute
+
+   [
+   [V_0],\ldots,[V_{H-1}]
+   ]
+
+   and determine whether neutral deletion relations are exactly instances of the sibling mechanism (7.2).
+
+3. **Build the vertical gap records.** For each existing cap level and each source-free temporal gap, store only
+
+   [
+   (A_I,B_I,
+   \mathcal H_{k-1,I},
+   \mathcal H_{k,I},
+   C_{k,s},
+   C_{k,t}).
+   ]
+
+   Determine the smallest proper standard-tree node at which the CRT pair fails. This is the vertical analogue of the successful low-height interval-hull hierarchy.
+
+4. **Resolve the larger-row seam residuals into impulse kernels.** Check whether the first mismatch depths (1,4,7) are exactly the activation depths of three initial seam defects, and extend only until their causal cones first interact. The translated equality through (B=8) should then become a short induction rather than an empirical pattern.
+
+5. **Check the exceptional factors on ((65,41)).** A small calculation gives
+
+   [
+   2^{65}-3^{41}
+   =============
+
+   19\cdot29\cdot17021\cdot44835377399.
+   ]
+
+   The two exceptional class orders (D/29) and (D/19) lose exactly the small factors (29) and (19) appearing in the standard parent data. The relevant test is whether these factors divide a local seam character or parent cross-determinant. This is suggestive, but not yet enough to claim a general parent-factor law.
+
+The principal new theorem to promote immediately is CTF-R12, the canonical fundamental-domain classification. The principal new closure object is the vertical cap automaton (4.1)–(4.4), with its positive ceiling lift (5.1) and source-free interval equations (6.3)–(6.6). These sharpen the obstruction into a legality-preserving first-return problem without relying on a false local contraction principle.

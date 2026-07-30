@@ -708,6 +708,61 @@ Source:
   congruences require an integral response and do not by themselves
   establish CTF-R2 pins or a proper block CRT window.
 
+- **Exact rooted unit-cell prefix-extrema decoder (CTF-R11).** — *Proved for
+  accepted normalized unit edits on a fixed coprime lower-mechanical clock
+  in the binary strip.* The source rooted gap, inverse phase, and edit
+  phase/sign determine the normalized and canonically rooted target gaps,
+  levels, phase, height, and complete top mask. A constant-dimensional
+  associative prefix-extrema summary supports two-leaf persistent updates
+  and the root query in $O(\log u)$ after $O(u)$ build/storage, while explicit
+  target levels and top output remain $O(u)$ and row-global. This is a
+  hierarchical decoder, not a flat motif, compression theorem, or stable
+  cross-row grammar.
+
+- **Canonical debt representatives and exact cycle classification
+  (CTF-R12).** — *Proved for odd-determinant division with the stated
+  canonical-bridge specializations.* The half-open negative inverse-coordinate
+  domain contains one representative of every cokernel class, and the debt
+  step there is conjugate to multiplication by $2^{-1}$. Every positive
+  rational-response debt orbit eventually enters that domain, where its
+  vector and class periods agree exactly; on the cyclic bridge cokernel, the
+  classes of additive order $m$ form
+  $\varphi(m)/\operatorname{ord}_m(2)$ cycles of length
+  $\operatorname{ord}_m(2)$. The restricted step is a permutation, not a
+  descent.
+
+- **Finite space--scale code for same-class exchanges (CTF-R12a).** —
+  *Proved for CTF-R7 positive class-neutral pairs on one fixed indexed row.*
+  Before finite coalescence, the integral response difference is the exact
+  finite signed binary-digit sum of the emitted-bit differences. Its debt and
+  bit support lies in the iterated backward causal cone of the initial source
+  difference. No legal splitting theorem follows.
+
+- **Legal-profile lattice and cokernel valuation (CTF-R13).** — *Proved for
+  endpoint-displayed normalized profiles on one fixed binary bridge clock.*
+  Legal profiles form a finite distributive lattice, canonically realized as
+  order ideals of the legality poset. Fixed-height homogenized source class
+  is a group-valued lattice valuation, and obstruction zero is exactly a
+  weighted order-ideal equation in the bridge cokernel. Fiber connectivity
+  or generation by legal atoms is not asserted.
+
+- **Scale-free vertical cap calculus and positive transfer lift (CTF-R14).**
+  — *Proved for normalized legal profiles on a fixed positive-determinant
+  binary indexed row, with integral terminal claims on the positive integral
+  sheet.* Normalized cap classes obey a scale-free affine recurrence in the
+  cyclic cokernel and a bounded canonical-representative update. Coordinate
+  ceilings of the positive cap responses give nonnegative integral transfer,
+  bounded ceiling debt, exact telescoping, and source-free interval equations
+  with two-sided congruences. The calculus reformulates cap-primitivity but
+  does not exclude it.
+
+- **Raw cap-class collision gives a strict sibling exchange (CTF-R14a).** —
+  *Proved for proper cap deletions on the CTF-R14 row.* Equal raw classes of
+  two proper caps produce legal height-$(H-1)$ deletion siblings in the same
+  obstruction class whose rational responses differ by a strictly positive
+  integral vector. This does not supply a legality-preserving exchange
+  decomposition.
+
 ### 1.3 AB minimax
 
 Source: [`ab-minimax-results.md`](ab-minimax/ab-minimax-results.md).
