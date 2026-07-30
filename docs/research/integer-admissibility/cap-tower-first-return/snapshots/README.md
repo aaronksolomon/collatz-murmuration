@@ -1,7 +1,7 @@
 # Cap-Tower First-Return Theory Snapshots
 
 Status: byte-exact provenance register  
-Captured: 2026-07-27 through 2026-07-29
+Captured: 2026-07-27 through 2026-07-30
 
 These files are byte-exact copies of theory-agent responses supplied by the
 user. Formatting damage and unaudited claims are intentionally retained.
@@ -15,6 +15,7 @@ Checksum agreement proves source fidelity only.
 | CTF-R5 rigidity and proposed decorated exchange | [`ctf-r5-rigidity-theory-return-2026-07-28.txt`](./ctf-r5-rigidity-theory-return-2026-07-28.txt) | 16,314 | 911 | `a20b19408bd7bb8777701cfd81f84e61325a207365db0d586006cb2709216cf3` |
 | Post-pilot computation review and closure reorganization | [`ctf-post-pilot-review-theory-return-2026-07-29.txt`](./ctf-post-pilot-review-theory-return-2026-07-29.txt) | 21,143 | 1,022 | `1a984e929b409a91bff195ac141f2b7b28764d5a21c18c8cf66bad894bcc84ca` |
 | Structural-phase follow-up and closure cadence | [`ctf-structural-phase-followup-theory-return-2026-07-29.txt`](./ctf-structural-phase-followup-theory-return-2026-07-29.txt) | 17,884 | 554 | `75d19c20fe495a8e27388f42ce19e325dcce24d86e1aa2bcc4809e31383c2dd0` |
+| Closure incidence, Green order, and charged-recursion synthesis | [`ctf-closure-theory-return-2026-07-30.txt`](./ctf-closure-theory-return-2026-07-30.txt) | 19,361 | 687 | `f870c1130ad0800de139e697dd0720d94d85e358c7418106ba54aa70da6b22a2` |
 
 Any repaired transcription or promoted theorem must be recorded separately
 and linked back to this snapshot.

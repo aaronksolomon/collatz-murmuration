@@ -3844,6 +3844,209 @@ condition (CTF-R13b.8) must remain explicit. Ideal minimality does not imply
 height minimality, uniqueness, exchange indecomposability, or a
 root-independent order across arbitrary phase presentations.
 
+### CTF-R13c. Rational-Catalan cardinality and legal-language entropy
+
+**Status:** Proved from CRF-R6--CRF-R6a and Stirling's formula. The
+positive-denominator comparison additionally imports the explicit
+two-logarithm bound CC-R11.
+
+Let $u,z\ge1$ with $z\le u$, put $n=u+z$, assume $\gcd(u,z)=1$, and define
+the mechanical increment word
+
+```math
+a_t
+=
+\left\lfloor\frac{(t+1)z}{u}\right\rfloor
+-
+\left\lfloor\frac{tz}{u}\right\rfloor.
+```
+
+The legal-profile lattice from CTF-R13 has exact cardinality
+
+```math
+\boxed{
+\#\operatorname{Legal}(a)
+=
+\frac1u\binom{n-1}{u-1}
+=
+\frac1n\binom nu.}
+\tag{CTF-R13c.1}
+```
+
+This count includes the zero profile. Hence, with
+$\operatorname{Legal}_{>0}(a):=\operatorname{Legal}(a)\setminus\{0\}$,
+
+```math
+\#\operatorname{Legal}_{>0}(a)
+=
+\frac1n\binom nu-1.
+\tag{CTF-R13c.2}
+```
+
+For the asymptotic statement, consider any sequence of such coprime rows
+with $n\to\infty$, put $\theta_n:=u/n$, and assume
+$\epsilon_{\mathrm{dens}}\le\theta_n\le1-\epsilon_{\mathrm{dens}}$ for
+some fixed $\epsilon_{\mathrm{dens}}>0$. Define the theorem-local
+binary-entropy function
+
+```math
+\operatorname{Ent}_2(\theta)
+:=
+-\theta\log_2\theta
+-(1-\theta)\log_2(1-\theta).
+```
+
+Uniform Stirling asymptotics give
+
+```math
+\boxed{
+\log_2\#\operatorname{Legal}(a)
+=
+n\operatorname{Ent}_2(\theta_n)
+-\frac32\log_2n
+-\frac12\log_2\!\bigl(2\pi\theta_n(1-\theta_n)\bigr)
++O_{\epsilon_{\mathrm{dens}}}(n^{-1}).}
+\tag{CTF-R13c.3}
+```
+
+If additionally $D=2^n-3^u>0$, then CC-R11 gives
+
+```math
+10^{-3}n^{-13.3}2^n<D<2^n,
+```
+
+and therefore
+
+```math
+\boxed{
+\log_2
+\frac{\#\operatorname{Legal}(a)}D
+=
+n\bigl(\operatorname{Ent}_2(\theta_n)-1\bigr)
++O_{\epsilon_{\mathrm{dens}}}(\log n).}
+\tag{CTF-R13c.4}
+```
+
+More generally, for each fixed positive integer $m$,
+
+```math
+\boxed{
+\log_2
+\frac{\#\operatorname{Legal}(a)^m}{D}
+=
+n\bigl(m\operatorname{Ent}_2(\theta_n)-1\bigr)
++O_{\epsilon_{\mathrm{dens}},m}(\log n).}
+\tag{CTF-R13c.5}
+```
+
+The same exponential statements hold with
+$\operatorname{Legal}_{>0}(a)$ in place of $\operatorname{Legal}(a)$.
+
+At the critical density
+
+```math
+\theta_*
+:=
+\frac1{\lambda_3}
+=
+\frac1{\log_2 3},
+```
+
+one has
+
+```math
+\operatorname{Ent}_2(\theta_*)
+=
+0.9499555271883304\ldots.
+```
+
+Thus, if merely $\theta_n\to\theta_*$,
+
+```math
+\log_2
+\frac{\#\operatorname{Legal}(a)}D
+=
+-0.0500444728116696\ldots\,n+o(n).
+\tag{CTF-R13c.6}
+```
+
+If the stronger approximation $|u-\theta_*n|=O(1)$ holds, then
+
+```math
+\log_2\#\operatorname{Legal}(a)
+=
+\operatorname{Ent}_2(\theta_*)n
+-\frac32\log_2n
++O(1),
+```
+
+and
+
+```math
+\log_2
+\frac{\#\operatorname{Legal}(a)}D
+=
+-0.0500444728116696\ldots\,n
++O(\log n).
+\tag{CTF-R13c.7}
+```
+
+For $m=2$, the corresponding exponent is
+
+```math
+2\operatorname{Ent}_2(\theta_*)-1
+=
+0.8999110543766609\ldots.
+```
+
+**Proof.** Let
+
+```math
+\operatorname{Comp}_{u,z}
+:=
+\left\{
+\mathbf g=(g_0,\ldots,g_{u-1})\in\mathbb Z_{\ge0}^u:
+\sum_tg_t=z
+\right\}.
+```
+
+Stars and bars gives
+$\#\operatorname{Comp}_{u,z}=\binom{n-1}{u-1}$. The cyclic rotation action
+on $\operatorname{Comp}_{u,z}$ is free: if a word had a proper repetition number
+$d>1$, then $d$ would divide both its length $u$ and its total weight $z$,
+contrary to $\gcd(u,z)=1$. Hence there are
+$\binom{n-1}{u-1}/u$ cyclic orbits. CRF-R6--CRF-R6a identify these orbits
+bijectively with the uniquely maximum-rooted legal profiles, proving
+(CTF-R13c.1); the binomial identity and removal of the zero profile give
+(CTF-R13c.2).
+
+Uniform Stirling expansion gives
+
+```math
+\binom nu
+=
+\frac{
+2^{n\operatorname{Ent}_2(\theta_n)}
+}{
+\sqrt{2\pi n\theta_n(1-\theta_n)}
+}
+\left(1+O_{\epsilon_{\mathrm{dens}}}(n^{-1})\right).
+```
+
+Division by $n$ and logarithms prove (CTF-R13c.3). The CC-R11 bounds imply
+$\log_2D=n+O(\log n)$, proving (CTF-R13c.4); raising the legal count to a
+fixed power proves (CTF-R13c.5). Continuity of
+$\operatorname{Ent}_2$ proves (CTF-R13c.6). Under
+$|u-\theta_*n|=O(1)$, Taylor expansion gives
+$n(\operatorname{Ent}_2(\theta_n)-\operatorname{Ent}_2(\theta_*))=O(1)$,
+which proves (CTF-R13c.7). ∎
+
+The quotients in (CTF-R13c.4)--(CTF-R13c.5) are exact cardinality budgets.
+Interpreting them as expected modular incidences requires a separately
+declared uniform-residue model. This result proves no equidistribution,
+independence, collision, or obstruction-zero existence statement. The
+coprimality hypothesis is essential to the displayed orbit count.
+
 ## CTF-R14. Scale-free vertical cap calculus and positive transfer lift
 
 **Status:** Proved for normalized legal profiles on a fixed positive-$D$
@@ -4357,6 +4560,7 @@ here.
 | CTF-R13 | Fixed-root bridge legality, coordinatewise lattice operations, and the canonical cokernel source class |
 | CTF-R13a | CTF-R8 indexed phase transport, CTF-R13 order-ideal realization, and the cyclic character weights |
 | CTF-R13b | CTF-R1 raw cap obstruction, CTF-R9 legal deletion, and CTF-R13 fixed-height valuation |
+| CTF-R13c | CRF-R6--CRF-R6a legal-language bijection, stars and bars, Stirling asymptotics, and the imported CC-R11 denominator bound |
 | CTF-R14 | CTF-R7a, CTF-R12, the exact cap filtration, and positive Green geometry |
 | CTF-R14a | CTF-R7b, raw cap-class equality, and positive Green geometry |
 
@@ -4366,4 +4570,5 @@ The byte-exact received sources are:
 - [`snapshots/positive-closure-theory-return-2026-07-28.txt`](snapshots/positive-closure-theory-return-2026-07-28.txt);
 - [`snapshots/ctf-r5-rigidity-theory-return-2026-07-28.txt`](snapshots/ctf-r5-rigidity-theory-return-2026-07-28.txt);
 - [`snapshots/ctf-post-pilot-review-theory-return-2026-07-29.txt`](snapshots/ctf-post-pilot-review-theory-return-2026-07-29.txt);
-- [`snapshots/ctf-structural-phase-followup-theory-return-2026-07-29.txt`](snapshots/ctf-structural-phase-followup-theory-return-2026-07-29.txt).
+- [`snapshots/ctf-structural-phase-followup-theory-return-2026-07-29.txt`](snapshots/ctf-structural-phase-followup-theory-return-2026-07-29.txt);
+- [`snapshots/ctf-closure-theory-return-2026-07-30.txt`](snapshots/ctf-closure-theory-return-2026-07-30.txt).

@@ -1,0 +1,687 @@
+I agree, with one refinement: the present round reveals **three distinct walls**, and only one of them is a genuine failure of a proposed mechanism.
+
+The first is an **incidence wall**: exact full-modulus conditions are too sparse to appear in an unconditioned legal population of this size. The second is a **coverage wall**: some downstream predicates, such as a proper raw-cap collision, are not known to follow from full zero and therefore may simply never arise. The third is a genuine **neutral-sector decomposition wall**: same-class pairs do exist in abundance, but the proposed neutral intermediates and neutral seam splits do not.
+
+That distinction changes how I would interpret the computation and how I would proceed.
+
+# 1. The pre-operator wall can be quantified
+
+There is an exact enumeration underlying the phenomenon.
+
+For a legal profile, put
+
+[
+g_t=a_t+L_t-L_{t+1}\ge 0.
+]
+
+Then
+
+[
+\sum_{t=0}^{u-1}g_t=z,
+]
+
+and
+
+[
+L_t
+===
+
+## \left\lfloor\frac{tz}{u}\right\rfloor
+
+\sum_{r<t}g_r
+\ge0.
+]
+
+Thus legal endpoint-displayed profiles are equivalent to ((u,z))-rational Dyck paths. Since (\gcd(u,z)=1), the cycle lemma gives
+
+[
+\boxed{
+#\mathcal L_{n,u}
+=================
+
+# \frac{1}{u+z}\binom{u+z}{u}
+
+\frac1n\binom nu.
+}
+\tag{1.1}
+]
+
+This includes the zero profile. It exactly matches every profile count in CTF-E15: for example,
+
+[
+\frac1{27}\binom{27}{17}=312455,
+\qquad
+\frac1{29}\binom{29}{18}=1193010,
+]
+
+one more than the listed positive-profile counts.
+
+For near-critical rows,
+
+[
+\frac un\longrightarrow
+p:=\frac1{\log_2 3},
+]
+
+and Stirling gives
+
+[
+\log_2#\mathcal L_{n,u}
+=======================
+
+H_2(p)n-\frac32\log_2n+O(1),
+]
+
+where
+
+[
+H_2!\left(\frac1{\log_2 3}\right)
+=================================
+
+0.949955527188\ldots.
+]
+
+Meanwhile, apart from the polynomial factor arising from exceptionally close approximation of (2^n) and (3^u),
+
+[
+\log_2D=n-O(\log n).
+]
+
+Consequently,
+
+[
+\boxed{
+\frac{#\mathcal L_{n,u}}D
+=========================
+
+2^{-0.0500444728\ldots, n+O(\log n)}.
+}
+\tag{1.2}
+]
+
+So the legal language has exponentially smaller cardinality than the obstruction group.
+
+This creates a sharp **unary–binary incidence transition**. Under a uniform-residue baseline, an exact modular condition involving (r) independently varying legal profiles has expected incidence
+
+[
+\frac{#\mathcal L^r}{D}
+=======================
+
+2^{(rH_2(p)-1)n+O(\log n)}.
+]
+
+For one profile,
+
+[
+H_2(p)-1=-0.050044\ldots<0;
+]
+
+for a pair,
+
+[
+2H_2(p)-1=0.899911\ldots>0.
+]
+
+Hence:
+
+* a full-zero profile is a **unary** full-modulus event and becomes exponentially sparse;
+* a raw cap collision inside one profile still has only polynomially many depth pairs, so it remains a unary event at exponential scale;
+* same-class pairs of independently varying profiles are **binary** and should eventually be plentiful.
+
+That is exactly what E15 encountered.
+
+## Numerical incidence budget for the current panel
+
+Using the exact row counts and (D=2^n-3^u), a uniform-residue calculation gives:
+
+| Event                      | Uniform baseline mean |  Observed |
+| -------------------------- | --------------------: | --------: |
+| full-zero positive profile |               (0.960) |       (0) |
+| full raw-cap collision     |               (0.638) |       (0) |
+| neutral profile pair       |            (14{,}667) | (5{,}261) |
+
+The first two zeros are therefore not surprising even under a completely structureless model. The computation found no common-height zero profile and no raw collision among (7{,}483{,}743) proper-depth comparisons, but those are both below-one-incidence experiments at the full modulus.
+
+The pair count is different. There was ample expected incidence, and the observed (5{,}261) pairs are only about (36%) of the uniform baseline. The obstruction map is therefore considerably **more separating than a random map**, especially on rows such as ((21,13)), ((23,14)), and ((29,18)).
+
+This makes the recurring pre-operator wall intelligible:
+
+> Many past mechanisms have placed a full-modulus unary equality before the operator. The legal language does not have enough entropy to populate such predicates generically.
+
+This is likely to persist asymptotically. Increasing the unconditioned row range does not solve it.
+
+# 2. Projected collisions do not yet show a mysterious lifting obstruction
+
+The prime-power projections produced:
+
+* (74{,}943) projected-zero but non-full profiles;
+* (382{,}069) projected raw-cap collisions;
+* no full raw-cap collision.
+
+These numbers look dramatic, but CRT explains most of the contrast.
+
+If an equality holds modulo (q\mid D), then under a neutral baseline its remaining chance of lifting to modulo (D) is approximately
+
+[
+\frac1{D/q}.
+]
+
+Thus a large number of equalities modulo (5), (7), (71), (79), or (137) can coexist with a below-one expected number of full equalities. The (382{,}069) projected raw collisions are not (382{,}069) equally close attempts at a full collision; most still have a very large complementary modulus to satisfy.
+
+The data become more informative when conditioned on a **large divisor**:
+
+* (28) profiles are zero modulo the largest displayed prime-power factor on the rows where such records occur: (2) on ((23,14)), (23) on ((27,17)), and (3) on ((29,18));
+* (127) raw-cap pairs collide modulo the largest displayed factor across the applicable rows.
+
+Those are the genuine near-lifts. Their complementary moduli are only (79), (355), (137), and the analogous smaller cofactors. They should be analyzed individually.
+
+# 3. What the nonvacuous pair data actually says
+
+The pair geometry is the strongest part of the round.
+
+Among all (5{,}261) common-height neutral pairs:
+
+[
+5{,}261/5{,}261
+]
+
+are interval atoms,
+
+[
+5{,}237/5{,}261
+]
+
+are strict-rank atoms, and only (24) admit the declared lower-rank neutral decomposition. Every response displacement
+
+[
+\Delta y
+========
+
+A^{-1}\bigl(v_z(M)-v_z(L)\bigr)
+\in\mathbb Z^u
+]
+
+has full cyclic support, no zero coordinate, and is strictly sign-definite:
+
+[
+\Delta y\in\mathbb Z_{>0}^u
+\quad\text{or}\quad
+\Delta y\in\mathbb Z_{<0}^u.
+]
+
+Every edit support crosses both root standard-word children. Seam mixing lowers geometric rank and is frequently legal, but no seam mix remains in the original fiber.
+
+This is not merely another failed operator. It gives a coherent structural picture:
+
+> Common-height fibers consist of sparse, globally supported, directionally ordered chords. They do not decompose inside the zero-charge sector.
+
+The word “inside” matters. The geometry itself does decompose; what fails is preservation of zero charge.
+
+## The fibers appear to be chains in Green-response order
+
+The data strongly suggests the theorem
+
+[
+\boxed{
+\begin{aligned}
+&L\ne M,\qquad
+\operatorname{Obs}*z(L)=\operatorname{Obs}*z(M)
+\
+&\hspace{8mm}\Longrightarrow\quad
+A^{-1}\bigl(v_z(M)-v_z(L)\bigr)
+\in
+\mathbb Z*{>0}^u
+\cup
+\mathbb Z*{<0}^u.
+\end{aligned}
+}
+\tag{3.1}
+]
+
+Call this the **Green-order or no-crossing conjecture**.
+
+If true, every obstruction fiber is totally ordered by its response vectors even when its profiles are incomparable in the legal-profile lattice. The sign of one coordinate—equivalently the sign of the character quotient
+
+[
+\frac{\operatorname{Char}_a(v_z(M))
+-----------------------------------
+
+# \operatorname{Char}_a(v_z(L))}{D}
+
+\Delta y_0
+]
+
+would orient the entire exchange.
+
+This is a serious theorem target because:
+
+1. its antecedent is exercised thousands of times;
+2. it is much stronger than positivity of (A^{-1}), since many source differences are mixed-sign;
+3. it would turn every neutral relation into a positive integral boundary-flow problem;
+4. a counterexample should have a first sign-changing interval, making interval contraction and exact dyadic source valuations available.
+
+A plausible proof route is to assume a minimal sign-changing interval of (\Delta y), use
+
+[
+2^{a_t+1}\Delta y_{t+1}-3\Delta y_t
+===================================
+
+2^{z-M_t}-2^{z-L_t},
+\tag{3.2}
+]
+
+and combine:
+
+* the exact (2)-adic valuation of a difference of two powers of (2);
+* legality constraints on (L) and (M);
+* the first and last sign transitions;
+* interval contraction over the intervening Christoffel block.
+
+The fact that all (1{,}019) equal-native-height pairs have the existing M3 certificates suggests that the no-crossing phenomenon may be the visible shadow of a common-tail classification.
+
+# 4. The seam result identifies the wrong category of descent
+
+The standard-seam test demanded neutral children. The data says this never happens. But exact algebra shows why neutral children should not have been expected.
+
+Let a neutral pair have
+
+[
+\Delta v=v_z(M)-v_z(L),
+\qquad
+z=A^{-1}\Delta v\in\mathbb Z^u.
+]
+
+Split the cyclic row into standard blocks (U) and (V), with seam state (z_m) and root state (z_s). Then
+
+[
+\Theta_U(\Delta v)
+==================
+
+A_Uz_m-B_Uz_s,
+]
+
+[
+\Theta_V(\Delta v)
+==================
+
+A_Vz_s-B_Vz_m.
+]
+
+Therefore
+
+[
+\boxed{
+B_V\Theta_U(\Delta v)
++
+A_U\Theta_V(\Delta v)
+=====================
+
+Dz_s.
+}
+\tag{4.1}
+]
+
+Modulo (D), the two child charges cancel. They are not generally zero separately.
+
+The frozen seam splitter tested the exceptional case
+
+[
+\Theta_U\equiv0,
+\qquad
+\Theta_V\equiv0
+\pmod D.
+]
+
+E15 instead finds the generic situation
+
+[
+c_U\ne0,
+\qquad
+c_V\ne0,
+\qquad
+c_U+c_V=0
+]
+
+after the appropriate unit weights.
+
+The same phenomenon appears in the distributive lattice. At common height,
+
+[
+v_z(L\wedge M)+v_z(L\vee M)
+===========================
+
+v_z(L)+v_z(M).
+]
+
+If
+
+[
+\operatorname{Obs}_z(L)=\operatorname{Obs}_z(M)=c,
+]
+
+then
+
+[
+\boxed{
+\operatorname{Obs}_z(L\wedge M)-c
+=================================
+
+-\bigl(\operatorname{Obs}_z(L\vee M)-c\bigr).
+}
+\tag{4.2}
+]
+
+For every incomparable pair in E15, neither meet nor join belongs to the original fiber. That means the meet and join carry opposite **nonzero** charges. The rectangle decomposes perfectly in a charged category, but not inside the neutral sector.
+
+This suggests a general principle:
+
+> **Proper legal pieces are generically charged. Full obstruction zero, if it occurs, is a global coordination of nonzero charges rather than a union of neutral subobjects.**
+
+This is already visible in:
+
+* CTF-R1d’s coupled top debt;
+* the absence of neutral covers in CTF-R13a;
+* the absence of raw cap collisions;
+* the failure of neutral seam splitting;
+* the failure of projected equalities to coordinate across CRT factors.
+
+CTF-R13a proves that every legal cover carries a class of exact additive order (D), so the zero-fiber Hasse graph is necessarily discrete.  Expecting a neutral local descent after that theorem was always likely to produce a secondary wall.
+
+# 5. The operator should be completed to all charge sectors
+
+The architectural correction is not to abandon decomposition. It is to replace
+
+[
+\text{neutral parent}
+\longrightarrow
+\text{neutral children}
+]
+
+with
+
+[
+\text{parent of charge }c
+\longrightarrow
+\text{children of charges }c_1,c_2,
+]
+
+with an exact composition law
+
+[
+c=\mu_1c_1+\mu_2c_2.
+]
+
+This produces an operator that fires on every legal block, not only after a rare collision.
+
+For a hypothetical full-zero tower (A\eta=v), the same standard split gives
+
+[
+\Theta_U(v)=A_U\eta_m-B_U\eta_s,
+]
+
+[
+\Theta_V(v)=A_V\eta_s-B_V\eta_m,
+]
+
+and
+
+[
+\boxed{
+B_V\Theta_U(v)+A_U\Theta_V(v)=D\eta_s.
+}
+\tag{5.1}
+]
+
+Everything here is integral, the boundary states are positive, and both interval sources are legal same-bridge quantities. This is a total, legality-preserving charged recursion.
+
+The closure problem becomes:
+
+> Can a legal standard-word charge tree, with positive integral boundary states and the exact dyadic source alphabet, assemble a root charge divisible by (D)?
+
+That is materially different from asking whether some proper child is already neutral.
+
+A useful state at a standard node would contain only
+
+[
+(A_I,B_I,\eta_{\mathrm{left}},\eta_{\mathrm{right}},
+\Theta_I(v),\text{boundary heights}),
+]
+
+together with the normalized cokernel charge. Composition is exact. The larger-row seam-kernel evidence from the previous round suggests that much of the nontrivial behavior may be localized in the boundary state rather than the entire interior.
+
+The principal theorem target would be a **charged standard-word cone theorem**:
+
+> Legal child states lie in a recursively defined pointed cone or residue interval whose standard composition never reaches the root zero sector, except for the established trivial configuration.
+
+The Green-order conjecture would provide exactly the pointedness needed for the analogous exchange theory.
+
+# 6. The obstruction map is naturally a rational-Catalan code
+
+There is now a useful standalone object:
+
+[
+\Phi_{n,u}:
+\mathcal L_{n,u}
+\longrightarrow
+\mathbb Z/D\mathbb Z,
+\qquad
+\Phi_{n,u}(L)=\operatorname{Obs}_z(L).
+]
+
+The domain is the rational-Catalan lattice of legal profiles, and the codomain is a cyclic group exponentially larger than the domain.
+
+Writing the profile as its order ideal
+
+[
+I(L)={(t,h):1\le h\le L_t},
+]
+
+one has
+
+[
+v_z(L)
+======
+
+## 2^z\mathbf1
+
+\sum_{(t,h)\in I(L)}2^{z-h}e_t,
+]
+
+and therefore
+
+[
+\boxed{
+\Phi_{n,u}(L)
+=============
+
+## \Phi_{n,u}(0)
+
+\sum_{(t,h)\in I(L)}
+2^{z-h}\operatorname{cl}_A(e_t).
+}
+\tag{6.1}
+]
+
+Every cell is a full-order charge, but only order ideals are permitted. Full zero is a distinguished forbidden-syndrome question for this constrained code.
+
+The E15 data says this code has:
+
+* very low collision density;
+* maximum observed fiber size three;
+* globally supported neutral differences;
+* sign-coherent integral response differences;
+* no neutral cover or neutral standard-seam decomposition.
+
+That is a much more coherent object than a collection of unsuccessful closure gates.
+
+A clean closure theorem may ultimately look like:
+
+[
+\boxed{
+0\notin\Phi_{n,u}
+\bigl(\mathcal L_{n,u}\setminus{0}\bigr)
+}
+]
+
+proved through the recursive encoder, rather than through a local neutral witness.
+
+# 7. How to exercise conditional mechanisms without waiting for full zero
+
+A hypothetical full-zero candidate could have behavior completely absent from the generic population. Since the conditioning event has exponentially vanishing density, generic statistics cannot approximate its conditional distribution.
+
+The appropriate empirical substitute is a **modulus-conditioning ladder**.
+
+For divisors
+
+[
+q_1\mid q_2\mid\cdots\mid D,
+]
+
+study profiles satisfying
+
+[
+\operatorname{Obs}_z(L)\equiv0\pmod{q_j}.
+]
+
+At each level ask:
+
+* Does a proper cap vanish modulo (q_j)?
+* Is the normalized cap path injective?
+* Does a raw cap collision occur?
+* How are the complementary residues modulo (D/q_j) distributed?
+* Do Green-response and seam-charge statistics change as (q_j) grows?
+
+The immediate inexpensive tests are:
+
+1. On every projected-zero profile, test the exact quotient analogue of CTF-C1:
+
+   [
+   [v]_q=0
+   \quad\Longrightarrow\quad
+   \exists k<H:\ [\operatorname{Cap}_k]_q=0?
+   ]
+
+   If projected cap-primitive zeros are common, then any proof of CTF-C1 must use coordination between prime-power factors rather than a prime-local descent.
+
+2. Inspect the (28) large-factor projected-zero profiles individually.
+
+3. Inspect the (127) large-factor projected raw-cap collisions and record the final complementary residues.
+
+4. On ((27,17)), condition simultaneously modulo
+
+   [
+   5\cdot71=355
+   ]
+
+   before testing the remaining factor (14303). This should still leave hundreds of profiles and directly measures multi-prime coordination.
+
+5. Apply the vertical cap automaton to inclusion-minimal (q)-zero ideals. This makes the minimal-zero and cap-primitive operators fire in a controlled surrogate setting.
+
+This is far more informative than another unconditioned row expansion.
+
+# 8. Immediate theorem and computation priorities
+
+I would now prioritize three items.
+
+## A. Prove the rational-Catalan incidence theorem formally
+
+Promote (1.1) and its entropy consequence. Every proposed computational predicate should receive an incidence budget of the form
+
+[
+\frac{#\text{candidate tuples}}
+{#\text{arithmetic states}}.
+]
+
+A schema whose expected full-modulus incidence is well below one should not be used to evaluate the downstream operator.
+
+This formalizes the pre-operator wall across the research program.
+
+## B. Attack Green-order rigidity
+
+The exact conjecture is (3.1). On the existing (5{,}261) pairs, record:
+
+[
+\min_t|\Delta y_t|,
+\qquad
+\max_t|\Delta y_t|,
+\qquad
+\frac{\max|\Delta y|}{\min|\Delta y|},
+]
+
+the scalar quotient (\Delta y_0), first-return interval data, and the standard-seam boundary pair
+
+[
+(\Delta y_s,\Delta y_m).
+]
+
+Separate:
+
+* the (1{,}019) equal-native-height M3-certified pairs;
+* the (4{,}242) cross-height pairs.
+
+The first family may admit a direct common-tail proof. The second may be its scale-orbit extension.
+
+## C. Build the charged standard-word recursion
+
+For every neutral pair and every standard node, retain the nonzero child charges instead of asking whether they vanish. Determine whether the charged descendants collapse to:
+
+* a finite family of seam kernels;
+* a bounded normalized charge interval;
+* a monotone cone under Green order;
+* or an explicitly growing invariant that explains why finite-state compression fails.
+
+This uses all (5{,}261) nonvacuous records rather than stopping before the central predicate.
+
+# 9. Consequences for the current closure routes
+
+CTF-R14a should be demoted as a primary closure route unless one can prove a genuine coverage statement such as
+
+[
+\text{full zero + cap primitive}
+\Longrightarrow
+\text{proper raw-cap collision}.
+]
+
+At present there is no such theorem, no empirical support for the collision, and no entropy reason to expect it generically. R14a remains an exact conditional result, but its antecedent is a secondary wall.
+
+The standard neutral-seam splitter is more decisively superseded. Its antecedent was exercised, and the result was uniformly negative. The correct replacement is charged seam composition.
+
+CTF-C1 and CTF-C2 themselves remain untouched. No full-zero object occurred, so neither implication was tested, and the report correctly warns that further unconditioned expansion currently has no identified discriminator.  The conjectural interfaces remain exactly as stated in the packet.
+
+# Overall assessment
+
+The pre-operator wall is real, but it is not evidence that the obstruction theory is empty. It says that the research has repeatedly demanded a **zero-charge proper subobject** in a system whose natural proper subobjects carry nonzero full-order charges.
+
+The current round provides a more durable organizing principle:
+
+[
+\boxed{
+\text{legal profiles form a low-entropy rational-Catalan code,}
+}
+]
+
+[
+\boxed{
+\text{neutral relations are global, sign-oriented, and atom-like,}
+}
+]
+
+[
+\boxed{
+\text{proper decomposition preserves charge, not neutrality.}
+}
+]
+
+I would therefore stop broad unconditioned enumeration and move to a focused structural phase built around:
+
+[
+\text{incidence entropy}
+;+;
+\text{Green-order rigidity}
+;+;
+\text{charged standard-word recursion}
+;+;
+\text{CRT-conditioned near-zero populations}.
+]
+
+That program moves the operator to the correct side of the wall: it acts on every charged legal object, while zero becomes the terminal state to exclude rather than the prerequisite needed before any structure appears.

@@ -47,8 +47,9 @@ open interface; do not edit that request into the reusable state packet.
 
 | File | Role |
 |---|---|
-| [`ia-state-packet-06.md`](./ia-state-packet-06.md) | Current handoff-ready, internal-context-audited task-neutral packet. Canonical `IA-R1`--`IA-R9` first, exact open interfaces next, post-canonical CTF results, unabsorbed historical tried-route interfaces, scoped finite/empirical records, and an explicit open/negative disposition. |
-| [`ia-state-provenance-06.md`](./ia-state-provenance-06.md) | Packet 06 canonical source lineage, notation migration, compression boundary, and negative-certificate audit. |
+| [`ia-state-packet-07.md`](./ia-state-packet-07.md) | Current task-neutral packet. It preserves Packet 06's canonical `IA-R1`--`IA-R9` state and adds the verified CTF result delta through 2026-07-30, scoped finite/empirical records, the bounded early $\rho$-occupancy note, and the current open/negative disposition. |
+| [`ia-state-provenance-07.md`](./ia-state-provenance-07.md) | Packet 07 source lineage, compression boundary, symbol reconciliation, scope audit, and validation record. |
+| [`ia-state-packet-06.md`](./ia-state-packet-06.md) and [`ia-state-provenance-06.md`](./ia-state-provenance-06.md) | Frozen prior packet and its construction provenance; retained unchanged because Packet 06 was already used in substantial theory work. |
 | [`archive/pre-06-and-packet-06-process/`](./archive/pre-06-and-packet-06-process/) | Frozen predecessor packets and completed Packet 06 construction/audit provenance. |
 
 ## Updating A State Packet

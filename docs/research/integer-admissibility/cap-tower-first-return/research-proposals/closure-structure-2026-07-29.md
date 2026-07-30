@@ -2,7 +2,8 @@
 
 **Date:** 2026-07-29
 
-**Status:** Accepted local CTF research proposal; noncanonical
+**Status:** Completed local CTF research proposal; adaptive E1 round
+completed; theory handoff prepared; noncanonical
 
 **Decision:** Accepted by the user on 2026-07-29 as the next local CTF work
 unit, beginning with its first proof-and-schema horizon
@@ -12,8 +13,9 @@ the constrained legal state space, with standard-word recursion used only
 through explicitly audited cross-row interfaces
 
 **Explicit exclusions:** No canonical directions edit, no theorem
-promotion, no computation launch, no broad reopening of the noncoprime
-program, and no enlargement of the literal debt atlas
+promotion, no computation outside the accepted Section 14 adaptive round,
+no broad reopening of the noncoprime program, and no enlargement of the
+literal debt atlas
 
 **Proposal index:** [`README.md`](README.md)
 
@@ -355,8 +357,8 @@ charges and narrow WP-B to fixed-row fiber geometry.
 
 ### WP-B — Fixed-height fibers and legal exchange atoms
 
-**Status:** Initial CS-1/CS-2 inputs retired at nonvacuity preflight; WP-B
-requires a reviewed input amendment before implementation.
+**Status:** Initial CS-1/CS-2 inputs retired at nonvacuity preflight;
+adaptive full-E1 amendment completed 2026-07-30.
 
 **Input.** Gate A, CTF-R12a, CTF-R13, CTF-E1, CTF-E7, and the limited E11
 graph evidence.
@@ -394,10 +396,12 @@ topology or a small recursively generated class of legal exchanges?
 [`ctf-closure-structure-preregistration.md`](../ctf-closure-structure-preregistration.md).
 Its exact preflight found that none of the 13 M3 representatives is
 fixed-height neutral and none of the 25 M4b same-source depth pairs is a raw
-cap collision. No analyzer was implemented. Any replacement calibration
-set must be reviewed against the original resource boundaries before the
-remaining analyzer, focused test, durable-record, and summary artifacts are
-created.
+cap collision. The accepted replacement contracts are
+[`ctf-closure-adaptive-preregistration.md`](../ctf-closure-adaptive-preregistration.md)
+and
+[`ctf-closure-atom-preregistration.md`](../ctf-closure-atom-preregistration.md).
+They governed the completed full-E1 incidence and fiber analysis summarized
+in Section 15.
 
 **Gate B.** Pass to closure checkpoint I only if:
 
@@ -410,13 +414,18 @@ created.
   remain equal; and
 - no universal claim is inferred from the finite panel.
 
+Gate B passed as a finite computation interface on 2026-07-30. All 1,019
+equal-height pairs, rather than the vacuous original 13-pair set, reconcile
+with M3. This pass is not a universal atom theorem.
+
 **Productive negative branch.** A disconnected induced fiber or an unsplit
 exchange is a witness that narrows the legal inverse theorem. It is not a
 probe failure.
 
 ### Closure checkpoint I — Collision and legal descent
 
-**Status:** Proposed work; synthesis after WP-A and WP-B.
+**Status:** Finite collision checkpoint completed 2026-07-30; raw-collision
+branch empty; theory synthesis pending.
 
 **Input.** CTF-R14a and any passed legal atom definition.
 
@@ -753,11 +762,11 @@ over two decision horizons.
 |---:|---|---|---|
 | 0 | Proposal review | **Passed 2026-07-29** | Gate A proof audit and schema preparation may begin; no computation is implied |
 | 1 | WP-A legal ideal interfaces | **Passed 2026-07-29** | CTF-R13a--CTF-R13b govern the frozen WP-B schemas |
-| 2 | WP-B fibers and exchange atoms | **Preflight stop: initial domains vacuous** | Review a nonvacuous replacement calibration set before implementation; no automatic expansion |
-| 3 | Closure checkpoint I | **Pending** | Proved descent, exact obstruction, or defined seam residual selects the next branch |
-| 4 | WP-C child-clock gluing | **Pending** | A proved seam interface permits bounded replay or a lower-bound result |
-| 5 | WP-D vertical gaps | **Pending** | A selective discriminator permits closure synthesis II |
-| 6 | Closure synthesis II | **Pending** | Result promotion or explicit strategy reconciliation |
+| 2 | WP-B fibers and exchange atoms | **Completed finite full-E1 round 2026-07-30** | CTF-E15 records exact interval, strict-rank, seam, response, and M3 dispositions |
+| 3 | Closure checkpoint I | **Finite checkpoint complete; theory synthesis pending** | Full raw collision branch is empty; the handoff requests a full-zero-specialized invariant |
+| 4 | WP-C child-clock gluing | **Deferred pending synthesis** | No deeper replay without a proved seam interface or state-growth target |
+| 5 | WP-D vertical gaps | **Deferred pending synthesis** | No generic gap census without a closure-specific discriminator |
+| 6 | Closure synthesis II | **Not automatically queued** | The prepared theory handoff must select the next architecture |
 
 The first decision horizon ends after closure checkpoint I. WP-C and WP-D
 should be revised from what that checkpoint actually establishes rather
@@ -844,14 +853,16 @@ reconciliation.
 3. Run the nonvacuity preflight before implementation. **Completed
    2026-07-29: zero of 13 CS-1 pairs are fixed-height eligible and zero of
    25 CS-2 depth pairs are raw collisions; implementation stopped.**
-4. Review and accept a bounded nonvacuous replacement calibration set; no
-   automatic expansion is permitted.
-5. Implement focused tests before either read-only analyzer.
-6. If a computation is separately authorized, run CS-1 and CS-2 on their
-   reviewed nonvacuous small domains and record one factual
-   structural-round summary.
+4. Review and accept a bounded nonvacuous replacement calibration set.
+   **Superseded 2026-07-30 by the accepted full-E1 adaptive amendment.**
+5. Implement focused tests before either read-only analyzer. **Completed;
+   seven incidence and eight hardened atom tests pass.**
+6. Run the authorized exact incidence-selected analyzers and record one
+   factual structural-round summary. **Completed 2026-07-30.**
 7. Conduct closure checkpoint I before extending to all 399 exchanges,
    additional rows, vertical-gap enumeration, or deeper genealogy.
+   **Finite checkpoint completed; further computation deferred to the
+   prepared theory synthesis.**
 
 ## 13. Recording boundary
 
@@ -906,3 +917,51 @@ enumeration, theory-agent submission, or canonical strategy reconciliation.
 The round ends when all populated full branches have exact dispositions and
 the next progress requires a new proof invariant rather than a larger
 undirected search.
+
+## 15. Adaptive round completion — 2026-07-30
+
+The accepted adaptive amendment has reached its stopping condition. The
+complete ten-row E1 universe, with one typed zero control per row, contains
+5,211 repeated full fixed-height fibers and 5,261 neutral unordered pairs.
+Every pair has complete lattice, response, standard-node, seam,
+strict-rank-decomposition, and applicable M3 dispositions.
+
+The two frozen atom notions do not coincide:
+
+```math
+\begin{aligned}
+\#\{\text{fixed-height interval atoms}\}&=5{,}261,\\
+\#\{\text{fixed-height strict-rank atoms}\}&=5{,}237.
+\end{aligned}
+```
+
+The 24-pair difference consists of nongeodesic decreasing splits in
+tripleton fibers. No canonical standard-seam mix is full
+fixed-height-neutral. All 1,019 mathematically required equal-height M3
+matches are present and certified.
+
+The full raw branch is empty after all 7,483,743 proper-depth pairs: there
+is no CTF-R14a witness on the complete finite domain. Proper-primary
+equalities are retained only through their exact full-lift versus
+`quotient_only` partitions. No projected analyzer remains open.
+
+The authoritative artifacts and exact boundaries are summarized in
+[`ctf_closure_adaptive_round_20260730_summary.md`](../../../../../working_data/cap_tower_first_return/ctf_closure_adaptive_round_20260730_summary.md),
+and the program-shaping finite result is CTF-E15 in
+[`cap-tower-first-return-emp-results.md`](../cap-tower-first-return-emp-results.md).
+The first atom output was preserved but superseded after an independent
+recording-contract audit; the hardened v2 run is authoritative.
+
+This computation does not establish a theorem. The finite source universe
+has no nonzero full-zero profile, so it cannot evaluate the full-zero
+specialization required by CTF-C1 or the minimal-zero branch of CTF-R13b.
+The next justified action is a theory synthesis selecting a new invariant
+or architecture, not a new row panel, deeper genealogy, projected-pair
+search, or generic vertical-gap enumeration.
+
+The standalone direct handoff is
+[`ctf-closure-handoff-2026-07-30.md`](../prompts/ctf-closure-handoff-2026-07-30.md).
+It is prepared for user submission and has not been sent by Codex.
+
+No canonical directions, conjecture, state, TODO, debt, navigation, or
+cross-workspace priority was changed by this local completion.

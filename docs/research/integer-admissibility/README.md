@@ -14,9 +14,9 @@ excluded legal channel.
   to the one active sequential direction epoch.
 - [Current debt pointer](./ia-current-debt-matrix.md) — compatibility path to
   the debts embedded in the active direction.
-- [State Packet 06](./state-packets/ia-state-packet-06.md) — task-neutral
-  current mathematical handoff, with a separate
-  [provenance companion](./state-packets/ia-state-provenance-06.md).
+- [State Packet 07](./state-packets/ia-state-packet-07.md) — task-neutral
+  current mathematical state through 2026-07-30, with a separate
+  [provenance companion](./state-packets/ia-state-provenance-07.md).
 - [Cap-tower first return](./cap-tower-first-return/) — active Direction 05
   closure module for primitive positive first-return circuits.
 - [Resonant transfer](./resonant-transfer/) — active exact transfer, interval,

@@ -2,8 +2,8 @@
 
 **Date:** 2026-07-30
 
-**Status:** Analysis logic frozen; launch blocked until the exact incidence
-member file, SHA-256, and prospective pair count are recorded
+**Status:** Accepted and frozen; exact incidence input pinned; execution
+authorized
 
 **Schema version:** `ctf-closure-fixed-height-atoms-v1`
 
@@ -15,11 +15,28 @@ member file, SHA-256, and prospective pair count are recorded
 
 ## 1. Input and reconstruction boundary
 
-The sole profile input will be the complete repeated-fiber member CSV emitted
-by the accepted E1 incidence census. Its path, SHA-256, row count, fiber
-count, maximum fiber size, and prospective pair count must be inserted here
-after that census completes and before this analyzer launches. This
-administrative insertion may not change any predicate below.
+The sole profile input is the complete repeated-fiber member CSV emitted by
+the accepted E1 incidence census:
+
+`working_data/cap_tower_first_return/ctf_closure_adaptive_round_20260730_repeated_members.csv`
+
+Its SHA-256 is
+
+`b27d89fb44d9ef7d99a2151bd4707f243c4abbfd1657d7e7821768a8656ae067`.
+
+The completed incidence census fixes:
+
+```text
+member records:             10,447
+repeated fixed fibers:       5,211
+maximum fixed-fiber size:        3
+prospective unordered pairs: 5,261
+prospective splitter checks:    75
+```
+
+The resource ceilings for the accepted launch are therefore exactly 5,261
+pairs and 75 splitter checks. These are administrative insertions only; no
+predicate below changed after the incidence result was observed.
 
 Every member record must carry the row, denominator, fixed class, native and
 common-height sources, bridge, height, member kind, and source E1 ordinal.
@@ -49,8 +66,12 @@ For each full fixed-height fiber $F$, enumerate every unordered pair of
 distinct members. Orient it by the numeric member key
 
 ```text
-(height, bridge tuple, member kind, input ordinal).
+(height, bridge tuple, member-kind code, ordinal sentinel).
 ```
+
+The member-kind code is 0 for `zero_control` and 1 for `positive`; the zero
+control uses ordinal sentinel $-1$, and a positive member uses its E1
+ordinal. The tuple is compared lexicographically and is a total order.
 
 Before any pair artifact is created, compute
 
@@ -70,7 +91,7 @@ Define the profile edit distance
 ```math
 d_1(L,M)
 :=
-\sum_{t=0}^{u}\lvert L_t-M_t\rvert.
+\sum_{t=0}^{u-1}\lvert L_t-M_t\rvert.
 \tag{B.2}
 ```
 
@@ -87,7 +108,7 @@ d_1(L,K)+d_1(K,M)=d_1(L,M).
 \tag{B.3}
 ```
 
-Call $K$ a **strict-rank splitter** when
+Independently call $K$ a **strict-rank splitter** when
 
 ```math
 \max\{d_1(L,K),d_1(K,M)\}<d_1(L,M).
@@ -104,16 +125,24 @@ Choose the canonical strict-rank splitter by minimizing
 ).
 ```
 
-A pair is a `fixed_height_neutral_atom` exactly when it has no strict-rank
-splitter in its complete fiber. Recursively applying the canonical splitter
-terminates because both child ranks decrease strictly. The analyzer must
-emit the complete recursive atom multiset for every pair and verify that
-each leaf is an emitted atom.
+A pair is a `fixed_height_interval_atom` exactly when it has no geodesic
+splitter in its complete fiber. This is the parent contract's
+lattice-interval notion. A pair is a `fixed_height_strict_rank_atom` exactly
+when it has no strict-rank splitter. The two flags and counts must remain
+separate: a nongeodesic third member can split a pair under (B.4) without
+splitting its lattice interval.
 
-Connectivity under these declared atoms is reconstructive by definition:
-every non-atom has a decreasing split. It is not to be reported as an
+Recursively applying the canonical strict-rank splitter terminates because
+both child ranks decrease strictly. The analyzer must emit the complete
+recursive strict-rank-atom multiset for every pair and verify that each leaf
+is an emitted strict-rank atom. The output must preserve multiplicity when
+the same atom occurs in more than one branch.
+
+Connectivity under the strict-rank atoms is reconstructive by definition:
+every non-atom under (B.4) has a decreasing split. It is not to be reported as an
 independently discovered fiber-connectivity theorem. The meaningful output
-is the exact residual atom population and its geometry.
+is the pair of exact residual atom populations, their difference, and their
+geometry.
 
 ## 4. Lattice and response annotations
 
@@ -183,14 +212,41 @@ $0<z<u$, the ordered parents satisfy
 (u,z)=(u_{\mathrm L},z_{\mathrm L})
      +(u_{\mathrm R},z_{\mathrm R}),
 \qquad
+ \frac{z_{\mathrm L}}{u_{\mathrm L}}
+ <
+ \frac zu
+ <
+ \frac{z_{\mathrm R}}{u_{\mathrm R}},
+\qquad
 u_{\mathrm L}z_{\mathrm R}
 -z_{\mathrm L}u_{\mathrm R}=1.
 \tag{B.10}
 ```
 
-Tree intervals use the displayed temporal indexing and no fitted rotation.
-For a pair, descend to the least tree node whose interval contains the
-profile edit support. Its two children divide that support nontrivially.
+Require the exact concatenation
+
+```math
+W_{u,z}
+=
+W_{u_{\mathrm L},z_{\mathrm L}}
+W_{u_{\mathrm R},z_{\mathrm R}}
+\tag{B.11}
+```
+
+at every internal node and reconstruct the root word as (B.9). Serialize a
+node canonically as
+
+```text
+[start,u,z,left payload or null,right payload or null]
+```
+
+and store the SHA-256 of the compact root JSON. Tree intervals use the
+displayed temporal indexing and no fitted rotation. For a pair, descend to
+the least tree node whose interval contains the profile edit support.
+
+If the least node is a leaf, record null child/seam data and set
+`standard_seam_splittable = false`. Otherwise its two children divide the
+edit support nontrivially and the mix test below applies.
 
 Form the two symmetric endpoint mixes by taking $M$ on one child interval
 and $L$ elsewhere, then reversing those choices. Call the pair
@@ -205,11 +261,12 @@ The test is symmetric and fixed before data inspection. One legal mix, one
 class-neutral mix, a mix on a fitted rotation, or a full-graph path outside
 the fiber does not pass.
 
-Every atom is expected to fail this test because a passing mix supplies a
-strict-rank splitter. The analyzer must check that implication rather than
-treat it as a new empirical correlation. For atoms, retain the least
-standard node, its depth, child lengths, support split, and seam location as
-descriptive residual geometry.
+Every interval atom and every strict-rank atom must fail this test because a
+passing mix supplies a geodesic and strict-rank splitter. The analyzer must
+check both implications rather than treat either as a new empirical
+correlation. For both atom types, retain the least standard node, its depth,
+child lengths, support split, and seam location as descriptive residual
+geometry.
 
 ## 6. M3 cross-link
 
@@ -235,7 +292,7 @@ pair population or atom predicate.
 The analyzer must stream durable:
 
 - complete pair records;
-- complete atom records;
+- complete interval-atom and strict-rank-atom records;
 - recursive decomposition records;
 - row/fiber aggregates;
 - validation failures;
@@ -249,11 +306,12 @@ summary.
 The run fails if membership does not reproduce the incidence counts, pair
 count differs from (B.1), any pair has unequal direct fixed classes, a
 rank-one neutral pair appears, a response is nonintegral, a meet/join
-valuation check fails, a recursive child does not decrease, an atom has a
-splitter, or a standard-seam split violates any frozen condition.
+valuation check fails, a recursive child does not decrease, either atom flag
+has its prohibited splitter, an atom passes the standard-seam test, or a
+standard-seam split violates any frozen condition.
 
 This full-fiber branch is exhausted when every pair has one exact
-decomposition and every residual atom has complete response, lattice,
-standard-node, and M3-enrichment dispositions. The computation then stops:
-another row panel or deeper genealogy requires a theory-selected invariant,
-not merely more examples.
+strict-rank decomposition and every residual atom of both types has complete
+response, lattice, standard-node, and M3-enrichment dispositions. The
+computation then stops: another row panel or deeper genealogy requires a
+theory-selected invariant, not merely more examples.

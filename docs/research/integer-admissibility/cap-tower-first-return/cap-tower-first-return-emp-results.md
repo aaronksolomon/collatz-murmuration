@@ -1,6 +1,6 @@
 # Cap-Tower First-Return Empirical Results
 
-**Date:** 2026-07-28
+**Date:** 2026-07-30
 
 **Status:** Active empirical-results layer
 
@@ -1233,3 +1233,600 @@ validation. It does not prove cross-row stability, subglobal causality, a
 finite phase transducer, a nontrivial return motif beyond CTF-R11 plus
 CTF-R10, or intrinsic/unbounded memory. No integral pin or proper CRT
 evidence is available.
+
+## CTF-E15. Complete common-height closure incidence and atom census
+
+**Status:** Empirical — exhaustive on the stated ten complete legal
+languages; independently audited.
+
+**Question.** On the complete CTF-E1 universe, what is the exact incidence
+of full common-height obstruction fibers and same-source raw proper-cap
+collisions? For every populated repeated full fiber, what remains after
+complete lattice-interval, decreasing-rank, standard-seam, response, and M3
+analysis?
+
+**Domain.** Every nonzero endpoint-displayed legal profile on
+
+```math
+(n,u)\in
+\{(5,3),(7,4),(8,5),(12,7),(13,8),
+(18,11),(21,13),(23,14),(27,17),(29,18)\},
+```
+
+plus the omitted zero profile as one explicitly typed control per row.
+There are 1,552,622 positive profiles and ten controls. The source height
+ceiling 11 is exhaustive because $z=n-u\le11$ and legality gives
+$0\le L_t\le z$.
+
+**Method and arithmetic.** `tools/probe_ctf_closure_incidence.py` makes two
+complete passes over the pinned CTF-E1 record stream. It independently
+reconstructs every bridge, source, character label, raw cap sequence, and
+flag with exact Python integers. It groups by
+
+```math
+\operatorname{Obs}_z(L)
+=
+\operatorname{cl}_{\mathsf A_a^{\mathrm{br}}}
+\left(
+v^{\mathrm{temp},[z]}(L)
+\right),
+```
+
+not by native-height class, and tests every unordered pair of proper cap
+depths. The pinned input SHA-256 is
+`0c81ce0232fc00e7cadd4cd1059f0a451602ded836f31727758ff3ebb7567621`.
+
+The hardened authoritative second stage,
+`tools/probe_ctf_closure_atoms.py`, requires exact equality with the
+incidence cardinalities before analysis. It orients every pair by
+
+```text
+(height, bridge tuple, member-kind code, ordinal sentinel)
+```
+
+and emits a durable pair catalog, complete pair and atom rows, recursive
+decompositions, and fiber and row aggregates.
+
+For profiles in one full fixed-height fiber, define
+
+```math
+d_1(L,M)
+:=
+\sum_{t=0}^{u-1}|L_t-M_t|.
+```
+
+A `fixed_height_interval_atom` has no third member coordinatewise between
+its endpoints. A `fixed_height_strict_rank_atom` has no third member $K$
+with
+
+```math
+\max\{d_1(L,K),d_1(K,M)\}<d_1(L,M).
+```
+
+The notions and the canonical strict-rank recursion were frozen separately
+before execution.
+
+**Full incidence finding.**
+
+```math
+\begin{aligned}
+\#\{\text{augmented profiles}\}&=1{,}552{,}632,\\
+\#\{\text{full fixed-height classes}\}&=1{,}547{,}396,\\
+\#\{\text{repeated full fibers}\}&=5{,}211,\\
+\#\{\text{repeated-fiber members}\}&=10{,}447,\\
+\#\{\text{neutral unordered pairs}\}&=5{,}261.
+\end{aligned}
+```
+
+There are 5,186 doubleton fibers and 25 tripleton fibers. The maximum fiber
+size is three. No repeated fiber contains a zero control, and the full
+fixed-height zero-class population is zero.
+
+| row | repeated fibers | repeated members | neutral pairs | maximum size |
+|---|---:|---:|---:|---:|
+| $(21,13)$ | 2 | 4 | 2 | 2 |
+| $(27,17)$ | 5,092 | 10,209 | 5,142 | 3 |
+| $(29,18)$ | 117 | 234 | 117 | 2 |
+
+All other rows have only singleton full fixed-height classes.
+
+**Raw cap finding.** The complete source panel contains
+
+```math
+\#\{\text{proper-depth pairs tested}\}=7{,}483{,}743,
+\qquad
+\#\{\text{full raw proper-cap collisions}\}=0.
+```
+
+Thus no record meets the raw-collision hypothesis of CTF-R14a.
+
+**Proper-primary finding.** Every proper prime-power divisor of each
+composite $D$ was evaluated only after the full counts were stable. The
+projected neutral count is partitioned into full lifts and quotient-only
+failures; projected cap collisions are all quotient-only.
+
+| row | modulus | projected neutral | full lift | quotient-only | projected-zero nonfull profiles | projected cap collisions |
+|---|---:|---:|---:|---:|---:|---:|
+| $(12,7)$ | 23 | 83 | 0 | 83 | 2 | 3 |
+| $(12,7)$ | 83 | 16 | 0 | 16 | 0 | 2 |
+| $(13,8)$ | 7 | 655 | 0 | 655 | 15 | 8 |
+| $(13,8)$ | 233 | 13 | 0 | 13 | 0 | 1 |
+| $(18,11)$ | 11 | 141,240 | 0 | 141,240 | 162 | 285 |
+| $(18,11)$ | 7,727 | 96 | 0 | 96 | 0 | 0 |
+| $(23,14)$ | 79 | 7,975,769 | 0 | 7,975,769 | 453 | 934 |
+| $(23,14)$ | 45,641 | 11,752 | 0 | 11,752 | 2 | 10 |
+| $(27,17)$ | 5 | 9,765,451,830 | 5,142 | 9,765,446,688 | 61,347 | 324,904 |
+| $(27,17)$ | 71 | 687,528,126 | 5,142 | 687,522,984 | 4,260 | 17,131 |
+| $(27,17)$ | 14,303 | 3,381,003 | 5,142 | 3,375,861 | 23 | 113 |
+| $(29,18)$ | 137 | 5,194,356,934 | 117 | 5,194,356,817 | 8,676 | 38,677 |
+| $(29,18)$ | 1,090,879 | 612,272 | 117 | 612,155 | 3 | 1 |
+
+Projected equality is not a full-cokernel equality, a full-zero tower, or a
+CTF-R14a collision.
+
+**Full-fiber geometry finding.**
+
+```math
+\begin{aligned}
+\#\{\text{interval atoms}\}&=5{,}261,\\
+\#\{\text{strict-rank atoms}\}&=5{,}237,\\
+\#\{\text{strict-rank-decomposable pairs}\}&=24,\\
+\#\{\text{standard-seam-splittable pairs}\}&=0.
+\end{aligned}
+```
+
+Every neutral pair is an interval atom. In 24 of the 25 tripleton fibers,
+one pair has a unique nongeodesic third member that lowers both child ranks.
+Every recursive decomposition terminates at strict-rank atoms with maximum
+depth one and preserved leaf multiplicity.
+
+There are 1,019 equal-height pairs and 4,242 cross-height pairs. Every
+equal-height pair occurs in the authoritative native-height M3 table:
+
+```text
+expected / found / certified / missing
+= 1,019 / 1,019 / 1,019 / 0.
+```
+
+The pair rank ranges from 9 to 62. Every integral response has full cyclic
+support and no zero coordinate; under the frozen orientation, 871 are
+strictly positive and 4,390 strictly negative. There are no mixed-sign
+responses.
+
+Exactly 1,301 pairs are profile-comparable; their meet and join are the
+endpoints and remain in the fiber. The other 3,960 are incomparable, and
+neither meet nor join returns to the endpoint fiber.
+
+Every pair's edit support meets both children of the root standard-word
+node. Both root-seam mixes decrease rank. At least one mix is legal for
+every pair and both are legal for 2,003 pairs, but no mix has the endpoint
+full fixed-height class or belongs to the endpoint fiber.
+
+**Integrity finding.** The incidence SQLite database passes
+`PRAGMA quick_check`; both failure streams are empty. Seven focused
+incidence tests and eight hardened atom tests pass, as do focused Ruff lint
+and formatting checks. Independent audits reproduced every member source,
+residue, cap sequence, height range, class count, deterministic witness,
+proper-primary partition, M3 requirement, decomposition, and cross-artifact
+cardinality. The authoritative pair and atom CSVs are byte-identical because
+every pair is an interval atom.
+
+**Artifacts.**
+
+- [factual multi-run summary](../../../../working_data/cap_tower_first_return/ctf_closure_adaptive_round_20260730_summary.md)
+- [incidence database](../../../../working_data/cap_tower_first_return/ctf_closure_adaptive_round_20260730_classes.sqlite)
+- [incidence metadata](../../../../working_data/cap_tower_first_return/ctf_closure_adaptive_round_20260730_metadata.json)
+- [repeated fibers](../../../../working_data/cap_tower_first_return/ctf_closure_adaptive_round_20260730_repeated_fibers.csv)
+- [repeated members](../../../../working_data/cap_tower_first_return/ctf_closure_adaptive_round_20260730_repeated_members.csv)
+- [raw collision records](../../../../working_data/cap_tower_first_return/ctf_closure_adaptive_round_20260730_raw_cap_collisions.csv)
+- [primary quotient records](../../../../working_data/cap_tower_first_return/ctf_closure_adaptive_round_20260730_primary_quotients.csv)
+- [projected cap records](../../../../working_data/cap_tower_first_return/ctf_closure_adaptive_round_20260730_projected_cap.csv)
+- [authoritative atom metadata](../../../../working_data/cap_tower_first_return/ctf_closure_atoms_e1_v2_20260730_metadata.json)
+- [durable pair catalog](../../../../working_data/cap_tower_first_return/ctf_closure_atoms_e1_v2_20260730_catalog.jsonl)
+- [complete pair records](../../../../working_data/cap_tower_first_return/ctf_closure_atoms_e1_v2_20260730_pairs.csv)
+- [complete atom records](../../../../working_data/cap_tower_first_return/ctf_closure_atoms_e1_v2_20260730_atoms.csv)
+- [recursive decompositions](../../../../working_data/cap_tower_first_return/ctf_closure_atoms_e1_v2_20260730_decompositions.jsonl)
+- [fiber aggregates](../../../../working_data/cap_tower_first_return/ctf_closure_atoms_e1_v2_20260730_fibers.csv)
+- [row aggregates](../../../../working_data/cap_tower_first_return/ctf_closure_atoms_e1_v2_20260730_rows.csv)
+- [incidence launcher](../../../../working_data/cap_tower_first_return/run_ctf_closure_adaptive_round_20260730.zsh)
+- [hardened atom launcher](../../../../working_data/cap_tower_first_return/run_ctf_closure_atoms_e1_v2_20260730.zsh)
+
+**Reproducibility.**
+
+```text
+screen -dmS ctf_closure_adaptive_20260730 /bin/zsh USER_HOME/Desktop/Projects/collatz/working_data/cap_tower_first_return/run_ctf_closure_adaptive_round_20260730.zsh
+screen -dmS ctf_closure_atoms_v2_20260730 /bin/zsh USER_HOME/Desktop/Projects/collatz/working_data/cap_tower_first_return/run_ctf_closure_atoms_e1_v2_20260730.zsh
+```
+
+Both launchers refuse overwrite. A rerun requires fresh prefixes, logs, and
+session names.
+
+**Research significance.** Full common-height neutrality is nonvacuous but
+sparse on this finite universe. Its pairs are globally supported across the
+root standard seam, are all lattice-interval atoms, and never admit a
+neutral canonical seam mix. The broader decreasing-rank relation is
+strictly different but removes only 24 pairs. Meanwhile, raw proper-cap
+collisions remain absent on the complete panel, while projected equality is
+abundant and overwhelmingly fails to lift. These facts isolate exact
+global seam charge, full-zero specialization, and raw-cap injectivity as
+questions for theory rather than reasons for a larger generic census.
+
+**Boundary.** No nonzero full-zero profile occurs, so the antecedent of
+CTF-C1 and the minimal-zero specialization of CTF-R13b are not exercised.
+The result proves neither universal fiber atomicity nor universal raw-cap
+injectivity, does not instantiate CTF-R14a, supplies no child-clock
+composition theorem, and makes no claim beyond the ten complete legal
+languages.
+
+## CTF-E16. Factor-conditioned cap descent and charged standard-tree anatomy
+
+**Status:** Empirical — exhaustive on the stated finite domains;
+independently audited.
+
+**Question and definitions.** Let $q$ be a proper divisor of
+$D=2^n-3^u$. A profile is **projected zero modulo $q$** when
+
+```math
+\operatorname{Obs}_z(L)\equiv0\pmod q.
+```
+
+It is **$q$-cap-primitive** when no proper cap depth satisfies
+
+```math
+\operatorname{CapChar}_k(L)
+:=
+\operatorname{Char}_a\!\left(\operatorname{Cap}_k(L)\right)
+\equiv0\pmod q.
+```
+
+In the canonical standard-word tree of a full same-class pair, a node is
+active when its source-difference support is nonempty and neutral when its
+interval charge vanishes modulo $D$. The scan asks whether a proper-divisor
+analogue of CTF-C1 survives, whether large-factor near-lifts coordinate over
+the complementary factor, and whether charged recursion ever produces a
+proper active neutral node.
+
+**Domain.** The conditioned scan covers all 1,552,622 positive profiles in
+the ten complete CTF-E15 legal languages. It evaluates all 13 proper
+prime-power panels on the six rows with composite $D$ and the additional
+row-$(27,17)$ divisor ladder
+
+```math
+5,\ 71,\ 355,\ 14303,\ 71515,\ 1015513.
+```
+
+The charged scan covers all 5,261 full same-class CTF-E15 pairs: 1,019
+equal-native-height M3-certified pairs and 4,242 cross-height pairs, on rows
+$(21,13)$, $(27,17)$, and $(29,18)$.
+
+The pinned input SHA-256 values are
+`0c81ce0232fc00e7cadd4cd1059f0a451602ded836f31727758ff3ebb7567621`
+for the complete positive profile stream and
+`ae96a171ae9d8433b125ddebf8daee0077985284cfad7edb86d6d880f34ecb9e`
+for the authoritative pair catalog.
+
+**Method and arithmetic.** `tools/probe_ctf_conditioned_incidence.py`
+reconstructs each legal profile and its native, fixed-height, raw-cap, and
+normalized-cap characters with exact Python integers. It records all
+conditioned profiles, path collisions, complementary residues, and
+coordinatewise inclusion-minimal projected-zero ideals.
+
+`tools/probe_ctf_green_charged.py` independently reconstructs every
+same-class response and every canonical standard-tree node. For a node
+$I=[s,t)$ it checks
+
+```math
+\Theta_I(\Delta v)
+=
+A_I\Delta y_t-B_I\Delta y_s,
+```
+
+and at each internal node with consecutive children $I_{\mathrm L}$ and
+$I_{\mathrm R}$ it checks the exact concatenation
+
+```math
+\Theta_I(\Delta v)
+=
+B_{I_{\mathrm R}}\Theta_{I_{\mathrm L}}(\Delta v)
++
+A_{I_{\mathrm L}}\Theta_{I_{\mathrm R}}(\Delta v).
+```
+
+Both probes use exact integer arithmetic. Their failure streams are empty,
+and independent audits reproduced every aggregate and decisive row from
+the raw records.
+
+**Factor-conditioned cap finding.** Across the proper prime-power panels,
+the exact projected-zero and descent counts are:
+
+| row | $q$ | projected zero | proper cap zero exists | $q$-cap-primitive |
+|---|---:|---:|---:|---:|
+| $(12,7)$ | 23 | 2 | 0 | 2 |
+| $(13,8)$ | 7 | 15 | 1 | 14 |
+| $(18,11)$ | 11 | 162 | 19 | 143 |
+| $(23,14)$ | 79 | 453 | 5 | 448 |
+| $(23,14)$ | 45,641 | 2 | 0 | 2 |
+| $(27,17)$ | 5 | 61,347 | 35,418 | 25,929 |
+| $(27,17)$ | 71 | 4,260 | 85 | 4,175 |
+| $(27,17)$ | 14,303 | 23 | 0 | 23 |
+| $(29,18)$ | 137 | 8,676 | 99 | 8,577 |
+| $(29,18)$ | 1,090,879 | 3 | 0 | 3 |
+| **total** |  | **74,943** | **35,627** | **39,316** |
+
+The panels $q=83,233,7727$ contain no projected-zero profile. Thus the
+projected CTF-C1 analogue has 39,316 exact counterexamples on this domain.
+For example, input ordinal 50 on row $(12,7)$ has height two and bridge
+
+```math
+L=(0,0,1,2,0,0,1,0).
+```
+
+Its obstruction vanishes modulo 23, while neither proper cap character
+vanishes modulo 23.
+
+On the row-$(27,17)$ ladder:
+
+| $q$ | projected zero | proper cap zero exists | $q$-cap-primitive |
+|---:|---:|---:|---:|
+| 5 | 61,347 | 35,418 | 25,929 |
+| 71 | 4,260 | 85 | 4,175 |
+| 355 | 843 | 0 | 843 |
+| 14,303 | 23 | 0 | 23 |
+| 71,515 | 5 | 0 | 5 |
+| 1,015,513 | 2 | 0 | 2 |
+
+At $q=355$, all 843 conditioned profiles are cap-primitive. Three profiles
+have a repeated raw proper-cap residue and eleven have a repeated normalized
+proper-cap residue. Their complementary obstruction residues modulo 14,303
+occupy 833 values; none is zero and every multiplicity is at most two.
+
+There are 277 coordinatewise inclusion-minimal projected-zero
+profile-modulus records, and all 277 are $q$-cap-primitive:
+
+| row and modulus | minimal records |
+|---|---:|
+| $(12,7;23)$ | 1 |
+| $(13,8;7)$ | 3 |
+| $(18,11;11)$ | 12 |
+| $(23,14;79)$ | 38 |
+| $(23,14;45641)$ | 2 |
+| $(27,17;5)$ | 15 |
+| $(27,17;71)$ | 62 |
+| $(27,17;355)$ | 45 |
+| $(27,17;14303)$ | 10 |
+| $(27,17;71515)$ | 5 |
+| $(27,17;1015513)$ | 1 |
+| $(29,18;137)$ | 80 |
+| $(29,18;1090879)$ | 3 |
+
+One minimal $q=11$ profile has a repeated raw proper-cap residue, but it
+still has no proper cap zero.
+
+**Largest-factor near-lift finding.**
+
+| row | largest $q$ | $D/q$ | $q$-zero | cap-primitive | projected raw collisions | full lifts |
+|---|---:|---:|---:|---:|---:|---:|
+| $(12,7)$ | 83 | 23 | 0 | 0 | 2 | 0 |
+| $(13,8)$ | 233 | 7 | 0 | 0 | 1 | 0 |
+| $(18,11)$ | 7,727 | 11 | 0 | 0 | 0 | 0 |
+| $(23,14)$ | 45,641 | 79 | 2 | 2 | 10 | 0 |
+| $(27,17)$ | 14,303 | 355 | 23 | 23 | 113 | 0 |
+| $(29,18)$ | 1,090,879 | 137 | 3 | 3 | 1 | 0 |
+
+All 28 largest-factor projected-zero profiles are cap-primitive and have
+nonzero complementary obstruction residue. None of the 127 raw-cap pairs
+that collide modulo the largest factor has zero complementary collision
+residual.
+
+**Green and charged-node finding.** The independent response pass sharpens
+the CTF-E15 sign observation and exhausts the charged standard trees:
+
+```math
+\begin{aligned}
+\#\{\text{Green-order passes / falsifiers}\}&=5261/0,\\
+\#\{\text{first-return refinement intervals}\}&=14447,\\
+\#\{\text{standard nodes / internal nodes}\}&=173831/84285,\\
+\#\{\text{inactive zero nodes}\}&=34157,\\
+\#\{\text{active nonzero nodes}\}&=139674,\\
+\#\{\text{proper active neutral nodes}\}&=0.
+\end{aligned}
+```
+
+Every contraction and child-composition identity passes. Both root children
+are active and nonneutral for all 5,261 pairs. After orienting $\Delta y$
+positively, their charge-sign patterns are
+
+```text
+"++": 3,515; "+-": 1,083; "-+": 663; "--": 0.
+```
+
+The global response-magnitude range is 896 through 140,544. The largest
+exact within-pair condition ratio is $33/14$, attained first by
+`CSA-000005147` on row $(29,18)$.
+
+**Artifacts.**
+
+- [rapid-cycle factual summary](../../../../working_data/cap_tower_first_return/ctf_closure_rapid_cycle_20260730_summary.md)
+- [conditioned run summary](../../../../working_data/cap_tower_first_return/ctf_conditioned_incidence_20260730_summary.md)
+- [projected-zero profiles](../../../../working_data/cap_tower_first_return/ctf_conditioned_incidence_20260730_projected_zero_profiles.csv)
+- [divisor aggregates](../../../../working_data/cap_tower_first_return/ctf_conditioned_incidence_20260730_divisor_aggregates.csv)
+- [large-factor projected zeros](../../../../working_data/cap_tower_first_return/ctf_conditioned_incidence_20260730_large_factor_zero_profiles.csv)
+- [large-factor projected collisions](../../../../working_data/cap_tower_first_return/ctf_conditioned_incidence_20260730_large_factor_raw_cap_collisions.csv)
+- [row-$(27,17)$ ladder aggregates](../../../../working_data/cap_tower_first_return/ctf_conditioned_incidence_20260730_row_27_ladder_aggregates.csv)
+- [inclusion-minimal projected zeros](../../../../working_data/cap_tower_first_return/ctf_conditioned_incidence_20260730_minimal_qzero_profiles.csv)
+- [conditioned metadata](../../../../working_data/cap_tower_first_return/ctf_conditioned_incidence_20260730_metadata.json)
+- [conditioned log](../../../../working_data/cap_tower_first_return/ctf_conditioned_incidence_20260730.log)
+- [Green/charged run summary](../../../../working_data/cap_tower_first_return/ctf_green_charged_20260730_summary.md)
+- [Green pair metrics](../../../../working_data/cap_tower_first_return/ctf_green_charged_20260730_pairs.csv)
+- [charged standard nodes](../../../../working_data/cap_tower_first_return/ctf_green_charged_20260730_standard_nodes.csv)
+- [first-return refinements](../../../../working_data/cap_tower_first_return/ctf_green_charged_20260730_return_intervals.jsonl)
+- [Green falsifiers](../../../../working_data/cap_tower_first_return/ctf_green_charged_20260730_green_falsifiers.csv)
+- [Green/charged metadata](../../../../working_data/cap_tower_first_return/ctf_green_charged_20260730_metadata.json)
+- [conditioned launcher](../../../../working_data/cap_tower_first_return/run_ctf_conditioned_incidence_20260730.zsh)
+- [Green/charged launcher](../../../../working_data/cap_tower_first_return/run_ctf_green_charged_20260730.zsh)
+
+**Reproducibility.**
+
+```text
+screen -dmS ctf-cond-20260730 /bin/zsh working_data/cap_tower_first_return/run_ctf_conditioned_incidence_20260730.zsh
+screen -dmS ctf-green-20260730 /bin/zsh working_data/cap_tower_first_return/run_ctf_green_charged_20260730.zsh
+```
+
+The completed jobs checked the launch-time preregistration hash
+`7b525a3508fae6a2d53f51f70a6e07e2fa1a8d41e636ac48b20cddc81e02d767`.
+After canonical-symbol-only repairs, the current rerun launchers pin the
+mathematically unchanged preregistration at
+`77baf86c992ca5c94338b906f0688d872bcdde27861ce7b9524ed7c20c4d1fa7`.
+The launchers refuse overwrite; a rerun requires fresh output prefixes.
+
+**Research significance.** Prime-local, largest-factor, partial-CRT, and
+inclusion-minimal projected analogues of CTF-C1 all fail on this complete
+finite universe. Any proof of full CTF-C1 must use coordination that is lost
+after projection to a proper divisor. The charged-node census strengthens
+the root-seam wall throughout the canonical tree: proper active pieces
+retain nonzero charge, so a useful recursion must propagate charge and
+boundary-response data rather than search for neutral children.
+
+**Boundary.** No nonzero full-zero profile occurs. Full-modulus CTF-C1 is
+therefore neither tested nor falsified, and projected counterexamples are
+not full-modulus counterexamples. Green no-crossing remains conjectural
+beyond the frozen 5,261-pair catalog. The charged census establishes no
+finite seam kernel, cone theorem, bounded normalized interval, or compressed
+first-return grammar. Counts above refer to profile-modulus records and node
+occurrences, not always to distinct profiles or abstract node types.
+
+## CTF-E17. Million-profile sampled obstruction separation on row $(31,19)$
+
+**Status:** Empirical — sampled; independently replayed and audited.
+
+**Question.** Does a large uniform sample from the next coprime
+rational-Catalan language expose new full same-class pairs on which to
+falsify Green no-crossing, and how does its full collision count compare
+with proper-factor projections?
+
+**Domain.** The sampled row is
+
+```math
+(n,u,z)=(31,19,12),
+\qquad
+D=2^{31}-3^{19}=985222181
+=19\cdot23\cdot2254513.
+```
+
+CTF-R13c gives 4,552,275 legal profiles including zero, hence 4,552,274
+positive profiles. The sample consists of 1,000,000 distinct positive
+profiles, exactly the fraction
+
+```math
+\frac{1000000}{4552274}
+=
+\frac{500000}{2276137}
+=
+0.2196704328\ldots
+```
+
+of that positive language.
+
+**Method and arithmetic.** With seed `20260730`,
+`tools/probe_ctf_green_sampler.py` draws weak compositions of 12 into 19
+labeled parts exactly uniformly by stars and bars, rotates each at its
+unique coprime cycle-lemma maximum, validates the reconstructed legal
+profile, rejects zero and duplicates, and computes the common-height
+obstruction with exact Python integers. Rejection of duplicates makes the
+accepted sequence a uniform sample without replacement.
+
+The preregistered stopping rule was the first Green falsifier, 250 full
+same-class pairs, or 1,000,000 distinct positive profiles. Independent
+replay from the seed reproduced all 1,129,076 draws, every root shift,
+accepted bridge, profile identifier, draw index, native height, fixed
+residue, and the final RNG state.
+
+**Finding.**
+
+```math
+\begin{aligned}
+\#\{\text{draws}\}&=1129076,\\
+\#\{\text{accepted distinct positive profiles}\}&=1000000,\\
+\#\{\text{duplicate rooted profiles}\}&=129076,\\
+\#\{\text{distinct full residues}\}&=1000000,\\
+\#\{\text{full same-class pairs}\}&=0.
+\end{aligned}
+```
+
+No zero profile was drawn. The uniform-residue birthday baseline at this
+sample size is $507.499231790\ldots$ unordered pairs, but the observed full
+count is zero. Therefore no new Green response was exposed and the Green
+sign predicate was not exercised.
+
+Proper-factor collisions are nevertheless abundant:
+
+| modulus | occupied buckets | repeated buckets | unordered collision pairs | bucket-size range |
+|---:|---:|---:|---:|---:|
+| 19 | 19 | 19 | 26,315,622,243 | 52,320--53,033 |
+| 23 | 23 | 23 | 21,739,009,491 | 43,194--43,922 |
+| 437 | 437 | 437 | 1,144,019,000 | 2,185--2,421 |
+| 2,254,513 | 811,088 | 163,892 | 216,674 | 1--6 |
+| $D$ | 1,000,000 | 0 | 0 | 1 |
+
+Thus the sampled separation is an exact full-CRT anti-alignment, not
+injectivity at every proper factor.
+
+The full residues also are not coarsely spaced. Their minimum cyclic gap is
+one, attained 2,655 times; their unique maximum gap is 13,962; the wrap gap
+is 1,287; the median gap is 690; and 7,139 distinct gap sizes occur.
+
+Among the sampled profiles, 1,449,159 legal coordinate covers have both
+endpoints present. All obey
+
+```math
+\operatorname{Char}_a
+\left(v^{\mathrm{temp},[12]}(L+e_t)\right)
+\equiv
+\operatorname{Char}_a
+\left(v^{\mathrm{temp},[12]}(L)\right)
+-\omega_t2^{12-L_t-1}
+\pmod D
+```
+
+with zero failures across 97 phase-height classes. Least nonnegative
+residues decrease on 786,100 of these covers and increase on 663,059, so
+ordinary modular monotonicity does not explain the separation.
+
+**Artifacts.**
+
+- [rapid-cycle factual summary](../../../../working_data/cap_tower_first_return/ctf_closure_rapid_cycle_20260730_summary.md)
+- [sampler summary](../../../../working_data/cap_tower_first_return/ctf_green_sampler_20260730_summary.md)
+- [one-million accepted profiles](../../../../working_data/cap_tower_first_return/ctf_green_sampler_20260730_profiles.csv)
+- [neutral-pair stream](../../../../working_data/cap_tower_first_return/ctf_green_sampler_20260730_pairs.csv)
+- [falsifier stream](../../../../working_data/cap_tower_first_return/ctf_green_sampler_20260730_falsifiers.jsonl)
+- [metadata](../../../../working_data/cap_tower_first_return/ctf_green_sampler_20260730_metadata.json)
+- [checkpoint with RNG state](../../../../working_data/cap_tower_first_return/ctf_green_sampler_20260730_checkpoint.json)
+- [events](../../../../working_data/cap_tower_first_return/ctf_green_sampler_20260730_events.jsonl)
+- [failure stream](../../../../working_data/cap_tower_first_return/ctf_green_sampler_20260730_failures.jsonl)
+- [log](../../../../working_data/cap_tower_first_return/ctf_green_sampler_20260730.log)
+- [launcher](../../../../working_data/cap_tower_first_return/run_ctf_green_sampler_20260730.zsh)
+
+The profile CSV SHA-256 is
+`1179f98741b0912a95c678a748fe489c645784d593ba81053ae4ea64e2532ecb`.
+
+**Reproducibility.**
+
+```text
+screen -dmS ctf-green31-20260730 /bin/zsh working_data/cap_tower_first_return/run_ctf_green_sampler_20260730.zsh
+```
+
+The launcher pins the tool, focused test, and preregistration hashes and
+refuses overwrite.
+
+**Research significance.** The row-$(31,19)$ obstruction map is far more
+separating on this large sample than the uniform-residue incidence budget
+predicts, even though each proper CRT projection has many collisions. This
+strengthens the evidence that full obstruction equality is governed by
+coordinated arithmetic rather than independent residue occupancy and warns
+that the binary birthday heuristic is only an exposure budget.
+
+**Boundary.** This is a deterministic-seed uniform sample, not an exhaustive
+row census. It does not prove full injectivity on row $(31,19)$, constrain
+the unsampled 3,552,274 positive profiles without a statistical model, or
+make a claim on any other row. Because it contains no full same-class pair,
+it neither supports nor falsifies Green no-crossing on new data.

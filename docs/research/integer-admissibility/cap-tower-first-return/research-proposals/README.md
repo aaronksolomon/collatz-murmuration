@@ -45,7 +45,7 @@ the completed-round status.
 | Proposal | Date | Status | Scope |
 |---|---|---|---|
 | [`CTF Geometry and Mechanics`](../ctf-geometry-mechanics-proposal-2026-07-28.md) | 2026-07-28 | **Completed** | First mechanism-development round through the formal audits, M1--M4, Step 5, and the controlled M7 genealogy pass; this does not assert that every optional probe in the original proposal ran. |
-| [`Closure Structure`](closure-structure-2026-07-29.md) | 2026-07-29 | **Accepted** | Active local unit for intrinsic legal geometry, legal exchange atoms, vertical cap structure, standard-word seams, and recurring closure synthesis. |
+| [`Closure Structure`](closure-structure-2026-07-29.md) | 2026-07-29 | **Completed** | Adaptive full-E1 closure incidence and atom round completed through CTF-E15; all authorized finite branches have exact dispositions and the next theory handoff is prepared. |
 
 ## Preservation and promotion
 

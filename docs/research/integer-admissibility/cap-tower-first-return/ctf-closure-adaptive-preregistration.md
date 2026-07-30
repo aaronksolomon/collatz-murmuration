@@ -102,6 +102,17 @@ If a repeated full class exists, a second input pass must recover every
 member of every repeated class. No pair sample may substitute for complete
 member recovery.
 
+All witness orderings are frozen. A positive member has kind code 1 and its
+E1 ordinal; a zero control has kind code 0 and ordinal sentinel $-1$.
+Within a fixed class, use
+
+```text
+(kind code, ordinal sentinel).
+```
+
+The maximum-fiber witness first minimizes `(n,u,fixed residue)` among
+maximum-size fibers and then uses that member order.
+
 ## 4. Raw proper-cap collision convention
 
 For each positive-height profile, independently reconstruct
@@ -146,6 +157,31 @@ not instantiate CTF-R14a. The diagnostic is useful only to identify which
 primary factors obstruct lifting and to supply a finite target for later
 theory.
 
+The quotient continuation is exhausted in this census itself. For every
+modulus, partition the projected fixed-height pair count into:
+
+```text
+full-class lifts
+quotient-only failures to lift
+```
+
+and partition projected proper-cap collision pairs in the same way. The
+full-lift counts are independently known from the corresponding full-$D$
+classes and raw collisions; quotient-only counts are the exact differences.
+No projected pair analyzer is authorized after these partitions. The fixed
+projected-zero witnesses minimize
+
+```text
+(full residue, kind code, ordinal sentinel),
+```
+
+with at most the first two distinct nonzero full classes retained. A
+projected cap witness minimizes
+
+```text
+(source E1 ordinal, lower depth, upper depth).
+```
+
 ## 6. Adaptive branch protocol
 
 The round proceeds without another pause inside this exact scope:
@@ -154,20 +190,21 @@ The round proceeds without another pause inside this exact scope:
 2. if repeated full fixed-height fibers exist, recover their complete
    membership and run an exact intrinsic neutral-composite analysis;
 3. if full raw cap collisions exist, run the CTF-R14a witness analyzer;
-4. inspect every proper-primary diagnostic regardless of whether the
-   corresponding full branch is populated;
-5. follow a quotient branch only far enough to measure lift failure exactly;
+4. inspect every proper-primary lift/nonlift partition regardless of whether
+   the corresponding full branch is populated;
+5. stop every quotient branch at that frozen aggregate and witness record;
    do not import positive-Green or full-cokernel conclusions into it; and
 6. stop a branch when it is empty, tautologically reconstructive, or lacks
    the hypothesis needed to evaluate a closure-specific discriminator.
 
 For a repeated full fiber, the intrinsic composite analysis must be frozen
 before execution. Its basic candidate relation is the exact lattice-interval
-betweenness relation: a neutral pair is indecomposable when no third member
+betweenness relation: a neutral pair is an interval atom when no third member
 of that same fixed-height fiber lies coordinatewise between its endpoints.
-Any stronger atom, standard-seam, or rank claim requires a separate frozen
-definition and a proved decreasing decomposition. That second-stage
-definition is frozen in
+The analysis may additionally measure the broader strict-rank lens, but it
+must keep its atom population and recursive decomposition separately typed.
+Any standard-seam or rank claim requires a separate frozen definition and a
+proved decreasing decomposition. That second-stage definition is frozen in
 [`ctf-closure-atom-preregistration.md`](ctf-closure-atom-preregistration.md).
 
 The round does not extend to new rows, sampled profiles, larger genealogy

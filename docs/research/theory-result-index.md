@@ -762,6 +762,19 @@ Source:
   nonempty zero ideal is cap-primitive; coprime gap-word primitivity is
   automatic rather than a separate tie-breaker.
 
+- **Rational-Catalan cardinality and legal-language entropy (CTF-R13c).** —
+  *Proved for coprime CTF legal-profile clocks; the positive-$D$ comparison
+  additionally uses imported CC-R11.* The legal lattice has exactly
+  $\frac1n\binom nu$ members, including zero. With $\theta_n=u/n$, its
+  logarithmic size is
+  $n\operatorname{Ent}_2(\theta_n)-\frac32\log_2n+O(1)$ away from the
+  endpoint densities, while
+  $\log_2(\#\operatorname{Legal}(a)/D)
+  =n(\operatorname{Ent}_2(\theta_n)-1)+O(\log n)$.
+  At $\theta_*=1/\log_2 3$, the unary exponent is
+  $-0.0500444728116696\ldots$; this is a cardinality budget, not a residue
+  equidistribution theorem.
+
 - **Scale-free vertical cap calculus and positive transfer lift (CTF-R14).**
   — *Proved for normalized legal profiles on a fixed positive-determinant
   binary indexed row, with integral terminal claims on the positive integral
