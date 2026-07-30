@@ -12,7 +12,7 @@ import signal
 import sys
 import time
 from collections import Counter, defaultdict
-from collections.abc import Iterable, Sequence
+from collections.abc import Callable, Iterable, Sequence
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -26,7 +26,7 @@ ensure_project_root_on_path()
 from tools.probe_adversarial_admissibility_deficit import mechanical_increments  # noqa: E402
 from tools.probe_constrained_rho_floor_loss import mechanical_weights  # noqa: E402
 from tools.probe_ctf_cap_towers import cap_residues  # noqa: E402
-from tools.probe_ctf_exchange_incidence import exchange_response  # noqa: E402
+from tools.probe_ctf_exchange_incidence import cyclic_support_span, exchange_response  # noqa: E402
 from tools.probe_ctf_global_scale_wall import response_numerators  # noqa: E402
 
 SCHEMA_VERSION = "ctf-closure-fixed-height-atoms-v1"
@@ -92,7 +92,8 @@ PAIR_FIELDS = (
     "canonical_right_rank",
     "canonical_left_pair_id",
     "canonical_right_pair_id",
-    "atom",
+    "fixed_height_interval_atom",
+    "fixed_height_strict_rank_atom",
     "meet_bridge",
     "join_bridge",
     "meet_fixed_residue",
@@ -106,13 +107,28 @@ PAIR_FIELDS = (
     "response_numerators",
     "response_character_quotient",
     "response_integral_valid",
+    "response_sign_pattern",
+    "response_support",
+    "response_support_size",
+    "response_cyclic_span",
+    "response_l1",
+    "response_linf",
     "standard_tree_sha256",
     "least_standard_node",
+    "least_standard_node_depth",
+    "least_standard_left_child_length",
+    "least_standard_right_child_length",
+    "least_standard_seam_location",
+    "least_standard_left_support",
+    "least_standard_right_support",
     "left_mix",
     "right_mix",
     "standard_seam_splittable",
+    "m3_expected_match",
     "m3_match",
     "m3_pair_id",
+    "m3_history_pointer",
+    "m3_endpoints_valid",
     "m3_same_height",
     "m3_delta_v_scaled_valid",
     "m3_delta_y_scaled_valid",
@@ -124,28 +140,33 @@ PAIR_FIELDS = (
     "validation_failures",
 )
 
-ATOM_FIELDS = (
-    "schema_version",
-    "pair_id",
+ATOM_FIELDS = PAIR_FIELDS
+
+FIBER_FIELDS = (
     "n",
     "u",
     "z",
     "denominator",
     "fixed_residue",
-    "fiber_size",
-    "rank",
-    "left_member_key",
-    "right_member_key",
-    "left_bridge",
-    "right_bridge",
-    "edit_support",
-    "comparable",
-    "meet_fixed_residue",
-    "join_fixed_residue",
-    "standard_seam_splittable",
-    "m3_match",
-    "m3_certificate_valid",
-    "validation_ok",
+    "members",
+    "pairs",
+    "interval_atoms",
+    "strict_rank_atoms",
+    "interval_only_atoms",
+    "atom_union_records",
+    "decomposable_pairs",
+    "geodesically_splittable_pairs",
+    "standard_seam_splittable_pairs",
+    "comparable_pairs",
+    "meet_in_fiber_pairs",
+    "join_in_fiber_pairs",
+    "m3_expected_matches",
+    "m3_matches",
+    "m3_certified_matches",
+    "m3_missing_expected_matches",
+    "validation_failures",
+    "maximum_rank",
+    "maximum_decomposition_depth",
 )
 
 ROW_FIELDS = (
@@ -156,15 +177,20 @@ ROW_FIELDS = (
     "repeated_fibers",
     "members",
     "pairs",
-    "atoms",
+    "interval_atoms",
+    "strict_rank_atoms",
+    "interval_only_atoms",
+    "atom_union_records",
     "decomposable_pairs",
     "geodesically_splittable_pairs",
     "standard_seam_splittable_pairs",
     "comparable_pairs",
     "meet_in_fiber_pairs",
     "join_in_fiber_pairs",
+    "m3_expected_matches",
     "m3_matches",
     "m3_certified_matches",
+    "m3_missing_expected_matches",
     "validation_failures",
     "maximum_fiber_size",
     "maximum_rank",
@@ -178,6 +204,23 @@ class _SignalStop(RuntimeError):
     def __init__(self, signal_name: str) -> None:
         super().__init__(signal_name)
         self.signal_name = signal_name
+
+
+@dataclass
+class DeferredSignal:
+    """Remember a process signal and raise only at a durable operation boundary."""
+
+    signal_name: str | None = None
+
+    def request(self, signum: int, _frame: object) -> None:
+        """Record the first requested signal without interrupting an active write."""
+        if self.signal_name is None:
+            self.signal_name = signal.Signals(signum).name
+
+    def raise_if_requested(self) -> None:
+        """Raise the internal stop exception at a caller-declared safe boundary."""
+        if self.signal_name is not None:
+            raise _SignalStop(self.signal_name)
 
 
 @dataclass(frozen=True)
@@ -214,8 +257,9 @@ class Member:
     @property
     def numeric_key(self) -> tuple[object, ...]:
         """Return the frozen numeric tie-break key for this member."""
-        ordinal: int | str = "" if self.input_ordinal is None else self.input_ordinal
-        return (self.height, self.bridge, self.member_kind, ordinal)
+        kind_code = 0 if self.member_kind == "zero_control" else 1
+        ordinal = -1 if self.input_ordinal is None else self.input_ordinal
+        return (self.height, self.bridge, kind_code, ordinal)
 
 
 @dataclass(frozen=True)
@@ -298,7 +342,17 @@ def _sha256(path: Path) -> str:
 
 def _write_json_atomic(path: Path, payload: dict[str, object]) -> None:
     temporary = path.with_suffix(path.suffix + ".tmp")
-    temporary.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    with temporary.open("x", encoding="utf-8") as handle:
+        handle.write(json.dumps(payload, indent=2, sort_keys=True) + "\n")
+        _flush(handle, sync=True)
+    temporary.replace(path)
+
+
+def _write_text_atomic(path: Path, text: str) -> None:
+    temporary = path.with_suffix(path.suffix + ".tmp")
+    with temporary.open("x", encoding="utf-8") as handle:
+        handle.write(text)
+        _flush(handle, sync=True)
     temporary.replace(path)
 
 
@@ -337,7 +391,7 @@ def profile_rank(left: Sequence[int], right: Sequence[int]) -> int:
     """Return the frozen L1 profile-edit rank."""
     if len(left) != len(right):
         raise ValueError("profile ranks require equal dimensions")
-    return sum(abs(first - second) for first, second in zip(left, right, strict=True))
+    return sum(abs(first - second) for first, second in zip(left[:-1], right[:-1], strict=True))
 
 
 def coordinatewise_between(candidate: Sequence[int], left: Sequence[int], right: Sequence[int]) -> bool:
@@ -408,6 +462,16 @@ def least_standard_node(node: StandardNode, support: Sequence[int]) -> StandardN
         else:
             break
     return current
+
+
+def standard_node_depth(root: StandardNode, target: StandardNode) -> int:
+    """Return the edge depth of ``target`` inside ``root``."""
+    if root is target:
+        return 0
+    for child in (root.left, root.right):
+        if child is not None and child.start <= target.start and target.stop <= child.stop:
+            return 1 + standard_node_depth(child, target)
+    raise ValueError("target node is not contained in the standard-word tree")
 
 
 def standard_tree_sha256(tree: StandardNode) -> str:
@@ -486,6 +550,10 @@ def reconstruct_member(  # noqa: C901
         raise ValueError("member kind and input ordinal disagree")
     if member_kind == "zero_control" and (height != 0 or any(bridge)):
         raise ValueError("zero control is not the zero ideal")
+    if member_kind == "positive" and (height == 0 or not any(bridge)):
+        raise ValueError("positive member is the zero ideal")
+    if ordinal is not None and ordinal < 1:
+        raise ValueError("positive member ordinal must be positive")
     class_size = int(raw["class_size"])
     if class_size < 2:
         raise ValueError("repeated-member input contains a singleton class")
@@ -597,21 +665,25 @@ def _mix_analysis(
     }
 
 
-def _m3_tail_checks(raw: dict[str, str]) -> tuple[bool, bool, int | None]:
+def _m3_tail_checks(raw: dict[str, str], *, dimension: int) -> tuple[bool, bool, int | None]:
     history = json.loads(raw["signed_digit_debt_history"])
     if not isinstance(history, dict):
         raise ValueError("M3 signed history is not an object")
     shared = history.get("tail_shared_exactly") is True
     terminal_debt = history.get("terminal_delta_debt")
     terminal_response = history.get("terminal_delta_response")
-    terminal_zero = (
-        isinstance(terminal_debt, list)
-        and isinstance(terminal_response, list)
-        and all(value == 0 for value in terminal_debt)
-        and all(value == 0 for value in terminal_response)
-    )
+
+    def is_zero_vector(value: object) -> bool:
+        return (
+            isinstance(value, list)
+            and len(value) == dimension
+            and all(isinstance(item, int) and not isinstance(item, bool) and item == 0 for item in value)
+        )
+
+    terminal_zero = is_zero_vector(terminal_debt) and is_zero_vector(terminal_response)
     scale = history.get("common_tail_scale")
-    return shared, terminal_zero, int(scale) if isinstance(scale, int) else None
+    common_tail_scale = scale if isinstance(scale, int) and not isinstance(scale, bool) and scale >= 0 else None
+    return shared, terminal_zero, common_tail_scale
 
 
 def load_m3_records(
@@ -619,6 +691,7 @@ def load_m3_records(
     *,
     relevant_ordinals: set[tuple[int, int, int, int]],
     progress_seconds: float,
+    on_progress: Callable[[int, int], None] | None = None,
 ) -> dict[tuple[int, int, int, int], dict[str, object]]:
     """Load only M3 records whose positive endpoint ordinals occur in this panel."""
     required = {
@@ -629,6 +702,8 @@ def load_m3_records(
         "endpoint2_ordinal",
         "endpoint1_height",
         "endpoint2_height",
+        "endpoint1_bridge",
+        "endpoint2_bridge",
         "delta_v",
         "delta_y",
         "signed_digit_debt_history",
@@ -652,13 +727,23 @@ def load_m3_records(
             if key in relevant_ordinals:
                 if key in found:
                     raise ValueError(f"duplicate M3 endpoint pair {key}")
-                shared, terminal_zero, common_tail_scale = _m3_tail_checks(raw)
+                shared, terminal_zero, common_tail_scale = _m3_tail_checks(raw, dimension=u)
                 found[key] = {
                     "pair_id": raw["pair_id"],
                     "endpoint1_ordinal": first,
                     "endpoint2_ordinal": second,
                     "endpoint1_height": int(raw["endpoint1_height"]),
                     "endpoint2_height": int(raw["endpoint2_height"]),
+                    "endpoint1_bridge": _parse_vector(
+                        raw["endpoint1_bridge"],
+                        field="M3 endpoint1_bridge",
+                        length=u + 1,
+                    ),
+                    "endpoint2_bridge": _parse_vector(
+                        raw["endpoint2_bridge"],
+                        field="M3 endpoint2_bridge",
+                        length=u + 1,
+                    ),
                     "delta_v": _parse_vector(raw["delta_v"], field="M3 delta_v", length=u),
                     "delta_y": _parse_vector(raw["delta_y"], field="M3 delta_y", length=u),
                     "tail_shared_exactly": shared,
@@ -667,26 +752,39 @@ def load_m3_records(
                 }
             now = time.time()
             if now - last_progress >= progress_seconds:
+                if on_progress is not None:
+                    on_progress(scanned, len(found))
                 print(f"[m3-scan] rows={scanned} matches={len(found)} elapsed={now - started:.1f}s", flush=True)
                 last_progress = now
+    if on_progress is not None:
+        on_progress(scanned, len(found))
     print(f"[m3-scan] complete rows={scanned} matches={len(found)}", flush=True)
     return found
 
 
 def build_pair_catalog(  # noqa: C901
     groups: dict[tuple[int, int, int], tuple[Member, ...]],
+    *,
+    on_progress: Callable[[int, int, int, int], None] | None = None,
+    on_pair: Callable[[PairNode], None] | None = None,
 ) -> tuple[list[PairNode], dict[tuple[tuple[object, ...], tuple[object, ...]], PairNode]]:
     """Enumerate all pairs and freeze their canonical strict-rank splitters."""
     catalog: list[PairNode] = []
     lookup: dict[tuple[tuple[object, ...], tuple[object, ...]], PairNode] = {}
     next_id = 1
-    for key in sorted(groups):
+    total_fibers = len(groups)
+    pairs_built = 0
+    splitter_checks = 0
+    for fiber_index, key in enumerate(sorted(groups), start=1):
         members = groups[key]
-        distances = {
-            _member_pair_key(first, second): profile_rank(first.bridge, second.bridge)
-            for index, first in enumerate(members)
-            for second in members[index + 1 :]
-        }
+        distances: dict[tuple[tuple[object, ...], tuple[object, ...]], int] = {}
+        distance_checks = 0
+        for index, first in enumerate(members):
+            for second in members[index + 1 :]:
+                distances[_member_pair_key(first, second)] = profile_rank(first.bridge, second.bridge)
+                distance_checks += 1
+                if on_progress is not None and distance_checks % 1_024 == 0:
+                    on_progress(fiber_index - 1, total_fibers, pairs_built, splitter_checks)
         for index, left in enumerate(members):
             for right in members[index + 1 :]:
                 pair_key = _member_pair_key(left, right)
@@ -696,9 +794,14 @@ def build_pair_catalog(  # noqa: C901
                 for candidate in members:
                     if candidate in {left, right}:
                         continue
+                    splitter_checks += 1
                     left_rank = distances[_member_pair_key(left, candidate)]
                     right_rank = distances[_member_pair_key(candidate, right)]
-                    if coordinatewise_between(candidate.bridge, left.bridge, right.bridge):
+                    coordinate_between = coordinatewise_between(candidate.bridge, left.bridge, right.bridge)
+                    rank_geodesic = left_rank + right_rank == rank
+                    if coordinate_between != rank_geodesic:
+                        raise ArithmeticError("coordinate and rank geodesic predicates disagree")
+                    if coordinate_between:
                         geodesic.append(candidate)
                     if left_rank < rank and right_rank < rank:
                         strict.append(
@@ -709,6 +812,8 @@ def build_pair_catalog(  # noqa: C901
                                 right_rank,
                             )
                         )
+                    if on_progress is not None and splitter_checks % 1_024 == 0:
+                        on_progress(fiber_index - 1, total_fibers, pairs_built, splitter_checks)
                 strict.sort(key=lambda item: item[0])
                 canonical = strict[0] if strict else None
                 node = PairNode(
@@ -724,6 +829,11 @@ def build_pair_catalog(  # noqa: C901
                 catalog.append(node)
                 lookup[pair_key] = node
                 next_id += 1
+                pairs_built += 1
+                if on_pair is not None:
+                    on_pair(node)
+        if on_progress is not None:
+            on_progress(fiber_index, total_fibers, pairs_built, splitter_checks)
     for node in catalog:
         if node.canonical_splitter is None:
             continue
@@ -735,18 +845,52 @@ def build_pair_catalog(  # noqa: C901
     return catalog, lookup
 
 
+def _catalog_record(node: PairNode) -> dict[str, object]:
+    """Return one durable pre-analysis pair-catalog record."""
+    canonical = node.canonical_splitter
+    child_ranks = node.canonical_child_ranks
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "record_type": "pair_catalog",
+        "pair_id": node.pair_id,
+        "n": node.left.row.n,
+        "u": node.left.row.u,
+        "z": node.left.row.z,
+        "denominator": node.left.row.denominator,
+        "fixed_residue": node.left.fixed_residue,
+        "fiber_size": node.left.class_size,
+        "left_member_key": node.left.member_key,
+        "right_member_key": node.right.member_key,
+        "left_member_numeric_key": node.left.numeric_key,
+        "right_member_numeric_key": node.right.numeric_key,
+        "rank": node.rank,
+        "geodesic_splitter_member_keys": [member.member_key for member in node.geodesic_splitters],
+        "strict_rank_splitter_member_keys": [member.member_key for member in node.strict_splitters],
+        "canonical_splitter_member_key": None if canonical is None else canonical.member_key,
+        "canonical_splitter_numeric_key": None if canonical is None else canonical.numeric_key,
+        "canonical_child_ranks": None if child_ranks is None else list(child_ranks),
+        "fixed_height_interval_atom": not node.geodesic_splitters,
+        "fixed_height_strict_rank_atom": canonical is None,
+    }
+
+
 def _pair_record(  # noqa: C901
     node: PairNode,
     *,
     members: tuple[Member, ...],
     tree: StandardNode,
     m3_records: dict[tuple[int, int, int, int], dict[str, object]],
+    m3_authoritative: bool,
 ) -> dict[str, object]:
     left = node.left
     right = node.right
     row = left.row
     failures: list[str] = []
     bridge_members = {member.bridge: member for member in members}
+    if left.fixed_residue != right.fixed_residue:
+        failures.append("endpoint_fixed_classes_differ")
+    if node.rank == 1:
+        failures.append("rank_one_neutral_pair")
     meet = tuple(min(first, second) for first, second in zip(left.bridge, right.bridge, strict=True))
     join = tuple(max(first, second) for first, second in zip(left.bridge, right.bridge, strict=True))
     if not is_legal_bridge(meet, row.increments) or not is_legal_bridge(join, row.increments):
@@ -787,18 +931,36 @@ def _pair_record(  # noqa: C901
             response_valid = False
     if not response_valid:
         failures.append("fixed_source_response_not_exactly_integral")
+    response_pattern = "".join("+" if value > 0 else "-" if value < 0 else "0" for value in integral_response)
+    response_support = tuple(index for index, value in enumerate(integral_response) if value)
+    response_span = cyclic_support_span(response_support, period=row.u)
+    response_l1 = sum(abs(value) for value in integral_response)
+    response_linf = max((abs(value) for value in integral_response), default=0)
     support = tuple(
         phase
         for phase, (first, second) in enumerate(zip(left.bridge[:-1], right.bridge[:-1], strict=True))
         if first != second
     )
     standard_node = least_standard_node(tree, support)
+    standard_depth = standard_node_depth(tree, standard_node)
+    left_standard_support: tuple[int, ...] = ()
+    right_standard_support: tuple[int, ...] = ()
+    seam_location: int | None = None
+    left_child_length: int | None = None
+    right_child_length: int | None = None
     left_mix: dict[str, object]
     right_mix: dict[str, object]
     if standard_node.left is None or standard_node.right is None:
         left_mix = {"accepted": False, "reason": "least_node_is_leaf"}
         right_mix = {"accepted": False, "reason": "least_node_is_leaf"}
     else:
+        seam_location = standard_node.left.stop
+        left_child_length = standard_node.left.u
+        right_child_length = standard_node.right.u
+        left_standard_support = tuple(phase for phase in support if phase < seam_location)
+        right_standard_support = tuple(phase for phase in support if phase >= seam_location)
+        if not left_standard_support or not right_standard_support:
+            failures.append("least_standard_node_does_not_split_support")
         left_mix = _mix_analysis(
             base=left,
             donor=right,
@@ -818,9 +980,17 @@ def _pair_record(  # noqa: C901
             bridge_members=bridge_members,
         )
     standard_splittable = left_mix.get("accepted") is True and right_mix.get("accepted") is True
+    interval_atom = not node.geodesic_splitters
+    strict_rank_atom = node.canonical_splitter is None
+    if interval_atom and standard_splittable:
+        failures.append("interval_atom_is_standard_seam_splittable")
+    if strict_rank_atom and standard_splittable:
+        failures.append("strict_rank_atom_is_standard_seam_splittable")
 
     m3_match = False
     m3_pair_id = ""
+    m3_history_pointer = ""
+    m3_endpoints_valid: bool | None = None
     m3_same_height: bool | None = None
     m3_delta_v_valid: bool | None = None
     m3_delta_y_valid: bool | None = None
@@ -828,6 +998,12 @@ def _pair_record(  # noqa: C901
     m3_terminal_zero: bool | None = None
     m3_common_tail_scale: int | None = None
     m3_valid: bool | None = None
+    m3_expected = (
+        m3_authoritative
+        and left.input_ordinal is not None
+        and right.input_ordinal is not None
+        and left.height == right.height
+    )
     if left.input_ordinal is not None and right.input_ordinal is not None:
         m3_key = (
             row.n,
@@ -839,15 +1015,24 @@ def _pair_record(  # noqa: C901
         if m3 is not None:
             m3_match = True
             m3_pair_id = str(m3["pair_id"])
+            m3_history_pointer = f"pair_id={m3_pair_id}:signed_digit_debt_history"
             endpoint1 = int(m3["endpoint1_ordinal"])
             endpoint2 = int(m3["endpoint2_ordinal"])
             by_ordinal = {left.input_ordinal: left, right.input_ordinal: right}
             first = by_ordinal[endpoint1]
             second = by_ordinal[endpoint2]
-            m3_same_height = first.height == second.height == int(m3["endpoint1_height"]) == int(m3["endpoint2_height"])
+            m3_endpoints_valid = (
+                first.height == int(m3["endpoint1_height"])
+                and second.height == int(m3["endpoint2_height"])
+                and first.bridge == tuple(m3["endpoint1_bridge"])  # type: ignore[arg-type]
+                and second.bridge == tuple(m3["endpoint2_bridge"])  # type: ignore[arg-type]
+            )
+            m3_same_height = m3_endpoints_valid and first.height == second.height
             m3_tail_shared = bool(m3["tail_shared_exactly"])
             m3_terminal_zero = bool(m3["terminal_zero"])
             m3_common_tail_scale = m3["common_tail_scale"]  # type: ignore[assignment]
+            if not m3_endpoints_valid:
+                failures.append("m3_endpoint_reconstruction_failed")
             if m3_same_height:
                 stored_delta_v = tuple(m3["delta_v"])  # type: ignore[arg-type]
                 stored_delta_y = tuple(m3["delta_y"])  # type: ignore[arg-type]
@@ -871,9 +1056,25 @@ def _pair_record(  # noqa: C901
                 if first is right and second is left:
                     expected_response = tuple(-value for value in integral_response)
                 m3_delta_y_valid = m3_delta_y_valid and fixed_response_m3 == expected_response
-                m3_valid = m3_delta_v_valid and m3_delta_y_valid and m3_tail_shared and m3_terminal_zero
+                m3_valid = (
+                    m3_endpoints_valid
+                    and m3_delta_v_valid
+                    and m3_delta_y_valid
+                    and m3_tail_shared
+                    and m3_terminal_zero
+                    and m3_common_tail_scale is not None
+                )
                 if not m3_valid:
                     failures.append("m3_same_height_certificate_failed")
+            else:
+                m3_valid = bool(
+                    m3_endpoints_valid and m3_tail_shared and m3_terminal_zero and m3_common_tail_scale is not None
+                )
+                if not m3_valid:
+                    failures.append("m3_terminal_certificate_failed")
+        elif m3_expected:
+            m3_valid = False
+            failures.append("m3_expected_same_height_match_missing")
 
     comparable = all(first <= second for first, second in zip(left.bridge, right.bridge, strict=True)) or all(
         second <= first for first, second in zip(left.bridge, right.bridge, strict=True)
@@ -923,7 +1124,8 @@ def _pair_record(  # noqa: C901
         "canonical_right_rank": "" if child_ranks is None else child_ranks[1],
         "canonical_left_pair_id": "" if child_ids is None else child_ids[0],
         "canonical_right_pair_id": "" if child_ids is None else child_ids[1],
-        "atom": _bool_text(canonical is None),
+        "fixed_height_interval_atom": _bool_text(interval_atom),
+        "fixed_height_strict_rank_atom": _bool_text(strict_rank_atom),
         "meet_bridge": _json(meet),
         "join_bridge": _json(join),
         "meet_fixed_residue": meet_residue,
@@ -937,13 +1139,28 @@ def _pair_record(  # noqa: C901
         "response_numerators": _json(numerators),
         "response_character_quotient": quotient,
         "response_integral_valid": _bool_text(response_valid),
+        "response_sign_pattern": response_pattern,
+        "response_support": _json(response_support),
+        "response_support_size": len(response_support),
+        "response_cyclic_span": response_span,
+        "response_l1": response_l1,
+        "response_linf": response_linf,
         "standard_tree_sha256": standard_tree_sha256(tree),
         "least_standard_node": _json([standard_node.start, standard_node.stop, standard_node.u, standard_node.z]),
+        "least_standard_node_depth": standard_depth,
+        "least_standard_left_child_length": "" if left_child_length is None else left_child_length,
+        "least_standard_right_child_length": "" if right_child_length is None else right_child_length,
+        "least_standard_seam_location": "" if seam_location is None else seam_location,
+        "least_standard_left_support": _json(left_standard_support),
+        "least_standard_right_support": _json(right_standard_support),
         "left_mix": _json(left_mix),
         "right_mix": _json(right_mix),
         "standard_seam_splittable": _bool_text(standard_splittable),
+        "m3_expected_match": _bool_text(m3_expected),
         "m3_match": _bool_text(m3_match),
         "m3_pair_id": m3_pair_id,
+        "m3_history_pointer": m3_history_pointer,
+        "m3_endpoints_valid": "" if m3_endpoints_valid is None else _bool_text(m3_endpoints_valid),
         "m3_same_height": "" if m3_same_height is None else _bool_text(m3_same_height),
         "m3_delta_v_scaled_valid": "" if m3_delta_v_valid is None else _bool_text(m3_delta_v_valid),
         "m3_delta_y_scaled_valid": "" if m3_delta_y_valid is None else _bool_text(m3_delta_y_valid),
@@ -974,17 +1191,17 @@ def _decomposition_tree(
             "splitter_member_key": None,
             "children": [],
             "leaf_atom_pair_ids": [node.pair_id],
+            "leaf_atom_multiset": [node.pair_id],
+            "distinct_leaf_atom_pair_ids": [node.pair_id],
             "depth": 0,
         }
     else:
         children = tuple(by_id[pair_id] for pair_id in node.canonical_child_ids)
         child_trees = tuple(_decomposition_tree(child, by_id, memo=memo) for child in children)
         leaves = sorted(
-            {
-                str(pair_id)
-                for tree in child_trees
-                for pair_id in tree["leaf_atom_pair_ids"]  # type: ignore[union-attr]
-            }
+            str(pair_id)
+            for tree in child_trees
+            for pair_id in tree["leaf_atom_pair_ids"]  # type: ignore[union-attr]
         )
         result = {
             "pair_id": node.pair_id,
@@ -994,43 +1211,44 @@ def _decomposition_tree(
             "children": list(node.canonical_child_ids),
             "child_ranks": [child.rank for child in children],
             "leaf_atom_pair_ids": leaves,
+            "leaf_atom_multiset": leaves,
+            "distinct_leaf_atom_pair_ids": sorted(set(leaves)),
             "depth": 1 + max(int(tree["depth"]) for tree in child_trees),
         }
     memo[node.pair_id] = result
     return result
 
 
-def _summary(metadata: dict[str, object]) -> str:
-    return f"""# CTF Fixed-Height Closure Atom Analysis
-
-Status: `{metadata["status"]}`
-
-- repeated fibers: `{metadata["repeated_fibers"]}`
-- members: `{metadata["members"]}`
-- unordered pairs: `{metadata["total_pairs"]}`
-- pairs processed: `{metadata["pairs_processed"]}`
-- strict-rank atoms: `{metadata["atoms"]}`
-- decomposable pairs: `{metadata["decomposable_pairs"]}`
-- standard-seam-splittable pairs: `{metadata["standard_seam_splittable_pairs"]}`
-- M3 matches / certified: `{metadata["m3_matches"]}` / `{metadata["m3_certified_matches"]}`
-- validation failures: `{metadata["validation_failures"]}`
-- pair records: `{metadata["pair_path"]}`
-- atom records: `{metadata["atom_path"]}`
-- recursive decompositions: `{metadata["decomposition_path"]}`
-- row aggregates: `{metadata["row_path"]}`
-- checkpoint: `{metadata["checkpoint_path"]}`
-- event stream: `{metadata["event_path"]}`
-- failure stream: `{metadata["failure_path"]}`
-- metadata: `{metadata["metadata_path"]}`
-- log: `{metadata["log_path"]}`
-- command: `{metadata["command"]}`
-- detached session: `{metadata["session_name"]}`
-
-Pairs are complete unordered pairs inside every complete repeated
-`Obs_z` fiber supplied by the incidence pass. Atoms have no third member of
-the same fiber whose two child ranks are both strictly lower. Recursive
-decompositions use the frozen canonical splitter key
-`(max child rank, sum child ranks, member numeric key)`.
+def _status_text(metadata: dict[str, object]) -> str:
+    return f"""CTF fixed-height closure atom analysis
+status: {metadata["status"]}
+repeated_fibers: {metadata["repeated_fibers"]}
+members: {metadata["members"]}
+total_pairs: {metadata["total_pairs"]}
+pairs_processed: {metadata["pairs_processed"]}
+interval_atoms: {metadata["interval_atoms"]}
+strict_rank_atoms: {metadata["strict_rank_atoms"]}
+atom_union_records: {metadata["atom_union_records"]}
+decomposable_pairs: {metadata["decomposable_pairs"]}
+standard_seam_splittable_pairs: {metadata["standard_seam_splittable_pairs"]}
+m3_matches: {metadata["m3_matches"]}
+m3_certified_matches: {metadata["m3_certified_matches"]}
+m3_expected_matches: {metadata["m3_expected_matches"]}
+m3_missing_expected_matches: {metadata["m3_missing_expected_matches"]}
+validation_failures: {metadata["validation_failures"]}
+catalog_path: {metadata["catalog_path"]}
+pair_path: {metadata["pair_path"]}
+atom_path: {metadata["atom_path"]}
+decomposition_path: {metadata["decomposition_path"]}
+fiber_path: {metadata["fiber_path"]}
+row_path: {metadata["row_path"]}
+checkpoint_path: {metadata["checkpoint_path"]}
+event_path: {metadata["event_path"]}
+failure_path: {metadata["failure_path"]}
+metadata_path: {metadata["metadata_path"]}
+log_path: {metadata["log_path"]}
+command: {metadata["command"]}
+session_name: {metadata["session_name"]}
 """
 
 
@@ -1038,6 +1256,11 @@ def run_probe(  # noqa: C901, PLR0915
     *,
     input_path: Path,
     expected_input_sha256: str,
+    expected_members: int,
+    expected_fibers: int,
+    expected_max_fiber_size: int,
+    expected_pairs: int,
+    expected_splitter_checks: int,
     m3_pair_path: Path | None,
     expected_m3_sha256: str | None,
     output_prefix: Path,
@@ -1050,6 +1273,15 @@ def run_probe(  # noqa: C901, PLR0915
     command: str,
 ) -> dict[str, object]:
     """Run the complete repeated-fiber atom analyzer."""
+    expected_counts = (
+        expected_members,
+        expected_fibers,
+        expected_max_fiber_size,
+        expected_pairs,
+        expected_splitter_checks,
+    )
+    if any(value < 1 for value in expected_counts[:4]) or expected_splitter_checks < 0:
+        raise ValueError("expected incidence counts must be positive, except splitter checks may be zero")
     if max_pairs < 1 or max_splitter_checks < 0:
         raise ValueError("resource bounds must be positive")
     if checkpoint_every < 1 or not 0 < progress_seconds <= 3:
@@ -1057,15 +1289,17 @@ def run_probe(  # noqa: C901, PLR0915
     if (m3_pair_path is None) != (expected_m3_sha256 is None):
         raise ValueError("M3 path and expected SHA-256 must be supplied together")
     paths = {
+        "catalog_path": output_prefix.with_name(output_prefix.name + "_catalog.jsonl"),
         "pair_path": output_prefix.with_name(output_prefix.name + "_pairs.csv"),
         "atom_path": output_prefix.with_name(output_prefix.name + "_atoms.csv"),
         "decomposition_path": output_prefix.with_name(output_prefix.name + "_decompositions.jsonl"),
+        "fiber_path": output_prefix.with_name(output_prefix.name + "_fibers.csv"),
         "row_path": output_prefix.with_name(output_prefix.name + "_rows.csv"),
         "metadata_path": output_prefix.with_name(output_prefix.name + "_metadata.json"),
         "checkpoint_path": output_prefix.with_name(output_prefix.name + "_checkpoint.json"),
         "event_path": output_prefix.with_name(output_prefix.name + "_events.jsonl"),
         "failure_path": output_prefix.with_name(output_prefix.name + "_failures.jsonl"),
-        "summary_path": output_prefix.with_name(output_prefix.name + "_summary.md"),
+        "status_path": output_prefix.with_name(output_prefix.name + "_status.txt"),
     }
     for path in paths.values():
         if path.exists() or path.with_suffix(path.suffix + ".tmp").exists():
@@ -1074,8 +1308,20 @@ def run_probe(  # noqa: C901, PLR0915
     if input_sha256 != expected_input_sha256:
         raise ValueError("repeated-member input SHA-256 does not match the pinned digest")
     groups, input_schema = load_members(input_path)
+    members_count = sum(map(len, groups.values()))
+    fibers_count = len(groups)
+    maximum_fiber_size = max(map(len, groups.values()))
     total_pairs = sum(len(members) * (len(members) - 1) // 2 for members in groups.values())
     splitter_checks = sum(len(members) * (len(members) - 1) * (len(members) - 2) // 2 for members in groups.values())
+    actual_counts = (
+        members_count,
+        fibers_count,
+        maximum_fiber_size,
+        total_pairs,
+        splitter_checks,
+    )
+    if actual_counts != expected_counts:
+        raise ValueError(f"exact incidence gate failed: actual={actual_counts}, expected={expected_counts}")
     if total_pairs > max_pairs:
         raise ValueError(f"pair resource gate failed: {total_pairs} > {max_pairs}")
     if splitter_checks > max_splitter_checks:
@@ -1099,14 +1345,6 @@ def run_probe(  # noqa: C901, PLR0915
         m3_sha256 = _sha256(m3_pair_path)
         if m3_sha256 != expected_m3_sha256:
             raise ValueError("M3 input SHA-256 does not match the pinned digest")
-        m3_records = load_m3_records(
-            m3_pair_path,
-            relevant_ordinals=relevant_ordinals,
-            progress_seconds=progress_seconds,
-        )
-    catalog, pair_lookup = build_pair_catalog(groups)
-    if len(catalog) != total_pairs or len(pair_lookup) != total_pairs:
-        raise ArithmeticError("pair catalog cardinality mismatch")
     output_prefix.parent.mkdir(parents=True, exist_ok=True)
     started = time.time()
     metadata: dict[str, object] = {
@@ -1115,6 +1353,11 @@ def run_probe(  # noqa: C901, PLR0915
         "input_schema_version": input_schema,
         "input_path": str(input_path),
         "input_sha256": input_sha256,
+        "expected_members": expected_members,
+        "expected_fibers": expected_fibers,
+        "expected_max_fiber_size": expected_max_fiber_size,
+        "expected_pairs": expected_pairs,
+        "expected_splitter_checks": expected_splitter_checks,
         "m3_pair_path": None if m3_pair_path is None else str(m3_pair_path),
         "m3_sha256": m3_sha256,
         "max_pairs": max_pairs,
@@ -1126,19 +1369,29 @@ def run_probe(  # noqa: C901, PLR0915
         "log_path": str(log_path),
         "command": command,
         "started_unix": started,
-        "repeated_fibers": len(groups),
-        "members": sum(map(len, groups.values())),
+        "repeated_fibers": fibers_count,
+        "members": members_count,
         "total_pairs": total_pairs,
         "pairs_processed": 0,
-        "atoms": 0,
+        "interval_atoms": 0,
+        "strict_rank_atoms": 0,
+        "atom_union_records": 0,
         "decomposable_pairs": 0,
         "standard_seam_splittable_pairs": 0,
+        "m3_expected_matches": 0,
         "m3_matches": 0,
         "m3_certified_matches": 0,
+        "m3_missing_expected_matches": 0,
         "validation_failures": 0,
         "maximum_rank": 0,
-        "maximum_fiber_size": max(map(len, groups.values())),
+        "maximum_fiber_size": maximum_fiber_size,
         "maximum_decomposition_depth": 0,
+        "fiber_records_written": 0,
+        "m3_rows_scanned": 0,
+        "m3_scan_matches": 0,
+        "catalog_fibers_processed": 0,
+        "catalog_pairs_built": 0,
+        "catalog_splitter_checks_done": 0,
         **{name: str(path) for name, path in paths.items()},
     }
     checkpoint_payload: dict[str, object] = {}
@@ -1155,29 +1408,182 @@ def run_probe(  # noqa: C901, PLR0915
                 "stage": stage,
                 "pairs_processed": metadata["pairs_processed"],
                 "total_pairs": total_pairs,
-                "atoms": metadata["atoms"],
+                "interval_atoms": metadata["interval_atoms"],
+                "strict_rank_atoms": metadata["strict_rank_atoms"],
+                "atom_union_records": metadata["atom_union_records"],
                 "decomposable_pairs": metadata["decomposable_pairs"],
+                "m3_expected_matches": metadata["m3_expected_matches"],
+                "m3_missing_expected_matches": metadata["m3_missing_expected_matches"],
                 "validation_failures": metadata["validation_failures"],
                 "current_pair_id": current_pair_id,
                 "maximum_rank": metadata["maximum_rank"],
                 "maximum_fiber_size": metadata["maximum_fiber_size"],
+                "m3_rows_scanned": metadata["m3_rows_scanned"],
+                "m3_scan_matches": metadata["m3_scan_matches"],
+                "catalog_fibers_processed": metadata["catalog_fibers_processed"],
+                "catalog_pairs_built": metadata["catalog_pairs_built"],
+                "catalog_splitter_checks_done": metadata["catalog_splitter_checks_done"],
+                "fiber_records_written": metadata["fiber_records_written"],
                 "elapsed_seconds": metadata["elapsed_seconds"],
             }
         )
         _write_json_atomic(paths["checkpoint_path"], checkpoint_payload)
         _write_json_atomic(paths["metadata_path"], metadata)
-        paths["summary_path"].write_text(_summary(metadata), encoding="utf-8")
+        _write_text_atomic(paths["status_path"], _status_text(metadata))
 
     previous_handlers: dict[int, object] = {}
-
-    def stop_handler(signum: int, _frame) -> None:
-        raise _SignalStop(signal.Signals(signum).name)
+    signal_request = DeferredSignal()
 
     for signum in (signal.SIGINT, signal.SIGTERM):
         previous_handlers[signum] = signal.getsignal(signum)
-        signal.signal(signum, stop_handler)
+        signal.signal(signum, signal_request.request)
+
+    def append_event(payload: dict[str, object]) -> None:
+        with paths["event_path"].open("a", encoding="utf-8") as handle:
+            handle.write(_json({"schema_version": SCHEMA_VERSION, **payload}) + "\n")
+            _flush(handle, sync=True)
+
+    with paths["event_path"].open("x", encoding="utf-8") as event_handle:
+        event_handle.write(
+            _json(
+                {
+                    "schema_version": SCHEMA_VERSION,
+                    "event": "resource-gate-passed",
+                    "repeated_fibers": len(groups),
+                    "members": metadata["members"],
+                    "total_pairs": total_pairs,
+                    "splitter_checks": splitter_checks,
+                }
+            )
+            + "\n"
+        )
+        _flush(event_handle, sync=True)
+    paths["failure_path"].touch(exist_ok=False)
+    checkpoint(stage="resource-gate-passed", current_pair_id=None)
+
+    phase_last_progress = time.time()
+
+    def m3_progress(scanned: int, matches: int) -> None:
+        metadata["m3_rows_scanned"] = scanned
+        metadata["m3_scan_matches"] = matches
+        append_event({"event": "m3-scan-progress", "rows_scanned": scanned, "matches": matches})
+        checkpoint(stage="m3-scan", current_pair_id=None)
+        signal_request.raise_if_requested()
+
+    try:
+        signal_request.raise_if_requested()
+        if m3_pair_path is not None:
+            append_event({"event": "m3-scan-start", "path": str(m3_pair_path)})
+            checkpoint(stage="m3-scan-start", current_pair_id=None)
+            m3_records = load_m3_records(
+                m3_pair_path,
+                relevant_ordinals=relevant_ordinals,
+                progress_seconds=progress_seconds,
+                on_progress=m3_progress,
+            )
+            append_event(
+                {
+                    "event": "m3-scan-complete",
+                    "rows_scanned": metadata["m3_rows_scanned"],
+                    "matches": len(m3_records),
+                }
+            )
+            checkpoint(stage="m3-scan-complete", current_pair_id=None)
+            signal_request.raise_if_requested()
+        append_event({"event": "catalog-start", "fibers": len(groups), "total_pairs": total_pairs})
+        checkpoint(stage="catalog-start", current_pair_id=None)
+        with paths["catalog_path"].open("x", encoding="utf-8") as catalog_handle:
+
+            def catalog_progress(processed: int, total: int, pairs_built: int, checks_done: int) -> None:
+                nonlocal phase_last_progress
+                metadata["catalog_fibers_processed"] = processed
+                metadata["catalog_pairs_built"] = max(int(metadata["catalog_pairs_built"]), pairs_built)
+                metadata["catalog_splitter_checks_done"] = checks_done
+                now = time.time()
+                must_checkpoint = (
+                    processed == total
+                    or now - phase_last_progress >= progress_seconds
+                    or signal_request.signal_name is not None
+                )
+                if must_checkpoint:
+                    append_event(
+                        {
+                            "event": "catalog-progress",
+                            "fibers_processed": processed,
+                            "fibers_total": total,
+                            "pairs_built": metadata["catalog_pairs_built"],
+                            "splitter_checks_done": checks_done,
+                        }
+                    )
+                    checkpoint(
+                        stage="catalog-build",
+                        current_pair_id=None,
+                        sync_handles=(catalog_handle,),
+                    )
+                    print(
+                        f"[catalog] fibers={processed}/{total} "
+                        f"pairs={metadata['catalog_pairs_built']}/{total_pairs} "
+                        f"checks={checks_done}/{splitter_checks} elapsed={now - started:.1f}s",
+                        flush=True,
+                    )
+                    phase_last_progress = now
+                signal_request.raise_if_requested()
+
+            def catalog_pair(node: PairNode) -> None:
+                nonlocal phase_last_progress
+                catalog_handle.write(_json(_catalog_record(node)) + "\n")
+                _flush(catalog_handle)
+                metadata["catalog_pairs_built"] = int(metadata["catalog_pairs_built"]) + 1
+                now = time.time()
+                must_checkpoint = (
+                    int(metadata["catalog_pairs_built"]) % checkpoint_every == 0
+                    or now - phase_last_progress >= progress_seconds
+                    or signal_request.signal_name is not None
+                )
+                if must_checkpoint:
+                    append_event(
+                        {
+                            "event": "catalog-pair-checkpoint",
+                            "pair_id": node.pair_id,
+                            "pairs_built": metadata["catalog_pairs_built"],
+                            "total_pairs": total_pairs,
+                        }
+                    )
+                    checkpoint(
+                        stage="catalog-build",
+                        current_pair_id=node.pair_id,
+                        sync_handles=(catalog_handle,),
+                    )
+                    phase_last_progress = now
+                signal_request.raise_if_requested()
+
+            catalog, pair_lookup = build_pair_catalog(
+                groups,
+                on_progress=catalog_progress,
+                on_pair=catalog_pair,
+            )
+            _flush(catalog_handle, sync=True)
+        if len(catalog) != total_pairs or len(pair_lookup) != total_pairs:
+            raise ArithmeticError("pair catalog cardinality mismatch")
+        append_event({"event": "catalog-complete", "pairs": len(catalog)})
+        checkpoint(stage="catalog-complete", current_pair_id=None)
+    except _SignalStop as error:
+        metadata["status"] = f"terminated / partial ({error.signal_name})"
+        checkpoint(stage="terminated", current_pair_id=None)
+        for signum, handler in previous_handlers.items():
+            signal.signal(signum, handler)
+        raise
+    except BaseException as error:
+        metadata["status"] = "failed / partial"
+        metadata["error_type"] = type(error).__name__
+        metadata["error_message"] = str(error)
+        checkpoint(stage="failed", current_pair_id=None)
+        for signum, handler in previous_handlers.items():
+            signal.signal(signum, handler)
+        raise
 
     row_stats: dict[tuple[int, int], Counter[str]] = defaultdict(Counter)
+    fiber_stats: dict[tuple[int, int, int], Counter[str]] = defaultdict(Counter)
     row_dimensions: dict[tuple[int, int], RowMath] = {}
     trees: dict[tuple[int, int], StandardNode] = {}
     by_pair_id = {node.pair_id: node for node in catalog}
@@ -1188,82 +1594,124 @@ def run_probe(  # noqa: C901, PLR0915
             paths["pair_path"].open("x", newline="", encoding="utf-8") as pair_handle,
             paths["atom_path"].open("x", newline="", encoding="utf-8") as atom_handle,
             paths["decomposition_path"].open("x", encoding="utf-8") as decomposition_handle,
+            paths["fiber_path"].open("x", newline="", encoding="utf-8") as fiber_handle,
             paths["row_path"].open("x", newline="", encoding="utf-8") as row_handle,
-            paths["event_path"].open("x", encoding="utf-8") as event_handle,
-            paths["failure_path"].open("x", encoding="utf-8") as failure_handle,
+            paths["event_path"].open("a", encoding="utf-8") as event_handle,
+            paths["failure_path"].open("a", encoding="utf-8") as failure_handle,
         ):
             pair_writer = csv.DictWriter(pair_handle, fieldnames=PAIR_FIELDS)
             atom_writer = csv.DictWriter(atom_handle, fieldnames=ATOM_FIELDS)
+            fiber_writer = csv.DictWriter(fiber_handle, fieldnames=FIBER_FIELDS)
             row_writer = csv.DictWriter(row_handle, fieldnames=ROW_FIELDS)
             pair_writer.writeheader()
             atom_writer.writeheader()
+            fiber_writer.writeheader()
             row_writer.writeheader()
-            for handle in (pair_handle, atom_handle, row_handle, decomposition_handle, event_handle, failure_handle):
+            for handle in (
+                pair_handle,
+                atom_handle,
+                fiber_handle,
+                row_handle,
+                decomposition_handle,
+                event_handle,
+                failure_handle,
+            ):
                 _flush(handle, sync=True)
-            event_handle.write(
-                _json(
-                    {
-                        "event": "start",
-                        "schema_version": SCHEMA_VERSION,
-                        "repeated_fibers": len(groups),
-                        "members": metadata["members"],
-                        "total_pairs": total_pairs,
-                        "splitter_checks": splitter_checks,
-                    }
-                )
-                + "\n"
-            )
+            event_handle.write(_json({"event": "pair-analysis-start", "total_pairs": total_pairs}) + "\n")
             _flush(event_handle, sync=True)
-            checkpoint(stage="start", current_pair_id=None)
+            checkpoint(stage="pair-analysis-start", current_pair_id=None)
 
             member_groups = {
                 (members[0].row.n, members[0].row.u, members[0].fixed_residue): members for members in groups.values()
             }
             for node in catalog:
+                signal_request.raise_if_requested()
                 key = (node.left.row.n, node.left.row.u, node.left.fixed_residue)
                 members = member_groups[key]
                 row_key = (node.left.row.n, node.left.row.u)
                 row_dimensions[row_key] = node.left.row
                 tree = trees.setdefault(row_key, standard_word_tree(node.left.row.u, node.left.row.z))
-                record = _pair_record(node, members=members, tree=tree, m3_records=m3_records)
+                record = _pair_record(
+                    node,
+                    members=members,
+                    tree=tree,
+                    m3_records=m3_records,
+                    m3_authoritative=m3_pair_path is not None,
+                )
                 node.record = record
                 pair_writer.writerow(record)
-                if record["atom"] == "1":
+                interval_atom = record["fixed_height_interval_atom"] == "1"
+                strict_rank_atom = record["fixed_height_strict_rank_atom"] == "1"
+                stats_targets = (row_stats[row_key], fiber_stats[key])
+                if interval_atom or strict_rank_atom:
                     atom_writer.writerow({field: record[field] for field in ATOM_FIELDS})
-                    metadata["atoms"] = int(metadata["atoms"]) + 1
-                    row_stats[row_key]["atoms"] += 1
+                    metadata["atom_union_records"] = int(metadata["atom_union_records"]) + 1
+                    for stats in stats_targets:
+                        stats["atom_union_records"] += 1
+                if interval_atom:
+                    metadata["interval_atoms"] = int(metadata["interval_atoms"]) + 1
+                    for stats in stats_targets:
+                        stats["interval_atoms"] += 1
+                if strict_rank_atom:
+                    metadata["strict_rank_atoms"] = int(metadata["strict_rank_atoms"]) + 1
+                    for stats in stats_targets:
+                        stats["strict_rank_atoms"] += 1
                 else:
                     metadata["decomposable_pairs"] = int(metadata["decomposable_pairs"]) + 1
-                    row_stats[row_key]["decomposable_pairs"] += 1
+                    for stats in stats_targets:
+                        stats["decomposable_pairs"] += 1
+                if interval_atom and not strict_rank_atom:
+                    for stats in stats_targets:
+                        stats["interval_only_atoms"] += 1
                 decomposition = _decomposition_tree(node, by_pair_id, memo=decomposition_memo)
+                if any(
+                    by_pair_id[str(pair_id)].canonical_splitter is not None
+                    for pair_id in decomposition["leaf_atom_multiset"]  # type: ignore[union-attr]
+                ):
+                    raise ArithmeticError("recursive decomposition contains a non-atom leaf")
                 decomposition_handle.write(_json({"schema_version": SCHEMA_VERSION, **decomposition}) + "\n")
                 depth = int(decomposition["depth"])
                 metadata["maximum_decomposition_depth"] = max(int(metadata["maximum_decomposition_depth"]), depth)
-                row_stats[row_key]["maximum_decomposition_depth"] = max(
-                    row_stats[row_key]["maximum_decomposition_depth"], depth
-                )
-                row_stats[row_key]["pairs"] += 1
-                row_stats[row_key]["maximum_rank"] = max(row_stats[row_key]["maximum_rank"], node.rank)
+                for stats in stats_targets:
+                    stats["maximum_decomposition_depth"] = max(stats["maximum_decomposition_depth"], depth)
+                    stats["pairs"] += 1
+                    stats["maximum_rank"] = max(stats["maximum_rank"], node.rank)
                 if node.geodesic_splitters:
-                    row_stats[row_key]["geodesically_splittable_pairs"] += 1
+                    for stats in stats_targets:
+                        stats["geodesically_splittable_pairs"] += 1
                 if record["standard_seam_splittable"] == "1":
                     metadata["standard_seam_splittable_pairs"] = int(metadata["standard_seam_splittable_pairs"]) + 1
-                    row_stats[row_key]["standard_seam_splittable_pairs"] += 1
+                    for stats in stats_targets:
+                        stats["standard_seam_splittable_pairs"] += 1
                 if record["comparable"] == "1":
-                    row_stats[row_key]["comparable_pairs"] += 1
+                    for stats in stats_targets:
+                        stats["comparable_pairs"] += 1
                 if record["meet_in_endpoint_fiber"] == "1":
-                    row_stats[row_key]["meet_in_fiber_pairs"] += 1
+                    for stats in stats_targets:
+                        stats["meet_in_fiber_pairs"] += 1
                 if record["join_in_endpoint_fiber"] == "1":
-                    row_stats[row_key]["join_in_fiber_pairs"] += 1
+                    for stats in stats_targets:
+                        stats["join_in_fiber_pairs"] += 1
+                if record["m3_expected_match"] == "1":
+                    metadata["m3_expected_matches"] = int(metadata["m3_expected_matches"]) + 1
+                    for stats in stats_targets:
+                        stats["m3_expected_matches"] += 1
                 if record["m3_match"] == "1":
                     metadata["m3_matches"] = int(metadata["m3_matches"]) + 1
-                    row_stats[row_key]["m3_matches"] += 1
+                    for stats in stats_targets:
+                        stats["m3_matches"] += 1
                 if record["m3_certificate_valid"] == "1":
                     metadata["m3_certified_matches"] = int(metadata["m3_certified_matches"]) + 1
-                    row_stats[row_key]["m3_certified_matches"] += 1
+                    for stats in stats_targets:
+                        stats["m3_certified_matches"] += 1
+                if record["m3_expected_match"] == "1" and record["m3_match"] != "1":
+                    metadata["m3_missing_expected_matches"] = int(metadata["m3_missing_expected_matches"]) + 1
+                    for stats in stats_targets:
+                        stats["m3_missing_expected_matches"] += 1
                 if record["validation_ok"] != "1":
                     metadata["validation_failures"] = int(metadata["validation_failures"]) + 1
-                    row_stats[row_key]["validation_failures"] += 1
+                    for stats in stats_targets:
+                        stats["validation_failures"] += 1
                     failure_handle.write(
                         _json(
                             {
@@ -1281,15 +1729,21 @@ def run_probe(  # noqa: C901, PLR0915
                 _flush(decomposition_handle)
                 _flush(failure_handle)
                 now = time.time()
-                if int(metadata["pairs_processed"]) % checkpoint_every == 0 or now - last_progress >= progress_seconds:
+                must_checkpoint = (
+                    int(metadata["pairs_processed"]) % checkpoint_every == 0
+                    or now - last_progress >= progress_seconds
+                    or signal_request.signal_name is not None
+                )
+                if must_checkpoint:
                     event_handle.write(
                         _json(
                             {
-                                "event": "progress",
+                                "event": ("signal-boundary" if signal_request.signal_name is not None else "progress"),
                                 "pair_id": node.pair_id,
                                 "pairs_processed": metadata["pairs_processed"],
                                 "total_pairs": total_pairs,
-                                "atoms": metadata["atoms"],
+                                "interval_atoms": metadata["interval_atoms"],
+                                "strict_rank_atoms": metadata["strict_rank_atoms"],
                                 "maximum_rank": metadata["maximum_rank"],
                                 "elapsed_seconds": now - started,
                             }
@@ -1309,17 +1763,73 @@ def run_probe(  # noqa: C901, PLR0915
                     )
                     print(
                         f"[atoms] pairs={metadata['pairs_processed']}/{total_pairs} "
-                        f"atoms={metadata['atoms']} max_rank={metadata['maximum_rank']} "
+                        f"interval={metadata['interval_atoms']} strict={metadata['strict_rank_atoms']} "
+                        f"max_rank={metadata['maximum_rank']} "
                         f"elapsed={now - started:.1f}s",
                         flush=True,
                     )
                     last_progress = now
+                signal_request.raise_if_requested()
 
-            for members in groups.values():
+            for key, members in groups.items():
                 row_key = (members[0].row.n, members[0].row.u)
                 row_stats[row_key]["repeated_fibers"] += 1
                 row_stats[row_key]["members"] += len(members)
                 row_stats[row_key]["maximum_fiber_size"] = max(row_stats[row_key]["maximum_fiber_size"], len(members))
+                fiber_stats[key]["members"] = len(members)
+            aggregate_last_progress = time.time()
+            for key in sorted(fiber_stats):
+                members = member_groups[key]
+                row = members[0].row
+                stats = fiber_stats[key]
+                fiber_writer.writerow(
+                    {
+                        "n": row.n,
+                        "u": row.u,
+                        "z": row.z,
+                        "denominator": row.denominator,
+                        "fixed_residue": key[2],
+                        **{field: stats[field] for field in FIBER_FIELDS[5:]},
+                    }
+                )
+                metadata["fiber_records_written"] = int(metadata["fiber_records_written"]) + 1
+                _flush(fiber_handle)
+                now = time.time()
+                aggregate_checkpoint = (
+                    int(metadata["fiber_records_written"]) % checkpoint_every == 0
+                    or now - aggregate_last_progress >= progress_seconds
+                    or signal_request.signal_name is not None
+                )
+                if aggregate_checkpoint:
+                    event_handle.write(
+                        _json(
+                            {
+                                "event": "fiber-output-progress",
+                                "fibers_written": metadata["fiber_records_written"],
+                                "fibers_total": fibers_count,
+                            }
+                        )
+                        + "\n"
+                    )
+                    checkpoint(
+                        stage="fiber-output",
+                        current_pair_id=None,
+                        sync_handles=(
+                            pair_handle,
+                            atom_handle,
+                            decomposition_handle,
+                            fiber_handle,
+                            event_handle,
+                            failure_handle,
+                        ),
+                    )
+                    print(
+                        f"[fiber-output] fibers={metadata['fiber_records_written']}/{fibers_count} "
+                        f"elapsed={now - started:.1f}s",
+                        flush=True,
+                    )
+                    aggregate_last_progress = now
+                signal_request.raise_if_requested()
             for row_key in sorted(row_stats):
                 row = row_dimensions[row_key]
                 stats = row_stats[row_key]
@@ -1333,30 +1843,59 @@ def run_probe(  # noqa: C901, PLR0915
                     }
                 )
                 _flush(row_handle)
+                if signal_request.signal_name is not None:
+                    event_handle.write(
+                        _json(
+                            {
+                                "event": "row-output-signal-boundary",
+                                "n": row.n,
+                                "u": row.u,
+                            }
+                        )
+                        + "\n"
+                    )
+                    checkpoint(
+                        stage="row-output",
+                        current_pair_id=None,
+                        sync_handles=(
+                            pair_handle,
+                            atom_handle,
+                            decomposition_handle,
+                            fiber_handle,
+                            row_handle,
+                            event_handle,
+                            failure_handle,
+                        ),
+                    )
+                signal_request.raise_if_requested()
+            validation_failed = int(metadata["validation_failures"]) > 0
             event_handle.write(
                 _json(
                     {
-                        "event": "complete",
+                        "event": "failed-validation" if validation_failed else "complete",
                         "pairs_processed": metadata["pairs_processed"],
-                        "atoms": metadata["atoms"],
+                        "interval_atoms": metadata["interval_atoms"],
+                        "strict_rank_atoms": metadata["strict_rank_atoms"],
                         "validation_failures": metadata["validation_failures"],
                     }
                 )
                 + "\n"
             )
-            metadata["status"] = "complete"
+            metadata["status"] = "failed validation" if validation_failed else "complete"
             checkpoint(
-                stage="complete",
+                stage="failed-validation" if validation_failed else "complete",
                 current_pair_id=None,
                 sync_handles=(
                     pair_handle,
                     atom_handle,
                     decomposition_handle,
+                    fiber_handle,
                     row_handle,
                     event_handle,
                     failure_handle,
                 ),
             )
+            signal_request.raise_if_requested()
     except _SignalStop as error:
         metadata["status"] = f"terminated / partial ({error.signal_name})"
         checkpoint(stage="terminated", current_pair_id=None)
@@ -1371,8 +1910,11 @@ def run_probe(  # noqa: C901, PLR0915
     finally:
         for signum, handler in previous_handlers.items():
             signal.signal(signum, handler)
+    if metadata["status"] == "failed validation":
+        raise ArithmeticError(f"closure atom analysis recorded {metadata['validation_failures']} validation failures")
     print(
-        f"[complete] pairs={metadata['pairs_processed']} atoms={metadata['atoms']} "
+        f"[complete] pairs={metadata['pairs_processed']} interval={metadata['interval_atoms']} "
+        f"strict={metadata['strict_rank_atoms']} "
         f"failures={metadata['validation_failures']} elapsed={time.time() - started:.1f}s",
         flush=True,
     )
@@ -1383,6 +1925,11 @@ def _parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input-path", type=Path, required=True)
     parser.add_argument("--expected-input-sha256", required=True)
+    parser.add_argument("--expected-members", type=int, required=True)
+    parser.add_argument("--expected-fibers", type=int, required=True)
+    parser.add_argument("--expected-max-fiber-size", type=int, required=True)
+    parser.add_argument("--expected-pairs", type=int, required=True)
+    parser.add_argument("--expected-splitter-checks", type=int, required=True)
     parser.add_argument("--m3-pairs", type=Path)
     parser.add_argument("--expected-m3-sha256")
     parser.add_argument("--output-prefix", type=Path, required=True)
@@ -1401,6 +1948,11 @@ def main(argv: Iterable[str] | None = None) -> int:
     run_probe(
         input_path=args.input_path,
         expected_input_sha256=args.expected_input_sha256,
+        expected_members=args.expected_members,
+        expected_fibers=args.expected_fibers,
+        expected_max_fiber_size=args.expected_max_fiber_size,
+        expected_pairs=args.expected_pairs,
+        expected_splitter_checks=args.expected_splitter_checks,
         m3_pair_path=args.m3_pairs,
         expected_m3_sha256=args.expected_m3_sha256,
         output_prefix=args.output_prefix,
