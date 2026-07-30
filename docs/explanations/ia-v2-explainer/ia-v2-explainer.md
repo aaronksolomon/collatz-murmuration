@@ -36,6 +36,11 @@ of Part I; the polynomial consequences occupy Part II; Part III extends the
 same construction beyond coprime rows. A short reconstruction of the V1
 starting point is therefore more useful than a list of imported symbols.
 
+Labels such as ML-R4, RE-R1, and RT-R4 are stable identifiers for results in
+the source files linked at the end of the document. They provide
+cross-references and provenance; knowing the labels is not a prerequisite
+for following the explanation.
+
 The shortcut Collatz branches are
 
 ```math
@@ -2378,7 +2383,7 @@ $\gamma^u=2$ and $\gamma^n=3$ modulo $D$. Negative powers cause no
 difficulty here: $\gamma$ is a unit modulo $D$, so
 $\gamma^{-m}$ means the inverse of $\gamma^m$.
 
-The exact scalar identity joining the final two columns is
+The exact scalar identity joining the last two scalar realizations is
 
 ```math
 \rho(w)=F(L)
@@ -2425,6 +2430,8 @@ All six entries vanish simultaneously:
 ```math
 \boxed{
 [\mathbf w]=0
+\quad\Longleftrightarrow\quad
+-2^n[\kappa]=0
 \quad\Longleftrightarrow\quad
 [\mathbf1]=0
 \quad\Longleftrightarrow\quad
@@ -3835,8 +3842,9 @@ the first packing bound:
 ```
 
 The second bound removes the individual gap lengths. For $p\ge1$, the
-function $x\mapsto3^{px}$ is convex. Jensen’s inequality applied to the
-average spacing $u/K$ gives
+function $x\mapsto3^{px}$ is convex. Jensen’s inequality says that the
+average of a convex function is at least its value at the average. Applied
+to the spacing average $u/K$, it gives
 
 ```math
 \frac1K\sum_{i=1}^K3^{pm_i}
@@ -5045,7 +5053,11 @@ provide.
 ### Four coefficient regimes
 
 Part III uses the same formulas over several coefficient rings, but their
-roles are not interchangeable.
+roles are not interchangeable. The notation
+$\mathscr K_d\otimes\mathbb Q$ or
+$\mathscr K_d\otimes\mathbb C$ means that the same finite basis is retained
+while its coefficients are allowed to be rational or complex,
+respectively.
 
 | Object | What changes | What it is used for |
 |---|---|---|
@@ -6318,7 +6330,7 @@ content, rather than editorial cautions added after it.
 
 ### How to read the status labels
 
-The document uses five status types.
+The document uses five claim-level status types.
 
 - **Proved** means that a derivation establishes the claim for every object
   satisfying the displayed hypotheses. Imported theorems remain limited by
@@ -6334,6 +6346,10 @@ The document uses five status types.
 - **Open** or **conjectural** identifies a required statement for which the
   current repository has no proof. A proved identity followed by a
   conjectural preservation step remains an open route overall.
+
+**Mixed** is a section-level summary used when one section records claims of
+several types. **Proved framework** means proved with a scope qualifier; it
+is not a sixth claim-level status.
 
 “Formal” is a scope word, not a weaker proof status. The formal RT identities
 are fully proved over their rings and modules. The limitation is that their
@@ -6382,7 +6398,12 @@ bounds. Those imports do not enlarge the domains stated in the table.
 ### The RT ladder
 
 RT begins with an all-row formal connector and then adds legality or
-positivity in explicitly narrower domains.
+positivity in explicitly narrower domains. RT-R1–RT-R6 connect directly to
+the mechanisms explained in §§11–13. RT-R7–RT-R16 are included below as
+scope-only pointers to later results in the RT source; their specialized
+terminology is not needed for the preceding argument and is not developed
+into additional primer sections here. RT-R14 and RT-R14a are then singled
+out because they locate the finite fixed-lift frontier summarized below.
 
 | Results | What is established | Scope boundary |
 |---|---|---|
@@ -6451,16 +6472,16 @@ links back to the section where its objects are first explained in full.
 |---|---|
 | [Row and word](#section-1) | $(n,u)$: row length and odd-step count; $z=n-u$: zero-step count; $D=2^n-3^u$; $w$: rooted binary word; $\rho(w)$: translation numerator |
 | [Physical obstruction](#section-2) | $A_w$: cyclic branch operator; $\mathfrak o(w)=[\mathbf w]$; $\kappa$: physical carry; $\operatorname{coker}A_w$ |
-| [Monodromy](#section-3) | $M_w$: affine monodromy; $\widetilde M_w$: its integral extension; an integral invariant complement exists exactly when $D\mid\rho(w)$ |
+| [Monodromy](#section-3) | $M_w$: triangular affine monodromy with off-diagonal entry $\rho(w)$; an integral invariant complement exists exactly when $D\mid\rho(w)$ |
 | [Coprime Knight coordinate](#section-4) | $\gamma$ in RE and $\xi$ in V2: the scalar Knight unit; $\mathscr K_{n,u}=\mathbb Z[Y,Y^{-1}]/(Y^u-2,Y^n-3)\cong\mathbb Z/D\mathbb Z$; $\mathcal P_L$: Laurent section |
-| [Bridge gauge](#section-5) | $L=(L_t)_{t=0}^{u}$ with terminal anchors $L_0=L_u=0$; $a_t$: mechanical increments; $\boldsymbol\gamma=(\gamma_t)$: actual zero-gap vector; $\mathfrak h_t=r_t+uL_t$: lifted determinant height; $M=\max L_t$ |
-| [Coprime residue order](#section-7) | $r_t=tz\bmod u$; $\pi$: inverse residue permutation; $H_r=L_{\pi(r)}$; $d_r=2^{M-H_r}$; $K$: number of linear plateaux |
-| [Coprime polynomial](#section-7) | $Q_L^\partial$: boundary polynomial; $\mathcal A=\mathbb Z[X]/(X^u-2)$; $\mathfrak r_{n,u}=2X^z-3$ |
-| [Integral factorization](#section-8) | $W$: explicit cofactor with $\mathfrak r_{n,u}W=D$ in $\mathcal A$; $B_{Q_L^\partial}$: signed boundary quotient used in packing; $B_{\mathcal V_L}$: positive profile quotient used in orbit recovery |
-| [Scalar row size and packing](#section-9) | $\delta=D/2^n$; $F(L)$: bridge translation numerator; $K$: plateau count |
+| [Bridge gauge](#section-5) | $L=(L_t)_{t=0}^{u}$ with terminal anchors $L_0=L_u=0$; $a_t$: mechanical increments; $\boldsymbol\gamma=(\gamma_t)$: actual zero-gap vector; $\mathfrak h_t=r_t+uL_t$: lifted determinant height; $F(L)$: bridge numerator; $M_{u,z}=F(\mathbf0)$: mechanical numerator |
+| [Coprime profile and boundary](#section-7) | $r_t=tz\bmod u$; $\pi$: inverse residue permutation; $H_r=L_{\pi(r)}$; $M=\max H_r$; $d_r=2^{M-H_r}$; $K$: number of linear plateaux; $\mathcal V_L(X)$: positive profile; $Q_L^\partial(X)$: signed boundary |
+| [Integral factorization](#section-8) | $\mathcal A=\mathbb Z[X]/(X^u-2)$; $\mathfrak r_{n,u}=2X^z-3$; $W(X)$: explicit cofactor with $\mathfrak r_{n,u}W=D$; $B_{Q_L^\partial}$: signed boundary quotient used in packing; $B_{\mathcal V_L}$: positive profile quotient used in orbit recovery |
+| [Scalar row size and packing](#section-9) | $\delta=D/2^n$; $m_i$: occupied-to-occupied spacings; $\lVert B\rVert_p$: coefficient norms |
 | [Reduced row and sheets](#section-11) | $d=\gcd(n,u)$; $(n_0,u_0,z_0)=(n,u,z)/d$; $\mathsf U=2^{n_0}$; $\mathsf V=3^{u_0}$; $D_0=\mathsf U-\mathsf V$; $S_d=D/D_0$ |
 | [Twisted-sheet ring](#section-11) | $\mathscr K_d$; $S$: formal sheet variable; $Y$: reduced-position variable; $c u_0+k z_0=1$; $S^\sigma Y^r$: integral sheet/residue basis; $h=2S^cY^{z_0}-3$; evaluation sends $S\mapsto\sigma_D=\mathsf V\mathsf U^{-1}$ and $Y\mapsto\gamma=2^{c-k}3^k\pmod D$ |
-| [Green and boundary](#section-12) | $W_{\mathrm{in}},W_{\mathrm{out}}$; $hW_{\mathrm{in}}W_{\mathrm{out}}=D$; $Q_Y=(Y-1)V$; $Q_S=(S-1)V$ |
+| [Green factorization](#section-12) | $W_{\mathrm{in}},W_{\mathrm{out}}$; $W=W_{\mathrm{in}}W_{\mathrm{out}}$; $hW=D$ |
+| [Two-boundary complex](#section-13) | $Q_Y=(Y-1)V$; $Q_S=(S-1)V$; $\delta_{\mathrm{curl}}(P,Q)=(S-1)P-(Y-1)Q$ |
 
 Several collisions deserve explicit attention. The scalar Knight unit
 $\gamma$ is not the zero-gap vector $\boldsymbol\gamma$. The formal sheet

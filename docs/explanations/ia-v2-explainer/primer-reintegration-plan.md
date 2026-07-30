@@ -638,77 +638,77 @@ The pilot passes only if:
 - the prose resembles V1 in pace and continuity without copying its wording;
 - the tone is professional and direct, with no classroom decoration.
 
-The rest of the document should not be expanded until this pilot has been
-reviewed.
+This gate was satisfied before the remaining standalone sections were
+drafted and assembled.
 
 ## 9. Implementation checklist
 
 ### Review gate
 
-- [ ] User reviews and approves the reader contract.
-- [ ] User reviews and approves the 24,000–30,000-word scale.
-- [ ] User reviews and approves the section foundation map.
-- [ ] User reviews and approves the figure policy.
-- [ ] User approves or revises the two-part pilot.
+- [x] User reviews and approves the reader contract.
+- [x] User reviews and approves the 24,000–30,000-word scale.
+- [x] User reviews and approves the section foundation map.
+- [x] User reviews and approves the figure policy.
+- [x] User approves or revises the two-part pilot.
 
 ### Pilot
 
-- [ ] Re-read the §2 canonical source statements immediately before drafting.
-- [ ] Draft the complete §2 foundation and IA argument.
-- [ ] Rebuild and inspect `fig_snf_steps.png`.
-- [ ] Audit §2 mathematics against ML-R4 and RE-R1.
-- [ ] Draft the isolated §8 valuation foundation.
-- [ ] Audit the valuation laws and orbit-recovery application.
-- [ ] Compare both pilot pieces with representative V1 sections for pace and
+- [x] Re-read the §2 canonical source statements immediately before drafting.
+- [x] Draft the complete §2 foundation and IA argument.
+- [x] Rebuild and inspect `fig_snf_steps.png`.
+- [x] Audit §2 mathematics against ML-R4 and RE-R1.
+- [x] Draft the isolated §8 valuation foundation.
+- [x] Audit the valuation laws and orbit-recovery application.
+- [x] Compare both pilot pieces with representative V1 sections for pace and
   tone.
-- [ ] Present the pilot for user review before changing any other section.
+- [x] Present the pilot for user review before changing any other section.
 
 ### Part I expansion
 
-- [ ] Expand §1 with the V1 handoff and reader map.
-- [ ] Incorporate the approved §2 pilot.
-- [ ] Expand §3 through modules and integral splitting.
-- [ ] Expand §4 through quotient/Laurent rings and evaluation.
-- [ ] Expand §5 through weighted lattices and bridge gauge.
-- [ ] Expand §6 as the exact Part I synthesis.
+- [x] Expand §1 with the V1 handoff and reader map.
+- [x] Incorporate the approved §2 pilot.
+- [x] Expand §3 through modules and integral splitting.
+- [x] Expand §4 through quotient/Laurent rings and evaluation.
+- [x] Expand §5 through weighted lattices and bridge gauge.
+- [x] Expand §6 as the exact Part I synthesis.
 - [ ] Generate and verify the approved Part I foundational figures.
-- [ ] Complete an independent Part I mathematical and reader-level audit.
+- [x] Complete an independent Part I mathematical and reader-level audit.
 
 ### Part II expansion
 
-- [ ] Expand §7 through the discrete boundary construction.
-- [ ] Expand §8 through resultants, both quotients, valuations, and orbit
+- [x] Expand §7 through the discrete boundary construction.
+- [x] Expand §8 through resultants, both quotients, valuations, and orbit
   recovery.
-- [ ] Expand §9 through $3$-adic forcing, norms, convexity, and asymptotics.
-- [ ] Expand §10 through the two low-rank proof branches.
+- [x] Expand §9 through $3$-adic forcing, norms, convexity, and asymptotics.
+- [x] Expand §10 through the two low-rank proof branches.
 - [ ] Generate and verify the approved Part II foundational figures.
-- [ ] Complete an independent Part II mathematical and reader-level audit.
+- [x] Complete an independent Part II mathematical and reader-level audit.
 
 ### Part III expansion
 
-- [ ] Expand §11 through the integral sheet basis and character change of
+- [x] Expand §11 through the integral sheet basis and character change of
   coordinates.
-- [ ] Expand §12 through the two-scale Green factorization.
-- [ ] Expand §13 through boundary complexes, exactness, and reconstruction.
-- [ ] Generate and verify the approved Part III foundational figures.
-- [ ] Complete an independent Part III mathematical and reader-level audit.
+- [x] Expand §12 through the two-scale Green factorization.
+- [x] Expand §13 through boundary complexes, exactness, and reconstruction.
+- [x] Generate and verify the approved Part III foundational figures.
+- [x] Complete an independent Part III mathematical and reader-level audit.
 
 ### Consolidation and validation
 
-- [ ] Expand §14, the glossary, and the reading paths.
-- [ ] Verify that every advanced term is explained before first substantive
+- [x] Expand §14, the glossary, and the reading paths.
+- [x] Verify that every advanced term is explained before first substantive
   use.
-- [ ] Check the notation collisions
+- [x] Check the notation collisions
   $\gamma/\boldsymbol\gamma$, $d/d_r$, $S/S_d$, and
   $V/\mathsf V$, and add local reminders where needed.
-- [ ] Verify that each section has a clear handoff and closing interpretation.
-- [ ] Check all theorem hypotheses, status labels, examples, and equations
+- [x] Verify that each section has a clear handoff and closing interpretation.
+- [x] Check all theorem hypotheses, status labels, examples, and equations
   against the canonical sources.
-- [ ] Confirm that no old primer error has been reintroduced.
+- [x] Confirm that no old primer error has been reintroduced.
 - [ ] Regenerate and visually inspect every embedded figure.
-- [ ] Check links, anchors, figure numbering, notation, and math formatting.
-- [ ] Compare the complete document with V1 for pace, continuity, and tone.
-- [ ] Obtain a final independent reader-level and mathematical audit.
+- [x] Check links, anchors, figure numbering, notation, and math formatting.
+- [x] Compare the complete document with V1 for pace, continuity, and tone.
+- [x] Obtain a final independent reader-level and mathematical audit.
 
 ## 10. Mathematical corrections that the expansion must preserve
 
