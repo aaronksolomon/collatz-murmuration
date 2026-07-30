@@ -1,7 +1,7 @@
 ---
 key: ia_v2_snf_cokernel_primer_20260729
 name: IA V2 SNF and Cokernel Primer Pilot
-version: "1.0"
+version: "1.0.1"
 description: Drafts an independent candidate for the first foundational primer in the IA V2 explainer
 role: drafting
 required_variables: []

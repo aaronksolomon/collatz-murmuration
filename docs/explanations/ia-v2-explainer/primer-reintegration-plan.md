@@ -1,7 +1,15 @@
 # IA V2 Explainer — Foundational Expansion Plan
 
-Date: 2026-07-28
-Status: review draft; no explainer implementation authorized yet
+Date: 2026-07-28; implementation checkpoint updated 2026-07-30
+Status: expanded assembly complete; three foundational visual rebuilds pending
+
+The accepted §2 pilot and the complete standalone replacements for §§1 and
+3–14 were assembled into the canonical explainer on 2026-07-30. The source
+set remains under [`primers/`](primers/README.md), and the compact
+preassembly draft is preserved under [`archive/`](archive/README.md). The
+expanded document is approximately 25,000 words, within the scale established
+below. The quotient-ring, weighted-lattice, and $p$-adic foundational figure
+rebuilds remain open final-refinement gates.
 
 This plan responds to the loss of foundational exposition during the
 mathematical correction pass. The corrected theorem statements, hypotheses,
