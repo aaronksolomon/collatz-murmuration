@@ -166,7 +166,9 @@ before execution. Its basic candidate relation is the exact lattice-interval
 betweenness relation: a neutral pair is indecomposable when no third member
 of that same fixed-height fiber lies coordinatewise between its endpoints.
 Any stronger atom, standard-seam, or rank claim requires a separate frozen
-definition and a proved decreasing decomposition.
+definition and a proved decreasing decomposition. That second-stage
+definition is frozen in
+[`ctf-closure-atom-preregistration.md`](ctf-closure-atom-preregistration.md).
 
 The round does not extend to new rows, sampled profiles, larger genealogy
 depth, or generic vertical-gap enumeration. The E1 panel already contains
