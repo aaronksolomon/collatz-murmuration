@@ -14,11 +14,19 @@ excluded legal channel.
   to the one active sequential direction epoch.
 - [Current debt pointer](./ia-current-debt-matrix.md) — compatibility path to
   the debts embedded in the active direction.
-- [State Packet 07](./state-packets/ia-state-packet-07.md) — task-neutral
-  current mathematical state through 2026-07-30, with a separate
-  [provenance companion](./state-packets/ia-state-provenance-07.md).
+- [State Packet 08](./state-packets/ia-state-packet-08.md) — task-neutral
+  research state through 2026-07-30, including active interfaces,
+  historically decisive negative results, and closed-route boundaries, with
+  a separate [provenance companion](./state-packets/ia-state-provenance-08.md).
 - [Cap-tower first return](./cap-tower-first-return/) — active Direction 05
   closure module for primitive positive first-return circuits.
+- [Signed descent unification](./signed-descent-unification/) — active
+  contained workspace identifying the common signed descent, Knight,
+  character, and bridge-boundary obstruction, with CTF retained as the
+  positive geometric specialization.
+- [Negative-determinant cycles](./negative-determinant-cycles/) — completed
+  signed contrast, low-rank calibration, and direct-obstruction source
+  workspace.
 - [Resonant transfer](./resonant-transfer/) — active exact transfer, interval,
   cylinder, pin, and noncoprime-sheet module.
 
@@ -54,6 +62,8 @@ Each retained workspace states its current role in its own README.
 | [Prime-local coordination](./prime-local-coordination/) | Retained finite prime-power coordination evidence and source results. |
 | [Wall unification](./wall-unification/) | Retained lift, carry, first-loss, and closure-gap source library. |
 | [Word-floor exclusion](./word-floor-exclusion/) | Frozen Archimedean classification module; its standalone terminal route is closed. |
+| [Signed descent unification](./signed-descent-unification/) | Active universal signed closure and sparse-boundary unification layer; its atomic classification theorem remains conjectural. |
+| [Negative-determinant cycles](./negative-determinant-cycles/) | Completed sign audit, exact negative specimens, and low-descent direct-obstruction source library. |
 | [Selector phase](./selector-phase/) | Frozen source workspace with reusable selector and terminal arithmetic results. |
 | [ABC](./abc/) | Frozen layered source workspace and obstruction-mechanics model. |
 | [AB mechanical obstruction proof](./ab-mechanical-obstruction-proof/) | Conditional narrow proof workspace for the AB mechanical word. |

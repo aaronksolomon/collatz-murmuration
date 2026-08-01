@@ -291,6 +291,33 @@ At rows where the exact DP is intractable, a random sample of $K$ words is
 drawn (with $K \le C/5$ to maintain Poisson independence) and two statistics
 are measured: Poisson occupancy and pairwise collision rate.
 
+The historical run used Python 3.12 and the locked NumPy 2.4.4 sampler. For
+each row separately, it initialized
+`rng = np.random.default_rng(42)`, whose bit generator is PCG64; no generator
+state was shared between rows. Word $j$ consumed exactly one call,
+
+```math
+(p_0^{(j)}<\cdots<p_{u-1}^{(j)})
+:=
+\operatorname{sort}
+\bigl(
+\texttt{rng.choice(n, u, replace=False)}
+\bigr),
+```
+
+and then exact integer arithmetic computed
+$\rho(b_j)\bmod D$. Thus words are sampled with replacement, while the $u$
+positions within one word are sampled without replacement. For each row,
+filter
+
+```math
+\{1{,}000,5{,}000,20{,}000,100{,}000,500{,}000\}
+```
+
+by $K\le\lfloor C/5\rfloor$, generate one stream through its largest retained
+$K$, and evaluate every smaller $K$ on the corresponding prefix. The table
+below reports the largest retained prefix for each row.
+
 **Poisson occupancy** — fraction of distinct residues hit vs. $1 - e^{-K/D}$:
 
 | row | D | $C(n,u)$ | K | occ\_obs | occ\_pred | err |

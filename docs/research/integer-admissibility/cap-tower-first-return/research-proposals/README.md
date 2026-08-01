@@ -46,6 +46,7 @@ the completed-round status.
 |---|---|---|---|
 | [`CTF Geometry and Mechanics`](../ctf-geometry-mechanics-proposal-2026-07-28.md) | 2026-07-28 | **Completed** | First mechanism-development round through the formal audits, M1--M4, Step 5, and the controlled M7 genealogy pass; this does not assert that every optional probe in the original proposal ran. |
 | [`Closure Structure`](closure-structure-2026-07-29.md) | 2026-07-29 | **Completed** | Adaptive full-E1 closure incidence and atom round completed through CTF-E15; all authorized finite branches have exact dispositions and the next theory handoff is prepared. |
+| [`Exceptional Skeleton`](exceptional-skeleton-2026-07-30.md) | 2026-07-30 | **Draft** | Low-slack full-modulus theory unit beginning with the corrected slack-one/rank-one frontier; no computation or handoff is authorized by the draft. |
 
 ## Preservation and promotion
 

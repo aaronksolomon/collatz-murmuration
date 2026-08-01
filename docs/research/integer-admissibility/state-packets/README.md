@@ -1,8 +1,11 @@
 # Integer-Admissibility State Packets
 
 This folder contains reusable, standalone state captures. A state packet
-supplies the verified mathematical state needed for a
-broad theory pass; it does not supply the request for that pass.
+supplies the verified mathematical state needed for a broad theory pass; it
+does not supply the request for that pass. The state is not limited to the
+active research edge: it includes established negative results, closed-route
+certificates, and bounded empirical knowledge that materially shapes what is
+known about the domain.
 
 ## State-Packet Contract
 
@@ -15,6 +18,10 @@ Each current packet should be:
 - **agnostic:** it records what is established and what known mechanisms do
   not establish, without asking the reader to preserve the repository's
   current research architecture;
+- **historically decision-complete:** it retains proved obstructions,
+  falsified or closed routes, and scope-exact empirical results when their
+  omission could cause a reader to repeat a known failure or misread the
+  domain; implementation history and obsolete vocabulary remain outside;
 - **status-disciplined:** proved, imported, conditional, finite empirical,
   open, and negative statements are visibly distinguished;
 - **result-addressable:** a display linked to a canonical result uses one
@@ -31,6 +38,18 @@ Each current packet should be:
   each display, and a status tag or source code alone is not sufficient;
 - **scope-exact:** finite results state their full population and make no
   extrapolation beyond it;
+- **precision-disciplined:** approximate decimals are rounded to at most eight
+  places; exact integers and rational values are preferred, certified
+  enclosures may be widened outward to eight places, and lower-precision
+  source summaries are not zero-padded;
+- **proportionate in empirical detail:** a primarily negative,
+  search-space-shaping, or otherwise simple empirical or computer-assisted
+  result may use a summary-only presentation of exactly three prose
+  sentences: status plus exact domain and method; headline statistics plus at
+  most one indispensable case; and the resulting exclusion together with its
+  non-extrapolation boundary. Such a summary remains self-contained and
+  retains its result label, but omits tables, auxiliary definitions,
+  implementation detail, and secondary cases;
 - **internally consumable:** the theory agent is not expected to inspect
   repository paths, raw artifacts, prior packets, or prior conversation.
 
@@ -47,8 +66,9 @@ open interface; do not edit that request into the reusable state packet.
 
 | File | Role |
 |---|---|
-| [`ia-state-packet-07.md`](./ia-state-packet-07.md) | Current task-neutral packet. It preserves Packet 06's canonical `IA-R1`--`IA-R9` state and adds the verified CTF result delta through 2026-07-30, scoped finite/empirical records, the bounded early $\rho$-occupancy note, and the current open/negative disposition. |
-| [`ia-state-provenance-07.md`](./ia-state-provenance-07.md) | Packet 07 source lineage, compression boundary, symbol reconciliation, scope audit, and validation record. |
+| [`ia-state-packet-08.md`](./ia-state-packet-08.md) | Current task-neutral research-state packet. It preserves Packet 07's complete state and adds the explicit CTF-R5a canonical-depth collapse and decorated-$011$ negative disposition needed to prevent a local affine countermodel from being read as an integral excursion. |
+| [`ia-state-provenance-08.md`](./ia-state-provenance-08.md) | Packet 08's narrow corrective delta, source reconciliation, and validation record. |
+| [`ia-state-packet-07.md`](./ia-state-packet-07.md) and [`ia-state-provenance-07.md`](./ia-state-provenance-07.md) | Frozen predecessor and provenance companion; retained unchanged because Packet 07 was used in a substantial GPT assessment. |
 | [`ia-state-packet-06.md`](./ia-state-packet-06.md) and [`ia-state-provenance-06.md`](./ia-state-provenance-06.md) | Frozen prior packet and its construction provenance; retained unchanged because Packet 06 was already used in substantial theory work. |
 | [`archive/pre-06-and-packet-06-process/`](./archive/pre-06-and-packet-06-process/) | Frozen predecessor packets and completed Packet 06 construction/audit provenance. |
 
@@ -59,7 +79,8 @@ a substantial theory push.  Before declaring the new packet current:
 
 1. reconcile every named claim against its canonical results or proof file;
 2. import empirical findings only with their exact finite domain and boundary;
-3. remove superseded interpretations while retaining still-valid results;
+3. remove superseded interpretations while retaining still-valid results,
+   closed-route certificates, and domain-shaping negative evidence;
 4. distinguish class-level equivalence from representative-level information;
 5. remove repository provenance, work priorities, conjectural debt lists, and
    agent instructions from the packet body;
@@ -69,4 +90,5 @@ a substantial theory push.  Before declaring the new packet current:
 Repository provenance and update rationale belong in a provenance companion,
 repository ledger, results file, index, or commit history—not in the
 standalone packet. Historical vocabulary and population genealogy also belong
-outside the live state unless they are required to state an active result.
+outside the live state unless they are required to state a retained result or
+to make a closed-route boundary independently intelligible.

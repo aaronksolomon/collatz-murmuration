@@ -792,6 +792,329 @@ Source:
   integral vector. This does not supply a legality-preserving exchange
   decomposition.
 
+- **Odd-state normalization and component lowering (CTF-R15).** — *Proved on
+  the positive integral CTF-R2--CTF-R3 branch.* Actual odd states satisfy the
+  exact Collatz recurrence and every top-entrance amplitude is
+  $3\bmod4$. Lowering any union of positive-superlevel components is legal,
+  has an exact fixed-height source charge, and converts zero obstruction to
+  the vanishing of that charge class.
+
+- **Coarea slack and exceptional-skeleton reduction (CTF-R15a).** — *Proved
+  on the CTF-R15 canonical endpoint clock.* Coarea slack is the sum of unused
+  mechanical one-edges and excess lower-superlevel components; the terminal
+  one-edge forces it to be at least one. Every nonstandard top arc charges
+  injectively to this budget, so
+  $1\le\operatorname{rank}_{\mathrm{exc}}(L)
+  \le\operatorname{slack}_{\mathrm{co}}(L)$. Zero slack is impossible and
+  slack one is rank one.
+
+- **Standard-run gate and full-modulus low-rank pins (CTF-R15b).** — *Proved
+  under CTF-R15a.* Shifting entrance states by five turns every standard
+  $(8,9,5)$ arc into $8y_{i+1}=9y_i$, yielding an exponential run-length
+  gate. Rank-one and rank-two exceptional contractions obey exact positive
+  divisibility pins modulo $4D$, not merely prime-local constraints.
+
+- **Exceptional-window amplitude and digit localization (CTF-R15c).** —
+  *Proved under CTF-R15 with the received amplitude constant repaired.* A
+  coarea-sensitive entrance bound gives a proper two-sided CRT radius, and
+  every decorated proper window must recover an admissible
+  $3\bmod4$ entrance. At digit depth above twice that bound, all high-digit
+  activity is confined to the exceptional arcs. No singleton-lift or finite
+  carry language is asserted.
+
+- **Exceptional-rank and coarea parameter forcing (CTF-R16).** — *Proved on
+  the positive integral CTF-R3 branch, using RBN-R9.3 for the row-uniform
+  form.* Retaining actual exceptional rank sharpens the standard-run gate.
+  Together with the exact
+  $H+m_{\mathrm{top}}+\operatorname{slack}_{\mathrm{co}}=z+1$ ledger, it
+  gives
+  $\operatorname{slack}_{\mathrm{co}}(L)
+  (\operatorname{ht}(L)+\log u)=\Omega(u)$.
+
+- **Explicit low-height/small-slack rectangles (CTF-R16a).** — *Proved
+  under CTF-R16 and imported IA-R9.0.* An explicit integer criterion excludes
+  every bounded $(H,\operatorname{slack}_{\mathrm{co}})$ rectangle below
+  its displayed frontier. In particular, slack one forces
+  $\operatorname{ht}(L)\ge60{,}141{,}080{,}481$ on any hypothetical
+  nontrivial positive cycle.
+
+- **Complementary standard-run source gate (CTF-R16b).** — *Proved on the
+  positive integral CTF-R3 branch.* The complement of any nonempty standard
+  run has shifted source in $4D\mathbb Z_{>0}$ and obeys an exact
+  coarea-sensitive source inequality. The rank-one gate extends to
+  complements containing arbitrarily many exceptional arcs.
+
+- **Complementary source and lift pins (CTF-R17).** — *Proved under the
+  CTF-R3 circuit hypotheses.* A proper block source is pinned modulo $D$ by
+  its complementary aggregate. A backward/forward CRT window gives an exact
+  scalar amplitude lift and affine complementary-source lift; once the
+  window modulus exceeds the amplitude cap, both are determined exactly.
+  Different splits of one complement give the same full-$D$ residue, not
+  independent pins.
+
+- **Shortest-arc exact global pin (CTF-R17a).** — *Proved for a positive
+  integral CTF-R15/CTF-R16b first-return circuit with $0<z<u$, arising from
+  a hypothetical nontrivial positive cycle and having at least three top
+  arcs, using CC-R11 and IA-R9.0.* A shortest top arc has source strictly
+  between zero and $D$, so its proper complement determines that source as
+  one exact residue. The theorem does not prove that this residue misses the
+  legal local-source set.
+
+- **Relaxed terminal-crossing countermodel (CTF-R17b).** — *Proved in the
+  declared free-concatenation CTF-R2a arc model.* The primitive
+  $S^sE^r$ family has arbitrarily large positive integral realizations on
+  every fixed proper path and can delay forward supercriticality until the
+  full lap, while its global fixed point is nonintegral. It rules out
+  local-realizability and minimum-geometry proofs that omit one actual
+  same bridge or a globally common amplitude.
+
+- **Complete large-row relaxed clumped-tile exclusion (CTF-R17c).** —
+  *Proved for the declared free-concatenation rows with $r,s\ge1$,
+  $n=5r+3s$, $u=3r+2s$, $D>0$, and $n\ge232$, using imported CC-R11.*
+  Neither $\mathsf S^s\mathsf E_7^r$ nor
+  $\mathsf S^s\mathsf E_{23}^r$ has a positive integral fixed circuit.
+  This is a complete exclusion only in the displayed large-row relaxed
+  model, not a same-bridge legal CTF theorem.
+
+- **Four-standard prohibition and linear coarea wedge (CTF-R18).** —
+  *Proved for the positive-$D$ binary lower-mechanical clock, with the
+  profile consequences under CTF-R15a.* The mechanical word contains no
+  $(10)^4$ factor, so every standard top-arc run has length at most three and
+
+  ```math
+  m_{\mathrm{top}}\le4e_{\mathrm{exc}}\le4\operatorname{slack}_{\mathrm{co}},
+  \qquad
+  \operatorname{ht}(L)+5\operatorname{slack}_{\mathrm{co}}(L)\ge z+1.
+  ```
+
+- **Coarea-localized minimum-to-maximum ascent (CTF-R18a).** — *Proved on
+  the positive integral CTF-R15--CTF-R15a branch.* From any chosen minimum
+  to the first subsequent maximum, total odd-gap mass is at most the exact
+  coarea slack. The proof charges each gap unit to either an unused
+  mechanical one-edge or a lower-superlevel exit.
+
+- **Zero-gap divisibility and slack amplification (CTF-R18b).** — *Proved
+  under CTF-R18a using CTF-R3b, CTF-R15, CTF-R16's local constants, and
+  imported CC-R11 for the row-uniform estimate.* A zero-gap run starting at
+  height $h$ has length below $h+\Gamma_{\mathrm{run}}$, and
+
+  ```math
+  H<
+  \left(\Gamma_{\mathrm{run}}+\frac{u}{z}\right)
+  \left[
+  \left(1+\frac zu\right)^{\sigma+1}-1
+  \right],
+  \qquad
+  \Gamma_{\mathrm{run}}<15.3\log_2u+26.
+  ```
+
+- **Cycle-domain coarea-slack floor (CTF-R18c).** — *Proved conditional on
+  the imported verified basin below $2^{71}$, IA-R9.0, and CC-R11, for a
+  positive integral CTF-R15 profile arising from a hypothetical nontrivial
+  positive cycle.* Every such profile has
+  $\operatorname{slack}_{\mathrm{co}}(L)\ge40$. Along any hypothetical
+  sequence with $u\to\infty$,
+
+  ```math
+  \operatorname{slack}_{\mathrm{co}}(L)
+  \ge
+  \frac{\log_2u-\log_2\log_2u}{\log_2(27/17)}-O(1).
+  ```
+
+- **Coarea-sparse descent-compressed closure (CTF-R19).** — *Proved on the
+  positive integral coprime CTF-R15 branch; the contraction algebra imports
+  the positive-$D$ specialization of NDC-R10.* The positive-gap defect rank
+  and the complementary temporal interval of a slack-localized ascent are
+  both below $35\operatorname{slack}_{\mathrm{co}}(L)/4$. The ascent source
+  is a positive collision-free $\{2,3\}$-unit token set whose cardinality is
+  at most the slack. Defect roots obey exact binomial-source recurrences and
+  $D/3D$ classes modulo $4D$. This is necessary one-way compression, not a
+  reconstruction theorem for arbitrary defect data.
+
+- **One-defect cycle exclusion and exact two-defect boundary (CTF-R19a).** —
+  *One-defect exclusion proved conditional on CC-R11 and IA-R9.0 in the
+  hypothetical-cycle domain; two-defect formulas proved under CTF-R19.* No
+  eligible cycle-facing circuit has one positive-gap defect. At defect rank
+  two, both rooted full-lap sources have the displayed exact two-binomial
+  formulas and CTF-R19 root cosets, but no rank-two exclusion is claimed.
+
+### 1.2e Negative-determinant cycle contrast
+
+Source:
+[`negative-determinant-cycles-results.md`](integer-admissibility/negative-determinant-cycles/negative-determinant-cycles-results.md).
+
+- **Oriented cyclic-character criterion (NDC-R1).** — *Proved for every
+  nonzero row determinant.* If
+  $\mathsf A_a^{\mathrm{br}}y=q$, then
+  $Dy_t=\operatorname{Char}_{a,t}(q)$ at every temporal root. Consequently
+  the inverse bridge operator maps every nonzero nonnegative source
+  coordinatewise into the sign of $D$; for mixed sources, positivity is
+  equivalent to the complete rerooted-character sign test.
+
+- **Negative dense repayment, exact magnitude recovery, and odd-phase product
+  (NDC-R2--NDC-R2a).** — *Proved for legal negative-$D$ bridges.* Integer
+  admissibility is equivalent to an integral positive magnitude response
+  $\mu=-({\mathsf A_a^{\mathrm{br}}})^{-1}v$ satisfying
+  $\mathsf A_a^{\mathrm{br}}\mu=-v$ and
+  $\nu_2(\mu_t)=H-L_t$. Dividing by the bridge gauge recovers the exact
+  negative integer orbit. Its odd magnitudes satisfy
+  $2^n/3^u=\prod_t(1-1/(3y_t))$ and the resulting exact floor ceiling.
+
+- **Negative cap descent (NDC-R3).** — *Proved under negative integer
+  admissibility.* A proper superlevel deletion preserves negative integral
+  repayment exactly when its cap character vanishes modulo $|D|$. With
+  $\chi=-({\mathsf A_a^{\mathrm{br}}})^{-1}s$, the descended magnitude is
+  $(\mu+\chi)/2$, is strictly smaller, and has the exact lowered valuation
+  profile.
+
+- **Signed top peel and negative first-return circuit
+  (NDC-R4--NDC-R4a).** — *Proved for positive-height, negative
+  integer-admissible bridges.* The literal signed CTF peel retains its
+  source localization but has negative states. After negating those states,
+  every contracted top-to-top edge has a strictly negative source, the
+  product identity equals $2^n/3^u<1$, adjacent pins reverse, and the
+  extremal forward/backward window inequalities exchange orientation. The
+  Euclidean magnitude peel has a distinct mixed-sign coordinate source but
+  agrees at top-entrance endpoints. The coarea bounds remain unchanged.
+
+- **Negative amplitude and digit calculus (NDC-R5).** — *Proved for negative
+  integer-admissible bridges on coprime rows; top-entrance clauses require
+  positive height.* The positive eigenfunctional bounds magnitude response
+  with denominator $1-2^{n/u}/3$. Magnitude digits have carry alphabet
+  $[-4,2]$ above the bridge height and retain the forced departure/return
+  laws. In any digit box containing the response, the unsigned source $v$
+  has universal debt $-\mathsf A_a^{\mathrm{br}}\mathbf1$, while the
+  oriented source $-v$ has zero debt.
+
+- **Exact $-5$ and $-17$ certificates (NDC-R6a--NDC-R6b).** — *Proved by
+  displayed exact arithmetic.* In accelerated coordinates the $-5$ cycle
+  has row $(3,2)$, determinant $-1$, and bridge height zero. The $-17$ cycle
+  has row $(11,7)$, bridge
+  $L=(0,0,1,1,1,1,2)$, full obstruction zero, and proper cap residues
+  $95$ and $5$ modulo $139$, so it is primitive and cap-primitive; its
+  first-return and digit data give exact countertests to sign-free positive
+  cap and code claims.
+
+- **Maximal proper-cap class shadows for the $-17$ specimen (NDC-R6c).** —
+  *Proved.* Both nonzero proper cap classes generate the prime-order
+  cokernel, and their sign-general debt-renormalization shadows have exact
+  period $\operatorname{ord}_{139}(2)=138$. The two opposite top-peel
+  half-classes have the same order and period. This is a class-shadow
+  statement, not an exact vector-orbit period claim.
+
+- **Cap-free signed odd-gap calculus, minimum sieve, and one-zero
+  classification (NDC-R7--NDC-R7a).** — *Proved.* Positive magnitudes on
+  either determinant sign satisfy one signed odd-gap equation, whose exact
+  block sources give $|D|x=R$ on a full lap. The global minimum has zero
+  outgoing gap and residue $m\equiv-\operatorname{sgn}(D)\pmod4$; distinct
+  odd phases give a sign-uniform $\frac16\log_2u+O_m(1)$ resonance band.
+  Any new negative cycle has $m\ge9$ and $z/u>1/2$. In the height-zero
+  $z=1$ slice, integrality forces the $-5$ cycle.
+
+- **Shifted standard-run localization (NDC-R8).** — *Proved.* Across an
+  actual $(0,1)^k$ gap run, the signed shift
+  $S=x+5\operatorname{sgn}(D)$ satisfies
+  $(S_{\mathrm{in}},S_{\mathrm{out}})=(8^kh,9^kh)$. Its complementary
+  shifted source is exactly $|D|h$, but this modulus condition is equivalent
+  to ordinary full closure. For $-17$, the local complement data are
+  $(256,243,491)$ and the shifted source is $4\cdot139$.
+
+- **Negative exceptional-skeleton follow-up (NDC-R9).** — *Proved under
+  negative integer admissibility and the positive-height CTF-R15
+  hypotheses.* NDC-R7 supplies the no-$00$ slope condition, so the coarea
+  charge and exceptional-rank bounds transfer. Positive-height rank zero is
+  empty; the negative standard shift is $r-5$; and the oriented CTF-R16b
+  complementary source-size gate transfers. The rank-one full-modulus pin
+  remains only an aggregate closure condition unless the same block's legal
+  source set is independently restricted.
+
+- **Descent-compressed exact closure and tight negative boundary
+  (NDC-R10--NDC-R10a).** — *Imported proved from Brox for the exact closure
+  criterion; adjacent-source recurrence, quotient localization, and tight
+  boundary proved locally.* The positive descent sources $\mathscr H_j$
+  satisfy all-or-none divisibility by $|D|$ and an exact neighboring-root
+  recurrence. On a cycle their odd quotients localize the minimum as
+  $m+\operatorname{sgn}(D)=2^{d_*}q_*$. If
+  $D<0$ and $\min_j\mathscr H_j=|D|$, a minimizing positive gap has height
+  one or two and obeys the exact adjacent two-adic spacing alternatives in
+  NDC-R10a.
+
+- **Exact low-descent boundary (NDC-R10b).** — *Imported proved from Brox,
+  Steiner, and Simons.* Under least period, the negative cases
+  $\delta=0,1,2$ are exactly $-1,-5,-17$. Hence every new negative cycle
+  has at least three positive-gap sites. The support count $\delta$ need not
+  equal the number of local-minimum blocks.
+
+- **Exact finite direct-obstruction census (NDC-R10c).** —
+  *Computer-assisted proved through binary length $20$.* Among $16{,}100$
+  primitive negative necklaces, the direct size gate excludes $13{,}769$;
+  exact descent-source divisibility retains only $-1,-5,-17$ from the
+  $2{,}331$ size survivors. The $-5$ and $-17$ hits lie on
+  $\min_j\mathscr H_j=|D|$; $-1$ is the separate $\delta=0$ control. No
+  claim is made above length $20$.
+
+### 1.2f Signed descent unification
+
+Source:
+[`signed-descent-unification-results.md`](integer-admissibility/signed-descent-unification/signed-descent-unification-results.md).
+
+- **Signed top-peel background identity (SDU-R1).** — *Proved for every
+  signed integer-admissible legal bridge.* The geometry-localized top peel
+  and the positive valuation-peel representative coincide for $D>0$. For
+  $D<0$ they differ by one complete dyadic source, have the same cokernel
+  class, and lie in opposite Green-cone orientations. This isolates the
+  positive-specific class--cone alignment without weakening NDC cap descent.
+
+- **Signed descent-return conjugacy (SDU-R2).** — *Proved for primitive
+  signed odd cycles with at least one positive gap.* The map
+  $\Psi_s(r)=\operatorname{odd}(3^{\nu_2(r+s)}
+  \operatorname{odd}(r+s)-s)$ is in bijection, modulo rotation, with signed
+  cycles compressed at descents. Its orbit period is the positive-gap count,
+  and its local exponents recover $u$, $z$, and $n$ exactly.
+
+- **Exact descent--Knight--character equivalence (SDU-R3).** — *Proved on
+  coprime signed rows with $|D|>1$ and at least one positive gap.* The Laurent
+  descent boundary satisfies
+  $\operatorname{Bd}_{\mathrm{desc}}(L;Y)
+  =(Y^z-1)\mathcal P_L(Y)$. Every Brox source, the bridge character, and the
+  canonical Knight boundary evaluation is an explicit unit multiple of its
+  Knight-unit value. These are coordinate presentations of one obstruction,
+  not independent moduli.
+
+- **Primitive negative height-zero classification (SDU-R4).** — *Proved.*
+  A noncoprime height-zero gap word is a proper power; a coprime one has
+  nonvanishing lifted-height character unless $|D|=1$; the remaining
+  exponential equation yields exactly the $-5$ cycle. Every new primitive
+  negative cycle therefore has positive bridge height.
+
+- **Dual discrete-log lift budgets (SDU-R5).** — *Proved for every periodic
+  signed descent orbit.* Binary and ternary local pins determine exponent
+  classes modulo $2^{h_i-2}$ and $2\cdot3^{p_i-1}$, and the nonleast lifts
+  consume the exact global budgets $\sum p_i=u$ and $\sum h_i=z$. Nonleast
+  lifts are exponentially sparse at large local exponents.
+
+- **Determinant-ballot root and proper descent CRT (SDU-R6).** — *Proved for
+  every nonboundary periodic signed descent orbit.* After determinant-aligned
+  orientation, the shifted-state circuit has positive sources and determinant
+  $|D|$. Its global minimum is the unique exponent-necklace ballot root. A
+  two-sided descent window of explicit logarithmic radius either exhausts
+  the orbit or uniquely reconstructs that minimum by a modulus at least
+  $12^r$.
+
+- **Sparse descent polynomial and common-norm gates (SDU-R7).** — *Proved as
+  necessary conditions on coprime signed rows with $|D|>1$.* The positive
+  $\delta$-term polynomial
+  $\operatorname{Poly}_{\mathrm{desc}}(L;X)$ is a unit multiple of the
+  descent boundary at the Knight unit. Integer closure forces divisibility
+  by $|D|$ of its resultants against both $X^u-2$ and $X^n-3$. No
+  prime-local exclusion is inferred.
+
+- **Cap-free positive descent floor (SDU-R8).** — *Proved for hypothetical
+  coprime nontrivial positive cycles, conditional on CC-R11 and IA-R9.0.*
+  Brox's quantitative source bound and the explicit determinant lower bound
+  are incompatible for at most $40$ positive-gap sites, so every such cycle
+  has at least $41$.
+
 ### 1.3 AB minimax
 
 Source: [`ab-minimax-results.md`](ab-minimax/ab-minimax-results.md).

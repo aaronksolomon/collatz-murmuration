@@ -1,0 +1,574 @@
+# Overall assessment
+
+The present program has reached an **exact structural model with substantial predictive power**, but not yet a uniform closure theorem.
+
+The main advance is that a hypothetical cycle is no longer an opaque binary word satisfying one large divisibility condition. It has been forced into a narrow succession of normal forms:
+
+[
+\text{legal bridge}
+\longrightarrow
+\text{minimal cap-primitive tower}
+\longrightarrow
+\text{coupled top debt}
+\longrightarrow
+\text{positive first-return circuit}
+\longrightarrow
+\text{bounded carries + proper-window CRT constraints}.
+]
+
+At each stage, large classes are excluded. The hard edge is now quite specific:
+
+> Can a globally admissible, same-bridge, cap-primitive collection of locally realizable repayment pieces close around the entire row?
+
+The CTF-R5 analysis shows that this cannot be settled by a purely local contraction argument. Local non-elementary carry atoms really exist, at arbitrary scales. What has not been observed—and what must ultimately be ruled out—is a **globally compatible assembly** of them satisfying the full cap character, complementary interval pins, positivity, canonical rooting, and least period.
+
+My current assessment is therefore:
+
+* **The theory explains convincingly why cycles are extraordinarily difficult to realize.**
+* **It is a strong route to further family and row closure.**
+* **It is not yet justified to regard full coprime row closure as a near-complete consequence of the existing lemmas.**
+* **The remaining obstacle is conceptual rather than primarily computational.**
+
+---
+
+# 1. What row closure is asking
+
+For a fixed row ((n,u)),
+
+[
+D=2^n-3^u>0,
+]
+
+every cyclic parity word has an affine return map
+
+[
+T_w(x)=\frac{3^u x+\rho(w)}{2^n}.
+]
+
+Its rational fixed point is
+
+[
+x=\frac{\rho(w)}{D}.
+]
+
+Thus rational positive cycles are easy: nearly every word with (D>0) gives one. The integer problem is the exact divisibility condition
+
+[
+D\mid \rho(w),
+]
+
+together with positivity and primitivity. The legal-bridge encoding packages the word into a constrained height profile (L), and integer admissibility becomes (D\mid\rho(L)).
+
+A direct census is impossible at the relevant scale. An actual nontrivial positive cycle would have
+
+[
+u>1.375\times10^{11},
+\qquad
+n>2.179\times10^{11}.
+]
+
+Therefore any successful approach must replace word enumeration by a uniform structural obstruction.
+
+---
+
+# 2. The present conceptual explanation
+
+The best current explanation for non-manifestation is the incompatibility of **three different geometries**.
+
+## 2.1 Archimedean size and positivity
+
+Because (2^n>3^u), the homogeneous multiplier around a positive cycle is contractive. The positive (+1) sources must supply exactly enough repayment to overcome that contraction.
+
+The mechanical or balanced word is extremal: among all words with (n) total steps and (u) odd steps, it maximizes the minimum rational cycle coordinate,
+
+[
+m_{\mathrm{mech}}(n,u)
+======================
+
+\max_w\min_j\frac{\rho_j(w)}D.
+]
+
+Every departure from the mechanical arrangement produces a structured loss or debt.
+
+This gives a useful intuition:
+
+> A candidate cycle is trying to remain close to the largest possible floor while simultaneously rearranging its parity pattern enough to satisfy an exact integer congruence.
+
+Near-critical rows with (2^n/3^u) very close to (1) permit large rational amplitudes, so ordinary size estimates alone cannot finish the argument. The obstruction must use how the repayment is distributed.
+
+## 2.2 Binary–ternary arithmetic rigidity
+
+The parity word fixes a binary cylinder, while the odd-step evolution imposes ternary congruences. In the tower coordinates,
+
+[
+\mathsf A_a^{\mathrm{br}}\eta=v(L),
+\qquad
+v_t(L)=2^{H-L_t},
+]
+
+so the source is not arbitrary: it consists of nested powers of two determined by one legal height profile. Positivity and valuation rigidity require
+
+[
+\eta_t>0,
+\qquad
+\nu_2(\eta_t)=H-L_t.
+]
+
+The full source must vanish in a cyclic cokernel of order (D), while its lower cap truncations generally do not.
+
+At sufficiently deep binary precision, the low-digit tower response determines the entire canonical bridge. This is the force behind the CTF-R5 rigidity result: the binary digits are not merely auxiliary carry data; they are effectively a complete code for the candidate.
+
+## 2.3 Bridge legality and temporal order
+
+A modular relation may have many algebraic decompositions, but almost none preserve:
+
+* temporal order;
+* the legal bridge inequality;
+* cyclic endpoint matching;
+* canonical rooting;
+* nested cap structure;
+* least period;
+* realization by one and the same bridge.
+
+This is why generic lattice, resultant, or Graver decompositions have not closed the problem. The packet isolates exactly this missing “legal inverse theorem”: ordinary conformal decompositions do not preserve the four essential geometric properties automatically.
+
+The resulting picture is not that modular cancellation is rare by itself, or that positive local circuits are impossible by themselves. Rather:
+
+[
+\boxed{
+\text{modular cancellation}
++
+\text{positive repayment}
++
+\text{one legal ordered bridge}
+}
+]
+
+appears incompatible.
+
+---
+
+# 3. The CTF closure architecture
+
+For the coprime branch, the logic is now unusually clean.
+
+Choose an admissible primitive bridge of minimum possible height (H). If a proper cap has zero character, it can be removed and gives a smaller positive admissible tower. Therefore every proper cap of a minimal-height candidate must be nonzero in the cokernel. This is CTF-R1a.
+
+Schematically:
+
+[
+\begin{array}{c}
+[v(L)]=0
+[1mm]
+\downarrow
+[1mm]
+\text{some proper cap is zero}
+\quad\text{or}\quad
+\text{all proper caps are nonzero}.
+\end{array}
+]
+
+The first branch gives height descent. The second is the cap-primitive hard branch.
+
+On that branch, top-layer removal does not produce another clean positive cap source. CTF-R1d says that the reduced source and the top boundary debt are separately nonintegrable, while their signed sum is integrable. Thus the candidate must transport a **coupled signed debt**.
+
+CTF-R2 localizes its negative entries at top entrances and contracts each repayment episode. CTF-R3 then produces a positive cyclic system
+
+[
+A_i x_{i+1}-B_i x_i=q_i^{\mathrm{FR}}>0
+]
+
+with exact product identity
+
+[
+\prod_i
+\left(
+1+\frac{q_i^{\mathrm{FR}}}{B_i x_i}
+\right)
+=
+
+\frac{2^n}{3^u},
+]
+
+together with simultaneous binary and ternary congruences.
+
+This creates two possible closure interfaces:
+
+[
+\boxed{
+\begin{aligned}
+\text{CTF-C1:}&\quad
+\text{full cap zero forces a proper cap zero},\
+\text{CTF-C2:}&\quad
+\text{a cap-primitive positive first-return circuit cannot exist}.
+\end{aligned}
+}
+]
+
+Both remain open.
+
+A proof of either one in sufficiently general form could be decisive:
+
+* CTF-C1 would give a direct height descent.
+* CTF-C2 would exclude the minimal-height terminal object.
+
+A combined theorem could allow either outcome at each stage.
+
+---
+
+# 4. What CTF-R5 changed
+
+CTF-R5 is valuable, but its role should be understood accurately.
+
+At a digit scale (2^B) above the bridge height, it writes
+
+[
+\eta=P^{(B)}+2^B Z^{(B)}
+]
+
+and turns the top-to-top arcs into zero-boundary excursions with a bounded carry alphabet,
+
+[
+q_t^{(B)}\in{-3,-2,-1,0,1,2,3}.
+]
+
+This is an excellent microscope. It converts an enormous positive tower into small signed local source patterns while preserving temporal order and nonnegative state evolution.
+
+But the proposed local descent is false for two reasons.
+
+First, the full low-digit response at (B>H) determines the cap source and hence the whole canonical bridge. Preserving it exactly permits no nontrivial successor.
+
+Second, non-elementary primitive excursions such as
+
+[
+(a_I,q_I)=(011;,2,1,-3)
+]
+
+are genuinely locally legal and persist at arbitrarily large scales. Removing one creates a negative source at its entrance. Therefore local carry complexity is not merely removable redundancy.
+
+This changes the central question from
+
+> Can every excursion be simplified?
+
+to
+
+> Can the complementary part of one legal bridge globally pin all its excursions consistently?
+
+That is a harder theorem, but it is also a much sharper target. The local counterconfiguration tells us exactly where a proof cannot live.
+
+---
+
+# 5. Why cycles appear not to manifest
+
+The present theory suggests the following mechanism.
+
+A hypothetical cycle must satisfy all of these simultaneously:
+
+1. **Near-critical row arithmetic.**
+   The total product excess (2^n/3^u-1) is small.
+
+2. **Exact positive repayment.**
+   Every contracted top component must repay its entrance debt with a positive integral first-return source.
+
+3. **Cap-primitivity.**
+   No proper nested part of the source may already vanish modulo (D), because that would give height descent.
+
+4. **Binary valuation rigidity.**
+   The tower amplitudes must have exactly the valuations dictated by the bridge heights.
+
+5. **Two-sided CRT compatibility.**
+   Backward blocks pin an amplitude modulo powers of (3); forward blocks pin it modulo powers of (2).
+
+6. **Proper-window compatibility.**
+   Full-lap equations are tautological. The same amplitude must already survive sufficiently many proper local windows.
+
+7. **Same-bridge compatibility.**
+   Arc types that can be combined algebraically may not occur adjacently in one bridge.
+
+8. **Global low-digit completion.**
+   Every local carry excursion must agree with one complementary lift parameter determined by the remainder of the cycle.
+
+9. **Primitivity.**
+   Constant-block or repeated solutions are proper powers and therefore do not count.
+
+This is an extremely overdetermined intersection. The important qualification is that no single condition is sufficient. There are abundant legal bridges, abundant modular relations, abundant positive transfer arcs, and genuine local carry atoms. Their full intersection appears empty.
+
+That is why the current explanation is stronger than “the orbit tends downward.” Local increases, neutral pieces, and exact cancellations all occur. The apparent obstruction is **global incompatibility among several exact structures**.
+
+There is also a complexity escalation theorem. A hypothetical sequence of admissible bridges cannot remain simultaneously low-height and low-boundary-complexity; the packet proves lower bounds such as
+
+[
+K(M+\log u)=\Omega(u),
+]
+
+where (K) is the plateau count and (M) the height.
+
+Thus simple candidates are eliminated, while surviving candidates are forced to acquire many independent boundaries and repayment constraints. This is consistent with an “overdetermination by complexity” explanation:
+
+> Admissibility forces complexity, but increasing complexity creates more exact interfaces that must agree.
+
+Turning that tension into a theorem remains one of the most promising broad directions.
+
+---
+
+# 6. Evidence and its proper interpretation
+
+The finite evidence strongly supports the model:
+
+* All (5{,}874) selected low-height repayment circuits were excluded by the interval-hull hierarchy, with required radii no larger than (6) in that population. This shows that proper-window information is substantially stronger than the base gap, but it does not prove a row-uniform radius.
+* The bounded exact first-return graph found no directed cycle among (777{,}777) edges and two million states.
+* A much larger relaxed arc catalog also found no bounded directed cycles, and exact state-unbounded tests found no rank-one or rank-two positive circuits within that catalog.
+* The exhaustive small-row cap census found neither proper cap zeros nor full cap zeros. This verifies that legality alone does not create cap descent, but it leaves the crucial full-zero antecedent untested.
+
+These results show real predictive power: increasingly refined necessary conditions keep eliminating the residual cases, and the failures of overly strong conjectures occur exactly where discarded same-bridge or complementary data matter.
+
+They do **not** yet show that a bounded-radius or finite-atom proof must exist.
+
+---
+
+# 7. Tractability assessment
+
+## By branch
+
+| Branch                                      | Present status                                                                       | Assessment                       |
+| ------------------------------------------- | ------------------------------------------------------------------------------------ | -------------------------------- |
+| Noncoprime repeated rows                    | Exact sheet energy, fixed-lift reduction, maximum principle, scalar-map constraints  | Comparatively tractable          |
+| Coprime low-height or short circuits        | Small source alphabets, exact interval hulls, CRT pins, substantial finite exclusion | Moderately tractable             |
+| General coprime cap-primitive towers        | Exact normal form, but no uniform descent or proper-window theorem                   | Main conceptual risk             |
+| Full closure by larger brute-force searches | State and height growth remain uncontrolled                                          | Not tractable as a primary route |
+
+The post-packet reduced mechanical maximum principle is especially significant. Once formally checked and integrated, it excludes the noncoprime fully glued branch throughout the enormous certified reduced-row range
+
+[
+n_0\le114{,}208{,}327{,}603.
+]
+
+That makes the noncoprime branch look less likely to contain the fundamental obstruction. Its remaining tail has a scalar fixed-lift formulation and row-only necessary inequalities.
+
+The coprime branch has no such outer-sheet degree of freedom. All the difficulty is compressed into one bridge and its nested cap source.
+
+## Scaling of the CTF state space
+
+The CTF-R3b amplitude bound is
+
+[
+Y_{n,u,H}
+=========
+
+\frac{2^{H-1}}
+{3(2^{1/u}-1)(2^{\varepsilon_{n,u}/u}-1)}.
+]
+
+For large (u),
+
+[
+2^{1/u}-1\sim\frac{\log2}{u},
+\qquad
+2^{\varepsilon/u}-1
+\sim\frac{\varepsilon\log2}{u},
+]
+
+so
+
+[
+Y_{n,u,H}
+\sim
+\frac{2^{H-1}u^2}
+{3(\log2)^2\varepsilon_{n,u}}.
+]
+
+This is informative:
+
+* At fixed height (H), the amplitude range is only polynomial in (u) and (1/\varepsilon).
+* With unrestricted height, it is exponential in (H).
+* The determining radius
+  [
+  r_\star\asymp\log_6Y
+  ]
+  is roughly linear in (H), not uniformly bounded.
+
+There is a compensating topological constraint,
+
+[
+m+H\le z+1,
+]
+
+where (m) is the number of top components.
+
+Hence a candidate cannot simultaneously have arbitrarily many top components and arbitrarily large height. This gives a useful parameterized split:
+
+* **small (H):** bounded source and carry complexity, but potentially many arcs;
+* **small (m):** few arcs, permitting exact short-circuit determinant and CRT arguments;
+* **balanced (H,m):** probably the genuine difficult regime.
+
+This tradeoff is promising, but it does not by itself yield a finite theorem.
+
+## The decisive tractability question
+
+The program becomes genuinely tractable if one can prove:
+
+> Every globally admissible cap-primitive tower has a proper witness of failure whose complexity is controlled by (H), (m), or a bounded decorated atom type.
+
+The witness might be:
+
+* a proper cap zero;
+* a positive interval-hull gap;
+* a two-sided CRT interval nonintersection;
+* a complementary lift parameter outside its carry window;
+* a legal source exchange that decreases a well-founded global rank;
+* a proof that the bridge is a proper power.
+
+Without such a witness theorem, increasing the computational box will continue to generate strong evidence but cannot reach all rows.
+
+My present research-risk assessment is:
+
+* **High confidence:** this framework can close further substantial families and sharpen the necessary form of any counterexample.
+* **Moderate confidence:** a global proper-window or decorated exchange theorem can be found within the current coordinates.
+* **Low confidence:** full closure will follow merely by extending the current local carry catalog or finite graph searches.
+* **Open:** whether one additional global theorem suffices, or whether CTF must be combined with a deeper arithmetic ingredient such as a row-uniform resultant, Diophantine approximation, or ordered inverse theorem.
+
+The theory is therefore tractable as a serious proof program, but the general coprime branch still contains a major theorem-sized gap.
+
+---
+
+# 8. Negative-row cycles
+
+I am interpreting “negative row” as
+
+[
+D=2^n-3^u<0,
+]
+
+which naturally corresponds to cycles on negative integers.
+
+This is worth studying, primarily as a **contrast model and falsification tool**, not as a parallel route that directly closes positive rows.
+
+For example, under the packet’s maps
+
+[
+T_0(x)=\frac x2,
+\qquad
+T_1(x)=\frac{3x+1}{2},
+]
+
+the word
+
+[
+w=11110111000
+]
+
+has
+
+[
+(n,u)=(11,7),
+\qquad
+D=2^{11}-3^7=-139,
+\qquad
+\rho(w)=2363=17\cdot139.
+]
+
+Therefore its fixed point is
+
+[
+x=\frac{2363}{-139}=-17,
+]
+
+giving the exact negative cycle
+
+[
+-17\to-25\to-37\to-55\to-82\to-41
+\to-61\to-91\to-136\to-68\to-34\to-17.
+]
+
+This follows from the same affine word formula used on positive rows.
+
+Set (y=-x>0). Then the negative orbit becomes the positive-magnitude system
+
+[
+y\mapsto
+\begin{cases}
+y/2,&y\ \text{even},[1mm]
+(3y-1)/2,&y\ \text{odd}.
+\end{cases}
+]
+
+The crucial change is the sign of the source:
+
+[
+2^{a_t+1}\eta_{t+1}-3\eta_t=-v_t
+]
+
+rather than (+v_t).
+
+## Why this comparison is useful
+
+Much of the algebra survives:
+
+* Smith normal form;
+* cyclic characters;
+* binary and ternary CRT constraints;
+* bridge reconstruction;
+* low-digit coding;
+* interval composition.
+
+What changes is the order geometry:
+
+* the Green response has the opposite orientation;
+* positive repayment becomes negative forcing;
+* minimum and maximum arguments reverse;
+* the positive first-return circuit no longer has the CTF-R3 sign pattern;
+* the top debt can close in ways unavailable inside the positive cone.
+
+Thus negative cycles are exact countermodels to any proposed proof that uses only modular divisibility and legality. A correct positive-cycle exclusion must use, somewhere, the orientation
+
+[
+v\in
+\mathsf A_a^{\mathrm{br}}
+\bigl(\mathbb R_{>0}^u\bigr)
+]
+
+for (D>0), rather than merely ([v]=0).
+
+The negative-row study could be particularly useful for identifying the minimal invariant separating closure from nonclosure:
+
+[
+\boxed{
+\text{not the character class alone, but the character class together with the oriented positive cone.}
+}
+]
+
+A focused diagnostic would take the ((-17,\ldots,-34)) cycle and compute its:
+
+[
+L,\quad
+v,\quad
+\eta,\quad
+\text{proper caps},\quad
+\text{top peel},\quad
+\text{first-return arcs},\quad
+\text{bounded carries}.
+]
+
+Then each CTF lemma can be classified as:
+
+[
+\text{sign-free and still valid},
+\qquad
+\text{valid with reversed inequalities},
+\qquad
+\text{specifically positive-row}.
+]
+
+That would likely clarify which invariant a global positive-row exchange theorem must preserve. It may also provide exact examples of locally rigid carry atoms that **do** receive a compatible complementary pin once the source orientation is reversed.
+
+The limitation is equally clear: negative cycles exploit precisely the sign reversal that the positive proof must prohibit. They are therefore most useful as unit tests against overstrong claims and as a way to isolate the role of positivity—not as evidence that the positive cap circuit can be contracted in the same manner.
+
+# Bottom line
+
+The present theory gives a coherent explanation:
+
+> Integer cycles fail to manifest because exact modular cancellation, positive repayment, dyadic valuation structure, and one legal ordered bridge appear unable to coexist globally.
+
+The theory has passed beyond exploratory pattern recognition. It supplies exact normal forms, quantitative bounds, counterexamples to false local mechanisms, and targeted finite tests. But CTF-R5 also reveals that the hard core is not locally reducible. Full closure now appears to require a theorem coupling each local excursion to its complementary proper window or proving that a globally rigid collection must be a proper power.
+
+The negative-row cycle is a useful controlled mirror. It should help identify the positivity or cone-orientation invariant that distinguishes genuine negative closure from the apparently impossible positive one.

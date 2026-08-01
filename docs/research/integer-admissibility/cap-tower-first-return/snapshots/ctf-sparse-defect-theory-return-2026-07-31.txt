@@ -1,0 +1,1220 @@
+# Main assessment
+
+Two structural facts appear to change the direction materially.
+
+First, the “long standard run” parameter is not asymptotic: **four consecutive standard arcs are impossible on every positive-(D) mechanical row**. Consequently,
+
+[
+m\le 4e\le 4\sigma,
+\qquad
+H+5\sigma\ge z+1.
+]
+
+Second, the coarea ledger controls much more than the number of exceptional top arcs. It forces the existence of a minimum-to-maximum ascent on which the **total odd-gap mass is at most (\sigma)**. After shifting the actual odd states by (+1), every zero-gap segment becomes homogeneous. Combining this with the amplitude bound gives an exponential-in-(\sigma), rather than exponential-in-(u), upper bound for (H).
+
+These two facts yield the immediate cycle-facing consequence
+
+[
+\boxed{\sigma\ge 40.}
+]
+
+Thus the current (\sigma=1) lower bound can be replaced by outright exclusion, all three displayed excluded rectangles become easy corollaries, and the natural next object is a sparse, full-modulus **defect circuit** of rank (O(\sigma)).
+
+The derivations below use only the packet’s established boundary through CTF-R15c together with the new Codex results stated in the question.
+
+---
+
+# 1. A standard run has length at most three
+
+Put
+
+[
+\alpha:=\frac zu.
+]
+
+Recall that a standard top arc uses the mechanical factor (10) and has contraction
+
+[
+(A,B,q)=(8,9,5).
+]
+
+This is exactly the standard-arc definition underlying CTF-R15a.
+
+## Theorem 1 — No four-standard-run theorem
+
+A lower-mechanical word of positive determinant cannot contain
+
+[
+(10)^4.
+]
+
+Consequently, no standard run contains more than three consecutive standard arcs.
+
+### Proof
+
+Let
+
+[
+a_t=\lfloor (t+1)\alpha\rfloor-\lfloor t\alpha\rfloor,
+\qquad
+x:={t\alpha}.
+]
+
+The factor (a_ta_{t+1}=10) occurs precisely when
+
+[
+1-\alpha\le x<2-2\alpha.
+]
+
+After this pair, the fractional phase advances by
+
+[
+\beta:=2\alpha-1.
+]
+
+Thus ((10)^k) requires
+
+[
+x+j\beta\in[1-\alpha,2-2\alpha)
+\qquad
+(0\le j<k).
+]
+
+Since (\beta>0), a necessary condition is
+
+[
+(k-1)(2\alpha-1)<1-\alpha.
+]
+
+For (k=4), this becomes
+
+[
+3(2\alpha-1)<1-\alpha,
+]
+
+hence
+
+[
+7\alpha<4.
+]
+
+But (D>0) gives
+
+[
+1+\alpha=\frac nu>\log_2 3.
+]
+
+Moreover,
+
+[
+3^7=2187>2048=2^{11},
+]
+
+so
+
+[
+\log_2 3>\frac{11}{7},
+\qquad
+\alpha>\frac47.
+]
+
+Contradiction. ∎
+
+---
+
+## Immediate consequences
+
+The (m-e) standard arcs are partitioned into (e) cyclic standard runs. Since each run has length at most three,
+
+[
+m-e\le 3e,
+]
+
+and therefore
+
+[
+\boxed{m\le4e\le4\sigma.}
+]
+
+Using
+
+[
+H+m+\sigma=z+1,
+]
+
+we obtain the sharper parameter wedge
+
+[
+\boxed{H+5\sigma\ge z+1.}
+]
+
+Equivalently,
+
+[
+\boxed{
+\sigma\ge
+\left\lceil\frac{z+1-H}{5}\right\rceil.
+}
+]
+
+This supersedes the earlier hyperbolic forcing
+
+[
+\sigma(H+\log u)=\Omega(u)
+]
+
+as the primary parameter inequality. In particular:
+
+* if (\sigma=o(u)), then (H=z-o(u));
+* if (H=o(u)), then (\sigma=\Omega(u));
+* the former intermediate possibility (H,\sigma\asymp\sqrt u) is eliminated.
+
+It also changes the role of the standard-run complement theorem. Its exact complementary pin remains useful, but its asymptotic estimate in (k) is no longer an asymptotic lever: from now on,
+
+[
+k\in{0,1,2,3}.
+]
+
+The rank-one and rank-two full-modulus pins of CTF-R15b therefore have only finitely many possible standard-run decorations.
+
+For (\sigma=1),
+
+[
+e=1,\qquad m\le4,\qquad H=z-m.
+]
+
+On the finite-computation domain (m\ge3), only
+
+[
+(H,m,\sigma)=(z-3,3,1)
+\quad\text{or}\quad
+(z-4,4,1)
+]
+
+can occur. The recorded terminal case
+
+[
+(z,H,m,\sigma)=(10,7,3,1)
+]
+
+is therefore precisely the first extremal family, rather than an isolated numerical anomaly.
+
+---
+
+# 2. Coarea slack controls a sparse ascent
+
+This is the more important coupling.
+
+Recall
+
+[
+g_t=a_t+L_t-L_{t+1}\ge0,
+\qquad
+\sum_tg_t=z.
+]
+
+Choose a phase (r) with (L_r=0), and let (t) be the first phase encountered cyclically after (r) for which (L_t=H). Write
+
+[
+I=[r,t),
+\qquad
+G_I:=\sum_{j\in I}g_j.
+]
+
+## Theorem 2 — Slack-localized ascent
+
+There is such a minimum-to-first-maximum interval satisfying
+
+[
+\boxed{G_I\le\sigma.}
+]
+
+### Proof
+
+For each edge, decompose (g_j) into two contributions:
+
+1. an unused mechanical rise, occurring when (a_j=1) but (L_{j+1}\ne L_j+1);
+2. the downward height variation
+   [
+   (L_j-L_{j+1})_+.
+   ]
+
+Globally, the number of unused mechanical rises is
+
+[
+z-\operatorname{rise}(L).
+]
+
+Now consider downward crossings before the first visit to height (H). At a lower level (h<H), the full cyclic profile has (c_h) downward exits from ({L\ge h}). After the first visit to (H), the complementary path back to the chosen minimum must cross level (h) downward at least once. Hence at most
+
+[
+c_h-1
+]
+
+downcrossings of level (h) occur inside (I).
+
+Summing over all lower levels gives
+
+[
+\sum_{j\in I}(L_j-L_{j+1})*+
+\le
+\sum*{h=1}^{H-1}(c_h-1).
+]
+
+Therefore
+
+[
+\begin{aligned}
+G_I
+&\le
+\bigl(z-\operatorname{rise}(L)\bigr)
++
+\sum_{h=1}^{H-1}(c_h-1)\
+&=\sigma.
+\end{aligned}
+]
+
+∎
+
+This is the first exact incidence map between the coarea ledger and the true odd-gap dynamics. Every unit of gap mass on this ascent is paid for by one of the two summands defining (\sigma):
+
+[
+\text{unused mechanical rise}
+\quad\text{or}\quad
+\text{extra lower-level component exit}.
+]
+
+That is stronger than merely bounding the number of exceptional top arcs.
+
+---
+
+# 3. Zero-gap divisibility gives an exponential amplification bound
+
+Let
+
+[
+X_t:=X_t^{\mathrm{odd}}
+]
+
+be the actual odd states. The packet proves
+
+[
+2^{g_t+1}X_{t+1}-3X_t=1,
+\qquad
+X_t\in2\mathbb Z+1,
+]
+
+together with the top congruence (X_t\equiv3\pmod4).
+
+The amplitude estimate gives
+
+[
+\eta_t\le2Y_{n,u,H}
+=\frac{2^H}{c_{\mathrm{amp}}},
+]
+
+and hence, since (X_t=2^{L_t-H}\eta_t),
+
+[
+\boxed{
+X_t\le\frac{2^{L_t}}{c_{\mathrm{amp}}}.
+}
+]
+
+This is the state-dependent form of the CTF-R3b amplitude bound.
+
+---
+
+## Lemma 3.1 — A zero-gap run cannot greatly exceed its starting height
+
+Suppose
+
+[
+g_s=g_{s+1}=\cdots=g_{s+\ell-1}=0
+]
+
+and put (h=L_s). Then
+
+[
+\boxed{\ell<h+\Gamma_{\mathrm{run}}.}
+]
+
+### Proof
+
+When (g_j=0),
+
+[
+2X_{j+1}-3X_j=1,
+]
+
+so
+
+[
+2(X_{j+1}+1)=3(X_j+1).
+]
+
+Iterating,
+
+[
+2^\ell(X_{s+\ell}+1)
+====================
+
+3^\ell(X_s+1).
+]
+
+Thus
+
+[
+2^\ell\mid X_s+1
+]
+
+and consequently
+
+[
+2^\ell\le X_s+1.
+]
+
+The amplitude bound gives
+
+[
+X_s+1
+\le
+\frac{2^h}{c_{\mathrm{amp}}}+1
+<
+\frac{7\cdot2^h}{c_{\mathrm{amp}}}
+==================================
+
+2^{h+\Gamma_{\mathrm{run}}}.
+]
+
+Therefore (\ell<h+\Gamma_{\mathrm{run}}). ∎
+
+---
+
+## Theorem 3 — Slack-amplification inequality
+
+For every positive integral repayment profile,
+
+[
+\boxed{
+H<
+\left(
+\Gamma_{\mathrm{run}}+\frac1\alpha
+\right)
+\left[
+(1+\alpha)^{\sigma+1}-1
+\right],
+\qquad
+\alpha=\frac zu.
+}
+]
+
+### Proof
+
+Partition the ascent interval (I) from Theorem 2 into maximal zero-gap runs separated by positive-gap edges.
+
+If (p) is the number of positive-gap edges in (I), then
+
+[
+p\le G_I\le\sigma.
+]
+
+Thus there are at most (\sigma+1) zero-gap runs.
+
+Suppose one such run begins at height (h) and has length (\ell). Because (g=0) on the run,
+
+[
+L_{j+1}-L_j=a_j.
+]
+
+The lower-mechanical balance gives
+
+[
+\sum_{\text{run}}a_j\le\alpha\ell+1.
+]
+
+By Lemma 3.1,
+
+[
+\ell<h+\Gamma_{\mathrm{run}}.
+]
+
+Hence the height after the run is less than
+
+[
+\begin{aligned}
+h+\alpha\ell+1
+&<
+h+\alpha(h+\Gamma_{\mathrm{run}})+1\
+&=
+(1+\alpha)h
++
+\alpha
+\left(
+\Gamma_{\mathrm{run}}+\frac1\alpha
+\right).
+\end{aligned}
+]
+
+A positive-gap edge cannot increase height, because
+
+[
+L_{j+1}=L_j+a_j-g_j\le L_j
+\qquad(g_j\ge1).
+]
+
+Iterating the affine recurrence from initial height (0) through at most (\sigma+1) zero-gap runs proves the claim. ∎
+
+This is a scale-uniform amplification theorem: each slack-paid defect permits at most one further multiplication of the reachable height by approximately (n/u).
+
+---
+
+# 4. A much smaller row-uniform bound for (\Gamma_{\mathrm{run}})
+
+The snapshot uses a very large logarithmic-form envelope (\mathcal B_{\mathrm{run}}(u)). The packet’s stronger determinant estimate already gives a much smaller bound.
+
+The imported CC-R11 estimate is
+
+[
+D>10^{-3}n^{-13.3}2^n.
+]
+
+
+
+Since
+
+[
+\frac{D}{2^n}=1-2^{-\varepsilon},
+]
+
+and (1-e^{-x}<x), we obtain
+
+[
+\varepsilon\log2>10^{-3}n^{-13.3}.
+]
+
+Therefore
+
+[
+\begin{aligned}
+c_{\mathrm{amp}}
+&=
+3(2^{1/u}-1)(2^{\varepsilon/u}-1)\
+&>
+3\frac{\log2}{u}
+\frac{\varepsilon\log2}{u}\
+&>
+0.003(\log2)n^{-13.3}u^{-2}.
+\end{aligned}
+]
+
+Because (n<2u),
+
+[
+c_{\mathrm{amp}}
+
+>
+
+0.003(\log2),2^{-13.3}u^{-15.3}.
+]
+
+Consequently,
+
+[
+\boxed{
+\Gamma_{\mathrm{run}}
+<
+15.3\log_2u+26.
+}
+]
+
+This is a direct polynomial determinant consequence; the much larger Gouillon-scale numerical constant is unnecessary for this part of the argument.
+
+---
+
+# 5. Explicit new exclusion: (\sigma\ge40)
+
+On a nontrivial positive cycle, every odd state is at least (2^{71}). Multiplying the odd recurrences gives
+
+[
+\frac{2^n}{3^u}
+===============
+
+\prod_{t=0}^{u-1}
+\left(
+1+\frac1{3X_t}
+\right).
+]
+
+Hence
+
+[
+\frac nu
+<
+\log_2 3+
+\log_2\left(1+\frac1{3\cdot2^{71}}\right)
+<
+\frac{27}{17}.
+]
+
+Thus
+
+[
+1+\alpha<\frac{27}{17}.
+]
+
+Also (D>0) gives (\alpha>4/7), so (1/\alpha<7/4). Theorem 3 becomes
+
+[
+H<
+\left(
+\Gamma_{\mathrm{run}}+\frac74
+\right)
+\left[
+\left(\frac{27}{17}\right)^{\sigma+1}-1
+\right].
+]
+
+Combining this with
+
+[
+H\ge z+1-5\sigma
+]
+
+gives the one-variable necessary condition
+
+[
+\boxed{
+z+1-5\sigma
+<
+\left(
+15.3\log_2u+\frac{111}{4}
+\right)
+\left[
+\left(\frac{27}{17}\right)^{\sigma+1}-1
+\right].
+}
+]
+
+The imported cycle lower bound is
+
+[
+u>137{,}500{,}000{,}000.
+]
+
+
+
+Assume (\sigma\le39). Then (z>4u/7), so
+
+[
+H>
+\frac{4u}{7}+1-195.
+]
+
+At the least possible integer value
+
+[
+u=137{,}500{,}000{,}001,
+]
+
+the lower bound is
+
+[
+H>78{,}571{,}428{,}378,
+]
+
+whereas the upper bound with (\sigma=39) is less than
+
+[
+64{,}607{,}000{,}000.
+]
+
+The difference increases with (u), since the lower side grows linearly while the upper side grows only logarithmically for fixed (\sigma). Therefore:
+
+[
+\boxed{\sigma\ge40.}
+]
+
+This is conditional only on the same imported verified-basin and cycle-size inputs already used in the snapshot.
+
+### Consequences
+
+1. The (\sigma=1) branch is empty on the eligible positive-cycle domain. Its earlier lower bound for (H) is superseded.
+
+2. The displayed rectangles with (\sigma_0=20,200,3900) are already excluded by the much simpler inequality (H+5\sigma\ge z+1), given (z>7.85\times10^{10}).
+
+3. Asymptotically,
+
+   [
+   \boxed{
+   \sigma
+   \ge
+   \frac{\log_2u-\log_2\log_2u}
+   {\log_2(27/17)}
+   -O(1).
+   }
+   ]
+
+   Since
+
+   [
+   \frac1{\log_2(27/17)}
+   =1.49829\ldots,
+   ]
+
+   this is approximately
+
+   [
+   \sigma
+   \ge
+   1.498,\log_2u
+   -------------
+
+   ## 1.498,\log_2\log_2u
+
+   O(1).
+   ]
+
+This does not prove row exclusion, but it removes the entire bounded-slack regime.
+
+---
+
+# 6. A global sparse defect normal form
+
+The same ascent gives a more important structural reduction.
+
+Let (J) be the complementary temporal interval. Since
+
+[
+\sum_{j\in I}a_j
+================
+
+H+G_I,
+]
+
+the number of mechanical one-edges in (J) is
+
+[
+\begin{aligned}
+a(J)
+&=z-H-G_I\
+&=m+\sigma-1-G_I.
+\end{aligned}
+]
+
+Mechanical balance on (J) gives
+
+[
+a(J)>\alpha |J|-1,
+]
+
+so
+
+[
+|J|
+<
+\frac{m+\sigma-G_I}{\alpha}.
+]
+
+On (I), the number of indices with (g_t>0) is at most (G_I). Therefore, if
+
+[
+K:=#{t:g_t>0},
+]
+
+then
+
+[
+\begin{aligned}
+K
+&<
+G_I+\frac{m+\sigma-G_I}{\alpha}\
+&\le
+\frac{m+\sigma}{\alpha}\
+&\le
+\frac{5\sigma}{\alpha}\
+&<
+\frac{35}{4}\sigma.
+\end{aligned}
+]
+
+Thus:
+
+[
+\boxed{
+#{t:g_t>0}<\frac{35}{4}\sigma.
+}
+]
+
+For the minimal surviving value (\sigma=40),
+
+[
+K\le349.
+]
+
+This is independent of the enormous value of (u).
+
+---
+
+## The defect circuit
+
+Put
+
+[
+W_t:=\frac{X_t+1}{2}\in\mathbb Z_{>0}.
+]
+
+The odd recurrence becomes
+
+[
+2^{g_t+1}W_{t+1}-3W_t=2^{g_t}-1.
+]
+
+Thus every (g_t=0) edge is homogeneous.
+
+Enumerate the positive-gap positions cyclically. Let
+
+[
+\delta_i\ge1
+]
+
+be the corresponding positive gap and let
+
+[
+\ell_i\ge0
+]
+
+be the number of subsequent zero-gap edges before the next positive gap. Contracting that defect edge and its following zero-gap run gives
+
+[
+\boxed{
+2^{\delta_i+\ell_i+1}W_{i+1}
+----------------------------
+
+# 3^{\ell_i+1}W_i
+
+3^{\ell_i}(2^{\delta_i}-1).
+}
+]
+
+The parameters satisfy
+
+[
+\sum_i\delta_i=z,
+\qquad
+\sum_i(\ell_i+1)=u,
+]
+
+and hence
+
+[
+\sum_i(\delta_i+\ell_i+1)=n.
+]
+
+The cyclic determinant is still
+
+[
+2^n-3^u=D.
+]
+
+Therefore the full characteristic at every cyclic root is
+
+[
+\Theta_i=D W_i.
+]
+
+This is a positive integral circuit of rank
+
+[
+K<\frac{35}{4}\sigma
+]
+
+whose sources have the special binomial form
+
+[
+3^\ell(2^\delta-1).
+]
+
+That is a considerably more rigid object than the general top-to-top exceptional skeleton.
+
+---
+
+## Unit-token expansion
+
+Each source has the expansion
+
+[
+3^\ell(2^\delta-1)
+==================
+
+\sum_{r=0}^{\delta-1}2^r3^\ell.
+]
+
+On the slack-localized ascent, the sum of the (\delta)-values is at most (\sigma). Consequently, the entire ascent block source is a positive (S)-unit polynomial containing at most (\sigma) unit-coefficient monomials:
+
+[
+\boxed{
+Q_I=
+\sum_{\nu=1}^{G_I}2^{p_\nu}3^{q_\nu},
+\qquad
+G_I\le\sigma.
+}
+]
+
+This is the cleanest current coupling of:
+
+* cap-layer units;
+* coarea slack;
+* odd-gap carry;
+* binary and ternary transport;
+* complementary full-modulus pins.
+
+Each unit of (2^\delta-1) is literally one vertical gap or cap-layer token transported through a homogeneous zero-gap segment.
+
+---
+
+## Immediate rank-one exclusion
+
+If (K=1), then
+
+[
+\delta_1=z,
+\qquad
+\ell_1=u-1,
+]
+
+and the defect circuit reduces to
+
+[
+D W
+===
+
+3^{u-1}(2^z-1).
+]
+
+Since (\gcd(D,3)=1),
+
+[
+D\mid2^z-1.
+]
+
+But CC-R11 and the cycle-size lower bound give
+
+[
+\frac{D}{2^z}
+
+>
+
+10^{-3}n^{-13.3}2^u
+
+> 1.
+> ]
+
+Hence
+
+[
+0<2^z-1<D,
+]
+
+a contradiction.
+
+Thus
+
+[
+\boxed{K\ne1.}
+]
+
+The rank-two defect circuit is now the first genuinely nontrivial bounded-rank case. Its full pin is explicit. If the two blocks are ((\delta_i,\ell_i)), then
+
+[
+\begin{aligned}
+DW_1
+={}&
+3^{u-1}(2^{\delta_1}-1)\
+&+
+2^{\delta_1+\ell_1+1}
+3^{\ell_2}(2^{\delta_2}-1),
+\end{aligned}
+]
+
+with
+
+[
+\delta_1+\delta_2=z,
+\qquad
+\ell_1+\ell_2=u-2.
+]
+
+This is a substantially sharper rank-two target than an arbitrary two-block first-return circuit.
+
+---
+
+# 7. The relaxed (S^sE^r) model can be closed completely
+
+The relaxed model should not remain limited to upper continued-fraction convergents.
+
+For
+
+[
+S=(8,9,5),
+\qquad
+E=(32,27,7),
+]
+
+and
+
+[
+y=5x-7,
+]
+
+the maps are
+
+[
+S:y\longmapsto\frac98y+4,
+\qquad
+E:y\longmapsto\frac{27}{32}y.
+]
+
+For (S^sE^r),
+
+[
+y_0=
+\frac{32\cdot27^r(9^s-8^s)}{D}.
+]
+
+Because (D) is coprime to (6), integrality would require
+
+[
+D\mid9^s-8^s.
+]
+
+Now (D>0) implies
+
+[
+\left(\frac{32}{27}\right)^r
+
+>
+
+\left(\frac98\right)^s.
+]
+
+If (3r\le2s), then
+
+[
+\left(\frac{32}{27}\right)^r
+\le
+\left(\frac{32}{27}\right)^{2s/3}
+<
+\left(\frac98\right)^s,
+]
+
+because
+
+[
+\left(\frac{32}{27}\right)^2
+<
+\left(\frac98\right)^3.
+]
+
+Therefore
+
+[
+3r>2s.
+]
+
+Since
+
+[
+n=5r+3s,
+]
+
+this gives
+
+[
+s<\frac{3n}{19}.
+]
+
+Using (9^5<2^{16}),
+
+[
+9^s
+<
+2^{16s/5}
+<
+2^{48n/95}.
+]
+
+For (n\ge232), CC-R11 gives
+
+[
+D
+
+>
+
+10^{-3}n^{-13.3}2^n
+
+>
+
+2^{48n/95}
+
+>
+
+9^s.
+]
+
+Hence
+
+[
+0<9^s-8^s<D,
+]
+
+contradicting divisibility.
+
+Thus:
+
+[
+\boxed{
+S^sE^r
+\text{ has no positive integral circuit on any eligible large row.}
+}
+]
+
+The same argument applies to (E=(32,27,23)). With (y=5x-23),
+
+[
+y_0=
+\frac{48\cdot27^r(9^s-8^s)}D,
+]
+
+and (D) is again coprime to the prefactor.
+
+There is also a structural warning: the actual mechanical tile order cannot contain (S^4). Thus (S^sE^r), with all (S)-tiles clumped, is not an approximation to the legal mechanical ordering once (s\ge4). Its correct role is as an arithmetic extremal/null model. Its complete exclusion nevertheless shows that “all proper prefixes subcritical” is not enough to evade the full determinant.
+
+---
+
+# 8. Interpretation of the finite backward/CRT/terminal partition
+
+The finite computation now has a cleaner interpretation.
+
+The zero available-window survivor count indicates that the backward and two-sided CRT mechanisms are effective whenever a proper window is available. The terminal cases are not evidence that windows require indefinitely growing radius. They represent the branch in which the relevant arithmetic is concentrated in one nearly full-cycle exceptional or defect spine.
+
+The sole recorded terminal case,
+
+[
+(n,u)=(27,17),
+\qquad
+(H,m,\sigma)=(7,3,1),
+]
+
+has exactly the extremal low-slack geometry predicted by Theorem 1. But it has nonzero full cap class, and the cycle-facing argument above excludes (\sigma=1) altogether. Thus it is best treated as an anatomy specimen for the terminal mechanism, not as evidence for a surviving large-row family.
+
+The appearance of radius three in the finite exclusion is suggestive because three is also the exact maximum standard-run length, although these are not formally the same radius.
+
+---
+
+# 9. The next theorem should be stated in defect coordinates
+
+CTF-C2 remains the packet’s open primitive first-return exclusion interface.  The new reductions suggest sharpening it to the following intermediate target.
+
+## Sparse-defect full-modulus theorem
+
+For a cap-primitive full-zero profile, form the defect circuit
+
+[
+2^{\delta_i+\ell_i+1}W_{i+1}
+----------------------------
+
+# 3^{\ell_i+1}W_i
+
+3^{\ell_i}(2^{\delta_i}-1),
+]
+
+with
+
+[
+K<\frac{35}{4}\sigma.
+]
+
+Prove that one of the following must occur:
+
+1. a proper consecutive defect block has zero full-modulus characteristic and its gap units correspond to a legal superlevel-component deletion; or
+
+2. a proper two-sided defect window has modulus larger than the relevant state bound and reconstructs a state incompatible with its binomial source; or
+
+3. the full characteristic lies in the wrong (2D)- or (4D)-coset required by
+   [
+   \Theta_i=DW_i.
+   ]
+
+This is more precise than a general “bounded-carry excursion contracts” theorem. It isolates the exact obstacle: whether the (\le\sigma) ascent tokens can coordinate with a complement of only (O(\sigma)) temporal phases to produce the full determinant multiple.
+
+---
+
+# 10. Recommended theorem sequence
+
+The next work should proceed in this order.
+
+### A. Promote the four immediate results
+
+1. no four consecutive standard arcs;
+2. (m\le4e\le4\sigma) and (H+5\sigma\ge z+1);
+3. slack-localized ascent (G_I\le\sigma);
+4. slack-amplification and (\sigma\ge40);
+5. sparse defect normal form (K<35\sigma/4).
+
+These should precede the current complement asymptotics.
+
+### B. Close defect ranks one and two
+
+Rank one is already excluded above. Rank two is an explicit two-binomial full-modulus equation and is now the cleanest bounded-rank target.
+
+### C. Develop defect-radius CRT, not temporal-radius CRT
+
+A defect window may contain enormous homogeneous zero-gap runs. Its complexity should be measured by the number of positive-gap events, not raw temporal radius. Since the full circuit has (O(\sigma)) such events, a radius (O(\sigma)) theorem would be scale-uniform even when its temporal span is (O(u)).
+
+### D. Preserve the slack-token labels
+
+Each unit of (2^\delta-1) should retain whether it came from:
+
+* an unused mechanical rise; or
+* an extra downcrossing of a particular superlevel.
+
+That labeling is the missing bridge from the sparse (S)-unit equation back to legal cap deletion. A neutral subset without these labels is merely an arithmetic relation; with them, it may become the legal component required by CTF-C1 or CTF-C2.
+
+---
+
+# Bottom line
+
+The snapshot does not point toward analytic intractability. It points toward a substantially smaller analytic object than the top skeleton alone revealed.
+
+The strongest new reduction is
+
+[
+\boxed{
+\text{coarea slack}
+\Longrightarrow
+\text{an ascent with gap mass }\le\sigma
+\Longrightarrow
+\text{a sparse positive (S)-unit source}
+\Longrightarrow
+\text{a rank-}O(\sigma)\text{ full-modulus defect circuit}.
+}
+]
+
+Together with the exact mechanical prohibition (S^4), this yields
+
+[
+\boxed{
+H+5\sigma\ge z+1,
+\qquad
+H<
+\left(\Gamma_{\mathrm{run}}+\frac74\right)
+\left[
+\left(\frac{27}{17}\right)^{\sigma+1}-1
+\right],
+\qquad
+\sigma\ge40.
+}
+]
+
+The principal unresolved problem is therefore no longer a vast legal-profile state space. It is a bounded-defect exponential Diophantine coordination problem: can at most (\sigma) slack-labeled ascent tokens and an (O(\sigma))-length complement realize the exact full determinant multiple while every proper cap remains nonzero? That is a considerably sharper and more tractable formulation of the remaining CTF obstruction.

@@ -1,12 +1,12 @@
 # Cap-Tower First-Return Results
 
-**Date:** 2026-07-29
+**Date:** 2026-07-31
 
 **Status:** Active proved-results layer with explicit conjectural boundary
 
 **Scope:** Coprime cap, scale, first-return, and root/phase geometry; weighted noncoprime energy
 
-**Governing work ledger:** [`cap-tower-first-return-work-04.md`](cap-tower-first-return-work-04.md)
+**Governing work ledger:** [`cap-tower-first-return-work-05.md`](cap-tower-first-return-work-05.md)
 
 **Initial proof audit:** [`cap-tower-first-return-proof-audit.md`](cap-tower-first-return-proof-audit.md)
 
@@ -25,6 +25,12 @@
 **CTF-R11 rooted edit-block audit:** [`ctf-rooted-edit-block-proof-audit.md`](ctf-rooted-edit-block-proof-audit.md)
 
 **CTF-R13a--CTF-R13b legal-ideal audit:** [`ctf-legal-ideal-interfaces-proof-audit.md`](ctf-legal-ideal-interfaces-proof-audit.md)
+
+**CTF-R15 exceptional-skeleton audit:** [`ctf-exceptional-skeleton-proof-audit.md`](ctf-exceptional-skeleton-proof-audit.md)
+
+**CTF-R16--CTF-R17 theory-snapshot audit:** [`ctf-theory-snapshot-directions-proof-audit-2026-07-30.md`](ctf-theory-snapshot-directions-proof-audit-2026-07-30.md)
+
+**CTF-R17c--CTF-R19a sparse-defect audit:** [`ctf-sparse-defect-proof-audit-2026-07-31.md`](ctf-sparse-defect-proof-audit-2026-07-31.md)
 
 This file follows
 [`docs/research/results-file-standard.md`](../../results-file-standard.md),
@@ -4481,6 +4487,2461 @@ between two normalized classes in (CTF-R14.3). The strict sibling exchange
 does not by itself admit a legality-preserving decomposition or prove
 descent.
 
+### CTF-R15. Odd-state normalization and component lowering
+
+**Status:** Proved on the positive integral CTF-R2--CTF-R3 branch.
+
+Define the actual odd state
+
+```math
+X_t^{\mathrm{odd}}
+:=
+2^{L_t-H}\eta_t.
+\tag{CTF-R15.1}
+```
+
+Then every $X_t^{\mathrm{odd}}$ is a positive odd integer and
+
+```math
+\boxed{
+2^{g_t+1}X_{t+1}^{\mathrm{odd}}
+-3X_t^{\mathrm{odd}}
+=1,}
+\qquad
+g_t=a_t+L_t-L_{t+1}.
+\tag{CTF-R15.2}
+```
+
+At every top entrance $t_i$, the CTF-R2 entrance amplitude is
+$x_i=X_{t_i}^{\mathrm{odd}}$ and
+
+```math
+\boxed{x_i\equiv3\pmod4.}
+\tag{CTF-R15.3}
+```
+
+For $1\le h\le H$, let $J_h:=\{t:L_t\ge h\}$. If $E$ is any nonempty union
+of cyclic components of $J_h$, put
+
+```math
+e_E:=\mathbf1_E,
+\qquad
+s_E:=v^{\mathrm{temp}}(L)e_E,
+\qquad
+L^E:=L-e_E.
+\tag{CTF-R15.4}
+```
+
+Then $L^E$ is legal and remains canonically rooted. At every common
+homogenizing height $H_{\mathrm{hom}}\ge H$,
+
+```math
+\boxed{
+v^{\mathrm{temp},[H_{\mathrm{hom}}]}(L^E)
+-
+v^{\mathrm{temp},[H_{\mathrm{hom}}]}(L)
+=
+2^{H_{\mathrm{hom}}-H}s_E.}
+\tag{CTF-R15.5}
+```
+
+Consequently,
+
+```math
+\boxed{
+\operatorname{Obs}_{H_{\mathrm{hom}}}(L^E)=0
+\iff
+\operatorname{cl}_{\mathsf A_a^{\mathrm{br}}}(s_E)=0}
+\tag{CTF-R15.6}
+```
+
+whenever $\operatorname{Obs}_{H_{\mathrm{hom}}}(L)=0$.
+
+**Proof.** Exact repayment valuations make (CTF-R15.1) positive and odd.
+Substitution of
+$\eta_t=2^{H-L_t}X_t^{\mathrm{odd}}$ in the bridge equation proves
+(CTF-R15.2). At a top entrance, CTF-R2 has
+$L_{t_i}=H-1$, $L_{t_i+1}=H$, and $g_{t_i}=0$. Reducing
+$2X_{t_i+1}^{\mathrm{odd}}-3x_i=1$ modulo four proves
+(CTF-R15.3).
+
+For the lowering, the legality inequality is unchanged away from the
+boundary of $E$ and weakened at an entrance. At an exit,
+$L_t\ge h>L_{t+1}$, so
+$L_{t+1}-L_t\le-1\le a_t-1$, which is exactly the strengthened inequality
+after lowering the source coordinate. Since $h\ge1$, no zero coordinate is
+lowered. Direct subtraction of the two fixed-height sources proves
+(CTF-R15.5). Passing to the bridge cokernel and using that multiplication by
+a power of two is an automorphism proves (CTF-R15.6). ∎
+
+For an inclusion-minimal zero ideal, CTF-R13b already says that every strict
+legal subideal is nonzero. Thus the received lexicographic
+$(H,\operatorname{Vol})$ minimality principle is not needed.
+
+### CTF-R15a. Coarea slack and exceptional-skeleton reduction
+
+**Status:** Proved under the CTF-R15 hypotheses.
+
+Let
+
+```math
+c_h:=\operatorname{comp}_{\mathrm{temp}}(h),
+\qquad
+m_{\mathrm{top}}(L):=c_H,
+\tag{CTF-R15a.1}
+```
+
+and let $\operatorname{rise}(L)$ count temporal edges on which
+$L_{t+1}=L_t+1$. Define the canonical coarea slack by
+
+```math
+\operatorname{slack}_{\mathrm{co}}(L)
+:=
+z+1-H-m_{\mathrm{top}}(L).
+\tag{CTF-R15a.2}
+```
+
+It has the exact decomposition
+
+```math
+\boxed{
+\operatorname{slack}_{\mathrm{co}}(L)
+=
+\bigl(z-\operatorname{rise}(L)\bigr)
++
+\sum_{h=1}^{H-1}(c_h-1),}
+\tag{CTF-R15a.3}
+```
+
+and, on the canonical endpoint-displayed clock,
+
+```math
+\boxed{\operatorname{slack}_{\mathrm{co}}(L)\ge1.}
+\tag{CTF-R15a.4}
+```
+
+A top-to-top arc is **standard** precisely when its temporal increments,
+height pattern, and CTF-R3 contraction are
+
+```math
+(a_t,a_{t+1})=(1,0),
+\qquad
+(L_t,L_{t+1},L_{t+2})=(H-1,H,H-1),
+\tag{CTF-R15a.5}
+```
+
+```math
+\boxed{
+(A_i,B_i,q_i^{\mathrm{FR}})
+=(8,9,5),
+\qquad
+8x_{i+1}-9x_i=5.}
+\tag{CTF-R15a.6}
+```
+
+Let $e_{\mathrm{exc}}(L)$ be the number of all other top-to-top arcs. Then
+
+```math
+\boxed{
+1
+\le
+e_{\mathrm{exc}}(L)
+\le
+\operatorname{slack}_{\mathrm{co}}(L).}
+\tag{CTF-R15a.7}
+```
+
+After contracting every maximal standard run, define
+
+```math
+\operatorname{rank}_{\mathrm{exc}}(L)
+:=
+e_{\mathrm{exc}}(L).
+\tag{CTF-R15a.8}
+```
+
+Thus slack one is necessarily rank one, while the zero-slack branch is
+empty.
+
+**Proof.** Each positive rise is the unique entrance to one component of one
+positive superlevel, so
+
+```math
+\operatorname{rise}(L)=\sum_{h=1}^Hc_h.
+```
+
+Substitution of $c_H=m_{\mathrm{top}}$ proves (CTF-R15a.3). The lower
+mechanical word has
+
+```math
+a_{u-1}
+=
+z-\left\lfloor\frac{(u-1)z}{u}\right\rfloor
+=1.
+```
+
+But $L_u=L_0=0\le L_{u-1}$, so this terminal one-edge is not a rise. Hence
+$z-\operatorname{rise}(L)\ge1$, proving (CTF-R15a.4).
+
+Since $z/u>\log_2 3-1>1/2$, every cyclic length-two mechanical window
+contains a one. Thus the increment word has no cyclic $00$. CTF-R2 gives
+peeled sources $(-1,2)$ on (CTF-R15a.5), and direct contraction gives
+(CTF-R15a.6).
+
+For $H\ge2$, let $b$ be the number of components of $J_{H-1}$ that meet the
+top level. A top transition staying in one such component is standard unless
+it contains an edge with $a_t=1$ on which the profile does not rise. These
+unused-one witnesses are distinct because the top-to-top arcs partition the
+cycle. Crossing arcs consume at most $c_{H-1}-1$ component units; when every
+$J_{H-1}$ component meets the top, charge the crossing arc containing the
+terminal unused one-edge to that edge and the remaining crossings to the
+component units. Therefore
+
+```math
+e_{\mathrm{exc}}(L)
+\le
+\bigl(z-\operatorname{rise}(L)\bigr)
++
+\bigl(c_{H-1}-1\bigr)
+\le
+\operatorname{slack}_{\mathrm{co}}(L).
+```
+
+For $H=1$, there are no between-component transitions and distinct unused
+one-edges charge every exceptional arc, giving the same bound. If every arc
+were standard, the CTF-R3 product identity would give
+
+```math
+\frac{2^{u+z}}{3^u}
+=
+\left(\frac89\right)^{m_{\mathrm{top}}}
+<1,
+```
+
+contradicting $D>0$. Hence at least one arc is exceptional and
+(CTF-R15a.7) follows. Standard-run contraction leaves exactly one vertex per
+exceptional arc, proving (CTF-R15a.8). ∎
+
+### CTF-R15b. Standard-run gate and full-modulus low-rank pins
+
+**Status:** Proved under the CTF-R15a hypotheses.
+
+Put $y_i:=x_i+5$. Across $k$ consecutive standard arcs,
+
+```math
+\boxed{
+y_{\mathrm{in}}=8^ks,
+\qquad
+y_{\mathrm{out}}=9^ks,
+\qquad
+s\in4\mathbb Z_{>0}.}
+\tag{CTF-R15b.1}
+```
+
+If $Y^\sharp$ is any valid common bound $x_i\le Y^\sharp$, then
+
+```math
+\boxed{
+4\cdot
+8^{
+\left\lceil
+m_{\mathrm{top}}/
+\operatorname{slack}_{\mathrm{co}}(L)
+\right\rceil-1
+}
+\le
+Y^\sharp+5.}
+\tag{CTF-R15b.2}
+```
+
+In rank one, put $k=m_{\mathrm{top}}-1$ and let
+$(A_E,B_E,q_E^{\mathrm{FR}})$ be the exceptional arc after contraction of
+the standard run. Then
+
+```math
+A_E=2^{u+z-3k},
+\qquad
+B_E=3^{u-2k},
+\tag{CTF-R15b.3}
+```
+
+and the shifted source
+
+```math
+\widetilde q_E
+:=
+q_E^{\mathrm{FR}}+5(A_E-B_E)
+\tag{CTF-R15b.4}
+```
+
+must satisfy the exact full-modulus pin
+
+```math
+\boxed{
+\widetilde q_E
+=Ds
+\in4D\mathbb Z_{>0}.}
+\tag{CTF-R15b.5}
+```
+
+In rank two, write the contracted shifted circuit as
+
+```math
+\widehat A_1y_2-\widehat B_1y_1=\widehat q_1,
+\qquad
+\widehat A_2y_1-\widehat B_2y_2=\widehat q_2,
+\tag{CTF-R15b.6}
+```
+
+where
+
+```math
+\widehat A_1\widehat A_2=2^{u+z},
+\qquad
+\widehat B_1\widehat B_2=3^u.
+```
+
+Then
+
+```math
+\boxed{
+\widehat B_2\widehat q_1
++
+\widehat A_1\widehat q_2
+=Dy_1
+\in4D\mathbb Z_{>0},}
+\tag{CTF-R15b.7}
+```
+
+```math
+\boxed{
+\widehat A_2\widehat q_1
++
+\widehat B_1\widehat q_2
+=Dy_2
+\in4D\mathbb Z_{>0}.}
+\tag{CTF-R15b.8}
+```
+
+**Proof.** Equation (CTF-R15a.6) becomes $8y_{i+1}=9y_i$. Iteration and
+coprimality of $8^k$ and $9^k$ yield the first two formulas in
+(CTF-R15b.1); both endpoint states are divisible by four by CTF-R15.3, so
+$s$ is divisible by four. The standard arcs occupy at most
+$e_{\mathrm{exc}}$ cyclic runs. One run therefore has length at least
+$\lceil m_{\mathrm{top}}/e_{\mathrm{exc}}\rceil-1$, and
+CTF-R15a.7 plus $y_{\mathrm{in}}\ge4\cdot8^k$ proves
+(CTF-R15b.2).
+
+For rank one, remove the $k$ standard factors $(8,9)$ from the full CTF-R3
+products and substitute (CTF-R15b.1) in the remaining exceptional equation.
+This proves (CTF-R15b.3)--(CTF-R15b.5). For rank two, eliminate $y_2$ and
+$y_1$ successively from (CTF-R15b.6); the product identities turn both
+determinants into $D$, giving (CTF-R15b.7)--(CTF-R15b.8). Positivity and
+divisibility by four follow from $y_1,y_2\in4\mathbb Z_{>0}$. ∎
+
+These pins use the full modulus $D$ (indeed $4D$), not a prime-local
+projection.
+
+### CTF-R15c. Exceptional-window amplitude and digit localization
+
+**Status:** Proved under the CTF-R15 hypotheses, with the amplitude constant
+repaired from the received proposal.
+
+Let
+
+```math
+\varepsilon:=\varepsilon_{n,u},
+\qquad
+\vartheta:=2^{\varepsilon/u},
+\qquad
+G_\vartheta(d):=\sum_{j=0}^{d-1}\vartheta^j,
+\qquad
+C_H:=\max\{2,2^{H-1}\},
+\tag{CTF-R15c.1}
+```
+
+and
+
+```math
+S_{u,m}(\vartheta)
+:=
+G_\vartheta(u-2m+2)
++
+(m-1)G_\vartheta(2).
+\tag{CTF-R15c.2}
+```
+
+Every top entrance satisfies
+
+```math
+\boxed{
+x_i
+<
+\widehat Y_{n,u,H,m_{\mathrm{top}}}^{\mathrm{ES}}
+:=
+\frac{4C_H}
+{3\varepsilon\log 2}
+S_{u,m_{\mathrm{top}}}(\vartheta)
++
+C_Hu.}
+\tag{CTF-R15c.3}
+```
+
+Thus one may use
+
+```math
+Y^\sharp
+:=
+\min\left\{
+Y_{n,u,H},
+\widehat Y_{n,u,H,m_{\mathrm{top}}}^{\mathrm{ES}}
+\right\}.
+\tag{CTF-R15c.4}
+```
+
+For
+
+```math
+r_{\mathrm{CRT}}
+:=
+1+\left\lfloor\log_{36}Y^\sharp\right\rfloor,
+\tag{CTF-R15c.5}
+```
+
+if $m_{\mathrm{top}}>2r_{\mathrm{CRT}}$, every proper two-sided radius
+$r_{\mathrm{CRT}}$ top-arc window determines a least nonnegative CRT
+representative $c_i$ modulo a modulus at least $36^{r_{\mathrm{CRT}}}$.
+Every candidate must pass
+
+```math
+\boxed{
+1\le c_i\le Y^\sharp,
+\qquad
+c_i\equiv3\pmod4.}
+\tag{CTF-R15c.6}
+```
+
+Identical decorated proper windows would force the same state and hence a
+periodic temporal gap word, contradicting CTF-R13b.
+
+Finally, choose $B$ with $2^B>2Y^\sharp$. The CTF-R5 high-digit state
+$\eta_{\mathrm{hi}}^{(B)}$ vanishes on every standard arc:
+
+```math
+\boxed{
+\eta_{\mathrm{hi},t}^{(B)}=0
+\quad\text{at every phase of every standard arc}.}
+\tag{CTF-R15c.7}
+```
+
+Hence all nontrivial high-digit excursions are localized to at most
+$\operatorname{slack}_{\mathrm{co}}(L)$ exceptional arcs.
+
+**Proof.** Mechanical balance on an interval of length $d$ gives
+
+```math
+-1+\frac{d\varepsilon}{u}
+<
+\log_2\frac{A_I}{B_I}
+<
+1+\frac{d\varepsilon}{u}.
+```
+
+Expanding the contracted source and retaining only its positive terms gives
+
+```math
+\frac{q_i^{\mathrm{FR}}}{B_i}
+<
+\frac{2C_H}{3}G_\vartheta(\ell_i).
+```
+
+Since each top arc has length at least two, discrete convexity bounds the
+sum by (CTF-R15c.2). Apply the CTF-R3 closure identity at a minimal entrance
+state and $\log_2(1+t)<t/\log 2$ to obtain
+
+```math
+x_*
+<
+\frac{2C_H}{3\varepsilon\log 2}
+S_{u,m_{\mathrm{top}}}(\vartheta).
+```
+
+Transport from $x_*$ to any other entrance has
+$B_I/A_I<2$, while suffix expansion gives
+$q_I/A_I<C_Hu$. This proves (CTF-R15c.3).
+
+Every top-to-top arc has temporal length at least two. A radius-$r$ backward
+block contributes a ternary modulus at least $3^{2r}$ and the forward block
+a coprime dyadic modulus at least $2^{2r}$, so the combined modulus is at
+least $36^r$. Equations (CTF-R15.3)--(CTF-R15c.4) prove
+(CTF-R15c.5)--(CTF-R15c.6); deterministic continuation proves the repeated
+window consequence.
+
+At a top entrance, $\eta_t=2x_i<2^B$. On a standard arc its sole internal
+top state is $(3x_i+1)/2<2Y^\sharp<2^B$. These are every phase of a standard
+arc, proving (CTF-R15c.7). ∎
+
+The received smaller additive term $2C_Hu/3$ was unsupported; the proved
+term is $C_Hu$. No singleton-lift theorem or finite carry language follows
+from CTF-R15c.
+
+## CTF-R16. Exceptional-rank and coarea parameter forcing
+
+**Status:** Proved on the positive integral CTF-R3 branch, using CTF-R3b,
+CTF-R15a--CTF-R15b, and the imported Gouillon estimate RBN-R9.3 for the
+row-uniform conclusions.
+
+Put
+
+```math
+H:=\operatorname{ht}(L),
+\qquad
+m:=m_{\mathrm{top}}(L),
+\qquad
+\sigma:=\operatorname{slack}_{\mathrm{co}}(L),
+\qquad
+e:=e_{\mathrm{exc}}(L).
+```
+
+CTF-R15a gives
+
+```math
+H+m+\sigma=z+1,
+\qquad
+\sigma\ge1,
+\qquad
+1\le e\le\min\{m,\sigma\}.
+\tag{CTF-R16.1}
+```
+
+Define the theorem-local amplitude denominator and run allowance
+
+```math
+c_{\mathrm{amp}}
+:=
+3(2^{1/u}-1)(2^{\varepsilon_{n,u}/u}-1),
+\qquad
+\Gamma_{\mathrm{run}}
+:=
+\log_2\frac7{c_{\mathrm{amp}}}.
+\tag{CTF-R16.2}
+```
+
+Then
+
+```math
+\boxed{
+4\cdot
+8^{\lceil m/e\rceil-1}
+\le
+Y_{n,u,H}+5,
+}
+\tag{CTF-R16.3}
+```
+
+and
+
+```math
+\boxed{
+3\left\lceil\frac me\right\rceil
+<
+H-1+\Gamma_{\mathrm{run}}.
+}
+\tag{CTF-R16.4}
+```
+
+Consequently,
+
+```math
+\boxed{
+e
+>
+\frac{3m}{H-1+\Gamma_{\mathrm{run}}},
+}
+\tag{CTF-R16.5}
+```
+
+```math
+\boxed{
+\sigma
+>
+\frac{3(z+1-H)}
+{H+2+\Gamma_{\mathrm{run}}},
+}
+\tag{CTF-R16.6}
+```
+
+or equivalently
+
+```math
+\boxed{
+z
+<
+H-1
++
+\frac{\sigma}{3}
+\left(
+H+2+\Gamma_{\mathrm{run}}
+\right).
+}
+\tag{CTF-R16.7}
+```
+
+For the row-uniform version, define theorem-local abbreviations
+
+```math
+\mathcal G_{\mathrm{row}}(u)
+:=
+C_{\mathrm G}
+\max\{
+\log(c_{\mathrm{LF}}u)+3.1,\ 1000
+\},
+```
+
+```math
+\mathcal B_{\mathrm{run}}(u)
+:=
+2\log_2u
++
+\frac{\mathcal G_{\mathrm{row}}(u)}{\log2}
++
+\log_2\frac7{3\log2},
+\tag{CTF-R16.8}
+```
+
+where
+
+```math
+c_{\mathrm{LF}}=1+\frac2{\log3},
+\qquad
+C_{\mathrm G}
+=7200(3.409+1.705)\log3<40{,}452.
+```
+
+Then
+
+```math
+\Gamma_{\mathrm{run}}
+<
+\mathcal B_{\mathrm{run}}(u).
+\tag{CTF-R16.9}
+```
+
+Writing
+
+```math
+\beta_0:=\log_2 3-1,
+```
+
+every candidate satisfies
+
+```math
+\boxed{
+\beta_0u
+<
+H-1
++
+\frac{\sigma}{3}
+\left(
+H+2+\mathcal B_{\mathrm{run}}(u)
+\right).
+}
+\tag{CTF-R16.10}
+```
+
+Along every such sequence with $u\to\infty$,
+
+```math
+\boxed{
+\operatorname{slack}_{\mathrm{co}}(L)
+\left(
+\operatorname{ht}(L)+\log u
+\right)
+=\Omega(u).
+}
+\tag{CTF-R16.11}
+```
+
+**Proof.** The $m-e$ standard arcs occupy at most $e$ cyclic runs. One
+standard run therefore has length at least
+
+```math
+\left\lceil\frac{m-e}{e}\right\rceil
+=
+\left\lceil\frac me\right\rceil-1.
+```
+
+CTF-R15b gives $y_{\mathrm{in}}=8^ks$ with
+$s\in4\mathbb Z_{>0}$ across a standard run of length $k$, while CTF-R3b
+gives $x_i\le Y_{n,u,H}$. This proves (CTF-R16.3).
+
+Because $u\ge2$ and $0<z<u$,
+
+```math
+2^{1/u}-1
+\le
+\sqrt2-1,
+\qquad
+2^{\varepsilon_{n,u}/u}-1
+<
+\frac13.
+```
+
+Thus
+
+```math
+c_{\mathrm{amp}}
+<
+\sqrt2-1
+<
+\frac12,
+\qquad
+Y_{n,u,H}>2^H\ge2.
+```
+
+Put $r=\lceil m/e\rceil$. Then
+
+```math
+2^{3r-1}
+\le
+Y_{n,u,H}+5
+<
+\frac72Y_{n,u,H}
+=
+\frac{7\,2^{H-2}}{c_{\mathrm{amp}}},
+```
+
+which proves (CTF-R16.4). Since $r\ge m/e$, (CTF-R16.5) follows.
+Substitute $e\le\sigma$ and
+$m=z+1-H-\sigma$ to obtain (CTF-R16.6)--(CTF-R16.7).
+
+For the row-uniform conclusion, put
+
+```math
+\mathcal L
+:=
+n\log2-u\log3
+=
+\varepsilon_{n,u}\log2.
+```
+
+RBN-R9.3 gives
+
+```math
+\mathcal L
+\ge
+\exp\left(-\mathcal G_{\mathrm{row}}(u)\right).
+```
+
+For each of the two positive arguments, the elementary bound
+$e^x-1>x$ gives
+
+```math
+c_{\mathrm{amp}}
+>
+\frac{3\log2}{u^2}\mathcal L,
+```
+
+so taking binary logarithms proves (CTF-R16.9). Finally,
+$D>0$ gives $\beta_0u<z$. Insert (CTF-R16.9) into
+(CTF-R16.7) to obtain (CTF-R16.10). Since
+$\mathcal B_{\mathrm{run}}(u)=O(\log u)$ and $\sigma,H\ge1$,
+(CTF-R16.11) follows. ∎
+
+The last display is product control. It does not separately force large
+coarea slack when height is unrestricted, nor does it produce a finite
+decorated grammar.
+
+### CTF-R16a. Explicit low-height/small-slack rectangles
+
+**Status:** Proved under CTF-R16 and the imported IA-R9.0 positive-cycle
+length bound.
+
+Put
+
+```math
+u_0:=137{,}500{,}000{,}000,
+\qquad
+B_*:=60{,}678{,}078.
+```
+
+If positive integers $H_0,\sigma_0$ satisfy
+
+```math
+\boxed{
+12(H_0-1)
++
+4\sigma_0(H_0+2+B_*)
+\le
+7u_0,
+}
+\tag{CTF-R16a.1}
+```
+
+then no nontrivial positive integer cycle has a CTF profile with
+
+```math
+1\le H\le H_0,
+\qquad
+1\le\sigma\le\sigma_0.
+\tag{CTF-R16a.2}
+```
+
+In particular, each of the following rectangles is empty:
+
+```math
+\begin{array}{c|c}
+H_0&\sigma_0\\
+\hline
+1{,}000{,}000&3{,}900\\
+1{,}000{,}000{,}000&200\\
+10{,}000{,}000{,}000&20.
+\end{array}
+\tag{CTF-R16a.3}
+```
+
+The slack-one specialization gives the exact necessary height bound
+
+```math
+\boxed{
+\operatorname{slack}_{\mathrm{co}}(L)=1
+\quad\Longrightarrow\quad
+\operatorname{ht}(L)
+\ge
+60{,}141{,}080{,}481.
+}
+\tag{CTF-R16a.4}
+```
+
+**Proof.** On $u\ge u_0$, every term of
+$\mathcal B_{\mathrm{run}}(u)/u$ is decreasing. For the maximum term this
+follows because both
+
+```math
+\frac{\log(c_{\mathrm{LF}}u)+3.1}{u}
+\quad\text{and}\quad
+\frac{1000}{u}
+```
+
+are decreasing there. Hence
+$\mathcal B_{\mathrm{run}}(u)/u
+\le\mathcal B_{\mathrm{run}}(u_0)/u_0$.
+
+The elementary inequalities
+
+```math
+u_0<2^{38},
+\qquad
+c_{\mathrm{LF}}<3,
+\qquad
+\log(c_{\mathrm{LF}}u_0)+3.1
+<
+\log(3\cdot2^{38})+3.1
+<
+1000,
+\qquad
+\log2>\frac23
+```
+
+give
+
+```math
+\mathcal B_{\mathrm{run}}(u_0)
+<
+76
++
+\frac32(40{,}452{,}000)
++
+2
+=
+B_*.
+\tag{CTF-R16a.5}
+```
+
+Also $3^{12}>2^{19}$, so
+
+```math
+\beta_0
+=
+\log_2 3-1
+>
+\frac7{12}.
+\tag{CTF-R16a.6}
+```
+
+IA-R9.0 gives $u>u_0$. Under (CTF-R16a.2), the right side of
+(CTF-R16.10), divided by $u$, is at most its value at
+$(H_0,\sigma_0,u_0)$. Condition (CTF-R16a.1) and
+(CTF-R16a.5)--(CTF-R16a.6) then contradict (CTF-R16.10).
+
+For the first row of (CTF-R16a.3), the left side of (CTF-R16a.1) is
+
+```math
+962{,}190{,}047{,}988
+<
+962{,}500{,}000{,}000
+=7u_0.
+```
+
+The next two left sides are respectively
+
+```math
+860{,}542{,}463{,}988,
+\qquad
+924{,}854{,}246{,}388,
+```
+
+so they also pass. With $\sigma_0=1$, (CTF-R16a.1) becomes
+
+```math
+16H_0+4B_*-4\le7u_0.
+```
+
+Its largest integral solution is $H_0=60{,}141{,}080{,}480$, proving
+(CTF-R16a.4). ∎
+
+### CTF-R16b. Complementary standard-run source gate
+
+**Status:** Proved on the positive integral CTF-R3 branch.
+
+Retain
+
+```math
+\vartheta:=2^{\varepsilon_{n,u}/u},
+\qquad
+G_\vartheta(d):=\sum_{j=0}^{d-1}\vartheta^j,
+\qquad
+C_H:=\max\{2,2^{H-1}\}.
+```
+
+For every nonempty consecutive top-entrance-aligned block $I$ of temporal
+length $d_I$,
+
+```math
+\boxed{
+0<
+\frac{q_I}{B_I}
+<
+\frac{2C_H}{3}
+G_\vartheta(d_I).
+}
+\tag{CTF-R16b.1}
+```
+
+Now let $k\ge1$ consecutive top arcs be standard. Write
+$y=x+5$, and orient the nonempty complementary block $C$ from the run's
+output back to its input. Then
+
+```math
+y_{\mathrm{in}}=8^ks,
+\qquad
+y_{\mathrm{out}}=9^ks,
+\qquad
+s\in4\mathbb Z_{>0},
+\tag{CTF-R16b.2}
+```
+
+```math
+d_C=u-2k,
+\qquad
+A_C=2^{n-3k},
+\qquad
+B_C=3^{u-2k}.
+\tag{CTF-R16b.3}
+```
+
+If
+
+```math
+A_Cx_{\mathrm{in}}
+-
+B_Cx_{\mathrm{out}}
+=q_C,
+```
+
+then its shifted source satisfies the full-modulus identity
+
+```math
+\boxed{
+\widetilde q_C
+:=
+q_C+5(A_C-B_C)
+=Ds
+\in
+4D\mathbb Z_{>0}.
+}
+\tag{CTF-R16b.4}
+```
+
+Consequently, with the canonical row expansion
+$\Lambda_{n,u}=2^n/3^u=2^{\varepsilon_{n,u}}$,
+
+```math
+\boxed{
+4\cdot9^k(\Lambda_{n,u}-1)
+<
+\frac{2C_H}{3}
+G_\vartheta(u-2k)
++
+5\left(
+\Lambda_{n,u}\left(\frac98\right)^k-1
+\right).
+}
+\tag{CTF-R16b.5}
+```
+
+**Proof.** Direct temporal contraction gives
+
+```math
+\frac{q_I}{B_I}
+=
+\sum_{j=0}^{d_I-1}
+\frac{q_{t+j}^{\mathrm{peel}}}{3}
+\frac{A_{[t,t+j)}}{3^j}.
+```
+
+Every positive peeled-source coordinate is at most $C_H$, and mechanical
+interval balance gives
+
+```math
+\frac{A_{[t,t+j)}}{3^j}
+<
+2\vartheta^j.
+```
+
+The block $I$ is a composition of positive CTF-R3 first-return arcs, so
+$q_I>0$. Discarding the negative peeled sources proves the strict upper
+bound in (CTF-R16b.1).
+
+Equation (CTF-R15a.6) becomes $8y_{i+1}=9y_i$ on a standard arc.
+Iteration and coprimality give (CTF-R16b.2). An all-standard circuit is
+impossible by CTF-R15a, so $C$ is nonempty. Removing the run's standard
+products gives (CTF-R16b.3), and
+
+```math
+\begin{aligned}
+\widetilde q_C
+&=
+A_Cy_{\mathrm{in}}
+-
+B_Cy_{\mathrm{out}}
+\\
+&=
+(A_C8^k-B_C9^k)s
+\\
+&=
+(2^n-3^u)s,
+\end{aligned}
+```
+
+proving (CTF-R16b.4). Finally,
+
+```math
+\frac{D}{B_C}
+=
+9^k(\Lambda_{n,u}-1),
+\qquad
+\frac{A_C}{B_C}
+=
+\Lambda_{n,u}\left(\frac98\right)^k.
+```
+
+Use $s\ge4$ in (CTF-R16b.4) and the strict upper bound
+(CTF-R16b.1) to obtain (CTF-R16b.5). ∎
+
+The rank-one case recovers the audited ES-A9.8 gate. The new point is that
+the complement may contain any positive number of exceptional arcs. This is
+a necessary inequality, not a row-uniform exclusion by itself. The following
+two consequences additionally import RBN-R9.3 and hold asymptotically along
+positive integral CTF-R3 sequences with $u\to\infty$. A two-case comparison
+gives
+
+```math
+k\log_2 9
+\le
+H+O(\log u).
+\tag{CTF-R16b.6}
+```
+
+Thus, for fixed coarea slack $\sigma$ and a longest standard run,
+
+```math
+H
+\ge
+\frac{\log_2 9}
+{\sigma+\log_2 9}
+(z+1-\sigma)
+-
+O(\sigma\log u).
+\tag{CTF-R16b.7}
+```
+
+Indeed,
+$G_\vartheta(u)=(\Lambda_{n,u}-1)/(\vartheta-1)$, while RBN-R9.3 makes
+both $(\vartheta-1)^{-1}$ and
+$(\Lambda_{n,u}-1)^{-1}$ polynomially bounded in $u$. Dividing
+(CTF-R16b.5) by $\Lambda_{n,u}-1$ gives
+
+```math
+9^k
+\le
+2^H u^{O(1)}
++
+u^{O(1)}
+\left(\frac98\right)^k.
+```
+
+If the first term supplies at least half the right side, then
+$k\log_2 9\le H+O(\log u)$. If the second does, then
+$8^k=u^{O(1)}$, which is stronger. Finally use
+$k\ge\lceil m/\sigma\rceil-1$ and
+$m=z+1-H-\sigma$ to obtain (CTF-R16b.7).
+
+### CTF-R17. Complementary source and lift pins
+
+**Status:** Proved under the CTF-R3 circuit hypotheses.
+
+For a proper cyclic block $K=[b,a)$, let $J=[a,b)$ be its complement.
+Write
+
+```math
+A_Jx_b-B_Jx_a=q_J,
+\qquad
+A_Kx_a-B_Kx_b=q_K.
+\tag{CTF-R17.1}
+```
+
+Then
+
+```math
+\boxed{
+Dx_a=B_Kq_J+A_Jq_K,
+\qquad
+Dx_b=A_Kq_J+B_Jq_K.
+}
+\tag{CTF-R17.2}
+```
+
+In particular,
+
+```math
+\boxed{
+q_K
+\equiv
+-A_J^{-1}B_Kq_J
+\pmod D.
+}
+\tag{CTF-R17.3}
+```
+
+The residue is independent of how the complementary block $J$ is split
+into smaller backward and forward windows.
+
+More locally, fix a vertex $i$ and nonempty disjoint blocks
+
+```math
+U=[i-r,i),
+\qquad
+V=[i,i+s),
+\qquad
+K=[i+s,i-r),
+\qquad
+r+s<m.
+\tag{CTF-R17.4}
+```
+
+Put
+
+```math
+N:=B_UA_V,
+```
+
+and let $c\in\{0,\ldots,N-1\}$ be the CRT representative determined by
+
+```math
+c
+\equiv
+A_U^{-1}q_U
+\pmod{B_U},
+\qquad
+c
+\equiv
+-B_V^{-1}q_V
+\pmod{A_V}.
+\tag{CTF-R17.5}
+```
+
+Define
+
+```math
+q_K^{(0)}
+:=
+\frac{
+Dc-A_KA_Vq_U-B_KB_Uq_V
+}{N}.
+\tag{CTF-R17.6}
+```
+
+Then $q_K^{(0)}\in\mathbb Z$, and exact contracted boundary gluing for the
+fixed block data is equivalent to
+
+```math
+\boxed{
+x_i=c+Nk,
+\qquad
+q_K=q_K^{(0)}+Dk
+}
+\tag{CTF-R17.7}
+```
+
+for an integer $k\ge0$, with $k\ge1$ when $c=0$. If
+$1\le x_i\le Y$ and $N>Y$, then necessarily
+
+```math
+\boxed{
+1\le c\le Y,
+\qquad
+x_i=c,
+\qquad
+q_K=q_K^{(0)}.
+}
+\tag{CTF-R17.8}
+```
+
+**Proof.** Eliminate $x_a$ and $x_b$ successively from (CTF-R17.1) to
+obtain (CTF-R17.2). Here $\gcd(D,6)=1$: the determinant $D$ is odd, and
+$D\equiv2^n\pmod3$. Thus the relevant powers of two and three are
+invertible modulo $D$, and reduction gives (CTF-R17.3).
+
+For the local split, block contraction gives
+
+```math
+A_Ux_i-B_Ux_{i-r}=q_U,
+```
+
+```math
+A_Vx_{i+s}-B_Vx_i=q_V,
+```
+
+```math
+A_Kx_{i-r}-B_Kx_{i+s}=q_K.
+```
+
+Eliminating the two outer endpoints gives
+
+```math
+Nq_K
+=
+Dx_i-A_KA_Vq_U-B_KB_Uq_V.
+\tag{CTF-R17.9}
+```
+
+The numerator in (CTF-R17.6) vanishes separately modulo $B_U$ and $A_V$
+by (CTF-R17.5), and these moduli are coprime. Hence it is divisible by
+$N$. Substituting $x_i=c+Nk$ in (CTF-R17.9) proves
+(CTF-R17.7). Positivity of $x_i$ and $0\le c<N$ give the sign restriction
+on $k$, while $N>Y$ proves (CTF-R17.8). ∎
+
+The theorem pins the complementary aggregate at the boundary. It does not
+by itself verify the nested coordinatewise integrality and legal adjacency
+inside $U$, $V$, and $K$. Different splits of the same complement do not
+create independent full-$D$ conditions.
+
+### CTF-R17a. Shortest-arc exact global pin
+
+**Status:** Proved for a positive integral CTF-R15/CTF-R16b first-return
+circuit with $0<z<u$ that arises from a hypothetical nontrivial positive
+integer cycle and has $m_{\mathrm{top}}(L)\ge3$, using the imported CC-R11
+denominator bound and IA-R9.0 length bound.
+
+Let $K$ be a shortest top arc, let $J$ be its proper complement, and write
+$d_K$ for its temporal length. Then
+
+```math
+d_K\le\frac{u}{m_{\mathrm{top}}(L)},
+```
+
+```math
+\boxed{
+0<q_K<D,
+}
+\tag{CTF-R17a.1}
+```
+
+and therefore
+
+```math
+\boxed{
+q_K
+=
+\left[
+-A_J^{-1}B_Kq_J
+\right]_D
+\in
+\{1,\ldots,D-1\}.
+}
+\tag{CTF-R17a.2}
+```
+
+**Proof.** Put $m=m_{\mathrm{top}}(L)$. CTF-R16b.1 and
+$B_KG_\vartheta(d_K)<d_K2^{nd_K/u}$ give
+
+```math
+q_K
+<
+\frac{2u}{3m}\,2^{n-(u+m-n/m)}.
+```
+
+Here CTF-R15a supplies
+$C_H\le2^{z-m}=2^{n-u-m}$, while
+$d_K\le u/m$. Thus the displayed inequality is the sharper form of
+
+```math
+q_K
+<
+\frac23u\,
+2^{n-(u+m-n/m)}.
+\tag{CTF-R17a.3}
+```
+
+The imported CC-R11 estimate
+
+```math
+D>10^{-3}n^{-13.3}2^n
+```
+
+shows that (CTF-R17a.1) follows from
+
+```math
+2^{u+m-n/m}
+>
+\frac{2000}{3m}u\,n^{13.3}.
+\tag{CTF-R17a.4}
+```
+
+For $m\ge3$ and $n<2u$,
+
+```math
+u+m-\frac nm
+>
+\frac u3+3.
+```
+
+The binary logarithm of the right side of (CTF-R17a.4) is less than
+
+```math
+23.3+14.3\log_2u.
+```
+
+The difference
+
+```math
+\frac u3+3
+-
+\left(
+23.3+14.3\log_2u
+\right)
+```
+
+is increasing for $u\ge u_0$ and is positive there, using
+$u_0=137{,}500{,}000{,}000$ and $\log_2u_0<38$. IA-R9.0 gives
+$u>u_0$, proving (CTF-R17a.1). Equation (CTF-R17.3) now gives
+(CTF-R17a.2). ∎
+
+This is an exact global-to-local constriction, not source avoidance. Closure
+still requires a theorem showing that the complement-predicted residue
+cannot belong to the legal local-source set for $K$.
+
+### CTF-R17b. Relaxed terminal-crossing countermodel
+
+**Status:** Proved in the declared free-concatenation CTF-R2a arc model.
+
+Let
+
+```math
+E:=(32,27,7),
+\qquad
+S:=(8,9,5),
+\tag{CTF-R17b.1}
+```
+
+two members of the CTF-R2a local arc inventory. On a closest coprime row
+put
+
+```math
+r:=2n-3u,
+\qquad
+s:=5u-3n.
+\tag{CTF-R17b.2}
+```
+
+For all sufficiently large such rows, $r,s>0$ and
+
+```math
+5r+3s=n,
+\qquad
+3r+2s=u.
+\tag{CTF-R17b.3}
+```
+
+Consider the relaxed cyclic arc word
+
+```math
+S^sE^r.
+```
+
+With $y=5x-7$, the two arc maps are
+
+```math
+S:
+\quad
+y\longmapsto\frac98y+4,
+\qquad
+E:
+\quad
+y\longmapsto\frac{27}{32}y.
+\tag{CTF-R17b.4}
+```
+
+The unique positive rational fixed state before the $S$-run is
+
+```math
+\boxed{
+y_0
+=
+\frac{
+32\cdot27^r(9^s-8^s)
+}{D}.
+}
+\tag{CTF-R17b.5}
+```
+
+Along all sufficiently large upper continued-fraction convergents to
+$\log_2 3$, this fixed state is nonintegral. Nevertheless:
+
+1. every finite proper $E/S$ path has arbitrarily large positive integral
+   realizations with every state congruent to $3\bmod4$;
+2. every fixed backward-$E$/forward-$S$ proper window at the junction has
+   one common integral center class, and its center is a strict minimum; and
+3. whenever
+
+   ```math
+   0<\varepsilon_{n,u}<5-3\log_2 3,
+   \tag{CTF-R17b.6}
+   ```
+
+   every proper forward prefix from that minimum is subcritical, while the
+   full lap is supercritical.
+
+**Proof.** Equations (CTF-R17b.3) are direct substitutions, and the affine
+changes in (CTF-R17b.4) follow from
+$Ax_{\mathrm{next}}-Bx=q$. Iterating first $S^s$ and then $E^r$ gives
+(CTF-R17b.5).
+
+Along these upper convergents, put
+
+```math
+\delta
+:=
+3\log_2 3
+\left(
+2\log_2 3-3
+\right)
+>0.
+```
+
+Direct substitution of
+$s=5u-3n$ and
+$n=u\log_2 3+\varepsilon_{n,u}$ gives
+
+```math
+n-s\log_2 9
+=
+\delta u
++
+\left(
+1+6\log_2 3
+\right)
+\varepsilon_{n,u}
+>
+\delta u.
+```
+
+Hence $9^s<2^{n-\delta u}$. CC-R11 gives
+$D>10^{-3}n^{-13.3}2^n$, so exponential comparison yields
+
+```math
+0<9^s-8^s<D.
+```
+
+Also $\gcd(D,32\cdot27^r)=1$, so (CTF-R17b.5) is nonintegral. The cyclic arc
+word is primitive because it has exactly one nonempty $S$-run and one
+nonempty $E$-run.
+
+For either arc, requiring an integral output congruent to $3\bmod4$ is the
+single input congruence
+
+```math
+Bx+q
+\equiv
+3A
+\pmod{4A}.
+```
+
+Its unique input class also satisfies $x\equiv3\pmod4$. Pulling this class
+back proves the first claim. At the junction, the backward $E$ condition has
+odd-power modulus and the forward $S$ condition has dyadic modulus, so CRT
+gives a common arbitrarily large positive center. In the $y$ coordinate,
+inverse $E$ steps multiply by $32/27$, while forward $S$ steps send
+$y$ to $9y/8+4$; every other window state is therefore strictly larger.
+
+Every prefix inside the $S$-run has multiplier below one. After the full
+$S$-run and $j<r$ exceptional arcs, its log-multiplier is at most
+
+```math
+\varepsilon_{n,u}
+-
+\left(
+5-3\log_2 3
+\right)
+<
+0.
+```
+
+The full multiplier is $2^{\varepsilon_{n,u}}>1$, proving the third claim.
+∎
+
+This countermodel does not preserve one actual legal bridge, a globally
+common integral amplitude, cap-primitivity, or full integral repayment. It
+does prove that local positive-integral realizability, the five-arc
+inventory, primitive arc order, and minimum/product geometry cannot by
+themselves force a proper forward-supercritical window.
+
+### CTF-R17c. Complete large-row exclusion of the relaxed clumped-tile families
+
+**Status:** Proved in the declared free-concatenation arc model for every
+eligible row below, using the imported CC-R11 denominator bound.
+
+Put
+
+```math
+\mathsf S:=(8,9,5),
+\qquad
+\mathsf E_7:=(32,27,7),
+\qquad
+\mathsf E_{23}:=(32,27,23).
+\tag{CTF-R17c.1}
+```
+
+Let $r,s\ge1$ and assume
+
+```math
+n=5r+3s,
+\qquad
+u=3r+2s,
+\qquad
+D=2^n-3^u>0,
+\qquad
+n\ge232.
+\tag{CTF-R17c.2}
+```
+
+Equivalently,
+
+```math
+r=2n-3u,
+\qquad
+s=5u-3n.
+\tag{CTF-R17c.3}
+```
+
+Neither relaxed cyclic word
+
+```math
+\mathsf S^s\mathsf E_7^r
+\qquad\text{nor}\qquad
+\mathsf S^s\mathsf E_{23}^r
+```
+
+has a positive integral fixed circuit. More exactly, their transformed fixed
+states are respectively
+
+```math
+y_0
+=
+\frac{32\cdot27^r(9^s-8^s)}{D},
+\qquad
+y=5x-7,
+\tag{CTF-R17c.4}
+```
+
+and
+
+```math
+y_0
+=
+\frac{48\cdot27^r(9^s-8^s)}{D},
+\qquad
+y=5x-23,
+\tag{CTF-R17c.5}
+```
+
+and both are nonintegral.
+
+**Proof.** Positive determinant and (CTF-R17c.2) give
+
+```math
+\left(\frac{32}{27}\right)^r
+>
+\left(\frac98\right)^s.
+```
+
+Since
+
+```math
+\left(\frac{32}{27}\right)^2
+<
+\left(\frac98\right)^3,
+```
+
+one must have $3r>2s$. Hence
+
+```math
+s<\frac{3n}{19}.
+```
+
+The exact inequality $9^5<2^{16}$ now gives
+
+```math
+9^s<2^{48n/95}.
+\tag{CTF-R17c.6}
+```
+
+For
+
+```math
+f(n)
+:=
+\frac{47n}{95}-13.3\log_2n-\log_2 1000,
+```
+
+the integer certificates
+
+```math
+232^{500}<2^{3929},
+\qquad
+1000^{500}<2^{4983}
+```
+
+give $f(232)>28{,}647/95{,}000>0$. Also $f'(n)>0$ for
+$n\ge232$, using $\log2>2/3$. CC-R11 therefore gives
+
+```math
+D
+>
+10^{-3}n^{-13.3}2^n
+>
+2^{48n/95}
+>
+9^s.
+\tag{CTF-R17c.7}
+```
+
+Thus $0<9^s-8^s<D$. The affine maps for $\mathsf E_7$ are those in
+CTF-R17b. For $\mathsf E_{23}$ they are
+
+```math
+\mathsf S:
+\quad
+y\longmapsto\frac98y+6,
+\qquad
+\mathsf E_{23}:
+\quad
+y\longmapsto\frac{27}{32}y.
+```
+
+Their compositions give (CTF-R17c.4)--(CTF-R17c.5). Since $D$ is coprime
+to six, it is coprime to either displayed prefactor. Integrality would force
+$D\mid9^s-8^s$, contradicting (CTF-R17c.7). ∎
+
+This strengthens CTF-R17b's global nonintegrality from a sufficiently large
+upper-convergent sequence to every row satisfying (CTF-R17c.2). It does not
+change CTF-R17b's proper-path realizability claims or turn free
+concatenation into one legal bridge. CTF-R18 below additionally shows that
+the clumped order is mechanically illegal whenever $s\ge4$.
+
+## CTF-R18. Four-standard prohibition and linear coarea wedge
+
+**Status:** Proved for the binary lower-mechanical CTF clock with
+$n=u+z$, $u\ge2$, $0<z<u$, and $D=2^n-3^u>0$; the profile consequences
+add the positive integral CTF-R15a hypotheses.
+
+Define the theorem-local mechanical density
+
+```math
+\zeta:=\frac zu.
+\tag{CTF-R18.1}
+```
+
+The lower-mechanical increment word contains no factor $(10)^4$.
+Consequently, no standard top-arc run contains more than three arcs. If
+
+```math
+H:=\operatorname{ht}(L),
+\qquad
+m:=m_{\mathrm{top}}(L),
+\qquad
+e:=e_{\mathrm{exc}}(L),
+\qquad
+\sigma:=\operatorname{slack}_{\mathrm{co}}(L),
+```
+
+then
+
+```math
+\boxed{
+m\le4e\le4\sigma,}
+\tag{CTF-R18.2}
+```
+
+and
+
+```math
+\boxed{
+H+5\sigma\ge z+1.}
+\tag{CTF-R18.3}
+```
+
+**Proof.** Positive determinant gives
+
+```math
+1+\zeta>\log_2 3.
+```
+
+Since $3^7>2^{11}$, one has $\zeta>4/7$. If $(10)^4$ occurred,
+its last seven letters would be $0101010$ and would contain only three
+ones. Every length-seven factor beginning at phase $t$ has one-count
+
+```math
+\left\lfloor\{t\zeta\}+7\zeta\right\rfloor\ge4,
+```
+
+a contradiction.
+
+CTF-R15a gives $1\le e\le\sigma$. The $m-e$ standard arcs occupy at most
+$e$ cyclic runs, each of length at most three. Thus $m-e\le3e$, proving
+(CTF-R18.2). Finally, CTF-R15a's exact ledger
+$H+m+\sigma=z+1$ gives (CTF-R18.3). ∎
+
+In particular,
+
+```math
+\sigma
+\ge
+\left\lceil\frac{z+1-H}{5}\right\rceil.
+\tag{CTF-R18.4}
+```
+
+This is a linear parameter wedge. It does not by itself exclude profiles
+with height close to $z$.
+
+### CTF-R18a. Coarea-localized minimum-to-maximum ascent
+
+**Status:** Proved under the positive integral CTF-R15--CTF-R15a
+hypotheses.
+
+Choose any phase $r$ with $L_r=0$, let $t$ be the first subsequent cyclic
+phase with $L_t=H$, and put
+
+```math
+I:=[r,t),
+\qquad
+G_I^{\mathrm{gap}}
+:=
+\sum_{j\in I}g_j.
+\tag{CTF-R18a.1}
+```
+
+Then
+
+```math
+\boxed{
+G_I^{\mathrm{gap}}\le\sigma.}
+\tag{CTF-R18a.2}
+```
+
+**Proof.** Put $\Delta_j=L_{j+1}-L_j$. Since
+$a_j\in\{0,1\}$ and $\Delta_j\le a_j$,
+
+```math
+g_j
+=
+\left(
+a_j-\mathbf1_{\{\Delta_j=1\}}
+\right)
++
+(-\Delta_j)_+.
+\tag{CTF-R18a.3}
+```
+
+The first term is the indicator of an unused mechanical one-edge, whose
+full-cycle count is $z-\operatorname{rise}(L)$. On $I$, downward variation
+has the level-multiplicity expansion
+
+```math
+(-\Delta_j)_+
+=
+\sum_{h=1}^{H-1}
+\mathbf1_{\{L_{j+1}<h\le L_j\}}.
+```
+
+For each $1\le h<H$, the complementary path from the first maximum back to
+the chosen minimum contains at least one of the $c_h$ downward exits from
+$\{L\ge h\}$. Hence at most $c_h-1$ occur in $I$. Summing (CTF-R18a.3)
+and applying CTF-R15a.3 proves
+
+```math
+G_I^{\mathrm{gap}}
+\le
+z-\operatorname{rise}(L)
++
+\sum_{h=1}^{H-1}(c_h-1)
+=\sigma.
+```
+
+∎
+
+### CTF-R18b. Zero-gap divisibility and slack amplification
+
+**Status:** Proved under CTF-R18a, using CTF-R3b and the theorem-local
+CTF-R16 constants; (CTF-R18b.4) additionally uses imported CC-R11.
+
+The state-dependent amplitude bound is
+
+```math
+\boxed{
+X_t^{\mathrm{odd}}
+\le
+\frac{2^{L_t}}{c_{\mathrm{amp}}}.}
+\tag{CTF-R18b.1}
+```
+
+If
+
+```math
+g_s=\cdots=g_{s+\ell-1}=0,
+\qquad
+h=L_s,
+```
+
+then
+
+```math
+\boxed{
+\ell<h+\Gamma_{\mathrm{run}}.}
+\tag{CTF-R18b.2}
+```
+
+Consequently every positive integral profile in this scope satisfies
+
+```math
+\boxed{
+H
+<
+\left(
+\Gamma_{\mathrm{run}}+\frac1\zeta
+\right)
+\left[
+(1+\zeta)^{\sigma+1}-1
+\right].}
+\tag{CTF-R18b.3}
+```
+
+Using CC-R11, the run allowance has the row-uniform bound
+
+```math
+\boxed{
+\Gamma_{\mathrm{run}}
+<
+15.3\log_2u+26.}
+\tag{CTF-R18b.4}
+```
+
+**Proof.** CTF-R3b gives
+
+```math
+0<\eta_t
+\le
+\frac{2^H}{c_{\mathrm{amp}}}.
+```
+
+Since $X_t^{\mathrm{odd}}=2^{L_t-H}\eta_t$, this proves
+(CTF-R18b.1). On a zero-gap run CTF-R15.2 becomes
+
+```math
+2(X_{j+1}^{\mathrm{odd}}+1)
+=
+3(X_j^{\mathrm{odd}}+1),
+```
+
+so
+
+```math
+2^\ell
+\mid
+X_s^{\mathrm{odd}}+1.
+```
+
+CTF-R16 proves $0<c_{\mathrm{amp}}<1/2$. Therefore
+
+```math
+2^\ell
+\le
+X_s^{\mathrm{odd}}+1
+<
+\frac{7\cdot2^h}{c_{\mathrm{amp}}}
+=
+2^{h+\Gamma_{\mathrm{run}}},
+```
+
+which proves (CTF-R18b.2).
+
+Partition the CTF-R18a interval into maximal zero-gap runs separated by
+positive-gap edges. If $p$ is the number of positive-gap edges, then
+$p\le G_I^{\mathrm{gap}}\le\sigma$, so there are at most $\sigma+1$
+zero-gap runs. If one starts at height $h$ and has length $\ell$,
+lower-mechanical balance and (CTF-R18b.2) give
+
+```math
+h_{\mathrm{out}}
+<
+h+\zeta\ell+1
+<
+(1+\zeta)h
++
+\zeta
+\left(
+\Gamma_{\mathrm{run}}+\frac1\zeta
+\right).
+```
+
+A positive-gap edge cannot increase height. Iterating this affine bound
+from height zero gives (CTF-R18b.3).
+
+Finally, CC-R11 and $1-e^{-x}<x$ give
+
+```math
+\varepsilon_{n,u}\log2
+>
+10^{-3}n^{-13.3}.
+```
+
+Using $e^x-1>x$ in both factors defining $c_{\mathrm{amp}}$, and
+$n<2u$, gives
+
+```math
+c_{\mathrm{amp}}
+>
+0.003(\log2)n^{-13.3}u^{-2}
+>
+0.003(\log2)2^{-13.3}u^{-15.3}.
+```
+
+Moreover,
+
+```math
+\frac{7\,2^{13.3}}{0.003\log2}<2^{26},
+```
+
+using $\log2>2/3$. Taking binary logarithms proves
+(CTF-R18b.4). ∎
+
+### CTF-R18c. Cycle-domain coarea-slack floor
+
+**Status:** Proved conditional on the imported verified basin below
+$2^{71}$, IA-R9.0, and CC-R11, for a positive integral CTF-R15 profile
+arising from a hypothetical nontrivial positive cycle.
+
+Every profile in this scope satisfies
+
+```math
+\boxed{
+\operatorname{slack}_{\mathrm{co}}(L)\ge40.}
+\tag{CTF-R18c.1}
+```
+
+Along any such hypothetical sequence with $u\to\infty$,
+
+```math
+\boxed{
+\sigma
+\ge
+\frac{
+\log_2u-\log_2\log_2u
+}{
+\log_2(27/17)
+}
+-O(1).}
+\tag{CTF-R18c.2}
+```
+
+The leading coefficient is
+$1/\log_2(27/17)=1.4982964498\ldots$.
+
+**Proof.** Multiplying the actual odd-state recurrences gives
+
+```math
+\frac{2^n}{3^u}
+=
+\prod_{t=0}^{u-1}
+\left(
+1+\frac1{3X_t^{\mathrm{odd}}}
+\right).
+\tag{CTF-R18c.3}
+```
+
+Every state of a hypothetical nontrivial cycle lies outside the imported
+verified basin. With $x=(3\cdot2^{71})^{-1}$,
+
+```math
+(1+x)^{17}<\frac{33}{32},
+\qquad
+33\cdot3^{17}<32\cdot2^{27}.
+```
+
+Indeed, $17x<1/33$ and
+$\binom{17}{k}\le17^k$, so the binomial sum is less than
+$(1-17x)^{-1}<33/32$. The second comparison is the exact integer inequality
+
+```math
+4{,}261{,}625{,}379<4{,}294{,}967{,}296.
+```
+
+Equation (CTF-R18c.3) therefore gives
+
+```math
+\frac nu<\frac{27}{17}.
+\tag{CTF-R18c.4}
+```
+
+Thus $1+\zeta<27/17$, while CTF-R18 gives $\zeta>4/7$. Combining
+CTF-R18.3, CTF-R18b.3, and CTF-R18b.4 yields the necessary condition
+
+```math
+z+1-5\sigma
+<
+\left(
+15.3\log_2u+\frac{111}{4}
+\right)
+\left[
+\left(\frac{27}{17}\right)^{\sigma+1}-1
+\right].
+\tag{CTF-R18c.5}
+```
+
+Assume $\sigma\le39$. The weakest contradiction occurs at $\sigma=39$.
+IA-R9.0 gives $u\ge u_*:=137{,}500{,}000{,}001$, and
+
+```math
+u_*<2^{38},
+\qquad
+\left(\frac{27}{17}\right)^{40}<111{,}000{,}000.
+```
+
+For the second bound, the exact rational comparisons
+
+```math
+\frac{27}{17}<\frac{159}{100},
+\qquad
+\left(\frac{27}{17}\right)^3<\frac{401}{100},
+\qquad
+\left(\frac{401}{400}\right)^{13}<\frac{400}{387}
+```
+
+give
+
+```math
+\left(\frac{27}{17}\right)^{40}
+<
+2^{26}\frac{212}{129}
+<111{,}000{,}000.
+```
+
+At $u_*$, the upper envelope in (CTF-R18c.5) is less than
+
+```math
+\left(
+15.3\cdot38+\frac{111}{4}
+\right)
+111{,}000{,}000
+=67{,}615{,}650{,}000,
+```
+
+whereas its left side is greater than
+
+```math
+\frac{4u_*}{7}+1-195
+=78{,}571{,}428{,}378.
+```
+
+For $u\ge u_*$, the derivative of the upper envelope is less than $1/50$:
+
+```math
+\frac{15.3}{u\log2}
+\left[
+\left(\frac{27}{17}\right)^{40}-1
+\right]
+<
+\frac{2{,}547{,}450{,}000}{137{,}500{,}000{,}001}
+<\frac1{50},
+```
+
+while the lower envelope has derivative $4/7$. The contradiction persists
+for every larger $u$, proving (CTF-R18c.1).
+
+For (CTF-R18c.2), put
+
+```math
+b:=\frac{27}{17},
+\qquad
+K(u):=15.3\log_2u+\frac{111}{4}.
+```
+
+The same inequalities give
+
+```math
+\frac{4u}{7}+1-5\sigma<K(u)b^{\sigma+1}.
+```
+
+If $\sigma\ge u/20$, the conclusion is immediate. Otherwise the left side
+is greater than $9u/28$. Since $K(u)=O(\log u)$, taking binary logarithms
+proves (CTF-R18c.2). ∎
+
+Thus the bounded-slack branch, including $\sigma=1$, is empty only in this
+hypothetical-cycle domain. No such exclusion is asserted for a relaxed or
+merely positive-integral profile.
+
+## CTF-R19. Coarea-sparse descent-compressed closure
+
+**Status:** Proved under CTF-R18--CTF-R18a on the positive integral coprime
+CTF-R15 branch; the contraction algebra is the positive-$D$ specialization
+of NDC-R10.
+
+The sign-general imported interface is
+[`NDC-R10`](../negative-determinant-cycles/negative-determinant-cycles-results.md#ndc-r10-descent-compressed-exact-closure).
+
+Define the defect rank
+
+```math
+r_{\mathrm{def}}(L)
+:=
+\#\{t:g_t>0\}.
+\tag{CTF-R19.1}
+```
+
+Then
+
+```math
+\boxed{
+r_{\mathrm{def}}(L)
+<
+\frac{35}{4}\sigma.}
+\tag{CTF-R19.2}
+```
+
+For the CTF-R18a interval $I$, its complementary temporal interval $J$
+satisfies
+
+```math
+\boxed{
+|J|
+<
+\frac{m+\sigma-G_I^{\mathrm{gap}}}{\zeta}
+<
+\frac{35}{4}\sigma.}
+\tag{CTF-R19.3}
+```
+
+List the positive-gap sites cyclically as $\tau_i$ and define
+
+```math
+h_i^{\mathrm{def}}
+:=g_{\tau_i}\ge1,
+\qquad
+d_i^{\mathrm{def}}
+\in\{1,\ldots,u\},
+\qquad
+d_i^{\mathrm{def}}
+\equiv\tau_{i+1}-\tau_i\pmod u,
+\qquad
+\ell_i^{(0)}:=d_i^{\mathrm{def}}-1,
+\tag{CTF-R19.4}
+```
+
+so $d_i^{\mathrm{def}}$ is the least-positive cyclic distance and equals
+$u$ when there is only one defect root. Put, first at every temporal phase
+and then at every defect root,
+
+```math
+W_t^+
+:=
+\frac{X_t^{\mathrm{odd}}+1}{2},
+\qquad
+W_i^{\mathrm{def}}
+:=
+W_{\tau_i}^+.
+\tag{CTF-R19.5}
+```
+
+The exact contracted circuit is
+
+```math
+\boxed{
+2^{h_i^{\mathrm{def}}+d_i^{\mathrm{def}}}
+W_{i+1}^{\mathrm{def}}
+-
+3^{d_i^{\mathrm{def}}}W_i^{\mathrm{def}}
+=
+3^{d_i^{\mathrm{def}}-1}
+\left(2^{h_i^{\mathrm{def}}}-1\right).}
+\tag{CTF-R19.6}
+```
+
+Its budgets are
+
+```math
+\sum_i h_i^{\mathrm{def}}=z,
+\qquad
+\sum_i d_i^{\mathrm{def}}=u,
+\qquad
+\sum_i
+\left(h_i^{\mathrm{def}}+d_i^{\mathrm{def}}\right)=n,
+\tag{CTF-R19.7}
+```
+
+and its full-lap contracted source at root $i$ is
+
+```math
+q_{\mathrm{lap},i}^{\mathrm{def}}
+=
+DW_i^{\mathrm{def}}.
+\tag{CTF-R19.8}
+```
+
+Every defect-root state is odd and obeys
+
+```math
+\boxed{
+W_i^{\mathrm{def}}
+\equiv
+\begin{cases}
+1\pmod4,
+&h_i^{\mathrm{def}}=1,\\
+3\pmod4,
+&h_i^{\mathrm{def}}\ge2.
+\end{cases}}
+\tag{CTF-R19.9}
+```
+
+Hence the full-lap source lies respectively in the $D$ or $3D$ class
+modulo $4D$.
+
+Finally, the selected ascent has an exact positive $\{2,3\}$-unit token
+expansion. There is a finite set $\mathcal T_I^{\mathrm{def}}$ such that
+
+```math
+\boxed{
+2^{|I|+G_I^{\mathrm{gap}}}W_t^+
+-
+3^{|I|}W_r^+
+=
+\sum_{(p,q)\in\mathcal T_I^{\mathrm{def}}}
+2^p3^q,
+\qquad
+\left|\mathcal T_I^{\mathrm{def}}\right|
+=G_I^{\mathrm{gap}}
+\le\sigma.}
+\tag{CTF-R19.10}
+```
+
+**Proof.** On the CTF-R18a ascent,
+
+```math
+\sum_{j\in I}a_j=H+G_I^{\mathrm{gap}}.
+```
+
+Therefore the complement has
+
+```math
+a(J)
+=
+z-H-G_I^{\mathrm{gap}}
+=
+m+\sigma-1-G_I^{\mathrm{gap}}.
+```
+
+Lower-mechanical balance gives
+
+```math
+a(J)>\zeta|J|-1,
+```
+
+which proves the first inequality in (CTF-R19.3). The number of positive
+gaps in $I$ is at most $G_I^{\mathrm{gap}}$, while the number in $J$ is at
+most $|J|$. Since $0<\zeta<1$, CTF-R18.2 gives
+
+```math
+r_{\mathrm{def}}(L)
+<
+G_I^{\mathrm{gap}}
++
+\frac{m+\sigma-G_I^{\mathrm{gap}}}{\zeta}
+\le
+\frac{m+\sigma}{\zeta}
+<
+\frac{35}{4}\sigma.
+```
+
+This proves (CTF-R19.2)--(CTF-R19.3).
+
+For every temporal edge, CTF-R15.2 and (CTF-R19.5) give
+
+```math
+2^{g_t+1}W_{t+1}^+
+-3W_t^+
+=2^{g_t}-1.
+\tag{CTF-R19.11}
+```
+
+Contract one positive-gap edge and its following zero-gap run to obtain
+(CTF-R19.6). More precisely, substitute determinant sign $+1$,
+$h_i=h_i^{\mathrm{def}}$, $d_i=d_i^{\mathrm{def}}$, and shifted magnitude
+$2W_i^{\mathrm{def}}$ in the contracted NDC-R10 identity, then divide by
+two. Summation of the gap and temporal budgets proves (CTF-R19.7), and
+full-lap composition proves (CTF-R19.8).
+
+Reduce CTF-R15.2 modulo eight at $\tau_i$. If
+$h_i^{\mathrm{def}}=1$, then $X_{\tau_i}^{\mathrm{odd}}\equiv1\pmod8$;
+if $h_i^{\mathrm{def}}\ge2$, then
+$X_{\tau_i}^{\mathrm{odd}}\equiv5\pmod8$. This proves (CTF-R19.9).
+
+Finally, expand every source in (CTF-R19.11) as
+
+```math
+2^{g_j}-1
+=
+\sum_{a=0}^{g_j-1}2^a
+```
+
+and compose over $I$. If the edges of $I$ are numbered
+$j=0,\ldots,|I|-1$, a token $0\le a<g_j$ has exponent pair
+
+```math
+\left(
+a+\sum_{r<j}(g_r+1),
+|I|-1-j
+\right).
+```
+
+The ternary exponent distinguishes source edges, and the binary exponent
+distinguishes tokens from the same edge. Thus all pairs are distinct and
+there are exactly $\sum_{j\in I}g_j$ unit-coefficient tokens, proving
+(CTF-R19.10). ∎
+
+The token set can be labeled by the unused-one and crossed-level terms in
+CTF-R18a.3. Neither those labels nor the contracted equations prove that
+arbitrary defect data reconstruct a legal bridge or a legality-preserving
+cap deletion.
+
+### CTF-R19a. One-defect cycle exclusion and exact two-defect boundary
+
+**Status:** The one-defect exclusion is proved conditional on CC-R11 and
+IA-R9.0 for a CTF-R19 circuit arising from a hypothetical nontrivial
+positive cycle. The two-defect formulas are proved under CTF-R19 without a
+rank-two exclusion.
+
+No circuit in the cycle-facing scope has
+
+```math
+r_{\mathrm{def}}(L)=1.
+\tag{CTF-R19a.1}
+```
+
+If $r_{\mathrm{def}}(L)=2$, then, after a cyclic choice of root,
+
+```math
+h_1^{\mathrm{def}}+h_2^{\mathrm{def}}=z,
+\qquad
+d_1^{\mathrm{def}}+d_2^{\mathrm{def}}=u,
+\tag{CTF-R19a.2}
+```
+
+and
+
+```math
+\boxed{
+DW_1^{\mathrm{def}}
+=
+3^{u-1}
+\left(2^{h_1^{\mathrm{def}}}-1\right)
++
+2^{h_1^{\mathrm{def}}+d_1^{\mathrm{def}}}
+3^{d_2^{\mathrm{def}}-1}
+\left(2^{h_2^{\mathrm{def}}}-1\right),}
+\tag{CTF-R19a.3}
+```
+
+```math
+\boxed{
+DW_2^{\mathrm{def}}
+=
+3^{u-1}
+\left(2^{h_2^{\mathrm{def}}}-1\right)
++
+2^{h_2^{\mathrm{def}}+d_2^{\mathrm{def}}}
+3^{d_1^{\mathrm{def}}-1}
+\left(2^{h_1^{\mathrm{def}}}-1\right).}
+\tag{CTF-R19a.4}
+```
+
+**Proof.** In defect rank one, CTF-R19.6 has
+$h_1^{\mathrm{def}}=z$ and $d_1^{\mathrm{def}}=u$, so
+
+```math
+DW_1^{\mathrm{def}}
+=
+3^{u-1}(2^z-1).
+\tag{CTF-R19a.5}
+```
+
+Since $\gcd(D,3)=1$, this forces $D\mid2^z-1$. CC-R11 gives
+
+```math
+\frac{D}{2^z}
+>
+10^{-3}n^{-13.3}2^u.
+```
+
+The right side exceeds one throughout the IA-R9.0 domain: its binary
+logarithm is bounded below by
+
+```math
+u-13.3\log_2(2u)-\log_2 1000,
+```
+
+At $u_*=137{,}500{,}000{,}001$, this is greater than
+$u_*-13.3\cdot39-10>0$, because $2u_*<2^{39}$ and $1000<2^{10}$.
+Its derivative is positive there and thereafter.
+Thus $0<2^z-1<D$, a contradiction.
+
+For defect rank two, eliminate each root successively from the two instances
+of CTF-R19.6. The identities in (CTF-R19a.2) turn the determinant into $D$
+and give (CTF-R19a.3)--(CTF-R19a.4). ∎
+
+The two-defect equations have binomial sources and the root congruences in
+CTF-R19.9, but no current theorem shows that these necessary conditions are
+inconsistent.
+
 ## 2. Open boundary
 
 ### CTF-C1. Universal proper-cap descent
@@ -4517,6 +6978,12 @@ CTF-R5a shows that the original uniform digit depth has zero carry before
 any operator acts. CTF-R5b gives a nonvacuous ordered coordinate only on an
 entrance-to-interior overshoot branch, but does not exclude that branch or
 legally remove its excursions.
+
+CTF-R19 further reblocks every candidate into fewer than $35\sigma/4$
+positive-gap defects and gives one ascent with at most $\sigma$ transported
+tokens. This is a necessary one-way compression. The rank-two defect
+boundary remains open, and no token subset is yet known to encode a proper
+legal cap deletion.
 
 ### Conditional noncoprime interface
 
@@ -4563,6 +7030,23 @@ here.
 | CTF-R13c | CRF-R6--CRF-R6a legal-language bijection, stars and bars, Stirling asymptotics, and the imported CC-R11 denominator bound |
 | CTF-R14 | CTF-R7a, CTF-R12, the exact cap filtration, and positive Green geometry |
 | CTF-R14a | CTF-R7b, raw cap-class equality, and positive Green geometry |
+| CTF-R15 | CTF-R2--CTF-R3, exact repayment valuations, and component-union lowering |
+| CTF-R15a | CTF-R3 coarea accounting, the canonical terminal clock edge, and the standard-arc charge proof |
+| CTF-R15b | CTF-R15--CTF-R15a, shifted standard-run contraction, and full-product elimination |
+| CTF-R15c | CTF-R3b, mechanical interval balance, proper two-sided CRT, and CTF-R5 high-digit states |
+| CTF-R16 | CTF-R3b, CTF-R15a--CTF-R15b, and the imported RBN-R9.3 row bound |
+| CTF-R16a | CTF-R16 plus the imported IA-R9.0 positive-cycle length bound |
+| CTF-R16b | CTF-R15--CTF-R15c, arbitrary-block source expansion, complementary standard-run contraction, and RBN-R9.3 for the asymptotic consequences |
+| CTF-R17 | CTF-R3 block elimination and coprime two-sided CRT |
+| CTF-R17a | CTF-R16b, CTF-R17, and the imported CC-R11 and IA-R9.0 bounds |
+| CTF-R17b | CTF-R2a's relaxed arc inventory, exact affine composition, and CC-R11 |
+| CTF-R17c | CTF-R17b's two transformed families, exact clumped-tile arithmetic, and CC-R11 |
+| CTF-R18 | Lower-mechanical factor balance and CTF-R15a coarea accounting |
+| CTF-R18a | CTF-R15a's exact coarea decomposition and the CTF-R15 odd-gap identity |
+| CTF-R18b | CTF-R3b, CTF-R15, CTF-R16's local constants, CTF-R18a, and CC-R11 |
+| CTF-R18c | CTF-R18--CTF-R18b, CC-R11, IA-R9.0, and the imported verified basin below $2^{71}$ |
+| CTF-R19 | CTF-R18--CTF-R18a and the positive-$D$ specialization of NDC-R10 |
+| CTF-R19a | CTF-R19, CC-R11, and IA-R9.0 for the one-defect exclusion; CTF-R19 alone for the two-defect formulas |
 
 The byte-exact received sources are:
 
@@ -4572,3 +7056,6 @@ The byte-exact received sources are:
 - [`snapshots/ctf-post-pilot-review-theory-return-2026-07-29.txt`](snapshots/ctf-post-pilot-review-theory-return-2026-07-29.txt);
 - [`snapshots/ctf-structural-phase-followup-theory-return-2026-07-29.txt`](snapshots/ctf-structural-phase-followup-theory-return-2026-07-29.txt);
 - [`snapshots/ctf-closure-theory-return-2026-07-30.txt`](snapshots/ctf-closure-theory-return-2026-07-30.txt).
+- [`snapshots/ctf-exceptional-skeleton-return-2026-07-30.txt`](snapshots/ctf-exceptional-skeleton-return-2026-07-30.txt).
+- [`snapshots/ctf-overall-assessment-theory-return-2026-07-30.txt`](snapshots/ctf-overall-assessment-theory-return-2026-07-30.txt).
+- [`snapshots/ctf-sparse-defect-theory-return-2026-07-31.txt`](snapshots/ctf-sparse-defect-theory-return-2026-07-31.txt).

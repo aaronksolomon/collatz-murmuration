@@ -1,6 +1,7 @@
 # Cap-Tower First-Return Workspace
 
-Status: active results workspace; `CTF-R1`--`CTF-R7c` formally audited
+Status: active positive-geometry results workspace; `CTF-R1`--`CTF-R19a`
+audited through 2026-07-31
 Opened: 2026-07-27
 
 This workspace audits a proposed height-independent organization of the
@@ -34,8 +35,13 @@ retaining vertical cap descent as an alternate open theorem.
 
 ## Documents
 
+- [`cap-tower-first-return-work-05.md`](./cap-tower-first-return-work-05.md) —
+  active append-only ledger through the sparse-defect integration.
+- [`ctf-sparse-defect-proof-audit-2026-07-31.md`](./ctf-sparse-defect-proof-audit-2026-07-31.md)
+  — proof, constant, overlap, and symbol audit for CTF-R17c and
+  CTF-R18--CTF-R19a.
 - [`cap-tower-first-return-work-02.md`](./cap-tower-first-return-work-02.md) —
-  active append-only geometry-and-mechanics work ledger.
+  predecessor geometry-and-mechanics work ledger.
 - [`cap-tower-first-return-work.md`](./cap-tower-first-return-work.md) —
   predecessor theory-audit and development ledger, closed after Entry 13.
 - [`cap-tower-first-return-audit-todo.md`](./cap-tower-first-return-audit-todo.md)
@@ -56,7 +62,7 @@ retaining vertical cap descent as an alternate open theorem.
   — same-class, interval, rational cap-deletion, and rational first-return
   scope audit.
 - [`cap-tower-first-return-results.md`](./cap-tower-first-return-results.md)
-  — standalone proved `CTF-R1`--`CTF-R7c` results and conjectural boundary.
+  — standalone proved `CTF-R1`--`CTF-R19a` results and conjectural boundary.
 - [`cap-tower-first-return-emp-results.md`](./cap-tower-first-return-emp-results.md)
   — durable exact finite cap-tower and first-return graph findings.
 - [`prompts/positive-closure-2026-07-27.md`](./prompts/positive-closure-2026-07-27.md)
@@ -68,6 +74,11 @@ The results and empirical-results files follow the repository results-file
 standard. CTF-E1--CTF-E6 record the completed exact finite probe rounds;
 further computation requires a separately stated structural question and
 scope.
+
+The universal arithmetic compression is now developed in
+[`signed-descent-unification`](../signed-descent-unification/). CTF remains
+the positive-$D$ module retaining proper cap truncations, class--cone
+alignment, coarea slack, and legal first-return geometry.
 
 ## Scope Boundary
 

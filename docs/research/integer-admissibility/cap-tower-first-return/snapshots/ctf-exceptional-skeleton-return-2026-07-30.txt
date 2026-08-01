@@ -1,0 +1,1242 @@
+# Main conclusion
+
+The six witness mechanisms collapse to **two essential proof fronts** once the tower is minimized correctly and the ((H,m)) geometry is used:
+
+[
+\boxed{
+\begin{array}{ll}
+\textbf{small coarea slack}
+&\Longrightarrow
+\text{a low-rank exceptional circuit},[1mm]
+\textbf{large coarea slack}
+&\Longrightarrow
+\text{many unused rises or superlevel branchings}.
+\end{array}}
+]
+
+The natural third parameter is
+
+[
+\boxed{\varsigma:=z+1-H-m\ge0.}
+]
+
+It measures how far the tower is from saturating the topological inequality (H+m\le z+1). The key new deduction is:
+
+> **A legal tower has at most (\varsigma+1) genuinely exceptional top-to-top arcs. All other top arcs are exactly**
+> [
+> (A,B,q)=(8,9,5),
+> ]
+> **and become homogeneous after the shift**
+> [
+> y=x+5.
+> ]
+
+Consequently, after exact same-bridge contraction, the entire CTF circuit has rank at most
+
+[
+e\le \varsigma+1.
+]
+
+Thus:
+
+[
+\varsigma=0\Longrightarrow \text{rank one},
+\qquad
+\varsigma=1\Longrightarrow \text{rank at most two}.
+]
+
+This is a substantial tractability improvement. The immediate Occam target should now be **all-row rank-one exceptional closure**, followed by rank two.
+
+I do not yet obtain the full witness theorem, but the remaining problem is considerably narrower and more algebraically explicit.
+
+---
+
+# 1. First put the minimal object in the correct form
+
+The CTF tower satisfies
+
+[
+\mathsf A_a^{\mathrm{br}}\eta=2^{H-L},
+\qquad
+\nu_2(\eta_t)=H-L_t.
+]
+
+The bridge conjugacy
+
+[
+\mathsf A_{\mathbf g}^{\mathrm{odd}}\operatorname{diag}(2^L)
+============================================================
+
+\operatorname{diag}(2^L)\mathsf A_a^{\mathrm{br}}
+]
+
+shows that
+
+[
+X_t:=2^{L_t-H}\eta_t
+]
+
+is the actual positive odd orbit:
+
+[
+2^{g_t+1}X_{t+1}-3X_t=1.
+\tag{1.1}
+]
+
+This follows directly from the packet’s bridge conjugacy and CTF tower equations.
+
+At a top entrance,
+
+[
+L_t=H-1,\qquad L_{t+1}=H,\qquad g_t=0,
+]
+
+and hence
+
+[
+x_i=\eta'_t=\frac{\eta_t}{2}=X_t.
+\tag{1.2}
+]
+
+Therefore the CTF entrance amplitudes are not auxiliary states: they are actual odd members of the proposed Collatz cycle.
+
+Since (g_t=0),
+
+[
+2X_{t+1}=3x_i+1
+]
+
+must be twice an odd integer. Hence
+
+[
+\boxed{x_i\equiv3\pmod4.}
+\tag{1.3}
+]
+
+Also, on a coprime row, the reconstructed word is automatically primitive. A proper power of multiplicity (d>1) would force (d\mid n) and (d\mid u), contradicting (\gcd(n,u)=1). Thus “proper power” is not really a separate terminal branch in the coprime CTF problem.
+
+## The correct minimal ranking
+
+Choose a hypothetical admissible bridge lexicographically minimal under
+
+[
+\boxed{
+\mathcal R_0(L)
+===============
+
+\left(
+H,,
+\operatorname{Vol}(L)
+\right),
+\qquad
+\operatorname{Vol}(L):=\sum_tL_t.
+}
+\tag{1.4}
+]
+
+Height-minimality gives ordinary cap-primitivity. Volume-minimality gives a substantially stronger property below.
+
+---
+
+# 2. Laminar component descent
+
+For (1\le h\le H), let
+
+[
+J_h:={t:L_t\ge h},
+]
+
+and let (\mathcal C_h) be its cyclic connected components.
+
+Take any nonempty union (E) of components in (\mathcal C_h), and write
+
+[
+e_E:=\mathbf1_E,
+\qquad
+s_E:=2^{H-L}e_E.
+]
+
+Define
+
+[
+L^E:=L-e_E.
+\tag{2.1}
+]
+
+## Legality
+
+The new profile (L^E) is legal.
+
+At an entrance to (E), lowering (E) reduces the upward difference by one. At an exit, the original profile drops by at least one, so lowering the interior increases that difference by one but leaves it nonpositive. All other edge differences are unchanged.
+
+The canonical minimum remains zero because (E\subseteq{L\ge h}) with (h\ge1).
+
+## Source transformation
+
+Let (H^E=\operatorname{ht}(L^E)).
+
+If (H^E=H), then
+
+[
+v(L^E)=v(L)+s_E.
+\tag{2.2}
+]
+
+If (H^E=H-1), then
+
+[
+v(L^E)=\frac{v(L)+s_E}{2}.
+\tag{2.3}
+]
+
+Since (D) is odd and ([v(L)]=0),
+
+[
+\boxed{
+[v(L^E)]=0
+\quad\Longleftrightarrow\quad
+[s_E]=0.
+}
+\tag{2.4}
+]
+
+The new bridge has either smaller height or the same height and smaller volume. Therefore:
+
+> **Laminar component descent.**
+> For a bridge minimal under (\mathcal R_0),
+> [
+> \boxed{
+> [s_E]\ne0
+> }
+> ]
+> for every nonempty union (E) of connected components of any proper superlevel (J_h).
+
+Ordinary CTF cap descent is the special case in which (E=J_h), the union of all components at that height. The packet proves that whole-superlevel deletion lowers height when its class vanishes.
+
+This gives the correct strengthening of cap-primitivity:
+
+[
+\boxed{
+\text{A minimal counterexample is laminar-zero-free, not merely cap-primitive.}
+}
+]
+
+It also gives the simplest legal source exchange. No preservation of cap-primitivity is required: if the descendant has a vanishing cap, one simply descends again. Requiring cap-primitivity at every intermediate step would unnecessarily obstruct the argument.
+
+The unresolved issue is now precise:
+
+> Does the full zero class at the root force a zero-class proper antichain in this laminar component tree?
+
+For an arbitrary labeling of a tree by elements of (\mathbb Z/D\mathbb Z), the answer is false. The needed theorem must use the special interval characters, powers-of-two weights, and bridge order.
+
+---
+
+# 3. The ((H,m)) coarea slack
+
+Put
+
+[
+c_h:=#\mathcal C_h,
+\qquad
+c_H=m.
+]
+
+Because (a_t\in{0,1}), every positive rise of (L) has size exactly one. Each such rise is the unique entrance to one superlevel component. Therefore
+
+[
+\operatorname{rise}(L)
+======================
+
+\sum_{h=1}^Hc_h.
+\tag{3.1}
+]
+
+The packet states the resulting topological bound
+
+[
+\sum_{h=1}^Hc_h\le z,
+\qquad
+H+m\le z+1.
+\tag{3.2}
+]
+
+
+
+Define
+
+[
+\boxed{
+\varsigma:=z+1-H-m.
+}
+\tag{3.3}
+]
+
+Using (c_H=m),
+
+[
+\boxed{
+\varsigma
+=========
+
+\bigl(z-\operatorname{rise}(L)\bigr)
++
+\sum_{h=1}^{H-1}(c_h-1).
+}
+\tag{3.4}
+]
+
+Thus (\varsigma) has an exact interpretation:
+
+* (z-\operatorname{rise}(L)) counts (a_t=1) edges at which (L) fails to rise;
+* (\sum_{h<H}(c_h-1)) counts branching excess in the lower superlevel sets.
+
+The extreme case (\varsigma=0) means simultaneously:
+
+[
+\operatorname{rise}(L)=z,
+\qquad
+c_h=1\quad(1\le h<H).
+\tag{3.5}
+]
+
+So every (a_t=1) edge is a rise, all proper lower superlevels are connected, and all nontrivial complexity is concentrated at the top level.
+
+This parameter is more useful than (H) and (m) separately:
+
+[
+\boxed{
+H+m+\varsigma=z+1.
+}
+\tag{3.6}
+]
+
+---
+
+# 4. The dominant top arc
+
+Since (D>0),
+
+[
+\frac zu>\log_2 3-1>\frac12.
+]
+
+The mechanical increment word (a) therefore contains no (00): over any two consecutive positions, the number of ones is at least one.
+
+Consider two consecutive top components. The clean transition has
+
+[
+L:
+\quad
+H-1\longrightarrow H\longrightarrow H-1,
+]
+
+and
+
+[
+a=(1,0).
+]
+
+The peeled source values are
+
+[
+q^{\mathrm{peel}}=(-1,2).
+]
+
+Therefore the contracted top-to-top relation is
+
+[
+\boxed{
+8x_{i+1}-9x_i=5.
+}
+\tag{4.1}
+]
+
+Indeed,
+
+[
+A=4\cdot2=8,
+\qquad
+B=3^2=9,
+]
+
+and
+
+[
+q=3(-1)+4(2)=5.
+]
+
+Call this the **standard top arc**.
+
+It has a distinguished affine fixed point (-5). With
+
+[
+y_i:=x_i+5,
+\tag{4.2}
+]
+
+equation (4.1) becomes
+
+[
+\boxed{
+8y_{i+1}=9y_i.
+}
+\tag{4.3}
+]
+
+This is the central Occam simplification: the overwhelmingly natural local top transition becomes completely homogeneous after one fixed shift.
+
+---
+
+# 5. Only (\varsigma+1) arcs can be exceptional
+
+Call a top-to-top arc exceptional if it is not the standard arc (4.1), and let (e) be the number of exceptional arcs.
+
+A transition between two top components can fail to be standard for only two reasons.
+
+First, the two top components can lie in different components of (J_{H-1}). There are at most (c_{H-1}) such cyclic transitions.
+
+Second, they can lie in the same component of (J_{H-1}), but the intervening segment can contain an (a_t=1) edge on which (L) does not rise. Distinct top-to-top intervals are disjoint, so these failures can be charged injectively to the (z-\operatorname{rise}(L)) unused rises.
+
+Therefore
+
+[
+e
+\le
+c_{H-1}+z-\operatorname{rise}(L).
+]
+
+By (3.4),
+
+[
+\boxed{
+1\le e\le\varsigma+1.
+}
+\tag{5.1}
+]
+
+The lower bound follows because if every arc were standard, then
+
+[
+\frac{\prod A_i}{\prod B_i}
+===========================
+
+\left(\frac89\right)^m<1,
+]
+
+contradicting (2^n/3^u>1).
+
+This is the key structural result of the first pass:
+
+> **Exceptional-skeleton reduction.**
+> A legal CTF tower consists of at most (\varsigma+1) exceptional arcs separated by runs of the exact standard map (8y_{i+1}=9y_i).
+
+In particular,
+
+[
+\boxed{
+\varsigma=0\Longrightarrow e=1,
+}
+\tag{5.2}
+]
+
+and
+
+[
+\boxed{
+\varsigma=1\Longrightarrow e\le2.
+}
+\tag{5.3}
+]
+
+This is already an all-row rank reduction. It does not mix arcs from different bridges.
+
+---
+
+# 6. Exact constraints from a standard run
+
+Suppose a maximal run contains (k) standard arcs. Then
+
+[
+8^ky_{\mathrm{out}}=9^ky_{\mathrm{in}},
+]
+
+so coprimality gives an integer (s\ge1) such that
+
+[
+y_{\mathrm{in}}=8^ks,
+\qquad
+y_{\mathrm{out}}=9^ks.
+\tag{6.1}
+]
+
+Both endpoints are actual top-entrance states. By (1.3),
+
+[
+x_{\mathrm{in}}\equiv
+x_{\mathrm{out}}\equiv3\pmod4,
+]
+
+and hence both (y=x+5) are divisible by (4). Since (9^k) is odd,
+
+[
+\boxed{s\in4\mathbb Z_{>0}.}
+\tag{6.2}
+]
+
+Consequently,
+
+[
+\boxed{
+x_{\mathrm{in}}+5
+\ge
+4\cdot8^k.
+}
+\tag{6.3}
+]
+
+Let (Y^\sharp) be any valid uniform upper bound for the top entrance amplitudes, initially the CTF-R3b bound (Y_{n,u,H}). Then every standard run obeys
+
+[
+\boxed{
+4\cdot8^k\le Y^\sharp+5.
+}
+\tag{6.4}
+]
+
+The (m-e) standard arcs are divided among at most (e) runs. Hence some run has length at least
+
+[
+k_{\max}
+\ge
+\left\lceil\frac{m-e}{e}\right\rceil
+====================================
+
+\left\lceil\frac me\right\rceil-1
+\ge
+\left\lceil\frac{m}{\varsigma+1}\right\rceil-1.
+]
+
+Therefore every candidate must satisfy
+
+[
+\boxed{
+4\cdot
+8^{,\left\lceil m/(\varsigma+1)\right\rceil-1}
+\le
+Y^\sharp+5.
+}
+\tag{6.5}
+]
+
+Equivalently, violation of (6.5) is an explicit proper-window (2)-adic witness of failure.
+
+For (\varsigma=0),
+
+[
+\boxed{
+4\cdot8^{m-1}\le Y^\sharp+5.
+}
+\tag{6.6}
+]
+
+Since then (H+m=z+1), this already forces the tower into the very tall, low-(m) edge of the ((H,m)) triangle.
+
+---
+
+# 7. A sharper top-amplitude bound
+
+The packet’s CTF-R3b bound is uniform in every top entrance but scales approximately as
+
+[
+Y_{n,u,H}
+\asymp
+\frac{2^Hu^2}{\varepsilon_{n,u}}.
+]
+
+A direct use of the first-return circuit gives a sharper bound of order
+
+[
+\frac{2^Hu}{\varepsilon_{n,u}}.
+]
+
+This deduction should be checked in the repository notation, but the proof is short.
+
+Put
+
+[
+r:=2^{\varepsilon_{n,u}/u},
+\qquad
+G_r(d):=1+r+\cdots+r^{d-1},
+]
+
+and
+
+[
+C_H:=\max{2,2^{H-1}}.
+]
+
+Every peeled source coordinate lies in
+
+[
+q_t^{\mathrm{peel}}
+\in
+{-1,0,1,2}\cup
+{2^j:0\le j\le H-1},
+]
+
+so every positive coordinate is at most (C_H).
+
+For an interval of (d) odd steps, mechanical balance gives
+
+[
+-1+\frac{d\varepsilon}{u}
+<
+\log_2\frac{A_I}{B_I}
+<
+1+\frac{d\varepsilon}{u}.
+\tag{7.1}
+]
+
+Consequently, for a top arc of length (\ell_i),
+
+[
+\frac{q_i^{\mathrm{FR}}}{B_i}
+<
+\frac{2C_H}{3}G_r(\ell_i).
+\tag{7.2}
+]
+
+Each top-to-top arc has (\ell_i\ge2), and
+
+[
+\sum_i\ell_i=u.
+]
+
+The convex maximum of (\sum_iG_r(\ell_i)), under (\ell_i\ge2), is attained when one interval receives all excess length. Define
+
+[
+S_{u,m}(r)
+:=
+G_r(u-2m+2)+(m-1)G_r(2).
+\tag{7.3}
+]
+
+Let
+
+[
+x_*:=\min_i x_i.
+]
+
+Using CTF-R3,
+
+[
+\varepsilon\log2
+================
+
+\sum_i
+\log\left(
+1+\frac{q_i^{\mathrm{FR}}}{B_ix_i}
+\right)
+<
+\frac1{x_*}
+\sum_i\frac{q_i^{\mathrm{FR}}}{B_i}.
+]
+
+Thus
+
+[
+\boxed{
+x_*
+<
+\frac{2C_H}{3\varepsilon\log2}
+S_{u,m}(r).
+}
+\tag{7.4}
+]
+
+For an interval from (x_*) to any other top entrance, the reciprocal interval ratio is less than (2), and the normalized source is less than ((2C_H/3)u). Therefore every top entrance satisfies
+
+[
+x_i
+<
+2x_*+\frac{2C_H}{3}u.
+]
+
+Hence one may take
+
+[
+\boxed{
+\widehat Y_{n,u,H,m}
+:=
+\frac{4C_H}{3\varepsilon\log2}S_{u,m}(r)
++
+\frac{2C_H}{3}u
+}
+\tag{7.5}
+]
+
+and
+
+[
+\boxed{
+Y^\sharp
+:=
+\min\left{
+Y_{n,u,H},
+\widehat Y_{n,u,H,m}
+\right}.
+}
+\tag{7.6}
+]
+
+When (\varepsilon/u) is small,
+
+[
+S_{u,m}(r)\sim u,
+]
+
+so
+
+[
+\widehat Y=O!\left(\frac{2^Hu}{\varepsilon}\right),
+]
+
+improving the original scale by approximately a factor of (u).
+
+The CTF first-return circuit and product identity used here are the exact relations established in CTF-R2–CTF-R3.
+
+---
+
+# 8. Proper-window CRT consequence
+
+Take (r_0) top arcs backward and (r_0) forward from a top entrance.
+
+Because every top arc has at least two odd steps,
+
+[
+B_-\ge3^{2r_0},
+\qquad
+A_+\ge2^{2r_0}.
+]
+
+The two exact congruences determine (x_i) modulo
+
+[
+B_-A_+\ge36^{r_0}.
+]
+
+Therefore, with
+
+[
+r_{\mathrm{CRT}}
+:=
+1+\left\lfloor
+\log_{36}Y^\sharp
+\right\rfloor,
+\tag{8.1}
+]
+
+if
+
+[
+m>2r_{\mathrm{CRT}},
+]
+
+every (x_i) is determined by a proper same-bridge radius-(r_{\mathrm{CRT}}) window.
+
+This strengthens the radius estimate obtained by using only one factor (2\cdot3=6) per circuit step.
+
+The actual witness is explicit. Let (c_i) be the CRT representative in
+
+[
+0\le c_i<B_-A_+.
+]
+
+Since the modulus exceeds (Y^\sharp), the window fails exactly when
+
+[
+c_i=0
+\quad\text{or}\quad
+c_i>Y^\sharp
+\quad\text{or}\quad
+c_i\not\equiv3\pmod4.
+\tag{8.2}
+]
+
+If every window passes, the complete amplitude sequence is locally decoded.
+
+Moreover, if two decorated radius-(r_{\mathrm{CRT}}) windows are identical, they predict the same (x_i). That repeats an actual odd orbit state and contradicts coprimality. Thus every surviving primitive tower must have all such decorated windows distinct.
+
+The general interval-hull theorem provides the exclusion once a positive proper-window gap is obtained; its unresolved part is precisely the lack of a universal radius or guaranteed gap.
+
+---
+
+# 9. Exact rank-one reduction
+
+The strongest immediate target is the case of one exceptional arc.
+
+Let
+
+[
+k=m-1
+]
+
+be the number of standard arcs, and let the exceptional arc have
+
+[
+A_E=2^{n-3k},
+\qquad
+B_E=3^{u-2k},
+\qquad
+A_Ex_0-B_Ex_k=q_E.
+\tag{9.1}
+]
+
+The standard run gives
+
+[
+x_0+5=8^ks,
+\qquad
+x_k+5=9^ks,
+\qquad
+s\in4\mathbb Z_{>0}.
+\tag{9.2}
+]
+
+Define the shifted exceptional source
+
+[
+\widetilde q_E
+:=
+q_E+5(A_E-B_E).
+\tag{9.3}
+]
+
+Substitution gives
+
+[
+\boxed{
+\widetilde q_E=Ds,
+\qquad
+s\in4\mathbb Z_{>0}.
+}
+\tag{9.4}
+]
+
+Therefore
+
+[
+\boxed{
+\widetilde q_E\in4D\mathbb Z_{>0}.
+}
+\tag{9.5}
+]
+
+This is the exact rank-one obstruction. It is much stronger than merely (D\mid\widetilde q_E).
+
+## A direct sufficient exclusion inequality
+
+Let
+
+[
+d:=u-2k.
+]
+
+The normalized exceptional source satisfies
+
+[
+\frac{q_E}{B_E}
+<
+\frac{2C_H}{3}G_r(d).
+\tag{9.6}
+]
+
+Also,
+
+[
+\frac{A_E}{B_E}
+===============
+
+2^\varepsilon\left(\frac98\right)^k,
+]
+
+and
+
+[
+\frac{D}{B_E}
+=============
+
+(2^\varepsilon-1)9^k.
+]
+
+Hence a rank-one candidate necessarily satisfies
+
+[
+\boxed{
+4(2^\varepsilon-1)9^k
+<
+\frac{2C_H}{3}G_r(u-2k)
++
+5\left(
+2^\varepsilon\left(\frac98\right)^k-1
+\right).
+}
+\tag{9.7}
+]
+
+If the reverse weak inequality holds, then
+
+[
+0<\widetilde q_E<4D,
+]
+
+contradicting (9.5).
+
+There is also the amplitude constraint
+
+[
+\boxed{
+4\cdot8^k\le Y^\sharp+5.
+}
+\tag{9.8}
+]
+
+For (\varsigma=0), one has automatically
+
+[
+e=1,\qquad k=m-1,\qquad H=z-k.
+]
+
+Thus every zero-slack candidate is reduced to the two explicit scalar inequalities (9.7)–(9.8), together with classification of one exceptional same-bridge arc.
+
+This is, in my assessment, the simplest viable theorem now available:
+
+> **Rank-one exceptional closure target**
+> [
+> q_E+5(A_E-B_E)
+> \notin4D\mathbb Z_{>0}
+> ]
+> for every legal exceptional arc arising from a laminar-minimal tower.
+
+---
+
+# 10. Rank two
+
+If there are two exceptional arcs, contract the intervening standard runs after the shift (y=x+5). The resulting same-bridge circuit has the form
+
+[
+\widehat A_1y_2-\widehat B_1y_1=\widehat q_1,
+]
+
+[
+\widehat A_2y_1-\widehat B_2y_2=\widehat q_2,
+\tag{10.1}
+]
+
+with
+
+[
+\widehat A_1\widehat A_2=2^n,
+\qquad
+\widehat B_1\widehat B_2=3^u,
+\qquad
+y_1,y_2\in4\mathbb Z_{>0}.
+]
+
+Eliminating gives
+
+[
+\boxed{
+Dy_1
+====
+
+\widehat B_2\widehat q_1
++
+\widehat A_1\widehat q_2,
+}
+\tag{10.2}
+]
+
+[
+\boxed{
+Dy_2
+====
+
+\widehat A_2\widehat q_1
++
+\widehat B_1\widehat q_2.
+}
+\tag{10.3}
+]
+
+Therefore both numerators must lie in
+
+[
+4D\mathbb Z_{>0}.
+\tag{10.4}
+]
+
+Since (\varsigma=1) implies (e\le2), an all-row rank-one and rank-two exclusion would close the entire (\varsigma\le1) branch.
+
+The finite CTF-E4 computation found no rank-one or rank-two positive circuits in its catalog, but the new reduction identifies the correct all-row objects: not freely mixed arcs, but the exceptional blocks remaining after exact standard-run contraction.
+
+---
+
+# 11. Bounded carry after exceptional compression
+
+Choose a binary scale
+
+[
+S=2^B>2Y^\sharp.
+\tag{11.1}
+]
+
+At every top entrance,
+
+[
+\eta_t=2x_i<S.
+]
+
+On a standard arc, the sole internal top state is
+
+[
+X=\frac{3x_i+1}{2}<2Y^\sharp<S.
+]
+
+Therefore:
+
+[
+\boxed{
+Z^{(B)}=0
+\quad\text{throughout every standard arc}.
+}
+\tag{11.2}
+]
+
+All nontrivial bounded-carry excursions are confined to the at most
+
+[
+e\le\varsigma+1
+]
+
+exceptional arcs.
+
+For a primitive excursion (I=[r,s)), the integral solutions of the local cap equation form an affine ray
+
+[
+\eta_j=\eta_j^{(0)}+h_jk,
+\qquad
+h_r=A_I,\quad h_s=B_I.
+]
+
+Fixing its quotient pattern (Z) restricts (k) to an interval of width at most
+
+[
+\frac{S}{\max{A_I,B_I}}.
+\tag{11.3}
+]
+
+Thus if
+
+[
+\max{A_I,B_I}\ge S,
+]
+
+the excursion admits at most one local lift.
+
+Equivalently, every excursion of length at least
+
+[
+\left\lceil\log_3S\right\rceil
+]
+
+is locally singleton-pinned. Its one possible lift must then agree with the complementary full-lap pin. Failure is a concrete carry-window witness.
+
+If all excursions are shorter than this, then for fixed (H,u,\varepsilon) every exceptional arc is assembled from a finite bounded-carry atom language.
+
+So the carry problem has also become parameterized:
+
+[
+\boxed{
+\text{fixed }\varsigma
+\Longrightarrow
+\text{bounded number of carry-hosting exceptional arcs}.
+}
+]
+
+What remains is not arbitrary carry proliferation; it is complementary compatibility among a bounded number of exceptional blocks.
+
+---
+
+# 12. The six witness mechanisms, in order
+
+## 12.1 Proper cap zero
+
+This should be strengthened from whole-superlevel caps to arbitrary laminar component unions.
+
+The descent theorem is exact:
+
+[
+[s_E]=0
+\Longrightarrow
+L\mapsto L-e_E
+]
+
+is legal, remains on the same row, preserves canonical rooting, and strictly decreases ((H,\operatorname{Vol})).
+
+The remaining invariant is:
+
+[
+\boxed{
+\kappa(C):=[,2^{H-L}\mathbf1_C,]\in\mathbb Z/D\mathbb Z
+}
+]
+
+on the superlevel-component tree. A hard candidate is zero-sum-free on every same-level antichain.
+
+This is the minimal obstruction to laminar descent.
+
+## 12.2 Positive interval-hull gap
+
+The standard runs supply an explicit interval witness:
+
+[
+x+5\equiv0\pmod{8^k},
+\qquad
+\frac{x+5}{8^k}\equiv0\pmod4.
+]
+
+If
+
+[
+4\cdot8^k>Y^\sharp+5,
+]
+
+the interval is empty.
+
+For the general circuit, the sharper proper-window radius (8.1) makes every state locally unique unless the circuit has bounded rank.
+
+The unresolved step is proving that a surviving locally unique residue must eventually violate a neighboring interval budget.
+
+## 12.3 Two-sided CRT nonintersection
+
+The proper-window modulus grows at least as (36^r), and the standard-run modulus grows as (8^k). Thus CRT nonintersection is now quantitatively controlled by ((H,m,\varsigma)).
+
+The exact hard case is no longer “CRT pins are weak.” It is:
+
+> Every relevant proper CRT class lands inside the narrow positive interval and all overlapping local pins agree.
+
+That agreement then determines a low-rank exceptional skeleton.
+
+## 12.4 Complementary lift outside the carry window
+
+All nontrivial excursions occur in at most (\varsigma+1) exceptional arcs. Long excursions have a singleton lift window. Short excursions come from a finite atom language at fixed scale.
+
+This is therefore best used only after exceptional compression, not on the uncompressed tower.
+
+## 12.5 Legal source exchange
+
+The simplest legal source exchange is the laminar component lowering theorem. It changes the low-digit code, as every genuine descent must.
+
+Any more general exchange must couple at least two exceptional or laminar pieces. A one-excursion low-digit-preserving exchange is impossible by the earlier entrance-wall obstruction.
+
+Thus the right exchange theorem is:
+
+[
+\text{zero-sum laminar antichain}
+\quad\text{or}\quad
+\text{multi-exceptional exchange lowering }\mathcal R_0.
+]
+
+## 12.6 Proper power
+
+On a coprime row, proper powers are impossible from the outset.
+
+Operationally, this becomes:
+
+[
+\boxed{
+x_i=x_j,\quad i\ne j
+\Longrightarrow
+\text{contradiction}.
+}
+]
+
+Likewise, once proper windows uniquely decode amplitudes, two identical decorated windows are impossible.
+
+So mechanism six is best regarded as an injectivity constraint rather than a separate terminal case.
+
+---
+
+# 13. The revised core witness theorem
+
+The strongest natural formulation is now:
+
+> **Exceptional-skeleton witness theorem.**
+> Let (L) be a nontrivial admissible coprime bridge minimal under
+> [
+> (H,\operatorname{Vol}(L)).
+> ]
+> Put
+> [
+> \varsigma=z+1-H-m.
+> ]
+> Then:
+>
+> 1. every proper laminar component union has nonzero character;
+> 2. the top circuit contains (1\le e\le\varsigma+1) exceptional arcs;
+> 3. after (y=x+5), all standard arcs contract homogeneously;
+> 4. the remaining same-bridge circuit has rank (e);
+> 5. this exceptional skeleton must have either a proper CRT/interval failure, a complementary carry-window failure, or a repeated actual state.
+>
+> The theorem claims that one of the failures in item 5 always occurs.
+
+Items 1–4 are now analytically supported. Item 5 is the remaining proof debt.
+
+---
+
+# 14. Tractability assessment
+
+The approach is now naturally stratified by (\varsigma):
+
+[
+\begin{array}{c|c}
+\varsigma&\text{remaining exceptional rank}\ \hline
+0&1\
+1&\le2\
+2&\le3\
+r&\le r+1
+\end{array}
+]
+
+This is substantially more tractable than attempting arbitrary row closure directly.
+
+The immediate sequence should be:
+
+1. **Formalize the laminar component descent and exceptional-arc bound.**
+2. **Prove rank-one exceptional closure** using (9.4), (9.7), low-digit pins, and the exact legal structure of the single exceptional arc.
+3. **Prove rank-two closure** using (10.2)–(10.4).
+4. Extend to fixed (\varsigma) by finite-rank transfer.
+5. For unbounded (\varsigma), use its exact decomposition
+   [
+   \varsigma
+   =========
+
+   \text{unused rises}
+   +
+   \text{lower-level branching excess}
+   ]
+   to force a laminar zero, an interval-hull gap, or a large complexity cost.
+
+The hard edge is therefore no longer all ((H,m)). It is the **large-(\varsigma) branch**. Small (\varsigma) has become a low-rank exact arithmetic problem.
+
+The single cleanest next theorem is:
+
+[
+\boxed{
+q_E+5(A_E-B_E)
+\notin4D\mathbb Z_{>0}
+}
+]
+
+for every legal one-exception block of a laminar-minimal tower. Closing that theorem would eliminate all (\varsigma=0) candidates and every other rank-one exceptional configuration.

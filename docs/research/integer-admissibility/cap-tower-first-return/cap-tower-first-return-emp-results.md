@@ -408,6 +408,30 @@ There were zero class-zero vertices and zero exchange-integrality
 verification failures. The deterministic witnesses had source support and
 cyclic span between $4$ and $18$ phases.
 
+**Decisive case.** On row $(n,u)=(8,5)$, where $D=13$, the
+residue-$12$ record with input ordinal $11$ is
+
+```math
+\begin{aligned}
+L&=(0,0,1,1,2,0),&
+\widetilde L&=(0,0,1,1,1,0),\\
+H(L)&=2,&H(\widetilde L)&=1,\\
+v^{\mathrm{temp}}(\widetilde L)-v^{\mathrm{temp}}(L)
+&=(-2,-2,-1,-1,0),\\
+(\mathsf A_a^{\mathrm{br}})^{-1}
+\!\left(
+v^{\mathrm{temp}}(\widetilde L)-v^{\mathrm{temp}}(L)
+\right)
+&=(-30,-46,-35,-53,-40).
+\end{aligned}
+```
+
+Thus this serialized lower-target record attains both the minimum height
+drop $1$ and the minimum observed support cardinality and cyclic span $4$.
+It is row `ordinal=11` in the lower-target records; the same response with
+opposite orientation is pair `pair_id=1` in the complete positive-pair
+table.
+
 **Artifacts.**
 
 - [round summary](../../../../working_data/cap_tower_first_return/ctf_scale_exchange_probe_round_20260728.md)
@@ -481,6 +505,27 @@ seven rows containing positive pairs. All $11{,}667$ positive exchanges and
 both controls pass every exact validation. The analyzer records $11{,}658$
 distinct row-local structural signatures on the positive pairs and two more
 on the controls.
+
+**Decisive case.** On row $(8,5)$ in residue class $12\pmod{13}$, pair
+`pair_id=1` has endpoint ordinals $10,11$ and
+
+```math
+\begin{aligned}
+L&=(0,0,1,1,1,0),&
+M&=(0,0,1,1,2,0),\\
+\Delta v&=(2,2,1,1,0),&
+\Delta y&=(30,46,35,53,40),\\
+\operatorname{supp}(\Delta v)&=\{0,1,2,3\}.
+\end{aligned}
+```
+
+It is support-inclusion minimal, row-minimum, and realized conformally
+indecomposable, while its ambient conformal decomposition is
+
+```math
+\Delta y
+=(1,0,0,0,0)+(29,46,35,53,40).
+```
 
 **Artifacts.**
 
@@ -1287,6 +1332,52 @@ incidence cardinalities before analysis. It orients every pair by
 and emits a durable pair catalog, complete pair and atom rows, recursive
 decompositions, and fiber and row aggregates.
 
+For every coprime $0<z<u$, put
+
+```math
+a_t
+:=
+\left\lfloor\frac{(t+1)z}{u}\right\rfloor
+-
+\left\lfloor\frac{tz}{u}\right\rfloor
+\qquad(0\le t<u).
+```
+
+The canonical standard-word interval tree $\mathcal T_{u,z}(s)$ has root
+interval $[s,s+u)$. Its leaves are
+$\mathcal T_{1,\epsilon}(s)=[s,s+1)$ for $\epsilon\in\{0,1\}$. Otherwise
+let the unique ordered Farey parents satisfy
+
+```math
+\begin{gathered}
+(u_{\mathrm L},z_{\mathrm L})+(u_{\mathrm R},z_{\mathrm R})=(u,z),
+\qquad
+u_{\mathrm L}z_{\mathrm R}-z_{\mathrm L}u_{\mathrm R}=1,\\
+\frac{z_{\mathrm L}}{u_{\mathrm L}}
+<
+\frac zu
+<
+\frac{z_{\mathrm R}}{u_{\mathrm R}},
+\end{gathered}
+```
+
+and give $\mathcal T_{u,z}(s)$ the consecutive children
+
+```math
+\mathcal T_{u_{\mathrm L},z_{\mathrm L}}(s),
+\qquad
+\mathcal T_{u_{\mathrm R},z_{\mathrm R}}(s+u_{\mathrm L}).
+```
+
+The root leaves spell $(a_0,\ldots,a_{u-1})$. For every node
+$I=[r,t)$, the CTF-R7a interval coefficients are
+
+```math
+A_I:=\prod_{j=r}^{t-1}2^{a_j+1},
+\qquad
+B_I:=3^{t-r}.
+```
+
 For profiles in one full fixed-height fiber, define
 
 ```math
@@ -1401,6 +1492,34 @@ Every pair's edit support meets both children of the root standard-word
 node. Both root-seam mixes decrease rank. At least one mix is legal for
 every pair and both are legal for 2,003 pairs, but no mix has the endpoint
 full fixed-height class or belongs to the endpoint fiber.
+
+**Decisive case.** On $(n,u,z)=(21,13,8)$, where $D=502{,}829$, the
+input-ordinal pair $(7{,}840,2{,}842)$ is the doubleton fiber
+
+```math
+\begin{aligned}
+L&=(0,0,1,1,2,0,0,0,0,0,0,0,1,0),\\
+M&=(0,0,0,0,1,1,1,2,2,2,3,3,4,0),\\
+\operatorname{Obs}_8(L)&=\operatorname{Obs}_8(M)=165{,}479,\\
+(H(L),H(M),d_1(L,M))&=(2,4,20).
+\end{aligned}
+```
+
+With $\Delta v=v^{\mathrm{temp},[8]}(M)
+-v^{\mathrm{temp},[8]}(L)$, exact inversion gives
+
+```math
+\begin{aligned}
+\Delta v={}&(0,0,128,128,64,-128,-128,-192,-192,-192,
+-224,-224,-112),\\
+(\mathsf A_a^{\mathrm{br}})^{-1}\Delta v
+={}&(-1024,-1536,-1152,-1664,-1216,-896,-1408,\\
+&\quad -1088,-1728,-1344,-1056,-1696,-1328).
+\end{aligned}
+```
+
+The pair is both an interval atom and a strict-rank atom. It is
+`CSA-000000001` in the complete pair and atom records.
 
 **Integrity finding.** The incidence SQLite database passes
 `PRAGMA quick_check`; both failure streams are empty. Seven focused
@@ -1641,8 +1760,42 @@ positively, their charge-sign patterns are
 ```
 
 The global response-magnitude range is 896 through 140,544. The largest
-exact within-pair condition ratio is $33/14$, attained first by
-`CSA-000005147` on row $(29,18)$.
+exact within-pair condition ratio is attained first by `CSA-000005147` on
+row $(29,18)$.
+
+**Decisive charged-tree case.** For this maximizing pair,
+$D=149{,}450{,}423$, the input ordinals are
+$(1{,}096{,}385,574{,}149)$, and
+
+```math
+\begin{aligned}
+L&=(0,0,1,1,2,2,0,0,0,0,0,0,0,0,0,1,1,1,0),\\
+M&=(0,0,0,0,1,2,2,3,3,4,3,3,4,2,3,1,0,0,0),\\
+\Delta y={}&(-8192,-12288,-9216,-13312,-9728,-7168,\\
+&-10752,-8448,-13568,-10624,-8448,-13568,\\
+&-10624,-16896,-13056,-10240,-15360,-11264).
+\end{aligned}
+```
+
+Hence
+
+```math
+\frac{\max_t|\Delta y_t|}{\min_t|\Delta y_t|}
+=\frac{16896}{7168}=\frac{33}{14}.
+```
+
+Its root seam is at $5$. The root is neutral with
+$\Theta_{\mathrm{root}}=-8192D$, whereas its two active child charges are
+
+```math
+\Theta_{\mathrm L}=155{,}648\not\equiv0\pmod D,
+\qquad
+\Theta_{\mathrm R}=-5{,}751{,}761{,}920
+\equiv76{,}804{,}577\not\equiv0\pmod D.
+```
+
+Its $35$ standard-tree nodes comprise $30$ active nonzero and $5$ inactive
+zero nodes, with no proper active neutral node.
 
 **Artifacts.**
 
@@ -1727,13 +1880,32 @@ profiles, exactly the fraction
 
 of that positive language.
 
-**Method and arithmetic.** With seed `20260730`,
-`tools/probe_ctf_green_sampler.py` draws weak compositions of 12 into 19
-labeled parts exactly uniformly by stars and bars, rotates each at its
-unique coprime cycle-lemma maximum, validates the reconstructed legal
-profile, rejects zero and duplicates, and computes the common-height
-obstruction with exact Python integers. Rejection of duplicates makes the
-accepted sequence a uniform sample without replacement.
+**Method and arithmetic.** The recorded interpreter is CPython 3.12.4.
+Initialize its MT19937 `random.Random` instance once with seed `20260730`.
+On raw draw $d$, make exactly one RNG call and no other:
+
+```math
+(c_0<\cdots<c_{17})
+:=
+\operatorname{sorted}
+\bigl(
+\texttt{rng.sample(range(30), 18)}
+\bigr).
+```
+
+With $c_{-1}:=-1$ and $c_{18}:=30$, set
+
+```math
+g_i:=c_i-c_{i-1}-1
+\qquad(0\le i\le18).
+```
+
+Thus $g\in\mathbb Z_{\ge0}^{19}$ and $\sum_i g_i=12$, exactly uniformly
+over labeled weak compositions. `tools/probe_ctf_green_sampler.py` rotates
+each $g$ at its unique coprime cycle-lemma maximum, validates the
+reconstructed legal profile, rejects zero and previously accepted bridges
+in draw order, and computes the common-height obstruction with exact Python
+integers. Rejection makes the accepted sequence uniform without replacement.
 
 The preregistered stopping rule was the first Green falsifier, 250 full
 same-class pairs, or 1,000,000 distinct positive profiles. Independent
@@ -1774,6 +1946,22 @@ injectivity at every proper factor.
 The full residues also are not coarsely spaced. Their minimum cyclic gap is
 one, attained 2,655 times; their unique maximum gap is 13,962; the wrap gap
 is 1,287; the median gap is 690; and 7,139 distinct gap sizes occur.
+
+**Decisive case.** One attained minimum gap is supplied by accepted profile
+IDs $19{,}894$ and $22{,}946$:
+
+```math
+\begin{aligned}
+L&=(0,0,0,0,1,2,2,3,4,4,5,5,6,7,6,7,8,4,3,0),\\
+M&=(0,0,0,0,0,1,1,2,3,3,4,3,4,4,4,5,5,5,0,0),\\
+\operatorname{Obs}_{12}(L)&=701{,}269{,}488,\\
+\operatorname{Obs}_{12}(M)&=701{,}269{,}489.
+\end{aligned}
+```
+
+The corresponding draw counts are $19{,}935$ and $23{,}001$, and their native
+heights are $8$ and $5$. Therefore their cyclic full-residue gap is exactly
+$1$ modulo $D=985{,}222{,}181$.
 
 Among the sampled profiles, 1,449,159 legal coordinate covers have both
 endpoints present. All obey
@@ -1830,3 +2018,264 @@ row census. It does not prove full injectivity on row $(31,19)$, constrain
 the unsampled 3,552,274 positive profiles without a statistical model, or
 make a claim on any other row. Because it contains no full same-class pair,
 it neither supports nor falsifies Green no-crossing on new data.
+
+## CTF-E18. Complete exceptional-skeleton geometry on the E1 corpus
+
+**Status:** Empirical — exhaustive on the stated finite domain.
+
+**Question.** After contracting the standard CTF-R15a top arcs, how much of
+the complete small-row legal-profile language is carried by low exceptional
+rank, and which geometric projections genuinely compress it?
+
+**Domain.** Every one of the 1,552,622 nonzero endpoint-zero legal bridge
+profiles on
+
+```math
+(n,u)\in
+\{(5,3),(7,4),(8,5),(12,7),(13,8),
+(18,11),(21,13),(23,14),(27,17),(29,18)\}.
+```
+
+This is the complete CTF-E1 profile corpus. The secondary classification
+uses all 5,261 same-class pairs in the frozen CTF-E15 catalog.
+
+**Method and arithmetic.** `tools/probe_ctf_exceptional_skeleton.py`
+independently reconstructs each profile, mechanical word, CTF-R2 peeled
+source, top-to-top contraction, coarea slack, exceptional charge, standard
+run, and full-modulus rank-one or rank-two pin using exact Python integers.
+It streams every profile, arc, low-rank record, pair classification,
+falsifier, integrity failure, checkpoint, and progress event to durable
+files. The profile and pair input SHA-256 hashes are respectively
+
+```text
+0c81ce0232fc00e7cadd4cd1059f0a451602ded836f31727758ff3ebb7567621
+ae96a171ae9d8433b125ddebf8daee0077985284cfad7edb86d6d880f34ecb9e
+```
+
+The completed scan contains zero structural falsifiers and zero integrity
+failures.
+
+**Finding.** The coarea-slack distribution is
+
+| $\operatorname{slack}_{\mathrm{co}}$ | profiles |
+|---:|---:|
+| 1 | 18 |
+| 2 | 467 |
+| 3 | 5,595 |
+| 4 | 38,179 |
+| 5 | 157,435 |
+| 6 | 393,803 |
+| 7 | 556,250 |
+| 8 | 349,426 |
+| 9 | 51,364 |
+| 10 | 85 |
+
+There are no zero-slack profiles. Of 2,390,970 top arcs, 244,951 are
+standard and 2,146,019 exceptional. Exactly 907 profiles attain
+
+```math
+e_{\mathrm{exc}}(L)
+=
+\operatorname{slack}_{\mathrm{co}}(L).
+```
+
+The exceptional-rank distribution is
+
+| $\operatorname{rank}_{\mathrm{exc}}$ | profiles |
+|---:|---:|
+| 1 | 1,072,021 |
+| 2 | 379,312 |
+| 3 | 90,250 |
+| 4 | 10,571 |
+| 5 | 468 |
+
+Thus 1,451,333 profiles, or $93.476261447\%$, have rank at most two.
+However, 957,149 rank-one profiles have one top component and no standard
+run; only 114,872 rank-one profiles contain a nonempty standard run. Low
+rank alone is therefore not a small-slack classification.
+
+All 1,072,021 rank-one shifted sources are positive, but none vanishes
+modulo $D$. Both rank-two elimination numerators are positive on all 379,312
+records, but no record has both numerators zero modulo $D$. These are
+low-rank restatements of the corpus's empty full-zero population, not
+nonvacuous positive-orbit tests.
+
+Every fully decorated exact skeleton signature is unique in the corpus.
+After projecting each exceptional block to
+
+```text
+(temporal length, dyadic exponent, following standard-run length)
+```
+
+only 323 cyclic shapes remain, with a largest class of 731,530 profiles.
+Geometry therefore compresses strongly, whereas contracted sources and
+codistance decorations retain almost all profile specificity.
+
+Among the 5,261 CTF-E15 same-class pairs, 2,876 have equal exceptional rank,
+1,071 have equal coarea slack, and none has equal exact skeleton signature.
+
+**Artifacts.**
+
+- [factual multi-run summary](../../../../working_data/cap_tower_first_return/ctf_exceptional_skeleton_20260730_summary.md)
+- [profile rows](../../../../working_data/cap_tower_first_return/ctf_exceptional_skeleton_20260730_profiles.csv)
+- [top-arc rows](../../../../working_data/cap_tower_first_return/ctf_exceptional_skeleton_20260730_arcs.csv)
+- [rank-one/rank-two rows](../../../../working_data/cap_tower_first_return/ctf_exceptional_skeleton_20260730_rank12.csv)
+- [Green-pair classifications](../../../../working_data/cap_tower_first_return/ctf_exceptional_skeleton_20260730_green_pairs.csv)
+- [strata](../../../../working_data/cap_tower_first_return/ctf_exceptional_skeleton_20260730_strata.csv)
+- [exact signature counts](../../../../working_data/cap_tower_first_return/ctf_exceptional_skeleton_20260730_signature_counts.csv)
+- [mathematical falsifier stream](../../../../working_data/cap_tower_first_return/ctf_exceptional_skeleton_20260730_falsifiers.jsonl)
+- [integrity-failure stream](../../../../working_data/cap_tower_first_return/ctf_exceptional_skeleton_20260730_failures.jsonl)
+- [metadata](../../../../working_data/cap_tower_first_return/ctf_exceptional_skeleton_20260730_metadata.json)
+- [log](../../../../working_data/cap_tower_first_return/ctf_exceptional_skeleton_20260730.log)
+- [launcher](../../../../working_data/cap_tower_first_return/run_ctf_exceptional_skeleton_20260730.zsh)
+
+The profile, arc, and low-rank output SHA-256 hashes are respectively
+
+```text
+5fb0c5a98744332e70610dfdf342143a4b365f8862888814985be03b998dff30
+aec407f0ab4fa7ce79c226638e8f8a384fbae033d3d9067a7ff3b13b0932a8cc
+93f1915f396f6aa7d73c23c5c09c8b4fabbbe6ef063c82adb0b2cf87d54ed4df
+```
+
+**Reproducibility.**
+
+```text
+screen -dmS ctf-exc-skel-20260730 /bin/zsh working_data/cap_tower_first_return/run_ctf_exceptional_skeleton_20260730.zsh
+```
+
+The probe pins both frozen input hashes and opens its row streams in
+exclusive-create mode, so an unchanged output prefix refuses overwrite. The
+factual summary records the launch-time tool, focused-test, preregistration,
+launcher, final-metadata, and log hashes. The preregistration's current hash
+differs from its launch hash only because Section 8 is an explicitly labeled
+post-run sharpening addendum.
+
+**Research significance.** The surviving compression has two layers. The
+coarea ledger controls the number of exceptional mechanisms, while coarse
+exceptional geometry collapses a million-profile language to 323 shapes.
+The failure of fully decorated signatures to collide shows where the
+remaining complexity lives: in arithmetic source and codistance
+decorations, not in the coarse geometry. Slack one, rather than the empty
+zero-slack branch, is the first nonvacuous theory frontier.
+
+**Boundary.** This is exhaustive only on the ten displayed rows. It proves no
+all-row rank frequency or signature law and contains no nonzero full-zero
+profile. Proper-window amplitude, high-digit singleton, and positive-orbit
+predicates are therefore not exercised nonvacuously. The 323-shape
+projection was selected after the exact scan and is descriptive, not a
+preregistered theorem predicate.
+
+## CTF-E19. Complete complementary-window frontier classification
+
+**Status:** Empirical — exhaustive on the stated finite derived domain.
+
+**Question.** On the complete CTF-E1 panel with at least three top arcs, does
+failure of the CTF-R3a necessary-window test come from increasing radius, an
+empty two-sided CRT interval, failure of backward supercriticality at the
+proposed minimum, or absence of a proper forward-supercritical block?
+
+**Domain.** Start with every CTF-E1 bridge having
+$m_{\mathrm{top}}(L)\ge3$. At each of its top entrances, regard that entrance
+as a proposed minimum and test every equal radius
+
+```math
+1
+\le
+r
+\le
+\left\lfloor
+\frac{m_{\mathrm{top}}(L)-1}{2}
+\right\rfloor
+```
+
+until the first exact exclusion. This gives 618,879 proposed-minimum roots
+from 188,002 bridges on
+
+```math
+(n,u)\in
+\{(5,3),(7,4),(8,5),(12,7),(13,8),
+(18,11),(21,13),(23,14),(27,17),(29,18)\}.
+```
+
+**Method and arithmetic.** The source
+`tools/probe_ctf_row_consistent_crt.py` preserved each bridge's actual cyclic
+top-arc order and wrote the exact CTF-R3a window records using Python
+integers. The derived
+`tools/analyze_ctf_complementary_window_frontier.py` streams those frozen
+records, checks the bridge/window root partition, and stratifies the outcomes
+by
+
+```math
+\operatorname{ht}(L),
+\qquad
+m_{\mathrm{top}}(L),
+\qquad
+\operatorname{slack}_{\mathrm{co}}(L).
+```
+
+The source bridge, window, and profile SHA-256 hashes are, respectively,
+
+```text
+8c4559927f6f2ea3f83bc8cfe7397c99c52a013ec9f713b6c7bb6ca82daf1216
+7214b314c28fd82d9a9337ab94b12e334bd52fcf877281e6c9950979ae5e33af
+0c81ce0232fc00e7cadd4cd1059f0a451602ded836f31727758ff3ebb7567621
+```
+
+**Finding.** The exact partition is
+
+```math
+\begin{array}{lr}
+\text{backward block not supercritical} & 218{,}881,\\
+\text{two-sided proper CRT interval empty} & 225{,}445,\\
+\text{no proper forward-supercritical block} & 174{,}553,\\
+\text{survives an available two-sided proper window} & 0.
+\end{array}
+```
+
+Every one of the 444,326 exclusions occurs by radius at most three. The
+terminal-crossing population also reaches radius three, occurs at every
+represented height from one through seven, and has minimum coarea slack one.
+One exact witness is a cap-primitive row-$(27,17)$ profile with
+
+```math
+\operatorname{ht}(L)=7,
+\qquad
+m_{\mathrm{top}}(L)=3,
+\qquad
+\operatorname{slack}_{\mathrm{co}}(L)=1,
+```
+
+whose proposed root has no proper forward-supercritical block. Its full cap
+class is nonzero.
+
+**Artifacts.**
+
+- [factual summary](../../../../working_data/cap_tower_first_return/ctf_complementary_window_frontier_v3_20260730_summary.md)
+- [parameter strata](../../../../working_data/cap_tower_first_return/ctf_complementary_window_frontier_v3_20260730_strata.csv)
+- [radius counts](../../../../working_data/cap_tower_first_return/ctf_complementary_window_frontier_v3_20260730_radii.csv)
+- [selected exact witnesses](../../../../working_data/cap_tower_first_return/ctf_complementary_window_frontier_v3_20260730_witnesses.jsonl)
+- [metadata](../../../../working_data/cap_tower_first_return/ctf_complementary_window_frontier_v3_20260730_metadata.json)
+- [log](../../../../working_data/cap_tower_first_return/ctf_complementary_window_frontier_v3_20260730.log)
+- [launcher](../../../../working_data/cap_tower_first_return/run_ctf_complementary_window_frontier_20260730.zsh)
+
+**Reproducibility.**
+
+```text
+screen -dmS ctf_window_frontier_v3_20260730 /bin/zsh working_data/cap_tower_first_return/run_ctf_complementary_window_frontier_20260730.zsh
+```
+
+The analyzer and its five focused tests pass Ruff and the focused Pytest
+file.
+
+**Research significance.** On this relaxed finite language, available local
+necessary-window information is decisive at very small radius. The observed
+residual is instead the terminal-crossing frontier where the forward upper
+bound does not exist. The slack-one witness rules out any claim that bridge
+legality, cap-primitivity, and minimum coarea slack alone force a proper
+forward-supercritical window.
+
+**Boundary.** No bridge in the domain has zero full obstruction, and the
+proposed roots are not assumed to be true minima of a positive integral
+CTF-R3 circuit. The finding therefore proves neither a row-uniform radius nor
+that a full-zero candidate can reach the terminal frontier. It makes no
+claim on another row or on $m_{\mathrm{top}}(L)<3$.

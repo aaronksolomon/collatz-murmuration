@@ -2,7 +2,7 @@
 
 Date opened: 2026-07-29
 
-Status: active append-only closure-structure work ledger
+Status: closed append-only closure-structure work ledger
 
 Predecessor:
 [`cap-tower-first-return-work-03.md`](./cap-tower-first-return-work-03.md)
@@ -544,3 +544,194 @@ submitted.
 No canonical directions, debt, state, TODO, navigation, or broader strategy
 document is reconciled by this entry. The theory return and the completed
 rapid round are preserved for the next user-controlled synthesis.
+
+## Entry 9: Out-Of-Context Exceptional-Skeleton Return Preserved
+
+**Status: provenance recorded and selective salvage audit opened
+2026-07-30; no received claim promoted.**
+
+The user supplied one follow-up theory return produced in a stale
+conversation that lacked the post-pilot CTF exploratory and rapid-cycle
+state. Its byte-exact snapshot is
+[`ctf-exceptional-skeleton-return-2026-07-30.txt`](./snapshots/ctf-exceptional-skeleton-return-2026-07-30.txt),
+with 22,925 bytes, 1,242 lines, and SHA-256
+`cab8a6ce774e9aa036e7656a92fb6977a1fbdff77957a8534d8ae3c2ff9f3963`.
+
+The return proposes a coarea-slack parameter, a dominant
+$(A,B,q)=(8,9,5)$ top arc, a bound of at most $\varsigma+1$ exceptional
+top arcs, and conditional low-rank arithmetic reductions. These are
+unaudited proposals here. Its laminar-minimality and primitive-word
+conclusions overlap the stronger current CTF-R13b framework, while its
+amplitude and bounded-carry claims require independent repair or rejection.
+
+The compact local sequence is governed by
+[`ctf-exceptional-skeleton-todo.md`](./ctf-exceptional-skeleton-todo.md):
+prove or reject the structural hinge, run one exact falsification round over
+existing exhaustive data, and then dispose and return only the surviving
+claims to theory. Packet 07, canonical directions, accepted conjectures,
+results, and empirical results are unchanged by this entry.
+
+The first proof gate is recorded in
+[`ctf-exceptional-skeleton-proof-audit.md`](./ctf-exceptional-skeleton-proof-audit.md).
+It proves, at audit status, the actual odd-state entrance congruence, legal
+component-union lowering with its exact fixed-height charge, the coarea-slack
+identity, the standard $(8,9,5)$ arc, and
+
+```math
+1
+\le
+e_{\mathrm{exc}}(L)
+\le
+\operatorname{slack}_{\mathrm{co}}(L)+1.
+```
+
+The proof handles cyclic endpoints and $H=1$. It deliberately withholds a
+formal “rank” conclusion until the downstream contraction is audited.
+
+## Entry 10: Exceptional-Skeleton Audit And Exact E1 Round Completed
+
+**Status: completed and promoted 2026-07-30; new theory proposal remains
+draft; no state packet or handoff prepared.**
+
+Entry 9 preserved the received statement before its audit. Its displayed
+bound
+
+```math
+e_{\mathrm{exc}}(L)
+\le
+\operatorname{slack}_{\mathrm{co}}(L)+1
+```
+
+is superseded, not retroactively rewritten, by the completed proof. The
+canonical terminal mechanical edge has $a_{u-1}=1$ and cannot be a profile
+rise because $L_u=L_0=0\le L_{u-1}$. Consequently
+
+```math
+\boxed{
+\operatorname{slack}_{\mathrm{co}}(L)\ge1,
+\qquad
+1\le e_{\mathrm{exc}}(L)
+\le\operatorname{slack}_{\mathrm{co}}(L).}
+```
+
+Thus the received zero-slack branch is empty, slack one is rank one, and
+slack two has exceptional rank at most two.
+
+The completed
+[`proof audit`](./ctf-exceptional-skeleton-proof-audit.md) gives this claim
+matrix:
+
+| Claim group | Disposition |
+|---|---|
+| Actual odd-state recurrence and entrance $3\bmod4$ pin | Proved |
+| Component-union lowering and exact source charge | Proved; minimal-zero consequence already follows from CTF-R13b |
+| Coarea identity, terminal positive slack, standard $(8,9,5)$ arc, and exceptional-rank bound | Proved, including cyclic endpoints and $H=1$ |
+| Standard runs, proper two-sided CRT, and rank-one/rank-two eliminations | Proved with full-$D$ and $4D$ pins |
+| Coarea-sensitive amplitude cap | Proved after replacing the unsupported additive $2C_Hu/3$ by $C_Hu$ |
+| High-digit localization | Proved on standard arcs |
+| Carry singleton lift and finite carry language | Open |
+| Two-front closure architecture | Strategic only |
+
+The one preregistered exact scan reused the complete ten-row E1 corpus and
+all 5,261 E15 Green pairs. It validated 1,552,622 profiles and 2,390,970 top
+arcs with zero structural falsifiers and zero integrity failures. There are
+244,951 standard and 2,146,019 exceptional arcs. The exceptional-rank
+distribution is
+
+```text
+rank 1: 1,072,021
+rank 2:   379,312
+rank 3:    90,250
+rank 4:    10,571
+rank 5:       468
+```
+
+Hence $93.476261447\%$ of the corpus has rank at most two. This does not mean
+that most profiles have small slack: 957,149 rank-one profiles have one top
+component and no standard run. The entire slack-one stratum consists of 18
+rank-one profiles; zero slack never occurs.
+
+Every rank-one shifted source is positive but nonzero modulo $D$. On every
+rank-two record both elimination numerators are positive, but they never
+vanish simultaneously modulo $D$. Because the corpus has no nonzero
+full-zero profile, these are exact low-rank reformulations of the empty
+eligible population, not nonvacuous positive-orbit evidence.
+
+The strongest new empirical picture is a two-layer compression. Fully
+decorated exceptional signatures are unique across all 1,552,622 profiles,
+but the coarse block projection
+
+```text
+(temporal length, dyadic exponent, following standard-run length)
+```
+
+has only 323 cyclic shapes, one containing 731,530 profiles. Coarse geometry
+compresses strongly; contracted sources and codistance decorations carry
+almost all remaining specificity. Among the 5,261 same-class pairs, 2,876
+have equal rank and 1,071 equal slack, but none has the same exact skeleton
+signature.
+
+The authoritative factual record is
+[`ctf_exceptional_skeleton_20260730_summary.md`](../../../../working_data/cap_tower_first_return/ctf_exceptional_skeleton_20260730_summary.md).
+CTF-R15--CTF-R15c are promoted to the results file and theory result index;
+CTF-E18 records the program-shaping finite findings. The canonical IA symbol
+registry now defines $m_{\mathrm{top}}(L)$,
+$\operatorname{slack}_{\mathrm{co}}(L)$, $e_{\mathrm{exc}}(L)$, and
+$\operatorname{rank}_{\mathrm{exc}}(L)$, with the last explicitly typed as
+vertex count rather than matrix rank.
+
+The surviving local program is captured, without canonical direction
+status, in the draft
+[`Exceptional-Skeleton Research Proposal`](./research-proposals/exceptional-skeleton-2026-07-30.md).
+It starts at the real slack-one/rank-one frontier, proceeds conditionally to
+slack two/rank two, and requires a new structural discriminator before any
+further computation.
+
+Packet 07 and all canonical directions, debts, root TODOs, and navigation
+remain unchanged. The next repository operation is a separately authorized
+clean state-packet reconciliation. Only after that should a new-agent
+handoff be drafted.
+
+## Entry 11: State-Packet Assessment Return Preserved And Ledger Closed
+
+**Status: completed 2026-07-30; response snapshotted, audited in the
+successor, and no new result promoted.**
+
+The user supplied a GPT assessment of State Packet 07 asking for the best
+directions, immediate results, and a tractability judgment. Its byte-exact
+snapshot is
+[`ctf-overall-assessment-theory-return-2026-07-30.txt`](./snapshots/ctf-overall-assessment-theory-return-2026-07-30.txt),
+with SHA-256 digest
+`3f92b6dc1fae2d3fe34085534399d093562a24eac0d31b126320dd65dd587d38`.
+
+The response is a substantial strategic synthesis, not a self-contained new
+theorem package. It accurately centers the surviving positive-$D$ difficulty
+on globally compatible same-bridge closure and emphasizes the established
+tradeoff
+
+```math
+m_{\mathrm{top}}(L)+\operatorname{ht}(L)\le z+1.
+```
+
+It also reuses the proved IA-R8 complexity escalation, RT-R16 reduced
+mechanical ceiling, CTF-R3b amplitude/proper-window bound, and finite
+RT-E1/CTF-E1--CTF-E4 evidence. These are prior results and receive no new
+labels.
+
+One received interpretation is superseded by the current audit boundary:
+the decorated $(011,111,(2,1,-3))$ object is a rational/local affine
+countermodel and finite CTF-E5 specimen, not an integral CTF-R5 excursion at
+arbitrary scales. CTF-R5a makes the canonical-depth integral high digit and
+carry zero, and all current adaptive-scale CTF-E5 responses are nonintegral.
+The response's negative-row example and cone-orientation proposal were also
+overtaken by the already completed negative-determinant sign audit and
+NDC-R1--NDC-R6c promotion in the contained negative-$D$ workspace.
+
+The claim and symbol reconciliation continues in
+[`ctf-state-packet-assessment-audit-2026-07-30.md`](./ctf-state-packet-assessment-audit-2026-07-30.md).
+This ledger closes here. Subsequent CTF synthesis and any locally accepted
+research program belong in
+[`cap-tower-first-return-work-05.md`](./cap-tower-first-return-work-05.md).
+No canonical directions, debts, state packet, TODO, results file, empirical
+results file, theory-result index, or broader navigation document changes
+because of this return.
