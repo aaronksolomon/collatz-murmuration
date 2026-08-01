@@ -12,6 +12,7 @@ HEADING_RE = re.compile(r"^#{1,6}\s")
 LIST_RE = re.compile(r"^(?:[-+*]|\d+[.)])\s+")
 THEMATIC_RE = re.compile(r"^\s*(?:-{3,}|_{3,}|\*{3,})\s*$")
 LINK_DEFINITION_RE = re.compile(r"^\[[^\]]+\]:\s*")
+METADATA_RE = re.compile(r"^(?:Status|Current through|Named-result boundary|Scope):\s+")
 
 
 def _is_standalone(line: str) -> bool:
@@ -37,8 +38,10 @@ def unwrap_markdown(text: str) -> str:  # noqa: C901
     def flush_paragraph() -> None:
         if paragraph:
             hard_break = paragraph[-1].endswith("  ")
+            first = paragraph[0]
+            indentation = first[: len(first) - len(first.lstrip())]
             joined = " ".join(part.strip() for part in paragraph)
-            output.append(joined + ("  " if hard_break else ""))
+            output.append(indentation + joined + ("  " if hard_break else ""))
             paragraph.clear()
 
     def append_blank() -> None:
@@ -67,6 +70,11 @@ def unwrap_markdown(text: str) -> str:  # noqa: C901
         if _is_standalone(raw_line):
             flush_paragraph()
             output.append(raw_line)
+            continue
+
+        if METADATA_RE.match(raw_line):
+            flush_paragraph()
+            paragraph.append(raw_line)
             continue
 
         if LIST_RE.match(raw_line):

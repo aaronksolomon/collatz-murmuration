@@ -52,3 +52,51 @@ Hard break.
 Next line.
 """
     assert unwrap_markdown(source) == expected
+
+
+def test_preserves_packet_metadata_fields() -> None:
+    source = """# Packet
+
+Status: task-neutral standalone
+research-state packet
+Current through: 2026-07-30
+Named-result boundary: IA-R1--IA-R9
+and CTF-R1--CTF-R14a
+
+Scope: proved state and
+closed routes.
+"""
+    expected = """# Packet
+
+Status: task-neutral standalone research-state packet
+Current through: 2026-07-30
+Named-result boundary: IA-R1--IA-R9 and CTF-R1--CTF-R14a
+
+Scope: proved state and closed routes.
+"""
+    assert unwrap_markdown(source) == expected
+
+
+def test_preserves_nested_list_continuation_after_fence() -> None:
+    source = """1. An item with a display
+
+   ```math
+   x=y.
+   ```
+
+   Continued prose remains
+   inside the numbered item.
+
+2. The next item.
+"""
+    expected = """1. An item with a display
+
+   ```math
+   x=y.
+   ```
+
+   Continued prose remains inside the numbered item.
+
+2. The next item.
+"""
+    assert unwrap_markdown(source) == expected
