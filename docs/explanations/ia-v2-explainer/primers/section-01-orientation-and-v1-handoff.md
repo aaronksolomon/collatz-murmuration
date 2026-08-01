@@ -192,6 +192,23 @@ The bridge does not replace the word. It is a canonical coordinate for the
 same rooted cyclic data, chosen so that nonnegativity, height, and support can
 be studied directly.
 
+The relation is especially transparent in cumulative-zero coordinates. Put
+$c_t=\lfloor tz/u\rfloor$. The mechanical word follows $c_t$, while a legal
+bridge follows $c_t-L_t$. Its successive rises are exactly the actual gaps
+$\gamma_t$, so legality says that the lower path never steps downward; the
+endpoint anchors make it rejoin the mechanical path at $(u,z)$.
+
+![The mechanical cumulative-zero path and two legal bridges on row $(8,5)$, together with their reconstructed rooted words.](../figures/fig_mechanical_legal_bridges.png)
+
+*Mechanical-reference diagram. The exact vertical separation from the
+mechanical reference is $L_t$; the three paths are nudged by at most $0.035$
+horizontal and $0.06$ vertical display units so coincident segments remain
+visible, and white rings mark their true shared endpoints. The boxed gap
+labels are annotations, not path segments. Example 3.6 redistributes the
+three zero-steps, while the second legal bridge moves all three to the closing
+gap. Line style, marker shape, and color carry the same identities in the path
+and word views.*
+
 The row $(n,u)=(5,3)$ gives a compact example that will continue in §2. Here
 $z=2$, $D=5$, and
 

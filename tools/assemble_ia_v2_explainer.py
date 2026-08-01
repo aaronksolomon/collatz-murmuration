@@ -10,6 +10,11 @@ import stat
 import tempfile
 from pathlib import Path
 
+try:
+    from tools.unwrap_markdown import unwrap_markdown
+except ModuleNotFoundError:
+    from unwrap_markdown import unwrap_markdown
+
 REPO_ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE = REPO_ROOT / "docs" / "explanations" / "ia-v2-explainer"
 CANONICAL_PATH = WORKSPACE / "ia-v2-explainer.md"
@@ -41,7 +46,7 @@ SECTION_PATHS = {
 HEADER = """\
 # Integer Admissibility: A Second Look
 
-**Resonant Extension, Polynomial Obstructions, and Transverse Connections**
+## Resonant Extension, Polynomial Obstructions, and Transverse Connections
 
 **Author:** Aaron Kyle Solomon
 
@@ -154,7 +159,7 @@ def build_document() -> str:
         anchored_section(14),
         RELATED_DOCUMENTS.strip(),
     ]
-    return "\n\n---\n\n".join(blocks) + "\n"
+    return unwrap_markdown("\n\n---\n\n".join(blocks) + "\n")
 
 
 def archive_current_document() -> None:

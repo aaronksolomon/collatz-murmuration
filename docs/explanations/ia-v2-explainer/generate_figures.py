@@ -12,6 +12,7 @@ Usage:
   python generate_figures.py fig08 fig_rt_two_boundary
 """
 
+import subprocess
 import sys
 from math import floor, log, sqrt
 from pathlib import Path
@@ -81,6 +82,12 @@ def save(fig, name):
     fig.savefig(p, dpi=DPI, bbox_inches="tight", facecolor=BG)
     plt.close(fig)
     print(f"  saved {p.name}")
+
+
+def fig_mechanical_bridge():
+    """Generate the Bokeh bridge-reference figure through its companion tool."""
+    script = Path(__file__).parents[3] / "tools" / "generate_ia_v2_mechanical_bridge.py"
+    subprocess.run([sys.executable, script], check=True)
 
 
 # ── Diagram drawing helpers ───────────────────────────────────────────────────
@@ -3022,6 +3029,7 @@ def fig_weighted_lattice():
 # ─────────────────────────────────────────────────────────────────────────────
 
 ACTIVE_FIGURES = {
+    "fig_mechanical_bridge": fig_mechanical_bridge,
     "fig01": fig01,
     "fig02": fig02,
     "fig03": fig03,
