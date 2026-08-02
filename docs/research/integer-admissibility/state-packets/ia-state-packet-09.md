@@ -1119,7 +1119,9 @@ Y_{n,u,H}<155
 \tag{CTF-R3c}
 ```
 
-For a cofactor-closed noncoprime sheet circuit,
+For a cofactor-closed noncoprime sheet circuit with nonconstant carry
+$\mathbf c^{\mathrm{sh}}$ and integers $b_s\ge0$ satisfying
+$2^{b_s}\mid c_s^{\mathrm{sh}}$,
 
 ```math
 \operatorname{osc}(\boldsymbol\delta)
@@ -1135,13 +1137,46 @@ For a cofactor-closed noncoprime sheet circuit,
 The multidigit identity is
 
 ```math
-v=A\eta_{\mathrm{lo}}^{(B)}+2^Bq_{\mathrm{dig}}^{(B)},
+\eta_{\mathrm{lo},t}^{(B)}:=[\eta_t]_{2^B},
 \qquad
-q_{\mathrm{dig}}^{(B)}=A\eta_{\mathrm{hi}}^{(B)}.
+\eta_{\mathrm{hi},t}^{(B)}
+:=\frac{\eta_t-\eta_{\mathrm{lo},t}^{(B)}}{2^B},
+```
+
+```math
+q_{\mathrm{dig}}^{(B)}
+:=\mathsf A_a^{\mathrm{br}}\eta_{\mathrm{hi}}^{(B)}.
+```
+
+```math
+\mathbf v(L)
+=\mathsf A_a^{\mathrm{br}}\eta_{\mathrm{lo}}^{(B)}
++2^Bq_{\mathrm{dig}}^{(B)},
+\qquad
+q_{\mathrm{dig}}^{(B)}
+=\mathsf A_a^{\mathrm{br}}\eta_{\mathrm{hi}}^{(B)}.
 \tag{CTF-R5}
 ```
 
-At the canonical digit depth,
+At
+
+```math
+B_{\mathrm{dig}}
+:=1+\left\lfloor\log_2(2Y_{n,u,H})\right\rfloor,
+```
+
+define
+
+```math
+\operatorname{Code}_B(L)
+:=\left[(\mathsf A_a^{\mathrm{br}})^{-1}\mathbf v(L)\right]_{2^B},
+\qquad
+\operatorname{Debt}_B(L)
+:=\frac{\mathbf v(L)-\mathsf A_a^{\mathrm{br}}
+\operatorname{Code}_B(L)}{2^B}.
+```
+
+Then
 
 ```math
 D\mid\operatorname{Char}_a(v)
@@ -1152,8 +1187,18 @@ q_{\mathrm{dig}}^{(B_{\mathrm{dig}})}=0.
 \tag{CTF-R5a}
 ```
 
-CTF-R5b gives the top-adaptive ordered-excursion identity without a legal
-deletion theorem. The exact debt recursion is
+CTF-R5b's ordered-excursion identity does not imply a legal deletion theorem.
+For the exact debt recursion put $A:=\mathsf A_a^{\mathrm{br}}$,
+$v:=\mathbf v(L)$, let $P_B\in\{0,\ldots,2^B-1\}^u$ solve
+$AP_B\equiv v\pmod{2^B}$, and define
+
+```math
+Q_B^{\mathrm{mod}}:=\frac{v-AP_B}{2^B},
+\qquad
+b_B:=[Q_B^{\mathrm{mod}}]_2.
+```
+
+Then
 
 ```math
 P_{B+1}=P_B+2^Bb_B,
@@ -1165,25 +1210,62 @@ Q_{B+1}^{\mathrm{mod}}
 \tag{CTF-R6}
 ```
 
-CTF-R6a synchronizes modular debt with arithmetic carries exactly on the
-integral sheet. CTF-R7 proves eventual same-class scale coalescence;
-CTF-R7a contracts interval fields; CTF-R7b gives rational cap-deletion
-contraction; CTF-R7c gives rational first-return contraction and divided
-closure.
-
-CTF-R8 transports obstruction classes under indexed phase conjugacy and
-CTF-R8a gives the fixed-clock rerooting unit. CTF-R9 gives fixed-index
-Boolean deletion closure. CTF-R10 gives weighted common-refinement exchange
-holonomy. CTF-R11 gives an exact rooted unit-cell prefix-extrema decoder.
-CTF-R12 classifies cycles of canonical debt representatives; CTF-R12a gives
-their finite space--scale code.
-
-`CTF-R13` identifies the legal profiles with a finite distributive ideal
-lattice:
+For two sources $v,\widetilde v$ on one indexed row, use tilde-minus-original
+differences. If
 
 ```math
-L\longleftrightarrow\operatorname{Ideal}(L)
-\subseteq\operatorname{Poset}(a).
+\Delta y
+:=(\mathsf A_a^{\mathrm{br}})^{-1}(\widetilde v-v)
+\in\mathbb Z^u,
+```
+
+then the debt recursion synchronizes exactly and coalesces:
+
+```math
+\Delta y_{B+1}^{\mathrm{mod}}
+=\frac{\Delta y_B^{\mathrm{mod}}-\Delta b_B}{2},
+\qquad
+\exists B_0\ \forall B\ge B_0:
+(\Delta P_B,\Delta Q_B^{\mathrm{mod}},\Delta b_B)
+=(\Delta y,0,0).
+\tag{CTF-R7}
+```
+
+For a normalized legal $K$, define the deletion
+
+```math
+\mathcal D_hK:=K-\mathbf1_{\{K\ge h\}},
+\qquad
+\mathcal S_r(K):=\{t:K_t\ge r\}.
+```
+
+Then
+
+```math
+\mathcal S_r(\mathcal D_hK)
+=\mathcal S_{\iota_h(r)}(K),
+\qquad
+\iota_h(r)=
+\begin{cases}
+r,&r<h,\\
+r+1,&r\ge h,
+\end{cases}
+```
+
+```math
+\mathcal D_{k-1}\circ\mathcal D_j
+=\mathcal D_j\circ\mathcal D_k
+\qquad(1\le j<k\le H).
+\tag{CTF-R9}
+```
+
+The legal profiles form the finite distributive lattice
+
+```math
+(L\wedge M)_t=\min\{L_t,M_t\},
+\qquad
+(L\vee M)_t=\max\{L_t,M_t\},
+\tag{CTF-R13}
 ```
 
 ```math
@@ -1191,59 +1273,71 @@ L\longleftrightarrow\operatorname{Ideal}(L)
 \tag{CTF-R13c}
 ```
 
-CTF-R13a identifies legal covers with join-irreducible cell charges;
-CTF-R13b identifies cap deletions with upper-filter ribbons and minimal zeros.
-CTF-R14 gives scale-free vertical cap calculus and positive transfer lift;
-CTF-R14a shows that a raw same-class collision yields a strict sibling
-exchange.
+with its order-ideal/gap-poset realization stated canonically in SDP-R18.
+For codistance layers $e^{[k]}:=\mathbf1_{\{H-L=k\}}$,
+
+```math
+\operatorname{Cap}_k(L)
+=\operatorname{Cap}_{k-1}(L)+2^ke^{[k]},
+```
+
+```math
+\operatorname{NCap}_k(L)
+:=2^{-k}[\operatorname{Cap}_k(L)],
+\qquad
+\operatorname{NCap}_k
+=\tfrac12\operatorname{NCap}_{k-1}+[e^{[k]}].
+\tag{CTF-R14}
+```
 
 ### 4.3 Coarea and descent compression
 
-CTF-R15 gives odd-state normalization and legal component lowering.
-With top height $H$, top-arc number $m$, exceptional count $e$, and coarea
-slack $\sigma$,
+The exact coarea ledger is
 
 ```math
-H+m+\sigma=z+1,
+H+m_{\mathrm{top}}(L)+\operatorname{slack}_{\mathrm{co}}(L)=z+1,
 \qquad
-1\le e\le\sigma.
+1\le e_{\mathrm{exc}}(L)
+\le\operatorname{slack}_{\mathrm{co}}(L).
 \tag{CTF-R15a}
 ```
-
-CTF-R15b supplies the standard-run gate and full-modulus low-rank pins;
-CTF-R15c localizes exceptional-window amplitudes and digits. CTF-R16 forces
-exceptional rank and coarea parameters; CTF-R16a gives explicit low-height,
-small-slack rectangles; CTF-R16b gives the complementary standard-run source
-gate. CTF-R17 gives complementary source/lift pins and CTF-R17a the
-shortest-arc global pin.
-
-CTF-R17b proves that relaxed clumped standard/exceptional tiles can satisfy
-all proper local minimum and CRT conditions without global integrality.
-CTF-R17c excludes both clumped families on every eligible row $n\ge232$.
 
 The mechanical four-standard prohibition gives
 
 ```math
-m\le4e\le4\sigma,
+m_{\mathrm{top}}(L)
+\le4e_{\mathrm{exc}}(L)
+\le4\operatorname{slack}_{\mathrm{co}}(L),
 \qquad
-H+5\sigma\ge z+1.
+H+5\operatorname{slack}_{\mathrm{co}}(L)\ge z+1.
 \tag{CTF-R18}
 ```
 
 For the first minimum-to-maximum interval $I$,
 
 ```math
-G_I^{\mathrm{gap}}\le\sigma.
+G_I^{\mathrm{gap}}\le\operatorname{slack}_{\mathrm{co}}(L).
 \tag{CTF-R18a}
 ```
 
-Zero-gap divisibility gives
+Put
+
+```math
+\zeta:=\frac zu,
+\qquad
+c_{\mathrm{amp}}
+:=3(2^{1/u}-1)(2^{\bar\varepsilon_{n,u}}-1),
+\qquad
+\Gamma_{\mathrm{run}}:=\log_2\frac7{c_{\mathrm{amp}}}.
+```
+
+If $g_s=\cdots=g_{s+\ell-1}=0$ and $h=L_s$, zero-gap divisibility gives
 
 ```math
 \ell<h+\Gamma_{\mathrm{run}},
 \qquad
 H<\left(\Gamma_{\mathrm{run}}+\frac1\zeta\right)
-\left[(1+\zeta)^{\sigma+1}-1\right],
+\left[(1+\zeta)^{\operatorname{slack}_{\mathrm{co}}(L)+1}-1\right],
 \qquad
 \Gamma_{\mathrm{run}}<15.3\log_2u+26.
 \tag{CTF-R18b}
@@ -1252,9 +1346,9 @@ H<\left(\Gamma_{\mathrm{run}}+\frac1\zeta\right)
 On the hypothetical positive-cycle domain,
 
 ```math
-\sigma\ge40,
+\operatorname{slack}_{\mathrm{co}}(L)\ge40,
 \qquad
-\sigma\ge
+\operatorname{slack}_{\mathrm{co}}(L)\ge
 \frac{\log_2u-\log_2\log_2u}{\log_2(27/17)}-O(1).
 \tag{CTF-R18c}
 ```
@@ -1262,12 +1356,13 @@ On the hypothetical positive-cycle domain,
 The positive descent circuit satisfies
 
 ```math
-r_{\mathrm{def}}(L)<\frac{35}{4}\sigma,
+\delta<\frac{35}{4}\operatorname{slack}_{\mathrm{co}}(L),
 \tag{CTF-R19.2}
 ```
 
 ```math
-2^{h_i+d_i}W_{i+1}-3^{d_i}W_i
+2^{h_i+d_i}W_{i+1}^{\mathrm{def}}
+-3^{d_i}W_i^{\mathrm{def}}
 =3^{d_i-1}(2^{h_i}-1).
 \tag{CTF-R19.6}
 ```
@@ -1279,10 +1374,19 @@ r_{\mathrm{def}}(L)<\frac{35}{4}\sigma,
 \tag{CTF-R19.7}
 ```
 
-and the selected ascent has exactly $G_I^{\mathrm{gap}}\le\sigma$ distinct
-positive $\{2,3\}$-unit tokens (`CTF-R19.10`). Defect rank one is absent on
-the hypothetical-cycle domain; defect rank two obeys the exact two-source
-formulas CTF-R19a.3--CTF-R19a.4 (`CTF-R19a`).
+For the transported positive $\{2,3\}$-unit token set
+$\mathcal T_I^{\mathrm{def}}$,
+
+```math
+\#\mathcal T_I^{\mathrm{def}}
+=G_I^{\mathrm{gap}}
+\le\operatorname{slack}_{\mathrm{co}}(L).
+\tag{CTF-R19.10}
+```
+
+Defect rank one is absent on the hypothetical-cycle domain. For $\delta=2$,
+the two instances of CTF-R19.6 together with
+$h_0+h_1=z$ and $d_0+d_1=u$ are the exact two-source boundary (`CTF-R19a`).
 
 ## 5. Signed Negative Foundation
 
@@ -1292,12 +1396,14 @@ SDP spine.
 ### 5.1 Oriented character, repayment, and caps
 
 ```math
-Dy_t=\operatorname{Char}_{a,t}(q).
+D y_t=\operatorname{Char}_{a,t}(q),
+\qquad
+\mathsf A_a^{\mathrm{br}}y=q.
 \tag{NDC-R1.1}
 ```
 
 ```math
-q\in A\mathbb Z^u
+q\in\mathsf A_a^{\mathrm{br}}\mathbb Z^u
 \iff
 |D|\mid\operatorname{Char}_{a,0}(q),
 \tag{NDC-R1.4}
@@ -1307,7 +1413,8 @@ q\in A\mathbb Z^u
 q\ge0,
 \ q\ne0
 \Longrightarrow
-\operatorname{sgn}(A^{-1}q)_t=\operatorname{sgn}(D)
+\operatorname{sgn}((\mathsf A_a^{\mathrm{br}})^{-1}q)_t
+=\operatorname{sgn}(D)
 \quad\forall t.
 \tag{NDC-R1.3}
 ```
@@ -1315,9 +1422,10 @@ q\ge0,
 For $D<0$, integer closure is equivalent to
 
 ```math
-\mu=-A^{-1}v\in\mathbb Z_{>0}^u,
+\mu=-(\mathsf A_a^{\mathrm{br}})^{-1}\mathbf v(L)
+\in\mathbb Z_{>0}^u,
 \qquad
-A\mu=-v,
+\mathsf A_a^{\mathrm{br}}\mu=-\mathbf v(L),
 \qquad
 2^{g_t+1}y_{t+1}-3y_t=-1.
 \tag{NDC-R2}
@@ -1327,12 +1435,21 @@ A\mu=-v,
 \frac{2^n}{3^u}
 =\prod_t\left(1-\frac1{3y_t}\right),
 \qquad
-m^-\le\frac1{3-2^{n/u}}.
+m^-:=\min_t y_t\le\frac1{3-2^{n/u}}.
 \tag{NDC-R2a}
 ```
 
-A proper cap deletes exactly when its character vanishes modulo $|D|$;
-the lowered repayment remains positive and strictly smaller (`NDC-R3`).
+A proper cap deletes exactly when
+
+```math
+|D|\mid\operatorname{Char}_a(\operatorname{Cap}_k(L)),
+\qquad
+0\le k<H,
+\tag{NDC-R3}
+```
+
+and then its magnitude repayment is coordinatewise positive and strictly
+smaller.
 
 The negative top-to-top circuit is
 
@@ -1344,20 +1461,22 @@ A_ir_{i+1}-B_ir_i=-q_i^{\mathrm{FR}},
 \tag{NDC-R4}
 ```
 
-with the reversed extremal CRT window of NDC-R4a. NDC-R5 gives the negative
-amplitude/digit calculus and the exact opposite-cone debt:
+with the sign-reversed CTF-R3a CRT inequalities. For
+$2^B>\max_t\mu_t$, define $\operatorname{Code}_B$ and
+$\operatorname{Debt}_B$ as in CTF-R5a with
+$A:=\mathsf A_a^{\mathrm{br}}$. The exact opposite-cone debt is
 
 ```math
 \operatorname{Code}_B(v)=2^B\mathbf1-\mu,
 \qquad
-\operatorname{Debt}_B(v)=-A\mathbf1,
+\operatorname{Debt}_B(\mathbf v)=-\mathsf A_a^{\mathrm{br}}\mathbf1,
 \tag{NDC-R5.6}
 ```
 
 ```math
-\operatorname{Code}_B(-v)=\mu,
+\operatorname{Code}_B(-\mathbf v)=\mu,
 \qquad
-\operatorname{Debt}_B(-v)=0.
+\operatorname{Debt}_B(-\mathbf v)=0.
 \tag{NDC-R5.8}
 ```
 
@@ -1366,40 +1485,54 @@ amplitude/digit calculus and the exact opposite-cone debt:
 The exact calibration certificates are
 
 ```math
--5:quad(n,u,z,D)=(3,2,1,-1),
+-5:\quad(n,u,z,D)=(3,2,1,-1),
 \quad L=0,
 \tag{NDC-R6a}
 ```
 
 ```math
--17:quad(n,u,z,D)=(11,7,4,-139),
+-17:\quad(n,u,z,D)=(11,7,4,-139),
 \quad
 L=(0,0,1,1,1,1,2),
 \quad
-\operatorname{Char}(v)=68\cdot139,
+\operatorname{Char}_{a,0}(\mathbf v)=68\cdot139,
 \tag{NDC-R6b}
 ```
 
-while both proper $-17$ cap residues are nonzero modulo $139$. Their class
-shadows have exact doubling period $138$ (`NDC-R6c`).
-
-For either sign $\sigma=\operatorname{sgn}(D)$,
+with exact proper-cap residues
 
 ```math
-2^{\gamma_t+1}x_{t+1}-3x_t=\sigma,
+\operatorname{Char}_{a,0}(\operatorname{Cap}_0(L))\equiv95,
+\qquad
+\operatorname{Char}_{a,0}(\operatorname{Cap}_1(L))\equiv5
+\pmod{139}.
+```
+
+The corresponding nonzero cokernel classes have
+
+```math
+\operatorname{ord}_{139}(2)=138.
+\tag{NDC-R6c}
+```
+
+For either sign $s=\operatorname{sgn}(D)$, let $x_t>0$ be the signed-cycle
+odd magnitude and $m:=\min_tx_t$. Then
+
+```math
+2^{g_t+1}x_{t+1}-3x_t=s,
 \tag{NDC-R7.1}
 ```
 
 ```math
 \Lambda_{n,u}
-=\prod_t\left(1+\frac\sigma{3x_t}\right),
+=\prod_t\left(1+\frac s{3x_t}\right),
 \tag{NDC-R7.6}
 ```
 
 ```math
-\gamma_t=0,
+g_t=0,
 \qquad
-m\equiv-\sigma\pmod4.
+m\equiv-s\pmod4.
 \tag{NDC-R7.4}
 ```
 
@@ -1415,20 +1548,16 @@ Every new negative cycle has $m\ge9$ and
 \tag{NDC-R7.10}
 ```
 
-The only negative height-zero $z=1$ cycle is $-5$ (`NDC-R7a`). A standard
-run $(0,1)^k$ linearizes under $S=x+5\sigma$:
+The height-zero one-zero branch is exact:
 
 ```math
-S_{\mathrm{in}}=8^kh,
-\qquad
-S_{\mathrm{out}}=9^kh,
-\qquad
-R_C+5(A_C-B_C)=Qh.
-\tag{NDC-R8}
+D<0,\quad z=1,\quad H=0
+\Longrightarrow
+(n,u,L)=(3,2,0),
+\tag{NDC-R7a}
 ```
 
-NDC-R9 transports the exceptional-skeleton/coarea identities to the negative
-branch and isolates the exact complementary source-membership interface.
+so the cycle is $-5$.
 
 ### 5.3 Descent-compressed exact closure
 
@@ -1460,16 +1589,33 @@ With $A_j=2^{h_j+d_j}$, $B_j=3^{d_j}$,
 $c_j=2^{h_j}-1$, and $M_j=\mathscr H_j/Q$,
 
 ```math
-A_jM_{j+1}-B_{j-1}M_j=\sigma c_j,
+A_jM_{j+1}-B_{j-1}M_j=s c_j,
 \tag{NDC-R10.5}
 ```
 
 ```math
-x_{\tau_j}+\sigma=2\cdot3^{d_{j-1}-1}M_j.
+x_{\tau_j}+s=2\cdot3^{d_{j-1}-1}M_j.
 \tag{NDC-R10.6}
 ```
 
-NDC-R10a classifies the negative equality boundary $\min\mathscr H_j=Q$.
+On $D<0$, if $\min_j\mathscr H_j=Q$ and $j$ is a minimizing root, put
+$p=d_{j-1}$, $q=d_j$, $h=h_j$. Then $M_j=1$ and
+
+```math
+\nu_2\!\left(3^p-(2^h-1)\right)=h+q,
+\tag{NDC-R10a}
+```
+
+with exactly the local alternatives
+
+```math
+h\ge3:\ \varnothing,
+\qquad
+h=2:\ \nu_2(p-1)=q,
+\qquad
+h=1:\ \nu_2(p)=q-1.
+```
+
 The exact low-descent boundary is
 
 | $\delta$ | Positive | Negative |
@@ -1478,8 +1624,7 @@ The exact low-descent boundary is
 | $1$ | $+1$ | $-5$ |
 | $2$ | none | $-17$ |
 
-(`NDC-R10b`). NDC-R10c exhausts every primitive negative necklace through
-$n\le20$ and retains only $-1,-5,-17$.
+(`NDC-R10b`). The finite NDC-R10c theorem is stated once in Section 9.
 
 ## 6. Signed Descent Polygon Theorem Spine
 
