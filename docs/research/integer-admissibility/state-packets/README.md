@@ -66,7 +66,8 @@ open interface; do not edit that request into the reusable state packet.
 
 | File | Role |
 |---|---|
-| [`ia-state-packet-08.md`](./ia-state-packet-08.md) | Current task-neutral research-state packet. It preserves Packet 07's complete state and adds the explicit CTF-R5a canonical-depth collapse and decorated-$011$ negative disposition needed to prevent a local affine countermodel from being read as an integral excursion. |
+| [`ia-state-packet-09.md`](./ia-state-packet-09.md) | Current experimental task-neutral research-state packet through `SDP-R18b`. It uses a formula-first, dependency-ordered presentation while retaining the inherited IA/CTF/NDC theorem baseline, finite evidence, and scope-limited closed routes; it intentionally has no separate provenance companion. |
+| [`ia-state-packet-08.md`](./ia-state-packet-08.md) | Frozen predecessor. It preserves Packet 07's complete state and adds the explicit CTF-R5a canonical-depth collapse and decorated-$011$ negative disposition needed to prevent a local affine countermodel from being read as an integral excursion. |
 | [`ia-state-provenance-08.md`](./ia-state-provenance-08.md) | Packet 08's narrow corrective delta, source reconciliation, and validation record. |
 | [`ia-state-packet-07.md`](./ia-state-packet-07.md) and [`ia-state-provenance-07.md`](./ia-state-provenance-07.md) | Frozen predecessor and provenance companion; retained unchanged because Packet 07 was used in a substantial GPT assessment. |
 | [`ia-state-packet-06.md`](./ia-state-packet-06.md) and [`ia-state-provenance-06.md`](./ia-state-provenance-06.md) | Frozen prior packet and its construction provenance; retained unchanged because Packet 06 was already used in substantial theory work. |

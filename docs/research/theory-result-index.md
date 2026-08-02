@@ -1053,26 +1053,26 @@ Source:
   $\min_j\mathscr H_j=|D|$; $-1$ is the separate $\delta=0$ control. No
   claim is made above length $20$.
 
-### 1.2f Signed descent unification
+### 1.2f Signed descent polygon
 
 Source:
-[`signed-descent-unification-results.md`](integer-admissibility/signed-descent-unification/signed-descent-unification-results.md).
+[`signed-descent-polygon-results.md`](integer-admissibility/signed-descent-polygon/signed-descent-polygon-results.md).
 
-- **Signed top-peel background identity (SDU-R1).** — *Proved for every
+- **Signed top-peel background identity (SDP-R1).** — *Proved for every
   signed integer-admissible legal bridge.* The geometry-localized top peel
   and the positive valuation-peel representative coincide for $D>0$. For
   $D<0$ they differ by one complete dyadic source, have the same cokernel
   class, and lie in opposite Green-cone orientations. This isolates the
   positive-specific class--cone alignment without weakening NDC cap descent.
 
-- **Signed descent-return conjugacy (SDU-R2).** — *Proved for primitive
+- **Signed descent-return conjugacy (SDP-R2).** — *Proved for primitive
   signed odd cycles with at least one positive gap.* The map
   $\Psi_s(r)=\operatorname{odd}(3^{\nu_2(r+s)}
   \operatorname{odd}(r+s)-s)$ is in bijection, modulo rotation, with signed
   cycles compressed at descents. Its orbit period is the positive-gap count,
   and its local exponents recover $u$, $z$, and $n$ exactly.
 
-- **Exact descent--Knight--character equivalence (SDU-R3).** — *Proved on
+- **Exact descent--Knight--character equivalence (SDP-R3).** — *Proved on
   coprime signed rows with $|D|>1$ and at least one positive gap.* The Laurent
   descent boundary satisfies
   $\operatorname{Bd}_{\mathrm{desc}}(L;Y)
@@ -1081,19 +1081,19 @@ Source:
   Knight-unit value. These are coordinate presentations of one obstruction,
   not independent moduli.
 
-- **Primitive negative height-zero classification (SDU-R4).** — *Proved.*
+- **Primitive negative height-zero classification (SDP-R4).** — *Proved.*
   A noncoprime height-zero gap word is a proper power; a coprime one has
   nonvanishing lifted-height character unless $|D|=1$; the remaining
   exponential equation yields exactly the $-5$ cycle. Every new primitive
   negative cycle therefore has positive bridge height.
 
-- **Dual discrete-log lift budgets (SDU-R5).** — *Proved for every periodic
+- **Dual discrete-log lift budgets (SDP-R5).** — *Proved for every periodic
   signed descent orbit.* Binary and ternary local pins determine exponent
   classes modulo $2^{h_i-2}$ and $2\cdot3^{p_i-1}$, and the nonleast lifts
   consume the exact global budgets $\sum p_i=u$ and $\sum h_i=z$. Nonleast
   lifts are exponentially sparse at large local exponents.
 
-- **Determinant-ballot root and proper descent CRT (SDU-R6).** — *Proved for
+- **Determinant-ballot root and proper descent CRT (SDP-R6).** — *Proved for
   every nonboundary periodic signed descent orbit.* After determinant-aligned
   orientation, the shifted-state circuit has positive sources and determinant
   $|D|$. Its global minimum is the unique exponent-necklace ballot root. A
@@ -1101,7 +1101,7 @@ Source:
   the orbit or uniquely reconstructs that minimum by a modulus at least
   $12^r$.
 
-- **Sparse descent polynomial and common-norm gates (SDU-R7).** — *Proved as
+- **Sparse descent polynomial and common-norm gates (SDP-R7).** — *Proved as
   necessary conditions on coprime signed rows with $|D|>1$.* The positive
   $\delta$-term polynomial
   $\operatorname{Poly}_{\mathrm{desc}}(L;X)$ is a unit multiple of the
@@ -1109,11 +1109,132 @@ Source:
   by $|D|$ of its resultants against both $X^u-2$ and $X^n-3$. No
   prime-local exclusion is inferred.
 
-- **Cap-free positive descent floor (SDU-R8).** — *Proved for hypothetical
+- **Cap-free positive descent floor (SDP-R8).** — *Proved for hypothetical
   coprime nontrivial positive cycles, conditional on CC-R11 and IA-R9.0.*
   Brox's quantitative source bound and the explicit determinant lower bound
   are incompatible for at most $40$ positive-gap sites, so every such cycle
   has at least $41$.
+
+- **Adjacent tight-ray exponent collapse (SDP-R9).** — *Proved for both
+  signed descent maps.* Positive tight starts at exponents $(2k-1,2k)$ merge
+  after one offset descent-return step, while negative tight starts at
+  $(2k,2k+1)$ merge after two steps. This is an orbit-merger identity; on
+  the positive branch ordinary descent from $2k$ leaves an adjacent-target
+  periodicity loophole.
+
+- **Tight-ray landing parity and height (SDP-R9a).** — *Proved for both
+  signed descent maps.* Reduction of one landing transition modulo three forces every
+  positive tight-ray target exponent to be odd and every negative target
+  exponent to be even; the landing height is odd on both signs.
+
+- **Exact tight-ray descent through exponent 128 (SDP-R10).** —
+  *Computer-assisted proved for both signs and $1\le p\le128$.* Every one of
+  the $256$ exact tight-ray starts reaches another tight ray or the negative
+  boundary. Outside $+1,-5,-17$, every ray return has strictly smaller
+  exponent. No trajectory reaches the declared step or bit limit; nothing is
+  claimed for $p>128$.
+
+- **Exact open ray-segment balance and Syracuse embedding
+  (SDP-R11--SDP-R11a).** — *Proved for every finite nonboundary segment.*
+  Composition retains the open-endpoint factor and gives
+  $2^{H+P-p+q}-3^P=sS$ with $S>0$, together with an exact logarithmic formula
+  for $q-p$. Every non-descending negative return lies in the low-height
+  corridor $H<P\log_2(3/2)$. The descent map is an induced accelerated
+  signed Syracuse map; uniform positive ray descent would settle every
+  Mersenne start.
+
+- **Immediate tight-ray rigidity and two-transition normal form
+  (SDP-R12--SDP-R12a).** — *Proved for both signs.* The only immediate
+  positive contacts are $(p,q)=(1,1),(2,1)$, and the only immediate negative
+  contact is $(2,2)$. Positive paired descent therefore requires the stronger
+  target $q\le2k-3$. Negative two-transition contacts satisfy an exact
+  exponential Diophantine equation; NDC-R10b classifies its equal-exponent
+  solutions as the known low-rank atoms.
+
+- **Negative rank-three arithmetic funnel (SDP-R13).** — *Proved for
+  primitive negative rank-three circuits; positive rank three is excluded
+  under SDP-R8's hypotheses.* The minimum odd quotient obeys a
+  one-dimensional CRT, at most one quotient can equal one, and the unique
+  tight branch has an exact three-transition equation with every new exponent
+  at least $130$. Brox plus the all-sign CC-R10 determinant bound gives
+  effective symbolic ceilings for both the tight and strict-quotient
+  branches. A prime-allocation law separates common Mersenne content,
+  binary residue types, and genuine three-unit primes; its two-unit
+  cancellation conclusion is only modulo the underlying prime and does not
+  yet produce a legal cap deletion.
+
+- **Exact coprime negative rank-three exclusion through length 100
+  (SDP-R14).** — *Computer-assisted proved on the stated finite domain.*
+  Exact compressed enumeration covers $60{,}134{,}575$ canonical candidates
+  on $977$ coprime negative rows. The strict size gate excludes
+  $60{,}134{,}414$; all $161$ survivors lie at $n\le19$, and exact Brox
+  divisibility retains none. Nothing is claimed beyond binary length $100$
+  or outside the coprime rank-three domain.
+
+- **Explicit negative rank-three continued-fraction collapse
+  (SDP-R15).** — *Computer-assisted proved for primitive negative rank-three
+  circuits, without a coprimality hypothesis in the analytic inequalities.*
+  Rhin's absolute
+  two-logarithm estimate and Brox's three-descent source bound first give
+  $u\le799$. For $u\ge64$, Legendre's theorem forces the reduced row onto
+  one of four lower continued-fraction families, and exact gap comparisons
+  exclude all four. Hence every such circuit has $u\le63$ and $n\le100$.
+
+- **Complete coprime signed rank-three exclusion (SDP-R16).** —
+  *Computer-assisted proved on the negative branch after the exact SDP-R15
+  reduction; the positive branch retains SDP-R8's imported hypotheses.*
+  SDP-R15 reduces the full negative problem to SDP-R14's exhaustive finite
+  certificate, while SDP-R8 forces at least $41$ positive descents. Thus no
+  coprime signed rank-three circuit exists under SDP-R8's positive-branch
+  hypotheses. In particular, the unique-tight negative three-transition
+  equation SDP-R13.5 has no new periodic solution.
+
+- **Maximal proper-block CRT and determinant-content reduction
+  (SDP-R17--SDP-R17a).** — *Proved for rooted negative rank-three quotient
+  circuits.* Two-transition composition pins the minimum quotient to one
+  odd class modulo $\mathcal N_{\mathrm{CRT}}^\Psi$ and leaves one exact
+  lift equation. On the branch
+  $\operatorname{coef}_{\mathrm R}^\Psi>0$ the lift is forced to zero, with
+  tied minima retained. After removing the common determinant/Mersenne
+  content, the three coefficients are pairwise coprime relative to the
+  reduced determinant; binary cancellation is asserted only modulo the
+  underlying prime.
+
+- **Flat semimodule core and gap-poset dictionary (SDP-R18).** — *Proved
+  for coprime fixed-clock legal bridges with $0<z<u$; obstruction evaluation
+  assumes $\lvert D\rvert>1$.* Legal bridges are exactly normalized
+  $\langle u,z\rangle$-semimodules, in reverse inclusion order, and the
+  CTF-R13 cell poset is exactly the numerical-semigroup gap poset. The SDP
+  boundary factors as
+  $(Y-1)[u]_Y[z]_Y\operatorname{Core}_{\mathrm{desc}}(L;Y)$, where the core
+  is flat with coefficients in $\{-1,0,1\}$, its two cyclotomic multiples
+  are $0/1$ residue transversals, and its support size is one plus unweighted
+  coarea. Its Knight-unit evaluation remains the same single closure
+  obstruction.
+
+- **Descent rank as generator number and exact rank distribution
+  (SDP-R18a).** — *Proved on the SDP-R18 coprime domain.* Descent rank is
+  the minimal generator number of the associated rank-one semimodule. The
+  exact rational-Narayana count is
+  $N_\delta=\delta^{-1}
+  \binom{u-1}{\delta-1}\binom{z-1}{\delta-1}$, with mean
+  $uz/(n-1)$ and the stated exact variance. At the Collatz slope the typical
+  rank is $0.2328573996\ldots n$ with order-$\sqrt n$ fluctuations, so
+  bounded-rank families are asymptotically atypical.
+
+- **Cyclic toric presentation and exact Collatz gauge (SDP-R18b).** —
+  *Proved for coprime descent data; the modular character assumes
+  $\lvert D\rvert>1$.*
+  The associated descent-exponent fractional ideal has a cyclic
+  $\delta$-generator presentation with determinant $X^z-Z^u$ and weighted
+  Hilbert numerator equal, up to sign and monomial normalization, to the
+  SDP descent boundary. Specialization at $(2,3/2)$ followed by the exact
+  dyadic column gauge gives the NDC-R10 transfer matrix with determinant
+  $D$ and cyclic cokernel of order $\lvert D\rvert$. Modulo
+  $\lvert D\rvert$, its null-source pairing vanishes exactly when the SDP
+  core evaluation does. Syzygy preserves $\delta$ and is not a descent; for
+  noncoprime rows, relating the retained difference-of-powers factors to IA
+  sheet data remains open.
 
 ### 1.3 AB minimax
 

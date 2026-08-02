@@ -76,7 +76,7 @@ further computation requires a separately stated structural question and
 scope.
 
 The universal arithmetic compression is now developed in
-[`signed-descent-unification`](../signed-descent-unification/). CTF remains
+[`signed-descent-polygon`](../signed-descent-polygon/). CTF remains
 the positive-$D$ module retaining proper cap truncations, class--cone
 alignment, coarea slack, and legal first-return geometry.
 

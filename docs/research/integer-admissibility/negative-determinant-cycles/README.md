@@ -63,7 +63,7 @@ cap-free residual language transfers to positive cycles, but no uniform
 high-descent theorem is currently proved.
 
 The subsequent
-[`signed-descent-unification`](../signed-descent-unification/) workspace
+[`signed-descent-polygon`](../signed-descent-polygon/) workspace
 proves that this descent source, the lifted-height character, the bridge
 character, and the Knight boundary are unit-equivalent coprime
 presentations. It also closes the full primitive negative height-zero branch;
