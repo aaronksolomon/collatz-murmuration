@@ -11,8 +11,9 @@ descent floor; exact open-ray balance, immediate ray rigidity, negative
 rank-three arithmetic and continued-fraction funnels, and complete coprime
 signed rank-three exclusion, conditional on SDP-R8's stated imports on the
 positive branch; exact coprime semimodule/gap-poset coordinates, flat core,
-rank distribution, and cyclic toric presentation; no classification of all
-signed cycles
+rank distribution, cyclic toric presentation, and cap-filling/generator-excess
+law; removable-filter antichains and the principal-cone path valuation; no
+classification of all signed cycles
 
 Governing work ledger:
 [`signed-descent-polygon-work.md`](./signed-descent-polygon-work.md)
@@ -71,7 +72,7 @@ are:
 Only SDP-S2, Proposition 31 is a logical external import in the new theorem
 chain. SDP-S3 is a verification source. SDP-S4–SDP-S5 establish ambient
 semimodule, path-counting, syzygy, and resolution precedents, but
-SDP-R18–SDP-R18b remain internally proved. In particular, the legal-bridge
+SDP-R18–SDP-R18c remain internally proved. In particular, the legal-bridge
 bijection, CTF gap-poset map, flat core and coarea identity, exact cyclic
 presentation, and Collatz/Knight gauge are project-specific. The exact
 claim-by-claim boundary and the translation
@@ -2814,6 +2815,920 @@ cyclic determinant therefore retains a difference-of-$d$th-powers factor.
 Identifying its extra factors with IA sheet data remains open. No scalar
 noncoprime extension of SDP-R18 is claimed.
 
+### SDP-R18c. Cap Filling And Generator-Excess Monotonicity
+
+**Status: Proved for every endpoint-displayed legal profile on a binary
+clock; the semimodule interpretation additionally uses the coprime
+SDP-R18 domain.**
+
+Let
+
+```math
+g_t=a_t+L_t-L_{t+1},
+\qquad
+\delta(L)=\#\{t:g_t>0\},
+```
+
+and define the generator excess
+
+```math
+\kappa(L)
+:=
+z-\delta(L)
+=
+\sum_t(g_t-1)_+.
+\tag{SDP-R18c.1}
+```
+
+For a proper cap deletion at height $1\le h\le H$, put
+
+```math
+e_t:=\mathbf1_{\{L_t\ge h\}},
+\qquad
+L':=\mathcal D_hL=L-e.
+```
+
+Call an exit of the cyclic superlevel $\{L\ge h\}$ **thick** when
+
+```math
+e_t=1,
+\qquad
+e_{t+1}=0,
+\qquad
+g_t\ge2,
+```
+
+and let $b_h(L)$ be the number of thick exits. Then
+
+```math
+\boxed{
+\delta(L')=\delta(L)+b_h(L),
+\qquad
+\kappa(L')=\kappa(L)-b_h(L).}
+\tag{SDP-R18c.2}
+```
+
+Equivalently, filling a legal cap ribbon never lowers the minimal generator
+number of the associated semimodule:
+
+```math
+\boxed{
+\mu_{\Gamma_{u,z}}(\Delta_{L'})
+\ge
+\mu_{\Gamma_{u,z}}(\Delta_L).}
+\tag{SDP-R18c.3}
+```
+
+Iterating positive-superlevel deletion until $L=0$, where
+$\delta(0)=z$, gives
+
+```math
+\boxed{
+\kappa(L)
+=
+\sum_{\text{successive cap deletions}}b_h.}
+\tag{SDP-R18c.4}
+```
+
+There is also a first-principles boundary formula. Let
+$\operatorname{rise}(L)$ count temporal edges with
+$L_{t+1}=L_t+1$, as in CTF-R15a, and put
+
+```math
+d_0(L)
+:=
+\#\{t:a_t=0,\ L_{t+1}<L_t\}.
+\tag{SDP-R18c.5}
+```
+
+Then
+
+```math
+\boxed{
+\delta(L)
+=
+z-\operatorname{rise}(L)+d_0(L),
+\qquad
+\kappa(L)
+=
+\operatorname{rise}(L)-d_0(L).}
+\tag{SDP-R18c.6}
+```
+
+Combining this with CTF-R15a gives
+
+```math
+\boxed{
+\delta(L)
+=
+\operatorname{slack}_{\mathrm{co}}(L)
+-
+\sum_{h=1}^{H-1}
+\left(
+\operatorname{comp}_{\mathrm{temp}}(h)-1
+\right)
++d_0(L).}
+\tag{SDP-R18c.7}
+```
+
+Thus high semimodule rank has an exact clock-level meaning: it counts
+unused one-edges, $z-\operatorname{rise}(L)$, together with strict drops on
+zero-edges. The CTF-R3 component budget controls the first boundary ledger
+but does not by itself control $d_0(L)$.
+
+**Proof.** Direct substitution gives
+
+```math
+g'_t=g_t-e_t+e_{t+1}.
+```
+
+At an entrance to one superlevel component, binary legality forces
+$a_t=1$, $L_t=h-1$, $L_{t+1}=h$, and hence $g_t=0$; deletion changes this
+gap to one. At an exit, $g_t\ge1$ and deletion changes it to $g_t-1$.
+The entrance and exit counts agree. Every unit exit therefore cancels one
+new positive entrance, while every thick exit leaves its old gap positive
+and contributes one net new support site. This proves the first identity in
+(SDP-R18c.2); the second follows from (SDP-R18c.1). SDP-R18a gives
+(SDP-R18c.3), and telescoping to the zero profile gives (SDP-R18c.4).
+
+On an edge with $a_t=1$, legality gives $g_t=0$ exactly when the profile
+rises; the other $z-\operatorname{rise}(L)$ one-edges have positive gap. On
+an edge with $a_t=0$, the gap is positive exactly at a strict drop. This
+proves (SDP-R18c.6). Substitution in CTF-R15a.3 proves
+(SDP-R18c.7). $\square$
+
+Cap descent is therefore height descent but generator ascent. It cannot
+serve as an induction that lowers $\delta$. In particular, the sharp open
+bound $\delta\le2$ says that a terminal full-scale atom must satisfy
+$\kappa\ge z-2$, concentrating almost all gap mass into at most two
+generators. For positive-cycle exclusion, the weaker cutoff
+$\delta\le40$ (equivalently $\kappa\ge z-40$) would already contradict
+SDP-R8.
+
+### SDP-R18d. Removable-Filter Antichains And Exact Generator Count
+
+**Status: Proved for every interval $M<L$ in the coprime SDP-R18 legal
+profile lattice. The modular neutrality statement additionally assumes
+$\lvert D\rvert>1$.**
+
+Put
+
+```math
+F_{L/M}:=I(L)\setminus I(M).
+\tag{SDP-R18d.1}
+```
+
+Then $F_{L/M}$ is a nonempty upper filter in the induced
+$\Gamma_{u,z}$-gap poset $I(L)$. Conversely, every nonempty upper filter
+$F\subseteq I(L)$ gives a unique legal $M<L$ by
+$I(M)=I(L)\setminus F$.
+
+Every such filter has the unique minimal generating antichain
+
+```math
+\operatorname{Min}_{\Gamma}(F)
+=
+\left\{
+x\in F:x-u\notin F,\ x-z\notin F
+\right\},
+```
+
+and
+
+```math
+F
+=
+\uparrow_{I(L)}\operatorname{Min}_{\Gamma}(F).
+\tag{SDP-R18d.2}
+```
+
+Define its filter-generator count by
+
+```math
+\operatorname{fgen}_L(M)
+:=
+\left|\operatorname{Min}_{\Gamma}(F_{L/M})\right|.
+\tag{SDP-R18d.3}
+```
+
+This is not the semimodule generator number
+$\mu_{\Gamma_{u,z}}(\Delta_L)$. It is nevertheless read from the two
+endpoint profiles in $O(u)$ time. Put
+
+```math
+R_t:=L_t-M_t,
+\qquad
+g_t^M:=a_t+M_t-M_{t+1},
+\qquad
+R_0=0.
+```
+
+Then
+
+```math
+\boxed{
+\operatorname{fgen}_L(M)
+=
+\#\left\{
+1\le t<u:
+R_t>0,
+\quad
+R_{t-1}=0\ \text{or}\ g_{t-1}^M>0
+\right\}.}
+\tag{SDP-R18d.4}
+```
+
+The corresponding minimal gap generator in column $t$ is
+$r_t+uM_t$, the image of the bottom removed cell $(t,M_t+1)$.
+
+For the canonical cap child
+
+```math
+M=L-\mathbf1_{\{L\ge h\}},
+```
+
+formula (SDP-R18d.4) becomes
+
+```math
+\boxed{
+\operatorname{fgen}_L(M)
+=
+\#\left\{
+1\le t<u:
+L_t\ge h,
+\quad
+L_{t-1}<h\ \text{or}\ g_{t-1}^L>0
+\right\}.}
+\tag{SDP-R18d.5}
+```
+
+Thus a cap ribbon need not be principal and can have several filter
+generators, even inside one temporal component.
+
+For any removable filter define
+
+```math
+G_F(Y):=\sum_{x\in F}Y^x.
+```
+
+SDP-R18 gives the exact valuation difference
+
+```math
+C_L(Y)-C_M(Y)=(Y-1)G_F(Y).
+\tag{SDP-R18d.6}
+```
+
+Since $\gamma^{-1}-1$ is a unit modulo $\lvert D\rvert$,
+
+```math
+\boxed{
+C_L(\gamma^{-1})\equiv C_M(\gamma^{-1})\pmod{\lvert D\rvert}
+\iff
+G_F(\gamma^{-1})=0\pmod{\lvert D\rvert}.}
+\tag{SDP-R18d.7}
+```
+
+Equivalently, $L$ and $M$ have the same obstruction class after their source
+classes are homogenized to one fixed common height. Their unhomogenized
+native-height representatives can differ by a power-of-two unit. In
+particular, because those powers are units, if $L$ is obstruction zero then
+$M$ is obstruction zero exactly when the removed upper filter is neutral.
+
+Principal filters are the upsets
+
+```math
+F[c]
+:=
+\left\{x\in I(L):x-c\in\Gamma_{u,z}\right\},
+\qquad c\in I(L).
+```
+
+More generally, every $k$-generated filter is the union of the principal
+filters generated by its unique $k$-element minimal antichain. Hence
+
+```math
+\mathcal F_{\le1}(L)
+\subseteq
+\mathcal F_{\le2}(L)
+\subseteq\cdots\subseteq
+\mathcal F_{\mathrm{all}}(L)
+\tag{SDP-R18d.8}
+```
+
+is the literal nested filter hierarchy. Canonical caps are a separate
+geometric family that overlaps these strata rather than preceding them by
+inclusion.
+
+**Proof.** SDP-R18 identifies legal ideals with down-sets in the numerical
+semigroup gap poset. The difference of nested down-sets is an upper filter,
+and deleting any upper filter leaves a down-set, proving the first
+correspondence. Every finite upper filter is the upset of its unique set of
+minimal elements. If a nonminimal $x\in F$ has
+$x-y\in\Gamma_{u,z}$ for some $y\in F$, a first step in an expression of
+$x-y$ by $u$ and $z$ shows that either $x-u$ or $x-z$ is still a gap in
+$F$. This proves (SDP-R18d.2).
+
+In column $t$, the removed cells have heights
+$M_t+1,\ldots,L_t$, so only $(t,M_t+1)$ can be minimal. Its slanted
+predecessor, for $t\ge2$, is also removed exactly when $R_{t-1}>0$ and
+$g_{t-1}^M=0$; column $t=1$ has no such predecessor and is handled by
+$R_0=0$. This proves (SDP-R18d.4), and substitution of the cap child gives
+(SDP-R18d.5). Equations (SDP-R18d.6)--(SDP-R18d.7) are the SDP-R18
+polynomial valuation evaluated at the Knight unit. The unique
+minimal-antichain representation gives (SDP-R18d.8). $\square$
+
+Formula (SDP-R18d.4) computes the generator count once a child $M$ is
+known; it does not find a neutral child in $O(u)$. Enumerating neutral
+upper filters can still be exponential. High
+$\mu_{\Gamma_{u,z}}(\Delta_L)$ counts exterior semimodule corners, whereas
+$\operatorname{fgen}_L(M)$ counts interior corners of a chosen removable
+filter. Converting the former into a neutral instance of the latter is the
+remaining full-scale obstruction problem.
+
+### SDP-R18e. Principal-Cone Path Valuation
+
+**Status: Proved for every nonempty upper filter in a coprime SDP-R18 gap
+ideal. The modular token form additionally assumes $\lvert D\rvert>1$.
+When $u=1$ or $z=1$, the gap poset and statement are vacuous.**
+
+Assume $u,z\ge2$. Every gap of
+$\Gamma_{u,z}=\langle u,z\rangle$ has unique Frobenius coordinates
+
+```math
+\Phi(a,b):=uz-au-bz,
+\qquad
+1\le a<z,
+\quad
+1\le b<u,
+\quad
+au+bz<uz.
+\tag{SDP-R18e.1}
+```
+
+In these coordinates the gap order is reverse product order:
+
+```math
+\Phi(a,b)\preceq_\Gamma\Phi(c,d)
+\iff
+a\ge c
+\quad\text{and}\quad
+b\ge d.
+\tag{SDP-R18e.2}
+```
+
+Consequently every finite nonempty family of gaps has the unique join
+
+```math
+\boxed{
+\bigvee_i\Phi(a_i,b_i)
+=
+\Phi\left(\min_i a_i,\min_i b_i\right).}
+\tag{SDP-R18e.3}
+```
+
+Let $I:=I(L)$ and, for $c\in I$, write
+
+```math
+U_I(c):=\{x\in I:c\preceq_\Gamma x\},
+\qquad
+P_{I,c}(Y):=\sum_{x\in U_I(c)}Y^x.
+```
+
+For every nonempty $S\subseteq I$,
+
+```math
+\boxed{
+\bigcap_{c\in S}U_I(c)
+=
+\begin{cases}
+U_I(\bigvee S),&\bigvee S\in I,\\
+\varnothing,&\bigvee S\notin I.
+\end{cases}}
+\tag{SDP-R18e.4}
+```
+
+Now let $F\subseteq I$ have irredundant minimal antichain
+$\{c_1,\ldots,c_k\}$. Order its Frobenius coordinates so that
+
+```math
+a_1<a_2<\cdots<a_k,
+\qquad
+b_1>b_2>\cdots>b_k.
+\tag{SDP-R18e.5}
+```
+
+For $i<\ell<j$ one has
+
+```math
+U_I(c_i)\cap U_I(c_j)
+\subseteq
+U_I(c_\ell).
+\tag{SDP-R18e.6}
+```
+
+Hence the full filter polynomial collapses to the path valuation
+
+```math
+\boxed{
+G_F(Y)
+=
+\sum_{i=1}^k P_{I,c_i}(Y)
+-
+\sum_{i=1}^{k-1}
+P_{I,c_i\vee c_{i+1}}(Y),}
+\tag{SDP-R18e.7}
+```
+
+where a join term is defined to be zero when
+$c_i\vee c_{i+1}\notin I$. Every nonzero overlap term is therefore itself
+one principal-cone polynomial. Formula (SDP-R18e.7) has at most $2k-1$
+terms, in place of the $2^k-1$ terms of unrestricted inclusion--exclusion.
+
+Define the principal-cone token
+
+```math
+\tau_{L,D}(c)
+:=
+P_{I,c}(\gamma^{-1})\pmod{\lvert D\rvert},
+```
+
+again setting a missing join token to zero. Then the exact neutral-filter
+test is
+
+```math
+\boxed{
+F\text{ is neutral}
+\iff
+\sum_{i=1}^k\tau_{L,D}(c_i)
+-
+\sum_{i=1}^{k-1}\tau_{L,D}(c_i\vee c_{i+1})
+\equiv0\pmod{\lvert D\rvert}.}
+\tag{SDP-R18e.8}
+```
+
+For $k=1$ this is a zero principal token. For $k=2$ it is either a pure
+two-token cancellation when the cones are disjoint in $I$, or a
+three-token fork
+
+```math
+\tau_{L,D}(c_1)+\tau_{L,D}(c_2)
+-\tau_{L,D}(c_1\vee c_2)=0
+```
+
+when they overlap. Thus arbitrary filter rank is organized by a linear
+ordered path of principal tokens and adjacent joins; higher local
+intersection complexes carry no additional valuation terms.
+
+**Proof.** For a gap $g$, choose the unique $1\le b<u$ for which $g+bz$
+is divisible by $u$. Writing $g+bz=mu$, gapness gives $1\le m<z$, and
+$a=z-m$ gives (SDP-R18e.1). Two such representations cannot differ because
+the only relation between $u$ and $z$ changes the two coefficients by
+$z$ and $u$, outside the displayed ranges. Conversely, if a displayed
+positive $\Phi(a,b)$ lay in $\Gamma_{u,z}$, say
+$\Phi(a,b)=Au+Bz$, reduction of
+
+```math
+uz=(a+A)u+(b+B)z
+```
+
+modulo $u$ would force $b+B$ to be a positive multiple of $u$, making the
+right side strictly larger than $uz$. Thus every displayed positive value is
+a gap. Comparing differences proves (SDP-R18e.2), and coordinatewise minima
+prove (SDP-R18e.3).
+
+If a common upper bound of $S$ lies in the down-set $I$, then the least
+common upper bound $\bigvee S$ also lies in $I$; this proves
+(SDP-R18e.4). Incomparability of the minimal generators forces the reverse
+ordering of the $b_i$ in (SDP-R18e.5). For $i<\ell<j$,
+
+```math
+c_i\vee c_j=\Phi(a_i,b_j)
+```
+
+lies above $c_\ell$, which proves (SDP-R18e.6). At any $x\in F$, the set
+of indices $i$ with $x\in U_I(c_i)$ is therefore a consecutive interval.
+If that interval has length $m$, the right side of (SDP-R18e.7) counts $x$
+as $m-(m-1)=1$. This proves the polynomial identity. Evaluation at the
+Knight unit and SDP-R18d.7 prove (SDP-R18e.8). $\square$
+
+For completeness, the full nerve formula is
+
+```math
+G_F(Y)
+=
+\sum_{\substack{
+\varnothing\ne S\subseteq\{1,\ldots,k\}\\
+\bigvee_{i\in S}c_i\in I}}
+(-1)^{|S|+1}
+P_{I,\bigvee_{i\in S}c_i}(Y).
+```
+
+Its nonempty faces are
+
+```math
+\left\{
+\varnothing\ne S\subseteq\{1,\ldots,k\}:
+\bigvee_{i\in S}c_i\in I
+\right\},
+```
+
+but (SDP-R18e.7) shows that its nonadjacent and higher-face contributions
+cancel identically. This is the exact boundary-polynomial lens for general
+filter rank. It linearizes the character of a chosen filter; it does not
+prove that high exterior semimodule rank forces a neutral path.
+
+### SDP-R18f. Positive Frobenius Lift, No-Wrap Certificate, And Seam Gate
+
+**Status: Proved for every nonempty upper filter in a coprime SDP-R18 gap
+ideal with $u,z\ge2$ and $D=2^n-3^u>1$. The normalized root-jump
+interpretation additionally assumes the displayed CTF source orientation;
+identification with an endpoint state difference assumes positive integral
+endpoint repayments.**
+
+Put $q:=\gamma^{-1}\pmod D$. For a gap in the Frobenius coordinates of
+SDP-R18e, define the theorem-local positive weight
+
+```math
+\operatorname{wt}_{+}(\Phi(a,b))
+:=
+2^{u+a-b}3^b,
+\qquad
+W_{+}(F)
+:=
+\sum_{x\in F}\operatorname{wt}_{+}(x).
+\tag{SDP-R18f.1}
+```
+
+Then every gap satisfies the exact congruence
+
+```math
+\boxed{
+2^nq^{\Phi(a,b)}
+\equiv
+\operatorname{wt}_{+}(\Phi(a,b))
+\pmod D.}
+\tag{SDP-R18f.2}
+```
+
+Since $2^n$ is a unit modulo the odd integer $D$, every nonempty upper
+filter obeys
+
+```math
+\boxed{
+F\text{ is neutral}
+\iff
+D\mid W_{+}(F).}
+\tag{SDP-R18f.3}
+```
+
+This is a positive-integer lift of the boundary-polynomial token path. It
+does not require a zero parent, properness of $F$, or integral endpoints.
+
+For a temporal cell $(t,h)$, let $U_t:=\lfloor tz/u\rfloor$. Its Frobenius
+coordinates and positive weight are
+
+```math
+(a,b)
+=
+(U_t-h+1,u-t),
+\qquad
+\operatorname{wt}_{+}(t,h)
+=
+2^{t+U_t-h+1}3^{u-t}.
+\tag{SDP-R18f.4}
+```
+
+Suppose $M<L$, put $F=I(L)\setminus I(M)$, choose a common homogenizing
+height $H$, and orient the source difference as
+
+```math
+q_F:=v^{[H]}(M)-v^{[H]}(L).
+```
+
+Then the CTF character has the exact positive lift
+
+```math
+\boxed{
+\operatorname{Char}_a(q_F)
+=
+\frac{2^{H-1}}3W_{+}(F).}
+\tag{SDP-R18f.5}
+```
+
+Every weight in (SDP-R18f.1) is divisible by $12$, while
+$\gcd(D,12)=1$. Hence a neutral $F$ has the positive integral algebraic
+root jump
+
+```math
+\Delta_F^x
+:=
+\frac{W_{+}(F)}{6D}
+\in\mathbb Z_{>0},
+\qquad
+\left(A^{-1}q_F\right)_0
+=
+2^H\Delta_F^x.
+\tag{SDP-R18f.6}
+```
+
+If $L$ and $M$ carry positive integral dense repayments, division by the
+common root scale gives
+
+```math
+\boxed{
+x_0(M)-x_0(L)=\Delta_F^x>0.}
+\tag{SDP-R18f.7}
+```
+
+There are two exact no-wrap forms. First define
+
+```math
+P_F
+:=
+\min_{\Phi(a,b)\in F}(u+a-b),
+\qquad
+Q_F
+:=
+\min_{\Phi(a,b)\in F}b,
+```
+
+and
+
+```math
+W_{+,\mathrm{prim}}(F)
+:=
+\frac{W_{+}(F)}{2^{P_F}3^{Q_F}}.
+```
+
+Then
+
+```math
+F\text{ is neutral}
+\iff
+D\mid W_{+,\mathrm{prim}}(F),
+\tag{SDP-R18f.8}
+```
+
+so $W_{+,\mathrm{prim}}(F)<D$ certifies nonneutrality. Moreover,
+
+```math
+2^{P_F-1}3^{Q_F-1}\mid\Delta_F^x.
+\tag{SDP-R18f.9}
+```
+
+Second, for the whole nonempty ideal $I=I(L)$, put
+
+```math
+w_{\min}(I)
+:=
+\min_{c\in\operatorname{Min}_{\Gamma}(I)}
+\operatorname{wt}_{+}(c).
+```
+
+The exact largest mass of a proper upper filter is
+
+```math
+\boxed{
+\max_{\substack{F\subsetneq I\\F\text{ upper}}}W_{+}(F)
+=
+W_{+}(I)-w_{\min}(I).}
+\tag{SDP-R18f.10}
+```
+
+Consequently,
+
+```math
+\boxed{
+W_{+}(I)-w_{\min}(I)<D
+\Longrightarrow
+I\text{ has no proper neutral upper filter}.}
+\tag{SDP-R18f.11}
+```
+
+This criterion is compatible with a full-zero parent. Indeed,
+$C_0(q)=1$, so $C_L(q)=0$ implies
+
+```math
+(q-1)G_I(q)=-1.
+```
+
+Thus the entire ideal is nonneutral; every nonempty neutral filter of a
+full-zero parent would already be proper.
+
+The positive lift also gives a uniform geometric envelope. For a principal
+cone generated by $\Phi(a,b)$, its ambient rectangle has exact weight
+
+```math
+E(a,b)
+:=
+3\,2^{u+1-b}(2^a-1)(3^b-2^b).
+\tag{SDP-R18f.12}
+```
+
+If the irredundant generators of $F$ are ordered as in (SDP-R18e.5), put
+
+```math
+E_{\mathrm{path}}(F)
+:=
+\sum_{i=1}^kE(a_i,b_i)
+-
+\sum_{i=1}^{k-1}E(a_i,b_{i+1}).
+\tag{SDP-R18f.13}
+```
+
+Then
+
+```math
+W_{+}(F)\le E_{\mathrm{path}}(F).
+\tag{SDP-R18f.14}
+```
+
+Let
+
+```math
+s:=u-b_1,
+\qquad
+g:=3\cdot2^{s+1}.
+```
+
+Both $W_{+}(F)$ and $E_{\mathrm{path}}(F)$ are divisible by $g$, and
+$\gcd(g,D)=1$. Therefore
+
+```math
+\frac{E_{\mathrm{path}}(F)}g<D
+\Longrightarrow
+F\text{ is nonneutral}.
+\tag{SDP-R18f.15}
+```
+
+Finally set $\varepsilon:=n-u\log_2 3$. If $F$ is neutral, then its first
+generator and normalized root jump obey the two-sided seam gate
+
+```math
+a_1<\frac{sz}{u},
+\qquad
+\boxed{
+2^s3^{Q_F-1}
+\le
+\Delta_F^x
+<
+\frac{k2^\varepsilon}{2^\varepsilon-1}
+=
+\frac{k2^n}{D}.}
+\tag{SDP-R18f.16}
+```
+
+In particular,
+
+```math
+2^s3^{Q_F-1}D<k2^n,
+\qquad
+s+(Q_F-1)\log_2 3
+<
+\varepsilon
++
+\log_2\!\left(\frac{k}{2^\varepsilon-1}\right).
+\tag{SDP-R18f.17}
+```
+
+Thus a low-generator full-$D$ neutral path must begin near the canonical
+root and also reach close to the terminal seam. As a separate necessary
+prefilter, some generator satisfies
+
+```math
+a_i b_i\operatorname{wt}_{+}(c_i)\ge\frac{D}{k}.
+\tag{SDP-R18f.18}
+```
+
+**Proof.** From $\gamma^u=2$, $\gamma^n=3$, and
+$\gamma^z=3/2$ modulo $D$,
+
+```math
+2^nq^{uz-au-bz}
+=
+2^{u+a-b}3^b,
+```
+
+which proves (SDP-R18f.2)--(SDP-R18f.3). Substituting the temporal
+coordinates gives (SDP-R18f.4). Summing the CTF-R13a cell characters at
+common height proves (SDP-R18f.5), and the character identity
+$\operatorname{Char}_a(Ax)=Dx_0$ gives (SDP-R18f.6)--(SDP-R18f.7).
+Coprimality of $D$ with $6$ proves (SDP-R18f.8)--(SDP-R18f.9).
+
+If $F\subsetneq I$ is upper, its nonempty complementary down-set contains
+a global minimal element of $I$. Hence its complementary weight is at least
+$w_{\min}(I)$. Conversely, deleting all of $I$ except a least-weight
+minimal element is an upper filter. This proves (SDP-R18f.10)--
+(SDP-R18f.11).
+
+Summing the weights over the full Frobenius rectangle
+$1\le c\le a$, $1\le d\le b$ gives (SDP-R18f.12). The adjacent-join path
+identity of SDP-R18e applied to these rectangles proves
+(SDP-R18f.13)--(SDP-R18f.14). The common factor $g$ gives
+(SDP-R18f.15). Gap positivity gives $a_1u<sz$. Every generator cone has at
+most $a_ib_i$ cells, each of weight at most its generator's weight, proving
+(SDP-R18f.18). Finally, $D>0$ implies
+$\log_2(3/2)<z/u$; hence every ambient principal rectangle has weight
+strictly below $6\cdot2^n$. Thus
+$W_{+}(F)<6k2^n$. Combining this with (SDP-R18f.6),
+$P_F\ge s+1$, and (SDP-R18f.9) proves (SDP-R18f.16)--
+(SDP-R18f.17). $\square$
+
+SDP-R18f turns modular token cancellation into a positive weighted path
+that must hit an exact multiple of $D$. It supplies exact nonexistence and
+localization tests for a proposed filter. It does not prove that a high-rank
+full-zero ideal contains any neutral filter: at $L=0$, the ideal is empty
+while exterior semimodule rank is already $z$, so rank alone cannot force
+positive filter mass. Even positive area and high rank do not suffice
+without the full-zero arithmetic. For every $u\ge8$, set
+
+```math
+z=u-1,
+\qquad
+n=2u-1,
+\qquad
+L_2=L_3=L_4=1
+```
+
+and set every other $L_t$ to zero. This is a legal coprime height-one ideal
+with
+
+```math
+|I(L)|=3,
+\qquad
+\mu_{\Gamma_{u,u-1}}(\Delta_L)=u-2,
+```
+
+but its three cell weights are
+
+```math
+72\cdot3^{u-4},
+\qquad
+96\cdot3^{u-4},
+\qquad
+128\cdot3^{u-4}.
+```
+
+Therefore
+
+```math
+\max_{\substack{F\subsetneq I(L)\\F\text{ upper}}}W_{+}(F)
+=
+224\cdot3^{u-4}
+<
+2^{2u-1}-3^u
+=
+D,
+\tag{SDP-R18f.19}
+```
+
+where the strict inequality holds at $u=8$ and is preserved because its
+left comparison term grows by $3$ while $2^{2u-1}$ grows by $4$. For
+$u\ge43$ these are explicit rank-at-least-$41$ no-wrap ideals. They are not
+asserted to be full obstruction zero. Thus the target theorem must use the
+full-$D$ circuit equation to exclude this sparse geometry or force extra
+mass; geometry-only exposure is false.
+
+The full-zero equation does supply one exact arithmetic entry point. Let
+$[\,\cdot\,]_D$ denote the least nonnegative residue and define the nonzero
+row constant
+
+```math
+R_{u,z}^{+}
+:=
+\left[-2^n(q-1)^{-1}\right]_D.
+\tag{SDP-R18f.20}
+```
+
+If $C_L(q)=0$, then $(q-1)G_I(q)=-1$ and (SDP-R18f.2) give
+
+```math
+W_{+}(I)\equiv R_{u,z}^{+}\pmod D.
+```
+
+Consequently, if this full-zero ideal is also no-wrap, then every global
+minimal gap $m\in\operatorname{Min}_{\Gamma}(I)$ obeys the exact
+least-residue pin
+
+```math
+\boxed{
+W_{+}(I)-\operatorname{wt}_{+}(m)
+=
+\left[
+R_{u,z}^{+}-\operatorname{wt}_{+}(m)
+\right]_D.}
+\tag{SDP-R18f.21}
+```
+
+Indeed, the left side lies in $[0,D)$ by (SDP-R18f.11) and has the displayed
+residue. Since the whole-ideal deletion is also nonneutral, every full-zero
+no-wrap ideal is automatically an inclusion-minimal nonzero full-$D$ zero
+atom. Thus the least-effort obstruction question is no longer geometric:
+one must rule out simultaneous full-$D$ least-residue pins of
+(SDP-R18f.21) in the cycle-facing high-rank domain. If no-wrap is excluded,
+the remaining problem is the distinct skip-multiple question of forcing one
+ordered upper-filter path to land on a multiple of $D$.
+
 ## Consequences And Open Boundary
 
 For primitive coprime signed data with $\lvert D\rvert>1$ and $\delta\ge1$,
@@ -2842,6 +3757,10 @@ number, the CTF lattice is their gap-ideal lattice, the flat-core support
 size minus one records coarea, and the contracted quotient circuit is their
 associated reflected descent-ideal presentation in the Collatz gauge. This
 organizes every rank without adding an independent scalar obstruction.
+SDP-R18c further shows that cap filling weakly increases generator number;
+rank is therefore a structural complexity coordinate but not a descent
+parameter. Its complementary excess $\kappa=z-\delta$ is the exact number
+of thick-exit events consumed by the cap filtration.
 
 SDP-R15--SDP-R16 close the first unresolved sparse periodic case: coprime
 rank three is absent on the negative branch and, under SDP-R8's stated
@@ -2852,14 +3771,16 @@ imports, on the positive branch. The following remain open:
    ribbon;
 2. the CTF-C2 atomic bound: whether a cap-primitive positive profile
    satisfying the CTF-R2 pins, CTF-R3 closure, and canonical budget must
-   have generator number at most two;
+   have generator number at most two; for positive-cycle exclusion alone,
+   it would suffice to prove generator number at most $40$ for an
+   inclusion-minimal nonzero full-modulus obstruction-zero ideal;
 3. the uniform tight-ray return theorem as a dynamical statement, although
    its coprime rank-three periodic application is now closed;
 4. a general-rank prime-power theorem for the structured flat phase
    cancellation in $\operatorname{Core}_{\mathrm{desc}}(L;\gamma)$;
    SDP-R17a's pairwise content conclusion is special to three terms;
-5. promotion of an arithmetic vanishing subrelation to a legal semimodule
-   ribbon filling; and
+5. promotion of the full-$D$ positive-circuit arithmetic to a nonempty
+   proper zero principal-cone path, with a cap ribbon as a special case; and
 6. the finite noncoprime rank-three front and transport of SDP-R3 from the
    scalar coprime Knight unit to a sheet-semimodule ring retaining the extra
    cyclotomic factors.
@@ -2893,3 +3814,7 @@ has an internal proof and does not logically import the cited paper.
 | SDP-R18 | SDP-R3, CTF-R13--CTF-R13b, IA-R2.27, and the local Apéry/gap-poset construction for $\langle u,z\rangle$; SDP-S4, §2–§5 is ambient comparison |
 | SDP-R18a | SDP-R18, CRF-R6--CRF-R6a, cyclic composition counting, and indicator moments; SDP-S4, Theorems 3.6–3.7 gives exact external agreement under $(\alpha,\beta,r)=(z,u,\delta-1)$ |
 | SDP-R18b | SDP-R3, NDC-R10, IA-R1.0, and the local cyclic monomial-ideal presentation over $k[X,Z]$; SDP-S5, §4 and Theorem 4.1 is ambient resolution comparison |
+| SDP-R18c | SDP-R18a, the binary legal-gap update under CTF-R13b cap deletion, and CTF-R15a's rise/component identity |
+| SDP-R18d | SDP-R18's gap-poset dictionary, CTF-R13a legal covers, and the local upper-filter antichain calculation; no external import |
+| SDP-R18e | SDP-R18d, the local Frobenius-coordinate join law for the two-generator gap poset, and polynomial valuation; no external import |
+| SDP-R18f | CTF-R13a, SDP-R18d--SDP-R18e, and the local positive Frobenius-weight calculation; no external import |

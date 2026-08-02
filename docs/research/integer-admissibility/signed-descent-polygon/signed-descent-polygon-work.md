@@ -431,3 +431,440 @@ Only Siefken's Proposition 31 is a logical literature import in this ledger's
 new theorem chain. Simons--de Weger is a verification source, and the two
 semimodule papers are exact ambient comparisons. The internal proof status of
 SDP-R18–SDP-R18b is unchanged.
+
+## Entry 9: General-Rank Full-Scale Obstruction Round
+
+**Status: completed 2026-08-01 with SDP-R18c proved and the full-modulus
+minimal-atom target isolated; no canonical strategy reconciliation
+performed.**
+
+The round began from the sharp proposed bound
+
+```math
+\mu_{\Gamma_{u,z}}(\Delta_L)\le2
+```
+
+for a cap-primitive positive profile satisfying the full CTF-R2 pins,
+CTF-R3 closure identity, and canonical budget. Predicate reconstruction
+showed that on the actual coprime positive-$D$ branch the central search
+condition is full obstruction zero. Positive Green geometry supplies the
+positive integral response, after which the displayed CTF pins and budgets
+are circuit consequences. A falsification search that omits full-$D$ zero
+therefore tests only a stronger surrogate.
+
+### 9.1 Minimal atoms and the sufficient cutoff
+
+CTF-R13b strengthens cap-primitivity by allowing an inclusion-minimal
+nonzero full-$D$ zero ideal $L_*$, for which every strict legal subprofile is
+nonzero. Under SDP-R18, if $M<L$ and
+$F=I(L)\setminus I(M)$ is the removed upper filter, then
+
+```math
+C_L(Y)-C_M(Y)
+=
+(Y-1)\sum_{g\in F}Y^g.
+```
+
+Consequently, for a full-$D$ zero parent,
+
+```math
+M\text{ is full-$D$ zero}
+\iff
+\sum_{g\in F}\gamma^{-g}=0\pmod D.
+```
+
+The strongest proof-economical target is therefore:
+
+> If an inclusion-minimal nonzero full-$D$ obstruction-zero legal ideal has
+> at least $41$ semimodule generators, then it contains a nonempty proper
+> neutral removable upper filter, a contradiction.
+
+Equivalently, it suffices to prove
+$\mu_{\Gamma_{u,z}}(\Delta_{L_*})\le40$, since SDP-R8 forces
+$\delta\ge41$ on the hypothetical positive-cycle branch. The sharp
+$\mu\le2$ classification remains open and would be stronger than exclusion
+requires.
+
+### 9.2 Cap filling and the first-principles meaning of high rank
+
+The exact new theorem SDP-R18c puts
+
+```math
+\kappa(L)
+:=
+z-\delta(L)
+=
+\sum_t(g_t-1)_+.
+```
+
+If a superlevel cap is deleted from $L$, producing $L'$, and $b_h(L)$ is
+the number of exits of that superlevel with $g_t\ge2$, then
+
+```math
+\delta(L')=\delta(L)+b_h(L),
+\qquad
+\kappa(L')=\kappa(L)-b_h(L).
+```
+
+Thus cap filling never lowers semimodule generator number. Iterating the
+cap filtration to the zero profile shows that $\kappa$ is exactly the total
+number of thick-exit events consumed by that filtration. Height descent is
+generator ascent, so ordinary cap induction cannot be a rank descent.
+
+There is also an exact clock formula. With
+
+```math
+d_0(L)
+:=
+\#\{t:a_t=0,\ L_{t+1}<L_t\},
+```
+
+one has
+
+```math
+\delta(L)
+=
+z-\operatorname{rise}(L)+d_0(L),
+\qquad
+\kappa(L)
+=
+\operatorname{rise}(L)-d_0(L).
+```
+
+Combining CTF-R15a gives
+
+```math
+\delta(L)
+=
+\operatorname{slack}_{\mathrm{co}}(L)
+-
+\sum_{h=1}^{H-1}
+\left(\operatorname{comp}_{\mathrm{temp}}(h)-1\right)
++d_0(L).
+```
+
+High rank therefore means unused mechanical one-edges together with strict
+drops on zero-edges. Existing component-budget mechanics control the rise
+and superlevel-component ledger but do not control $d_0(L)$; this is the
+precise geometric fracture behind the failure of a direct R3 rank bound.
+
+### 9.3 Algebraic lens audit
+
+The semimodule category is the useful organizing space, but its intrinsic
+rank-one algebra does not itself force low generator number:
+
+1. every nonzero monomial ideal is torsion-free of module rank one and hence
+   intrinsically indecomposable, for all $\delta$;
+2. SDP-R18b has Smith form
+   $\operatorname{diag}(1,\ldots,1,D)$, so every proper determinantal divisor
+   is one and no extra matrix rank drop appears at high $\delta$; and
+3. semimodule syzygy preserves $\delta$.
+
+The viable algebra is therefore relative and ordered: it must recognize a
+removable upper filter or ribbon, preserve its legal-poset placement, and
+retain the complete determinant modulus and positive lift. Plain cyclic
+zero-sum theory, isolated prime factors, and abstract module
+indecomposability forget precisely that structure.
+
+### 9.4 Falsification controls and surviving boundary
+
+CTF-E20 audits all $277$ frozen inclusion-minimal projected zeros from
+CTF-E16. Their ranks range from three through eleven, and every one of their
+$684$ shortest defect sources is below the projected modulus and equals the
+exact complement-predicted least residue. A separate exact one-cell run on
+$(197,123,74;5)$ finds $18$ projected atoms of ranks $73$--$74$.
+
+CTF-R19b upgrades the latter pattern to a theorem: the family
+
+```math
+(n,u,z;q)
+=
+(32m+5,20m+3,12m+2;5)
+```
+
+has $3m$ area-one inclusion-minimal projected-zero,
+projected-cap-primitive atoms of ranks $12m+1$ or $12m+2$. Hence no
+prime-local combination of minimality, cap-primitivity, and exact
+shortest-source pinning can bound generator rank.
+
+The surviving fracture is now narrow: promote a **full-modulus** arithmetic
+cancellation inside a high-rank atom to a nonempty proper upward-closed gap
+filter while preserving the positive integral lift. CTF-R19 token labels may
+be useful only after such an alignment theorem; a cap ribbon is desirable
+but an arbitrary removable upper filter already suffices.
+
+The durable computation summaries are
+[`ctf_projected_atom_rank_20260801_summary.md`](../../../../working_data/cap_tower_first_return/ctf_projected_atom_rank_20260801_summary.md)
+and
+[`ctf_projected_single_cell_20260801_summary.md`](../../../../working_data/cap_tower_first_return/ctf_projected_single_cell_20260801_summary.md).
+No new external literature was used in this round, so the folder-local
+[`sources.md`](./sources.md) requires no new record.
+
+No directions epoch, debt matrix, state packet, TODO, README, or broader
+navigation document was updated.
+
+## Entry 10: Removable-Filter Paths And Projected General-Rank Census
+
+**Status: completed 2026-08-01 with SDP-R18d--SDP-R18e proved and CTF-E21
+recorded; the full-$D$ neutral-path existence theorem remains open; no
+canonical strategy reconciliation performed.**
+
+### 10.1 The two ranks live on opposite boundaries
+
+For $M<L$, the removed gap set
+
+```math
+F_{L/M}=I(L)\setminus I(M)
+```
+
+is an upper filter. SDP-R18d proves that its unique minimal antichain has
+size
+
+```math
+\operatorname{fgen}_L(M)
+=
+\#\left\{
+1\le t<u:
+L_t-M_t>0,
+\quad
+L_{t-1}-M_{t-1}=0\ \text{or}\ g_{t-1}^M>0
+\right\}.
+```
+
+This is distinct from
+$\mu_{\Gamma_{u,z}}(\Delta_L)=\delta(L)$. The latter counts exterior
+semimodule corners of the parent; the former counts interior corners of a
+chosen removable filter. A cap ribbon may have several filter generators,
+so caps and principal filters are overlapping rather than nested families.
+
+At one fixed common homogenizing height, or equivalently for the normalized
+$C_L$ valuation,
+
+```math
+C_L(\gamma^{-1})=C_M(\gamma^{-1})
+\iff
+G_{F_{L/M}}(\gamma^{-1})=0
+\pmod{\lvert D\rvert}.
+```
+
+Native-height representatives can differ by a power-of-two unit; the
+zero-class corollary is unchanged.
+
+### 10.2 Frobenius joins collapse general filter rank to a path
+
+SDP-R18e supplies the larger organizing force. Every gap has unique
+coordinates
+
+```math
+\Phi(a,b)=uz-au-bz,
+```
+
+and the gap order is reverse product order. Finite joins are coordinatewise
+minima. Inside a legal ideal, every intersection of principal upper cones is
+therefore either empty or principal.
+
+If $c_1,\ldots,c_k$ are the ordered minimal generators of a filter, their
+coordinates run in opposite directions. Nonadjacent overlaps are contained
+in every intervening cone, so inclusion--exclusion collapses exactly to
+
+```math
+G_F(Y)
+=
+\sum_{i=1}^kP_{I,c_i}(Y)
+-
+\sum_{i=1}^{k-1}P_{I,c_i\vee c_{i+1}}(Y).
+```
+
+Thus a $k$-generated neutral filter is a zero path of at most $2k-1$
+principal-cone tokens. The full nerve is present as a formal cover, but all
+nonadjacent and higher-face valuation terms cancel. This converts the
+boundary-polynomial lens from a rank-three local complex into a uniform
+all-rank path identity.
+
+The theorem does not assert existence. The open problem is now precisely to
+turn high exterior rank plus the full-$D$ positive circuit constraints into
+one nonempty proper zero token path.
+
+### 10.3 Exact projected calibration
+
+The cap-to-filter analyzer exhausts $75{,}793$ projected-zero profiles on
+thirteen frozen proper-divisor panels. After cap priority, every non-atom has
+exact filter-generator minimum at most six:
+
+```math
+\{1:26412,\ 2:9761,\ 3:3395,\ 4:268,\ 5:45,\ 6:8\}.
+```
+
+Adding the CTF-R15 whole-component stage absorbs $19{,}217$ profiles and
+leaves $k=2$ as the modal residual class. Exhaustive enumeration of all
+$3{,}301{,}583$ incomparable pairs on the $9{,}451$ residual $k=2$ profiles
+finds $28{,}507$ neutral pairs:
+
+```math
+22052\text{ disjoint two-token pairs},
+\qquad
+6455\text{ single-join forks}.
+```
+
+At profile level, $3{,}363$ admit a one-layer pair, another $5{,}565$ admit
+a disjoint thick staircase pair, and $523$ are single-join-only. Every
+constituent principal cone is a temporal staircase arc. These are exact
+proper-quotient facts and empirical calibration of SDP-R18e, not full-$D$
+existence evidence.
+
+The governing artifact is
+[`ctf_neutral_filter_hierarchy_20260801_summary.md`](../../../../working_data/cap_tower_first_return/ctf_neutral_filter_hierarchy_20260801_summary.md).
+Both analyzers stream durably, pin their sources and inputs, pass their
+focused four-test files, and completed with empty failure streams.
+
+### 10.4 Provenance and boundary
+
+No external literature was used in this round. The folder-local
+[`sources.md`](./sources.md) records both SDP-R18d and SDP-R18e as
+project-specific local proofs. The semimodule papers remain ambient
+comparison sources only.
+
+The surviving full-scale target is not to show merely that projected filters
+are usually small. It is to prove that an inclusion-minimal nonzero
+**full-$D$** obstruction-zero ideal of cycle-facing rank $\delta\ge41$ cannot
+avoid every nonempty proper zero principal-cone path while also satisfying
+the positive lift and circuit budget. No directions epoch, debt matrix,
+state packet, TODO, README, or broader navigation file was updated.
+
+## Entry 11: Positive Neutral-Filter Lift And No-Wrap Fracture
+
+**Status: completed 2026-08-01 with SDP-R18f proved and CTF-E22 recorded;
+the high-rank full-zero neutral-filter existence theorem remains open; no
+strategy reconciliation performed.**
+
+### 11.1 Modular tokens become a positive path
+
+For $x=\Phi(a,b)$, SDP-R18f introduces the positive Frobenius weight
+
+```math
+\operatorname{wt}_{+}(x)=2^{u+a-b}3^b.
+```
+
+The exact congruence
+
+```math
+2^n\gamma^{-x}\equiv\operatorname{wt}_{+}(x)\pmod D
+```
+
+turns filter neutrality into
+
+```math
+D\mid W_{+}(F),
+\qquad
+W_{+}(F)=\sum_{x\in F}\operatorname{wt}_{+}(x).
+```
+
+This holds for every nonempty filter, without a zero parent or integral
+endpoints. At common height $H$, its exact CTF character is
+$2^{H-1}W_{+}(F)/3$. A neutral path therefore has positive normalized root
+jump
+
+```math
+\Delta_F^x=\frac{W_{+}(F)}{6D}\in\mathbb Z_{>0}.
+```
+
+For positive integral endpoints this is exactly $x_0(M)-x_0(L)$. Thus the
+general-rank path is not an arbitrary cyclic zero sum: it is a monotone
+positive accumulation that must hit an exact multiple of the full
+determinant and creates a strictly positive state separation.
+
+### 11.2 Exact no-wrap and seam filters
+
+Factoring the least dyadic and ternary powers from the filter mass gives the
+primitive criterion
+
+```math
+F\text{ neutral}
+\iff
+D\mid W_{+,\mathrm{prim}}(F).
+```
+
+For a whole ideal $I$, the strongest proper-filter mass has the closed form
+
+```math
+\max_{\substack{F\subsetneq I\\F\text{ upper}}}W_{+}(F)
+=
+W_{+}(I)-w_{\min}(I).
+```
+
+This supplies the first exact falsifier: a value below $D$ proves that no
+proper neutral upper filter exists. SDP-R18f also evaluates the ambient
+Frobenius rectangle of each principal cone and combines adjacent rectangles
+along the SDP-R18e path. A neutral $k$-generator path must start near the
+canonical root, reach the terminal seam, and contain a generator with
+$a_ib_i\operatorname{wt}_{+}(c_i)\ge D/k$.
+
+These gates localize an already-existing neutral path. They do not force
+one. The two-sided seam constraint and the heavy-generator constraint apply
+to possibly different generators; conflating them into one-cell condition
+would be an invalid strengthening.
+
+### 11.3 Geometry-only exposure is false
+
+The family
+
+```math
+z=u-1,
+\qquad
+L_2=L_3=L_4=1
+```
+
+is a legal coprime height-one ideal of area three and rank $u-2$. For every
+$u\ge8$ its maximum proper-filter mass is
+
+```math
+224\cdot3^{u-4}<2^{2u-1}-3^u=D.
+```
+
+It is therefore no-wrap, and for $u\ge43$ gives explicit rank-at-least-$41$
+examples. The family is not full obstruction zero. It proves that neither
+high rank nor positive area can establish exposure without using the
+full-$D$ circuit equation.
+
+For a full-zero ideal, that equation fixes
+
+```math
+W_{+}(I)\equiv
+R_{u,z}^{+}
+:=
+\left[-2^n(\gamma^{-1}-1)^{-1}\right]_D
+\pmod D.
+```
+
+If the ideal is also no-wrap, removal of every global minimal gap $m$ must
+satisfy the exact least-residue pin
+
+```math
+W_{+}(I)-\operatorname{wt}_{+}(m)
+=
+\left[R_{u,z}^{+}-\operatorname{wt}_{+}(m)\right]_D.
+```
+
+This is the sharpest surviving fracture: the no-wrap branch is an arithmetic
+least-residue problem, not a geometric mass problem. A full-zero no-wrap
+ideal would automatically be an inclusion-minimal full-$D$ atom. Once
+no-wrap is ruled out, the separate skip-multiple debt remains—positive path
+scores can exceed $D$ without landing on a multiple.
+
+### 11.4 Exact finite calibration and provenance
+
+CTF-E22 reconstructs $1{,}301$ genuine full-$D$ neutral filters. Their
+generator counts range from three through nine; no cap, component union, or
+proper minimal-antichain subset is full-$D$ neutral. The complete ten-row
+positive-profile census finds only $56$ ideal-wide no-wrap cases among
+$1{,}552{,}622$ profiles: $53$ area-one and three area-two ideals. Every
+area-at-least-three ideal in that finite source is exposed, but the source
+contains no full-zero profile and the general area-three family above
+prevents extrapolation.
+
+The combined durable record is
+[`ctf_full_neutral_filter_round_20260801_summary.md`](../../../../working_data/cap_tower_first_return/ctf_full_neutral_filter_round_20260801_summary.md).
+No external mathematics was used. The folder-local
+[`sources.md`](./sources.md) records SDP-R18f as a project-local derivation.
+No directions epoch, debt matrix, state packet, TODO, README, or navigation
+file was reconciled.

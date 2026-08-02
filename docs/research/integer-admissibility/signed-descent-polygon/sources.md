@@ -148,3 +148,7 @@ Semimodules over Numerical Semigroups,” *Semigroup Forum* **92**(3) (2016),
 | Semimodule syzygy periodicity and dual-syzygy group action | SDP-S4, §5; SDP-S5, §6 | External comparison lens; not a descent theorem |
 | Graded semimodule module and two-periodic resolution | SDP-S5, §4 and Theorem 4.1 | Known ambient framework |
 | Cyclic $k[X,Z]$ presentation, $X^z-Z^u$ determinant, Collatz specialization, and Knight-unit gauge | SDP-R18b | Project-specific, proved locally |
+| Cap filling, generator-excess monotonicity, and the exact $d_0$ boundary formula | SDP-R18c | Project-specific, proved locally; no external import |
+| Removable upper-filter antichains, the exact filter-generator formula, and the neutral-filter polynomial test | SDP-R18d | Project-specific, proved locally from the SDP-R18 gap-poset dictionary; no external import |
+| Frobenius-coordinate joins and the principal-cone path valuation for arbitrary filter rank | SDP-R18e | Project-specific, proved locally from the two-generator gap-poset order and elementary polynomial valuation; no external import |
+| Positive Frobenius weights, exact no-wrap certificates, and the two-sided seam gate for neutral filters | SDP-R18f | Project-specific, proved locally from CTF-R13a and SDP-R18d--SDP-R18e; no external import |

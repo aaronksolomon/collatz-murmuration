@@ -46,7 +46,7 @@ classify rather than exclude indiscriminately.
   — authoritative folder-local bibliography, exact claim locators, and
   attribution boundaries for every external source used here.
 - [`signed-descent-polygon-results.md`](./signed-descent-polygon-results.md)
-  — standalone proved `SDP-R1`--`SDP-R18b` theorem layer.
+  — standalone proved `SDP-R1`--`SDP-R18e` theorem layer.
 - [`signed-descent-polygon-directions.md`](./signed-descent-polygon-directions.md)
   — current workspace-level direction and explicit conjectural boundary.
 - [`signed-descent-polygon-proof-audit.md`](./signed-descent-polygon-proof-audit.md)
@@ -72,11 +72,18 @@ core, and the cyclic toric presentation specializes to the Collatz quotient
 circuit. This is an exact structural dictionary, not an additional scalar
 obstruction.
 
-The surviving theoretical boundary consists of the semimodule form of
-CTF-C1, the CTF-C2 atomic bound, uniform tight-ray dynamics beyond its closed
-rank-three periodic application, general-rank prime-power flat-core
-cancellation, arithmetic-to-legal ribbon promotion, and the noncoprime
-sheet-semimodule transport.
+SDP-R18c--SDP-R18e prove that cap deletion weakly increases $\delta$, identify
+legal children with upper-filter deletions, and compress a $k$-generated
+filter character to at most $2k-1$ ordered principal-cone tokens. CTF-R19b
+rules out proper-quotient rank as a uniform control, while CTF-R19c reduces
+cap compatibility to endpoint flux and isolates the sufficient rank-$41$
+cap-return conjecture.
 
-This workspace does not by itself reconcile the repository-wide IA direction
-epoch, debt matrix, TODO, or manuscript stack.
+The lead boundary is full-$D$ neutral-filter existence for an
+inclusion-minimal nonzero ideal with $\delta\ge41$; CTF-CF41 is the cap-ribbon
+specialization. Universal CTF-C1, sharp CTF-C2, uniform tight-ray return, and
+general-rank prime-power cancellation remain stronger or secondary open
+statements. Noncoprime sheet-semimodule transport remains a separate branch.
+
+The repository-wide IA direction and debt pointers were reconciled to this
+boundary on 2026-08-01; the manuscript stack remains separately governed.

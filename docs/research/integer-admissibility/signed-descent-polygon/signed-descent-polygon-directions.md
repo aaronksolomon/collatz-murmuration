@@ -2,8 +2,8 @@
 
 Date: 2026-08-01
 
-Status: current direction for this contained workspace; not yet a
-repository-wide IA strategy reconciliation
+Status: current contained direction; reconciled with repository-wide IA
+strategy on 2026-08-01
 
 ## 1. Accepted Architecture
 
@@ -38,78 +38,63 @@ descent or nonvanishing.
 
 ## 2. Lead Conjectural Target
 
-### 2.1 Tight-ray exponent descent
-
-For $\operatorname{Ray}_s(p)=2^p-s$, define the partial first-return exponent
-$\operatorname{Ret}_s(p)$ when the forward $\Psi_s$-orbit first meets a
-tight ray at a later step (possibly the starting ray again); on the negative
-branch also allow the terminal boundary symbol
-$\partial_-$ when it reaches $r=1$ first.
-
-Prove
+Let $L\ne0$ be an inclusion-minimal full-$D$ zero positive legal profile,
+with gap ideal $I(L)$ and $\delta(L)\ge41$. Prove that $I(L)$ contains a
+nonempty proper neutral upper filter:
 
 ```math
-\operatorname{Ret}_+(1)=1,
-\qquad
-\operatorname{Ret}_+(p)<p\quad(p>1),
+\exists\ \varnothing\ne F\subsetneq I(L)
+\quad
+G_F(\gamma^{-1})=0\pmod D.
 ```
 
-and
+By SDP-R18d, deleting $F$ gives a strict legal full-$D$ zero child. By
+SDP-R18e, a $k$-generated candidate has the exact path test
 
 ```math
-\operatorname{Ret}_-(2)=2,
-\qquad
-\operatorname{Ret}_-(4)=4,
+\sum_{i=1}^k\tau_{L,D}(c_i)
+-
+\sum_{i=1}^{k-1}\tau_{L,D}(c_i\vee c_{i+1})
+\equiv0\pmod D.
 ```
 
-while every other negative exponent maps to $\partial_-$ or to a smaller
-positive exponent. This implies the packet's tight-ray periodic-orbit
-theorem by well-founded descent.
+The cap-ribbon specialization is CTF-CF41: some proper cap response
+$\rho_k$ is integral. SDP-R18c then preserves $\delta\ge41$ under iteration,
+and the nonzero empty-ideal class closes the descent. Under SDP-R8's stated
+imports this suffices for positive-cycle exclusion.
 
-SDP-R9 and SDP-R12 reduce the negative branch to even starting exponents.
-On the positive branch paired odd/even starts have the same target, but the
-full paired descent statement requires the stronger even-source inequality
-$\operatorname{Ret}_+(2k)\le2k-3$ for $k\ge2$; ordinary strict descent from
-$2k$ leaves the adjacent periodicity loophole. SDP-R9a forces every landing
-height to be odd, with odd positive targets and even negative targets.
-SDP-R10 proves the full statement for $p\le128$. The remaining uniform debt
-includes first-return existence; finite convergence alone must not be
-substituted for it.
-
-### 2.2 Signed atomic classification
-
-**Signed atomic classification.** Let a primitive positive-height legal
-profile on a coprime signed row have vanishing full lifted-height character,
-no vanishing proper dyadic cap, and a positive odd periodic quotient circuit.
-Prove that its positive-gap rank is at most two.
-
-This target is conjectural. If proved, the existing low-descent
-classification would leave no residual positive atom and only the known
-negative $-17$ positive-height atom.
+This target is weaker than universal cap descent CTF-C1 and sharp atomic
+classification CTF-C2. Neither stronger statement is required by the current
+positive branch.
 
 ## 3. Work Order
 
-1. Seek a uniform even-exponent return mechanism for $\operatorname{Ret}_s$, beginning
-   with congruence or polygon-height control on the segment before the next
-   $M=1$ vertex; on the positive branch retain the two-exponent margin above.
-2. Treat defect rank three as the first unresolved sparse periodic case. The
-   positive-sign case is already excluded by SDP-R8, so the live branch is
-   negative; use tight-ray descent whenever one quotient vertex has $M=1$.
-3. Use `\operatorname{Poly}_{\mathrm{desc}}(L;X)` from SDP-R7 for
-   prime-power common-norm analysis, keeping the same distinguished Knight
-   root in both norm projections.
-4. Couple any arithmetic decomposition back to the cap filtration; an
-   unlabelled vanishing subset is not yet a legal component deletion.
-5. Use CTF-R18--CTF-R19 as a positive complexity amplifier from coarea slack
-   to descent rank and sparse ascent tokens.
-6. Transport the exact Laurent factorization, rather than the scalar Knight
-   generator, into the noncoprime sheet ring.
+1. Start with the full-$D$ zero profile, not a proper-quotient projection;
+   CTF-R19b makes projected minimality and cap-primitivity rank-blind.
+2. Seek a neutral principal-cone path using SDP-R18e. Keep exterior rank
+   $\delta(L)$ distinct from the filter-generator count
+   $\operatorname{fgen}_L(M)$.
+3. In the cap specialization, use CTF-R19c endpoint flux and the split
+   $\delta=f_1+d_-$; high $\delta$ alone does not create many boundary terms.
+4. Use prime-power cancellation only when the local pieces coordinate to a
+   full-$D$ neutral legal filter.
+5. Retain tight-ray dynamics as a secondary signed classification problem;
+   its coprime rank-three periodic application is already closed.
+6. Transport the Laurent/filter structure to the noncoprime sheet ring and
+   reconcile it with the existing finite lifted-cylinder map.
 
 ## 4. Closed Or Demoted Routes
 
 - Brox, Knight, bridge-character, and complement congruences are not
   independent moduli.
 - A sign-neutral extension of CTF-C1 is false by NDC-R6b.
+- Cap descent cannot induct on $\delta$: SDP-R18c proves
+  $\delta(L')\ge\delta(L)$.
+- Proper-quotient minimality, cap-primitivity, and shortest-source pins do
+  not bound $\delta$: CTF-R19b gives an unbounded family modulo $5$.
+- Coprime rank three is closed; it is not a current theorem-discovery front.
+- Sharp CTF-C2, uniform tight-ray return, and same-bridge rank acyclicity are
+  mathematically open but no longer lead core-spine targets.
 - Cap class alone cannot distinguish the positive and negative cone lifts;
   SDP-R1 shows that the missing datum is the integral Green-cone
   representative.
