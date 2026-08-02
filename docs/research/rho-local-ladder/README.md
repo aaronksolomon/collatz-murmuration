@@ -18,6 +18,11 @@ larger Collatz cycle-exclusion subproblem.
   height kernel, exact height-repayment and orbit-density simplifications,
   explicit empirical/conjectural labels, IA context, open obligations, and a
   source crosswalk.
+- `fernandez-ibanez-cmin-comparison.md` — source-audited comparison with
+  arXiv:2607.24844v1: exact $C_{\min}=\rho_{\min}$ identification,
+  Christoffel/mechanical crosswalk, global-proof comparison, the distinction
+  between rooted transpositions and invariant-level RLL ascent, v1 audit
+  observations, and outreach-ready wording.
 - `rho-local-ladder-results-v2.md` — historical compact result map organized
   around terminal-full column-floor baselines, constant-slope $\tau$-block
   monodromy, cyclic Green kernels, and scalar forcing-ratio repayment.

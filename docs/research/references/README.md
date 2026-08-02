@@ -10,6 +10,27 @@ Repository documents that rely on an external paper must provide:
 3. a DOI or stable publisher record; and
 4. a lawful online full-text source when available.
 
+## Workspace-Local Source Registers
+
+An active research workspace that uses external literature should maintain a
+`sources.md` file at the workspace root. It is the authoritative local
+bibliography and claim-locator map for that workspace.
+
+The local register must:
+
+1. apply the four requirements above to every source;
+2. distinguish a logical import from a verification source or comparison-only
+   precedent;
+3. map each external claim into local notation and identify the repository
+   result that uses or independently reproves it;
+4. state the attribution boundary for project-specific constructions; and
+5. identify the exact full-text version inspected and the verification date.
+
+A local `sources.md` does not replace citations in a relying results file. The
+results file still carries a prominent compact bibliography, status-explicit
+imports, and its closing source map. Append-only work ledgers should repair an
+older incomplete citation in a new entry rather than rewrite history.
+
 The manuscript attribution ledger records claim-level verification status:
 [`../integer-admissibility/manuscript/attribution-ledger.md`](../integer-admissibility/manuscript/attribution-ledger.md).
 

@@ -38,6 +38,10 @@ why an experiment or implementation exists.
 
 - Put project notes and companion material in `docs/`.
 - Put active research writeups in `docs/research/`.
+- Keep the project-wide research chronology in
+  [`project-research-history.md`](./project-research-history.md).
+- Keep its first-person context and AI-use history in
+  [`personal-research-history.md`](./personal-research-history.md).
 - Keep PDFs local and untracked unless a specific file is approved for version
   control.
 - Use references to summarize context and decisions; do not make them the only

@@ -214,6 +214,7 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 
 - Track migration work in `TODO.md`; keep root docs concise and actionable.
 - `docs/` for notes, references, and archived design material.
+- When a research workspace uses external literature, create a folder-local `sources.md` following `docs/research/references/README.md`.
 - Do not retroactively edit ADR original decisions — append addendums only.
 
 **Research document types**
