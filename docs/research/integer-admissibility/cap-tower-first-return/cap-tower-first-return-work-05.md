@@ -682,3 +682,534 @@ The exact two-defect closure and the token-to-legal-cap interface remain open.
 No empirical computation was required, and no empirical-results file,
 directions epoch, debt matrix, state packet, TODO, or broader navigation file
 changes in this entry.
+
+## Entry 11: Full-Scale Obstruction Atom And General-Rank Push
+
+**Status: completed 2026-08-01 with CTF-R19b and CTF-E20 promoted; CTF-C1
+and CTF-C2 remain open; no strategy reconciliation performed.**
+
+### 11.1 Predicate compression and the sufficient target
+
+On a coprime positive row
+
+```math
+n=u+z,
+\qquad
+0<z<u,
+\qquad
+D=2^n-3^u>1,
+```
+
+fix a nonzero legal endpoint-displayed profile $L$ and put
+
+```math
+g_t=a_t+L_t-L_{t+1},
+\qquad
+\delta(L)=\#\{t:g_t>0\}.
+```
+
+SDP-R18a identifies
+$\delta(L)=\mu_{\Gamma_{u,z}}(\Delta_L)$. For the actual positive branch,
+full obstruction zero is the decisive arithmetic predicate. Positive Green
+geometry then gives the positive integral repayment, and the CTF-R2 pins,
+CTF-R3 closure identity, and canonical budget are consequences of that exact
+circuit rather than independent filters for an unrestricted legal-profile
+search.
+
+CTF-R13b permits choosing an inclusion-minimal nonzero member $L_*$ of a
+nonempty full-$D$ zero fiber, provided the empty-ideal class is nonzero. This
+is stronger than cap-primitivity:
+
+```math
+M<L_*
+\quad\Longrightarrow\quad
+\operatorname{Obs}(M)\ne0\pmod D.
+```
+
+The sharp proposed statement is
+
+```math
+\delta(L_*)\le2.
+```
+
+For exclusion alone, however, the weaker full-modulus cutoff
+
+```math
+\boxed{\delta(L_*)\le40}
+```
+
+is sufficient, because SDP-R8 gives $\delta\ge41$ for every hypothetical
+coprime nontrivial positive cycle under its stated imports. Equivalently, it
+would suffice to prove the constructive descent statement:
+
+> Every full-$D$ zero legal profile with $\delta\ge41$ has a strict legal
+> subprofile that is also full-$D$ zero.
+
+### 11.2 Weakest surviving geometric interface
+
+Let $I(L)$ be the CTF-R13 gap ideal and let $M<L$. Under SDP-R18, the removed
+cells
+
+```math
+F:=I(L)\setminus I(M)
+```
+
+form a nonempty upper filter (proper inside $I(L)$ when $M\ne0$), and the
+semimodule numerator satisfies
+
+```math
+C_L(Y)-C_M(Y)
+=
+(Y-1)\sum_{g\in F}Y^g.
+```
+
+Because $\gamma^{-1}-1$ is a unit modulo $D$, when $L$ is full-$D$ zero the
+subprofile $M$ is full-$D$ zero exactly when
+
+```math
+\sum_{g\in F}\gamma^{-g}=0\pmod D.
+```
+
+Thus the proof-economical target is an ordered zero-sum atom theorem: a
+high-rank full-modulus atom must contain a neutral removable upper filter. A
+canonical cap ribbon is only one restrictive kind of such filter. The
+smallest present fracture is promotion of the full-lap arithmetic
+cancellation or CTF-R19 token subset to an upward-closed legal filter while
+retaining the positive integral lift.
+
+The alternative algebraic lenses do not close this interface. SDP-R18b
+gives Smith form
+$\operatorname{diag}(1,\ldots,1,D)$ at every generator rank, so proper
+determinantal divisors and Fitting data add no rank drop. Every associated
+monomial ideal is a torsion-free rank-one module and hence intrinsically
+indecomposable, again at every $\delta$. Semimodule syzygy preserves
+$\delta$. Any useful algebra must therefore be relative to a removable
+filter and must retain its order and full-modulus coloring.
+
+### 11.3 Factor-local falsification and exact infinite counterfamily
+
+The projected-atom audit in CTF-E20 independently reconstructs all $277$
+inclusion-minimal proper-divisor zeros frozen in CTF-E16. Every record is
+projected-cap-primitive and has $3\le\delta\le11$, with distribution
+
+```math
+\{3:3,\ 4:2,\ 5:7,\ 6:24,\ 7:66,\ 8:74,\ 9:67,\ 10:33,\ 11:1\}.
+```
+
+All $684$ shortest defect arcs have source strictly below the projected
+modulus and equal the exact least residue predicted by the complementary
+block. None of these $277$ records is full-$D$ zero.
+
+A second detached control exhausts the $73$ legal one-cell profiles on
+$(n,u,z;q)=(197,123,74;5)$. It finds $18$ projected minimal atoms: six of
+rank $73$ and twelve of rank $74$. All $450$ shortest arcs again satisfy the
+exact least-residue pin.
+
+The pattern admits an exact proof, promoted as CTF-R19b. For every $m\ge1$,
+
+```math
+(n,u,z)=(32m+5,20m+3,12m+2),
+\qquad
+q=5,
+```
+
+has exactly $3m$ legal area-one projected minimal, projected-cap-primitive
+atoms, of ranks $12m+1$ and $12m+2$. Hence prime-local zero, ideal
+minimality, cap-primitivity, and exact shortest-source pinning admit no
+uniform rank cutoff, even jointly. This is not a counterexample to CTF-C2:
+the complementary $D/5$ congruence, full-$D$ zero, positive repayment, and
+the full circuit pins are absent.
+
+The reproducible summaries are
+[`ctf_projected_atom_rank_20260801_summary.md`](../../../../working_data/cap_tower_first_return/ctf_projected_atom_rank_20260801_summary.md)
+and
+[`ctf_projected_single_cell_20260801_summary.md`](../../../../working_data/cap_tower_first_return/ctf_projected_single_cell_20260801_summary.md).
+Both analyzers pass Ruff and their focused three-test files.
+
+### 11.4 Surviving theorem ladder
+
+The round leaves the following scoped ladder, not a promoted directions
+epoch:
+
+1. choose an inclusion-minimal nonzero **full-$D$** obstruction-zero ideal;
+2. use the cycle-facing lower bound $\delta\ge41$ rather than attempt a
+   premature classification of every rank-three-through-forty profile;
+3. extract a nonempty proper full-$D$ neutral upper filter, with a canonical
+   cap ribbon as the strongest favorable outcome but not a requirement;
+4. use CTF-R19 token labels only after an alignment theorem makes the chosen
+   cancellation set upward closed and preserves the positive lift; and
+5. treat prime-local or shortest-source information only as necessary
+   arithmetic data, since CTF-R19b proves that those predicates do not bound
+   rank.
+
+No directions file, debt matrix, state packet, root TODO, README, or broader
+navigation document was reconciled in this entry.
+
+## Entry 12: Cap Ribbons, Filter Paths, And The First General-Rank Funnel
+
+**Status: completed 2026-08-01 with CTF-R19c, SDP-R18d--SDP-R18e, and
+CTF-E21 promoted; CTF-CF41 and the full-$D$ neutral-path existence step
+remain open; no strategy reconciliation performed.**
+
+### 12.1 Cap-first reduction and its exact limit
+
+The cap-first pass produced CTF-R19c. For a positive integral full-zero
+profile $v=A\eta$ and superlevel indicator $e^{(h)}$, the cap source has the
+exact boundary decomposition
+
+```math
+v\odot e^{(h)}
+=
+A(\eta\odot e^{(h)})
++
+\left(
+\alpha_t\eta_{t+1}
+(e_t^{(h)}-e_{t+1}^{(h)})
+\right)_t.
+```
+
+Its character is the total entrance/exit flux of the local potentials
+$\operatorname{Pot}^{\mathrm{cap}}_t$. Proper component unions restrict the
+same flux sum to selected complete temporal components. The cap responses
+form a strictly increasing rational walk whose integer states are exactly
+the compatible caps.
+
+The exact visibility split
+
+```math
+\delta(L)=f_1(L)+d_-(L)
+```
+
+explains why this does not yet prove a rank cutoff. Strict drops create cap
+boundaries, whereas flat one-edge defects are invisible to every superlevel
+boundary vector. High rank can therefore be nearly orthogonal to the cap
+walk.
+
+The open cap-only implication is CTF-CF41: a nonzero full-$D$ zero positive
+legal profile with $D>1$ and $\delta\ge41$ has a proper integral cap return.
+If assumed on a branch with nonzero empty-ideal class, SDP-R18c preserves
+$\delta\ge41$ under repeated cap deletion and CRF-F7/CTF-R13b gives the
+terminal contradiction. Applying this to positive-cycle exclusion also
+imports the conditional SDP-R8 lower bound and its CC-R11 and IA-R9.0
+hypotheses. This dependency is now explicit in CTF-R19c and the theorem
+index.
+
+### 12.2 From ribbons to a general-rank path valuation
+
+SDP-R18d replaces special deletion shapes by the literal upper-filter
+hierarchy. For $M<L$,
+
+```math
+F_{L/M}=I(L)\setminus I(M)
+```
+
+is an upper filter with a unique minimal antichain. Its generator count is
+
+```math
+\operatorname{fgen}_L(M)
+=
+\#\left\{
+1\le t<u:
+R_t>0,
+\quad
+R_{t-1}=0\ \text{or}\ g_{t-1}^M>0
+\right\}.
+```
+
+Caps and principal filters overlap but are not nested: one cap can have
+several minimal filter generators. The neutral-child test is
+
+```math
+G_F(\gamma^{-1})=0\pmod{\lvert D\rvert}.
+```
+
+The new general-rank organizing result is SDP-R18e. Frobenius coordinates
+make the gap poset a reverse Ferrers product with explicit joins. If
+$c_1,\ldots,c_k$ are the ordered minimal generators of $F$, then
+
+```math
+G_F(Y)
+=
+\sum_{i=1}^kP_{I,c_i}(Y)
+-
+\sum_{i=1}^{k-1}P_{I,c_i\vee c_{i+1}}(Y),
+```
+
+with a missing join term set to zero. Thus every $k$-generated filter is a
+linear path of at most $2k-1$ principal-cone tokens. Nonadjacent and higher
+nerve terms cancel identically. This is the requested boundary-polynomial
+lens at arbitrary filter rank: the local-complex problem is gone once the
+filter antichain is chosen.
+
+This also locates what remains hard. Exterior semimodule rank
+$\mu_{\Gamma_{u,z}}(\Delta_L)$ counts parent boundary corners;
+$\operatorname{fgen}_L(M)$ counts the interior corners of a selected path.
+SDP-R18e linearizes the latter but does not force a zero path from the
+former.
+
+### 12.3 Exact projected funnel and adaptive tuning
+
+The first analyzer consumes the two pinned CTF-E16 projected-zero tables,
+deduplicates them to $75{,}793$ profiles on thirteen proper-divisor panels,
+and classifies caps before increasingly general filters. The search bound
+was raised only when the preceding exact run left a tail:
+
+```math
+\begin{array}{c|rrrr}
+k_{\max}&2&3&4&6\\
+\hline
+\text{profiles above the bound}&3716&321&53&0.
+\end{array}
+```
+
+The schema-v4 exact-minimum distribution is
+
+```math
+\begin{array}{c|rrrrrrrr}
+\text{class}
+&\text{cap}&k=1&k=2&k=3&k=4&k=5&k=6&\text{atom}\\
+\hline
+\#&35627&26412&9761&3395&268&45&8&277.
+\end{array}
+```
+
+Inserting CTF-R15 proper component unions gives
+
+```math
+\begin{array}{c|rrrr}
+\text{class}
+&\text{cap}&\text{component}&\text{residual filter}&\text{atom}\\
+\hline
+\#&35627&19217&20672&277,
+\end{array}
+```
+
+with residual minima
+
+```math
+\{1:7693,\ 2:9451,\ 3:3216,\ 4:263,\ 5:41,\ 6:8\}.
+```
+
+Caps and components are respectively $67.5948\%$ and $65.9520\%$
+drop-rich. Residual principal cases become $46.4708\%$ flat-rich, and
+projected atoms are $70.3971\%$ flat-rich. The component stage therefore
+extends the cap's drop-boundary mechanic rather than resolving the flat
+sector.
+
+Because $k=2$ became modal, the second analyzer enumerates all
+$3{,}301{,}583$ incomparable pairs on those $9{,}451$ profiles. It finds
+$28{,}507$ neutral pairs: $22{,}052$ disjoint two-token cancellations and
+$6{,}455$ single-join forks. Every constituent principal cone is a temporal
+staircase arc. Exhaustive availability, not selected-witness priority, gives
+
+```math
+\begin{array}{c|rrr}
+\text{first available family}
+&\text{one-layer pair}
+&\text{disjoint thick pair}
+&\text{single-join only}\\
+\hline
+\#&3363&5565&523.
+\end{array}
+```
+
+Thus $94.4662\%$ of the residual $k=2$ profiles admit some pure disjoint
+two-term cancellation. The exact, independently audited artifacts and
+hashes are consolidated in
+[`ctf_neutral_filter_hierarchy_20260801_summary.md`](../../../../working_data/cap_tower_first_return/ctf_neutral_filter_hierarchy_20260801_summary.md).
+
+### 12.4 Surviving full-scale fracture
+
+The proper-quotient computation does not test full-$D$ coordination,
+positive integral repayment, CTF-R2, CTF-R3, or the canonical budget. Its
+role is structural falsification and calibration. In particular:
+
+1. cap-only induction is not an Occam proof of $\delta\le40$, because the
+   flat-defect sector can carry high rank without cap boundaries;
+2. iterated whole-component geometry is not the general answer, because the
+   residual mass is organized by partial principal staircase cones;
+3. the character of a chosen filter no longer needs an exponential
+   intersection expansion, because SDP-R18e reduces it to an ordered path;
+4. for exclusion, any nonempty proper full-$D$ neutral path in a
+   $\delta\ge41$ profile suffices—one need not prove the sharp $k\le2$
+   classification; and
+5. the sharpest remaining arrow is existential: full-$D$ zero, positivity,
+   and the circuit budget must force a zero principal-cone path inside a
+   high-rank ideal.
+
+The clean two-branch formulation is now: use endpoint flux on the drop-rich
+sector, and use the SDP-R18e principal-token path on the flat-rich sector.
+The projected prevalence of disjoint two-token pairs makes that the simplest
+falsifiable subcase, but it is not promoted as a full-$D$ theorem or as a
+canonical strategy decision.
+
+No new external literature was used. Provenance for SDP-R18d--SDP-R18e is
+recorded as local in the folder-local
+[`sources.md`](../signed-descent-polygon/sources.md). No directions file,
+debt matrix, state packet, root TODO, README, or broader navigation document
+was reconciled in this entry.
+
+## Entry 13: Proper Neutral Upper Filters — Positive-Mass Falsification
+
+**Status: completed 2026-08-01 with SDP-R18f and CTF-E22 promoted; the
+full-zero no-wrap and skip-multiple branches remain open; no canonical
+strategy reconciliation performed.**
+
+### 13.1 The genuine full-$D$ controls reject the local-shape ladder
+
+The first pass replays every coordinatewise comparable same-class pair from
+the pinned CTF-E15 full-modulus catalog. It yields $1{,}301$ genuine neutral
+upper filters on $1{,}298$ parents. Their exact minimal-antichain counts are
+
+```math
+\{3:9, 4:47, 5:258, 6:492, 7:394, 8:90, 9:11\}.
+```
+
+All $1{,}301$ are interval atoms in the source graph. None is a cap ribbon,
+none is a proper union of complete superlevel components, and none contains
+a full-$D$ neutral filter generated by a proper subset of its displayed
+minimal antichain. Only one whole filter is one-layer and only $81$ are
+temporal staircases, although every constituent principal cone is a
+staircase.
+
+This is the decisive falsification of the cheapest geometric ladder on
+genuine full-$D$ filters. Increasing a blind generator cutoff would merely
+rediscover globally supported paths. The surviving simplification must use
+arithmetic shared by the whole path.
+
+### 13.2 Positive lift and exact exposure
+
+SDP-R18f supplies that shared arithmetic. With
+
+```math
+W_{+}(F)
+=
+\sum_{\Phi(a,b)\in F}2^{u+a-b}3^b,
+```
+
+neutrality is exactly $D\mid W_{+}(F)$. The common-height character and
+normalized root response are exact positive multiples of the same mass.
+The modular path has therefore become a positive weighted path that must
+hit $D,2D,\ldots$.
+
+For the ambient ideal,
+
+```math
+W_{\max}^{\mathrm{proper}}(I)
+=
+W_{+}(I)-w_{\min}(I)
+```
+
+is the exact maximum over proper upper filters. The inequality
+$W_{\max}^{\mathrm{proper}}(I)<D$ is the highest-obstruction, least-effort
+test: it proves that the desired filter does not exist before any path
+enumeration.
+
+The complete CTF-E1 positive-profile replay finds $56$ such no-wrap ideals
+among $1{,}552{,}622$ profiles. Exactly $53$ have area one and three have
+area two; every ideal of area at least three on the ten frozen rows is
+exposed. All $1{,}298$ known neutral parents pass exposure and the separate
+relaxed heavy/seam controls. Both computations were independently audited,
+stream durably, and have empty failure streams.
+
+### 13.3 Adaptive falsification of the apparent area-three route
+
+The finite census initially suggests that three cells might force exposure.
+The general family
+
+```math
+(n,u,z)=(2u-1,u,u-1),
+\qquad
+L_2=1,
+\qquad
+L_3=2
+```
+
+with every other $L_t=0$ falsifies that extrapolation. It has area three,
+height two, rank $u-3$, and
+
+```math
+W_{\max}^{\mathrm{proper}}(I)
+=
+48\cdot3^{u-3}
+=
+16\cdot3^{u-2}
+<D
+```
+
+for every $u\ge6$. Its two superlevels each have one temporal component, so
+
+```math
+\sum_h\operatorname{comp}_{\mathrm{temp}}(h)=2\le z,
+\qquad
+m_{\mathrm{top}}+H=3\le z+1.
+```
+
+Thus even the exact geometric CTF-R3 boundary budget does not force
+exposure, and the family reaches rank $41$ at $u=44$.
+
+The missing hypothesis is exactly arithmetic. Its gap word is
+
+```math
+g_0=g_1=g_2=0,
+\qquad
+g_3=3,
+\qquad
+g_t=1\quad(4\le t<u).
+```
+
+If a positive integral full-$D$ repayment existed, composing
+$2^{g_t+1}X_{t+1}-3X_t=1$ around the clock would give
+
+```math
+D(X_0-1)=2\cdot3^{u-2},
+```
+
+impossible because $D>2$ is coprime to $6$. Hence the family satisfies the
+legal high-rank sparse geometry and canonical boundary inequalities but
+fails full obstruction zero, the integral CTF-R2 pins, and the positive
+CTF-R3 closure circuit. It isolates the exact missing premise rather than
+defeating the strengthened full-scale program.
+
+For a full-zero no-wrap ideal, the whole-ideal class forces every minimal
+gap $m$ to satisfy the exact least-residue identity
+
+```math
+W_{+}(I)-\operatorname{wt}_{+}(m)
+=
+\left[R_{u,z}^{+}-\operatorname{wt}_{+}(m)\right]_D.
+```
+
+The first surviving proof target is therefore the **full-zero exposure
+lemma**:
+
+> A cycle-facing positive integral full-$D$ zero ideal with
+> $\delta\ge41$ cannot satisfy
+> $W_{+}(I)-w_{\min}(I)<D$.
+
+This target is strictly weaker than neutral-filter existence and maximally
+falsifiable: one full-zero no-wrap witness would close the route negatively.
+It must use the complete circuit equation or canonical budget, because the
+rank, sparse cap geometry, geometric boundary budget, and positive-$D$
+hypotheses alone admit the displayed counterfamily.
+
+If the exposure lemma is proved, a second logically distinct debt remains:
+an exposed positive path can skip all multiples of $D$. The two-sided seam
+gate and heavy-generator gate then supply safe pruning, while the exact
+least-residue and root-jump identities are the available arithmetic
+constraints. Proper-quotient CRT hits cannot be combined unless their filter
+paths align; the $1{,}301$ controls make that warning concrete.
+
+### 13.4 Artifacts, sources, and boundary
+
+The factual multi-run record is
+[`ctf_full_neutral_filter_round_20260801_summary.md`](../../../../working_data/cap_tower_first_return/ctf_full_neutral_filter_round_20260801_summary.md),
+and the promoted finite findings are CTF-E22. No external source was used in
+this round. SDP-R18f is recorded as a local result in
+[`sources.md`](../signed-descent-polygon/sources.md).
+
+The comparable-pair controls lie in nonzero full-modulus classes, and the
+complete ten-row positive-profile source contains no full-zero parent.
+Accordingly, neither computation tests the displayed full-zero exposure
+lemma directly. No directions file, debt matrix, state packet, root TODO,
+README, or broader navigation document was reconciled.

@@ -1,10 +1,11 @@
 # Cap-Tower First-Return Results
 
-**Date:** 2026-07-31
+**Date:** 2026-08-01
 
 **Status:** Active proved-results layer with explicit conjectural boundary
 
-**Scope:** Coprime cap, scale, first-return, and root/phase geometry; weighted noncoprime energy
+**Scope:** Coprime cap, scale, first-return, root/phase, and cap-boundary-flux
+geometry; weighted noncoprime energy; exact proper-quotient atom countermodels
 
 **Governing work ledger:** [`cap-tower-first-return-work-05.md`](cap-tower-first-return-work-05.md)
 
@@ -6942,6 +6943,413 @@ The two-defect equations have binomial sources and the root congruences in
 CTF-R19.9, but no current theorem shows that these necessary conditions are
 inconsistent.
 
+### CTF-R19b. Unbounded proper-quotient minimal atoms
+
+**Status:** Proved for the explicit coprime positive-$D$ family below, modulo
+the proper divisor $q=5$. This is a factor-local countermodel only; no
+full-$D$ zero, positive integral response, or CTF-R2--CTF-R3 circuit is
+claimed.
+
+For every integer $m\ge1$, put
+
+```math
+u=20m+3,
+\qquad
+z=12m+2,
+\qquad
+n=32m+5,
+\qquad
+D=2^n-3^u.
+\tag{CTF-R19b.1}
+```
+
+Let $a=(a_t)_{0\le t<u}$ be the lower-mechanical increment word, let
+
+```math
+\omega_t
+:=
+2^{\,t+\lfloor tz/u\rfloor}3^{u-1-t},
+\tag{CTF-R19b.2}
+```
+
+and, for $1\le p<u$, let $L^{(p)}$ be the area-one endpoint-displayed
+profile with $L_p^{(p)}=1$ and all other entries zero. Then $5$ is a proper
+divisor of $D$, and the legal area-one profiles whose obstruction vanishes
+modulo $5$ are exactly
+
+```math
+\boxed{
+p\in
+P_m
+:=
+\left\{
+20j+4,\ 20j+7,\ 20j+10:
+0\le j<m
+\right\}.}
+\tag{CTF-R19b.3}
+```
+
+All $3m$ profiles in (CTF-R19b.3) are inclusion-minimal in the projected
+zero fiber and are projected-cap-primitive. Their positive-gap defect ranks,
+equivalently their SDP-R18a semimodule generator numbers, are
+
+```math
+\boxed{
+\delta\!\left(L^{(20j+4)}\right)=12m+1,
+\qquad
+\delta\!\left(L^{(20j+7)}\right)
+=
+\delta\!\left(L^{(20j+10)}\right)
+=12m+2.}
+\tag{CTF-R19b.4}
+```
+
+In particular, projected inclusion-minimal cap-primitive atoms have
+unbounded generator rank. Every shortest defect arc in these examples has
+$h_i+d_i=2$ and source
+$3^{d_i-1}(2^{h_i}-1)=1<5$; projected closure pins this source to the exact
+least residue predicted by its complementary arc block.
+
+**Proof.** The identities
+
+```math
+5n-8u=1,
+\qquad
+5z-3u=1
+```
+
+give coprimality. Moreover
+
+```math
+\frac{2^n}{3^u}
+=
+\left(\frac{2^8}{3^5}\right)^{4m}
+\frac{2^5}{3^3}
+>1,
+```
+
+so $D>0$. Since $(n,u)\equiv(1,3)\pmod4$, one has
+$2^n\equiv3^u\pmod5$. Thus $5\mid D$, and $m\ge1$ makes this divisor
+proper: the displayed ratio and the factor $3^u$ both increase with $m$,
+while at $m=1$ one has
+$D=2^{37}-3^{23}=43{,}295{,}774{,}645>5$.
+
+The relation $5z=3u+1$ gives, for $0\le t<u$,
+
+```math
+\left\lfloor\frac{tz}{u}\right\rfloor
+=
+\left\lfloor\frac{3t}{5}\right\rfloor.
+```
+
+Consequently
+
+```math
+a=(01011)^{4m}011.
+\tag{CTF-R19b.5}
+```
+
+Reducing (CTF-R19b.2) modulo $5$ gives a $20$-periodic block followed by a
+three-term tail:
+
+```math
+\begin{aligned}
+(\omega_0,\ldots,\omega_{19})
+&\equiv
+(4,1,3,2,1,3,2,1,4,2,1,4,2,3,4,2,3,4,1,3),\\
+(\omega_{20m},\omega_{20m+1},\omega_{20m+2})
+&\equiv(4,1,3)
+\pmod5.
+\end{aligned}
+\tag{CTF-R19b.6}
+```
+
+Indeed, four copies of the five-letter word multiply the character weight
+by
+$2^{4(5+3)}3^{-20}\equiv1\pmod5$. The displayed $20$-block sums to zero
+and the tail sums to three, so
+
+```math
+S:=\sum_{t=0}^{u-1}\omega_t\equiv3\pmod5.
+\tag{CTF-R19b.7}
+```
+
+The area-one profile is legal exactly when $a_{p-1}=1$. At any common
+height $H\ge1$, its character is the unit multiple
+
+```math
+2^{H-1}(2S-\omega_p).
+```
+
+It therefore vanishes modulo $5$ exactly when $\omega_p=1$. The positions
+with weight one in a $20$-block are
+$p\equiv1,4,7,10,18\pmod{20}$; intersecting them with
+$a_{p-1}=1$ leaves $p\equiv4,7,10\pmod{20}$. The tail contributes no
+additional legal position, proving (CTF-R19b.3).
+
+The empty ideal has nonzero character because $S\equiv3\pmod5$, and it is
+the only strict subideal of an area-one profile. Each hit is therefore
+inclusion-minimal. Its sole raw cap has character
+$\omega_p\equiv1\pmod5$, proving projected cap-primitivity.
+
+Finally, the gap edit is
+
+```math
+g_{p-1}=0,
+\qquad
+g_p=a_p+1,
+\qquad
+g_t=a_t\quad(t\notin\{p-1,p\}).
+```
+
+Thus the support loses the old root at $p-1$ and gains a root at $p$ only
+when $a_p=0$. Equation (CTF-R19b.5) gives $a_p=1$ at
+$p\equiv4\pmod{20}$ and $a_p=0$ at $p\equiv7,10\pmod{20}$, proving
+(CTF-R19b.4). An untouched $11$ factor supplies a defect arc with
+$h_i=d_i=1$, so the minimum of $h_i+d_i$ is two; every minimizing source is
+therefore one. The projected full-lap identity gives its complementary
+residue pin. $\square$
+
+### CTF-R19c. Cap Boundary Flux And Conditional Rank-$41$ Reduction
+
+**Status:** Boundary-flux identities and the conditional high-rank iteration
+are proved for full-obstruction-zero positive integral endpoint-displayed
+legal profiles on a fixed coprime row with $D>1$ and nonzero empty-ideal
+class. The rank-$41$ cap-existence implication stated below remains open.
+Its positive-cycle exclusion corollary additionally assumes the conditional
+SDP-R8 lower bound, including that result's CC-R11 and IA-R9.0 imports.
+
+Put
+
+```math
+A:=\mathsf A_a^{\mathrm{br}},
+\qquad
+\alpha_t:=2^{a_t+1},
+\qquad
+v:=v^{\mathrm{temp}}(L)=A\eta,
+\qquad
+\eta\in\mathbb Z_{>0}^u.
+```
+
+For $1\le h\le H$, define
+
+```math
+e^{(h)}:=\mathbf1_{\{L\ge h\}},
+\qquad
+s_h:=v\odot e^{(h)}
+=\operatorname{Cap}_{H-h}(L).
+\tag{CTF-R19c.1}
+```
+
+There is the exact integer boundary decomposition
+
+```math
+\boxed{
+s_h
+=
+A\left(\eta\odot e^{(h)}\right)
++\beta_h,
+\qquad
+\beta_{h,t}
+=
+\alpha_t\eta_{t+1}
+\left(e_t^{(h)}-e_{t+1}^{(h)}\right).}
+\tag{CTF-R19c.2}
+```
+
+Let the cyclic components of
+$J_h:=\{t:L_t\ge h\}$ be
+
+```math
+[p_j+1,q_j],
+\qquad 1\le j\le c_h,
+```
+
+so $p_j$ is immediately before an entrance and $q_j$ is the corresponding
+exit. With the CTF-R8 character weights $\vartheta_{a,t}$, define the
+theorem-local cap potential
+
+```math
+\operatorname{Pot}^{\mathrm{cap}}_t
+:=
+\vartheta_{a,t}\eta_t\pmod D,
+\qquad
+\operatorname{Pot}^{\mathrm{cap}}_u
+:=\operatorname{Pot}^{\mathrm{cap}}_0.
+\tag{CTF-R19c.3}
+```
+
+Then
+
+```math
+\boxed{
+\operatorname{Char}_a(s_h)
+\equiv
+3\sum_{j=1}^{c_h}
+\left(
+\operatorname{Pot}^{\mathrm{cap}}_{q_j+1}
+-
+\operatorname{Pot}^{\mathrm{cap}}_{p_j+1}
+\right)
+\pmod D.}
+\tag{CTF-R19c.4}
+```
+
+The index $q_j+1$ is read cyclically. Since $3$ is a unit modulo $D$, cap
+compatibility is exactly zero total endpoint flux:
+
+```math
+\boxed{
+D\mid\operatorname{Char}_a(s_h)
+\iff
+\sum_{j=1}^{c_h}
+\left(
+\operatorname{Pot}^{\mathrm{cap}}_{q_j+1}
+-
+\operatorname{Pot}^{\mathrm{cap}}_{p_j+1}
+\right)
+\equiv0\pmod D.}
+\tag{CTF-R19c.5}
+```
+
+The same formula, with the sum restricted to any chosen nonempty union of
+components, is the exact CTF-R15 component-lowering test.
+
+The vertical cap response also has a one-coordinate first-return normal
+form. Put
+
+```math
+\rho_k
+:=
+\left(A^{-1}\operatorname{Cap}_k(L)\right)_0,
+\qquad -1\le k\le H.
+```
+
+Positive Green geometry and the nonempty codistance layers give
+
+```math
+\boxed{
+0=\rho_{-1}<\rho_0<\cdots<\rho_H=\eta_0\in\mathbb Z.}
+\tag{CTF-R19c.6}
+```
+
+For every $k$,
+
+```math
+\boxed{
+\rho_k\in\mathbb Z
+\iff
+A^{-1}\operatorname{Cap}_k(L)\in\mathbb Z^u
+\iff
+D\mid\operatorname{Char}_a(\operatorname{Cap}_k(L)).}
+\tag{CTF-R19c.7}
+```
+
+Thus a cap-primitive full-zero tower is exactly a strictly increasing
+rational response walk whose first integer return after zero is its
+terminal state.
+
+There is an exact visibility split for descent rank. Define
+
+```math
+f_1(L)
+:=
+\#\{t:a_t=1,\ L_{t+1}=L_t\},
+\qquad
+d_-(L)
+:=
+\#\{t:L_{t+1}<L_t\}.
+```
+
+Then
+
+```math
+\boxed{
+\delta(L)=f_1(L)+d_-(L).}
+\tag{CTF-R19c.8}
+```
+
+Every flat defect counted by $f_1(L)$ is invisible in every cap boundary
+vector $e_t^{(h)}-e_{t+1}^{(h)}$. Hence high rank alone does not supply
+many cap-flux terms. The area-one proper-quotient family in CTF-R19b is the
+extreme calibration: height one and one strict drop coexist with unbounded
+projected rank carried almost entirely by flat defects.
+
+Consider the still-open implication
+
+```math
+\boxed{
+D>1,
+\quad
+\text{full-$D$ zero positive legal }L\ne0,
+\quad
+\delta(L)\ge41
+\Longrightarrow
+\exists\,0\le k<H:
+\rho_k\in\mathbb Z.}
+\tag{CTF-CF41}
+```
+
+If CTF-CF41 holds, no nonzero full-$D$ zero positive legal profile with
+$\delta\ge41$ exists on a branch whose empty-ideal class is nonzero. Indeed,
+the compatible cap gives a strict legal full-$D$ zero child with positive
+integral repayment. SDP-R18c gives
+
+```math
+\delta(L')\ge\delta(L)\ge41.
+```
+
+Reapply CTF-CF41 afresh to the child. Height falls by one at every step,
+while the rank hypothesis persists, so iteration reaches the zero profile
+as full-$D$ zero, contradicting the CRF-F7/CTF-R13b nonzero empty-ideal
+class. The response, cap potential, components, and circuit pins are
+recomputed after each deletion; no parent potential is transported
+unchanged. Under the hypotheses of SDP-R8, that result supplies
+$\delta\ge41$ for a hypothetical positive cycle, so the same iteration
+excludes that branch.
+
+**Proof.** At coordinate $t$,
+
+```math
+s_{h,t}
+=
+\left(
+\alpha_t\eta_{t+1}-3\eta_t
+\right)e_t^{(h)}.
+```
+
+Subtracting
+$A(\eta\odot e^{(h)})_t$ gives (CTF-R19c.2). The weight identity
+
+```math
+\alpha_t\vartheta_{a,t}
+=3\vartheta_{a,t+1}
+```
+
+is exact before the terminal edge and holds modulo $D$ across it. Summing
+(CTF-R19c.2) over the entrance and exit boundaries of each component gives
+(CTF-R19c.4). The endpoint root has $e_0^{(h)}=0$, so
+$\operatorname{Char}_a(A(\eta\odot e^{(h)}))=0$ modulo $D$. This proves
+(CTF-R19c.5) and its component-union specialization.
+
+CTF-R14's positive cap responses increase strictly because every
+codistance layer is nonempty and $A^{-1}$ is strictly positive, proving
+(CTF-R19c.6). The character identity
+$\operatorname{Char}_a(q)=D(A^{-1}q)_0$ and the cyclic cokernel criterion
+give (CTF-R19c.7). Finally, binary legality partitions every positive gap
+into either a flat one-edge or a strict drop, proving (CTF-R19c.8). The
+conditional iteration uses CTF-R13b/CTF-R15 legal lowering, CTF-R1 positive
+integral descent, CRF-F7 for the nonzero empty class, and SDP-R18c. The
+cycle-exclusion corollary additionally invokes SDP-R8 with its stated
+imports. $\square$
+
+CTF-CF41 is weaker than universal CTF-C1 because it is restricted to
+$\delta\ge41$, but under the hypotheses of SDP-R8 it is already sufficient
+for positive-cycle exclusion. The first exact unproved arrow is now terminal
+full-scale cancellation plus
+$\delta\ge41$ forcing a proper-level zero endpoint flux. CTF-R2--CTF-R3 do
+not presently supply that arrow.
+
 ## 2. Open boundary
 
 ### CTF-C1. Universal proper-cap descent
@@ -7047,6 +7455,8 @@ here.
 | CTF-R18c | CTF-R18--CTF-R18b, CC-R11, IA-R9.0, and the imported verified basin below $2^{71}$ |
 | CTF-R19 | CTF-R18--CTF-R18a and the positive-$D$ specialization of NDC-R10 |
 | CTF-R19a | CTF-R19, CC-R11, and IA-R9.0 for the one-defect exclusion; CTF-R19 alone for the two-defect formulas |
+| CTF-R19b | CTF-R13a character weights, area-one legal ideals, CTF-R19 defect sources, and SDP-R18a generator rank |
+| CTF-R19c | CTF-R1 character integrality, CTF-R8 character weights, CTF-R13b/CRF-F7 nonzero empty class, CTF-R14 positive cap responses, CTF-R15 component lowering, and SDP-R18c cap-rank monotonicity; the positive-cycle exclusion corollary additionally uses SDP-R8 with its CC-R11 and IA-R9.0 imports |
 
 The byte-exact received sources are:
 

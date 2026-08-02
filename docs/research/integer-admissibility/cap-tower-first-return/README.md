@@ -1,7 +1,7 @@
 # Cap-Tower First-Return Workspace
 
-Status: active positive-geometry results workspace; `CTF-R1`--`CTF-R19a`
-audited through 2026-07-31
+Status: active positive-geometry results workspace; `CTF-R1`--`CTF-R19c`
+audited through 2026-08-01
 Opened: 2026-07-27
 
 This workspace audits a proposed height-independent organization of the
@@ -29,9 +29,10 @@ energy. That claim is audited here as a secondary interface to `IA-R3`; the
 workspace remains centered on cap towers and first-return contraction.
 
 The active program direction is
-[`IA Directions 05`](../directions/ia-directions-05.md). It makes primitive
-same-bridge first-return exclusion the lead coprime closure target while
-retaining vertical cap descent as an alternate open theorem.
+[`IA Directions 05`](../directions/ia-directions-05.md). It makes full-scale
+neutral-filter existence the lead coprime target; `CTF-CF41` is its sufficient
+cap-flux specialization, while universal cap descent and sharp atomic
+classification remain stronger open statements.
 
 ## Documents
 
@@ -62,7 +63,7 @@ retaining vertical cap descent as an alternate open theorem.
   — same-class, interval, rational cap-deletion, and rational first-return
   scope audit.
 - [`cap-tower-first-return-results.md`](./cap-tower-first-return-results.md)
-  — standalone proved `CTF-R1`--`CTF-R19a` results and conjectural boundary.
+  — standalone proved `CTF-R1`--`CTF-R19c` results and conjectural boundary.
 - [`cap-tower-first-return-emp-results.md`](./cap-tower-first-return-emp-results.md)
   — durable exact finite cap-tower and first-return graph findings.
 - [`prompts/positive-closure-2026-07-27.md`](./prompts/positive-closure-2026-07-27.md)
@@ -93,6 +94,6 @@ alignment, coarea slack, and legal first-return geometry.
 - The positive first-return product identity is not called the full
   low-height span-area budget unless the additive weighted identity is
   separately derived.
-- Proposed primitive-cap exclusion and absence of positive first-return
-  circuits remain conjectural until proved.
+- Universal cap descent, sharp primitive first-return exclusion, and the
+  rank-$41$ cap-flux implication remain conjectural until proved.
 - No computation is authorized merely by opening this workspace.

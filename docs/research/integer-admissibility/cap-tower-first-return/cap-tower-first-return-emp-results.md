@@ -1,6 +1,6 @@
 # Cap-Tower First-Return Empirical Results
 
-**Date:** 2026-07-30
+**Date:** 2026-08-01
 
 **Status:** Active empirical-results layer
 
@@ -2279,3 +2279,556 @@ proposed roots are not assumed to be true minima of a positive integral
 CTF-R3 circuit. The finding therefore proves neither a row-uniform radius nor
 that a full-zero candidate can reach the terminal frontier. It makes no
 claim on another row or on $m_{\mathrm{top}}(L)<3$.
+
+## CTF-E20. Projected minimal-atom rank and shortest-source controls
+
+**Status:** Empirical — exhaustive on the two stated exact finite domains;
+independently reconstructed and audited.
+
+**Question and definitions.** Does any rank cutoff survive after replacing
+full obstruction zero by zero modulo a proper divisor $q\mid D$, even if the
+profile is inclusion-minimal in that projected zero fiber, is
+$q$-cap-primitive, and its shortest CTF-R19 defect sources equal the least
+residues forced by their complementary blocks? The measured rank is
+
+```math
+\delta(L)
+=
+\#\{t:g_t>0\}
+=
+\mu_{\Gamma_{u,z}}(\Delta_L),
+\qquad
+g_t=a_t+L_t-L_{t+1}.
+```
+
+For a defect arc with gap height $h_i$ and temporal distance $d_i$, the
+source is
+
+```math
+q_i=3^{d_i-1}(2^{h_i}-1).
+```
+
+An **exact least-residue pin** means $0<q_i<q$ and the complementary
+full-lap equation predicts the residue $q_i$ itself modulo $q$.
+
+**Domain.** The first audit consumes the frozen CTF-E16 catalog of all $277$
+coordinatewise inclusion-minimal projected-zero profile--modulus records on
+the thirteen proper-divisor panels listed there. Its input SHA-256 is
+`92d5ee72194193853d3f81c8aea9cf6d0aa81c8278d9539a52d9643188f1fff7`.
+
+The second audit exhausts every legal area-one profile on
+
+```math
+(n,u,z;q)=(197,123,74;5),
+```
+
+namely $73$ profiles. This is the $m=6$ row of the exact infinite family in
+CTF-R19b.
+
+**Method and arithmetic.**
+`tools/analyze_ctf_projected_atom_rank.py` pins and revalidates the complete
+CTF-E16 input. It independently reconstructs the mechanical word, character
+weights, raw and normalized proper caps, legal gap word, all strict-downset
+minimality tests, defect arcs, complementary compositions, and full-$D$
+residue. The minimality audit examines $568{,}098$ cached strict-downset
+states.
+
+`tools/probe_ctf_projected_single_cell.py` constructs every legal one-cell
+profile on the declared row and independently records the empty-ideal, sole
+cap, and profile residues modulo $5$, rank, and every shortest defect arc.
+Both tools use exact Python integers, stream CSV/JSONL output, checkpoint
+durably, refuse overwrite, and leave empty failure streams on these runs.
+
+**Finding.** All $277$ frozen projected atoms have rank greater than two:
+
+```math
+\begin{array}{c|rrrrrrrrr}
+\delta&3&4&5&6&7&8&9&10&11\\
+\hline
+\#&3&2&7&24&66&74&67&33&1.
+\end{array}
+```
+
+The analyzer checks $684$ shortest arcs. Every source satisfies
+$0<q_i<q$, and all $684$ are the exact least residues predicted by their
+complementary blocks. None of the $277$ profiles is full-$D$ zero.
+
+On row $(197,123,74;5)$, exactly $18$ of the $73$ legal one-cell profiles
+are inclusion-minimal projected-zero and projected-cap-primitive. Six have
+rank $73$ and twelve have rank $74$; hence every hit lies above the
+cycle-facing cutoff $40$. Their $450$ shortest arcs all have source below
+$5$ and all satisfy the exact least-residue pin. One decisive record is
+
+```math
+L=e_4,
+\qquad
+g_3=0,
+\qquad
+g_4=2,
+\qquad
+\delta(L)=73,
+```
+
+with empty-ideal, sole-cap, and profile residues
+
+```math
+3, 1, 0\pmod5,
+```
+
+respectively. CTF-R19b proves that this one-cell behavior extends to an
+unbounded exact family; the finite run is a reproducible verification, not
+the basis of that theorem.
+
+**Artifacts.**
+
+- [combined round summary](../../../../working_data/cap_tower_first_return/ctf_projected_rank_controls_20260801_summary.md)
+- [frozen projected-atom input](../../../../working_data/cap_tower_first_return/ctf_conditioned_incidence_20260730_minimal_qzero_profiles.csv)
+- [projected-atom audit summary](../../../../working_data/cap_tower_first_return/ctf_projected_atom_rank_20260801_summary.md)
+- [per-atom rank records](../../../../working_data/cap_tower_first_return/ctf_projected_atom_rank_20260801_records.csv)
+- [projected-atom shortest arcs](../../../../working_data/cap_tower_first_return/ctf_projected_atom_rank_20260801_shortest_arcs.csv)
+- [panel/rank aggregates](../../../../working_data/cap_tower_first_return/ctf_projected_atom_rank_20260801_panel_rank_aggregates.csv)
+- [projected-atom witnesses](../../../../working_data/cap_tower_first_return/ctf_projected_atom_rank_20260801_witnesses.jsonl)
+- [projected-atom metadata](../../../../working_data/cap_tower_first_return/ctf_projected_atom_rank_20260801_metadata.json)
+- [projected-atom log](../../../../working_data/cap_tower_first_return/ctf_projected_atom_rank_20260801.log)
+- [projected-atom launcher](../../../../working_data/cap_tower_first_return/run_ctf_projected_atom_rank_20260801.zsh)
+- [one-cell audit summary](../../../../working_data/cap_tower_first_return/ctf_projected_single_cell_20260801_summary.md)
+- [all one-cell records](../../../../working_data/cap_tower_first_return/ctf_projected_single_cell_20260801_records.csv)
+- [one-cell projected atoms](../../../../working_data/cap_tower_first_return/ctf_projected_single_cell_20260801_hits.csv)
+- [one-cell shortest arcs](../../../../working_data/cap_tower_first_return/ctf_projected_single_cell_20260801_shortest_arcs.csv)
+- [one-cell witnesses](../../../../working_data/cap_tower_first_return/ctf_projected_single_cell_20260801_witnesses.jsonl)
+- [one-cell metadata](../../../../working_data/cap_tower_first_return/ctf_projected_single_cell_20260801_metadata.json)
+- [one-cell log](../../../../working_data/cap_tower_first_return/ctf_projected_single_cell_20260801.log)
+- [one-cell launcher](../../../../working_data/cap_tower_first_return/run_ctf_projected_single_cell_20260801.zsh)
+
+The derived projected-atom record, shortest-arc, and aggregate SHA-256 values
+are, respectively,
+
+```text
+bd74e7c6f75f34c3204b3366277ab11dc95be3216a00febe091b1b42ddc54c9f
+582ef18ac061e685e96929bebbba22ab25088fde1ed99392bf619661fb1b9bb0
+f67ebfe5c3233a180d632e39ae3e5e7dd64ac800f472c5ee2a02f68fc926de01
+```
+
+The one-cell record, hit, and shortest-arc SHA-256 values are
+
+```text
+849a827ae3d2dbcb8f7ba98596e64ae4d2a6985059a2d7c0b58bee275f2f000a
+a16b73c236d081d8bc0c76c33d13700dd6cab9acb62ad69bcff7c147303765d2
+804ae3027bb7de7c9d265f7063adf3c77f7508dac64a4f75bd4af9e1db63059b
+```
+
+The projected-atom analyzer/test SHA-256 values are
+`739e7da08bef582e6e59d86d5f930686017951a1b5fa36570b1f3cf6ce77f1e8`
+and
+`69e85e389baedc362d0c9738a9b08fd57e64b493b2ec9b8664330bfbbf1b668f`.
+The one-cell probe/test values are
+`9abc075735d96c836098a1c0dd728798f4d2fbc9f5260979b2aa8d464b3708c6`
+and
+`72964a9294bc1c199183b70d7be753607dfc82e43ceb4ea7b23153c23e814b4e`.
+
+**Reproducibility.**
+
+```text
+screen -dmS ctf-projected-atom-20260801 /bin/zsh USER_HOME/Desktop/Projects/collatz/working_data/cap_tower_first_return/run_ctf_projected_atom_rank_20260801.zsh
+screen -dmS ctf_projected_cell_20260801 /bin/zsh USER_HOME/Desktop/Projects/collatz/working_data/cap_tower_first_return/run_ctf_projected_single_cell_20260801.zsh
+```
+
+The analyzers pass Ruff and their two focused three-test files under Python
+3.12.4.
+
+**Research significance.** Proper-factor projection destroys every tested
+rank mechanism. Inclusion-minimality, cap-primitivity, and even exact
+shortest-source pinning coexist with arbitrarily high generator rank. A
+proof of a full-scale rank cutoff must therefore use information absent from
+each proper quotient: simultaneous coordination over the full determinant,
+the positive integral lift, or a theorem promoting that global cancellation
+to a removable legal upper filter.
+
+**Boundary.** These are proper-quotient controls, not CTF-C2 candidates.
+They do not jointly impose full-$D$ obstruction zero, positive integral
+repayment, the CTF-R2 pins, the CTF-R3 closure identity, or the canonical
+budget. They neither test nor falsify the proposed full-modulus bound
+$\mu_{\Gamma_{u,z}}(\Delta_L)\le2$, and make no claim beyond the two exact
+finite domains. The unbounded extension is the separately proved
+factor-local statement CTF-R19b.
+
+## CTF-E21. Exact projected cap-to-filter hierarchy
+
+**Status:** Empirical — exhaustive on the declared exact finite
+proper-quotient domain; independently reconstructed and audited.
+
+**Question and definitions.** For a projected-obstruction-zero legal profile
+$L$, how often does a strict projected-zero child arise by successively more
+general removable geometries: a canonical cap ribbon, a proper union of
+complete CTF-R15 superlevel components, or an arbitrary upper filter with a
+small minimal antichain?
+
+For $M<L$, put
+
+```math
+F_{L/M}:=I(L)\setminus I(M),
+\qquad
+\operatorname{fgen}_L(M)
+:=
+\left|\operatorname{Min}_{\Gamma}(F_{L/M})\right|.
+```
+
+By SDP-R18d, $F_{L/M}$ is an upper filter, its minimal antichain is unique,
+and $M$ remains in the projected-zero fiber exactly when the filter deletion
+charge vanishes modulo the displayed proper divisor $q\mid D$.
+
+**Domain.** The analyzer pins the $74{,}943$-row primary and $66{,}480$-row
+row-27-ladder CTF-E16 projected-zero tables. Deduplication by $(n,u,q,L)$
+leaves exactly $75{,}793$ profiles on the thirteen panels
+
+```math
+\begin{aligned}
+&(12,7,5;23),\ (13,8,5;7),\ (18,11,7;11),\\
+&(23,14,9;79),\ (23,14,9;45641),\\
+&(27,17,10;q),
+\quad
+q\in\{5,71,355,14303,71515,1015513\},\\
+&(29,18,11;137),\ (29,18,11;1090879).
+\end{aligned}
+```
+
+The companion input declares all $277$ coordinatewise inclusion-minimal
+projected-zero profiles on those panels. The three input SHA-256 values are
+
+```text
+fec0cae837e98957ec39996a63ca2b31bb99d23dc5770963fb1f25d57fdbd22c
+1cfb135fe3a2ea3fcba44ad4bc1ad587117d3ee68b1e35401b69ffe5d5150be6
+92d5ee72194193853d3f81c8aea9cf6d0aa81c8278d9539a52d9643188f1fff7
+```
+
+**Method and arithmetic.**
+`tools/analyze_ctf_neutral_filter_hierarchy.py` independently reconstructs
+the mechanical word, legal gap word, character residue, cap residues,
+gap-poset ideal, upper closures, and minimal-atom containment for every row.
+It uses exact Python integers. For a cap-free profile it exhausts incomparable
+minimal-generator antichains in increasing cardinality through six and tests
+the exact upper-filter deletion charge modulo $q$.
+
+Two source-identical schema-v4 runs were made. The exact-minimum run disables
+component priority, while the ladder run inserts every nonempty proper union
+of complete temporal components of one superlevel between caps and general
+filters. The analyzer SHA-256 frozen in both metadata files is
+`c7c51fc4c2ed0371bed7eec983f330bbdb0bd2474357e50444a4893982332128`.
+
+**Finding 1 — exact non-cap minima.** There are $35{,}627$ projected-neutral
+cap-ribbon profiles and $277$ projected atoms. Every one of the remaining
+$39{,}889$ cap-free non-atoms has exact filter-generator minimum at most six:
+
+```math
+\begin{array}{c|rrrrrr}
+\operatorname{fgen}_{\min}&1&2&3&4&5&6\\
+\hline
+\#&26412&9761&3395&268&45&8.
+\end{array}
+```
+
+Thus $99.1953\%$ of cap-free non-atoms have minimum at most three, while the
+eight six-generator cases are exact minima rather than unresolved lower
+bounds. The exhaustive search evaluates $7{,}219{,}627$ antichain-generated
+candidate filters.
+
+**Finding 2 — component ladder.** With cap priority followed by proper
+component unions, the exact funnel is
+
+```math
+\begin{array}{c|rrrr}
+\text{class}
+&\text{cap}
+&\text{component union}
+&\text{residual filter}
+&\text{projected atom}\\
+\hline
+\#&35627&19217&20672&277.
+\end{array}
+```
+
+Caps plus components cover $54{,}844$ of the $75{,}516$ non-atoms,
+or $72.6257\%$. The residual exact-minimum distribution is
+
+```math
+\begin{array}{c|rrrrrr}
+\operatorname{fgen}_{\min}&1&2&3&4&5&6\\
+\hline
+\#&7693&9451&3216&263&41&8.
+\end{array}
+```
+
+The component layer absorbs $18{,}719$ of the pure $k=1$ class, but only
+$310,179,5,4,0$ profiles from the respective pure $k=2,3,4,5,6$ classes.
+Consequently $k=2$ is the modal residual class, and the eight-case $k=6$
+tail is unchanged.
+
+**Finding 3 — rank visibility.** With the exact split
+
+```math
+\delta(L)=f_1(L)+d_-(L)
+```
+
+from CTF-R19c, call a profile drop-rich, balanced, or flat-rich according as
+$d_->f_1$, $d_-=f_1$, or $d_-<f_1$. Caps are $67.5948\%$ drop-rich and
+component unions are $65.9520\%$ drop-rich. By contrast, residual principal
+filters are $46.4708\%$ flat-rich, and projected atoms are $70.3971\%$
+flat-rich. On this domain, whole-component lowering therefore extends the
+same drop-visible boundary class as whole caps; it does not absorb the deepest
+general-filter tail.
+
+**Finding 4 — exhaustive residual two-generator geometry.** A second
+source-pinned analyzer enumerates every incomparable generator pair on all
+$9{,}451$ residual $k=2$ profiles. Among $3{,}301{,}583$ candidate pairs,
+$28{,}507$ are neutral. Of these, $22{,}052$ are disjoint principal-cone
+pairs with the exact two-term identity
+
+```math
+\tau(x)+\tau(y)=0,
+```
+
+and $6{,}455$ overlap in one principal join, with identity
+
+```math
+\tau(x)+\tau(y)-\tau(x\vee y)=0.
+```
+
+Every one of the $57{,}014$ constituent principal-cone occurrences is a
+temporal staircase arc. This is the finite empirical realization of the
+proved SDP-R18e principal-cone path valuation.
+
+At profile level, exhaustive pair enumeration gives the intrinsic ladder
+
+```math
+\begin{array}{c|rrr}
+\text{first available family}
+&\text{one-layer pair}
+&\text{disjoint thick pair}
+&\text{single-join only}\\
+\hline
+\#&3363&5565&523.
+\end{array}
+```
+
+Thus $8{,}928$ of the $9{,}451$ residual profiles, or $94.4662\%$, admit
+some disjoint two-term cancellation; the remaining $523$ require the join
+correction. These availability classes do not depend on which minimum-area
+witness the hierarchy analyzer selected.
+
+The census tool is `tools/analyze_ctf_k2_filter_geometry.py`. It pins the
+component-ladder record SHA-256
+`48fa06213fa1a02e6da032b557eb0930ac917e94a157aedd4b998753370f1e1c`;
+its own frozen SHA-256 is
+`470e774712b255c11d262e0e8df93e71bc6f30a3ba66ba6c3cd0f76c126e4855`.
+
+**Artifacts and audit.** The standalone
+[`combined round summary`](../../../../working_data/cap_tower_first_return/ctf_neutral_filter_hierarchy_20260801_summary.md)
+gives the exact tuning history, definitions, cross-tabs, panel cautions,
+commands, and complete artifact map. Canonical raw outputs are:
+
+- [exact-minimum records](../../../../working_data/cap_tower_first_return/ctf_neutral_filter_exact_min_k6_v4_20260801_records.csv)
+- [exact-minimum witnesses](../../../../working_data/cap_tower_first_return/ctf_neutral_filter_exact_min_k6_v4_20260801_witnesses.jsonl)
+- [exact-minimum aggregates](../../../../working_data/cap_tower_first_return/ctf_neutral_filter_exact_min_k6_v4_20260801_panel_aggregates.csv)
+- [exact-minimum metadata](../../../../working_data/cap_tower_first_return/ctf_neutral_filter_exact_min_k6_v4_20260801_metadata.json)
+- [exact-minimum log](../../../../working_data/cap_tower_first_return/ctf_neutral_filter_exact_min_k6_v4_20260801.log)
+- [component-ladder records](../../../../working_data/cap_tower_first_return/ctf_neutral_filter_component_ladder_k6_v4_20260801_records.csv)
+- [component-ladder witnesses](../../../../working_data/cap_tower_first_return/ctf_neutral_filter_component_ladder_k6_v4_20260801_witnesses.jsonl)
+- [component-ladder aggregates](../../../../working_data/cap_tower_first_return/ctf_neutral_filter_component_ladder_k6_v4_20260801_panel_aggregates.csv)
+- [component-ladder metadata](../../../../working_data/cap_tower_first_return/ctf_neutral_filter_component_ladder_k6_v4_20260801_metadata.json)
+- [component-ladder log](../../../../working_data/cap_tower_first_return/ctf_neutral_filter_component_ladder_k6_v4_20260801.log)
+- [all neutral two-generator pairs](../../../../working_data/cap_tower_first_return/ctf_k2_filter_geometry_20260801_neutral_pairs.csv)
+- [two-generator profile ladder](../../../../working_data/cap_tower_first_return/ctf_k2_filter_geometry_20260801_profiles.csv)
+- [two-generator panel aggregates](../../../../working_data/cap_tower_first_return/ctf_k2_filter_geometry_20260801_panel_aggregates.csv)
+- [two-generator metadata](../../../../working_data/cap_tower_first_return/ctf_k2_filter_geometry_20260801_metadata.json)
+- [two-generator log](../../../../working_data/cap_tower_first_return/ctf_k2_filter_geometry_20260801.log)
+
+The record, aggregate, and witness SHA-256 values are, respectively,
+
+```text
+397009b044772a3cd510ca805cd5f52692bacebe0fd951dee1b8f76f7585db17
+81841143bb43ac2714f4d850ee7aee434340197feb9f1d631f4ce1c50c7727b2
+89f46745f22646ed64cc9cdf4eaa52dc9b3698691fffbd689cd3b97bc5902c6b
+
+48fa06213fa1a02e6da032b557eb0930ac917e94a157aedd4b998753370f1e1c
+927db49224a11612d4c8c127a015ab1adc261c34e33296b8420e3b662383e2c9
+337e476aa050c94ca4e39de0d17cb86ad99f4e23adaeaaddf24b24efa60d3fec
+
+a9964c8596b462a9c5f65eea0b6a556fd94a72af3018503cdb42918d14670bb2
+a3729e03f62cc04d9511cf001dac5a55599d9c3a66692fb3b826b76a1be89704
+cf7f78011c1d818aca47475950970a4eece4db6a89788d9fb6b597f24890beee
+```
+
+The independent audit checked all $75{,}793$ unique profile keys, all
+$75{,}516$ witnesses in each run, all $19{,}217$ component reconstructions,
+and all $55$ and $61$ aggregate rows. Every witness residue is zero, the two
+failure streams are empty, and metadata equals the final checkpoint byte for
+byte. The two-generator census independently checks every one of its
+$28{,}507$ neutral-pair identities and all eight panel aggregates; its
+failure stream is also empty.
+
+**Reproducibility.** The detached commands are
+
+```text
+screen -dmS ctf_filter_exact_min_k6_v4_20260801 /bin/zsh USER_HOME/Desktop/Projects/collatz/working_data/cap_tower_first_return/run_ctf_neutral_filter_exact_min_k6_v4_20260801.zsh
+screen -dmS ctf_filter_component_k6_v4_20260801 /bin/zsh USER_HOME/Desktop/Projects/collatz/working_data/cap_tower_first_return/run_ctf_neutral_filter_component_ladder_k6_v4_20260801.zsh
+screen -dmS ctf_k2_filter_geometry_20260801 /bin/zsh USER_HOME/Desktop/Projects/collatz/working_data/cap_tower_first_return/run_ctf_k2_filter_geometry_20260801.zsh
+```
+
+Both analyzers pass Ruff and their focused four-test files under Python
+3.12.4.
+
+**Provenance.** No external literature was used in this computation round.
+The filter dictionary, principal-cone path valuation, and cap-flux identities
+are local proved results SDP-R18d--SDP-R18e and CTF-R19c. The ambient
+semimodule literature boundary remains recorded in the folder-local
+[`sources.md`](../signed-descent-polygon/sources.md).
+
+**Boundary.** Every modulus is a proper divisor of $D$. These exact finite
+results do not impose full-$D$ coordination, a positive integral response,
+the CTF-R2 pins, CTF-R3 closure identity, or the canonical budget. They prove
+neither CTF-CF41 nor any full-scale rank bound. Component unions are searched
+within one superlevel only, cap profiles are not searched for lower-priority
+witnesses, and the panel is dominated by $q=5$; no monotone law in rank or
+modulus is claimed.
+
+## CTF-E22. Full-$D$ neutral-filter atoms and positive no-wrap exposure
+
+**Status:** Empirical — exhaustive on the two declared exact finite inputs;
+the full-$D$ pair reconstruction was independently audited.
+
+**Question and definitions.** What is the least-complex geometry actually
+seen among genuine full-modulus neutral filters, and how often does the
+cheapest ideal-wide positive-mass obstruction prevent any proper neutral
+upper filter?
+
+For $x=\Phi(a,b)$ and a nonempty upper filter $F$, use the local SDP-R18f
+positive lift
+
+```math
+\operatorname{wt}_{+}(x)=2^{u+a-b}3^b,
+\qquad
+W_{+}(F)=\sum_{x\in F}\operatorname{wt}_{+}(x),
+```
+
+for which $F$ is full-$D$ neutral exactly when $D\mid W_{+}(F)$. For an
+ideal $I$, let $w_{\min}(I)$ be the least positive weight among its
+$\Gamma_{u,z}$-minimal gaps. SDP-R18f gives the exact identity
+
+```math
+\max_{\substack{F\subsetneq I\\F\text{ upper}}}W_{+}(F)
+=
+W_{+}(I)-w_{\min}(I).
+```
+
+Hence a value below $D$ is a proof that $I$ has no proper neutral upper
+filter.
+
+**Domain A — genuine neutral filters.** The first census pins all $5{,}261$
+pairs in the CTF-E15 same-fixed-height class catalog, SHA-256
+`ae96a171ae9d8433b125ddebf8daee0077985284cfad7edb86d6d880f34ecb9e`.
+Exactly $1{,}301$ pairs are coordinatewise comparable, on $1{,}298$
+distinct parents. They lie in full-modulus nonzero obstruction classes; no
+endpoint is asserted full zero.
+
+**Finding A.** Every comparable filter is a source interval atom. None is a
+cap ribbon or proper union of complete superlevel components, and none has
+filter-generator count one or two. The exact distribution is
+
+```math
+\begin{array}{c|rrrrrrr}
+\operatorname{fgen}&3&4&5&6&7&8&9\\
+\hline
+\#&9&47&258&492&394&90&11.
+\end{array}
+```
+
+Only one whole filter is one-layer and $81$ are temporal staircases, while
+every constituent principal cone is a staircase. Exhausting all $117{,}070$
+filters generated by proper subsets of the displayed minimal antichains
+finds no proper full-$D$ neutral subset. All positive path, common-height,
+root-jump, envelope, and CRT identities pass. An independent reconstruction
+reproduces every record and aggregate with zero discrepancies.
+
+**Domain B — positive-profile exposure.** The second census pins the
+complete CTF-E1 source of $1{,}552{,}622$ positive profiles on
+
+```math
+(n,u)
+\in
+\{(5,3),(7,4),(8,5),(12,7),(13,8),
+(18,11),(21,13),(23,14),(27,17),(29,18)\}.
+```
+
+The source SHA-256 is
+`0c81ce0232fc00e7cadd4cd1059f0a451602ded836f31727758ff3ebb7567621`.
+It contains no full-zero profile. All $1{,}298$ parents from Domain A are
+recovered as positive controls.
+
+**Finding B.** Exactly $56$ profiles satisfy the ideal-wide no-wrap
+certificate: all $53$ area-one ideals and three area-two height-one ribbons.
+The other $1{,}552{,}566$ profiles are exposed to at least one possible
+multiple of $D$. In particular, every ideal of area at least three in this
+ten-row universe satisfies
+
+```math
+W_{+}(I)-w_{\min}(I)\ge D.
+```
+
+The three area-two exceptions occur at
+
+```text
+(n,u,z; phases) = (12,7,5; 3,4), (23,14,9; 5,6), (23,14,9; 2,3).
+```
+
+The closest no-wrap mass is $3{,}359{,}232$ below
+$D=3{,}605{,}639$ by $246{,}407$. Relaxed profile-level heavy/seam tests at
+$k=1,2,3,4,6,9$ are also recorded as necessary-condition screens, never as
+neutral-filter hits.
+
+**Method and arithmetic.**
+`tools/analyze_ctf_full_neutral_filter_atoms.py` reconstructs the exact
+semigroup gap poset, minimal filter antichain, adjacent-join path, every
+proper generator subset, positive weights, normalized root jump, and CRT
+alignment using Python integers. `tools/analyze_ctf_positive_filter_exposure.py`
+streams the complete compressed profile table and computes exact cell
+weights, ideal minima, exposure, and separate relaxed heavy/seam necessities.
+The canonical exposure schema is v2; it durably records every no-wrap row.
+Both runs checkpoint, log progress, finish with empty failure streams, and
+have byte-identical final metadata and checkpoints.
+
+**Artifacts and reproducibility.** The
+[`combined round summary`](../../../../working_data/cap_tower_first_return/ctf_full_neutral_filter_round_20260801_summary.md)
+contains the complete artifact map, output hashes, extremal records,
+independent audit, and focused verification. Principal raw artifacts are:
+
+- [full-$D$ atom records](../../../../working_data/cap_tower_first_return/ctf_full_neutral_filter_atoms_v2_20260801_records.csv)
+- [full-$D$ parent minima](../../../../working_data/cap_tower_first_return/ctf_full_neutral_filter_atoms_v2_20260801_parents.csv)
+- [full-$D$ metadata](../../../../working_data/cap_tower_first_return/ctf_full_neutral_filter_atoms_v2_20260801_metadata.json)
+- [positive exposure aggregates](../../../../working_data/cap_tower_first_return/ctf_positive_filter_exposure_v2_20260801_aggregates.csv)
+- [all no-wrap and extremal witnesses](../../../../working_data/cap_tower_first_return/ctf_positive_filter_exposure_v2_20260801_witnesses.jsonl)
+- [positive exposure metadata](../../../../working_data/cap_tower_first_return/ctf_positive_filter_exposure_v2_20260801_metadata.json)
+- [positive exposure log](../../../../working_data/cap_tower_first_return/ctf_positive_filter_exposure_v2_20260801.log)
+
+The detached replay commands are
+
+```text
+screen -dmS ctf_full_filter_atoms_v2_20260801 /bin/zsh USER_HOME/Desktop/Projects/collatz/working_data/cap_tower_first_return/run_ctf_full_neutral_filter_atoms_v2_20260801.zsh
+screen -dmS ctf_positive_filter_exposure_v2_20260801 /bin/zsh USER_HOME/Desktop/Projects/collatz/working_data/cap_tower_first_return/run_ctf_positive_filter_exposure_v2_20260801.zsh
+```
+
+The analyzers pass Ruff and their focused four-test and ten-test files under
+Python 3.12.4. The full repository suite was not run.
+
+**Provenance.** No external mathematical source was used in this round.
+The positive lift, no-wrap maximum, path envelope, and seam gates are local
+consequences of CTF-R13a and SDP-R18d--SDP-R18f. The folder-local
+[`sources.md`](../signed-descent-polygon/sources.md) records this disposition
+prominently.
+
+**Boundary.** Domain A supplies genuine full-$D$ neutral filters but not
+full-zero parents. Domain B is a complete positive-profile census on only
+the ten displayed rows and contains no full-zero profile. Therefore Finding
+B does not prove a general area-three exposure theorem or neutral-filter
+existence inside a cycle-facing full-zero ideal. No claim is made outside
+the declared finite inputs, and the relaxed heavy/seam screens are necessary
+conditions only.
