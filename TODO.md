@@ -14,14 +14,15 @@ preserved in [`TODO-completed.md`](./TODO-completed.md).
   `docs/research/priorities.md`, but theorem status belongs in results, proof,
   and theory-index files.
 
-## P0 — IA Resonant-Extension Localization And Arithmetic Closure
+## P0 — IA Full-Scale Neutral-Filter Closure
 
-Added 2026-07-14; reframed 2026-07-18.
+Added 2026-07-14; reframed 2026-07-18 and 2026-08-01.
 
 Objective: obtain a row-uniform exclusion of nontrivial integer-cycle words by
-making at least two of structural localization, exact arithmetic
-nonvanishing, and Archimedean control meet on the same candidate family.  The
-working loop is
+forcing a nonempty proper neutral upper filter from every inclusion-minimal
+nonzero full-$D$ zero positive legal profile with $\delta\ge41$. The cap-flux
+specialization CTF-CF41 is sufficient; noncoprime transport remains separate.
+The working loop is
 
 ```text
 tractable exact data
@@ -31,14 +32,33 @@ tractable exact data
   -> close integer admissibility.
 ```
 
-The accepted organizing object is a decorated cyclic integral extension.
-RE-R1--RE-R6 now prove its class-level master-module package; further received
-inverse, noncoprime, and representative-transfer claims remain under audit.
-Theorem status continues to come from results and proof files.  Existing
-theorems must be used under their proved hypotheses, but future research is
-not confined to one inverse route.
+The current coprime organizing object is the SDP-R18 normalized semimodule
+with its legal gap ideal and removable upper filters. RE-R1--RE-R6 retain the
+class-level master-module package, and the noncoprime sheet transport remains
+open. Theorem status continues to come from results and proof files.
 
-### Accepted 2026-07-18 program reset
+### Accepted 2026-08-01 SDP/filter reorientation
+
+- [x] Added 2026-08-01 — Review and repair State Packet 09 for current-spine
+  coverage and context completeness; incorporate SDP-R18c--SDP-R18e and
+  CTF-R19b--CTF-R19c without changing the packet's major structure.
+- [x] Added 2026-08-01 — Reconcile Direction 05, the debt pointer, research
+  priorities, navigation, and this TODO around full-scale neutral filters;
+  demote rank descent, proper-quotient rank, and closed rank-three work.
+- [ ] Added 2026-08-01 — Prove full-scale neutral-filter existence from
+  inclusion-minimal full-$D$ zero, positivity, and $\delta\ge41$, using the
+  SDP-R18e principal-cone path valuation or a stronger legal-filter theorem.
+- [ ] Added 2026-08-01 — Prove CTF-CF41 by cap endpoint flux or integral
+  response, accounting separately for $\delta=f_1+d_-$ and the
+  cap-invisibility of $f_1$.
+- [ ] Added 2026-08-01 — Coordinate any prime-power cancellation to one
+  neutral legal filter modulo all of $D$; audit every proposal against the
+  CTF-R19b proper-quotient counterfamily.
+- [ ] Added 2026-08-01 — Transport the Laurent/filter structure to the
+  noncoprime sheet ring or close directed cycles of the IA-R3.28/RT-R14
+  finite partial map.
+
+### Accepted 2026-07-18 program reset — superseded as active queue
 
 - [x] Added 2026-07-18 — Preserve the dated accepted reset, evidence boundary,
   demoted routes, and governance handoff in
@@ -55,19 +75,22 @@ not confined to one inverse route.
 - [x] Added 2026-07-18 — Durably reproduce the late-prefix closure-budget
   diagnostic on the corrected WU-E3 population; promote WU-R18's exact
   comparison and bound plus the finite WU-E3 extension after review.
-- [ ] Added 2026-07-18 — Construct the six-part WU-R17/SP-R13 commuting
+- [x] Added 2026-07-18; demoted 2026-08-01 — Construct the six-part
+  WU-R17/SP-R13 commuting
   diagram only if the general-bridge complexity reduction lands exactly in
   the SP population; otherwise derive the bounded Knight/mixed-radix circuit
   produced by that reduction.
-- [ ] Added 2026-07-18 — Express WU-R18's exact suffix-numerator target
+- [x] Added 2026-07-18; demoted 2026-08-01 — Express WU-R18's exact
+  suffix-numerator target
   $2^{n-B}R-3^{u-k}H=\rho(V)$ on WU-R17's finite parameter as one candidate
   engine for a bounded-circuit reduction, not as the governing architecture.
-- [ ] Added 2026-07-18 — Prove the canonical R54 statement
+- [x] Added 2026-07-18; demoted 2026-08-01 — Prove the canonical R54 statement
    $D\nmid\operatorname{Res}(Q_J,X^u-2)$ for every legal two-Knight cap.
   Apply RBN-R4's modular factor-degree criterion first, then use RBN-R3's
   tame off-diagonal decomposition or wild-prime control only on the residual
   shared-factor families; do not return to uniform Mahler-size bounds.
-- [ ] Added 2026-07-18 — State and prove the weakest exact theorem sending
+- [x] Added 2026-07-18; superseded 2026-08-01 — State and prove the weakest
+  exact theorem sending
   every admissible nonzero legal bridge to a bounded-rank cap or explicitly
   bounded Laurent circuit.
 - [x] Added 2026-07-18 — Open the distinct prime-local coordination workspace
@@ -96,11 +119,11 @@ not confined to one inverse route.
   PLC-E1 domain.  Every one of the `738,963` caps has a common deficient prime
   power for $R_2$ and $R_3$; retain this as strong finite evidence for a
   symmetric paired theorem, not as a uniform result.
-- [ ] Added 2026-07-18 — Define a cut-invariant repayment span, or an
+- [x] Added 2026-07-18; demoted 2026-08-01 — Define a cut-invariant repayment span, or an
   equivalent exact localization object, on the RBN-R1 band and prove the
   weakest isolation/cost dichotomy that sends nonzero legal bridges toward a
   bounded cap/circuit or a macroscopic RBN-R2/Green obstruction.
-- [ ] Added 2026-07-18 — Derive Christoffel/Ostrowski concatenation for the
+- [x] Added 2026-07-18; demoted 2026-08-01 — Derive Christoffel/Ostrowski concatenation for the
   WU-R14 forced reciprocal pair and $\chi_B$ as a candidate bounded-complexity,
   weight, or return theorem before any larger Hensel-tail census.
 - [x] Added 2026-07-18 — Synchronize IA, wall-unification, resonant-extension,
@@ -399,7 +422,7 @@ here.
   first-return exclusion is the lead coprime target, interval transfer and
   peel-debt control are companion mechanisms, and lifted-cylinder cycle
   rigidity remains the exact noncoprime branch.
-- [ ] Added 2026-07-27 — Prepare the self-contained IA-05/D2 theory packet
+- [x] Added 2026-07-27; superseded 2026-08-01 — Prepare the self-contained IA-05/D2 theory packet
   for arbitrary-rank same-bridge first-return acyclicity; include CTF-N1,
   CTF-E2--CTF-E4 boundaries, and the RT-R10 interval hull, and require an
   exact ranking, proof, or minimal obstruction before authorizing another

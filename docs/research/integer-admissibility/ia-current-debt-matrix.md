@@ -1,6 +1,6 @@
 # Integer Admissibility — Debt Register Pointer
 
-Date: 2026-07-27
+Date: 2026-08-01
 
 Status: compatibility pointer; no longer a live debt matrix
 

@@ -14,14 +14,18 @@ excluded legal channel.
   to the one active sequential direction epoch.
 - [Current debt pointer](./ia-current-debt-matrix.md) — compatibility path to
   the debts embedded in the active direction.
-- [State Packet 09](./state-packets/ia-state-packet-09.md) — task-neutral
-  research state through `SDP-R18b`, retaining the inherited IA/CTF/NDC
-  theorem baseline, finite evidence, and closed-route boundaries in a
-  formula-first presentation. [Packet 08](./state-packets/ia-state-packet-08.md)
+- [State Packet 09](./state-packets/ia-state-packet-09.md) — experimental v4
+  task-neutral research state through `SDP-R18f`, `SDN-R8`, and `CTF-R19c`, retaining the inherited
+  IA/CTF/NDC theorem baseline, symbolic historical boundaries, and a compact
+  self-contained finite layer in a formula-first presentation. Its
+  [disposition audit](./state-packets/ia-state-packet-09-disposition-audit.md)
+  records the revision rule, while its
+  [provenance companion](./state-packets/ia-state-provenance-09.md) holds the
+  canonical source index. [Packet 08](./state-packets/ia-state-packet-08.md)
   remains the frozen predecessor with its separate
   [provenance companion](./state-packets/ia-state-provenance-08.md).
 - [Cap-tower first return](./cap-tower-first-return/) — active Direction 05
-  closure module for primitive positive first-return circuits.
+  positive-geometry module for cap flux and full-scale neutral filters.
 - [Signed descent polygon](./signed-descent-polygon/) — active
   contained workspace identifying the common signed descent, Knight,
   character, and bridge-boundary obstruction, with CTF retained as the
@@ -64,7 +68,7 @@ Each retained workspace states its current role in its own README.
 | [Prime-local coordination](./prime-local-coordination/) | Retained finite prime-power coordination evidence and source results. |
 | [Wall unification](./wall-unification/) | Retained lift, carry, first-loss, and closure-gap source library. |
 | [Word-floor exclusion](./word-floor-exclusion/) | Frozen Archimedean classification module; its standalone terminal route is closed. |
-| [Signed descent polygon](./signed-descent-polygon/) | Active universal signed closure and sparse-boundary unification layer; its atomic classification theorem remains conjectural. |
+| [Signed descent polygon](./signed-descent-polygon/) | Active universal signed closure, semimodule, and neutral-filter layer; full-scale filter existence remains conjectural. |
 | [Negative-determinant cycles](./negative-determinant-cycles/) | Completed sign audit, exact negative specimens, and low-descent direct-obstruction source library. |
 | [Selector phase](./selector-phase/) | Frozen source workspace with reusable selector and terminal arithmetic results. |
 | [ABC](./abc/) | Frozen layered source workspace and obstruction-mechanics model. |

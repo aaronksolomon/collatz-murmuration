@@ -1,12 +1,15 @@
-# Integer Admissibility Directions 05 — Legal-Positive Transverse Closure
+# Integer Admissibility Directions 05 — Full-Scale Neutral-Filter Closure
 
-Date: 2026-07-27
+Date: 2026-08-01
 
-Status: active working IA direction; post-Packet-06 strategy reconciliation
-draft, not a proof claim
+Status: active working IA direction; not a proof claim
 
 Updated 2026-07-28: integrated the active and discarded `IA-CJ1`--`IA-CJ7`
 conjecture dispositions; this direction epoch is now their current authority.
+
+Updated 2026-08-01: integrated `SDP-R18c`--`SDP-R18e` and
+`CTF-R19b`--`CTF-R19c`; full-scale neutral-filter existence replaces sharp
+first-return rank exclusion as the lead coprime target.
 
 Supersedes:
 [`ia-directions-04.md`](./ia-directions-04.md)
@@ -14,30 +17,31 @@ Supersedes:
 Reconciliation snapshot:
 [`ia-post-packet-06-strategy-reconciliation-2026-07-27.md`](../snapshots/ia-post-packet-06-strategy-reconciliation-2026-07-27.md)
 
+Current reorientation snapshot:
+[`ia-sdp-filter-program-reconciliation-2026-08-01.md`](../snapshots/ia-sdp-filter-program-reconciliation-2026-08-01.md)
+
 ## 1. Objective And Epoch Change
 
 The objective remains full exclusion of nontrivial positive integer cycles.
-IA-04 isolated the closest-row low-height pin--lift residual and requested a
-strategy reconciliation. That reconciliation is now complete through the
-canonical `IA-R1`--`IA-R9` consolidation, RT-R1--RT-R15, CTF-R1--CTF-R4,
-the CTF-E1--CTF-E4 finite round, and the completed review of
-[`State Packet 06`](../state-packets/ia-state-packet-06.md).
+The current reconciliation includes the canonical `IA-R1`--`IA-R9` spine,
+RT-R1--RT-R15, CTF-R1--CTF-R19c, SDP-R1--SDP-R18e, and
+[`State Packet 09`](../state-packets/ia-state-packet-09.md).
 
-The program no longer lacks exact obstruction coordinates. Its present
-bottleneck is a **legal-positive transverse closure theorem**: a
-legality-preserving extraction, rigidity, or descent statement that forces a
-hypothetical admissible bridge into a locally excluded class.
+The program no longer lacks exact obstruction coordinates or a general-rank
+legal-profile model. Its present bottleneck is a **full-scale neutral-filter
+theorem**: from a nonzero full-$D$ zero positive profile with
+$\delta\ge41$, extract a nonempty proper neutral upper filter.
 
 This epoch makes one primary strategic choice:
 
-> CTF primitive first-return exclusion is the lead coprime closure target;
-> interval-transfer and peel-debt control are its principal companion
-> mechanisms.
+> Full-$D$ neutral-filter existence is the lead coprime closure target;
+> the rank-$41$ cap-flux implication CTF-CF41 is its closest sufficient
+> specialization.
 
-The low-height pin--lift system remains a valuable exact testbed, but it is no
-longer a standalone proof architecture. The noncoprime lifted-cylinder finite
-map remains a separate exact closure branch. No all-bridge contradiction is
-currently proved.
+Sharp CTF-C2, universal CTF-C1, tight-ray return, low-height pins, and
+peel/interval transfer remain available but do not govern the current spine.
+The noncoprime lifted-cylinder/sheet branch remains separate. No all-bridge
+contradiction is currently proved.
 
 ## 2. Status And Evidence Discipline
 
@@ -59,12 +63,13 @@ The governing mathematical sources are:
 | [`ia-canonical-results.md`](../ia-canonical-results.md) | Canonical `IA-R1`--`IA-R9` theorem families. |
 | [Active and discarded conjecture dispositions](#8-active-and-discarded-conjecture-dispositions) | Current unproved interfaces and retired conjecture routes; `IA-CJ*` compatibility labels are not result labels. |
 | [`resonant-transfer-results.md`](../resonant-transfer/resonant-transfer-results.md) | Formal transverse calculus, noncoprime sheets, interval transfer, lifted cylinders, and top peel. |
-| [`cap-tower-first-return-results.md`](../cap-tower-first-return/cap-tower-first-return-results.md) | Exact cap deletion, cap pins, positive first-return circuit, and height--rank structure. |
-| [`cap-tower-first-return-emp-results.md`](../cap-tower-first-return/cap-tower-first-return-emp-results.md) | CTF-E1--CTF-E4 finite evidence with exact domains and boundaries. |
+| [`cap-tower-first-return-results.md`](../cap-tower-first-return/cap-tower-first-return-results.md) | Exact cap deletion, first-return pins, cap flux, and rank-$41$ conditional reduction. |
+| [`signed-descent-polygon-results.md`](../signed-descent-polygon/signed-descent-polygon-results.md) | Signed closure, semimodule/gap-poset dictionary, filter antichains, and principal-cone path valuation. |
+| [`cap-tower-first-return-emp-results.md`](../cap-tower-first-return/cap-tower-first-return-emp-results.md) | Exact finite evidence with declared domains and boundaries. |
 | [`empirical-result-index.md`](../../empirical-result-index.md) | Canonical index of promoted empirical findings and their exact finite boundaries. |
 | [`theory-result-index.md`](../../theory-result-index.md) | Canonical index of named proved results and hypotheses. |
 
-State Packet 06 is the current task-neutral handoff. It is not a substitute
+State Packet 09 is the current task-neutral handoff. It is not a substitute
 for the governing results files.
 
 ## 3. Established Program Spine
@@ -87,10 +92,20 @@ The following reduction is established in the scopes of the named results.
    sheet potential, quantized work, a four-quantum primitive alternative,
    bounded legal lifts, early divergence, and a deterministic finite lifted-
    cylinder partial map on each reduced row.
-6. $[\mathrm P]$ CTF-R1--CTF-R3 turn a minimal-height coprime admissible bridge
-   into a cap-primitive positive first-return circuit with exact pin, product,
-   boundary, and height--rank constraints.
-7. $[\mathrm P]$ Special rank, cap, chord, prime-local, cyclotomic, and
+6. $[\mathrm P]$ SDP-R18--SDP-R18b identify coprime legal profiles with
+   normalized $\langle u,z\rangle$-semimodules and their gap ideals;
+   $\delta$ is the minimal generator number.
+7. $[\mathrm P]$ SDP-R18c proves that cap deletion weakly increases $\delta$.
+   SDP-R18d--SDP-R18e identify legal children with upper-filter deletions and
+   reduce a $k$-generated filter character to an ordered path of at most
+   $2k-1$ principal-cone tokens.
+8. $[\mathrm P]$ CTF-R19b gives proper-quotient projected-zero atoms of
+   unbounded $\delta$; projected minimality, cap-primitivity, and local pins
+   cannot yield a uniform full-$D$ rank bound.
+9. $[\mathrm P]$ CTF-R19c expresses cap compatibility as zero endpoint flux,
+   identifies integral cap responses, and proves $\delta=f_1+d_-$. Its
+   rank-$41$ cap-existence implication CTF-CF41 remains open.
+10. $[\mathrm P]$ Special rank, cap, chord, prime-local, cyclotomic, and
    low-complexity families are excluded only under their declared
    hypotheses. IA-R8 can force complexity, but does not make complexity a
    contradiction.
@@ -100,41 +115,37 @@ description. What remains open is rigidity in the legal positive cone.
 
 ## 4. Governing Closure Problem
 
-Let $L$ be a hypothetical nonzero legal positive least-period bridge, and use
-$\rho(w(L))$ for the translation numerator of its associated rooted word.
-A model form of the missing theorem is
+Let $L\ne0$ be an inclusion-minimal full-$D$ zero positive legal profile on a
+coprime row, with gap ideal $I(L)$ and $\delta(L)\ge41$. The lead missing
+theorem is
 
 ```math
-\begin{gathered}
-D\mid\rho(w(L))
-\\
-\Longrightarrow
-\Gamma(L)\text{ is a bounded legal certificate or admits strict legal
-descent}.
-\end{gathered}
+\exists\ \varnothing\ne F\subsetneq I(L)
+\quad
+G_F(\gamma^{-1})=0\pmod D.
 ```
 
-Here $\Gamma$ is local placeholder notation, not a canonical or proved map.
-Any accepted realization must preserve enough of
+By SDP-R18d, deleting $F$ gives a strict legal child with the same full-$D$
+zero obstruction. SDP-R18e gives the exact path form
 
 ```math
-\left\{
-\begin{array}{l}
-\text{positivity},\ \text{interval legality},\ \text{endpoint order},\\
-\text{canonical rooting},\ \text{cap normalization},\
-\text{bridge realizability}
-\end{array}
-\right\}
+\sum_{i=1}^k\tau_{L,D}(c_i)
+-
+\sum_{i=1}^{k-1}\tau_{L,D}(c_i\vee c_{i+1})
+\equiv0\pmod D
 ```
 
-to return the local conclusion to $L$.
+for a filter with ordered minimal antichain $c_1,\ldots,c_k$.
 
-The current quantifier gap is exact:
+The cap specialization asks for a proper $k<H$ with
+$\rho_k\in\mathbb Z$. CTF-R19c proves that this is equivalent to zero cap
+endpoint flux. Under CTF-CF41, SDP-R18c preserves $\delta\ge41$ while height
+falls, so iteration contradicts the nonzero empty-ideal class.
 
-- the program has strong local exclusions without a theorem that they cover
-  every admissible bridge; and
-- it has broad exact transformations that can lose positivity, locality,
-  support, or legal invertibility.
+The current quantifier gap is exact: neither large exterior rank
+$\delta(L)$ nor full-$D$ cancellation is yet known to force a neutral proper
+filter. Proper-factor cancellation is insufficient by CTF-R19b, and high
+$\delta$ alone may consist mostly of cap-invisible flat defects by CTF-R19c.
 
 The desired advance is not another equivalent obstruction coordinate. It is
 a coercive compatibility theorem across the existing coordinates.
@@ -143,40 +154,31 @@ a coercive compatibility theorem across the existing coordinates.
 
 | Sequence | Proved entrance | Open closure | Strategic role |
 |---|---|---|---|
-| A — cap-tower first return | CTF-R1a makes a minimal-height counterexample cap-primitive; CTF-R2--CTF-R3 construct and constrain its positive first-return circuit. | CTF-C2 or an equivalent arbitrary-rank same-bridge acyclicity/ranking theorem. | Lead coprime route. |
-| B — peel and interval transfer | IA-R3.42/RT-R15 give exact positive top peel and bounded signed debt; IA-R4/RT-R10 give monotone interval-hull exclusion once the positive lower-gap predicate holds. | Row-uniform controlled radius, exact debt absorption, or a circuit potential assembled from interval hulls. | Principal analytic companion to A. |
-| C — lifted-cylinder rigidity | IA-R3.28/RT-R13--RT-R14 give legal quantization, bounded lifts, early divergence, and a deterministic finite partial map. | Every directed cycle is a constant-block proper power. | Exact noncoprime branch. |
-| D — legal inverse/extraction | Finite relation lattices have ordinary circuit and Graver decompositions. | Preserve interval legality, endpoint order, cap normalization, and bridge realizability in a conformal extraction. | Cross-branch coordination debt. |
-| E — low-height local closure | IA-R5 and RT-R7 give contracted pins, finite acceptance, pin-perfect configurations, and partial neutral-segment restrictions. | Classify height-two neutral segments or route every survivor into A or B. | Testbed and exceptional-family closure, not a separate architecture. |
+| A — full-scale filter | SDP-R18d identifies every strict legal child with an upper-filter deletion; SDP-R18e gives its exact principal-cone path valuation. | Force a nonempty proper neutral filter from an inclusion-minimal full-$D$ zero profile with $\delta\ge41$. | Lead coprime route. |
+| B — cap flux | CTF-R19c gives endpoint flux, integral response, and $\delta=f_1+d_-$. | Prove CTF-CF41. | Closest sufficient specialization of A. |
+| C — full-$D$ arithmetic | SDP-R7, SDP-R17a, and retained prime-local results constrain structured cancellation. | Coordinate local cancellation into a legal neutral filter modulo all of $D$. | Arithmetic support for A. |
+| D — lifted-cylinder/sheet rigidity | IA-R3.28/RT-R13--RT-R14 give a finite partial map; SDP gives the coprime Laurent/filter model. | Classify map cycles or transport the filter theorem to the noncoprime sheet ring. | Exact noncoprime branch. |
+| E — secondary local tools | CTF first-return pins, interval transfer, peel debt, tight rays, and low-height neutral restrictions remain exact in scope. | Supply a connector to A--D when one is proved. | Supporting library, not a standalone architecture. |
 
 The lead coprime implication is:
 
 ```math
 \begin{aligned}
-\text{least-height admissible bridge}
-&\xRightarrow{\mathrm{CTF\text{-}R1a}}
-\text{cap-primitive tower}\\
-&\xRightarrow{\mathrm{CTF\text{-}R2,\ \mathrm{CTF\text{-}R3}}}
-\text{positive first-return circuit}\\
-&\xRightarrow{\mathrm{CTF\text{-}C2}}
+\text{positive-cycle profile}
+&\Longrightarrow
+\text{inclusion-minimal nonzero full-}D\text{ zero }L_*\\
+&\xRightarrow{\mathrm{SDP\text{-}R8}}
+\delta(L_*)\ge41\\
+&\xRightarrow{\text{neutral-filter existence}}
 \bot.
 \end{aligned}
 ```
 
-Only the final implication is open. The theorem must use same-bridge or
-otherwise legally compatible full arcs. CTF-N1 shows that freely mixed local
-minimum data do not support a universal monotonicity claim.
-
-CTF-C1 remains an alternate vertical-descent route:
-
-```math
-\text{full obstruction zero}
-\Longrightarrow
-\text{proper obstruction-zero cap}.
-```
-
-It is not the lead empirical target because CTF-E1 contains no full
-obstruction zero and therefore does not populate its antecedent.
+Here the final contradiction is to inclusion-minimality. The cap-special
+CTF-CF41 instead closes by SDP-R18c height iteration from the original
+cycle profile. Universal CTF-C1 and sharp CTF-C2 remain valid stronger
+questions, but the proved monotonicity and proper-quotient counterfamily make
+rank descent and projected-rank closure nonviable lead mechanisms.
 
 ## 6. Pre-Operator Wall Heuristic
 
@@ -285,16 +287,14 @@ as the
 
 | ID | Exact debt | Discharge condition |
 |---|---|---|
-| IA-05/D1 | Legal transverse extraction | Construct a legality-preserving bounded certificate or strict descent from every hypothetical admissible bridge, retaining positivity, root, endpoint, cap, and realizability data needed by the closing theorem. |
-| IA-05/D2 | Primitive first-return exclusion | Prove CTF-C2, or an equivalent arbitrary-rank acyclicity/ranking theorem, for legally compatible full first-return arcs. |
-| IA-05/D3 | Peel-debt and interval closure | Prove the IA-R3.42 absorption alternative, a row-uniform controlled interval radius, or an exact interval potential sufficient to close IA-05/D2. |
-| IA-05/D4 | Noncoprime finite-map rigidity | Prove that every directed cycle of the IA-R3.28/RT-R14 legal finite partial map is a constant-block proper power. |
-| IA-05/D5 | Vertical cap descent | Prove CTF-C1 from the full obstruction-zero hypothesis, or retire it if a different exact minimal-height closure discharges the coprime branch. |
-| IA-05/D6 | Height-two neutral closure | Classify all nonempty proper neutral segments, or prove that every remaining height-two configuration enters IA-05/D2 or IA-05/D3. |
+| IA-05/D1 | Full-scale neutral-filter existence | From every inclusion-minimal nonzero full-$D$ zero positive profile with $\delta\ge41$, produce a nonempty proper neutral upper filter. |
+| IA-05/D2 | Rank-$41$ cap flux | Prove CTF-CF41: terminal full-scale cancellation with $\delta\ge41$ forces a proper integral cap response, equivalently zero endpoint flux. |
+| IA-05/D3 | Principal-cone/full-$D$ coordination | Turn the SDP-R18e ordered token path or prime-power constraints into a legal neutral filter modulo all of $D$; proper-factor cancellation does not suffice. |
+| IA-05/D4 | Noncoprime transport and finite-map rigidity | Transport the Laurent/filter structure to the sheet ring or prove that every directed cycle of the IA-R3.28/RT-R14 partial map is a constant-block proper power. |
+| IA-05/D5 | Secondary signed classification | Pursue sharp CTF-C2, universal tight-ray return, or low-height classification only where it supplies a connector to IA-05/D1--D4. |
 
-IA-05/D1 is the coordinating debt. IA-05/D2 is the lead theorem target.
-IA-05/D3 is the lead supporting mechanism rather than an independent broad
-search program.
+IA-05/D1 is the lead theorem target. IA-05/D2 is its closest sufficient
+specialization, and IA-05/D3 is the broader arithmetic realization.
 
 ## 8. Active And Discarded Conjecture Dispositions
 
@@ -308,18 +308,18 @@ asserting that the underlying mathematical statement is false.
 
 | Legacy label | Direction 05 disposition | Governing debt or retained location |
 |---|---|---|
-| `IA-CJ1` | Live | `IA-05/D3` peel-debt and interval closure |
+| `IA-CJ1` | Demoted; mathematically open | Source-local peel/interval interface |
 | `IA-CJ2` | Discarded from the active program; mathematically open | Source-local ABC Layer 2 reflection interface |
 | `IA-CJ3` | Discarded from the active program; mathematically open | Source-local ABC Layer 1/2 rooted-coding interface |
 | `IA-CJ4` | Live | `IA-05/D4` noncoprime finite-map rigidity |
-| `IA-CJ5` | Live alternate exit | `IA-05/D5` vertical cap descent |
-| `IA-CJ6` | Live lead target | `IA-05/D2` primitive first-return exclusion |
-| `IA-CJ7` | Live coordinating interface | `IA-05/D1` legal transverse extraction |
+| `IA-CJ5` | Retained stronger alternate | Universal cap descent; CTF-CF41 is sufficient |
+| `IA-CJ6` | Demoted; mathematically open | Sharp atomic classification under `IA-05/D5` |
+| `IA-CJ7` | Retained coordinating interface | `IA-05/D3` legal full-$D$ filter extraction |
 
 ### IA-CJ1 — Positive Top-Layer Peel-Debt Absorption
 
-**Disposition: Live under `IA-05/D3`; conjectural interface; no proof is
-known.**
+**Disposition: Demoted from the core spine; conjectural source-local
+interface; no proof is known.**
 
 The proved input is the RT-R15 top-layer peel identity. Under the CBR-R4
 positive dense repayment, RT-R15 constructs
@@ -391,7 +391,7 @@ global minimum.
 reflected cut and a global-minimality theorem that remain unproved. Even if
 proved, the claim currently supplies neither a legality-preserving coverage
 map into the cap/interval architecture nor a closing implication for
-`IA-05/D1`--`IA-05/D6`. Its proved local ingredients remain available from
+`IA-05/D1`--`IA-05/D5`. Its proved local ingredients remain available from
 their source results, but the conjecture is no longer an active IA debt.
 
 **Source:** [L2-R21](../abc/layer2/abc-layer2-results.md#l2-r21--reflected-ab-boundary-offset-non-circular-reformulation).
@@ -460,7 +460,8 @@ classify directed cycles or prove the proper-power conclusion.
 
 ### IA-CJ5 — Universal Proper-Cap Descent
 
-**Disposition: Live alternate exit under `IA-05/D5`; CTF-C1.**
+**Disposition: Retained stronger alternate; CTF-C1. CTF-CF41 is the current
+sufficient specialization under `IA-05/D2`.**
 
 Every nonzero canonically rooted legal coprime bridge with positive integral
 dense repayment has a proper compatible obstruction-zero cap:
@@ -477,15 +478,17 @@ its full depth.
 
 **Verified boundary.** CTF-R1 proves exact cap deletion and obstruction
 classes; CTF-R1a proves that a minimal-height counterexample has no proper cap
-zero. CTF-E1 finds neither a proper cap zero nor a full cap zero on its exact
-finite domain, so the conjecture's antecedent is unpopulated there. The panel
-neither proves nor refutes this implication.
+zero. CTF-R19c proves the sufficient high-rank specialization is exactly a
+proper integral cap response, but does not prove its existence. SDP-R18c
+proves that any resulting deletion preserves the required lower bound on
+$\delta$.
 
 **Source:** [CTF-C1](../cap-tower-first-return/cap-tower-first-return-results.md#ctf-c1-universal-proper-cap-descent).
 
 ### IA-CJ6 — Primitive First-Return Exclusion
 
-**Disposition: Live lead target under `IA-05/D2`; CTF-C2.**
+**Disposition: Demoted from the lead spine; mathematically open under
+`IA-05/D5`; CTF-C2.**
 
 No cap-primitive legal tower supports a positive entrance-to-entrance circuit
 satisfying simultaneously the CTF-R2 pin constraints, the CTF-R3 closure
@@ -503,7 +506,7 @@ minimum monotonicity.
 
 ### IA-CJ7 — Legal Inverse For Finite Relation Lattices
 
-**Disposition: Live coordinating interface under `IA-05/D1`; ordinary
+**Disposition: Retained coordinating interface under `IA-05/D3`; ordinary
 lattice generation is insufficient.**
 
 For a declared finite exponent set $\mathcal E$, let
@@ -537,30 +540,24 @@ $\mathcal L_{\mathcal E}$ is a finite-rank integral lattice and has ordinary
 circuits and a Graver basis. Those facts alone preserve none of the four
 displayed legal conditions.
 
-**Source:** [State Packet 06, active open interfaces](../state-packets/ia-state-packet-06.md#active-open-interfaces).
+**Source:** [State Packet 09, unresolved theoretical interfaces](../state-packets/ia-state-packet-09.md#7-unresolved-theoretical-interfaces).
 
 ## 9. Immediate Work Order
 
-1. Prepare one self-contained theory packet centered on IA-05/D2. Import the
-   exact CTF-R1a--CTF-R3 route, the same-bridge legality requirements,
-   CTF-N1, the CTF-E2--CTF-E4 boundaries, and the RT-R10 interval hull. Ask
-   for an arbitrary-rank ranking, acyclicity proof, or a sharply stated
-   minimal obstruction to such a proof.
-2. Audit any returned ranking against positivity, row compatibility, cap
-   normalization, endpoint order, and bridge realizability before accepting
-   it as progress on IA-05/D2.
-3. If the ranking reduces to local lower bounds, express those bounds in the
-   RT-R10 interval-hull language and seek either a row-uniform radius or a
-   radius controlled by CTF height--rank data.
-4. If the lead theorem fails through a genuine same-bridge circuit
-   architecture, record the exact survivor predicate before authorizing a
-   computation. Do not substitute free arc mixing for a legal counterexample.
-5. Develop IA-05/D4 as the next isolated theory target after the coprime
-   packet, unless the first return supplies a connector that also controls
-   the lifted-cylinder map.
-6. Keep CTF-C1, prefix-wall nonattainment, and height-two neutral
-   classification available as alternate exact exits, but do not run broad
-   searches merely to populate their antecedents.
+1. Use State Packet 09 v3 for a theory pass on IA-05/D1: full-$D$ zero,
+   $\delta\ge41$, and inclusion-minimality must force a neutral proper upper
+   filter or expose the exact missing structural hypothesis.
+2. Develop IA-05/D2 in the cap language of CTF-R19c: endpoint potential,
+   response integrality, and the flat/drop split must all remain visible.
+3. Develop IA-05/D3 through the SDP-R18e path valuation. Any prime-power or
+   resultant argument must return a legal filter modulo all of $D$.
+4. Audit every proposed rank argument against CTF-R19b and every cap argument
+   against the cap-invisible $f_1$ contribution before promotion.
+5. Develop IA-05/D4 as the next separate branch, reconciling the sheet ring
+   with the proved finite lifted-cylinder map.
+6. Retain CTF-C1, CTF-C2, tight-ray return, peel debt, and low-height
+   classification as secondary tools; do not reopen them as lead routes
+   without a proved connector to IA-05/D1--D4.
 
 ## 10. Computation And Promotion Gates
 
@@ -584,8 +581,13 @@ correct direction.
 
 ## 11. Retained And Retired Routes
 
-- IA-04's closest-row pin--lift system is retained inside Sequences B and E.
-  Its universal signed implication is not assumed.
+- IA-04's closest-row pin--lift system is retained inside Sequence E. Its
+  universal signed implication is not assumed.
+- Cap deletion as rank descent is retired by SDP-R18c.
+- Proper-quotient atom rank as a full-$D$ closure mechanism is retired by
+  CTF-R19b.
+- Coprime rank three is closed by SDP-R15--SDP-R16; tight-ray dynamics remain
+  only a broader signed problem.
 - Universal all-legal loss and strict span--pin inequalities remain retired by
   CBR-R1 and CBR-C2.
 - Floor-only fixed-basin closure remains unavailable on near-critical rows.
@@ -598,15 +600,14 @@ correct direction.
 
 ## 12. Handoff And Update Discipline
 
-Substantial CTF theory pushes append to
-[`cap-tower-first-return-work.md`](../cap-tower-first-return/cap-tower-first-return-work.md).
+Substantial CTF theory pushes append to the active CTF work ledger named in
+the [workspace README](../cap-tower-first-return/README.md).
 Resonant-transfer developments append to
 [`resonant-transfer-work.md`](../resonant-transfer/resonant-transfer-work.md).
 Proved statements belong in the relevant results file and every new named
 proved result belongs in the theory result index.
 
-State Packet 06 remains frozen and task-neutral. Create a new packet only
-after a substantive mathematical change, not merely because strategy has
-changed. Update this direction epoch only after a proved interface, an exact
-negative result, or a user-requested strategy reconciliation changes the
-program architecture.
+State Packet 09 v3 is the current task-neutral handoff. Create a new packet
+only after a substantive mathematical change. Update this direction epoch
+only after a proved interface, an exact negative result, or a user-requested
+strategy reconciliation changes the program architecture.
