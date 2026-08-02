@@ -10,6 +10,8 @@ ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE = ROOT / "docs" / "research" / "integer-admissibility" / "manuscript-v4"
 DRAFT = WORKSPACE / "manuscript-draft.md"
 BIBLIOGRAPHY = WORKSPACE / "references.bib"
+EQUATION_FILTER = ROOT / "tools" / "pandoc_equation_numbering.lua"
+EQUATION_HEADER = ROOT / "tools" / "pandoc_equation_numbering.tex"
 QED_FILTER = ROOT / "tools" / "pandoc_qed_filter.lua"
 OUTPUT = WORKSPACE / "manuscript-draft.pdf"
 
@@ -39,6 +41,10 @@ def validate_references() -> None:
     if missing_labels:
         raise ValueError(f"missing cross-reference labels: {missing_labels}")
 
+    unused_labels = sorted(set(labels) - set(REFERENCE_PATTERN.findall(source)))
+    if unused_labels:
+        raise ValueError(f"unused cross-reference labels: {unused_labels}")
+
 
 def main() -> None:
     """Assemble the Markdown, validate references, and build its cited PDF."""
@@ -48,10 +54,12 @@ def main() -> None:
         [
             "pandoc",
             str(DRAFT),
-            "--from=markdown+citations+tex_math_dollars",
+            "--from=markdown+citations+tex_math_dollars+raw_tex",
             "--citeproc",
             f"--bibliography={BIBLIOGRAPHY}",
+            f"--lua-filter={EQUATION_FILTER}",
             f"--lua-filter={QED_FILTER}",
+            f"--include-in-header={EQUATION_HEADER}",
             "--pdf-engine=xelatex",
             "-V",
             "geometry:margin=1in",
