@@ -13,6 +13,7 @@ DRAFT = WORKSPACE / "manuscript-draft.md"
 BIBLIOGRAPHY = WORKSPACE / "references.bib"
 EQUATION_FILTER = ROOT / "tools" / "pandoc_equation_numbering.lua"
 EQUATION_HEADER = ROOT / "tools" / "pandoc_equation_numbering.tex"
+LAYOUT_HEADER = ROOT / "tools" / "pandoc_manuscript_layout.tex"
 QED_FILTER = ROOT / "tools" / "pandoc_qed_filter.lua"
 OUTPUT = WORKSPACE / "manuscript-draft.pdf"
 
@@ -64,6 +65,7 @@ def main() -> None:
             f"--lua-filter={EQUATION_FILTER}",
             f"--lua-filter={QED_FILTER}",
             f"--include-in-header={EQUATION_HEADER}",
+            f"--include-in-header={LAYOUT_HEADER}",
             "--pdf-engine=xelatex",
             "-V",
             "geometry:margin=1in",
