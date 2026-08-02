@@ -497,7 +497,25 @@ A=\prod_iA_i,
 B=\prod_iB_i,
 ```
 
-and a consecutive block $I=[r,s)$,
+where $i\bmod m$, $m\ge1$, and $A\ne B$. Let
+$C:\mathbb Z^m\to\mathbb Z^m$ be the displayed cyclic operator. For
+$I=[r,s)$ put
+
+```math
+A_I:=\prod_{i=r}^{s-1}A_i,
+\qquad
+B_I:=\prod_{i=r}^{s-1}B_i,
+```
+
+```math
+\Theta_I(q)
+:=
+\sum_{j=r}^{s-1}
+\left(\prod_{i=r}^{j-1}A_i\right)
+\left(\prod_{i=j+1}^{s-1}B_i\right)q_j.
+```
+
+Then
 
 ```math
 A_Iy_s-B_Iy_r=\Theta_I(q).
@@ -544,6 +562,19 @@ $y=(\mathsf A_a^{\mathrm{br}})^{-1}2^{-L}$,
 On the coprime legal domain,
 
 ```math
+J_h:=\{r:L_r^{\mathrm K}\ge h\},
+\qquad
+\operatorname{wt}_\omega(J):=\sum_{r\in J}\omega_{\pi(r)},
+```
+
+```math
+|\partial_zJ|
+:=\sum_{r\bmod u}|\mathbf1_J(r)-\mathbf1_J(r-z)|,
+\qquad
+\operatorname{rise}(L):=\sum_t\max\{0,L_{t+1}-L_t\}.
+```
+
+```math
 Q_L^{\mathrm K}
 =
 2^H-
@@ -578,8 +609,10 @@ For $d=\gcd(n,u)$,
 
 ```math
 0\longrightarrow\mathbb Z/D_{\mathrm{cof}}\mathbb Z
-\longrightarrow\mathbb Z/D\mathbb Z
-\longrightarrow\mathbb Z/D_{\mathrm{red}}\mathbb Z
+\xrightarrow{[r]\mapsto[D_{\mathrm{red}}r]}
+\mathbb Z/D\mathbb Z
+\xrightarrow{[r]\mapsto[r]}
+\mathbb Z/D_{\mathrm{red}}\mathbb Z
 \longrightarrow0,
 \tag{IA-R3.4}
 ```
@@ -609,7 +642,7 @@ D_{\mathrm{cof}}\mid\Theta(\boldsymbol\delta)
 \tag{IA-R3.9}
 ```
 
-Cofactor closure is equivalent to a constant lifted seam:
+For $d>1$, cofactor closure is equivalent to a constant lifted seam:
 
 ```math
 D_{\mathrm{cof}}\mid\Theta(\boldsymbol\delta)
@@ -637,7 +670,7 @@ For $z_0<u_0$,
 ```
 
 ```math
-\text{cofactor closed}
+D_{\mathrm{cof}}\mid\Theta(\boldsymbol\delta)
 \Longrightarrow
 \left[
 L^{[0]}=\cdots=L^{[d-1]}
@@ -645,6 +678,17 @@ L^{[0]}=\cdots=L^{[d-1]}
 \operatorname{osc}(\boldsymbol\delta)\ge4(\mathsf U+\mathsf V)
 \right].
 \tag{IA-R3.21}
+```
+
+For $H\ge0$ define the exact legal reduced-row loss envelope
+
+```math
+\omega_t^{(0)}
+:=2^{t+\lfloor tz_0/u_0\rfloor}3^{u_0-1-t},
+\qquad
+B_H^{\mathrm{leg}}
+:=\sum_{t=0}^{u_0-1}\omega_t^{(0)}
+\left(1-2^{-\min\{H,\lfloor tz_0/u_0\rfloor\}}\right).
 ```
 
 ```math
@@ -655,7 +699,7 @@ B_H^{\mathrm{leg}}<4(\mathsf U+\mathsf V)
 \tag{IA-R3.23}
 ```
 
-For full gluing,
+For full gluing, meaning $\widehat H_s=\widehat R_{s+1}$ for every $s$,
 
 ```math
 \max_s k_s\le
@@ -683,12 +727,34 @@ k_{s+1}
 \tag{IA-R3.28}
 ```
 
-For the positive top peel,
+For the positive top peel, let
 
 ```math
-U'=\frac{U-\mathbf1_{\{L=H\}}}{2}\in\mathbb Z_{\ge0}^u,
+\mathsf A_a^{\mathrm{br}}\mathbf u=\mathbf d,
 \qquad
-\mathsf A_a^{\mathrm{br}}U'=\mathbf d^-+\mathbf b^J,
+d_t=2^{H-L_t},
+\qquad
+u_t>0,
+\qquad
+\nu_2(u_t)=H-L_t,
+```
+
+```math
+J:=\{t:L_t=H\},
+\qquad
+e_t:=\mathbf1_J(t),
+\qquad
+L_t^-:=\min\{L_t,H-1\},
+\qquad
+d_t^-:=2^{H-1-L_t^-}.
+```
+
+Then
+
+```math
+u_t'=\frac{u_t-e_t}{2}\in\mathbb Z_{\ge0},
+\qquad
+\mathsf A_a^{\mathrm{br}}\mathbf u'=\mathbf d^-+\mathbf b^J,
 \qquad
 b_t^J=e_t-2^{a_t}e_{t+1}\in\{-2,-1,0,1\}.
 \tag{IA-R3.42}
@@ -696,14 +762,54 @@ b_t^J=e_t-2^{a_t}e_{t+1}\in\{-2,-1,0,1\}.
 
 ### 3.4 IA-R4--IA-R5 — Positive circuits and low height
 
-For a positive contracted circuit,
+For a positive contracted circuit
+
+```math
+A_it_i-B_it_{i+1}=\delta_i,
+\qquad
+t_i\in\mathbb Z_{\ge0},
+```
+
+put
+
+```math
+\Theta_I(\boldsymbol\delta)
+:=
+\sum_{j=r}^{s-1}\delta_j
+\left(\prod_{h=r}^{j-1}B_h\right)
+\left(\prod_{h=j+1}^{s-1}A_h\right),
+\qquad I=[r,s).
+```
+
+Then
 
 ```math
 A_It_r-B_It_s=\Theta_I(\boldsymbol\delta).
 \tag{IA-R4.14}
 ```
 
-If $\ell_i^{[b]}$ is the radius-$b$ interval lower hull, then
+For $b\ge1$, define the radius-$b$ interval lower hull
+
+```math
+\ell_i^{[b]}
+:=
+\max\left(
+\{0\}
+\cup
+\left\{
+\left\lceil\frac{\Theta_I}{A_I}\right\rceil:
+I=[i,s),\ |I|\le b,\ \Theta_I>0
+\right\}
+\cup
+\left\{
+\left\lceil\frac{-\Theta_I}{B_I}\right\rceil:
+I=[r,i),\ |I|\le b,\ \Theta_I<0
+\right\}
+\right).
+```
+
+If $\operatorname{gap}_0+\sum_i\operatorname{wt}_it_i=0$ with
+$\operatorname{wt}_i>0$, then
 
 ```math
 \operatorname{gap}_0+
@@ -729,8 +835,9 @@ n=\lceil u\log_2 3\rceil.
 \tag{IA-R5.9}
 ```
 
-For a neutral height-two contracted segment with exactly two internal
-sources,
+For a neutral height-two contracted segment $I$ with exactly two internal
+sources, where $n(I),\ell(I)$ are its physical and temporal lengths and
+$q_{\mathrm{first}},q_{\mathrm{last}}$ its endpoint sources,
 
 ```math
 (n(I),\ell(I),q_{\mathrm{first}},q_{\mathrm{last}})
@@ -741,7 +848,17 @@ sources,
 
 ### 3.5 IA-R6--IA-R9 — Arithmetic, floor, complexity, and cycle scale
 
-For the canonical Knight unit $\gamma$ and chord data,
+For $1\le k<u$, define the canonical chord data
+
+```math
+u_k^{\mathrm{ch}}:=[kz^{-1}]_u,
+\qquad
+n_k^{\mathrm{ch}}:=\frac{nu_k^{\mathrm{ch}}-k}{u},
+\qquad
+D_k^{\mathrm{ch}}:=2^{n_k^{\mathrm{ch}}}-3^{u_k^{\mathrm{ch}}}.
+```
+
+Then
 
 ```math
 1-\gamma^k
@@ -784,32 +901,28 @@ m_{\mathrm{mech}}
 \tag{IA-R7.3}
 ```
 
-The `IA-R8` complexity bounds use the imported `RBN-R9.3` estimate. For every
-coprime admissible sequence with $u\to\infty$,
+For every coprime positive-$D$, nonzero, least-period admissible sequence with
+$u\to\infty$,
 
 ```math
-\log\mathcal L
-\ge
--C_{\mathrm G}
-\max\{\log(c_{\mathrm{LF}}u)+3.1,1000\}.
-\tag{RBN-R9.3}
-```
-
-```math
-K(\log H_Q+\log u)=\Omega(u),
+\operatorname{plat}_{\mathrm K}(L)
+\left(\log\lVert Q_L^{\mathrm K}\rVert_\infty+\log u\right)
+=\Omega(u),
 \qquad
-K(H+\log u)=\Omega(u),
+\operatorname{plat}_{\mathrm K}(L)(H+\log u)=\Omega(u),
 \tag{IA-R8.0d}
 ```
 
 ```math
 H=1
 \Longrightarrow
-K=\Omega\!\left(\frac u{\log u}\right).
+\operatorname{plat}_{\mathrm K}(L)
+=\Omega\!\left(\frac u{\log u}\right).
 \tag{IA-R8.0e}
 ```
 
-For the legal two-cap $J=\{1,3\}$,
+For the legal two-cap $J=\{1,3\}$, defined by
+$(L_J)_r^{\mathrm K}=\mathbf1_J(r)$,
 
 ```math
 Q_J^{\mathrm K}(X)=X^4-X^3+X^2-X+1=\Phi_{10}(X),

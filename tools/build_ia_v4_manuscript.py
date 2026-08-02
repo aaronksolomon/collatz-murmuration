@@ -2,6 +2,7 @@
 
 import re
 import subprocess
+from collections import Counter
 from pathlib import Path
 
 from assemble_ia_v4_manuscript import write_draft
@@ -33,15 +34,18 @@ def validate_references() -> None:
         raise ValueError(f"missing bibliography keys: {missing_citations}")
 
     labels = LABEL_PATTERN.findall(source)
-    duplicate_labels = sorted({label for label in labels if labels.count(label) > 1})
+    label_counts = Counter(labels)
+    references = REFERENCE_PATTERN.findall(source)
+
+    duplicate_labels = sorted(label for label, count in label_counts.items() if count > 1)
     if duplicate_labels:
         raise ValueError(f"duplicate labels: {duplicate_labels}")
 
-    missing_labels = sorted(set(REFERENCE_PATTERN.findall(source)) - set(labels))
+    missing_labels = sorted(set(references) - set(labels))
     if missing_labels:
         raise ValueError(f"missing cross-reference labels: {missing_labels}")
 
-    unused_labels = sorted(set(labels) - set(REFERENCE_PATTERN.findall(source)))
+    unused_labels = sorted(set(labels) - set(references))
     if unused_labels:
         raise ValueError(f"unused cross-reference labels: {unused_labels}")
 
