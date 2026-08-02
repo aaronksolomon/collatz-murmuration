@@ -460,10 +460,11 @@ r_{i+1}=\frac{3^{p_i}M_i-s}{2^{h_i}},
 \sum_i h_i=z.
 ```
 
-On the positive branch define the shifted defect state and interval gap mass
+On the positive branch put $X_t^{\mathrm{odd}}:=X_{j_t}$ and define the
+shifted defect state and interval gap mass
 
 ```math
-W_i^{\mathrm{def}}:=\frac{x_{\tau_i}+1}{2},
+W_i^{\mathrm{def}}:=\frac{X_{\tau_i}^{\mathrm{odd}}+1}{2},
 \qquad
 G_I^{\mathrm{gap}}:=\sum_{t\in I}g_t.
 ```
