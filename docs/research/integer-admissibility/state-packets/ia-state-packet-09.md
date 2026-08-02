@@ -961,8 +961,15 @@ D\mid\operatorname{Char}_a(s^{(h)})
 \tag{CTF-R1}
 ```
 
-Minimal-height admissible profiles have no vanishing proper cap
-(`CTF-R1a`), while
+For a primitive nontrivial admissible profile of minimal positive height,
+
+```math
+D\nmid\operatorname{Char}_a(\operatorname{Cap}_k(L))
+\qquad(0\le k<H).
+\tag{CTF-R1a}
+```
+
+For every $B\ge1$,
 
 ```math
 \eta\equiv
@@ -971,7 +978,21 @@ Minimal-height admissible profiles have no vanishing proper cap
 \tag{CTF-R1b}
 ```
 
-The top peel has cancelling nonzero half-classes
+For
+
+```math
+e^{\mathrm{top}}:=\mathbf1_{\{L=H\}},
+\qquad
+v^-:=\frac{\mathbf v(L)+e^{\mathrm{top}}}{2},
+```
+
+```math
+b^{\mathrm{top}}
+:=-\frac{\mathsf A_a^{\mathrm{br}}e^{\mathrm{top}}
++e^{\mathrm{top}}}{2},
+```
+
+the top peel has cancelling nonzero half-classes
 
 ```math
 [v^-]=\tfrac12[e^{\mathrm{top}}],
@@ -982,8 +1003,16 @@ The top peel has cancelling nonzero half-classes
 \tag{CTF-R1c}
 ```
 
-and on a minimal-height primitive object neither half-source has integral
-repayment although their sum does (`CTF-R1d`).
+On a minimal-height primitive object,
+
+```math
+[e^{\mathrm{top}}]\ne0
+\Longrightarrow
+[v^-]\ne0,
+\quad[b^{\mathrm{top}}]\ne0,
+\quad[v^-+b^{\mathrm{top}}]=0.
+\tag{CTF-R1d}
+```
 
 Top-entrance contraction gives positive arcs
 
@@ -1023,8 +1052,63 @@ The underlying `CTF-R2` entrance residuals are
 \tag{CTF-R2}
 ```
 
-CTF-R3a gives the extremal two-sided CRT hierarchy; CTF-R3b gives the
-amplitude cap and proper-window dichotomy; CTF-R3c gives
+For a block $I=[p,q)$ of first-return arcs, put
+
+```math
+A_I:=\prod_{j=p}^{q-1}A_j,
+\qquad
+B_I:=\prod_{j=p}^{q-1}B_j,
+```
+
+```math
+q_I
+:=\sum_{j=p}^{q-1}
+\left(\prod_{\ell=p}^{j-1}A_\ell\right)
+q_j^{\mathrm{FR}}
+\left(\prod_{\ell=j+1}^{q-1}B_\ell\right),
+\qquad
+A_Ix_q-B_Ix_p=q_I.
+```
+
+If $x_{i_*}=\min_i x_i$, every backward block $I^-$ ending at $i_*$ obeys
+
+```math
+A_{I^-}>B_{I^-},
+\qquad
+x_{i_*}\ge
+\left\lceil\frac{q_{I^-}}{A_{I^-}-B_{I^-}}\right\rceil,
+\qquad
+x_{i_*}\equiv A_{I^-}^{-1}q_{I^-}\pmod{B_{I^-}},
+\tag{CTF-R3a}
+```
+
+while every forward block $I^+$ with $A_{I^+}>B_{I^+}$ gives
+
+```math
+x_{i_*}\le
+\left\lfloor\frac{q_{I^+}}{A_{I^+}-B_{I^+}}\right\rfloor,
+\qquad
+x_{i_*}\equiv-B_{I^+}^{-1}q_{I^+}\pmod{A_{I^+}}.
+```
+
+Define
+
+```math
+\alpha:=2^{1/u},
+\qquad
+\vartheta:=2^{\bar\varepsilon_{n,u}},
+\qquad
+Y_{n,u,H}:=\frac{2^{H-1}}{3(\alpha-1)(\vartheta-1)}.
+```
+
+Then $1\le x_i\le Y_{n,u,H}$, and with
+
+```math
+r_*:=\max\left\{1,1+\lfloor\log_6Y_{n,u,H}\rfloor\right\},
+```
+
+either $m_{\mathrm{top}}(L)\le2r_*$ or every $x_i$ is uniquely fixed by its
+proper radius-$r_*$ two-sided CRT window (`CTF-R3b`). Finally,
 
 ```math
 x_{\min}\ge155,
