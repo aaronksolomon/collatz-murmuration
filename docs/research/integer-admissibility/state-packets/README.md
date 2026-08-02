@@ -1,95 +1,172 @@
 # Integer-Admissibility State Packets
 
-This folder contains reusable, standalone state captures. A state packet
-supplies the verified mathematical state needed for a broad theory pass; it
-does not supply the request for that pass. The state is not limited to the
-active research edge: it includes established negative results, closed-route
-certificates, and bounded empirical knowledge that materially shapes what is
-known about the domain.
+This folder contains reusable state captures for theory agents. A state packet
+supplies the critical mathematical state needed for a broad theory pass; the
+request for that pass is supplied separately.
 
-## State-Packet Contract
+Packet 09 v4 established the current target structure. The goal is not maximal
+compactness or exhaustive repository coverage. The goal is an accurate,
+clear, self-contained account of the full current theorem spine, the important
+open interfaces, and the historical routes whose failure still shapes the
+problem.
 
-Each current packet should be:
+## Current Target
 
-- **self-contained:** all notation, hypotheses, imported theorems, finite
-  domains, and scope boundaries needed by the reader are embedded;
-- **request-neutral:** it contains no requested deliverable, preferred next
-  theorem, work order, or instructions to the theory agent;
-- **agnostic:** it records what is established and what known mechanisms do
-  not establish, without asking the reader to preserve the repository's
-  current research architecture;
-- **historically decision-complete:** it retains proved obstructions,
-  falsified or closed routes, and scope-exact empirical results when their
-  omission could cause a reader to repeat a known failure or misread the
-  domain; implementation history and obsolete vocabulary remain outside;
-- **status-disciplined:** proved, imported, conditional, finite empirical,
-  open, and negative statements are visibly distinguished;
-- **result-addressable:** a display linked to a canonical result uses one
-  complete canonical result identifier in its equation tag; compressed
-  ranges, semantic suffixes, and invented local labels are not tags;
-  definitions and synthesis displays not owned by one result remain untagged;
-- **derivation-visible:** every significant repository-proved, imported-proved,
-  or computer-assisted-proved result, or coherent group of related results,
-  is followed after its full contextual statement by a standalone italicized
-  derivation line naming the proof mechanism, exact imported theorem, or
-  exhaustive method and domain; use `*By ...*` for a single nearby result and
-  `*CODE-1, CODE-2 by ...*` for a grouped derivation. Every tagged display
-  must be covered exactly once, but the derivation line need not interrupt
-  each display, and a status tag or source code alone is not sufficient;
-- **scope-exact:** finite results state their full population and make no
-  extrapolation beyond it;
-- **precision-disciplined:** approximate decimals are rounded to at most eight
-  places; exact integers and rational values are preferred, certified
-  enclosures may be widened outward to eight places, and lower-precision
-  source summaries are not zero-padded;
-- **proportionate in empirical detail:** a primarily negative,
-  search-space-shaping, or otherwise simple empirical or computer-assisted
-  result may use a summary-only presentation of exactly three prose
-  sentences: status plus exact domain and method; headline statistics plus at
-  most one indispensable case; and the resulting exclusion together with its
-  non-extrapolation boundary. Such a summary remains self-contained and
-  retains its result label, but omits tables, auxiliary definitions,
-  implementation detail, and secondary cases;
-- **internally consumable:** the theory agent is not expected to inspect
-  repository paths, raw artifacts, prior packets, or prior conversation.
+A current state packet is:
 
-The actual theory task should be supplied separately when the packet is sent
-to an agent.  Keeping state and request separate allows the same verified
-packet to support independent synthesis, proof review, counterexample search,
-or critique without silently leading the response.
+- **self-contained:** every retained nonstandard symbol, hypothesis, domain,
+  and conclusion is defined in the packet;
+- **theory-first:** proved and conditional theoretical structure receives the
+  fullest treatment; empirical material is retained only where it materially
+  changes the theoretical state;
+- **formula-first:** use compact mathematical statements whenever they express
+  the result more clearly and economically than prose;
+- **spine-complete:** retain the whole live theorem spine, including inherited
+  results still used by the current layer; do not mistake historical age for
+  mathematical obsolescence;
+- **historically guarded:** retain false, closed, or insufficient routes at
+  the weakest exact boundary needed to prevent their accidental reuse;
+- **request-neutral and agnostic:** contain no work order, preferred next
+  theorem, computational program, or instruction to preserve the current
+  research architecture;
+- **status-disciplined:** distinguish proved, imported proved,
+  computer-assisted proved, conditional, empirical, open, and negative
+  statements; and
+- **internally consumable:** a theory agent need not inspect the repository,
+  an earlier packet, a prior conversation, or the provenance companion to
+  understand the mathematics.
 
-When instantiating a packet, append the task after the complete state text.
-State whether the pass is to verify, criticize, synthesize, or pursue a named
-open interface; do not edit that request into the reusable state packet.
+Result codes provide provenance and stable addresses. They never substitute
+for a result's mathematical content.
+
+## Packet Structure
+
+Use the smallest set of sections that presents the dependency spine
+coherently. Packet 09's organization is the default model:
+
+1. **Fast orientation.** State the problem, the principal equivalences or
+   layers, the sign/domain split, and the current mathematical endpoint.
+2. **Exact setting and dictionary.** Define the common domain, canonical
+   notation, operators, normalizations, and recurring predicates once.
+3. **Theorem spine.** Present established results in dependency order. Preserve
+   important inherited layers rather than showing only the newest workspace.
+4. **Unresolved theoretical interfaces.** State exact open implications or
+   missing relations. Do not turn them into priorities or work assignments.
+5. **Closed, false, or insufficient routes.** Give compact exact
+   counterfamilies, nonimplications, or scope boundaries. Prefer formulas and
+   one decisive witness over historical narrative.
+6. **Finite and empirical retention.** Keep only state-shaping finite results,
+   with an exact domain, predicate, result, and non-extrapolation boundary.
+7. **Interpretation boundary.** Record the few distinctions whose loss would
+   cause a systematic misreading of the packet.
+
+The numbering and section names may vary when the mathematics requires it.
+The dependency structure matters more than matching a rigid template.
+
+## Statement Test
+
+Review every independently meaningful line or result block before retaining
+it. Ask:
+
+1. Are all nonstandard symbols defined in the packet or in this statement?
+2. Are the hypotheses and domain recoverable without opening another file?
+3. Does the statement give an equation, inequality, cardinality, quantified
+   existence or nonexistence claim, equivalence, or exact scope boundary?
+4. Is its result code only provenance, rather than missing context?
+5. Is it important to the current theorem spine, an open interface, or a
+   route that must remain closed?
+
+Use these dispositions:
+
+| Disposition | Use |
+|---|---|
+| **Keep** | The statement is already compact and self-contained. |
+| **Define** | Add the minimal local notation or hypotheses needed to make it meaningful. |
+| **Symbolize** | Replace context-dependent prose with a compact formula. |
+| **Merge** | Retain the content inside a stronger adjacent statement or shared definition. |
+| **Deduplicate** | Keep the result once at its natural place in the spine. |
+| **Remove** | Omit diagnostic-only data, obsolete vocabulary, implementation history, superseded statements, or results with no lasting state value. |
+
+When an important result points outside the packet, the default response is to
+define or symbolize it—not to preserve an opaque label and not to remove it
+merely to shorten the document.
+
+## Compression Rules
+
+- Prefer canonical notation from `docs/research/symbol-glossary.md` and the IA
+  canonical glossary. Introduce a local symbol only when it reduces total
+  context and cannot be confused with an existing symbol.
+- A formula should carry its own typed variables and hypotheses. A concise
+  prose sentence may state scope or interpretation when that is shorter.
+- Preserve full statements for the active theorem spine. Compress supporting
+  variants only when the retained formula logically contains their reusable
+  content.
+- Compress negative history aggressively, but retain the actual failed
+  implication, counterfamily or witness, and the boundary not refuted.
+- Do not retain a census merely because it was performed. Retain it only if
+  its exact outcome constrains interpretation of a live theorem or prevents a
+  false inference.
+- Do not copy proofs systematically. Include only the algebra needed to state
+  the result and make its dependencies or scope intelligible; canonical proofs
+  remain in results and proof files.
+- Do not include computation plans, probe designs, artifact inventories,
+  reproduction commands, research priorities, or agent instructions.
+- Do not optimize for the shortest possible packet. Accuracy, mathematical
+  continuity, and clarity take precedence over marginal token savings.
+
+## Packet And Provenance Companion
+
+Each current packet has a same-number provenance companion:
+
+```text
+ia-state-packet-NN.md
+ia-state-provenance-NN.md
+```
+
+The packet contains the mathematical state. The companion contains canonical
+source links, repository navigation, construction or revision boundaries,
+audit links, and validation records. A canonical-sources section belongs in
+the companion, not the packet body.
+
+The companion is not required to understand or use the packet. It exists so a
+repository maintainer can audit, update, or trace the compact statements.
+
+## Updating A Packet
+
+Create the next sequential packet after the current packet has been used in a
+substantial theory push. Revisions made while evaluating an unused packet may
+use a visible revision marker such as `v2` without changing its sequence
+number.
+
+For a new packet or substantial revision:
+
+1. read the current packet, its predecessor, the canonical glossaries, and all
+   result files governing the live theorem boundary;
+2. construct a line-level disposition audit when the revision changes the
+   compression strategy or imports a large earlier baseline;
+3. reconcile every retained claim's notation, hypotheses, status, and scope
+   against its canonical source;
+4. preserve the complete current theorem spine and explicitly account for
+   removed predecessor material;
+5. move source navigation and construction history into the provenance
+   companion;
+6. verify equation-tag uniqueness, Markdown-fence balance, local notation,
+   links, math formatting, and diff hygiene; and
+7. update the folder and IA navigation pointers only when the packet is
+   declared current.
+
+The actual theory task remains separate. When using a packet, append or attach
+a compact task prompt without editing the reusable packet body.
 
 ## Files
 
 | File | Role |
 |---|---|
-| [`ia-state-packet-09.md`](./ia-state-packet-09.md) | Current experimental task-neutral research-state packet through `SDP-R18b`. It uses a formula-first, dependency-ordered presentation while retaining the inherited IA/CTF/NDC theorem baseline, finite evidence, and scope-limited closed routes; it intentionally has no separate provenance companion. |
-| [`ia-state-packet-08.md`](./ia-state-packet-08.md) | Frozen predecessor. It preserves Packet 07's complete state and adds the explicit CTF-R5a canonical-depth collapse and decorated-$011$ negative disposition needed to prevent a local affine countermodel from being read as an integral excursion. |
-| [`ia-state-provenance-08.md`](./ia-state-provenance-08.md) | Packet 08's narrow corrective delta, source reconciliation, and validation record. |
+| [`ia-state-packet-09.md`](./ia-state-packet-09.md) | Current formula-first, task-neutral state packet through `SDP-R18f`, `SDN-R8`, and `CTF-R19c`; the reference implementation of the target structure. |
+| [`ia-state-provenance-09.md`](./ia-state-provenance-09.md) | Packet 09 canonical sources and repository-navigation companion. |
+| [`ia-state-packet-09-disposition-audit.md`](./ia-state-packet-09-disposition-audit.md) | Line-by-line self-containment audit used to construct Packet 09 v2. |
+| [`ia-state-packet-09-coverage-context-review-2026-08-01.md`](./ia-state-packet-09-coverage-context-review-2026-08-01.md) | Coverage/context review whose repairs produced Packet 09 v3; v4 adds the later SDP-R18f and SDN-R1--SDN-R8 boundary. |
+| [`ia-state-packet-08.md`](./ia-state-packet-08.md) and [`ia-state-provenance-08.md`](./ia-state-provenance-08.md) | Frozen predecessor and provenance companion under the earlier construction model. |
 | [`ia-state-packet-07.md`](./ia-state-packet-07.md) and [`ia-state-provenance-07.md`](./ia-state-provenance-07.md) | Frozen predecessor and provenance companion; retained unchanged because Packet 07 was used in a substantial GPT assessment. |
-| [`ia-state-packet-06.md`](./ia-state-packet-06.md) and [`ia-state-provenance-06.md`](./ia-state-provenance-06.md) | Frozen prior packet and its construction provenance; retained unchanged because Packet 06 was already used in substantial theory work. |
-| [`archive/pre-06-and-packet-06-process/`](./archive/pre-06-and-packet-06-process/) | Frozen predecessor packets and completed Packet 06 construction/audit provenance. |
-
-## Updating A State Packet
-
-Create a new sequential packet rather than rewriting a packet already used in
-a substantial theory push.  Before declaring the new packet current:
-
-1. reconcile every named claim against its canonical results or proof file;
-2. import empirical findings only with their exact finite domain and boundary;
-3. remove superseded interpretations while retaining still-valid results,
-   closed-route certificates, and domain-shaping negative evidence;
-4. distinguish class-level equivalence from representative-level information;
-5. remove repository provenance, work priorities, conjectural debt lists, and
-   agent instructions from the packet body;
-6. verify project notation, equation tags, Markdown fences, and internal
-   consistency.
-
-Repository provenance and update rationale belong in a provenance companion,
-repository ledger, results file, index, or commit history—not in the
-standalone packet. Historical vocabulary and population genealogy also belong
-outside the live state unless they are required to state a retained result or
-to make a closed-route boundary independently intelligible.
+| [`ia-state-packet-06.md`](./ia-state-packet-06.md) and [`ia-state-provenance-06.md`](./ia-state-provenance-06.md) | Frozen prior packet and its construction provenance. |
+| [`archive/pre-06-and-packet-06-process/`](./archive/pre-06-and-packet-06-process/) | Frozen earlier packets and Packet 06 process material. |

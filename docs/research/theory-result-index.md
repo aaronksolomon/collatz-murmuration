@@ -938,6 +938,31 @@ Source:
   two, both rooted full-lap sources have the displayed exact two-binomial
   formulas and CTF-R19 root cosets, but no rank-two exclusion is claimed.
 
+- **Unbounded proper-quotient minimal atoms (CTF-R19b).** — *Proved for an
+  explicit coprime positive-$D$ family modulo the proper factor $5$; no
+  full-modulus or positive-response claim.* On
+  $(n,u,z)=(32m+5,20m+3,12m+2)$, $m\ge1$, exactly $3m$ legal area-one
+  profiles are inclusion-minimal projected-zero and projected-cap-primitive.
+  Their semimodule generator ranks are $12m+1$ or $12m+2$, and their
+  shortest defect sources are exact complement-predicted least residues.
+  Thus prime-local minimality, cap-primitivity, and shortest-source pinning
+  admit no uniform generator-rank bound.
+
+- **Cap boundary flux and conditional rank-$41$ reduction (CTF-R19c).** —
+  *Boundary identities and the conditional reduction proved on the
+  full-obstruction-zero positive integral coprime branch with $D>1$ and
+  nonzero empty class; the rank-$41$ cap-existence implication remains open.
+  Its cycle-exclusion corollary additionally assumes SDP-R8 with its CC-R11
+  and IA-R9.0 imports.* A cap character is exactly the
+  total endpoint flux of the theorem-local potentials
+  $\operatorname{Pot}^{\mathrm{cap}}_t$, and the cap responses form a
+  strictly increasing rational walk whose integral states are precisely
+  compatible deletions. Descent rank splits as
+  $\delta=f_1+d_-$; flat one-edge defects are invisible to every cap
+  boundary. If every full-zero profile with $\delta\ge41$ had a compatible
+  proper cap, SDP-R18c would preserve the rank hypothesis under repeated
+  height descent and CRF-F7/CTF-R13b would force the forbidden empty profile.
+
 ### 1.2e Negative-determinant cycle contrast
 
 Source:
@@ -1235,6 +1260,146 @@ Source:
   core evaluation does. Syzygy preserves $\delta$ and is not a descent; for
   noncoprime rows, relating the retained difference-of-powers factors to IA
   sheet data remains open.
+
+- **Cap filling and generator-excess monotonicity (SDP-R18c).** — *Proved
+  for endpoint-displayed legal profiles on binary clocks; the semimodule
+  interpretation is coprime.* A cap deletion changes
+  $g_t$ by $-e_t+e_{t+1}$ and increases semimodule generator number by
+  exactly the number of thick superlevel exits with $g_t\ge2$. Hence cap
+  filling never lowers $\delta=\mu_{\Gamma_{u,z}}(\Delta_L)$, while
+  $\kappa=z-\delta$ counts the thick-exit events consumed by the full cap
+  filtration. The exact boundary identity
+  $\delta=z-\operatorname{rise}(L)+d_0(L)$ identifies high rank with unused
+  one-edges plus strict zero-edge drops. Cap descent is therefore not a
+  generator-rank induction.
+
+- **Removable-filter antichains and exact generator count (SDP-R18d).** —
+  *Proved for intervals in the coprime SDP-R18 legal-profile lattice; the
+  neutrality test assumes $\lvert D\rvert>1$.* Every removable upper filter
+  has a unique minimal antichain, and its generator count is computable from
+  the parent and child profiles in $O(u)$ time. Canonical caps can have
+  several filter generators, so caps and principal filters are overlapping,
+  not nested, families. The difference polynomial
+  $(Y-1)G_F(Y)$ shows that a removal preserves the normalized, equivalently
+  fixed-common-height, obstruction class exactly when
+  $G_F(\gamma^{-1})=0$ modulo $\lvert D\rvert$. Native-height
+  representatives may differ by a power-of-two unit, while the zero-class
+  corollary is unchanged. Finding a neutral child can still be exponential;
+  high semimodule rank counts the opposite side of the boundary.
+
+- **Principal-cone path valuation (SDP-R18e).** — *Proved for every
+  nonempty upper filter in a coprime SDP-R18 gap ideal; the modular form
+  assumes $\lvert D\rvert>1$.* Frobenius coordinates make the two-generator
+  gap poset a reverse Ferrers product with explicit finite joins. Every
+  intersection of principal cones inside a legal ideal is empty or
+  principal. Ordering a filter's $k$ minimal generators collapses its full
+  inclusion--exclusion polynomial to its $k$ vertex cones minus its at most
+  $k-1$ adjacent-join cones. Neutrality is therefore a zero sum of at most
+  $2k-1$ ordered principal tokens; the result linearizes a chosen filter but
+  does not supply one from high semimodule rank.
+
+- **Positive Frobenius lift and no-wrap/seam gates (SDP-R18f).** — *Proved
+  for every nonempty upper filter in a coprime SDP-R18 gap ideal with
+  $u,z\ge2$ and $D>1$; the endpoint state-difference interpretation assumes
+  positive integral repayments.* The positive cell weight
+  $\operatorname{wt}_{+}(\Phi(a,b))=2^{u+a-b}3^b$ converts full-$D$
+  neutrality exactly into divisibility of a positive integer filter mass by
+  $D$. It gives primitive and ideal-wide no-wrap certificates, an exact
+  principal-rectangle path envelope, and a positive integral normalized
+  root jump. A neutral $k$-generator filter must begin near the canonical
+  root, reach the terminal seam, and contain a heavy generator. These are
+  exact nonexistence and localization tests for a proposed filter; exterior
+  semimodule rank alone still does not force one. An explicit coprime
+  height-one family has ideal area three, rank $u-2$, and an ideal-wide
+  no-wrap certificate for every $u\ge8$; from $u\ge43$ onward it directly
+  falsifies geometry-only rank-$41$ exposure. The family is not claimed
+  full obstruction zero, isolating that arithmetic hypothesis as essential.
+  For a full-zero no-wrap ideal, the whole-ideal congruence sharpens to an
+  exact least-residue identity after removal of every global minimal gap;
+  this is the precise arithmetic fracture left by the no-wrap branch.
+
+### 1.2g Signed descent noncoprime
+
+Source:
+[`signed-descent-noncoprime-results.md`](integer-admissibility/signed-descent-noncoprime/signed-descent-noncoprime-results.md).
+
+- **Torsion-sheet semimodule and legal-profile bijection
+  (SDN-R1--SDN-R1a).** — *Proved for every normalized noncoprime legal
+  profile with $0<z<u$.* In
+  $G_d^{\mathrm{sh}}=(\mathbb Z/d\mathbb Z)\times\mathbb Z$, the degrees
+  $\boldsymbol p=(-k,u_0)$ and $\boldsymbol q=(c,z_0)$ generate a sheet
+  semigroup whose intermediate semimodules are in order-reversing bijection
+  with legal profiles. The complete CTF cell poset is its finite sheet-gap
+  poset. Sheet-Frobenius coordinates retain reverse-product order and expose
+  a distinguished antichain of $d-1$ pure-sheet resonant gaps.
+
+- **All-row generator rank and principal sheet-path valuation (SDN-R2).**
+  — *Proved on the SDN-R1 domain.* The sheet Apéry anchor after phase $t$ is
+  minimal exactly when $g_t>0$, so descent rank is the minimal generator
+  number of the sheet semimodule at every gcd. Every removable sheet-gap
+  filter has a unique minimal antichain, and its valuation under any additive
+  weighting collapses to its ordered principal cones minus adjacent joins,
+  using at most $2r-1$ tokens for filter rank $r$.
+
+- **Flat sheet-gap valuation and exact full-modulus neutrality (SDN-R3).**
+  — *Proved combinatorially on every SDN-R1 row and modularly for $D>0$.*
+  Fixed-height cell charges are one common unit times inverse sheet
+  monomials. Hence a parent and child have the same homogenized obstruction
+  exactly when the removed filter's principal sheet-token path evaluates to
+  zero under the IA-R1 character modulo the full determinant $D$. This is a
+  faithful all-row replacement for the coprime scalar gap polynomial.
+
+- **Integral sheeted descent boundary (SDN-R4).** — *Proved formally on
+  every SDN-R1 row, with the full-cokernel interpretation proved for $D>0$.*
+  The integral dense temporal terms obey
+  $2^{g_t}\varphi_t=S^cY^{z_0}\varphi_{t+1}$. Their sparse positive-gap
+  boundary is
+  $(S^cY^{z_0}-1)\mathcal V_L$, and
+  $2(S^cY^{z_0}-1)=h+1$ proves that it vanishes in exactly the same full-$D$
+  cokernel class as the dense lifted-height representative.
+
+- **Rank-$d$ flat core and exact reduced gate (SDN-R5).** — *Proved
+  formally for every SDN-R1 profile, with the reduced modular implication
+  proved for $D>0$.* Scalar augmentation factors through a Laurent core of
+  mass $d$ and coefficients in $[-d,d]$. It is a sum of $d$ flat complete-
+  residue cores, equivalently of the translated cores of the $d$ sorted
+  legal layers on the primitive clock. Full obstruction zero forces this
+  core to vanish modulo $D_0$, but the condition is not sufficient and does
+  not force any individual layer to vanish.
+
+- **Sorted-layer rank and exact braid defect (SDN-R5a).** — *Proved on the
+  SDN-R5 sorted-layer domain.* Convex uncrossing shows that sorting the legal
+  sheet matching cannot reduce total positive-gap support. Hence
+  $\sum_q\delta_q-\delta(L)
+  =\kappa(L)-\sum_q\kappa_q\ge0$, some legal layer on the coprime reduced
+  row has rank at least $\lceil\delta(L)/d\rceil$, and every layer has the
+  near-maximal-rank floor $\delta_q\ge z_0-\kappa(L)$. No individual layer
+  obstruction zero follows.
+
+- **Sheet-graded toric presentation and cofactor identification (SDN-R6).**
+  — *Proved on the SDN-R1 domain; the Collatz cokernel clause uses the
+  positive-$D$ IA-R1 import.* The sheet semigroup algebra is
+  $K[X,Z]/(X^z-Z^u)$ with its torsion grading. The minimal cyclic
+  presentation of a descent semimodule has determinant $X^z-Z^u$ and gauges
+  to the integral cyclic matrix with Smith form
+  $\operatorname{diag}(1,\ldots,1,D)$. Its root-of-unity factors are exactly
+  the reduced determinant and RT geometric cofactor at the Collatz gauge;
+  they are not automatically independent integral CRT components.
+
+- **Sheet-period and proper-power reduction (SDN-R7).** — *Proved.*
+  Translation by the pure-sheet torsion element is temporal shift by $u_0$.
+  Sheet-semimodule invariance under a proper subgroup is therefore exactly a
+  proper sheet period. The parity word is a proper power, its numerator and
+  denominator share the same geometric cofactor, and its rational periodic
+  point and integer-admissibility reduce exactly to the shorter superword.
+
+- **All-row positive descent floor (SDN-R8).** — *Proved for every
+  hypothetical nontrivial positive integer cycle represented at its least parity
+  period, conditional on NDC-R10.8/Brox, CC-R11, and IA-R9.0.* Every such
+  cycle has $\delta\ge41$, with no coprimality hypothesis. Least parity
+  period makes the odd-gap word primitive, and the three imported inequalities
+  used by SDP-R8 are row-uniform; the same checked numerical contradiction
+  therefore applies on every gcd branch.
 
 ### 1.3 AB minimax
 
@@ -4004,19 +4169,22 @@ Parts I–II.
 
 ---
 
-## 10. Unbounded-Trajectory Finite-Window Results
+## 10. Unbounded-Trajectory Open-Shadow Results
 
 Source:
 [`unbounded-trajectories-results.md`](unbounded-trajectories/unbounded-trajectories-results.md).
 
-- **U-R1 — Prefix Affine Identity.** — *Proved.*  If a length-$n$ rooted word
+Canonical codes are `UT-R1`--`UT-R12`. The former `U-R1`--`U-R5` codes remain
+legacy aliases.
+
+- **UT-R1 — Prefix Affine Identity (legacy U-R1).** — *Proved.*  If a length-$n$ rooted word
   $w$ contains $u$ one-bits, then
 
   ```math
   T_w(x_0)=\frac{3^ux_0+\rho(w)}{2^n}.
   ```
 
-- **U-R2 — Positive-Denominator No-Drop Ceiling.** — *Proved.*  If
+- **UT-R2 — Positive-Denominator No-Drop Ceiling (legacy U-R2).** — *Proved.*  If
   $D=2^n-3^u>0$, then
 
   ```math
@@ -4025,7 +4193,8 @@ Source:
   x_0\le\frac{\rho(w)}{D}.
   ```
 
-- **U-R3 — Effective No-Drop Ceiling.** — *Proved.*  For a nonempty selected
+- **UT-R3 — Effective No-Drop Ceiling (legacy U-R3).** — *Proved; superseded
+  theorem-facing by UT-R7--UT-R8.* For a nonempty selected
   prefix set $\mathcal S(w)$ on which
   $D_t=2^t-3^{u_t}>0$, put
 
@@ -4039,7 +4208,7 @@ Source:
   If every selected prefix stays at or above the window start $x_0$, then
   $x_0\le F_{\mathrm{eff}}(w)$.
 
-- **U-R4 — Active-Limiter Accounting Identity.** — *Proved.*  Let
+- **UT-R4 — Active-Limiter Accounting Identity (legacy U-R4).** — *Proved.*  Let
   $F_{\mathrm{AB}}=F_{\mathrm{eff}}(a_*)$, let
   $\mathcal L_{\mathrm{AB}}$ be the active limiter set of the same-row AB
   comparison word $a_*$, and assume
@@ -4072,7 +4241,7 @@ Source:
   The term $\mathcal D_{\mathrm{act}}$ is nonnegative only under the additional
   hypothesis $Q_{\mathrm{act}}\le F_{\mathrm{AB}}$.
 
-- **U-R5 — Prefix Cylinder Pinning.** — *Imported proved.*  Every length-$n$
+- **UT-R5 — Prefix Cylinder Pinning (legacy U-R5).** — *Imported proved.*  Every length-$n$
   parity prefix determines a unique integer-start residue
 
   ```math
@@ -4082,10 +4251,91 @@ Source:
   and compatible nested prefixes therefore define nested dyadic residue
   classes.
 
-Named finite certificates retained by the canonical results file:
+- **UT-R6 — Least-Unbounded Suffix-Minimum Ladder.** — *Proved.* If any
+  positive trajectory is unbounded, the least unbounded start has a canonical
+  strictly rising sequence of odd suffix minima $m_j\to\infty$. Interior
+  excursion states exceed the next minimum, and the positive increments are
+  even.
 
-| Canonical name | Proof status |
-|---|---|
-| U-C2 — Finite Effective-Extremality Census | Computer-assisted exact on the declared $43$ exhaustively tested rows among the $349$ considered rows with $n\le32$ |
-| U-C3 — Five-Seed Loss-Avoidance Panel | Computer-assisted exact for the five declared starts, horizons, window policy, and four loss thresholds |
-| U-C5 — Active-Limiter Calibration | Computer-assisted exact on the four declared valid shared-domain records; establishes the observed negative active fraction in that panel |
+- **UT-R7 — Defect-Sensitive Open Floor Lift.** — *Proved.* On a ladder
+  excursion from $m$ to $m+d$,
+
+  ```math
+  \rho_t=(2^t-3^{u_t})m+2^tH_t,
+  \qquad
+  H_t\ge d+1+w_t\quad(1\le t<n).
+  ```
+
+  Every positive-denominator prefix therefore has the defect-subtracted
+  ceiling
+  $m\le(\rho_t-2^td)/D_t<\rho_t/D_t$; negative denominators reverse the
+  corresponding inequality.
+
+- **UT-R8 — Rational Shadow-Cycle Domination.** — *Proved, using imported
+  AB/CB/CC estimates for the final uniform bound.* For every rising no-drop
+  segment with $D>0$, its rational cyclic shadow obeys
+
+  ```math
+  X_t-x_t
+  =
+  \frac{3^{u_t}}{2^t}\frac{2^n(x_n-x_0)}D>0.
+  ```
+
+  Hence $x_0<m(w)\le M(n,u)$ and, for $n\ge4$,
+  $x_0<0.211n^{14.3}$. The CRF bridge-loss and weighted-support walls transfer
+  as inequalities without any divisibility assumption.
+
+- **UT-R9 — First-Crossing Resonance, Factor Injectivity, And Suffix
+  Pinning.** — *Proved.* A first positive-$D$ prefix from a suffix minimum is
+  an ending-zero top-row crossing with
+  $n=\lceil u\log_2 3\rceil$ and
+
+  ```math
+  \frac{n-u\log_2 3}{u}
+  <\log_2\left(1+\frac1{3x}\right).
+  ```
+
+  Its resolved length-$B$ factors are pairwise distinct below the exact
+  all-phase height cap. This excludes the mechanical word whenever
+  $n>2B_n$, in particular for every $n\ge1400$, and for $n\ge505$ pins the
+  quarter-cut entrance exactly to $x_B=r_2(w[B:n])$.
+
+- **UT-R10 — Open $\Psi_+$ Drift Corridor.** — *Proved using Siefken,
+  Proposition 31.* The suffix-minimum ladder aligns exactly with finite
+  positive Syracuse descent segments. If a $k$-block no-drop segment has
+  positive bare deficit $\Delta$, total binary length $N$, and least sampled
+  state $r_{\min}$, then
+
+  ```math
+  N^{-13.3}\le\Delta\ln2<\frac{k}{r_{\min}},
+  \qquad
+  r_{\min}<kN^{13.3}.
+  ```
+
+- **UT-R11 — Complete Positive-Denominator One-Block Descent.** —
+  *Computer-assisted proved after an absolute two-log reduction to
+  $p\le127$ and an exact run through $p=199$.* The
+  only nondecreasing one-block transition with
+  $2^{p+h}-3^p>0$ is the fixed point $(p,h,M,r)=(1,1,1,1)$. Thus every such
+  block from $r>1$ strictly descends; every nondecreasing nontrivial block is
+  bare expanding.
+
+- **UT-R12 — Open-Chain Smith Form, Endpoint Charge, And Two-Sided CRT.** —
+  *Proved.* The rectangular descent path matrix has Smith form all ones, so
+  the cyclic $D$-torsion is created only by closure. For an open physical
+  word,
+
+  ```math
+  \rho(w)=Dx_0+2^n(x_n-x_0),
+  \qquad
+  D\mid\rho(w)\iff D\mid(x_n-x_0).
+  ```
+
+  A centered two-sided descent word pins its state modulo
+  $2^{N_+}3^{P_-}$ and therefore exactly whenever the state lies below that
+  modulus.
+
+The durable two-panel first-descent census is indexed as UT-E1 in
+[`unbounded-trajectories-emp-results.md`](unbounded-trajectories/unbounded-trajectories-emp-results.md).
+Historical July computations are retained there as `UT-C1`--`UT-C5`, with
+`U-C1`--`U-C5` as legacy aliases.
