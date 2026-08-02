@@ -2,7 +2,10 @@
 
 Date: 2026-08-01
 
-Status: task-neutral standalone research-state packet
+Revision: v2
+
+Status: task-neutral standalone research-state packet; formula-first
+self-containment revision
 
 Current through: 2026-08-01
 
@@ -33,10 +36,10 @@ Use the status labels literally:
 [\mathrm N]=\text{false, closed, or insufficient}.
 ```
 
-Canonical theorem statements and proofs remain in the source files listed in
-Section 11. This packet deliberately has no separate provenance companion or
-copied proof layer; its finite-result section is a compressed retention
-ledger, not a second empirical catalogue.
+Canonical proofs remain in the source files listed in Section 11. Every
+result retained below nevertheless states its own mathematical content;
+result codes supply provenance, not missing definitions. This packet has no
+separate provenance companion or copied proof layer.
 
 The order below follows mathematical dependency and scope. It does not rank
 open questions, recommend a research route, or prescribe work.
@@ -176,7 +179,7 @@ Here $\operatorname{ent}(W)$ is the least nonnegative entrance realizing
 the rooted parity block $W$, and
 $\operatorname{end}(W):=T_W(\operatorname{ent}(W))$.
 
-The temporal transfer operators and their cyclic character are
+The temporal transfer operators and rooted cyclic character are
 
 ```math
 (\mathsf A_a^{\mathrm{br}}x)_t
@@ -187,13 +190,60 @@ The temporal transfer operators and their cyclic character are
 ```
 
 ```math
-\operatorname{Char}_a(q)
+\operatorname{Char}_{a,t}(q)
 :=
 \sum_{j=0}^{u-1}
-\left(\prod_{i=0}^{j-1}2^{a_i+1}\right)
-3^{u-1-j}q_j,
+\left(\prod_{i=0}^{j-1}2^{a_{t+i}+1}\right)
+3^{u-1-j}q_{t+j},
+\qquad
+\operatorname{Char}_a:=\operatorname{Char}_{a,0},
+```
+
+```math
+\operatorname{Char}_{a,t}(\mathsf A_a^{\mathrm{br}}x)=Dx_t,
+\qquad
+q\in\mathsf A_a^{\mathrm{br}}\mathbb Z^u
+\iff
+|D|\mid\operatorname{Char}_a(q),
 \qquad
 [q]:=q+\mathsf A_a^{\mathrm{br}}\mathbb Z^u.
+```
+
+Write $\mathbf v(L)=(v_t)_t=(2^{H-L_t})_t$. On $D>0$, $L$ has
+**positive integral repayment** iff
+
+```math
+\eta:=(\mathsf A_a^{\mathrm{br}})^{-1}\mathbf v(L)
+\in\mathbb Z_{>0}^u.
+```
+
+For $0\le k\le H$, its cap source is
+
+```math
+\operatorname{Cap}_k(L)
+:=
+\sum_{r=0}^{k}2^r\mathbf1_{\{H-L=r\}}
+=
+\mathbf v(L)\mathbf1_{\{H-L\le k\}}.
+```
+
+It is proper when $k<H$. The positive top-arc number, exceptional count,
+and coarea slack are
+
+```math
+m_{\mathrm{top}}(L)
+:=\#\operatorname{comp}_{\mathrm{cyc}}\{t:L_t=H\},
+\qquad
+e_{\mathrm{exc}}(L)
+:=\#\{\text{top arcs not of type }(A,B,q)=(8,9,5)\},
+```
+
+where the standard type has increment block $10$ and height pattern
+$(H-1,H,H-1)$.
+
+```math
+\operatorname{slack}_{\mathrm{co}}(L)
+:=z+1-H-m_{\mathrm{top}}(L).
 ```
 
 On a coprime row with $0<z<u$, let
@@ -276,6 +326,15 @@ For reduced bridges $L^{[s]}$ set
 :=\mathsf U r_{s+1}-\mathsf V r_s.
 ```
 
+```math
+(\nabla\mathbf r)_s
+:=r_{s+1}-r_s
+:=c_s^{\mathrm{sh}},
+\qquad
+D_{\mathrm{cof}}\mid\Theta(\boldsymbol\delta)
+\iff\text{cofactor closure}.
+```
+
 Choose $c,k\in\mathbb Z$ with $cu_0+kz_0=1$ and define
 
 ```math
@@ -304,7 +363,9 @@ Put $r_t:=[tz]_u$.
 The descent rank is
 
 ```math
-\delta=\#\{t:g_t>0\}.
+\delta
+=r_{\mathrm{def}}(L)
+:=\#\{t:g_t>0\}.
 ```
 
 List the positive-gap sites cyclically as $\tau_i$. Let $h_i>0$ be the
@@ -397,6 +458,14 @@ r_{i+1}=\frac{3^{p_i}M_i-s}{2^{h_i}},
 \sum_i p_i=u,
 \qquad
 \sum_i h_i=z.
+```
+
+On the positive branch define the shifted defect state and interval gap mass
+
+```math
+W_i^{\mathrm{def}}:=\frac{x_{\tau_i}+1}{2},
+\qquad
+G_I^{\mathrm{gap}}:=\sum_{t\in I}g_t.
 ```
 
 The tight rays are
