@@ -1,6 +1,6 @@
 # Signed Descent Polygon Results
 
-Date: 2026-08-01
+Date: 2026-08-02
 
 Status: active proved-results layer for the signed descent/bridge unification
 
@@ -12,14 +12,20 @@ rank-three arithmetic and continued-fraction funnels, and complete coprime
 signed rank-three exclusion, conditional on SDP-R8's stated imports on the
 positive branch; exact coprime semimodule/gap-poset coordinates, flat core,
 rank distribution, cyclic toric presentation, and cap-filling/generator-excess
-law; removable-filter antichains and the principal-cone path valuation; no
-classification of all signed cycles
+law; removable-filter antichains, the principal-cone path valuation, and the
+exact positive loss ladder with its no-wrap and ground-rung restrictions; no
+classification of all signed cycles; exact normalized ground residue,
+comparable-rung carry corridors, a cycle-facing temporal-support floor, and
+no-wrap higher-rung exclusion
 
 Governing work ledger:
-[`signed-descent-polygon-work.md`](./signed-descent-polygon-work.md)
+[`signed-descent-polygon-work-02.md`](./signed-descent-polygon-work-02.md)
 
 Proof and symbol audit:
 [`signed-descent-polygon-proof-audit.md`](./signed-descent-polygon-proof-audit.md)
+
+Loss-ladder return audit:
+[`packet-09-assessment-proof-audit-2026-08-02.md`](./packet-09-assessment-proof-audit-2026-08-02.md)
 
 This file follows
 [`docs/research/results-file-standard.md`](../../results-file-standard.md),
@@ -3729,6 +3735,1146 @@ one must rule out simultaneous full-$D$ least-residue pins of
 the remaining problem is the distinct skip-multiple question of forcing one
 ordered upper-filter path to land on a multiple of $D$.
 
+### SDP-R18g. Positive Loss Ladder And Comparable-Rung Descent
+
+**Status: Proved for coprime SDP-R18 rows with $u\ge2$, $2\le z<u$, and
+$D>1$.
+The rung statements concern nonzero full-obstruction-zero legal profiles.
+The endpoint difference uses the positive integral interpretation already
+proved in SDP-R18f.**
+
+Retain
+
+```math
+U_t:=\left\lfloor\frac{tz}{u}\right\rfloor
+```
+
+and the canonical rooted mechanical loss. Direct expansion at the rooted
+one-bit positions gives
+
+```math
+\rho(L)
+=
+\sum_{t=0}^{u-1}
+2^{t+U_t-L_t}3^{u-1-t}
+=
+\rho_{\mathrm{mech}}(n,u)
+-
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L;n,u),
+\tag{SDP-R18g.1}
+```
+
+```math
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L;n,u)
+=
+\sum_{(t,h)\in\operatorname{Cell}(L)}
+2^{t+U_t-h}3^{u-1-t}.
+\tag{SDP-R18g.2}
+```
+
+Comparing with (SDP-R18f.4) yields the exact integer identity
+
+```math
+\boxed{
+W_{+}(I(L))
+=
+6\Delta_{\mathrm{mech}}^{\mathrm{root}}(L;n,u).}
+\tag{SDP-R18g.3}
+```
+
+Every nonempty legal cell has $t\ge2$. Hence
+
+```math
+\boxed{
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L;n,u)
+\in4\mathbb Z.}
+\tag{SDP-R18g.4}
+```
+
+Modulo four, only the $t=0,1$ terms in (SDP-R18g.1) survive. Therefore
+
+```math
+\rho(L)
+\equiv
+3^{u-1}+2\cdot3^{u-2}
+\equiv
+3D
+\pmod4.
+\tag{SDP-R18g.5}
+```
+
+If $L$ is full obstruction zero, put $x_0(L):=\rho(L)/D$. Since $D$ is
+odd,
+
+```math
+\boxed{x_0(L)\equiv3\pmod4.}
+\tag{SDP-R18g.6}
+```
+
+Whenever the arithmetic candidate class below the mechanical floor is
+nonempty, define
+
+```math
+X_\star(n,u)
+:=
+\max\left\{
+x\in\mathbb Z_{>0}:
+x\equiv3\pmod4,
+\quad
+Dx<\rho_{\mathrm{mech}}(n,u)
+\right\},
+\tag{SDP-R18g.7}
+```
+
+and the ground mass
+
+```math
+W_{\mathrm{ground}}(n,u)
+:=
+6\left(
+\rho_{\mathrm{mech}}(n,u)-DX_\star(n,u)
+\right).
+\tag{SDP-R18g.8}
+```
+
+Then
+
+```math
+0<W_{\mathrm{ground}}(n,u)\le24D.
+\tag{SDP-R18g.9}
+```
+
+Every nonzero full-zero legal profile has a unique ladder level
+$\operatorname{lev}_{4D}(L)\in\mathbb Z_{\ge0}$ satisfying
+
+```math
+\boxed{
+\begin{aligned}
+W_{+}(I(L))
+&=
+W_{\mathrm{ground}}(n,u)
++24D\operatorname{lev}_{4D}(L),\\
+x_0(L)
+&=
+X_\star(n,u)-4\operatorname{lev}_{4D}(L).
+\end{aligned}}
+\tag{SDP-R18g.10}
+```
+
+Every legal cell weight is divisible by $24$. Since $\gcd(D,24)=1$, a
+nonempty neutral filter has, for a unique integer $j\ge1$,
+
+```math
+\boxed{
+W_{+}(F)=24jD,
+\qquad
+\frac{W_{+}(F)}6=4jD,
+\qquad
+\Delta_F^x=4j.}
+\tag{SDP-R18g.11}
+```
+
+Consequently the exact ideal-wide no-wrap certificate improves to
+
+```math
+\boxed{
+W_{+}(I)-w_{\min}(I)<24D
+\Longrightarrow
+I\text{ has no proper neutral upper filter}.}
+\tag{SDP-R18g.12}
+```
+
+For completeness, define the decoded rung set
+
+```math
+\operatorname{Rung}_D(n,u)
+:=
+\left\{
+j\in\mathbb Z_{\ge0}:
+\begin{array}{l}
+\text{a nonzero full-zero legal profile }L_j^{\mathrm{lad}}\text{ exists}\
+\text{with }\operatorname{lev}_{4D}(L_j^{\mathrm{lad}})=j
+\end{array}
+\right\}.
+\tag{SDP-R18g.13}
+```
+
+Each rung contains at most one rooted profile. Write
+$I_j^{\mathrm{lad}}:=I(L_j^{\mathrm{lad}})$ when it exists. A proper
+neutral child of $I_j^{\mathrm{lad}}$ exists exactly when
+
+```math
+\boxed{
+\exists\,i\in\operatorname{Rung}_D(n,u):
+0\le i<j,
+\qquad
+I_i^{\mathrm{lad}}\subsetneq I_j^{\mathrm{lad}}.}
+\tag{SDP-R18g.14}
+```
+
+Thus full-$D$ neutral-filter existence is exactly comparability with a lower
+decoded rung; it is not a zero-sum problem inside one exponentially large
+fiber.
+
+**Proof.** Expanding each factor $1-2^{-L_t}$ into its dyadic layers proves
+(SDP-R18g.1)--(SDP-R18g.3). Normalized legality gives $L_t\le U_t$.
+Because $U_1=0$, one has $L_1=0$, so every cell has $t\ge2$; this proves
+(SDP-R18g.4). The two surviving numerator terms modulo four give
+(SDP-R18g.5)--(SDP-R18g.6).
+
+For a nonzero profile, the loss is positive, so its integral quotient lies
+strictly below the mechanical floor. Maximality of $X_\star$ says that the
+next permitted quotient $X_\star+4$ is not below that floor, which proves
+(SDP-R18g.9). Every permitted quotient differs uniquely from $X_\star$ by
+a nonnegative multiple of four; (SDP-R18g.3) then proves
+(SDP-R18g.10).
+
+In (SDP-R18f.4), every cell has dyadic exponent at least three and ternary
+exponent at least one. Thus $24\mid\operatorname{wt}_{+}(t,h)$.
+Combine this with SDP-R18f.3, $\gcd(D,24)=1$, and SDP-R18f.6 to obtain
+(SDP-R18g.11)--(SDP-R18g.12).
+
+Finally, a fixed numerator
+
+```math
+\rho=\sum_{t=0}^{u-1}2^{j_t}3^{u-1-t},
+\qquad
+j_0<\cdots<j_{u-1},
+```
+
+recovers $j_0=\nu_2(\rho)$; after subtracting
+$2^{j_0}3^{u-1}$, the next valuation recovers $j_1$, and so on. This is the
+direct decoding behind the existing CRF-R5/IA-R2.19 injectivity theorem and
+proves rung uniqueness. SDP-R18d identifies a child with deletion of an
+upper filter, and (SDP-R18g.11) changes its quotient by $4j$. This proves
+(SDP-R18g.14). $\square$
+
+### SDP-R18h. No-Wrap Rung Restriction, Ground Separation, And Row Window
+
+**Status: Proved on the SDP-R18g domain. The displayed cycle-scale lower
+bound additionally imports the verified basin through $X_{\mathrm{known}}
+=2^{71}$; the polynomial row-window bound imports IA-R7.1 and CC-R11.**
+
+Let $L$ be a nonzero full-obstruction-zero legal profile on the SDP-R18g
+domain, put $I:=I(L)$, and define
+
+```math
+b_{\min}(I)
+:=
+\left|\operatorname{Min}_{\Gamma}(I)\right|.
+\tag{SDP-R18h.1}
+```
+
+Assume the strengthened no-wrap condition
+
+```math
+W_{+}(I)-w_{\min}(I)<24D.
+\tag{SDP-R18h.2}
+```
+
+If $b_{\min}(I)\ge2$, then
+
+```math
+\boxed{
+\operatorname{lev}_{4D}(L)\in\{0,1\}.}
+\tag{SDP-R18h.3}
+```
+
+At level one one also has
+
+```math
+\boxed{
+\left(b_{\min}(I)-1\right)
+W_{\mathrm{ground}}(n,u)
+<24D.}
+\tag{SDP-R18h.4}
+```
+
+In particular, any no-wrap profile at level at least two has exactly one
+bottom gap.
+
+There is also a row-separation gate. Put
+
+```math
+\varepsilon_{n,u}:=n-u\log_2 3.
+```
+
+For a Frobenius gap $g=\Phi(a,b)$,
+
+```math
+\frac{\operatorname{wt}_{+}(\Phi(a,b))}{6}
+=
+2^{u+a-b-1}3^{b-1}
+=
+\frac{2^n}{6}
+2^{-(g+\varepsilon_{n,u}b)/u}.
+\tag{SDP-R18h.5}
+```
+
+Every global minimal gap has $0<g<z$, and $1\le b<u$. Therefore a full-zero
+profile at level $j$ obeys
+
+```math
+\boxed{
+2^{\varepsilon_{n,u}}-1
+>
+\frac{
+b_{\min}(I)2^{-z/u}
+}{24(j+1)}.}
+\tag{SDP-R18h.6}
+```
+
+At the ground rung this gives the uniform necessary condition
+
+```math
+\boxed{
+\varepsilon_{n,u}
+>
+\log_2\!\left(\frac{49}{48}\right).}
+\tag{SDP-R18h.7}
+```
+
+If the profile came from a hypothetical nontrivial positive cycle and every
+odd cycle state exceeds $X_{\mathrm{known}}$, the cycle product formula
+would also give
+
+```math
+\varepsilon_{n,u}
+<
+u\log_2\!\left(1+\frac1{3X_{\mathrm{known}}}\right).
+```
+
+Hence a ground-rung cycle requires
+
+```math
+\boxed{
+u
+>
+\frac{
+\log_2(49/48)
+}{
+\log_2(1+1/(3X_{\mathrm{known}}))
+}.}
+\tag{SDP-R18h.8}
+```
+
+At $X_{\mathrm{known}}=2^{71}$ the right side is greater than
+$1.46\times10^{20}$.
+
+Finally, the decoded rung set is polynomially bounded on every fixed row.
+Writing $D/2^n=1-2^{-\varepsilon_{n,u}}$, IA-R7.1 and CC-R11 give
+
+```math
+m_{\mathrm{mech}}(n,u)
+<
+\frac{1000}{3}un^{13.3}.
+\tag{SDP-R18h.9}
+```
+
+Since only positive quotients congruent to $3$ modulo $4$ can decode,
+
+```math
+\boxed{
+\left|\operatorname{Rung}_D(n,u)\right|
+<
+1+\frac{250}{3}un^{13.3}
+<
+1+\frac{250}{3}n^{14.3}.}
+\tag{SDP-R18h.10}
+```
+
+Thus exact fixed-row full-zero decision has a polynomial candidate window,
+even though the complete legal-profile language is exponential.
+
+**Proof.** Under (SDP-R18h.2), every bottom-gap weight is greater than
+$W_{+}(I)-24D$. The bottom gaps are distinct cells, so
+
+```math
+b_{\min}(I)\left(W_{+}(I)-24D\right)<W_{+}(I).
+```
+
+Insert
+$W_{+}(I)=W_{\mathrm{ground}}+24D\operatorname{lev}_{4D}(L)$.
+If $b_{\min}(I)\ge2$, this gives
+
+```math
+\operatorname{lev}_{4D}(L)
+<
+\frac{b_{\min}(I)}{b_{\min}(I)-1},
+```
+
+which proves (SDP-R18h.3); the level-one specialization proves
+(SDP-R18h.4).
+
+Equation (SDP-R18h.5) follows by substituting
+$g=uz-au-bz$ and $n=u+z$. Summing over the bottom gaps gives
+
+```math
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L;n,u)
+>
+\frac{b_{\min}(I)2^n}{6\,2^{z/u+\varepsilon_{n,u}}}.
+```
+
+On the other hand, (SDP-R18g.9)--(SDP-R18g.10) give
+
+```math
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L;n,u)
+\le
+4(j+1)D
+=
+4(j+1)2^n\left(1-2^{-\varepsilon_{n,u}}\right).
+```
+
+Combining the strict lower bound with the non-strict upper bound proves
+(SDP-R18h.6). For $j=0$, use $b_{\min}(I)\ge1$ and $z/u<1$ to obtain
+(SDP-R18h.7). The standard positive-cycle product identity proves
+(SDP-R18h.8).
+
+For the row window, put $q:=D/2^n$. Then
+
+```math
+(\log2)\varepsilon_{n,u}
+=-\log(1-q)
+\ge q,
+```
+
+so
+
+```math
+2^{\varepsilon_{n,u}/u}-1\ge\frac qu.
+```
+
+IA-R7.1 and $q>10^{-3}n^{-13.3}$ prove (SDP-R18h.9). If $N$ permitted
+positive quotient values occur, the largest is $4N-1$; hence
+$4N-1<m_{\mathrm{mech}}(n,u)$. This proves the repaired endpoint bound
+(SDP-R18h.10). $\square$
+
+### SDP-R18i. Nonterminal Consecutive-Core Resultant Gate And Certified Three-Cell Exclusion
+
+**Status: Proved for every coprime SDP-R18 row with $0<z<u$ and $D>1$ in the
+displayed nonterminal height-one interval domain. The SDP-R18f.19
+specialization is computer-assisted proved on its exact finite front and
+analytically proved on the remaining tail.**
+
+Suppose the height-one Knight support is one consecutive interval of length
+$\ell$, in the nonterminal orientation
+
+```math
+Q_{m,\ell}(X)
+:=
+2+X^m-X^{m+\ell},
+\qquad
+m\ge1,
+\qquad
+m+\ell\le u-1.
+\tag{SDP-R18i.1}
+```
+
+Full-$D$ closure and $\gamma^u=2$ imply
+
+```math
+F_{m,\ell}(\gamma)=0,
+\qquad
+F_{m,\ell}(X)
+:=
+X^{u-m}-X^\ell+1,
+\tag{SDP-R18i.2}
+```
+
+and therefore
+
+```math
+\boxed{
+D
+\mid
+\operatorname{Res}
+\left(Q_{m,\ell},F_{m,\ell}\right).}
+\tag{SDP-R18i.3}
+```
+
+This resultant is nonzero and obeys
+
+```math
+0<
+\left|
+\operatorname{Res}
+\left(Q_{m,\ell},F_{m,\ell}\right)
+\right|
+\le
+6^{(u-m)/2}3^{(m+\ell)/2}
+\le
+3^{\ell/2}(\sqrt6)^u.
+\tag{SDP-R18i.4}
+```
+
+CC-R11 gives $D>10^{-3}(2u)^{-13.3}3^u$ on this strip. Since
+$3^u/(\sqrt6)^u=(\sqrt{3/2})^u$, every fixed $\ell$ therefore has an
+explicit finite front in this nonterminal domain. No claim is made here for
+terminal $m=0$ intervals when $\ell>1$.
+
+For the SDP-R18f.19 family,
+
+```math
+z=u-1,
+\qquad
+Q(X)=2+X-X^4,
+\qquad
+F(X)=X^{u-1}-X^3+1.
+\tag{SDP-R18i.5}
+```
+
+Equation (SDP-R18i.4) becomes
+
+```math
+0<|\operatorname{Res}(Q,F)|
+\le
+3^{3/2}(\sqrt6)^u.
+\tag{SDP-R18i.6}
+```
+
+Together with CC-R11 and $n=2u-1<2u$, the strict comparison needed to
+exclude divisibility is, after raising to the twentieth power,
+
+```math
+3^{10u}
+>
+10^{60}3^{30}2^{10u}(2u)^{266}.
+\tag{SDP-R18i.7}
+```
+
+Exact integer arithmetic verifies (SDP-R18i.7) at $u=495$, verifies its
+failure at $u=494$, and verifies monotonicity thereafter through
+
+```math
+3^{10}u^{266}>2^{10}(u+1)^{266}
+\qquad(u\ge495).
+\tag{SDP-R18i.8}
+```
+
+The finite certificate checks the remaining exact domain
+$8\le u\le494$:
+
+```math
+\begin{array}{rcl}
+\text{profiles checked}&=&487,\\
+\text{full-}D\text{ hits}&=&0.
+\end{array}
+\tag{SDP-R18i.9}
+```
+
+Hence no member of the SDP-R18f.19 family is full-$D$ admissible. The family
+remains a valid geometry-only counterexample to rank forcing a neutral
+filter, but it contains no survivor of the full obstruction equation.
+
+**Proof.** If $\alpha$ were a common root of $Q_{m,\ell}$ and
+$F_{m,\ell}$, then
+
+```math
+\alpha^u
+=
+\alpha^m(\alpha^\ell-1)
+=2.
+```
+
+Thus $\alpha$ would also be a root of the Eisenstein polynomial $X^u-2$.
+But $F_{m,\ell}$ has degree $u-m<u$, so irreducibility makes this
+impossible. This proves nonvanishing. The two Sylvester row norms are
+$\sqrt6$ and $\sqrt3$; Hadamard's inequality proves (SDP-R18i.4).
+The exact tail comparisons and exhaustive finite scan then prove the
+specialization. The reproducible implementation is
+[`tools/probe_sdp_low_area_full_d.py`](../../../../tools/probe_sdp_low_area_full_d.py),
+and the completed report is
+[`low_area_full_d_u488_family494_20260802_summary.md`](../../../../working_data/signed_descent_polygon/low_area_full_d_u488_family494_20260802_summary.md).
+$\square$
+
+### SDP-R18j. Primitive Ground Residue, First-Phase Pin, And Atomic Reformulation
+
+**Status: Proved on every coprime SDP-R18g row for which the arithmetic
+candidate class is nonempty. The atom equivalence is stated inside the
+cycle-facing positive full-zero class used by Direction 06.**
+
+Normalize the positive cell weight and ideal mass by
+
+```math
+\kappa_{+}(t,h)
+:=
+\frac{\operatorname{wt}_{+}(t,h)}{24}
+=
+2^{t+U_t-h-2}3^{u-t-1},
+\qquad
+S_{+}(I):=\frac{W_{+}(I)}{24},
+\tag{SDP-R18j.1}
+```
+
+and define the normalized ground residue
+
+```math
+G_0(n,u):=\frac{W_{\mathrm{ground}}(n,u)}{24}.
+\tag{SDP-R18j.2}
+```
+
+Then
+
+```math
+\boxed{
+1\le G_0(n,u)\le D-1,
+\qquad
+\gcd(G_0(n,u),D)=1.}
+\tag{SDP-R18j.3}
+```
+
+In particular, every decoded rung satisfies
+
+```math
+\boxed{
+S_{+}\left(I_j^{\mathrm{lad}}\right)
+=
+G_0(n,u)+jD.}
+\tag{SDP-R18j.4}
+```
+
+If the ground rung decodes to $L_0^{\mathrm{lad}}$, then it obeys the exact
+positive identity
+
+```math
+\boxed{
+G_0(n,u)
+=
+\sum_{(t,h)\in\operatorname{Cell}(L_0^{\mathrm{lad}})}
+2^{t+U_t-h-2}3^{u-t-1}.}
+\tag{SDP-R18j.5}
+```
+
+Let
+
+```math
+p_0:=\min\{t:L_{0,t}^{\mathrm{lad}}>0\}.
+```
+
+The first phase is uniquely determined by the row residue:
+
+```math
+\boxed{
+\left\lfloor\frac{p_0n}{u}\right\rfloor
+=
+\nu_2(G_0(n,u))+3,}
+\qquad
+a_{p_0-1}=1.
+\tag{SDP-R18j.6}
+```
+
+Failure of this unique Beatty-position test excludes the ground rung before
+full profile decoding.
+
+Call a nonzero full-zero ideal a **zero atom** when it has no proper nonzero
+full-zero subideal. Within the cycle-facing class, the following are
+equivalent:
+
+1. every decoded rung $j\ge1$ contains a decoded lower rung;
+2. every zero atom lies on rung zero; and
+3. every zero atom $A$ satisfies
+
+   ```math
+   \boxed{S_{+}(A)<D.}
+   \tag{SDP-R18j.7}
+   ```
+
+Thus the higher-rung comparability target is exactly an atomic mass bound,
+not an adjacency or injectivity statement. A decoded ground ideal is itself
+a zero atom.
+
+**Proof.** Let $M:=\rho_{\mathrm{mech}}(n,u)$. In CRF-R47, the zero-bridge
+residues $r_t$ permute $\{0,\ldots,u-1\}$, so
+
+```math
+\mathcal P_0(\gamma)
+=
+\sum_{r=0}^{u-1}\gamma^{-r}
+=
+\gamma^{1-u}[u]_{\gamma}.
+```
+
+Both factors are units modulo $D$: $\gamma$ is a unit and SDP-R18 gives
+$(\gamma-1)[u]_{\gamma}=1$. CRF-R47 therefore makes $M$ a unit modulo
+$D$. The congruence in SDP-R18g.5 and $X_\star\equiv3\pmod4$ first show
+that $G_0$ is an integer. From the definitions,
+
+```math
+4G_0=M-DX_\star.
+```
+
+Hence $\gcd(G_0,D)=1$. SDP-R18g.9 gives $0<G_0\le D$, and $D>1$ plus
+coprimality excludes the upper endpoint. This proves (SDP-R18j.3), while
+SDP-R18g.10 proves (SDP-R18j.4).
+
+Equation (SDP-R18j.5) is SDP-R18g.2--SDP-R18g.3 divided by $4$ and
+$24$, respectively. At the first occupied phase, legality forces
+$L_{0,p_0}^{\mathrm{lad}}=1$ and $a_{p_0-1}=1$. Its top cell is the unique
+term of least dyadic order, giving
+
+```math
+\nu_2(G_0)=p_0+U_{p_0}-3.
+```
+
+Since $n=u+z$, one has
+$\lfloor p_0n/u\rfloor=p_0+U_{p_0}$, proving (SDP-R18j.6). The left side
+is strictly increasing in $p_0$, so the phase is unique.
+
+Every full-zero ideal contains a zero atom because its legal-ideal lattice is
+finite and the empty ideal is not full zero. By SDP-R18g.14, a proper
+full-zero subideal is exactly deletion of a nonempty neutral upper filter.
+Therefore every higher rung is comparable to a lower rung exactly when no
+zero atom lies above level zero. Finally, (SDP-R18j.3)--(SDP-R18j.4) show
+that $S_{+}(A)<D$ exactly at level zero. The same inequality prevents a
+ground ideal from containing a filter of normalized mass $dD$, $d\ge1$.
+$\square$
+
+### SDP-R18k. Comparable-Rung Carry Corridor And Skip Barrier
+
+**Status: Proved for every comparable pair of decoded rungs on the
+SDP-R18g domain. The polynomial seam window additionally uses the
+SDP-R18h row bound.**
+
+Suppose $0\le i<j$ are decoded rungs with
+
+```math
+I_i^{\mathrm{lad}}\subsetneq I_j^{\mathrm{lad}},
+\qquad
+d:=j-i,
+```
+
+and abbreviate the child and parent profiles by $M:=L_i^{\mathrm{lad}}$
+and $L:=L_j^{\mathrm{lad}}$. Put
+
+```math
+e_t(L):=t+U_t-L_t,
+\qquad
+p:=\min\{t:L_t>M_t\},
+\qquad
+q:=\max\{t:L_t>M_t\}.
+\tag{SDP-R18k.1}
+```
+
+Then the first and last differing columns satisfy the exact carry corridor
+
+```math
+\boxed{
+\nu_2(d)=e_p(L)-2,
+\qquad
+\nu_3(d)\ge u-q-1.}
+\tag{SDP-R18k.2}
+```
+
+If $L_q-M_q$ is odd, the ternary inequality is an equality. Equivalently,
+for the neutral filter $F=I_j^{\mathrm{lad}}\setminus I_i^{\mathrm{lad}}$,
+
+```math
+\boxed{
+P_F=3+\nu_2(d),
+\qquad
+Q_F=u-q\le1+\nu_3(d),}
+\tag{SDP-R18k.3}
+```
+
+and
+
+```math
+\boxed{
+2^{e_p(L)-2}3^{u-q-1}\mid d.}
+\tag{SDP-R18k.4}
+```
+
+In particular, odd $d$ forces
+
+```math
+p=2,
+\qquad
+M_2=0,
+\qquad
+L_2=1,
+\tag{SDP-R18k.5}
+```
+
+while $3\nmid d$ forces $q=u-1$. A skip coprime to six must therefore
+join both temporal seams.
+
+The positive first-contact cell gives the quantitative skip barrier
+
+```math
+\boxed{
+\operatorname{odd}(d)D
+\ge
+3^{u-1-p},}
+\tag{SDP-R18k.6}
+```
+
+where $\operatorname{odd}(d)=d/2^{\nu_2(d)}$. With
+$\lambda:=\Lambda_{n,u}-1=D/3^u$, this implies
+
+```math
+\boxed{
+\operatorname{odd}(d)\lambda
+\ge
+3^{-\nu_2(d)-3},
+\qquad
+d
+\ge
+\left(\frac1{27\lambda}\right)^{\log_3 2}.}
+\tag{SDP-R18k.7}
+```
+
+Consequently, adjacent comparability requires $\lambda\ge1/27$.
+
+The contact corridor is logarithmically thin even though the rung window is
+polynomial. Define
+
+```math
+P(n,u):=1+\frac{250}{3}un^{13.3}.
+```
+
+Every comparable pair obeys
+
+```math
+\boxed{
+p\le2+\log_2 P(n,u),
+\qquad
+q\ge u-1-\log_3 P(n,u).}
+\tag{SDP-R18k.8}
+```
+
+There is also an exact carry-lock test. If $p_\star$ is the first positive
+phase of the parent and
+
+```math
+r_\star
+:=
+\nu_2\!\left(S_{+}(I_j^{\mathrm{lad}})\right)
+=
+e_{p_\star}(L)-2,
+\tag{SDP-R18k.9}
+```
+
+then every comparable drop has $2^{r_\star}\mid d$. Hence
+
+```math
+\boxed{j<2^{r_\star}}
+\tag{SDP-R18k.10}
+```
+
+certifies that the decoded higher rung is carry-locked and must be excluded
+directly rather than descended. If its ideal has one global minimal cell,
+every proper upper filter avoids that cell, strengthening the necessary
+divisibility to $2^{r_\star+1}\mid d$.
+
+Exposure alone cannot replace the missing carry-completion theorem, even for
+the exact Collatz gap poset and weights. On the coprime row
+
+```math
+(n,u,z)=(8,5,3),
+\qquad
+D=13,
+```
+
+the full $\langle5,3\rangle$-gap ideal has normalized cell weights
+
+```math
+1\mapsto9,
+\qquad
+2\mapsto8,
+\qquad
+4\mapsto6,
+\qquad
+7\mapsto4,
+```
+
+and total mass $27=1+2D$. Its nonempty proper upper-filter masses are exactly
+
+```math
+\boxed{4,\ 10,\ 12,\ 18,\ 19.}
+\tag{SDP-R18k.11}
+```
+
+Thus its proper-filter exposure reaches $19>D$ while every upper-filter path
+skips both $D$ and $2D$. This ideal is not in the row's full-zero ladder: its
+unit remainder $1$ is not the row-specific $G_0$. The example therefore does
+not challenge comparable-rung descent; it proves that positivity, exact
+weight order, exposure, and an arbitrary unit remainder cannot establish it.
+The missing theorem must use the correlation with the mechanical ground
+residue or an equivalent full-zero repayment identity.
+
+**Proof.** By (SDP-R18j.4), the normalized mass of $F$ is $dD$. In its
+positive expansion, the top added cell in column $p$ has dyadic exponent
+$e_p(L)-2$. All other added cells in that column have larger exponents, and
+legality makes the parent one-bit positions $e_t(L)$ strictly increasing.
+Thus this is the unique term of least dyadic order. Since $D$ is odd, its
+valuation is $\nu_2(d)$.
+
+At column $q$, writing $R_q:=L_q-M_q$, the terms of least ternary order sum
+to
+
+```math
+2^{e_q(L)-2}\left(2^{R_q}-1\right)3^{u-q-1}.
+```
+
+Every earlier column has one more factor of three. This proves the ternary
+bound and its equality clause. Translating back from $\kappa_{+}$ to
+$\operatorname{wt}_{+}$ proves (SDP-R18k.3)--(SDP-R18k.4). Since
+$e_p(L)\ge p$, odd $d$ gives $p=2$; the first difference then consists of
+the single legal cell displayed in (SDP-R18k.5).
+
+The first-contact term is at most the whole normalized filter mass, so
+
+```math
+dD
+\ge
+2^{e_p(L)-2}3^{u-p-1}
+=
+2^{\nu_2(d)}3^{u-p-1},
+```
+
+which proves (SDP-R18k.6). Use $p\le2+\nu_2(d)$ and $D=3^u\lambda$ for
+the first inequality in (SDP-R18k.7). If
+$B:=1/(27\lambda)\ge1$, combine
+$d\ge2^{\nu_2(d)}$ with
+$d\ge B(2/3)^{\nu_2(d)}$ at their intersection
+$3^{\nu_2(d)}=B$; if $B<1$, the displayed bound follows from $d\ge1$.
+
+One has $d\le j<P(n,u)$ by SDP-R18g.10 and SDP-R18h.9. Applying this to
+the two valuations gives (SDP-R18k.8). Finally, the first occupied parent
+cell is the unique term of least dyadic order in its entire normalized
+mass. Every filter mass is a sum of parent-cell masses and is therefore
+divisible by $2^{r_\star}$. The one-minimum refinement follows because a
+proper upper filter cannot contain the unique minimal cell.
+
+For (SDP-R18k.11), the Frobenius gaps are $\{1,2,4,7\}$ with relations
+$1<4<7$ and $2<7$. Substitution into (SDP-R18j.1) gives the displayed
+weights. Listing the six nonempty upper filters gives the five proper masses
+and the full mass $27$. Directly,
+$\rho_{\mathrm{mech}}(8,5)=319$ and $X_\star(8,5)=23$, so
+$G_0(8,5)=(319-13\cdot23)/4=5$, confirming the stated full-zero boundary.
+$\square$
+
+### SDP-R18l. Cycle Support Floor And No-Wrap Higher-Rung Exclusion
+
+**Status: Proved for cycle-facing coprime legal bridges on the SDP-R18g
+domain, importing the unit-free IA-R8.0c boundary inequality and the
+IA-R9.0 Hercher--Bařina cycle-length bound. The ground period clause also
+imports the verified-basin cycle-product bound already used in SDP-R18h;
+the asymptotic bottom-gap clause imports IA-R3.36.**
+
+For a legal profile define its temporal support size, height, and Knight
+plateau count by
+
+```math
+\sigma(L):=|\{t:L_t>0\}|,
+\qquad
+M(L):=\max_tL_t,
+\qquad
+K(L):=\operatorname{plat}_{\mathrm K}(L).
+```
+
+Every such profile satisfies
+
+```math
+M(L)\le\sigma(L),
+\qquad
+K(L)\le2\sigma(L)+1.
+\tag{SDP-R18l.1}
+```
+
+Every profile encoding a hypothetical nontrivial positive cycle therefore
+obeys the explicit support floor
+
+```math
+\boxed{\sigma(L)\ge1867.}
+\tag{SDP-R18l.2}
+```
+
+At the ground rung, put $\lambda:=\Lambda_{n,u}-1$. IA-R2.28 and
+(SDP-R18j.3) give
+
+```math
+\sigma(L_0^{\mathrm{lad}})<48\lambda.
+\tag{SDP-R18l.3}
+```
+
+Consequently, a ground-rung cycle requires
+
+```math
+\boxed{
+\Lambda_{n,u}>\frac{1915}{48},
+\qquad
+\varepsilon_{n,u}>\log_2\!\left(\frac{1915}{48}\right).}
+\tag{SDP-R18l.4}
+```
+
+Under the verified-basin cycle-product bound with
+$X_{\mathrm{known}}=2^{71}$, it also requires
+
+```math
+\boxed{
+u>
+\frac{
+\log_2(1915/48)
+}{
+\log_2\left(1+1/(3X_{\mathrm{known}})\right)
+}.}
+\tag{SDP-R18l.5}
+```
+
+Along any hypothetical sequence of ground-rung cycles with $u\to\infty$,
+the same inequalities imply
+
+```math
+\boxed{\Lambda_{n,u}-1=\Omega(\sqrt u).}
+\tag{SDP-R18l.6}
+```
+
+The support floor also closes the one-bottom geometry. For every nonempty
+ideal,
+
+```math
+b_{\min}(I)
+=
+\left|
+\left\{
+t:
+L_t>0,
+\quad
+L_{t-1}=0\ \text{or}\ a_{t-1}=1
+\right\}
+\right|.
+\tag{SDP-R18l.7}
+```
+
+Since $D>0$ gives
+$z/u>\log_2(3/2)>1/2$, the mechanical increment word has no consecutive
+zeros. Every supported phase not counted in (SDP-R18l.7) is therefore the
+immediate successor of a distinct counted phase. It follows that
+
+```math
+\boxed{
+\sigma(L)\le2b_{\min}(I),
+\qquad
+b_{\min}(I)=1
+\Longrightarrow
+L=e_p
+\quad\text{or}\quad
+L=e_p+e_{p+1}.}
+\tag{SDP-R18l.8}
+```
+
+The singleton requires $a_{p-1}=1$; the two-cell case additionally has
+$a_p=0$. Both have height one. More generally, every cycle-facing profile
+has $b_{\min}(I)\ge934$. Combining this with SDP-R18h gives the branch
+closure and the exact rung-one residue
+
+```math
+\boxed{
+\begin{aligned}
+&\text{no cycle-facing no-wrap decoded rung exists at level }j\ge2,\\
+&j=1\text{ and no-wrap}
+\Longrightarrow
+b_{\min}(I)\ge934,
+\quad
+\frac{G_0}{D}<\frac1{933},\\
+&\hspace{43mm}
+G_0<\kappa_{+}(m)<D-(b_{\min}(I)-2)G_0\le D
+\quad
+(m\in\operatorname{Min}_{\Gamma}(I)).
+\end{aligned}}
+\tag{SDP-R18l.9}
+```
+
+Along any sequence of cycle-facing profiles with $u\to\infty$, IA-R3.36
+also gives
+
+```math
+\boxed{
+b_{\min}(I)
+\ge
+\left(\frac{\sqrt{\log_2 3}}4-o(1)\right)\sqrt u.}
+\tag{SDP-R18l.10}
+```
+
+Consequently, along a sequence of no-wrap rung-one cycles,
+$G_0/D=O(u^{-1/2})$.
+
+**Proof.** A legal bridge must use at least one occupied phase for every
+unit of height, proving $M\le\sigma$. After Knight reordering, each occupied
+coordinate can create at most one entry and one exit relative to the zero
+plateau, proving $K\le2\sigma+1$.
+
+Suppose $\sigma\le1866$. Then $M\le1866$ and $K\le3733$, so IA-R8.0c
+requires
+
+```math
+\left(\frac{u}{3733}-1\right)\log3
+<
+C_{\mathrm G}
+\max\{\log(c_{\mathrm{LF}}u)+3.1,1000\}
++1866\log2
++\log\left(\frac{4\cdot3734}{3}\right).
+\tag{SDP-R18l.11}
+```
+
+Set $U:=137{,}500{,}000{,}000$. Using the elementary certified bounds
+
+```math
+C_{\mathrm G}<40452,
+\quad
+c_{\mathrm{LF}}<3,
+\quad
+\log3>1.0986,
+\quad
+\log2<0.694,
+\quad
+\log(4\cdot3734/3)<9,
+```
+
+the left side of (SDP-R18l.11) at $U$ exceeds
+$40{,}465{,}442$, while the right side is below $40{,}453{,}305$.
+The difference is increasing for $u\ge U$: it is linear while the maximum
+equals $1000$, and on the logarithmic branch its derivative is positive
+because
+
+```math
+\frac{C_{\mathrm G}3733}{\log3}
+<1.38\cdot10^8<U.
+```
+
+IA-R9.0 gives $u>U$ for every nontrivial positive cycle, proving
+(SDP-R18l.2).
+
+For a ground profile, IA-R2.28 gives
+$\sigma<12\lambda(4G_0/D)$; use $G_0<D$ to obtain (SDP-R18l.3).
+Equations (SDP-R18l.4)--(SDP-R18l.5) follow from the support floor and the
+same cycle-product upper bound as SDP-R18h.8. More generally,
+$K=O(\lambda)$ and $M=O(\lambda)$ at the ground rung. Substitution into
+IA-R8.0c gives
+$u=O(\lambda\log u+\lambda^2)$; this forces (SDP-R18l.6).
+
+Finally, the predecessor rule for the bottom cell $(t,1)$ proves
+(SDP-R18l.7). If a supported phase is not a bottom phase, its preceding
+increment is zero and the preceding phase is supported. The increment before
+that one is then one, so the preceding phase is a bottom phase. This injects
+the nonbottom support into the bottom support and proves
+$\sigma\le2b_{\min}$. A first occupied column has height one. Avoiding a
+second bottom gap permits continuation only across one edge with $a_t=0$;
+the next edge has increment one and forces termination because consecutive
+zeros do not occur. This proves the classification in (SDP-R18l.8).
+Equation (SDP-R18l.2) now gives $b_{\min}\ge934$. SDP-R18h.3 says every
+no-wrap rung $j\ge2$ has one bottom gap, which is impossible. At level one,
+SDP-R18h.4 gives $(b_{\min}-1)G_0<D$; use $b_{\min}\ge934$ for the final
+ratio bound in (SDP-R18l.9). No-wrap also gives
+$G_0+D-\kappa_{+}(m)<D$, hence $\kappa_{+}(m)>G_0$ for every bottom cell.
+The other $b_{\min}-1$ bottom weights are also greater than $G_0$, and their
+sum with $\kappa_{+}(m)$ is at most $G_0+D$; this proves the upper bound in
+(SDP-R18l.9). Finally,
+$K\le2\sigma+1\le4b_{\min}+1$ and IA-R3.36 prove
+(SDP-R18l.10), whose no-wrap rung-one consequence again uses
+$(b_{\min}-1)G_0<D$. $\square$
+
 ## Consequences And Open Boundary
 
 For primitive coprime signed data with $\lvert D\rvert>1$ and $\delta\ge1$,
@@ -3762,28 +4908,65 @@ rank is therefore a structural complexity coordinate but not a descent
 parameter. Its complementary excess $\kappa=z-\delta$ is the exact number
 of thick-exit events consumed by the cap filtration.
 
+SDP-R18g--SDP-R18h put the positive full-zero subset on an exact arithmetic
+ladder. A rung contains at most one decoded rooted profile, and a neutral
+child is exactly a contained lower rung. Direction 06 therefore separates
+the closure debt into higher-rung comparability and ground-rung exclusion.
+The ladder is a refinement of the same SDP-R18f positive mass, not another
+obstruction coordinate.
+
+SDP-R18j--SDP-R18k sharpen that ladder into an atomic and valuation-theoretic
+problem. The normalized ground residue is a strict unit in $(0,D)$, the
+ground first phase is pinned by one row-only dyadic valuation, and higher-rung
+comparability is equivalent to saying that every full-zero atom has mass
+below $D$. Any actual comparable skip must join logarithmic front and
+terminal windows and obey the exact bi-adic/triadic carry corridor; sufficiently
+large initial dyadic order carry-locks a rung rather than forcing a child.
+The exact $(8,5,3)$ gap-ideal countermodel shows that exposure and weight
+order alone can skip every target multiple, so the row-specific full-zero
+correlation is indispensable.
+
+SDP-R18l supplies a cycle-facing temporal-support floor of $1867$. It raises
+the ground separation to
+$\Lambda_{n,u}>1915/48$, forces
+$\Lambda_{n,u}-1=\Omega(\sqrt u)$ along hypothetical ground-rung sequences,
+and classifies every one-bottom profile as a singleton or adjacent two-cell
+profile. Consequently every cycle-facing no-wrap rung $j\ge2$ is excluded.
+Every cycle-facing profile has at least $934$ bottom gaps, so the remaining
+no-wrap rung-one residue additionally has $G_0/D<1/933$. This is a genuine
+branch closure, but it does not settle that thin rung-one residue or the
+exposed skip-multiple branch.
+
+SDP-R18i supplies the low-interior-complexity complement: nonterminal
+consecutive Knight cores have a sparse resultant gate, and the apparent
+high-rank three-cell counterfamily SDP-R18f.19 is now excluded at full $D$.
+This does not replace the ladder program because terminal intervals and
+general high-complexity supports remain outside its proved scope.
+
 SDP-R15--SDP-R16 close the first unresolved sparse periodic case: coprime
 rank three is absent on the negative branch and, under SDP-R8's stated
-imports, on the positive branch. The following remain open:
+imports, on the positive branch. The exact remaining coprime ladder boundary
+is now:
 
-1. the semimodule form of CTF-C1: whether full obstruction zero under the
-   positive-$D$, positive-Green hypotheses forces a proper neutral cap
-   ribbon;
-2. the CTF-C2 atomic bound: whether a cap-primitive positive profile
-   satisfying the CTF-R2 pins, CTF-R3 closure, and canonical budget must
-   have generator number at most two; for positive-cycle exclusion alone,
-   it would suffice to prove generator number at most $40$ for an
-   inclusion-minimal nonzero full-modulus obstruction-zero ideal;
-3. the uniform tight-ray return theorem as a dynamical statement, although
-   its coprime rank-three periodic application is now closed;
-4. a general-rank prime-power theorem for the structured flat phase
-   cancellation in $\operatorname{Core}_{\mathrm{desc}}(L;\gamma)$;
-   SDP-R17a's pairwise content conclusion is special to three terms;
-5. promotion of the full-$D$ positive-circuit arithmetic to a nonempty
-   proper zero principal-cone path, with a cap ribbon as a special case; and
-6. the finite noncoprime rank-three front and transport of SDP-R3 from the
-   scalar coprime Knight unit to a sheet-semimodule ring retaining the extra
-   cyclotomic factors.
+1. **ground-rung exclusion:** exclude the row-pinned primitive ground atom,
+   which on the cycle-facing branch has at least $1867$ occupied phases and
+   asymptotically at least square-root boundary separation; equivalently,
+   prove the four-unit loss gap $S_{+}(I)\ge D$ for every nonzero
+   cycle-facing full-zero ideal;
+2. **no-wrap rung one:** exclude the remaining level-one atoms with at least
+   $934$ bottom gaps, $G_0/D<1/933$, and every bottom weight strictly between
+   $G_0$ and $D$;
+3. **exposed skip-multiple atoms:** prove the atomic mass bound or an
+   order-preserving carry-completion theorem for profiles whose proper-filter
+   mass reaches $D$ but whose legal paths can skip every multiple $dD$;
+4. the stronger cap-ribbon and atomic statements CTF-C1, CTF-C2, and
+   CTF-CF41, now supporting specializations rather than the lead theorem;
+5. a general-rank prime-power theorem for structured flat-phase
+   cancellation, coordinated into one legal full-$D$ filter;
+6. the uniform tight-ray return theorem as a dynamical statement, although
+   its coprime rank-three periodic application is closed; and
+7. an all-rank negative atomic classification. The positive loss ladder does
+   not create a monotone Green cone when $D<0$.
 
 ## Source Map
 
@@ -3818,3 +5001,9 @@ has an internal proof and does not logically import the cited paper.
 | SDP-R18d | SDP-R18's gap-poset dictionary, CTF-R13a legal covers, and the local upper-filter antichain calculation; no external import |
 | SDP-R18e | SDP-R18d, the local Frobenius-coordinate join law for the two-generator gap poset, and polynomial valuation; no external import |
 | SDP-R18f | CTF-R13a, SDP-R18d--SDP-R18e, and the local positive Frobenius-weight calculation; no external import |
+| SDP-R18g | SDP-R18f, the canonical rooted-loss identity, CRF-R5/IA-R2.19 numerator injectivity, and direct mod-$4$ arithmetic; no external import |
+| SDP-R18h | SDP-R18g, the Frobenius minimal-gap geometry, IA-R7.1, CC-R11, and, only for (SDP-R18h.8), the imported verified basin and cycle product identity |
+| SDP-R18i | CRF-R47--CRF-R50, the nonterminal consecutive Knight boundary, CC-R11, exact resultant bounds, and the repository finite certificate |
+| SDP-R18j | SDP-R18g, CRF-R47's zero-bridge character, SDP-R18's unit identity, legal first-contact geometry, and finite-ideal minimality; no new external import |
+| SDP-R18k | SDP-R18j, positive normalized filter mass, strict one-bit-position order, exact $2$- and $3$-adic terminal valuations, and SDP-R18h's row window; no new external import |
+| SDP-R18l | SDP-R18h, SDP-R18j, IA-R2.28, IA-R3.36, IA-R8.0c, IA-R9.0, the verified-basin cycle-product bound, and exact bottom-cell predecessor geometry |

@@ -2,7 +2,8 @@
 
 Opened: 2026-07-31
 
-Status: active append-only ledger
+Status: closed 2026-08-02; active successor:
+[`signed-descent-polygon-work-02.md`](./signed-descent-polygon-work-02.md)
 
 ## Seed Context
 
@@ -868,3 +869,20 @@ No external mathematics was used. The folder-local
 [`sources.md`](./sources.md) records SDP-R18f as a project-local derivation.
 No directions epoch, debt matrix, state packet, TODO, README, or navigation
 file was reconciled.
+
+## Entry 12: Ledger Closure And Loss-Ladder Handoff
+
+**Status: closed 2026-08-02; continued in
+[`signed-descent-polygon-work-02.md`](./signed-descent-polygon-work-02.md).**
+
+This ledger opened with the signed descent/CTF unification and now preserves
+the complete path through SDP-R18f: signed return dynamics, rank-three
+closure, the flat semimodule core, removable upper filters, principal-cone
+paths, and the positive Frobenius lift. Its seed predates the mature
+SDP-R18/SDN theorem layer and no longer gives a compact current handoff.
+
+The active successor begins from the proved SDP-R1--SDP-R18f and
+SDN-R1--SDN-R8 foundations, imports this ledger as append-only provenance,
+and records the 2026-08-02 loss-ladder return, audit, and promotions as its
+first entry. Earlier entries remain unchanged and retain their original
+claim-status boundaries.
