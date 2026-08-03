@@ -1384,6 +1384,77 @@ Source:
   and
   [`probe_sdp_low_area_full_d.py`](../../tools/probe_sdp_low_area_full_d.py).
 
+- **Primitive ground residue, first-phase pin, and atomic reformulation
+  (SDP-R18j).** — *Proved on coprime SDP-R18g rows with a nonempty arithmetic
+  candidate class; the equivalence is inside the cycle-facing positive
+  full-zero class.* The normalized ground mass
+
+  ```math
+  G_0=\frac{W_{\mathrm{ground}}}{24}
+  ```
+
+  is a unit modulo $D$ with $1\le G_0\le D-1$, and every decoded rung has
+  normalized mass $G_0+jD$. If the ground rung decodes, its first positive
+  phase is uniquely pinned by
+
+  ```math
+  \left\lfloor\frac{p_0n}{u}\right\rfloor=\nu_2(G_0)+3.
+  ```
+
+  Higher-rung comparability is equivalent to every inclusion-minimal
+  full-zero ideal having normalized mass below $D$. A decoded ground ideal
+  is necessarily such an atom.
+
+- **Comparable-rung carry corridor and skip barrier (SDP-R18k).** — *Proved
+  for every comparable decoded-rung pair on the coprime SDP-R18g domain; the
+  seam-window corollary uses SDP-R18h.* If rungs $i<j$ are comparable, put
+  $d=j-i$ and let $p,q$ be the first and last differing temporal phases.
+  Then
+
+  ```math
+  \nu_2(d)=p+U_p-L_{j,p}-2,
+  \qquad
+  \nu_3(d)\ge u-q-1,
+  ```
+
+  giving exact front/terminal contact constraints, a divisibility corridor,
+  and the skip barrier
+
+  ```math
+  \operatorname{odd}(d)(\Lambda_{n,u}-1)
+  \ge3^{-\nu_2(d)-3}.
+  ```
+
+  Every comparable filter joins logarithmic front and terminal windows.
+  The parent's first dyadic order also gives an exact carry-lock certificate
+  for higher rungs that cannot descend and therefore require direct
+  exclusion. On row $(8,5,3)$, the exact full gap ideal has mass $1+2D$ and
+  is exposed beyond $D$, but its proper upper-filter masses skip both $D$
+  and $2D$. It is not full zero because its remainder is not the row-specific
+  $G_0$; it proves that generic positivity, ordering, and exposure cannot
+  replace a full-zero carry-completion theorem.
+
+- **Cycle support floor and no-wrap higher-rung exclusion (SDP-R18l).** —
+  *Proved for cycle-facing coprime legal bridges, importing IA-R8.0c and the
+  IA-R9.0 Hercher--Bařina bound; the ground period clause additionally uses
+  the verified-basin cycle-product bound, and the asymptotic bottom-gap clause
+  uses IA-R3.36.* Every hypothetical nontrivial
+  positive-cycle profile has at least $1867$ occupied temporal phases. A
+  ground-rung cycle consequently requires
+
+  ```math
+  \Lambda_{n,u}>\frac{1915}{48},
+  ```
+
+  and $\Lambda_{n,u}-1=\Omega(\sqrt u)$ along any hypothetical ground-rung
+  sequence. Exact bottom-cell geometry classifies a one-bottom profile as a
+  singleton or an adjacent height-one two-cell profile and, more generally,
+  gives at least $934$ bottom gaps on every cycle-facing profile. Hence no
+  cycle-facing no-wrap decoded rung exists at level $j\ge2$; a surviving
+  no-wrap rung one would have $G_0/D<1/933$, every bottom weight strictly
+  between $G_0$ and $D$, and asymptotically $G_0/D=O(u^{-1/2})$ along any
+  such sequence.
+
 ### 1.2g Signed descent noncoprime
 
 Source:
@@ -1430,15 +1501,33 @@ Source:
   and the quotient ladder, rung uniqueness, and lower-rung comparability
   model extend to every positive gcd branch.
 
-- **Pure-seam reduced-neutrality gate (SDN-R3b).** — *Proved for subsets of
-  the distinguished sheet-seam antichain on every positive SDN-R1 row.* The
+- **Pure-seam full-cofactor exclusion (SDN-R3b).** — *Proved for every
+  nonempty subset of the distinguished sheet-seam antichain on every
+  positive SDN-R1 row.* The
   seam weight is
   $\operatorname{wt}_{\mathrm{seam}}(\ell)
-  =\mathsf U^\ell\mathsf V^{d-\ell}$, and all seam weights have one common
-  residue modulo $D_{\mathrm{red}}$. A seam-only full-$D$ neutral subset
-  $E$ must satisfy $D_{\mathrm{red}}\mid|E|$; consequently none exists when
-  $D_{\mathrm{red}}>d-1$. Mixed seam--interior cancellation is not
-  classified.
+  =\mathsf U^\ell\mathsf V^{d-\ell}$. A seam subset is $\mathsf V$ times a
+  proper positive subsum of $D_{\mathrm{cof}}$, and
+  $\gcd(\mathsf V,D_{\mathrm{cof}})=1$; hence it is never full-$D$ neutral.
+  The older necessary gate $D_{\mathrm{red}}\mid|E|$ remains true but is no
+  longer needed for pure-seam exclusion. Mixed seam--interior cancellation
+  is not classified.
+
+- **Internal-seam rung budget (SDN-R3c).** — *Proved for every nonzero
+  full-zero profile on a positive SDN-R1 row.* If
+  $\mathcal S_{\mathrm{sh}}(L)=\{\ell:L_{\ell u_0}>0\}$ and the profile lies
+  on rung $j$, then
+
+  ```math
+  \sum_{\ell\in\mathcal S_{\mathrm{sh}}(L)}
+  \mathsf U^\ell\mathsf V^{d-\ell}
+  \le24(j+1)D.
+  ```
+
+  In particular
+  $|\mathcal S_{\mathrm{sh}}(L)|\mathsf U\mathsf V^{d-1}
+  \le24(j+1)D$, and a ground profile with a nonzero seam requires
+  $\varepsilon_{n,u}>\log_2(25/24)$.
 
 - **Integral sheeted descent boundary (SDN-R4).** — *Proved formally on
   every SDN-R1 row, with the full-cokernel interpretation proved for $D>0$.*
@@ -1507,9 +1596,136 @@ Source:
 
   Hence rungs zero, one, and two require respectively
   $\varepsilon_{n,u}>\log_2 3$, $>1$, and
-  $>\log_2(5/3)$. Identical blocks reduce by SDN-R7. No claim extends this
-  oscillation gate to general torsion-sheet profiles with nonzero internal
-  seam heights.
+  $>\log_2(5/3)$. Identical blocks reduce by SDN-R7. This particular formula
+  remains endpoint-zero; SDN-R7c supplies a different cleared-loss theorem
+  for arbitrary seams.
+
+- **Cleared-sheet oscillation and uniform noncoprime rung floor (SDN-R7c).**
+  — *Proved on every positive SDN-R1 row; the cycle-scale corollary alone
+  imports the verified basin.* Clearing by the maximum seam height produces
+  a nonnegative integral sheet-loss vector. It is constant exactly for a
+  one-sheet repeated profile; otherwise cofactor divisibility and RT-R9
+  force oscillation at least $\mathsf U+\mathsf V$. Maximal-seam predecessor
+  geometry then gives
+
+  ```math
+  \Delta_{\mathrm{mech}}^{\mathrm{root}}(L;n,u)
+  >\frac{55}{96}3^u,
+  \qquad
+  (j+1)(2^{\varepsilon_{n,u}}-1)>\frac{55}{384}
+  ```
+
+  for every least-period full-zero rung-$j$ profile. Thus the ground rung
+  requires $\varepsilon_{n,u}>\log_2(439/384)$ and, with the verified-basin
+  cycle product, more than $9.48\times10^{20}$ odd steps. For $d=2$, the
+  loss and rung constants sharpen to $3/4$ and $3/16$, so the ground
+  threshold is $\log_2(19/16)$. This is a loss floor, not lower-rung
+  existence.
+
+- **Seam-height prefix-carry identity (SDN-R7d).** — *Proved for every
+  positive integer-admissible full-zero SDN profile.* At internal seam $s$,
+  with height $h_s$, actual prefix numerator $\rho_{<s}$, rooted point $x$,
+  and seam orbit state $X_s$,
+
+  ```math
+  \rho_{<s}-(\mathsf U^s-\mathsf V^s)x
+  =2^{sn_0-h_s}(X_s-2^{h_s}x).
+  ```
+
+  Hence a positive seam has exact discrepancy valuation $sn_0-h_s$; a zero
+  seam either returns with proper period or carries beyond the formal
+  reduced-block boundary. The identity diagnoses new-level carries but does
+  not exclude them.
+
+- **Exact rung cofactor content and ground first-sheet lock (SDN-R7e).** —
+  *Proved on positive noncoprime rows whose candidate class is nonempty; the
+  strict ground lock assumes least period.* The reduced ground mass is a
+  primitive residue with $0<G_0^{\mathrm{red}}<D_{\mathrm{red}}$, while
+
+  ```math
+  S_{+}^{\mathrm{sh}}(I_j)
+  =D_{\mathrm{cof}}
+  \left(G_0^{\mathrm{red}}+jD_{\mathrm{red}}\right),
+  \qquad
+  \gcd(S_{+}^{\mathrm{sh}}(I_j),D)=D_{\mathrm{cof}}.
+  ```
+
+  Candidate nonemptiness forces
+  $z_0/u_0<\log_2(10/3)-1<3/4$. Every rung's first occupied phase is the
+  unique Beatty phase pinned by
+  $\nu_2(G_j^{\mathrm{red}})+3$. A least-period ground survivor satisfies
+  $p_0<u_0$ and
+  $\nu_2(G_0^{\mathrm{red}})\le n_0-5$, so only an interior-first new
+  decoding remains.
+
+- **Sheet atoms and comparable-rung carry corridor (SDN-R7f).** — *Proved
+  for positive noncoprime sheet rungs; only the final polynomial contact
+  window imports CC-R11.* Higher-rung comparability is equivalent to every
+  sheet zero atom having normalized mass below $D$. For a comparable drop
+  $r=j-i$ whose first and last differing phases are $p,q$,
+
+  ```math
+  \nu_2(r)=e_p(L)-2,
+  \qquad
+  \nu_3(r)\ge u-q-1,
+  \qquad
+  2^{e_p(L)-2}3^{u-q-1}\mid r.
+  ```
+
+  The first contact gives
+  $\operatorname{odd}(r)D\ge3^{u-p-1}$ and adjacent comparability requires
+  $D/3^u\ge1/27$. Every lower child also inherits the parent's two-sided
+  divisor
+  $2^{\nu_2(G_j^{\mathrm{red}})}3^{u-q_j-1}$; if $j$ is smaller, the rung
+  is carry-locked. Adjacent descent forces parent support at phases $2$ and
+  $u-1$, and all comparable contacts lie in the logarithmic end windows of
+  SDN-R7f.13.
+
+- **Bottom-gap cofactor gate and no-wrap higher-rung closure (SDN-R7g).** —
+  *Proved for every positive noncoprime decoded sheet ideal.* A profile with
+  one global bottom gap is a height-one singleton or adjacent pair, whose
+  normalized mass is respectively a $2,3$ monomial or five times one.
+  Since $D_{\mathrm{cof}}\ge7$ is coprime to six and divides every decoded
+  mass, both are impossible. Hence every decoded sheet ideal has at least
+  two bottom gaps. Equality is rigid: connected two-bottom support is
+  excluded by the complete coefficient set
+  $\{1,7,13,23,29,35,85,97\}$ and the cofactor alternatives $59$ or at
+  least $209$. Thus a two-bottom survivor is exactly two disconnected
+  height-one singleton/domino components and obeys the two-token cofactor
+  congruence SDN-R7g.3b. Under
+
+  ```math
+  S_{+}^{\mathrm{sh}}(I_j)-\kappa_{\min}^{\mathrm{sh}}(I_j)<D,
+  ```
+
+  the positive bottom-weight inequality forces $j\in\{0,1\}$, excluding
+  every no-wrap rung $j\ge2$. The remaining no-wrap rung one obeys the exact
+  reduced ground-residue and bottom-weight corridor SDN-R7g.6--SDN-R7g.7.
+
+- **Two-sheet ground three-bottom floor (SDN-R7h).** — *Proved for decoded
+  two-sheet profiles with two bottom gaps and first occupied phase in the
+  first reduced sheet; the ground corollary additionally assumes least
+  period.* The two components must be disconnected height-one
+  singleton/domino components. The exact two-token cofactor congruence
+  excludes every relative placement except equal component types at the
+  same reduced phase, which has proper sheet period. Consequently every
+  least-period two-sheet ground decoding has at least three bottom gaps.
+
+- **Two-bottom last-sheet localization (SDN-R7i).** — *Proved for every
+  decoded noncoprime profile with two bottom gaps and first occupied phase
+  in the first reduced sheet; the separation corollary additionally assumes
+  least-period ground decoding and $d\ge3$.* If $q$ begins the second
+  component, then
+
+  ```math
+  q=(d-1)u_0+r,
+  \qquad
+  1\le r<u_0.
+  ```
+
+  Thus all internal seam heights vanish. In the least-period ground case
+  with $d\ge3$, the reduced blocks are nonconstant and SDN-R7b gives
+  $\varepsilon_{n,u}>\log_2 3$.
 
 - **All-row positive descent floor (SDN-R8).** — *Proved for every
   hypothetical nontrivial positive integer cycle represented at its least parity
@@ -1518,6 +1734,215 @@ Source:
   period makes the odd-gap word primitive, and the three imported inequalities
   used by SDP-R8 are row-uniform; the same checked numerical contradiction
   therefore applies on every gcd branch.
+
+### 1.2h Order-Apéry carry
+
+Source:
+[`order-apery-carry-results.md`](integer-admissibility/order-apery-carry/order-apery-carry-results.md).
+
+- **Common positive weighted-Ferrers model (OAC-R1).** — *Proved from
+  SDP-R18e--SDP-R18g and SDN-R1a/SDN-R3a on every positive loss-ladder row
+  with $0<z<u$ and $D>1$.* The full-row cell set is the reverse-product
+  triangle
+
+  ```math
+  \{(a,b):a,b>0,\ a<z,\ b<u,\ au+bz\le uz\}.
+  ```
+
+  The inequality is strict in the coprime case; in the noncoprime case its
+  equality points are exactly the sheet-seam antichain. Every cell has
+  normalized integral weight
+  $\kappa(a,b)=2^{u+a-b-3}3^{b-1}$, and a removable upper filter is
+  full-$D$ neutral exactly when its normalized mass is divisible by $D$.
+  The common scalar mass decides neutrality but does not erase sheet period,
+  symmetry, or decoding data.
+
+- **Full-row loss ladder and order-Apéry atoms (OAC-R2).** — *Proved from
+  the SDP/SDN loss ladders on every decoded positive rung.* With the typed
+  ground mass $0<G<D$, every decoded ideal has
+
+  ```math
+  S_{+}(I_j)=G+jD.
+  ```
+
+  A proper child is full zero exactly when the removed upper filter has mass
+  $rD$, $1\le r\le j$. An order-Apéry atom is therefore exactly an
+  inclusion-minimal nonzero full-zero ideal, equivalently a zero atom in the
+  coprime source or sheet zero atom in the noncoprime source. Such an atom
+  has mass below $D$ exactly on rung zero. This notion implies but is not
+  equivalent to cap-primitivity.
+
+- **Mixed-radix first/last contact (OAC-R3).** — *Proved for two distinct
+  strictly increasing nonnegative-integer exponent codes on one temporal row.* If $p,q$
+  are the first and last differences of
+  $N(\mathbf e)=\sum_t2^{e_t}3^{u-1-t}$ and $N(\mathbf e')$, then
+
+  ```math
+  \nu_2(N(\mathbf e)-N(\mathbf e'))=\min\{e_p,e'_p\},
+  \qquad
+  \nu_3(N(\mathbf e)-N(\mathbf e'))\ge u-q-1.
+  ```
+
+  The ternary inequality is an equality when $e_q-e'_q$ is odd. SDP-R18k
+  and SDN-R7f are the comparable-rung applications. SDN-R7d's exact
+  internal-seam statement is binary-only and is not silently promoted to a
+  two-sided seam theorem.
+
+- **Exact exposure dichotomy and all-row no-wrap reduction (OAC-R4).** —
+  *The exposure identity is proved for every finite positive legal ideal;
+  the rung conclusion is proved for cycle-facing coprime profiles and every
+  decoded noncoprime profile.* If
+  $\kappa_{\min}^{\mathrm{bot}}(I)$ is the least weight among global bottom
+  cells, then the largest proper upper-filter mass is exactly
+
+  ```math
+  S_{+}(I)-\kappa_{\min}^{\mathrm{bot}}(I).
+  ```
+
+  On every positive gcd branch, temporal support is at most twice the bottom
+  count and one bottom gives only a height-one singleton or adjacent pair.
+  The cycle-facing coprime support floor excludes that geometry, while the
+  noncoprime cofactor excludes it exactly. Hence every cycle-facing no-wrap
+  decoded rung has $j\in\{0,1\}$. Combining this with SDN-R7c shows that a
+  least-period noncoprime survivor is exposed whenever
+  $2^{\varepsilon_{n,u}}-1\le55/768$; for $d=2$, $3/32$ suffices.
+
+- **First-crossing corner bound (OAC-R5).** — *The mass bound is proved for
+  every finite positively weighted ideal; the OAC-triangle token,
+  divisibility, and integrality consequences import SDP-R18e and SDN-R2.*
+  Let $F$ be inclusion-minimal among proper upper filters with
+  $S_{+}(F)\ge D$, and let $r$ be its number of minimal generators. For
+  $r\ge2$,
+
+  ```math
+  D\le S_{+}(F)<\frac{r}{r-1}D.
+  ```
+
+  Thus either $S_{+}(F)=D$ or
+  $0<S_{+}(F)-D<D/(r-1)$, and the exact path expression has at most
+  $2r-1$ principal-cone tokens. Every nonprincipal crossing core lies below
+  $2D$. In the OAC triangle, divisibility by $D$ therefore forces exact mass
+  $D$, and integrality forces an exact hit when $r\ge D+1$. The lemma does
+  not prove a bounded-corner resultant theorem or a large-corner exchange.
+
+- **Conditional ER/MCC positive-closure criterion (OAC-R6).** — *Proved
+  conditional.* Assume (i) extremal rigidity excludes every cycle-facing
+  decoded no-wrap ideal and (ii) monotone carry completion either directly
+  excludes each cycle-facing exposed decoded ideal or gives it a proper upper
+  filter of mass $rD$, $1\le r\le j$. Then no nontrivial positive integer
+  cycle exists. Choose a hypothetical cycle lexicographically minimal by
+  least parity period and rung; a same-period neutral child lowers the rung,
+  while a smaller-period child is a proper power and reduces by
+  SDN-R7.3--SDN-R7.4. The strip $n/u<2$ excludes the trivial positive cycle
+  as that shorter child. The two hypotheses themselves remain open and are
+  not theorem-index claims.
+
+### 1.2i Charged order-ideal bridge
+
+Source:
+[`charged-order-ideal-results.md`](unbounded-trajectories/charged-order-ideal/charged-order-ideal-results.md).
+
+- **Lifted-charge ladder and affine leaf (COI-R1).** — *Proved on every
+  nonempty lifted-$e$ fiber of nonzero legal profiles on a typed positive
+  row.*  With $M=M_{u,z}$, let $G_e\in\{1,\ldots,D\}$ be defined by
+
+  ```math
+  4G_e\equiv M-2^ne\pmod D.
+  ```
+
+  Every decoded realization has a unique rung $j\ge0$ with
+
+  ```math
+  S(I_j)=G_e+jD,
+  \qquad
+  x=X_{\star,e}-4j,
+  \qquad
+  x+4j=X_{\star,e}.
+  ```
+
+  Each rung has at most one rooted profile.  At $e=0$, $G_e$ and
+  $X_{\star,e}$ are exactly the OAC ground and start on both gcd branches;
+  noncoprime rows retain
+  $G_0=D_{\mathrm{cof}}G_0^{\mathrm{red}}$.  Residue charge zero means the
+  word has an integral fixed point, but closure at the selected start still
+  requires lifted displacement $e=0$.
+
+- **All-row neutral transport and protected ballot boundary (COI-R2).** —
+  *Proved on every typed positive row; the ballot clause assumes the top-row
+  first-crossing relation.*  If a contained decoded child removes normalized
+  mass $rD$, then
+
+  ```math
+  (j,x,x+e)
+  \longmapsto
+  (j-r,x+4r,x+4r+e).
+  ```
+
+  Thus $e$, residue charge, $x+4j$, and $x+e+4j$ are invariant.  On
+  $n=\lceil u\lambda_3\rceil$, a legal child remains ballot-safe exactly
+  when it retains height one at every
+
+  ```math
+  \left\{\frac{tz}{u}\right\}
+  \le
+  \frac{t\varepsilon_{n,u}}u.
+  ```
+
+  The proof is gcd-independent.  Every internal noncoprime seam phase lies
+  in this barrier, so a ballot-safe sheet-neutral filter avoids the entire
+  distinguished bottom seam antichain.  The theorem preserves only a finite
+  first-crossing segment, not its unbounded continuation.
+
+- **Fixed-displacement Smith family and zero-target stratum (COI-R3).** —
+  *Proved.*  The free $k\times(k+1)$ descent path matrix has rectangular
+  Smith form all ones.  Appending $x_k-x_0=e$ gives, for every right-hand
+  side $e$, the same square matrix with
+
+  ```math
+  \operatorname{SNF}
+  =\operatorname{diag}(1,\ldots,1,D).
+  ```
+
+  Its endpoint class is $[2^ne]_D$ and has order
+  $D/\gcd(D,e)$.  Thus zero does not cause a further matrix-rank jump, but it
+  is a singular target/decoder stratum: on noncoprime rows the endpoint-zero
+  ladder has $D_{\mathrm{cof}}\mid S$, whereas a physical rising first
+  crossing has $D_{\mathrm{cof}}\nmid S$.
+
+- **Proper-power charge gate (COI-R4).** — *Proved for every realized
+  repeated finite segment with positive one-count; no determinant-sign
+  assumption is needed.* If $w=v^m$, $m\ge2$, and $w$ maps an integer $x$
+  to $x+e$, then the odd repetition cofactor
+
+  ```math
+  C_m
+  =
+  \frac{2^{mN}-3^{mU}}{2^N-3^U}
+  ```
+
+  divides $e$.  Hence $C_m\nmid e$, and in particular
+  $0<|e|<C_m$, excludes a proper power for any realized finite segment.  A
+  physical rising first crossing satisfies $0<e<mU/3<C_m$; it is also
+  primitive directly from its strict first-crossing boundary.  At $e=0$,
+  cofactor cancellation instead recovers the existing shorter-cycle
+  integer-admissibility equivalence.
+
+- **Least-state cycle first-crossing cut (COI-R5).** — *Proved for every
+  least-period positive integer cycle, without a cycle-scale import.*  Root
+  the cycle at its least state and cut at the first prefix with $D_t>0$.
+  The crossing ends in a zero-bit and obeys
+
+  ```math
+  t=\lceil u_t\lambda_3\rceil,
+  \qquad
+  0<t-u_t\lambda_3<1.
+  ```
+
+  A proper cut is a rising strict first-positive-denominator segment followed
+  by a return continuation; a full-period cut is an endpoint-zero strict
+  first-crossing loop.  Thus cycles and open trajectories share a finite
+  charged crossing object, while their continuation boundary remains
+  different.
 
 ### 1.3 AB minimax
 
@@ -4301,7 +4726,7 @@ Parts I–II.
 Source:
 [`unbounded-trajectories-results.md`](unbounded-trajectories/unbounded-trajectories-results.md).
 
-Canonical codes are `UT-R1`--`UT-R12`. The former `U-R1`--`U-R5` codes remain
+Canonical codes are `UT-R1`--`UT-R30`. The former `U-R1`--`U-R5` codes remain
 legacy aliases.
 
 - **UT-R1 — Prefix Affine Identity (legacy U-R1).** — *Proved.*  If a length-$n$ rooted word
@@ -4462,7 +4887,152 @@ legacy aliases.
   $2^{N_+}3^{P_-}$ and therefore exactly whenever the state lies below that
   modulus.
 
-The durable two-panel first-descent census is indexed as UT-E1 in
-[`unbounded-trajectories-emp-results.md`](unbounded-trajectories/unbounded-trajectories-emp-results.md).
-Historical July computations are retained there as `UT-C1`--`UT-C5`, with
-`U-C1`--`U-C5` as legacy aliases.
+- **UT-R13 — Open Loss Balance, Physical Rung, And Row Budget.** — *Proved
+  using the closure-free positive SDP/SDN lifts.* A rising first crossing from
+  a suffix minimum is the unique rational-shadow minimum and satisfies
+
+  ```math
+  \frac D{2^n}m+e+
+  \frac{W_{\mathrm{row}}(I(L))}{6\cdot2^n}<\frac u3.
+  ```
+
+  Hence $e<u/3$, and its physical profile lies on an exact endpoint-charged
+  $24D$ rung.
+
+- **UT-R14 — Fixed-Charge Loss Ladder And No-Wrap Trichotomy.** — *Proved;
+  the ladder is all-row, while the no-wrap trichotomy is coprime.* Every fixed
+  endpoint-charge fiber has at most one rooted profile per $24D$ rung. A
+  coprime crossing profile is wrap, one-bottom no-wrap, or a level-$0/1$
+  exceptional multi-bottom profile with an explicit linear row-length gate.
+
+- **UT-R15 — Inhomogeneous Knight Equation, Filter Translation, And Ballot
+  Barrier.** — *Proved on coprime first-crossing rows.* The flat-core target is
+  $6e(1-\gamma^{-1})$ rather than zero. A neutral filter of mass $24dD$
+  translates $(m,m+e)$ to $(m+4d,m+4d+e)$; an exact bridge-height barrier
+  decides whether the child remains a first crossing.
+
+- **UT-R16 — Exact Quarter-Cut No-Lift Contact.** — *Proved.* For $n\ge505$,
+  the first-crossing word factors at $B=\lceil n/4\rceil$ with exact cylinder
+  contacts $(m,x_B)$ and $(x_B,m+e)$ and with both composition lifts zero.
+
+- **UT-R17 — Suffix-Minimum Four-Adic Sieve.** — *Proved.* Every suffix
+  minimum greater than one begins with a bare-expanding $\Psi_+$ block,
+  is $3$ modulo $4$, and has
+
+  ```math
+  M\equiv3^{-p}(1+2^h)\pmod{2^{h+1}}.
+  ```
+
+- **UT-R18 — Endpoint-Charge Torsion Order.** — *Proved.* One has
+  $\gcd(D,\rho(w))=\gcd(D,e)$, so the endpoint-charge class has additive
+  order $D/\gcd(D,e)>3D/u$.
+
+- **UT-R19 — Charged Ground Residue, Phase Pin, And Atom Threshold.** —
+  *Proved on coprime first-crossing rows.* The charged ground satisfies
+
+  ```math
+  \gcd(G_e,D)=\gcd(M_{u,z}-2^ne,D),
+  \qquad
+  \gcd(\gcd(G_e,D),e)=1,
+  ```
+
+  Every decoded rung preserves this gcd type and has exact first dyadic and
+  last ternary phase pins. Higher-rung comparability is equivalent to the
+  exact charged-atom threshold $S_+(A)\le D$; when $G_e=D$, the empty bridge
+  is a virtual level $-1$ for every decoded nonzero rung.
+
+- **UT-R20 — Charged Comparable-Rung Carry Corridor And Carry Lock.** —
+  *Proved on coprime first-crossing rows.* A charged skip $d$ has exact first
+  dyadic and last ternary contacts; adjacent comparability requires
+  $\varepsilon\ge\log_2(28/27)$. The parent's first dyadic order gives an
+  exact carry-lock certificate.
+
+- **UT-R21 — Charged Support Wall And One-Bottom Sparse Reduction.** —
+  *Proved on coprime first-crossing rows.* A decoded charged ground has fewer
+  than $48$ supported phases. One bottom gap forces a singleton or adjacent
+  two-cell bridge, giving the closure-free sparse replacement for the
+  cycle-only SDP support-floor exclusion. UT-R23 subsequently excludes this
+  entire one-bottom no-wrap class.
+
+- **UT-R22 — Support--Factor Rigidity, Bottom Growth, And No-Wrap Horizon.** —
+  *Proved; support, endpoint slack, and charged-level bounds are all-row,
+  while the displayed bottom/no-wrap consequences are coprime.* If
+  $s=\sigma(L)$ and
+
+  ```math
+  B_s(n)=\left\lceil s+2+14.3\log_2n\right\rceil,
+  ```
+
+  then every rising first crossing satisfies
+  $n\le(2s+2)B_s(n)$. Thus support exceeds
+  $\sqrt{n/2}-O(\log n)$, the endpoint slack has an additive support term,
+  and the charged level has an explicit support-driven lower bound. On
+  nonzero coprime crossings the bottom count inherits a square-root floor;
+  every coprime crossing with $n\ge65{,}536$ is nonzero, wrap, and on
+  level at least two.
+
+- **UT-R23 — Complete Coprime One-Bottom First-Crossing Exclusion.** —
+  *Computer-assisted proved.* An analytic factor-complexity tail excludes the
+  singleton and adjacent one-bottom shapes for $n\ge505$. The exact sparse
+  certificate through $u=500$ covers the entire finite remainder
+  $u\le335$, including all later representatives of each parity cylinder.
+  Hence the coprime one-bottom no-wrap branch is empty.
+
+- **UT-R24 — Charged Sheet-Seam Budget And Prefix-Carry Pin.** — *Proved on
+  positive noncoprime rows.* Charged seam weight is at most $24(j+1)D$ on
+  rung $j$; the physical seam count is smaller than $4(u-3e)$, and a ground
+  seam forces $\varepsilon>\log_2(25/24)$. Neutral filters supported only on
+  the distinguished bottom seam antichain are impossible. Every positive
+  seam has exact dyadic carry
+  $sn_0-h_s$, while a zero seam gains an extra carry and cannot return to the
+  physical start. The SDN-R7c cofactor floor does not transfer.
+
+- **UT-R25 — Charged Nonterminal Consecutive-Core Resultant Gate.** —
+  *Proved on the coprime nonterminal consecutive-core domain.* The explicit
+  nonzero endpoint-charge polynomials $A$ and $F$ have a nonzero integer
+  resultant divisible by $D$, with the stated coefficient-sensitive
+  Hadamard bound. The bound is an arithmetic gate, not yet an exclusion.
+
+- **UT-R26 — All-Row Bottom Reduction And Wrap Horizon.** —
+  *Computer-assisted proved on every rising first-crossing row.* The temporal
+  bottom formula and $\sigma(L)\le2b$ hold for ordinary and full-sheet ideals.
+  The analytic tail plus the exact UT-R23 certificate exclude one bottom on
+  every gcd branch. Typed no-wrap forces $j\in\{0,1\}$, and
+  $n\ge65{,}536$ forces every survivor to be nonzero, wrap, and on $j\ge2$.
+
+- **UT-R27 — Bottom--Factor Rigidity And Improved Bottom Floor.** — *Proved
+  on every nonzero rising first-crossing row.* If
+  $B_b=\lceil b+2+14.3\log_2n\rceil$, then
+  $n\le(4b+2)B_b$, so
+  $b>\tfrac12\sqrt n-O(\log n)$. Positive bottom weights also give an
+  all-row endpoint-slack floor; every no-wrap profile satisfies
+  $\varepsilon>\log_2(49/48)$ and $u>3m/49+3e$.
+
+- **UT-R28 — Charged-Level Growth And Wrap Budget.** — *Proved on every
+  nonzero rising first-crossing row.* Every charged level satisfies
+  $n<65{,}536(j+1)^2$, hence $j+1>\sqrt n/256$. On wrap profiles the support,
+  bottom count, and least bottom weight give simultaneous mass floors and
+  explicit endpoint-slack and mechanical-trough deficits.
+
+- **UT-R29 — All-Row Fixed-Charge Carry Corridor And Two-Sided Lock.** —
+  *Proved on every positive fixed-charge row.* Endpoint phase pins,
+  comparable-rung dyadic and ternary valuations, skip barriers, logarithmic
+  contact windows, and the two-sided parent carry lock hold uniformly across
+  gcd branches. The same valuations give the exact all-row charged-atom
+  criterion.
+
+- **UT-R30 — Charged Two-Bottom Finite Horizon And Cofactor Gate.** —
+  *Proved.* For a nonzero physical rising first crossing, two bottoms force
+  one of ten connected patterns or two disconnected height-one components,
+  give $\sigma(L)\le4$ and $H_L\le2$, and imply $n<2048$. On a noncoprime
+  row the physical charge obeys
+  $4S_c\equiv-2^ne\pmod {D_{\mathrm{cof}}}$ and
+  $D_{\mathrm{cof}}\nmid S_c$, yielding exact connected/disconnected gates
+  while explaining why the principal full-zero SDN-R7h--SDN-R7i conclusions
+  do not transfer.
+
+The durable empirical findings are indexed as UT-E1--UT-E2 in
+[`unbounded-trajectories-emp-results.md`](unbounded-trajectories/unbounded-trajectories-emp-results.md):
+the two-panel exact first-descent census and the exact sparse charged census
+through $u=500$. Historical July computations are retained there as
+`UT-C1`--`UT-C5`, with `U-C1`--`U-C5` as legacy aliases.

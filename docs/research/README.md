@@ -16,7 +16,8 @@ Topic subfolders (each has its own `README.md`):
 |---|---|
 | `ab-minimax/` | AB minimax theorem, H2 neighborhood proofs, algebraic formalization |
 | `cycle-bounds/` | Core cycle framework, integer criterion, finite cycle-length bounds |
-| `integer-admissibility/` | IA-03 directions, canonical full-support boundary/repayment reduction, reciprocal-band arithmetic, constrained-$\rho$ families, selector modules, and predecessor ABC work |
+| `unbounded-trajectories/charged-order-ideal/` | UT-hosted cross-program lifted-charge ladder, all-row child/ballot mechanics, zero-fiber singularity, and cycle/open continuation boundary |
+| `integer-admissibility/` | IA Direction 07, Order-Apéry carry closure, SDP/SDN theorem sources, canonical obstruction results, and predecessor modules |
 | `integer-supply/` | Integer supply programs, cylinder/tail-cap programs, scored cross-domain dashboard; ABC Archimedean (A) thread; historical Step 3 predecessor to IAP |
 | `rho-cascade/` | Shifted-$\rho$ dyadic cascade, Haar recurrences, modular divisibility probes |
 | `rho-local-ladder/` | Fixed-row $\rho_{\min}$ local-ladder conjecture, RLL proof program, selector/Green kernel work, IA interface |
@@ -144,13 +145,22 @@ Topic subfolders (each has its own `README.md`):
   constant-ceiling sensitivity, exponential-floor scenarios, and the active
   long-running row-floor scans.
 - `unbounded-trajectories/unbounded-trajectories-results.md` is the standalone
-  exact and finite-result summary for the unbounded thread.
-- `unbounded-trajectories/prefix-no-drop-ceiling-directions.md` is the current
-  forward-looking synthesis for effective ceilings, window supply, cumulative
-  loss, rigidity, and the conditional IA handoff.
+  exact theorem-facing summary for the unbounded thread.
+- `unbounded-trajectories/unbounded-trajectories-emp-results.md` contains its
+  durable program-shaping finite findings and exact empirical boundaries.
+- `unbounded-trajectories/prefix-no-drop-ceiling-directions.md` is the stable
+  pointer to the sole active sequential direction epoch. Direction 02 uses the
+  suffix-minimum branch split and all-row endpoint-charged wrap/atom
+  architecture, including the bottom/rung horizons and noncoprime cofactor
+  boundary; Direction 01 preserves the frozen effective-ceiling program.
 - `unbounded-trajectories/unbounded-trajectories-work-02.md` is the active
   append-only ledger; `unbounded-trajectories-work.md` is the closed first
   volume.
+- `unbounded-trajectories/charged-order-ideal/` is the UT-hosted common finite theorem layer between OAC and
+  charged-open UT. COI-R1--COI-R5 give the lifted-$e$ affine leaf, all-row
+  neutral transport and ballot protection, fixed-displacement Smith family,
+  proper-power gate, and least-state cycle cut. The workspace records why
+  these results do not yet merge the two global closure programs.
 - `integer-admissibility/integer-admissibility-proof-outline.md` is a retained
   theorem-facing ledger for the predecessor shifted-margin/endpoint-height
   channel.  It is not the current repository-wide IA entry point; its exact
@@ -170,10 +180,15 @@ Topic subfolders (each has its own `README.md`):
   preserves the archived general IAP directions document (2026-06-26); the
   filename retains its historical misspelling.
 - `integer-admissibility/integer-admissibility-directions.md` is the stable
-  pointer to active IA Directions 03, whose current residual begins with
-  CBR-R2--CBR-R8 full-support repayment and unit-free boundary complexity.
+  pointer to active IA Direction 07: no-wrap extremal rigidity plus exposed
+  monotone carry completion.
 - `integer-admissibility/ia-current-debt-matrix.md` is the compact live status
-  pointer to IA-03's four live debts and the frozen pre-refactor matrix.
+  pointer to Direction 07's embedded debt register and the frozen historical
+  matrix.
+- `integer-admissibility/order-apery-carry/` is the active all-row positive
+  synthesis. It contains OAC-R1--OAC-R6, the audited received snapshot, the
+  first-crossing corner lemma, and the ER/MCC direction; SDP and SDN remain
+  its authoritative branch-specific theorem sources.
 - `integer-admissibility/central-bridge/` contains CBR-R1--CBR-R8: canonical
   boundary extraction and inversion, nested layers, positive/full-support
   repayment, all-gap packing, boundary energy, low-height octave ordering,
@@ -192,9 +207,9 @@ Topic subfolders (each has its own `README.md`):
   prime-local and off-diagonal norm structure, exact repayment quotients,
   coefficientwise-unit sparse-span bounds, uniform two-Knight exclusion,
   endpoint compression, and noncoprime reduced blocks.
-- `integer-admissibility/state-packets/ia-state-packet-02.md` is the current
-  task-neutral theory handoff through RBN-R12 and CBR-R8, with normalized symbols
-  and explicit italicized derivation lines for significant proved results.
+- `integer-admissibility/state-packets/ia-state-packet-09.md` is the retained
+  pre-ladder task-neutral handoff. Direction 07 and the OAC/SDP/SDN results
+  govern the later theorem state without retroactively rewriting the packet.
 - `integer-admissibility/wall-unification/` is the proved lift, carry,
   first-loss, Hensel, and binary-to-ternary localization source through
   WU-R18, plus WU-R19 global carry-free and WU-R20 reciprocal

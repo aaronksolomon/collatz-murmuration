@@ -1,6 +1,6 @@
 # Empirical Result Index
 
-Date: 2026-07-18
+Date: 2026-08-02
 Status: active index of reviewed computational evidence
 
 This index complements `theory-result-index.md`.  It contains empirical
@@ -1124,6 +1124,44 @@ common-prime statement, not an all-row theorem.
   tables and single-resultant run are linked from PLC-E1
 - boundary: coprime positive-$D$ AB rows through $n=60$ and exactly two
   maximal Knight intervals; no asymptotic or all-rank claim.
+
+## ER14 — Unbounded-trajectory first-descent and charged sparse censuses
+
+**Class: exact exhaustive finite censuses on two separately stated domains.**
+
+The unbounded-trajectories workspace promotes two durable finite findings:
+
+1. **UT-E1:** exact positive-Syracuse first descent was computed for every odd
+   start in the low panel $3\le r\le2^{22}-1$ and every odd start in the
+   disjoint above-basin panel
+   $2^{71}+1\le r\le2^{71}+2^{22}-1$. All $4{,}194{,}303$ starts reached a
+   strict descent within the declared limits. All $3{,}121{,}724$ nonempty
+   no-drop prefixes were bare expanding; no additive-correction rescue was
+   found. This is not a uniform first-descent or correction-rescue theorem.
+2. **UT-E2:** every legal singleton and adjacent height-one charged top-row
+   profile was enumerated for $3\le u\le500$. Among $145{,}534$ candidates,
+   including $124{,}251$ one-bottom profiles and $89{,}396$ candidates on
+   coprime rows, no canonical endpoint rise was positive. The largest rise
+   was $-2$ overall and $-3$ on the one-bottom subfamily. This census alone is
+   finite; its raw exact artifacts are cited directly as the finite half of
+   computer-assisted proved UT-R23 after a separate analytic reduction;
+   UT-R26 then combines that theorem with the all-row temporal predecessor
+   reduction to close one bottom on every gcd branch.
+
+- canonical empirical result:
+  [`unbounded-trajectories-emp-results.md`](./unbounded-trajectories/unbounded-trajectories-emp-results.md)
+  (UT-E1--UT-E2)
+- exact tools and focused tests:
+  `tools/probe_syracuse_first_descent.py`,
+  `tools/probe_ut_sparse_charged.py`, and
+  `tests/test_probe_syracuse_first_descent.py`, plus
+  `tests/test_probe_ut_sparse_charged.py`
+- raw rows, logs, metadata, checksums, detached launch commands, and exact
+  domains: linked from the canonical result and its two consolidated reports
+  under `working_data/unbounded_trajectories/`
+- boundary: the two declared odd-start panels for UT-E1 and the displayed
+  singleton/adjacent family through $u=500$ for UT-E2; no arbitrary-start,
+  arbitrary-row, wrap, or multi-bottom extrapolation.
 
 ## Other tracked research assets
 

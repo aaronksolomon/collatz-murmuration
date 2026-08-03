@@ -459,6 +459,10 @@ here.
   ladder: make higher-rung comparability and ground-rung exclusion the P0
   pair, place sheet no-new-level rigidity next, demote the cap conjectures,
   and preserve Packet 09 as the pre-ladder handoff.
+- [x] Added 2026-08-03 — Audit and preserve the all-row order-Apéry/carry
+  synthesis, promote its valid common results and repaired first-crossing
+  lemma in a new workspace, and open Direction 07 around extremal rigidity
+  plus monotone carry completion while retaining SDP/SDN as theorem sources.
 
 ## P1 — Research Document Integrity
 

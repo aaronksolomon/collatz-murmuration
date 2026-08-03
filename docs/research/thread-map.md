@@ -7,74 +7,56 @@ guide documentation and extraction work.
 
 ## IA Obstruction Program — Current Active Synthesis
 
-The accepted program organizes a potential integer-cycle word as one decorated
-cyclic integral extension.  Its structural/localization, exact arithmetic,
-and Archimedean realizations are worked in parallel and must meet on the same
-theorem-defined candidate family.  This replaces the former serial ABC order
-without discarding its proved local modules.
+On the strip $0<z=n-u<u$, $D=2^n-3^u>1$, Direction 07 organizes every
+positive gcd branch as one full-$D$ weighted order-ideal problem. The coprime
+SDP and noncoprime SDN constructions remain the exact theorem sources, while
+the Order-Apéry Carry (`OAC`) workspace is the common positive closure layer.
 
-RE-R1--RE-R6 now prove the class-level master package: obstruction/carry,
-integral monodromy splitting, lifted height, the coprime arithmetic quotient,
-and physical-to-weighted-Green compression. WU-R19--WU-R20 further prove
-global phasewise lift-zero/zero carry and reciprocal quarter-cylinder contact
-on the final positive-cycle branch. RBN-R1--RBN-R5 extend this to an all-root
-linear reciprocal-cut band, an exact sliding closure measure, tame
-distinguished-root norm decomposition, a clean factor-degree obstruction, and
-the corrected tame residue-field separation of the two off-diagonal norm
-shadows. The remaining difficulty is an exact reduction from a general legal
-bridge to bounded arithmetic complexity and a uniform prime selector for its
-cap.
+The established reduction is
 
-The fixed-row representation remains one canonical maximum-walk AB-floor
-bridge with exact weighted loss and one required residue modulo $2D$.  The
-zero bridge is excluded.  R42--R45 exclude every legal singleton bridge,
-conditional on Barina's verified basin, and R52 excludes one low-rank coprime
-Knight interval. The main arithmetic target is now the canonical R54 theorem
-$D\nmid R_2(Q_J)$ for two Knight intervals. PLC-E1 verifies it on all
-`738,963` legal cases through $n=60$.  The corrected `2,064,674` local
-records have both strict valuation directions, so no $R_2$/$R_3$ ordering
-survives.  Every tested cap nevertheless has a common deficient prime power
-for both resultants.  The direct $R_2$ theorem remains first as the simplest
-sufficient gate; the common-prime paired statement, complementary resultants,
-and the `73` switches are fallback structure.
-WU-R13--WU-R17 supply the parallel first-loss localization: late candidates
-are Hensel-windowed and forced, while early candidates lie in an exact finite
-binary-to-ternary progression.  WU-R18 closes the proposed scalar
-partial-closure exhaustion route but preserves partial closure as a possible
-coupled early-branch coordinate.
+```math
+\text{cycle-facing decoded full-zero ideal}
+\Longrightarrow
+\begin{cases}
+\text{no-wrap order atom on rung }0\text{ or }1,\\
+\text{exposed parent with a first-crossing core}.
+\end{cases}
+```
 
-The closure target is a uniform theorem on the imported cycle domain
-$u>1.375\times10^{11}$.  It may directly exclude integer admissibility or
-force some coordinate below
-$X_{\mathrm{IA}}=X_{\mathrm{known}}=2^{71}$.  A new finite certificate is
-needed only if the theorem naturally begins above that imported threshold.
+OAC-R1--OAC-R2 give the common weighted triangle, mass ladder $G+jD$, and
+atom equivalence. OAC-R3 gives the mixed-radix front/rear decoder contact.
+OAC-R4 proves the exact exposure split and all-row no-wrap reduction.
+OAC-R5 shows that a nonprincipal inclusion-minimal crossing filter lies below
+$2D$ and within $D/(r-1)$ of an exact carry. OAC-R6 proves conditionally that
+the two open master theorems below close the positive-cycle problem.
+
+The active P0 pair is:
+
+1. **Extremal rigidity (ER):** exclude the no-wrap rung-zero/rung-one atoms
+   by weighted mechanical-extremizer stability and, on sheets, two-rung
+   new-decoding/period rigidity.
+2. **Monotone carry completion (MCC):** on exposed parents, combine
+   first-crossing corner structure with carry-lock status to produce a legal
+   upper filter of exact mass $rD$ or exclude the parent.
+
+Noncoprimality is no longer a separate second-stage program. Proper sheet
+period, genuinely new cofactor decoding, transverse loss, seam carries, and
+mixed seam--interior coupling are typed constraints inside ER and MCC. Pure
+seam-only neutrality and high no-wrap rungs are already closed. The separate
+all-rank negative-determinant classification is unchanged.
 
 **Current directions and debt register:**
 
 - `integer-admissibility/integer-admissibility-directions.md`
 - `integer-admissibility/ia-current-debt-matrix.md`
-- `integer-admissibility/resonant-extension/`
-- `integer-admissibility/wall-unification/`
-- `integer-admissibility/reciprocal-band-norm/`
-- `integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
+- `integer-admissibility/order-apery-carry/`
+- `integer-admissibility/signed-descent-polygon/`
+- `integer-admissibility/signed-descent-noncoprime/`
 
-The first arithmetic target is PLC-E1-supported $R_2$ nondivisibility, now
-starting with RBN-R4's modular factor-degree gate and reserving RBN-R3's
-off-diagonal sums and RBN-R5's paired residue-field separation for the tame
-residual family. The central structural target
-sends every admissible nonzero bridge to a bounded-rank cap or local circuit;
-a cut-invariant repayment span on RBN-R1's band is the current sharpest
-formulation opportunity. WU-R17/SP-R13, WU-R18, Green, first-defect, and
-Christoffel structure are candidate reduction engines rather than a fixed
-serial connector. ABC parent-anchor, selector, and RLL results are optional
-modules activated only by an exact reduction. The ABC directions remain
-predecessor/module provenance, not the governing architecture.
-
-The prime-local theorem search is developed in
-`integer-admissibility/prime-local-coordination/`.  It tests direct Knight and
-the canonical $R_2$ rule before complementary-gcd or off-diagonal control and
-receives only theorem-defined bounded-circuit populations from geometric
-localization.
+Cap, resultant, prime-local, Green, interval, and reciprocal-band modules
+remain available as scoped proof mechanisms. They become active only when
+they discharge ER, MCC, or the typed sheet connector; none is the governing
+statement-level architecture.
 
 **Historical arc:** The integer-supply program began as "Step 3" of an earlier
 three-step cycle-exclusion program (Step 1: row/denominator; Step 2:
@@ -91,42 +73,99 @@ and smaller chain results retain at least their name, proof status, and source.
 
 ---
 
-## Unbounded Trajectory Prefix-Ceiling Thread
+## Charged Order-Ideal Cross-Program Bridge
 
-Core question: can cycle-bounding and integer-admissibility mechanisms be
-converted from cyclic equality into one-sided finite-window inequalities strong
-enough to exclude least-start unbounded trajectories?
+The `unbounded-trajectories/charged-order-ideal/` workspace records the completed test of charge
+zero as a bridge between OAC cycles and UT first crossings.  COI-R1 gives one
+lifted-$e$ affine leaf
+
+```math
+S(I_j)=G_e+jD,
+\qquad
+x+4j=X_{\star,e},
+```
+
+and COI-R2 proves on every gcd row that a neutral filter acts by
+
+```math
+(j,x,x+e)
+\longmapsto
+(j-r,x+4r,x+4r+e).
+```
+
+The top-row ballot test is also all-row.  Its protected cells include every
+distinguished bottom seam cell on a noncoprime row.  COI-R3 shows that all
+fixed-displacement systems have Smith form
+$\operatorname{diag}(1,\ldots,1,D)$; zero is a singular target and decoder
+stratum, not an additional matrix-rank jump.  COI-R4 excludes proper-power
+physical rising crossings, and COI-R5 places the first positive-denominator
+cut of any least-period positive cycle in the same finite charged system.
+
+This is the maximal current unification.  Rung descent raises the physical
+start by exactly $4r$, and an open child does not inherit the parent tail.
+IA Direction 07 and UT Direction 02 therefore remain separate closure fronts
+sharing this theorem layer.  A merger is gated on continuation transport,
+original-orbit realization, or a theorem turning ballot failure into actual
+descent below the source root.
+
+Current sources:
+
+- `unbounded-trajectories/charged-order-ideal/charged-order-ideal-results.md`
+- `unbounded-trajectories/charged-order-ideal/charged-order-ideal-directions.md`
+- `unbounded-trajectories/charged-order-ideal/charged-order-ideal-work.md`
+
+---
+
+## Unbounded Trajectory Charged Open-Descent Thread
+
+Core question: can the exact structure of a hypothetical least-unbounded
+suffix-minimum ladder force descent, recurrence, or an impossible realized
+parity cylinder without assuming cyclic closure?
 
 Current written source:
 
 - `unbounded-trajectories/unbounded-trajectories-results.md`
-- `unbounded-trajectories/prefix-no-drop-ceiling-directions.md`
+- `unbounded-trajectories/prefix-no-drop-ceiling-directions.md` (stable
+  direction pointer)
+- `unbounded-trajectories/directions/ut-directions-02.md` (active epoch)
+- `unbounded-trajectories/directions/ut-directions-01.md` (frozen predecessor)
 - `unbounded-trajectories/unbounded-trajectories-work-02.md`
 - `unbounded-trajectories/unbounded-trajectories-work.md` (closed volume 1)
 
 Current framing:
 
-- finite words have affine form $x_n=(3^u x_0+\rho(w))/2^n$;
-- raw endpoint ceiling $F(w)=\rho(w)/(2^n-3^u)$ is not the right extremal object
-  because front-loaded-zero boundary artifacts win;
-- the current object is the effective no-drop ceiling
-  $F_{\mathrm{eff}}(w)$, the minimum of the subcritical internal-prefix
-  ceilings;
-- the proposed proof fork is a prefix AB loss / AB-rigidity dichotomy:
-  repeated effective loss should force return below the least start, while
-  near-AB avoidance should force nested residue pinning.
+- a least unbounded start has a strictly rising suffix-minimum ladder tending
+  to infinity;
+- from each suffix minimum, either every prefix remains supercritical or the
+  first positive denominator is a near-resonant top-row crossing;
+- a rising crossing has an exact endpoint-charged SDP mass balance and a
+  fixed-charge $24D$ ladder even though $D\nmid\rho$;
+- COI-R2 gives neutral children exact translation and ballot tests on every
+  typed positive row, while the dyadic--ternary carry corridor, phase pins,
+  parent lock, and atom criterion also hold on every positive row;
+- factor injectivity forces square-root-scale bridge support and additive
+  endpoint slack; the all-row bottom floor is
+  $\tfrac12\sqrt n-O(\log n)$ and every fixed charged rung has a finite
+  horizon;
+- the singleton/adjacent one-bottom branch is completely excluded on every
+  gcd row, two bottoms are confined to $n<2048$, and every rising first
+  crossing with $n\ge65{,}536$ is nonzero, wrap, and on $j\ge2$; and
+- on noncoprime rows, charged seam weight and prefix carry are controlled,
+  bottom-seam-antichain neutral filters are excluded, and the physical
+  cofactor residue is explicit, while mixed/strict-interior sheet geometry
+  remains open. UT-R25 separately supplies the nonzero charged resultant on
+  the coprime nonterminal consecutive-core domain.
 
-Immediate artifact:
-
-- `collatz.prefix_ceiling`
-- `tools/probe_prefix_no_drop_ceiling.py`
-- `tools/probe_prefix_ab_effective_loss.py`
-
-Current empirical read: exhaustive small ending-zero rows support AB
-extremality for $F_{\mathrm{eff}}$ through `(21,13)`, while sampled large
-trajectory windows show measurable AB effective loss.  The repeated `(27,17)`
-window in the $10^{15}$ panel has `loss / AB = 0.38927767213505737`; the long
-`(149,94)` window has `loss / AB = 0.87933365645814277`.
+The active P0 debts are multi-block correction rescue, all-row
+wrap/charged-atom and finite-front geometry, noncoprime
+mixed/strict-interior sheet geometry, and exclusion of an infinite realized
+supercritical ballot tail. UT-E1
+supplies two exact finite first-descent panels with zero observed correction
+rescues; it is not a uniform theorem. UT-E2 retains the exact sparse census
+through $u=500$ as durable calibration, while UT-R23 cites its raw artifacts
+directly as the finite half of a computer-assisted proof. The earlier
+effective-ceiling probes remain archived calibration under Direction 01
+rather than the lead theorem sequence.
 
 ---
 
@@ -395,11 +434,15 @@ Immediate artifact:
   or fallback proof mechanisms, not as the current theorem-facing Step 4
   statement.
 
-## Integer Admissibility Program (IAP)
+## IA Pre-OAC Module Map (Retained)
 
-Core question: prove that no nonzero legal primitive canonical bridge can meet
-the integer-admissibility residue while its full rooted-plus-rotation loss
-leaves every cycle coordinate above $2^{71}$.
+This section retains the pre-Direction-07 module map and its then-current
+questions. It is source provenance, not the active strategy statement; the
+active OAC synthesis is the first section of this file.
+
+The retained core question was to prove that no nonzero legal primitive
+canonical bridge can meet the integer-admissibility residue while its full
+rooted-plus-rotation loss leaves every cycle coordinate above $2^{71}$.
 
 Accepted architecture: the master cyclic extension is organizational; the
 proof work splits into first-loss localization, exact higher-rank arithmetic,
