@@ -1318,6 +1318,72 @@ Source:
   exact least-residue identity after removal of every global minimal gap;
   this is the precise arithmetic fracture left by the no-wrap branch.
 
+- **Positive loss ladder and comparable-rung descent (SDP-R18g).** —
+  *Proved for coprime SDP-R18 rows with $u\ge2$, $2\le z<u$, and $D>1$;
+  rung and endpoint statements concern nonzero full-obstruction-zero
+  profiles.* The
+  ideal mass is exactly six times canonical rooted mechanical loss. Every
+  full-zero quotient is $3$ modulo $4$, every legal cell weight is divisible
+  by $24$, and every nonempty neutral filter has mass $24jD$ and normalized
+  root jump $4j$. Hence full-zero profiles lie on the unique ladder
+
+  ```math
+  W_{+}(I(L))
+  =
+  W_{\mathrm{ground}}(n,u)
+  +24D\operatorname{lev}_{4D}(L).
+  ```
+
+  Fixed-numerator decoding gives at most one rooted legal profile per rung.
+  A proper neutral child exists exactly when its parent ideal contains a
+  decoded lower-rung ideal.
+
+- **No-wrap rung restriction, ground separation, and polynomial row window
+  (SDP-R18h).** — *Proved on the SDP-R18g domain; the cycle-scale clause
+  additionally imports the verified basin, and the row-window clause imports
+  IA-R7.1 and CC-R11.* Under the strengthened $24D$ no-wrap condition, a
+  profile with at least two bottom gaps lies only on rung zero or one; every
+  no-wrap rung of level at least two has exactly one bottom gap. Ground-rung
+  occupancy requires
+  $\varepsilon_{n,u}>\log_2(49/48)$, which gives the stated
+  $u>1.46\times10^{20}$ cycle-scale consequence under
+  $X_{\mathrm{known}}=2^{71}$. Every fixed row has the rigorous candidate
+  bound
+
+  ```math
+  \left|\operatorname{Rung}_D(n,u)\right|
+  <
+  1+\frac{250}{3}un^{13.3}
+  <
+  1+\frac{250}{3}n^{14.3}.
+  ```
+
+- **Nonterminal consecutive-core resultant gate and certified three-cell
+  exclusion (SDP-R18i).** — *The general gate is proved algebraically on a
+  coprime SDP-R18 row for $m\ge1$ and $m+\ell\le u-1$; the SDP-R18f.19
+  specialization is computer-assisted proved on its finite front after an
+  analytic tail reduction.* If a height-one Knight support is one
+  nonterminal consecutive interval, full closure forces $D$ to divide the
+  nonzero complementary
+  resultant of
+
+  ```math
+  2+X^m-X^{m+\ell}
+  \quad\text{and}\quad
+  X^{u-m}-X^\ell+1,
+  ```
+
+  with the stated bound
+  $|\operatorname{Res}|\le3^{\ell/2}(\sqrt6)^u$. This is a necessary gate on
+  the nonterminal domain; it does not claim a completed all-orientation
+  finite front or treat terminal $m=0$, $\ell>1$. For the SDP-R18f.19 family,
+  $m=1$ and $\ell=3$; the analytic bound
+  excludes $u\ge495$, while the exact scan of $u=8,\ldots,494$ checks $487$
+  profiles and finds zero full-$D$ hits. The certificate is recorded in
+  [`low_area_full_d_u488_family494_20260802_summary.md`](../../working_data/signed_descent_polygon/low_area_full_d_u488_family494_20260802_summary.md)
+  and
+  [`probe_sdp_low_area_full_d.py`](../../tools/probe_sdp_low_area_full_d.py).
+
 ### 1.2g Signed descent noncoprime
 
 Source:
@@ -1348,6 +1414,31 @@ Source:
   exactly when the removed filter's principal sheet-token path evaluates to
   zero under the IA-R1 character modulo the full determinant $D$. This is a
   faithful all-row replacement for the coprime scalar gap polynomial.
+
+- **Full-sheet positive lift and loss ladder (SDN-R3a).** — *Proved on every
+  positive SDN-R1 row.* The full character evaluates the two positive sheet
+  generators as $2$ and $3/2$. The resulting positive sheet weight satisfies
+
+  ```math
+  \chi_D(\mathcal G_F^{\mathrm{sh}})\equiv0\pmod D
+  \iff
+  D\mid W_{+}^{\mathrm{sh}}(F),
+  ```
+
+  without passing through the reduced scalar core. Sheet ideal mass is six
+  times rooted mechanical loss, every neutral sheet filter has mass $24jD$,
+  and the quotient ladder, rung uniqueness, and lower-rung comparability
+  model extend to every positive gcd branch.
+
+- **Pure-seam reduced-neutrality gate (SDN-R3b).** — *Proved for subsets of
+  the distinguished sheet-seam antichain on every positive SDN-R1 row.* The
+  seam weight is
+  $\operatorname{wt}_{\mathrm{seam}}(\ell)
+  =\mathsf U^\ell\mathsf V^{d-\ell}$, and all seam weights have one common
+  residue modulo $D_{\mathrm{red}}$. A seam-only full-$D$ neutral subset
+  $E$ must satisfy $D_{\mathrm{red}}\mid|E|$; consequently none exists when
+  $D_{\mathrm{red}}>d-1$. Mixed seam--interior cancellation is not
+  classified.
 
 - **Integral sheeted descent boundary (SDN-R4).** — *Proved formally on
   every SDN-R1 row, with the full-cokernel interpretation proved for $D>0$.*
@@ -1392,6 +1483,33 @@ Source:
   proper sheet period. The parity word is a proper power, its numerator and
   denominator share the same geometric cofactor, and its rational periodic
   point and integer-admissibility reduce exactly to the shorter superword.
+
+- **Reduced-ray floor invariance and no-new-decoding gate (SDN-R7a).** —
+  *Proved for every positive noncoprime row; the finite reduced-front
+  exclusion additionally imports IA-R7.3 and the verified basin.* The
+  mechanical numerator and determinant both scale by $D_{\mathrm{cof}}$, so
+  the mechanical floor and candidate quotient ladder are invariant along a
+  fixed reduced ray. If a reduced target numerator decodes, its full
+  cofactor multiple decodes uniquely to the repeated reduced word. Thus a
+  least-period noncoprime candidate can only be a genuinely new decoding.
+  Conditional on the imported basin, every multiple of a reduced row with
+  $n_0\le114{,}208{,}327{,}603$ is excluded.
+
+- **Concatenated-block low-rung oscillation gate (SDN-R7b).** — *Proved only
+  on the endpoint-zero concatenated reduced-block domain of CRF-R48 and
+  IA-R3.21.* A nonconstant full-zero profile on rung $j$ satisfies
+
+  ```math
+  (j+1)\left(2^{\varepsilon_{n,u}}-1\right)
+  \ge
+  2^{\varepsilon_{n_0,u_0}}+1.
+  ```
+
+  Hence rungs zero, one, and two require respectively
+  $\varepsilon_{n,u}>\log_2 3$, $>1$, and
+  $>\log_2(5/3)$. Identical blocks reduce by SDN-R7. No claim extends this
+  oscillation gate to general torsion-sheet profiles with nonzero internal
+  seam heights.
 
 - **All-row positive descent floor (SDN-R8).** — *Proved for every
   hypothetical nontrivial positive integer cycle represented at its least parity
@@ -2366,18 +2484,27 @@ L_0=L_u=0.
   constrained-$\rho$ results file. At $m=1$ this gives
   $D\mid5^z-3\cdot2^{z-1}$.
 
-- **Complete coprime singleton exclusion (CRF-R44).** — *Proved conditional on the
-  imported Barina basin.* The cycle-row cone and dual resultants give a
-  necessary nonzero resultant below $3\cdot2^{0.951n}$. CC-R11 gives
-  $D>10^{-3}n^{-13.3}2^n$, so divisibility is impossible for $n\ge3423$.
-  The standalone finite cycle theorem CB-R8 covers every $n<3423$.
+- **Complete coprime singleton exclusion (CRF-R44).** — *Proved.* A direct
+  complementary-resultant argument excludes every nonterminal singleton for
+  $u\ge489$ and the terminal singleton branches at their exact analytic
+  cutoff $u\ge189$. The exact local certificate checks all remaining
+  coprime positive rows through $u=488$: $30{,}112$ rows and $7{,}741{,}675$
+  legal singleton profiles give zero full-$D$ hits. The certificate and
+  reproducibility command are recorded in
+  [`low_area_full_d_u488_family494_20260802_summary.md`](../../working_data/signed_descent_polygon/low_area_full_d_u488_family494_20260802_summary.md)
+  and
+  [`probe_sdp_low_area_full_d.py`](../../tools/probe_sdp_low_area_full_d.py).
+  The earlier dual-resultant comparison above $n=3423$ plus the
+  Barina-dependent CB-R8 finite front remains a valid alternative proof
+  route, but is no longer a hypothesis of CRF-R44.
 
-- **Complete singleton-bridge exclusion (CRF-R45).** — *Proved conditional on the
-  imported Barina basin.* CRF-R42 excludes all noncoprime singleton rows and CRF-R44
-  excludes all coprime singleton rows. No legal singleton bridge can encode a
-  nontrivial positive integer Collatz cycle. Alternatively, CRF-R12,
-  CRF-R42, the Hercher--Bařina odd-count domain, and RBN-R9.5 give the same
-  conclusion through sparse repayment.
+- **Complete singleton-bridge exclusion (CRF-R45).** — *Proved.* CRF-R42
+  excludes all noncoprime singleton rows and the unconditional CRF-R44
+  excludes all coprime singleton rows. Hence no legal singleton bridge is
+  full-$D$ admissible on a positive row and, in particular, none can encode a
+  nontrivial positive integer Collatz cycle. The former basin-dependent
+  CRF-R44/CB-R8 route and the CRF-R12/CRF-R42/Hercher--Bařina/RBN-R9.5 sparse-
+  repayment route remain alternative provenance.
 
 - **Universal noncoprime geometric-cofactor gate (CRF-R46).** — *Proved.* For
   every legal bridge in a row with $d=\gcd(n,u)>1$, admissibility forces

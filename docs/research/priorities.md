@@ -1,80 +1,106 @@
 # Research Priorities
 
-Date: 2026-08-01
+Date: 2026-08-02
 
-Status: active mathematical queue under IA Direction 05
+Status: active mathematical queue under IA Direction 06
 
 Repository work is tracked in [`../../TODO.md`](../../TODO.md). Strategy and
 theorem status are governed by:
 
 - [`integer-admissibility-directions.md`](./integer-admissibility/integer-admissibility-directions.md)
-- [`ia-directions-05.md`](./integer-admissibility/directions/ia-directions-05.md)
-- [`ia-state-packet-09.md`](./integer-admissibility/state-packets/ia-state-packet-09.md)
+- [`ia-directions-06.md`](./integer-admissibility/directions/ia-directions-06.md)
+- [`ia-loss-ladder-program-reconciliation-2026-08-02.md`](./integer-admissibility/snapshots/ia-loss-ladder-program-reconciliation-2026-08-02.md)
 - [`signed-descent-polygon-results.md`](./integer-admissibility/signed-descent-polygon/signed-descent-polygon-results.md)
-- [`cap-tower-first-return-results.md`](./integer-admissibility/cap-tower-first-return/cap-tower-first-return-results.md)
+- [`signed-descent-noncoprime-results.md`](./integer-admissibility/signed-descent-noncoprime/signed-descent-noncoprime-results.md)
+
+[`State Packet 09`](./integer-admissibility/state-packets/ia-state-packet-09.md)
+is the pre-ladder task-neutral handoff, not the current strategy authority.
 
 Computation must answer a stated structural question on the smallest deciding
 domain; it does not select the proof architecture.
 
 ## Established — Current Spine
 
-For coprime data, SDP-R18--SDP-R18e identify legal profiles with
-$\langle u,z\rangle$ gap ideals, identify $\delta$ with semimodule generator
-number, prove cap deletion satisfies $\delta(L')\ge\delta(L)$, and express a
-$k$-generated removable-filter character as at most $2k-1$ ordered
-principal-cone tokens.
-
-CTF-R19b gives projected-zero, projected-cap-primitive atoms of unbounded
-$\delta$ modulo the proper divisor $5$; proper-factor rank is not a full-$D$
-closure mechanism. CTF-R19c gives cap endpoint flux, the integral-response
-criterion, and $\delta=f_1+d_-$. Under SDP-R8's stated imports, a hypothetical
-positive-cycle profile has $\delta\ge41$.
-
-## P0 — Full-Scale Neutral Filter
-
-Prove that every inclusion-minimal nonzero full-$D$ zero positive legal
-profile with $\delta\ge41$ has a nonempty proper neutral upper filter:
+`SDP-R18g` places every nonzero coprime full-zero profile on an exact loss
+ladder
 
 ```math
-G_F(\gamma^{-1})=0\pmod D.
+W_{+}(I(L))
+=
+W_{\mathrm{ground}}(n,u)
++
+24D\operatorname{lev}_{4D}(L).
 ```
 
-Use SDP-R18e's path valuation and keep the exterior rank $\delta(L)$ distinct
-from the internal filter-generator count $\operatorname{fgen}_L(M)$. Any
-local or prime-power cancellation must return one legal filter modulo all of
-$D$.
+Each rung has at most one rooted profile. A proper neutral child is exactly a
+contained decoded lower rung. `SDP-R18h` supplies the no-wrap bottom-gap
+restriction, ground separation gate, and polynomial row window.
 
-## P0 — Rank-$41$ Cap Flux
+`SDN-R3a` proves the full-sheet positive ladder. `SDN-R7a` proves reduced-ray
+floor invariance and the no-new-decoding gate; `SDN-R7b` remains restricted
+to endpoint-zero concatenated blocks. Under SDP-R8/SDN-R8's stated imports, a
+hypothetical positive-cycle profile has $\delta\ge41$.
 
-Prove CTF-CF41, the sufficient cap specialization:
+## P0 — Higher-Rung Comparability
+
+For every cycle-facing decoded rung $j\ge1$, prove that some lower decoded
+rung is contained in it:
 
 ```math
-\text{full-}D\text{ zero},\qquad \delta(L)\ge41
-\Longrightarrow
-\exists\,0\le k<H:\ \rho_k\in\mathbb Z.
+\exists\,i<j:
+\qquad
+I_i^{\mathrm{lad}}\subsetneq I_j^{\mathrm{lad}}.
 ```
 
-Equivalently, some proper cap has zero endpoint flux. Any proposed mechanism
-must account separately for cap-visible drops $d_-$ and cap-invisible flat
-defects $f_1$.
+Equivalently, produce a legal upper filter of mass $24(j-i)D$. Split the
+proof between one-bottom-gap no-wrap atoms, level-one multi-bottom profiles,
+and the wrap/skip-multiple branch.
 
-## P1 — Full-$D$ Arithmetic And Noncoprime Transport
+## P0 — Ground-Rung Exclusion
 
-1. Coordinate principal-cone tokens, resultants, or prime-power restrictions
-   into a full-$D$ neutral legal filter; CTF-R19b forbids inference from a
-   proper quotient alone.
-2. Transport the Laurent/filter structure to the noncoprime sheet ring, or
-   classify directed cycles of the proved IA-R3.28/RT-R14 finite partial map
-   as constant-block proper powers.
-3. Use tight rays, peel debt, interval transfer, low-height pins, and sharp
-   CTF-C2 only when a proved connector places the lead population in scope.
+Exclude the single possible decoded profile at level zero on every
+hypothetical positive-cycle row. Use the exact ground mass, separation gate,
+and row arithmetic without treating their present lower bounds as a
+contradiction.
 
-## P1 — Uniform Onset And Finite Certificate
+Together, the two P0 theorems force finite descent through decoded rungs and
+then exclude its endpoint.
 
-Keep the verified finite front symbolic while proving the obstruction. If a
-uniform theorem begins above the imported cycle bound, state the exact onset
-and intervening domain, implement a focused checker, and preserve streamed
-records, logs, and one factual summary.
+## P1 — Sheet No-New-Level Rigidity
+
+1. Strengthen the no-new-decoding gate: exclude every least-period cofactor
+   decoding absent on the reduced row, or turn it into a proper period or
+   comparable lower sheet rung.
+2. Extend the low-rung oscillation gate from endpoint-zero concatenated
+   blocks to general torsion-sheet profiles with seam heights.
+3. Control mixed seam--interior cancellation and exclude the remaining
+   ground-rung sheet decoding.
+
+The proof must retain the full sheet character and nonsplit cofactor
+coupling.
+
+## P1 — Boundary Complexity And Full-$D$ Coordination
+
+Use complementary resultants for sparse nonterminal boundaries and ordered
+filter paths for complex boundaries, but treat this split as heuristic until
+an exhaustive theorem is proved. Every prime-power, path, or carry argument
+must return one comparable legal lower rung modulo all of $D$.
+
+## P2 — Cap And Local Specializations
+
+`CTF-CF41`, universal cap descent, primitive cap classification, cap flux,
+tight rays, peel debt, interval transfer, and low-height pins are stronger or
+supporting interfaces. Pursue them only when they discharge a P0/P1 debt.
+
+Any proposed cap mechanism must account separately for cap-visible drops
+$d_-$ and cap-invisible flat defects $f_1$.
+
+## Proof-Facing Finite Certificates
+
+Keep finite fronts symbolic until a proved reduction specifies the exact
+domain. Focused checkers must preserve streamed rows, logs, metadata, and one
+factual summary. Low-area and sparse-boundary certificates calibrate the
+resultant branch; they do not establish the uniform rung theorem.
 
 ## Parked Or Demoted Work
 
@@ -82,8 +108,10 @@ records, logs, and one factual summary.
 - Proper-quotient minimal-atom rank or shortest-source pins as full-$D$
   closure.
 - Coprime rank-three classification; this case is closed.
-- Sharp CTF-C2, universal tight-ray return, height-two classification, and
-  broad same-bridge acyclicity as lead targets.
+- Full-scale neutral-filter existence as an undifferentiated lead target; it
+  is retained as the umbrella resolved by the two P0 rung debts.
+- CTF-CF41, sharp CTF-C2, universal tight-ray return, height-two
+  classification, and broad same-bridge acyclicity as lead targets.
 - Broad bridge, residue, Hensel-tail, selector, or free-mixing censuses without
   a theorem-facing falsification predicate.
 

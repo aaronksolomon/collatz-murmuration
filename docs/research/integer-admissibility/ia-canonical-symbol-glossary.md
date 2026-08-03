@@ -153,6 +153,13 @@ Thus $g_t$ counts only the zero steps after odd step $t$, whereas the physical s
 | Weighted bridge lattice | $\operatorname{diag}(2^{-L})\mathbb Z^u=\{y\in\mathbb Q^u:2^{L_t}y_t\in\mathbb Z\ \forall t\}$ | $\operatorname{Lat}(L)$ | $\Lambda_L$ |
 | Mechanical rooted-loss weight | $2^{t+\lfloor tz/u\rfloor}3^{u-1-t}$ | $\omega_t$ | Retained and reserved for the rooted-loss weight family |
 | Rooted mechanical loss | $\sum_{h\ge1}2^{-h}\sum_{t:L_t\ge h}\omega_t$ | $\Delta_{\mathrm{mech}}^{\mathrm{root}}(L)$ | $\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)$; `mech` names the mechanical baseline rather than the narrower AB presentation |
+| Positive Frobenius gap weight | For $x=\Phi(a,b)$, $2^{u+a-b}3^b$; on sheet gaps use the same formula on $\Phi_d^{\mathrm{sh}}(a,b)$ | $\operatorname{wt}_{+}(x)$; $\operatorname{wt}_{+}^{\mathrm{sh}}(x)$ | SDP-R18f/SDN-R3a; the sheet decoration preserves the torsion-sheet type |
+| Positive filter mass | Sum of the positive Frobenius weights on a finite filter | $W_{+}(F)$; $W_{+}^{\mathrm{sh}}(F)$ | Full-$D$ neutrality is exact divisibility of this mass by $D$ in the stated positive scopes |
+| Top phase-zero quotient below the mechanical floor | Largest $X\in\mathbb Z_{>0}$ with $X\equiv3\pmod4$ and $DX<\rho_{\mathrm{mech}}(n,u)$ | $X_\star(n,u)$ | Defined whenever this arithmetic class is nonempty, whether or not its target numerator decodes; received $x_\star$ normalized to the canonical state-coordinate type |
+| Ground positive loss mass | $6(\rho_{\mathrm{mech}}(n,u)-DX_\star(n,u))\in(0,24D]$ | $W_{\mathrm{ground}}(n,u)$ | Do not use received $R_4$; it collides with cylinder residues and differs from the least row residue $R_{u,z}^{+}$ |
+| Full-zero loss-ladder level | Unique nonnegative integer in $W_{+}(I(L))=W_{\mathrm{ground}}+24D\operatorname{lev}_{4D}(L)$; use $W_{+}^{\mathrm{sh}}$ on sheets | $\operatorname{lev}_{4D}(L)$ | Replaces received bare $k$, which collides with the sheet Bézout coefficient and cap levels |
+| Decoded full-zero rung set | Levels for which a nonzero full-zero legal rooted profile exists | $\operatorname{Rung}_D(n,u)$ | Do not use received $\mathcal K_{n,u}$, which is confusable with the arithmetic quotient $\mathscr K_{n,u}$ |
+| Bottom-gap count | Number of global gap-poset minimal elements contained in a nonempty legal ideal | $b_{\min}(I):=|\operatorname{Min}_{\Gamma}(I)|$ | Replaces received $r(I)$; keep $r$ available for Knight residues and theorem-local ranks |
 
 The full bridge-profile vector is
 

@@ -1,6 +1,6 @@
 # Constrained Word–$\rho$ Families — Results And Problem Space
 
-Date: 2026-07-16
+Date: 2026-08-02
 Status: active standalone results file; established claims are labeled below
 
 Namespace: canonical external result codes are `CRF-F1`--`CRF-F8`, including
@@ -3196,7 +3196,143 @@ modulo $D$, proving the displayed $m=1$ divisibility. $\square$
 
 ### CRF-R44 — Complete coprime singleton exclusion
 
-**Status: Proved conditional on the imported Barina $2^{71}$ basin.** Put
+**Status: Proved for every coprime positive-denominator AB row. The finite
+front is computer-assisted proved by an exact integer certificate; no
+verified-basin import is needed.**
+
+Index a height-one Knight support by $r\in\{1,\ldots,u-1\}$ and put
+
+```math
+m:=u-r-1\in\{0,\ldots,u-2\}.
+```
+
+Its boundary polynomial is
+
+```math
+Q_m(X)=2+X^m-X^{m+1}.
+\tag{CRF-R44.1}
+```
+
+When $m\ge1$, full closure and $\gamma^u=2$ imply
+
+```math
+Q_m(\gamma)=0,
+\qquad
+F_m(\gamma)=0,
+\qquad
+F_m(X):=X^{u-m}-X+1.
+\tag{CRF-R44.2}
+```
+
+Therefore
+
+```math
+D\mid\operatorname{Res}(Q_m,F_m).
+\tag{CRF-R44.3}
+```
+
+The resultant is nonzero. Indeed, a common root $\alpha$ of $Q_m$ and $F_m$
+would satisfy
+$\alpha^u=\alpha^m(\alpha-1)=2$; the irreducible Eisenstein polynomial
+$X^u-2$ would then divide the lower-degree polynomial $F_m$. Hadamard's
+bound on the Sylvester matrix gives
+
+```math
+0<\left|\operatorname{Res}(Q_m,F_m)\right|
+\le
+6^{(u-m)/2}3^{(m+1)/2}
+\le
+\sqrt3(\sqrt6)^u.
+\tag{CRF-R44.4}
+```
+
+CC-R11 and $n<2u$ give
+
+```math
+D>10^{-3}(2u)^{-13.3}3^u.
+\tag{CRF-R44.5}
+```
+
+After raising the comparison between (CRF-R44.4) and (CRF-R44.5) to
+the twentieth power, the exact integer inequality is
+
+```math
+3^{10u}
+>
+10^{60}3^{10}2^{10u}(2u)^{266}.
+\tag{CRF-R44.6}
+```
+
+It holds at $u=489$, fails at $u=488$, and is increasing thereafter because
+
+```math
+3^{10}u^{266}>2^{10}(u+1)^{266}
+\qquad(u\ge489).
+\tag{CRF-R44.7}
+```
+
+For $m=0$, $Q_0(\gamma)=0$ gives $\gamma=3$ modulo $D$, hence
+
+```math
+D\mid3^u-2,
+\qquad
+D\mid2\cdot3^{z-1}-1.
+\tag{CRF-R44.8}
+```
+
+The second divisibility uses $\gcd(D,3)=1$ after substituting
+$2\gamma^z=3$.
+
+The first divisibility is impossible when
+$\varepsilon_{n,u}:=n-u\log_2 3\ge1$.  When
+$0<\varepsilon_{n,u}<1$, one has $n=\lceil u\log_2 3\rceil$.  The exact
+inequality $3^{70}<2^{111}$ gives
+
+```math
+u-z+1=2u-n+1>\frac{29u}{70}.
+```
+
+Consequently (CRF-R44.5) exceeds the second quantity in (CRF-R44.8) once
+
+```math
+3^{10(\lfloor29u/70\rfloor+1)}
+>
+2000^{10}(2u)^{133}.
+\tag{CRF-R44.9}
+```
+
+Exact integer checks establish (CRF-R44.9) for the $70$ residue-class bases
+$189\le u\le258$; the same sufficient inequality fails at $u=188$.
+Advancing $u$ by $70$ preserves it because
+
+```math
+3^{290}u^{133}>(u+70)^{133}
+\qquad(u\ge189).
+\tag{CRF-R44.10}
+```
+
+It remains to check the finite front. The repository certificate exhausts
+every coprime positive row with $u\le488$ and every legal rooted singleton:
+
+```math
+\begin{array}{rcl}
+\text{rows}&=&30{,}112,\\
+\text{legal singleton profiles}&=&7{,}741{,}675,\\
+\text{full-}D\text{ hits}&=&0.
+\end{array}
+\tag{CRF-R44.11}
+```
+
+The computation uses exact Python integers and append-only row records. Its
+reproducible implementation is
+[`tools/probe_sdp_low_area_full_d.py`](../../../../tools/probe_sdp_low_area_full_d.py),
+and the completed local report is
+[`low_area_full_d_u488_family494_20260802_summary.md`](../../../../working_data/signed_descent_polygon/low_area_full_d_u488_family494_20260802_summary.md).
+Equations (CRF-R44.6)--(CRF-R44.10) are certified by the same tool and its
+focused tests. This completes both the nonterminal and terminal cases.
+$\square$
+
+**Earlier basin-conditional proof (retained as alternative provenance).** Put
 
 ```math
 \lambda_3=\log_2 3,
@@ -3297,16 +3433,16 @@ $\square$
 
 ### CRF-R45 — Complete singleton-bridge exclusion
 
-**Status: Proved conditional on the imported Bařina $2^{71}$ basin.** No legal
-singleton bridge can encode a nontrivial positive integer Collatz cycle.
+**Status: Proved.** No legal singleton bridge can encode a nontrivial positive
+integer Collatz cycle.
 
-*By CRF-R42 and CRF-R44; alternatively by CRF-R12, CRF-R42, RBN-R9.5,
-and the Hercher--Bařina odd-count domain.*
+*By the exact geometric-cofactor theorem CRF-R42 on noncoprime rows and the
+direct resultant/certificate theorem CRF-R44 on coprime rows.*
 
 **Proof.** CRF-R42 excludes every noncoprime singleton exactly. CRF-R44
 excludes every coprime singleton. $\square$
 
-**Alternative repayment proof.** CRF-R12 makes every legal singleton word
+**Earlier alternative repayment proof (basin-conditional).** CRF-R12 makes every legal singleton word
 primitive. CRF-R42 excludes the noncoprime rows. In the coprime case,
 Hercher's Corollary 29 and Bařina's verified-convergence limit give
 $u>1.375\times10^{11}$ for any hypothetical nontrivial cycle, while

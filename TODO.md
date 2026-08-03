@@ -14,15 +14,15 @@ preserved in [`TODO-completed.md`](./TODO-completed.md).
   `docs/research/priorities.md`, but theorem status belongs in results, proof,
   and theory-index files.
 
-## P0 — IA Full-Scale Neutral-Filter Closure
+## P0 — IA Loss-Ladder Closure
 
-Added 2026-07-14; reframed 2026-07-18 and 2026-08-01.
+Added 2026-07-14; reframed 2026-07-18, 2026-08-01, and 2026-08-02.
 
 Objective: obtain a row-uniform exclusion of nontrivial integer-cycle words by
-forcing a nonempty proper neutral upper filter from every inclusion-minimal
-nonzero full-$D$ zero positive legal profile with $\delta\ge41$. The cap-flux
-specialization CTF-CF41 is sufficient; noncoprime transport remains separate.
-The working loop is
+proving higher-rung comparability and ground-rung exclusion on the exact
+$4D$ quotient / $24D$ positive-loss ladder. Sheet no-new-level rigidity is
+the next branch. Cap-flux and broader neutral-filter conjectures are stronger
+secondary interfaces. The working loop is
 
 ```text
 tractable exact data
@@ -32,12 +32,39 @@ tractable exact data
   -> close integer admissibility.
 ```
 
-The current coprime organizing object is the SDP-R18 normalized semimodule
-with its legal gap ideal and removable upper filters. RE-R1--RE-R6 retain the
-class-level master-module package, and the noncoprime sheet transport remains
-open. Theorem status continues to come from results and proof files.
+The current coprime organizing object is the decoded rung sequence of
+SDP-R18g--SDP-R18h: each rung has at most one rooted profile, and a neutral
+child is exactly a contained lower rung. The full torsion-sheet ladder and
+no-new-decoding gate govern the noncoprime extension. Theorem status
+continues to come from results and proof files.
 
-### Accepted 2026-08-01 SDP/filter reorientation
+### Accepted 2026-08-02 loss-ladder reconciliation
+
+- [x] Added 2026-08-02 — Preserve the accepted loss-ladder strategy snapshot
+  and make Direction 06 the active epoch without rewriting Direction 05 or
+  the append-only theory ledgers.
+- [x] Added 2026-08-02 — Label State Packet 09 as the pre-ladder
+  task-neutral handoff; retain it unchanged until a later explicit packet
+  preparation.
+- [ ] Added 2026-08-02 — Prove higher-rung comparability: every
+  cycle-facing decoded rung $j\ge1$ contains a decoded lower-rung ideal,
+  equivalently a legal upper filter of mass $24(j-i)D$.
+- [ ] Added 2026-08-02 — Exclude the unique possible ground-rung decoding on
+  every hypothetical positive-cycle row.
+- [ ] Added 2026-08-02 — Split comparability into the one-bottom-gap no-wrap,
+  level-one multi-bottom, and wrap/skip-multiple classes; prove that the
+  split is exhaustive before treating boundary complexity as a theorem.
+- [ ] Added 2026-08-02 — Prove the sheet no-new-level theorem: exclude a
+  least-period cofactor decoding absent on the reduced row, or force a proper
+  period or comparable lower sheet rung.
+- [ ] Added 2026-08-02 — Extend the endpoint-zero sheet oscillation gate to
+  arbitrary seam heights, control mixed seam--interior cancellation, and
+  exclude the remaining ground-rung sheet decoding.
+- [ ] Added 2026-08-02 — Use CTF-CF41, cap flux, principal-cone paths,
+  resultants, prime-power gates, and local dynamics only where they discharge
+  one of the rung or sheet debts above.
+
+### Accepted 2026-08-01 SDP/filter reorientation — superseded as active queue
 
 - [x] Added 2026-08-01 — Review and repair State Packet 09 for current-spine
   coverage and context completeness; incorporate SDP-R18c--SDP-R18e and
@@ -45,18 +72,19 @@ open. Theorem status continues to come from results and proof files.
 - [x] Added 2026-08-01 — Reconcile Direction 05, the debt pointer, research
   priorities, navigation, and this TODO around full-scale neutral filters;
   demote rank descent, proper-quotient rank, and closed rank-three work.
-- [ ] Added 2026-08-01 — Prove full-scale neutral-filter existence from
-  inclusion-minimal full-$D$ zero, positivity, and $\delta\ge41$, using the
-  SDP-R18e principal-cone path valuation or a stronger legal-filter theorem.
-- [ ] Added 2026-08-01 — Prove CTF-CF41 by cap endpoint flux or integral
-  response, accounting separately for $\delta=f_1+d_-$ and the
-  cap-invisibility of $f_1$.
-- [ ] Added 2026-08-01 — Coordinate any prime-power cancellation to one
-  neutral legal filter modulo all of $D$; audit every proposal against the
-  CTF-R19b proper-quotient counterfamily.
-- [ ] Added 2026-08-01 — Transport the Laurent/filter structure to the
-  noncoprime sheet ring or close directed cycles of the IA-R3.28/RT-R14
-  finite partial map.
+- [x] Added 2026-08-01; refined 2026-08-02 — Replace undifferentiated
+  full-scale neutral-filter existence with higher-rung comparability plus
+  ground-rung exclusion; retain the former statement as the umbrella
+  equivalence.
+- [x] Added 2026-08-01; demoted 2026-08-02 — Retain CTF-CF41 as a stronger
+  secondary cap specialization, accounting separately for
+  $\delta=f_1+d_-$ and the cap-invisibility of $f_1$.
+- [x] Added 2026-08-01; refined 2026-08-02 — Require prime-power
+  cancellation to return a comparable lower-rung legal filter modulo all of
+  $D$; CTF-R19b remains the proper-quotient audit.
+- [x] Added 2026-08-01; refined 2026-08-02 — Replace broad noncoprime
+  transport with the full-sheet no-new-level, seam-height, and ground-sheet
+  debts in the active Direction 06 queue.
 
 ### Accepted 2026-07-18 program reset — superseded as active queue
 
@@ -427,6 +455,10 @@ here.
   CTF-E2--CTF-E4 boundaries, and the RT-R10 interval hull, and require an
   exact ranking, proof, or minimal obstruction before authorizing another
   probe.
+- [x] Added 2026-08-02 — Reconcile Direction 06 around the exact loss
+  ladder: make higher-rung comparability and ground-rung exclusion the P0
+  pair, place sheet no-new-level rigidity next, demote the cap conjectures,
+  and preserve Packet 09 as the pre-ladder handoff.
 
 ## P1 — Research Document Integrity
 

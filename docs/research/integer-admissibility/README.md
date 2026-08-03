@@ -14,31 +14,39 @@ excluded legal channel.
   to the one active sequential direction epoch.
 - [Current debt pointer](./ia-current-debt-matrix.md) — compatibility path to
   the debts embedded in the active direction.
-- [State Packet 09](./state-packets/ia-state-packet-09.md) — experimental v4
-  task-neutral research state through `SDP-R18f`, `SDN-R8`, and `CTF-R19c`, retaining the inherited
-  IA/CTF/NDC theorem baseline, symbolic historical boundaries, and a compact
-  self-contained finite layer in a formula-first presentation. Its
+- [State Packet 09](./state-packets/ia-state-packet-09.md) — the
+  **pre-ladder** experimental v4 task-neutral research state through
+  `SDP-R18f`, `SDN-R8`, and `CTF-R19c`, retaining the inherited IA/CTF/NDC
+  theorem baseline, symbolic historical boundaries, and a compact
+  self-contained finite layer in a formula-first presentation. Direction 06
+  and the governing results files contain the post-packet loss-ladder state;
+  Packet 09 is not retroactively edited. Its
   [disposition audit](./state-packets/ia-state-packet-09-disposition-audit.md)
   records the revision rule, while its
   [provenance companion](./state-packets/ia-state-provenance-09.md) holds the
   canonical source index. [Packet 08](./state-packets/ia-state-packet-08.md)
   remains the frozen predecessor with its separate
   [provenance companion](./state-packets/ia-state-provenance-08.md).
-- [Cap-tower first return](./cap-tower-first-return/) — active Direction 05
-  positive-geometry module for cap flux and full-scale neutral filters.
+- [Cap-tower first return](./cap-tower-first-return/) — retained Direction 06
+  secondary positive-geometry module for cap flux and stronger cap
+  specializations.
 - [Signed descent polygon](./signed-descent-polygon/) — active
   contained workspace identifying the common signed descent, Knight,
-  character, and bridge-boundary obstruction, with CTF retained as the
-  positive geometric specialization.
+  character, bridge-boundary, semimodule, positive-mass, and loss-ladder
+  obstruction, with CTF retained as a positive geometric specialization.
+- [Signed descent noncoprime](./signed-descent-noncoprime/) — active
+  torsion-sheet extension containing the full-sheet positive ladder,
+  reduced-ray no-new-decoding gate, and scoped low-rung rigidity.
 - [Negative-determinant cycles](./negative-determinant-cycles/) — completed
   signed contrast, low-rank calibration, and direct-obstruction source
   workspace.
 - [Resonant transfer](./resonant-transfer/) — active exact transfer, interval,
   cylinder, pin, and noncoprime-sheet module.
 
-Unproved interfaces and discarded conjectural routes are maintained in the
-[Direction 05 conjecture dispositions](./directions/ia-directions-05.md#8-active-and-discarded-conjecture-dispositions),
-not in a separate canonical-conjecture registry.
+Unproved interfaces and current priorities are maintained in
+[Direction 06](./directions/ia-directions-06.md). Direction 05 preserves the
+full legacy conjecture provenance; no separate canonical-conjecture registry
+is maintained.
 
 ## 2. Canonical Mathematics
 
@@ -68,7 +76,8 @@ Each retained workspace states its current role in its own README.
 | [Prime-local coordination](./prime-local-coordination/) | Retained finite prime-power coordination evidence and source results. |
 | [Wall unification](./wall-unification/) | Retained lift, carry, first-loss, and closure-gap source library. |
 | [Word-floor exclusion](./word-floor-exclusion/) | Frozen Archimedean classification module; its standalone terminal route is closed. |
-| [Signed descent polygon](./signed-descent-polygon/) | Active universal signed closure, semimodule, and neutral-filter layer; full-scale filter existence remains conjectural. |
+| [Signed descent polygon](./signed-descent-polygon/) | Active universal signed closure and semimodule layer; higher-rung comparability and ground-rung exclusion are the lead coprime debts. |
+| [Signed descent noncoprime](./signed-descent-noncoprime/) | Active torsion-sheet layer; no-new-level, general seam-height, and ground-sheet rigidity are the next debts. |
 | [Negative-determinant cycles](./negative-determinant-cycles/) | Completed sign audit, exact negative specimens, and low-descent direct-obstruction source library. |
 | [Selector phase](./selector-phase/) | Frozen source workspace with reusable selector and terminal arithmetic results. |
 | [ABC](./abc/) | Frozen layered source workspace and obstruction-mechanics model. |
@@ -89,7 +98,7 @@ artifact paths, and claim boundaries.
 The former cross-program integer-supply synthesis is frozen in the
 [integer-supply archive](../archive/integer-supply/integer-supply-attrition-survey-2026-07-27.md).
 Its governing pre-operator-wall interpretation and reporting boundary are
-already incorporated into Direction 05.
+retained through Direction 06.
 
 The public explainer has a separate
 [evidence audit](../../explanations/integer-admissibility-explainer-evidence-audit.md).
@@ -98,8 +107,8 @@ The public explainer has a separate
 
 - [`archive/`](./archive/) — superseded IA plans, completed process records,
   early proof programs, and frozen high-level research artifacts.
-- [`directions/`](./directions/) — the active direction epoch plus frozen
-  sequential predecessors.
+- [`directions/`](./directions/) — active Direction 06 plus frozen sequential
+  predecessors.
 - [`state-packets/archive/`](./state-packets/archive/) — predecessor packets
   and completed Packet 06 construction audits.
 - [`canonical-results-consolidation/archive/`](./canonical-results-consolidation/archive/)

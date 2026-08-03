@@ -151,19 +151,22 @@ optimality remains open; primitivity and singleton rerooting do not.
 
 ## 5. Priority D — Closed Singleton Gate And Rank Propagation
 
-The legal singleton bridge $L=e_p$ is now excluded completely, conditional on
-the imported Barina $2^{71}$ basin. CRF-R42 excludes every noncoprime singleton by
-the exact geometric cofactor $S_d$. CRF-R43 supplies dual nonzero resultants in
-coprime rows, and CRF-R44 combines their uniform size bounds, the explicit
-two-log denominator estimate CC-R11, and the standalone finite cycle theorem
-CB-R8. The explicit asymptotic onset is
+The legal singleton bridge $L=e_p$ is now excluded completely without a
+verified-basin import. CRF-R42 excludes every noncoprime singleton by the exact
+geometric cofactor $S_d$. The strengthened CRF-R44 uses a three-term
+resultant, the explicit two-log denominator estimate CC-R11, and an exact
+repository scan of all $7{,}741{,}675$ legal singleton profiles on the
+$30{,}112$ coprime positive rows with $u\le488$. Its direct asymptotic onset
+is
 
 ```math
-n\ge3423.
+u\ge489
 ```
 
-CB-R8 covers the entire domain below that onset. CRF-R45 is therefore the complete
-singleton-bridge exclusion theorem.
+with the terminal edge separately certified from $u\ge189$. The exact finite
+front has zero full-$D$ hits. CRF-R45 is therefore an unconditional complete
+singleton-bridge exclusion theorem. The earlier Bařina-dependent proof is
+retained in the results file as alternative provenance.
 
 CRF-R34 still gives the complete cyclic singleton response. In CRF-R34 notation,
 

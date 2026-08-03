@@ -15,7 +15,7 @@ the full $\rho$ local-ladder conjecture is not required for this program.
 - [`constrained-rho-families-results.md`](./constrained-rho-families-results.md)
   — standalone problem definition, imported foundations, and established
   results through CRF-R54, including complete singleton-bridge exclusion
-  conditional on Barina, universal higher-rank arithmetic gates, and one
+  by a direct resultant plus exact finite certificate, universal higher-rank arithmetic gates, and one
   excluded low-rank coprime Knight interval.
 - [`constrained-rho-families-directions.md`](./constrained-rho-families-directions.md)
   — arithmetic-arm strategy and computational priorities under the canonical
