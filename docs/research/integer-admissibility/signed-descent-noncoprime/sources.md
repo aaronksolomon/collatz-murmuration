@@ -1,12 +1,14 @@
 # Signed Descent Noncoprime Sources
 
-Date: 2026-08-01
+Date: 2026-08-02
 
 Status: authoritative folder-local external-source register and claim-locator
 map
 
-Scope: external logical imports used only by SDN-R8; SDN-R1--SDN-R7 are
-internally proved
+Scope: external logical imports used by SDN-R8, by the CC-R11 polynomial
+contact window SDN-R7f.12--SDN-R7f.13, and by the explicitly
+basin-conditional clauses SDN-R7a.6 and SDN-R7c.11; the remaining
+SDN-R1--SDN-R7i statements are internally proved
 
 This file applies the repository
 [`external-reference protocol`](../../references/README.md) and
@@ -31,7 +33,7 @@ Thomas Brox, “Collatz Cycles with Few Descents,” *Acta Arithmetica*
   cycle notation into $(n,u,z,D)$, positive-gap sites, and the sources
   $\mathscr H_j$. SDN-R8 uses only NDC-R10.8's positive-branch inequality.
 - Status: logical import for SDN-R8 through NDC-R10.8. It is not used by
-  SDN-R1--SDN-R7.
+  SDN-R1--SDN-R7d.
 - Verification: bibliography, locator, and translation rechecked against the
   current NDC results layer on 2026-08-01; the linked journal PDF is the
   repository's relied full-text version.
@@ -51,7 +53,7 @@ Progress in Mathematics **71**, Birkhäuser Boston (1987), 155--164.
 - Open-full-text status: no independently verified lawful open copy of the
   original chapter is used here.
 - Status: underlying attribution for the explicit two-logarithm import
-  CC-R11 used by SDN-R8.
+  CC-R11 used by SDN-R7f.12--SDN-R7f.13 and SDN-R8.
 - Verification: locator and attribution cross-checked against the verified
   signed-descent-polygon source register on 2026-08-01.
 
@@ -74,8 +76,9 @@ for $m$-Cycles of the $3n+1$ Problem,” *Acta Arithmetica* **117**(1) (2005),
   D>10^{-3}n^{-13.3}2^n.
   ```
 
-- Status: logical import for SDN-R8 through CC-R11; it is not a dependency of
-  the sheet-semimodule results.
+- Status: logical import for SDN-R7f's polynomial contact window and SDN-R8
+  through CC-R11; it is not a dependency of the exact sheet carry corridor
+  or the sheet-semimodule results.
 - Verification: the version and locator were verified in the
   signed-descent-polygon register on 2026-08-01 and rechecked against CC-R11
   for this use.
@@ -112,21 +115,28 @@ Collatz Conjecture,” *Journal of Supercomputing* **81** (2025), Article 810.
 - Relied locators: Table 10, printed p. 12, verifies every initial value below
   $2^{71}$; the conclusion on printed p. 13 states the same cutoff.
 - Repository translation: $3\cdot2^{69}<2^{71}$ supplies the verification
-  premise of SDN-S4, giving IA-R9.0.
+  premise of SDN-S4, giving IA-R9.0. The same verified basin is used directly
+  in SDN-R7a.6 and SDN-R7c.11.
 - Status: imported exact computational verification for SDN-R8 through
-  IA-R9.0.
+  IA-R9.0 and for the explicitly conditional clauses SDN-R7a.6 and
+  SDN-R7c.11.
 - Verification: table, strict-boundary wording, and conclusion were verified
   in the repository literature matrix on 2026-07-25 and rechecked against
   IA-R9.0 on 2026-08-01.
 
 ## Attribution Boundary
 
-The external chain supplies only three numerical/analytic facts used by
-SDN-R8:
+The external chain supplies three numerical/analytic facts used by SDN-R8:
 
 1. Brox's quantitative descent-source saving;
 2. the explicit positive determinant lower bound; and
 3. the global odd-member lower bound obtained from Hercher and Bařina.
+
+Bařina's verified basin is also the sole external input to the finite
+reduced-front corollary SDN-R7a.6 and the ground-cycle scale corollary
+SDN-R7c.11. The CC-R11 determinant lower bound additionally supplies only
+the polynomial ladder/contact window in SDN-R7f.12--SDN-R7f.13. No other
+statement in SDN-R1--SDN-R7i uses external literature.
 
 The removal of SDP-R8's coprimality restriction is project-specific. It uses
 the internally proved observation that a least-period parity word has a
