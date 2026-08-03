@@ -2,7 +2,8 @@
 
 Date: 2026-08-02
 
-Status: active working IA direction; not a proof claim
+Status: frozen 2026-08-03; superseded by
+[`ia-directions-07.md`](./ia-directions-07.md); not a proof claim
 
 Supersedes:
 [`ia-directions-05.md`](./ia-directions-05.md)
@@ -391,6 +392,7 @@ belong in the relevant results file, and every new named proved result belongs
 in the theory result index.
 
 Packet 09 is the pre-ladder state packet. Direction 06 and its reconciliation
-snapshot govern current strategy. Update this direction epoch only after a
-proved interface, exact negative result, or explicit user-requested
-reconciliation changes the program architecture.
+snapshot preserve the immediately preceding loss-ladder strategy. Current
+strategy is governed by the stable
+[`IA directions pointer`](../integer-admissibility-directions.md), which now
+selects Direction 07. This frozen epoch is not updated in place.

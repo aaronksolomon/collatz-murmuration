@@ -1,8 +1,8 @@
 # IA Resonant Extension And Integral Splitting
 
 Status: retained source workspace and accepted organizing framework;
-class-level master theorem proved; current closure work is governed by
-Direction 05
+class-level master theorem proved; current closure work is governed by the
+stable [`IA directions pointer`](../integer-admissibility-directions.md)
 Opened: 2026-07-18
 
 This workspace studies the proposal that bridge/Green, Knight arithmetic, and

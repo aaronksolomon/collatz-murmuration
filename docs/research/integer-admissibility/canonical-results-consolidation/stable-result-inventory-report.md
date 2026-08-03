@@ -38,8 +38,8 @@ There are no unparsed coded candidates at this baseline.
 
 Family containers, empirical-result labels, and conjectures are excluded
 from the verified-result disposition equality. A mixed heading is counted
-only for its proved portion; its conjectural tail must be routed to the
-current Direction 05 conjecture dispositions. Local labels are normalized in
+only for its proved portion; its conjectural tail is routed to the frozen
+Direction 05 conjecture dispositions. Local labels are normalized in
 the `normalized_result` column without changing their source headings.
 
 ## Next Required Wave

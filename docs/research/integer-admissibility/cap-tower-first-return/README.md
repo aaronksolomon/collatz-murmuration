@@ -28,11 +28,11 @@ The return also proposes a prefix-weighted strengthening of noncoprime sheet
 energy. That claim is audited here as a secondary interface to `IA-R3`; the
 workspace remains centered on cap towers and first-return contraction.
 
-The active program direction is
-[`IA Directions 05`](../directions/ia-directions-05.md). It makes full-scale
-neutral-filter existence the lead coprime target; `CTF-CF41` is its sufficient
-cap-flux specialization, while universal cap descent and sharp atomic
-classification remain stronger open statements.
+Current program strategy is selected by the stable
+[`IA directions pointer`](../integer-admissibility-directions.md). `CTF-CF41`
+remains a sufficient cap-flux specialization of exact carry completion,
+while universal cap descent and sharp atomic classification remain stronger
+open statements.
 
 ## Documents
 

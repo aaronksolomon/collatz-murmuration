@@ -1,15 +1,16 @@
 # Integer Admissibility — Debt Register Pointer
 
-Date: 2026-08-02
+Date: 2026-08-03
 
 Status: compatibility pointer; no longer a live debt matrix
 
 Current IA debts are embedded in the
-[`active direction epoch`](./directions/ia-directions-06.md#8-active-debts).
+[`active direction epoch`](./directions/ia-directions-07.md#7-active-debts).
 
-The P0 debts are higher-rung comparability and ground-rung exclusion. The
-next debts are sheet no-new-level and general seam-height rigidity; cap and
-full-$D$ connector conjectures are secondary.
+The P0 debts are no-wrap extremal rigidity and exposed monotone carry
+completion. The next debts are two-rung noncoprime new-decoding rigidity and
+mixed sheet/interior carry coordination; cap, resultant, and prime-power
+conjectures are supporting mechanisms.
 
 The former live matrix is frozen at
 [`archive/ia-debt-matrix-through-2026-07-19.md`](./archive/ia-debt-matrix-through-2026-07-19.md).

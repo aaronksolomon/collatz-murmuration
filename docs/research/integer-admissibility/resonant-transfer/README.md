@@ -24,10 +24,10 @@ gluing is a deterministic finite partial map.  The remaining theorem is
 exclusion of its nontrivial cycles on the rows surviving the exact loss and
 positive-lift gates.
 
-The active IA strategy is
-[`IA Directions 05`](../directions/ia-directions-05.md). It imports the proved
-transverse calculus while making legal-positive rigidity, controlled interval
-closure, and noncoprime finite-map rigidity explicit program debts.
+Current IA strategy is selected by the stable
+[`IA directions pointer`](../integer-admissibility-directions.md). This
+workspace remains the proved transverse-calculus source for any current
+legal-positive, carry, or noncoprime rigidity interface.
 
 ## Documents
 

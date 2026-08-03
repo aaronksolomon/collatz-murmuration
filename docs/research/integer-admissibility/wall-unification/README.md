@@ -1,7 +1,7 @@
 # Integer-Admissibility Wall Unification
 
 Status: retained source workspace for proved localization/carry results; not
-an active Direction 05 research front; opened 2026-07-17
+a current-strategy research front; opened 2026-07-17
 
 This workspace preserves exact coordinates connecting three
 integer-admissibility orders:

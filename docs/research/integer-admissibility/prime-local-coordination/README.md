@@ -1,7 +1,7 @@
 # Prime-Local Coordination
 
-Status: retained source workspace; governing role superseded by IA Directions
-05
+Status: retained source workspace; governing role superseded by the current
+[`IA directions pointer`](../integer-admissibility-directions.md)
 Opened: 2026-07-18
 
 This workspace searches for the simplest exact obstruction that coordinates
@@ -17,8 +17,7 @@ Accordingly, this workspace preserves the arithmetic endpoint of the earlier
 Occam target. RBN-R10 has since closed the two-Knight family, while
 CBR-R2--CBR-R8 replace bounded-cap reduction as the governing IA entrance.
 The prime-local data and RBN-R3--RBN-R7 decompositions remain reusable on any
-canonical-boundary subfamily selected by
-[IA Directions 05](../directions/ia-directions-05.md).
+canonical-boundary subfamily selected by the current IA strategy.
 
 The first phase is deliberately narrow.  It keeps the exhaustive E1 family of
 legal two-Knight-interval caps and changes the unit of observation from a row

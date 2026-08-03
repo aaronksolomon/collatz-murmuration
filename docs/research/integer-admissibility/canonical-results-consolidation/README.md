@@ -292,8 +292,9 @@ recoverable through the crosswalk and provenance companion.
   verified endpoint-clearance chain, conjectural bridge routing, and exact
   frozen-baseline completion boundary.
 - [Direction 05 conjecture dispositions](../directions/ia-directions-05.md#8-active-and-discarded-conjecture-dispositions) —
-  current non-result routing for live conjectures and discarded unproved
-  claims excluded from the canonical theorem spine.
+  frozen non-result routing for legacy conjectures and discarded unproved
+  claims excluded from the canonical theorem spine; current strategy uses
+  the stable [IA directions pointer](../integer-admissibility-directions.md).
 
 The pilot, frozen-baseline theoretical disposition survey, named low-rank
 delta audit, final family clustering, symbol review, live numbering, and

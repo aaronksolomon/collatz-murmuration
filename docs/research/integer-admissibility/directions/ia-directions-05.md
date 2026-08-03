@@ -2,10 +2,13 @@
 
 Date: 2026-08-01
 
-Status: active working IA direction; not a proof claim
+Status: frozen 2026-08-02; superseded by
+[`ia-directions-06.md`](./ia-directions-06.md); retained authority for the
+historical `IA-CJ1`--`IA-CJ7` dispositions; not a proof claim
 
 Updated 2026-07-28: integrated the active and discarded `IA-CJ1`--`IA-CJ7`
-conjecture dispositions; this direction epoch is now their current authority.
+conjecture dispositions; this frozen direction epoch remains their retained
+authority.
 
 Updated 2026-08-01: integrated `SDP-R18c`--`SDP-R18e` and
 `CTF-R19b`--`CTF-R19c`; full-scale neutral-filter existence replaces sharp

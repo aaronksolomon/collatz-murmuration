@@ -1,7 +1,7 @@
 # Constrained Word–$\rho$ Families
 
 Status: retained source workspace for exact arithmetic gates; not a
-standalone active Direction 05 front. Branched from the $\rho$ local-ladder
+standalone current-strategy front. Branched from the $\rho$ local-ladder
 program on 2026-07-14 and relocated under IA on 2026-07-14.
 
 This directory studies canonically AB-rooted gap words through their exact
