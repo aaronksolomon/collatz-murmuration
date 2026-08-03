@@ -1,0 +1,1098 @@
+# Assessment
+
+The two pushes allow a substantial conceptual collapse.
+
+The primary division is no longer **coprime versus noncoprime**. On every positive row, the obstruction can be organized as one weighted order-ideal problem:
+
+> A hypothetical cycle is a legal mixed-radix loss representation in a fixed full-(D) residue class.
+> A minimal survivor is an indecomposable representation: it contains no proper legal subrepresentation carrying an integral multiple of (D).
+
+Coprimality determines whether the Frobenius triangle has lattice points on its hypotenuse. Noncoprimality adds a cyclic sheet symmetry and the possibility of a genuinely new decoding. It does not create a different interior obstruction.
+
+The real fracture lines are now:
+
+1. **Archimedean smallness versus wrap:** is every proper filter lighter than (D), or does the filter spectrum cross a multiple of (D)?
+2. **Arithmetic isolation versus order isolation:** is a lower-rung carry forbidden by (2)-/(3)-adic decoding, or is it arithmetically possible but not legally order-realized?
+3. **Sheet symmetry versus symmetry breaking:** is a noncoprime profile a proper power, or does it pay the transverse oscillation cost?
+
+This yields a much shorter closure spine than maintaining separate cap, semimodule, Knight, toric, and sheet programs as parallel fronts.
+
+---
+
+# 1. A single positive weighted-Ferrers model for every gcd branch
+
+Packet 09 already shows that the coprime semimodule and the noncoprime torsion-sheet semimodule are exact presentations of the same underlying legal geometry, although it retains different character coordinates. 
+
+The new results permit a further scalar collapse on (D>0).
+
+## 1.1 Full-(D) scalarization on the sheet model
+
+Recall
+
+[
+\boldsymbol p=(-k,u_0),\qquad
+\boldsymbol q=(c,z_0),\qquad
+cu_0+kz_0=1,
+]
+
+and
+
+[
+\chi_D(S)=\frac{\mathsf V}{\mathsf U},
+\qquad
+\chi_D(Y)=2^{c-k}3^k
+\pmod D,
+]
+
+where (\mathsf U=2^{n_0}) and (\mathsf V=3^{u_0}).  
+
+A direct calculation gives
+
+[
+\chi_D(\mathbf m_{\boldsymbol p})
+=================================
+
+\left(\frac{\mathsf V}{\mathsf U}\right)^{-k}
+\left(2^{c-k}3^k\right)^{u_0}
+=============================
+
+# 2^{cu_0+kz_0}
+
+2,
+]
+
+and
+
+[
+\chi_D(\mathbf m_{\boldsymbol q})
+=================================
+
+\left(\frac{\mathsf V}{\mathsf U}\right)^c
+\left(2^{c-k}3^k\right)^{z_0}
+=============================
+
+# 2^{-cu_0-kz_0}3^{cu_0+kz_0}
+
+\frac32.
+]
+
+For a sheet gap
+
+[
+x=\Phi_d^{\mathrm{sh}}(a,b)
+=(z-a)\boldsymbol p-b\boldsymbol q,
+]
+
+we therefore obtain
+
+[
+\boxed{
+2^n\chi_D(\mathbf m_x^{-1})
+===========================
+
+2^{u+a-b}3^b
+\pmod D.
+}
+\tag{1}
+]
+
+Consequently, for every sheet filter (F),
+
+[
+\boxed{
+\chi_D(\mathcal G_F^{\mathrm{sh}})=0
+\iff
+D\mid W(F),
+\qquad
+W(F):=\sum_{\Phi_d^{\mathrm{sh}}(a,b)\in F}
+2^{u+a-b}3^b.
+}
+\tag{2}
+]
+
+This is the exact coprime positive weight, now derived from the faithful full sheet character. It does **not** split (D_{\mathrm{red}}) and (D_{\mathrm{cof}}) into independent CRT conditions. It keeps one full-(D) scalar divisibility condition, while the sheet ring still records symmetry and period.
+
+The new seam formula
+
+[
+\operatorname{wt}_{\mathrm{seam}}(\ell)
+=======================================
+
+\mathsf U^\ell\mathsf V^{d-\ell}
+]
+
+is precisely the specialization of (1) to the equality-seam coordinates. 
+
+## 1.2 Coprime and noncoprime posets differ only on the boundary
+
+Introduce the closed weighted Frobenius triangle
+
+[
+\mathcal T_{u,z}
+:=
+\left{
+(a,b)\in\mathbb Z_{>0}^2:
+a<z,\ b<u,\ au+bz\le uz
+\right},
+]
+
+with reverse product order
+
+[
+(a,b)\preceq(c,e)
+\iff
+a\ge c,\quad b\ge e.
+\tag{3}
+]
+
+For (\gcd(u,z)=1), equality (au+bz=uz) has no solution in the displayed ranges, so the triangle is automatically strict. This is the coprime Frobenius gap poset. 
+
+For (d=\gcd(u,z)>1), the equality points are exactly
+
+[
+(a,b)
+=====
+
+\bigl(\ell z_0,(d-\ell)u_0\bigr),
+\qquad
+1\le\ell<d,
+\tag{4}
+]
+
+the distinguished sheet-seam antichain. Apart from these boundary points, the coordinate order is identical to the coprime one. 
+
+Thus:
+
+[
+\boxed{
+\text{noncoprime positive filter geometry}
+==========================================
+
+\text{coprime interior geometry}
++
+\text{hypotenuse seam points}.
+}
+\tag{5}
+]
+
+This is the most useful simplification. The torsion-sheet construction remains essential for deriving the model and tracking proper periods, but the positive full-(D) filter problem itself is one weighted Ferrers problem.
+
+---
+
+# 2. The obstruction is a legal full-carry problem
+
+For a legal profile, put
+
+[
+S(I):=\frac{W(I)}{24}
+=\frac{\Delta_{\mathrm{mech}}^{\mathrm{root}}(L)}4.
+\tag{6}
+]
+
+The division by (24) is integral on the positive legal domain: occupied cells begin no earlier than temporal phase (2), and every cell weight contains at least (2^3\cdot3).
+
+Let (G(n,u)\in(0,D)) be the normalized ground residue. Every full-zero decoded rung has
+
+[
+\boxed{
+S(I_j)=G+jD.
+}
+\tag{7}
+]
+
+A legal child (M<I_j) is again full-zero precisely when the removed upper filter satisfies
+
+[
+\boxed{
+S(F_{I_j/M})=dD
+}
+\tag{8}
+]
+
+for some (1\le d\le j).
+
+This motivates the right abstract object.
+
+## Order-Apéry atom
+
+A full-zero legal ideal (I) is an **order-Apéry atom** if
+
+[
+\nexists,M<I
+\quad\text{such that}\quad
+S(I)-S(M)\in D\mathbb Z_{>0}.
+\tag{9}
+]
+
+Equivalently, no proper upper filter has mass (dD).
+
+This definition absorbs:
+
+* cap-primitivity;
+* inclusion-minimal full-zero ideals;
+* no-wrap least-residue atoms;
+* skip-multiple atoms;
+* coprime neutral-filter failure;
+* noncoprime neutral sheet-path failure.
+
+The full positive-cycle problem is now:
+
+[
+\boxed{
+\text{show that no cycle-facing legal order-Apéry atom exists.}
+}
+\tag{10}
+]
+
+CTF-CF41 is a sufficient theorem along one special nested family of filters. It is not the natural final statement. Arbitrary upper-filter descent is weaker and more intrinsic.
+
+---
+
+# 3. One universal mixed-radix decoder lies behind all the carry identities
+
+The rooted loss has the exact column expansion
+
+[
+\boxed{
+S(I(L))
+=======
+
+\sum_{t:L_t>0}
+2^{j_t-2}
+\bigl(2^{L_t}-1\bigr)
+3^{u-t-1},
+\qquad
+j_t=t+\left\lfloor\frac{tz}{u}\right\rfloor-L_t.
+}
+\tag{11}
+]
+
+The exponents (j_t) are strictly increasing. Hence this is a triangular mixed-radix representation:
+
+* the (2)-adic valuation reads the representation from the front;
+* the (3)-adic valuation reads it from the rear.
+
+More generally, for two numerator codes
+
+[
+N(\mathbf j)=\sum_t2^{j_t}3^{u-1-t},
+\qquad
+N(\mathbf j')=\sum_t2^{j'_t}3^{u-1-t},
+]
+
+let (p) and (q) be their first and last differing temporal indices. Then
+
+[
+\boxed{
+\nu_2\bigl(N(\mathbf j)-N(\mathbf j')\bigr)
+===========================================
+
+\min{j_p,j'_p},
+}
+\tag{12}
+]
+
+because the first differing term is the unique term with least dyadic exponent, and
+
+[
+\boxed{
+\nu_3\bigl(N(\mathbf j)-N(\mathbf j')\bigr)
+\ge u-q-1.
+}
+\tag{13}
+]
+
+This single decoder-contact lemma explains both new families of identities.
+
+## Coprime rung skips
+
+For rungs (i<j), put (d=j-i). Their numerator difference is (4dD). Since (D) is a unit at (2) and (3),
+
+[
+\nu_2(4dD)=2+\nu_2(d),
+\qquad
+\nu_3(4dD)=\nu_3(d).
+]
+
+Equations (12)–(13) therefore give precisely the SDP-R18k front and terminal contact formulas.
+
+## Noncoprime sheet seams
+
+At a sheet prefix, comparison of the prefix numerator with the appropriately scaled global state gives
+
+[
+\rho_{<s}-(\mathsf U^s-\mathsf V^s)x
+====================================
+
+2^{sn_0-h_s}
+\bigl(X_s-2^{h_s}x\bigr).
+]
+
+For (h_s>0), the bracket is odd, so the exact first differing bit lies at (sn_0-h_s). For (h_s=0), either there is a proper return or an additional binary carry. 
+
+Thus SDP-R18k and SDN-R7d are not separate mechanisms. They are manifestations of:
+
+[
+\boxed{
+\text{full-}D\text{ cancellation}
+\Longrightarrow
+\text{a carry whose front is }2\text{-adically pinned and whose rear is }3\text{-adically pinned}.
+}
+\tag{14}
+]
+
+This is the arithmetic core of the obstruction. A neutral move is necessarily global; it cannot generally be a local cap or adjacent-rung adjustment.
+
+---
+
+# 4. A new all-row no-wrap closure above rung one
+
+The following appears immediately promotable from the supplied results. It removes one remaining artificial coprime/noncoprime asymmetry.
+
+## 4.1 An all-row bottom-gap lemma
+
+Let
+
+[
+\sigma(L):=#{t:L_t>0}.
+]
+
+From the sheet relation
+
+[
+\theta_{t-1}+\boldsymbol q
+==========================
+
+\theta_t+a_{t-1}\boldsymbol p,
+]
+
+the bottom cell at temporal phase (t) has a (\boldsymbol q)-predecessor in the ideal exactly when
+
+[
+a_{t-1}=0
+\quad\text{and}\quad
+L_{t-1}>0.
+]
+
+Thus a bottom cell is minimal exactly when
+
+[
+L_t>0
+\quad\text{and}\quad
+\bigl[L_{t-1}=0\ \text{or}\ a_{t-1}=1\bigr].
+\tag{15}
+]
+
+On a positive row,
+
+[
+\frac zu>\log_2 3-1>\frac12,
+]
+
+so the mechanical increment word has no consecutive zeros. Therefore two consecutive supported phases cannot both have nonminimal bottom cells, and
+
+[
+\boxed{
+b_{\min}(I)
+\ge
+\left\lceil\frac{\sigma(L)}2\right\rceil
+}
+\tag{16}
+]
+
+on every gcd branch.
+
+Moreover,
+
+[
+\boxed{
+b_{\min}(I)=1
+\Longrightarrow
+L=e_p
+\quad\text{or}\quad
+L=e_p+e_{p+1}.
+}
+\tag{17}
+]
+
+Indeed, one minimal bottom cell permits only one support component; the absence of (00) limits that component to at most two phases. Legality then forces both heights to equal (1).
+
+This is the same argument used in the coprime round, but it only uses the local cell relation and therefore transports to sheets.
+
+## 4.2 Noncoprime one-bottom profiles are impossible
+
+For a noncoprime full-zero profile,
+
+[
+\rho_{\mathrm{mech}}(n,u)
+=========================
+
+D_{\mathrm{cof}}\rho_{\mathrm{mech}}(n_0,u_0),
+]
+
+while (\rho(L)) is divisible by
+
+[
+D=D_{\mathrm{red}}D_{\mathrm{cof}}.
+]
+
+Hence
+
+[
+\boxed{
+D_{\mathrm{cof}}
+\mid
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L).
+}
+\tag{18}
+]
+
+If (L=e_p), then
+
+[
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L)
+=========================================
+
+2^A3^B,
+]
+
+which cannot be divisible by (D_{\mathrm{cof}}>1), since
+
+[
+\gcd(D_{\mathrm{cof}},6)=1.
+]
+
+If (L=e_p+e_{p+1}), then
+
+[
+\begin{aligned}
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L)
+&=
+2^{p+U_p-1}3^{u-p-1}
++
+2^{p+U_{p+1}}3^{u-p-2}  \
+&=
+2^{p+U_p-1}3^{u-p-2}
+\left(3+2^{1+a_p}\right).
+\end{aligned}
+\tag{19}
+]
+
+In the one-bottom case, (a_p=0), so the remaining primitive factor is (5). Thus full cofactor divisibility would require
+
+[
+D_{\mathrm{cof}}\mid5,
+]
+
+whereas
+
+[
+D_{\mathrm{cof}}\ge\mathsf U+\mathsf V>5.
+]
+
+Therefore:
+
+[
+\boxed{
+\text{No noncoprime positive full-zero profile has one bottom gap.}
+}
+\tag{20}
+]
+
+## 4.3 Consequence for no-wrap rungs
+
+Let (I_j) be full-zero with
+
+[
+S(I_j)=G+jD,\qquad 0<G<D,
+]
+
+and suppose it is no-wrap:
+
+[
+S(I_j)-s_{\min}(I_j)<D.
+\tag{21}
+]
+
+For every minimal cell (m),
+
+[
+s(m)>G+(j-1)D.
+]
+
+If there are at least two minimal cells and (j\ge2),
+
+[
+S(I_j)
+\ge
+\sum_{m\in\operatorname{Min}(I_j)}s(m)
+
+>
+
+2G+2(j-1)D
+\ge
+G+jD,
+]
+
+a contradiction. Hence (j\ge2) forces one bottom gap.
+
+The coprime round excludes that case using the cycle-facing support floor (\sigma\ge1867). The noncoprime case is excluded by (20). Therefore:
+
+[
+\boxed{
+\text{On every positive gcd branch, every cycle-facing no-wrap rung satisfies }
+j\in{0,1}.
+}
+\tag{22}
+]
+
+For the coprime part this inherits the same imported cycle-scale hypotheses as SDP-R18l. The noncoprime one-bottom exclusion itself is purely exact.
+
+This is the first important collapse of the remaining boundary: **all high-rung no-wrap cases are gone uniformly**.
+
+---
+
+# 5. What noncoprimality really adds
+
+The noncoprime branch now has one clean interpretation.
+
+## 5.1 The quotient ladder is reduced-row invariant
+
+The mechanical word repeats by reduced sheets, so
+
+[
+\rho_{\mathrm{mech}}(n,u)
+=========================
+
+D_{\mathrm{cof}}\rho_{\mathrm{mech}}(n_0,u_0),
+\qquad
+D=D_{\mathrm{cof}}D_{\mathrm{red}}.
+]
+
+Hence
+
+[
+m_{\mathrm{mech}}(n,u)
+======================
+
+m_{\mathrm{mech}}(n_0,u_0).
+\tag{23}
+]
+
+The candidate quotient ladder
+
+[
+x_\star,\ x_\star-4,\ x_\star-8,\ldots
+]
+
+is therefore the same on the full row and the reduced row.
+
+At the normalized-loss level,
+
+[
+\boxed{
+G(n,u)
+======
+
+D_{\mathrm{cof}},G(n_0,u_0),
+}
+\tag{24}
+]
+
+and every full-row rung has mass
+
+[
+S(I_j)
+======
+
+D_{\mathrm{cof}}
+\bigl(G(n_0,u_0)+jD_{\mathrm{red}}\bigr).
+\tag{25}
+]
+
+This explains an important fracture:
+
+* the coprime ground residue is primitive modulo (D);
+* the noncoprime ground residue contains the full cofactor.
+
+The primitive noncoprime issue is therefore not a new quotient. It is a **new legal representation of a cofactor-scaled reduced target**.
+
+## 5.2 New decoding is the only primitive noncoprime phenomenon
+
+Suppose the reduced target
+
+[
+D_{\mathrm{red}}x_j
+]
+
+decodes to a reduced word (v_j). Then the repeated word satisfies
+
+[
+\rho(v_j^d)
+===========
+
+# D_{\mathrm{cof}}\rho(v_j)
+
+Dx_j.
+]
+
+Since the numerator encoding is injective, the unique full-row word with numerator (Dx_j) is (v_j^d). It is a proper power.
+
+Thus:
+
+[
+\boxed{
+\begin{array}{c}
+\text{A primitive noncoprime candidate can occur only on a rung}\
+\text{whose reduced target fails to decode legally, while its}\
+D_{\mathrm{cof}}\text{-multiple acquires a new legal decoding.}
+\end{array}
+}
+\tag{26}
+]
+
+This is the sharpest formulation of the resonant-extension problem.
+
+## 5.3 Symmetry breaking has a uniform energy cost
+
+The cleared sheet-loss vector is constant exactly when the profile is one-sheet repeated. Otherwise cofactor admissibility forces
+
+[
+\operatorname{osc}\bigl(\boldsymbol A^{[H_{\mathrm{sh}}]}\bigr)
+\ge
+\mathsf U+\mathsf V,
+]
+
+and consequently
+
+[
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L)
+
+>
+
+\frac{55}{96}3^u.
+]
+
+Hence every least-period noncoprime full-zero rung satisfies
+
+[
+\boxed{
+(j+1)(\Lambda_{n,u}-1)
+
+>
+
+\frac{55}{384}.
+}
+\tag{27}
+]
+
+The constant-vector/repetition equivalence and the loss floor are exact.  
+
+This gives a genuine **transverse Poincaré gap**:
+
+[
+\boxed{
+\text{sheet symmetry}
+\quad\text{or}\quad
+\text{macroscopic transverse loss}.
+}
+\tag{28}
+]
+
+In particular, using the uniform no-wrap result:
+
+[
+\Lambda_{n,u}-1
+\le
+\frac{55}{768}
+]
+
+forces every primitive noncoprime survivor into the exposed wrap/carry branch. Ground and rung-one nonrepeated atoms are already impossible in that near-critical region.
+
+## 5.4 The seam is not an independent cancellation mechanism
+
+No nonempty subset of the seam antichain is full-(D) neutral. The proof is stronger than the earlier cardinality gate: its mass is a proper positive subsum of the cofactor geometric series. 
+
+Therefore every noncoprime neutral move involving the seam must also involve interior cells.
+
+This means the remaining noncoprime obstruction is not “classify seam cancellation.” It is:
+
+[
+\boxed{
+\text{classify a coupled transverse carry plus an interior longitudinal carry.}
+}
+\tag{29}
+]
+
+That is much narrower than general cyclotomic cancellation.
+
+---
+
+# 6. The exact remaining atoms
+
+The remaining positive problem can now be organized without reference to gcd at the top level.
+
+## 6.1 Subdeterminant atoms
+
+These satisfy
+
+[
+S(I)-s_{\min}(I)<D.
+\tag{30}
+]
+
+By (22), only rungs (j=0,1) remain.
+
+Their state is additively near the mechanical extremizer:
+
+[
+m_{\mathrm{mech}}-x_0
+=====================
+
+# \frac{\Delta}{D}
+
+4\frac{S(I)}D.
+]
+
+Hence
+
+[
+\boxed{
+j=0\Longrightarrow 0<m_{\mathrm{mech}}-x_0<4,
+}
+\tag{31}
+]
+
+and
+
+[
+\boxed{
+j=1\Longrightarrow 4<m_{\mathrm{mech}}-x_0<8.
+}
+\tag{32}
+]
+
+These are not generic legal objects. They are high-complexity profiles lying within a bounded additive distance of the Christoffel/mechanical extremizer.
+
+For coprime rows they also have:
+
+* primitive exact residue (G);
+* at least (1867) supported phases;
+* at least (934) bottom gaps;
+* a uniquely pinned first positive phase.
+
+The right theorem is therefore not another coarse lower bound on (\Lambda-1). It is a **stability theorem for the mechanical extremizer**.
+
+A useful exact target is:
+
+> **Two-rung extremal rigidity.**
+> No cycle-facing coprime legal ideal with at least (934) bottom gaps and full-(D) obstruction zero can satisfy (S(I)<2D).
+
+The proof should classify the mass-minimizing legal ideals with a prescribed bottom antichain, rather than merely improve the current constants.
+
+For noncoprime rows, the corresponding theorem should be:
+
+> **Two-rung resonant rigidity.**
+> Every noncoprime full-zero legal ideal with (S(I)<2D) is sheet-periodic.
+
+That would reduce the remaining noncoprime no-wrap branch to the reduced coprime branch. SDN-R7c and SDN-R7d already give the energy and carry halves of this statement.
+
+## 6.2 Exposed carry atoms
+
+These satisfy
+
+[
+S(I)-s_{\min}(I)\ge D,
+]
+
+but every proper upper filter avoids all masses
+
+[
+D,2D,\ldots,jD.
+\tag{33}
+]
+
+This is the sole genuine neutral-filter existence problem.
+
+It divides into:
+
+* **carry-locked:** the dyadic order of the parent rules out every allowable skip (d\le j);
+* **carry-open:** a full carry is arithmetically accessible, but no compatible lower decoded ideal is order-contained.
+
+The former requires direct decoder exclusion. The latter requires an order-preserving carry-completion theorem.
+
+---
+
+# 7. The correct tractability parameter is filter-corner rank
+
+Exterior semimodule rank (\delta) is now known not to control neutral-filter existence. The useful complexity is the number of minimal generators of the **candidate removed filter**.
+
+There is a simple reduction that sharpens this point.
+
+## First-crossing core lemma
+
+Let (F) be inclusion-minimal among upper filters satisfying
+
+[
+S(F)\ge D,
+]
+
+and let
+
+[
+r=#\operatorname{Min}(F).
+]
+
+For every minimal generator (c), the filter (F\setminus{c}) remains an upper filter, so minimality gives
+
+[
+S(F)-s(c)<D.
+]
+
+Thus
+
+[
+s(c)>S(F)-D.
+]
+
+Summing over the (r) minimal generators gives
+
+[
+r\bigl(S(F)-D\bigr)<S(F).
+]
+
+Therefore, whenever (r\ge2),
+
+[
+\boxed{
+D\le S(F)<\frac r{r-1}D,
+}
+\tag{34}
+]
+
+or equivalently,
+
+[
+\boxed{
+0<S(F)-D<\frac{D}{r-1}.
+}
+\tag{35}
+]
+
+This gives an exact complexity dichotomy.
+
+### Bounded (r)
+
+A filter with (r) corners has a path expression using at most (2r-1) principal tokens. That is the tractable sparse-arithmetic branch: resultants, prime-order arguments, and exact factorization are appropriate. The coprime and sheet path formulas are already exact.  
+
+### Large (r)
+
+The filter mass lies extremely close above (D). This is an Archimedean stability branch, not a sparse-resultant branch.
+
+Thus the clean tractability edge is:
+
+[
+\boxed{
+\begin{array}{c}
+\text{bounded filter-corner rank}\
+\Downarrow\
+\text{sparse exact arithmetic}
+\end{array}
+\qquad
+\begin{array}{c}
+\text{large filter-corner rank}\
+\Downarrow\
+\text{near-threshold weighted stability}.
+\end{array}
+}
+\tag{36}
+]
+
+This is a much better organizing principle than low versus high exterior descent rank.
+
+The same dichotomy applies to mixed noncoprime filters. Pure seam cancellation is absent, so any bounded-corner noncoprime path must include a genuine interior token; the full-(D) arithmetic can then be handled in the same scalar weight system.
+
+---
+
+# 8. The two remaining master theorems
+
+After promoting the all-row no-wrap theorem, the positive closure program can be stated in two conceptual assertions.
+
+## A. Extremal rigidity
+
+> **ER.** No cycle-facing full-zero legal ideal in the common weighted Frobenius triangle is an order-Apéry atom with
+> [
+> S(I)-s_{\min}(I)<D.
+> ]
+
+Only rungs (0) and (1) need be considered.
+
+A case-wise proof is natural:
+
+* coprime: weighted mechanical-extremizer stability plus exact front/rear decoding;
+* noncoprime: repetition or transverse-energy contradiction, with only a two-rung resonant residue remaining.
+
+## B. Monotone carry completion
+
+> **MCC.** Let (I) be a cycle-facing full-zero legal ideal with
+> [
+> S(I)-s_{\min}(I)\ge D.
+> ]
+> Then some proper upper filter (F\subsetneq I) satisfies
+> [
+> S(F)=dD
+> ]
+> for an integer (1\le d\le j).
+
+A proof can be divided exactly at the first-crossing core:
+
+1. principal crossing filters;
+2. bounded-corner crossing filters;
+3. large-corner, near-(D) crossing filters;
+4. direct exclusion of carry-locked parents;
+5. order completion for carry-open parents.
+
+ER and MCC imply positive closure on every gcd branch. Sheet-periodic objects reduce by the proper-power theorem; primitive sheet-broken objects remain in the same full-(D) weighted problem and also satisfy the transverse energy floor. Proper sheet stabilizers already reduce admissibility to the shorter base word. 
+
+---
+
+# 9. Where the next theory push should concentrate
+
+## 9.1 Ground and rung one: solve the variational problem, not another constant
+
+Define
+
+[
+\mathcal E_b(n,u)
+:=
+\min
+\left{
+S(I):
+I\text{ legal},
+b_{\min}(I)\ge b
+\right}.
+\tag{37}
+]
+
+The current coprime argument provides lower estimates for (\mathcal E_{934}). The stronger route is to determine:
+
+1. the exact or recursively characterized minimizing Ferrers shapes;
+2. the near-equality shapes;
+3. their (2)-adic first-contact and (3)-adic terminal data;
+4. whether any can occupy the exact residue (G) or (G+D).
+
+Because the cell weight is log-linear,
+
+[
+w(a,b)=2^{u+a-b}3^b,
+]
+
+this is a weighted isoperimetric problem on a triangular distributive lattice. It is likely to have rigid packed extremizers. A shape theorem would explain the obstruction; a better numerical lower bound alone would not.
+
+## 9.2 Carry completion: use first-crossing cores
+
+For an exposed atom, select an inclusion-minimal crossing filter (F).
+
+* If (r=1), attack the principal cone directly.
+* If (2\le r\le R), use its (2r-1)-token sparse equation.
+* If (r>R), equation (35) places it within (D/R) of the exact carry. Prove that such a near-(D) Ferrers filter admits a corner exchange or legal completion to exactly (D), unless it collapses to one of the bounded-corner forms.
+
+The SDP-R18k corridor supplies the required front and terminal positions of the completed carry. The replay’s saturation of the front identity indicates that this contact geometry is exact, but the absence of adjacent and principal examples also shows that the theorem must permit multi-corner, nonlocal carries.
+
+## 9.3 Noncoprime: target no-new-decoding only where it is needed
+
+A full no-new-decoding theorem would say:
+
+[
+Dx_j\text{ decodes legally}
+\Longrightarrow
+D_{\mathrm{red}}x_j\text{ decodes legally}.
+\tag{38}
+]
+
+That would collapse the entire noncoprime branch to proper powers, but it is stronger than necessary.
+
+After the uniform no-wrap result and MCC, the only noncoprime-specific target needed is the two-rung form:
+
+[
+\boxed{
+j\in{0,1},\quad
+Dx_j\text{ decodes legally}
+\Longrightarrow
+\text{the decoding is sheet-periodic}.
+}
+\tag{39}
+]
+
+Any counterexample must simultaneously have:
+
+* nonconstant cleared sheet vector;
+* oscillation at least (\mathsf U+\mathsf V);
+* loss above the SDN-R7c wall;
+* no pure-seam explanation;
+* exact seam carry depths from SDN-R7d;
+* the reduced full-(D_{\mathrm{red}}) residue;
+* total mass below (2D).
+
+That is a highly constrained resonant representation problem, considerably narrower than general mixed seam–interior cancellation.
+
+---
+
+# 10. What can now be deprioritized
+
+Several lines should remain available as tools but no longer organize the main proof.
+
+**Adjacent-rung monotonicity** should be dropped entirely. Neutral moves are global mixed-radix carries, and the exact valuation corridor explains why adjacent moves are usually impossible.
+
+**Further numerical strengthening of period, support, or (\Lambda) bounds** should be secondary. The next gain should be equality-case or shape rigidity.
+
+**Exterior rank (\delta)** should remain a cycle-facing floor, not a neutral-filter selector. The relevant interior complexity is filter-corner rank.
+
+**Cap-specific closure** should be treated as one construction of a monotone carry, not the final theorem. Flat defects and general upper filters make MCC the weaker, cleaner target.
+
+**Independent (D_{\mathrm{red}})/(D_{\mathrm{cof}}) cancellation analysis** is unnecessary at the statement level. The full positive sheet character now scalarizes to one full-(D) weight. The factorization should be used only for symmetry reduction and transverse-energy arguments.
+
+**Pure-seam classification** is closed. Mixed seam–interior cancellation is not a separate universe; it is the common interior carry problem coupled to a transverse sheet carry.
+
+---
+
+# Final orientation
+
+The obstruction can now be summarized as follows.
+
+A positive cycle would determine a legal Ferrers ideal whose weight is
+
+[
+G+jD.
+]
+
+The ideal must be indecomposable under legal upper filters of weight (dD). But:
+
+* if it never reaches (D) on a proper filter, it is a two-rung near-extremizer;
+* if it crosses (D), a minimal crossing core is either sparse or arbitrarily close to (D);
+* any exact carry is pinned simultaneously at its binary front and ternary rear;
+* on a noncoprime row, a nonrepeated representation also pays a uniform transverse energy cost;
+* pure seam support cannot carry the cancellation;
+* high no-wrap rungs are now closed on every gcd branch.
+
+So the remaining positive theory is no longer a collection of unrelated constraints. It is two coupled problems:
+
+[
+\boxed{
+\text{weighted extremal rigidity}
+}
+\qquad\text{and}\qquad
+\boxed{
+\text{monotone mixed-radix carry completion}.
+}
+]
+
+Noncoprimality adds only a sharply defined third ingredient:
+
+[
+\boxed{
+\text{rigidity of a cofactor-scaled new decoding under sheet symmetry breaking}.
+}
+]
+
+That is the cleanest present closure frame.
