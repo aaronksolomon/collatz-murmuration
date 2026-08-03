@@ -1,2 +1,11 @@
 % Local pagination support for manuscript keep-together directives.
 \usepackage{needspace}
+
+% The manuscript title is the sole top-level section. Keep it on one line
+% without changing the body margins or lower-level heading hierarchy.
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+  {-3.5ex \@plus -1ex \@minus -.2ex}%
+  {2.3ex \@plus .2ex}%
+  {\normalfont\large\bfseries}}
+\makeatother
