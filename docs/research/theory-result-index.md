@@ -1837,6 +1837,17 @@ Source:
   as that shorter child. The two hypotheses themselves remain open and are
   not theorem-index claims.
 
+- **Exact bottom-spectrum minimizer (`OAC-R7`).** — *Proved.* On every finite
+  positive row in the strip $0<z=n-u<u$, the ordered-bottom minimizer for fixed
+  bottom count is the sum of the $b$ smallest ambient bottom weights
+  $\vartheta_k$, with unique minimizer and explicit index
+  $\tau_k=\lceil ku/z\rceil$.
+
+- **Critical-slope bottom geometry (`OAC-R7a`).** — *Proved.* On the same domain,
+  ambient bottom weights satisfy $\kappa(a,b)=\frac{2^n}{24}2^{-\Phi_\varepsilon(a,b)/u}$, so
+  adjacent ratios are $\frac{4}{3}$ and $\frac{8}{9}$ according to
+  $\tau_{k+1}-\tau_k\in\{1,2\}$.
+
 ### 1.2i Charged order-ideal bridge
 
 Source:

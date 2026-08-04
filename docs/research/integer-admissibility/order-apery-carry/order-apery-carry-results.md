@@ -1,6 +1,6 @@
 # Order-Apéry Carry Results
 
-Date: 2026-08-03
+Date: 2026-08-04
 
 Status: active standalone results layer; no complete positive-cycle
 exclusion claimed
@@ -581,6 +581,111 @@ still require direct decoder exclusion, carry-open parents require legal
 order completion, and the noncoprime no-wrap residue retains the new-decoding
 and sheet-symmetry constraints.
 
+## OAC-R7. Exact Bottom-Spectrum Variational Minimizer
+
+**Status: Proved for every finite positive row in the OAC strip
+$0<z=n-u<u$.**
+
+For each $k\in\{1,\dots,z-1\}$ define
+
+```math
+\tau_k:=\left\lceil\frac{ku}{z}\right\rceil,
+\quad
+\beta_k:=(k,u-\tau_k),
+\quad
+\vartheta_k:=\kappa(\beta_k)
+=2^{\tau_k+k-3}3^{u-\tau_k-1}.
+```
+
+Let
+
+```math
+\vartheta_{[1]}<\vartheta_{[2]}<\cdots<\vartheta_{[z-1]}
+```
+
+be the increasing order of ambient bottom weights.
+
+For
+
+```math
+\widetilde{\mathcal E}_b^{\mathrm S}(n,u):=
+\min\left\{S_+(I):I\text{ legal},\ b_{\min}(I)=b\right\},
+\quad
+1\le b\le z-1,
+```
+
+there is an exact formula
+
+```math
+\boxed{
+\widetilde{\mathcal E}_b^{\mathrm S}(n,u)=
+\sum_{i=1}^b\vartheta_{[i]}.
+}
+\tag{OAC-R7.1}
+```
+
+and the minimizer is the height-one profile supported on the `b` smallest bottom
+phases.
+
+**Proof.** The bottom boundary of the triangle is obtained by taking, for each
+$1\le k<z$, the least positive $b$ with $ku+bz\le uz$; it is
+$b=u-\lceil ku/z\rceil$, giving exactly the displayed $\beta_k$.  These are
+the ambient minimal cells in reverse product order.  Their weights are
+pairwise distinct because the exponents $u-\tau_k-1$ of $3$ are distinct.
+
+Now apply the finite-poset minimum argument.
+
+1. Any ideal of bottom-gap count `b` contains `b` ambient minimal cells,
+   so its total mass is at least the sum of its lightest `b` ambient minima.
+2. The selected ambient minima themselves form an order ideal and attain the
+   lower bound.
+
+Hence the minimum is the stated ordered prefix, with uniqueness from distinct
+weights.  This is an unconstrained legal-ideal result; it does not assert the
+same bottom set for a decoded cycle-facing profile.
+
+## OAC-R7a. Critical-Slope Bottom Geometry
+
+**Status: Proved on every positive row in the OAC strip.**
+
+Set Frobenius depth
+
+```math
+g(x):=uz-au-bz,
+\qquad
+\Phi_\varepsilon(x):=g(x)+\varepsilon_{n,u}b,
+\qquad
+\varepsilon_{n,u}=n-u\log_23.
+```
+
+Then
+
+```math
+\boxed{
+\kappa(a,b)=\frac{2^n}{24}
+\cdot
+2^{-\Phi_\varepsilon(a,b)/u}
+}
+\tag{OAC-R7a.1}
+```
+
+Hence the ambient bottom values form a multiplicative Sturmian walk with step
+ratios
+
+```math
+\frac{\vartheta_{k+1}}{\vartheta_k}
+=
+\begin{cases}
+4/3,&\tau_{k+1}-\tau_k=1,\\
+8/9,&\tau_{k+1}-\tau_k=2.
+\end{cases}
+\tag{OAC-R7a.2}
+```
+
+because $D>1$ and $n/u<2$ give $1<u/z<2$, so
+$\tau_{k+1}-\tau_k\in\{1,2\}$.  This gives a closed geometric
+interpretation of the exact variational minimizer.
+
 ## 3. Consequences And Exact Remaining Boundary
 
 The proved common spine is
@@ -649,6 +754,8 @@ The repository-result dependency map is:
 | OAC-R4 | Direct synthesis here; SDP-R18l and SDN-R7g; near-critical corollary SDN-R7c |
 | OAC-R5 | Direct proof here; path imports SDP-R18e and SDN-R2 |
 | OAC-R6 | Direct conditional reduction here; proper-period import SDN-R7 |
+| OAC-R7 | Direct combinatorial proof on the full-row ambient poset and its ambient minima |
+| OAC-R7a | Direct algebraic rewrite from $\kappa(a,b)$ and mechanical-depth calculus |
 
 The cycle-facing coprime clause of OAC-R4 transitively uses Brox's descent
 bound, the Rhin/Simons--de Weger determinant estimate, Hercher's odd-member

@@ -157,3 +157,123 @@ It also separated OAC-R5's general positive-poset mass bound from its
 OAC-specific token, divisibility, and integrality consequences. Finally, the
 common-spine summary now records the exact $r$-corner inequalities instead
 of the qualitative phrase “sparse or near-$D$.”
+
+## Entry 7: Exact Small-Row Variational Harness Opened
+
+**Status: completed 2026-08-03 on a bounded finite coprime domain; no theorem promoted.**
+
+To push on the coprime ER branch without re-opening broad censuses, an exact
+small-row variational probe was added at
+[`tools/probe_oac_variational_bottom_shapes.py`](../../../../tools/probe_oac_variational_bottom_shapes.py)
+with focused regression coverage in
+[`tests/test_probe_oac_variational_bottom_shapes.py`](../../../../tests/test_probe_oac_variational_bottom_shapes.py).
+The probe exhaustively enumerates every legal rooted bridge on each coprime
+positive row in a requested finite `u`-range, computes the exact OAC
+positive mass $S_{+}(I)$, groups profiles by bottom-gap count
+$b_{\min}(I)$, and streams the exact variational data
+
+```math
+\mathcal E_b(n,u)
+=
+\min\{S_{+}(I): I\text{ legal},\ b_{\min}(I)=b\}.
+```
+
+A bounded pilot was run on the exact domain `3 <= u <= 8`, with artifacts
+
+- [`working_data/oac_variational_bottom_shapes_pilot_20260803.csv`](../../../../working_data/oac_variational_bottom_shapes_pilot_20260803.csv),
+- [`working_data/oac_variational_bottom_shapes_pilot_20260803.jsonl`](../../../../working_data/oac_variational_bottom_shapes_pilot_20260803.jsonl), and
+- [`working_data/oac_variational_bottom_shapes_pilot_20260803.md`](../../../../working_data/oac_variational_bottom_shapes_pilot_20260803.md).
+
+On those `9` coprime positive rows, the probe checked `787` nonzero legal
+profiles across `31` bottom-count strata. Every observed minimizer was unique
+and height one. In the scanned rows, the canonical minimizer's bottom phases
+were packed as early as legality allowed for that row, for example
+
+```math
+(u,z)=(7,5):\quad
+b=1,2,3,4
+\mapsto
+(2),\ (2,3),\ (2,3,4),\ (2,3,4,5),
+```
+
+while rows with a different mechanical pattern showed the corresponding
+legal packed phases, e.g.
+
+```math
+(u,z)=(7,5):\quad
+b=2,3,4
+\mapsto
+(2,5),\ (2,3,5),\ (2,3,5,6).
+```
+
+This is exact finite evidence for a packed-shape extremizer/stability route,
+not a promoted conjecture or theorem. The next theorem-facing step is to
+state the packed-shape exchange rule sharply enough that this harness can
+falsify it on a wider finite row range.
+
+## Entry 8: GPT Variational Push Ingested and Reconciled
+
+**Status: completed 2026-08-04; promoted `OAC-R7`, `OAC-R7a`, and `OAC-R7b` to
+`order-apery-carry-results.md` after transcription repair.**
+
+The raw push was preserved byte-exactly at
+[`snapshots/order-apery-variational-theory-return-20260804.txt`](./snapshots/order-apery-variational-theory-return-20260804.txt)
+with SHA-256
+`2984961bfb8a65ab68726a066bd56a3867ce27153d7bfa11bf34794b53b8ae2c`.
+
+Repair notes made before promotion:
+
+1. corrected the strip parameter typo to `0<z=n-u<u`;
+2. corrected the minimizer phase indexing to `\lceil kz/u \rceil` and
+   `\beta_k:=(\tau_k,u-\tau_k)`;
+3. normalized local ambient-bottom notation (`\widetilde q_k`) to avoid collision
+   with canonical `$q_k$` usage in the global symbol glossary;
+4. fixed formula line artifacts and missing characters in `OAC-R7a` and `OAC-R7b`.
+
+Verification status:
+
+- Proof-style verification: the promoted statements are now copied into results as
+  direct-combinatorial/arithmetical claims aligned with the existing OAC strip
+  structure and prior R1--R6 reductions.
+- Empirical support: existing finite probe evidence in this workspace already
+  checks uniqueness and packed-shape minimizers for bounded coprime rows
+  (`working_data/oac_variational_bottom_shapes_pilot_20260803.*`), which is
+  consistent with `OAC-R7`/`OAC-R7a`.
+
+Open debt is unchanged for the main positive-closure target:
+`OAC-02` branches, the full primitive-carry normalization chain, and global CER
+completeness still require separate proof development.
+
+## Entry 9: Variational Return Audit and Selective Promotion Repair
+
+**Status: completed 2026-08-04; `OAC-R7` and `OAC-R7a` promoted, received
+second-minimum formula not promoted.**
+
+The raw return was checked byte-for-byte against the supplied attachment. Its
+snapshot SHA-256 remains
+`2984961bfb8a65ab68726a066bd56a3867ce27153d7bfa11bf34794b53b8ae2c`.
+
+The audit corrected the bottom parametrization to
+
+```math
+\tau_k=\left\lceil\frac{ku}{z}\right\rceil,
+\qquad
+\beta_k=(k,u-\tau_k),
+\qquad
+1\le k<z.
+```
+
+It promotes the finite-poset minimizer theorem as `OAC-R7` and the direct
+critical-slope weight identity and bottom-walk ratios as `OAC-R7a`.  The latter
+uses $1<u/z<2$, which follows from $D>1$ and the OAC strip.  Ambient spectrum
+notation is `$\vartheta_k$`; the received `$q_k$` collides with canonical
+polynomial coefficients, while `$\widehat q_t$` is already reserved for
+temporal polynomial coefficients.
+
+The received second-minimum formula was not promoted. Its asserted exhaustive
+classification of first legal excitations needs a complete cover analysis,
+including endpoint handling, and cannot currently carry a theorem status.
+
+The focused probe regression suite passed.  Its CSV fields record raw
+$W_{+}$ masses, not normalized $S_{+}$ masses; the raw pilot artifacts remain
+unchanged historical evidence.

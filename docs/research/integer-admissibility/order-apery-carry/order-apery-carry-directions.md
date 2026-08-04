@@ -1,11 +1,11 @@
 # Order-Apéry Carry — Current Directions
 
-Date: 2026-08-03
+Date: 2026-08-04
 
 Status: stable pointer; not a theorem statement
 
 The active workspace strategy is
-[`directions/order-apery-carry-directions-01.md`](./directions/order-apery-carry-directions-01.md).
+[`directions/order-apery-carry-directions-02.md`](./directions/order-apery-carry-directions-02.md).
 
 Its governing pair is no-wrap extremal rigidity plus exposed monotone carry
 completion. Sheet period, new decoding, transverse loss, and seam carries are
@@ -17,4 +17,3 @@ received synthesis disposition is
 [`order-apery-unification-proof-audit-2026-08-03.md`](./order-apery-unification-proof-audit-2026-08-03.md).
 
 Only one sequential workspace direction epoch is active at a time.
-
