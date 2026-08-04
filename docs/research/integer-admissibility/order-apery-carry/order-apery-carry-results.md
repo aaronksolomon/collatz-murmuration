@@ -608,35 +608,37 @@ be the increasing order of ambient bottom weights.
 For
 
 ```math
-\widetilde{\mathcal E}_b^{\mathrm S}(n,u):=
-\min\left\{S_+(I):I\text{ legal},\ b_{\min}(I)=b\right\},
+\widetilde{\mathcal E}_m^{\mathrm S}(n,u):=
+\min\left\{S_+(I):I\text{ legal},\ b_{\min}(I)=m\right\},
 \quad
-1\le b\le z-1,
+1\le m\le z-1,
 ```
 
 there is an exact formula
 
 ```math
 \boxed{
-\widetilde{\mathcal E}_b^{\mathrm S}(n,u)=
-\sum_{i=1}^b\vartheta_{[i]}.
+\widetilde{\mathcal E}_m^{\mathrm S}(n,u)=
+\sum_{i=1}^m\vartheta_{[i]}.
 }
 \tag{OAC-R7.1}
 ```
 
-and the minimizer is the height-one profile supported on the `b` smallest bottom
+and the minimizer is the height-one profile supported on the `m` smallest bottom
 phases.
 
 **Proof.** The bottom boundary of the triangle is obtained by taking, for each
-$1\le k<z$, the least positive $b$ with $ku+bz\le uz$; it is
+$1\le k<z$, the largest admissible positive second coordinate is
 $b=u-\lceil ku/z\rceil$, giving exactly the displayed $\beta_k$.  These are
 the ambient minimal cells in reverse product order.  Their weights are
 pairwise distinct because the exponents $u-\tau_k-1$ of $3$ are distinct.
 
 Now apply the finite-poset minimum argument.
 
-1. Any ideal of bottom-gap count `b` contains `b` ambient minimal cells,
-   so its total mass is at least the sum of its lightest `b` ambient minima.
+1. By the canonical definition
+   $b_{\min}(I)=|\operatorname{Min}_{\Gamma}(I)|$, an ideal of bottom-gap
+   count $m$ contains $m$ ambient minimal cells, so its total mass is at least
+   the sum of its lightest $m$ ambient minima.
 2. The selected ambient minima themselves form an order ideal and attain the
    lower bound.
 
@@ -682,7 +684,7 @@ ratios
 \tag{OAC-R7a.2}
 ```
 
-because $D>1$ and $n/u<2$ give $1<u/z<2$, so
+for $1\le k\le z-2$. Because $D>1$ and $n/u<2$ give $1<u/z<2$,
 $\tau_{k+1}-\tau_k\in\{1,2\}$.  This gives a closed geometric
 interpretation of the exact variational minimizer.
 

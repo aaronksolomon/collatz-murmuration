@@ -277,3 +277,24 @@ including endpoint handling, and cannot currently carry a theorem status.
 The focused probe regression suite passed.  Its CSV fields record raw
 $W_{+}$ masses, not normalized $S_{+}$ masses; the raw pilot artifacts remain
 unchanged historical evidence.
+
+## Entry 10: Independent tnh-gen Audit Accepted
+
+**Status: completed 2026-08-04; OAC-R7 and OAC-R7a retained after exact scope
+and notation repairs.**
+
+The independent GPT-5.5 high-reasoning audit is preserved at
+[working_data/tnh_gen_oac_variational_audit_20260804.md](../../../../working_data/tnh_gen_oac_variational_audit_20260804.md).
+It independently verified the two promoted results after these repairs:
+
+1. OAC-R7 uses the canonical
+   $b_{\min}(I)=|\operatorname{Min}_{\Gamma}(I)|$ and the distinct count
+   variable $m$, leaving $b$ as a cell coordinate.
+2. The row-boundary derivation says largest admissible second coordinate,
+   not least positive coordinate.
+3. OAC-R7a's adjacent-ratio assertion is scoped to $1\le k\le z-2$.
+
+The audit confirms that the received second-minimum formula is not established.
+It lacks a complete forced-boundary-support and legal-cover classification;
+moreover, an unconditional next-distinct-value assertion fails on the
+one-cell row $(n,u,z)=(5,3,2)$. It remains an unpromoted audit target.
