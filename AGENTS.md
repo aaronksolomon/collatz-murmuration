@@ -256,7 +256,12 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   revised theoretical results formula-first: express domains, quantifiers,
   hypotheses, implications, equivalences, and bounds symbolically, and retain
   only prose needed for truth, scope, or a nontrivial proof step. Give every
-  reusable displayed conclusion a stable result/equation tag. Introduce every
+  named result a stable result code and every reusable displayed conclusion a
+  matching result/equation tag. Put hypotheses shared by multiple results in a
+  top-level `## Common Result Context`—including sign regimes such as $D<0$ or
+  $D>0$, parameter domains, gcd branches, positivity, and integrality—and state
+  only exceptions locally. This common context plus the tagged statements must
+  be sufficient for direct state-packet import. Introduce every
   result or named subresult whose principal conclusion is quantitative with the
   literal label `**Bound Result.**`. Computational
   results belong here only at the exceptional theorem threshold: an exact
@@ -269,6 +274,10 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   route. Supporting computation must not be narrated in the statement or
   derivation; cite it only in a literal `**Compute Support.**` block giving the
   certified obligation/domain and durable certificate or report references.
+  Omit discussion by default; theory-critical commentary must be minimal and
+  placed in a literal `**Discussion.**` block. Apply these rules prospectively
+  to new or materially revised results; do not rewrite existing results files
+  solely for conformance.
   Before creating a research workspace or its results file, read
   `docs/research/results-file-standard.md`.  State at the top of every new
   results file that it follows that standard, including its stable-label,

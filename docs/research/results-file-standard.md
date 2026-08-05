@@ -48,7 +48,8 @@ A results file must be:
    excluded. Conditional interfaces and unresolved hypotheses are visible
    beside the result that uses them.
 5. **Importable.** Named statements have stable labels and sufficiently exact
-   hypotheses for another results or proof file to cite them.
+   hypotheses for another results, proof, or state-packet file to cite them
+   without reconstructing local prose.
 6. **Separated from strategy.** Research recommendations belong in a current
    directions file; chronological development belongs in a work ledger.
 7. **Formula-first.** Theoretical results state quantified hypotheses and
@@ -75,10 +76,14 @@ Use this order, omitting only sections that genuinely do not apply:
 1. Title.
 2. Date and document status.
 3. Scope paragraph and links to the governing proof, work, or source files.
-4. Problem setting and notation.
-5. Imported foundations, each with source and exact status.
-6. Named results in dependency order.
-7. For each result:
+4. A top-level `## Common Result Context` stating the domain, sign regime,
+   standing inequalities, integrality, gcd assumptions, and other hypotheses
+   shared by multiple results. A result inherits this context unless it
+   explicitly narrows or overrides it.
+5. Problem setting and notation not already contained in the common context.
+6. Imported foundations, each with source and exact status.
+7. Named results in dependency order.
+8. For each result:
    - stable label and descriptive name;
    - status;
    - exact hypotheses and conclusion, written formula-first and carrying stable
@@ -90,10 +95,10 @@ Use this order, omitting only sections that genuinely do not apply:
    - provenance pointer when useful;
    - when computation must be cited, one literal `**Compute Support.**` block
      containing only the certified obligation/domain and durable references.
-8. Consequences and interfaces to other programs.
-9. Open boundary: the shortest precise account of what the file does not
+9. Consequences and interfaces to other programs.
+10. Open boundary: the shortest precise account of what the file does not
    prove.
-10. Source map.
+11. Source map.
 
 ## 3. Level Of Detail
 
@@ -103,6 +108,15 @@ The governing test is independent checkability, not length.
   congruences, and explicit parameter domains to verbal restatement. Remove
   narrative transitions and commentary that do not affect truth, scope, or a
   nontrivial proof step.
+- State repeated hypotheses once in `## Common Result Context`; do not repeat
+  them result by result. Typical context includes $D<0$ or $D>0$, parameter
+  domains, gcd branches, positivity, integrality, rooting conventions, and
+  definitions used throughout the file. Any exception must be stated beside
+  the affected result.
+- Every named result has a stable result code, and every reusable displayed
+  statement carries a matching `\tag{CODE}` or source-preserving subtag. Tags
+  are part of the import interface: state packets should be able to select the
+  common context and tagged statements without copying surrounding narrative.
 - A result or named subresult whose principal content is an inequality,
   asymptotic estimate, threshold, cardinality limit, finite horizon, or
   exhaustive numerical bound must be introduced by the literal label
@@ -137,6 +151,15 @@ The governing test is independent checkability, not length.
   the supported obligation or bound, its exact domain, and links to the durable
   certificate/report. Exclude run history, exploratory discussion, census
   narration, tables, and raw counts from the results file.
+- Expository or interpretive commentary is omitted by default. When discussion
+  is theory-critical—for example, to prevent a known false implication or
+  delimit a reusable interface—place the minimum necessary text in a literal
+  `**Discussion.**` block. Unlabeled discussion is not permitted inside a
+  named result.
+
+These layout and labeling requirements apply prospectively to new results and
+to results materially revised after adoption. Do not perform retroactive
+results-file rewrites solely for conformance.
 
 A results file is therefore more complete than proof-derivation notes and less
 procedurally formal than a numbered proof file. Work files preserve discovery
