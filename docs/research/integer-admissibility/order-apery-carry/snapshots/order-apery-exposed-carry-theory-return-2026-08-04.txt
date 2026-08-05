@@ -1,0 +1,1389 @@
+# Outcome of this round
+
+This round changes the exposed-carry strategy materially.
+
+The exact-carry branch is **not** fundamentally a principal- or two-corner problem. A carry between two decoded positive rungs must have order complexity growing at least logarithmically with the row. In particular:
+
+[
+\boxed{\text{principal exact carries are impossible on every cycle-facing positive row,}}
+]
+
+and more generally,
+
+[
+\boxed{\text{no uniformly bounded-corner exact carry can connect decoded positive rungs.}}
+]
+
+This holds on both coprime and noncoprime rows. Consequently, the previously proposed next target—classifying two-corner primitive exact carries—should be retired as a closure front. Two-corner filters can still matter as **nonneutral first-crossing near misses**, but not as actual full-(D) descents at cycle scale.
+
+I also obtain:
+
+* an all-row integral zero-gap corridor, substantially simplifying the carry geometry;
+* a parity-forced first cell on one of the two low rungs;
+* exact disjointness if both low-rung candidates decode;
+* a canonical noncoprime decomposition into a repeated reduced core plus a positive integral transverse cofactor defect;
+* an orbit-level strengthening of pure-seam exclusion.
+
+Full ER/MCC closure does not yet result. The OAC layer remains an active results layer whose proved spine ends at the conditional ER/MCC criterion.  
+
+---
+
+# I. An all-row positive-state and zero-gap theorem
+
+The cyclic transfer identity is
+
+[
+D\eta_t=\operatorname{Char}_{a,t}(\mathbf v),
+\qquad
+\mathbf v_t=2^{H-L_t},
+]
+
+and, for an integer-admissible positive profile,
+
+[
+x_t:=2^{L_t-H}\eta_t
+]
+
+is the positive odd state at temporal phase (t). These identities do not require coprimality. 
+
+Put
+
+[
+r_{n,u}:=2^{\varepsilon_{n,u}/u}>1.
+]
+
+## Theorem 1 — all-row state envelope
+
+For every positive legal profile with positive rational repayment,
+
+[
+\boxed{
+\eta_t
+\le
+\frac{2^{H+1}}
+{3\bigl(r_{n,u}-1\bigr)}
+}
+\tag{1}
+]
+
+and consequently
+
+[
+\boxed{
+x_t
+\le
+\frac{2^{L_t+1}}
+{3\bigl(r_{n,u}-1\bigr)}.
+}
+\tag{2}
+]
+
+### Proof
+
+For
+
+[
+A_{t,j}
+:=
+j+\sum_{i=0}^{j-1}a_{t+i},
+]
+
+the balance of the cyclic mechanical word gives
+
+[
+\sum_{i=0}^{j-1}a_{t+i}
+\le
+\left\lceil\frac{jz}{u}\right\rceil,
+]
+
+and therefore
+
+[
+A_{t,j}
+\le
+\left\lceil\frac{jn}{u}\right\rceil
+<
+\frac{jn}{u}+1.
+]
+
+Since (v_{t+j}\le2^H),
+
+[
+\begin{aligned}
+D\eta_t
+&=
+\sum_{j=0}^{u-1}
+2^{A_{t,j}}3^{u-1-j}v_{t+j}\
+&\le
+2^{H+1}3^{u-1}
+\sum_{j=0}^{u-1}
+\left(\frac{2^{n/u}}3\right)^j\
+&=
+2^{H+1}3^{u-1}
+\frac{r_{n,u}^{,u}-1}{r_{n,u}-1}.
+\end{aligned}
+]
+
+But
+
+[
+3^{u-1}\bigl(r_{n,u}^{,u}-1\bigr)
+=================================
+
+# 3^{u-1}\left(\frac{2^n}{3^u}-1\right)
+
+\frac D3.
+]
+
+Division by (D) proves (1); multiplying by (2^{L_t-H}) proves (2).
+
+The only ingredients are the cyclic character and mechanical balance. The legal definitions and strict increase of the one-position exponents are already part of the common fixed-clock setting. 
+
+---
+
+## Theorem 2 — integral zero-gap corridor
+
+Suppose the profile is integer-admissible and
+
+[
+g_s=g_{s+1}=\cdots=g_{s+\ell-1}=0
+]
+
+on a nonwrapping interval. Define
+
+[
+\boxed{
+\Gamma_{\mathrm{zg}}(n,u)
+:=
+\log_2\left(
+1+
+\frac{2}
+{3\bigl(2^{\varepsilon_{n,u}/u}-1\bigr)}
+\right).
+}
+\tag{3}
+]
+
+Then
+
+[
+\boxed{
+\ell\le L_s+\Gamma_{\mathrm{zg}}(n,u).
+}
+\tag{4}
+]
+
+### Proof
+
+On a zero-gap interval,
+
+[
+2x_{t+1}=3x_t+1.
+]
+
+Iteration gives
+
+[
+x_{s+\ell}+1
+============
+
+\frac{3^\ell}{2^\ell}(x_s+1).
+]
+
+Both endpoint states are integers, hence
+
+[
+2^\ell\mid x_s+1
+\quad\Longrightarrow\quad
+2^\ell\le x_s+1.
+]
+
+Using (2),
+
+[
+x_s+1
+\le
+\frac{2^{L_s+1}}{3(r_{n,u}-1)}+1
+\le
+2^{L_s}
+\left(
+1+\frac{2}{3(r_{n,u}-1)}
+\right),
+]
+
+which gives (4).
+
+This is the point at which integrality, rather than merely positive rational repayment, enters.
+
+## Polynomial-size form
+
+Write
+
+[
+q:=\frac D{2^n}=1-2^{-\varepsilon_{n,u}}.
+]
+
+Since
+
+[
+q\le u\bigl(2^{\varepsilon_{n,u}/u}-1\bigr),
+]
+
+the imported determinant estimate implies
+
+[
+2^{\varepsilon_{n,u}/u}-1
+
+>
+
+10^{-3}u^{-1}n^{-13.3}.
+]
+
+Therefore
+
+[
+\boxed{
+\Gamma_{\mathrm{zg}}(n,u)
+<
+\log_2\left(
+1+\frac{2000}{3}n^{14.3}
+\right)
+=======
+
+O(\log n).
+}
+\tag{5}
+]
+
+The determinant estimate used here is exactly CC-R11. 
+
+This theorem is broader and conceptually simpler than a cap-specific zero-run estimate: **an integral Collatz state cannot traverse a long zero-gap corridor unless it enters with proportionately large bridge height.**
+
+---
+
+# II. Exact determinant carries are necessarily nonlocal
+
+Let (L) and (M) be two distinct decoded positive full-zero profiles on the same row, lying on rungs (j_L) and (j_M). Put
+
+[
+\Delta_{\mathrm{lev}}
+:=
+|j_L-j_M|\ge1.
+]
+
+Their phase-zero integer states differ by
+
+[
+|x_0(L)-x_0(M)|
+===============
+
+4\Delta_{\mathrm{lev}}.
+\tag{6}
+]
+
+Let (p) and (q) be the first and last temporal phases at which their one-position exponent lists differ. The common mixed-radix contact theorem gives
+
+[
+\boxed{
+\nu_2(\Delta_{\mathrm{lev}})
+============================
+
+p+U_p-\max{L_p,M_p}-2,
+}
+\tag{7}
+]
+
+after orienting the profile with greater height at (p) as the upper one, and
+
+[
+\boxed{
+\nu_3(\Delta_{\mathrm{lev}})
+\ge u-q-1.
+}
+\tag{8}
+]
+
+These are the exact front and rear contacts already represented by OAC-R3. 
+
+Write
+
+[
+\alpha:=\nu_2(\Delta_{\mathrm{lev}}),
+\qquad
+\beta:=\nu_3(\Delta_{\mathrm{lev}}).
+]
+
+Since (L_p\le U_p),
+
+[
+p\le\alpha+2.
+\tag{9}
+]
+
+Moreover, the lower of the two profiles at (p) has height at most (\alpha). Indeed, (U_p\le p-1) and the two heights differ by at least one, so (7) gives
+
+[
+\min{L_p,M_p}\le\alpha.
+\tag{10}
+]
+
+---
+
+## Theorem 3 — principal exact-carry obstruction
+
+Suppose (M<L) and the neutral filter
+
+[
+F=I(L)\setminus I(M)
+]
+
+is principal. If
+
+[
+S_+(F)=\Delta_{\mathrm{lev}}D,
+]
+
+then
+
+[
+\boxed{
+u
+\le
+2\nu_2(\Delta_{\mathrm{lev}})
++
+\nu_3(\Delta_{\mathrm{lev}})
++
+\Gamma_{\mathrm{zg}}(n,u)
++3.
+}
+\tag{11}
+]
+
+### Proof
+
+Let (R=L-M). The temporal filter-generator formula implies that, when (F) has one corner,
+
+1. the support of (R) is one interval ([p,q]);
+2. the lower profile satisfies
+   [
+   g_t^M=0
+   \qquad(p\le t<q).
+   ]
+
+This is the one-generator specialization of the exact filter-generator criterion. 
+
+By (10), (M_p\le\alpha). The zero-gap theorem therefore gives
+
+[
+q-p\le\alpha+\Gamma_{\mathrm{zg}}.
+]
+
+Together with (p\le\alpha+2) and (q\ge u-\beta-1),
+
+[
+u-\beta-1
+\le
+q
+\le
+2\alpha+\Gamma_{\mathrm{zg}}+2,
+]
+
+which is (11).
+
+---
+
+## Cycle-facing consequence
+
+Every decoded rung satisfies
+
+[
+x_0=X_\star-4j>0,
+]
+
+so
+
+[
+j<\frac14m_{\mathrm{mech}}(n,u).
+]
+
+Using IA-R7.1 and CC-R11,
+
+[
+\boxed{
+j
+<
+\frac{250}{3}u,n^{13.3}
+<
+\frac{250}{3}n^{14.3}.
+}
+\tag{12}
+]
+
+Hence
+
+[
+\alpha,\beta=O(\log n),
+]
+
+and (5) makes the entire right side of (11) (O(\log n)). But on the hypothetical nontrivial positive-cycle domain,
+
+[
+u>1.375\times10^{11}.
+]
+
+The cycle-scale floor is the imported IA-R9.0 result. 
+
+Therefore:
+
+[
+\boxed{
+\begin{gathered}
+\text{No cycle-facing positive row, coprime or noncoprime,}\
+\text{admits a principal exact determinant carry.}
+\end{gathered}
+}
+\tag{13}
+]
+
+This removes all principal exact carries, not only skips prime to (6).
+
+---
+
+# III. Every decoded exact carry has growing corner rank
+
+The preceding argument extends beyond comparability and beyond one corner.
+
+For two decoded profiles (L,M), put
+
+[
+K:=L\wedge M
+]
+
+and define the **exchange-corner rank**
+
+[
+\boxed{
+r_\triangle(L,M)
+:=
+\operatorname{fgen}*{L}(K)
++
+\operatorname{fgen}*{M}(K).
+}
+\tag{14}
+]
+
+If (M<L), this reduces to the ordinary corner number of the removed filter.
+
+Each exchange corner starts a maximal fixed-sign **carry excursion**: an interval on which one profile lies above the other and the lower profile has zero gaps. The filter-generator formula gives this decomposition exactly.
+
+Let
+
+[
+c_1<c_2<\cdots<c_{r_\triangle}
+]
+
+be the excursion starts.
+
+## 1. Excursion length
+
+An excursion starting at (c) has lower-profile height at most (U_c<c). Hence Theorem 2 gives
+
+[
+\boxed{
+\text{excursion endpoint}<2c+\Gamma_{\mathrm{zg}}.
+}
+\tag{15}
+]
+
+## 2. Common-block length
+
+Between two excursions, the profiles may agree for a temporal interval ([a,b]). On that interval they apply the same parity block. If (N_{a,b}) is its physical length and
+
+[
+\delta_a:=x_a(M)-x_a(L),
+]
+
+then
+
+[
+\delta_b
+========
+
+\frac{3^{b-a}}{2^{N_{a,b}}}\delta_a.
+]
+
+Both state differences are integers, so
+
+[
+2^{N_{a,b}}\mid\delta_a.
+]
+
+The rooted state difference is (4\Delta_{\mathrm{lev}}). Comparing the two prefix affine numerators gives the elementary bound
+
+[
+|\delta_a|
+<
+\bigl(4\Delta_{\mathrm{lev}}+1\bigr)3^a.
+]
+
+Therefore
+
+[
+\boxed{
+b-a
+\le N_{a,b}
+<
+\log_2\bigl(4\Delta_{\mathrm{lev}}+1\bigr)
++a\log_2 3.
+}
+\tag{16}
+]
+
+If (\delta_a=0), determinism of the Collatz map would make the entire two cycles coincide, so the nonzero difference needed here is automatic.
+
+## 3. Excursion recurrence
+
+Put
+
+[
+A_\star:=2(1+\log_2 3)
+\tag{17}
+]
+
+and
+
+[
+B_\star
+:=
+(1+\log_2 3)
+\bigl(\Gamma_{\mathrm{zg}}+1\bigr)
++
+\log_2\bigl(4\Delta_{\mathrm{lev}}+1\bigr)
++1.
+\tag{18}
+]
+
+Combining (15) and (16) gives the safe recurrence
+
+[
+\boxed{
+c_{i+1}\le A_\star c_i+B_\star.
+}
+\tag{19}
+]
+
+The first contact satisfies
+
+[
+c_1\le\alpha+2,
+]
+
+while the last excursion must reach
+
+[
+q\ge u-\beta-1.
+]
+
+Consequently:
+
+[
+\boxed{
+\begin{aligned}
+u-\beta-1
+<
+2\Bigg[
+&A_\star^{,r_\triangle-1}(\alpha+2)\
+&+
+\frac{A_\star^{,r_\triangle-1}-1}
+{A_\star-1}B_\star
+\Bigg]
++\Gamma_{\mathrm{zg}}.
+\end{aligned}
+}
+\tag{20}
+]
+
+The only audit-sensitive details here are harmless endpoint conventions for adjacent excursions; changing them alters only the displayed additive constants.
+
+## Corollary — exact carries have logarithmic corner complexity
+
+Using (5), (12), and (u<n<2u), equation (20) gives
+
+[
+\boxed{
+r_\triangle(L,M)
+\ge
+\log_{,2(1+\log_2 3)}
+\left(\frac{u}{\log u}\right)
+-O(1).
+}
+\tag{21}
+]
+
+Thus:
+
+[
+\boxed{
+\text{No fixed-corner decoded-rung exchange exists along a hypothetical positive-cycle sequence.}
+}
+\tag{22}
+]
+
+For a comparable exact carry,
+
+[
+r_\triangle=\operatorname{corn}(F),
+]
+
+so every actual MCC descent has an unbounded number of filter corners.
+
+At the currently imported cycle floor, the crude explicit version already demands at least twelve exchange corners. That number is only calibration; the structural result is the divergence in (21).
+
+### Important scope boundary
+
+The earlier neutral-skip replay does not conflict with (21). Its (1{,}301) records were neutral comparable bridge pairs, but their endpoints were not asserted to be decoded full-zero profiles. Integrality of the endpoint states is exactly what turns a zero-gap interval into the divisibility statement (2^\ell\mid x_s+1).
+
+---
+
+# IV. The low-rung ER problem collapses further
+
+Use the reconciled bottom-spectrum notation
+
+[
+\tau_k:=\left\lceil\frac{ku}{z}\right\rceil,
+\qquad
+\beta_k:=(k,u-\tau_k),
+\tag{23}
+]
+
+[
+\boxed{
+\vartheta_k
+:=
+\kappa(\beta_k)
+===============
+
+2^{k+\tau_k-3}3^{u-\tau_k-1},
+}
+\tag{24}
+]
+
+and
+
+[
+r_k:=z\tau_k-ku,
+\qquad
+0\le r_k<z.
+\tag{25}
+]
+
+If
+
+[
+\vartheta_{[1]}<\vartheta_{[2]}<\cdots
+]
+
+is the increasing rearrangement, the exact local variational result is
+
+[
+\boxed{
+\widetilde{\mathcal E}^{\mathrm S}_b(n,u)
+=========================================
+
+\sum_{i=1}^{b}\vartheta_{[i]}.
+}
+\tag{26}
+]
+
+The unconstrained bottom variational problem is therefore solved; ER must use the exact rung residue and decoder.
+
+---
+
+## Theorem 4 — parity-forced first cell
+
+Let (I) be a nonzero decoded legal profile with normalized mass (S_+(I)). If
+
+[
+S_+(I)\equiv1\pmod2,
+]
+
+then its first occupied temporal phase and height are
+
+[
+\boxed{
+p=2,
+\qquad
+L_2=1.
+}
+\tag{27}
+]
+
+Equivalently, the ideal contains the canonical ambient bottom cell
+
+[
+\boxed{
+\beta_1=(1,u-2),
+\qquad
+\vartheta_1=3^{u-3}.
+}
+\tag{28}
+]
+
+### Proof
+
+The normalized loss expansion is
+
+[
+S_+(I(L))
+=========
+
+\sum_{t:L_t>0}
+2^{t+U_t-L_t-2}
+(2^{L_t}-1)3^{u-t-1}.
+]
+
+If the sum is odd, its first term must have dyadic exponent zero:
+
+[
+p+U_p-L_p-2=0.
+]
+
+Legality gives (L_p\le U_p), hence (p\le2). Phase (1) cannot be occupied because (U_1=0), so (p=2). Since (U_2=1), one obtains (L_2=1).
+
+---
+
+## Low-rung parity split
+
+Since (D) is odd, exactly one of
+
+[
+G,\qquad G+D
+]
+
+is odd. Thus, conditional on decoding, exactly one of the ground and rung-one arithmetic targets is forced to begin at (\beta_1).
+
+For a cycle-facing ground profile,
+
+[
+\boxed{
+G>\vartheta_1
+}
+\tag{29}
+]
+
+because the profile has more than one cell.
+
+For a cycle-facing no-wrap rung-one profile, every bottom weight is strictly greater than (G), so if it is the odd candidate,
+
+[
+\boxed{
+G<\vartheta_1.
+}
+\tag{30}
+]
+
+The all-row no-wrap reduction and its bottom-weight inequality are established in OAC-R4.  
+
+Thus the parity of (G) selects one side of the same canonical threshold (3^{u-3}).
+
+---
+
+## Theorem 5 — simultaneous low-rung decodings are disjoint
+
+Suppose both
+
+* the ground ideal (I_0), and
+* a no-wrap rung-one ideal (I_1)
+
+decode on the same cycle-facing row.
+
+Then
+
+[
+\boxed{
+I_0\cap I_1=\varnothing,
+\qquad
+L_0\wedge L_1=0.
+}
+\tag{31}
+]
+
+### Proof
+
+Every bottom cell of (I_0) has weight below (G), because (S_+(I_0)=G) and the cycle-facing ideal is not a singleton.
+
+Every bottom cell of (I_1) has weight above (G), by no-wrap:
+
+[
+S_+(I_1)-\kappa(m)<D
+\quad\Longrightarrow\quad
+\kappa(m)>G.
+]
+
+Therefore the two ideals have no common ambient minimal cell.
+
+Any nonempty intersection of two order ideals contains an ambient minimal cell. Hence their intersection is empty.
+
+---
+
+## Consequence for ER
+
+The low-rung problem now divides naturally.
+
+### Isolated low-rung atom
+
+Only one of (I_0,I_1) decodes. This requires direct one-sided decoder exclusion.
+
+### Paired low-rung atoms
+
+Both decode. Then they form a disjoint signed unit exchange:
+
+[
+S_+(I_1)-S_+(I_0)=D,
+\qquad
+I_0\cap I_1=\varnothing.
+]
+
+Its exchange-corner rank is exactly
+
+[
+r_\triangle(I_0,I_1)
+====================
+
+b_{\min}(I_0)+b_{\min}(I_1).
+\tag{32}
+]
+
+On the coprime cycle-facing branch, each summand is already at least (934). More importantly, the paired low-rung problem has moved completely into the **collective high-corner exchange** regime.
+
+This removes a conceptual duplication: paired ER is not a separate low-mass mystery; it is the extremal instance of the same nonlocal exchange obstruction appearing in MCC.
+
+---
+
+# V. A sharper noncoprime decomposition
+
+Let
+
+[
+(u,z)=d(u_0,z_0),
+\qquad
+\mathsf U=2^{n_0},
+\qquad
+\mathsf V=3^{u_0}.
+]
+
+The OAC scalar model retains full sheet labels; it does not identify the noncoprime row with its reduced row.  
+
+## 1. Exact factorization of the ambient bottom spectrum
+
+Write
+
+[
+k=sz_0+r.
+]
+
+For
+
+[
+0\le s<d,
+\qquad
+1\le r<z_0,
+]
+
+one has
+
+[
+\tau_{sz_0+r}
+=============
+
+su_0+\tau_r^{(0)}
+]
+
+and therefore
+
+[
+\boxed{
+\vartheta_{sz_0+r}^{(d)}
+========================
+
+\mathsf U^s
+\mathsf V^{d-s-1}
+\vartheta_r^{(0)}.
+}
+\tag{33}
+]
+
+At a seam index (k=sz_0), (1\le s<d),
+
+[
+\boxed{
+\vartheta_{sz_0}
+================
+
+\frac{\mathsf U^s\mathsf V^{d-s}}{24}.
+}
+\tag{34}
+]
+
+Thus the full ambient bottom spectrum consists of
+
+[
+\boxed{
+d\text{ geometrically scaled copies of the reduced interior spectrum}
++
+(d-1)\text{ seam points}.
+}
+\tag{35}
+]
+
+The count is exact:
+
+[
+d(z_0-1)+(d-1)=z-1.
+]
+
+Moreover,
+
+[
+r_k=0
+\iff
+k=sz_0.
+]
+
+So the seam is not an unrelated second geometry: it is precisely the zero-boundary-remainder part of the same Christoffel spectrum.
+
+---
+
+## 2. Proper sheet-orbit exclusion
+
+Fix a reduced interior cell type (y). Its (d) sheet weights are
+
+[
+\kappa_s(y)
+===========
+
+\mathsf U^s\mathsf V^{d-s-1}\kappa_0(y),
+\qquad
+0\le s<d.
+\tag{36}
+]
+
+Their complete orbit sum is
+
+[
+\sum_{s=0}^{d-1}\kappa_s(y)
+===========================
+
+D_{\mathrm{cof}}\kappa_0(y).
+\tag{37}
+]
+
+For any nonempty proper subset (E\subsetneq{0,\ldots,d-1}),
+
+[
+0<
+\sum_{s\in E}
+\mathsf U^s\mathsf V^{d-s-1}
+<
+D_{\mathrm{cof}}.
+]
+
+Since
+
+[
+\gcd(D_{\mathrm{cof}},6)=1
+]
+
+and (\kappa_0(y)) is a (2,3)-unit,
+
+[
+\boxed{
+D_{\mathrm{cof}}
+\nmid
+\sum_{s\in E}\kappa_s(y).
+}
+\tag{38}
+]
+
+Hence:
+
+[
+\boxed{
+\text{No single partially occupied sheet orbit can carry cofactor closure.}
+}
+\tag{39}
+]
+
+This is the interior analogue of pure-seam exclusion. The existing seam theorem proves that no nonempty seam-only subset is full-(D) neutral. 
+
+Therefore every genuinely new noncoprime decoding requires a coupled cancellation among at least two distinct reduced orbit types, or among an interior orbit type and seam data.
+
+That is a substantial narrowing of “mixed seam–interior cancellation.”
+
+---
+
+## 3. Canonical repeated core and transverse defect
+
+Define the pointwise minimum reduced layer
+
+[
+H_r^{\min}
+:=
+\min_{0\le s<d}L_{su_0+r},
+\qquad
+0\le r<u_0.
+\tag{40}
+]
+
+The sorted-layer theorem makes (H^{\min}) a legal reduced-row profile. Repeating it through all (d) sheets gives a legal full-row profile (L^{\mathrm{rep}}\le L). The legality of the sorted reduced layers is part of SDN-R5. 
+
+Its mass is
+
+[
+S_+\bigl(I(L^{\mathrm{rep}})\bigr)
+==================================
+
+D_{\mathrm{cof}}
+S_+^{(0)}\bigl(I(H^{\min})\bigr).
+\tag{41}
+]
+
+For a full-zero profile on rung (j),
+
+[
+S_+(I(L))
+=========
+
+D_{\mathrm{cof}}
+\left(
+G_0^{\mathrm{red}}+jD_{\mathrm{red}}
+\right).
+]
+
+Consequently, the transverse residual filter
+
+[
+F_{\mathrm{tr}}
+:=
+I(L)\setminus I(L^{\mathrm{rep}})
+]
+
+has mass
+
+[
+\boxed{
+S_+(F_{\mathrm{tr}})
+====================
+
+D_{\mathrm{cof}},\Xi(L)
+}
+\tag{42}
+]
+
+for a uniquely defined integer
+
+[
+\boxed{
+\Xi(L)
+======
+
+G_0^{\mathrm{red}}
++jD_{\mathrm{red}}
+------------------
+
+S_+^{(0)}\bigl(I(H^{\min})\bigr)
+\in\mathbb Z_{\ge0}.
+}
+\tag{43}
+]
+
+Moreover,
+
+[
+\boxed{
+\Xi(L)=0
+\iff
+L\text{ is one-sheet repeated}.
+}
+\tag{44}
+]
+
+Thus every least-period noncoprime survivor has
+
+[
+\Xi(L)\ge1.
+]
+
+This gives a clean conceptual form of new decoding:
+
+[
+\boxed{
+\text{noncoprime novelty}
+=========================
+
+\text{a legal reduced repeated core}
++
+\text{a positive integral transverse cofactor defect } \Xi.
+}
+\tag{45}
+]
+
+The full-(D) condition on the transverse filter is now simply
+
+[
+D_{\mathrm{red}}\mid\Xi(L).
+\tag{46}
+]
+
+If that occurs, the repeated core is itself a full-zero child.
+
+### Low-rung consequences
+
+For a nonrepeated ground profile,
+
+[
+\boxed{
+1\le\Xi(L)\le G_0^{\mathrm{red}}<D_{\mathrm{red}}.
+}
+\tag{47}
+]
+
+Thus its transverse filter is necessarily a strict cofactor-only near miss.
+
+For a no-wrap rung-one profile with nonempty repeated core,
+
+[
+\boxed{
+1\le\Xi(L)<D_{\mathrm{red}}.
+}
+\tag{48}
+]
+
+If the repeated core is empty, then all of the profile is transverse and
+
+[
+\boxed{
+\Xi(L)=G_0^{\mathrm{red}}+D_{\mathrm{red}}.
+}
+\tag{49}
+]
+
+So the noncoprime low-rung branch has only two forms:
+
+1. a reduced legal core plus a transverse residue strictly between (0) and (D_{\mathrm{red}});
+2. a core-free, wholly symmetry-breaking rung-one object.
+
+The existing oscillation theorem supplies a macroscopic cost for every nonconstant sheet configuration, while proper repetition reduces to a shorter word. 
+
+---
+
+# VI. The revised fracture lines
+
+The current boundary is cleaner than the previous ER/MCC split alone.
+
+| Branch                        | What is now proved                                                           | Exact remaining issue                                                |
+| ----------------------------- | ---------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| Principal exact carry         | Impossible on all cycle-facing positive gcd branches                         | Closed                                                               |
+| Fixed-corner exact carry      | Impossible asymptotically; corner rank must grow as (\Omega(\log(u/\log u))) | Closed as a uniform closure mechanism                                |
+| Bounded-corner first crossing | It cannot be an exact carry at cycle scale                                   | Directly exclude its positive overshoot (S_+(F)-mD)                  |
+| High-corner first crossing    | Overshoot satisfies (0<e<mD/(r-1))                                           | Collective legal exchange or stability theorem                       |
+| Isolated ground/rung-one atom | One deterministic decoder; parity pins one candidate to (\beta_1)            | One-sided bottom-spectrum decoder exclusion                          |
+| Paired ground/rung-one atoms  | Ideals are disjoint and form a high-corner signed unit exchange              | Fold into collective exchange theory                                 |
+| Noncoprime low rung           | Canonical repeated core plus integral transverse defect (\Xi)                | Exclude (0<\Xi<D_{\mathrm{red}}), or exclude core-free rung one      |
+| Noncoprime exposed branch     | Same longitudinal high-corner geometry as coprime                            | Show transverse orbit coupling cannot obstruct collective completion |
+
+The central strategic adaptation is therefore:
+
+[
+\boxed{
+\text{exact carries are intrinsically collective;}
+}
+]
+
+the local/bounded-corner problem is instead a **near-miss exclusion problem**.
+
+---
+
+# VII. The most economical closure targets now
+
+## 1. Isolated low-rung decoder rigidity
+
+It is enough to exclude a decoded profile whose bottom spectrum lies wholly on the required side of (G):
+
+[
+I_0:
+\quad
+\operatorname{Min}(I_0)
+\subseteq
+{\vartheta_k<G},
+\tag{50}
+]
+
+[
+I_1\text{ no-wrap}:
+\quad
+\operatorname{Min}(I_1)
+\subseteq
+{\vartheta_k>G}.
+\tag{51}
+]
+
+Parity forces one candidate to contain (\beta_1), with threshold
+
+[
+\vartheta_1=3^{u-3}.
+]
+
+The desired theorem should couple:
+
+* the exact (2)-adic decoder order;
+* the Christoffel energy order (\vartheta_k);
+* the exact primitive residue (G).
+
+The unconstrained variational minimum is no longer the missing ingredient.
+
+## 2. Near-miss rigidity
+
+Let (F) be inclusion-minimal above (mD), and write
+
+[
+S_+(F)=mD+e,
+\qquad
+e>0.
+]
+
+For (r=\operatorname{corn}(F)\ge2),
+
+[
+0<e<\frac{mD}{r-1}.
+\tag{52}
+]
+
+The correct bounded-corner theorem is now:
+
+> A bounded-corner first-crossing core with positive overshoot cannot be contained in a decoded order-Apéry atom.
+
+This is a direct arithmetic theorem about the rational child, not a search for an exact sparse carry.
+
+## 3. Collective exchange
+
+For large (r), the first-crossing overshoot is small relative to (mD). The natural theorem is:
+
+> A high-corner first-crossing core admits a legal corner exchange that strictly decreases the positive carry defect (e), unless the parent decoder is directly inconsistent.
+
+Iteration would terminate either at
+
+[
+e=0
+]
+
+or at an excluded locked boundary.
+
+This is now the genuine MCC theorem. It must be collective because Theorem 3–Theorem 4 rule out local exact completion.
+
+## 4. Transverse defect rigidity
+
+On a noncoprime row, the longitudinal theorem should be supplemented by:
+
+> A least-period low-rung profile cannot realize a positive transverse defect (0<\Xi<D_{\mathrm{red}}) using coupled partial sheet orbits.
+
+For the exposed branch, one needs only prove that the transverse orbit braid is compatible with the common high-corner exchange, or else produces the existing oscillation contradiction.
+
+---
+
+# VIII. Recommended repository audit and bounded probe
+
+The proof audit should precede any larger computation.
+
+```text
+A. Promote the all-row state envelope
+   eta_t <= 2^(H+1) / [3(2^(epsilon/u)-1)]
+   and the integral zero-gap corridor
+   ell <= L_s + Gamma_zg(n,u).
+
+B. Promote exact-carry nonlocality
+   1. principal inequality:
+      u <= 2 nu_2(Delta_lev) + nu_3(Delta_lev)
+           + Gamma_zg + 3;
+   2. exchange-excursion recurrence;
+   3. r_triangle = Omega(log(u/log u)).
+
+C. Promote low-rung parity and separation
+   1. odd S_+ forces (t,h)=(2,1);
+   2. exactly one of G and G+D is odd;
+   3. simultaneous decoded ground/no-wrap-rung-one ideals
+      have zero meet.
+
+D. Promote the sheet-orbit decomposition
+   1. factorization of vartheta_{s z_0+r};
+   2. no proper single-orbit cofactor cancellation;
+   3. canonical repeated core H^min;
+   4. transverse defect Xi(L).
+```
+
+A small data probe should target only the new unresolved interface:
+
+```text
+For existing modest OAC panels, enumerate inclusion-minimal
+first-crossing filters F with
+
+    mD <= S_+(F) < (m+1)D
+
+for the attainable m.
+
+Record:
+    corner count r,
+    overshoot e = S_+(F)-mD,
+    principal/nonprincipal,
+    carry-excursion starts and lengths,
+    all legal one-corner boundary exchanges,
+    minimum resulting positive defect,
+    whether the core is exchange-locked.
+
+For noncoprime records also record:
+    H^min,
+    Xi(L),
+    number of partially occupied reduced cell orbits,
+    seam participation,
+    whether any one orbit accounts for the cofactor residue.
+```
+
+The purpose would not be another neutral-filter census. It would test whether locked near misses are:
+
+* genuinely sparse arithmetic exceptions;
+* or merely local minima that always admit a defect-decreasing corner exchange.
+
+---
+
+# Final orientation
+
+The strongest new conclusion is the nonlocality theorem:
+
+[
+\boxed{
+\text{a full-}D\text{ descent between decoded positive rungs cannot have bounded corner complexity.}
+}
+]
+
+This changes the closure program.
+
+The remaining obstruction is no longer:
+
+[
+\text{find a sparse exact carry}.
+]
+
+It is:
+
+[
+\boxed{
+\begin{aligned}
+&\text{exclude isolated one-sided low-rung decoders};\
+&\text{exclude bounded-corner nonintegral near misses};\
+&\text{complete high-corner carries by collective exchange};\
+&\text{exclude a positive transverse defect on noncoprime sheets}.
+\end{aligned}
+}
+]
+
+Coprime and noncoprime exposed theory now share the same longitudinal high-corner obstruction. Noncoprimality contributes one sharply isolated extra variable, (\Xi(L)), measuring the positive cofactor-scaled cost of new sheet decoding. This is a substantially narrower and more uniform closure edge than the earlier principal/two-corner/primitive-carry framing.

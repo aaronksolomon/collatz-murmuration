@@ -298,3 +298,168 @@ The audit confirms that the received second-minimum formula is not established.
 It lacks a complete forced-boundary-support and legal-cover classification;
 moreover, an unconditional next-distinct-value assertion fails on the
 one-cell row $(n,u,z)=(5,3,2)$. It remains an unpromoted audit target.
+
+## Entry 11: Exposed-Carry Return Audited and Selectively Promoted
+
+**Status: completed 2026-08-04; promoted `OAC-R7b`--`OAC-R10`, with the
+fixed-corner and transverse extensions retained as unproved proposals.**
+
+The received exposed-carry theory return and the follow-up second-minimum
+confirmation are preserved byte-exactly at
+
+- [`snapshots/order-apery-exposed-carry-theory-return-2026-08-04.txt`](./snapshots/order-apery-exposed-carry-theory-return-2026-08-04.txt),
+  SHA-256 `773e6c884064dfa87ee3702a6b286792a8e5533251b85a0c7a2327789a20bd4d`;
+- [`snapshots/order-apery-second-minimum-confirmation-2026-08-04.txt`](./snapshots/order-apery-second-minimum-confirmation-2026-08-04.txt),
+  SHA-256 `6ca2e0c4c54b22178e50339d6ee1cf6cf5b491c2ca5227084f76751456dfd133`.
+
+The complete claim disposition is
+[`order-apery-exposed-carry-proof-audit-2026-08-04.md`](./order-apery-exposed-carry-proof-audit-2026-08-04.md).
+
+The repaired second-minimum proof is promoted as `OAC-R7b`.  It adds the
+explicit unavailable-move convention, the $m=z-1$ endpoint, and the exhaustive
+bottom-swap/horizontal/vertical cover classification missing from the prior
+schematic statement.
+
+Three further verified pieces are promoted:
+
+1. `OAC-R8` gives the positive integer-state envelope and integral zero-gap
+   corridor, with its `CC-R11` polynomial form;
+2. `OAC-R9` combines that corridor with the existing comparable-rung contacts
+   to exclude principal exact carries at cycle scale on both gcd branches;
+3. `OAC-R10` pins odd normalized mass at the first ambient bottom and proves
+   that simultaneous cycle-facing ground/no-wrap-rung-one decodes are
+   disjoint.
+
+The received fixed-corner exchange recurrence is not promoted.  Its proposed
+excursion partition and intermediate common-block state bound are not yet a
+complete theorem proof.  The noncoprime core/defect section is likewise not
+promoted: its claimed nonempty-core rung-one inequality needs an unproved
+comparison between a legal reduced-core mass and the decoded ground residue.
+The source `$\Xi(L)$` is additionally rejected as OAC notation because the
+central glossary already reserves $\Xi(U,V)$.
+
+The verified change is sufficient to freeze Direction 02 and open active
+[`Direction 03`](./directions/order-apery-carry-directions-03.md): principal
+exact carries are closed, while principal positive overshoots, nonprincipal
+completion, low-rung decoder rigidity, and a separate bounded-corner proof
+audit remain active.
+
+## Entry 12: Comparable Carry and No-Wrap Transverse Repair Accepted
+
+**Status: completed 2026-08-04; promoted `OAC-R11` and `OAC-R12`; the
+incomparable exchange theorem remains open.**
+
+The corrective return is preserved byte-exactly at
+[`snapshots/order-apery-comparable-carry-and-transverse-repair-2026-08-04.txt`](./snapshots/order-apery-comparable-carry-and-transverse-repair-2026-08-04.txt),
+with SHA-256
+`ba5adab047b9c476760e494bf9d0cd614c7e44bf000d718375d4c9398cf63447`.
+
+The return correctly separates the two earlier withheld claims.  On a
+comparable pair $M<L$, the exact filter-generator formula partitions the
+support into lower-profile zero-gap excursions separated by common decoded
+blocks.  The integral common-block state-difference bound completes the
+recurrence and promotes `OAC-R11`: every cycle-facing exact comparable carry
+has at least fourteen filter generators at the imported floor, and no fixed
+rank persists along a hypothetical cycle sequence.  The incomparable meet
+still need not decode, so no exchange theorem is promoted there.
+
+For a noncoprime decoded no-wrap rung-one profile with nonempty repeated
+minimum core, the transverse filter is nonempty and proper.  OAC-R4.1 then
+supplies the strict mass bound missing from the prior audit.  The repaired
+result is promoted as `OAC-R12`, using
+$\operatorname{def}_{\mathrm{tr}}(L)$ rather than the colliding source
+notation `$\Xi(L)$`.  Core-free, exposed, and repeated cases remain outside
+its scope.
+
+## Entry 13: Exact First-Crossing Core Panel Completed
+
+**Status: completed 2026-08-04; exact finite coprime panel only, with no
+theorem promotion.**
+
+The new streaming probe
+[`tools/probe_oac_first_crossing_cores.py`](../../../../tools/probe_oac_first_crossing_cores.py)
+enumerated every inclusion-minimal upper filter of normalized mass at least
+$D$ on every coprime positive row with $3\le u\le10$.  The factual
+multi-run record, raw artifacts, launcher commands, failure provenance, and
+scope boundary are in
+[`working_data/oac_first_crossing_cores_summary_20260804.md`](../../../../working_data/oac_first_crossing_cores_summary_20260804.md).
+
+The exact union has `13` rows and `8,934` nonzero legal profiles.  It records
+`37` inclusion-minimal first crossings, all with positive overshoot; no exact
+normalized-mass-$D$ core occurs.  Their filter-generator histogram is
+$\{1:3,\ 2:3,\ 3:13,\ 4:18\}$, and the largest observed rank is $4$.
+This is bounded finite evidence about the legal first-crossing population,
+not a statement about decoded endpoints or cycle existence.
+
+## Entry 14: Binary-Seam Obstruction And Higher-Skip Reorientation Accepted
+
+**Status: completed 2026-08-04; promoted `OAC-R13`--`OAC-R16` and reconciled
+the active Direction 03 in place.**
+
+The received theory push is preserved byte-exactly at
+[`snapshots/order-apery-higher-skip-theory-return-2026-08-04.txt`](./snapshots/order-apery-higher-skip-theory-return-2026-08-04.txt),
+with SHA-256
+`c746e5fd5b1c394d882747cbca6977cb850ae84aad1586c8823e7c80e6fbb3b7`.
+The claim-by-claim disposition and proof repairs are recorded in
+[`order-apery-binary-seam-proof-audit-2026-08-04.md`](./order-apery-binary-seam-proof-audit-2026-08-04.md).
+
+The verified central theorem is the three-cell binary-seam obstruction.  On
+every cycle-facing nontrivial positive row, the signed minimum-state product
+forces
+
+```math
+\frac12<\frac zu<\frac23.
+```
+
+The binary-exponent layers zero, one, and two therefore consist of one
+strict-interior cell each and form a chain.  A removable filter is
+order-convex, while the sole three-cell footprint that makes
+$S_+(F)-D$ vanish modulo $8$ is the nonconvex word $101$.  Hence
+
+```math
+8\nmid\bigl(S_+(F)-D\bigr),
+```
+
+and every exact carry $S_+(F)=mD$ satisfies
+$m\not\equiv1\pmod8$.  In particular an exact unit carry is impossible on
+both gcd branches.  This promotes `OAC-R13`.
+
+Three downstream packages also survive audit:
+
+1. `OAC-R14` gives the four-state seam transition law, forces adjacent
+   decoded rungs into the incomparable state $h_2=3\to0$, excludes three
+   consecutive decoded rungs, and compresses a complete nested descent to
+   $O((\log n)^2)$ steps under the established polynomial rung window.
+2. `OAC-R15` brackets the missing lower-rung target by the first-crossing
+   child and all of its corner covers, with the discrete budget
+   $(r-1)e+r(r+1)/2\le D$.
+3. `OAC-R16` decomposes any supplied exact higher carry into principal
+   multi-level leaps and nonprincipal one-level defect transitions.
+
+Two scope repairs are material.  The descent compression is stated only for
+a complete nested descent, and the defect walk assumes an exact higher carry
+already exists.  It does not prove that an arbitrary first defect extends to
+one.  Higher-skip promotion or decoder exclusion is therefore the new open
+theorem, not a promoted consequence.
+
+The existing finite panel independently agrees with the seam theorem: none
+of its `37` first-crossing defects is divisible by $8$, no core has footprint
+$101$, and the unique $e=1$ core has footprint $010$.  This replay is a
+finite consistency check, not part of the theorem proof.
+
+The strategy change remains inside active Direction 03.  The former local
+objective $D+e\rightsquigarrow D$ is removed because its endpoint is
+structurally forbidden.  The active exposed branch is now
+
+```math
+\text{strict first defect}
+\longrightarrow
+\text{principal leap or nonprincipal defect walk}
+\longrightarrow
+\text{higher-skip return or decoder exclusion}.
+```
+
+The next bounded computation proposed by the theory return is a
+defect-transition graph above the existing first-crossing cores, followed
+only if useful by a symbolic low-binary automaton for $K=6,8$.  Neither
+computation was launched during this record-and-verify round.

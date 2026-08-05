@@ -1,0 +1,325 @@
+The two statements need different verdicts.
+
+## 1. All-fixed-corner extension
+
+**Withholding the broad exchange theorem was justified.** The received argument did not fully prove that the interval from first to last mixed-radix contact is covered by a controlled number of integral zero-gap excursions and common blocks.
+
+The missing points are substantive:
+
+* For incomparable decoded profiles (L,M), the meet (K=L\wedge M) need not itself be decoded or have integral repayment.
+* Therefore one cannot apply zero-gap divisibility directly to (K).
+* One must partition the sign regions of (L_t-M_t), prove that each region begins at a generator counted by
+  [
+  \operatorname{fgen}*{L}(K)+\operatorname{fgen}*{M}(K),
+  ]
+  handle direct sign changes without an intervening equality phase, and prove that all intervening equality blocks have controlled length.
+* The exact filter-generator formula alone identifies generator starts; it does not itself provide this complete excursion cover. 
+
+So the statement
+
+> “the all-fixed-corner exchange extension remains unpromoted pending a complete excursion-cover proof”
+
+is correct.
+
+### The comparable case needed for MCC can be promoted
+
+There is, however, a clean complete proof when (M<L), which is the actual neutral-filter descent situation.
+
+Let
+
+[
+R_t:=L_t-M_t\ge0,
+\qquad
+r:=\operatorname{fgen}_L(M),
+]
+
+and list the filter-generator phases
+
+[
+c_1<\cdots<c_r.
+]
+
+Put
+
+[
+\chi:=2^{\varepsilon_{n,u}/u}>1,
+\qquad
+\Gamma_{\mathrm{int}}
+:=
+\log_2\left(
+1+\frac{2}{3(\chi-1)}
+\right).
+]
+
+For any decoded positive profile (P), the cyclic-character sum gives
+
+[
+x_t(P)
+<
+\frac{2^{P_t+1}}{3(\chi-1)}.
+\tag{1}
+]
+
+Two elementary interval bounds follow.
+
+### Zero-gap excursion bound
+
+If the lower profile (M) has
+
+[
+g_s^M=\cdots=g_{s+\ell-1}^M=0,
+]
+
+then
+
+[
+2^\ell\bigl(x_{s+\ell}(M)+1\bigr)
+=================================
+
+3^\ell\bigl(x_s(M)+1\bigr).
+]
+
+Thus (2^\ell\mid x_s(M)+1), and (1) gives
+
+[
+\ell\le M_s+\Gamma_{\mathrm{int}}
+\le U_s+\Gamma_{\mathrm{int}}
+<s+\Gamma_{\mathrm{int}}.
+\tag{2}
+]
+
+### Common-block bound
+
+If (L=M) on a temporal block of (\ell) transitions, both profiles use the same affine block there. Writing
+
+[
+\delta_t:=x_t(L)-x_t(M)\ne0,
+]
+
+one has
+
+[
+2^N\delta_{s+\ell}=3^\ell\delta_s,
+]
+
+where (N\ge\ell) is the physical length of the block. Hence
+
+[
+2^N\mid\delta_s.
+]
+
+Because the profiles have the same height at (s), equation (1) gives
+
+[
+\ell\le N
+<
+L_s+\Gamma_{\mathrm{int}}
+<s+\Gamma_{\mathrm{int}}.
+\tag{3}
+]
+
+Now SDP-R18d.4 says that, after a generator (c_i), every continued positive phase of (R) before the next generator has (g_t^M=0). Thus each generator starts one zero-gap excursion. Between successive support components there is one common block. Combining (2) and (3) yields the safe recurrence
+
+[
+\boxed{
+c_{i+1}
+\le
+4c_i+3\Gamma_{\mathrm{int}}+3.
+}
+\tag{4}
+]
+
+If the decoded rungs differ by (h\ge1), put
+
+[
+\alpha:=\nu_2(h),
+\qquad
+\beta:=\nu_3(h).
+]
+
+The mixed-radix contact theorem gives
+
+[
+c_1=p\le\alpha+2,
+\qquad
+q\ge u-\beta-1,
+]
+
+where (p,q) are the first and last differing phases.  The final excursion gives
+
+[
+q\le2c_r+\Gamma_{\mathrm{int}}.
+]
+
+Solving (4), one obtains, for example,
+
+[
+\boxed{
+u
+<
+2\cdot4^{,r-1}
+\bigl(\alpha+\Gamma_{\mathrm{int}}+3\bigr)
++\beta.
+}
+\tag{5}
+]
+
+Because the rung window is polynomial in (n), both (\alpha) and (\beta) are (O(\log n)); the determinant bound also gives (\Gamma_{\mathrm{int}}=O(\log n)).   Therefore
+
+[
+r
+\ge
+\log_4!\left(\frac{u}{O(\log n)}\right).
+]
+
+So the following narrower result is promotable:
+
+[
+\boxed{
+\text{No uniformly fixed-corner exact comparable-rung carry exists
+along a hypothetical positive-cycle sequence.}
+}
+]
+
+The broader incomparable **exchange-corner** theorem should remain withheld until the sign-region cover is written and audited.
+
+---
+
+## 2. Noncoprime transverse rung-one bound
+
+Here the withholding is only partly justified.
+
+If the proposed statement concerned an **arbitrary** noncoprime rung-one profile, withholding is correct. Rung one has total mass below (2D), but this does not imply no-wrap; the OAC file explicitly preserves that distinction. 
+
+But for a **nonrepeated, no-wrap rung-one profile with nonempty repeated core**, the transverse bound does not require an independently established core-mass inequality.
+
+Let
+
+[
+H_r^{\min}
+:=
+\min_{0\le s<d}L_{su_0+r}.
+]
+
+The sorted-layer theorem shows that (H^{\min}) is a legal reduced-row profile.  Repeat it through all sheets:
+
+[
+L^{\mathrm{rep}}_{su_0+r}:=H_r^{\min}.
+]
+
+Then
+
+[
+L^{\mathrm{rep}}\le L,
+]
+
+and its mass factors as
+
+[
+S_+\bigl(I(L^{\mathrm{rep}})\bigr)
+==================================
+
+D_{\mathrm{cof}},
+S_+^{\mathrm{red}}\bigl(I(H^{\min})\bigr).
+\tag{6}
+]
+
+For a full-row rung-one profile,
+
+[
+S_+(I(L))
+=========
+
+D_{\mathrm{cof}}
+\left(G_0^{\mathrm{red}}+D_{\mathrm{red}}\right).
+]
+
+Define
+
+[
+\Xi(L)
+:=
+G_0^{\mathrm{red}}+D_{\mathrm{red}}
+-----------------------------------
+
+S_+^{\mathrm{red}}\bigl(I(H^{\min})\bigr).
+\tag{7}
+]
+
+Then the transverse filter
+
+[
+F_{\mathrm{tr}}
+:=
+I(L)\setminus I(L^{\mathrm{rep}})
+]
+
+has exact mass
+
+[
+S_+(F_{\mathrm{tr}})
+====================
+
+D_{\mathrm{cof}}\Xi(L).
+\tag{8}
+]
+
+Assume:
+
+* (L) is not one-sheet repeated;
+* (H^{\min}\ne0);
+* (I(L)) is no-wrap.
+
+Then (F_{\mathrm{tr}}) is a nonempty **proper** upper filter. OAC-R4.1 says that every proper upper filter of a no-wrap ideal has mass below (D).  Therefore
+
+[
+D_{\mathrm{cof}}\Xi(L)<D
+========================
+
+D_{\mathrm{cof}}D_{\mathrm{red}},
+]
+
+and positivity and integrality give
+
+[
+\boxed{
+1\le\Xi(L)<D_{\mathrm{red}}.
+}
+\tag{9}
+]
+
+Equivalently,
+
+[
+S_+^{\mathrm{red}}\bigl(I(H^{\min})\bigr)
+
+>
+
+G_0^{\mathrm{red}}.
+\tag{10}
+]
+
+Thus the “needed core-mass inequality” is actually a **consequence of no-wrap**, not an additional unproved premise.
+
+The exceptional cases remain exactly:
+
+1. **Core-free rung one:** (H^{\min}=0). Then (F_{\mathrm{tr}}=I(L)) is not proper, so no-wrap does not apply to it, and
+   [
+   \Xi(L)=G_0^{\mathrm{red}}+D_{\mathrm{red}}.
+   ]
+2. **Exposed rung one:** a proper transverse filter may have mass at least (D), so (9) need not hold.
+3. **Repeated profile:** (\Xi(L)=0), and proper-period reduction applies.
+
+## Recommended repository disposition
+
+* Keep the **broad incomparable all-fixed-corner exchange theorem** unpromoted.
+* Promote the **comparable fixed-corner nonlocality theorem**, using the explicit excursion/common-block recurrence above.
+* Promote the transverse statement with the exact title:
+
+> **Noncoprime no-wrap rung-one transverse residue bound.**
+> If a decoded noncoprime rung-one profile is nonrepeated, no-wrap, and has a nonempty repeated minimum core, then
+> [
+> 1\le\Xi(L)<D_{\mathrm{red}}.
+> ]
+
+Do not promote it for arbitrary rung-one profiles.
