@@ -12,7 +12,8 @@ rules. It distills the common positive full-$D$ order-ideal consequences of
 the coprime SDP and noncoprime SDN theorem libraries. Chronology and rejected
 overstatements are recorded in the
 [`work ledger`](./order-apery-carry-work.md) and
-[`proof audit`](./order-apery-unification-proof-audit-2026-08-03.md).
+the proof audits, most recently the
+[`binary-seam/higher-skip audit`](./order-apery-binary-seam-proof-audit-2026-08-04.md).
 
 ## 1. Setting And Notation
 
@@ -688,6 +689,726 @@ for $1\le k\le z-2$. Because $D>1$ and $n/u<2$ give $1<u/z<2$,
 $\tau_{k+1}-\tau_k\in\{1,2\}$.  This gives a closed geometric
 interpretation of the exact variational minimizer.
 
+## OAC-R7b. Exact Second Bottom-Stratum Value
+
+**Status: Proved for every finite positive row in the OAC strip.**
+
+Retain the notation of `OAC-R7`.  Let $K_m$ be the indices of the $m$
+smallest weights, put $T_m:=\{\tau_k:k\in K_m\}$, and let
+$L^{(m)}$ be the unique height-one minimizer supported on $T_m$.  Define
+
+```math
+\widetilde{\mathcal E}^{\mathrm S,(2)}_m(n,u)
+:=
+\min\left\{
+S_+(I):b_{\min}(I)=m, I\ne I(L^{(m)})
+\right\},
+```
+
+when that set is nonempty.  Write an unavailable candidate as $+\infty$.
+The three one-step costs are
+
+```math
+\delta_m^{\mathrm{swap}}
+:=
+\begin{cases}
+\vartheta_{[m+1]}-\vartheta_{[m]},&m<z-1,\\
++\infty,&m=z-1,
+\end{cases}
+```
+
+```math
+\delta_m^{\rightarrow}
+:=
+\min\left\{
+\frac23\vartheta_k:k\in K_m, a_{\tau_k}=0
+\right\},
+\qquad
+\delta_m^{\uparrow}
+:=
+\min\left\{
+\frac12\vartheta_k:k\in K_m, \tau_k-1\in T_m
+\right\}.
+```
+
+If at least one candidate is finite, then
+
+```math
+\boxed{
+\widetilde{\mathcal E}^{\mathrm S,(2)}_m
+-\widetilde{\mathcal E}^{\mathrm S}_m
+=
+\min\left\{
+\delta_m^{\mathrm{swap}},
+\delta_m^{\rightarrow},
+\delta_m^{\uparrow}
+\right\}.}
+\tag{OAC-R7b.1}
+```
+
+If all three candidates are unavailable, the stratum has only its unique
+minimizer and no second value.
+
+**Proof.** An ideal with a different bottom set has mass at least the second
+smallest sum of $m$ distinct ambient-minimum weights.  This replaces the
+largest selected weight by the smallest unselected one, and is realized by
+the corresponding bottom-only ideal.
+
+Now keep the bottom set $T_m$ and let $x$ be minimal in
+$I\setminus I(L^{(m)})$.  Every strict predecessor of $x$ is already in
+$I(L^{(m)})$, so adjoining $x$ alone is legal and gives the least possible
+same-bottom increase.  Since $L^{(m)}$ has only heights zero and one, there
+are exactly two forms.  A new height-one phase $t+1$ is legal without adding
+a bottom exactly when $t\in T_m$ and $a_t=0$; its normalized weight is
+$\kappa(t+1,1)=\tfrac23\vartheta_k$ for $t=\tau_k$.  Raising a selected
+phase $t=\tau_k$ to height two is legal exactly when $t-1\in T_m$; its
+cost is $\kappa(t,2)=\tfrac12\vartheta_k$.  These are the two displayed
+costs, and combining them with the bottom-swap case proves the formula.
+$\square$
+
+**Normalization note.** The statement is in $S_+$ units.  Every displayed
+gap is multiplied by $24$ in $W_+$ units.
+
+## OAC-R8. Integral State Envelope And Zero-Gap Corridor
+
+**Status: Proved for every positive integer-admissible profile in the OAC
+strip; the polynomial form additionally imports `CC-R11`.**
+
+Let $H:=\max_tL_t$, and let $x_t$ denote the positive odd state at temporal
+phase $t$ of the profile.  The cyclic transfer expansion and mechanical
+balance give
+
+```math
+\boxed{
+x_t
+\le
+\frac{2^{L_t+1}}
+{3\left(2^{\varepsilon_{n,u}/u}-1\right)}.}
+\tag{OAC-R8.1}
+```
+
+If
+$a_t+L_t-L_{t+1}=0$ for $s\le t<s+\ell$ on a nonwrapping interval, define
+the OAC-local quantity
+
+```math
+\Gamma_{\mathrm{zg}}(n,u)
+:=
+\log_2\left(
+1+\frac{2}{3\left(2^{\varepsilon_{n,u}/u}-1\right)}
+\right).
+```
+
+Then
+
+```math
+\boxed{\ell\le L_s+\Gamma_{\mathrm{zg}}(n,u).}
+\tag{OAC-R8.2}
+```
+
+Moreover `CC-R11` implies
+
+```math
+\Gamma_{\mathrm{zg}}(n,u)
+<
+\log_2\left(1+\frac{2000}{3}n^{14.3}\right).
+\tag{OAC-R8.3}
+```
+
+**Proof.** In the cyclic transfer identity, a length-$j$ mechanical block
+has binary exponent below $jn/u+1$.  Bounding the transfer heights by
+$2^H$ and summing the resulting geometric progression of ratio
+$2^{n/u}/3=2^{\varepsilon_{n,u}/u}$ yields (OAC-R8.1).
+
+On the zero-gap interval,
+
+```math
+2x_{t+1}=3x_t+1,
+\qquad
+x_{s+\ell}+1=\left(\frac32\right)^\ell(x_s+1).
+```
+
+Integrality makes $2^\ell\mid x_s+1$.  Substitute (OAC-R8.1) at $s$ and
+use $L_s\ge0$ to obtain (OAC-R8.2).  Finally, with
+$D/2^n=1-2^{-\varepsilon_{n,u}}\le
+u(2^{\varepsilon_{n,u}/u}-1)$, `CC-R11` gives
+$2^{\varepsilon_{n,u}/u}-1>10^{-3}u^{-1}n^{-13.3}$; use $u<n$ to get
+(OAC-R8.3). $\square$
+
+## OAC-R9. Principal Exact Carries Are Excluded At Cycle Scale
+
+**Status: Proved for every comparable pair of cycle-facing decoded positive
+rungs, on both gcd branches; imports `OAC-R8`, the exact SDP/SDN carry
+corridors, `CC-R11`, and `IA-R9.0`.**
+
+Let $M<L$ be decoded profiles on rungs $i<j$, put $h:=j-i$, and suppose the
+removed filter $I(L)\setminus I(M)$ is principal.  If it is exact, so that
+its normalized mass is $hD$, then
+
+```math
+\boxed{
+u
+\le
+2\nu_2(h)+\nu_3(h)+\Gamma_{\mathrm{zg}}(n,u)+3.}
+\tag{OAC-R9.1}
+```
+
+Consequently no such principal exact carry exists on a hypothetical
+nontrivial positive cycle.
+
+**Proof.** Let $p,q$ be the first and last phases on which $L$ and $M$
+differ.  The exact carry corridor gives
+
+```math
+p\le\nu_2(h)+2,
+\qquad
+q\ge u-\nu_3(h)-1.
+```
+
+At the first difference the lower height is at most $\nu_2(h)$.  The
+one-generator filter criterion says that $M$ has zero gaps throughout the
+single support interval $[p,q)$, so OAC-R8 gives
+$q-p\le\nu_2(h)+\Gamma_{\mathrm{zg}}$.  Combining the three inequalities
+proves (OAC-R9.1).
+
+For the cycle-facing consequence, the established decoded-rung window gives
+$h<P(n,u):=1+\frac{250}{3}un^{13.3}$.  Since $n<2u$ and $u\ge
+1.375\times10^{11}$ by `IA-R9.0`, the right side of (OAC-R9.1) is less
+than $53\log_2u+83<u$: use $P(n,u)<2^{21}u^{14.3}$ and (OAC-R8.3).  This
+contradicts (OAC-R9.1). $\square$
+
+## OAC-R10. Parity Pin And Paired Low-Rung Separation
+
+**Status: Proved on the stated decoded cycle-facing low-rung domain.**
+
+For any nonzero decoded legal profile, odd normalized mass forces its first
+occupied phase and height to be
+
+```math
+\boxed{p=2,\qquad L_2=1.}
+\tag{OAC-R10.1}
+```
+
+Equivalently it contains the ambient bottom cell
+$\beta_1=(1,u-2)$, of weight $\vartheta_1=3^{u-3}$.  Since $D$ is odd,
+exactly one of the ground and rung-one targets $G,G+D$ is odd, so this pins
+one of the two targets.
+
+If both a cycle-facing ground ideal $I_0$ and a cycle-facing no-wrap rung-one
+ideal $I_1$ decode on the same row, then
+
+```math
+\boxed{I_0\cap I_1=\varnothing.}
+\tag{OAC-R10.2}
+```
+
+**Proof.** The column expansion in OAC-R3 has a unique least dyadic term.
+If its sum is odd, that term has dyadic exponent zero.  Legality excludes
+phase one and forces (OAC-R10.1) at phase two.  For (OAC-R10.2), every
+bottom of $I_0$ has weight strictly below $G$, while OAC-R4 no-wrap gives
+every bottom of $I_1$ weight strictly above $G$.  Thus they have no common
+ambient minimum.  A nonempty intersection of finite order ideals contains
+an ambient minimum, a contradiction. $\square$
+
+## OAC-R11. Comparable Carry Components Force Growing Corner Rank
+
+**Status: Proved for every comparable pair $M<L$ of distinct positive
+integer-admissible decoded profiles on one row.  The cycle-scale calibration
+imports `CC-R11`, `IA-R9.0`, and the existing SDP/SDN rung window.**
+
+Put $R_t:=L_t-M_t$ and let
+
+```math
+r:=\operatorname{fgen}_L(M),
+\qquad
+c_1<\cdots<c_r
+```
+
+be the filter-generator phases.  If the decoded rung drop is $h\ge1$, set
+$\alpha:=\nu_2(h)$ and $\beta:=\nu_3(h)$.  Then
+
+```math
+\boxed{
+u
+<
+2\cdot4^{r-1}
+\left(\alpha+\Gamma_{\mathrm{zg}}(n,u)+3\right)
++\beta+1.}
+\tag{OAC-R11.1}
+```
+
+In particular, no fixed filter-generator rank can occur along a
+hypothetical positive-cycle sequence with $u\to\infty$.  At the imported
+cycle floor $u\ge1.375\times10^{11}$, every such comparable exact carry
+has $r\ge14$.
+
+**Proof.** `SDP-R18d.4` and its sheet analogue say that after a generator
+$c_i$, every continued positive phase of $R$ before the next generator has
+zero gap in the lower profile $M$.  OAC-R8 gives a zero-gap excursion length
+below $c_i+\Gamma_{\mathrm{zg}}$.  Between two support components, $L=M$
+on a common block.  If that block starts at $s$ and has $\ell$ transitions,
+its nonzero state difference satisfies
+
+```math
+2^N\delta_{s+\ell}=3^\ell\delta_s,
+\qquad N\ge\ell.
+```
+
+The endpoints are integral, so $2^N\mid\delta_s$; since the profiles have
+the same height at $s$, OAC-R8.1 bounds
+$|\delta_s|<2^{L_s+\Gamma_{\mathrm{zg}}}<2^{s+\Gamma_{\mathrm{zg}}}$.
+Thus the common block also has length below $s+\Gamma_{\mathrm{zg}}$.
+These two interval bounds give the safe recurrence
+
+```math
+c_{i+1}\le4c_i+3\Gamma_{\mathrm{zg}}+3.
+```
+
+The comparable-rung contact corridor gives
+$c_1\le\alpha+2$ and $q\ge u-\beta-1$, while the final excursion gives
+$q<2c_r+\Gamma_{\mathrm{zg}}$.  Iterating the recurrence yields
+(OAC-R11.1).
+
+For the asymptotic conclusion, the existing decoded-rung window makes
+$\alpha,\beta=O(\log n)$ and OAC-R8.3 gives
+$\Gamma_{\mathrm{zg}}=O(\log n)$.  For the displayed calibration, use
+$P(n,u)<2^{21}u^{14.3}$ and the same estimates as in OAC-R9: rank
+$r\le13$ makes the right side of (OAC-R11.1) strictly below $u$ at
+$u=1.375\times10^{11}$, and the gap increases thereafter. $\square$
+
+**Scope note.** This is a comparable-filter theorem.  It does not cover two
+incomparable decoded profiles through their meet: that meet need not decode
+or have integral repayment.
+
+## OAC-R12. Noncoprime No-Wrap Rung-One Transverse Residue
+
+**Status: Proved for a decoded noncoprime no-wrap rung-one profile with a
+nonempty repeated minimum core.  It imports the SDN-R5 sorted-layer theorem,
+SDN-R7e cofactor ladder, and OAC-R4.1.**
+
+Let $(u,z)=d(u_0,z_0)$ with $d>1$.  For a full-row profile $L$, define the
+minimum sorted reduced layer and its full repetition by
+
+```math
+H_r^{\min}:=\min_{0\le s<d}L_{su_0+r},
+\qquad
+L^{\mathrm{rep}}_{su_0+r}:=H_r^{\min}.
+```
+
+The SDN-R5 sorted-layer theorem makes $H^{\min}$ legal on the reduced row,
+and $L^{\mathrm{rep}}\le L$.  Let $S_+^{(0)}$ denote normalized positive
+mass on that reduced row and define the OAC-local transverse residue
+
+```math
+\operatorname{def}_{\mathrm{tr}}(L)
+:=
+G_0^{\mathrm{red}}+D_{\mathrm{red}}
+-S_+^{(0)}\left(I(H^{\min})\right).
+```
+
+For a decoded rung-one $L$, the transverse upper filter
+$F_{\mathrm{tr}}:=I(L)\setminus I(L^{\mathrm{rep}})$ has exact mass
+
+```math
+S_+(F_{\mathrm{tr}})
+=D_{\mathrm{cof}}\operatorname{def}_{\mathrm{tr}}(L).
+\tag{OAC-R12.1}
+```
+
+If $L$ is nonrepeated, no-wrap, and $H^{\min}\ne0$, then
+
+```math
+\boxed{
+1\le\operatorname{def}_{\mathrm{tr}}(L)<D_{\mathrm{red}}.}
+\tag{OAC-R12.2}
+```
+
+**Proof.** Repeat the reduced minimum layer across sheets.  The geometric
+sheet-weight sum factors its full mass as
+
+```math
+S_+\left(I(L^{\mathrm{rep}})\right)
+=D_{\mathrm{cof}}S_+^{(0)}\left(I(H^{\min})\right).
+```
+
+Subtract this from the rung-one identity
+$S_+(I(L))=D_{\mathrm{cof}}(G_0^{\mathrm{red}}+D_{\mathrm{red}})$ to get
+(OAC-R12.1).  Under the three displayed hypotheses,
+$F_{\mathrm{tr}}$ is nonempty and proper.  OAC-R4.1 therefore gives
+$0<S_+(F_{\mathrm{tr}})<D=D_{\mathrm{cof}}D_{\mathrm{red}}$.  Its exact
+cofactor factorization and integrality prove (OAC-R12.2). $\square$
+
+**Boundary.** The conclusion is not claimed for an exposed rung-one profile,
+a core-free profile ($H^{\min}=0$), or a one-sheet repeated profile.  The
+source notation $\Xi(L)$ is not used because the central glossary already
+reserves $\Xi(U,V)$ for a contact-factor prefix numerator.
+
+## OAC-R13. Strict Binary-Seam Obstruction To Unit Carry
+
+**Status: Proved for every removable filter on a cycle-facing nontrivial
+positive row, on both gcd branches.  The row strip imports the signed
+minimum-state identity `NDC-R7.4`--`NDC-R7.6`; the cell model and convexity
+are internal to OAC-R1.**
+
+Every cycle-facing nontrivial positive row satisfies
+
+```math
+\boxed{\frac12<\frac zu<\frac23,}
+\tag{OAC-R13.1}
+```
+
+and hence $1/3<z/n<2/5$.  For a cell $x=(a,b)$, write its normalized weight
+as
+
+```math
+\kappa(x)=2^{A_2(x)}3^{B_3(x)},
+\qquad
+A_2(x):=u+a-b-3,
+\qquad
+B_3(x):=b-1.
+```
+
+The first three binary layers each contain exactly one cell:
+
+```math
+c_0=(1,u-2),
+\quad
+c_1=(1,u-3),
+\quad
+c_2=(1,u-4),
+```
+
+with
+
+```math
+\kappa(c_0)=3^{u-3},
+\qquad
+\kappa(c_1)=2\cdot3^{u-4},
+\qquad
+\kappa(c_2)=4\cdot3^{u-5},
+```
+
+and $c_0\prec c_1\prec c_2$.  Every other cell weight is divisible by
+$8$.
+
+Let $F=I(L)\setminus I(M)$ be any removable filter and put
+
+```math
+e(F):=S_+(F)-D.
+```
+
+Order convexity makes $F\cap\{c_0,c_1,c_2\}$ an interval in the displayed
+chain.  If $\epsilon_i=\mathbf 1_{c_i\in F}$, then
+
+```math
+3^{5-u}e(F)
+\equiv
+3+\epsilon_0+6\epsilon_1+4\epsilon_2
+\pmod8.
+\tag{OAC-R13.2}
+```
+
+Among the eight binary incidence words, only $101$ gives residue zero, and
+that word is not convex.  Therefore
+
+```math
+\boxed{8\nmid\bigl(S_+(F)-D\bigr).}
+\tag{OAC-R13.3}
+```
+
+In particular, if $S_+(F)=mD$ for an exact carry, then
+
+```math
+\boxed{m\not\equiv1\pmod8,}
+\tag{OAC-R13.4}
+```
+
+so an exact unit carry $S_+(F)=D$ is impossible.
+
+**Proof.** Reduce a hypothetical cycle to least parity period; repetition
+does not change $z/u$.  At its minimum odd state $x_{\min}$,
+`NDC-R7.4` gives $x_{\min}\equiv3\pmod4$.  The cases below $7$ lie in the
+trivial basin, so `NDC-R7.6` gives
+
+```math
+\frac{2^{n/u}}3
+\le1+\frac1{3x_{\min}}
+\le\frac{22}{21},
+```
+
+and therefore $z/u<2/3$.  The inequality $D>0$ gives
+$z/u>\log_2 3-1>1/2$, proving (OAC-R13.1).
+
+Solving the definition of $A_2$ for $b$ turns the triangle inequality into
+$an\le(A_2+3)z$.  Thus the number of cells at fixed $A_2=A$ is
+$\lfloor(A+3)z/n\rfloor$.  The strip gives one cell for each
+$A=0,1,2$, namely $c_0,c_1,c_2$, and all remaining cells have $A_2\ge3$.
+The difference of nested ideals is order-convex, so its incidence word on
+the chain cannot be $101$.  Reducing its mass modulo $8$ proves
+(OAC-R13.2)--(OAC-R13.3).  Finally $D$ is odd, so
+$S_+(F)-D=(m-1)D$ proves (OAC-R13.4). $\square$
+
+## OAC-R14. Four-State Seam And Binary Descent Compression
+
+**Status: Proved on the OAC-R13 cycle-facing strip.  The final
+$O((\log n)^2)$ consequence additionally assumes a complete nested descent
+and the established polynomial decoded-rung window.**
+
+For a legal ideal $I$, define its low-binary seam state
+
+```math
+h_2(I):=\left|I\cap\{c_0,c_1,c_2\}\right|\in\{0,1,2,3\}.
+```
+
+Its normalized mass modulo $8$ determines $h_2(I)$ uniquely:
+
+| parity of $u$ | $h_2=0$ | $h_2=1$ | $h_2=2$ | $h_2=3$ |
+|---|---:|---:|---:|---:|
+| even | $0$ | $3$ | $5$ | $1$ |
+| odd | $0$ | $1$ | $7$ | $3$ |
+
+If $I(M)\subset I(L)$ and $S_+(I(L)\setminus I(M))=mD$, the possible
+state transitions are independent of the parity of $u$:
+
+| $m\bmod8$ | forced transition $h_2(M)\to h_2(L)$ |
+|---:|---:|
+| $0$ | $h\to h$ |
+| $1$ | impossible |
+| $2$ | $1\to3$ |
+| $3$ | $0\to2$ |
+| $4$ | $2\to3$ |
+| $5$ | $0\to1$ |
+| $6$ | $1\to2$ |
+| $7$ | $0\to3$ |
+
+If adjacent arithmetic rungs $I_{j-1}$ and $I_j$ both decode, comparability
+is not assumed and their masses differ by $D$.  The residue table forces
+
+```math
+\boxed{h_2(I_{j-1})=3,
+\qquad
+h_2(I_j)=0.}
+\tag{OAC-R14.1}
+```
+
+They are therefore incomparable, and no three consecutive arithmetic rungs
+can all decode.
+
+For $1\le K\le u-3$, put
+
+```math
+\mathcal B_K^{(2)}:=\{x\in\mathcal T_{u,z}^{\mathrm{cl}}:A_2(x)<K\}.
+```
+
+Then
+
+```math
+\boxed{
+|\mathcal B_K^{(2)}|
+=
+\sum_{A=0}^{K-1}
+\left\lfloor\frac{(A+3)z}{n}\right\rfloor
+=
+\frac{z}{2n}K^2+O(K).}
+\tag{OAC-R14.2}
+```
+
+If an exact skip-$m$ carry changes no cell of $\mathcal B_K^{(2)}$, then
+
+```math
+\boxed{2^K\mid m.}
+\tag{OAC-R14.3}
+```
+
+Consequently, for any nested exact-carry chain
+$I^{(0)}\supsetneq\cdots\supsetneq I^{(s)}$ with rung skips
+$m_1,\ldots,m_s$,
+
+```math
+\boxed{
+\#\{i:2^K\nmid m_i\}
+\le|\mathcal B_K^{(2)}|.}
+\tag{OAC-R14.4}
+```
+
+For a complete descent from rung $j$ to rung zero, take
+$K=\lceil\log_2(j+1)\rceil$.  The cycle-scale polynomial rung window makes
+$K\le u-3$ and $K=O(\log n)$, while every $m_i\le j<2^K$.  Hence
+
+```math
+\boxed{s=O((\log n)^2),
+\qquad
+\max_i m_i\ge\frac{j}{O((\log n)^2)}.}
+\tag{OAC-R14.5}
+```
+
+**Proof.** The two residue rows are the four initial-segment sums of the
+weights of $c_0,c_1,c_2$.  Subtracting two seam residues and using
+$D\equiv-3^u\pmod8$ gives the transition table.  Without nesting, the
+unique ordered pair of seam residues differing by $D$ proves
+(OAC-R14.1).
+
+Equation (OAC-R14.2) follows from the fixed-$A_2$ count in OAC-R13.  If the
+two endpoints agree on $\mathcal B_K^{(2)}$, every removed weight contains
+$2^K$, proving (OAC-R14.3) because $D$ is odd.  Along a nested chain each
+cell can disappear at most once, which proves (OAC-R14.4).  A complete
+descent has $\sum_i m_i=j$; the displayed choice of $K$ and the rung window
+then give (OAC-R14.5). $\square$
+
+## OAC-R15. First-Crossing Cover-Star Trap And Discrete Budget
+
+**Status: Proved for every inclusion-minimal first crossing inside a decoded
+OAC parent.  It brackets a lower-rung target but does not make that target
+decode.**
+
+Let $I_j$ be a decoded parent, and let $F\subsetneq I_j$ be an
+inclusion-minimal upper filter with
+
+```math
+S_+(F)=D+e,
+\qquad
+e>0.
+```
+
+Put $M:=I_j\setminus F$, let $c_1,\ldots,c_r$ be the minimal generators of
+$F$, and write $w_i:=\kappa(c_i)$ and $d_i:=w_i-e$.  Then each $d_i$ is a
+distinct positive integer, every $M_i:=M\cup\{c_i\}$ is a legal cover of
+$M$, and the rung-$(j-1)$ target $T_{j-1}:=G+(j-1)D$ is bracketed by
+
+```math
+\boxed{
+S_+(M)=T_{j-1}-e,
+\qquad
+S_+(M_i)=T_{j-1}+d_i.}
+\tag{OAC-R15.1}
+```
+
+Equivalently, define the local mechanical numerator coordinate
+
+```math
+\operatorname{num}_{\mathrm{mech}}(J)
+:=
+\rho_{\mathrm{mech}}(n,u)-4S_+(J).
+```
+
+If $N_{j-1}:=\rho_{\mathrm{mech}}(n,u)-4T_{j-1}$, then
+
+```math
+\boxed{
+\operatorname{num}_{\mathrm{mech}}(M)=N_{j-1}+4e,
+\qquad
+\operatorname{num}_{\mathrm{mech}}(M_i)=N_{j-1}-4d_i.}
+\tag{OAC-R15.2}
+```
+
+The corner data obey the discrete bounds
+
+```math
+\boxed{
+(r-1)e+\frac{r(r+1)}2\le D,}
+\tag{OAC-R15.3}
+```
+
+and, for some $i$,
+
+```math
+\boxed{
+\min\{e,d_i\}\le\frac{D}{2r-1}.}
+\tag{OAC-R15.4}
+```
+
+**Proof.** Inclusion minimality gives $S_+(F)-w_i<D$, hence $w_i>e$.
+Minimality of $c_i$ inside the upper filter makes $M_i$ a legal ideal.
+The mass ladder proves (OAC-R15.1), and OAC-R1.3 translates it to
+(OAC-R15.2).  Unique factorization makes distinct cell weights distinct, so
+the positive integers $d_i$ are distinct.  Since
+$\sum_iw_i\le D+e$,
+
+```math
+\sum_i d_i\le D-(r-1)e.
+```
+
+The lower bound $\sum_i d_i\ge r(r+1)/2$ proves (OAC-R15.3).  If
+$e>D/(2r-1)$, averaging the preceding upper bound gives some
+$d_i<D/(2r-1)$; otherwise $e$ itself proves (OAC-R15.4). $\square$
+
+## OAC-R16. Exact Higher Carries Admit An Apéry Defect Walk
+
+**Status: Proved as a decomposition of any already-existing exact higher
+carry.  It does not prove higher-carry existence or return from an arbitrary
+first defect.**
+
+Let $\widehat F$ be an upper filter with $S_+(\widehat F)=mD$.  Starting
+from $P_0=\varnothing$, suppose
+
+```math
+S_+(P)=qD+e,
+\qquad
+0\le e<D.
+```
+
+If $q<m$, then in the remaining induced poset
+$R:=\widehat F\setminus P$, choose an inclusion-minimal upper filter $C$
+with $S_+(C)\ge D-e$, and set
+
+```math
+q':=q+\left\lfloor\frac{e+S_+(C)}D\right\rfloor,
+\qquad
+e':=[e+S_+(C)]_D.
+\tag{OAC-R16.1}
+```
+
+Then $P\cup C$ is again an upper filter in $\widehat F$.  Repetition
+terminates at $(q,e)=(m,0)$ and gives a finite defect walk
+
+```math
+\boxed{
+(0,0)\longrightarrow(q_1,e_1)
+\longrightarrow\cdots\longrightarrow(m,0).}
+\tag{OAC-R16.2}
+```
+
+If $r:=|\operatorname{Min}(C)|\ge2$, the move advances exactly one
+determinant level and satisfies
+
+```math
+\boxed{
+q'=q+1,
+\qquad
+0\le e'<\frac{D-e}{r-1},}
+\tag{OAC-R16.3}
+```
+
+with the discrete sharpening
+
+```math
+\boxed{
+e+(r-1)e'+\frac{r(r+1)}2\le D.}
+\tag{OAC-R16.4}
+```
+
+If $r=1$, the move may cross several determinant levels and is a principal
+leap.  By OAC-R13, the first move from $(0,0)$ cannot finish at level one:
+it has either a nonzero intermediate defect or a principal leap to a level
+at least two.
+
+**Proof.** The remaining mass is $(m-q)D-e\ge D-e$, so $C$ exists.  An
+upper filter in the remaining induced poset joins the already removed upper
+filter $P$ to give another upper filter.  Each step removes positive mass,
+and the total mass is $mD$, so the process terminates at (OAC-R16.2).
+
+For $r\ge2$, apply the OAC-R5 proof at shifted threshold $D-e$:
+
+```math
+D-e\le S_+(C)<\frac r{r-1}(D-e).
+```
+
+This makes $D\le e+S_+(C)<2D$, proving (OAC-R16.3).  For a minimal
+generator of $C$, subtracting the new defect $e'$ from its distinct weight
+gives a distinct positive integer.  Repeating the proof of OAC-R15.3 at the
+shifted threshold proves (OAC-R16.4).  The principal and first-step claims
+follow directly from (OAC-R16.1) and OAC-R13. $\square$
+
 ## 3. Consequences And Exact Remaining Boundary
 
 The proved common spine is
@@ -705,12 +1426,22 @@ Writing $r=\operatorname{corn}(F)$, the exposed alternative is exactly
 parameterized: $r=1$ is principal, while $r\ge2$ gives
 
 ```math
-D\le S_{+}(F)<\frac{r}{r-1}D,
+S_{+}(F)=D+e,
 \qquad
-0\le S_{+}(F)-D<\frac{D}{r-1},
+e\in\mathbb Z_{>0},
+\qquad
+8\nmid e,
 ```
 
-and the OAC path uses at most $2r-1$ principal-cone tokens.
+and, for $r\ge2$,
+
+```math
+0<e<\frac{D}{r-1}.
+```
+
+The OAC path uses at most $2r-1$ principal-cone tokens.  The exact unit
+endpoint is absent.  Any full-zero descent must instead use an exact higher
+skip $mD$ with $m\ge2$ and $m\not\equiv1\pmod8$.
 
 On noncoprime rows, `SDN-R7a` additionally proves that a decoded reduced
 target lifts only to the repeated reduced word. Thus a least-period survivor
@@ -723,10 +1454,15 @@ The following statements are not proved here:
 
 1. coprime ground and no-wrap rung-one extremal rigidity;
 2. noncoprime order-atom rigidity on rungs zero and one;
-3. direct exclusion of carry-locked exposed parents;
-4. exact carry completion for carry-open parents;
-5. a bounded-corner resultant theorem beyond current scoped families; or
-6. a large-corner stability or exchange theorem.
+3. exclusion of isolated or seam-inverted adjacent low-rung decoders;
+4. higher-skip promotion or direct decoder exclusion from a positive first
+   defect;
+5. classification of principal multi-level leaps and return or contradiction
+   for nonprincipal defect transitions;
+6. a bounded-corner resultant theorem beyond current scoped families;
+7. a large-corner stability or exchange theorem; or
+8. the noncoprime longitudinal/transverse compatibility theorem for a defect
+   return.
 
 The stronger assertion that every decoded noncoprime full-zero profile of
 mass below $2D$ is sheet-periodic is only a sufficient conjectural target.
@@ -758,6 +1494,16 @@ The repository-result dependency map is:
 | OAC-R6 | Direct conditional reduction here; proper-period import SDN-R7 |
 | OAC-R7 | Direct combinatorial proof on the full-row ambient poset and its ambient minima |
 | OAC-R7a | Direct algebraic rewrite from $\kappa(a,b)$ and mechanical-depth calculus |
+| OAC-R7b | Direct finite-poset cover classification on the OAC-R7 minimizer |
+| OAC-R8 | Direct cyclic-transfer estimate and integral zero-gap recurrence; polynomial form imports CC-R11 |
+| OAC-R9 | OAC-R8 plus the existing SDP-R18k/SDN-R7f comparable-rung corridor and cycle-scale imports |
+| OAC-R10 | Direct dyadic-leading-term argument and OAC-R4 no-wrap separation |
+| OAC-R11 | OAC-R8, the exact comparable filter-generator criterion, and the SDP-R18k/SDN-R7f carry corridor |
+| OAC-R12 | SDN-R5 sorted minimum layer, SDN-R7e rung cofactor identity, and OAC-R4.1 no-wrap exposure |
+| OAC-R13 | NDC-R7.4--NDC-R7.6 row strip plus direct three-cell OAC convexity and residue proof |
+| OAC-R14 | OAC-R13 seam cells, direct residue table, binary divisibility filtration, and decoded-rung window |
+| OAC-R15 | OAC-R2 mass ladder, OAC-R5 inclusion minimality, and direct discrete corner counting |
+| OAC-R16 | OAC-R5 at the shifted threshold and OAC-R13 unit-carry obstruction |
 
 The cycle-facing coprime clause of OAC-R4 transitively uses Brox's descent
 bound, the Rhin/Simons--de Weger determinant estimate, Hercher's odd-member

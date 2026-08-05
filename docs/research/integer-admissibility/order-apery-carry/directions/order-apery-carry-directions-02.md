@@ -2,7 +2,9 @@
 
 Date: 2026-08-04
 
-Status: active workspace direction under IA Direction 07; not a proof claim
+Status: superseded local epoch; retained as provenance, not a proof claim
+
+Successor: [`order-apery-carry-directions-03.md`](./order-apery-carry-directions-03.md).
 
 Governing results:
 [`order-apery-carry-results.md`](../order-apery-carry-results.md)
