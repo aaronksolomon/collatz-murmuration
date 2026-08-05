@@ -76,12 +76,27 @@ uv run pytest tests/test_probe_<name>.py -v
 - For multi-run probe series: maintain one `working_data/*summary*.md` (not separate per-run notes), cross-linked to the CSVs, with interpretation kept alongside raw-data paths.
 - For plots: save PNGs under `working_data/`; link from the relevant research note.
 
+**Research terminology**
+
+- A completed computation has a **probe outcome**, whether positive, negative,
+  null, partial, or inconclusive. Do not call an unpromoted probe outcome a
+  research result.
+- An unpromoted outcome is **supporting evidence** and remains in
+  `working_data/` plus the active work ledger.
+- **Empirical result** is reserved for a computational finding promoted to a
+  workspace `*-emp-results.md` file and the empirical result index.
+- **Theoretical result** is reserved for an analytic/symbolic theorem or an
+  exceptional closure-critical or landmark exact certificate promoted to a
+  standard results file and the theory result index.
+- Apply this vocabulary prospectively. Do not rename legacy artifact files or
+  rewrite append-only historical entries solely to replace the word “result.”
+
 **Probes**
 
 Every probe in this repo must be built to stream output — silently running probes are never acceptable.
 
 - Output (progress, counts, intermediate results) must flush to stdout/stderr at least every few seconds. A periodic heartbeat line (e.g. `[heartbeat] elapsed=42s`) is acceptable when there is genuinely no real output to report, but silence is not.
-- Probe result files must also be updated during execution.  At minimum,
+- Probe data files must also be updated during execution.  At minimum,
   accepted samples/rows, failure witnesses, best/worst-so-far records, random
   seed, command arguments, and attempt/progress counters must be durable on
   disk before the next chunk begins.
@@ -93,7 +108,7 @@ Every probe in this repo must be built to stream output — silently running pro
 - Every probe must be designed to run detached from the start using `screen`. Probes that require an attached terminal are not acceptable.
 - Launch pattern: `screen -dmS NAME /bin/zsh SCRIPT`; record session name, command, output path, log paths, and status-check command in the relevant research note.
 - Redirect both stdout and stderr to `working_data/*.log` so the full run is auditable after detachment.
-- All probe results must be summarized in a `.md` file inside `working_data/` under the appropriate notes folder for that probe topic. The summary must cross-link the raw `.csv` outputs and logs and keep interpretation alongside the data paths.
+- All probe outcomes must be summarized in a `.md` file inside `working_data/` under the appropriate notes folder for that probe topic. The summary must cross-link the raw `.csv` outputs and logs and keep interpretation alongside the data paths.
 
 **Long-running jobs**
 
@@ -194,11 +209,18 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   while a research thread develops.  A request to record or promote results
   does not itself authorize a strategy/document-stack reconciliation.
 - After a theory return, check notation, hypotheses, dependencies, and overlap
-  with existing results before promotion.  Put established mathematics and
-  strong bounded computational results in the relevant results file, proof
-  derivations in proof files, and every new named proved result in
-  `docs/research/theory-result-index.md`.  Update strategy, debt, TODO, state,
-  and navigation documents only during an explicit reconciliation pass.
+  with existing results before promotion. Put established analytic or symbolic
+  mathematics in the relevant results file, proof derivations in proof files,
+  and every new named theoretical result in
+  `docs/research/theory-result-index.md`. Put exceptional exact computational
+  certificates in the theoretical results stack only when they discharge a
+  named necessary obligation in an active closure proof or establish a novel,
+  major standalone bound or exhaustive exclusion. Put other durable,
+  program-shaping computational findings in the workspace empirical-results
+  file and `docs/research/empirical-result-index.md`; keep supporting
+  computations only in `working_data/` and the active work ledger. Update
+  strategy, debt, TODO, state, and navigation documents only during an
+  explicit reconciliation pass.
 - For a major program reset, first preserve a compact dated snapshot of the
   received synthesis and claim statuses.  Then update current directions,
   debts, navigation, and TODOs without rewriting earlier append-only work
@@ -228,26 +250,42 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   directions rather than restating the old ledger; restart entry numbering at
   1 and keep the predecessor as non-active provenance.
 - **Results files** distill work ledgers into compact, polished, standalone
-  statements with enough problem-space/layer/domain context to be read alone.
-  Include clear derivations or proof steps and label every claim by status.
-  Central open conjectures may be included when clearly labeled; retain
-  falsified or discarded results when they materially clarify the surviving
-  problem or prevent reuse of a failed route.
+  analytic or symbolic mathematical statements with enough
+  problem-space/layer/domain context to be read alone. Include clear
+  derivations or proof steps and label every claim by status. Write new or
+  revised theoretical results formula-first: express domains, quantifiers,
+  hypotheses, implications, equivalences, and bounds symbolically, and retain
+  only prose needed for truth, scope, or a nontrivial proof step. Give every
+  reusable displayed conclusion a stable result/equation tag. Introduce every
+  result or named subresult whose principal conclusion is quantitative with the
+  literal label `**Bound Result.**`. Computational
+  results belong here only at the exceptional theorem threshold: an exact
+  certificate must either discharge a named necessary finite obligation in an
+  active closure route or establish a genuinely novel and major standalone
+  bound or exhaustive exclusion. Large runs, exactness, or absence of observed
+  counterexamples do not suffice. Central open conjectures may be included
+  when clearly labeled; retain falsified or discarded analytic results when
+  they materially clarify the surviving problem or prevent reuse of a failed
+  route. Supporting computation must not be narrated in the statement or
+  derivation; cite it only in a literal `**Compute Support.**` block giving the
+  certified obligation/domain and durable certificate or report references.
   Before creating a research workspace or its results file, read
   `docs/research/results-file-standard.md`.  State at the top of every new
   results file that it follows that standard, including its stable-label,
   status, scope, derivation, and reusable-named-subresult rules.
 - **Empirical-results files** are named
-  `<workspace-folder-name>-emp-results.md` and contain only empirical findings
-  important enough to shape the research program over the long term.  Each
-  promoted finding must state its exact finite or sampled domain, method,
-  arithmetic model, raw artifact paths, reproducibility command or tool, and
-  boundary beyond which nothing is claimed.  Routine probes, exploratory
-  panels, and per-run observations remain in `working_data/` summaries and the
-  active work ledger.  Do not create one empirical-results entry per run, and
-  do not promote an observation merely because it influenced the next probe.
-  Exact finite certificates that prove a displayed finite theorem remain in
-  the ordinary results file with `Computer-assisted proved` status.
+  `<workspace-folder-name>-emp-results.md` and contain only reviewed
+  computational findings that future theory agents are expected to need as
+  durable structural constraints. Each promoted finding must state its exact
+  finite or sampled domain, method, arithmetic model, raw artifact paths,
+  reproducibility command or tool, and boundary beyond which nothing is
+  claimed. Routine probes, exploratory panels, per-run observations, generic
+  no-counterexample searches, and computations that merely motivated the next
+  step remain in `working_data/` summaries and the active work ledger. Do not
+  create one empirical-results entry per run. Exceptional theorem-level exact
+  certificates belong in the standard results file instead; all other
+  computations below the durable empirical threshold receive no result or
+  index entry.
 - **Proof files** formalize established results with numbered proof steps and
   explicit markers for imported theorems/lemmas/results and unresolved debts.
 - **Proof-sequence files** may serve as intermediate skeletons that assemble

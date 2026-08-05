@@ -3,15 +3,34 @@
 Status: canonical documentation standard
 
 Results files are the stable theorem-facing layer of the research repository.
-They sit between append-only work ledgers and formal proof files:
+They primarily contain analytic or symbolic mathematics and admit only
+exceptional theorem-level exact computational certificates. They sit between
+append-only work and formal proof files:
 
 ```math
-\text{work and computation}
+\text{analytic/symbolic derivation or exceptional exact certificate}
 \longrightarrow
 \text{results file}
 \longrightarrow
 \text{formal proof or downstream import}.
 ```
+
+## 0. Reserved Terminology
+
+- **Probe outcome:** the factual output of a completed computation, including
+  negative, null, partial, and inconclusive runs.
+- **Supporting evidence:** a probe outcome that has not crossed either result
+  promotion threshold; it remains in `working_data/` and the work ledger.
+- **Empirical result:** a reviewed computational finding promoted to a
+  workspace `*-emp-results.md` file and the empirical result index.
+- **Theoretical result:** an analytic/symbolic theorem, or an exceptional
+  closure-critical or landmark exact certificate, promoted to a standard
+  results file and the theory result index.
+
+Use **result** without qualification only for promoted empirical or theoretical
+claims. Use **probe outcome** for run-level reporting. This terminology applies
+prospectively; legacy artifact filenames and append-only historical entries are
+not renamed merely for vocabulary consistency.
 
 ## 1. Required Properties
 
@@ -32,6 +51,9 @@ A results file must be:
    hypotheses for another results or proof file to cite them.
 6. **Separated from strategy.** Research recommendations belong in a current
    directions file; chronological development belongs in a work ledger.
+7. **Formula-first.** Theoretical results state quantified hypotheses and
+   conclusions in compact symbolic notation. Prose is limited to definitions,
+   proof steps, and scope qualifications needed to make the statement true.
 
 ### Result-Code Namespaces
 
@@ -59,10 +81,15 @@ Use this order, omitting only sections that genuinely do not apply:
 7. For each result:
    - stable label and descriptive name;
    - status;
-   - exact hypotheses and conclusion;
+   - exact hypotheses and conclusion, written formula-first and carrying stable
+     equation tags on every reusable displayed statement;
+   - a literal `**Bound Result.**` label when the principal conclusion is a
+     quantitative bound;
    - proof or derivation;
    - scope note when misuse is plausible;
-   - provenance or verification pointer when useful.
+   - provenance pointer when useful;
+   - when computation must be cited, one literal `**Compute Support.**` block
+     containing only the certified obligation/domain and durable references.
 8. Consequences and interfaces to other programs.
 9. Open boundary: the shortest precise account of what the file does not
    prove.
@@ -72,6 +99,15 @@ Use this order, omitting only sections that genuinely do not apply:
 
 The governing test is independent checkability, not length.
 
+- Prefer $\forall$, $\exists$, $\Longrightarrow$, $\iff$, inequalities,
+  congruences, and explicit parameter domains to verbal restatement. Remove
+  narrative transitions and commentary that do not affect truth, scope, or a
+  nontrivial proof step.
+- A result or named subresult whose principal content is an inequality,
+  asymptotic estimate, threshold, cardinality limit, finite horizon, or
+  exhaustive numerical bound must be introduced by the literal label
+  `**Bound Result.**`. This label classifies the conclusion; it does not replace
+  the result code or proof-status label.
 - Elementary algebra should normally be shown.
 - A reusable combinatorial or arithmetic step should be stated as a named
   lemma and proved, rather than hidden in prose.
@@ -81,12 +117,26 @@ The governing test is independent checkability, not length.
 - Imported literature may be quoted only as a precisely cited theorem with
   its hypotheses. Repository-specific reformulations must include the
   translation into local notation.
-- Computer-assisted results must state the finite domain, exact certificate or
-  checker, arithmetic model, verification command or source, and the boundary
-  beyond which nothing is claimed.
-- Empirical observations belong in the workspace's separate empirical-results
-  file when they meet its long-term promotion threshold; they must never appear
-  in a proved theorem's dependency chain.
+- Computational findings default to `working_data/` and the work ledger.
+  Promote an exact certificate to a standard results file only when it meets
+  at least one exceptional theorem criterion:
+  1. **Closure-critical:** it discharges an explicitly named necessary finite
+     obligation in an active closure proof, so a downstream theoretical result
+     needs the certified statement as a direct premise; or
+  2. **Landmark:** it establishes a genuinely novel and major standalone bound
+     or exhaustive exclusion, such as a materially stronger cycle-length
+     floor or complete exclusion of a significant precisely defined row
+     population.
+- Exact arithmetic, a large search, or zero observed counterexamples is not by
+  itself enough. A promoted certificate must state its finite domain, reduction
+  from the theoretical obligation, audit status, and boundary. Put checker,
+  arithmetic-model, reproducibility-command, and artifact details in a durable
+  certificate or report referenced from a `**Compute Support.**` block.
+- Supporting computation never appears in the theorem statement or derivation.
+  If it is directionally useful, the `**Compute Support.**` block may give only
+  the supported obligation or bound, its exact domain, and links to the durable
+  certificate/report. Exclude run history, exploratory discussion, census
+  narration, tables, and raw counts from the results file.
 
 A results file is therefore more complete than proof-derivation notes and less
 procedurally formal than a numbered proof file. Work files preserve discovery
@@ -94,31 +144,59 @@ history and source provenance; they are not required reading for theorem use.
 
 ## 4. Relationship To Other Research Documents
 
+Use this promotion test:
+
+| Destination | Required threshold |
+|---|---|
+| `working_data/` + work ledger | Default for every probe, census, sample, diagnostic, and supporting certificate. |
+| `*-emp-results.md` + empirical index | A reviewed structural finding that future theory agents are expected to need over the long term, but that is not itself an exceptional theorem-level certificate. |
+| Standard results file + theory index | An exact certificate that is closure-critical or landmark: it directly discharges a named necessary closure-proof obligation, or proves a novel major bound/exhaustive exclusion. |
+
+Choose the highest threshold actually justified, and do not duplicate one
+finding across the empirical and theoretical result stacks.
+
 - **Work ledger:** append-only provenance, failed routes, intermediate
   calculations, theory-agent pushes, and computation history.
-- **Results file:** polished, standalone mathematical statements and their
-  derivations.
+- **Results file:** polished, standalone analytic or symbolic mathematical
+  statements and exceptional theorem-level exact certificates meeting the
+  closure-critical or landmark threshold.
 - **Empirical-results file:** `<workspace-folder-name>-emp-results.md`, reserved
-  for durable, program-shaping empirical findings with exact domains, methods,
-  raw artifacts, and reproducibility paths. Routine probes remain in work and
-  `working_data/` summaries. Exact finite certificates proving a finite claim
-  remain in the ordinary results file.
+  for reviewed computational findings that future theory agents are expected
+  to need as durable structural constraints, with exact domains, methods, raw
+  artifacts, and reproducibility paths. Routine probes remain in work and
+  `working_data/` summaries. Exceptional theorem-level certificates instead
+  belong in the standard results file.
 - **Proof file:** numbered formal assembly, explicit imports, and live proof
   debts.
 - **Directions file:** current priorities and conjectural routes.
-- **Theory result index:** compact repository-wide discovery and status layer;
-  it points to results or proof files and does not replace them.
+- **Theory result index:** compact repository-wide discovery and status layer
+  for analytic/symbolic results and exceptional theorem-level exact
+  certificates; it points to results or proof files and does not replace them.
+- **Empirical result index:** compact repository-wide discovery layer for only
+  those computational findings that meet the durable promotion threshold.
 
-When a result is promoted, synchronize the relevant results file, formal proof
-if one governs the claim, theory result index, directions/debt documents, and
-navigation README. Historical work entries remain unchanged.
+When a theoretical or exceptional computer-assisted result is promoted,
+synchronize the relevant results file, formal proof if one governs the claim,
+theory result index, directions/debt documents, and navigation README. When an
+empirical result is promoted, synchronize its empirical-results file and the
+empirical result index. Historical work entries remain unchanged.
 
 ## 5. Empirical-Results File Standard
 
 Create `<workspace-folder-name>-emp-results.md` only when the workspace has a
-durable empirical finding that is expected to constrain or orient future
-theory beyond the current probe round. Use stable labels such as `E1`, `E2`,
-and keep each entry standalone.
+reviewed computational finding that future theory agents are expected to need
+as a durable structural constraint beyond the current probe round. Use stable
+labels such as `E1`, `E2`, and keep each entry standalone.
+
+The empirical threshold is intentionally strict. A finding is not promotable
+merely because the run was exact, large, reproducible, surprising, or useful
+for selecting the next probe. It must preserve a reusable structural fact,
+distribution, obstruction, or counterexample family that materially changes
+the long-term theory search. Exceptional exact certificates meeting the
+closure-critical or landmark theorem threshold belong in the standard results
+file, not here. Everything below both thresholds remains only in
+`working_data/` and the active work ledger and receives no stable result label
+or index entry.
 
 Every entry must include:
 

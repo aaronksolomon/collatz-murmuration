@@ -1,16 +1,23 @@
 # Empirical Result Index
 
-Date: 2026-08-02
+Date: 2026-08-04
 Status: active index of reviewed computational evidence
 
 This index complements `theory-result-index.md`.  It contains empirical
 findings only when their population, method, domain, uncertainty, provenance,
 and interpretation boundary are explicit.
 
+This index is intentionally selective. It contains only reviewed
+computational findings that future theory agents are expected to need as
+durable structural constraints. Exceptional exact certificates that discharge
+a named closure-proof obligation or establish a novel major bound/exclusion
+belong in the standard results file and theory result index instead.
+Supporting computations remain in `working_data/` and the active work ledger.
+
 New workspace-level promotions are governed by
 [`results-file-standard.md`](./results-file-standard.md) and live in a file
-named `<workspace-folder-name>-emp-results.md`. Routine probe summaries remain
-in `working_data/` and the active work ledger. Some entries below predate this
+named `<workspace-folder-name>-emp-results.md`. Routine probe-outcome summaries
+remain in `working_data/` and the active work ledger. Some entries below predate this
 file convention and retain their existing canonical synthesis link until that
 workspace is deliberately migrated; the evidence threshold is unchanged.
 
