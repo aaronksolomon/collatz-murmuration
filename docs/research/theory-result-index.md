@@ -12,13 +12,21 @@ name, proof status, and source. Proofs remain in the linked files.
 - **Proved conditional** — the displayed implication is proved under all
   displayed hypotheses; the index does not assert those hypotheses
   universally.
-- **Computer-assisted proved** — the proof includes an exact finite
-  certificate or exhaustive checker over the displayed domain.
+- **Computer-assisted proved** — an exact certificate meets the exceptional
+  theorem threshold: it either discharges a named necessary finite obligation
+  in an active closure proof or establishes a novel, major standalone bound or
+  exhaustive exclusion.
 
 Unnamed proof steps, conjectures, empirical observations, falsified claims,
 research priorities, and program commentary are excluded. Named proved
 reductions and supporting lemmas are included even when they are not expected
 to be reused.
+
+Exactness, scale, or a no-counterexample outcome alone does not justify a
+computer-assisted entry. Older entries remain subject to claim-level audit
+against the closure-critical or landmark threshold; failures belong in a
+workspace empirical-results file only if durably program-shaping, and
+otherwise in the work ledger and `working_data/` alone.
 
 The coverage basis is the current non-archived results and formal-proof layer.
 Archived files and historical result versions are excluded unless a current
@@ -1848,7 +1856,147 @@ Source:
   adjacent ratios are $\frac{4}{3}$ and $\frac{8}{9}$ according to
   $\tau_{k+1}-\tau_k\in\{1,2\}$ for $1\le k\le z-2$.
 
-### 1.2i Charged order-ideal bridge
+- **Exact second bottom-stratum value (`OAC-R7b`).** — *Proved.* For fixed
+  bottom count $m$, the gap above the unique OAC-R7 minimizer is exactly the
+  least available cost among a bottom swap, a horizontal height-one extension,
+  and a vertical height-two extension.  The statement includes the
+  unavailable-move and $m=z-1$ conventions.
+
+- **Integral state envelope and zero-gap corridor (`OAC-R8`).** — *Proved for
+  positive integer-admissible OAC profiles; its polynomial bound imports
+  CC-R11.* A nonwrapping zero-gap interval has length at most its starting
+  profile height plus the explicitly defined OAC-local logarithmic corridor
+  $\Gamma_{\mathrm{zg}}(n,u)$.
+
+- **Principal exact-carry exclusion (`OAC-R9`).** — *Proved for comparable
+  cycle-facing decoded rungs on both gcd branches.* A principal exact carry
+  with rung drop $h$ would require
+  $u\le2\nu_2(h)+\nu_3(h)+\Gamma_{\mathrm{zg}}+3$.  The existing polynomial
+  rung window and cycle-scale floor contradict this, so principal exact carries
+  do not occur there.
+
+- **Parity pin and paired low-rung separation (`OAC-R10`).** — *Proved on the
+  stated decoded cycle-facing low-rung domain.* Odd normalized mass forces the
+  first cell to be $(t,L_t)=(2,1)$.  If ground and no-wrap rung-one ideals both
+  decode, their order ideals are disjoint.
+
+- **Comparable carry components force growing corner rank (`OAC-R11`).** —
+  *Proved for comparable positive integer-admissible decoded profiles.* A
+  comparable rung drop $h$ with filter-generator count $r$ obeys the explicit
+  exponential-in-$r$ bound (OAC-R11.1).  Thus fixed corner rank is impossible
+  along a positive-cycle sequence; at the imported cycle floor, such an exact
+  carry has at least fourteen generators.  Incomparable exchange pairs are
+  outside this result.
+
+- **Noncoprime no-wrap rung-one transverse residue (`OAC-R12`).** — *Proved
+  under its stated nonrepeated, nonempty-core, no-wrap hypotheses.* The
+  repeated minimum sorted layer leaves a proper transverse filter whose mass
+  is $D_{\mathrm{cof}}\operatorname{def}_{\mathrm{tr}}(L)$, forcing the
+  positive integral residue strictly below $D_{\mathrm{red}}$.
+
+- **Strict binary-seam obstruction to unit carry (`OAC-R13`).** — *Proved for
+  every removable filter on a cycle-facing nontrivial positive row, on both
+  gcd branches.* The cycle row lies in $1/2<z/u<2/3$, so the first three
+  binary weight layers are a three-cell chain and all other weights vanish
+  modulo $8$.  Order convexity excludes the unique zero-residue footprint.
+  Hence $8\nmid(S_+(F)-D)$; every exact carry $S_+(F)=mD$ has
+  $m\not\equiv1\pmod8$, and an exact unit carry is impossible.
+
+- **Four-state seam and binary descent compression (`OAC-R14`).** — *Proved
+  on the OAC-R13 strip; the asymptotic chain conclusion additionally uses a
+  complete nested descent and the polynomial rung window.* Normalized ideal
+  mass modulo $8$ determines a four-state seam height.  Adjacent decoded
+  rungs are forced into the incomparable transition $3\to0$, and no three
+  consecutive rungs decode.  A low-binary filtration charges every skip not
+  divisible by $2^K$ to a disappearing low-binary cell, so a complete descent
+  has $O((\log n)^2)$ steps and contains a macroscopic skip.
+
+- **First-crossing cover-star trap and discrete budget (`OAC-R15`).** —
+  *Proved for every inclusion-minimal first crossing inside a decoded OAC
+  parent.* If $S_+(F)=D+e$ and $F$ has $r$ minimal generators, the child lies
+  $e$ below the lower-rung target and each corner cover lies a distinct
+  positive integer $d_i$ above it.  The exact bound is
+  $(r-1)e+r(r+1)/2\le D$, and one side of the bracket lies within
+  $D/(2r-1)$ of the target.  The bracket does not itself imply decoding.
+
+- **Exact higher-carry Apéry defect walk (`OAC-R16`).** — *Proved as a
+  decomposition of any supplied exact higher carry; existence from an
+  arbitrary first defect remains open.* Inclusion-minimal crossings at the
+  shifted threshold $D-e$ decompose the carry into principal multi-level
+  leaps and nonprincipal one-level moves.  A nonprincipal rank-$r$ move obeys
+  $0\le e'<(D-e)/(r-1)$ and
+  $e+(r-1)e'+r(r+1)/2\le D$.
+
+### 1.2i Green envelope and integer shadowing
+
+Source:
+[`green-envelope-shadowing-results.md`](integer-admissibility/green-envelope-shadowing/green-envelope-shadowing-results.md).
+
+- **Common-clock normal form and ordered zero pulses (`GES-R1`).** — *Proved
+  for every positive integer-admissible legal bridge on a positive
+  loss-ladder row.* The accumulated zero-prefix coordinate
+  $\mathfrak p_t(L)=U_t-L_t$ is monotone from zero to $z$, and the scaled odd
+  state satisfies
+
+  ```math
+  2X_{t+1}^{\mathrm{clk}}(L)-3X_t^{\mathrm{clk}}(L)
+  =2^{\mathfrak p_t(L)}.
+  ```
+
+  The source has an exact ordered decomposition into one terminal dyadic step
+  pulse for each zero level.  The recurrence is a direct refinement of the
+  existing IA-R2.0 gauge, not a second Green operator.
+
+- **Common-clock comparison and ordered-pulse forcing (`GES-R2`).** — *Proved
+  for two distinct positive integer-admissible legal profiles on one row.*
+  Their scaled difference is everywhere nonzero and solves a
+  constant-coefficient recurrence forced by an ordered family of signed
+  interval pulses.  The response ratio is drawn toward the dyadic control
+  ratio at each phase, with full-cycle homogeneous contraction exactly
+  $3^u/2^n$.  This refines but does not replace IA-R2.14 or CTF-R7/CTF-R12a.
+
+- **Legal upper envelope and localized odd crossing flux (`GES-R3`).** —
+  *Proved for every GES-R2 pair.* Selecting the larger common-clock state at
+  each phase produces a legal upper exponent path.  Every sign crossing
+  transfers one positive even flux from the lower source to the upper source;
+  the upper circuit remains positive integral and legal but acquires a local
+  odd source coefficient $c_t^{\mathrm{odd}}\ge3$.  The lower selected path is
+  not asserted legal.
+
+- **Global crossing flux and conditional root-state descent (`GES-R4`).** —
+  *Proved; flux neutrality remains conditional.* The weighted crossing flux
+  $\Phi_{\mathrm{cr}}$ lies in $4\mathbb Z_{\ge0}$ and exactly measures the
+  OAC normalized-mass increase from the larger-root profile to the legal upper
+  path.  If $D\mid\Phi_{\mathrm{cr}}$, that path is a positive decoded legal
+  profile with rooted state smaller by $4r$.  This is not a nested ideal child
+  or lower OAC rung.
+
+- **Strict Green-uncrossing source energy (`GES-R5`).** — *Proved for every
+  GES-R3 pair.* Uncrossing preserves total source and decreases quadratic
+  source energy by
+
+  ```math
+  12\sum_{t\in\mathcal C(L,M)}
+  |\Delta_t^{\mathrm{clk}}\Delta_{t+1}^{\mathrm{clk}}|.
+  ```
+
+  It localizes dissipation but does not purify the odd crossing coefficients.
+  The theorem is distinct from IA-R3.37's boundary-polynomial Fourier energy.
+
+- **Carry overshoot as exact pseudo-orbit drift (`GES-R6`).** — *Proved for a
+  decoded OAC parent and legal child obtained by removable-filter deletion.*
+  If $S_+(F)=mD+e$, the nearest integer rung target has exact one-period child
+  drift $4e/2^n$, and every prefix transports its discrepancy by
+  $(3^o/2^\ell)(4e/D)$.  For a strict first crossing of corner rank at least
+  five, the integer target must leave the child parity itinerary before the
+  end of the word.  No theorem forces later rejoining or neutral envelope
+  flux.
+
+The ordered-pulse no-crossing statement `GES-C1` and integral
+shadowing--flux completion `GES-C2` are conjectural and unavailable as
+premises.
+
+### 1.2j Charged order-ideal bridge
 
 Source:
 [`charged-order-ideal-results.md`](unbounded-trajectories/charged-order-ideal/charged-order-ideal-results.md).

@@ -30,6 +30,10 @@ excluded legal channel.
 - [Order-Apéry carry](./order-apery-carry/) — active all-row positive
   synthesis for the common weighted triangle, order atom, no-wrap extremal
   rigidity, and exposed monotone carry completion.
+- [Green envelope and integer shadowing](./green-envelope-shadowing/) — active
+  contained dynamics workspace for common-clock comparison, legal response
+  envelopes, localized crossing flux, and the pseudo-orbit meaning of OAC
+  carry defects.
 - [Charged order-ideal bridge](../unbounded-trajectories/charged-order-ideal/) — UT-hosted cross-program
   theorem layer proving the lifted-charge affine leaf and exact $e=0$ OAC
   specialization while keeping the open continuation boundary explicit.
@@ -84,6 +88,7 @@ Each retained workspace states its current role in its own README.
 | [Wall unification](./wall-unification/) | Retained lift, carry, first-loss, and closure-gap source library. |
 | [Word-floor exclusion](./word-floor-exclusion/) | Frozen Archimedean classification module; its standalone terminal route is closed. |
 | [Order-Apéry carry](./order-apery-carry/) | Active all-row positive closure synthesis; ER and MCC are the lead debts. |
+| [Green envelope and integer shadowing](./green-envelope-shadowing/) | Active cross-module dynamics layer for envelope legality, crossing-flux purification, and integer shadowing. |
 | [Signed descent polygon](./signed-descent-polygon/) | Active coprime/signed theorem source for the OAC extremal and carry branches. |
 | [Signed descent noncoprime](./signed-descent-noncoprime/) | Active torsion-sheet theorem source for period, new decoding, transverse loss, seam carry, and ground localization. |
 | [Negative-determinant cycles](./negative-determinant-cycles/) | Completed sign audit, exact negative specimens, and low-descent direct-obstruction source library. |

@@ -63,10 +63,15 @@ Topic subfolders (each has its own `README.md`):
   map to least `3x+q` offset fibers for `n <= 12`, with a Bokeh HTML view and
   a first Hercher-generalization read.
 - `theory-result-index.md` is the comprehensive catalog of distinct canonical
-  named proved results across the repository. Standalone theorems are stated
-  precisely in current notation; smaller named chain results are retained at
-  minimum by name, proof status, and source. Open, empirical, falsified, and
-  strategic material belongs in results, work, and directions files instead.
+  named analytic or symbolic proved results across the repository. Standalone
+  theorems are stated precisely in current notation; smaller named chain
+  results are retained at minimum by name, proof status, and source.
+  Exceptional exact certificates that discharge a named closure-route
+  obligation or establish a novel major bound/exclusion also belong in this
+  theorem stack. Other durable computational findings belong in workspace
+  empirical-results files and the empirical index; supporting computations
+  remain in `working_data/` and work ledgers. Open, falsified, and strategic
+  material belongs in results, work, and directions files as appropriate.
   The index supersedes the older `archive/theoretical-overview-map.md`.
 - `empirical-result-index.md` is the companion catalog for reviewed exact
   censuses and statistically documented samples. It records population,
@@ -189,6 +194,11 @@ Topic subfolders (each has its own `README.md`):
   synthesis. It contains OAC-R1--OAC-R6, the audited received snapshot, the
   first-crossing corner lemma, and the ER/MCC direction; SDP and SDN remain
   its authoritative branch-specific theorem sources.
+- `integer-admissibility/green-envelope-shadowing/` is the contained dynamic
+  companion for the common-clock normal form, legal response envelopes,
+  localized odd crossing flux, strict uncrossing energy, and integer
+  pseudo-orbit shadowing. It imports the canonical IA/CTF Green library and
+  OAC carry data without renaming them.
 - `integer-admissibility/central-bridge/` contains CBR-R1--CBR-R8: canonical
   boundary extraction and inversion, nested layers, positive/full-support
   repayment, all-gap packing, boundary energy, low-height octave ordering,
