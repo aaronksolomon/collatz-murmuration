@@ -127,6 +127,9 @@ Thus $g_t$ counts only the zero steps after odd step $t$, whereas the physical s
 |---|---|---|---|
 | Temporal canonical bridge | Legal bridge height vector in temporal order | $L=(L_t)_{t\in\mathbb Z/u\mathbb Z}$ | Retained |
 | Mechanical increment word | $\left\lfloor (t+1)z/u\right\rfloor-\left\lfloor tz/u\right\rfloor$ | $a=(a_t)_t$ | Retained |
+| Common-clock zero-prefix coordinate | $U_t-L_t=\sum_{s=0}^{t-1}g_s(L)$ for displayed $0\le t\le u$ | $\mathfrak p_t(L)$ | GES-R1; avoids bare $P_t$, which is reserved elsewhere for a suffix multiplier |
+| Common-clock scaled odd state | $2^{\mathfrak p_t(L)}x_t(L)$ for a positive integer-admissible legal profile | $X_t^{\mathrm{clk}}(L)$ | GES-R1; scaled state, not a new Green operator and not the retired historical mechanical-response $Z$ |
+| Global Green-crossing flux | $\sum_t2^t3^{u-1-t}f_t^{\mathrm{cr}}$ for an oriented pair in the GES-R3 envelope construction | $\Phi_{\mathrm{cr}}(M,L)$ | GES-R4; $D$-neutrality is a conditional branch, not part of the definition |
 | Knight-ordered bridge | $L_r^{\mathrm K}:=L_{\pi(r)}$, where $\pi$ inverts $t\mapsto[tz]_u$ | $L_r^{\mathrm K}$ | $H_r^{\mathrm K}$ |
 | Rooted reduced bridge on sheet $s$ | The endpoint-marked path $(L_t^{[s]})_{0\le t\le u_0}$ with $L_0^{[s]}=L_{u_0}^{[s]}=0$ in the proved reduced-block decomposition domain | $L^{[s]}$ | $K^{(j)}$ |
 | Bridge height | $\max_tL_t=\max_rL_r^{\mathrm K}$ | $\operatorname{ht}(L)$ | $M(L)$ |

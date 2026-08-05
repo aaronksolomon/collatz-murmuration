@@ -1,0 +1,1342 @@
+# Result of this round
+
+The most promising dynamic direction is a **Green-envelope / integer-shadowing formulation**.
+
+It gives a cleaner answer to the recurring compatibility problem:
+
+> Arithmetic, positivity, order, and symbolic dynamics meet at one precise interface:
+> **coordinatewise Green order is compatible with legality, but a Green crossing creates a localized odd source defect.**
+
+This round does not close the coprime branch. It does produce an exact dynamic normal form, a canonical decomposition of every legal profile, and an uncrossing theorem with a strict energy law. It also gives the carry overshoot (e) an exact dynamical meaning as a one-period pseudo-orbit drift.
+
+The principal new conclusion is:
+
+[
+\boxed{
+\text{The remaining incompatibility is not diffuse global cancellation;}
+\quad
+\text{it is purification of localized Green-crossing flux.}
+}
+]
+
+The packet identifies positive Green no-crossing and full-scale neutral-filter existence as open interfaces.  The constructions below sharpen both interfaces without assuming either.
+
+---
+
+# I. Constant-coefficient common-clock dynamics
+
+The variable-coefficient bridge operator can be conjugated away completely.
+
+For a legal profile (L), retain
+
+[
+U_t:=\left\lfloor\frac{tz}{u}\right\rfloor,
+\qquad
+g_t=a_t+L_t-L_{t+1}\ge0.
+]
+
+The packet gives
+
+[
+j_t=t+U_t-L_t,
+\qquad
+j_{t+1}-j_t=g_t+1,
+]
+
+together with the positive odd-state recurrence. 
+
+Introduce the temporary **common-clock deficit**
+
+[
+\mathfrak p_t(L):=U_t-L_t.
+\tag{1}
+]
+
+Then
+
+[
+\mathfrak p_0=0,
+\qquad
+\mathfrak p_u=z,
+\qquad
+\mathfrak p_{t+1}-\mathfrak p_t=g_t\ge0,
+\tag{2}
+]
+
+and
+
+[
+0\le\mathfrak p_t\le U_t.
+\tag{3}
+]
+
+Thus a legal bridge is equivalently a nondecreasing lattice path from (0) to (z), constrained below the mechanical ceiling (U_t).
+
+Now let (x_t(L)) be the decoded odd cycle state and define
+
+[
+\boxed{
+Z_t(L):=2^{\mathfrak p_t(L)}x_t(L).
+}
+\tag{4}
+]
+
+Because (x_t) is odd, (Z_t) is a positive integer and
+
+[
+\nu_2(Z_t)=\mathfrak p_t.
+\tag{5}
+]
+
+Multiplying
+
+[
+2^{g_t+1}x_{t+1}-3x_t=1
+]
+
+by (2^{\mathfrak p_t}), and using
+
+[
+\mathfrak p_{t+1}=\mathfrak p_t+g_t,
+]
+
+gives the exact constant-coefficient recurrence
+
+[
+\boxed{
+2Z_{t+1}-3Z_t=2^{\mathfrak p_t}.
+}
+\tag{6}
+]
+
+Its boundary condition is
+
+[
+\boxed{
+Z_u=2^zZ_0.
+}
+\tag{7}
+]
+
+Since (Z_0=x_0), iteration of (6) gives
+
+[
+D x_0
+=====
+
+\sum_{t=0}^{u-1}
+2^{t+\mathfrak p_t}3^{u-1-t}
+============================
+
+\rho(L).
+\tag{8}
+]
+
+## Why this matters
+
+All mechanical variation has moved into one monotone exponent path
+
+[
+0=\mathfrak p_0\le\mathfrak p_1\le\cdots\le\mathfrak p_u=z.
+]
+
+The dynamic operator is now always
+
+[
+2,\mathrm{shift}-3.
+]
+
+This common-clock coordinate simultaneously contains:
+
+* the legal order;
+* cumulative zero positions;
+* the binary one-position list (j_t=t+\mathfrak p_t);
+* the odd-state dynamics;
+* the Green response;
+* the first and last carry contacts.
+
+It is not merely another static presentation. It is a genuine dynamic simplification.
+
+---
+
+# II. Comparing two profiles
+
+Let (L) and (M) be two positive integer-admissible profiles on the same row. Put
+
+[
+P_t:=\mathfrak p_t(L),
+\qquad
+Q_t:=\mathfrak p_t(M),
+]
+
+[
+Z_t:=Z_t(L),
+\qquad
+W_t:=Z_t(M),
+]
+
+and
+
+[
+Y_t:=W_t-Z_t\in\mathbb Z.
+\tag{9}
+]
+
+Subtracting their common-clock equations gives
+
+[
+\boxed{
+2Y_{t+1}-3Y_t=2^{Q_t}-2^{P_t}.
+}
+\tag{10}
+]
+
+The endpoint condition is
+
+[
+Y_u=2^zY_0.
+\tag{11}
+]
+
+If the profiles lie on decoded rungs differing by (m), then
+
+[
+\boxed{
+Y_0=4m
+}
+\tag{12}
+]
+
+after orienting the larger root state first.
+
+Equation (10) is the dynamic form of the same-class Green problem.
+
+## Nonvanishing
+
+If (Y_t=0), then
+
+[
+2^{P_t}x_t(L)=2^{Q_t}x_t(M).
+]
+
+Both (x_t) are odd, so unique (2)-adic valuation forces
+
+[
+P_t=Q_t,
+\qquad
+x_t(L)=x_t(M).
+]
+
+The next gap is determined by (\nu_2(3x_t+1)); consequently the two profiles agree forward and hence cyclically. Therefore distinct decoded profiles satisfy
+
+[
+\boxed{
+Y_t\ne0\quad\text{for every }t.
+}
+\tag{13}
+]
+
+Green no-crossing is now exactly the assertion that the integer solution (Y) of (10) has constant sign.
+
+---
+
+# III. Ratio dynamics: a forced contractive filter
+
+Define
+
+[
+R_t:=\frac{W_t}{Z_t},
+\qquad
+S_t:=2^{Q_t-P_t}.
+]
+
+From (6),
+
+[
+R_{t+1}
+=======
+
+\frac{3W_t+2^{Q_t}}{3Z_t+2^{P_t}}.
+]
+
+Since (Z_t=2^{P_t}x_t(L)), this becomes
+
+[
+\boxed{
+R_{t+1}
+=======
+
+(1-\theta_t)R_t+\theta_tS_t,
+\qquad
+\theta_t:=\frac1{3x_t(L)+1}.
+}
+\tag{14}
+]
+
+Thus the repayment ratio is moved at each step toward the dyadic control ratio (S_t), without overshooting it.
+
+Furthermore,
+
+[
+1-\theta_t
+==========
+
+\frac{3x_t(L)}{3x_t(L)+1},
+]
+
+so
+
+[
+\boxed{
+\prod_{t=0}^{u-1}(1-\theta_t)
+=============================
+
+\frac{3^u}{2^n}.
+}
+\tag{15}
+]
+
+This gives a precise interpretation of Green nonlocality:
+
+* (S_t) is the symbolic, dyadic forcing;
+* (R_t) is its globally filtered response;
+* the full-cycle contraction is exactly (3^u/2^n<1).
+
+A sign crossing of (Y_t), equivalently a crossing of (R_t) through (1), is therefore a delayed response to an opposing height/control order. It is not a generic local event.
+
+---
+
+# IV. Canonical decomposition into ordered zero pulses
+
+The monotone path (\mathfrak p_t) gives a simpler decomposition of (L) than arbitrary caps or filters.
+
+For (1\le h\le z), define the hitting time
+
+[
+\tau_L(h)
+:=
+\min{0\le t\le u:\mathfrak p_t(L)\ge h}.
+\tag{16}
+]
+
+Because (\mathfrak p_t\le U_t),
+
+[
+\boxed{
+\tau_L(h)\ge
+\left\lceil\frac{hu}{z}\right\rceil.
+}
+\tag{17}
+]
+
+Since
+
+[
+2^r
+===
+
+1+\sum_{h=1}^{r}2^{h-1},
+]
+
+we have
+
+[
+\boxed{
+2^{\mathfrak p_t(L)}
+====================
+
+1+
+\sum_{h=1}^{z}
+2^{h-1}\mathbf1_{{t\ge\tau_L(h)}}.
+}
+\tag{18}
+]
+
+Thus every legal source is a sum of (z) nested terminal step sources.
+
+Substituting into (8) gives the exact positive decomposition
+
+[
+\boxed{
+\begin{aligned}
+D x_0(L)
+={}&3^u-2^u\
+&+
+\sum_{h=1}^{z}
+2^{h-1+\tau_L(h)}
+\left(
+3^{u-\tau_L(h)}
+---------------
+
+2^{u-\tau_L(h)}
+\right).
+\end{aligned}
+}
+\tag{19}
+]
+
+For two profiles,
+
+[
+\boxed{
+2^{Q_t}-2^{P_t}
+===============
+
+\sum_{h=1}^{z}
+2^{h-1}
+\left(
+\mathbf1_{{t\ge\tau_M(h)}}
+--------------------------
+
+\mathbf1_{{t\ge\tau_L(h)}}
+\right).
+}
+\tag{20}
+]
+
+Each level (h) therefore contributes exactly one signed interval pulse: the interval between the two hitting times.
+
+## Interpretation
+
+The Green difference is not driven by an arbitrary signed vector. It is a weighted sum of an **ordered family of dyadic interval pulses**, one pulse per zero level.
+
+This is the cleanest current formulation of the no-crossing problem:
+
+> Can an ordered system of dyadic interval pulses have a mixed-sign integral Green response with root value (4m)?
+
+That is a considerably narrower question than the original same-class Green statement.
+
+It also identifies where total positivity or variation-diminishing methods should be applied: not directly to arbitrary bridge sources, but to the Green responses of the interval-pulse system (20).
+
+---
+
+# V. Green upper-envelope theorem
+
+The strongest unconditional result of this round concerns what happens if Green no-crossing fails.
+
+Define
+
+[
+Z_t^\uparrow:=\max{Z_t,W_t},
+\qquad
+Z_t^\downarrow:=\min{Z_t,W_t}.
+\tag{21}
+]
+
+Let (P_t^\uparrow) be (P_t) or (Q_t), according to which trajectory realizes (Z_t^\uparrow). Define (P_t^\downarrow) similarly.
+
+Let
+
+[
+\mathcal C
+:=
+{t:Y_tY_{t+1}<0}
+\tag{22}
+]
+
+be the Green-crossing set and define the crossing flux
+
+[
+\boxed{
+f_t
+:=
+2|Y_{t+1}|\mathbf1_{{t\in\mathcal C}}.
+}
+\tag{23}
+]
+
+## Theorem A — legal upper envelope
+
+The selected upper path is legal:
+
+[
+\boxed{
+0=P_0^\uparrow
+\le P_1^\uparrow
+\le\cdots
+\le P_u^\uparrow=z,
+\qquad
+P_t^\uparrow\le U_t.
+}
+\tag{24}
+]
+
+### Proof at a switch
+
+Suppose
+
+[
+Y_t>0,
+\qquad
+Y_{t+1}<0.
+]
+
+Then (10) forces
+
+[
+2^{Q_t}<2^{P_t},
+\qquad
+Q_t<P_t.
+]
+
+At phase (t), the upper trajectory is (M), so
+
+[
+P_t^\uparrow=Q_t.
+]
+
+At phase (t+1), it is (L), and
+
+[
+P_{t+1}^\uparrow=P_{t+1}\ge P_t>Q_t.
+]
+
+Thus the selected path rises across the switch. The opposite switch is symmetric.
+
+This proves that coordinatewise Green maximum preserves symbolic legality.
+
+---
+
+## Theorem B — exact envelope-flux equations
+
+The envelopes satisfy
+
+[
+\boxed{
+2Z_{t+1}^\uparrow-3Z_t^\uparrow
+===============================
+
+2^{P_t^\uparrow}+f_t,
+}
+\tag{25}
+]
+
+and
+
+[
+\boxed{
+2Z_{t+1}^\downarrow-3Z_t^\downarrow
+===================================
+
+2^{P_t^\downarrow}-f_t>0.
+}
+\tag{26}
+]
+
+Away from a crossing, (f_t=0), and each envelope simply follows one original profile.
+
+At a crossing, the same positive flux is transferred from the lower source to the upper source.
+
+### Local proof
+
+Again suppose (Y_t>0>Y_{t+1}). Write
+
+[
+Q_t=p,
+\qquad
+P_t=p+h,
+\qquad
+h>0.
+]
+
+Because
+
+[
+Y_t
+===
+
+2^p k
+]
+
+for an odd positive integer (k), (10) gives
+
+[
+2Y_{t+1}
+========
+
+2^p\left(3k+1-2^h\right).
+]
+
+The sign reversal implies
+
+[
+2^h-1-3k>0.
+]
+
+Hence
+
+[
+f_t
+===
+
+# 2|Y_{t+1}|
+
+2^p\left(2^h-1-3k\right).
+\tag{27}
+]
+
+The upper source at the switch is
+
+[
+2^p+f_t
+=======
+
+2^p\left(2^h-3k\right),
+]
+
+while the lower source is
+
+[
+2^{p+h}-f_t
+===========
+
+2^p(1+3k).
+]
+
+Both are strictly positive, proving (25)–(26).
+
+---
+
+## Theorem C — odd source purity defect
+
+At a Green crossing,
+
+[
+\boxed{
+2^{P_t^\uparrow}+f_t
+====================
+
+2^{P_t^\uparrow}c_t,
+}
+\tag{28}
+]
+
+where
+
+[
+\boxed{
+c_t\in{3,5,7,\ldots}.
+}
+\tag{29}
+]
+
+Indeed,
+
+[
+c_t
+===
+
+# 1+\frac{f_t}{2^{P_t^\uparrow}}
+
+2^h-3k,
+]
+
+which is a positive odd integer; equality (c_t=1) is excluded by the strict sign reversal.
+
+Consequently, the upper envelope is an exact positive integral generalized Collatz circuit
+
+[
+\boxed{
+2^{g_t^\uparrow+1}X_{t+1}^\uparrow
+----------------------------------
+
+# 3X_t^\uparrow
+
+c_t,
+}
+\tag{30}
+]
+
+with
+
+[
+c_t=
+\begin{cases}
+1,&t\notin\mathcal C,\
+\text{odd and at least }3,&t\in\mathcal C.
+\end{cases}
+]
+
+This is the central localization result:
+
+[
+\boxed{
+\text{A Green crossing does not destroy legality or positivity;}
+\quad
+\text{it destroys only unit-source purity.}
+}
+]
+
+That is a much more precise description of the missing compatibility.
+
+---
+
+# VI. Crossing flux and exact descent
+
+Put
+
+[
+\Phi_{\mathrm{Gr}}
+:=
+\sum_{t=0}^{u-1}
+2^t3^{u-1-t}f_t.
+\tag{31}
+]
+
+Let (\widehat L) denote the legal profile corresponding to the upper path (P^\uparrow). Iterating (25) gives
+
+[
+\boxed{
+D\max{x_0(L),x_0(M)}
+====================
+
+\rho(\widehat L)+\Phi_{\mathrm{Gr}}.
+}
+\tag{32}
+]
+
+A crossing cannot occur at (t=0), since (P_0=Q_0=0) gives
+
+[
+2Y_1=3Y_0
+]
+
+and preserves the sign. Since every (f_t) is even, it follows that
+
+[
+\boxed{
+\Phi_{\mathrm{Gr}}\in4\mathbb Z_{\ge0}.
+}
+\tag{33}
+]
+
+The OAC normalization has
+
+[
+\rho(L)=\rho_{\mathrm{mech}}-4S_+(I(L)).
+]
+
+The weight/loss normalization is part of the proved OAC model.  Therefore
+
+[
+\boxed{
+S_+\bigl(I(\widehat L)\bigr)
+----------------------------
+
+# S_+\bigl(I(L_{\mathrm{root;max}})\bigr)
+
+\frac{\Phi_{\mathrm{Gr}}}{4}.
+}
+\tag{34}
+]
+
+## Neutral-flux consequence
+
+If
+
+[
+D\mid\Phi_{\mathrm{Gr}},
+]
+
+then, because (D) is odd and (\Phi_{\mathrm{Gr}}\in4\mathbb Z),
+
+[
+\Phi_{\mathrm{Gr}}=4rD
+]
+
+for some (r\ge1). Equation (32) becomes
+
+[
+\rho(\widehat L)
+================
+
+D\left(
+x_{\max}-4r
+\right).
+]
+
+Thus:
+
+[
+\boxed{
+D\mid\Phi_{\mathrm{Gr}}
+\Longrightarrow
+\widehat L
+\text{ is a new positive integer-admissible legal profile}
+}
+\tag{35}
+]
+
+with strictly smaller rooted state.
+
+So a Green crossing has only two possibilities:
+
+[
+\boxed{
+\begin{array}{ll}
+\textbf{neutral crossing flux:}
+&
+\text{it creates an actual smaller decoded legal profile};
+[1mm]
+\textbf{nonnneutral crossing flux:}
+&
+\text{all failure is concentrated in the sparse positive flux }
+\Phi_{\mathrm{Gr}}.
+\end{array}
+}
+\tag{36}
+]
+
+This is a genuine descent-or-defect dichotomy, not another generic restriction.
+
+---
+
+# VII. Strict Green uncrossing energy
+
+The envelope construction also has a strict Lyapunov law.
+
+At each phase put
+
+[
+s_t^L:=2^{P_t},
+\qquad
+s_t^M:=2^{Q_t},
+]
+
+[
+s_t^\uparrow:=2^{P_t^\uparrow}+f_t,
+\qquad
+s_t^\downarrow:=2^{P_t^\downarrow}-f_t.
+]
+
+Then
+
+[
+s_t^\uparrow+s_t^\downarrow
+===========================
+
+s_t^L+s_t^M.
+\tag{37}
+]
+
+At a crossing,
+
+[
+\boxed{
+s_t^\uparrow s_t^\downarrow
+---------------------------
+
+# s_t^Ls_t^M
+
+6|Y_tY_{t+1}|.
+}
+\tag{38}
+]
+
+Since the sums agree,
+
+[
+\boxed{
+(s_t^L)^2+(s_t^M)^2
+-------------------
+
+# (s_t^\uparrow)^2-(s_t^\downarrow)^2
+
+12|Y_tY_{t+1}|.
+}
+\tag{39}
+]
+
+Summing gives
+
+[
+\boxed{
+\begin{aligned}
+&\sum_t
+\left[
+(s_t^L)^2+(s_t^M)^2
+\right]
+-------
+
+\sum_t
+\left[
+(s_t^\uparrow)^2+(s_t^\downarrow)^2
+\right]
+\
+&\qquad\qquad
+=============
+
+12
+\sum_{t\in\mathcal C}|Y_tY_{t+1}|.
+\end{aligned}
+}
+\tag{40}
+]
+
+Thus coordinatewise Green uncrossing:
+
+* preserves total source;
+* preserves positivity and integrality;
+* makes the upper symbolic path legal;
+* strictly decreases quadratic source energy;
+* localizes the loss of Collatz purity at the crossing set.
+
+This is the conservation/dissipation law that was missing from the earlier static organization.
+
+## Limitation
+
+Energy decrease alone is not closure. The uncrossed sources are not both pure powers of two. The exact remaining question is whether the odd factors (c_t\ge3) can exist in a minimal positive full-(D) configuration without yielding a neutral subflux.
+
+So the obstruction has moved from “arbitrary Green crossing” to:
+
+[
+\boxed{
+\text{Can localized odd crossing sources be purified back to unit sources?}
+}
+]
+
+---
+
+# VIII. Carry overshoot as an exact pseudo-orbit drift
+
+The higher-skip defect (e) also has a direct dynamical meaning.
+
+Let (I) be a decoded parent with rooted integer state (x), and let (F) be a removable filter satisfying
+
+[
+S_+(F)=mD+e,
+\qquad
+m\ge1,
+\qquad
+0\le e<D.
+\tag{41}
+]
+
+Let (M) be the legal child obtained by deleting (F). Since deletion reduces ideal mass,
+
+[
+\rho(M)
+=======
+
+# \rho(I)+4S_+(F)
+
+D(x+4m)+4e.
+\tag{42}
+]
+
+Define the exact integer rung target
+
+[
+x^\dagger:=x+4m.
+\tag{43}
+]
+
+The rational periodic point of the child word is
+
+[
+x_M
+===
+
+x^\dagger+\frac{4e}{D}.
+\tag{44}
+]
+
+Now apply the affine return map of the child word to (x^\dagger):
+
+[
+\begin{aligned}
+T_{w(M)}(x^\dagger)
+&=
+\frac{3^ux^\dagger+\rho(M)}{2^n}\
+&=
+\frac{3^ux^\dagger+Dx^\dagger+4e}{2^n}.
+\end{aligned}
+]
+
+Therefore
+
+[
+\boxed{
+T_{w(M)}(x^\dagger)
+===================
+
+x^\dagger+\frac{4e}{2^n}.
+}
+\tag{45}
+]
+
+This is an exact identity.
+
+## Interpretation
+
+The overshoot (e) is not merely the positive residue
+
+[
+S_+(F)-mD.
+]
+
+It is exactly the numerator of the one-period drift of the nearest integer rung target under the child word:
+
+[
+\boxed{
+e=0
+\iff
+x^\dagger\text{ is a true periodic point of }w(M);
+}
+]
+
+[
+\boxed{
+e>0
+\iff
+x^\dagger\text{ is a positive pseudo-periodic integer target with drift }
+4e/2^n.
+}
+]
+
+For a prefix (W) of physical length (\ell) containing (o) one-bits, the discrepancy transports exactly as
+
+[
+\boxed{
+T_W(x_M)-T_W(x^\dagger)
+=======================
+
+\frac{3^o}{2^\ell}\frac{4e}{D}.
+}
+\tag{46}
+]
+
+This is the desired joint endpoint picture:
+
+* the binary front records when the transported discrepancy first breaks the child parity cylinder;
+* the ternary rear records how a corrected itinerary could rejoin and close;
+* the same scalar (e) is transported throughout.
+
+The current first-crossing theorem gives
+
+[
+0<e<\frac{D}{r-1}
+]
+
+for a strict (r)-corner first-crossing core.  Therefore, if (r\ge5),
+
+[
+0<4e<D<2^n.
+]
+
+Hence
+
+[
+0<
+T_{w(M)}(x^\dagger)-x^\dagger
+<1.
+\tag{47}
+]
+
+An integer that followed the entire parity word (w(M)) would be sent to an integer after those (n) parity steps. Equation (47) is nonintegral, so:
+
+[
+\boxed{
+r\ge5
+\Longrightarrow
+x^\dagger
+\text{ must depart from the child itinerary before the end of the word.}
+}
+\tag{48}
+]
+
+This is an unconditional symbolic-divergence theorem for the high-corner near-miss branch.
+
+The low-corner cases (r\le4) remain sparse direct-arithmetic objects.
+
+---
+
+# IX. What the dynamic problem has become
+
+The two constructions fit together.
+
+## A. Two decoded profiles
+
+If two decoded profiles exist on one row, their common-clock difference satisfies (10).
+
+* If it has constant sign, the profiles are Green ordered.
+* If it crosses, the legal upper envelope carries a positive odd defect flux.
+* If that flux is neutral, it creates a smaller decoded legal profile.
+* If it is nonneutral, the entire failure is localized in (\Phi_{\mathrm{Gr}}).
+
+## B. A first-crossing near miss
+
+A first-crossing child has a rational periodic point just above the integer lower-rung target.
+
+* For (r\ge5), that integer target must depart from the formal child itinerary.
+* The transported discrepancy is exactly (46).
+* Any later rejoining or closing must reconcile the binary entrance and ternary exit with the same scalar defect (e).
+
+This gives the dynamic closure picture:
+
+[
+\boxed{
+\begin{array}{c}
+\text{first-crossing overshoot }e
+\
+\Downarrow
+\
+\text{forced symbolic departure of an integer pseudo-orbit}
+\
+\Downarrow
+\
+\text{Green-envelope crossing flux}
+\
+\Downarrow
+\
+\text{neutral flux descent or a localized odd-source obstruction}.
+\end{array}
+}
+\tag{49}
+]
+
+This is substantially more unified than treating Green crossing, endpoint valuations, carry defect, and legal decomposition as separate programs.
+
+---
+
+# X. The strongest remaining theorem
+
+The natural master target is now a dynamic closing lemma.
+
+## Integral shadowing–flux completion
+
+> Let (I) be a cycle-facing decoded coprime parent and let (F) be an inclusion-minimal first-crossing filter with
+> [
+> S_+(F)=D+e,\qquad e>0.
+> ]
+> Let (M) be the resulting legal rational child and let
+> [
+> x^\dagger=x(I)+4.
+> ]
+> Compare the actual integer Collatz itinerary of (x^\dagger) with the formal positive itinerary of (M).
+>
+> Then either:
+>
+> 1. the first binary departure and terminal ternary correction are incompatible; or
+> 2. their common-clock upper envelope carries a positive flux
+>    [
+>    \Phi_{\mathrm{Gr}}\in D\mathbb Z_{>0},
+>    ]
+>    producing a strict decoded legal descent.
+
+This is the exact kind of compatibility theorem the project has repeatedly approached. It combines:
+
+* arithmetic through (D)-neutrality;
+* positivity through the Green cone;
+* order through the legal upper envelope;
+* symbolic dynamics through itinerary departure and rejoining;
+* endpoint valuations through transport of (e).
+
+It would close the exposed branch without requiring every first crossing itself to hit (D).
+
+---
+
+# XI. A separate, cleaner Green target
+
+The positive Green no-crossing conjecture can now be stated without the bridge matrix.
+
+## Ordered-pulse integrality conjecture
+
+Let (P,Q) be nondecreasing integer paths satisfying
+
+[
+P_0=Q_0=0,
+\qquad
+P_u=Q_u=z,
+\qquad
+0\le P_t,Q_t\le U_t.
+]
+
+Suppose
+
+[
+Y_t\in\mathbb Z,
+\qquad
+2Y_{t+1}-3Y_t=2^{Q_t}-2^{P_t},
+\qquad
+Y_u=2^zY_0.
+]
+
+Then
+
+[
+\boxed{
+Y_0>0
+\Longrightarrow
+Y_t>0\quad\forall t.
+}
+\tag{OPI}
+]
+
+For decoded profiles, (Y_0\in4\mathbb Z).
+
+This is the common-clock form of Green no-crossing. It is much more concrete than the original matrix statement. The source is an ordered interval-pulse family via (20).
+
+A proof would be valuable, but it would not alone close MCC: it orders already-existing decoded profiles rather than creating a lower decoded child. Its highest leverage is:
+
+* uniqueness and ordering of decoded rungs;
+* exclusion of paired low-rung atoms;
+* control of any descent chain after a neutral filter has been found.
+
+The packet’s original no-crossing interface remains explicitly open. 
+
+---
+
+# XII. Direction assessment
+
+| Direction                 | Result of this round                                              | Remaining difficulty                                          | Priority                         |
+| ------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------- | -------------------------------- |
+| Green no-crossing         | Reduced to the constant-coefficient ordered-pulse problem         | Prove OPI or find a counterexample                            | High, but secondary to existence |
+| Endpoint coupling         | Defect transports exactly by (3^o/2^\ell)                         | Convert departure and rejoining into contradiction/descent    | Very high                        |
+| Carry-defect conservation | (e) is exactly a one-period pseudo-orbit drift                    | Scalar residue alone remains generic                          | Use only with symbolic itinerary |
+| Decomposition of (L)      | Exact nested zero-pulse decomposition (18)–(20)                   | Removing a pulse changes the row, so it is not itself descent | High as analytic coordinate      |
+| Green envelope            | Upper envelope remains legal; crossings become odd source defects | Purify the localized flux                                     | Highest                          |
+| Quadratic Green energy    | Strict dissipation identity (40)                                  | Energy does not itself force purity                           | Supporting invariant             |
+
+The central direction is therefore not a general scalar invariant of (e). A scalar cokernel residue is too generic.
+
+The strongest direction is:
+
+[
+\boxed{
+\text{Green-envelope legality}
++
+\text{localized crossing flux}
++
+\text{integer pseudo-orbit shadowing}.
+}
+]
+
+---
+
+# XIII. Focused repository probe
+
+A counterexample-first computation can test the new dynamic core without another large legal-profile census.
+
+## 1. Ordered-pulse Green search
+
+Search states
+
+[
+(t,P_t,Q_t,Y_t)
+]
+
+under
+
+[
+0\le P_t,Q_t\le U_t,
+\qquad
+P_{t+1}\ge P_t,
+\qquad
+Q_{t+1}\ge Q_t,
+]
+
+[
+2Y_{t+1}=3Y_t+2^{Q_t}-2^{P_t},
+]
+
+with
+
+[
+Y_0=4m>0,
+\qquad
+Y_u=2^zY_0.
+]
+
+Seek any mixed-sign (Y). Track equal bridge height if the repository wants to test exactly the original same-height formulation.
+
+This is a dynamic-programming or SAT problem on the common-clock states, not an enumeration of all profile pairs.
+
+A counterexample would immediately falsify OPI and produce:
+
+* the two exponent paths;
+* the exact crossing set;
+* the envelope flux;
+* the odd coefficients (c_t);
+* the energy drop.
+
+Absence over a meaningful symbolic domain would clarify what additional invariant to prove.
+
+## 2. Envelope-flux audit
+
+For every same-class collision already available in modest panels, record
+
+[
+\mathcal C,\qquad
+f_t,\qquad
+P^\uparrow,\qquad
+c_t,\qquad
+\Phi_{\mathrm{Gr}}\bmod D,
+]
+
+and verify (25), (32), and (40).
+
+The purpose is not empirical evidence for Collatz closure. It is to determine whether nonneutral crossing flux exhibits:
+
+* bounded support;
+* forced low-(2)-adic shape;
+* repeated principal factors;
+* a systematic proper neutral subflux.
+
+## 3. Pseudo-orbit divergence audit
+
+For first-crossing cores with a genuine decoded-parent test context, record:
+
+[
+e,\qquad
+\frac{4e}{2^n},
+]
+
+the first parity-cylinder departure of (x^\dagger), and the last possible rejoining point allowed by the ternary suffix.
+
+This directly tests the proposed shadowing–flux completion theorem rather than expanding the first-crossing census.
+
+---
+
+# Final assessment
+
+This round does not reveal a simple hidden congruence. It does reveal a more singular dynamic obstruction.
+
+The variable bridge geometry collapses to
+
+[
+2Z_{t+1}-3Z_t=2^{\mathfrak p_t}
+]
+
+with (\mathfrak p_t) a monotone path.
+
+Within this coordinate:
+
+* Green order is ordinary trajectory order;
+* symbolic differences are ordered dyadic interval pulses;
+* a crossing preserves legality of the upper envelope;
+* the crossing produces a positive odd source (c_t\ge3);
+* the exact flux is conserved between the two envelopes;
+* quadratic source energy strictly decreases;
+* a neutral flux gives a new smaller decoded profile;
+* a carry overshoot (e) is exactly an integer pseudo-orbit drift.
+
+So the recurring compatibility statement can now be sharpened to:
+
+[
+\boxed{
+\text{Why can a positive integral legal upper envelope not carry
+a nonneutral localized odd crossing flux?}
+}
+]
+
+And for the exposed branch:
+
+[
+\boxed{
+\text{Why can an integer pseudo-periodic target not depart and rejoin
+without producing neutral Green flux?}
+}
+]
+
+Those are not further restrictions on an increasingly exotic survivor. They are two versions of one dynamic purification problem. That appears to be the clearest route toward an actual terminating theorem rather than another layer of survivor characterization.
