@@ -4,6 +4,48 @@
 
 ### Added
 
+- `docs/research/integer-admissibility/green-envelope-shadowing/`: new GES workspace with
+  results GES-R1–R6 (common-clock normal form, comparison/pulse forcing, legal upper
+  envelope, global crossing flux, strict uncrossing energy, carry overshoot pseudo-orbit).
+- `docs/research/integer-admissibility/order-apery-carry/directions/order-apery-carry-directions-03.md`:
+  active OAC directions epoch; closes binary-seam / higher-skip reconciliation.
+- `docs/research/integer-admissibility/order-apery-carry/order-apery-binary-seam-proof-audit-2026-08-04.md`,
+  `order-apery-exposed-carry-proof-audit-2026-08-04.md`: dated proof-audit records.
+- `docs/research/integer-admissibility/order-apery-carry/snapshots/`: four 2026-08-04
+  theory-return snapshots (exposed-carry, second-minimum, higher-skip, transverse-repair).
+- `docs/research/integer-admissibility/state-packets/ia-state-packet-10.md`,
+  `ia-state-provenance-10.md`: state packet current through 2026-08-04 (OAC-R1–R16, GES-R1–R6).
+- `docs/research/integer-admissibility/manuscript-v5/`: scaffold for v5 manuscript
+  reorganization (README, TODO, approval log, relocation map, editorial snapshots).
+- `tools/probe_ges_dynamic.py`: streaming Green-envelope / integer-shadowing probe.
+- `tools/probe_oac_first_crossing_cores.py`: streaming OAC first-crossing cores probe.
+- `tests/test_probe_ges_dynamic.py`, `tests/test_probe_oac_first_crossing_cores.py`: smoke tests.
+- Three GES notation entries added to `docs/research/symbol-glossary.md` and
+  `docs/research/integer-admissibility/ia-canonical-symbol-glossary.md`.
+
+### Changed
+
+- `AGENTS.md`: added reserved-terminology section (probe outcome / supporting evidence /
+  empirical result / theoretical result); sharpened results-file and empirical-file definitions.
+- `docs/research/results-file-standard.md`: added §0 reserved terminology, formula-first
+  requirement, `**Bound Result.**` and `**Compute Support.**` block labels.
+- `docs/research/empirical-result-index.md`: added selectivity note; date updated to 2026-08-04.
+- `docs/research/integer-admissibility/order-apery-carry/order-apery-carry-results.md`:
+  OAC-R7b through OAC-R16 promoted (exact second stratum, integral state envelope,
+  principal exact-carry exclusion, parity pin, comparable-carry rank growth,
+  noncoprime transverse residue, binary-seam unit-carry obstruction, four-state seam
+  compression, first-crossing budget trap, higher-carry defect walk).
+- `docs/research/integer-admissibility/order-apery-carry/order-apery-carry-work.md`:
+  four 2026-08-04 theory-return entries appended.
+- `docs/research/theory-result-index.md`: OAC-R7b–R16 entries added; new §1.2i
+  with GES-R1–R6 entries; GES-C1 and GES-C2 flagged as open conjectures.
+- `docs/research/README.md`, `docs/research/integer-admissibility/README.md`:
+  GES workspace registered in navigation and workspace table.
+- `docs/research/integer-admissibility/order-apery-carry/directions/order-apery-carry-directions-02.md`:
+  marked superseded; pointer to directions-03 added.
+- `docs/research/integer-admissibility/order-apery-carry/order-apery-carry-directions.md`:
+  stable pointer updated to directions-03.
+
 - `docs/research/integer-admissibility/abc-layer2-work-03.md`: blackboard ledger for
   L2-R28 critical-window session work.
 - `tools/probe_abc_layer2_l2r28_critical_window_census.py`: compact L2-R28 critical-window census.

@@ -16,7 +16,7 @@ preserved in [`TODO-completed.md`](./TODO-completed.md).
 
 ## P0 — IA Loss-Ladder Closure
 
-Added 2026-07-14; reframed 2026-07-18, 2026-08-01, and 2026-08-02.
+Added 2026-07-14; reframed 2026-07-18, 2026-08-01, 2026-08-02, and 2026-08-05.
 
 Objective: obtain a row-uniform exclusion of nontrivial integer-cycle words by
 proving higher-rung comparability and ground-rung exclusion on the exact
@@ -37,6 +37,28 @@ SDP-R18g--SDP-R18h: each rung has at most one rooted profile, and a neutral
 child is exactly a contained lower rung. The full torsion-sheet ladder and
 no-new-decoding gate govern the noncoprime extension. Theorem status
 continues to come from results and proof files.
+
+### Accepted 2026-08-05 OAC / GES promotion batch
+
+- [x] Added 2026-08-05 — Promote OAC-R7b through OAC-R16 to carry-results
+  and theory-result-index; add exposed-carry and binary-seam proof audits;
+  advance directions pointer to epoch 03.
+- [x] Added 2026-08-05 — Create GES workspace (GES-R1–R6); register GES
+  symbols in both glossaries; add §1.2i block to theory-result-index.
+- [x] Added 2026-08-05 — Record four 2026-08-04 OAC theory returns in work
+  ledger and snapshots.
+- [x] Added 2026-08-05 — Add state packet 10 (boundary OAC-R1–R16,
+  GES-R1–R6) and ia-state-provenance-10.
+- [x] Added 2026-08-05 — Scaffold manuscript-v5 directory with TODO, approval
+  log, and editorial snapshots.
+- [x] Added 2026-08-05 — Add probe_ges_dynamic and probe_oac_first_crossing_cores
+  with smoke tests.
+- [ ] Added 2026-08-05 — Resolve GES-C1 (ordered-pulse no-crossing) and
+  GES-C2 (integral shadowing–flux completion); these are the lead GES debts.
+- [ ] Added 2026-08-05 — Run probe_ges_dynamic on a nontrivial panel and
+  promote any durable structural findings to the GES empirical-results file.
+- [ ] Added 2026-08-05 — Run probe_oac_first_crossing_cores and record
+  first-crossing corner / overshoot data in working_data/.
 
 ### Accepted 2026-08-02 loss-ladder reconciliation
 
