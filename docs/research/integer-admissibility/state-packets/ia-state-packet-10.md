@@ -179,11 +179,11 @@ Put
 ```math
 r_t^{\mathrm{clk}}:=[tz]_u,
 \qquad
-\operatorname{Cell}(L):={(t,h):0\le t<u,\ 1\le h\le L_t\},
+\operatorname{Cell}(L):=\{(t,h):0\le t<u,\ 1\le h\le L_t\},
 ```
 
 ```math
-I(L):={r_t^{\mathrm{clk}}+u(h-1):(t,h)\in\operatorname{Cell}(L)\}.
+I(L):=\{r_t^{\mathrm{clk}}+u(h-1):(t,h)\in\operatorname{Cell}(L)\}.
 ```
 
 Section 6.6 identifies this indexed cell ideal with the complement of the

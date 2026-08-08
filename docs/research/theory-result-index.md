@@ -1996,7 +1996,484 @@ The ordered-pulse no-crossing statement `GES-C1` and integral
 shadowing--flux completion `GES-C2` are conjectural and unavailable as
 premises.
 
-### 1.2j Charged order-ideal bridge
+### 1.2j Adversarial nearest-lattice pseudocycle
+
+Source:
+[`adversarial-pseudocycle-results.md`](integer-admissibility/adversarial-pseudocycle/adversarial-pseudocycle-results.md).
+
+- **Canonical nearest-lattice shadow and quantized residual (`APS-R1`).** —
+  *Proved for every legal bridge on a binary-clock row with $D>1$.* The
+  coordinatewise nearest integer to the positive rational Green repayment has
+  an integral transfer residual in the fixed alphabets
+  $\{-2,-1,0,1,2\}$ or $\{-3,-2,-1,0,1,2,3\}$ according as $a_t=0$ or
+  $1$. Every nonintegral repayment satisfies
+
+  ```math
+  \operatorname{dist}_\infty(\boldsymbol\eta,\mathbb Z^u)\ge\frac17.
+  ```
+
+  The residual vanishes exactly when the repayment is integral. It is not the
+  canonical physical carry $\kappa$ or an OAC exact carry.
+
+- **Exact Green-numerator valuation (`APS-R2`).** — *Proved on the APS-R1
+  domain.* For
+  $N_t^{\mathrm{Green}}=\operatorname{Char}_{a,t}(\mathbf v)$,
+
+  ```math
+  \nu_2(N_t^{\mathrm{Green}})=H-L_t.
+  ```
+
+  The initial character term is uniquely least $2$-adically; every later
+  term exceeds it by $\sum_{i<j}(g_{t+i}+1)>0$.
+
+- **Valuation-coherent top correction and excursion gap (`APS-R3`).** —
+  *Proved conditional on positivity and exact legal dyadic valuations of the
+  nearest shadow.* The residual is $2\boldsymbol\sigma^{\mathrm{snap}}$ with
+  $\boldsymbol\sigma^{\mathrm{snap}}\in\{-1,0,1\}^u$ supported only at
+  maximum height. Nonzero corrections alternate cyclically and every
+  nonintegral coherent shadow satisfies
+
+  ```math
+  \operatorname{dist}_\infty(\boldsymbol\eta,\mathbb Z^u)\ge\frac27.
+  ```
+
+- **Endpoint valuation tomography (`APS-R4`).** — *Proved for a nonzero
+  APS-R3 residual.* If $p$ and $q$ are the first and last correction phases
+  in the displayed root, then
+
+  ```math
+  \nu_2(\mathfrak r_0^{\mathrm{snap}})=p+U_p+1,
+  \qquad
+  \nu_3(\mathfrak r_0^{\mathrm{snap}})=u-1-q.
+  ```
+
+  Hence the centered defect is divisible by the product of the displayed
+  prime powers; for $H>0$ its first correction obeys
+  $p\ge\lceil Hu/z\rceil$.
+
+- **Positive excursion and defect-quotient circuits (`APS-R5`).** — *Proved
+  for every nonzero APS-R3 residual.* Consecutive correction magnitudes obey
+
+  ```math
+  2^{N_i^{\mathrm{exc}}}R_{i+1}^{\mathrm{exc}}
+  +3^{\ell_i^{\mathrm{exc}}}R_i^{\mathrm{exc}}
+  =2D3^{\ell_i^{\mathrm{exc}}-1},
+  ```
+
+  and exact endpoint valuations reduce this to the positive integral circuit
+
+  ```math
+  2^{\ell_i^{\mathrm{exc}}+G_i^{\mathrm{exc}}}
+  M_{i+1}^{\mathrm{exc}}
+  +3^{\ell_{i-1}^{\mathrm{exc}}}M_i^{\mathrm{exc}}
+  =D,
+  \qquad
+  \gcd(M_i^{\mathrm{exc}},6)=1.
+  ```
+
+- **Two-correction determinant split (`APS-R6`).** — *Proved on the
+  correction-rank-two branch of APS-R5.* Both complementary proper blocks
+  have positive determinant. If their logarithmic excesses are
+  $\varepsilon_0,\varepsilon_1$, then
+
+  ```math
+  \varepsilon_0+\varepsilon_1=\varepsilon_{n,u},
+  \qquad
+  4(2^{\varepsilon_i}-1)
+  <3(2^{\varepsilon_{n,u}}-1).
+  ```
+
+  This is a necessary split condition, not an exclusion theorem.
+
+- **Minimal top-peel pseudocycle (`APS-R7`).** — *Proved for a positive
+  exact legal repayment of height $H>0$ that is genuinely fixed-row
+  height-minimal.* The canonical top peel has a nonzero nearest-lattice
+  residual
+
+  ```math
+  \mathbf q^-
+  =\mathbf b^J-\mathsf A\operatorname{nint}
+  (\mathsf A^{-1}\mathbf b^J)\ne0,
+  ```
+
+  and
+  $\operatorname{dist}_\infty(\mathsf A^{-1}\mathbf b^J,\mathbb Z^u)
+  \ge1/7$. In the valuation-coherent branch it yields a nonzero alternating
+  top-band correction satisfying the APS-R5 circuit. A cycle-facing use must
+  import the height-zero/nontrivial boundary explicitly.
+
+- **Periodic near-resonant Green normal form (`APS-R8`).** — *Proved for
+  every legal bridge on the APS positive binary-clock domain.* The rational
+  common-clock response becomes periodic after conjugation by $2^{-tz/u}$ and
+  obeys
+
+  ```math
+  Y_{t+1}^{\mathrm{nr}}
+  -r_{n,u}^{\mathrm{nr}}Y_t^{\mathrm{nr}}
+  =b_t^{\mathrm{nr}},
+  \qquad
+  r_{n,u}^{\mathrm{nr}}=2^{-\varepsilon_{n,u}/u}\in(0,1),
+  ```
+
+  with
+  $b_t^{\mathrm{nr}}=2^{-1-z/u-L_t-\{tz/u\}}$. Its constant mode is
+  $\overline Y=\overline b/(1-r_{n,u}^{\mathrm{nr}})$, while each nonzero
+  Fourier mode has denominator
+  $e^{2\pi ik/u}-r_{n,u}^{\mathrm{nr}}$. Positive integral repayment is
+  equivalent to the exact lattice signature
+
+  ```math
+  (\alpha_{n,u}^{\mathrm{clk}})^tY_t^{\mathrm{nr}}
+  \in2^{\mathfrak p_t(L)}(2\mathbb Z+1)
+  \qquad(0\le t<u),
+  ```
+
+  not merely coordinatewise integrality. This isolates constant and
+  transverse modes but supplies no coercive separation by itself.
+
+- **Even-rank defect-circuit integrality collapse (`APS-R9`).** — *Proved for
+  every even-rank abstract APS-R5 composition.* If
+  $\ell_i>0$, $G_i\ge0$, $\sum_i\ell_i=u$, and $\sum_iG_i=z$, the cyclic
+  circuit matrix satisfies
+
+  ```math
+  \det\mathsf C_{\ell,G}=3^u-2^n=-D.
+  ```
+
+  Hence the unique solution of
+  $\mathsf C_{\ell,G}\mathbf M=D\mathbf1$ lies automatically in
+  $\mathbb Z^s$ and obeys $\gcd(M_i,6)=1$ for every $i$. Integrality and
+  coprimality therefore do not restrict even-rank abstract circuits;
+  positivity, centeredness, legal realization, and top-debt compatibility
+  remain separate gates.
+
+- **Closest-row localized valuation-failure family (`APS-R10`).** — *Proved
+  for every $u\ge5$ on the coprime row $z=u-1$.* The legal bridge
+  $L=(0,0,1,1,2,0,\ldots,0)$ has canonical nearest shadow and residual
+
+  ```math
+  \mathbf m^{\mathrm{snap}}=(4,8,7,6,5,4,\ldots,4),
+  \qquad
+  \mathbf q^{\mathrm{snap}}=\mathbf e_2.
+  ```
+
+  Its dyadic valuation signature fails only at the adjacent phases $1,2$,
+  with signed gaps $+1,-1$. Hence the complementary coherent window has
+  length $u-2$ and the failure-set covering radius is
+  $\lfloor(u-1)/2\rfloor$. The family disproves dense-failure expectations
+  but retains a constant-size local witness; it is not a valuation-coherent
+  APS-R5 pseudocycle.
+
+- **Closest-row inverse-peel exclusion (`APS-R10a`).** — *Proved for the
+  APS-R10 family.* Its unique candidate top lift $J=\{4\}$ is illegal because
+  $g_3=0$, and even without legality
+
+  ```math
+  \operatorname{Char}_{a,0}
+  (\mathbf e_4+2\mathbf q^{\mathrm{snap}})
+  =272\,3^{u-5}\not\equiv0\pmod D.
+  ```
+
+  Thus APS-R10 fails both inverse-peel gates and is relevant only as a
+  counterexample to dense valuation failure.
+
+- **Canonical inverse-top snap collision (`APS-R11`).** — *Proved for every
+  rooted legal inverse top lift.* A child bridge $K$ and nonempty legal top
+  set $J$ lift to a positive integral parent exactly when
+
+  ```math
+  \mathbf c^{\mathrm{col}}
+  :=\mathbf e^J+2\mathbf q^{\mathrm{snap}}(K)
+  \in\mathsf A\mathbb Z^u,
+  ```
+
+  equivalently when
+  $\mathbf q^{\mathrm{snap}}(K)=\mathbf q^{\mathrm{top}}(J)$. The collision
+  state $\mathbf s^{\mathrm{col}}=\mathsf A^{-1}\mathbf c^{\mathrm{col}}$
+  satisfies
+
+  ```math
+  0\le s_t^{\mathrm{col}}<Y_{\mathrm{snap}}(n,u)
+  <1+\frac{2000}{3}n^{14.3},
+  \qquad
+  s_t^{\mathrm{col}}\equiv e_t^J\pmod2.
+  ```
+
+  A fixed-row height-minimal positive parent emits a nonzero snap residual.
+  This is a height-free tractability reduction, not collision exclusion.
+
+- **Valuation-defect transport and residual walls (`APS-R12`).** — *Proved
+  for every coordinatewise-positive APS nearest shadow.* On a residual-free
+  phase, positive valuation defect flips negative and negative defect becomes
+  strictly more negative. Hence each failure set inside a maximal
+  residual-free interval is a suffix. Coherent below-top transitions have
+  zero residual, while
+
+  ```math
+  q_t^{\mathrm{snap}}\ne0
+  \Longrightarrow
+  \min\{H-K_t,\nu_2(m_t^{\mathrm{snap}}),
+  a_t+1+\nu_2(m_{t+1}^{\mathrm{snap}})\}\le1.
+  ```
+
+- **Collision-state dense-or-zero dichotomy (`APS-R13`).** — *Proved for
+  every APS-R11 collision.* On a source-free interval $I=[p,p+\ell)$,
+
+  ```math
+  2^{N_I}s_{p+\ell}^{\mathrm{col}}
+  =3^\ell s_p^{\mathrm{col}}.
+  ```
+
+  If the collision state is positive, then
+
+  ```math
+  |J\cup\operatorname{supp}\mathbf q^{\mathrm{snap}}|
+  \ge
+  \left\lceil\frac{u}{B_{\mathrm{snap}}(n,u)}\right\rceil.
+  ```
+
+  Every zero component uses distinct negative-entry and positive-exit
+  residual walls, so there are at most
+  $\lfloor r_{\mathrm{snap}}/2\rfloor$ components. In particular,
+  $r_{\mathrm{snap}}=1$ forces a positive state and the displayed density
+  bound with $|J|+1$.
+
+- **Predecessor divisibility and conditional ternary tomography
+  (`APS-R14`).** — *Proved at every selected top phase of an APS-R11
+  collision.* If $p$ precedes $r\in J$ in
+  $\operatorname{supp}\mathbf c^{\mathrm{col}}$ and
+  $d=d_{\mathrm{cyc}}(p,r)$, then
+
+  ```math
+  2^{N_{p,r}}s_r^{\mathrm{col}}
+  =3^{d-1}(3s_p^{\mathrm{col}}+c_p^{\mathrm{col}}),
+  \qquad
+  3^{d-1}\mid s_r^{\mathrm{col}}.
+  ```
+
+  Hence
+
+  ```math
+  d\le1+\lfloor\log_3s_r^{\mathrm{col}}\rfloor
+  \le B_{\mathrm{snap},3}(n,u).
+  ```
+
+  If $3\nmid c_p^{\mathrm{col}}$, then
+  $\nu_3(s_r^{\mathrm{col}})=d-1$; divisible predecessor coefficients retain
+  a state-dependent excess valuation. Every cyclic $J$-gap longer than
+  $B_{\mathrm{snap},3}$ contains a snap-residual phase. Thus the logarithmic
+  predecessor bound survives, but full support-only tomography does not.
+
+- **Parent snap collapse of the inverse-top minimax (`APS-R15`).** — *Proved
+  for every legal inverse top lift.* For parent $K^+=K+\mathbf e^J$, the
+  near-collision phase residues and secondary residual are exactly
+
+  ```math
+  r_t^{\mathrm{near}}(K,J)
+  =-\mathfrak r_t^{\mathrm{snap}}(K^+),
+  \qquad
+  \widehat{\mathbf q}^{\mathrm{col}}
+  =-\mathbf q^{\mathrm{snap}}(K^+).
+  ```
+
+  Hence
+
+  ```math
+  \mu(K,J)
+  =\operatorname{dist}_\infty
+  (\mathsf A^{-1}\mathbf v(K^+),\mathbb Z^u),
+  ```
+
+  and the exact snap--lift collision is ordinary parent integer
+  admissibility, not an independent closure gate.
+
+- **Cycle-facing $9/59$ transfer-lattice gap (`APS-R16`).** — *Proved for
+  every integer source on $1/2<z/u<2/3$.*
+
+  ```math
+  \mathbf v\notin\mathsf A\mathbb Z^u
+  \Longrightarrow
+  \operatorname{dist}_\infty
+  (\mathsf A^{-1}\mathbf v,\mathbb Z^u)\ge\frac9{59}.
+  ```
+
+  Inside a strict $1/6$ tube, the canonical residual is supported only on
+  $a_t=1$ with unit coefficients, and every impulse forces the local pattern
+  $(a_t,a_{t+1},a_{t+2})=(1,1,0)$.
+
+- **Strict upper-best $1/6$ gap (`APS-R16a`).** — *Proved on the
+  cycle-facing strip under the strict upper-best hypothesis.* If
+
+  ```math
+  \varepsilon_{n,u}
+  <\lceil\ell\log_2 3\rceil-\ell\log_2 3
+  \qquad(1\le\ell<u),
+  ```
+
+  then every nonzero integer transfer class has nearest-lattice distance at
+  least $1/6$.
+
+- **Transfer-only $1/6$ counterexample (`APS-R16b`).** — *Exact certificate
+  on the cycle-facing row $(u,z)=(17,11)$; no legal bridge-source realization
+  claimed.* The displayed vectors in the APS results satisfy the transfer
+  recurrence at every phase and have
+
+  ```math
+  \frac{\lVert\mathbf r\rVert_\infty}{D}
+  =\frac{23002911}{139295293}<\frac16.
+  ```
+
+  Thus a universal $1/6$ theorem cannot follow from mechanical transfer
+  dynamics alone.
+
+- **Canonical all-height residual tower (`APS-R17`).** — *Proved for every
+  positive-height legal bridge.* With $L^{[h]}=\min\{L,h\}$ and the canonical
+  snap residual $\mathbf q^{[h]}$ of its own-height source,
+
+  ```math
+  \mathbf q^{[h]}
+  =\mathbf e^{[h]}+2\mathbf q^{[h-1]}
+  -\mathsf A\mathbf s^{[h]},
+  \qquad
+  \boldsymbol\xi^{[h]}
+  =\operatorname{cent}
+  (2\boldsymbol\xi^{[h-1]}+\mathsf A^{-1}\mathbf e^{[h]}).
+  ```
+
+  A fixed-row height-minimal positive integral bridge on the cycle-facing
+  strip first hits the zero residual at its final height.
+
+- **Cycle-facing first-hit separation (`APS-R17a`).** — *Proved for every
+  fixed-row height-minimal positive integral bridge on the cycle-facing
+  strip.*
+
+  ```math
+  \mathbf q^{[H]}=0,
+  \qquad
+  \mathbf q^{[h]}\ne0,
+  \qquad
+  \lVert\boldsymbol\xi^{[h]}\rVert_\infty\ge\frac9{59}
+  \quad(1\le h<H).
+  ```
+
+- **Top parity quantizer and canonical quantizer collision (`APS-R18`).** —
+  *Proved for every binary mask, with parenthood restricted to legal inverse
+  top lifts.* Define
+
+  ```math
+  \Pi_{\mathbf e}(\boldsymbol\alpha)
+  =2\operatorname{nint}
+  ((\boldsymbol\alpha+\mathbf e)/2)-\mathbf e,
+  \qquad
+  \mathbf q^{\mathrm{par}}(\mathbf e)
+  =\frac{\mathsf A\Pi_{\mathbf e}(\mathsf A^{-1}\mathbf e)-\mathbf e}{2}.
+  ```
+
+  Then
+  $\mathbf q^{\mathrm{par}}(\mathbf e^J)=\mathbf q^{\mathrm{top}}(J)$ and
+
+  ```math
+  K+\mathbf e^J\text{ is positive integer-admissible}
+  \Longleftrightarrow
+  \mathbf q^{\mathrm{snap}}(K)
+  =\mathbf q^{\mathrm{par}}(\mathbf e^J).
+  ```
+
+- **Binary neutral-mask syndeticity (`APS-R19`).** — *Proved for every
+  nonzero binary source with positive integral Green response.* If
+  $\mathbf f\in\{0,1\}^u\setminus\{0\}$ and
+  $\mathsf A^{-1}\mathbf f\in\mathbb Z_{>0}^u$, put
+
+  ```math
+  B_{n,u}^{\mathrm{bin}}
+  =\lVert\mathsf A^{-1}\mathbf1\rVert_\infty,
+  \qquad
+  G_{n,u}^{\mathrm{bin}}
+  =\min\{\lfloor\log_2B_{n,u}^{\mathrm{bin}}\rfloor,
+  \lfloor\log_3B_{n,u}^{\mathrm{bin}}\rfloor\}.
+  ```
+
+  Every cyclic zero run of $\mathbf f$ has length at most
+  $G_{n,u}^{\mathrm{bin}}$, and
+
+  ```math
+  |\operatorname{supp}\mathbf f|
+  \ge\left\lceil\frac{u}{G_{n,u}^{\mathrm{bin}}+1}\right\rceil.
+  ```
+
+- **Canonical parent obstruction and unit-seam factorization (`APS-R20`).** —
+  *Proved for every legal inverse top lift.* With
+  $\Delta\mathbf q=\mathbf q^{\mathrm{snap}}-\mathbf q^{\mathrm{par}}$ and
+  $\mathbf U^\sharp=2\mathbf m^{\mathrm{snap}}-\mathbf s^{\mathrm{par}}$,
+
+  ```math
+  \mathsf A\mathbf U^\sharp=\mathbf v^++2\Delta\mathbf q,
+  \qquad
+  \Delta\mathbf q=0
+  \Longleftrightarrow
+  [\Delta\mathbf q]=0
+  \Longleftrightarrow
+  \mathbf v^+\in\mathsf A\mathbb Z^u.
+  ```
+
+  On every zero interval $I=[p,q)$ there is a unique seam charge
+  $h_I\in\mathbb Z$ with
+
+  ```math
+  C_p=2^{N_I}h_I,
+  \qquad
+  C_q=3^{|I|}h_I,
+  \qquad
+  \Theta_{I^c}(\Delta\mathbf q)=h_I.
+  ```
+
+- **Abstract fixed-support primitive unit-seam family (`APS-R21`).** —
+  *Proved on the stated near-resonant mechanical rows; no legal realization
+  asserted.* For arbitrarily large rows in the strict `APS-R21.1`--`APS-R21.2`
+  band, the residual
+
+  ```math
+  (\delta_1^\star,\ldots,\delta_5^\star)=(1,-2,1,0,1),
+  \qquad
+  \delta_t^\star=0\text{ otherwise},
+  ```
+
+  satisfies
+
+  ```math
+  \lVert\mathsf A^{-1}\boldsymbol\delta^\star\rVert_\infty<\frac12,
+  \qquad
+  |\operatorname{supp}\boldsymbol\delta^\star|=4,
+  \qquad
+  \operatorname{zrun}_{\mathrm{cyc}}(\boldsymbol\delta^\star)=u-5,
+  \qquad
+  \Theta_{[1,6)}(\boldsymbol\delta^\star)=1.
+  ```
+
+- **Maximal-cokernel-order of the unit-seam mismatch (`APS-R22`).** —
+  *Proved for the $(u,z)=(17,10)$ lift-$59469$ pair from APS-R20's compute
+  support.* With $C_{\mathrm{in}}=2^{19}$ from APS-R20.6 and $D$ odd,
+
+  ```math
+  \gcd(2^{19},D)=1
+  \Longrightarrow
+  \operatorname{ord}[\Delta\mathbf q]=D
+  \quad\text{in }\operatorname{coker}\mathsf A\cong\mathbb Z/D\mathbb Z.
+  ```
+
+  Consequently $[\mathbf v^+]$ also has order $D$, and the mismatch does not
+  vanish modulo any nontrivial divisor of $D$.  The seam phases $[11,16)$
+  separately admit a positive exact local parent trajectory (explicit integer
+  solution to $\mathsf A_S\mathbf y=-2\Delta\mathbf q_S$ with corrected state
+  $(257,193,290,218,328,247)>0$), so the only failure is one global holonomy
+  at the cyclic closure point.
+
+The local-wall, top-excursion, and high-correction extraction statements
+`APS-C1`--`APS-C3` and residual-collision exclusion `APS-C4` remain
+conjectural. These results do not prove permanent
+nonrejoining, analytic nonviability, or positive-cycle exclusion.
+
+### 1.2k Charged order-ideal bridge
 
 Source:
 [`charged-order-ideal-results.md`](unbounded-trajectories/charged-order-ideal/charged-order-ideal-results.md).
