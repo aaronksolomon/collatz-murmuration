@@ -2468,6 +2468,56 @@ Source:
   $(257,193,290,218,328,247)>0$), so the only failure is one global holonomy
   at the cyclic closure point.
 
+- **Coupled parent-depth and seam-order normal form (`APS-R23`).** — *Proved
+  for every nonzero legal parent bridge and its canonical top-clipped child.*
+  For a legal parent $L$ of height $H\ge1$, the depth path
+
+  ```math
+  r_t^{\mathrm{dep}}(L):=H-L_t
+  ```
+
+  satisfies
+
+  ```math
+  r_0^{\mathrm{dep}}=r_u^{\mathrm{dep}}=H,
+  \quad
+  0\le r_t^{\mathrm{dep}}\le H,
+  \quad
+  \min_t r_t^{\mathrm{dep}}=0,
+  \quad
+  a_t+r_{t+1}^{\mathrm{dep}}-r_t^{\mathrm{dep}}\ge0,
+  ```
+
+  and these conditions are conversely sufficient. The inverse-top mask and
+  child depth are forced by
+
+  ```math
+  e_t^J=\mathbf1_{\{r_t^{\mathrm{dep}}=0\}},
+  \qquad
+  d_t^{\mathrm{clip}}=(r_t^{\mathrm{dep}}-1)_+,
+  ```
+
+  so the exact coupled pseudo-parent equation is
+
+  ```math
+  \mathsf A\mathbf U^\sharp
+  =2^{\mathbf r^{\mathrm{dep}}}+2\Delta\mathbf q,
+  \qquad
+  \Delta\mathbf q=0
+  \Longleftrightarrow
+  L\text{ is positive integer-admissible}.
+  ```
+
+  On every zero-mismatch corridor with seam charge $h_I$,
+
+  ```math
+  \operatorname{ord}[\Delta\mathbf q]
+  =\operatorname{ord}[\mathbf v(L)]
+  =\frac{D}{\gcd(D,h_I)}.
+  ```
+
+  Hence $h_I=0$ is exact closure and $|h_I|=1$ gives maximal order $D$.
+
 The local-wall, top-excursion, and high-correction extraction statements
 `APS-C1`--`APS-C3` and residual-collision exclusion `APS-C4` remain
 conjectural. These results do not prove permanent

@@ -1330,3 +1330,127 @@ bounded-local no-go application remain conjectural or conditional. Sections
 6--9 of the received theory return stay ledger-only with the corrected
 three-gate boundary above. No canonical directions, debt matrix, TODO, state
 packet, result file, result index, or broader navigation file is changed.
+
+## Entry 21: Corrected Adversarial Reframing, Parent-Depth Normal Form, And Seam Order
+
+**Status: audited 2026-08-08; exact normal-form and order statements promoted
+as `APS-R23`; strategic reframing retained here without direction adoption.**
+
+The corrected theory return is preserved byte-for-byte at
+[`corrected-adversarial-assessment-theory-return-2026-08-08.txt`](./snapshots/corrected-adversarial-assessment-theory-return-2026-08-08.txt),
+SHA-256
+`77b8f09c37e1a27c8a207da09f8f02b2857933751d26730056c8c7ec4cab9d73`.
+Its finite premise matches Entry 19 at the template-specific scope: among the
+`1,126,477` recorded legal inverse-top lifts through $u=17$, lift `59469` at
+$(u,z)=(17,10)$ is the unique signed rotation of the specific template
+$\boldsymbol\delta^\star$. This is not a classification of every primitive
+seam word. The return makes no claim of an outcome at $(29,17)$.
+
+### Verified analytic content
+
+Two reusable deductions survive symbol and hypothesis reconciliation.
+
+First, every nonzero legal parent bridge $L$ of height $H$ has the exact typed
+depth coordinate
+
+```math
+r_t^{\mathrm{dep}}(L)=H-L_t,
+\qquad
+g_t(L)=a_t+r_{t+1}^{\mathrm{dep}}-r_t^{\mathrm{dep}}.
+```
+
+Together with the endpoint, range, and attained-zero conditions recorded in
+`APS-R23.2`, this is a bijective encoding of legal parents. It forces both the
+inverse-top mask and the clipped-child source depth:
+
+```math
+e_t^J=\mathbf1_{\{r_t^{\mathrm{dep}}=0\}},
+\qquad
+d_t^{\mathrm{clip}}=(r_t^{\mathrm{dep}}-1)_+.
+```
+
+Thus the two canonical decoders are coupled through one legal parent path,
+and `APS-R20` becomes
+
+```math
+\mathsf A\mathbf U^\sharp
+=2^{\mathbf r^{\mathrm{dep}}}+2\Delta\mathbf q,
+\qquad
+\Delta\mathbf q=0
+\Longleftrightarrow
+L\text{ is positive integer-admissible}.
+```
+
+Second, on any zero-mismatch corridor $I$, the seam charge $h_I$ determines
+the complete cyclic obstruction order:
+
+```math
+\operatorname{ord}[\Delta\mathbf q]
+=\operatorname{ord}[\mathbf v(L)]
+=\frac{D}{\gcd(D,h_I)}.
+```
+
+Consequently $h_I=0$ is exact parent closure, while $|h_I|=1$ gives maximal
+order $D$. This promotes the order argument behind the finite `APS-R22`
+certificate to the full canonical coupled domain. The detailed verification
+and notation repairs are in
+[`corrected-adversarial-assessment-proof-audit-2026-08-08.md`](./corrected-adversarial-assessment-proof-audit-2026-08-08.md).
+
+### Symbol reconciliation
+
+The received bare $r_t$ is replaced by $r_t^{\mathrm{dep}}(L)$, and the
+clipped-child exponent by $d_t^{\mathrm{clip}}$. The type-ambiguous received
+$q^D(r)$ is not introduced: the canonical objects remain
+$\mathbf q^{\mathrm{snap}}(K)$ and
+$\mathbf q^{\mathrm{par}}(\mathbf e^J)$. The received $h_S$ is the existing
+$h_I$ with complementary seam $S=I^c$. The malformed dyadic-purity display is
+reconstructed in the audit but remains proposal-local. The proposed seam-word,
+monodromy, signature, and discrete-degree symbols are not promoted before
+their domains and invariance claims are established.
+
+### Strategic reframing retained for later review
+
+The return's central strategic assessment is that the finite witness should
+be treated as a locally exact, globally charged adversary. It defines a
+charge-primitive seam band combining legality, inverse-top coupling, small
+quantizer mismatch, a long zero corridor, and nonzero seam charge. The present
+data does not establish an unbounded legal family in that band. Therefore its
+bounded-local no-go conclusion remains conditional on the existence of legal
+rows with $u\to\infty$ and shrinking normalized mismatch.
+
+The return correctly warns against identifying the whole program with the
+single ambient seam word $\boldsymbol\delta^\star$. It proposes instead a
+finite primitive-seam grammar, with fixed seam words framed as bounded
+$S$-unit equations and the remaining hard step isolated as legal padding.
+No finiteness or effective enumeration theorem, compatible padding monodromy,
+or unbounded legal realization is proved, so this remains a research program.
+
+The current exact gate stack remains
+
+```math
+\text{dyadic realization}
+\longrightarrow
+\text{shared residual}
+\longrightarrow
+\text{inverse-top coupling}.
+```
+
+The proposed next theory routes are preserved in received priority order only
+as candidates:
+
+1. legal-padding monodromy and a nontrivial seam-preserving padding theorem;
+2. dyadic-purity monodromy at the first unresolved row;
+3. an obstruction intrinsic to the shared parent-depth coupling;
+4. a discrete degree or boundary-crossing invariant for the coupled mismatch
+   map;
+5. a residual-tower first-hit theorem.
+
+The proposed compute order is likewise retained but not executed here:
+complete $(29,17)$ by a direct coupled census; compute the seam spectrum of
+existing data; preserve gate-specific negative certificates; then build the
+adjacency graph of legal parent-depth seam transitions. Computation is to
+remain gate-specific and agnostic rather than choose among these routes.
+
+No canonical directions, debt matrix, TODO, state packet, README/navigation,
+or broader strategy document is changed. Promotion of this reframing as
+program direction awaits an explicit reconciliation pass.

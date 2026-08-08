@@ -2721,6 +2721,8 @@ closure equivalence APS-R20.4 then give APS-R23.6. $\square$
 
 ### APS-R23.3. General seam-charge order and exact closure
 
+**Bound Result.**
+
 Let $I=[p,q)$ be any cyclic interval on which $\Delta q_t=0$, and let $h_I$
 be the integral seam charge from APS-R20.6. Then
 

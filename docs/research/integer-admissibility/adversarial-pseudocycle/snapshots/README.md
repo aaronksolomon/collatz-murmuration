@@ -28,3 +28,9 @@ audit, not by the snapshots themselves.
   `03e96cba95c839a0e1a21375b68ab73b5c1eb4af776f26d8101bae50a1b794c7`.
 - `quantizer-collision-theory-return-2026-08-06.txt` — SHA-256
   `ee41f13d0740a2bcd7643930ecee54b324528a31194ec9f7ac975fad636a3415`.
+- `analytic-bottleneck-unit-seam-theory-return-2026-08-07.txt` — SHA-256
+  `304c0f4fdc9610dccb0bed1d963525128aa43500f67c28f8c7e8ecc78bb73569`.
+- `unit-seam-maximal-torsion-theory-return-2026-08-07.txt` — SHA-256
+  `2a0f735c33712304397dc18cbab8b7a40229ab0470f0f2b7e8be2697a885401e`.
+- `corrected-adversarial-assessment-theory-return-2026-08-08.txt` — SHA-256
+  `77b8f09c37e1a27c8a207da09f8f02b2857933751d26730056c8c7ec4cab9d73`.
