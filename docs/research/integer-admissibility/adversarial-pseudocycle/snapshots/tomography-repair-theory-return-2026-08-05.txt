@@ -1,0 +1,373 @@
+The repo agent is correct that the **claimed exact (3)-adic tomography formula is false as stated**, but the important (O(\log n)) predecessor-distance conclusion can be repaired cleanly without unique-term valuation.
+
+The correction is stronger conceptually because it comes from an exact open-block identity, not from termwise character uniqueness.
+
+## 1. What must be rejected
+
+Let
+
+[
+c:=e^J+2q^{\mathrm{snap}}=As,
+\qquad
+(As)*t=2^{a_t+1}s*{t+1}-3s_t.
+]
+
+Earlier I claimed that, for (r\in J), if (p) is the preceding nonzero phase of (c) and
+
+[
+d=d_{\mathrm{cyc}}(p,r),
+]
+
+then
+
+[
+\nu_3(s_r)=d-1+\nu_3(c_p),
+]
+
+or effectively that the predecessor term was uniquely least (3)-adically.
+
+That is not valid. The coefficient alphabet is
+
+[
+c_t=e_t+2q_t\in{-6,-5,\ldots,7},
+]
+
+and coefficients
+
+[
+c_t\in{-6,-3,3,6}
+]
+
+are divisible by (3). If the final supported coefficient is divisible by (3), its term can tie the preceding character term, and cancellation can raise the valuation further.
+
+So the following should be rejected:
+
+[
+\boxed{
+\nu_3(s_r)=d-1+\nu_3(c_p)
+\quad\text{based solely on support position.}
+}
+]
+
+There is no support-only exact tomography in the divisible-coefficient branch.
+
+---
+
+## 2. The exact replacement identity
+
+Let (p) be the preceding phase in the cyclic support of (c), so
+
+[
+c_p\ne0,
+\qquad
+c_t=0\quad(p<t<r)
+]
+
+in cyclic order. Put
+
+[
+d:=r-p\pmod u,
+]
+
+and
+
+[
+N_{p,r}:=\sum_{t=p}^{r-1}(a_t+1).
+]
+
+Iterating
+
+[
+2^{a_t+1}s_{t+1}-3s_t=c_t
+]
+
+across the interval ([p,r)) gives
+
+[
+\boxed{
+2^{N_{p,r}}s_r
+==============
+
+3^{d-1}\bigl(3s_p+c_p\bigr).
+}
+\tag{1}
+]
+
+This follows because (c_p) is the only nonzero source on the interval:
+
+[
+2^{N_{p,r}}s_r-3^d s_p
+======================
+
+3^{d-1}c_p.
+]
+
+Since powers of (2) are (3)-adic units,
+
+[
+\boxed{
+\nu_3(s_r)
+==========
+
+d-1+\nu_3(3s_p+c_p),
+}
+\tag{2}
+]
+
+provided (s_r\ne0).
+
+This is the correct exact formula. It depends on the predecessor state (s_p), not only on the support and coefficient.
+
+---
+
+## 3. The predecessor-distance bound survives
+
+For (r\in J),
+
+[
+e_r=1.
+]
+
+The parity relation
+
+[
+s_r\equiv e_r\pmod2
+]
+
+and nonnegativity of (s) imply
+
+[
+s_r\ge1.
+]
+
+Therefore the right side of (1) is nonzero, and we immediately obtain
+
+[
+3^{d-1}\mid s_r.
+]
+
+Consequently,
+
+[
+\boxed{
+d\le1+\log_3 s_r.
+}
+\tag{3}
+]
+
+Using the bounded snap–lift state corridor
+
+[
+s_r<Y_{\mathrm{snap}}(n,u),
+]
+
+we recover
+
+[
+\boxed{
+d
+\le
+1+\left\lfloor\log_3Y_{\mathrm{snap}}(n,u)\right\rfloor
+=======================================================
+
+O(\log n).
+}
+\tag{4}
+]
+
+Thus the substantial geometric conclusion remains valid:
+
+> Every selected inverse-top phase (r\in J) must be preceded within (O(\log n)) phases by another nonzero phase of (e^J+2q^{\mathrm{snap}}).
+
+This does **not** require a uniquely least character term.
+
+The packet’s state corridor has logarithmic size because its zero-gap parameter satisfies a polynomial bound in (n).  The packet itself is the integrated closing-synthesis baseline used here. 
+
+---
+
+## 4. The top-set/residual-rank consequence also survives
+
+Let
+
+[
+B_3
+:=
+1+\left\lfloor\log_3Y_{\mathrm{snap}}\right\rfloor.
+]
+
+Suppose two consecutive phases of (J), say (r_i,r_{i+1}), have cyclic separation greater than (B_3).
+
+If there were no nonzero residual phase (q_t) between them, then the predecessor in the support of
+
+[
+c=e^J+2q
+]
+
+of (r_{i+1}) would be (r_i), at distance (>B_3). This contradicts (4).
+
+Therefore every long (J)-gap contains a snap-residual phase:
+
+[
+\boxed{
+|\operatorname{supp}q^{\mathrm{snap}}|
+\ge
+#\left{
+\text{cyclic gaps of }J\text{ longer than }B_3
+\right}.
+}
+\tag{5}
+]
+
+So the earlier support-density implication remains available, with a corrected proof.
+
+What is lost is only the sharper claim that the exact (3)-adic valuation identifies the predecessor distance.
+
+---
+
+## 5. Classification of the exceptional divisible-coefficient branch
+
+Equation (2) makes the failure completely explicit.
+
+If
+
+[
+3\nmid c_p,
+]
+
+then
+
+[
+3s_p+c_p\not\equiv0\pmod3,
+]
+
+and therefore
+
+[
+\boxed{
+\nu_3(s_r)=d-1.
+}
+\tag{6}
+]
+
+So exact predecessor tomography remains true whenever
+
+[
+c_p\notin{-6,-3,3,6}.
+]
+
+If (3\mid c_p), then:
+
+[
+\begin{array}{c|c}
+c_p&3s_p+c_p\
+\hline
+3&3(s_p+1)\
+6&3(s_p+2)\
+-3&3(s_p-1)\
+-6&3(s_p-2).
+\end{array}
+]
+
+Hence
+
+[
+\nu_3(s_r)
+==========
+
+\begin{cases}
+d+\nu_3(s_p+1),&c_p=3,\
+d+\nu_3(s_p+2),&c_p=6,\
+d+\nu_3(s_p-1),&c_p=-3,\
+d+\nu_3(s_p-2),&c_p=-6.
+\end{cases}
+\tag{7}
+]
+
+The cases
+
+[
+(c_p,s_p)=(-3,1),\qquad(-6,2)
+]
+
+would make the right side of (1) zero and therefore force (s_r=0). They are impossible when (r\in J).
+
+Thus the only obstruction to exact tomography is a very specific predecessor-state congruence:
+
+[
+s_p\equiv
+\begin{cases}
+-1\pmod{3^k},&c_p=3,\
+-2\pmod{3^k},&c_p=6,\
+1\pmod{3^k},&c_p=-3,\
+2\pmod{3^k},&c_p=-6.
+\end{cases}
+]
+
+This may itself be useful. Large excess valuation requires (s_p) to lie unusually close (3)-adically to one of four tiny integers.
+
+---
+
+## 6. Corrected result suitable for promotion
+
+A defensible replacement would be:
+
+### APS predecessor-support divisibility
+
+Let
+
+[
+c=e^J+2q^{\mathrm{snap}}
+========================
+
+\mathsf A_a^{\mathrm{br}}s,
+\qquad
+s\in\mathbb Z_{\ge0}^u.
+]
+
+For (r\in J), let (p) be the preceding phase in
+(\operatorname{supp}c), and let
+
+[
+d=d_{\mathrm{cyc}}(p,r).
+]
+
+Then
+
+[
+2^{N_{p,r}}s_r
+==============
+
+3^{d-1}(3s_p+c_p),
+]
+
+and therefore
+
+[
+3^{d-1}\mid s_r.
+]
+
+In particular,
+
+[
+d
+\le
+1+\lfloor\log_3s_r\rfloor
+\le
+1+\lfloor\log_3Y_{\mathrm{snap}}\rfloor.
+]
+
+If (3\nmid c_p), then additionally
+
+[
+\nu_3(s_r)=d-1.
+]
+
+This is exact, avoids the tie problem, and preserves the (O(\log n)) support-window conclusion.
+
+## Verdict
+
+* **Reject:** exact support-only (3)-adic predecessor tomography in full generality.
+* **Repair and retain:** predecessor divisibility and the (O(\log n)) support-distance/window consequence.
+* **Retain exact tomography conditionally:** when the predecessor coefficient is not divisible by (3).
+
+The repo agent was right not to promote the original statement, but the geometric conclusion need not be discarded.

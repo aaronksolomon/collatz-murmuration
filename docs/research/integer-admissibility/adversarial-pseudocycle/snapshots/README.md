@@ -1,0 +1,30 @@
+# Adversarial Pseudocycle Snapshots
+
+Immutable theory-agent returns for the adversarial-pseudocycle workspace live
+here. Mathematical status is determined by the workspace results and proof
+audit, not by the snapshots themselves.
+
+## Sources
+
+- `coercivity-state-survey-theory-return-2026-08-05.txt` — SHA-256
+  `f20301008700e30a7398052b366fa6a83a807706348ec4e6d68d313505986347`.
+- `analytic-closure-adversarial-assessment-theory-return-2026-08-05.txt` —
+  SHA-256
+  `65d849e8405ebbdef8b245cfe41c85c8e9b7976013cfee94921401bc9a29e52d`.
+- `canonical-pseudocycle-theory-return-2026-08-05.txt` — SHA-256
+  `8cbb1d96b600ae59ed217dfb124abedd06e78055999c96729629de0d01496274`.
+- `probe-adversarial-reading-theory-return-2026-08-05.txt` — SHA-256
+  `0894e6de598bccb8b53bcf4080ac127d1917ee1390ca4ab9727593183a5ef60a`.
+- `dense-residual-spike-theory-return-2026-08-05.txt` — SHA-256
+  `b3cbf8c86029ee90be37430ceed503ba6387b614312f7b9acc7e7ccc008d77fd`.
+- `dense-residual-computation-directions-theory-return-2026-08-05.txt` —
+  SHA-256
+  `ae7c704c9a3d3c9665a7da74c5aece5765186177aabcfadad4f10d2dd7ef6558`.
+- `tomography-repair-theory-return-2026-08-05.txt` — SHA-256
+  `b5f5d55824b63d7d35d8b8f70fdf5e7a656f803c5b6bea6901d126f4a6a63a1b`.
+- `phase-minimax-tube-theory-return-2026-08-06.txt` — SHA-256
+  `1c0a3604c818b6f4b282916aaf060e58c3b4d166fc227e49ac8331db5ff2f184`.
+- `residual-tower-theory-return-2026-08-06.txt` — SHA-256
+  `03e96cba95c839a0e1a21375b68ab73b5c1eb4af776f26d8101bae50a1b794c7`.
+- `quantizer-collision-theory-return-2026-08-06.txt` — SHA-256
+  `ee41f13d0740a2bcd7643930ecee54b324528a31194ec9f7ac975fad636a3415`.

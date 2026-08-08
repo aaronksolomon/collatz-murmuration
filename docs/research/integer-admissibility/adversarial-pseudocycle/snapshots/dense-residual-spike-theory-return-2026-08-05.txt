@@ -1,0 +1,544 @@
+Yes. The unbounded dense-residual regime is the right place to attack if the goal is to test the true tractability boundary rather than accumulate more finite-rank closure.
+
+The simpler branches were proposed because they are easier to isolate and because they might reveal a mechanism that automatically extends to the dense case. But there is no guarantee of that. Given the new computations, the more honest strategy is to confront the dense regime directly.
+
+The current packet already identifies the unresolved obstruction as exact-carry or permanent integer-itinerary separation, not lack of additional modular formulations. 
+
+## Why the dense regime may be the essential one
+
+A minimal hypothetical cycle now yields a bounded-source collision
+
+[
+As=e+2q,
+]
+
+with
+
+[
+q_t\in[-3,3]\cap\mathbb Z,
+\qquad
+0\le s_t<\operatorname{poly}(n),
+\qquad
+s_t\equiv e_t\pmod 2.
+]
+
+The sparse analysis gives only a dichotomy:
+
+[
+|J|+|\operatorname{supp}q|
+\gtrsim
+\frac{u}{\log n},
+]
+
+unless the state has zero plateaus bracketed by special residual walls.
+
+Thus after fixed residual rank is excluded, the hypothetical counterexample is not merely “more complicated.” It is forced into a qualitatively different regime:
+
+[
+\boxed{
+\text{bounded alphabet}
++
+\text{polynomial state}
++
+\text{source density }\gtrsim 1/\log n.
+}
+]
+
+Since a positive cycle would have (u>1.375\times10^{11}), this still allows billions of residual or top-source phases.  It is therefore not sensible to expect literal classification of all source patterns.
+
+But density may create a new form of rigidity unavailable in the sparse case. That is the reason to spike it now.
+
+---
+
+# What would make the dense case tractable?
+
+The key is that the state remains polynomially bounded while the source circuit is extremely long.
+
+Write
+
+[
+2^{a_t+1}s_{t+1}-3s_t=c_t,
+\qquad
+c_t=e_t+2q_t,
+]
+
+where (c_t) lies in a fixed finite alphabet.
+
+There are only polynomially many possible augmented local states
+
+[
+\mathcal S_t=(s_t,\text{local bridge/top data},q_t,\delta_t,\ldots)
+]
+
+provided the amount of local bridge data retained is bounded or logarithmic.
+
+But the trajectory has length (u), vastly exceeding any fixed polynomial in the relevant state parameters only if the state description can be kept sufficiently small. This suggests a finite-state recurrence argument:
+
+> A dense bounded-source pseudocycle must revisit an augmented state.
+
+The difficulty is converting a repeated augmented state into something forbidden.
+
+A repeated scalar state (s_i=s_j) is insufficient because the mechanical phase, accumulated binary exponent, bridge height, and residual context may differ. The correct object must include enough information that repetition yields one of:
+
+1. a proper cyclic period;
+2. a proper closed residual subcircuit;
+3. a proper neutral filter;
+4. a zero holonomy whose primitivity forbids it.
+
+That is the main dense-regime theorem to seek.
+
+---
+
+# Dense-regime target I: recurrence-to-reduction
+
+Define a windowed augmented state at phase (t),
+
+[
+\mathcal Z_t^{(r)}
+==================
+
+\left(
+s_t,,
+[a_{t-r},\ldots,a_{t+r}],,
+[q_{t-r},\ldots,q_{t+r}],,
+[e_{t-r},\ldots,e_{t+r}],,
+\text{relative bridge heights}
+\right).
+]
+
+The radius (r) should initially be chosen of order
+
+[
+r\asymp \Gamma_{\mathrm{zg}}=O(\log n),
+]
+
+because proper windows at that scale determine states inside the available corridor. The packet already proves that sufficiently large proper two-sided windows fix a state candidate, though not that they exclude it. 
+
+The theorem one wants is:
+
+## Window recurrence theorem
+
+If
+
+[
+\mathcal Z_i^{(r)}=\mathcal Z_j^{(r)}
+]
+
+for (0<j-i<u), then the interval ([i,j)) generates a proper reduction:
+
+[
+\boxed{
+\text{proper residual circuit}
+\ \lor
+\text{proper neutral filter}
+\ \lor
+\text{proper period}.
+}
+]
+
+If this holds, then a primitive atom must have all window states distinct.
+
+The number of possible windows can then be bounded. The challenge is severe: a raw (O(\log n))-window over a finite alphabet has
+
+[
+C^{O(\log n)}=n^{O(1)}
+]
+
+patterns, and (s_t) contributes another polynomial factor. Hence the total number of augmented states remains polynomial in (n).
+
+Since (u) is itself of order (n), however, “polynomially many” is not automatically smaller than (u). The exponent matters. To force repetition, one needs a state encoding with
+
+[
+#{\mathcal Z_t}=o(u)
+]
+
+or one needs a stronger density/entropy argument showing that the legal trajectory occupies only a much smaller subset of nominal window states.
+
+So the first dense attack should determine the smallest sufficient augmented state and count its true degrees of freedom.
+
+---
+
+# Dense-regime target II: defect-component compression
+
+The valuation transport law already says that between nonzero residual phases, failure geometry is almost deterministic:
+
+* a positive defect immediately becomes negative;
+* a negative defect worsens until a residual repair;
+* each failure component is anchored by a residual.
+
+Therefore one should contract the circuit at residual phases rather than retain all (u) phases.
+
+Let
+
+[
+p_0,\ldots,p_{r-1}
+==================
+
+\operatorname{supp}q
+]
+
+cyclically, and define block data
+
+[
+\ell_i=p_{i+1}-p_i,
+\qquad
+A_i=2^{N_i},
+\qquad
+B_i=3^{\ell_i},
+]
+
+along with endpoint states
+
+[
+S_i=s_{p_i}.
+]
+
+The open transfer identity gives
+
+[
+A_iS_{i+1}-B_iS_i=C_i,
+]
+
+where (C_i) is determined by the top-source pattern inside the interval plus the two endpoint residual symbols.
+
+Because (S_i<\operatorname{poly}(n)), long blocks impose large divisibility conditions. In particular, if a block contains no effective source after contraction,
+
+[
+A_iS_{i+1}=B_iS_i,
+]
+
+then sufficiently large (A_i) or (B_i) forces both endpoint states to vanish.
+
+The dense regime has (r\gtrsim u/\log n), so the average block length is (O(\log n)). This is precisely the scale where exact enumeration is impossible globally but block types might be controlled analytically.
+
+The desired theorem becomes:
+
+## Residual-block rigidity
+
+Every long primitive cyclic sequence of admissible residual blocks with bounded endpoint states contains a proper consecutive block whose affine transfer is identity-compatible:
+
+[
+S_j=S_i
+]
+
+and whose accumulated source represents either zero in the transfer lattice or an exact removable top debt.
+
+This is a zero-sum theorem in an affine semigroup, not in the original bridge lattice.
+
+---
+
+# Dense-regime target III: use contraction rather than repetition
+
+A more promising route may avoid counting states entirely.
+
+Each local equation is
+
+[
+s_{t+1}
+=======
+
+\frac{3s_t+c_t}{2^{a_t+1}}.
+]
+
+For two state trajectories driven by the same source word,
+
+[
+|\Delta_{t+1}|
+==============
+
+\frac{3}{2^{a_t+1}}|\Delta_t|.
+]
+
+The multiplier is either
+
+[
+\frac32
+\quad\text{or}\quad
+\frac34.
+]
+
+Over the full cycle, the product is
+
+[
+\frac{3^u}{2^n}<1.
+]
+
+Thus the full affine map is a contraction, although some individual phases expand.
+
+For a proper block (I),
+
+[
+\Delta_{\mathrm{out}}
+=====================
+
+\frac{3^{|I|}}{2^{N_I}}
+\Delta_{\mathrm{in}}.
+]
+
+Call the block contracting when
+
+[
+2^{N_I}>3^{|I|}.
+]
+
+Every full positive row has net contraction, so some proper ballot decomposition into contracting blocks exists. The dense source may then be attacked by showing that repeated local forcing inside contracting blocks makes the endpoint state essentially canonical.
+
+The theorem to seek is:
+
+## Contracting-block synchronization
+
+For any sufficiently long sequence of admissible dense-source blocks, there is a proper block (I) such that:
+
+1. (I) is strongly contracting;
+2. its source and boundary data determine a unique integer entrance state in the global corridor;
+3. the determined entrance and exit state coincide with a previously occurring pair;
+4. the resulting closed block yields a proper reduction.
+
+This is stronger than ordinary CRT localization because contraction supplies stability and potentially a strict interval smaller than one lattice spacing.
+
+The packet’s current local CRT results prove uniqueness when a modulus exceeds the state corridor, but not incompatibility.  Dense synchronization would attempt to show that many overlapping unique determinations cannot all remain distinct.
+
+---
+
+# Dense-regime target IV: an energy argument
+
+The bounded-state circuit admits exact quadratic identities.
+
+From
+
+[
+2^{a_t+1}s_{t+1}=3s_t+c_t,
+]
+
+one obtains
+
+[
+2^{2a_t+2}s_{t+1}^2-9s_t^2
+==========================
+
+6c_ts_t+c_t^2.
+]
+
+A suitably weighted cyclic sum may cancel the state-square terms. The mechanical character weights are the natural candidates because they already telescope cyclic transfer equations.
+
+The goal would be an identity of the form
+
+[
+\sum_t W_t,\Phi(s_t,c_t)
+========================
+
+D\cdot\mathcal H,
+]
+
+where:
+
+* (\mathcal H) is an integer holonomy;
+* (\Phi) has a definite sign except on a reducible local pattern;
+* density gives a lower bound for the left side;
+* polynomial state bounds give an upper bound smaller than (D), or force (\mathcal H=0);
+* equality forces proper periodicity or a neutral subcircuit.
+
+GES-R5 already supplies a strict source-energy decrease under uncrossing:
+
+[
+12\sum |\Delta_t\Delta_{t+1}|>0.
+]
+
+But envelope flux does not imply containment.  The dense-residual problem suggests replacing containment with an equality-case theorem:
+
+> If a dense bounded-state pseudocycle closes globally, repeated uncrossing or local smoothing must strictly decrease a nonnegative integer energy unless the configuration has a proper period or neutral child.
+
+This would be a genuine coercive argument.
+
+---
+
+# The most adversarial dense configuration
+
+Before trying to prove a theorem, we should identify the configuration designed to defeat all four approaches.
+
+It would have:
+
+1. residual/top-source support with gaps all of order (\log n), avoiding long homogeneous intervals;
+
+2. no repeated short augmented window;
+
+3. every proper block determinant very small relative to its source, preventing strong contraction;
+
+4. bounded states ranging across most of the polynomial corridor, avoiding recurrence;
+
+5. no zero plateaus;
+
+6. no exact repeated affine transfer;
+
+7. no proper residual subcircuit or neutral top cap;
+
+8. globally balanced positive and negative residual symbols;
+
+9. strong aperiodicity in both the mechanical and bridge coordinates.
+
+The adversarial distribution would likely track the mechanical word itself, using residuals to repair valuation exactly where the (a_t=0) expanding steps would otherwise force failure.
+
+Thus the hard dense regime is not arbitrary density. It is a near-Sturmian correction process:
+
+[
+q_t
+\approx
+F(a_{t-r},\ldots,a_{t+r},s_t,\delta_t)
+]
+
+with low local complexity but no exact period.
+
+This suggests that symbolic complexity may be more relevant than density alone. A Sturmian word has only (r+1) factors of length (r), not exponentially many. Since the mechanical word is Sturmian and legal bridges inherit strong ballot constraints, the number of actual augmented windows may be far below the naive (C^{2r+1}).
+
+That may provide the missing pigeonhole leverage.
+
+---
+
+# A plausible direct theorem
+
+The strongest useful statement I can presently formulate is:
+
+## Dense residual reduction theorem
+
+Let (K) be a cycle-facing, top-liftable legal bridge, with canonical snap residual (q\ne0), and suppose
+
+[
+e^J+2q=As
+]
+
+for an integer vector satisfying
+
+[
+0\le s_t<Y(n),
+\qquad
+s_t\equiv e_t^J\pmod2,
+\qquad
+Y(n)=\operatorname{poly}(n).
+]
+
+Assume
+
+[
+|J\cup\operatorname{supp}q|
+\ge
+c\frac{u}{\log n}.
+]
+
+Then at least one of the following holds:
+
+[
+\boxed{
+\begin{aligned}
+&\text{(i) a proper cyclic interval carries zero affine holonomy;}\
+&\text{(ii) a proper top-debt subset has the same transfer class;}\
+&\text{(iii) the bridge has a proper period;}\
+&\text{(iv) two overlapping proper windows force distinct values}\
+&\qquad\text{for the same integer state.}
+\end{aligned}
+}
+]
+
+Any of (i)–(iv) would contradict primitive minimal closure or reduce it.
+
+This is the dense analogue of rank-three maximal proper-block CRT. The difference is that the witness is extracted from source density and low symbolic complexity rather than small circuit rank.
+
+---
+
+# Why the simpler cases may still matter
+
+The hope was not merely that sparse cases are easier. It was that solving them could identify the exact local invariant needed in the dense theorem.
+
+For example:
+
+* rank-one residuals reveal support tomography;
+* two-wall zero plateaus identify all legal entry/exit symbols;
+* fixed-rank circuits reveal the correct affine holonomy;
+* two-correction APS systems reveal which determinant combinations must be controlled.
+
+But the computations already show that abstract APS arithmetic and failure density are not the missing principles. Therefore it is reasonable to stop treating completion of all fixed-rank branches as a prerequisite.
+
+They should now serve as calibration cases:
+
+> Any proposed dense theorem should specialize to and explain the sparse branches, but the research need not close every sparse branch first.
+
+---
+
+# Recommended immediate theoretical push
+
+I would begin with three tightly linked questions.
+
+### 1. Count actual dense windows
+
+For radius
+
+[
+r=C\log n,
+]
+
+derive an upper bound for the number of legal augmented windows
+
+[
+(a,L-L_t,e,q,\delta,s)
+]
+
+that can occur in a snap–lift collision. Use:
+
+* Sturmian factor complexity of (a);
+* legal bridge ballot constraints;
+* bounded residual alphabet;
+* deterministic valuation transport between residual sites;
+* polynomial state corridor.
+
+The target is
+
+[
+#\text{admissible windows}<u.
+]
+
+Even a bound of order (u/\log n) would be useful.
+
+### 2. Prove recurrence implies a proper reduction
+
+Classify exactly what follows when two augmented windows agree. This is the logical heart. The desired output is a proper period, a proper residual subcircuit, or a neutral filter—not merely repeated local data.
+
+### 3. If recurrence counting fails, extract an entropy lower bound
+
+If a primitive dense collision must avoid repeated reducible windows, prove that it must generate too many distinct local patterns. Compare this lower bound with the low factor complexity permitted by the mechanical word and legal bridge.
+
+This creates a possible contradiction of the form
+
+[
+\text{primitivity}
+\Longrightarrow
+p_{\mathrm{aug}}(r)\ge cr^2
+]
+
+while legal/mechanical structure gives
+
+[
+p_{\mathrm{aug}}(r)\le Cr.
+]
+
+That would be an elegant analytic closure mechanism: **primitive exact pseudocycling requires high symbolic complexity, but legal Collatz geometry has low symbolic complexity.**
+
+---
+
+## Bottom line
+
+The dense regime is not too complex to approach. It is too complex for direct enumeration or finite-rank Diophantine classification, but it may be more tractable structurally because density supplies recurrence, synchronization, and entropy pressure.
+
+And yes, it is likely a necessary ingredient unless one proves a prior theorem that every snap–lift collision has bounded residual rank. The current results point in the opposite direction: bounded local valuation defects are possible, abstract high-rank circuits are abundant, and exact carry ranks are already known to grow on cycle-facing sequences. 
+
+So I would now pursue the dense regime directly, with this central target:
+
+[
+\boxed{
+\text{dense bounded-source collision}
+\Longrightarrow
+\text{repeated augmented window}
+\Longrightarrow
+\text{proper reduction}.
+}
+]
+
+The simpler branches remain test cases for that theorem rather than gates that must all be closed first.

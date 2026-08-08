@@ -1,0 +1,1300 @@
+## Yes: promote the pseudocycle to a canonical mathematical object
+
+I am treating State Packet 10’s integrated closing-synthesis draft as the baseline.  The packet locates the unresolved positive problem at exact-carry existence and integer-envelope rigidity: first-crossing defects can be transported until the nominal itinerary is lost, but permanent nonrejoining has not been proved. 
+
+There is a useful way to sharpen that interface. Instead of starting with an arbitrarily defined “small seam defect,” associate to **every legal bridge** a canonical nearest-integer shadow. This produces:
+
+1. a bounded-alphabet exact carry;
+2. a row-uniform quantization gap;
+3. under local valuation coherence, an alternating defect supported only at maximum height;
+4. an exact positive quotient circuit encoding every departure and rejoining;
+5. a canonical construction of such a pseudocycle from the top peel of any hypothetical height-minimal exact cycle.
+
+The packet does not yet contain these propositions. They are deductions from its displayed transfer, character, valuation, and top-peel equations and should be checked algebraically in the repository before promotion.
+
+---
+
+# 1. Canonical nearest-lattice pseudocycle
+
+Assume
+
+[
+D=2^n-3^u>0,\qquad 0<z<u,
+]
+
+so (a_t\in{0,1}). Write
+
+[
+A:=\mathsf A_a^{\mathrm{br}},
+\qquad
+(Ax)*t=2^{a_t+1}x*{t+1}-3x_t,
+]
+
+and for a legal bridge (L) of height (H),
+
+[
+v_t:=2^{H-L_t},
+\qquad
+\eta:=A^{-1}v\in\mathbb Q_{>0}^u.
+]
+
+The transfer character satisfies
+
+[
+\operatorname{Char}_{a,t}(Ax)=Dx_t,
+]
+
+so
+
+[
+\eta_t=\frac{N_t}{D},
+\qquad
+N_t:=\operatorname{Char}_{a,t}(v).
+]
+
+These are the packet’s cyclic transfer and positive-repayment coordinates. 
+
+Since (D) is odd, no (\eta_t) is a half-integer. Define the unique coordinatewise nearest integer vector
+
+[
+m_t:=\left\lfloor \eta_t+\frac12\right\rfloor,
+]
+
+the signed nearest-lattice error
+
+[
+\xi_t:=m_t-\eta_t\in\left(-\frac12,\frac12\right),
+]
+
+and the **canonical carry**
+
+[
+c:=Am-v=A\xi\in\mathbb Z^u.
+]
+
+Also define the centered character residue
+
+[
+\mathfrak r_t:=D(\eta_t-m_t)=-D\xi_t.
+]
+
+Then
+
+[
+-\frac D2<\mathfrak r_t<\frac D2,
+\qquad
+\operatorname{Char}_{a,t}(c)=D\xi_t=-\mathfrak r_t.
+]
+
+Thus (c) records the complete obstruction, but in a bounded local form.
+
+## Proposition A — bounded carry and unconditional snapping
+
+For every (t),
+
+[
+c_t=2^{a_t+1}\xi_{t+1}-3\xi_t.
+]
+
+Hence
+
+[
+a_t=0
+\Longrightarrow
+c_t\in{-2,-1,0,1,2},
+]
+
+and
+
+[
+a_t=1
+\Longrightarrow
+c_t\in{-3,-2,-1,0,1,2,3}.
+]
+
+Moreover,
+
+[
+\boxed{
+\operatorname{dist}_{\infty}(\eta,\mathbb Z^u)<\frac17
+\Longrightarrow
+\eta\in\mathbb Z^u.
+}
+\tag{1}
+]
+
+Equivalently, every nonintegral repayment obeys
+
+[
+\boxed{
+\operatorname{dist}_{\infty}(\eta,\mathbb Z^u)\ge\frac17.
+}
+\tag{2}
+]
+
+### Proof
+
+If (|\xi|_\infty<1/7), then
+
+[
+|c_t|
+\le
+\left(2^{a_t+1}+3\right)|\xi|*\infty
+\le
+7|\xi|*\infty
+<1.
+]
+
+Since (c_t\in\mathbb Z), every (c_t=0). Therefore (Am=v), so (m=\eta) and (\eta) is integral.
+
+Conversely, if (\eta) is integral, then (m=\eta) and (c=0).
+
+This is already a significant falsification of the strongest pessimistic scenario:
+
+> A nonintegral pseudocycle may be extremely close to integral at one seam, but it cannot remain uniformly (o(1))-close to the integer lattice around the cycle.
+
+Some coordinate must make an excursion of at least (1/7). GES-R6 proved departure of the nominal parity itinerary for a substantial first-crossing regime; the new point is a row-independent, lattice-scale lower bound on the required excursion. 
+
+This does not yet prove nonrejoining. It says any rejoining mechanism must execute a macroscopic excursion in the normalized fractional Green state.
+
+---
+
+# 2. Passing all valuation pins forces top-only corrections
+
+Put
+
+[
+k_t:=H-L_t.
+]
+
+The packet gives
+
+[
+g_t=a_t+L_t-L_{t+1}\ge0,
+\qquad
+v_t=2^{k_t}.
+]
+
+
+
+There is an exact valuation fact behind the canonical pseudocycle.
+
+## Proposition B1 — exact valuation of the rational Green numerator
+
+For every (t),
+
+[
+\boxed{
+\nu_2(N_t)=H-L_t=k_t.
+}
+\tag{3}
+]
+
+### Proof
+
+The first term of (\operatorname{Char}_{a,t}(v)) is
+
+[
+3^{u-1}2^{k_t},
+]
+
+with odd normalized coefficient. The (j)-th later term has (2)-adic exponent exceeding (k_t) by
+
+[
+\begin{aligned}
+&
+\sum_{i=0}^{j-1}(a_{t+i}+1)
++k_{t+j}-k_t
+\
+&=
+\sum_{i=0}^{j-1}
+\bigl(a_{t+i}+L_{t+i}-L_{t+i+1}+1\bigr)
+\
+&=
+\sum_{i=0}^{j-1}(g_{t+i}+1)>0.
+\end{aligned}
+]
+
+Thus the first term is the unique term of least (2)-adic valuation.
+
+Now impose the strongest natural local-consistency condition on the nearest integer shadow:
+
+[
+m_t>0,
+\qquad
+\nu_2(m_t)=k_t
+\quad\text{for every }t.
+\tag{VC}
+]
+
+This means the nearest integer shadow has exactly the valuation profile dictated by the legal bridge. It is the precise form of “the pseudocycle passes every local parity pin.”
+
+Write
+
+[
+m_t=2^{k_t}y_t,
+\qquad
+y_t\in2\mathbb Z+1.
+]
+
+Then
+
+[
+\begin{aligned}
+c_t
+&=
+2^{a_t+1+k_{t+1}}y_{t+1}
+-3\cdot2^{k_t}y_t
+-2^{k_t}
+\
+&=
+2^{k_t}
+\left(
+2^{g_t+1}y_{t+1}-3y_t-1
+\right).
+\end{aligned}
+]
+
+The parenthesized term is even, so
+
+[
+2^{k_t+1}\mid c_t.
+]
+
+Combining this with Proposition A gives the following compression.
+
+## Proposition B2 — top-only alternating carry
+
+Under ((VC)),
+
+[
+\boxed{
+L_t<H\Longrightarrow c_t=0,
+}
+\tag{4}
+]
+
+while at top height,
+
+[
+\boxed{
+L_t=H
+\Longrightarrow
+c_t=2\sigma_t,
+\qquad
+\sigma_t\in{-1,0,1}.
+}
+\tag{5}
+]
+
+Thus
+
+[
+\operatorname{supp}\sigma
+\subseteq
+J_H:={t:L_t=H}.
+]
+
+The integer shadow satisfies the exact mixed-source odd circuit
+
+[
+\boxed{
+2^{g_t+1}y_{t+1}-3y_t
+=====================
+
+1+2\sigma_t.
+}
+\tag{6}
+]
+
+Away from maximum height, this is the ordinary (+1) Collatz recurrence. At correction phases, the source changes from (1) to
+
+[
+-1\quad\text{or}\quad3.
+]
+
+This is a much more rigid adversarial object than an arbitrary small residue.
+
+---
+
+## Proposition B3 — every correction is a sign-changing rejoining event
+
+At a nonzero correction, the fractional error changes sign:
+
+[
+\sigma_t=1
+\Longrightarrow
+\xi_t<0<\xi_{t+1},
+]
+
+[
+\sigma_t=-1
+\Longrightarrow
+\xi_t>0>\xi_{t+1}.
+]
+
+Indeed, for (\sigma_t=1),
+
+[
+2^{a_t+1}\xi_{t+1}-3\xi_t=2.
+]
+
+No other sign pattern can reach (2) while both errors lie in ((-1/2,1/2)). The negative case is symmetric.
+
+Consequently, if
+
+[
+E_t:=\mathbf1_{{\xi_t>0}},
+]
+
+then
+
+[
+\boxed{
+\sigma_t=E_{t+1}-E_t.
+}
+\tag{7}
+]
+
+Therefore:
+
+* the nonzero (\sigma_t) alternate in sign;
+* their number is even;
+* they are precisely all departures and rejoinings of the nearest-lattice shadow.
+
+This gives an exact answer to the present GES gap. Pseudo-orbit departure by itself does not imply permanent separation, as the packet emphasizes.  Here a rejoining is no longer an unspecified event: it is another top-supported (\pm2) correction, with alternating sign.
+
+---
+
+## Proposition B4 — coherent pseudocycles have a (2/7) excursion
+
+At a correction, put
+
+[
+x:=|\xi_t|,
+\qquad
+y:=|\xi_{t+1}|.
+]
+
+The sign-change equation becomes
+
+[
+3x+2^{a_t+1}y=2.
+]
+
+Thus
+
+[
+\max{x,y}
+\ge
+\frac{2}{3+2^{a_t+1}}.
+]
+
+Therefore
+
+[
+a_t=0
+\Longrightarrow
+\max{|\xi_t|,|\xi_{t+1}|}\ge\frac25,
+]
+
+and
+
+[
+a_t=1
+\Longrightarrow
+\max{|\xi_t|,|\xi_{t+1}|}\ge\frac27.
+]
+
+Hence every nonzero valuation-coherent pseudocycle satisfies
+
+[
+\boxed{
+|\eta-m|_\infty\ge\frac27.
+}
+\tag{8}
+]
+
+So the hierarchy is:
+
+[
+\begin{array}{c|c}
+\text{arbitrary nonintegral shadow}&
+\operatorname{dist}*\infty\ge1/7
+[1mm]
+\text{valuation-coherent shadow}&
+\operatorname{dist}*\infty\ge2/7.
+\end{array}
+]
+
+This is a genuine coercivity statement. Near-resonance can make the initial seam defect arbitrarily small relative to (D), but a coherent attempted rejoining must amplify it to a fixed positive fraction of the lattice spacing.
+
+---
+
+# 3. Exact endpoint tomography of a small seam defect
+
+Let
+
+[
+U_t:=\left\lfloor\frac{tz}{u}\right\rfloor,
+\qquad
+\omega_t:=2^{t+U_t}3^{u-1-t}.
+]
+
+These are the packet’s mechanical character weights. 
+
+Since
+
+[
+\mathfrak r_0=-\operatorname{Char}_a(c),
+]
+
+the top-only form gives
+
+[
+\boxed{
+\mathfrak r_0
+=============
+
+-2\sum_{t=0}^{u-1}\sigma_t\omega_t.
+}
+\tag{9}
+]
+
+Let
+
+[
+p:=\min\operatorname{supp}\sigma,
+\qquad
+q:=\max\operatorname{supp}\sigma.
+]
+
+The exponents (t+U_t) are strictly increasing, and the exponents (u-1-t) of (3) are strictly decreasing. Therefore the first correction is uniquely visible (2)-adically and the last correction uniquely visible (3)-adically:
+
+[
+\boxed{
+\nu_2(\mathfrak r_0)=p+U_p+1,
+}
+\tag{10}
+]
+
+[
+\boxed{
+\nu_3(\mathfrak r_0)=u-1-q.
+}
+\tag{11}
+]
+
+In particular,
+
+[
+\boxed{
+|\mathfrak r_0|
+\ge
+2^{p+U_p+1}3^{u-1-q}.
+}
+\tag{12}
+]
+
+Because (L_0=0) and (L_p=H), legality gives
+
+[
+H\le U_p,
+\qquad
+p\ge\left\lceil\frac{Hu}{z}\right\rceil.
+]
+
+Hence
+
+[
+\boxed{
+|\mathfrak r_0|
+\ge
+2^{,H+\lceil Hu/z\rceil+1}
+3^{u-1-q}.
+}
+\tag{13}
+]
+
+Consequences:
+
+* a valuation-coherent unit defect is impossible;
+* every odd defect is impossible;
+* a bounded defect forces bounded height;
+* a defect with small (2)- and (3)-adic content forces its first correction near the initial phase and its last correction near the terminal phase.
+
+Thus a genuinely small seam defect must be **bi-extremal**. It cannot be repaired by corrections confined to a generic interior portion of the cycle.
+
+This is stronger than a bound on the total defect: the defect itself reveals the temporal locations of the first departure and last rejoining.
+
+---
+
+# 4. Compressing all rejoinings to a positive quotient circuit
+
+List the correction phases cyclically:
+
+[
+p_0,p_1,\ldots,p_{s-1},
+\qquad
+s\ \text{even},
+]
+
+with
+
+[
+\sigma_{p_{i+1}}=-\sigma_{p_i}.
+]
+
+Let
+
+[
+\ell_i:=p_{i+1}-p_i\pmod u
+]
+
+be the temporal length between consecutive corrections, and put
+
+[
+N_i
+:=
+\sum_{t=p_i}^{p_{i+1}-1}(a_t+1).
+]
+
+Because both endpoints are at height (H),
+
+[
+G_i:=\sum_{t=p_i}^{p_{i+1}-1}g_t
+================================
+
+\sum_{t=p_i}^{p_{i+1}-1}a_t,
+]
+
+and therefore
+
+[
+\boxed{
+N_i=\ell_i+G_i.
+}
+\tag{14}
+]
+
+Let
+
+[
+R_i:=|\mathfrak r_{p_i}|.
+]
+
+The centered residue recurrence is
+
+[
+2^{a_t+1}\mathfrak r_{t+1}
+==========================
+
+3\mathfrak r_t-2D\sigma_t.
+]
+
+There are no corrections strictly between (p_i) and (p_{i+1}). Iterating gives
+
+[
+2^{N_i}\mathfrak r_{p_{i+1}}
+============================
+
+## 3^{\ell_i}\mathfrak r_{p_i}
+
+2D\sigma_{p_i}3^{\ell_i-1}.
+]
+
+Since
+
+[
+\mathfrak r_{p_i}=\sigma_{p_i}R_i,
+\qquad
+\mathfrak r_{p_{i+1}}=-\sigma_{p_i}R_{i+1},
+]
+
+we obtain:
+
+## Proposition C1 — normalized excursion circuit
+
+[
+\boxed{
+2^{N_i}R_{i+1}
++
+3^{\ell_i}R_i
+=============
+
+2D,3^{\ell_i-1},
+}
+\tag{15}
+]
+
+with
+
+[
+0<R_i<\frac D2.
+]
+
+After setting
+
+[
+x_i:=\frac{R_i}{D},
+\qquad
+\lambda_i:=\frac{2^{N_i}}{3^{\ell_i}},
+]
+
+this becomes the compact, scale-free circuit
+
+[
+\boxed{
+x_i+\lambda_i x_{i+1}=\frac23,
+\qquad
+0<x_i<\frac12,
+}
+\tag{16}
+]
+
+and
+
+[
+\prod_i\lambda_i=\frac{2^n}{3^u}>1.
+]
+
+The enormous near-resonant Green state has disappeared. The entire rejoining problem now lives in the fixed compact interval ((0,1/2)), with constant source (2/3).
+
+That is the main tractability change.
+
+---
+
+## Proposition C2 — integral defect quotient circuit
+
+The endpoint valuation formulas, applied at each correction root, give
+
+[
+\nu_2(R_i)=1,
+\qquad
+\nu_3(R_i)=\ell_{i-1}-1.
+]
+
+Therefore
+
+[
+M_i
+:=
+\frac{R_i}
+{2,3^{\ell_{i-1}-1}}
+]
+
+is a positive integer satisfying
+
+[
+\gcd(M_i,6)=1.
+]
+
+Substituting into (15) yields
+
+[
+\boxed{
+2^{N_i}M_{i+1}
++
+3^{\ell_{i-1}}M_i
+=================
+
+D.
+}
+\tag{17}
+]
+
+Using (N_i=\ell_i+G_i),
+
+[
+\boxed{
+2^{\ell_i+G_i}M_{i+1}
++
+3^{\ell_{i-1}}M_i
+=================
+
+D,
+}
+\tag{18}
+]
+
+where
+
+[
+\sum_i\ell_i=u,
+\qquad
+\sum_iG_i=z.
+]
+
+This is the **defect quotient circuit**.
+
+It has several notable properties:
+
+* all terms are positive;
+* all (M_i) are (6)-units;
+* the source is exactly the global determinant (D);
+* the coefficients are determined by top-to-top legal excursion data;
+* correction rank, not the original descent rank or state magnitude, is now the complexity parameter.
+
+This circuit is an exact mathematical representation of departure followed by arbitrary repeated rejoining.
+
+---
+
+# 5. The two-correction branch becomes a Diophantine split theorem
+
+The first branch to attack is (s=2). Let the complementary blocks have data
+
+[
+(N_0,\ell_0),
+\qquad
+(N_1,\ell_1),
+]
+
+with
+
+[
+N_0+N_1=n,
+\qquad
+\ell_0+\ell_1=u.
+]
+
+Solving (15) gives
+
+[
+\boxed{
+R_0
+===
+
+2,3^{\ell_1-1}
+\left(2^{N_0}-3^{\ell_0}\right),
+}
+\tag{19}
+]
+
+[
+\boxed{
+R_1
+===
+
+2,3^{\ell_0-1}
+\left(2^{N_1}-3^{\ell_1}\right).
+}
+\tag{20}
+]
+
+Thus both complementary proper blocks must have positive determinant:
+
+[
+\boxed{
+2^{N_0}>3^{\ell_0},
+\qquad
+2^{N_1}>3^{\ell_1}.
+}
+\tag{21}
+]
+
+Define their logarithmic excesses
+
+[
+\varepsilon_i
+:=
+N_i-\ell_i\log_2 3>0.
+]
+
+Then
+
+[
+\varepsilon_0+\varepsilon_1
+===========================
+
+\varepsilon_{n,u}.
+]
+
+The centered bounds (R_i<D/2) become
+
+[
+\boxed{
+4\left(2^{\varepsilon_i}-1\right)
+<
+3\left(2^{\varepsilon_{n,u}}-1\right),
+\qquad i=0,1.
+}
+\tag{22}
+]
+
+Let
+
+[
+A(\varepsilon)
+:=
+\log_2
+\left(
+1+\frac34(2^\varepsilon-1)
+\right).
+]
+
+Then
+
+[
+\boxed{
+\varepsilon-A(\varepsilon)
+<
+\varepsilon_i
+<
+A(\varepsilon).
+}
+\tag{23}
+]
+
+For a hard close row,
+
+[
+A(\varepsilon)
+==============
+
+\frac34\varepsilon+O(\varepsilon^2),
+]
+
+so
+
+[
+\boxed{
+\left(\frac14+O(\varepsilon)\right)\varepsilon
+<
+\varepsilon_i
+<
+\left(\frac34+O(\varepsilon)\right)\varepsilon.
+}
+\tag{24}
+]
+
+Therefore a two-rejoining adversary requires the global near-resonant error to split into **two complementary positive approximations of comparable quality**. Neither block may carry almost all of the determinant excess.
+
+This is a sharply bounded Diophantine target. The packet’s canonical chord determinants and their gcd relations are already designed to compare proper-row determinants with (D). 
+
+A natural first theorem is therefore:
+
+> **Two-excursion exclusion target.**
+> No primitive cycle-facing top-band cut can partition a hard row into two complementary positive-determinant blocks satisfying (22), the top-return ballot constraints, and the required top-debt character class.
+
+This is substantially narrower than generic row closure.
+
+For a fixed correction rank (s), (17) is a finite (S)-unit-type cyclic system. The truly hard adversary is therefore forced toward
+
+[
+s\longrightarrow\infty.
+]
+
+That is a useful tractability boundary.
+
+---
+
+# 6. Every height-minimal exact cycle canonically produces this adversary
+
+The previous construction applies to any legal profile. The remaining question is whether a hypothetical exact cycle necessarily gives us a nonzero pseudocycle to attack.
+
+It does, through the top peel.
+
+Suppose (L) is a positive integral repayment profile of minimal positive height. Let
+
+[
+y:=A^{-1}v\in\mathbb Z_{>0}^u,
+\qquad
+e_t:=\mathbf1_{{L_t=H}},
+]
+
+and let (L^-) be the top-peeled bridge. The packet proves
+
+[
+y':=\frac{y-e}{2}\in\mathbb Z_{\ge0}^u,
+]
+
+[
+Ay'=v^-+b^J,
+]
+
+where
+
+[
+b_t^J=e_t-2^{a_t}e_{t+1}
+\in{-2,-1,0,1}.
+]
+
+
+
+The legal peeled child has rational Green state
+
+[
+\zeta:=A^{-1}v^-.
+]
+
+Since
+
+[
+Ay'=v^-+b^J,
+]
+
+we have
+
+[
+\boxed{
+\zeta=y'-A^{-1}b^J.
+}
+\tag{25}
+]
+
+Now define
+
+[
+h:=A^{-1}b^J,
+\qquad
+k:=\operatorname{nint}(h)
+]
+
+coordinatewise. Because (y') is integral, the nearest integer to (\zeta=y'-h) is
+
+[
+m^-:=y'-k.
+]
+
+Its canonical carry is
+
+[
+\begin{aligned}
+c^-
+&:=Am^--v^-
+\
+&=A(y'-k)-v^-
+\
+&=b^J-Ak.
+\end{aligned}
+]
+
+Thus:
+
+[
+\boxed{
+c^-=b^J-Ak.
+}
+\tag{26}
+]
+
+This has several consequences.
+
+### First consequence: the adversary depends only on top geometry
+
+The bounded debt (b^J), its Green response (A^{-1}b^J), and its canonical bounded representative (c^-) depend only on
+
+* the mechanical word (a);
+* the top set (J);
+* the cyclic transfer operator.
+
+The enormous parent state (y) has disappeared.
+
+### Second consequence: minimality forces a nonzero pseudocycle
+
+If (c^-=0), then
+
+[
+b^J=Ak,
+]
+
+and (25) gives
+
+[
+\zeta=y'-k\in\mathbb Z^u.
+]
+
+Since (v^->0) and (D>0), the Green lift is positive, so (L^-) is a lower-height positive integral repayment. That contradicts height minimality.
+
+Therefore
+
+[
+\boxed{
+c^-\ne0.
+}
+\tag{27}
+]
+
+By Proposition A,
+
+[
+\boxed{
+\operatorname{dist}_\infty
+\left(
+A^{-1}b^J,\mathbb Z^u
+\right)
+\ge\frac17.
+}
+\tag{28}
+]
+
+So every hypothetical height-minimal positive cycle must have a top-boundary debt whose Green response makes a macroscopic lattice excursion.
+
+This is the first exact adversarial consequence of a hypothetical full zero.
+
+---
+
+## The coherent top-peel branch
+
+The peeled bridge has height (H-1), with top band
+
+[
+J^-={t:L_t\ge H-1}.
+]
+
+Suppose its nearest integer state (m^-) is positive and preserves the valuation profile of (L^-). Proposition B then gives
+
+[
+c^-=2\sigma,
+\qquad
+\operatorname{supp}\sigma\subseteq J^-,
+]
+
+with alternating nonzero signs. Equation (26) becomes
+
+[
+\boxed{
+b^J-2\sigma=Ak.
+}
+\tag{29}
+]
+
+The full consequence of a hypothetical minimal cycle is now:
+
+[
+\boxed{
+\begin{gathered}
+b^J-2\sigma\in A\mathbb Z^u,\
+\sigma_t\in{-1,0,1},\
+\operatorname{supp}\sigma\subseteq{L\ge H-1},\
+\sigma\text{ alternates},\
+|A^{-1}(2\sigma)|_\infty\ge2/7,\
+\text{and }\sigma\text{ satisfies the defect quotient circuit.}
+\end{gathered}
+}
+\tag{30}
+]
+
+This is the object I would call an **adversarial top-debt pseudocycle**.
+
+It is much smaller and more rigid than the original full-zero profile.
+
+---
+
+# 7. The remaining branches are now sharply separated
+
+The canonical top peel produces exactly two theoretical branches.
+
+## Branch I: local valuation wall
+
+The nearest integer shadow (m^-) is nonpositive somewhere or fails the valuation signature of the peeled legal bridge.
+
+This is not yet a contradiction. But it is a **localized failure**: the bounded carry (c^-) lies in the fixed alphabet
+
+[
+{-3,-2,-1,0,1,2,3}.
+]
+
+The appropriate theorem is:
+
+> **Local-wall theorem.**
+> The first valuation failure in the canonical top-peel shadow of an exact parent produces incompatible left and right proper-window state reconstructions.
+
+The packet already gives the necessary local reconstruction machinery. Proper backward and forward blocks constrain a state by two CRT congruences and a real interval, and sufficiently large proper windows uniquely determine each state.  What remains is to turn a first disagreement into a nonzero integer holonomy.
+
+The basic overlap identity is straightforward. If two integer candidates (x) and (y) solve the same source equations on a proper interval (I=[p,q)), their difference (d=x-y) satisfies
+
+[
+2^{N_I}d_q=3^{|I|}d_p.
+]
+
+Hence
+
+[
+2^{N_I}\mid d_p,
+\qquad
+3^{|I|}\mid d_q.
+]
+
+If the state corridor makes either endpoint difference smaller than the corresponding divisor, then (d_p=d_q=0), and the reconstructions agree throughout the overlap.
+
+The desired contradiction has the form
+
+[
+0<|\operatorname{Hol}(I)|<2^{N_I}3^{|I'|},
+\qquad
+2^{N_I}3^{|I'|}\mid\operatorname{Hol}(I).
+]
+
+This would upgrade “the proper window fixes one candidate” to “the left and right candidates cannot glue.”
+
+## Branch II: coherent top-debt excursion
+
+Here (29) and the defect quotient circuit hold. The task is to exclude the alternating top-band correction circuit.
+
+This branch divides naturally by correction rank:
+
+[
+s=2,
+\qquad
+s=4,6,\ldots\text{ fixed},
+\qquad
+s\to\infty.
+]
+
+The two-correction branch is the complementary positive-chord problem derived above.
+
+Fixed (s) should be attacked with:
+
+* proper-row determinant identities;
+* the exact endpoint (2)- and (3)-adic tomography;
+* maximal proper-block CRT;
+* resultants or (S)-unit nonvanishing;
+* top-band ballot constraints.
+
+The high-(s) problem is the genuinely new edge.
+
+---
+
+# 8. The high-correction theorem to seek
+
+The packet has already shown that comparable exact carries cannot have uniformly bounded generator rank and that high exterior rank alone does not force neutrality.  It also gives explicit high-rank legal profiles without neutral filters, so a rank-only argument cannot work. 
+
+Correction rank is different. It counts macroscopic nearest-lattice sign excursions, not semimodule generators.
+
+The strongest plausible theorem is:
+
+> **Excursion extraction theorem.**
+> Every primitive alternating top-debt circuit satisfying (17), the top-band support condition, and the debt congruence (29) either:
+>
+> [
+> \begin{array}{ll}
+> \text{(a)}&\text{contains a proper closed correction subcircuit,}\
+> \text{(b)}&\text{forces a proper neutral legal filter,}\
+> \text{(c)}&\text{forces a proper period,}\
+> \text{(d)}&\text{or produces a bounded nonzero integer holonomy}\
+> &\text{whose required divisor exceeds its magnitude.}
+> \end{array}
+> ]
+
+A proper closed correction subcircuit would be a much more meaningful witness than merely a low-rank cap. It would say that a collection of departures and rejoinings is already self-contained before the full period closes.
+
+The defect quotient circuit supplies the right coordinates for such an extraction:
+
+[
+2^{\ell_i+G_i}M_{i+1}
++
+3^{\ell_{i-1}}M_i
+=================
+
+D.
+]
+
+A minimal-(M_i), minimal partial determinant, or minimal positive block argument can now be attempted in a compact positive circuit. The large cycle states no longer enter.
+
+---
+
+# 9. A precise closure theorem
+
+The entire proposed route can be stated as one theorem with two proof obligations.
+
+## Adversarial top-debt closure theorem
+
+Let (L) be a primitive, cycle-facing, positive integral repayment profile of minimal positive height. Form its top peel, top debt (b^J), and canonical nearest-lattice remainder (c^-).
+
+Prove:
+
+1. **Local-wall exclusion.**
+   The nearest peeled shadow cannot fail positivity or its legal valuation signature without yielding an impossible proper-window holonomy.
+
+2. **Top-excursion exclusion.**
+   No nonzero alternating (\sigma) can satisfy
+
+   [
+   b^J-2\sigma\in A\mathbb Z^u
+   ]
+
+   together with top-band support, centeredness, primitivity, and the defect quotient circuit.
+
+Then (c^-=0), so the peeled child is a lower-height positive integral repayment, contradicting minimality.
+
+Therefore no nontrivial positive cycle exists.
+
+This is no longer a request to “improve the state bound until it becomes contradictory.” It is an exact bounded-source nonexistence theorem.
+
+---
+
+# 10. How this could fail
+
+The route would genuinely stall if there exists a sequence of primitive top-debt configurations for which:
+
+[
+b^{J_k}-2\sigma^{(k)}
+=====================
+
+A_k k^{(k)},
+]
+
+with
+
+[
+#\operatorname{supp}\sigma^{(k)}\to\infty,
+]
+
+such that:
+
+* every (\sigma^{(k)}) is alternating and supported in the top band;
+* the associated (M_i^{(k)}) solve (17) with (\gcd(M_i^{(k)},6)=1);
+* every proper state window is compatible;
+* no proper correction subcircuit closes;
+* no neutral upper filter appears;
+* no proper period appears;
+* and the top-debt class remains globally cancellable only at full scale.
+
+That would be an exact counterconfiguration to the hoped-for tractability gain. It would show that bounded-source normalization does not reduce the global coordination problem; the proof would then require a genuinely global nonvanishing theorem for the complete alternating (2)-(3) circuit.
+
+But the strongest original worst case has already been ruled out:
+
+[
+\text{nonintegral shadow uniformly approaching }\mathbb Z^u
+]
+
+cannot occur. The canonical shadow has a fixed (1/7) gap, strengthened to (2/7) when it passes the legal valuation pins.
+
+Thus any surviving counterconfiguration must have macroscopic, repeated lattice excursions. That is substantially more structured than a pseudocycle whose only visible failure is an arbitrarily small seam residue.
+
+---
+
+# 11. Coprime and noncoprime scope
+
+The nearest-lattice carry, the (1/7) and (2/7) gaps, the top-only compression, the top peel, and the defect quotient circuit use the cyclic transfer operator and the full determinant (D). They do not intrinsically require (\gcd(n,u)=1).
+
+This gives the approach a potential all-row advantage.
+
+The coprime case should nevertheless be proved first. On noncoprime rows, turning a closed correction subcircuit into a legal child or a proper period must retain the torsion-sheet data; reduced-core zero does not imply full-(D) zero.  The local quantization theorem is gcd-free, but the final legality and primitivity interpretation remains sheet-sensitive.
+
+---
+
+## Present assessment
+
+This theoretical push produces a real narrowing:
+
+[
+\boxed{
+\begin{aligned}
+\text{hypothetical minimal full zero}
+&\Longrightarrow
+\text{canonical top-peel pseudocycle}
+\
+&\Longrightarrow
+\begin{cases}
+\text{local valuation wall},\
+\text{alternating top-debt excursion circuit}.
+\end{cases}
+\end{aligned}
+}
+]
+
+The first branch should be attacked through proper-window holonomy. The second begins with the two-correction complementary-chord theorem and then fixed correction rank. Only an unbounded-rank primitive defect circuit remains as the worst case.
+
+That is a more tractable and more falsifiable target than CTF-CF41 in its present scalar cap-response form. It directly models the part GES-R6 leaves open: not departure, but every possible rejoining.

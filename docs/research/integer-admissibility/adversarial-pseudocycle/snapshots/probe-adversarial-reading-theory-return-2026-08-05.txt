@@ -1,0 +1,1297 @@
+## Adversarial reading of the two probes
+
+The computations substantially weaken the APS circuit itself as a prospective closure mechanism, but they also identify a sharper object to attack.
+
+The packet already says that the remaining positive obstruction is exact-carry or integer-envelope rigidity rather than another modular presentation.  The new results make that diagnosis more precise:
+
+1. **The abstract APS circuit is too permissive.** APS-R9 shows that integrality and (6)-coprimality of the (M_i) are automatic consequences of the cyclic determinant. The (46{,}642) positive circuits and (13{,}408) centered circuits are therefore not exceptional arithmetic coincidences. They are part of the natural solution geometry of the abstract system.
+
+2. **Simple high-rank extraction principles fail.** The (186) top-return-realizable (s=6) signatures have neither a proper ((\ell_i,G_i))-period nor equal (M_i) at a proper return. Thus “high correction rank forces repetition,” “two quotient states must coincide,” and related pigeonhole arguments are not credible without additional legal-state information.
+
+3. **Valuation coherence is not generic.** Every tested legal nearest shadow failed it. The coherent APS branch may still occur at larger scale, but the finite evidence says it should not be treated as the principal generic branch.
+
+4. **Valuation failure can be genuinely local.** APS-R10 rules out any theorem saying that failure density, bounded coherent-window length, or bounded covering radius must grow with (u). A two-phase wall can coexist with a coherent interval of length (u-2).
+
+The most adversarial interpretation is therefore:
+
+> A hypothetical minimal cycle may peel to a legal bridge whose nearest shadow is positive, differs from integrality at only one bounded residual site, and violates its expected valuations at only two adjacent phases.
+
+A closure proof cannot rely on failure density. It must show that such a bounded local defect cannot be the peel of an exact parent.
+
+There is an exact way to formulate that missing condition.
+
+---
+
+# 1. Canonical snap–lift equivalence
+
+Let (K) be a legal bridge of height (H), and write
+
+[
+A:=\mathsf A_a^{\mathrm{br}},
+\qquad
+v_t:=2^{H-K_t},
+\qquad
+\eta:=A^{-1}v.
+]
+
+The transfer and integral-repayment framework is the packet’s standard one.  Since
+
+[
+D=2^n-3^u
+]
+
+is odd, no coordinate of (\eta) is a half-integer. Define the canonical nearest shadow and its quantized residual by
+
+[
+m:=m^{\mathrm{snap}}
+====================
+
+\left\lfloor\eta+\frac12\right\rfloor,
+\qquad
+q:=q^{\mathrm{snap}}
+====================
+
+Am-v.
+]
+
+Put
+
+[
+\xi:=m-\eta\in\left(-\frac12,\frac12\right)^u.
+]
+
+Then (q=A\xi), and consequently
+
+[
+q_t
+===
+
+2^{a_t+1}\xi_{t+1}-3\xi_t.
+]
+
+Therefore
+
+[
+q_t\in
+\begin{cases}
+{-2,-1,0,1,2},&a_t=0,[1mm]
+{-3,-2,-1,0,1,2,3},&a_t=1.
+\end{cases}
+\tag{1}
+]
+
+So every legal bridge has a canonical residual in a fixed seven-symbol alphabet.
+
+Now let (J) be a nonempty subset of the maximum phases of (K), and put
+
+[
+e:=\mathbf1_J.
+]
+
+Raising these phases gives the candidate parent
+
+[
+K^+:=K+e.
+]
+
+It is a legal inverse top peel exactly when
+
+[
+\boxed{
+g_t(K)+e_t-e_{t+1}\ge0
+\quad\text{for every }t.
+}
+\tag{2}
+]
+
+In particular, every entrance into (J),
+
+[
+e_t=0,\qquad e_{t+1}=1,
+]
+
+must occur at a phase with
+
+[
+g_t(K)\ge1.
+\tag{3}
+]
+
+The source of the candidate parent is
+
+[
+v^+=2v-e.
+]
+
+## Snap–lift theorem
+
+For every legal inverse top lift (J),
+
+[
+\boxed{
+K^+\text{ has positive integral repayment}
+\iff
+e+2q^{\mathrm{snap}}(K)\in A\mathbb Z^u.
+}
+\tag{4}
+]
+
+Equivalently,
+
+[
+\boxed{
+D\mid
+\operatorname{Char}_a
+\left(e+2q^{\mathrm{snap}}(K)\right).
+}
+\tag{5}
+]
+
+### Proof
+
+Suppose (K^+) has integral state (U), so
+
+[
+AU=2v-e.
+]
+
+Then
+
+[
+e+2q
+====
+
+# e+2(Am-v)
+
+A(2m-U),
+]
+
+which proves the forward implication.
+
+Conversely, suppose
+
+[
+e+2q=As
+]
+
+for some (s\in\mathbb Z^u). Define
+
+[
+U:=2m-s.
+]
+
+Then
+
+[
+AU
+==
+
+# 2(v+q)-(e+2q)
+
+2v-e.
+]
+
+The source (2v-e) is strictly positive. Since (D>0), its Green lift has positive coordinates, so (U\in\mathbb Z_{>0}^u). Thus (K^+) has positive integral repayment. The character equivalence follows from the full-(D) transfer-lattice criterion.
+
+This is gcd-independent at the bridge-transfer level. It uses the full lattice (A\mathbb Z^u), not a reduced-row or reduced-sheet shadow.
+
+---
+
+## Top-debt form
+
+The packet’s positive top peel uses
+
+[
+b_t^J=e_t-2^{a_t}e_{t+1}.
+]
+
+ Define, when the nearest rounding is unique,
+
+[
+h^J:=A^{-1}b^J,
+\qquad
+k^J:=\operatorname{nint}(h^J),
+]
+
+[
+q^{\mathrm{top}}(J)
+:=
+b^J-Ak^J.
+]
+
+Then
+
+[
+\boxed{
+K^+\text{ is integral}
+\iff
+q^{\mathrm{snap}}(K)=q^{\mathrm{top}}(J).
+}
+\tag{6}
+]
+
+Thus an exact parent requires a collision between two independently generated bounded residual words:
+
+[
+\begin{array}{c}
+\text{nearest-lattice residual of the complete child source}\
+=\text{nearest-lattice residual of a legal top debt}.
+\end{array}
+]
+
+This condition is absent from the abstract APS circuit. APS-R9 says that once an abstract alternating circuit has been written, its quotient integrality is automatic. Equation (6) asks whether that circuit is actually the canonical residual of both a legal bridge source and a legal inverse peel.
+
+That appears to be the missing realizability gate.
+
+---
+
+# 2. Consequence for a minimal hypothetical cycle
+
+Suppose a positive integral bridge of positive height exists, and choose one of minimal height. Peel its maximum level to obtain (K), with actual top set (J).
+
+Then:
+
+[
+q^{\mathrm{snap}}(K)\ne0.
+\tag{7}
+]
+
+Indeed, (q=0) would mean
+
+[
+Am=v,
+]
+
+so (K) itself would have positive integral repayment, contradicting height minimality.
+
+The minimal counterexample therefore produces a nonzero bounded residual satisfying
+
+[
+\boxed{
+e^J+2q^{\mathrm{snap}}(K)=As
+}
+\tag{8}
+]
+
+for an integer vector (s).
+
+This vector has much stronger bounds than the original cycle state.
+
+Let
+
+[
+\alpha:=A^{-1}e.
+]
+
+Since (q=A\xi),
+
+[
+s
+=
+
+# A^{-1}(e+2q)
+
+\alpha+2\xi.
+\tag{9}
+]
+
+Because (\alpha_t>0) and (-1<2\xi_t<1), while (s_t) is integral,
+
+[
+\boxed{
+s_t\ge0.
+}
+\tag{10}
+]
+
+Modulo (2), the matrix (A) is the identity, because its shifted term is even and (-3\equiv1\pmod2). Hence
+
+[
+\boxed{
+s_t\equiv e_t\pmod2.
+}
+\tag{11}
+]
+
+In particular,
+
+[
+t\in J\Longrightarrow s_t\text{ is a positive odd integer}.
+\tag{12}
+]
+
+The lower-mechanical balance gives the uniform bound
+
+[
+(A^{-1}\mathbf1)*t
+\le
+\frac{2}{3(2^{\varepsilon*{n,u}/u}-1)}.
+]
+
+Consequently,
+
+[
+\boxed{
+0\le s_t<
+Y_{\mathrm{snap}}(n,u)
+:=
+1+
+\frac{2}{3(2^{\varepsilon_{n,u}/u}-1)}.
+}
+\tag{13}
+]
+
+The packet’s current zero-gap estimate gives
+
+[
+Y_{\mathrm{snap}}(n,u)
+<
+1+\frac{2000}{3}n^{14.3}.
+\tag{14}
+]
+
+
+
+This is important: the original integral cycle state may be enormous, but a minimal cycle would emit a **height-independent polynomially bounded integer shadow**
+
+[
+s\in[0,Y_{\mathrm{snap}})^u
+]
+
+satisfying the bounded-source circuit
+
+[
+\boxed{
+2^{a_t+1}s_{t+1}-3s_t
+=====================
+
+e_t+2q_t.
+}
+\tag{15}
+]
+
+Here
+
+[
+e_t\in{0,1},
+\qquad
+q_t\in[-3,3]\cap\mathbb Z,
+\qquad
+s_t\equiv e_t\pmod2.
+]
+
+This is a genuine tractability reduction. It removes both the original state magnitude and the bridge height.
+
+---
+
+# 3. Exact valuation-defect dynamics
+
+The second computation indicates that valuation incoherence, not the APS circuit, is where legal shadows fail. That geometry has a rigid local law.
+
+Put
+
+[
+k_t:=H-K_t,
+\qquad
+r_t:=\nu_2(m_t),
+\qquad
+\delta_t:=r_t-k_t.
+]
+
+The snapped equation is
+
+[
+2^{a_t+1}m_{t+1}-3m_t
+=====================
+
+2^{k_t}+q_t.
+\tag{16}
+]
+
+Recall
+
+[
+k_{t+1}=k_t+g_t-a_t.
+\tag{17}
+]
+
+Assume first that
+
+[
+q_t=0.
+]
+
+Write (m_t=2^{r_t}y_t), with (y_t) odd.
+
+## Free defect-transport law
+
+One obtains
+
+[
+\boxed{
+\delta_{t+1}
+============
+
+\begin{cases}
+-(g_t+1),
+&\delta_t>0,[1mm]
+\delta_t-(g_t+1),
+&\delta_t<0,[1mm]
+\nu_2(3y_t+1)-(g_t+1),
+&\delta_t=0.
+\end{cases}
+}
+\tag{18}
+]
+
+### Consequences
+
+A positive valuation defect cannot persist:
+
+[
+\delta_t>0,\ q_t=0
+\Longrightarrow
+\delta_{t+1}=-(g_t+1)<0.
+\tag{19}
+]
+
+A negative defect cannot heal during residual-free transport:
+
+[
+\delta_t<0,\ q_t=0
+\Longrightarrow
+\delta_{t+1}<\delta_t<0.
+\tag{20}
+]
+
+In fact the actual snapped valuation decreases by
+
+[
+r_{t+1}=r_t-(a_t+1)
+\qquad(\delta_t<0,\ q_t=0).
+\tag{21}
+]
+
+Thus a negative defect is driven toward the (2)-adic floor until a nonzero residual intervenes.
+
+It follows that on every maximal cyclic interval avoiding (\operatorname{supp}q), the valuation-failure set is a suffix:
+
+[
+\underbrace{\delta=0,\ldots,\delta=0}*{\text{possibly empty}}
+\quad
+\underbrace{\delta\ne0,\ldots,\delta\ne0}*{\text{possibly empty}}.
+\tag{22}
+]
+
+Every failure component is anchored at its right end by a nonzero residual.
+
+This explains APS-R10 exactly:
+
+[
+\delta_1=1,
+\quad
+g_1=0,
+\quad
+q_1=0
+\Longrightarrow
+\delta_2=-1,
+]
+
+and (q_2=1) is the repair event returning the next phase to coherence.
+
+So the natural complexity is not (W_{\mathrm{coh}}) or (R_{\mathrm{fail}}). It is
+
+[
+\boxed{
+r_q:=|\operatorname{supp}q^{\mathrm{snap}}|.
+}
+]
+
+A single residual can support an arbitrarily long coherent interval and a bounded adjacent failure core.
+
+---
+
+## Coherent transitions and residual support
+
+If both endpoints of a transition are valuation-coherent,
+
+[
+\delta_t=\delta_{t+1}=0,
+]
+
+then
+
+[
+q_t
+===
+
+2^{k_t}
+\left(
+2^{g_t+1}y_{t+1}-3y_t-1
+\right).
+]
+
+The parenthesized quantity is even, so
+
+[
+2^{k_t+1}\mid q_t.
+\tag{23}
+]
+
+Since (|q_t|\le3),
+
+[
+\boxed{
+\delta_t=\delta_{t+1}=0,\quad k_t\ge1
+\Longrightarrow
+q_t=0.
+}
+\tag{24}
+]
+
+At a coherent top phase (k_t=0), one can only have
+
+[
+q_t\in{-2,0,2}.
+]
+
+This recovers the APS alternating (\pm2) circuit as the special branch in which every phase is coherent.
+
+There is also a useful parity identity:
+
+[
+\boxed{
+q_t\equiv m_t+\mathbf1_{{K_t=H}}\pmod2.
+}
+\tag{25}
+]
+
+Thus an odd residual marks an actual parity-level valuation failure:
+
+* below the top, (m_t) is unexpectedly odd;
+* at the top, (m_t) is unexpectedly even.
+
+Finally, since all three terms in (16) would be divisible by (4) if
+
+[
+k_t\ge2,\qquad
+r_t\ge2,\qquad
+a_t+1+r_{t+1}\ge2,
+]
+
+one has
+
+[
+\boxed{
+q_t\ne0
+\Longrightarrow
+\min{k_t,r_t,a_t+1+r_{t+1}}\le1.
+}
+\tag{26}
+]
+
+A bounded residual can occur only near the expected top band or after the snapped valuation has descended to the (2)-adic floor.
+
+---
+
+# 4. The bounded-source circuit has a dense-or-zero dichotomy
+
+Return to the exact-lift shadow
+
+[
+c:=e+2q=As,
+]
+
+so that
+
+[
+2^{a_t+1}s_{t+1}-3s_t=c_t.
+\tag{27}
+]
+
+The coefficient alphabet is
+
+[
+-6\le c_t\le7.
+]
+
+Consider an interval
+
+[
+I=[p,p+\ell)
+]
+
+on which
+
+[
+c_t=0.
+]
+
+The open transfer identity gives
+
+[
+\boxed{
+2^{N_I}s_{p+\ell}
+=================
+
+3^\ell s_p,
+\qquad
+N_I:=\sum_{t\in I}(a_t+1)\ge\ell.
+}
+\tag{28}
+]
+
+Therefore
+
+[
+2^{N_I}\mid s_p,
+\qquad
+3^\ell\mid s_{p+\ell}.
+\tag{29}
+]
+
+Since (s_t<Y_{\mathrm{snap}}), either
+
+[
+\ell<\log_2Y_{\mathrm{snap}},
+\tag{30}
+]
+
+or
+
+[
+s_p=s_{p+1}=\cdots=s_{p+\ell}=0.
+\tag{31}
+]
+
+Hence every exact snap–lift collision satisfies one of two alternatives.
+
+## Positive-state branch
+
+If
+
+[
+s_t>0\quad\text{for every }t,
+]
+
+then every cyclic gap in
+
+[
+\operatorname{supp}c
+====================
+
+J\cup\operatorname{supp}q
+]
+
+has length (O(\log n)). Quantitatively,
+
+[
+\boxed{
+|J\cup\operatorname{supp}q|
+\gtrsim
+\frac{u}{\Gamma_{\mathrm{zg}}(n,u)+1}.
+}
+\tag{32}
+]
+
+Thus
+
+[
+|J|+r_q=\Omega!\left(\frac{u}{\log n}\right).
+\tag{33}
+]
+
+A genuinely local residual can survive only if the lifted top set (J) is globally dense.
+
+## Zero-state branch
+
+If some (s_t=0), zero propagates across every phase with (c_t=0). A maximal zero run must be entered and exited through one of a finite number of residual wall symbols.
+
+If
+
+[
+s_t>0,
+\qquad
+s_{t+1}=0,
+]
+
+then
+
+[
+c_t=-3s_t.
+]
+
+The only possibilities are
+
+[
+\boxed{
+(s_t,e_t,q_t)=(1,1,-2)
+}
+\tag{34}
+]
+
+or
+
+[
+\boxed{
+a_t=1,\qquad
+(s_t,e_t,q_t)=(2,0,-3).
+}
+\tag{35}
+]
+
+If
+
+[
+s_t=0,
+\qquad
+s_{t+1}>0,
+]
+
+then
+
+[
+c_t=2^{a_t+1}s_{t+1},
+]
+
+and the only possibilities are
+
+[
+\boxed{
+a_t=0:
+\quad
+(q_t,s_{t+1})=(1,1)\text{ or }(2,2),
+}
+\tag{36}
+]
+
+[
+\boxed{
+a_t=1:
+\quad
+(q_t,s_{t+1})=(2,1).
+}
+\tag{37}
+]
+
+Therefore every zero plateau is bracketed by
+
+[
+\text{one negative extreme residual}
+\quad\text{and}\quad
+\text{one positive restart residual}.
+]
+
+In particular,
+
+[
+\boxed{
+r_q=1
+\Longrightarrow
+s_t>0\quad\text{for all }t.
+}
+\tag{38}
+]
+
+A rank-one residual collision must consequently satisfy the global density bound
+
+[
+\boxed{
+|J|+1
+\gtrsim
+\frac{u}{\Gamma_{\mathrm{zg}}+1}.
+}
+\tag{39}
+]
+
+This is already a substantial exclusion principle: a one-site residual cannot repair a sparse or isolated inverse top peel.
+
+For fixed (r_q), there can be at most (\lfloor r_q/2\rfloor) zero-state components. Away from those components, the positive part of the shadow is supported within (O(r_q\log n+|J|\log n)) phases. Thus fixed residual rank reduces to finitely many wall components connected by exact homogeneous or top-source segments.
+
+---
+
+# 5. A second exact lock: support tomography from each lifted top phase
+
+For any root (r),
+
+[
+\operatorname{Char}_{a,r}(c)=Ds_r.
+\tag{40}
+]
+
+Rotate so that a selected (r\in J) is phase (0). Since
+
+[
+c_0=e_r+2q_r
+]
+
+is odd, it is nonzero, and (s_r) is positive odd.
+
+Let (d_r) be the cyclic distance from the preceding nonzero phase of (c) to (r). The mechanical character weights have strictly increasing (2)-adic exponents and strictly decreasing (3)-adic exponents. Therefore the last nonzero term is uniquely visible (3)-adically:
+
+[
+\boxed{
+\nu_3(s_r)
+==========
+
+d_r-1+\nu_3(c_{\operatorname{pred}(r)}).
+}
+\tag{41}
+]
+
+Since (s_r<Y_{\mathrm{snap}}),
+
+[
+\boxed{
+d_r
+\le
+1+\log_3Y_{\mathrm{snap}}
+=========================
+
+O(\log n).
+}
+\tag{42}
+]
+
+Thus every selected parent-top phase must be preceded within (O(\log n)) by either
+
+* another selected top phase, or
+* a nonzero snap residual.
+
+Equivalently,
+
+[
+\boxed{
+r_q
+\ge
+#{
+\text{cyclic gaps between consecutive phases of }J
+\text{ longer than }1+\log_3Y_{\mathrm{snap}}
+}.
+}
+\tag{43}
+]
+
+This is a direct bridge between top-set geometry and residual rank.
+
+The packet’s existing proper-window CRT machinery localizes a state once its interval modulus exceeds its real corridor.  Here the state corridor is (Y_{\mathrm{snap}}), with no factor depending on (H). Hence the collision state (s) is determined by proper windows of radius (O(\log n)). The unresolved issue becomes whether those local determinations can close consistently around the cycle.
+
+---
+
+# 6. The APS-R10 family is not a genuine inverse-peel adversary
+
+For the probe family
+
+[
+K=(0,0,1,1,2,0,\ldots,0),
+\qquad
+z=u-1,
+]
+
+the unique maximum phase is (t=4). Thus the only possible nonempty inverse top lift is
+
+[
+J={4}.
+]
+
+But
+
+[
+g_3
+===
+
+# a_3+K_3-K_4
+
+# 1+1-2
+
+0.
+
+]
+
+Raising phase (4) would require
+
+[
+g_3-1\ge0,
+]
+
+which fails. Therefore this bridge is not the top peel of any legal parent.
+
+That is the most immediate reason it remains a local wall witness rather than an APS pseudocycle.
+
+There are two additional calibrations.
+
+First, these rows are outside the packet’s cycle-facing corridor:
+
+[
+\frac zu=\frac{u-1}{u}>\frac23
+\qquad(u\ge5),
+]
+
+whereas every cycle-facing row satisfies
+
+[
+\frac12<\frac zu<\frac23.
+]
+
+
+
+Second, even if inverse-peel legality is ignored, the required snap–lift congruence fails. Here
+
+[
+q^{\mathrm{snap}}=\mathbf e_2,
+\qquad
+e=\mathbf e_4.
+]
+
+For (z=u-1),
+
+[
+a_0=0,
+\qquad
+a_t=1\quad(t\ge1).
+]
+
+Thus
+
+[
+\operatorname{Char}_{a,0}
+(\mathbf e_4+2\mathbf e_2)
+==========================
+
+128,3^{u-5}
++
+16,3^{u-3}
+==========
+
+272,3^{u-5}.
+\tag{44}
+]
+
+For (u=5),
+
+[
+D=269,\qquad
+272\not\equiv0\pmod{269}.
+]
+
+For (u\ge6),
+
+[
+0<
+272,3^{u-5}
+<
+2^{2u-1}-3^u=D.
+]
+
+Hence
+
+[
+D\nmid
+\operatorname{Char}_{a,0}
+(\mathbf e_4+2\mathbf e_2).
+\tag{45}
+]
+
+So APS-R10 is excluded by both layers:
+
+[
+\text{no legal inverse top lift},
+\qquad
+\text{no residual-class match}.
+]
+
+It remains important because it falsifies failure-density arguments, not because it approximates a minimal cycle closely enough.
+
+---
+
+# 7. What APS-R9 and the high-rank survivors now mean
+
+APS-R9 changes the interpretation of the circuit variables.
+
+Since
+
+[
+\det\mathsf C_{\ell,G}=-D
+]
+
+and
+
+[
+\mathsf C_{\ell,G}M=D\mathbf1
+]
+
+automatically produces integral (6)-unit (M_i), the (M_i) are effectively adjugate/cofactor data of the abstract circuit. Their integrality is not an additional Diophantine obstruction.
+
+The genuinely restrictive chain is now
+
+[
+\boxed{
+\begin{aligned}
+&\text{abstract centered APS circuit}\
+&\quad\Longleftarrow
+\text{valuation-coherent snapped bridge}\
+&\quad\Longleftarrow
+\text{legal source-snap realization}\
+&\quad\Longleftarrow
+\text{inverse-top-peel residual collision}.
+\end{aligned}
+}
+\tag{46}
+]
+
+The probes show that the first set is large while the second was empty. The new theorem says that even membership in the second set would not suffice for a minimal cycle: the residual must also match the actual legal top-debt class.
+
+Thus the (186) high-rank abstract survivors are not yet close to counterconfigurations. They would need a legal bridge (K) and a legal inverse top set (J) satisfying
+
+[
+q^{\mathrm{snap}}(K)=2\sigma,
+]
+
+[
+e^J+4\sigma\in A\mathbb Z^u.
+\tag{47}
+]
+
+Neither APS-R9 nor top-return signature realizability imposes the second equation.
+
+---
+
+# 8. The strongest next theorem
+
+The central target can now be stated without APS coherence.
+
+## Residual-collision exclusion
+
+For every cycle-facing legal bridge (K) with nonintegral positive Green repayment, and every nonempty legal inverse top lift (J),
+
+[
+\boxed{
+e^J+2q^{\mathrm{snap}}(K)
+\notin
+A\mathbb Z^u.
+}
+\tag{RCE}
+]
+
+Equivalently,
+
+[
+q^{\mathrm{snap}}(K)
+\ne
+q^{\mathrm{top}}(J).
+]
+
+A minimal-height positive cycle would violate RCE, so RCE gives full positive closure.
+
+This is still closure-equivalent at the highest level, but the counterconfiguration has changed scale:
+
+[
+\boxed{
+\begin{gathered}
+q_t\in[-3,3],\
+0\le s_t<1+\frac{2000}{3}n^{14.3},\
+s_t\equiv e_t\pmod2,\
+As=e+2q,\
+q=q^{\mathrm{snap}}(K).
+\end{gathered}
+}
+\tag{48}
+]
+
+That is a bounded-alphabet, polynomial-state problem.
+
+---
+
+# 9. Most adversarial proof order
+
+## First front: rank-one residual exclusion
+
+Assume
+
+[
+q=\lambda\mathbf e_p,
+\qquad
+0<|\lambda|\le3.
+]
+
+Then
+
+[
+D\mid
+\operatorname{Char}_a(e^J)
++
+2\lambda\omega_p.
+\tag{49}
+]
+
+A rank-one residual cannot create a zero-state component, because every zero component requires distinct negative-entry and positive-exit residuals. Therefore (s>0), and
+
+[
+|J|+1
+\gtrsim
+\frac{u}{\Gamma_{\mathrm{zg}}+1}.
+\tag{50}
+]
+
+So a rank-one collision forces a globally dense selected top set. The theorem to seek is:
+
+> No cycle-facing legal inverse top set of density (\Omega(1/\log n)) has a cap character lying in one of the six one-token classes
+> [
+> -2\lambda[\mathbf e_p].
+> ]
+
+This is a much sharper target than excluding all cap residues.
+
+The positive-(\lambda) branch is especially rigid because
+
+[
+c=e+2\lambda\mathbf e_p\ge0,
+]
+
+so (s=A^{-1}c) is strictly positive and no zero-state escape is possible.
+
+## Second front: fixed residual rank
+
+For fixed
+
+[
+r_q=r,
+]
+
+there are at most (r/2) zero-state components. Their endpoints belong to the finite list (34)–(37). The remaining positive-state portions have no source-free interval longer than (O(\log n)).
+
+Thus fixed (r) reduces to:
+
+* finitely many extreme wall symbols;
+* finitely many positive bounded-state segments;
+* exact open-path transfer equations;
+* one full-(D) closing condition.
+
+This is a plausible maximal-proper-block or (S)-unit problem. It is much closer to the successful rank-three style of argument than the original all-rank bridge space.
+
+## Third front: dense collision circuits
+
+If fixed residual rank is excluded, every minimal cycle must satisfy one of
+
+[
+|\operatorname{supp}q|
+======================
+
+\Omega!\left(\frac{u}{\log n}\right),
+]
+
+or
+
+[
+|J|
+===
+
+\Omega!\left(\frac{u}{\log n}\right).
+]
+
+This is the genuinely global branch.
+
+Here the appropriate objects are:
+
+* the bounded state (s);
+* the finite source alphabet (e+2q);
+* proper-window CRT reconstruction of (s);
+* overlap holonomy between adjacent windows;
+* top-return contraction on long dense portions of (J);
+* extraction of a proper residual subcircuit or a neutral top cap.
+
+The APS quotient circuit can be reused only after these realizability constraints have been imposed.
+
+---
+
+# 10. A secondary theorem suggested by the null coherent panel
+
+The finite evidence strongly suggests
+
+[
+\boxed{
+m^{\mathrm{snap}}\text{ valuation-coherent}
+\Longrightarrow
+q^{\mathrm{snap}}=0.
+}
+\tag{VC-rigidity}
+]
+
+If true, this would eliminate the coherent APS branch entirely: every nonintegral legal nearest shadow would hit a valuation wall.
+
+APS-R9 shows that VC-rigidity cannot be proved from the abstract excursion matrix, positivity, centeredness, or (M_i)-integrality. It must use the full relation among
+
+[
+L,\quad v(L),\quad \eta=A^{-1}v(L),
+\quad\text{and coordinatewise nearest rounding}.
+]
+
+This is a useful theorem to pursue, but it is no longer necessary for the broader residual-collision program.
+
+---
+
+# 11. Exact remaining worst case
+
+The current framework would genuinely stall if there exists a sequence of cycle-facing, top-liftable legal bridges (K_k) and nonempty top sets (J_k) such that
+
+[
+q_k:=q^{\mathrm{snap}}(K_k)\ne0,
+]
+
+[
+e^{J_k}+2q_k=A_k s_k,
+]
+
+[
+0\le s_{k,t}<\operatorname{poly}(n_k),
+\qquad
+s_{k,t}\equiv e_t^{J_k}\pmod2,
+]
+
+while:
+
+* the source support (J_k\cup\operatorname{supp}q_k) is (O(\log n_k))-syndetic;
+* every zero-state component uses only the permitted finite wall symbols;
+* every proper (O(\log n_k)) window reconstructs consistently;
+* there is no proper residual subcircuit;
+* there is no proper period;
+* there is no neutral top cap or upper filter.
+
+That is now the precise adversarial pseudocycle.
+
+It is considerably stronger than an abstract centered APS circuit. It simultaneously realizes:
+
+1. the legal bridge source;
+2. nearest-integer rounding;
+3. valuation-wall transport;
+4. legal inverse top peeling;
+5. the full-(D) lattice class;
+6. a polynomially bounded integer shadow.
+
+If such configurations exist, bounded-rank and local-window closure will fail, and the remaining theorem must be a global nonvanishing or holonomy theorem for dense bounded-source circuits.
+
+If they do not exist, the likely reason will appear first in the rank-one or zero-state-wall branches.
+
+## Present conclusion
+
+The computations should cause a pivot away from the abstract APS circuit as the primary obstruction. The strongest new route is
+
+[
+\boxed{
+\text{minimal exact parent}
+\Longrightarrow
+\text{nonzero canonical snap/top-debt residual collision}.
+}
+]
+
+That collision produces a height-free polynomially bounded state and admits an exact dense-or-zero decomposition.
+
+The immediate theoretical edge is therefore:
+
+[
+\boxed{
+\text{exclude rank-one residual collisions on cycle-facing top-liftable bridges},
+}
+]
+
+followed by a complete classification of the finite zero-state wall circuits. The unbounded dense residual/top-set branch should be treated as the final adversarial regime, not the starting point.

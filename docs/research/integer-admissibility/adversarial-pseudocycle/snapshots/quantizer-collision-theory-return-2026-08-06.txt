@@ -1,0 +1,1038 @@
+## Strongest conclusion from an Occam/adversarial pass
+
+The last formulation around ORE can be simplified further, and the simplification changes how I would allocate effort.
+
+The useful new object is not ORE by itself. It is an exact equality between **two canonical bounded quantizers**:
+
+1. a residual determined by the entire clipped child bridge;
+2. a residual determined only by the proposed top mask.
+
+ORE is then one possible way to break such an equality. Under the (9/59) cycle-facing lattice gap derived in the previous push, ORE is not a softer approximate theorem: it is exactly a proper neutral top-component theorem in disguise. That makes it substantially harder—and less generically plausible—than its Green-distance wording suggests.
+
+The state packet already locates the unresolved problem at exact-carry and integer-envelope rigidity rather than another modular representation.  The analysis below narrows that interface to a bounded-word collision.
+
+---
+
+# 1. The parity-quantizer reduction
+
+Let (L) be a hypothetical positive integral parent of height (H), and let
+
+[
+K_t:=\min{L_t,H-1},
+\qquad
+e_t:=\mathbf 1_{{L_t=H}}.
+]
+
+Write
+
+[
+A:=\mathsf A_a^{\mathrm{br}},
+\qquad
+v^-:=\mathbf v(K),
+\qquad
+v^+:=\mathbf v(L).
+]
+
+Then
+
+[
+v^+=2v^--e.
+\tag{1}
+]
+
+Let the parent repayment be
+
+[
+U:=A^{-1}v^+\in\mathbb Z_{>0}^u,
+]
+
+and define the top-mask Green response
+
+[
+\alpha:=A^{-1}e.
+]
+
+The packet’s exact valuation law gives
+
+[
+\nu_2(U_t)=H-L_t.
+]
+
+Consequently,
+
+[
+\boxed{U_t\equiv e_t\pmod2.}
+\tag{2}
+]
+
+This uses the positive top-peel structure already retained in the packet. 
+
+The child rational repayment is
+
+[
+\eta^-:=A^{-1}v^-.
+]
+
+From (1),
+
+[
+U=2\eta^--\alpha,
+\qquad
+\eta^-=\frac{U+\alpha}{2}.
+\tag{3}
+]
+
+Let
+
+[
+m^-:=\operatorname{nint}(\eta^-)
+]
+
+coordinatewise. Write (U=e+2r), using (2). Then
+
+[
+m^-
+===
+
+r+\operatorname{nint}\left(\frac{e+\alpha}{2}\right).
+]
+
+Therefore the bounded final-hit state
+
+[
+s:=2m^--U
+]
+
+is determined entirely by the top mask:
+
+[
+\boxed{
+s
+=
+
+\Pi_e(\alpha)
+:=
+2\operatorname{nint}\left(\frac{\alpha+e}{2}\right)-e.
+}
+\tag{4}
+]
+
+Here (\Pi_e(\alpha)) is exactly the coordinatewise nearest integer vector to (\alpha) lying in the parity class
+
+[
+s\equiv e\pmod2.
+]
+
+Since (\alpha>0),
+
+[
+s\in\mathbb Z_{\ge0}^u,
+\qquad
+e_t=1\Longrightarrow s_t\ge1.
+\tag{5}
+]
+
+Now define the **top parity residual**
+
+[
+\boxed{
+q^{\mathrm{par}}(e)
+:=
+\frac{A\Pi_e(A^{-1}e)-e}{2}.
+}
+\tag{6}
+]
+
+It is integral because (A\equiv I\pmod2), and its Green response is
+
+[
+A^{-1}q^{\mathrm{par}}(e)
+=========================
+
+\frac{s-\alpha}{2}
+\in
+\left(-\frac12,\frac12\right)^u.
+\tag{7}
+]
+
+Thus (q^{\mathrm{par}}) belongs to the same fixed bounded alphabet as an ordinary nearest-shadow residual.
+
+For the child, define
+
+[
+q^{\mathrm{snap}}(K)
+:=
+A\operatorname{nint}(A^{-1}v^-)-v^-.
+]
+
+Using (m^-=(U+s)/2),
+
+[
+\begin{aligned}
+2q^{\mathrm{snap}}(K)
+&=2Am^--2v^-\
+&=A(U+s)-(AU+e)\
+&=As-e.
+\end{aligned}
+]
+
+Hence:
+
+[
+\boxed{
+q^{\mathrm{snap}}(K)=q^{\mathrm{par}}(e).
+}
+\tag{8}
+]
+
+Conversely, suppose (K) and a legal inverse-top mask (e) satisfy (8). Put
+
+[
+m=\operatorname{nint}(A^{-1}v^-),
+\qquad
+s=\Pi_e(A^{-1}e),
+\qquad
+U:=2m-s.
+]
+
+Then
+
+[
+AU
+==
+
+# 2(v^-+q^{\mathrm{snap}})-As
+
+# 2v^--e
+
+v^+.
+]
+
+Since (v^+>0) and (D>0), its Green lift is positive. Therefore (U) is a positive integral parent repayment.
+
+We have proved the exact equivalence:
+
+## Canonical quantizer collision theorem
+
+[
+\boxed{
+L=K+e\text{ is positive integer-admissible}
+\iff
+q^{\mathrm{snap}}(K)=q^{\mathrm{par}}(e).
+}
+\tag{QCC}
+]
+
+This is the cleanest Occam reduction I see. Full closure asks whether two independently generated words in a seven-symbol alphabet can agree coordinatewise:
+
+[
+\begin{array}{c}
+q^{\mathrm{snap}}(K)
+\quad\text{from the complete dyadic bridge source},[1mm]
+q^{\mathrm{par}}(e)
+\quad\text{from parity-rounding the top-mask Green response}.
+\end{array}
+]
+
+It is still closure-equivalent, but it removes the enormous parent state and makes the opposing structures explicit.
+
+---
+
+# 2. ORE is exact neutrality, not approximate extraction
+
+Let the positive support of
+
+[
+s=\Pi_e(A^{-1}e)
+]
+
+have cyclic components
+
+[
+I_1,\ldots,I_r.
+]
+
+Every phase of (e) lies in one of these components because (e_t=1) forces (s_t\ge1).
+
+For a union (F\subseteq{1,\ldots,r}), put
+
+[
+s_F:=s,\mathbf1_{\cup_{j\in F}I_j},
+\qquad
+e_F:=e,\mathbf1_{\cup_{j\in F}I_j},
+]
+
+and
+
+[
+q_F:=\frac{As_F-e_F}{2}.
+\tag{9}
+]
+
+Then
+
+[
+2[q_F]=-[e_F]
+\quad\text{in }\mathbb Z^u/A\mathbb Z^u.
+\tag{10}
+]
+
+The cokernel has odd order (D), so multiplication by (2) is invertible. Therefore
+
+[
+\boxed{
+q_F\in A\mathbb Z^u
+\iff
+e_F\in A\mathbb Z^u.
+}
+\tag{11}
+]
+
+Moreover,
+
+[
+A^{-1}q_F
+=========
+
+\frac{s_F-A^{-1}e_F}{2}.
+\tag{12}
+]
+
+Because (s_F\equiv e_F\pmod2), its distance from (\mathbb Z^u) is exactly half the distance of (A^{-1}e_F) from the required parity lattice.
+
+Assuming the cycle-facing (9/59) gap from the preceding push,
+
+[
+q_F\notin A\mathbb Z^u
+\Longrightarrow
+\operatorname{dist}_\infty(A^{-1}q_F,\mathbb Z^u)
+\ge\frac9{59}.
+\tag{13}
+]
+
+Therefore the proposed ORE conclusion
+
+[
+\operatorname{dist}_\infty(A^{-1}q_F,\mathbb Z^u)
+<
+\frac9{59}
+]
+
+is equivalent to
+
+[
+q_F\in A\mathbb Z^u
+\iff
+e_F\in A\mathbb Z^u.
+]
+
+So:
+
+[
+\boxed{
+\text{ORE is exactly proper neutral top-component extraction.}
+}
+\tag{14}
+]
+
+The Green metric does not create an intermediate regime. Below the (9/59) threshold, one has already reached exact carry.
+
+This matters strategically. A sequence of (r\le u) classes in the cyclic group (\mathbb Z/D\mathbb Z), where (D) is exponentially large on hard rows, has no generic reason to contain a zero subset. Generic zero-sum theory permits zero-free sequences vastly longer than (u). ORE can be true only because of the special interval, legality, and child-quantizer structure—not because there are many components or because their total Green response is bounded.
+
+Thus I would no longer treat ORE as a standalone discrepancy theorem. Its plausible form is:
+
+[
+\boxed{
+q^{\mathrm{snap}}(K)=q^{\mathrm{par}}(e)
+\quad\Longrightarrow\quad
+\text{proper neutral top union or another local contradiction}.
+}
+\tag{15}
+]
+
+The quantizer collision must remain among its hypotheses.
+
+---
+
+# 3. Exact geometry of the component adversary
+
+Although ORE is exact, the component decomposition still gives useful structure.
+
+Let (I_j=[p_j,r_j]) be a positive component of (s). Define
+
+[
+s^{(j)}:=s\mathbf1_{I_j},
+\qquad
+e^{(j)}:=e\mathbf1_{I_j},
+]
+
+[
+q^{(j)}
+:=
+\frac{As^{(j)}-e^{(j)}}2.
+\tag{16}
+]
+
+Then
+
+[
+q^{\mathrm{par}}=\sum_jq^{(j)}.
+]
+
+The support of (q^{(j)}) lies in
+
+[
+[p_j-1,r_j].
+]
+
+These supports are disjoint for distinct components. Each component has one positive entrance residual and one negative exit residual.
+
+At the entrance (p_j-1\to p_j),
+
+[
+q^{(j)}_{p_j-1}
+===============
+
+2^{a_{p_j-1}}s_{p_j}.
+]
+
+The bounded residual alphabet leaves only
+
+[
+\begin{array}{c|c|c}
+a_{p_j-1}&s_{p_j}&q^{(j)}_{p_j-1}\
+\hline
+0&1&1\
+0&2&2\
+1&1&2.
+\end{array}
+\tag{17}
+]
+
+At the exit (r_j\to r_j+1),
+
+[
+q^{(j)}_{r_j}
+=============
+
+-\frac{3s_{r_j}+e_{r_j}}2,
+]
+
+so only
+
+[
+\begin{array}{c|c|c}
+s_{r_j}&e_{r_j}&q^{(j)}_{r_j}\
+\hline
+1&1&-2\
+2&0&-3
+\end{array}
+\tag{18}
+]
+
+are possible, with the second case requiring (a_{r_j}=1).
+
+Thus the hardest multi-component counterconfiguration consists of disjoint bounded **dipoles**:
+
+[
+\boxed{
+\text{positive entrance}
+\longrightarrow
+\text{bounded internal word}
+\longrightarrow
+\text{negative exit},
+}
+]
+
+such that no nonempty proper union has zero transfer class.
+
+There is no coordinatewise cancellation between components. Their cancellation occurs only after applying the global near-singular Green kernel. That is why a local or ordinary subset-sum argument is weak.
+
+---
+
+# 4. A proved restriction on any ORE witness
+
+There is, however, a useful theorem about any neutral top union.
+
+Let (f\in{0,1}^u) be nonzero and suppose
+
+[
+A^{-1}f=x\in\mathbb Z_{>0}^u.
+]
+
+Put
+
+[
+B_{n,u}:=
+\left|A^{-1}\mathbf1\right|_\infty.
+]
+
+Since (0<f\le\mathbf1) and (A^{-1}) is positive,
+
+[
+1\le x_t\le B_{n,u}.
+\tag{19}
+]
+
+Fix a root (r). Let (j_+) be the first forward phase at which (f) is nonzero. In
+
+[
+Dx_r
+====
+
+\operatorname{Char}_{a,r}(f),
+]
+
+the (j_+)-term is uniquely least (2)-adically: every later term gains at least one further factor of (2). Hence
+
+[
+\nu_2(x_r)
+==========
+
+\sum_{i=0}^{j_+-1}(a_{r+i}+1)
+\ge j_+.
+\tag{20}
+]
+
+Therefore
+
+[
+j_+\le\log_2B_{n,u}.
+\tag{21}
+]
+
+Similarly, if (j_-) is the number of consecutive zero phases immediately preceding the root, the last supported character term is uniquely least (3)-adically, so
+
+[
+\nu_3(x_r)=j_-,
+\qquad
+j_-\le\log_3B_{n,u}.
+\tag{22}
+]
+
+This positive-coefficient argument has none of the coefficient-tie problem that invalidated the earlier general predecessor tomography.
+
+## Binary neutral-mask syndeticity
+
+Every nonzero binary source (f) satisfying
+
+[
+A^{-1}f\in\mathbb Z_{>0}^u
+]
+
+has no cyclic zero gap longer than
+
+[
+\boxed{
+G_{\mathrm{bin}}
+:=
+\min\left{
+\lfloor\log_2B_{n,u}\rfloor,
+\lfloor\log_3B_{n,u}\rfloor
+\right}.
+}
+\tag{23}
+]
+
+Consequently,
+
+[
+\boxed{
+|\operatorname{supp}f|
+\ge
+\left\lceil
+\frac{u}{G_{\mathrm{bin}}+1}
+\right\rceil.
+}
+\tag{24}
+]
+
+The current zero-gap estimate gives
+
+[
+\log B_{n,u}=O(\log n).
+]
+
+ Hence every ORE witness would itself have
+
+[
+|\operatorname{supp}e_F|
+========================
+
+\Omega\left(\frac{u}{\log n}\right).
+\tag{25}
+]
+
+This is an important adversarial conclusion:
+
+> ORE cannot be supplied by a bounded top component, a bounded number of top phases, or an isolated local correction. Any exact top-component carry is necessarily global in support.
+
+This is consistent with the packet’s existing result that comparable carries must have growing generator rank. 
+
+---
+
+# 5. The two hardest regimes
+
+The Occam reduction leaves two genuinely different adversaries.
+
+## A. Top-atomic multi-component collision
+
+Here (s) has several positive components, but
+
+[
+\forall,\varnothing\ne F\subsetneq{1,\ldots,r}:
+\qquad
+e_F\notin A\mathbb Z^u.
+\tag{26}
+]
+
+Every proper union remains at least (9/59) from the transfer lattice, and every possible neutral union would need (\Omega(u/\log n)) top phases.
+
+The exact parent condition nevertheless holds:
+
+[
+q^{\mathrm{snap}}(K)
+====================
+
+\sum_{j=1}^r q^{(j)}.
+]
+
+This is a globally atomic sequence of disjoint dipoles.
+
+A proof must use the fact that the right side is not an arbitrary bounded word: it is the canonical nearest residual of the dyadic child source.
+
+## B. Connected dense collision
+
+Here
+
+[
+s_t>0\qquad\forall t.
+]
+
+There is no component cut at all.
+
+Because
+
+[
+As=e+2q^{\mathrm{par}},
+]
+
+any source-free interval gives
+
+[
+2^{N_I}s_{\mathrm{out}}
+=======================
+
+3^{|I|}s_{\mathrm{in}}.
+]
+
+The polynomial bound on (s) therefore implies
+
+[
+\operatorname{supp}(e+2q^{\mathrm{par}})
+]
+
+is (O(\log n))-syndetic. This is the dense bounded-source regime.
+
+A worst-case connected collision may have:
+
+* no repeated short augmented windows;
+* no rational-state return on a proper interval;
+* every proper interval locally integer-compatible;
+* no neutral top subset;
+* disagreement visible only in the global closing seam.
+
+That is the exact regime in which the current framework could stall. Open-path torsion disappears, while the sole cyclic obstruction remains global. The packet records this distinction between proper-window localization and actual exclusion. 
+
+---
+
+# 6. The strongest proof target now
+
+I would replace standalone ORE by the following two-branch theorem.
+
+## Atomic quantizer-collision rigidity
+
+Let (K) be a cycle-facing legal child and (e) a nonempty legal inverse-top mask. Define
+
+[
+q^{\mathrm{snap}}(K)
+====================
+
+A\operatorname{nint}(A^{-1}v(K))-v(K),
+]
+
+[
+q^{\mathrm{par}}(e)
+===================
+
+\frac{
+A\Pi_e(A^{-1}e)-e
+}{2}.
+]
+
+Prove that equality
+
+[
+q^{\mathrm{snap}}(K)=q^{\mathrm{par}}(e)
+\tag{27}
+]
+
+forces at least one of:
+
+[
+\boxed{
+\begin{aligned}
+&\text{a proper neutral union of top components;}\
+&\text{a proper cyclic period;}\
+&\text{a bounded or }O(\log n)\text{-radius incompatibility}\
+&\qquad\text{between the child valuation reconstruction and}\
+&\qquad\text{the top parity-quantizer reconstruction.}
+\end{aligned}
+}
+\tag{AQCR}
+]
+
+The first outcome gives a smaller exact parent. The second contradicts least period. The third excludes the collision.
+
+This is more plausible than ORE alone because it retains the feature most likely to force a contradiction: two unrelated canonical constructions produce the same bounded residual word.
+
+The hard theorem is the final clause:
+
+> A top-atomic collision cannot remain locally compatible at every proper scale.
+
+If that clause is false, the counterexample would establish a precise tractability boundary: all proper windows could be legal and integral, with failure or closure determined solely by one global seam class.
+
+The packet explicitly warns that an arithmetic zero is not automatically a legal deletion.  Here the neutral subset is restricted to complete top components precisely to preserve legality.
+
+---
+
+# 7. The most valuable longer computations
+
+Longer computations are now justified because each proposed run tests a sharply distinct theorem. Broad bridge censuses are less useful.
+
+## Compute 1 — top-mask parity-quantizer atlas
+
+This is the first priority.
+
+For each coprime **cycle-facing** row,
+
+[
+\frac12<\frac zu<\frac23,
+]
+
+enumerate legal binary top masks (e), meaning every (0\to1) transition satisfies (a_t=1). The cycle-facing corridor is the one proved relevant in the packet. 
+
+For each mask compute exactly:
+
+[
+\alpha=A^{-1}e,
+\qquad
+s=\Pi_e(\alpha),
+\qquad
+q^{\mathrm{par}}=\frac{As-e}{2}.
+]
+
+Record:
+
+[
+#\operatorname{comp}{s>0},
+\quad
+|\operatorname{supp}e|,
+\quad
+|\operatorname{supp}q^{\mathrm{par}}|,
+]
+
+the longest zero run of (s), the longest zero run of (e+2q^{\mathrm{par}}), and the entrance/exit wall types.
+
+For every component union (F), test
+
+[
+D\mid\operatorname{Char}_a(e_F).
+]
+
+Use meet-in-the-middle on component classes when the component count is large.
+
+The decisive questions are:
+
+1. Do proper neutral component unions occur at all?
+2. Are top-atomic masks generic?
+3. Can (s>0) everywhere?
+4. What is the smallest support of a neutral binary mask?
+5. Does the bound (24) appear close to sharp?
+
+This atlas is substantially cheaper than enumerating all bridges and directly tests whether ORE is populated.
+
+### Important correction to the existing minimax optimization
+
+Most reported large-row minimizers were outside the cycle-facing corridor:
+
+[
+(20,19),\ (30,23),\ (40,31),\ (60,47)
+]
+
+all have (z/u>2/3). The shell minimum at ((13,10)) is also outside it. Those runs remain valid transfer calibrations, but they do not optimize the positive-cycle domain.
+
+All future minimax and quantizer searches should report the strict cycle-facing subset separately.
+
+---
+
+## Compute 2 — direct quantizer-mismatch census
+
+For every legal inverse lift ((K,e)), compute
+
+[
+\boxed{
+\Delta q
+:=
+q^{\mathrm{snap}}(K)-q^{\mathrm{par}}(e).
+}
+\tag{28}
+]
+
+This is more diagnostic than the previous (\mu), because exact parenthood is
+
+[
+\Delta q=0
+]
+
+coordinatewise.
+
+Record:
+
+[
+|\operatorname{supp}\Delta q|,
+\qquad
+|\Delta q|_\infty,
+]
+
+the longest cyclic interval on which (\Delta q=0), the number of mismatching top entrances and exits, and the first mismatch relative to:
+
+[
+g_t,\quad
+H-K_t,\quad
+\delta_t,\quad
+e_t.
+]
+
+Use a lexicographic adversarial objective:
+
+[
+\begin{aligned}
+\text{minimize }&
+|\operatorname{supp}\Delta q|,\
+\text{then maximize }&
+\text{longest zero interval of }\Delta q,\
+\text{then minimize }&
+\max_t
+\left|
+\operatorname{cent}*D
+\operatorname{Char}*{a,t}(\Delta q)
+\right|/D.
+\end{aligned}
+]
+
+The previous (d_0=1) examples need not be close in this stronger coordinatewise sense. This computation will determine whether near collisions are:
+
+* globally diffuse;
+* one-wall failures;
+* paired wall failures;
+* or seam-only.
+
+A recurring one- or two-phase mismatch would give the best immediate lemma.
+
+---
+
+## Compute 3 — maximal proper-path compatibility
+
+For each candidate ((K,e)), use the proposed top residual to form
+
+[
+b:=v(K)+q^{\mathrm{par}}(e).
+]
+
+An exact parent requires
+
+[
+Am=b
+]
+
+cyclically for an integer state (m).
+
+For every proper interval (I), test whether the open equations admit an integer positive state satisfying:
+
+* the exact binary and ternary endpoint congruences;
+* the Green/state corridor;
+* the expected child valuation data where applicable.
+
+Define
+
+[
+R_{\mathrm{compat}}(K,e)
+]
+
+as the largest radius for which every centered proper window remains compatible.
+
+Then search for candidates maximizing (R_{\mathrm{compat}}).
+
+Possible outcomes:
+
+* **Uniformly small contradiction radius:** supports the local-witness clause of AQCR.
+* **Radius (O(\log n)):** aligns with the existing state corridor and suggests an analytic window theorem.
+* **Every proper interval compatible, only full seam fails:** falsifies local closure and identifies a genuinely global obstruction.
+
+This is the most direct test of whether the current framework can close analytically by proper-window holonomy. The packet currently proves localization but not exclusion. 
+
+---
+
+## Compute 4 — exhaustive legal binary-source search
+
+Independently search legal binary masks (f) satisfying
+
+[
+D\mid\operatorname{Char}_a(f).
+\tag{29}
+]
+
+These are exactly the possible top-component neutral masks.
+
+This search can be taken considerably farther than full bridge enumeration because the variables are binary and legality is a finite-state constraint. Use:
+
+* automaton or transfer-matrix enumeration of legal masks;
+* meet-in-the-middle character sums;
+* first/last-support valuation pruning from (20)–(22);
+* the support floor (24).
+
+If no legal binary neutral mask appears on a large cycle-facing domain, that would not prove ORE; it would instead indicate that ORE is probably the wrong descent mechanism. If they do appear, their shapes provide the exact candidate filters that AQCR would need to force.
+
+---
+
+## Compute 5 — top-down exact collision solver
+
+For selected difficult cycle-facing rows, avoid enumerating all bridges uniformly.
+
+1. Choose a legal top mask (e).
+2. Compute (q^{\mathrm{par}}(e)).
+3. Search for a legal child (K) satisfying
+   [
+   q^{\mathrm{snap}}(K)=q^{\mathrm{par}}(e).
+   ]
+
+Equivalently,
+
+[
+D\mid
+\operatorname{Char}_a
+\bigl(v(K)+q^{\mathrm{par}}(e)\bigr).
+]
+
+Use branch-and-bound with:
+
+* prefix (2)-adic state pins;
+* suffix (3)-adic pins;
+* height and legality constraints;
+* nearest-rounding intervals;
+* early coordinatewise rejection when the forced snap residual differs from (q^{\mathrm{par}});
+* top-atomicity constraints if specifically targeting the worst case.
+
+This should be run exhaustively on selected closest cycle-facing rows before further large random sampling. Random bridge sampling is unlikely to find a coordinatewise equality between two bounded canonical words.
+
+---
+
+# 8. Ready-to-send primary compute request
+
+```text
+Dense Quantizer-Collision Probe
+
+Restrict all headline statistics to coprime positive rows satisfying
+1/2 < z/u < 2/3.
+
+For every legal inverse-top lift (K,e), compute exactly
+
+    alpha = A^{-1} e,
+    s_par = 2*nint((alpha+e)/2) - e,
+    q_par = (A s_par - e)/2,
+
+    eta_K = A^{-1} v(K),
+    m_snap = nint(eta_K),
+    q_snap = A m_snap - v(K),
+
+    Delta_q = q_snap - q_par.
+
+Verify the identity
+
+    parent K+e is integral
+    iff Delta_q = 0.
+
+For each candidate record:
+
+    |supp Delta_q|,
+    ||Delta_q||_infinity,
+    longest cyclic zero interval of Delta_q,
+    mismatch locations relative to
+        a, g, depth H-K, top entrances/exits,
+        and valuation-gap geometry.
+
+Compute the positive components of s_par. For every nonempty proper
+union F of components containing at least one top phase, test
+
+    D | Char_a(e_F).
+
+Use meet-in-the-middle when necessary. Record whether the mask is
+top-atomic and the minimum support/maximum gap of any neutral e_F.
+
+Finally, for the most adversarial candidates—minimum mismatch support,
+largest zero interval, and top-atomic—test exact integer compatibility
+of every proper window for
+
+    A m = v(K) + q_par.
+
+Report the shortest incompatible proper window, or certify that every
+proper window tested is compatible and only the cyclic seam fails.
+```
+
+---
+
+# 9. Present judgment
+
+The prior push did narrow the problem, but the most adversarial audit shows that ORE itself is almost as exact as the desired carry theorem:
+
+[
+\text{ORE below }9/59
+\quad\Longleftrightarrow\quad
+\text{proper neutral top-component union}.
+]
+
+The stronger Occam formulation is:
+
+[
+\boxed{
+\text{exact parent}
+\iff
+\text{child snap quantizer}
+===========================
+
+\text{top parity quantizer}.
+}
+]
+
+That equality is coordinatewise, bounded-alphabet, and independent of the huge parent state. It is the best current compression of the hard positive problem.
+
+The likely proof architecture is now:
+
+[
+\boxed{
+\begin{aligned}
+q^{\mathrm{snap}}(K)=q^{\mathrm{par}}(e)
+\Longrightarrow
+\begin{cases}
+\text{proper neutral top union},\
+\text{or a proper-window incompatibility},\
+\text{or a seam-only atomic counterconfiguration}.
+\end{cases}
+\end{aligned}
+}
+]
+
+The first two close or reduce the cycle. The third would precisely falsify the hope that the current local/Green/carry framework can achieve generic row closure and would identify the need for a genuinely global nonvanishing theorem.
+
+The next computations should therefore optimize **quantizer mismatch and proper-window compatibility**, not the already-collapsed parent minimax (\mu).
