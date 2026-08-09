@@ -14,22 +14,27 @@ excluded legal channel.
   to the one active sequential direction epoch.
 - [Current debt pointer](./ia-current-debt-matrix.md) — compatibility path to
   the debts embedded in the active direction.
-- [State Packet 09](./state-packets/ia-state-packet-09.md) — the
-  **pre-ladder** experimental v4 task-neutral research state through
-  `SDP-R18f`, `SDN-R8`, and `CTF-R19c`, retaining the inherited IA/CTF/NDC
-  theorem baseline, symbolic historical boundaries, and a compact
-  self-contained finite layer in a formula-first presentation. Direction 07
-  and the governing OAC/SDP/SDN results files contain the post-packet state;
-  Packet 09 is not retroactively edited. Its
-  [disposition audit](./state-packets/ia-state-packet-09-disposition-audit.md)
-  records the revision rule, while its
-  [provenance companion](./state-packets/ia-state-provenance-09.md) holds the
-  canonical source index. [Packet 08](./state-packets/ia-state-packet-08.md)
-  remains the frozen predecessor with its separate
-  [provenance companion](./state-packets/ia-state-provenance-08.md).
+- [Sparse zero-avoidance](./sparse-zero-avoidance/) — active Direction 08
+  synthesis for target-specific twisted transfer, structured major arcs,
+  critical seam/exact-overlap analysis, and residual-tower transversality.
+- [State Packet 11](./state-packets/ia-state-packet-11.md) — the accepted
+  current self-contained, task-neutral handoff through `APS-R24`,
+  `SZA-R1`--`SZA-R5`, and the reviewed APS finite-constraint boundary.
+  It reflects the theorem
+  state accepted under Direction 08 while leaving strategy and priorities in
+  the directions file. Its
+  [provenance companion](./state-packets/ia-state-provenance-11.md) records the
+  exact Packet 10 baseline, APS sources, notation corrections, and validation.
+  [Packet 10](./state-packets/ia-state-packet-10.md) remains the frozen exact
+  baseline actually used for the 2026-08-05 through 2026-08-08 APS theory
+  round; its [provenance companion](./state-packets/ia-state-provenance-10.md)
+  records that query-use boundary. [Packet 09](./state-packets/ia-state-packet-09.md)
+  remains the frozen pre-ladder predecessor with its
+  [provenance companion](./state-packets/ia-state-provenance-09.md).
 - [Order-Apéry carry](./order-apery-carry/) — active all-row positive
-  synthesis for the common weighted triangle, order atom, no-wrap extremal
-  rigidity, and exposed monotone carry completion.
+  theorem source for the common weighted triangle, order atom, no-wrap
+  extremal rigidity, and exposed monotone carry completion; retained as a
+  Direction 08 exceptional-family mechanism.
 - [Green envelope and integer shadowing](./green-envelope-shadowing/) — active
   contained dynamics workspace for common-clock comparison, legal response
   envelopes, localized crossing flux, and the pseudo-orbit meaning of OAC
@@ -37,8 +42,8 @@ excluded legal channel.
 - [Charged order-ideal bridge](../unbounded-trajectories/charged-order-ideal/) — UT-hosted cross-program
   theorem layer proving the lifted-charge affine leaf and exact $e=0$ OAC
   specialization while keeping the open continuation boundary explicit.
-- [Cap-tower first return](./cap-tower-first-return/) — retained Direction 07
-  secondary positive-geometry module for cap flux and stronger cap
+- [Cap-tower first return](./cap-tower-first-return/) — retained legal-language
+  entropy and positive-geometry source for cap flux and stronger cap
   specializations.
 - [Signed descent polygon](./signed-descent-polygon/) — active
   contained workspace identifying the common signed descent, Knight,
@@ -54,10 +59,10 @@ excluded legal channel.
   cylinder, pin, and noncoprime-sheet module.
 
 Unproved interfaces and current priorities are maintained in
-[Direction 07](./directions/ia-directions-07.md). Direction 06 preserves the
-immediately preceding loss-ladder strategy, while Direction 05 retains the
-full legacy conjecture provenance; no separate canonical-conjecture registry
-is maintained.
+[Direction 08](./directions/ia-directions-08.md). Direction 07 preserves the
+immediately preceding OAC-led strategy, while older epochs retain the prior
+loss-ladder and legacy conjecture provenance; no separate
+canonical-conjecture registry is maintained.
 
 ## 2. Canonical Mathematics
 
@@ -66,13 +71,18 @@ is maintained.
 | [Canonical results](./ia-canonical-results.md) | Complete proved `IA-R1`--`IA-R9` consolidation through its declared frozen survey boundary. |
 | [Historical and negative canonical results](./ia-canonical-historical-results.md) | Direction-shaping falsified claims, closed mechanisms, and reusable historical interfaces under their stable source codes. |
 | [Canonical provenance](./ia-canonical-results-provenance.md) | Construction history, imports, retained companions, source maps, and exact integration boundary. |
-| [Canonical symbol glossary](./ia-canonical-symbol-glossary.md) | Persistent IA notation, types, coordinate conventions, and explicit no-symbol decisions. |
+| [Canonical symbol glossary](./ia-canonical-symbol-glossary.md) | Sole maintained registry for current results: persistent notation, types, coordinate conventions, historical aliases, and explicit no-symbol decisions. |
 | [Canonical consolidation workspace](./canonical-results-consolidation/) | Current topology, classification, translation, provenance, and deterministic family build inputs; completed process waves are archived within it. |
 | [Theory result index](../theory-result-index.md) | Repository-wide index of named proved results and hypotheses. |
 
 Source result and proof files remain authoritative for their original
 statements and hypotheses. Canonical consolidation improves discoverability;
 it does not erase source provenance or broaden a theorem's scope.
+
+Current and new result layers use the canonical symbol glossary. Frozen source
+results, proofs, ledgers, snapshots, and archives may retain their original
+notation; the frozen project-level glossary remains their historical reference
+and receives no new entries.
 
 ## 3. Source Theorem Library
 
@@ -87,7 +97,8 @@ Each retained workspace states its current role in its own README.
 | [Prime-local coordination](./prime-local-coordination/) | Retained finite prime-power coordination evidence and source results. |
 | [Wall unification](./wall-unification/) | Retained lift, carry, first-loss, and closure-gap source library. |
 | [Word-floor exclusion](./word-floor-exclusion/) | Frozen Archimedean classification module; its standalone terminal route is closed. |
-| [Order-Apéry carry](./order-apery-carry/) | Active all-row positive closure synthesis; ER and MCC are the lead debts. |
+| [Order-Apéry carry](./order-apery-carry/) | Retained all-row positive theorem source; ER and MCC are Direction 08 exceptional-family mechanisms rather than IA P0. |
+| [Sparse zero-avoidance](./sparse-zero-avoidance/) | Active IA synthesis for the sparse Fourier bulk, structured major arcs, and residual-tower first-hit exclusion. |
 | [Green envelope and integer shadowing](./green-envelope-shadowing/) | Active cross-module dynamics layer for envelope legality, crossing-flux purification, and integer shadowing. |
 | [Signed descent polygon](./signed-descent-polygon/) | Active coprime/signed theorem source for the OAC extremal and carry branches. |
 | [Signed descent noncoprime](./signed-descent-noncoprime/) | Active torsion-sheet theorem source for period, new decoding, transverse loss, seam carry, and ground localization. |
@@ -120,7 +131,7 @@ The public explainer has a separate
 
 - [`archive/`](./archive/) — superseded IA plans, completed process records,
   early proof programs, and frozen high-level research artifacts.
-- [`directions/`](./directions/) — active Direction 07 plus frozen sequential
+- [`directions/`](./directions/) — active Direction 08 plus frozen sequential
   predecessors.
 - [`state-packets/archive/`](./state-packets/archive/) — predecessor packets
   and completed Packet 06 construction audits.

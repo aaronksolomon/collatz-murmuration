@@ -63,7 +63,8 @@ Before a standalone section is promoted:
 1. every theorem and example must be checked against its canonical source;
 2. all concepts outside the reader contract must be explained before use;
 3. status, hypotheses, and proved-versus-open boundaries must be explicit;
-4. notation must agree with `docs/research/symbol-glossary.md`;
+4. notation must agree with
+   `docs/research/integer-admissibility/ia-canonical-symbol-glossary.md`;
 5. figures must demonstrate the mechanism described in the prose and remain
    legible at normal Markdown width;
 6. the section must pass a tone review against V1.

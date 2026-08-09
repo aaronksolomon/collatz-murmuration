@@ -76,8 +76,10 @@ T_1(x)=\frac{3x+1}{2}.
 | $\mathcal A_p$ | AB parent-anchor admissibility interval; older AB mechanical proofs and results may use $H_p$. |
 | $\mathcal M_p$ | Selector harmful-middle interval; older selector-phase notes and reports may use $H_p$. |
 
-Symbols local to one theorem are defined in that theorem. The full repository
-glossary is [`symbol-glossary.md`](symbol-glossary.md).
+Symbols local to one theorem are defined in that theorem. The maintained
+repository glossary is the
+[`IA canonical symbol registry`](integer-admissibility/ia-canonical-symbol-glossary.md);
+the unqualified glossary is retained only for pre-canonical documents.
 
 ---
 
@@ -2518,12 +2520,135 @@ Source:
 
   Hence $h_I=0$ is exact closure and $|h_I|=1$ gives maximal order $D$.
 
+- **Zero-corridor seam--resonance lower bounds (`APS-R24`).** — *Proved for
+  every zero-mismatch corridor of a canonical coupled parent.* If $S=I^c$,
+  $\ell_S=|S|$, and $N_S=\sum_{t\in S}(a_t+1)$, then
+
+  ```math
+  |h_I|<
+  \min\left\{
+  2^{N_S}(1-2^{-\varepsilon_{n,u}}),
+  3^{\ell_S}(2^{\varepsilon_{n,u}}-1)
+  \right\}.
+  ```
+
+  Thus every nonzero seam on a sequence with
+  $\varepsilon_{n,u}\to0^+$ obeys
+
+  ```math
+  N_S>\log_2(1/\varepsilon_{n,u})-\log_2(\log2)+O(\varepsilon_{n,u}),
+  \qquad
+  \ell_S>\log_3(1/\varepsilon_{n,u})-\log_3(\log2)+O(\varepsilon_{n,u}).
+  ```
+
+  This is a necessary lower bound, not existence or a two-sided critical-band
+  theorem.
+
+### 1.2k Sparse zero-avoidance
+
+Source:
+[`sparse-zero-avoidance-results.md`](integer-admissibility/sparse-zero-avoidance/sparse-zero-avoidance-results.md).
+
+- **Sparse-support total-variation and Fourier-energy barrier (`SZA-R1`).** —
+  *Proved for every exact obstruction map on the coprime positive legal
+  language.* If $N_{u,z}=n^{-1}\binom nu$ and $\mu_\chi$ is the normalized
+  residue pushforward, then
+
+  ```math
+  \|\mu_\chi-U_D\|_{\mathrm{TV}}
+  \ge1-\frac{N_{u,z}}D,
+  \qquad
+  \sum_{k\ne0}|\widehat\mu_\chi(k)|^2
+  \ge\frac D{N_{u,z}}-1.
+  ```
+
+  At the Collatz density $N_{u,z}/D=2^{-c_*n+o(n)}$ with
+  $c_*=0.0500444728116696\ldots$. Thus ordinary uniform mixing is impossible;
+  target-specific cancellation remains open.
+
+- **Exact target Fourier inversion and twisted legal transfer (`SZA-R2`).** —
+  *Proved for every declared target and phase-local exact obstruction
+  presentation.* The target count is
+
+  ```math
+  N_\chi(r_*)
+  =\frac1D\sum_{k=0}^{D-1}e^{-2\pi i kr_*/D}Z_\chi(k),
+  ```
+
+  and each $Z_\chi(k)$ is the $(0,0)$ entry of a product of $(z+1)$-state
+  twisted legal-height transfer matrices, up to the declared affine phase.
+
+- **Boolean-cube Fourier cancellation (`SZA-R3`).** — *Proved whenever an
+  independently toggleable additive Boolean cube is contained in the legal
+  language.* Its twisted sum factors into cosines and obeys
+
+  ```math
+  |Z_{\mathrm{cube}}(k)|
+  \le2^m\exp\left(
+  -c_0\sum_{j=1}^m
+  \left\|\frac{kw_j}{D}\right\|_{\mathbb R/\mathbb Z}^2
+  \right).
+  ```
+
+  The theorem does not supply a lower bound on legal cube dimension.
+
+- **Backward residual-tower exact-overlap expansion (`SZA-R4`).** — *Proved
+  for every canonical APS-R17 tower.* If the terminal residual vanishes, then
+
+  ```math
+  \boldsymbol\xi^{[0]}
+  =\sum_{h=1}^H2^{-h}
+  (\mathbf s^{[h]}-\boldsymbol\alpha^{[h]}),
+  ```
+
+  with nested legal masks. Terminal closure is therefore exact membership in
+  a restricted graph-directed affine system, not an entropy conclusion.
+
+- **Multiscale dyadic suffix code (`SZA-R5`).** — *Proved for every canonical
+  tower with terminal residual zero.* At every $1\le k\le H$,
+
+  ```math
+  2^k\mathbf q^{[H-k]}
+  +\mathbf E_k^{\mathrm{tow}}(\mathbf r^{\mathrm{dep}})
+  =\mathsf A\mathbf S_k^{\mathrm{tow}},
+  ```
+
+  so odd determinant forces one exact class
+
+  ```math
+  \mathbf S_k^{\mathrm{tow}}
+  \equiv\mathsf A^{-1}
+  \mathbf E_k^{\mathrm{tow}}(\mathbf r^{\mathrm{dep}})
+  \pmod{2^k}.
+  ```
+
+  Compatibility with real cells, ternary windows, and legal branch recurrence
+  remains open.
+
+- **Terminal-tower first-return CRT connector (`SZA-R6`).** — *Proved for
+  every positive-height, height-minimal legal bridge on the coprime positive
+  SZA domain whose APS-R17 tower has $\mathbf q^{[H]}=0$.* The terminal shadow
+  is exactly the positive integral dense repayment and therefore produces the
+  CTF-R2--CTF-R3 positive first-return circuit. If the top has
+  $m_{\mathrm{top}}\ge3$ components, the incoming and outgoing arcs at a
+  minimum entrance form a proper window and determine one class modulo
+  $A_+B_-$. The CTF-R3b cap leaves at most
+
+  ```math
+  1+\left\lfloor\frac{Y_{n,u,H}}{A_+B_-}\right\rfloor
+  ```
+
+  amplitude candidates; if $m_{\mathrm{top}}>2r_\star$, a proper
+  radius-$r_\star$ window uniquely determines every entrance amplitude. The
+  ranks $m_{\mathrm{top}}=1,2$ and the possible multiple-lift band
+  $3\le m_{\mathrm{top}}\le2r_\star$ remain open.
+
 The local-wall, top-excursion, and high-correction extraction statements
 `APS-C1`--`APS-C3` and residual-collision exclusion `APS-C4` remain
 conjectural. These results do not prove permanent
 nonrejoining, analytic nonviability, or positive-cycle exclusion.
 
-### 1.2k Charged order-ideal bridge
+### 1.2l Charged order-ideal bridge
 
 Source:
 [`charged-order-ideal-results.md`](unbounded-trajectories/charged-order-ideal/charged-order-ideal-results.md).
