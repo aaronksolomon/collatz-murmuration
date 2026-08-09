@@ -1454,3 +1454,74 @@ remain gate-specific and agnostic rather than choose among these routes.
 No canonical directions, debt matrix, TODO, state packet, README/navigation,
 or broader strategy document is changed. Promotion of this reframing as
 program direction awaits an explicit reconciliation pass.
+
+## Entry 22: Coupled Seam Spectrum, Height-Split $(29,17)$ Attack, And Mismatch Adjacency
+
+**Status: completed 2026-08-08; two exact finite structural findings promoted
+as `APS-E1`--`APS-E2`; $(29,17)$ middle heights remain inconclusive.**
+
+This falsification-first round implemented three streaming tools with focused
+tests and detached launch records:
+
+- `tools/analyze_aps_seam_spectrum.py` for exact charge/order classification
+  of completed coupled mismatches;
+- `tools/probe_aps_coupled_depth_seam.py` for direct fixed-height SMT checks on
+  one coupled parent path; and
+- `tools/analyze_aps_mismatch_adjacency.py` for one-cell moves in the legal
+  parent graph.
+
+The consolidated commands, raw paths, checksums, and scope boundaries are in
+[`aps_coupled_strategy_probe_summary.md`](../../../../working_data/adversarial_pseudocycle/aps_coupled_strategy_probe_summary.md).
+A focused `29`-test panel passed together with `ruff` on all new tools and
+tests.
+
+### Seam-spectrum outcome
+
+The exact scan exhausted all `1,126,477` recorded legal inverse-top lifts on
+the seven completed rows through $u=17$. It found `42` unit-charge lifts and
+`42` distinct canonical active seam words. Lift `59469` remains unique for the
+specific signed-rotation class of $\boldsymbol\delta^\star$, but it is not the
+only legally coupled unit-charge seam. Full cokernel order is common rather
+than exceptional: it occurs on `247,674` of `312,454` lifts at $(17,10)$ and
+`765,117` of `766,934` lifts at $(17,11)$.
+
+The strongest row contrast is $(17,11)$. No unit-charge lift occurs there,
+and the exact minimum is $|h_I|=7$, attained at lifts `5042` and `732138`.
+Thus maximal torsion does not select the named witness, while row-dependent
+charge availability remains a plausible structural separator. This durable
+finite disposition is promoted as `APS-E1`; it does not establish an
+unbounded seam family or a primitive $S$-unit grammar after zero-subsum
+reduction.
+
+### Direct $(29,17)$ outcome
+
+The direct parent-depth encoding split template index `1` (rotation `0`, sign
+$+1$) into all eighteen child heights. Heights $0,14,15,16,17$ are exact
+`UNSAT`; heights $1$ through $13$ returned `UNKNOWN` at the two-second slice
+limit; no slice returned `SAT`. The generic solver also failed to rediscover
+the independently certified $(17,10)$ witness within ten seconds. These
+timeouts expose the disjunctive power-source encoding as a poor monolithic
+oracle, even on a known positive case. They are not mathematical evidence of
+absence. The precise live $(29,17)$ domain is now the middle-height band plus
+the untested signed rotations.
+
+### One-cell adjacency outcome
+
+The through-$u=14$ graph contains `47,089` parent vertices and `215,110`
+one-cell edges. One $(5,3)$ edge has zero mismatch jump, proving finite
+edge-noninjectivity. One $(14,9)$ edge has jump support one, while `42,483` of
+its `167,952` edges have full support and its median jump support is `12` of
+`14`. At $(13,8)$ only `4` of `40,691` edges have support at most four, with
+median support `12` of `13`.
+
+The mismatch map can therefore be flat, ultra-local, or globally dense under
+the same one-cell move type on the finite panel. This falsifies any
+discrete-degree proposal that assumes edge injectivity, a jump supported on at
+most four phases, or monotone seam charge in the bare mismatch representation.
+It does not prove that jump support is unbounded. The durable finite jump
+spectrum is promoted as `APS-E2`; a degree using richer boundary signatures
+remains open.
+
+No canonical directions, debt matrix, TODO, state packet, or broader
+navigation document is changed in this computation round.
+

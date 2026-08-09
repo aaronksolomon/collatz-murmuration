@@ -4,6 +4,14 @@ Immutable theory-agent returns for the adversarial-pseudocycle workspace live
 here. Mathematical status is determined by the workspace results and proof
 audit, not by the snapshots themselves.
 
+The round used
+[`IA State Packet 10`](../../state-packets/ia-state-packet-10.md) as its broad
+theory baseline. Initial returns consumed it directly; later focused handoffs
+retained that baseline and supplied post-packet APS definitions, corrections,
+and finite-data dispositions explicitly. Packet 10 is therefore frozen as a
+used handoff artifact even though the promoted APS results postdate its stated
+2026-08-04 mathematical boundary.
+
 ## Sources
 
 - `coercivity-state-survey-theory-return-2026-08-05.txt` — SHA-256

@@ -1,6 +1,6 @@
 # Empirical Result Index
 
-Date: 2026-08-04
+Date: 2026-08-08
 Status: active index of reviewed computational evidence
 
 This index complements `theory-result-index.md`.  It contains empirical
@@ -1169,6 +1169,39 @@ The unbounded-trajectories workspace promotes two durable finite findings:
 - boundary: the two declared odd-start panels for UT-E1 and the displayed
   singleton/adjacent family through $u=500$ for UT-E2; no arbitrary-start,
   arbitrary-row, wrap, or multi-bottom extrapolation.
+
+## ER15 — Adversarial-pseudocycle seam and adjacency spectra
+
+**Class: exact exhaustive finite censuses on two nested domains.**
+
+The adversarial-pseudocycle workspace promotes two durable finite findings:
+
+1. **APS-E1:** all `1,126,477` recorded legal inverse-top lifts on the seven
+   completed rows through $u=17$ were classified by exact seam charge and
+   cokernel order. There are `42` unit-charge lifts with `42` distinct
+   canonical active seam words. The known lift-`59469` remains unique only for
+   its particular $\boldsymbol\delta^\star$ template. At $(17,11)$ there are
+   no unit-charge lifts and the exact charge floor is $7$, even though
+   `765,117` of `766,934` lifts have full cokernel order.
+2. **APS-E2:** every one-cell edge among the `47,089` stored parent vertices
+   through $u=14$ was exhausted, totaling `215,110` edges. The mismatch jump
+   can have support zero, support one, or full support. On $(14,9)$ its median
+   support is `12` of `14`, with `42,483` full-support jumps. Thus the coupled
+   mismatch map is neither edge-injective nor uniformly local.
+
+- canonical empirical results:
+  [`adversarial-pseudocycle-emp-results.md`](./integer-admissibility/adversarial-pseudocycle/adversarial-pseudocycle-emp-results.md)
+  (`APS-E1`--`APS-E2`)
+- exact tools and focused tests:
+  `tools/analyze_aps_seam_spectrum.py`,
+  `tools/analyze_aps_mismatch_adjacency.py`,
+  `tests/test_analyze_aps_seam_spectrum.py`, and
+  `tests/test_analyze_aps_mismatch_adjacency.py`
+- raw candidates, row tables, histograms, events, checkpoints, logs, and
+  detached reproduction commands: linked from APS-E1--APS-E2
+- boundary: exactly the declared completed finite rows; no unbounded seam
+  family, persistent charge floor, primitive $S$-unit grammar, or asymptotic
+  discontinuity theorem.
 
 ## Other tracked research assets
 
