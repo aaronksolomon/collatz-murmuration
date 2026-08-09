@@ -1,10 +1,9 @@
 # IA State Packet 10 — Provenance Companion
 
-Date: 2026-08-05
+Date: 2026-08-05; use boundary recorded 2026-08-08
 
-Status: orientation/dictionary integration, CTF reduction, Section 6
-integration, source-tag pass, closing reduction, and first supersession audit
-complete
+Status: frozen theory-handoff baseline used for the 2026-08-05 through
+2026-08-08 adversarial-pseudocycle query round
 
 ## Construction Boundary
 
@@ -14,9 +13,30 @@ Later reduction passes integrated the new spine into Sections 1--2 and
 rewrote Sections 7--10; Packet 09's closing synthesis is no longer retained
 verbatim.
 
-Step two audits predecessor items for removal or condensation. Packet 10
-remains a draft until the full item-by-item audit and explicit promotion are
-complete; repository navigation continues to point to Packet 09.
+The planned second predecessor audit was not completed before external use.
+Packet 10 was nevertheless the actual self-contained baseline supplied to the
+next GPT theory round. Its text is therefore frozen as a used handoff artifact;
+remaining condensation, notation normalization, and post-2026-08-04 theorem
+integration belong to Packet 11 rather than retroactive Packet 10 edits.
+
+## Recorded Use In The APS Theory Round
+
+Packet 10 governed the adversarial-pseudocycle theory round preserved under
+[`adversarial-pseudocycle/snapshots/`](../adversarial-pseudocycle/snapshots/).
+The initial
+[`canonical-pseudocycle` return](../adversarial-pseudocycle/snapshots/canonical-pseudocycle-theory-return-2026-08-05.txt)
+explicitly identifies Packet 10's integrated closing synthesis as its
+baseline. The later APS returns dated 2026-08-05 through 2026-08-08 descend
+from that query context, either directly or through follow-up handoffs that
+state the post-packet definitions and corrections in full.
+
+The corrected unit-seam compute handoff makes the boundary explicit: Packet
+10 supplies the broader context through 2026-08-04, while the handoff itself
+supplies all later APS facts needed for that focused question. Thus Packet 10
+does not contain `APS-R1`--`APS-R23` or `APS-E1`--`APS-E2`, but it is the
+historical foundation on which those returns were obtained. The immutable
+return inventory and hashes are maintained in the
+[`APS snapshot index`](../adversarial-pseudocycle/snapshots/README.md).
 
 ## Section 6A Reduction
 

@@ -4,11 +4,18 @@ This folder contains reusable state captures for theory agents. A state packet
 supplies the critical mathematical state needed for a broad theory pass; the
 request for that pass is supplied separately.
 
-Packet 09 v4 established the current target structure. The goal is not maximal
-compactness or exhaustive repository coverage. The goal is an accurate,
-clear, self-contained account of the full current theorem spine, the important
-open interfaces, and the historical routes whose failure still shapes the
-problem.
+Packet 09 v4 established the target structure. Packet 10 governed the
+2026-08-05 through 2026-08-08 adversarial-pseudocycle GPT theory round and is
+now immutable. Packet 11 is the accepted current handoff baseline:
+it preserves Packet 10's theorem spine, integrates `APS-R1`--`APS-R24`,
+`SZA-R1`--`SZA-R5`, and the reviewed APS finite constraints, and uses
+maintained canonical notation. It is consistent with the theorem boundary
+accepted under Direction 08 while remaining request-neutral: strategy,
+priorities, and work order stay in the directions file. The goal is not
+maximal compactness or exhaustive repository coverage. The goal is an
+accurate, clear, self-contained account of the full current theorem spine, the
+important open interfaces, and the historical routes whose failure still
+shapes the problem.
 
 ## Current Target
 
@@ -93,9 +100,10 @@ merely to shorten the document.
 
 ## Compression Rules
 
-- Prefer canonical notation from `docs/research/symbol-glossary.md` and the IA
-  canonical glossary. Introduce a local symbol only when it reduces total
-  context and cannot be confused with an existing symbol.
+- Use the maintained IA canonical symbol glossary. Introduce a local symbol
+  only when it reduces total context and cannot be confused with an existing
+  symbol; consult the frozen project glossary only to interpret inherited
+  pre-canonical material.
 - A formula should carry its own typed variables and hypotheses. A concise
   prose sentence may state scope or interpretation when that is shorter.
 - Preserve full statements for the active theorem spine. Compress supporting
@@ -162,7 +170,12 @@ a compact task prompt without editing the reusable packet body.
 
 | File | Role |
 |---|---|
-| [`ia-state-packet-09.md`](./ia-state-packet-09.md) | Current formula-first, task-neutral state packet through `SDP-R18f`, `SDN-R8`, and `CTF-R19c`; the reference implementation of the target structure. |
+| [`ia-state-packet-11.md`](./ia-state-packet-11.md) | Accepted current formula-first, task-neutral, standalone handoff packet through `APS-R1`--`APS-R24`, `SZA-R1`--`SZA-R5`, and finite `APS-E1`--`APS-E2`. |
+| [`ia-state-provenance-11.md`](./ia-state-provenance-11.md) | Packet 11 immutable Packet 10 baseline, APS/SZA source boundaries, notation corrections, and validation record. |
+| [`ia-state-packet-11-relevance-audit-2026-08-08.md`](./ia-state-packet-11-relevance-audit-2026-08-08.md) | Post-Direction-08 theorem-retention, commentary, open-interface, and insufficient-route disposition audit. |
+| [`ia-state-packet-10.md`](./ia-state-packet-10.md) | Frozen exact packet actually supplied to the 2026-08-05 through 2026-08-08 APS theory round. |
+| [`ia-state-provenance-10.md`](./ia-state-provenance-10.md) | Packet 10 construction and query-use provenance. |
+| [`ia-state-packet-09.md`](./ia-state-packet-09.md) | Frozen pre-ladder packet and reference implementation of the target structure. |
 | [`ia-state-provenance-09.md`](./ia-state-provenance-09.md) | Packet 09 canonical sources and repository-navigation companion. |
 | [`ia-state-packet-09-disposition-audit.md`](./ia-state-packet-09-disposition-audit.md) | Line-by-line self-containment audit used to construct Packet 09 v2. |
 | [`ia-state-packet-09-coverage-context-review-2026-08-01.md`](./ia-state-packet-09-coverage-context-review-2026-08-01.md) | Coverage/context review whose repairs produced Packet 09 v3; v4 adds the later SDP-R18f and SDN-R1--SDN-R8 boundary. |
