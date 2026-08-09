@@ -1,21 +1,17 @@
 # Symbol Glossary
 
-Status: working canonical glossary, started 2026-07-13. Prefer this file for
-central symbols in new or revised non-archived research notes and explainers.
-Archived documents may use older notation; do not rewrite archived originals
-just to match this file.
+Status: frozen historical glossary, started 2026-07-13 and superseded for
+current work on 2026-08-08. This file remains available as the notation
+reference for documents written against the pre-canonical symbol baseline; it
+is no longer maintained and must not receive new symbol entries.
 
-This glossary is seeded from
-`docs/explanations/integer-admissibility-explainer.md` and will need several
-cleanup rounds. When introducing a new central symbol, check this file first and
-add the symbol here if it is meant to persist beyond local scratch work.
-
-For Integer Admissibility, the completed typed companion registry is
+For current and new Collatz research, the sole maintained registry is
 [`integer-admissibility/ia-canonical-symbol-glossary.md`](./integer-admissibility/ia-canonical-symbol-glossary.md),
 with statement-level historical and RT/RE dispositions in the
 [`Phase D audit`](./integer-admissibility/canonical-results-consolidation/canonical-historical-symbol-translation.md).
-Historical source-local symbols listed below do not become global merely
-because they appear in that audit.
+The historical entries below remain unchanged so older source results, proof
+files, ledgers, snapshots, and archives retain a stable reference. They do not
+override the maintained canonical registry.
 
 ## Usage Rules
 

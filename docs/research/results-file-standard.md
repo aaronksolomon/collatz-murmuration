@@ -221,20 +221,30 @@ file, not here. Everything below both thresholds remains only in
 `working_data/` and the active work ledger and receives no stable result label
 or index entry.
 
-Every entry must include:
+Every entry uses this order:
 
 1. **Status:** `Empirical — exhaustive on the stated finite domain` or
    `Empirical — sampled`.
-2. **Question and definitions:** the exact predicate and quantities measured.
-3. **Domain:** complete parameter bounds, exclusions, sample construction, and
+2. A literal `**Result Statement.**` block immediately after status. State the
+   exact domain, measured predicate or statistic, numerical outcome, and
+   non-extrapolation boundary in the smallest self-contained mathematical or
+   statistical form. For an exhaustive census, prefer cardinalities,
+   proportions, extrema, or an exact compact table. For a sample, state the
+   population and sampling frame, $n$, estimate, uncertainty interval or
+   standard error, confidence/credible level and method, and material
+   exclusions. Include counterexamples in the statement when they invalidate
+   a reusable inference. This block is the state-packet import interface; it
+   must not depend on later procedural prose.
+3. **Question and definitions:** the exact predicate and quantities measured.
+4. **Domain:** complete parameter bounds, exclusions, sample construction, and
    random seed where applicable.
-4. **Method:** exact versus floating arithmetic, algorithm, tool, and command.
-5. **Artifacts:** durable raw CSV/JSONL, log, plot, and summary paths.
-6. **Finding:** the observed statement, including counterexamples and extrema.
-7. **Research significance:** why this result is expected to shape long-term
-   work.
-8. **Boundary:** what is not established and why the entry is not a theorem.
+5. **Method:** exact versus floating arithmetic, algorithm, tool, and command.
+6. **Artifacts:** durable raw CSV/JSONL, log, plot, and summary paths.
+7. **Interpretation:** only the durable research significance and any fuller
+   scope boundary needed beyond the compact statement.
 
 Do not duplicate ordinary work-ledger probe summaries. Promote only after a
 multi-run or completed computation round has been reviewed for definitions,
-reproducibility, and durable significance.
+reproducibility, and durable significance. Apply the result-first ordering to
+new entries and entries materially revised after adoption; do not reorder
+historical entries solely for stylistic conformance.

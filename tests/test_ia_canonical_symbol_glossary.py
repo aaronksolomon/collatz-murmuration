@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from hashlib import sha256
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -7,7 +8,9 @@ IA = ROOT / "docs" / "research" / "integer-admissibility"
 WORKSPACE = IA / "canonical-results-consolidation"
 PROCESS_ARCHIVE = WORKSPACE / "archive" / "process-through-2026-07-27"
 GLOSSARY = IA / "ia-canonical-symbol-glossary.md"
+HISTORICAL_GLOSSARY = ROOT / "docs" / "research" / "symbol-glossary.md"
 RESULTS = IA / "ia-canonical-results.md"
+PACKET_10 = IA / "state-packets" / "ia-state-packet-10.md"
 
 
 def test_glossary_covers_live_symbol_architecture() -> None:
@@ -37,9 +40,7 @@ def test_glossary_covers_live_symbol_architecture() -> None:
 
 def test_collision_candidates_are_synchronized_project_wide() -> None:
     canonical = GLOSSARY.read_text(encoding="utf-8")
-    audit = (PROCESS_ARCHIVE / "canonical-symbol-collision-audit.md").read_text(
-        encoding="utf-8"
-    )
+    audit = (PROCESS_ARCHIVE / "canonical-symbol-collision-audit.md").read_text(encoding="utf-8")
     required_canonical = (
         r"\lambda_3",
         r"\Lambda_{n,u}",
@@ -65,6 +66,63 @@ def test_collision_candidates_are_synchronized_project_wide() -> None:
     assert all(symbol not in canonical for symbol in historical_only)
     assert all(symbol in audit for symbol in historical_only)
     assert all(symbol in audit for symbol in distinct_base_candidates)
+
+
+def test_ia_glossary_is_the_only_maintained_symbol_registry() -> None:
+    canonical = GLOSSARY.read_text(encoding="utf-8")
+    historical = HISTORICAL_GLOSSARY.read_text(encoding="utf-8")
+
+    assert "sole maintained canonical symbol registry" in canonical
+    assert "frozen historical glossary" in historical
+    assert "is no longer maintained" in historical
+    assert "ia-canonical-symbol-glossary.md" in historical
+
+
+def test_post_integration_shared_symbols_are_registered() -> None:
+    text = GLOSSARY.read_text(encoding="utf-8")
+    required = (
+        r"G_0^{\mathrm{red}}",
+        r"G_0^{\mathrm{full}}",
+        r"\sigma(L)",
+        r"s_{+}(x)",
+        r"S_{+}(A)",
+        r"\operatorname{exc}_{\mathrm{gen}}(L)",
+    )
+
+    assert all(symbol in text for symbol in required)
+
+
+def test_post_integration_results_avoid_retired_shared_aliases() -> None:
+    current_files = (
+        IA / "negative-determinant-cycles" / "negative-determinant-cycles-results.md",
+        IA / "cap-tower-first-return" / "cap-tower-first-return-results.md",
+        IA / "signed-descent-polygon" / "signed-descent-polygon-results.md",
+        IA / "signed-descent-noncoprime" / "signed-descent-noncoprime-results.md",
+        IA / "order-apery-carry" / "order-apery-carry-results.md",
+        IA / "green-envelope-shadowing" / "green-envelope-shadowing-results.md",
+        IA / "adversarial-pseudocycle" / "adversarial-pseudocycle-results.md",
+    )
+    retired = (
+        r"D_0",
+        r"S_d",
+        r"\kappa(L)",
+        r"\kappa(x)",
+        r"\kappa_{+}",
+        r"\kappa_{\min}",
+        r"\kappa_h",
+        r"M(L)",
+        r"K(L)",
+    )
+
+    for path in current_files:
+        text = path.read_text(encoding="utf-8")
+        assert all(symbol not in text for symbol in retired), path
+
+
+def test_used_packet_10_remains_immutable() -> None:
+    digest = sha256(PACKET_10.read_bytes()).hexdigest()
+
+    assert digest == "702a48ee1ac8e84d8d9d20481f71bee55ab4ff497ddcbcba696b6690c8bab6a1"
 
 
 def test_canonical_results_have_no_known_malformed_symbol_commands() -> None:

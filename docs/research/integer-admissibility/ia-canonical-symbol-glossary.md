@@ -1,14 +1,32 @@
 # Integer Admissibility Canonical Symbol Glossary
 
-Date: 2026-07-27
+Date: 2026-07-27; maintained through 2026-08-08
 
-Status: complete canonical symbol registry for the integrated live spine and the Phase C historical companions
+Status: sole maintained canonical symbol registry for current and new Collatz research
 
 ## Purpose And Scope
 
-This is the canonical notation registry for the 62 addressable results in the nine live IA families and the persistent objects admitted by the Phase C historical companions. It presents each mathematical object and definition before its notation so that the notation remains subordinate to mathematical meaning rather than historical spelling.
+This is the canonical notation registry for the integrated IA spine, current
+post-integration result layers, and persistent objects admitted by the Phase C
+historical companions. It presents each mathematical object and definition
+before its notation so that notation remains subordinate to mathematical
+meaning rather than historical spelling.
 
-The integrated [`ia-canonical-results.md`](./ia-canonical-results.md) uses this registry. The Phase C [`ia-canonical-historical-results.md`](./ia-canonical-historical-results.md) uses existing canonical bridge, loss, span, pin, row, and residue notation where the translation is exact, and defines selector- or grammar-local objects in place. The complete typed audit and RT/RE disposition of all 60 historical rows is recorded in [`canonical-historical-symbol-translation.md`](./canonical-results-consolidation/canonical-historical-symbol-translation.md). The promotion does not rewrite source result files, the project-wide glossary, or historical equation labels. Historical aliases remain migration notes rather than authorization for inferred replacement.
+The integrated [`ia-canonical-results.md`](./ia-canonical-results.md) and every
+current result layer created after its frozen integration boundary use this
+registry. The Phase C
+[`ia-canonical-historical-results.md`](./ia-canonical-historical-results.md)
+uses existing canonical notation where translation is exact and defines
+selector- or grammar-local objects in place. The complete typed audit and
+RT/RE disposition of all 60 historical rows is recorded in
+[`canonical-historical-symbol-translation.md`](./canonical-results-consolidation/canonical-historical-symbol-translation.md).
+The frozen project glossary and historical source files retain their original
+notation for provenance. Historical aliases here are migration notes rather
+than authorization for inferred replacement.
+
+New persistent symbols are added only here. A current result may introduce a
+theorem-local abbreviation when it is explicitly defined and does not collide
+with a reserved persistent base; such an abbreviation need not be promoted.
 
 The governing rules are:
 
@@ -158,10 +176,16 @@ Thus $g_t$ counts only the zero steps after odd step $t$, whereas the physical s
 | Rooted mechanical loss | $\sum_{h\ge1}2^{-h}\sum_{t:L_t\ge h}\omega_t$ | $\Delta_{\mathrm{mech}}^{\mathrm{root}}(L)$ | $\Delta_{\mathrm{AB}}^{\mathrm{root}}(L)$; `mech` names the mechanical baseline rather than the narrower AB presentation |
 | Positive Frobenius gap weight | For $x=\Phi(a,b)$, $2^{u+a-b}3^b$; on sheet gaps use the same formula on $\Phi_d^{\mathrm{sh}}(a,b)$ | $\operatorname{wt}_{+}(x)$; $\operatorname{wt}_{+}^{\mathrm{sh}}(x)$ | SDP-R18f/SDN-R3a; the sheet decoration preserves the torsion-sheet type |
 | Positive filter mass | Sum of the positive Frobenius weights on a finite filter | $W_{+}(F)$; $W_{+}^{\mathrm{sh}}(F)$ | Full-$D$ neutrality is exact divisibility of this mass by $D$ in the stated positive scopes |
+| Normalized positive cell weight | Positive cell weight divided by $24$ | $s_{+}(x):=\operatorname{wt}_{+}(x)/24$; use $s_{+}^{\mathrm{sh}}$ when the sheet type must remain explicit | OAC scalar weight; the $s$ base avoids collision with the canonical physical carry $\kappa$ |
+| Normalized positive mass | Sum of normalized cell weights, equivalently positive mass divided by $24$ | $S_{+}(A):=\sum_{x\in A}s_{+}(x)=W_{+}(A)/24$; use $S_{+}^{\mathrm{sh}}$ on typed sheet sets | Shared SDP/SDN/OAC mass; full-$D$ neutrality is $D\mid S_{+}(F)$ because $D$ is coprime to $24$ |
+| Normalized minimum cell weights | Minimum normalized weight among global bottom cells, or among all cells in the stated sheet ideal | $s_{+,\min}^{\mathrm{bot}}(I)$; $s_{+,\min}^{\mathrm{sh}}(I)$ | The bottom minimum governs OAC exposure; the sheet-wide minimum retains the stronger SDN-R7g condition |
 | Top phase-zero quotient below the mechanical floor | Largest $X\in\mathbb Z_{>0}$ with $X\equiv3\pmod4$ and $DX<\rho_{\mathrm{mech}}(n,u)$ | $X_\star(n,u)$ | Defined whenever this arithmetic class is nonempty, whether or not its target numerator decodes; received $x_\star$ normalized to the canonical state-coordinate type |
 | Ground positive loss mass | $6(\rho_{\mathrm{mech}}(n,u)-DX_\star(n,u))\in(0,24D]$ | $W_{\mathrm{ground}}(n,u)$ | Do not use received $R_4$; it collides with cylinder residues and differs from the least row residue $R_{u,z}^{+}$ |
+| Normalized ground residue | $(\rho_{\mathrm{mech}}(N,U)-(2^N-3^U)X_\star(N,U))/4=W_{\mathrm{ground}}(N,U)/24$ | $G_0(N,U)$; $G_0^{\mathrm{red}}:=G_0(n_0,u_0)$; $G_0^{\mathrm{full}}:=D_{\mathrm{cof}}G_0^{\mathrm{red}}$ | Shared SDP/SDN/OAC loss-ladder residue; use theorem-local $G$ only after selecting the coprime or full-sheet branch |
 | Full-zero loss-ladder level | Unique nonnegative integer in $W_{+}(I(L))=W_{\mathrm{ground}}+24D\operatorname{lev}_{4D}(L)$; use $W_{+}^{\mathrm{sh}}$ on sheets | $\operatorname{lev}_{4D}(L)$ | Replaces received bare $k$, which collides with the sheet Bézout coefficient and cap levels |
 | Decoded full-zero rung set | Levels for which a nonzero full-zero legal rooted profile exists | $\operatorname{Rung}_D(n,u)$ | Do not use received $\mathcal K_{n,u}$, which is confusable with the arithmetic quotient $\mathscr K_{n,u}$ |
+| Temporal support size | Number of positive bridge phases | $\sigma(L):=|\{t:L_t>0\}|$ | Shared by SDP-R18l and OAC-R4; distinct from height $\operatorname{ht}(L)$ and Knight plateau count $\operatorname{plat}_{\mathrm K}(L)$ |
+| Semimodule generator excess | Zero-gap mass beyond the number of positive-gap generators | $\operatorname{exc}_{\mathrm{gen}}(L):=z-\delta(L)=\sum_t(g_t-1)_+$ | Shared SDP/SDN cap-filling and braid-defect quantity; replaces received $\kappa(L)$, which collides with the physical carry family |
 | Bottom-gap count | Number of global gap-poset minimal elements contained in a nonempty legal ideal | $b_{\min}(I):=|\operatorname{Min}_{\Gamma}(I)|$ | Replaces received $r(I)$; keep $r$ available for Knight residues and theorem-local ranks |
 | Nearest-lattice repayment shadow | Coordinatewise nearest integer to $\boldsymbol\eta=(\mathsf A_a^{\mathrm{br}})^{-1}\mathbf v(L)$ | $\mathbf m^{\mathrm{snap}}(L)$ | Typed `snap` to distinguish the persistent pseudocycle object from local nearest-integer proof variables |
 | Signed nearest-lattice error | Difference between the nearest shadow and rational Green repayment | $\boldsymbol\xi^{\mathrm{snap}}(L):=\mathbf m^{\mathrm{snap}}-\boldsymbol\eta$ | Bare $\xi_t$ remains proof-local elsewhere |

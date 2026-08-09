@@ -285,13 +285,16 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 - **Empirical-results files** are named
   `<workspace-folder-name>-emp-results.md` and contain only reviewed
   computational findings that future theory agents are expected to need as
-  durable structural constraints. Each promoted finding must state its exact
-  finite or sampled domain, method, arithmetic model, raw artifact paths,
-  reproducibility command or tool, and boundary beyond which nothing is
-  claimed. Routine probes, exploratory panels, per-run observations, generic
-  no-counterexample searches, and computations that merely motivated the next
-  step remain in `working_data/` summaries and the active work ledger. Do not
-  create one empirical-results entry per run. Exceptional theorem-level exact
+  durable structural constraints. Immediately after its status, each entry
+  begins with a literal `**Result Statement.**` block giving the exact finite
+  or sampled domain, measured predicate or statistic, numerical conclusion
+  (with uncertainty for samples), and non-extrapolation boundary in maximally
+  compact mathematical/statistical form. Definitions, method, arithmetic
+  model, raw artifacts, and reproduction details follow. Routine probes,
+  exploratory panels, per-run observations, generic no-counterexample
+  searches, and computations that merely motivated the next step remain in
+  `working_data/` summaries and the active work ledger. Do not create one
+  empirical-results entry per run. Exceptional theorem-level exact
   certificates belong in the standard results file instead; all other
   computations below the durable empirical threshold receive no result or
   index entry.
@@ -317,7 +320,9 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 
 Research notes use `$...$` inline and fenced ` ```math ``` ` display blocks.
 For project-wide Collatz notation and reserved symbols, read
-`docs/research/symbol-glossary.md` before introducing new central symbols.
+`docs/research/integer-admissibility/ia-canonical-symbol-glossary.md` before
+introducing new central symbols. `docs/research/symbol-glossary.md` is the
+frozen reference for pre-canonical documents and is not maintained.
 
 | Item | Correct | Wrong |
 |---|---|---|
