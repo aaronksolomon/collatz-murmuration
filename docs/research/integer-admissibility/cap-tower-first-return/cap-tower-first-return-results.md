@@ -1861,7 +1861,7 @@ Consequently the oriented edge charge is
 
 ```math
 \boxed{
-\kappa_h(L)
+\operatorname{chg}_{\mathrm{cl},h}(L)
 :=
 \operatorname{cl}_A
 \left(
@@ -2497,7 +2497,7 @@ and
 
 ```math
 \boxed{
-\sum_i\kappa_i
+\sum_i\operatorname{chg}_{\mathrm{cl},i}
 =
 \operatorname{cl}_A
 \left(

@@ -69,7 +69,7 @@ Give a cell $x=(a,b)$ the full positive weight and normalized weight
 ```math
 \operatorname{wt}_{+}(x):=2^{u+a-b}3^b,
 \qquad
-\kappa(x):=\frac{\operatorname{wt}_{+}(x)}{24}
+s_{+}(x):=\frac{\operatorname{wt}_{+}(x)}{24}
 =2^{u+a-b-3}3^{b-1}.
 ```
 
@@ -78,7 +78,7 @@ For a finite cell set $A$, put
 ```math
 W_{+}(A):=\sum_{x\in A}\operatorname{wt}_{+}(x),
 \qquad
-S_{+}(A):=\sum_{x\in A}\kappa(x)=\frac{W_{+}(A)}{24}.
+S_{+}(A):=\sum_{x\in A}s_{+}(x)=\frac{W_{+}(A)}{24}.
 ```
 
 On a noncoprime row these symbols denote the scalar weights of the uniquely
@@ -107,9 +107,9 @@ For a nonempty legal ideal $I$, let $\operatorname{Min}(I)$ be its global
 minimal, or bottom, cells and define
 
 ```math
-\kappa_{\min}^{\mathrm{bot}}(I)
+s_{+,\min}^{\mathrm{bot}}(I)
 :=
-\min_{m\in\operatorname{Min}(I)}\kappa(m).
+\min_{m\in\operatorname{Min}(I)}s_{+}(m).
 ```
 
 This bottom-cell minimum is the quantity used below. It is not an untyped
@@ -375,7 +375,7 @@ For every nonempty legal ideal $I$,
 \boxed{
 \max_{\substack{F\subsetneq I\\F\text{ upper filter}}}S_{+}(F)
 =
-S_{+}(I)-\kappa_{\min}^{\mathrm{bot}}(I).}
+S_{+}(I)-s_{+,\min}^{\mathrm{bot}}(I).}
 \tag{OAC-R4.1}
 ```
 
@@ -425,7 +425,7 @@ not require the cycle-scale support import.
 
 **Proof.** If $F\subsetneq I$ is upper, its nonempty complementary ideal
 contains a global minimal cell of $I$, so
-$S_{+}(F)\le S_{+}(I)-\kappa_{\min}^{\mathrm{bot}}(I)$. If $m$ is a
+$S_{+}(F)\le S_{+}(I)-s_{+,\min}^{\mathrm{bot}}(I)$. If $m$ is a
 bottom cell of least weight, $I\setminus\{m\}$ is an upper filter and
 attains equality, proving (OAC-R4.1).
 
@@ -518,11 +518,11 @@ element cannot equal the minimal element $c$. Inclusion minimality therefore
 gives
 
 ```math
-S_{+}(F)-\kappa(c)<D,
+S_{+}(F)-s_{+}(c)<D,
 ```
 
-so $\kappa(c)>S_{+}(F)-D$. Sum this strict inequality over the $r$ minimal
-generators and use $\sum_c\kappa(c)\le S_{+}(F)$:
+so $s_{+}(c)>S_{+}(F)-D$. Sum this strict inequality over the $r$ minimal
+generators and use $\sum_cs_{+}(c)\le S_{+}(F)$:
 
 ```math
 r(S_{+}(F)-D)<S_{+}(F).
@@ -594,7 +594,7 @@ For each $k\in\{1,\dots,z-1\}$ define
 \quad
 \beta_k:=(k,u-\tau_k),
 \quad
-\vartheta_k:=\kappa(\beta_k)
+\vartheta_k:=s_{+}(\beta_k)
 =2^{\tau_k+k-3}3^{u-\tau_k-1}.
 ```
 
@@ -665,7 +665,7 @@ Then
 
 ```math
 \boxed{
-\kappa(a,b)=\frac{2^n}{24}
+s_{+}(a,b)=\frac{2^n}{24}
 \cdot
 2^{-\Phi_\varepsilon(a,b)/u}
 }
@@ -760,9 +760,9 @@ $I(L^{(m)})$, so adjoining $x$ alone is legal and gives the least possible
 same-bottom increase.  Since $L^{(m)}$ has only heights zero and one, there
 are exactly two forms.  A new height-one phase $t+1$ is legal without adding
 a bottom exactly when $t\in T_m$ and $a_t=0$; its normalized weight is
-$\kappa(t+1,1)=\tfrac23\vartheta_k$ for $t=\tau_k$.  Raising a selected
+$s_{+}(t+1,1)=\tfrac23\vartheta_k$ for $t=\tau_k$.  Raising a selected
 phase $t=\tau_k$ to height two is legal exactly when $t-1\in T_m$; its
-cost is $\kappa(t,2)=\tfrac12\vartheta_k$.  These are the two displayed
+cost is $s_{+}(t,2)=\tfrac12\vartheta_k$.  These are the two displayed
 costs, and combining them with the bottom-swap case proves the formula.
 $\square$
 
@@ -1061,7 +1061,7 @@ and hence $1/3<z/n<2/5$.  For a cell $x=(a,b)$, write its normalized weight
 as
 
 ```math
-\kappa(x)=2^{A_2(x)}3^{B_3(x)},
+s_{+}(x)=2^{A_2(x)}3^{B_3(x)},
 \qquad
 A_2(x):=u+a-b-3,
 \qquad
@@ -1081,11 +1081,11 @@ c_2=(1,u-4),
 with
 
 ```math
-\kappa(c_0)=3^{u-3},
+s_{+}(c_0)=3^{u-3},
 \qquad
-\kappa(c_1)=2\cdot3^{u-4},
+s_{+}(c_1)=2\cdot3^{u-4},
 \qquad
-\kappa(c_2)=4\cdot3^{u-5},
+s_{+}(c_2)=4\cdot3^{u-5},
 ```
 
 and $c_0\prec c_1\prec c_2$.  Every other cell weight is divisible by
@@ -1271,7 +1271,7 @@ e>0.
 ```
 
 Put $M:=I_j\setminus F$, let $c_1,\ldots,c_r$ be the minimal generators of
-$F$, and write $w_i:=\kappa(c_i)$ and $d_i:=w_i-e$.  Then each $d_i$ is a
+$F$, and write $w_i:=s_{+}(c_i)$ and $d_i:=w_i-e$.  Then each $d_i$ is a
 distinct positive integer, every $M_i:=M\cup\{c_i\}$ is a legal cover of
 $M$, and the rung-$(j-1)$ target $T_{j-1}:=G+(j-1)D$ is bracketed by
 
@@ -1493,7 +1493,7 @@ The repository-result dependency map is:
 | OAC-R5 | Direct proof here; path imports SDP-R18e and SDN-R2 |
 | OAC-R6 | Direct conditional reduction here; proper-period import SDN-R7 |
 | OAC-R7 | Direct combinatorial proof on the full-row ambient poset and its ambient minima |
-| OAC-R7a | Direct algebraic rewrite from $\kappa(a,b)$ and mechanical-depth calculus |
+| OAC-R7a | Direct algebraic rewrite from $s_{+}(a,b)$ and mechanical-depth calculus |
 | OAC-R7b | Direct finite-poset cover classification on the OAC-R7 minimizer |
 | OAC-R8 | Direct cyclic-transfer estimate and integral zero-gap recurrence; polynomial form imports CC-R11 |
 | OAC-R9 | OAC-R8 plus the existing SDP-R18k/SDN-R7f comparable-rung corridor and cycle-scale imports |

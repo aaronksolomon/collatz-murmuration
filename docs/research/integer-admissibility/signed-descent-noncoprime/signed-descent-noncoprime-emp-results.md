@@ -15,12 +15,13 @@ program. It is not a theorem source.
 
 ### Question And Definitions
 
-For a positive noncoprime row, let $D_0$ be the determinant of the primitive
-row and $D$ the full determinant. For every normalized legal bridge under a
-fixed height cap, the probe computes:
+For a positive noncoprime row, let $D_{\mathrm{red}}$ be the determinant of
+the primitive row and $D$ the full determinant. For every normalized legal
+bridge under a fixed height cap, the probe computes:
 
 1. the $d$ flat reduced-residue sheet cores and their scalar sum;
-2. the scalar core value modulo $D_0$ at the primitive Knight unit;
+2. the scalar core value modulo $D_{\mathrm{red}}$ at the primitive Knight
+   unit;
 3. the exact RT-R2 twisted-sheet character modulo $D$;
 4. literal reduced-block repetition and the integral outer sheet boundary;
 5. descent rank and maximum scalar-core coefficient; and
@@ -91,7 +92,7 @@ tail -n 40 working_data/signed_descent_noncoprime/sheet_core_panel_20260801.log
 
 The exact counts are:
 
-| $(n,u)$ | Reduced zero mod $D_0$ | Full zero mod $D$ | Heterogeneous reduced zero |
+| $(n,u)$ | Reduced zero mod $D_{\mathrm{red}}$ | Full zero mod $D$ | Heterogeneous reduced zero |
 |---:|---:|---:|---:|
 | $(10,6)$ | 6 | 0 | 6 |
 | $(15,9)$ | 64 | 0 | 64 |
@@ -112,8 +113,8 @@ Primitive-row cancellation is abundant even in this small exact domain, but
 none of it survives the full sheet cofactor. This sharply supports the
 proved architectural boundary: a scalar rank-$d$ core is a useful first gate,
 not the noncoprime obstruction itself. Any high-rank argument that works only
-modulo $D_0$ must still control the sheet character or supply a legal
-reduction that removes it.
+modulo $D_{\mathrm{red}}$ must still control the sheet character or supply a
+legal reduction that removes it.
 
 ### Boundary
 

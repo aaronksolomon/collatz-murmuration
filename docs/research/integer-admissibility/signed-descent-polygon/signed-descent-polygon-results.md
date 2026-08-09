@@ -2838,7 +2838,7 @@ g_t=a_t+L_t-L_{t+1},
 and define the generator excess
 
 ```math
-\kappa(L)
+\operatorname{exc}_{\mathrm{gen}}(L)
 :=
 z-\delta(L)
 =
@@ -2870,7 +2870,8 @@ and let $b_h(L)$ be the number of thick exits. Then
 \boxed{
 \delta(L')=\delta(L)+b_h(L),
 \qquad
-\kappa(L')=\kappa(L)-b_h(L).}
+\operatorname{exc}_{\mathrm{gen}}(L')
+=\operatorname{exc}_{\mathrm{gen}}(L)-b_h(L).}
 \tag{SDP-R18c.2}
 ```
 
@@ -2890,7 +2891,7 @@ $\delta(0)=z$, gives
 
 ```math
 \boxed{
-\kappa(L)
+\operatorname{exc}_{\mathrm{gen}}(L)
 =
 \sum_{\text{successive cap deletions}}b_h.}
 \tag{SDP-R18c.4}
@@ -2915,7 +2916,7 @@ Then
 =
 z-\operatorname{rise}(L)+d_0(L),
 \qquad
-\kappa(L)
+\operatorname{exc}_{\mathrm{gen}}(L)
 =
 \operatorname{rise}(L)-d_0(L).}
 \tag{SDP-R18c.6}
@@ -2966,9 +2967,10 @@ proves (SDP-R18c.6). Substitution in CTF-R15a.3 proves
 Cap descent is therefore height descent but generator ascent. It cannot
 serve as an induction that lowers $\delta$. In particular, the sharp open
 bound $\delta\le2$ says that a terminal full-scale atom must satisfy
-$\kappa\ge z-2$, concentrating almost all gap mass into at most two
+$\operatorname{exc}_{\mathrm{gen}}(L)\ge z-2$, concentrating almost all gap mass into at most two
 generators. For positive-cycle exclusion, the weaker cutoff
-$\delta\le40$ (equivalently $\kappa\ge z-40$) would already contradict
+$\delta\le40$ (equivalently
+$\operatorname{exc}_{\mathrm{gen}}(L)\ge z-40$) would already contradict
 SDP-R8.
 
 ### SDP-R18d. Removable-Filter Antichains And Exact Generator Count
@@ -4296,7 +4298,7 @@ cycle-facing positive full-zero class used by Direction 06.**
 Normalize the positive cell weight and ideal mass by
 
 ```math
-\kappa_{+}(t,h)
+s_{+}(t,h)
 :=
 \frac{\operatorname{wt}_{+}(t,h)}{24}
 =
@@ -4617,7 +4619,7 @@ to
 ```
 
 Every earlier column has one more factor of three. This proves the ternary
-bound and its equality clause. Translating back from $\kappa_{+}$ to
+bound and its equality clause. Translating back from $s_{+}$ to
 $\operatorname{wt}_{+}$ proves (SDP-R18k.3)--(SDP-R18k.4). Since
 $e_p(L)\ge p$, odd $d$ gives $p=2$; the first difference then consists of
 the single legal cell displayed in (SDP-R18k.5).
@@ -4668,17 +4670,18 @@ plateau count by
 ```math
 \sigma(L):=|\{t:L_t>0\}|,
 \qquad
-M(L):=\max_tL_t,
+\operatorname{ht}(L):=\max_tL_t,
 \qquad
-K(L):=\operatorname{plat}_{\mathrm K}(L).
+\operatorname{plat}_{\mathrm K}(L)
+:=1+\#\operatorname{Jump}_{\mathrm K}^{\mathrm{lin}}(L).
 ```
 
 Every such profile satisfies
 
 ```math
-M(L)\le\sigma(L),
+\operatorname{ht}(L)\le\sigma(L),
 \qquad
-K(L)\le2\sigma(L)+1.
+\operatorname{plat}_{\mathrm K}(L)\le2\sigma(L)+1.
 \tag{SDP-R18l.1}
 ```
 
@@ -4779,7 +4782,7 @@ b_{\min}(I)\ge934,
 \quad
 \frac{G_0}{D}<\frac1{933},\\
 &\hspace{43mm}
-G_0<\kappa_{+}(m)<D-(b_{\min}(I)-2)G_0\le D
+G_0<s_{+}(m)<D-(b_{\min}(I)-2)G_0\le D
 \quad
 (m\in\operatorname{Min}_{\Gamma}(I)).
 \end{aligned}}
@@ -4867,9 +4870,9 @@ Equation (SDP-R18l.2) now gives $b_{\min}\ge934$. SDP-R18h.3 says every
 no-wrap rung $j\ge2$ has one bottom gap, which is impossible. At level one,
 SDP-R18h.4 gives $(b_{\min}-1)G_0<D$; use $b_{\min}\ge934$ for the final
 ratio bound in (SDP-R18l.9). No-wrap also gives
-$G_0+D-\kappa_{+}(m)<D$, hence $\kappa_{+}(m)>G_0$ for every bottom cell.
+$G_0+D-s_{+}(m)<D$, hence $s_{+}(m)>G_0$ for every bottom cell.
 The other $b_{\min}-1$ bottom weights are also greater than $G_0$, and their
-sum with $\kappa_{+}(m)$ is at most $G_0+D$; this proves the upper bound in
+sum with $s_{+}(m)$ is at most $G_0+D$; this proves the upper bound in
 (SDP-R18l.9). Finally,
 $K\le2\sigma+1\le4b_{\min}+1$ and IA-R3.36 prove
 (SDP-R18l.10), whose no-wrap rung-one consequence again uses
@@ -4905,7 +4908,8 @@ associated reflected descent-ideal presentation in the Collatz gauge. This
 organizes every rank without adding an independent scalar obstruction.
 SDP-R18c further shows that cap filling weakly increases generator number;
 rank is therefore a structural complexity coordinate but not a descent
-parameter. Its complementary excess $\kappa=z-\delta$ is the exact number
+parameter. Its complementary generator excess
+$\operatorname{exc}_{\mathrm{gen}}(L)=z-\delta(L)$ is the exact number
 of thick-exit events consumed by the cap filtration.
 
 SDP-R18g--SDP-R18h put the positive full-zero subset on an exact arithmetic

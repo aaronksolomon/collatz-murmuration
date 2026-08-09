@@ -140,8 +140,9 @@ The following facts are imported under their exact hypotheses:
    $\mathscr K_d/h\mathscr K_d\cong\mathbb Z/D\mathbb Z$.
 2. RT-R4 gives the split inner/outer boundary and its prime-power
    completeness; RT-R6 identifies the reduced determinant
-   $D_0=2^{n_0}-3^{u_0}$, geometric cofactor $S_d=D/D_0$, and splitting
-   boundary $\gcd(D_0,S_d)=\gcd(D_0,d)$.
+   $D_{\mathrm{red}}=2^{n_0}-3^{u_0}$, cofactor determinant
+   $D_{\mathrm{cof}}=D/D_{\mathrm{red}}$, and splitting boundary
+   $\gcd(D_{\mathrm{red}},D_{\mathrm{cof}})=\gcd(D_{\mathrm{red}},d)$.
 3. CTF-R13 gives the fixed-clock legal cell lattice. SDP-R18--SDP-R18e give
    its coprime numerical-semigroup realization, flat core, generator rank,
    and principal-cone path valuation.
@@ -800,12 +801,12 @@ The common factor evaluates to a unit because $D$ is odd. This proves
 character by a positive integer lift modulo the full determinant, without
 passing to the reduced scalar core.**
 
-Use the canonical typed aliases
+Use the canonical determinant factors
 
 ```math
-D_{\mathrm{red}}:=D_0,
+D_{\mathrm{red}}:=2^{n_0}-3^{u_0},
 \qquad
-D_{\mathrm{cof}}:=S_d.
+D_{\mathrm{cof}}:=D/D_{\mathrm{red}}.
 ```
 
 The full character of (SDN-R3.6) satisfies
@@ -1130,8 +1131,9 @@ $r^d=2^{\varepsilon_{n,u}}$, one obtains
 $r^d-1\ge r/24>1/24$, proving (SDN-R3c.5). $\square$
 
 RT-R4 may now be applied without losing the source: at a prime power
-$p^e\mid D_0$, the inner $Y$-boundary is complete; at a prime power
-$p^e\mid D$ with $p\nmid D_0$, the outer $S$-boundary is complete. Their
+$p^e\mid D_{\mathrm{red}}$, the inner $Y$-boundary is complete; at a prime
+power $p^e\mid D$ with $p\nmid D_{\mathrm{red}}$, the outer $S$-boundary is
+complete. Their
 signed components are not independent positive cones.
 
 ## SDN-R4. Integral Sheeted Descent Boundary And Full Obstruction Equivalence
@@ -1317,22 +1319,23 @@ of the normalized coprime core.
 Let
 
 ```math
-D_0:=2^{n_0}-3^{u_0},
+D_{\mathrm{red}}:=2^{n_0}-3^{u_0},
 ```
 
-and let $\gamma_0$ be the primitive-row Knight unit modulo $D_0$. Full
+and let $\gamma_0$ be the primitive-row Knight unit modulo
+$D_{\mathrm{red}}$. Full
 obstruction zero implies the exact reduced gate
 
 ```math
 \boxed{
 \operatorname{Core}_{\mathrm{desc}}^{(d)}(L;\gamma_0)
-=0\pmod{D_0}.
+=0\pmod{D_{\mathrm{red}}}.
 }
 \tag{SDN-R5.6}
 ```
 
 This implication is not reversible and does not imply that any individual
-temporal sheet or sorted layer is zero modulo $D_0$.
+temporal sheet or sorted layer is zero modulo $D_{\mathrm{red}}$.
 
 ### Proof
 
@@ -1403,9 +1406,9 @@ a_r+H_r^{(q)}-H_{r+1}^{(q)},
 ```
 
 ```math
-\kappa_q:=z_0-\delta_q,
+\operatorname{exc}_{\mathrm{gen}}(H^{(q)}):=z_0-\delta_q,
 \qquad
-\kappa(L):=z-\delta(L).
+\operatorname{exc}_{\mathrm{gen}}(L):=z-\delta(L).
 ```
 
 Define the braid defect by
@@ -1422,7 +1425,8 @@ Then
 \boxed{
 \varepsilon_{\mathrm{br}}(L)
 =
-\kappa(L)-\sum_{q=1}^d\kappa_q
+\operatorname{exc}_{\mathrm{gen}}(L)
+-\sum_{q=1}^d\operatorname{exc}_{\mathrm{gen}}(H^{(q)})
 \ge0.
 }
 \tag{SDN-R5a.1}
@@ -1436,7 +1440,7 @@ Consequently,
 \ge
 \left\lceil\frac{\delta(L)}d\right\rceil,
 \qquad
-\delta_q\ge z_0-\kappa(L)
+\delta_q\ge z_0-\operatorname{exc}_{\mathrm{gen}}(L)
 \quad\text{for every }q.
 }
 \tag{SDN-R5a.2}
@@ -1444,7 +1448,8 @@ Consequently,
 
 Thus arbitrary high rank transfers to at least one legal layer on the
 coprime reduced row at the unavoidable factor-$d$ scale. In the near-maximal regime
-$\kappa(L)\ll z_0$, every sorted layer has high rank. Neither conclusion
+$\operatorname{exc}_{\mathrm{gen}}(L)\ll z_0$, every sorted layer has high
+rank. Neither conclusion
 makes an individual layer obstruction zero.
 
 **Proof.** Fix one reduced phase $r$. Let $x_1\le\cdots\le x_d$ be the
@@ -1488,9 +1493,13 @@ Sum over $r$ to obtain
 $\sum_q\delta_q\ge\delta(L)$. Since $z=dz_0$, rearrangement gives
 (SDN-R5a.1). The average proves the first inequality in (SDN-R5a.2).
 For each layer, the gaps sum to $z_0$, so $\delta_q\le z_0$ and
-$\kappa_q\ge0$. Equation (SDN-R5a.1) gives
-$\sum_q\kappa_q\le\kappa(L)$; hence
-$\kappa_q\le\kappa(L)$ for every $q$, proving the second. $\square$
+$\operatorname{exc}_{\mathrm{gen}}(H^{(q)})\ge0$. Equation (SDN-R5a.1)
+gives
+$\sum_q\operatorname{exc}_{\mathrm{gen}}(H^{(q)})
+\le\operatorname{exc}_{\mathrm{gen}}(L)$; hence
+$\operatorname{exc}_{\mathrm{gen}}(H^{(q)})
+\le\operatorname{exc}_{\mathrm{gen}}(L)$ for every $q$, proving the second.
+$\square$
 
 ## SDN-R6. Sheet-Graded Toric Presentation And Cofactor Identification
 
@@ -1607,11 +1616,11 @@ X^z-Z^u
 ```
 
 At the Collatz gauge, after clearing the common dyadic denominators, the
-$\zeta=1$ factor is $D_0$ and the product of the remaining factors is the
-geometric cofactor
+$\zeta=1$ factor is $D_{\mathrm{red}}$ and the product of the remaining
+factors is the cofactor determinant
 
 ```math
-S_d
+D_{\mathrm{cof}}
 =
 \frac{2^n-3^u}{2^{n_0}-3^{u_0}}.
 \tag{SDN-R6.7}
@@ -1636,12 +1645,12 @@ $\sum_i h_i=z$ and $\sum_i d_i=u$, its determinant is (SDN-R6.4). The same
 column gauge as SDP-R18b gives the integral dyadic/ternary circuit; IA-R1.0
 gives its determinant and Smith form. Formula (SDN-R6.6) is the norm of
 $X^{z_0}-\zeta Z^{u_0}$ over the $d$th roots of unity. Clearing powers of
-two at $(2,3/2)$ gives $D_0$ for the trivial character and $S_d$ for the
-remaining norm. $\square$
+two at $(2,3/2)$ gives $D_{\mathrm{red}}$ for the trivial character and
+$D_{\mathrm{cof}}$ for the remaining norm. $\square$
 
 The factors in (SDN-R6.6) are not automatically independent integral CRT
 components. Their nonsplit coupling is exactly visible when
-$\gcd(D_0,S_d)=\gcd(D_0,d)>1$.
+$\gcd(D_{\mathrm{red}},D_{\mathrm{cof}})=\gcd(D_{\mathrm{red}},d)>1$.
 
 ## SDN-R7. Sheet-Period And Proper-Power Reduction
 
@@ -3206,7 +3215,7 @@ c_2 2^{A_2}3^{B_2}.}
 Normalize the sheet-cell weight as in SDN-R7e and put
 
 ```math
-\kappa_{\min}^{\mathrm{sh}}(I)
+s_{+,\min}^{\mathrm{sh}}(I)
 :=
 \min_{x\in I}
 \frac{\operatorname{wt}_{+}^{\mathrm{sh}}(x)}{24}.
@@ -3217,7 +3226,7 @@ Assume the exact no-wrap condition
 ```math
 S_{+}^{\mathrm{sh}}(I_j)
 -
-\kappa_{\min}^{\mathrm{sh}}(I_j)
+s_{+,\min}^{\mathrm{sh}}(I_j)
 <D.
 \tag{SDN-R7g.4}
 ```
@@ -3767,7 +3776,8 @@ the currently proved $D>0$ scope of IA-R1.0/RT-R2.
 
 Every removable filter has an exact linear principal sheet-token path, and
 neutrality is its full-$D$ character zero. The scalar rank-$d$ flat core is
-the exact augmentation gate modulo $D_0$; it is necessary but not sufficient.
+the exact augmentation gate modulo $D_{\mathrm{red}}$; it is necessary but
+not sufficient.
 The toric difference-of-powers factors are the sheet-character norm, not an
 unexplained residue of the coprime presentation.
 
@@ -3819,7 +3829,8 @@ Independently of that panel, SDN-R8 puts every hypothetical nontrivial
 positive least-period cycle in the regime $\delta\ge41$. Combined with
 SDN-R5a, some sorted reduced-row layer then has rank at least
 $\lceil41/d\rceil$, and every layer satisfies
-$\delta_q\ge z_0-\kappa(L)$. These rank transfers do not imply an individual
+$\delta_q\ge z_0-\operatorname{exc}_{\mathrm{gen}}(L)$. These rank transfers
+do not imply an individual
 layer zero or a proper full-$D$ neutral filter.
 
 The following remain open:
