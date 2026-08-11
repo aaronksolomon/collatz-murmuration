@@ -1,0 +1,537 @@
+## Strategic verdict
+
+There is enough evidence for a **strong negative hunch about local bridge methods**, but not enough to abandon the ((n,u))-row framework altogether.
+
+More precisely:
+
+[
+\boxed{
+\begin{array}{l}
+\text{A bounded-window, finite-depth, local-congruence, local-seam,}\
+\text{or one-level parent obstruction is very unlikely to close the problem.}
+\end{array}}
+]
+
+But I would not yet conclude
+
+[
+\boxed{
+\text{no global analytic theorem about the full legal bridge language can work.}
+}
+]
+
+The distinction is important. The bridge formalism appears to be a nearly complete **coordinate system**, but perhaps not an explanatory local mechanism. Most of the numerous formulations now represent the same single obstruction class: Brox, Knight, bridge character, flat core, APS mismatch, and proper-window holonomy repeatedly collapse to unit-equivalent presentations. Packet 11 itself emphasizes this convergence and leaves target cancellation and multiscale nonintersection as the two principal unresolved forms. 
+
+The latest compute return is explicitly a factual Spike G–I continuation rather than a strategic conclusion; the interpretation below is therefore an inference from its results. 
+
+My present hunch is:
+
+> **Do not close bridge-based work entirely. Close bridge-local mechanism hunting. Retain one final global bridge program with a sharp stopping rule.**
+
+There are no longer many genuinely independent bridge pathways. There is essentially one core zero-avoidance problem, with several primal and dual presentations.
+
+---
+
+# 1. The two surviving pathways are actually primal and dual versions of the same map
+
+This is the most important theoretical clarification.
+
+Let
+
+[
+G:=\operatorname{coker}\mathsf A
+\cong \mathbb Z/D\mathbb Z.
+]
+
+For a legal bridge (L) of height (H), write its nested superlevel masks as
+
+[
+e^{[h]}*t:=\mathbf1*{{L_t\ge h}},
+\qquad
+e^{[1]}\ge e^{[2]}\ge\cdots\ge e^{[H]}.
+]
+
+The truncated sources satisfy
+
+[
+v^{[0]}=\mathbf1,
+\qquad
+v^{[h]}=2v^{[h-1]}-e^{[h]}.
+]
+
+Consequently,
+
+[
+\boxed{
+v^{[H]}
+=======
+
+## 2^H\mathbf1
+
+\sum_{h=1}^H2^{H-h}e^{[h]}.
+}
+\tag{1}
+]
+
+This is already implicit in the APS-R17 source recurrence. 
+
+Now put
+
+[
+\kappa_h:=[q^{[h]}]\in G.
+]
+
+Since
+
+[
+q^{[h]}=\mathsf A m^{[h]}-v^{[h]},
+]
+
+we have
+
+[
+\kappa_h=-[v^{[h]}].
+]
+
+The residual-tower recurrence gives
+
+[
+\boxed{
+\kappa_h
+========
+
+[e^{[h]}]+2\kappa_{h-1}.
+}
+\tag{2}
+]
+
+Iterating,
+
+[
+\boxed{
+\kappa_H
+========
+
+2^H\kappa_0+
+\sum_{h=1}^H2^{H-h}[e^{[h]}]
+============================
+
+-[v^{[H]}].
+}
+\tag{3}
+]
+
+The terminal condition is therefore
+
+[
+\boxed{
+q^{[H]}=0
+\iff
+\kappa_H=0
+\iff
+[v^{[H]}]=0.
+}
+\tag{4}
+]
+
+The equivalence between class zero and residual zero follows because (q^{[H]}) is the canonical nearest-lattice representative: if it lies in (\mathsf A\mathbb Z^u), then (\mathsf A^{-1}q^{[H]}) is both integral and coordinatewise in ((-1/2,1/2)), hence zero.
+
+## The entire residual tower is recoverable from the group walk
+
+For each class (g\in G), the nearest-lattice construction supplies a unique bounded residual representative
+
+[
+\sigma(g)\in\mathbb Z^u.
+]
+
+Indeed, replacing an integer source (v) by (v+\mathsf Az) translates its rational Green response and nearest integer by the same (z), leaving the residual unchanged. Thus (q^{[h]}) depends only on (\kappa_h).
+
+Once the masks and group classes are known,
+
+[
+q^{[h]}=\sigma(\kappa_h),
+]
+
+and the vertical carry is forced:
+
+[
+\boxed{
+s^{[h]}
+=======
+
+\mathsf A^{-1}
+\left(
+e^{[h]}+2q^{[h-1]}-q^{[h]}
+\right)
+\in\mathbb Z^u.
+}
+\tag{5}
+]
+
+The expression lies in (\mathsf A\mathbb Z^u) because its cokernel class vanishes by (2).
+
+Therefore:
+
+[
+\boxed{
+\begin{array}{c}
+\text{nested masks}
++\text{ one cyclic-group walk}[1mm]
+\Longleftrightarrow
+\text{the complete canonical residual/carry tower}.
+\end{array}}
+\tag{6}
+]
+
+The real affine branches, canonical rounding choices, and dyadic suffix codes do not impose an additional independent condition. They are the canonical integral lift of the mask-driven walk in (G). SZA-R5 records the corresponding suffix compatibility identities. 
+
+This deduction should be audited by Codex, but I believe it is exact.
+
+---
+
+# 2. Legal towers are weighted order ideals
+
+Conversely, the nested masks recover the bridge:
+
+[
+L_t=\sum_{h=1}^He_t^{[h]}.
+]
+
+The legality condition
+
+[
+L_{t+1}\le L_t+a_t
+]
+
+is precisely the local interlacing condition on the two-dimensional mask array. Thus legal bridges, legal nested mask chains, and order ideals in the rational-Catalan cell poset are equivalent objects.
+
+Define the mask-chain map
+
+[
+\boxed{
+\Phi(e^{[1]},\ldots,e^{[H]})
+:=
+\left[
+2^H\mathbf1
+-----------
+
+\sum_{h=1}^H2^{H-h}e^{[h]}
+\right]
+\in G.
+}
+\tag{7}
+]
+
+Then
+
+[
+\boxed{
+\text{terminal tower}
+\iff
+\Phi(e_\bullet)=0.
+}
+\tag{8}
+]
+
+The target-specific Fourier formula is exactly the character expansion of the fiber size
+
+[
+|\Phi^{-1}(0)|.
+]
+
+Thus:
+
+[
+\boxed{
+\begin{aligned}
+\text{tower nonintersection}
+&=\text{primal zero-fiber exclusion},\
+\text{target-specific cancellation}
+&=\text{Fourier-dual zero-fiber exclusion}.
+\end{aligned}}
+\tag{9}
+]
+
+They are not two independent structural pathways. They are two proof languages for the same constrained subset-sum problem.
+
+This changes the strategic picture substantially.
+
+---
+
+# 3. Why tower induction does not naturally simplify
+
+Cut the tower after level (k). From (2),
+
+[
+0=\kappa_H
+==========
+
+2^{H-k}\kappa_k
++
+\sum_{h=k+1}^H2^{H-h}[e^{[h]}].
+\tag{10}
+]
+
+Thus the remaining tail must hit the target
+
+[
+-2^{H-k}\kappa_k.
+]
+
+But (D) is odd, so multiplication by (2) is an automorphism of (G). There is no arithmetic contraction:
+
+[
+\operatorname{ord}(2^j\kappa_k)
+===============================
+
+\operatorname{ord}(\kappa_k).
+]
+
+The backward real-affine equations have contraction ratio (1/2), but the actual obstruction group does not contract. A full-order class remains full order at every scale.
+
+This gives a precise explanation for the repeated collapse of one-level ideas:
+
+* the parent equation retained the same class;
+* the suffix code retained the same class;
+* peeling lost or changed coordinates but not obstruction order;
+* exact local reconstruction retained one final scalar holonomy.
+
+At an arbitrary tower cut, one does not obtain a smaller zero-target problem. One obtains a comparable legal target problem with a potentially arbitrary full-order target.
+
+Therefore a height induction would need to control **all reachable target classes on all legal tail sublanguages**, not merely exclude zero. That is close to classifying the entire pushforward (\Phi), and is much stronger than the original apparent induction.
+
+---
+
+# 4. What the evidence now says about bridge work
+
+The evidence is strong against several broad classes of row-local closure.
+
+The latest computations found that dominant height-stratified contributions still occupy many distinct dual words, with supports up to (10), although long zero corridors and small seam alphabets remain visible.  Canonical cubes overlap heavily, and neither inverse-multiplicity weighting nor deterministic ownership gives useful absolute-value cancellation in the tested strata.  Proper windows may all agree on one exact amplitude while leaving one primitive full-order global holonomy; ordinal (19{,}468) is the clean example. 
+
+Combined with the earlier theory, the following should now be treated as closed research styles, except where a genuinely new global invariant appears:
+
+* bounded or slowly growing windows;
+* additional unit-equivalent congruences;
+* fixed-depth tower suffixes;
+* (2)-adic or (3)-adic compatibility by itself;
+* seam order or gcd alone;
+* universal defect sign;
+* local cap/parent transforms;
+* ordinary Fourier mixing;
+* absolute-value decomposition over canonical cubes;
+* finite-rank escalation without a scale-uniform reduction.
+
+Packet 11 already records many of these as false or insufficient, including independent congruence stacking, rank-forced descent, arithmetic-to-legality implications, universal rational bounds, and ordinary mixing. 
+
+But this does **not** disprove a global theorem about (\Phi). The legal language is exponentially sparse relative to (G):
+
+[
+\frac{|\mathcal L_{u,z}|}{D}
+============================
+
+2^{-0.050044\ldots n+o(n)}
+]
+
+on the Collatz density.  So zero avoidance is statistically natural. What remains missing is a deterministic reason that the particular target (0) is avoided.
+
+---
+
+# 5. Which route is harder?
+
+There are two different senses of “harder.”
+
+## The tower theorem is logically harder
+
+A tower proof is pointwise. It must defeat every adversarial legal address individually:
+
+[
+\forall e_\bullet\in\mathscr E_{\rm legal},
+\qquad
+\Phi(e_\bullet)\ne0.
+]
+
+It has no averaging resource. One exceptional mask chain defeats the theorem.
+
+## Fourier cancellation is technically more hostile
+
+The Fourier formulation can average over all bridges, but all easy analytic mechanisms have failed:
+
+* uniform mixing is impossible;
+* substantial Fourier energy is forced;
+* the largest coefficients are not confined to one tiny obvious major-arc family;
+* canonical cubes have severe overlap;
+* absolute-value budgets do not close;
+* local seam or window data may be fully coherent while global holonomy remains primitive.
+
+Consequently, a generic major/minor-arc Fourier proof presently has a very low apparent chance. A successful target-cancellation theorem would probably require a hidden exact algebraic structure—something closer to a determinant, sign-reversing resolution, integrable transfer identity, or exact rational-Catalan specialization—not improved estimates of the existing type.
+
+## My choice
+
+Forced to choose the harder route that still has a discernible mechanism, I would attack:
+
+[
+\boxed{\text{tower-side first-hit rigidity}}
+]
+
+but only after replacing “tower residual analysis” by the exact legal mask-chain problem (7).
+
+The residual and carry coordinates themselves are now known to be derived data. The possible new information lies only in the **two-dimensional interlacing geometry of the complete mask chain**.
+
+---
+
+# 6. The one remaining bridge theorem with a credible chance
+
+The natural target is no longer simply
+
+[
+\Phi(e_\bullet)\ne0.
+]
+
+That is just the final claim. The useful theorem must be an inverse or structural theorem:
+
+[
+\boxed{
+\begin{aligned}
+&\Phi(e_\bullet)=0,\qquad
+\Phi(e_{\le h})\ne0\quad(h<H),\
+&\text{no proper neutral subfilter or lower terminal component}
+\end{aligned}
+}
+]
+
+should imply that the mask chain has a rigid exceptional form, such as:
+
+[
+\boxed{
+\begin{cases}
+\text{a repeated/proper-power region},\
+\text{a bounded-complexity active seam},\
+\text{a scale-recurrent residual-wall pattern},\
+\text{or another explicitly classifiable address.}
+\end{cases}}
+\tag{11}
+]
+
+Then one attacks only that exceptional family by Diophantine or exact finite-state methods.
+
+This is essentially the structured-exception interface already isolated in Packet 11:
+
+[
+\text{near overlap or large coefficient}
+\Longrightarrow
+\text{reduction or typed irreducible resonance}.
+]
+
+No such theorem is currently proved. 
+
+---
+
+# 7. The best available global resource: the space–scale boundary budget
+
+There is one exact resource that has not yet been fully combined with the tower.
+
+For the Knight-ordered superlevel sets (J_h),
+
+[
+\boxed{
+\sum_{h=1}^H|\partial_zJ_h|
+===========================
+
+2\operatorname{rise}(L)
+\le2z.
+}
+\tag{12}
+]
+
+
+
+Thus the complete (u\times H) space–scale mask diagram has only (O(z)) genuine horizontal boundary events, even though its area can be (uH).
+
+This suggests the only tower mechanism I presently regard as credible:
+
+> **Space–scale wall theorem.**
+> In a nontrivial first-hit terminal tower, either residual/seam activity must consume more distinct mask-boundary events than the budget (12) permits, or substantial activity must recur through the same space–scale region; sufficiently recurrent activity then yields a proper closed sub-tower, repeated block, or persistent nonzero holonomy.
+
+This is not yet a theorem. But it has the right characteristics:
+
+* it genuinely uses all levels;
+* it is not reducible to one cokernel equation;
+* it exploits legality rather than merely transfer algebra;
+* it has an exact finite global budget;
+* and it is adversarial: recurrence is treated as the hardest alternative rather than assumed away.
+
+## The naive version is insufficient
+
+One new wall per level gives only
+
+[
+H\le z,
+]
+
+which is already compatible with the known coarea bounds. A useful theorem must force either:
+
+[
+\text{more than one independent boundary charge per scale},
+]
+
+or
+
+[
+\text{a repeated active pattern that can be algebraically extracted}.
+]
+
+Similarly, a per-level residual-support lower bound is insufficient unless support can be charged almost injectively to the global boundary budget. Abstract fixed-support seams show that transfer dynamics alone cannot provide such an injection.
+
+So the exact hard lemma is not “residuals are large.” It is:
+
+[
+\boxed{
+\text{residual activity at different scales cannot recycle the same
+legal boundaries indefinitely without producing a reduction.}
+}
+\tag{13}
+]
+
+That is where I would push next.
+
+---
+
+# 8. A strict stopping rule
+
+I would not leave the bridge program open indefinitely.
+
+Retain it only for the following global question:
+
+[
+\boxed{
+\text{Can space–scale residual activity be charged to the finite
+superlevel-boundary budget, with recurrence forcing reduction?}
+}
+]
+
+Close bridge-based closure work if either of these occurs:
+
+1. An asymptotic legal nested pseudotower is constructed in which a full-order residual pattern recycles through (O(z)) boundary events, satisfies every local and multiscale condition, and has no extractable proper component.
+
+2. The scale–space wall equations are shown to be another canonical lift of the endpoint class, with no independent positivity, order, or recurrence constraint beyond (\Phi(e_\bullet)).
+
+At that point, the evidence would support moving outside fixed-row bridge geometry—to cross-row Diophantine structure, descent-quotient dynamics, or another framework that couples different rows or trajectories rather than solving one weighted legal-language target problem at a time.
+
+---
+
+## Bottom line
+
+My present assessment is:
+
+[
+\boxed{
+\begin{array}{l}
+\textbf{Do not close the binary-row framework yet.}\
+\textbf{Do close local bridge-obstruction exploration.}\
+\textbf{There is one serious bridge program left, not many.}
+\end{array}}
+]
+
+The tower and Fourier routes have converged to a single constrained zero-fiber problem. The harder direct theorem is tower nonintersection, but the tower residuals themselves add no independent information. The one remaining chance is a global **space–scale rigidity/inverse theorem** using the small total boundary budget and forcing recurrent residual activity to become reducible.
+
+That is difficult enough to be commensurate with the problem, but precise enough that it can be decisively proved, falsified, or retired.
