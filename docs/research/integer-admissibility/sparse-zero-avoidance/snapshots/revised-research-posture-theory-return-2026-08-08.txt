@@ -1,0 +1,1032 @@
+## Revised research posture
+
+The evidence now supports a fairly firm methodological conclusion:
+
+> The positive-cycle problem should be treated as **exact zero-avoidance in an exponentially sparse, globally quantized language**, not as a system likely to yield to monotonicity, generic ordering, local recurrence, or ordinary mixing.
+
+That does not establish analytic impossibility. It does establish meaningful barriers to broad proof classes. The corrected APS file remains the authoritative data boundary: the legal ((17,10)) unit seam is real, while an unbounded coupled seam family and the ((29,17)) disposition remain open.  
+
+I would now pursue two primary lines:
+
+[
+\boxed{\text{sparse global Fourier/circle analysis}}
+]
+
+and
+
+[
+\boxed{\text{residual-tower exact-overlap/first-hit analysis}.}
+]
+
+A third line—critical seam and (S)-unit classification—should serve as the exceptional-set analysis connecting them.
+
+---
+
+# 1. A rigorous sparse-state barrier
+
+There is a useful exact calculation that clarifies why ordinary probabilistic mixing intuition cannot directly become a proof.
+
+The rank enumeration gives
+
+[
+N_\delta(u,z)
+=============
+
+\frac1u
+\binom u\delta
+\binom{z-1}{\delta-1}.
+]
+
+Summing over (\delta) by Vandermonde yields the total number of normalized legal bridges:
+
+[
+\boxed{
+N_{u,z}
+=======
+
+\frac1n\binom n u.
+}
+\tag{1}
+]
+
+The rank formula and its linear typical scale are part of the established semimodule enumeration. 
+
+Put
+
+[
+p=\frac un.
+]
+
+Stirling gives
+
+[
+\log_2N_{u,z}
+=============
+
+nH_2(p)+O(\log n),
+]
+
+where (H_2) is binary entropy. At the Collatz slope,
+
+[
+p\longrightarrow\frac1{\log_2 3}
+\approx0.63092975,
+]
+
+and
+
+[
+H_2(p)
+\approx0.94995553.
+]
+
+On the currently available Diophantine scale for hard rows,
+
+[
+\log_2D=n-O(\log n).
+]
+
+The packet’s zero-gap estimate supplies the relevant polynomial rather than exponentially small determinant-gap control.  Consequently,
+
+[
+\boxed{
+\frac{N_{u,z}}D
+===============
+
+2^{-c_\ast n+O(\log n)},
+\qquad
+c_\ast
+======
+
+1-H_2!\left(\frac1{\log_2 3}\right)
+\approx0.05004447.
+}
+\tag{2}
+]
+
+The legal state space is exponentially smaller than the ambient obstruction group.
+
+## Consequences
+
+There is no pigeonhole pressure toward a cycle. A random map from the legal family into (\mathbb Z/D\mathbb Z) would normally omit zero.
+
+But that same sparsity makes ordinary equidistribution mathematically impossible.
+
+Let (\mu) be the uniform probability measure on the multiset of legal obstruction residues, and let (U_D) be uniform measure on (\mathbb Z/D\mathbb Z). Since (\mu) has support of size at most (N=N_{u,z}),
+
+[
+\boxed{
+|\mu-U_D|_{\mathrm{TV}}
+\ge
+1-\frac ND.
+}
+\tag{3}
+]
+
+Thus the legal residue distribution becomes almost maximally far from uniform in total variation.
+
+For the normalized Fourier transform
+
+[
+\widehat\mu(k)
+==============
+
+\sum_{x\bmod D}
+\mu(x)e^{2\pi ikx/D},
+]
+
+Parseval gives
+
+[
+\sum_{k\bmod D}|\widehat\mu(k)|^2
+=================================
+
+D\sum_x\mu(x)^2
+\ge
+\frac DN.
+]
+
+Therefore
+
+[
+\boxed{
+\sum_{k\ne0}|\widehat\mu(k)|^2
+\ge
+\frac DN-1
+==========
+
+2^{c_\ast n-O(\log n)}.
+}
+\tag{4}
+]
+
+So a proof cannot show that all nontrivial Fourier coefficients are small. The sparse support forces substantial Fourier concentration somewhere.
+
+This is a rigorous barrier to a simplistic “the residues mix uniformly” approach.
+
+The correct global goal is much narrower:
+
+> Prove sufficiently precise cancellation at the **single forbidden target residue**, despite a necessarily large and structured Fourier spectrum.
+
+That is a sparse circle-method problem, not an expander-mixing problem.
+
+---
+
+# 2. The exact global Fourier formulation
+
+Let
+
+[
+\chi(L)\in\mathbb Z/D\mathbb Z
+]
+
+be any of the equivalent full obstruction characters of a legal bridge. On coprime rows, the bridge character, Brox source, Knight evaluation, and flat-core evaluation represent the same cyclic class. 
+
+Let (r_\star) denote the target class corresponding to closure in the chosen affine loss normalization. Define
+
+[
+Z_{u,z}(k)
+:=
+\sum_{L\in\operatorname{Legal}(a)}
+e^{2\pi ik\chi(L)/D}.
+\tag{5}
+]
+
+The number of legal bridges hitting the target is exactly
+
+[
+\boxed{
+N_\star
+=======
+
+\frac1D
+\sum_{k=0}^{D-1}
+e^{-2\pi ikr_\star/D}
+Z_{u,z}(k).
+}
+\tag{6}
+]
+
+This is not yet useful by itself. The challenge is to exploit the legal path structure in (Z(k)).
+
+The local loss formulation makes this possible. The rooted loss is a sum of phase-local terms,
+
+[
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L)
+=========================================
+
+\sum_t
+\omega_t\left(1-2^{-L_t}\right),
+]
+
+with explicit (2)-(3) weights (\omega_t).  Thus (Z(k)) has an exact dynamic-programming or transfer-matrix representation over bridge heights. Schematically,
+
+[
+Z(k)
+====
+
+\bigl(
+T_0(k)T_1(k)\cdots T_{u-1}(k)
+\bigr)_{0,0},
+\tag{7}
+]
+
+where the entries of (T_t(k)) enforce
+
+[
+L_{t+1}\le L_t+a_t
+]
+
+and carry the phase
+
+[
+\exp\left(
+\frac{2\pi ik}{D}
+\omega_t(1-2^{-L_t})
+\right).
+]
+
+The matrices have dimension (O(z)), not (D).
+
+This is the appropriate global analytic object.
+
+---
+
+# 3. First hard push: a sparse major/minor-arc program
+
+The promising Fourier route is not to bound every (Z(k)) uniformly. It is to prove:
+
+1. generic frequencies cancel strongly because many legal choices have incoherent phases;
+2. frequencies that fail to cancel must satisfy short (2)-(3) resonance conditions;
+3. those exceptional resonances form the same critical seam language already appearing in the APS work.
+
+## 3.1 Exact Boolean-cube cancellation lemma
+
+Suppose a legal subfamily contains (m) independently toggleable cells with obstruction weights
+
+[
+w_1,\ldots,w_m\pmod D.
+]
+
+That is, for a base legal ideal (I_0), every
+
+[
+I_\sigma
+========
+
+I_0\cup{c_j:\sigma_j=1},
+\qquad
+\sigma\in{0,1}^m,
+]
+
+is legal. Legal covers change the flat semimodule numerator by one explicit monomial token. 
+
+The Fourier sum over this cube factors exactly:
+
+[
+\begin{aligned}
+Z_{\mathrm{cube}}(k)
+&=
+e^{2\pi ik\chi(I_0)/D}
+\prod_{j=1}^m
+\left(
+1+e^{2\pi ikw_j/D}
+\right).
+\end{aligned}
+]
+
+Hence
+
+[
+\boxed{
+|Z_{\mathrm{cube}}(k)|
+======================
+
+2^m
+\prod_{j=1}^m
+\left|
+\cos\left(\pi\frac{kw_j}{D}\right)
+\right|.
+}
+\tag{8}
+]
+
+With (|x|) denoting distance to the nearest integer,
+
+[
+\boxed{
+|Z_{\mathrm{cube}}(k)|
+\le
+2^m
+\exp\left(
+-c\sum_{j=1}^m
+\left|
+\frac{kw_j}{D}
+\right|^2
+\right)
+}
+\tag{9}
+]
+
+for an absolute (c>0).
+
+This gives a real analytic minor-arc mechanism. A frequency contributes almost its trivial magnitude only when most toggle weights satisfy
+
+[
+\left|
+\frac{kw_j}{D}
+\right|
+\ll1.
+]
+
+## 3.2 The required inverse theorem
+
+The hard theorem is then:
+
+> **Major-arc inverse theorem.**
+> If one Fourier frequency is simultaneously resonant with a sufficiently large legal family of (2^A3^B) cell weights, then those weights contain a short ordered (S)-unit relation, chord relation, or primitive seam of span (O(\log n)).
+
+This is plausible because if two weights are resonant,
+
+[
+kw_i\equiv r_i\pmod D,
+\qquad
+kw_j\equiv r_j\pmod D,
+]
+
+with (r_i,r_j) small, then
+
+[
+r_jw_i-r_iw_j\equiv0\pmod D.
+]
+
+Since
+
+[
+\frac{w_i}{w_j}
+===============
+
+2^A3^B,
+]
+
+one obtains a bounded-coefficient relation among powers of (2) and (3). With several resonant weights, these relations should organize into precisely the short seam and chord structures already seen computationally.
+
+This is not expected to collapse to one template. The latest seam spectrum—many full-order seams and (42) distinct unit-charge seam words—is evidence that the major-arc language is nontrivial. The theorem should classify a family or grammar, not seek one miracle word.
+
+## 3.3 The realistic target
+
+The Fourier proof architecture would be:
+
+[
+\boxed{
+\begin{aligned}
+\text{minor arcs}
+&\Longrightarrow
+\text{oscillatory cancellation};\
+\text{major arcs}
+&\Longrightarrow
+\text{critical }O(\log n)\text{ seam/S-unit structure};\
+\text{critical structures}
+&\Longrightarrow
+\text{residual-tower or direct nonvanishing analysis}.
+\end{aligned}
+}
+\tag{10}
+]
+
+This is a hard but coherent analytic program. It accepts that the spectrum is necessarily concentrated and asks whether all concentration can be explained by a controllable structured exceptional set.
+
+---
+
+# 4. Second hard push: the residual tower as an exact-overlap system
+
+The residual tower remains viable precisely because it does not assume monotonicity or local order.
+
+Let
+
+[
+L^{[h]}_t=\min{L_t,h},
+\qquad
+e^{[h]}*t=\mathbf1*{{L_t\ge h}},
+]
+
+and let
+
+[
+q^{[h]}
+]
+
+be the canonical nearest-lattice residual of the height-(h) truncation. Let
+
+[
+m^{[h]}
+=======
+
+\operatorname{nint}\left(
+\mathsf A^{-1}v^{[h]}
+\right).
+]
+
+Since
+
+[
+v^{[h]}
+=======
+
+2v^{[h-1]}-e^{[h]},
+]
+
+define
+
+[
+s^{[h]}
+:=
+2m^{[h-1]}-m^{[h]}.
+]
+
+Then the residuals obey the exact recurrence
+
+[
+\boxed{
+q^{[h]}
+=======
+
+e^{[h]}
++
+2q^{[h-1]}
+----------
+
+\mathsf A s^{[h]}.
+}
+\tag{11}
+]
+
+Let
+
+[
+\xi^{[h]}
+=========
+
+\mathsf A^{-1}q^{[h]}
+\in
+\left(-\frac12,\frac12\right)^u,
+]
+
+and
+
+[
+\alpha^{[h]}
+============
+
+\mathsf A^{-1}e^{[h]}.
+]
+
+Then
+
+[
+\boxed{
+\xi^{[h]}
+=========
+
+\operatorname{cent}
+\left(
+2\xi^{[h-1]}+\alpha^{[h]}
+\right).
+}
+\tag{12}
+]
+
+A height-minimal exact cycle would be a first hit:
+
+[
+q^{[h]}\ne0
+\quad(h<H),
+\qquad
+q^{[H]}=0.
+\tag{13}
+]
+
+## 4.1 Backward contraction
+
+For an integer branch vector (s^{[h]}),
+
+[
+\xi^{[h-1]}
+===========
+
+\frac{
+\xi^{[h]}-\alpha^{[h]}+s^{[h]}
+}{2}.
+\tag{14}
+]
+
+Thus the tower, run backward from zero, is a graph-directed iterated-function system with contraction ratio (1/2).
+
+Iterating from (\xi^{[H]}=0) gives
+
+[
+\boxed{
+\xi^{[0]}
+=========
+
+\sum_{h=1}^{H}
+2^{-h}
+\left(
+s^{[h]}-\alpha^{[h]}
+\right),
+}
+\tag{15}
+]
+
+with the masks nested:
+
+[
+e^{[H]}
+\le
+e^{[H-1]}
+\le\cdots\le
+e^{[1]}.
+]
+
+The exact-cycle problem is therefore an exact-overlap question:
+
+> Does the fixed bottom canonical error (\xi^{[0]}) belong to the graph-directed fractal set generated by legal nested masks and their canonical rounding branches?
+
+Generic entropy or dimension estimates will not answer exact membership. An exact-overlap theorem is needed. That is consistent with the random-like behavior observed in adjacency and seam data.
+
+---
+
+# 5. A multiscale suffix identity
+
+The tower also provides a useful exact family of lattice conditions.
+
+If (q^{[H]}=0), then for every (1\le k\le H),
+
+[
+\boxed{
+2^kq^{[H-k]}
++
+\sum_{j=0}^{k-1}
+2^j e^{[H-j]}
+=============
+
+\mathsf A S_k,
+}
+\tag{16}
+]
+
+where
+
+[
+S_k
+===
+
+\sum_{j=0}^{k-1}
+2^j s^{[H-j]}.
+]
+
+Let
+
+[
+d_t=H-L_t
+]
+
+be the depth of phase (t). Because the masks are nested,
+
+[
+e^{[H-j]}_t=1
+\iff
+j\ge d_t.
+]
+
+Therefore the mask digit sum is not arbitrary:
+
+[
+\boxed{
+\sum_{j=0}^{k-1}2^je^{[H-j]}_t
+==============================
+
+\begin{cases}
+0,&d_t\ge k,[1mm]
+2^k-2^{d_t},&d_t<k.
+\end{cases}
+}
+\tag{17}
+]
+
+Define this vector as (E_k(d)). Then
+
+[
+\boxed{
+2^kq^{[H-k]}+E_k(d)=\mathsf A S_k.
+}
+\tag{18}
+]
+
+Modulo (2^k),
+
+[
+\boxed{
+\mathsf A S_k
+\equiv
+E_k(d)
+\pmod{2^k}.
+}
+\tag{19}
+]
+
+Since
+
+[
+\det\mathsf A=\pm D
+]
+
+is odd, (\mathsf A) is invertible modulo (2^k). Hence
+
+[
+\boxed{
+S_k
+\equiv
+\mathsf A^{-1}E_k(d)
+\pmod{2^k}.
+}
+\tag{20}
+]
+
+So a hypothetical first hit must satisfy, simultaneously at every scale:
+
+1. a unique (2)-adic suffix code;
+2. the real centered-cell constraints from (12);
+3. the compatibility recurrence
+   [
+   S_{k+1}=S_k+2^ks^{[H-k]};
+   ]
+4. the dual ternary and proper-window restrictions;
+5. bridge legality and nested top masks.
+
+This gives a precise theorem interface.
+
+## Adelic tower transversality
+
+> For every nontrivial legal depth path (d), the unique multiscale (2)-adic suffix classes (20), the real canonical rounding boxes, and the dual ternary window classes cannot be simultaneously compatible through the final level.
+
+This is not a monotonic invariant. It is a multiscale nonintersection theorem. It can allow near-perfect random-like behavior at every individual scale while ruling out one exact infinite compatibility pattern.
+
+That is the kind of invariant still compatible with the evidence.
+
+---
+
+# 6. Third push: classify exact-overlap major arcs, not all seams
+
+A blind classification of all seam words is likely to expand indefinitely. A more disciplined role for seam computation is as an inverse theorem for exceptional Fourier or tower behavior.
+
+Suppose two tower cylinders or two decoder states agree to unusually high precision. Their difference has the form
+
+[
+\sum_j c_j2^{A_j}3^{B_j},
+\qquad
+c_j\in[-C,C]\cap\mathbb Z.
+\tag{21}
+]
+
+An exact overlap gives an (S)-unit equation
+
+[
+\boxed{
+\sum_j c_j2^{A_j}3^{B_j}=0
+}
+\tag{22}
+]
+
+or, at a primitive gluing seam,
+
+[
+\boxed{
+\sum_j c_j2^{A_j}3^{B_j}=\pm h,
+\qquad
+\gcd(h,D)=1.
+}
+\tag{23}
+]
+
+For fixed support size, classical (S)-unit rigidity suggests only finitely many nondegenerate patterns after removing zero subsums. But the difficult regime allows support and active span to grow like (O(\log n)), so fixed-rank theory alone will not close it.
+
+The realistic theorem is therefore:
+
+> **Critical-overlap inverse theorem.**
+> Every near-exact decoder overlap or large Fourier major arc either contains a proper zero subsum/reduction, or contracts to an irreducible (S)-unit seam of active span (O(\log n)).
+
+This would prove that all genuinely difficult configurations lie in a sublinear exceptional language.
+
+It would not exclude that language. That final exceptional band would then be handed to residual-tower transversality.
+
+---
+
+# 7. The resulting two-tier proof architecture
+
+The strongest plausible general architecture is now:
+
+[
+\boxed{
+\begin{array}{c}
+\textbf{Generic legal states}\
+\Downarrow\
+\text{sparse Fourier minor-arc cancellation}[2mm]
+\textbf{Structured exceptional states}\
+\Downarrow\
+\text{critical }O(\log n)\text{ seam or exact-overlap language}[2mm]
+\textbf{Final hard band}\
+\Downarrow\
+\text{residual-tower adelic transversality}.
+\end{array}
+}
+\tag{24}
+]
+
+This does not expect one coordinate system to simplify everything. It uses different tools for the random-like bulk and for the structured exceptions.
+
+It also gives a meaningful sense in which the present framework may be saturated:
+
+* local/order-based methods do not control the generic bulk;
+* pure probabilistic mixing cannot work because the image is sparse;
+* short-seam classification cannot handle the whole bulk;
+* tower analysis alone may be overwhelmed by exponentially many random-like branches.
+
+The two-tier division is therefore not optional bookkeeping. It may reflect the actual mathematical structure.
+
+---
+
+# 8. What would count as a genuine intractability result?
+
+An absolute theorem that “analytic closure is impossible” is not available and would be far stronger than the evidence.
+
+A defensible method-barrier theorem would have the following form.
+
+Assume an unbounded family of legal bridges has:
+
+[
+|\operatorname{supp}\Delta q|=o(u),
+]
+
+primitive global charge,
+
+positive exact repair on every fixed window,
+
+top atomicity,
+
+and residual towers whose every proper suffix remains canonically compatible.
+
+Then no proof using only:
+
+* finitely many additive characters;
+* uniform residue mixing;
+* bounded-radius local observables;
+* positive mismatch density;
+* fixed-rank carries;
+* monotone one-cell descent;
+* or proper-window integrality alone
+
+can exclude that family.
+
+Several parts of this barrier are already unconditional:
+
+1. all additive obstruction characters factor through one cyclic torsion coordinate; 
+2. ordinary uniform mixing is impossible by (3)–(4);
+3. proper open paths carry no independent (D)-torsion; the cyclic factor appears only when the closing seam is restored. 
+4. sufficiently large proper windows localize a candidate but do not exclude it. 
+
+The existence of the full unbounded adversarial family remains open. The finite seams and adjacency avalanches show that its local ingredients are possible, not that they scale indefinitely.
+
+---
+
+# 9. Computations that would produce real state-space understanding
+
+I would stop broad searches for another low-rank collapse. Four computations now have clear theoretical decision value.
+
+## 9.1 Exact residue occupancy and collision geometry
+
+For every completed manageable row, compute the direct parent obstruction residue
+
+[
+\chi(L)\pmod D
+]
+
+for every legal bridge and construct the multiplicity histogram
+
+[
+M(r)
+====
+
+#{L:\chi(L)=r}.
+]
+
+Record:
+
+[
+\sum_r\binom{M(r)}2,
+\qquad
+\sum_r\binom{M(r)}3,
+\qquad
+\max_rM(r),
+\qquad
+#{r:M(r)>0}.
+]
+
+Under a sparse random occupancy model with
+
+[
+N=|\operatorname{Legal}(a)|,
+\qquad
+\lambda=\frac ND,
+]
+
+the baselines are
+
+[
+\mathbb E[\text{collision pairs}]
+=================================
+
+\frac{\binom N2}{D},
+]
+
+[
+\mathbb E[\text{collision triples}]
+===================================
+
+\frac{\binom N3}{D^2}.
+]
+
+The important part is structural classification of equal-residue pairs:
+
+* Are the two bridges comparable?
+* Does their difference give a legal neutral filter?
+* Is the collision carried by a short seam?
+* Is it a global noncomparable cancellation?
+
+If collisions are approximately Poisson and overwhelmingly noncomparable, that is strong evidence for a random sparse coding model and against generic carry extraction.
+
+If they concentrate in a small number of structural families, those families may reveal a real invariant.
+
+For ((n,u,z)=(46,29,17)), the rational-Catalan count (1) is
+
+[
+\frac1{46}\binom{46}{29}
+========================
+
+38{,}036{,}848{,}410.
+]
+
+A full direct census is therefore not a small extension of the (u=17) work. Use meet-in-the-middle, sparse transfer polynomials, or moment computations rather than a naive parent enumeration.
+
+## 9.2 Twisted transfer and major-arc scan
+
+Using the local loss transfer matrices (T_t(k)), compute (Z(k)) for:
+
+* all frequencies on the smallest rows;
+* a large stratified sample on larger rows;
+* frequencies associated with small chord determinants;
+* frequencies associated with observed primitive seam charges;
+* each prime-power factor class of (D).
+
+For each (k), record
+
+[
+\frac{|Z(k)|}{\sqrt N},
+]
+
+its phase, and a local resonance score such as
+
+[
+R_k(\tau)
+=========
+
+#\left{
+w:
+\left|
+\frac{kw}{D}
+\right|\le\tau
+\right}
+]
+
+over independent legal toggle weights.
+
+The decisive question is:
+
+[
+\boxed{
+\text{Does every large Fourier outlier admit a short }2\text{-}3
+\text{ resonance certificate?}
+}
+]
+
+If yes, the major-arc inverse theorem is plausible.
+
+If no, the exceptional spectrum is broader than the seam language and the Fourier route needs a more global major-arc theory.
+
+## 9.3 Residual-tower survivor entropy
+
+For all complete small rows, compute every truncation tower
+
+[
+q^{[0]},q^{[1]},\ldots,q^{[H]}.
+]
+
+At each suffix depth (k), count survivors under the following progressively stronger conditions:
+
+1. the (2)-adic suffix congruence (20);
+2. the real canonical rounding box;
+3. the dual ternary/proper-window constraints;
+4. nested-mask legality;
+5. complete canonical residual compatibility.
+
+Measure the logarithmic survivor counts
+
+[
+\frac1u\log #\mathcal S_k
+]
+
+and conditional min-entropies between levels.
+
+This has a clear interpretation:
+
+* rapid uniform attrition suggests a multiscale transversality theorem;
+* a thick survivor set until the final level suggests the tower is another random-like coding system and will require global spectral treatment;
+* sudden attrition at one particular gate identifies the missing theorem.
+
+Also record exact and near overlaps between distinct tower cylinders. Near overlaps should be passed to the seam/(S)-unit analyzer.
+
+## 9.4 Independent-toggle dimension
+
+For each legal ideal or for a canonical decomposition of the legal lattice, find the largest Boolean cube of independently toggleable cells.
+
+Measure its dimension (m) relative to (u) and (n).
+
+This tests whether the elementary cancellation lemma (8) has enough entropy to support the minor-arc program.
+
+* If typical or strategically chosen cubes have (m=\Theta(n)), strong minor-arc cancellation is plausible.
+* If every cube has (m=O(\log n)), the legal dependencies are too strong and a simple product-cosine argument cannot control the bulk.
+
+For the same cubes, calculate resonance profiles for the Fourier outliers from the previous computation.
+
+---
+
+# 10. Computations to deprioritize
+
+I would not prioritize:
+
+* more broad random minimax searches;
+* further one-cell jump-support histograms without wall-crossing or Fourier interpretation;
+* exhaustive enumeration of all bounded seam words;
+* additional independent resultant gates;
+* more support, rank, or coarea lower bounds;
+* isolated SMT template runs whose `UNKNOWN` result cannot be localized to a mathematical gate.
+
+A larger-row computation is worthwhile only when it simultaneously tests one of the global theories above—for example, a transfer-spectrum calculation together with tower-survivor statistics—not merely whether one more seam template happens to occur.
+
+---
+
+# 11. Recommended priority
+
+The next theoretical round should proceed in this order:
+
+### First: prove the sparse-Fourier barrier and build the exact twisted transfer operator
+
+The barrier equations (1)–(4) should be promoted. They prevent a mistaken equidistribution strategy and establish the correct analytic scale.
+
+### Second: prove and promote the tower suffix identity
+
+Equations (16)–(20) give a precise multiscale first-hit object. They convert “residual tower might help” into a concrete intersection problem among (2)-adic cylinders, real rounding boxes, and ternary windows.
+
+### Third: run the residue-occupancy and twisted-spectrum probes on completed rows
+
+These determine whether the legal residue language is genuinely close to a sparse random map and whether its Fourier outliers are seam-controlled.
+
+### Fourth: analyze only the exceptional outliers with (S)-unit and residual-tower tools
+
+This prevents seam theory from becoming another unbounded catalogue disconnected from closure.
+
+---
+
+## Final synthesis
+
+The most realistic current view is:
+
+[
+\boxed{
+\text{Collatz row closure is a deterministic sparse zero-avoidance problem.}
+}
+]
+
+The legal image is too sparse for ordinary mixing, too globally quantized for local order, and too rugged for a naive descent potential. A successful invariant, if one exists, is likely to appear as one of:
+
+[
+\boxed{
+\begin{aligned}
+&\text{a target-specific spectral cancellation identity};\
+&\text{an arithmetic exact-overlap theorem for the residual IFS};\
+&\text{an adelic multiscale incompatibility across the residual tower}.
+\end{aligned}
+}
+]
+
+Those mechanisms can behave randomly on nearly every visible local statistic while still forbidding the single exact event (q^{[H]}=0). That is the level of complexity the evidence now supports.

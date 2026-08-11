@@ -1,0 +1,1273 @@
+## Assessment
+
+Packet 11 identifies the correct boundary: the legal obstruction image is exponentially sparse relative to (\mathbb Z/D\mathbb Z), so ordinary mixing is impossible, while exact target cancellation and simultaneous residual-tower compatibility remain open.  
+
+The completed SZA round sharpens this considerably. The next viable theorem is not
+
+[
+\text{all nontrivial Fourier coefficients are small},
+]
+
+but an **inverse rigidity theorem** of the form
+
+[
+\text{large or target-coherent Fourier contribution}
+\Longrightarrow
+\text{short ordered (2)-(3) seam}
+\Longrightarrow
+\text{nonzero global holonomy}.
+]
+
+I do not yet see a complete all-row proof. I do see several exact deductions that substantially reorganize the problem and produce a stronger all-row reduction.
+
+---
+
+# 1. What the completed computation is actually saying
+
+### 1.1 Magnitude-only Fourier control is the wrong target
+
+The dominant coefficients are strongly associated with low toggle energy, but the spectral mass remains broad. Even the sets capturing (90%) of the (L^2) mass occupy roughly (54%)–(65%) of all frequencies, while the corresponding (L^1) complement budgets are already greater than (1) and grow with the row. Thus a standard “small exceptional major arcs plus absolute-value minor-arc bound” cannot prove target cancellation on these examples. 
+
+The observed low-energy concentration is nevertheless useful. It says that a large coefficient is accompanied by many obstruction charges lying close to the annihilator of the frequency. The right problem is therefore to classify those low-energy frequencies geometrically.
+
+### 1.2 The real tower gate is weak; exact dyadic compatibility is strong
+
+Every tested positive tower passed the real first-hit gate. By contrast, only three terminal residuals were even, none was divisible by (4), and none vanished. The three near-survivors had alternating residuals, nonzero seam charges (-65,25,914), and full cokernel order. 
+
+This strongly favors the interpretation
+
+[
+\text{real separation is not the obstruction;}
+\qquad
+\text{nested exact digit compatibility is}.
+]
+
+It also confirms that full cokernel order is an adversarially natural condition, not a useful exclusion condition by itself.
+
+### 1.3 Proper windows usually close the search, but the hardest object is locally consistent and globally wrong
+
+All (319{,}431) rank-one and rank-two contracted circuits had nonintegral entrance amplitudes. Selected maximal proper windows eliminated all but four held-out objects. Three of those four were subsequently covered by individual proper-window witnesses. The final object has a possible minimum for which **every individual proper window has a nonempty necessary amplitude set**, although the full contracted circuit is nonintegral. Candidate classes from different windows were not intersected.  
+
+That is nearly a model adversarial configuration:
+
+[
+\text{every local chart is nonempty},
+\qquad
+\text{but the charts do not glue globally}.
+]
+
+### 1.4 Rank-three nonvanishing is real, but positivity is not
+
+All (86{,}864) locally admitted rank-three amplitudes had nonzero omitted-edge defect. But (2{,}066) defects were negative, all on the held-out row. Therefore an eventual theorem should seek **nonvanishing or incompatible reconstruction**, not a universal defect sign. 
+
+---
+
+# 2. New exact deductions
+
+The following are direct deductions from the identities in Packet 11 and the proved SZA-R6 connector. They should be treated as promotion candidates pending independent proof audit.
+
+## 2.1 Every legal bridge contains a canonical Boolean cube of dimension (\delta-1)
+
+Let
+
+[
+\mathcal A(L)
+:=
+{t\in{1,\ldots,u-1}:g_{t-1}>0}.
+]
+
+Since
+
+[
+a_{u-1}=1,
+\qquad
+g_{u-1}=1+L_{u-1}>0,
+]
+
+exactly one of the (\delta) positive gaps points to the fixed root (t=0). Hence
+
+[
+\boxed{|\mathcal A(L)|=\delta(L)-1.}
+]
+
+For every (\sigma\in{0,1}^{\mathcal A(L)}), extend (\sigma_0=0) and define
+
+[
+L_t^\sigma=L_t+\sigma_t.
+]
+
+Then
+
+[
+g_t(L^\sigma)
+=============
+
+g_t(L)+\sigma_t-\sigma_{t+1}.
+]
+
+If (\sigma_{t+1}=1), the definition of (\mathcal A(L)) gives (g_t(L)\ge1); otherwise the new gap is at least the old gap. Therefore
+
+[
+\boxed{L^\sigma\in\mathcal L_{u,z}
+\quad\text{for every }\sigma.}
+]
+
+Moreover,
+
+[
+\chi(L^\sigma)
+\equiv
+\chi(L)+
+\sum_{t\in\mathcal A(L)}
+\sigma_t,c_t(L)
+\pmod D,
+]
+
+where
+
+[
+c_t(L)=\omega_t2^{-L_t-1}.
+]
+
+Thus every bridge has the exact local cube sum
+
+[
+\boxed{
+Z_{L,\mathrm{cube}}(k)
+======================
+
+e^{2\pi i k\chi(L)/D}
+\prod_{t\in\mathcal A(L)}
+\left(1+e^{2\pi i kc_t(L)/D}\right).
+}
+]
+
+In particular,
+
+[
+|Z_{L,\mathrm{cube}}(k)|
+========================
+
+2^{\delta-1}
+\prod_{t\in\mathcal A(L)}
+\left|
+\cos!\left(\pi\frac{kc_t(L)}D\right)
+\right|.
+]
+
+This removes the existence issue from SZA-R3 at the local level: the needed cube is present canonically at every bridge. SZA-R3 supplies the corresponding Gaussian cosine bound, while every hypothetical positive cycle has (\delta\ge41), so at least forty independent toggles are always available.  
+
+What remains missing is not the cube itself, but a global partition, bounded-overlap decomposition, or square-function estimate that lets these overlapping local cubes control the full (Z_\chi(k)). Forty toggles are also not asymptotically enough by themselves.
+
+---
+
+## 2.2 Fourier frequencies have canonical bounded residual words
+
+Write
+
+[
+\mathbf w=(\omega_t)_{t=0}^{u-1},
+\qquad
+\omega_t=2^{t+U_t}3^{u-1-t}.
+]
+
+The transfer character identity gives
+
+[
+\boxed{\mathsf A^{T}\mathbf w=D\mathbf e_0.}
+]
+
+For (k\in\mathbb Z/D\mathbb Z), define coordinatewise centered residues
+
+[
+R_t^{(k)}:=\operatorname{cent}_D(k\omega_t),
+\qquad
+x_t^{(k)}:=\frac{R_t^{(k)}}D\in\left(-\frac12,\frac12\right),
+]
+
+and the **dual residual**
+
+[
+\mathbf d^{(k)}:=\mathsf A^T\mathbf x^{(k)}.
+]
+
+Because (\mathsf A^T\mathbf R^{(k)}\equiv0\pmod D),
+
+[
+\boxed{\mathbf d^{(k)}\in\mathbb Z^u.}
+]
+
+More explicitly,
+
+[
+d_t^{(k)}
+=========
+
+2^{a_{t-1}+1}x_{t-1}^{(k)}-3x_t^{(k)}.
+]
+
+Consequently,
+
+[
+a_{t-1}=0
+\Longrightarrow
+d_t^{(k)}\in{-2,-1,0,1,2},
+]
+
+[
+a_{t-1}=1
+\Longrightarrow
+d_t^{(k)}\in{-3,-2,-1,0,1,2,3}.
+]
+
+Furthermore,
+
+[
+\boxed{\mathbf d^{(k)}=0\iff k=0.}
+]
+
+Indeed, (\mathsf A^T\mathbf x=0) implies (\mathbf x=0), and (\omega_0=3^{u-1}) is a unit modulo (D). Thus the (D) Fourier frequencies are in bijection with (D) bounded dual residual words.
+
+This is the precise dual counterpart of the APS nearest-lattice residual
+
+[
+\mathbf q=\mathsf A\boldsymbol\xi,
+\qquad
+\boldsymbol\xi=\mathbf m-\mathsf A^{-1}\mathbf v.
+]
+
+The transfer character and APS residual definitions are in Packet 11.  
+
+### Exact primal–dual phase identity
+
+For any integral source (\mathbf v), let
+
+[
+\boldsymbol\eta=\mathsf A^{-1}\mathbf v,
+\qquad
+\mathbf m=\operatorname{nint}(\boldsymbol\eta),
+\qquad
+\mathbf q=\mathsf A\mathbf m-\mathbf v.
+]
+
+Then
+
+[
+\boxed{
+\frac{k,\operatorname{Char}_{a,0}(\mathbf v)}D
+\equiv
+-\langle\mathbf x^{(k)},\mathbf q\rangle
+\equiv
+-\langle\mathbf d^{(k)},\boldsymbol\xi\rangle
+\pmod1.
+}
+]
+
+The first equality follows from
+
+[
+\operatorname{Char}(\mathbf v)
+==============================
+
+# \mathbf w^T(\mathsf A\mathbf m-\mathbf q)
+
+Dm_0-\mathbf w^T\mathbf q.
+]
+
+The second is adjointness:
+
+[
+\langle\mathbf x,\mathsf A\boldsymbol\xi\rangle
+===============================================
+
+\langle\mathsf A^T\mathbf x,\boldsymbol\xi\rangle.
+]
+
+For a bridge of height (H),
+
+[
+r_*-\chi(L)
+===========
+
+# \sum_t\omega_t2^{-L_t}
+
+2^{-H}\operatorname{Char}(\mathbf v(L)).
+]
+
+If
+
+[
+k_H:=[k2^{-H}]_D,
+]
+
+then the exact target-centered phase is
+
+[
+\boxed{
+e^{2\pi i k(\chi(L)-r_*)/D}
+===========================
+
+e^{2\pi i\langle
+\mathbf x^{(k_H)},\mathbf q^{\mathrm{snap}}(L)
+\rangle}.
+}
+\tag{PD}
+]
+
+Therefore a height-stratified Fourier coefficient is not fundamentally a sum over large residues. It is the Fourier transform of the bounded APS residual language against the bounded dual residual language:
+
+[
+e^{-2\pi i kr_*/D}Z_{\chi,H}(k)
+===============================
+
+\sum_{\operatorname{ht}(L)=H}
+e^{2\pi i
+\langle\mathbf x^{(k2^{-H})},
+\mathbf q^{\mathrm{snap}}(L)\rangle}.
+]
+
+This suggests that the present unstratified spectra are mixing different dual residual words through the factor (2^{-H}). Height stratification is mathematically natural, not merely another data cut.
+
+---
+
+## 2.3 The space–scale transfer field
+
+Define the centered field
+
+[
+X_{t,h}^{(k)}
+:=
+\frac1D\operatorname{cent}_D(k\omega_t2^{-h}).
+]
+
+Modulo (\mathbb Z), it satisfies the exact two-dimensional relations
+
+[
+\boxed{
+X_{t,h-1}^{(k)}
+\equiv2X_{t,h}^{(k)},
+}
+]
+
+[
+\boxed{
+3X_{t+1,h}^{(k)}
+\equiv
+2^{a_t+1}X_{t,h}^{(k)}.
+}
+]
+
+Along the upper boundary of a bridge, (h_t=L_t+1), these combine to give
+
+[
+\boxed{
+3X_{t+1,L_{t+1}+1}^{(k)}
+\equiv
+2^{g_t+1}X_{t,L_t+1}^{(k)}
+\pmod1.
+}
+\tag{SF}
+]
+
+But
+
+[
+X_{t,L_t+1}^{(k)}
+\equiv
+\frac{kc_t(L)}D
+\pmod1.
+]
+
+Thus the phases appearing in the canonical SZA cube themselves form a bounded dual pseudocycle on the **actual odd-gap word** (\mathbf g(L)).
+
+This gives a useful unifying object:
+
+* vertical integer carries are the dyadic tower carries;
+* horizontal integer carries are dual Fourier residuals;
+* sampling along a legal depth path gives the actual toggle phases;
+* long low-energy regions are nearly homogeneous (2)-(3) transfer corridors;
+* the remaining integer carry is a seam or holonomy.
+
+The finite observation that dominant coefficients have low (E(k)) can now be read as: their dual space–scale field is close to flat at a large proportion of legal boundary corners.
+
+---
+
+## 2.4 A local inverse theorem for a coherent cube
+
+Let the positive-gap sites be (\tau_i), and use the addable anchors
+
+[
+p_i=\tau_i+1.
+]
+
+Between consecutive anchors, write the corresponding exponents as
+
+[
+A_i=2^{d_i+h_{i+1}},
+\qquad
+B_i=3^{d_i}.
+]
+
+For
+
+[
+\theta_i
+========
+
+X_{p_i,L_{p_i}+1}^{(k)},
+]
+
+centering gives an integer dual carry
+
+[
+\boxed{
+e_i=A_i\theta_i-B_i\theta_{i+1}\in\mathbb Z.
+}
+]
+
+Fix (T\ge1), and put
+
+[
+\tau_T:=\frac1{2(2^T+3^T)}.
+]
+
+On any arc with
+
+[
+d_i+h_{i+1}\le T,
+\qquad
+d_i\le T,
+]
+
+if both endpoint phases have magnitude below (\tau_T), then
+
+[
+|e_i|
+<
+A_i\tau_T+B_i\tau_T
+\le\frac12,
+]
+
+and therefore
+
+[
+\boxed{e_i=0.}
+]
+
+Consequently, if one canonical cube has
+
+[
+|Z_{L,\mathrm{cube}}(k)|
+\ge
+2^{\delta-1}e^{-\Lambda},
+]
+
+SZA-R3 implies that only (O(\Lambda/\tau_T^2)) anchors can have magnitude at least (\tau_T). Since at most (n/T) arcs have (d_i+h_{i+1}>T), all nonzero dual carries are confined to
+
+[
+\boxed{
+|\operatorname{supp}\mathbf e|
+\le
+\frac nT
++
+O!\left(\frac{\Lambda}{\tau_T^2}\right)
++
+O(1).
+}
+\tag{LI}
+]
+
+This is already a rigorous local inverse theorem:
+
+[
+\text{large cube coefficient}
+\Longrightarrow
+\text{sparse ordered dual seam}.
+]
+
+The missing global theorem is now sharply identifiable: obtain a disjoint or bounded-overlap cube decomposition, or an equivalent square-function estimate, so that a large full (Z_\chi(k)) forces at least one large coherent canonical cube.
+
+That is a substantially narrower combinatorial problem than “find enough legal toggles.”
+
+---
+
+## 2.5 Primal–dual Wronskian identity
+
+The primal and dual residual equations are
+
+[
+q_t
+===
+
+2^{a_t+1}\xi_{t+1}-3\xi_t,
+]
+
+[
+d_{t+1}
+=======
+
+2^{a_t+1}x_t-3x_{t+1}.
+]
+
+They satisfy the pointwise identity
+
+[
+\boxed{
+x_tq_t-\xi_{t+1}d_{t+1}
+=======================
+
+3(x_{t+1}\xi_{t+1}-x_t\xi_t).
+}
+\tag{W}
+]
+
+Summing cyclically gives the earlier phase pairing
+
+[
+\boxed{\langle\mathbf x,\mathbf q\rangle
+========================================
+
+\langle\mathbf d,\boldsymbol\xi\rangle.}
+]
+
+More importantly, on any interval where
+
+[
+q_t=0,
+\qquad
+d_{t+1}=0,
+]
+
+the product
+
+[
+\boxed{x_t\xi_t=\text{constant}.}
+]
+
+Thus Fourier phase can only change at primal or dual walls. This produces the exact major/minor alternative that seems needed:
+
+* a dense primal or dual wall set should create phase entropy;
+* if both are sparse, the phase localizes to finitely many seams and can be analyzed arithmetically.
+
+This is the most natural connector I see between SZA and APS.
+
+---
+
+## 2.6 Dual zero corridors have the same seam-order law as APS corridors
+
+Suppose (\mathbf d^{(k)}) vanishes on a cyclic interval (I=[p,q)) of temporal length (\ell), and put
+
+[
+N_I=\sum_{t\in I}(a_t+1).
+]
+
+Then
+
+[
+2^{N_I}R_p^{(k)}
+================
+
+3^\ell R_q^{(k)}.
+]
+
+Hence there is a unique integer (h_I^\vee) such that
+
+[
+\boxed{
+R_p^{(k)}=3^\ell h_I^\vee,
+\qquad
+R_q^{(k)}=2^{N_I}h_I^\vee.
+}
+\tag{DS}
+]
+
+Because every (\omega_t) is a unit modulo (D),
+
+[
+\boxed{
+\operatorname{ord}_{\mathbb Z/D\mathbb Z}(k)
+============================================
+
+\frac{D}{\gcd(D,h_I^\vee)}.
+}
+]
+
+In particular,
+
+[
+|h_I^\vee|=1
+\Longrightarrow
+k\text{ has full additive order }D.
+]
+
+This is the exact dual analogue of APS-R23’s parent seam-order law. Full order therefore means only that the dual or primal seam is primitive; it does not mean the seam vanishes. Packet 11 already shows the same limitation for the APS parent mismatch. 
+
+Let (S=I^c), with counts (N_S=n-N_I) and (\ell_S=u-\ell). Centering gives
+
+[
+|R_p|,|R_q|<\frac D2,
+]
+
+and therefore
+
+[
+\boxed{
+|h_I^\vee|
+<
+\frac12
+\min\left{
+2^{N_S}(1-2^{-\varepsilon}),
+;
+3^{\ell_S}(2^\varepsilon-1)
+\right}.
+}
+\tag{DSB}
+]
+
+For a nonzero seam,
+
+[
+N_S>
+\log_2(2|h_I^\vee|)
+-------------------
+
+\log_2(1-2^{-\varepsilon}),
+]
+
+[
+\ell_S>
+\log_3(2|h_I^\vee|)
+-------------------
+
+\log_3(2^\varepsilon-1).
+]
+
+Thus a sparse full-order Fourier resonance must have an active complement of logarithmic size as (\varepsilon\to0^+), exactly as in APS-R24. 
+
+---
+
+## 2.7 Bilinear seam uncertainty
+
+Suppose the same corridor (I) is simultaneously free of primal and dual residuals:
+
+[
+q_t=0,
+\qquad
+d_{t+1}=0
+\quad(t\in I).
+]
+
+Write the centered primal character residual as
+
+[
+\mathfrak r_t:=-D\xi_t.
+]
+
+There is an integer (h_I^\wedge) with
+
+[
+\mathfrak r_p=2^{N_I}h_I^\wedge,
+\qquad
+\mathfrak r_q=3^\ell h_I^\wedge.
+]
+
+Together with the dual seam representation,
+
+[
+R_p=3^\ell h_I^\vee,
+\qquad
+R_q=2^{N_I}h_I^\vee,
+]
+
+the centered bounds imply
+
+[
+2^{N_I}3^\ell
+|h_I^\wedge h_I^\vee|
+<
+\frac{D^2}{4}.
+]
+
+In terms of the active complement (S),
+
+[
+\boxed{
+2^{N_S}3^{\ell_S}
+
+>
+
+\frac{
+4,2^{-\varepsilon}
+|h_I^\wedge h_I^\vee|
+}{
+(1-2^{-\varepsilon})^2
+}.
+}
+\tag{BU}
+]
+
+For two primitive unit seams this gives
+
+[
+\boxed{
+N_S+\log_2(3),\ell_S
+
+>
+
+2\log_2\frac1\varepsilon+O(1).
+}
+]
+
+A single seam requires an active complement of logarithmic size; simultaneous primal and dual primitive seams require approximately **twice the logarithmic weighted size**.
+
+This does not yet yield a contradiction, but it is a genuine joint uncertainty principle. It says that a Fourier major arc and an APS first-hit seam cannot both be concentrated in a very short common active zone.
+
+---
+
+# 3. The tower contains actual low digits of the candidate cycle states
+
+SZA-R5 defines
+
+[
+\mathbf S_k^{\mathrm{tow}}
+==========================
+
+\sum_{j=0}^{k-1}
+2^j\mathbf s^{[H-j]}.
+]
+
+Using
+
+[
+\mathbf s^{[h]}
+===============
+
+2\mathbf m^{[h-1]}-\mathbf m^{[h]},
+]
+
+the sum telescopes:
+
+[
+\boxed{
+\mathbf S_k^{\mathrm{tow}}
+==========================
+
+2^k\mathbf m^{[H-k]}-\mathbf m^{[H]}.
+}
+\tag{TT}
+]
+
+If the tower terminates,
+
+[
+\mathbf q^{[H]}=0,
+\qquad
+\mathbf y:=\mathbf m^{[H]}
+==========================
+
+\mathsf A^{-1}\mathbf v(L)\in\mathbb Z_{>0}^u,
+]
+
+then
+
+[
+\boxed{
+\mathbf y\equiv-\mathbf S_k^{\mathrm{tow}}
+\pmod{2^k}.
+}
+\tag{SD}
+]
+
+If
+
+[
+r_t^{\mathrm{dep}}=H-L_t,
+\qquad
+y_t=2^{r_t^{\mathrm{dep}}}x_t,
+\qquad
+x_t\text{ odd},
+]
+
+then for (k>r_t^{\mathrm{dep}}),
+
+[
+\boxed{
+x_t
+\equiv
+------
+
+2^{-r_t^{\mathrm{dep}}}
+S_{k,t}^{\mathrm{tow}}
+\pmod{2^{k-r_t^{\mathrm{dep}}}}.
+}
+\tag{OD}
+]
+
+In particular, at every top phase (r_t^{\mathrm{dep}}=0),
+
+[
+\boxed{
+x_t\equiv-S_{H,t}^{\mathrm{tow}}\pmod{2^H}.
+}
+\tag{TOP}
+]
+
+Thus the SZA suffix code is not merely a tower-internal congruence. It supplies the low (H) binary digits of every top-return state of a hypothetical cycle. The underlying tower and suffix identities are recorded in APS-R17 and SZA-R5.  
+
+---
+
+# 4. Tower-assisted proper-window localization
+
+This gives the strongest direct all-row reduction I see.
+
+Assume a height-minimal terminal first-hit tower. By the proved SZA-R6 connector, it has a positive first-return circuit
+
+[
+2^{p_i}x_{i+1}-3^{d_i}x_i=q_i^{\mathrm{FR}}>0
+]
+
+with positive odd states. 
+
+At a top phase, OAC-R8 gives
+
+[
+x_i
+\le
+2^H C_{n,u},
+\qquad
+C_{n,u}
+:=
+\frac{2}{3(2^{\varepsilon/u}-1)}.
+]
+
+On the cycle-facing rows,
+
+[
+C_{n,u}
+<
+\frac{2000}{3}n^{14.3}.
+]
+
+
+
+Now root at a possible minimum (x_i). Take the maximal proper backward block ending at (i), omitting one top-return arc of temporal exponent (d_i^{\mathrm{omit}}). CTF-R3a supplies one residue class
+
+[
+x_i\equiv r_i^{(3)}
+\pmod{3^{u-d_i^{\mathrm{omit}}}}.
+]
+
+The tower supplies
+
+[
+x_i\equiv r_i^{(2)}
+\pmod{2^H}.
+]
+
+The two moduli are coprime. Define
+
+[
+T_3(n,u)
+:=
+1+\left\lfloor\log_3 C_{n,u}\right\rfloor.
+]
+
+If
+
+[
+u-d_i^{\mathrm{omit}}\ge T_3(n,u),
+]
+
+then
+
+[
+2^H3^{u-d_i^{\mathrm{omit}}}
+
+>
+
+2^HC_{n,u},
+]
+
+and hence the two congruences determine **at most one** positive state inside the entire OAC state interval.
+
+Therefore:
+
+[
+\boxed{
+\begin{aligned}
+&\text{At every possible top minimum except possibly one,}\
+&\text{the tower and one maximal proper backward window}\
+&\text{determine at most one entrance amplitude.}
+\end{aligned}}
+\tag{TW1}
+]
+
+An entrance can evade this only if
+
+[
+\boxed{
+d_i^{\mathrm{omit}}>u-T_3(n,u).
+}
+\tag{TW2}
+]
+
+Since the remaining arcs have total temporal length below (T_3), the exceptional top-return rank satisfies
+
+[
+\boxed{
+r_{\mathrm{top}}\le T_3(n,u).
+}
+\tag{TW3}
+]
+
+Moreover, for (u>2T_3), at most one arc can satisfy (TW2). Thus there is at most one exceptional possible minimum.
+
+Using the cycle-facing polynomial estimate,
+
+[
+\boxed{
+T_3(n,u)
+\le
+1+
+\left\lfloor
+14.3\log_3 n+\log_3\frac{2000}{3}
+\right\rfloor
+=============
+
+O(\log n).
+}
+\tag{TW4}
+]
+
+### The giant-arc alternative is also physically concentrated
+
+For the exceptional omitted arc, positivity gives
+
+[
+2^{p_i}x_{i+1}>3^{d_i}x_i.
+]
+
+Using (x_i\ge1) and (x_{i+1}\le2^HC_{n,u}),
+
+[
+p_i+H+\log_2C_{n,u}
+
+>
+
+d_i\log_2 3.
+]
+
+Therefore
+
+[
+\boxed{
+n-p_i
+<
+H+\log_2C_{n,u}
++\varepsilon
++\log_2(3),(u-d_i).
+}
+\tag{TW5}
+]
+
+So the only horizontal exception has:
+
+* all but (O(\log n)) odd steps in one arc;
+* all but (H+O(\log n)) physical steps in that arc;
+* top-return rank (O(\log n)).
+
+This is a genuine global normal form. It removes (H) from the ordinary proper-window localization cost: height contributes known dyadic digits rather than merely enlarging the state cap.
+
+CTF-R3a provides the proper-window CRT classes and intervals used above. 
+
+For the held-out row ((n,u)=(27,17)),
+
+[
+T_3(27,17)=6.
+]
+
+Hence a terminal version of the sole uncovered entrance must either be eliminated by tower/window intersection or have an omitted arc containing at least (12) of the (17) odd steps.
+
+---
+
+# 5. Proper-window defects are one global holonomy
+
+Consider any contracted cyclic affine circuit
+
+[
+A_jx_{j+1}-B_jx_j=c_j,
+\qquad
+\prod_jA_j=2^n,
+\qquad
+\prod_jB_j=3^u.
+]
+
+Let (I=[p,q)) be a proper block and (S=I^c). Write
+
+[
+A_Ix_q-B_Ix_p=c_I
+]
+
+for the exact block equation, and define the complementary defect
+
+[
+\Delta_S
+:=
+A_Sx_p-B_Sx_q-c_S.
+]
+
+The full rooted source is
+
+[
+Q_p=B_Sc_I+A_Ic_S.
+]
+
+A direct composition gives
+
+[
+\boxed{
+Dx_p-Q_p=A_I\Delta_S.
+}
+\tag{HOL}
+]
+
+Thus:
+
+1. (\Delta_S=0) exactly when the local solution glues across the omitted block;
+
+2. because (A_I) is a power of (2) and (D) is odd,
+
+   [
+   \gcd(D,\Delta_S)=\gcd(D,Dx_p-Q_p);
+   ]
+
+3. the omitted-edge defect, the full-circuit integrality defect, and the corresponding cokernel order are the same holonomy up to a unit.
+
+The rank-three defect
+
+[
+\Delta_i(x_i)
+=============
+
+## A_{i+1}x_{i-1}
+
+## B_{i+1}x_{i+1}
+
+q_{i+1}^{\mathrm{FR}}
+]
+
+is exactly the rank-three instance of (HOL). APS-R20’s seam (h_I) is the same complementary-transfer phenomenon in parent-mismatch coordinates. Packet 11 already establishes that unit seam, full order, and local repair do not imply global closure. 
+
+### Two-window gluing principle
+
+If two exact proper-window solutions:
+
+* cover every contracted arc between them, and
+* agree at one shared state,
+
+then first-order recurrence uniqueness glues them into the full circuit.
+
+Therefore a globally nonintegral circuit must eventually exhibit one of only two witnesses:
+
+[
+\boxed{
+\text{two proper windows reconstruct incompatible shared states},
+}
+]
+
+or
+
+[
+\boxed{
+\text{one common reconstruction has nonzero complementary holonomy}.
+}
+]
+
+This explains the final held-out object. Individual nonempty window sets do not matter; their mutual gluing is the issue.
+
+---
+
+# 6. The unified picture
+
+The current theories can be organized around a single flat (2)-(3) transfer connection.
+
+| Layer                          | Integral lift or carry                              |
+| ------------------------------ | --------------------------------------------------- |
+| APS nearest shadow             | primal residual (\mathbf q=\mathsf A\boldsymbol\xi) |
+| Fourier frequency              | dual residual (\mathbf d=\mathsf A^T\mathbf x)      |
+| Residual tower                 | vertical dyadic carries (\mathbf s^{[h]})           |
+| Proper CRT window              | local integral trivialization                       |
+| APS seam / omitted-edge defect | global holonomy                                     |
+| Exact cycle                    | zero primal residual and zero global holonomy       |
+
+The local transfer laws are easy to satisfy adversarially. Packet 11 already contains transfer-only sparse seams, full-order mismatch classes, and positive local seam repairs. What appears difficult—and potentially rigid enough—is satisfying all three directions simultaneously:
+
+[
+\text{horizontal primal lift}
+\quad+\quad
+\text{horizontal dual coherence}
+\quad+\quad
+\text{vertical tower compatibility}.
+]
+
+The Wronskian identity (W) is the exact connector among them.
+
+---
+
+# 7. The strongest proof program suggested by these deductions
+
+## 7.1 Replace global Fourier decay by a local inverse theorem
+
+The required theorem should be close to:
+
+> **Canonical-cube inverse theorem.**
+> If a nontrivial frequency contributes coherently to the target Fourier inversion, then on a positive proportion of relevant bridges its canonical ((\delta-1))-cube is coherent. Consequently the associated dual charge circuit has only a short set of nonzero carries and hence a typed (2)-(3) seam.
+
+The new Boolean-cube lemma and local estimate (LI) provide the second half. The remaining issue is globalizing the overlapping cubes. The most plausible tools are:
+
+* a Boolean-interval decomposition of the rational-Catalan distributive lattice;
+* a bounded-overlap square-function estimate over canonical corner cubes;
+* a martingale decomposition following a fixed legal cell order.
+
+This is more promising than trying to prove every (Z(k)) small.
+
+## 7.2 Use primal–dual wall transversality
+
+Once a large coefficient has been reduced to a sparse dual seam, compare it with the APS residual of the relevant first-hit level.
+
+The desired implication is:
+
+[
+\boxed{
+\begin{aligned}
+&\text{primal and dual walls concentrate in a short active zone}\
+&\Longrightarrow
+\begin{cases}
+\text{a proper closed correction component is extracted},\
+\text{or the joint seam holonomy is nonzero}.
+\end{cases}
+\end{aligned}}
+]
+
+The Wronskian identity and bilinear bound (BU) are the first exact pieces of this implication.
+
+If the wall sets do not concentrate together, the phase is forced to jump across many separated regions, which is precisely the cancellation-rich alternative.
+
+## 7.3 Close ordinary top minima by tower–window holonomy
+
+For every ordinary possible minimum, the tower and one maximal proper backward block leave at most one amplitude. There is no remaining interval search or large CRT family. One must show that the omitted holonomy for that single amplitude is nonzero.
+
+This should be attacked directly in the parent-depth coordinates of APS-R23, because abstract transfer-only residuals are known to fake long flat corridors.
+
+## 7.4 Isolate the unique giant-arc exception
+
+If ordinary localization does not apply, there is at most one giant omitted arc, and its complement has only (O(\log n)) odd steps and (H+O(\log n)) physical steps.
+
+That is the correct structured-exceptional family. Its active complement is precisely at the logarithmic scale permitted by APS-R24 and the new dual and bilinear seam bounds. It should be described by a finite-state seam word with:
+
+* bounded residual alphabet;
+* nested legal top masks;
+* a short proper-window source;
+* one integer seam charge;
+* one long near-resonant homogeneous corridor.
+
+A proof on this branch would likely use a combination of:
+
+1. exact finite-state classification of the short active word;
+2. the legal parent-depth recurrence;
+3. a linear-form or continued-fraction estimate for the long (2^N/3^\ell) corridor;
+4. extraction of a proper correction component when the seam charge vanishes.
+
+This is not another finite row bound. The active word grows only logarithmically with the row.
+
+---
+
+# 8. The next computation should be certificate-directed
+
+A further broad census is unlikely to clarify the obstruction as much as four focused tests.
+
+### 8.1 Height-stratified primal–dual spectra
+
+For each existing spectral row and each height (H), record
+
+[
+\mathbf d^{(k2^{-H})},
+\quad
+|\operatorname{supp}\mathbf d|,
+\quad
+\text{longest zero corridor},
+\quad
+h_I^\vee,
+\quad
+\operatorname{ord}(k),
+]
+
+and evaluate the exact phase identity (PD). This will test whether the current dominant coefficients collapse into a small number of dual seam types after height normalization.
+
+### 8.2 Canonical-cube coherence
+
+For each large coefficient, use the canonical (\delta-1) cubes rather than the aggregate charge sample. Record:
+
+[
+\sum_{t\in\mathcal A(L)}
+\left|\frac{kc_t(L)}D\right|^2,
+]
+
+the compressed dual carry support, and whether every nonzero carry lies next to a long arc or a large phase. This tests the local inverse theorem directly.
+
+### 8.3 Tower plus all-window intersection on the four held-out objects
+
+Compute (\mathbf q^{[H]}) first. For any surviving terminal hypothesis, intersect:
+
+[
+x_i\equiv-S_{H,t_i}^{\mathrm{tow}}\pmod{2^H}
+]
+
+with every exact proper-window class. For ordinal (19468), determine the smallest pair of windows whose classes disagree. If all exact classes agree, compute the common omitted holonomy; because the full circuit is nonintegral, it must be nonzero.
+
+### 8.4 Normalize all rank-three defects to one rooted holonomy
+
+For every local amplitude, record
+
+[
+\mathcal H_i=A_I\Delta_i.
+]
+
+Defects obtained from different omitted edges should then be compared as presentations of the same rooted global class. This will distinguish genuinely different obstruction types from unit-multiple changes of window.
+
+---
+
+## Bottom line
+
+The most important new structural conclusion is:
+
+[
+\boxed{
+\text{SZA Fourier coherence and APS first-hit coherence are dual residual problems for the same transfer lattice.}
+}
+]
+
+The strongest concrete all-row reduction is:
+
+[
+\boxed{
+\begin{aligned}
+&\text{tower suffix}
++
+\text{one maximal proper backward window}\
+&\Longrightarrow
+\text{at most one top-state amplitude at every minimum except possibly one},
+\end{aligned}}
+]
+
+with the sole exception forced into an (O(\log n))-rank giant-arc normal form.
+
+This moves the problem beyond a collection of finite constraints. The remaining obstruction can be stated as one global question:
+
+[
+\boxed{
+\text{Can a legally coupled primal–dual tower have zero holonomy after all proper local reconstructions glue?}
+}
+]
+
+The computation says “no” on every completed case, including all (86{,}864) rank-three amplitudes, but it also identifies the correct adversarial form: locally exact, full-order, short-active-seam configurations. The next analytic push should target those configurations directly rather than seek stronger aggregate bounds.
