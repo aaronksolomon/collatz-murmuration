@@ -14,27 +14,44 @@ excluded legal channel.
   to the one active sequential direction epoch.
 - [Current debt pointer](./ia-current-debt-matrix.md) — compatibility path to
   the debts embedded in the active direction.
-- [Sparse zero-avoidance](./sparse-zero-avoidance/) — active Direction 08
-  synthesis for target-specific twisted transfer, structured major arcs,
-  critical seam/exact-overlap analysis, and residual-tower transversality.
-- [State Packet 11](./state-packets/ia-state-packet-11.md) — the accepted
+- [Workspace disposition review](./ia-workspace-disposition-review-2026-08-10.md)
+  — post-Direction-10 retained-result, closed-route, Packet 12, and
+  reactivation disposition for each major IA work group.
+- [Fixed-row noncompression](./fixed-row-noncompression/) — active Direction
+  10 synthesis recording the strategic closure of the developed fixed-row
+  compression program and the novelty gates for global, norm, orbit, and
+  adversarial kernel-core routes.
+- [Space--scale rigidity](./space-scale-rigidity/) — completed Direction 09
+  source for the global legal mask-chain zero fiber, canonical tower
+  reconstruction, capacity barrier, and exact small-row activity census.
+- [Sparse zero-avoidance](./sparse-zero-avoidance/) — locally dormant completed
+  program recording the failed developed Fourier, connector, window,
+  one-level parent, and valuation-reset routes.
+- [State Packet 12](./state-packets/ia-state-packet-12.md) — the accepted
   current self-contained, task-neutral handoff through `APS-R24`,
   `SZA-R1`--`SZA-R5`, and the reviewed APS finite-constraint boundary.
+  It is the surgical successor to Packet 11, adding only the explicit CTF
+  top-entrance/top-coordinate connector; its theorem boundary is unchanged.
   It reflects the theorem
   state accepted under Direction 08 while leaving strategy and priorities in
   the directions file. Its
-  [provenance companion](./state-packets/ia-state-provenance-11.md) records the
-  exact Packet 10 baseline, APS sources, notation corrections, and validation.
-  [Packet 10](./state-packets/ia-state-packet-10.md) remains the frozen exact
+  [provenance companion](./state-packets/ia-state-provenance-12.md) records the
+  exact Packet 11 baseline, repair sources, and validation.
+  Post-packet results `SZA-R6`--`SZA-R22` and `SSR-R1`--`SSR-R5` are indexed
+  separately in their governing results files pending the staged
+  [Packet 12 refresh](./state-packets/ia-state-packet-12-refresh-todo.md).
+  [Packet 11](./state-packets/ia-state-packet-11.md) remains the frozen exact
+  SZA theory-round baseline. [Packet 10](./state-packets/ia-state-packet-10.md)
+  remains the frozen exact
   baseline actually used for the 2026-08-05 through 2026-08-08 APS theory
   round; its [provenance companion](./state-packets/ia-state-provenance-10.md)
   records that query-use boundary. [Packet 09](./state-packets/ia-state-packet-09.md)
   remains the frozen pre-ladder predecessor with its
   [provenance companion](./state-packets/ia-state-provenance-09.md).
-- [Order-Apéry carry](./order-apery-carry/) — active all-row positive
+- [Order-Apéry carry](./order-apery-carry/) — retained all-row positive
   theorem source for the common weighted triangle, order atom, no-wrap
-  extremal rigidity, and exposed monotone carry completion; retained as a
-  Direction 08 exceptional-family mechanism.
+  extremal rigidity, and exposed monotone carry completion; not current IA
+  P0.
 - [Green envelope and integer shadowing](./green-envelope-shadowing/) — active
   contained dynamics workspace for common-clock comparison, legal response
   envelopes, localized crossing flux, and the pseudo-orbit meaning of OAC
@@ -59,8 +76,10 @@ excluded legal channel.
   cylinder, pin, and noncoprime-sheet module.
 
 Unproved interfaces and current priorities are maintained in
-[Direction 08](./directions/ia-directions-08.md). Direction 07 preserves the
-immediately preceding OAC-led strategy, while older epochs retain the prior
+[Direction 10](./directions/ia-directions-10.md). Direction 09 preserves the
+completed space--scale strategy, Direction 08 preserves the completed SZA
+strategy, Direction 07 preserves the earlier OAC-led strategy,
+and older epochs retain the prior
 loss-ladder and legacy conjecture provenance; no separate
 canonical-conjecture registry is maintained.
 
@@ -97,8 +116,10 @@ Each retained workspace states its current role in its own README.
 | [Prime-local coordination](./prime-local-coordination/) | Retained finite prime-power coordination evidence and source results. |
 | [Wall unification](./wall-unification/) | Retained lift, carry, first-loss, and closure-gap source library. |
 | [Word-floor exclusion](./word-floor-exclusion/) | Frozen Archimedean classification module; its standalone terminal route is closed. |
-| [Order-Apéry carry](./order-apery-carry/) | Retained all-row positive theorem source; ER and MCC are Direction 08 exceptional-family mechanisms rather than IA P0. |
-| [Sparse zero-avoidance](./sparse-zero-avoidance/) | Active IA synthesis for the sparse Fourier bulk, structured major arcs, and residual-tower first-hit exclusion. |
+| [Order-Apéry carry](./order-apery-carry/) | Retained all-row positive theorem source; ER and MCC are secondary open interfaces rather than current IA P0. |
+| [Fixed-row noncompression](./fixed-row-noncompression/) | Active IA synthesis and novelty-gate workspace after closure of the developed fixed-row compression program. |
+| [Space--scale rigidity](./space-scale-rigidity/) | Completed global mask-chain zero-fiber, space--scale capacity, and adversarial-census source workspace. |
+| [Sparse zero-avoidance](./sparse-zero-avoidance/) | Locally dormant source for exact failed-route boundaries and surviving SZA theorems. |
 | [Green envelope and integer shadowing](./green-envelope-shadowing/) | Active cross-module dynamics layer for envelope legality, crossing-flux purification, and integer shadowing. |
 | [Signed descent polygon](./signed-descent-polygon/) | Active coprime/signed theorem source for the OAC extremal and carry branches. |
 | [Signed descent noncoprime](./signed-descent-noncoprime/) | Active torsion-sheet theorem source for period, new decoding, transverse loss, seam carry, and ground localization. |
@@ -131,7 +152,7 @@ The public explainer has a separate
 
 - [`archive/`](./archive/) — superseded IA plans, completed process records,
   early proof programs, and frozen high-level research artifacts.
-- [`directions/`](./directions/) — active Direction 08 plus frozen sequential
+- [`directions/`](./directions/) — active Direction 10 plus frozen sequential
   predecessors.
 - [`state-packets/archive/`](./state-packets/archive/) — predecessor packets
   and completed Packet 06 construction audits.
