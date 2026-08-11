@@ -2,7 +2,8 @@
 
 Date: 2026-08-03
 
-Status: active working IA direction; not a proof claim
+Status: frozen 2026-08-08; superseded by
+[`ia-directions-08.md`](./ia-directions-08.md); not a proof claim
 
 Supersedes:
 [`ia-directions-06.md`](./ia-directions-06.md)
@@ -241,6 +242,6 @@ promotion. Proved statements enter their governing results file and the
 theory result index. Strategy documents are reconciled only at explicit
 checkpoints such as this one.
 
-Direction 06 remains frozen provenance. Direction 07 and its reconciliation
-snapshot are the active IA strategy authority; mathematical status remains
-governed by the named results files.
+Directions 06--07 remain frozen provenance. Direction 08 is the active IA
+strategy authority; mathematical status remains governed by the named results
+files.

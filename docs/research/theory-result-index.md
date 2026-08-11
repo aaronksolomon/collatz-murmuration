@@ -2643,6 +2643,256 @@ Source:
   ranks $m_{\mathrm{top}}=1,2$ and the possible multiple-lift band
   $3\le m_{\mathrm{top}}\le2r_\star$ remain open.
 
+- **Canonical legal Boolean cube (`SZA-R7`).** — *Proved for every legal
+  bridge in the coprime positive SZA domain, for the rooted-loss
+  presentation.* Every bridge contains an additive legal cube of exact
+  dimension $\delta(L)-1$. Its Fourier sum has the `SZA-R3` product-cosine
+  form, and a cube contribution at least
+  $2^{\delta(L)-1}e^{-\Lambda}$ forces toggle-phase energy at most
+  $\Lambda/c_0$. No bounded-overlap aggregation of the cubes is asserted.
+
+- **Bounded dual residual and space--scale transfer (`SZA-R8`).** — *Proved
+  for every frequency on every coprime positive SZA row.* Centering
+  $k\boldsymbol\omega$ modulo $D$ produces an injective bounded integral
+  dual residual word. Its pairing with the APS primal residual gives the
+  exact target-centered bridge phase, and its two-dimensional transfer field
+  obeys the dyadic vertical law and the legal $2$--$3$ boundary law.
+
+- **Primal--dual Wronskian and seam uncertainty (`SZA-R9`).** — *Proved for
+  the APS primal and SZA dual residuals.* The pointwise Wronskian makes the
+  primal--dual phase constant away from both wall sets. Every dual-zero
+  corridor has one exact seam charge with the APS-type additive-order and
+  complement-size laws; simultaneous primitive primal and dual seams require
+  weighted active complement greater than
+  $2\log_2(1/\varepsilon)+O(1)$.
+
+- **Terminal-tower state digit recovery (`SZA-R10`).** — *Proved for every
+  canonical terminal tower.* The suffix code telescopes to
+
+  ```math
+  \mathbf S_k^{\mathrm{tow}}
+  =2^k\mathbf m^{[H-k]}-\mathbf m^{[H]},
+  ```
+
+  and therefore gives the low binary digits of each terminal state after
+  division by its exact depth valuation. Passing to a peeled CTF
+  first-return amplitude loses one bit: the available modulus is
+  $2^{H-1}$, not $2^H$.
+
+- **Proper-window holonomy (`SZA-R11`).** — *Proved for every cyclic
+  contracted dyadic--ternary affine circuit.* For a proper block and its
+  complement,
+
+  ```math
+  Dx_p-Q_p=A_I\Delta_S,
+  ```
+
+  so the omitted-window defect and full rooted integrality defect are the
+  same cokernel holonomy up to a unit. Two exact covering windows that agree
+  at one shared state glue into the full circuit.
+
+- **Corrected tower--window localization and giant-arc alternative
+  (`SZA-R12`).** — *Proved for every positive-height terminal tower hit in
+  the `SZA-R6` domain.* At a CTF top entrance, the tower class has modulus
+  $2^{H-1}$ and OAC-R8 bounds the same entrance amplitude by
+  $2^{H-1}C_{n,u}$. A maximal proper backward block therefore pins the
+  minimum to at most one amplitude whenever
+
+  ```math
+  3^{u-d_i^{\mathrm{omit}}}>C_{n,u}.
+  ```
+
+  Failure forces one omitted arc to contain more than $u-T_3(n,u)$ temporal
+  steps and gives $m_{\mathrm{top}}\le T_3(n,u)=O(\log n)$. If
+  $u>2T_3(n,u)$, at most one minimum entrance is exceptional. The theorem
+  localizes but does not exclude the pinned amplitude or giant-arc branch.
+
+- **Canonical-cube incidence and exponential redundancy (`SZA-R13`).** —
+  *Proved for the complete canonical-cube family.* A legal vertex $V$ belongs
+  to exactly $2^{|\mathcal R(V)|}$ canonical cubes, giving an exact
+  inverse-multiplicity partition. At Collatz density the mean multiplicity is
+
+  ```math
+  2^{0.2512270195\ldots n+o(n)},
+  ```
+
+  so the full family cannot itself be a bounded-overlap decomposition.
+
+- **Dual-seam frequency certificate (`SZA-R14`).** — *Proved for every
+  nonzero `SZA-R9b` dual seam.* The tuple $(H,p,\ell,h_I^\vee)$ determines
+  the frequency by
+
+  ```math
+  k\equiv2^H3^\ell h_I^\vee\omega_p^{-1}\pmod D.
+  ```
+
+  Fixed height, complement at most $S$, and seam magnitude at most $K$ give
+  at most $2Ku(S+1)$ frequencies. The inverse theorem producing such a seam
+  from a large Fourier contribution remains open.
+
+- **Proper-window residue collapse and scalar lift (`SZA-R15`).** — *Proved
+  for every cyclic contracted dyadic--ternary circuit of rank at least
+  three.* Every proper-window root class is a reduction of
+  $Dx\equiv Q_i$; incompatible amplitude residue classes at one root cannot
+  occur. Their least common multiple is
+
+  ```math
+  \mathcal M_i
+  =2^{n-p_{i-2}-p_{i-1}}3^{u-d_i-d_{i+1}},
+  ```
+
+  and all remaining closure information is the scalar equation
+  $h_i^{(0)}+Dk=0$.
+
+- **Crossed-pair concentration and conditional rank-six gate (`SZA-R16`).**
+  — *Concentration proved generally; rank bound proved conditional on the
+  displayed all-root penultimate connector and imported positive-cycle
+  verification bounds.* Nonunique all-window localization concentrates all
+  but $\log_2Y$ of the crossed exponent weight on one adjacent pair. For
+  rank at least four there are at most two exceptional roots. If every root
+  of the penultimate circuit has a positive capped common-window candidate,
+  a capped rational amplitude, and nonzero holonomy, then $r\le6$; ranks six
+  and five obey the explicit height floors in `SZA-R16.11`--`R16.12`.
+
+- **Canonical collision carry and parent-connector obstruction (`SZA-R17`).**
+  — *Proved for every positive integral legal bridge and its canonical
+  top-clipped parent; the all-window statement assumes top rank at least
+  three.* The collision state obeys
+
+  ```math
+  \mathbf s=-\mathbf e-2\mathbf k,
+  \qquad
+  \mathbf y=2\mathbf m-\mathbf s.
+  ```
+
+  At every canonical clipped-parent CTF entrance, $s_{t_i}$ is even and
+  therefore cannot be the positive odd entrance amplitude. Its corrected
+  canonical arc defect is odd, while all proper-window congruences would
+  force an even divisor. Every maximal zero component of $\mathbf s$ carries
+  a nonzero seam.
+
+- **Exact carry--valuation terminal normal form (`SZA-R18`).** — *Proved for
+  every nonzero legal parent-depth path and canonical clipped child.* Positive
+  terminal closure is equivalent to an integer $\mathbf m$ satisfying
+
+  ```math
+  \mathsf A\mathbf m
+  =2^{(\mathbf r-1)_+}+\mathbf q^{\mathrm{par}}(\mathbf e),
+  \qquad
+  2\mathbf m-\mathbf s(\mathbf e)
+  \in2^{\mathbf r}(2\mathbb Z+1)^u_{>0}.
+  ```
+
+- **Transfer-only window-nonimplication family (`SZA-R19`).** — *Proved for
+  every fixed cycle-facing transfer matrix and mask with nonnegative parity
+  collision state; no legal bridge-source realization claimed.* An infinite
+  positive nearest-shadow family with exact collision algebra varies any
+  fixed rooted window defect through every class modulo its modulus.
+  Therefore collision algebra and positivity alone imply no specified parent
+  window congruence.
+
+- **One-level parent gauge collapse (`SZA-R20`).** — *Proved for every
+  nonzero legal parent-depth path and canonical clipped child.* With
+  $\mathbf b=2^{(\mathbf r-1)_+}+\mathbf q^{\mathrm{par}}(\mathbf e)$,
+
+  ```math
+  2\mathbf b=2^{\mathbf r}+\mathsf A\mathbf s,
+  \qquad
+  \mathsf A^{-1}\mathbf b
+  =\frac{\mathsf A^{-1}2^{\mathbf r}+\mathbf s}{2}.
+  ```
+
+  The parent solution is automatically positive and is integral exactly when
+  the original repayment is integral. Its source class is
+  $2^{-1}[2^{\mathbf r}]$, so it has exactly the original obstruction order;
+  the one-level valuation line adds no independent gate.
+
+- **Canonical residual section and collision equivalence (`SZA-R21`).** —
+  *Proved for every integer source on the fixed positive-$D$ transfer matrix.*
+  Nearest snap residual induces a bijection from
+  $\operatorname{coker}\mathsf A$ onto
+  $\mathsf A((-1/2,1/2)^u)\cap\mathbb Z^u$, a set of exactly $D$ bounded
+  residual vectors. For a legal parent depth path, equality of the snap and
+  parity residuals is equivalent to the original terminal condition
+  $[2^{\mathbf r}]=0$.
+
+- **Automatic local-adic compatibility and synchronized denominator
+  (`SZA-R22`).** — *Proved for every integer parent source; exact dyadic
+  valuations additionally use a legal parent-depth source.* Every parent
+  equation has unique compatible solutions modulo $2^B3^C$ for arbitrary
+  $B,C$. All rational parent and repayment coordinates have one common exact
+  odd denominator
+
+  ```math
+  M
+  =\frac{D}{\gcd(D,\operatorname{Char}_{a,0}(2^{\mathbf r}))},
+  ```
+
+  and their fractional states obey the source-free one-phase transport
+  $2^{a_t+1}\theta_{t+1}=3\theta_t\pmod1$. Thus no one-level dyadic
+  valuation-reset argument distinguishes terminal from nonterminal legal
+  paths.
+
+- **Weighted mask expansion and cokernel walk (`SSR-R1`).** — *Proved for
+  every nonzero legal bridge on a coprime positive row.* The canonical tower
+  obeys
+
+  ```math
+  \mathbf v^{[H]}
+  =2^H\mathbf1-
+  \sum_{h=1}^H2^{H-h}\mathbf e^{[h]},
+  \qquad
+  [\mathbf q^{[h]}]
+  =[\mathbf e^{[h]}]+2[\mathbf q^{[h-1]}].
+  ```
+
+  Terminal residual zero is equivalent to zero of the final source class.
+
+- **Canonical tower reconstruction from the mask chain (`SSR-R2`).** —
+  *Proved for every legal bridge in the common SSR result context.* The legal superlevel masks
+  uniquely determine every source, cokernel class, canonical snap residual,
+  nearest shadow, rounding error, and vertical carry in the truncation tower.
+  Real-affine branches and suffix identities are derived tower coordinates,
+  not independent gates.
+
+- **Legal mask chains and the common zero fiber (`SSR-R3`).** — *Proved for
+  every fixed coprime positive row.* Legal bridges are equivalent to vertically
+  nested, horizontally interlacing binary mask chains and to the corresponding
+  rational-Catalan order ideals. Positive integral closure is exactly the zero
+  fiber of
+
+  ```math
+  \operatorname{Obs}_{\mathrm{mask}}(\mathbf e^\bullet)
+  =
+  \left[
+  2^H\mathbf1-
+  \sum_{h=1}^H2^{H-h}\mathbf e^{[h]}
+  \right],
+  ```
+
+  and character orthogonality gives its exact fiber count. Pointwise tower
+  exclusion and Fourier target cancellation are primal and dual proof
+  languages for this one map.
+
+- **Tower-cut target transport without order contraction (`SSR-R4`).** —
+  *Proved for every legal bridge in the common SSR result context.* At a height cut, the tail must
+  hit the transported class $-2^{H-k}[\mathbf q^{[k]}]$, whose additive order
+  equals that of $[\mathbf q^{[k]}]$ because the cokernel has odd order.
+  Height cutting supplies no cokernel-order descent.
+
+- **One-event-per-level capacity barrier (`SSR-R5`).** — *Proved for every
+  nonzero legal bridge on a coprime positive row.* If $H$ is the bridge height
+  and $B(L)$ is the total superlevel-boundary count, then
+
+  ```math
+  B(L)=2\operatorname{rise}(L)\ge2H.
+  ```
+
+  Hence every activity set $X\subseteq\{1,\ldots,H\}$ satisfies
+  $|X|-B(L)\le-H<0$. Thus no unit-capacity charging architecture with at most
+  one event per level can overload the ordinary boundary budget. The theorem
+  does not cover multiplicity-bearing carry activity or terminal-only laws.
+
 The local-wall, top-excursion, and high-correction extraction statements
 `APS-C1`--`APS-C3` and residual-collision exclusion `APS-C4` remain
 conjectural. These results do not prove permanent

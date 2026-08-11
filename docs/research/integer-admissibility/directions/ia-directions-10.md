@@ -1,0 +1,203 @@
+# Integer Admissibility Directions 10 — Post-Compression Boundary
+
+Date: 2026-08-10
+
+Status: active working IA direction; not a proof claim
+
+Supersedes:
+[`ia-directions-09.md`](./ia-directions-09.md)
+
+Major-reset source and verification:
+
+- [`accepted reconciliation snapshot`](../snapshots/ia-fixed-row-noncompression-reconciliation-2026-08-10.md)
+- [`fixed-row noncompression workspace`](../fixed-row-noncompression/)
+- [`claim-level proof audit`](../fixed-row-noncompression/fixed-row-noncompression-proof-audit-2026-08-10.md)
+- [`IA workspace disposition review`](../ia-workspace-disposition-review-2026-08-10.md)
+
+## 1. Epoch Change
+
+Direction 09's final fixed-row space--scale charging program is closed as the
+primary IA architecture. The exact fixed-row bridge formalism remains valid,
+but the accumulated layers now exhibit a common limitation:
+
+```math
+\boxed{
+\text{exact representation completeness}
+\not\Longrightarrow
+\text{coercive zero-fiber exclusion}.}
+```
+
+The residual/carry tower, proper windows, connectors, seams, holonomy,
+Fourier characters, Knight arithmetic, and flat-core polynomial either
+reconstruct the same endpoint obstruction, impose locally satisfiable
+constraints, or have failed in the specific analytic mechanisms developed.
+`SSR-R5` closes every one-event-per-level boundary charge. `SSR-E1` shows
+that carry multiplicity can exceed the ordinary boundary budget strongly on
+the exact small-row panel, but supplies no terminal discriminator. `SZA-E1`
+closes the fixed bounded-complement/bounded-seam inverse classifier on its
+declared four-row panel.
+
+This is not an impossibility theorem for fixed-row analysis or Fourier
+analysis. It is a stopping decision: no further fixed-row representation
+layer is active unless it passes the novelty gate below.
+
+## 2. Exact Retained Endpoint
+
+For a coprime positive row, the remaining fixed-row problem may be written
+either as the mask-chain zero fiber `SSR-R3` or as the legal flat-core kernel
+problem `SDP-R18`:
+
+```math
+\operatorname{Obs}_{\mathrm{mask}}(\mathbf e^\bullet)=0
+\quad\Longleftrightarrow\quad
+C_L(\gamma^{-1})=0\pmod D,
+```
+
+where
+
+```math
+C_L(Y)=(1-Y)\sum_{m\in\Delta_L}Y^m,
+\qquad
+C_L(1)=1,
+```
+
+and legality imposes the source semimodule constraints. The literal open
+question is whether a nontrivial legal positive-row flat core can lie in the
+evaluation kernel. Existing fixed-row dictionaries make this question exact;
+they do not answer it.
+
+The cyclic cokernel also implies that another additive fixed-row modular
+invariant cannot be independent: it factors through the same cyclic class.
+A new obstruction must escape at least one of fixed-row, linear, additive,
+or local form.
+
+## 3. Active Route Classes
+
+### A. Exact Global Legal-Language Identity
+
+Seek an identity that cancels or signs the entire legal language rather than
+bounding its locally reconstructed pieces. Admissible forms include a
+determinant, sign-reversing involution, reciprocity law, exact factorization,
+or representation decomposition. It must imply target nonattainment or a
+strict signed imbalance at the specific evaluation class.
+
+### B. Archimedean--Arithmetic Separator
+
+Seek an algebraic integer, norm, or product-formula quantity $N(L)$ such that
+
+```math
+\text{terminal closure}\Longrightarrow D\mid N(L),
+\qquad
+\text{legality}\Longrightarrow0<|N(L)|<D.
+```
+
+The second implication must use the legal semimodule/support geometry, not a
+random-residue heuristic.
+
+### C. Actual-Orbit Or Cross-Row Invariant
+
+Seek nonlinear information belonging to the ordered positive orbit, or a
+relation between distinct rows, that is absent from one fixed
+$(n,u)$ bridge language. A viable quantity must have an exact evolution or
+comparison law and a demonstrable terminal incompatibility.
+
+### D. Adversarial Legal-Kernel Construction
+
+Try to construct legal aperiodic flat cores in the evaluation kernel, or a
+scalable near-kernel family that defeats a proposed separator. A sufficient
+syzygy template may combine the relations $Y^u-2$, $Y^n-3$, and $D$, but it
+must preserve coefficients in $\{-1,0,1\}$, $C_L(1)=1$, and the full legal
+semimodule constraints. This is a falsification program, not evidence that a
+positive cycle exists.
+
+## 4. Active Debts
+
+| ID | Priority | Exact debt | Discharge condition |
+|---|---|---|---|
+| IA-10/D1 | P0 | Global-identity candidate | State an exact whole-language identity and prove that its nontrivial side is not another character expansion or endpoint-class lift. |
+| IA-10/D2 | P0 | Norm/product separator | Define $N(L)$ and prove both divisibility under closure and the strict legal size/nonvanishing bound. |
+| IA-10/D3 | P0 | Outside-row invariant | Define an actual-orbit, nonlinear, or cross-row observable with exact dynamics and show why it is not determined by the fixed-row endpoint class. |
+| IA-10/D4 | P0 adversarial | Legal kernel-core construction | Construct or exclude a scalable legal flat-core syzygy while preserving every coefficient, value, and legality constraint. |
+| IA-10/D5 | P1 metatheory | Observable noncompression class | Prove a useful class theorem showing which linear/additive/local fixed-row observables necessarily factor through the existing obstruction. |
+| IA-10/D6 | P1 dormant | Exact assembly | Translate a discharged D1, D2, or D3 into positive-cycle exclusion under the retained row and primitive-period hypotheses. |
+| IA-10/D7 | Separate | Noncoprime and signed closure | Preserve the noncoprime-sheet and negative-determinant problems without importing the positive-row strategic closure as a theorem. |
+
+## 5. Novelty Gate
+
+A proposed IA route re-enters active development only if it provides all of:
+
+1. an exact symbolic object and quantified target implication;
+2. a proof that the object is not determined solely by the existing endpoint
+   class or canonical tower reconstruction;
+3. a source of sign, order, norm, positivity, or cross-row coupling capable
+   of being coercive; and
+4. a quick-fail theorem or finite predicate that can falsify the mechanism
+   before a large auxiliary stack is built.
+
+Merely changing coordinates, increasing window depth or Fourier rank,
+counting more local activity, or extending a small-row census does not pass
+the gate.
+
+## 6. Computation Gate
+
+No computation is active at the opening of Direction 10. A new probe must be
+tied to a fully specified D1--D5 candidate and must target its failure mode.
+Useful probes may include:
+
+- exhaustive legal tests of a proposed identity, norm inequality, or orbit
+  evolution law;
+- adversarial search for the smallest legal kernel-core or syzygy witness;
+- factorization tests showing that a proposed observable is a function of the
+  endpoint class; or
+- scaling tests only after a precise uniform constant or exponent has been
+  conjectured.
+
+The existing small rows are adequate for quick failure of universal local or
+algebraic claims. They are not evidence for asymptotic distribution laws.
+Every accepted probe remains subject to the repository streaming,
+checkpoint, detached-session, and factual-report rules.
+
+## 7. Closed Or Dormant Primary Routes
+
+- further canonical bridge/tower/window/seam representations without a new
+  coercive quantity;
+- one-level parent, connector, valuation-reset, or local CRT gates;
+- proper-window and bounded-rank holonomy escalation;
+- raw class/residual/carry activity counting against the ordinary boundary
+  budget;
+- uniform mixing or aggregate Fourier-decay arguments;
+- complete canonical-cube globalization;
+- fixed bounded-complement/bounded-seam Fourier inversion;
+- random-hash inference from the entropy deficit or finite endpoint
+  near-injectivity; and
+- larger undirected pseudocycle or small-row searches without a candidate
+  separator.
+
+Theorems and data behind these routes remain exact at their stated scopes and
+serve as a dictionary, regression suite, adversarial testbed, and guard
+against rediscovery.
+
+## 8. Explicit Nonclaims
+
+Direction 10 does not prove:
+
+- that no positive nontrivial cycle exists;
+- that a positive cycle exists or is probabilistically likely;
+- that no analytic, fixed-row, Fourier, or bridge-based proof can work;
+- that the endpoint map is asymptotically random or injective; or
+- that no new global identity can be expressed in fixed-row language.
+
+The adopted claim is narrower: every developed compression mechanism has
+failed to cross the verified gap from radical atypicality to impossibility,
+so future work must expose a genuinely new coercive source.
+
+## 9. State And Governance
+
+Direction 09 is frozen provenance. The active Packet 12 refresh plan must now
+present the SZA and SSR programs as exact retained mathematics plus a closed
+developed-route boundary, import `SSR-R5`, `SZA-E1`, and `SSR-E1` at their
+proper theorem/empirical levels, and state D1--D4 as request-neutral open
+interfaces rather than preferred routes.
+
+The packet itself remains unchanged until its staged disposition and rewrite
+passes are performed and validated.

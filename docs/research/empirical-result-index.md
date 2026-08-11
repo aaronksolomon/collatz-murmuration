@@ -1,6 +1,6 @@
 # Empirical Result Index
 
-Date: 2026-08-08
+Date: 2026-08-10
 Status: active index of reviewed computational evidence
 
 This index complements `theory-result-index.md`.  It contains empirical
@@ -1202,6 +1202,43 @@ The adversarial-pseudocycle workspace promotes two durable finite findings:
 - boundary: exactly the declared completed finite rows; no unbounded seam
   family, persistent charge floor, primitive $S$-unit grammar, or asymptotic
   discontinuity theorem.
+
+## ER16 — SZA fixed bounded-seam Fourier-inverse failure panel
+
+**Class: exact census on four declared rows.**
+
+`SZA-E1` exhausts $25$ occupied heights, $295{,}681$ canonical
+conjugacy-reduced frequencies, $4{,}635{,}286$ nonzero frequency-height
+evaluations, and $111{,}246{,}864$ threshold evaluations on
+$(12,7),(13,8),(18,11),(21,13)$. No fixed
+$(S,K)\in\{1,2,3,4\}\times\{1,2,4,8,16,32\}$ qualified. At $(4,32)$ the
+unclassified $L^1$ mass rises from $0.8538286$ to $0.9993657$ across the
+panel, and an unclassified frequency attains the full row envelope on every
+row.
+
+- canonical empirical result:
+  [`sparse-zero-avoidance-emp-results.md`](./integer-admissibility/sparse-zero-avoidance/sparse-zero-avoidance-emp-results.md)
+  (`SZA-E1`)
+- boundary: the exact four-row panel and declared bounded threshold grid; no
+  growing-complexity, asymptotic, or universal Fourier conclusion.
+
+## ER17 — SSR exact small-row endpoint and activity census
+
+**Class: exact census on all 13 coprime positive rows through $u+z\le18$.**
+
+`SSR-E1` enumerates $5{,}840$ nonzero legal chains and $14{,}640$
+intermediate levels. Of those levels, $13{,}496$ have full additive order.
+The chains occupy $5{,}789$ rowwise endpoint classes, with $51$ collision
+pairs, maximum fiber $2$, and no same-height endpoint collision. Every
+one-event-per-level signature has negative unit-boundary deficit. Carry
+activity has positive deficit on $5{,}572$ chains and reaches deficit $50$.
+No terminal hit occurs in the census.
+
+- canonical empirical result:
+  [`space-scale-rigidity-emp-results.md`](./integer-admissibility/space-scale-rigidity/space-scale-rigidity-emp-results.md)
+  (`SSR-E1`)
+- boundary: exactly the stated finite rows; no asymptotic near-injectivity,
+  terminal exclusion, random-hash law, or universal carry theorem.
 
 ## Other tracked research assets
 

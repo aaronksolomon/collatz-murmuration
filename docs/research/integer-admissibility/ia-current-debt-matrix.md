@@ -1,16 +1,18 @@
 # Integer Admissibility — Debt Register Pointer
 
-Date: 2026-08-03
+Date: 2026-08-10
 
 Status: compatibility pointer; no longer a live debt matrix
 
 Current IA debts are embedded in the
-[`active direction epoch`](./directions/ia-directions-07.md#7-active-debts).
+[`Direction 10`](./directions/ia-directions-10.md#4-active-debts).
 
-The P0 debts are no-wrap extremal rigidity and exposed monotone carry
-completion. The next debts are two-rung noncoprime new-decoding rigidity and
-mixed sheet/interior carry coordination; cap, resultant, and prime-power
-conjectures are supporting mechanisms.
+The P0 debts are an exact global legal-language identity, an
+Archimedean--arithmetic norm separator, an actual-orbit or cross-row invariant,
+and an adversarial legal flat-core kernel construction. The developed
+fixed-row bridge-compression, activity-charging, local connector, and bounded
+Fourier mechanisms are closed or dormant at their exact recorded scopes.
+Every new route must pass Direction 10's novelty and quick-fail gates.
 
 The former live matrix is frozen at
 [`archive/ia-debt-matrix-through-2026-07-19.md`](./archive/ia-debt-matrix-through-2026-07-19.md).
