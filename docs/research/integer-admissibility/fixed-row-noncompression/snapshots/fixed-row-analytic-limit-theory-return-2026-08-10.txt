@@ -1,0 +1,345 @@
+## Strongest defensible statement
+
+We cannot conclude that **no analytic proof in binary-row coordinates can exist**. The bridge parametrization is complete enough that any eventual cycle-exclusion proof could be translated into it.
+
+We can now make a much stronger statement about the **current proof architecture**:
+
+> **Fixed-row bridge non-compression boundary.**
+> On coprime positive rows, the developed bridge apparatus is an exact, essentially lossless encoding of the single endpoint obstruction
+> [
+> \Phi_{n,u}(L)\in \mathbb Z/D\mathbb Z,
+> \qquad D=2^n-3^u,
+> ]
+> rather than a demonstrated complexity-reducing theory. The parent, residual-tower, dyadic-suffix, seam, proper-window, holonomy, Knight, Brox, flat-core, and bridge-character formulations either give unit-equivalent presentations of (\Phi_{n,u}(L)), canonical lifts of its class walk, or necessary local compatibility conditions that can be satisfied while the final class remains nonzero. The two remaining generic compression mechanisms—bounded-complexity Fourier resonance and space–scale boundary charging—have now respectively failed exhaustive finite tests and an elementary structural capacity test. Consequently, any surviving fixed-row bridge proof must establish
+> [
+> \Phi_{n,u}^{-1}(0)=\varnothing
+> ]
+> by a genuinely new global identity involving essentially the full legal language. No currently identified local, finite-depth, multiscale, seam, window, (p)-adic, or Fourier-envelope mechanism reduces that task.
+
+That is stronger than saying that several attempted lemmas failed. It says that the program has reached **representation completeness without coercivity**.
+
+Packet 11 already records that the major obstruction formulations are equivalent presentations of one modular closure class, while target cancellation and terminal-tower nonintersection remain the unresolved endpoints.  The new computations now substantially weaken both remaining endpoints as prospective *methods*.
+
+---
+
+# 1. What is now ruled out exactly
+
+## 1.1 One-level and finite-depth arithmetic refinement
+
+The one-level parent equation is an affine gauge of the original repayment equation. Its positivity and (2)-adic valuation requirements are automatic over the local rings at (2) and (3); the only remaining obstruction is one odd divisor of (D). Proper windows reconstruct one common global amplitude class, and their final defect is one presentation of the same cyclic Smith coordinate.
+
+Thus adding more of the following cannot create independent arithmetic pressure:
+
+[
+\text{parent peel}
+;+;
+\text{suffix digits}
+;+;
+\text{local CRT windows}
+;+;
+\text{seam order}
+;+;
+\text{(2)- and (3)-adic compatibility}.
+]
+
+They may expose the obstruction differently, but they do not multiply the number of independent conditions.
+
+This is not merely an empirical concern. On coprime rows, the obstruction quotient has Smith form
+
+[
+\operatorname{coker}\mathsf A\cong\mathbb Z/D\mathbb Z
+]
+
+with only one nontrivial invariant factor. The bridge character detects that one factor. 
+
+## 1.2 Unit boundary charging for level activity is impossible
+
+The SSR computation tested the last proposed space–scale resource: charge tower activity against the superlevel-boundary budget.
+
+There is an elementary reason the `class`, `full`, and `residual` versions can never work with unit weights.
+
+A positive-height bridge has (H) nonempty proper masks
+
+[
+e^{[1]},\ldots,e^{[H]}.
+]
+
+Each nonempty proper cyclic binary mask has at least two boundary transitions. Therefore
+
+[
+|\mathcal B(e^\bullet)|
+=======================
+
+\sum_{h=1}^H |\partial e^{[h]}|
+\ge 2H.
+\tag{1}
+]
+
+Each of the level activity sets satisfies
+
+[
+|X_{\rm class}|\le H,
+\qquad
+|X_{\rm full}|\le H,
+\qquad
+|X_{\rm res}|\le H.
+]
+
+Consequently,
+
+[
+\boxed{
+\Delta_{\mathfrak A}
+====================
+
+|X_{\mathfrak A}|-|\mathcal B|
+\le -H<0
+}
+\tag{2}
+]
+
+for all three activities.
+
+So the universally negative deficits in the compute return are not just finite evidence. The proposed counting inequality is directionally impossible.
+
+The carry activity does exceed the boundary count—often very substantially—but that does not save the strategy. The exact legal example with
+
+[
+|X_{\rm carry}|=62,
+\qquad
+|\mathcal B|=12
+]
+
+already refutes any generic injective “one carry event consumes one distinct boundary event” theorem. A theorem restricted specifically to terminal chains remains logically possible, but it would have to obtain its injectivity from the terminal equality itself rather than from ordinary legality, tower reconstruction, full order, or carry density.
+
+---
+
+# 2. What the new Fourier return rules out
+
+The proposed inverse-Fourier route was:
+
+[
+\text{large }|Z_H(k)|
+\Longrightarrow
+\text{short active complement and small seam},
+]
+
+followed by a small major-arc classification and absolute control of the remainder.
+
+The full envelope computation directly rejects this formulation over the tested parameter range.
+
+At the most generous tested threshold,
+
+[
+(S,K)=(4,32),
+]
+
+the proportion of pooled nontrivial (L^1) mass **outside** the classified seam family was
+
+[
+\begin{array}{c|c}
+(n,u)&\text{unclassified (L^1) mass}\ \hline
+(12,7)&0.8538286\
+(13,8)&0.9376595\
+(18,11)&0.9961625\
+(21,13)&0.9993657.
+\end{array}
+]
+
+Thus the bounded seam family captured only approximately
+
+[
+14.6%,\quad6.2%,\quad0.38%,\quad0.063%
+]
+
+of the (L^1) mass.
+
+More decisively, the envelope ratio was (1) on every row: an unclassified frequency attained the entire row maximum. Some endpoint-height maxima required active complements essentially as large as the temporal row and seam charges in the thousands.
+
+Therefore the following candidate theorem is false even on these finite rows:
+
+[
+\boxed{
+\text{every maximal or near-maximal height-stratified coefficient
+has bounded }(s_I,|h_I^\vee|).
+}
+\tag{3}
+]
+
+The previous Spikes G–H had already shown that dominant coefficients use many dual words and that overlapping canonical cubes do not furnish an effective absolute-value decomposition.   The full envelope result is stronger: the low-complexity seam sector does not even contain the spectral maxima or a meaningful fraction of the (L^1) mass.
+
+A Fourier proof is still logically possible, but it would now need:
+
+[
+\boxed{
+\text{signed cancellation among essentially the full spectrum},
+}
+]
+
+not a conventional major/minor-arc reduction. That is close to evaluating the target fiber directly by Fourier inversion, rather than simplifying it.
+
+---
+
+# 3. What the SSR return says about tower rigidity
+
+The tower return has four important implications.
+
+## 3.1 Intermediate classes are overwhelmingly maximally noncontractive
+
+Of (14{,}640) intermediate levels,
+
+[
+13{,}496
+]
+
+had full additive order (D), a proportion of
+
+[
+0.9218579\ldots.
+]
+
+So the typical tower does not move through smaller quotient obstructions. It remains in the hardest possible class through most levels.
+
+This eliminates the hope that peeling usually creates:
+
+* a proper-divisor projection;
+* a lower-order residual;
+* a progressively smaller obstruction;
+* or a natural arithmetic stopping time.
+
+Multiplication by (2) is an automorphism of the odd cyclic group, and the computation shows that the mask additions ordinarily do not alter full-order behavior.
+
+## 3.2 Endpoint maps are nearly injective
+
+Among (5{,}840) positive bridges there were
+
+[
+5{,}789
+]
+
+distinct endpoint classes. Only (51) collision pairs occurred, the maximum fiber size was (2), and no same-height endpoint collision occurred.
+
+Thus the endpoint map behaves much more like a sparse hash than a many-to-one quotient:
+
+[
+L\longmapsto \Phi_{n,u}(L).
+]
+
+This is bad for descent. A class-preserving simplification needs substantial fibers from which to select a smaller or simpler representative. The finite data instead show almost no redundancy, particularly within a fixed height.
+
+The collisions also had different tower signatures, so the endpoint class does not determine the tower geometry. The situation is therefore adverse in both directions:
+
+[
+\boxed{
+\begin{aligned}
+&\text{too few equal-class bridges for class-fiber descent},\
+&\text{but class equality does not rigidly determine geometry.}
+\end{aligned}}
+\tag{4}
+]
+
+## 3.3 Residual activity is not a scarce resource
+
+The `class` and `residual` activity statistics agree in the panel. Activity persists at every scale rather than appearing at isolated exceptional levels. But the boundary budget is even larger, so this persistence creates no contradiction.
+
+## 3.4 Carry abundance is not coercive
+
+Most bridges had more carry events than boundary events:
+
+[
+5{,}572\text{ positive deficits},
+\qquad
+101\text{ zero},
+\qquad
+167\text{ negative}.
+]
+
+Yet every one of these objects is a perfectly legal nonterminal tower. Carry abundance therefore does not distinguish proximity to terminal closure. It is derived complexity, not necessarily obstruction complexity.
+
+---
+
+# 4. The strongest strategic inference
+
+The evidence now supports the following hunch:
+
+[
+\boxed{
+\text{Uniform row-by-row exclusion is unlikely to be analytically tractable
+through intrinsic fixed-row bridge geometry alone.}
+}
+]
+
+The reason is not merely that the formulas have become complicated. It is that every attempted simplification has led to one of two outcomes:
+
+1. **Exact collapse:** the new condition is a canonical lift or unit transform of the original endpoint class.
+2. **Adversarial saturation:** generic legal bridges satisfy the proposed local or multiscale conditions while retaining a primitive nonzero endpoint obstruction.
+
+The remaining fixed-row problem is approximately:
+
+[
+\boxed{
+\begin{gathered}
+\text{Given an exponentially sparse, nearly injective, apparently
+pseudorandom map}\
+\Phi_{n,u}:\mathcal L_{u,z}\longrightarrow\mathbb Z/D\mathbb Z,\
+\text{prove deterministically that one specified residue is absent.}
+\end{gathered}}
+\tag{5}
+]
+
+The sparsity makes absence likely. It does not make absence analytically accessible. SZA-R1 already proves that the legal pushforward is exponentially far from uniform, so ordinary mixing cannot be used. 
+
+At this point the fixed-row formulation appears to have roughly the same effective complexity as the original cycle-exclusion problem. It has reorganized and clarified that complexity, but it has not reduced it.
+
+---
+
+# 5. What cannot be claimed
+
+Three stronger statements are not justified:
+
+[
+\text{“No fixed-row proof exists.”}
+]
+
+A global determinant identity, sign-reversing involution, exact algebraic factorization, or other as-yet-unknown theorem could still prove the zero fiber empty.
+
+[
+\text{“Fourier methods can never work.”}
+]
+
+A genuinely signed, global Fourier identity could work. What is now nonviable is bounded-seam major-arc classification combined with absolute-value control.
+
+[
+\text{“Terminal towers behave just like nonterminal towers.”}
+]
+
+There are no terminal examples. A theorem could use exact endpoint zero in an essential nonlinear way. But such a theorem would now have to produce a new global identity immediately; deriving any of the already-audited local, suffix, seam, carry, window, or full-order conditions would not suffice.
+
+This terminal-only loophole is mathematically real but strategically weak: it cannot be calibrated computationally, and repeated attempts to formulate an intermediate connector have collapsed back to the original obstruction.
+
+---
+
+# 6. Recommended closure status
+
+I would close **fixed-row bridge exclusion as a primary complexity-reducing research program**.
+
+The bridge theory should be retained as:
+
+* an exact dictionary among parity words, semimodules, characters, quotient circuits, and residual towers;
+* a source of finite certificates and low-rank results;
+* an adversarial testbed for proposed global mechanisms;
+* and a diagnostic language for any future proof arising elsewhere.
+
+It should no longer be treated as likely to yield closure through further layers of:
+
+[
+\text{caps, windows, residuals, seams, parents, suffixes, carries,
+or bounded Fourier resonance}.
+]
+
+A precise ledger formulation would be:
+
+> **Fixed-row bridge nonviability boundary.**
+> The current coprime bridge framework has not produced, and the exact and computational results substantially oppose, any intrinsic fixed-row mechanism that converts legal complexity into a monotone, contracting, bounded-exception, capacity-overrun, or spectrally compressible obstruction. All surviving formulations reduce to direct target avoidance for the complete bridge-character map. Further bridge work is warranted only upon identification of a genuinely independent global invariant or identity; additional canonical lifts or local compatibility layers are presumptively nonreducing.
+
+This is not a proof that binary-row analysis is mathematically incapable of closure. It is a strong basis for ending the present route as an open-ended search program.

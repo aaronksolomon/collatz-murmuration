@@ -1,0 +1,22 @@
+# Fixed-Row Noncompression
+
+Status: active IA Direction 10 synthesis workspace
+
+This workspace records the 2026-08-10 reconciliation that closes the
+developed fixed-row bridge-compression program as the primary IA strategy.
+The closure is strategic, not an impossibility theorem: the exact fixed-row
+zero fiber remains open, while the accumulated bridge, tower, Fourier, and
+local arithmetic layers have not supplied a coercive mechanism.
+
+## Governing Files
+
+- [Proof and claim audit](./fixed-row-noncompression-proof-audit-2026-08-10.md)
+- [Work ledger](./fixed-row-noncompression-work.md)
+- [Theory snapshots](./snapshots/README.md)
+- [IA Direction 10](../directions/ia-directions-10.md)
+- [Source SSR results](../space-scale-rigidity/space-scale-rigidity-results.md)
+- [Source SSR empirical results](../space-scale-rigidity/space-scale-rigidity-emp-results.md)
+- [Source SZA empirical results](../sparse-zero-avoidance/sparse-zero-avoidance-emp-results.md)
+
+No positive-cycle exclusion, fixed-row analytic impossibility theorem, or
+universal Fourier impossibility theorem is claimed.
