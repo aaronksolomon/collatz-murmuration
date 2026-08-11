@@ -73,7 +73,17 @@ uv run pytest tests/test_probe_<name>.py -v
 - Long or sampled probes should write append-only row records as they are
   accepted, preferably CSV or JSONL, and flush periodically.  If final sorted
   CSV output is useful, write it in addition to the streaming checkpoint file.
-- For multi-run probe series: maintain one `working_data/*summary*.md` (not separate per-run notes), cross-linked to the CSVs, with interpretation kept alongside raw-data paths.
+- For multi-run probe series: maintain one compact
+  `working_data/*summary*.md` (not separate per-run notes) as an operational
+  manifest cross-linking CSVs, logs, checkpoints, commands, exact domains,
+  and terminal counters. Avoid extended narrative interpretation there.
+- After every completed compute round, create or update one compact factual
+  compute return under the workspace `prompts/` folder. Follow the established
+  APS format: compact mathematical compute statement, exact statistics,
+  selected interesting cases if any, and artifacts/scope boundary. Include no
+  interpretation, proof-route choice, or strategic recommendation. This is
+  the default theory-handoff artifact; do not duplicate the wordier
+  `working_data/` narrative in it.
 - For plots: save PNGs under `working_data/`; link from the relevant research note.
 
 **Research terminology**
@@ -108,7 +118,11 @@ Every probe in this repo must be built to stream output — silently running pro
 - Every probe must be designed to run detached from the start using `screen`. Probes that require an attached terminal are not acceptable.
 - Launch pattern: `screen -dmS NAME /bin/zsh SCRIPT`; record session name, command, output path, log paths, and status-check command in the relevant research note.
 - Redirect both stdout and stderr to `working_data/*.log` so the full run is auditable after detachment.
-- All probe outcomes must be summarized in a `.md` file inside `working_data/` under the appropriate notes folder for that probe topic. The summary must cross-link the raw `.csv` outputs and logs and keep interpretation alongside the data paths.
+- All probe outcomes must have a compact `.md` operational manifest inside
+  `working_data/` under the appropriate notes folder. It must cross-link the
+  raw `.csv` outputs and logs and state exact domain, status, and counters;
+  reserve mathematical synthesis for the compute return, work ledger, or a
+  separately requested interpretation artifact.
 
 **Long-running jobs**
 
@@ -306,9 +320,17 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 - **Directions files** are the current forward-looking synthesis for a research
   program, layer, or domain.  Keep them standalone enough to orient new work;
   distinguish imported proved results from conjectural routes, state interfaces
-  and priorities, and link the governing work/results/proof files.  Update them
-  in place as strategy changes, date and label their status, and archive
-  superseded directions rather than leaving multiple files marked current.
+  and priorities, and link the governing work/results/proof files.  Date and
+  label their status, and archive superseded directions rather than leaving
+  multiple files marked current.  A workspace without sequential direction
+  epochs may update its current file in place for minor clarifications only.
+- For a fast-moving local research workspace, keep its established directions
+  filename as a stable pointer and place sequential active epochs such as
+  `directions/<workspace>-directions-01.md` under a local `directions/`
+  subfolder.  A material strategy change creates the next numbered file and
+  freezes the predecessor.  Keep completed computation programs and other
+  superseded strategy out of the active epoch; preserve pre-sequential material
+  in one clearly historical local directions file when needed.
 - For fast-moving IA strategy, keep the canonical root directions path as a
   stable pointer to sequential files under `integer-admissibility/directions/`.
   Maintain one active epoch with its debts embedded; freeze superseded epochs,
