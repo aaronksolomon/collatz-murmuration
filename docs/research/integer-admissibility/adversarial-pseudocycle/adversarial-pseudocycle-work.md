@@ -2,7 +2,8 @@
 
 Date opened: 2026-08-05
 
-Status: active append-only theory ledger
+Status: closed append-only theory ledger; current IA work continues in the
+[`space--scale rigidity ledger`](../space-scale-rigidity/space-scale-rigidity-work.md)
 
 This workspace records adversarial tests of the current analytic closure
 framework and develops the canonical nearest-lattice pseudocycle attached to a
@@ -1525,3 +1526,148 @@ remains open.
 No canonical directions, debt matrix, TODO, state packet, or broader
 navigation document is changed in this computation round.
 
+## Entry 23: Quantizer Turbulence, Seam--Resonance Bounds, And Nonlinear Route Proposals
+
+**Status: audited 2026-08-08; exact seam--resonance lower bounds promoted as
+`APS-R24`; padding avalanche independently reproduced; strategic synthesis
+retained without direction adoption.**
+
+The theory return is preserved byte-for-byte at
+[`quantizer-turbulence-theory-return-2026-08-08.txt`](./snapshots/quantizer-turbulence-theory-return-2026-08-08.txt),
+SHA-256
+`7c4c7a27a390c6d2d5855d99be321356c501dc0743bf4fdb1aa36c818318c80a`.
+Its claim-by-claim disposition is in
+[`quantizer-turbulence-seam-resonance-proof-audit-2026-08-08.md`](./quantizer-turbulence-seam-resonance-proof-audit-2026-08-08.md).
+
+### Promoted analytic content
+
+For any zero-mismatch corridor $I$ with complementary seam $S=I^c$, define
+
+```math
+\ell_S:=|S|,
+\qquad
+N_S:=\sum_{t\in S}(a_t+1)=n-N_I.
+```
+
+The centered decoder errors and APS-R20 corridor factorization give
+
+```math
+|h_I|<
+\min\left\{
+2^{N_S}(1-2^{-\varepsilon_{n,u}}),
+3^{\ell_S}(2^{\varepsilon_{n,u}}-1)
+\right\}.
+```
+
+Thus every nonzero seam on a sequence with
+$\varepsilon_{n,u}\to0^+$ satisfies lower bounds of order
+$\log(1/\varepsilon_{n,u})$ in both temporal length and binary mass. This is
+promoted as `APS-R24`. The return's stronger language is narrowed: no matching
+upper bound, legal near-minimizer, two-sided $\asymp$ law, or unconditional
+$O(\log n)$ critical band is established.
+
+### Finite-data interpretation and padding check
+
+The full-order total `1,059,248/1,126,477` and the `42` unit charges are exact
+recombinations of `APS-E1`. Their proximity to the uniform nonzero-residue
+coprimality baseline is a finite heuristic, not an equidistribution theorem.
+The `42` sign-canonical active words show that the specific five-phase
+$\boldsymbol\delta^\star$ template is not the whole unit-charge language, but
+they do not establish entropy, a substitution grammar, or an irreducible
+bounded $S$-unit classification after zero-subsum removal.
+
+The received inflation
+
+```math
+a^{(k)}=R^kT,
+\qquad
+\mathbf r^{\mathrm{dep},(k)}
+=(\mathbf r_R^{\mathrm{dep}})^k\mathbf r_T^{\mathrm{dep}}
+```
+
+was independently evaluated with the canonical coupled quantizers. It exactly
+reproduces support/zero-run/norm triples
+
+```math
+(4,12,2),\qquad(22,2,5),\qquad(32,2,3)
+```
+
+on $(17,10)$, $(29,17)$, and $(41,24)$. The paths are legal cyclic mechanical
+rotations on
+
+```math
+(u_k,z_k,n_k)=(12k+5,7k+3,19k+8),
+\qquad
+7u_k-12z_k=-1,
+```
+
+but $D>0$ only for $k=1,2,3$. Literal block repetition therefore both
+avalanches after the first rung and leaves the positive determinant domain at
+$k=4$. This is verified supporting evidence against the simplest fixed-block
+pumping mechanism, not a new empirical result or a rejection of
+carry-reorganized continued-fraction families.
+
+### Reconciled picture and conditional boundary
+
+The return's useful synthesis is a coordinate tradeoff. The ideal/character
+coordinate is one-dimensional, additive, and local under source moves, but is
+modular and supplies no zero-separating order. The canonical mismatch makes
+closure literal $\Delta\mathbf q=0$, but legal one-cell changes cross nearest-
+lattice walls and may be flat, localized, or row-wide as `APS-E2` proves on
+its finite domain. Proper-window state reconstruction likewise fixes a local
+candidate without removing the cyclic $D$-holonomy.
+
+The proposed **critical primitive avalanche band** combines primitive charge,
+near-minimal seam scale, positive connected parity state, atomic top mask,
+fixed-window repair, and avalanche isolation. These properties are known only
+separately on finite data. Their coexistence on an unbounded legal sequence is
+unproved. Accordingly, the proposed saturation of finite-character,
+bounded-local-energy, density, fixed-forbidden-pattern, component-extraction,
+and uniformly local/progressive descent methods remains conditional on such a
+sequence and on its stated repair and isolation hypotheses.
+
+### Candidate theory routes retained for later synthesis
+
+The return proposes four genuinely different interfaces, none adopted here as
+canonical direction:
+
+1. **Wall-crossing braid.** Resolve a quantizer jump into the ordered rational
+   half-integer crossings of the dyadic snap and parity decoder paths, then
+   seek an interlacing, winding, crossing-parity, or Maslov-type invariant.
+   The open debt is to define a coupling-invariant index and prove that exact
+   cancellation is impossible around a full legal height lift.
+2. **Continued-fraction renormalization.** Attach boundary state and fractional
+   Green data to Christoffel blocks. A recurrent orbit would yield an
+   unbounded primitive-seam family; a proof of no recurrent orbit could yield
+   a well-founded monodromy invariant. Neither branch is established.
+3. **Fourier anti-concentration.** For the legal obstruction class
+   $\chi(L)\in\mathbb Z/D\mathbb Z$, study the transfer-operator sums
+   $Z_{u,z}(k)$ and the exact zero count
+   $D^{-1}\sum_k Z_{u,z}(k)$. The proposed major/minor-arc split has no
+   cancellation estimate, and the required absolute error below one remains
+   a major debt.
+4. **Residual-tower first hit.** Retain every clipped canonical residual and
+   seek a theorem that a nested legal tower cannot first hit zero at its top.
+   No tower invariant or first-hit exclusion is yet proved.
+
+The proposed compute order is also preserved without execution: mountain-pass
+bottlenecks from primitive seams in the complete $u=17$ graphs; exact dyadic
+and parity wall-crossing braids on every one-cell edge; prime-power seam-charge
+histograms conditioned on seam and top geometry; a direct-by-construction
+completion of the coupled $(29,17)$ domain; and a durable regression for the
+verified $R^kT$ padding avalanche. These are neutral falsification targets,
+not a selection among the candidate theory routes.
+
+### Symbol reconciliation and document boundary
+
+The return's $\varepsilon$ is written $\varepsilon_{n,u}$. Its collision-prone
+$r_S,M_S$ become $\ell_S,N_S$; its local
+$\mathbf d=\mathsf A^{-1}\Delta\mathbf q$ becomes
+$\boldsymbol\xi^\Delta$; and its $h_S$ remains the canonical $h_I$ for
+$I=S^c$. The top mask remains $\mathbf e^J$ and both quantizers are functions
+of one `APS-R23` parent-depth path.
+
+No canonical directions, debt matrix, TODO, state packet, README/navigation,
+or broader strategy document is changed. Promotion of the proposed nonlinear
+routes or the critical-band definition awaits an explicit strategy
+reconciliation.

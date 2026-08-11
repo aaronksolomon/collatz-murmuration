@@ -2769,6 +2769,115 @@ not prove that a primitive seam occurs in an unbounded legal family, that a
 finite seam grammar exists, or that bounded-local methods are asymptotically
 insufficient.
 
+## APS-R24. Zero-Corridor Seam--Resonance Lower Bounds
+
+**Status: Proved for every zero-mismatch corridor of a canonical coupled
+parent in the common result context.**
+
+**Bound Result.** Let $I=[p,q)$ be a cyclic zero-mismatch corridor and retain
+$N_I$, $h_I$, and $S=I^c$ from APS-R20. Define
+
+```math
+\ell_I:=|I|,
+\qquad
+\ell_S:=|S|=u-\ell_I,
+\qquad
+N_S:=\sum_{t\in S}(a_t+1)=n-N_I.
+```
+
+Then
+
+```math
+\boxed{
+|h_I|
+<
+\min\left\{
+2^{N_S}\left(1-2^{-\varepsilon_{n,u}}\right),
+3^{\ell_S}\left(2^{\varepsilon_{n,u}}-1\right)
+\right\}.}
+\tag{APS-R24.1}
+```
+
+For $h_I\ne0$, equivalently,
+
+```math
+\boxed{
+N_S>
+\log_2|h_I|
+-\log_2\left(1-2^{-\varepsilon_{n,u}}\right),
+}
+\tag{APS-R24.2}
+```
+
+```math
+\boxed{
+\ell_S>
+\log_3|h_I|
+-\log_3\left(2^{\varepsilon_{n,u}}-1\right).
+}
+\tag{APS-R24.3}
+```
+
+Consequently, along any sequence of nonzero seams with
+$\varepsilon_{n,u}\to0^+$,
+
+```math
+\boxed{
+N_S>
+\log_2\frac1{\varepsilon_{n,u}}
+-\log_2(\log 2)+O(\varepsilon_{n,u}),
+\qquad
+\ell_S>
+\log_3\frac1{\varepsilon_{n,u}}
+-\log_3(\log 2)+O(\varepsilon_{n,u}).
+}
+\tag{APS-R24.4}
+```
+
+In particular, a nonzero seam with bounded $\ell_S$ cannot persist while
+$\varepsilon_{n,u}\to0^+$.
+
+**Proof.** Put
+
+```math
+\boldsymbol\xi^\Delta:=\mathsf A^{-1}\Delta\mathbf q.
+```
+
+Each of the two canonical decoder errors belongs coordinatewise to
+$(-1/2,1/2)$, so their difference satisfies
+$\boldsymbol\xi^\Delta\in(-1,1)^u$. By the transfer-character identity,
+
+```math
+C_t=\operatorname{Char}_{a,t}(\Delta\mathbf q)
+=D\xi_t^\Delta,
+```
+
+and hence $|C_t|<D$. APS-R20.6 gives
+$C_p=2^{N_I}h_I$ and $C_q=3^{\ell_I}h_I$. Therefore
+
+```math
+2^{N_I}|h_I|<D,
+\qquad
+3^{\ell_I}|h_I|<D.
+```
+
+Using
+
+```math
+D=2^n\left(1-2^{-\varepsilon_{n,u}}\right)
+=3^u\left(2^{\varepsilon_{n,u}}-1\right)
+```
+
+and $N_S=n-N_I$, $\ell_S=u-\ell_I$ proves APS-R24.1. Taking logarithms
+gives APS-R24.2--APS-R24.3. If $h_I\ne0$, then $|h_I|\ge1$; the expansions
+$1-2^{-\varepsilon}=(\log 2)\varepsilon+O(\varepsilon^2)$ and
+$2^\varepsilon-1=(\log 2)\varepsilon+O(\varepsilon^2)$ prove APS-R24.4.
+$\square$
+
+**Discussion.** APS-R24 is a necessary lower bound. It does not prove that a
+seam attaining this scale exists, does not give an upper bound, and therefore
+does not establish the proposed two-sided ``critical $O(\log n)$ seam'' band.
+
 ## Consequences And Open Boundary
 
 The proved implication is
@@ -2818,7 +2927,9 @@ and that the seam phases separately admit a positive exact local parent
 trajectory, leaving one global holonomy as the sole obstruction. APS-R23
 reparameterizes every legal parent by one coupled depth path and generalizes
 the finite unit-charge calculation to the exact order formula
-$D/\gcd(D,h_I)$ for every zero-corridor seam charge.
+$D/\gcd(D,h_I)$ for every zero-corridor seam charge. APS-R24 forces every
+nonzero seam to grow in both temporal length and binary mass as the row excess
+$\varepsilon_{n,u}$ tends to zero.
 None of these results excludes the final exact hit, produces a proper neutral
 component, or proves legal realizability of the abstract seam family.
 
@@ -2875,3 +2986,4 @@ pseudocycle tests are not theorems.
 | `APS-R21` | eleventh return, abstract primitive unit-seam family | `IA-R1`, mechanical balancedness |
 | `APS-R22` | twelfth return, maximal-cokernel-order and local seam repair | `APS-R20`, `APS-R20` compute support |
 | `APS-R23` | thirteenth return, corrected parent-depth and seam-order normal form | `APS-R20`, `APS-R22` order argument |
+| `APS-R24` | fourteenth return, seam--resonance uncertainty law | `APS-R1`, `APS-R20` |

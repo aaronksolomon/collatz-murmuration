@@ -1,26 +1,26 @@
 # Adversarial Pseudocycle
 
-Status: active contained IA theory workspace; no analytic-nonviability,
-permanent-nonrejoining, or positive-cycle exclusion claimed
+Status: locally dormant IA source workspace under Direction 10; no
+analytic-nonviability, permanent-nonrejoining, or positive-cycle exclusion
+claimed
 
-This workspace records adversarial assessments of analytic closure and owns
-the canonical nearest-lattice pseudocycle attached to a legal bridge. Its
-proved layer gives the periodic near-resonant Green normal form, bounded
-transfer residuals, quantized lattice excursions,
-endpoint valuation tomography, a positive defect-quotient circuit, the exact
-two-correction branch, the repaired minimal-top-peel implication, the exact
-inverse-top snap collision, collision-state wall geometry, and repaired
-predecessor divisibility.
+This workspace owns the canonical nearest-lattice pseudocycle, coupled
+quantizer mismatch, residual tower, parent-depth normal form, and seam
+charge/order attached to a legal bridge. It remains the authoritative seam,
+quantizer, tower, and finite adversarial evidence module. Its former
+Direction-08 support program is frozen; the active IA synthesis lives in
+[`fixed-row-noncompression/`](../fixed-row-noncompression/).
 
 ## Current Files
 
-- [Results](./adversarial-pseudocycle-results.md) — `APS-R1`--`APS-R22` and the
+- [Results](./adversarial-pseudocycle-results.md) — `APS-R1`--`APS-R24` and the
   exact open boundary.
+- [Empirical results](./adversarial-pseudocycle-emp-results.md) — exact finite
+  seam-spectrum and adjacency findings `APS-E1`--`APS-E2`.
 - [Work ledger](./adversarial-pseudocycle-work.md) — append-only provenance for
-  theory returns, completed probes, and the dense-collision compute plan.
-- [Local directions](./adversarial-pseudocycle-directions.md) — the accepted
-  dense recurrence-to-reduction program without changing canonical IA
-  directions.
+  theory returns, completed probes, and strategy handoffs.
+- [Local directions](./adversarial-pseudocycle-directions.md) — the frozen
+  Direction-08 supporting role for major-arc and tower-overlap certificates.
 - [Proof and symbol audit](./adversarial-pseudocycle-proof-audit-2026-08-05.md)
   — claim disposition, algebraic verification, scope repairs, and overlap.
 - [Initial survey audit](./coercivity-state-survey-proof-audit-2026-08-05.md) —
@@ -36,6 +36,10 @@ predecessor divisibility.
   — canonical parent obstruction, seam factorization, and `APS-R20`--`APS-R21`.
 - Work-ledger Entry 18 and its immutable source snapshot record the
   maximal-torsion and local-repair audit promoted as `APS-R22`.
+- [Corrected parent-depth and seam-order audit](./corrected-adversarial-assessment-proof-audit-2026-08-08.md)
+  — `APS-R23` and the coupled notation repair.
+- [Quantizer-turbulence and seam--resonance audit](./quantizer-turbulence-seam-resonance-proof-audit-2026-08-08.md)
+  — `APS-R24`, finite padding verification, and the boundary handed to SZA.
 - [Snapshots](./snapshots/) — immutable received theory material.
 
 ## Imported Owners

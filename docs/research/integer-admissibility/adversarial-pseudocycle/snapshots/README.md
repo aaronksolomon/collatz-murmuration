@@ -42,3 +42,5 @@ used handoff artifact even though the promoted APS results postdate its stated
   `2a0f735c33712304397dc18cbab8b7a40229ab0470f0f2b7e8be2697a885401e`.
 - `corrected-adversarial-assessment-theory-return-2026-08-08.txt` — SHA-256
   `77b8f09c37e1a27c8a207da09f8f02b2857933751d26730056c8c7ec4cab9d73`.
+- `quantizer-turbulence-theory-return-2026-08-08.txt` — SHA-256
+  `7c4c7a27a390c6d2d5855d99be321356c501dc0743bf4fdb1aa36c818318c80a`.
