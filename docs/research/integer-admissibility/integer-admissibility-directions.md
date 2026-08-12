@@ -2,6 +2,8 @@
 
 Date: 2026-08-10
 
+Administrative update: 2026-08-11
+
 Status: stable pointer; not a theorem statement
 
 The active IA strategy is
@@ -33,17 +35,18 @@ The accepted sparse-zero-avoidance reset is preserved in
 The accepted fixed-row noncompression reset is preserved in
 [`snapshots/ia-fixed-row-noncompression-reconciliation-2026-08-10.md`](./snapshots/ia-fixed-row-noncompression-reconciliation-2026-08-10.md).
 
-[`State Packet 12`](./state-packets/ia-state-packet-12.md) is the
-task-neutral mathematical baseline through `APS-R24` and `SZA-R1`--`SZA-R5`.
-It is Packet 11 plus the CTF top-entrance/top-coordinate repair and otherwise
-retains the same theorem boundary. It reflects the theorem boundary accepted
-under Direction 08 without importing this epoch's priorities, debts, or work
-order.
-The post-packet `SZA-R6`--`SZA-R22` and `SSR-R1`--`SSR-R5` boundary is
-governed by the SZA and space--scale results files plus the theory result
-index. `SZA-E1` and `SSR-E1` record the two durable finite constraints that
-govern the Direction 10 stopping decision. Their staged Packet 12 integration is governed by the
-[`refresh TODO`](./state-packets/ia-state-packet-12-refresh-todo.md).
+[`State Packet 12`](./state-packets/ia-state-packet-12.md) is the frozen
+task-neutral mathematical baseline through `SZA-R22`, `SSR-R5`, and the
+reviewed `SZA-E1`/`SSR-E1` finite boundaries. It completed its staged refresh
+and transfer-invariance scope repair before the 2026-08-11 theory pass. Its
+[`provenance companion`](./state-packets/ia-state-provenance-12.md) governs
+the exact frozen identity and use boundary.
+
+The post-packet `AOP-R1`--`AOP-R14` layer is governed by the
+[`actual-orbit-packing results`](./actual-orbit-packing/actual-orbit-packing-results.md).
+Its current local strategy is
+[`AOP Direction 01`](./actual-orbit-packing/directions/actual-orbit-packing-directions-01.md),
+which refines only Direction 10 Route C and debt `IA-10/D3`.
 
 Governing results files and the
 [`theory result index`](../theory-result-index.md) govern mathematical claims.

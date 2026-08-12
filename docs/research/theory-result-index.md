@@ -3005,6 +3005,269 @@ Source:
   charged crossing object, while their continuation boundary remains
   different.
 
+### 1.2m Actual-orbit packing
+
+Source:
+[`actual-orbit-packing-results.md`](integer-admissibility/actual-orbit-packing/actual-orbit-packing-results.md).
+
+- **Positive-gap rank equals local-minimum count (AOP-R1).** — *Proved for
+  every least-period nontrivial positive integer cycle; the numerical floor
+  imports Hercher's Theorem 23.* The temporal positive-gap rank is exactly the
+  number $m$ of local minima, and therefore
+
+  ```math
+  r_{\mathrm{def}}=m\ge92.
+  ```
+
+- **Odd-state integer packing (AOP-R2).** — *Proved for every cycle in the
+  AOP common context.* The exact product and distinct-odd-integer spacing give
+
+  ```math
+  \Lambda_{n,u}
+  =\prod_{x\in\mathcal O}\left(1+\frac1{3x}\right),
+  \qquad
+  \Lambda_{n,u}^{6}
+  <1+\frac{2u}{x_{\min}-1},
+  ```
+
+  hence
+  $u>(x_{\min}-1)(2^{6\varepsilon_{n,u}}-1)/2$.
+
+- **Local-minimum excursion packing (AOP-R3).** — *Proved for every cycle in
+  the AOP common context.* Factoring the product over maximal odd runs gives
+
+  ```math
+  \Lambda_{n,u}
+  =\prod_{i=1}^{r_{\mathrm{def}}}
+  \left(1+
+  \frac{1-(2/3)^{K_i^{\mathrm{odd}}}}{x_i^{\mathrm{loc}}}
+  \right),
+  \qquad
+  \Lambda_{n,u}^{2}<1+\frac{2r_{\mathrm{def}}}{x_{\min}-1}.
+  ```
+
+- **Verified-basin slabs and ground-rung bounds (AOP-R4).** — *Proved
+  conditional on the verified basin below $2^{71}$; the ground-rung clause
+  also imports `SDP-R18l.4`.* Parity sharpens the common factor to $2^{70}$:
+
+  ```math
+  u>2^{70}(2^{6\varepsilon_{n,u}}-1),
+  \qquad
+  r_{\mathrm{def}}>2^{70}(2^{2\varepsilon_{n,u}}-1).
+  ```
+
+  Thus $u\le63\cdot2^{70}$ forces the closest row
+  $n=\lceil u\lambda_3\rceil$. On the coprime ground rung,
+  $r_{\mathrm{def}}>1.877940548\times10^{24}$,
+  $u>4.760635622\times10^{30}$, and
+  $n>7.545428940\times10^{30}$.
+
+- **Exact two-adic--Archimedean packing envelope (AOP-R5).** — *Proved for
+  every cycle in the AOP common context.* If
+  $B_j^{\mathrm{val}}=\#\{x\in\mathcal O:v_2(x+1)=j\}$, then
+  $B_1^{\mathrm{val}}=r_{\mathrm{def}}$, the counts are nonincreasing and sum
+  to $u$, and exact congruence-class spacing gives a finite product envelope
+  for $2^{\varepsilon_{n,u}}$. No optimizing profile or exclusion region is
+  claimed.
+
+- **Actual-orbit excursion rows (AOP-R6).** — *Proved for consecutive local
+  minima of every cycle in the AOP common context.* Each excursion satisfies
+
+  ```math
+  2^{n_i^{\mathrm{exc}}}x_{i+1}^{\mathrm{loc}}
+  =3^{K_i^{\mathrm{odd}}}x_i^{\mathrm{loc}}
+  +3^{K_i^{\mathrm{odd}}}-2^{K_i^{\mathrm{odd}}},
+  ```
+
+  and the sign of
+  $\varepsilon_i^{\mathrm{exc}}=n_i^{\mathrm{exc}}-
+  K_i^{\mathrm{odd}}\lambda_3$ is exactly the sign of
+  $x_i^{\mathrm{loc}}-x_{i+1}^{\mathrm{loc}}$. No cancellation-rigidity
+  consequence is claimed.
+
+- **Whole-language affine trace identity (AOP-R7).** — *Proved for every
+  positive row $D>0$.* For $M(t)=P_0+tP_1$,
+
+  ```math
+  [t^u]\operatorname{Tr}M(t)^n
+  =D\cdot\#\{w\in\{0,1\}^n:|w|_1=u,\ D\mid\rho(w)\}.
+  ```
+
+  If $\gcd(n,u)=1$, division by $nD$ counts closure necklaces. This is an
+  exact encoding of the existing zero fiber, not a new coercive obstruction.
+
+- **Three-free packing and even-run parity (AOP-R8).** — *Proved for every
+  least-period nontrivial positive cycle.* No cycle state is divisible by
+  three. Consequently
+
+  ```math
+  2^{9\varepsilon_{n,u}}
+  <1+\frac{3u}{x_{\min}-5/2}.
+  ```
+
+  If $a_{\text{even-odd}}$ counts odd even-run lengths, it is exactly
+  the number of odd cycle states congruent to $1\pmod3$. Packing the two
+  nonzero mod-$3$ classes separately gives the stronger profile-sensitive
+  product `AOP-R8.6`.
+
+- **Run-tail profile and universal rank bound (AOP-R9).** — *Proved for every
+  cycle in the AOP common context.* The exact valuation/run-tail profile
+  $B_j^{\mathrm{val}}$ satisfies
+
+  ```math
+  \varepsilon_{n,u}\log2
+  <\frac2{x_{\min}}
+  +\sum_{j\ge1}\frac1{3^{j+1}}
+  \log\left(1+
+  \frac{3\cdot2^{j-1}B_j^{\mathrm{val}}}{x_{\min}}
+  \right).
+  ```
+
+  Hence
+
+  ```math
+  r_{\mathrm{def}}
+  >\frac{x_{\min}}6
+  \left(e^{-12/x_{\min}}2^{6\varepsilon_{n,u}}-1\right).
+  ```
+
+  No optimizing profile is claimed.
+
+- **Strengthened verified-basin bounds (AOP-R10).** — *Proved conditional on
+  the verified basin below $2^{71}$; the ground-rung branch also imports
+  `SDP-R18l.4`.* On that branch,
+
+  ```math
+  u>2.015377036247\times10^{35},
+  \qquad
+  r_{\mathrm{def}}>1.586878540675\times10^{30},
+  \qquad
+  n>3.194297027267\times10^{35}.
+  ```
+
+  More generally, $u\le4.0218\times10^{23}$ forces
+  $0<\varepsilon_{n,u}<1$ and $n=\lceil u\lambda_3\rceil$. The exact formulas
+  in `AOP-R10` govern these downward-truncated decimals.
+
+- **Nested actual first-hit row ladder (AOP-R11).** — *Proved for every cycle
+  in the AOP common context; the $j=0$ member refines `COI-R5`.* Rooting at
+  $x_{\min}$ and writing $s_t=t-u_t\lambda_3$, every integer
+  $0\le j<\varepsilon_{n,u}$ has a canonical first hit
+
+  ```math
+  j<s_{\tau_j}<j+1,
+  \qquad
+  \tau_j=\lceil u_j^{\mathrm{FH}}\lambda_3\rceil+j.
+  ```
+
+  For $j\ge1$,
+  $u_j^{\mathrm{FH}}>(x_{\min}-5/2)(2^{9j}-1)/3$. These are nested actual
+  integer segments, not smaller cycles.
+
+- **Closest-row first-hit lift (AOP-R12).** — *Proved for the canonical
+  $j=0$ prefix.* If it is proper, its endpoint displacement satisfies
+
+  ```math
+  0<e_{\mathrm{FH}}
+  <\frac{x_{\min}}{3(x_{\min}-5/2)}K,
+  \qquad
+  3^{-K}\rho(w)\equiv e_{\mathrm{FH}}\pmod{D_K}.
+  ```
+
+  The suffix returns $x_{\min}+e_{\mathrm{FH}}$ to $x_{\min}$. The
+  displacement is not proved smaller than $D_K$, so it is an integer lift,
+  not necessarily the least positive residue representative.
+
+- **Exact actual-orbit two--three-adic cylinders (AOP-R13).** — *Proved for
+  every cycle in the AOP common context.* An odd-run state at depth $j$ and
+  remaining two-adic depth $r$ lies in one class modulo
+  $2^{r+1}3^j$. A local minimum lies in one adjacent-excursion class modulo
+
+  ```math
+  2^{K_i^{\mathrm{odd}}+K_i^{\mathrm{even}}+1}
+  3^{K_{i-1}^{\mathrm{odd}}}.
+  ```
+
+  These cylinders give the exact separable product envelope `AOP-R13.5`.
+
+- **Deterministic cylinder-capacity exclusion (AOP-R14).** — *Proved as a
+  necessary criterion for every fixed cyclic excursion skeleton.* If
+  $C_{\mathcal S}(Y)$ is the exact adjacent-cylinder capacity below $Y$, then
+
+  ```math
+  C_{\mathcal S}(Y)
+  >\frac{
+  \varepsilon_{n,u}\log2-r_{\mathrm{def}}/Y
+  }{
+  x_{\min}^{-1}-Y^{-1}
+  }
+  ```
+
+  whenever the numerator is positive. A single violating $Y$ excludes that
+  skeleton. No uniform deficit over all skeletons is proved.
+
+- **Exact run-tail order-ideal optimization (AOP-R15).** — *Proved.* For
+  fixed $(x,r_{\mathrm{def}},u)$, the `AOP-R9.1` profile objective is the weight of a Ferrers
+  ideal with marginals
+
+  ```math
+  \omega_{j,m}(x)
+  =3^{-(j+1)}
+  \log\frac{x+3\cdot2^{j-1}m}
+  {x+3\cdot2^{j-1}(m-1)},
+  ```
+
+  strictly decreasing in both $j$ and $m$. Threshold ideals are exactly the
+  maximizers and every legal one-box local maximum is global. If $D>0$ and
+  $x\ge6u$, the unique optimizer over all feasible run ranks is
+
+  ```math
+  (\min\{u,z\},u-\min\{u,z\}).
+  ```
+
+  Substitution gives the exact optimized `AOP-R9.1` row envelope; it does not
+  by itself improve the registered period floor.
+
+- **Counterfactual adjacent-cylinder matching gate (AOP-R16).** — *Proved as
+  a necessary condition for a fixed skeleton's positive integral
+  completion.* The exact adjacent cylinders and distinct local minima define
+  a finite maximum-weight matching
+
+  ```math
+  \operatorname{MatchCap}_{x_\star}(\mathcal S).
+  ```
+
+  Only the first $r_{\mathrm{def}}$ members of each progression are needed,
+  and every completion with minimum at least $x_\star$ satisfies
+  $\log\Lambda_{n,u}\le\operatorname{MatchCap}_{x_\star}(\mathcal S)$.
+  Strict failure excludes the skeleton without first observing exact closure.
+
+- **Proper first-hit local-minimum CRT gate (AOP-R17).** — *Proved on the
+  proper first-hit branch under the displayed $K$ threshold.* If
+
+  ```math
+  K<\frac{511}{3}\left(x_{\min}-\frac52\right),
+  ```
+
+  the first-hit endpoint is a local minimum. The prefix class modulo $D_K$
+  and the difference of its two endpoint cylinders combine by CRT. The least
+  positive combined lift must be smaller than the exact `AOP-R12.2`
+  displacement bound; failure excludes that completion. The full-period
+  zero-displacement branch is outside this result.
+
+- **Homogeneous excursion-block compression (AOP-R18).** — *Proved.* With
+  $y_i=x_i^{\mathrm{loc}}-1$, each excursion satisfies
+
+  ```math
+  2^{k+\ell}y_{i+1}
+  =3^ky_i+2\cdot3^k-2^k(1+2^\ell).
+  ```
+
+  The forcing vanishes exactly at $(k,\ell)=(1,1)$. A block of $h$ such
+  excursions gives $y_{i+h}=(3/4)^hy_i$ and exact congruences modulo $4^h$
+  and $3^h$. The number of nonhomogeneous excursions is at most
+  $(u-r_{\mathrm{def}})+(z-r_{\mathrm{def}})$.
+
 ### 1.3 AB minimax
 
 Source: [`ab-minimax-results.md`](ab-minimax/ab-minimax-results.md).

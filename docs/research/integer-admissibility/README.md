@@ -21,25 +21,27 @@ excluded legal channel.
   10 synthesis recording the strategic closure of the developed fixed-row
   compression program and the novelty gates for global, norm, orbit, and
   adversarial kernel-core routes.
+- [Actual-orbit packing](./actual-orbit-packing/) — audited first theory return
+  and cokernel-corrected follow-up from frozen Packet 12, containing the
+  local-minimum floor, mod-$3$/valuation packing bounds, nested first-hit
+  segments, actual-orbit residue cylinders, capacity criteria, excursion
+  identities, and affine trace identity. Its accepted local strategy is
+  [AOP Direction 02](./actual-orbit-packing/directions/actual-orbit-packing-directions-02.md),
+  refining IA Direction 10 Route C without reprioritizing the other IA routes.
 - [Space--scale rigidity](./space-scale-rigidity/) — completed Direction 09
   source for the global legal mask-chain zero fiber, canonical tower
   reconstruction, capacity barrier, and exact small-row activity census.
 - [Sparse zero-avoidance](./sparse-zero-avoidance/) — locally dormant completed
   program recording the failed developed Fourier, connector, window,
   one-level parent, and valuation-reset routes.
-- [State Packet 12](./state-packets/ia-state-packet-12.md) — the accepted
-  current self-contained, task-neutral handoff through `APS-R24`,
-  `SZA-R1`--`SZA-R5`, and the reviewed APS finite-constraint boundary.
-  It is the surgical successor to Packet 11, adding only the explicit CTF
-  top-entrance/top-coordinate connector; its theorem boundary is unchanged.
-  It reflects the theorem
-  state accepted under Direction 08 while leaving strategy and priorities in
-  the directions file. Its
+- [State Packet 12](./state-packets/ia-state-packet-12.md) — the frozen
+  accepted self-contained, task-neutral handoff through `SZA-R22`, `SSR-R5`,
+  and the reviewed `SZA-E1`/`SSR-E1` finite boundaries. It presents the
+  post-compression theorem state and Direction 10 open interfaces while
+  leaving strategy and priorities in the directions file. Its
   [provenance companion](./state-packets/ia-state-provenance-12.md) records the
-  exact Packet 11 baseline, repair sources, and validation.
-  Post-packet results `SZA-R6`--`SZA-R22` and `SSR-R1`--`SSR-R5` are indexed
-  separately in their governing results files pending the staged
-  [Packet 12 refresh](./state-packets/ia-state-packet-12-refresh-todo.md).
+  frozen pre-refresh baseline, source disposition, deterministic assembly,
+  validation record, and theory-use boundary.
   [Packet 11](./state-packets/ia-state-packet-11.md) remains the frozen exact
   SZA theory-round baseline. [Packet 10](./state-packets/ia-state-packet-10.md)
   remains the frozen exact
@@ -118,6 +120,7 @@ Each retained workspace states its current role in its own README.
 | [Word-floor exclusion](./word-floor-exclusion/) | Frozen Archimedean classification module; its standalone terminal route is closed. |
 | [Order-Apéry carry](./order-apery-carry/) | Retained all-row positive theorem source; ER and MCC are secondary open interfaces rather than current IA P0. |
 | [Fixed-row noncompression](./fixed-row-noncompression/) | Active IA synthesis and novelty-gate workspace after closure of the developed fixed-row compression program. |
+| [Actual-orbit packing](./actual-orbit-packing/) | Active theorem source for actual-cycle state spacing, mod-$3$/valuation packing, first-hit lifts, exact orbit cylinders, capacity criteria, excursion rows, and the whole-language affine trace. |
 | [Space--scale rigidity](./space-scale-rigidity/) | Completed global mask-chain zero-fiber, space--scale capacity, and adversarial-census source workspace. |
 | [Sparse zero-avoidance](./sparse-zero-avoidance/) | Locally dormant source for exact failed-route boundaries and surviving SZA theorems. |
 | [Green envelope and integer shadowing](./green-envelope-shadowing/) | Active cross-module dynamics layer for envelope legality, crossing-flux purification, and integer shadowing. |

@@ -2,6 +2,8 @@
 
 Date: 2026-08-10
 
+Administrative update: 2026-08-11
+
 Status: active working IA direction; not a proof claim
 
 Supersedes:
@@ -31,7 +33,8 @@ The residual/carry tower, proper windows, connectors, seams, holonomy,
 Fourier characters, Knight arithmetic, and flat-core polynomial either
 reconstruct the same endpoint obstruction, impose locally satisfiable
 constraints, or have failed in the specific analytic mechanisms developed.
-`SSR-R5` closes every one-event-per-level boundary charge. `SSR-E1` shows
+`SSR-R5` closes the declared ordinary unit-capacity one-event-per-level
+boundary charge. `SSR-E1` shows
 that carry multiplicity can exceed the ordinary boundary budget strongly on
 the exact small-row panel, but supplies no terminal discriminator. `SZA-E1`
 closes the fixed bounded-complement/bounded-seam inverse classifier on its
@@ -66,10 +69,12 @@ question is whether a nontrivial legal positive-row flat core can lie in the
 evaluation kernel. Existing fixed-row dictionaries make this question exact;
 they do not answer it.
 
-The cyclic cokernel also implies that another additive fixed-row modular
-invariant cannot be independent: it factors through the same cyclic class.
-A new obstruction must escape at least one of fixed-row, linear, additive,
-or local form.
+The cyclic cokernel also implies that every additive fixed-row modular
+invariant which is unchanged by adding a transfer-image element factors
+through the same cyclic class. The Smith-form theorem alone makes no such
+claim for an arbitrary additive or local bridge statistic. A new obstruction
+must therefore either fail transfer-invariance or escape at least one of
+fixed-row, linear, additive, or local form.
 
 ## 3. Active Route Classes
 
@@ -101,6 +106,13 @@ relation between distinct rows, that is absent from one fixed
 $(n,u)$ bridge language. A viable quantity must have an exact evolution or
 comparison law and a demonstrable terminal incompatibility.
 
+The active local implementation of this route is
+[`Actual-Orbit Packing Direction 02`](../actual-orbit-packing/directions/actual-orbit-packing-directions-02.md).
+Its proved layer `AOP-R1`--`AOP-R14` supplies exact packing, first-hit,
+excursion, cylinder, and fixed-skeleton capacity laws outside the developed
+bridge-local compression stack. It has not yet supplied a uniform
+cycle-completion incompatibility, so Route C remains open.
+
 ### D. Adversarial Legal-Kernel Construction
 
 Try to construct legal aperiodic flat cores in the evaluation kernel, or a
@@ -116,7 +128,7 @@ positive cycle exists.
 |---|---|---|---|
 | IA-10/D1 | P0 | Global-identity candidate | State an exact whole-language identity and prove that its nontrivial side is not another character expansion or endpoint-class lift. |
 | IA-10/D2 | P0 | Norm/product separator | Define $N(L)$ and prove both divisibility under closure and the strict legal size/nonvanishing bound. |
-| IA-10/D3 | P0 | Outside-row invariant | Define an actual-orbit, nonlinear, or cross-row observable with exact dynamics and show why it is not determined by the fixed-row endpoint class. |
+| IA-10/D3 | P0 | Outside-row invariant | Upgrade the proved `AOP-R1`--`AOP-R18` actual-orbit and first-hit laws to a uniform incompatibility with cycle completion; local work is governed by AOP Direction 02. |
 | IA-10/D4 | P0 adversarial | Legal kernel-core construction | Construct or exclude a scalable legal flat-core syzygy while preserving every coefficient, value, and legality constraint. |
 | IA-10/D5 | P1 metatheory | Observable noncompression class | Prove a useful class theorem showing which linear/additive/local fixed-row observables necessarily factor through the existing obstruction. |
 | IA-10/D6 | P1 dormant | Exact assembly | Translate a discharged D1, D2, or D3 into positive-cycle exclusion under the retained row and primitive-period hypotheses. |
@@ -193,11 +205,17 @@ so future work must expose a genuinely new coercive source.
 
 ## 9. State And Governance
 
-Direction 09 is frozen provenance. The active Packet 12 refresh plan must now
-present the SZA and SSR programs as exact retained mathematics plus a closed
-developed-route boundary, import `SSR-R5`, `SZA-E1`, and `SSR-E1` at their
-proper theorem/empirical levels, and state D1--D4 as request-neutral open
-interfaces rather than preferred routes.
+Direction 09 is frozen provenance. State Packet 12 completed its staged
+post-SZA/post-SSR refresh, received the transfer-invariance scope repair, was
+used for the 2026-08-11 actual-orbit theory pass, and is now frozen. It
+contains the retained theorem boundary through `SZA-R22` and `SSR-R5`, the
+reviewed `SZA-E1`/`SSR-E1` finite boundaries, and request-neutral versions of
+the Direction 10 interfaces.
 
-The packet itself remains unchanged until its staged disposition and rewrite
-passes are performed and validated.
+The post-packet `AOP-R1`--`AOP-R14` theorem layer is governed by the
+[`actual-orbit-packing workspace`](../actual-orbit-packing/) and is not
+retroactively inserted into Packet 12. A future self-contained theory
+handoff incorporating that layer requires the next sequential state packet.
+
+Direction 10 remains the active IA epoch. AOP Direction 02 is its local
+Route-C/D3 refinement; it does not reprioritize IA-wide Routes A, B, or D.

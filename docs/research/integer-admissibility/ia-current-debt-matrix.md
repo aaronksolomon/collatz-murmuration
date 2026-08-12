@@ -14,6 +14,10 @@ fixed-row bridge-compression, activity-charging, local connector, and bounded
 Fourier mechanisms are closed or dormant at their exact recorded scopes.
 Every new route must pass Direction 10's novelty and quick-fail gates.
 
+The current local refinement of the actual-orbit/cross-row debt `IA-10/D3`
+is [`AOP Direction 01`](./actual-orbit-packing/directions/actual-orbit-packing-directions-01.md).
+The other IA debts remain unchanged.
+
 The former live matrix is frozen at
 [`archive/ia-debt-matrix-through-2026-07-19.md`](./archive/ia-debt-matrix-through-2026-07-19.md).
 This stable path remains temporarily so slow-cadence research documents do
