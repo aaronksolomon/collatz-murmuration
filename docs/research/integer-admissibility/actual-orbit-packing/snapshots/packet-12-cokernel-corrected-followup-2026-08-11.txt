@@ -1,0 +1,1204 @@
+## 1. The cokernel correction changes the novelty boundary in an important way
+
+I take SP12 as the authoritative baseline.  Your corrected statement is exactly right:
+
+[
+\phi:\mathbb Z^u\longrightarrow B,
+\qquad
+\mathsf A\mathbb Z^u\subseteq\ker\phi
+]
+
+implies a unique factorization
+
+[
+\phi=\bar\phi\circ\pi,
+\qquad
+\pi:\mathbb Z^u\longrightarrow
+\operatorname{coker}\mathsf A\cong\mathbb Z/D\mathbb Z.
+]
+
+Nothing follows for a statistic defined only on legal bridges unless it extends to such a homomorphism and is invariant under addition by (\mathsf A\mathbb Z^u).
+
+The formal theorem in SP12 §3.1 already has the correct restricted scope, and §8.6 likewise states the hypothesis explicitly.   The overbroad sentence in the fast orientation should therefore be replaced, while the later statement that no theorem forces nonlinear or global observables through (G) should be retained. 
+
+This matters strategically. It leaves open fixed-row observables such as:
+
+* the least positive Archimedean representative of the endpoint class;
+* counts of excursion types or residue-cylinder occupancies;
+* parity and residue statistics of the even-run lengths;
+* first-hit prefix structure;
+* ordered relationships among actual orbit states.
+
+Several of these yield new coercive inequalities immediately.
+
+---
+
+# 2. A stronger actual-orbit packing theorem
+
+Let a hypothetical nontrivial positive cycle have
+
+[
+u=#{\text{odd states}},
+\qquad
+n=\text{total period},
+]
+
+[
+\varepsilon=n-u\log_2 3>0,
+\qquad
+\Lambda=2^\varepsilon=\frac{2^n}{3^u},
+]
+
+and let (X) be its least state.
+
+The classical cycle-product identity is
+
+[
+\boxed{
+\Lambda
+=======
+
+\prod_{x\in\mathcal O}
+\left(1+\frac1{3x}\right),
+}
+\tag{2.1}
+]
+
+where (\mathcal O) is the set of odd cycle states. This is the same linear-form starting point underlying the (m)-cycle work of Simons and de Weger. ([SciSpace][1])
+
+## 2.1 Every cycle state is prime to (3)
+
+No state in a finite Collatz cycle can be divisible by (3).
+
+Indeed, suppose (3\mid y). An odd predecessor would have to satisfy
+
+[
+y=\frac{3x+1}{2},
+]
+
+which is impossible modulo (3). Therefore the predecessor in the cycle must be (2y). Repeating backwards would produce
+
+[
+y,2y,4y,8y,\ldots
+]
+
+as distinct members of the finite cycle, a contradiction.
+
+Consequently every odd cycle state lies in
+
+[
+x\equiv1\ \text{or}\ 5\pmod6.
+]
+
+This simple additional support restriction strengthens the preceding spacing-(2) estimate substantially.
+
+---
+
+## 2.2 Power-nine odd-state packing
+
+Order the odd states increasingly:
+
+[
+X=x_{(0)}<x_{(1)}<\cdots<x_{(u-1)}.
+]
+
+The integers coprime to (6) have alternating gaps (2,4). Uniformly,
+
+[
+x_{(r)}\ge X+3r-1.
+]
+
+Therefore
+
+[
+\begin{aligned}
+\log\Lambda
+&<
+\frac13\sum_{r=0}^{u-1}\frac1{x_{(r)}}\
+&\le
+\frac13\sum_{r=0}^{u-1}
+\frac1{X+3r-1}.
+\end{aligned}
+]
+
+Applying the midpoint integral bound to the convex function
+
+[
+t\longmapsto\frac1{X-1+3t}
+]
+
+gives
+
+[
+\sum_{r=0}^{u-1}\frac1{X+3r-1}
+\le
+\frac13
+\log\left(
+1+\frac{3u}{X-\frac52}
+\right).
+]
+
+Hence:
+
+[
+\boxed{
+2^{9\varepsilon}
+<
+1+\frac{3u}{X-\frac52}.
+}
+\tag{2.2}
+]
+
+Equivalently,
+
+[
+\boxed{
+u>
+\frac{X-\frac52}{3}
+\left(2^{9\varepsilon}-1\right).
+}
+\tag{2.3}
+]
+
+This replaces the earlier power-six bound
+
+[
+2^{6\varepsilon}
+<
+1+\frac{2u}{X-1}.
+]
+
+The gain is slight when (\varepsilon) is extremely small, because both bounds have first-order behavior (u>3X\varepsilon\log2). It becomes very large once (\varepsilon) is bounded away from zero.
+
+---
+
+## 2.3 An exact even-run parity statistic
+
+Let the local-minimum excursions have odd-run lengths (k_i) and following even-run lengths (\ell_i). Put
+
+[
+a_\ell:=#{i:\ell_i\ \text{is odd}}.
+]
+
+The local minimum following (\ell_i) even steps satisfies
+
+[
+2^{\ell_i}m_{i+1}\equiv-1\pmod3.
+]
+
+Thus
+
+[
+m_{i+1}\equiv
+\begin{cases}
+1\pmod3,&\ell_i\text{ odd},\
+2\pmod3,&\ell_i\text{ even}.
+\end{cases}
+]
+
+Every non-minimum odd state is the output of an odd step and hence is (2\bmod3). It follows that among all (u) odd cycle states,
+
+[
+\boxed{
+#{x\equiv1\pmod3}=a_\ell,
+\qquad
+#{x\equiv2\pmod3}=u-a_\ell.
+}
+\tag{2.4}
+]
+
+This is an additive excursion statistic that does **not** arise from the transfer quotient.
+
+Packing the two residue classes separately, each with spacing (6), gives
+
+[
+\boxed{
+2^{18\varepsilon}
+<
+\left(
+1+\frac{6a_\ell}{X-3}
+\right)
+\left(
+1+\frac{6(u-a_\ell)}{X-3}
+\right).
+}
+\tag{2.5}
+]
+
+In particular, a cycle that approaches the power-nine packing threshold must have approximately half its odd states in each nonzero residue class modulo (3), and therefore
+
+[
+a_\ell\approx\frac u2.
+]
+
+Quantitatively,
+
+[
+\boxed{
+\left(
+\frac{6(a_\ell-u/2)}{X-3}
+\right)^2
+<
+\left(
+1+\frac{3u}{X-3}
+\right)^2
+---------
+
+2^{18\varepsilon}.
+}
+\tag{2.6}
+]
+
+Thus near-extremal packing forces a near-perfect balance in the parity of the even-run lengths. This is a concrete example of information reopened by your corrected cokernel boundary.
+
+---
+
+# 3. A stronger (2)-adic–Archimedean rank theorem
+
+Let (m_i) be the (\delta) local minima and let
+
+[
+k_i=v_2(m_i+1)
+]
+
+be the number of consecutive odd shortcut steps beginning at (m_i).
+
+Define the run-tail profile
+
+[
+b_j:=#{i:k_i\ge j}.
+]
+
+Equivalently, (b_j) is the number of odd cycle states (x) satisfying
+
+[
+v_2(x+1)=j.
+]
+
+Hence
+
+[
+\boxed{
+b_1=\delta,\qquad
+b_1\ge b_2\ge\cdots,\qquad
+\sum_{j\ge1}b_j=u.
+}
+\tag{3.1}
+]
+
+For a run of length (k), put
+
+[
+c_k:=1-\left(\frac23\right)^k.
+]
+
+The exact local-minimum factorization is
+
+[
+\boxed{
+\Lambda
+=======
+
+\prod_{i=1}^{\delta}
+\left(
+1+\frac{c_{k_i}}{m_i}
+\right).
+}
+\tag{3.2}
+]
+
+Now decompose
+
+[
+c_k
+===
+
+\frac13\sum_{j=1}^{k}
+\left(\frac23\right)^{j-1}.
+\tag{3.3}
+]
+
+Therefore, writing (E:=\log\Lambda=\varepsilon\log2),
+
+[
+E
+<
+\sum_{j\ge1}
+\frac13\left(\frac23\right)^{j-1}
+\sum_{i:k_i\ge j}\frac1{m_i}.
+\tag{3.4}
+]
+
+For fixed (j), every (m_i) with (k_i\ge j) satisfies
+
+[
+m_i\equiv-1\pmod{2^j},
+\qquad
+3\nmid m_i.
+]
+
+These candidates occupy exactly two residue classes modulo
+
+[
+3\cdot2^j.
+]
+
+Any interval of (3\cdot2^j) consecutive integers therefore contains at most two of them. Pairwise harmonic packing gives
+
+[
+\sum_{i:k_i\ge j}\frac1{m_i}
+<
+\frac2X+
+\frac{2}{3\cdot2^j}
+\log\left(
+1+\frac{3\cdot2^{j-1}b_j}{X}
+\right).
+]
+
+After summing the geometric coefficients:
+
+[
+\boxed{
+\varepsilon\log2
+<
+\frac2X+
+\sum_{j\ge1}
+\frac1{3^{j+1}}
+\log\left(
+1+\frac{3\cdot2^{j-1}b_j}{X}
+\right).
+}
+\tag{3.5}
+]
+
+This is a profile-sensitive row-exclusion criterion. Given ((n,u)) and a proposed run profile (b_\bullet), violation of (3.5) rules out the profile without bridge enumeration.
+
+Since (b_j\le\delta), Jensen’s inequality yields the simpler universal rank consequence
+
+[
+\boxed{
+\varepsilon\log2
+<
+\frac2X+
+\frac16\log\left(1+\frac{6\delta}{X}\right).
+}
+\tag{3.6}
+]
+
+Equivalently,
+
+[
+\boxed{
+2^{6\varepsilon}
+<
+e^{12/X}
+\left(1+\frac{6\delta}{X}\right),
+}
+\tag{3.7}
+]
+
+and hence
+
+[
+\boxed{
+\delta>
+\frac X6
+\left(
+e^{-12/X}2^{6\varepsilon}-1
+\right).
+}
+\tag{3.8}
+]
+
+This is substantially stronger than the earlier power-two or power-three rank packing estimate. It also gives a natural discrete-concave optimization problem in the variables (b_j), subject only to (3.1).
+
+---
+
+# 4. Numerical consequences for the current packet
+
+SP12’s ground-rung theorem gives
+
+[
+\Lambda>\frac{1915}{48},
+]
+
+and uses the verified positive basin (X\ge2^{71}). 
+
+Applying (2.3) and (3.8) gives:
+
+[
+\boxed{
+u>2.015377036248\times10^{35},
+}
+\tag{4.1}
+]
+
+[
+\boxed{
+\delta>1.586878540676\times10^{30},
+}
+\tag{4.2}
+]
+
+and therefore
+
+[
+\boxed{
+n>3.194297027268\times10^{35}.
+}
+\tag{4.3}
+]
+
+These replace the earlier ground-rung bounds
+
+[
+u>2.6111890\times10^{22}
+]
+
+in SP12, and the intermediate improvements from the preceding analysis.
+
+More generally, if (\varepsilon\ge1), then
+
+[
+\boxed{
+u>4.021882121244\times10^{23},
+}
+\tag{4.4}
+]
+
+and
+
+[
+\boxed{
+\delta>2.479242403507\times10^{22}.
+}
+\tag{4.5}
+]
+
+Consequently,
+
+[
+\boxed{
+u\le4.0218\times10^{23}
+\quad\Longrightarrow\quad
+0<\varepsilon<1
+\quad\Longrightarrow\quad
+n=\lceil u\log_2 3\rceil.
+}
+\tag{4.6}
+]
+
+Thus the unconditional closest-row confinement range supplied by actual-orbit packing increases again.
+
+Separately, the universal rank floor in SP12 should be updated from (\delta\ge41) to
+
+[
+\boxed{\delta\ge92,}
+]
+
+because (\delta) is exactly the number of local minima. Hercher’s published theorem states that no nontrivial positive cycle has at most (91) local minima; the journal page also records the June 2026 corrigendum. ([Cheriton School of Computer Science][2])
+
+I have not established that the elementary (3)-free refinement itself is unpublished. The defensible novelty claim is that (2.2), (3.5), and their numerical consequences are new relative to SP12 and the present research program.
+
+---
+
+# 5. An exact cross-row theorem: nested first-hit rows
+
+The actual-orbit interface requested in SP12 asks for an observable relating distinct rows and not determined solely by the fixed-row endpoint class.  There is an exact such structure.
+
+Root the hypothetical cycle at its global minimum (X). For a prefix of (t) shortcut steps, let
+
+[
+K(t):=#{\text{odd steps in the prefix}},
+]
+
+and define its row discrepancy
+
+[
+\sigma(t):=t-K(t)\log_2 3.
+]
+
+Let
+
+[
+P(t):=
+\prod_{\substack{0\le s<t\x_s\text{ odd}}}
+\left(1+\frac1{3x_s}\right).
+]
+
+Composition along the actual orbit gives
+
+[
+\boxed{
+\frac{x_t}{X}
+=============
+
+2^{-\sigma(t)}P(t),
+\qquad
+2^{\sigma(t)}
+=============
+
+\frac X{x_t}P(t).
+}
+\tag{5.1}
+]
+
+Because (X) is the global minimum,
+
+[
+x_t\ge X,
+]
+
+so
+
+[
+2^{\sigma(t)}\le P(t).
+\tag{5.2}
+]
+
+The complementary segment from (x_t) back to (X) gives
+
+[
+2^{\varepsilon-\sigma(t)}
+=========================
+
+\frac{x_t}{X}P_{\mathrm{comp}}(t)>1,
+]
+
+and consequently every proper prefix satisfies
+
+[
+\boxed{\sigma(t)<\varepsilon.}
+\tag{5.3}
+]
+
+## First-hit row ladder
+
+For an integer (j\ge0) with (j<\varepsilon), define
+
+[
+\tau_j:=\min{t:\sigma(t)>j},
+\qquad
+K_j:=K(\tau_j).
+]
+
+The crossing step must be even, because an odd step changes (\sigma) by
+
+[
+1-\log_2 3<0.
+]
+
+Therefore
+
+[
+j<\sigma(\tau_j)<j+1.
+]
+
+Since (\tau_j) is integral,
+
+[
+\boxed{
+\tau_j
+======
+
+\left\lceil K_j\log_2 3\right\rceil+j.
+}
+\tag{5.4}
+]
+
+Thus a hypothetical cycle contains a nested sequence of actual integer orbit segments on the closest row, the next row, and so forth.
+
+Applying the power-nine packing theorem to the (K_j) odd states in the prefix gives, for (j\ge1),
+
+[
+\boxed{
+K_j>
+\frac{X-\frac52}{3}
+\left(2^{9j}-1\right).
+}
+\tag{5.5}
+]
+
+Under (X\ge2^{71}), the first five thresholds are approximately
+
+[
+\begin{array}{c|c}
+j&K_j\ \hline
+1&4.0219\times10^{23}\
+2&2.0632\times10^{26}\
+3&1.0564\times10^{29}\
+4&5.4086\times10^{31}\
+5&2.7692\times10^{34}.
+\end{array}
+]
+
+The first-hit prefixes are proper whenever (j<\varepsilon-1).
+
+At (j=0), one obtains the closest-row approximation
+
+[
+\boxed{
+0<
+\left\lceil K_0\log_2 3\right\rceil
+-----------------------------------
+
+K_0\log_2 3
+<
+\frac1{9\log2}
+\log\left(
+1+\frac{3K_0}{X-\frac52}
+\right).
+}
+\tag{5.6}
+]
+
+At the present verified scale, continued-fraction reduction of this inequality reproduces the established (1.375\times10^{11}) odd-step threshold rather than improving it. The advance is structural: the approximation is now attached to a canonical **actual prefix** of every high-row cycle.
+
+This gives the requested hereditary statement in its currently provable form:
+
+> A high-row cycle does not automatically contain a smaller cycle, but it necessarily contains nested actual integer segments on every lower integral row down to the closest row.
+
+---
+
+# 6. Reduction to a closest-row near-kernel problem
+
+The (j=0) first-hit prefix is particularly useful.
+
+Put
+
+[
+N:=\tau_0=\left\lceil K\log_2 3\right\rceil,
+\qquad
+0<\sigma:=N-K\log_2 3<1,
+]
+
+and let its endpoint be
+
+[
+Y=X+\Delta.
+]
+
+If the first hit is proper, then (\Delta>0).
+
+From (5.1),
+
+[
+\frac YX=\frac{P(N)}{2^\sigma}<P(N).
+]
+
+Using power-nine packing and the concavity of (t\mapsto(1+t)^{1/9}),
+
+[
+\boxed{
+0<\Delta
+<
+X\left[
+\left(
+1+\frac{3K}{X-\frac52}
+\right)^{1/9}
+-1
+\right]
+<
+\frac{X}{3(X-\frac52)}K.
+}
+\tag{6.1}
+]
+
+Thus
+
+[
+\Delta<\left(\frac13+O(X^{-1})\right)K.
+]
+
+Let (w) be the prefix parity word, and define its numerator by
+
+[
+T_w(X)=\frac{3^KX+\rho(w)}{2^N}=X+\Delta.
+]
+
+With
+
+[
+D_K:=2^N-3^K>0,
+]
+
+we obtain
+
+[
+\boxed{
+\rho(w)-2^N\Delta=D_KX.
+}
+\tag{6.2}
+]
+
+Modulo (D_K),
+
+[
+\boxed{
+\rho(w)\equiv3^K\Delta\pmod{D_K},
+}
+\tag{6.3}
+]
+
+or
+
+[
+\boxed{
+3^{-K}\rho(w)\equiv\Delta\pmod{D_K}.
+}
+\tag{6.4}
+]
+
+The prefix word also satisfies the exact first-hit condition
+
+[
+\boxed{
+\sigma(s)\le0\quad(0\le s<N),
+\qquad
+0<\sigma(N)<1.
+}
+\tag{6.5}
+]
+
+This yields an exact dichotomy.
+
+### Branch A: first-return closest-row zero
+
+The first positive discrepancy occurs only at the full period. Then the entire cycle is on the closest row and is a first-return word with
+
+[
+\Delta=0.
+]
+
+### Branch B: first-hit closest-row near-kernel
+
+A proper closest-row prefix has
+
+[
+0<\Delta<
+\frac{X}{3(X-\frac52)}K
+]
+
+and can be completed by another positive-row segment returning (X+\Delta) to (X).
+
+Every nonclosest-row cycle lies in Branch B: if (\varepsilon>1), the first positive discrepancy must occur before the final step.
+
+This is a considerably narrower reformulation than “exclude cycles on every row”:
+
+[
+\boxed{
+\begin{gathered}
+\text{exclude first-return closest-row zeros},\
+\text{and exclude cycle-completable first-hit closest-row}\
+\text{words whose scaled endpoint class has a representative }
+0<\Delta\lesssim K/3.
+\end{gathered}}
+\tag{6.6}
+]
+
+The modular class in (6.4) is not a second cokernel obstruction. The new information is the first-hit order condition and the existence of an exceptionally small positive Archimedean representative. That is precisely outside the corrected transfer-compatible factorization theorem.
+
+---
+
+# 7. Exact (2)-(3)-adic cylinders for the actual orbit
+
+The next step is to combine the near-kernel reduction with actual-orbit cylinders.
+
+## 7.1 Triangular cylinders inside odd runs
+
+Let (m_i) be a local minimum, let (k_i=v_2(m_i+1)), and write
+
+[
+m_i+1=2^{k_i}q_i,
+\qquad q_i\text{ odd}.
+]
+
+The (j)-th odd state in this run satisfies
+
+[
+x_{i,j}+1
+=========
+
+3^j2^{k_i-j}q_i,
+\qquad
+0\le j<k_i.
+\tag{7.1}
+]
+
+Put
+
+[
+r:=k_i-j.
+]
+
+Then
+
+[
+\boxed{
+x_{i,j}
+\equiv2^r-1\pmod{2^{r+1}},
+\qquad
+x_{i,j}\equiv-1\pmod{3^j}.
+}
+\tag{7.2}
+]
+
+By CRT this is one residue class modulo
+
+[
+\boxed{
+M_{j,r}=2^{r+1}3^j.
+}
+\tag{7.3}
+]
+
+If
+
+[
+m_k:=#{i:k_i=k},
+]
+
+then for every (0\le j<k), exactly (m_k) odd cycle states occupy the cylinder ((j,k-j)).
+
+Let (A_{j,r}(X)) be the least integer at least (X) in that cylinder. Distinctness gives the exact outer envelope
+
+[
+\boxed{
+2^\varepsilon
+\le
+\prod_{k\ge1}
+\prod_{j=0}^{k-1}
+\prod_{s=0}^{m_k-1}
+\left(
+1+
+\frac1{
+3\bigl(A_{j,k-j}(X)+sM_{j,k-j}\bigr)
+}
+\right).
+}
+\tag{7.4}
+]
+
+This is a finite separable-concave criterion for every finite run profile. It retains much more information than (3.5), but still avoids bridge enumeration.
+
+---
+
+## 7.2 Adjacent-excursion cylinders for local minima
+
+Let (\ell_i) be the even-run length following the (k_i) odd steps. Then
+
+[
+3^{k_i}q_i-1=2^{\ell_i}m_{i+1}.
+\tag{7.5}
+]
+
+The incoming excursion gives
+
+[
+2^{\ell_{i-1}}m_i+1
+===================
+
+3^{k_{i-1}}q_{i-1},
+]
+
+hence
+
+[
+\boxed{
+m_i
+\equiv
+-2^{-\ell_{i-1}}
+\pmod{3^{k_{i-1}}}.
+}
+\tag{7.6}
+]
+
+Because (m_{i+1}) is odd, (7.5) also gives
+
+[
+3^{k_i}q_i
+\equiv
+1+2^{\ell_i}
+\pmod{2^{\ell_i+1}}.
+]
+
+Using (m_i+1=2^{k_i}q_i),
+
+[
+\boxed{
+m_i
+\equiv
+2^{k_i}3^{-k_i}(1+2^{\ell_i})-1
+\pmod{2^{k_i+\ell_i+1}}.
+}
+\tag{7.7}
+]
+
+Combining (7.6) and (7.7), every local minimum lies in one exact cylinder
+
+[
+\boxed{
+m_i\equiv R_i
+\pmod{
+2^{k_i+\ell_i+1}3^{k_{i-1}}
+}.
+}
+\tag{7.8}
+]
+
+Its modulus is
+
+[
+\boxed{
+M_i=
+2^{k_i+\ell_i+1}3^{k_{i-1}}.
+}
+\tag{7.9}
+]
+
+This couples three distinct pieces of the actual orbit:
+
+* the incoming odd-run length;
+* the incoming even-run length;
+* the outgoing odd/even excursion row.
+
+It is not a parent-window CRT reformulation. It is a residue cylinder for an actual integer state, and it depends on neighboring rows.
+
+---
+
+# 8. A deterministic short-cylinder exclusion criterion
+
+The preceding cylinders can now be connected directly to the cycle product.
+
+Fix a cyclic exponent skeleton
+
+[
+\mathcal S=((k_i,\ell_i))_{i\bmod\delta}.
+]
+
+Group equal adjacent types
+
+[
+t=(k_{i-1},\ell_{i-1},k_i,\ell_i).
+]
+
+Let (m_t) be the multiplicity of type (t), and let its cylinder be
+
+[
+R_t+M_t\mathbb Z.
+]
+
+For (Y>X), let (B_t) be the least member of the cylinder at least (X), and define its capacity below (Y) by
+
+[
+\operatorname{cap}_t(X,Y)
+:=
+\begin{cases}
+0,&B_t>Y,[2mm]
+1+\left\lfloor\dfrac{Y-B_t}{M_t}\right\rfloor,
+&B_t\le Y.
+\end{cases}
+]
+
+At most
+
+[
+\min{m_t,\operatorname{cap}_t(X,Y)}
+]
+
+local minima of type (t) can lie below (Y). Therefore
+
+[
+\boxed{
+R_{\mathcal S}(Y)
+:=
+#{i:m_i\le Y}
+\le
+C_{\mathcal S}(Y)
+:=
+\sum_t
+\min{m_t,\operatorname{cap}_t(X,Y)}.
+}
+\tag{8.1}
+]
+
+On the other hand, from
+
+[
+\log\Lambda
+<
+\sum_{i=1}^{\delta}\frac1{m_i},
+]
+
+if (R_{\mathcal S}(Y)=r), then
+
+[
+\log\Lambda
+<
+\frac rX+\frac{\delta-r}{Y}.
+]
+
+Whenever (\log\Lambda>\delta/Y), this forces
+
+[
+\boxed{
+r>
+\frac{
+\log\Lambda-\delta/Y
+}{
+X^{-1}-Y^{-1}
+}.
+}
+\tag{8.2}
+]
+
+Combining (8.1) and (8.2):
+
+[
+\boxed{
+C_{\mathcal S}(Y)
+
+>
+
+\frac{
+\varepsilon\log2-\delta/Y
+}{
+X^{-1}-Y^{-1}
+}
+}
+\tag{8.3}
+]
+
+for every admissible (Y) with (\varepsilon\log2>\delta/Y).
+
+Thus:
+
+> If one finds a single (Y) for which the cylinder capacity is no larger than the right side of (8.3), the entire exponent skeleton is rigorously excluded.
+
+There is an analogous odd-state version. If (N_{\mathcal S}(Y)) counts odd states below (Y), then
+
+[
+\boxed{
+N_{\mathcal S}(Y)
+
+>
+
+\frac{
+3\varepsilon\log2-u/Y
+}{
+X^{-1}-Y^{-1}
+},
+}
+\tag{8.4}
+]
+
+whenever the numerator is positive, while the triangular cylinders in (7.2) provide an explicit upper capacity.
+
+This is the sought interaction:
+
+[
+\boxed{
+\text{Archimedean product demand}
+\quad\text{versus}\quad
+\text{(2)-(3)-adic cylinder capacity}.
+}
+]
+
+It is deterministic and does not assume equidistribution, independence, or random endpoint classes.
+
+---
+
+# 9. The sharpest next theorem
+
+The most promising target is now considerably more precise than a general “cross-row invariant.”
+
+## First-hit completion exclusion
+
+For
+
+[
+N_K=\lceil K\log_2 3\rceil,
+\qquad
+D_K=2^{N_K}-3^K,
+]
+
+let (\mathcal W_K^{\mathrm{FH}}) be the words (w) with (K) odd steps and length (N_K) satisfying
+
+[
+\sigma_w(t)\le0\quad(t<N_K),
+\qquad
+0<\sigma_w(N_K)<1.
+]
+
+For such a word, define the scaled endpoint residue
+
+[
+r_K(w):=
+3^{-K}\rho(w)\pmod{D_K}.
+]
+
+The cycle problem reduces to proving:
+
+[
+\boxed{
+\begin{aligned}
+&\text{no nontrivial cycle-completable }w\in
+\mathcal W_K^{\mathrm{FH}}
+\text{ has }r_K(w)=0,\
+&\text{and no such }w\text{ has a positive representative}\
+&\hspace{25mm}
+0<r_K(w)<
+\frac{X}{3(X-\frac52)}K.
+\end{aligned}}
+\tag{9.1}
+]
+
+The zero case is the first-return closest-row core. The small positive case is the proper cross-row near-cycle.
+
+A whole-language version would study the first-hit enumerator
+
+[
+\mathcal F_K(Z)
+:=
+\sum_{w\in\mathcal W_K^{\mathrm{FH}}}
+Z^{[3^{-K}\rho(w)]_{D_K}}
+]
+
+and seek vanishing not only of its identity coefficient, but of its first (O(K)) Archimedean coefficients after imposing cycle-completability. That is a more focused global-identity problem than the full legal-language enumerator of SP12.
+
+The recent Christoffel-word theorem determines the extremizers of a rotation-minimum functional at fixed length and density, so it remains useful for controlling extreme numerator size. It does not presently control this tiny scaled-residue interval, which is the new arithmetic target. ([arXiv][3])
+
+---
+
+# 10. Recommended program order
+
+The strongest route is now:
+
+1. **Install the proved packing and first-hit theorems.**
+   Add (2.2), (2.5), (3.5), the first-hit row ladder, and the near-kernel dichotomy to the packet.
+
+2. **Optimize the run-tail envelope (3.5).**
+   This is a small discrete-concave problem in (b_j), not a legal-bridge census. It should identify the precise adversarial profiles that come closest to satisfying the product budget.
+
+3. **Lift surviving profiles to the triangular cylinders (7.4).**
+   This adds exact simultaneous (2)- and (3)-adic spacing across all odd-run depths.
+
+4. **Apply adjacent-excursion cylinder capacity (8.3).**
+   The principal theoretical target is a uniform short-cylinder deficit for first-hit cycle-completable skeletons.
+
+5. **Use OAC only as a receiver.**
+   If the near-kernel displacement or cylinder deficit can be upgraded to an exact neutral proper subobject, the existing OAC rung descent becomes operative. SP12 correctly identifies legal production of such a neutral subobject as the missing step. 
+
+The strongest conceptual conclusion is:
+
+[
+\boxed{
+\text{The problem need no longer be treated as independent exclusion on every row.}
+}
+]
+
+Every nonclosest-row cycle produces a canonical closest-row first-hit near-cycle with displacement (O(K)), while the modulus and numerator are exponential in (K). The remaining proof problem is the incompatibility of that very small Archimedean lift with cycle completion. The corrected cokernel statement is exactly what permits this route: the residue class is not new, but its order-theoretic first-hit origin, actual-orbit completion, and exceptionally small integer representative are information outside the transfer quotient.
+
+[1]: https://scispace.com/pdf/theoretical-and-computational-bounds-for-m-cycles-of-the-3n-58zwzkrlcg.pdf "Theoretical and computational bounds for m-cycles of the 3n + 1 problem"
+[2]: https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.html "There are no Collatz m-Cycles with m ≤ 91"
+[3]: https://arxiv.org/html/2607.24844v1 "Christoffel Words as Extremal Structures in Collatz Dynamics"

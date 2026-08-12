@@ -1,0 +1,1119 @@
+## Overall reading of the return
+
+The computation sharpens the program in three ways.
+
+First, **D1 has theorem-shaped structure**. The unique local/global maxima and rapid convergence under one-box moves are not merely empirical regularities; they follow from an exact weighted-order-ideal formulation of the D1 objective.
+
+Second, **the D2 plateau and gcd-deficit branches should now be demoted**. The plateau inequality rejected almost nothing beyond degenerate height-zero objects, while the gcd objective reproduced the same proper-factor absorption landscape already seen in several historical programs. The new AOP terminology does not change the fact that, before an actual orbit is recovered, Audit 02 is optimizing the same fixed-row cyclic residue. The packet already establishes that the fixed-row representations are exact but currently noncoercive, and the corrected novelty firewall leaves open only information that is nonlinear, order-sensitive, Archimedean, actual-orbit, cross-row, or otherwise outside the transfer quotient.  
+
+Third, **the cylinder stage need not wait for an exact closure hit**. It can be applied counterfactually:
+
+[
+\text{if this skeleton closed positively, its states would have to occupy these cylinders.}
+]
+
+If no such integer occupancy can satisfy the cycle product, the skeleton is excluded even though it never actually closed. This is the main pipeline correction suggested by the return.
+
+I obtain two proved advances and one precise new cross-row gate.
+
+---
+
+# 1. D1 can be solved exactly as an order-ideal optimization
+
+Let
+
+[
+B=(b_1,b_2,\ldots),
+\qquad
+b_1=r,\qquad
+b_1\ge b_2\ge\cdots\ge0,
+\qquad
+\sum_{j\ge1}b_j=u
+]
+
+be a run-tail profile. Thus (r) is the number of odd runs and
+
+[
+s:=u-r=\sum_{j\ge2}b_j
+]
+
+is the excess beyond one odd step per run.
+
+For the D1 envelope used in the preceding AOP analysis, ignore the profile-independent (2/X) term and put
+
+[
+\Phi_X(B)
+:=
+\sum_{j\ge1}
+\frac1{3^{j+1}}
+\log\left(
+1+\frac{3\cdot2^{j-1}b_j}{X}
+\right).
+\tag{1.1}
+]
+
+Define the marginal weight of the (m)-th box at depth (j) by
+
+[
+\omega_{j,m}
+:=
+\frac1{3^{j+1}}
+\log\left(
+\frac{X+3\cdot2^{j-1}m}
+{X+3\cdot2^{j-1}(m-1)}
+\right).
+\tag{1.2}
+]
+
+Then telescoping gives
+
+[
+\Phi_X(B)
+=========
+
+\sum_{j\ge1}\sum_{m=1}^{b_j}\omega_{j,m}.
+\tag{1.3}
+]
+
+The cells
+
+[
+I_B:={(j,m):1\le m\le b_j}
+]
+
+form a Ferrers order ideal: if ((j,m)\in I_B), then every cell above it and to its left also belongs to (I_B).
+
+## AOP-D1 optimizer theorem
+
+The box weights satisfy
+
+[
+\boxed{
+\omega_{j,m+1}<\omega_{j,m},
+\qquad
+\omega_{j+1,m}<\omega_{j,m}
+}
+\tag{1.4}
+]
+
+for every (j,m\ge1).
+
+The first inequality is immediate from concavity of the logarithm. For the second, write
+
+[
+x:=\frac{X}{3\cdot2^{j-1}},
+\qquad
+y:=x+m-1.
+]
+
+Then
+
+[
+3^{j+2}\omega_{j+1,m}
+=====================
+
+\log\left(1+\frac{2}{y+m-1}\right),
+]
+
+whereas
+
+[
+3^{j+2}\omega_{j,m}
+===================
+
+3\log\left(1+\frac1y\right).
+]
+
+Since (y+m-1\ge y),
+
+[
+1+\frac{2}{y+m-1}
+\le
+1+\frac2y
+<
+\left(1+\frac1y\right)^3,
+]
+
+which proves the second inequality.
+
+Consequently:
+
+[
+\boxed{
+\begin{gathered}
+\text{For fixed }(X,r,u),\text{ the D1 maximizers are exactly}\
+\text{the Ferrers ideals consisting of the }s=u-r
+\text{ largest tail weights }\omega_{j,m},\ j\ge2.
+\end{gathered}}
+\tag{1.5}
+]
+
+Comparable cells have strictly different weights, so any ties occur only between incomparable boundary cells.
+
+This has several useful consequences.
+
+### Every one-box local maximum is global
+
+If a profile does not contain the (s) largest weights, compare it with a threshold ideal that does. A minimal missing threshold cell is legally addable, while a maximal surplus cell is legally removable. Exchanging them does not decrease the objective and increases it unless the two weights tie.
+
+Thus
+
+[
+\boxed{
+\text{every local maximum in the legal one-box exchange graph is global.}
+}
+\tag{1.6}
+]
+
+This proves the main structural phenomenon seen in D1 Round 02. The observed single local maximum is explained by absence of a boundary tie; it is no longer merely finite evidence.
+
+### Exact threshold or “water-filling” description
+
+For a threshold (\tau>0), the number of selected boxes in row (j\ge2) is
+
+[
+b_j(\tau)
+=========
+
+\min\left{
+r,,
+\left\lfloor
+1+
+\frac1{\exp(3^{j+1}\tau)-1}
+---------------------------
+
+\frac{X}{3\cdot2^{j-1}}
+\right\rfloor_+
+\right},
+\tag{1.7}
+]
+
+up to the finite adjustment needed if the final boundary weight equals (\tau).
+
+Choosing (\tau) so that
+
+[
+\sum_{j\ge2}b_j(\tau)=s
+]
+
+therefore solves the D1 optimization exactly. Exhaustive profile enumeration is unnecessary.
+
+---
+
+# 2. The front-loaded D1 conjecture has an exact criterion
+
+Assume
+
+[
+0<s=u-r\le r.
+]
+
+The front-loaded profile is
+
+[
+B_{\mathrm{FL}}=(r,s,0,\ldots).
+]
+
+Its least selected tail weight is (\omega_{2,s}), while the largest possible weight below row (2) is (\omega_{3,1}). Therefore:
+
+[
+\boxed{
+B_{\mathrm{FL}}\text{ is the unique maximizer}
+\iff
+\omega_{2,s}>\omega_{3,1}.
+}
+\tag{2.1}
+]
+
+Explicitly,
+
+[
+\boxed{
+\left(
+\frac{X+6s}{X+6(s-1)}
+\right)^3
+
+>
+
+1+\frac{12}{X}.
+}
+\tag{2.2}
+]
+
+Equality gives a tie with the profile obtained by moving the final box from row (2) to row (3); reversing the inequality means front-loading is not optimal.
+
+A simple sufficient condition is
+
+[
+\boxed{X\ge12s.}
+\tag{2.3}
+]
+
+Indeed,
+
+[
+3\log\left(1+\frac6{X+6(s-1)}\right)
+
+>
+
+\frac{18}{X+6s},
+]
+
+while
+
+[
+\log\left(1+\frac{12}{X}\right)
+<
+\frac{12}{X},
+]
+
+and (X\ge12s) makes the first bound at least the second.
+
+This explains the D1 data precisely:
+
+* the nine front-loaded failures occurred in the region where the exact marginal comparison can reverse;
+* the actual-scale tests with (u-r\le9) are deep inside (X\ge12s), so front-loading is forced;
+* the absence of maximum ties is equivalent to strictness of the threshold weight.
+
+The important strategic point is that **D1 is no longer a computationally open optimizer problem**. What remains is whether its exact maximal envelope is strong enough to contradict a row.
+
+---
+
+# 3. The entire D1 profile problem collapses on a huge cycle-relevant range
+
+For an actual positive excursion skeleton, the number of odd runs satisfies
+
+[
+b_1=r\le z,
+]
+
+because every odd run is followed by at least one even step. We may therefore maximize over all partitions
+
+[
+b_1\le z,\qquad \sum_jb_j=u.
+]
+
+Since (D>0),
+
+[
+z>(\log_2 3-1)u>\frac u2,
+]
+
+so (u-z<z).
+
+## Global two-row optimizer
+
+If
+
+[
+\boxed{X\ge6u,}
+\tag{3.1}
+]
+
+then the unique D1 maximizer over **all possible run ranks and run-tail profiles** is
+
+[
+\boxed{
+B^\star=(z,u-z,0,\ldots).
+}
+\tag{3.2}
+]
+
+The proof again uses boundary weights.
+
+The selected cells are
+
+[
+(1,m),\quad1\le m\le z,
+]
+
+and
+
+[
+(2,m),\quad1\le m\le u-z.
+]
+
+The largest unselected weights are among
+
+[
+\omega_{2,u-z+1},\qquad \omega_{3,1}.
+]
+
+Now (X\ge6u>6z) gives
+
+[
+\omega_{1,z}>\omega_{2,1},
+]
+
+and since (u-z<u/2),
+
+[
+X\ge6u>12(u-z)
+]
+
+gives
+
+[
+\omega_{2,u-z}>\omega_{3,1}.
+]
+
+Thus every selected weight exceeds every unselected one.
+
+Consequently, every hypothetical positive cycle with (X\ge6u) must satisfy the explicit row inequality
+
+[
+\boxed{
+\varepsilon\log2
+<
+\frac2X
++
+\frac19\log\left(1+\frac{3z}{X}\right)
++
+\frac1{27}\log\left(1+\frac{6(u-z)}{X}\right).
+}
+\tag{3.3}
+]
+
+With (X\ge2^{71}), this theorem applies throughout
+
+[
+\boxed{
+u\le\frac{2^{71}}6
+==================
+
+3.9353054\ldots\times10^{20}.
+}
+\tag{3.4}
+]
+
+This is a large exact simplification: throughout that range, no profile optimization or beam search is needed. The adversarial D1 profile is known analytically.
+
+For (u/X\ll1), (3.3) gives
+
+[
+\varepsilon\log2
+<
+\frac2X+\frac{2u+z}{9X}
++O\left(\frac{u^2}{X^2}\right).
+\tag{3.5}
+]
+
+This improves the elementary all-odd-state coefficient (u/(3X)), since (2u+z<3u).
+
+It does **not**, however, move the currently registered period floor. At the first surviving upper convergent
+
+[
+(u,n,z)
+=======
+
+(137,528,045,312,,
+217,976,794,617,,
+80,448,749,305),
+]
+
+one has
+
+[
+\varepsilon
+===========
+
+1.29648492566\ldots\times10^{-12},
+]
+
+whereas the new right side of (3.3), divided by (\log2), is approximately
+
+[
+2.4135\times10^{-11}.
+]
+
+The row still has a factor of approximately (18.6) of slack. Thus the theorem closes D1 optimization but does not by itself improve the global period bound.
+
+---
+
+# 4. What the D2 return actually says
+
+The D2 return is strongly negative for two standalone strategies.
+
+## 4.1 Plateau count is not currently coercive
+
+Among the actual-scale validation records, every nonzero bridge passed; the only rejections were height-zero mechanical objects with one plateau. The larger audit likewise rejected only (10) of (14{,}309) skeletons.
+
+This does not prove that every possible plateau–orbit theorem fails. It does show that the current finite plateau inequality is essentially a syntax or degeneracy gate, not a candidate terminal contradiction. It should not receive further development unless it is coupled to actual integer spacing.
+
+## 4.2 The gcd deficit is not a useful descent coordinate
+
+The new data align with all the historical panels:
+
+* proper-factor hits occur;
+* rates vary with the factors of (D);
+* local seeding can occasionally improve the gcd;
+* complementary obstruction almost always survives;
+* no monotone tendency toward full (D)-absorption appears.
+
+Most importantly,
+
+[
+g_{\mathcal S}>1
+]
+
+and
+
+[
+q_{\mathcal S}=0
+]
+
+are qualitatively different events. Increasing
+
+[
+\gcd(D,q_{\mathcal S})
+]
+
+does not create a geometric path toward the simultaneous absorption of every prime-power component of (D). The combined evidence is now sufficient to stop treating
+
+[
+d_{\mathcal S}=\frac D{\gcd(D,q_{\mathcal S})}
+]
+
+as a prospective Lyapunov function or descent ranking.
+
+That conclusion is empirical rather than an impossibility theorem, but it is supported across several independent populations and search geometries.
+
+## 4.3 The “actual-scale” D2 rows are not AOP-feasible rows
+
+The row containing the largest reported gcd has
+
+[
+(u,z)=(376,369).
+]
+
+Its separation is
+
+[
+\varepsilon
+===========
+
+# 745-376\log_2 3
+
+149.0540997\ldots.
+]
+
+At (X=2^{71}), the explicit maximal D1 envelope (3.3) is approximately
+
+[
+5.36\times10^{-20},
+]
+
+whereas
+
+[
+\varepsilon\log2\approx103.32.
+]
+
+Thus this row fails the Archimedean product requirement by a factor of approximately
+
+[
+1.93\times10^{21}
+]
+
+before any Knight, plateau, gcd, or cylinder test is reached.
+
+The audit therefore validates algebraic interfaces, but it does not sample the geometry of an AOP survivor. Future D2 experiments should begin only after the row and run profile pass the D1/AOP envelope.
+
+---
+
+# 5. The cylinder stage can be moved before exact closure
+
+This is the most important methodological correction.
+
+Let an ordered skeleton have local minima
+
+[
+m_0,\ldots,m_{\delta-1},
+]
+
+with odd-run and even-run lengths
+
+[
+(k_i,\ell_i).
+]
+
+For a positive integral orbit,
+
+[
+m_i+1=2^{k_i}q_i,
+\qquad q_i\text{ odd},
+]
+
+and
+
+[
+3^{k_i}q_i-1=2^{\ell_i}m_{i+1}.
+\tag{5.1}
+]
+
+These imply two exact residue conditions on (m_i).
+
+From the outgoing excursion,
+
+[
+\boxed{
+m_i
+\equiv
+2^{k_i}3^{-k_i}(1+2^{\ell_i})-1
+\pmod{2^{k_i+\ell_i+1}}.
+}
+\tag{5.2}
+]
+
+From the incoming excursion,
+
+[
+\boxed{
+m_i
+\equiv
+-2^{-\ell_{i-1}}
+\pmod{3^{k_{i-1}}}.
+}
+\tag{5.3}
+]
+
+By CRT, (m_i) lies in one exact cylinder
+
+[
+\boxed{
+m_i\equiv R_i\pmod{M_i},
+\qquad
+M_i=
+2^{k_i+\ell_i+1}3^{k_{i-1}}.
+}
+\tag{5.4}
+]
+
+These residues depend only on the ordered exponent skeleton. They can therefore be constructed even when the skeleton does not close.
+
+## Counterfactual cylinder functional
+
+Put
+
+[
+c_i:=1-\left(\frac23\right)^{k_i}.
+]
+
+For a lower scale (X), define
+
+[
+\mathfrak H_X(\mathcal S)
+:=
+\max
+\left{
+\sum_{i=0}^{\delta-1}
+\log\left(1+\frac{c_i}{x_i}\right):
+\begin{array}{l}
+x_i\ge X,\
+x_i\equiv R_i\pmod{M_i},\
+x_i\ne x_j\quad(i\ne j)
+\end{array}
+\right}.
+\tag{5.5}
+]
+
+Set (\mathfrak H_X=-\infty) if no injective assignment exists.
+
+Every positive integral completion of the skeleton has distinct local minima satisfying these conditions, and the exact local-minimum product identity gives
+
+[
+\log\Lambda
+===========
+
+\sum_i
+\log\left(1+\frac{c_i}{m_i}\right).
+]
+
+Therefore:
+
+[
+\boxed{
+\mathcal S\text{ has a nontrivial positive completion with minimum }\ge X
+\Longrightarrow
+\log\Lambda\le\mathfrak H_X(\mathcal S).
+}
+\tag{5.6}
+]
+
+Hence
+
+[
+\boxed{
+\mathfrak H_X(\mathcal S)<\log\Lambda
+\Longrightarrow
+\mathcal S\text{ has no such positive completion}.
+}
+\tag{5.7}
+]
+
+This is a genuine AOP-only gate. It is nonlinear, uses absolute scale, distinctness, ordered neighboring excursions, and actual integer residue cylinders. It is therefore outside the corrected transfer-compatible cokernel factorization theorem and fits the packet’s open actual-orbit interface. 
+
+## The optimization is finite
+
+For each (i), only the first (\delta) members of the progression
+
+[
+R_i+M_i\mathbb Z
+]
+
+above (X) need be considered.
+
+Indeed, if an assignment uses the ((\delta+1))-st or later member of one cylinder, then among the (\delta) earlier members at most (\delta-1) can be occupied by the other states. One earlier value is free, and moving (x_i) to it strictly increases its product contribution.
+
+Thus (5.5) is a finite maximum-weight matching problem with at most (O(\delta^2)) candidate state values before aggregation by repeated cylinder types.
+
+This gives a logically valid revised pipeline:
+
+[
+\boxed{
+\begin{aligned}
+&\text{row AOP envelope}\
+&\longrightarrow
+\text{exact D1 profile envelope}\
+&\longrightarrow
+\text{counterfactual cylinder matching}\
+&\longrightarrow
+\text{fixed-row closure test}.
+\end{aligned}}
+\tag{5.8}
+]
+
+No exact (q_{\mathcal S}=0) hit is required to exercise the third stage.
+
+---
+
+# 6. A sharper cross-row gate from the canonical first hit
+
+The most promising actual cross-row object remains the canonical first-hit prefix.
+
+Root a hypothetical cycle at its global minimum (X). For a prefix of (t) shortcut steps, let (K(t)) be its number of odd steps and put
+
+[
+\sigma(t):=t-K(t)\log_2 3.
+]
+
+Let (\tau) be the first proper time with
+
+[
+\sigma(\tau)>0,
+]
+
+and write
+
+[
+N:=\tau,\qquad K:=K(\tau),\qquad
+D_K:=2^N-3^K.
+]
+
+Because an odd step decreases (\sigma), the crossing step is even, and
+
+[
+0<\sigma(\tau)<1.
+\tag{6.1}
+]
+
+Let
+
+[
+Y:=x_\tau=X+\Delta.
+]
+
+The actual-orbit product gives
+
+[
+\frac YX
+========
+
+2^{-\sigma(\tau)}
+\prod_{\substack{s<\tau\x_s\text{ odd}}}
+\left(1+\frac1{3x_s}\right)
+<
+\prod_{\substack{s<\tau\x_s\text{ odd}}}
+\left(1+\frac1{3x_s}\right).
+]
+
+Using the power-nine packing bound from the preceding AOP analysis,
+
+[
+\boxed{
+0<\Delta<
+\Delta_{\max}(K,X)
+:=
+X\left[
+\left(
+1+\frac{3K}{X-\frac52}
+\right)^{1/9}-1
+\right]
+<
+\frac{XK}{3(X-\frac52)}.
+}
+\tag{6.2}
+]
+
+## The first-hit endpoint is usually a local minimum
+
+If
+
+[
+K<
+\frac{511}{3}\left(X-\frac52\right),
+\tag{6.3}
+]
+
+then (6.2) gives (Y<2X).
+
+If (Y) were even, the next shortcut step would be
+
+[
+Y/2<X,
+]
+
+contradicting global minimality. Therefore (Y) is odd. Since the crossing step entering (Y) was even, it was the last even step of an excursion.
+
+Thus:
+
+[
+\boxed{
+K<
+\frac{511}{3}\left(X-\frac52\right)
+\Longrightarrow
+Y\text{ is a local minimum and }\Delta\in2\mathbb Z_{>0}.
+}
+\tag{6.4}
+]
+
+For (X=2^{71}), the threshold is
+
+[
+4.02188212124\ldots\times10^{23}.
+]
+
+This converts a large range of first-hit prefixes into genuine local-minimum-to-local-minimum cross-row segments.
+
+---
+
+# 7. The first-hit CRT lift
+
+Let (w) be the first-hit prefix word. Since
+
+[
+T_w(X)=X+\Delta,
+]
+
+the affine numerator satisfies
+
+[
+3^KX+\rho(w)=2^N(X+\Delta),
+]
+
+and hence
+
+[
+\rho(w)=D_KX+2^N\Delta.
+]
+
+Modulo (D_K),
+
+[
+\boxed{
+\Delta
+\equiv
+3^{-K}\rho(w)
+\pmod{D_K}.
+}
+\tag{7.1}
+]
+
+Suppose the first-hit endpoint is the local minimum (m_j), while (m_0=X). Their exact cylinders give
+
+[
+m_0\equiv R_0\pmod{M_0},
+\qquad
+m_j\equiv R_j\pmod{M_j}.
+]
+
+Thus
+
+[
+\boxed{
+\Delta
+\equiv R_j-R_0
+\pmod{g_{0j}},
+\qquad
+g_{0j}:=\gcd(M_0,M_j).
+}
+\tag{7.2}
+]
+
+Because every (M_i) is (2)-(3)-smooth and
+
+[
+D_K=2^N-3^K
+]
+
+is coprime to (6),
+
+[
+\gcd(D_K,g_{0j})=1.
+]
+
+Consequently (7.1) and (7.2) determine one residue class modulo
+
+[
+D_Kg_{0j}.
+]
+
+Let (\lambda_{\mathrm{FH}}(\mathcal S)) be the least positive integer in that combined class. Then every positive completion must satisfy
+
+[
+\boxed{
+\lambda_{\mathrm{FH}}(\mathcal S)
+\le\Delta
+<
+\Delta_{\max}(K,X).
+}
+\tag{7.3}
+]
+
+Therefore:
+
+[
+\boxed{
+\lambda_{\mathrm{FH}}(\mathcal S)
+\ge\Delta_{\max}(K,X)
+\Longrightarrow
+\mathcal S\text{ has no positive cycle completion}.
+}
+\tag{7.4}
+]
+
+This is a much better arithmetic target than
+
+[
+\gcd(D,q_{\mathcal S}).
+]
+
+It asks for a **small positive Archimedean lift simultaneously compatible with**
+
+1. the closest-row prefix numerator;
+2. the exact endpoint cylinders;
+3. the first-hit order condition;
+4. the global minimum scale;
+5. completion into the original cyclic skeleton.
+
+The historical factor-hit statistics do not address this event.
+
+---
+
+# 8. A further actual-orbit compression: homogeneous excursion blocks
+
+There is another exact model that may help the cylinder route.
+
+For a local minimum (m_i), put
+
+[
+y_i:=m_i-1.
+]
+
+The excursion equation becomes
+
+[
+\boxed{
+2^{k_i+\ell_i}y_{i+1}
+=====================
+
+3^{k_i}y_i+
+\eta(k_i,\ell_i),
+}
+\tag{8.1}
+]
+
+where
+
+[
+\boxed{
+\eta(k,\ell)
+:=
+2\cdot3^k-2^k(1+2^\ell).
+}
+\tag{8.2}
+]
+
+The forcing vanishes exactly once:
+
+[
+\boxed{
+\eta(k,\ell)=0
+\iff
+(k,\ell)=(1,1).
+}
+\tag{8.3}
+]
+
+Indeed, vanishing would imply
+
+[
+3^k=2^{k-1}(1+2^\ell).
+]
+
+The left side is odd, so (k=1), after which (3=1+2^\ell) gives (\ell=1).
+
+Thus a ((1,1)) excursion is the unique homogeneous excursion:
+
+[
+4y_{i+1}=3y_i.
+]
+
+A block of (h) consecutive ((1,1)) excursions satisfies
+
+[
+\boxed{
+y_{i+h}=\frac{3^h}{4^h}y_i,
+}
+\tag{8.4}
+]
+
+and therefore
+
+[
+\boxed{
+m_i\equiv1\pmod{4^h},
+\qquad
+m_{i+h}\equiv1\pmod{3^h}.
+}
+\tag{8.5}
+]
+
+If (p) is the number of excursions that are not ((1,1)), then
+
+[
+\boxed{
+p\le
+(u-\delta)+(z-\delta).
+}
+\tag{8.6}
+]
+
+The entire local-minimum orbit can therefore be compressed to (p) forced nodes separated by exact (3^h/4^h) homogeneous blocks.
+
+This gives exponentially growing block cylinders. It is particularly natural for the sparse-excess populations used in D2. It should be regarded as an **excursion-block** plateau model, not automatically identified with the Knight plateau decomposition.
+
+I do not yet have a uniform contradiction from (8.1)–(8.6), but this is a more credible way to couple sparse structure to actual integer states than the finite Knight plateau inequality.
+
+---
+
+# 9. Best next theorem target
+
+The most focused remaining target is now a disjunction.
+
+For every primitive ordered skeleton that passes the row-level D1 envelope, prove that at least one of the following occurs:
+
+[
+\boxed{
+\mathfrak H_X(\mathcal S)<\log\Lambda,
+}
+\tag{9.1}
+]
+
+so that the exact local-minimum cylinders cannot carry enough Archimedean product mass; or, for its canonical proper first hit,
+
+[
+\boxed{
+\lambda_{\mathrm{FH}}(\mathcal S)
+\ge\Delta_{\max}(K,X),
+}
+\tag{9.2}
+]
+
+so that the required small endpoint displacement does not exist.
+
+The first alternative is whole-cycle actual-orbit packing. The second is a true cross-row near-kernel exclusion.
+
+The closest-row first-return branch remains exceptional: its first positive discrepancy may occur only at the full period, with (\Delta=0), so it is not discharged by the proper first-hit gate. That branch still requires either:
+
+* a first-return legal-language identity;
+* a full-cycle cylinder-capacity contradiction;
+* or a legal neutral subobject leading into OAC descent.
+
+The OAC machinery remains useful only as a receiver of such a production theorem; the packet correctly records that an exact neutral upper filter gives descent but that exposure and small defect do not produce one. 
+
+---
+
+# 10. Recommended program after this return
+
+The strongest ordering is now:
+
+### 1. Close D1 analytically
+
+Install the weighted-order-ideal theorem, the exact threshold solution, and the global two-row envelope for (X\ge6u). Stop enumerating run-tail profiles except to verify implementation.
+
+### 2. Park standalone plateau and gcd optimization
+
+The plateau inequality has no observed force on nonzero actual-scale bridges. The gcd deficit has repeatedly behaved as proper-factor incidence rather than descent toward zero. Neither should remain a primary proof route.
+
+### 3. Move cylinders before closure
+
+For every skeleton that survives the AOP row and profile envelopes, compute or bound
+
+[
+\mathfrak H_X(\mathcal S).
+]
+
+This is the first computation that would actually exercise the AOP-only coupling. Exact closure should be the conclusion being excluded, not the admission ticket to the test.
+
+### 4. Replace cyclic gcd search by first-hit lift search
+
+Search or analyze
+
+[
+\lambda_{\mathrm{FH}}(\mathcal S)
+]
+
+against
+
+[
+\Delta_{\max}(K,X),
+]
+
+with the first-hit path restriction imposed. This is a genuinely different target from all historical (D)-factor panels.
+
+### 5. Use homogeneous excursion blocks as a structural accelerator
+
+Long ((1,1)) blocks give the exact (4^h)- and (3^h)-cylinders in (8.5). These should be incorporated into the matching functional before adding more bridge-local plateau inequalities.
+
+---
+
+## Bottom line
+
+The compute return does not support another refinement of the fixed-row residue deficit. It does support a sharper program:
+
+[
+\boxed{
+\text{exact D1 envelope}
+;\longrightarrow;
+\text{counterfactual actual-orbit cylinder matching}
+;\longrightarrow;
+\text{first-hit cross-row CRT lift}.
+}
+]
+
+The concrete progress attained is:
+
+[
+\boxed{
+\begin{gathered}
+\text{the D1 optimizer is now solved exactly};\
+\text{the front-loaded regime has an exact criterion};\
+\text{all profiles collapse to }(z,u-z)\text{ for }X\ge6u;\
+\text{the cylinder test can be applied before an exact hit};\
+\text{proper first hits satisfy a small combined CRT-lift condition};\
+\text{homogeneous excursion blocks yield exponential actual-state cylinders}.
+\end{gathered}}
+]
+
+The hardest residual object is correspondingly clearer: a closest-row first-return word, or a proper first-hit word whose exponentially defined residue admits an (O(K)) positive lift compatible with both endpoint cylinders and eventual cycle completion. That is the live arithmetic–Archimedean edge.
