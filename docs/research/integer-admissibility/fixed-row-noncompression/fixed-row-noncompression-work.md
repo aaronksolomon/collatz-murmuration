@@ -69,3 +69,16 @@ global identity, a norm/product-formula inequality, actual-orbit or cross-row
 information, or a proved observable class not factoring through the endpoint
 obstruction. Computation is dormant until such a candidate supplies a precise
 falsification predicate.
+
+## Entry 4 — 2026-08-11 — Independent scope and compute audit
+
+An independent review confirmed `SSR-R4`, `SSR-R5`, `SSR-E1`, and `SZA-E1`
+at their stated scopes. Clean detached reruns reproduced the principal SSR
+and SZA output tables byte-for-byte, and both focused probe test files passed.
+
+One prose overstatement was corrected prospectively: `IA-R1.3` forces
+factorization only for additive observables invariant under transfer-image
+addition. It does not classify every additive or local statistic on legal
+bridges. Direction 10, the claim audit, State Packet 12, and the active
+$10^{20}$-bound prompt now state this hypothesis explicitly. The strategic
+noncompression conclusion remains unchanged.

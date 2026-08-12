@@ -11,6 +11,7 @@ local arithmetic layers have not supplied a coercive mechanism.
 ## Governing Files
 
 - [Proof and claim audit](./fixed-row-noncompression-proof-audit-2026-08-10.md)
+- [Independent scope and compute review](./fixed-row-noncompression-independent-review-2026-08-11.md)
 - [Work ledger](./fixed-row-noncompression-work.md)
 - [Theory snapshots](./snapshots/README.md)
 - [IA Direction 10](../directions/ia-directions-10.md)

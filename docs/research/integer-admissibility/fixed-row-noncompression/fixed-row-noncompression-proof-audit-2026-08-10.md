@@ -2,7 +2,8 @@
 
 Date: 2026-08-10
 
-Status: completed claim-level verification for the Direction 10 reset
+Status: completed claim-level verification for the Direction 10 reset; one
+transfer-invariance scope qualification added 2026-08-11
 
 ## Sources Audited
 
@@ -21,7 +22,7 @@ Status: completed claim-level verification for the Direction 10 reset
 | Exact QF0--QF1 endpoint, additive-order, and activity counts through $u+z\le18$ | exact finite census | promoted as `SSR-E1` |
 | Fixed bounded-complement/bounded-seam inverse classifier has zero qualifying threshold on the declared four-row panel | exact finite census | promoted as `SZA-E1` |
 | Legal flat-core closure is evaluation-kernel intersection | already proved | retain `SDP-R18.9` and `SDP-R18.13`; no duplicate result |
-| Every additive fixed-row modular invariant factors through one cyclic class | already proved consequence | retain `IA-R1.3`; already marked non-new in the APS audit |
+| Every transfer-compatible additive fixed-row modular invariant—equivalently, every additive invariant unchanged by adding an element of the transfer image—factors through one cyclic class | already proved consequence | retain `IA-R1.3`; this does not classify arbitrary additive or local bridge statistics |
 | Current cycle lower bounds and legal-language entropy deficit | already proved | retain their existing source results |
 | The endpoint map is asymptotically a sparse nearly injective hash | conjectural interpretation | work ledger/directions only |
 | The entropy ratio makes expected terminal hits astronomically small | heuristic | not promoted; nonuniformity from `SZA-R1` blocks a random-hash inference |
