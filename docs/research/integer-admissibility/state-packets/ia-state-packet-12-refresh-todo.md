@@ -2,8 +2,8 @@
 
 Added 2026-08-09.
 
-Status: active staged plan; ordered section-fragment construction in progress;
-canonical packet body unchanged
+Status: complete staged construction and verification record; refreshed
+canonical packet accepted
 
 Pass-One artifacts:
 
@@ -19,9 +19,8 @@ Preserved comparison baseline:
 
 Build-pass workspace:
 
-- [`packet-12-sections/`](./packet-12-sections/) — fragments `00`--`09`
-  drafted through the closed-route and empirical boundary; only the
-  interpretation fragment remains pending
+- [`packet-12-sections/`](./packet-12-sections/) — fragments `00`--`10`
+  deterministically assembled into the accepted canonical packet
 
 Scope: materially refresh
 [`ia-state-packet-12.md`](./ia-state-packet-12.md) after the completed SZA
@@ -132,8 +131,8 @@ inference, presentation role, or packet import—not mathematical truth.
 
 ## 2. Pass Two — Rebuild The Fast Orientation And Current Endpoint
 
-- [ ] Rewrite Section 1 only after Pass One is accepted.
-- [ ] State the current positive endpoint in the smallest exact form:
+- [x] Rewrite Section 1 only after Pass One is accepted.
+- [x] State the current positive endpoint in the smallest exact form:
 
   ```math
   \operatorname{Obs}_{\mathrm{mask}}(\mathbf e^\bullet)
@@ -148,52 +147,52 @@ inference, presentation role, or packet import—not mathematical truth.
   with terminal closure equivalent to vanishing of this global phase and the
   complete residual/carry tower canonically reconstructible from
   $\mathbf e^\bullet$.
-- [ ] State that every one-level parent system is automatically positive and
+- [x] State that every one-level parent system is automatically positive and
   compatible over $\mathbb Z_2$ and $\mathbb Z_3$ to arbitrary depth.
-- [ ] Distinguish the following three facts without strategic ranking:
+- [x] Distinguish the following three facts without strategic ranking:
   1. bridge-local data remain exact;
   2. bridge-local positive exclusion mechanisms have failed or become pure
      gauge; and
   3. the literal fixed-row interface remains the full legal mask-chain zero
      fiber, but the developed space--scale and bounded-Fourier mechanisms are
      closed as primary routes at their exact scopes.
-- [ ] Keep the packet request-neutral. Do not name a preferred next proof,
+- [x] Keep the packet request-neutral. Do not name a preferred next proof,
   active computation, or work order.
 
 ## 3. Pass Three — Compress The Positive Bridge Theorem Spine
 
-- [ ] Retain the minimum IA/CTF dictionary needed to define legal bridges,
+- [x] Retain the minimum IA/CTF dictionary needed to define legal bridges,
   the transfer matrix, the rooted character, positive Green response, exact
   dyadic valuation, cyclic cokernel, and canonical tower.
-- [ ] Decide result-by-result which CTF first-return, cap, window, coarea, and
+- [x] Decide result-by-result which CTF first-return, cap, window, coarea, and
   local-pin statements remain necessary for interpreting a surviving open
   interface. Compress route-demoted local mechanics into grouped statements
   rather than preserving a full chronological theorem catalogue.
-- [ ] Retain `APS-R17` or its exact content as the canonical multilevel tower
+- [x] Retain `APS-R17` or its exact content as the canonical multilevel tower
   interface. It is the main bridge construction not collapsed by a one-level
   gauge theorem.
-- [ ] Import `SSR-R1`--`SSR-R5` as the compact post-SZA theorem layer. These
+- [x] Import `SSR-R1`--`SSR-R5` as the compact post-SZA theorem layer. These
   results should replace, not duplicate, long APS/SZA narratives about tower
   branches, suffix compatibility, and separate primal/dual routes.
-- [ ] Compress `APS-R1`--`APS-R24` around four durable roles:
+- [x] Compress `APS-R1`--`APS-R24` around four durable roles:
   1. exact bridge/tower coordinates;
   2. canonical residual and collision identities;
   3. decisive one-level nonimplications and adversarial examples; and
   4. the surviving cross-level/global boundary.
-- [ ] Remove duplicated theorem variants whose only packet role was to
+- [x] Remove duplicated theorem variants whose only packet role was to
   motivate the failed SZA connector, local descent, window, seam, or reset
   routes.
-- [ ] Preserve exact hypotheses and status for every retained APS/CTF result.
+- [x] Preserve exact hypotheses and status for every retained APS/CTF result.
   Compression must not broaden a theorem or turn a conditional result into a
   general statement.
 
 ## 4. Pass Four — Retain SZA Only As A Failed-Route Boundary
 
-- [ ] Remove SZA as a live theorem-spine/program section.
-- [ ] Replace current Section 6C with one compact, self-contained failed-route
+- [x] Remove SZA as a live theorem-spine/program section.
+- [x] Replace current Section 6C with one compact, self-contained failed-route
   block. It should retain only the mathematics needed to state why the SZA
   program does not yield exclusion.
-- [ ] Candidate minimum negative boundary, subject to Pass One:
+- [x] Candidate minimum negative boundary, subject to Pass One:
   - sparse support rules out uniform mixing;
   - canonical local cubes do not globalize through the complete cover;
   - the developed Fourier route is closed at all three mechanisms actually
@@ -207,16 +206,16 @@ inference, presentation role, or packet import—not mathematical truth.
   - the parent system is an affine gauge of the original repayment;
   - bounded residuals represent all cokernel classes; and
   - all one-level binary/ternary valuation data are automatically compatible.
-- [ ] Use exact promoted statements `SZA-R13`, `SZA-R15`, and
+- [x] Use exact promoted statements `SZA-R13`, `SZA-R15`, and
   `SZA-R17`--`SZA-R22` where needed. Do not narrate Spikes A--L or import
   routine probe statistics.
-- [ ] Decide whether the exact Fourier identity and tower identities currently
+- [x] Decide whether the exact Fourier identity and tower identities currently
   labeled `SZA-R2`, `SZA-R4`, and `SZA-R5` are needed elsewhere in the packet.
   If retained, treat the Fourier identity as an exact target reformulation,
   not a surviving proof route, and place tower content at the canonical-tower
   boundary. Present SZA itself only as the failed program requested by the
   user.
-- [ ] End the SZA block with the precise non-extrapolation boundary:
+- [x] End the SZA block with the precise non-extrapolation boundary:
 
   ```math
   \text{one-level/local SZA mechanisms closed}
@@ -226,13 +225,13 @@ inference, presentation role, or packet import—not mathematical truth.
 
 ## 5. Pass Five — Reconcile The Open Interfaces
 
-- [ ] Replace current Section 7.2's direct `APS-C4` collision-exclusion claim.
+- [x] Replace current Section 7.2's direct `APS-C4` collision-exclusion claim.
   `SZA-R20`--`SZA-R21` show that it is the original terminal obstruction in a
   different gauge, not a new interface.
-- [ ] Remove proper-window incompatibility, canonical parent amplitude,
+- [x] Remove proper-window incompatibility, canonical parent amplitude,
   zero-component local descent, and one-level valuation reset from the open
   list.
-- [ ] Test the surviving positive open boundary against the sources and state
+- [x] Test the surviving positive open boundary against the sources and state
   only interfaces not already made tautological or automatic:
   - the common legal mask-chain zero-fiber nonattainment statement, with
     pointwise tower and Fourier character expansion explicitly identified as
@@ -244,7 +243,7 @@ inference, presentation role, or packet import—not mathematical truth.
     actual-orbit/cross-row invariant;
   - independently retained OAC ER/MCC closure, if its hypotheses and missing
     implication remain genuinely distinct after the audit.
-- [ ] Import the exact boundary resource
+- [x] Import the exact boundary resource
 
   ```math
   \sum_{h=1}^H|\partial_zJ_h|
@@ -256,17 +255,17 @@ inference, presentation role, or packet import—not mathematical truth.
   $2\operatorname{rise}(L)\ge2H$. State that the developed
   one-event-per-level charge is closed; do not turn this into a theorem
   against multiplicity-bearing or terminal-only identities.
-- [ ] State `SSR-R4`'s no-order-contraction boundary at tower cuts. Do not
+- [x] State `SSR-R4`'s no-order-contraction boundary at tower cuts. Do not
   present ordinary height induction as a simplification to a smaller
   obstruction class.
-- [ ] Keep noncoprime and signed closure separate. Positive bridge/SZA failures
+- [x] Keep noncoprime and signed closure separate. Positive bridge/SZA failures
   do not resolve the negative all-rank or noncoprime sheet problems.
-- [ ] Do not convert “the only apparent surviving mechanism” into a theorem or
+- [x] Do not convert “the only apparent surviving mechanism” into a theorem or
   strategic recommendation. State exact unresolved implications only.
 
 ## 6. Pass Six — Rebuild Closed Routes And Empirical Retention
 
-- [ ] Merge the new no-go hierarchy into Section 8 in logical rather than
+- [x] Merge the new no-go hierarchy into Section 8 in logical rather than
   chronological order:
 
   ```math
@@ -289,44 +288,44 @@ inference, presentation role, or packet import—not mathematical truth.
   \text{fixed bounded-seam inversion fails}.
   ```
 
-- [ ] Retain one exact formula or counterfamily for each materially distinct
+- [x] Retain one exact formula or counterfamily for each materially distinct
   failed implication. Avoid multiple witnesses proving the same boundary.
-- [ ] Preserve `APS-R22` maximal-order/local-repair evidence only if it is
+- [x] Preserve `APS-R22` maximal-order/local-repair evidence only if it is
   needed to show that primitive global obstruction survives excellent local
   structure.
-- [ ] Review `APS-E1`--`APS-E2` and all inherited finite material against the
+- [x] Review `APS-E1`--`APS-E2` and all inherited finite material against the
   new endpoint. Keep only promoted finite findings that still prevent a
   systematic misreading; omit routine SZA compute rounds.
-- [ ] Import `SZA-E1` and `SSR-E1` compactly with their exact finite domains,
+- [x] Import `SZA-E1` and `SSR-E1` compactly with their exact finite domains,
   measured conclusions, artifact references, and explicit
   non-extrapolation boundaries.
-- [ ] Do not promote the finite bounded-seam failure into an asymptotic
+- [x] Do not promote the finite bounded-seam failure into an asymptotic
   impossibility theorem.
-- [ ] Do not present finite endpoint near-injectivity or the entropy-based
+- [x] Do not present finite endpoint near-injectivity or the entropy-based
   expected-hit calculation as a probability law; the latter remains
   heuristic under the proved nonuniformity barrier.
 
 ## 7. Pass Seven — Packet Construction, Provenance, And Verification
 
-- [ ] Preserve the accepted pre-refresh Packet 12 artifact identity in
+- [x] Preserve the accepted pre-refresh Packet 12 artifact identity in
   provenance:
   `7,246` lines and SHA-256
   `aae4c2a6a49498eb98decd0cbe566063c4b18217baac98559aeb4b379af48116`.
-- [ ] Record why Packet 12 is being materially revised rather than opening
+- [x] Record why Packet 12 is being materially revised rather than opening
   Packet 13: explicit user instruction and the earlier declared intent to add
   detail after the surgical repair.
-- [ ] Decide the construction model before editing
+- [x] Decide the construction model before editing
   `tools/build_ia_state_packet_12.py`. The current builder intentionally
   permits only the Packet 11 entrance-coordinate repair and cannot generate
   this refresh.
-- [ ] Preserve `IA-SP12-C1` or replace it only with an explicitly mapped
+- [x] Preserve `IA-SP12-C1` or replace it only with an explicitly mapped
   equivalent. The top-entrance/top-coordinate correction must not regress.
-- [ ] Update the provenance companion with:
+- [x] Update the provenance companion with:
   revision boundary, source files, disposition-audit link, retained/removal
   account, construction method, line count, hash, and validation results.
-- [ ] Update state-packet README/current-pointer text only after the refreshed
+- [x] Update state-packet README/current-pointer text only after the refreshed
   Packet 12 is accepted.
-- [ ] Run and record:
+- [x] Run and record:
   - unique equation-tag validation;
   - Markdown fence balance;
   - canonical math-format check;
@@ -340,30 +339,30 @@ inference, presentation role, or packet import—not mathematical truth.
 
 Packet 12 refresh is complete only when:
 
-- [ ] SZA appears only as a compact failed-route/no-go boundary, not an active
+- [x] SZA appears only as a compact failed-route/no-go boundary, not an active
   program.
-- [ ] The developed Fourier program is listed explicitly among the closed
+- [x] The developed Fourier program is listed explicitly among the closed
   routes, while the exact inversion identity is retained at most as a neutral
   reformulation and finite Spike J evidence is not over-extrapolated.
-- [ ] Every valid APS/CTF theorem removed from full form has an explicit audit
+- [x] Every valid APS/CTF theorem removed from full form has an explicit audit
   disposition and no surviving dependency silently requires it.
-- [ ] No one-level bridge-local mechanism is presented as open when
+- [x] No one-level bridge-local mechanism is presented as open when
   `SZA-R17`--`SZA-R22` close or trivialize it.
-- [ ] The full nested tower/global $D$-torsion interface is stated without
+- [x] The full nested tower/global $D$-torsion interface is stated without
   claiming it is solved, preferred, or impossible.
-- [ ] `SSR-R1`--`SSR-R5` replace the false separation between tower and
+- [x] `SSR-R1`--`SSR-R5` replace the false separation between tower and
   Fourier pathways and give the packet's compact live mask-chain theorem
   layer.
-- [ ] The boundary budget and one-event-per-level capacity barrier are proved;
+- [x] The boundary budget and one-event-per-level capacity barrier are proved;
   the developed space--scale route is closed without claiming that every
   multiplicity-bearing, terminal-only, or fixed-row analytic theorem is
   impossible.
-- [ ] Direction 10's global-identity, norm-separator, actual-orbit/cross-row,
+- [x] Direction 10's global-identity, norm-separator, actual-orbit/cross-row,
   and adversarial legal-kernel interfaces are stated request-neutrally and are
   not mislabeled as proved results.
-- [ ] Signed, negative, and noncoprime boundaries retain their independent
+- [x] Signed, negative, and noncoprime boundaries retain their independent
   scopes.
-- [ ] The packet is self-contained, formula-first, request-neutral, and
+- [x] The packet is self-contained, formula-first, request-neutral, and
   readable without repository access.
-- [ ] The provenance companion permits exact reconstruction of what changed
+- [x] The provenance companion permits exact reconstruction of what changed
   from the accepted surgical Packet 12 baseline and why.

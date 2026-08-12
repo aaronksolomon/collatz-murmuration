@@ -1,8 +1,6 @@
 ## 9. Closed-Route Guards And Empirical Boundary
 
-The statements below prevent exact but insufficient mechanisms from being
-reintroduced as open interfaces. A route is closed only at the displayed
-scope; its underlying theorems remain valid.
+The statements below prevent exact but insufficient mechanisms from being reintroduced as open interfaces. A route is closed only at the displayed scope; its underlying theorems remain valid.
 
 ### 9.1 One cyclic additive obstruction
 
@@ -18,21 +16,13 @@ q\in\mathsf A\mathbb Z^u
 \tag{IA-SP12R-9.1}
 ```
 
-Therefore every additive modular observable that vanishes on
-$\mathsf A\mathbb Z^u$ descends through the same cyclic quotient. Brox,
-Knight, bridge-character, complement, local-CRT, proper-window, and scalar
-holonomy congruences may expose different coordinates or moduli, but no
-proved combination supplies an independent second fixed-row additive class.
+Therefore every additive modular observable that vanishes on $\mathsf A\mathbb Z^u$ descends through the same cyclic quotient. Brox, Knight, bridge-character, complement, local-CRT, proper-window, and scalar holonomy congruences may expose different coordinates or moduli, but no proved combination supplies an independent second fixed-row additive class.
 
-This does not preclude a nonlinear, nonadditive, cross-row, or genuinely
-global identity of Section 8.
+This does not preclude a nonlinear, nonadditive, cross-row, or genuinely global identity of Section 8.
 
 ### 9.2 Arithmetic equality does not force legal geometry
 
-$[\mathrm N]$ **Arithmetic-to-containment inference.** A vanishing cokernel
-class or an integral circuit solution is an arithmetic statement. A descent
-requires a legal proper subobject. In the retained weighted geometry the
-gap is exact:
+$[\mathrm N]$ **Arithmetic-to-containment inference.** A vanishing cokernel class or an integral circuit solution is an arithmetic statement. A descent requires a legal proper subobject. In the retained weighted geometry the gap is exact:
 
 ```math
 S_{+}(I)-s_{+,\min}^{\mathrm{bot}}(I)\ge D
@@ -42,28 +32,18 @@ F\text{ upper},\ S_{+}(F)\in D\mathbb Z_{>0}.
 \tag{IA-SP12R-9.2}
 ```
 
-Likewise a circuit, common factor, abstract lattice relation, or cap flux
-need not have the sign, support, order-ideal containment, or decoding
-properties of a legal neutral filter. An exposed first-crossing filter has
-legal containment but only the size bracket (IA-SP12R-7.8), not divisibility
-by $D$. The exact ER/MCC implication remains conditional because this
-production step is unproved.
+Likewise a circuit, common factor, abstract lattice relation, or cap flux need not have the sign, support, order-ideal containment, or decoding properties of a legal neutral filter. An exposed first-crossing filter has legal containment but only the size bracket (IA-SP12R-7.8), not divisibility by $D$. The exact ER/MCC implication remains conditional because this production step is unproved.
 
 ### 9.3 Canonical reconstruction is not coercivity
 
-$[\mathrm N]$ **Additional reconstructed local layers.** The bounded snap
-section satisfies
+$[\mathrm N]$ **Additional reconstructed local layers.** The bounded snap section satisfies
 
 ```math
 |\mathcal Q^{\mathrm{snap}}|=D,
 \tag{IA-SP12R-9.3}
 ```
 
-so bounded residual size does not distinguish the zero class from the other
-$D-1$ classes. The legal mask chain already determines the complete
-residual, error, carry, parent, and suffix tower. Proper windows reduce to
-one holonomy, the parent collision is the original endpoint in another
-gauge, and local binary/ternary lifts exist automatically.
+so bounded residual size does not distinguish the zero class from the other $D-1$ classes. The legal mask chain already determines the complete residual, error, carry, parent, and suffix tower. Proper windows reduce to one holonomy, the parent collision is the original endpoint in another gauge, and local binary/ternary lifts exist automatically.
 
 Consequently
 
@@ -75,10 +55,7 @@ Consequently
 \tag{IA-SP12R-9.4}
 ```
 
-Maximal seam order does not change this conclusion. For a coupled parent
-mismatch in the `APS-R23` contraction domain, write
-$[\Delta\mathbf q]\in G$ for its mismatch class and $h_I\in\mathbb Z$ for
-the contracted seam charge. Then
+Maximal seam order does not change this conclusion. For a coupled parent mismatch in the `APS-R23` contraction domain, write $[\Delta\mathbf q]\in G$ for its mismatch class and $h_I\in\mathbb Z$ for the contracted seam charge. Then
 
 ```math
 \operatorname{ord}([\Delta\mathbf q])
@@ -86,9 +63,7 @@ the contracted seam charge. Then
 \tag{IA-SP12R-9.5}
 ```
 
-A unit-charge seam may therefore generate the entire obstruction group while
-the global mismatch remains nonzero. Full additive order and local repair
-are compatible with failure of closure.
+A unit-charge seam may therefore generate the entire obstruction group while the global mismatch remains nonzero. Full additive order and local repair are compatible with failure of closure.
 
 ### 9.4 Developed Fourier and activity mechanisms
 
@@ -112,18 +87,11 @@ $[\mathrm N]$ The exact analytic cascade is
 \tag{IA-SP12R-9.6}
 ```
 
-The theorem and finite domains are those of Sections 6.1--6.4. This closes
-ordinary equidistribution, simultaneous aggregate decay, the complete
-canonical-cube cover as a bounded-overlap globalization, the declared fixed
-bounded-complement/bounded-seam classifier, and unit-capacity
-one-event-per-level charging. It does not close every Fourier inverse
-theorem, sparse selected cube system, multiplicity-bearing charge, or
-terminal-only analytic identity.
+The theorem and finite domains are those of Sections 6.1--6.4. This closes ordinary equidistribution, simultaneous aggregate decay, the complete canonical-cube cover as a bounded-overlap globalization, the declared fixed bounded-complement/bounded-seam classifier, and unit-capacity one-event-per-level charging. It does not close every Fourier inverse theorem, sparse selected cube system, multiplicity-bearing charge, or terminal-only analytic identity.
 
 ### 9.5 Finite rarity is not impossibility
 
-$[\mathrm E]$ **Small-row endpoint census (`SSR-E1`, endpoint projection).**
-For every coprime positive row with
+$[\mathrm E]$ **Small-row endpoint census (`SSR-E1`, endpoint projection).** For every coprime positive row with
 
 ```math
 0<z<u,
@@ -133,9 +101,7 @@ D>1,
 u+z\le18,
 ```
 
-the exact enumeration of $5{,}840$ nonzero legal chains found
-$14{,}640$ intermediate levels, of which $13{,}496$ had full additive
-order:
+the exact enumeration of $5{,}840$ nonzero legal chains found $14{,}640$ intermediate levels, of which $13{,}496$ had full additive order:
 
 ```math
 \frac{13{,}496}{14{,}640}
@@ -143,15 +109,9 @@ order:
 \tag{IA-SP12R-9.7}
 ```
 
-The chains occupied $5{,}789$ rowwise endpoint classes, with $51$ collision
-pairs, maximum endpoint-fiber size $2$, no same-height endpoint collision,
-and no terminal hit. These facts are exact on the $13$ enumerated rows.
-They do not imply asymptotic injectivity, terminal nonattainment beyond the
-panel, or a probability law for endpoint classes.
+The chains occupied $5{,}789$ rowwise endpoint classes, with $51$ collision pairs, maximum endpoint-fiber size $2$, no same-height endpoint collision, and no terminal hit. These facts are exact on the $13$ enumerated rows. They do not imply asymptotic injectivity, terminal nonattainment beyond the panel, or a probability law for endpoint classes.
 
-$[\mathrm E]$ **Reduced/full sheet separation (`SDN-E1`).** Every normalized
-legal bridge was exhausted on the following capped positive noncoprime
-domain:
+$[\mathrm E]$ **Reduced/full sheet separation (`SDN-E1`).** Every normalized legal bridge was exhausted on the following capped positive noncoprime domain:
 
 ```math
 \begin{array}{c|c|c|r|r|r}
@@ -168,14 +128,9 @@ domain:
 \tag{IA-SP12R-9.8}
 ```
 
-All $2{,}665$ reduced zeros were heterogeneous across sheets, and none was a
-full-$D$ sheet zero. This exactly demonstrates that reduced cancellation can
-be abundant while the cofactor obstruction survives. It is not an
-all-height or all-row noncoprime exclusion.
+All $2{,}665$ reduced zeros were heterogeneous across sheets, and none was a full-$D$ sheet zero. This exactly demonstrates that reduced cancellation can be abundant while the cofactor obstruction survives. It is not an all-height or all-row noncoprime exclusion.
 
-$[\mathrm{CAP}]$ **Negative calibration (`NDC-R10c`).** Every primitive
-negative binary necklace of length $1\le n\le20$ was enumerated exactly. Of
-$16{,}100$ necklaces,
+$[\mathrm{CAP}]$ **Negative calibration (`NDC-R10c`).** Every primitive negative binary necklace of length $1\le n\le20$ was enumerated exactly. Of $16{,}100$ necklaces,
 
 ```math
 13769\text{ failed the exact size gate},
@@ -184,12 +139,6 @@ $16{,}100$ necklaces,
 \tag{IA-SP12R-9.9}
 ```
 
-and exact divisibility retained only $-1,-5,-17$. Nothing is claimed for
-$n>20$; this is not an all-rank negative classification.
+and exact divisibility retained only $-1,-5,-17$. Nothing is claimed for $n>20$; this is not an all-rank negative classification.
 
-The bounded-seam statistics of Section 6.3 complete the retained finite
-Fourier boundary. Other local mismatch, trajectory, pseudocycle, and null
-censuses are not needed to state the present theorem boundary. In particular,
-neither the entropy deficit nor finite endpoint near-injectivity licenses a
-random-hash model for the exact zero fiber: (IA-SP12R-6.1)--(IA-SP12R-6.2)
-prove strong nonuniformity.
+The bounded-seam statistics of Section 6.3 complete the retained finite Fourier boundary. Other local mismatch, trajectory, pseudocycle, and null censuses are not needed to state the present theorem boundary. In particular, neither the entropy deficit nor finite endpoint near-injectivity licenses a random-hash model for the exact zero fiber: (IA-SP12R-6.1)--(IA-SP12R-6.2) prove strong nonuniformity.

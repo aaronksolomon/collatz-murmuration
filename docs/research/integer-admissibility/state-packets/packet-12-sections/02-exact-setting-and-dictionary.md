@@ -16,6 +16,16 @@ Q:=|D|,
 s:=\operatorname{sgn}(D).
 ```
 
+Use the canonical row separation and expansion
+
+```math
+\lambda_3:=\log_2 3,
+\qquad
+\varepsilon_{n,u}:=n-u\lambda_3,
+\qquad
+\Lambda_{n,u}:=2^{\varepsilon_{n,u}}=\frac{2^n}{3^u}.
+```
+
 The accelerated Collatz branches are
 
 ```math
@@ -31,16 +41,13 @@ T_w(x)=\frac{3^ux+\rho(w)}{2^n}.
 \tag{IA-SP12R-2.1}
 ```
 
-If $w^{(j)}$ is the $j$th cyclic rotation, put
-$\rho_j(w):=\rho(w^{(j)})$. The associated rational cycle is
-$X_j(w)=\rho_j(w)/D$. It is integral iff
+If $w^{(j)}$ is the $j$th cyclic rotation, put $\rho_j(w):=\rho(w^{(j)})$. The associated rational cycle is $X_j(w)=\rho_j(w)/D$. It is integral iff
 
 ```math
 D\mid\rho_j(w)
 ```
 
-for one, equivalently every, $j$. A word or cycle is primitive when it is not
-a proper cyclic repetition.
+for one, equivalently every, $j$. A word or cycle is primitive when it is not a proper cyclic repetition.
 
 ### 2.2 Legal bridges and masks
 
@@ -54,16 +61,15 @@ For the positive coprime core assume
 D>1,
 ```
 
-and define the lower-mechanical increment word
+and define the mechanical zero-prefix coordinate and increment word
 
 ```math
-a_t
-:=
-\left\lfloor\frac{(t+1)z}{u}\right\rfloor
--
-\left\lfloor\frac{tz}{u}\right\rfloor
+U_t:=\left\lfloor\frac{tz}{u}\right\rfloor
+\quad(0\le t\le u),
+\qquad
+a_t:=U_{t+1}-U_t
 \in\{0,1\},
-\qquad t\in\mathbb Z/u\mathbb Z.
+\qquad 0\le t<u.
 ```
 
 A maximum-rooted legal bridge is
@@ -92,8 +98,7 @@ w(L):=(1\,0^{g_0})\cdots(1\,0^{g_{u-1}}).
 \tag{IA-SP12R-2.3}
 ```
 
-Thus $L$ is positive integer-admissible exactly when
-$D\mid\rho(w(L))$.
+Thus $L$ is positive integer-admissible exactly when $D\mid\rho(w(L))$.
 
 For $1\le h\le H$, define the nested masks
 
@@ -180,11 +185,7 @@ and, for $1\le h\le H$,
 \tag{IA-SP12R-2.10}
 ```
 
-Here $\operatorname{nint}$ is coordinatewise nearest-integer rounding with
-the canonical half-open convention. The vectors $\mathbf q^{[h]}$ and
-$\mathbf s^{[h]}$ are respectively the canonical residuals and vertical
-carries. The integer $\delta(L)$ is the signed-descent rank, equivalently the
-number of positive odd-gap components.
+Here $\operatorname{nint}$ is coordinatewise nearest-integer rounding with the canonical half-open convention. The vectors $\mathbf q^{[h]}$ and $\mathbf s^{[h]}$ are respectively the canonical residuals and vertical carries. The integer $\delta(L)$ is the signed-descent rank, equivalently the number of positive odd-gap components.
 
 ### 2.4 Order ideals, semimodules, and flat cores
 
@@ -231,9 +232,7 @@ C_L(Y)
 \tag{IA-SP12R-2.14}
 ```
 
-Its coefficients lie in $\{-1,0,1\}$ and $C_L(1)=1$. Let
-$\gamma\in(\mathbb Z/D\mathbb Z)^\times$ be the canonical Knight unit
-characterized by
+Its coefficients lie in $\{-1,0,1\}$ and $C_L(1)=1$. Let $\gamma\in(\mathbb Z/D\mathbb Z)^\times$ be the canonical Knight unit characterized by
 
 ```math
 \gamma^u=2,
@@ -247,9 +246,7 @@ The flat-core terminal condition is $C_L(\gamma^{-1})=0\pmod D$.
 
 ### 2.5 Boundary and noncoprime notation
 
-Let $L^{\mathrm K}$ be the Knight reordering of $L$ and
-$J_h:=\{r:L_r^{\mathrm K}\ge h\}$. For $J\subseteq\mathbb Z/u\mathbb Z$,
-put
+Let $L^{\mathrm K}$ be the Knight reordering of $L$ and $J_h:=\{r:L_r^{\mathrm K}\ge h\}$. For $J\subseteq\mathbb Z/u\mathbb Z$, put
 
 ```math
 |\partial_zJ|
@@ -275,5 +272,4 @@ D_{\mathrm{cof}}:=\frac D{D_{\mathrm{red}}}.
 \tag{IA-SP12R-2.17}
 ```
 
-Scalar reduced-row congruence lives modulo $D_{\mathrm{red}}$; faithful
-closure lives in the full-$D$ torsion sheet introduced in the theorem spine.
+Scalar reduced-row congruence lives modulo $D_{\mathrm{red}}$; faithful closure lives in the full-$D$ torsion sheet introduced in the theorem spine.

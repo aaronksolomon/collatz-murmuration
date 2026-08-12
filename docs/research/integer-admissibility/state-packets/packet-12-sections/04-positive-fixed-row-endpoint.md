@@ -10,13 +10,11 @@ Assume throughout this section
 D=2^{u+z}-3^u>1,
 ```
 
-and use the legal bridge, masks, flat core, transfer operator, residuals, and
-cokernel from Section 2.
+and use the legal bridge, masks, flat core, transfer operator, residuals, and cokernel from Section 2.
 
 ### 4.1 Weighted masks and the obstruction walk
 
-$[\mathrm P]$ **Weighted mask expansion (`SSR-R1`).** For
-$0\le k<h\le H$,
+$[\mathrm P]$ **Weighted mask expansion (`SSR-R1`).** For $0\le k<h\le H$,
 
 ```math
 \boxed{
@@ -46,9 +44,7 @@ The residual classes obey the affine walk
 \tag{IA-SP12R-4.3}
 ```
 
-Because the canonical residual section contains exactly one representative of
-each class and $\mathsf A^{-1}\mathbf q^{[H]}$ lies coordinatewise in the
-nearest-integer cell,
+Because the canonical residual section contains exactly one representative of each class and $\mathsf A^{-1}\mathbf q^{[H]}$ lies coordinatewise in the nearest-integer cell,
 
 ```math
 [\mathbf q^{[H]}]=0
@@ -59,10 +55,7 @@ nearest-integer cell,
 
 ### 4.2 Equivalent terminal forms
 
-$[\mathrm P]$ **Common zero-fiber theorem (`SDP-R18.9`, `SDP-R18.13`,
-`SSR-R3`).** Let $\mathscr E_{u,z}^{(H)}$ be the height-$H$ mask chains
-satisfying (IA-SP12R-2.4)--(IA-SP12R-2.6), with
-$\mathbf e^{[H]}\ne\mathbf0$, and put
+$[\mathrm P]$ **Common zero-fiber theorem (`SDP-R18.9`, `SDP-R18.13`, `SSR-R3`).** Let $\mathscr E_{u,z}^{(H)}$ be the height-$H$ mask chains satisfying (IA-SP12R-2.4)--(IA-SP12R-2.6), with $\mathbf e^{[H]}\ne\mathbf0$, and put
 
 ```math
 \mathscr E_{u,z}:=
@@ -110,9 +103,7 @@ The zero-fiber cardinality has the exact character expansion
 \tag{IA-SP12R-4.7}
 ```
 
-Thus pointwise tower exclusion and target-specific Fourier cancellation are
-primal and dual languages for the same finite map. Formula
-(IA-SP12R-4.7) is an identity, not an estimate.
+Thus pointwise tower exclusion and target-specific Fourier cancellation are primal and dual languages for the same finite map. Formula (IA-SP12R-4.7) is an identity, not an estimate.
 
 ### 4.3 Exact remaining positive statement
 
@@ -128,7 +119,4 @@ w(L(\mathbf e^\bullet))\text{ primitive}
 \tag{IA-SP12R-O1}
 ```
 
-No retained local connector, parent equation, window condition, tower suffix,
-Fourier identity, or boundary count proves (IA-SP12R-O1). The following
-sections state exactly what those structures do prove and why their developed
-exclusion roles stop short.
+No retained local connector, parent equation, window condition, tower suffix, Fourier identity, or boundary count proves (IA-SP12R-O1). The following sections state exactly what those structures do prove and why their developed exclusion roles stop short.

@@ -2,100 +2,220 @@
 
 Date opened: 2026-08-09
 
-Status: complete provenance for accepted current Packet 12
+Material refresh accepted: 2026-08-10
+
+Noncoprime visibility revision: 2026-08-11
+
+Accuracy and completeness repair: 2026-08-11
+
+Selected-result completeness revision: 2026-08-11
+
+Transfer-invariance scope qualification: 2026-08-11
+
+Frozen after first theory use: 2026-08-11
+
+Status: complete provenance for frozen accepted Packet 12
+
+## Current Artifact
+
+- path: [`ia-state-packet-12.md`](./ia-state-packet-12.md)
+- line count: `2,236`
+- byte count: `68,515`
+- SHA-256: `2f7a084e485135d54a25619ce2b3e03200edd19f609d7087d640975cab28be69`
+- construction: deterministic ordered assembly of the eleven fragments in
+  [`packet-12-sections/`](./packet-12-sections/)
+- mathematical boundary: canonical IA results through the post-SZA and
+  post-SSR reconciliation, including `SZA-R22`, `SSR-R5`, `SZA-E1`, and
+  `SSR-E1`
+
+The packet body is self-contained and contains no predecessor reference,
+construction history, source inventory, revision narrative, or repository
+navigation. Those matters live only in this companion.
+
+The 2026-08-11 revision makes the already-retained noncoprime mathematics
+visible as a dedicated compact subsection. It adds the sheet-semimodule
+domain, full-$D$ neutral-filter weight, $24jD$ ladder, proper-power reduction,
+and no-new-decoding gate. It changes no theorem status or open interface.
+
+The subsequent 2026-08-11 accuracy and completeness repair defines the
+canonical mechanical prefix $U_t$, types the Ferrers realization through the
+Frobenius map $\Phi$, replaces theorem-local $G$ and noncanonical $X_*$ by
+$G_0$ and $X_\star$, restores the retained `IA-R8.0` boundary-complexity
+consequence, and states the proved `OAC-R9`--`OAC-R16` first-crossing
+boundary. It changes no theorem status or open interface.
+
+The selected-result completeness revision restores six compact source-owned
+statements with durable mathematical state value: the canonical
+sparse--dense factorization and sharp plateau floor, the $1867/934$ coprime
+support floors, complete singleton exclusion, complete coprime signed
+rank-three exclusion, and the qualified fully glued and ground-rung period
+bounds. The large bounds retain their exact subclass and verified-basin
+hypotheses. The coprime ground-rung $n$ decimal is rounded downward from its
+exact formula rather than upward.
+
+The transfer-invariance scope qualification makes explicit that
+cyclic-cokernel factorization applies to additive modular observables
+vanishing on the transfer image. It changes no theorem or open interface.
+
+Packet 12 was then supplied for one substantial theory pass and is frozen at
+the identity recorded above. The received response, its corrected follow-up,
+their claim audits, and the promoted `AOP-R1`--`AOP-R14` results are preserved in the
+[`actual-orbit-packing`](../actual-orbit-packing/) workspace. Packet 12 itself
+was not edited to incorporate that return.
 
 ## Preserved Pre-Refresh Packet 12
 
-Before the material post-SZA/post-SSR refresh, the accepted Packet 12 was
-copied byte-for-byte to:
+Before the material refresh, the accepted surgical Packet 12 was copied
+byte-for-byte to:
 
 - path: [`ia-state-packet-12-baseline.md`](./ia-state-packet-12-baseline.md)
 - line count: `7,246`
+- byte count: `151,274`
 - SHA-256: `aae4c2a6a49498eb98decd0cbe566063c4b18217baac98559aeb4b379af48116`
-- byte comparison against the pre-refresh `ia-state-packet-12.md`: identical
+- comparison against the pre-refresh canonical path: identical
 
-This comparison baseline is frozen and is not a current handoff packet. It
-preserves the exact surgical-corrigendum artifact while the canonical Packet
-12 path is materially rebuilt. The completed provenance revision will record
-the new artifact hash, line count, source disposition, and baseline diff.
+The baseline is frozen and is not a current handoff packet. It preserves the
+exact Packet 11 surgical-corrigendum successor for comparison.
 
-The refreshed packet body intentionally contains no predecessor-packet
-reference, construction history, source inventory, revision narrative, or
-repository navigation. Those matters are recorded only in this companion.
+Packet 12 was materially revised rather than opening Packet 13 by explicit
+user instruction. This is consistent with the earlier declaration that more
+detail would be added after the initial entrance-coordinate repair.
 
-## Immutable Baseline
+## Original Surgical Repair
 
-Packet 12 is a surgical corrigendum of the exact Packet 11 artifact used in
-the SZA theory round:
-
-- path: [`ia-state-packet-11.md`](./ia-state-packet-11.md)
-- line count: `7,224`
-- SHA-256: `25d1f8baf5132422e58af98cb1fd43322aa68152c41ac5e65c2ce52ad56af29c`
-- mathematical boundary: `APS-R1`--`APS-R24`, `SZA-R1`--`SZA-R5`, and
-  finite `APS-E1`--`APS-E2`, in addition to the inherited Packet 10 spine
-
-Packet 11 remains frozen. Packet 12 imports no later result, changes no
-status or open interface, and performs no strategy reconciliation.
-
-## Repair And Source Trace
-
-Packet 11 correctly defined the top indicator and peel in its inherited
-theorem spine, but its compressed CTF first-return section used “top entrance”
-without defining its phase relative to the top coordinate. Packet 12 inserts
-the missing connector:
+The pre-refresh Packet 12 corrected the distinction between a CTF top
+entrance and the following top coordinate. The refreshed packet preserves
+the stable tag `IA-SP12-C1` in the clipped-parent specialization:
 
 ```math
-L_{t_i}=H-1,
+K_{t_i}=H-2,
 \qquad
-L_{t_i+1}=H,
+K_{t_i+1}=H-1,
 \qquad
-g_{t_i}=0,
+g_{t_i}(K)=0,
 \qquad
-x_i=\eta'_{t_i}=\frac{\eta_{t_i}}2.
+\mathbf1_{\{K_{t_i}=H-1\}}=0,
+\qquad
+e_{t_i}=0.
 ```
 
-The authoritative sources are:
+Thus the entrance still precedes the top coordinate. The builder rejects the
+false entrance identities
+$x_i=(\eta_{t_i}-1)/2$, $\eta_{t_i}=2x_i+1$, and
+$y_{t_i}=2x_i+1$.
 
-- [`CTF-R2--CTF-R3`](../cap-tower-first-return/cap-tower-first-return-results.md),
-  including the proof statement that
-  $e_{t_i}^{\mathrm{top}}=0$ and
-  $x_i=\eta'_{t_i}=\eta_{t_i}/2$;
-- [`CTF-R15`](../cap-tower-first-return/cap-tower-first-return-results.md),
-  which identifies $x_i=X_{t_i}^{\mathrm{odd}}$; and
-- the [`exceptional-skeleton proof audit`](../cap-tower-first-return/ctf-exceptional-skeleton-proof-audit.md),
-  which displays the entrance phase and peeled amplitude together.
+The authoritative repair sources remain `CTF-R2`--`CTF-R3`, `CTF-R15`, and
+the CTF exceptional-skeleton proof audit.
 
-The related-error search found the same missing connector in the compressed
-CTF sections of Packets 09--11 and in the compact SZA compute handoff. It found
-no authoritative CTF result stating
-$\eta_{t_i}=2x_i+1$ or $y_{t_i}=2x_i+1$ at an entrance. The corresponding
-$+1$ reconstruction $\eta_t=2\eta'_t+1$ belongs to a top coordinate, not to
-its preceding entrance. The incorrect entrance identity occurred only in the received theory
-correction and is rejected by the Packet 12 builder.
+## Revision Inputs
 
-## Current Generated Artifact
+The refresh was governed by:
 
-- path: [`ia-state-packet-12.md`](./ia-state-packet-12.md)
-- line count: `7,246`
-- SHA-256: `aae4c2a6a49498eb98decd0cbe566063c4b18217baac98559aeb4b379af48116`
-- mathematical boundary: unchanged from Packet 11
-- content delta: packet identity metadata, provenance-companion reference,
-  and the single tagged entrance-coordinate convention `IA-SP12-C1`
+- [`Packet 12 disposition audit`](./ia-state-packet-12-disposition-audit-2026-08-10.md)
+- [`Packet 12 refresh outline`](./ia-state-packet-12-refresh-outline.md)
+- [`Packet 12 refresh TODO`](./ia-state-packet-12-refresh-todo.md)
+- [`IA workspace disposition review`](../ia-workspace-disposition-review-2026-08-10.md)
+- [`fixed-row noncompression proof audit`](../fixed-row-noncompression/fixed-row-noncompression-proof-audit-2026-08-10.md)
+- [`space--scale rigidity proof audit`](../space-scale-rigidity/space-scale-rigidity-proof-audit-2026-08-09.md)
+- IA Direction 10, used only to specify request-neutral open interfaces and
+  not imported as theorem status
 
-## Construction And Verification
+Principal theorem and empirical source owners were:
 
-Packet 12 is generated by `tools/build_ia_state_packet_12.py`. The builder:
+- [`ia-canonical-results.md`](../ia-canonical-results.md)
+- signed descent polygon and signed descent noncoprime results
+- negative determinant cycles results
+- cap-tower first-return results
+- order-Apéry carry results
+- Green envelope and integer shadowing results
+- adversarial-pseudocycle results
+- sparse zero-avoidance results and `SZA-E1`
+- space--scale rigidity results and `SSR-E1`
 
-1. refuses to run unless Packet 11 has its recorded SHA-256;
-2. applies only the declared metadata substitutions and CTF connector
-   insertion;
-3. rejects the false entrance identities
-   $x_i=(\eta_{t_i}-1)/2$, $\eta_{t_i}=2x_i+1$, and
-   $y_{t_i}=2x_i+1$;
-4. validates unique equation tags, fence balance, absence of repository links,
-   and accepted status; and
-5. is covered by a byte-reconstruction test proving that removal of the
-   repair and metadata changes recovers Packet 11 exactly.
+Every compressed theorem group was checked against its source hypotheses:
+the positive coprime zero fiber; canonical parent/window/local-adic results;
+the sparse-support, cube-cover, and capacity barriers; OAC/GES conditional
+geometry; and the signed and noncoprime firewalls.
 
-`uv run python tools/build_ia_state_packet_12.py --check` is the canonical
-reproduction command.
+## Retention And Removal Account
+
+The refreshed packet retains:
+
+1. the exact word, bridge, transfer, semimodule, flat-core, mask-chain, and
+   sheet dictionaries, including a dedicated compact positive noncoprime
+   layer;
+2. the cyclic Smith/character theorem, sparse--dense boundary factorization,
+   legal-language count, coarea, sharp plateau and support complexity,
+   positive-cycle scale, singleton and signed-rank-three exclusions, and
+   sign/gcd firewalls;
+3. the common positive fixed-row zero fiber and exact character count;
+4. complete canonical reconstruction and the proved one-level
+   noncompression boundary;
+5. the exact developed Fourier and activity barriers with their finite
+   non-extrapolation clauses;
+6. the weighted-ideal neutral-filter theorem, proved first-crossing boundary,
+   qualified coprime/noncoprime ground-rung bounds, and conditional ER/MCC
+   route;
+7. four request-neutral open interfaces; and
+8. only the finite findings needed to prevent endpoint-rarity,
+   bounded-seam, and reduced/full-sheet misreadings.
+
+The refresh removes or compresses:
+
+- the chronological APS and SZA theorem catalogues;
+- duplicated CTF parent/window/seam coordinate variants;
+- local connector, collision, zero-component, and valuation-reset proposals
+  closed by `SZA-R17`--`SZA-R22`;
+- treatment of pointwise tower and Fourier formulations as independent
+  routes;
+- detailed OAC/GES first-crossing chronology;
+- routine probe panels and local APS spectra whose present role is absorbed
+  by theorem-level guards; and
+- strategy, priorities, work order, and computation plans.
+
+No proved theorem is declared false by this compression. A route may be
+closed or demoted while its mathematical statements remain valid at their
+source scope.
+
+## Construction
+
+`tools/build_ia_state_packet_12.py` declares the exact fragment inventory and
+order. It:
+
+1. rejects a missing, extra, reordered, or empty numbered fragment;
+2. assembles fragments with deterministic section spacing and one terminal
+   newline;
+3. validates required headings, open-boundary tags, and the preserved
+   `IA-SP12-C1` entrance convention;
+4. rejects the known false entrance identities and predecessor references;
+5. validates unique equation tags, balanced fences, absence of
+   repository-dependent links, and accepted status; and
+6. supports a strict `--check` mode against the canonical artifact.
+
+Canonical reproduction command:
+
+```bash
+uv run python tools/build_ia_state_packet_12.py --check
+```
+
+## Validation Record
+
+Completed on 2026-08-10 and rerun after the 2026-08-11 repairs:
+
+- deterministic fragment assembly: passed;
+- focused builder tests: `6 passed`;
+- scoped Ruff check for builder and tests: passed;
+- canonical math-format check: passed;
+- idempotent prose-unwrapping check on every source fragment: passed;
+- unique equation tags: passed;
+- Markdown fence balance: passed;
+- repository-link exclusion: passed;
+- predecessor/provenance leakage search: passed;
+- false entrance-connector rejection: passed;
+- local notation and first-use review: passed section by section;
+- source-hypothesis spot checks for every compressed theorem group: passed;
+- trailing-whitespace and diff-hygiene checks: passed; and
+- preserved baseline hash and canonical output hash: verified independently.
+
+The full repository test suite was not run; project rules require explicit
+user initiation. Only the focused Packet 12 builder test file was run.

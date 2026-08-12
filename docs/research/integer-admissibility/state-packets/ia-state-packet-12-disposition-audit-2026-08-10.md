@@ -289,3 +289,22 @@ changes from a catalogue of developed routes to:
 
 This disposition is the governing input for the refresh outline and builder;
 the accepted pre-refresh Packet 12 remains the immutable revision baseline.
+
+## 13. Post-Acceptance Completeness Amendment — 2026-08-11
+
+A subsequent result-selection review identified several compact established
+statements whose mathematical state value exceeds their former route role.
+They are retained without restoring theorem chronology or strategic ranking:
+
+| Result family | Amended disposition | Retained content |
+|---|---:|---|
+| `CBR-R2`, `IA-R3.35`--`IA-R3.36` | `R` | Canonical primitive boundary, sparse--dense factorization, least-period full support, and the sharp cycle-sequence plateau floor. |
+| `CRF-R42`, `CRF-R44`--`CRF-R45` | `R` | Complete singleton-bridge exclusion on every positive row. |
+| `SDP-R18l` | `R` | The $1867$ temporal-support floor, $934$ bottom-gap floor, and qualified coprime ground-rung separation/period bound. |
+| `SDP-R13`--`SDP-R16` | `R` | Complete coprime signed rank-three exclusion with its computer-assisted negative finite boundary. |
+| `RT-R16.2`, `SDN-R7c` | `R` | Qualified fully glued noncoprime reduced-length bound and noncoprime ground-rung separation/period bounds. |
+
+This amendment also implements the original `IA-R8` retention decision. The
+large period bounds remain explicitly restricted to their fully glued or
+ground-rung domains; none is promoted to a universal coprime or noncoprime
+cycle bound.

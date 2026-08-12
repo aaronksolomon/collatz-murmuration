@@ -7,14 +7,12 @@ request for that pass is supplied separately.
 Packet 09 v4 established the target structure. Packet 10 governed the
 2026-08-05 through 2026-08-08 adversarial-pseudocycle GPT theory round and is
 now immutable. Packet 11 is the frozen baseline used in the subsequent SZA
-theory round. Packet 12 is the accepted current handoff baseline: it is
-identical in mathematical boundary to Packet 11 and adds only the explicit
-distinction between a CTF top entrance and a top coordinate. Packet 11
-preserves Packet 10's theorem spine, integrates `APS-R1`--`APS-R24`,
-`SZA-R1`--`SZA-R5`, and the reviewed APS finite constraints, and uses
-maintained canonical notation. It is consistent with the theorem boundary
-accepted under Direction 08 while remaining request-neutral: strategy,
-priorities, and work order stay in the directions file. The goal is not
+theory round. Packet 12 is the frozen accepted handoff used for the first
+post-SZA/post-SSR theory return. It compresses the exact theorem state
+through `SZA-R22` and `SSR-R5`, retains the reviewed `SZA-E1` and `SSR-E1`
+finite boundaries, and presents the Direction 10 interfaces
+request-neutrally. Strategy, priorities, and work order stay outside the
+packet. The goal is not
 maximal compactness or exhaustive repository coverage. The goal is an
 accurate, clear, self-contained account of the full current theorem spine, the
 important open interfaces, and the historical routes whose failure still
@@ -173,10 +171,11 @@ a compact task prompt without editing the reusable packet body.
 
 | File | Role |
 |---|---|
-| [`ia-state-packet-12.md`](./ia-state-packet-12.md) | Accepted current surgical corrigendum of Packet 11, adding the CTF top-entrance/top-coordinate connector without changing the theorem boundary. |
+| [`ia-state-packet-12.md`](./ia-state-packet-12.md) | Frozen accepted task-neutral handoff used for the 2026-08-11 actual-orbit-packing theory return. |
 | [`ia-state-packet-12-baseline.md`](./ia-state-packet-12-baseline.md) | Frozen byte-identical copy of the accepted 7,246-line pre-refresh Packet 12 for post-build comparison; not a current handoff packet. |
-| [`ia-state-provenance-12.md`](./ia-state-provenance-12.md) | Packet 12 immutable baseline, source trace, exact repair boundary, and validation record. |
-| [`ia-state-packet-12-refresh-todo.md`](./ia-state-packet-12-refresh-todo.md) | Active staged plan for the post-SZA Packet 12 refresh, including bridge-local route disposition, SZA failed-route compression, cascade audit, and verification gates. |
+| [`ia-state-provenance-12.md`](./ia-state-provenance-12.md) | Packet 12 baseline identity, material-revision trace, source disposition, deterministic construction, and validation record. |
+| [`../actual-orbit-packing/`](../actual-orbit-packing/) | Audited post-Packet-12 theory return, promoted results, source register, and byte-identical response snapshot. |
+| [`ia-state-packet-12-refresh-todo.md`](./ia-state-packet-12-refresh-todo.md) | Completed staged construction and verification checklist for the material refresh. |
 | [`ia-state-packet-11.md`](./ia-state-packet-11.md) | Frozen exact packet used in the SZA theory round; formula-first theorem boundary through `APS-R1`--`APS-R24`, `SZA-R1`--`SZA-R5`, and finite `APS-E1`--`APS-E2`. |
 | [`ia-state-provenance-11.md`](./ia-state-provenance-11.md) | Packet 11 immutable Packet 10 baseline, APS/SZA source boundaries, notation corrections, and validation record. |
 | [`ia-state-packet-11-relevance-audit-2026-08-08.md`](./ia-state-packet-11-relevance-audit-2026-08-08.md) | Post-Direction-08 theorem-retention, commentary, open-interface, and insufficient-route disposition audit. |

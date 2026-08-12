@@ -1,13 +1,10 @@
 ## 5. Canonical Reconstruction And Fixed-Row Noncompression
 
-Assume the positive coprime context of Section 4. The results below identify
-which tower, window, parent, and local-adic data are determined by the legal
-mask chain or by its single cyclic obstruction class.
+Assume the positive coprime context of Section 4. The results below identify which tower, window, parent, and local-adic data are determined by the legal mask chain or by its single cyclic obstruction class.
 
 ### 5.1 Complete canonical reconstruction
 
-$[\mathrm P]$ **Residual section and tower reconstruction (`SZA-R21`,
-`SSR-R2`).** Define
+$[\mathrm P]$ **Residual section and tower reconstruction (`SZA-R21`, `SSR-R2`).** Define
 
 ```math
 \mathcal Q^{\mathrm{snap}}
@@ -68,13 +65,11 @@ Together with the class recurrence (IA-SP12R-4.3), this gives
 \tag{IA-SP12R-5.6}
 ```
 
-Bounded canonical residuals are therefore not rare exceptional objects: they
-are exactly one coordinate representative of every class in $G$.
+Bounded canonical residuals are therefore not rare exceptional objects: they are exactly one coordinate representative of every class in $G$.
 
 ### 5.2 Tower cuts do not contract obstruction order
 
-$[\mathrm P]$ **Target transport (`SSR-R4`).** If $0\le k<H$ and the
-terminal class vanishes, then
+$[\mathrm P]$ **Target transport (`SSR-R4`).** If $0\le k<H$ and the terminal class vanishes, then
 
 ```math
 \sum_{h=k+1}^H2^{H-h}[\mathbf e^{[h]}]
@@ -92,14 +87,11 @@ Since $D$ is odd, multiplication by $2^j$ is an automorphism of $G$, and
 \tag{IA-SP12R-5.8}
 ```
 
-A height cut transports the current target to one of the same additive
-order. Any valid induction must therefore control the legal tail geometry;
-it cannot descend merely by cokernel order.
+A height cut transports the current target to one of the same additive order. Any valid induction must therefore control the legal tail geometry; it cannot descend merely by cokernel order.
 
 ### 5.3 Proper windows reduce to one global holonomy
 
-$[\mathrm P]$ **Window residue collapse (`SZA-R15`).** Consider a cyclic
-contracted circuit of rank $r\ge3$,
+$[\mathrm P]$ **Window residue collapse (`SZA-R15`).** Consider a cyclic contracted circuit of rank $r\ge3$,
 
 ```math
 A_jx_{j+1}-B_jx_j=c_j,
@@ -109,9 +101,7 @@ A_j=2^{p_j},
 B_j=3^{d_j},
 ```
 
-with $\prod_jA_j=2^n$ and $\prod_jB_j=3^u$. Let $Q_i$ be the full source
-rooted at $i$ and put $\mathcal H_i(x):=Dx-Q_i$. A proper two-sided window
-with $a,b\ge1$ and $a+b\le r-1$ has modulus
+with $\prod_jA_j=2^n$ and $\prod_jB_j=3^u$. Let $Q_i$ be the full source rooted at $i$ and put $\mathcal H_i(x):=Dx-Q_i$. A proper two-sided window with $a,b\ge1$ and $a+b\le r-1$ has modulus
 
 ```math
 M_i(a,b)
@@ -128,9 +118,7 @@ and its complete root condition is
 \tag{IA-SP12R-5.9}
 ```
 
-Thus all proper windows at one root are reductions of the same global class;
-two such windows cannot prescribe incompatible amplitude residues. Their
-least common multiple is
+Thus all proper windows at one root are reductions of the same global class; two such windows cannot prescribe incompatible amplitude residues. Their least common multiple is
 
 ```math
 \mathcal M_i
@@ -149,14 +137,11 @@ x_i=r_i+k\mathcal M_i,
 \tag{IA-SP12R-5.11}
 ```
 
-Consequently exact closure is still the single scalar condition
-$h_i^{(0)}+Dk=0$. Window reconstruction localizes that condition; it does not
-create a second residue obstruction.
+Consequently exact closure is still the single scalar condition $h_i^{(0)}+Dk=0$. Window reconstruction localizes that condition; it does not create a second residue obstruction.
 
 ### 5.4 The collision state is not a parent connector
 
-$[\mathrm P]$ **Collision-carry mismatch (`SZA-R17`).** Let $L$ be a positive
-integer-admissible legal bridge of height $H\ge1$, let
+$[\mathrm P]$ **Collision-carry mismatch (`SZA-R17`).** Let $L$ be a positive integer-admissible legal bridge of height $H\ge1$, let
 
 ```math
 K_t:=\min\{L_t,H-1\},
@@ -173,16 +158,19 @@ and let $\mathbf q=\mathbf q^{\mathrm{snap}}(K)$. Define
 \tag{IA-SP12R-5.12}
 ```
 
-If $t_i$ is a CTF top entrance for the clipped profile $K$, then the entrance
-precedes the top coordinate:
+If $t_i$ is a CTF top entrance for the clipped profile $K$, then the entrance precedes the top coordinate:
 
 ```math
 K_{t_i}=H-2,
 \qquad
 K_{t_i+1}=H-1,
 \qquad
+g_{t_i}(K)=0,
+\qquad
+\mathbf1_{\{K_{t_i}=H-1\}}=0,
+\qquad
 e_{t_i}=0.
-\tag{IA-SP12R-C1}
+\tag{IA-SP12-C1}
 ```
 
 At that entrance,
@@ -192,20 +180,13 @@ s_{t_i}^{\mathrm{col}}\in2\mathbb Z_{\ge0},
 \tag{IA-SP12R-5.13}
 ```
 
-whereas an integral CTF entrance amplitude is positive odd. Hence the
-collision carry cannot be substituted for the canonical parent amplitude.
+whereas an integral CTF entrance amplitude is positive odd. Hence the collision carry cannot be substituted for the canonical parent amplitude.
 
-If the clipped-parent top rank is at least three, the collision states cannot
-satisfy every proper parent-window congruence. Moreover every maximal zero
-component of $\mathbf s^{\mathrm{col}}$ has nonzero contracted seam. These
-facts refute the proposed connector and neutral-component interpretations;
-they do not refute terminal closure, because the collision state is not the
-parent state those conditions require.
+If the clipped-parent top rank is at least three, the collision states cannot satisfy every proper parent-window congruence. Moreover every maximal zero component of $\mathbf s^{\mathrm{col}}$ has nonzero contracted seam. These facts refute the proposed connector and neutral-component interpretations; they do not refute terminal closure, because the collision state is not the parent state those conditions require.
 
 ### 5.5 One-level parent gauge collapse
 
-$[\mathrm P]$ **Parent equivalence (`APS-R18`, `SZA-R20`--`SZA-R21`).** For a
-legal depth path put
+$[\mathrm P]$ **Parent equivalence (`APS-R18`, `SZA-R20`--`SZA-R21`).** For a legal depth path put
 
 ```math
 r_t^{\mathrm{dep}}:=H-L_t,
@@ -254,8 +235,7 @@ Then
 \tag{IA-SP12R-5.15}
 ```
 
-Positive Green response gives
-$\mathbf y,\widetilde{\mathbf m}>0$ and $\mathbf s\ge0$, while
+Positive Green response gives $\mathbf y,\widetilde{\mathbf m}>0$ and $\mathbf s\ge0$, while
 
 ```math
 \boxed{
@@ -265,8 +245,7 @@ $\mathbf y,\widetilde{\mathbf m}>0$ and $\mathbf s\ge0$, while
 \tag{IA-SP12R-5.16}
 ```
 
-When integral, $y_t\in2^{r_t^{\mathrm{dep}}}(2\mathbb Z+1)_{>0}$ at every
-coordinate. In the cokernel,
+When integral, $y_t\in2^{r_t^{\mathrm{dep}}}(2\mathbb Z+1)_{>0}$ at every coordinate. In the cokernel,
 
 ```math
 2[\mathbf b]=[2^{\mathbf r^{\mathrm{dep}}}],
@@ -287,22 +266,18 @@ Finally,
 \tag{IA-SP12R-5.18}
 ```
 
-Thus one-level parent integrality, positivity, exact dyadic valuation, and
-residual collision are equivalent lifts of the original repayment condition,
-not independent gates.
+Thus one-level parent integrality, positivity, exact dyadic valuation, and residual collision are equivalent lifts of the original repayment condition, not independent gates.
 
 ### 5.6 Automatic local-adic compatibility
 
-$[\mathrm P]$ **Local solutions and common denominator (`SZA-R22`).** Since
-$\det\mathsf A=\pm D$, for every prime $p\nmid D$,
+$[\mathrm P]$ **Local solutions and common denominator (`SZA-R22`).** Since $\det\mathsf A=\pm D$, for every prime $p\nmid D$,
 
 ```math
 \mathsf A\in GL_u(\mathbb Z_p).
 \tag{IA-SP12R-5.19}
 ```
 
-Hence for every $B,C\ge1$ and every integer parent source $\mathbf b$, there
-is a unique compatible solution
+Hence for every $B,C\ge1$ and every integer parent source $\mathbf b$, there is a unique compatible solution
 
 ```math
 \mathsf A\mathbf m_{B,C}
@@ -321,8 +296,7 @@ M
 \tag{IA-SP12R-5.21}
 ```
 
-Every coordinate of $\widetilde{\mathbf m}$ and $\mathbf y$ has exact reduced
-denominator $M$:
+Every coordinate of $\widetilde{\mathbf m}$ and $\mathbf y$ has exact reduced denominator $M$:
 
 ```math
 \boxed{
@@ -332,8 +306,7 @@ denominator $M$:
 \tag{IA-SP12R-5.22}
 ```
 
-Writing $\theta_t:=\widetilde m_t\pmod{\mathbb Z}$, the fractional orbit is
-source-free:
+Writing $\theta_t:=\widetilde m_t\pmod{\mathbb Z}$, the fractional orbit is source-free:
 
 ```math
 2^{a_t+1}\theta_{t+1}=3\theta_t\pmod1,
@@ -342,9 +315,7 @@ source-free:
 \tag{IA-SP12R-5.23}
 ```
 
-Thus every one-level parent system is compatible over $\mathbb Z_2$ and
-$\mathbb Z_3$ to arbitrary depth. There is no local first integrality hit or
-dyadic valuation reset; the remaining datum is one odd $D$-torsion phase.
+Thus every one-level parent system is compatible over $\mathbb Z_2$ and $\mathbb Z_3$ to arbitrary depth. There is no local first integrality hit or dyadic valuation reset; the remaining datum is one odd $D$-torsion phase.
 
 ### 5.7 Exact noncompression boundary
 
@@ -363,8 +334,4 @@ Combining Sections 5.1--5.6 gives the proved implication
 \tag{IA-SP12R-5.24}
 ```
 
-It does not give the reverse implication “all displayed local and lifted data
-are compatible, therefore the terminal class is nonzero.” No theorem proves
-that every nonlinear or global fixed-row observable factors through $G$.
-The established conclusion is representation completeness without a known
-coercive separator, not impossibility of fixed-row analysis.
+It does not give the reverse implication “all displayed local and lifted data are compatible, therefore the terminal class is nonzero.” No theorem proves that every nonlinear or global fixed-row observable factors through $G$. The established conclusion is representation completeness without a known coercive separator, not impossibility of fixed-row analysis.

@@ -1,11 +1,12 @@
 # Packet 12 Section Fragments
 
-Status: active construction inputs; not independently usable state packets
+Status: canonical deterministic assembly inputs; not independently usable
+state packets
 
-These ordered fragments assemble the material post-compression revision of
-`ia-state-packet-12.md`. The accepted pre-refresh packet remains current until
-all fragments are complete, the deterministic builder is replaced, and the
-assembled artifact passes the Packet 12 validation suite.
+These ordered fragments assemble the accepted material post-compression
+revision of `ia-state-packet-12.md`. The deterministic builder declares their
+exact inventory and order; the frozen pre-refresh artifact is retained as
+`ia-state-packet-12-baseline.md`.
 
 Fragment text is written as final standalone packet prose. Source links,
 construction notes, and disposition history belong in the provenance
@@ -25,5 +26,4 @@ companion rather than these fragments.
 10. `09-closed-routes-and-empirical-boundary.md`
 11. `10-interpretation-boundary.md`
 
-Fragments `00`--`09` are drafted. Only the interpretation-boundary fragment
-remains pending.
+Fragments `00`--`10` are the accepted canonical assembly set.
