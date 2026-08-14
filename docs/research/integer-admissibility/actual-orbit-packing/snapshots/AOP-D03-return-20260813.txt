@@ -1,0 +1,909 @@
+## Bottom line
+
+Yes. Two corrections materially change the interpretation of the previous round, but they do **not** displace the first-hit/complementary-return program as the primary direction.
+
+The revised view is:
+
+[
+\boxed{
+\begin{aligned}
+&\text{adjacent-cylinder matching is not uniformly dead,}\
+&\text{but it is principally a scale-sensitive, second-order gate;}[1mm]
+&\text{the exact D1 optimizer class is more structured and more viable}\
+&\text{as a restricted theorem target than the earlier summary suggested;}[1mm]
+&\text{the first-hit small-lift program remains the strongest general route,}\
+&\text{with a necessary }K<u\text{ versus }K=u\text{ branch split.}
+\end{aligned}}
+]
+
+SP12 remains the accepted baseline for the fixed-row zero-fiber and its exact noncompression boundaries.  The important remaining interfaces are still those using order-sensitive, Archimedean, actual-orbit, or cross-row information rather than another transfer-compatible additive coordinate.  
+
+---
+
+# 1. The optimizer correction is substantial
+
+I retract the earlier interpretation that the abundant ((29,17)) matching survivors demonstrated survival inside the D1 optimizer class.
+
+They did not:
+
+[
+\boxed{
+\begin{array}{c|c|c}
+(u,z)&\text{exact optimizer class}&\text{matching survivors}\ \hline
+(17,10)&12/12\text{ optimizer necklaces}&0\
+(29,17)&364/364\text{ optimizer necklaces}&0.
+\end{array}}
+]
+
+The maximum-margin survivor had
+
+[
+B=(17,8,3,1)\ne(17,12).
+]
+
+This is mathematically informative rather than just bookkeeping.
+
+## 1.1 The optimizer census has an exact explanation
+
+For
+
+[
+B^\star=(z,u-z,0,\ldots),
+]
+
+the number of odd runs is (z). Since there are also exactly (z) even steps, every even-run length must be
+
+[
+\ell_i=1.
+]
+
+Moreover (b_3=0), so every odd-run length is (1) or (2). Define
+
+[
+A:=(k,\ell)=(1,1),
+\qquad
+B:=(k,\ell)=(2,1).
+]
+
+Their multiplicities are
+
+[
+a=2z-u,
+\qquad
+b=u-z,
+\qquad
+a+b=z.
+\tag{1.1}
+]
+
+For the two audited rows:
+
+[
+\begin{array}{c|c|c|c}
+(u,z)&(a,b)&\frac1z\binom za&\text{reported optimizer census}\ \hline
+(17,10)&(3,7)&12&12\
+(29,17)&(5,12)&364&364.
+\end{array}
+]
+
+Because (\gcd(a,b)=1) in both cases, these are precisely the primitive cyclic (A/B) necklaces. The corrected census is therefore internally exact.
+
+## 1.2 The off-optimizer survivor reveals a different adversary
+
+The profile
+
+[
+(17,8,3,1)
+]
+
+has odd-run multiplicities
+
+[
+m_1=9,\qquad
+m_2=5,\qquad
+m_3=2,\qquad
+m_4=1.
+]
+
+It still has (17=z) odd runs, so every even-run length remains (1). Relative to the optimizer
+
+[
+m_1=5,\qquad m_2=12,
+]
+
+it trades some length-two runs for a mixture of very short and longer runs.
+
+That suggests the exact matching adversary is balancing two competing effects:
+
+[
+\boxed{
+\text{Archimedean product mass}
+\quad\text{against}\quad
+\text{arithmetic cylinder dispersion}.
+}
+]
+
+The D1 optimizer maximizes the relaxed product envelope, but it need not maximize the product after cylinder collisions and distinctness are imposed.
+
+Thus the right matching problem is a **joint profile–cylinder optimization**, not merely “test the D1 optimizer.”
+
+---
+
+# 2. The fixed-scale correction changes the theorem’s scope
+
+The earlier claim
+
+> fixed-radius independent cylinder matching must eventually survive
+
+was too broad when stated without specifying (x_{\min}).
+
+The correction supports only the synthetic scaling
+
+[
+X=x_\star=cu,\qquad c\ge6,
+\qquad
+\varepsilon_{n,u}\to0.
+]
+
+Nothing follows directly when the actual minimum (X) is unspecified.
+
+However, there is a more useful scale-aware statement that still explains the limitation of bounded-radius matching.
+
+## Bounded-cylinder matching lemma
+
+Suppose a skeleton has (\delta) local minima. Let the (i)-th state lie in an arithmetic cylinder of modulus
+
+[
+M_i\le M,
+]
+
+and put
+
+[
+c_i:=1-\left(\frac23\right)^{k_i}.
+]
+
+Using the first (\delta) candidates in each cylinder, greedy distinct assignment always succeeds. Every assigned value may be taken below
+
+[
+x_i\le X+M\delta.
+]
+
+Indeed, at the (i)-th assignment fewer than (\delta) integers are occupied, while each state has (\delta) candidates.
+
+Since
+
+[
+f_i(x):=\log\left(1+\frac{c_i}{x}\right)
+]
+
+satisfies
+
+[
+|f_i'(x)|\le\frac1{X^2}
+\qquad(x\ge X),
+]
+
+the resulting injective product (G_X) obeys
+
+[
+\boxed{
+\log G_X
+\ge
+\sum_{i=1}^{\delta}
+\log\left(1+\frac{c_i}{X}\right)
+--------------------------------
+
+\frac{M\delta^2}{X^2}.
+}
+\tag{2.1}
+]
+
+Therefore, if the collision-free Archimedean slack satisfies
+
+[
+\sum_i\log\left(1+\frac{c_i}{X}\right)
+-\varepsilon_{n,u}\log2
+
+>
+
+\frac{M\delta^2}{X^2},
+\tag{2.2}
+]
+
+then an injective matching survivor is guaranteed.
+
+This identifies the exact scale of the matching effect.
+
+## Consequence at closest-row scale
+
+For (\delta=\Theta(u)), the matching loss is
+
+[
+O\left(\frac{Mu^2}{X^2}\right).
+]
+
+A cycle-facing product has first-order size
+
+[
+\varepsilon_{n,u}\log2
+======================
+
+O\left(\frac uX\right).
+]
+
+Near the sharp Archimedean boundary one has
+
+[
+\frac uX=\Theta(\varepsilon_{n,u}),
+]
+
+so a bounded-modulus matching changes the product only by
+
+[
+\boxed{O(M\varepsilon_{n,u}^2),}
+]
+
+while the demand itself is (O(\varepsilon_{n,u})).
+
+Thus the properly scoped conclusion is:
+
+[
+\boxed{
+\begin{gathered}
+\text{fixed-radius independent matching can prune a}\
+\text{second-order boundary layer near Archimedean saturation,}\
+\text{but cannot normally improve the first-order D1 envelope.}
+\end{gathered}}
+\tag{2.3}
+]
+
+For the matching correction to have first-order force, its effective modulus must satisfy roughly
+
+[
+M\asymp\frac Xu.
+]
+
+At closest-row critical scale,
+
+[
+\frac Xu\asymp\frac1{\varepsilon_{n,u}},
+]
+
+so one again obtains the meaningful condition
+
+[
+\boxed{M\gtrsim\varepsilon_{n,u}^{-1}.}
+\tag{2.4}
+]
+
+If a radius-(R) construction has (M_R\le C^R), this requires
+
+[
+\boxed{
+R\gtrsim\log\frac1{\varepsilon_{n,u}}.
+}
+\tag{2.5}
+]
+
+So the previous logarithmic-radius conclusion survives, but now with the correct qualification: it concerns a uniform cycle-facing separator, not every fixed synthetic (X=cu) experiment.
+
+---
+
+# 3. The optimizer matching problem compresses exactly
+
+The optimizer (A/B) class admits a particularly strong simplification.
+
+For the local minimum (m_i), the adjacent cylinder depends on the preceding and current excursion types. The four possibilities are:
+
+[
+\begin{array}{c|c|c|c}
+(S_{i-1},S_i)&k_{i-1}&k_i&
+m_i\pmod{\text{cylinder modulus}}\ \hline
+(A,A)&1&1&m_i\equiv1\pmod{24}\
+(A,B)&1&2&m_i\equiv43\pmod{48}\
+(B,A)&2&1&m_i\equiv49\pmod{72}\
+(B,B)&2&2&m_i\equiv139\pmod{144}.
+\end{array}
+\tag{3.1}
+]
+
+The local product weights are
+
+[
+c_A=\frac13,
+\qquad
+c_B=\frac59.
+\tag{3.2}
+]
+
+If a cyclic (A/B) word has (t) (A)-blocks, equivalently (t) (B)-blocks, its transition counts are
+
+[
+\boxed{
+N_{AA}=a-t,\qquad
+N_{AB}=t,\qquad
+N_{BA}=t,\qquad
+N_{BB}=b-t.
+}
+\tag{3.3}
+]
+
+Consequently:
+
+[
+\boxed{
+\text{The R13 adjacent-cylinder matching functional on the optimizer class}
+\text{ depends only on }(a,b,t,X),
+}
+\tag{3.4}
+]
+
+not on the detailed cyclic ordering inside the (t) blocks.
+
+This means:
+
+* the (12) optimizer necklaces at ((17,10)) collapse to at most (3) matching values;
+* the (364) optimizer necklaces at ((29,17)) collapse to at most (5) matching values.
+
+There is no reason to enumerate all optimizer necklaces for this gate.
+
+One should not assume monotonicity in (t). Increasing (t):
+
+* replaces an (AA) cylinder by the narrower (BA) cylinder on the (A)-side;
+* but replaces a (BB) cylinder by the broader (AB) cylinder on the (B)-side.
+
+Those effects oppose each other, and (B)-states carry the larger product weight.
+
+## General transition-matrix compression
+
+The same idea extends beyond the (A/B) optimizer whenever all even-run lengths are (1), as in the maximum-margin profile.
+
+Let
+
+[
+N_{pq}
+:=
+#{i:k_{i-1}=p,\ k_i=q}.
+]
+
+Then
+
+[
+\sum_pN_{pq}=m_q,
+\qquad
+\sum_qN_{pq}=m_p,
+\tag{3.5}
+]
+
+and the associated cylinder has modulus
+
+[
+\boxed{
+2^{q+2}3^p.
+}
+\tag{3.6}
+]
+
+Its residue is determined by
+
+[
+m_i\equiv-2^{-1}\pmod{3^p}
+]
+
+and
+
+[
+m_i
+\equiv
+2^q3^{-q}(1+2)-1
+\pmod{2^{q+2}}.
+\tag{3.7}
+]
+
+The product weight depends only on (q):
+
+[
+c_q=1-\left(\frac23\right)^q.
+]
+
+Therefore the adjacent-cylinder matching functional depends only on the directed transition-count matrix (N_{pq}), not on the full cyclic word.
+
+This is the right compression for one final matching audit.
+
+---
+
+# 4. The first-hit strictness correction requires a clean branch split
+
+The corrected chain is
+
+[
+\operatorname{Lift}*K(w)
+\le e*{\mathrm{FH}}
+\le
+\mathcal B_{K;n,u},
+\tag{4.1}
+]
+
+with
+
+[
+\mathcal B_{K;n,u}
+==================
+
+\mathcal M_K
+\frac{
+2^{\varepsilon_{n,u}-s_{N,K}}-1
+}{
+2^{\varepsilon_{n,u}}-1
+}.
+\tag{4.2}
+]
+
+The strict conclusion is
+
+[
+K<u
+\Longrightarrow
+e_{\mathrm{FH}}<\mathcal B_{K;n,u}.
+\tag{4.3}
+]
+
+This changes the target theorem to:
+
+[
+\boxed{
+K<u:
+\qquad
+\operatorname{Lift}*K(w)\ge\mathcal B*{K;n,u}
+\quad\Longrightarrow\quad
+\text{exclusion}.
+}
+\tag{4.4}
+]
+
+For (K=u), equality must be allowed, so one needs either
+
+[
+\operatorname{Lift}*u(w)>\mathcal B*{u;n,u},
+]
+
+or a separate analysis of the equality case.
+
+## 4.1 Closest rows are unaffected
+
+On the closest positive row,
+
+[
+n=\lceil u\lambda_3\rceil.
+]
+
+If (K=u), then
+
+[
+N=\lceil K\lambda_3\rceil=n.
+]
+
+Thus (K=u) is the full period, not a proper first hit.
+
+Therefore:
+
+[
+\boxed{
+\text{Every proper first hit on a closest row automatically has }K<u.
+}
+\tag{4.5}
+]
+
+The primary closest-row small-lift program retains its strict bound exactly as intended.
+
+## 4.2 The (K=u) loophole is a rigid terminal-tail branch
+
+For a higher row write
+
+[
+n=\lceil u\lambda_3\rceil+r,
+\qquad
+r\ge1.
+]
+
+If the proper first hit has (K=u), all odd steps have already occurred. The complementary return consists of exactly (r) even steps. Hence
+
+[
+x_N=2^rX
+]
+
+and
+
+[
+\boxed{
+e_{\mathrm{FH}}=(2^r-1)X.
+}
+\tag{4.6}
+]
+
+This is not a generic failure of the method. It is a highly special terminal-even-tail branch. The equality conditions in (4.1) should be classified directly; likely ingredients are:
+
+1. saturation of the mechanical numerator envelope (\rho(w)/3^u=\mathcal M_u);
+2. equality in the complementary-return estimate;
+3. the exact terminal congruence (x_N=2^rX).
+
+The clean architecture is therefore:
+
+[
+\boxed{
+\begin{array}{ll}
+K<u:&\text{strict first-hit small-lift exclusion},\
+K=u:&\text{terminal-tail equality classification},\
+N=n:&\text{full coefficient-first-return branch}.
+\end{array}}
+\tag{4.7}
+]
+
+---
+
+# 5. The logarithmic-form correction does not kill the two-block result
+
+The earlier wording “polynomial lower bound” was wrong. The available scale is
+
+[
+n\log2-u\log3
+\ge
+\exp[-O((\log u)^2)].
+\tag{5.1}
+]
+
+But the qualitative two-block (A/B) exclusion remains valid.
+
+For the two-block word (B^bA^a), integer closure requires
+
+[
+D\mid9^b-8^b,
+]
+
+which implies
+
+[
+2^{\varepsilon_{n,u}}-1
+\le
+3^{-a}
+\left(
+1-\left(\frac89\right)^b
+\right).
+\tag{5.2}
+]
+
+On closest rows,
+
+[
+a=(2\lambda_3-3)u+o(u),
+]
+
+so the right side is
+
+[
+\exp[-\Theta(u)].
+]
+
+The corrected lower bound is only
+
+[
+\exp[-O((\log u)^2)],
+]
+
+but that is still asymptotically much larger than (\exp[-\Theta(u)]). Hence:
+
+[
+\boxed{
+\text{all sufficiently large two-block optimizer skeletons remain excluded.}
+}
+\tag{5.3}
+]
+
+What changes is:
+
+* no polynomial-scale claim;
+* no modest explicit threshold without carrying effective constants;
+* any extension to growing block count must respect the ((\log u)^2) scale.
+
+A useful generalized target would be an arithmetic estimate of the form
+
+[
+\text{closure}
+\Longrightarrow
+2^{\varepsilon_{n,u}}-1
+\le
+\exp\left[-c\frac ut+O(t\log u)\right],
+\tag{5.4}
+]
+
+for an optimizer word with (t) alternating blocks. If such an estimate were proved, comparison with (5.1) could potentially exclude at least
+
+[
+t=o\left(\frac{u}{(\log u)^2}\right),
+\tag{5.5}
+]
+
+subject to controlling the (O(t\log u)) term.
+
+That is a credible complexity theorem target: low alternation would be arithmetically impossible, forcing nearly linear-scale alternation complexity.
+
+---
+
+# 6. Revised strategic ranking
+
+## Primary: first-hit small lift plus completion
+
+This remains the strongest general route. It uses:
+
+[
+\text{first-hit order}
++
+\text{mechanical numerator control}
++
+\text{a tiny positive lift}
++
+\text{an exact complementary return}.
+]
+
+These are precisely the kinds of data not reconstructed by the transfer quotient.
+
+The corrected Rozier–Terracol reference is indeed arXiv:2502.00948v5, with journal reference *Discrete Mathematics* 349 (2026), article 115167. Their paper formulates coefficient stopping and paradoxical sequences in exactly the context relevant to this branch. ([arXiv][1])
+
+## Secondary: optimizer (A/B) arithmetic and stability away from it
+
+The optimizer class should now be pursued as an exact restricted theorem:
+
+[
+\boxed{\text{exclude every primitive cyclic }A/B\text{ optimizer word}.}
+]
+
+The two-block case is already asymptotically excluded. The next analytic step is the three- and four-block numerator formula, followed by a bounded- or slowly-growing-block theorem.
+
+In parallel, derive a quantitative D1 stability statement:
+
+[
+\Phi_X(B^\star)-\Phi_X(B)
+\ge
+\text{explicit marginal penalty}\times
+\text{profile defect}.
+]
+
+This would show that any survivor must either:
+
+* be close to the (A/B) optimizer, where the restricted arithmetic applies; or
+* sacrifice enough Archimedean mass to be excluded directly.
+
+The maximum-margin profile shows that “close” must allow a dispersion trade-off, so the defect statistic should distinguish:
+
+[
+\sum_i(\ell_i-1)
+\quad\text{and}\quad
+\sum_i(k_i-2)_+.
+]
+
+## Conditional supporting route: growing-scale relational cylinders
+
+Cylinder information remains plausible only when:
+
+* its radius grows like (\log(1/\varepsilon_{n,u})); or
+* it is conditioned by first-hit order, completion, or a long homogeneous block.
+
+Merely adding more independent fixed-radius cylinders will reproduce the D1 envelope up to second-order error.
+
+## Demoted: further random whole-cycle matching panels
+
+The corrected optimizer census justifies one compressed audit. It does not justify continued large random panels. Matching remains a necessary relaxation, and the bounded-cylinder lemma shows its asymptotic limit.
+
+---
+
+# 7. The computations now worth doing
+
+## 7.1 Transition-count collapse audit
+
+For the exact optimizer classes, group the matching results by (t), the number of (A/B) block pairs.
+
+Expected outcome:
+
+[
+\begin{array}{c|c}
+(u,z)&\text{maximum number of distinct matching margins}\ \hline
+(17,10)&3\
+(29,17)&5.
+\end{array}
+]
+
+Verify the cylinder table (3.1) and test whether all words with the same (t) have exactly the same:
+
+* collision-free upper product;
+* exact matching optimum;
+* exact margin.
+
+A failure of this collapse would mean that the implementation is using data beyond the stated R13 adjacent cylinders.
+
+## 7.2 Replace fixed (X=6u) by a critical-scale computation
+
+For each optimizer transition count (t), define
+
+[
+X_{\mathrm{crit}}(t)
+:=
+\sup\left{
+X:
+\mathfrak H_{a,b,t}(X)\ge\Lambda_{n,u}
+\right}.
+\tag{7.1}
+]
+
+The matching functional is nonincreasing in (X), so this is a well-defined threshold.
+
+Report the normalized quantity
+
+[
+\boxed{
+\Theta_t
+:=
+\frac{\varepsilon_{n,u}X_{\mathrm{crit}}(t)}u.
+}
+\tag{7.2}
+]
+
+For the optimizer profile, the first-order D1 boundary is
+
+[
+\Theta
+\lesssim
+\frac{1+\lambda_3}{9\log2}
+==========================
+
+0.4143680645\ldots.
+\tag{7.3}
+]
+
+The important question is not whether matching survives at (X=6u), but whether the largest (\Theta_t) stays uniformly below the D1 boundary. The bounded-cylinder lemma predicts that any gain should shrink to a second-order boundary layer as (\varepsilon\to0).
+
+## 7.3 One exact joint profile–transition optimization
+
+At ((29,17)), optimize the matching product over:
+
+[
+m_k=#{i:k_i=k},
+\qquad
+N_{pq}=#{i:k_{i-1}=p,k_i=q},
+]
+
+subject to
+
+[
+\sum_km_k=17,
+\qquad
+\sum_kkm_k=29,
+]
+
+[
+\sum_pN_{pq}=m_q,
+\qquad
+\sum_qN_{pq}=m_p,
+]
+
+and cyclic connectedness of the directed multigraph.
+
+This would determine whether
+
+[
+(17,8,3,1)
+]
+
+is genuinely close to the global matching optimizer or merely the best object in the sampled panel. It should replace additional random controls.
+
+## 7.4 First-hit audit with the corrected branch split
+
+For every tested coefficient-first-hit word, record
+
+[
+K<u
+\quad\text{or}\quad
+K=u,
+]
+
+and for (K<u) compute
+
+[
+R_{\mathrm{FH}}
+:=
+\frac{\operatorname{Lift}*K(w)}
+{\mathcal B*{K;n,u}}.
+\tag{7.4}
+]
+
+Also record the mechanical defect
+
+[
+\mathcal M_K-\frac{\rho(w)}{3^K}
+]
+
+and the number of delayed one-bits.
+
+For (K=u), do not combine records with the strict branch. Record instead:
+
+[
+r=n-\lceil u\lambda_3\rceil,
+\qquad
+e_{\mathrm{FH}},
+\qquad
+(2^r-1)X,
+]
+
+and test the equality conditions separately.
+
+## 7.5 Symbolic three-block optimizer calculation
+
+For
+
+[
+W=B^{b_1}A^{a_1}
+B^{b_2}A^{a_2}
+B^{b_3}A^{a_3},
+]
+
+use the normalized local-minimum coordinate
+
+[
+t=\frac{m-1}{6},
+]
+
+under which
+
+[
+A(t)=\frac34t,
+\qquad
+B(t)=\frac{9t+1}{8}.
+\tag{7.5}
+]
+
+A block pair is
+
+[
+A^aB^b(t)
+=========
+
+\frac{
+3^a9^bt+
+3^a(9^b-8^b)
+}{
+4^a8^b}.
+\tag{7.6}
+]
+
+Composition produces a three-term (2)-(3)-unit numerator. The useful output is not another gcd census, but:
+
+* an exact small representative modulo (D);
+* a bound in terms of the longest (A)-block;
+* whether closure forces an inequality of the form (5.4).
+
+This is the most direct test of whether the two-block proof extends into a genuine low-alternation theorem.
+
+---
+
+## Updated recommendation
+
+The correction does **not** justify abandoning first-hit theory in favor of matching. It does justify a sharper division of labor:
+
+[
+\boxed{
+\begin{aligned}
+&\textbf{Matching:}
+&&\text{compressed, scale-aware, second-order preprocessing;}\
+&\textbf{(A/B) arithmetic:}
+&&\text{restricted optimizer exclusion and complexity lower bounds;}\
+&\textbf{First hit:}
+&&\text{primary general small-lift/completion contradiction;}\
+&\textbf{Growing cylinders:}
+&&\text{only when tied to order or logarithmic-scale windows.}
+\end{aligned}}
+]
+
+The single most useful immediate compute is the **transition-count collapse plus critical-(X) audit**. The single strongest theory push is the **three-block (A/B) numerator analysis**, while retaining the corrected (K<u) first-hit small-lift theorem as the primary full-cycle target.
+
+[1]: https://arxiv.org/abs/2502.00948 "[2502.00948] Paradoxical behavior in Collatz sequences"
+

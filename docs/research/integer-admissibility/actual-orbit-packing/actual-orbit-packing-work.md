@@ -334,3 +334,174 @@ Standalone Knight plateau optimization and fixed-row gcd/proper-factor
 descent are parked. This is a priority decision supported by the completed
 probe history, not a theorem that either statistic is universally
 noncoercive. No new computation is authorized by the reconciliation.
+
+## Entry 14 — 2026-08-12 — Adaptive matching fast-fail round completed
+
+Direction 02's matching compute cascade was implemented with exact rational
+fast-fail comparisons, an exact collision-component solver for ambiguous
+cases, and a separate feasible-assignment witness audit. The operational
+record is
+[`working_data/actual-orbit-packing/matching-lift-multi-run-summary.md`](../../../../working_data/actual-orbit-packing/matching-lift-multi-run-summary.md),
+and the factual return is
+[`prompts/AOP-DIR-02-compute-return.md`](./prompts/AOP-DIR-02-compute-return.md).
+
+The exact $(u,z)=(5,3)$ all-rank domain upper-excluded all $7$ primitive
+skeletons. On the exact $(17,10)$ optimizer class, the fast bound excluded
+$1{,}039/1{,}144$ skeletons; exact matching excluded the remaining $105$, so
+that class had no matching survivor.
+
+The preregistered $(29,17)$ optimizer panel contained five deterministic
+adversarial designs and $2{,}048$ seed-$33001$ random controls. Its fast-fail
+split was one upper exclusion, $1{,}650$ explicit greedy survivors, and $402$
+ambiguous records. A frozen witness audit verified all $1{,}650$ survivors by
+exact rational product comparison and distinct registered-cylinder
+assignments, with zero failures. The survivor stop rule ended row expansion;
+the ambiguous band was not solved and no first-hit computation was entered.
+
+These are finite outcomes at $x_{\min}=6u$, not at the imported verified-basin
+scale. They do not establish completion of any skeleton or refute a uniform
+matching deficit under the full common cycle hypotheses. No empirical-result
+promotion is made in this entry.
+
+## Entry 15 — 2026-08-12 — Direction-02 verification and adversarial return
+
+The adversarial return is preserved exactly in
+[`snapshots/AOP-D02-return-20260812.txt`](./snapshots/AOP-D02-return-20260812.txt)
+and audited in
+[`AOP-D02-return-audit.md`](./AOP-D02-return-audit.md). Its optimizer-label
+objection was correct. The maximum-margin Audit-04 survivor has run-tail
+profile $(17,8,3,1)$, not $(17,12)$, and the Audit-02 and Audit-04 generators
+sampled rank-fixed composition classes rather than enforcing the unique
+`AOP-R15` optimizer.
+
+An independent exact verifier reconstructed all $4{,}959$ source records and
+all $1{,}650$ survivor witnesses with zero failures. Of the source records,
+only $12$ at $(17,10)$ and $2$ at $(29,17)$ had the optimizer profile, and
+none was a survivor. A separate exhaustive corrected census classified all
+$12$ primitive optimizer skeletons at $(17,10)$ and all $364$ at $(29,17)$ as
+matching exclusions, with no survivor or unresolved case. The raw source
+dispositions were arithmetically correct; the error was the stated profile
+scope. Their long decimal diagnostics had also been computed under the
+default $28$-digit Decimal context before being formatted more deeply, but
+all exact rational classifications were unaffected.
+
+After notation, hypothesis, and overlap reconciliation, the return promotes:
+
+1. a fixed-linear-scale independent-cylinder survivor theorem, restricted to
+   the scale $x_\star=cu$ and therefore not a refutation of `AOP-R16` at an
+   unknown actual $x_{\min}$;
+2. the exact recurrence/product telescoping identity;
+3. the mechanical first-hit numerator, stability, completion, and tiny-lift
+   bounds, plus the closest-row record reduction;
+4. exact two-block $\mathsf A/\mathsf B$ divisibility and sufficiently-large
+   closest-row exclusion; and
+5. the exact $\mathsf A/\mathsf B$ projective and adjacent-swap identities.
+
+The received five-phase constant $319/81$, two-block numerator, projective
+cocycle, and swap constant were independently recalculated. The received
+claim that the imported logarithmic-form bound is “polynomially small” was
+repaired: the available Laurent specialization is
+$\exp[-O((\log u)^2)]$, still subexponential and therefore sufficient against
+the two-block family's exponentially small upper bound.
+
+Direction 03 accepts a material strategy change. Whole-cycle independent
+matching at a fixed linear lower scale is retained only as a diagnostic;
+exact recurrence occupation is recognized as closure-equivalent. The primary
+general interface becomes the coefficient-first-hit small-lift disjunction,
+with bounded-block $\mathsf A/\mathsf B$ exclusion as its adversarial model
+and growing-window cylinders only under first-hit or block conditioning.
+
+## Entry 16 — 2026-08-13 — Post-correction theory return audited
+
+The post-correction return is preserved in
+[`snapshots/AOP-D03-return-20260813.txt`](./snapshots/AOP-D03-return-20260813.txt)
+and audited in
+[`AOP-D03-return-audit.md`](./AOP-D03-return-audit.md). The optimizer and
+first-hit corrections were rederived against `AOP-R13`, `AOP-R15`,
+`AOP-R16`, and `AOP-R21`; the Rozier--Terracol v5 record was rechecked
+against the primary arXiv record.
+
+Three symbolic results are promoted:
+
+1. `AOP-R25` classifies the optimizer profile as the cyclic
+   $\mathsf A=(1,1)$, $\mathsf B=(2,1)$ language, proves the necklace count,
+   and compresses adjacent matching to transition counts;
+2. `AOP-R26` proves the scale-aware independent-matching loss
+   $M\delta^2/X^2$ and its $O(M\varepsilon_{n,u}^2)$ critical-scale form; and
+3. `AOP-R27` classifies a proper $K=u$ first hit as an all-even terminal tail
+   and proves that every proper closest-row first hit has $K<u$.
+
+Focused tests verify the four optimizer cylinder residues and collapse of all
+$12$ and $364$ audited optimizer necklaces to exactly $3$ and $5$
+transition-count signatures (`6 passed`). The finite matching census remains
+supporting evidence and is not promoted to an empirical result.
+
+The return's three-block, slowly growing block-count, critical-$X$, joint
+profile--transition, and first-hit computations remain proposed rather than
+proved or executed. Direction 03 retains first-hit small lift plus
+complementary return as the primary general route, records matching as
+transition-compressed scale-aware preprocessing, and authorizes no new
+computation in this entry.
+
+## Entry 17 — 2026-08-13 — Transition/critical-scale round completed
+
+At user request, computations 7.1--7.3 of the post-correction return were
+implemented and run on their exact compressed domains. The factual compute
+return is
+[`prompts/AOP-D03-transition-scale-return.md`](./prompts/AOP-D03-transition-scale-return.md),
+with streaming artifacts under
+`working_data/actual-orbit-packing/transition-scale-01/`.
+
+The optimizer matching input collapsed to $3$ transition classes at
+$(u,z)=(17,10)$ and $5$ at $(29,17)$. Their integer critical thresholds were
+$25,43,43$ and $121,139,139,139,139$, respectively; the corresponding
+maximum normalized values were $0.140730116049\ldots$ and
+$0.172971020449\ldots$.
+
+The joint $(29,17)$ audit exhausted $77$ multiplicity profiles and $5{,}802$
+balanced connected transition matrices at $X=174$. Exact feasible products
+and directed assignment upper certificates classified $2{,}534$ survivors
+and $3{,}268$ exclusions, with no unresolved matrix. The unique certified
+maximizing matrix had multiplicities $(9,5,2,1)$, equivalently the previously
+sampled run-tail profile $(17,8,3,1)$, and feasible log margin
+$0.006352812505473024\ldots$. Its feasible margin exceeded every competing
+upper certificate by $0.000083493133220575\ldots$.
+
+This is a finite independent-matching probe outcome, not a completed-orbit
+statement or empirical-result promotion. The first-hit audit remains
+unspecified because the return does not supply the finite row set, bounded
+delay shell, or complementary-return filter required by Direction 03. The
+three-block item remains a symbolic formula task rather than a numerical
+census. No strategy reconciliation is made in this entry.
+
+## Entry 18 — 2026-08-13 — Adaptive first-hit shell round completed
+
+At user authorization, the unspecified choices in computation 7.4 were
+replaced by a preregistered adaptive finite pilot. The explicit row panel
+covered closest-row coefficient-error strata, three closest record/full-return
+routes, and four one-level elevated rows exposing the $K=u$ terminal-even
+branch. Every eligible $K$ received its mechanical prefix and all valid
+one-delay perturbations through delay $4$; rows with ratio at most $3$
+expanded their eight most adversarial $K$ values to the frozen two-delay
+shell, with a further three-delay trigger at $5/4$.
+
+The completed stream contains $34{,}813$ exact records on $840$ eligible $K$
+values. Eight rows entered stage 2 and none entered stage 3. Among $34{,}533$
+strict $K<u$ records and $280$ terminal $K=u$ records, no word survived its
+necessary lift filter. The smallest strict ratio was
+$2.51370828772988689959\ldots$ on validation row $(n,u)=(231,145)$ at
+$K=5$, for the one-delay positions $(0,1,3,4,5)$. All $280$ terminal
+congruences were soluble, as expected from the unit terminal multiplier on
+the declared elevated rows, but none met the non-strict lift bound.
+
+The factual compute return is
+[`prompts/AOP-D03-first-hit-shell-return.md`](./prompts/AOP-D03-first-hit-shell-return.md),
+with artifacts under
+`working_data/actual-orbit-packing/first-hit-shell-01/`. An independent replay
+of every durable row found zero arithmetic or structural failures; focused
+tests passed (`6 passed`).
+
+This is a finite supporting probe outcome. It does not control larger delay
+languages, supply the complementary return, resolve the three record-row
+full-first-return branch, or promote an empirical result. The symbolic
+three-block task remains unexecuted, and no strategy reconciliation is made.

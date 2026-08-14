@@ -2,8 +2,8 @@
 
 Status: active workspace-local source register
 
-Verification date: 2026-08-11; current publisher record rechecked after the
-corrected follow-up return
+Verification dates: 2026-08-11 through 2026-08-13; AOP-S5 checked against the
+current v5 preprint and journal record
 
 ## AOP-S1 — Hercher's local-minimum floor
 
@@ -74,3 +74,38 @@ $m$-cycles of the $3n+1$-problem,” *Acta Arithmetica* **117** (2005), no. 1,
 - role: historical comparison for the cycle-product/linear-form setting only.
   No AOP result logically imports this paper, and the response's SciSpace
   mirror is not used as an authority.
+
+## AOP-S5 — Coefficient-stopping comparison
+
+Olivier Rozier and Claude Terracol, “Paradoxical behavior in Collatz
+sequences,” *Discrete Mathematics* **349** (2026), 115167.
+
+- current preprint: [arXiv:2502.00948v5](https://arxiv.org/abs/2502.00948v5)
+- journal DOI:
+  [10.1016/j.disc.2026.115167](https://doi.org/10.1016/j.disc.2026.115167)
+- received-return citation: arXiv v4; current arXiv version is v5, dated
+  2026-05-17.
+- comparison locator: Definition 1.2 defines stopping time and coefficient
+  stopping time and records the coefficient-stopping-time conjecture; the
+  Introduction defines paradoxical finite sequences.
+- role: terminology and comparison only. `AOP-R21`--`AOP-R22` are independently
+  derived and do not logically import a theorem from AOP-S5.
+- inspected version: arXiv HTML v5 and current arXiv metadata, verified
+  2026-08-12 and rechecked 2026-08-13.
+
+## AOP-S6 — Explicit two-logarithm lower bound
+
+Michel Laurent, “Linear Forms in Two Logarithms and Interpolation
+Determinants II,” *Acta Arithmetica* **133** (2008), no. 4, 325--348.
+
+- primary source:
+  [publisher PDF](https://www.impan.pl/shop/en/publication/transaction/download/product/82485)
+- relied locators: Corollary 2 and Table 1, both on printed p. 328, with
+  $C_2(10)=25.2$.
+- specialization: $\alpha_1=3$, $\alpha_2=2$, $b_1=u$, $b_2=n$,
+  $D_K=1$, $\log A_1=\log3$, and $\log A_2=1$.
+- logical import: the eventual conclusion of `AOP-R23` only.
+- verification: the full hypothesis and parameter check is preserved in
+  [`manuscript/low-rank-extensions/source-verification.md`](../manuscript/low-rank-extensions/source-verification.md),
+  verified against the primary source on 2026-07-24 and reused without
+  alteration here.

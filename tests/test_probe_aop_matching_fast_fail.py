@@ -9,14 +9,18 @@ from fractions import Fraction
 from itertools import permutations
 from pathlib import Path
 
+from tools.audit_aop_matching_survivors import audit_row
 from tools.probe_aop_matching_exact import collision_components, exact_matching
 from tools.probe_aop_matching_fast_fail import (
+    Domain,
     assignment_product,
     classify,
     collision_free_upper,
     cylinder_states,
+    domain_skeletons,
     greedy_lower,
     run_probe,
+    structured_compositions,
 )
 
 
@@ -35,6 +39,42 @@ def test_exact_product_classifier_distinguishes_all_three_branches() -> None:
     assert classify(Fraction(5, 4), Fraction(6, 5), 1, 1) == "upper_exclusion"
     assert classify(Fraction(3, 2), demand, 1, 1) == "greedy_survivor"
     assert classify(Fraction(3, 2), Fraction(5, 4), 1, 1) == "ambiguous"
+
+
+def test_adversarial_designs_are_valid_and_reproducible() -> None:
+    designs = structured_compositions(29, 17)
+    assert {"single_lump", "unit_cluster", "unit_spaced", "double_spaced", "two_lumps"} <= {
+        name for name, _values in designs
+    }
+    assert all(len(values) == 17 and sum(values) == 29 and min(values) >= 1 for _name, values in designs)
+    domain = Domain("discovery", "adversarial_rank", 29, 17, 174, 17, 8, 33001)
+    first = list(domain_skeletons(domain))
+    second = list(domain_skeletons(domain))
+    assert first == second
+    assert sum(design == "random_control" for design, _index, _odd, _even in first) == 8
+    assert all(even == (1,) * 17 for _design, _index, _odd, even in first)
+
+
+def test_survivor_audit_materializes_exact_witness() -> None:
+    source = {
+        "phase": "discovery",
+        "u": "29",
+        "z": "17",
+        "x_min": "174",
+        "rank": "17",
+        "design": "test",
+        "sample_index": "0",
+        "odd_lengths": "[1,1,1,2,1,1,3,1,3,4,2,1,1,2,1,2,2]",
+        "even_lengths": "[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]",
+        "skeleton_sha256": "test",
+        "distinct_cylinder_types": "8",
+        "homogeneous_excursions": "9",
+        "longest_homogeneous_block": "3",
+    }
+    audited = audit_row(1, source)
+    assert audited["assignment_distinct"] == 1
+    assert audited["assignment_in_registered_candidates"] == 1
+    assert audited["product_meets_demand"] == 1
 
 
 def test_exact_matching_splits_independent_collision_components() -> None:

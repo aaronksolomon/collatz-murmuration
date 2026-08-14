@@ -44,6 +44,7 @@ FIELDS = (
     "x_min",
     "rank",
     "mode",
+    "design",
     "sample_index",
     "odd_lengths",
     "even_lengths",
@@ -125,7 +126,12 @@ def load_domains(path: Path) -> list[Domain]:
 def validate_domain(domain: Domain) -> None:
     if domain.phase not in {"discovery", "validation"}:
         raise ValueError("phase must be discovery or validation")
-    if domain.mode not in {"exhaustive_all_ranks", "exhaustive_rank", "sample_rank"}:
+    if domain.mode not in {
+        "exhaustive_all_ranks",
+        "exhaustive_rank",
+        "sample_rank",
+        "adversarial_rank",
+    }:
         raise ValueError("unsupported mode")
     if domain.u <= 0 or domain.z <= 0 or math.gcd(domain.u, domain.z) != 1:
         raise ValueError("require a positive coprime row")
@@ -137,8 +143,8 @@ def validate_domain(domain: Domain) -> None:
         raise ValueError("exhaustive_all_ranks requires rank=0")
     if domain.mode != "exhaustive_all_ranks" and not 1 <= domain.rank <= min(domain.u, domain.z):
         raise ValueError("rank is outside the feasible range")
-    if domain.mode == "sample_rank" and domain.sample_count <= 0:
-        raise ValueError("sample_rank requires a positive sample_count")
+    if domain.mode in {"sample_rank", "adversarial_rank"} and domain.sample_count <= 0:
+        raise ValueError("sample modes require a positive sample_count")
 
 
 def decimal_ln_ratio(numerator: int, denominator: int) -> Decimal:
@@ -192,18 +198,110 @@ def random_composition(total: int, parts: int, rng: random.Random) -> tuple[int,
     return tuple(points[index + 1] - points[index] for index in range(parts))
 
 
-def domain_skeletons(domain: Domain) -> Iterator[tuple[int, tuple[int, ...], tuple[int, ...]]]:
+def spaced_positions(size: int, count: int, offset: int = 0) -> tuple[int, ...]:
+    if not 0 <= count <= size:
+        raise ValueError("count must lie between zero and size")
+    if count == 0:
+        return ()
+    return tuple(sorted({(offset + (index * size) // count) % size for index in range(count)}))
+
+
+def lengths_from_increments(parts: int, increments: tuple[tuple[int, int], ...]) -> tuple[int, ...]:
+    values = [1] * parts
+    for position, amount in increments:
+        values[position] += amount
+    return tuple(values)
+
+
+def structured_compositions(total: int, parts: int) -> tuple[tuple[str, tuple[int, ...]], ...]:
+    excess = total - parts
+    if excess < 0:
+        raise ValueError("total must be at least parts")
+    designs: list[tuple[str, tuple[int, ...]]] = []
+
+    designs.append(("single_lump", lengths_from_increments(parts, ((0, excess),))))
+    if excess:
+        if excess <= parts:
+            designs.append(
+                (
+                    "unit_cluster",
+                    lengths_from_increments(parts, tuple((position, 1) for position in range(excess))),
+                )
+            )
+            designs.append(
+                (
+                    "unit_spaced",
+                    lengths_from_increments(
+                        parts,
+                        tuple((position, 1) for position in spaced_positions(parts, excess)),
+                    ),
+                )
+            )
+
+        two_count = excess // 2
+        remainder = excess % 2
+        if two_count <= parts:
+            increments = [(position, 2) for position in spaced_positions(parts, two_count)]
+            if remainder:
+                increments.append((parts - 1, 1))
+            designs.append(("double_spaced", lengths_from_increments(parts, tuple(increments))))
+
+        left = excess // 2
+        designs.append(
+            (
+                "two_lumps",
+                lengths_from_increments(parts, ((0, left), (parts // 2, excess - left))),
+            )
+        )
+
+        quotient, remainder = divmod(excess, parts)
+        balanced = [1 + quotient] * parts
+        for position in spaced_positions(parts, remainder):
+            balanced[position] += 1
+        designs.append(("balanced", tuple(balanced)))
+
+    unique: dict[tuple[int, ...], str] = {}
+    for name, values in designs:
+        if len(values) != parts or sum(values) != total:
+            raise RuntimeError(f"invalid structured composition: {name}")
+        canonical = min(values[index:] + values[:index] for index in range(parts))
+        unique.setdefault(canonical, name)
+    return tuple((name, values) for values, name in unique.items())
+
+
+def domain_skeletons(
+    domain: Domain,
+) -> Iterator[tuple[str, int, tuple[int, ...], tuple[int, ...]]]:
     if domain.mode == "exhaustive_all_ranks":
         ranks = iter(range(1, min(domain.u, domain.z) + 1))
         for index, (odd, even) in enumerate(exhaustive_skeletons(domain.u, domain.z, ranks)):
-            yield index, odd, even
+            yield "exhaustive", index, odd, even
         return
     if domain.mode == "exhaustive_rank":
         for index, (odd, even) in enumerate(exhaustive_skeletons(domain.u, domain.z, iter((domain.rank,)))):
-            yield index, odd, even
+            yield "exhaustive", index, odd, even
         return
+
+    yield from sampled_skeletons(domain)
+
+
+def sampled_skeletons(
+    domain: Domain,
+) -> Iterator[tuple[str, int, tuple[int, ...], tuple[int, ...]]]:
+
     rng = random.Random(domain.seed)
     seen: set[tuple[tuple[int, int], ...]] = set()
+    if domain.mode == "adversarial_rank":
+        even = (1,) * domain.rank if domain.z == domain.rank else None
+        if even is None:
+            raise ValueError("adversarial_rank currently requires z=rank")
+        for name, odd in structured_compositions(domain.u, domain.rank):
+            key = paired_rotation_key(odd, even)
+            if key in seen:
+                continue
+            seen.add(key)
+            yield name, len(seen) - 1, tuple(pair[0] for pair in key), tuple(pair[1] for pair in key)
+
     accepted = 0
     attempts = 0
     while accepted < domain.sample_count:
@@ -216,7 +314,7 @@ def domain_skeletons(domain: Domain) -> Iterator[tuple[int, tuple[int, ...], tup
         if key in seen:
             continue
         seen.add(key)
-        yield accepted, tuple(pair[0] for pair in key), tuple(pair[1] for pair in key)
+        yield "random_control", accepted, tuple(pair[0] for pair in key), tuple(pair[1] for pair in key)
         accepted += 1
 
 
@@ -330,6 +428,7 @@ def format_decimal(value: Decimal) -> str:
 
 def record_skeleton(
     domain: Domain,
+    design: str,
     sample_index: int,
     odd: tuple[int, ...],
     even: tuple[int, ...],
@@ -354,6 +453,7 @@ def record_skeleton(
         "x_min": domain.x_min,
         "rank": len(odd),
         "mode": domain.mode,
+        "design": design,
         "sample_index": sample_index,
         "odd_lengths": json.dumps(odd),
         "even_lengths": json.dumps(even),
@@ -442,13 +542,13 @@ def run_probe(args: argparse.Namespace, *, out: TextIO | None = None) -> Totals:
                     flush=True,
                 )
                 continue
-            for sample_index, odd, even in domain_skeletons(domain):
+            for design, sample_index, odd, even in domain_skeletons(domain):
                 totals.skeletons_generated += 1
                 gaps = gap_word(odd, even)
                 if not is_primitive(gaps):
                     continue
                 totals.primitive_skeletons += 1
-                row = record_skeleton(domain, sample_index, odd, even)
+                row = record_skeleton(domain, design, sample_index, odd, even)
                 classification = str(row["classification"])
                 if classification == "upper_exclusion":
                     totals.upper_exclusions += 1

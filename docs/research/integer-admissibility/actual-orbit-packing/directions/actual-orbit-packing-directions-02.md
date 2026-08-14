@@ -2,8 +2,11 @@
 
 Date: 2026-08-12
 
-Status: active local direction under IA Direction 10 Route C and debt
-`IA-10/D3`; supersedes Direction 01; not a proof claim
+Administrative update: 2026-08-12
+
+Status: frozen; superseded by
+[`Direction 03`](./AOP-DIR-03.md); historical compute-program provenance;
+not a proof claim
 
 Governing results:
 [`../actual-orbit-packing-results.md`](../actual-orbit-packing-results.md)
@@ -427,7 +430,6 @@ Partial termination must preserve enough state to report exact searched scope.
 
 ## 16. Governance
 
-This is the only active numbered AOP direction epoch. Direction 01 is frozen
-as historical provenance. Packet 12 remains frozen. A material change to the
-local proof architecture creates Direction 03 rather than rewriting this
-epoch.
+This epoch is frozen as historical provenance. Direction 03 is active. Packet
+12 remains frozen; Packet 12.1 carries the pre-Direction-03 audited theorem
+layer and request-neutral interfaces for reuse.

@@ -12,6 +12,8 @@ claim verification is in the
 [initial proof audit](./actual-orbit-packing-proof-audit-2026-08-11.md),
 [`corrected-follow-up audit`](./actual-orbit-packing-corrected-followup-proof-audit-2026-08-11.md),
 and [`D1--D2 synthesis audit`](./actual-orbit-packing-d1-d2-synthesis-proof-audit-2026-08-12.md).
+The Direction-02 adversarial return and full-data reconciliation are audited
+in [`AOP-D02-return-audit.md`](./AOP-D02-return-audit.md).
 External imports are registered in [`sources.md`](./sources.md).
 
 ## Common Result Context
@@ -59,6 +61,23 @@ $r_{\mathrm{def}}(L)$.
 
    This is [`SDP-R18l.4`](../signed-descent-polygon/signed-descent-polygon-results.md)
    in the signed-descent-polygon results.
+4. The repository-verified specialization of Laurent's Corollary 2 gives,
+   for $0<\mathcal L_{n,u}:=n\log2-u\log3$ and $n<2u$,
+
+   ```math
+   \log\mathcal L_{n,u}
+   \ge
+   -25.2\log3
+   \left[
+   \max\left\{
+   \log\left(\left(1+\frac2{\log3}\right)u\right)+0.38,
+   10
+   \right\}
+   \right]^2.
+   ```
+
+   The source and parameter specialization are verified in
+   [`manuscript/low-rank-extensions/source-verification.md`](../manuscript/low-rank-extensions/source-verification.md).
 
 ## AOP-R1. Positive-Gap Rank Equals Local-Minimum Count
 
@@ -1611,13 +1630,833 @@ $u+z-2r_{\mathrm{def}}$, proving AOP-R18.6. $\square$
 used to compress `AOP-R16`. They are not identified with the Knight plateau
 decomposition.
 
+## AOP-R19. Fixed-Linear-Scale Independent-Cylinder Barrier
+
+**Status: Proved for the declared independent-progression relaxation at each
+fixed linear threshold; not a statement about an unknown actual cycle
+minimum.**
+
+**Bound Result.** Put $\beta_3:=\lambda_3-1$ and fix $c\ge6$. Let
+$(n_j,u_j)$ be positive rows such that
+
+```math
+\varepsilon_j:=n_j-u_j\lambda_3\downarrow0,
+\qquad
+z_j:=n_j-u_j,
+\qquad
+u_j\to\infty.
+\tag{AOP-R19.1}
+```
+
+For all sufficiently large $j$, put
+
+```math
+a_j:=2z_j-u_j,
+\qquad
+b_j:=u_j-z_j,
+\tag{AOP-R19.2}
+```
+
+and form any primitive cyclic skeleton from $a_j$ excursions of type
+$\mathsf A=(1,1)$ and $b_j$ excursions of type $\mathsf B=(2,1)$, the
+`AB-R4` alphabet. Then
+
+```math
+a_j+2b_j=u_j,
+\qquad
+a_j+b_j=z_j,
+\qquad
+B=(z_j,u_j-z_j),
+\tag{AOP-R19.3}
+```
+
+so this is the `AOP-R15.11` profile. Every adjacent-cylinder modulus is at
+most $144$. At the independent matching threshold $x_\star=cu_j$, there is
+an injective cylinder assignment with product $G_j$ satisfying
+
+```math
+\boxed{
+\log G_j
+\ge
+z_j\log\left(
+1+\frac1{3(cu_j+144z_j+144)}
+\right),}
+\tag{AOP-R19.4}
+```
+
+and hence
+
+```math
+\boxed{
+\liminf_{j\to\infty}\log G_j
+\ge
+\frac{\beta_3}{3(c+144\beta_3)}>0.}
+\tag{AOP-R19.5}
+```
+
+Since $\log\Lambda_{n_j,u_j}=\varepsilon_j\log2\to0$,
+
+```math
+\boxed{G_j\ge\Lambda_{n_j,u_j}}
+\tag{AOP-R19.6}
+```
+
+for every sufficiently large $j$.
+
+More generally, suppose a radius-$R$ refinement still assigns states
+independently to progressions of modulus at most $M_R$. A necessary condition
+for that relaxation not to possess the same explicit survivor on row $j$ is
+
+```math
+\boxed{
+M_R
+\ge
+\frac{1}{3(z_j+1)}
+\left(
+\frac{z_j}{\varepsilon_j\log2}-3cu_j-1
+\right).}
+\tag{AOP-R19.7}
+```
+
+Consequently, if $M_R\le C^R$ for fixed $C>1$, then along these rows
+
+```math
+\boxed{R=\Omega\left(\log\frac1{\varepsilon_j}\right).}
+\tag{AOP-R19.8}
+```
+
+Along upper convergents, $\varepsilon_j=O(1/u_j)$, so
+
+```math
+\boxed{R=\Omega(\log u_j).}
+\tag{AOP-R19.9}
+```
+
+**Proof.** The multiplicities in AOP-R19.2 are eventually positive because
+$z_j/u_j\to\beta_3\in(1/2,1)$. Their sums give AOP-R19.3. The adjacent
+modulus is $2^{k_i+\ell_i+1}3^{k_{i-1}}\le2^4 3^2=144$. Each state has
+$z_j$ registered candidates. When the states are assigned successively, at
+most $z_j-1$ candidates of the current state have already been used, so an
+injective greedy assignment exists and each assigned integer is at most
+$cu_j+144z_j+144$. Since
+$1-(2/3)^{k_i}\ge1/3$, AOP-R19.4 follows. Taking limits proves AOP-R19.5,
+and comparison with the vanishing demand proves AOP-R19.6.
+
+For modulus bound $M_R$, the same construction and
+$\log(1+t)\ge t/(1+t)$ give
+
+```math
+\log G_{j,R}
+\ge
+\frac{z_j}{3(cu_j+M_R(z_j+1))+1}.
+```
+
+Requiring this certified lower bound not to exceed
+$\varepsilon_j\log2$ yields AOP-R19.7. Since $z_j/u_j\to\beta_3>0$,
+AOP-R19.8 follows from $M_R\le C^R$; the convergent estimate gives
+AOP-R19.9. $\square$
+
+**Discussion.** This theorem falsifies fixed-radius independent matching as a
+uniform separator at a fixed linear lower threshold such as the computed
+$x_\star=6u$. It does not prove survival when `AOP-R16` is evaluated at a
+hypothetical cycle's unknown actual $x_{\min}$, which may be much larger.
+The $\mathsf A/\mathsf B$ reduction itself is imported from the prior AB
+minimax stack; the independent-cylinder lower bound is the new conclusion.
+
+## AOP-R20. Exact Recurrence Product Telescoping
+
+**Status: Proved for every contiguous excursion segment.**
+
+For an excursion of type $(k_i,\ell_i)$ put
+
+```math
+p_i:=k_i+\ell_i,
+\qquad
+e_i:=p_i-k_i\lambda_3,
+\qquad
+c_i:=1-\left(\frac23\right)^{k_i}.
+```
+
+The consecutive local minima obey
+
+```math
+\boxed{
+x_{i+1}^{\mathrm{loc}}
+=2^{-e_i}\left(x_i^{\mathrm{loc}}+c_i\right),
+\qquad
+1+\frac{c_i}{x_i^{\mathrm{loc}}}
+=2^{e_i}\frac{x_{i+1}^{\mathrm{loc}}}{x_i^{\mathrm{loc}}}.}
+\tag{AOP-R20.1}
+```
+
+For every contiguous segment $[a,b)$,
+
+```math
+\boxed{
+\prod_{i=a}^{b-1}
+\left(1+\frac{c_i}{x_i^{\mathrm{loc}}}\right)
+=2^{\sum_{i=a}^{b-1}e_i}
+\frac{x_b^{\mathrm{loc}}}{x_a^{\mathrm{loc}}}.}
+\tag{AOP-R20.2}
+```
+
+For a full ordered skeleton with $\sum_i e_i=\varepsilon_{n,u}$,
+
+```math
+\boxed{
+\prod_i\left(1+\frac{c_i}{x_i^{\mathrm{loc}}}\right)
+=\Lambda_{n,u}\frac{x_{r_{\mathrm{def}}}^{\mathrm{loc}}}
+{x_0^{\mathrm{loc}}},
+\qquad
+\prod_i\left(1+\frac{c_i}{x_i^{\mathrm{loc}}}\right)=\Lambda_{n,u}
+\iff
+x_{r_{\mathrm{def}}}^{\mathrm{loc}}=x_0^{\mathrm{loc}}.}
+\tag{AOP-R20.3}
+```
+
+**Proof.** The exact excursion recurrence `AOP-R13.6`, divided by
+$2^{p_i}$ and rewritten with $2^{-e_i}=3^{k_i}/2^{p_i}$, gives the first
+identity in AOP-R20.1. Division by $x_i^{\mathrm{loc}}$ gives the second.
+Multiplication telescopes the state ratios, proving AOP-R20.2. The full
+segment has exponent $n-u\lambda_3=\varepsilon_{n,u}$, proving AOP-R20.3.
+$\square$
+
+## AOP-R21. Mechanical First-Hit Numerator And Tiny-Lift Bound
+
+**Status: Proved for the coefficient-first-hit prefix; the completion and
+lift conclusions additionally assume the common cycle context and a proper
+first hit.**
+
+For a prefix of $t$ shortcut steps let $K(t)$ be its odd-step count and put
+$s(t):=t-\lambda_3K(t)$. Let $N$ be the first index with $s(N)>0$, and set
+
+```math
+K:=K(N),
+\qquad
+s_{N,K}:=N-K\lambda_3\in(0,1),
+\qquad
+N=\lceil K\lambda_3\rceil.
+\tag{AOP-R21.1}
+```
+
+If $0=i_1<i_2<\cdots<i_K<N$ are the odd-step positions and $\rho(w)$ is
+the affine numerator, then
+
+```math
+i_j\le\lfloor(j-1)\lambda_3\rfloor,
+\qquad
+\rho(w)=\sum_{j=1}^K3^{K-j}2^{i_j}.
+\tag{AOP-R21.2}
+```
+
+Define the mechanical envelope
+
+```math
+\mathcal M_K
+:=\frac13\sum_{r=0}^{K-1}2^{-\{r\lambda_3\}}.
+\tag{AOP-R21.3}
+```
+
+Then
+
+```math
+\boxed{
+\frac{\rho(w)}{3^K}\le\mathcal M_K,}
+\tag{AOP-R21.4}
+```
+
+with equality exactly when
+$i_j=\lfloor(j-1)\lambda_3\rfloor$ for every $j$. If the prefix begins at
+$X$ and ends at $X+\Delta$, then
+
+```math
+\boxed{
+(2^{s_{N,K}}-1)X+2^{s_{N,K}}\Delta
+\le\mathcal M_K.}
+\tag{AOP-R21.5}
+```
+
+**Bound Result.** The five-phase bound and equidistribution asymptotic are
+
+```math
+\boxed{
+\mathcal M_K
+\le\frac{319K+344}{1215},
+\qquad
+\mathcal M_K=\frac{K}{6\log2}+o(K).}
+\tag{AOP-R21.6}
+```
+
+Put
+
+```math
+d_j:=\lfloor(j-1)\lambda_3\rfloor-i_j,
+\qquad
+q_j:=\frac{1}{3}2^{-\{(j-1)\lambda_3\}}.
+```
+
+The exact defect and stability bounds are
+
+```math
+\boxed{
+\mathcal M_K-\frac{\rho(w)}{3^K}
+=\sum_{j=1}^Kq_j(1-2^{-d_j}),
+\qquad
+\#\{j:d_j>0\}
+<12\left(\mathcal M_K-\frac{\rho(w)}{3^K}\right).}
+\tag{AOP-R21.7}
+```
+
+In particular,
+
+```math
+\boxed{
+\mathcal M_K-(2^{s_{N,K}}-1)X-2^{s_{N,K}}\Delta<\frac1{12}
+\Longrightarrow
+d_j=0\quad(1\le j\le K).}
+\tag{AOP-R21.8}
+```
+
+Now assume $X=x_{\min}$, $N<n$, and the prefix is completed by the remaining
+cycle segment. Then
+
+```math
+\boxed{
+0<s_{N,K}<\varepsilon_{n,u},
+\qquad
+0<\Delta
+\le\mathcal B_{K;n,u}
+:=\mathcal M_K
+\frac{2^{\varepsilon_{n,u}-s_{N,K}}-1}
+{2^{\varepsilon_{n,u}}-1}.}
+\tag{AOP-R21.9}
+```
+
+If $K<u$, so the complementary segment contains an odd step, the final
+inequality in AOP-R21.9 is strict.
+
+Put $D_K:=2^N-3^K$ and let $\operatorname{Lift}_K(w)$ be the least positive
+integer congruent to $3^{-K}\rho(w)$ modulo $D_K$. Every proper completed
+first hit satisfies
+
+```math
+\boxed{
+\operatorname{Lift}_K(w)\le\Delta\le\mathcal B_{K;n,u},
+\qquad
+K<u\Longrightarrow\Delta<\mathcal B_{K;n,u}.}
+\tag{AOP-R21.10}
+```
+
+When the endpoint is a local minimum under `AOP-R17.2`, the combined
+endpoint-cylinder lift also satisfies
+
+```math
+\boxed{
+\operatorname{Lift}_{\mathrm{FH}}(\mathcal S,j)
+\le\Delta\le\mathcal B_{K;n,u},
+\qquad
+K<u\Longrightarrow\Delta<\mathcal B_{K;n,u}.}
+\tag{AOP-R21.11}
+```
+
+**Proof.** Before the $j$th odd step, first-hit minimality gives
+$i_j-(j-1)\lambda_3\le0$, proving AOP-R21.2. Divide the numerator formula by
+$3^K$ and maximize each $i_j$ to obtain AOP-R21.4 and its equality case. The
+affine endpoint equation gives AOP-R21.5.
+
+Write $\beta_3=\lambda_3-1$. On each interval between the five rotation
+breakpoints, $\sum_{r=0}^4 2^{-\{x+r\beta_3\}}$ decreases. Its maximum is
+$319/81$. If $K=5m+r$, $0\le r<5$, this gives
+$\mathcal M_K\le319m/243+r/3\le(319K+344)/1215$. Equidistribution of
+$\{r\lambda_3\}$ and
+$\int_0^1 2^{-x}\,dx=1/(2\log2)$ give the asymptotic.
+
+Substitution of $i_j=\lfloor(j-1)\lambda_3\rfloor-d_j$ proves the defect
+identity. Since $q_j>1/6$, every $d_j>0$ contributes more than $1/12$,
+proving AOP-R21.7--AOP-R21.8.
+
+The complementary segment has separation
+$\varepsilon_{n,u}-s_{N,K}$. Its nonnegative affine remainder gives
+$X\ge2^{-(\varepsilon_{n,u}-s_{N,K})}(X+\Delta)$, hence
+$0<s_{N,K}<\varepsilon_{n,u}$ and
+$\Delta\le X(2^{\varepsilon_{n,u}-s_{N,K}}-1)$. If $K<u$, the suffix
+contains an odd step and its affine remainder is positive, so the last
+inequality is strict. Intersecting this increasing
+bound with AOP-R21.5's decreasing bound at
+$X=\mathcal M_K/(2^{\varepsilon_{n,u}}-1)$ proves AOP-R21.9.
+
+Finally, the endpoint equation gives
+$\Delta\equiv3^{-K}\rho(w)\pmod{D_K}$. Thus the least positive prefix lift is
+at most $\Delta$. Under `AOP-R17.2`, the actual displacement also occupies
+the combined endpoint-cylinder class, proving AOP-R21.10--AOP-R21.11.
+$\square$
+
+## AOP-R22. Closest-Row Record First-Return Reduction
+
+**Status: Proved for closest positive rows in the common cycle context.**
+
+Define the theorem-local closest-row error
+
+```math
+\eta_+(q):=\lceil q\lambda_3\rceil-q\lambda_3.
+\tag{AOP-R22.1}
+```
+
+If $n=\lceil u\lambda_3\rceil$ and
+
+```math
+\boxed{
+\eta_+(u)<\eta_+(q)
+\quad(1\le q<u),}
+\tag{AOP-R22.2}
+```
+
+then the first positive coefficient crossing occurs only at the full period:
+
+```math
+\boxed{
+t-\lambda_3K(t)\le0\quad(0<t<n),
+\qquad
+n-u\lambda_3>0.}
+\tag{AOP-R22.3}
+```
+
+For an arbitrary positive row, if $\varepsilon_{n,u}\ge1$, then the first
+positive coefficient crossing is proper.
+
+**Proof.** A proper first hit with odd count $K<u$ has
+$s_{N,K}=\eta_+(K)$ by AOP-R21.1, while AOP-R21.9 requires
+$0<\eta_+(K)<\eta_+(u)$, contradicting AOP-R22.2. For the last claim, a
+single final shortcut step increases $t-\lambda_3K(t)$ by at most $1$.
+Because $\lambda_3$ is irrational, $\varepsilon_{n,u}\ne1$; a full-period
+first crossing therefore cannot end at $\varepsilon_{n,u}\ge1$. $\square$
+
+## AOP-R23. Two-Block Optimizer-Language Exclusion
+
+**Status: Proved exactly for the two-block $\mathsf A/\mathsf B$ family;
+eventual exclusion imports the verified Laurent bound.**
+
+The alphabet and forced counts agree with `AB-R4`; `AB-R8` separately proves
+that the upper-mechanical arrangement maximizes the rational cycle floor.
+The present result concerns integer divisibility of a concentrated two-block
+ordering, not that minimax theorem.
+
+Let
+
+```math
+\mathsf A(x):=\frac{3x+1}{4},
+\qquad
+\mathsf B(x):=\frac{9x+5}{8},
+```
+
+and let $a,b\ge1$, $u=a+2b$, $n=2a+3b$, and
+$D=2^n-3^u>0$. The cyclic two-block word $\mathsf B^b\mathsf A^a$ has the
+unique rational fixed point
+
+```math
+\boxed{
+x=
+\frac{
+2^{2a+3b}-6\cdot3^a8^b+5\cdot3^{a+2b}}
+{D}.}
+\tag{AOP-R23.1}
+```
+
+Integer closure requires
+
+```math
+\boxed{D\mid9^b-8^b.}
+\tag{AOP-R23.2}
+```
+
+Consequently,
+
+```math
+\boxed{
+D>9^b-8^b
+\Longrightarrow
+\mathsf B^b\mathsf A^a
+\text{ is not integer-admissible},}
+\tag{AOP-R23.3}
+```
+
+equivalently, it is sufficient that
+
+```math
+\boxed{
+2^{\varepsilon_{n,u}}-1
+>3^{-a}\left(1-\left(\frac89\right)^b\right).}
+\tag{AOP-R23.4}
+```
+
+**Bound Result.** On the closest positive rows
+$n=\lceil u\lambda_3\rceil$, with
+$a=2(n-u)-u$ and $b=u-(n-u)$, every sufficiently large two-block word is
+excluded by AOP-R23.3.
+
+**Proof.** Iteration gives
+
+```math
+\mathsf A^a(x)-1=\left(\frac34\right)^a(x-1),
+\qquad
+\mathsf B^b(x)+5=\left(\frac98\right)^b(x+5).
+```
+
+Solving the two-block fixed-point equation gives AOP-R23.1. Its numerator
+modulo $D$ is $6\cdot3^a(9^b-8^b)$. Since $\gcd(D,6\cdot3^a)=1$, integer
+closure implies AOP-R23.2, and AOP-R23.3 follows. Dividing by
+$3^u=3^{a+2b}$ proves AOP-R23.4.
+
+On closest rows,
+$a=(2\lambda_3-3)u+O(1)$ with $2\lambda_3-3>0$. The right side of
+AOP-R23.4 is at most $3^{-a}=\exp[-\Theta(u)]$. The imported Laurent bound
+gives
+$\mathcal L_{n,u}:=\varepsilon_{n,u}\log2
+\ge\exp[-O((\log u)^2)]$, and
+$2^{\varepsilon_{n,u}}-1=e^{\mathcal L_{n,u}}-1>\mathcal L_{n,u}$.
+The subexponential lower bound eventually exceeds the exponential upper
+bound, proving the final claim. $\square$
+
+## AOP-R24. Optimizer-Language Projective And Swap Laws
+
+**Status: Proved for the $\mathsf A/\mathsf B$ maps on positive actual
+states.**
+
+For $x>1$, define
+
+```math
+\phi(x):=\log\frac{x-1}{x+5}.
+```
+
+Then
+
+```math
+\boxed{
+\phi(\mathsf A x)-\phi(x)
+=-\log\left(1+\frac2{x+5}\right),
+\qquad
+\phi(\mathsf B x)-\phi(x)
+=\log\left(1+\frac2{3(x-1)}\right).}
+\tag{AOP-R24.1}
+```
+
+Around every cyclic actual $\mathsf A/\mathsf B$ orbit $(m_i)$,
+
+```math
+\boxed{
+\sum_{i:\,\mathsf B}
+\log\left(1+\frac2{3(m_i-1)}\right)
+=
+\sum_{i:\,\mathsf A}
+\log\left(1+\frac2{m_i+5}\right).}
+\tag{AOP-R24.2}
+```
+
+The adjacent-swap identity is
+
+```math
+\boxed{
+(\mathsf B\circ\mathsf A)(x)
+-(\mathsf A\circ\mathsf B)(x)=\frac3{16}.}
+\tag{AOP-R24.3}
+```
+
+**Proof.** Direct substitution gives AOP-R24.1. Summation around a cyclic
+orbit telescopes the left side $\sum_i[\phi(m_{i+1})-\phi(m_i)]$ to zero,
+proving AOP-R24.2. Expanding the two affine compositions gives AOP-R24.3.
+$\square$
+
+## AOP-R25. Optimizer Excursion Classification And Transition Compression
+
+**Status: Proved for the `AOP-R15.11` optimizer profile with $0<z<u$;
+the transition-matrix clause applies to every all-unit-even-run skeleton.**
+
+Put
+
+```math
+a:=2z-u,
+\qquad
+b:=u-z,
+\qquad
+\mathsf A:=(1,1),
+\qquad
+\mathsf B:=(2,1).
+\tag{AOP-R25.1}
+```
+
+Every excursion skeleton with run-tail profile
+$B^\star=(z,u-z,0,\ldots)$ consists of exactly $a$ copies of $\mathsf A$
+and $b$ copies of $\mathsf B$. Conversely, every cyclic ordering of these
+excursions has profile $B^\star$.
+
+**Bound Result.** If $\gcd(a,b)=1$, every such binary cyclic word is
+primitive and the number of optimizer necklaces is
+
+```math
+\boxed{
+\#\mathcal N_{a,b}^{\mathrm{prim}}
+=\frac1z\binom za.}
+\tag{AOP-R25.2}
+```
+
+In particular,
+
+```math
+\boxed{
+(u,z)=(17,10):\ \#\mathcal N_{3,7}^{\mathrm{prim}}=12,
+\qquad
+(u,z)=(29,17):\ \#\mathcal N_{5,12}^{\mathrm{prim}}=364.}
+\tag{AOP-R25.3}
+```
+
+The four adjacent cylinders and local product weights are
+
+```math
+\boxed{
+\begin{array}{c|c|c}
+(S_{i-1},S_i)&x_i^{\mathrm{loc}}\pmod{M_i^{\mathrm{adj}}}&c_i\\ \hline
+(\mathsf A,\mathsf A)&1\pmod{24}&1/3\\
+(\mathsf A,\mathsf B)&43\pmod{48}&5/9\\
+(\mathsf B,\mathsf A)&49\pmod{72}&1/3\\
+(\mathsf B,\mathsf B)&139\pmod{144}&5/9
+\end{array}}
+\tag{AOP-R25.4}
+```
+
+If a cyclic optimizer word has $t$ $\mathsf A$-blocks, equivalently $t$
+$\mathsf B$-blocks, then
+
+```math
+\boxed{
+N_{\mathsf{AA}}=a-t,
+\qquad
+N_{\mathsf{AB}}=t,
+\qquad
+N_{\mathsf{BA}}=t,
+\qquad
+N_{\mathsf{BB}}=b-t.}
+\tag{AOP-R25.5}
+```
+
+Consequently, for every threshold $X>0$,
+
+```math
+\boxed{
+\operatorname{MatchCap}_X(\mathcal S)
+=\mathfrak H_{a,b,t}(X),}
+\tag{AOP-R25.6}
+```
+
+where the right side depends only on $(a,b,t,X)$, not on the detailed
+cyclic ordering. Thus the two exact optimizer classes in AOP-R25.3 have at
+most $3$ and $5$ distinct adjacent-cylinder matching values, respectively.
+
+More generally, suppose every even-run length is one and put
+
+```math
+N_{pq}:=\#\{i:K_{i-1}^{\mathrm{odd}}=p,
+K_i^{\mathrm{odd}}=q\},
+\qquad
+m_q:=\#\{i:K_i^{\mathrm{odd}}=q\}.
+```
+
+Then
+
+```math
+\boxed{
+\sum_pN_{pq}=m_q,
+\qquad
+\sum_qN_{pq}=m_p,}
+\tag{AOP-R25.7}
+```
+
+and a transition $(p,q)$ has weight
+$c_q=1-(2/3)^q$ and the single adjacent cylinder
+
+```math
+\boxed{
+\begin{aligned}
+x_i^{\mathrm{loc}}&\equiv-2^{-1}\pmod{3^p},\\
+x_i^{\mathrm{loc}}&\equiv
+2^q3^{-q}(1+2)-1\pmod{2^{q+2}},\\
+M_{pq}^{\mathrm{adj}}&=2^{q+2}3^p.
+\end{aligned}}
+\tag{AOP-R25.8}
+```
+
+Hence the `AOP-R16` matching functional depends only on the directed
+transition-count matrix $(N_{pq})$, not on the full cyclic word.
+
+**Proof.** For $B^\star$, the odd-run multiplicities are
+$m_1=z-(u-z)=a$, $m_2=u-z=b$, and $m_k=0$ for $k\ge3$. There are $z$
+odd runs and $z$ even steps, so every nonempty even run has length one.
+This proves the alphabet classification and its converse. If
+$\gcd(a,b)=1$, no binary word with content $(a,b)$ is a proper power; every
+rotation orbit therefore has size $z$, proving AOP-R25.2--AOP-R25.3.
+
+Substitution of $(p,q)\in\{1,2\}^2$ into
+`AOP-R13.7`--`AOP-R13.9` gives AOP-R25.4. In a cyclic binary word, every
+$\mathsf A$-block contributes one $\mathsf{AB}$ transition and every
+$\mathsf B$-block contributes one $\mathsf{BA}$ transition. Subtracting
+these transitions from the total symbol counts proves AOP-R25.5. The
+weighted matching instance is determined by the multiset of cylinder and
+weight pairs, proving AOP-R25.6.
+
+For general unit even runs, counting incoming and outgoing transitions gives
+AOP-R25.7. Substitution of
+$K_{i-1}^{\mathrm{odd}}=p$, $K_i^{\mathrm{odd}}=q$, and both adjacent even
+lengths equal to one in `AOP-R13.7`--`AOP-R13.9` proves AOP-R25.8. The
+multiset of weighted candidate progressions is therefore determined by
+$(N_{pq})$, which proves the final claim. $\square$
+
+## AOP-R26. Scale-Aware Bounded-Cylinder Matching Loss
+
+**Status: Proved for the independent-progression relaxation defining
+`AOP-R16`.**
+
+Let a skeleton have $\delta\ge1$ local minima. For $1\le i\le\delta$, let
+the $i$th state occupy one arithmetic progression of modulus
+$M_i\le M$, put $0<c_i<1$, and fix $X>0$.
+
+**Bound Result.** There is an injective assignment $(y_i)_{i=1}^{\delta}$
+using only the first $\delta$ candidates at least $X$ in each progression,
+with
+
+```math
+X\le y_i<X+M\delta,
+\tag{AOP-R26.1}
+```
+
+such that
+
+```math
+\boxed{
+\operatorname{MatchCap}_X(\mathcal S)
+\ge
+\sum_{i=1}^{\delta}
+\log\left(1+\frac{c_i}{X}\right)
+-\frac{M\delta^2}{X^2}.}
+\tag{AOP-R26.2}
+```
+
+Consequently,
+
+```math
+\boxed{
+\sum_{i=1}^{\delta}
+\log\left(1+\frac{c_i}{X}\right)
+-\log\Lambda_{n,u}
+>\frac{M\delta^2}{X^2}
+\Longrightarrow
+\operatorname{MatchCap}_X(\mathcal S)>\log\Lambda_{n,u}.}
+\tag{AOP-R26.3}
+```
+
+Thus `AOP-R16` cannot exclude that skeleton at $X$ whenever AOP-R26.3
+holds. Under the declared critical scaling
+
+```math
+\delta=\Theta(u),
+\qquad
+X=\Theta\left(\frac{u}{\varepsilon_{n,u}}\right),
+\tag{AOP-R26.4}
+```
+
+the matching-loss term in AOP-R26.2 is
+
+```math
+\boxed{
+\frac{M\delta^2}{X^2}=O(M\varepsilon_{n,u}^2),}
+\tag{AOP-R26.5}
+```
+
+whereas $\log\Lambda_{n,u}=\varepsilon_{n,u}\log2$. Fixed bounded moduli
+therefore perturb this independent relaxation only at second order under
+AOP-R26.4.
+
+**Proof.** Assign states greedily. At the $i$th assignment fewer than
+$\delta$ integers are occupied, while the current progression supplies
+$\delta$ candidates, so an unused candidate exists. The $\delta$th candidate
+is below $X+M_i\delta\le X+M\delta$, proving AOP-R26.1.
+
+For
+
+```math
+f_i(x):=\log\left(1+\frac{c_i}{x}\right)
+```
+
+and $x\ge X$,
+
+```math
+|f_i'(x)|=\frac{c_i}{x(x+c_i)}\le\frac1{X^2}.
+```
+
+The mean-value theorem and AOP-R26.1 give
+$f_i(y_i)\ge f_i(X)-M\delta/X^2$. Summation proves AOP-R26.2;
+AOP-R26.3 follows by comparison with the row demand. Substitution of
+AOP-R26.4 proves AOP-R26.5. $\square$
+
+**Discussion.** This refines the scope of `AOP-R19`. It does not assert
+survival at an unspecified actual $x_{\min}$, and it does not include
+relational constraints or recurrence coupling absent from `AOP-R16`.
+
+## AOP-R27. Terminal-Even First-Hit Classification
+
+**Status: Proved for the proper coefficient-first-hit branch in the common
+cycle context.**
+
+Let a proper coefficient first hit begin at $X=x_{\min}$, end at
+$X+\Delta$, and have odd-step count $K$ and length
+$N=\lceil K\lambda_3\rceil<n$ as in `AOP-R21`.
+
+If $K=u$, put
+
+```math
+r:=n-\lceil u\lambda_3\rceil\ge1.
+\tag{AOP-R27.1}
+```
+
+Then the complementary return consists of exactly $r$ even steps, and
+
+```math
+\boxed{
+X+\Delta=2^rX,
+\qquad
+\Delta=(2^r-1)X.}
+\tag{AOP-R27.2}
+```
+
+If the row is closest positive,
+$n=\lceil u\lambda_3\rceil$, then every proper first hit has $K<u$.
+Consequently its `AOP-R21.10`--`AOP-R21.11` upper bound is strict:
+
+```math
+\boxed{
+n=\lceil u\lambda_3\rceil,
+\quad N<n
+\Longrightarrow
+K<u,
+\quad
+\Delta<\mathcal B_{K;n,u}.}
+\tag{AOP-R27.3}
+```
+
+**Proof.** If $K=u$, all odd steps occur before the first-hit endpoint.
+The remaining $n-N=r$ steps are therefore even. Their composition sends
+$X+\Delta$ to $X$, so $(X+\Delta)/2^r=X$, proving AOP-R27.2. On a closest
+row, $K=u$ would give $N=\lceil u\lambda_3\rceil=n$, contradicting
+properness. Thus $K<u$, and the strict clause of `AOP-R21.10`--`AOP-R21.11`
+proves AOP-R27.3. $\square$
+
 ## Open Boundary
 
 No result here proves that the optimized run-tail envelope excludes every
-relevant row, that counterfactual matching fails for every surviving
-skeleton, that the proper first-hit lift is always too large, that the
-closest-row first-return branch is impossible, that signed excursion rows
-force a proper cycle-like subchain, that the trace has a vanishing target
+relevant row, that counterfactual matching fails at the unknown actual cycle
+minimum, that the proper first-hit lift is always too large, that the
+terminal-even equality branch is impossible, that the
+closest-row first-return branch is impossible, that every fixed-block
+$\mathsf A/\mathsf B$ family is eventually excluded, that signed excursion
+rows force a proper cycle-like subchain, that the trace has a vanishing target
 coefficient, or that no nontrivial positive cycle exists.
 
 ## Source Map
@@ -1642,3 +2481,12 @@ coefficient, or that no nontrivial positive cycle exists.
 | `AOP-R16` | `AOP-R3.1`; `AOP-R13.7`--`AOP-R13.9`; finite matching |
 | `AOP-R17` | `AOP-R12`; `AOP-R13.9`; CRT; least-state order |
 | `AOP-R18` | `AOP-R13.6`; exact excursion iteration and divisibility |
+| `AOP-R19` | `AOP-R13.7`--`AOP-R13.9`; `AOP-R15.11`; `AB-R4`; independent finite matching |
+| `AOP-R20` | `AOP-R13.6`; exact excursion recurrence |
+| `AOP-R21` | `AOP-R12`; first-hit order; affine prefix and complementary return |
+| `AOP-R22` | `AOP-R21`; closest positive rows |
+| `AOP-R23` | `AB-R4`; exact $\mathsf A/\mathsf B$ iteration; AOP-S6 |
+| `AOP-R24` | `AB-R4`; exact $\mathsf A/\mathsf B$ affine maps; cyclic telescoping |
+| `AOP-R25` | `AOP-R13`; `AOP-R15.11`; `AOP-R16`; cyclic binary content and transition counts |
+| `AOP-R26` | `AOP-R16`; greedy distinct assignment; mean-value bound |
+| `AOP-R27` | `AOP-R21`; coefficient-first-hit order; exact all-even complementary return |
