@@ -8,7 +8,12 @@ Packet 09 v4 established the target structure. Packet 10 governed the
 2026-08-05 through 2026-08-08 adversarial-pseudocycle GPT theory round and is
 now immutable. Packet 11 is the frozen baseline used in the subsequent SZA
 theory round. Packet 12 is the frozen accepted handoff used for the first
-post-SZA/post-SSR theory return. It compresses the exact theorem state
+post-SZA/post-SSR theory return. Packet 12.1 is the frozen pre-Direction-03
+minor revision. Packet 12.2 is current: it adds `AOP-R19`--`AOP-R27`,
+corrects the matching-panel status and scope, introduces a current-research
+layer surface, and refreshes the actual-orbit completion and
+closed-route boundaries. The packet line compresses
+the exact theorem state
 through `SZA-R22` and `SSR-R5`, retains the reviewed `SZA-E1` and `SSR-E1`
 finite boundaries, and presents the Direction 10 interfaces
 request-neutrally. Strategy, priorities, and work order stay outside the
@@ -53,21 +58,30 @@ Use the smallest set of sections that presents the dependency spine
 coherently. Packet 09's organization is the default model:
 
 1. **Fast orientation.** State the problem, the principal equivalences or
-   layers, the sign/domain split, and the current mathematical endpoint.
+   layers, the sign/domain split, and the current mathematical endpoint. When
+   systematic misreading is likely, end the orientation with a compact
+   reading-boundary subsection instead of repeating those qualifications at
+   the end of the packet.
 2. **Exact setting and dictionary.** Define the common domain, canonical
    notation, operators, normalizations, and recurring predicates once.
-3. **Theorem spine.** Present established results in dependency order. Preserve
+3. **Theorem spine.** Present common established results in dependency order. Preserve
    important inherited layers rather than showing only the newest workspace.
-4. **Unresolved theoretical interfaces.** State exact open implications or
+4. **Current research layers.** Give each coherent downstream workspace
+   layer its own modular subsection, with its domain, imports, established
+   exports, exact limitations, and exported open-interface address. Add new
+   workspace layers here rather than embedding their results inside an open
+   interface.
+5. **Unresolved theoretical interfaces.** State exact open implications or
    missing relations. Do not turn them into priorities or work assignments.
-5. **Closed, false, or insufficient routes.** Give compact exact
+   Reference established layer statements instead of repeating them here.
+6. **Closed, false, or insufficient routes.** Give compact exact
    counterfamilies, nonimplications, or scope boundaries. Prefer formulas and
    one decisive witness over historical narrative.
-6. **Finite and empirical retention.** Keep only state-shaping finite results,
-   with an exact domain, predicate, result, and non-extrapolation boundary.
-7. **Interpretation boundary.** Record the few distinctions whose loss would
-   cause a systematic misreading of the packet.
-
+7. **Promoted finite retention.** Keep empirical findings only after promotion
+   to a workspace empirical-results file, with exact domain, predicate,
+   result, and non-extrapolation boundary. Keep theorem-level exact finite
+   certificates separately labeled $[\mathrm{CAP}]$. Probe outcomes and
+   supporting evidence remain in workspace records.
 The numbering and section names may vary when the mathematics requires it.
 The dependency structure matters more than matching a rigid template.
 
@@ -132,6 +146,9 @@ ia-state-packet-NN.md
 ia-state-provenance-NN.md
 ```
 
+Decimal suffixes are part of the packet number, so Packet 12.1 uses
+`ia-state-packet-12.1.md` and `ia-state-provenance-12.1.md`.
+
 The packet contains the mathematical state. The companion contains canonical
 source links, repository navigation, construction or revision boundaries,
 audit links, and validation records. A canonical-sources section belongs in
@@ -142,10 +159,12 @@ repository maintainer can audit, update, or trace the compact statements.
 
 ## Updating A Packet
 
-Create the next sequential packet after the current packet has been used in a
-substantial theory push. Revisions made while evaluating an unused packet may
-use a visible revision marker such as `v2` without changing its sequence
-number.
+Increment the integer packet number after a substantial change in theorem
+state, compression architecture, or research framing. Use a decimal increment
+for a minor state revision that preserves the preceding packet's architecture,
+such as importing a bounded new result layer, correcting scope, or refreshing
+routing. Thus `12.1`, `12.2`, and so on remain minor descendants of Packet 12;
+the next major state packet is Packet 13.
 
 For a new packet or substantial revision:
 
@@ -171,6 +190,10 @@ a compact task prompt without editing the reusable packet body.
 
 | File | Role |
 |---|---|
+| [`ia-state-packet-12.2.md`](./ia-state-packet-12.2.md) | Current task-neutral minor revision through `AOP-R27`, with optimizer transition compression, scale-aware matching loss, terminal-even first-hit classification, and Direction-03 completion interfaces. |
+| [`ia-state-provenance-12.2.md`](./ia-state-provenance-12.2.md) | Packet 12.2 delta, canonical external sources, routing reconciliation, and validation record. |
+| [`ia-state-packet-12.1.md`](./ia-state-packet-12.1.md) | Frozen pre-Direction-03 minor revision through `AOP-R18`. |
+| [`ia-state-provenance-12.1.md`](./ia-state-provenance-12.1.md) | Packet 12.1 delta, source scope, routing reconciliation, and validation record. |
 | [`ia-state-packet-12.md`](./ia-state-packet-12.md) | Frozen accepted task-neutral handoff used for the 2026-08-11 actual-orbit-packing theory return. |
 | [`ia-state-packet-12-baseline.md`](./ia-state-packet-12-baseline.md) | Frozen byte-identical copy of the accepted 7,246-line pre-refresh Packet 12 for post-build comparison; not a current handoff packet. |
 | [`ia-state-provenance-12.md`](./ia-state-provenance-12.md) | Packet 12 baseline identity, material-revision trace, source disposition, deterministic construction, and validation record. |
