@@ -8,14 +8,16 @@ Correctness repair accepted: 2026-08-13
 
 Further theory integration accepted: 2026-08-13
 
-Status: complete provenance for current accepted Packet 12.2
+Frozen for AOP handoff: 2026-08-13
+
+Status: complete provenance for frozen in-flight Packet 12.2
 
 ## Current Artifact
 
 - path: [`ia-state-packet-12.2.md`](./ia-state-packet-12.2.md)
-- line count: `2,875`
-- byte count: `85,710`
-- SHA-256: `201ad27f18461d0642b48ecd3cfa691493566663f0110d75357a6f0acdbb79c9`
+- line count: `2,877`
+- byte count: `86,203`
+- SHA-256: `0620634957077baa14531378f2fbd06dc288f5a4491f049b5a22da841c183f00`
 - revision base: frozen accepted
   [`ia-state-packet-12.1.md`](./ia-state-packet-12.1.md)
 - mathematical delta: audited `AOP-R19`--`AOP-R27`, corrected Direction-02
@@ -25,6 +27,13 @@ Status: complete provenance for current accepted Packet 12.2
 The packet body is self-contained and contains no source inventory,
 construction narrative, repository links, work order, or probe protocol.
 Canonical sources and validation belong here.
+
+## Frozen Use Boundary
+
+Packet 12.2 is frozen at the identity recorded above and is in flight with a
+new AOP theory prompt supplied separately. The task prompt is not part of the
+packet identity. No further mathematical or editorial changes may be made to
+Packet 12.2; any later state update requires a successor packet.
 
 ## Revision Boundary
 
@@ -57,7 +66,10 @@ The minor revision adds:
    compression of independent matching;
 9. `AOP-R26`, the scale-aware bounded-cylinder matching-loss theorem; and
 10. `AOP-R27`, the exact terminal-even first-hit classification and strict
-    closest-row proper-first-hit bound.
+    closest-row proper-first-hit bound; and
+11. a compact Section 1.2 orientation to the recent finite transition-scale
+    and adaptive first-hit-shell probe outcomes, with their nonpromotion and
+    scope boundaries explicit.
 
 No Packet 12.1 theorem is retracted. The completion bound received from the
 theory return is scope-repaired from strict to non-strict when the
@@ -84,8 +96,9 @@ The finite Direction-02 matching and optimizer censuses and the later
 Direction-03 transition/critical-scale probe panels have no AOP
 empirical-results entry and no canonical empirical-result-index entry. They
 therefore remain local probe outcomes/supporting evidence and are omitted
-from Packet 12.2's promoted finite-results section. The packet retains their
-scope boundary only: they are not imported as empirical results.
+from Packet 12.2's promoted finite-results section. The packet retains only a
+compact aggregate orientation and their scope boundary: they are not imported
+as empirical results.
 
 The promoted finite-results section now separates workspace empirical results
 from the theorem-level exact finite certificate `NDC-R10c`.

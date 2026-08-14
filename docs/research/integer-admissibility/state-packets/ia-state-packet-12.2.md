@@ -2,7 +2,7 @@
 
 Date: 2026-08-12
 
-Status: accepted for handoff; current task-neutral standalone research-state packet
+Status: frozen handoff artifact; supplied for an in-flight AOP theory pass; task-neutral standalone research-state packet
 
 Mathematical scope: the integer-admissibility condition for periodic Collatz words; its legal bridge, semimodule, flat-core, mask-chain, cyclic-lattice, and actual-orbit forms; the strongest universal restrictions presently available; exact noncoprime and signed boundaries; proved limits of established exclusion mechanisms; the actual-orbit packing layer; and the unresolved closure statements. This packet is a self-contained mathematical orientation, not a results ledger or research plan.
 
@@ -105,7 +105,9 @@ $[\mathrm E]$ On the exact four-row inverse-envelope panel, no tested fixed boun
 
 Together these layers provide exact representations and mechanism-specific noncompression results, but no known coercive separator.
 
-$[\mathrm P]$ The actual-orbit layer supplies exact odd-state and local-minimum products, excursion cylinders, an exact run-tail optimizer, and first-hit displacement/lift laws. Optimizer skeletons are classified by a two-excursion alphabet, and their independent matching data compress to transition counts. At fixed linear threshold $x_\star=cu$, $c\ge6$, bounded-radius independent cylinder occupation has a proved closest-row survivor family; at the critical scale, bounded-cylinder distinctness loss is only second order. Exact recurrence occupation telescopes back to closure. Proper closest-row first hits have strict tiny-lift bounds, while the terminal-even branch has an exact all-even return classification.
+$[\mathrm P]$ The actual-orbit layer supplies exact odd-state and local-minimum products, excursion cylinders, an exact run-tail optimizer, and first-hit displacement/lift laws. The newest proved refinements (`AOP-R25`--`AOP-R27`) classify optimizer skeletons by a two-excursion alphabet, compress their independent matching data to transition counts, show that bounded-cylinder distinctness loss is only second order at the critical scale, give strict tiny-lift bounds for proper closest-row first hits, and classify the terminal-even branch by an exact all-even return. At fixed linear threshold $x_\star=cu$, $c\ge6$, bounded-radius independent cylinder occupation has a proved closest-row survivor family, while exact recurrence occupation telescopes back to closure.
+
+Recent finite supporting probes found mixed survival and exclusion in transition-compressed independent-matching panels, but no necessary-lift survivor among $34{,}813$ preregistered first-hit-shell records covering $840$ eligible $K$ values; neither probe outcome controls complementary return, larger delay languages, or the full first-return branch, and neither is promoted as an empirical result.
 
 The same fixed-row language still gives severe necessary restrictions. In particular, every hypothetical nontrivial positive cycle has
 

@@ -9,10 +9,12 @@ Packet 09 v4 established the target structure. Packet 10 governed the
 now immutable. Packet 11 is the frozen baseline used in the subsequent SZA
 theory round. Packet 12 is the frozen accepted handoff used for the first
 post-SZA/post-SSR theory return. Packet 12.1 is the frozen pre-Direction-03
-minor revision. Packet 12.2 is current: it adds `AOP-R19`--`AOP-R27`,
+minor revision. Packet 12.2 is frozen and in flight with an AOP theory prompt:
+it adds `AOP-R19`--`AOP-R27`,
 corrects the matching-panel status and scope, introduces a current-research
 layer surface, and refreshes the actual-orbit completion and
-closed-route boundaries. The packet line compresses
+closed-route boundaries. Any later state update requires a successor packet.
+The packet line compresses
 the exact theorem state
 through `SZA-R22` and `SSR-R5`, retains the reviewed `SZA-E1` and `SSR-E1`
 finite boundaries, and presents the Direction 10 interfaces
@@ -190,8 +192,8 @@ a compact task prompt without editing the reusable packet body.
 
 | File | Role |
 |---|---|
-| [`ia-state-packet-12.2.md`](./ia-state-packet-12.2.md) | Current task-neutral minor revision through `AOP-R27`, with optimizer transition compression, scale-aware matching loss, terminal-even first-hit classification, and Direction-03 completion interfaces. |
-| [`ia-state-provenance-12.2.md`](./ia-state-provenance-12.2.md) | Packet 12.2 delta, canonical external sources, routing reconciliation, and validation record. |
+| [`ia-state-packet-12.2.md`](./ia-state-packet-12.2.md) | Frozen in-flight AOP handoff through `AOP-R27`, with optimizer transition compression, scale-aware matching loss, terminal-even first-hit classification, and Direction-03 completion interfaces. |
+| [`ia-state-provenance-12.2.md`](./ia-state-provenance-12.2.md) | Packet 12.2 frozen identity, use boundary, delta, canonical sources, routing reconciliation, and validation record. |
 | [`ia-state-packet-12.1.md`](./ia-state-packet-12.1.md) | Frozen pre-Direction-03 minor revision through `AOP-R18`. |
 | [`ia-state-provenance-12.1.md`](./ia-state-provenance-12.1.md) | Packet 12.1 delta, source scope, routing reconciliation, and validation record. |
 | [`ia-state-packet-12.md`](./ia-state-packet-12.md) | Frozen accepted task-neutral handoff used for the 2026-08-11 actual-orbit-packing theory return. |

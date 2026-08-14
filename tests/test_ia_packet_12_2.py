@@ -6,6 +6,7 @@ ROOT = Path(__file__).resolve().parents[1]
 STATE_DIR = ROOT / "docs/research/integer-admissibility/state-packets"
 PACKET = STATE_DIR / "ia-state-packet-12.2.md"
 PROVENANCE = STATE_DIR / "ia-state-provenance-12.2.md"
+FROZEN_SHA256 = "0620634957077baa14531378f2fbd06dc288f5a4491f049b5a22da841c183f00"
 
 
 def test_packet_12_2_retains_corrected_aop_statements() -> None:
@@ -41,6 +42,23 @@ def test_packet_12_2_integrates_symbolic_aop_r25_through_r27() -> None:
 
     assert r"(u,z)=(17,10)" not in text
     assert r"(u,z)=(29,17)" not in text
+
+
+def test_packet_12_2_orients_recent_aop_probe_outcomes() -> None:
+    text = PACKET.read_text()
+
+    assert "mixed survival and exclusion" in text
+    assert r"$34{,}813$ preregistered first-hit-shell records" in text
+    assert r"$840$ eligible $K$ values" in text
+    assert "neither is promoted as an empirical result" in text
+
+
+def test_packet_12_2_frozen_identity() -> None:
+    packet_bytes = PACKET.read_bytes()
+    text = packet_bytes.decode()
+
+    assert "Status: frozen handoff artifact" in text
+    assert hashlib.sha256(packet_bytes).hexdigest() == FROZEN_SHA256
 
 
 def test_packet_12_2_provenance_matches_artifact() -> None:
