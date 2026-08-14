@@ -2,7 +2,7 @@
 
 Date: 2026-08-10
 
-Administrative update: 2026-08-11
+Administrative updates: 2026-08-11, 2026-08-12
 
 Status: active working IA direction; not a proof claim
 
@@ -72,9 +72,11 @@ they do not answer it.
 The cyclic cokernel also implies that every additive fixed-row modular
 invariant which is unchanged by adding a transfer-image element factors
 through the same cyclic class. The Smith-form theorem alone makes no such
-claim for an arbitrary additive or local bridge statistic. A new obstruction
-must therefore either fail transfer-invariance or escape at least one of
-fixed-row, linear, additive, or local form.
+claim for an arbitrary additive or local bridge statistic. Within the
+classified additive class, an independent obstruction must therefore fail
+transfer-invariance. This is not a theorem that every fixed-row observable is
+incompressible: nonlinear, global, order-sensitive, Archimedean, and other
+nonclassified fixed-row mechanisms remain logically possible.
 
 ## 3. Active Route Classes
 
@@ -107,11 +109,12 @@ $(n,u)$ bridge language. A viable quantity must have an exact evolution or
 comparison law and a demonstrable terminal incompatibility.
 
 The active local implementation of this route is
-[`Actual-Orbit Packing Direction 02`](../actual-orbit-packing/directions/actual-orbit-packing-directions-02.md).
-Its proved layer `AOP-R1`--`AOP-R14` supplies exact packing, first-hit,
-excursion, cylinder, and fixed-skeleton capacity laws outside the developed
-bridge-local compression stack. It has not yet supplied a uniform
-cycle-completion incompatibility, so Route C remains open.
+[`Actual-Orbit Packing Direction 03`](../actual-orbit-packing/directions/AOP-DIR-03.md).
+Its proved layer `AOP-R1`--`AOP-R24` supplies exact packing, first-hit,
+excursion, cylinder, fixed-scale nonseparation, mechanical-numerator, and
+bounded two-block laws outside the developed bridge-local compression stack.
+It has not yet supplied a uniform cycle-completion incompatibility, so Route
+C remains open.
 
 ### D. Adversarial Legal-Kernel Construction
 
@@ -128,7 +131,7 @@ positive cycle exists.
 |---|---|---|---|
 | IA-10/D1 | P0 | Global-identity candidate | State an exact whole-language identity and prove that its nontrivial side is not another character expansion or endpoint-class lift. |
 | IA-10/D2 | P0 | Norm/product separator | Define $N(L)$ and prove both divisibility under closure and the strict legal size/nonvanishing bound. |
-| IA-10/D3 | P0 | Outside-row invariant | Upgrade the proved `AOP-R1`--`AOP-R18` actual-orbit and first-hit laws to a uniform incompatibility with cycle completion; local work is governed by AOP Direction 02. |
+| IA-10/D3 | P0 | Outside-row invariant | Upgrade the proved `AOP-R1`--`AOP-R24` first-hit and actual-orbit laws to a uniform incompatibility with cycle completion; local work is governed by AOP Direction 03. |
 | IA-10/D4 | P0 adversarial | Legal kernel-core construction | Construct or exclude a scalable legal flat-core syzygy while preserving every coefficient, value, and legality constraint. |
 | IA-10/D5 | P1 metatheory | Observable noncompression class | Prove a useful class theorem showing which linear/additive/local fixed-row observables necessarily factor through the existing obstruction. |
 | IA-10/D6 | P1 dormant | Exact assembly | Translate a discharged D1, D2, or D3 into positive-cycle exclusion under the retained row and primitive-period hypotheses. |
@@ -201,7 +204,9 @@ Direction 10 does not prove:
 
 The adopted claim is narrower: every developed compression mechanism has
 failed to cross the verified gap from radical atypicality to impossibility,
-so future work must expose a genuinely new coercive source.
+so future work must expose a genuinely new coercive source. This is a
+strategic and mechanism-specific noncompression boundary, not a universal
+incompressibility theorem.
 
 ## 9. State And Governance
 
@@ -212,10 +217,11 @@ contains the retained theorem boundary through `SZA-R22` and `SSR-R5`, the
 reviewed `SZA-E1`/`SSR-E1` finite boundaries, and request-neutral versions of
 the Direction 10 interfaces.
 
-The post-packet `AOP-R1`--`AOP-R14` theorem layer is governed by the
-[`actual-orbit-packing workspace`](../actual-orbit-packing/) and is not
-retroactively inserted into Packet 12. A future self-contained theory
-handoff incorporating that layer requires the next sequential state packet.
+The current `AOP-R1`--`AOP-R24` theorem layer, corrected finite matching
+boundary, and request-neutral Direction-03 interfaces are incorporated in
+[`State Packet 12.2`](../state-packets/ia-state-packet-12.2.md). Packet 12.1
+remains frozen as its pre-Direction-03 predecessor.
 
-Direction 10 remains the active IA epoch. AOP Direction 02 is its local
+Direction 10 remains the active IA epoch. AOP Direction 03 is its local
 Route-C/D3 refinement; it does not reprioritize IA-wide Routes A, B, or D.
+State Packet 12.2 is the current handoff; Packet 12.1 was not rewritten.

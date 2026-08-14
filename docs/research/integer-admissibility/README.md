@@ -26,7 +26,7 @@ excluded legal channel.
   local-minimum floor, mod-$3$/valuation packing bounds, nested first-hit
   segments, actual-orbit residue cylinders, capacity criteria, excursion
   identities, and affine trace identity. Its accepted local strategy is
-  [AOP Direction 02](./actual-orbit-packing/directions/actual-orbit-packing-directions-02.md),
+  [AOP Direction 03](./actual-orbit-packing/directions/AOP-DIR-03.md),
   refining IA Direction 10 Route C without reprioritizing the other IA routes.
 - [Space--scale rigidity](./space-scale-rigidity/) — completed Direction 09
   source for the global legal mask-chain zero fiber, canonical tower
@@ -34,11 +34,17 @@ excluded legal channel.
 - [Sparse zero-avoidance](./sparse-zero-avoidance/) — locally dormant completed
   program recording the failed developed Fourier, connector, window,
   one-level parent, and valuation-reset routes.
-- [State Packet 12](./state-packets/ia-state-packet-12.md) — the frozen
-  accepted self-contained, task-neutral handoff through `SZA-R22`, `SSR-R5`,
-  and the reviewed `SZA-E1`/`SSR-E1` finite boundaries. It presents the
-  post-compression theorem state and Direction 10 open interfaces while
-  leaving strategy and priorities in the directions file. Its
+- [State Packet 12.2](./state-packets/ia-state-packet-12.2.md) — the current
+  self-contained, task-neutral minor revision. It preserves Packet 12.1's
+  theorem spine while adding `AOP-R19`--`AOP-R27`, corrected matching scope,
+  optimizer transition compression, scale-aware matching loss,
+  terminal-even first-hit classification, and refreshed closed-route guards. Its
+  [provenance companion](./state-packets/ia-state-provenance-12.2.md) records
+  the exact delta, canonical sources, and validation.
+  [Packet 12.1](./state-packets/ia-state-packet-12.1.md) remains the frozen
+  pre-Direction-03 predecessor.
+  [Packet 12](./state-packets/ia-state-packet-12.md) remains the frozen
+  accepted handoff used for the first actual-orbit theory return; its
   [provenance companion](./state-packets/ia-state-provenance-12.md) records the
   frozen pre-refresh baseline, source disposition, deterministic assembly,
   validation record, and theory-use boundary.

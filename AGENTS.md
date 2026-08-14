@@ -60,6 +60,22 @@ uv run pytest tests/test_probe_<name>.py -v
 | `data/` | Small reviewed datasets/summaries tracked with the repo |
 | `tmp/` | Disposable scratch only |
 
+- Keep new filenames compact for navigation and editor usability:
+  - target at most 40 characters before the extension;
+  - use at most six hyphen-separated semantic units;
+  - prefer established workspace acronyms such as `IA`, `AOP`, `D1`, and
+    `DIR` over spelling out repeated context;
+  - prefer short sequence labels such as `01`, `02`, and `03` to dates;
+  - include a date only when chronology is part of the artifact's identity,
+    such as a snapshot, event record, or dated audit;
+  - encode only the core identity in the filename; put full scope and detail
+    in the containing `README.md` and the file introduction;
+  - exceed the 40-character target only when an established required suffix
+    or genuinely distinguishing information cannot be represented safely
+    within it.
+- Apply this naming rule prospectively and when directly touching or replacing
+  a recent artifact. Do not bulk-rename historical files solely for
+  conformance.
 - Do not move or rewrite notebooks until their reusable code and test cases have been inventoried.
 - Do not remove generated-looking files without user approval.
 - Keep PDFs untracked unless the user explicitly approves a specific file.

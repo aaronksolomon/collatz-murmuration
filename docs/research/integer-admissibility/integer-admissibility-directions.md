@@ -2,7 +2,7 @@
 
 Date: 2026-08-10
 
-Administrative update: 2026-08-11
+Administrative updates: 2026-08-11, 2026-08-12, 2026-08-13
 
 Status: stable pointer; not a theorem statement
 
@@ -42,10 +42,18 @@ and transfer-invariance scope repair before the 2026-08-11 theory pass. Its
 [`provenance companion`](./state-packets/ia-state-provenance-12.md) governs
 the exact frozen identity and use boundary.
 
-The post-packet `AOP-R1`--`AOP-R14` layer is governed by the
+[`State Packet 12.2`](./state-packets/ia-state-packet-12.2.md) is the current
+minor-revision handoff. It preserves Packet 12.1's theorem spine while adding
+`AOP-R19`--`AOP-R27`, the corrected matching boundary, and request-neutral
+Direction-03 interfaces. Its
+[`provenance companion`](./state-packets/ia-state-provenance-12.2.md)
+records the exact delta and canonical external sources. Packet 12.1 remains
+the frozen pre-Direction-03 predecessor.
+
+The current `AOP-R1`--`AOP-R27` layer is governed by the
 [`actual-orbit-packing results`](./actual-orbit-packing/actual-orbit-packing-results.md).
 Its current local strategy is
-[`AOP Direction 01`](./actual-orbit-packing/directions/actual-orbit-packing-directions-01.md),
+[`AOP Direction 03`](./actual-orbit-packing/directions/AOP-DIR-03.md),
 which refines only Direction 10 Route C and debt `IA-10/D3`.
 
 Governing results files and the

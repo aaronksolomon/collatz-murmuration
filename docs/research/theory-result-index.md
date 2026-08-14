@@ -3268,6 +3268,105 @@ Source:
   and $3^h$. The number of nonhomogeneous excursions is at most
   $(u-r_{\mathrm{def}})+(z-r_{\mathrm{def}})$.
 
+- **Fixed-linear-scale independent-cylinder barrier (AOP-R19).** — *Proved
+  for the independent-progression relaxation at fixed $x_\star=cu$ with
+  $c\ge6$.* On
+  closest positive rows, the `AB-R4` alphabet has optimizer profile
+  $(z,u-z)$ and adjacent moduli at most $144$. An explicit injective matching
+  has a positive asymptotic log-product while the row demand tends to zero.
+  More generally, exponentially growing radius-$R$ moduli require
+  $R=\Omega(\log(1/\varepsilon))$. This does not assert survival at an
+  unknown actual cycle minimum.
+
+- **Exact recurrence product telescoping (AOP-R20).** — *Proved.* Every
+  contiguous excursion segment satisfies
+
+  ```math
+  \prod_{i=a}^{b-1}\left(1+\frac{c_i}{x_i^{\mathrm{loc}}}\right)
+  =2^{\sum_{i=a}^{b-1}e_i}
+  \frac{x_b^{\mathrm{loc}}}{x_a^{\mathrm{loc}}}.
+  ```
+
+  On the full skeleton, equality with $\Lambda_{n,u}$ is equivalent to exact
+  recurrence closure.
+
+- **Mechanical first-hit numerator and tiny-lift bound (AOP-R21).** —
+  *Proved.* The coefficient-first-hit prefix has a mechanical numerator
+  envelope $\mathcal M_K$, explicit bound
+  $\mathcal M_K\le(319K+344)/1215$, exact defect stability, and—under cycle
+  completion—the scale-free displacement/lift bound
+
+  ```math
+  0<\Delta\le\mathcal M_K
+  \frac{2^{\varepsilon_{n,u}-s_{N,K}}-1}
+  {2^{\varepsilon_{n,u}}-1}.
+  ```
+
+  The final inequality is strict when the complementary segment contains an
+  odd step, equivalently $K<u$.
+
+- **Closest-row record first-return reduction (AOP-R22).** — *Proved.* If
+  the closest positive error at denominator $u$ is strictly smaller than all
+  preceding denominator errors, the coefficient-first crossing occurs only
+  at the full period. Rows with $\varepsilon_{n,u}\ge1$ instead have a proper
+  first hit.
+
+- **Two-block optimizer-language exclusion (AOP-R23).** — *Proved.* For the
+  concentrated word $\mathsf B^b\mathsf A^a$, integer closure requires
+  $D\mid9^b-8^b$. The verified Laurent lower bound therefore excludes every
+  sufficiently large closest-row member of this two-block family.
+
+- **Optimizer-language projective and swap laws (AOP-R24).** — *Proved.* The
+  $\mathsf A/\mathsf B$ maps obey an exact cyclic projective balance and
+
+  ```math
+  (\mathsf B\circ\mathsf A)(x)
+  -(\mathsf A\circ\mathsf B)(x)=\frac3{16}.
+  ```
+
+- **Optimizer excursion classification and transition compression
+  (AOP-R25).** — *Proved for the `AOP-R15` optimizer profile; with a general
+  unit-even-run extension.* The optimizer skeleton is exactly a cyclic word
+  with $a=2z-u$ copies of $\mathsf A=(1,1)$ and $b=u-z$ copies of
+  $\mathsf B=(2,1)$. If $\gcd(a,b)=1$, its primitive-necklace count is
+
+  ```math
+  \frac1z\binom za.
+  ```
+
+  The adjacent-cylinder matching functional depends only on the cyclic
+  $\mathsf A/\mathsf B$ block-pair count. More generally, when every even run
+  has length one, it depends only on the directed odd-run transition matrix
+  $(N_{pq})$.
+
+- **Scale-aware bounded-cylinder matching loss (AOP-R26).** — *Proved for
+  the independent-progression relaxation.* If $\delta$ states occupy
+  cylinders of modulus at most $M$, then
+
+  ```math
+  \operatorname{MatchCap}_X(\mathcal S)
+  \ge
+  \sum_{i=1}^{\delta}\log\left(1+\frac{c_i}{X}\right)
+  -\frac{M\delta^2}{X^2}.
+  ```
+
+  Under $\delta=\Theta(u)$ and
+  $X=\Theta(u/\varepsilon_{n,u})$, the displayed loss is
+  $O(M\varepsilon_{n,u}^2)$. This does not assert matching survival at an
+  unspecified actual cycle minimum.
+
+- **Terminal-even first-hit classification (AOP-R27).** — *Proved for the
+  proper coefficient-first-hit branch.* If a proper first hit consumes all
+  $u$ odd steps and
+  $r=n-\lceil u\lambda_3\rceil$, then its suffix is all even and
+
+  ```math
+  \Delta=(2^r-1)x_{\min}.
+  ```
+
+  Every proper first hit on a closest positive row instead has $K<u$, so the
+  `AOP-R21` tiny-lift upper bound is strict there.
+
 ### 1.3 AB minimax
 
 Source: [`ab-minimax-results.md`](ab-minimax/ab-minimax-results.md).
@@ -6050,7 +6149,7 @@ Parts I–II.
 Source:
 [`unbounded-trajectories-results.md`](unbounded-trajectories/unbounded-trajectories-results.md).
 
-Canonical codes are `UT-R1`--`UT-R30`. The former `U-R1`--`U-R5` codes remain
+Canonical codes are `UT-R1`--`UT-R31`. The former `U-R1`--`U-R5` codes remain
 legacy aliases.
 
 - **UT-R1 — Prefix Affine Identity (legacy U-R1).** — *Proved.*  If a length-$n$ rooted word
@@ -6354,6 +6453,22 @@ legacy aliases.
   $D_{\mathrm{cof}}\nmid S_c$, yielding exact connected/disconnected gates
   while explaining why the principal full-zero SDN-R7h--SDN-R7i conclusions
   do not transfer.
+
+- **UT-R31 — Cross-Scale Suffix-Minimum Rescue Funnel.** — *Proved.* If the
+  first-positive-denominator branch occurs at every suffix minimum $m_j$,
+  extend each first crossing to the end of its containing Syracuse block. The
+  resulting positive $k_j$-block bare deficit satisfies
+
+  ```math
+  N_j^{-13.3}\le\Delta_j\ln2<\frac{k_j}{m_j},
+  \qquad
+  m_j<k_jN_j^{13.3},
+  \qquad
+  \frac{\Delta_j}{k_j}\to0.
+  ```
+
+  The result does not bound the block complexity or couple successive
+  crossings.
 
 The durable empirical findings are indexed as UT-E1--UT-E2 in
 [`unbounded-trajectories-emp-results.md`](unbounded-trajectories/unbounded-trajectories-emp-results.md):
