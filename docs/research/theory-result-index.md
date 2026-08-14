@@ -3297,8 +3297,8 @@ Source:
   completion—the scale-free displacement/lift bound
 
   ```math
-  0<\Delta\le\mathcal M_K
-  \frac{2^{\varepsilon_{n,u}-s_{N,K}}-1}
+  0<e_{\mathrm{FH}}\le\mathcal M_K
+  \frac{2^{\varepsilon_{n,u}-\varepsilon_{N,K}}-1}
   {2^{\varepsilon_{n,u}}-1}.
   ```
 
@@ -3335,37 +3335,273 @@ Source:
   ```
 
   The adjacent-cylinder matching functional depends only on the cyclic
-  $\mathsf A/\mathsf B$ block-pair count. More generally, when every even run
+  $\mathsf A/\mathsf B$ transition-block count $\tau_{\mathrm{tr}}$. More
+  generally, when every even run
   has length one, it depends only on the directed odd-run transition matrix
-  $(N_{pq})$.
+  $(N_{k\ell})$.
 
 - **Scale-aware bounded-cylinder matching loss (AOP-R26).** — *Proved for
-  the independent-progression relaxation.* If $\delta$ states occupy
+  the independent-progression relaxation.* If $r_{\mathrm{def}}$ states occupy
   cylinders of modulus at most $M$, then
 
   ```math
-  \operatorname{MatchCap}_X(\mathcal S)
+  \operatorname{MatchCap}_{x_\star}(\mathcal S)
   \ge
-  \sum_{i=1}^{\delta}\log\left(1+\frac{c_i}{X}\right)
-  -\frac{M\delta^2}{X^2}.
+  \sum_{i=1}^{r_{\mathrm{def}}}
+  \log\left(1+\frac{c_i}{x_\star}\right)
+  -\frac{Mr_{\mathrm{def}}^2}{x_\star^2}.
   ```
 
-  Under $\delta=\Theta(u)$ and
-  $X=\Theta(u/\varepsilon_{n,u})$, the displayed loss is
+  Under $r_{\mathrm{def}}=\Theta(u)$ and
+  $x_\star=\Theta(u/\varepsilon_{n,u})$, the displayed loss is
   $O(M\varepsilon_{n,u}^2)$. This does not assert matching survival at an
   unspecified actual cycle minimum.
 
 - **Terminal-even first-hit classification (AOP-R27).** — *Proved for the
   proper coefficient-first-hit branch.* If a proper first hit consumes all
   $u$ odd steps and
-  $r=n-\lceil u\lambda_3\rceil$, then its suffix is all even and
+  $\ell_{\mathrm{even}}=n-\lceil u\lambda_3\rceil$, then its suffix is all
+  even and
 
   ```math
-  \Delta=(2^r-1)x_{\min}.
+  e_{\mathrm{FH}}=(2^{\ell_{\mathrm{even}}}-1)x_{\min}.
   ```
 
   Every proper first hit on a closest positive row instead has $K<u$, so the
   `AOP-R21` tiny-lift upper bound is strict there.
+
+- **Exact first-hit solution lattice and budget (AOP-R28).** — *Proved for
+  coefficient-first-hit words; completion clauses use the proper cycle
+  branch.* Every positive solution is uniquely
+
+  ```math
+  e_q=\operatorname{Lift}_K(w)+qD_K,
+  \qquad
+  x_q=x_{\max}^{\mathrm{FH}}(w)-q2^N.
+  ```
+
+  The affine equation is also the exact sum of mechanical defect, starting
+  scale cost, and displacement cost. In particular,
+  $x_{\max}^{\mathrm{FH}}(w)\le0$ excludes every positive start.
+
+- **Verified-basin proper-first-hit denominator floor (AOP-R29).** —
+  *Proved conditional on $x_{\min}\ge2^{71}$.* Directed logarithmic intervals
+  and a Farey-neighbor argument give
+
+  ```math
+  0<\frac NK-\lambda_3<1.604202733164594\times10^{-22},
+  \qquad
+  K\ge72{,}057{,}431{,}991.
+  ```
+
+- **Exact optimizer quota matching (AOP-R30).** — *Proved for the
+  `AOP-R25` optimizer profile.* The four adjacent cylinders split into two
+  disjoint broad progressions with one nested narrow quota each. The exact
+  matching optimum is obtained by a monotone insertion/deletion exchange in
+  each broad family.
+
+- **Optimizer block recurrence and transition floor (AOP-R31).** — *Proved
+  for positive integral cyclic optimizer words; eventual exclusion uses the
+  verified Laurent import.* Whole-block divisibility and recurrence give an
+  explicit lower bound on $x_{\min}$ in terms of
+  $\tau_{\mathrm{tr}}$. Every fixed transition count is eventually excluded,
+  and every surviving family satisfies
+
+  ```math
+  \tau_{\mathrm{tr}}
+  \ge
+  \frac{\log u-2\log\log u-O(1)}{\log(\log_8 9)}
+  =\Omega(\log u).
+  ```
+
+- **Critical optimizer matching and first-return scale (AOP-R32).** —
+  *Proved for closest positive optimizer rows in the independent matching
+  relaxation.* At $x_\star=\vartheta u/\varepsilon_{n,u}$ the universal
+  first-order pair threshold is
+
+  ```math
+  \vartheta_{\mathrm{pair}}
+  =\frac{\lambda_3+1}{9\log2}.
+  ```
+
+  A full coefficient first return has the strictly smaller leading ceiling
+
+  ```math
+  \limsup\frac{\varepsilon_{n,u}x_{\min}}u
+  \le\frac1{6(\log2)^2}
+  <\vartheta_{\mathrm{pair}}.
+  ```
+
+  Thus pair matching does not exclude the optimizer language at first order
+  on the full-return scale; no actual orbit survival is asserted.
+
+- **Maximal-run-face optimizer restoration (AOP-R33).** — *Proved on
+  $b_1^{\mathrm{tail}}=z$ with $u-z\ge2$.* Strict discrete concavity makes
+  $B^\star=(z,u-z,0,\ldots)$ the unique raw-envelope maximizer and gives the
+  exact runner-up gap
+
+  ```math
+  \delta_X
+  =2f_X(2)-f_X(1)-f_X(3).
+  ```
+
+  Therefore
+
+  ```math
+  \delta_{x_\star}>\frac{144z^2}{x_\star^2}
+  ```
+
+  keeps the independent-matching maximizer in $B^\star$ within that face.
+  The separate `AOP-R34` comparison supplies the global extension.
+
+- **Global raw-profile runner-up and optimizer restoration (AOP-R34).** —
+  *Proved over all admissible run-tail profiles with $0<z<u$ and
+  $u-z\ge2$.* Strict splitting monotonicity reduces the best cross-face
+  competitor to rank $z-1$. With
+
+  ```math
+  \gamma_X:=2f_X(1)-f_X(2),
+  ```
+
+  its exact gap is $\gamma_X$ when $2z-u\ge2$ and
+  $\delta_X+\gamma_X$ when $2z-u=1$, while
+
+  ```math
+  \gamma_X>\frac32\delta_X>\delta_X>0.
+  ```
+
+  Hence the global raw runner-up remains the maximal-face move
+  $(2,2)\mapsto(1,3)$ with gap $\delta_X$, and
+
+  ```math
+  \delta_{x_\star}>\frac{144z^2}{x_\star^2}
+  ```
+
+  restores $B^\star$ against independent matching over the full admissible
+  profile domain.
+
+- **Exact optimizer windows and full-return root incompatibility
+  (AOP-R35).** — *Proved for optimizer $\mathsf A/\mathsf B$ words; the root
+  exclusion is conditional on a full coefficient first return.* A radius-$R$
+  ordered word has one exact CRT cylinder of modulus
+
+  ```math
+  M_{h,w}
+  =3^h2^{1+\sum_j(k_j+1)}
+  \le18\cdot8^R,
+  ```
+
+  and independent window matching factors through its cyclic
+  $(R+1)$-gram counts. At a full-first-return root, the preceding excursion
+  is $\mathsf A$, the first is $\mathsf B$, and
+
+  ```math
+  x_{\min}\equiv43\pmod{48}.
+  ```
+
+  Exhausting the proper-prefix cylinders against
+
+  ```math
+  2^{71}\le x_{\min}\le
+  \frac{319u+344}{1215(2^{\varepsilon_{n,u}}-1)}
+  ```
+
+  is an exact sub-recurrence incompatibility, distinct from full closure.
+  At the critical optimizer scale below $\vartheta_{\mathrm{pair}}$, any
+  excluding independent-window gate must have
+
+  ```math
+  R\ge\log_8(1/\varepsilon_{n,u})-O(1),
+  ```
+
+  hence $R=\Omega(\log u)$ along upper convergents; `AOP-R31` independently
+  forces $\tau_{\mathrm{tr}}=\Omega(\log u)$ on every actual survivor.
+
+- **Optimizer-restoration bootstrap and critical-window barrier
+  (AOP-R36).** — *Proved for the independent matching relaxation.* The
+  `AOP-R34` restoration condition applied at an integral full-return minimum
+  requires
+
+  ```math
+  x_{\min}\ge1944z^2,
+  \qquad
+  u\varepsilon_{n,u}<0.0005694251315726\ldots+o(1).
+  ```
+
+  At $X=\theta u/\varepsilon_{n,u}$ and
+  $M\varepsilon_{n,u}\to\mu$, the `AOP-R26` lower bound has critical value
+
+  ```math
+  \mu_{\mathrm{crit}}
+  =\frac{(\lambda_3+1)^2}
+  {324(\lambda_3-1)^2\log2}
+  =0.08695247949914\ldots.
+  ```
+
+  Moreover, raw-gap restoration is asymptotically incompatible with a
+  genuinely growing $M\asymp1/\varepsilon_{n,u}$ window. Matching
+  maximization does not transfer the actual orbit profile.
+
+- **Balanced ballot-prefix persistence (AOP-R37).** — *Proved for the
+  relaxed optimizer full-return prefix language, subject to content quotas.*
+  With
+
+  ```math
+  \rho=\frac{\log(4/3)}{\log(3/2)},
+  \qquad q_j=\lceil\rho j\rceil,
+  ```
+
+  the balanced proper prefix is root-minimal and has exact modulus
+
+  ```math
+  M_R^{\mathrm{bal}}=6\cdot4^R2^{\lceil\rho R\rceil}.
+  ```
+
+  Interval-length persistence forces every all-miss theorem on a broad
+  full-return family to use
+  $R=\Omega(\log(u/\varepsilon_{n,u}))$.
+
+- **Deep-tail mass and mechanical-defect coupling (AOP-R38).** — *Proved
+  globally for admissible profiles; the defect bridge assumes a full
+  coefficient first return.* For $S(B)=\sum_{j\ge3}B_j$,
+
+  ```math
+  E_X(B^\star)-E_X(B)\ge S(B)\delta_X,
+  \qquad
+  S(B)<12\Delta_u^{\mathrm{mech}}(w).
+  ```
+
+  Equality in the envelope bound is attained by
+  $B^{(S)}=(z,b-S,S,0,\ldots)$ exactly for
+  $0\le S\le\lfloor b/2\rfloor$. The exact return budget then gains the
+  subtraction $S(B)/12$.
+
+- **Relative matching stability on sharp depth faces (AOP-R39).** — *Proved
+  for the independent adjacent-cylinder relaxation on
+  $B^{(S)}$, $1\le S\le\lfloor b/2\rfloor$.* Every depth-$S$ skeleton can be
+  changed into an optimizer skeleton with
+
+  ```math
+  \operatorname{MatchCap}_X(\mathcal S^\star)
+  -\operatorname{MatchCap}_X(\mathcal S)
+  \ge S\left(\delta_X-\frac{320z}{X^2}\right).
+  ```
+
+  Thus optimizer max-capacity wins on these faces when
+  $X>(4320+o(1))z$. No actual root or recurrence is transported.
+
+- **Proper-first-hit delay-magnitude cone (AOP-R40).** — *Proved for every
+  coefficient-first-hit word.* If $D_{\max}=\max_jd_j$, then
+
+  ```math
+  \Delta_K^{\mathrm{mech}}(w)
+  >\frac{D_{\max}-1+2^{-D_{\max}}}{6},
+  \qquad
+  D_{\max}<6\Delta_K^{\mathrm{mech}}(w)+1.
+  ```
+
+  Substitution in the exact first-hit budget gives the corresponding
+  lift-dependent delay ceiling.
 
 ### 1.3 AB minimax
 

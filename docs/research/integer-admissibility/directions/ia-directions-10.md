@@ -217,11 +217,13 @@ contains the retained theorem boundary through `SZA-R22` and `SSR-R5`, the
 reviewed `SZA-E1`/`SSR-E1` finite boundaries, and request-neutral versions of
 the Direction 10 interfaces.
 
-The current `AOP-R1`--`AOP-R24` theorem layer, corrected finite matching
+The current `AOP-R1`--`AOP-R27` theorem layer, corrected finite matching
 boundary, and request-neutral Direction-03 interfaces are incorporated in
-[`State Packet 12.2`](../state-packets/ia-state-packet-12.2.md). Packet 12.1
-remains frozen as its pre-Direction-03 predecessor.
+[`State Packet 12.3`](../state-packets/ia-state-packet-12.3.md). Packet 12.2
+remains frozen at its handoff identity, and Packet 12.1 remains frozen as its
+pre-Direction-03 predecessor.
 
 Direction 10 remains the active IA epoch. AOP Direction 03 is its local
 Route-C/D3 refinement; it does not reprioritize IA-wide Routes A, B, or D.
-State Packet 12.2 is the current handoff; Packet 12.1 was not rewritten.
+State Packet 12.3 is the current corrected handoff; Packets 12.2 and 12.1
+were not rewritten.

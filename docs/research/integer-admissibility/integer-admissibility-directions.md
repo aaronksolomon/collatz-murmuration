@@ -42,15 +42,15 @@ and transfer-invariance scope repair before the 2026-08-11 theory pass. Its
 [`provenance companion`](./state-packets/ia-state-provenance-12.md) governs
 the exact frozen identity and use boundary.
 
-[`State Packet 12.2`](./state-packets/ia-state-packet-12.2.md) is the frozen
-minor-revision handoff currently in flight with an AOP theory prompt. It
-preserves Packet 12.1's theorem spine while adding
+[`State Packet 12.3`](./state-packets/ia-state-packet-12.3.md) is the current
+corrected task-neutral handoff. It preserves frozen Packet 12.2's theorem
+spine and
 `AOP-R19`--`AOP-R27`, the corrected matching boundary, and request-neutral
 Direction-03 interfaces. Its
-[`provenance companion`](./state-packets/ia-state-provenance-12.2.md)
-records the frozen identity, use boundary, exact delta, and canonical external
-sources. Packet 12.1 remains the frozen pre-Direction-03 predecessor; later
-state changes require a successor packet.
+[`provenance companion`](./state-packets/ia-state-provenance-12.3.md)
+records the correction boundary, canonical external sources, and validation.
+Packet 12.2 remains frozen at its recorded handoff identity, and Packet 12.1
+remains the frozen pre-Direction-03 predecessor.
 
 The current `AOP-R1`--`AOP-R27` layer is governed by the
 [`actual-orbit-packing results`](./actual-orbit-packing/actual-orbit-packing-results.md).
