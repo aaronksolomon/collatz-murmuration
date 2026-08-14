@@ -4,8 +4,8 @@ Date: 2026-08-12
 
 Last reviewed: 2026-08-13
 
-Status: active local direction under IA Direction 10 Route C and debt
-`IA-10/D3`; supersedes Direction 02; not a proof claim
+Status: frozen predecessor under IA Direction 10 Route C and debt
+`IA-10/D3`; superseded by Direction 04; not a proof claim
 
 Governing results:
 [`../actual-orbit-packing-results.md`](../actual-orbit-packing-results.md)
@@ -18,6 +18,9 @@ Latest claim and data audit:
 
 Predecessor:
 [`Direction 02`](./actual-orbit-packing-directions-02.md), frozen
+
+Successor:
+[`Direction 04`](./AOP-DIR-04.md), active
 
 Parent IA direction:
 [`IA Direction 10`](../../directions/ia-directions-10.md)
@@ -77,10 +80,10 @@ verified-basin, and ground-rung hypotheses are not broadened.
 
    ```math
    \operatorname{Lift}_K(w)
-   \le\Delta
+   \le e_{\mathrm{FH}}
    \le\mathcal B_{K;n,u}
    :=\mathcal M_K
-   \frac{2^{\varepsilon_{n,u}-s_{N,K}}-1}
+   \frac{2^{\varepsilon_{n,u}-\varepsilon_{N,K}}-1}
    {2^{\varepsilon_{n,u}}-1}.
    ```
 
@@ -99,7 +102,7 @@ verified-basin, and ground-rung hypotheses are not broadened.
    matching to transition counts; the audited rows have only $3$ and $5$
    optimizer matching classes.
 9. $[\mathrm P]$ `AOP-R26` bounds the loss from distinct assignment in
-   bounded cylinders by $M\delta^2/X^2$; at the declared critical scaling
+   bounded cylinders by $Mr_{\mathrm{def}}^2/x_\star^2$; at the declared critical scaling
    this is $O(M\varepsilon_{n,u}^2)$.
 10. $[\mathrm P]$ `AOP-R27` proves that every proper closest-row first hit
     has $K<u$ and classifies a proper $K=u$ hit as an exact all-even terminal
@@ -131,9 +134,10 @@ $[\mathrm N]$ Fixed-radius independent matching at a fixed linear lower
 threshold cannot be a uniform closest-row separator by `AOP-R19`; this does
 not assert survival at an unspecified actual $x_{\min}$.
 
-$[\mathrm P]$ At threshold $X$, `AOP-R26` bounds the independent distinctness
-loss by $M\delta^2/X^2$. Under
-$\delta=\Theta(u)$ and $X=\Theta(u/\varepsilon_{n,u})$, fixed bounded moduli
+$[\mathrm P]$ At threshold $x_\star$, `AOP-R26` bounds the independent distinctness
+loss by $Mr_{\mathrm{def}}^2/x_\star^2$. Under
+$r_{\mathrm{def}}=\Theta(u)$ and
+$x_\star=\Theta(u/\varepsilon_{n,u})$, fixed bounded moduli
 therefore alter the collision-free product only at second order.
 
 $[\mathrm N]$ Exact recurrence-constrained occupation is not a stronger
@@ -168,13 +172,13 @@ or classify a strictly smaller exceptional language. When $K<u$, the strict
 necessary upper bound in `AOP-R21.10` sharpens the exclusion target to
 $\operatorname{Lift}_K(w)\ge\mathcal B_{K;n,u}$. When `AOP-R17.2` applies,
 strengthen either target by replacing $\operatorname{Lift}_K(w)$ with
-$\operatorname{Lift}_{\mathrm{FH}}(\mathcal S,j)$.
+$\operatorname{Lift}_{\mathrm{FH}}(\mathcal S,i_{\mathrm{FH}})$.
 
 The terminal-even subbranch $K=u$ must be retained explicitly. By `AOP-R27`,
-if $r=n-\lceil u\lambda_3\rceil\ge1$, then
+if $\ell_{\mathrm{even}}=n-\lceil u\lambda_3\rceil\ge1$, then
 
 ```math
-\Delta=(2^r-1)x_{\min}.
+e_{\mathrm{FH}}=(2^{\ell_{\mathrm{even}}}-1)x_{\min}.
 ```
 
 Its complementary affine remainder is zero, so only the non-strict upper
@@ -245,7 +249,7 @@ The first unresolved case is three blocks. Use the prior AB gap-vector and
 mechanical-root formalism where possible; do not duplicate `AB-R4`--`AB-R8`.
 The exact projective and adjacent-swap laws in `AOP-R24` are available.
 The optimizer matching gate itself is already compressed by `AOP-R25` to the
-block-pair count $t$; detailed necklace enumeration adds no information to
+transition-block count $\tau_{\mathrm{tr}}$; detailed necklace enumeration adds no information to
 that gate.
 
 ### AOP-03/D5 — Growing Alternation Complexity
@@ -329,7 +333,7 @@ with bounded weighted-delay shells. It must not infer cycle completion from a
 small lift alone. A three-block computation, if needed, must test a symbolic
 formula or finite exception range rather than sample arbitrary block words.
 Any later matching computation must use the `AOP-R25` transition compression
-and a declared scale variable $X$; another random whole-cycle panel is not an
+and a declared threshold variable $x_\star$; another random whole-cycle panel is not an
 admissible substitute.
 
 ## 12. Scope And Novelty Firewall
@@ -354,7 +358,7 @@ admissible substitute.
 ## 13. Governance
 
 This is the only active numbered AOP direction epoch. Directions 01 and 02
-are frozen historical provenance. State Packet 12.2 is the current
-request-neutral handoff importing `AOP-R19`--`AOP-R24` and this direction's
-mathematical interfaces; Packet 12.1 remains its frozen pre-Direction-03
-predecessor.
+are frozen historical provenance. State Packet 12.3 is the current corrected
+request-neutral handoff importing `AOP-R19`--`AOP-R27` and this direction's
+mathematical interfaces; Packet 12.2 remains frozen at its handoff identity,
+and Packet 12.1 remains the frozen pre-Direction-03 predecessor.

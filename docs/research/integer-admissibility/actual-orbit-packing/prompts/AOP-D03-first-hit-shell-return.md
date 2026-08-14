@@ -11,7 +11,7 @@ coefficient-first-hit mechanical prefix and its preregistered adaptive delay
 shells. Every emitted word obeyed
 
 ```math
-i_j\le\lfloor(j-1)\lambda_3\rfloor,
+j_t\le\lfloor t\lambda_3\rfloor\quad(0\le t<K),
 \qquad
 N=\lceil K\lambda_3\rceil<n,
 \qquad
@@ -22,16 +22,20 @@ It computed exact $\rho(w)$, $D_K$, $\operatorname{Lift}_K(w)$,
 $\mathcal M_K$, mechanical defect, $\mathcal B_{K;n,u}$, and
 
 ```math
-R_{\mathrm{FH}}
+\operatorname{LiftRatio}_{\mathrm{FH}}
 =
 \frac{\operatorname{Lift}_K(w)}{\mathcal B_{K;n,u}}.
 ```
 
-The strict $K<u$ filter survives only when $R_{\mathrm{FH}}<1$. The $K=u$
+The strict $K<u$ filter survives only when
+$\operatorname{LiftRatio}_{\mathrm{FH}}<1$. The $K=u$
 terminal-even branch used the non-strict test and separately solved
 
 ```math
-(2^r-1)X\equiv\operatorname{Lift}_u(w)\pmod{D_u}.
+(2^{\ell_{\mathrm{even}}}-1)x_{\min}
+\equiv\operatorname{Lift}_u(w)\pmod{D_u},
+\qquad
+D_u:=2^{\lceil u\lambda_3\rceil}-3^u.
 ```
 
 No complementary-return completion was inferred.
@@ -55,18 +59,19 @@ The durable stream contains $34{,}813$ records:
 | Terminal-even $K=u$ branch | $280$ |
 
 Eight rows crossed the preregistered stage-2 trigger
-$R_{\mathrm{FH}}\le3$. No row crossed the stage-3 trigger
-$R_{\mathrm{FH}}\le5/4$.
+$\operatorname{LiftRatio}_{\mathrm{FH}}\le3$. No row crossed the stage-3
+trigger $\operatorname{LiftRatio}_{\mathrm{FH}}\le5/4$.
 
 There were zero strict-branch lift-filter survivors in discovery or
 validation and zero terminal-branch lift-filter survivors. All $280$
-terminal congruences were soluble; on the four elevated rows $r=1$, so the
-terminal multiplier is $2^r-1=1$ and this congruence alone gives no exclusion.
+terminal congruences were soluble; on the four elevated rows
+$\ell_{\mathrm{even}}=1$, so the terminal multiplier is
+$2^{\ell_{\mathrm{even}}}-1=1$ and this congruence alone gives no exclusion.
 
 The minimum strict ratio was
 
 ```math
-R_{\min}
+\operatorname{LiftRatio}_{\min}
 =
 2.51370828772988689959430436180500495757486169350641\ldots
 ```
@@ -74,9 +79,9 @@ R_{\min}
 on the validation row $(n,u)=(231,145)$ at $K=5$, with one delayed bit:
 
 ```math
-(i_1,\ldots,i_5)=(0,1,3,4,5),
+(j_0,\ldots,j_4)=(0,1,3,4,5),
 \qquad
-(d_1,\ldots,d_5)=(0,0,0,0,1),
+(d_0,\ldots,d_4)=(0,0,0,0,1),
 \qquad
 \operatorname{Lift}_5(w)=3.
 ```
@@ -115,4 +120,3 @@ Focused verification passed (`6 passed`), and Ruff passed.
 This outcome is restricted to the frozen rows and adaptive shells. It does
 not exclude arbitrary first-hit words, enforce a complementary positive
 return, resolve the full-first-return rows, or establish a completed orbit.
-

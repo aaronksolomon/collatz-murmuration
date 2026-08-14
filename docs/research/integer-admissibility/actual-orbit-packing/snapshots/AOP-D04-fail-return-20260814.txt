@@ -1,0 +1,1099 @@
+# Main conclusion
+
+The bootstrap calculation is correct, but it exposes only part of the problem. There are **two separate obstructions**:
+
+1. **Quantitative:** AOP-R34’s absolute matching-loss argument can restore the raw optimizer only in an ultra-close regime,
+   [
+   u\varepsilon<0.0005694252+o(1),
+   ]
+   which is not forced by any current theorem and is violated by all six tested records.
+
+2. **Logical:** even successful restoration of the **independent-matching maximizer** to (B^\star) would not force an actual orbit to have profile (B^\star). Excluding the actual (B^\star) root-window branch does not contradict the existence of a suboptimal-profile orbit.
+
+There is, however, a viable new theorem-level direction: combine the exact root-window cylinders with the fact that a root at the global minimum imposes an order-sensitive ballot condition on the (\mathsf A/\mathsf B) prefix. This gives a constructive persistence theorem and sharply changes the necessary radius.
+
+---
+
+## 1. The bootstrap calculation is exact
+
+Write (X=x_\star). From
+
+[
+\delta_X
+<
+\frac{2}{27X}+\frac{2}{27X^2}
+=============================
+
+\frac{2(X+1)}{27X^2}
+]
+
+and the restoration requirement
+
+[
+\delta_X>\frac{144z^2}{X^2},
+]
+
+one necessarily has
+
+[
+\frac{2(X+1)}{27}>144z^2,
+]
+
+hence
+
+[
+\boxed{X+1>1944z^2.}
+]
+
+For integral (X),
+
+[
+\boxed{X\ge1944z^2.}
+]
+
+Combining this with (x_{\min}\le U_{n,u}^{\rm ret}) gives the exact necessary row condition
+
+[
+\boxed{
+2^\varepsilon-1
+<
+\frac{319u+344}
+{1215(1944z^2-1)}.
+}
+]
+
+Since (2^\varepsilon-1>\varepsilon\log 2),
+
+[
+u\varepsilon
+<
+\frac{u(319u+344)}
+{1215(1944z^2-1)\log2}.
+]
+
+On closest rows, (z/u=\beta_3+o(1)), so
+
+[
+\boxed{
+u\varepsilon
+<
+\frac{319}
+{1215\cdot1944,\beta_3^2\log2}
++o(1)
+=====
+
+0.00056942513157\ldots+o(1).
+}
+]
+
+Thus the handoff’s calculation is correct.
+
+No retained theorem forces this regime. Full coefficient first return gives a one-sided record property, not this extremely small bound on (u\varepsilon). The six values
+
+[
+0.573,\ 0.178,\ 1.002,\ 1.567,\ 1.873,\ 1.921
+]
+
+already falsify its applicability to the first tested record band.
+
+### More fundamental: R34 does not condition the actual profile
+
+Suppose an actual completion has profile (B). Matching gives only
+
+[
+\log\Lambda
+\le
+\operatorname{MatchCap}_X(B).
+]
+
+If R34 shows that (B^\star) maximizes the matching relaxation, then
+
+[
+\operatorname{MatchCap}_X(B^\star)
+\ge
+\operatorname{MatchCap}_X(B)
+\ge
+\log\Lambda.
+]
+
+This produces a **counterfactual feasible matching** for (B^\star). It does not produce an actual (B^\star) orbit, a root cylinder, or recurrence. AOP-R16 explicitly warns that a feasible matching need not complete, and exact recurrence-constrained product occupation is equivalent to closure itself.  
+
+Therefore
+
+[
+\boxed{
+\text{“matching maximizer is }B^\star\text{”}
+\not\Longrightarrow
+\text{“an actual orbit has profile }B^\star\text{.”}
+}
+]
+
+Even in the ultra-close regime, exclusion of the actual (B^\star) root-window branch would not exclude a suboptimal-profile actual orbit.
+
+R34 remains useful for proving a **uniform capacity deficit**, but not for transferring a profile-specific arithmetic exclusion.
+
+---
+
+## 2. Sharp critical-scale comparison for AOP-R26
+
+Put
+
+[
+A:=\frac{\lambda_3+1}{9}
+=0.287218055635684\ldots,
+\qquad
+\beta:=\lambda_3-1.
+]
+
+At
+
+[
+X=\theta\frac{u}{\varepsilon},
+\qquad
+z\sim\beta u,
+\qquad
+M\varepsilon\to\mu,
+]
+
+the optimizer raw envelope satisfies
+
+[
+\frac{E_X(B^\star)}{\varepsilon}
+\longrightarrow
+\frac{A}{\theta}.
+]
+
+AOP-R26 gives
+
+[
+\boxed{
+\frac{\operatorname{MatchCap}_X(B^\star)}{\varepsilon}
+\ge
+\frac{A}{\theta}
+----------------
+
+\frac{\mu\beta^2}{\theta^2}
++o(1).
+}
+]
+
+The target is
+
+[
+\frac{\log\Lambda}{\varepsilon}=\log2.
+]
+
+Consequently AOP-R26 certifies survival precisely when
+
+[
+\frac{A}{\theta}
+----------------
+
+\frac{\mu\beta^2}{\theta^2}
+
+>
+
+\log2.
+]
+
+There is some admissible (\theta) only if
+
+[
+A^2-4\mu\beta^2\log2>0,
+]
+
+or
+
+[
+\boxed{
+\mu<\mu_{\mathrm{crit}}
+:=
+\frac{(\lambda_3+1)^2}
+{324,\beta_3^2\log2}
+====================
+
+0.08695247949914\ldots .
+}
+]
+
+When this holds, the certified interval is
+
+[
+\theta_-(\mu)<\theta<\theta_+(\mu),
+]
+
+where
+
+[
+\theta_\pm(\mu)
+===============
+
+\frac{
+A\pm\sqrt{A^2-4\mu\beta^2\log2}
+}{
+2\log2
+}.
+]
+
+At (\mu=0),
+
+[
+\theta_+(0)
+===========
+
+# \frac{\lambda_3+1}{9\log2}
+
+0.41436806451937\ldots,
+]
+
+the pair threshold.
+
+For the full-return root windows, (h=1), so
+
+[
+M\le6\cdot8^R.
+]
+
+If (8^R\sim\kappa/\varepsilon), then the AOP-R26 bound uses
+
+[
+\mu\le6\kappa.
+]
+
+It can remain first-order useful only if
+
+[
+\boxed{
+\kappa<\frac{\mu_{\mathrm{crit}}}{6}
+====================================
+
+0.0144920799165\ldots .
+}
+]
+
+At the first integer radius (R=\lceil\log_8(1/\varepsilon)\rceil),
+
+[
+1\le\varepsilon8^R<8,
+]
+
+so the uniform modulus bound has
+
+[
+6\le\mu<48,
+]
+
+far beyond (\mu_{\mathrm{crit}}). Thus AOP-R26 has already lost all first-order resolving power there. Its established loss law is exactly the one in the packet. 
+
+### Restoration and growing windows are asymptotically incompatible
+
+At the same scaling,
+
+[
+\delta_X
+\sim
+\frac{2\varepsilon}{27\theta u},
+]
+
+whereas
+
+[
+\frac{Mz^2}{X^2}
+\sim
+\frac{\mu\beta^2}{\theta^2}\varepsilon.
+]
+
+Their ratio is
+
+[
+\frac{\delta_X}{Mz^2/X^2}
+\sim
+\frac{2\theta}
+{27\mu\beta^2u}
+\longrightarrow0.
+]
+
+Hence
+
+[
+\boxed{
+M\asymp\frac1\varepsilon
+\quad\Longrightarrow\quad
+\delta_X>\frac{Mz^2}{X^2}
+\text{ is impossible for all sufficiently large }u.
+}
+]
+
+So the global raw-gap versus absolute matching-loss architecture cannot simultaneously restore the profile and operate at a genuinely growing window radius.
+
+---
+
+## 3. A root-minimum prefix-persistence theorem
+
+The stated lower radius
+
+[
+R\ge\log_8(1/\varepsilon)-O(1)
+]
+
+is not close to sufficient for window exclusion on a broad full-return family.
+
+Use the optimizer maps
+
+[
+\mathsf A(x)=\frac{3x+1}{4},
+\qquad
+\mathsf B(x)=\frac{9x+5}{8}.
+]
+
+In the coordinate
+
+[
+y=x+5,
+]
+
+they become
+
+[
+\boxed{
+\mathsf A_y(y)=\frac34y+\frac32,
+\qquad
+\mathsf B_y(y)=\frac98y.
+}
+]
+
+Define
+
+[
+\rho
+:=
+\frac{\log(4/3)}{\log(3/2)}
+===========================
+
+0.709511291351454\ldots .
+]
+
+For each (R), choose the upper mechanical (\mathsf A/\mathsf B) word (w_R) such that the number (q_j) of (\mathsf B)'s among its first (j) symbols is
+
+[
+q_j=\lceil\rho j\rceil.
+]
+
+It starts with (\mathsf B). The homogeneous multiplier of every prefix is
+
+[
+c_j
+===
+
+\left(\frac34\right)^{j-q_j}
+\left(\frac98\right)^{q_j}
+==========================
+
+\left(\frac34\right)^j
+\left(\frac32\right)^{q_j}.
+]
+
+Because (q_j\ge\rho j),
+
+[
+\log c_j
+\ge
+j\log(3/4)+\rho j\log(3/2)
+=0.
+]
+
+Thus (c_j\ge1). Since every additive contribution in the (y)-coordinate is nonnegative,
+
+[
+\boxed{y_j\ge c_jy_0\ge y_0}
+]
+
+for every prefix. This is therefore not merely an arithmetically legal optimizer prefix: its local minima never fall below the root.
+
+With predecessor (\mathsf A), its exact root-cylinder modulus is
+
+[
+\boxed{
+M_R^{\mathrm{bal}}
+==================
+
+6\cdot4^R,2^{\lceil\rho R\rceil}.
+}
+]
+
+Let
+
+[
+N_I
+:=
+\left\lfloor U_{n,u}^{\rm ret}\right\rfloor-2^{71}+1
+]
+
+be the number of integers in the declared interval. Every residue class modulo (M) intersects an interval containing at least (M) consecutive integers. Consequently,
+
+[
+\boxed{
+N_I\ge M_R^{\mathrm{bal}}
+\Longrightarrow
+\text{the balanced root-valid prefix cylinder survives}.
+}
+]
+
+Provided
+
+[
+\lceil\rho R\rceil\le b,
+\qquad
+R-\lceil\rho R\rceil+1\le a,
+]
+
+the prefix extends to a full optimizer content. For (R=O(\log(u/\varepsilon))), these inequalities hold asymptotically because (a,b=\Theta(u)); the imported logarithmic-form estimate makes (\log(1/\varepsilon)=O((\log u)^2)). 
+
+Define
+
+[
+B_0:=4\cdot2^\rho
+=================
+
+6.541000348743377\ldots .
+]
+
+Since
+
+[
+6B_0^R
+\le
+M_R^{\mathrm{bal}}
+<
+12B_0^R,
+]
+
+an all-miss theorem requires
+
+[
+\boxed{
+R
+\ge
+\frac{\log(U_{n,u}^{\rm ret}-2^{71})}
+{\log B_0}
+-O(1).
+}
+]
+
+When (U_{n,u}^{\rm ret}\asymp u/\varepsilon),
+
+[
+\boxed{
+R=\Omega!\left(\log\frac{u}{\varepsilon}\right),
+}
+]
+
+not merely (\Omega(\log(1/\varepsilon))).
+
+At
+
+[
+R=\log_8(1/\varepsilon)+O(1),
+]
+
+the balanced modulus is only
+
+[
+M_R^{\mathrm{bal}}
+==================
+
+O!\left(\varepsilon^{-\alpha}\right),
+\qquad
+\alpha
+======
+
+# \frac{\log B_0}{\log8}
+
+0.903170430450485\ldots,
+]
+
+whereas the interval width is of order (u/\varepsilon). Their ratio satisfies
+
+[
+\frac{U_{n,u}^{\rm ret}}
+{M_R^{\mathrm{bal}}}
+\asymp
+u,\varepsilon^{-(1-\alpha)}
+\longrightarrow\infty.
+]
+
+Therefore:
+
+[
+\boxed{
+R=\log_8(1/\varepsilon)+O(1)
+\text{ cannot exclude the optimizer full-return branch
+on a broad record family.}
+}
+]
+
+This is a deterministic survivor theorem, not an entropy heuristic.
+
+### Comparison with the six computed rows
+
+The quoted (u\varepsilon) values identify the following consecutive upper-record denominators. The column (R_{\rm pers}) is the first radius at which the balanced cylinder is no longer forced to hit solely by interval length.
+
+|                         (u) | (u\varepsilon) | (R_{\rm pers}) | reported exclusion |
+| --------------------------: | -------------: | -------------: | -----------------: |
+|      (72{,}057{,}431{,}991) | (0.5728950495) |           (25) |               (34) |
+|     (137{,}528{,}045{,}312) | (0.1783030376) |           (27) |               (36) |
+|     (890{,}638{,}885{,}193) | (1.0018446510) |           (28) |               (38) |
+| (1{,}643{,}749{,}725{,}074) | (1.5668820861) |           (29) |               (38) |
+| (2{,}396{,}860{,}564{,}955) | (1.8734153429) |           (29) |               (38) |
+| (3{,}149{,}971{,}404{,}836) | (1.9214444214) |           (29) |               (38) |
+
+Thus the finite exclusions occur roughly (9)–(10) radii beyond the deterministic root-valid persistence boundary. That is meaningful arithmetic avoidance; the computations are not explained away by this theorem.
+
+There is nevertheless one exact audit point. Over **all** optimizer prefixes beginning with (\mathsf B), without root-minimum pruning, the smallest modulus is attained by
+
+[
+\mathsf B\mathsf A^{R-1},
+\qquad
+M_{\min}=12\cdot4^R.
+]
+
+Using the exact six interval widths, the first possible miss radii are
+
+[
+34,\ 36,\ 38,\ 38,\ 39,\ 39.
+]
+
+The reported values are
+
+[
+34,\ 36,\ 38,\ 38,\ 38,\ 38.
+]
+
+Therefore Codex should verify whether its reported “radius (R)” corresponds to the (R) in AOP-R35 or whether it counts one fewer symbol. If the conventions coincide and every optimizer prefix was included, the final two exclusions at literal (R=38) would contradict elementary residue-class persistence. If root-invalid prefixes were pruned, the compute statement should say so.
+
+---
+
+## 4. A quantitative profile-depth theorem
+
+Set (f_X(0)=0) and define the discrete marginal gains
+
+[
+g_j:=f_X(j)-f_X(j-1).
+]
+
+Strict concavity gives
+
+[
+g_1>g_2>g_3>\cdots.
+]
+
+For a run-tail profile (B=(B_j)),
+
+[
+E_X(B)
+======
+
+\sum_{j\ge1}B_jg_j.
+]
+
+Put
+
+[
+b:=u-z,
+\qquad
+B^\star=(z,b,0,\ldots),
+]
+
+and define the deep-tail mass
+
+[
+\boxed{
+S(B):=\sum_{j\ge3}B_j.
+}
+]
+
+Since (\sum_jB_j=u=z+b),
+
+[
+(z-B_1)+(b-B_2)=S(B).
+]
+
+Therefore
+
+[
+\begin{aligned}
+E_X(B^\star)-E_X(B)
+&=
+(z-B_1)g_1+(b-B_2)g_2
+-\sum_{j\ge3}B_jg_j\
+&\ge
+S(B)(g_2-g_3).
+\end{aligned}
+]
+
+But
+
+[
+g_2-g_3
+=======
+
+# 2f_X(2)-f_X(1)-f_X(3)
+
+\delta_X.
+]
+
+Hence the global quantitative strengthening
+
+[
+\boxed{
+E_X(B^\star)-E_X(B)
+\ge
+S(B)\delta_X.
+}
+\tag{4.1}
+]
+
+The exact extremal depth-(S) profile is
+
+[
+\boxed{
+B^{(S)}
+=======
+
+(z,b-S,S,0,\ldots),
+}
+]
+
+with run multiplicities
+
+[
+m_1=a+S,\qquad
+m_2=b-2S,\qquad
+m_3=S,
+]
+
+and
+
+[
+E_X(B^\star)-E_X(B^{(S)})=S\delta_X.
+]
+
+Thus the runner-up is only (S=1) in an entire linear adversarial band.
+
+For an actual cycle with (x_{\min}\ge X),
+
+[
+\log\Lambda
+\le E_X(B),
+]
+
+so (4.1) gives the exact necessary depth bound
+
+[
+\boxed{
+S(B)
+\le
+\frac{E_X(B^\star)-\log\Lambda}{\delta_X}.
+}
+\tag{4.2}
+]
+
+This does not force (S=0). Even at the most favorable full-return scale allowed by the asymptotic mechanical bound, the raw slack permits a positive linear fraction of (u). This confirms that actual-profile conditioning cannot come from the raw optimizer alone. The packet already states that the raw optimizer solves the envelope problem but does not exclude all relevant rows. 
+
+---
+
+## 5. A direct bridge from profile depth to mechanical defect
+
+This is an orbit-level connection not present in the matching bootstrap.
+
+Let
+
+[
+m_j=\lfloor(j-1)\lambda_3\rfloor,
+\qquad
+i_j=m_j-d_j
+]
+
+be the mechanical and actual odd positions on a full coefficient first return. Put
+
+[
+e_j^{\rm mech}
+==============
+
+m_{j+1}-m_j-1\in{0,1}.
+]
+
+Because (2\lambda_3>3), the mechanical zero-gap sequence has no two consecutive zeros:
+
+[
+e_j^{\rm mech}=e_{j+1}^{\rm mech}=0
+\quad\text{is impossible}.
+]
+
+The actual zero gaps are
+
+[
+e_j
+===
+
+# i_{j+1}-i_j-1
+
+e_j^{\rm mech}+d_j-d_{j+1}.
+]
+
+If
+
+[
+e_j=e_{j+1}=0,
+]
+
+then
+
+[
+d_{j+2}
+=======
+
+d_j+e_j^{\rm mech}+e_{j+1}^{\rm mech}
+
+> 0.
+> ]
+
+Each excess unit beyond run length (2) is exactly one adjacent pair of zero gaps. The map
+
+[
+j\longmapsto j+2
+]
+
+is injective, so
+
+[
+\boxed{
+S(B)\le#{j:d_j>0}.
+}
+\tag{5.1}
+]
+
+Every delayed bit contributes strictly more than (1/12) to the mechanical defect. Therefore
+
+[
+\boxed{
+\Delta_u(w)
+
+>
+
+\frac{S(B)}{12}.
+}
+\tag{5.2}
+]
+
+On full return,
+
+[
+\Delta_u(w)+(2^\varepsilon-1)x_{\min}
+=====================================
+
+\mathcal M_u,
+]
+
+so
+
+[
+\boxed{
+x_{\min}
+<
+\frac{\mathcal M_u-S(B)/12}
+{2^\varepsilon-1}.
+}
+\tag{5.3}
+]
+
+This is a genuine profile-to-first-return coupling:
+
+> Every unit of deep run-tail mass consumes at least (1/12) of the exact coefficient-first-return budget.
+
+The constant is not strong enough by itself to force (S=0), but it is the correct kind of bridge. It links the nonoptimizer profile directly to the exact first-return arithmetic rather than to a counterfactual matching maximizer.
+
+---
+
+## 6. Relative matching stability on the sharp adversarial face
+
+Although matching stability cannot condition the actual orbit, the absolute (z^2/X^2) loss can be greatly improved on the exact profiles (B^{(S)}).
+
+Take any cyclic skeleton with profile (B^{(S)}). Relabel its (S) runs of length (3), together with any (S) of its (a+S) runs of length (1), as runs of length (2). The resulting cyclic word has the optimizer content.
+
+Changing one run label affects only its incoming and outgoing adjacent-cylinder items. Thus at most (4S) matching items change.
+
+Start from an optimal assignment for the (B^{(S)}) skeleton and retain every unchanged assignment. Each new optimizer item has modulus at most (144). Since at most (z-1) integers are occupied when it is inserted, it can be assigned an unused candidate below
+
+[
+X+144z.
+]
+
+The total weight of the new items is at most
+
+[
+4S\cdot\frac59=\frac{20S}{9}.
+]
+
+Using
+
+[
+\log\left(1+\frac cX\right)
+---------------------------
+
+\log\left(1+\frac c{X+H}\right)
+\le
+\frac{cH}{X^2},
+]
+
+one obtains
+
+[
+\boxed{
+\operatorname{MatchCap}_X(B^\star)
+----------------------------------
+
+\operatorname{MatchCap}_X(B^{(S)})
+\ge
+S\left(
+\delta_X-\frac{320z}{X^2}
+\right).
+}
+\tag{6.1}
+]
+
+Thus on the entire exact depth-(S) adversarial face,
+
+[
+\boxed{
+\delta_X>\frac{320z}{X^2}
+\Longrightarrow
+\operatorname{MatchCap}_X(B^\star)
+
+>
+
+\operatorname{MatchCap}_X(B^{(S)})
+\quad(S\ge1).
+}
+\tag{6.2}
+]
+
+This requires only
+
+[
+X>(4320+o(1))z,
+]
+
+rather than (X>(1944+o(1))z^2).
+
+This demonstrates that the (z^2) bootstrap barrier is largely caused by comparing the optimizer’s **absolute** packing loss with a nonoptimizer’s raw envelope. Coupling the two matchings cancels the common packing loss.
+
+Its limitation remains important: (6.1) is still a matching-level theorem. It does not transform an actual (B^{(S)}) root orbit into an actual (B^\star) root orbit. The natural missing theorem is therefore a **root-preserving local surgery**, not merely a sharper matching comparison.
+
+---
+
+## 7. Proper first-hit consequences
+
+### 7.1 A delay-magnitude cone
+
+The order condition (i_{j+1}>i_j) gives
+
+[
+d_{j+1}
+\le
+d_j+
+\bigl(m_{j+1}-m_j-1\bigr)
+\le d_j+1.
+]
+
+Suppose
+
+[
+D_{\max}:=\max_jd_j.
+]
+
+Tracing backward from a position attaining (D_{\max}), there must be delays at least
+
+[
+1,2,\ldots,D_{\max}
+]
+
+on preceding positions. Since (q_j>1/6),
+
+[
+\Delta_K
+
+>
+
+\frac16
+\sum_{r=1}^{D_{\max}}(1-2^{-r})
+===============================
+
+\frac{D_{\max}-1+2^{-D_{\max}}}{6}.
+]
+
+Hence
+
+[
+\boxed{
+D_{\max}<6\Delta_K+1.
+}
+\tag{7.1}
+]
+
+Using the exact first-hit budget,
+
+[
+\boxed{
+D_{\max}
+<
+6\left[
+\mathcal M_K
+-(2^{s_N}-1)x_{\min}
+-2^{s_N}L^+(w)
+\right]+1.
+}
+\tag{7.2}
+]
+
+This is a genuine delay-magnitude theorem, but it confirms the adversarial difficulty. At the first allowed denominator
+
+[
+K=72{,}057{,}431{,}991,
+\qquad
+s_N=7.9505338120\ldots\times10^{-12},
+]
+
+the rational upper bound on (\mathcal M_K), together with (x_{\min}\ge2^{71}), still leaves approximately
+
+[
+5.91\times10^9
+]
+
+units of possible defect. Formula (7.1) therefore allows delays of order
+
+[
+3.5\times10^{10}.
+]
+
+So the one- and two-delay shells are nowhere near exhaustive at the genuine first-hit frontier. Budget mechanics alone cannot reduce the language to bounded delays; an arithmetic correlation between the delay geometry and the lift is required.
+
+### 7.2 Terminal-even branch
+
+AOP-R27 gives
+
+[
+e_{\mathrm{FH}}
+===============
+
+(2^r-1)x_{\min}
+\ge x_{\min}.
+]
+
+The proper first-hit displacement bound gives
+
+[
+e_{\mathrm{FH}}
+<
+x_{\min}
+\left[
+\left(
+1+\frac{3u}{x_{\min}-5/2}
+\right)^{1/9}-1
+\right].
+]
+
+Therefore the bracket must exceed (1), which requires
+
+[
+1+\frac{3u}{x_{\min}-5/2}>2^9=512.
+]
+
+Hence
+
+[
+\boxed{
+u>
+\frac{511}{3}
+\left(x_{\min}-\frac52\right).
+}
+\tag{7.3}
+]
+
+Using (x_{\min}\ge2^{71}),
+
+[
+\boxed{
+u>
+4.021882121243981\times10^{23}.
+}
+\tag{7.4}
+]
+
+Thus the terminal-even branch is completely excluded below this scale. Above it, the equality branch remains essentially closure in another form; no short all-row contradiction appears. The relevant first-hit and terminal statements are those retained in AOP-R11–R12 and AOP-R27.  
+
+---
+
+# Overall viability assessment
+
+The AOP program remains mathematically productive, but the current optimizer-window architecture does not yet form a general exclusion route.
+
+The strongest current picture is:
+
+[
+\boxed{
+\begin{aligned}
+&\text{Absolute matching restoration:}
+&&\text{fails broadly and is logically insufficient;}\
+&\text{optimizer root windows:}
+&&\text{genuine arithmetic exclusions at }R\approx34\text{--}38;\
+&\text{uniform window radius:}
+&&R=\Theta(\log(1/\varepsilon))\text{ is too short;}\
+&\text{proper first hit:}
+&&\text{exact lattice, but an enormous delay language remains;}\
+&\text{best new bridge:}
+&&\text{profile depth}\to\text{mechanical defect}\to\text{return scale.}
+\end{aligned}
+}
+]
+
+The most natural next theorem is not another improvement to the (144z^2/X^2) constant. It is one of the following equivalent-strength advances:
+
+1. a **root-preserving profile surgery** that transfers any shallow nonoptimizer first-return candidate to an optimizer root candidate;
+2. a **profile-depth-uniform root-window theorem**, using (S(B)) and the defect bound (\Delta>S/12);
+3. an arithmetic theorem correlating proper-first-hit lift with the delay cone, rather than merely its Archimedean budget.
+
+## Targeted Codex checks
+
+1. Verify the radius convention against
+   [
+   M_{\min}=12\cdot4^R
+   \quad\text{and}\quad
+   M_R^{\mathrm{bal}}
+   =6\cdot4^R2^{\lceil\rho R\rceil}.
+   ]
+   This is a constant-time audit of the six existing rows.
+
+2. Replay the root-window search with exact root-minimum pruning. Track
+   [
+   y_{j+1}=
+   \begin{cases}
+   \frac34y_j+\frac32,&\mathsf A,[1mm]
+   \frac98y_j,&\mathsf B,
+   \end{cases}
+   ]
+   and report the exclusion radius relative to the balanced persistence radius. The existing excess is approximately (9)–(10).
+
+3. Extend only to the sharp adversarial profiles
+   [
+   B^{(S)}=(z,b-S,S),\qquad S=1,2,3,
+   ]
+   rather than another broad transition census. These are the exact raw-envelope maximizers at fixed profile depth.
+
+4. For proper first hits, do not widen the delay shell blindly. Test whether the least lift has any monotone lower relation to
+   [
+   \max d_j,\qquad
+   #{d_j>0},\qquad
+   \Delta_K,
+   ]
+   using small adversarial delay-cone domains. A quick counterexample would prevent a much larger unproductive search.

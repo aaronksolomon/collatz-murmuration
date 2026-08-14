@@ -10,6 +10,9 @@ Packet 12 and subsequent AOP compute handoffs.
 | [`aop-d1-d2-synthesis-theory-return-2026-08-12.txt`](./aop-d1-d2-synthesis-theory-return-2026-08-12.txt) | `4f2184813d84e4422f346f86739462fb47ab436eb347a77707475b2b1ba05dd6` | post-compute D1 optimizer, counterfactual matching, first-hit endpoint CRT gate, homogeneous excursion blocks, and revised program synthesis |
 | [`AOP-D02-return-20260812.txt`](./AOP-D02-return-20260812.txt) | `f2b32ddef6384bb7ae5376fb580b7a5fa980df0247abe6d74dd70687bc82099c` | adversarial matching return; optimizer bookkeeping correction, fixed-scale matching barrier, mechanical first-hit lift, and $\mathsf A/\mathsf B$ block program |
 | [`AOP-D03-return-20260813.txt`](./AOP-D03-return-20260813.txt) | `0b38b18cc80bb6f1fb63077803b48ce7a2b11f9d30cebfdd96e45cca091d46bd` | terminal-newline-normalized post-correction return; optimizer transition compression, scale-aware matching loss, terminal-even first-hit branch, and proposed follow-up computations |
+| [`AOP-D04-return-20260813.txt`](./AOP-D04-return-20260813.txt) | `ac546a5cde06ddd1a3f035cd3a4883be462ff96019f726d2a720d42e6efd8db9` | post-compute synthesis; exact first-hit lattice, basin-amplified denominator floor, optimizer quota matching, transition recurrence, and critical-scale assessment |
+| [`AOP-D04-criterion-repair-20260813.txt`](./AOP-D04-criterion-repair-20260813.txt) | `b9a76e3913a0fc9887e38453ab28bc5fb6a4459b4459848a9cf4b944d0b7d5b9` | scope correction for optimizer restoration: exact runner-up gap only on the maximal-run face $b_1^{\mathrm{tail}}=z$ |
+| [`AOP-D04-fail-return-20260814.txt`](./AOP-D04-fail-return-20260814.txt) | `3cac3331c1ac9c84fcd276cb3114f769114dd8e80a16aeeddd7f5f7919fd3d70` | fail-first assessment; optimizer-bootstrap barriers, balanced-prefix persistence, profile depth, mechanical defect, and first-hit delay cone |
 
 The snapshot is provenance, not theorem authority. Claim status is governed
 by the results file and proof audit.

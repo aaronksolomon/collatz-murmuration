@@ -505,3 +505,368 @@ This is a finite supporting probe outcome. It does not control larger delay
 languages, supply the complementary return, resolve the three record-row
 full-first-return branch, or promote an empirical result. The symbolic
 three-block task remains unexecuted, and no strategy reconciliation is made.
+
+## Entry 19 — 2026-08-13 — Post-compute theory return and Direction 04
+
+The return synthesizing the transition-scale and adaptive first-hit-shell
+computes is preserved byte-for-byte in
+[`snapshots/AOP-D04-return-20260813.txt`](./snapshots/AOP-D04-return-20260813.txt),
+SHA-256
+`ac546a5cde06ddd1a3f035cd3a4883be462ff96019f726d2a720d42e6efd8db9`.
+Its claim audit is
+[`AOP-D04-return-audit.md`](./AOP-D04-return-audit.md).
+
+Five symbolic families are promoted as `AOP-R28`--`AOP-R32`:
+
+1. the exact proper-first-hit solution lattice and its
+   defect/start/displacement budget;
+2. the verified-basin proper-first-hit denominator floor
+   $K\ge72{,}057{,}431{,}991$, with the rational comparisons reproduced by
+   directed MPFR intervals and a Farey-neighbor denominator argument;
+3. the exact nested-progression quota solution for optimizer pair matching;
+4. the actual-block recurrence floor, eventual exclusion of every fixed
+   transition count, and necessary $\Omega(\log u)$ optimizer transition
+   complexity; and
+5. the critical independent-matching threshold and the strictly smaller
+   leading full-first-return scale.
+
+The received notation is normalized to the established
+$\operatorname{Lift}_K(w)$, $\varepsilon_{N,K}$, $x_\star$,
+$x_{\min}$, and $\tau_{\mathrm{tr}}$, with new quantities typed locally as
+$x_{\max}^{\mathrm{FH}}$, $\Delta_K^{\mathrm{mech}}$,
+$\alpha_{\mathrm{blk}}$, $S_\tau^{\mathrm{blk}}$,
+$U_{n,u}^{\mathrm{prod}}$, and $\vartheta_{\mathrm{pair}}$.
+
+The reported finite-shell ratio champion was checked exactly:
+
+```math
+(D_5,\operatorname{Lift}_5,x_{\max}^{\mathrm{FH}})=(13,3,-37).
+```
+
+It is not a positive first-hit adversary. The exact optimizer closures on
+$(u,z)=(17,10)$ and $(29,17)$ follow by combining the prior matching
+thresholds with the new block recurrence bounds; they remain supporting
+finite evidence rather than theorem-certificate or empirical-result
+promotions. The proposed global optimizer-restoration criterion is not
+promoted because the return does not prove its claimed raw-envelope
+runner-up classification at the general scope.
+
+By explicit user reconciliation, Direction 04 is now the sole active local
+AOP epoch. Direction 03 is frozen. The fixed-transition debt is closed, the
+stronger proposed $\Omega(u/\log u)$ alternation target is replaced by the
+proved logarithmic floor, and pair matching is retained only as second-order
+preprocessing below a growing relational window. The P0 split remains exact
+proper-first-hit lattice exclusion versus primitive zero-displacement
+first return.
+
+No new probe was run and no empirical result was promoted. No IA direction,
+state packet, IA-wide priority, or root TODO was revised.
+
+## Entry 20 — 2026-08-13 — Optimizer-restoration scope correction
+
+The theory agent corrected the earlier global optimizer-restoration claim.
+The correction is preserved in
+[`snapshots/AOP-D04-criterion-repair-20260813.txt`](./snapshots/AOP-D04-criterion-repair-20260813.txt),
+SHA-256
+`b9a76e3913a0fc9887e38453ab28bc5fb6a4459b4459848a9cf4b944d0b7d5b9`.
+
+The safe domain is the maximal-run face
+$b_1^{\mathrm{tail}}=z$ with $b=u-z\ge2$. On this face profiles are
+partitions of $u$ into $z$ positive odd-run lengths. Strict discrete
+concavity of
+
+```math
+f_X(k)=\log\left(1+\frac{1-(2/3)^k}{X}\right)
+```
+
+makes $B^\star=(z,u-z,0,\ldots)$ the unique raw-envelope maximizer. Every
+reverse-balancing path begins with $(2,2)\mapsto(1,3)$, so
+
+```math
+\delta_X=2f_X(2)-f_X(1)-f_X(3)
+```
+
+is the exact runner-up gap on that face. Combining it with `AOP-R26` promotes
+the scoped restoration theorem `AOP-R33`:
+
+```math
+\delta_{x_\star}>\frac{144z^2}{x_\star^2}
+```
+
+keeps the independent-matching maximizer in $B^\star$ among profiles with
+$b_1^{\mathrm{tail}}=z$. The earlier global formulation is withdrawn; the
+comparison with $b_1^{\mathrm{tail}}<z$ remains open. Direction 04 is repaired
+locally without changing its main first-hit/full-return program or any IA
+direction, state packet, priority, or root TODO.
+
+## Entry 21 — 2026-08-13 — Direction-04 adversarial cascade completed
+
+Direction 04 §13 preregistered a three-gate fast-fail cascade. Gate A replayed
+the existing `34,813` first-hit records through the exact `AOP-R28` solution
+lattice without generating a word. Every budget identity and integrality
+check passed; all records had $x_{\max}^{\mathrm{FH}}\le-3$, and none had a
+nonnegative positive-$x$ or completion-compatible $q$ ceiling. This closes
+only the frozen bounded-delay shell and does not approach the
+$K\ge72{,}057{,}431{,}991$ proper-hit frontier.
+
+Gate B attacked the unproved cross-face portion of `AOP-04/D5` on all `7,644`
+coprime positive-determinant rows with $8\le u\le250$ and the four
+deduplicated declared scales, totaling `25,869` exact comparisons. The
+same-face $(2,2)\mapsto(1,3)$ runner-up remained closest in every case; every
+lower-face maximum occurred at rank $z-1$. The smallest cross-face/same-face
+gap ratio was $1.5000628391498815\ldots$ at
+$(u,z,X)=(200,117,11051)$. This is finite support for the analytic target
+$\gamma_X>\delta_X$, not a global criterion or promoted result.
+
+Gate C imposed one exact successor-cylinder condition on the preregistered
+`91` near-margin joint matrices at $(29,17,174)$. All were certified matching
+exclusions at radius two. That clean outcome triggered a separately frozen
+extension to the full `5,802`-matrix source domain; again all were certified
+radius-two exclusions, with no survivor or scan-cap case, so radii three and
+four were not run. The former unique independent-matching winner moved from
+margin $0.0063528125\ldots$ to $-0.0092739262\ldots$. The post-window hard
+case migrated to multiplicities $(10,4,2,0,1)$ with certified upper margin
+$-0.0060894809\ldots$.
+
+The factual return is
+[`prompts/AOP-D04-cascade-return.md`](./prompts/AOP-D04-cascade-return.md),
+with operational artifacts under
+`working_data/actual-orbit-packing/d04-cascade-01/`,
+`d04-window-full-01/`, and `d04-verify-01/`. Focused tests and lint passed.
+An independent all-record reconstruction checks the domain order, exact
+products, cylinders, assignments, margins, scan counts, and fingerprints; it
+completed all `66,575` declared record checks with zero failures.
+
+No theoretical or empirical result is promoted. The finite outcomes sharpen
+the next local theorem interfaces: compare
+$\gamma_X=2f_X(1)-f_X(2)$ with $\delta_X$ for `AOP-04/D5`, and obtain a
+row-family compression before extending the successful radius-two mechanism
+for `AOP-04/D4`. No IA direction, state packet, IA priority, root TODO, or
+manuscript file is changed.
+
+## Entry 22 — 2026-08-13 — Cross-face optimizer restoration proved
+
+The Gate-B pattern from Entry 21 admits a complete analytic proof. At fixed
+run count $r$, strict discrete concavity of $f_X$ gives the unique balanced
+partition. Splitting any part $k\ge2$ into $1+(k-1)$ increases the envelope by
+
+```math
+f_X(1)+f_X(k-1)-f_X(k)=d_1-d_k>0,
+```
+
+where $d_k=f_X(k)-f_X(k-1)$ strictly decreases. Therefore the best profile
+below the maximal-run face has rank exactly $z-1$.
+
+Writing $a=2z-u\ge1$ and $b=u-z\ge2$, that cross-face gap is
+
+```math
+\gamma_X:=2f_X(1)-f_X(2)
+```
+
+when $a\ge2$, and $\delta_X+\gamma_X$ when $a=1$. With
+$t=1/(27X)$,
+
+```math
+\frac{d}{dt}(2\gamma_X-3\delta_X)
+=\frac{150t+5130t^2}
+{(1+9t)(1+15t)(1+19t)}>0,
+```
+
+and the continuous extension vanishes at $t=0$. Hence
+$\gamma_X>\tfrac32\delta_X>\delta_X$. Every cross-face profile is therefore
+farther from $B^\star$ than the `AOP-R33` same-face move
+$(2,2)\mapsto(1,3)$.
+
+This promotes `AOP-R34`: the global raw-envelope runner-up gap over every
+admissible profile with $b_1^{\mathrm{tail}}\le z$ is exactly $\delta_X$, and
+the sufficient criterion
+
+```math
+\delta_{x_\star}>\frac{144z^2}{x_\star^2}
+```
+
+restores $B^\star$ against independent matching over the full profile
+domain. Exact symbolic coefficient checks and exhaustive representatives of
+both $a\ge2$ and $a=1$ boundary cases pass in
+`tools/verify_aop_dir04.py` and `tests/test_verify_aop_dir04.py` (`8 passed`).
+The finite Gate-B data motivated the proof but is not a dependency.
+
+The result is added to the AOP results file and theory result index. No local
+direction epoch, IA direction, state packet, priority, TODO, README, or
+manuscript file is reconciled in this entry.
+
+## Entry 23 — 2026-08-13 — Exact D4 root-window incompatibility proved
+
+The tractable `AOP-04/D4` branch now has an exact ordered-window theorem. For
+an optimizer word $w=(k_0,\ldots,k_{R-1})\in\{1,2\}^R$, backward excursion
+lifting gives one root class
+
+```math
+x\equiv r_{h,w}\pmod{M_{h,w}},
+\qquad
+M_{h,w}=3^h2^{1+\sum_j(k_j+1)}\le18\cdot8^R,
+```
+
+where $h$ is the preceding odd-run length. The independent radius-$R$
+matching instance therefore factors through cyclic $(R+1)$-gram counts.
+
+On an optimizer full coefficient first return rooted at $x_{\min}$, the first
+excursion must be $\mathsf B$: an initial $\mathsf A$ already has positive
+coefficient discrepancy. The preceding excursion must be $\mathsf A$:
+$\mathsf B(y)>y$ contradicts global minimality. Thus
+
+```math
+x_{\min}\equiv43\pmod{48}.
+```
+
+Every proper root prefix has
+$2^{L_j(w)}<3^{K_j(w)}$. Combining its exact cylinder with AOP-S2 and the
+AOP-R21.6/R32.5 ceiling yields the new sub-recurrence incompatibility
+
+```math
+\forall w\in\mathcal P_R(a,b),\quad
+(r_{1,w}+M_{1,w}\mathbb Z)
+\cap
+\left[
+2^{71},
+\frac{319u+344}{1215(2^{\varepsilon_{n,u}}-1)}
+\right]
+=\varnothing.
+```
+
+If this holds for any $R<z$, no optimizer full coefficient first return
+exists on the row. The test uses neither the endpoint equation nor `AOP-R20`
+closure. At the critical scale below $\vartheta_{\mathrm{pair}}$,
+`AOP-R26` and `AOP-R32` show that an excluding independent-window gate needs
+
+```math
+R\ge\log_8(1/\varepsilon_{n,u})-O(1),
+```
+
+while `AOP-R31` separately forces
+$\tau_{\mathrm{tr}}=\Omega(\log u)$. Along upper convergents the radius floor
+is $\frac13\log_2u-O(1)$; Laurent keeps the required radius $o(z)$. This is
+promoted as `AOP-R35` and indexed.
+
+The preregistered breadth program applied the exact incompatibility to six
+successive positive record rows beginning at the verified-basin frontier.
+Their first empty radii were $34,36,38,38,38,38$. All six excluded; the
+largest frontier was `471,372`, below the fixed `500,000` cap. A detached
+replay reconstructed `5,212,387` frontier states, all counts, directed upper
+bounds, terminal emptiness, and exact-cylinder samples with zero mismatch.
+The factual return is
+[`prompts/AOP-D04-root-window-return.md`](./prompts/AOP-D04-root-window-return.md),
+and the operational summary is
+`working_data/actual-orbit-packing/d04-root-window-summary.md`.
+
+The finite exclusions are supporting evidence only. `AOP-R35` does not prove
+uniform interval emptiness on later rows, exclude nonoptimizer profiles, or
+resolve the proper-first-hit branch. No IA direction, state packet, IA
+priority, root TODO, README, or manuscript file is changed. The local
+Direction-04 epoch is left unreconciled pending an explicit strategy
+checkpoint.
+
+## Entry 24 — 2026-08-14 — Fail-first theory return, count audit, and promotion
+
+The return to the compact Direction-04 fail-first handoff is preserved
+byte-for-byte in
+[`snapshots/AOP-D04-fail-return-20260814.txt`](./snapshots/AOP-D04-fail-return-20260814.txt),
+SHA-256
+`3cac3331c1ac9c84fcd276cb3114f769114dd8e80a16aeeddd7f5f7919fd3d70`.
+The corrected claim disposition is recorded in
+[`AOP-D04-fail-audit.md`](./AOP-D04-fail-audit.md).
+
+The apparent root-window counting conflict is resolved. The earlier probe's
+radius is literal word length and its language is exactly the proper
+coefficient-ballot language of `AOP-R35.8`. The unrestricted least-modulus
+word $\mathsf B\mathsf A^{R-1}$ fails that predicate at radius two. Exact
+reconstruction therefore reproduces both sets of first-possible-miss radii,
+
+```math
+R_{\mathrm{bal}}=(25,27,28,29,29,29),
+\qquad
+R_{\mathrm{unrestricted}}=(34,36,38,38,39,39),
+```
+
+without contradicting the ballot-pruned exclusions
+$(34,36,38,38,38,38)$. There is no off-by-one or stored data error.
+
+Five analytic families are promoted as `AOP-R36`--`AOP-R40`:
+
+1. the $X\ge1944z^2$ optimizer-restoration bootstrap, its ultra-close row
+   condition, the sharp `AOP-R26` critical modulus scale, and the
+   incompatibility of absolute-gap restoration with genuinely growing
+   windows;
+2. a constructive balanced coefficient-ballot prefix whose exact cylinder
+   persists by interval length and raises the broad-family all-miss floor to
+   $\Omega(\log(u/\varepsilon))$;
+3. the global deep-tail gap $S(B)\delta_X$ and the orbit-level bridge
+   $S(B)<12\Delta_u^{\mathrm{mech}}(w)$;
+4. a relative matching comparison on the sharp profiles $B^{(S)}$ that
+   replaces the quadratic restoration scale by a linear one; and
+5. the exact proper-first-hit delay-magnitude cone.
+
+Two returned formulations are narrowed during promotion. The equality
+profile $B^{(S)}=(z,b-S,S,0,\ldots)$ is valid only for
+$0\le S\le\lfloor b/2\rfloor$. Relative matching is proved by constructing
+one optimizer skeleton from each depth-$S$ skeleton, so its aggregate
+conclusion compares profile maxima; it does not bound every optimizer
+skeleton. The terminal-even floor
+$u>\frac{511}{3}(x_{\min}-\frac52)$ is valid but duplicates the existing
+`AOP-R12`/`AOP-R27` interface and is not assigned a new result code.
+
+The return's central logical warning is retained: restoring $B^\star$ as the
+independent-matching maximizer does not force an actual orbit to have that
+profile. The newly proved depth-to-defect bridge is an actual-profile
+coupling, but its constant does not close the branch.
+
+The proposed next theory targets are root-preserving local surgery, a
+profile-depth-uniform root-window theorem, and lift-delay correlation. They
+remain recommendations in this ledger only. No local AOP direction epoch,
+IA direction, state packet, IA priority, root TODO, README, or manuscript
+file is reconciled.
+
+## Entry 25 — 2026-08-14 — Fail-first compute sequence 02
+
+The user authorized the returned compute checks in the order lift-delay
+falsification, exact root-minimum replay, then the sharp profiles
+$B^{(S)}=(z,b-S,S)$ for $S=1,2,3$. The preregistered sequence and its adaptive
+continuation are recorded in Direction 04 §§15.1--15.6. The factual return is
+[`prompts/AOP-D04-fastfail-return.md`](./prompts/AOP-D04-fastfail-return.md).
+
+The least-lift monotonicity route fails at the first controlled comparison.
+At fixed $(K,D_K)=(3,5)$, the mechanical prefix has
+
+```math
+(\max d,\#\operatorname{supp}d,\Delta,\operatorname{Lift})=(0,0,0,4),
+```
+
+while its one-delay adversary has $(1,1,4/27,2)$. Thus each proposed delay
+metric increases, but the least lift decreases. This finite witness rejects
+simple coordinatewise or single-metric nondecreasing lift laws; it does not
+reject an order-sensitive arithmetic correlation.
+
+The exact root-minimum replay pruned no coefficient-ballot optimizer prefix
+and reproduced the six exclusion radii $34,36,38,38,38,38$. At the excursion
+boundaries in this alphabet the ballot condition already carries the tested
+root order, so this extra pruning layer has no independent compute value.
+
+Sharp profile depth exposes the hard band rapidly. The smallest $S=1$ row
+still excludes at radius $38$, four radii after its optimizer branch, but the
+second through fifth intervals hit the `5,000,001` state cap at radius $26$.
+The sixth was stopped during radius $24$ after the repeated caps. On the
+smallest interval, $S=2$ and $S=3$ reach the same cap already at radii $21$
+and $19$. Zero root-minimum prunes occur throughout.
+
+The first detached shell left its Python child running after the screen was
+closed. Its exact PIDs were identified and terminated after all material rows
+through the fifth $S=1$ interval had streamed; no output was deleted. The
+adaptive continuation then completed normally. Exact replay verification,
+focused tests, artifact hashes, and lint checks pass.
+
+No computation is promoted to the empirical- or theoretical-result stack.
+The durable limitation is operational: further uncompressed breadth
+enumeration of $B^{(S)}$ is closed by the measured state-growth band. A later
+compute must first compress the prefix language or add a stronger arithmetic
+prune. No IA direction, state packet, IA priority, root TODO, README, or
+manuscript file is changed.

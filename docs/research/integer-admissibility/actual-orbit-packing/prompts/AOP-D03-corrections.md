@@ -41,10 +41,10 @@ Status: informational correction only
 - Fixed-scale scope:
 
   ```math
-  x_\star=cu,quad c\ge6,quad
-  \varepsilon_j\to0
+  x_\star=cu,\qquad c\ge6,\qquad
+  \varepsilon_\nu\to0
   \Longrightarrow
-  \liminf_j\log G_j
+  \liminf_\nu\log G_\nu
   \ge\frac{\lambda_3-1}{3(c+144(\lambda_3-1))}>0.
   ```
 
@@ -60,7 +60,7 @@ Status: informational correction only
   \le
   \mathcal B_{K;n,u}
   :=\mathcal M_K
-  \frac{2^{\varepsilon_{n,u}-s_{N,K}}-1}
+  \frac{2^{\varepsilon_{n,u}-\varepsilon_{N,K}}-1}
   {2^{\varepsilon_{n,u}}-1},
   ```
 
@@ -92,7 +92,7 @@ Status: informational correction only
   ```
 
   ```math
-  \sigma\mapsto s_{N,K}:=N-K\lambda_3,
+  \sigma\mapsto\varepsilon_{N,K}:=N-K\lambda_3,
   \qquad
   A_K\mapsto\mathcal M_K,
   \qquad

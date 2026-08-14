@@ -1,0 +1,1195 @@
+## Main assessment
+
+The two computes sharpen the AOP edge, but they do **not** point toward a uniform pair-cylinder packing theorem. They point toward a more specific structure:
+
+1. The first-hit lift can be upgraded from an inequality test to an exact Diophantine parameterization of every possible starting state and displacement.
+2. The (\mathsf A/\mathsf B) optimizer language admits a genuine recurrence theorem: bounded transition count forces an exponentially large minimum, so every fixed transition count is eventually excluded.
+3. At the critical scale (X\asymp u/\varepsilon), pair-cylinder effects are only second order. The leading optimizer threshold is universal across transition classes.
+4. The hardest surviving regime is therefore high-transition, near-mechanical, and relational: approximately logarithmically many transition blocks and a growing cylinder radius.
+
+The established AOP layer already supplies the exact product, adjacent cylinders, matching relaxation, coefficient-first-hit envelope, transition compression, and second-order matching-loss estimate.    The following are the strongest additional deductions I obtain.
+
+---
+
+# 1. Exact first-hit solution lattice
+
+Let (w) be a proper coefficient-first-hit word with (K) odd steps and length
+
+[
+N=\lceil K\lambda_3\rceil,
+\qquad
+D_K=2^N-3^K>0,
+\qquad
+s_N=N-K\lambda_3.
+]
+
+Write
+
+[
+T_w(x)=\frac{3^Kx+\rho(w)}{2^N}.
+]
+
+If the endpoint is (x+e), then one has the exact equation
+
+[
+\boxed{\rho(w)=D_Kx+2^Ne.}
+\tag{1.1}
+]
+
+This elementary identity contains more information than the inequality
+(\operatorname{Lift}_K(w)\le e).
+
+Let (L^+(w)\in{1,\ldots,D_K}) be the least positive representative of
+
+[
+3^{-K}\rho(w)\pmod{D_K};
+]
+
+when the residue is zero, take (L^+=D_K). Since (2^N\equiv3^K\pmod{D_K}), every positive displacement satisfies
+
+[
+e\equiv L^+(w)\pmod{D_K}.
+]
+
+Define
+
+[
+\boxed{
+X_{\max}(w):=
+\frac{\rho(w)-2^NL^+(w)}{D_K}\in\mathbb Z.
+}
+\tag{1.2}
+]
+
+Then all positive-integer solutions of (T_w(x)=x+e) are exactly
+
+[
+\boxed{
+\begin{aligned}
+e_q&=L^+(w)+qD_K,\
+x_q&=X_{\max}(w)-q2^N,
+\end{aligned}
+\qquad
+q=0,1,\ldots,
+\left\lfloor\frac{X_{\max}(w)-1}{2^N}\right\rfloor .
+}
+\tag{1.3}
+]
+
+Consequently:
+
+[
+\boxed{X_{\max}(w)\le0
+\Longrightarrow
+w\text{ cannot be a positive paradoxical prefix at all}.}
+\tag{1.4}
+]
+
+And if the complementary-return upper bound is
+(\mathcal B_{K;n,u}), then the allowable parameters satisfy
+
+[
+\boxed{
+0\le q\le
+\left\lfloor
+\frac{\mathcal B_{K;n,u}-L^+(w)}{D_K}
+\right\rfloor .
+}
+\tag{1.5}
+]
+
+Thus the completion problem is not merely “lift below an upper bound.” It is a finite, usually singleton, list of exact candidate pairs ((x_q,e_q)).
+
+## The reported minimum-ratio adversary is not a positive adversary
+
+For the reported champion
+
+[
+K=5,\qquad
+(i_1,\ldots,i_5)=(0,1,3,4,5),
+\qquad
+L^+=3,
+]
+
+one has
+
+[
+\rho(w)
+=======
+
+3^4+2\cdot3^3+8\cdot3^2+16\cdot3+32
+=287,
+]
+
+and
+
+[
+D_5=2^8-3^5=13.
+]
+
+Therefore
+
+[
+X_{\max}(w)
+===========
+
+\frac{287-256\cdot3}{13}
+=-37.
+]
+
+So this word has **no positive starting state whatsoever** for which it ends above its start. Its ratio
+
+[
+R_{\mathrm{FH}}=2.5137\ldots
+]
+
+is the smallest ratio in the finite shell, but it is not the closest object to an actual orbit segment.
+
+This changes the preferred adversarial score:
+
+[
+\boxed{
+\text{primary score: }X_{\max}(w);
+\qquad
+\text{secondary score: }\operatorname{Lift}/\mathcal B.
+}
+]
+
+A replay of the existing (34{,}813) records with (X_{\max}) requires no new enumeration.
+
+---
+
+# 2. Exact first-hit budget identity
+
+Put
+
+[
+\Delta_K(w)
+:=
+\mathcal M_K-\frac{\rho(w)}{3^K}
+================================
+
+\sum_{j=1}^Kq_j(1-2^{-d_j}),
+]
+
+the mechanical defect already established in `AOP-R21`.  Dividing (1.1) by (3^K) gives
+
+[
+\boxed{
+\Delta_K(w)
++
+(2^{s_N}-1)x
++
+2^{s_N}e
+========
+
+\mathcal M_K.
+}
+\tag{2.1}
+]
+
+This is an exact conservation law with three nonnegative expenditures:
+
+* mechanical-delay defect;
+* the cost of beginning at scale (x);
+* the positive endpoint displacement.
+
+For a prefix beginning at (x\ge X), it implies
+
+[
+\boxed{
+\Delta_K(w)
++
+(2^{s_N}-1)X
++
+2^{s_N}L^+(w)
+\le
+\mathcal M_K.
+}
+\tag{2.2}
+]
+
+Since every delayed bit contributes strictly more than (1/12) to
+(\Delta_K), one obtains
+
+[
+\boxed{
+#{j:d_j>0}
+<
+12\left[
+\mathcal M_K
+-(2^{s_N}-1)X
+-2^{s_N}L^+(w)
+\right].
+}
+\tag{2.3}
+]
+
+This supplies the missing theorem behind adaptive shells:
+
+> At a declared starting scale (X), the budget can force every possible first-hit word into a finite delay-support shell.
+
+It does **not** automatically make the current one- and two-delay probe exhaustive, because one must also bound the allowed delay magnitudes. But it provides an exact criterion for when a shell becomes exhaustive rather than merely sampled.
+
+---
+
+# 3. A basin-amplified Diophantine floor for proper first hits
+
+Taking (e\ge1) and (\Delta_K\ge0) in (2.1) gives
+
+[
+\mathcal M_K
+\ge
+(2^{s_N}-1)(X+1)+1.
+]
+
+Hence
+
+[
+2^{s_N}-1
+\le
+\frac{\mathcal M_K-1}{X+1}.
+]
+
+Using
+
+[
+\mathcal M_K\le\frac{319K+344}{1215},
+]
+
+one obtains
+
+[
+\boxed{
+0<
+\frac NK-\lambda_3
+==================
+
+\frac{s_N}{K}
+<
+\frac{319}
+{1215\log2},
+\frac1{X+1}.
+}
+\tag{3.1}
+]
+
+For the verified basin (X=2^{71}), this becomes
+
+[
+\boxed{
+0<
+\frac NK-\lambda_3
+<
+1.6042027331645931\times10^{-22}.
+}
+\tag{3.2}
+]
+
+The use of (2^{71}) is the same verified-basin input retained in the packet. 
+
+A short one-sided continued-fraction check gives the following frontier. The previous best upper approximation is
+
+[
+\frac{10,439,860,591}{6,586,818,670}
+------------------------------------
+
+# \lambda_3
+
+2.217243775808802\ldots\times10^{-21},
+]
+
+which is too large by a factor of approximately (13.8). The next better upper semiconvergent is
+
+[
+\frac{114,208,327,604}{72,057,431,991}
+--------------------------------------
+
+# \lambda_3
+
+1.103360693320835\ldots\times10^{-22}.
+]
+
+Therefore I obtain the certificate-ready consequence
+
+[
+\boxed{
+K\ge72,057,431,991
+}
+\tag{3.3}
+]
+
+for every proper coefficient first hit in a hypothetical nontrivial positive cycle.
+
+The algebraic reduction is proved above. Before promotion as `[CAP]`, Codex should reproduce the two displayed approximation inequalities with directed logarithmic intervals. The margins are ample.
+
+This materially changes the interpretation of the adaptive-shell compute:
+
+* its (K=5) champion is useful as calibration;
+* an actual-cycle proper first hit cannot occur at anything remotely like that scale;
+* the true proper-first-hit problem begins at exceptionally accurate one-sided approximants with tens of billions of odd steps.
+
+There is also an adversarial caution. At the first nonexcluded semiconvergent (K=72{,}057{,}431{,}991), the coarse budget still leaves a quantity of order (K) for mechanical defect. Thus the basin bound alone does **not** force a bounded number of delayed bits. A uniform bounded-shell theorem is therefore not supported.
+
+---
+
+# 4. Exact solution of optimizer-profile pair matching
+
+For the optimizer alphabet
+
+[
+\mathsf A=(1,1),
+\qquad
+\mathsf B=(2,1),
+]
+
+put
+
+[
+a=2z-u,\qquad b=u-z.
+]
+
+The existing transition classification gives
+
+[
+N_{\mathsf{AA}}=a-t,\quad
+N_{\mathsf{AB}}=N_{\mathsf{BA}}=t,\quad
+N_{\mathsf{BB}}=b-t.
+]
+
+The adjacent-cylinder formula simplifies to the following exact table:
+
+[
+\begin{array}{c|c|c|c}
+\text{transition}&\text{cylinder}&\text{weight}&\text{count}\ \hline
+\mathsf{AA}&1\pmod{24}&1/3&a-t\
+\mathsf{BA}&49\pmod{72}&1/3&t\
+\mathsf{AB}&43\pmod{48}&5/9&t\
+\mathsf{BB}&139\pmod{144}&5/9&b-t.
+\end{array}
+\tag{4.1}
+]
+
+These progressions satisfy
+
+[
+49+72\mathbb Z\subset1+24\mathbb Z,
+\qquad
+139+144\mathbb Z\subset43+48\mathbb Z,
+\tag{4.2}
+]
+
+while the two broad families are disjoint.
+
+Therefore the optimizer matching problem splits exactly into two independent quota problems:
+
+* select (a) points from (1+24\mathbb Z), with at least (t) points in (49+72\mathbb Z);
+* select (b) points from (43+48\mathbb Z), with at least (b-t) points in (139+144\mathbb Z).
+
+All selected points in each quota problem have the same weight. The optimizer is consequently explicit:
+
+1. take the first (m) broad-progression points above (X);
+2. if they satisfy the narrow quota, stop;
+3. otherwise insert successive required narrow points and delete the largest selected broad-only points.
+
+Thus no general matching solver or cyclic-order enumeration is needed for the optimizer profile. The reported equality of all skeletons having the same (t) is a direct consequence of this quota structure, not merely a computational collapse.
+
+---
+
+# 5. Actual recurrence forces transition complexity
+
+The optimizer maps are
+
+[
+\mathsf A(x)=\frac{3x+1}{4},
+\qquad
+\mathsf B(x)=\frac{9x+5}{8},
+]
+
+as established in `AOP-R23`–`AOP-R24`.  They have exact homogeneous block laws
+
+[
+\boxed{
+\mathsf A^h(x)-1
+================
+
+\left(\frac34\right)^h(x-1),
+}
+\tag{5.1}
+]
+
+[
+\boxed{
+\mathsf B^h(x)+5
+================
+
+\left(\frac98\right)^h(x+5).
+}
+\tag{5.2}
+]
+
+For an actual integral block,
+
+[
+4^h\mid x-1
+\quad\text{for }\mathsf A^h,
+\qquad
+8^h\mid x+5
+\quad\text{for }\mathsf B^h.
+\tag{5.3}
+]
+
+Suppose a cyclic optimizer word has (t) (\mathsf A)-blocks and (t) (\mathsf B)-blocks. Write
+
+[
+\mathsf B^{b_0}\mathsf A^{a_0}
+\mathsf B^{b_1}\mathsf A^{a_1}
+\cdots
+\mathsf B^{b_{t-1}}\mathsf A^{a_{t-1}},
+]
+
+with
+
+[
+\sum_i a_i=a,\qquad \sum_i b_i=b.
+]
+
+Let (m_i) be the state at the beginning of the (i)-th (\mathsf B)-block. These are exactly the minima of the block-level orbit. Root at
+
+[
+m_0=x_{\min}.
+]
+
+Set
+
+[
+\alpha:=\log_8 9
+================
+
+1.056641667147438\ldots,
+\qquad
+S_t:=1+\alpha+\cdots+\alpha^{t-1}
+=================================
+
+\frac{\alpha^t-1}{\alpha-1}.
+]
+
+From (8^{b_i}\mid m_i+5),
+
+[
+b_i\le\log_8(m_i+5).
+]
+
+Moreover,
+
+[
+m_{i+1}+5
+\le
+\mathsf B^{b_i}(m_i)+5
+\le
+(m_i+5)^\alpha.
+]
+
+Hence
+
+[
+m_i+5\le(x_{\min}+5)^{\alpha^i}.
+]
+
+The endpoint of an (\mathsf A^{a_i})-block is congruent to (1\pmod{3^{a_i}}), so the same argument gives
+
+[
+a_i\le\log_3(m_{i+1}+5).
+]
+
+Summing yields the exact recurrence bound
+
+[
+\boxed{
+a\le S_t\log_3(x_{\min}+5),
+\qquad
+b\le S_t\log_8(x_{\min}+5).
+}
+\tag{5.4}
+]
+
+Equivalently,
+
+[
+\boxed{
+x_{\min}+5
+\ge
+\max\left{
+3^{a/S_t},
+8^{b/S_t}
+\right}.
+}
+\tag{5.5}
+]
+
+This is not an independent-cylinder statement. It uses actual recurrence and integrality across whole homogeneous blocks.
+
+## Product upper bound
+
+The exact excursion product gives
+
+[
+\varepsilon_{n,u}\log2
+======================
+
+\sum_{\mathsf A}
+\log\left(1+\frac1{3x_i}\right)
++
+\sum_{\mathsf B}
+\log\left(1+\frac5{9x_i}\right).
+]
+
+Since every (x_i\ge x_{\min}),
+
+[
+\varepsilon_{n,u}\log2
+\le
+\frac{a/3+5b/9}{x_{\min}}
+=========================
+
+\frac{z+2u}{9x_{\min}}.
+]
+
+Therefore
+
+[
+\boxed{
+x_{\min}
+\le
+U_{n,u}
+:=
+\frac{z+2u}
+{9\varepsilon_{n,u}\log2}.
+}
+\tag{5.6}
+]
+
+Combining (5.5) and (5.6) gives an explicit transition-count floor:
+
+[
+\boxed{
+S_t
+\ge
+\frac{
+\max{a\log3,b\log8}
+}{
+\log(U_{n,u}+5)
+}.
+}
+\tag{5.7}
+]
+
+Thus
+
+[
+\boxed{
+t
+\ge
+\left\lceil
+\frac{
+\log!\left(
+1+(\alpha-1)
+\frac{\max{a\log3,b\log8}}
+{\log(U_{n,u}+5)}
+\right)
+}{
+\log\alpha
+}
+\right\rceil .
+}
+\tag{5.8}
+]
+
+---
+
+# 6. Fixed-transition optimizer words are eventually excluded
+
+For every positive row,
+
+[
+a+b=z>(\lambda_3-1)u,
+]
+
+so
+
+[
+\max{a\log3,b\log8}
+\ge
+\frac{\lambda_3-1}{2}u\log3.
+]
+
+For fixed (t), equation (5.5) therefore gives
+
+[
+x_{\min}\ge \exp(c_tu)-5
+]
+
+for some (c_t>0). Equation (5.6) then gives
+
+[
+\varepsilon_{n,u}\log2
+\le
+\exp[-\Omega_t(u)].
+]
+
+But the imported two-logarithm estimate gives
+
+[
+n\log2-u\log3
+=============
+
+\varepsilon_{n,u}\log2
+\ge
+\exp[-O((\log u)^2)].
+]
+
+The packet already uses this estimate for the two-block theorem.  Exponential decay in (u) is eventually incompatible with subexponential decay in (\log u). Therefore:
+
+[
+\boxed{
+\text{For every fixed }t,
+\text{ all sufficiently large cyclic }
+\mathsf A/\mathsf B
+\text{ optimizer words with }t
+\text{ transition blocks are excluded.}
+}
+\tag{6.1}
+]
+
+This strictly extends the current two-block result, which is the case (t=1).
+
+More quantitatively, the same argument gives
+
+[
+\boxed{
+t
+\ge
+\frac{
+\log u-2\log\log u-O(1)
+}{
+\log(\log_8 9)
+}
+=
+
+\Omega(\log u).
+}
+\tag{6.2}
+]
+
+It does not reach the previously contemplated
+(\Omega(u/\log u)) alternation floor. But it proves that bounded transition count is not the hard edge.
+
+---
+
+# 7. Exact synthesis on the two transition-compute rows
+
+Using (5.5)–(5.8):
+
+[
+\begin{array}{c|c|c|c|c}
+(u,z)&(a,b)&U_{n,u}&\text{forced }t&
+\text{block lower bound}\ \hline
+(17,10)&(3,7)&126.7702\ldots&t\ge3&
+x_{\min}>93.228\
+(29,17)&(5,12)&333.1476\ldots&t\ge4&
+\begin{cases}
+t=4:\ x_{\min}>303.775,\
+t=5:\ x_{\min}>81.177.
+\end{cases}
+\end{array}
+\tag{7.1}
+]
+
+Now insert the reported matching thresholds.
+
+## Row ((17,10))
+
+Only (t=3) remains possible from actual block recurrence, but
+
+[
+X_{\mathrm{crit}}(3)=43.
+]
+
+Actual recurrence requires (x_{\min}>93), while pair matching already fails above (43). Therefore:
+
+[
+\boxed{
+\text{Every optimizer-profile }
+\mathsf A/\mathsf B
+\text{ skeleton on }(17,10)
+\text{ is excluded.}
+}
+\tag{7.2}
+]
+
+## Row ((29,17))
+
+The (t=4) block lower bound exceeds the common matching threshold:
+
+[
+303.775\ldots>139.
+]
+
+Thus (t=4) is excluded. The only remaining class is the maximally alternating class
+
+[
+t=5,
+]
+
+with the temporary band
+
+[
+82\le x_{\min}\le139.
+\tag{7.3}
+]
+
+This last band falls to one radius-two congruence.
+
+Because (a=t=5), every (\mathsf A)-block has length one. The global minimum is therefore at an (\mathsf{AB}) transition:
+
+[
+x\equiv43\pmod{48}.
+]
+
+Write (x=43+48k). After the (\mathsf B)-excursion,
+
+[
+y=\mathsf B(x)=49+54k.
+]
+
+For the next symbol to be (\mathsf A), the transition must be (\mathsf{BA}), requiring
+
+[
+y\equiv49\pmod{72},
+]
+
+which gives
+
+[
+k\equiv0\pmod4,
+\qquad
+\boxed{x\equiv43\pmod{192}}.
+\tag{7.4}
+]
+
+For the next symbol to be (\mathsf B), the transition must be (\mathsf{BB}), requiring
+
+[
+y\equiv139\pmod{144},
+]
+
+which gives
+
+[
+k\equiv7\pmod8,
+\qquad
+\boxed{x\equiv379\pmod{384}}.
+\tag{7.5}
+]
+
+Above the block lower bound (x>81.177), the smallest possibilities are therefore
+
+[
+x=235
+\quad\text{or}\quad
+x=379,
+]
+
+both exceeding (X_{\mathrm{crit}}=139). Hence:
+
+[
+\boxed{
+\text{Every optimizer-profile }
+\mathsf A/\mathsf B
+\text{ skeleton on }(29,17)
+\text{ is excluded.}
+}
+\tag{7.6}
+]
+
+This does **not** exclude the (77)-profile joint domain. It closes the optimizer profile only. The joint winner
+((17,8,3,1)) remains an independent-matching survivor.
+
+---
+
+# 8. Critical-scale asymptotics
+
+The compute introduced
+
+[
+\Theta=\frac{\varepsilon X}{u}.
+]
+
+This is the natural normalization. Set
+
+[
+X=\theta\frac{u}{\varepsilon}.
+]
+
+For any optimizer (\mathsf A/\mathsf B) skeleton, the raw envelope is
+
+[
+E_X
+===
+
+a\log\left(1+\frac1{3X}\right)
++
+b\log\left(1+\frac5{9X}\right).
+]
+
+Using (a=2z-u) and (b=u-z),
+
+[
+E_X
+===
+
+\frac{z+2u}{9X}
++
+O\left(\frac{u}{X^2}\right).
+]
+
+The bounded-cylinder matching loss is (O(\varepsilon^2)) by `AOP-R26`, while the main term is (O(\varepsilon)). Thus, uniformly over all transition counts (t),
+
+[
+\boxed{
+\frac{
+\operatorname{MatchCap}_X(\mathcal S)
+}{
+\varepsilon
+}
+=
+
+\frac{2+z/u}{9\theta}
++
+O(\varepsilon).
+}
+\tag{8.1}
+]
+
+Along closest rows (z/u\to\lambda_3-1), the critical normalized scale is therefore
+
+[
+\boxed{
+\theta_{\mathrm{pair}}
+======================
+
+# \frac{\lambda_3+1}{9\log2}
+
+0.4143680645193717\ldots .
+}
+\tag{8.2}
+]
+
+Consequently:
+
+[
+\theta<\theta_{\mathrm{pair}}
+\Longrightarrow
+\text{every optimizer transition class eventually survives},
+]
+
+[
+\theta>\theta_{\mathrm{pair}}
+\Longrightarrow
+\text{every optimizer transition class is eventually excluded}.
+]
+
+Transition count (t) affects only the second-order term. This explains why the finite (X_{\mathrm{crit}}) values can collapse or nearly collapse across several (t)-classes.
+
+The observed normalized thresholds
+
+[
+0.0818,\quad0.1407,\quad0.1506,\quad0.1730
+]
+
+are therefore far below the limiting first-order value (0.41437). They should not be extrapolated as asymptotic constants.
+
+---
+
+# 9. First-return scale versus pair-packing scale
+
+On a full coefficient first return,
+
+[
+N=n,\qquad K=u,\qquad e=0.
+]
+
+The budget identity becomes
+
+[
+\Delta_u(w)+(2^\varepsilon-1)x_{\min}
+=====================================
+
+\mathcal M_u.
+]
+
+Hence
+
+[
+x_{\min}
+\le
+\frac{\mathcal M_u}{2^\varepsilon-1}.
+]
+
+Using
+
+[
+\frac{\mathcal M_u}{u}
+\longrightarrow
+\frac1{6\log2},
+]
+
+one gets
+
+[
+\boxed{
+\limsup
+\frac{\varepsilon x_{\min}}u
+\le
+\theta_{\mathrm{FH}}
+:=
+\frac1{6(\log2)^2}
+==================
+
+0.3468948301676014\ldots .
+}
+\tag{9.1}
+]
+
+But
+
+[
+\theta_{\mathrm{FH}}
+<
+\theta_{\mathrm{pair}}.
+]
+
+Therefore the entire leading-order full-first-return scale lies inside the pair-matching survivor region:
+
+[
+\boxed{
+\text{coefficient-first-return scale}
++
+\text{pair-cylinder matching}
+\text{ cannot exclude the optimizer language at first order.}
+}
+\tag{9.2}
+]
+
+This is an important nonviability statement. Any successful completion must use one of:
+
+* a second-order arithmetic effect;
+* a growing relational cylinder;
+* actual block recurrence;
+* a non-optimizer profile theorem;
+* or a direct zero-displacement exclusion.
+
+It cannot come from refining the leading pair-packing constant.
+
+---
+
+# 10. Why the nonoptimizer profile wins at (X=174)
+
+Let
+
+[
+f_X(k)
+======
+
+\log\left(1+\frac{1-(2/3)^k}{X}\right).
+]
+
+The nearest raw-envelope competitor to the balanced
+({1,2})-profile replaces two runs of length (2) by lengths (1) and (3). Its exact envelope gap is
+
+[
+\begin{aligned}
+\delta_X
+&=
+2f_X(2)-f_X(1)-f_X(3)\
+&=
+\log
+\frac{(X+5/9)^2}
+{(X+1/3)(X+19/27)}\
+&\sim
+\frac{2}{27X}.
+\end{aligned}
+\tag{10.1}
+]
+
+At critical scale (X=\theta u/\varepsilon),
+
+[
+\delta_X
+\asymp
+\frac{\varepsilon}{u},
+]
+
+whereas bounded-cylinder phase and distinctness effects are
+
+[
+O(M\varepsilon^2).
+]
+
+Their ratio is controlled by
+
+[
+M u\varepsilon.
+]
+
+Thus there are three regimes:
+
+[
+\begin{array}{c|c}
+u\varepsilon\to0&
+\text{raw optimizer profile is stable}\
+u\varepsilon=\Theta(1)&
+\text{profile gap and cylinder phase compete}\
+u\varepsilon\to\infty&
+\text{nearby nonoptimizer migration is not ruled out}.
+\end{array}
+\tag{10.2}
+]
+
+For the two rows,
+
+[
+17\varepsilon_{27,17}
+=====================
+
+0.945837\ldots,
+]
+
+[
+29\varepsilon_{46,29}
+=====================
+
+1.046537\ldots.
+]
+
+They lie almost exactly in the crossover regime. The unique joint winner
+
+[
+B=(17,8,3,1)
+]
+
+should therefore be interpreted as a **second-order phase optimizer**, not as evidence that the first-order run-tail theorem has selected the wrong asymptotic profile. Its very small lead over the next directed upper margin,
+
+[
+8.3493\times10^{-5},
+]
+
+is consistent with this interpretation.
+
+A sufficient optimizer-restoration criterion follows directly from `AOP-R26`:
+
+[
+\boxed{
+\delta_X>\frac{144z^2}{X^2}
+\Longrightarrow
+\text{the global matching maximizer lies in the }
+\mathsf A/\mathsf B
+\text{ profile}.
+}
+\tag{10.3}
+]
+
+Asymptotically this begins near
+
+[
+X\approx1944z^2.
+]
+
+The scale (X=174=6u) is nowhere near that ultra-close regime.
+
+---
+
+# 11. Revised hardest survivor band
+
+The strongest adversarial picture is now:
+
+### Proper first hit
+
+A proper first hit must:
+
+* have (K\ge72{,}057{,}431{,}991);
+* correspond to an extraordinarily accurate upper approximation to (\lambda_3);
+* satisfy the exact first-hit budget;
+* and survive the exact solution lattice, not just the lift ratio.
+
+But at the first admissible Diophantine frontier, the budget may still allow a linear number of delayed bits. The finite one- and two-delay shells therefore do not approximate the full worst-case language.
+
+### Full coefficient first return
+
+Record rows route to the zero-displacement branch. Pair matching survives throughout the leading full-return scale, so this branch requires a genuinely relational or arithmetic theorem.
+
+### Optimizer-profile recurrence
+
+Every fixed transition count is eventually excluded. More generally,
+
+[
+t=\Omega(\log u)
+]
+
+is necessary. The hard optimizer words therefore have many short alternating blocks, precisely the words least affected by homogeneous-block congruences.
+
+### General transition profiles
+
+At (u\varepsilon=\Theta(1)), nearby nonoptimizer profiles can exploit cylinder phases at the same order as the raw profile gap. The ((17,8,3,1)) winner is a representative of this crossover band.
+
+This places the true AOP edge at:
+
+[
+\boxed{
+\text{high transition complexity}
++
+\text{growing relational radius}
++
+\text{near-critical scale}
++
+\text{first-hit arithmetic}.
+}
+]
+
+That is considerably narrower than “all actual-orbit packing,” but it is not yet closure.
+
+---
+
+# 12. Most useful small checks
+
+The next round should remain targeted.
+
+1. **Replay the first-hit stream without generating new words.** Add
+
+   [
+   X_{\max}(w),\qquad
+   q_{\max}=
+   \left\lfloor
+   \frac{\mathcal B-L^+}{D_K}
+   \right\rfloor,
+   \qquad
+   \Delta+(2^s-1)X+2^sL^+.
+   ]
+
+   Report how many records have (X_{\max}>0), how many have (X_{\max}>2^{71}), and whether any have (q_{\max}\ge1).
+
+2. **Certify the continued-fraction floor.** This needs only directed evaluations of the two displayed one-sided approximations and standard best-upper-approximation bookkeeping.
+
+3. **Promote the optimizer quota formula and block-growth theorem.** Both are analytic and should require only symbolic/unit-test verification.
+
+4. **Verify the two finite optimizer closures.** In particular, check the radius-two identities
+
+   [
+   \mathsf{ABA}:x\equiv43\pmod{192},
+   \qquad
+   \mathsf{ABB}:x\equiv379\pmod{384}.
+   ]
+
+5. **Apply radius two only to the unique joint winner and the narrow near-margin set.** A new broad matrix census is not indicated. The useful question is whether triple-cylinder consistency immediately destroys the phase advantage of the ((17,8,3,1)) matrix.
+
+The strategic shift is away from additional pair-transition enumeration and bounded-delay widening. The analytic target is now a scale-aware growing-window theorem on the high-transition survivor language. The current open AOP interface remains proper-lift exclusion or primitive zero-displacement exclusion, exactly as stated in the packet. 

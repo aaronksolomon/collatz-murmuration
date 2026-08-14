@@ -6,25 +6,35 @@ Status: completed finite probe outcome; supporting evidence only
 
 ## Compute statement
 
-The round implemented items 7.1--7.3 of the 2026-08-13 AOP theory return:
+The round implemented items 7.1--7.3 of the 2026-08-13 AOP theory return. For
+an optimizer class with transition-block count $\tau_{\mathrm{tr}}$, let
+$\mathcal S_{a,b,\tau_{\mathrm{tr}}}$ denote any skeleton in that class; by
+`AOP-R25`, its matching capacity is class-invariant. The critical threshold
+was
 
 ```math
-X_{\mathrm{crit}}(t)
+x_{\mathrm{crit}}(\tau_{\mathrm{tr}})
 =
-\max\{X\in\mathbb Z_{\ge1}:\mathfrak H_{a,b,t}(X)\ge\Lambda_{n,u}\},
-\qquad
-\Theta_t=\frac{\varepsilon_{n,u}X_{\mathrm{crit}}(t)}u,
+\max\left\{
+x_\star\in\mathbb Z_{\ge1}:
+\operatorname{MatchCap}_{x_\star}(\mathcal S_{a,b,\tau_{\mathrm{tr}}})
+\ge\log\Lambda_{n,u}
+\right\}.
 ```
 
-and, at $(u,z,X)=(29,17,174)$, the finite optimization over all nonnegative
+The reported normalized scale is
+$\varepsilon_{n,u}x_{\mathrm{crit}}(\tau_{\mathrm{tr}})/u$. At
+$(u,z,x_\star)=(29,17,174)$, the round also optimized over all nonnegative
 balanced connected transition matrices satisfying
 
 ```math
-\sum_km_k=17,
+\sum_km_k^{\mathrm{run}}=17,
 \qquad
-\sum_k km_k=29,
+\sum_k km_k^{\mathrm{run}}=29,
 \qquad
-\sum_pN_{pq}=\sum_qN_{pq}=m_p.
+\sum_kN_{k\ell}=m_\ell^{\mathrm{run}},
+\qquad
+\sum_\ell N_{k\ell}=m_k^{\mathrm{run}}.
 ```
 
 All selected assignments were checked by exact rational products. Failures
@@ -35,9 +45,9 @@ certificates. No assignment interval was unresolved.
 
 The optimizer domain contained $3$ transition classes at $(17,10)$ and $5$
 at $(29,17)$. The adjacent-cylinder input and matching functional collapsed
-exactly by $t$.
+exactly by $\tau_{\mathrm{tr}}$.
 
-| $(u,z)$ | $t$ | $X_{\mathrm{crit}}$ | $\Theta_t$ |
+| $(u,z)$ | $\tau_{\mathrm{tr}}$ | $x_{\mathrm{crit}}$ | $\varepsilon_{n,u}x_{\mathrm{crit}}/u$ |
 |---:|---:|---:|---:|
 | $(17,10)$ | $1$ | $25$ | $0.08181983491227193424476169541$ |
 | $(17,10)$ | $2$ | $43$ | $0.1407301160491077269009901161$ |
@@ -48,18 +58,19 @@ exactly by $t$.
 | $(29,17)$ | $4$ | $139$ | $0.1729710204489459503440798947$ |
 | $(29,17)$ | $5$ | $139$ | $0.1729710204489459503440798947$ |
 
-Each recorded $X_{\mathrm{crit}}$ had a nonnegative exact feasible margin,
-and each $X_{\mathrm{crit}}+1$ had a negative directed upper margin.
+Each recorded $x_{\mathrm{crit}}$ had a nonnegative exact feasible margin,
+and each $x_{\mathrm{crit}}+1$ had a negative directed upper margin.
 
 The joint domain comprised $77$ multiplicity profiles and $5{,}802$
-balanced connected transition matrices. At $X=174$, $2{,}534$ matrices had
+balanced connected transition matrices. At $x_\star=174$, $2{,}534$ matrices had
 an exact feasible matching survivor, $3{,}268$ were certified exclusions,
 and $0$ were unresolved.
 
-The unique certified maximizing matrix had
+The unique certified maximizing matrix had odd-run multiplicities
 
 ```math
-(m_1,m_2,m_3,m_4)=(9,5,2,1),
+(m_1^{\mathrm{run}},m_2^{\mathrm{run}},
+m_3^{\mathrm{run}},m_4^{\mathrm{run}})=(9,5,2,1),
 ```
 
 equivalently run-tail profile $(17,8,3,1)$, with
@@ -90,8 +101,7 @@ $0.000083493133220575118199853096$.
 - Focused verification: `4 passed`; Ruff passed.
 
 This is an independent adjacent-cylinder matching calculation at two finite
-rows and one declared joint scale. It applies no complementary-return filter,
+rows and one declared joint threshold. It applies no complementary-return filter,
 does not enumerate first-hit shells, does not establish cycle completion, and
 does not extrapolate the critical thresholds or joint optimizer beyond the
 declared domains.
-
