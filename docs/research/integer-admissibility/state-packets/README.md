@@ -9,11 +9,12 @@ Packet 09 v4 established the target structure. Packet 10 governed the
 now immutable. Packet 11 is the frozen baseline used in the subsequent SZA
 theory round. Packet 12 is the frozen accepted handoff used for the first
 post-SZA/post-SSR theory return. Packet 12.1 is the frozen pre-Direction-03
-minor revision. Packet 12.2 is frozen and in flight with an AOP theory prompt:
-it adds `AOP-R19`--`AOP-R27`,
+minor revision. Packet 12.2 is the frozen artifact used for an AOP handoff.
+Packet 12.3 is its corrected current successor: it retains `AOP-R19`--`AOP-R27`,
 corrects the matching-panel status and scope, introduces a current-research
 layer surface, and refreshes the actual-orbit completion and
-closed-route boundaries. Any later state update requires a successor packet.
+closed-route boundaries while repairing AOP notation and imported-statement
+consistency. Packet 12.2 remains byte-identical to its recorded handoff identity.
 The packet line compresses
 the exact theorem state
 through `SZA-R22` and `SSR-R5`, retains the reviewed `SZA-E1` and `SSR-E1`
@@ -192,6 +193,8 @@ a compact task prompt without editing the reusable packet body.
 
 | File | Role |
 |---|---|
+| [`ia-state-packet-12.3.md`](./ia-state-packet-12.3.md) | Current corrected task-neutral successor to frozen Packet 12.2, with canonical AOP notation and audited imports through `AOP-R27`. |
+| [`ia-state-provenance-12.3.md`](./ia-state-provenance-12.3.md) | Packet 12.3 base identity, correction boundary, source audit, and validation record. |
 | [`ia-state-packet-12.2.md`](./ia-state-packet-12.2.md) | Frozen in-flight AOP handoff through `AOP-R27`, with optimizer transition compression, scale-aware matching loss, terminal-even first-hit classification, and Direction-03 completion interfaces. |
 | [`ia-state-provenance-12.2.md`](./ia-state-provenance-12.2.md) | Packet 12.2 frozen identity, use boundary, delta, canonical sources, routing reconciliation, and validation record. |
 | [`ia-state-packet-12.1.md`](./ia-state-packet-12.1.md) | Frozen pre-Direction-03 minor revision through `AOP-R18`. |
