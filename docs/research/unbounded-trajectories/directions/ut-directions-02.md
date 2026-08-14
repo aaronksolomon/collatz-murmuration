@@ -4,7 +4,10 @@ Date: 2026-08-02
 
 Last reconciled: 2026-08-03
 
-Status: active working direction; not a proof claim
+Status: frozen working direction; superseded 2026-08-12; not a proof claim
+
+Superseded by:
+[Direction 03](./ut-directions-03.md)
 
 Supersedes:
 [`ut-directions-01.md`](./ut-directions-01.md)

@@ -2,6 +2,8 @@
 
 Date: 2026-08-02
 
+Last updated: 2026-08-12
+
 Status: active standalone theorem-facing results file; no exclusion of all
 unbounded Collatz trajectories is claimed
 
@@ -14,7 +16,7 @@ external imports are mapped in [`sources.md`](./sources.md), and chronological
 development is preserved in
 [`unbounded-trajectories-work-02.md`](./unbounded-trajectories-work-02.md).
 
-Namespace: canonical exact result codes are `UT-R1`--`UT-R30`. The former
+Namespace: canonical exact result codes are `UT-R1`--`UT-R31`. The former
 codes `U-R1`--`U-R5` remain legacy aliases for the namespace-migrated July
 results. Historical computation codes are retained in the empirical-results
 file as `UT-C1`--`UT-C5`, with `U-C1`--`U-C5` as legacy aliases.
@@ -3759,6 +3761,61 @@ $\varepsilon>\log_2 3$, and first-sheet ground lock all use $C\mid S_c$;
 nonzero term in (UT-R30.5) can absorb the residue and may not be discarded.
 $\square$
 
+### UT-R31 — Cross-Scale Suffix-Minimum Rescue Funnel
+
+**Status: Proved.**
+
+**Bound Result.** Assume a least unbounded trajectory is in the
+first-positive-denominator branch at every suffix minimum $m_j$. Extend the
+first positive-denominator binary prefix from $m_j$ only through the end of
+its containing positive Syracuse block, and write the resulting $k_j$-block
+segment as
+
+```math
+r_{j,0}=m_j,r_{j,1},\ldots,r_{j,k_j},
+```
+
+and let $\Delta_j$, $\mathcal E_j$, and $N_j$ be the UT-R10 bare deficit,
+correction sum, and total binary length.  Then, for every $j$,
+
+```math
+0<\Delta_j<\mathcal E_j
+<\frac{k_j}{m_j\ln2}.
+\tag{UT-R31.1}
+```
+
+```math
+N_j^{-13.3}
+\le\Delta_j\ln2
+<\frac{k_j}{m_j},
+\qquad
+m_j<k_jN_j^{13.3}.
+\tag{UT-R31.2}
+```
+
+Consequently,
+
+```math
+0<\frac{\Delta_j}{k_j}
+<\frac1{m_j\ln2}
+\longrightarrow0.
+\tag{UT-R31.3}
+```
+
+**Proof.** The first crossing has binary deficit
+$t-u_t\log_2 3>0$. Completing its current even run to the next odd state adds
+only zero steps, so the completed-block deficit $\Delta_j$ remains positive.
+By UT-R6, $m_j$ is the strict minimum of every later state, so
+$r_{j,i}\ge m_j$ and $r_{j,k_j}>m_j$. Apply UT-R10.2--UT-R10.5. The strict
+endpoint rise gives $\Delta_j<\mathcal E_j$, while the local correction
+bounds sum to $\mathcal E_j<k_j/(m_j\ln2)$. UT-R10.6 gives (UT-R31.2). Divide
+(UT-R31.1) by $k_j$ and use $m_j\to\infty$ from UT-R6 to obtain
+(UT-R31.3). $\square$
+
+**Discussion.** This is an asymptotic funnel, not a boundedness theorem. It
+does not control the growth of $k_j$ or $N_j$, or the compatibility of
+successive crossings.
+
 ## 10. Exact Consequences And Open Boundary
 
 The established structure reduces a hypothetical unbounded trajectory to the
@@ -3774,7 +3831,7 @@ UT-R11 eliminates every nontrivial single-block subcritical climb. The
 remaining positive-$D$ or subcritical climb mechanism is necessarily
 multi-block; a one-block bare-expanding climb is not excluded.
 
-UT-R13--UT-R30 sharpen the second branch. The first crossing is rooted at
+UT-R13--UT-R31 sharpen the second branch. The first crossing is rooted at
 the unique rational-shadow minimum and obeys an exact endpoint-charged loss
 budget. Its SDP profile lies on a fixed-charge $24D$ ladder even though the
 cyclic obstruction is nonzero. A neutral charged child translates the
@@ -3836,12 +3893,18 @@ minimum is $3$ modulo $4$ and starts with a bare-expanding $\Psi_+$ block.
 At a first crossing, the endpoint-charge class has order greater than
 $3D/u$.
 
+If the first-positive-denominator branch occurs at every suffix minimum,
+UT-R31 adds a genuinely cross-scale restriction: every completed-crossing
+bare deficit per block tends to zero, and every such rescue must satisfy
+$m_j<k_jN_j^{13.3}$. The theorem does not bound the block complexity or
+couple successive crossings.
+
 The principal open claims are:
 
 | ID | Exact unresolved statement |
 |---|---|
 | UT-O1 | Exclude an infinite future-minimum tail satisfying $u_t>t/\lambda_3$ at every prefix. |
-| UT-O2 | Prove that every multi-block no-drop $\Psi_+$ prefix eventually has positive total $\Delta$, or otherwise control a state-dependent correction rescue. |
+| UT-O2 | Turn UT-R31's completed-crossing rescue funnel into a uniform contradiction by controlling $k_j$, $N_j$, or the compatibility of successive suffix-minimum excursions. |
 | UT-O3 | Eliminate the all-row charged crossing frontier: wrap/charged-atom profiles (necessarily $j\ge2$ for $n\ge65{,}536$), the mechanical front $n<1400$, and the multi-bottom no-wrap front $n<65{,}536$. One bottom is closed on every row and two bottoms are confined to $n<2048$. |
 | UT-O4 | Control charged-rung translation dynamically: prove that a ballot-safe child transports the relevant suffix-minimum/unbounded-tail witness and cannot persist, or that a filter hitting the ballot barrier forces a state below the source root. |
 | UT-O5 | Turn the inhomogeneous endpoint-charge equation and nonzero UT-R25 resultant into direct descent, a sharp height contradiction, or exact recurrence. |
@@ -3881,6 +3944,7 @@ bounded.
 | UT-R28 | UT-R13, UT-R22, UT-R26--UT-R27, and the fixed-charge ladder |
 | UT-R29 | UT-R13--UT-R14 and the closure-free positive-filter valuation argument of SDN-R7f; UT-R29.5 additionally uses IA-R7.1/CC-R11 |
 | UT-R30 | UT-R22--UT-R24, UT-R26, SDN-R7a.1/IA-R3.29, and the charge-free two-bottom classification inside SDN-R7g |
+| UT-R31 | UT-R6, UT-R9, and UT-R10 |
 | Section 10 cross-program bridge consequences | COI-R1--COI-R4 |
 
 External bibliographic records and exact locators are in

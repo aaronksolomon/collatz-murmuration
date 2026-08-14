@@ -9,7 +9,7 @@ cycle loss do not transfer without a theorem.
 ## Canonical Documents
 
 - [`unbounded-trajectories-results.md`](./unbounded-trajectories-results.md) —
-  standalone exact results `UT-R1`--`UT-R30` and explicit open-status table.
+  standalone exact results `UT-R1`--`UT-R31` and explicit open-status table.
 - [`unbounded-trajectories-emp-results.md`](./unbounded-trajectories-emp-results.md)
   — durable program-shaping finite findings.
 - [`sources.md`](./sources.md) — external bibliography and exact import
@@ -29,9 +29,10 @@ Raw probe records, logs, and factual summaries live under
 `working_data/unbounded_trajectories/`.
 
 Sequential strategy epochs live in [`directions/`](./directions/):
-[`Direction 02`](./directions/ut-directions-02.md) is active, while
-[`Direction 01`](./directions/ut-directions-01.md) preserves the frozen
-prefix no-drop ceiling program.
+[`Direction 03`](./directions/ut-directions-03.md) is active, while
+[`Direction 02`](./directions/ut-directions-02.md) and
+[`Direction 01`](./directions/ut-directions-01.md) preserve the frozen charged
+open-descent and prefix no-drop ceiling programs.
 
 The initial 2026-07-07 GPT assessment, probe plan, and first probe reports are
 preserved at
@@ -39,29 +40,24 @@ preserved at
 
 ## Current Status
 
-The exact lead reduction now begins at a least-unbounded suffix-minimum
-ladder. Each ladder point either supports an infinite supercritical ballot
-tail or reaches a first positive-denominator top-row crossing. On the latter
-branch, the physical word has an exact endpoint-charged SDP loss budget,
-fixed-charge $24D$ ladder, inhomogeneous Knight equation, ballot-safe child
-test, and fixed-charge carry corridor. COI-R2 now proves the child translation
-and ballot test on typed noncoprime rows as well; every distinguished bottom
-seam cell is protected. COI-R4 also proves that a physical rising crossing
-cannot be a proper power and constrains repeated realized finite segments by
-exact charge divisibility. UT-E2 exhausts the singleton and
-adjacent-pair families through $u=500$: all $145{,}534$ canonical endpoint
-rises are negative. Coupled to the analytic factor-complexity tail, that exact
-certificate closes one bottom on every gcd branch. UT-R26--UT-R29 give the
-all-row bottom/wrap reduction, the improved
-$\tfrac12\sqrt n-O(\log n)$ bottom floor, growing charged level, wrap mass
-budget, and two-sided carry lock. Every rising first crossing with
-$n\ge65{,}536$ is nonzero, wrap, and on charged level at least two. UT-R30
-confines two bottoms to $n<2048$ and gives the correct physical cofactor gate;
-UT-R24 retains the noncoprime seam budget, while UT-R25 gives the exact
-nonzero charged consecutive-core resultant on its coprime nonterminal domain.
+The exact lead reduction begins at a least-unbounded suffix-minimum ladder.
+Each ladder point either supports an infinite supercritical realized tail or
+reaches a first positive-denominator top-row crossing. If every ladder point
+crosses, UT-R31 extends each crossing to its containing Syracuse-block end and
+proves that its positive bare deficit obeys
+$N_j^{-13.3}\le\Delta_j\ln2<k_j/m_j$ and
+$\Delta_j/k_j\to0$. This is an explicit cross-scale asymptotic funnel;
+it does not control block growth or couple successive crossings.
+
+The UT-R12--UT-R30 charged bridge, wrap, rung, carry, sheet, and finite-front
+theorems remain exact local inputs. One bottom is closed on every row, two
+bottoms lie below $n=2048$, and every rising first crossing with
+$n\ge65{,}536$ is nonzero, wrap, and on charged level at least two. Direction
+03 no longer treats further single-crossing classification as the principal
+engine unless it yields direct descent or couples successive realized
+crossings.
 
 No theorem currently excludes an unbounded trajectory. The P0 interfaces are
-multi-block correction rescue, all-row wrap/charged-atom and finite-front
-geometry, pure-interior sheet filters and barrier-hit descent, and the
-infinite supercritical ballot tail. The frozen reconciliation record is
-[`ut-charged-open-descent-reconciliation-2026-08-02.md`](./snapshots/ut-charged-open-descent-reconciliation-2026-08-02.md).
+infinite-rescue rigidity, infinite realized-address exclusion, and exact
+cross-crossing state compression. The received assessment is preserved in
+[`ut-noncompression-return-2026-08-12.txt`](./snapshots/ut-noncompression-return-2026-08-12.txt).

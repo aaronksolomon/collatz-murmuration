@@ -1,22 +1,23 @@
 # Unbounded Trajectories — Current Directions
 
-Date: 2026-08-02
+Date: 2026-08-12
 
 Status: stable pointer; not a theorem statement
 
 The active unbounded-trajectory strategy is
-[`directions/ut-directions-02.md`](./directions/ut-directions-02.md).
+[`directions/ut-directions-03.md`](./directions/ut-directions-03.md).
 
-Its lead reduction separates an infinite supercritical ballot tail from a
-first positive-denominator, near-resonant, necessarily multi-block excursion.
-Multi-block correction, endpoint-charged SDP mass, the all-row
-wrap/charged-atom class, and noncoprime mixed/strict-interior sheet control
-are the principal interfaces. The bottom reduction is now all-row: one bottom
-is closed, two
-bottoms lie below $n=2048$, and every rising first crossing with
-$n\ge65{,}536$ is forced into wrap geometry on charged level at least two.
+Its lead reduction separates an infinite realized supercritical address from
+an infinite sequence of first-positive-denominator crossings. UT-R31 turns
+the latter into an asymptotic rescue funnel along $m_j\to\infty$. The primary
+interfaces are infinite-rescue rigidity, infinite-address exclusion, and an
+exact cross-crossing state-compression law. Single-crossing charged geometry
+is retained as a local dictionary and finite-front tool, but is no longer the
+lead infinite-row program without a connector to the actual suffix-minimum
+sequence.
 
-The preceding frozen strategy is
+The preceding frozen strategies are
+[`directions/ut-directions-02.md`](./directions/ut-directions-02.md) and
 [`directions/ut-directions-01.md`](./directions/ut-directions-01.md).
 
 The governing

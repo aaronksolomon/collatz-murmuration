@@ -912,3 +912,72 @@ program only after proving a continuation theorem for a charged child or a
 barrier-hit-to-below-root theorem. Direction 02 was reconciled to this
 sharper boundary. No claim here proves trajectory boundedness or excludes
 all nontrivial cycles.
+
+## Entry 10 — 2026-08-12 — Fixed-Row Noncompression Reconciliation
+
+### Source And Scope
+
+The user supplied an external GPT assessment of the UT program after the IA
+fixed-row noncompression reset.  The exact return is preserved at
+[`ut-noncompression-return-2026-08-12.txt`](./snapshots/ut-noncompression-return-2026-08-12.txt),
+SHA-256
+`f8f0fccd00124fbfb7529f9c64e1a4cbdd45a86f3b28b54f563b69a4f7c0c8cd`.
+
+The return was checked against UT-R6--UT-R30, COI-R1--COI-R4, the active UT
+Direction 02, and the IA fixed-row noncompression proof audit and Direction
+10.  No computation was requested or run.
+
+### Claim Disposition
+
+| Received claim | Verification status | Disposition |
+|---|---|---|
+| A least unbounded orbit supplies infinitely many strictly increasing suffix minima | already proved | retain UT-R6 |
+| Each suffix minimum has the supercritical/crossing split | already proved | retain UT-R9 |
+| A positive-deficit completed-block crossing from $m_j$ obeys $0<\Delta_j<k_j/(m_j\ln2)$ | proved direct corollary after extending the crossing to its containing Syracuse-block end | promote as UT-R31 with the two-log bound and normalized limit |
+| Single-crossing charged transport does not transport the original unbounded tail or force below-root descent | already established scope boundary | retain COI-R2 and UT Section 10; use in strategy |
+| The developed single-crossing program is on the same noncoercive footing as IA fixed-row work | strategic synthesis, not an impossibility theorem | snapshot, ledger, and Direction 03 only |
+| D1 and cross-crossing recurrence remain viable | open strategic assessment | Direction 03 only |
+| Branch A is at least as hard as the original divergence problem | unproved difficulty assessment | snapshot only; not adopted as a theorem or route ranking |
+| No fixed-row or charged-bridge proof can work | not established and not claimed by the return's scoped conclusion | explicit nonclaim |
+
+### Promoted Exact Corollary
+
+For a first crossing from every suffix minimum $m_j$, extend the crossing only
+through the end of its containing positive Syracuse block. The crossing
+already has positive binary deficit, and the extra zero steps preserve that
+sign. UT-R6 makes $r_{j,0}=m_j$ the least sampled state and gives a strict
+completed-block endpoint rise. UT-R10 therefore yields
+
+```math
+0<\Delta_j<\mathcal E_j<\frac{k_j}{m_j\ln2}.
+```
+
+The imported two-log bound also gives
+
+```math
+N_j^{-13.3}\le\Delta_j\ln2<\frac{k_j}{m_j},
+\qquad
+m_j<k_jN_j^{13.3}.
+```
+
+Since $m_j\to\infty$, $\Delta_j/k_j\to0$ along the full Branch B sequence.
+This is UT-R31. It is a bound on repeated rescue, not a block-complexity
+bound, recurrence theorem, or boundedness proof. The audit therefore sharpens
+the received return: the sign is automatic on the completed-block version of
+every Branch B crossing.
+
+### Strategy Reconciliation
+
+Direction 03, **Cross-Scale Suffix-Minimum Dynamics**, replaces Direction 02
+as the active epoch.  It promotes three P0 interfaces:
+
+1. turn UT-R31 into infinite-rescue rigidity;
+2. exclude an infinite realized supercritical address; and
+3. construct a cross-crossing finite-state, well-founded, or complete-state
+   recurrence law.
+
+Direction 02 is frozen as the charged open-descent dictionary.  Its wrap,
+filter, atom, resultant, sheet, carry, and finite-front problems remain exact
+supporting interfaces but are no longer standalone P0 programs without a
+connector to the actual suffix-minimum sequence.  This is an explicit
+strategy reconciliation, not a mathematical nonviability theorem.

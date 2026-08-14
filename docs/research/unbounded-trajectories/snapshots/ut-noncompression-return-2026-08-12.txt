@@ -1,0 +1,328 @@
+## Assessment
+
+**The unbounded-trajectories program is not wholly on the same footing as fixed-row cycle exclusion—but its charged bridge subprogram now largely is.**
+
+The decisive difference is that a hypothetical cycle may be one isolated zero object on one enormous row. A hypothetical unbounded orbit cannot be isolated in that way. UT-R6 forces a least unbounded start together with an infinite, strictly increasing suffix-minimum ladder, and UT-R9 applies the branch split at each ladder point. 
+
+Thus an unbounded orbit necessarily supplies a genuine cross-scale structure:
+
+[
+\boxed{
+\text{unbounded orbit}
+\Longrightarrow
+\begin{cases}
+\text{some suffix minimum begins an infinite supercritical tail},\
+\text{or every suffix minimum has a first positive-denominator crossing}.
+\end{cases}}
+\tag{1}
+]
+
+In the second case, there are **infinitely many charged crossings**, with source minima tending to infinity. That hereditary abundance is exactly what was missing in the cycle problem.
+
+However, the present directions document mostly analyzes each charged crossing separately through one fixed row ((n,u)), one endpoint charge (e), and one bridge (L). That part now appears to have reached the same “exact representation without coercivity” boundary as integer-admissibility work.
+
+---
+
+# 1. The charged fixed-row program is on essentially the same difficult footing
+
+The document already contains the warning signs.
+
+The open path itself has no Smith torsion; the (D)-torsion appears only after imposing the endpoint displacement. The resulting charged class has additive order
+
+[
+\frac{D}{\gcd(D,e)}>\frac{3D}{u},
+]
+
+so it is ordinarily near-primitive rather than progressively simplifying.  
+
+More importantly, the document explicitly acknowledges that charged neutral-filter transport does **not** transport the original unbounded tail and does not turn an earlier crossing into a state below the source minimum.  That is the exact dynamical gap.
+
+For sufficiently large rows, the first-positive-denominator branch has already been funneled to a nonzero wrap profile on charged level at least two. The sparse and no-wrap classes have finite horizons, but the remaining infinite-row class is the broad wrap/charged-atom population. 
+
+The lead D2 proposal is then:
+
+[
+\text{large wrap geometry}
+\Longrightarrow
+\begin{cases}
+\text{a dynamically usable exact filter},\
+\text{or exclusion as a charged atom}.
+\end{cases}
+]
+
+But the document itself notes that geometry or generator rank alone is insufficient, that weight-order no-skip principles fail in the broader semimodule, and that the current resultant is only an arithmetic gate rather than a contradiction. 
+
+This is now closely analogous to the cycle work:
+
+| Cycle exclusion                | Charged crossing                                  |
+| ------------------------------ | ------------------------------------------------- |
+| target class (0)               | inhomogeneous class determined by (e)             |
+| neutral cap/filter sought      | charged neutral filter sought                     |
+| full-order seam can survive    | endpoint charge is already near-primitive         |
+| local windows can all agree    | phase pins and carry locks need not force descent |
+| exact target avoidance remains | dynamic usability remains                         |
+
+The charged target is not easier merely because it is nonzero. In one respect it is harder: under the unbounded-orbit hypothesis, the physical crossing **actually exists**, so the bridge equations and charged congruences are automatically consistent. One must extract descent or recurrence from them, not merely show a target fiber empty.
+
+## Strongest nonviability statement for this part
+
+> **Single-crossing charged-bridge nonviability boundary.**
+> A proof that treats each first-positive-denominator crossing independently through its fixed data ((n,u,e,L)), and derives only further support, bottom, rung, seam, filter, resultant, CRT, or carry restrictions, is now on essentially the same non-compressing footing as fixed-row cycle exclusion. Such results may close finite or low-complexity branches, but they do not exploit least-unboundedness unless they force either:
+> [
+> \text{a state below the source suffix minimum}
+> \quad\text{or}\quad
+> \text{an exact repeated state}.
+> ]
+
+This applies to most of the present D2/D3 program and to D5 when D5 is interpreted only within one charged fiber.
+
+The finite reductions remain useful and real: one-bottom is closed, two-bottom profiles have a finite horizon, no-wrap has a finite horizon, and the mechanical class has a finite front. But those are front-end eliminations, not a mechanism for the surviving wrap class. 
+
+---
+
+# 2. The unbounded assumption supplies exactly the cascade structure absent from cycles
+
+The cycle problem allowed the maximally adversarial possibility:
+
+[
+\text{one primitive period }10^{20}\text{ cycle, with no smaller relatives}.
+]
+
+The unbounded problem does not. A least-unbounded orbit supplies
+
+[
+m_0<m_1<m_2<\cdots\longrightarrow\infty
+]
+
+as suffix minima, with no repeated states. Each (m_j) is (3\bmod4), and ladder increments are positive multiples of four. 
+
+So the desired contradiction architecture does exist here, although it runs **upward** rather than downward:
+
+[
+\boxed{
+\text{one unbounded orbit}
+\Longrightarrow
+\text{infinitely many canonically related witnesses}.
+}
+\tag{2}
+]
+
+The problem is that the current bridge invariants do not compress those witnesses into a fixed or contracting state space. The rows, endpoint charges, moduli, and bridge profiles may all change. The high-order charged class actively resists proper-quotient recurrence.
+
+Therefore the key question is no longer whether one crossing is impossible. It is:
+
+[
+\boxed{
+\text{Can infinitely many charged crossings coexist along one actual orbit?}
+}
+\tag{3}
+]
+
+That is a genuinely different problem from row exclusion and has not yet been seriously exploited by the fixed-row charged geometry.
+
+---
+
+# 3. D1 contains a real asymptotic lever absent from cycle work
+
+The multi-block drift identity is
+
+[
+\log_2\frac{r_k}{r_0}
+=====================
+
+-\Delta+\mathcal E,
+\qquad
+0<\mathcal E_i<\frac{1}{r_i\ln2}.
+]
+
+
+
+Suppose this is a no-drop crossing from a suffix minimum (m=r_0), decomposed into (b) blocks. Then every intermediate state satisfies (r_i\ge m), and hence
+
+[
+\mathcal E
+<
+\frac{b}{m\ln2}.
+]
+
+Since the endpoint has not dropped below the source,
+
+[
+0\le\log_2\frac{r_k}{r_0}.
+]
+
+Therefore, whenever the cumulative bare deficit is positive,
+
+[
+\boxed{
+0<\Delta
+\le\mathcal E
+<
+\frac{b}{m\ln2}.
+}
+\tag{4}
+]
+
+This is an important distinction from cycle work.
+
+If Branch B occurs at every suffix minimum, then (m_j\to\infty), and every multi-block correction rescue must satisfy one of two increasingly adversarial alternatives:
+
+[
+\boxed{
+\begin{cases}
+\Delta_j\le0,
+&\text{the bare block system is itself noncontracting};[1mm]
+0<\Delta_j<\dfrac{b_j}{m_j\ln2},
+&\text{an increasingly precise bare-deficit cancellation occurs}.
+\end{cases}}
+\tag{5}
+]
+
+This is a genuine asymptotic funnel. It does not follow from a fixed-row modular class and is not a canonical gauge of the endpoint obstruction.
+
+A possible theorem could show that positive multi-block bare deficits have a Diophantine lower bound incompatible with (4), unless the block data fall into a recurrent or supercritical pattern. Alternatively, it could show that persistent (\Delta_j\le0) forces the infinite supercritical branch.
+
+The document identifies exactly this missing step: UT-R10 controls correction rescue once (\Delta>0), but does not force the sign of (\Delta); a multi-block ordering or telescoping theorem is required. 
+
+So D1 is **not yet shown nonviable**. It is one of the few remaining directions with an independent Archimedean quantity and an asymptotic parameter (m_j\to\infty).
+
+Its vulnerability is that the number of blocks (b_j) may grow rapidly, and the bare deficit can be tuned by near-resonant (2)-(3) exponent combinations. No useful lower bound is currently proved.
+
+---
+
+# 4. Branch A is likely harder than fixed-row row exclusion
+
+Branch A assumes
+
+[
+u_t>\frac{t}{\log_2 3}
+\qquad(t\ge1)
+]
+
+for every prefix from a suffix minimum. The document correctly describes this as an exact infinite parity/cylinder problem and states that density heuristics or arbitrary binary sequences are insufficient; a proof must use realized parity cylinders, valuations, or another integer-orbit constraint.  
+
+This branch is not another finite bridge target. It asks whether one positive integer can realize an infinite nested sequence of supercritical parity cylinders.
+
+That is arguably **harder** than fixed-row row exclusion:
+
+* there is no fixed modulus (D);
+* there is no terminal target class;
+* every finite prefix can be locally consistent;
+* the obstruction must arise from simultaneous compatibility of all prefixes with one ordinary positive integer;
+* the relevant distinction is between a legitimate (2)-adic address and a positive Archimedean orbit.
+
+The branch does at least contain a nested structure, but no finite-level contradiction is presently visible. It is very close to the core divergence question itself.
+
+Thus D4 should not be interpreted as a promising bridge mechanism. It is the irreducible “infinite-address” branch that any boundedness proof must ultimately defeat.
+
+---
+
+# 5. D5 is viable only if reformulated across successive crossings
+
+The current D5 seeks to turn charged translation, ballot barriers, high-order endpoint charge, and quarter-cut contacts into descent or exact recurrence. 
+
+Within a single row, this likely inherits the same nonviability:
+
+* neutral translation preserves (e) and the affine leaf;
+* a barrier hit can expose an earlier positive denominator without dropping below the source;
+* the charge class is near-primitive;
+* shallow residue or summary-key agreement does not imply recurrence.
+
+The document already recognizes these limitations. 
+
+The stronger version must couple the actual sequence of suffix minima:
+
+[
+m_j
+\longmapsto
+(n_j,u_j,e_j,L_j)
+\longmapsto
+m_{j+1}.
+]
+
+A useful cross-scale invariant would need to do one of the following:
+
+[
+\boxed{
+\begin{aligned}
+&\text{map infinitely many crossings into a finite state space,}\
+&\text{produce a strictly decreasing well-founded quantity,}\
+&\text{or force two complete orbit states—not summaries—to coincide.}
+\end{aligned}}
+\tag{6}
+]
+
+No current charged ladder, seam, rung, or factor type provides that compression, because its modulus and ambient row change with (j).
+
+So D5 remains conceptually possible, but only after leaving the one-crossing bridge formulation.
+
+---
+
+# 6. Revised assessment of the active debts
+
+| Debt                                   | Present assessment                                                                                                           |
+| -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| **D1 — multi-block correction rescue** | Still viable in principle. It has a genuine Archimedean asymptotic lever through (m_j\to\infty).                             |
+| **D2 — charged crossing geometry**     | Finite/front reduction useful; surviving infinite wrap/atom program is on the same noncoercive footing as cycle bridge work. |
+| **D3 — noncoprime charged sheets**     | Even more specialized version of D2; useful only if it yields actual descent or cross-crossing transport.                    |
+| **D4 — infinite supercritical tail**   | Irreducible hard branch; likely at least as difficult as the original divergence problem.                                    |
+| **D5 — charged recurrence**            | Viable only as a cross-crossing actual-orbit theorem, not as further fixed-row charged geometry.                             |
+| **D6 — generalized tight rays**        | Supporting tool only; valuable if it discharges D1 or D4, otherwise not an independent program.                              |
+
+The document itself says that the four P0 interfaces are not four independent branches: D1 and D2/D3 are alternative approaches to the crossing branch, while D4 is the separate supercritical branch. 
+
+---
+
+# 7. Strongest overall statement
+
+The strongest defensible reconciliation is:
+
+> **Unbounded-tail nonviability boundary.**
+> The fixed-row charged bridge machinery has successfully reduced and classified many finite, sparse, no-wrap, low-bottom, and low-rung cases. For the surviving large-row wrap class, however, it currently provides an exact encoding and many necessary constraints without a mechanism that transports unboundedness, forces descent below the suffix minimum, or produces exact recurrence. Continued single-crossing refinement is therefore on essentially the same difficult footing as fixed-row cycle exclusion.
+>
+> The complete unbounded-trajectories program is not thereby exhausted, because the least-unbounded hypothesis supplies an infinite suffix-minimum ladder. Any viable proof must exploit that infinite coherence through either:
+> [
+> \text{an infinite realized-cylinder obstruction in Branch A},
+> ]
+> or
+> [
+> \text{a cross-crossing asymptotic/recurrence theorem in Branch B}.
+> ]
+
+This is a narrower but more favorable position than cycle exclusion.
+
+For cycles, no developed mechanism forced one huge isolated zero to generate related witnesses.
+
+For unbounded trajectories, infinitely many witnesses are mandatory. What remains missing is a way to compress or compare them.
+
+---
+
+## Recommended architectural change
+
+The August 3 directions document should no longer treat D2/D3 charged geometry as the lead infinite-row program. Its immediate work order gives priority to the wrap/filter/atom class and charged resultant before D1 and D4.  The later bridge nonviability results reverse that priority.
+
+The cleaner next epoch is:
+
+[
+\boxed{\textbf{Cross-Scale Suffix-Minimum Dynamics}}
+]
+
+with two primary targets:
+
+1. **Infinite-rescue theorem:** use (4) across (m_j\to\infty) to show that repeated multi-block rescue forces a recurrent exponent pattern, a supercritical tail, or descent.
+
+2. **Infinite-address theorem:** exclude one ordinary positive integer from realizing the nested supercritical cylinders of Branch A.
+
+Charged bridge geometry should remain as a local dictionary and source of finite exclusions, but not as the principal engine.
+
+So the answer is:
+
+[
+\boxed{
+\text{the bridge-heavy half is now similarly nonviable;}
+\quad
+\text{the infinite actual-orbit half is not yet.}
+}
+]
+
+The latter may be even harder, but it contains the one structural advantage the cycle problem lacked: a hypothetical counterexample necessarily generates an infinite family of canonically related witnesses.
