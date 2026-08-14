@@ -34,13 +34,15 @@ excluded legal channel.
 - [Sparse zero-avoidance](./sparse-zero-avoidance/) — locally dormant completed
   program recording the failed developed Fourier, connector, window,
   one-level parent, and valuation-reset routes.
-- [State Packet 12.2](./state-packets/ia-state-packet-12.2.md) — the current
-  self-contained, task-neutral minor revision. It preserves Packet 12.1's
+- [State Packet 12.2](./state-packets/ia-state-packet-12.2.md) — the frozen
+  self-contained, task-neutral handoff currently in flight with an AOP theory
+  prompt. It preserves Packet 12.1's
   theorem spine while adding `AOP-R19`--`AOP-R27`, corrected matching scope,
   optimizer transition compression, scale-aware matching loss,
   terminal-even first-hit classification, and refreshed closed-route guards. Its
   [provenance companion](./state-packets/ia-state-provenance-12.2.md) records
-  the exact delta, canonical sources, and validation.
+  the frozen identity, use boundary, exact delta, canonical sources, and
+  validation. Any later state update requires a successor packet.
   [Packet 12.1](./state-packets/ia-state-packet-12.1.md) remains the frozen
   pre-Direction-03 predecessor.
   [Packet 12](./state-packets/ia-state-packet-12.md) remains the frozen

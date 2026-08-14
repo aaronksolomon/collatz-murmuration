@@ -1,7 +1,8 @@
 # Actual-Orbit Packing
 
 Status: active post-Packet-12 theorem workspace; theory results through
-`AOP-R27` integrated into Packet 12.2; Packet 12 remains frozen
+`AOP-R27` integrated into frozen in-flight Packet 12.2; Packet 12 remains
+frozen
 
 This workspace records the actual-orbit consequences extracted from the first
 theory response to frozen State Packet 12 and its cokernel-corrected follow-up.
