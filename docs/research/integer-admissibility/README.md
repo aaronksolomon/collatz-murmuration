@@ -21,6 +21,20 @@ excluded legal channel.
   10 synthesis recording the strategic closure of the developed fixed-row
   compression program and the novelty gates for global, norm, orbit, and
   adversarial kernel-core routes.
+- [Tractability boundary](./tractability-boundary/) — contained audit and
+  theorem layer for the Direction 10 whole-language/legal-kernel return:
+  exact order-ideal specialization, unspecialized irreducibility, the
+  maximal-ideal obstruction to the canonical norm separator, infinite
+  nonlegal interval kernels, and the full-Apéry complementary-resultant gate.
+  Its clarification layer proves the exact all-prime diagonal/off-diagonal
+  split and legal tame/ramified saturation witnesses, closing the pairwise
+  resultant gcd as a local separator while leaving global split-cover
+  avoidance open.
+- [Catalan cofactor avoidance](./catalan-cofactor-avoidance/) — sharpened
+  $z=u-1$ successor proving a bounded positive endpoint lift and complete
+  exclusion of that infinite primitive row family, then removing the
+  distinguished root from the squarefree two-resultant problem and decoding
+  its remaining split signatures arithmetically.
 - [Actual-orbit packing](./actual-orbit-packing/) — audited first theory return
   and cokernel-corrected follow-up from frozen Packet 12, containing the
   local-minimum floor, mod-$3$/valuation packing bounds, nested first-hit
@@ -34,14 +48,13 @@ excluded legal channel.
 - [Sparse zero-avoidance](./sparse-zero-avoidance/) — locally dormant completed
   program recording the failed developed Fourier, connector, window,
   one-level parent, and valuation-reset routes.
-- [State Packet 12.3](./state-packets/ia-state-packet-12.3.md) — the current
-  corrected self-contained, task-neutral successor to the frozen Packet 12.2
-  handoff. It preserves Packet 12.2's theorem spine, including
-  `AOP-R19`--`AOP-R27`, corrected matching scope,
-  optimizer transition compression, scale-aware matching loss,
-  terminal-even first-hit classification, and refreshed closed-route guards. Its
+- [State Packet 12.3](./state-packets/ia-state-packet-12.3.md) — the frozen
+  self-contained handoff now in flight for the IA Direction 10 open-theory
+  push. It retains the selective AOP backbone through `AOP-R43`, the
+  Direction 05 stopping boundary, and the request-neutral IA interfaces. Its
   [provenance companion](./state-packets/ia-state-provenance-12.3.md) records
-  the correction boundary, canonical sources, and validation. Frozen
+  the packet and paired-prompt identities, reduction boundary, sources, and
+  validation. Any further packet revision requires a successor. Frozen
   [Packet 12.2](./state-packets/ia-state-packet-12.2.md) remains byte-identical
   to the handoff identity recorded in its own provenance companion.
   [Packet 12.1](./state-packets/ia-state-packet-12.1.md) remains the frozen

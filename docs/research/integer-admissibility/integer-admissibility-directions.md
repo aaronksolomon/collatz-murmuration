@@ -42,20 +42,21 @@ and transfer-invariance scope repair before the 2026-08-11 theory pass. Its
 [`provenance companion`](./state-packets/ia-state-provenance-12.md) governs
 the exact frozen identity and use boundary.
 
-[`State Packet 12.3`](./state-packets/ia-state-packet-12.3.md) is the current
-corrected task-neutral handoff. It preserves frozen Packet 12.2's theorem
-spine and
-`AOP-R19`--`AOP-R27`, the corrected matching boundary, and request-neutral
-Direction-03 interfaces. Its
+[`State Packet 12.3`](./state-packets/ia-state-packet-12.3.md) is the frozen
+task-neutral handoff now in flight for the IA Direction 10 open-theory push.
+It selectively retains the exact AOP backbone through `AOP-R43`, the
+Direction 05 mechanism boundary, and the request-neutral IA interfaces. Its
 [`provenance companion`](./state-packets/ia-state-provenance-12.3.md)
-records the correction boundary, canonical external sources, and validation.
-Packet 12.2 remains frozen at its recorded handoff identity, and Packet 12.1
-remains the frozen pre-Direction-03 predecessor.
+records the packet and paired-prompt identities, correction and reduction
+boundaries, canonical sources, and validation. Any further packet revision
+requires a successor number. Packet 12.2 remains frozen at its recorded
+handoff identity, and Packet 12.1 remains the frozen pre-Direction-03
+predecessor.
 
-The current `AOP-R1`--`AOP-R27` layer is governed by the
+The current `AOP-R1`--`AOP-R43` layer is governed by the
 [`actual-orbit-packing results`](./actual-orbit-packing/actual-orbit-packing-results.md).
 Its current local strategy is
-[`AOP Direction 03`](./actual-orbit-packing/directions/AOP-DIR-03.md),
+[`AOP Direction 05`](./actual-orbit-packing/directions/AOP-DIR-05.md),
 which refines only Direction 10 Route C and debt `IA-10/D3`.
 
 Governing results files and the

@@ -2,7 +2,7 @@
 
 Date: 2026-08-10
 
-Administrative updates: 2026-08-11, 2026-08-12
+Administrative updates: 2026-08-11, 2026-08-12, 2026-08-14
 
 Status: active working IA direction; not a proof claim
 
@@ -217,13 +217,13 @@ contains the retained theorem boundary through `SZA-R22` and `SSR-R5`, the
 reviewed `SZA-E1`/`SSR-E1` finite boundaries, and request-neutral versions of
 the Direction 10 interfaces.
 
-The current `AOP-R1`--`AOP-R27` theorem layer, corrected finite matching
-boundary, and request-neutral Direction-03 interfaces are incorporated in
-[`State Packet 12.3`](../state-packets/ia-state-packet-12.3.md). Packet 12.2
-remains frozen at its handoff identity, and Packet 12.1 remains frozen as its
-pre-Direction-03 predecessor.
+The selective AOP backbone through `AOP-R43`, the Direction 05 stopping
+boundary, and the request-neutral Direction 10 interfaces are incorporated in
+[`State Packet 12.3`](../state-packets/ia-state-packet-12.3.md). Packet 12.3
+is frozen and in flight with the
+[`IA Direction 10 open-theory prompt`](../prompts/2026-08-14-IA-D10-exact-identity-prompt.md);
+any further packet revision requires a successor number. Packets 12.2 and
+12.1 remain frozen at their recorded handoff identities.
 
-Direction 10 remains the active IA epoch. AOP Direction 03 is its local
-Route-C/D3 refinement; it does not reprioritize IA-wide Routes A, B, or D.
-State Packet 12.3 is the current corrected handoff; Packets 12.2 and 12.1
-were not rewritten.
+Direction 10 remains the active IA epoch. AOP Direction 05 is its local
+Route-C/D3 disposition; it does not reprioritize IA-wide Routes A, B, or D.
