@@ -1,10 +1,18 @@
 # Integer Admissibility — State Packet 12.3
 
-Date: 2026-08-13
+Date: 2026-08-13; AOP layer refreshed and reduced 2026-08-14
 
-Status: corrected successor to frozen Packet 12.2; task-neutral standalone research-state packet
+Status: current corrected, AOP-refreshed, and reduction-audited successor to
+frozen Packet 12.2; task-neutral standalone research-state packet
 
-Mathematical scope: the integer-admissibility condition for periodic Collatz words; its legal bridge, semimodule, flat-core, mask-chain, cyclic-lattice, and actual-orbit forms; the strongest universal restrictions presently available; exact noncoprime and signed boundaries; proved limits of established exclusion mechanisms; the actual-orbit packing layer; and the unresolved closure statements. This packet is a self-contained mathematical orientation, not a results ledger or research plan.
+Mathematical scope: the integer-admissibility condition for periodic Collatz
+words; its legal bridge, semimodule, flat-core, mask-chain, cyclic-lattice,
+and actual-orbit forms; the strongest universal restrictions presently
+available; exact noncoprime and signed boundaries; proved limits of
+established exclusion mechanisms; the reduced current actual-orbit backbone
+through `AOP-R43`; and the unresolved closure statements. This packet is a
+self-contained mathematical orientation, not a results ledger or research
+plan.
 
 Use the status labels literally:
 
@@ -105,9 +113,31 @@ $[\mathrm E]$ On the exact four-row inverse-envelope panel, no tested fixed boun
 
 Together these layers provide exact representations and mechanism-specific noncompression results, but no known coercive separator.
 
-$[\mathrm P]$ The actual-orbit layer supplies exact odd-state and local-minimum products, excursion cylinders, an exact run-tail optimizer, and first-hit displacement/lift laws. The newest proved refinements (`AOP-R25`--`AOP-R27`) classify optimizer skeletons by a two-excursion alphabet, compress their independent matching data to transition counts, show that bounded-cylinder distinctness loss is only second order at the critical scale, give strict tiny-lift bounds for proper closest-row first hits, and classify the terminal-even branch by an exact all-even return. At fixed linear threshold $x_\star=cu$, $c\ge6$, bounded-radius independent cylinder occupation has a proved closest-row survivor family, while exact recurrence occupation telescopes back to closure.
+$[\mathrm P]$ The reduced AOP import retains a minimal actual-state product,
+the exact proper-first-hit lattice and budget, the terminal-even branch, and
+the ballot-root/completion/pressure backbone (`AOP-R1`--`AOP-R2`,
+`AOP-R12`, `AOP-R21`,
+`AOP-R27`--`AOP-R29`, `AOP-R41`--`AOP-R43`). Under the verified basin, every
+proper first hit still satisfies
 
-Recent finite supporting probes found mixed survival and exclusion in transition-compressed independent-matching panels, but no necessary-lift survivor among $34{,}813$ preregistered first-hit-shell records covering $840$ eligible $K$ values; neither probe outcome controls complementary return, larger delay languages, or the full first-return branch, and neither is promoted as an empirical result.
+```math
+K\ge72{,}057{,}431{,}991.
+```
+
+$[\mathrm N]$ The developed architecture
+
+```math
+\text{raw profile optimization}
++\text{independent matching}
++S_R=o(R)\text{ root windows}
++\text{scalar delay metrics}
+```
+
+is closed only at that mechanism-specific scope. The surviving local
+interfaces are profile-independent maximum-gap control for the actual
+coefficient-ballot residue union and modular anti-concentration over the full
+proper-first-hit delay language. Neither is established, and no AOP probe
+outcome is promoted as an empirical result.
 
 The same fixed-row language still gives severe necessary restrictions. In particular, every hypothetical nontrivial positive cycle has
 
@@ -133,7 +163,12 @@ Beyond the zero-fiber statement, general signed all-rank closure and noncoprime 
 - Weighted-ideal descent is conditional: an upper filter of mass $rD$ gives exact rung descent, but exposure, a small carry defect, envelope flux, or pseudo-orbit drift does not produce such a filter.
 - A label $[\mathrm N]$ closes or limits only the displayed implication and scope. Promoted finite findings do not extrapolate, and local AOP probe outcomes are not imported as empirical results.
 - Primitive and least-period hypotheses are strict. Positive Green and weighted-ideal inequalities require $D>0$; when $\gcd(n,u)>1$, reduced-row vanishing cannot replace full-$D$ sheet closure.
-- `AOP-R1`--`AOP-R27` form an established actual-orbit layer, not a closure theorem. Transition compression and scale-aware matching loss are not orbit recurrence. Proper tiny-lift exclusion, the terminal-even equality branch, coefficient-first-return exclusion, fixed-block extension, and non-tautological growing-window control remain open.
+- `AOP-R1`--`AOP-R43` remain established at their proved scopes, but this
+  packet retains only the backbone needed by the two surviving local
+  interfaces. The optimizer/matching/sublinear-window/scalar-delay pathway is
+  closed; profile-independent residue gaps, proper-first-hit modular
+  anti-concentration, and genuinely new actual-orbit or cross-row invariants
+  remain open.
 
 ## 2. Exact Setting And Dictionary
 
@@ -1867,657 +1902,388 @@ What remains unproved is the reverse geometric production step from exposure, ca
 
 ### 8.1 Actual-orbit packing
 
-Assume a hypothetical nontrivial positive integer cycle is displayed at least period. Put
+Assume a hypothetical nontrivial positive integer cycle is displayed at least
+period. Put
 
 ```math
 n=u+z,
 \qquad
-D=2^n-3^u>0,
+\lambda_3:=\log_2 3,
 \qquad
-\varepsilon_{n,u}=n-u\log_2 3,
+\beta_3:=\lambda_3-1,
 \qquad
-\Lambda_{n,u}=\frac{2^n}{3^u},
+\varepsilon_{n,u}:=n-u\lambda_3>0,
 ```
 
-let $x_{\min}>1$ be its least state, and let $r_{\mathrm{def}}$ be the number of positive temporal zero gaps. Least period makes the cycle states distinct.
+let $x_{\min}>1$ be its least state, and let $r_{\mathrm{def}}$ be the
+number of local minima.
 
-$[\mathrm P]/[\mathrm I]$ **Actual-state packing spine (`AOP-R1`--`AOP-R10`).** The rank $r_{\mathrm{def}}$ is exactly the number of local minima and hence, by the imported local-minimum floor,
+$[\mathrm P]/[\mathrm I]$ **Retained actual-state baseline
+(`AOP-R1`--`AOP-R2`).** The imported local-minimum floor and exact odd-state
+product give the following, where $\mathcal O$ is the set of odd states:
 
 ```math
 r_{\mathrm{def}}\ge92.
 \tag{IA-SP12.1R-AOP1}
 ```
 
-If $\mathcal O$ is the set of odd states and the excursions have odd lengths $K_i^{\mathrm{odd}}$, then
-
 ```math
-\boxed{
-\Lambda_{n,u}
-=\prod_{x\in\mathcal O}\left(1+\frac1{3x}\right)
-=\prod_{i=0}^{r_{\mathrm{def}}-1}
-\left(1+\frac{1-(2/3)^{K_i^{\mathrm{odd}}}}
-{x_i^{\mathrm{loc}}}\right).}
+\frac{2^n}{3^u}
+=
+\prod_{x\in\mathcal O}
+\left(1+\frac1{3x}\right).
 \tag{IA-SP12.1R-AOP2}
 ```
 
-The registered three-free support, valuation, verified-basin, and ground-rung consequences remain lower bounds and necessary packing restrictions, not cycle exclusions.
+The omitted packing refinements remain necessary lower bounds, not cycle
+exclusions.
 
-$[\mathrm P]$ **Closest-row first hit (`AOP-R11`--`AOP-R12`).** Root the cycle at $x_0=x_{\min}$. For a prefix of physical length $j$, let $u_j$ count odd steps and put
-
-```math
-\varepsilon_{j,u_j}=j-u_j\log_2 3.
-```
-
-Every proper prefix has $\varepsilon_{j,u_j}<\varepsilon_{n,u}$. For the first crossing
+$[\mathrm P]$ **Exact proper-first-hit backbone
+(`AOP-R12`, `AOP-R21`, `AOP-R27`--`AOP-R29`).** Let $w$ end at the
+first physical length $N$ for which $N-K\lambda_3>0$, where $K$ is its
+odd-step count. Then
 
 ```math
-N:=\min\{1\le j\le n:\varepsilon_{j,u_j}>0\}
-=\lceil K\log_2 3\rceil,
-\qquad K:=u_N,
-```
-
-exactly one of the following holds:
-
-```math
-\boxed{
-\begin{array}{ll}
-N=n,&e_{\mathrm{FH}}:=x_N-x_{\min}=0,\\[2mm]
-N<n,&0<e_{\mathrm{FH}}<
-x_{\min}\left[
-\left(1+\dfrac{3K}{x_{\min}-5/2}\right)^{1/9}-1
-\right],
-\end{array}}
-\tag{IA-SP12.1R-AOP3}
-```
-
-and on the proper branch the prefix word $w$ satisfies
-
-```math
-3^{-K}\rho(w)\equiv e_{\mathrm{FH}}
-\pmod{D_K},
+N:=\lceil K\lambda_3\rceil,
 \qquad
-D_K:=2^N-3^K.
-\tag{IA-SP12.1R-AOP4}
-```
-
-$[\mathrm P]$ **Exact excursion cylinders (`AOP-R13`).** Every local minimum obeys one adjacent-excursion residue class
-
-```math
-x_i^{\mathrm{loc}}
-\equiv-2^{-K_{i-1}^{\mathrm{even}}}
-\pmod{3^{K_{i-1}^{\mathrm{odd}}}},
-```
-
-```math
-x_i^{\mathrm{loc}}
-\equiv
-2^{K_i^{\mathrm{odd}}}3^{-K_i^{\mathrm{odd}}}
-\left(1+2^{K_i^{\mathrm{even}}}\right)-1
-\pmod{2^{K_i^{\mathrm{odd}}+K_i^{\mathrm{even}}+1}}.
-\tag{IA-SP12.1R-AOP5}
-```
-
-These congruences specify one class $R_i^{\mathrm{adj}}+M_i^{\mathrm{adj}}\mathbb Z$ with
-
-```math
-M_i^{\mathrm{adj}}
-=2^{K_i^{\mathrm{odd}}+K_i^{\mathrm{even}}+1}
-3^{K_{i-1}^{\mathrm{odd}}}.
-\tag{IA-SP12.1R-AOP6}
-```
-
-$[\mathrm P]$ **Aggregate cylinder capacity (`AOP-R14`).** For each distinct adjacent-cylinder label $\alpha$ in a fixed skeleton $\mathcal S$, let $\nu_\alpha$ be its multiplicity and let $\operatorname{cap}_\alpha(x_{\min},x_{\mathrm{cap}})$ count the members of its exact progression in $[x_{\min},x_{\mathrm{cap}}]$. Put
-
-```math
-C_{\mathcal S}(x_{\mathrm{cap}})
-:=\sum_\alpha\min\{\nu_\alpha,
-\operatorname{cap}_\alpha(x_{\min},x_{\mathrm{cap}})\}.
-```
-
-Whenever $x_{\mathrm{cap}}>x_{\min}$ and
-
-```math
-\varepsilon_{n,u}\log2>\frac{r_{\mathrm{def}}}{x_{\mathrm{cap}}},
-```
-
-every positive completion must satisfy
-
-```math
-\boxed{
-C_{\mathcal S}(x_{\mathrm{cap}})
->
-\frac{
-\varepsilon_{n,u}\log2-r_{\mathrm{def}}/x_{\mathrm{cap}}
-}{x_{\min}^{-1}-x_{\mathrm{cap}}^{-1}}.}
-\tag{IA-SP12.1R-AOP6a}
-```
-
-A single violation excludes the skeleton. No uniform capacity deficit over all skeletons is proved.
-
-$[\mathrm P]$ **Exact run-tail optimizer (`AOP-R15`).** For the run-tail profile $B=(b_k^{\mathrm{tail}})_{k\ge1}$, where $b_k^{\mathrm{tail}}$ counts odd runs of length at least $k$, the logarithmic envelope is a weighted Ferrers-ideal optimization. Every legal one-box local maximum is global. If $D>0$ and $x_{\min}\ge6u$, then its unique all-rank maximizer is
-
-```math
-\boxed{
-B^\star=(b_1^\star,u-b_1^\star),
+\varepsilon_{N,K}:=N-K\lambda_3,
 \qquad
-b_1^\star=\min\{u,z\},}
-\tag{IA-SP12.1R-AOP7}
+D_K:=2^N-3^K,
 ```
 
-with a zero second entry omitted. This solves the profile optimization, but the optimized envelope does not exclude every relevant row.
-
-$[\mathrm P]$ **Counterfactual matching gate (`AOP-R16`).** For a fixed ordered excursion skeleton $\mathcal S$, put
-
 ```math
-c_i:=1-(2/3)^{K_i^{\mathrm{odd}}}
-```
-
-and maximize over distinct integers in their exact adjacent cylinders:
-
-```math
-\operatorname{MatchCap}_{x_\star}(\mathcal S)
+\mathcal M_K
 :=
-\max_{\substack{
-y_i\ge x_\star,\
-y_i\equiv R_i^{\mathrm{adj}}\ (\mathrm{mod}\ M_i^{\mathrm{adj}}),\
-y_i\ne y_j}}
-\sum_i\log\left(1+\frac{c_i}{y_i}\right).
-\tag{IA-SP12.1R-AOP8}
+\frac13\sum_{t=0}^{K-1}2^{-\{t\lambda_3\}},
+\qquad
+\Delta_K^{\mathrm{mech}}(w)
+:=
+\mathcal M_K-\frac{\rho(w)}{3^K}.
 ```
 
-The maximum is finite and uses only the first $r_{\mathrm{def}}$ eligible members of each progression. Every positive integral completion with minimum at least $x_\star$ satisfies
+Let $\operatorname{Lift}_K(w)$ be the least positive representative of
+
+```math
+3^{-K}\rho(w)\pmod{D_K},
+```
+
+and define
+
+```math
+x_{\max}^{\mathrm{FH}}(w)
+:=
+\frac{
+\rho(w)-2^N\operatorname{Lift}_K(w)
+}{D_K}.
+```
+
+Every positive integral solution of $T_w(x)=x+e$ is uniquely
 
 ```math
 \boxed{
-\log\Lambda_{n,u}
-\le\operatorname{MatchCap}_{x_\star}(\mathcal S).}
-\tag{IA-SP12.1R-AOP9}
-```
-
-Thus a strict matching deficit excludes the skeleton. A feasible matching need not satisfy the excursion recurrence and does not prove completion.
-
-$[\mathrm P]$ **Proper first-hit CRT gate (`AOP-R17`).** If
-
-```math
-K<\frac{511}{3}\left(x_{\min}-\frac52\right),
-\tag{IA-SP12.1R-AOP10}
-```
-
-then the proper first-hit endpoint is a local minimum and $e_{\mathrm{FH}}\in2\mathbb Z_{>0}$. Combining its prefix class with the two endpoint cylinders gives a least-positive CRT lift $\operatorname{Lift}_{\mathrm{FH}}(\mathcal S,i_{\mathrm{FH}})$ such that every completion on this branch obeys
-
-```math
-\boxed{
-\operatorname{Lift}_{\mathrm{FH}}(\mathcal S,i_{\mathrm{FH}})
-\le e_{\mathrm{FH}}
-<e_{\max}(K,x_{\min}),}
-\tag{IA-SP12.1R-AOP11}
-```
-
-where $e_{\max}$ is the upper bound in (IA-SP12.1R-AOP3). Hence a lift at least $e_{\max}$ excludes that declared branch. This gate does not cover $N=n$ and $e_{\mathrm{FH}}=0$.
-
-$[\mathrm P]$ **Homogeneous excursion compression (`AOP-R18`).** With $y_i=x_i^{\mathrm{loc}}-1$, an excursion of type $(k,\ell)$ satisfies
-
-```math
-2^{k+\ell}y_{i+1}
-=3^ky_i+2\cdot3^k-2^k(1+2^\ell).
-\tag{IA-SP12.1R-AOP12}
-```
-
-The forcing term vanishes exactly for $(k,\ell)=(1,1)$. A block of $h$ such excursions obeys
-
-```math
-\boxed{
-y_{i+h}=\left(\frac34\right)^hy_i,
+e_q=\operatorname{Lift}_K(w)+qD_K,
 \qquad
-x_i^{\mathrm{loc}}\equiv1\pmod{4^h},
-\qquad
-x_{i+h}^{\mathrm{loc}}\equiv1\pmod{3^h}.}
-\tag{IA-SP12.1R-AOP13}
+x_q=x_{\max}^{\mathrm{FH}}(w)-q2^N,}
+\tag{IA-SP12.3R-AOP35}
 ```
 
-$[\mathrm P]$ **Fixed-linear-scale independent-cylinder barrier
-(`AOP-R19`).** Put $\lambda_3:=\log_2 3$, $\beta_3:=\lambda_3-1$, and fix
-$c\ge6$. For positive rows $(n_\nu,u_\nu)$ with
+with
 
 ```math
-\varepsilon_\nu:=n_\nu-u_\nu\lambda_3\downarrow0,
-\qquad
-z_\nu:=n_\nu-u_\nu,
-\qquad
-u_\nu\to\infty,
+0\le q\le
+\left\lfloor
+\frac{x_{\max}^{\mathrm{FH}}(w)-1}{2^N}
+\right\rfloor.
 ```
 
-the excursion multiplicities
-
-```math
-a_\nu:=2z_\nu-u_\nu,
-\qquad
-b_\nu:=u_\nu-z_\nu
-```
-
-are eventually positive. Every primitive cyclic skeleton formed from these
-multiplicities gives the `AB-R4` alphabet
-$\mathsf A=(1,1)$, $\mathsf B=(2,1)$ with run-tail profile
-$B=(z_\nu,u_\nu-z_\nu)$. Every adjacent modulus is at most $144$. At the
-independent threshold $x_\star=cu_\nu$, an injective assignment has product
-$G_\nu$ satisfying
-
-```math
-\boxed{
-\log G_\nu
-\ge
-z_\nu\log\left(1+\frac1{3(cu_\nu+144z_\nu+144)}\right),
-\qquad
-\liminf_{\nu\to\infty}\log G_\nu
-\ge\frac{\beta_3}{3(c+144\beta_3)}>0.}
-\tag{IA-SP12.2R-AOP14}
-```
-
-Since $\log\Lambda_{n_\nu,u_\nu}=\varepsilon_\nu\log2\to0$, these independent
-matchings eventually survive. If a radius-$R$ independent-progression
-refinement has modulus bound $M_R\le C^R$, avoiding the same lower-bound
-mechanism requires
-
-```math
-\boxed{
-R=\Omega\left(\log\frac1{\varepsilon_\nu}\right),
-\qquad
-\varepsilon_\nu=O(1/u_\nu)\Longrightarrow R=\Omega(\log u_\nu).}
-\tag{IA-SP12.2R-AOP15}
-```
-
-This is a theorem at fixed linear threshold, not at a hypothetical cycle's
-unknown actual $x_{\min}$.
-
-$[\mathrm P]$ **Exact recurrence/product telescoping (`AOP-R20`).** For an
-excursion of type $(k_i,\ell_i)$ put
-
-```math
-n_i^{\mathrm{exc}}:=k_i+\ell_i,
-\qquad
-\varepsilon_i^{\mathrm{exc}}:=n_i^{\mathrm{exc}}-k_i\lambda_3,
-\qquad
-c_i:=1-(2/3)^{k_i}.
-```
-
-Every contiguous actual-minimum segment satisfies
-
-```math
-\boxed{
-\prod_{i=a}^{b-1}\left(1+\frac{c_i}{x_i^{\mathrm{loc}}}\right)
-=2^{\sum_{i=a}^{b-1}\varepsilon_i^{\mathrm{exc}}}
-\frac{x_b^{\mathrm{loc}}}{x_a^{\mathrm{loc}}}.}
-\tag{IA-SP12.2R-AOP16}
-```
-
-Consequently, on a full skeleton,
-
-```math
-\boxed{
-\prod_i\left(1+\frac{c_i}{x_i^{\mathrm{loc}}}\right)=\Lambda_{n,u}
-\iff
-x_{r_{\mathrm{def}}}^{\mathrm{loc}}=x_0^{\mathrm{loc}}.}
-\tag{IA-SP12.2R-AOP17}
-```
-
-Thus exact recurrence-constrained product occupation is equivalent to closure,
-not an independent terminal separator.
-
-$[\mathrm P]$ **Mechanical coefficient-first-hit bound (`AOP-R21`).** Let
-$N$ be the first index with $\varepsilon_{N,K}:=N-K\lambda_3>0$, where $K$ is the prefix
-odd-step count, and let
-$0=j_0<j_1<\cdots<j_{K-1}<N$ be the physical positions of the temporal odd
-steps. Then
-
-```math
-j_t\le\lfloor t\lambda_3\rfloor,
-\qquad
-\mathcal M_K:=\frac13\sum_{t=0}^{K-1}2^{-\{t\lambda_3\}},
-```
-
-```math
-\boxed{
-\frac{\rho(w)}{3^K}\le\mathcal M_K,
-\qquad
-\mathcal M_K\le\frac{319K+344}{1215},
-\qquad
-\mathcal M_K=\frac{K}{6\log2}+o(K).}
-\tag{IA-SP12.2R-AOP18}
-```
-
-Equality in the first inequality holds exactly for
-$j_t=\lfloor t\lambda_3\rfloor$. With
-
-```math
-d_t:=\lfloor t\lambda_3\rfloor-j_t,
-\qquad
-q_t:=\frac13 2^{-\{t\lambda_3\}},
-```
-
-the exact defect and stability bound are
-
-```math
-\boxed{
-\mathcal M_K-\frac{\rho(w)}{3^K}
-=\sum_{t=0}^{K-1}q_t(1-2^{-d_t}),
-\qquad
-\#\{t:d_t>0\}
-<12\left(\mathcal M_K-\frac{\rho(w)}{3^K}\right).}
-\tag{IA-SP12.2R-AOP19}
-```
-
-If the prefix starts at $x_{\min}$, ends at
-$x_{\min}+e_{\mathrm{FH}}$, is proper, and admits the complementary cycle
-return, then
+Hence $x_{\max}^{\mathrm{FH}}(w)\le0$ excludes every positive solution.
+For a proper completed first hit, define
 
 ```math
 \mathcal B_{K;n,u}
-:=\mathcal M_K
-\frac{2^{\varepsilon_{n,u}-\varepsilon_{N,K}}-1}
-{2^{\varepsilon_{n,u}}-1},
-```
-
-```math
-\boxed{
-0<\varepsilon_{N,K}<\varepsilon_{n,u},
-\qquad
-\operatorname{Lift}_K(w)
-\le e_{\mathrm{FH}}
-\le\mathcal B_{K;n,u}.}
-\tag{IA-SP12.2R-AOP20}
-```
-
-The final inequality is strict when $K<u$. Under the endpoint-local-minimum
-hypothesis (IA-SP12.1R-AOP10), the combined endpoint-cylinder lift
-$\operatorname{Lift}_{\mathrm{FH}}(\mathcal S,i_{\mathrm{FH}})$ obeys the same bound.
-
-$[\mathrm P]$ **Closest-row record routing (`AOP-R22`).** Define
-
-```math
-\eta_+(q):=\lceil q\lambda_3\rceil-q\lambda_3.
-```
-
-For the closest positive row $n=\lceil u\lambda_3\rceil$,
-
-```math
-\boxed{
-\eta_+(u)<\eta_+(q)\quad(1\le q<u)
-\Longrightarrow
-\varepsilon_{j,u_j}\le0\quad(0<j<n).}
-\tag{IA-SP12.2R-AOP21}
-```
-
-Thus record denominators enter the full coefficient-first-return branch.
-Every row with $\varepsilon_{n,u}\ge1$ has a proper first hit.
-
-$[\mathrm P]/[\mathrm I]$ **Two-block optimizer-language exclusion
-(`AOP-R23`).** Put
-
-```math
-\mathsf A(x):=\frac{3x+1}{4},
-\qquad
-\mathsf B(x):=\frac{9x+5}{8},
-```
-
-and let $a,b\ge1$, $u=a+2b$, $n=2a+3b$, and $D=2^n-3^u>0$. Integer closure
-of the cyclic two-block word $\mathsf B^b\mathsf A^a$ requires
-
-```math
-\boxed{D\mid9^b-8^b.}
-\tag{IA-SP12.2R-AOP22}
-```
-
-Hence
-
-```math
-\boxed{
+:=
+\mathcal M_K
+\frac{
+2^{\varepsilon_{n,u}-\varepsilon_{N,K}}-1
+}{
 2^{\varepsilon_{n,u}}-1
->3^{-a}\left(1-(8/9)^b\right)
-\Longrightarrow
-\mathsf B^b\mathsf A^a\text{ is nonintegral}.}
-\tag{IA-SP12.2R-AOP23}
-```
-
-On closest positive rows, $a=(2\lambda_3-3)u+O(1)$. The imported explicit
-two-logarithm bound
-
-```math
-n\log2-u\log3\ge\exp[-O((\log u)^2)]
-```
-
-eventually dominates the exponentially small right side of
-(IA-SP12.2R-AOP23), so every sufficiently large closest-row two-block word is
-excluded. No explicit onset is claimed here.
-
-$[\mathrm P]$ **Optimizer-language nonlinear laws (`AOP-R24`).** For
-$x>1$, put $\phi(x):=\log((x-1)/(x+5))$. Then
-
-```math
-\boxed{
-\phi(\mathsf A x)-\phi(x)
-=-\log\left(1+\frac2{x+5}\right),
-\qquad
-\phi(\mathsf B x)-\phi(x)
-=\log\left(1+\frac2{3(x-1)}\right),}
-\tag{IA-SP12.2R-AOP24}
-```
-
-and
-
-```math
-\boxed{
-(\mathsf B\circ\mathsf A)(x)
--(\mathsf A\circ\mathsf B)(x)=\frac3{16}.}
-\tag{IA-SP12.2R-AOP25}
-```
-
-The cyclic sum of (IA-SP12.2R-AOP24) is an exact projective balance. These
-identities do not prove fixed-block exclusion beyond the two-block family.
-
-$[\mathrm P]$ **Optimizer excursion classification and transition
-compression (`AOP-R25`).** Put
-
-```math
-a:=2z-u,
-\qquad
-b:=u-z,
-\qquad
-\mathsf A:=(1,1),
-\qquad
-\mathsf B:=(2,1).
-```
-
-Every skeleton with optimizer profile
-$B^\star=(z,u-z,0,\ldots)$ consists of exactly $a$ copies of $\mathsf A$
-and $b$ copies of $\mathsf B$, and every cyclic ordering of this content has
-profile $B^\star$. If $\gcd(a,b)=1$, every such cyclic word is primitive and
-
-```math
-\boxed{
-\#\mathcal N_{a,b}^{\mathrm{prim}}
-=\frac1z\binom za.}
-\tag{IA-SP12.2R-AOP26}
-```
-
-Define the transition-block count by
-$\tau_{\mathrm{tr}}:=N_{\mathsf{AB}}=N_{\mathsf{BA}}$. Its transition counts are
-
-```math
-\boxed{
-N_{\mathsf{AA}}=a-\tau_{\mathrm{tr}},
-\qquad
-N_{\mathsf{AB}}=N_{\mathsf{BA}}=\tau_{\mathrm{tr}},
-\qquad
-N_{\mathsf{BB}}=b-\tau_{\mathrm{tr}}.}
-\tag{IA-SP12.2R-AOP27}
-```
-
-Consequently, for every threshold $x_\star>0$, two optimizer skeletons with
-the same $(a,b,\tau_{\mathrm{tr}})$ have the same value of
-$\operatorname{MatchCap}_{x_\star}$.
-
-More generally, when every even-run length is one, put
-
-```math
-N_{k\ell}:=\#\{i:K_{i-1}^{\mathrm{odd}}=k,
-K_i^{\mathrm{odd}}=\ell\},
-\qquad
-m_\ell^{\mathrm{run}}:=\#\{i:K_i^{\mathrm{odd}}=\ell\}.
+}.
 ```
 
 Then
 
 ```math
 \boxed{
-\sum_kN_{k\ell}=m_\ell^{\mathrm{run}},
+0<\varepsilon_{N,K}<\varepsilon_{n,u},
 \qquad
-\sum_\ell N_{k\ell}=m_k^{\mathrm{run}},}
-\tag{IA-SP12.2R-AOP28}
+\operatorname{Lift}_K(w)\le e\le\mathcal B_{K;n,u},
+\qquad
+q\le
+\left\lfloor
+\frac{
+\mathcal B_{K;n,u}-\operatorname{Lift}_K(w)
+}{D_K}
+\right\rfloor.}
+\tag{IA-SP12.2R-AOP20}
 ```
 
-and transition $(k,\ell)$ has weight
-$c_\ell=1-(2/3)^\ell$ and adjacent cylinder
+The upper bound is strict when $K<u$, and the exact budget is
 
 ```math
 \boxed{
-\begin{aligned}
-x_i^{\mathrm{loc}}&\equiv-2^{-1}\pmod{3^k},\\
-x_i^{\mathrm{loc}}&\equiv
-2^\ell3^{-\ell}(1+2)-1\pmod{2^{\ell+2}},\\
-M_{k\ell}^{\mathrm{adj}}&=2^{\ell+2}3^k.
-\end{aligned}}
-\tag{IA-SP12.2R-AOP29}
+\Delta_K^{\mathrm{mech}}(w)
++(2^{\varepsilon_{N,K}}-1)x
++2^{\varepsilon_{N,K}}e
+=\mathcal M_K.}
+\tag{IA-SP12.3R-AOP36}
 ```
 
-Thus the independent matching functional depends only on the directed
-transition-count matrix $(N_{k\ell})$, not on the full cyclic ordering.
-
-$[\mathrm P]$ **Scale-aware bounded-cylinder matching loss (`AOP-R26`).**
-Let a skeleton have $r_{\mathrm{def}}\ge1$ local minima, with the $i$th state
-restricted to one progression of modulus $M_i\le M$ and weight $0<c_i<1$.
-For every $x_\star>0$, there is an injective assignment $(y_i)$ using only
-the first $r_{\mathrm{def}}$ candidates at least $x_\star$ in each progression such
-that
-
-```math
-x_\star\le y_i<x_\star+Mr_{\mathrm{def}},
-```
-
-and
+Under the imported verified basin $x_{\min}\ge2^{71}$, every proper first
+hit satisfies
 
 ```math
 \boxed{
-\operatorname{MatchCap}_{x_\star}(\mathcal S)
-\ge
-\sum_{i=1}^{r_{\mathrm{def}}}
-\log\left(1+\frac{c_i}{x_\star}\right)
--\frac{Mr_{\mathrm{def}}^2}{x_\star^2}.}
-\tag{IA-SP12.2R-AOP30}
+0<\frac NK-\lambda_3
+<1.604202733164594\times10^{-22},
+\qquad
+K\ge72{,}057{,}431{,}991.}
+\tag{IA-SP12.3R-AOP37}
 ```
 
-In particular,
+If a proper first hit has $K=u$, its complementary return consists entirely
+of
+
+```math
+\ell_{\mathrm{even}}
+:=n-\lceil u\lambda_3\rceil\ge1
+```
+
+even steps and obeys
 
 ```math
 \boxed{
-\sum_{i=1}^{r_{\mathrm{def}}}
-\log\left(1+\frac{c_i}{x_\star}\right)
--\log\Lambda_{n,u}
->\frac{Mr_{\mathrm{def}}^2}{x_\star^2}
-\Longrightarrow
-\operatorname{MatchCap}_{x_\star}(\mathcal S)>\log\Lambda_{n,u}.}
-\tag{IA-SP12.2R-AOP31}
-```
-
-Under the critical scaling
-
-```math
-r_{\mathrm{def}}=\Theta(u),
-\qquad
-x_\star=\Theta\left(\frac{u}{\varepsilon_{n,u}}\right),
-\qquad
-\frac{Mr_{\mathrm{def}}^2}{x_\star^2}
-=O(M\varepsilon_{n,u}^2).
-\tag{IA-SP12.2R-AOP32}
-```
-
-Thus fixed bounded moduli perturb this independent relaxation only at second
-order. This does not assert survival at an unspecified actual $x_{\min}$ and
-does not incorporate recurrence or other relational constraints.
-
-$[\mathrm P]$ **Terminal-even first-hit classification (`AOP-R27`).** For a
-proper coefficient first hit from $x_{\min}$ to
-$x_{\min}+e_{\mathrm{FH}}$ with odd-step count $K$ and
-$N=\lceil K\lambda_3\rceil<n$, if $K=u$, put
-
-```math
-\ell_{\mathrm{even}}:=n-\lceil u\lambda_3\rceil\ge1.
-```
-
-The complementary return then consists of exactly $\ell_{\mathrm{even}}$
-even steps and
-
-```math
-\boxed{
-x_{\min}+e_{\mathrm{FH}}=2^{\ell_{\mathrm{even}}}x_{\min},
-\qquad
-e_{\mathrm{FH}}=(2^{\ell_{\mathrm{even}}}-1)x_{\min}.}
+e_{\mathrm{FH}}
+=(2^{\ell_{\mathrm{even}}}-1)x_{\min}.}
 \tag{IA-SP12.2R-AOP33}
 ```
 
-On a closest positive row, every proper first hit instead has $K<u$, so
+On a closest positive row $n=\lceil u\lambda_3\rceil$, every proper
+first hit instead has $K<u$ and
+$e_{\mathrm{FH}}<\mathcal B_{K;n,u}$.
+
+$[\mathrm P]$ **Ballot-root and completion backbone
+(`AOP-R41`--`AOP-R43`).** On the maximal-run one-even face, where every
+excursion has one even step, let
+$\mathbf k=(k_1,\ldots,k_R)\in\mathbb N^R$ and put
+
+```math
+e(k):=1-\beta_3k,
+\qquad
+s_j:=\sum_{i=1}^je(k_i),
+\qquad
+\mathcal C_R
+:=
+\left\{
+\mathbf k:
+s_j<0\ (1\le j\le R)
+\right\}.
+```
+
+Write $x_j$ for the local minimum after $j$ excursions. Coefficient ballot
+implies
+
+```math
+\boxed{x_j>x_0\quad(1\le j\le R).}
+\tag{IA-SP12.3R-AOP50}
+```
+
+For every $\mathbf k\in\mathcal C_R$ with predecessor $h\ge1$, the exact
+root progression is
 
 ```math
 \boxed{
-n=\lceil u\lambda_3\rceil,
-\quad N<n
-\Longrightarrow
-K<u,
-\quad
-e_{\mathrm{FH}}<\mathcal B_{K;n,u}.}
-\tag{IA-SP12.2R-AOP34}
+x\equiv r_{h,\mathbf k}\pmod{M_{h,\mathbf k}},
+\qquad
+M_{h,\mathbf k}
+=3^h2^{1+\sum_{i=1}^R(k_i+1)}.}
+\tag{IA-SP12.3R-AOP50a}
 ```
 
-**Coefficient-stopping comparison only.** In the terminology of
-Rozier--Terracol, the least $N$ with $3^K/2^N<1$ is the coefficient stopping
-time. Their coefficient-stopping conjecture and paradoxical-sequence results
-are comparison context only. No `AOP-R21`--`AOP-R22` conclusion imports a
-theorem from that paper.
+Writing
+$Z_R(h):=\sum_{\mathbf k\in\mathcal C_R}M_{h,\mathbf k}^{-1}$ gives
 
+```math
+\boxed{
+\frac{11}{216\cdot3^h2^{R+1}}
+\le Z_R(h)\le\frac1{3^h2^{R+1}},
+\qquad
+\lim_{R\to\infty}Z_R(h)^{1/R}=\frac12.}
+\tag{IA-SP12.3R-AOP51}
+```
 
-#### 8.1.1 Scope and noncompression guards
+Put
 
-$[\mathrm N]$ **Fixed-radius independent matching as a uniform separator at
-fixed linear threshold.** By (IA-SP12.2R-AOP14)--(IA-SP12.2R-AOP15), every
-bounded-radius independent-progression relaxation eventually admits closest-row
-optimizer-profile matchings at $x_\star=cu$, $c\ge6$. This does not close
-`AOP-R16` at a hypothetical cycle's unknown actual $x_{\min}$, nor any
-relational theorem that couples several cylinders before assignment.
-At the critical scale, (IA-SP12.2R-AOP30)--(IA-SP12.2R-AOP32) show that
-bounded-cylinder distinctness costs only $O(M\varepsilon_{n,u}^2)$; this is
-still a statement about the independent relaxation, not actual recurrence.
+```math
+\eta_+(q):=\lceil q\lambda_3\rceil-q\lambda_3.
+```
 
-$[\mathrm N]$ **Exact recurrence-constrained product strengthening.** By
-(IA-SP12.2R-AOP16)--(IA-SP12.2R-AOP17), imposing the full recurrence makes
-the product identity equivalent to exact closure. It is not a distinct
-terminal obstruction.
+On a strict upper-record row
 
-$[\mathrm N]$ **Standalone envelope, plateau, and projected-factor routes.**
-The `AOP-R15` run-tail optimization is solved but does not exclude every row.
-Knight plateau preprocessing and maximization of
-$D/\gcd(D,Q_L^{\mathrm K}(\gamma))$ remain diagnostic unless coupled by a
-new theorem to first-hit order, a positive lift, complementary return, or
-actual-state complexity. Proper-factor absorption is not full-$D$ closure.
+```math
+n=\lceil u\lambda_3\rceil,
+\qquad
+\eta_+(u)<\eta_+(q)
+\quad(1\le q<u),
+```
 
-$[\mathrm N]$ **Unproved block extrapolation.** `AOP-R23` proves only the
-two-block $\mathsf A/\mathsf B$ family. Neither eventual exclusion for every
-fixed block count nor an $\Omega(u/\log u)$ alternation theorem has been
-proved.
+a ballot prefix with
+$K:=\sum_i k_i$ odd steps extends to a full coefficient-first-return word
+whenever
 
-$[\mathrm N]$ **Transition compression and terminal-even classification are
-not exclusions.** `AOP-R25` compresses independent matching to transition
-counts but does not create a matching deficit. `AOP-R27` identifies the
-$K=u$ complementary return exactly but does not rule out its equality branch.
+```math
+q_2:=u-z+R-K\ge0,
+\qquad
+q_1:=2z-u+K-2R\ge0,
+```
 
+by appending $q_2$ runs of length two and $q_1$ runs of length one. If
+
+```math
+D_{\mathrm{back}}
+:=
+\lfloor\beta_3K\rfloor-R,
+\qquad
+K+3D_{\mathrm{back}}<u,
+```
+
+a defect-efficient completion satisfies, with the analogous full-row
+mechanical defect,
+
+```math
+\boxed{
+\Delta_u^{\mathrm{mech}}
+\le\frac K3+D_{\mathrm{back}}
+\le\left(\frac13+\beta_3\right)K.}
+\tag{IA-SP12.3R-AOP52}
+```
+
+For the natural cylinder measure, put
+$S_R(\mathbf k):=\sum_i(k_i-2)_+$. Then
+
+```math
+\boxed{S_R/R\longrightarrow\frac12}
+\tag{IA-SP12.3R-AOP53}
+```
+
+in conditional probability on $\mathcal C_R$. For every
+$\eta_R\downarrow0$, if
+
+```math
+Z_R^{\mathrm{sh}}(h;\eta_R)
+:=
+\sum_{\substack{
+\mathbf k\in\mathcal C_R\\
+S_R(\mathbf k)\le\eta_RR
+}}
+M_{h,\mathbf k}^{-1},
+```
+
+then
+
+```math
+\boxed{
+\limsup_{R\to\infty}
+\left(
+\frac{Z_R^{\mathrm{sh}}(h;\eta_R)}{Z_R(h)}
+\right)^{1/R}
+\le2q_\star<1,}
+\tag{IA-SP12.3R-AOP53a}
+```
+
+where
+
+```math
+q_\star
+:=
+\frac{
+\exp\!\left(
+H\!\left(\frac{2-\lambda_3}{\lambda_3-1}\right)
+\right)
+}{
+4\,2^{(2-\lambda_3)/(\lambda_3-1)}
+}
+=0.279290888954511\ldots,
+\qquad
+H(t):=-t\log t-(1-t)\log(1-t).
+```
+
+Thus every fixed- or sublinear-depth hierarchy is exponentially negligible.
+The smallest bounded alphabet with negative coefficient-debt drift is
+$1\le k_i\le4$. If $Z_R^{(\le4)}(h)$ restricts $Z_R(h)$ to that alphabet,
+then
+
+```math
+\boxed{
+Z_R^{(\le4)}(h)
+=\Theta_h\!\left(\left(\frac{15}{32}\right)^R\right).}
+\tag{IA-SP12.3R-AOP54}
+```
+
+Natural density and cylinder pressure do not control the maximum gap of the
+actual residue union in a prescribed Archimedean interval.
+
+#### 8.1.1 Reduced AOP scope and stopping boundary
+
+The following promoted results remain valid in the governing AOP results
+file but are intentionally omitted as independent packet imports:
+
+- `AOP-R3`--`AOP-R10`: derived packing, support, and finite-capacity
+  refinements that supply no surviving separator; the `AOP-R7` affine-trace
+  identity is another exact closure-fiber representation, already subsumed
+  by the common whole-language target;
+- `AOP-R13`--`AOP-R20`: adjacent-cylinder capacity, optimizer,
+  independent-matching, older CRT, homogeneous-compression, and
+  recurrence-telescoping machinery; `AOP-R28` supersedes the older first-hit
+  lift gate, while exact recurrence-constrained product occupation is
+  equivalent to closure;
+- `AOP-R22`--`AOP-R26`: record routing, two-block optimizer exclusion,
+  optimizer nonlinear laws, transition compression, and bounded-cylinder
+  matching loss; and
+- `AOP-R30`--`AOP-R40`: optimizer quotas and transition floors,
+  independent-matching scales, raw-profile gaps, optimizer restoration,
+  bounded or sublinear root windows, profile-depth matching, and scalar
+  delay-cone bounds.
+
+The exact finite witness
+
+```math
+(K,N,D_K)=(3,5,5),
+\qquad
+(j_0,j_1,j_2):(0,1,3)\longmapsto(0,1,2),
+\qquad
+(\rho,\operatorname{Lift}_K,x_{\max}^{\mathrm{FH}})
+:(23,4,-21)\longmapsto(19,2,-9)
+```
+
+also falsifies monotone lift control by delay support, delay magnitude, or
+mechanical defect. Together with the retained pressure boundary, the omitted
+results close
+
+```math
+\boxed{
+\text{raw profile optimization}
++\text{independent matching}
++S_R=o(R)\text{ root windows}
++\text{scalar delay metrics}}
+\tag{IA-SP12.3R-AOP55}
+```
+
+as the developed AOP cycle-exclusion architecture. This is a
+mechanism-specific stopping decision, not an impossibility theorem for every
+actual-orbit or residue argument. The only retained local re-entry interfaces
+are the profile-independent residue-gap and full proper-first-hit modular
+anti-concentration problems stated in Section 9.4; IA's broader nonlinear
+actual-orbit or cross-row interface remains open.
 
 ## 9. Open Interfaces
 
@@ -2605,32 +2371,89 @@ The two conclusions are incompatible and would prove positive exclusion. The str
 
 ### 9.4 Actual-orbit completion
 
-$[\mathrm O]$ The actual-orbit completion interface is now the disjunction
+$[\mathrm O]$ The exact coefficient-first-hit completion interface is
 
 ```math
 \boxed{
 \begin{array}{ll}
 N<n:&
-\operatorname{Lift}_K(w)>\mathcal B_{K;n,u}
-\text{ generally, or }
-\operatorname{Lift}_K(w)\ge\mathcal B_{K;n,u}
-\text{ when }K<u,\\[1mm]
+\text{for every primitive proper first-hit word, prove }\\
+&x_{\max}^{\mathrm{FH}}(w)\le0,
+\text{ or }
+\operatorname{Lift}_K(w)>\mathcal B_{K;n,u},
+\text{ or no admissible lattice parameter }q
+\text{ completes the return};\\[1mm]
 N=n:&
 \text{exclude zero displacement on the primitive coefficient-first-return language}.
 \end{array}}
 \tag{IA-SP12R-O5}
 ```
 
-Equivalent endpoint-cylinder lower bounds may replace $\operatorname{Lift}_K$
-when (IA-SP12.1R-AOP10) applies. Fixed-block $\mathsf A/\mathsf B$ exclusion
-beyond two blocks and any growing-window cylinder theorem remain open. These
-request-neutral interfaces do not change the status of the global-identity,
-norm-separator, legal-kernel, signed, or noncoprime interfaces.
+On the proper branch, (IA-SP12.3R-AOP35)--(IA-SP12.3R-AOP37) reduce the
+positive solutions to an exact finite lattice at each word and force
+$K\ge72{,}057{,}431{,}991$ under the verified basin. The delay-support and
+delay-magnitude bounds remain too broad, and scalar monotonicity of the least
+lift is false. The missing theorem is complementary-return exclusion or a
+theorem controlling the exact residue observable
 
-For closest positive rows, (IA-SP12.2R-AOP34) removes the terminal-even
-subbranch from every proper first hit, so the $K<u$ exclusion threshold in
-(IA-SP12R-O5) applies. On nonclosest rows, the surviving $K=u$ branch has the
-exact all-even return displacement (IA-SP12.2R-AOP33), whose incompatibility
+```math
+3^{-K}\rho(w)\pmod{D_K}
+\tag{IA-SP12R-O5b}
+```
+
+over the full coefficient-ballot delay cone by modular anti-concentration,
+inverse-additive structure, or a character estimate tied to the exact budget.
+Delay amount alone is insufficient, and a bounded-delay shell is not an
+asymptotic model of this language.
+
+On the full-return branch,
+
+```math
+\Delta_u^{\mathrm{mech}}(w)
++(2^{\varepsilon_{n,u}}-1)x_{\min}
+=\mathcal M_u.
+\tag{IA-SP12.3R-AOP56}
+```
+
+The natural ballot-cylinder measure is dominated by linear-depth prefixes,
+so the surviving full-return interface is pointwise residue geometry rather
+than another fixed- or sublinear-depth cylinder count. For fixed predecessor
+run $h$, define
+
+```math
+\mathscr U_R^{(4)}
+:=
+\bigcup_{\substack{\mathbf k\in\mathcal C_R\\1\le k_i\le4}}
+\left(r_{h,\mathbf k}+M_{h,\mathbf k}\mathbb Z\right),
+```
+
+```math
+G_R^{(4)}
+:=
+\sup\left\{
+b-a:
+a<b,
+(a,b)\cap\mathscr U_R^{(4)}=\varnothing
+\right\}.
+```
+
+A profile-independent residue-gap theorem with row-uniform constants $C>0$
+and $A\ge0$ of the form
+
+```math
+\boxed{
+G_R^{(4)}
+\le C R^A\left(\frac{32}{15}\right)^R}
+\tag{IA-SP12R-O5a}
+```
+
+would be a materially new interface; natural density or translated candidate
+counts do not imply it. No such theorem is established.
+
+On closest positive rows, the retained §8.1 routing excludes the
+terminal-even subbranch from every proper first hit, so the $K<u$ threshold
+in (IA-SP12R-O5) applies. On nonclosest rows, the surviving $K=u$ branch has
+the exact all-even displacement (IA-SP12.2R-AOP33), whose incompatibility
 with the first-hit lift and upper bound remains unproved.
 
 

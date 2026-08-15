@@ -3603,6 +3603,259 @@ Source:
   Substitution in the exact first-hit budget gives the corresponding
   lift-dependent delay ceiling.
 
+- **One-even ballot cylinders and pressure (AOP-R41).** — *Proved on the
+  maximal-run one-even face.* For arbitrary odd-run lengths $k_i\ge1$,
+  coefficient ballot implies exact excursion-boundary root order, and the
+  disjoint radius-$R$ cylinder density satisfies
+
+  ```math
+  \frac{11}{216\cdot3^h2^{R+1}}
+  \le Z_R(h)\le\frac1{3^h2^{R+1}},
+  \qquad
+  \lim_{R\to\infty}Z_R(h)^{1/R}=\frac12.
+  ```
+
+  This is a natural-density statement, not pointwise persistence in a fixed
+  return interval.
+
+- **Ballot-prefix completion and defect-efficient rejoining (AOP-R42).** —
+  *Proved for strict upper-record rows on the maximal-run one-even face.* A
+  prefix with $R$ excursions and $K$ odd steps extends to the declared row
+  whenever
+
+  ```math
+  q_2=b+R-K\ge0,
+  \qquad
+  q_1=a+K-2R\ge0.
+  ```
+
+  If $D=\lfloor\beta_3K\rfloor-R$ and $K+3D<u$, it also admits a mechanical
+  rejoining with
+
+  ```math
+  \Delta_u^{\mathrm{mech}}
+  \le\frac K3+D
+  \le\left(\frac13+\beta_3\right)K.
+  ```
+
+- **Linear-depth dominance and the length-four transition (AOP-R43).** —
+  *Proved for the natural cylinder measure of AOP-R41.* Pressure-dominant
+  prefixes have $S_R/R\to1/2$, while every $S_R=o(R)$ hierarchy has relative
+  exponential rate at most
+
+  ```math
+  2q_\star=0.558581777909023\ldots<1.
+  ```
+
+  The alphabet $1\le k\le4$ is the smallest bounded one with negative
+  coefficient-debt drift and
+
+  ```math
+  Z_R^{(\le4)}(h)
+  =\Theta_h\!\left((15/32)^R\right).
+  ```
+
+### 1.2n Tractability boundary
+
+Source:
+[`tractability-boundary-results.md`](integer-admissibility/tractability-boundary/tractability-boundary-results.md).
+
+- **Exact order-ideal specialization of the legal flat-core language
+  (TB-R1).** — *Proved on positive coprime rows with $0<z<u$ and $D>1$.*
+  If $P_{u,z}$ is the rational-Catalan gap poset and
+
+  ```math
+  \mathscr H_{P_{u,z}}(\mathbf T)
+  =\sum_{I\in J(P_{u,z})}\prod_{g\in I}T_g,
+  ```
+
+  then the complete flat-core enumerator is exactly
+
+  ```math
+  \mathcal E^{\mathrm{flat}}_{u,z}(\mathbf Z)
+  =\mathbf Z^1\mathscr H_{P_{u,z}}
+  \left(T_g=\mathbf Z^{(\alpha-1)\alpha^g}\right).
+  ```
+
+  Its identity coefficient is the legal flat-core zero count. The enumerator
+  is theorem-local; only its identity coefficient is identified with the
+  canonical mask zero fiber.
+
+- **Connected-poset irreducibility (TB-R2).** — *Proved for every nonempty
+  finite poset.* Its multivariate order-ideal polynomial is irreducible over
+  $\mathbb Z$ exactly when its undirected Hasse graph is connected. The
+  rational-Catalan gap poset is connected, so its complete unspecialized legal
+  polynomial is irreducible. This does not control factorization after
+  arithmetic specialization.
+
+- **Maximal-ideal obstruction to the canonical norm separator (TB-R3).** —
+  *Proved on positive coprime rows with $0<z<u$ and $D>1$; repayment
+  divisibility imports RBN-R7.* For the coordinatewise maximal legal ideal,
+
+  ```math
+  \mathfrak N_u(W_{L_{\max}})
+  =2^{z-1}(2^z-1)^{u-1}>D.
+  ```
+
+  Hence the canonical determinant/resultant norm cannot satisfy the all-legal
+  strict bound required by the declared Archimedean separator. No other norm
+  or independently reduced subclass is excluded.
+
+- **Infinite nonlegal interval kernels (TB-R4).** — *Proved on positive
+  coprime rows with $D>1$.* If
+  $r=\operatorname{ord}_{(\mathbb Z/D\mathbb Z)^\times}(\alpha)$ and
+  $a=kr-n>0$, then
+
+  ```math
+  C_a(Y)=1-Y^a+Y^{a+z},
+  \qquad C_a(\alpha)=0.
+  ```
+
+  These infinitely many kernels have coefficients in $\{-1,0,1\}$,
+  $C_a(0)=C_a(1)=1$, and one-interval gap support, but all violate semimodule
+  $z$-predecessor closure. They are not legal counterexamples.
+
+- **Full-Apéry complementary-resultant gate (TB-R5).** — *Proved on positive
+  coprime rows with $0<z<u$ and $D>1$.* For the $u$-Apéry polynomial $A_L$,
+  both resultants
+
+  ```math
+  R_2^{\mathrm{Ap}}=|\operatorname{Res}(2Y^u-1,A_L)|,
+  \qquad
+  R_3^{\mathrm{Ap}}=|\operatorname{Res}(3Y^z-2,A_L)|
+  ```
+
+  are nonzero, and admissibility implies that $D$ divides both and their gcd.
+  This extends the complementary two-Knight resultant interface to the full
+  Apéry language.
+
+- **Canonical Apéry diagonal/off-diagonal decomposition (TB-R6).** — *Proved
+  on positive coprime rows with $0<z<u$ and $D>1$, including row primes
+  dividing $uz$.* The capped paired-resultant factor has the exact canonical
+  decomposition
+
+  ```math
+  H_{\mathrm{pair}}^{\mathrm{Ap}}
+  =
+  H_{\mathrm{diag}}^{\mathrm{Ap}}
+  H_{\mathrm{off}}^{\mathrm{Ap}},
+  \qquad
+  H_{\mathrm{diag}}^{\mathrm{Ap}}
+  =
+  \gcd(D,A_L(\alpha)).
+  ```
+
+  Root-label recovery yields the original triple-intersection quotient. The
+  prime-power refinement separates distinguished depth, off-root length, and
+  one-sided ramified thickness, and reduces the remaining scalar-resultant
+  target to a global no-complete-split-cover assertion.
+
+- **Exact legal split-root saturation witnesses (TB-R7).** — *Proved by two
+  nonzero primitive legal profiles.* At $(u,z,p)=(10,9,17)$ with
+  $p\nmid uz$, and at $(u,z,p)=(11,10,5)$ with $p\mid z$, one has
+
+  ```math
+  d_p^{\mathrm{Ap}}(L)=0,
+  \qquad
+  s_p^{\mathrm{off}}(L)=1=v_p(D).
+  ```
+
+  Thus a complete prime component of the two-resultant gcd can be supplied
+  off-diagonally while the distinguished endpoint is nonzero. This falsifies
+  the local resultant separator on the legal primitive domain but does not
+  falsify the global $D\nmid G_{\cap}^{\mathrm{Ap}}$ target.
+
+### 1.2o Catalan cofactor avoidance
+
+Source:
+[`catalan-cofactor-avoidance-results.md`](integer-admissibility/catalan-cofactor-avoidance/catalan-cofactor-avoidance-results.md).
+
+- **Positive lift and complete $z=u-1$ exclusion (CCA-R1).** — *Proved for
+  every integer $u\ge3$ and every legal profile on the primitive row
+  $(n,u)=(2u-1,u)$.* With
+
+  ```math
+  \mathcal B_u(L)
+  =\sum_{r=0}^{u-1}3^r2^{2u-2-2r-h_r},
+  ```
+
+  one has
+
+  ```math
+  2^{2u-2}A_L(3/4)\equiv\mathcal B_u(L)\pmod D,
+  ```
+
+  while $\mathcal B_u(L)$ is odd and congruent to $1$ modulo $3$. For
+  $u\ge4$, $0<\mathcal B_u(L)<4D$, so the only possible quotient levels
+  $D,2D,3D$ are impossible; the two $u=3$ lifts are checked directly. Thus
+  $A_L(3/4)\not\equiv0\pmod D$ for every legal $L$. Hence this entire infinite
+  row family contains no positive integer cycle.
+
+- **Bounded-multiple separator (CCA-R2).** — *Proved as an abstract arithmetic
+  lemma.* If $D\mid N$, $0<N<KD$, and every level $kD$ with $1\le k<K$ is
+  excluded modulo an auxiliary modulus, then the endpoint is excluded. This
+  strictly weakens the need for an all-legal $N<D$ separator.
+
+- **Plane-tree language and integral near-kernel (CCA-R3).** — *Proved on
+  $z=u-1$.* The legal heights give exactly the Łukasiewicz outdegree words of
+  rooted plane trees on $u$ vertices, hence $C_{u-1}$ profiles. Their positive
+  weights satisfy
+
+  ```math
+  2^{\delta_r+1}b_{r+1}=3b_r,
+  \qquad
+  2b_0-3b_{u-1}=D.
+  ```
+
+- **Diagonal-free cyclotomic support decomposition (CCA-R4).** — *Proved for
+  squarefree $D$ on $z=u-1$, including primes dividing $u(u-1)$.* The
+  distinguished root is removed exactly, giving nonzero cyclotomic resultants
+  $\Omega_2,\Omega_3$ and
+
+  ```math
+  H_{\mathrm{diag}}^{\mathrm{Ap}}
+  =\gcd(D,\mathcal B_u),
+  \qquad
+  H_{\mathrm{pair}}^{\mathrm{Ap}}
+  =\gcd(D,\mathcal B_u\Omega_\cap).
+  ```
+
+- **Injective two-adic lift decoder and exact extremes (CCA-R5).** — *Proved
+  on $z=u-1$.* Successive least two-adic valuations uniquely recover every
+  legal height from $\mathcal B_u(L)$. The exact lift range is
+
+  ```math
+  4^{u-1}+3^u-3\cdot2^{u-1}
+  \le\mathcal B_u(L)\le
+  4^u-3^u.
+  ```
+
+- **Finite quotient levels and generalized Collatz decoder
+  (CCA-R6--CCA-R7).** — *Proved for squarefree complete paired signatures,
+  with the displayed residual-legality conditions for the converse.* If $m$
+  is the off-prime product, then
+
+  ```math
+  \mathcal B_u(L)=\frac{kD}{m},
+  \qquad
+  k\text{ odd},
+  \qquad
+  k\equiv2m\pmod3,
+  \qquad
+  \gcd(k,m)=1.
+  ```
+
+  Each candidate level has at most one legal profile and is decoded by
+  $a_{r-1}=3a_r+m2^{v_2(a_r)}$; its odd parts obey the exact map
+  $\tau_m(q)=(3q+m)/2^{v_2(3q+m)}$.
+
+- **Single-$5$ off-signature exclusion (CCA-R8).** — *Proved for squarefree
+  $D$, $u\ge7$, and complete paired covers with exact off-prime set
+  $\{5\}$.* Quotient bounds and congruences force
+  $\mathcal B_u(L)=7D/5$, but the $\tau_5$ orbit of $7$ enters
+  $19\to31\to49\to19$ and never reaches the required endpoint odd part $3$.
+  Therefore this signature cannot give a complete false resultant cover.
+
 ### 1.3 AB minimax
 
 Source: [`ab-minimax-results.md`](ab-minimax/ab-minimax-results.md).
