@@ -1,0 +1,1103 @@
+# CCA Near-Critical Lift — Theory Return
+
+The strongest surviving construction is not a bounded positive lift of the (z=u-1) type. Near criticality makes such boundedness fail for a structural reason. What does survive is:
+
+1. an exact positive **record-row height lift** whose quotient is the least cycle state;
+2. a rowwise mechanical envelope placing that state below (2^{75}) on the displayed row;
+3. a legality-preserving cap theorem forcing the unresolved tail into a very thin, highly (2)-divisible least-residue set; and
+4. a 76-bit local decoder that determines the entire least state from the first 76 odd phases.
+
+The last two items give a computation-ready completion problem that does not require factoring (D), squarefreeness, resultants, or a full (u)-length profile.
+
+The packet identifies (D\mid\rho(w(L))), flat-core vanishing, and terminal tower vanishing as one exact zero fiber, with no general exclusion theorem.  The derivation below uses the legal bridge inequalities and associated word construction, together with the standard numerator formula.  
+
+---
+
+## 1. Strict-record floor identity
+
+Write
+
+[
+\lambda:=\log_2 3,
+\qquad
+\varepsilon:=n-u\lambda>0,
+\qquad
+\bar\varepsilon:=\frac{\varepsilon}{u},
+\qquad
+\delta:=2^\varepsilon-1=\frac{D}{3^u}.
+]
+
+Suppose first that ((n,u)) is a strict upper-record row:
+
+[
+n=\lceil u\lambda\rceil,
+\qquad
+\varepsilon<
+\eta_+(q):=\lceil q\lambda\rceil-q\lambda
+\quad(1\le q<u).
+\tag{CCA.1}
+]
+
+For a legal bridge, induction from
+
+[
+L_0=0,\qquad L_{t+1}\le L_t+a_t
+]
+
+gives
+
+[
+0\le L_t\le U_t.
+\tag{CCA.2}
+]
+
+Let (j_t) be the physical position of the (t)-th one-bit. Since
+
+[
+\sum_{i=0}^{t-1}g_i=U_t-L_t,
+]
+
+one has
+
+[
+j_t=t+U_t-L_t.
+\tag{CCA.3}
+]
+
+Now
+
+[
+t+U_t=\left\lfloor\frac{tn}{u}\right\rfloor.
+]
+
+For (0<t<u),
+
+[
+0<\frac{t\varepsilon}{u}<\varepsilon<\eta_+(t),
+]
+
+so adding (t\varepsilon/u) to (t\lambda) does not cross the next integer. Therefore
+
+[
+\boxed{
+t+U_t=\lfloor t\lambda\rfloor,
+\qquad
+j_t=\lfloor t\lambda\rfloor-L_t.
+}
+\tag{CCA.4}
+]
+
+This is the exact point at which strict-record arithmetic enters.
+
+---
+
+## 2. Exact positive height lift
+
+The word numerator is
+
+[
+\rho(w(L))
+==========
+
+\sum_{t=0}^{u-1}
+2^{j_t}3^{u-1-t}.
+]
+
+Using (CCA.4),
+
+[
+\frac{2^{j_t}}{3^t}
+===================
+
+2^{-L_t-{t\lambda}}.
+]
+
+Hence:
+
+[
+\boxed{
+\rho(w(L))
+==========
+
+3^{u-1}
+\sum_{t=0}^{u-1}
+2^{-L_t-{t\lambda}}.
+}
+\tag{CCA.5}
+]
+
+Although the right side is written with irrational-looking factors, it is exactly an integer term by term because
+
+[
+3^{u-1}2^{-L_t-{t\lambda}}
+==========================
+
+2^{\lfloor t\lambda\rfloor-L_t}3^{u-1-t}.
+]
+
+Define
+
+[
+\mathscr A_u(L)
+:=
+\sum_{t=0}^{u-1}
+2^{-L_t-{t\lambda}},
+\qquad
+\mathcal M_u
+:=
+\frac13\sum_{t=0}^{u-1}2^{-{t\lambda}}.
+]
+
+If (L) is admissible and
+
+[
+x_0:=\frac{\rho(w(L))}{D},
+]
+
+then
+
+[
+\boxed{
+x_0=
+\frac{\mathscr A_u(L)}{3(2^\varepsilon-1)}.
+}
+\tag{CCA.6}
+]
+
+Equivalently, with
+
+[
+\mathscr D_u(L)
+:=
+\frac13
+\sum_{t=0}^{u-1}
+2^{-{t\lambda}}
+\bigl(1-2^{-L_t}\bigr),
+]
+
+one has
+
+[
+\boxed{
+\mathscr D_u(L)
++
+(2^\varepsilon-1)x_0
+====================
+
+\mathcal M_u.
+}
+\tag{CCA.7}
+]
+
+This identifies the bridge-height content of the retained full-return AOP identity; it is not a second endpoint obstruction. 
+
+### The root is the unique least state
+
+Let (x_t) be the odd state after the first (t) odd phases. Positivity of the affine source gives
+
+[
+2^{j_t}x_t>3^t x_0.
+]
+
+By (CCA.4),
+
+[
+\frac{3^t}{2^{j_t}}
+===================
+
+2^{L_t+{t\lambda}}>1
+\qquad(0<t<u).
+]
+
+Therefore
+
+[
+\boxed{
+x_t>x_0\quad(1\le t<u).
+}
+\tag{CCA.8}
+]
+
+Thus, on a strict upper-record row, the canonical bridge root is the **unique least state of the cycle**.
+
+---
+
+## 3. Mechanical envelope and a stronger rowwise near-critical restriction
+
+The zero bridge (L=0) maximizes (CCA.6). Put
+
+[
+X_{\mathrm{mech}}(n,u)
+:=
+\frac{\rho_{\mathrm{mech}}(n,u)}{D}.
+]
+
+For every admissible nonzero legal bridge,
+
+[
+0<x_{\min}<X_{\mathrm{mech}}.
+\tag{CCA.9}
+]
+
+There is a sharp row-only bound that does not require the strict-record hypothesis. Put
+
+[
+r_t=[tz]_u.
+]
+
+Then
+
+[
+\frac{2^{t+U_t}}{3^t}
+=====================
+
+2^{t\bar\varepsilon-r_t/u}.
+]
+
+Because ((u,z)=1), the (r_t) permute (0,\ldots,u-1). Hence, with
+
+[
+S_u
+:=
+\sum_{r=0}^{u-1}2^{-r/u}
+========================
+
+\frac{1}{2(1-2^{-1/u})},
+]
+
+one has
+
+[
+S_u
+\le
+\sum_{t=0}^{u-1}2^{t\bar\varepsilon-r_t/u}
+<
+2^\varepsilon S_u.
+]
+
+Consequently
+
+[
+\boxed{
+\frac{S_u}{3(2^\varepsilon-1)}
+\le
+X_{\mathrm{mech}}
+<
+\frac{2^\varepsilon}
+{6(1-2^{-1/u})(2^\varepsilon-1)}.
+}
+\tag{CCA.10}
+]
+
+Let
+
+[
+X_{\mathrm{mech}}^+
+:=
+\frac{2^\varepsilon}
+{6(1-2^{-1/u})(2^\varepsilon-1)}.
+]
+
+Using the verified basin (x_{\min}\ge2^{71}), a necessary row condition is
+
+[
+X_{\mathrm{mech}}^+>2^{71}.
+\tag{CCA.11}
+]
+
+Equivalently, if
+
+[
+A_u:=6\cdot2^{71}(1-2^{-1/u})>1,
+]
+
+then
+
+[
+\boxed{
+\varepsilon
+<
+-\log_2!\left(1-\frac1{A_u}\right).
+}
+\tag{CCA.12}
+]
+
+At the current period scale this gives
+
+[
+\boxed{
+\bar\varepsilon
+<
+1.46915675194\times10^{-22},
+}
+\tag{CCA.13}
+]
+
+compared with
+
+[
+2.03668372079\times10^{-22}
+]
+
+from the product-only estimate. The asymptotic improvement factor is
+
+[
+\frac{1}{2\ln2}
+===============
+
+0.72134752044\ldots.
+]
+
+This does not move the first surviving upper convergent, because its error is already far below both bounds.
+
+---
+
+## 4. Numerical specialization to
+
+[
+(n,u)=(217976794617,137528045312)
+]
+
+Here
+
+[
+z=80448749305.
+]
+
+The displayed pair is a strict upper convergent. Its preceding lower convergent is
+
+[
+(n_-,u_-)
+=========
+
+(103768467013,65470613321),
+]
+
+with
+
+[
+nu_- -un_-=1.
+]
+
+The small numerical parameters are
+
+[
+\bar\varepsilon
+===============
+
+9.4270584790307866\times10^{-24},
+]
+
+[
+\varepsilon
+===========
+
+1.2964849256630198\times10^{-12},
+]
+
+[
+\delta
+======
+
+# 2^\varepsilon-1
+
+8.986548708621963\times10^{-13}.
+]
+
+Formula (CCA.10) gives
+
+[
+\boxed{
+3.67977806587219\times10^{22}
+<
+X_{\mathrm{mech}}
+<
+3.67977806587550\times10^{22}.
+}
+\tag{CCA.14}
+]
+
+In particular,
+
+[
+\boxed{
+x_{\min}<X_{\mathrm{mech}}<0.974029144\cdot2^{75}<2^{75}.
+}
+\tag{CCA.15}
+]
+
+Thus every hypothetical cycle on this row has
+
+[
+\boxed{
+2^{71}\le x_{\min}<2^{75}.
+}
+\tag{CCA.16}
+]
+
+A verified basin extension from (2^{71}) to
+
+[
+3.67977806587550\times10^{22}
+]
+
+would therefore exclude this row outright. This is less than a factor (15.58) increase in the verified starting-value range.
+
+### Using the proved support floor
+
+The packet gives
+
+[
+\sigma(L):=|{t:L_t>0}|\ge1867
+]
+
+for a hypothetical coprime positive cycle.  Since
+
+[
+2^{-{t\lambda}}\ge\frac12,
+\qquad
+1-2^{-L_t}\ge\frac12
+\quad(L_t>0),
+]
+
+(CCA.7) gives
+
+[
+X_{\mathrm{mech}}-x_{\min}
+\ge
+\frac{\sigma(L)}{12\delta}.
+]
+
+Therefore on the displayed row,
+
+[
+\boxed{
+x_{\min}
+<
+3.67977804856259\times10^{22}.
+}
+\tag{CCA.17}
+]
+
+The numerical improvement is small relative to (X_{\mathrm{mech}}), but the absolute forced loss exceeds
+
+[
+1.73129\times10^{14}.
+]
+
+The imported basin and scale restrictions are part of the packet’s established cycle-facing spine. 
+
+---
+
+## 5. A macroscopic low-height requirement
+
+The lift also forces a large amount of the profile to remain near the ground.
+
+Let
+
+[
+N_{\le h}(L):=
+|{t:L_t\le h}|.
+]
+
+For the current strict-record row, put
+
+[
+W_u^+
+:=
+2^\varepsilon S_u.
+]
+
+If (q_h:=2^{-(h+1)}), then
+
+[
+\mathscr A_u(L)
+\le
+q_hW_u^+
++
+(1-q_h)N_{\le h}(L).
+]
+
+Since (x_{\min}\ge2^{71}),
+
+[
+\mathscr A_u(L)
+===============
+
+3\delta x_{\min}
+\ge
+3\delta2^{71}.
+]
+
+Hence
+
+[
+\boxed{
+N_{\le h}(L)
+\ge
+\left\lceil
+\frac{
+3\delta2^{71}-2^{-(h+1)}W_u^+
+}{
+1-2^{-(h+1)}
+}
+\right\rceil_+.
+}
+\tag{CCA.18}
+]
+
+For the displayed row this yields
+
+[
+\boxed{
+N_{\le3}(L)\ge176{,}343{,}262,
+}
+\tag{CCA.19}
+]
+
+and
+
+[
+\boxed{
+N_{\le4}(L)\ge3{,}370{,}832{,}656.
+}
+\tag{CCA.20}
+]
+
+Thus a cycle-facing bridge on this row cannot resemble a generic tall Catalan excursion: at least (2.45%) of all phases must lie at height at most four.
+
+This is severe atypicality rather than contradiction. A long low plateau can satisfy it without exceeding the coarea budget.
+
+---
+
+## 6. Why the natural positive bounded lift fails
+
+The record-row lift is positive, but its quotient is (x_{\min}), not a bounded integer. This failure extends to the natural family of positive prefix-cut lifts.
+
+Let a physical prefix of length (N) contain exactly (K) one-bits, so
+
+[
+j_t<N\quad(t<K),
+\qquad
+j_t\ge N\quad(t\ge K).
+]
+
+Define its prefix numerator
+
+[
+\rho_P
+:=
+\sum_{t=0}^{K-1}2^{j_t}3^{K-1-t}.
+]
+
+The canonical positive integral cut lift is
+
+[
+\begin{aligned}
+\mathscr L_{N,K}(w)
+:={}&
+\sum_{t<K}
+2^{j_t+n-N}3^{K-1-t}\
+&+
+\sum_{t\ge K}
+2^{j_t-N}3^{u+K-1-t}.
+\end{aligned}
+\tag{CCA.21}
+]
+
+It is congruent to (3^K2^{-N}\rho(w)\pmod D), and exact algebra gives
+
+[
+\boxed{
+\mathscr L_{N,K}(w)
+===================
+
+\frac{3^K\rho(w)+D\rho_P}{2^N}.
+}
+\tag{CCA.22}
+]
+
+If (\rho(w)=Dx_0), then
+
+[
+\boxed{
+\frac{\mathscr L_{N,K}(w)}{D}
+=============================
+
+# \frac{3^Kx_0+\rho_P}{2^N}
+
+x_N,
+}
+\tag{CCA.23}
+]
+
+the actual state after that prefix.
+
+Therefore:
+
+[
+\boxed{
+\text{every positive single-cut monomial lift has an actual cycle state
+as its quotient.}
+}
+\tag{CCA.24}
+]
+
+Under the verified basin, its quotient is at least (2^{71}). This closes the most natural attempt to obtain a bounded-multiple separator by dividing the numerator at a prefix and wrapping negative exponents with (2^n\equiv3^u).
+
+Conceptually, on the current row one wrap changes the real size of a monomial by only
+
+[
+\frac{2^n}{3^u}=2^\varepsilon
+=============================
+
+1+8.9865\times10^{-13}.
+]
+
+Producing 75 bits of Archimedean compression by such wraps would require approximately
+
+[
+\frac{75}{\varepsilon}
+======================
+
+5.7849\times10^{13}
+]
+
+wraps, more than (420u). The (z=u-1) construction works in a regime where a row relation changes real size substantially; near criticality makes the same operation almost Archimedean-neutral.
+
+A successful bounded lift here must therefore use a genuinely non-prefix, signed, or global redistribution. It will not arise from another positive first-hit gauge. This is consistent with the packet’s established warning that additional local lifts and reconstructed windows remain presentations of the same endpoint unless accompanied by a new coercive theorem. 
+
+---
+
+## 7. Legality-preserving cap and dyadic tail theorem
+
+The useful replacement for global boundedness is a bounded **tail correction**.
+
+For (B\ge0), define the legal cap
+
+[
+K^{(B)}_t:=\min{L_t,B}.
+]
+
+Capping preserves all bridge inequalities. Put
+
+[
+\Delta_B(L)
+:=
+\rho(w(K^{(B)}))-\rho(w(L))
+\ge0.
+]
+
+If (L_t>B), then
+
+[
+\begin{aligned}
+&2^{t+U_t-B}-2^{t+U_t-L_t}\
+&\qquad
+=======
+
+2^{t+U_t-L_t}
+\bigl(2^{L_t-B}-1\bigr).
+\end{aligned}
+]
+
+Consequently
+
+[
+\boxed{
+0\le
+\frac{\Delta_B(L)}D
+<
+2^{-B}X_{\mathrm{mech}}.
+}
+\tag{CCA.25}
+]
+
+There is also a strong exact (2)-adic constraint. Since (L_t\le U_t),
+
+[
+L_t>B
+\Longrightarrow
+U_t\ge B+1
+\Longrightarrow
+t\ge
+T_B,
+]
+
+where
+
+[
+\boxed{
+T_B:=
+\left\lceil\frac{(B+1)u}{z}\right\rceil.
+}
+\tag{CCA.26}
+]
+
+Moreover,
+
+[
+t+U_t-L_t\ge t.
+]
+
+Every changed numerator term is therefore divisible by (2^{T_B}):
+
+[
+\boxed{
+2^{T_B}\mid\Delta_B(L).
+}
+\tag{CCA.27}
+]
+
+Now suppose (L) is admissible. Then
+
+[
+\rho(w(K^{(B)}))
+================
+
+Dx_{\min}+\Delta_B(L).
+\tag{CCA.28}
+]
+
+If
+
+[
+\eta_B:=2^{-B}X_{\mathrm{mech}}^+<1,
+]
+
+then (\Delta_B<D). Thus it is not merely congruent to the capped least residue; it is that residue:
+
+[
+\boxed{
+\begin{aligned}
+R_B
+&:=
+[\rho(w(K^{(B)}))]_D
+====================
+
+\Delta_B(L),\
+0&\le R_B<\eta_BD,\
+2^{T_B}&\mid R_B,\
+x_{\min}
+&=
+\left\lfloor
+\frac{\rho(w(K^{(B)}))}{D}
+\right\rfloor.
+\end{aligned}
+}
+\tag{CCA.29}
+]
+
+This is the central new completion interface.
+
+### Current-row values
+
+| Cap (B) | (T_B) | Upper bound (\eta_B) |
+| ------: | ----: | -------------------: |
+|    (75) | (130) |        (0.974029144) |
+|    (78) | (136) |        (0.121753643) |
+|    (80) | (139) |        (0.030438411) |
+|    (82) | (142) |        (0.007609603) |
+
+At (B=80), every actual cycle completion must satisfy
+
+[
+\boxed{
+R_{80}\in
+2^{139}\mathbb Z_{\ge0},
+\qquad
+0\le R_{80}<0.030439D.
+}
+\tag{CCA.30}
+]
+
+The number of allowed integer residues is at most
+
+[
+1+
+\left\lfloor
+\frac{0.030439D}{2^{139}}
+\right\rfloor.
+]
+
+As a fraction of the (D) possible least residues, this is bounded by approximately
+
+[
+\boxed{
+2^{-144.04}.
+}
+\tag{CCA.31}
+]
+
+That is an exact sparsity statement about the target set, not a claim that legal capped residues are random.
+
+The exponent (T_B) is essentially sharp from legality alone: the maximal bridge (L=U) begins its above-cap terms at (t=T_B) and has (j_t=t).
+
+---
+
+## 8. A 76-bit decoder for the complete least state
+
+A smaller cap gives a different consequence.
+
+For (B=43),
+
+[
+T_{43}=76.
+]
+
+For (t<76),
+
+[
+U_t\le43,
+]
+
+so no height above 43 can occur in the first 76 phases. For (t\ge76), every numerator term is divisible by (2^{76}). Therefore (\rho(w(L))\pmod{2^{76}}) depends only on
+
+[
+L_0,\ldots,L_{75}.
+]
+
+Since (n>76),
+
+[
+D=2^n-3^u\equiv-3^u\pmod{2^{76}}.
+]
+
+Define the least nonnegative residue
+
+[
+\boxed{
+\chi_{76}(L)
+:=
+\left[
+-\sum_{t=0}^{75}
+2^{t+U_t-L_t}3^{-t-1}
+\right]_{2^{76}}.
+}
+\tag{CCA.32}
+]
+
+If (L) closes, then
+
+[
+x_{\min}\equiv\chi_{76}(L)\pmod{2^{76}}.
+]
+
+But (x_{\min}<2^{75}). Hence the congruence determines the integer itself:
+
+[
+\boxed{
+x_{\min}=\chi_{76}(L).
+}
+\tag{CCA.33}
+]
+
+The necessary interval is
+
+[
+\boxed{
+2^{71}
+\le
+\chi_{76}(L)
+<
+3.679778048563\times10^{22}
+<
+2^{75}.
+}
+\tag{CCA.34}
+]
+
+Thus the first 76 odd phases, whose bridge heights never exceed 43, determine the full least state of a hypothetical cycle of period (u=137{,}528{,}045{,}312).
+
+This decoder is still a gauge of the actual (2)-adic itinerary: by itself it does not exclude compatible prefixes. Its coercive content comes from combining that local residue with the global Archimedean state cap.
+
+---
+
+## 9. Exact remaining proof debt
+
+For a chosen cap (B), define
+
+[
+\mathcal R_B
+:=
+\left{
+2^{T_B}q:
+q\in\mathbb Z_{\ge0},
+\quad
+2^{T_B}q<\eta_BD
+\right}.
+]
+
+A cycle can exist only if there is a legal capped bridge (K) such that
+
+[
+[\rho(w(K))]_D\in\mathcal R_B
+\tag{CCA.35}
+]
+
+and a legal extension (L\ge K) satisfying
+
+[
+\rho(w(K))-\rho(w(L))
+=====================
+
+[\rho(w(K))]_D.
+\tag{CCA.36}
+]
+
+The proof problem has therefore separated into:
+
+[
+\boxed{
+\begin{aligned}
+&\textbf{cap-residue avoidance:}\quad
+[\rho(w(K))]_D\notin\mathcal R_B;\
+&\textbf{or tail nonrealizability:}\quad
+R_B\in\mathcal R_B
+\text{ but no legal tail realizes }R_B.
+\end{aligned}}
+\tag{CCA.37}
+]
+
+This is materially narrower than the original zero fiber:
+
+* the profile has bounded height (B);
+* the target is the bottom (\eta_B) fraction of the residue interval;
+* the target lies on a (2^{T_B})-spaced lattice;
+* the actual root quotient is already fixed by the capped numerator;
+* no factorization of (D) is required.
+
+It is still a profile-independent residue-gap or completion theorem, and so it sits near the surviving hard edge identified by the packet rather than bypassing it. The developed AOP architecture does not supply such a least-residue theorem. 
+
+---
+
+## 10. Most informative falsification probes
+
+### A. Exact 76-phase prefix gate
+
+Encode only
+
+[
+L_0,\ldots,L_{75},
+]
+
+with
+
+[
+L_0=0,\qquad
+0\le L_t\le U_t\le43,
+\qquad
+L_{t+1}\le L_t+a_t.
+]
+
+Compute (\chi_{76}) by (CCA.32) using 76-bit arithmetic and impose (CCA.34).
+
+This is a small bit-vector/SMT problem: 76 bounded integer variables and fixed modular lookup tables. Outcomes have clear meanings:
+
+* **no satisfying prefix:** the entire current row is excluded;
+* **satisfying prefixes:** each one decodes to an exact integer (x_{\min}<2^{75}), whose actual Collatz trajectory is then deterministic.
+
+The likely adversarial outcome is that many prefixes survive, but this should be established rather than assumed.
+
+### B. Cap-residue adversarial search
+
+On exact manageable strict-record rows, and then on compressed profiles for the current row, use
+
+[
+B=B_0+s,
+\qquad
+B_0:=\left\lceil\log_2 X_{\mathrm{mech}}^+\right\rceil,
+]
+
+with (s\in{0,2,5}). For each legal cap (K), compute
+
+[
+R_B=[\rho(w(K))]_D.
+]
+
+A cap survivor requires simultaneously
+
+[
+v_2(R_B)\ge T_B,
+\qquad
+R_B<\eta_BD.
+]
+
+A useful adversarial score is
+
+[
+\operatorname{score}_B(K)
+:=
+\begin{cases}
+R_B/(\eta_BD),
+&
+R_B>0,\ v_2(R_B)\ge T_B,\
++\infty,
+&
+\text{otherwise}.
+\end{cases}
+]
+
+A score below (1) falsifies cap-residue avoidance. Such a hit should immediately be passed to exact tail-realizability, rather than counted as evidence for a cycle.
+
+For the current row, (B=80) is the natural primary probe:
+
+[
+\operatorname{ht}(K)\le80,
+\qquad
+v_2(R_{80})\ge139,
+\qquad
+R_{80}<0.030439D.
+]
+
+The low-height mass constraints (CCA.19)–(CCA.20) should be imposed as additional necessary conditions.
+
+### C. Targeted basin extension
+
+A verification of all starting values below
+
+[
+3.67977806587550\times10^{22}
+]
+
+would close the displayed row without any profile analysis. Although computationally substantial, it is only a four-bit extension in starting-value scale beyond (2^{71}), and it is more directly decisive for this row than further random split-cover sampling.
+
+---
+
+## Assessment
+
+The (z=u-1) lift does not extend as a uniformly bounded positive lift to near-critical rows. That failure is now explainable rather than merely empirical:
+
+[
+\boxed{
+\text{near criticality makes }2^n\leftrightarrow3^u
+\text{ nearly Archimedean-neutral,}
+}
+]
+
+and every natural positive prefix-cut lift has an actual cycle state as its quotient.
+
+The useful replacement is:
+
+[
+\boxed{
+\begin{gathered}
+\text{strict-record positive height lift}\
++\ \text{mechanical least-state envelope}\
++\ \text{bounded-height cap}\
++\ \text{thin Archimedean--dyadic tail lattice}.
+\end{gathered}}
+]
+
+For the first surviving record row this reduces arbitrary height and a period of (1.375\times10^{11}) odd steps to two concrete interfaces:
+
+[
+\boxed{
+\begin{aligned}
+&\text{a 76-phase exact decoder for }x_{\min}<2^{75},\
+&\text{or a height-80 residue in a target set of relative size }
+\lesssim2^{-144}.
+\end{aligned}}
+]
+
+The second target is the stronger theory direction. It directly tests the actual closure numerator, survives adversarial legality, avoids split-root contamination, and has a precise weakest failure mechanism: a capped legal profile landing in the thin lattice together with an exact legal tail that repays its least residue.
