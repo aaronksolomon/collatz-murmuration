@@ -832,7 +832,7 @@ The user authorized the returned compute checks in the order lift-delay
 falsification, exact root-minimum replay, then the sharp profiles
 $B^{(S)}=(z,b-S,S)$ for $S=1,2,3$. The preregistered sequence and its adaptive
 continuation are recorded in Direction 04 §§15.1--15.6. The factual return is
-[`prompts/AOP-D04-fastfail-return.md`](./prompts/AOP-D04-fastfail-return.md).
+[`prompts/2026-08-14-AOP-D04-fastfail-return.md`](./prompts/2026-08-14-AOP-D04-fastfail-return.md).
 
 The least-lift monotonicity route fails at the first controlled comparison.
 At fixed $(K,D_K)=(3,5)$, the mechanical prefix has
@@ -870,3 +870,55 @@ enumeration of $B^{(S)}$ is closed by the measured state-growth band. A later
 compute must first compress the prefix language or add a stronger arithmetic
 prune. No IA direction, state packet, IA priority, root TODO, README, or
 manuscript file is changed.
+
+## Entry 26 — 2026-08-14 — Cylinder pressure and optimizer-bootstrap disposition
+
+The terminal Direction-04 theory return is preserved byte-for-byte in
+[`snapshots/AOP-D04-viability-return-20260814.txt`](./snapshots/AOP-D04-viability-return-20260814.txt),
+SHA-256
+`cefbb62d21000283e52ab9adffdd4e09b8a49c657bc7f2f0caa89f77a0f786e6`.
+Claim reconciliation and scope repairs are recorded in
+[`AOP-D04-viability-audit.md`](./AOP-D04-viability-audit.md).
+
+Three analytic families are promoted as `AOP-R41`--`AOP-R43`. First, on the
+maximal-run one-even face, arbitrary odd-run lengths have affine maps
+
+```math
+F_k(x)=\frac{3^k(x+1)-2^k}{2^{k+1}},
+```
+
+and strict coefficient ballot forces every downstream excursion minimum
+above the root. The corresponding disjoint ballot-cylinder density has exact
+exponential base $1/2$, with survival probability bounded below by
+$11/216$ through an exponential-martingale argument.
+
+Second, every short ballot prefix meeting the exact content inequalities
+$q_2=b+R-K\ge0$ and $q_1=a+K-2R\ge0$ extends to a full coefficient-first-
+return word on the row. With the explicit room condition $K+3D<u$, where
+$D=\lfloor\beta_3K\rfloor-R$, it can instead rejoin the mechanical word with
+defect at most $K/3+D=O(R)$.
+
+Third, pressure-dominant prefixes have deep-tail mass $S_R\sim R/2$.
+Every $S_R=o(R)$ hierarchy, including the optimizer and every sequential
+fixed-depth extension, is exponentially negligible relative to the full
+maximal-run ballot language. Run length four is the first bounded alphabet
+with negative coefficient-debt drift, and its cylinder pressure is
+$\Theta((15/32)^R)$.
+
+The return's numerical pressure radii and translation-average root counts are
+retained as diagnostics only; they do not imply a pointwise survivor in the
+actual return intervals. The phrase “full face” is reconciled to the
+maximal-run one-even face, and defect-efficient rejoining is promoted only
+with its row-length hypothesis.
+
+The accepted strategic conclusion is mechanism-specific. Raw-profile
+optimization plus independent matching, fixed/sublinear profile-depth
+windows, and scalar delay metrics is closed as the primary AOP exclusion
+architecture. Exact optimizer exclusions remain valid finite subclass
+theorems. Only a profile-independent residue-gap theorem or a full-language
+proper-first-hit modular anti-concentration theorem would reopen AOP at a
+materially different level. This disposition is formalized in Direction 05.
+
+No IA direction, state packet, IA priority, root TODO, or manuscript file is
+changed. IA Direction 10 Route C and debt `IA-10/D3` remain logically open
+because they are broader than this local mechanism.

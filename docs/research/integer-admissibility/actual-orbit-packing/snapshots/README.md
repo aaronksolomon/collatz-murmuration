@@ -13,6 +13,7 @@ Packet 12 and subsequent AOP compute handoffs.
 | [`AOP-D04-return-20260813.txt`](./AOP-D04-return-20260813.txt) | `ac546a5cde06ddd1a3f035cd3a4883be462ff96019f726d2a720d42e6efd8db9` | post-compute synthesis; exact first-hit lattice, basin-amplified denominator floor, optimizer quota matching, transition recurrence, and critical-scale assessment |
 | [`AOP-D04-criterion-repair-20260813.txt`](./AOP-D04-criterion-repair-20260813.txt) | `b9a76e3913a0fc9887e38453ab28bc5fb6a4459b4459848a9cf4b944d0b7d5b9` | scope correction for optimizer restoration: exact runner-up gap only on the maximal-run face $b_1^{\mathrm{tail}}=z$ |
 | [`AOP-D04-fail-return-20260814.txt`](./AOP-D04-fail-return-20260814.txt) | `3cac3331c1ac9c84fcd276cb3114f769114dd8e80a16aeeddd7f5f7919fd3d70` | fail-first assessment; optimizer-bootstrap barriers, balanced-prefix persistence, profile depth, mechanical defect, and first-hit delay cone |
+| [`AOP-D04-viability-return-20260814.txt`](./AOP-D04-viability-return-20260814.txt) | `cefbb62d21000283e52ab9adffdd4e09b8a49c657bc7f2f0caa89f77a0f786e6` | terminal optimizer-bootstrap verdict; maximal-run cylinder pressure, full-row completion, linear-depth dominance, and the length-four transition |
 
 The snapshot is provenance, not theorem authority. Claim status is governed
 by the results file and proof audit.

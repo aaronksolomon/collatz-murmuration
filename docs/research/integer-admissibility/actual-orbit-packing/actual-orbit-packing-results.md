@@ -21,6 +21,8 @@ root-window proof is checked in
 [`AOP-D04-root-audit.md`](./AOP-D04-root-audit.md), and the subsequent
 fail-first return in
 [`AOP-D04-fail-audit.md`](./AOP-D04-fail-audit.md).
+The terminal optimizer-bootstrap and cylinder-pressure claims are checked in
+[`AOP-D04-viability-audit.md`](./AOP-D04-viability-audit.md).
 External imports are registered in [`sources.md`](./sources.md).
 
 ## Common Result Context
@@ -3990,6 +3992,345 @@ $5.906\times10^9$ defect units and hence delays of order
 $3.544\times10^{10}$. This finite magnitude check is reproduced in
 `tools/verify_aop_d04_fail_return.py`; it is supporting evidence only.
 
+## AOP-R41. One-Even Ballot Cylinders And Pressure
+
+**Status: Proved for coefficient-ballot prefixes on the maximal-run one-even
+face $b_1^{\mathrm{tail}}=z$; no pointwise interval-survivor conclusion is
+claimed.**
+
+For $k\ge1$, one odd run of length $k$ followed by one even step induces the
+local-minimum map
+
+```math
+\boxed{
+F_k(x)
+=\frac{3^k(x+1)-2^k}{2^{k+1}}
+=\frac{3^k}{2^{k+1}}x
++\frac{3^k-2^k}{2^{k+1}},}
+\tag{AOP-R41.1}
+```
+
+whose affine term is positive. For a prefix
+$\mathbf k=(k_1,\ldots,k_R)\in\mathbb N^R$ with predecessor odd-run length
+$h\ge1$, put
+
+```math
+e(k):=k+1-k\lambda_3=1-\beta_3k,
+\qquad
+s_j:=\sum_{i=1}^j e(k_i),
+\qquad
+\beta_3:=\lambda_3-1.
+\tag{AOP-R41.2}
+```
+
+The exact root cylinder has modulus
+
+```math
+\boxed{
+M_{h,\mathbf k}
+=3^h2^{1+\sum_{i=1}^R(k_i+1)}.}
+\tag{AOP-R41.3}
+```
+
+The coefficient-ballot condition and root order satisfy
+
+```math
+\boxed{
+\left(\forall j\le R,\ s_j<0\right)
+\Longrightarrow
+\left(\forall j\le R,\ x_j>x_0\right).}
+\tag{AOP-R41.4}
+```
+
+Thus coefficient ballot already implies the exact excursion-boundary
+root-minimum condition on this face.
+
+Let
+
+```math
+\mathcal C_R
+:=\left\{\mathbf k\in\mathbb N^R:
+s_j<0\text{ for }1\le j\le R\right\},
+\qquad
+Z_R(h):=\sum_{\mathbf k\in\mathcal C_R}M_{h,\mathbf k}^{-1}.
+\tag{AOP-R41.5}
+```
+
+If $K_i$ are independent with $\Pr(K_i=k)=2^{-k}$ and
+
+```math
+p_R:=\Pr\left(
+\sum_{i=1}^j(1-\beta_3K_i)<0
+\text{ for }1\le j\le R\right),
+```
+
+then
+
+```math
+\boxed{Z_R(h)=\frac{p_R}{3^h2^{R+1}}.}
+\tag{AOP-R41.6}
+```
+
+**Bound Result.** The limits $p_R\downarrow p_\infty$ and
+
+```math
+\boxed{
+p_\infty\ge\frac{11}{216},
+\qquad
+\frac{11}{216\cdot3^h2^{R+1}}
+\le Z_R(h)\le\frac1{3^h2^{R+1}}}
+\tag{AOP-R41.7}
+```
+
+hold. Consequently,
+
+```math
+\boxed{\lim_{R\to\infty}Z_R(h)^{1/R}=\frac12.}
+\tag{AOP-R41.8}
+```
+
+**Proof.** Formula AOP-R41.1 follows by iterating the odd map $k$ times and
+then dividing once. The parity prefix fixes
+$1+\sum_i(k_i+1)$ binary bits, while the predecessor fixes an independent
+$3^h$ class, proving AOP-R41.3 by CRT. Through the first $j$ excursions the
+homogeneous multiplier is $2^{-s_j}>1$. Every affine contribution in
+AOP-R41.1 is positive, proving AOP-R41.4.
+
+Substituting AOP-R41.3 into AOP-R41.5 gives AOP-R41.6. The increment has
+negative mean
+
+```math
+\mathbb E(1-\beta_3K)=1-2\beta_3=3-2\lambda_3<0,
+```
+
+so strict negative survival has positive limiting probability. Quantitatively,
+$2^{\sum_{i=1}^j(1-\beta_3K_i)}$ is a martingale because
+
+```math
+\mathbb E\left[2^{1-\beta_3K}\right]
+=2\sum_{k\ge1}3^{-k}=1.
+```
+
+Conditioning on $K_1=3$ gives initial debt $1-3\beta_3<0$; the probability
+of ever reaching nonnegative debt is at most
+$2^{1-3\beta_3}=16/27$. Hence
+$p_\infty\ge2^{-3}(1-16/27)=11/216$, proving AOP-R41.7 and
+AOP-R41.8. $\square$
+
+**Discussion.** The cylinders for distinct length-$R$ excursion words are
+disjoint, but their total natural density does not control their residue
+phases in a particular Archimedean interval.
+
+## AOP-R42. Ballot-Prefix Completion And Defect-Efficient Rejoining
+
+**Status: Proved for strict upper-record rows on the maximal-run one-even
+face; this is a coefficient-language completion, not an orbit-recurrence
+certificate.**
+
+Put
+
+```math
+a:=2z-u,
+\qquad
+b:=u-z,
+```
+
+and let a ballot prefix in `AOP-R41` contain $R$ excursions and
+$K:=\sum_{i=1}^Rk_i$ odd steps. Define
+
+```math
+q_2:=b+R-K,
+\qquad
+q_1:=a+K-2R.
+\tag{AOP-R42.1}
+```
+
+Then
+
+```math
+\boxed{
+q_1,q_2\ge0
+\Longrightarrow
+(k_1,\ldots,k_R,\underbrace{2,\ldots,2}_{q_2},
+\underbrace{1,\ldots,1}_{q_1})
+\text{ is a full coefficient-first-return word on }(n,u).}
+\tag{AOP-R42.2}
+```
+
+In particular, if $R=o(u)$ and $K=O(R)$ while $a,b=\Theta(u)$, the content
+conditions in AOP-R42.2 hold for all sufficiently large rows.
+
+For defect-efficient completion define the mechanical backlog
+
+```math
+D:=\lfloor\beta_3K\rfloor-R\ge0.
+\tag{AOP-R42.3}
+```
+
+If $K+3D<u$, append length-one excursions until $D=0$, then follow the
+row's upper-mechanical word to its terminal coefficient crossing.
+
+**Bound Result.** This produces a full coefficient-first-return completion
+with
+
+```math
+\boxed{
+\Delta_u^{\mathrm{mech}}
+\le\frac K3+D
+\le\left(\frac13+\beta_3\right)K.}
+\tag{AOP-R42.4}
+```
+
+At $R=O(\log(u/\varepsilon_{n,u}))$ and $K=O(R)$, the corresponding return
+ceiling satisfies
+
+```math
+\boxed{
+\frac{U_{n,u}^{\mathrm{ret}}-U_{n,u,\Delta}^{\mathrm{ret}}}
+{U_{n,u}^{\mathrm{ret}}}
+=O\!\left(\frac Ru\right)=o(1).}
+\tag{AOP-R42.5}
+```
+
+**Proof.** The appended counts obey
+$R+q_1+q_2=z$ and $K+q_1+2q_2=u$. Length-two excursions decrease the
+coefficient debt. Length-one excursions increase it by
+$2-\lambda_3$, and the penultimate total is
+$\varepsilon_{n,u}-(2-\lambda_3)<0$ on a strict upper-record row. Hence no
+proper prefix crosses zero, proving AOP-R42.2.
+
+Ballot at the prefix endpoint gives $R<\beta_3K$, hence AOP-R42.3. Under one
+appended length-one excursion,
+
+```math
+D\longmapsto
+D+\lfloor\beta_3(K+1)\rfloor-\lfloor\beta_3K\rfloor-1.
+```
+
+Because $1/2<\beta_3<2/3$, the mechanical increment word has no three
+consecutive ones; $D$ therefore falls at least once every three appended
+excursions and reaches zero within $3D$ steps. Each odd step contributes less
+than $1/3$ to the exact defect in `AOP-R21.7`. The original prefix contributes
+less than $K/3$, the catch-up contributes at most $D$, and the mechanically
+aligned tail contributes zero. This proves AOP-R42.4. Since
+$\mathcal M_u=\Theta(u)$ and the ceiling numerator loses only $O(R)$,
+AOP-R42.5 follows. $\square$
+
+## AOP-R43. Linear-Depth Dominance And The Length-Four Transition
+
+**Status: Proved for the natural cylinder measure of `AOP-R41`; the result
+does not assert a pointwise survivor in a prescribed return interval.**
+
+For $\mathbf k\in\mathcal C_R$, define its prefix deep-tail mass
+
+```math
+S_R(\mathbf k):=\sum_{i=1}^R(k_i-2)_+.
+\tag{AOP-R43.1}
+```
+
+For every $\eta>0$,
+
+```math
+\boxed{
+\frac{
+\displaystyle\sum_{\substack{\mathbf k\in\mathcal C_R\\
+|S_R/R-1/2|<\eta}}M_{h,\mathbf k}^{-1}}
+{Z_R(h)}
+\longrightarrow1.}
+\tag{AOP-R43.2}
+```
+
+Thus pressure-dominant ballot prefixes have $S_R\sim R/2$.
+
+For the optimizer alphabet $k\in\{1,2\}$, put
+
+```math
+\rho:=\frac{2-\lambda_3}{\lambda_3-1},
+\qquad
+q_\star:=\frac{\exp(H(\rho))}{4\,2^\rho}
+=0.279290888954511\ldots,
+\tag{AOP-R43.3}
+```
+
+where $H(t):=-t\log t-(1-t)\log(1-t)$.
+
+**Bound Result.** For every sequence $\eta_R\downarrow0$, if
+
+```math
+Z_R^{\mathrm{sh}}(h;\eta_R)
+:=\sum_{\substack{\mathbf k\in\mathcal C_R\\S_R\le\eta_RR}}
+M_{h,\mathbf k}^{-1},
+```
+
+then
+
+```math
+\boxed{
+\limsup_{R\to\infty}
+\left(Z_R^{\mathrm{sh}}(h;\eta_R)\right)^{1/R}
+\le q_\star,
+\qquad
+\limsup_{R\to\infty}
+\left(\frac{Z_R^{\mathrm{sh}}(h;\eta_R)}{Z_R(h)}\right)^{1/R}
+\le2q_\star<1.}
+\tag{AOP-R43.4}
+```
+
+Hence every fixed- or sublinear-depth hierarchy is exponentially negligible
+inside the maximal-run one-even ballot language.
+
+For $m\ge1$, let $Z_R^{(\le m)}(h)$ restrict `AOP-R41.5` to
+$1\le k_i\le m$. The normalized length-four weights are
+
+```math
+\Pr_4(K=1,2,3,4)=\frac1{15}(8,4,2,1),
+\qquad
+\mathbb E_4K=\frac{26}{15}>\frac1{\beta_3},
+\tag{AOP-R43.5}
+```
+
+whereas
+
+```math
+\mathbb E_3K=\frac{11}{7}<\frac1{\beta_3}.
+\tag{AOP-R43.6}
+```
+
+**Bound Result.** Therefore $m=4$ is the smallest bounded alphabet with
+negative coefficient-debt drift, and
+
+```math
+\boxed{
+Z_R^{(\le4)}(h)
+=\Theta_h\!\left(\left(\frac{15}{32}\right)^R\right).}
+\tag{AOP-R43.7}
+```
+
+Its mean deep-tail mass is $4R/15$ before ballot conditioning.
+
+**Proof.** Under the probability law in AOP-R41.6,
+$\mathbb E[(K-2)_+]=1/2$. The strong law makes the unconditioned deviation
+probability in AOP-R43.2 tend to zero, while AOP-R41.7 bounds the ballot-event
+probability below by $11/216$; conditioning proves AOP-R43.2.
+
+For shallow words, let $q$ count symbols at least two. Their cylinder weight
+apart from the fixed $3^{-h}/2$ factor is
+$4^{-R}2^{-q-S_R}$. Final ballot requires
+$q+S_R>\rho R$. When $S_R=o(R)$, the choices of deep positions and their
+excess composition contribute only $\exp(o(R))$, so the entropy maximum at
+$q/R=\rho$ gives AOP-R43.3--AOP-R43.4.
+
+For $k\le4$, the per-symbol cylinder weights sum to $15/32$ and normalize to
+AOP-R43.5. The resulting debt walk has negative drift, hence a positive
+strict-survival limit. For $k\le3$, the largest available normalized mean is
+$11/7<1/\beta_3$, so $m=4$ is minimal. Multiplying the positive survival
+limit by $(15/32)^R$ proves AOP-R43.7. $\square$
+
+**Discussion.** The optimizer and $S_R=o(R)$ searches can still prove exact
+finite subclass exclusions. Without a separate theorem forcing actual cycle
+prefixes into those subclasses, they cannot represent the pressure-dominant
+maximal-run language.
+
 ## Open Boundary
 
 No result here proves that the optimized run-tail envelope excludes every
@@ -3998,7 +4339,9 @@ minimum, that the proper first-hit lift is always too large, that the
 terminal-even equality branch is impossible, that the
 closest-row first-return branch is impossible, that the logarithmic
 optimizer transition floor or root-window incompatibility can be strengthened
-to a row-uniform closure contradiction,
+to a row-uniform closure contradiction, that the maximal-run ballot-cylinder
+union has a polynomial-times-pressure maximum-gap bound in its actual residue
+phases,
 that signed excursion
 rows force a proper cycle-like subchain, that the trace has a vanishing target
 coefficient, or that no nontrivial positive cycle exists.
@@ -4047,3 +4390,6 @@ coefficient, or that no nontrivial positive cycle exists.
 | `AOP-R38` | `AOP-R21`; `AOP-R32`--`AOP-R34`; tail-profile marginals; mechanical zero-gap separation |
 | `AOP-R39` | `AOP-R16`; `AOP-R26`; `AOP-R38`; relative assignment transport |
 | `AOP-R40` | `AOP-R21`; `AOP-R28`; temporal delay order; exact mechanical defect |
+| `AOP-R41` | `AOP-R35`; one-even excursion iteration; coefficient ballot; CRT; exponential martingale |
+| `AOP-R42` | `AOP-R21`; `AOP-R41`; row-content completion; mechanical backlog alignment |
+| `AOP-R43` | `AOP-R41`; geometric cylinder measure; strong law; entropy and drift bounds |

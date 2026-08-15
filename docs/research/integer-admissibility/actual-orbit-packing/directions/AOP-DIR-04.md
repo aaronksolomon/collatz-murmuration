@@ -2,8 +2,7 @@
 
 Date: 2026-08-13
 
-Status: active local direction under IA Direction 10 Route C and debt
-`IA-10/D3`; supersedes Direction 03; not a proof claim
+Status: frozen; superseded by Direction 05 on 2026-08-14; not a proof claim
 
 Governing results:
 [`../actual-orbit-packing-results.md`](../actual-orbit-packing-results.md)
@@ -605,5 +604,5 @@ Status: completed finite supporting evidence on 2026-08-14
    or add a stronger arithmetic prune.
 
 The factual return is
-[`AOP-D04-fastfail-return.md`](../prompts/AOP-D04-fastfail-return.md).
+[`2026-08-14-AOP-D04-fastfail-return.md`](../prompts/2026-08-14-AOP-D04-fastfail-return.md).
 No empirical or theoretical result is promoted from this finite round.
