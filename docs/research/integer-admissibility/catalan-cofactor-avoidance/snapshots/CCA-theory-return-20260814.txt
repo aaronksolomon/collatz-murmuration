@@ -1,0 +1,993 @@
+# Strongest forward result
+
+The checkpoint can be taken materially further. It yields:
+
+1. an exact exclusion theorem for the **entire infinite family (z=u-1)**;
+2. a canonical removal of the diagonal root from the two resultants;
+3. an injective (2)-adic decoder that replaces Catalan-profile enumeration by a much smaller arithmetic signature search; and
+4. a complete analytic exclusion of the overwhelmingly dominant **single-(5) off-diagonal signature**.
+
+The raw absence of global hits is less decisive than these structures: a cyclotomic factor-degree model already predicts essentially no global hits at the tested scales. The important new content is the bounded Archimedean lift and the exact signature rigidity.
+
+I am treating Packet 12.3 as the governing corrected state.  Its general positive endpoint remains the single legal zero fiber, with no general exclusion theorem.  The result below is a special infinite-family theorem inside that still-open problem.
+
+---
+
+## 1. Complete exclusion of every (z=u-1) row
+
+Put
+
+[
+z=u-1,\qquad n=2u-1,\qquad D=2^{2u-1}-3^u.
+]
+
+Then (D>1) for (u\ge3), and
+
+[
+\alpha=\frac34\pmod D
+]
+
+is the distinguished common root, since
+
+[
+\alpha^u=\frac12,\qquad \alpha^{u-1}=\frac23\pmod D.
+]
+
+Indeed, the first identity is equivalent to
+
+[
+2\cdot3^u\equiv 4^u\pmod D,
+]
+
+and the second follows by division.
+
+### Knight coordinates
+
+For (z=u-1), the temporal increment word is
+
+[
+a_0=0,\qquad a_t=1\quad(1\le t<u).
+]
+
+Hence every legal profile has
+
+[
+L_0=L_1=0.
+]
+
+Write its Knight-ordered heights as
+
+[
+h_0:=0,\qquad h_r:=L_{u-r}\quad(1\le r<u),
+]
+
+and put
+
+[
+t_r:=r+h_r.
+]
+
+Legality gives
+
+[
+0=t_0\le t_1\le\cdots\le t_{u-1}=u-1,
+]
+
+so in particular
+
+[
+0\le h_r\le u-1-r.
+\tag{1}
+]
+
+The (u)-Apéry representatives are
+
+[
+a_r^{\mathrm{Ap}}=r+uh_r.
+]
+
+This is the specialization of the packet’s legal-semimodule and Apéry description. 
+
+### A positive integral lift
+
+Define
+
+[
+\boxed{
+B_L:=
+\sum_{r=0}^{u-1}
+3^r,2^{,2u-2-2r-h_r}.
+}
+\tag{2}
+]
+
+By (1), every exponent in (2) is nonnegative. Moreover,
+
+[
+\begin{aligned}
+2^{2u-2}A_L(\alpha)
+&=
+2^{2u-2}
+\sum_{r=0}^{u-1}\alpha^{r+uh_r}\
+&\equiv
+\sum_{r=0}^{u-1}
+2^{2u-2}\left(\frac34\right)^r2^{-h_r}\
+&=B_L
+\pmod D.
+\end{aligned}
+]
+
+Since (D) is odd,
+
+[
+\boxed{
+A_L(\alpha)\equiv0\pmod D
+\iff
+D\mid B_L.
+}
+\tag{3}
+]
+
+Now (B_L) has three rigid properties.
+
+First,
+
+[
+0<B_L\le
+\sum_{r=0}^{u-1}3^r2^{2u-2-2r}
+==============================
+
+4^u-3^u.
+\tag{4}
+]
+
+Second, (B_L) is odd. The (r=u-1) term equals (3^{u-1}), while every earlier term is even.
+
+Third,
+
+[
+B_L\equiv1\pmod3,
+\tag{5}
+]
+
+because only the (r=0) term survives modulo (3), and it equals (2^{2u-2}\equiv1\pmod3). On the other hand,
+
+[
+D\equiv2\pmod3.
+\tag{6}
+]
+
+For (u\ge4),
+
+[
+4^u-3^u<4D,
+]
+
+because
+
+[
+4D-(4^u-3^u)=4^u-3^{u+1}>0.
+]
+
+Thus if (D\mid B_L), then
+
+[
+B_L=kD,\qquad k\in{1,2,3}.
+]
+
+Parity excludes (k=2). Modulo (3), (k=1) would give (B_L\equiv2), and (k=3) would give (B_L\equiv0), contradicting (5).
+
+For (u=3), the two legal profiles give respectively
+
+[
+B_L=37,\qquad B_L=31,
+]
+
+neither divisible by (D=5).
+
+Therefore:
+
+[
+\boxed{
+\textbf{Theorem.}\quad
+z=u-1,\ u\ge3
+\Longrightarrow
+A_L(\alpha)\not\equiv0\pmod D
+\text{ for every legal }L.
+}
+\tag{7}
+]
+
+Since
+
+[
+\gcd(2u-1,u)=1,
+]
+
+primitivity is automatic. Hence every positive coprime row (z=u-1) is completely excluded.
+
+### Conceptual consequence
+
+The strict separator target (0<|N(L)|<D) in the packet is stronger than necessary.  Here the successful structure is
+
+[
+D\mid B_L,\qquad 0<B_L<4D,
+]
+
+followed by finite quotient exclusion using parity and reduction modulo (3).
+
+The more general sufficient interface is therefore:
+
+[
+\boxed{
+\begin{gathered}
+D\mid N(L),\qquad 0<N(L)<KD,\
+N(L)\not\equiv kD\pmod M
+\quad(1\le k<K)
+\end{gathered}
+\Longrightarrow
+\text{exclusion}.
+}
+\tag{8}
+]
+
+This **bounded-multiple separator** is a genuine enlargement of the Archimedean–arithmetic route.
+
+---
+
+## 2. The legal language becomes a plane-tree language
+
+Define
+
+[
+d_r:=t_{r+1}-t_r\ge0
+\quad(0\le r<u-1),
+\qquad
+d_{u-1}:=0.
+]
+
+Then
+
+[
+\sum_{r=0}^{u-1}d_r=u-1
+]
+
+and
+
+[
+h_r=\sum_{j=0}^{r-1}(d_j-1)\ge0.
+]
+
+Thus ((d_0,\ldots,d_{u-1})) is exactly the Łukasiewicz outdegree word of a rooted plane tree on (u) vertices. Correspondingly,
+
+[
+|\operatorname{Legal}(u,u-1)|
+=============================
+
+# \frac1{2u-1}\binom{2u-1}{u}
+
+# \frac1u\binom{2u-2}{u-1}
+
+C_{u-1}.
+]
+
+This agrees with the packet’s exact rational-Catalan legal-language count. 
+
+Put
+
+[
+b_r:=3^r2^{2u-2-2r-h_r},
+\qquad
+B_L=\sum_rb_r.
+]
+
+The coefficients satisfy the exact sparse recurrence
+
+[
+\boxed{
+2^{d_r+1}b_{r+1}=3b_r
+\quad(0\le r<u-1),
+}
+\tag{9}
+]
+
+while the cyclic seam is
+
+[
+\boxed{
+2b_0-3b_{u-1}=D.
+}
+\tag{10}
+]
+
+Thus (b=(b_r)) is an exact integral near-kernel vector with a single seam defect (D).
+
+---
+
+## 3. Canonical diagonal-free resultants
+
+Define the two integer polynomials
+
+[
+P_L(X):=\sum_{r=0}^{u-1}b_rX^r,
+\qquad
+Q_L(X):=\sum_{r=0}^{u-1}b_rX^{t_r},
+\tag{11}
+]
+
+and
+
+[
+U_m(X):=\frac{X^m-1}{X-1}=1+X+\cdots+X^{m-1}.
+]
+
+At every (p\mid D), write (Y=\alpha X).
+
+If (F_2(Y)=0), then (X^u=1), and
+
+[
+2^{2u-2}A_L(\alpha X)=P_L(X).
+]
+
+If (F_3(Y)=0), then (X^{u-1}=1), and
+
+[
+2^{2u-2}A_L(\alpha X)=Q_L(X).
+]
+
+The distinguished root on both sides is (X=1), and
+
+[
+P_L(1)=Q_L(1)=B_L.
+\tag{12}
+]
+
+Now define the off-diagonal cyclotomic resultants
+
+[
+\Omega_2(L):=
+\operatorname{Res}!\left(P_L,U_u\right),
+]
+
+[
+\Omega_3(L):=
+\operatorname{Res}!\left(Q_L,U_{u-1}\right),
+]
+
+[
+\Omega_\cap(L):=
+\gcd!\left(|\Omega_2(L)|,|\Omega_3(L)|\right).
+\tag{13}
+]
+
+These integers are nonzero. In fact,
+
+[
+P_L(X)\equiv Q_L(X)\equiv X^{u-1}\pmod2
+]
+
+and
+
+[
+P_L(X)\equiv Q_L(X)\equiv1\pmod3.
+]
+
+Consequently
+
+[
+\gcd(6,\Omega_2\Omega_3)=1.
+\tag{14}
+]
+
+### Exact support decomposition
+
+Assume (D) is squarefree, as in the checkpoint. Then
+
+[
+\boxed{
+H_{\mathrm{diag}}^{\mathrm{Ap}}(L)=\gcd(D,B_L)
+}
+\tag{15}
+]
+
+and
+
+[
+\boxed{
+H_{\mathrm{pair}}^{\mathrm{Ap}}(L)
+==================================
+
+\gcd!\left(D,,
+B_L,\Omega_\cap(L)\right).
+}
+\tag{16}
+]
+
+The reason is primewise:
+
+* if (p\mid B_L), the distinguished root (X=1) supplies both resultants;
+* if (p\nmid B_L), then (p\mid\Omega_2) precisely when there is a nontrivial binary-side root, and similarly for (\Omega_3).
+
+This remains correct when (p\mid u(u-1)). In that case (U_u) or (U_{u-1}) contains (X=1) with extra multiplicity, but (p\nmid B_L) prevents that repeated distinguished factor from contributing.
+
+Therefore the entire global false-positive question on this family is
+
+[
+\boxed{
+\frac{D}{\gcd(D,B_L)}
+\nmid
+\Omega_\cap(L).
+}
+\tag{17}
+]
+
+Because theorem (7) gives (\gcd(D,B_L)<D), the quotient on the left is always nontrivial.
+
+This is considerably sharper than the original pair of full-Apéry resultants: the diagonal coordinate has been removed exactly, and only the genuinely split cyclotomic norm remains.
+
+### Small symbolic check
+
+Using (11)–(13), the explicit profiles displayed in the earlier clarification give:
+
+[
+\begin{array}{c|c}
+\text{profile}&\Omega_\cap\ \hline
+u=10\text{ witness}&119=7\cdot17\
+u=11\text{ witness}&125=5^3\
+u=15\text{ six near-complete profiles}
+&5,\ 5,\ 35,\ 5,\ 5,\ 5.
+\end{array}
+]
+
+Thus for the extremal (u=15) signatures, the **entire integer gcd**, not only its (D)-supported part, is already tiny.
+
+---
+
+## 4. Twisted-kernel interpretation
+
+For (\xi^u=1), put
+
+[
+v_r=b_r\xi^r.
+]
+
+Modulo (p\mid D), equations (9)–(10) become
+
+[
+2^{d_r+1}v_{r+1}=3\xi v_r
+]
+
+cyclically, and
+
+[
+P_L(\xi)=\sum_rv_r.
+]
+
+Thus a binary off root is a twist (\xi\ne1) for which the unique twisted transfer kernel lies in the augmentation hyperplane.
+
+Similarly, for (\eta^{u-1}=1), put
+
+[
+w_r=b_r\eta^{t_r}.
+]
+
+Then
+
+[
+2^{d_r+1}w_{r+1}=3\eta^{d_r}w_r,
+]
+
+and
+
+[
+Q_L(\eta)=\sum_rw_r.
+]
+
+So an (O)-prime is not an arbitrary resultant accident. It supports two distinct augmentation-zero twisted kernels:
+
+[
+\boxed{
+\begin{aligned}
+\xi^u&=1,&\quad \xi&\ne1,&\quad \sum_rb_r\xi^r&=0,\
+\eta^{u-1}&=1,&\quad \eta&\ne1,&\quad \sum_rb_r\eta^{t_r}&=0.
+\end{aligned}}
+\tag{18}
+]
+
+The two twists have consecutive orders. Their only common root is (1), which is precisely the diagonal coordinate already represented by (B_L).
+
+---
+
+## 5. Signature rigidity: (B_L) uniquely determines (L)
+
+Write
+
+[
+e_r:=2u-2-2r-h_r.
+]
+
+Then
+
+[
+B_L=\sum_{r=0}^{u-1}3^r2^{e_r}.
+\tag{19}
+]
+
+Moreover,
+
+[
+e_r-e_{r+1}
+===========
+
+# 2+h_{r+1}-h_r
+
+1+d_r
+\ge1,
+\tag{20}
+]
+
+and
+
+[
+e_{u-1}=0,\qquad e_0=2u-2.
+]
+
+Hence the powers of (2) in (19) are strictly decreasing. This gives a canonical decoder.
+
+Set
+
+[
+R_{u-1}:=B_L.
+]
+
+For (r=u-1,u-2,\ldots,0), recursively define
+
+[
+e_r=v_2(R_r),
+\qquad
+R_{r-1}:=R_r-3^r2^{e_r}.
+\tag{21}
+]
+
+Then
+
+[
+h_r=2u-2-2r-e_r.
+\tag{22}
+]
+
+Thus:
+
+[
+\boxed{
+L\longmapsto B_L
+\text{ is injective.}
+}
+\tag{23}
+]
+
+A proposed value of (B_L) either decodes to the unique legal profile producing it, or fails through a negative residual, an illegal height, an illegal interlacing step, or a nonzero final residual.
+
+This is the main computational simplification.
+
+---
+
+## 6. A global (D/O) signature reduces to finitely many rational levels
+
+Let (S_{\mathrm{off}}) be the set of primes marked (O) in a hypothetical global paired cover, and put
+
+[
+m:=\prod_{p\in S_{\mathrm{off}}}p.
+]
+
+For squarefree (D), every prime outside (S_{\mathrm{off}}) must be diagonal. Hence
+
+[
+\frac Dm\mid B_L,
+\qquad
+B_L=\frac{kD}{m}
+\tag{24}
+]
+
+for an integer (k).
+
+The exact minimum and maximum of (B_L) are
+
+[
+\boxed{
+B_{\min}
+========
+
+4^{u-1}+3^u-3\cdot2^{u-1},
+}
+\tag{25}
+]
+
+attained by the maximal Catalan profile, and
+
+[
+\boxed{
+B_{\max}
+========
+
+4^u-3^u,
+}
+\tag{26}
+]
+
+attained by the zero profile.
+
+Therefore (k) must satisfy
+
+[
+\boxed{
+\frac{mB_{\min}}D
+\le k
+<
+\frac{mB_{\max}}D.
+}
+\tag{27}
+]
+
+It also satisfies
+
+[
+\boxed{
+k\text{ odd},\qquad
+k\equiv2m\pmod3,\qquad
+\gcd(k,m)=1.
+}
+\tag{28}
+]
+
+For fixed (m), there are therefore only (O(m)) possible values of (k), and each (k) decodes to at most one legal profile.
+
+This replaces enumeration of (C_{u-1}) profiles by a signature-specific arithmetic search.
+
+---
+
+## 7. Generalized Collatz decoder for a target (B=kD/m)
+
+Put
+
+[
+N:=2u-1.
+]
+
+For a target
+
+[
+B=\frac{k}{m}(2^N-3^u),
+]
+
+define
+
+[
+a_{u-1}:=k.
+]
+
+The residual decoder (21) is equivalent to
+
+[
+\boxed{
+a_{r-1}
+=======
+
+3a_r+m,2^{v_2(a_r)}
+\qquad(1\le r<u).
+}
+\tag{29}
+]
+
+At the final stage, legality requires
+
+[
+\boxed{
+a_0
+===
+
+\frac{2k-m}{3},2^{N-1}.
+}
+\tag{30}
+]
+
+Writing (a_r=2^{E_r}q_r) with (q_r) odd gives the odd-part map
+
+[
+\boxed{
+\tau_m(q)
+:=
+\frac{3q+m}{2^{v_2(3q+m)}}.
+}
+\tag{31}
+]
+
+Thus a necessary condition for the global signature ((m,k)) is
+
+[
+\boxed{
+\tau_m^{,u-1}(k)
+================
+
+\operatorname{odd}!\left(\frac{2k-m}{3}\right),
+}
+\tag{32}
+]
+
+together with the exact accumulated valuation budget and the legal height inequalities.
+
+This is an unexpected cross-row reduction: completion of a split-resultant signature is governed by a generalized Collatz orbit on the small quotient data ((m,k)).
+
+---
+
+## 8. Complete exclusion of the dominant single-(5) signature
+
+For (z=u-1),
+
+[
+5\mid D
+\iff
+u\equiv3\pmod4.
+]
+
+Indeed (D_3=5), and
+
+[
+D_{u+4}\equiv6D_u\pmod{25},
+]
+
+so in fact (D\equiv5\pmod{25}) throughout this progression.
+
+Assume (u\ge7) and that (5) is the only off-diagonal prime in a hypothetical global paired cover. Then (m=5).
+
+From (25),
+
+[
+B_{\min}>\frac D2.
+]
+
+From (26), for (u\ge7),
+
+[
+B_{\max}<\frac{13}{5}D.
+]
+
+Therefore
+
+[
+\frac52<k<13.
+]
+
+Together with
+
+[
+k\text{ odd},\qquad k\equiv1\pmod3,\qquad 5\nmid k,
+]
+
+this leaves exactly
+
+[
+\boxed{k=7.}
+\tag{33}
+]
+
+So a single-(5) global false cover would force
+
+[
+\boxed{
+B_L=\frac75D.
+}
+\tag{34}
+]
+
+Now apply the odd decoder with (m=5,\ k=7):
+
+[
+7\longmapsto13\longmapsto11\longmapsto19
+\longmapsto31\longmapsto49\longmapsto19.
+]
+
+Thus the orbit enters the cycle
+
+[
+19\to31\to49\to19
+]
+
+and never reaches
+
+[
+\operatorname{odd}!\left(\frac{2\cdot7-5}{3}\right)=3.
+]
+
+By (32), equation (34) cannot decode to a legal profile.
+
+Therefore:
+
+[
+\boxed{
+\textbf{Single-(5) split-cover theorem.}\quad
+\begin{gathered}
+z=u-1,\quad u\ge7,\quad D\text{ squarefree},\
+5\text{ is the only off-diagonal prime}
+\end{gathered}
+\Longrightarrow
+H_{\mathrm{pair}}^{\mathrm{Ap}}<D.
+}
+\tag{35}
+]
+
+This analytically disposes of all (12) (u=11) candidates and all (18{,}428) (u=15) candidates as possible global covers, without examining their other prime statuses. It also applies to every later row carrying the same single-(5) signature.
+
+Thus (18{,}440) of the (18{,}444) checkpoint candidates lie in a signature class that is now excluded uniformly.
+
+---
+
+## 9. What the candidate counts are actually showing
+
+The concentration at one small prime has a natural cyclotomic explanation.
+
+For (p\mid D), remove the ramified (p)-power from an integer (m):
+
+[
+m_{(p)}:=\frac{m}{p^{v_p(m)}}.
+]
+
+The nontrivial irreducible factors of (X^{m_{(p)}}-1) associated with a divisor (d\mid m_{(p)}) have degree
+
+[
+\operatorname{ord}_d(p).
+]
+
+An off condition at (p) requires
+
+[
+\phi\mid P_L,\qquad \psi\mid Q_L
+]
+
+for nontrivial cyclotomic factors (\phi,\psi). This gives the local degree cost
+
+[
+\delta_p(u)
+:=
+\min_{d\mid u_{(p)},,d>1}\operatorname{ord}*d(p)
++
+\min*{e\mid (u-1)_{(p)},,e>1}\operatorname{ord}_e(p).
+\tag{36}
+]
+
+For the observed off primes:
+
+|    row |     (p) | minimum binary degree | minimum ternary degree | total |
+| -----: | ------: | --------------------: | ---------------------: | ----: |
+| (u=10) |    (17) |                   (1) |                    (2) |   (3) |
+| (u=11) |     (5) |                   (5) |                    (1) |   (6) |
+| (u=15) |     (5) |                   (2) |                    (1) |   (3) |
+| (u=16) | (11801) |                   (1) |                    (1) |   (2) |
+
+Divisibility by a degree-(f) factor is a system of (f) linear coefficient equations over (\mathbb F_p). Their restrictions to the Catalan locus need not be independent, but the degree sum is the correct local complexity measure.
+
+A naive factor-mass model predicts approximately:
+
+[
+\begin{array}{c|c|c}
+(u,p)&\text{predicted off candidates}&\text{observed}\ \hline
+(10,17)&3.96&1\
+(11,5)&2.15&12\
+(15,5)&21409&18428\
+(16,11801)&0.65&3.
+\end{array}
+]
+
+For the other two (u=15) primes it predicts only approximately (0.37) and (0.028) off candidates, consistent with observing none.
+
+Therefore the absence of a global hit is not, by itself, strong evidence for deterministic cross-prime repulsion. Relative to a diagonal condition, an off replacement pays at least one extra finite-field equation. A random-factor model consequently predicts far below one global false cover on each displayed row.
+
+The stronger evidence is:
+
+* every candidate has only one (O)-prime;
+* the dominant single-(5) signature is now analytically impossible;
+* the full integer (\Omega_\cap) is tiny on the displayed extremal profiles.
+
+---
+
+## 10. Signature-first replacement for the live enumeration
+
+The ongoing profile census can be replaced, for global-cover purposes, by the following exact procedure.
+
+For each proposed off-prime product (m\mid D):
+
+1. Enumerate only the integers (k) satisfying (27)–(28).
+2. Apply the recurrence
+   [
+   a\mapsto3a+m2^{v_2(a)}
+   ]
+   for (u-1) steps.
+3. Reject unless the endpoint (30) and all legal height inequalities hold.
+4. Reconstruct the unique profile from (21)–(22).
+5. Test only the cyclotomic factors required for the selected off signature.
+
+This is not an approximation; it is equivalent to the global (D/O) signature.
+
+### Targeted (u=16) check
+
+I applied this decoder independently to the two single-off possibilities on
+
+[
+D=11801\cdot178327.
+]
+
+For (m=11801):
+
+[
+2930\text{ allowed }k
+\longrightarrow
+46\text{ legal decoded profiles}
+\longrightarrow
+0\text{ off-saturated at }11801.
+]
+
+For (m=178327):
+
+[
+44279\text{ allowed }k
+\longrightarrow
+786\text{ legal decoded profiles}
+\longrightarrow
+0\text{ off-saturated at }178327.
+]
+
+These are small exact symbolic checks under formulas (21)–(32), rather than a continuation of the (9.7)-million-profile census. They should be independently reproduced by Codex before promotion.
+
+If reproduced, the entire (u=16) single-off branch is closed. The only remaining global false-positive signature on that row is
+
+[
+11801:O\mid178327:O.
+]
+
+That is the correct adversarial target.
+
+---
+
+## 11. Sharp remaining theorem
+
+For the squarefree (z=u-1) family, the exact resultant problem is now:
+
+[
+\boxed{
+m_L:=
+\frac{D}{\gcd(D,B_L)}
+\quad\Longrightarrow\quad
+m_L\nmid\Omega_\cap(L)
+\qquad
+\text{for every legal }L.
+}
+\tag{37}
+]
+
+The complete cycle endpoint itself is already excluded by theorem (7). Thus (37) is purely a theorem asserting that the paired resultants never produce a full false cover.
+
+The evidence supports the following narrower decomposition:
+
+* **diagonal geometry:** completely understood through the positive lift (B_L);
+* **single small off prime (5):** completely excluded through quotient pinning and the generalized Collatz decoder;
+* **single large off prime:** amenable to signature-first decoding rather than profile enumeration;
+* **multiple off primes:** the only genuinely new hard edge.
+
+The next falsification probe should therefore seek the first legal profile with two distinct (O)-primes. It should be constructed directly from selected irreducible factor pairs using a Łukasiewicz-path dynamic program over the relevant finite-field product, rather than found by extending the current census.
+
+The route should remain open, but only in this reduced form:
+
+[
+\boxed{
+\text{Catalan cofactor avoidance}
+=================================
+
+\text{bounded endpoint lift}
++
+\text{cyclotomic off norm}
++
+\text{no multi-prime split synchronization}.
+}
+]
+
+This is no longer merely another presentation of the original zero fiber. It supplies a complete infinite-family row theorem, a weaker and more useful bounded-multiple separator interface, and an exact arithmetic decoder for the remaining resultant false-positive problem.
