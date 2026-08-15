@@ -68,6 +68,10 @@ uv run pytest tests/test_probe_<name>.py -v
   - prefer short sequence labels such as `01`, `02`, and `03` to dates;
   - include a date only when chronology is part of the artifact's identity,
     such as a snapshot, event record, or dated audit;
+  - exception: every file created under a research workspace's `prompts/`
+    folder must begin with an ISO date prefix, `YYYY-MM-DD-`; prompt chronology
+    is part of the artifact identity, and the date prefix does not count toward
+    the six-semantic-unit target;
   - encode only the core identity in the filename; put full scope and detail
     in the containing `README.md` and the file introduction;
   - exceed the 40-character target only when an established required suffix
@@ -94,12 +98,12 @@ uv run pytest tests/test_probe_<name>.py -v
   manifest cross-linking CSVs, logs, checkpoints, commands, exact domains,
   and terminal counters. Avoid extended narrative interpretation there.
 - After every completed compute round, create or update one compact factual
-  compute return under the workspace `prompts/` folder. Follow the established
-  APS format: compact mathematical compute statement, exact statistics,
-  selected interesting cases if any, and artifacts/scope boundary. Include no
-  interpretation, proof-route choice, or strategic recommendation. This is
-  the default theory-handoff artifact; do not duplicate the wordier
-  `working_data/` narrative in it.
+  compute return with an ISO-dated filename under the workspace `prompts/`
+  folder. Follow the established APS format: compact mathematical compute
+  statement, exact statistics, selected interesting cases if any, and
+  artifacts/scope boundary. Include no interpretation, proof-route choice, or
+  strategic recommendation. This is the default theory-handoff artifact; do
+  not duplicate the wordier `working_data/` narrative in it.
 - For plots: save PNGs under `working_data/`; link from the relevant research note.
 
 **Research terminology**
