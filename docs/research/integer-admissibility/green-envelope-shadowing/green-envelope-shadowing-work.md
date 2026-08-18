@@ -195,3 +195,31 @@ useful bounded calibration, but neither discharges a closure-critical proof
 obligation nor establishes a landmark bound/exclusion, and its nonzero-flux
 and decoded-parent target branches were not exercised. Therefore the withdrawn
 `GES-R7` label remains withdrawn, and no empirical result is promoted.
+
+## Entry 5: Carry-Overshoot Residue Corollary Promoted
+
+**Status: completed 2026-08-15; promoted `GES-R6a` from the coprime
+fixed-row return audit.**
+
+The cross-workspace proof record is the
+[`OAC coprime-boundary audit`](../order-apery-carry/OAC-coprime-boundary-audit.md).
+Within the exact `GES-R6` scope,
+
+```math
+\rho(M)=Dx^\dagger+4e
+```
+
+implies
+
+```math
+[3^{-u}\rho(M)]_D
+=[4e3^{-u}]_D
+=[4e2^{-n}]_D.
+```
+
+Because $4\cdot2^{-n}$ is a unit modulo $D$, the defect-to-residue map is a
+permutation of $\mathbb Z/D\mathbb Z$. Thus small ordinary size of $e$ alone
+does not control the converted least residue. The received temporary lift
+notation was deliberately not retained: the direct bracket avoids collision
+with AOP's canonical first-hit lift. No new persistent symbol or glossary edit
+was required, and no strategy document or computation was changed.

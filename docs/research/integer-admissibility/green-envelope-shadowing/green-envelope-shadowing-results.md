@@ -1,6 +1,6 @@
 # Green Envelope And Integer Shadowing Results
 
-Date: 2026-08-04
+Date: 2026-08-04; maintained through 2026-08-15
 
 Status: active standalone results layer; no positive-cycle exclusion or Green
 no-crossing theorem claimed
@@ -13,7 +13,9 @@ after comparison with the canonical Green/operator library.  Chronology and
 strategy are in the
 [`work ledger`](./green-envelope-shadowing-work.md), and the overlap and proof
 disposition is in the
-[`proof audit`](./green-envelope-shadowing-proof-audit-2026-08-04.md).
+[`original proof audit`](./green-envelope-shadowing-proof-audit-2026-08-04.md)
+and the later
+[`coprime-boundary audit`](../order-apery-carry/OAC-coprime-boundary-audit.md).
 
 ## 1. Setting And Reconciled Notation
 
@@ -768,6 +770,47 @@ $e<D/(r-1)$.  If $r\ge5$, then $4e<D$, which proves (GES-R6.4).  An integer
 that followed every branch of $w(M)$ would remain integral after all $n$
 steps, contradicting the nonintegral endpoint in (GES-R6.4). $\square$
 
+## GES-R6a. Carry-Overshoot Residue Permutation
+
+**Status: Proved in the complete scope of GES-R6.**
+
+For the defect $e$ in GES-R6.1,
+
+```math
+\boxed{
+\left[3^{-u}\rho(M)\right]_D
+=\left[4e3^{-u}\right]_D
+=\left[4e2^{-n}\right]_D.}
+\tag{GES-R6a.1}
+```
+
+Moreover,
+
+```math
+\boxed{
+e\longmapsto\left[4e2^{-n}\right]_D
+\text{ is a permutation of }\mathbb Z/D\mathbb Z.}
+\tag{GES-R6a.2}
+```
+
+**Proof.** GES-R6.1 gives $\rho(M)=Dx^\dagger+4e$. Since
+$\gcd(D,6)=1$ and $3^u\equiv2^n\pmod D$, both inverses exist and
+
+```math
+\left[3^{-u}\rho(M)\right]_D
+=\left[4e3^{-u}\right]_D
+=\left[4e2^{-n}\right]_D.
+```
+
+The multiplier $4\cdot2^{-n}$ is a unit modulo $D$, proving
+(GES-R6a.2). $\square$
+
+**Discussion.** A small Archimedean defect $e$ alone gives no upper bound on
+the least residue in (GES-R6a.1), because the conversion is a unit
+permutation. This does not assert that legally arising defects realize every
+residue; any concentration theorem must use additional structure of that
+legal subset.
+
 ## 3. Exact Open Interfaces
 
 ### GES-C1. Ordered-Pulse Integrality / Green No-Crossing
@@ -866,7 +909,8 @@ This file does **not** prove:
 | GES-R4 | GES-R3, IA-R2 mechanical character, and OAC-R1 normalized mass identity |
 | GES-R5 | GES-R3 local switch normal form; distinct from IA-R3.37 boundary-polynomial energy |
 | GES-R6 | Standard affine word return, OAC mass/numerator relation, OAC-R5, and OAC-R13 |
+| GES-R6a | GES-R6.1 and the unit congruence $3^u\equiv2^n\pmod D$ |
 
-No external literature is newly imported by GES-R1--GES-R6.  All
+No external literature is newly imported by GES-R1--GES-R6a.  All
 dependencies are repository theorems or elementary derivations displayed
 here.

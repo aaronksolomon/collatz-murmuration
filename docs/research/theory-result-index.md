@@ -75,6 +75,8 @@ T_1(x)=\frac{3x+1}{2}.
 | $\widehat H_t$ | Reindexed Layer 2 additive run source $H_{i_h+t}$; older contraction-gap results and work ledgers may use $h_t$. |
 | $\mathcal A_p$ | AB parent-anchor admissibility interval; older AB mechanical proofs and results may use $H_p$. |
 | $\mathcal M_p$ | Selector harmful-middle interval; older selector-phase notes and reports may use $H_p$. |
+| $\operatorname{Hit}_{u,z}(M)$ | Number of legal flat-core endpoints equal to zero modulo a divisor $M\mid D$. |
+| $\operatorname{CovCx}_{u,z}$ | Downward-closed complex of jointly attained full prime-power factors of $D$. |
 
 Symbols local to one theorem are defined in that theorem. The maintained
 repository glossary is the
@@ -1929,6 +1931,30 @@ Source:
   $0\le e'<(D-e)/(r-1)$ and
   $e+(r-1)e'+r(r+1)/2\le D$.
 
+- **Coprime support/rung floor and closest-row exposure (`OAC-R17`).** —
+  *Proved for decoded coprime positive full-zero legal profiles; the
+  cycle-facing conclusions import the complete `SDP-R18l` support-floor
+  hypotheses.* If $\sigma(L)$ is the occupied temporal support, then
+
+  ```math
+  S_+(I(L))>\frac{\sigma(L)}{48}3^u,
+  \qquad
+  (j+1)(\Lambda_{n,u}-1)>\frac{\sigma(L)}{48}.
+  ```
+
+  Hence every cycle-facing closest-row profile has $j\ge38$ and is exposed.
+  On the upper-record row
+  $(217976794617,137528045312)$, the exact floor is
+  $j\ge43{,}282{,}281{,}768{,}545$. Exposure is not exclusion.
+
+- **Comparable rungs in ballot and two-adic normal form (`OAC-R18`).** —
+  *Proved for every supplied comparable pair of distinct decoded coprime
+  full-zero rungs; pair existence and MCC remain open.* A rung drop $m$ is
+  equivalent to root separation $4m$, while ideal containment is equivalent
+  to prefix ballot dominance of the physical parity words. The removed
+  filter then has mass $mD$, the exact common-prefix length is
+  $2+\nu_2(m)$, and the first differing bits are parent $1$, child $0$.
+
 ### 1.2i Green envelope and integer shadowing
 
 Source:
@@ -1993,6 +2019,17 @@ Source:
   five, the integer target must leave the child parity itinerary before the
   end of the word.  No theorem forces later rejoining or neutral envelope
   flux.
+
+- **Carry-overshoot residue permutation (`GES-R6a`).** — *Proved in the
+  complete scope of GES-R6.* The direct least-residue conversion is
+
+  ```math
+  [3^{-u}\rho(M)]_D=[4e3^{-u}]_D=[4e2^{-n}]_D,
+  ```
+
+  and multiplication by $4\cdot2^{-n}$ permutes $\mathbb Z/D\mathbb Z$.
+  Thus small Archimedean defect alone gives no small-residue conclusion;
+  additional structure of the legally realized defect subset is necessary.
 
 The ordered-pulse no-crossing statement `GES-C1` and integral
 shadowing--flux completion `GES-C2` are conjectural and unavailable as
@@ -3855,6 +3892,501 @@ Source:
   $\mathcal B_u(L)=7D/5$, but the $\tau_5$ orbit of $7$ enters
   $19\to31\to49\to19$ and never reaches the required endpoint odd part $3$.
   Therefore this signature cannot give a complete false resultant cover.
+
+- **Strict-record height lift and least-state root (CCA-R9).** — *Proved for
+  coprime strict upper-record rows in the positive binary-increment strip.*
+  Every legal bridge satisfies
+
+  ```math
+  j_t=\lfloor t\lambda_3\rfloor-L_t,
+  \qquad
+  \rho(L)=3^{u-1}\sum_{t=0}^{u-1}
+  2^{-L_t-\{t\lambda_3\}}.
+  ```
+
+  Under integer admissibility, the canonical bridge root is the unique least
+  state: $x_t>x_0=x_{\min}$ for $1\le t<u$. The resulting loss equation is
+  the bridge-height form of the existing AOP full-return identity.
+
+- **Coprime mechanical envelope and near-critical row restriction
+  (CCA-R10).** — *Proved; the cycle-facing restriction is conditional on the
+  imported verified basin below $2^{71}$ and the proved zero-bridge
+  exclusion.* With
+  $\operatorname{Geom}_u^{(-)}=[2(1-2^{-1/u})]^{-1}$,
+
+  ```math
+  \frac{\operatorname{Geom}_u^{(-)}}{3(\Lambda_{n,u}-1)}
+  \le m_{\mathrm{mech}}(n,u)
+  <\frac{\Lambda_{n,u}}
+  {6(1-2^{-1/u})(\Lambda_{n,u}-1)}.
+  ```
+
+  Thus a hypothetical cycle requires
+
+  ```math
+  \varepsilon_{n,u}
+  <-\log_2\!\left(
+  1-\frac1{6\cdot2^{71}(1-2^{-1/u})}
+  \right)
+  ```
+
+  whenever the denominator parameter exceeds one.
+
+- **First surviving record-row state and low-height bounds (CCA-R11).** —
+  *Proved for
+  $(n,u)=(217976794617,137528045312)$, conditional on the verified basin; the
+  first-survivor designation imports `IA-R9.0`, and the support refinement
+  also imports `SDP-R18l`.* The prior upper-record denominator
+  $72{,}057{,}431{,}991$ is below the imported odd-period floor. Every
+  hypothetical cycle on this row satisfies
+
+  ```math
+  2^{71}\le x_{\min}
+  <3.67977804856259\times10^{22}<2^{75},
+  ```
+
+  and its bridge obeys
+
+  ```math
+  |\{t:L_t\le3\}|\ge176343262,
+  \qquad
+  |\{t:L_t\le4\}|\ge3370832656.
+  ```
+
+- **Canonical prefix-cut lifts decode actual states (CCA-R12).** — *Proved
+  for every positive integer-admissible rooted word.* For the canonical
+  length-$N$, weight-$K$ wrap lift,
+
+  ```math
+  \operatorname{Lift}_{N,K}^{\mathrm{cut}}(w)
+  =\frac{3^K\rho(w)+D\rho(w_{<N})}{2^N},
+  \qquad
+  \frac{\operatorname{Lift}_{N,K}^{\mathrm{cut}}(w)}D=x_N.
+  ```
+
+  Thus this natural positive single-cut family cannot yield a quotient below
+  the actual cycle-state scale.
+
+- **Legal cap tail bound and dyadic lattice (CCA-R13).** — *Proved on strict
+  upper-record rows.* Canonical truncation $L^{[B]}_t=\min\{L_t,B\}$ is legal,
+  and its correction satisfies
+
+  ```math
+  0\le\frac{\rho(L^{[B]})-\rho(L)}D
+  <2^{-B}m_{\mathrm{mech}}(n,u),
+  \qquad
+  2^{\lceil(B+1)u/z\rceil}
+  \mid\rho(L^{[B]})-\rho(L).
+  ```
+
+  When the upper bound is below one, the correction is exactly the least
+  residue $[\rho(L^{[B]})]_D$. On the CCA-R11 row at $B=80$, it lies in
+  $2^{139}\mathbb Z_{\ge0}\cap[0,0.030439D)$.
+
+- **Seventy-six-phase least-state decoder (CCA-R14).** — *Proved for the
+  CCA-R11 row, conditional on integer admissibility.* Since the height-$43$
+  cutoff begins at phase $76$,
+
+  ```math
+  x_{\min}
+  =\left[
+  -\sum_{t=0}^{75}
+  2^{t+U_t-L_t}3^{-t-1}
+  \right]_{2^{76}}.
+  ```
+
+  The first $76$ temporal heights therefore determine the entire least state;
+  this is an exact necessary decoder, not an exclusion of all compatible
+  prefixes.
+
+### 1.2p Cross-row structure
+
+Source:
+[`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
+- **Shared-factor order foliation and prime-power spectrum (`XRS-R1`).** —
+  *Proved for a primitive base row, every determinant divisor $M>1$, and an
+  arbitrary second row.* With $\gamma_{1,M}$ the reduced canonical Knight
+  unit,
+
+  ```math
+  M\mid D_2
+  \iff
+  \operatorname{ord}_M(\gamma_{1,M})
+  \mid\operatorname{rdet}_{12}.
+  ```
+
+  Applying the criterion modulo every $p^{e'}\parallel D_1$ gives the exact
+  valuation of $\gcd(D_1,D_2)$, including repeated prime powers.
+
+- **Small-row-determinant torsion firewall (`XRS-R1a`).** — *Proved for
+  arbitrary positive rows with nonzero row determinant.* One has
+
+  ```math
+  \gcd(D_1,D_2)
+  \mid
+  \gcd\left(
+  2^{|\operatorname{rdet}_{12}|}-1,
+  3^{|\operatorname{rdet}_{12}|}-1
+  \right).
+  ```
+
+  Absolute row determinant one, two, or three therefore forces coprime
+  obstruction moduli. A determinant-one pair and its mediant have pairwise
+  coprime moduli, so their cyclic obstruction groups admit no nonzero
+  homomorphisms between them. More generally, every homomorphism satisfies
+
+  ```math
+  |\operatorname{im}f|
+  \le\gcd(D_1,D_2)
+  <2^{|\operatorname{rdet}_{12}|}.
+  ```
+
+- **Shared-modulus Knight-unit transport (`XRS-R2`).** — *Proved for two
+  primitive rows sharing $M>1$.* Their reduced Knight units satisfy
+
+  ```math
+  \gamma_{2,M}=\gamma_{1,M}^{\operatorname{pow}_{12}},
+  \qquad
+  \gcd\left(
+  \operatorname{pow}_{12},\operatorname{ord}_M(\gamma_{1,M})
+  \right)=1.
+  ```
+
+  Thus the local evaluation points differ by a power automorphism of the
+  shared cyclic Knight subgroup. Congruent row coordinates modulo its order
+  give identical local units.
+
+- **Scalar affine-cocycle rigidity (`XRS-R3`).** — *Proved for every
+  integer-valued scalar binary-word cocycle with the affine numerator
+  concatenation law.* If its letter values are $c_0,c_1$, then
+
+  ```math
+  \operatorname{coc}(w)
+  =c_0D_w+(c_0+c_1)\rho(w).
+  ```
+
+  Ordinary additive word invariants depend only on the two letter counts.
+  The theorem does not classify nonlinear, vector-valued, state-dependent,
+  or multiword observables.
+
+- **Ambient semigroup and cell-weight map rigidity (`XRS-R4`).** — *Proved
+  for additive ambient maps intertwining primitive generator pairs and for
+  affine weight maps on an affinely spanning cell domain.* The former is the
+  identity, up to an explicitly interchanged generator convention. The
+  latter has identity linear part, so no nonidentity Farey shear preserves
+  every positive cell weight up to one row-global monomial. Arbitrary maps
+  between finite gap sets and degenerate cell domains are outside scope.
+
+- **Identical-determinant LTE separation (`XRS-R5`).** — *Proved
+  conditionally for distinct equal-determinant rows ordered by
+  $n_1>n_2>1$.* With
+  $\ell=n_1-n_2$ and $k=u_1-u_2$,
+
+  ```math
+  n_2=2+\nu_2(k),
+  \qquad
+  u_2=1+\nu_3(\ell),
+  ```
+
+  where $k$ and $\ell$ are even. Hence
+  $2^{n_2-2}\parallel k$ and $3^{u_2-1}\parallel\ell$. The theorem does not
+  assert that a distinct equal-determinant pair exists.
+
+- **Intrinsic stabilizer and primitive legal-core transport (`XRS-R6`).** —
+  *Proved for every fixed normalized cofinite semimodule in the positive
+  coprime-row domain.* Its intrinsic stabilizer is cofinite:
+
+  ```math
+  [\operatorname{cond}(\Delta),\infty)
+  \subseteq\operatorname{Stab}(\Delta).
+  ```
+
+  A positive Bézout direction
+  $A_{\mathrm{tr}}u-B_{\mathrm{tr}}z=1$ gives an explicit infinite linear
+  family of primitive rows on which the same gap set and flat-core polynomial
+  are legal.
+
+- **Inherited local flat-core zero transport (`XRS-R7`).** — *Proved for a
+  legal core on a positive coprime base row, every determinant divisor
+  $M>1$, and every local zero modulo $M$.* Taking the transport stride to be
+  $\operatorname{ord}_M(\gamma_{0,M})$ gives infinitely many primitive rows
+  satisfying
+
+  ```math
+  M\mid D_j,
+  \qquad
+  \gamma_{j,M}=\gamma_{0,M},
+  \qquad
+  C_\Delta(\gamma_{j,M}^{-1})=0\pmod M.
+  ```
+
+  This transports only the inherited local zero, not full closure or a cycle.
+
+- **Fixed-core full-admissibility finiteness (`XRS-R8`).** — *Proved for
+  every fixed nonempty finite gap set in the positive coprime domain.* On
+  every sufficiently large row where the core is legal,
+
+  ```math
+  L_r^{\mathrm K}=\mathbf1_{\{r\in I_\Delta\}},
+  \qquad
+  \operatorname{ht}(L)=1,
+  \qquad
+  \operatorname{plat}_{\mathrm K}(L)\le2|I_\Delta|+1.
+  ```
+
+  Coprime-word primitivity and the unit-free `IA-R8.0` plateau floor imply
+  that the fixed core is fully integer-admissible on only finitely many
+  positive coprime rows.
+
+- **Old-modulus persistence and eventual cofactor failure (`XRS-R9`).** —
+  *Proved conditional on one fully admissible nontrivial base core.* Along
+  the inherited-$D_0$ family, the full old modulus remains a local zero, but
+  for every sufficiently large index
+
+  ```math
+  \frac{D_j}{D_0}
+  \nmid
+  \frac{C_\Delta(\widetilde\alpha_j)}{D_0}.
+  ```
+
+  No coprimality between the old determinant and new cofactor is assumed.
+  The theorem is existential and does not identify an obstructing prime.
+
+- **Fixed-core complementary-resultant recurrence gate (`XRS-R10`).** —
+  *Proved for every fixed flat core on every positive coprime row where it is
+  legal.* Full closure implies divisibility of both
+  $\operatorname{Res}(C,2Y^U-1)$ and
+  $\operatorname{Res}(C,3Y^Z-2)$ by $D$. Beyond $U,Z>\deg C$ they are
+  nonzero, so
+
+  ```math
+  D\le
+  \gcd\left(
+  |\operatorname{CRes}_2(C;U)|,
+  |\operatorname{CRes}_3(C;Z)|
+  \right).
+  ```
+
+  Each resultant is an integer linear-recurrence sequence of order at most
+  $2^{\deg C}$. This fixed-core gate is distinct from the row-varying
+  full-Apéry gate `TB-R5`; both admit split-root contamination.
+
+- **Congruence-preserving binary exponential row family (`XRS-R11`).** —
+  *Proved for the primitive family in `XRS-R6`.* Its determinants satisfy
+
+  ```math
+  D_j
+  =2^n\operatorname{base}_{2,\mathrm{tr}}^j
+  -3^u\operatorname{base}_{3,\mathrm{tr}}^j,
+  \qquad
+  \operatorname{base}_{2,\mathrm{tr}}
+  >\operatorname{base}_{3,\mathrm{tr}}>0,
+  ```
+
+  and the associated nondegenerate order-two recurrence. When the stride is
+  a local Knight order, the family simultaneously retains the corresponding
+  local zero. No primitive-divisor, recurrence-gcd, or eventual fresh-prime
+  theorem is included.
+
+- **Farey one-jump ordering and linear-stride collapse (`XRS-R12`).** —
+  *Proved for every legal profile on a positive determinant-one Farey child
+  with upper and lower parents of opposite row-error sign.* Its scaled
+  rational orbit satisfies
+
+  ```math
+  \widetilde x_0
+  <\widetilde x_1
+  <\cdots
+  <\widetilde x_{u-1}
+  <2\widetilde x_0.
+  ```
+
+  Under integer admissibility, the positive gap vector is exactly the
+  canonical dense boundary repayment $\beta_{Q_L^{\mathrm K}}^{(2)}$.
+  Every same-orientation linear $d$-stride difference factors through this
+  determinant-one vector by the geometric factorization of $X^d-1$.
+
+- **Positive Farey seam defect and coupled parent system (`XRS-R13`).** —
+  *Proved for every legal profile in the determinant-one Farey domain; the
+  odd-integer clause assumes integer admissibility.* With
+
+  ```math
+  H_{\mathrm{seam}}:=L_{u_{\mathrm{up}}},
+  \qquad
+  \operatorname{fdef}(L)
+  :=2^{H_{\mathrm{seam}}+1}x-y,
+  ```
+
+  the defect is positive and satisfies two exact upper/lower parent affine
+  equations. Their coefficient matrix has determinant $D$ and Smith form
+  $\operatorname{diag}(1,D)$, so the coordinates retain exactly one additive
+  obstruction.
+
+- **Farey seam interval (`XRS-R14`).** — *Proved in the `XRS-R13` domain.*
+  The defect obeys
+
+  ```math
+  2^{H_{\mathrm{seam}}+1}
+  \frac{|D_{\mathrm{low}}|}{3^{u_{\mathrm{low}}}}x
+  <\operatorname{fdef}(L)
+  <2^{H_{\mathrm{seam}}+1}
+  \frac{D_{\mathrm{up}}}{2^{n_{\mathrm{up}}}}x,
+  ```
+
+  and the exact interval width is
+  $2^{H_{\mathrm{seam}}+1}xD/
+  (2^{n_{\mathrm{up}}}3^{u_{\mathrm{low}}})$.
+
+- **Simultaneous least representatives in coprime parent moduli
+  (`XRS-R15`).** — *Proved for integer-admissible Farey-child profiles under
+  the displayed state-size condition.* If
+
+  ```math
+  x<2^{\ell_{\mathrm{pre}}}
+  \min\left\{1,
+  \frac{|D_{\mathrm{low}}|}{D_{\mathrm{up}}}
+  \right\},
+  ```
+
+  then the seam defect is simultaneously the least positive representative
+  of its independently defined residue classes modulo the coprime parent
+  moduli $D_{\mathrm{up}}$ and $|D_{\mathrm{low}}|$.
+
+- **First-surviving record-row defect and completion firewall (`XRS-R16`).**
+  — *Proved for the displayed record row; cycle-facing conclusions import
+  `CCA-R9`'s canonical-root identification and the same verified basin as
+  `CCA-R11`.* The normalized seam defect lies
+  strictly between $4.61223522489\times10^{-12}$ and
+  $5.51089009577\times10^{-12}$. The lower-parent least-representative
+  threshold exceeds $2^{61{,}617{,}571{,}399}$, so `CCA-R11` makes the two
+  parent least lifts automatic for a hypothetical cycle. Appending all
+  missing seam zeros is nonintegral because the defect is odd. Separately,
+  the maximal legal bridge has defect/state ratio greater than
+  $2^{42{,}150{,}895{,}575}$, disproving contraction from legality alone but
+  not from closure.
+
+- **Coupled least-lift closure normal form (`XRS-R17`).** — *Proved as an
+  exact equivalence for legal profiles on the first-surviving record row.* A
+  fixed profile is integer-admissible exactly when its two parent least
+  residues are the same positive odd integer and the two parent formulas
+  reconstruct the same positive integer state. This is a reorganization of
+  the original child endpoint, not a second obstruction or an exclusion; it
+  is distinct from the same-row inverse-top seam normal form `APS-R23`.
+
+- **Fixed Bézout-ray rational evaluation and core capacity (`XRS-R18`).** —
+  *Proved for fixed positive rays $aU-bZ=1$ and the stated signed-polynomial
+  or legal-core classes.* With
+  $s=2^{a+b}$ and $\vartheta=3^b/s$, the inverse Knight unit equals
+  $\vartheta$ modulo every row determinant. A nonzero
+  $\{-1,0,1\}$ polynomial of occupied span $\ell$ has a nonzero coverage
+  integer satisfying
+
+  ```math
+  0<|\operatorname{RayInt}_{a,b}(P)|
+  <\frac{s^\ell}{1-\vartheta}.
+  ```
+
+  Modular vanishing forces this integer to be divisible by $D$ and hence
+  forces
+  $\ell>\log_2(D(1-\vartheta))/(a+b)$. For a fixed flat core,
+
+  ```math
+  \gcd(D_j,C_\Delta(\widetilde\alpha_j))
+  =
+  \gcd(D_j,\operatorname{RayInt}_{a,b}(C_\Delta)),
+  ```
+
+  so its uncovered cofactor tends to infinity. Every moving core of degree
+  $o(U_j)$ is eventually nonzero on the fixed ray; row-scale moving cores
+  remain open.
+
+  Named proved subresults are the signed-polynomial span gate
+  (`XRS-R18a`), collision-span injectivity (`XRS-R18b`), and exact
+  fixed-core coverage with moving-core capacity (`XRS-R18c`).
+
+### 1.2q Endpoint coverage and synchronization
+
+Source:
+[`endpoint-image-results.md`](integer-admissibility/endpoint-image-tractability/endpoint-image-results.md).
+
+- **Canonical necklace section and rotation coverage (`EIS-R1`).** —
+  *Proved on positive coprime rows with $0<z<u$ and $D>1$.* Legal profiles
+  form a canonical section of all length-$n$, weight-$u$ binary necklaces.
+  If rotation after a length-$j$ prefix crosses $k_j$ one-bits, then
+
+  ```math
+  \rho(w^{(j)})\equiv3^{k_j}2^{-j}\rho(w)\pmod D,
+  \qquad
+  \gcd(D,\rho(w^{(j)}))=\gcd(D,\rho(w)).
+  ```
+
+  Every necklace is primitive, so each coverage-divisor count among rooted
+  words is $n$ times its legal-root count.
+
+- **Interval-component autocorrelation decomposition (`EIS-R2`).** —
+  *Proved for every finite poset; the endpoint specialization is proved on
+  the positive coprime legal ideal lattice.* For $K\subseteq U$, connected
+  components of the induced Hasse graph on $U\setminus K$ give
+
+  ```math
+  \mathscr H_P(\mathbf T)\mathscr H_P(\mathbf T^{-1})
+  =
+  \sum_{K\subseteq U}
+  \prod_{C\in\mathcal C(K,U)}
+  (\mathbf T^C+\mathbf T^{-C}).
+  ```
+
+  Endpoint specialization and identity-coefficient extraction give the exact
+  second collision moment. Nontrivial connected intervals are the nested
+  branch; disconnected collisions are signed zero-sums of connected skew
+  components.
+
+- **Translation-blindness of unanchored fiber data (`EIS-R3`).** — *Proved
+  for every map from a finite set to a finite cyclic group.* Translation of
+  every endpoint preserves the complete difference enumerator, all collision
+  moments, Fourier magnitudes, support size, entropy, and the unordered
+  multiset of fiber sizes. Even all collision moments together do not label
+  which fiber is zero. Anchored statistics remain outside this boundary.
+
+- **Canonical-cube small-divisor saturation (`EIS-R4`).** — *Proved on
+  positive coprime rows for every divisor $M>1$ of $D$.* A rank-$\delta$
+  canonical legal cube has endpoint image size at least
+  $\min(M,\delta)$. For $M\le z$,
+
+  ```math
+  E_M(\mathcal L_{u,z})=\mathbb Z/M\mathbb Z,
+  \qquad
+  \operatorname{Hit}_{u,z}(M)
+  \ge
+  M^{\left\lfloor\frac{z-1}{M-1}\right\rfloor-1}.
+  ```
+
+  If the full zero is absent, the first unattained determinant divisor is
+  greater than $z$. The theorem does not assert that a divisor in a prescribed
+  range exists on every row.
+
+  Named proved subresults are unit subset-sum growth (`EIS-R4a`), cube image
+  and multiplicity (`EIS-R4b`), and linear-modulus saturation with the
+  first-unattained-divisor bound (`EIS-R4c`).
+
+- **Weighted skeleton of the CRT coverage complex (`EIS-R5`).** — *Proved
+  on positive coprime rows.* For $D=\prod_iq_i$ with full prime powers
+  $q_i=p_i^{e_i}$,
+
+  ```math
+  \operatorname{CovCx}_{u,z}
+  =
+  \left\{
+  S:
+  \operatorname{Hit}_{u,z}\!\left(\prod_{i\in S}q_i\right)>0
+  \right\}
+  ```
+
+  is downward closed and contains every face whose prime-power product is at
+  most $z$. Its complete face exists exactly when a legal full-$D$ endpoint
+  zero exists. No nonface above the linear skeleton is proved.
+
 
 ### 1.3 AB minimax
 
