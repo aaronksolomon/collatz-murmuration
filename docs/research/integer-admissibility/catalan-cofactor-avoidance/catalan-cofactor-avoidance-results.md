@@ -1,6 +1,6 @@
 # Catalan Cofactor Avoidance Results
 
-Date: 2026-08-14
+Date opened: 2026-08-14; maintained through 2026-08-15
 
 Status: active source-results file; no general positive-cycle exclusion
 claimed
@@ -604,6 +604,581 @@ remaining integers to $k=7$. The orbit in (CCA-R8.2) enters the displayed
 $3$-cycle and never reaches the required odd endpoint in (CCA-R8.3),
 contradicting `CCA-R7.5`. $\square$
 
+## Near-Critical Result Context
+
+Results `CCA-R9`--`CCA-R14` leave the special row $z=u-1$ and instead use
+
+```math
+0<z:=n-u\le u,
+\qquad
+D:=2^n-3^u>0,
+\qquad
+\gcd(u,z)=1.
+\tag{CCA-NC-C.1}
+```
+
+Put
+
+```math
+\lambda_3:=\log_2 3,
+\qquad
+\varepsilon_{n,u}:=n-u\lambda_3,
+\qquad
+\bar\varepsilon_{n,u}:=\frac{\varepsilon_{n,u}}u,
+\qquad
+\Lambda_{n,u}:=2^{\varepsilon_{n,u}}.
+\tag{CCA-NC-C.2}
+```
+
+For the mechanical increments and prefixes, write
+
+```math
+a_t:=
+\left\lfloor\frac{(t+1)z}{u}\right\rfloor
+-\left\lfloor\frac{tz}{u}\right\rfloor,
+\qquad
+U_t:=\left\lfloor\frac{tz}{u}\right\rfloor.
+\tag{CCA-NC-C.3}
+```
+
+Let $L=(L_t)_{0\le t\le u}$ be a legal temporal bridge with
+$L_0=L_u=0$. Its zero gaps and rooted one-positions are
+
+```math
+g_t=a_t+L_t-L_{t+1},
+\qquad
+j_t=t+U_t-L_t
+\quad(0\le t<u).
+\tag{CCA-NC-C.4}
+```
+
+Thus $0\le L_t\le U_t$. Write $\rho(L)$ for the canonical rooted
+translation numerator and put
+
+```math
+\omega_t:=2^{t+U_t}3^{u-1-t},
+\qquad
+\rho_{\mathrm{mech}}(n,u):=\sum_{t=0}^{u-1}\omega_t
+=D m_{\mathrm{mech}}(n,u),
+\tag{CCA-NC-C.5}
+```
+
+```math
+\Delta_{\mathrm{mech}}^{\mathrm{root}}(L)
+:=\rho_{\mathrm{mech}}(n,u)-\rho(L),
+\qquad
+\sigma(L):=|\{t:L_t>0\}|.
+\tag{CCA-NC-C.6}
+```
+
+Here $[x]_m$ is the least nonnegative residue of $x$ modulo $m$, and
+$\lceil y\rceil_+:=\max\{0,\lceil y\rceil\}$. If $D\mid\rho(L)$, put
+$x_0:=\rho(L)/D$ and let $x_t$ be the odd state immediately before temporal
+odd phase $t$.
+
+## CCA-R9. Strict-Record Height Lift And Least-State Root
+
+**Status: Proved in the near-critical result context on strict upper-record
+rows.**
+
+Assume
+
+```math
+n=\lceil u\lambda_3\rceil,
+\qquad
+\eta_+(u)<\eta_+(q)
+\quad(1\le q<u),
+\qquad
+\eta_+(q):=\lceil q\lambda_3\rceil-q\lambda_3.
+```
+
+Then
+
+```math
+\boxed{
+t+U_t=\lfloor t\lambda_3\rfloor,
+\qquad
+j_t=\lfloor t\lambda_3\rfloor-L_t
+\quad(0\le t<u).}
+\tag{CCA-R9.1}
+```
+
+The rooted numerator has the exact positive height lift
+
+```math
+\boxed{
+\rho(L)
+=3^{u-1}
+\sum_{t=0}^{u-1}
+2^{-L_t-\{t\lambda_3\}}.}
+\tag{CCA-R9.2}
+```
+
+With the imported AOP mechanical envelope
+
+```math
+\mathcal M_u
+:=\frac13\sum_{t=0}^{u-1}2^{-\{t\lambda_3\}},
+```
+
+integer admissibility gives
+
+```math
+\boxed{
+\frac{\Delta_{\mathrm{mech}}^{\mathrm{root}}(L)}{3^u}
++(\Lambda_{n,u}-1)x_0
+=\mathcal M_u.}
+\tag{CCA-R9.3}
+```
+
+Moreover,
+
+```math
+\boxed{x_t>x_0\quad(1\le t<u),}
+\tag{CCA-R9.4}
+```
+
+so the canonical bridge root is the unique least state and $x_0=x_{\min}$.
+
+### Proof
+
+Here $\varepsilon_{n,u}=\eta_+(u)$. For $0<t<u$,
+
+```math
+0<\frac{t\varepsilon_{n,u}}u
+<\eta_+(t),
+```
+
+so adding $t\varepsilon_{n,u}/u$ to $t\lambda_3$ does not cross the next
+integer. Since $t+U_t=\lfloor tn/u\rfloor$, this proves (CCA-R9.1).
+Substitution into
+$\rho(L)=\sum_t2^{j_t}3^{u-1-t}$ gives (CCA-R9.2). Subtracting its
+$L=0$ specialization and using
+$D=3^u(\Lambda_{n,u}-1)$ gives (CCA-R9.3); this is the bridge-height form of
+the imported AOP full-return identity, not a second endpoint obstruction.
+
+For $1\le t<u$, positivity of the affine prefix source gives
+
+```math
+2^{j_t}x_t>3^tx_0,
+\qquad
+\frac{3^t}{2^{j_t}}
+=2^{L_t+\{t\lambda_3\}}>1.
+```
+
+This proves (CCA-R9.4). $\square$
+
+## CCA-R10. Coprime Mechanical Envelope And Row Restriction
+
+**Status: Proved in the near-critical result context; the cycle-facing
+restriction imports the verified basin below $2^{71}$ and the all-row
+zero-bridge exclusion `CRF-F7.1`.**
+
+**Bound Result.** Put
+
+```math
+\operatorname{Geom}_u^{(-)}
+:=\sum_{k=0}^{u-1}2^{-k/u}
+=\frac1{2(1-2^{-1/u})}.
+```
+
+Then the canonical mechanical floor obeys
+
+```math
+m_{\mathrm{mech}}(n,u)
+=\frac1{3(\Lambda_{n,u}-1)}
+\sum_{t=0}^{u-1}
+2^{t\bar\varepsilon_{n,u}-[tz]_u/u},
+\tag{CCA-R10.1}
+```
+
+and hence
+
+```math
+\boxed{
+\frac{\operatorname{Geom}_u^{(-)}}{3(\Lambda_{n,u}-1)}
+\le m_{\mathrm{mech}}(n,u)
+<m_{\mathrm{mech}}^+(n,u)
+:=
+\frac{\Lambda_{n,u}}
+{6(1-2^{-1/u})(\Lambda_{n,u}-1)}.}
+\tag{CCA-R10.2}
+```
+
+For any hypothetical nontrivial positive cycle on the row, if
+$6\cdot2^{71}(1-2^{-1/u})>1$, then necessarily
+
+```math
+\boxed{
+\varepsilon_{n,u}
+<-\log_2\!\left(
+1-\frac1{6\cdot2^{71}(1-2^{-1/u})}
+\right).}
+\tag{CCA-R10.3}
+```
+
+At $u=137{,}528{,}045{,}312$, this gives
+
+```math
+\boxed{
+\bar\varepsilon_{n,u}
+<1.46915675194\times10^{-22}.}
+\tag{CCA-R10.4}
+```
+
+### Proof
+
+Since $t+U_t=tn/u-[tz]_u/u$,
+
+```math
+\frac{2^{t+U_t}}{3^t}
+=2^{t\bar\varepsilon_{n,u}-[tz]_u/u}.
+```
+
+Division of the $L=0$ numerator by
+$D=3^u(\Lambda_{n,u}-1)$ proves (CCA-R10.1). Coprimality makes the residues
+$[tz]_u$ a permutation of $0,\ldots,u-1$, while
+$1\le2^{t\bar\varepsilon_{n,u}}<\Lambda_{n,u}$. Summation proves
+(CCA-R10.2).
+
+A cycle-facing bridge is nonzero by `CRF-F7.1`, so
+$2^{71}\le x_{\min}<m_{\mathrm{mech}}<m_{\mathrm{mech}}^+$. The last
+inequality is equivalent to
+$2^{\varepsilon_{n,u}}
+<(1-[6\cdot2^{71}(1-2^{-1/u})]^{-1})^{-1}$, proving (CCA-R10.3). Direct
+interval evaluation gives (CCA-R10.4). $\square$
+
+## CCA-R11. First Surviving Record-Row State And Low-Height Bounds
+
+**Status: Proved for the displayed row, conditional on the imported verified
+basin below $2^{71}$; the first-survivor designation imports `IA-R9.0`, and
+the support refinement also imports `SDP-R18l`.**
+
+**Bound Result.** Let
+
+```math
+(n,u)=(217{,}976{,}794{,}617, 137{,}528{,}045{,}312),
+\qquad
+z=80{,}448{,}749{,}305.
+\tag{CCA-R11.1}
+```
+
+This is a strict upper-record row. Its preceding lower convergent is
+
+```math
+(n_-,u_-)
+=(103{,}768{,}467{,}013, 65{,}470{,}613{,}321),
+\qquad
+nu_--un_-=1.
+```
+
+The preceding upper-record row is
+
+```math
+(n_{\mathrm{prev}},u_{\mathrm{prev}})
+=(114{,}208{,}327{,}604, 72{,}057{,}431{,}991),
+```
+
+with $u_{\mathrm{prev}}<1.375\times10^{11}<u$. Thus `IA-R9.0` makes
+(CCA-R11.1) the first upper-record row surviving the imported odd-period
+floor.
+
+The mechanical floor satisfies
+
+```math
+\boxed{
+3.67977806587219\times10^{22}
+<m_{\mathrm{mech}}(n,u)
+<3.67977806587550\times10^{22}
+<0.974029144\cdot2^{75}.}
+\tag{CCA-R11.2}
+```
+
+Consequently every hypothetical cycle on this row obeys
+
+```math
+\boxed{2^{71}\le x_{\min}<2^{75}.}
+\tag{CCA-R11.3}
+```
+
+For its legal bridge,
+
+```math
+m_{\mathrm{mech}}(n,u)-x_{\min}
+=\frac{\Delta_{\mathrm{mech}}^{\mathrm{root}}(L)}D
+>\frac{\sigma(L)}{12(\Lambda_{n,u}-1)}.
+\tag{CCA-R11.4}
+```
+
+The imported support floor $\sigma(L)\ge1867$ therefore sharpens
+(CCA-R11.3) to
+
+```math
+\boxed{
+x_{\min}<3.67977804856259\times10^{22}.}
+\tag{CCA-R11.5}
+```
+
+For $h\ge0$, put
+$\operatorname{low}_h(L):=|\{t:L_t\le h\}|$. Then
+
+```math
+\boxed{
+\operatorname{low}_h(L)
+\ge
+\left\lceil
+\frac{
+3(\Lambda_{n,u}-1)2^{71}
+-2^{-(h+1)}\Lambda_{n,u}\operatorname{Geom}_u^{(-)}
+}{1-2^{-(h+1)}}
+\right\rceil_+.}
+\tag{CCA-R11.6}
+```
+
+In particular,
+
+```math
+\boxed{
+\operatorname{low}_3(L)\ge176{,}343{,}262,
+\qquad
+\operatorname{low}_4(L)\ge3{,}370{,}832{,}656.}
+\tag{CCA-R11.7}
+```
+
+### Proof
+
+The continued-fraction expansion of $\lambda_3$ has the displayed adjacent
+lower and upper convergents, which proves the strict-record assertion. Direct
+interval evaluation of (CCA-R10.2) proves (CCA-R11.2), and `CCA-R9` plus the
+verified basin gives (CCA-R11.3).
+
+On a strict-record row,
+
+```math
+\frac{\Delta_{\mathrm{mech}}^{\mathrm{root}}(L)}D
+=\frac1{3(\Lambda_{n,u}-1)}
+\sum_t2^{-\{t\lambda_3\}}(1-2^{-L_t}).
+```
+
+Each positive-height term exceeds $1/4$, proving (CCA-R11.4) and then
+(CCA-R11.5). Finally, with $q_h:=2^{-(h+1)}$, (CCA-R9.2) and
+(CCA-R10.2) give
+
+```math
+3(\Lambda_{n,u}-1)x_{\min}
+\le q_h\Lambda_{n,u}\operatorname{Geom}_u^{(-)}
++(1-q_h)\operatorname{low}_h(L).
+```
+
+Use $x_{\min}\ge2^{71}$ and evaluate at $h=3,4$ to obtain
+(CCA-R11.6)--(CCA-R11.7). $\square$
+
+## CCA-R12. Canonical Prefix-Cut Lifts Decode Actual States
+
+**Status: Proved for every positive integer-admissible rooted word; no
+strict-record or coprimality hypothesis is required.**
+
+Let a physical prefix of length $N$ contain $K$ one-bits, and write
+$w_{<N}:=(w_0,\ldots,w_{N-1})$ for that prefix. Define the canonical positive
+wrap lift
+
+```math
+\operatorname{Lift}_{N,K}^{\mathrm{cut}}(w)
+:=
+\sum_{t<K}2^{j_t+n-N}3^{K-1-t}
++\sum_{t\ge K}2^{j_t-N}3^{u+K-1-t}.
+\tag{CCA-R12.1}
+```
+
+Then
+
+```math
+\boxed{
+\operatorname{Lift}_{N,K}^{\mathrm{cut}}(w)
+=\frac{3^K\rho(w)+D\rho(w_{<N})}{2^N}.}
+\tag{CCA-R12.2}
+```
+
+If $\rho(w)=Dx_0$, then
+
+```math
+\boxed{
+\frac{\operatorname{Lift}_{N,K}^{\mathrm{cut}}(w)}D
+=\frac{3^Kx_0+\rho(w_{<N})}{2^N}
+=x_N.}
+\tag{CCA-R12.3}
+```
+
+Thus every lift in the canonical single-cut family (CCA-R12.1) has an actual
+cycle state as its quotient; under the verified basin that quotient is at
+least $2^{71}$.
+
+### Proof
+
+In $3^K\rho(w)$, every $t<K$ term contains a factor $3^u$. Substitute
+$3^u=2^n-D$, divide by $2^N$, and collect the correction as
+$D\rho(w_{<N})$.
+This proves (CCA-R12.2). The affine prefix identity proves
+(CCA-R12.3). $\square$
+
+## CCA-R13. Legal Cap Tail Bound And Dyadic Lattice
+
+**Status: Proved on strict upper-record rows in the near-critical result
+context.**
+
+**Bound Result.** For $B\in\mathbb Z_{\ge0}$, use the canonical truncation
+
+```math
+L_t^{[B]}:=\min\{L_t,B\},
+\qquad
+\Delta_B^{\mathrm{cap}}(L)
+:=\rho(L^{[B]})-\rho(L)\ge0.
+\tag{CCA-R13.1}
+```
+
+Truncation preserves legality, and
+
+```math
+\boxed{
+0\le
+\frac{\Delta_B^{\mathrm{cap}}(L)}D
+<2^{-B}m_{\mathrm{mech}}(n,u)
+<\theta_B^{\mathrm{cap}},
+\qquad
+\theta_B^{\mathrm{cap}}
+:=2^{-B}m_{\mathrm{mech}}^+(n,u).}
+\tag{CCA-R13.2}
+```
+
+Put
+
+```math
+t_{\mathrm{cap}}(B)
+:=\left\lceil\frac{(B+1)u}{z}\right\rceil.
+```
+
+Then
+
+```math
+\boxed{
+2^{t_{\mathrm{cap}}(B)}
+\mid\Delta_B^{\mathrm{cap}}(L).}
+\tag{CCA-R13.3}
+```
+
+If $D\mid\rho(L)$ and $\theta_B^{\mathrm{cap}}<1$, then
+
+```math
+\boxed{
+\begin{aligned}
+[\rho(L^{[B]})]_D
+&=\Delta_B^{\mathrm{cap}}(L),\\
+0&\le[\rho(L^{[B]})]_D
+<\theta_B^{\mathrm{cap}}D,\\
+2^{t_{\mathrm{cap}}(B)}
+&\mid[\rho(L^{[B]})]_D,\\
+x_{\min}
+&=\left\lfloor\frac{\rho(L^{[B]})}{D}\right\rfloor.
+\end{aligned}}
+\tag{CCA-R13.4}
+```
+
+On the row (CCA-R11.1), the certified cap parameters are
+
+| $B$ | $t_{\mathrm{cap}}(B)$ | upper bound for $\theta_B^{\mathrm{cap}}$ |
+|---:|---:|---:|
+| $75$ | $130$ | $0.974029144$ |
+| $78$ | $136$ | $0.121753643$ |
+| $80$ | $139$ | $0.030438411$ |
+| $82$ | $142$ | $0.007609603$ |
+
+In particular,
+
+```math
+\boxed{
+[\rho(L^{[80]})]_D
+\in2^{139}\mathbb Z_{\ge0},
+\qquad
+0\le[\rho(L^{[80]})]_D<0.030439D.}
+\tag{CCA-R13.5}
+```
+
+The permitted target set has cardinality at most
+
+```math
+1+\left\lfloor\frac{0.030439D}{2^{139}}\right\rfloor.
+\tag{CCA-R13.6}
+```
+
+### Proof
+
+The inequality
+$\min\{L_{t+1},B\}\le\min\{L_t,B\}+a_t$ proves cap legality. For
+$L_t>B$, the changed numerator term is
+
+```math
+2^{t+U_t-L_t}3^{u-1-t}(2^{L_t-B}-1)
+<2^{-B}\omega_t.
+```
+
+Summation proves (CCA-R13.2). If $L_t>B$, then
+$U_t\ge B+1$, hence $t\ge t_{\mathrm{cap}}(B)$; also
+$j_t=t+U_t-L_t\ge t$. Every changed term is therefore divisible by the
+power in (CCA-R13.3).
+
+Under closure,
+$\rho(L^{[B]})=Dx_{\min}+\Delta_B^{\mathrm{cap}}(L)$. If
+$\theta_B^{\mathrm{cap}}<1$, (CCA-R13.2) places the correction in $[0,D)$,
+which proves (CCA-R13.4). Direct interval evaluation proves the table and
+(CCA-R13.5)--(CCA-R13.6). $\square$
+
+## CCA-R14. Seventy-Six-Phase Least-State Decoder
+
+**Status: Proved for the row (CCA-R11.1), conditional on integer
+admissibility; the displayed state interval imports the same basin and support
+floors as `CCA-R11`.**
+
+**Bound Result.** Since $t_{\mathrm{cap}}(43)=76$, one has $U_t\le43$ for
+$0\le t<76$. Define, with odd powers inverted modulo $2^{76}$,
+
+```math
+\operatorname{dec}_{76}(L)
+:=
+\left[
+-\sum_{t=0}^{75}
+2^{t+U_t-L_t}3^{-t-1}
+\right]_{2^{76}}.
+\tag{CCA-R14.1}
+```
+
+Then the first $76$ temporal heights determine the entire least state:
+
+```math
+\boxed{x_{\min}=\operatorname{dec}_{76}(L).}
+\tag{CCA-R14.2}
+```
+
+Necessarily,
+
+```math
+\boxed{
+2^{71}
+\le\operatorname{dec}_{76}(L)
+<3.679778048563\times10^{22}
+<2^{75}.}
+\tag{CCA-R14.3}
+```
+
+### Proof
+
+For $t\ge76$, (CCA-NC-C.4) gives $j_t\ge t$, so those numerator terms
+vanish modulo $2^{76}$. Since $n>76$,
+$D\equiv-3^u\pmod{2^{76}}$. Multiplying the remaining numerator terms by
+$D^{-1}\equiv-3^{-u}$ gives (CCA-R14.1), hence
+$x_{\min}\equiv\operatorname{dec}_{76}(L)\pmod{2^{76}}$. The strict bound
+$x_{\min}<2^{75}$ in `CCA-R11` identifies the least nonnegative residue with
+the integer itself. The refined interval is (CCA-R11.5). $\square$
+
 ## Open Boundary
 
 The actual endpoint problem is already closed on $z=u-1$ by `CCA-R1`.
@@ -620,6 +1195,33 @@ single large off prime, any multiple-off-prime synchronization, nonsquarefree
 prime-power false covers, or the corresponding phenomena on rows other than
 $z=u-1$.
 
+Results `CCA-R9`--`CCA-R14` do not exclude the record row (CCA-R11.1). For a
+fixed cap $B$ with $\theta_B^{\mathrm{cap}}<1$, define
+
+```math
+\operatorname{Target}_B^{\mathrm{cap}}
+:=
+\left\{
+2^{t_{\mathrm{cap}}(B)}q:
+q\in\mathbb Z_{\ge0},
+\quad
+2^{t_{\mathrm{cap}}(B)}q
+<\theta_B^{\mathrm{cap}}D
+\right\}.
+```
+
+A cycle requires a legal capped bridge $K$ with
+$[\rho(K)]_D\in\operatorname{Target}_B^{\mathrm{cap}}$ and a legal extension $L$
+satisfying the exact cap condition $L^{[B]}=K$ and
+
+```math
+\rho(K)-\rho(L)=[\rho(K)]_D.
+```
+
+No theorem here proves cap-residue avoidance or tail nonrealizability. The
+local decoder likewise gives an exact necessary state, not an exclusion of
+all compatible prefixes.
+
 ## Source Map
 
 | Result | Sources |
@@ -628,3 +1230,8 @@ $z=u-1$.
 | `CCA-R4` | `TB-R6`; diagonal removal by $Y=\alpha X$; audited theory return |
 | `CCA-R5`--`CCA-R7` | strict two-adic exponent order and residual decoder; audited theory return |
 | `CCA-R8` | `CCA-R5`--`CCA-R7`; exact $\tau_5$ orbit |
+| `CCA-R9` | `AOP-R21`, `AOP-R22`, and `AOP-R32`; legal bridge position identity; audited near-critical return |
+| `CCA-R10` | `IA-R2.28`, `IA-R7.1`, `CRF-F7.1`; coprime mechanical-weight permutation |
+| `CCA-R11` | `CCA-R9`--`CCA-R10`, `IA-R9.0`, `SDP-R18l`, and the imported verified basin below $2^{71}$ |
+| `CCA-R12` | exact affine prefix identity and $2^n=3^u+D$ |
+| `CCA-R13`--`CCA-R14` | canonical bridge truncation, `CCA-R10`--`CCA-R11`, and audited near-critical return |

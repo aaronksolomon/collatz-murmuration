@@ -1,8 +1,8 @@
 # Catalan Cofactor Avoidance Proof
 
-Date: 2026-08-14
+Date opened: 2026-08-14; maintained through 2026-08-15
 
-Status: formal numbered derivation of `CCA-R1`--`CCA-R8`; the results file is
+Status: formal numbered derivation of `CCA-R1`--`CCA-R14`; the results file is
 the theorem-facing source
 
 ## Imports
@@ -12,6 +12,12 @@ the theorem-facing source
 - **Imported proved:** `AOP-R7.2` for primitivity on coprime rows.
 - **Imported proved:** the legal bridge, Knight order, and rational-Catalan
   Apéry correspondence from `SDP-R18.5`--`SDP-R18.9`.
+- **Imported proved:** the first-hit mechanical envelope and strict-record
+  return statements `AOP-R21`, `AOP-R22`, and `AOP-R32`.
+- **Imported proved:** `CRF-F7.1` for all-row zero-bridge exclusion and
+  `SDP-R18l` for the coprime cycle-support floor; `IA-R9.0` for the odd-period
+  floor.
+- **Imported computer-assisted proved:** convergence below $2^{71}$.
 
 All remaining steps are proved below in the common context (CCA-C.1)--(CCA-C.6).
 
@@ -133,9 +139,110 @@ All remaining steps are proved below in the common context (CCA-C.1)--(CCA-C.6).
     $7,13,11,19,31,49,19,\ldots$, while the endpoint odd part is $3$.
     Thus `CCA-R7.5` fails, proving `CCA-R8`. $\square$
 
+## Part VI. Near-Critical Record-Row Bounds
+
+40. On a strict upper-record row,
+    $\varepsilon_{n,u}=\eta_+(u)<\eta_+(t)$ for $0<t<u$. Hence
+    $\lfloor tn/u\rfloor=\lfloor t\lambda_3\rfloor$.
+41. The legal-bridge position formula
+    $j_t=t+U_t-L_t$ now gives (CCA-R9.1). Substitution in the standard
+    numerator sum gives (CCA-R9.2), and subtraction from the mechanical
+    profile gives (CCA-R9.3).
+42. For $0<t<u$, the affine source accumulated before temporal phase $t$ is
+    positive, so
+
+    ```math
+    x_t>
+    \frac{3^t}{2^{j_t}}x_0
+    =2^{L_t+\{t\lambda_3\}}x_0>x_0.
+    ```
+
+    This proves `CCA-R9`.
+43. For an arbitrary coprime positive row in the binary-increment strip, put
+    the mechanical residue in canonical scalar form as $[tz]_u$. Then
+
+    ```math
+    \frac{2^{t+U_t}}{3^t}
+    =2^{t\bar\varepsilon_{n,u}-[tz]_u/u}.
+    ```
+
+    The residues $[tz]_u$ permute $0,\ldots,u-1$.
+44. Bound the remaining factor between $1$ and $\Lambda_{n,u}$ and sum the
+    geometric progression $\operatorname{Geom}_u^{(-)}$. This proves
+    (CCA-R10.1)--(CCA-R10.2).
+45. A hypothetical cycle has a nonzero bridge by `CRF-F7.1`; hence
+    $2^{71}\le x_{\min}<m_{\mathrm{mech}}^+$. Solving this inequality for
+    $\varepsilon_{n,u}$ gives (CCA-R10.3), proving `CCA-R10`.
+46. The continued-fraction expansion of $\lambda_3$ contains the adjacent
+    convergents
+
+    ```math
+    \frac{103768467013}{65470613321}
+    <\lambda_3<
+    \frac{217976794617}{137528045312},
+    ```
+
+    with cross-determinant one. Thus the latter is strict upper-record. The
+    preceding upper-record denominator is $72{,}057{,}431{,}991$, below the
+    `IA-R9.0` floor $1.375\times10^{11}$, while the displayed denominator is
+    above it. This proves the first-survivor designation.
+47. Direct interval evaluation of `CCA-R10.2` gives (CCA-R11.2). `CCA-R9`
+    and the imported basin then give (CCA-R11.3).
+48. In the strict-record loss sum, every $L_t>0$ contributes more than
+    $(1/3)(1/2)(1/2)=1/12$ before division by
+    $\Lambda_{n,u}-1$. This proves (CCA-R11.4); `SDP-R18l` gives
+    (CCA-R11.5).
+49. Split the height-lift sum at $L_t\le h$. Low terms have weight at most
+    one; high terms have height factor at most $2^{-(h+1)}$; the total
+    mechanical weight is below
+    $\Lambda_{n,u}\operatorname{Geom}_u^{(-)}$. Solving for the low-height count and
+    evaluating $h=3,4$ proves (CCA-R11.6)--(CCA-R11.7), hence `CCA-R11`.
+
+## Part VII. Prefix Lifts, Caps, And Local Decoding
+
+50. In $3^K\rho(w)$, replace $3^u$ by $2^n-D$ in precisely the terms
+    arising before a length-$N$, weight-$K$ prefix. Division by $2^N$ yields
+    (CCA-R12.2).
+51. The prefix affine identity identifies the quotient in (CCA-R12.2) with
+    the actual state $x_N$. This proves `CCA-R12`; the statement is confined
+    to the canonical wrap lift (CCA-R12.1).
+52. Coordinatewise truncation $L^{[B]}_t=\min\{L_t,B\}$ preserves
+    $L_{t+1}\le L_t+a_t$. For every changed phase,
+
+    ```math
+    0<
+    2^{t+U_t-B}3^{u-1-t}
+    -2^{t+U_t-L_t}3^{u-1-t}
+    <2^{-B}\omega_t.
+    ```
+
+    Summation proves (CCA-R13.2).
+53. If $L_t>B$, then $U_t\ge B+1$, so
+    $t\ge\lceil(B+1)u/z\rceil$. Also $j_t\ge t$. Each changed numerator
+    term is therefore divisible by the power in (CCA-R13.3).
+54. Under closure,
+    $\rho(L^{[B]})=Dx_{\min}+\Delta_B^{\mathrm{cap}}(L)$. When
+    $\theta_B^{\mathrm{cap}}<1$, the correction lies in $[0,D)$, proving all
+    identities in (CCA-R13.4).
+55. Evaluating the exact expressions on the row (CCA-R11.1) gives the cap
+    table and (CCA-R13.5)--(CCA-R13.6). This proves `CCA-R13`.
+56. Since $t_{\mathrm{cap}}(43)=76$, legality gives $U_t\le43$ for $t<76$.
+    For $t\ge76$, $j_t\ge t$, so the corresponding numerator terms vanish
+    modulo $2^{76}$.
+57. Since $D\equiv-3^u\pmod{2^{76}}$, multiplication by $D^{-1}$ turns the
+    surviving numerator prefix into (CCA-R14.1).
+58. Thus $x_{\min}\equiv\operatorname{dec}_{76}(L)\pmod{2^{76}}$. The
+    strict bound $x_{\min}<2^{75}$ makes the congruence an integer identity;
+    (CCA-R11.5) supplies its refined interval. This proves `CCA-R14`.
+
 ## Unresolved Debt
 
 The proof does not establish (CCA-O.1), handle nonsquarefree prime-power
 support, or control multiple off-prime synchronization. Those are method-level
 debts only on this row family: `CCA-R1` already excludes its actual legal
 endpoint zeros.
+
+On the near-critical record row, the unresolved alternatives are exact
+cap-residue avoidance and exact tail nonrealizability. For a candidate capped
+bridge $K$, an extension must satisfy $L^{[B]}=K$; the weaker coordinatewise
+condition $L\ge K$ is not sufficient.

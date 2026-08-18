@@ -1,9 +1,10 @@
 # Catalan Cofactor Avoidance
 
-Date opened: 2026-08-14
+Date opened: 2026-08-14; maintained through 2026-08-15
 
 Status: active contained theorem workspace; complete exclusion proved only for
-the row family $z=u-1$; no general positive-cycle exclusion claimed
+the row family $z=u-1$; near-critical record-row bounds and decoders proved,
+but no further positive row excluded
 
 This workspace contains the sharpened descendant of the Direction 10
 full-Apéry resultant work. Its distinct center is the exact positive lift on
@@ -13,20 +14,26 @@ cofactor problem left after the distinguished endpoint is removed.
 ## Current Artifacts
 
 - [Results](./catalan-cofactor-avoidance-results.md) — standalone statements
-  `CCA-R1`--`CCA-R8`.
+  `CCA-R1`--`CCA-R14`.
 - [Proof](./catalan-cofactor-avoidance-proof.md) — numbered derivation of the
-  lift, row exclusion, cyclotomic decomposition, decoder, and single-$5$
-  theorem.
-- [Return audit](./CCA-theory-return-audit.md) — symbol reconciliation,
+  $z=u-1$ lift/exclusion package and the near-critical record-row lift,
+  bounds, cap lattice, and decoder.
+- [Initial return audit](./CCA-theory-return-audit.md) — symbol reconciliation,
   overlap review, proof corrections, finite-check disposition, and promotion
-  record.
+  record for `CCA-R1`--`CCA-R8`.
+- [Near-critical return audit](./CCA-near-critical-audit.md) — verification,
+  symbol reconciliation, overlap review, scope repairs, and promotion record
+  for `CCA-R9`--`CCA-R14`.
 - [Work ledger](./catalan-cofactor-avoidance-work.md) — append-only provenance,
   received strategy, and open debts.
 - [Near-critical lift request](./prompts/2026-08-15-CCA-near-critical-lift.md) —
   compact compute-facing continuation with the latest higher-row outcomes.
-- [Verbatim theory return](./snapshots/CCA-theory-return-20260814.txt) — preserved
+- [Initial verbatim theory return](./snapshots/CCA-theory-return-20260814.txt) — preserved
   source with SHA-256
   `86ae2339c3694fbde06d5367e8477eab14b8987631df29d9bf3caaad0c482b99`.
+- [Near-critical verbatim theory return](./snapshots/CCA-lift-return-20260815.txt) —
+  preserved source with SHA-256
+  `5a48d282b99e18305e15f90cd1791a77ceb47cfcac9a22ac227aef5c4446b022`.
 
 ## Scope Boundary
 
@@ -37,6 +44,13 @@ binary and ternary resultants can still form a complete false cover after the
 true endpoint has already been excluded. It is not needed to exclude cycles
 on this row family, but it remains a precise test of the resultant method and
 a possible source of transferable structure.
+
+On strict upper-record rows, `CCA-R9`--`CCA-R14` identify the canonical root
+with the unique least state, sharpen the mechanical Archimedean envelope, and
+give exact cap-lattice and finite-prefix decoder interfaces. On
+$(217976794617,137528045312)$ they force $2^{71}\le x_{\min}<2^{75}$ and a
+height-$80$ correction in a $2^{139}$-spaced bottom residue interval, but they
+do not prove cap-residue avoidance, tail nonrealizability, or row exclusion.
 
 No canonical IA directions, frozen state packet, or debt matrix is changed by
 this integration.

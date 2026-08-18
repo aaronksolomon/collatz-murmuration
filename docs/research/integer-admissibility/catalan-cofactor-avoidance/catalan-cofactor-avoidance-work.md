@@ -2,8 +2,8 @@
 
 Date opened: 2026-08-14
 
-Status: active append-only ledger; $z=u-1$ endpoint closed, resultant
-false-cover boundary open
+Status: active append-only ledger; $z=u-1$ endpoint closed, near-critical
+record-row cap and decoder boundaries open
 
 ## Seed Context
 
@@ -108,3 +108,69 @@ cover. It also does not prove that $u=27$ is the least row admitting two `O`
 primes, because the exact prior census ends at $u=16$. No results file,
 empirical-results index, canonical direction, state packet, or debt matrix is
 changed by this probe round.
+
+## Entry 3: Near-Critical Record-Row Lift And Cap Return
+
+**Status: theory return preserved and audited 2026-08-15; `CCA-R9`--`CCA-R14`
+promoted; strategy reconciliation deferred.**
+
+The received response to the near-critical lift request is preserved verbatim
+at
+[CCA-lift-return-20260815.txt](./snapshots/CCA-lift-return-20260815.txt),
+SHA-256
+`5a48d282b99e18305e15f90cd1791a77ceb47cfcac9a22ac227aef5c4446b022`.
+The complete verification and symbol crosswalk are in
+[CCA-near-critical-audit.md](./CCA-near-critical-audit.md).
+
+On any strict upper-record row, the legal-bridge positions satisfy
+$j_t=\lfloor t\lambda_3\rfloor-L_t$. This turns the standard numerator into
+an exact positive height lift and proves that the canonical bridge root is the
+unique least cycle state. The lift identity is the bridge-height presentation
+of the existing AOP full-return identity; its new reusable content is the
+strict least-state locking.
+
+The coprime mechanical weights also give a sharper two-sided row envelope.
+Combined with the verified basin below $2^{71}$ and the all-row zero-bridge
+exclusion, it forces
+
+```math
+\bar\varepsilon_{n,u}<1.46915675194\times10^{-22}
+```
+
+at the current period scale. On the first surviving upper-record row
+
+```math
+(n,u)=(217976794617,137528045312),
+```
+
+one obtains $2^{71}\le x_{\min}<2^{75}$. The coprime support floor sharpens
+the upper endpoint to $3.67977804856259\times10^{22}$, and exact height-mass
+counting forces at least $176{,}343{,}262$ phases at height at most three and
+$3{,}370{,}832{,}656$ at height at most four.
+
+The natural positive prefix-cut construction does not yield a bounded
+quotient: its quotient is exactly the actual state at the cut. This statement
+was narrowed during audit to the displayed canonical wrap-lift family; the
+return did not classify all conceivable positive lifts.
+
+Canonical height truncation supplies the surviving completion interface. At
+height $80$, every closing bridge on the displayed row must have
+
+```math
+[\rho(L^{[80]})]_D
+\in2^{139}\mathbb Z_{\ge0},
+\qquad
+0\le[\rho(L^{[80]})]_D<0.030439D.
+```
+
+At height $43$, the cutoff begins at temporal phase $76$, so the first $76$
+bridge heights determine the complete least state modulo $2^{76}$; the
+Archimedean bound below $2^{75}$ makes this an exact integer decoder.
+
+The remaining theorem debt is either cap-residue avoidance or exact tail
+nonrealizability. For a capped candidate $K$, the tail must obey the exact
+extension condition $L^{[B]}=K$; coordinatewise $L\ge K$ alone is
+insufficient. The return proposes a 76-phase exact prefix gate, adversarial
+cap-residue search, and a targeted basin extension. These are recorded as
+proposals only; no probe was run in this integration pass, and no canonical
+directions or high-level strategy documents were changed.
