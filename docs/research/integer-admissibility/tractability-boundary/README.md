@@ -2,8 +2,8 @@
 
 Date: 2026-08-14
 
-Status: active contained theory-return workspace; no positive-cycle exclusion
-claimed
+Status: retained contained theorem source under IA Direction 11; no
+positive-cycle exclusion claimed
 
 This broad-scope workspace contains the IA Direction 10 theory return on the
 boundary between exact representation and coercive exclusion. It is the home
@@ -49,5 +49,7 @@ the existing complementary two-Knight resultant program. `TB-R7` closes its
 prime-local separator interpretation; only the global no-complete-split-cover
 statement remains open.
 
-Frozen State Packet 12.3 and IA Direction 10 were not revised. Any program
-reprioritization belongs to a later explicit strategy reconciliation.
+Frozen State Packet 12.3 and IA Direction 10 were not revised during the
+theory return. The later explicit strategy reconciliation is preserved in
+[IA Direction 11](../directions/ia-directions-11.md), which retains these
+results as boundary input.

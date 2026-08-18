@@ -1,7 +1,7 @@
 # Space--Scale Rigidity
 
-Status: completed IA Direction 09 workspace; retained source layer under
-Direction 10
+Status: completed IA Direction 09 workspace; retained endpoint-image source
+layer under Direction 11
 
 This workspace studies the one surviving fixed-row global bridge interface:
 the zero fiber of the legal nested-mask map into the cyclic obstruction group.
@@ -27,7 +27,7 @@ superlevel-boundary budget, with recurrence forcing a proper reduction.
 - [QF0--QF1 compact data snapshot](./prompts/ssr-qf01-data-snapshot-2026-08-10.md)
 - [Theory snapshots](./snapshots/README.md)
 - [Frozen IA Direction 09](../directions/ia-directions-09.md)
-- [Active IA Direction 10](../directions/ia-directions-10.md)
+- [Active IA Direction 11](../directions/ia-directions-11.md)
 
 The activity-charging program is no longer active. No zero-fiber exclusion or
 positive-cycle exclusion is claimed.

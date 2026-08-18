@@ -11,7 +11,7 @@ theory round. Packet 12 is the frozen accepted handoff used for the first
 post-SZA/post-SSR theory return. Packet 12.1 is the frozen pre-Direction-03
 minor revision. Packet 12.2 is the frozen artifact used for an AOP handoff.
 Packet 12.3 is the frozen corrected, AOP-refreshed, and reduction-audited
-handoff now in flight with the IA Direction 10 open-theory prompt. It
+pre-Direction-11 handoff used with the IA Direction 10 open-theory prompt. It
 selectively retains the exact AOP backbone needed for the surviving
 residue-gap and proper-first-hit anti-concentration interfaces through
 `AOP-R43`, while naming the omitted deprecated mechanisms only at their
@@ -196,7 +196,7 @@ a compact task prompt without editing the reusable packet body.
 
 | File | Role |
 |---|---|
-| [`ia-state-packet-12.3.md`](./ia-state-packet-12.3.md) | Frozen in-flight IA Direction 10 handoff, with a selective AOP backbone through `AOP-R43` and the local mechanism boundary. |
+| [`ia-state-packet-12.3.md`](./ia-state-packet-12.3.md) | Frozen pre-Direction-11 IA Direction 10 handoff, with a selective AOP backbone through `AOP-R43` and the local mechanism boundary. |
 | [`ia-state-provenance-12.3.md`](./ia-state-provenance-12.3.md) | Packet 12.3 frozen identity, paired-prompt identity, correction and reduction boundaries, source audit, and validation record. |
 | [`ia-state-packet-12.2.md`](./ia-state-packet-12.2.md) | Frozen in-flight AOP handoff through `AOP-R27`, with optimizer transition compression, scale-aware matching loss, terminal-even first-hit classification, and Direction-03 completion interfaces. |
 | [`ia-state-provenance-12.2.md`](./ia-state-provenance-12.2.md) | Packet 12.2 frozen identity, use boundary, delta, canonical sources, routing reconciliation, and validation record. |

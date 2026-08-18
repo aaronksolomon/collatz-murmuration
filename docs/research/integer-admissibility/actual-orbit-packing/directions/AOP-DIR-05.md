@@ -2,8 +2,8 @@
 
 Date: 2026-08-14
 
-Status: active local disposition under IA Direction 10 Route C and debt
-`IA-10/D3`; optimizer-bootstrap program closed; no computation active
+Status: frozen 2026-08-16; final local disposition under IA Direction 10
+Route C and debt `IA-10/D3`; optimizer-bootstrap program closed
 
 Governing results:
 [`../actual-orbit-packing-results.md`](../actual-orbit-packing-results.md)
@@ -129,9 +129,11 @@ existing extreme scale floor.
 ## 6. IA Boundary
 
 Direction 05 closes only the developed AOP implementation of IA Route C.
-IA Direction 10 Route C and `IA-10/D3` remain open to a genuinely new
-actual-orbit or cross-row invariant. No IA epoch, debt, priority, state
-packet, TODO, or manuscript update is made here.
+During this epoch, IA Direction 10 Route C and `IA-10/D3` remained open to a
+genuinely new actual-orbit or cross-row invariant. The later
+[`IA Direction 11`](../../directions/ia-directions-11.md) freezes the broad
+route and retains only the fixed-core/fresh-cofactor interface under
+`IA-11/D5`. No claim in this file is changed by that disposition.
 
 ## 7. Explicit Nonclaims
 

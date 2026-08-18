@@ -17,7 +17,7 @@ Topic subfolders (each has its own `README.md`):
 | `ab-minimax/` | AB minimax theorem, H2 neighborhood proofs, algebraic formalization |
 | `cycle-bounds/` | Core cycle framework, integer criterion, finite cycle-length bounds |
 | `unbounded-trajectories/charged-order-ideal/` | UT-hosted cross-program lifted-charge ladder, all-row child/ballot mechanics, zero-fiber singularity, and cycle/open continuation boundary |
-| `integer-admissibility/` | IA Direction 07, Order-Apéry carry closure, SDP/SDN theorem sources, canonical obstruction results, and predecessor modules |
+| `integer-admissibility/` | IA Direction 11 endpoint coverage and full-modulus synchronization, legal/cross-row theorem sources, canonical obstruction results, and predecessor modules |
 | `integer-supply/` | Integer supply programs, cylinder/tail-cap programs, scored cross-domain dashboard; ABC Archimedean (A) thread; historical Step 3 predecessor to IAP |
 | `rho-cascade/` | Shifted-$\rho$ dyadic cascade, Haar recurrences, modular divisibility probes |
 | `rho-local-ladder/` | Fixed-row $\rho_{\min}$ local-ladder conjecture, RLL proof program, selector/Green kernel work, IA interface |
@@ -185,15 +185,21 @@ Topic subfolders (each has its own `README.md`):
   preserves the archived general IAP directions document (2026-06-26); the
   filename retains its historical misspelling.
 - `integer-admissibility/integer-admissibility-directions.md` is the stable
-  pointer to active IA Direction 07: no-wrap extremal rigidity plus exposed
-  monotone carry completion.
+  pointer to active IA Direction 11: collision circuits, anchored endpoint
+  laws, joint CRT coverage, row-scale moving cores, and full-modulus
+  synchronization.
 - `integer-admissibility/ia-current-debt-matrix.md` is the compact live status
-  pointer to Direction 07's embedded debt register and the frozen historical
+  pointer to Direction 11's embedded debt register and the frozen historical
   matrix.
-- `integer-admissibility/order-apery-carry/` is the active all-row positive
-  synthesis. It contains OAC-R1--OAC-R6, the audited received snapshot, the
-  first-crossing corner lemma, and the ER/MCC direction; SDP and SDN remain
-  its authoritative branch-specific theorem sources.
+- `integer-admissibility/endpoint-image-tractability/` is the active
+  Direction 11 workspace, promoted `EIS-R1`--`EIS-R5` theorem layer, and
+  append-only ledger.
+- `integer-admissibility/cross-row-structure/` contains the verified
+  `XRS-R1`--`XRS-R18` cross-row arithmetic, fixed-core transport, fixed-ray
+  capacity, and Farey-defect layer used selectively by Direction 11.
+- `integer-admissibility/order-apery-carry/` is a retained all-row positive
+  theorem source; SDP and SDN remain its authoritative branch-specific
+  sources.
 - `integer-admissibility/green-envelope-shadowing/` is the contained dynamic
   companion for the common-clock normal form, legal response envelopes,
   localized odd crossing flux, strict uncrossing energy, and integer
@@ -217,9 +223,9 @@ Topic subfolders (each has its own `README.md`):
   prime-local and off-diagonal norm structure, exact repayment quotients,
   coefficientwise-unit sparse-span bounds, uniform two-Knight exclusion,
   endpoint compression, and noncoprime reduced blocks.
-- `integer-admissibility/state-packets/ia-state-packet-09.md` is the retained
-  pre-ladder task-neutral handoff. Direction 07 and the OAC/SDP/SDN results
-  govern the later theorem state without retroactively rewriting the packet.
+- `integer-admissibility/state-packets/ia-state-packet-12.3.md` is the frozen
+  pre-Direction-11 handoff used for the Direction-10 theory push. Any later
+  handoff requires a successor; the packet is not retroactively rewritten.
 - `integer-admissibility/wall-unification/` is the proved lift, carry,
   first-loss, Hensel, and binary-to-ternary localization source through
   WU-R18, plus WU-R19 global carry-free and WU-R20 reciprocal

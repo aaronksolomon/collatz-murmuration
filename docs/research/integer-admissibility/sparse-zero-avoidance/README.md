@@ -46,6 +46,7 @@ their source theorems or finite data.
 - [Theory snapshots](./snapshots/README.md)
 
 The active repository-wide strategy is
-[`IA Direction 10`](../directions/ia-directions-10.md), with current synthesis
-in [`fixed-row-noncompression/`](../fixed-row-noncompression/). No
-positive-cycle exclusion is claimed.
+[`IA Direction 11`](../directions/ia-directions-11.md), with current work in
+[`endpoint-image-tractability/`](../endpoint-image-tractability/). SZA is a
+retained theorem and failed-route source; no positive-cycle exclusion is
+claimed.

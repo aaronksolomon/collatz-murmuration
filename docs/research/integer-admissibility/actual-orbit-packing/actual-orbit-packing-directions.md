@@ -1,12 +1,12 @@
-# Actual-Orbit Packing — Current Directions
+# Actual-Orbit Packing — Strategy Pointer
 
 Date: 2026-08-14
 
-Last reviewed: 2026-08-14
+Last reviewed: 2026-08-16
 
 Status: stable pointer; not a theorem statement
 
-The active workspace strategy is
+The final numbered workspace strategy is frozen in
 [`directions/AOP-DIR-05.md`](./directions/AOP-DIR-05.md).
 
 Direction 05 closes raw-profile optimization plus independent matching,
@@ -22,5 +22,6 @@ claim boundary is recorded in the proof and return audits, and the complete
 theory-push history is in
 [`actual-orbit-packing-work.md`](./actual-orbit-packing-work.md).
 
-Only one numbered AOP direction epoch is active at a time. Directions 01--04
-are frozen.
+No numbered AOP direction epoch is active under IA Direction 11. Directions
+01--05 are frozen; the retained fixed-core/fresh-cofactor interface is
+governed by IA Direction 11 rather than a parallel AOP strategy.

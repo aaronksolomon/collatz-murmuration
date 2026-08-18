@@ -13,7 +13,7 @@ identity from the fixed-row bridge representations assessed in Direction 10.
 
 ## Governing Files
 
-- [Current directions](./actual-orbit-packing-directions.md)
+- [Frozen strategy pointer](./actual-orbit-packing-directions.md)
 - [Results](./actual-orbit-packing-results.md)
 - [First-return proof and claim audit](./actual-orbit-packing-proof-audit-2026-08-11.md)
 - [Corrected-follow-up proof audit](./actual-orbit-packing-corrected-followup-proof-audit-2026-08-11.md)
