@@ -463,3 +463,88 @@ The next bounded computation proposed by the theory return is a
 defect-transition graph above the existing first-crossing cores, followed
 only if useful by a symbolic low-binary automaton for $K=6,8$.  Neither
 computation was launched during this record-and-verify round.
+
+## Entry 15: Coprime Fixed-Row Boundary Return Intake
+
+**Status: received and preserved 2026-08-15; claim extraction and routing
+complete; verification, promotion, computation, and strategy reconciliation
+deferred.**
+
+The complete theory return is preserved byte-exactly at
+[coprime-row-position-20260815.txt](./snapshots/coprime-row-position-20260815.txt),
+SHA-256
+`dc72a850e4a10e660b6b84fbc88e110013aeca660e58682ecaeab8c4202671b3`.
+The claim-level disposition is in the
+[2026-08-15 IA intake map](../theory-return-intake-2026-08-15.md), under
+temporary keys `CP-1`--`CP-7`.
+
+The main candidate theorem is a row-general occupied-support lower bound for
+the normalized OAC mass. Combined with the imported coprime support floor, it
+would force every hypothetical cycle on a closest positive row onto a high
+decoded rung and remove the no-wrap rungs zero and one. The exact constants,
+normalization, and no-wrap dependency have not yet been audited.
+
+The return also rewrites neutral-filter descent as a same-row pair of roots
+$x$ and $x+4m$ whose parity words are ordered by prefix ballot dominance. It
+adds a claimed exact common-prefix length $2+v_2(m)$ and fixed first-divergence
+orientation. The containment/rung part largely reformulates `OAC-R2` and
+`OAC-R6`; the rooted physical-prefix and two-adic refinements must be checked
+against the AOP ballot results.
+
+For a strict first-crossing defect $e$, the return combines the `GES-R6`
+formal-child numerator with the full-return lift to obtain a unit-permuted
+residue $[4e2^{-n}]_D$. This is routed as a possible GES corollary rather than
+an independent OAC result until the lift convention is verified.
+
+The remaining content is a synthesis of the exposed high-rung
+order-Apéry-atom survivor and four proposed escape routes: high-rung atom
+exclusion, direct legal-kernel avoidance, target-specific actual-orbit
+anti-concentration, and cross-row forcing. Its proposed ballot-pair,
+defect-versus-lift, and rung-decoder probes were not run. No OAC result,
+direction, or other strategy document is changed by this intake entry.
+
+## Entry 16: Coprime Fixed-Row Boundary Audit And Promotion
+
+**Status: completed 2026-08-15; verified `CP-1`--`CP-5` and promoted
+`OAC-R17`, `OAC-R18`, and cross-workspace corollary `GES-R6a`.**
+
+The claim-by-claim proof and notation record is
+[`OAC-coprime-boundary-audit.md`](./OAC-coprime-boundary-audit.md). Every
+received symbol was reconciled against the canonical IA glossary before
+promotion. In particular, the normalized determinant gap is written
+$\Lambda_{n,u}-1$ rather than assigned a persistent $\Delta$, physical one
+positions use $j_t(L)$, and the received lift symbol was removed to avoid
+collision with the canonical AOP first-hit lift. No new persistent glyph was
+needed, so the glossary itself was unchanged.
+
+The row-general estimate is
+
+```math
+S_+(I(L))>\frac{\sigma(L)}{48}3^u,
+\qquad
+(j+1)(\Lambda_{n,u}-1)>\frac{\sigma(L)}{48}.
+```
+
+With the imported cycle-facing support floor, every closest positive coprime
+row has $j\ge38$ and therefore lies in the exposed branch. On the upper-record
+row $(217976794617,137528045312)$, the exact integer floor is
+$43{,}282{,}281{,}768{,}545$. This promotes `OAC-R17`; exposure does not
+exclude the profile.
+
+For a supplied comparable decoded rung pair separated by $m$, `OAC-R18`
+identifies ideal containment with physical prefix ballot dominance, proves
+the root separation $4m$, and gives exact common-prefix length
+$2+\nu_2(m)$ with first differing bits parent $1$, child $0$. The result does
+not construct a comparable pair and does not prove MCC.
+
+Finally, `GES-R6a` records the direct residue identity
+
+```math
+[3^{-u}\rho(M)]_D=[4e2^{-n}]_D.
+```
+
+The multiplier is a unit modulo $D$, so an Archimedean defect bound alone
+cannot imply a small least residue. `CP-6` and `CP-7` remain unpromoted
+synthesis and proposals. No probe was launched, and no direction, debt,
+state, TODO, or navigation document was reconciled in this verification
+round.

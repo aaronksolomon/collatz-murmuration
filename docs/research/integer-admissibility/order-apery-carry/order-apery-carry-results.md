@@ -1,6 +1,6 @@
 # Order-Apéry Carry Results
 
-Date: 2026-08-04
+Date: 2026-08-04; maintained through 2026-08-15
 
 Status: active standalone results layer; no complete positive-cycle
 exclusion claimed
@@ -13,7 +13,7 @@ the coprime SDP and noncoprime SDN theorem libraries. Chronology and rejected
 overstatements are recorded in the
 [`work ledger`](./order-apery-carry-work.md) and
 the proof audits, most recently the
-[`binary-seam/higher-skip audit`](./order-apery-binary-seam-proof-audit-2026-08-04.md).
+[`coprime-boundary audit`](./OAC-coprime-boundary-audit.md).
 
 ## 1. Setting And Notation
 
@@ -1409,6 +1409,209 @@ gives a distinct positive integer.  Repeating the proof of OAC-R15.3 at the
 shifted threshold proves (OAC-R16.4).  The principal and first-step claims
 follow directly from (OAC-R16.1) and OAC-R13. $\square$
 
+## OAC-R17. Coprime Support/Rung Floor And Closest-Row Exposure
+
+**Status: Proved for every coprime positive full-zero legal profile; the rung
+conclusions additionally require decoding, and the cycle-facing numerical
+conclusions import the exact `SDP-R18l` support floor and its hypotheses.**
+
+Put
+
+```math
+\Lambda_{n,u}:=\frac{2^n}{3^u},
+\qquad
+\sigma(L):=\left|\{0\le t<u:L_t>0\}\right|.
+```
+
+**Bound Result.** Every such legal profile satisfies
+
+```math
+\boxed{
+S_+(I(L))>\frac{\sigma(L)}{48}3^u.}
+\tag{OAC-R17.1}
+```
+
+If $I(L)$ is decoded on rung $j$, then
+
+```math
+\boxed{
+(j+1)(\Lambda_{n,u}-1)>\frac{\sigma(L)}{48}.}
+\tag{OAC-R17.2}
+```
+
+Consequently, a cycle-facing profile obeys
+
+```math
+\boxed{
+j\ge
+\left\lfloor
+\frac{1867}{48(\Lambda_{n,u}-1)}
+\right\rfloor.}
+\tag{OAC-R17.3}
+```
+
+On every closest positive coprime row
+$n=\lceil u\log_2 3\rceil$, this gives
+
+```math
+\boxed{j\ge38,}
+\tag{OAC-R17.4}
+```
+
+so every cycle-facing decoded coprime profile is exposed rather than
+no-wrap. On the upper-record row
+
+```math
+(n,u)=(217976794617,137528045312),
+```
+
+the sharper exact integer conclusion is
+
+```math
+\boxed{j\ge43{,}282{,}281{,}768{,}545.}
+\tag{OAC-R17.5}
+```
+
+**Proof.** By OAC-R3.3,
+
+```math
+S_+(I(L))
+=
+\frac14\sum_{t:L_t>0}
+2^{t+U_t}3^{u-1-t}(1-2^{-L_t}).
+```
+
+For every occupied phase, $1-2^{-L_t}\ge1/2$. Moreover,
+$n/u>\log_2 3$ and
+
+```math
+t+U_t=\left\lfloor\frac{tn}{u}\right\rfloor
+>t\log_2 3-1,
+```
+
+so $2^{t+U_t}>3^t/2$. Each occupied summand, including the outside factor
+$1/4$, is therefore strictly larger than $3^u/48$. This proves
+(OAC-R17.1).
+
+On rung $j$, OAC-R2.1 gives
+
+```math
+S_+(I(L))=G+jD<(j+1)D
+=(j+1)3^u(\Lambda_{n,u}-1),
+```
+
+which proves (OAC-R17.2). The cycle-facing support floor
+$\sigma(L)\ge1867$ from `SDP-R18l` gives (OAC-R17.3).
+
+For $n=\lceil u\log_2 3\rceil$, irrationality of $\log_2 3$ gives
+$0<\varepsilon_{n,u}<1$ and hence
+$0<\Lambda_{n,u}-1<1$. Thus (OAC-R17.3) implies (OAC-R17.4).
+OAC-R4.3 restricts a cycle-facing decoded coprime no-wrap profile to rung
+zero or one, so every such closest-row profile is exposed. Direct
+high-precision evaluation of the integer floor in (OAC-R17.3) on the stated
+record row gives (OAC-R17.5). $\square$
+
+**Scope note.** Exposure is not exclusion. Equations (OAC-R17.3)--
+(OAC-R17.5) apply only with the complete cycle-facing `SDP-R18l` imports;
+they are not consequences of legality alone.
+
+## OAC-R18. Comparable Rungs In Ballot And Two-Adic Normal Form
+
+**Status: Proved for every supplied comparable pair of distinct decoded
+coprime full-zero rungs on one positive row. Existence of such a pair and
+monotone carry completion remain open.**
+
+Let $I(L_j)$ and $I(L_{j-m})$ be decoded rung profiles with
+$m\in\mathbb Z_{>0}$ and
+
+```math
+x_j:=X_\star(n,u)-4j.
+```
+
+Write $w_j$ and $w_{j-m}$ for their length-$n$ physical parity words, and
+let $\operatorname{ones}_{<N}(w)$ count one-bits in physical positions
+$0,\ldots,N-1$. Then
+
+```math
+\boxed{x_{j-m}=x_j+4m.}
+\tag{OAC-R18.1}
+```
+
+The following conditions are equivalent:
+
+```math
+\boxed{
+I(L_{j-m})\subsetneq I(L_j)
+\iff
+L_{j-m,t}\le L_{j,t}\quad(0\le t<u)
+\iff
+j_t(L_{j-m})\ge j_t(L_j)\quad(0\le t<u).}
+\tag{OAC-R18.2}
+```
+
+```math
+\boxed{
+I(L_{j-m})\subsetneq I(L_j)
+\iff
+\operatorname{ones}_{<N}(w_{j-m})
+\le
+\operatorname{ones}_{<N}(w_j)
+\quad(0\le N\le n).}
+\tag{OAC-R18.3}
+```
+
+Whenever these conditions hold, the removed upper filter is automatically
+an exact neutral carry:
+
+```math
+\boxed{
+S_+\bigl(I(L_j)\setminus I(L_{j-m})\bigr)=mD.}
+\tag{OAC-R18.4}
+```
+
+The two physical parity words have exact common-prefix length
+
+```math
+\boxed{
+\operatorname{lcp}(w_j,w_{j-m})=2+\nu_2(m),}
+\tag{OAC-R18.5}
+```
+
+and, at the first differing physical position $r=2+\nu_2(m)$,
+
+```math
+\boxed{(w_j(r),w_{j-m}(r))=(1,0).}
+\tag{OAC-R18.6}
+```
+
+**Proof.** Equation (OAC-R18.1) is the coprime loss ladder
+`SDP-R18g.10`. The order-ideal column encoding gives the first equivalence
+in (OAC-R18.2), while
+$j_t(L)=t+U_t-L_t$ gives the second. For equal-length words of equal weight,
+coordinatewise delay of every one position is equivalent to the prefix-count
+inequalities in (OAC-R18.3). Subtracting the two OAC-R2.1 rung masses proves
+(OAC-R18.4).
+
+Put $r:=\nu_2(4m)=2+\nu_2(m)$. While the two roots follow the same first
+$k$ physical branches, their state difference is
+
+```math
+T^k(x_j+4m)-T^k(x_j)=\frac{3^{s_k}}{2^k}4m,
+```
+
+where $s_k$ is their common one-count. Its dyadic valuation is $r-k$.
+Hence the states have equal parity for $k<r$ and opposite parity at $k=r$.
+The two decoded roots cannot have the same full word, so the
+[finite parity-cylinder theorem](../wall-unification/closure-gap-results.md)
+gives $r<n$ and proves (OAC-R18.5). At the first
+difference, (OAC-R18.3) and equality of all preceding prefix counts force
+the parent bit to be one and the child bit to be zero, proving
+(OAC-R18.6). $\square$
+
+**Scope note.** This theorem classifies a pair once both decoded rungs and
+their containment are supplied. It does not produce a comparable lower rung,
+prove `MCC`, or treat incomparable rung pairs.
+
 ## 3. Consequences And Exact Remaining Boundary
 
 The proved common spine is
@@ -1504,6 +1707,8 @@ The repository-result dependency map is:
 | OAC-R14 | OAC-R13 seam cells, direct residue table, binary divisibility filtration, and decoded-rung window |
 | OAC-R15 | OAC-R2 mass ladder, OAC-R5 inclusion minimality, and direct discrete corner counting |
 | OAC-R16 | OAC-R5 at the shifted threshold and OAC-R13 unit-carry obstruction |
+| OAC-R17 | OAC-R3 normalized column expansion, OAC-R2 rung ladder, SDP-R18l support floor, OAC-R4.3 no-wrap bound, and CCA-R11.1 record row |
+| OAC-R18 | SDP-R18g.10 root ladder, OAC column containment, physical prefix counts, and the finite parity-cylinder theorem R1 |
 
 The cycle-facing coprime clause of OAC-R4 transitively uses Brox's descent
 bound, the Rhin/Simons--de Weger determinant estimate, Hercher's odd-member
