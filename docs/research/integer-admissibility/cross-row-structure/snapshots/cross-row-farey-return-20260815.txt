@@ -1,0 +1,1254 @@
+# Cross-row direction: strongest current push
+
+The natural cross-row framework is the **continued-fraction/Farey decomposition of rows**, together with the affine word matrix and a controlled nonzero seam defect. It produces several exact structures, but it also gives a fairly strong elimination result:
+
+> No useful cross-row theorem is likely to arise from a homomorphism between row obstruction groups, a new scalar concatenation cocycle, a linear Farey-window transform, or a direct semimodule map.
+
+Those classes can be closed sharply. The remaining viable object is not a zero class transferred from one row to another. It is a **positive ordinary integer defect shared by the two Farey-parent blocks**.
+
+The governing packet identifies bridge, semimodule, flat-core, mask-chain, and actual-orbit closure as one fixed-row zero fiber, and explicitly leaves genuinely new cross-row information outside its noncompression theorem.   
+
+---
+
+## 1. The universal cross-row object
+
+For a binary word (w), let
+
+[
+R(w):=(n(w),u(w)),\qquad
+D_w:=2^{n(w)}-3^{u(w)},
+]
+
+and
+
+[
+M_w:=
+\begin{pmatrix}
+3^{u(w)} & \rho(w)\
+0&2^{n(w)}
+\end{pmatrix}.
+]
+
+Projectively, (M_w) represents
+
+[
+T_w(x)=\frac{3^{u(w)}x+\rho(w)}{2^{n(w)}}.
+]
+
+If (UV) means first apply (U), then (V),
+
+[
+\rho(UV)
+========
+
+3^{u(V)}\rho(U)+2^{n(U)}\rho(V),
+\tag{1}
+]
+
+and
+
+[
+D_{R(U)+R(V)}
+=============
+
+3^{u(V)}D_U+2^{n(U)}D_V.
+\tag{2}
+]
+
+The row error is additive:
+
+[
+\varepsilon_{R+S}
+=================
+
+\varepsilon_R+\varepsilon_S.
+\tag{3}
+]
+
+Thus the universal cross-row structure is the affine matrix monoid
+
+[
+(n,u,\rho)
+]
+
+with the cocycle law (1). Every natural row composition passes through this object.
+
+There is also a useful conjugacy interpretation. Put
+
+[
+U_x=
+\begin{pmatrix}
+1&x\
+0&1
+\end{pmatrix}.
+]
+
+Then
+
+[
+U_x^{-1}M_wU_x
+==============
+
+\begin{pmatrix}
+3^u&\rho(w)-D_wx\
+0&2^n
+\end{pmatrix}.
+\tag{4}
+]
+
+Consequently,
+
+[
+D_w\mid\rho(w)
+]
+
+is exactly the condition that (M_w) be diagonalizable by an **integral translation** (U_x). Rational diagonalization always exists, with (x=\rho/D).
+
+This already gives one rigidity statement:
+
+* every rational conjugacy invariant of (M_w) sees only (2^n) and (3^u), hence only the row;
+* integral translation conjugacy sees precisely (\rho\bmod D), which is the original endpoint.
+
+So matrix spectra, traces, determinants, exterior powers, and ordinary rational representation theory cannot produce a second obstruction. They either forget the word or recover the same integral-conjugator problem.
+
+---
+
+# 2. Cross-row torsion separation
+
+Let
+
+[
+R=(n,u),\qquad
+S=(m,v),
+]
+
+and define their cross determinant
+
+[
+\Delta(R,S):=nv-mu.
+]
+
+### Proposition 1. Small-determinant torsion firewall
+
+Let
+
+[
+D_R=2^n-3^u,\qquad
+D_S=2^m-3^v.
+]
+
+Then
+
+[
+\boxed{
+\gcd(D_R,D_S)
+\mid
+\gcd!\left(2^{|\Delta|}-1,,
+3^{|\Delta|}-1\right).
+}
+\tag{5}
+]
+
+#### Proof
+
+Modulo a common divisor (g),
+
+[
+2^n\equiv3^u,\qquad
+2^m\equiv3^v.
+]
+
+Raising the first congruence to (v) and the second to (u) gives
+
+[
+2^{nv}\equiv2^{mu}\pmod g,
+]
+
+so
+
+[
+2^\Delta\equiv1\pmod g.
+]
+
+The analogous elimination of (2) gives
+
+[
+3^\Delta\equiv1\pmod g.
+]
+
+This proves (5).
+
+### Consequences
+
+For
+
+[
+|\Delta|=1,2,3,
+]
+
+the right side of (5) is (1). In particular,
+
+[
+\boxed{
+|\Delta(R,S)|=1
+\Longrightarrow
+\gcd(D_R,D_S)=1.
+}
+\tag{6}
+]
+
+Thus adjacent Farey or continued-fraction rows have **coprime obstruction moduli**.
+
+If
+
+[
+T=R+S
+]
+
+is their mediant row, then
+
+[
+|\Delta(T,R)|=|\Delta(T,S)|=1,
+]
+
+so
+
+[
+\boxed{
+D_R,\quad D_S,\quad D_T
+\text{ are pairwise coprime.}
+}
+\tag{7}
+]
+
+More generally, the image of any group homomorphism
+
+[
+\mathbb Z/|D_R|\mathbb Z
+\longrightarrow
+\mathbb Z/|D_S|\mathbb Z
+]
+
+has order dividing the right side of (5). For fixed small (|\Delta|), any shared additive information is bounded independently of the row sizes.
+
+This is a strong elimination:
+
+> The rows most closely related geometrically—the Farey neighbors—are maximally separated arithmetically at the level of their cyclic obstruction groups.
+
+There is no nonzero additive map between adjacent-row cokernels, no reduction of one canonical unit to the other, and no direct transport of a zero class.
+
+The packet’s fixed-row theorem already says every transfer-invariant additive observable factors through the one cyclic group (G\cong\mathbb Z/D\mathbb Z).  Proposition 1 now adds that adjacent-row cyclic groups do not themselves communicate nontrivially.
+
+---
+
+# 3. Rigidity of local cross-row cocycles
+
+Suppose (c(w)\in\mathbb Z) satisfies the same natural concatenation law as the affine source:
+
+[
+c(UV)
+=====
+
+3^{u(V)}c(U)+2^{n(U)}c(V).
+\tag{8}
+]
+
+Let
+
+[
+a:=c(0),\qquad b:=c(1).
+]
+
+### Proposition 2. Two-dimensional cocycle rigidity
+
+Every scalar cocycle satisfying (8) has the form
+
+[
+\boxed{
+c(w)=aD_w+(a+b)\rho(w).
+}
+\tag{9}
+]
+
+#### Proof
+
+Both (D_w) and (\rho(w)) satisfy (8). On the two letters,
+
+[
+D_0=1,\quad \rho(0)=0,
+]
+
+[
+D_1=-1,\quad \rho(1)=1.
+]
+
+The right side of (9) therefore takes the values (a,b) on the generators. The concatenation law then proves equality on every word.
+
+Hence there is no third scalar source-like invariant with the natural affine evolution law. On a closed word,
+
+[
+\rho(w)=D_wx,
+]
+
+so every such cocycle becomes
+
+[
+c(w)
+====
+
+D_w\bigl(a+(a+b)x\bigr).
+]
+
+It supplies no independent vanishing condition.
+
+An ordinary additive invariant
+
+[
+I(UV)=I(U)+I(V)
+]
+
+is even weaker: it depends only on the two letter counts and therefore only on ((n,u)).
+
+This closes a broad interpretation of “simple cross-row invariant”:
+
+[
+\boxed{
+\text{local scalar statistic}
++
+\text{exact concatenation law}
+\Longrightarrow
+\text{a combination of }D\text{ and }\rho.
+}
+\tag{10}
+]
+
+A useful cross-row observable must therefore be nonlinear, state-dependent, multiword, order-sensitive, or defect-selecting.
+
+---
+
+# 4. Semimodule and weighted-ideal maps are rigid
+
+The Catalan language is the complete legal geometry: legal bridges, rational-Catalan order ideals, and normalized (\langle u,z\rangle)-semimodules are equivalent. 
+
+But there is no literal additive map of numerical semimodules between distinct coprime rows.
+
+Suppose
+
+[
+\phi:\mathbb Z_{\ge0}\to\mathbb Z_{\ge0}
+]
+
+is additive and intertwines the two semigroup translations:
+
+[
+\phi(m+u)=\phi(m)+u',
+\qquad
+\phi(m+z)=\phi(m)+z'.
+]
+
+Additivity forces
+
+[
+\phi(m)=cm,
+]
+
+so
+
+[
+u'=cu,\qquad z'=cz.
+]
+
+If both ((u,z)) and ((u',z')) are primitive coprime pairs, then (c=1). Up to swapping the two generators, the row is unchanged.
+
+There is a parallel rigidity for the positive cell weights
+
+[
+\operatorname{wt}_{+}^{u,z}(p,q)
+================================
+
+2^{u+p-q}3^q.
+]
+
+Suppose an affine lattice map
+
+[
+(p,q)\longmapsto(p',q')
+]
+
+preserves these weights up to a row-global monomial factor:
+
+[
+\operatorname{wt}_{+}^{u',z'}(p',q')
+====================================
+
+2^A3^B
+\operatorname{wt}_{+}^{u,z}(p,q)
+]
+
+for every cell. Unique factorization in (2) and (3) forces
+
+[
+q'=q+B,
+\qquad
+p'=p+\text{constant}.
+]
+
+Its linear part is the identity. In particular, a nontrivial Farey shear or Euclidean (SL_2(\mathbb Z)) transformation of the Catalan triangle cannot preserve the arithmetic weights.
+
+Thus:
+
+> Euclidean induction can transport the Catalan geometry, but it necessarily changes the arithmetic specialization.
+
+That is the cross-row version of the arithmetic-to-containment gap: the poset may recurse, while neutrality modulo (D) does not.
+
+---
+
+# 5. Farey geometry does produce an exact transform—but it is the existing dense repayment
+
+Now take adjacent rows
+
+[
+R_+=(N,K),\qquad
+R_-=(n_-,u_-)
+]
+
+with
+
+[
+Nu_- - n_-K=1,
+]
+
+[
+\varepsilon_+:=N-K\lambda_3>0,
+\qquad
+\varepsilon_-:=n_--u_-\lambda_3<0,
+]
+
+and their positive mediant
+
+[
+(n,u)=(N+n_-,K+u_-).
+]
+
+Then
+
+[
+\varepsilon=\varepsilon_++\varepsilon_->0.
+]
+
+For a legal profile (L), let (X_t=\rho_t/D) be its positive rational cycle states. This exists for every legal word, whether or not the states are integral.
+
+Put
+
+[
+H=\max L,
+]
+
+and order phases by the Knight residue
+
+[
+r=[tn]_u=[tz]_u.
+]
+
+Let (t(r)) be the phase with residue (r), and define
+
+[
+\mathscr Z_r
+:=
+2^{H-L_{t(r)}}X_{t(r)}.
+\tag{11}
+]
+
+### Proposition 3. Farey one-jump ordering
+
+For every legal profile on the mediant row,
+
+[
+\boxed{
+\mathscr Z_0
+<
+\mathscr Z_1
+<
+\cdots
+<
+\mathscr Z_{u-1}
+<
+2\mathscr Z_0.
+}
+\tag{12}
+]
+
+#### Reason
+
+Adding (K) phases changes the residue by (-1\bmod u). For residues (r\ge1), the corresponding mechanical block has parent length (N), and its complement has lower-parent length (n_-). Positivity of the complement source gives
+
+[
+2^{n_-}\mathscr Z_r
+
+>
+
+3^{u_-}\mathscr Z_{r-1}.
+]
+
+Since (2^{n_-}<3^{u_-}),
+
+[
+\mathscr Z_r>\mathscr Z_{r-1}.
+]
+
+At the unique wrap (r=0\to u-1), the mechanical block has length (N-1), while its complement has length (n_-+1). Positivity gives
+
+[
+\mathscr Z_{u-1}
+<
+\frac{2^{n_-+1}}{3^{u_-}}\mathscr Z_0
+=====================================
+
+2^{1+\varepsilon_-}\mathscr Z_0
+<
+2\mathscr Z_0.
+]
+
+Define the positive gap vector
+
+[
+\beta_0:=2\mathscr Z_0-\mathscr Z_{u-1},
+]
+
+[
+\beta_r:=\mathscr Z_r-\mathscr Z_{r-1},
+\qquad 1\le r<u.
+\tag{13}
+]
+
+Then
+
+[
+\beta_r>0,
+\qquad
+\sum_{r=0}^{u-1}\beta_r=\mathscr Z_0.
+\tag{14}
+]
+
+If the cycle is integral, all (\mathscr Z_r) and all (\beta_r) are integers.
+
+### Why this does not create a new interface
+
+Let
+
+[
+\mathscr Z(X)
+=============
+
+\sum_{r=0}^{u-1}\mathscr Z_rX^{u-1-r}
+]
+
+in
+
+[
+\mathbb Z[X]/(X^u-2).
+]
+
+The vector (13) is the coefficient vector of
+
+[
+(X-1)\mathscr Z(X).
+]
+
+The legal dyadic source (\mathscr V_L) satisfies
+
+[
+\mathscr V_L=(2X^z-3)\mathscr Z.
+]
+
+Therefore
+
+[
+(X-1)\mathscr V_L
+=================
+
+(2X^z-3)(X-1)\mathscr Z.
+\tag{15}
+]
+
+But ((X-1)\mathscr V_L) is exactly the packet’s sparse Knight boundary polynomial (Q_L^{\mathrm K}). Hence, up to the packet’s fixed coefficient-reversal convention,
+
+[
+\boxed{
+\boldsymbol\beta^{(2)}[Q_L^{\mathrm K}]
+=======================================
+
+(X-1)\mathscr Z.
+}
+\tag{16}
+]
+
+So the natural determinant-one Farey transform is precisely the already-developed **dense positive repayment**. The packet proves its positivity, full support, and sparse–dense factorization, and extracts the (\sqrt u)-scale plateau requirement from it. 
+
+This extends to every determinant-(d) stride. The corresponding difference operator is
+
+[
+X^d-1
+=====
+
+(X-1)(1+X+\cdots+X^{d-1}).
+\tag{17}
+]
+
+Thus every linear Farey-window difference is merely a consecutive-sum transform of the determinant-one repayment (\beta).
+
+Therefore:
+
+[
+\boxed{
+\text{all linear Farey stride transforms factor through the existing }
+\boldsymbol\beta^{(2)}.
+}
+\tag{18}
+]
+
+This is an important elimination. The most natural linear cross-row renormalization is not new.
+
+---
+
+# 6. The genuinely new object: the Farey seam defect
+
+Although the full Farey difference vector is existing repayment data, a **nonlinear least-representative selection** survives.
+
+Use the same adjacent-parent decomposition, and root the child at its canonical phase (0). The first (K) odd phases have mechanical physical length (N-1). Put
+
+[
+h:=L_K.
+]
+
+Since the actual word has (h) fewer zeros in this block, its length is
+
+[
+N_A=N-1-h.
+\tag{19}
+]
+
+Let (A) be this first block, (B) the complement, and write
+
+[
+x:=X_0,\qquad
+y:=X_K.
+]
+
+Define
+
+[
+\boxed{
+q:=2^{h+1}x-y.
+}
+\tag{20}
+]
+
+The Farey ordering theorem gives
+
+[
+q>0.
+]
+
+If (x,y) are integral odd states, then (q) is a positive odd integer.
+
+Let
+
+[
+D_+:=2^N-3^K>0,
+]
+
+[
+D_-:=2^{n_-}-3^{u_-}<0.
+]
+
+Let (\rho_A,\rho_B) be the two block numerators.
+
+### Proposition 4. Exact coupled-parent equations
+
+A child cycle satisfies
+
+[
+\boxed{
+D_+x-\rho_A
+===========
+
+2^{N-1-h}q,
+}
+\tag{21}
+]
+
+and
+
+[
+\boxed{
+\rho_B
+======
+
+3^{u_-}q+2^{h+1}D_-x.
+}
+\tag{22}
+]
+
+Equivalently,
+
+[
+\boxed{
+\begin{pmatrix}
+D_+&-2^{N-1-h}\
+2^{h+1}D_-&3^{u_-}
+\end{pmatrix}
+\binom{x}{q}
+============
+
+\binom{\rho_A}{\rho_B}.
+}
+\tag{23}
+]
+
+The determinant of this (2\times2) matrix is
+
+[
+3^{u_-}D_+
++
+2^ND_-
+======
+
+D.
+\tag{24}
+]
+
+Because (D_+) is odd and is coprime to the displayed power of two, its Smith normal form is
+
+[
+\boxed{
+\operatorname{SNF}
+==================
+
+\operatorname{diag}(1,D).
+}
+\tag{25}
+]
+
+So the coupled parent system still has exactly one additive obstruction. It is a new coordinate system for the original (D)-class, not a second congruence.
+
+That is the additive limitation.
+
+The nonlinear gain is that (q) is positive, odd, and sharply bounded.
+
+### Exact Archimedean bounds
+
+One has
+
+[
+\boxed{
+2^{h+1}
+\frac{-D_-}{3^{u_-}},x
+<
+q
+<
+2^{h+1}
+\frac{D_+}{2^N},x.
+}
+\tag{26}
+]
+
+The width of this interval is
+
+[
+\boxed{
+2^{h+1}x
+\frac{D}{2^N3^{u_-}}.
+}
+\tag{27}
+]
+
+This is a genuine cross-row statement: the defect lies between the normalized errors of the lower and upper parent rows.
+
+---
+
+## 7. Parent least-residue reduction
+
+Equation (21) gives
+
+[
+q
+\equiv
+-2^{-(N-1-h)}\rho_A
+\pmod{D_+}.
+\tag{28}
+]
+
+Also,
+
+[
+h\le N-K-1.
+]
+
+Using the upper bound in (26),
+
+[
+q
+<
+D_+\frac{x}{2^K}.
+\tag{29}
+]
+
+Therefore, whenever
+
+[
+x<2^K,
+\tag{30}
+]
+
+one has
+
+[
+0<q<D_+,
+]
+
+and hence
+
+[
+\boxed{
+q
+=
+
+\left[
+-2^{-(N-1-h)}\rho_A
+\right]*{D*+},
+}
+\tag{31}
+]
+
+the least positive parent-row residue.
+
+Similarly, from (22),
+
+[
+q
+\equiv
+3^{-u_-}\rho_B
+\pmod{|D_-|}.
+\tag{32}
+]
+
+Whenever the corresponding rowwise upper bound gives (q<|D_-|), the same (q) is also the least positive lower-parent residue.
+
+Thus a child cycle produces a common ordinary integer
+
+[
+\boxed{
+q_+(A,h)=q_-(B,h),
+}
+\tag{33}
+]
+
+where the two sides are least lifts taken in **coprime parent moduli**.
+
+This is the strongest genuinely new cross-row interface I see.
+
+It is not an additive map between the parent obstruction groups. Instead, the two coprime groups independently identify the same small integer.
+
+---
+
+## 8. Specialization to the first surviving record row
+
+For
+
+[
+(n,u)
+=====
+
+(217976794617,137528045312),
+]
+
+the adjacent parents are
+
+[
+(N,K)
+=====
+
+(114208327604,72057431991),
+]
+
+and
+
+[
+(n_-,u_-)
+=========
+
+(103768467013,65470613321).
+]
+
+They satisfy
+
+[
+Nu_- - n_-K=1.
+]
+
+Their errors are
+
+[
+\varepsilon_+
+=============
+
+7.950533812050867\ldots\times10^{-12},
+]
+
+[
+\varepsilon_-
+=============
+
+-6.654048886387847\ldots\times10^{-12}.
+]
+
+Therefore
+
+[
+\boxed{
+4.61223522489714\times10^{-12}
+<
+\frac{q}{2^{h+1}x}
+<
+5.51089009575439\times10^{-12}.
+}
+\tag{34}
+]
+
+The normalized interval width is
+
+[
+8.98654870857\times10^{-13},
+]
+
+which is exactly the child-row near-critical scale.
+
+Since the previously obtained mechanical envelope gives
+
+[
+x<2^{75}\ll2^K,
+]
+
+every hypothetical cycle on this row satisfies
+
+[
+\boxed{
+q
+=
+
+\left[
+-2^{-(114208327603-h)}\rho_A
+\right]*{D*+}
+<D_+.
+}
+\tag{35}
+]
+
+Direct row arithmetic also places (q) far below (|D_-|). Thus (q) is simultaneously the least ordinary representative of the two parent residues.
+
+This is a true modulus reduction:
+
+[
+\text{child modulus of size }2^{2.18\times10^{11}}
+\quad\longrightarrow\quad
+\text{parent moduli of sizes roughly }
+2^{1.14\times10^{11}},2^{1.04\times10^{11}}.
+]
+
+It does not yet reduce the language, but it halves the exponential modulus scale.
+
+---
+
+# 9. The exact failure of naive parent descent
+
+The obvious attempt is to append the missing (h+1) zeros to (A), creating a word of parent length (N). Algebraically,
+
+[
+T_{A0^{h+1}}(x)
+===============
+
+# \frac{y}{2^{h+1}}
+
+x-\frac{q}{2^{h+1}}.
+\tag{36}
+]
+
+Because (q) is odd, this is not an integer.
+
+Thus the natural parent completion is **parity-illegal at the seam**. The missing even steps cannot simply be appended after the odd state (y).
+
+They must instead be redistributed to earlier legal positions. But redistributing zeros changes (\rho_A), hence changes the least residue (31), and the packet records that scalar delay amount, support, and mechanical defect do not control that residue monotonically. The surviving AOP problem is precisely full delay-cone modular control, not another scalar delay statistic. 
+
+So the minimal blocker is now very explicit:
+
+[
+\boxed{
+\text{Farey decomposition gives a small parent defect, but not a
+parent-legal word carrying that defect.}
+}
+\tag{37}
+]
+
+This is the cross-row analogue of the arithmetic-to-legal-containment gap.
+
+---
+
+# 10. Why simple magnitude descent also fails
+
+From (26),
+
+[
+\frac qx
+<
+2^{h+1}\frac{D_+}{2^N}.
+\tag{38}
+]
+
+For small (h), (q\ll x). On the displayed row, if (h\le32), the existing (x)-envelope even puts (q<2^{71}).
+
+But legality alone permits
+
+[
+h=N-K-1.
+]
+
+The maximal legal bridge attains this scale. Then the factor (2^{h+1}) is enormous, and (q) need not be smaller than (x).
+
+Therefore:
+
+[
+\boxed{
+\text{there is no legality-only state-size contraction }
+x\mapsto q.
+}
+\tag{39}
+]
+
+Any contraction theorem would have to use closure arithmetic to bound the Farey seam height or otherwise control the dyadic alignment.
+
+This is an exact adversarial survivor mechanism: a legal profile can place essentially the full parent zero debt across the seam and defeat ordinary magnitude descent.
+
+---
+
+# 11. What maps, and what does not
+
+| Object                            | Natural cross-row transformation | Exact outcome                         | Limitation                                                       |
+| --------------------------------- | -------------------------------- | ------------------------------------- | ---------------------------------------------------------------- |
+| Row vector ((n,u))                | Farey sum, continued fractions   | (\varepsilon) adds; (D) satisfies (2) | Row data only                                                    |
+| Word                              | Concatenation                    | Affine matrices multiply              | A proper factor closes only if it already gives a shorter return |
+| Obstruction group (\mathbb Z/D)   | Group/ring map                   | Image bounded by (5)                  | Farey-neighbor map is trivial                                    |
+| Affine scalar source              | Concatenation cocycle            | Span of (D,\rho)                      | No third scalar invariant                                        |
+| Mechanical/Christoffel word       | Farey concatenation              | Exact                                 | Arbitrary legal profiles cross the seam                          |
+| Legal Catalan path                | Euclidean/Farey geometry         | Poset geometry can recurse            | Arithmetic weights and evaluation point do not                   |
+| Positive state/repayment vector   | Farey stride                     | Strict one-jump order                 | Gives the existing dense repayment                               |
+| Parent split                      | Align endpoint states dyadically | Positive odd defect (q)               | (q) is not an actual state or legal parent cycle                 |
+| Row scaling ((n,u)\mapsto(dn,du)) | (w\mapsto w^d)                   | Exact closure equivalence             | Proper power; destroys coprime primitivity                       |
+
+The final row is the only straightforward closure-preserving row map already known: repeated blocks reduce to the original row, and least-period survivors require genuinely new cofactor decoding. 
+
+---
+
+# 12. The cross-row trilemma
+
+The present boundary can be stated compactly:
+
+[
+\boxed{
+\begin{array}{rcl}
+\text{preserve closure exactly}
+&\Longrightarrow&
+\text{powers or a common fixed state},[1mm]
+\text{preserve Catalan legality exactly}
+&\Longrightarrow&
+\text{the arithmetic weights change},[1mm]
+\text{preserve linear arithmetic exactly}
+&\Longrightarrow&
+(D,\rho)\text{ or the existing dense repayment}.
+\end{array}}
+\tag{40}
+]
+
+A new cross-row theorem therefore has to transport a **controlled nonzero defect**, not a zero.
+
+That defect is (q).
+
+---
+
+# 13. Best remaining theory target
+
+The most credible cross-row theorem is a **coupled Farey lift theorem**, not a direct invariant theorem.
+
+For the top Farey split of a hypothetical cycle, define
+
+[
+q_+(L)
+======
+
+\left[
+-2^{-(N-1-h)}\rho_A
+\right]*{D*+},
+]
+
+[
+q_-(L)
+======
+
+\left[
+3^{-u_-}\rho_B
+\right]*{|D*-|}.
+]
+
+On the current record row these are ordinary least positive integers. Closure requires
+
+[
+q_+(L)=q_-(L)=q,
+\tag{41}
+]
+
+together with
+
+[
+x=
+\frac{\rho_A+2^{N-1-h}q}{D_+}
+=============================
+
+\frac{\rho_B-3^{u_-}q}
+{2^{h+1}D_-}
+\in\mathbb Z_{>0},
+\tag{42}
+]
+
+and the narrow interval (26).
+
+The sharp open statement is therefore:
+
+[
+\boxed{
+\text{No legal child profile satisfies the coupled parent-lift
+matching conditions (41)–(42).}
+}
+\tag{43}
+]
+
+This is still equivalent to closure for the fixed profile, but it exposes three structures absent from the bare (D)-congruence:
+
+1. two exponentially smaller and coprime moduli;
+2. a shared least ordinary representative rather than an abstract class;
+3. exact positivity, oddness, dyadic valuation, and narrow Archimedean bounds.
+
+The Smith-form calculation proves that none of these supplies a second additive class. Any success must come from the interaction of the **least-representative choice with legal complementary profiles**.
+
+---
+
+# 14. Adversarial probes that would decide whether this route is real
+
+The next computation should not enumerate additional rows or random profiles. It should attack the coupled lift directly.
+
+### Coupled parent-lift search
+
+For exact manageable Farey-mediant rows, enumerate or dynamically generate legal profiles while maintaining
+
+[
+h,\quad \rho_A\bmod D_+,\quad \rho_B\bmod |D_-|.
+]
+
+Compute (q_+) and (q_-), and optimize for
+
+[
+|q_+-q_-|
+]
+
+subject to the sign, parity, valuation, and reconstructed-(x) conditions.
+
+A single exact profile with
+
+[
+q_+=q_-
+]
+
+but failing only the final equality in (42) would identify the next obstruction. A profile satisfying all conditions would be a genuine child zero.
+
+### Parent-reentry falsification
+
+For each exact profile, redistribute the missing (h+1) zeros through the full legal coefficient-ballot completion cone. Test whether any completion preserves the seam defect (q) or maps it to a legal parent source.
+
+The adversarial target is a profile for which:
+
+[
+\text{every parent completion changes the least lift away from }q.
+]
+
+If such profiles are structurally easy to construct, automatic parent descent can be closed.
+
+### Continued-fraction defect hierarchy
+
+At every upper convergent ancestor, form the analogous aligned defect. Determine whether one child cycle would force a compatible family
+
+[
+q_1,q_2,\ldots
+]
+
+of least residues. The important question is not whether each individual lift is possible, but whether the same bridge can satisfy all ancestor lift identities simultaneously.
+
+This is the cross-row analogue of using a family of constraints rather than independent row congruences. Because the ancestor moduli are arithmetically separated, simultaneous ordinary-representative compatibility may be much more rigid than any one lift.
+
+---
+
+# Assessment
+
+The risky cross-row direction has produced a useful separation.
+
+## What can now be eliminated
+
+Within precise natural classes, there is no simple cross-row invariant coming from:
+
+[
+\begin{gathered}
+\text{adjacent-row cokernel homomorphisms},\
+\text{local scalar concatenation cocycles},\
+\text{rational matrix conjugacy invariants},\
+\text{linear Farey stride transforms},\
+\text{additive numerical-semimodule maps},\
+\text{weight-preserving Farey shears}.
+\end{gathered}
+]
+
+The first four collapse respectively to trivial torsion, the span of (D,\rho), row eigenvalues, and the already-developed dense repayment.
+
+## What remains genuinely open
+
+The continued-fraction split converts a child zero into a **shared positive odd parent defect**
+
+[
+q,
+]
+
+identified as the least representative in two coprime parent moduli and constrained to a very narrow Archimedean interval.
+
+The hard edge is not finding the map. The map is now exact. The hard edge is:
+
+[
+\boxed{
+\text{Can Catalan legality control the simultaneous least lifts }
+q_+(L),q_-(L)?
+}
+]
+
+The most adversarial survivor has:
+
+* a large seam height, defeating magnitude descent;
+* no legal parent completion preserving (q);
+* parent lift residues that match only after full, highly nonlocal redistribution;
+* no dyadic or semimodule purity in the dense repayment.
+
+So the best cross-row program is not “map a cycle to a smaller cycle.” That is blocked by primitivity and parity. It is:
+
+[
+\boxed{
+\text{map a cycle to a smaller-modulus coupled defect, then prove
+that no legal complementary pair can realize that defect.}
+}
+]
+
+This appears to be the strongest cross-row interface presently available, and the torsion/cocycle/Farey-linear results sharply delimit what a simpler invariant could possibly be.
