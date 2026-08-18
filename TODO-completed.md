@@ -768,3 +768,18 @@ and `working_data/INDEX_DATA.md`.
 - [ ] Choose how much backward compatibility to preserve for old notebooks.
 - [ ] Choose whether optional math dependencies such as `gmpy2`, `sympy`, `scipy`, and `z3` should be installed by default or in extras.
 - [ ] Choose whether this repo should contain only Collatz work or also adjacent utilities like GPT conversion.
+
+## Later Archived Queue — IA Directions Through 10
+
+Archived: 2026-08-16
+
+The former live `TODO.md` IA Loss-Ladder Closure section accumulated the
+completed and superseded Direction 05--10 activation batches together with
+open ER/MCC, GES, sheet, loss-ladder, Fourier, fixed-row compression, and
+cross-row tasks. Direction 11 replaced that mixed historical queue with one
+compact endpoint-image checklist.
+
+The mathematical and chronological content remains preserved in the frozen
+sequential IA directions, dated reset snapshots, module work ledgers, and the
+2026-08-15 theory-return intake/audits. None of the unchecked predecessor
+items is active unless Direction 11 explicitly reintroduces it.
