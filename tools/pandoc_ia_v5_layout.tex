@@ -1,0 +1,50 @@
+% Publication-style layout and automatic named-result numbering for v5.
+\usepackage{amsthm}
+\usepackage{needspace}
+\usepackage{microtype}
+\usepackage{caption}
+
+\captionsetup[figure]{font=small,labelfont=bf,textfont=it}
+
+% Theorem, proposition, lemma, and corollary share one counter per section.
+% After \appendix, the ordinary section counter supplies A.1, A.2, ... .
+\newcounter{result}[section]
+\renewcommand{\theresult}{\thesection.\arabic{result}}
+
+\newcommand{\resultheading}[3]{%
+  \par\addvspace{0.7\baselineskip}%
+  \refstepcounter{result}\label{#3}%
+  \noindent\textbf{#1~\theresult%
+    \if\relax\detokenize{#2}\relax.\else\ (#2).\fi}%
+  \enspace\ignorespaces
+}
+
+% The two introductory statements receive restrained rules and a slight inset.
+\newenvironment{mainresult}{%
+  \par\addvspace{0.9\baselineskip}%
+  \Needspace{5\baselineskip}%
+  \hrule\vspace{0.55\baselineskip}%
+  \begin{list}{}{\setlength{\leftmargin}{0.9em}\setlength{\rightmargin}{0.9em}}%
+  \item[]%
+}{%
+  \end{list}%
+  \vspace{0.35\baselineskip}\hrule%
+  \par\addvspace{0.9\baselineskip}%
+}
+
+% Body results use the same visual grammar with tighter spacing and inset.
+\newenvironment{bodyresult}{%
+  \par\addvspace{0.65\baselineskip}%
+  \Needspace{4\baselineskip}%
+  \hrule\vspace{0.35\baselineskip}%
+  \begin{list}{}{\setlength{\leftmargin}{0.55em}\setlength{\rightmargin}{0.55em}}%
+  \item[]%
+}{%
+  \end{list}%
+  \vspace{0.2\baselineskip}\hrule%
+  \par\addvspace{0.55\baselineskip}%
+}
+
+\setlength{\emergencystretch}{2em}
+\widowpenalty=7000
+\clubpenalty=7000
