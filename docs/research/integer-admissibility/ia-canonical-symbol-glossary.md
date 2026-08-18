@@ -1,6 +1,6 @@
 # Integer Admissibility Canonical Symbol Glossary
 
-Date: 2026-07-27; maintained through 2026-08-09
+Date: 2026-07-27; maintained through 2026-08-17
 
 Status: sole maintained canonical symbol registry for current and new Collatz research
 
@@ -201,6 +201,7 @@ Thus $g_t$ counts only the zero steps after odd step $t$, whereas the physical s
 | Canonical truncation tower | Own-height truncation, superlevel mask, snap residual, and error at level $h$ | $L^{[h]}$, $\mathbf e^{[h]}$, $\mathbf q^{[h]}$, $\boldsymbol\xi^{[h]}$ | APS-R17; brackets denote height truncation, not a sheet or rotation |
 | Legal mask-chain obstruction | Cokernel class of the full source reconstructed from a height-$H$ nested legal mask chain | $\operatorname{Obs}_{\mathrm{mask}}(\mathbf e^\bullet):=[2^H\mathbf1-\sum_{h=1}^H2^{H-h}\mathbf e^{[h]}]\in\operatorname{coker}\mathsf A$ | SSR-R3; its zero fiber is the positive integral bridge fiber, and its character expansion is the same target problem in Fourier-dual form |
 | Sparse zero-avoidance legal language and spectrum | Coprime normalized legal set, its cardinality, a declared exact obstruction pushforward, normalized Fourier transform, and unnormalized twisted sum | $\mathcal L_{u,z}:=\operatorname{Legal}(a)$; $N_{u,z}:=|\mathcal L_{u,z}|$; $\mu_\chi$; $\widehat\mu_\chi$; $Z_\chi$ | SZA-R1--SZA-R3; $\chi$ must name its proved source presentation and affine target and is not a new independent obstruction |
+| Endpoint collision and joint-coverage data | Collision power sums for a declared endpoint map; number of legal flat-core zero hits modulo a determinant divisor; downward-closed complex of jointly covered full prime-power factors | $\operatorname{Col}_q(\chi)$; $\operatorname{Hit}_{u,z}(M)$ for $M\mid D$; $\operatorname{CovCx}_{u,z}$ | EIS-R2--EIS-R5; avoids the Fourier $Z_\chi$ and arithmetic/rung $\mathcal K$ families; flat-core $E_M$ and cell weight $\omega_M(g)$ remain theorem-local |
 | Residual-tower suffix code | Weighted canonical branch sum and depth-determined dyadic mask sum through suffix scale $k$ | $\mathbf S_k^{\mathrm{tow}}$; $\mathbf E_k^{\mathrm{tow}}(\mathbf r^{\mathrm{dep}})$ | SZA-R5; typed `tow` avoids WFE's scalar $S_k(\Lambda)$ and generic energy notation |
 | Top parity projection and residual | Nearest integer vector to $\boldsymbol\alpha$ in parity class $\mathbf e+2\mathbb Z^u$, and its bounded transfer residual | $\Pi_{\mathbf e}(\boldsymbol\alpha)$; $\mathbf q^{\mathrm{par}}(\mathbf e)$ | APS-R18 proves $\mathbf q^{\mathrm{par}}(\mathbf e^J)=\mathbf q^{\mathrm{top}}(J)$; `par` is top-mask parity, not a physical parity word |
 | Quantizer mismatch and integer pseudo-parent | Difference of the child snap and top parity residuals, and its exact integer pseudo-parent state | $\Delta\mathbf q:=\mathbf q^{\mathrm{snap}}(K)-\mathbf q^{\mathrm{par}}(\mathbf e^J)$; $\mathbf U^\sharp:=2\mathbf m^{\mathrm{snap}}-\mathbf s^{\mathrm{par}}$ | APS-R20; $\mathsf A\mathbf U^\sharp=\mathbf v^++2\Delta\mathbf q$ |
