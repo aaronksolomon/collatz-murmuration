@@ -1,0 +1,1281 @@
+# Assessment
+
+The strongest next move is to replace “endpoint-image tractability” by a more precise **modulus-scale and synchronization theory**.
+
+State Packet 12.3 already reduces the coprime problem to one distinguished zero fiber and proves that the existing tower, parent, window, local-adic, Fourier, and weighted-ideal formulations are representations or conditional descent mechanisms around that same fiber.   Direction 11 correctly moves toward the endpoint image, but its current emphasis on collision moments is still too target-blind. 
+
+Several theorem-level deductions are now available. Together they give a rigorous sense in which broad classes of row-based analysis cannot reach exclusion:
+
+1. pair and collision statistics lose the distinguished target;
+2. every sufficiently small divisor of (D) is automatically attained by legal profiles;
+3. fixed transported cores inevitably fail only at a growing fresh cofactor;
+4. nearby rows transmit almost no additive torsion information;
+5. scalar concatenation-compatible invariants reduce to (D_w) and (\rho(w));
+6. small carry defects parameterize residues bijectively rather than concentrating near zero.
+
+The remaining problem is therefore not marginal modular coverage. It is:
+
+[
+\boxed{
+\text{Can one row-scale legal object synchronize all prime-power obligations of }
+D\sim 2^n
+\text{ simultaneously?}}
+]
+
+That is a substantially narrower and more structural intractability edge.
+
+---
+
+# I. Candidate theorem package
+
+These are deductions from the supplied theorem stack, not yet repository-promoted results.
+
+## 1. Coprime legal roots form a canonical necklace section
+
+Because
+
+[
+\gcd(n,u)=\gcd(u+z,u)=\gcd(z,u)=1,
+]
+
+every weight-(u) binary word of length (n) is primitive: if (w=v^k), then (k\mid n) and (k\mid u), hence (k=1).
+
+The legal language has cardinality
+
+[
+|\mathcal L_{u,z}|=\frac1n\binom nu,
+]
+
+which is also the number of weight-(u) binary necklaces when (\gcd(n,u)=1). The rational cycle lemma gives exactly one maximum-rooted rational-Dyck rotation in each necklace. Thus, after auditing that the present “maximum-rooted” convention agrees with the standard cycle-lemma root,
+
+[
+\boxed{
+\mathcal L_{u,z}
+;\cong;
+{\text{binary necklaces of length }n\text{ and weight }u}.}
+]
+
+The legal language is therefore not a special subset of necklaces. It is a canonical transversal of the complete necklace population. The exact legal count and rank count are already established. 
+
+This changes IA-11 §2.3 materially: the necklace population and legal-root population should be exactly identified, while all rooted words remain an (n)-fold rotation cover of that section.
+
+### Rotation law
+
+Let (w^{(j)}) be the rotation after a prefix of length (j), containing (k_j) one-bits. Then
+
+[
+\boxed{
+\rho(w^{(j)})
+\equiv
+3^{k_j}2^{-j}\rho(w)
+\pmod D.}
+]
+
+Equivalently, with the Knight unit,
+
+[
+3^{k_j}2^{-j}
+=============
+
+\gamma^{nk_j-uj}.
+]
+
+Consequently,
+
+[
+\gcd(D,\rho(w^{(j)}))
+=====================
+
+\gcd(D,\rho(w)).
+]
+
+Prime-power coverage is a necklace invariant even though the actual endpoint label depends on the canonical root. Therefore:
+
+[
+#{\text{rooted words with coverage divisor }c}
+==============================================
+
+n,
+#{L\in\mathcal L_{u,z}:\operatorname{cov}_D(L)=c},
+]
+
+and the rooted zero count is exactly (nN_\chi(0)).
+
+Two immediate cleanups follow:
+
+* the primitive qualifier is redundant throughout the positive coprime language;
+* coverage experiments on legal roots lose no necklace-level information.
+
+---
+
+## 2. Exact nonredundant collision decomposition
+
+Let
+
+[
+P:=P_{u,z},
+\qquad
+E(I):=C_I(\alpha)
+=================
+
+1+\sum_{g\in I}\omega_g,
+\qquad
+\omega_g:=(\alpha-1)\alpha^g.
+]
+
+The recent delta expresses the endpoint enumerator as a specialization of the order-ideal polynomial (\mathscr H_P). 
+
+For (K\subseteq U) in (J(P)), let
+
+[
+\mathcal C(K,U)
+:=
+\pi_0!\left(\operatorname{Hasse}_{\rm und}(U\setminus K)\right)
+]
+
+be the connected components of the induced undirected Hasse graph, and put
+
+[
+\omega(C):=\sum_{g\in C}\omega_g.
+]
+
+Then the following identity holds in the group algebra:
+
+[
+\boxed{
+\sum_{I,J\in J(P)}
+\mathbf Z^{E(I)-E(J)}
+=====================
+
+\sum_{\substack{K,U\in J(P)\K\subseteq U}}
+\prod_{C\in\mathcal C(K,U)}
+\left(
+\mathbf Z^{\omega(C)}
++
+\mathbf Z^{-\omega(C)}
+\right).}
+\tag{1}
+]
+
+Equivalently, before specialization,
+
+[
+\boxed{
+\mathscr H_P(\mathbf T)\mathscr H_P(\mathbf T^{-1})
+===================================================
+
+\sum_{K\subseteq U}
+\prod_{C\in\mathcal C(K,U)}
+\left(\mathbf T^C+\mathbf T^{-C}\right).}
+\tag{2}
+]
+
+### Proof
+
+For an ordered pair ((I,J)), define
+
+[
+K=I\cap J,
+\qquad
+U=I\cup J.
+]
+
+No point of (I\setminus J) is comparable with a point of (J\setminus I): if (x\le y), (y\in J), and (J) is an ideal, then (x\in J), a contradiction. Hence every connected component of (U\setminus K) lies entirely in (I\setminus J) or entirely in (J\setminus I).
+
+Conversely, assigning each connected component of (U\setminus K) to one of the two sides produces a pair of ideals with meet (K) and join (U). The endpoint difference is the signed sum of the component weights. This gives (1) and (2).
+
+A useful unweighted corollary is
+
+[
+\boxed{
+|J(P)|^2
+========
+
+\sum_{K\subseteq U}
+2^{|\mathcal C(K,U)|}.}
+\tag{3}
+]
+
+### Collision formula
+
+Taking the identity coefficient in (1),
+
+[
+\boxed{
+\operatorname{Col}_2(E)
+=======================
+
+\sum_{K\subseteq U}
+[\mathbf Z^0]
+\prod_{C\in\mathcal C(K,U)}
+\left(
+\mathbf Z^{\omega(C)}
++
+\mathbf Z^{-\omega(C)}
+\right).}
+\tag{4}
+]
+
+This discharges IA-11/D1’s request for an exact pair enumerator with content beyond Parseval. It gives a unique, nonoverlapping decomposition of every collision by its meet, join, and connected skew components. This avoids the exponential overlap of the complete canonical-cube cover recorded in Packet 12.3. 
+
+### Collision dichotomy
+
+Equation (4) separates collisions into two types.
+
+If (U\setminus K) is connected, then (I) and (J) are nested. A collision is exactly a neutral legal filter:
+
+[
+D\mid \omega(U\setminus K).
+]
+
+This is the OAC descent branch.
+
+If (U\setminus K) is disconnected, every collision is a signed zero-sum among two or more pairwise incomparable connected skew components:
+
+[
+\sum_{C}\varepsilon_C\omega(C)=0,
+\qquad
+\varepsilon_C\in{-1,+1}.
+]
+
+Thus the genuinely new collision objects are not arbitrary pairs and not individual cells. They are:
+
+[
+\boxed{
+\text{minimal signed zero-sum circuits of connected skew components}.}
+]
+
+For two nested decoded full-zero profiles, OAC-R18 already supplies the exact rung difference and longest-common-prefix signature, so the connected branch is substantially organized.  The unclassified pair geometry is the disconnected branch.
+
+### Important limitation: pair geometry is target-blind
+
+The constant (1) in (C_I(\alpha)) cancels from (E(I)-E(J)). Therefore the entire difference enumerator, all collision moments, Fourier magnitudes, support size, entropy, and the unordered fiber multiplicities are invariant under
+
+[
+E(I)\longmapsto E(I)+c.
+]
+
+They cannot distinguish residue (0) from any other residue without additional anchored information.
+
+Even exact knowledge of every (\operatorname{Col}_q) determines only the multiset of fiber sizes, not which fiber is the distinguished zero fiber. Direction 11 correctly warns that collision work must preserve the zero-specific question, but this can now be promoted from a warning to a metatheorem. 
+
+Therefore D1 is structurally useful, but **D1 alone can never trigger D6**.
+
+---
+
+## 3. Small-divisor saturation by canonical legal cubes
+
+This is the strongest adversarial endpoint-image result available from the present stack.
+
+For any divisor (M\mid D), reduce the flat-core endpoint modulo (M). Every single-cell endpoint direction is a unit:
+
+[
+\omega_g=(\alpha-1)\alpha^g\in(\mathbb Z/M\mathbb Z)^\times.
+]
+
+Indeed (\alpha) is a unit. If a prime (p\mid D) also divided (\alpha-1), then (\alpha\equiv1\pmod p), while (2\alpha^u=1) would give (2\equiv1\pmod p), impossible.
+
+Every legal bridge of descent rank (\delta) has a canonical legal cube of dimension (\delta-1), with each coordinate corresponding to the addition of one legal cell. 
+
+### Unit subset-sum lemma
+
+Let (a_1,\ldots,a_m\in(\mathbb Z/M\mathbb Z)^\times), and let
+
+[
+S_m
+===
+
+b+\left{
+\sum_{j=1}^m\sigma_ja_j:
+\sigma_j\in{0,1}
+\right}.
+]
+
+Then
+
+[
+\boxed{|S_m|\ge\min(M,m+1).}
+\tag{5}
+]
+
+To see this, set (S_j=S_{j-1}\cup(S_{j-1}+a_j)). If (S_{j-1}\neq\mathbb Z/M\mathbb Z) and (S_{j-1}+a_j=S_{j-1}), then (S_{j-1}) is invariant under the additive generator (a_j), hence is the whole group, a contradiction. Its size therefore increases at least once at each step until saturation.
+
+### Canonical-cube image theorem
+
+For the canonical cube (C(L)),
+
+[
+\boxed{
+\left|
+E(C(L))\bmod M
+\right|
+\ge
+\min(M,\delta(L)).}
+\tag{6}
+]
+
+In particular,
+
+[
+\boxed{
+\delta(L)\ge M
+\quad\Longrightarrow\quad
+E(C(L))\bmod M
+==============
+
+\mathbb Z/M\mathbb Z.}
+\tag{7}
+]
+
+Because profiles exist in every rank
+
+[
+1\le\delta\le\min(u,z)=z,
+]
+
+by the exact rank formula, we obtain:
+
+[
+\boxed{
+M\mid D,\quad 1<M\le z
+\quad\Longrightarrow\quad
+E(\mathcal L_{u,z})\bmod M
+==========================
+
+\mathbb Z/M\mathbb Z.}
+\tag{8}
+]
+
+Thus, for every divisor (M\le z), there is a nonzero primitive legal profile with
+
+[
+C_L(\alpha)\equiv0\pmod M.
+]
+
+The witness cannot be the empty ideal because (C_{\varnothing}(\alpha)=1).
+
+This is a genuine scalable legal near-kernel theorem. It resolves IA-11/D4 throughout the low-modulus range.
+
+### Multiplicity strengthening
+
+Partition (m=\delta-1) cube directions into
+
+[
+t:=\left\lfloor\frac{m}{M-1}\right\rfloor
+]
+
+blocks of (M-1) directions. Each block is surjective modulo (M) by (5). Choosing arbitrary target residues on the first (t-1) blocks and letting the final block complete the sum gives at least (M^{t-1}) representations of every residue. Hence, when (t\ge1),
+
+[
+\boxed{
+#{\text{vertices of }C(L):E= r\pmod M}
+\ge
+M^{,t-1}
+\qquad
+(r\bmod M).}
+\tag{9}
+]
+
+Choosing a rank-(z) cube gives the row-level bound
+
+[
+\boxed{
+#{L\in\mathcal L_{u,z}:C_L(\alpha)=0\pmod M}
+\ge
+M^{
+\left\lfloor\frac{z-1}{M-1}\right\rfloor-1}}
+\tag{10}
+]
+
+for (M\mid D), (M\le z), with the exponent interpreted only when the floor is at least (1).
+
+For every fixed divisor (M), the legal (M)-near-kernel population is therefore exponentially large in (z). Small prime-power coverage is not merely possible; it is highly nonselective.
+
+### First-unattained-divisor theorem
+
+Define, when no full zero exists,
+
+[
+m_{\mathrm{miss}}(u,z)
+:=
+\min\left{
+M>1:
+M\mid D,
+C_L(\alpha)\not\equiv0\pmod M
+\text{ for every legal }L
+\right}.
+]
+
+Then
+
+[
+\boxed{m_{\mathrm{miss}}(u,z)>z.}
+\tag{11}
+]
+
+Any modular certificate of row exclusion must therefore live beyond the entire linear divisor range.
+
+### The correct target-specific object: the CRT coverage complex
+
+Write
+
+[
+D=\prod_{i=1}^r q_i,
+\qquad
+q_i=p_i^{e_i}.
+]
+
+Define
+
+[
+\boxed{
+\mathcal K_{u,z}
+:=
+\left{
+S\subseteq{1,\ldots,r}:
+\exists L\in\mathcal L_{u,z},
+\quad
+\prod_{i\in S}q_i
+\mid C_L(\alpha)
+\right}.}
+\tag{12}
+]
+
+This is a downward-closed simplicial complex.
+
+The full vertex set belongs to (\mathcal K_{u,z}) exactly when a full-(D) zero exists. Equation (8) gives the weighted skeleton theorem
+
+[
+\boxed{
+\prod_{i\in S}q_i\le z
+\quad\Longrightarrow\quad
+S\in\mathcal K_{u,z}.}
+\tag{13}
+]
+
+This sharply distinguishes two possible exclusion mechanisms:
+
+* **marginal deficit:** some prime power (q_i) is unattained;
+* **correlation deficit:** every (q_i) is attained separately, perhaps many products are attained, but no single legal profile attains all factors simultaneously.
+
+The second possibility is fully compatible with every current theorem and is likely the adversarial edge. IA-11’s current prime-power coverage language should be upgraded to this joint coverage complex. Individual prime-depth histograms can miss the real obstruction entirely.
+
+---
+
+## 4. Bézout-ray endpoint rigidity and exact fresh cofactors
+
+The fixed-core transport results use row families
+
+[
+aU-bZ=1,
+\qquad
+\beta_3<\frac ab<1,
+]
+
+with (a,b) fixed and (U,Z) growing along the XRS transport ray. 
+
+Put
+
+[
+s:=2^{a+b},
+\qquad
+q:=3^b,
+\qquad
+\vartheta:=\frac qs\in(0,1).
+]
+
+The canonical flat-core evaluation point is the same rational on every row of the ray:
+
+[
+\boxed{
+\alpha
+======
+
+# (\alpha^U)^a(\alpha^Z)^{-b}
+
+# 2^{-a}\left(\frac32\right)^b
+
+# \frac{3^b}{2^{a+b}}
+
+\vartheta
+\pmod D.}
+\tag{14}
+]
+
+This yields a stronger and simpler fixed-core theorem than the current resultant-recurrence formulation.
+
+### Exact coverage integer
+
+Let (P(Y)\in\mathbb Z[Y]) have coefficients in ({-1,0,1}). Let (r_0) and (r_1) be its least and greatest occupied exponents, and put
+
+[
+\ell=r_1-r_0,
+\qquad
+P(Y)=Y^{r_0}Q(Y).
+]
+
+Then
+
+[
+R_{a,b}(P)
+:=
+s^\ell Q(\vartheta)
+\in\mathbb Z.
+]
+
+If (P\neq0), then (R_{a,b}(P)\neq0). Indeed (Q) has constant and leading coefficients (\pm1); the reduced nonintegral rational (q/s) cannot be a rational root by the rational-root theorem.
+
+Moreover,
+
+[
+\boxed{
+|R_{a,b}(P)|
+<
+\frac{s^\ell}{1-\vartheta}.}
+\tag{15}
+]
+
+If (P(\alpha)\equiv0\pmod D), then
+
+[
+\boxed{D\mid R_{a,b}(P).}
+\tag{16}
+]
+
+Therefore every modular zero relation of coefficient span (\ell) obeys
+
+[
+\boxed{
+D<
+\frac{2^{(a+b)\ell}}{1-\vartheta}.}
+\tag{17}
+]
+
+Equivalently,
+
+[
+\boxed{
+\ell
+
+>
+
+\frac{
+\log_2!\bigl(D(1-\vartheta)\bigr)
+}{
+a+b
+}.}
+\tag{18}
+]
+
+### Collision-span theorem
+
+For two distinct legal ideals (I,J), define
+
+[
+P_{I,J}(Y)
+==========
+
+\sum_g
+\bigl(\mathbf1_I(g)-\mathbf1_J(g)\bigr)Y^g.
+]
+
+Since (\alpha-1) is a unit,
+
+[
+E(I)=E(J)
+\iff
+P_{I,J}(\alpha)=0.
+]
+
+Hence every endpoint collision on a fixed Bézout ray has symmetric-difference exponent span satisfying (18).
+
+This gives an exact stratified endpoint law:
+
+[
+\boxed{
+\text{the endpoint map is injective on every family whose pairwise
+difference span is below the bound in (18).}}
+]
+
+It supplies a rigorous version of bounded-core or bounded-seam near-injectivity, without asserting global injectivity.
+
+### Exact fixed-core coverage
+
+For a fixed legal core (C_\Delta) of degree (d), put
+
+[
+R_\Delta
+:=
+s^dC_\Delta(\vartheta).
+]
+
+Because
+
+[
+C_\Delta(y)
+===========
+
+(1-y)\sum_{m\in\Delta}y^m>0
+\qquad(0<y<1),
+]
+
+we have (R_\Delta\in\mathbb Z_{>0}). On every row of the ray,
+
+[
+\boxed{
+\operatorname{cov}_{D_j}(\Delta)
+================================
+
+\gcd(D_j,R_\Delta).}
+\tag{19}
+]
+
+Thus:
+
+[
+\boxed{
+C_\Delta(\alpha_j)=0\pmod{D_j}
+\iff
+D_j\mid R_\Delta.}
+\tag{20}
+]
+
+Since (R_\Delta) is fixed while (D_j\to\infty), full closure is impossible once (D_j>R_\Delta). More strongly, the uncovered cofactor
+
+[
+F_j
+:=
+\frac{D_j}{\gcd(D_j,R_\Delta)}
+]
+
+satisfies
+
+[
+\boxed{
+F_j\ge\frac{D_j}{R_\Delta}\longrightarrow\infty.}
+\tag{21}
+]
+
+Every factor covered by a fixed transported core comes from one fixed integer (R_\Delta); every sufficiently large row acquires a growing prime-power obligation not covered by that core.
+
+This exactly discharges IA-11/D5 for **fixed cores**. XRS-R7–R9 already establish persistence of an old modulus and eventual full-row failure; formula (19) identifies the complete coverage divisor and the precise fresh cofactor. 
+
+The remaining D5 problem is not fixed-core transport. It is:
+
+[
+\boxed{
+\text{Can a moving legal core }C_j,
+\text{ with complexity growing with the row, keep absorbing }F_j?}
+]
+
+### Degree-capacity bound
+
+From (15),
+
+[
+\boxed{
+\operatorname{cov}_{D}(L)
+<
+\frac{2^{(a+b)\deg C_L}}{1-\vartheta}.}
+\tag{22}
+]
+
+A full zero therefore requires
+
+[
+\deg C_L
+========
+
+# \Omega(\log D)
+
+\Omega(U)
+]
+
+on every fixed rational ray.
+
+Consequently:
+
+[
+\boxed{
+\deg C_{L_j}=o(U_j)
+\quad\Longrightarrow\quad
+C_{L_j}(\alpha_j)\neq0\pmod{D_j}
+\text{ for all sufficiently large }j.}
+\tag{23}
+]
+
+This is a genuine infinite-family exclusion theorem for sublinear-degree cores.
+
+---
+
+## 5. Why the Catalan row is exceptional rather than representative
+
+The delta now completely excludes the Catalan family
+
+[
+Z=U-1,
+\qquad
+N=2U-1,
+\qquad
+\alpha=\frac34,
+]
+
+using the positive integer lift (\mathcal B_U(L)), the range
+
+[
+0<\mathcal B_U(L)\le4^U-3^U<4D,
+]
+
+and the mod-(2), mod-(3) restrictions. 
+
+The Bézout-ray formulation explains why this mechanism does not extend inward toward the critical slope.
+
+For (aU-bZ=1), set (s=2^{a+b}) and (q=3^b). The positive boundary polynomial (W_L) from TB-R3 gives, under admissibility,
+
+[
+\mathcal B_{a,b}(L)
+:=
+q^{U-1}W_L(s/q)
+\in\mathbb Z_{>0},
+\qquad
+D\mid\mathcal B_{a,b}(L).
+]
+
+Because all coefficients of (W_L) are positive,
+
+[
+\mathcal B_{a,b}(L)\ge s^{U-1}=2^{(a+b)(U-1)}.
+]
+
+But
+
+[
+N=U+Z=\frac{(a+b)U-1}{b},
+\qquad
+D<2^N.
+]
+
+Hence
+
+[
+\boxed{
+\frac{\mathcal B_{a,b}(L)}D
+
+>
+
+2^{(a+b)(U-1)-N}.}
+\tag{24}
+]
+
+For every interior ray (a<b), one has (b\ge2), and the exponent in (24) is linear in (U). The positive lift therefore lies exponentially many (D)-multiples above zero.
+
+The Catalan row is the unique (b=1) case:
+
+[
+a=b=1,
+\qquad
+U-Z=1.
+]
+
+Only there are the positive-lift and determinant scales comparable, allowing a bounded-multiplier contradiction.
+
+Thus:
+
+[
+\boxed{
+\text{Catalan is a completed low-Bézout boundary case, not the main
+near-critical interface.}}
+]
+
+A useful row-hardness parameter is the least admissible Bézout complexity
+
+[
+\mathfrak b(u,z)
+:=
+\min
+\left{
+a+b:
+a,b>0,;
+au-bz=1,;
+\beta_3<a/b<1
+\right}.
+]
+
+Low-(\mathfrak b) rays admit strong Archimedean span bounds. Closest and continued-fraction rows have (\mathfrak b) of row scale, precisely where the bound degenerates. On the displayed closest row, the natural Bézout pair is supplied by the enormous upper Farey parent, so the Catalan-type rational lift has essentially no coercive leverage.
+
+---
+
+## 6. Cross-row additive bandwidth is quantitatively tiny
+
+For two coprime rows, put
+
+[
+r_{12}:=n_1u_2-n_2u_1.
+]
+
+The delta proves
+
+[
+\gcd(D_1,D_2)
+\mid
+\gcd(2^{|r_{12}|}-1,3^{|r_{12}|}-1).
+]
+
+In particular,
+
+[
+\boxed{
+\gcd(D_1,D_2)<2^{|r_{12}|}.}
+\tag{25}
+]
+
+Any homomorphism
+
+[
+f:\mathbb Z/|D_1|\mathbb Z
+\longrightarrow
+\mathbb Z/|D_2|\mathbb Z
+]
+
+has image order dividing (\gcd(D_1,D_2)). Therefore
+
+[
+\boxed{
+\log_2|\operatorname{im}f|
+<
+|r_{12}|.}
+\tag{26}
+]
+
+A cross-row additive map carries fewer than (|r_{12}|) bits of the endpoint class.
+
+If
+
+[
+|r_{12}|=o(\min(n_1,n_2)),
+]
+
+then a neighboring-row homomorphism transmits only a vanishing fraction of the roughly (n_i)-bit obstruction.
+
+For (|r_{12}|\le3), the determinants are coprime. In particular, Farey neighbors and a Farey child are pairwise torsion-disjoint. 
+
+This gives a precise additive-cross-row nontraction theorem:
+
+[
+\boxed{
+\text{bounded-area row neighborhoods cannot transport a macroscopic
+part of the endpoint obstruction.}}
+]
+
+### Scalar cocycle rigidity
+
+XRS-R3 classifies every integer scalar cocycle satisfying
+
+[
+\operatorname{coc}(UV)
+======================
+
+3^{u(V)}\operatorname{coc}(U)
++
+2^{n(U)}\operatorname{coc}(V):
+]
+
+[
+\boxed{
+\operatorname{coc}(w)
+=====================
+
+c_0D_w+(c_0+c_1)\rho(w).}
+\tag{27}
+]
+
+Every ordinary additive scalar word invariant is merely linear in (n(w)) and (u(w)). 
+
+Cohomologically, the (D_w) term is a coboundary and (\rho) generates the one-dimensional nontrivial scalar class. On a cycle,
+
+[
+\rho(w)=D_wx,
+]
+
+so every scalar cocycle is already a multiple of (D_w). There is no independent scalar concatenation-compatible obstruction.
+
+Together with XRS-R4’s rigidity of additive semimodule transport, this closes a broad class of “simple cross-row invariant” proposals. 
+
+A future cross-row invariant must therefore escape at least one of:
+
+[
+\boxed{
+\text{scalar}
+,\quad
+\text{additive}
+,\quad
+\text{homomorphic}
+,\quad
+\text{concatenation-cocyclic}
+,\quad
+\text{global semimodule transport}.}
+]
+
+It must be nonlinear, noncommutative, order-sensitive, Archimedean, or genuinely multi-row.
+
+---
+
+## 7. Farey seam matching is Archimedean, not shared torsion
+
+For the Farey parent decomposition, the parent determinants and child determinant are pairwise coprime by the (r_{12}=1) result. Yet the child closure can be written as equality of the two exact lifted seam residues
+
+[
+\mu_{\mathrm{up}}(L)
+====================
+
+# \mu_{\mathrm{low}}(L)
+
+\operatorname{fdef}(L).
+]
+
+The associated (2\times2) seam matrix has determinant (D) and Smith normal form
+
+[
+\operatorname{diag}(1,D).
+]
+
+Thus the two parent equations recombine into the same single child obstruction; they do not create a second modular class. 
+
+This clarifies the only viable use of the Farey interface:
+
+[
+\boxed{
+\text{prove disjointness or strong mismatch between two legal
+Archimedean seam images, not shared-prime incompatibility}.}
+]
+
+The latter is impossible because there is no shared torsion.
+
+---
+
+## 8. Exposure produces a residue coordinate, not a bias toward closure
+
+OAC-R17 shows that a cycle-facing closest-row profile lies extremely high on the loss ladder and is exposed; on the displayed boundary row,
+
+[
+j\ge 43{,}282{,}281{,}768{,}545.
+]
+
+A minimal first crossing then has
+
+[
+S_+(F)=mD+e,
+\qquad
+0\le e<D.
+]
+
+But GES-R6a proves
+
+[
+[3^{-u}\rho(M)]_D
+=================
+
+[4e2^{-n}]_D
+]
+
+and
+
+[
+\boxed{
+e\longmapsto[4e2^{-n}]_D
+\text{ is a permutation of }\mathbb Z/D\mathbb Z.}
+\tag{28}
+]
+
+
+
+Therefore smallness of (e) is purely Archimedean. It supplies no modular preference for the zero class. The exact value (e=0) is distinguished only by legal geometry, not by residue density or continuity.
+
+This gives a clean exposure–permutation barrier:
+
+[
+\boxed{
+\text{first-crossing size control}
+\not\Longrightarrow
+\text{endpoint concentration};
+\qquad
+e=0
+\text{ must be forced geometrically}.}
+]
+
+---
+
+# II. A rigorous “row nontraction” statement
+
+The current theorem stack now supports the following mechanism-class statement.
+
+> **Row-local nontraction principle.**
+> A positive coprime exclusion argument cannot be completed solely from:
+>
+> 1. unlabeled endpoint fiber sizes, collision moments, entropy, or Fourier magnitudes;
+> 2. any fixed or linearly small divisor (M\le z);
+> 3. scalar affine word cocycles;
+> 4. additive homomorphisms between bounded-area neighboring rows;
+> 5. a fixed transported legal core;
+> 6. exposure, small first-crossing defect, or pseudo-orbit drift without a theorem forcing the exact defect (e=0).
+
+The reasons are respectively:
+
+| Mechanism                | Exact obstruction to using it                                                |        |                                |
+| ------------------------ | ---------------------------------------------------------------------------- | ------ | ------------------------------ |
+| Collision/fiber moments  | Translation-invariant; the distinguished target is lost                      |        |                                |
+| Small divisor tests      | Full legal endpoint image is surjective modulo every (M\mid D), (M\le z)     |        |                                |
+| Scalar cocycles          | Every cocycle is in the span of (D_w) and (\rho(w))                          |        |                                |
+| Nearby-row homomorphisms | Image carries fewer than (                                                   | r_{12} | ) bits; Farey maps are trivial |
+| Fixed transported core   | Coverage is (\gcd(D_j,R_\Delta)); fresh uncovered cofactor tends to infinity |        |                                |
+| Small carry defect       | (e) is a bijective coordinate on the full residue group                      |        |                                |
+
+This remains a typed, mechanism-specific theorem package. It does not prove that every row argument is impossible. It identifies what a successful row argument must contain:
+
+[
+\boxed{
+\begin{gathered}
+\text{an anchored full-modulus statement},\
+\text{joint prime-power synchronization or incompatibility},\
+\text{row-scale moving-core complexity},\
+\text{or a nonlinear/order-sensitive actual-orbit or legal-containment theorem}.
+\end{gathered}}
+]
+
+---
+
+# III. The adversarial survivor at the present edge
+
+The worst-case survivor compatible with all established results has the following structure.
+
+It lies on a near-critical continued-fraction or upper-record row, so the least useful Bézout lift has row-scale denominator. Its determinant has a large prime-power factor, or all of its smaller prime-power factors are individually attained but not jointly attained. Its legal core has span at least linear in the row and cannot be represented by a fixed or sublinear transported core. Its full-(D) endpoint map remains nearly injective, although every small divisor projection has many zero witnesses. It is deeply exposed, but every first-crossing filter has nonzero defect. Its Farey parents share no torsion with it, and the seam equality remains a single-(D) matching problem.
+
+This survivor is not bothered by:
+
+* local modular tests;
+* small-prime coverage;
+* collision scarcity;
+* old-factor transport;
+* parent CRT;
+* scalar cocycles;
+* small carry defects;
+* or fixed-core norms.
+
+The only unresolved datum is the global compatibility of all row-scale legal choices with one exponentially large endpoint modulus.
+
+That is a much sharper description of the intractability edge than “the row language looks random.”
+
+---
+
+# IV. Recommended IA-11 revision
+
+Direction 11 currently lists D1–D6 as parallel active debts.  I would revise them as follows.
+
+| Current debt                      | Revised status                                                                                                                                                                                                                                                                 |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **D1 Exact collision formalism**  | **Structurally discharged** by the interval-component identity (1)–(4). New debt: classify minimal signed connected-component circuits and estimate them in exact strata.                                                                                                      |
+| **D2 Stratified endpoint laws**   | **Partially discharged.** Canonical cubes obey the exact modular image and multiplicity laws (6)–(10). Bézout rays obey the exact span/capacity law (17)–(23).                                                                                                                 |
+| **D3 Conditional noncompression** | Split into closed classes: translation-invariant fiber statistics are target-blind; scalar cocycles reduce to (D,\rho); additive semimodule maps are rigid; nearby-row homomorphisms have bounded bandwidth. Leave only anchored, nonlinear, order-sensitive observables open. |
+| **D4 Legal modular near-kernels** | **Discharged for every divisor (M\mid D) with (M\le z)**, including simultaneous CRT products in that range. Open only above the linear modulus scale.                                                                                                                         |
+| **D5 Fresh cofactor**             | **Discharged for fixed transported cores** by (\operatorname{cov}*{D_j}(\Delta)=\gcd(D_j,R*\Delta)). Replace with the moving-core question: can degree-(\Omega(n)) legal cores track fresh cofactors indefinitely?                                                             |
+| **D6 Distinguished target**       | Recast as full-modulus synchronization in the CRT coverage complex, or as an anchored large-span endpoint theorem.                                                                                                                                                             |
+| **D7 Signed/noncoprime**          | Unchanged and separate.                                                                                                                                                                                                                                                        |
+
+## New primary objects
+
+I would add three exact organizing objects.
+
+### 1. The divisor-hit function
+
+[
+Z_{u,z}(M)
+:=
+#{L\in\mathcal L_{u,z}:C_L(\alpha)=0\pmod M},
+\qquad M\mid D.
+]
+
+The theorem above gives explicit nonzero lower bounds for all (M\le z).
+
+### 2. The CRT coverage complex
+
+[
+\mathcal K_{u,z}
+================
+
+\left{
+S:
+Z_{u,z}!\left(\prod_{i\in S}p_i^{e_i}\right)>0
+\right}.
+]
+
+This records joint coverage rather than marginal prime depths.
+
+### 3. The collision-circuit spectrum
+
+For each interval (K\subseteq U), record the minimal support size and exponent span of signed component relations
+
+[
+\sum_{C\in\mathcal C(K,U)}
+\varepsilon_C\omega(C)=0.
+]
+
+This is the nonredundant collision geometry supplied by (4).
+
+## Direction title
+
+A more accurate title would be:
+
+[
+\boxed{\text{Endpoint Coverage, Collision Circuits, and Full-Modulus Synchronization}}
+]
+
+rather than endpoint-image tractability alone.
+
+---
+
+# V. Narrow computations that now have clear theoretical value
+
+No large search is needed.
+
+## 1. Reclassify the existing 51 endpoint collisions
+
+The current small-row census found (51) collision pairs and maximum fiber size two.  For each pair, compute only:
+
+[
+K=I\cap J,\quad
+U=I\cup J,\quad
+c=|\mathcal C(K,U)|,
+]
+
+the component sizes, component endpoint weights, signed circuit length, and exponent span.
+
+This will answer:
+
+* Are any collisions nested/connected?
+* Are all nonnested collisions two-component?
+* Are the components singleton, principal, or large skew pieces?
+* Is there a stable minimum span or component count?
+
+Because only (51) pairs exist, this is a small exact audit rather than a new census.
+
+## 2. Compute the small-row CRT coverage complexes
+
+On the same thirteen rows, factor the small determinants and record
+
+[
+Z_{u,z}(M)
+]
+
+for every divisor (M\mid D), together with the minimal nonfaces of (\mathcal K_{u,z}).
+
+The theorem predicts:
+
+[
+M\le z\Longrightarrow Z_{u,z}(M)>0.
+]
+
+The informative output is not whether full (D) is missed—it is—but whether first failure is:
+
+* a single prime power;
+* a product of two individually covered factors;
+* or a higher-order joint incompatibility.
+
+This directly tests whether the finite rows already exhibit correlation deficits rather than marginal deficits.
+
+## 3. Test sharpness of the Bézout span bound on small rational rays
+
+Use a few fixed rays such as
+
+[
+(a,b)=(2,3),\ (3,5),\ (5,8),
+]
+
+restricted to rows small enough for exact enumeration. Record:
+
+[
+\min{\operatorname{span}(I\triangle J):E(I)=E(J)},
+]
+
+and
+
+[
+\min{\deg C_L:M\mid C_L(\alpha)}
+]
+
+for selected divisors (M).
+
+Compare these with
+
+[
+\frac{\log_2(M(1-\vartheta))}{a+b}.
+]
+
+The purpose is to identify whether the rational-root bound is close to sharp or merely a coarse floor.
+
+## 4. Produce constructive cube near-kernel certificates
+
+Given a canonical cube and (M\le\delta), the proof of (5) is constructive. Maintain the subset-sum image modulo (M) and a predecessor pointer. Complexity is (O(M\delta)).
+
+This can produce exact legal witnesses for
+
+[
+C_L(\alpha)=0\pmod M
+]
+
+without enumerating the cube. These are theorem certificates, not heuristic searches.
+
+## 5. Replace fixed-core resultant searches by one integer (R_\Delta)
+
+For every transported core under consideration, compute once
+
+[
+R_\Delta
+========
+
+2^{(a+b)d}
+C_\Delta!\left(\frac{3^b}{2^{a+b}}\right).
+]
+
+Then use the row recurrence only to evaluate
+
+[
+\gcd(D_j,R_\Delta).
+]
+
+This completely determines old-factor coverage. The sequence is finite-state modulo the fixed integer (R_\Delta), while the uncovered cofactor grows at least as (D_j/R_\Delta).
+
+---
+
+# VI. Recommended immediate theory sequence
+
+1. **Proof-audit and promote the interval-component autocorrelation theorem.**
+   It cleanly discharges D1 and gives a unique classification of the existing collision pairs.
+
+2. **Proof-audit and promote canonical-cube small-divisor saturation, including the multiplicity bound.**
+   This is the strongest exact adversarial near-kernel theorem in the present program and gives a rigorous lower bound on the modulus scale of any exclusion certificate.
+
+3. **Promote the Bézout-ray coverage theorem.**
+   The exact identity
+   [
+   \operatorname{cov}*{D_j}(\Delta)=\gcd(D_j,R*\Delta)
+   ]
+   closes fixed-core D5 and gives the new collision-span and sublinear-degree exclusions.
+
+4. **Rewrite IA-11 around the CRT coverage complex and moving-core synchronization.**
+   Collision moments become a supporting structure rather than the central target.
+
+5. **Run only the 51-collision and small-divisor-complex audits.**
+   Their purpose is to determine the first genuinely nonlocal circuit or minimal nonface, not to accumulate another endpoint census.
+
+The Catalan row should now be treated as a completed exceptional boundary calibration. The best open theoretical interface is the gap between:
+
+[
+\boxed{
+\begin{array}{c}
+\text{automatic and abundant legal coverage at every divisor }M\le z,[1mm]
+\text{versus}[1mm]
+\text{the need for one moving row-scale core to cover the full }D\sim2^n.
+\end{array}}
+]
+
+That is the point at which row analysis ceases to be locally informative and becomes a genuinely global synchronization problem.

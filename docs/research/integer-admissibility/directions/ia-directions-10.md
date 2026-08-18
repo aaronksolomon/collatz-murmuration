@@ -2,9 +2,11 @@
 
 Date: 2026-08-10
 
-Administrative updates: 2026-08-11, 2026-08-12, 2026-08-14
+Administrative updates: 2026-08-11, 2026-08-12, 2026-08-14; frozen
+2026-08-16
 
-Status: active working IA direction; not a proof claim
+Status: frozen 2026-08-16; superseded by
+[`IA Direction 11`](./ia-directions-11.md)
 
 Supersedes:
 [`ia-directions-09.md`](./ia-directions-09.md)
@@ -225,5 +227,8 @@ is frozen and in flight with the
 any further packet revision requires a successor number. Packets 12.2 and
 12.1 remain frozen at their recorded handoff identities.
 
-Direction 10 remains the active IA epoch. AOP Direction 05 is its local
-Route-C/D3 disposition; it does not reprioritize IA-wide Routes A, B, or D.
+Direction 10 was the active IA epoch through 2026-08-16. AOP Direction 05 was
+its local Route-C/D3 disposition; it did not reprioritize IA-wide Routes A,
+B, or D. The accepted successor is
+[`IA Direction 11`](./ia-directions-11.md), whose reset snapshot preserves
+the route disposition without rewriting this epoch.

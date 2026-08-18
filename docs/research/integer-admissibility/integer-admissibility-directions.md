@@ -1,12 +1,21 @@
 # Integer Admissibility — Current Directions
 
-Date: 2026-08-10
+Date: 2026-08-17
 
-Administrative updates: 2026-08-11, 2026-08-12, 2026-08-13
+Administrative updates: through 2026-08-17
 
 Status: stable pointer; not a theorem statement
 
 The active IA strategy is
+[`directions/ia-directions-11.md`](./directions/ia-directions-11.md).
+
+Direction 11 studies endpoint coverage, collision circuits, and full-modulus
+synchronization. Exact pair geometry and all determinant divisors $M\le z$
+are now structurally controlled; the active edge is joint coverage above
+that scale and degree-$\Omega(n)$ moving cores. Its chronological workspace is
+[`endpoint-image-tractability/`](./endpoint-image-tractability/).
+
+The completed post-compression epoch is frozen in
 [`directions/ia-directions-10.md`](./directions/ia-directions-10.md).
 
 The completed final fixed-row space--scale epoch is frozen in
@@ -34,6 +43,8 @@ The accepted sparse-zero-avoidance reset is preserved in
 [`snapshots/ia-sparse-zero-avoidance-program-reconciliation-2026-08-08.md`](./snapshots/ia-sparse-zero-avoidance-program-reconciliation-2026-08-08.md).
 The accepted fixed-row noncompression reset is preserved in
 [`snapshots/ia-fixed-row-noncompression-reconciliation-2026-08-10.md`](./snapshots/ia-fixed-row-noncompression-reconciliation-2026-08-10.md).
+The accepted endpoint-image reset is preserved in
+[`snapshots/ia-endpoint-image-reset-2026-08-16.md`](./snapshots/ia-endpoint-image-reset-2026-08-16.md).
 
 [`State Packet 12`](./state-packets/ia-state-packet-12.md) is the frozen
 task-neutral mathematical baseline through `SZA-R22`, `SSR-R5`, and the
@@ -43,7 +54,8 @@ and transfer-invariance scope repair before the 2026-08-11 theory pass. Its
 the exact frozen identity and use boundary.
 
 [`State Packet 12.3`](./state-packets/ia-state-packet-12.3.md) is the frozen
-task-neutral handoff now in flight for the IA Direction 10 open-theory push.
+pre-Direction-11 task-neutral handoff used for the IA Direction 10 open-theory
+push.
 It selectively retains the exact AOP backbone through `AOP-R43`, the
 Direction 05 mechanism boundary, and the request-neutral IA interfaces. Its
 [`provenance companion`](./state-packets/ia-state-provenance-12.3.md)
@@ -53,11 +65,13 @@ requires a successor number. Packet 12.2 remains frozen at its recorded
 handoff identity, and Packet 12.1 remains the frozen pre-Direction-03
 predecessor.
 
-The current `AOP-R1`--`AOP-R43` layer is governed by the
+The retained `AOP-R1`--`AOP-R43` layer is governed by the
 [`actual-orbit-packing results`](./actual-orbit-packing/actual-orbit-packing-results.md).
-Its current local strategy is
+Its final Direction-10 local strategy is frozen in
 [`AOP Direction 05`](./actual-orbit-packing/directions/AOP-DIR-05.md),
-which refines only Direction 10 Route C and debt `IA-10/D3`.
+which refined Direction 10 Route C and debt `IA-10/D3`. It is not an active
+parallel strategy under Direction 11; its fixed-core/fresh-cofactor interface
+is imported selectively by `IA-11/D5`.
 
 Governing results files and the
 [`theory result index`](../theory-result-index.md) govern mathematical claims.
