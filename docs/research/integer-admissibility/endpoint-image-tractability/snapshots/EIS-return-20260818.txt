@@ -1,0 +1,1379 @@
+# Central conclusion
+
+The compute return does not merely support “few collisions.” It exposes a sharper structure:
+
+[
+\boxed{
+\text{the legal endpoint map is an injective integer code folded modulo }D,
+}
+]
+
+and the two observed flat collisions are not independent anomalies. They arise from one signed (D)-mass exchange, propagated through an exact dyadic–ternary refinement of component geometry.
+
+This substantially limits the value of unanchored collision analysis. The remaining hard problem is not to understand generic endpoint equality. It is to show that one distinguished arithmetic progression is avoided by a highly structured, nearly injective set of legal integer masses.
+
+The state packet already establishes that all principal fixed-row formulations represent one zero fiber and that no current coercive separator reaches it.  Direction 11 made endpoint fibers and collision moments the first structural targets.  The new compute indicates that this should now be narrowed sharply.
+
+The strongest new deductions are below. They are theorem candidates derived from the established definitions and the new exact records; they should be proof-audited before promotion.
+
+---
+
+# 1. The flat endpoint is exactly a positive integer mass coordinate modulo (D)
+
+Let
+
+[
+g=\Phi(p,q)=uz-pu-qz
+]
+
+be a gap cell in the weighted Ferrers model, and recall
+
+[
+s_+(g)=\frac{2^{u+p-q}3^q}{24}.
+]
+
+The weighted-ideal model and its full-(D) neutrality criterion are established in Packet 12.3. 
+
+Because
+
+[
+\alpha^u=2^{-1},
+\qquad
+\alpha^z=2\cdot3^{-1},
+]
+
+we have, modulo every divisor (M\mid D),
+
+[
+\begin{aligned}
+\alpha^g
+&=\alpha^{uz-pu-qz}  \
+&=2^{-z},2^p\left(\frac32\right)^q\
+&=2^{p-q-z}3^q\
+&=24,2^{-n}s_+(g).
+\end{aligned}
+]
+
+Therefore, for any finite gap-cell set (A), define
+
+[
+S_+(A):=\sum_{g\in A}s_+(g).
+]
+
+Then
+
+[
+\boxed{
+\sum_{g\in A}\alpha^g
+\equiv
+24,2^{-n}S_+(A)
+\pmod M.}
+\tag{1}
+]
+
+Put
+
+[
+\kappa_M:=24(\alpha-1)2^{-n}\pmod M.
+]
+
+This is a unit: (M) is coprime to (24), and (\alpha-1) cannot vanish modulo a prime dividing (D), since that would make (\alpha^u=1=2^{-1}).
+
+Consequently,
+
+[
+\boxed{
+E_M(I)=1+\kappa_M S_+(I)\pmod M.}
+\tag{2}
+]
+
+This gives four exact consequences.
+
+## 1.1 The target is one fixed mass residue
+
+Define
+
+[
+\tau_M:=-\kappa_M^{-1}\pmod M.
+]
+
+Then
+
+[
+\boxed{
+E_M(I)=0
+\iff
+S_+(I)\equiv\tau_M\pmod M.}
+\tag{3}
+]
+
+Thus (\operatorname{Hit}_{u,z}(M)) is exactly the number of legal ideal masses in one distinguished arithmetic progression modulo (M).
+
+## 1.2 Endpoint collisions are mass congruences
+
+For any two legal ideals,
+
+[
+\boxed{
+E_M(I)=E_M(J)
+\iff
+S_+(I)\equiv S_+(J)\pmod M.}
+\tag{4}
+]
+
+## 1.3 The Round-2 adversarial score is an integer-mass score
+
+Since multiplication by (\kappa_D) preserves all prime-power depths,
+
+[
+\boxed{
+\gcd!\left(D,E_D(I)-E_D(J)\right)
+=================================
+
+\gcd!\left(D,S_+(I)-S_+(J)\right).}
+\tag{5}
+]
+
+The sampled proper gcds therefore measure divisibility of an ordinary integer mass difference. They are not a separate endpoint phenomenon.
+
+## 1.4 Component circuits are signed mass equations
+
+For a connected skew component (C),
+
+[
+\boxed{
+\omega_M(C)=\kappa_M S_+(C)\pmod M.}
+\tag{6}
+]
+
+Hence every component circuit is exactly
+
+[
+\boxed{
+\sum_C\varepsilon_C S_+(C)=mM
+}
+\tag{7}
+]
+
+for some signed component assignment and integer (m).
+
+This identifies the EIS circuit language with the signed extension of the OAC positive-mass language. The distinction between them is not arithmetic; it is sign and legal containment.
+
+---
+
+# 2. The integer mass is not a compression: it encodes the entire legal word
+
+Let the positions of the (u) one-bits of (w(L)) be
+
+[
+j_t=t+U_t-L_t,
+\qquad
+0\le t<u.
+]
+
+They are strictly increasing, and
+
+[
+\rho(w(L))
+==========
+
+\sum_{t=0}^{u-1}2^{j_t}3^{u-1-t}.
+\tag{8}
+]
+
+Expanding the mechanical loss by cells gives
+
+[
+\begin{aligned}
+\rho_{\mathrm{mech}}-\rho(w(L))
+&=
+\sum_{t=0}^{u-1}
+2^{t+U_t}\left(1-2^{-L_t}\right)3^{u-1-t}\
+&=
+\sum_{t=0}^{u-1}
+\sum_{h=1}^{L_t}
+2^{t+U_t-h}3^{u-1-t}.
+\end{aligned}
+]
+
+Under the Frobenius cell correspondence, each summand is (4s_+(g)). Therefore
+
+[
+\boxed{
+\rho_{\mathrm{mech}}-\rho(w(L))
+===============================
+
+4S_+(I(L)).}
+\tag{9}
+]
+
+The integer (\rho(w)) uniquely determines the one-bit positions. Indeed,
+
+[
+j_0=\nu_2(\rho(w)),
+]
+
+because the first summand in (8) has an odd coefficient after division by (2^{j_0}), whereas all later summands remain even. Subtract that summand and repeat:
+
+[
+j_1
+===
+
+\nu_2!\left(
+\rho(w)-2^{j_0}3^{u-1}
+\right),
+]
+
+and so on.
+
+Thus:
+
+[
+\boxed{
+L\longmapsto S_+(I(L))
+\longmapsto\rho(w(L))
+\longmapsto w(L)
+}
+]
+
+is injective on the fixed row.
+
+This is an important tractability boundary. Passing from a legal ideal to its integer mass does not simplify the legal language; it serializes the complete word into one integer.
+
+It follows that a modular collision always has a nonzero wrap number:
+
+[
+\boxed{
+I\ne J,\quad E_D(I)=E_D(J)
+\Longrightarrow
+S_+(I)-S_+(J)=mD,
+\quad m\in\mathbb Z\setminus{0}.}
+\tag{10}
+]
+
+There are no equal-integer-mass collisions between complete legal ideals. Modular collisions are solely the folding of this injective code across (D)-spaced sheets.
+
+The fixed-row exclusion problem can therefore be written as
+
+[
+\boxed{
+\mathscr S_{u,z}
+\cap
+\left(\tau_D+D\mathbb Z\right)
+==============================
+
+\varnothing,
+\qquad
+\mathscr S_{u,z}:=
+{S_+(I):I\in\mathcal J_{u,z},\ I\ne\varnothing}.}
+\tag{11}
+]
+
+This is a more precise formulation of the hard edge than “endpoint nonattainment”: a highly structured injective integer set must avoid one distinguished lattice coset.
+
+---
+
+# 3. Exact reconstruction of the two flat collisions
+
+I made a small exact reconstruction of the two ((u,z)=(13,8)) collision records. This only enumerates the already displayed (9{,}690)-profile row.
+
+Here
+
+[
+D=502829.
+]
+
+Both collision pairs contain the same three-cell component
+
+[
+C_0={3,11,19},
+]
+
+whose Ferrers coordinates are
+
+[
+(1,11),\ (1,10),\ (1,9),
+]
+
+and whose positive mass is
+
+[
+S_+(C_0)
+========
+
+# 59049+39366+26244
+
+124659.
+
+]
+
+The two large components (C_1,C_2), of sizes (17) and (21), both have
+
+[
+S_+(C_1)=S_+(C_2)=627488.
+]
+
+Therefore
+
+[
+\boxed{
+S_+(C_1)-S_+(C_0)
+=================
+
+# S_+(C_2)-S_+(C_0)
+
+502829=D.}
+\tag{12}
+]
+
+Their common modular component weight (335807) is simply
+
+[
+335807\equiv\kappa_D,124659
+\equiv\kappa_D,627488\pmod D.
+]
+
+The two large components themselves differ by one exact positive refinement:
+
+[
+C_1\setminus C_2={1},
+]
+
+whereas
+
+[
+C_2\setminus C_1={22,30,33,38,46}.
+]
+
+The corresponding masses are
+
+[
+s_+(1)=69984
+]
+
+and
+
+[
+\begin{aligned}
+&s_+(22)=23328,\qquad
+s_+(30)=15552,\qquad
+s_+(33)=13824,\
+&s_+(38)=10368,\qquad
+s_+(46)=6912,
+\end{aligned}
+]
+
+with
+
+[
+\boxed{
+69984
+=====
+
+23328+15552+13824+10368+6912.}
+\tag{13}
+]
+
+Thus the two collision pairs are best understood as:
+
+[
+\boxed{
+\text{one primitive signed }D\text{-wrap relation}
++
+\text{one exact zero-mass refinement}.}
+]
+
+They are not two independent modular mechanisms.
+
+This suggests that raw collision count overstates the number of independent arithmetic circuit types.
+
+---
+
+# 4. There is a universal family of exact component refinements
+
+The refinement in (13) is an instance of a general identity.
+
+Write
+
+[
+s_{p,q}:=\frac{2^{u+p-q}3^q}{24}.
+]
+
+For every cell ((p,q)), every (p\ge2), and every (1\le k\le q-1),
+
+[
+\boxed{
+s_{p,q}
+=======
+
+s_{p,q-k}
++
+\sum_{i=1}^{k}s_{p-1,q-i}.}
+\tag{14}
+]
+
+Indeed, after dividing by (s_{p,q}), the right-hand side becomes
+
+[
+\left(\frac23\right)^k
++
+\sum_{i=1}^{k}\frac{2^{i-1}}{3^i}
+=================================
+
+\left(\frac23\right)^k
++
+1-\left(\frac23\right)^k
+========================
+
+1.
+
+]
+
+All cells on the right remain in the rational-Catalan triangle whenever the cell on the left does, since their (p)- and (q)-coordinates are smaller.
+
+For (k=4),
+
+[
+s_{p,q}
+=======
+
+s_{p,q-4}
++s_{p-1,q-1}
++s_{p-1,q-2}
++s_{p-1,q-3}
++s_{p-1,q-4},
+]
+
+which is exactly the refinement found in the two collision records.
+
+## Consequence
+
+Component cardinality, exponent span, and “smallest-component” status are not stable arithmetic notions. One component can have exactly the same integer mass as a substantially larger connected staircase.
+
+Therefore the Round-2 checks among the smallest (128) components cannot be made theoretically complete by an assumption that small components contain the most important arithmetic circuits. The exact ((13,8)) row already supplies a three-cell component whose first observed aliases have (17) and (21) cells.
+
+A meaningful circuit theory must first quotient out or normalize these exact zero-mass refinements.
+
+A natural new object is a rewriting system generated by (14), oriented from the staircase to the single cell. The immediate questions are:
+
+[
+\begin{aligned}
+&\text{Does rewriting terminate on connected skew components?}\
+&\text{Is it confluent on any useful legal component class?}\
+&\text{Are equal positive masses generated by these local refinements?}\
+&\text{What is the minimal refinement-normal-form complexity of a }D\text{-wrap?}
+\end{aligned}
+]
+
+Even a negative confluence result would clarify precisely why component circuit analysis remains difficult.
+
+---
+
+# 5. Raw pair decomposition is an exact reindexing, not a compression
+
+The verified identity
+
+[
+|\mathcal J_{u,z}|^2
+====================
+
+\sum_{K\subseteq U}
+2^{|\mathcal C(K,U)|}
+\tag{15}
+]
+
+means that the meet–join/component decomposition contains exactly one signed assignment for every ordered legal pair.
+
+Thus the interval-component formalism is structurally informative, but enumeratively it is still the complete quadratic pair domain. It does not reduce its size.
+
+The Round-2 existence of an interval with (261) components gives a concrete stopping boundary:
+
+[
+2^{261}
+]
+
+signed assignments occur over that one interval. Hence:
+
+[
+\boxed{
+\text{bounded component count is false as a row-uniform simplification}.}
+]
+
+The support-(2,3,4) checks establish only the displayed finite negatives. They do not approach the high-support part of the exact pair enumerator, and the refinement identity shows that component size is not a safe ordering of arithmetic difficulty.
+
+A useful replacement for raw support is:
+
+[
+\operatorname{ncsupp}(C)
+:=
+\text{support of a refinement-normal form of }C,
+]
+
+provided such a normal form can be made canonical.
+
+---
+
+# 6. The collision null model must change
+
+Direction 11 used the independent-map expectation
+
+[
+\operatorname{Col}_2^{\mathrm{null}}
+====================================
+
+N+\frac{N(N-1)}D
+]
+
+only as a calibration, not as a theorem.  The exact return now strongly rejects it for the flat endpoint map.
+
+Using
+
+[
+N_{u,z}=\frac1n\binom nu
+]
+
+over the displayed (22) rows with (n\le23), a small calculation gives
+
+[
+\sum_{\text{rows}}
+\frac{\binom{N_{u,z}}2}{D}
+==========================
+
+985.06959\ldots
+]
+
+expected unordered off-diagonal collisions under independent labeling.
+
+Observed:
+
+[
+2.
+]
+
+Equivalently, the expected number of distinct endpoint classes under the independent-map model is approximately
+
+[
+215263.44,
+]
+
+whereas the observed number is
+
+[
+216243
+]
+
+out of (216245) profiles.
+
+So the flat endpoint map is roughly (493) times less collisional than the independent-map expectation on this exact panel.
+
+By contrast,
+
+[
+\sum_{\text{rows}}\frac{N_{u,z}}D
+=================================
+
+1.42039\ldots,
+]
+
+so observing no zero endpoint is not particularly anomalous. Under independent random injections of (N_{u,z}) points into (D) residues, the probability of no zero on all (22) rows is approximately (0.169).
+
+The correct empirical calibration is therefore much closer to a **random injective code** than to a random hash:
+
+[
+\boxed{
+\begin{aligned}
+&\text{pair geometry: strongly nonrandom and nearly injective},\
+&\text{fixed-target miss: entirely compatible with generic sparse coding}.
+\end{aligned}}
+]
+
+This distinction matters. Near-injectivity does not make zero exclusion easier. It means that almost every residue is absent, while nothing yet identifies why zero is among the absent residues.
+
+---
+
+# 7. Collision moments are not invariant under equivalent endpoint gauges
+
+The legacy audit provides a decisive warning: all (51) prior `SSRend` collision pairs disappeared in the canonical flat normalization, even though the zero fiber was unchanged.
+
+Abstractly, suppose two exact presentations satisfy
+
+[
+\chi'(L)=u(L)\chi(L),
+\qquad
+u(L)\in(\mathbb Z/D\mathbb Z)^\times.
+]
+
+Then
+
+[
+\chi'(L)=0\iff\chi(L)=0
+]
+
+and
+
+[
+\gcd(D,\chi'(L))=\gcd(D,\chi(L)),
+]
+
+but nonzero collision fibers can change substantially.
+
+More strongly, the unit group acts transitively on residues having the same gcd with (D). Thus the quotient
+
+[
+(\mathbb Z/D\mathbb Z)\big/
+(\mathbb Z/D\mathbb Z)^\times
+]
+
+is canonically identified with the divisor set
+
+[
+{d:d\mid D},
+]
+
+through
+
+[
+r\longmapsto\gcd(D,r).
+]
+
+If (n_d) profiles have coverage divisor (d), then profile-dependent unit gauges can redistribute those profiles arbitrarily among the
+
+[
+\varphi(D/d)
+]
+
+residues in that unit orbit. They can be collapsed to one label or spread almost evenly, while preserving every zero and prime-power depth.
+
+Therefore:
+
+[
+\boxed{
+\text{coverage data are intrinsic under unit gauges; ordinary collision
+moments are not}.}
+]
+
+This does not invalidate the canonical flat pair decomposition. It means that its nonzero collision count cannot by itself become a theorem about the common zero fiber. Any zero-specific use must introduce an anchor or prime-power coverage statement.
+
+---
+
+# 8. The exact collisions sharpen the arithmetic-to-containment firewall
+
+A component collision gives a signed equation
+
+[
+S_+(C_+)-S_+(C_-)=mD.
+\tag{16}
+]
+
+OAC descent requires something much stronger:
+
+[
+F\subsetneq I,\qquad
+F\text{ an upper filter},\qquad
+S_+(F)=rD.
+\tag{17}
+]
+
+Packet 12.3 explicitly records that arithmetic equality does not force a legal contained filter.  On the cycle-facing first-crossing branch, an exact neutral descent must moreover use a higher skip
+
+[
+m\ge2,
+\qquad
+m\not\equiv1\pmod8.
+]
+
+
+
+The two exact flat collisions realize the smallest possible signed wrap:
+
+[
+m=1.
+]
+
+Thus they populate exactly the side of the problem that cannot produce OAC descent:
+
+[
+\boxed{
+\text{signed one-}D\text{ exchange exists}
+\quad\text{but}\quad
+\text{one-sided cycle-facing one-}D\text{ deletion is unavailable}.}
+]
+
+This strengthens, rather than weakens, the containment barrier.
+
+The only plausible bridge from EIS collisions back to OAC is now a **rectification theorem**:
+
+> Given a signed (D)-mass circuit between incomparable connected components, either exclude its legal realization or transform it, through exact mass refinements and legal closure operations, into a one-sided neutral upper filter satisfying the OAC skip restrictions.
+
+Nothing in the current pair geometry provides such a rectification.
+
+---
+
+# 9. CRT coverage is now the genuinely intrinsic hard edge
+
+For the full prime-power factorization
+
+[
+D=\prod_{i=1}^r q_i,
+\qquad
+q_i=p_i^{e_i},
+]
+
+define
+
+[
+Z_i
+:=
+{I\in\mathcal J_{u,z}:E_{q_i}(I)=0}
+===================================
+
+{I:S_+(I)\equiv\tau_{q_i}\pmod{q_i}}.
+]
+
+Then
+
+[
+\operatorname{CovCx}_{u,z}
+==========================
+
+\left{
+S\subseteq{1,\ldots,r}:
+\bigcap_{i\in S}Z_i\ne\varnothing
+\right}.
+]
+
+Thus (\operatorname{CovCx}_{u,z}) is exactly the nerve of the local target fibers.
+
+Define its CRT Helly dimension by
+
+[
+h_{\mathrm{CRT}}(u,z)
+:=
+\max{|S|:S\text{ is a minimal nonface}}.
+\tag{18}
+]
+
+The exact panel gives:
+
+[
+h_{\mathrm{CRT}}=1
+\quad\text{on }11\text{ rows},
+]
+
+and
+
+[
+h_{\mathrm{CRT}}=2
+\quad\text{on }2\text{ rows}.
+]
+
+No minimal nonface of order at least three appeared.
+
+This creates a sharp theoretical fork.
+
+## Path A: bounded CRT Helly number
+
+If one could prove
+
+[
+h_{\mathrm{CRT}}(u,z)\le h
+]
+
+for an absolute or slowly growing (h), every full-(D) exclusion would have a bounded-factor witness. Full synchronization failure would reduce to a low-order incompatibility among prime-power target fibers.
+
+That would be a major row-tractability theorem.
+
+## Path B: unbounded minimal nonfaces
+
+If one can construct rows with minimal nonfaces of arbitrarily large cardinality, then every bounded-order prime-factor analysis is intrinsically incomplete. This would be a rigorous intractability result for a large class of row-based CRT methods.
+
+Either outcome is useful.
+
+## The two correlational examples are not yet evidence of special anticorrelation
+
+For ((u,z)=(8,7)),
+
+[
+N=429,\qquad
+|Z_{73}|=10,\qquad
+|Z_{359}|=1.
+]
+
+If the two local hit sets were random subsets of these sizes, their expected intersection would be
+
+[
+\frac{10\cdot1}{429}=0.02331\ldots,
+]
+
+and the probability of no intersection would be approximately
+
+[
+0.97669.
+]
+
+For ((u,z)=(9,8)),
+
+[
+N=1430,\qquad
+|Z_{29}|=47,\qquad
+|Z_{167}|=11,
+]
+
+giving expected intersection
+
+[
+\frac{47\cdot11}{1430}=0.36154\ldots
+]
+
+and empty-intersection probability approximately
+
+[
+0.69148.
+]
+
+Thus the two correlational nonfaces establish the logical phenomenon of joint failure, but they do not yet indicate a stable negative-correlation law. They are fully compatible with generic sparse intersection.
+
+---
+
+# 10. The quantitative entropy threshold for any analytic re-entry
+
+Near the critical slope,
+
+[
+N_{u,z}
+=======
+
+# 2^{H_2(1/\log_2 3)n+o(n)}
+
+2^{0.949955527\ldots n+o(n)},
+]
+
+while
+
+[
+D=2^{n-o(n)}.
+]
+
+Hence
+
+[
+\frac ND
+========
+
+2^{-c_*n+o(n)},
+\qquad
+c_*=0.0500444728\ldots.
+]
+
+This sparse-support margin is established in Packet 12.3. 
+
+Suppose a target-specific analytic method proves
+
+[
+\operatorname{Hit}_{u,z}(D)
+\le
+2^{\eta n+o(n)}\frac ND.
+\tag{19}
+]
+
+It would exclude zero eventually precisely when
+
+[
+\boxed{\eta<c_*.}
+\tag{20}
+]
+
+This is the correct loss budget.
+
+The complete canonical-cube cover has exponential mean overlap
+
+[
+2^{\kappa_{\mathrm{cube}}n+o(n)},
+\qquad
+\kappa_{\mathrm{cube}}=0.2512270195\ldots,
+]
+
+which is over five times the available exponent (c_*).  Therefore even an otherwise ideal local-cube estimate aggregated absolutely through the complete cover loses by
+
+[
+\kappa_{\mathrm{cube}}-c_*
+==========================
+
+0.2011825467\ldots
+]
+
+in the exponent.
+
+This sharpens the existing cube-overlap boundary:
+
+[
+\boxed{
+\text{a successful selected-cube or signed-resolution method must reduce
+its effective globalization loss below }0.0500445n.}
+]
+
+Merely reducing the current (0.251227n) overlap is not enough.
+
+There is also a Boolean-dimension ceiling. A canonical cube has dimension at most
+
+[
+z-1
+===
+
+# \left(1-\frac1{\log_2 3}\right)n+o(n)
+
+0.369070246\ldots n+o(n).
+]
+
+Thus even a maximally expanding cube contains only
+
+[
+2^{0.36907n}
+]
+
+vertices, while the full legal language has approximately
+
+[
+2^{0.94996n}
+]
+
+profiles. A single cube misses about
+
+[
+0.580885n
+]
+
+bits of legal-language entropy.
+
+Canonical-cube near-kernels can therefore illuminate low- and intermediate-scale prime factors, but cannot by themselves model full-(D) synchronization.
+
+---
+
+# 11. A target-anchored circuit replaces target-blind collision analysis
+
+There is a particularly useful zero-specific polynomial identity.
+
+Let
+
+[
+S_I(Y):=\sum_{g\in I}Y^g.
+]
+
+Since
+
+[
+\alpha^n=\frac13,
+\qquad
+\alpha^z=\frac23,
+]
+
+the equation
+
+[
+E_D(I)=1+(\alpha-1)S_I(\alpha)=0
+]
+
+is equivalent to
+
+[
+\alpha^nS_I(\alpha)
+===================
+
+1+\alpha+\cdots+\alpha^{z-1}.
+]
+
+Therefore define
+
+[
+\boxed{
+A_I(Y)
+:=
+Y^nS_I(Y)
+---------
+
+\sum_{j=0}^{z-1}Y^j.}
+\tag{21}
+]
+
+Then
+
+[
+\boxed{
+E_D(I)=0
+\iff
+A_I(\alpha)=0\pmod D.}
+\tag{22}
+]
+
+This is the target-anchored version of the illegal interval kernel from TB-R4. TB-R4 supplies a length-(z) interval polynomial that vanishes at the modular evaluation point but cannot itself be a legal semimodule gap ideal. 
+
+The polynomial (A_I) has unusually rigid structure:
+
+[
+\begin{array}{ll}
+\text{coefficients }-1:&0,\ldots,z-1,\
+\text{coefficients }0:&z,\ldots,n-1,\
+\text{coefficients }+1:&n+I.
+\end{array}
+]
+
+Thus every hypothetical zero produces:
+
+[
+\boxed{
+\text{one dense negative block}
++
+\text{an }u\text{-term zero corridor}
++
+\text{one shifted legal positive support}.}
+]
+
+It has exactly one coefficient sign change.
+
+## Uniform real-sign separation on a Bézout ray
+
+Suppose
+
+[
+au-bz=1,
+\qquad
+\beta_3<a/b<1,
+]
+
+and put
+
+[
+y:=\frac{3^b}{2^{a+b}},
+\qquad
+\Lambda:=\frac{2^n}{3^u}>1.
+]
+
+Then
+
+[
+y^u=\frac1{2\Lambda^b},
+\qquad
+y^z=\frac2{3\Lambda^a},
+\qquad
+y^n=\frac1{3\Lambda^{a+b}}.
+]
+
+Hence
+
+[
+y^z+y^n
+=======
+
+\frac2{3\Lambda^a}
++
+\frac1{3\Lambda^{a+b}}
+<1.
+]
+
+For every finite (I),
+
+[
+y^nS_I(y)
+\le\frac{y^n}{1-y},
+]
+
+so
+
+[
+\boxed{
+A_I(y)
+\le
+\frac{y^n+y^z-1}{1-y}
+<0.}
+\tag{23}
+]
+
+Thus the rational Bézout representative lies strictly to the left of the unique positive real root of every anchored legal polynomial (A_I).
+
+Under modular closure, clearing denominators in (-A_I(y)) therefore produces a strictly positive, nonzero integer divisible by (D).
+
+This is a legitimate target-specific norm interface. Its present failure point is also clear: on difficult near-critical rows, clearing denominators across the shifted gap support produces an integer far larger than (D). The missing theorem must compress the anchored polynomial while preserving:
+
+1. its one-sign-change structure;
+2. the (u)-long zero corridor;
+3. semimodule legality;
+4. and a total loss exponent below (c_*).
+
+This seems stronger than returning to unanchored resultants.
+
+---
+
+# 12. What the Round-2 proper gcd records actually show
+
+The adversarial search was a discovery search, so its maxima are attained examples, not upper bounds. Nonetheless the selected records have a consistent interpretation in the mass coordinate.
+
+For ((n,u)=(255,152)), a small factor check gives factors including
+
+[
+1783,\quad45697,\quad688097,\quad752319429307393,
+]
+
+and a much larger remaining factor. The retained gcd
+
+[
+688097
+]
+
+captures one (20)-bit prime factor and leaves a (236)-bit cofactor uncovered.
+
+For ((n,u)=(95,59)),
+
+[
+D
+=
+
+197\cdot239\cdot627119\cdot30900599\cdot27930674087.
+]
+
+The retained gcd
+
+[
+627119
+]
+
+again captures one (20)-bit factor and leaves a (76)-bit cofactor.
+
+By contrast,
+
+[
+68593=7\cdot41\cdot239
+]
+
+in the uniform-control record shows that simultaneous capture of several small factors can occur without adversarial optimization.
+
+Thus the sample does not support a rule such as “mass differences cover at most one prime power.” It supports only the weaker heuristic:
+
+[
+\boxed{
+\text{isolated proper-factor agreement is accessible; stacking enough
+independent factor obligations remains difficult.}}
+]
+
+The normalized agreement codimension
+
+[
+\operatorname{codim}*D(I,J)
+:=
+\log_2\frac{D}{\gcd(D,S*+(I)-S_+(J))}
+\tag{24}
+]
+
+is a better scale statistic than raw gcd bitlength. In the selected cases it remains approximately the full row scale.
+
+The (13)- and (11)-bit maxima at (n=9999,19999) should not be interpreted as asymptotic decay. Factor availability, local-search geometry, and the small retained budgets at the largest bands prevent that conclusion.
+
+---
+
+# 13. Revised tractability statement
+
+The present theory and compute now support the following mechanism-specific conclusion.
+
+> **Endpoint-image nontraction principle.**
+> Positive coprime exclusion cannot be obtained solely from:
+>
+> 1. unanchored collision moments in an arbitrary equivalent endpoint gauge;
+> 2. raw meet–join/component enumeration;
+> 3. bounded component count or bounded raw circuit support;
+> 4. component cardinality or exponent span before exact mass refinements are quotiented;
+> 5. individual coverage of small prime-power factors;
+> 6. fixed transported cores;
+> 7. signed (D)-mass exchanges without a legal one-sided rectification theorem.
+
+The hard survivor may have:
+
+[
+\begin{aligned}
+&\text{an essentially injective flat endpoint code},\
+&\text{no low-normal-form full-}D\text{ circuits},\
+&\text{many individually attained prime-power targets},\
+&\text{no bounded-order CRT incompatibility},\
+&\text{a row-scale moving legal core},\
+&\text{and no contained neutral upper filter}.
+\end{aligned}
+]
+
+A successful row-local proof must now produce at least one of:
+
+[
+\boxed{
+\begin{array}{l}
+\text{a target-anchored lacunary norm bound},\
+\text{a CRT Helly or target-sieve theorem},\
+\text{a signed-to-positive rectification theorem},\
+\text{or a moving-core complexity theorem at row scale}.
+\end{array}}
+]
+
+This remains narrower than claiming that every conceivable row argument is impossible.
+
+---
+
+# 14. Recommended revision of IA Direction 11
+
+Direction 11 currently treats D1–D5 as parallel inputs to a later distinguished-target re-entry.  The new return supports a more decisive reorganization.
+
+| Debt                              | Recommended status                                                                                                                                                                                       |
+| --------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **D1 Exact collision formalism**  | **Formally discharged, strategically demoted.** The interval identity is correct, but it exactly reindexes (N^2) pairs. Replace raw circuits by refinement-normal-form signed mass circuits.             |
+| **D2 Stratified endpoint laws**   | Replace height/size-first strata by the intrinsic coordinates ((S_+,m,\operatorname{cov}_D)), CRT face type, and refinement-normal-form complexity.                                                      |
+| **D3 Conditional noncompression** | Promote the unit-gauge theorem: the intrinsic quotient is coverage by divisors of (D); nonzero collision fibers are gauge-dependent. Also record that (S_+) is an injective encoding, not a compression. |
+| **D4 Legal modular near-kernels** | Split into **marginal coverage** and **joint synchronization**. The former is automatic at small divisors; the latter is the real problem.                                                               |
+| **D5 Fresh cofactor**             | Fixed-core version remains discharged. Replace by moving-core absorption with complexity growing at least linearly in the row.                                                                           |
+| **D6 Distinguished target**       | Reactivate through the anchored polynomial (A_I) and the mass-target progression, not through unanchored collision moments.                                                                              |
+| **New P0: CRT Helly/sieve**       | Determine whether minimal nonfaces have bounded size, or construct unbounded minimal nonfaces. Develop a target-specific large-sieve bound with loss exponent (<c_*).                                    |
+| **New P0: circuit rectification** | Determine whether a signed (mD) component circuit can ever be converted into a legal one-sided neutral filter satisfying OAC skip restrictions.                                                          |
+| **New P1: refinement quotient**   | Classify exact positive mass refinements generated by (14), and define a stable normal-form circuit complexity.                                                                                          |
+
+A more accurate epoch title would now be:
+
+[
+\boxed{
+\text{Target-Anchored Mass Coding and CRT Synchronization}.}
+]
+
+---
+
+# 15. Best next theoretical sequence
+
+## 1. Promote the mass-coordinate theorem
+
+Proof-audit equations (1)–(10), including
+
+[
+E_M(I)=1+\kappa_M S_+(I),
+\qquad
+\rho_{\mathrm{mech}}-\rho(L)=4S_+(I),
+]
+
+and the 2-adic injectivity of (S_+).
+
+This unifies EIS, OAC, and the flat-core coordinate in one exact scalar language without pretending that the scalar is a compression.
+
+## 2. Promote the universal refinement identity
+
+Record (14), reconstruct the ((13,8)) collision square, and classify the two observed collisions as one primitive (m=1) wrap modulo one exact refinement.
+
+This prevents raw component size and support from being overinterpreted.
+
+## 3. Define the refinement-reduced circuit object
+
+A suitable object is
+
+[
+\operatorname{Circ}^{\mathrm{red}}_{u,z}(m)
+===========================================
+
+\left{
+\text{legal signed component configurations of mass }mD
+\right}
+/\left{
+\text{exact mass refinements}
+\right}.
+]
+
+Study first:
+
+[
+m=0,\quad m=1,\quad
+m\ge2,\ m\not\equiv1\pmod8.
+]
+
+The last class is the only one aligned with cycle-facing OAC descent.
+
+## 4. Develop the CRT Helly alternative
+
+Prove either:
+
+[
+h_{\mathrm{CRT}}(u,z)\le h
+]
+
+on an infinite row class, or construct a sequence with
+
+[
+h_{\mathrm{CRT}}(u_j,z_j)\to\infty.
+]
+
+Both outcomes materially settle a tractability question.
+
+## 5. Develop the anchored polynomial rather than another generic norm
+
+Use
+
+[
+A_I(Y)
+======
+
+Y^nS_I(Y)-\frac{1-Y^z}{1-Y}
+]
+
+and its one-sign-change, zero-corridor, and real-separation properties. The target is a compressed norm or resultant whose overhead exponent is below
+
+[
+c_*=0.0500444728\ldots.
+]
+
+## 6. Close bounded normal-form circuits on fixed rays
+
+For a bounded-support moving polynomial
+
+[
+P_j(Y)
+======
+
+\sum_{\ell=1}^{s}
+\varepsilon_\ell Y^{a_\ell j+b_\ell},
+]
+
+evaluation along a fixed Bézout ray produces a fixed-order exponential recurrence. A useful theorem target is:
+
+> Infinite full-(D_j) divisibility of a bounded-normal-form circuit forces it into the exact transfer/refinement ideal.
+
+This would imply that every surviving collision or target kernel must have unbounded normal-form support and genuinely row-scale geometry.
+
+---
+
+# 16. Small computations that remain useful
+
+Only narrow audits are warranted.
+
+First, augment the existing (n\le23) records with
+
+[
+S_+(I),\qquad
+\tau_D,\qquad
+\frac{S_+(I)-S_+(J)}D,
+]
+
+and refinement-normal-form data. The modular component weight should no longer be the primary stored value.
+
+Second, on the thirteen exact CRT rows, test whether each local target set (Z_i) is:
+
+[
+\text{a sublattice},\quad
+\text{order-convex},\quad
+\text{chain-convex},\quad
+\text{or closed under any canonical meet/join operation}.
+]
+
+A quick failure would prevent unjustified Helly expectations. A surviving closure property would be highly significant.
+
+Third, classify all exact mass refinements among connected components on the ((13,8)) row and determine whether the two large aliases are generated uniquely by the staircase rule (14).
+
+Fourth, for a few small factorable rows, record minimal nonfaces together with the normalized expected intersection
+
+[
+\lambda_S
+:=
+\frac{\prod_{i\in S}|Z_i|}
+{N^{|S|-1}}.
+]
+
+This separates genuine arithmetic anticorrelation from generic sparse emptiness.
+
+The broad adversarial pair search should now be paused. Its primary observable is target-blind, its component cap has no safe completeness interpretation, and the exact return has already identified the correct theoretical objects.
