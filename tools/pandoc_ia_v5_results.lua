@@ -16,6 +16,19 @@ local function latex_escape(text)
   return (text:gsub("[\\{}#$%%&_~^]", replacements))
 end
 
+local function latex_title(text)
+  local references = {}
+  local protected = text:gsub("\\ref{([%w:._%-]+)}", function(label)
+    references[#references + 1] = "\\ref{" .. label .. "}"
+    return "@@RESULTREF" .. #references .. "@@"
+  end)
+  protected = latex_escape(protected)
+  for index, reference in ipairs(references) do
+    protected = protected:gsub("@@RESULTREF" .. index .. "@@", reference, 1)
+  end
+  return protected
+end
+
 function Div(element)
   local is_main = element.classes:includes("mainresult")
   local is_body = element.classes:includes("bodyresult")
@@ -39,7 +52,7 @@ function Div(element)
   output:insert(pandoc.RawBlock(
     "latex",
     "\\resultheading{" .. latex_escape(result_type) .. "}{" ..
-      latex_escape(title) .. "}{" .. label .. "}"
+      latex_title(title) .. "}{" .. label .. "}"
   ))
   output:extend(element.content)
   output:insert(pandoc.RawBlock("latex", "\\end{" .. environment .. "}"))

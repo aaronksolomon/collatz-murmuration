@@ -33,6 +33,18 @@ SOURCES = (
     SourcePart("appendix-a-draft.md", "## Appendix A. Explicit logarithmic estimates"),
 )
 
+CANONICAL_HEADINGS = (
+    "# Polynomial Boundary Coordinates for Collatz Cycles",
+    "## 1. Introduction",
+    "## 2. Canonical rooting and bridge reconstruction",
+    "## 3. Residue order and boundary compression",
+    "## 4. Exact factorization and orbit recovery",
+    "## 5. Boundary gaps and plateau complexity",
+    "## 6. Mechanical and singleton bridge exclusions",
+    "## 7. Discussion and outlook",
+    "## Appendix A. Explicit logarithmic estimates",
+)
+
 
 def manuscript_part(source: SourcePart) -> str:
     """Extract manuscript text beginning at the selected heading."""
@@ -61,7 +73,7 @@ def check_canonical() -> None:
     if not CANONICAL.exists():
         raise SystemExit(f"missing canonical manuscript: {CANONICAL}")
     text = CANONICAL.read_text(encoding="utf-8")
-    headings = [source.start_heading for source in SOURCES]
+    headings = list(CANONICAL_HEADINGS)
     missing = [heading for heading in headings if heading not in text]
     if missing:
         raise SystemExit(f"canonical manuscript is missing headings: {missing}")

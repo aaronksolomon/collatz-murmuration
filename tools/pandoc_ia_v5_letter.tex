@@ -1,0 +1,92 @@
+% US-Letter publication layout for the redesigned v5 manuscript.
+\usepackage[letterpaper,left=1.1in,right=1.1in,top=0.88in,bottom=0.92in,includefoot]{geometry}
+\usepackage{amsthm}
+\usepackage{needspace}
+\usepackage{microtype}
+\usepackage{caption}
+\usepackage{changepage}
+\usepackage{enumitem}
+% TeX Gyre Termes gives the manuscript a compact, conventional journal face.
+% Explicit TeX Live filenames keep the build portable and ensure that bold and
+% italic faces are selected without depending on the host font cache.
+\setmainfont{texgyretermes-regular.otf}[
+  BoldFont=texgyretermes-bold.otf,
+  ItalicFont=texgyretermes-italic.otf,
+  BoldItalicFont=texgyretermes-bolditalic.otf
+]
+\setmathfont{texgyretermes-math.otf}
+\setmathfont{texgyretermes-math.otf}[version=bold,FakeBold=1.35]
+
+\captionsetup[figure]{font=small,labelfont=bf,textfont=it,skip=5pt}
+\definecolor{IAVLinkBlue}{HTML}{1F4E79}
+\AtBeginDocument{%
+  \hypersetup{%
+    linkcolor=black,
+    citecolor=IAVLinkBlue,
+    urlcolor=IAVLinkBlue,
+    pdfborder={0 0 0}%
+  }%
+}
+
+\makeatletter
+\renewcommand{\maketitle}{%
+  \begin{center}
+    {\LARGE\bfseries \@title\par}
+    \vspace{0.8em}
+    {\large \@author\par}
+    \ifx\@date\@empty\else
+      \vspace{0.45em}{\small \@date\par}
+    \fi
+  \end{center}
+  \@thanks
+  \vspace{0.5em}
+}
+\makeatother
+
+\newenvironment{abstractblock}{%
+  \begin{adjustwidth}{0.34in}{0.34in}
+  \begin{center}\small\itshape Abstract\end{center}
+  \vspace{-0.45em}\small
+}{%
+  \end{adjustwidth}
+  \vspace{0.7em}
+}
+
+% Theorem, proposition, lemma, and corollary share one counter per section.
+\newcounter{result}[section]
+\renewcommand{\theresult}{\thesection.\arabic{result}}
+
+\newcommand{\resultheading}[3]{%
+  \par\addvspace{0.65\baselineskip}%
+  \refstepcounter{result}\label{#3}%
+  \noindent\textbf{#1~\theresult%
+    \if\relax\detokenize{#2}\relax.\else\ (#2).\fi}%
+  \enspace\ignorespaces
+}
+
+% The two main introductory statements retain restrained rules and an inset.
+\newenvironment{mainresult}{%
+  \par\addvspace{0.85\baselineskip}%
+  \Needspace{5\baselineskip}%
+  \hrule\vspace{0.5\baselineskip}%
+  \begin{list}{}{\setlength{\leftmargin}{0.85em}\setlength{\rightmargin}{0.85em}}%
+  \item[]\itshape
+}{%
+  \end{list}%
+  \vspace{0.3\baselineskip}\hrule%
+  \par\addvspace{0.8\baselineskip}%
+}
+
+% Body results use conventional unruled typography.
+\newenvironment{bodyresult}{%
+  \par\addvspace{0.6\baselineskip}%
+  \Needspace{3.5\baselineskip}%
+  \itshape
+}{%
+  \par\addvspace{0.45\baselineskip}%
+}
+
+\setlist{nosep}
+\setlength{\emergencystretch}{2em}
+\widowpenalty=7000
+\clubpenalty=7000

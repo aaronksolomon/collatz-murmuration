@@ -71,6 +71,10 @@ def validate_source(source: str, bibliography: str) -> None:
     if missing_labels:
         raise ValueError(f"unresolved source references: {missing_labels}")
 
+    unused_equation_labels = sorted(set(equation_labels) - set(references))
+    if unused_equation_labels:
+        raise ValueError(f"unused equation labels: {unused_equation_labels}")
+
 
 def result_label(result_type: str, title: str, printed: str) -> str:
     """Construct the stable label used by generated result cross-references."""
