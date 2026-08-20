@@ -2,8 +2,10 @@
 
 Date: 2026-08-16
 
-Status: active working IA direction; verified strategy update explicitly
-adopted 2026-08-17; not a proof claim
+Administrative updates: through 2026-08-17; frozen 2026-08-18
+
+Status: frozen 2026-08-18; superseded by
+[`IA Direction 12`](./ia-directions-12.md); not a proof claim
 
 Supersedes:
 [`ia-directions-10.md`](./ia-directions-10.md)
