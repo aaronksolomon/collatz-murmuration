@@ -67,7 +67,7 @@ T_1(x)=\frac{3x+1}{2}.
 | $M_{u,z}$ | Mechanical trough numerator $\rho_{\min}(w_A)=Dm_A$. |
 | $\omega_t$ | Mechanical weight $2^{t+\lfloor tz/u\rfloor}3^{u-1-t}$. |
 | $\Delta_{\mathrm{AB}}^{\mathrm{root}}$ | Canonical rooted loss $M_{u,z}-F_r$. |
-| $\boldsymbol\gamma=(\gamma_t)_t$ | Odd-step zero-gap word; older results and work ledgers may use $g=(g_t)_t$. The scalar $\gamma$ used in Knight arithmetic is a different, locally defined object. |
+| $\mathbf g=(g_t)_t$ | Temporal zero-gap word; older results and work ledgers may use $\boldsymbol\gamma=(\gamma_t)_t$. The scalar $\gamma$ used in Knight arithmetic is a different, locally defined object. |
 | $\mathfrak g_j$ | Mechanical support gap $q_{j+1}-q_j$ in ABC Layer 1/2; older Layer 1/2 results and work ledgers may use $g_j$. |
 | $h_A^0(s)$ | Centered Layer 2 baseline height $x_s^0-m_A^0$; older Layer 2 results and work ledgers may use $g_s^0$. |
 | $h_A^{\mathrm{cmp}}(t)$ | Parent-anchor comparison height $x_t-(1+\epsilon)m_A$; older Layer 1/2 results and work ledgers may use $h_t$. |
@@ -77,6 +77,8 @@ T_1(x)=\frac{3x+1}{2}.
 | $\mathcal M_p$ | Selector harmful-middle interval; older selector-phase notes and reports may use $H_p$. |
 | $\operatorname{Hit}_{u,z}(M)$ | Number of legal flat-core endpoints equal to zero modulo a divisor $M\mid D$. |
 | $\operatorname{CovCx}_{u,z}$ | Downward-closed complex of jointly attained full prime-power factors of $D$. |
+| $W_{+,\mathrm{prim}}(\xi)$ | Primitive dyadic--ternary integer mass of a finite signed Frobenius-cell configuration after extracting its minimum powers of $2$ and $3$. |
+| $N_{\rho,M}^{\mathrm{root}}(r)$ | Number of rooted length-$n$, weight-$u$ words with $\rho(w)\equiv r\pmod M$. |
 
 Symbols local to one theorem are defined in that theorem. The maintained
 repository glossary is the
@@ -4386,6 +4388,783 @@ Source:
   is downward closed and contains every face whose prime-power product is at
   most $z$. Its complete face exists exactly when a legal full-$D$ endpoint
   zero exists. No nonface above the linear skeleton is proved.
+
+- **Positive-mass endpoint coordinate and injective lift (`EIS-R6`).** —
+  *Proved on positive coprime rows with $0<z<u$ and $D>1$.* For every
+  $M>1$ dividing $D$,
+
+  ```math
+  E_M(I)=1+\kappa_MS_+(I),
+  \qquad
+  E_M(I)=0\iff
+  S_+(I)\equiv\operatorname{Tgt}_{S_+}(M)\pmod M,
+  ```
+
+  where $\kappa_M$ is a unit and
+  $\operatorname{Tgt}_{S_+}(M)=-\kappa_M^{-1}$. Endpoint
+  collisions, gcd depths, and signed component circuits are exactly ordinary
+  positive-integer mass congruences. Moreover
+
+  ```math
+  \rho_{\mathrm{mech}}-\rho(w(L))=4S_+(I(L)),
+  ```
+
+  and repeated $2$-adic valuation recovers every one-bit position from
+  $\rho$. Thus $S_+$ is injective on a fixed row, and every nontrivial
+  endpoint collision is a unique nonzero $D$-wrap of integer masses.
+
+- **Universal dyadic--ternary mass refinement (`EIS-R7`).** — *Proved on
+  every coprime positive Ferrers triangle in the displayed cell domain.* If
+  $(a,b)$ is a cell, $a\ge2$, and $1\le k\le b-1$, then
+
+  ```math
+  s_{a,b}=s_{a,b-k}+\sum_{i=1}^ks_{a-1,b-i}.
+  ```
+
+  Every right-hand cell stays in the triangle and the right-hand support is
+  connected. Consequently component cardinality and raw support are not
+  invariants of positive mass. The theorem does not claim legal realization
+  of every alias or completeness/confluence of the refinement moves.
+
+- **Unit-gauge orbit theorem (`EIS-R8`).** — *Proved for every map into
+  $\mathbb Z/D\mathbb Z$.* Profile-dependent multiplication by units
+  preserves exactly zero membership and $\gcd(D,\chi)$. The unit orbits are
+
+  ```math
+  \{r:\gcd(D,r)=d\},\qquad d\mid D,
+  ```
+
+  with size $\varphi(D/d)$. Coverage-divisor data are therefore intrinsic,
+  while nonzero collision fibers and their moments can be changed by an
+  equivalent unit gauge.
+
+- **Target-anchored legal polynomial and ray separation (`EIS-R9`).** —
+  *Proved on positive coprime rows; the ray statements use the fixed positive
+  Bezout-ray hypotheses of `XRS-R18`.* For nonempty legal $I$,
+
+  ```math
+  A_I(Y):=Y^n\sum_{g\in I}Y^g-\sum_{j=0}^{z-1}Y^j,
+  \qquad
+  E_D(I)=0\iff A_I(\alpha)=0\pmod D.
+  ```
+
+  Its coefficients have one dense negative block, an $u$-term zero
+  corridor, and shifted positive legal support, so it has one positive real
+  root. On a fixed ray, $y=3^b/2^{a+b}$ satisfies $A_I(y)<0$. If closure
+  holds, the explicit cleared value
+  $-2^{(a+b)\deg A_I}A_I(y)$ is a strictly positive multiple of $D$.
+  No row-scale upper bound for that integer is proved.
+
+- **Target-specific entropy-loss threshold (`EIS-R10`).** — *Proved along
+  positive coprime near-critical families with $D=2^{n-o(n)}$.* With
+  $c_*=1-H_2(1/\log_2 3)=0.0500444728116696\ldots$, any estimate
+
+  ```math
+  \operatorname{Hit}_{u,z}(D)
+  \le2^{\eta n+o(n)}\frac{N_{u,z}}D,
+  \qquad \eta<c_*,
+  ```
+
+  forces eventual zero avoidance. The complete canonical-cube cover exceeds
+  this admissible loss by $0.2011825467\ldots n$ in the exponent, and one
+  maximal cube misses $0.5808852808\ldots n$ bits of legal-language entropy.
+  The threshold is sufficient for the displayed bound, not a universal
+  necessity theorem.
+
+- **Modular-valuation target-fiber identities (`EIS-R11`).** — *Proved for
+  additive valuations on finite ideal lattices; specialized to positive
+  coprime endpoints for every $M\mid D$.* For target ideals $I,J\in Z_M$,
+
+  ```math
+  I\cap J\in Z_M\iff I\cup J\in Z_M,
+  ```
+
+  and the two outcomes occur exactly when both lobe masses
+  $S_+(I\setminus J)$ and $S_+(J\setminus I)$ vanish modulo $M$. For pairwise
+  coprime divisors,
+
+  ```math
+  Z_{\prod_iM_i}=\bigcap_iZ_{M_i}.
+  ```
+
+  Thus separate meet/join target statistics are redundant, and CRT minimal
+  nonfaces are precisely divisibility-minimal missed products. Named
+  subresults are the meet--join/lobe identities (`EIS-R11a`) and CRT
+  intersection identity (`EIS-R11b`).
+
+- **Primitive shape mass and macroscopic neutrality (`EIS-R12`).** — *Proved
+  for finite signed Frobenius-cell configurations on positive coprime rows.*
+  Normalized endpoint-increment signatures are determined by the translated
+  Frobenius shape and $M$. Factoring the minimum dyadic and ternary powers
+  gives a translation-invariant integer $W_{+,\mathrm{prim}}(\xi)$ with
+
+  ```math
+  M\mid S_+(\xi)
+  \iff
+  M\mid W_{+,\mathrm{prim}}(\xi).
+  ```
+
+  Every non-alias neutral configuration obeys
+
+  ```math
+  \log_2M
+  \le
+  \log_2\|\xi\|_1
+  +\operatorname{span}_{a-b}(\xi)
+  +(\log_2 3)\operatorname{span}_b(\xi).
+  ```
+
+  A connected neutral $s$-cell set therefore satisfies
+  $\log_2M\le\log_2s+(1+\log_2 3)(s-1)$. This excludes bounded or
+  sublogarithmic non-alias full-$D$ motifs, not exact integer aliases or
+  row-scale supports. Named subresults are `EIS-R12a`--`EIS-R12d`.
+
+- **Canonical-cube target shattering (`EIS-R13`).** — *Proved on positive
+  coprime rows for every divisor $1<M\le z$ of $D$.* The target fiber contains a
+  Boolean sublattice of dimension at least
+
+  ```math
+  \left\lfloor\frac{z-M}{M}\right\rfloor.
+  ```
+
+  Hence $z\ge2M$ forces order- and chain-convexity failure; $z\ge3M$ forces
+  target Boolean squares; and $z\ge3M-2$ also forces target pairs whose meet
+  and join both miss. Fixed small-modulus target fibers therefore contain
+  both meet/join-closed sublattices and explicit closure failures. Named
+  subresults are target Boolean sublattices (`EIS-R13a`) and forced
+  convexity/meet--join behavior (`EIS-R13b`).
+
+- **Fixed-modulus rooted affine equidistribution (`EIS-R14`).** — *Proved for
+  each fixed $M>1$ coprime to $6$ and weights $u/n$ bounded away from zero
+  and one; the legal consequence assumes $M\mid D$.* If
+  $N_{\rho,M}^{\mathrm{root}}(r)$ counts rooted weight-$u$ words with
+  $\rho(w)\equiv r\pmod M$, then the exact coefficient formula uses the
+  $M$-state permutation matrices of $T_0,T_1$, and
+
+  ```math
+  N_{\rho,M}^{\mathrm{root}}(r)
+  =
+  \frac1M\binom nu
+  +O_M\!\left(\binom nu e^{-c_Mn}\right).
+  ```
+
+  Consequently
+
+  ```math
+  \operatorname{Hit}_{u,z}(M)
+  =
+  \frac{N_{u,z}}M
+  +O_M\!\left(N_{u,z}e^{-c_Mn}\right),
+  \qquad
+  N_{\rho,M}^{\mathrm{root}}(0)
+  =n\operatorname{Hit}_{u,z}(M).
+  ```
+
+  Thus a full-$D$ pointwise or maximum-fiber bound below $n$ would exclude
+  zero. The theorem is not uniform for growing $M$. Named subresults are the
+  exact affine-return formula (`EIS-R14a`), fixed-modulus mixing (`EIS-R14b`),
+  and legal density/zero integrality (`EIS-R14c`).
+
+- **Ambient principal-rectangle mass and prefix restriction (`EIS-R15`).** —
+  *Proved for the ambient principal Frobenius rectangle; the prefix statement
+  assumes it is the removed filter between supplied comparable decoded
+  full-zero rungs.* For
+  $F_{a,b}^{\mathrm{amb}}=\{\Phi(c,d):c\le a,d\le b\}$,
+
+  ```math
+  S_+(F_{a,b}^{\mathrm{amb}})
+  =2^{u-b-2}(2^a-1)(3^b-2^b).
+  ```
+
+  If this equals $mD$, then $\nu_2(m)=u-b-2$; under the decoded-rung
+  hypotheses, the two words have common-prefix length $u-b$. An arbitrary
+  principal filter relative to a legal ideal can be a truncated rectangle
+  and is outside this formula unless the full ambient rectangle is contained.
+
+### 1.2r Root-word zero exclusion
+
+Source:
+[`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+
+- **Adjacent-rotation zero projector (`RWZ-R1`).** — *Proved for every rooted
+  fixed-weight word with $|D|>1$.* If $\operatorname{rot}(w)$ is the one-step
+  left cyclic rotation, then
+
+  ```math
+  \rho(\operatorname{rot}(w))\equiv\rho(w)\pmod D
+  \iff
+  \rho(w)\equiv0\pmod D.
+  ```
+
+  In the coprime positive context, the number of adjacent rotational
+  self-collisions is exactly
+  $N_{\rho,D}^{\mathrm{root}}(0)=n\operatorname{Hit}_{u,z}(D)$. The affine
+  trace and rooted-zero quantization remain the earlier `AOP-R7` and
+  `EIS-R14c` results.
+
+- **Backward-block ternary separation (`RWZ-R2`).** — *Proved for positive
+  integral odd-state orbits; block injectivity additionally assumes least
+  period.* Equal cyclic past zero-gap blocks of length $s$ imply
+
+  ```math
+  3^s\mid x_t-x_{t'}.
+  ```
+
+  Therefore distinct odd states inside an interval of width below $3^s$ have
+  distinct past length-$s$ blocks.
+
+- **Low-height run complexity and coarea floors (`RWZ-R3`).** — *Proved under
+  the common cycle, `XRS-R12`, and `CCA-R9` hypotheses.* If
+  $3^s>(2^{h+1}-1)x_{\min}$, then
+
+  ```math
+  \operatorname{low}_h(L)
+  \le p_{\mathbf g}(s)
+  \le1+s r_{\mathrm{def}}(L),
+  ```
+
+  ```math
+  \operatorname{low}_h(L)
+  \le p_{\mathbf g}(s)
+  \le s+1+s\operatorname{chg}(L).
+  ```
+
+  These give exact integral floors for positive-gap defect rank, temporal
+  changes, rise, support, and coarea.
+
+- **First-surviving-row run and rung floors (`RWZ-R4`).** — *Proved
+  conditional on the imported verified basin and displayed-row hypotheses.*
+  On
+  $(n,u,z)=(217976794617,137528045312,80448749305)$, every hypothetical cycle
+  satisfies
+
+  ```math
+  r_{\mathrm{def}}(L)\ge116678940,
+  \qquad
+  \sigma(L),\operatorname{rise}(L)\ge58339470,
+  ```
+
+  ```math
+  B(L)\ge116678940,
+  \qquad
+  j\ge1352472082896411196,
+  \qquad
+  x_{\min}<3.679237078\times10^{22}.
+  ```
+
+  The numerical specialization is certified by outward-rounded MPFR
+  intervals and exact integer arithmetic.
+
+- **Exact-height defect-rank tradeoff (`RWZ-R5`).** — *Proved under the common
+  cycle, `XRS-R12`, and `CCA-R9` hypotheses.* With
+  $s_\ell=1+\lfloor\log_3(2^\ell x_{\min})\rfloor$,
+
+  ```math
+  u\le H+1+r_{\mathrm{def}}(L)\sum_{\ell=0}^{H}s_\ell.
+  ```
+
+  This excludes simultaneous small bridge height and small positive-gap
+  defect rank, but does not by itself exclude a row.
+
+- **Truncated-filter row mass and edge divisors (`RWZ-R6`).** — *Proved for
+  every nonempty upper filter in a coprime positive legal ideal; the
+  multiplier form assumes full-$D$ neutrality.* If $\ell_L(b)$ is the actual
+  legal-ideal left edge and $r_F(b)$ the ambient-staircase right edge, then
+
+  ```math
+  S_+(F)
+  =\sum_{b\in\mathcal B_F}
+  2^{u+\ell_L(b)-b-3}3^{b-1}
+  \left(2^{r_F(b)-\ell_L(b)+1}-1\right).
+  ```
+
+  The top occupied row gives the exact dyadic valuation; the bottom occupied
+  row gives a ternary divisor. This is the truncation-safe replacement for
+  the falsified ambient equality.
+
+- **Neutral-filter edge budget and diagonal-cap collision (`RWZ-R7`).** —
+  *Proved in the `RWZ-R6` domain; the lcp clause additionally assumes the
+  decoded comparable child rung.* For a $k$-generator neutral filter,
+
+  ```math
+  \operatorname{edge}_2(F)
+  +\lambda_3\operatorname{edge}_3(F)
+  <\mathfrak B_k(n,u)
+  :=\log_2\frac{k\Lambda_{n,u}}{\Lambda_{n,u}-1}.
+  ```
+
+  Removal is the monotone cap
+  $\mathfrak p_t(L')=\max(\mathfrak p_t(L),\operatorname{cap}_F(t))$ and
+  gives the exact root-word collision $\rho(L')-\rho(L)=4mD$. On the
+  displayed row, the binary and ternary edges are at most $76$ and $46$.
+
+- **Displayed-row principal neutral-filter exclusion (`RWZ-R8`).** — *Proved
+  conditional on the displayed-row cycle, basin, `SDP-R8`, and `CCA-R11`
+  imports.* A principal cap forces
+
+  ```math
+  r_{\mathrm{def}}(L)\le25<41,
+  ```
+
+  and independently
+  $\operatorname{low}_4(L)\le70<3{,}370{,}832{,}656$. Hence no principal
+  full-$D$ neutral upper filter is contained in a hypothetical cycle ideal on
+  the first-surviving row. This excludes one filter branch, not the row.
+
+- **Two-generator neutral-filter survivor restrictions (`RWZ-R9`).** —
+  *Proved on the displayed row under the `RWZ-R8` imports; not an exclusion.*
+  Every surviving two-generator filter satisfies
+
+  ```math
+  t_1\le41,
+  \quad a_1\le23,
+  \quad t_2\ge88014609702,
+  \quad a_2\ge1971810682,
+  \quad t_{\mathrm{last}}(F)\ge u-25.
+  ```
+
+  Its child contains a long consecutive-odd block generated by the constant
+  second diagonal cap. The old last-generator cascade remains unsupported.
+
+- **Exact two-sided multiplier decoder and extreme-edge exclusion
+  (`RWZ-R10`).** — *Proved for full-$D$ neutral two-generator filters on the
+  displayed row; independent of verified state bounds.* With the actual cap
+  $c_t$ and
+
+  ```math
+  \kappa_t=
+  \mathbf 1_{p_t<c_t}
+  2^{t+p_t-2}(2^{c_t-p_t}-1),
+  ```
+
+  the multiplier $m<2^{39.018}$ is exactly the least $2^{40}$-residue
+  decoded from phases $0\le t\le41$ and independently the least
+  $3^{25}$-residue decoded from phases $u-25\le t<u$. Any cap switch inside
+  either window is retained. A complete modulo-$8$ analysis of both early-
+  and late-second-cap branches excludes
+  $\operatorname{edge}_3(F)=24$, so every such filter has
+  $\operatorname{edge}_3(F)\le23$.
+
+- **Primitive two-cap S-unit normal form (`RWZ-R11`).** — *Proved for every
+  full-$D$ neutral two-generator filter in the coprime positive
+  `RWZ-R6`--`RWZ-R7` domain; independent of verified state bounds.* After
+  removing the exact edge divisor
+  $2^{\ell-2}3^r$ from the collision, the two affected cap blocks are
+  positive odd integers $\mathcal P_1,\mathcal P_2$ satisfying
+
+  ```math
+  \mu D=3^s\mathcal P_1+2^d\mathcal P_2.
+  ```
+
+  The result gives exact dyadic and ternary residual valuations, block
+  sandwiches and no-wrap pins, the overlap/disjoint-seam/genuine-gap
+  trichotomy, and an exact displayed-row last-$25$ edge-normalized decoder
+  modulo $3^{25-r}$ when $t_2\le u-25$. If the second cap starts later, the
+  actual-cap decoder `RWZ-R10.5` remains in force.
+
+- **Next ternary-edge exclusion on the displayed row (`RWZ-R12`).** —
+  *Proved for full-$D$ neutral two-generator filters on the displayed row;
+  independent of verified state bounds.* A complete early-cap-aware
+  analytic--congruential certificate excludes
+  $\operatorname{edge}_3(F)=23$. Together with `RWZ-R10`,
+
+  ```math
+  \operatorname{edge}_3(F)\le22.
+  ```
+
+  The proof combines an exact first-cap residue localization, coupled real
+  cap-block bounds, and finite residual-$Q=6,7$ threshold tables; it is not a
+  verified-basin consequence.
+
+- **Affine identity-prefix rigidity (`RWZ-R13`).** — *Proved for target
+  binary affine identity words modulo $D=2^n-3^u>1$; the displayed-row
+  certificate is independent of verified state bounds.* If
+
+  ```math
+  D>2^z-1
+  ```
+
+  and
+
+  ```math
+  D^2>
+  2^z
+  (3^{\lfloor u/2\rfloor}-2^{\lfloor u/2\rfloor})
+  (3^{\lceil u/2\rceil}-2^{\lceil u/2\rceil}),
+  ```
+
+  then a length-$n$, weight-$u$ affine identity word has no nonempty proper
+  affine-identity prefix or cyclic contiguous factor. Consequently $(n,u)$
+  is not in the additive semigroup of signatures of positive-length identity
+  words shorter than $n$. The displayed row satisfies the stronger gate
+  $D^2>2^z3^u$. This proves indecomposability, not absence of the full target
+  identity word; it closes the proper-identity-atom semigroup shortcut rather
+  than proving affine positive girth.
+
+- **Global two-cap real envelope (`RWZ-R14`).** — *Proved for full-$D$
+  neutral two-generator filters in the coprime positive domain; independent
+  of verified state bounds.* With top contact
+  $p_{t_1}=\ell-t_1$, first deficit
+  $\delta_1=a_1-p_{t_1}$, and edge-normalized multiplier $\mu$,
+
+  ```math
+  \mu(\Lambda_{n,u}-1)3^{r+t_1+1}
+  <3(2^{\delta_1}-1)
+  +\frac{3^{t_1+1}}{2^\ell}\Lambda_{n,u}.
+  ```
+
+  The bound retains arbitrary early second caps and gains a factor $2^{-h}$
+  in its second term when $U_{t_2}-a_2\ge h$. On the displayed row it
+  reduces the $r=22$ top-contact parameter set from $24$ multiplier cases to
+  $13$ cases unexcluded by the stated necessary screens, analytically
+  invalidates the recorded residual-$Q=24$, $r=21$ prefix
+  witness, and imposes exact height-offset restrictions on two remaining
+  $r=21$ cells. It does not yet exclude either full edge slice.
+
+- **Exact two-cap separation and terminal valuation sieve (`RWZ-R15`).** —
+  *Proved for full-$D$ neutral two-generator filters in the coprime positive
+  domain; independent of verified state bounds.* The exponent
+
+  ```math
+  \operatorname{sep}_{12}=d-h_1-\delta_1
+  =g_{\mathrm{sep}}+(p_{t_2}-a_1)
+  ```
+
+  exactly distinguishes overlap, disjoint seam, and genuine gap. Every
+  overlap has $\mathcal P_1>2^d$ except one explicit one-phase form; combining
+  this with the tail block shows that an overlap below both no-wrap moduli
+  would force $\mu D=5$, impossible on the displayed row. The final cap
+  deficits give an exact terminal expansion and the corrected truncated
+  valuation law
+
+  ```math
+  \min(\nu_3(\mu),s)=\min(\nu_3(\mathcal P_2),s).
+  ```
+
+  This yields finite final-deficit divisibility tests and the strengthened
+  edge budget
+  $\ell+\lambda_3(r+\nu_3(\mu))<\mathfrak B_2$; it does not force all seams
+  or gaps into a no-wrap range.
+
+- **Displayed-row two-generator edge-$22$ exclusion (`RWZ-R16`).** —
+  *Computer-assisted proved for full-$D$ neutral two-generator upper filters on the
+  displayed row in the coprime positive `RWZ-R6`--`RWZ-R11` domain;
+  independent of verified state bounds.* Exact top-contact regeneration gives
+  $24$ multiplier cases
+  at $r=22$. The `RWZ-R14` analytic screens exclude $11$; an independently
+  audited exact certificate exhausts $371$ early/late second-cap schedules
+  for the remaining $13$ targets and retains none. Therefore
+
+  ```math
+  \operatorname{edge}_3(F)\le21.
+  ```
+
+  The certified reachable sets are exact for the stated local prefix
+  relaxation, not legal-filter realization sets. The certificate is local to
+  the displayed two-generator branch; it does not exclude higher-generator
+  filters or the row. Source:
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+
+- **Proper multiplier-factor rigidity (`RWZ-R17`).** — *Proved under a
+  logarithmic determinant gate; displayed-row corollary independent of
+  verified state bounds.* If
+
+  ```math
+  \log_2D+\log_3D\ge n,
+  ```
+
+  then every feasible nonempty proper factor signature $(\ell,v)$ satisfies
+
+  ```math
+  D\nmid2^\ell-3^v.
+  ```
+
+  Thus no proper factor of any length-$n$, weight-$u$ word has identity
+  multiplier modulo $D$, even without assuming that the parent word is an
+  affine identity. The displayed gate $D^2>2^z3^u$ from `RWZ-R13` implies
+  the logarithmic gate strictly. This is a multiplier-projection rigidity
+  theorem, not a translation-zero or positive-girth exclusion. Source:
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+
+- **Terminal-plateau congruence and edge-$21$ analytic reduction
+  (`RWZ-R18`).** — *Proved for full-$D$ neutral two-generator filters in the
+  coprime positive domain; displayed-row finite corollaries.* A constant
+  terminal deficit plateau satisfies the exact S-unit constraint
+
+  ```math
+  3^{b_{\mathrm{term}}}
+  \mid
+  \mu2^{z+r+\ell+f_\star-a_2}+2^{f_\star}-1.
+  ```
+
+  In the unit-deficit branch this becomes
+  $3^{h_2}\mid\mu2^{k_{\mathrm{term}}}+1$; for $\mu=1$, LTE gives
+  $h_2\le1+\nu_3(k_{\mathrm{term}})$. On the displayed $r=21$ slice, only
+  in the branch $\delta_2=1$, $\mu=1$, this yields $h_2\le23$.
+  Independently, the exact global-envelope and lower-pin
+  screens reduce $17$ geometric cells and $77$ multiplier cases to $14$
+  cells and $46$ cases unexcluded by those necessary screens. No
+  realizability or $r=21$ exclusion is claimed. Source:
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+
+- **Displayed-row two-generator edge-$21$ exclusion (`RWZ-R19`).** —
+  *Computer-assisted proved for full-$D$ neutral two-generator upper filters
+  on the displayed row in the coprime positive domain; independent of
+  verified state bounds.* The exact residual-$Q=20$ reduction leaves two
+  top-contact cells. One is eliminated by an exhaustive $153$-schedule
+  residual-$Q=24$ certificate. In the other, the real envelope excludes
+  $\mu=5$ and an independently audited $173$-schedule certificate eliminates
+  $\mu=1,3$. Therefore
+
+  ```math
+  \operatorname{edge}_3(F)\le20.
+  ```
+
+  The certified sets are local prefix relaxations, not legal-filter
+  realization sets. This does not exclude the two-generator branch or the
+  row. Source:
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+
+- **Long-factor translation-repetition rigidity (`RWZ-R20`).** — *Proved in
+  the positive coprime context; displayed-row bound independent of verified
+  state bounds.* If a cyclic factor of a target affine identity word repeats,
+  its two distinct complements have translation numerators differing by a
+  nonzero multiple of $D$, but by at most
+  $(2^{q_C}-1)(3^K-2^K)$, where $K$ and $q_C$ are the complement's one and
+  zero counts. On the displayed row, `RWZ-R17` handles the one-zero boundary
+  and exact determinant and zero-index residue bounds force
+
+  ```math
+  p_W^{\mathrm{cyc}}(\ell)=n
+  \qquad(z+24\le\ell\le n).
+  ```
+
+  Thus every hypothetical target identity return has maximal cyclic
+  long-factor complexity. This is arrangement-sensitive translation
+  rigidity, not affine positive-girth closure. Source:
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+
+- **Primitive-block jump contraction (`RWZ-R21`).** — *Proved for full-$D$
+  neutral two-generator filters in the positive coprime domain; displayed-row
+  consequences independent of verified state bounds.* Summation by parts in
+  the actual first and second primitive cap blocks bounds head length/contact
+  displacement by dyadic jump count and terminal height by the actual ternary
+  deficit-jump count. In particular, every hypothetical displayed-row
+  $r=20$ filter satisfies
+
+  ```math
+  d<1485,
+  \quad t_2\le1493,
+  \quad h_2\ge u-1513,
+  \quad
+  \operatorname{jmp}_{\mathrm{term}}\ge37,
+  \quad
+  38\le\delta_2\le895.
+  ```
+
+  At $r=21$ the same theorem removes all $35$ unit-first-cap cases, forces at
+  least $39$ terminal jumps in the remaining analytic frontier, and gives an
+  analytic exclusion of the fixed $\mu=1,3$ cell formerly discharged by the
+  new target certificate. The theorem is truncation-safe and does not close
+  $r=20$, exclude $k=2$, or prove the row. Source:
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+
+- **Last-cap run barrier and low-generator exclusion (`RWZ-R22`).** —
+  *Proved for nonempty proper full-$D$ neutral upper filters contained in
+  decoded full-zero legal ideals on the displayed coprime-positive row;
+  independent of verified state bounds.* Neutral removal preserves the zero
+  numerator, while the last cap forces $u-r-t_k$ consecutive one-bits in the
+  decoded child. Long-factor translation rigidity therefore gives
+
+  ```math
+  t_k+r\ge u-z-24=57{,}079{,}295{,}983.
+  ```
+
+  The principal edge budget gives the incompatible bound $t_1+r\le40$.
+  For two generators, primitive-block head contraction gives
+  $t_2+r\le1{,}140{,}850{,}767$. Hence no nonempty proper full-$D$ neutral
+  upper filter with one or two irredundant generators can be removed from a
+  decoded full-zero parent to yield a decoded legal child on the displayed
+  row. This does not force filter existence, handle $k\ge3$, exclude the
+  parent affine identity word, or prove MCC. Source:
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+
+- **Multi-cap endpoint rigidity and three-generator exclusion (`RWZ-R23`).**
+  — *Proved for nonempty proper full-$D$ neutral upper filters in the positive
+  coprime domain; the rank-three exclusion assumes a decoded full-zero parent
+  and legal child on the displayed row and is independent of verified state
+  bounds.* The normalized actual-cap collision extends to every generator
+  rank as
+
+  ```math
+  \mu D
+  =\sum_{i=1}^k
+  2^{\operatorname{disp}_i}3^{\operatorname{tail}_i}\mathcal P_i,
+  ```
+
+  with odd primitive blocks. Its first residual retains the dyadic head
+  contraction, while its last block has an exact terminal ternary congruence.
+  A translation-sensitive affine-identity bound gives
+
+  ```math
+  \operatorname{run}_1^{\mathrm{cyc}}(W)
+  \le50{,}759{,}329{,}944
+  ```
+
+  on the displayed row. For three generators this forces a middle-to-final
+  separation of at least $34{,}868{,}534{,}657$; two strict no-wrap bounds
+  turn the terminal congruence into an impossible odd-even equality. Hence
+  every neutral containment in this decoded full-zero scope, if one exists,
+  has at least four irredundant generators. This does not force such a
+  containment, handle $k\ge4$, exclude the parent identity word, or prove
+  MCC. Source:
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+
+- **Canonical-root containment firewall (`RWZ-R24`).** — *Proved in the
+  positive coprime domain; the final survivor interface is displayed-row and
+  cycle-facing.* All rooted rotations of one endpoint zero remain zero, but
+  canonicalization collapses the entire primitive rotation orbit to one legal
+  ideal. For canonical zero words $W,V$, strict ideal containment is exactly
+  the one-sided physical-prefix ballot condition, and proper neutral deletions
+  of $I_W$ are in bijection with distinct canonical zero ideals strictly
+  below it. Thus the cycle lemma can create a ballot-ordered rooted pair but
+  cannot create canonical containment: a nonzero minimizing shift is
+  canonical for neither necklace. Absence of neutral deletions detects
+  minimality, or an antichain when imposed on the whole zero set, rather than
+  zero-fiber cardinality. Any displayed cycle-facing survivor must involve a
+  second canonical zero necklace and satisfy
+
+  ```math
+  m\ge2,
+  \quad m\not\equiv1\pmod8,
+  \quad \operatorname{gen}(F)\ge4,
+  \quad x_V=x_W+4m,
+  \quad \operatorname{lcp}(W,V)=2+\nu_2(m).
+  ```
+
+  Rotation multiplicity supplies neither the second necklace nor the required
+  canonical-root ballot alignment. Source:
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+
+- **Positive wrap-quotient chain and near-resonant cut corridors
+  (`RWZ-R25`).** — *Proved for every full-$D$ neutral upper filter in the
+  positive coprime multi-cap domain; no verified-basin, state-size, or
+  decoded-child hypothesis.* Every intermediate residual in the normalized
+  multi-cap identity is a positive odd wrap quotient satisfying an exact
+  local recurrence. The normalized local gains obey
+
+  ```math
+  \prod_{i=1}^k
+  \left(1+\operatorname{gain}^{\mathrm{wrap}}_i\right)
+  =\Lambda_{n,u},
+  \qquad
+  \sum_i\operatorname{gain}^{\mathrm{wrap}}_i
+  <\Lambda_{n,u}-1.
+  ```
+
+  At every internal cut the odd quotient lies in an explicit open corridor
+  of absolute width
+
+  ```math
+  \frac{\mu D}{
+  2^{\operatorname{disp}_i}3^{\operatorname{tail}_{i-1}}}.
+  ```
+
+  When $0<\varepsilon_{n,u}<1$, this pins the associated integer contact
+  coordinate uniquely. Positivity also makes any right-hand no-wrap upper
+  bound immediately contradictory. The theorem resolves the untyped
+  intermediate-residual obstruction but does not exclude rank four: three
+  internal odd quotients remain uncontrolled, and the current one-run cap
+  forces no large intermediate separator. Source:
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+
+- **Strict-record ordering of the wrap chain (`RWZ-R26`).** — *Proved for
+  every full-$D$ neutral upper filter satisfying `RWZ-R25` on a strict
+  upper-record row; no verified-basin or state-size input.* Every proper
+  contiguous chain segment has cumulative phase below
+  $\varepsilon_{n,u}$, while any positive dyadic--ternary slope separation
+  exceeds $\varepsilon_{n,u}$. Hence
+
+  ```math
+  \operatorname{quo}^{\mathrm{wrap}}_{i_1}
+  >\operatorname{quo}^{\mathrm{wrap}}_{i_0}
+  \iff
+  \frac{\operatorname{dyad}^{\mathrm{wrap}}_{i_0,i_1}}
+  {\operatorname{tern}^{\mathrm{wrap}}_{i_0,i_1}}
+  <\lambda_3,
+  ```
+
+  with the reverse strict inequalities equivalent as well. At rank four the
+  endpoint multiplier and three internal wrap quotients are four pairwise
+  distinct positive odd integers; their cyclic local sequence has at least
+  one rise and one fall, equivalently a local span slope on each side of
+  $\lambda_3$. This fixes relative order but not absolute quotient size, so
+  rank four remains open. Source:
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+
+- **One-sided exchange-component zero-sum criterion (`RWZ-R27`).** —
+  *Proved as an exact reformulation in the coprime-positive canonical zero
+  fiber; no displayed-row or state-bound input.* For ordered distinct
+  canonical zero words, every induced Hasse component of
+  $I_W\setminus I_V$, and every nonempty union of such components, is an
+  upper filter of $I_W$. Therefore
+
+  ```math
+  \exists\,I_V\subsetneq I_W
+  \iff
+  \exists\,W\ne V:
+  0\in\operatorname{ExSubMass}_D(W\mid V).
+  ```
+
+  The canonical zero ideals form an antichain exactly when all ordered
+  one-sided, exchange-component-indexed residue families are zero-sum-free.
+  The whole-lobe residue separately determines whether meet and join are both
+  zero ideals, while the full subset-mass spectrum detects proper neutral
+  component unions. Under the antichain hypothesis,
+
+  ```math
+  |\operatorname{ExComp}(W\mid V)|
+  \le
+  |\operatorname{ExResGrp}_D(W\mid V)|-1
+  \le D-1.
+  ```
+
+  This identifies the arrangement-sensitive datum absent from raw collision
+  multiplicity and signed mass equality, but does not force a second zero,
+  a one-sided zero-sum, containment, row exclusion, or MCC. Source:
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+
+- **Skew-component integer dissociation and zero-free compression
+  (`RWZ-R28`).** — *Proved for arbitrary legal-ideal pairs on a fixed
+  coprime-positive row; the one-sided corollaries use ordered canonical zero
+  pairs.* The positive masses of the full induced Hasse-component family are
+  dissociated over $\mathbb Z$: distinct component subfamilies have distinct
+  integer mass sums. Hence every subfamily $\mathscr F$ satisfies
+
+  ```math
+  \sum_{C\in\mathscr F}S_+(C)\ge2^{|\mathscr F|}-1,
+  ```
+
+  with equality exactly for the powers-of-two mass family. Each exchange
+  lobe and the full symmetric difference inherit the corresponding
+  exponential floor. If a one-sided spectrum is zero-sum-free, subgroup-step
+  normalization gives
+
+  ```math
+  2^{|\operatorname{ExComp}(W\mid V)|}
+  \le
+  1+
+  \frac{S_+(I_W\setminus I_V)}
+  {\operatorname{ExStep}_D(W\mid V)}
+  -\left\lfloor\frac{S_+(I_W\setminus I_V)}D\right\rfloor.
+  ```
+
+  At the extremal component count, all component residues are the same
+  generator of their residue subgroup and the integer lobe masses obey a
+  stronger arithmetic-progression floor. The theorem does not force a second
+  zero, a one-sided zero-sum, containment, row exclusion, or MCC; it still
+  needs an independent lobe-mass upper bound. Source:
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
 
 
 ### 1.3 AB minimax
