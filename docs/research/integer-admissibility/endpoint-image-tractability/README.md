@@ -1,27 +1,74 @@
-# Endpoint Coverage, Collision Circuits, And Full-Modulus Synchronization
+# Modulus-Scale Target Fibers And Mass Coding
 
 Opened: 2026-08-16
 
-Status: active IA Direction 11 strategy and theorem workspace; no positive
+Status: active IA Direction 12 strategy and theorem workspace; no positive
 cycle exclusion claimed
 
-This workspace studies exact endpoint collisions, modulus-scale legal
-coverage, and simultaneous prime-power synchronization. It is the
-chronological home for IA Direction 11 work and now contains the promoted
+This workspace studies the injective positive-mass endpoint code, exact mass
+refinements, fixed- and growing-modulus affine return, macroscopic neutral
+shape capacity, target-anchored polynomials, and full-$D$ exclusion. It is the
+chronological home for IA Directions 11--12 and contains the promoted
 endpoint theorem layer.
 
 ## Current Files
 
-- [Work ledger](./endpoint-image-work.md) — append-only Direction 11 history,
+- [Work ledger](./endpoint-image-work.md) — append-only Direction 11--12 history,
   proof debts, and accepted route dispositions.
 - [Results](./endpoint-image-results.md) — canonical necklace section,
-  collision decomposition, target-blindness, small-divisor saturation, and
-  the CRT coverage complex.
+  collision decomposition, positive-mass coding and refinements, unit-gauge
+  orbits, primitive shape capacity, target shattering, fixed-modulus affine
+  mixing, anchored polynomial, entropy threshold, and principal rectangles.
+- [Local directions](./endpoint-image-directions.md) — stable pointer to the
+  active EIS modulus-scale strategy epoch.
 - [Theory-return audit](./IA11-return-audit.md) — claim disposition, proof
   repairs, overlap boundary, and notation reconciliation.
+- [Mass/target return audit](./EIS-mass-return-audit.md) — verified
+  post-compute theorem intake, exact arithmetic checks, scope repairs, and
+  Direction 12 reconciliation.
+- [Direction-12 return audit](./EIS-D12-return-audit.md) — duplicate check,
+  proof completion, symbol reconciliation, theorem dispositions, and the
+  in-epoch Direction-12 update.
+- [Root-Word Zero Exclusion](../root-word-zero-exclusion/) — dedicated
+  follow-on theorem workspace for the new adjacent-rotation and actual-orbit
+  backward-block results; its strategic placement remains unreconciled.
+- [Small-panel preregistration](./IA11-panel-prereg.md) — exact direct
+  `EIS-R2`, legacy-normalization, and CRT-coverage audit domains.
+- [Compute return](./compute-returns/2026-08-17-IA11-sync-compute.md) — factual
+  collision-circuit, coordinate, and minimal-nonface statistics.
+- [Adversarial interval preregistration](./preregistrations/2026-08-17-EIS-adv-prereg.md)
+  — fixed multiscale rows, exact uniform controls, legal mutation chain, and
+  circuit-retention rules.
+- [Adversarial interval compute return](./compute-returns/2026-08-17-EIS-adv-compute.md)
+  — factual high-row interval, circuit, and proper-divisor coverage counters.
+- [Direction-12 exact-audit preregistration](./preregistrations/2026-08-18-EIS-D12-prereg.md)
+  — pinned inputs, exact definitions, streamed outputs, stop rules, and the
+  pre-launch four-stage design.
+- [Direction-12 exact-audit compute return](./compute-returns/2026-08-18-EIS-D12-compute.md)
+  — factual positive-mass, local-closure, component-alias, and CRT-baseline
+  counters from the completed four-stage audit.
+- [High-row closure pilot preregistration](./preregistrations/2026-08-18-EIS-hirow-prereg.md)
+  — exact-uniform controls and maximal-chain discovery at $n=127,1023$.
+- [High-row full-panel preregistration](./preregistrations/2026-08-18-EIS-hirow-full-prereg.md)
+  — fixed 24-row expansion through $n=2047$ after the pilot gate.
+- [High-row compute return](./compute-returns/2026-08-18-EIS-hirow-compute.md) —
+  factual uniform-target, meet/join, and exact chain-witness counters from both
+  runs.
+- [Witness-signature preregistration](./preregistrations/2026-08-18-EIS-witsig-prereg.md)
+  — pinned exact replay and zero-sum block grouping rules.
+- [Witness-signature compute return](./compute-returns/2026-08-18-EIS-witsig-compute.md)
+  — factual first-return block and cross-scale signature statistics for all
+  retained high-row chain witnesses.
+- [Prior requested compute handoff](./prompts/2026-08-17-EIS-compute-return.md)
+  — consolidated pre-Direction-12 return retained as handoff provenance.
+- [Direction-12 compute handoff](./prompts/2026-08-18-EIS-D12-compute-return.md) —
+  minimally compact post-theory-return statistics from the Direction-12,
+  high-row, and witness-signature rounds.
 - [Snapshots](./snapshots/) — immutable theory-return provenance.
-- [IA Direction 11](../directions/ia-directions-11.md) — governing active
+- [IA Direction 12](../directions/ia-directions-12.md) — governing active
   strategy and computation gate.
+- [Mass/CRT reset snapshot](../snapshots/ia-mass-crt-reset-2026-08-18.md) —
+  preserved strategy-reconciliation boundary.
 - [Accepted reset snapshot](../snapshots/ia-endpoint-image-reset-2026-08-16.md)
   — preserved pre-edit strategy decision.
 
@@ -42,9 +89,11 @@ endpoint theorem layer.
 
 ## Scope Boundary
 
-The program now identifies legal roots as the canonical section of all
-coprime fixed-weight necklaces, while retaining the distinction between that
-section and the $n$ rooted rotations of each necklace. It does not treat zero
-as a generic endpoint, extrapolate finite near-injectivity, or infer full
-coverage from marginal prime-power coverage. Signed and noncoprime rows
-remain separate programs.
+The program identifies legal roots as the canonical section of all coprime
+fixed-weight necklaces and identifies $S_+$ as an injective integer code whose
+modular target is one distinguished coset. Fixed moduli are asymptotically
+equidistributed, but the constants are not uniform as the modulus grows.
+Primitive shape capacity is necessary, not a containment theorem. The
+workspace does not assume a canonical refinement normal form, a CRT Helly
+principle, or full-$D$ mixing. Signed and noncoprime rows remain separate
+programs.
