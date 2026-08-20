@@ -196,6 +196,11 @@ a compact task prompt without editing the reusable packet body.
 
 | File | Role |
 |---|---|
+| [`ia-state-packet-13.md`](./ia-state-packet-13.md) | Construction draft of the selective major successor to Packet 12.3; not yet frozen or current. |
+| [`ia-state-provenance-13.md`](./ia-state-provenance-13.md) | Draft Packet-13 cutoff, source identities, predecessor reuse, theorem disposition, and validation record. |
+| [`ia-state-packet-13-scope-audit.md`](./ia-state-packet-13-scope-audit.md) | Active release-gate crosswalk covering every Packet-12.3 tag and every August-delta, EIS, and RWZ result range; records live, merged, closed, finite, open, and provenance-only dispositions. |
+| [`ia-state-packet-13-build-todo.md`](./ia-state-packet-13-build-todo.md) | Active Packet-13 baseline, post-12.3 theorem-intake map, selective EIS/RWZ disposition, and construction checklist. |
+| [`ia-state-packet-13-build-note.md`](./ia-state-packet-13-build-note.md) | Required Packet-13 repair note for the full-cycle row bound, proper-first-hit distinction, and unconditional $z=u-1$ boundary. |
 | [`ia-state-packet-12.3.md`](./ia-state-packet-12.3.md) | Frozen pre-Direction-11 IA Direction 10 handoff, with a selective AOP backbone through `AOP-R43` and the local mechanism boundary. |
 | [`ia-state-provenance-12.3.md`](./ia-state-provenance-12.3.md) | Packet 12.3 frozen identity, paired-prompt identity, correction and reduction boundaries, source audit, and validation record. |
 | [`ia-state-packet-12.2.md`](./ia-state-packet-12.2.md) | Frozen in-flight AOP handoff through `AOP-R27`, with optimizer transition compression, scale-aware matching loss, terminal-even first-hit classification, and Direction-03 completion interfaces. |
