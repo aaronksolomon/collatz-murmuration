@@ -17,7 +17,7 @@ Topic subfolders (each has its own `README.md`):
 | `ab-minimax/` | AB minimax theorem, H2 neighborhood proofs, algebraic formalization |
 | `cycle-bounds/` | Core cycle framework, integer criterion, finite cycle-length bounds |
 | `unbounded-trajectories/charged-order-ideal/` | UT-hosted cross-program lifted-charge ladder, all-row child/ballot mechanics, zero-fiber singularity, and cycle/open continuation boundary |
-| `integer-admissibility/` | IA Direction 11 endpoint coverage and full-modulus synchronization, legal/cross-row theorem sources, canonical obstruction results, and predecessor modules |
+| `integer-admissibility/` | IA Direction 12 modulus-scale target fibers, affine return, macroscopic neutrality, legal/cross-row theorem sources, canonical obstruction results, and predecessor modules |
 | `integer-supply/` | Integer supply programs, cylinder/tail-cap programs, scored cross-domain dashboard; ABC Archimedean (A) thread; historical Step 3 predecessor to IAP |
 | `rho-cascade/` | Shifted-$\rho$ dyadic cascade, Haar recurrences, modular divisibility probes |
 | `rho-local-ladder/` | Fixed-row $\rho_{\min}$ local-ladder conjecture, RLL proof program, selector/Green kernel work, IA interface |
@@ -185,18 +185,23 @@ Topic subfolders (each has its own `README.md`):
   preserves the archived general IAP directions document (2026-06-26); the
   filename retains its historical misspelling.
 - `integer-admissibility/integer-admissibility-directions.md` is the stable
-  pointer to active IA Direction 11: collision circuits, anchored endpoint
-  laws, joint CRT coverage, row-scale moving cores, and full-modulus
-  synchronization.
+  pointer to active IA Direction 12: growing-modulus affine return, rooted
+  maximum multiplicity, macroscopic neutrality, and target-anchored
+  polynomial compression.
 - `integer-admissibility/ia-current-debt-matrix.md` is the compact live status
-  pointer to Direction 11's embedded debt register and the frozen historical
+  pointer to Direction 12's embedded debt register and the frozen historical
   matrix.
 - `integer-admissibility/endpoint-image-tractability/` is the active
-  Direction 11 workspace, promoted `EIS-R1`--`EIS-R5` theorem layer, and
-  append-only ledger.
+  Direction 12 workspace, promoted `EIS-R1`--`EIS-R15` theorem layer, local
+  EIS Direction 01, and append-only ledger.
+- `integer-admissibility/root-word-zero-exclusion/` contains the verified
+  post-EIS cyclic-root projector, actual-orbit backward-block separation, and
+  conditional first-surviving-row run/rung bounds, together with the repaired
+  truncated-filter edge theorem, principal exclusion, and two-generator
+  restrictions; its local direction is active under IA Direction 12.
 - `integer-admissibility/cross-row-structure/` contains the verified
   `XRS-R1`--`XRS-R18` cross-row arithmetic, fixed-core transport, fixed-ray
-  capacity, and Farey-defect layer used selectively by Direction 11.
+  capacity, and Farey-defect layer used selectively by Direction 12.
 - `integer-admissibility/order-apery-carry/` is a retained all-row positive
   theorem source; SDP and SDN remain its authoritative branch-specific
   sources.

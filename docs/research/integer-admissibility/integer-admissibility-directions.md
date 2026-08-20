@@ -1,19 +1,26 @@
 # Integer Admissibility — Current Directions
 
-Date: 2026-08-17
+Date: 2026-08-19
 
-Administrative updates: through 2026-08-17
+Administrative updates: through 2026-08-19
 
 Status: stable pointer; not a theorem statement
 
 The active IA strategy is
-[`directions/ia-directions-11.md`](./directions/ia-directions-11.md).
+[`directions/ia-directions-12.md`](./directions/ia-directions-12.md).
 
-Direction 11 studies endpoint coverage, collision circuits, and full-modulus
-synchronization. Exact pair geometry and all determinant divisors $M\le z$
-are now structurally controlled; the active edge is joint coverage above
-that scale and degree-$\Omega(n)$ moving cores. Its chronological workspace is
-[`endpoint-image-tractability/`](./endpoint-image-tractability/).
+Direction 12 studies modulus-scale target fibers, rooted affine return,
+macroscopic neutral shape capacity, and target-anchored positive-mass coding.
+Every fixed modulus is asymptotically equidistributed, so the active P0 edges
+are the growing-modulus transfer gap, full-$D$ maximum multiplicity,
+row-scale neutral containment/exclusion, and anchored-polynomial compression
+below the $c_*$ loss budget. Its chronological workspace is
+[`endpoint-image-tractability/`](./endpoint-image-tractability/), with local
+detail in
+[`EIS Direction 01`](./endpoint-image-tractability/directions/eis-directions-01.md).
+
+The completed endpoint-coverage/collision epoch is frozen in
+[`directions/ia-directions-11.md`](./directions/ia-directions-11.md).
 
 The completed post-compression epoch is frozen in
 [`directions/ia-directions-10.md`](./directions/ia-directions-10.md).
@@ -70,8 +77,8 @@ The retained `AOP-R1`--`AOP-R43` layer is governed by the
 Its final Direction-10 local strategy is frozen in
 [`AOP Direction 05`](./actual-orbit-packing/directions/AOP-DIR-05.md),
 which refined Direction 10 Route C and debt `IA-10/D3`. It is not an active
-parallel strategy under Direction 11; its fixed-core/fresh-cofactor interface
-is imported selectively by `IA-11/D5`.
+parallel strategy under Direction 12; its fixed/sublinear-core boundary is
+imported selectively by `IA-12/D5`.
 
 Governing results files and the
 [`theory result index`](../theory-result-index.md) govern mathematical claims.

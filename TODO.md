@@ -14,18 +14,20 @@ preserved in [`TODO-completed.md`](./TODO-completed.md).
   `docs/research/priorities.md`, but theorem status belongs in results, proof,
   and theory-index files.
 
-## P0 — IA Full-Modulus Synchronization
+## P0 — IA Modulus-Scale Target Fibers
 
-Added 2026-08-16.
+Added 2026-08-16; reconciled 2026-08-19.
 
-Objective: determine whether one row-scale legal object can synchronize all
-prime-power obligations of $D$, or prove an anchored joint incompatibility.
+Objective: prove that the injective legal positive-mass code misses its
+distinguished full-$D$ target coset by controlling the growing-modulus affine
+return, rooted maximum multiplicity, macroscopic neutral moves, or the
+target-anchored polynomial below its loss budget.
 The governing strategy is
-[IA Direction 11](./docs/research/integer-admissibility/directions/ia-directions-11.md),
+[IA Direction 12](./docs/research/integer-admissibility/directions/ia-directions-12.md),
 with chronology in the
-[Endpoint Coverage and Synchronization ledger](./docs/research/integer-admissibility/endpoint-image-tractability/endpoint-image-work.md).
+[Endpoint Image Tractability ledger](./docs/research/integer-admissibility/endpoint-image-tractability/endpoint-image-work.md).
 
-### Direction 11 Activation
+### Direction 12 Activation
 
 - [x] Added 2026-08-16 — Preserve the accepted endpoint-image reset before
   changing active strategy documents.
@@ -33,6 +35,17 @@ with chronology in the
   sole IA epoch; retain State Packet 12.3 unchanged as a pre-reset handoff.
 - [x] Added 2026-08-16 — Reconcile the IA direction and debt pointers,
   priorities, navigation, theory-return audit, and active work ledger.
+- [x] Added 2026-08-18 — Verify and promote the positive-mass coordinate,
+  injectivity, refinement, unit-gauge, anchored-polynomial, and entropy-loss
+  theorem packages as `EIS-R6`--`EIS-R10`.
+- [x] Added 2026-08-18 — Freeze Direction 11 and activate Direction 12 as the
+  target-anchored mass/CRT successor; retain State Packet 12.3 unchanged.
+- [x] Added 2026-08-19 — Verify and promote the modular-valuation,
+  primitive-shape, target-shattering, fixed-modulus affine-mixing, and
+  principal-rectangle packages as `EIS-R11`--`EIS-R15`.
+- [x] Added 2026-08-19 — Reconcile the modulus-scale shift inside IA Direction
+  12 and activate local EIS Direction 01; do not create IA Direction 13 or
+  refresh State Packet 12.3.
 
 ### Theory-First Opening
 
@@ -46,25 +59,38 @@ with chronology in the
 - [x] Added 2026-08-17 — Prove exact fixed-ray coverage and fresh-cofactor
   growth for fixed cores, with eventual exclusion of sublinear-degree moving
   cores.
-- [ ] Added 2026-08-17 — Classify or bound minimal signed connected-skew
-  collision circuits in exact row-comparable strata.
-- [ ] Added 2026-08-17 — Determine the first nonfaces of the CRT coverage
-  complex above product $z$, or construct joint covered products growing
-  toward $D$.
-- [ ] Added 2026-08-17 — Classify an anchored nonlinear, order-sensitive
-  observable outside the proved translation, scalar, additive, and affine
-  boundaries.
-- [ ] Added 2026-08-17 — Prove or exclude indefinite fresh-cofactor absorption
-  by degree-$\Omega(n)$ moving legal cores.
-- [ ] Added 2026-08-16 — Re-enter the distinguished zero target only through
-  an anchored nonface, large-span incompatibility, or row-scale moving-core
-  theorem.
+- [ ] Added 2026-08-19 — Quantify the `EIS-R14` spectral gap as a function of
+  $M$ and reach a nontrivial growing-modulus regime.
+- [ ] Added 2026-08-19 — Prove
+  $\max_{r\bmod D}N_{\rho,D}^{\mathrm{root}}(r)<n$, or a zero-specific
+  pointwise bound strong enough to force the rooted zero count below $n$.
+- [ ] Added 2026-08-19 — Upgrade the `EIS-R12` macroscopic-capacity gate to
+  legal containment or exclusion of row-scale full-$D$ neutral moves with
+  the OAC skip restrictions visible.
+- [ ] Added 2026-08-18 — Compress the target-anchored legal polynomial strongly
+  enough to exclude its positive cleared multiple of $D$ while staying below
+  the $c_*$ loss budget.
+- [ ] Added 2026-08-19 — Classify contained ambient principal rectangles under
+  `EIS-R15`, then treat truncated and multi-generator filters separately.
+- [ ] Added 2026-08-19 — Decide whether oriented `EIS-R7.1` moves generate each
+  existing $(13,8)$ exact mass class and yield a unique terminal sink before
+  retaining a refinement-normal-form program.
+- [ ] Added 2026-08-16 — Exclude the distinguished full-$D$ mass coset on a
+  stated infinite cycle-facing row class.
 
 ### Computation Gate
 
 - [ ] Added 2026-08-16 — Before any endpoint-image probe, preregister the exact
   statistic, strata, root/rotation convention, null model, competing
-  prediction, and falsification threshold. No probe is currently active.
+  prediction, and falsification threshold. Broad pair search is paused; no
+  probe is currently active.
+- [x] Added 2026-08-18 — Preregister and implement the four Direction-12 exact
+  audits over the pinned endpoint census, with streamed checkpoints, focused
+  tests, and a detached launch wrapper; complete the exact production run and
+  the separately preregistered high-row witness series.
+- [ ] Added 2026-08-19 — Require separate authorization and preregistration
+  before the existing-data `EIS-R7.1` rewrite-graph sink audit. Further
+  meet/join, chain-convexity, and combined signature sampling is closed.
 
 ## P1 — Research Document Integrity
 

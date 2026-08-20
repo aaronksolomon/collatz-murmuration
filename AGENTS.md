@@ -83,6 +83,14 @@ uv run pytest tests/test_probe_<name>.py -v
 - Do not move or rewrite notebooks until their reusable code and test cases have been inventoried.
 - Do not remove generated-looking files without user approval.
 - Keep PDFs untracked unless the user explicitly approves a specific file.
+- A research workspace's `prompts/` folder is reserved for external-agent
+  handoff artifacts explicitly requested by the user. Do not place automatic
+  compute reports, probe preregistrations, run manifests, or implementation
+  notes there.
+- Store probe preregistrations in the workspace's `preregistrations/` folder.
+  When a compact intermediate compute return is useful in addition to the
+  required `working_data/` manifest and work-ledger entry, store it under the
+  workspace's `compute-returns/` folder. Create either folder as needed.
 
 **Probe outputs**
 
@@ -97,13 +105,14 @@ uv run pytest tests/test_probe_<name>.py -v
   `working_data/*summary*.md` (not separate per-run notes) as an operational
   manifest cross-linking CSVs, logs, checkpoints, commands, exact domains,
   and terminal counters. Avoid extended narrative interpretation there.
-- After every completed compute round, create or update one compact factual
-  compute return with an ISO-dated filename under the workspace `prompts/`
-  folder. Follow the established APS format: compact mathematical compute
+- After every completed compute round, update the durable `working_data/`
+  manifest and add one compact factual work-ledger entry. If a separate
+  intermediate return is needed, put it in the workspace `compute-returns/`
+  folder and follow the established APS format: compact mathematical compute
   statement, exact statistics, selected interesting cases if any, and
   artifacts/scope boundary. Include no interpretation, proof-route choice, or
-  strategic recommendation. This is the default theory-handoff artifact; do
-  not duplicate the wordier `working_data/` narrative in it.
+  strategic recommendation. Create a file under `prompts/` only when the user
+  explicitly requests an external-agent handoff.
 - For plots: save PNGs under `working_data/`; link from the relevant research note.
 
 **Research terminology**
@@ -160,9 +169,10 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 
 **External GPT Pro theory handoff (current)**
 
-- The current default is direct user submission to GPT Pro. Codex prepares a
-  dated prompt under the relevant research workspace's `prompts/` subfolder;
-  it does not submit the prompt or invoke an external model.
+- The current default is direct user submission to GPT Pro. When the user
+  explicitly requests a handoff, Codex prepares a dated prompt under the
+  relevant research workspace's `prompts/` subfolder; it does not submit the
+  prompt or invoke an external model.
 - “Prepare,” “draft,” or “package” means create or update prompt artifacts
   only. “Run,” “execute,” or “launch” means actually start a model or process,
   or execute a shell command, and requires an explicit user request.

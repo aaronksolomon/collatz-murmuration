@@ -14,10 +14,16 @@ excluded legal channel.
   to the one active sequential direction epoch.
 - [Current debt pointer](./ia-current-debt-matrix.md) — compatibility path to
   the debts embedded in the active direction.
-- [Endpoint Coverage and Synchronization](./endpoint-image-tractability/) —
-  active Direction 11 workspace and theorem layer for collision circuits,
-  automatic linear-scale divisor coverage, joint CRT faces, and moving-core
-  full-modulus synchronization.
+- [Endpoint Image Tractability](./endpoint-image-tractability/) —
+  active Direction 12 workspace and theorem layer for injective positive-mass
+  coding, primitive shape capacity, fixed-modulus affine return and target
+  shattering, growing-modulus analysis, and anchored compression.
+- [Root-Word Zero Exclusion](./root-word-zero-exclusion/) — post-Direction-12
+  theory-return workspace proving the adjacent-rotation zero projector,
+  backward-block ternary separation, low-height run-complexity bounds, and
+  first-surviving-row defect/support/rung floors, plus the truncation-aware
+  principal-filter exclusion and two-generator restrictions; its local
+  direction is active under IA Direction 12.
 - [Workspace disposition review](./ia-workspace-disposition-review-2026-08-10.md)
   — frozen post-Direction-10 predecessor review.
 - [Fixed-row noncompression](./fixed-row-noncompression/) — frozen Direction
@@ -40,7 +46,7 @@ excluded legal channel.
   its remaining split signatures arithmetically.
 - [Cross-row structure](./cross-row-structure/) — verified Group B--D theorem
   source for determinant/order arithmetic, legal-core transport,
-  resultant/recurrence constraints, and Farey-coupled defects. Direction 11
+  resultant/recurrence constraints, and Farey-coupled defects. Direction 12
   retains its fixed-core/fresh-cofactor interface and otherwise uses it as
   calibration.
 - [Actual-orbit packing](./actual-orbit-packing/) — audited first theory return
@@ -50,7 +56,7 @@ excluded legal channel.
   identities, and affine trace identity. Its final Direction-10 local strategy
   is frozen in
   [AOP Direction 05](./actual-orbit-packing/directions/AOP-DIR-05.md); it is
-  not a parallel active strategy under Direction 11.
+  not a parallel active strategy under Direction 12.
 - [Space--scale rigidity](./space-scale-rigidity/) — completed Direction 09
   source for the global legal mask-chain zero fiber, canonical tower
   reconstruction, capacity barrier, and exact small-row activity census.
@@ -109,7 +115,8 @@ excluded legal channel.
   cylinder, pin, and noncoprime-sheet module.
 
 Unproved interfaces and current priorities are maintained in
-[Direction 11](./directions/ia-directions-11.md). Direction 10 preserves the
+[Direction 12](./directions/ia-directions-12.md). Direction 11 preserves the
+completed endpoint-coverage/collision epoch, Direction 10 preserves the
 completed post-compression strategy, Direction 09 preserves the
 completed space--scale strategy, Direction 08 preserves the completed SZA
 strategy, Direction 07 preserves the earlier OAC-led strategy,
@@ -151,9 +158,10 @@ Each retained workspace states its current role in its own README.
 | [Wall unification](./wall-unification/) | Retained lift, carry, first-loss, and closure-gap source library. |
 | [Word-floor exclusion](./word-floor-exclusion/) | Frozen Archimedean classification module; its standalone terminal route is closed. |
 | [Order-Apéry carry](./order-apery-carry/) | Retained all-row positive theorem source; ER and MCC are secondary open interfaces rather than current IA P0. |
-| [Endpoint Coverage and Synchronization](./endpoint-image-tractability/) | Active Direction 11 strategy, results, audit, snapshots, and append-only ledger. |
+| [Endpoint Image Tractability](./endpoint-image-tractability/) | Active Direction 12 and local EIS Direction 01 strategy, `EIS-R1`--`EIS-R15`, audits, snapshots, and append-only ledger. |
+| [Root-Word Zero Exclusion](./root-word-zero-exclusion/) | Verified post-EIS theorem source for `RWZ-R1`--`RWZ-R9`, including the truncation-aware principal-filter exclusion; IA direction unchanged. |
 | [Fixed-row noncompression](./fixed-row-noncompression/) | Frozen Direction 10 synthesis and novelty-gate source after closure of the developed fixed-row compression program. |
-| [Cross-row structure](./cross-row-structure/) | Verified theorem source for cross-row arithmetic, legal-core transport, and coupled Farey defects; fresh-cofactor input to Direction 11. |
+| [Cross-row structure](./cross-row-structure/) | Verified theorem source for cross-row arithmetic, legal-core transport, and coupled Farey defects; moving-core input to Direction 12. |
 | [Actual-orbit packing](./actual-orbit-packing/) | Retained theorem source for actual-cycle state spacing, mod-$3$/valuation packing, first-hit lifts, exact orbit cylinders, capacity criteria, excursion rows, and the whole-language affine trace. |
 | [Space--scale rigidity](./space-scale-rigidity/) | Completed global mask-chain zero-fiber, space--scale capacity, and adversarial-census source workspace. |
 | [Sparse zero-avoidance](./sparse-zero-avoidance/) | Locally dormant source for exact failed-route boundaries and surviving SZA theorems. |
@@ -189,7 +197,7 @@ The public explainer has a separate
 
 - [`archive/`](./archive/) — superseded IA plans, completed process records,
   early proof programs, and frozen high-level research artifacts.
-- [`directions/`](./directions/) — active Direction 11 plus frozen sequential
+- [`directions/`](./directions/) — active Direction 12 plus frozen sequential
   predecessors.
 - [`state-packets/archive/`](./state-packets/archive/) — predecessor packets
   and completed Packet 06 construction audits.
