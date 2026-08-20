@@ -1,0 +1,1158 @@
+# Strategic judgment
+
+The most promising zero-exclusion pivot is **not** ordinary endpoint collision theory. Generic collisions remain target-blind and gauge-dependent. The useful root-word object is instead a collision forced specifically by cyclic rotation:
+
+[
+\boxed{
+\rho(w)\equiv0\pmod D
+\iff
+\rho(w)\equiv\rho(\sigma w)\pmod D,
+}
+]
+
+where (\sigma) is one-step cyclic rotation.
+
+That identity turns the distinguished zero fiber into an exact **cyclic self-collision count with no false positives**. More importantly, once a zero word is interpreted as an actual integer orbit, repeated local blocks among its cyclic roots force large (2)-adic or (3)-adic separation between orbit states. Combining this with the recent scaled-state ordering and low-height estimates yields a substantial new theorem: on the displayed closest row, a hypothetical cycle must have tens of millions of temporal changes and over one hundred million positive zero-runs.
+
+The following are new deductions from the supplied theorem stack, not yet repository-promoted results. The proofs are short enough for direct audit.
+
+The exact common zero fiber remains the one unresolved positive coprime statement.  The legal language has size (\binom nu/n) and an exact descent-rank distribution. 
+
+---
+
+# I. The exact cyclic-root zero projector
+
+Let
+
+[
+\mathcal W_{n,u}
+:=
+{w\in{0,1}^n:|w|_1=u},
+]
+
+and let (\sigma w) denote the left cyclic rotation. Write the first bit as (b_0).
+
+Using the standard concatenation law for (\rho), one obtains the exact integer identities
+
+[
+\rho(\sigma w)
+==============
+
+\begin{cases}
+\dfrac{\rho(w)}2,&b_0=0,[2mm]
+\dfrac{3\rho(w)+D}{2},&b_0=1.
+\end{cases}
+\tag{1}
+]
+
+Consequently,
+
+[
+\rho(\sigma w)-\rho(w)
+\equiv
+\frac{2b_0-1}{2}\rho(w)
+\pmod D.
+\tag{2}
+]
+
+Because (D) is odd, ((2b_0-1)/2) is a unit modulo (D). Therefore:
+
+[
+\boxed{
+\rho(\sigma w)\equiv\rho(w)\pmod D
+\iff
+\rho(w)\equiv0\pmod D.
+}
+\tag{3}
+]
+
+This is the first collision statistic in the program that is simultaneously:
+
+* genuinely target-specific;
+* exact;
+* linear in the rooted-word population rather than quadratic;
+* free of nonzero collision contamination;
+* invariant under no arbitrary endpoint gauge.
+
+Define the adjacent rotational collision count
+
+[
+\operatorname{RotCol}*{n,u}
+:=
+#{w\in\mathcal W*{n,u}:
+\rho(\sigma w)\equiv\rho(w)\pmod D}.
+]
+
+Then
+
+[
+\boxed{
+\operatorname{RotCol}_{n,u}
+===========================
+
+R_D(0),
+}
+\tag{4}
+]
+
+where
+
+[
+R_D(r)
+:=
+#{w\in\mathcal W_{n,u}:\rho(w)\equiv r\pmod D}.
+]
+
+Direction 11 kept rooted words, necklaces, and legal roots separate because rotation legality had not been audited.  For exclusion, the weaker fact already suffices:
+
+* (\gcd(n,u)=1) implies every weight-(u) word is primitive;
+* a zero word has (n) distinct rotations;
+* every rotation is again zero.
+
+Hence
+
+[
+\boxed{
+R_D(0)\in n\mathbb Z_{\ge0},
+\qquad
+R_D(0)<n
+\Longrightarrow
+\text{no positive coprime cycle on the row}.
+}
+\tag{5}
+]
+
+After the standard cycle-lemma/maximal-root convention audit, this should sharpen to
+
+[
+R_D(0)
+======
+
+n,N_\chi(0),
+\tag{6}
+]
+
+because the legal-root population has exactly the necklace cardinality (\binom nu/n). The implication in (5), however, does not require that audit.
+
+## Higher rotational shifts
+
+If the first (j) bits contain (K_j) one-bits, then
+
+[
+\boxed{
+\rho(\sigma^j w)
+\equiv
+3^{K_j}2^{-j}\rho(w)
+\pmod D.
+}
+\tag{7}
+]
+
+Therefore
+
+[
+\rho(\sigma^j w)=\rho(w)\pmod D
+\iff
+\frac{D}{g_j(w)}\mid\rho(w),
+]
+
+where
+
+[
+g_j(w)
+:=
+\gcd(D,3^{K_j}-2^j).
+\tag{8}
+]
+
+Thus:
+
+* (j=1) is the exact full-zero projector because (3^{K_1}-2\in{-1,1});
+* (j>1) detects partial coverage and resonance;
+* higher-shift collision statistics should not be conflated with zero.
+
+The cross-row determinant bounds imply that (g_j) can be large only when the prefix determinant
+
+[
+d_j:=nK_j-uj
+]
+
+is arithmetically resonant; small (|d_j|) forces very little shared torsion. 
+
+---
+
+# II. Exact affine-transfer trace formulation
+
+On (\mathbb Z/D\mathbb Z), define
+
+[
+F_0(x)=\frac x2,
+\qquad
+F_1(x)=\frac{3x+1}{2},
+]
+
+and let (P_0,P_1) be their permutation matrices.
+
+Set
+
+[
+A_{n,u}
+:=
+[y^u](P_0+yP_1)^n.
+\tag{9}
+]
+
+Every weight-(u), length-(n) word has linear coefficient
+
+[
+3^u2^{-n}\equiv1\pmod D.
+]
+
+Therefore its affine action modulo (D) is a pure translation:
+
+[
+F_w(x)
+======
+
+x+2^{-n}\rho(w)\pmod D.
+\tag{10}
+]
+
+It follows that (A_{n,u}) is circulant, with entries equal to rooted endpoint multiplicities up to the harmless unit scaling (2^{-n}). A nonzero translation has no fixed point, while the zero translation fixes all (D) points. Consequently,
+
+[
+\boxed{
+\operatorname{tr}A_{n,u}
+========================
+
+D,R_D(0).
+}
+\tag{11}
+]
+
+After legal-root reconciliation,
+
+[
+\boxed{
+\operatorname{tr}[y^u](P_0+yP_1)^n
+==================================
+
+nD,N_\chi(0).
+}
+\tag{12}
+]
+
+This gives exact exclusion criteria:
+
+[
+\boxed{
+\operatorname{tr}A_{n,u}<nD
+\Longrightarrow
+\operatorname{tr}A_{n,u}=0
+\Longrightarrow
+N_\chi(0)=0,
+}
+\tag{13}
+]
+
+and, more strongly but less target-specifically,
+
+[
+\boxed{
+\max_{r\bmod D}R_D(r)<n
+\Longrightarrow
+N_\chi(0)=0.
+}
+\tag{14}
+]
+
+This is the correct global root-collision target. One does **not** need a full local limit theorem or an asymptotic formula. Because of the (n)-fold rotational quantization, any bound
+
+[
+R_D(0)=o(n)
+\tag{15}
+]
+
+would force exact vanishing.
+
+## Why this remains difficult
+
+The sparse-support theorem rules out ordinary equidistribution and forces exponentially large aggregate Fourier energy.  It does not rule out a pointwise trace estimate such as (13), because the nontrivial Fourier terms may be large individually while cancelling in the signed target sum.
+
+On the Fourier basis, (P_0) and (P_1) generate the frequency walk
+
+[
+k\longmapsto \frac k2,
+\qquad
+k\longmapsto\frac{3k}{2},
+]
+
+with the (1)-branch carrying an additional phase. After exactly (u) one-steps and (n-u) zero-steps, the frequency returns because (3^u2^{-n}=1\pmod D). Thus the trace is a sum over closed multiplicative-frequency walks.
+
+A realistic theorem target is therefore:
+
+> **Growing-modulus positive-girth theorem.**
+> The coefficient-(u) affine walk has fewer than (n) identity-return words when (D=2^n-3^u>1).
+
+Fixed-(Q) spectral mixing is not enough. The modulus grows like (2^n), and the needed statement is almost-injectivity at the distinguished identity, not ordinary expansion.
+
+---
+
+# III. A stronger root-word route: backward-block separation
+
+The global trace route is elegant but analytically hard. A more coercive root-word argument is available once a zero word is interpreted as an actual integer cycle.
+
+Recall
+
+[
+w(L)
+====
+
+(1,0^{g_0})\cdots(1,0^{g_{u-1}}),
+\qquad
+g_t=a_t+L_t-L_{t+1}\ge0.
+\tag{16}
+]
+
+The odd states obey
+
+[
+x_{t+1}
+=======
+
+\frac{3x_t+1}{2^{g_t+1}}.
+\tag{17}
+]
+
+The descent rank is
+
+[
+\delta(L)=|{t:g_t>0}|.
+]
+
+## 1. Equal past run blocks force ternary separation
+
+For (s\ge1), define the cyclic past block
+
+[
+B_s(t)
+:=
+(g_{t-s},\ldots,g_{t-1}).
+]
+
+If
+
+[
+B_s(t)=B_s(t'),
+]
+
+then composition of the same (s) odd-step maps gives
+
+[
+x_t-x_{t'}
+==========
+
+\frac{3^s}{2^N}
+\bigl(x_{t-s}-x_{t'-s}\bigr)
+]
+
+for the same integer (N). Since both current states are integers and (3) is coprime to (2),
+
+[
+\boxed{
+3^s\mid x_t-x_{t'}.
+}
+\tag{18}
+]
+
+In a least-period cycle, distinct odd phases have distinct states. Therefore, if a set of odd states lies in an interval of width (W<3^s), their past (s)-blocks must all be distinct.
+
+This is a true zero-facing collision theorem: equal local root words would force an actual state collision.
+
+## 2. Low bridge height gives a small state window
+
+XRS-R12 gives the Farey/Knight reordered states
+
+[
+\widetilde x_r
+==============
+
+2^{H-L_r^{\mathrm K}}x_{t(r)}
+]
+
+with
+
+[
+\widetilde x_0
+<
+\widetilde x_1
+<
+\cdots
+<
+\widetilde x_{u-1}
+<
+2\widetilde x_0.
+]
+
+
+
+On a strict upper-record closest row, CCA-R9 gives
+
+[
+x_0=x_{\min}.
+]
+
+
+
+Since (t(0)=0) and (L_0=0),
+
+[
+\widetilde x_0=2^Hx_{\min}.
+]
+
+Hence every phase with (L_t=\ell) satisfies
+
+[
+2^\ell x_{\min}
+\le x_t
+<
+2^{\ell+1}x_{\min}.
+\tag{19}
+]
+
+In particular, all phases with (L_t\le h) lie in an interval of width
+
+[
+\boxed{
+W_h<(2^{h+1}-1)x_{\min}.
+}
+\tag{20}
+]
+
+Let
+
+[
+\operatorname{low}_h(L)
+=======================
+
+|{t:L_t\le h}|.
+]
+
+If
+
+[
+3^s>(2^{h+1}-1)x_{\min},
+\tag{21}
+]
+
+then the preceding (s)-blocks (B_s(t)) are distinct over all these low-height phases. Therefore
+
+[
+\boxed{
+\operatorname{low}_h(L)
+\le p_g(s),
+}
+\tag{22}
+]
+
+where (p_g(s)) is the number of distinct cyclic length-(s) blocks in the run sequence (g).
+
+---
+
+# IV. Run-complexity bounds and new cycle restrictions
+
+The lower bound (22) becomes coercive because (p_g(s)) has two elementary upper bounds.
+
+## 1. Descent-rank bound
+
+The sequence (g) has exactly (\delta) nonzero entries. Every length-(s) block not equal to (0^s) begins within (s) cyclic positions of one of those entries. Hence
+
+[
+\boxed{
+p_g(s)\le1+s\delta.
+}
+\tag{23}
+]
+
+Combining with (22),
+
+[
+\boxed{
+\delta(L)
+\ge
+\left\lceil
+\frac{\operatorname{low}_h(L)-1}{s}
+\right\rceil.
+}
+\tag{24}
+]
+
+## 2. Temporal-change and coarea bounds
+
+Define
+
+[
+\eta(L)
+:=
+|{t:L_t\ne L_{t+1}}|.
+]
+
+Since
+
+[
+g_t-a_t=L_t-L_{t+1},
+]
+
+the run sequence (g) differs from the mechanical increment sequence (a) at exactly (\eta) positions.
+
+The rational mechanical sequence (a) has at most (s+1) distinct cyclic length-(s) factors. Changing one coordinate can affect at most (s) factor starts. Therefore
+
+[
+\boxed{
+p_g(s)\le s+1+s\eta.
+}
+\tag{25}
+]
+
+Consequently,
+
+[
+\boxed{
+\eta(L)
+\ge
+\left\lceil
+\frac{\operatorname{low}_h(L)-s-1}{s}
+\right\rceil.
+}
+\tag{26}
+]
+
+Because (L) is cyclic,
+
+[
+\sum_t|L_{t+1}-L_t|
+===================
+
+2\operatorname{rise}(L),
+]
+
+so
+
+[
+\eta\le2\operatorname{rise}(L).
+]
+
+Also, every changing edge has at least one positive endpoint, giving
+
+[
+\eta\le2\sigma(L),
+\qquad
+\sigma(L)=|{t:L_t>0}|.
+]
+
+Thus
+
+[
+\boxed{
+\operatorname{rise}(L)
+\ge
+\left\lceil\frac{\eta(L)}2\right\rceil,
+\qquad
+\sigma(L)
+\ge
+\left\lceil\frac{\eta(L)}2\right\rceil.
+}
+\tag{27}
+]
+
+Since the exact coarea is
+
+[
+B(L)=2\operatorname{rise}(L),
+]
+
+this also yields a zero-specific coarea floor.
+
+These inequalities are not endpoint-distribution heuristics. They follow from actual integer-state separation and local word complexity.
+
+---
+
+# V. Concrete application to the displayed closest row
+
+Consider the row
+
+[
+(n,u,z)
+=======
+
+(217{,}976{,}794{,}617,,
+137{,}528{,}045{,}312,,
+80{,}448{,}749{,}305).
+\tag{28}
+]
+
+CCA-R11 establishes
+
+[
+2^{71}\le x_{\min}<2^{75}
+]
+
+and gives a general exact lower formula for (\operatorname{low}_h(L)). 
+
+Evaluating that formula at (h=8) by interval arithmetic gives
+
+[
+\boxed{
+\operatorname{low}_8(L)
+\ge
+6{,}183{,}983{,}786.
+}
+\tag{29}
+]
+
+For those phases,
+
+[
+W_8
+<
+(2^9-1)2^{75}
+=============
+
+511\cdot2^{75}.
+]
+
+The exact integer comparison
+
+[
+511\cdot2^{75}<3^{53}
+]
+
+holds. Therefore the preceding (53)-blocks in the odd-run sequence must be distinct at all (6.18) billion low-height phases.
+
+Equations (24)–(27) now give:
+
+[
+\boxed{
+\delta(L)
+\ge
+\left\lceil
+\frac{6{,}183{,}983{,}786-1}{53}
+\right\rceil
+============
+
+116{,}678{,}940,
+}
+\tag{30}
+]
+
+[
+\boxed{
+\eta(L)
+\ge
+\left\lceil
+\frac{6{,}183{,}983{,}786-54}{53}
+\right\rceil
+============
+
+116{,}678{,}939,
+}
+\tag{31}
+]
+
+and hence
+
+[
+\boxed{
+\operatorname{rise}(L)\ge58{,}339{,}470,
+\qquad
+\sigma(L)\ge58{,}339{,}470,
+}
+\tag{32}
+]
+
+[
+\boxed{
+B(L)=2\operatorname{rise}(L)
+\ge116{,}678{,}940.
+}
+\tag{33}
+]
+
+For comparison, the retained universal restrictions were
+
+[
+\delta\ge41,
+\qquad
+\sigma\ge1867.
+]
+
+
+
+Thus, on this row, root-block separation strengthens the established floors by approximately:
+
+[
+\delta:\quad
+41\longrightarrow116{,}678{,}940,
+]
+
+[
+\sigma:\quad
+1{,}867\longrightarrow58{,}339{,}470.
+]
+
+## Rung consequence
+
+OAC-R17 gives
+
+[
+j
+\ge
+\left\lfloor
+\frac{\sigma(L)}
+{48(\Lambda-1)}
+\right\rfloor.
+]
+
+
+
+Using (32) and the exact row value of (\Lambda),
+
+[
+\boxed{
+j
+\ge
+1{,}352{,}472{,}082{,}896{,}411{,}196.
+}
+\tag{34}
+]
+
+The previous promoted floor on this row was
+
+[
+43{,}282{,}281{,}768{,}545.
+]
+
+Thus the root-block theorem raises the rung floor by a factor of approximately (31{,}248).
+
+The same substitution into the CCA root-loss bound gives the modestly stronger state estimate
+
+[
+x_{\min}
+<
+3.679237078\times10^{22},
+\tag{35}
+]
+
+while retaining (x_{\min}<2^{75}), so the (s=53) block separation remains stable under one bootstrap iteration.
+
+This is presently the strongest concrete zero-facing deduction I see from the combined CCA, XRS, and root-word structures.
+
+---
+
+# VI. A general height–rank tradeoff
+
+The argument can also be applied separately at every exact height.
+
+Let
+
+[
+N_\ell:=|{t:L_t=\ell}|,
+\qquad
+R_x:=\lceil\log_3 x_{\min}\rceil.
+]
+
+At height (\ell), the states lie in an interval of width less than
+
+[
+2^\ell x_{\min}.
+]
+
+Choose
+
+[
+s_\ell
+:=
+1+\left\lfloor
+\log_3(2^\ell x_{\min})
+\right\rfloor.
+]
+
+Then preceding (s_\ell)-blocks are distinct at that height, so
+
+[
+N_\ell\le1+\delta s_\ell.
+]
+
+Summing over (0\le\ell\le H),
+
+[
+\boxed{
+u
+\le
+H+1+
+\delta
+\sum_{\ell=0}^{H}
+\left(
+1+\left\lfloor
+\log_3(2^\ell x_{\min})
+\right\rfloor
+\right).
+}
+\tag{36}
+]
+
+Consequently,
+
+[
+\boxed{
+\delta
+\ge
+\frac{u-H-1}
+{\displaystyle
+\sum_{\ell=0}^{H}
+\left(
+1+\lfloor\log_3(2^\ell x_{\min})\rfloor
+\right)}.
+}
+\tag{37}
+]
+
+Asymptotically,
+
+[
+\delta
+\gtrsim
+\frac{u}
+{(H+1)
+\left(
+\log_3x_{\min}
++\frac12H\log_32
+\right)}.
+\tag{38}
+]
+
+This is an actual-orbit height–rank tradeoff distinct from the existing plateau bound. It excludes simultaneous small height and small descent rank on any upper-record cycle-facing row.
+
+---
+
+# VII. Secondary zero route: neutral filters must be multiscale
+
+The weighted-ideal route remains conditional because arithmetic equality does not automatically produce a contained neutral filter. The exact neutral-deletion and rung-descent implications are established.  The first-crossing analysis also shows that any exact cycle-facing descent must use a higher skip (m\ge2), (m\not\equiv1\pmod8). 
+
+Nevertheless, one can now obtain a strong restriction on any such filter.
+
+Let a nonempty upper filter (F) have boundary generators
+
+[
+(p_1,q_1),\ldots,(p_b,q_b),
+\qquad
+p_1<\cdots<p_b,
+\qquad
+q_1>\cdots>q_b.
+]
+
+Put
+
+[
+t_i:=u-q_i,
+\qquad
+p_0:=0,
+]
+
+[
+c_1:=2^{p_1}-1,
+\qquad
+c_i:=2^{p_i}-2^{p_{i-1}}
+\quad(i\ge2).
+]
+
+Then direct strip summation gives
+
+[
+\boxed{
+S_+(F)
+======
+
+\sum_{i=1}^b
+2^{t_i-2}c_i
+\left(
+3^{u-t_i}-2^{u-t_i}
+\right).
+}
+\tag{39}
+]
+
+The cell condition implies
+
+[
+p_i<\frac zu,t_i.
+\tag{40}
+]
+
+Suppose (D\mid S_+(F)), and define
+
+[
+\Lambda:=\frac{2^n}{3^u},
+\qquad
+\varepsilon:=\log_2\Lambda,
+\qquad
+L_b:=
+\log_2\frac{b\Lambda}{\Lambda-1}.
+]
+
+Because the first summand in (39) has a unique least (2)-adic valuation,
+
+[
+\boxed{
+\nu_2(S_+(F))=t_1-2.
+}
+\tag{41}
+]
+
+A comparison with (D/3^u=\Lambda-1) then yields
+
+[
+\boxed{
+t_1<L_b.
+}
+\tag{42}
+]
+
+After dividing out (2^{t_1-2}) and rearranging the neutral equation, one obtains an integer divisible by (2^{u-t_1}). Its Archimedean size gives
+
+[
+\boxed{
+t_b>
+\frac{u-L_b-\varepsilon}{\log_2 3}.
+}
+\tag{43}
+]
+
+Thus every full-(D) neutral filter must simultaneously have:
+
+[
+t_1=O(\log u),
+\qquad
+t_b\ge
+\frac{u}{\log_2 3}-O(\log u)
+]
+
+on closest rows. Equivalently, it must contain one boundary generator very near (q=u) and another with approximately
+
+[
+q
+\le
+\left(
+1-\frac1{\log_2 3}
+\right)u+O(\log u)
+==================
+
+0.369070\ldots,u+O(\log u).
+]
+
+It is necessarily a genuinely two-scale object.
+
+## Principal neutral filters are asymptotically excluded
+
+For (b=1), equations (42)–(43) require one number (t) to satisfy both inequalities. Hence no principal neutral filter exists whenever
+
+[
+\boxed{
+\log_2\frac{\Lambda}{\Lambda-1}
+\le
+\frac{u-\varepsilon}{1+\log_2 3}.
+}
+\tag{44}
+]
+
+The logarithmic-form estimate already imported into the packet implies
+
+[
+\log\frac{\Lambda}{\Lambda-1}=O(\log u),
+]
+
+whereas the right side of (44) is linear in (u).  Therefore:
+
+[
+\boxed{
+\text{only finitely many positive coprime rows can support a principal
+full-}D\text{ neutral filter}.}
+\tag{45}
+]
+
+An explicit audit using the same Laurent constants should determine whether the finite threshold lies below the known positive-cycle period floor. If it does, the principal exact-MCC branch closes completely.
+
+## Generator cascade
+
+The same proof gives a recursive restriction on the boundary depths. Before (t_k) reaches the macroscopic threshold in (43),
+
+[
+\boxed{
+t_{k+1}+p_k
+<
+(\log_2 3)t_k+L_b+\varepsilon.
+}
+\tag{46}
+]
+
+On closest rows, this implies
+
+[
+\boxed{
+b
+\ge
+\log_{\log_2 3}u
+----------------
+
+# O(\log\log u)
+
+## 1.505007\ldots\log_2u
+
+O(\log\log u).
+}
+\tag{47}
+]
+
+Thus bounded-corner neutral filters are also asymptotically excluded.
+
+This does not prove MCC. It says that any successful exact descent must already possess row-scale support and logarithmically growing boundary complexity.
+
+---
+
+# VIII. Which route is now most likely to close zero?
+
+## 1. Immediate primary route: low-state run-language exclusion
+
+The strongest presently productive route is:
+
+[
+\boxed{
+\text{many low states}
+\Longrightarrow
+\text{many distinct short past run blocks}
+\Longrightarrow
+\text{large legal-language complexity}.
+}
+]
+
+The new theorem has already converted the displayed row into the requirement
+
+[
+|{B_{53}(t):L_t\le8}|
+\ge6{,}183{,}983{,}786.
+\tag{48}
+]
+
+The next theorem should upper-bound this **conditioned block language**, not the full endpoint image:
+
+[
+\mathscr B_{s,h}(L)
+:=
+{B_s(t):L_t\le h}.
+]
+
+A useful discharge would be
+
+[
+\boxed{
+|\mathscr B_{53,8}(L)|
+<
+6{,}183{,}983{,}786
+}
+\tag{49}
+]
+
+under the exact legal, mechanical-loss, coarea, and cycle-facing constraints of the displayed row.
+
+This is much narrower than full row exclusion:
+
+* the block length is only (53);
+* the terminal height is at most (8);
+* the target is an ordinary local-language cardinality;
+* no modulus of size (D) appears;
+* every violation has a short explicit block witness.
+
+The adversarial question is whether a legal height path can manufacture six billion distinct 53-run predecessor blocks while still obeying the exact root-loss budget. If it can, the route is sharply falsified. If it cannot, the first candidate row is excluded.
+
+## 2. Highest-upside global route: affine positive girth
+
+The exact root-transfer target is
+
+[
+\boxed{
+\operatorname{tr}[y^u](P_0+yP_1)^n<nD.
+}
+\tag{50}
+]
+
+Equivalently,
+
+[
+\operatorname{RotCol}_{n,u}<n.
+]
+
+This would prove full row exclusion directly.
+
+The correct analytic framing is not mixing but **positive girth**:
+
+> No positive word of length (n), with exactly (u) occurrences of (F_1), represents the identity translation modulo (D=2^n-3^u).
+
+A viable proof probably needs an inverse theorem:
+
+[
+\text{identity return}
+\Longrightarrow
+\text{low-complexity arithmetic or word structure},
+]
+
+followed by exclusion of that structure using legality, root ordering, or the multiscale neutral-filter theorem.
+
+## 3. Secondary bridge: collision-to-containment rectification
+
+A root or endpoint concentration theorem may produce a signed full-(D) relation. OAC requires a one-sided contained upper filter. The missing theorem must therefore be explicitly typed:
+
+> A cycle-facing rooted identity either violates the run-language bounds, or produces a contained full-(D) neutral upper filter.
+
+The multiscale theorem then says that this filter must have:
+
+* a top boundary generator within (O(\log u)) of (q=u);
+* a lower generator below approximately (0.36907u);
+* unbounded corner count;
+* and a permitted higher skip (m\ge2,\ m\not\equiv1\pmod8).
+
+That is a much narrower rectification target than unrestricted MCC.
+
+---
+
+# IX. Recommended next sequence
+
+1. **Proof-audit and promote the adjacent-rotation projector and affine trace identities.**
+   These replace ordinary collision moments with an exact zero-specific collision object.
+
+2. **Proof-audit and promote the backward-block separation theorem.**
+   The required ingredients are only the odd-state recurrence, XRS scaled-state ordering, and the rational-mechanical factor-complexity bound.
+
+3. **Certify the (h=8,s=53) numerical application by rational interval arithmetic.**
+   This should promote the floors
+   [
+   \delta\ge116{,}678{,}940,\qquad
+   \sigma,\operatorname{rise}\ge58{,}339{,}470,
+   ]
+   and the updated rung floor.
+
+4. **Attack the conditioned block language (\mathscr B_{53,8}) adversarially.**
+   First attempt to construct legal height paths saturating the required (6.18)-billion block count under the exact loss and coarea budgets. This can be explored with small-state symbolic or dynamic-programming models; it does not require enumerating the giant row.
+
+5. **In parallel, audit the multiscale neutral-filter theorem and insert explicit Laurent constants.**
+   The first objective is complete principal-neutral-filter exclusion above the established cycle scale.
+
+The root-word pivot therefore does more than keep the route open. It produces a new zero-specific mechanism with immediate quantitative force:
+
+[
+\boxed{
+\text{a hypothetical cycle must encode billions of distinct short
+predecessor words among states lying in a narrow Archimedean window}.
+}
+]
+
+The next hard edge is no longer generic endpoint behavior. It is whether the legal near-mechanical height path has enough local language entropy to realize that requirement.

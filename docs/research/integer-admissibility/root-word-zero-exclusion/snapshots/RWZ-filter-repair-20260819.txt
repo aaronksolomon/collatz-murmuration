@@ -1,0 +1,1255 @@
+# Verdict
+
+The audit is correct. Equation (39) is the mass of the **ambient staircase**, not of a general upper filter truncated by (I(L)). The original formulas (41), (43), and the generator cascade (46)–(47) therefore must be withdrawn at general scope.
+
+There is, however, a substantial repair:
+
+[
+\boxed{
+\text{truncation destroys the nominal ambient valuation, but it leaves an
+exact valuation determined by the actual top row of }F.
+}
+]
+
+This yields:
+
+1. an exact formula for the truncated mass;
+2. an exact binary valuation;
+3. a ternary tail divisor;
+4. a two-sided edge budget for every neutral filter;
+5. a structured root-word collision formulation;
+6. a complete exclusion of **principal neutral filters on the displayed closest row**;
+7. severe new restrictions on the two-generator branch.
+
+The weighted-ideal theorem itself remains intact: an actual contained upper filter (F\subseteq I(L)) is neutral exactly when (D\mid S_+(F)), and only such an actual contained filter gives the exact rung descent.   This repair is consistent with the packet’s explicit arithmetic-to-containment firewall. 
+
+---
+
+# 1. Exact truncated-row formula
+
+Use canonical Frobenius coordinates
+
+[
+(a_i,b_i),\qquad
+a_1<\cdots<a_k,\qquad
+b_1>\cdots>b_k
+]
+
+for the minimal generators of (F). Let
+
+[
+A_F
+:=
+\bigcup_{i=1}^k
+{(a,b)\in\mathcal T_{u,z}:a\le a_i,\ b\le b_i}
+]
+
+be the ambient staircase. Then
+
+[
+F=A_F\cap I(L).
+]
+
+In ordinary product coordinates, (I(L)) is an up-set. For each Frobenius row (b), write
+
+[
+r_b:=\max{a_i:b_i\ge b},
+]
+
+and, when the row of (I(L)) is nonempty,
+
+[
+\ell_b:=\min{a:(a,b)\in I(L)}.
+]
+
+Thus the actual row of (F) is either empty or the interval
+
+[
+F_b={(a,b):\ell_b\le a\le r_b}.
+]
+
+Put
+
+[
+\mathcal B(F):={b:\ell_b\le r_b},
+\qquad
+w_b:=r_b-\ell_b+1.
+]
+
+Since
+
+[
+s_+(a,b)=2^{u+a-b-3}3^{b-1},
+]
+
+summing geometrically across each actual row gives the exact identity
+
+[
+\boxed{
+S_+(F)
+======
+
+\sum_{b\in\mathcal B(F)}
+2^{u+\ell_b-b-3}3^{b-1}
+\left(2^{w_b}-1\right).
+}
+\tag{T1}
+]
+
+This is the correct explicit positive-mass evaluation of the (I(L))-dependent path valuation (G_F). It replaces equation (39).
+
+---
+
+# 2. Truncation-safe binary valuation
+
+Let
+
+[
+b_+:=\max\mathcal B(F)=b_1,
+\qquad
+\ell_+:=\ell_{b_+}.
+]
+
+Because (I(L)) is an ordinary-coordinate up-set,
+
+[
+b<b_+
+\quad\Longrightarrow\quad
+\ell_b\ge\ell_+.
+]
+
+The (b)-row term in (T1) has binary valuation
+
+[
+u+\ell_b-b-3,
+]
+
+because (2^{w_b}-1) and (3^{b-1}) are odd. For every lower occupied row (b<b_+),
+
+[
+\begin{aligned}
+&(u+\ell_b-b-3)
+---------------
+
+(u+\ell_+-b_+-3)\
+&\qquad
+=(\ell_b-\ell_+)+(b_+-b)>0.
+\end{aligned}
+]
+
+Hence the actual top row has the unique least binary valuation, and no cancellation is possible there:
+
+[
+\boxed{
+\nu_2(S_+(F))
+=============
+
+u+\ell_+-b_+-3.
+}
+\tag{T2}
+]
+
+Thus the nominal ambient value
+
+[
+u-b_+-2
+]
+
+is replaced by
+
+[
+u-b_+-2+(\ell_+-1).
+]
+
+Truncation shifts the valuation by exactly the number of deleted cells preceding the actual top-row interval.
+
+This directly answers the audit’s central concern: truncation can delete the nominal lowest-valuation cells, but it does **not** make the valuation uncontrolled. It relocates the binary edge to the actual left boundary (\ell_+).
+
+---
+
+# 3. A simultaneous ternary tail divisor
+
+Let
+
+[
+b_-:=\min\mathcal B(F).
+]
+
+After dividing (T1) by its exact binary power from (T2), every row term still contains (3^{b-1}). Therefore
+
+[
+\boxed{
+3^{b_--1}
+\mid
+\frac{S_+(F)}
+{2^{,u+\ell_+-b_+-3}}.
+}
+\tag{T3}
+]
+
+This is only a lower bound on the ternary valuation; the bottom-row width may contribute additional powers of (3). But the displayed divisibility is unconditional.
+
+Now suppose (F) is full-(D) neutral:
+
+[
+S_+(F)=mD,\qquad m\in\mathbb Z_{>0}.
+]
+
+Since (\gcd(D,6)=1), (T2)–(T3) give
+
+[
+\boxed{
+\nu_2(m)=u+\ell_+-b_+-3,
+}
+\tag{T4}
+]
+
+and
+
+[
+\boxed{
+3^{b_--1}
+\mid
+\frac{m}
+{2^{,u+\ell_+-b_+-3}}.
+}
+\tag{T5}
+]
+
+Equivalently,
+
+[
+\boxed{
+2^{,u+\ell_+-b_+-3}3^{b_--1}\mid m.
+}
+\tag{T6}
+]
+
+This is the repaired binary–ternary valuation statement.
+
+---
+
+# 4. The ambient envelope still supplies a valid upper bound
+
+Although the ambient path formula is not an equality for (F), it remains an upper bound:
+
+[
+S_+(F)\le S_+(A_F).
+]
+
+Put
+
+[
+t_i:=u-b_i,
+\qquad
+c_1:=2^{a_1}-1,
+\qquad
+c_i:=2^{a_i}-2^{a_{i-1}}
+\quad(i\ge2).
+]
+
+Then the audited ambient identity gives
+
+[
+S_+(A_F)
+========
+
+\sum_{i=1}^k
+2^{t_i-2}c_i
+\left(3^{u-t_i}-2^{u-t_i}\right).
+\tag{T7}
+]
+
+Let
+
+[
+\lambda_3:=\log_2 3,
+\qquad
+\varepsilon:=n-u\lambda_3,
+\qquad
+\Lambda:=2^\varepsilon=\frac{2^n}{3^u}.
+]
+
+The generator condition
+
+[
+a_i u+b_i z<uz
+]
+
+is equivalent to
+
+[
+a_i<\frac zu,t_i
+================
+
+\left(\lambda_3-1+\frac{\varepsilon}{u}\right)t_i.
+]
+
+Since (c_i<2^{a_i}),
+
+[
+\begin{aligned}
+&2^{t_i-2}c_i
+\left(3^{u-t_i}-2^{u-t_i}\right)\
+&\qquad
+<
+\frac14,2^{t_i+a_i}3^{u-t_i}
+<
+\frac{\Lambda}{4},3^u.
+\end{aligned}
+]
+
+Consequently,
+
+[
+\boxed{
+S_+(F)
+<
+\frac{k\Lambda}{4},3^u.
+}
+\tag{T8}
+]
+
+Since
+
+[
+D=3^u(\Lambda-1)
+]
+
+and (S_+(F)=mD),
+
+[
+\boxed{
+m<
+\frac{k\Lambda}{4(\Lambda-1)}.
+}
+\tag{T9}
+]
+
+This part of the previous argument survives because it used only the valid inequality (S_+(F)\le S_+(A_F)).
+
+---
+
+# 5. Corrected multiscale edge theorem
+
+Define the actual binary edge
+
+[
+\ell_{\mathrm{bin}}
+:=
+2+\nu_2(m)
+==========
+
+u+\ell_+-b_+-1
+\tag{T10}
+]
+
+and the ternary tail depth
+
+[
+r_{\mathrm{ter}}:=b_--1.
+\tag{T11}
+]
+
+Combining the lower divisor (T6) with the upper bound (T9) gives
+
+[
+2^{\ell_{\mathrm{bin}}-2}
+3^{r_{\mathrm{ter}}}
+<
+\frac{k\Lambda}{4(\Lambda-1)}.
+]
+
+Equivalently,
+
+[
+\boxed{
+\ell_{\mathrm{bin}}
++
+\lambda_3 r_{\mathrm{ter}}
+<
+\mathfrak L_k,
+\qquad
+\mathfrak L_k
+:=
+\log_2\frac{k\Lambda}{\Lambda-1}.
+}
+\tag{T12}
+]
+
+This is the correct replacement for the old depth bounds and generator cascade.
+
+It implies separately
+
+[
+\boxed{
+\ell_{\mathrm{bin}}<\mathfrak L_k,
+}
+\tag{T13}
+]
+
+[
+\boxed{
+r_{\mathrm{ter}}
+<
+\frac{\mathfrak L_k-\ell_{\mathrm{bin}}}{\lambda_3}
+\le
+\frac{\mathfrak L_k-2}{\lambda_3}.
+}
+\tag{T14}
+]
+
+The original top-generator bound survives:
+
+[
+t_1=u-b_1
+\le\ell_{\mathrm{bin}}
+<\mathfrak L_k.
+\tag{T15}
+]
+
+There is also a new truncation bound:
+
+[
+\boxed{
+\ell_+-1
+========
+
+\ell_{\mathrm{bin}}-t_1
+<
+\mathfrak L_k-t_1.
+}
+\tag{T16}
+]
+
+What does **not** survive is a corresponding bound on the last generator depth (t_k=u-b_k). The repaired quantity is instead the lowest **actually occupied** row (b_-), which can lie far below (b_k).
+
+---
+
+# 6. Exact temporal-cap formulation
+
+The repaired result has a clean bridge interpretation.
+
+Write
+
+[
+d_t:=U_t-L_t,
+\qquad
+j_t:=t+d_t=t+U_t-L_t.
+]
+
+The Frobenius coordinate correspondence is
+
+[
+\boxed{
+a=U_t-h+1,
+\qquad
+b=u-t.
+}
+\tag{T17}
+]
+
+For generator ((a_i,b_i)), put
+
+[
+t_i:=u-b_i.
+]
+
+Define the nondecreasing step cap
+
+[
+A_t:=\max{a_i:t_i\le t},
+]
+
+with (A_t=0) before (t_1). Then the actual truncated filter is exactly
+
+[
+\boxed{
+F
+=
+
+{(t,h):
+U_t-A_t<h\le L_t}.
+}
+\tag{T18}
+]
+
+Deleting (F) produces the legal child
+
+[
+\boxed{
+L'_t=\min(L_t,U_t-A_t).
+}
+\tag{T19}
+]
+
+Equivalently,
+
+[
+\boxed{
+d'_t=\max(d_t,A_t),
+\qquad
+j'_t=\max(j_t,t+A_t).
+}
+\tag{T20}
+]
+
+Thus a neutral upper filter is a **piecewise diagonal cap** on the odd-bit positions.
+
+Let
+
+[
+t_-:=u-b_+,
+\qquad
+t_+:=u-b_-.
+]
+
+At the first affected phase,
+
+[
+\ell_+=d_{t_-}+1,
+]
+
+so
+
+[
+\boxed{
+\ell_{\mathrm{bin}}
+=t_-+d_{t_-}
+=j_{t_-}.
+}
+\tag{T21}
+]
+
+Also
+
+[
+r_{\mathrm{ter}}
+=u-1-t_+.
+\tag{T22}
+]
+
+Consequently (T12) becomes the two-sided temporal restriction
+
+[
+\boxed{
+j_{t_-}
++
+\lambda_3(u-1-t_+)
+<
+\mathfrak L_k.
+}
+\tag{T23}
+]
+
+For an exact decoded rung descent, OAC-R18 gives
+
+[
+\operatorname{lcp}(w(L),w(L'))
+==============================
+
+2+\nu_2(m),
+]
+
+so (T21) recovers
+
+[
+\boxed{
+\operatorname{lcp}(w(L),w(L'))
+=j_{t_-}.
+}
+\tag{T24}
+]
+
+This agrees exactly with the established rung-prefix theorem. 
+
+There is also an exact root-word collision identity:
+
+[
+\boxed{
+\sum_{t=0}^{u-1}
+\left(
+2^{\max(j_t,t+A_t)}-2^{j_t}
+\right)3^{u-1-t}
+================
+
+4mD.
+}
+\tag{T25}
+]
+
+This is probably the most useful replacement object. It joins neutral-filter containment directly to the root-word collision program:
+
+[
+\boxed{
+\text{neutral upper filter}
+\iff
+\text{a monotone diagonal-cap root-word collision of size }4mD.
+}
+]
+
+---
+
+# 7. General consequences on the displayed closest row
+
+For
+
+[
+(n,u,z)
+=======
+
+(217{,}976{,}794{,}617,,
+137{,}528{,}045{,}312,,
+80{,}448{,}749{,}305),
+]
+
+one has
+
+[
+\Lambda-1
+=========
+
+8.9865487086\ldots\times10^{-13}.
+]
+
+The row and its low-height estimates are already established. 
+
+An antichain of generators has
+
+[
+k\le z-1.
+]
+
+A direct high-precision evaluation gives
+
+[
+\mathfrak L_{z-1}
+<
+76.245.
+]
+
+Therefore every full-(D) neutral upper filter, regardless of generator count, must satisfy
+
+[
+\boxed{
+\ell_{\mathrm{bin}}\le76,
+}
+\tag{T26}
+]
+
+and, since (\ell_{\mathrm{bin}}\ge2),
+
+[
+\boxed{
+r_{\mathrm{ter}}\le46.
+}
+\tag{T27}
+]
+
+Hence
+
+[
+\boxed{
+t_-\le76,
+\qquad
+t_+\ge u-47.
+}
+\tag{T28}
+]
+
+The first generator also satisfies
+
+[
+a_1<\frac zu,t_-
+\le76,\frac zu
+<44.458,
+]
+
+so
+
+[
+\boxed{a_1\le44.}
+\tag{T29}
+]
+
+Thus any neutral filter on this row must have actual support beginning among the first (77) odd phases and reaching to within the last (47) odd phases:
+
+[
+\boxed{
+t_+-t_-\ge u-123.
+}
+\tag{T30}
+]
+
+This does **not** say that the filter occupies every intermediate phase. It says that its actual support has nearly full temporal span.
+
+That is a strong, truncation-safe replacement for the old generator-depth cascade.
+
+---
+
+# 8. Principal neutral filters can be excluded completely
+
+The principal case (k=1) admits considerably more structure.
+
+Let the sole generator be ((a,b)), and put
+
+[
+t_0:=u-b.
+]
+
+Then
+
+[
+A_t=
+\begin{cases}
+0,&t<t_0,\
+a,&t\ge t_0.
+\end{cases}
+]
+
+Since
+
+[
+d_{t+1}=d_t+g_t,
+\qquad
+g_t\ge0,
+\tag{P1}
+]
+
+the depth (d_t) is nondecreasing. The affected phases therefore form one contiguous interval
+
+[
+t_0\le t\le t_+,
+\qquad
+d_t<a.
+\tag{P2}
+]
+
+Put
+
+[
+r:=u-1-t_+.
+]
+
+## 8.1 Rank ceiling
+
+Up through (t_+),
+
+[
+d_{t_+}\le a-1.
+]
+
+Since every positive gap contributes at least one unit to (d_t), at most (a-1) positive gaps occur before (t_+). There are only (r+1) remaining gap positions. Hence
+
+[
+\boxed{
+\delta(L)\le a+r.
+}
+\tag{P3}
+]
+
+Let
+
+[
+\ell:=\ell_{\mathrm{bin}}=j_{t_0}.
+]
+
+The generator inequality gives
+
+[
+a<\frac zu,t_0
+\le\frac zu,\ell.
+\tag{P4}
+]
+
+For (k=1), (T12) gives
+
+[
+r<
+\frac{\mathfrak L_1-\ell}{\lambda_3},
+\qquad
+\mathfrak L_1
+=============
+
+\log_2\frac{\Lambda}{\Lambda-1}.
+\tag{P5}
+]
+
+Combining (P3)–(P5),
+
+[
+\boxed{
+\delta(L)
+<
+\frac{\mathfrak L_1}{\lambda_3}
++
+\left(
+\frac zu-\frac1{\lambda_3}
+\right)\ell.
+}
+\tag{P6}
+]
+
+Whenever
+
+[
+\frac zu\le\frac1{\lambda_3},
+]
+
+the coefficient of (\ell) is nonpositive. Since (\ell\ge2),
+
+[
+\boxed{
+\delta(L)
+<
+2\frac zu
++
+\frac{\mathfrak L_1-2}{\lambda_3}.
+}
+\tag{P7}
+]
+
+This gives a reusable row criterion:
+
+[
+\boxed{
+2\frac zu
++
+\frac{\mathfrak L_1-2}{\lambda_3}
+\le41
+\quad\Longrightarrow\quad
+\text{no principal neutral filter in a hypothetical cycle ideal}.
+}
+\tag{P8}
+]
+
+The reason is that every hypothetical nontrivial positive cycle satisfies
+
+[
+\delta(L)\ge41.
+]
+
+
+
+## 8.2 Application to the displayed row
+
+Here
+
+[
+\mathfrak L_1
+=============
+
+40.0172980796\ldots
+]
+
+and
+
+[
+\frac zu
+========
+
+0.584962500721156\ldots
+<
+\frac1{\lambda_3}.
+]
+
+Thus (P7) gives
+
+[
+\delta(L)<25.157,
+]
+
+and therefore
+
+[
+\boxed{\delta(L)\le25.}
+\tag{P9}
+]
+
+This contradicts (\delta(L)\ge41).
+
+A tiny exact integer optimization over the possible values
+
+[
+2\le\ell\le40
+]
+
+actually gives the slightly sharper ceiling
+
+[
+\delta(L)\le24,
+]
+
+but the continuous bound already suffices.
+
+Therefore:
+
+[
+\boxed{
+\text{No principal full-}D\text{ neutral upper filter can occur
+inside a hypothetical cycle ideal on the displayed closest row.}
+}
+\tag{P10}
+]
+
+This is a complete, truncation-safe repair of the principal branch on that row.
+
+---
+
+# 9. Independent low-height proof of principal exclusion
+
+There is a second proof using the established low-height population.
+
+For every (t\le t_+), monotonicity gives
+
+[
+d_t<a.
+]
+
+If also (L_t\le h), then
+
+[
+U_t=d_t+L_t\le a+h-1.
+]
+
+Hence the number of low-height phases before or at (t_+) is at most
+
+[
+\left\lceil
+\frac{(a+h)u}{z}
+\right\rceil.
+]
+
+There are only (r) phases after (t_+). Thus
+
+[
+\boxed{
+\operatorname{low}_h(L)
+\le
+\left\lceil
+\frac{(a+h)u}{z}
+\right\rceil+r.
+}
+\tag{P11}
+]
+
+On the displayed row, (P4)–(P5) imply separately
+
+[
+a\le23,
+\qquad
+r\le23.
+]
+
+At (h=4),
+
+[
+\operatorname{low}_4(L)
+\le
+\left\lceil
+\frac{27u}{z}
+\right\rceil+23
+===============
+
+# 47+23
+
+70.
+
+\tag{P12}
+]
+
+But the established row theorem gives
+
+[
+\operatorname{low}_4(L)
+\ge3{,}370{,}832{,}656.
+]
+
+
+
+So the contradiction is enormous:
+
+[
+\boxed{
+3{,}370{,}832{,}656
+\le\operatorname{low}_4(L)
+\le70.
+}
+\tag{P13}
+]
+
+Likewise, at (h=3),
+
+[
+\operatorname{low}_3(L)\le68,
+]
+
+whereas the established lower bound is
+
+[
+176{,}343{,}262.
+]
+
+The principal exclusion therefore has two logically independent proofs:
+
+1. the universal descent-rank floor;
+2. the row-specific low-height population.
+
+---
+
+# 10. What cannot be repaired
+
+The original generator cascade does not follow from the corrected theorem.
+
+A single truncated cone can extend far below its generator. Thus the actual bottom row (b_-) may be much smaller than the last generator coordinate (b_k). The bound
+
+[
+b_-\le
+1+\frac{\mathfrak L_k-2}{\lambda_3}
+]
+
+does not imply an analogous bound on (b_k).
+
+An adversarial two-generator filter may have:
+
+* one small generator near the beginning;
+* a long region in which the first cone is inactive;
+* one very large late generator;
+* actual support returning near the end of the word.
+
+This satisfies the repaired edge theorem without requiring logarithmically many generators.
+
+Therefore:
+
+[
+\boxed{
+\text{the old lower bound }
+k\gtrsim\log u
+\text{ is not repaired by valuation and envelope size alone.}
+}
+]
+
+A genuinely new argument—probably using the diagonal-cap root-word collision (T25)—is required.
+
+---
+
+# 11. Full ambient containment is not a useful general repair
+
+One could restore the original equality by assuming
+
+[
+A_F\subseteq I(L).
+]
+
+But on every cycle-scale row,
+
+[
+(1,1)\in\mathcal T_{u,z},
+]
+
+and every nonempty ambient staircase (A_F) contains ((1,1)). Since (I(L)) is an ordinary-coordinate up-set,
+
+[
+(1,1)\in I(L)
+\quad\Longrightarrow\quad
+I(L)=\mathcal T_{u,z}.
+]
+
+Thus, except for very small degenerate triangles, full ambient-staircase containment forces the **maximal ideal**.
+
+It would repair the formulas only on an exceptionally narrow branch. It does not repair the general OAC neutral-filter argument.
+
+---
+
+# 12. The two-generator branch is already sharply narrowed
+
+The repaired machinery gives a useful next hard edge.
+
+For (k=2) on the displayed row,
+
+[
+\mathfrak L_2
+=============
+
+\mathfrak L_1+1
+<
+41.018.
+]
+
+Therefore
+
+[
+\ell_{\mathrm{bin}}\le41,
+\qquad
+r_{\mathrm{ter}}\le24,
+\tag{K2.1}
+]
+
+so
+
+[
+t_-\le41,
+\qquad
+t_+\ge u-25.
+\tag{K2.2}
+]
+
+Let the second generator be ((a_2,b_2)), at phase
+
+[
+t_2=u-b_2.
+]
+
+Because (d_t) is nondecreasing and (d_{t_+}<a_2), one has
+
+[
+d_t<a_2
+\qquad(t_2\le t\le t_+).
+]
+
+Thus the child cap is constant on this entire interval:
+
+[
+d'*t=a_2
+\qquad(t_2\le t\le t*+).
+]
+
+The child word therefore has
+
+[
+t_+-t_2
+]
+
+consecutive odd transitions.
+
+The parent low-height bound forces
+
+[
+\boxed{
+a_2\ge1{,}971{,}810{,}682.
+}
+\tag{K2.3}
+]
+
+Indeed, at most (24) low-height phases occur after (t_+), while every low-(4) phase before (t_+) must satisfy (U_t\le a_2+3).
+
+A run of (R) consecutive odd Collatz branches requires its starting state to satisfy
+
+[
+x\equiv-1\pmod{2^R},
+\qquad
+x\ge2^R-1.
+]
+
+XRS-R12 gives, for the full-zero child,
+
+[
+x'*{t_2}
+<
+2^{L'*{t_2}+1}x'_0.
+]
+
+
+
+Using the rung difference (x'_0=x_0+4m), the (k=2) mass bound, and (x_0<2^{75}), one obtains (x'_0<2^{76}). Consequently the long odd run forces
+
+[
+t_+-t_2
+\le
+U_{t_2}-a_2+77.
+]
+
+Combining this with (K2.2) and (K2.3) gives
+
+[
+\boxed{
+t_2\ge88{,}014{,}609{,}702.
+}
+\tag{K2.4}
+]
+
+So a surviving two-generator neutral filter must have the extremely rigid form
+
+[
+\boxed{
+\begin{aligned}
+&t_1\le41,\qquad a_1\le23,\
+&t_2\ge88{,}014{,}609{,}702,\qquad
+a_2\ge1{,}971{,}810{,}682,\
+&t_+\ge u-25.
+\end{aligned}}
+\tag{K2.5}
+]
+
+This does not yet exclude (k=2), but it reduces it to a very specific early-small/late-macroscopic diagonal-cap collision.
+
+---
+
+# 13. Corrected status of the old claims
+
+| Old statement                                       | Correct status                                                                                      |
+| --------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| Equation (39), actual mass equals ambient path mass | **False generally.** Replace by the exact row formula (T1) or cap formula (T18).                    |
+| Equation (41), (\nu_2(S_+(F))=t_1-2)                | **False generally.** Replace by (\nu_2(S_+(F))=t_1+\ell_+-3).                                       |
+| Equation (42), logarithmic top depth                | **Survives.** In fact (t_1\le\ell_{\mathrm{bin}}<\mathfrak L_k).                                    |
+| Equation (43), macroscopic last-generator depth     | **Not repaired.** Replace by a bound on the last actually occupied phase (t_+).                     |
+| Principal exclusion (44)–(45)                       | **Not restored universally**, but replaced by criterion (P8) and fully proved on the displayed row. |
+| Generator cascade (46)–(47)                         | **Withdraw.** Truncation permits late macroscopic cap jumps with bounded (k).                       |
+| Full ambient-staircase variant                      | Valid, but essentially restricted to the maximal ideal on cycle-scale rows.                         |
+
+---
+
+# 14. Best successor route
+
+The correct neutral-filter problem is now:
+
+> Can two distinct full-zero legal words be related by a nonzero monotone diagonal cap
+> [
+> j'_t=\max(j_t,t+A_t)?
+> ]
+
+Equivalently, can the structured collision
+
+[
+\sum_t
+\left(
+2^{\max(j_t,t+A_t)}-2^{j_t}
+\right)3^{u-1-t}
+================
+
+4mD
+]
+
+occur under legality, minimum-root ordering, and the established low-state language restrictions?
+
+The principal step cap is excluded on the displayed row. The next natural progression is:
+
+[
+k=2
+\longrightarrow
+\text{fixed }k
+\longrightarrow
+k\text{ growing}.
+]
+
+For (k=2), (K2.5) has already reduced the adversarial survivor to one enormous late cap jump. That branch should be attacked using:
+
+1. the long consecutive-odd block in the child;
+2. the backward-block state-separation theorem;
+3. the parent’s billions of low-height phases;
+4. the exact prefix length (\ell_{\mathrm{bin}}\le41);
+5. the final ternary tail of at most (24) odd phases.
+
+The proposed repaired results should be promoted as new truncation-aware lemmas, rather than silently substituted into the previous labels. Direction 11 is explicitly an active working direction rather than a proof claim, so this separation is consistent with its governance. 
+
+The net outcome is:
+
+[
+\boxed{
+\begin{gathered}
+\text{the general multigenerator cascade is lost,}\
+\text{but exact binary–ternary edge control survives,}\
+\text{the principal branch closes on the main closest row,}\
+\text{and the remaining two-generator branch is sharply macroscopic.}
+\end{gathered}}
+]
