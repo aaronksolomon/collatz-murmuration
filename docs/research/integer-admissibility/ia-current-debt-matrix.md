@@ -1,21 +1,25 @@
 # Integer Admissibility — Debt Register Pointer
 
-Date: 2026-08-19
+Date: 2026-08-21
 
 Status: compatibility pointer; no longer a live debt matrix
 
 Current IA debts are embedded in the
 [`Direction 12`](./directions/ia-directions-12.md#5-active-debts).
 
-The exact collision formalism, positive-mass endpoint coordinate, unit-gauge
-boundary, anchored polynomial interface, fixed-modulus equidistribution and
-target shattering, bounded/sublogarithmic non-alias shape capacity, and
-fixed-ray fixed/sublinear-core branches are discharged by `EIS-R1`--`EIS-R15`
-and `XRS-R18`. The P0 debts are now the growing-modulus affine gap, rooted
-maximum multiplicity, macroscopic neutral containment/exclusion, and
-anchored-polynomial compression below the $c_*$ loss budget. Principal
-rectangles, refinement confluence, divisor occupancy, and row-scale moving
-cores are P1; full-$D$ mass-target exclusion is the active synthesis debt.
+The exact endpoint, critical-decoder, cyclic-replica, anchored, ambient-
+circuit, zero-projector, and terminal-containment boundaries are governed by
+`EIS-R1`--`EIS-R25`, `RWZ-R1`--`RWZ-R30`, and the imports named in Direction
+12. The P0 debts are now the cyclic multiscale inverse classification,
+target-specific replica taxonomy, and anchored full-$D$ compression. Legal
+cyclic rectification, high-rank terminal containment, and the growing-modulus
+transition are guarded or diagnostic P1 debts; full-$D$ target exclusion
+remains the synthesis debt.
+
+The accepted finer compute program is
+[`IA12-CDIR-01`](./compute-directions/IA12-CDIR-01.md). It is a design and
+decision companion, not a debt register, run authorization, or
+preregistration.
 
 The active chronological workspace is
 [`Endpoint Image Tractability`](./endpoint-image-tractability/). The former

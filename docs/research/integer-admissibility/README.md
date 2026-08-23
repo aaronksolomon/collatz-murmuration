@@ -14,6 +14,9 @@ excluded legal channel.
   to the one active sequential direction epoch.
 - [Current debt pointer](./ia-current-debt-matrix.md) — compatibility path to
   the debts embedded in the active direction.
+- [Current compute direction](./compute-directions/IA12-CDIR-01.md) — cyclic
+  multiscale hard-survivor program companion; finer computational rationale
+  and phase architecture, with no run authorization.
 - [Endpoint Image Tractability](./endpoint-image-tractability/) —
   active Direction 12 workspace and theorem layer for injective positive-mass
   coding, primitive shape capacity, fixed-modulus affine return and target
@@ -63,6 +66,9 @@ excluded legal channel.
 - [Sparse zero-avoidance](./sparse-zero-avoidance/) — locally dormant completed
   program recording the failed developed Fourier, connector, window,
   one-level parent, and valuation-reset routes.
+- [State Packet 13.3](./state-packets/ia-state-packet-13.3.md) — current
+  audited task-neutral handoff through the repaired `RWZ-R30` theorem layer;
+  it supplies mathematical state, not strategy or run authorization.
 - [State Packet 12.3](./state-packets/ia-state-packet-12.3.md) — the frozen
   pre-Direction-11 self-contained handoff used for the IA Direction 10
   open-theory push. It retains the selective AOP backbone through `AOP-R43`, the
@@ -158,8 +164,8 @@ Each retained workspace states its current role in its own README.
 | [Wall unification](./wall-unification/) | Retained lift, carry, first-loss, and closure-gap source library. |
 | [Word-floor exclusion](./word-floor-exclusion/) | Frozen Archimedean classification module; its standalone terminal route is closed. |
 | [Order-Apéry carry](./order-apery-carry/) | Retained all-row positive theorem source; ER and MCC are secondary open interfaces rather than current IA P0. |
-| [Endpoint Image Tractability](./endpoint-image-tractability/) | Active Direction 12 and local EIS Direction 01 strategy, `EIS-R1`--`EIS-R15`, audits, snapshots, and append-only ledger. |
-| [Root-Word Zero Exclusion](./root-word-zero-exclusion/) | Verified post-EIS theorem source for `RWZ-R1`--`RWZ-R9`, including the truncation-aware principal-filter exclusion; IA direction unchanged. |
+| [Endpoint Image Tractability](./endpoint-image-tractability/) | Active Direction 12 and local EIS Direction 01 strategy, `EIS-R1`--`EIS-R25`, audits, snapshots, and append-only ledger. |
+| [Root-Word Zero Exclusion](./root-word-zero-exclusion/) | Verified zero-specific and terminal theorem source for `RWZ-R1`--`RWZ-R30`, including the rank-$\ge23$ displayed-row containment boundary. |
 | [Fixed-row noncompression](./fixed-row-noncompression/) | Frozen Direction 10 synthesis and novelty-gate source after closure of the developed fixed-row compression program. |
 | [Cross-row structure](./cross-row-structure/) | Verified theorem source for cross-row arithmetic, legal-core transport, and coupled Farey defects; moving-core input to Direction 12. |
 | [Actual-orbit packing](./actual-orbit-packing/) | Retained theorem source for actual-cycle state spacing, mod-$3$/valuation packing, first-hit lifts, exact orbit cylinders, capacity criteria, excursion rows, and the whole-language affine trace. |

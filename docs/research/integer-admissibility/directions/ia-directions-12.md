@@ -2,6 +2,9 @@
 
 Date: 2026-08-19
 
+Last reconciled: 2026-08-21 — cyclic multiscale inverse program and
+hard-survivor compute companion accepted in epoch
+
 Status: active working IA direction; verified strategy reconciliation; not a
 proof claim
 
@@ -14,6 +17,9 @@ Major-reset source and verification:
 - [`mass/target theory-return audit`](../endpoint-image-tractability/EIS-mass-return-audit.md)
 - [`modulus-scale theory-return audit`](../endpoint-image-tractability/EIS-D12-return-audit.md)
 
+Current in-epoch compute companion:
+[`IA12-CDIR-01`](../compute-directions/IA12-CDIR-01.md)
+
 Active workspace:
 [`Endpoint Image Tractability`](../endpoint-image-tractability/)
 
@@ -22,6 +28,9 @@ Active local strategy:
 
 Current theorem layer:
 [`Endpoint Coverage And Synchronization Results`](../endpoint-image-tractability/endpoint-image-results.md)
+
+Zero-specific and terminal theorem layer:
+[`Root-Word Zero-Exclusion Results`](../root-word-zero-exclusion/root-word-zero-exclusion-results.md)
 
 ## 1. Epoch Change
 
@@ -68,6 +77,69 @@ macroscopic neutrality, and anchored compression}.}
 Small-modulus CRT geometry is retained as a divisor-occupancy description,
 not as the primary proof architecture. Fast-moving details live in EIS
 Direction 01; no IA Direction 13 or state-packet refresh is created.
+
+### 1.2 In-Epoch Cyclic Multiscale Reconciliation
+
+The audited `EIS-R17`--`EIS-R25` and `RWZ-R24`--`RWZ-R30` layers expose a
+second transition inside Direction 12 without changing its full-$D$
+target-anchored thesis. Canonical containment is now known to be a late,
+symmetry-breaking chart: on the displayed row, every supplied decoded
+containment has generator rank at least $23$, and along the stated growing
+families satisfying the `RWZ-R30d` hypotheses its rank tends to infinity.
+This is a strong terminal
+constraint but not an organizing explanation of zero avoidance.
+
+The primary object is therefore moved earlier, before canonical rooting and
+one-sided descent:
+
+```math
+\boxed{
+\text{the complete cyclic rotation orbit of a hypothetical full-}D\text{ zero,}
+\text{ tracked simultaneously across modulus and decoding depth}.}
+\tag{IA-12.0a}
+```
+
+This object retains the symmetry lost by selecting one canonical ideal. Its
+proved projections include:
+
+1. the affine identity-return and adjacent-rotation zero projector;
+2. full-prime-power and divisor occupancy as $M$ grows toward $D$;
+3. critical prefix types, prefix/suffix residue matching, and actual-state
+   genealogy;
+4. positive carry, reverse-run jets, rooted cyclic synchronization, and the
+   target-anchored polynomial; and
+5. only at the terminal legal branch, exchange components, neutral
+   containment, wrap quotients, and the high-rank contact-state system.
+
+The accepted strategic target is a cyclic multiscale inverse theorem:
+
+```math
+\boxed{
+\text{full-}D\text{ cyclic zero orbit}
+\Longrightarrow
+\begin{cases}
+\text{fresh target-specific replicas contradict an entropy/list bound},\\
+\text{degenerate replicas force rigid cyclic synchronization},\\
+\text{anchored or moving-core data compress below the }c_*\text{ budget},\\
+\text{or a coordinate-correct legal object enters terminal containment}.
+\end{cases}}
+\tag{IA-12.0b}
+```
+
+These alternatives are a classification target, not a proved trichotomy.
+Containment and `RWZ-R30` remain a terminal discharge if the earlier cyclic
+layers produce a legal one-sided object; they are not the default center of
+the program.
+
+The governing exploratory principle is **inverse Occam**: computation should
+seek objects that survive the largest number of independent exact
+constraints, not average behavior or another empty finite zero census. The
+surviving Pareto-hard pseudocounterexamples are expected to expose either a
+missing coupling or the need for a genuinely higher-dimensional abstraction.
+The detailed cross-workspace computation design and outcome-routing rules are
+maintained in
+[`IA12-CDIR-01`](../compute-directions/IA12-CDIR-01.md); that document is a
+program specification, not authorization to run a probe.
 
 ## 2. Exact Organizing Objects
 
@@ -245,6 +317,58 @@ eventual exclusion. The complete canonical-cube cover loses
 $0.2011825467\ldots n$ beyond this budget and is not an eligible absolute
 globalization.
 
+### 2.5 Cyclic multiscale target code
+
+For a primitive legal necklace $\mathfrak N=[w]$ and any rooted
+representative $w$, define the uncovered full-determinant target cofactor
+
+```math
+\operatorname{Cof}_D(\mathfrak N)
+:=\frac{D}{\gcd(D,\rho(w))}.
+\tag{IA-12.13}
+```
+
+The adjacent-rotation formula multiplies $\rho(w)$ by a unit modulo $D$,
+up to an added multiple of $D$. Hence (IA-12.13) is independent of the root,
+and
+
+```math
+\boxed{
+\operatorname{Cof}_D(\mathfrak N)=1
+\iff
+\mathfrak N\text{ is a full-}D\text{ zero necklace}.}
+\tag{IA-12.14}
+```
+
+For composite $D$, this gives a symmetry-preserving divisor-scale approach
+to the target. It degenerates on prime $D$, where nonzero words all have
+$\operatorname{Cof}_D=D$; prime rows therefore require the full-$D$ rooted
+fiber, critical-replica, and anchored-code coordinates rather than a proper-
+divisor proxy.
+
+The notation $\operatorname{Cof}_D$ is local to Direction 12 and its compute
+companion. It is not the canonical sheet cofactor $D/D_{\mathrm{red}}$ and
+does not create a new project-wide symbol.
+
+The **cyclic multiscale target code** is not assigned a single opaque symbol.
+It is the typed record consisting of:
+
+```math
+\left(
+\operatorname{Cof}_D(\mathfrak N),
+(E_M(w^{(j)}))_{M\mid D,\,j\bmod n},
+(\operatorname{ctype}_D(w^{(j)}))_{j\bmod n},
+\text{prefix/suffix residues and actual states},
+\text{anchored and legal pair/triple data}
+\right).
+\tag{IA-12.15}
+```
+
+Each coordinate is already exact or has an explicitly open construction
+boundary. No theorem may infer full-$D$ behavior from a proper divisor,
+nonzero target, ambient Pascal object, or canonical containment without a
+proved transfer.
+
 ## 3. Established Boundary
 
 The verified stack now fixes the following distinctions:
@@ -261,6 +385,9 @@ The verified stack now fixes the following distinctions:
 | Signed $mD$ exchange | `EIS-R6` identifies the integer mass equation; OAC requires contained one-sided neutrality | Requires rectification or exclusion, not more raw pair counting. |
 | Complete canonical-cube globalization | `EIS-R10` quantifies overlap beyond the entire sparse-support budget | Closed for absolute complete-cover aggregation. |
 | Ambient principal rectangles | `EIS-R15` factors their mass and fixes the decoded prefix valuation | Retained as a narrow P1 branch; truncated and multi-generator filters remain open. |
+| Fiber-global or target-blind list-two bounds | generalized critical fibers of multiplicity three occur at true determinants and controls; only the distinguished zero target remains viable | Require cyclic zero anchoring, not a generic list-decoding assertion. |
+| Canonical containment as the primary chart | `RWZ-R30` forces supplied displayed-row containment to rank at least $23$ and gives a scale-growing rank theorem | Retain as a terminal branch; move the primary inverse problem to the cyclic orbit before canonical rooting. |
+| Ambient rooted/Pascal circuits | `EIS-R24`--`EIS-R25` give cyclic and rectangle identities, but coordinate-correct legal realization is open | Seek a rerooting-invariant legal current or rectification theorem; do not infer a Frobenius corridor from reflection. |
 
 The finite evidence does not promote an asymptotic law. The complete
 $n\le23$ census has two off-diagonal collisions, both one primitive $D$-wrap
@@ -271,90 +398,108 @@ outcomes, not zero-avoidance results.
 
 ## 4. Active Program
 
-### A. Growing-Modulus Affine Gap — P0
+### A. Cyclic Multiscale Inverse Classification — P0
 
-Quantify the fixed-$M$ spectral gap in `EIS-R14` as a function of $M$ and
-determine the largest $M=M(n)$ regime with a useful pointwise coefficient
-estimate. Fixed-modulus equidistribution alone has no full-$D$ force.
+Classify a hypothetical full-$D$ zero using the complete rotation orbit and
+the multiscale target code (IA-12.15), before choosing a canonical root. The
+target is a proved inverse alternative of the form (IA-12.0b), with every
+branch defined intrinsically and every transfer to legal geometry explicit.
+This is the common source problem for maximum multiplicity, critical
+matching, cyclic synchronization, anchored compression, and possible
+containment.
 
-### B. Rooted Maximum Multiplicity — P0
+### B. Target-Specific Replica And Synchronization Theory — P0
 
-Prove $\max_{r\bmod D}N_{\rho,D}^{\mathrm{root}}(r)<n$, or a zero-specific
-variant. By `EIS-R14c`, either estimate excludes the distinguished zero. A
-global second moment is insufficient without a maximum-fiber or inverse
-upgrade.
+A cycle contributes $n$ rotations to one zero fiber and forces same-critical-
+type triples in the proved regime. Develop a canonical degeneracy taxonomy
+for those replicas: exact alias, reused cyclic information, rigid
+synchronization, and genuinely fresh data. A fresh branch should feed a
+pointwise or high-order entropy bound; a degenerate branch should produce a
+smaller cyclic object or a legal rectification candidate. Generic nonzero
+fibers and target-blind moments do not qualify.
 
-### C. Macroscopic Neutrality And Containment — P0
+### C. Anchored Full-$D$ Compression — P0
 
-Upgrade the `EIS-R12` capacity gate to a legal theorem: either produce an
-OAC-compatible neutral move from every hypothetical full-$D$ target or
-exclude every row-scale candidate on a stated class. Exact integer aliases
-and non-alias modular wraps must remain separate.
+Treat the one-sign-change polynomial, positive carry, reverse-run jet, and
+row-scale moving core as projections of the cyclic target code. Seek a norm,
+recurrence, selected resolution, or pointwise coefficient theorem with total
+overhead below $c_*n+o(n)$. A full-$D$ maximum-fiber bound remains an eligible
+direct discharge. Generic unanchored polynomial norms do not re-enter.
 
-### D. Target-Anchored Polynomial Compression — P0
+### D. Legal Cyclic Rectification And Terminal Containment — P1, Guarded
 
-Exploit the one-sign-change structure, the $u$-term zero corridor, and legal
-semimodule support of $A_I$. The target is a norm, resultant, recurrence, or
-selected-resolution bound with total overhead below $c_*n+o(n)$. Generic
-unanchored polynomial norms do not re-enter.
+Construct a rerooting-invariant signed current or equivalent cyclic object
+whose coordinate-correct legal realization is proved. Only then seek an
+OAC-compatible neutral move or enter the `RWZ-R30` high-rank contact-state
+system. Ambient Pascal rectangles, reflected Frobenius cells, signed exchange
+alone, and canonical containment without a second zero do not discharge this
+branch.
 
-### E. Principal Rectangles And Refinement Quotient — P1
+### E. Growing-Modulus Transition — P1, Diagnostic
 
-Classify the contained ambient rectangles allowed by `EIS-R15` and the OAC
-higher-skip restrictions. Separately, use the existing $(13,8)$ mass-class
-ledger to decide whether oriented `EIS-R7.1` moves generate each class and
-have one unique sink. Do not assume a quotient before this gate.
+Quantify the fixed-$M$ affine gap as $M$ grows, compare divisor occupancy with
+$N_{u,z}/M$, and extend moving-core analysis beyond fixed/sublinear degree.
+The desired output is either a useful pointwise regime or a barrier theorem
+identifying the first nonuniform mechanism. Modulus transition is a diagnostic
+axis of the inverse classification, not a substitute for target anchoring.
 
-### F. Divisor Occupancy And Row-Scale Moving Cores — P1
+### F. Hard-Survivor Abstraction Discovery — Compute Companion
 
-Compare $\operatorname{Hit}_{u,z}(M)$ with $N_{u,z}/M$ across the divisor
-scale, and extend `XRS-R18` beyond fixed/sublinear degree. Occupancy is a
-transition diagnostic, not a proof architecture by itself.
+Use exact computation to find the Pareto frontier of legal necklaces and
+fibers that survive the most independent arithmetic, cyclic, decoder,
+anchored, and legal constraints. Preserve difficult witnesses and the first
+layer that eliminates each one. The governing scope, phase order, controls,
+data model, falsifiers, and theory-routing decisions are in
+[`IA12-CDIR-01`](../compute-directions/IA12-CDIR-01.md).
 
 ## 5. Active Debts
 
 | ID | Status | Exact debt | Discharge condition |
 |---|---|---|---|
-| IA-12/D1 | P0 | Growing-modulus affine gap | Give explicit $M$-dependence for the `EIS-R14` pointwise coefficient estimate and reach a nontrivial growing-$M$ regime. |
-| IA-12/D2 | P0 | Rooted maximum multiplicity | Prove the zero fiber, or every rooted numerator fiber, has size below $n$ at modulus $D$. |
-| IA-12/D3 | P0 | Macroscopic neutrality and containment | Convert every row-scale full-$D$ neutral configuration in a stated class to an OAC-compatible move, or exclude its legal realization. |
-| IA-12/D4 | P0 | Anchored polynomial compression | Bound the positive cleared anchored integer or an equivalent target functional strongly enough to exclude divisibility by $D$. |
-| IA-12/D5 | P1 | Principal rectangle and refinement gate | Classify `EIS-R15` rectangles and decide generation/confluence of `EIS-R7.1` on the existing exact mass classes. |
-| IA-12/D6 | P1 | Divisor occupancy and moving cores | Locate the growing-modulus transition and prove or exclude degree-$\Omega(n)$ fresh-cofactor absorption. |
-| IA-12/D7 | Synthesis | Full-$D$ target exclusion | Prove the mass target coset is missed on a stated infinite cycle-facing row class. |
-| IA-12/D8 | Separate | Signed and noncoprime branches | Preserve their typed theorem stacks; transfer only through a new proved interface. |
+| IA-12/D1 | P0 | Cyclic multiscale inverse classification | Prove an intrinsic exhaustive alternative of the form (IA-12.0b) for a hypothetical full-$D$ zero orbit. |
+| IA-12/D2 | P0 | Target-specific replica taxonomy | Define and control fresh versus degenerate same-target replicas without a target-blind alias/gauge partition. |
+| IA-12/D3 | P0 | Anchored full-$D$ compression | Bound an anchored cyclic projection below the $c_*n+o(n)$ loss budget, or prove a full-$D$ maximum-fiber bound below $n$. |
+| IA-12/D4 | P1 guarded | Legal cyclic rectification | Map a rooted cyclic signed object into the canonical legal Frobenius domain with mass, support, and rerooting behavior proved. |
+| IA-12/D5 | P1 terminal | High-rank containment compatibility | If rectification produces descent, exclude or classify the rank-$\ge23$ contact-state/slack system; do not assume containment exists. |
+| IA-12/D6 | P1 diagnostic | Growing-modulus transition | Locate the first nonuniform obstruction in $M$ and determine whether it is a usable inverse feature or a mixing barrier. |
+| IA-12/D7 | Compute synthesis | Hard-survivor abstraction discovery | Execute accepted phases of `IA12-CDIR-01`, preserving Pareto-hard witnesses and routing each sharp collapse to its governing theory debt. |
+| IA-12/D8 | Synthesis | Full-$D$ target exclusion | Prove the distinguished mass/affine target is missed on a stated infinite cycle-facing row class. |
+| IA-12/D9 | Separate | Signed and noncoprime branches | Preserve their typed theorem stacks; transfer only through a new proved interface. |
 
 ## 6. Theory Sequence
 
-1. Quantify the `EIS-R14` spectral gap in $M$ and isolate its first
-   nonuniform obstruction.
-2. Convert the rooted zero-multiple identity into a pointwise or
-   maximum-fiber target at modulus $D$.
-3. Strengthen `EIS-R12` from capacity to legal containment or exclusion for
-   row-scale neutral configurations.
-4. Retain anchored-polynomial compression as an independent route and compare
-   every globalization against the explicit $c_*$ loss budget.
-5. Run the refinement sink audit only after its separate computation gate;
-   retain the quotient program only if generation and canonical reduction
-   survive.
+1. Define the cyclic multiscale record and target-specific replica taxonomy
+   without collapsing roots, moduli, or legal types.
+2. Use the hard-survivor atlas to identify the first exact layer that removes
+   each adversarial family and preserve witnesses where no layer does.
+3. Promote the sharp collapse into an inverse theorem: replica freshness,
+   cyclic synchronization, anchored compression, or legal rectification.
+4. Treat the growing-modulus gap and divisor profile as one scale coordinate
+   of that inverse theorem, including prime-$D$ controls where divisor data
+   degenerates.
+5. Enter containment and the `RWZ-R30` contact system only after a proved
+   coordinate-correct legal construction.
+6. Compare every counting or globalization step with the explicit $c_*$ loss
+   budget and every claimed zero-specific step with the full rotation orbit.
 
 ## 7. Computation Gate
 
-No computation is active. The four Direction-12 audits and the high-row
-witness series are complete. Meet/join, chain-convexity, and combined
-shape/residue-signature sampling are closed by `EIS-R11`--`EIS-R13`.
+No computation is launched by this strategy reconciliation. The active
+cross-workspace design is
+[`IA12-CDIR-01`](../compute-directions/IA12-CDIR-01.md). Each accepted phase
+still requires a separate preregistration in its owning workspace and the
+repository's streaming, detached-run, manifest, ledger, and factual-return
+controls.
 
-The one immediately eligible local computation is an existing-data rewrite-
-graph audit on the $(13,8)$ exact mass classes: decide whether oriented
-`EIS-R7.1` moves connect each class and give a unique sink. It still requires
-separate user authorization and preregistration.
+The initial program owner is Endpoint Image Tractability because the atlas
+begins with legal necklaces, full-$D$/divisor fibers, and cyclic decoder data.
+Root-Word Zero Exclusion becomes an implementation owner only for phases that
+reach actual legal containment or contact-state reconstruction.
 
-Every probe must retain exact domain, root convention, arithmetic model,
-streamed raw outputs, falsification rule, and non-extrapolation boundary.
-
-Any divisor-occupancy computation must state its modulus-growth regime and
-comparison to $N_{u,z}/M$. Absence of a zero or collision in a finite panel
-promotes nothing by itself.
+The existing $(13,8)$ refinement rewrite-graph audit remains an eligible
+narrow infrastructure check, but it is not the primary abstraction-discovery
+computation. More spectral points, raw zero absence, unconditioned collision
+moments, and generic nonzero critical triples are not eligible substitutes.
 
 ## 8. Direction 11 Disposition
 
