@@ -207,8 +207,8 @@ three appended workspace summaries.
 - [x] Survey result files dated after the delta cutoff.
 - [x] Identify the only new theorem ranges: `XRS-R18`, `EIS-R1`--`EIS-R15`,
   and `RWZ-R1`--`RWZ-R28`.
-- [ ] Freeze current hashes for XRS, EIS, RWZ, the canonical glossary, and the
-  theory result index after active edits settle.
+- [x] Refresh current hashes for XRS, EIS, RWZ, the canonical glossary, and
+  the theory result index after active edits settle.
 - [x] Verify every retained result status against the current theory index
   and formal proof file.
 - [x] Create a stable-tag/result-line Packet-12.3 disposition audit covering every
@@ -219,11 +219,11 @@ three appended workspace summaries.
 - [x] Convert `XRS-R18` into a self-contained compact import block.
 - [x] Complete the EIS line-level Keep/Merge/Remove audit.
 - [x] Complete the RWZ line-level Keep/Merge/Superseded/Remove audit.
-- [ ] Enforce the seven-block EIS and six-block RWZ content budgets unless a
+- [x] Enforce the seven-block EIS and six-block RWZ content budgets unless a
   dependency audit proves that another standalone statement is necessary.
 - [x] Reconcile EIS/RWZ notation against
   [`ia-canonical-symbol-glossary.md`](../ia-canonical-symbol-glossary.md).
-- [ ] Deduplicate EIS-R1/R6 identities against inherited CRF, SDP, OAC, and
+- [x] Deduplicate EIS-R1/R6 identities against inherited CRF, SDP, OAC, and
   AOP statements.
 - [x] Record exact dependency bridges from EIS to RWZ and from XRS-R18 to EIS.
 - [x] Decide whether any superseded RWZ finite certificate needs a compact
@@ -236,7 +236,7 @@ three appended workspace summaries.
 - [x] Keep the packet request-neutral and direction-agnostic.
 - [x] Create `ia-state-provenance-13.md` with source hashes, cutoff logic,
   removed-predecessor accounting, and validation records.
-- [ ] Ensure the packet is self-contained without requiring Packet 12.3, the
+- [x] Ensure the packet is self-contained without requiring Packet 12.3, the
   August 16 delta, repository access, or this planning file.
 - [x] Keep construction history, paths, and hashes in provenance rather than
   the packet body.
@@ -247,7 +247,7 @@ three appended workspace summaries.
 - [x] Check Markdown fence balance, local links, math formatting, and trailing
   whitespace.
 - [x] Run `tools/repair_math.py --check` on the two new packet files.
-- [ ] Perform an independent theorem-scope and notation audit.
+- [x] Perform an independent theorem-scope and notation audit.
 - [x] Compare Packet 13 against Packet 12.3 plus both deltas and account for
   every material removal.
 - [ ] Freeze final packet/provenance hashes.

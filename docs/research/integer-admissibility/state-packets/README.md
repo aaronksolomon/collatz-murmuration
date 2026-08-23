@@ -18,10 +18,24 @@ residue-gap and proper-first-hit anti-concentration interfaces through
 stopping boundary. Its submitted bytes are immutable; any further packet
 revision requires a successor number. Packet 12.2 remains byte-identical to
 its recorded handoff identity.
+Packet 13 is the audited broad-state draft used for the 2026-08-20 theory
+return. Packet 13.1 attempted to restore omitted Frobenius typing and import
+`RWZ-R29` and `EIS-R16`, but is withdrawn: it paired the reflected cell
+$au-bz$ with the unreflected positive-mass weight, invalidating its
+`RWZ-R29e` consequences. Neither Packet 13 nor Packet 13.1 is current.
+Packet 13.2 is the coordinate-correct predecessor to the current handoff.
+Packet 13.3 is the current audited WIP handoff draft. It imports
+`EIS-R17`--`EIS-R25` and `RWZ-R30`, records the cyclic critical-replica and
+bi-adic synchronization layer, raises the supplied displayed-row containment
+floor to $k\ge23$, and leaves cyclic inverse classification, legal
+rectification, high-rank containment, and the endpoint zero fiber open. Its
+audit record is
+[`ia-state-provenance-13.3.md`](./ia-state-provenance-13.3.md). It is not yet
+frozen or submitted.
 The packet line compresses
 the exact theorem state
 through `SZA-R22` and `SSR-R5`, retains the reviewed `SZA-E1` and `SSR-E1`
-finite boundaries, and presents the Direction 10 interfaces
+finite boundaries, and presents the current Direction 12 theorem interfaces
 request-neutrally. Strategy, priorities, and work order stay outside the
 packet. The goal is not
 maximal compactness or exhaustive repository coverage. The goal is an
@@ -196,6 +210,10 @@ a compact task prompt without editing the reusable packet body.
 
 | File | Role |
 |---|---|
+| [`ia-state-packet-13.3.md`](./ia-state-packet-13.3.md) | Current task-neutral WIP handoff draft importing the cyclic-multiscale endpoint layer through `EIS-R25` and the coordinate-correct mechanical rank-amplification theorem through `RWZ-R30`. |
+| [`ia-state-provenance-13.3.md`](./ia-state-provenance-13.3.md) | Packet 13.3 source identities, theorem delta, scope reconciliation, and validation record. |
+| [`ia-state-packet-13.2.md`](./ia-state-packet-13.2.md) | Coordinate-correct predecessor retaining the pre-`RWZ-R30` $k\ge4$ boundary. |
+| [`ia-state-provenance-13.2.md`](./ia-state-provenance-13.2.md) | Packet 13.2 corrective construction and validation record. |
 | [`ia-state-packet-13.md`](./ia-state-packet-13.md) | Construction draft of the selective major successor to Packet 12.3; not yet frozen or current. |
 | [`ia-state-provenance-13.md`](./ia-state-provenance-13.md) | Draft Packet-13 cutoff, source identities, predecessor reuse, theorem disposition, and validation record. |
 | [`ia-state-packet-13-scope-audit.md`](./ia-state-packet-13-scope-audit.md) | Active release-gate crosswalk covering every Packet-12.3 tag and every August-delta, EIS, and RWZ result range; records live, merged, closed, finite, open, and provenance-only dispositions. |

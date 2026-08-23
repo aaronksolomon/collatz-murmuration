@@ -1,8 +1,8 @@
 # IA State Packet 13 — Scope And Disposition Audit
 
-Date: 2026-08-20
+Date: 2026-08-22
 
-Status: active release-gate audit for the Packet-13 construction draft; not a
+Status: refreshed handoff-scope audit for the Packet-13.3 WIP draft; not a
 state packet, directions file, or mathematical result
 
 This audit answers one question: has every material statement removed from
@@ -102,7 +102,7 @@ source remains frozen and the Packet-13 sentence states the failed inference.
 | `XRS-R12`--`XRS-R17` | `MERGE` | Farey/record and parent-lift material is retained where required by displayed-row typing and the reconstruction boundary. |
 | `XRS-R18` | `KEEP` | Section 4.3 states fixed-ray rational evaluation and the fixed-core/moving-core capacity split. |
 
-## 4. EIS-R1--R15 Crosswalk
+## 4. EIS-R1--R25 Crosswalk
 
 | Result | Disposition | Packet-13 treatment |
 |---|---|---|
@@ -121,12 +121,22 @@ source remains frozen and the Packet-13 sentence states the failed inference.
 | `EIS-R13` | `BOUNDARY` | Fixed-small-modulus Boolean/convex target behavior is nonrigid; Section 8. |
 | `EIS-R14` | `KEEP`/`BOUNDARY` | Exact affine-return formula and fixed-$M$ mixing retained with its nonuniformity at $M=D$; Section 4.5. |
 | `EIS-R15` | `BOUNDARY` | Ambient rectangle mass is not actual truncated-filter mass; Section 8 and corrected RWZ algebra. |
+| `EIS-R16` | `KEEP`/`BOUNDARY` | One-step singular obstruction and strict fixed-$M$ two-step hypocoercivity are stated in Section 4.5, with no growing-$M$ or fixed-weight consequence claimed. |
+| `EIS-R17` | `KEEP` | The positive endpoint carry certificate, sign change, and derivative consequences are stated in Section 4.6. |
+| `EIS-R18` | `KEEP`/`BOUNDARY` | The ambient Pascal kernel and confluent normal form are stated in Section 4.9; legal connectivity and positive legal confluence remain explicitly unproved. |
+| `EIS-R19` | `KEEP` | The reverse-run jet and ending-zero target identity are stated in Section 4.6, with the full-depth-only limitation. |
+| `EIS-R20` | `KEEP` | Prefix-cylinder capacity, weighted depth, target quotient pinning, and cylinder-local scope are stated in Section 4.7. |
+| `EIS-R21` | `KEEP`/`BOUNDARY` | The exact distinct-replica threshold and random-code benchmark are stated in Section 4.7; target blindness and the absence of an actual moment bound are retained in Section 8. |
+| `EIS-R22` | `KEEP` | First-critical uniqueness, critical-type count, forced triple, and their determinant-scale hypotheses are stated in Section 4.7. |
+| `EIS-R23` | `KEEP`/`OPEN` | Injective critical matching, list-two interface, bi-adic congruences, genealogy, and absolute pinning condition are stated in Sections 4.8 and 7.2. |
+| `EIS-R24` | `KEEP`/`BOUNDARY` | Rooted same-necklace detection, cyclic arcs, and the no-wrap pair condition are stated in Section 4.8 without claiming an estimate or legal realization. |
+| `EIS-R25` | `KEEP`/`BOUNDARY` | The rooted inversion-rectangle numerator formula and pair/triple circuit consequences are stated in Section 4.9; the missing coordinate-correct legal rectification is explicit. |
 
-All fifteen results are therefore represented either by a live block or by a
-specific impossibility/noninvariance statement. No EIS result is declared
-false merely because its consequence is omitted.
+All twenty-five results are therefore represented either by a live block or
+by a specific impossibility/noninvariance statement. No EIS result is
+declared false merely because its consequence is omitted.
 
-## 5. RWZ-R1--R28 Crosswalk
+## 5. RWZ-R1--R30 Crosswalk
 
 | Result range | Disposition | Packet-13 treatment and scope guard |
 |---|---|---|
@@ -148,6 +158,8 @@ false merely because its consequence is omitted.
 | `RWZ-R24` | `KEEP` | Canonical-root containment and rotation-collapse firewall; Section 6.3. |
 | `RWZ-R25`--`RWZ-R26` | `KEEP` | Positive odd wrap chain, corridors, no-wrap obstruction, and strict-record order; Sections 6.1--6.2. |
 | `RWZ-R27`--`RWZ-R28` | `KEEP` | Exchange zero-sum criterion, dissociation, subgroup compression, and lobe floors; Section 6.4. |
+| `RWZ-R29` | `KEEP` | Mechanical envelope, rank-free entrance localization, first-cap bound, and displayed-row entrance certificate; Section 5.5. |
+| `RWZ-R30` | `KEEP`/`OPEN` | Mechanical cap-run and contact recurrence, displayed $k\ge23$ floor, growing-family rank amplification, contact-state realization, and correlated-slack normal form; Sections 5.5--6.3 and 7.4. |
 
 The key supersession boundary is asymmetric: the analytic $k\le3$ theorem is
 stronger for decoded full-zero containment, while `RWZ-R16` and `RWZ-R19`
@@ -238,16 +250,44 @@ repeat a route whose exact obstruction had disappeared during condensation.
 
 - [x] Every Packet-12.3 stable tag belongs to an explicit range above.
 - [x] Every August-16 delta result belongs to an explicit range above.
-- [x] Every `EIS-R1`--`EIS-R15` result has a live or boundary disposition.
-- [x] Every `RWZ-R1`--`RWZ-R28` result has a live, merged, boundary, or `CAP`
+- [x] Every `EIS-R1`--`EIS-R25` result has a live or boundary disposition.
+- [x] Every `RWZ-R1`--`RWZ-R30` result has a live, merged, boundary, or `CAP`
   disposition.
 - [x] Restored material is present in the Packet-13 body, not only here.
-- [ ] Verify every retained displayed formula against the current canonical
+- [x] Verify every retained displayed formula against the current canonical
   results/proof files.
-- [ ] Perform an independent theorem-scope audit of Packet 13.
-- [ ] Refresh source hashes after all active EIS/RWZ edits settle.
+- [x] Perform an independent theorem-scope audit of Packet 13.
+- [x] Refresh source hashes after all active EIS/RWZ edits settle.
 - [ ] Freeze Packet-13 and provenance hashes and only then declare it current.
 
-The present verdict is therefore: **the reduction is now disposition-complete
-at the result-range level, but Packet 13 remains a construction draft pending
-formula-level and independent scope verification.**
+## 10. Formula And Independent Scope Verdict
+
+The current handoff pass compares the retained formula blocks directly with
+the frozen Packet-12.3 baseline, the August-16 delta, `XRS-R18`,
+`EIS-R1`--`R25`, and `RWZ-R1`--`R30`, including the RWZ formal derivation. It
+separately checks the decoded-full-zero hypotheses, fixed-$M$ versus growing-$M$
+boundary, positive/sign/noncoprime firewalls, canonical-root containment, and
+finite-certificate supersession scope.
+
+Three compression defects were repaired in the packet:
+
+1. the general affine-identity prefix theorem now retains both source
+   hypotheses, including $D>2^z-1$;
+2. the wrap-chain summary now states the full-$D$ neutral multi-cap domain
+   explicitly and distinguishes arbitrary generator rank from the special
+   rank-four order constraints without treating the latter as consequences
+   of the rank floor alone; and
+3. the opening inverse Knight-unit symbol is correctly typeset as $\alpha$.
+4. the cyclic-multiscale EIS layer is restored with its target-specific,
+   determinant-scale, ambient/legal, and nonexclusion boundaries explicit.
+
+Validation then found `135` distinct equation tags with no duplicates,
+balanced Markdown fences, no missing local links in the packet construction
+set, no trailing whitespace, and no math-format violations. The refreshed
+XRS, EIS, RWZ, glossary, and theory-index hashes agree with the draft-intake
+identities recorded in provenance; no source changed underneath this audit.
+
+The current verdict is therefore: **Packet 13.3 contains the theorem-facing
+scope required for use with IA Direction 12, including the cyclic multiscale
+EIS layer and terminal RWZ rank layer.** It remains deliberately unfrozen;
+freeze and submission remain separate actions.

@@ -2,7 +2,7 @@
 
 Date: 2026-08-20
 
-Status: construction draft paired with
+Status: audited handoff draft paired with
 [`ia-state-packet-13.md`](./ia-state-packet-13.md)
 
 This companion records sources, cutoff logic, compression decisions, and
@@ -204,16 +204,18 @@ Draft checks completed:
 - [x] Packet-local symbol audit and repair for residual rounding/classes,
   finite-set mass, shape spans, fixed-modulus transition matrices, actual-cap
   coordinates, charging capacity, and signed Knight-unit notation.
+- [x] Every retained displayed equation checked against its canonical source;
+  the audit repaired the missing $D>2^z-1$ affine-rigidity hypothesis.
+- [x] All `91` Packet-13 equation tags are unique.
+- [x] Markdown fences are balanced and all local links in the packet
+  construction set resolve.
+- [x] Math-format and trailing-whitespace checks pass.
+- [x] Independent theorem-hypothesis audit completed, especially decoded-full-zero
+  scope, fixed-$M$ uniformity, and noncoprime/sign firewalls.
+- [x] All live-source hashes refreshed; the XRS, EIS, RWZ, glossary, and
+  theory-index identities are unchanged from Section 2.
 
-Required before freeze:
+Still required only to declare Packet 13 frozen and current:
 
-- [ ] verify every displayed equation against its canonical source;
-- [ ] verify all Packet-13 equation tags are unique;
-- [ ] verify Markdown fence balance;
-- [ ] verify all provenance links;
-- [ ] rerun math-format and trailing-whitespace checks;
-- [ ] independently audit theorem hypotheses, especially decoded-full-zero
-  scope, fixed-$M$ uniformity, and noncoprime/sign firewalls;
-- [ ] refresh all live-source hashes;
 - [ ] freeze and record Packet-13 and provenance SHA-256 identities; and
 - [ ] update state-packet navigation only after the packet is declared current.

@@ -2,7 +2,8 @@
 
 Date: 2026-08-20
 
-Status: construction draft; task-neutral standalone research-state packet
+Status: audited handoff draft; task-neutral standalone research-state packet;
+not yet frozen or declared current
 
 Mathematical scope: integer admissibility of periodic Collatz words; the
 legal bridge, semimodule, flat-core, positive-mass, cyclic-transfer, and
@@ -55,7 +56,7 @@ D=2^n-3^u>1.
 Every rooted legal bridge $L$ determines a primitive length-$n$, weight-$u$
 binary word $w(L)$, an order ideal $I(L)$ in the rational-Catalan gap poset,
 a flat-core polynomial $C_L$, and a positive integer mass $S_+(I(L))$.
-With $alpha$ the inverse canonical Knight unit modulo $D$,
+With $\alpha$ the inverse canonical Knight unit modulo $D$,
 
 ```math
 \boxed{
@@ -101,11 +102,12 @@ This conclusion is analytic and uses no verified-basin or state-size bound.
 It does not prove that a neutral filter exists, exclude $k\ge4$, exclude the
 parent affine-identity word, or prove MCC.
 
-$[\mathrm P]$ At every generator rank, the actual cap collision has a
-positive odd wrap-quotient chain. On a strict upper-record row, every pairwise
-quotient order is fixed by the corresponding cumulative dyadic--ternary
-slope. At rank four the four cyclic quotients are pairwise distinct, with at
-least one rise and one fall, but their absolute sizes remain uncontrolled.
+$[\mathrm P]$ Every full-$D$ neutral upper filter in the positive coprime
+multi-cap domain has a positive odd wrap-quotient chain at its generator
+rank. On a strict upper-record row, every pairwise quotient order is fixed by
+the corresponding cumulative dyadic--ternary slope. At rank four the four
+cyclic quotients are pairwise distinct, with at least one rise and one fall,
+but their absolute sizes remain uncontrolled.
 
 $[\mathrm P]$ Rotations of one zero necklace canonicalize to one legal zero
 ideal. Proper neutral descent therefore requires a second canonical zero
@@ -1047,6 +1049,8 @@ u>\operatorname{tail}_1>\cdots>\operatorname{tail}_k=0.
 $[\mathrm P]$ If
 
 ```math
+D>2^z-1,
+\qquad
 D^2>
 2^z
 (3^{\lfloor u/2\rfloor}-2^{\lfloor u/2\rfloor})
@@ -1545,16 +1549,17 @@ and, on the displayed decoded full-zero row,
 ```math
 \text{proper neutral containment}
 \Longrightarrow
-k\ge4
-\Longrightarrow
 \begin{cases}
-\text{positive odd rank-four wrap chain},\\
+k\ge4,\\
+\text{positive odd wrap chain at the actual generator rank},\\
+\text{the rank-four order constraints if }k=4,\\
 \text{second canonical zero and ballot containment},\\
 \text{one-sided exchange-component zero-sum}.
 \end{cases}
 \tag{IA-SP13-10.2}
 ```
 
-None of the three right-hand requirements is presently forced or excluded.
+The packet neither forces such a proper neutral containment nor excludes its
+surviving $k\ge4$ cases.
 The positive row, rank four, the full-$D$ zero fiber, signed all-rank closure,
 and noncoprime full-sheet closure remain open.
