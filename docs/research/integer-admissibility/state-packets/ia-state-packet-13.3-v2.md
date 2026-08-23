@@ -2202,7 +2202,7 @@ Moreover,
 
 has a unique solution modulo $2^B3^C$ for every
 $\mathbf b\in\mathbb Z^u$ and $B,C\ge1$. Every proper two-sided window at a
-fixed contracted-circuit root has the form
+fixed contracted-circuit root and integer root amplitude $x$ has the form
 
 ```math
 Dx-Q_i\equiv0\pmod{M_i},
@@ -2258,7 +2258,7 @@ In particular, equality of projected cap-obstruction classes is not the
 full-$D$ neutral containment used in §§5--7.
 
 $[\mathrm N]$ **Relaxed terminal-crossing countermodel.** Encode an affine
-arc by
+arc with $A,B\in\mathbb Z_{>0}$ and $q\in\mathbb Z$ by
 
 ```math
 \mathcal T_{A,B,q}(x):=\frac{Bx+q}{A},
@@ -2392,6 +2392,8 @@ cube
 
 ```math
 I_\sigma=I_0\cup\{c_j:\sigma_j=1\},
+\qquad
+\sigma\in\{0,1\}^m,
 \qquad
 \chi(I_\sigma)
 =\chi(I_0)+\sum_{j=1}^m\sigma_jw_j\pmod D,
