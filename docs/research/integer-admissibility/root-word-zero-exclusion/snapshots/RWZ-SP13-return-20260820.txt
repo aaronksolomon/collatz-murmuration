@@ -1,0 +1,652 @@
+# IA Packet 13 / Direction 12 — Theory Return
+
+## Main conclusion
+
+The combined packet contains a rank-free consequence that is not presently recorded. It gives a sharp fork:
+
+1. **Unconditionally from the stated filter and wrap equations**, every decoded full-(D) neutral containment on the displayed row has a bounded entrance:
+   [
+   \operatorname{lcp}=\ell\le 74,\qquad
+   r\le46,\qquad
+   t_1\le74,\qquad
+   a_1\le80.
+   ]
+2. **Under the literal coordinate reading of the packet**—namely, that the cap-generator pair ((a_i,b_i)) in §5.2 is the Frobenius-cell pair in (\Phi(a,b)=au-bz)—there is an immediate contradiction. Hence **no proper neutral containment of any generator rank exists on the displayed row**.
+3. More generally, under that coordinate identification, neutral containment can occur asymptotically only on determinant-thin rows
+   [
+   D\le 2^{,n-u/2+O(\log u)}.
+   ]
+   It is therefore impossible throughout the (D=2^{n-o(n)}) regime emphasized by the endpoint/entropy program.
+
+This is stronger than the current (k\ge4) theorem. The packet presently proves only that a supplied decoded neutral containment must have at least four generators and explicitly leaves (k\ge4) open.  
+
+The one unresolved issue is a **coordinate-typing debt**: §2.4 defines Frobenius coordinates ((a,b)), while §5.2 introduces cap-generator coordinates with the same letters but does not explicitly state that they are the same coordinates.  
+
+---
+
+## 1. Mechanical endpoint envelope
+
+Write
+[
+\varepsilon:=n-u\lambda_3,\qquad
+\Lambda:=2^\varepsilon=\frac{2^n}{3^u}.
+]
+
+For the mechanical bridge (L=0), the (t)-th one occurs at
+[
+j_t=t+U_t=\left\lfloor\frac{tn}{u}\right\rfloor,
+\qquad 0\le t<u.
+]
+
+Expanding the affine recurrence from (T_0,T_1) gives
+[
+\rho_{\mathrm{mech}}
+====================
+
+# \sum_{t=0}^{u-1}2^{j_t}3^{u-1-t}
+
+3^{u-1}
+\sum_{t=0}^{u-1}
+2^{\varepsilon t/u-{tn/u}}.
+\tag{1}
+]
+
+Because (\gcd(n,u)=1), the numbers (u{tn/u}) are a permutation of
+({0,\ldots,u-1}). Therefore, defining
+[
+R_{\mathrm{mech}}
+:=
+\frac{\rho_{\mathrm{mech}}}{3^{u-1}},
+\qquad
+X_{\mathrm{mech}}
+:=
+\frac{\rho_{\mathrm{mech}}}{D},
+]
+one has
+[
+R_{\mathrm{mech}}
+<
+\Lambda\sum_{r=0}^{u-1}2^{-r/u}
+===============================
+
+\frac{\Lambda}{2(1-2^{-1/u})},
+\tag{2}
+]
+and hence
+[
+X_{\mathrm{mech}}
+=================
+
+\frac{R_{\mathrm{mech}}}{3(\Lambda-1)}
+<
+\frac{\Lambda}
+{6(\Lambda-1)(1-2^{-1/u})}.
+\tag{3}
+]
+
+This uses only the mechanical word and the exact relation
+[
+\rho_{\mathrm{mech}}-\rho(w(L))=4S_+(I(L)),
+]
+which also shows that every positive legal zero has state
+[
+0<x=\frac{\rho(w(L))}{D}\le X_{\mathrm{mech}}.
+]
+The positive-mass identity is one of the packet’s endpoint equivalences. 
+
+---
+
+## 2. Rank-free bounded-entrance theorem
+
+### Theorem 1 — Mechanical edge localization
+
+Suppose
+[
+I_V=I_W\setminus F
+]
+where (I_W,I_V) are distinct decoded positive full-(D) zero ideals and (F) is a nonempty proper neutral upper filter. Let
+[
+S_+(F)=mD
+]
+and use the actual-filter quantities (\ell,r,\mu) from §5.2.
+
+Then
+[
+\boxed{
+x_V-x_W
+=======
+
+# 4m
+
+\mu,2^\ell3^r
+<
+X_{\mathrm{mech}}.}
+\tag{4}
+]
+
+Consequently,
+[
+\boxed{
+\ell+\lambda_3r<\log_2X_{\mathrm{mech}},
+\qquad
+t_1\le\ell.}
+\tag{5}
+]
+
+#### Proof
+
+The mass identity gives
+[
+\rho(V)-\rho(W)
+===============
+
+# 4\bigl(S_+(I_W)-S_+(I_V)\bigr)
+
+# 4S_+(F)
+
+4mD.
+]
+Dividing by (D) gives (x_V-x_W=4m).
+
+The actual-filter normalization states
+[
+\mu=\frac{m}{2^{\ell-2}3^r},
+]
+with (\mu) a positive odd integer, so
+[
+4m=\mu2^\ell3^r.
+]
+Since (x_W>0) and (x_V\le X_{\mathrm{mech}}), equation (4) follows. Also
+[
+\ell=j_{t_1}=t_1+\mathfrak p_{t_1}(L)\ge t_1.
+]
+The definitions and positivity of (\mu) and the primitive blocks are stated in the corrected actual-filter identity. 
+
+---
+
+### Theorem 2 — First-cap bound from the exact primitive block
+
+Under the same hypotheses,
+[
+\boxed{
+a_1
+<
+1+\log_2R_{\mathrm{mech}}
++(\lambda_3-1)t_1.}
+\tag{6}
+]
+
+This is a genuine use of the exact primitive-block coupling; it is absent when the (\mathcal P_i) are freed as arbitrary positive odd scalars.
+
+#### Proof
+
+Put
+[
+L_1:=\operatorname{len}*1,
+\qquad
+\delta_1=a_1-\mathfrak p*{t_1}(L).
+]
+For (0\le v<L_1), the first cap still exceeds the parent complement profile, so
+[
+0\le\operatorname{inc}*{1,v}<\delta_1.
+]
+Therefore
+[
+2^{\delta_1}-2^{\operatorname{inc}*{1,v}}
+\ge 2^{\delta_1-1},
+]
+and the exact primitive block satisfies
+[
+\begin{aligned}
+\mathcal P_1
+&\ge
+2^{\delta_1-1}
+\sum_{v=0}^{L_1-1}2^v3^{L_1-1-v}\
+&=
+2^{\delta_1-1}(3^{L_1}-2^{L_1})\
+&\ge
+2^{\delta_1-1}3^{L_1-1}.
+\end{aligned}
+\tag{7}
+]
+
+For the first wrap span,
+[
+\operatorname{span}^{\mathrm{wrap}}_1
+=====================================
+
+# u-\operatorname{tail}_1
+
+t_1+r+L_1,
+\tag{8}
+]
+and
+[
+\operatorname{quo}^{\mathrm{wrap}}_1=\mu.
+]
+Since all wrap gains are positive and
+[
+\prod_i(1+\operatorname{gain}^{\mathrm{wrap}}_i)=\Lambda,
+]
+one has
+[
+\operatorname{gain}^{\mathrm{wrap}}_1\le\Lambda-1.
+]
+Thus
+[
+2^{\delta_1-1}3^{L_1-1}
+<
+(\Lambda-1)\mu3^{t_1+r+L_1},
+]
+or
+[
+2^{\delta_1-1}
+<
+3^{t_1+r+1}\mu(\Lambda-1).
+\tag{9}
+]
+
+From (4),
+[
+\mu3^r<\frac{X_{\mathrm{mech}}}{2^\ell}.
+]
+Using
+[
+(\Lambda-1)X_{\mathrm{mech}}
+============================
+
+# \frac{\rho_{\mathrm{mech}}}{3^u}
+
+\frac{R_{\mathrm{mech}}}{3},
+]
+equation (9) gives
+[
+2^{\delta_1-1}
+<
+R_{\mathrm{mech}}\frac{3^{t_1}}{2^\ell}.
+\tag{10}
+]
+
+Finally,
+[
+\ell=t_1+\mathfrak p_{t_1}(L),
+\qquad
+a_1=\delta_1+\mathfrak p_{t_1}(L),
+]
+so taking logarithms in (10) gives exactly (6). The required wrap-chain and gain identities are proved in §6.1. 
+
+---
+
+## 3. Exact consequences on the displayed row
+
+For
+[
+(n,u,z)
+=======
+
+(217{,}976{,}794{,}617,,
+137{,}528{,}045{,}312,,
+80{,}448{,}749{,}305),
+]
+direct interval evaluation gives
+[
+\varepsilon
+===========
+
+1.296484925663\ldots\times10^{-12},
+]
+and equations (2)–(3) give
+[
+\log_2R_{\mathrm{mech}}<36.530,
+\qquad
+\log_2X_{\mathrm{mech}}<74.963.
+\tag{11}
+]
+
+The displayed row itself is fixed in the packet. 
+
+Equation (5) now yields
+[
+\ell\le74,\qquad t_1\le74.
+\tag{12}
+]
+Because (\mu) is odd, the normalization of (m) forces (\ell\ge2); hence
+[
+r\le46.
+\tag{13}
+]
+
+The packet also proves
+[
+\operatorname{lcp}(W,V)=2+\nu_2(m).
+]
+Since
+[
+m=\mu2^{\ell-2}3^r
+\quad\text{and}\quad \mu\text{ is odd},
+]
+one gets
+[
+\boxed{\operatorname{lcp}(W,V)=\ell\le74.}
+\tag{14}
+]
+
+
+Finally, Theorem 2 gives
+[
+a_1
+<
+1+36.530+74(\lambda_3-1)
+<
+80.817,
+]
+so
+[
+\boxed{a_1\le80,\qquad \delta_1\le80.}
+\tag{15}
+]
+
+Thus the full rank-free entrance restriction is
+[
+\boxed{
+\operatorname{lcp}=\ell\le74,\quad
+r\le46,\quad
+t_1\le74,\quad
+a_1\le80,\quad
+\delta_1\le80.}
+\tag{16}
+]
+
+A further structural consequence is that the first primitive block has at most (80) distinct increment levels: its nondecreasing sequence
+[
+\operatorname{inc}_{1,v}\in{0,\ldots,\delta_1-1}
+]
+is a bounded-complexity exponential polynomial even if (L_1) is macroscopic. This is an exact coupling absent from the relaxed rank-four countermodel.
+
+---
+
+## 4. The cap-coordinate fork
+
+Introduce the following typing statement.
+
+> **TG — Typed-generator hypothesis.**
+> The cap generator denoted ((a_i,b_i)) in §5.2 is the Frobenius cell
+> [
+> \Phi(a_i,b_i)=a_iu-b_iz\in P_{u,z}
+> ]
+> whose mass is (s_+(\Phi(a_i,b_i))).
+
+This is the literal reading of the repeated notation, but it is not explicitly stated in §5.2.
+
+### Conditional Theorem 3 — No decoded neutral containment on the displayed row
+
+Assume TG. Then the displayed row admits no nonempty proper full-(D) neutral upper filter whose deletion carries one decoded positive zero ideal to another, regardless of generator rank.
+
+#### Proof
+
+For the first generator,
+[
+b_1=u-t_1.
+]
+Since (\Phi(a_1,b_1)>0),
+[
+a_1u-(u-t_1)z>0,
+]
+so
+[
+a_1>z-\frac{t_1z}{u}.
+\tag{17}
+]
+
+But (t_1\le74), and (z/u<1), hence
+[
+a_1>z-74
+========
+
+80{,}448{,}749{,}231.
+\tag{18}
+]
+This contradicts (a_1\le80).
+
+Therefore no such (F) exists. ∎
+
+This is not a rank-four exclusion: it eliminates **all ranks simultaneously**.
+
+---
+
+## 5. Determinant-scale form
+
+Under TG, equations (5) and (6), together with Frobenius positivity, give the exact necessary sandwich
+[
+\boxed{
+\frac{z-1-\log_2R_{\mathrm{mech}}}
+{z/u+\lambda_3-1}
+<t_1
+<
+\log_2X_{\mathrm{mech}}.}
+\tag{19}
+]
+
+For (0<\varepsilon<1),
+[
+z=(\lambda_3-1)u+\varepsilon,
+]
+while
+[
+R_{\mathrm{mech}}=O(u),
+\qquad
+X_{\mathrm{mech}}
+=================
+
+O!\left(\frac{u}{\Lambda-1}\right).
+]
+Consequently, existence of a neutral containment would require
+[
+t_1>\frac{u}{2}-O(\log u)
+]
+and simultaneously
+[
+t_1<
+-\log_2(\Lambda-1)+O(\log u).
+]
+Hence
+[
+\boxed{
+-\log_2(\Lambda-1)
+\ge
+\frac{u}{2}-O(\log u).}
+\tag{20}
+]
+
+Since
+[
+D=3^u(\Lambda-1),
+]
+this is equivalent to
+[
+\boxed{
+D\le
+2^{,n-u/2+O(\log u)}.}
+\tag{21}
+]
+
+Therefore:
+
+> **Under TG, decoded neutral containment is asymptotically impossible whenever**
+> [
+> D=2^{n-o(n)}.
+> ]
+
+That is exactly the determinant regime in which the packet states its entropy-threshold endpoint target. 
+
+This materially changes the interpretation of the rank-four frontier. Rank-four containment, if it exists at all, belongs to an exponentially determinant-thin regime, not to the modulus-scale regime organizing Direction 12.
+
+---
+
+## 6. Consequences for the positive full-(D) target
+
+Under TG, on the displayed row—and asymptotically throughout (D=2^{n-o(n)})—the following hold.
+
+### Canonical zeros are an antichain
+
+No two distinct canonical zero ideals can satisfy
+[
+I_V\subsetneq I_W.
+]
+By the packet’s exchange-component equivalence,
+[
+0\notin\operatorname{ExSubMass}_D(W\mid V)
+]
+for every ordered pair of distinct canonical zeros. 
+
+Thus the chain
+[
+\text{second zero}
+\Longrightarrow
+\text{canonical containment}
+\Longrightarrow
+\text{one-sided component zero-sum}
+]
+is not merely unproved in this regime: its last two stages are impossible.
+
+### MCC descent collapses to direct exclusion
+
+The conditional ER/MCC architecture allows an exposed zero either to be directly excluded or to descend by a neutral filter. 
+
+If the theorem above is promoted, the descent alternative is absent. MCC then contributes no independent closure mechanism in the full-determinant regime; it reduces to direct exclusion.
+
+### The remaining target is an isolated-zero problem
+
+This does **not** prove
+[
+\operatorname{CanZero}_{u,z}(D)=\varnothing.
+]
+A single isolated canonical zero—or several pairwise incomparable isolated zeros—remains compatible with the theorem.
+
+The logically primary debts therefore become:
+
+[
+\boxed{
+\text{direct full-}D\text{ target avoidance},
+\quad
+\text{zero-specific maximum multiplicity},
+\quad
+\text{anchored-polynomial compression}.}
+]
+
+Direction 12 currently lists growing-modulus return, maximum multiplicity, containment, and anchored compression together as P0 interfaces. The containment branch should now be separated from arbitrary signed neutral configurations and, under TG, demoted on the full-determinant positive branch. 
+
+---
+
+## 7. Independent correction to the affine-gap program
+
+There is also an exact operator-theoretic refinement of IA-12/D1.
+
+Let (M>1) be coprime to (6), and let (U,V) be the permutation matrices induced by (T_0,T_1) on (\mathbb Z/M\mathbb Z). For (0<p<1), put
+[
+P_p=(1-p)U+pV.
+]
+
+### Proposition 4 — No one-step Hilbert spectral gap
+
+On the mean-zero subspace,
+[
+\boxed{|P_p|_{\mathbf1^\perp}=1.}
+\tag{22}
+]
+
+Indeed,
+[
+W_0:=U^{-1}V
+]
+is the permutation
+[
+W_0(x)=3x+1.
+]
+It has the fixed point (-1/2\pmod M) and at least one further orbit. Hence (\operatorname{Fix}(W_0)) contains a nonconstant mean-zero vector (f). For such (f),
+[
+P_pf=U\bigl((1-p)I+pW_0\bigr)f=Uf,
+]
+so its norm is preserved.
+
+Thus a conventional one-step second-singular-value argument cannot quantify the fixed-(M) theorem as (M) grows.
+
+### Proposition 5 — Two steps are strictly hypocoercive
+
+Nevertheless,
+[
+\boxed{|P_p^2|_{\mathbf1^\perp}<1}
+\tag{23}
+]
+for every fixed (M).
+
+The relevant conjugate is
+[
+W_1:=U^{-1}W_0U,
+\qquad
+W_1(x)=3x+2.
+]
+Moreover,
+[
+W_1W_0^{-1}(x)=x+1.
+]
+Therefore
+[
+\operatorname{Fix}(W_0)\cap\operatorname{Fix}(W_1)
+==================================================
+
+\operatorname{span}{\mathbf1}.
+]
+Equality in both convex-combination contractions would force a mean-zero vector into this intersection, which is impossible.
+
+So the correct first growing-(M) object is not a one-step spectral gap but the **two-step hypocoercive gap**
+[
+\gamma_2(M,p)
+:=
+1-
+\left|
+\bigl((1-p)I+pP_{3x+2}\bigr)
+\bigl((1-p)I+pP_{3x+1}\bigr)
+\right|_{\mathbf1^\perp}.
+\tag{24}
+]
+
+This explains, structurally, how fixed-(M) mixing can coexist with an identically zero one-step singular gap. It does not supply a full-(D) estimate: the unresolved problem is the decay of (\gamma_2(M,p)) and its compatibility with fixed-weight coefficient extraction. The fixed-modulus matrix formula and its nonuniform boundary are stated in the packet. 
+
+A precise computational diagnostic, without claiming asymptotic force, is to compute the principal-angle structure of the orbit-constant spaces of (x\mapsto3x+1) and (x\mapsto3x+2). Sparse application costs (O(M)) time and (O(M)) memory per iteration; exact orbit partitions cost (O(M)) storage. This is the appropriate preregistered probe for the first nonuniform obstruction, rather than a one-step gap census.
+
+---
+
+## 8. Sharpest proof debt
+
+The highest-priority debt is now:
+
+[
+\boxed{\textbf{IA-13/CAP-TYPE: identify the coordinate map for §5.2 generators.}}
+]
+
+It should explicitly state either
+[
+(a_i^{\mathrm{cap}},b_i^{\mathrm{cap}})
+=======================================
+
+(a_i^\Phi,b_i^\Phi),
+]
+or provide the actual map
+[
+\Psi_{u,z}:
+(a_i^{\mathrm{cap}},b_i^{\mathrm{cap}})
+\longmapsto
+(a_i^\Phi,b_i^\Phi).
+]
+
+The discharge fork is exact:
+
+* **If (\Psi) is the identity**, promote Conditional Theorem 3: all decoded neutral containments on the displayed row are excluded, and asymptotically all such containments are excluded for (D=2^{n-o(n)}).
+* **If (\Psi) is not the identity**, retain the proved bounded-entrance theorem
+  [
+  \ell\le74,\quad r\le46,\quad t_1\le74,\quad a_1\le80,
+  ]
+  rewrite §2.4 and §5.2 with distinct coordinate symbols, and substitute (\Psi) into the Frobenius positivity inequality before any further rank-four work.
+
+Until that line is audited, more scalar rank-four analysis is premature. The exact primitive-block coupling has already forced the entrance into a bounded (75\times81) window; the remaining question is whether that window represents actual Frobenius cells or reflected/local cap coordinates.

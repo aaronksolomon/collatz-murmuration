@@ -14,6 +14,8 @@ from tools.verify_rwz_bounds import (
     certify_record_row,
     certify_three_cap_closure,
     cyclic_factor_count,
+    mechanical_envelope_certificate,
+    mechanical_rank_floor_certificate,
     mechanical_word,
     translation_numerator,
 )
@@ -94,6 +96,54 @@ def test_filter_repair_constants_are_isolated_by_directed_intervals() -> None:
     assert certificate["late_generator_min"] == 1_971_810_682
     assert certificate["late_phase_min"] == 88_014_609_702
     assert certificate["two_generator_multiplier_upper"] < 2**40
+
+
+def test_mechanical_envelope_constants_are_isolated_by_directed_intervals() -> None:
+    certificate = mechanical_envelope_certificate()
+    log_r = certificate["log2_r_mechanical"]
+    log_x = certificate["log2_x_mechanical"]
+    assert isinstance(log_r, Interval)
+    assert isinstance(log_x, Interval)
+    assert log_r.upper < gmpy2.mpfr("36.530")
+    assert log_x.upper < gmpy2.mpfr("74.963")
+    assert certificate["binary_edge"] == 74
+    assert certificate["ternary_edge_with_dyadic_floor"] == 46
+    assert certificate["first_cap_upper"] < gmpy2.mpfr("80.817")
+    assert certificate["first_cap_integer"] == 80
+
+
+def test_mechanical_rank_floor_recurrence_is_exact() -> None:
+    certificate = mechanical_rank_floor_certificate()
+    assert certificate["rank_majorants"] == (
+        74,
+        385,
+        1_181,
+        3_219,
+        8_436,
+        21_792,
+        55_983,
+        143_512,
+        367_586,
+        941_216,
+        2_409_708,
+        6_169_048,
+        15_792_958,
+        40_430_168,
+        103_501_426,
+        264_963_846,
+        678_307_641,
+        1_736_467_756,
+        4_445_357_651,
+        11_380_115_782,
+        29_133_096_597,
+        74_580_727_484,
+    )
+    assert certificate["rank_22_upper"] == 74_580_727_484
+    assert certificate["terminal_strict_lower_numerator"] == 687_640_225_955
+    assert certificate["terminal_strict_lower_denominator"] == 8
+    assert certificate["terminal_integer_floor"] == 85_955_028_245
+    assert certificate["contradiction_margin"] == 11_374_300_761
+    assert certificate["generator_rank_floor"] == 23
 
 
 def test_last_cap_closure_constants_are_exact() -> None:

@@ -2,6 +2,9 @@
 
 Date: 2026-08-19
 
+Last reconciled: 2026-08-21 — terminal placement under the IA-12 cyclic
+multiscale inverse program
+
 Status: active local direction under IA Direction 12; accepted 2026-08-19;
 not a proof claim and not a new IA epoch
 
@@ -9,7 +12,10 @@ Governing IA epoch:
 [`IA Direction 12`](../../directions/ia-directions-12.md)
 
 Verified theorem layer:
-[`RWZ-R1`--`RWZ-R9`](../root-word-zero-exclusion-results.md)
+[`RWZ-R1`--`RWZ-R30`](../root-word-zero-exclusion-results.md)
+
+Active compute companion:
+[`IA12-CDIR-01`](../../compute-directions/IA12-CDIR-01.md)
 
 Intake and correction boundary:
 [`RWZ return audit`](../RWZ-return-audit.md)
@@ -48,6 +54,20 @@ large computation or a new IA epoch, it must determine whether the currently
 proved legal, loss, coarea, and state-window constraints can already realize
 the RWZ-required local language. A surviving adversarial construction is a
 diagnosis of the missing theorem, not a positive result.
+
+### 1.1 Current IA-12 Placement
+
+The parent strategy now begins before canonical rooting with the complete
+cyclic rotation orbit and its multiscale arithmetic, decoder, and anchored
+projections. RWZ supplies the exact zero projector and, only after a
+coordinate-correct legal containment is actually constructed, the terminal
+wrap/contact system. `RWZ-R30` excludes every supplied displayed-row
+containment with fewer than $23$ irredundant generators and forces growing
+rank on the stated families satisfying its `RWZ-R30d` hypotheses; it does
+not supply containment.
+Consequently collision-to-containment and conditioned language remain
+possible local inverse interfaces, but low-rank descent is no longer the
+central IA-12 architecture.
 
 ## 2. Direct Affine Positive-Girth Target
 
@@ -169,13 +189,12 @@ logically different:
    neutral filter would be a new collision-to-containment theorem and would
    connect the routes nonvacuously.
 
-`RWZ-R6`--`RWZ-R9` now repair part of this fourth interface. They evaluate
-the actual truncated rows, identify the exact binary edge and a ternary tail
-divisor, represent removal as a monotone diagonal cap, and exclude principal
-full-$D$ neutral filters on the displayed row. For $k=2$ they force an
-early-small/late-macroscopic cap, but do not exclude it. None of these results
-derives a neutral filter from an affine identity return, so collision-to-
-containment and MCC remain open.
+`RWZ-R6`--`RWZ-R30` now delimit part of this fourth interface. They evaluate
+the actual truncated rows, repair the legal coordinates, represent removal
+as a monotone diagonal cap, control wrap and contact states, and exclude every
+supplied displayed-row containment with generator rank below $23$. They do
+not derive a neutral filter from an affine identity return and do not exclude
+rank at least $23$, so collision-to-containment and MCC remain open.
 
 ## 4. Conditioned Root-Language Target
 
@@ -292,11 +311,11 @@ low-height bound, the best certified $x_{\min}$ ceiling, and
 occur before a conditioned-language computation and use exact interval
 arithmetic.
 
-### E. Collision-To-Containment Repair — P1, Guarded
+### E. Cyclic-To-Legal Rectification And Terminal Containment — P1, Guarded
 
-The truncation audit is complete. `RWZ-R6`--`RWZ-R7` prove the exact actual-
-filter identity and cap collision, while `RWZ-R8` gives the direct principal
-exclusion alternative on the displayed row. The remaining target is either:
+The coordinate and truncation repairs are complete. `RWZ-R6`--`RWZ-R30`
+govern actual filters, caps, wrap chains, mechanical rank amplification, and
+contact states. The first remaining target is either:
 
 ```math
 \text{identity return}
@@ -306,25 +325,11 @@ exclusion alternative on the displayed row. The remaining target is either:
 ```
 
 or a direct exclusion alternative. Ambient rectangle identities alone remain
-the `EIS-R15` special case and do not discharge this target.
-
-The next finite-rank target is the `RWZ-R9` two-generator survivor:
-
-```math
-t_1\le41,
-\quad a_1\le23,
-\quad
-t_2\ge88{,}014{,}609{,}702,
-\quad
-a_2\ge1{,}971{,}810{,}682,
-\quad
-t_{\mathrm{last}}(F)\ge u-25.
-\tag{RWZ-D01.17}
-```
-
-It must be excluded using the exact child odd run, backward-block separation,
-parent low-height population, prefix edge, and short ternary tail; the old
-last-generator cascade is unavailable.
+the `EIS-R15` special case and do not discharge this target. If a
+coordinate-correct legal object is supplied, the remaining displayed-row
+terminal begins at $k\ge23$ and must satisfy the `RWZ-R29` entrance bounds and
+`RWZ-R30` contact-state/slack system. Lower-rank refinement is closed rather
+than a next search target.
 
 ### F. Anchored Polynomial Interface — P1
 
@@ -341,7 +346,7 @@ the $c_*$ loss budget.
 | RWZ-01/D2 | P0 | Adversarial sufficiency | Define $\mathcal A_{\mathrm{cyc}}$ from proved constraints and determine whether it admits the required conditioned-language size. |
 | RWZ-01/D3 | P0 | Conditioned-language upper bound | Prove (RWZ-D01.13), or a corresponding inequality at another preregistered $(h,s)$. |
 | RWZ-01/D4 | P1 | Multiscale selection | Certify the strongest finite candidate set of $(h,s)$ pairs without empirical extrapolation. |
-| RWZ-01/D5 | P1 guarded; partially discharged | Truncation-aware containment | `RWZ-R6`--`RWZ-R8` validate the actual-filter identity and close the displayed-row principal branch. Prove (RWZ-D01.16), exclude the `RWZ-R9` two-generator survivor, or obtain a stated broader direct alternative. |
+| RWZ-01/D5 | P1 guarded; low-rank branch discharged | Cyclic-to-legal rectification and terminal containment | Prove (RWZ-D01.16) or another coordinate-correct legal construction; if supplied, exclude or classify the rank-$\ge23$ `RWZ-R30` contact-state system. |
 | RWZ-01/D6 | Synthesis | Row-class propagation | Extend an exclusion or inverse theorem from the displayed row to a stated upper-record or broader cycle-facing family. |
 
 ## 7. Stopped And Demoted Work
@@ -354,15 +359,19 @@ the $c_*$ loss budget.
 | Fixed-$M$ mixing as a substitute for positive girth | Stop; its constants are not uniform at $M=D$. |
 | Broad raw word enumeration | Stop; the first surviving row is far beyond direct enumeration. |
 | Ambient path mass for arbitrary filters | Invalid; retain only under proved full-containment hypotheses. |
-| Old last-generator-depth cascade | Stop; actual bottom support can lie far below the last generator. Use `RWZ-R6`--`RWZ-R9` only. |
+| Old last-generator-depth cascade | Stop; actual bottom support can lie far below the last generator. Use the repaired `RWZ-R6`--`RWZ-R30` stack only. |
 | Unconditioned local-language counts | Demote; the cycle-facing terminal-height and global-budget conditions are essential. |
-| A finite adversarial survivor | Diagnostic only; it neither proves a cycle nor refutes RWZ-R1--RWZ-R9. |
+| A finite adversarial survivor | Diagnostic only; it neither proves a cycle nor refutes RWZ-R1--RWZ-R30. |
 
 ## 8. Computation Gate
 
-The user authorized an adaptive fast-fail computational program on
-2026-08-19. Each round still requires its own preregistration and the normal
-streaming, checkpoint, manifest, and detached-run controls.
+The 2026-08-19 adaptive fast-fail program is completed historical scope. No
+new computation is active. The accepted cross-workspace design is
+[`IA12-CDIR-01`](../../compute-directions/IA12-CDIR-01.md), but each phase
+still requires separate authorization, preregistration, and the normal
+streaming, checkpoint, manifest, and detached-run controls. RWZ owns its
+Phase 05 only when the population already satisfies actual legal-containment
+hypotheses; earlier atlas phases remain EIS-owned.
 
 A conditioned-language computation becomes eligible only after:
 
@@ -379,8 +388,8 @@ standalone evidence for (RWZ-D01.7).
 
 ## 9. IA-Epoch Gate
 
-This local direction should trigger consideration of IA Direction 13 only if
-at least one of the following occurs:
+This local direction should trigger consideration of a successor IA epoch
+only if at least one of the following occurs:
 
 1. affine positive girth excludes a nontrivial cycle-facing row class;
 2. conditioned-language capacity excludes the displayed first-surviving row;
@@ -390,5 +399,6 @@ at least one of the following occurs:
    of direct exclusion and MCC descent.
 
 Until then, IA Direction 12 remains the governing full-$D$ target epoch, EIS
-Direction 01 remains its global endpoint/mass branch, and RWZ Direction 01 is
-the accepted zero-specific local lead.
+Direction 01 owns the initial cyclic multiscale inverse atlas, and RWZ
+Direction 01 supplies the zero-specific projector and guarded terminal legal
+branch.

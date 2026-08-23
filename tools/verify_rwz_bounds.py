@@ -131,6 +131,80 @@ def geometric_sum_interval(precision: int = 384) -> Interval:
     return Interval(lower, upper)
 
 
+def mechanical_envelope_certificate(precision: int = 384) -> dict[str, object]:
+    """Certify the mechanical state and first-cap bounds."""
+    lower_context, upper_context = _contexts(precision)
+    expansion = row_expansion_interval(precision)
+    geometric = geometric_sum_interval(precision)
+    slope = log2_three_interval(precision)
+
+    with gmpy2.context(lower_context):
+        lambda_lower = 1 + expansion.lower
+        r_lower = lambda_lower * geometric.lower
+    with gmpy2.context(upper_context):
+        lambda_upper = 1 + expansion.upper
+        r_upper = lambda_upper * geometric.upper
+    r_interval = Interval(r_lower, r_upper)
+
+    with gmpy2.context(lower_context):
+        x_lower = r_lower / (3 * expansion.upper)
+    with gmpy2.context(upper_context):
+        x_upper = r_upper / (3 * expansion.lower)
+    x_interval = Interval(x_lower, x_upper)
+    log_r = log2_interval(r_interval, precision)
+    log_x = log2_interval(x_interval, precision)
+
+    with gmpy2.context(upper_context):
+        first_cap_upper = 1 + log_r.upper + 74 * (slope.upper - 1)
+    if log_r.upper >= gmpy2.mpfr("36.530"):
+        raise ArithmeticError("precision does not certify log2 R_mech < 36.530")
+    if log_x.upper >= gmpy2.mpfr("74.963"):
+        raise ArithmeticError("precision does not certify log2 X_mech < 74.963")
+    if first_cap_upper >= 81:
+        raise ArithmeticError("precision does not certify the first-cap integer bound")
+
+    return {
+        "expansion": expansion,
+        "r_mechanical": r_interval,
+        "x_mechanical": x_interval,
+        "log2_r_mechanical": log_r,
+        "log2_x_mechanical": log_x,
+        "binary_edge": _strict_integer_ceiling(log_x.upper),
+        "ternary_edge_with_dyadic_floor": _strict_integer_ceiling((log_x.upper - 2) / slope.lower),
+        "first_cap_upper": first_cap_upper,
+        "first_cap_integer": _strict_integer_ceiling(first_cap_upper),
+    }
+
+
+def mechanical_rank_floor_certificate() -> dict[str, object]:
+    """Certify the exact displayed-row RWZ-R30 rank recurrence."""
+    recurrence_numerator = 64
+    recurrence_denominator = 25
+    recurrence_intercept = 196
+    rank_majorants = [74]
+    for _ in range(21):
+        numerator = recurrence_numerator * rank_majorants[-1]
+        next_majorant = _ceil_div(numerator, recurrence_denominator) + recurrence_intercept - 1
+        rank_majorants.append(next_majorant)
+
+    terminal_numerator = 5 * (ROW_U - 121)
+    terminal_denominator = 8
+    terminal_integer_floor = terminal_numerator // terminal_denominator + 1
+    rank_22_upper = rank_majorants[21]
+    if rank_22_upper >= terminal_integer_floor:
+        raise ArithmeticError("rank-22 recurrence does not contradict the terminal floor")
+
+    return {
+        "rank_majorants": tuple(rank_majorants),
+        "rank_22_upper": rank_22_upper,
+        "terminal_strict_lower_numerator": terminal_numerator,
+        "terminal_strict_lower_denominator": terminal_denominator,
+        "terminal_integer_floor": terminal_integer_floor,
+        "contradiction_margin": terminal_integer_floor - rank_22_upper,
+        "generator_rank_floor": 23,
+    }
+
+
 def _ceil_div(numerator: int, denominator: int) -> int:
     return -(-numerator // denominator)
 
@@ -411,6 +485,7 @@ def main() -> None:
     filter_certificate = certify_filter_repair()
     closure_certificate = certify_last_cap_closure()
     three_cap_certificate = certify_three_cap_closure()
+    mechanical_certificate = mechanical_envelope_certificate()
     expansion = certificate["expansion"]
     low_raw = certificate["low_raw"]
     assert isinstance(expansion, Interval)
@@ -455,6 +530,11 @@ def main() -> None:
         print(f"{key}: {value}")
     for key, value in three_cap_certificate.items():
         print(f"{key}: {value}")
+    for key, value in mechanical_certificate.items():
+        if isinstance(value, Interval):
+            print(f"{key}: [{value.lower}, {value.upper}]")
+        else:
+            print(f"{key}: {value}")
 
 
 if __name__ == "__main__":

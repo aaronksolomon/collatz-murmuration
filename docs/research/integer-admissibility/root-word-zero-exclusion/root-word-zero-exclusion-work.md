@@ -1362,3 +1362,260 @@ This is a new quantitative constraint on the exact containment datum from
 zero necklace, a neutral component union, the displayed-row exclusion, or
 MCC. The surviving debt is an independent upper bound on an actual one-sided
 exchange-lobe mass, or another mechanism forcing a modular zero-sum.
+
+---
+
+## Entry 30: Packet-13 Return Audited And All-Rank Containment Closed
+
+**Date:** 2026-08-20
+**Status:** independently audited and promoted as `RWZ-R29`; SP13
+self-containment defect confirmed; broader strategy reconciliation deferred
+
+The theory return supplied against IA Packet 13 and IA Direction 12 was
+preserved byte-exactly in
+[`RWZ-SP13-return-20260820.txt`](./snapshots/RWZ-SP13-return-20260820.txt).
+Its claim audit is
+[`RWZ-SP13-return-audit.md`](./RWZ-SP13-return-audit.md). The mass was routed
+to this existing workspace, while its independent operator theorem was
+routed to `EIS-R16`; no new research workspace was needed.
+
+The return identifies a rank-free mechanical entrance bound. For any
+supplied decoded positive full-$D$ neutral containment,
+$x_V-x_W=4m=\mu2^\ell3^r<X_{\mathrm{mech}}$. The exact first primitive block
+then bounds $a_1$ without freeing its polynomial coefficients. Directed
+interval evaluation on the displayed row yields
+
+```math
+\operatorname{lcp}(W,V)=\ell\le74,
+\qquad r\le46,
+\qquad t_1\le74,
+\qquad a_1,\delta_1\le80.
+```
+
+The return treated the meaning of $(a_i,b_i)$ as a fork. The source audit
+resolved it: `RWZ-R6` already declares these to be Frobenius coordinates,
+and later specializations explicitly use $c_i=\Phi(a_i,b_i)$. Frobenius
+positivity therefore contradicts the displayed-row first-cap bound and
+excludes every decoded neutral containment at every generator rank. The same
+argument gives the determinant-thin necessary condition
+$D\le2^{n-u/2+O(\log u)}$ in the stated near-critical family scope.
+
+This closes the prior $k\ge4$ decoded-containment frontier on the displayed
+row and makes canonical positive full-$D$ zero ideals an antichain there. It
+does not exclude an isolated zero or prove MCC. The return recommends
+demoting containment within the full-determinant program and prioritizing
+direct avoidance, maximum multiplicity, and anchored compression. Those are
+recorded as theory-agent proposals only; IA Direction 12 is unchanged pending
+a separately requested strategy reconciliation. Packet 13.1 corrects the
+missing local coordinate typing and imports the verified theorem boundary.
+
+---
+
+## Entry 31: Endpoint Follow-Ups Recast The Containment Interface
+
+**Date:** 2026-08-21
+**Status:** cross-workspace theory intake recorded; no new RWZ theorem and no
+strategy reconciliation
+
+Two follow-up theory returns to the Packet-13 integration are preserved and
+audited in the
+[Endpoint Image Tractability workspace](../endpoint-image-tractability/EIS-followup-return-audit.md).
+Their verified algebra is promoted as `EIS-R17`--`EIS-R21`; neither return
+adds a new containment theorem beyond `RWZ-R29`.
+
+The principal RWZ-facing proposal is to use containment only as the terminal
+alternative of a future inverse theorem: a sufficiently degenerate target
+fiber or low-freshness replica family might force a comparable zero pair or
+a proper neutral upper filter, which `RWZ-R29` excludes on the displayed row
+and in its full-determinant family scope. The stronger direct assertion that
+every isolated target zero must contain a proper neutral subfilter remains
+unproved and is recorded as a high-leverage, low-prior factorization
+conjecture rather than a route result.
+
+The proposed three-replica freshness trichotomy likewise remains
+conjectural. Its containment alternative is already discharged wherever
+`RWZ-R29` applies, but the competing notions of exact legal alias, residual
+rectification, distinct critical-cut information, and reused modular core
+are not yet defined. The separate proposal to pursue proper-first-hit
+maximum-gap or family-forcing theory is recorded in the EIS intake ledger for
+the later IA-level comparison. No RWZ direction, proof, result, state packet,
+or priority file is changed here.
+
+---
+
+## Entry 32: Critical Triple Routed Back To Cyclic Synchronization
+
+**Date:** 2026-08-21
+**Status:** cross-workspace theory intake recorded; no new RWZ theorem and no
+strategy reconciliation
+
+The architectural repair audited in
+[`EIS-repair-return-audit.md`](../endpoint-image-tractability/EIS-repair-return-audit.md)
+proves that a hypothetical coprime zero necklace has three roots of one
+first-critical type under the stated full-determinant inequalities. This is
+promoted in EIS as `EIS-R22`; the injective critical matching and exact state
+genealogy are `EIS-R23`.
+
+The return proposes comparing two or more same-type rotations through
+overlapping decoder squares and eventually mapping a surviving square to a
+canonical signed cell or anchored-polynomial object. This is a precise
+replacement for the earlier undefined “freshness/rectification” language,
+but it is not yet an RWZ result. The displayed four-block decompositions
+require a cut with $d+k\le n$; without that no-wrap placement condition they
+must be written cyclically. No canonical rooted-to-cell map, neutral upper
+filter, or comparable zero pair is presently forced.
+
+Accordingly `RWZ-R29` remains only the terminal discharge if a future
+synchronization theorem produces containment. No RWZ result, proof,
+direction, state packet, or priority file is changed in this entry.
+
+---
+
+## Entry 33: Frobenius Coordinate Correction Withdraws RWZ-R29e
+
+**Date:** 2026-08-21
+**Status:** completed cross-workspace correction; `RWZ-R29a`--`RWZ-R29d`
+retained; `RWZ-R29e` and its corollaries withdrawn
+
+The rooted-circuit/Pascal-corridor return is preserved and audited in the
+[EIS workspace](../endpoint-image-tractability/EIS-corridor-return-audit.md).
+Its coordinate check exposed an error in the Packet-13 intake. The actual
+filter coordinates imported from `SDP-R18e` and used by the positive mass are
+
+```math
+\Phi(a,b)=uz-au-bz,
+```
+
+not $au-bz$ with the same $a$-coordinate. With $b_1=u-t_1$, positivity is
+$a_1<t_1z/u$. It is compatible with the proved displayed-row bounds
+$t_1\le74$ and $a_1\le80$ and supplies no all-rank contradiction.
+
+Accordingly the mechanical envelope, rank-free edge localization, primitive
+first-cap bound, and directed numerical entrance certificate in
+`RWZ-R29a`--`RWZ-R29d` remain proved. The former all-rank displayed-row
+containment exclusion, determinant-thin necessary condition, and
+canonical-zero antichain corollary in `RWZ-R29e` are withdrawn. The earlier
+one-, two-, and three-generator displayed-row exclusions remain intact;
+generator rank at least four is again open.
+
+Packet 13.1 is marked withdrawn because it contains the same mismatch. No
+direction or priority is changed here; the corrected strategy consequence is
+deferred to the requested reconciliation round.
+
+---
+
+## Entry 34: Exhaustive RWZ Coordinate Reset And Packet 13.2
+
+**Date:** 2026-08-21
+**Status:** completed theorem-stack repair; `RWZ-R1`--`RWZ-R28` and
+`RWZ-R29a`--`RWZ-R29d` retained at audited scope; canonical results cleaned;
+Packet 13.2 prepared
+
+The follow-up audit distinguished two valid coordinate conventions for the
+same Frobenius gap:
+
+```math
+g=uz-au-bz=\widehat a u-bz,
+\qquad \widehat a=z-a.
+```
+
+They are equivalent only when every dependent expression is transformed.
+In particular,
+
+```math
+2^{u+a-b}3^b=2^{n-\widehat a-b}3^b.
+```
+
+The failed argument used the reflected gap formula with the unreflected
+weight and applied a bound on canonical $a$ directly to $\widehat a$. The
+earlier typing audit had correctly identified the RWZ cap variables as the
+canonical Frobenius variables, but had not checked SP13's local expansion of
+$\Phi$ against the temporal invariant
+
+```math
+\Phi(U_t-h+1,u-t)=[tz]_u+u(h-1).
+```
+
+That missing invariant explains how the typing check passed while the local
+formula remained wrong.
+
+The complete RWZ pass checked every result family, its formal derivation,
+local hypotheses, imported dependencies, coordinate use, index entry, and
+finite certificate. The canonical/reflected algebra was checked on
+$17{,}864$ cells over $112$ positive coprime rows; the temporal crosswalk was
+checked on $56{,}595$ cells over $197$ rows. All $37$ focused RWZ bound and
+certificate tests passed.
+
+The cleaned results file now states the canonical coordinate and temporal
+crosswalk in its common context, ends `RWZ-R29` at `RWZ-R29d`, and contains
+no withdrawn theorem or historical correction narrative. `RWZ-R2` now types
+state distinctness exactly, and `RWZ-R9` now displays its decoded-child scope.
+The proof, theory index, and canonical glossary are synchronized. The full
+disposition is recorded in
+[`RWZ-results-audit-02.md`](./RWZ-results-audit-02.md).
+
+The current boundary is unchanged mathematically from Entry 33: supplied
+decoded neutral deletions of ranks one through three are excluded on the
+displayed row; rank at least four, existence of a second canonical zero,
+existence of a neutral deletion, and the full-$D$ zero fiber remain open.
+
+---
+
+## Entry 35: Mechanical Rank Amplification Promoted
+
+**Date:** 2026-08-21
+**Status:** theory return preserved and independently audited; `RWZ-R30`
+promoted; current supplied-containment floor raised from $k\ge4$ to
+$k\ge23$; broader IA strategy reconciliation deferred
+
+The coordinate-correct follow-up return is preserved byte-exactly as
+[`RWZ-rank-return-20260821.txt`](./snapshots/RWZ-rank-return-20260821.txt)
+and audited in
+[`RWZ-rank-return-audit.md`](./RWZ-rank-return-audit.md). The questioned
+dependency is valid: a decoded positive child is independently an
+integer-admissible legal profile on the same determinant-one strict-record
+row, so `XRS-R12` and `CCA-R9` give its scaled-state window without importing
+the verified basin.
+
+Every occupied child cap-run satisfies
+
+```math
+\operatorname{len}_i
+\le U_{t_i}-a_i+76
+<\frac35t_i+75,
+```
+
+and internal-cut positivity gives
+
+```math
+t_{i+1}<\frac{64}{25}t_i+196.
+```
+
+Starting from $t_1\le74$, exact rational iteration yields
+$t_{22}\le74{,}580{,}727{,}484$, whereas the terminal cap identity and
+$r\le46$ require
+$t_k\ge85{,}955{,}028{,}245$. Thus every supplied displayed-row decoded
+containment has $k\ge23$. The permanent certificate records contradiction
+margin $11{,}374{,}300{,}761$. Along strict-record row families with
+$\log_2X_{\mathrm{mech}}=o(u)$, the same comparison forces $k\to\infty$.
+
+The return's contact-state realization is also exact:
+
+```math
+2^{\delta_i}y_{t_i}-x_{t_i}
+=3^{s_i}\operatorname{quo}^{\mathrm{wrap}}_i.
+```
+
+Combining it with `RWZ-R25.17` gives the promoted affine-growth-with-slack
+normal form. The received local $\Theta_{i+1}$ was replaced by
+$\operatorname{rel}^{\mathrm{suf}}_{i+1}$ to avoid the canonical contraction
+family. The exact remaining containment debt is incompatibility of the long
+sequence of actual state carries, primitive blocks, parent-prefix contacts,
+run slack, and suffix-mass phases with the terminal cap equation.
+
+The proposed rank-$23$ adversarial skeleton, carry-order theorem, multiscale
+slack theorem, and outer Direction-12 architecture are retained as theory
+proposals only. `RWZ-R30` does not force a second zero, force containment,
+exclude high-rank containment, empty the zero fiber, or prove MCC. State
+Packet 13.3 imports the new theorem boundary; IA Direction 12 and RWZ
+Direction 01 are unchanged pending a separate strategy decision.

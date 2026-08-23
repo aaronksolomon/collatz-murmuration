@@ -2,21 +2,11 @@
 
 Date opened: 2026-08-19
 
-Status: active source-results file; conditional cycle restrictions,
-displayed-row principal-filter exclusion, primitive two-cap normal form, and
-the bound $\operatorname{edge}_3\le20$, affine identity-prefix rigidity, and
-proper multiplier-factor and long-factor translation rigidity proved; global
-real, separation, and terminal two-cap screens and the terminal-plateau
-congruence and primitive-block jump contraction proved; nonempty proper
-full-$D$ neutral upper filters with one, two, or three irredundant generators
-excluded
-when removal from a decoded full-zero parent yields a decoded legal child on
-the displayed row; canonical-root rotation collapse, the exact
-neutral-deletion/zero-ideal containment firewall, and the one-sided
-exchange-component zero-sum criterion and skew-component integer
-dissociation proved; no positive row excluded;
-positive odd wrap-quotient chain and near-resonant internal-cut corridors
-proved for every generator rank, with strict-record relative order rigidity
+Status: active source-results file; `RWZ-R1`--`RWZ-R30` verified at their
+displayed scopes. On the displayed row, every supplied nonempty proper
+full-$D$ neutral upper-filter deletion between decoded positive zero ideals
+has at least $23$ irredundant generators. High-rank containment, the endpoint
+zero fiber, and positive-row exclusion remain open.
 
 This file follows the
 [research results file standard](../../results-file-standard.md), including
@@ -37,6 +27,38 @@ n,u,z\in\mathbb Z_{>0},
 \qquad D:=2^n-3^u>1.
 \tag{RWZ-C.1}
 ```
+
+Use the canonical reverse-product Frobenius coordinates throughout:
+
+```math
+\mathcal T_{u,z}
+:=\{(a,b)\in\mathbb Z_{>0}^2:a<z,\ b<u,\ au+bz<uz\},
+```
+
+```math
+\boxed{
+\Phi(a,b):=uz-au-bz,
+\qquad
+\operatorname{wt}_{+}(\Phi(a,b)):=2^{u+a-b}3^b,
+\qquad
+s_+(\Phi(a,b)):=\frac{2^{u+a-b}3^b}{24}.}
+\tag{RWZ-C.1a}
+```
+
+For a temporal cell $(t,h)$, with
+$U_t:=\lfloor tz/u\rfloor$ and $r_t:=[tz]_u$, the exact crosswalk is
+
+```math
+\boxed{
+a=U_t-h+1,
+\qquad b=u-t,
+\qquad \Phi(a,b)=r_t+u(h-1).}
+\tag{RWZ-C.1b}
+```
+
+The reflected coordinate $\widehat a:=z-a$ gives the equivalent gap formula
+$\Phi(a,b)=\widehat a u-bz$, but its weight is
+$2^{n-\widehat a-b}3^b$. It is not denoted by $a$ anywhere in this file.
 
 For cycle-facing results, let $L=(L_t)_{t\in\mathbb Z/u\mathbb Z}$ be the
 canonically rooted legal bridge of a hypothetical nontrivial positive integer
@@ -174,7 +196,8 @@ criterion is `EIS-R14c.3`; neither is promoted again here.
 ## RWZ-R2. Backward-Block Ternary Separation
 
 **Status: Proved for every positive integral odd-state orbit satisfying
-(RWZ-C.2); the distinct-block conclusion additionally assumes least period.**
+(RWZ-C.2). The injectivity conclusion assumes the indexed states are
+distinct; least physical period is one sufficient source of that premise.**
 
 For $s\ge1$, define the cyclic past block
 
@@ -489,8 +512,8 @@ interval of width less than $2^\ell x_{\min}<3^{s_\ell}$. Apply
 the positive common context. The multiplier clauses additionally assume
 full-$D$ neutrality.**
 
-Let the irredundant minimal generators of $F\subseteq I(L)$ have Frobenius
-coordinates
+Let the irredundant minimal generators of $F\subseteq I(L)$ be
+$c_i=\Phi(a_i,b_i)$ in the canonical coordinates (RWZ-C.1a), ordered as
 
 ```math
 (a_1,b_1),\ldots,(a_k,b_k),
@@ -584,7 +607,8 @@ Then
 is an up-set. Its intersection with the ambient staircase therefore has row
 $b$ equal to the integer interval
 $\ell_L(b)\le a\le r_F(b)$. Summing
-$s_+(a,b)=2^{u+a-b-3}3^{b-1}$ over that interval proves (RWZ-R6.1).
+$s_+(\Phi(a,b))=2^{u+a-b-3}3^{b-1}$ over that interval proves
+(RWZ-R6.1).
 
 If $b<b_{\mathrm{top}}(F)$, upward closure gives
 $\ell_L(b)\ge\ell_L(b_{\mathrm{top}}(F))$. Hence the dyadic exponent of
@@ -862,11 +886,14 @@ bound (RWZ-R8.4) already proves exclusion.
 
 ## RWZ-R9. Two-Generator Survivor Restrictions
 
-**Status: Proved for a hypothetical cycle ideal on the displayed row under
-the `RWZ-R8` imports. This is a restriction, not an exclusion.**
+**Status: Proved on the displayed row for a hypothetical cycle ideal with a
+nonempty proper full-$D$ neutral two-generator upper filter whose deletion
+is a decoded positive legal child. The parent and child satisfy the
+cycle-facing `XRS-R12`/`CCA-R11` imports used below. This is a restriction,
+not an exclusion.**
 
-Assume $F$ has exactly two generators $(a_1,b_1),(a_2,b_2)$ and put
-$t_i:=u-b_i$. Then
+Assume $F$ has exactly two canonical Frobenius generators
+$\Phi(a_1,b_1),\Phi(a_2,b_2)$ and put $t_i:=u-b_i$. Then
 
 ```math
 \boxed{
@@ -3263,9 +3290,8 @@ Thus $\operatorname{jmp}_{\mathrm{term}}\ge37$ and $\delta_2\ge38$.
 The valuation refinements follow from $f_0\ge2$ when $3\mid\mu$ and
 $f_0\ge4$ when $9\mid\mu$. $\square$
 
-**Discussion.** These bounds act on the actual truncated primitive blocks;
-they do not reuse the false ambient-staircase replacement. Result
-(RWZ-R21.7) does not exclude $r=20$: it converts that frontier into a
+**Discussion.** These bounds act on the actual truncated primitive blocks.
+Result (RWZ-R21.7) does not exclude $r=20$: it converts that frontier into a
 cross-end problem with at least $37$ actual terminal deficit jumps and a
 bounded second-cap depth.
 
@@ -5301,29 +5327,579 @@ does not force a second zero ideal or a modular zero-sum: superincreasing
 positive masses remain compatible with integer dissociation. No row or MCC
 conclusion follows.
 
+## RWZ-R29. Mechanical Entrance Localization
+
+**Status: `RWZ-R29a`--`RWZ-R29d` are proved in the positive coprime common
+context under their stated supplied-containment hypotheses. They localize a
+supplied containment but do not exclude it.**
+
+The generator pairs $(a_i,b_i)$ below are the Frobenius coordinates already
+fixed in `RWZ-R6`: the corresponding minimal generator is
+$c_i=\Phi(a_i,b_i)=uz-a_i u-b_i z\in P_{u,z}$. Put
+
+```math
+\varepsilon_{n,u}:=n-u\lambda_3,
+\qquad
+\Lambda_{n,u}:=2^{\varepsilon_{n,u}}=\frac{2^n}{3^u}.
+\tag{RWZ-R29.1}
+```
+
+For the mechanical bridge, set
+
+```math
+j_t:=t+\left\lfloor\frac{tz}{u}\right\rfloor
+=\left\lfloor\frac{tn}{u}\right\rfloor,
+\qquad 0\le t<u,
+\tag{RWZ-R29.2}
+```
+
+and define
+
+```math
+\begin{aligned}
+\rho_{\mathrm{mech}}
+&:=\sum_{t=0}^{u-1}2^{j_t}3^{u-1-t},\\
+R_{\mathrm{mech}}
+&:=\frac{\rho_{\mathrm{mech}}}{3^{u-1}},
+&
+X_{\mathrm{mech}}
+&:=\frac{\rho_{\mathrm{mech}}}{D}.
+\end{aligned}
+\tag{RWZ-R29.3}
+```
+
+### RWZ-R29a. Mechanical State Envelope
+
+**Bound Result.**
+
+```math
+\boxed{
+\begin{aligned}
+R_{\mathrm{mech}}
+&=\sum_{t=0}^{u-1}
+2^{\varepsilon_{n,u}t/u-\{tn/u\}}
+<\frac{\Lambda_{n,u}}{2(1-2^{-1/u})},\\
+X_{\mathrm{mech}}
+&=\frac{R_{\mathrm{mech}}}{3(\Lambda_{n,u}-1)}
+<\frac{\Lambda_{n,u}}
+{6(\Lambda_{n,u}-1)(1-2^{-1/u})}.
+\end{aligned}}
+\tag{RWZ-R29a.1}
+```
+
+Every decoded positive full-$D$ zero ideal has state
+
+```math
+\boxed{0<x=\frac{\rho(w(L))}{D}\le X_{\mathrm{mech}}.}
+\tag{RWZ-R29a.2}
+```
+
+**Proof.** Since $\gcd(n,u)=1$, the integers
+$u\{tn/u\}$ permute $0,\ldots,u-1$. Also
+$2^{\varepsilon_{n,u}t/u}<\Lambda_{n,u}$ for $t<u$. Summing the resulting
+geometric progression proves the first inequality. The identity
+$D=3^u(\Lambda_{n,u}-1)$ proves the second. Finally `EIS-R6` gives
+$\rho(w(L))=\rho_{\mathrm{mech}}-4S_+(I(L))$; positivity gives
+(RWZ-R29a.2). $\square$
+
+### RWZ-R29b. Rank-Free Edge Localization
+
+Let $I_V=I_W\setminus F$, where $I_W,I_V$ are distinct decoded positive
+full-$D$ zero ideals, $F$ is nonempty and proper, and
+$S_+(F)=mD$. Use the exact actual-filter normalization from `RWZ-R7` and
+`RWZ-R23`,
+
+```math
+m=\mu2^{\ell-2}3^r,
+\qquad
+\mu\in2\mathbb Z+1,
+\qquad
+\ell=j_{t_1}.
+\tag{RWZ-R29b.1}
+```
+
+**Bound Result.**
+
+```math
+\boxed{
+x_V-x_W=4m=\mu2^\ell3^r<X_{\mathrm{mech}},
+\qquad
+\ell+\lambda_3r<\log_2X_{\mathrm{mech}},
+\qquad
+t_1\le\ell.}
+\tag{RWZ-R29b.2}
+```
+
+**Proof.** The positive-mass identity gives
+$\rho(V)-\rho(W)=4S_+(F)=4mD$. Divide by $D$, apply
+(RWZ-R29a.2) to $x_V$, and use $x_W>0$. The normalization
+(RWZ-R29b.1) gives the logarithmic inequality, while
+$\ell=j_{t_1}=t_1+\mathfrak p_{t_1}(L)\ge t_1$. $\square$
+
+### RWZ-R29c. Exact First-Cap Bound
+
+**Bound Result.** Under the same hypotheses,
+
+```math
+\boxed{
+a_1<1+\log_2R_{\mathrm{mech}}+(\lambda_3-1)t_1.}
+\tag{RWZ-R29c.1}
+```
+
+**Proof.** Put $L_1:=\operatorname{len}_1$ and
+$\delta_1:=a_1-\mathfrak p_{t_1}(L)$. The exact primitive block in
+`RWZ-R23.1` has $0\le\operatorname{inc}_{1,v}<\delta_1$, hence
+
+```math
+\mathcal P_1
+\ge2^{\delta_1-1}(3^{L_1}-2^{L_1})
+\ge2^{\delta_1-1}3^{L_1-1}.
+\tag{RWZ-R29c.2}
+```
+
+The first wrap span is $t_1+r+L_1$, its initial quotient is $\mu$, and
+`RWZ-R25.8` gives
+$\operatorname{gain}^{\mathrm{wrap}}_1\le\Lambda_{n,u}-1$. Therefore
+
+```math
+2^{\delta_1-1}
+\le3^{t_1+r+1}\mu(\Lambda_{n,u}-1).
+\tag{RWZ-R29c.3}
+```
+
+Apply (RWZ-R29b.2) and
+$(\Lambda_{n,u}-1)X_{\mathrm{mech}}=R_{\mathrm{mech}}/3$ to obtain
+
+```math
+2^{\delta_1-1}
+<R_{\mathrm{mech}}\frac{3^{t_1}}{2^\ell}.
+\tag{RWZ-R29c.4}
+```
+
+Now $\ell=t_1+\mathfrak p_{t_1}(L)$ and
+$a_1=\delta_1+\mathfrak p_{t_1}(L)$, which gives
+(RWZ-R29c.1). $\square$
+
+### RWZ-R29d. Displayed-Row Entrance Certificate
+
+**Bound Result.** On
+
+```math
+(n,u,z)=
+(217{,}976{,}794{,}617,
+137{,}528{,}045{,}312,
+80{,}448{,}749{,}305),
+\tag{RWZ-R29d.1}
+```
+
+directed interval arithmetic certifies
+
+```math
+\log_2R_{\mathrm{mech}}<36.530,
+\qquad
+\log_2X_{\mathrm{mech}}<74.963.
+\tag{RWZ-R29d.2}
+```
+
+Every supplied containment in the `RWZ-R29b` domain consequently satisfies
+
+```math
+\boxed{
+\operatorname{lcp}(W,V)=\ell\le74,
+\qquad
+r\le46,
+\qquad
+t_1\le74,
+\qquad
+a_1\le80,
+\qquad
+\delta_1\le80.}
+\tag{RWZ-R29d.3}
+```
+
+**Proof.** Equation (RWZ-R29b.2) gives $\ell,t_1\le74$. Since $\mu$ is
+odd and $m\in\mathbb Z$, (RWZ-R29b.1) gives $\ell\ge2$, whence $r\le46$.
+The `OAC-R18` prefix identity gives
+$\operatorname{lcp}(W,V)=2+\nu_2(m)=\ell$. Finally
+(RWZ-R29c.1) has right side below $80.817$, so $a_1\le80$; and
+$\delta_1\le a_1$. $\square$
+
+**Compute Support.** The directed-MPFR certificate is implemented by
+`mechanical_envelope_certificate` in `tools/verify_rwz_bounds.py` and checked
+by `tests/test_verify_rwz_bounds.py`.
+
+## RWZ-R30. Mechanical Rank Amplification And Contact-State Normal Form
+
+**Status: Proved for a supplied nonempty proper full-$D$ neutral upper-filter
+deletion whose parent and child are decoded positive legal profiles in the
+determinant-one strict-upper-record `XRS-R12`/`CCA-R9` domain. The numerical
+rank floor is specialized to the displayed row. No verified-basin bound is
+used.**
+
+Retain `RWZ-R23`--`RWZ-R26` and `RWZ-R29`, write $x_t$ and $y_t$ for the
+parent and child odd-phase states, and put
+
+```math
+X:=X_{\mathrm{mech}},
+\qquad
+\alpha:=\frac zu,
+\qquad
+C_X:=\left\lceil\log_2(2X+1)\right\rceil.
+\tag{RWZ-R30.1}
+```
+
+The decoded child independently satisfies
+
+```math
+\boxed{
+2^{L'_t}y_{\min}\le y_t<2^{L'_t+1}y_{\min},
+\qquad
+0<y_{\min}\le X.}
+\tag{RWZ-R30.2}
+```
+
+Indeed, `XRS-R12` applies to every legal profile on the determinant-one
+Farey child row, its integral clause applies to the decoded child, and
+`CCA-R9` identifies that child's canonical root with $y_{\min}$.
+Equation (RWZ-R29a.2) supplies the final inequality.
+
+### RWZ-R30a. Mechanical Cap-Run Bound
+
+**Bound Result.** For every occupied cap interval,
+
+```math
+\boxed{
+\operatorname{len}_i
+\le U_{t_i}-a_i+C_X
+\le\alpha t_i+C_X.}
+\tag{RWZ-R30a.1}
+```
+
+On the displayed row, $C_X\le76$, $a_i\ge1$, and $z/u<3/5$, so
+
+```math
+\boxed{
+\operatorname{len}_i
+\le U_{t_i}-a_i+76
+\le U_{t_i}+75
+<\frac35t_i+75.}
+\tag{RWZ-R30a.2}
+```
+
+**Proof.** On $t_i\le t\le q_i$, the actual child cap has
+$\mathfrak p_t(L')=a_i$ and $j'_t=t+a_i$. Hence
+$R_i:=\operatorname{len}_i-1$ consecutive child transitions have exponent
+one, and iteration gives
+
+```math
+2^{R_i}(y_{t_i+R_i}+1)=3^{R_i}(y_{t_i}+1),
+\qquad
+y_{t_i}\equiv-1\pmod{2^{R_i}},
+\qquad
+y_{t_i}\ge2^{R_i}-1.
+\tag{RWZ-R30a.3}
+```
+
+At first contact $L'_{t_i}=U_{t_i}-a_i$. Equation (RWZ-R30.2) gives
+$y_{t_i}<2^{U_{t_i}-a_i+1}X$. The definition of $C_X$ makes
+$R_i\ge U_{t_i}-a_i+C_X$ incompatible with these two inequalities.
+Thus $R_i\le U_{t_i}-a_i+C_X-1$, proving (RWZ-R30a.1).
+The displayed bounds follow from (RWZ-R29d.2). $\square$
+
+### RWZ-R30b. Rank-Free Contact Propagation
+
+**Bound Result.** Every internal contact $1\le i<k$ satisfies
+
+```math
+\boxed{
+t_{i+1}
+<\lambda_3\bigl(t_i+\operatorname{len}_i\bigr)
++\log_2X+\varepsilon_{n,u}.}
+\tag{RWZ-R30b.1}
+```
+
+On the displayed row,
+
+```math
+\boxed{
+t_{i+1}<\frac{64}{25}t_i+196.}
+\tag{RWZ-R30b.2}
+```
+
+**Proof.** Apply (RWZ-R25.18) at cut $i+1$ and use
+
+```math
+\operatorname{tail}_i
+=u-r-(t_i+\operatorname{len}_i),
+\qquad
+\operatorname{disp}_{i+1}
+=t_{i+1}+\mathfrak p_{t_{i+1}}(L)-\ell.
+```
+
+After taking base-two logarithms and using
+$n=\lambda_3u+\varepsilon_{n,u}$,
+
+```math
+t_{i+1}+\mathfrak p_{t_{i+1}}(L)
+<\lambda_3(t_i+\operatorname{len}_i)
++\ell+\lambda_3r+\log_2\mu+\varepsilon_{n,u}.
+```
+
+Equation (RWZ-R29b.2) makes the last three edge terms smaller than
+$\log_2X$; dropping the nonnegative parent prefix proves (RWZ-R30b.1).
+For the displayed row, use (RWZ-R30a.2), $\lambda_3<8/5$,
+$\varepsilon_{n,u}<1$, and $\log_2X<74.963$. $\square$
+
+### RWZ-R30c. Displayed-Row Generator-Rank Floor
+
+**Bound Result.** Every supplied containment in the displayed-row domain of
+`RWZ-R30` satisfies
+
+```math
+\boxed{k\ge23.}
+\tag{RWZ-R30c.1}
+```
+
+**Proof.** Define the exact integer majorant
+
+```math
+T_1:=74,
+\qquad
+T_{i+1}:=
+\left\lceil\frac{64}{25}T_i+196\right\rceil-1.
+\tag{RWZ-R30c.2}
+```
+
+Equations (RWZ-R29d.3) and (RWZ-R30b.2) give $t_i\le T_i$.
+Exact rational iteration gives
+
+```math
+T_{22}=74{,}580{,}727{,}484.
+\tag{RWZ-R30c.3}
+```
+
+At the final cap,
+$r=u-1-q_k$ and $q_k=t_k+\operatorname{len}_k-1$, so
+$u=t_k+\operatorname{len}_k+r$. Equations (RWZ-R30a.2) and
+(RWZ-R29d.3) therefore give
+
+```math
+u<\frac85t_k+121,
+\qquad
+t_k>\frac58(u-121)=85{,}955{,}028{,}244.375.
+\tag{RWZ-R30c.4}
+```
+
+Thus $t_k\ge85{,}955{,}028{,}245$. If $k\le22$, monotonicity of
+(RWZ-R30c.2) instead gives $t_k\le T_{22}$, a contradiction. $\square$
+
+**Compute Support.** The exact recurrence, terminal integer floor, and
+$11{,}374{,}300{,}761$ contradiction margin are certified by
+`mechanical_rank_floor_certificate` in
+[`tools/verify_rwz_bounds.py`](../../../../tools/verify_rwz_bounds.py) and its
+focused test.
+
+### RWZ-R30d. Growing-Family Fixed-Rank Exclusion
+
+**Bound Result.** On any row satisfying the `RWZ-R30` hypotheses, put
+
+```math
+A:=\lambda_3(1+\alpha),
+\qquad
+B:=\lambda_3C_X+\log_2X+\varepsilon_{n,u},
+\qquad
+H:=\log_2X+\frac{B}{A-1}.
+\tag{RWZ-R30d.1}
+```
+
+If
+
+```math
+M:=\frac{u-C_X-(\log_2X)/\lambda_3}{1+\alpha}>0,
+```
+
+then
+
+```math
+\boxed{
+M<t_k<A^{k-1}H,
+\qquad
+A^{k-1}>\frac MH.}
+\tag{RWZ-R30d.2}
+```
+
+Consequently, along determinant-one strict-upper-record row families in this
+decoded-containment domain,
+
+```math
+\boxed{
+\log_2X_{\mathrm{mech}}=o(u)
+\Longrightarrow
+k\longrightarrow\infty.}
+\tag{RWZ-R30d.3}
+```
+
+If additionally $\log_2X_{\mathrm{mech}}=O(\log u)$, then
+
+```math
+\boxed{
+k\ge
+\frac{\log(u/\log u)-O(1)}{\log(\lambda_3^2)}.}
+\tag{RWZ-R30d.4}
+```
+
+Here the logarithm base in the ratio is immaterial.
+
+**Proof.** Equations (RWZ-R30a.1) and (RWZ-R30b.1) give
+$t_{i+1}<At_i+B$, while (RWZ-R29b.2) gives $t_1<\log_2X$.
+Iteration proves the upper inequality in (RWZ-R30d.2). The final-cap identity,
+(RWZ-R30a.1), and $r<(\log_2X)/\lambda_3$ give the lower inequality.
+On strict upper-record rows,
+$\alpha=\lambda_3-1+\varepsilon_{n,u}/u$ with
+$0<\varepsilon_{n,u}<1$, so $A\to\lambda_3^2$ and the two asymptotic
+conclusions follow. $\square$
+
+### RWZ-R30e. Contact-State Realization Of The Wrap Chain
+
+For $Q_i:=\operatorname{quo}^{\mathrm{wrap}}_i$, define
+
+```math
+s_i:=
+\begin{cases}
+r+t_1,&i=1,\\
+\operatorname{sep}_{i-1,i},&2\le i\le k.
+\end{cases}
+\tag{RWZ-R30e.1}
+```
+
+Then every cap contact obeys
+
+```math
+\boxed{
+2^{\delta_i}y_{t_i}-x_{t_i}=3^{s_i}Q_i,
+\qquad
+x_{t_i}\equiv2^{\delta_i}y_{t_i}\pmod{3^{s_i}},
+\qquad
+3^{s_i}Q_i<2^{L_{t_i}+1}X.}
+\tag{RWZ-R30e.2}
+```
+
+**Proof.** For one positions $j_t$ and $j'_t$, respectively,
+
+```math
+2^{j_t}x_t
+=3^tx_0+\sum_{v=0}^{t-1}2^{j_v}3^{t-1-v},
+```
+
+and likewise for the child. Subtract, use $y_0-x_0=4m$, replace the prefix
+filter mass by the global mass minus the suffix mass, and apply
+(RWZ-R25.2). Division by $2^{j_{t_i}}$ gives (RWZ-R30e.2), because the
+remaining ternary exponent is $r+t_1$ for $i=1$ and
+$t_i-q_{i-1}-1=\operatorname{sep}_{i-1,i}$ for $i\ge2$.
+Finally $L'_{t_i}=L_{t_i}-\delta_i$ and (RWZ-R30.2) give the strict bound.
+$\square$
+
+### RWZ-R30f. Exact Affine-Growth-With-Slack Form
+
+On the displayed row define
+
+```math
+\begin{aligned}
+\operatorname{slack}^{\mathrm{run}}_i
+&:=U_{t_i}-a_i+76-\operatorname{len}_i\in\mathbb Z_{\ge0},\\
+E&:=\ell+\lambda_3r+\log_2\mu<\log_2X,\\
+\operatorname{rel}^{\mathrm{suf}}_{i+1}
+&:=\frac{\operatorname{mass}^{\mathrm{suf}}_{i+1}}
+{3^{\operatorname{tail}_i}Q_{i+1}}>0,\\
+A&:=\lambda_3(1+z/u),
+\qquad
+C:=76\lambda_3+E+\varepsilon_{n,u}.
+\end{aligned}
+\tag{RWZ-R30f.1}
+```
+
+For $1\le i<k$, put
+
+```math
+\begin{aligned}
+\mathcal S_i^{\mathrm{cont}}
+:={}&\lambda_3\left(
+a_i+\left\{\frac{t_i z}{u}\right\}
++\operatorname{slack}^{\mathrm{run}}_i
+\right)
++\mathfrak p_{t_{i+1}}(L)\\
+&+\log_2Q_{i+1}
++\log_2\left(1+\operatorname{rel}^{\mathrm{suf}}_{i+1}\right)>0.
+\end{aligned}
+\tag{RWZ-R30f.2}
+```
+
+Then the exact internal and terminal equations are
+
+```math
+\boxed{
+t_{i+1}=At_i+C-\mathcal S_i^{\mathrm{cont}},
+\qquad
+u=(1+z/u)t_k+76+r
+-\left(
+a_k+\left\{\frac{t_kz}{u}\right\}
++\operatorname{slack}^{\mathrm{run}}_k
+\right).}
+\tag{RWZ-R30f.3}
+```
+
+Hence
+
+```math
+\boxed{
+t_k=A^{k-1}t_1
++C\frac{A^{k-1}-1}{A-1}
+-\sum_{i=1}^{k-1}A^{k-1-i}\mathcal S_i^{\mathrm{cont}}.}
+\tag{RWZ-R30f.4}
+```
+
+**Proof.** Substitute
+$\operatorname{sep}_{i,i+1}=t_{i+1}-t_i-\operatorname{len}_i$
+into (RWZ-R25.17), then solve for $t_{i+1}$. Next use
+$U_{t_i}=(z/u)t_i-\{t_i z/u\}$ and the definition of the run slack.
+The same substitution in $u=t_k+\operatorname{len}_k+r$ gives the terminal
+equation, and iteration gives (RWZ-R30f.4). $\square$
+
+**Discussion.** Result `RWZ-R30` is stronger than the state-free
+one-through-three-generator exclusions only in its decoded strict-record
+domain. It converts every surviving containment into a rank-at-least-$23$
+contact-state system and, along the stated growing families, into a
+scale-growing-rank system. It does not prove incompatibility of the weighted
+slack in (RWZ-R30f.4) with the terminal equation.
+
 ## Open Boundary
 
-These results do not exclude the displayed row or any infinite row family.
+These results do not exclude the displayed row's endpoint zero fiber or
+decoded neutral containment at generator rank at least $23$. The
+displayed-row one-, two-, and three-generator state-free exclusions remain
+proved, while `RWZ-R30` excludes every supplied decoded rank from four
+through $22$ using the child scaled-state window and mechanical envelope.
 The adjacent-rotation identity exactly recognizes the old zero fiber but does
 not bound it. The block-separation results force large local run language;
 they do not yet upper-bound the conditioned language realized by legal
 near-mechanical paths.
 
-The original multiscale neutral-filter cascade remains invalid because its
-strip identity replaced a truncated upper filter by its ambient Frobenius
-staircase. `RWZ-R6`--`RWZ-R28` repair the actual row mass, edge divisors,
-principal branch, exact two-sided multiplier decoder, primitive two-cap
-normal form, the four highest ternary edges of the two-generator branch, and
-the proper affine-identity, multiplier-factor, and long-factor translation
-interfaces. Long-factor translation rigidity and actual-block head
+`RWZ-R6`--`RWZ-R30` provide the actual row mass, edge divisors, principal
+branch, exact two-sided multiplier decoder, primitive two-cap normal form,
+the four highest ternary edges of the two-generator branch, and the proper
+affine-identity, multiplier-factor, and long-factor translation interfaces.
+Long-factor translation rigidity and actual-block head
 contraction, followed by the multi-cap terminal no-wrap parity trap, exclude
 every nonempty proper full-$D$ neutral upper filter with one, two, or three
 irredundant generators whose removal from a decoded full-zero parent yields a
 decoded legal child on the displayed row. The exact finite certificates
 excluding $r=22$ and $r=21$ remain independent side results but are no longer
 required for that branch closure. These results do not recover an iterated
-higher-generator cascade, exclude $k\ge4$, exclude a full-length affine
-identity word, force a neutral filter to exist, or prove MCC.
+higher-generator cascade in broader neutral translation fibers, exclude a
+full-length affine identity word, force a neutral filter to exist, or prove
+MCC. The surviving displayed-row frontier is now $k\ge23$;
+`RWZ-R29a`--`RWZ-R29d` supply entrance bounds and `RWZ-R30` amplifies them
+without excluding the high-rank branch.
 
 The canonical-root firewall further shows that one zero necklace and all its
 rotations supply only one legal zero ideal: neutral descent requires a second
@@ -5341,9 +5917,9 @@ need an independent upper bound on an actual exchange-lobe mass.
 The wrap-quotient chain removes the formal intermediate-residual obstruction:
 every internal cut now carries a positive odd integer in an exact narrow
 corridor. Strict upper-record arithmetic determines their complete relative
-order from cumulative span slopes. Rank four remains open because their
-absolute sizes are not bounded and the current one-run cap does not force a
-macroscopic separator.
+order from cumulative span slopes, while the state realization and cap-run
+amplification exclude ranks through $22$. Their absolute sizes and correlated
+weighted slack remain uncontrolled at the surviving high ranks.
 
 No IA or EIS direction is selected here. Strategy reconciliation is deferred
 to the separately requested post-integration pass.
@@ -5356,6 +5932,10 @@ to the separately requested post-integration pass.
   [RWZ-return-audit.md](./RWZ-return-audit.md).
 - Truncated-filter repair audit:
   [RWZ-filter-repair-audit.md](./RWZ-filter-repair-audit.md).
+- Current exhaustive result audit:
+  [RWZ-results-audit-02.md](./RWZ-results-audit-02.md).
+- Mechanical rank-amplification return audit:
+  [RWZ-rank-return-audit.md](./RWZ-rank-return-audit.md).
 - Formal derivation:
   [root-word-zero-exclusion-proof.md](./root-word-zero-exclusion-proof.md).
 - Chronology and unpromoted proposals:
