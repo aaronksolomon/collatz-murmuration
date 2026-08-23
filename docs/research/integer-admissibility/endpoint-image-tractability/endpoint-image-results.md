@@ -13,7 +13,9 @@ rules. Chronology and strategy remain in the
 [`IA Direction 12`](../directions/ia-directions-12.md). The claim-level intake
 records are the [`Direction 11 return audit`](./IA11-return-audit.md) and the
 [`mass/target return audit`](./EIS-mass-return-audit.md), followed by the
-[`Direction-12 return audit`](./EIS-D12-return-audit.md).
+[`Direction-12 return audit`](./EIS-D12-return-audit.md) and the
+[`follow-up return audit`](./EIS-followup-return-audit.md), then the
+[`architectural-repair audit`](./EIS-repair-return-audit.md).
 
 ## Common Result Context
 
@@ -1525,22 +1527,1379 @@ can be the truncated intersection $I\cap F_{a,b}^{\mathrm{amb}}$. Equations
 full ambient rectangle is contained in $I$. Divisibility alone does not
 produce a second decoded rung or prove containment.
 
+## EIS-R16. One-Step Singular Obstruction And Two-Step Hypocoercivity
+
+**Status: Proved for every fixed integer $M>1$ coprime to $6$ and every
+$0<p<1$. This is a Hilbert-space singular-value statement, not a
+growing-modulus estimate.**
+
+Let $\mathsf U,\mathsf V$ be the unitary permutation operators on
+$\ell^2(\mathbb Z/M\mathbb Z)$ induced on point masses by
+
+```math
+T_0(x)=\frac x2,
+\qquad
+T_1(x)=\frac{3x+1}{2},
+\tag{EIS-R16.1}
+```
+
+and put
+
+```math
+\mathsf P_p:=(1-p)\mathsf U+p\mathsf V,
+\qquad
+\mathcal H_0:=\mathbf1^\perp.
+\tag{EIS-R16.2}
+```
+
+### EIS-R16a. Exact One-Step Singular Obstruction
+
+**Bound Result.**
+
+```math
+\boxed{\|\mathsf P_p\|_{\mathcal H_0}=1.}
+\tag{EIS-R16a.1}
+```
+
+**Proof.** Set $\mathsf W_0:=\mathsf U^{-1}\mathsf V$. It is the
+permutation induced by $x\mapsto3x+1$. This permutation fixes
+$-1/2\pmod M$ and has at least one other orbit, so its fixed space contains
+a nonconstant mean-zero vector $f$. Then
+
+```math
+\mathsf P_pf
+=\mathsf U\bigl((1-p)\mathsf I+p\mathsf W_0\bigr)f
+=\mathsf Uf,
+```
+
+and $\|\mathsf P_pf\|=\|f\|$. The reverse inequality follows because
+$\mathsf P_p$ is a convex combination of unitaries. $\square$
+
+### EIS-R16b. Strict Two-Step Hypocoercivity
+
+Define
+
+```math
+\mathsf W_1:=\mathsf U^{-1}\mathsf W_0\mathsf U,
+\qquad
+\mathsf A_i:=(1-p)\mathsf I+p\mathsf W_i
+\quad(i=0,1).
+\tag{EIS-R16b.1}
+```
+
+Then $\mathsf W_1$ is induced by $x\mapsto3x+2$, and
+$\mathsf W_1\mathsf W_0^{-1}$ is induced by the unit translation
+$x\mapsto x+1$.
+
+**Bound Result.**
+
+```math
+\boxed{
+\|\mathsf P_p^2\|_{\mathcal H_0}
+=\|\mathsf A_1\mathsf A_0\|_{\mathcal H_0}<1.}
+\tag{EIS-R16b.2}
+```
+
+Equivalently, the fixed-modulus two-step hypocoercive gap
+
+```math
+\boxed{
+\gamma_2(M,p)
+:=1-\|\mathsf A_1\mathsf A_0\|_{\mathcal H_0}}
+\tag{EIS-R16b.3}
+```
+
+is positive.
+
+**Proof.** The factorization
+$\mathsf P_p=\mathsf U\mathsf A_0$ gives
+$\mathsf P_p^2=\mathsf U^2\mathsf A_1\mathsf A_0$. Each $\mathsf A_i$ is
+a contraction. Equality in the norm inequality for
+$(1-p)\mathsf I+p\mathsf W_i$ holds exactly on
+$\operatorname{Fix}(\mathsf W_i)$. Hence a unit vector attaining norm one
+for $\mathsf A_1\mathsf A_0$ would lie in
+
+```math
+\operatorname{Fix}(\mathsf W_0)
+\cap\operatorname{Fix}(\mathsf W_1).
+```
+
+But invariance under both permutations implies invariance under their
+quotient, the unit translation, whose fixed space is
+$\operatorname{span}\{\mathbf1\}$. No unit vector in $\mathcal H_0$ has
+that property. In finite dimension the operator norm is attained, so it is
+strictly below one. $\square$
+
+**Scope note.** `EIS-R16a` rules out a conventional one-step
+second-singular-value proof of growing-modulus mixing. `EIS-R16b` identifies
+the correct two-step quantity but supplies no lower bound for
+$\gamma_2(M,p)$ as $M\to\infty$ and no fixed-weight coefficient estimate.
+
+## EIS-R17. Positive Endpoint Carry Certificate
+
+**Status: Proved for every length-$n$, weight-$u$ binary word in the common
+positive-determinant context.**
+
+For $w=w_0\cdots w_{n-1}$, put
+
+```math
+r_i(w):=\#\{j>i:w_j=1\},
+```
+
+and define
+
+```math
+\operatorname{Num}_w(X)
+:=
+\sum_{\substack{0\le i<n\\w_i=1}}
+X^i(X+1)^{r_i(w)},
+\qquad
+\operatorname{Det}_{n,u}(X):=X^n-(X+1)^u.
+\tag{EIS-R17.1}
+```
+
+Then
+
+```math
+\operatorname{Num}_w(2)=\rho(w),
+\qquad
+\operatorname{Det}_{n,u}(2)=D.
+\tag{EIS-R17.2}
+```
+
+If $D\mid\rho(w)$ and $x:=\rho(w)/D>0$, there is a unique polynomial
+
+```math
+\operatorname{Car}_{w,x}(X)
+=\sum_{j=0}^{n-1}c_jX^j
+\in\mathbb Z_{>0}[X]
+```
+
+such that
+
+```math
+\boxed{
+\operatorname{Num}_w(X)
++x(X+1)^u-xX^n
+=(2-X)\operatorname{Car}_{w,x}(X).}
+\tag{EIS-R17.3}
+```
+
+Conversely, (EIS-R17.3) for an integer $x>0$ implies
+$\rho(w)=xD$. If the left side of (EIS-R17.3) is denoted by $R_{w,x}(X)$,
+then
+
+```math
+\boxed{
+R_{w,x}(X)>0\ (0<X<2),
+\qquad
+R_{w,x}(X)<0\ (X>2),}
+\tag{EIS-R17.4}
+```
+
+and
+
+```math
+\boxed{
+R_{w,x}^{(k)}(2)
+=-k\operatorname{Car}_{w,x}^{(k-1)}(2)<0,
+\qquad 1\le k\le n.}
+\tag{EIS-R17.5}
+```
+
+**Proof.** Equation (EIS-R17.2) follows term by term from the definition of
+$\rho$. If $\rho(w)=xD$, then $R_{w,x}(2)=0$, so monic division by $X-2$
+gives an integral polynomial $\operatorname{Car}_{w,x}$ satisfying
+(EIS-R17.3). Write $R_{w,x}(X)=\sum_{j=0}^nr_jX^j$. Since $u<n$,
+
+```math
+r_j\ge0\quad(0\le j<n),
+\qquad r_n=-x.
+```
+
+Coefficient comparison in (EIS-R17.3) gives
+
+```math
+2c_0=r_0,
+\qquad
+2c_j-c_{j-1}=r_j\quad(1\le j<n),
+\qquad
+c_{n-1}=x.
+```
+
+Here $r_0\ge x>0$, so induction gives $c_j>0$ for every $j$. Division gives
+uniqueness. Conversely, evaluation of (EIS-R17.3) at $2$ gives
+$\rho(w)=xD$. Positivity of the carry polynomial on $X>0$ proves
+(EIS-R17.4), and differentiating $(2-X)\operatorname{Car}_{w,x}(X)$ at
+$X=2$ proves (EIS-R17.5). $\square$
+
+**Discussion.** The carry polynomial is a positive global state certificate.
+Its sign and derivative conditions are consequences of closure, not an
+independent zero exclusion.
+
+## EIS-R18. Ambient Pascal Presentation And Formal Alias Normal Form
+
+**Status: Proved in the extended ambient lattice below. Legal-domain
+connectivity and positive set-valued confluence are not claimed.**
+
+Let
+
+```math
+\mathscr A_u^{\mathrm{Pas}}
+:=
+\{(a,b)\in\mathbb Z\times\mathbb Z_{\ge0}:u+a-b\ge0\},
+```
+
+and let $\mathscr G_u^{\mathrm{Pas}}$ be the free abelian group on basis
+$\mathbf e_{a,b}$ indexed by $\mathscr A_u^{\mathrm{Pas}}$. Define
+
+```math
+\operatorname{Pas}_u(\mathbf e_{a,b})
+:=X^{u+a-b}(X+1)^b
+\in\mathbb Z[X].
+\tag{EIS-R18.1}
+```
+
+Then
+
+```math
+\boxed{
+\ker\operatorname{Pas}_u
+=
+\left\langle
+\mathbf e_{a,b}-\mathbf e_{a,b-1}-\mathbf e_{a-1,b-1}
+:(a,b)\in\mathscr A_u^{\mathrm{Pas}},\ b\ge1
+\right\rangle.}
+\tag{EIS-R18.2}
+```
+
+Orienting every displayed relation toward smaller $b$ terminates and is
+confluent. Its unique normal form on a basis element is
+
+```math
+\boxed{
+\operatorname{NF}_u^{\mathrm{Pas}}(\mathbf e_{a,b})
+=
+\sum_{j=0}^b\binom bj\mathbf e_{a-j,0}.}
+\tag{EIS-R18.3}
+```
+
+For a finite signed configuration $\xi$ of actual Frobenius cells, identify
+its cell coefficients with an element of $\mathscr G_u^{\mathrm{Pas}}$.
+Then
+
+```math
+\operatorname{Pas}_u(\xi)(2)=24S_+(\xi).
+\tag{EIS-R18.4}
+```
+
+For every $m\in\mathbb Z$,
+
+```math
+\boxed{
+S_+(\xi)=mD
+\iff
+\operatorname{Pas}_u(\xi)(X)
+-24m\operatorname{Det}_{n,u}(X)
+=(X-2)H_{\xi,m}(X)}
+\tag{EIS-R18.5}
+```
+
+for a unique $H_{\xi,m}\in\mathbb Z[X]$. Thus the mutually exclusive
+cases
+
+```math
+\begin{aligned}
+\operatorname{Pas}_u(\xi)&=0,
+&&\text{formal Pascal alias},\\
+\operatorname{Pas}_u(\xi)&\ne0,
+\quad \operatorname{Pas}_u(\xi)(2)=0,
+&&\text{nonformal evaluation alias},\\
+\operatorname{Pas}_u(\xi)(2)&=24mD,
+\quad m\ne0,
+&&\text{nonzero full-$D$ wrap}
+\end{aligned}
+\tag{EIS-R18.6}
+```
+
+separate ambient formal identities from equality only at $X=2$ and from a
+nonzero determinant wrap.
+
+**Proof.** The binomial identity proves the local relation and repeated
+expansion gives (EIS-R18.3). Every expansion lowers $b$, so it terminates.
+The boundary images are the distinct monomials
+$\operatorname{Pas}_u(\mathbf e_{a,0})=X^{u+a}$; hence a boundary normal
+form belongs to the kernel only when every coefficient is zero. This proves
+uniqueness, confluence, and (EIS-R18.2). Equation (EIS-R18.4) is
+`EIS-R6.1`. Evaluating at $2$ and dividing by the monic polynomial $X-2$
+proves (EIS-R18.5). $\square$
+
+**Scope note.** `EIS-R7.1` is a legal positive instance of the local Pascal
+relation. Equality of the ambient normal form is necessary for connectivity
+by those moves, but no converse holds without a legal path; an ambient
+expansion may use ghost boundary cells or illegal intermediate supports.
+
+## EIS-R19. Reverse-Run Jet And Ending-Zero Target Identity
+
+**Status: Proved for every binary word of fixed length and weight; the target
+identity assumes the word ends in zero.**
+
+Write a word with $z$ zeros as
+
+```math
+w
+=1^{\nu_z}0\,1^{\nu_{z-1}}0\cdots1^{\nu_1}0\,1^{\nu_0},
+\qquad
+\sum_{q=0}^z\nu_q=u,
+```
+
+and put
+
+```math
+U_q^{\mathrm{suf}}:=\sum_{r=0}^q\nu_r,
+\qquad U_{-1}^{\mathrm{suf}}:=0.
+\tag{EIS-R19.1}
+```
+
+Using an explicitly local reciprocal indeterminate $T$, define
+
+```math
+\operatorname{Rev}_w(T)
+:=
+\sum_{\substack{0\le i<n\\w_i=1}}
+T^{\#\{j>i:w_j=0\}}
+(1+T)^{\#\{j>i:w_j=1\}}.
+\tag{EIS-R19.2}
+```
+
+Then
+
+```math
+\boxed{
+\operatorname{Num}_w(X)
+=X^{n-1}\operatorname{Rev}_w(1/X),}
+\tag{EIS-R19.3}
+```
+
+and
+
+```math
+\boxed{
+\operatorname{Rev}_w(T)
+=
+\sum_{q=0}^z
+T^q(1+T)^{U_{q-1}^{\mathrm{suf}}}
+\sum_{r=0}^{\nu_q-1}(1+T)^r.}
+\tag{EIS-R19.4}
+```
+
+The jet
+
+```math
+\boxed{
+\operatorname{Rev}_w(T)\bmod T^{z+1}}
+\tag{EIS-R19.5}
+```
+
+uniquely determines $\nu_0,\ldots,\nu_z$, and therefore $w$.
+
+If $w$ ends in zero, so $\nu_0=0$, then
+
+```math
+\boxed{
+\rho(w)+D
+=2^{n-1}
+\sum_{q=0}^{z-1}
+2^{-q}\left(\frac32\right)^{U_q^{\mathrm{suf}}}.}
+\tag{EIS-R19.6}
+```
+
+Consequently, $\rho(w)=xD$ is equivalent to
+
+```math
+\boxed{
+\sum_{q=0}^{z-1}
+2^{-q}\left(\frac32\right)^{U_q^{\mathrm{suf}}}
+=2(x+1)\left(1-\frac{3^u}{2^n}\right).}
+\tag{EIS-R19.7}
+```
+
+**Proof.** A one-bit at position $i$ has
+$n-1-i$ symbols after it. Splitting those symbols into zeros and ones proves
+(EIS-R19.3), and grouping one-bits by their number $q$ of following zeros
+proves (EIS-R19.4). After the terms with indices below $q$ are known, the
+coefficient of $T^q$ in the residual is $\nu_q$. Induction proves
+(EIS-R19.5).
+
+At $T=1/2$, the $q$th inner geometric sum in (EIS-R19.4) equals
+
+```math
+2\left[
+\left(\frac32\right)^{\nu_q}-1
+\right].
+```
+
+Summation by parts, using $\nu_0=0$ and
+$U_z^{\mathrm{suf}}=u$, cancels the terminal $3^u$ contribution against
+$D=2^n-3^u$ and gives (EIS-R19.6). Division by $2^{n-1}$ proves
+(EIS-R19.7). $\square$
+
+**Discussion.** The complete depth-$z$ jet is an exact serialization of the
+word. This theorem does not prove that a shorter linear jet causes an
+entropy collapse.
+
+## EIS-R20. Prefix-Cylinder Capacity And Target Quotient Pinning
+
+**Status: Proved for arbitrary rooted fixed-weight words in the common
+positive-determinant context. The asymptotic clause additionally imports the
+decoded-cycle state bound of `RWZ-R29a`.**
+
+Let
+
+```math
+w=ps,
+\qquad
+v=pt
+```
+
+be distinct length-$n$, weight-$u$ words with
+$\rho(w)\equiv\rho(v)\pmod D$. Suppose the common prefix $p$ has length
+$k$ and weight $A$, and put
+
+```math
+N:=n-k,
+\qquad
+U:=u-A,
+\qquad
+Q:=N-U.
+\tag{EIS-R20.1}
+```
+
+**Bound Result.** Necessarily $1\le U\le N-1$ and
+
+```math
+\boxed{
+D
+\le|\rho(s)-\rho(t)|
+\le(2^Q-1)(3^U-2^U)
+<2^{N+U}.}
+\tag{EIS-R20.2}
+```
+
+With the weighted prefix depth
+
+```math
+\operatorname{pdepth}(p):=k+A,
+\tag{EIS-R20.3}
+```
+
+this implies
+
+```math
+\boxed{
+\operatorname{pdepth}(p)
+<n+u-\log_2D.}
+\tag{EIS-R20.4}
+```
+
+Equivalently, if $2^{N+U}\le D$, a fixed prefix cylinder contains at most
+one completion in any one endpoint fiber.
+
+Now suppose $\rho(w)=xD$ with $x\in\mathbb Z_{>0}$. Then
+
+```math
+xD=3^U\rho(p)+2^k\rho(s),
+```
+
+so
+
+```math
+\boxed{
+x\equiv D^{-1}3^U\rho(p)\pmod{2^k}.}
+\tag{EIS-R20.5}
+```
+
+For fixed $(k,A)$, the map
+
+```math
+p\longmapsto\rho(p)\pmod{2^k}
+\tag{EIS-R20.6}
+```
+
+is injective. Hence, if $0<x<2^k$, the data $(k,A,x)$ determine $p$.
+They then determine the exact suffix numerator
+
+```math
+y:=\rho(s)
+=\frac{xD-3^U\rho(p)}{2^k}.
+\tag{EIS-R20.7}
+```
+
+The suffix is recovered without branching by repeatedly setting
+$b:=y\bmod2$ and applying
+
+```math
+\boxed{
+\begin{cases}
+b=0:&y\leftarrow y/2,\\[1mm]
+b=1:&y\leftarrow(y-3^{U-1})/2,
+\quad U\leftarrow U-1,
+\end{cases}}
+\tag{EIS-R20.8}
+```
+
+with rejection at a negative or nonintegral state and final acceptance only
+at $(y,U)=(0,0)$.
+
+No full-determinant family conclusion follows from this conditional pinning
+criterion without an independent theorem placing the state below the dyadic
+prefix modulus on that family.
+
+**Proof.** Concatenation gives
+
+```math
+\rho(ps)=3^U\rho(p)+2^k\rho(s),
+\qquad
+\rho(pt)=3^U\rho(p)+2^k\rho(t).
+```
+
+Since $D$ is odd, the common endpoint implies
+$D\mid\rho(s)-\rho(t)$. The rooted integer numerator is injective by the
+successive parity decoder proved in `RWZ-R20`, so the difference is nonzero.
+For a length-$N$, weight-$U$ word, the exact endpoint interval is
+
+```math
+3^U-2^U
+\le\rho(s)
+\le2^Q(3^U-2^U).
+```
+
+This proves (EIS-R20.2), and (EIS-R20.4) follows because
+$Q+2U=N+U$. Reducing the target identity modulo $2^k$ proves
+(EIS-R20.5). For fixed prefix weight, its parity determines the first bit;
+subtracting $3^{A-1}$ when that bit is one and dividing by $2$ recursively
+proves (EIS-R20.6). The same decoder gives (EIS-R20.8). The final asymptotic
+claim follows from `RWZ-R29a.1`--`RWZ-R29a.2` and $D=2^{n-o(n)}$.
+$\square$
+
+**Scope note.** The uniqueness conclusion is cylinder-local. The theorem
+does not exclude several prefixes of different length or weight in one
+endpoint fiber, and $x$ pins a prefix only after $(k,A)$ are fixed. It does
+not prove that the uniquely decoded completion fails legality or cyclic
+closure.
+
+## EIS-R21. Distinct-Replica Collision Threshold
+
+**Status: The falling-factorial exclusion criterion is proved for every
+coprime positive row. The entropy formula is a benchmark scale, not a bound
+on the actual collision count.**
+
+For the rooted endpoint code modulo $D$, put
+
+```math
+N_r:=N_{\rho,D}^{\mathrm{root}}(r),
+\qquad
+\operatorname{Col}^{\ne}_q(\rho;D)
+:=\sum_{r\bmod D}(N_r)_q,
+\tag{EIS-R21.1}
+```
+
+where $(m)_q=m(m-1)\cdots(m-q+1)$. Thus
+$\operatorname{Col}^{\ne}_q(\rho;D)$ counts ordered $q$-tuples of distinct
+rooted words in a common endpoint fiber.
+
+**Bound Result.** If a positive coprime cycle exists and $q\le n$, then
+
+```math
+\boxed{
+\operatorname{Col}^{\ne}_q(\rho;D)\ge(n)_q.}
+\tag{EIS-R21.2}
+```
+
+Consequently, for $n\ge21$,
+
+```math
+\boxed{
+\operatorname{Col}^{\ne}_{21}(\rho;D)<(n)_{21}
+\Longrightarrow
+\text{no positive cycle on the row}.}
+\tag{EIS-R21.3}
+```
+
+Along the near-critical families of `EIS-R10`, for every fixed $q$,
+
+```math
+\boxed{
+\frac{\binom nu^q}{D^{q-1}}
+=2^{(1-qc_*)n+o(n)},
+\qquad
+c_*=0.0500444728116696\ldots.}
+\tag{EIS-R21.4}
+```
+
+In particular,
+
+```math
+1-19c_*=0.0491550\ldots,
+\qquad
+1-20c_*=-0.000889456\ldots,
+\qquad
+1-21c_*=-0.050933929\ldots.
+\tag{EIS-R21.5}
+```
+
+Thus $q=20$ is the first integer order at which the random-code benchmark
+is subcritical, while $q=21$ has the larger displayed exponential margin.
+
+**Proof.** `EIS-R1` gives $n$ distinct rooted rotations of a coprime cycle,
+all in the zero fiber. Their ordered distinct $q$-tuples contribute $(n)_q$
+to (EIS-R21.1), proving (EIS-R21.2)--(EIS-R21.3). Equation (EIS-R21.4)
+follows from
+$\binom nu=2^{(1-c_*)n+o(n)}$ and $D=2^{n-o(n)}$; direct substitution gives
+(EIS-R21.5). $\square$
+
+**Scope note.** By `EIS-R3`, this collision statistic is target-blind. The
+benchmark does not estimate the actual count, and formal aliases or reused
+modular cores can dominate high-order collisions. A useful inverse theorem
+would have to control those degeneracies before applying (EIS-R21.3).
+
+## EIS-R22. Critical-Cylinder Partition And Forced Triple
+
+**Status: Proved in the common positive coprime context. The type-count and
+forced-triple conclusions additionally assume the inequalities stated in
+EIS-R22b.**
+
+Put
+
+```math
+d_2(D):=n-\log_2D,
+\qquad
+\operatorname{CritDepth}(D)
+:=n+u-\log_2D
+=u+d_2(D).
+\tag{EIS-R22.1}
+```
+
+For a rooted word $w$, let $p_*(w)$ be its first prefix satisfying
+
+```math
+\operatorname{pdepth}(p_*(w))
+\ge\operatorname{CritDepth}(D).
+```
+
+Define
+
+```math
+\begin{aligned}
+\sigma_*(w)&:=\operatorname{pdepth}(p_*(w)),\\
+k_*(w)&:=|p_*(w)|,\\
+\operatorname{ctype}_D(w)&:=(\sigma_*(w),k_*(w)).
+\end{aligned}
+\tag{EIS-R22.2}
+```
+
+### EIS-R22a. First-Critical Cylinder Uniqueness
+
+If $\operatorname{ctype}_D(w)=(\sigma,k)$ and
+
+```math
+A:=\sigma-k,
+\qquad
+N:=n-k,
+\qquad
+U:=u-A,
+\tag{EIS-R22a.1}
+```
+
+then
+
+```math
+\boxed{
+\sigma
+\in
+\left\{
+\left\lceil\operatorname{CritDepth}(D)\right\rceil,
+\left\lceil\operatorname{CritDepth}(D)\right\rceil+1
+\right\},}
+\tag{EIS-R22a.2}
+```
+
+and
+
+```math
+\boxed{
+N+U
+=n+u-\sigma
+\le\log_2D.}
+\tag{EIS-R22a.3}
+```
+
+Consequently,
+
+```math
+\boxed{
+\operatorname{diam}_{\rho}(N,U)
+:=(2^{N-U}-1)(3^U-2^U)
+<D,}
+\tag{EIS-R22a.4}
+```
+
+and the fixed prefix $p_*(w)$ has at most one length-$N$, weight-$U$
+completion in the rooted zero fiber.
+
+**Proof.** Weighted prefix depth increases by one after a zero and by two
+after a one, proving (EIS-R22a.2). Equation (EIS-R22a.3) is the definition
+of $\operatorname{CritDepth}(D)$. Result `EIS-R20.2` gives
+
+```math
+\operatorname{diam}_{\rho}(N,U)<2^{N+U}\le D,
+```
+
+and the cylinder-local uniqueness follows from the same result. $\square$
+
+### EIS-R22b. Critical-Type Count And Triple Forcing
+
+Assume
+
+```math
+\log_2D>z+2,
+\qquad
+u-z>2,
+\tag{EIS-R22b.1}
+```
+
+and put
+
+```math
+h:=\left\lceil\operatorname{CritDepth}(D)\right\rceil.
+```
+
+For each $\sigma\in\{h,h+1\}$, every feasible critical type
+$(\sigma,k)$ satisfies
+
+```math
+\boxed{
+\left\lceil\frac{\sigma}{2}\right\rceil
+\le k\le
+\left\lfloor\frac{z+\sigma}{2}\right\rfloor.}
+\tag{EIS-R22b.2}
+```
+
+The total number of critical types obeys
+
+```math
+\boxed{
+\left|\left\{
+\operatorname{ctype}_D(w):w\in\{0,1\}_{n,u}
+\right\}\right|
+\le z+1,}
+\tag{EIS-R22b.3}
+```
+
+where $\{0,1\}_{n,u}$ denotes the length-$n$, weight-$u$ rooted language.
+
+**Bound Result.** If a positive cycle exists, then three distinct rooted
+rotations of its primitive necklace have one common critical type.
+
+**Proof.** The inequalities $0\le A\le k$ and $0\le U\le N$, together with
+(EIS-R22b.1), reduce to (EIS-R22b.2). For fixed $\sigma$, the number of
+integers in that interval is
+
+```math
+\left\lfloor\frac{z+\sigma}{2}\right\rfloor
+-\left\lceil\frac{\sigma}{2}\right\rceil+1.
+```
+
+The two counts at consecutive $\sigma$ sum to $z+1$, for either parity of
+$z$, proving (EIS-R22b.3). By `EIS-R1`, a coprime zero necklace has $n$
+distinct rooted rotations in the zero fiber. Since
+$n=u+z>2(z+1)$, one of at most $z+1$ types contains at least three of those
+roots. $\square$
+
+### EIS-R22c. Intrinsic Critical Target Moments
+
+For a feasible type $\vartheta$, define
+
+```math
+\begin{aligned}
+\mathcal Z_D^{\mathrm{crit}}(\vartheta)
+&:=
+\left\{
+w\in\{0,1\}_{n,u}:
+D\mid\rho(w),\
+\operatorname{ctype}_D(w)=\vartheta
+\right\},\\
+H_D^{\mathrm{crit}}(\vartheta)
+&:=\left|\mathcal Z_D^{\mathrm{crit}}(\vartheta)\right|.
+\end{aligned}
+\tag{EIS-R22c.1}
+```
+
+Then
+
+```math
+\boxed{
+N_{\rho,D}^{\mathrm{root}}(0)
+=
+\sum_{\vartheta}H_D^{\mathrm{crit}}(\vartheta).}
+\tag{EIS-R22c.2}
+```
+
+For $q\ge2$, the target-anchored distinct critical moment is
+
+```math
+\boxed{
+\operatorname{CritCol}^{\ne}_q(0;D)
+:=
+\sum_{\vartheta}
+\left(H_D^{\mathrm{crit}}(\vartheta)\right)_q.}
+\tag{EIS-R22c.3}
+```
+
+If $\mathfrak N$ ranges over rooted-rotation necklaces in the zero fiber,
+put
+
+```math
+H_D^{\mathrm{cyc}}(\vartheta,\mathfrak N)
+:=
+\#\left\{
+\text{roots of }\mathfrak N
+\text{ having type }\vartheta
+\right\},
+\tag{EIS-R22c.4}
+```
+
+and
+
+```math
+\operatorname{CycCritCol}^{\ne}_3(0;D)
+:=
+\sum_{\mathfrak N}\sum_{\vartheta}
+\left(H_D^{\mathrm{cyc}}(\vartheta,\mathfrak N)\right)_3.
+\tag{EIS-R22c.5}
+```
+
+Under (EIS-R22b.1),
+
+```math
+\boxed{
+\text{a zero necklace exists}
+\iff
+\operatorname{CycCritCol}^{\ne}_3(0;D)>0.}
+\tag{EIS-R22c.6}
+```
+
+**Proof.** Every rooted word has exactly one first-critical type, proving
+(EIS-R22c.2)--(EIS-R22c.3). The forward implication in (EIS-R22c.6) is
+`EIS-R22b`; the reverse implication is immediate from the definition of the
+sum over zero necklaces. $\square$
+
+**Scope note.** The partition (EIS-R22c.2) is intrinsic and does not use a
+gauge or alias choice. The necklace statistic is a cycle-specific counting
+interface, but it already presupposes the zero set and its necklace
+partition; (EIS-R22c.6) is not an independent algorithm for detecting zero.
+
+## EIS-R23. Critical Matching And Bi-Adic State Synchronization
+
+**Status: Proved in the common positive coprime context. Prefix matching
+assumes (EIS-R23.1); the list-two criterion also assumes EIS-R22b.1; absolute
+state pinning assumes the explicit inequality in EIS-R23d.**
+
+Assume
+
+```math
+z>2d_2(D)+2.
+\tag{EIS-R23.1}
+```
+
+Fix a critical type $\vartheta=(\sigma,k)$ and put
+
+```math
+A:=\sigma-k,
+\qquad
+N:=n-k,
+\qquad
+U:=u-A.
+\tag{EIS-R23.2}
+```
+
+Let $\operatorname{Pref}_D(\vartheta)$ be the length-$k$, weight-$A$
+prefixes whose first critical crossing has type $\vartheta$, and let
+
+```math
+\mathcal W_{N,U}:=\{s\in\{0,1\}^N:|s|_1=U\}.
+```
+
+### EIS-R23a. Injective Critical Matching
+
+Define
+
+```math
+\begin{aligned}
+\operatorname{PreRes}_D(\vartheta)
+&:=
+\left\{
+3^U\rho(p)\bmod D:
+p\in\operatorname{Pref}_D(\vartheta)
+\right\},\\
+\operatorname{SufRes}_D(\vartheta)
+&:=
+\left\{
+-2^k\rho(s)\bmod D:
+s\in\mathcal W_{N,U}
+\right\}.
+\end{aligned}
+\tag{EIS-R23a.1}
+```
+
+Both displayed parametrizations are injective, and
+
+```math
+\boxed{
+H_D^{\mathrm{crit}}(\vartheta)
+=
+\left|
+\operatorname{PreRes}_D(\vartheta)
+\cap
+\operatorname{SufRes}_D(\vartheta)
+\right|.}
+\tag{EIS-R23a.2}
+```
+
+Each intersection residue determines exactly one prefix and one suffix.
+
+**Bound Result.** Under (EIS-R22b.1) and (EIS-R23.1), any theorem proving
+
+```math
+\boxed{
+H_D^{\mathrm{crit}}(\vartheta)\le2
+\quad\text{for every critical type }\vartheta}
+\tag{EIS-R23a.3}
+```
+
+excludes a positive cycle.
+
+**Proof.** First crossing gives
+$\sigma<\operatorname{CritDepth}(D)+2$. Assumption (EIS-R23.1) therefore
+implies $\sigma<\log_2D$. Applying `EIS-R20.2` to two length-$k$,
+weight-$A$ prefixes gives
+
+```math
+|\rho(p)-\rho(q)|
+\le\operatorname{diam}_{\rho}(k,A)
+<2^{k+A}
+=2^\sigma
+<D,
+```
+
+so the prefix residue map is injective. `EIS-R22a` gives the suffix
+injection. The concatenation identity
+
+```math
+\rho(ps)=3^U\rho(p)+2^k\rho(s)
+```
+
+proves (EIS-R23a.2). Finally, (EIS-R22b.3) and (EIS-R23a.3) give
+$N_{\rho,D}^{\mathrm{root}}(0)\le2(z+1)<n$, contradicting the $n$ rooted
+zeros of a cycle. $\square$
+
+### EIS-R23b. Two-Sided State Congruence
+
+If $w=ps$ is a target word of type $\vartheta$ and
+$x:=\rho(w)/D$, then
+
+```math
+\boxed{
+x\equiv-3^{-A}\rho(p)\pmod{2^k},
+\qquad
+x\equiv2^{k-n}\rho(s)\pmod{3^U}.}
+\tag{EIS-R23b.1}
+```
+
+Thus $(p,s)$ determines $x$ modulo $2^k3^U$.
+
+**Proof.** Reduce
+$xD=3^U\rho(p)+2^k\rho(s)$ first modulo $2^k$ and then modulo $3^U$.
+Use
+
+```math
+D\equiv-3^u\pmod{2^k},
+\qquad
+D\equiv2^n\pmod{3^U},
+```
+
+and $A=u-U$. The two moduli are coprime, so the Chinese remainder theorem
+gives the final claim. $\square$
+
+### EIS-R23c. Exact Dyadic Genealogy
+
+For distinct length-$k$, weight-$A$ words $p,q$,
+
+```math
+\boxed{
+\nu_2(\rho(p)-\rho(q))
+=\operatorname{lcp}(p,q).}
+\tag{EIS-R23c.1}
+```
+
+Consequently, if $p_is_i$ and $p_js_j$ are distinct target words of one
+critical type, with states $x_i,x_j$, then
+
+```math
+\boxed{
+\nu_2(x_i-x_j)
+=\operatorname{lcp}(p_i,p_j).}
+\tag{EIS-R23c.2}
+```
+
+**Proof.** Remove the common prefix of length $\ell$. Concatenation factors
+$\rho(p)-\rho(q)$ by $2^\ell$. The first remaining bits differ, while the
+remaining suffixes have equal weight, so their numerator difference is odd.
+This proves (EIS-R23c.1). Distinct zero words in one first-critical cylinder
+are impossible by `EIS-R22a`, hence $p_i\ne p_j$ and their common-prefix
+length is below $k$. Subtract the two dyadic congruences in (EIS-R23b.1);
+the odd unit preserves the valuation below $k$, proving (EIS-R23c.2).
+$\square$
+
+### EIS-R23d. Absolute Bi-Adic State Pinning
+
+Let $\lambda_3:=\log_2 3$. Every target state satisfies
+
+```math
+\boxed{
+0<x
+<
+\frac{2^z3^u}{D}
+=2^{(\lambda_3-1)u+d_2(D)}.}
+\tag{EIS-R23d.1}
+```
+
+**Bound Result.** If
+
+```math
+\boxed{
+(3-\lambda_3)u
+>
+(\lambda_3+1)d_2(D)+2(\lambda_3-1),}
+\tag{EIS-R23d.2}
+```
+
+then every critical type satisfies
+
+```math
+\boxed{
+2^k3^U
+>2^{(\lambda_3-1)u+d_2(D)}
+>x.}
+\tag{EIS-R23d.3}
+```
+
+The two congruences in (EIS-R23b.1) therefore determine the actual positive
+integer $x$, not only its residue. In particular, (EIS-R23d.2) holds
+eventually along every family with $d_2(D)=o(u)$.
+
+**Proof.** The exact maximum numerator is
+$2^z(3^u-2^u)<2^z3^u$, which proves (EIS-R23d.1). Since
+$k\ge\sigma/2$ and
+$\sigma< u+d_2(D)+2$,
+
+```math
+\begin{aligned}
+\log_2(2^k3^U)
+&=k+\lambda_3(u-\sigma+k)\\
+&\ge\lambda_3u-\frac{\lambda_3-1}{2}\sigma\\
+&>
+\frac{1+\lambda_3}{2}u
+-\frac{\lambda_3-1}{2}(d_2(D)+2).
+\end{aligned}
+```
+
+Condition (EIS-R23d.2) makes this last expression exceed
+$(\lambda_3-1)u+d_2(D)$, proving (EIS-R23d.3). The CRT interval then has at
+most one positive representative below the state ceiling. $\square$
+
+**Discussion.** `EIS-R23` turns each critical type into an intersection of
+two injective recursive codes and synchronizes the state in dyadic and
+ternary coordinates. It does not prove the open list-two bound, classify a
+three-point intersection, or show that the uniquely reconstructed state
+fails legality or cyclic closure.
+
+## EIS-R24. Rooted Cyclic Critical Correlation And Wrap-Safe Synchronization
+
+**Status: Proved in the common positive coprime context. The detection and
+closest-pair conclusions additionally assume the displayed hypotheses.**
+
+For a rooted word $w$, let $w^{(j)}$ denote its left cyclic rotation by
+$j$ places and put
+
+```math
+Z_D(w):=\mathbf1_{\{D\mid\rho(w)\}}.
+```
+
+### EIS-R24a. Rooted Same-Necklace Triple Detector
+
+Define directly on rooted words
+
+```math
+\operatorname{RotCritCol}^{\ne}_3(0;D)
+:=
+\frac16
+\sum_{w\in\{0,1\}_{n,u}}
+\sum_{\substack{i,j\in\mathbb Z/n\mathbb Z\setminus\{0\}\\i\ne j}}
+Z_D(w)Z_D(w^{(i)})Z_D(w^{(j)})
+\mathbf1_{\{
+\operatorname{ctype}_D(w)
+=\operatorname{ctype}_D(w^{(i)})
+=\operatorname{ctype}_D(w^{(j)})
+\}}.
+\tag{EIS-R24a.1}
+```
+
+Then
+
+```math
+\boxed{
+\operatorname{RotCritCol}^{\ne}_3(0;D)
+=
+\sum_{\mathfrak N}\sum_{\vartheta}
+\binom{H_D^{\mathrm{cyc}}(\vartheta,\mathfrak N)}3
+=\frac16\operatorname{CycCritCol}^{\ne}_3(0;D).}
+\tag{EIS-R24a.2}
+```
+
+**Bound Result.** Under (EIS-R22b.1),
+
+```math
+\boxed{
+\operatorname{RotCritCol}^{\ne}_3(0;D)>0
+\iff
+N_{\rho,D}^{\mathrm{root}}(0)>0.}
+\tag{EIS-R24a.3}
+```
+
+**Proof.** Coprimality makes every necklace primitive. For each unordered
+triple of distinct roots, (EIS-R24a.1) chooses its base root in three ways
+and orders the other two in two ways, so division by $6$ proves
+(EIS-R24a.2). Under (EIS-R22b.1), `EIS-R22b` gives at most $z+1$ types and
+$n>2(z+1)$; every zero necklace therefore supplies three roots of one type.
+The reverse implication in (EIS-R24a.3) is immediate from the rooted sum.
+$\square$
+
+### EIS-R24b. Intrinsic Cyclic Arcs And A No-Wrap Pair
+
+Let three cuts $r_1,r_2,r_3\in\mathbb Z/n\mathbb Z$ of one cyclic word have
+one critical type $\vartheta=(\sigma,k)$. At a cut $r$, let $P_r$ be the
+cyclic interval of length $k$ beginning at $r$, and let $S_r$ be its cyclic
+complement. For any two cuts, the distinct members of
+
+```math
+\{r,r+k,s,s+k\}\subseteq\mathbb Z/n\mathbb Z
+\tag{EIS-R24b.1}
+```
+
+partition the word into cyclic arcs; $P_r,S_r,P_s,S_s$ are concatenations
+of consecutive arcs. This formulation includes overlap, disjoint, and
+wrapped placements.
+
+Every feasible critical type satisfies
+
+```math
+k
+\le\frac{z+\sigma}{2}
+<\frac{n+d_2(D)+2}{2}.
+\tag{EIS-R24b.2}
+```
+
+Among three cuts, one adjacent cyclic separation obeys $d\le n/3$.
+Consequently,
+
+```math
+\boxed{
+d_2(D)\le\frac n3-2
+\Longrightarrow
+d+k<n}
+\tag{EIS-R24b.3}
+```
+
+for a closest pair, so that pair admits a nonwrapped linear representative.
+
+**Proof.** The arc statement is the cyclic endpoint partition. Inequality
+(EIS-R24b.2) follows from (EIS-R22b.2) and
+$\sigma< u+d_2(D)+2$. The closest-pair bound and
+$d_2(D)+2\le n/3$ give $d+k<n$. $\square$
+
+**Scope note.** The rooted correlation is computationally defined without
+first constructing a zero-necklace partition, but remains an exact detection
+reformulation rather than an estimate. The arc decomposition and no-wrap
+pair do not supply a contradiction or a legal cell configuration.
+
+## EIS-R25. Rooted Inversion-Rectangle Numerator Circuit
+
+**Status: Proved for every fixed-weight rooted binary word in the ambient
+Pascal lattice. No legal Frobenius-cell rectification is claimed.**
+
+Let
+
+```math
+\mathscr R_{u,z}^{\square}:=\{1,\ldots,z\}\times\{1,\ldots,u\}.
+```
+
+Label the zeros of $w$ from left to right by $Z_1,\ldots,Z_z$ and its ones
+from right to left by $O_1,\ldots,O_u$. Define
+
+```math
+\operatorname{RectInv}(w)
+:=
+\{(a,b)\in\mathscr R_{u,z}^{\square}:Z_a\text{ occurs before }O_b\},
+\tag{EIS-R25.1}
+```
+
+and the theorem-local rectangle weight
+
+```math
+\operatorname{wt}^{\square}_u(a,b)
+:=2^{u+a-b-1}3^{b-1}.
+\tag{EIS-R25.2}
+```
+
+### EIS-R25a. Exact Rooted Diagram
+
+```math
+\boxed{
+\rho(w)
+=3^u-2^u
++\sum_{(a,b)\in\operatorname{RectInv}(w)}
+\operatorname{wt}^{\square}_u(a,b).}
+\tag{EIS-R25a.1}
+```
+
+Equivalently, identifying rectangle cells with ambient Pascal basis elements,
+
+```math
+\boxed{
+X(X+1)
+\left(
+\operatorname{Num}_w(X)-((X+1)^u-X^u)
+\right)
+=(X-1)
+\operatorname{Pas}_u(\mathbf1_{\operatorname{RectInv}(w)})(X).}
+\tag{EIS-R25a.2}
+```
+
+**Proof.** The word $1^u0^z$ has empty inversion rectangle and numerator
+$3^u-2^u$. Interchanging an adjacent $10$ to $01$, with exchanged labels
+$Z_a,O_b$, adds exactly the cell $(a,b)$ and changes the integer numerator
+by (EIS-R25.2). The same interchange changes the polynomial numerator by
+
+```math
+\frac{X-1}{X(X+1)}X^{u+a-b}(X+1)^b,
+```
+
+which proves (EIS-R25a.2) by an adjacent-interchange path. $\square$
+
+### EIS-R25b. Pair Wrap And Primitive Three-Root Alias
+
+For two target words $v,w$ with $\rho(v)=x_vD$ and $\rho(w)=x_wD$, put
+
+```math
+\xi_{v,w}^{\square}
+:=
+\mathbf1_{\operatorname{RectInv}(v)}
+-\mathbf1_{\operatorname{RectInv}(w)}.
+\tag{EIS-R25b.1}
+```
+
+Then
+
+```math
+\boxed{
+\sum_{a,b}(\xi_{v,w}^{\square})_{a,b}
+\operatorname{wt}^{\square}_u(a,b)
+=(x_v-x_w)D,}
+\tag{EIS-R25b.2}
+```
+
+and
+
+```math
+\boxed{
+\operatorname{Pas}_u(\xi_{v,w}^{\square})(2)
+=6(x_v-x_w)D.}
+\tag{EIS-R25b.3}
+```
+
+For three distinct target words ordered by $x_1<x_2<x_3$, let
+
+```math
+g:=\gcd(x_2-x_1,x_3-x_2),
+```
+
+```math
+(c_1,c_2,c_3)
+:=
+\frac1g(x_3-x_2,-(x_3-x_1),x_2-x_1).
+\tag{EIS-R25b.4}
+```
+
+The primitive circuit
+
+```math
+\xi_{\mathcal T}^{\square}
+:=
+\sum_{i=1}^3c_i\mathbf1_{\operatorname{RectInv}(w_i)}
+\tag{EIS-R25b.5}
+```
+
+satisfies
+
+```math
+\boxed{
+\sum_ic_i=0,
+\qquad
+\sum_ic_ix_i=0,
+\qquad
+\operatorname{Pas}_u(\xi_{\mathcal T}^{\square})(2)=0.}
+\tag{EIS-R25b.6}
+```
+
+**Proof.** Subtract (EIS-R25a.1) and (EIS-R25a.2) to obtain
+(EIS-R25b.2)--(EIS-R25b.3). The coefficients in (EIS-R25b.4) give the two
+displayed scalar cancellations; apply (EIS-R25a.2) and evaluate at $2$.
+$\square$
+
+**Scope note.** The rectangle includes boundary and nonlegal cells. Its
+$a$-coordinate must not be identified with the reflected cap coordinate
+$z-a$ while retaining the same Pascal weight. Thus (EIS-R25b.6) is an
+ambient evaluation alias, not a formal Pascal alias, a signed configuration
+on $P_{u,z}$, a second legal zero, or a neutral containment.
+
 ## Exact Open Boundary
 
 The results above do not prove zero avoidance. They leave open:
 
-1. a growing-modulus version of EIS-R14 with explicit dependence on $M$;
+1. a growing-modulus version of EIS-R14 with explicit dependence on $M$,
+   requiring quantitative control beyond the fixed-$M$ positivity of the
+   two-step gap in `EIS-R16`;
 2. a full-$D$ maximum-fiber or pointwise rooted affine-return bound;
 3. legal containment or exclusion of row-scale full-$D$ neutral
    configurations after the EIS-R12 capacity gate;
-4. a terminating or canonical refinement quotient for exact integer-mass
-   aliases;
+4. legal-domain connectivity and confluence after the ambient Pascal normal
+   form of `EIS-R18`;
 5. classification of truncated principal filters and multi-generator neutral
    filters beyond EIS-R15; and
-6. a target-anchored norm, recurrence, or sieve below the $c_*$ loss budget.
+6. a proof of the critical-type list-two bound or a classification of
+   three-point critical intersections and their cyclic synchronization; and
+7. a canonical rooted-to-Pascal/anchored construction below the $c_*$ loss
+   budget.
+8. a coordinate-correct legal Frobenius rectification of the ambient rooted
+   inversion circuit; reflection of the Frobenius $a$-coordinate changes the
+   Pascal weight and cannot be suppressed.
 
 ## Source Map
 
+- [Packet-13 / Direction-12 theory-return audit](../root-word-zero-exclusion/RWZ-SP13-return-audit.md)
+- [Endpoint follow-up theory-return audit](./EIS-followup-return-audit.md)
+- [Endpoint architectural-repair audit](./EIS-repair-return-audit.md)
 - [Constrained Rho Families](../constrained-rho-families/constrained-rho-families-results.md)
 - [Signed Descent Polygon](../signed-descent-polygon/signed-descent-polygon-results.md)
 - [Order-Apéry Carry](../order-apery-carry/order-apery-carry-results.md)

@@ -1,0 +1,1189 @@
+The two corrections require an architectural revision, not merely changes of wording. The global decoding claim should be withdrawn, and the alias/gauge decomposition should be removed entirely. The repaired program is still the same broad pathway—full-(D), target-anchored inverse/list-decoding theory—but its correct central object is now:
+
+[
+\boxed{\text{a critical-cylinder matching code with cyclic three-replica synchronization}.}
+]
+
+This gives a more exact scale-transition formulation than the previous fiber-global picture.
+
+## 1. What should be withdrawn and what replaces it
+
+| Previous formulation                                                               | Correct replacement                                                                                                                                                                                              |
+| ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| The endpoint fiber becomes uniquely decodable at a linear weighted depth.          | Each **fixed prefix cylinder** has list size at most one beyond its critical depth. The full fiber remains a union of many cylinders.                                                                            |
+| At the frontier, (x), the prefix, and suffix mutually pin one another.             | Given ((k,A)), the prefix pins (x\bmod 2^k). Prefix and suffix together pin (x) by a two-sided CRT certificate; absolute pinning requires a state-range comparison.                                              |
+| Split collision energy into alias, gauge, and nonalias summands.                   | Partition first by an intrinsic critical type and, when relevant, by actual cyclic-rotation classes. Use (\operatorname{NF}^{\mathrm{Pas}}_u) only after a canonical signed cell configuration has been defined. |
+| (FCT_3) as a trichotomy involving “freshness,” “rectification,” and “reused core.” | Replace it by a precisely defined **critical three-incidence problem**. No alternatives are asserted until their predicates and exhaustiveness are proved.                                                       |
+| Begin with generic (21)-fold common-fiber collisions.                              | Begin with a target-specific (q=3) problem forced by cyclic multiplicity and the number of critical types. Retain (q=21) only as a later unanchored/global amplifier.                                            |
+
+The distinction between rooted and canonical objects is essential. A zero necklace supplies (n) rooted zeros, but all of its rotations canonicalize to one legal ideal; the Pascal normal form therefore cannot distinguish those (n) replicas.  
+
+Similarly, profile-dependent unit gauges preserve the zero predicate and gcd information but not ordinary nonzero collision fibers, so they cannot define an intrinsic summand of a collision count. 
+
+---
+
+# 2. Exact repaired decoding layer
+
+Use the integrated notation
+
+[
+\operatorname{Num}*w(2)=\rho(w),
+\qquad
+\operatorname{Det}*{n,u}(2)=D.
+]
+
+If (w=ps), with
+
+[
+|p|=k,\quad |p|_1=A,\qquad
+|s|=N=n-k,\quad |s|_1=U=u-A,
+]
+
+then
+
+[
+\boxed{
+\operatorname{Num}_{ps}(X)
+==========================
+
+(X+1)^U\operatorname{Num}_p(X)
++
+X^k\operatorname{Num}_s(X).
+}
+\tag{1}
+]
+
+At (X=2),
+
+[
+\rho(ps)=3^U\rho(p)+2^k\rho(s).
+\tag{2}
+]
+
+## 2.1 Exact suffix numerator interval
+
+For length-(N), weight-(U) words,
+
+[
+\rho_{\min}(N,U)=3^U-2^U,
+]
+
+[
+\rho_{\max}(N,U)=2^{N-U}(3^U-2^U).
+]
+
+Hence the exact diameter is
+
+[
+\boxed{
+\Delta(N,U)
+===========
+
+(2^{N-U}-1)(3^U-2^U).
+}
+\tag{3}
+]
+
+The minimum is attained by (1^U0^{N-U}), and the maximum by
+(0^{N-U}1^U).
+
+## Theorem 1 — Deterministic cylinder decoder
+
+Fix a prefix (p). If
+
+[
+\Delta(N,U)<D,
+\tag{4}
+]
+
+then there is at most one suffix (s) of length (N), weight (U), for which
+
+[
+D\mid \rho(ps).
+]
+
+More explicitly, define
+
+[
+r_D(p)
+:=
+\left[-,3^U2^{-k}\rho(p)\right]_D.
+\tag{5}
+]
+
+Any valid suffix numerator must lie in
+
+[
+\bigl(r_D(p)+D\mathbb Z\bigr)
+\cap
+[\rho_{\min}(N,U),\rho_{\max}(N,U)].
+\tag{6}
+]
+
+Under (4), this intersection contains at most one integer (y_p). If it exists, the parity decoder for the injective rooted numerator code determines at most one suffix (s) with (\rho(s)=y_p).
+
+### Proof
+
+If (ps) and (pt) are in the zero fiber, then
+
+[
+D\mid 2^k(\rho(s)-\rho(t)).
+]
+
+Since (D) is odd,
+
+[
+D\mid \rho(s)-\rho(t).
+]
+
+For (s\ne t), numerator injectivity makes the difference nonzero, so
+
+[
+D\le|\rho(s)-\rho(t)|\le\Delta(N,U),
+]
+
+contrary to (4). ∎
+
+This is the correct cylinder-local transition.
+
+---
+
+# 3. The canonical critical frontier
+
+Put
+
+[
+\delta_D:=n-\log_2D,
+\qquad
+\Theta_D:=n+u-\log_2D=u+\delta_D.
+\tag{7}
+]
+
+For a prefix (p), retain
+
+[
+\operatorname{pdepth}(p)=|p|+|p|_1.
+]
+
+For a rooted word (w), let (p_*(w)) be its first prefix satisfying
+
+[
+\operatorname{pdepth}(p_*(w))\ge\Theta_D.
+\tag{8}
+]
+
+Write
+
+[
+k_*=|p_*|,
+\qquad
+A_*=|p_*|*1,
+\qquad
+\sigma**:=k_*+A_*,
+]
+
+and define the **critical type**
+
+[
+\boxed{
+\tau(w):=(\sigma_*,k_*).
+}
+\tag{9}
+]
+
+Because appending a zero raises (\operatorname{pdepth}) by (1), while appending a one raises it by (2),
+
+[
+\sigma_*
+\in
+\left{
+\lceil\Theta_D\rceil,,
+\lceil\Theta_D\rceil+1
+\right}.
+\tag{10}
+]
+
+Moreover,
+
+[
+N+U
+===
+
+n+u-(k_*+A_*)
+\le\log_2D.
+\tag{11}
+]
+
+Thus
+
+[
+\Delta(N,U)<2^{N+U}\le D,
+]
+
+so Theorem 1 applies to every first-critical prefix.
+
+The correct transition is therefore:
+
+[
+\boxed{
+\text{Every first-critical prefix has at most one zero-fiber completion.}
+}
+\tag{12}
+]
+
+Different prefixes, different (k), and different prefix weights may still coexist in the same zero fiber.
+
+---
+
+# 4. A new exact type-count reduction
+
+The correction reveals a useful theorem that was hidden by the earlier fiber-global formulation.
+
+Assume
+
+[
+\log_2D>z+2.
+\tag{13}
+]
+
+This holds overwhelmingly on the displayed row and eventually throughout the intended (D=2^{n-o(n)}) regime.
+
+Let
+
+[
+h:=\lceil\Theta_D\rceil.
+]
+
+For a fixed critical weighted depth (\sigma\in{h,h+1}), the prefix weight is
+
+[
+A=\sigma-k,
+]
+
+and the suffix weight is
+
+[
+U=u-\sigma+k.
+]
+
+The feasibility conditions (0\le A\le k) and (0\le U\le n-k) reduce to
+
+[
+\left\lceil\frac{\sigma}{2}\right\rceil
+\le k\le
+\left\lfloor\frac{z+\sigma}{2}\right\rfloor.
+\tag{14}
+]
+
+The number of possible (k)'s at a fixed (\sigma) is therefore at most
+
+[
+\left\lfloor\frac{z+\sigma}{2}\right\rfloor
+-------------------------------------------
+
+\left\lceil\frac{\sigma}{2}\right\rceil
++1.
+\tag{15}
+]
+
+For the two consecutive values (h,h+1), these bounds sum exactly to
+
+[
+\boxed{z+1.}
+\tag{16}
+]
+
+Some candidate types may be absent because of the exact first-crossing bit, so (z+1) is an upper bound.
+
+## Theorem 2 — Critical-type triple reduction
+
+Assume
+
+[
+\gcd(n,u)=1,
+\qquad
+\log_2D>z+2,
+\qquad
+u-z>2.
+\tag{17}
+]
+
+If a primitive zero necklace exists, then three distinct rooted rotations of that necklace have the same critical type.
+
+### Proof
+
+Coprimality implies that a length-(n), weight-(u) necklace cannot be a proper repetition. Hence its (n) rotations are distinct. If one rotation is in the zero fiber, all rotations are in it because rotation multiplies the endpoint by a unit modulo (D). 
+
+These (n) roots occupy at most (z+1) critical types. Since
+
+[
+n=u+z>2(z+1),
+]
+
+one type contains at least three roots. ∎
+
+On the displayed row,
+
+[
+\frac{n}{z+1}=2.709\ldots,
+]
+
+so three is exactly the first forced multiplicity. Four is not forced by this elementary count.
+
+This gives a mathematically natural reason to begin with (q=3), rather than importing (q=21) immediately.
+
+---
+
+# 5. A valid replacement for the collision decomposition
+
+For each critical type (\tau), define
+
+[
+\mathcal Z_\tau(D)
+:=
+\left{
+w:
+|w|=n,\ |w|_1=u,\ D\mid\rho(w),\ \tau(w)=\tau
+\right},
+]
+
+and put
+
+[
+H_\tau(D):=|\mathcal Z_\tau(D)|.
+\tag{18}
+]
+
+Because every rooted word has one first-critical type,
+
+[
+\boxed{
+N_{\rho,D}^{\mathrm{root}}(0)
+=============================
+
+\sum_{\tau}H_\tau(D).
+}
+\tag{19}
+]
+
+This is a genuine disjoint decomposition. It uses no gauge choice and no undefined alias class.
+
+Define the target-specific critical factorial moment
+
+[
+\boxed{
+\operatorname{CritCol}^{\ne}*q(0;D)
+:=
+\sum*\tau (H_\tau(D))_q.
+}
+\tag{20}
+]
+
+Here ((m)_q=m(m-1)\cdots(m-q+1)).
+
+A still more precise cyclic statistic is obtained by partitioning zero words by their actual rotation necklace. If (\mathfrak N) ranges over zero necklaces and
+
+[
+h_{\tau,\mathfrak N}
+:=
+#\left{
+\text{roots of }\mathfrak N\text{ having type }\tau
+\right},
+]
+
+put
+
+[
+\boxed{
+\operatorname{CycCritCol}^{\ne}*3(0;D)
+:=
+\sum*{\mathfrak N}\sum_\tau
+(h_{\tau,\mathfrak N})_3.
+}
+\tag{21}
+]
+
+Under the hypotheses of Theorem 2,
+
+[
+\boxed{
+\text{a zero necklace exists}
+\iff
+\operatorname{CycCritCol}^{\ne}_3(0;D)>0.
+}
+\tag{22}
+]
+
+This is the precise repaired (q=3) target.
+
+It avoids the problem identified in the correction return:
+
+* critical type is intrinsic;
+* cyclic rotation is a genuine equivalence relation;
+* the classes are disjoint;
+* the decomposition is exhaustive;
+* no gauge is involved.
+
+Raw collision moments remain target-blind unless anchored in this way. 
+
+---
+
+# 6. The critical matching formulation
+
+For a critical type
+
+[
+\tau=(\sigma,k),
+]
+
+put
+
+[
+A=\sigma-k,\qquad
+N=n-k,\qquad
+U=u-A.
+]
+
+Let (\mathcal P_\tau) denote the length-(k), weight-(A) prefixes that actually make their first crossing at (\sigma). Let
+
+[
+\mathcal W_{N,U}
+================
+
+{s\in{0,1}^N:|s|_1=U}.
+]
+
+Define two residue sets:
+
+[
+\mathscr A_\tau
+:=
+\left{
+3^U\rho(p)\pmod D:
+p\in\mathcal P_\tau
+\right},
+\tag{23}
+]
+
+[
+\mathscr B_\tau
+:=
+\left{
+-2^k\rho(s)\pmod D:
+s\in\mathcal W_{N,U}
+\right}.
+\tag{24}
+]
+
+A zero word (ps) of type (\tau) is exactly a matched pair
+
+[
+3^U\rho(p)\equiv-2^k\rho(s)\pmod D.
+\tag{25}
+]
+
+The suffix projection is injective by critical-cylinder uniqueness.
+
+There is also a useful full-determinant threshold for prefix injectivity. At the first crossing,
+
+[
+\sigma<\Theta_D+2=u+\delta_D+2.
+]
+
+If
+
+[
+z>2\delta_D+2,
+\tag{26}
+]
+
+then
+
+[
+\sigma<\log_2D.
+]
+
+Consequently,
+
+[
+\Delta(k,A)<2^{k+A}=2^\sigma<D,
+]
+
+so the prefix projection is injective as well.
+
+## Theorem 3 — Critical matching
+
+Under (26), the zero words of type (\tau) form a genuine matching between (\mathcal P_\tau) and (\mathcal W_{N,U}), and
+
+[
+\boxed{
+H_\tau(D)=
+|\mathscr A_\tau\cap\mathscr B_\tau|.
+}
+\tag{27}
+]
+
+Every intersection residue identifies one prefix and one suffix.
+
+Thus the full positive-coprime problem has been reduced to a family of target-specific intersection problems between two injective recursive codes.
+
+The immediate sufficient theorem is now exceptionally clean:
+
+[
+\boxed{
+H_\tau(D)\le2
+\quad\text{for every critical type }\tau.
+}
+\tag{28}
+]
+
+Indeed,
+
+[
+N_{\rho,D}^{\mathrm{root}}(0)
+\le2(z+1)<n,
+]
+
+contradicting the (n) rooted zeros supplied by a primitive cycle.
+
+This is the corrected list-decoding objective:
+
+[
+\boxed{
+\text{list size one per prefix cylinder is proved;}
+\quad
+\text{list size two per critical type is the open target.}
+}
+\tag{29}
+]
+
+The rooted maximum-multiplicity problem remains one of the declared P0 interfaces, but this identifies a much more structured sufficient form of it. 
+
+---
+
+# 7. Correct replacement for prefix pinning
+
+Let
+
+[
+w=ps,\qquad
+x:=\frac{\rho(w)}D.
+]
+
+Then
+
+[
+xD=3^U\rho(p)+2^k\rho(s).
+\tag{30}
+]
+
+Reduction modulo (2^k) gives
+
+[
+\boxed{
+x\equiv-3^{-A}\rho(p)\pmod{2^k}.
+}
+\tag{31}
+]
+
+Thus, given ((k,A)), the prefix pins (x\bmod2^k), not necessarily (x).
+
+Reduction modulo (3^U) gives
+
+[
+\boxed{
+x\equiv2^{k-n}\rho(s)\pmod{3^U}.
+}
+\tag{32}
+]
+
+Therefore the prefix and suffix together pin (x) modulo
+
+[
+2^k3^U.
+\tag{33}
+]
+
+This is the correct two-sided state certificate.
+
+## 7.1 Exact dyadic genealogy
+
+For two distinct fixed-length, fixed-weight words (p,q),
+
+[
+\boxed{
+\nu_2(\rho(p)-\rho(q))
+======================
+
+\operatorname{lcp}(p,q).
+}
+\tag{34}
+]
+
+To see this, remove their common prefix of length (h). The numerator difference acquires a factor (2^h); the first remaining bits differ, so the residual difference is odd.
+
+Consequently, if (p_is_i) and (p_js_j) are distinct zero words of the same critical type, with states (x_i,x_j), then
+
+[
+\boxed{
+\nu_2(x_i-x_j)
+==============
+
+\operatorname{lcp}(p_i,p_j).
+}
+\tag{35}
+]
+
+Thus the binary prefix trie is represented exactly in the (2)-adic geometry of the associated states. This gives a precise replacement for the earlier undefined idea of a “reused dyadic core.”
+
+## 7.2 Absolute bi-adic pinning at full determinant scale
+
+The maximal rooted numerator is
+
+[
+\rho_{\max}(n,u)
+================
+
+2^z(3^u-2^u),
+]
+
+so every target quotient obeys
+
+[
+x<
+\frac{2^z3^u}{D}
+================
+
+\frac{2^z}{2^{\varepsilon_{n,u}}-1}.
+\tag{36}
+]
+
+Since
+
+[
+-\log_2(2^{\varepsilon_{n,u}}-1)
+================================
+
+\delta_D-\varepsilon_{n,u},
+]
+
+one has
+
+[
+\boxed{
+x<2^{z+\delta_D-\varepsilon_{n,u}}.
+}
+\tag{37}
+]
+
+For a critical type, (U=u-\sigma+k) and (k\ge\sigma/2). Hence
+
+[
+k+\lambda_3U
+\ge
+\frac{1+\lambda_3}{2}u
+----------------------
+
+\frac{\lambda_3-1}{2}(\delta_D+2).
+\tag{38}
+]
+
+Comparing (38) with the exponent in (37), one sees that
+
+[
+2^k3^U>x_{\max}
+]
+
+uniformly for all critical types whenever
+
+[
+\frac{3-\lambda_3}{2}u
+
+>
+
+\frac{\lambda_3+1}{2}\delta_D
++
+O(1).
+\tag{39}
+]
+
+In particular, this holds eventually whenever
+
+[
+\delta_D=o(u),
+]
+
+which includes the intended (D=2^{n-o(n)}) regime.
+
+Thus, at full determinant scale:
+
+[
+\boxed{
+\text{prefix and suffix CRT data uniquely pin the actual state }x,
+}
+\tag{40}
+]
+
+even though the prefix alone need not do so.
+
+This is still a reconstruction statement, not an exclusion. But it is a correct linear-scale synchronization theorem.
+
+---
+
+# 8. Where (\operatorname{Pas}_u) now belongs
+
+The integrated Pascal normal form remains useful, but only in its properly typed domain.
+
+For finite signed cell configurations, define the exact equivalence
+
+[
+\xi\sim_{\mathrm{Pas}}\eta
+\iff
+\operatorname{NF}^{\mathrm{Pas}}_u(\xi-\eta)=0.
+\tag{41}
+]
+
+That is a genuine formal-alias relation.
+
+It should not be applied directly to the three rooted rotations forced by Theorem 2. Those three roots represent the same necklace and canonicalize to the same legal ideal. Their Pascal difference is therefore not a three-replica invariant.
+
+The correct order is:
+
+[
+\boxed{
+\begin{array}{c}
+\text{rooted critical triple}\
+\downarrow\ \text{new proved construction required}\
+\text{canonical signed cell configuration}\
+\downarrow\
+\operatorname{NF}^{\mathrm{Pas}}_u\text{ and anchored polynomial}.
+\end{array}}
+\tag{42}
+]
+
+Until the first downward arrow is defined and proved canonical, one should not speak of:
+
+* formal alias reduction of the rooted triple;
+* Pas-rank of the rotations;
+* legal rectification;
+* or a reused modular core.
+
+If later a tuple of signed configurations (\xi_1,\ldots,\xi_q) is canonically produced, a valid disjoint stratification is available:
+
+[
+r_{\mathrm{Pas}}
+:=
+\dim_{\mathbb Q}
+\operatorname{span}
+\left{
+\operatorname{NF}^{\mathrm{Pas}}_u(\xi_i-\xi_1):
+2\le i\le q
+\right}.
+\tag{43}
+]
+
+Partitioning by the integer (r_{\mathrm{Pas}}) is valid. Calling it “modular freshness” would still require an additional theorem.
+
+---
+
+# 9. Revised theoretical program
+
+## Stage A — Critical matching theory
+
+Promote Theorems 1–3 as the front end.
+
+The primary objects are
+
+[
+\mathcal P_\tau,\qquad
+\mathscr A_\tau,\qquad
+\mathscr B_\tau,\qquad
+H_\tau.
+]
+
+The determinant deficit
+
+[
+\delta_D=n-\log_2D
+]
+
+is the natural scale parameter.
+
+There are now three actual transitions:
+
+[
+\begin{array}{ll}
+\text{cylinder transition:}&
+\Delta(N,U)<D;[1mm]
+\text{matching transition:}&
+z>2\delta_D+2;[1mm]
+\text{bi-adic state pinning:}&
+\delta_D=o(u).
+\end{array}
+\tag{44}
+]
+
+Small or determinant-thin rows need not possess all three properties. Large full-(D) rows do. This is a concrete version of the proposed scale-emergent closure picture.
+
+## Stage B — Three-point inverse incidence
+
+The weakest link is now:
+
+[
+\boxed{
+|\mathscr A_\tau\cap\mathscr B_\tau|\ge3.
+}
+\tag{45}
+]
+
+Define the recursive rooted numerator code
+
+[
+\mathcal R_{r,v}
+:=
+{\rho(q):|q|=r,\ |q|_1=v}.
+]
+
+It satisfies the disjoint recursion
+
+[
+\boxed{
+\mathcal R_{r,v}
+================
+
+2\mathcal R_{r-1,v}
+\ \dot\cup
+\left(3^{v-1}+2\mathcal R_{r-1,v-1}\right).
+}
+\tag{46}
+]
+
+The union is disjoint by parity.
+
+A three-point critical intersection is therefore three pairs
+
+[
+(p_i,s_i),\qquad i=1,2,3,
+]
+
+satisfying
+
+[
+3^U\rho(p_i)+2^k\rho(s_i)=x_iD.
+\tag{47}
+]
+
+The first inverse theorem should classify such triples by completely defined data:
+
+* the binary trie of (p_1,p_2,p_3);
+* the binary trie of (s_1,s_2,s_3);
+* the state integers (x_i);
+* the pairwise wrap differences (x_i-x_j);
+* the exact (2)-adic genealogy from (35);
+* the exact first-crossing bits;
+* and, in the cycle-specific problem, the cyclic offsets among the roots.
+
+This replaces “fresh independent constraint” by an actual recursive genealogy.
+
+## Stage C — Cyclic synchronization
+
+The stronger global bound (H_\tau\le2) should be attacked first because it is clean and falsifiable.
+
+If it fails in relaxed or small exact models, pass to the exact cycle-specific target:
+
+[
+\boxed{
+h_{\tau,\mathfrak N}\le2
+\quad
+\text{for every critical type and every zero necklace}.
+}
+\tag{48}
+]
+
+Given three same-type roots, choose two whose circular separation is (d\le n/3).
+
+If (d<k), the common necklace has a block form
+
+[
+w=abct,
+]
+
+with
+
+[
+|a|=|c|=d,
+\qquad
+|a|_1=|c|_1,
+]
+
+and two synchronized decoder equations
+
+[
+\operatorname{Dec}*\tau(ab)=ct,
+\qquad
+\operatorname{Dec}*\tau(bc)=ta.
+\tag{49}
+]
+
+If (d\ge k), it has a block form
+
+[
+w=prqt,
+]
+
+where
+
+[
+|p|=|q|=k,
+\qquad
+|p|_1=|q|_1=A,
+]
+
+and
+
+[
+\operatorname{Dec}*\tau(p)=rqt,
+\qquad
+\operatorname{Dec}*\tau(q)=tpr.
+\tag{50}
+]
+
+These are exact **synchronization squares**. A critical triple gives at least two overlapping squares inside one cyclic word.
+
+This is the first sharply defined structural object to attack. It avoids all undefined rectification language.
+
+## Stage D — Canonical legal coupling
+
+Only after the synchronization-square classification should one attempt to map it into:
+
+* a signed semimodule/cell configuration;
+* an anchored polynomial configuration;
+* a neutral or almost-neutral exchange lobe;
+* or a constrained (\operatorname{Pas}_u) normal form.
+
+The map must prove:
+
+1. independence from the chosen pair of roots;
+2. legality of every selected cell;
+3. compatibility with canonical rooting;
+4. preservation of the exact target equation;
+5. and whether its (\operatorname{Pas})-normal form vanishes.
+
+This is where the target-anchored polynomial and the explicit loss budget re-enter. They remain P0 interfaces, but only after the rooted-to-canonical bridge is proved. 
+
+## Stage E — Replica escalation
+
+The correct escalation order is
+
+[
+q=3,\ 4,\ 5,\ldots
+]
+
+and only later (q=21).
+
+The significance of (21) remains valid for an **unanchored common-fiber** theorem: it is the first order with a comfortable random-code entropy margin. But a cycle-specific critical-type argument already forces (q=3).
+
+Therefore:
+
+[
+\boxed{
+q=3\text{ is the structural inverse problem};
+\qquad
+q=21\text{ is a possible final entropy amplifier}.
+}
+\tag{51}
+]
+
+One should not escalate beyond (q=3) until the three-replica genealogy has been classified or adversarially broken.
+
+---
+
+# 10. Falsification-first program
+
+## Probe 1 — Strong critical-type list bound
+
+Test the conjecture
+
+[
+H_\tau\le2.
+]
+
+For a finite row:
+
+1. generate (\rho(\mathcal P_\tau)) recursively;
+2. generate (\rho(\mathcal W_{N,U}));
+3. multiply by (3^U) and (-2^k) modulo (D);
+4. sort or hash;
+5. compute all intersections and their rotation classes.
+
+Exact complexity is
+
+[
+\widetilde O
+\left(
+\sum_\tau
+\left(
+|\mathcal P_\tau|
++
+\binom{N}{U}
+\right)
+\right)
+]
+
+time, with streaming or external sorting available for memory control.
+
+Falsification rule:
+
+* (H_\tau\ge3) refutes the strong raw list-two conjecture.
+* If all triples involve distinct necklaces, the cycle-specific bound (48) remains viable.
+* A same-necklace triple is already an actual zero necklace on that row.
+
+No absence result on a finite panel is promoted.
+
+## Probe 2 — Relaxed-modulus adversary
+
+Replace (D) by an arbitrary odd modulus (M) of comparable bit length while retaining the exact numerator languages.
+
+Purpose:
+
+* determine whether three-point intersections are generic in the recursive code;
+* falsify any proposed inverse theorem that does not use
+  [
+  D=2^n-3^u;
+  ]
+* identify the exact point at which determinant resonance becomes necessary.
+
+A scalable relaxed triple family would show that interval separation, parity recursion, and prefix genealogy alone are insufficient.
+
+## Probe 3 — Three-replica genealogy automaton
+
+Recursively expose three prefix words and three suffix words simultaneously.
+
+The state records:
+
+[
+(r_p,v_p,r_s,v_s),
+]
+
+the two trie partitions of the three replicas, pairwise numerator differences, first-crossing flags, and exact residue constraints.
+
+For three replicas there are only (2^3=8) branch columns on each side before symmetry reduction. Common branch columns should be factored immediately.
+
+The adversarial objective is to maximize the surviving depth while enforcing:
+
+* no long common prefix;
+* no repeated exact numerator direction;
+* no early interval contradiction;
+* and no forced cyclic overlap simplification.
+
+A family surviving to linear depth would refute any bounded-genealogy inverse theorem.
+
+## Probe 4 — Synchronization-square adversary
+
+Search directly in the block forms (49) and (50), rather than over six independent words.
+
+For the overlap form, variables are
+
+[
+(a,b,c,t),
+\qquad
+|a|=|c|,
+\qquad
+|a|_1=|c|_1.
+]
+
+For the disjoint form, variables are
+
+[
+(p,r,q,t),
+\qquad
+|p|=|q|,
+\qquad
+|p|_1=|q|_1.
+]
+
+Impose the two decoder equations, exact first-crossing conditions, and primitiveness. Add the third root only after the two-edge square survives.
+
+This should expose the minimal obstruction much earlier than a raw (q=3) word census.
+
+## Probe 5 — Rooted-to-Pascal map audit
+
+For every proposed construction
+
+[
+\Xi:
+{\text{synchronized rooted triples}}
+\longrightarrow
+{\text{signed cell configurations}},
+]
+
+test:
+
+* dependence on the selected closest pair;
+* dependence on cyclic representative;
+* legality;
+* and (\operatorname{NF}^{\mathrm{Pas}}_u(\Xi)).
+
+A single triple for which two permitted constructions produce different normal forms refutes canonicity. No alias/nonalias theorem should be attempted before this audit passes.
+
+---
+
+# 11. The revised weakest link
+
+The weakest link is no longer vaguely “fresh modular information.”
+
+It is the following exact question:
+
+[
+\boxed{
+\begin{minipage}{0.82\linewidth}
+Can two affine images of the recursive fixed-weight numerator code have a
+three-point intersection at the full determinant, with the three matched
+words simultaneously realizable as roots of one primitive legal necklace?
+\end{minipage}}
+\tag{52}
+]
+
+The strong form is
+
+[
+H_\tau\le2.
+\tag{53}
+]
+
+The exact cycle-specific form is
+
+[
+h_{\tau,\mathfrak N}\le2.
+\tag{54}
+]
+
+The three required theoretical components are now explicit:
+
+1. **Recursive-code inverse theory:** classify three-point intersections of the two numerator sets.
+2. **Cyclic synchronization:** classify overlapping decoder squares generated by rotations.
+3. **Canonical legal discharge:** turn the surviving row-scale configuration into a precisely defined Pas/anchored object.
+
+This remains the most intricate route because none of these layers is reducible to a second linear invariant. The packet already establishes that the fixed-row obstruction is one cyclic coordinate, while unanchored moments and gauges do not identify the target. The new theory must extract nonlinear incompatibility from the same obstruction viewed simultaneously through several linearly scaled, overlapping cylinders. 
+
+## Revised program in one line
+
+[
+\boxed{
+\begin{aligned}
+&\text{critical cylinder list size }1\
+&\Longrightarrow
+\text{critical-type matching}\
+&\Longrightarrow
+\text{forced same-type triple}\
+&\Longrightarrow
+\text{three-replica recursive/cyclic inverse theorem}\
+&\Longrightarrow
+\text{canonical Pas/anchored discharge}\
+&\Longrightarrow
+\text{full-}D\text{ exclusion}.
+\end{aligned}}
+\tag{55}
+]
+
+The corrections do not weaken the selected orientation. They identify its correct first transition and replace an undefined high-order decomposition with an exact target partition. The immediate theoretical target should now be the three-point critical matching problem, with (q=21) held in reserve rather than used as the entry point.

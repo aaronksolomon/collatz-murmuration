@@ -21,6 +21,32 @@ endpoint theorem layer.
   mixing, anchored polynomial, entropy threshold, and principal rectangles.
 - [Local directions](./endpoint-image-directions.md) — stable pointer to the
   active EIS modulus-scale strategy epoch.
+- [IA12 compute companion](../compute-directions/IA12-CDIR-01.md) — accepted
+  cyclic multiscale hard-survivor design; EIS owns its initial phases, but the
+  file authorizes no run.
+- [Cyclic atlas preregistration](./preregistrations/2026-08-21-EIS-atlas-01.md)
+  — exact Phase-01 domain, coordinates, gates, and artifact contract.
+- [Cyclic atlas compute return](./compute-returns/2026-08-21-EIS-atlas-01.md)
+  — factual two-pass totals, row statistics, divisor occupancy, and selected
+  exact cases from the completed baseline.
+- [Hard-survivor preregistration](./preregistrations/2026-08-22-EIS-frontier-01.md)
+  — exact Phase-02 coordinates, dominance relation, strata, and verification
+  gates.
+- [Hard-survivor compute return](./compute-returns/2026-08-22-EIS-frontier-01.md)
+  — factual nondominated class counts and global coordinate extrema from the
+  completed frontier.
+- [Replica synchronization preregistration](./preregistrations/2026-08-22-EIS-replica-01.md)
+  — exact Phase-03 population, complete-fiber recovery, reuse classes, and
+  pair/triple signature gates.
+- [Replica synchronization compute return](./compute-returns/2026-08-22-EIS-replica-01.md)
+  — factual fiber, pair, triple, critical-reuse, and difference-period counts
+  from the completed lift.
+- [Anchored projection preregistration](./preregistrations/2026-08-22-EIS-anchor-01.md)
+  — exact Phase-04 determinant-anchored pair, signed-carry, reciprocal-jet,
+  and primitive-core specification.
+- [Anchored projection compute return](./compute-returns/2026-08-22-EIS-anchor-01.md)
+  — exact Phase-04 sign, core-repetition, and depth-$4$ jet census with
+  unavailable zero/legal coordinates typed explicitly.
 - [Theory-return audit](./IA11-return-audit.md) — claim disposition, proof
   repairs, overlap boundary, and notation reconciliation.
 - [Mass/target return audit](./EIS-mass-return-audit.md) — verified
@@ -31,7 +57,7 @@ endpoint theorem layer.
   in-epoch Direction-12 update.
 - [Root-Word Zero Exclusion](../root-word-zero-exclusion/) — dedicated
   follow-on theorem workspace for the new adjacent-rotation and actual-orbit
-  backward-block results; its strategic placement remains unreconciled.
+  backward-block results and the terminal rank-$\ge23$ containment boundary.
 - [Small-panel preregistration](./IA11-panel-prereg.md) — exact direct
   `EIS-R2`, legacy-normalization, and CRT-coverage audit domains.
 - [Compute return](./compute-returns/2026-08-17-IA11-sync-compute.md) — factual

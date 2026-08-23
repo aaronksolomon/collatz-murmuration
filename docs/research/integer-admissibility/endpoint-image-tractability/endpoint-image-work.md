@@ -584,3 +584,475 @@ Per the user's sequencing request, this entry records integration only.
 Direction 12 and EIS Direction 01 are not changed here; the relative priority
 of endpoint mixing, conditioned block language, and containment will be
 decided in the later strategy reconciliation.
+
+---
+
+## Entry 13 — Two-Step Hypocoercive Operator Correction Integrated
+
+**Date:** 2026-08-20
+**Status:** proved and promoted as `EIS-R16`; no growing-modulus estimate and
+no strategy reconciliation
+
+The IA Packet 13 / Direction 12 theory return contained an independent
+operator refinement, audited with the main return in
+[`RWZ-SP13-return-audit.md`](../root-word-zero-exclusion/RWZ-SP13-return-audit.md).
+For every fixed $M>1$ coprime to $6$, the normalized one-step affine mixture
+has mean-zero Hilbert operator norm exactly one: the relative permutation
+$x\mapsto3x+1$ has a nonconstant orbit-constant vector. Thus a one-step
+second-singular-value estimate cannot quantify `EIS-R14b` as $M$ grows.
+
+Two steps are nevertheless strictly contractive at each fixed $M$. The two
+relative permutations are $x\mapsto3x+1$ and $x\mapsto3x+2$; their quotient
+is unit translation, so their fixed spaces intersect only in the constants.
+This proves positivity of the two-step gap $\gamma_2(M,p)$ in `EIS-R16`.
+
+No lower bound uniform in $M$, no fixed-weight coefficient estimate, and no
+full-$D$ conclusion follows. The return's suggested orbit-angle diagnostic
+is retained as a possible probe design, not launched or adopted as program
+direction. IA Direction 12 and EIS Direction 01 remain unchanged.
+
+---
+
+## Entry 14 — Two-Step-Gap Falsification Pilot Completed
+
+**Date:** 2026-08-20
+**Status:** completed finite probe outcome; pinned trigger not met; supporting
+evidence only and no result promotion
+
+The `EIS-R16` orbit-angle diagnostic was preregistered in
+[`2026-08-20-EIS-two-step-gap.md`](./preregistrations/2026-08-20-EIS-two-step-gap.md)
+and run detached as session `eis_gap_01`. It completed all $12$ pinned moduli
+from $5$ through $8191$ and all $48$ seeded random-conjugacy null replicates
+with no correctness-gate failure.
+
+The actual $W_0$-fixed witness upper bound $\Gamma(M)$ ranged from
+$0.15166212064111917$ at $M=511$ to $0.35358179100082077$ at $M=5$. Among
+$M\ge1024$, its minimum was $0.15586202411111516$ at $M=1025$. No modulus
+met the pinned $\Gamma(M)<10^{-3}$ falsification threshold. The terminal to
+initial ratios were $0.782134\ldots$ and $0.697556\ldots$ in the two strata,
+so neither met the descriptive one-eighth trend flag.
+
+The factual return is
+[`2026-08-20-EIS-gap-compute.md`](./compute-returns/2026-08-20-EIS-gap-compute.md),
+and the operational manifest is
+`working_data/endpoint-image-tractability/EIS-gap-01-summary.md`. Because
+$\Gamma(M)$ is only an upper bound on the true gap, the null trigger outcome
+does not support a uniform lower bound. No empirical or theory result is
+promoted, and no direction or priority document is changed.
+
+---
+
+## Entry 15 — Full-Space Two-Step-Gap Panel Completed
+
+**Date:** 2026-08-20
+**Status:** completed finite probe outcome; strong decay signal, pinned
+$10^{-3}$ trigger not met; supporting evidence only
+
+The user authorized the stronger follow-up after the restricted
+$W_0$-fixed pilot did not fire. The full-space panel was preregistered in
+[`2026-08-20-EIS-full-gap.md`](./preregistrations/2026-08-20-EIS-full-gap.md),
+implemented as a matrix-free solve on $B_M^*B_M|_{\mathbf1^\perp}$, and run
+detached as session `eis_gap_02`. All $16$ actual moduli through $131{,}071$
+and all $32$ seeded null conjugates completed normally.
+
+The optimized explicit upper bound $\widehat\Gamma(M)$ decreased at every
+successive actual modulus, from $0.25221869702986555$ at $M=5$ to
+$0.017439367166016795$ at $M=131{,}071$. Both family terminal-to-initial
+ratios were below $1/8$. The large-$M$ random-conjugacy controls remained
+near $0.075$, while the arithmetic values reached $0.0174$ and $0.0191$ on
+the terminal moduli. No value crossed the separately pinned $10^{-3}$
+threshold.
+
+The factual return is
+[`2026-08-20-EIS-full-gap.md`](./compute-returns/2026-08-20-EIS-full-gap.md),
+and the operational manifest is
+`working_data/endpoint-image-tractability/EIS-gap-02-summary.md`. The panel
+does not prove an asymptotic rate or a fixed-weight estimate. No empirical or
+theory result is promoted, and Direction 12, EIS Direction 01, priorities,
+and root TODOs remain unchanged pending an explicit synthesis.
+
+---
+
+## Entry 16 — High-Order List-Decoding Return Audited
+
+**Date:** 2026-08-21
+**Status:** completed theory-return intake; exact collision criterion promoted;
+program proposals retained without strategy reconciliation
+
+The first follow-up return is preserved byte-exactly as
+[`EIS-list-return-20260821.txt`](./snapshots/EIS-list-return-20260821.txt)
+and audited jointly in
+[`EIS-followup-return-audit.md`](./EIS-followup-return-audit.md). Its exact
+new statement is the falling-factorial replica criterion promoted as
+`EIS-R21`: a positive coprime cycle contributes at least $(n)_q$ ordered
+distinct $q$-tuples to one endpoint fiber, so
+$\operatorname{Col}^{\ne}_{21}(\rho;D)<(n)_{21}$ would exclude it. The
+near-critical random-code benchmark has exponent $1-qc_*$; $q=20$ is the
+first subcritical integer order and $q=21$ has margin
+$0.050933929\ldots n$. This benchmark is not an estimate for the actual
+endpoint code and remains target-blind by `EIS-R3`.
+
+The return proposes a long-horizon target-anchored inverse/list-decoding
+program combining maximum multiplicity, anchored polynomial compression,
+row-scale moving cores, and refinement reduction. It also proposes treating
+proper-first-hit theory as the principal independent route, forced neutral
+factorization as a high-leverage low-prior alternative, refinement normal
+forms as enabling infrastructure, and growing-modulus mixing as a possible
+barrier theorem rather than a primary closure route.
+
+The suggested identity
+$\mathcal E_{21}^{\mathrm{alias}}+
+\mathcal E_{21}^{\mathrm{gauge}}+
+\mathcal E_{21}^{\mathrm{nonalias}}$
+is not adopted: the summands were not defined as disjoint subsets, and
+profile-dependent unit gauges do not preserve ordinary collision fibers by
+`EIS-R8`. The viable retained debt is to define a canonical degeneracy
+taxonomy before any high-order count. No route ranking or demotion is
+promoted to Direction 12 in this entry.
+
+---
+
+## Entry 17 — Tree-Code And Replica Return Audited
+
+**Date:** 2026-08-21
+**Status:** completed theory-return intake; four theorem packages promoted;
+freshness program retained as conjectural
+
+The second follow-up return is preserved byte-exactly as
+[`EIS-tree-return-20260821.txt`](./snapshots/EIS-tree-return-20260821.txt).
+After overlap, proof, and symbol audit, its verified content is promoted as:
+
+1. the positive endpoint carry certificate `EIS-R17`;
+2. the complete ambient Pascal kernel and normal form `EIS-R18`;
+3. reverse-run jet injectivity and the ending-zero target identity
+   `EIS-R19`; and
+4. the strengthened prefix-cylinder capacity, quotient pinning, and exact
+   suffix decoder `EIS-R20`.
+
+The ambient Pascal theorem closes only the free extended-lattice algebra.
+It leaves legal-domain connectivity and positive rewrite paths open. The
+rooted integer numerator decoder overlaps the proof of `RWZ-R20` and is
+imported rather than renamed. The received cylinder bound is strengthened
+using the existing exact fixed-signature endpoint interval. Its advertised
+“state transition” is narrowed to the proved statement: after the weighted
+frontier there is at most one completion inside a fixed prefix cylinder;
+quotient-to-prefix pinning additionally requires fixed prefix length and
+weight. No global endpoint-fiber uniqueness or failure of the remaining
+completion follows.
+
+The return's principal new program idea is three-replica freshness before
+escalation to order $21$. The proposed `FCT_3` alternative is retained as a
+candidate falsification target, not a theorem: critical-frontier constraint,
+alias reduction, residual rectification, and “fresh” independence still need
+formal definitions. The suggested tests—Pascal-normal-form partitioning,
+pair-bound saturation, triple core reuse, linear-depth survivor pressure,
+and staged replica order—are recorded as possible future probes. None was
+authorized or run in this intake.
+
+Canonical notation replaces the received $P_w$, $F_{n,u}$, $C_{w,x}$,
+$\Pi_u$, $B_w(Y)$, $A_q$, $\omega(p)$, and $\mathcal E_q^{\ne}$ with the
+typed symbols recorded in the audit and canonical glossary. Direction 12,
+EIS Direction 01, the IA state packets, priorities, and root TODO remain
+unchanged for the requested second-round strategy review.
+
+---
+
+## Entry 18 — Critical-Matching Repair Return Audited
+
+**Date:** 2026-08-21
+**Status:** completed theory-return intake; critical partition and matching
+theorems promoted; architectural proposals retained without reconciliation
+
+The correction-response return is preserved byte-exactly as
+[`EIS-repair-return-20260821.txt`](./snapshots/EIS-repair-return-20260821.txt)
+and audited in
+[`EIS-repair-return-audit.md`](./EIS-repair-return-audit.md). It withdraws
+the earlier fiber-global language and the undefined alias/gauge decomposition,
+then replaces them with an intrinsic partition by first-critical prefix type.
+
+The verified theorem content is promoted as `EIS-R22`--`EIS-R23`. At the
+first weighted-depth crossing, each fixed prefix cylinder has at most one
+zero completion. Under $\log_2D>z+2$ and $u-z>2$, there are at most $z+1$
+critical types, so a hypothetical coprime cycle forces three distinct rooted
+rotations of one type. Under $z>2d_2(D)+2$, the prefix and suffix residue
+maps are both injective and the target count of a type is exactly their
+intersection size. Thus the open bound
+$H_D^{\mathrm{crit}}(\vartheta)\le2$ for every type would exclude a cycle.
+
+The return also supplies exact two-sided state congruences and the dyadic
+genealogy
+$\nu_2(x_i-x_j)=\operatorname{lcp}(p_i,p_j)$. Its asymptotic state-range
+comparison is promoted only after replacing the received $O(1)$ condition
+by the exact sufficient inequality
+
+```math
+(3-\lambda_3)u
+>
+(\lambda_3+1)d_2(D)+2(\lambda_3-1).
+```
+
+The necklace-refined critical moment is valid but partly definition-level:
+it sums over the zero necklaces whose existence it detects. It is retained
+as a cycle-specific counting interface, not an independent algorithm. The
+proposed synchronization-square block forms additionally require a no-wrap
+placement condition $d+k\le n$; they remain work objects rather than theorem
+promotion. Likewise, no rooted-to-Pascal reduction is admitted until a
+canonical signed-cell construction is supplied.
+
+The proposed critical matching, three-point recursive genealogy, cyclic
+synchronization, rooted-to-Pascal discharge, and later replica escalation
+are recorded as one coherent architecture for the subsequent strategy
+review. The five suggested probes are retained as falsification designs;
+none was authorized or run. Direction 12, EIS Direction 01, priorities,
+state packets, and TODOs remain unchanged.
+
+---
+
+## Entry 19 — Critical-Type List Probe Completed
+
+**Date:** 2026-08-21
+**Status:** completed finite probe outcome; neither trigger fired; supporting
+evidence only
+
+The first falsification design from Entry 18 was preregistered in
+[`2026-08-21-EIS-crit-types.md`](./preregistrations/2026-08-21-EIS-crit-types.md)
+and run detached as `eis_crit_01`.  It exhaustively enumerated all
+$2{,}789{,}020$ rooted words in the seven positive-coprime rows through
+$n=23$ satisfying the exact hypotheses of `EIS-R22b` and `EIS-R23a`.
+
+All $65$ feasible first-critical types were counted, and each row attained
+the type count $z+1$.  No target-zero rooted word occurred, so every measured
+$H_D^{\mathrm{crit}}(\vartheta)$ was zero.  Consequently neither the raw
+list-two falsification trigger $H_D^{\mathrm{crit}}(\vartheta)\ge3$ nor the
+same-necklace triple trigger fired.  All coverage, critical-depth,
+type-count, and critical-cylinder uniqueness gates passed.
+
+The factual return is
+[`2026-08-21-EIS-crit-types.md`](./compute-returns/2026-08-21-EIS-crit-types.md),
+and the operational manifest is
+`working_data/endpoint-image-tractability/EIS-crit-01-summary.md`.  This
+finite absence has no theorem, asymptotic, or empirical-result status.
+Directions, state packets, debts, priorities, navigation, and TODOs remain
+unchanged pending the separately requested strategy reconciliation.
+
+---
+
+## Entry 20 — Relaxed-Modulus Fiber Adversary Completed
+
+**Date:** 2026-08-21
+**Status:** completed finite probe outcome; two generalized-fiber flags fired
+universally; supporting evidence only
+
+The relaxed-modulus adversary was sharpened to measure every residue target,
+preregistered in
+[`2026-08-21-EIS-relaxed-fibers.md`](./preregistrations/2026-08-21-EIS-relaxed-fibers.md),
+and run detached as `eis_relax_01`.  It exhaustively evaluated the seven
+`EIS-crit-01` rows at the true determinant and four nearest admissible
+same-bit-length controls per row: $35$ moduli and $13{,}945{,}100$ exact
+modulus-word evaluations.
+
+All $35$ moduli had generalized first-critical residue fibers of size at
+least three.  The census found $2{,}744$ triple fibers, including $63$ of
+multiplicity four.  In particular, every true determinant had a nonzero
+target triple, totaling $336$ such fibers across the seven determinants; all
+$28$ controls also had an all-target triple.  This finite panel therefore
+breaks any generalized list-two claim based on critical-cylinder geometry
+and determinant modulus without using the distinguished zero target.
+
+No zero-target triple occurred.  The true determinants again had empty zero
+fibers.  Two controls had one zero-target word each, and all other controls
+had none, so the largest measured zero-target type count was one.  The panel
+therefore does not separate a generic zero-target scarcity effect from one
+special to the determinant identity.
+
+The factual return is
+[`2026-08-21-EIS-relaxed-fibers.md`](./compute-returns/2026-08-21-EIS-relaxed-fibers.md),
+and the operational manifest is
+`working_data/endpoint-image-tractability/EIS-relax-01-summary.md`.  No
+empirical or theory result is promoted.  Directions, state packets, debts,
+priorities, navigation, and TODOs remain unchanged pending explicit strategy
+reconciliation.
+
+---
+
+## Entry 21 — Rooted-Circuit / Pascal-Corridor Return Audited
+
+**Date:** 2026-08-21
+**Status:** completed theory-return intake; rooted cyclic and ambient
+rectangle theorems promoted; legal corridor rejected; strategy unreconciled
+
+The return is preserved byte-exactly as
+[`EIS-corridor-return-20260821.txt`](./snapshots/EIS-corridor-return-20260821.txt)
+and audited in
+[`EIS-corridor-return-audit.md`](./EIS-corridor-return-audit.md). Its direct
+rooted cyclic statistic is promoted as `EIS-R24`: it equals one sixth of the
+existing necklace falling-factorial statistic and detects a nonempty rooted
+zero fiber under the `EIS-R22b` hypotheses without first constructing a
+necklace partition. The intrinsic cyclic-arc definition and the exact
+$d_2(D)\le n/3-2$ no-wrap condition are also promoted there.
+
+The exact inversion-rectangle numerator identity, pair determinant wrap, and
+primitive three-state evaluation alias are promoted as `EIS-R25`. They live
+in the full ambient Pascal rectangle and do not produce a legal Frobenius
+configuration.
+
+The proposed legal corridor and everything downstream of it are not
+promoted. The return used $au-bz>0$ as the legal region while retaining the
+Pascal weight attached to the canonical reverse-product coordinate
+$uz-au-bz$. Reflection changes that weight. Consequently the pair corridor
+criterion, triple $\Xi_c$, ideal/filter realization route, and all-rotation
+legal fork are not established. The proposed canonical coefficient selector
+also need not attain a lexicographic minimum, and the fixed-replica
+impossibility claim exceeds what dimension counting proves.
+
+The same coordinate mismatch invalidates the formerly promoted
+`RWZ-R29e`; the correction is recorded in the RWZ stack and Packet 13.1 is
+marked withdrawn. The return's proposed linear-replica architecture and
+Branch-B state-profile problem remain theory-agent proposals only. No EIS or
+IA direction, priority, debt matrix, or TODO is changed in this intake.
+
+---
+
+## Entry 22 — IA-12 Cyclic Multiscale Program Reconciled
+
+**Date:** 2026-08-21
+**Status:** accepted in-epoch strategy and compute-program reconciliation; no
+computation launched or preregistered
+
+The user accepted the cyclic multiscale inverse orientation after review of
+the repaired `EIS-R24`--`EIS-R25` and `RWZ-R24`--`RWZ-R30` boundaries.
+[`IA Direction 12`](../directions/ia-directions-12.md) now places the complete
+rotation orbit of a hypothetical full-$D$ zero before canonical rooting and
+organizes its modulus, critical-decoder, anchored, and legal projections as
+one inverse-classification problem. Target-specific replica freshness or
+synchronization and anchored compression are P0; canonical containment is a
+guarded terminal branch because `RWZ-R30` begins, on the displayed row, only
+at generator rank at least $23$ and does not supply containment.
+
+The new
+[`IA12-CDIR-01`](../compute-directions/IA12-CDIR-01.md) records the accepted
+hard-survivor computation rationale, exact coordinate filtration, phase
+dependencies, controls, falsifiers, witness-preservation requirements, and
+theory-routing rules. EIS initially owns Phases 01--04; RWZ owns a later phase
+only when actual legal-containment hypotheses hold. The companion is neither
+run authorization nor a preregistration. No probe, process, empirical result,
+state-packet revision, or new IA epoch is created by this reconciliation.
+
+---
+
+## Entry 23 — Cyclic Multiscale Atlas Phase 01 Completed
+
+**Date:** 2026-08-21
+**Status:** completed exact finite probe outcome; supporting evidence only
+
+Phase 01 of `IA12-CDIR-01` was preregistered in
+[`2026-08-21-EIS-atlas-01.md`](./preregistrations/2026-08-21-EIS-atlas-01.md),
+implemented with a focused tested probe, and run detached as `eis_atlas_01`.
+It independently covered all $2{,}789{,}020$ rooted words in both passes and
+serialized all $124{,}462$ primitive necklaces across the seven certified
+rows. Every prior-census, adjacent-rotation, root-invariant gcd, critical
+prefix/suffix matching, type, and divisor-occupancy gate passed; the
+full-$D$ zero stream was empty.
+
+The exact row maxima, complete proper-divisor occupancies, and two
+target-cofactor-$79$ necklaces are recorded without interpretation in the
+[`factual return`](./compute-returns/2026-08-21-EIS-atlas-01.md). The durable
+operational manifest is
+`working_data/endpoint-image-tractability/EIS-atlas-01-summary.md`. This
+finite baseline has no theorem or empirical-result status. No Phase 02 run,
+directions change, debt change, state-packet revision, or new IA epoch is
+authorized by its completion.
+
+---
+
+## Entry 24 — Hard-Survivor Frontier Phase 02 Completed
+
+**Date:** 2026-08-22
+**Status:** completed exact finite probe outcome; supporting evidence only
+
+Phase 02 of `IA12-CDIR-01` was preregistered in
+[`2026-08-22-EIS-frontier-01.md`](./preregistrations/2026-08-22-EIS-frontier-01.md),
+implemented with exact rational dominance and coordinate-class collapse, and
+run detached as `eis_frontier_01`. It processed and independently reverified
+all $124{,}462$ Phase-01 necklaces in their global, prime/composite, and row
+strata. Every input-identity, coordinate-typing, event-reconciliation,
+internal-nondominance, and final-coverage gate passed.
+
+The global frontier contains $244$ coordinate classes with $245$ members;
+the composite and prime frontiers contain respectively $196$ and $93$
+classes. The two target-cofactor-$79$ necklaces both remain global-frontier
+members. Exact stratum counts, the one two-member coordinate class, coordinate
+extrema, and hashes are recorded without route selection in the
+[`factual return`](./compute-returns/2026-08-22-EIS-frontier-01.md). The
+operational manifest is
+`working_data/endpoint-image-tractability/EIS-frontier-01-summary.md`.
+
+This finite classification has no theorem or empirical-result status.
+Dominance is only relative to the six preregistered coordinates and is not
+mathematical exclusion. No Phase 03 run, directions change, debt change,
+state-packet revision, or new IA epoch is authorized by its completion.
+
+---
+
+## Entry 25 — Replica Synchronization Phase 03 Completed
+
+**Date:** 2026-08-22
+**Status:** completed exact finite probe outcome; supporting evidence only
+
+Phase 03 of `IA12-CDIR-01` was preregistered in
+[`2026-08-22-EIS-replica-01.md`](./preregistrations/2026-08-22-EIS-replica-01.md),
+implemented with complete-fiber recovery and exact cyclic pair/triple
+signatures, and run detached as `eis_replica_01`. It recovered all $245$
+global-frontier necklaces and $5{,}034$ selected roots, then indexed all
+$7{,}757$ roots in their $4{,}820$ complete full-$D$ fibers. Every population,
+class, primitive-root, fiber-size, integral-wrap, signature, emission-count,
+and reconciliation gate passed.
+
+The fibers emitted $3{,}622$ pairs and $762$ triples. No pair came from one
+necklace, had a proper-period signed difference, or shared an exact critical
+prefix or suffix. There were nevertheless $988$ distinct-necklace
+same-critical-type pairs and $54$ same-critical-type triples; the remaining
+$2{,}634$ pairs had distinct critical types. Exact row totals, support and arc
+ranges, triple-type counts, and hashes are recorded without route selection
+in the
+[`factual return`](./compute-returns/2026-08-22-EIS-replica-01.md). The
+operational manifest is
+`working_data/endpoint-image-tractability/EIS-replica-01-summary.md`.
+
+This finite nonzero-target calibration has no theorem or empirical-result
+status and does not automatically model a zero necklace. No Phase 04 run,
+directions change, debt change, state-packet revision, or new IA epoch is
+authorized by its completion.
+
+---
+
+## Entry 26 — Anchored Projection Phase 04 Completed
+
+**Date:** 2026-08-22
+**Status:** completed exact finite probe outcome; supporting evidence only
+
+Phase 04 of `IA12-CDIR-01` was preregistered in
+[`2026-08-22-EIS-anchor-01.md`](./preregistrations/2026-08-22-EIS-anchor-01.md),
+implemented with exact endpoint-polynomial, determinant-anchor, integral
+signed-carry, reciprocal-jet, and primitive-core gates, and run detached as
+`eis_anchor_01`. Validation before promotion corrected one sign-class label
+and one per-row minimum accumulator; the two superseded local output sets
+were quarantined under `tmp/`, and the final run passed every gate.
+
+The final census reconstructed $5{,}034$ selected roots and all $3{,}622$
+Phase-03 collision pairs. Their signed pair carries were $3{,}547$ strictly
+positive, $35$ nonnegative, and $40$ mixed-sign; the mixed cases falsify
+universal coefficientwise positivity on this finite collision population.
+The pairs produced $2{,}650$ row-typed primitive cores, of which $2{,}128$
+were singletons, with maximum multiplicity $9$. Every pair was distinguished
+by the reverse-run jet through degree $3$. Exact distributions, row totals,
+and artifact hashes are in the
+[`factual return`](./compute-returns/2026-08-22-EIS-anchor-01.md); the durable
+manifest is
+`working_data/endpoint-image-tractability/EIS-anchor-01-summary.md`.
+
+The input fibers are nonzero. The positive closure carry and legal
+target-anchored ideal polynomial are therefore typed null, and the rooted
+primitive core is not a legal moving core. This round has no theorem or
+empirical-result status. No Phase 05 run, strategy reconciliation, debt
+change, state-packet revision, or new IA epoch is authorized.

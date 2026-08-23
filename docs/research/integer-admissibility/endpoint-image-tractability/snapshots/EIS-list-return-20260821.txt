@@ -1,0 +1,395 @@
+With the cap-coordinate identification confirmed, the positive-coprime problem has changed character. A hypothetical full-(D) zero is now **isolated with respect to legal neutral upper-filter descent**. Containment is no longer a surviving geometry to classify; it is a forbidden consequence that another theory might try to force.
+
+Your two-step gap results similarly suggest that affine mixing should be retained chiefly as a **barrier theorem**. They do not prove asymptotic failure, but they reinforce the existing boundary: fixed-(M) equidistribution is valid, while its constants are uncontrolled as (M) approaches (D). 
+
+## The largest remaining theoretical project
+
+The most intricate route is, in my assessment,
+
+[
+\boxed{
+\text{a full-}D\text{ target-specific inverse/list-decoding theory for }
+w\longmapsto \rho(w)\pmod D.
+}
+]
+
+In Direction-12 terms, this merges:
+
+[
+\text{D2: maximum multiplicity}
+\quad+\quad
+\text{D4: anchored polynomial compression}
+\quad+\quad
+\text{D6: row-scale moving cores}.
+]
+
+D2 is the desired output theorem; D4 supplies the zero-specific algebraic anchor; D6 is the unavoidable row-scale obstruction. The directions currently list these separately, but I now think they are different faces of one large program rather than genuinely independent routes. 
+
+The basic code is
+
+[
+\mathcal C_{n,u}:
+{w\in{0,1}^n:|w|_1=u}
+\longrightarrow
+\mathbb Z/D\mathbb Z,
+\qquad
+w\longmapsto\rho(w)\bmod D.
+]
+
+A positive cycle produces (n) distinct rooted rotations in the zero fiber. Thus the stated maximum-multiplicity goal
+
+[
+\max_r N_{\rho,D}^{\mathrm{root}}(r)<n
+]
+
+would exclude the cycle immediately. The packet records both the rotation multiplicity and the zero-fiber consequence. 
+
+What makes this route enormous is that it must simultaneously handle:
+
+* deterministic worst-case rather than average distribution;
+* fixed-weight affine words;
+* an exponentially growing modulus;
+* exact mass aliases and refinement identities;
+* legal rational-Catalan/semimodule geometry;
+* row-scale moving support;
+* target anchoring at one distinguished residue;
+* and an extremely small permissible entropy loss.
+
+The anchored polynomial
+
+[
+A_I(Y)=Y^n\sum_{g\in I}Y^g-\sum_{j=0}^{z-1}Y^j
+]
+
+is likely the correct algebraic object inside this theory. Its dense negative block, long zero corridor, and legal positive support are genuinely target-specific. Fixed and sublinear cores are already excluded along fixed rays, so only row-scale moving cores remain. 
+
+The refinement identities are also not optional preprocessing: support size and exponent span are not arithmetic invariants before quotienting exact aliases, and no terminating confluent normal form is yet known. 
+
+## A natural finite-order reformulation: the 20/21-collision threshold
+
+There is a sharper way to formulate the maximum-multiplicity route.
+
+Let
+
+[
+N_r:=N_{\rho,D}^{\mathrm{root}}(r),
+\qquad
+\mathcal E_q^{\neq}
+:=
+\sum_{r\bmod D}(N_r)_q,
+]
+
+where
+
+[
+(N_r)_q=N_r(N_r-1)\cdots(N_r-q+1)
+]
+
+counts ordered (q)-tuples of **distinct** words in one endpoint fiber.
+
+A positive primitive cycle gives (N_0\ge n), hence, exactly,
+
+[
+\mathcal E_q^{\neq}\ge(n)_q
+\qquad(q\le n).
+]
+
+Therefore any theorem of the form
+
+[
+\boxed{
+\mathcal E_{21}^{\neq}<(n)_{21}
+}
+\tag{1}
+]
+
+would exclude positive cycles.
+
+The significance of (20) and (21) comes from the entropy threshold already present in the packet. Along near-critical rows,
+
+[
+\binom nu=2^{H_2(1/\lambda_3)n+o(n)}
+=2^{(1-c_*)n+o(n)},
+]
+
+with
+
+[
+c_*=0.0500444728116696\ldots,
+]
+
+while
+
+[
+D=2^{n-o(n)}.
+]
+
+For a random-code benchmark, the expected number of distinct (q)-fold common-residue tuples has exponential scale
+
+[
+\frac{\binom nu^q}{D^{q-1}}
+===========================
+
+2^{(1-qc_*)n+o(n)}.
+\tag{2}
+]
+
+Thus
+
+[
+1-19c_*=0.0491550\ldots>0,
+]
+
+[
+1-20c_*=-0.000889456\ldots<0,
+]
+
+and
+
+[
+1-21c_*=-0.050933929\ldots.
+]
+
+So (q=20) is the first subcritical collision order, but only barely. Order (21) provides a robust exponential margin of about (0.0509n). The constant (c_*) and its role as the full-(D) loss budget are already part of the packet. 
+
+This is only a random-code benchmark, not a proof. But it identifies a mathematically natural replacement for the global second moment:
+
+[
+\boxed{
+\text{study distinct 21-fold endpoint collisions.}
+}
+]
+
+The packet says correctly that a second moment is insufficient. The entropy calculation explains why: at (q=2),
+
+[
+1-2c_*=0.899911\ldots,
+]
+
+so exponentially many pair collisions are compatible with random-like behavior. Pair collision theory is operating at the wrong order. A fixed (21)-body inverse theorem is much closer to the actual sparsity threshold.
+
+## Why this would require the largest body of theory
+
+A usable (21)-collision theorem would need at least four layers.
+
+### 1. Degeneracy and alias quotient
+
+One must separate:
+
+* repeated words;
+* exact integer mass identities;
+* refinement-generated aliases;
+* cyclic or gauge stabilizers;
+* and genuine non-alias (D)-wraps.
+
+Otherwise the high-order energy may be dominated by structurally trivial families rather than the target phenomenon. The present refinement theory supplies identities but not a canonical quotient. Exact aliases and genuine modular wraps are explicitly separated in Direction 12. 
+
+### 2. A high-order inverse theorem
+
+Given (21) pairwise distinct words with
+
+[
+\rho(w_1)\equiv\cdots\equiv\rho(w_{21})\pmod D,
+]
+
+there are twenty coupled equations
+
+[
+\rho(w_i)-\rho(w_1)=m_iD.
+]
+
+A successful theory would have to prove that such a family possesses a common structural cause—something analogous to an inverse Littlewood–Offord or inverse additive-energy theorem. Candidate conclusions might be:
+
+[
+\begin{cases}
+\text{a shared exact-refinement scaffold},\
+\text{a common row-scale semimodule core},\
+\text{a forced neutral legal subconfiguration},\
+\text{or a rigid resonant boundary pattern}.
+\end{cases}
+]
+
+This is substantially more complex than estimating a spectral gap: it is a classification of all ways twenty modular differences can coexist.
+
+### 3. Legal-realization rigidity
+
+An arithmetic scaffold is insufficient. It must be compatible with:
+
+* fixed weight;
+* canonical rooting;
+* ballot legality;
+* ideal closure;
+* rational-Catalan boundary geometry;
+* and the positive-mass coordinate.
+
+This is where the semimodule and anchored-polynomial theories would enter. Scalar wrap equations alone have already proved noncoercive once the primitive blocks are freed.
+
+### 4. Target-specific discharge
+
+The inverse theorem must finally use the zero target, not merely collision statistics. The likely target objects are:
+
+[
+A_I(Y),
+\qquad
+S_+(I)-\operatorname{Tgt}*{S*+}(D),
+\qquad
+\text{or a selected resolution of the anchored configuration}.
+]
+
+The one-sign-change structure and zero corridor must survive the alias quotient and the high-order decomposition with total loss below the available entropy margin.
+
+This is why I regard the endpoint/list-decoding route as the largest theoretical edifice: it would combine rational-Catalan combinatorics, semimodule geometry, poset-constrained zero-sum theory, arithmetic combinatorics, coding/list-decoding ideas, modular affine dynamics, and target-anchored algebra.
+
+## Ranking the other routes
+
+### 1. Proper-first-hit modular anti-concentration
+
+This is the second most substantial route and perhaps the best independent alternative.
+
+Its advantage is that it retains information absent from the static endpoint:
+
+[
+x,\quad e,\quad
+\operatorname{Lift}*K(w),\quad
+x*{\max}^{\mathrm{FH}}(w),
+\quad
+\text{first-hit order},
+\quad
+\text{and positivity}.
+]
+
+The exact first-hit budget is already strong. The remaining debt is not density but a **profile-independent maximum-gap or residue-union theorem**. The packet explicitly records that cylinder pressure, sublinear root windows, profile optimization, and independent matching do not control the actual maximum gap. 
+
+A decisive theorem would likely have the form:
+
+[
+\boxed{
+\text{every word satisfying the lift budget either has an earlier proper hit,
+violates coefficient-ballot legality, or has }x_{\max}^{\mathrm{FH}}\le0.
+}
+]
+
+That is a family-forcing theorem rather than a distribution theorem.
+
+This route is still extremely difficult, but it has fewer interacting objects than the (21)-collision theory. It studies one word and its residue tower rather than twenty-one mutually colliding words. It may therefore admit a single powerful structural theorem, whereas the endpoint route probably requires an entire hierarchy.
+
+### 2. Target atomicity or forced neutral factorization
+
+Because neutral containment is now impossible, it would suffice to prove:
+
+[
+E_D(I)=0,\ I\ne0
+\quad\Longrightarrow\quad
+\exists\ \varnothing\ne F\subsetneq I
+\text{ upper, with }D\mid S_+(F).
+\tag{3}
+]
+
+Equation (3), combined with the new containment exclusion, would finish the positive-coprime target.
+
+This has enormous leverage, but I assign it a lower prior probability. In a random sparse code, a rare target hit would normally be isolated rather than internally divisible by another exact target wrap. Thus a forced-factorization theorem would require a very special global property of legal ideals. It is worth adversarial investigation, but I would not make it the main architecture unless a new decomposition object appears.
+
+Containment is therefore best retained as an **inverse-theorem endpoint**:
+
+[
+\text{large or highly structured target fiber}
+\Longrightarrow
+\text{comparable zero pair or neutral subfilter}
+\Longrightarrow
+\bot.
+]
+
+It should not remain a direct rank-by-rank construction program.
+
+### 3. Direct anchored-polynomial norm or resultant
+
+A single-object algebraic shortcut remains possible:
+
+[
+A_I(\alpha)\not\equiv0\pmod D
+]
+
+from a new norm, resultant, selected resolution, or recurrence.
+
+This would be the most elegant outcome, but existing generic norm and elimination shortcuts are already known to be target-insufficient. Any successful version will probably have to develop enough legal-support and alias theory that it effectively becomes part of the larger inverse/list-decoding program.
+
+Thus I regard direct anchored compression as the **algebraic core** of the largest route, not a clearly separate simpler route.
+
+### 4. Refinement normal forms and principal rectangles
+
+These are important foundational projects:
+
+* prove or refute termination and confluence of an oriented refinement system;
+* define a canonical reduced mass representative;
+* classify which ambient rectangles survive truncation and legality.
+
+But neither is presently a closure mechanism. They are enabling theories for anchored compression and high-order collision classification.
+
+### 5. Growing-modulus affine mixing
+
+I would now demote this from proof route to boundary theorem.
+
+A useful result would be an explicit upper bound showing that the two-step hypocoercive gap or principal-angle separation deteriorates too rapidly to produce pointwise control at (M=D). That would close the route honestly and prevent repeated variations of the same spectral idea.
+
+The small-trial failure you report is consistent with the deeper entropy problem: a mild mixing estimate is nowhere near enough. The full-(D) target fiber has average occupancy exponentially below one, so the error term must consume nearly all of the word entropy, not merely produce convergence to uniformity.
+
+### 6. Divisor occupancy and CRT structure
+
+These remain useful diagnostics for locating the modulus-scale transition, but they do not distinguish the full target once small divisors saturate. Direction 12 already treats them as secondary rather than a proof architecture. 
+
+## My strategic ordering
+
+I would now organize the positive-coprime program as follows.
+
+### Primary long-horizon program
+
+[
+\boxed{
+\textbf{Full-}D\textbf{ inverse/list-decoding theory, beginning with }
+\mathcal E_{21}^{\neq}.
+}
+]
+
+The first proof debt is not to estimate (\mathcal E_{21}^{\neq}) immediately, but to derive an exact taxonomy of its degenerate contributions:
+
+[
+\mathcal E_{21}^{\neq}
+======================
+
+\mathcal E_{21}^{\mathrm{alias}}
++
+\mathcal E_{21}^{\mathrm{gauge}}
++
+\mathcal E_{21}^{\mathrm{nonalias}}.
+]
+
+Then seek an inverse theorem for the non-alias term.
+
+### Independent hard route
+
+Continue proper-first-hit theory, but only through a theorem aimed at maximum gaps, residue towers, or family forcing. Do not return to density, average pressure, or sublinear root windows.
+
+### Supporting theory
+
+Develop refinement normal forms only insofar as they produce an invariant reduced capacity usable in either the (21)-collision theory or anchored polynomial compression.
+
+### Closure work
+
+Turn the two-step spectral observations into a rigorous nonuniformity or no-go theorem, then stop treating affine mixing as a P0 route.
+
+## Bottom line
+
+Within the positive-coprime problem, the route requiring the largest body of new theory is:
+
+[
+\boxed{
+\text{a target-anchored, high-order inverse theory for the full-}D
+\text{ endpoint code.}
+}
+]
+
+Its most concrete formulation is a **distinct (21)-fold collision theorem**, with anchored-polynomial compression as its algebraic engine and refinement reduction as its normal-form layer.
+
+The proper-first-hit route is probably the next most difficult, but it is narrower and may turn on one decisive family-forcing theorem. Forced neutral factorization would be shorter if true, but currently looks less compatible with the random-like isolated-survivor picture.
+
+Across the entire IA program, a unified signed/noncoprime full-sheet theory could be broader still, but the packet correctly treats it as a separate branch with no current transfer into positive-mass closure. 

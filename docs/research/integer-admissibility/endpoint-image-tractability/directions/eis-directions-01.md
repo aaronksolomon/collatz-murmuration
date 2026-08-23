@@ -2,6 +2,9 @@
 
 Date: 2026-08-19
 
+Last reconciled: 2026-08-21 — local placement under the IA-12 cyclic
+multiscale inverse program
+
 Status: active local direction under IA Direction 12; verified strategy
 reconciliation; not a proof claim
 
@@ -9,7 +12,10 @@ Governing IA epoch:
 [`IA Direction 12`](../../directions/ia-directions-12.md)
 
 Verified theorem layer:
-[`EIS-R1`--`EIS-R15`](../endpoint-image-results.md)
+[`EIS-R1`--`EIS-R25`](../endpoint-image-results.md)
+
+Active compute companion:
+[`IA12-CDIR-01`](../../compute-directions/IA12-CDIR-01.md)
 
 Intake audit:
 [`EIS-D12-return-audit.md`](../EIS-D12-return-audit.md)
@@ -55,6 +61,19 @@ c_*=0.0500444728116696\ldots.
 
 The program must bridge the loss of fixed-$M$ mixing as $M$ grows, or obtain
 a different target-anchored exclusion before the full determinant scale.
+
+### 1.1 Current IA-12 Placement
+
+The governing strategy now places these EIS objects inside one earlier,
+symmetry-preserving inverse problem: retain the complete cyclic rotation orbit
+of a hypothetical full-$D$ zero across modulus scale, critical decoder
+genealogy, and anchored projections before choosing a canonical legal root.
+Target-blind list-two bounds are closed by generalized nonzero critical
+triples, while the legal corridor from ambient Pascal data remains unproved.
+Accordingly, the IA-12 priority ordering supersedes the older local ordering
+below where they conflict: cyclic classification, zero-specific replica
+freshness, and anchored compression are P0; legal containment is guarded and
+terminal.
 
 ## 2. Exact Organizing Objects
 
@@ -110,54 +129,56 @@ transition, but their cardinality is not the primary complexity parameter.
 
 ## 3. Active Program
 
-### A. Growing-Modulus Affine Gap — P0
+### A. Cyclic Multiscale Inverse Data — P0
 
-Quantify the spectral gap in `EIS-R14` as a function of $M$. Determine the
-largest regime $M=M(n)$ for which a pointwise estimate at density $1/M$
-survives with controlled error. Identify the exact mechanism by which the
-bound becomes ineffective before $M=D$.
+Develop the EIS projections of the complete zero-orbit record: full-$D$ and
+divisor fibers, rotation residues, critical types, prefix/suffix matching,
+and actual-state genealogy. The target is a zero-specific inverse
+classification, not another finite absence census.
 
-### B. Rooted Maximum Multiplicity — P0
+### B. Target-Specific Replica Theory — P0
 
-Seek a row-uniform pointwise coefficient bound
+Seek a row-uniform pointwise coefficient bound such as
 
 ```math
 \max_{r\bmod D}N_{\rho,D}^{\mathrm{root}}(r)<n.
 \tag{EIS-D01.5}
 ```
 
-By `EIS-R14`, this forces the rooted zero count to vanish. Global second
-moments are insufficient unless upgraded to a maximum-fiber or inverse
-theorem.
+or classify same-target replicas as genuinely fresh, cyclically reused, or
+rigidly synchronized. By `EIS-R14`, the displayed bound forces the rooted zero
+count to vanish. Global moments and generic nonzero critical triples are
+insufficient without a target-specific inverse upgrade.
 
-### C. Macroscopic Neutrality And Containment — P0
+### C. Anchored Full-$D$ Compression — P0
 
-Strengthen shape capacity from a necessary span/support bound to a legal
-containment or exclusion theorem for row-scale full-$D$ neutral
-configurations. The target is either a neutral move from every hypothetical
-full-$D$ hit or proof that every candidate move is incompatible with the
-legal ideal and OAC skip constraints.
+Retain the one-sign-change target polynomial, positive carry, reverse-run jet,
+moving-core coordinates, and the $c_*$ loss budget. Seek a norm, recurrence,
+selected resolution, or exact complexity collapse whose globalization cost
+is below $c_*n+o(n)$.
 
-### D. Anchored Polynomial Compression — P0
+### D. Growing-Modulus Transition — P1, Diagnostic
 
-Retain the one-sign-change target polynomial and the $c_*$ loss budget. Seek
-a norm, recurrence, or selected resolution whose globalization cost is below
-$c_*n+o(n)$. The affine and shape-capacity theorems are inputs, not substitutes
-for the anchored estimate.
+Quantify the spectral gap in `EIS-R14` as a function of $M$, compare divisor
+occupancy with $N_{u,z}/M$, and isolate the first nonuniform mechanism before
+$M=D$. This is one axis of the inverse record, not an independent proof
+architecture.
 
-### E. Principal Ambient Rectangles — P1
+### E. Legal Cyclic Rectification — P1, Guarded
 
-Use `EIS-R15` to classify contained ambient principal rectangles satisfying
+Use `EIS-R15` and `EIS-R25` only under their exact ambient hypotheses while
+seeking a coordinate-correct map into the canonical legal Frobenius domain.
+For the `EIS-R15` rectangle this includes
 
 ```math
 2^{u-b-2}(2^a-1)(3^b-2^b)=mD
 ```
 
 together with the decoded-rung, higher-skip, and common-prefix restrictions.
-This route does not cover principal filters truncated by an arbitrary legal
-ideal or multi-generator filters.
+Reflection, ambient rectangles, and signed exchange do not by themselves
+produce a legal contained object.
 
-### F. Refinement Confluence Gate — P1
+### F. Refinement Confluence Gate — P1, Optional
 
 On the already enumerated $(u,z)=(13,8)$ component ledger, test whether the
 oriented `EIS-R7.1` rewrite graph connects every equal-mass class and gives a
@@ -165,12 +186,12 @@ unique sink. The outcomes are: unique normal form; generated but
 nonconfluent equivalence; or incomplete generation. No broader refinement
 program proceeds without this gate.
 
-### G. Divisor Occupancy Profile — P1
+### G. Hard-Survivor Atlas — Compute Companion
 
-Study $\operatorname{Hit}_{u,z}(M)$ against $N_{u,z}/M$ across divisors,
-especially the transition $M\asymp N_{u,z}$. This replaces CRT minimal-face
-cardinality as the descriptive modulus-scale statistic and does not by itself
-choose a proof route.
+EIS owns the initial exact, frontier, cyclic-replica, and anchored phases of
+[`IA12-CDIR-01`](../../compute-directions/IA12-CDIR-01.md). Preserve the
+Pareto-hard witnesses and the first exact layer eliminating each candidate;
+do not reduce the program to a scalar score or an empty-zero report.
 
 ## 4. Stopped Or Demoted Work
 
@@ -185,15 +206,17 @@ choose a proof route.
 
 ## 5. Computation Gate
 
-No computation is active. The only presently eligible local computation is
-the existing-data `EIS-R7.1` rewrite-graph sink audit. It requires a separate
-preregistration, streaming output, an operational manifest, and explicit
-classification of disconnected rewrite components versus multiple sinks.
+No computation is active. `IA12-CDIR-01` governs the accepted finer design,
+but every phase requires separate authorization and an EIS preregistration.
+EIS is the initial owner of its Phases 01--04. The existing-data `EIS-R7.1`
+rewrite-graph sink audit remains an eligible optional infrastructure check;
+it is not the primary abstraction-discovery computation.
 
 Any divisor-occupancy probe must preregister the exact divisor regime,
 rooting convention, arithmetic model, comparison to $N_{u,z}/M$, and a
-non-extrapolation boundary. Further meet/join, chain-convexity, or combined
-signature sampling is not eligible.
+non-extrapolation boundary. Further meet/join, chain-convexity, generic
+critical-triple, or combined-signature sampling is not eligible as a
+substitute for the hard-survivor phases.
 
 ## 6. Scope Boundary
 
@@ -203,4 +226,3 @@ small-modulus target geometry and does not imply a full-$D$ target exists.
 `EIS-R15` requires an ambient rectangle contained in the legal ideal and does
 not classify arbitrary principal relative filters. No theorem here excludes
 the distinguished full-$D$ target or a positive cycle.
-
