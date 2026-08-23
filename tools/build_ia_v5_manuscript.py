@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import re
 import shutil
 import subprocess
@@ -12,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE = ROOT / "docs/research/integer-admissibility/manuscript-v5"
 SOURCE = WORKSPACE / "manuscript-review.md"
 BIBLIOGRAPHY = WORKSPACE / "references.bib"
+RELEASE_METADATA = WORKSPACE / "release.json"
 TMP = ROOT / "tmp/pdfs/ia-v5"
 OUTPUT_DIR = ROOT / "output/pdf"
 OUTPUT = OUTPUT_DIR / "ia-v5-review.pdf"
@@ -42,6 +44,23 @@ MAIN_RESULT_PATTERN = re.compile(
     r"([A-Z0-9]+\.[0-9]+)(?: \((.+)\))?\.\*\*\]"
     r"\{#([\w:._-]+)\}(.*)$"
 )
+
+
+def manuscript_release() -> tuple[str, str]:
+    """Return the canonical manuscript version and display date."""
+    metadata = json.loads(RELEASE_METADATA.read_text(encoding="utf-8"))
+    version = metadata.get("version")
+    release_date = metadata.get("date")
+    display_date = metadata.get("date_display")
+    if not isinstance(version, str) or not re.fullmatch(r"\d+\.\d+\.\d+", version):
+        raise ValueError("release.json has an invalid manuscript version")
+    if not isinstance(release_date, str) or not re.fullmatch(
+        r"\d{4}-\d{2}-\d{2}", release_date
+    ):
+        raise ValueError("release.json has an invalid ISO release date")
+    if not isinstance(display_date, str) or not display_date.strip():
+        raise ValueError("release.json has an invalid display date")
+    return version, display_date
 
 
 def slugify(text: str) -> str:
@@ -153,13 +172,15 @@ def production_source(source: str) -> tuple[str, dict[str, str]]:
     if contact_text != contact_address:
         raise ValueError("displayed and linked contact addresses differ")
 
+    version, display_date = manuscript_release()
+
     output = [
         "---",
         f'title: "{title}"',
         "author: |",
         f"  {author}",
         f"  \\href{{mailto:{contact_address}}}{{\\texttt{{{contact_address}}}}}",
-        "date: ''",
+        f"date: 'Version {version} · {display_date}'",
         "---",
         "",
     ]

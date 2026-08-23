@@ -52,6 +52,25 @@ uv run pytest tests/test_probe_<name>.py -v
 
 ## Workflow Rules
 
+**Manuscript release versioning**
+
+- Treat `docs/research/integer-admissibility/manuscript-v5/release.json` as the
+  canonical manuscript version and release date. Keep the manuscript version
+  independent of the Python package version in `pyproject.toml`.
+- Typographic corrections and genuinely minor editorial fixes may retain the
+  current manuscript version. Any substantive change to a theorem or
+  hypothesis, proof structure, claimed scope, mathematical interpretation,
+  abstract, manuscript organization, or content-bearing figure requires a
+  manuscript version bump and a new release date before rebuilding or
+  publishing release artifacts.
+- Use a minor-version bump for a backward-compatible substantive manuscript
+  revision and reserve a major-version bump for a replacement of the paper's
+  central claims or architecture. Use a patch-version bump only when a dated
+  public release needs a corrected but mathematically unchanged replacement.
+- The manuscript build must read this metadata and place the version and date
+  on the PDF title page. Public distribution and repository synchronization
+  are governed by the distribution repository's own instructions.
+
 **Files & outputs**
 
 | Location | Purpose |
@@ -91,6 +110,30 @@ uv run pytest tests/test_probe_<name>.py -v
   When a compact intermediate compute return is useful in addition to the
   required `working_data/` manifest and work-ledger entry, store it under the
   workspace's `compute-returns/` folder. Create either folder as needed.
+
+**Compute directions**
+
+- A program-level research workspace may use a `compute-directions/` folder
+  for sequential cross-workspace computation companions such as
+  `<epoch>-CDIR-NN.md`. Keep one active companion per governing strategy
+  scope and preserve superseded companions as frozen sequence history.
+- A compute direction records the structural question, falsification purpose,
+  exact coordinate types, phase dependencies, controls, witness-preservation
+  requirements, stop conditions, theory routing, and expected owner of each
+  concrete phase. It is finer than a directions file and broader than a
+  probe preregistration.
+- A compute direction is not authorization to run, a preregistration,
+  implementation design, run manifest, compute return, or result. Every
+  concrete run still requires explicit user authorization and a workspace-
+  local preregistration, with outputs and ledger updates governed by the
+  normal probe rules.
+- Put exact panels, sample sizes, seeds, commands, resource ceilings,
+  streaming intervals, schemas, and launch sessions in the concrete
+  preregistration or operational manifest, not in the compute direction.
+- Link the active compute companion from the governing direction and the
+  owning workspace navigation. Route mixed phases through one primary owner
+  and cross-link artifacts rather than duplicating raw output or ledger
+  entries.
 
 **Probe outputs**
 
