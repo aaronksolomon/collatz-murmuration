@@ -1,98 +1,102 @@
 # Research Priorities
 
-Date: 2026-08-19
+Date: 2026-08-24
 
-Status: active mathematical queue under IA Direction 12
+Status: active mathematical queue under IA Direction 13
 
 Repository work is tracked in [`../../TODO.md`](../../TODO.md). Strategy and
 theorem status are governed by:
 
-- [current IA directions pointer](./integer-admissibility/integer-admissibility-directions.md);
-- [IA Direction 12](./integer-admissibility/directions/ia-directions-12.md);
-- [mass/CRT reset](./integer-admissibility/snapshots/ia-mass-crt-reset-2026-08-18.md);
-- [EIS Direction 01](./integer-admissibility/endpoint-image-tractability/directions/eis-directions-01.md);
-- [Endpoint Image Tractability ledger](./integer-admissibility/endpoint-image-tractability/endpoint-image-work.md); and
+- [IA Direction 13](./integer-admissibility/directions/ia-directions-13.md);
+- [boundary-transport reset](./integer-admissibility/snapshots/ia-boundary-transport-2026-08-24.md);
+- [EIS Direction 02](./integer-admissibility/endpoint-image-tractability/directions/eis-directions-02.md);
+- [BHC Direction 02](./integer-admissibility/borel-hall-categorification/directions/bhc-directions-02.md);
+- [IA13-CDIR-04](./integer-admissibility/compute-directions/IA13-CDIR-04.md); and
 - the [theory](./theory-result-index.md) and
   [empirical](./empirical-result-index.md) result indexes.
 
-Frozen State Packet 12.3 is a pre-Direction-11 handoff, not a current strategy
-authority. Computation remains subordinate to a stated structural question
-and cannot select the proof architecture.
+State Packet 13.4 remains a live task-neutral WIP and was not revised by this
+strategy reconciliation. Computation remains subordinate to an exact
+structural question and cannot select the proof architecture.
 
 ## Established Boundary
 
-For positive coprime rows, closure is the distinguished zero fiber of an exact
-map
+For a typed cut $W=UV$ and target $x$, `XRS-R20` reduces exact closure to
 
 ```math
-\chi:\mathcal L_{u,z}\longrightarrow\mathbb Z/D\mathbb Z,
-\qquad
-|\mathcal L_{u,z}|=\frac1{u+z}\binom{u+z}{u}.
+\operatorname{Def}_x(UV)=0
+\iff
+\frac{\operatorname{Def}_x(U)}{2^{|U|}}
+=-
+\frac{\operatorname{Def}_x(V)}{3^{|V|_1}}
+=\operatorname{Disp}_x(U)\in\mathbb Z.
 ```
 
-The legal image is exponentially sparse relative to its target group near the
-critical slope. `EIS-R1`--`EIS-R15` identify the canonical necklace section,
-exact collision components, the injective positive-mass coordinate, primitive
-shape capacity, fixed-modulus target shattering and equidistribution, target
-anchoring, the quantitative loss budget, and the ambient principal-rectangle
-branch. `XRS-R18` closes fixed-ray fixed and sublinear-degree cores. The
-remaining gap begins when the modulus grows with the row and culminates at
-the distinguished full-$D$ target.
+The forward trace has size at most one; the exact backward trace remains
+unclassified. Independently, `EIS-R33` closes signed legal rectification but
+not its positive/incidence layers, while `EIS-R34` removes raw rooted overlap
+after exact cyclic-arc conditioning. `BHC-R8`--`BHC-R10` determine the
+ordinary legal extension/derived closures and carry interior; a viable
+categorical continuation must retain a distinguished filtration and cyclic
+boundary data erased by those closures.
 
-## P0 — Growing-Modulus Affine Return
+## P0 — Backward Trace And Multiseam Coherence
 
-Quantify the fixed-$M$ spectral gap in `EIS-R14` as a function of $M$ and
-determine the largest growing-modulus regime with a useful pointwise
-coefficient estimate. Fixed-$M$ density $1/M$ is proved but not uniform.
+Classify $\operatorname{BackTrace}_h(x)$ losslessly, then determine the exact
+compatibility of $\operatorname{Disp}_j(w;x)$ across two or more cuts and a
+full rerooting cycle. Hulls and untyped seams do not re-enter.
 
-## P0 — Rooted Maximum Multiplicity
+## P0 — Filtered Legal Boundary Lift
 
-Seek $\max_{r\bmod D}N_{\rho,D}^{\mathrm{root}}(r)<n$, or a zero-specific
-version. The rooted zero count is a nonnegative multiple of $n$, so either
-bound excludes the distinguished target. Second moments alone do not suffice.
+Define filtered legal-Pascal objects, morphisms, admissible exact sequences,
+a separately proved boundary source, functorial rerooting, and a relative
+class not factoring through character or the ordinary quotient. Geometry,
+Hall/Hecke amplification, and Langlands language remain gated behind these
+definitions and proofs.
 
-## P0 — Macroscopic Neutrality And Containment
+## P1 — Positive Legal Realization
 
-Upgrade the `EIS-R12` shape-capacity bound to a legal theorem that either
-produces an OAC-compatible neutral move from every hypothetical full-$D$ hit
-or excludes every row-scale candidate on a stated class.
+Advance only through the explicit ladder
 
-## P0 — Anchored Polynomial Compression
+```math
+\text{signed span}
+\to\mathbb Z_{\ge0}\text{ coefficients}
+\to0/1\text{ incidence}
+\to\text{filter closure}
+\to\text{containment and decoding}.
+```
 
-Use the one-sign-change polynomial
-$A_I(Y)=Y^n\sum_{g\in I}Y^g-\sum_{j<z}Y^j$, its zero corridor, and legal
-support to produce a target-specific norm or recurrence below the $c_*$ loss
-budget. Generic unanchored norms do not re-enter.
+Each implication is a separate debt. High-rank terminal containment remains
+a possible final interface, not the primary chart.
 
-## P1 — Principal Rectangles, Refinement, And Occupancy
+## P1 — Boundary-Conditioned Diagnostics
 
-Classify the contained ambient rectangle branch of `EIS-R15`; audit the
-existing exact mass classes for `EIS-R7.1` generation and unique sinks; and
-compare divisor hits to $N_{u,z}/M$ across the growing-modulus transition.
-Minimal-nonface cardinality is no longer a primary route.
+Use stored data first. `IA13-CDIR-04/BD-0` tests exact backward-trace classes;
+`BD-1` tests $\operatorname{SelfRes}_{w,\zeta}(R)$ and
+$\operatorname{PairRes}_{w,\zeta}(R)$ only after the complete cyclic arc
+census is removed. Growing modulus, maximum multiplicity, and higher-row
+questions are eligible only when conditioned on a surviving exact boundary
+type.
 
 ## P0 Synthesis — Distinguished Zero
 
-`IA-12/D7` asks for exclusion of the distinguished mass coset on a stated
-infinite cycle-facing row class. Absence of zero in a finite panel does not
-advance this route.
+`IA-13/D7` asks for a proof that every hypothetical zero violates an exact
+cyclic boundary-return condition on a stated infinite cycle-facing row class.
+Finite zero absence, raw correlation, and interior saturation do not advance
+this debt.
 
 ## Separate Domains
 
-Signed and noncoprime closure remain separate under `IA-12/D7`. Their proved
-results remain available, but positive-coprime endpoint laws may not be
-transferred across sign or sheet boundaries without a new theorem.
+Signed and noncoprime closure remain separate under `IA-13/D8`. No positive-
+coprime boundary theorem transfers across sign or sheet boundaries without an
+explicit interface theorem.
 
 ## Opening Computation Rule
 
-No computation is active. The only immediately eligible EIS computation is
-the existing-data refinement rewrite-graph sink audit, after separate
-authorization and preregistration. A future probe requires an exact statistic,
-conditioning scheme, root/rotation convention, null model, competing
-prediction, and falsification threshold. Further meet/join, chain-convexity,
-or combined shape/residue-signature sampling is closed. Unstratified zero
-searches, least-residue near-zero searches, new descriptive dictionaries, and
-raw correlations remain out of scope.
+No phase is authorized. Each run requires a workspace-local preregistration,
+stored-input identity, exact coordinate and witness schema, controls, stop
+conditions, streaming artifacts, and separate user approval. There is no
+active BHC compute companion.
 
 Earlier priorities are frozen in their sequential directions, snapshots, and
 append-only work ledgers. They are not current routes to reopen.
