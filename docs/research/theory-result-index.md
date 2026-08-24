@@ -4307,6 +4307,45 @@ Source:
   (`XRS-R18a`), collision-span injectivity (`XRS-R18b`), and exact
   fixed-core coverage with moving-core capacity (`XRS-R18c`).
 
+- **Exact temporal-block attainable channels (`XRS-R19`).** — *Proved for
+  contiguous blocks of a fixed positive coprime lower-mechanical bridge.*
+  Absolute cut, endpoint heights, and the exact attainable numerator set form
+  a sufficient composition state:
+
+  ```math
+  \operatorname{AttNum}_{B_1B_2}(h_0,h_2)
+  =\bigcup_{h_1}
+  \left(
+  3^{u(B_2)}\operatorname{AttNum}_{B_1}(h_0,h_1)
+  +2^{n(B_1;h_0,h_1)}\operatorname{AttNum}_{B_2}(h_1,h_2)
+  \right).
+  ```
+
+  The same identity holds for target-centered attainable defect sets. This
+  opens exact dynamic propagation for an audited temporal/Farey cut, but does
+  not identify every two-dimensional Farey seam with such a cut. Named
+  subresults are exact boundary-height composition (`XRS-R19a`) and the
+  sufficient-state/relaxation-witness boundary (`XRS-R19b`).
+
+- **Exact one-seam displacement trace (`XRS-R20`).** — *Proved for binary
+  word cuts and typed contiguous temporal-block channels with integer target
+  state.* If $W=UV$, then zero defect is equivalent to the exact integral
+  displacement identity
+
+  ```math
+  \frac{\operatorname{Def}_x(U)}{2^{|U|}}
+  =-rac{\operatorname{Def}_x(V)}{3^{|V|_1}}
+  =\operatorname{Disp}_x(U)\in\mathbb Z.
+  ```
+
+  Exact channel closure is intersection of the normalized forward and
+  backward displacement traces. The quotient trace is the coarsest one-sided
+  summary preserving zero matching against arbitrary finite partners, and
+  parity reconstruction makes the fixed-length, fixed-weight forward trace
+  empty or singleton. A hypothetical integer zero has the exact cyclic
+  prefix/suffix displacement field of `XRS-R20e`; this is derived from the
+  same orbit states, not a second obstruction.
+
 ### 1.2q Endpoint coverage and synchronization
 
 Source:
@@ -4793,7 +4832,242 @@ Source:
   subresults are the exact rooted diagram (`EIS-R25a`) and pair/triple
   circuits (`EIS-R25b`).
 
-### 1.2r Root-word zero exclusion
+- **Rational carry torsor and cofactor denominator (`EIS-R26`).** — *Proved
+  for every positive-$D$ rooted fixed-weight word.* The rational positive
+  carry splits as
+
+  ```math
+  \operatorname{Car}^{\mathbb Q}_w
+  =\operatorname{NumDD}_w
+  +\frac{\rho(w)}D\operatorname{CarKer}_{n,u},
+  ```
+
+  where the row kernel is coefficient-positive, integral, and monic. Its
+  exact coefficient denominator is
+
+  ```math
+  \operatorname{den}(\operatorname{Car}^{\mathbb Q}_w)
+  =\operatorname{Cof}_D(w)
+  =\frac D{\gcd(D,\rho(w))}.
+  ```
+
+  Thus the zero fiber is exactly the integral positive carry fiber. Named
+  subresults are the positive primitive row kernel (`EIS-R26a`) and exact
+  carry-coset order (`EIS-R26b`).
+
+- **Pair-torsor blindness and jet--core duality (`EIS-R27`).** — *Proved for
+  oriented same-fiber pairs, with the stated nonconstant-difference condition
+  on the degree formula.* Pair carries erase the common affine carry-coset
+  offset. After removing the universal $q\operatorname{CarKer}_{n,u}$ term,
+
+  ```math
+  C_\Delta^\circ
+  =\operatorname{NumDD}_{w^+}-\operatorname{NumDD}_{w^-},
+  \qquad
+  \deg C_\Delta^\circ=n-2-d,
+  ```
+
+  where $d$ is the first differing reverse-jet degree. Pair carries alone
+  cannot identify whether the erased coset is integral; shallow jet depth and
+  centered-core span are one datum, not independent constraints. Named
+  subresults are difference-torsor blindness (`EIS-R27a`) and exact centered
+  degree (`EIS-R27b`).
+
+- **Positive cyclic carry section and arc transport (`EIS-R28`).** — *Proved
+  for every positive-$D$ rooted word; integrality is equivalent to closure.*
+  Positive rational orbit coefficients give an exact path-supported ambient
+  Pascal current, exact rerooting transport, and concatenating cyclic arc
+  carries. Every nonempty arc carry has denominator
+  $\operatorname{Cof}_D(w)$, so a full-$D$ zero is equivalent to integrality
+  at every cyclic scale. The ambient current is not yet a canonical legal
+  Frobenius configuration. Named subresults are the orbit-resolved current
+  (`EIS-R28a`), rerooting class (`EIS-R28b`), and arc carry sheaf
+  (`EIS-R28c`).
+
+- **Exact ternary genealogy and bi-adic pair budget (`EIS-R29`).** — *Proved
+  for same-fiber critical words, with uncapped conclusions under the displayed
+  zero-state ceiling.* The last-one ternary code gives
+
+  ```math
+  \min\{\nu_3(q_{ij}),U\}
+  =\operatorname{tdepth}_U(s_i,s_j),
+  \qquad
+  \min\{\nu_2(q_{ij}),k\}
+  =\operatorname{lcp}(p_i,p_j).
+  ```
+
+  In the zero fiber, the explicit large-row condition removes the caps and
+  forces $a_{ij}+\lambda_3b_{ij}<B_{n,u}$. Triple valuation types include
+  tied, one-sided, aligned, and transverse cases. An explicit family proves
+  that immediate reverse-jet separation can coexist with arbitrarily deep
+  ternary coincidence. Named subresults are capped same-fiber genealogy
+  (`EIS-R29a`), uncapped zero genealogy (`EIS-R29b`), triple types
+  (`EIS-R29c`), and the no-bit-suffix rule (`EIS-R29d`).
+
+- **Signed canonical-Frobenius polynomial obstruction (`EIS-R30`).** —
+  *Proved for the signed integer lattice on canonical positive Frobenius
+  cells.* Vanishing of $\operatorname{RelPoly}_{u,z}(F)$ is exactly integer
+  membership in the image of the restricted legal Pascal map and is decidable
+  by HNF/SNF. It is necessary, not sufficient, for nonnegative, $0/1$,
+  ideal/filter, neutral-containment, or decoded-child realization. Named
+  subresults are rootwise polynomial transport (`EIS-R30a`) and the one-sided
+  hierarchy barrier (`EIS-R30b`).
+
+- **Exact legal Pascal span and free relative quotient (`EIS-R31`).** —
+  *Proved for positive coprime rows with $z>1$.* If
+  $k_{\mathrm{leg}}=2+\lfloor u/z\rfloor$, then
+
+  ```math
+  \operatorname{Span}^{\mathrm{leg}}_{u,z}
+  =X^{k_{\mathrm{leg}}}(X+1)
+  \mathbb Z[X]_{\le n-k_{\mathrm{leg}}-2}.
+  ```
+
+  Hence signed membership is equivalent to vanishing of the first
+  $k_{\mathrm{leg}}$ coefficients together with $F(-1)=0$. The relative
+  quotient is torsion-free of rank $k_{\mathrm{leg}}+1$; positive and
+  one-sided realization remain open.
+
+- **Universal signed obstruction for the raw cyclic carry (`EIS-R32`).** —
+  *Proved for positive coprime rows with $z>1$.* The denominator-cleared
+  positive cyclic carry has a strictly positive constant coefficient, while
+  every signed legal polynomial is divisible by
+  $X^{2+\lfloor u/z\rfloor}$. Its relative legal-polynomial class is
+  therefore nonzero for every rooted word, including every hypothetical
+  full-$D$ zero. Only a separately proved transformed source can remain.
+
+- **Canonical signed legal projection (`EIS-R33`).** — *Proved for positive
+  coprime rows with $z>1$.* Removing the first $k_{\mathrm{leg}}$
+  coefficients and then the unique $X^{k_{\mathrm{leg}}}$ multiple that
+  cancels evaluation at $-1$ gives an integral idempotent projection onto
+  $\operatorname{Span}^{\mathrm{leg}}_{u,z}$. Its complementary free summand
+  is $\mathbb Z[X]_{<k_{\mathrm{leg}}}\oplus\mathbb ZX^{k_{\mathrm{leg}}}$.
+  Positivity, incidence, filter closure, containment, decoding, and
+  rerooting compatibility remain open.
+
+- **Covariant rooted-ball arc kernel (`EIS-R34`).** — *Proved for every
+  rooted word on a positive coprime row.* Covariantly transported rooted hits
+  are evaluations of one multiplicative hit kernel. An arc of length $\ell$
+  containing $v$ ones has exact overlap
+
+  ```math
+  \operatorname{ArcOv}_{\ell,v}(R)
+  =\#\{(x,y)\in[-R,R]^2:3^vx\equiv2^\ell y\pmod D\},
+  ```
+
+  equal to $2\lfloor R/\max(2^\ell,3^v)\rfloor+1$ when
+  $(3^v+2^\ell)R<D$. Target-average pair multiplicity is determined by the
+  complete cyclic arc census. The centered self-incidence and pair residuals
+  have target mean zero; their zero-specific behavior remains open.
+
+### 1.2r Borel–Hall categorification
+
+Source:
+[`borel-hall-results.md`](integer-admissibility/borel-hall-categorification/borel-hall-results.md)
+
+- **Exact affine-Borel categorification of the Pascal presentation
+  (`BHC-R1`).** — *Proved over an algebraically closed field of
+  characteristic zero.* For
+  $B^{\mathrm{aff}}=\mathbb G_a\rtimes\mathbb G_m$, the standard filtered
+  representation induces
+
+  ```math
+  0\to\operatorname{PasRep}_{a,b-1}
+  \to\operatorname{PasRep}_{a,b}
+  \to\operatorname{PasRep}_{a-1,b-1}\to0,
+  ```
+
+  and hence
+  $\mathscr G_u^{\mathrm{Pas}}/\ker\operatorname{Pas}_u
+  \cong K_0(\operatorname{Rep}_{\ge0}(B^{\mathrm{aff}}))$.
+
+- **Integral local-system coefficient firewall (`BHC-R2`).** — *Proved for
+  every binary word.* The branch matrices are not invertible over
+  $\mathbb Z$ but are invertible over $A=\mathbb Z[1/6]$. Since
+  $\gcd(D,6)=1$,
+  $A/DA\cong\mathbb Z/D\mathbb Z$ and localization neither erases the
+  extension obstruction nor enlarges its splitting fiber.
+
+- **Rational-Catalan geometric index crosswalk (`BHC-R3`).** — *Imported
+  proved at the indexing-set level for $u,z>1$.* Legal profiles and Piontkowski
+  Jacobi-factor cells are indexed by the same normalized
+  $\langle u,z\rangle$-semimodules. No closure-order, Hasse-correspondence,
+  endpoint, carry, or rerooting identification is included.
+
+- **Positive categorical carry object (`BHC-R4`).** — *Proved for a rooted
+  full-$D$ zero word.* The object
+  $\operatorname{CarObj}_w=\bigoplus_t
+  \operatorname{PasRep}_{a_t,b_t}^{\oplus c_t^{\mathrm{orb}}}$ has character
+  equal to the integral positive carry polynomial. Rerooting and arc
+  identities remain character-level until a functorial categorical lift is
+  constructed.
+
+- **Affine-Borel quiver model and Pascal interval decomposition (`BHC-R5`).**
+  — *Proved over an algebraically closed field of characteristic zero.* The
+  nonnegative-weight affine-Borel representation category is exactly the
+  finite-support representation category of
+  $0\to1\to2\to\cdots$. Every $\operatorname{PasRep}_{a,b}$ has an explicit
+  binomial-multiplicity decomposition into interval indecomposables, making
+  its isomorphism, direct-summand, $\operatorname{Hom}$, and
+  $\operatorname{Ext}^1$ data finite exact type-$A$ calculations.
+
+- **Exact legal additive closure and Serre-band collapse (`BHC-R6`).** —
+  *Proved for positive coprime rows with $z>1$.* The Karoubi-additive legal
+  closure is the explicit interval family occurring in `BHC-R5`. If
+  $k_{\mathrm{leg}}=2+\lfloor u/z\rfloor$, its Serre closure is the entire
+  category supported on weights $[k_{\mathrm{leg}},n-1]$ and strictly
+  contains the additive closure. Thus the Serre branch loses Catalan legal
+  selectivity; extension and derived/thick closures remain open.
+
+- **Raw carry object outside every legal weight-band lift (`BHC-R7`).** —
+  *Proved for a rooted full-$D$ zero on a positive coprime row with $z>1$.*
+  The carry object has nonzero weight zero, whereas every object in the legal
+  Serre closure is supported on
+  $[2+\lfloor u/z\rfloor,n-1]$. Hence the raw carry belongs to none of the
+  additive, extension-closed, Serre, or derived thick legal closures. This
+  obstruction factors through character and gives no beyond-$K_0$ gain.
+
+- **Exact legal extension closure and Hall wedge (`BHC-R8`).** — *Proved for
+  positive coprime rows with $z>1$.* With
+  $k_{\mathrm{leg}}=2+\lfloor u/z\rfloor$, the extension- and
+  summand-closed legal category consists exactly of the interval objects
+
+  ```math
+  k_{\mathrm{leg}}\le\ell_-\le\ell_+\le n-1,
+  \qquad
+  \ell_-+\ell_+\ge u+k_{\mathrm{leg}}+1,
+  \qquad
+  (\ell_-,\ell_+)\ne(n-1,n-1).
+  ```
+
+  The exceptional row $(u,z)=(3,2)$ leaves only
+  $\operatorname{Int}[3,4]$.
+
+- **Exact thick closure and relative derived quotient (`BHC-R9`).** —
+  *Proved for positive coprime rows with $z>1$.* Off $(u,z)=(3,2)$, the
+  legal thick closure is the full derived category supported on weights
+  $[k_{\mathrm{leg}},n-1]$, and the Verdier quotient is the derived category
+  on weights $[0,k_{\mathrm{leg}}-1]$. In the near-critical corridor
+  $1<u/z<2$, only weights $0,1,2$ remain. The exceptional thick category is
+  generated only by $\operatorname{Int}[3,4]$.
+
+- **Hall-legal interior of the zero-fiber carry (`BHC-R10`).** — *Proved for
+  a rooted full-$D$ zero on a positive coprime row with $z>1$.* Every
+  physical carry block with
+  $k_{\mathrm{leg}}+2\le j\le n-2$ belongs to the exact Hall wedge; the
+  sharper block criterion is
+
+  ```math
+  j\ge k_{\mathrm{leg}},
+  \qquad
+  2j-\operatorname{ones}_{\le j}(w)\ge k_{\mathrm{leg}}+1.
+  ```
+
+  This localizes possible failure of this affine-quiver membership test to a
+  bounded initial boundary and the terminal block; it does not identify the
+  global zero obstruction with boundary gluing.
+
+### 1.2s Root-word zero exclusion
 
 Source:
 [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).

@@ -2,8 +2,8 @@
 
 Opened: 2026-08-19
 
-Status: active theorem, work, and local-direction workspace; RWZ Direction 01
-reconciled under IA Direction 12 on 2026-08-21
+Status: active theorem, work, and retained local-direction workspace; RWZ
+Direction 01 retained under IA Direction 13 on 2026-08-24
 
 This workspace contains the zero-specific cyclic-root projector and the
 actual-orbit backward-block separation program produced by the post-EIS
@@ -21,10 +21,10 @@ legal branch, not the primary symmetry-preserving inverse chart.
   `RWZ-R1`--`RWZ-R30`.
 - [Active RWZ Direction 01](./directions/rwz-directions-01.md) — local
   affine-positive-girth, conditioned-root-language, and repaired-filter
-  program under IA Direction 12.
-- [IA12 compute companion](../compute-directions/IA12-CDIR-01.md) — cyclic
-  multiscale hard-survivor design; RWZ owns only a phase that reaches actual
-  legal containment, and the file authorizes no run.
+  program retained as a terminal branch under IA Direction 13.
+- [IA13 compute companion](../compute-directions/IA13-CDIR-04.md) — active
+  boundary-diagnostic design; it contains no present RWZ phase and authorizes
+  no run.
 - [Formal proof](./root-word-zero-exclusion-proof.md) — numbered derivation and
   explicit imports.
 - [Work ledger](./root-word-zero-exclusion-work.md) — append-only intake,

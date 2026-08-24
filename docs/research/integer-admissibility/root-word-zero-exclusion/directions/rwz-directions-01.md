@@ -2,20 +2,21 @@
 
 Date: 2026-08-19
 
-Last reconciled: 2026-08-21 — terminal placement under the IA-12 cyclic
-multiscale inverse program
+Last reconciled: 2026-08-24 — retained terminal placement under IA Direction
+13
 
-Status: active local direction under IA Direction 12; accepted 2026-08-19;
-not a proof claim and not a new IA epoch
+Status: retained terminal local direction under IA Direction 13; accepted
+2026-08-19; not a proof claim and not a new IA epoch
 
 Governing IA epoch:
-[`IA Direction 12`](../../directions/ia-directions-12.md)
+[`IA Direction 13`](../../directions/ia-directions-13.md)
 
 Verified theorem layer:
 [`RWZ-R1`--`RWZ-R30`](../root-word-zero-exclusion-results.md)
 
 Active compute companion:
-[`IA12-CDIR-01`](../../compute-directions/IA12-CDIR-01.md)
+none; any new terminal test must enter through
+[`IA13-CDIR-04`](../../compute-directions/IA13-CDIR-04.md)
 
 Intake and correction boundary:
 [`RWZ return audit`](../RWZ-return-audit.md)
@@ -367,11 +368,12 @@ the $c_*$ loss budget.
 
 The 2026-08-19 adaptive fast-fail program is completed historical scope. No
 new computation is active. The accepted cross-workspace design is
-[`IA12-CDIR-01`](../../compute-directions/IA12-CDIR-01.md), but each phase
+[`IA12-CDIR-02`](../../compute-directions/IA12-CDIR-02.md), but each phase
 still requires separate authorization, preregistration, and the normal
 streaming, checkpoint, manifest, and detached-run controls. RWZ owns its
 Phase 05 only when the population already satisfies actual legal-containment
-hypotheses; earlier atlas phases remain EIS-owned.
+hypotheses; the Farey phase is XRS-owned and earlier prelegal phases remain
+EIS-owned.
 
 A conditioned-language computation becomes eligible only after:
 
@@ -398,7 +400,6 @@ only if at least one of the following occurs:
 4. a validated collision-to-containment theorem makes RWZ the common source
    of direct exclusion and MCC descent.
 
-Until then, IA Direction 12 remains the governing full-$D$ target epoch, EIS
-Direction 01 owns the initial cyclic multiscale inverse atlas, and RWZ
-Direction 01 supplies the zero-specific projector and guarded terminal legal
-branch.
+IA Direction 13 is now the governing full-$D$ target epoch. EIS Direction 02
+owns the covariant-boundary and positive-lift interfaces, while RWZ Direction
+01 remains the zero-specific projector and guarded terminal legal branch.
