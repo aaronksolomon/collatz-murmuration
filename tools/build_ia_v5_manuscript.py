@@ -328,6 +328,9 @@ def production_source(source: str) -> tuple[str, dict[str, str]]:
 
     production = "\n".join(output).rstrip() + "\n"
     production = replace_result_references(production, labels)
+    production = production.replace(
+        "<!-- figure-placement-barrier -->", r"\FloatBarrier"
+    )
     return production, labels
 
 
