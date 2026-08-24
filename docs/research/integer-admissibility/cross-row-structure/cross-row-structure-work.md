@@ -485,3 +485,167 @@ has $\log_2|D_i|\sim n_i$.
 No new global symbol was needed beyond the endpoint audit's typed descriptive
 operators. No existing XRS result was weakened, no state packet was edited,
 and no computation was launched.
+
+## Entry 7: Temporal-Block Attainable Channels Promoted
+
+**Status: completed 2026-08-23; promoted `XRS-R19`; no computation.**
+
+The primary theory-return record is the endpoint workspace's
+[`hard-edge return audit`](../IA-SP13.3-hard-edge-audit.md), and the verbatim
+return is preserved in the root IA snapshots folder.
+
+For an absolute contiguous temporal block $B=[s,t)$, retain its two endpoint
+heights and exact attainable numerator set. If $B=B_1B_2$, affine
+concatenation and local bridge legality give
+
+```math
+\operatorname{AttNum}_B(h_0,h_2)
+=\bigcup_{h_1}
+\left(
+3^{u(B_2)}\operatorname{AttNum}_{B_1}(h_0,h_1)
++2^{n(B_1;h_0,h_1)}\operatorname{AttNum}_{B_2}(h_1,h_2)
+\right).
+```
+
+The target-centered attainable defect sets obey the identical composition.
+Thus absolute cut, endpoint heights, and the exact attainable set form a
+sufficient temporal dynamic state. Interval or cone relaxation must retain
+the first intermediate-height channel that introduces a false zero.
+
+This theorem types the `XRS-R13` prefix/suffix cut and any later Farey
+decomposition proved to be a concatenation of such blocks. It does not show
+that a genuinely two-dimensional seam is temporal or that no further seam
+coordinate is needed. `IA12-CDIR-02` Phase 03 is open only at that audited
+scope. No phase is preregistered or authorized.
+
+## Entry 8: Temporal Attainable-Defect Relaxation Audit Completed
+
+**Status: completed 2026-08-24; exact finite probe outcome; supporting
+evidence only.**
+
+The preregistered
+[`XRS Attainable-Defect 01`](./preregistrations/2026-08-24-XRS-attdef-01.md)
+probe ran detached as `xrs_attdef_01` on all $9$ normalized legal profiles of
+the two smallest typed determinant-one temporal Farey children. All $20$
+channel records passed direct polynomial evaluation and `XRS-R19`
+composition. There was no exact zero among the $9$ positive target states.
+
+Every target acquired a false real-hull zero. At $(n,u,x,h)=(8,5,20,0)$ an
+integer-box false zero also survived the retained seam height:
+
+```math
+9(240)+16(-135)=0,
+```
+
+but the exact left channel contains defects $239$ and $243$, not $240$; the
+nearest exact pair has combined defect $-9$. No target was introduced only by
+collapsing seam heights. Exact counts and certificates are in the
+[`factual return`](./compute-returns/2026-08-24-XRS-attdef-01.md); the durable
+manifest is `working_data/cross-row-structure/XRS-attdef-01-summary.md`.
+
+The preregistered insufficiency stop is met: neither the real hull nor the
+height-preserving integer box retains exact attainability. No larger child or
+non-temporal seam was entered, and no empirical/theoretical-result promotion,
+strategy revision, state-packet edit, or cycle-exclusion claim follows.
+
+## Entry 9: Arithmetic-Progression-Hull Extension Completed
+
+**Status: completed 2026-08-24; exact finite probe outcome; supporting
+evidence only.**
+
+The preregistered
+[`XRS Arithmetic-Progression Hull 01`](./preregistrations/2026-08-24-XRS-aphull-01.md)
+extension retained, for each exact defect set $S$, the smallest bounded
+one-coset hull $\operatorname{APH}(S)$. The two original Farey seams passed:
+none of their $9$ target states acquired a false $\operatorname{APH}$ zero,
+while all prior real-hull and integer-box controls reproduced exactly.
+
+The conditional temporal panel then completed all cuts of $(5,3)$, $(7,4)$,
+and $(8,5)$: $9$ cuts, $14$ normalized profiles, and $37$ target/cut records.
+At the earlier cut $(n,u,c,h)=(8,5,1,0)$, two false zeros occur:
+
+```math
+81(20)+2(-810)=0 \quad (x=19),
+\qquad
+81(24)+2(-972)=0 \quad (x=23),
+```
+
+but the required suffix defects are absent from the exact channels. The
+nearest exact combined defects are respectively $4$ and $-12$. The run
+therefore stopped after completing the remaining $(8,5)$ cuts and did not
+enter the larger preregistered rows. Exact sets, counts, controls, execution
+provenance, and hashes are in the
+[`factual return`](./compute-returns/2026-08-24-XRS-aphull-01.md); the canonical
+detached manifest is
+`working_data/cross-row-structure/XRS-aphull-02-summary.md`.
+
+This finite failure shows only that a bounded single-congruence hull is not
+an exact sufficient temporal compression state on the audited panel. No
+empirical/theoretical-result promotion, strategy reconciliation, state-packet
+edit, non-temporal seam claim, or cycle-exclusion claim follows.
+
+## Entry 10: Exact Seam-Displacement Trace Promoted
+
+**Status: completed 2026-08-24 theory-return integration; `XRS-R20`
+promoted; no computation authorized.**
+
+The return preserved and audited at
+[`IA-post-returns-theory-audit.md`](../IA-post-returns-theory-audit.md)
+explains both prior relaxation failures by the exact coprime seam
+factorization. For $W=UV$ and integer target $x$,
+
+```math
+\operatorname{Def}_x(UV)=0
+\iff
+\frac{\operatorname{Def}_x(U)}{2^{|U|}}
+=-
+\frac{\operatorname{Def}_x(V)}{3^{|V|_1}}
+=\operatorname{Disp}_x(U)\in\mathbb Z.
+```
+
+Thus a typed height channel closes exactly when its normalized forward and
+backward displacement traces intersect. This quotient trace is the coarsest
+one-sided state preserving zero matching against every finite partner set.
+For fixed left length and weight, parity reconstruction makes the forward
+trace empty or singleton. The remaining multiplicity is therefore entirely
+in the exact backward ternary trace and legal height compatibility.
+
+The earlier integer-box witness is a left-divisibility hallucination:
+$240=16\cdot15$ is absent from the exact left set $\{239,243\}$. The two
+AP-hull witnesses are backward-trace hallucinations: the required defects
+$-810=-81\cdot10$ and $-972=-81\cdot12$ are absent from their exact suffix
+channels.
+
+The next computational action is now precisely typable but was not launched:
+reuse the existing small temporal panels, replace all hull propagation by the
+records
+
+```math
+(h,\operatorname{FwdTrace}_h(x),\operatorname{BackTrace}_h(x)),
+```
+
+and test proposed bounded-coset descriptions only on the backward trace. A
+single false backward displacement closes the proposed compression. General
+multiseam or genuinely two-dimensional Farey compression remains a separate
+theory debt.
+
+No XRS direction, IA Direction 12, compute companion, or State Packet 13.4
+was reconciled in this entry.
+
+## Entry 11: Exact Backward Trace Routed Into IA Direction 13
+
+**Status: completed 2026-08-24 strategy reconciliation; no computation
+authorized.**
+
+[`IA Direction 13`](../directions/ia-directions-13.md) makes the exact
+backward ternary trace and multiseam cyclic coherence the primary XRS-facing
+debts. The active compute design is
+[`IA13-CDIR-04`](../compute-directions/IA13-CDIR-04.md). Its first phase
+reuses the stored temporal panels and tests only explicitly preregistered
+lossless classes for $\operatorname{BackTrace}_h(x)$; the first missing or
+extra displacement falsifies a class and must be retained.
+
+No hull is restored, no genuinely two-dimensional Farey seam is inferred,
+and no scaling run is opened. A cross-interface comparison with EIS is gated
+on nontrivial outcomes from both stored-data phases and a separately proved
+lossless common map. State Packet 13.4 was not edited.

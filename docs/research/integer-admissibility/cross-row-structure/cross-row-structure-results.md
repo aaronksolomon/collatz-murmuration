@@ -1,6 +1,6 @@
 # Cross-Row Structure Results
 
-Date: 2026-08-17
+Date: 2026-08-24
 
 Status: active standalone arithmetic, legal-core transport, and coupled Farey
 defect results layer; no positive-cycle exclusion claimed
@@ -17,7 +17,9 @@ notation repairs are in the
 [`Group C legal-core audit`](./XRS-core-transport-audit.md), and
 [`Group D Farey-defect audit`](./XRS-farey-defect-audit.md). The fixed-ray
 claim and notation audit is
-[`IA11-return-audit.md`](../endpoint-image-tractability/IA11-return-audit.md).
+[`IA11-return-audit.md`](../endpoint-image-tractability/IA11-return-audit.md),
+and the one-seam trace audit is
+[`IA-post-returns-theory-audit.md`](../IA-post-returns-theory-audit.md).
 
 ## Common Result Context
 
@@ -1895,6 +1897,385 @@ sublinear-degree moving cores on that ray. It does not control row-scale
 moving cores, arbitrary nonlinear row families, or the synchronization of
 all prime-power factors of one determinant.
 
+## XRS-R19. Exact Temporal-Block Attainable Channels
+
+**Status: Proved for contiguous blocks of a fixed positive coprime
+lower-mechanical bridge. Application to a proposed Farey decomposition
+requires an exact identification with such temporal blocks.**
+
+On the row (XRS-C.1), let
+
+```math
+a_j:=left\lfloor\frac{(j+1)z}{u}\right\rfloor
+-\left\lfloor\frac{jz}{u}\right\rfloor
+\qquad(0\le j<u)
+\tag{XRS-R19.1}
+```
+
+be the lower-mechanical increments. A legal bridge segment on an absolute
+temporal block $B=[s,t)$ has integer heights $(L_j)_{s\le j\le t}$ and gaps
+
+```math
+g_j:=a_j+L_j-L_{j+1}\ge0.
+\tag{XRS-R19.2}
+```
+
+Put
+
+```math
+m_B:=t-s,
+\qquad
+A_B:=\sum_{j=s}^{t-1}a_j,
+\qquad
+h_-:=L_s,
+\qquad
+h_+:=L_t,
+```
+
+and define its physical block word by
+
+```math
+W_B(L):=\prod_{j=s}^{t-1}(1,0^{g_j}).
+\tag{XRS-R19.3}
+```
+
+Then
+
+```math
+\boxed{
+u(B):=u_B=m_B,
+\qquad
+z(B;h_-,h_+):=z_B=A_B+h_--h_+,
+\qquad
+n(B;h_-,h_+):=n_B=m_B+A_B+h_--h_+.}
+\tag{XRS-R19.4}
+```
+
+For fixed endpoints define the exact attainable numerator channel
+
+```math
+\operatorname{AttNum}_B(h_-,h_+)
+:=
+\{\rho(W_B(L)):
+L\text{ is a legal segment on }B
+\text{ with endpoints }h_-,h_+\}.
+\tag{XRS-R19.5}
+```
+
+### XRS-R19a. Exact Boundary-Height Composition
+
+If $B=B_1B_2$ is split at an absolute cut and $h_1$ is the intermediate
+height, then
+
+```math
+\boxed{
+\operatorname{AttNum}_B(h_0,h_2)
+=
+\bigcup_{h_1}
+\left(
+3^{u(B_2)}\operatorname{AttNum}_{B_1}(h_0,h_1)
++2^{n(B_1;h_0,h_1)}
+\operatorname{AttNum}_{B_2}(h_1,h_2)
+\right).}
+\tag{XRS-R19a.1}
+```
+
+For $x\in\mathbb Q$ put
+
+```math
+\operatorname{AttDef}_B(h_-,h_+;x)
+:=
+\{r-x(2^{n_B}-3^{u_B}):
+r\in\operatorname{AttNum}_B(h_-,h_+)\}.
+\tag{XRS-R19a.2}
+```
+
+Then
+
+```math
+\boxed{
+\operatorname{AttDef}_B(h_0,h_2;x)
+=
+\bigcup_{h_1}
+\left(
+3^{u(B_2)}\operatorname{AttDef}_{B_1}(h_0,h_1;x)
++2^{n(B_1;h_0,h_1)}
+\operatorname{AttDef}_{B_2}(h_1,h_2;x)
+\right).}
+\tag{XRS-R19a.3}
+```
+
+**Proof.** Summing (XRS-R19.2) proves (XRS-R19.4). Every segment on $B$
+has one intermediate height and restricts to legal segments on $B_1,B_2$;
+conversely two such segments with the same intermediate height concatenate
+legally. The established affine word law
+
+```math
+\rho(UV)=3^{u(V)}\rho(U)+2^{n(U)}\rho(V)
+```
+
+therefore proves (XRS-R19a.1). The block determinant obeys the same
+composition law,
+
+```math
+2^{n(UV)}-3^{u(UV)}
+=3^{u(V)}(2^{n(U)}-3^{u(U)})
++2^{n(U)}(2^{n(V)}-3^{u(V)}),
+```
+
+which proves (XRS-R19a.3). $\square$
+
+### XRS-R19b. Sufficient State And Relaxation Witness
+
+The record
+
+```math
+\boxed{
+(\text{absolute cut},h_-,h_+,
+\operatorname{AttNum}_B)
+\quad\text{or}\quad
+(\text{absolute cut},h_-,h_+,
+\operatorname{AttDef}_B)}
+\tag{XRS-R19b.1}
+```
+
+is sufficient for exact temporal-block composition. An interval, cone, or
+convex-hull relaxation may be applied only after the union over the typed
+intermediate heights has been preserved. A false relaxed zero has an exact
+first-interface witness
+
+```math
+(B_1,B_2,h_0,h_1,h_2,d_1,d_2),
+\tag{XRS-R19b.2}
+```
+
+for which the relaxed channel contains zero while no exact attainable pair
+satisfies
+
+```math
+3^{u(B_2)}d_1+2^{n(B_1;h_0,h_1)}d_2=0.
+```
+
+**Scope note.** The theorem supplies an exact sufficient state for temporal
+concatenation and for the prefix/suffix cut in `XRS-R13`. It does not prove
+that every continued-fraction or two-dimensional Farey seam decomposes into
+these blocks. Any additional seam coordinate required by such a decomposition
+must be retained before a computation is typed.
+
+## XRS-R20. Exact One-Seam Displacement Trace
+
+**Status: Proved for binary word cuts and, under `XRS-R19`, for typed
+contiguous temporal-block channels with integer target state.**
+
+For a binary word $W$, let $|W|$ and $|W|_1$ denote its length and weight,
+and define
+
+```math
+T_W(x):=\frac{3^{|W|_1}x+\rho(W)}{2^{|W|}},
+\qquad
+\operatorname{Def}_x(W)
+:=\rho(W)-x(2^{|W|}-3^{|W|_1}).
+\tag{XRS-R20.1}
+```
+
+### XRS-R20a. Integral Seam Factorization
+
+For $W=UV$, put $n_{\mathrm L}:=|U|$ and $u_{\mathrm R}:=|V|_1$.
+Then
+
+```math
+\boxed{
+\operatorname{Def}_x(UV)
+=3^{u_{\mathrm R}}\operatorname{Def}_x(U)
++2^{n_{\mathrm L}}\operatorname{Def}_x(V).}
+\tag{XRS-R20a.1}
+```
+
+If $x\in\mathbb Z$, then
+
+```math
+\boxed{
+\operatorname{Def}_x(UV)=0
+\iff
+\frac{\operatorname{Def}_x(U)}{2^{n_{\mathrm L}}}
+=-
+\frac{\operatorname{Def}_x(V)}{3^{u_{\mathrm R}}}
+\in\mathbb Z.}
+\tag{XRS-R20a.2}
+```
+
+Define the state displacement
+
+```math
+\operatorname{Disp}_x(U):=T_U(x)-x.
+```
+
+On the zero fiber in (XRS-R20a.2), its common value and return law are
+
+```math
+\operatorname{Disp}_x(U)
+=\frac{\operatorname{Def}_x(U)}{2^{n_{\mathrm L}}},
+\qquad
+T_V(x+\operatorname{Disp}_x(U))=x.
+\tag{XRS-R20a.3}
+```
+
+**Proof.** Apply the affine numerator concatenation law to $UV$ and use
+the identical decomposition of $2^{|UV|}-3^{|UV|_1}$ to obtain
+(XRS-R20a.1). Since $\gcd(3^{u_{\mathrm R}},2^{n_{\mathrm L}})=1$, a zero
+sum forces $2^{n_{\mathrm L}}\mid\operatorname{Def}_x(U)$ and
+$3^{u_{\mathrm R}}\mid\operatorname{Def}_x(V)$, giving (XRS-R20a.2). Equation
+(XRS-R20.1) gives
+$\operatorname{Def}_x(U)=2^{n_{\mathrm L}}(T_U(x)-x)$; substitution proves
+(XRS-R20a.3). $\square$
+
+### XRS-R20b. Exact Temporal-Channel Matching
+
+Let the typed block of `XRS-R19` split as $B=B_{\mathrm L}B_{\mathrm R}$
+through intermediate height $h$, and put
+
+```math
+n_{\mathrm L}:=n(B_{\mathrm L};h_0,h),
+\qquad
+u_{\mathrm R}:=u(B_{\mathrm R}).
+```
+
+For fixed outer endpoint heights $h_0,h_2$ and $x\in\mathbb Z$, define
+
+```math
+\begin{aligned}
+\operatorname{FwdTrace}_h(x)
+&:=\left\{
+\frac d{2^{n_{\mathrm L}}}:
+d\in\operatorname{AttDef}_{B_{\mathrm L}}(h_0,h;x),\quad
+2^{n_{\mathrm L}}\mid d
+\right\},\\
+\operatorname{BackTrace}_h(x)
+&:=\left\{
+-\frac e{3^{u_{\mathrm R}}}:
+e\in\operatorname{AttDef}_{B_{\mathrm R}}(h,h_2;x),\quad
+3^{u_{\mathrm R}}\mid e
+\right\}.
+\end{aligned}
+\tag{XRS-R20b.1}
+```
+
+Then
+
+```math
+\boxed{
+0\in\operatorname{AttDef}_B(h_0,h_2;x)
+\text{ through channel }h
+\iff
+\operatorname{FwdTrace}_h(x)
+\cap\operatorname{BackTrace}_h(x)\ne\varnothing.}
+\tag{XRS-R20b.2}
+```
+
+**Proof.** Apply (XRS-R20a.2) to every attainable left/right word pair in
+the fixed height channel. $\square$
+
+### XRS-R20c. Coarsest Exact One-Sided Summary
+
+Let $c_{\mathrm L},c_{\mathrm R}\in\mathbb Z_{>0}$ be coprime and, for
+finite $S\subset\mathbb Z$,
+put
+
+```math
+\operatorname{DivTrace}_{c_{\mathrm R}}(S)
+:=\{s/c_{\mathrm R}:s\in S,\ c_{\mathrm R}\mid s\}.
+```
+
+Here $c_{\mathrm L}S+c_{\mathrm R}T
+:=\{c_{\mathrm L}s+c_{\mathrm R}t:s\in S,t\in T\}$.
+
+For finite $S,S'\subset\mathbb Z$,
+
+```math
+\boxed{
+\left[
+0\in c_{\mathrm L}S+c_{\mathrm R}T
+\iff0\in c_{\mathrm L}S'+c_{\mathrm R}T
+\quad\forall\text{ finite }T\subset\mathbb Z
+\right]
+\iff
+\operatorname{DivTrace}_{c_{\mathrm R}}(S)
+=\operatorname{DivTrace}_{c_{\mathrm R}}(S').}
+\tag{XRS-R20c.1}
+```
+
+**Proof.** If $c_{\mathrm L}s+c_{\mathrm R}t=0$, coprimality gives
+$c_{\mathrm R}\mid s$, and the matching partner is
+$t=-c_{\mathrm L}(s/c_{\mathrm R})$. Thus the zero-matching behavior depends
+only on $\operatorname{DivTrace}_{c_{\mathrm R}}(S)$. Conversely,
+if the traces differ, choose any element of their symmetric difference; the
+singleton containing its negative $c_{\mathrm L}$ multiple distinguishes
+them. $\square$
+
+### XRS-R20d. Dyadic Trace Is Empty Or Singleton
+
+For fixed $m,u_\ast\in\mathbb Z_{\ge0}$ with $u_\ast\le m$, the map
+
+```math
+\boxed{
+\{U\in\{0,1\}^m:|U|_1=u_\ast\}
+\longrightarrow\mathbb Z/2^m\mathbb Z,
+\qquad
+U\longmapsto\rho(U)\bmod2^m
+\quad\text{is injective}.}
+\tag{XRS-R20d.1}
+```
+
+Hence, in every fixed-length, fixed-weight channel of `XRS-R20b`,
+
+```math
+\boxed{|\operatorname{FwdTrace}_h(x)|\le1.}
+\tag{XRS-R20d.2}
+```
+
+**Proof.** If the remaining weight is zero, all remaining bits are zero.
+Otherwise, modulo $2$, $\rho(U)$ determines the first bit because its
+contribution, when present, is the odd number $3^{u_\ast-1}$. Subtract that term
+when the bit is one, divide by $2$, update the remaining weight, and iterate.
+This reconstructs $U$ from $\rho(U)\bmod2^m$. For fixed $x$, divisibility in
+(XRS-R20b.1) fixes $\rho(U)\bmod2^m$, so at most one left word and one
+displacement survive. $\square$
+
+### XRS-R20e. Cyclic Prefix/Suffix Displacement Field
+
+Suppose $D\mid\rho(w)$ and the resulting orbit is integral. Set
+$x:=\rho(w)/D$, let $P_j$ be the length-$j$ prefix, let $S_j$ be its
+complementary suffix, and define
+
+```math
+\operatorname{Disp}_j(w;x):=T_{P_j}(x)-x.
+\tag{XRS-R20e.1}
+```
+
+Then $\operatorname{Disp}_j(w;x)\in\mathbb Z$,
+$\operatorname{Disp}_0(w;x)=\operatorname{Disp}_n(w;x)=0$, and
+
+```math
+\boxed{
+\operatorname{Def}_x(P_j)
+=2^j\operatorname{Disp}_j(w;x),
+\qquad
+\operatorname{Def}_x(S_j)
+=-3^{u-|P_j|_1}\operatorname{Disp}_j(w;x).}
+\tag{XRS-R20e.2}
+```
+
+**Proof.** The first identity is (XRS-R20a.3). Apply
+(XRS-R20a.2) to $w=P_jS_j$ and use
+$\operatorname{Def}_x(w)=0$ for the second. Integrality and the endpoint
+values follow from the integral cyclic orbit. $\square$
+
+**Discussion.** The field in (XRS-R20e.2) is a common exact interface for
+prefix divisibility and suffix return, but it is derived from the same orbit
+states and is not an independent obstruction. The theorem does not bound the
+backward trace, compress multiple seams, or identify a general Farey seam
+with a temporal cut.
+
 
 ## Consequences And Exact Open Boundary
 
@@ -1921,7 +2302,10 @@ Knight rank, its determinant-one gap vector is the existing dense repayment,
 and closure selects a positive odd seam defect satisfying a two-parent
 Smith-normal-form system. On the first surviving record row, this defect is
 the same least positive integer in the two coprime parent moduli; the
-reconstruction remains exactly equivalent to child closure.
+reconstruction remains exactly equivalent to child closure. Contiguous
+temporal blocks additionally admit the exact boundary-height attainable
+channels of `XRS-R19`; this is a sufficient dynamic state, not a proof that
+all Farey seam geometries are one-dimensional temporal cuts.
 
 This file does **not** prove:
 
@@ -1931,8 +2315,10 @@ This file does **not** prove:
 3. a closure-driven uniform bound on Farey seam height or state contraction;
 4. a primitive-divisor, order-growth, or recurrence-gcd mechanism for the
    eventual cofactor failure;
-5. that one cycle transports to any second cycle; or
-6. positive-cycle exclusion.
+5. an exact compressed structure theorem for the backward traces of
+   `XRS-R20b`;
+6. that one cycle transports to any second cycle; or
+7. positive-cycle exclusion.
 
 ## Source Map
 
@@ -1957,5 +2343,7 @@ This file does **not** prove:
 | XRS-R16 | `FR-10`--`FR-11`; `CCA-R9`--`CCA-R11`, high-precision parent-error evaluation with conservative outward rounding, the exact seam completion identity, and the maximal legal bridge |
 | XRS-R17 | `FR-12`; XRS-R13--XRS-R16 and the standard fixed-word endpoint criterion; overlap boundary with `APS-R23` |
 | XRS-R18 | 2026-08-17 Direction-11 theory return; fixed-ray Knight evaluation, rational-root span bound, and flat-core coverage identity |
+| XRS-R19 | 2026-08-23 hard-edge return; local bridge legality, affine numerator concatenation, and exact boundary-height channel composition |
+| XRS-R20 | 2026-08-24 post-returns theory synthesis; affine defect concatenation, coprime seam divisibility, parity reconstruction, and `XRS-R19` |
 
-No external literature is newly imported by XRS-R1--XRS-R18.
+No external literature is newly imported by XRS-R1--XRS-R19.
