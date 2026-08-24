@@ -23,15 +23,21 @@ return. Packet 13.1 attempted to restore omitted Frobenius typing and import
 `RWZ-R29` and `EIS-R16`, but is withdrawn: it paired the reflected cell
 $au-bz$ with the unreflected positive-mass weight, invalidating its
 `RWZ-R29e` consequences. Neither Packet 13 nor Packet 13.1 is current.
-Packet 13.2 is the coordinate-correct predecessor to the current handoff.
-Packet 13.3 is the current audited WIP handoff draft. It imports
-`EIS-R17`--`EIS-R25` and `RWZ-R30`, records the cyclic critical-replica and
-bi-adic synchronization layer, raises the supplied displayed-row containment
-floor to $k\ge23$, and leaves cyclic inverse classification, legal
-rectification, high-rank containment, and the endpoint zero fiber open. Its
-audit record is
-[`ia-state-provenance-13.3.md`](./ia-state-provenance-13.3.md). It is not yet
-frozen or submitted.
+Packet 13.2 is the coordinate-correct predecessor in the current packet line.
+Packet 13.3 is the frozen audited promotion of the comparative v2
+mathematical body supplied for the 2026-08-22 unification and direction-
+discernment return. Packet 13.4 is the current live working minor successor;
+it is not frozen, promoted for use, or used in an external handoff. It
+restores the inherited `RE-R2` triangular-monodromy splitting theorem and now
+imports the audited `EIS-R26`--`EIS-R30` rational carry-torsor, cyclic carry-
+section, exact ternary-genealogy, and signed-rectification layer together with
+the temporal-channel result `XRS-R19`. The Packet-13.3/13.4 line also retains
+`RWZ-R30`, raises the supplied displayed-row containment floor to $k\ge23$,
+and leaves cyclic inverse classification, positive one-sided rectification,
+high-rank containment, and the endpoint zero fiber open. Its mutable audit
+record is
+[`ia-state-provenance-13.4.md`](./ia-state-provenance-13.4.md). Packet 13.3
+remains immutable at its recorded theory-round identity.
 The packet line compresses
 the exact theorem state
 through `SZA-R22` and `SSR-R5`, retains the reviewed `SZA-E1` and `SSR-E1`
@@ -210,8 +216,11 @@ a compact task prompt without editing the reusable packet body.
 
 | File | Role |
 |---|---|
-| [`ia-state-packet-13.3.md`](./ia-state-packet-13.3.md) | Current task-neutral WIP handoff draft importing the cyclic-multiscale endpoint layer through `EIS-R25` and the coordinate-correct mechanical rank-amplification theorem through `RWZ-R30`. |
-| [`ia-state-provenance-13.3.md`](./ia-state-provenance-13.3.md) | Packet 13.3 source identities, theorem delta, scope reconciliation, and validation record. |
+| [`ia-state-packet-13.4.md`](./ia-state-packet-13.4.md) | Current live WIP task-neutral successor; not yet frozen or promoted for use. |
+| [`ia-state-provenance-13.4.md`](./ia-state-provenance-13.4.md) | Mutable Packet-13.4 delta, lifecycle, sources, strategy boundary, and working validation record. |
+| [`ia-state-packet-13.3.md`](./ia-state-packet-13.3.md) | Frozen task-neutral mathematical baseline used for the 2026-08-22 unification theory return. |
+| [`ia-state-provenance-13.3.md`](./ia-state-provenance-13.3.md) | Frozen Packet 13.3 identity, paired theory-round artifacts, and successor boundary. |
+| [`ia-state-packet-13.3-v2.md`](./ia-state-packet-13.3-v2.md) | Comparative construction source carrying post-return repairs incorporated into the live Packet 13.4 WIP; not a separate handoff. |
 | [`ia-state-packet-13.2.md`](./ia-state-packet-13.2.md) | Coordinate-correct predecessor retaining the pre-`RWZ-R30` $k\ge4$ boundary. |
 | [`ia-state-provenance-13.2.md`](./ia-state-provenance-13.2.md) | Packet 13.2 corrective construction and validation record. |
 | [`ia-state-packet-13.md`](./ia-state-packet-13.md) | Construction draft of the selective major successor to Packet 12.3; not yet frozen or current. |
