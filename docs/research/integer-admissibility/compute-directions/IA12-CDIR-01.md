@@ -2,8 +2,9 @@
 
 Date: 2026-08-21
 
-Status: active compute-program companion under IA Direction 12; accepted
-scope and decision architecture; no probe or process authorized by this file
+Status: frozen completed compute-program epoch under IA Direction 12; Phases
+01--04 completed, Phases 05--06 unrun; superseded by `IA12-CDIR-02`; no probe
+or process authorized by this file
 
 Governing strategy:
 [`IA Direction 12`](../directions/ia-directions-12.md)
@@ -356,3 +357,9 @@ The small $(13,8)$ refinement sink audit remains a separate optional
 infrastructure check. More raw gap estimates, empty-zero panels, generic
 critical triples, or unconditioned collision moments do not substitute for
 the completed Phases 01--04 or the missing legal-construction interface.
+
+This compute epoch is frozen at that gate. The successor
+[`IA12-CDIR-02`](./IA12-CDIR-02.md) does not resume Phase 05 by assumption;
+it separates the newly proposed information-spectrum, joint-valuation,
+Farey-renormalization, and relative-rectification questions behind their own
+typing and theory gates.

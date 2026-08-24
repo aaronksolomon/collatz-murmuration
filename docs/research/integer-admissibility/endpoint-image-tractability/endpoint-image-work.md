@@ -1056,3 +1056,631 @@ target-anchored ideal polynomial are therefore typed null, and the rooted
 primitive core is not a legal moving core. This round has no theorem or
 empirical-result status. No Phase 05 run, strategy reconciliation, debt
 change, state-packet revision, or new IA epoch is authorized.
+
+---
+
+## Entry 27 — Packet-13.3 Unification Return Audited
+
+**Date:** 2026-08-22
+**Status:** completed theory-return and in-epoch strategy audit; Packet 13.3
+scope repairs and Direction-12 clarification accepted; no theorem or compute
+run promoted
+
+The user's submitted high-level prompt is retained at
+[`2026-08-22-IA-SP13.3-unification.md`](../prompts/2026-08-22-IA-SP13.3-unification.md),
+and the GPT return is preserved byte-exactly at
+[`IA-SP13.3-unification-return-20260822.txt`](../snapshots/IA-SP13.3-unification-return-20260822.txt).
+The claim-level disposition and overlap review are in the
+[`Packet-13.3 unification audit`](../IA-SP13.3-unification-audit.md).
+
+The return's triangular monodromy is established `RE-R2`, not a new theorem;
+its Catalan valuation, entropy/capacity transition, near-parabolic drift,
+tractability atlas, three closing architectures, target-anchored inverse
+theory, and terminal-containment boundary substantially reorganize existing
+results. Two packet weaknesses were nevertheless real: the comparative v2
+omitted `RE-R2`, and its “bi-adic synchronization” wording did not state
+clearly that no exact ternary pair-valuation genealogy is proved. Both are
+repaired before Packet 13.3 is frozen.
+
+The proposed joint valuation triangle, equivariant/cylindric legal atlas,
+Farey defect renormalization, and formal lossy-method lower bound remain open.
+Direction 12 now records the three-layer arithmetic-splitting/Catalan-
+legality/integral-state synthesis and routes those proposals to existing
+debts or the new metatheory debt `IA-12/D10`. The primary cyclic-first order
+is unchanged, so no Direction 13 is created. The four proposed computations
+remain unpreregistered and unauthorized; `IA12-CDIR-01` is unchanged.
+
+---
+
+## Entry 28 — Packet 13.4 And Compute Direction 02 Reconciled
+
+**Date:** 2026-08-22
+**Status:** corrective packet-successor and compute-program reconciliation;
+no computation preregistered, authorized, or launched
+
+Entry 27 correctly recorded the mathematical claim dispositions but assigned
+the two post-return packet repairs to Packet 13.3 and left the computation
+architecture unreconciled. The frozen Packet 13.3 boundary is now restored to
+the promoted comparative-v2 mathematical body actually supplied for the
+theory return. The compact `RE-R2` affine-monodromy splitting dictionary and
+explicit open ternary pair-valuation guard are promoted instead in
+[`Packet 13.4`](../state-packets/ia-state-packet-13.4.md).
+
+The proposed computations were not fully contained in `IA12-CDIR-01`.
+Phases 01--04 of that companion completed the exact atlas, frontier, replica,
+and anchored lifts; they partially cover the critical-triple and information-
+spectrum proposals. Phase 05 remained blocked on legal construction, and no
+Farey defect-cone phase was present. `IA12-CDIR-01` is therefore frozen at its
+completed gate.
+
+The active successor
+[`IA12-CDIR-02`](../compute-directions/IA12-CDIR-02.md) separates conditional
+information, joint critical valuation, Farey attainable-defect propagation,
+relative rectification, and layered realizability. Only Phase 01—exact
+postprocessing of the pinned predecessor streams—is presently typable. It
+still requires user authorization and a preregistration. Phases 02--05 remain
+blocked on their stated theory gates. The current operational state is
+compute idle.
+
+---
+
+## Entry 29 — Hard-Edge Carry-Torsor Return Promoted
+
+**Date:** 2026-08-23
+**Status:** completed theory-return audit and theorem promotion; `EIS-R26`--
+`EIS-R30` and cross-workspace `XRS-R19` promoted; no computation authorized
+or launched
+
+The source prompt is
+[`2026-08-22-IA-SP13.3-hard-edge.md`](../prompts/2026-08-22-IA-SP13.3-hard-edge.md).
+It was supplied with frozen Packet 13.3, IA Direction 12, the final
+`IA12-CDIR-01` Phase-04 compute return, and `IA12-CDIR-02`. The external
+return is preserved byte-exactly at
+[`IA-SP13.3-hard-edge-return-20260823.txt`](../snapshots/IA-SP13.3-hard-edge-return-20260823.txt),
+and the repaired claim-level disposition is the
+[`hard-edge return audit`](../IA-SP13.3-hard-edge-audit.md).
+
+The main promoted identity is the positive rational carry decomposition
+
+```math
+\operatorname{Car}^{\mathbb Q}_w
+=\operatorname{NumDD}_w
++\frac{\rho(w)}D\operatorname{CarKer}_{n,u},
+\qquad
+\operatorname{den}(\operatorname{Car}^{\mathbb Q}_w)
+=\frac D{\gcd(D,\rho(w))}.
+```
+
+It identifies the target cofactor as the exact affine carry-coset order.
+Same-fiber pair carries cancel that coset. After subtracting the universal
+$q\operatorname{CarKer}_{n,u}$ term, centered-core degree is exactly
+$n-2-d$, where $d$ is the first reverse-jet difference. The Phase-04 shallow
+jet and row-scale core observations are therefore dependent coordinates, not
+two independent restrictions.
+
+The positive rational carry also has an exact orbit-resolved ambient Pascal
+current, rerooting transport, and cyclic arc composition. Every nonempty arc
+carry has denominator $D/\gcd(D,\rho(w))$. This is a zero-anchored cyclic
+source on the integral fiber but not yet a canonical legal-cell object.
+
+The return's ternary claim was repaired before promotion. The exact
+same-fiber statements are capped at the critical block sizes; uncapped
+dyadic equality requires distinct prefixes, and uncapped ternary equality
+uses the zero-state ceiling. Joint triple types include tied and one-sided
+cases in addition to aligned and transverse cases. The received rerooting
+class was also moved from the integral polynomial quotient to the rational
+quotient outside the zero fiber.
+
+`EIS-R30` supplies only signed canonical-Frobenius polynomial membership.
+Nonnegative, $0/1$, filter, neutrality, containment, and decoding feasibility
+remain separate later layers. `XRS-R19` supplies exact boundary-height
+channels only for audited contiguous temporal blocks; broader Farey seams may
+need additional state.
+
+`IA12-CDIR-02` is now partially typed: Phase 01, the Phase-02 nonzero control,
+temporal Phase 03, and signed Phase 04 are eligible for separate later review.
+The zero Phase 02, non-temporal Farey, one-sided rectification, and Phase 05
+remain gated. No preregistration or run follows from this entry.
+
+---
+
+## Entry 30 — Borel–Hall Categorical Interface Routed
+
+**Date:** 2026-08-23
+
+**Status:** completed cross-workspace theory intake; `BHC-R1`--`BHC-R4`
+promoted in a new guarded workspace; no computation authorized or launched
+
+The Langlands-inspired GPT return is preserved and audited in
+[`Borel–Hall Categorification`](../borel-hall-categorification/). The exact
+new content is narrower than a Langlands correspondence: the ambient Pascal
+quotient is the Grothendieck character of a normalized affine-Borel
+representation category, and a full-$D$ zero carry has a positive categorical
+lift $\operatorname{CarObj}_w$ whose character is the established carry
+polynomial.
+
+The audit repairs “integral local system” to a branchwise local system over
+$\mathbb Z[1/6]$; this localization preserves
+$\mathbb Z/D\mathbb Z$ because $\gcd(D,6)=1$. It also limits the
+compactified-Jacobian import to the common normalized-semimodule cell index.
+No geometric closure order, endpoint map, rerooting action, Hall/Hecke
+correspondence, Selmer object, or Langlands correspondence is proved.
+
+IA Direction 12 records the route as guarded debt `IA-12/D11` beneath legal
+rectification. `IA12-CDIR-02` Phase 04 retains its typable signed HNF/SNF
+layer; a categorical subphase remains blocked until the legal
+exact/Serre/thick category and a finite witness-preserving relative invariant
+are defined. Packet 13.4 was not edited.
+
+---
+
+## Entry 31 — Joint Valuation Control Completed
+
+**Date:** 2026-08-23
+
+**Status:** completed `IA12-CDIR-02` Phase-02 nonzero-fiber control;
+supporting evidence only; zero phase remains blocked
+
+The preregistered
+[`EIS Valuation Topology 01`](./preregistrations/2026-08-23-EIS-valtop-01.md)
+probe ran detached as `eis_valtop_01` on the $54$ existing same-fiber,
+same-critical-type triples. Every exact quotient and ultrametric gate passed.
+All dyadic and ternary trees were forks.
+
+Dyadic and ternary close-pair labels agreed in $10/54$ triples. The exact
+row-stratified relabeling upper tail was approximately $0.988588$, so this
+control supplies no exceptional cross-prime close-pair alignment. The
+non-preregistered opposite tail was approximately $0.026995$ and remains
+exploratory. The
+dyadic close pair attained the minimum difference arc in $35/54$ triples,
+with exact exchangeable-label upper tail approximately $0.006554$; the
+ternary count was $30/54$, with upper tail approximately $0.165766$.
+
+The stored minimum difference arc and maximum common cyclic arc obeyed the
+exact complement identity on all $162$ pair occurrences, so those two
+preregistered diagnostics are one coordinate and must not be counted twice.
+The exact counts, fractions, row table, and artifact hashes are in the
+[`factual return`](./compute-returns/2026-08-23-EIS-valtop-01.md); the durable
+manifest is
+`working_data/endpoint-image-tractability/EIS-valtop-01-summary.md`.
+
+This round contains neither a zero target nor three roots of one necklace.
+It does not supply a zero-state ceiling or cycle exclusion. Any follow-up to
+the dyadic/cyclic-arc deviation must first separate critical-type and binary
+support geometry from genuinely joint valuation information; no larger
+triple census is authorized by this entry.
+
+---
+
+## Entry 32 — Dyadic–Arc Signal Absorbed By Prefix Geometry
+
+**Date:** 2026-08-23
+
+**Status:** completed `IA12-CDIR-02` Phase-02 confounder follow-up;
+supporting evidence only; no larger triple census opened
+
+The preregistered
+[`EIS Dyadic–Arc Confounder Audit 01`](./preregistrations/2026-08-23-EIS-v2arc-01.md)
+ran detached as `eis_v2arc_01` on the unchanged $54$-triple population. All
+$162$ pair occurrences verified the exact capped dyadic-prefix identity, and
+the dyadic close pair was always the unique capped-prefix maximizer.
+
+The raw $35/54$ cyclic-common-arc deviation was reproduced. After subtracting
+the exact capped-prefix contribution, the close pair was a residual maximizer
+in only $18/54$ triples, with upper tail approximately $0.997716$. After
+subtracting full rooted prefix/suffix agreement, the count was $21/54$, with
+upper tail approximately $0.939069$. Neither preregistered residual survived.
+
+The close pair minimized Hamming support in $46/54$ triples, an exact
+explanatory binary-geometry association on this panel. Support-run count was
+not selective, and signed-difference period tied on every label. Thus the
+predecessor deviation is absorbed by known dyadic prefix/edge geometry on the
+pinned population rather than supplying a new joint dyadic--ternary
+restriction. Exact fractions, row counts, and hashes are in the
+[`factual return`](./compute-returns/2026-08-23-EIS-v2arc-01.md); the durable
+manifest is
+`working_data/endpoint-image-tractability/EIS-v2arc-01-summary.md`.
+
+The zero-specific Phase 02 remains blocked on a same-necklace integral-state
+triple. No larger nonzero triple census, empirical-result promotion,
+strategy epoch, or state-packet revision follows from this round.
+
+---
+
+## Entry 33 — Conditional Information Spectrum Stopped By Order And Metric Dependence
+
+**Date:** 2026-08-23
+
+**Status:** completed `IA12-CDIR-02` Phase-01 postprocessing; supporting
+evidence only; no larger information census opened
+
+The preregistered
+[`EIS Conditional Information 01`](./preregistrations/2026-08-23-EIS-condinfo-01.md)
+probe ran detached as `eis_condinfo_01` on all $3622$ pinned collision pairs,
+their $7244$ oriented endpoints, and $35$ determinant/nearby-modulus panels.
+All predecessor joins and `EIS-R27` identities passed; all $1680$ affine
+target-label bijection checks passed.
+
+For every panel and every one of the four grouped dependency blocks, the
+exact collision contribution ranged from zero to positive over the $24$
+conditioning orders. Against within-context shifted-block controls, critical
+structure was weaker by collision but stronger by Shannon entropy on all
+$35$ panels; jet-carry structure had the exact opposite ranking on all $35$.
+The primitive core equaled its shifted control in $25/35$ panels and otherwise
+had only a positive collision/negative entropy split. Cyclic rankings were
+mixed.
+
+The full block partition reduced maximum conditional residue multiplicity to
+$1$ on every panel but left $0.011976\ldots$--$0.461573\ldots$ bits of
+conditional entropy, depending on row. Thus it separated the selected
+residue collisions without determining the endpoint label. No zero residue
+occurred in this nonzero population. Exact tables, complete cells, and hashes
+are in the
+[`factual return`](./compute-returns/2026-08-23-EIS-condinfo-01.md); the
+durable manifest is
+`working_data/endpoint-image-tractability/EIS-condinfo-01-summary.md`.
+
+The preregistered order-sensitivity and core-saturation stops are met. Phase
+01 closes without a larger census, empirical/theoretical-result promotion,
+strategy epoch, or state-packet revision. Temporal Phase 03 and signed Phase
+04 remain separately typable but unauthorized; this round does not select
+between them.
+
+---
+
+## Entry 34 — Signed Relative-Polynomial Calibration Completed
+
+**Date:** 2026-08-24
+
+**Status:** completed `IA12-CDIR-02` Phase-04 signed calibration; supporting
+evidence only; rooted-source branch remains blocked
+
+The preregistered
+[`EIS Relative Polynomial 01`](./preregistrations/2026-08-24-EIS-relpoly-01.md)
+probe ran detached as `eis_relpoly_01` on the $42$ legal generators for
+$(n,u,z)=(21,13,8)$, two certified legal mass wraps, and $40$ integral
+same-$F(2)$ controls. Exact HNF/SNF gave rank $17$, free quotient rank $4$,
+and $17$ unit Smith factors. The row lattice was exactly
+
+```math
+\operatorname{Span}^{\mathrm{leg}}_{13,8}
+=X^3(X+1)\mathbb Z[X]_{\le16}
+\subset\mathbb Z[X]_{\le20}.
+```
+
+Both certified wraps passed and yielded the same polynomial with
+$F(2)=24D$. All $40$ controls $F+(X-2)X^k$ failed through one of four free
+linear functionals, despite preserving $F(2)$; no torsion obstruction
+occurred. Exact invariants and certificates are in the
+[`factual return`](./compute-returns/2026-08-24-EIS-relpoly-01.md); the durable
+manifest is
+`working_data/endpoint-image-tractability/EIS-relpoly-01-summary.md`.
+
+This is a signed-lattice calibration on known legal positive controls, not a
+coordinate-correct rooted source. It opens no positive, incidence, filter,
+containment, decoding, or categorical layer. No empirical/theoretical-result
+promotion, strategy revision, state-packet edit, or cycle-exclusion claim
+follows.
+
+---
+
+## Entry 35 — Exact Signed Legal Span Proved
+
+**Date:** 2026-08-24
+
+**Status:** analytic theorem round completed; `EIS-R31`--`EIS-R32` proved
+and promoted; no computation or strategy reconciliation
+
+The row-specific `EIS-relpoly-01` lattice pattern admits a direct all-row
+proof. For $z>1$, put $k_{\mathrm{leg}}=2+\lfloor u/z\rfloor$. The canonical
+legal cell inequalities and a unitriangular family of cells with $a=1$ or
+$b=1$ give
+
+```math
+\operatorname{Span}^{\mathrm{leg}}_{u,z}
+=X^{k_{\mathrm{leg}}}(X+1)
+\mathbb Z[X]_{\le n-k_{\mathrm{leg}}-2}.
+```
+
+Thus `EIS-R30` membership is exactly the vanishing of coefficients below
+$k_{\mathrm{leg}}$ together with $F(-1)=0$. The quotient is free of rank
+$k_{\mathrm{leg}}+1$; no torsion or rowwise HNF/SNF remains. This proves the
+structural content suggested by the $(13,8)$ calibration without importing
+that computation into the proof.
+
+The same formula closes the raw cyclic-carry source at the signed layer.
+After clearing its exact cofactor denominator, every carry polynomial has a
+strictly positive constant coefficient, whereas every legal polynomial is
+divisible by $X^{k_{\mathrm{leg}}}$. Thus a viable cyclic rectification must
+first construct a genuinely transformed relative or boundary source; the raw
+positive carry itself cannot enter `EIS-R30`.
+
+The theorems do not construct such a transformed source or cross any
+positive, $0/1$, filter, containment, or decoding layer. Direction 12, its
+debt table, the compute companions, and State Packet 13.4 were not reconciled
+in this entry.
+
+---
+
+## Entry 36 — Exact Row-Transition Calibration Completed
+
+**Date:** 2026-08-24
+
+**Status:** completed `IA12-CDIR-03` RT-0; exact finite supporting evidence;
+RT-1 typable but unrun and unauthorized
+
+The preregistered
+[`EIS Row Transition 01`](./preregistrations/2026-08-24-EIS-rowtrans-01.md)
+probe ran detached as `eis_rowtrans_01` and exhaustively reconciled all $22$
+pinned positive coprime rows: $216245$ canonical legal profiles, all
+$4800821$ rooted rotations, $4482168$ occupied rooted-fiber records, and all
+$178$ temporal cuts. Every direct bridge, Catalan count, numerator, rotation,
+fiber total, temporal reconstruction, and prior false-zero control passed.
+
+On every audited row,
+
+```math
+N^{\rm can}_{\rho,D}(0)=N^{\rm root}_{\rho,D}(0)=0,
+\qquad
+\max_{r\bmod D}N^{\rm root}_{\rho,D}(r)<n.
+```
+
+The rooted maximum ranges from $2$ to $7$; its value $7$ occurs at $(8,5)$,
+and it lies in $[2,5]$ for $n\ge11$. Thus the cycle-facing maximum-
+multiplicity criterion excludes every finite row in the panel, but the run
+does not establish an eventual bound. The rooted nearest-zero distance stays
+between $1$ and $6$. Its local-density normalization
+
+```math
+G_0^{\rm root}:=\Delta_0^{\rm root}\frac{nN_{u,z}}D
+```
+
+lies in $[0.217727\ldots,4.307692\ldots]$, or
+$[0.217727\ldots,1.473271\ldots]$ for $n\ge11$. Hence the exact panel shows
+no sharp absolute-gap transition or finite target repulsion; the small
+rooted gap is compatible with the row's local rooted density.
+
+The lossless temporal output gives a different scale signature. The maximum
+AP-run count is always attained by the right channel at the boundary cut
+$(c,h)=(1,0)$, so its near-profile count is inherited from the nearly full
+endpoint image and is not an independent transition. At the middle cut
+$c=\lfloor u/2\rfloor$, however, a maximum-run channel on every $n\ge11$
+row has
+
+```math
+0.854166\ldots
+\le
+\frac{\operatorname{Run}_{\rm AP}(S_*)}{|S_*|}
+\le
+0.948587\ldots,
+```
+
+with the lower endpoint rising to $0.905292\ldots$ on $n\ge15$. Thus even
+central exact channels are fragmented into nearly one AP-run per value on
+this finite panel. AP inflation and holes grow strongly but nonmonotonically
+across unmatched arithmetic families.
+
+Across $443$ cut/target states, no exact zero occurred, while the AP hulls
+admitted $40$ false states through $75$ channel/target records on six
+nonmonotone rows. The prior $(8,5,1,0,19)$ and $(8,5,1,0,23)$ controls both
+reproduced. This confirms that a one-coset AP state is too lossy without
+turning its failure frequency into a target obstruction.
+
+Exact row tables, selected central-cut statistics, artifact identities, and
+scope boundaries are in the
+[`factual return`](./compute-returns/2026-08-24-EIS-rowtrans-01.md); the
+durable manifest is
+`working_data/endpoint-image-tractability/EIS-rowtrans-01-summary.md`.
+
+The accepted strategy reconciliation promotes `IA12-CDIR-03` as the active
+compute companion and records the density-normalized canonical/rooted radii
+for a possible RT-1 zero-versus-translated-label comparison. That phase still
+requires separate review, authorization, and preregistration. RT-2 remains
+gated on a nontrivial RT-1 outcome. No empirical/theoretical-result promotion
+or State Packet 13.4 edit follows from this round.
+
+---
+
+## Entry 37 — Full-$D$ Small-Ball Discovery Gate Closed
+
+**Date:** 2026-08-24
+
+**Status:** completed `IA12-CDIR-03` RT-1 discovery panel; sampled supporting
+evidence only; held-out panel and RT-2 remain gated
+
+The preregistered
+[`EIS Full-D Small Balls 01`](./preregistrations/2026-08-24-EIS-smallball-01.md)
+probe ran detached as `eis_smallball_01` on six positive continued-fraction
+rows from $(65,41)$ through $(485,306)$. It retained $24000$ independent
+exact-uniform legal profiles, all $6600000$ rooted rotations, $32$ target
+labels per row, every profile-level hit vector, and nearest-label witnesses.
+The reconstruction audit passed all streamed aggregates and independent
+direct numerator/rotation checks.
+
+At each fixed radius $D/2^8$ and $D/2^{12}$, zero was the unique low-rank
+rooted-any label with $p_{\rm MC}=1/32$ on all six rows. The zero/control-
+median rooted-any ratios were respectively
+
+```math
+(0.663,0.737,0.785,0.848,0.897,0.924)
+```
+
+and
+
+```math
+(0.567,0.617,0.636,0.566,0.630,0.654).
+```
+
+The corresponding rooted total counts stayed near their control medians.
+Consequently the observed difference is a profile-union or orbit-overlap
+effect on this panel, not a comparable depletion of total rooted mass. The
+post-run descriptive ratio
+$M_{a,R}=C^{\rm root}_{a,R}/C^{\rm any}_{a,R}$ makes this separation explicit,
+but was not a preregistered inferential statistic.
+
+No resolvable cell reached the required factor-$2$ effect. The discovery
+trigger therefore failed, the held-out rows $(1539,971)$ and $(2593,1636)$
+were not sampled, and RT-2 remains blocked. The operational termination name
+`discovery_target_indistinguishable` means only that this exact trigger was
+not met; it must not be cited as absence of target structure. Exact cell
+counts, all $p_{\rm MC}=1/32$ coordinates, audit identities, and scope are in
+the
+[`factual return`](./compute-returns/2026-08-24-EIS-smallball-01.md); the
+durable manifest is
+`working_data/endpoint-image-tractability/EIS-smallball-01-summary.md`.
+
+The stored profiles are sufficient for a narrower adversarial follow-up that
+decomposes rooted-hit multiplicity and rotation-offset overlap without new
+sampling. That possible calculation is not launched or authorized here. No
+empirical/theoretical-result promotion, IA Direction 12 reconciliation, or
+State Packet 13.4 edit follows from this round.
+
+---
+
+## Entry 38 — Covariant Transport Absorbs The Rooted-Union Signal
+
+**Date:** 2026-08-24
+
+**Status:** completed `IA12-CDIR-03` RT-1 stored-profile diagnostic;
+supporting evidence only; held-out panel and RT-2 remain gated
+
+The preregistered
+[`EIS Rooted-Overlap 01`](./preregistrations/2026-08-24-EIS-overlap-01.md)
+probe ran detached as `eis_overlap_01` and deterministically reprocessed all
+$24000$ discovery profiles and $6600000$ rooted residues. It retained all
+$32$ fixed-target multiplicity histograms, complete fixed/covariant topology
+for eight labels, full half-offset spectra for four labels, and every
+transported-target orbit size. Independent reconstruction passed all $288$
+selected topology aggregates and $144$ offset records.
+
+The adversarial control transports a nonzero label with the same multiplier
+orbit as the root,
+
+```math
+I^{\rm cov}_{L,j}(a,R)
+=\mathbf1_{\{d_D(q_j(r_0-a),0)\le R\}}.
+```
+
+Under this control, the predecessor's fixed-target profile-union deficit was
+absorbed: every nonsaturated zero/control ratio lay in
+$[0.920,1.111]$, with $11$ `covariant_absorption`, four `mixed`, and no
+`persistent_residual` cells. Each mixed cell remained inside the declared
+ratio band and failed only the finite eight-label rank condition. Three
+additional formal absorption cells were completely saturated and carry no
+union discrimination.
+
+The decomposition identifies where the fixed-target discrepancy lived. At
+fixed-$k8$, zero/control pair-count ratios
+$(4.473,2.218,1.806,1.571,1.552,1.451)$ became
+$(1.098,1.008,0.986,1.007,1.055,1.053)$ under covariant controls.
+Conditional multiplicity, component, and longest-run ratios were likewise
+close to one in covariant coordinates. The zero adjacent-offset fractions
+matched the covariant-control medians row by row, and except for one saturated
+cell both attained their maximum phase-shuffle ratios at $\delta=1$.
+
+For every selected profile, the multiplier orbit and every selected nonzero
+target orbit had size $n$, while zero's transported-target orbit had size
+$1$. Thus the observed absorption is not caused by a sampled nonzero
+stabilizer collapse. On this finite panel, the prior low zero union is a
+fixed-coordinate comparison effect: zero is automatically transported by
+rerooting, whereas a fixed nonzero translate is not. It is not evidence here
+for an intrinsic depletion of zero's rooted mass.
+
+The remaining local theory question is to derive the adjacent-ball overlap
+forced by
+$q_{j+1}=3^{w_j}2^{-1}q_j\pmod D$ and determine whether a rigorously
+normalized covariant residual exists beyond that forced geometry. This is a
+theory gate, not authorization for new sampling. The held-out rows were not
+opened, RT-2 remains blocked, and no empirical/theoretical-result promotion,
+IA Direction 12 reconciliation, or State Packet 13.4 edit follows. Exact
+statistics and hashes are in the
+[`factual return`](./compute-returns/2026-08-24-EIS-overlap-01.md); the durable
+manifest is
+`working_data/endpoint-image-tractability/EIS-overlap-01-summary.md`.
+
+---
+
+## Entry 39 — Signed Projection And Covariant Arc Kernel Promoted
+
+**Date:** 2026-08-24
+
+**Status:** completed theory-return integration; `EIS-R33`--`EIS-R34`
+promoted; stored-profile follow-up identified but not authorized
+
+The cross-workspace return is preserved byte-exactly at
+[`IA-post-returns-theory-20260824.txt`](../snapshots/IA-post-returns-theory-20260824.txt)
+and audited at
+[`IA-post-returns-theory-audit.md`](../IA-post-returns-theory-audit.md).
+
+First, `EIS-R31` now has a canonical integral projection. Removing the first
+$k_{\mathrm{leg}}$ coefficients and then the unique $X^{k_{\mathrm{leg}}}$
+multiple that cancels evaluation at $-1$ projects any degree-$(n-1)$
+polynomial onto the signed legal span. This closes signed linear
+rectification completely while leaving every positive, $0/1$, filter,
+containment, decoding, and rerooting layer open. It also identifies the
+$F(-1)$ coordinate as whole-Pascal-character cancellation lost by interval
+splitting.
+
+Second, the local overlap gate from Entry 38 is now exact. Covariant rooted
+hits are values of one kernel
+
+```math
+\operatorname{HitKer}_{w,R}(y)
+=\sum_j\mathbf1_{\operatorname{Ball}_D(R)}
+(\operatorname{RotMul}_j(w)y).
+```
+
+For an intrinsic arc of length $\ell$ containing $v$ ones, the pair overlap
+is the exact solution count
+
+```math
+\operatorname{ArcOv}_{\ell,v}(R)
+=\#\{(x,y)\in[-R,R]^2:3^vx\equiv2^\ell y\pmod D\}.
+```
+
+When $(3^v+2^\ell)R<D$, this equals
+$2\lfloor R/\max(2^\ell,3^v)\rfloor+1$. Target-averaged pair multiplicity
+is therefore determined by the complete cyclic arc census. This analytically
+explains the adjacent-offset dominance and demotes raw pair overlap; it does
+not give pointwise equality between target labels.
+
+The remaining small-ball coordinate is centered self-incidence of
+$\rho_0(w)$ with its own transported root neighborhood after subtracting the
+exact arc kernel. The highest-value compute is a no-new-profile reuse of the
+stored discovery panel: calculate exact arc kernels, rank zero only by the
+centered self-incidence and pair residuals, condition on the complete arc
+census, and preserve the first wrapped equation
+$3^vx-2^\ell y=mD$ if a residual survives. This run was not preregistered or
+launched.
+
+IA Direction 12, `IA12-CDIR-03`, and State Packet 13.4 were not reconciled in
+this entry.
+
+---
+
+## Entry 40 — IA Direction 13 And EIS Direction 02 Activated
+
+**Date:** 2026-08-24
+
+**Status:** completed explicit strategy reconciliation; no computation
+authorized; State Packet 13.4 unchanged
+
+The user accepted the separate reconciliation recorded in
+[`the boundary-transport snapshot`](../snapshots/ia-boundary-transport-2026-08-24.md).
+IA Direction 12 and `IA12-CDIR-03` are frozen. The active successor is
+[`IA Direction 13`](../directions/ia-directions-13.md), organized around the
+exact cyclic displacement field, backward trace, filtered legal boundary,
+and positive legal lift. Local EIS Direction 01 is frozen and
+[`EIS Direction 02`](./directions/eis-directions-02.md) now isolates the
+signed-to-positive ladder and the arc-conditioned residuals of `EIS-R34`.
+
+[`IA13-CDIR-04`](../compute-directions/IA13-CDIR-04.md) is the active compute
+design. Its EIS phase reuses stored RT-1 profiles and measures only
+$\operatorname{SelfRes}_{w,\zeta}(R)$ and
+$\operatorname{PairRes}_{w,\zeta}(R)$ after the complete cyclic arc census is
+removed. It requires separate authorization and preregistration. The broad
+modulus ladder remains frozen, and no new profile or held-out row is open.
+
+The reconciliation also activates theory-only BHC Direction 02 and retains
+RWZ as a terminal theorem branch. It changes strategy and navigation, not
+theorem status. State Packet 13.4 was not edited or promoted.

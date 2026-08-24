@@ -2,28 +2,33 @@
 
 Opened: 2026-08-16
 
-Status: active IA Direction 12 strategy and theorem workspace; no positive
+Status: active IA Direction 13 strategy and theorem workspace; no positive
 cycle exclusion claimed
 
 This workspace studies the injective positive-mass endpoint code, exact mass
 refinements, fixed- and growing-modulus affine return, macroscopic neutral
 shape capacity, target-anchored polynomials, and full-$D$ exclusion. It is the
-chronological home for IA Directions 11--12 and contains the promoted
+chronological home for IA Directions 11--13 and contains the promoted
 endpoint theorem layer.
 
 ## Current Files
 
-- [Work ledger](./endpoint-image-work.md) — append-only Direction 11--12 history,
+- [Work ledger](./endpoint-image-work.md) — append-only Direction 11--13 history,
   proof debts, and accepted route dispositions.
 - [Results](./endpoint-image-results.md) — canonical necklace section,
   collision decomposition, positive-mass coding and refinements, unit-gauge
   orbits, primitive shape capacity, target shattering, fixed-modulus affine
-  mixing, anchored polynomial, entropy threshold, and principal rectangles.
+  mixing, anchored polynomial, rational carry torsors, cyclic carry sections,
+  exact ternary genealogy, signed legal-Pascal rectification and projection,
+  and the covariant rooted-ball arc kernel.
 - [Local directions](./endpoint-image-directions.md) — stable pointer to the
-  active EIS modulus-scale strategy epoch.
-- [IA12 compute companion](../compute-directions/IA12-CDIR-01.md) — accepted
-  cyclic multiscale hard-survivor design; EIS owns its initial phases, but the
-  file authorizes no run.
+  active EIS covariant-boundary strategy epoch.
+- [IA13 compute companion](../compute-directions/IA13-CDIR-04.md) — active
+  stored-data boundary diagnostic design; no phase is authorized. The
+  completed row-scale, structural-coupling, and atlas epochs are frozen in
+  [CDIR-03](../compute-directions/IA12-CDIR-03.md),
+  [CDIR-02](../compute-directions/IA12-CDIR-02.md) and
+  [CDIR-01](../compute-directions/IA12-CDIR-01.md).
 - [Cyclic atlas preregistration](./preregistrations/2026-08-21-EIS-atlas-01.md)
   — exact Phase-01 domain, coordinates, gates, and artifact contract.
 - [Cyclic atlas compute return](./compute-returns/2026-08-21-EIS-atlas-01.md)
@@ -47,8 +52,59 @@ endpoint theorem layer.
 - [Anchored projection compute return](./compute-returns/2026-08-22-EIS-anchor-01.md)
   — exact Phase-04 sign, core-repetition, and depth-$4$ jet census with
   unavailable zero/legal coordinates typed explicitly.
+- [Valuation-topology preregistration](./preregistrations/2026-08-23-EIS-valtop-01.md)
+  — exact Phase-02 nonzero-control population, ultrametric trees, adversarial
+  relabeling controls, gates, and artifact contract.
+- [Valuation-topology compute return](./compute-returns/2026-08-23-EIS-valtop-01.md)
+  — exact joint close-pair, cyclic-arc, complement-identity, and control-tail
+  statistics on the completed $54$-triple panel.
+- [Dyadic–arc preregistration](./preregistrations/2026-08-23-EIS-v2arc-01.md)
+  — exact capped-prefix identity, residual coordinates, binary-geometry
+  controls, gates, and artifact contract.
+- [Dyadic–arc compute return](./compute-returns/2026-08-23-EIS-v2arc-01.md)
+  — exact absorption of the raw arc deviation after prefix/edge adjustment
+  and the finite Hamming-support association.
+- [Conditional-information preregistration](./preregistrations/2026-08-23-EIS-condinfo-01.md)
+  — pinned predecessor joins, dependency blocks, all-order comparison,
+  shifted-block controls, and complete-cell output contract.
+- [Conditional-information compute return](./compute-returns/2026-08-23-EIS-condinfo-01.md)
+  — exact order sensitivity, collision/entropy control reversals, primitive-
+  core saturation audit, and terminal conditional-fiber counts.
+- [Relative-polynomial preregistration](./preregistrations/2026-08-24-EIS-relpoly-01.md)
+  — signed HNF/SNF calibration on certified wraps and same-evaluation
+  adversarial controls.
+- [Relative-polynomial compute return](./compute-returns/2026-08-24-EIS-relpoly-01.md)
+  — exact row-lattice identity, four free functionals, and $40$ signed
+  nonmembership certificates; no rooted source.
+- [Row-transition preregistration](./preregistrations/2026-08-24-EIS-rowtrans-01.md)
+  — exact full-$D$ rooted fibers, target gaps, and lossless temporal-channel
+  audit on the complete pinned profile census.
+- [Row-transition compute return](./compute-returns/2026-08-24-EIS-rowtrans-01.md)
+  — exact finite multiplicity thresholds, locally normalized target gaps,
+  AP-run fragmentation, and false-relaxation counts on all $22$ rows.
+- [Full-$D$ small-ball preregistration](./preregistrations/2026-08-24-EIS-smallball-01.md)
+  — exact-uniform row genealogy, translated controls, canonical/rooted
+  metrics, discovery gate, and held-out contract.
+- [Full-$D$ small-ball compute return](./compute-returns/2026-08-24-EIS-smallball-01.md)
+  — six-row target/control ranks, rooted mass versus profile-union counts,
+  audit-derived conditional multiplicities, and the unmet held-out gate.
+- [Rooted-overlap preregistration](./preregistrations/2026-08-24-EIS-overlap-01.md)
+  — stored-profile fixed/covariant target comparison, multiplicity topology,
+  rotation-offset spectra, and exact disposition gates.
+- [Rooted-overlap compute return](./compute-returns/2026-08-24-EIS-overlap-01.md)
+  — covariant-control profile unions, multiplicity and cyclic-run
+  decompositions, adjacent-offset spectra, and target-orbit sizes.
 - [Theory-return audit](./IA11-return-audit.md) — claim disposition, proof
   repairs, overlap boundary, and notation reconciliation.
+- [Packet-13.3 unification audit](../IA-SP13.3-unification-audit.md) —
+  program-level disposition of the affine-splitting/Catalan/state synthesis,
+  packet repairs, and in-epoch Direction-12 refinements.
+- [Packet-13.3 hard-edge audit](../IA-SP13.3-hard-edge-audit.md) — verified
+  carry-torsor, jet/core, cyclic-section, ternary, temporal-channel, and
+  signed-rectification theorem intake with notation repairs.
+- [Post-returns theory audit](../IA-post-returns-theory-audit.md) — exact
+  signed-projection and arc-kernel promotions, BHC/XRS cross-links, and the
+  now-completed strategy-reconciliation boundary.
 - [Mass/target return audit](./EIS-mass-return-audit.md) — verified
   post-compute theorem intake, exact arithmetic checks, scope repairs, and
   Direction 12 reconciliation.
@@ -91,8 +147,10 @@ endpoint theorem layer.
   minimally compact post-theory-return statistics from the Direction-12,
   high-row, and witness-signature rounds.
 - [Snapshots](./snapshots/) — immutable theory-return provenance.
-- [IA Direction 12](../directions/ia-directions-12.md) — governing active
+- [IA Direction 13](../directions/ia-directions-13.md) — governing active
   strategy and computation gate.
+- [Boundary-transport reset](../snapshots/ia-boundary-transport-2026-08-24.md)
+  — accepted Direction-13 reconciliation boundary.
 - [Mass/CRT reset snapshot](../snapshots/ia-mass-crt-reset-2026-08-18.md) —
   preserved strategy-reconciliation boundary.
 - [Accepted reset snapshot](../snapshots/ia-endpoint-image-reset-2026-08-16.md)

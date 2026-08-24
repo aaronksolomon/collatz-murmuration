@@ -1,6 +1,6 @@
 # Endpoint Coverage And Synchronization Results
 
-Date: 2026-08-19
+Date: 2026-08-24
 
 Status: active standalone theorem layer for the positive coprime legal
 endpoint image; no positive-cycle exclusion claimed
@@ -10,12 +10,14 @@ This file follows the
 its stable-label, status, scope, derivation, and reusable-named-subresult
 rules. Chronology and strategy remain in the
 [`work ledger`](./endpoint-image-work.md) and
-[`IA Direction 12`](../directions/ia-directions-12.md). The claim-level intake
+[`IA Direction 13`](../directions/ia-directions-13.md). The claim-level intake
 records are the [`Direction 11 return audit`](./IA11-return-audit.md) and the
 [`mass/target return audit`](./EIS-mass-return-audit.md), followed by the
 [`Direction-12 return audit`](./EIS-D12-return-audit.md) and the
 [`follow-up return audit`](./EIS-followup-return-audit.md), then the
-[`architectural-repair audit`](./EIS-repair-return-audit.md).
+[`architectural-repair audit`](./EIS-repair-return-audit.md) and the
+[`hard-edge return audit`](../IA-SP13.3-hard-edge-audit.md), followed by the
+[`post-returns theory audit`](../IA-post-returns-theory-audit.md).
 
 ## Common Result Context
 
@@ -2873,6 +2875,1217 @@ $z-a$ while retaining the same Pascal weight. Thus (EIS-R25b.6) is an
 ambient evaluation alias, not a formal Pascal alias, a signed configuration
 on $P_{u,z}$, a second legal zero, or a neutral containment.
 
+## EIS-R26. Rational Carry Torsor And Cofactor Denominator
+
+**Status: Proved for every length-$n$, weight-$u$ rooted binary word in the
+common positive-determinant context.**
+
+For $w\in\{0,1\}_{n,u}$ put
+
+```math
+x_w:=\frac{\rho(w)}D\in\mathbb Q_{>0},
+\qquad
+\operatorname{Car}^{\mathbb Q}_w(X)
+:=
+\frac{\operatorname{Num}_w(X)-x_w\operatorname{Det}_{n,u}(X)}{2-X}.
+\tag{EIS-R26.1}
+```
+
+Define the row carry kernel and numerator divided difference by
+
+```math
+\operatorname{CarKer}_{n,u}(X)
+:=
+\frac{D-\operatorname{Det}_{n,u}(X)}{2-X},
+\qquad
+\operatorname{NumDD}_w(X)
+:=
+\frac{\operatorname{Num}_w(X)-\rho(w)}{2-X}.
+\tag{EIS-R26.2}
+```
+
+Both are integral polynomials, and
+
+```math
+\boxed{
+\operatorname{Car}^{\mathbb Q}_w
+=\operatorname{NumDD}_w
++\frac{\rho(w)}D\operatorname{CarKer}_{n,u}.}
+\tag{EIS-R26.3}
+```
+
+### EIS-R26a. Positive Primitive Row Kernel
+
+```math
+\boxed{
+\operatorname{CarKer}_{n,u}(X)
+=
+\sum_{j=0}^{n-1}2^{n-1-j}X^j
+-
+\sum_{h=0}^{u-1}3^{u-1-h}(X+1)^h
+\in\mathbb Z_{>0}[X],}
+\tag{EIS-R26a.1}
+```
+
+and its leading coefficient is one.
+
+**Proof.** The two geometric divided differences in (EIS-R26.2) give the
+displayed expansion. For $0\le j<u$, the coefficient contributed by the
+second sum is
+
+```math
+B_j:=\sum_{h=j}^{u-1}3^{u-1-h}\binom hj
+<3^{u-1-j}\sum_{r\ge0}\binom{r+j}{j}3^{-r}
+=\frac{3^u}{2^{j+1}}
+<2^{n-j-1}.
+```
+
+For $j\ge u$ the second sum contributes zero. Every coefficient is therefore
+positive, and the coefficient of $X^{n-1}$ is one. $\square$
+
+### EIS-R26b. Exact Carry-Coset Order
+
+For $F\in\mathbb Q[X]$, let
+
+```math
+\operatorname{den}(F)
+:=\min\{c\in\mathbb Z_{>0}:cF\in\mathbb Z[X]\}.
+```
+
+Define the rooted target cofactor
+
+```math
+\operatorname{Cof}_D(w):=\frac D{\gcd(D,\rho(w))}.
+\tag{EIS-R26b.1}
+```
+
+Then
+
+```math
+\boxed{
+\operatorname{Car}^{\mathbb Q}_w\in\mathbb Q_{>0}[X],
+\qquad
+\operatorname{den}(\operatorname{Car}^{\mathbb Q}_w)
+=\operatorname{Cof}_D(w).}
+\tag{EIS-R26b.2}
+```
+
+Consequently,
+
+```math
+\boxed{
+D\mid\rho(w)
+\iff
+\operatorname{Car}^{\mathbb Q}_w\in\mathbb Z_{>0}[X].}
+\tag{EIS-R26b.3}
+```
+
+If $r\in\{0,\ldots,D-1\}$, then
+
+```math
+\boxed{
+\rho(w)\equiv r\pmod D
+\Longrightarrow
+\operatorname{Car}^{\mathbb Q}_w
+\in
+\frac rD\operatorname{CarKer}_{n,u}+\mathbb Z[X].}
+\tag{EIS-R26b.4}
+```
+
+The additive order of this coset in $\mathbb Q[X]/\mathbb Z[X]$ is
+$D/\gcd(D,r)$.
+
+**Proof.** Divisibility by the monic linear polynomial $X-2$ proves that
+$\operatorname{NumDD}_w$ is integral. Put
+
+```math
+R_w(X):=\operatorname{Num}_w(X)
++x_w(X+1)^u-x_wX^n.
+```
+
+All coefficients below degree $n$ are nonnegative and the constant
+coefficient is positive. Coefficient comparison in
+$R_w=(2-X)\operatorname{Car}^{\mathbb Q}_w$ gives the positive recurrence
+
+```math
+2c_0=[X^0]R_w,
+\qquad
+2c_j-c_{j-1}=[X^j]R_w\quad(1\le j<n),
+```
+
+so every $c_j>0$. In (EIS-R26.3), the only fractional scalar is
+$\rho(w)/D$, and `EIS-R26a` makes its coefficient at $X^{n-1}$ visible
+without an additional factor. Reduction of that scalar proves
+(EIS-R26b.2)--(EIS-R26b.4). $\square$
+
+By (EIS-R1.4), $\operatorname{Cof}_D(w)$ is constant on rooted rotations and
+may be written $\operatorname{Cof}_D(\mathfrak N)$ for a necklace
+$\mathfrak N$.
+
+## EIS-R27. Pair-Torsor Blindness And Jet--Core Duality
+
+**Status: Proved for oriented distinct pairs in one full-$D$ endpoint fiber;
+the degree statement has the displayed nonconstant-difference hypothesis.**
+
+Let
+
+```math
+\rho(w^+)\equiv\rho(w^-)\pmod D,
+\qquad
+q:=\frac{\rho(w^+)-\rho(w^-)}D>0,
+```
+
+and define $C_\Delta\in\mathbb Z[X]$ by
+
+```math
+\Delta\operatorname{Num}-q\operatorname{Det}_{n,u}
+=(2-X)C_\Delta,
+\qquad
+\Delta\operatorname{Num}
+:=\operatorname{Num}_{w^+}-\operatorname{Num}_{w^-}.
+\tag{EIS-R27.1}
+```
+
+### EIS-R27a. Difference-Torsor Blindness
+
+```math
+\boxed{
+C_\Delta
+=\operatorname{Car}^{\mathbb Q}_{w^+}
+-\operatorname{Car}^{\mathbb Q}_{w^-}
+=q\operatorname{CarKer}_{n,u}
++\operatorname{NumDD}_{w^+}-\operatorname{NumDD}_{w^-}.}
+\tag{EIS-R27a.1}
+```
+
+Thus the complete family of pair carries inside one residue fiber determines
+the individual rational carries only up to a common translation. The erased
+fractional coset is
+
+```math
+\frac rD\operatorname{CarKer}_{n,u}+\mathbb Z[X],
+\tag{EIS-R27a.2}
+```
+
+whose vanishing is exactly $r=0$. Pair carries alone therefore cannot decide
+whether the absolute carry coset is integral.
+
+**Proof.** Subtract (EIS-R26.1) for the two words and use
+$x_{w^+}-x_{w^-}=q$. Pair differences are invariant under common
+translation, while (EIS-R26b.4) identifies the translated coset. $\square$
+
+**Discussion.** This is a statement about the pair-carry data alone. If the
+absolute words, residues, or one individual rational carry are separately
+retained, they restore the discarded anchor.
+
+### EIS-R27b. Exact Centered Degree
+
+Put
+
+```math
+C_\Delta^\circ
+:=C_\Delta-q\operatorname{CarKer}_{n,u}
+=\operatorname{NumDD}_{w^+}-\operatorname{NumDD}_{w^-}
+=\frac{\Delta\operatorname{Num}-qD}{2-X}.
+\tag{EIS-R27b.1}
+```
+
+Let
+
+```math
+d:=\min\{j\ge0:[T^j](\operatorname{Rev}_{w^+}
+-\operatorname{Rev}_{w^-})\ne0\}.
+```
+
+If $d\le n-2$, then
+
+```math
+\boxed{
+\deg C_\Delta^\circ
+=\operatorname{span}\operatorname{supp}C_\Delta^\circ
+=n-2-d,}
+\tag{EIS-R27b.2}
+```
+
+and
+
+```math
+\boxed{
+C_\Delta^\circ(0)
+=\frac{w_0^+-w_0^--qD}{2}<0.}
+\tag{EIS-R27b.3}
+```
+
+The raw pair carry has forced endpoint coefficients
+
+```math
+\boxed{
+[X^{n-1}]C_\Delta=q>0,
+\qquad
+[X^0]C_\Delta=\frac{q+w_0^+-w_0^-}{2}\ge0.}
+\tag{EIS-R27b.4}
+```
+
+Hence, when its constant coefficient is positive, a mixed-sign raw carry has
+at least two coefficient sign changes.
+
+**Proof.** `EIS-R19` gives
+$\operatorname{Num}_w(X)=X^{n-1}\operatorname{Rev}_w(X^{-1})$, so
+$\deg\Delta\operatorname{Num}=n-1-d$. Under $d\le n-2$, subtracting the
+constant $qD$ does not change that degree; division by $2-X$ proves the
+degree in (EIS-R27b.2). Equation (EIS-R27b.3) shows degree zero is occupied,
+so degree equals support span. The leading term in (EIS-R27a.1) comes only
+from the monic degree-$(n-1)$ row kernel. Evaluating (EIS-R27.1) at zero
+proves the constant formula. $\square$
+
+**Discussion.** Reverse-jet depth and centered-core degree are reciprocal
+forms of one exact pair-difference datum. Conditional-information studies
+must not count them as independent coordinates.
+
+## EIS-R28. Positive Cyclic Carry Section And Arc Transport
+
+**Status: Proved for every rooted word in the common positive-determinant
+context; integrality statements are equivalent to full-$D$ closure.**
+
+Put $x_0:=\rho(w)/D$ and define cyclic rational states by
+
+```math
+x_{t+1}:=\frac{3^{w_t}x_t+w_t}{2},
+\qquad
+x_n=x_0.
+\tag{EIS-R28.1}
+```
+
+Define the positive orbit carry coefficient
+
+```math
+c_t^{\mathrm{orb}}
+:=
+\begin{cases}
+x_{t+1},&w_t=0,\\[1mm]
+x_{t+1}-x_t=(x_t+1)/2,&w_t=1.
+\end{cases}
+\tag{EIS-R28.2}
+```
+
+### EIS-R28a. Orbit-Resolved Carry And Ambient Current
+
+```math
+\boxed{
+\operatorname{Car}^{\mathbb Q}_w(X)
+=\sum_{t=0}^{n-1}
+c_t^{\mathrm{orb}}X^t(X+1)^{r_t(w)}.}
+\tag{EIS-R28a.1}
+```
+
+Let
+
+```math
+a_t:=t-u+r_t(w),
+\qquad
+b_t:=r_t(w),
+\qquad
+\Xi_w^{\mathrm{car}}
+:=\sum_{t=0}^{n-1}c_t^{\mathrm{orb}}\mathbf e_{a_t,b_t}.
+\tag{EIS-R28a.2}
+```
+
+Since $b_t\ge0$ and $u+a_t-b_t=t\ge0$, this is a positive
+path-supported element of the rationalized ambient Pascal lattice, and
+
+```math
+\boxed{
+\operatorname{Pas}_u(\Xi_w^{\mathrm{car}})
+=\operatorname{Car}^{\mathbb Q}_w.}
+\tag{EIS-R28a.3}
+```
+
+It is an integral positive ambient current exactly when $D\mid\rho(w)$.
+
+**Proof.** The one-step identity
+
+```math
+(X+1)^{w_t}x_t+w_t-Xx_{t+1}
+=(2-X)c_t^{\mathrm{orb}}
+```
+
+follows directly from (EIS-R28.1). Multiply by
+$X^t(X+1)^{r_t(w)}$ and sum. Consecutive state terms telescope, leaving
+$\operatorname{Num}_w-x_0\operatorname{Det}_{n,u}$, which proves
+(EIS-R28a.1). Equations (EIS-R18.1) and (EIS-R28a.2) prove
+(EIS-R28a.3); integrality is (EIS-R26b.3). $\square$
+
+### EIS-R28b. Exact Rerooting Class
+
+Let $w^{(t)}$ be the rotation beginning at time $t$, and let
+$C_t:=\operatorname{Car}^{\mathbb Q}_{w^{(t)}}$. Then
+
+```math
+\boxed{
+XC_{t+1}-(X+1)^{w_t}C_t
+=c_t^{\mathrm{orb}}\operatorname{Det}_{n,u}.}
+\tag{EIS-R28b.1}
+```
+
+In
+
+```math
+R_{n,u}^{\mathbb Q}
+:=\mathbb Q[X]/(\operatorname{Det}_{n,u}),
+```
+
+both $X$ and $X+1$ are units. If
+$A_t:=\sum_{j=0}^{t-1}w_j$, then
+
+```math
+\boxed{
+X^t(X+1)^{-A_t}[C_t]
+\text{ is independent of }t.}
+\tag{EIS-R28b.2}
+```
+
+On the zero fiber this class lies in the integral quotient
+$\mathbb Z[X]/(\operatorname{Det}_{n,u})$.
+
+**Proof.** For $w=bv$, direct use of (EIS-R17.1) gives
+
+```math
+\operatorname{Num}_{0v}=X\operatorname{Num}_{v0},
+```
+
+```math
+(X+1)\operatorname{Num}_{1v}
+-X\operatorname{Num}_{v1}
+=-\operatorname{Det}_{n,u}.
+```
+
+Combine these identities with the one-step state identity in the proof of
+`EIS-R28a` to obtain (EIS-R28b.1). Reduction modulo the determinant and
+iteration prove (EIS-R28b.2). $\square$
+
+### EIS-R28c. Arc Carry Sheaf And Exact Denominator
+
+For the cyclic arc of length $\ell\ge1$ beginning at $t$, with weight $v$,
+define
+
+```math
+\operatorname{ArcCar}_w(t,\ell;X)
+:=
+\sum_{j=0}^{\ell-1}c_{t+j}^{\mathrm{orb}}X^j
+(X+1)^{\#\{h:j<h<\ell,\ w_{t+h}=1\}}.
+\tag{EIS-R28c.1}
+```
+
+Then
+
+```math
+\boxed{
+X^\ell C_{t+\ell}-(X+1)^vC_t
+=\operatorname{Det}_{n,u}
+\operatorname{ArcCar}_w(t,\ell;X).}
+\tag{EIS-R28c.2}
+```
+
+For consecutive arcs $A,B$,
+
+```math
+\boxed{
+\operatorname{ArcCar}_w(AB)
+=(X+1)^{u(B)}\operatorname{ArcCar}_w(A)
++X^{n(A)}\operatorname{ArcCar}_w(B).}
+\tag{EIS-R28c.3}
+```
+
+Put $c:=\operatorname{Cof}_D(w)$. Every $x_t$ and
+$c_t^{\mathrm{orb}}$ has reduced denominator $c$, and
+
+```math
+\boxed{
+\operatorname{den}(\operatorname{ArcCar}_w(t,\ell;X))=c
+\qquad(1\le\ell\le n).}
+\tag{EIS-R28c.4}
+```
+
+Consequently,
+
+```math
+\boxed{
+D\mid\rho(w)
+\iff
+\text{every nonempty cyclic arc carry is integral}.}
+\tag{EIS-R28c.5}
+```
+
+**Proof.** Iterating (EIS-R28b.1) proves (EIS-R28c.2), and splitting the
+sum at the arc junction proves (EIS-R28c.3). Rotation invariance
+(EIS-R1.4) makes every $x_t$ have reduced denominator $c$. If $w_t=0$,
+$c_t^{\mathrm{orb}}=x_{t+1}$. If $w_t=1$ and $x_t=a/c$ is reduced, then
+$c_t^{\mathrm{orb}}=(a+c)/(2c)$; the recurrence makes $a+c$ even, while
+every divisor common to $(a+c)/2$ and odd $c$ would divide $a$. Thus its
+reduced denominator is again $c$. All arc coefficients lie in
+$c^{-1}\mathbb Z$, while the constant coefficient in (EIS-R28c.1) is
+$c_t^{\mathrm{orb}}$. This proves (EIS-R28c.4)--(EIS-R28c.5). $\square$
+
+**Scope note.** The current is coordinate-correct in the extended ambient
+Pascal lattice. It is not a configuration on the canonical Frobenius cells
+and supplies no legal filter or containment.
+
+## EIS-R29. Exact Ternary Genealogy And Bi-Adic Pair Budget
+
+**Status: Proved for same-fiber words of one critical type; uncapped and
+state-budget conclusions assume the displayed zero-fiber hypotheses.**
+
+Let a length-$N$, weight-$U$ suffix $s$ have one-positions
+$0\le i_1<\cdots<i_U<N$. Put
+
+```math
+\operatorname{Ter}_0(s):=0,
+\qquad
+\operatorname{Ter}_m(s)
+:=\sum_{h=0}^{m-1}2^{i_{U-h}}3^h\pmod{3^m}
+\quad(1\le m\le U),
+\tag{EIS-R29.1}
+```
+
+and define
+
+```math
+\operatorname{tdepth}_U(s,t)
+:=\max\{0\le m\le U:
+\operatorname{Ter}_m(s)=\operatorname{Ter}_m(t)\pmod{3^m}\}.
+\tag{EIS-R29.2}
+```
+
+### EIS-R29a. Capped Same-Fiber Genealogy
+
+Suppose $w_i=p_is_i$ and $w_j=p_js_j$ lie in one full-$D$ fiber and one
+critical type, where
+
+```math
+|p_i|=|p_j|=k,
+\quad |p_i|_1=|p_j|_1=A,
+\quad |s_i|=|s_j|=N,
+\quad |s_i|_1=|s_j|_1=U.
+```
+
+For $i\ne j$ put
+
+```math
+q_{ij}:=\frac{\rho(w_i)-\rho(w_j)}D\in\mathbb Z\setminus\{0\},
+```
+
+and use $\operatorname{lcp}(p,p):=k$. Then
+
+```math
+\boxed{
+\min\{\nu_3(q_{ij}),U\}
+=\operatorname{tdepth}_U(s_i,s_j),}
+\tag{EIS-R29a.1}
+```
+
+```math
+\boxed{
+\min\{\nu_2(q_{ij}),k\}
+=\operatorname{lcp}(p_i,p_j).}
+\tag{EIS-R29a.2}
+```
+
+If $p_i\ne p_j$, the minimum in (EIS-R29a.2) is unnecessary.
+
+**Proof.** Only the final $m$ one-contributions to $\rho(s)$ survive modulo
+$3^m$, so $\rho(s)\equiv\operatorname{Ter}_m(s)\pmod{3^m}$. The
+concatenation identity and $D\equiv2^n\pmod{3^U}$ give
+
+```math
+q_{ij}\equiv2^{k-n}(\rho(s_i)-\rho(s_j))\pmod{3^U},
+```
+
+which proves (EIS-R29a.1). Modulo $2^k$ the same identity gives
+
+```math
+q_{ij}D\equiv3^U(\rho(p_i)-\rho(p_j))\pmod{2^k}.
+```
+
+Both multipliers are odd, and `EIS-R23c.1` supplies the prefix valuation when
+the prefixes differ. Equality of the prefixes gives divisibility by $2^k$.
+This proves (EIS-R29a.2). $\square$
+
+### EIS-R29b. Uncapped Zero-Fiber Genealogy
+
+Let
+
+```math
+B_{n,u}:=(\lambda_3-1)u+d_2(D),
+\qquad \lambda_3:=\log_2 3.
+\tag{EIS-R29b.1}
+```
+
+For distinct zero-fiber words of one critical type, $q_{ij}=x_i-x_j$ and
+$p_i\ne p_j$ by `EIS-R22a`. If
+
+```math
+\lambda_3U>B_{n,u},
+\tag{EIS-R29b.2}
+```
+
+then
+
+```math
+\boxed{
+\nu_3(x_i-x_j)=\operatorname{tdepth}_U(s_i,s_j),
+\qquad
+\nu_2(x_i-x_j)=\operatorname{lcp}(p_i,p_j).}
+\tag{EIS-R29b.3}
+```
+
+A row-level sufficient condition for (EIS-R29b.2) at every feasible
+first-critical type is
+
+```math
+\boxed{
+(2-\lambda_3)u
+>(\lambda_3+2)d_2(D)+2\lambda_3.}
+\tag{EIS-R29b.4}
+```
+
+Under (EIS-R29b.2), put
+
+```math
+a_{ij}:=\operatorname{lcp}(p_i,p_j),
+\qquad
+b_{ij}:=\operatorname{tdepth}_U(s_i,s_j).
+```
+
+Every distinct pair obeys the exact zero-specific budget
+
+```math
+\boxed{
+a_{ij}+\lambda_3b_{ij}<B_{n,u}.}
+\tag{EIS-R29b.5}
+```
+
+**Proof.** `EIS-R23d.1` gives $0<x_i<2^{B_{n,u}}$, hence
+$|x_i-x_j|<2^{B_{n,u}}$. Under (EIS-R29b.2), a nonzero difference cannot be
+divisible by $3^U$, proving the uncapped ternary identity. First crossing
+gives $\sigma<u+d_2(D)+2$, while $A\le\sigma/2$, so
+
+```math
+U=u-A>\frac{u-d_2(D)-2}{2}.
+```
+
+Inequality (EIS-R29b.4) makes its ternary logarithm exceed $B_{n,u}$.
+Finally $2^{a_{ij}}3^{b_{ij}}\mid x_i-x_j$ and the strict state-difference
+bound prove (EIS-R29b.5). $\square$
+
+### EIS-R29c. Joint Triple Types
+
+For three distinct zero states, both arrays
+
+```math
+(a_{12},a_{13},a_{23}),
+\qquad
+(b_{12},b_{13},b_{23})
+\tag{EIS-R29c.1}
+```
+
+are ultrametric valuation arrays: in each, the minimum occurs at least twice.
+Each array is therefore either all tied or has one exceptional close pair.
+The joint type is exactly one of:
+
+1. tied at both primes;
+2. one-sided, with an exceptional pair at exactly one prime;
+3. aligned, with the same exceptional pair at both primes; or
+4. transverse, with different exceptional pairs.
+
+Every pair, including the two crossed pairs in the transverse case, must
+satisfy (EIS-R29b.5).
+
+**Proof.** For any prime $p$, the nonarchimedean inequality applied to
+$(x_1-x_2)+(x_2-x_3)=x_1-x_3$ forces the minimum of the three $p$-adic
+valuations to occur at least twice. The four cases enumerate whether the two
+possible exceptional-pair sets are empty, equal, or distinct. $\square$
+
+### EIS-R29d. No Ternary Bit-Suffix Or Jet Rule
+
+For every $m\ge1$, put $L_m:=2\cdot3^{m-1}$ and
+
+```math
+s_m:=0^{L_m}1^m,
+\qquad
+t_m:=1^m0^{L_m}.
+```
+
+Their reverse jets differ at degree zero, but
+
+```math
+\boxed{
+\rho(s_m)\equiv\rho(t_m)\pmod{3^m},
+\qquad
+\operatorname{tdepth}_m(s_m,t_m)=m.}
+\tag{EIS-R29d.1}
+```
+
+**Proof.** The one-positions of $s_m$ are obtained from those of $t_m$ by
+translation by $L_m$. Since the order of $2$ modulo $3^m$ is
+$2\cdot3^{m-1}$, $2^{L_m}\equiv1\pmod{3^m}$. The terminal bits differ,
+proving the reverse-jet assertion. $\square$
+
+**Discussion.** Ternary depth is an exact arithmetic suffix code, not a
+longest-common-bit-suffix statistic. A useful zero theorem must couple it to
+the integral state, cyclic placement, or legality.
+
+## EIS-R30. Signed Canonical-Frobenius Polynomial Obstruction
+
+**Status: Proved for the signed integer lattice on the canonical positive
+Frobenius cells. Positive, incidence, filter, containment, and decoding
+conclusions are not claimed.**
+
+Let
+
+```math
+\mathcal T_{u,z}
+:=\{(a,b)\in\mathbb Z_{>0}^2:
+a<z,\ b<u,\ au+bz<uz\}.
+```
+
+Define the restriction of the ambient Pascal map
+
+```math
+\operatorname{Pas}^{\mathrm{leg}}_{u,z}:
+\mathbb Z^{\mathcal T_{u,z}}
+\longrightarrow\mathbb Z[X]_{\le n-1},
+\qquad
+\operatorname{Pas}^{\mathrm{leg}}_{u,z}(\mathbf e_{a,b})
+:=X^{u+a-b}(X+1)^b,
+\tag{EIS-R30.1}
+```
+
+and put
+
+```math
+\operatorname{Span}^{\mathrm{leg}}_{u,z}
+:=\operatorname{im}\operatorname{Pas}^{\mathrm{leg}}_{u,z}.
+\tag{EIS-R30.2}
+```
+
+For $F\in\mathbb Z[X]_{\le n-1}$ define
+
+```math
+\operatorname{RelPoly}_{u,z}(F)
+:=F+\operatorname{Span}^{\mathrm{leg}}_{u,z}.
+\tag{EIS-R30.3}
+```
+
+Then
+
+```math
+\boxed{
+\operatorname{RelPoly}_{u,z}(F)=0
+\iff
+\exists\eta\in\mathbb Z^{\mathcal T_{u,z}}:
+\operatorname{Pas}^{\mathrm{leg}}_{u,z}(\eta)=F.}
+\tag{EIS-R30.4}
+```
+
+This membership is decidable by the Hermite or Smith normal form of the
+integer coefficient matrix in (EIS-R30.1). Moreover,
+
+```math
+\boxed{
+\operatorname{Pas}^{\mathrm{leg}}_{u,z}(\eta)(2)=24S_+(\eta),}
+\tag{EIS-R30.5}
+```
+
+so a source intended to realize mass $mD$ must satisfy $F(2)=24mD$.
+
+**Proof.** Equation (EIS-R30.4) is the kernel criterion for the quotient by
+the displayed integer image. Equation (EIS-R30.5) is the canonical cell
+weight identity (EIS-R18.4). Integer-lattice membership is exactly the
+standard HNF/SNF problem for the finite coefficient matrix. $\square$
+
+### EIS-R30a. Rootwise Polynomial Transport
+
+For $w=bv$,
+
+```math
+\boxed{
+\operatorname{Num}_{0v}=X\operatorname{Num}_{v0},}
+\tag{EIS-R30a.1}
+```
+
+```math
+\boxed{
+(X+1)\operatorname{Num}_{1v}
+-X\operatorname{Num}_{v1}
+=-\operatorname{Det}_{n,u}.}
+\tag{EIS-R30a.2}
+```
+
+Thus every rooted source may be transported in its exact polynomial chart
+before applying (EIS-R30.3), with no reflected Frobenius-cell identification.
+
+**Proof.** Expand (EIS-R17.1) after moving the initial bit to the end. For an
+initial zero every occupied exponent increases by one. For an initial one,
+the leading contribution is $(X+1)^{u-1}$ and direct cancellation leaves
+$(X+1)^u-X^n=-\operatorname{Det}_{n,u}$. $\square$
+
+### EIS-R30b. One-Sided Hierarchy Barrier
+
+For a fixed source polynomial, the feasible source classes satisfy
+
+```math
+\boxed{
+\text{signed integer realization}
+\supseteq
+\text{nonnegative integer realization}
+\supseteq
+\text{$0/1$ cell realization}
+\supseteq
+\text{ideal/filter incidence realization}
+\supseteq
+\text{neutral contained filter with decoded child}.}
+\tag{EIS-R30b.1}
+```
+
+A nonzero class in (EIS-R30.3) obstructs every stronger layer. A zero class
+opens only the nonnegative integer layer. No abelian quotient can have
+vanishing exactly on the nonempty upper-filter incidence vectors, because
+that set is not a subgroup: it is not closed under negation or subtraction.
+
+**Scope note.** `EIS-R30` types the signed rectification gate. It neither
+produces a positive legal object nor enters the hypotheses of `RWZ-R30`.
+
+## EIS-R31. Exact Legal Pascal Span And Free Relative Quotient
+
+**Status: Proved in the common result context with $z>1$.**
+
+Put, theorem-locally,
+
+```math
+k_{\mathrm{leg}}:=2+\left\lfloor\frac uz\right\rfloor.
+\tag{EIS-R31.1}
+```
+
+Then the signed legal image of `EIS-R30` is exactly
+
+```math
+\boxed{
+\operatorname{Span}^{\mathrm{leg}}_{u,z}
+=X^{k_{\mathrm{leg}}}(X+1)
+\mathbb Z[X]_{\le n-k_{\mathrm{leg}}-2}.}
+\tag{EIS-R31.2}
+```
+
+Consequently, for $F(X)=\sum_{j=0}^{n-1}c_jX^j$,
+
+```math
+\boxed{
+\operatorname{RelPoly}_{u,z}(F)=0
+\iff
+c_0=\cdots=c_{k_{\mathrm{leg}}-1}=0
+\ \land\ F(-1)=0.}
+\tag{EIS-R31.3}
+```
+
+The image is saturated, with
+
+```math
+\boxed{
+\operatorname{rank}_{\mathbb Z}
+\operatorname{Span}^{\mathrm{leg}}_{u,z}
+=n-k_{\mathrm{leg}}-1,
+\qquad
+\mathbb Z[X]_{\le n-1}/
+\operatorname{Span}^{\mathrm{leg}}_{u,z}
+\cong\mathbb Z^{k_{\mathrm{leg}}+1}.}
+\tag{EIS-R31.4}
+```
+
+**Proof.** Write
+
+```math
+P_{a,b}:=X^{u+a-b}(X+1)^b
+\qquad((a,b)\in\mathcal T_{u,z}).
+```
+
+Since $1\le a<z$ and $\gcd(u,z)=1$, write
+$au=q_az+s_a$ with $1\le s_a<z$. The integral cell inequality gives
+
+```math
+au+bz\le uz-1
+\Longrightarrow
+b\le u-\left\lceil\frac{au+1}{z}\right\rceil
+=u-\left\lfloor\frac{au}{z}\right\rfloor-1.
+```
+
+Therefore
+
+```math
+u+a-b
+\ge a+\left\lfloor\frac{au}{z}\right\rfloor+1
+\ge2+\left\lfloor\frac uz\right\rfloor
+=k_{\mathrm{leg}}.
+```
+
+Every $b$ is positive and $\deg P_{a,b}=u+a\le n-1$, proving the inclusion
+from left to right in (EIS-R31.2).
+
+For the reverse inclusion, put $Q_j:=X^j(X+1)$. If
+$u\le j\le n-2$, then $(a,b)=(j-u+1,1)$ is legal because
+
+```math
+1\le a\le z-1,
+\qquad
+au+z\le(z-1)u+z<uz,
+```
+
+and $P_{a,1}=Q_j$. If $k_{\mathrm{leg}}\le j\le u-1$, put
+$a=1$ and $b=u+1-j$. The lower bound on $j$ gives
+
+```math
+2\le b\le u-\left\lfloor\frac uz\right\rfloor-1,
+```
+
+which is exactly the legal range for $(1,b)$. Moreover,
+
+```math
+P_{1,b}
+=Q_j(X+1)^{b-1}
+=Q_j+\sum_{h=1}^{b-1}\binom{b-1}{h}Q_{j+h}.
+\tag{EIS-R31.5}
+```
+
+Descending induction on $j$, starting from the already obtained
+$Q_u,\ldots,Q_{n-2}$, now gives every
+$Q_j$ with $k_{\mathrm{leg}}\le j\le n-2$. These $Q_j$ form a basis of the
+right side of (EIS-R31.2), proving equality.
+
+Divisibility by $X^{k_{\mathrm{leg}}}$ is equivalent to the displayed low-
+coefficient vanishings, and the remaining factor is divisible by $X+1$ iff
+$F(-1)=0$. This proves (EIS-R31.3). Finally, the homomorphism
+
+```math
+F\longmapsto(c_0,\ldots,c_{k_{\mathrm{leg}}-1},F(-1))
+\in\mathbb Z^{k_{\mathrm{leg}}+1}
+```
+
+is surjective and has kernel (EIS-R31.2), proving saturation, rank, and
+(EIS-R31.4). $\square$
+
+**Discussion.** The signed obstruction has no torsion and requires no
+rowwise HNF/SNF calculation. Equations (EIS-R31.2)--(EIS-R31.3) do not
+produce a nonnegative, $0/1$, ideal/filter, neutral, contained, or decoded
+realization.
+
+## EIS-R32. Universal Signed Obstruction For The Raw Cyclic Carry
+
+**Status: Proved in the common result context with $z>1$.**
+
+For every rooted word $w$, put
+
+```math
+\widehat{\operatorname{Car}}_w
+:=\operatorname{Cof}_D(w)\operatorname{Car}^{\mathbb Q}_w
+\in\mathbb Z_{>0}[X].
+\tag{EIS-R32.1}
+```
+
+Then
+
+```math
+\boxed{
+\operatorname{RelPoly}_{u,z}
+(\widehat{\operatorname{Car}}_w)\ne0.}
+\tag{EIS-R32.2}
+```
+
+In particular, on the full-$D$ zero fiber,
+
+```math
+\boxed{
+D\mid\rho(w)
+\Longrightarrow
+\operatorname{RelPoly}_{u,z}
+(\operatorname{Car}_w)\ne0.}
+\tag{EIS-R32.3}
+```
+
+**Proof.** `EIS-R26b` gives (EIS-R32.1), degree at most $n-1$, and strict
+positivity of every coefficient. Hence
+
+```math
+[X^0]\widehat{\operatorname{Car}}_w>0.
+```
+
+But `EIS-R31.3` requires the constant coefficient of every member of
+$\operatorname{Span}^{\mathrm{leg}}_{u,z}$ to vanish. This proves
+(EIS-R32.2); on the zero fiber
+$\operatorname{Cof}_D(w)=1$, giving (EIS-R32.3). $\square$
+
+**Discussion.** This excludes direct signed realization of the raw positive
+cyclic carry on the canonical legal Frobenius cells. It does not exclude a
+different source obtained by a proved boundary, subtraction, relative
+normalization, or other transformation; such an operation must specify its
+root chart, integrality, rerooting law, and legal meaning independently.
+
+## EIS-R33. Canonical Signed Legal Projection
+
+**Status: Proved in the common result context with $z>1$.**
+
+Let $k:=2+\lfloor u/z\rfloor=k_{\mathrm{leg}}$ as in `EIS-R31`. For
+$F\in\mathbb Z[X]_{\le n-1}$, define
+
+```math
+\operatorname{Low}_{<k}(F)
+:=\sum_{j=0}^{k-1}[X^j]F\,X^j,
+\qquad
+F_{\ge k}:=F-\operatorname{Low}_{<k}(F),
+\tag{EIS-R33.1}
+```
+
+and
+
+```math
+\boxed{
+\operatorname{Proj}^{\mathrm{leg}}_{u,z}(F)
+:=F_{\ge k}-(-1)^kF_{\ge k}(-1)X^k.}
+\tag{EIS-R33.2}
+```
+
+Then
+
+```math
+\boxed{
+\operatorname{Proj}^{\mathrm{leg}}_{u,z}(F)
+\in\operatorname{Span}^{\mathrm{leg}}_{u,z},
+\qquad
+F-\operatorname{Proj}^{\mathrm{leg}}_{u,z}(F)
+=\operatorname{Low}_{<k}(F)+(-1)^kF_{\ge k}(-1)X^k.}
+\tag{EIS-R33.3}
+```
+
+Moreover,
+
+```math
+\boxed{
+\mathbb Z[X]_{\le n-1}
+=\operatorname{Span}^{\mathrm{leg}}_{u,z}
+\oplus
+\left(
+\mathbb Z[X]_{<k}\oplus\mathbb ZX^k
+\right),}
+\tag{EIS-R33.4}
+```
+
+and $\operatorname{Proj}^{\mathrm{leg}}_{u,z}$ is the associated
+$\mathbb Z$-linear idempotent projection.
+
+**Proof.** The polynomial in (EIS-R33.2) has no terms below degree $k$, and
+its value at $-1$ is zero. `EIS-R31.3` therefore puts it in the signed legal
+span. Subtraction gives (EIS-R33.3). If $F$ is already in that span, then
+$F_{\ge k}=F$ and $F(-1)=0$, so the map fixes $F$. Its residual lies in the
+displayed rank-$(k+1)$ complement, which intersects the legal span trivially
+by `EIS-R31.3`; this proves (EIS-R33.4) and idempotence. $\square$
+
+**Discussion.** The projection solves only the signed linear rectification
+problem. It does not produce nonnegative coefficients, $0/1$ incidence, an
+ideal or filter, containment, neutrality, decoding, or rerooting-compatible
+legal data. The $F(-1)$ coordinate records cancellation present in a whole
+Pascal character and generally lost after splitting it into interval
+summands.
+
+## EIS-R34. Covariant Rooted-Ball Arc Kernel
+
+**Status: Proved for every rooted word in the common result context.**
+
+For $R\in\mathbb Z_{\ge0}$ with $R\le(D-1)/2$, put
+
+```math
+\operatorname{Ball}_D(R)
+:=\{y\in\mathbb Z/D\mathbb Z:
+|\operatorname{cent}_D(y)|\le R\}.
+\tag{EIS-R34.1}
+```
+
+Here $\operatorname{cent}_D(y)$ is the unique integer representative of
+$y$ in $(-D/2,D/2]$.
+
+For the length-$j$ prefix $w[0:j]$, define
+
+```math
+\operatorname{RotMul}_j(w)
+:=3^{|w[0:j]|_1}2^{-j}
+\in(\mathbb Z/D\mathbb Z)^\times.
+\tag{EIS-R34.2}
+```
+
+Then `EIS-R1.2` gives
+$\rho_j(w)\equiv\operatorname{RotMul}_j(w)\rho_0(w)\pmod D$. Define
+
+```math
+\operatorname{HitKer}_{w,R}(y)
+:=\sum_{j=0}^{n-1}
+\mathbf1_{\operatorname{Ball}_D(R)}
+(\operatorname{RotMul}_j(w)y).
+\tag{EIS-R34.3}
+```
+
+### EIS-R34a. Covariant Centering
+
+For a target $\zeta\in\mathbb Z/D\mathbb Z$,
+
+```math
+\boxed{
+\sum_{j=0}^{n-1}
+\mathbf1_{\operatorname{Ball}_D(R)}
+\left(
+\rho_j(w)-\operatorname{RotMul}_j(w)\zeta
+\right)
+=\operatorname{HitKer}_{w,R}(\rho_0(w)-\zeta).}
+\tag{EIS-R34a.1}
+```
+
+In the base-root coordinate, fixed and covariant targets respectively have
+centers
+
+```math
+\operatorname{RotMul}_j(w)^{-1}\zeta,
+\qquad
+\zeta.
+\tag{EIS-R34a.2}
+```
+
+**Proof.** Factor $\operatorname{RotMul}_j(w)$ from the covariant
+difference. Pulling the ball back by this unit gives the two centers in
+(EIS-R34a.2). $\square$
+
+### EIS-R34b. Exact Arc Overlap And No-Wrap Law
+
+For roots $j,k$, let the oriented cyclic arc from $j$ to $k$ have length
+$\ell$ and contain $v$ one-bits. Define
+
+```math
+\operatorname{ArcOv}_{\ell,v}(R)
+:=\left|
+\operatorname{Ball}_D(R)
+\cap
+(3^v2^{-\ell})^{-1}\operatorname{Ball}_D(R)
+\right|.
+\tag{EIS-R34b.1}
+```
+
+**Bound Result.** Equivalently,
+
+```math
+\boxed{
+\operatorname{ArcOv}_{\ell,v}(R)
+=\#\{(x,y)\in[-R,R]^2:
+3^vx\equiv2^\ell y\pmod D\}.}
+\tag{EIS-R34b.2}
+```
+
+If
+
+```math
+(3^v+2^\ell)R<D,
+\tag{EIS-R34b.3}
+```
+
+then
+
+```math
+\boxed{
+\operatorname{ArcOv}_{\ell,v}(R)
+=2\left\lfloor
+\frac{R}{\max(2^\ell,3^v)}
+\right\rfloor+1.}
+\tag{EIS-R34b.4}
+```
+
+In particular,
+
+```math
+\operatorname{ArcOv}_{1,0}(R)=2\left\lfloor\frac R2\right\rfloor+1
+\quad(3R<D),
+\qquad
+\operatorname{ArcOv}_{1,1}(R)=2\left\lfloor\frac R3\right\rfloor+1
+\quad(5R<D).
+\tag{EIS-R34b.5}
+```
+
+**Proof.** The multiplier ratio is
+$\operatorname{RotMul}_k\operatorname{RotMul}_j^{-1}=3^v2^{-\ell}$,
+which proves (EIS-R34b.2). Under (EIS-R34b.3), the absolute value of
+$3^vx-2^\ell y$ is less than $D$, so the congruence is equality. Coprimality
+gives $x=2^\ell t$, $y=3^vt$; counting the allowed integers $t$ proves
+(EIS-R34b.4)--(EIS-R34b.5). $\square$
+
+### EIS-R34c. Exact Target-Average Pair Count
+
+For each $j<k$, let $(\ell_{jk},v_{jk})$ be its intrinsic cyclic arc type.
+Then
+
+```math
+\boxed{
+\frac1D\sum_{\zeta\bmod D}
+\binom{\operatorname{HitKer}_{w,R}(\rho_0(w)-\zeta)}2
+=\frac1D\sum_{0\le j<k<n}
+\operatorname{ArcOv}_{\ell_{jk},v_{jk}}(R).}
+\tag{EIS-R34c.1}
+```
+
+**Proof.** Expand the binomial coefficient into pair indicators. As
+$\zeta$ varies, $\rho_0(w)-\zeta$ runs through every residue once; each pair
+sum is its arc-overlap cardinality from (EIS-R34b.1). $\square$
+
+### EIS-R34d. Centered Self-Incidence Residuals
+
+Define
+
+```math
+\operatorname{RootNbr}_w(R)
+:=\bigcup_{j=0}^{n-1}
+\operatorname{RotMul}_j(w)^{-1}\operatorname{Ball}_D(R).
+\tag{EIS-R34d.1}
+```
+
+The target-centered residuals
+
+```math
+\begin{aligned}
+\operatorname{SelfRes}_{w,\zeta}(R)
+&:=\mathbf1_{\{\rho_0(w)-\zeta\in\operatorname{RootNbr}_w(R)\}}
+-\frac{|\operatorname{RootNbr}_w(R)|}{D},\\
+\operatorname{PairRes}_{w,\zeta}(R)
+&:=\binom{\operatorname{HitKer}_{w,R}(\rho_0(w)-\zeta)}2
+-\frac1D\sum_{j<k}
+\operatorname{ArcOv}_{\ell_{jk},v_{jk}}(R)
+\end{aligned}
+\tag{EIS-R34d.2}
+```
+
+satisfy
+
+```math
+\boxed{
+\sum_{\zeta\bmod D}\operatorname{SelfRes}_{w,\zeta}(R)=0,
+\qquad
+\sum_{\zeta\bmod D}\operatorname{PairRes}_{w,\zeta}(R)=0.}
+\tag{EIS-R34d.3}
+```
+
+**Proof.** Translation by $\rho_0(w)$ makes the first indicator visit every
+element of $\operatorname{RootNbr}_w(R)$ once. The second identity is
+(EIS-R34c.1). $\square$
+
+**Discussion.** Raw covariant pair overlap is determined in target average
+by the cyclic arc census. Any target-specific small-ball claim must therefore
+use a centered residual such as (EIS-R34d.2), and pointwise behavior may still
+depend on wrapped equations
+$3^vx-2^\ell y=mD$ with $m\in\mathbb Z\setminus\{0\}$. The theorem does
+not assert that zero has a nonzero residual or that arc conditioning excludes
+it.
+
 ## Exact Open Boundary
 
 The results above do not prove zero avoidance. They leave open:
@@ -2887,13 +4100,19 @@ The results above do not prove zero avoidance. They leave open:
    form of `EIS-R18`;
 5. classification of truncated principal filters and multi-generator neutral
    filters beyond EIS-R15; and
-6. a proof of the critical-type list-two bound or a classification of
-   three-point critical intersections and their cyclic synchronization; and
+6. a proof of the critical-type list-two bound or an exclusion using the
+   exact dyadic--ternary three-point taxonomy;
 7. a canonical rooted-to-Pascal/anchored construction below the $c_*$ loss
-   budget.
+   budget that is genuinely different from the raw cyclic carry excluded by
+   `EIS-R32`.
 8. a coordinate-correct legal Frobenius rectification of the ambient rooted
    inversion circuit; reflection of the Frobenius $a$-coordinate changes the
    Pascal weight and cannot be suppressed.
+9. passage from the exact free signed criterion of `EIS-R31` to a positive,
+   $0/1$, one-sided legal filter with a decoded child; and
+10. a proved zero-specific nonvanishing or rank statement for the centered
+    rooted-ball residuals of `EIS-R34d` after conditioning on the complete
+    cyclic arc census.
 
 ## Source Map
 
@@ -2907,3 +4126,5 @@ The results above do not prove zero avoidance. They leave open:
 - [Tractability Boundary](../tractability-boundary/tractability-boundary-results.md)
 - [Cross-Row Structure](../cross-row-structure/cross-row-structure-results.md)
 - [Actual-Orbit Packing](../actual-orbit-packing/actual-orbit-packing-results.md)
+- [Hard-edge return audit](../IA-SP13.3-hard-edge-audit.md)
+- [Post-returns theory audit](../IA-post-returns-theory-audit.md)

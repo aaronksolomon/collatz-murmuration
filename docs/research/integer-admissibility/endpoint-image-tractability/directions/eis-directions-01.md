@@ -2,23 +2,23 @@
 
 Date: 2026-08-19
 
-Last reconciled: 2026-08-21 — local placement under the IA-12 cyclic
-multiscale inverse program
+Last reconciled: 2026-08-23 — carry-torsor, cyclic-section, ternary-genealogy,
+and signed-rectification theorem promotion
 
-Status: active local direction under IA Direction 12; verified strategy
-reconciliation; not a proof claim
+Status: frozen predecessor; superseded by
+[`EIS Direction 02`](./eis-directions-02.md); not a proof claim
 
 Governing IA epoch:
 [`IA Direction 12`](../../directions/ia-directions-12.md)
 
 Verified theorem layer:
-[`EIS-R1`--`EIS-R25`](../endpoint-image-results.md)
+[`EIS-R1`--`EIS-R30`](../endpoint-image-results.md)
 
 Active compute companion:
-[`IA12-CDIR-01`](../../compute-directions/IA12-CDIR-01.md)
+[`IA12-CDIR-02`](../../compute-directions/IA12-CDIR-02.md)
 
 Intake audit:
-[`EIS-D12-return-audit.md`](../EIS-D12-return-audit.md)
+[`hard-edge return audit`](../../IA-SP13.3-hard-edge-audit.md)
 
 ## 1. Reset Within Direction 12
 
@@ -74,6 +74,13 @@ Accordingly, the IA-12 priority ordering supersedes the older local ordering
 below where they conflict: cyclic classification, zero-specific replica
 freshness, and anchored compression are P0; legal containment is guarded and
 terminal.
+
+`EIS-R26`--`EIS-R30` sharpen the hard edge. Pair carries cancel the absolute
+carry coset, and reverse-jet depth fixes centered-core degree. The intrinsic
+zero-anchored source is instead the positive cyclic carry section, whose exact
+denominator is $\operatorname{Cof}_D$. Exact ternary genealogy and signed
+canonical-Frobenius membership are now available, while the positive
+one-sided legal interface remains open.
 
 ## 2. Exact Organizing Objects
 
@@ -152,10 +159,12 @@ insufficient without a target-specific inverse upgrade.
 
 ### C. Anchored Full-$D$ Compression — P0
 
-Retain the one-sign-change target polynomial, positive carry, reverse-run jet,
-moving-core coordinates, and the $c_*$ loss budget. Seek a norm, recurrence,
-selected resolution, or exact complexity collapse whose globalization cost
-is below $c_*n+o(n)$.
+Retain the one-sign-change target polynomial, absolute rational carry coset,
+cyclic arc carries, moving-core coordinates, and the $c_*$ loss budget. Do
+not count reverse-jet depth, centered-core degree/span, or the universal
+$q\operatorname{CarKer}_{n,u}$ backbone independently. Seek a residual
+interior-arrangement or cyclic-state collapse whose globalization cost is
+below $c_*n+o(n)$.
 
 ### D. Growing-Modulus Transition — P1, Diagnostic
 
@@ -166,8 +175,10 @@ architecture.
 
 ### E. Legal Cyclic Rectification — P1, Guarded
 
-Use `EIS-R15` and `EIS-R25` only under their exact ambient hypotheses while
-seeking a coordinate-correct map into the canonical legal Frobenius domain.
+Use the `EIS-R28` cyclic carry section as the zero-anchored source and
+`EIS-R30` as the signed integer-lattice gate. Then test nonnegative, $0/1$,
+filter, neutrality, containment, and decoding layers separately. Use
+`EIS-R15` and `EIS-R25` only under their exact ambient hypotheses.
 For the `EIS-R15` rectangle this includes
 
 ```math
@@ -175,8 +186,8 @@ For the `EIS-R15` rectangle this includes
 ```
 
 together with the decoded-rung, higher-skip, and common-prefix restrictions.
-Reflection, ambient rectangles, and signed exchange do not by themselves
-produce a legal contained object.
+Reflection, ambient rectangles, a zero signed class, and signed exchange do
+not by themselves produce a legal contained object.
 
 ### F. Refinement Confluence Gate — P1, Optional
 
@@ -186,12 +197,36 @@ unique sink. The outcomes are: unique normal form; generated but
 nonconfluent equivalence; or incomplete generation. No broader refinement
 program proceeds without this gate.
 
-### G. Hard-Survivor Atlas — Compute Companion
+### G. Structural-Coupling Discriminants — Compute Companion
 
-EIS owns the initial exact, frontier, cyclic-replica, and anchored phases of
-[`IA12-CDIR-01`](../../compute-directions/IA12-CDIR-01.md). Preserve the
-Pareto-hard witnesses and the first exact layer eliminating each candidate;
-do not reduce the program to a scalar score or an empty-zero report.
+The predecessor exact, frontier, cyclic-replica, and anchored phases are
+complete and frozen in `IA12-CDIR-01`. Under
+[`IA12-CDIR-02`](../../compute-directions/IA12-CDIR-02.md), EIS owns the
+completed conditional-information and nonzero joint-valuation controls and
+any later typed prelegal relative-boundary phase. Both completed controls
+stopped without opening a larger census.
+
+### H. Row-Scale Full-$D$ Diagnostics — P1, Active Compute Companion
+
+[`IA12-CDIR-03`](../../compute-directions/IA12-CDIR-03.md) supersedes the
+completed structural-coupling companion. Its exact RT-0 calibration exhausts
+the $22$ pinned rows through $n=23$. Every row has empty rooted zero fiber and
+maximum rooted multiplicity below $n$, but the rooted nearest-zero distance
+remains in $[1,6]$ and is order one after local-density normalization.
+
+For a later matched-row target/control comparison retain
+
+```math
+G_0^{\rm root}=\Delta_0^{\rm root}\frac{nN_{u,z}}D,
+\qquad
+R_t^{\rm root}=\left\lfloor\frac{tD}{nN_{u,z}}\right\rfloor,
+\tag{EIS-D01.6}
+```
+
+together with the canonical analogues. RT-1 is typable but remains unrun and
+unauthorized. Do not infer target repulsion from $\Delta_0/D\to0$, pool
+unmatched determinant families, or treat the boundary cut's near-full AP-run
+count as an independent state transition.
 
 ## 4. Stopped Or Demoted Work
 
@@ -206,11 +241,17 @@ do not reduce the program to a scalar score or an empty-zero report.
 
 ## 5. Computation Gate
 
-No computation is active. `IA12-CDIR-01` governs the accepted finer design,
-but every phase requires separate authorization and an EIS preregistration.
-EIS is the initial owner of its Phases 01--04. The existing-data `EIS-R7.1`
-rewrite-graph sink audit remains an eligible optional infrastructure check;
-it is not the primary abstraction-discovery computation.
+`IA12-CDIR-03` is active. RT-0 is complete; its factual return is
+[`EIS Row Transition 01`](../compute-returns/2026-08-24-EIS-rowtrans-01.md).
+RT-1 requires separate authorization and preregistration, and RT-2 remains
+blocked on a nontrivial RT-1 outcome. No process is active.
+
+The completed `IA12-CDIR-02` phases remain closed at their recorded stops.
+The same-necklace zero valuation source, non-temporal Farey interface,
+coordinate-correct relative source, and positive/categorical rectification
+layers remain theory-gated. The existing-data `EIS-R7.1` rewrite-graph sink
+audit remains an eligible optional infrastructure check; it is not the
+primary abstraction-discovery computation.
 
 Any divisor-occupancy probe must preregister the exact divisor regime,
 rooting convention, arithmetic model, comparison to $N_{u,z}/M$, and a
@@ -225,4 +266,6 @@ substitute for the hard-survivor phases.
 small-modulus target geometry and does not imply a full-$D$ target exists.
 `EIS-R15` requires an ambient rectangle contained in the legal ideal and does
 not classify arbitrary principal relative filters. No theorem here excludes
-the distinguished full-$D$ target or a positive cycle.
+the distinguished full-$D$ target or a positive cycle. `EIS-R30` decides only
+signed polynomial membership, and `EIS-R28` supplies an ambient current rather
+than a canonical legal filter.
