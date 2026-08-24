@@ -2,11 +2,11 @@
 
 Date: 2026-08-19
 
-Last reconciled: 2026-08-21 — cyclic multiscale inverse program and
-hard-survivor compute companion accepted in epoch
+Last reconciled: 2026-08-24 — exact row-scale calibration accepted under the
+growing-modulus diagnostic
 
-Status: active working IA direction; verified strategy reconciliation; not a
-proof claim
+Status: frozen predecessor; superseded by
+[`IA Direction 13`](./ia-directions-13.md); not a proof claim
 
 Supersedes:
 [`ia-directions-11.md`](./ia-directions-11.md)
@@ -16,15 +16,22 @@ Major-reset source and verification:
 - [`target-anchored mass/CRT reset`](../snapshots/ia-mass-crt-reset-2026-08-18.md)
 - [`mass/target theory-return audit`](../endpoint-image-tractability/EIS-mass-return-audit.md)
 - [`modulus-scale theory-return audit`](../endpoint-image-tractability/EIS-D12-return-audit.md)
+- [`Packet-13.3 unification-return audit`](../IA-SP13.3-unification-audit.md)
+- [`Packet-13.3 hard-edge return audit`](../IA-SP13.3-hard-edge-audit.md)
+- [`Borel–Hall theory-return audit`](../borel-hall-categorification/BHC-return-audit.md)
+- [`row-scale transition synthesis`](../snapshots/ia-row-transition-2026-08-24.md)
 
 Current in-epoch compute companion:
-[`IA12-CDIR-01`](../compute-directions/IA12-CDIR-01.md)
+[`IA12-CDIR-03`](../compute-directions/IA12-CDIR-03.md)
 
 Active workspace:
 [`Endpoint Image Tractability`](../endpoint-image-tractability/)
 
 Active local strategy:
 [`EIS Direction 01`](../endpoint-image-tractability/directions/eis-directions-01.md)
+
+Guarded categorical strategy:
+[`BHC Direction 01`](../borel-hall-categorification/directions/bhc-directions-01.md)
 
 Current theorem layer:
 [`Endpoint Coverage And Synchronization Results`](../endpoint-image-tractability/endpoint-image-results.md)
@@ -132,14 +139,199 @@ layers produce a legal one-sided object; they are not the default center of
 the program.
 
 The governing exploratory principle is **inverse Occam**: computation should
-seek objects that survive the largest number of independent exact
+seek objects that survive the largest number of exact, nonredundant
 constraints, not average behavior or another empty finite zero census. The
 surviving Pareto-hard pseudocounterexamples are expected to expose either a
 missing coupling or the need for a genuinely higher-dimensional abstraction.
-The detailed cross-workspace computation design and outcome-routing rules are
-maintained in
-[`IA12-CDIR-01`](../compute-directions/IA12-CDIR-01.md); that document is a
-program specification, not authorization to run a probe.
+The first hard-survivor compute epoch is frozen in
+[`IA12-CDIR-01`](../compute-directions/IA12-CDIR-01.md) after completed
+Phases 01--04. Its structural-coupling successor
+[`IA12-CDIR-02`](../compute-directions/IA12-CDIR-02.md) is also complete and
+frozen. The active row-scale diagnostic is
+[`IA12-CDIR-03`](../compute-directions/IA12-CDIR-03.md); no compute direction
+is itself authorization to run a probe.
+
+### 1.3 In-Epoch Structural Unification
+
+The audited Packet-13.3 unification return does not replace the cyclic
+multiscale program and does not open Direction 13. It supplies a sharper
+common description of why the existing coordinates agree. For
+
+```math
+B_0=\begin{pmatrix}1&0\\0&2\end{pmatrix},
+\qquad
+B_1=\begin{pmatrix}3&1\\0&2\end{pmatrix},
+\qquad
+U_x=\begin{pmatrix}1&x\\0&1\end{pmatrix},
+```
+
+the established triangular monodromy theorem gives
+
+```math
+M_w=B_{w_{n-1}}\cdots B_{w_0}
+=\begin{pmatrix}3^u&\rho(w)\\0&2^n\end{pmatrix},
+\qquad
+U_x^{-1}M_wU_x
+=\begin{pmatrix}3^u&\rho(w)-Dx\\0&2^n\end{pmatrix},
+\tag{IA-12.0c}
+```
+
+and therefore
+
+```math
+\boxed{
+D\mid\rho(w)
+\iff
+M_w\text{ splits by an integral unipotent conjugacy}.}
+\tag{IA-12.0d}
+```
+
+For a decoded cyclic state sequence,
+
+```math
+U_{x_{t+1}}^{-1}B_{w_t}U_{x_t}
+=\operatorname{diag}(3^{w_t},2)
+\iff
+2x_{t+1}=3^{w_t}x_t+w_t.
+\tag{IA-12.0e}
+```
+
+The live problem can consequently be organized by three information layers:
+
+| Layer | Exact established coordinate | Information lost when isolated |
+|---|---|---|
+| Arithmetic holonomy | $\rho(w)\bmod D$, the cyclic cokernel, or integral splitting of $M_w$ | legal support and positive state genealogy |
+| Catalan legality | $J(P_{u,z})$, legal bridges, semimodules, and injective $S_+$ | the distinguished full-$D$ hit and cyclic state realization |
+| Integral cyclic state | branchwise gauge $(x_t)$, carry, prefix/suffix CRT state, and contact states | a producer of a legal zero or legal comparison object |
+
+These are analytically distinct information layers, not asserted logically
+independent predicates. The bridge, ideal, semimodule, flat-core, mask,
+residual, and mass forms are charts on the legal splitting problem; their
+number is not evidence for independent codimension.
+
+The established tractability boundary is correspondingly a loss atlas:
+
+1. fixed-row additive invariants collapse to the one cyclic obstruction;
+2. exact reconstruction represents every class and is not zero-selective;
+3. fixed-$M$ mixing and saturation are not uniform at $M=D$;
+4. translation-blind fiber statistics do not identify the zero label;
+5. ambient Pascal relations do not preserve canonical legal support;
+6. canonical rooting discards the rotation multiplicity supplied by one
+   hypothetical cycle; and
+7. scalar quotient order does not control correlated absolute contact states.
+
+This leaves three discharge architectures inside the existing epoch:
+
+```math
+\boxed{
+\text{pointwise full-}D\text{ exclusion}
+\quad\text{or}\quad
+\text{equivariant cyclic self-amplification}
+\quad\text{or}\quad
+\text{produced legal comparison and descent}.}
+\tag{IA-12.0f}
+```
+
+The second remains primary because one hypothetical cycle supplies its full
+rotation orbit; the third remains terminal because no theorem supplies a
+second comparable canonical zero. The return's bi-adic triple,
+equivariant/cylindric legal atlas, Farey defect renormalization, and formal
+method-class lower bound are candidate refinements of the debts below, not
+new results. `EIS-R29` now supplies an exact last-one ternary code and repaired
+joint valuation taxonomy; it also proves that no ternary longest-common-bit-
+suffix or reverse-jet-only rule can replace that code.
+
+### 1.4 In-Epoch Carry-Torsor Reconciliation
+
+The audited hard-edge return identifies the missing absolute datum in the
+completed pair lift. `EIS-R26` gives
+
+```math
+\operatorname{Car}^{\mathbb Q}_w
+=\operatorname{NumDD}_w
++\frac{\rho(w)}D\operatorname{CarKer}_{n,u},
+\qquad
+\operatorname{den}(\operatorname{Car}^{\mathbb Q}_w)
+=\operatorname{Cof}_D(w).
+\tag{IA-12.0g}
+```
+
+Within one endpoint fiber, every pair carry cancels the common fractional
+coset. After removing the universal quotient backbone,
+
+```math
+C_\Delta^\circ
+=C_\Delta-q\operatorname{CarKer}_{n,u}
+=\operatorname{NumDD}_{w^+}-\operatorname{NumDD}_{w^-},
+\qquad
+\deg C_\Delta^\circ=n-2-d_{\mathrm{jet}}.
+\tag{IA-12.0h}
+```
+
+Thus shallow reverse-jet separation and row-scale centered-core degree are
+one reciprocal datum, not two independent restrictions. Pair differences
+retain word-shape geometry but cannot decide whether their erased affine
+carry coset is integral.
+
+The stronger zero-anchored source is the positive cyclic carry section of
+`EIS-R28`: it retains the absolute cofactor denominator, rational or integral
+state genealogy, exact rerooting, and every concatenating cyclic arc. Its
+ambient Pascal current is coordinate-correct but not canonically legal. The
+live coupling target is therefore
+
+```math
+\boxed{
+\text{integral positive cyclic carry section}
++\text{canonical Catalan legality}
+\Longrightarrow
+\begin{cases}
+\text{bi-adic pair-budget failure},\\
+\text{nonzero signed legal class},\\
+\text{or a positive one-sided neutral producer}.
+\end{cases}}
+\tag{IA-12.0i}
+```
+
+This remains an open trichotomy. `EIS-R30` proves only the signed
+integer-lattice test; positivity, $0/1$ incidence, filter closure, containment,
+and decoding are strictly later layers.
+
+### 1.5 In-Epoch Borel–Hall Categorification Interface
+
+The audited BHC return supplies a precise categorical lift of the ambient
+Pascal layer without establishing a Langlands correspondence. `BHC-R1` proves
+
+```math
+\mathscr G_u^{\mathrm{Pas}}/\ker\operatorname{Pas}_u
+\cong K_0(\operatorname{Rep}_{u,\ge0}^{\mathrm{Pas}}),
+\tag{IA-12.0j}
+```
+
+where the local Pascal relation is induced by a short exact sequence of
+nonnegative-weight representations of
+$B^{\mathrm{aff}}=\mathbb G_a\rtimes\mathbb G_m$. On a full-$D$ zero,
+`BHC-R4` lifts the positive carry current to an actual object
+
+```math
+\operatorname{CarObj}_w
+=\bigoplus_t\operatorname{PasRep}_{a_t,b_t}^{\oplus c_t^{\mathrm{orb}}},
+\qquad
+\operatorname{ch}[\operatorname{CarObj}_w]
+=\operatorname{Car}_{w,\rho(w)/D}.
+\tag{IA-12.0k}
+```
+
+`BHC-R3` also gives a common index set between legal profiles and
+Piontkowski cells through normalized $\langle u,z\rangle$-semimodules. It
+does not identify ideal order with cell closure or construct an endpoint,
+carry, or rerooting map on that geometry.
+
+This route refines the rectification debt: determine whether information lost
+by $K_0$ is exactly the missing legal support and extension data. It remains
+guarded behind a legal exact/Serre/thick subcategory and a defined relative
+obstruction. Hall/Hecke propagation, Selmer language, and Langlands language
+are conjectural until those objects exist. The route does not replace the P0
+cyclic inverse classification and does not open a new IA epoch.
 
 ## 2. Exact Organizing Objects
 
@@ -346,9 +538,9 @@ $\operatorname{Cof}_D=D$; prime rows therefore require the full-$D$ rooted
 fiber, critical-replica, and anchored-code coordinates rather than a proper-
 divisor proxy.
 
-The notation $\operatorname{Cof}_D$ is local to Direction 12 and its compute
-companion. It is not the canonical sheet cofactor $D/D_{\mathrm{red}}$ and
-does not create a new project-wide symbol.
+By `EIS-R26`, $\operatorname{Cof}_D$ is now a canonical endpoint coordinate:
+it is the exact denominator of the positive rational carry section. It is not
+the noncoprime sheet cofactor $D/D_{\mathrm{red}}$.
 
 The **cyclic multiscale target code** is not assigned a single opaque symbol.
 It is the typed record consisting of:
@@ -426,14 +618,17 @@ recurrence, selected resolution, or pointwise coefficient theorem with total
 overhead below $c_*n+o(n)$. A full-$D$ maximum-fiber bound remains an eligible
 direct discharge. Generic unanchored polynomial norms do not re-enter.
 
-### D. Legal Cyclic Rectification And Terminal Containment — P1, Guarded
+### D. Legal Cyclic And Categorical Rectification — P1, Guarded
 
-Construct a rerooting-invariant signed current or equivalent cyclic object
-whose coordinate-correct legal realization is proved. Only then seek an
+Start from the rerooting-invariant cyclic carry section of `EIS-R28`.
+`EIS-R30` now supplies the exact signed canonical-Frobenius lattice test.
+Pass separately through nonnegative integer, $0/1$ incidence, filter closure,
+neutral containment, and decoded-child feasibility. Only then seek an
 OAC-compatible neutral move or enter the `RWZ-R30` high-rank contact-state
-system. Ambient Pascal rectangles, reflected Frobenius cells, signed exchange
-alone, and canonical containment without a second zero do not discharge this
-branch.
+system. A zero signed class alone does not discharge this branch. In parallel,
+`BHC-R1`--`BHC-R4` permit a categorical lift only after the legal generators
+are shown to define the required exact/Serre/thick subcategory; otherwise
+boundary leakage must remain explicit.
 
 ### E. Growing-Modulus Transition — P1, Diagnostic
 
@@ -443,58 +638,80 @@ The desired output is either a useful pointwise regime or a barrier theorem
 identifying the first nonuniform mechanism. Modulus transition is a diagnostic
 axis of the inverse classification, not a substitute for target anchoring.
 
-### F. Hard-Survivor Abstraction Discovery — Compute Companion
+### F. Row-Scale Transition Diagnostics — Compute Companion
 
-Use exact computation to find the Pareto frontier of legal necklaces and
-fibers that survive the most independent arithmetic, cyclic, decoder,
-anchored, and legal constraints. Preserve difficult witnesses and the first
-layer that eliminates each one. The governing scope, phase order, controls,
-data model, falsifiers, and theory-routing decisions are in
-[`IA12-CDIR-01`](../compute-directions/IA12-CDIR-01.md).
+The completed structural-coupling controls are frozen in
+[`IA12-CDIR-02`](../compute-directions/IA12-CDIR-02.md). The active
+[`IA12-CDIR-03`](../compute-directions/IA12-CDIR-03.md) asks whether exact
+full-$D$ multiplicity, density-normalized target gaps, or lossless temporal
+state complexity changes with row scale after row arithmetic and cut position
+are retained.
+
+Its exact RT-0 calibration completed all $22$ pinned rows. On this finite
+panel, every rooted maximum is below the cycle-facing threshold $n$, but the
+rooted zero gap remains between $1$ and $6$ and its local-density
+normalization remains order one. Middle-cut AP-run fragmentation is already
+near the number of distinct channel values. Thus the next typable diagnostic
+is a zero-versus-translated-target full-$D$ small-ball comparison at
+preregistered density-normalized radii; it remains unrun and unauthorized.
 
 ## 5. Active Debts
 
 | ID | Status | Exact debt | Discharge condition |
 |---|---|---|---|
 | IA-12/D1 | P0 | Cyclic multiscale inverse classification | Prove an intrinsic exhaustive alternative of the form (IA-12.0b) for a hypothetical full-$D$ zero orbit. |
-| IA-12/D2 | P0 | Target-specific replica taxonomy | Define and control fresh versus degenerate same-target replicas without a target-blind alias/gauge partition. |
+| IA-12/D2 | P0 narrowed | Target-specific replica taxonomy | Use the exact `EIS-R29` dyadic--ternary pair budget and tied/one-sided/aligned/transverse triple types to exclude or rigidly classify a same-necklace zero triple; nonzero-fiber affine-quotient triples are controls only. |
 | IA-12/D3 | P0 | Anchored full-$D$ compression | Bound an anchored cyclic projection below the $c_*n+o(n)$ loss budget, or prove a full-$D$ maximum-fiber bound below $n$. |
-| IA-12/D4 | P1 guarded | Legal cyclic rectification | Map a rooted cyclic signed object into the canonical legal Frobenius domain with mass, support, and rerooting behavior proved. |
+| IA-12/D4 | P1 layered | Legal cyclic rectification | Apply `EIS-R30` to a correctly normalized root chart or cyclic carry source; after signed membership, prove nonnegative, $0/1$, filter, neutrality, containment, and decoding layers without conflation. |
 | IA-12/D5 | P1 terminal | High-rank containment compatibility | If rectification produces descent, exclude or classify the rank-$\ge23$ contact-state/slack system; do not assume containment exists. |
-| IA-12/D6 | P1 diagnostic | Growing-modulus transition | Locate the first nonuniform obstruction in $M$ and determine whether it is a usable inverse feature or a mixing barrier. |
-| IA-12/D7 | Compute synthesis | Hard-survivor abstraction discovery | Execute accepted phases of `IA12-CDIR-01`, preserving Pareto-hard witnesses and routing each sharp collapse to its governing theory debt. |
+| IA-12/D6 | P1 diagnostic | Growing-modulus and renormalization transition | RT-0 supplies exact full-$D$ fibers and temporal fragmentation through $n=23$ but no monotone target-gap transition. Compare zero with translated labels at preregistered local-density radii before any modulus ladder; retain row arithmetic, genealogy, cut position, and exact missing-state witnesses. |
+| IA-12/D7 | Compute synthesis | Row-scale discrimination | Preserve the completed `IA12-CDIR-01`--`02` witnesses. Under `IA12-CDIR-03`, treat RT-0 as complete, run RT-1 only after separate authorization, and keep RT-2 gated on a nontrivial target/control outcome. |
 | IA-12/D8 | Synthesis | Full-$D$ target exclusion | Prove the distinguished mass/affine target is missed on a stated infinite cycle-facing row class. |
 | IA-12/D9 | Separate | Signed and noncoprime branches | Preserve their typed theorem stacks; transfer only through a new proved interface. |
+| IA-12/D10 | P1 metatheory | Lossy-method incompleteness | `EIS-R27a` proves exact pair-carry translation blindness and `EIS-R27b` removes the jet/core-span redundancy. Extend this to a closed class of other fixed-scale, target-blind, bounded-depth/rank, or ambient-support summaries; the existing barriers still do not imply closure under arbitrary combination. |
+| IA-12/D11 | P1 guarded | Legal categorical lift and amplification | Starting from `BHC-R1`--`BHC-R4`, define the legal exact/Serre/thick layer, a valid relative obstruction, and functorial rerooting/arc data. Only then test whether a Hall/Hecke correspondence preserves or amplifies legal split points. |
 
 ## 6. Theory Sequence
 
-1. Define the cyclic multiscale record and target-specific replica taxonomy
-   without collapsing roots, moduli, or legal types.
-2. Use the hard-survivor atlas to identify the first exact layer that removes
-   each adversarial family and preserve witnesses where no layer does.
-3. Promote the sharp collapse into an inverse theorem: replica freshness,
-   cyclic synchronization, anchored compression, or legal rectification.
-4. Treat the growing-modulus gap and divisor profile as one scale coordinate
-   of that inverse theorem, including prime-$D$ controls where divisor data
-   degenerates.
-5. Enter containment and the `RWZ-R30` contact system only after a proved
-   coordinate-correct legal construction.
-6. Compare every counting or globalization step with the explicit $c_*$ loss
-   budget and every claimed zero-specific step with the full rotation orbit.
+1. Use the integral cyclic carry section, not a pair-difference core, as the
+   zero-anchored source object.
+2. Apply the exact `EIS-R29` pair budget and joint triple taxonomy without
+   replacing nonzero controls by positive orbit states.
+3. Test signed canonical-Frobenius membership rootwise; if it vanishes, enter
+   the positive, $0/1$, filter, neutrality, and decoding layers in order.
+4. Independently test whether the categorical carry admits a typed legal
+   exact/relative lift; do not infer one from its $K_0$ character.
+5. Use `XRS-R19` only on an audited temporal decomposition and preserve any
+   additional Farey seam state required outside that class.
+6. Enter containment and the `RWZ-R30` contact system only after a proved
+   positive one-sided legal producer.
+7. Compare every information or counting step with the $c_*$ loss budget,
+   quotient forced coordinate dependencies, and preserve the absolute carry
+   denominator.
 
 ## 7. Computation Gate
 
-No computation is launched by this strategy reconciliation. The active
-cross-workspace design is
-[`IA12-CDIR-01`](../compute-directions/IA12-CDIR-01.md). Each accepted phase
-still requires a separate preregistration in its owning workspace and the
-repository's streaming, detached-run, manifest, ledger, and factual-return
-controls.
+The active cross-workspace design is
+[`IA12-CDIR-03`](../compute-directions/IA12-CDIR-03.md). Its separately
+authorized RT-0 probe completed all $22$ pinned rows, $216245$ canonical
+profiles, $4800821$ rooted words, and $178$ temporal cuts. The exact finite
+outcome satisfies
 
-The initial program owner is Endpoint Image Tractability because the atlas
-begins with legal necklaces, full-$D$/divisor fibers, and cyclic decoder data.
-Root-Word Zero Exclusion becomes an implementation owner only for phases that
-reach actual legal containment or contact-state reconstruction.
+```math
+N^{\rm root}_{\rho,D}(0)=0,
+\qquad
+\max_rN^{\rm root}_{\rho,D}(r)<n
+```
+
+on every audited row, without an eventual or monotone inference. The
+density-normalized small-ball scale is now typed, but RT-1 remains unrun and
+unauthorized pending a separate EIS preregistration; RT-2 remains gated.
+
+The earlier conditional-information, nonzero valuation, temporal AP-hull,
+and signed-lattice controls are complete in frozen `IA12-CDIR-02`. Its
+same-necklace zero valuation source, non-temporal Farey interface,
+coordinate-correct relative source, and categorical comparison remain theory
+gates rather than dormant compute phases.
 
 The existing $(13,8)$ refinement rewrite-graph audit remains an eligible
 narrow infrastructure check, but it is not the primary abstraction-discovery

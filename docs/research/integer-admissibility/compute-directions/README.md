@@ -28,8 +28,20 @@ index.
 
 ## Active Companion
 
-- [`IA12-CDIR-01.md`](./IA12-CDIR-01.md) — cyclic multiscale hard-survivor
-  atlas for abstraction discovery under IA Direction 12.
+- [`IA13-CDIR-04.md`](./IA13-CDIR-04.md) — active exact boundary diagnostic:
+  stored backward traces first, then stored arc-conditioned residuals;
+  comparison is theory-gated and no phase is authorized by the companion.
+
+## Frozen Sequence
+
+- [`IA12-CDIR-03.md`](./IA12-CDIR-03.md) — completed row-scale transition
+  diagnostics; its held-out trigger did not fire and RT-2 remained gated.
+- [`IA12-CDIR-02.md`](./IA12-CDIR-02.md) — completed structural-coupling
+  discriminants; its conditional-information, nonzero valuation, typed
+  temporal-relaxation, and signed-lattice controls reached their stops.
+- [`IA12-CDIR-01.md`](./IA12-CDIR-01.md) — completed cyclic multiscale hard-
+  survivor atlas; Phases 01--04 completed and Phases 05--06 remained unrun at
+  the legal-construction gate.
 
 ## Document Boundary
 

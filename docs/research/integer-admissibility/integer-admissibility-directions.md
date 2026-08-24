@@ -1,29 +1,33 @@
 # Integer Admissibility — Current Directions
 
-Date: 2026-08-21
+Date: 2026-08-24
 
-Administrative updates: through 2026-08-21
+Administrative updates: through 2026-08-24
 
 Status: stable pointer; not a theorem statement
 
 The active IA strategy is
-[`directions/ia-directions-12.md`](./directions/ia-directions-12.md).
+[`directions/ia-directions-13.md`](./directions/ia-directions-13.md).
 
-Direction 12 now organizes the distinguished full-$D$ target through the
-complete cyclic rotation orbit and its multiscale arithmetic, decoder,
-anchored, and legal projections. The active P0 edges are a cyclic multiscale
-inverse classification, a target-specific fresh/degenerate replica theory,
-and anchored compression below the $c_*$ loss budget. Canonical containment
-is retained as a guarded terminal branch because the verified displayed-row
-system begins only at generator rank at least $23$. Its chronological
-workspace is
+Direction 13 organizes the distinguished full-$D$ target as an exact cyclic
+boundary-transport problem. Its active edges are the exact backward trace,
+covariant arc-conditioned residuals, a filtered Borel--Hall lift, and the
+positive legal lift to the zero fiber. Growing-modulus statistics remain
+subordinate diagnostics; hulls, ordinary ambient Borel--Hall structure,
+signed calibration, raw overlap, and untyped temporal composition are not
+parallel closure routes. The accepted reset is preserved in
+[`the boundary-transport snapshot`](./snapshots/ia-boundary-transport-2026-08-24.md).
+The chronological workspace is
 [`endpoint-image-tractability/`](./endpoint-image-tractability/), with local
 detail in
-[`EIS Direction 01`](./endpoint-image-tractability/directions/eis-directions-01.md).
+[`EIS Direction 02`](./endpoint-image-tractability/directions/eis-directions-02.md).
 The finer cross-workspace computational rationale and phase architecture are
 maintained separately in
-[`IA12 Compute Direction 01`](./compute-directions/IA12-CDIR-01.md); it does
+[`IA13 Compute Direction 04`](./compute-directions/IA13-CDIR-04.md); it does
 not authorize a run or replace a workspace preregistration.
+
+The completed modulus-scale epoch is frozen in
+[`directions/ia-directions-12.md`](./directions/ia-directions-12.md).
 
 The completed endpoint-coverage/collision epoch is frozen in
 [`directions/ia-directions-11.md`](./directions/ia-directions-11.md).
@@ -78,20 +82,30 @@ requires a successor number. Packet 12.2 remains frozen at its recorded
 handoff identity, and Packet 12.1 remains the frozen pre-Direction-03
 predecessor.
 
-[`State Packet 13.3`](./state-packets/ia-state-packet-13.3.md) is the current
-audited task-neutral handoff through the repaired RWZ theorem stack. It is a
-mathematical state boundary, not the home of the Direction-12 strategy or its
-compute program.
+[`State Packet 13.4`](./state-packets/ia-state-packet-13.4.md) is the current
+live working task-neutral packet through the carry-torsor and exact ternary
+delta; it is not yet frozen, promoted for use, or used as a handoff. Frozen
+[`Packet 13.3`](./state-packets/ia-state-packet-13.3.md) is the exact
+mathematical baseline of the 2026-08-22 unification theory return. Neither is
+the home of the active strategy or its compute program.
 
 The retained `AOP-R1`--`AOP-R43` layer is governed by the
 [`actual-orbit-packing results`](./actual-orbit-packing/actual-orbit-packing-results.md).
 Its final Direction-10 local strategy is frozen in
 [`AOP Direction 05`](./actual-orbit-packing/directions/AOP-DIR-05.md),
 which refined Direction 10 Route C and debt `IA-10/D3`. It is not an active
-parallel strategy under Direction 12; its fixed/sublinear-core boundary is
-imported selectively by `IA-12/D5`.
+parallel strategy under Direction 13; its fixed/sublinear-core boundary is
+retained only as terminal containment input.
 
 Governing results files and the
 [`theory result index`](../theory-result-index.md) govern mathematical claims.
 Only one sequential direction epoch is active at a time; superseded epochs
 remain frozen in `directions/`.
+
+The guarded
+[`Borel–Hall Categorification`](./borel-hall-categorification/) workspace
+is governed by
+[`BHC Direction 02`](./borel-hall-categorification/directions/bhc-directions-02.md)
+under Direction 13 without altering Packet 13.4. Its proved ordinary layer is
+`BHC-R1`--`BHC-R10`; the filtered cyclic boundary category, relative class,
+and any Hall/Hecke or Langlands interpretation remain open.
