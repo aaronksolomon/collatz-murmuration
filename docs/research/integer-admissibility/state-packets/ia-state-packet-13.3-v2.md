@@ -2,9 +2,9 @@
 
 Date: 2026-08-22
 
-Status: comparative compression WIP derived from the audited Packet 13.3
-handoff draft; task-neutral standalone research-state packet; not yet audited,
-frozen, or submitted
+Status: frozen comparative construction source; its repaired mathematical
+body was incorporated into the live working Packet 13.4 after the
+unification-return audit; not a separate current handoff
 
 Mathematical scope: integer admissibility of periodic Collatz words; the
 legal bridge, semimodule, flat-core, positive-mass, cyclic-transfer, and
@@ -223,6 +223,51 @@ T_w(x)=\frac{3^ux+\rho(w)}{2^n}.
 
 The associated rational cycle is integral exactly when $D\mid\rho(w)$.
 A word is primitive when it is not a proper cyclic repetition.
+
+$[\mathrm I]$ In the positive-$D$ domain, for $b\in\{0,1\}$ put
+
+```math
+B_b:=\begin{pmatrix}3^b&b\\0&2\end{pmatrix},
+\qquad
+U_x:=\begin{pmatrix}1&x\\0&1\end{pmatrix}.
+```
+
+With the composition order of $T_w$,
+
+```math
+M_w:=B_{w_{n-1}}\cdots B_{w_0}
+=\begin{pmatrix}3^u&\rho(w)\\0&2^n\end{pmatrix},
+\qquad
+U_x^{-1}M_wU_x
+=\begin{pmatrix}3^u&\rho(w)-Dx\\0&2^n\end{pmatrix}.
+\tag{IA-SP13-2.3a}
+```
+
+Thus
+
+```math
+\boxed{
+D\mid\rho(w)
+\iff
+M_w\text{ splits by integral unipotent conjugacy},
+\qquad x=\rho(w)/D.}
+\tag{IA-SP13-2.3b}
+```
+
+For a decoded genealogy $(x_t)_{t\bmod n}$,
+
+```math
+U_{x_{t+1}}^{-1}B_{w_t}U_{x_t}
+=\operatorname{diag}(3^{w_t},2)
+\iff
+2x_{t+1}=3^{w_t}x_t+w_t.
+\tag{IA-SP13-2.3c}
+```
+
+The total splitting and branchwise forms are compatible, not independent
+obstruction classes. Section 2.5 records the intermediate positive integral
+parity states needed by later theorems; (IA-SP13-2.3b) states only total
+monodromy.
 
 ### 2.2 Legal bridges, masks, and words
 
@@ -1261,6 +1306,12 @@ For two distinct same-type targets,
 \tag{IA-SP13-4.29}
 ```
 
+No corresponding exact ternary longest-common-suffix formula has been
+proved. The second congruence in (IA-SP13-4.28) supplies a ternary residue
+coordinate, but it does not by itself determine
+$\nu_3(x_i-x_j)$ or classify the joint dyadic--ternary valuation tree of a
+same-type triple.
+
 Moreover, if
 
 ```math
@@ -2236,7 +2287,7 @@ representation completeness but no implication
 
 ```math
 \text{all displayed local data are compatible}
-\Longrightarrow
+\not\Longrightarrow
 \mathbf q^{[H]}\ne\mathbf0.
 ```
 
@@ -2325,8 +2376,14 @@ D=2^n-3^u,
 5<D.
 ```
 
-Let $L^{(p)}$ be the legal area-one profile supported at phase $p$. The
-profiles whose endpoint obstruction vanishes modulo $5$ are exactly
+For $1\le p<u$, let $L^{(p)}$ be the area-one profile
+
+```math
+L_t^{(p)}:=\mathbf1_{\{t=p\}}.
+```
+
+The legal profiles among this family whose endpoint obstruction vanishes
+modulo $5$ are exactly
 
 ```math
 p\in P_m
@@ -2560,11 +2617,19 @@ R_2(L):=|\operatorname{Res}(2Y^u-1,A_L^{\mathrm{Ap}})|,
 R_3(L):=|\operatorname{Res}(3Y^z-2,A_L^{\mathrm{Ap}})|.
 ```
 
-There are legal profiles for which a prime $p\mid D$ divides both $R_2(L)$ and
-$R_3(L)$ through different algebraic roots while the distinguished diagonal
-valuation is zero. Thus common resultant divisibility does not force a common
-distinguished root or a comparable legal ideal. These counterstatements close
-the displayed elimination shortcuts, not all arrangement-sensitive algebra.
+There are nonzero primitive legal profiles and primes $p\parallel D$ for
+which
+
+```math
+p\mid\gcd(R_2(L),R_3(L)),
+\qquad
+A_L^{\mathrm{Ap}}(\alpha)\not\equiv0\pmod p.
+```
+
+Thus common resultant divisibility can arise through different algebraic
+roots and does not force the distinguished root or a comparable legal ideal.
+These counterstatements close the displayed elimination shortcuts, not all
+arrangement-sensitive algebra.
 
 $[\mathrm N]$ **Small-modulus extrapolation.** Let $M>1$ divide $D$, let
 $C(L)$ be the canonical cube of a legal bridge of rank $\delta(L)$, and put
@@ -2781,9 +2846,9 @@ Hence $e=0$ is exactly periodic, while $e>0$ gives neither descent nor an
 iteration theorem; it does not show that the defect later vanishes or that
 the formal child itinerary remains valid.
 
-$[\mathrm N]$ **Verified-basin dependence.** Earlier principal and
-two-generator restrictions using the verified basin and $x\lesssim2^{75}$
-are superseded in the decoded full-zero scope. The $k\ge4$ floor
+$[\mathrm N]$ **Verified-basin dependence.** Earlier $k=1$ and $k=2$
+filter restrictions using the verified basin and $x<2^{75}$ are
+superseded in the decoded full-zero scope. The $k\ge4$ floor
 (IA-SP13-5.7) is state-free, and $k\ge23$ uses the universal decoded-child
 window and mechanical envelope.
 

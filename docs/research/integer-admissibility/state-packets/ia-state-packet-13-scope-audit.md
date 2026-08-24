@@ -2,8 +2,8 @@
 
 Date: 2026-08-22
 
-Status: refreshed handoff-scope audit for the Packet-13.3 WIP draft; not a
-state packet, directions file, or mathematical result
+Status: active working scope audit for live WIP Packet 13.4; not a state
+packet, directions file, or mathematical result
 
 This audit answers one question: has every material statement removed from
 frozen Packet 12.3 and its subsequent theorem intake either been preserved,
@@ -101,8 +101,9 @@ source remains frozen and the Packet-13 sentence states the failed inference.
 | `XRS-R6`--`XRS-R11` | `MERGE`/`BOUNDARY` | Fixed legal-core transport is retained only through the exact fixed-ray interface; it does not control moving cores. |
 | `XRS-R12`--`XRS-R17` | `MERGE` | Farey/record and parent-lift material is retained where required by displayed-row typing and the reconstruction boundary. |
 | `XRS-R18` | `KEEP` | Section 4.3 states fixed-ray rational evaluation and the fixed-core/moving-core capacity split. |
+| `XRS-R19` | `KEEP`/`BOUNDARY` | Section 4.9 states exact boundary-height channels for contiguous temporal blocks and preserves the non-temporal Farey seam gate. |
 
-## 4. EIS-R1--R25 Crosswalk
+## 4. EIS-R1--R30 Crosswalk
 
 | Result | Disposition | Packet-13 treatment |
 |---|---|---|
@@ -131,8 +132,13 @@ source remains frozen and the Packet-13 sentence states the failed inference.
 | `EIS-R23` | `KEEP`/`OPEN` | Injective critical matching, list-two interface, bi-adic congruences, genealogy, and absolute pinning condition are stated in Sections 4.8 and 7.2. |
 | `EIS-R24` | `KEEP`/`BOUNDARY` | Rooted same-necklace detection, cyclic arcs, and the no-wrap pair condition are stated in Section 4.8 without claiming an estimate or legal realization. |
 | `EIS-R25` | `KEEP`/`BOUNDARY` | The rooted inversion-rectangle numerator formula and pair/triple circuit consequences are stated in Section 4.9; the missing coordinate-correct legal rectification is explicit. |
+| `EIS-R26` | `KEEP` | Section 4.6 states the rational carry decomposition, positive row kernel, exact cofactor denominator, and carry-integrality criterion. |
+| `EIS-R27` | `KEEP`/`BOUNDARY` | Section 4.6 states pair-torsor blindness and jet/centered-core duality; Section 8 prevents reuse of pair differences as a zero-target identifier. |
+| `EIS-R28` | `KEEP`/`OPEN` | Section 4.6 states the positive orbit-resolved carry, ambient current, rerooting transport, and exact arc denominator while preserving the missing canonical legal support transfer. |
+| `EIS-R29` | `KEEP`/`OPEN` | Section 4.8 states capped same-fiber and uncapped zero-fiber genealogy, the pair budget, repaired four-case triple taxonomy, and the no-bit-suffix rule. |
+| `EIS-R30` | `KEEP`/`OPEN` | Section 4.9 states signed canonical-Frobenius membership and the strict positive/$0/1$/filter/decoded hierarchy. |
 
-All twenty-five results are therefore represented either by a live block or
+All thirty results are therefore represented either by a live block or
 by a specific impossibility/noninvariance statement. No EIS result is
 declared false merely because its consequence is omitted.
 
@@ -218,6 +224,10 @@ The review found and repaired the following implicit imports:
 5. $\operatorname{cap}_F$ and $t_{\mathrm{last}}(F)$ are defined before the
    RWZ block coordinates; and
 6. the charging-boundary symbols $B(L)$ and $X$ are defined locally.
+7. the inherited `RE-R2` triangular monodromy, unipotent translation, and
+   branchwise gauge matrices are now typed in the exact dictionary; and
+8. the critical-matching block distinguishes the proved dyadic LCP genealogy
+   from the unproved ternary pair genealogy and joint valuation-tree problem.
 
 Standard operations such as $\nu_p$, $[x]_D$, coefficient extraction
 $[y^u]$, Hasse connected components, and longest common prefix retain their
@@ -242,6 +252,13 @@ expanded the following material in Packet 13:
    non-iteration consequence; and
 6. the valid ground-rung subclass restrictions, separated from any claim of
    universal descent or completion.
+7. the exact integral triangular-monodromy splitting formula omitted by the
+   first compression; and
+8. the exact last-one ternary genealogy, including its capped and uncapped
+   hypotheses and its failure to reduce to bit-suffix or reverse-jet depth;
+9. pair-carry translation blindness and the jet/centered-core redundancy; and
+10. the signed legal-polynomial and temporal-channel gates without promoting
+    either to a positive one-sided producer.
 
 These restorations materially reduce the risk that a future handoff will
 repeat a route whose exact obstruction had disappeared during condensation.
@@ -250,26 +267,27 @@ repeat a route whose exact obstruction had disappeared during condensation.
 
 - [x] Every Packet-12.3 stable tag belongs to an explicit range above.
 - [x] Every August-16 delta result belongs to an explicit range above.
-- [x] Every `EIS-R1`--`EIS-R25` result has a live or boundary disposition.
+- [x] Every `EIS-R1`--`EIS-R30` result has a live or boundary disposition.
 - [x] Every `RWZ-R1`--`RWZ-R30` result has a live, merged, boundary, or `CAP`
   disposition.
 - [x] Restored material is present in the Packet-13 body, not only here.
 - [x] Verify every retained displayed formula against the current canonical
   results/proof files.
 - [x] Perform an independent theorem-scope audit of Packet 13.
-- [x] Refresh source hashes after all active EIS/RWZ edits settle.
-- [ ] Freeze Packet-13 and provenance hashes and only then declare it current.
+- [x] Refresh the working validation checkpoint after the hard-edge
+  integration pass.
+- [ ] Freeze and promote Packet 13.4 only after explicit user acceptance.
 
 ## 10. Formula And Independent Scope Verdict
 
-The current handoff pass compares the retained formula blocks directly with
+The current packet pass compares the retained formula blocks directly with
 the frozen Packet-12.3 baseline, the August-16 delta, `XRS-R18`,
-`EIS-R1`--`R25`, and `RWZ-R1`--`R30`, including the RWZ formal derivation. It
+`EIS-R1`--`R30`, `XRS-R19`, and `RWZ-R1`--`R30`, including the RWZ formal derivation. It
 separately checks the decoded-full-zero hypotheses, fixed-$M$ versus growing-$M$
 boundary, positive/sign/noncoprime firewalls, canonical-root containment, and
 finite-certificate supersession scope.
 
-Three compression defects were repaired in the packet:
+Four compression defects were repaired in the packet:
 
 1. the general affine-identity prefix theorem now retains both source
    hypotheses, including $D>2^z-1$;
@@ -279,15 +297,20 @@ Three compression defects were repaired in the packet:
    of the rank floor alone; and
 3. the opening inverse Knight-unit symbol is correctly typeset as $\alpha$.
 4. the cyclic-multiscale EIS layer is restored with its target-specific,
-   determinant-scale, ambient/legal, and nonexclusion boundaries explicit.
+   determinant-scale, ambient/legal, and nonexclusion boundaries explicit;
+5. the rational carry torsor and cyclic carry section restore the absolute
+   cofactor denominator erased by pair differences;
+6. the exact ternary code replaces the earlier open-statistic guard, with
+   capped/noncapped and tied-triple hypotheses explicit; and
+7. signed legal-polynomial membership and temporal attainable channels are
+   separated from the still-open positive one-sided and non-temporal gates.
 
-Validation then found `135` distinct equation tags with no duplicates,
-balanced Markdown fences, no missing local links in the packet construction
-set, no trailing whitespace, and no math-format violations. The refreshed
-XRS, EIS, RWZ, glossary, and theory-index hashes agree with the draft-intake
-identities recorded in provenance; no source changed underneath this audit.
+The current hard-edge checkpoint is revalidated after every substantive edit;
+its counts and working hash are recorded in the mutable Packet-13.4
+provenance companion.
 
-The current verdict is therefore: **Packet 13.3 contains the theorem-facing
-scope required for use with IA Direction 12, including the cyclic multiscale
-EIS layer and terminal RWZ rank layer.** It remains deliberately unfrozen;
-freeze and submission remain separate actions.
+The current verdict is therefore: **live WIP Packet 13.4 contains the audited
+hard-edge theorem delta and remains eligible for further review, but it has
+not been promoted or frozen for use.** A final freeze audit must rerun the
+scope, symbol, tag, link, and identity checks after the user declares the
+packet ready.

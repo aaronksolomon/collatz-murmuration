@@ -1,0 +1,1370 @@
+The most consequential new conclusion is that two prominent features of the finite delta—
+
+[
+\text{shallow reverse-jet separation}
+\qquad\text{and}\qquad
+\text{row-scale, diverse pair-carry cores}
+]
+
+—are not independent constraints. After a canonical normalization, they are algebraically complementary. Moreover, the entire pair-carry construction lives in a **difference lattice** that deletes the one affine datum distinguishing the zero fiber.
+
+That yields both a new unifying structure and a precise tractability limit.
+
+I will use ([\mathrm P^\ast]) for results proved below directly from the packet formulas but not yet repository-audited or promoted. The state packet itself remains a comparative WIP, and IA Direction 12 is explicitly a strategy document rather than a proof claim.  
+
+# 1. Universal carry torsor
+
+The packet defines
+
+[
+\operatorname{Num}_w(X)
+=======================
+
+\sum_{w_i=1}X^i(X+1)^{r_i(w)},
+\qquad
+\operatorname{Det}_{n,u}(X)=X^n-(X+1)^u,
+]
+
+with (\operatorname{Num}*w(2)=\rho(w)) and
+(\operatorname{Det}*{n,u}(2)=D). For an actual zero
+(\rho(w)=xD), its positive carry satisfies
+
+[
+\operatorname{Num}*w-x\operatorname{Det}*{n,u}
+=(2-X)\operatorname{Car}_{w,x}.
+]
+
+
+
+The correct extension is to define, for **every** positive-row rooted word,
+
+[
+x_w:=\frac{\rho(w)}D\in\mathbb Q_{>0},
+]
+
+and its rational carry
+
+[
+\operatorname{Car}^{\mathbb Q}_w(X)
+:=
+\frac{\operatorname{Num}*w(X)-x_w\operatorname{Det}*{n,u}(X)}
+{2-X}.
+\tag{1.1}
+]
+
+It is a positive rational-coefficient polynomial even when (x_w\notin\mathbb Z).
+
+## 1.1 Universal determinant kernel
+
+Define the row-dependent polynomial
+
+[
+\boxed{
+\mathcal K_{n,u}(X)
+:=
+\frac{D-\operatorname{Det}_{n,u}(X)}{2-X}}
+\in\mathbb Z[X].
+\tag{1.2}
+]
+
+Also define the word-dependent divided difference
+
+[
+\boxed{
+\mathcal J_w(X)
+:=
+\frac{\operatorname{Num}_w(X)-\rho(w)}{2-X}}
+\in\mathbb Z[X].
+\tag{1.3}
+]
+
+Then
+
+[
+\boxed{
+\operatorname{Car}^{\mathbb Q}_w
+================================
+
+\mathcal J_w+\frac{\rho(w)}D,\mathcal K_{n,u}.}
+\tag{1.4}
+]
+
+This separates the carry into:
+
+* an integral word-shape term (\mathcal J_w);
+* one universal positive row kernel (\mathcal K_{n,u});
+* the absolute endpoint coordinate (\rho(w)/D).
+
+### ([\mathrm P^\ast]) Positivity and primitivity of (\mathcal K_{n,u})
+
+One has
+
+[
+\mathcal K_{n,u}(X)
+===================
+
+## \sum_{j=0}^{n-1}2^{n-1-j}X^j
+
+\sum_{h=0}^{u-1}3^{u-1-h}(X+1)^h.
+\tag{1.5}
+]
+
+For (0\le j<u), the coefficient contributed by the second sum is
+
+[
+B_j
+===
+
+\sum_{h=j}^{u-1}
+3^{u-1-h}\binom hj.
+]
+
+Using the negative-binomial series,
+
+[
+\begin{aligned}
+B_j
+&<
+3^{u-1-j}
+\sum_{r=0}^{\infty}
+\binom{r+j}{j}3^{-r}\
+&=
+3^{u-1-j}\left(1-\frac13\right)^{-j-1}\
+&=
+\frac{3^u}{2^{j+1}}
+<
+2^{n-j-1},
+\end{aligned}
+]
+
+because (D>0) means (3^u<2^n). For (j\ge u), the second sum contributes nothing. Therefore
+
+[
+\boxed{\mathcal K_{n,u}\in\mathbb Z_{>0}[X],}
+\tag{1.6}
+]
+
+and its leading coefficient is (1).
+
+This universal positive polynomial is the deterministic backbone hidden inside every pair carry.
+
+## 1.2 Carry-coset theorem
+
+Let
+
+[
+r=[\rho(w)]_D\in{0,\ldots,D-1},
+\qquad
+c=\frac{D}{\gcd(D,r)}
+=\operatorname{Cof}_D([w]).
+]
+
+The target cofactor is already known to be root-independent and equals (1) precisely on a full-(D) zero necklace. 
+
+From (1.4),
+
+[
+\operatorname{Car}^{\mathbb Q}*w
+\equiv
+\frac rD\mathcal K*{n,u}
+\pmod{\mathbb Z[X]}.
+\tag{1.7}
+]
+
+Because (\mathcal K_{n,u}) has leading coefficient (1), the least positive integer clearing all denominators of (\operatorname{Car}^{\mathbb Q}_w) is exactly (c). Hence:
+
+[
+\boxed{
+\operatorname{den}!\left(\operatorname{Car}^{\mathbb Q}_w\right)
+================================================================
+
+\operatorname{Cof}_D([w]).}
+\tag{1.8}
+]
+
+Equivalently,
+
+[
+\boxed{
+D\mid\rho(w)
+\iff
+\operatorname{Car}^{\mathbb Q}*w\in\mathbb Z*{>0}[X].}
+\tag{1.9}
+]
+
+Thus every endpoint fiber is an affine carry lattice:
+
+[
+\boxed{
+\left{\operatorname{Car}^{\mathbb Q}*w:
+\rho(w)\equiv r\pmod D\right}
+\subseteq
+\frac rD\mathcal K*{n,u}+\mathbb Z[X].}
+\tag{1.10}
+]
+
+The additive order of this carry coset in
+(\mathbb Q[X]/\mathbb Z[X]) is precisely (\operatorname{Cof}_D).
+
+This is the higher-dimensional abstraction suggested by the data:
+
+> **The target cofactor is the exact lattice denominator of a positive cyclic carry section.**
+
+The zero target is not merely another fiber. It is the unique carry fiber whose affine lattice offset vanishes.
+
+# 2. Pair carries erase the zero anchor
+
+For an oriented same-fiber pair,
+
+[
+q=\frac{\rho(w^+)-\rho(w^-)}D>0,
+]
+
+the computed pair carry satisfies
+
+[
+\Delta\operatorname{Num}
+-q\operatorname{Det}_{n,u}
+==========================
+
+(2-X)C_\Delta.
+\tag{2.1}
+]
+
+Using (1.4),
+
+[
+\boxed{
+C_\Delta
+========
+
+## \operatorname{Car}^{\mathbb Q}_{w^+}
+
+# \operatorname{Car}^{\mathbb Q}_{w^-}
+
+q\mathcal K_{n,u}
++
+\mathcal J_{w^+}-\mathcal J_{w^-}.}
+\tag{2.2}
+]
+
+Therefore every within-fiber pair carry cancels the common fractional carry offset (r\mathcal K/D).
+
+This yields a formal tractability statement.
+
+## ([\mathrm P^\ast]) Difference-torsor blindness
+
+The complete set of pair carries within one full-(D) fiber determines its rational carries only up to a common translation in (\mathbb Q[X]). The erased translation is exactly
+
+[
+\frac rD\mathcal K_{n,u}+\mathbb Z[X],
+]
+
+and its vanishing is exactly the zero-target condition.
+
+Consequently:
+
+[
+\boxed{
+\text{pair carries alone cannot distinguish }
+r=0
+\text{ from a translated nonzero carry coset}.}
+\tag{2.3}
+]
+
+This remains true even if one retains every pair polynomial exactly, rather than only signs, spans, moments, or primitive classes.
+
+It is a stronger and more specifically applicable barrier than ordinary translation-blind fiber statistics: the anchored pair lift is anchored to a **difference quotient (q)**, but it is not anchored to the **absolute carry coset**.
+
+The finite pair-carry results can still reveal word-shape geometry and correlations. They cannot, without an individual carry/cofactor anchor, say whether the underlying affine carry lattice is the integral lattice.
+
+# 3. Exact jet–core duality
+
+The packet’s reciprocal endpoint polynomial satisfies
+
+[
+\operatorname{Num}_w(X)
+=======================
+
+X^{n-1}\operatorname{Rev}_w(X^{-1}).
+\tag{3.1}
+]
+
+Its low-degree reverse jet records the terminal run data. 
+
+Remove the universal determinant backbone from a pair carry:
+
+[
+\boxed{
+C_\Delta^\circ
+:=
+C_\Delta-q\mathcal K_{n,u}
+==========================
+
+# \mathcal J_{w^+}-\mathcal J_{w^-}
+
+\frac{\Delta\operatorname{Num}-qD}{2-X}.}
+\tag{3.2}
+]
+
+Let
+
+[
+d
+:=
+\min{j\ge0:
+[T^j](\operatorname{Rev}_{w^+}-\operatorname{Rev}_{w^-})\ne0}.
+\tag{3.3}
+]
+
+Then
+
+[
+\deg(\Delta\operatorname{Num})=n-1-d.
+]
+
+Because (qD) is constant,
+
+[
+\boxed{
+\deg C_\Delta^\circ=n-2-d.}
+\tag{3.4}
+]
+
+Furthermore,
+
+[
+C_\Delta^\circ(0)
+=================
+
+\frac{w^+_0-w^-_0-qD}{2}<0,
+\tag{3.5}
+]
+
+so degree (0) belongs to its support. Hence its exact support span is
+
+[
+\boxed{
+\operatorname{span}\operatorname{supp}C_\Delta^\circ
+=n-2-d.}
+\tag{3.6}
+]
+
+This is the decisive interpretation of the finite delta:
+
+[
+\boxed{
+\text{shallow reverse-jet separation}
+\Longleftrightarrow
+\text{near-full-degree centered pair core}.}
+]
+
+In particular, separation through reverse degree (3) forces
+
+[
+\deg C_\Delta^\circ\ge n-5.
+]
+
+The shallow jet and full-span core are therefore not two severe, independent constraints. They are reciprocal descriptions of the same polynomial difference.
+
+The raw pair carry also has forced endpoint coefficients:
+
+[
+[X^{n-1}]C_\Delta=q>0,
+\qquad
+[X^0]C_\Delta=\frac{q+w^+_0-w^-_0}{2}\ge0.
+\tag{3.7}
+]
+
+Thus any negative coefficients normally occur in an interior band. When the constant coefficient is positive, a mixed-sign core must have at least two sign changes. The empirical finding of exactly two sign changes is therefore the minimum permitted behavior in that subcase; the upper bound of two is not presently a theorem.
+
+## Consequence for the compute program
+
+The following should no longer be treated as independent Phase-01 coordinates:
+
+* first differing reverse-jet degree;
+* raw or centered core degree/span;
+* the universal (q\mathcal K_{n,u}) contribution.
+
+The informative residual object is
+
+[
+C_\Delta^\circ=\mathcal J_{w^+}-\mathcal J_{w^-},
+]
+
+after removing:
+
+1. the carry-coset offset, which pair differences already erase;
+2. the universal (q\mathcal K_{n,u}) backbone;
+3. the degree/span forced by the first reverse-jet difference.
+
+Any remaining information lies in the **interior coefficient arrangement**, not in its row-scale span.
+
+# 4. Intrinsic cyclic carry section
+
+The previous result is a static fiber statement. There is also an exact cyclic object retaining actual state genealogy and rerooting.
+
+Let
+
+[
+x_0=\frac{\rho(w)}D,
+\qquad
+x_{t+1}=\frac{3^{w_t}x_t+w_t}{2},
+\qquad
+x_n=x_0.
+]
+
+For an arbitrary word these are positive rational states. For a zero word they are positive integers.
+
+Define
+
+[
+\delta_t:=
+\begin{cases}
+x_{t+1},&w_t=0,[1mm]
+x_{t+1}-x_t=\dfrac{x_t+1}{2},&w_t=1.
+\end{cases}
+\tag{4.1}
+]
+
+Every (\delta_t>0).
+
+## 4.1 Orbit-resolved carry formula
+
+A direct telescoping calculation gives
+
+[
+\boxed{
+\operatorname{Car}^{\mathbb Q}_w(X)
+===================================
+
+\sum_{t=0}^{n-1}
+\delta_t X^t(X+1)^{r_t(w)}.}
+\tag{4.2}
+]
+
+Indeed,
+
+[
+(X+1)^{w_t}x_t+w_t-Xx_{t+1}
+===========================
+
+(2-X)\delta_t,
+]
+
+and multiplying by (X^t(X+1)^{r_t(w)}) telescopes to the full carry identity.
+
+This proves positivity of the rational carry without requiring endpoint integrality.
+
+It also defines a coordinate-correct ambient Pascal current. Put
+
+[
+a_t:=t-u+r_t(w),
+\qquad
+b_t:=r_t(w).
+\tag{4.3}
+]
+
+Then (u+a_t-b_t=t\ge0), so ((a_t,b_t)) lies in the packet’s extended ambient Pascal lattice, and
+
+[
+X^t(X+1)^{r_t(w)}
+=================
+
+\operatorname{Pas}*u(\mathbf e*{a_t,b_t}).
+]
+
+Therefore
+
+[
+\boxed{
+\Gamma_w
+:=
+\sum_{t=0}^{n-1}\delta_t\mathbf e_{a_t,b_t}}
+\tag{4.4}
+]
+
+is a positive path-supported ambient current with
+
+[
+\operatorname{Pas}_u(\Gamma_w)
+==============================
+
+\operatorname{Car}^{\mathbb Q}_w.
+]
+
+For a zero orbit, (\Gamma_w) is an integral positive current. No reflection or identification with canonical Frobenius coordinates is involved.
+
+The ambient Pascal map and its exact kernel are already established, while the packet explicitly records the lack of a legal-support transfer. 
+
+## 4.2 Rerooting transport
+
+Let (w^{(t)}) be the rotation beginning at time (t), and let (C_t) be its rational carry. Then
+
+[
+\boxed{
+X C_{t+1}
+---------
+
+# (X+1)^{w_t}C_t
+
+\delta_t\operatorname{Det}_{n,u}.}
+\tag{4.5}
+]
+
+Modulo (\operatorname{Det}_{n,u}),
+
+[
+[C_{t+1}]
+=========
+
+X^{-1}(X+1)^{w_t}[C_t].
+\tag{4.6}
+]
+
+Since both (X) and (X+1) are units in
+
+[
+R_{n,u}:=
+\mathbb Z[X]/(\operatorname{Det}_{n,u}),
+]
+
+and if
+
+[
+A_t:=\sum_{j=0}^{t-1}w_j,
+]
+
+then
+
+[
+\boxed{
+X^t(X+1)^{-A_t}[C_t]\in R_{n,u}}
+\tag{4.7}
+]
+
+is independent of (t).
+
+This is an intrinsic rerooting-compatible cyclic carry class.
+
+## 4.3 Arc carry sheaf
+
+For a cyclic arc (A) of length (\ell) and weight (v), beginning at (t), define
+
+[
+H_A(X)
+:=
+\sum_{j=0}^{\ell-1}
+\delta_{t+j}
+X^j
+(X+1)^{#{\text{ones strictly later in }A}}.
+\tag{4.8}
+]
+
+Then
+
+[
+\boxed{
+X^\ell C_{t+\ell}
+-----------------
+
+# (X+1)^v C_t
+
+\operatorname{Det}_{n,u},H_A.}
+\tag{4.9}
+]
+
+If (A) is followed by (B), then
+
+[
+\boxed{
+H_{AB}
+======
+
+(X+1)^{u(B)}H_A
++
+X^{n(A)}H_B.}
+\tag{4.10}
+]
+
+For a full cyclic lap, (H_A=C_t).
+
+If the carry denominator is (c=\operatorname{Cof}_D), then every state (x_t) has reduced denominator (c), and every (\delta_t) has reduced denominator (c). Since
+
+[
+H_A(0)=\delta_t,
+]
+
+every nonempty arc carry has exact denominator (c):
+
+[
+\boxed{
+\operatorname{den}(H_A)
+=======================
+
+\operatorname{Cof}_D([w])
+\qquad
+(A\ne\varnothing).}
+\tag{4.11}
+]
+
+Thus:
+
+[
+\boxed{
+\text{full-}D\text{ zero necklace}
+\iff
+\text{every cyclic arc carry is integral}.}
+\tag{4.12}
+]
+
+This is equivalent to the endpoint condition, but it distributes the same obstruction coherently across every cyclic scale.
+
+It is a better source object for future cyclic-to-legal work than an isolated pair core because it retains simultaneously:
+
+* the absolute target denominator;
+* the full rotation orbit;
+* actual state weights;
+* positivity;
+* intrinsic cyclic arcs;
+* exact concatenation;
+* exact rerooting transport.
+
+It does not yet supply a canonical legal filter. It supplies a correctly typed zero-anchored ambient current.
+
+# 5. Exact ternary genealogy
+
+The packet proves the critical prefix/suffix code intersection, the dyadic genealogy
+
+[
+\nu_2(x_i-x_j)=\operatorname{lcp}(p_i,p_j),
+]
+
+and absolute state pinning when the combined modulus exceeds the state ceiling. No ternary longest-common-suffix theorem is currently present. 
+
+There is, however, an exact ternary statistic.
+
+Let a suffix (s) of length (N) and weight (U) have one-positions
+
+[
+0\le i_1<\cdots<i_U<N.
+]
+
+Then
+
+[
+\rho(s)
+=======
+
+\sum_{j=1}^{U}2^{i_j}3^{U-j}.
+\tag{5.1}
+]
+
+For (1\le m\le U), define its last-(m)-one ternary code
+
+[
+\Theta_m(s)
+:=
+\sum_{h=0}^{m-1}
+2^{i_{U-h}}3^h
+\pmod{3^m}.
+\tag{5.2}
+]
+
+Only the final (m) one-contributions survive modulo (3^m), so
+
+[
+\rho(s)\equiv\Theta_m(s)\pmod{3^m}.
+]
+
+Define the capped ternary coincidence depth
+
+[
+\tau_U(s,t)
+:=
+\max{m\le U:
+\Theta_m(s)=\Theta_m(t)\pmod{3^m}}.
+\tag{5.3}
+]
+
+## 5.1 Same-fiber valuation theorem
+
+Suppose two words lie in one full-(D) fiber, share a critical type, and decompose as
+
+[
+w_i=p_is_i,
+\qquad
+|p_i|=k,\quad |p_i|_1=A,
+\qquad
+|s_i|=N,\quad |s_i|_1=U.
+]
+
+Put
+
+[
+q_{ij}:=\frac{\rho(w_i)-\rho(w_j)}D\in\mathbb Z.
+]
+
+The endpoint composition law gives
+
+[
+q_{ij}
+\equiv
+2^{k-n}\bigl(\rho(s_i)-\rho(s_j)\bigr)
+\pmod{3^U}.
+]
+
+Therefore
+
+[
+\boxed{
+\min{\nu_3(q_{ij}),U}
+=====================
+
+\tau_U(s_i,s_j).}
+\tag{5.4}
+]
+
+Similarly, the common-prefix factorization gives
+
+[
+\boxed{
+\nu_2(q_{ij})
+=============
+
+\operatorname{lcp}(p_i,p_j).}
+\tag{5.5}
+]
+
+Equation (5.5) extends the dyadic genealogy from the zero target to any same-fiber quotient difference. Equation (5.4) supplies the missing exact ternary statistic.
+
+For a zero fiber,
+
+[
+q_{ij}=x_i-x_j,
+]
+
+so these are actual state-difference valuations.
+
+This means the existing 54 nonzero same-type triples can legitimately be used as a **valuation-topology control**, provided they are represented by the canonical affine quotient coordinates
+
+[
+y_i:=\frac{\rho(w_i)-r}{D}\in\mathbb Z
+]
+
+for their common residue (r). They remain invalid substitutes for:
+
+* positive orbit states;
+* the universal state ceiling;
+* same-necklace cyclic arcs;
+* any zero-specific conclusion.
+
+## 5.2 Uncapped ternary genealogy
+
+Write
+
+[
+B_{n,u}
+:=
+(\lambda_3-1)u+d_2(D),
+]
+
+so the target-state ceiling is (2^{B_{n,u}}).
+
+If
+
+[
+\lambda_3U>B_{n,u},
+\tag{5.6}
+]
+
+then (3^U) exceeds the state ceiling, and every nonzero state difference has (3)-adic valuation below (U). Hence
+
+[
+\boxed{
+\nu_3(x_i-x_j)=\tau_U(s_i,s_j).}
+\tag{5.7}
+]
+
+For a first-critical prefix,
+
+[
+\sigma=k+A,
+\qquad
+u+d_2(D)\le\sigma<u+d_2(D)+2.
+]
+
+Since (A\le k),
+
+[
+U=u-A>\frac{u-d_2(D)-2}{2}.
+]
+
+Thus a row-level sufficient condition for (5.6) for every feasible critical type is
+
+[
+\boxed{
+(2-\lambda_3)u
+
+>
+
+(\lambda_3+2)d_2(D)+2\lambda_3.}
+\tag{5.8}
+]
+
+This is overwhelmingly satisfied on the intended large near-critical rows, though it is stronger than the packet’s combined-modulus pinning condition.
+
+## 5.3 Bi-adic pair budget
+
+Under (5.6), put
+
+[
+a_{ij}:=\operatorname{lcp}(p_i,p_j),
+\qquad
+b_{ij}:=\tau_U(s_i,s_j).
+]
+
+Then
+
+[
+2^{a_{ij}}3^{b_{ij}}
+\mid
+x_i-x_j.
+]
+
+Since (|x_i-x_j|<2^{B_{n,u}}),
+
+[
+\boxed{
+a_{ij}+\lambda_3 b_{ij}<B_{n,u}.}
+\tag{5.9}
+]
+
+This is an exact zero-specific exclusion test for each pair in a same-critical-type triple.
+
+For three states, both valuation arrays
+
+[
+(a_{12},a_{13},a_{23}),
+\qquad
+(b_{12},b_{13},b_{23})
+]
+
+are ultrametric: in each array, the minimum occurs at least twice. Therefore the joint topology has only two essential forms:
+
+1. **Aligned:** the exceptional close pair is the same at (2) and (3).
+2. **Transverse:** the exceptional dyadic pair and exceptional ternary pair differ.
+
+If
+
+[
+(a_H,a_L,a_L),
+\qquad
+(b_H,b_L,b_L)
+]
+
+are the respective valuation shapes, then:
+
+* aligned triples require
+  [
+  a_H+\lambda_3b_H<B_{n,u};
+  ]
+* transverse triples require both
+  [
+  a_H+\lambda_3b_L<B_{n,u},
+  \qquad
+  a_L+\lambda_3b_H<B_{n,u}.
+  ]
+
+This is now an exact finite taxonomy for IA-12/D2.
+
+## 5.4 Why there is no simple ternary LCS rule
+
+If two suffixes share a terminal bit-string of length (\ell) containing (b) ones, then their state difference after that common suffix has valuation
+
+[
+\nu_3(x_i-x_j)
+==============
+
+b+\nu_3(y_i-y_j),
+\tag{5.10}
+]
+
+where (y_i,y_j) are the states entering the common suffix.
+
+Unlike the dyadic divergence point, the ternary junction difference (y_i-y_j) need not be a (3)-adic unit. The additional term is a genuine junction resonance.
+
+There is also no uniform implication from shallow reverse-jet separation to small ternary depth. For any (m\ge1), let
+
+[
+L_m=2\cdot3^{m-1},
+]
+
+and consider
+
+[
+s=0^{L_m}1^m,
+\qquad
+t=1^m0^{L_m}.
+]
+
+Their terminal one-runs differ immediately, so their reverse jets differ at degree (0). But the one-positions have all been shifted by (L_m), and
+
+[
+2^{L_m}\equiv1\pmod{3^m}.
+]
+
+Hence
+
+[
+\rho(s)\equiv\rho(t)\pmod{3^m},
+]
+
+so (\tau_m(s,t)=m).
+
+Thus shallow reverse-jet separation and deep ternary coincidence can coexist at arbitrary depth. Any useful joint theorem must use the zero state, cyclic genealogy, or legality—not the jet alone.
+
+# 6. Exact sufficient state for temporal/Farey defect propagation
+
+The current compute direction correctly rejects scalar defect alone as a sufficient state and requires enough legal boundary information to make concatenation exact. 
+
+For a contiguous temporal phase block
+
+[
+B=[s,t),
+]
+
+let
+
+[
+m_B=t-s,
+\qquad
+A_B:=\sum_{j=s}^{t-1}a_j,
+]
+
+where (a_j) is the mechanical increment from the bridge definition. A legal bridge segment has endpoint heights
+
+[
+L_s=h_-,
+\qquad
+L_t=h_+,
+]
+
+and gaps
+
+[
+g_j=a_j+L_j-L_{j+1}\ge0.
+]
+
+Its block word is
+
+[
+W_B(L)
+======
+
+\prod_{j=s}^{t-1}(1,0^{g_j}).
+]
+
+The block has exactly
+
+[
+u_B=m_B,
+\qquad
+z_B=A_B+h_- -h_+,
+\qquad
+n_B=m_B+A_B+h_- -h_+.
+\tag{6.1}
+]
+
+The bridge constraint is local in consecutive heights. 
+
+Define the exact attainable numerator channel
+
+[
+\mathcal R_B(h_-,h_+)
+:=
+\left{
+\rho(W_B(L)):
+L\text{ is a legal segment with these endpoints}
+\right}.
+\tag{6.2}
+]
+
+## ([\mathrm P^\ast]) Exact boundary-height composition
+
+Suppose (B=B_1B_2), with intermediate height (h_1). Then
+
+[
+\boxed{
+\mathcal R_B(h_0,h_2)
+=====================
+
+\bigcup_{h_1}
+\left(
+3^{u(B_2)}
+\mathcal R_{B_1}(h_0,h_1)
++
+2^{n(B_1;h_0,h_1)}
+\mathcal R_{B_2}(h_1,h_2)
+\right).}
+\tag{6.3}
+]
+
+For a proposed state (x), define
+
+[
+\mathcal D_B(h_-,h_+;x)
+=======================
+
+\left{
+r-x\bigl(2^{n_B}-3^{u_B}\bigr):
+r\in\mathcal R_B(h_-,h_+)
+\right}.
+\tag{6.4}
+]
+
+Then the same composition holds for the defect sets:
+
+[
+\boxed{
+\mathcal D_B
+============
+
+\bigcup_{h_1}
+\left(
+3^{u(B_2)}\mathcal D_{B_1}
++
+2^{n(B_1;h_0,h_1)}\mathcal D_{B_2}
+\right).}
+\tag{6.5}
+]
+
+The state
+
+[
+\boxed{
+(\text{absolute cut},
+h_-,
+h_+,
+\text{exact attainable numerator or defect set})}
+\tag{6.6}
+]
+
+is therefore sufficient for exact temporal-block composition.
+
+This is substantially smaller than preserving complete profiles, while retaining the legal interface lost by a scalar defect or interval hull.
+
+### Scope
+
+This opens the Phase-03 theory gate for any continued-fraction/Farey decomposition which has first been audited as a concatenation of contiguous temporal mechanical blocks, possibly after a specified cyclic shift.
+
+If the XRS Farey decomposition couples genuinely two-dimensional seams rather than a temporal cut, additional seam data may still be required. That identification must be checked rather than assumed.
+
+### Exact false-positive witness
+
+When an interval or convex hull introduces a false zero, the first witness can now be recorded as:
+
+[
+(B_1,B_2,h_0,h_1,h_2,d_1,d_2),
+]
+
+where the relaxed sum contains zero but
+
+[
+3^{u(B_2)}d_1+2^{n(B_1)}d_2\ne0
+]
+
+for every exact attainable pair in that same boundary channel.
+
+The intermediate height must not be merged away before relaxation.
+
+# 7. Coordinate-correct legal rectification
+
+The compute direction asks for a relative legal class but currently leaves both the legal subgroup and the intended equivalence undefined. 
+
+There is an exact signed version.
+
+Let
+
+[
+\mathcal T_{u,z}
+================
+
+{(a,b):
+a,b>0,\ a<z,\ b<u,\ au+bz<uz}
+]
+
+be the canonical Frobenius cell set, and define
+
+[
+\Psi_{u,z}:
+\mathbb Z^{\mathcal T_{u,z}}
+\longrightarrow
+\mathbb Z[X]_{\le n-1},
+]
+
+by
+
+[
+\Psi_{u,z}(\mathbf e_{a,b})
+===========================
+
+X^{u+a-b}(X+1)^b.
+\tag{7.1}
+]
+
+Put
+
+[
+V^{\mathrm{leg}}*{u,z}
+:=
+\operatorname{im}\Psi*{u,z}.
+\tag{7.2}
+]
+
+For a correctly typed ambient source polynomial (F(X)), define
+
+[
+\boxed{
+\operatorname{Rel}^{\mathrm{poly}}*{u,z}(F)
+:=
+F+V^{\mathrm{leg}}*{u,z}
+\in
+\mathbb Z[X]*{\le n-1}/V^{\mathrm{leg}}*{u,z}.}
+\tag{7.3}
+]
+
+Then, tautologically but exactly,
+
+[
+\boxed{
+\operatorname{Rel}^{\mathrm{poly}}*{u,z}(F)=0
+\iff
+\exists,\eta\in\mathbb Z^{\mathcal T*{u,z}}:
+\Psi_{u,z}(\eta)=F.}
+\tag{7.4}
+]
+
+This is necessary and sufficient for a **signed integer canonical-Frobenius polynomial realization**.
+
+It is computable by Hermite or Smith normal form. It uses no reflected coordinate and no guessed cell correspondence.
+
+Because
+
+[
+\Psi_{u,z}(\eta)(2)=24S_+(\eta),
+]
+
+any source intended to realize mass (mD) must be normalized so that
+
+[
+F(2)=24mD.
+\tag{7.5}
+]
+
+This normalization should be part of the source theorem, not supplied after the fact.
+
+## 7.1 Rerooting without cell reflection
+
+If (w=bv), then the numerator polynomials satisfy
+
+[
+\operatorname{Num}_{0v}
+=======================
+
+X\operatorname{Num}_{v0},
+\tag{7.6}
+]
+
+and
+
+[
+(X+1)\operatorname{Num}_{1v}
+----------------------------
+
+# X\operatorname{Num}_{v1}
+
+-\operatorname{Det}_{n,u}.
+\tag{7.7}
+]
+
+Thus every rooted source can be transported at the polynomial level. One should compute the source polynomial in each exact root chart and then test (7.3). No reflected Frobenius identification is required.
+
+The cyclic carry current in Section 4 supplies an even more intrinsic source with exact transport (4.5).
+
+## 7.2 Why a quotient cannot characterize a one-sided filter
+
+The signed lattice obstruction is not yet a legal neutral filter.
+
+There is a strict hierarchy:
+
+[
+\begin{aligned}
+&\text{signed legal polynomial realization}\
+&\quad\supseteq
+\text{nonnegative legal-semigroup realization}\
+&\quad\supseteq
+\text{(0/1) legal-cell realization}\
+&\quad\supseteq
+\text{ideal/filter incidence realization}\
+&\quad\supseteq
+\text{neutral contained filter with decoded child}.
+\end{aligned}
+\tag{7.8}
+]
+
+The set of nonempty upper-filter incidence vectors is not a subgroup: it is not closed under negation or subtraction. Therefore no abelian quotient class can satisfy
+
+[
+[\xi]=0
+\iff
+\xi\text{ has a nonempty one-sided filter realization}
+]
+
+except in a degenerate reformulation.
+
+The Phase-04 gate should consequently be split into:
+
+1. **Signed lattice obstruction:** HNF/SNF membership in (V^{\mathrm{leg}}_{u,z}).
+2. **Positive semigroup obstruction:** nonnegative integer membership.
+3. **Order-support obstruction:** (0/1) variables plus ideal/filter closure inequalities.
+4. **Neutrality and decoding:** exact mass (mD), containment, and integral state genealogy.
+
+A nonzero signed class immediately obstructs every stronger realization. A zero signed class merely opens the next layer.
+
+## 7.3 Equivariance obstruction
+
+A direct rootwise map into the canonical ideal lattice cannot retain cyclic multiplicity: all (n) rotations of one zero necklace canonicalize to the same legal ideal. 
+
+Therefore any genuinely equivariant cyclic-to-legal interface must land in one of:
+
+* a bundle of root charts;
+* a cylindric/cyclic legal object;
+* a transported polynomial module;
+* the cyclic carry-current sheaf above.
+
+It cannot land directly in (J(P_{u,z})) while preserving the information supplied by the (n) roots.
+
+# 8. What the finite delta now says
+
+The coexistence of shallow jet separation and large primitive carry cores has a precise interpretation:
+
+1. **The shallow jet is local suffix information.**
+2. **The centered core degree is forced to be (n-2-d).**
+3. **The raw pair core adds the universal positive backbone (q\mathcal K_{n,u}).**
+4. **All pair differences cancel the absolute carry-coset offset.**
+5. **The zero target is exactly integrality of the individual positive carry section, not integrality of pair differences.**
+
+Thus the finite observations do not presently create pressure against a hypothetical zero orbit. They primarily show that:
+
+* the nonzero carry torsors contain many integrally separated points;
+* local suffix coordinates distinguish those points quickly;
+* their difference vectors are necessarily row-scale;
+* simple coefficientwise dominance is usually possible but not universal;
+* the zero-specific datum is absent from the pair difference.
+
+The mixed-sign cases having exactly two sign changes may still conceal a variation-diminishing phenomenon, but the raw observation is weakened by the forced positive high-degree coefficient and usually nonnegative constant coefficient. The correct statistic would be **excess variation after subtracting (q\mathcal K_{n,u})**, not raw sign-change count.
+
+# 9. Revised compute gates
+
+The current companion declares Phase 01 typable and Phases 02–05 theory-gated.  The new results change that boundary as follows.
+
+| Phase                            | Updated status                                               | Exact next object                                                                                                                                                                                  |
+| -------------------------------- | ------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **01 — Conditional information** | **Open now**                                                 | Replace (C_\Delta) by (C_\Delta^\circ=C_\Delta-q\mathcal K). Treat cofactor as carry-coset order. Remove jet depth/core span redundancy before entropy calculations.                               |
+| **02 — Valuation topology**      | **Main zero phase still blocked; exact control now typable** | Compute (\tau_U) and the aligned/transverse ultrametric type on the existing same-fiber triples using affine quotient coordinates (y_i). Do not apply the state ceiling or cyclic-arc conclusions. |
+| **03 — Farey defects**           | **Open for audited temporal-block decompositions**           | Use exact boundary-height channels ((h_-,h_+,\mathcal R_B)) and composition (6.3). Compare only afterward with interval/cone relaxations.                                                          |
+| **04 — Relative rectification**  | **Signed layer open; one-sided layer still gated**           | Compute (\operatorname{Rel}^{\mathrm{poly}}(F)) by HNF/SNF. If zero, proceed to nonnegative, (0/1), and filter-closure feasibility.                                                                |
+| **05 — Terminal realizability**  | **Still blocked**                                            | Requires an actual positive one-sided legal producer, not merely a signed polynomial representation.                                                                                               |
+
+## Recommended immediate Phase-01 reanalysis
+
+No new census is required.
+
+For every preserved pair:
+
+[
+\mathcal K_{n,u}
+================
+
+\frac{D-\operatorname{Det}}{2-X},
+\qquad
+C_\Delta^\circ=C_\Delta-q\mathcal K_{n,u}.
+]
+
+Then audit:
+
+[
+\deg C_\Delta^\circ=n-2-d_{\mathrm{jet}},
+\qquad
+C_\Delta^\circ(0)=\frac{\Delta w_0-qD}{2}.
+]
+
+These identities are implementation checks. Once verified, remove the following from the set of allegedly independent coordinates:
+
+* raw carry degree;
+* raw support span;
+* first reverse-jet depth;
+* the universal (q\mathcal K) component.
+
+The residual questions are:
+
+* interior coefficient variation of (C_\Delta^\circ);
+* repeated centered-core classes;
+* dependence of those classes on critical type and cofactor;
+* whether any apparent information survives target-label permutation and matched-cofactor controls.
+
+A violation of the identities above would indicate a typing or implementation error rather than a new mathematical phenomenon.
+
+# 10. Strongest remaining theoretical push
+
+The best current source object is no longer an arbitrary ambient pair circuit. It is the **integral cyclic carry sheaf** of a hypothetical zero orbit:
+
+[
+\left(
+C_t,,
+H_{t\to s},,
+\Gamma_t
+\right)_{t,s\bmod n}.
+]
+
+It carries all three information layers:
+
+* arithmetic holonomy through its exact denominator;
+* cyclic integral states through its coefficients (\delta_t);
+* legal word geometry through its path support.
+
+The next theorem should attempt to couple this object to the canonical Catalan domain:
+
+[
+\boxed{
+\text{integral cyclic carry sheaf}
++
+\text{canonical bridge legality}
+\Longrightarrow
+\begin{cases}
+\text{a bi-adic pair-budget violation},\
+\text{or a nonzero signed legal-boundary obstruction},\
+\text{or a positive one-sided neutral producer}.
+\end{cases}}
+\tag{10.1}
+]
+
+This is not yet a proved trichotomy. It is, however, substantially more exact than the previous cyclic-to-legal request:
+
+* the source is intrinsically zero-anchored;
+* rerooting is exact;
+* every cyclic arc is retained;
+* no reflected coordinates are used;
+* the target legal hierarchy is now separated into signed, positive, (0/1), and filter layers;
+* the bi-adic statistic is now exactly defined.
+
+The deepest conceptual revision is therefore:
+
+[
+\boxed{
+\text{Do not ask pair differences to identify the zero fiber.}
+}
+]
+
+Pair differences live inside an affine carry torsor and erase its offset. The zero problem is whether the entire positive cyclic carry section lands in the integral lattice **while also arising from a legal Catalan path**. That carry-integrality/legality intersection is the unified hard edge now exposed by the packet and finite delta.

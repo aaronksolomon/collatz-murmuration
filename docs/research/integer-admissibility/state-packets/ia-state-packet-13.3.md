@@ -2,9 +2,9 @@
 
 Date: 2026-08-22
 
-Status: current audited handoff draft; task-neutral standalone research-state
-packet; cyclic-multiscale and mechanical-rank successor to coordinate-correct
-Packet 13.2; not yet frozen or submitted
+Status: frozen audited task-neutral standalone research-state packet; the
+promoted comparative-v2 mathematical body used for the 2026-08-22 unification
+and direction-discernment theory return; superseded by Packet 13.4
 
 Mathematical scope: integer admissibility of periodic Collatz words; the
 legal bridge, semimodule, flat-core, positive-mass, cyclic-transfer, and
@@ -94,59 +94,51 @@ $D$ are saturated and fixed-modulus rooted endpoints equidistribute, but
 neither statement is uniform at the growing modulus $M=D$.
 
 $[\mathrm P]$ A hypothetical positive coprime zero necklace supplies $n$
-distinct rooted zeros. In the determinant-scale critical-prefix regime those
-roots occupy at most $z+1$ critical types, so three roots share one type.
-Each type is an exact intersection of injective prefix and suffix residue
-codes; the associated target state satisfies simultaneous dyadic and ternary
-congruences and, under the stated determinant-scale inequality below, is
-pinned as an integer. These are synchronization and reconstruction theorems,
-not a list-two bound or a zero exclusion.
+distinct rooted zeros. In the determinant-scale critical-prefix regime they
+occupy at most $z+1$ critical types, so three share one type. Each type is an
+exact intersection of injective prefix and suffix residue codes, and the
+target state satisfies simultaneous dyadic and ternary congruences which,
+under (IA-SP13-4.30), pin it as an integer. This is exact cyclic
+synchronization, not a list-two bound or zero exclusion.
 
-$[\mathrm P]$ On the displayed first-surviving record row, the state-free
-actual-filter argument first gives
+$[\mathrm P]$ On the displayed first-surviving record row, the truncated
+neutral-filter and mechanical arguments give the implication chain
 
 ```math
-\boxed{k\ge4.}
-\tag{IA-SP13-1.4}
+\mathcal H_{\mathrm{cont}}:
+\quad
+F\ne\varnothing,\quad S_+(F)\in D\mathbb Z,\quad
+I(L')=I(L)\setminus F,\quad I(L),I(L')\text{ decoded full-zero}.
 ```
 
-It uses no state-size bound. The independently applicable child scaled-state
-window and mechanical envelope then amplify every supplied decoded
-containment to
-
 ```math
-\boxed{k\ge23.}
+\begin{align}
+\mathcal H_{\mathrm{cont}}
+&\Longrightarrow k(F)\ge4
+&&\text{without a state-size bound},
+\tag{IA-SP13-1.4}\\
+\mathcal H_{\mathrm{cont}}
+&\Longrightarrow
+\ell\le74,\ r\le46,\ t_1\le74,\ a_1,\delta_1\le80
+&&\text{by the mechanical envelope},
+\tag{IA-SP13-1.4a}\\
+\mathcal H_{\mathrm{cont}}
+&\Longrightarrow k(F)\ge23
+&&\text{by the decoded-child scaled-state window}.
 \tag{IA-SP13-1.4b}
+\end{align}
 ```
 
-This stronger conclusion is basin-free but state-dependent. It does not prove
-that a neutral filter exists, exclude $k\ge23$, exclude the parent
-affine-identity word, or prove MCC.
-
-$[\mathrm P]$ Any supplied decoded positive full-$D$ containment, at any
-generator rank, enters through a bounded mechanical window. On the displayed
-row its common-prefix edge, ternary edge, first contact, and first canonical
-Frobenius coordinate satisfy
-
-```math
-\ell\le74,
-\qquad r\le46,
-\qquad t_1\le74,
-\qquad a_1,\delta_1\le80.
-\tag{IA-SP13-1.4a}
-```
-
-These bounds do not contradict canonical gap positivity. Combined with the
-child cap-run and internal-contact inequalities they yield (IA-SP13-1.4b),
-not an all-rank exclusion.
+The final floor is basin-free but state-dependent. It neither supplies a
+neutral filter nor excludes $k\ge23$, the parent affine-identity word, or MCC;
+the localization bounds are compatible with canonical gap positivity.
 
 $[\mathrm P]$ Every full-$D$ neutral upper filter in the positive coprime
 multi-cap domain has a positive odd wrap-quotient chain at its generator
-rank. On a strict upper-record row, every pairwise quotient order is fixed by
-the corresponding cumulative dyadic--ternary slope. In the supplied decoded
-domain, every survivor has at least $23$ such contacts; each quotient is an
-actual parent--child state carry, but their correlated absolute sizes remain
-uncontrolled.
+rank. On a strict upper-record row, cumulative dyadic--ternary slope fixes
+every pairwise quotient order. In the supplied decoded domain there are at
+least $23$ actual parent--child state contacts, but their correlated absolute
+sizes remain uncontrolled.
 
 $[\mathrm P]$ Rotations of one zero necklace canonicalize to one legal zero
 ideal. Proper neutral descent therefore requires a second canonical zero
@@ -441,21 +433,24 @@ The mechanical numerator satisfies
 
 ### 2.5 Canonical zeros and neutral deletions
 
-Let
-
-```math
-\operatorname{CanZero}_{u,z}(D)
-:=\{W:\ W\text{ is the canonical legal root and }D\mid\rho(W)\},
-\tag{IA-SP13-2.18}
-```
-
-and write $I_W$ for its legal ideal.
-
 Call a legal word $W$ **decoded positive full-zero** when
 $D\mid\rho(W)$, the fixed state $x_W:=\rho(W)/D$ is positive, and every
 prefix state obtained from $x_W$ by the branches of $W$ is a positive integer
 whose parity agrees with the next bit of $W$. A decoded full-zero ideal or
 profile is the ideal or bridge corresponding to such a word.
+
+The broader canonical zero set is
+
+```math
+\operatorname{CanZero}_{u,z}(D)
+:=\{W:\ W\text{ is the canonical legal root and }D\mid\rho(W)\}.
+\tag{IA-SP13-2.18}
+```
+
+Write $I_W$ for the legal ideal of $W$. Membership in
+$\operatorname{CanZero}_{u,z}(D)$ asserts canonical legality and endpoint
+divisibility only; decoded positive full-zero status additionally asserts the
+positive integral state genealogy above.
 
 For $W\ne V$, define
 
@@ -1031,9 +1026,7 @@ $[\mathrm P]$ For a rooted word $w=w_0\cdots w_{n-1}$, put
 
 ```math
 r_i(w):=\#\{j>i:w_j=1\},
-```
-
-```math
+\qquad
 \operatorname{Num}_w(X)
 :=
 \sum_{\substack{0\le i<n\\w_i=1}}
@@ -1137,7 +1130,7 @@ suffix numerator
 y:=\frac{xD-3^U\rho(p)}{2^k}.
 ```
 
-The suffix is recovered recursively: set $b:=y\bmod2$ and replace
+The suffix is uniquely recovered by the parity recursion
 
 ```math
 (y,U)\longmapsto
@@ -1190,17 +1183,23 @@ N_r:=N_{\rho,D}^{\mathrm{root}}(r),
 :=\sum_{r\bmod D}(N_r)_q,
 ```
 
-where $(m)_q:=m(m-1)\cdots(m-q+1)$. A positive coprime cycle forces
-$\operatorname{Col}^{\ne}_q(\rho;D)\ge(n)_q$. Hence
-$n\ge21$ and
+where $(m)_q:=m(m-1)\cdots(m-q+1)$. Then
+
+```math
+\text{positive coprime cycle}
+\Longrightarrow
+\operatorname{Col}^{\ne}_q(\rho;D)\ge(n)_q,
+```
+
+so $n\ge21$ and
 $\operatorname{Col}^{\ne}_{21}(\rho;D)<(n)_{21}$ would exclude a cycle.
 The random-code benchmark becomes subcritical at order $20$, but no such
 high-order bound is proved and the statistic is target-blind.
 
 ### 4.8 Critical matching and cyclic synchronization
 
-$[\mathrm P]$ In the positive coprime context, assume $z>2d_2(D)+2$ and fix a critical type
-$\vartheta=(\sigma,k)$. Put
+$[\mathrm P]$ In the positive coprime context, assume $z>2d_2(D)+2$ and fix
+a critical type $\vartheta=(\sigma,k)$. Put
 
 ```math
 A:=\sigma-k,
@@ -1363,25 +1362,6 @@ n=\lceil u\lambda_3\rceil,
 \tag{IA-SP13-5.0}
 ```
 
-When a scaled-state statement below invokes a **determinant-one Farey child**,
-assume positive coordinates satisfying
-
-```math
-\begin{gathered}
-(n,u)
-=(n_{\mathrm{up}}+n_{\mathrm{low}},
-u_{\mathrm{up}}+u_{\mathrm{low}}),\\
-n_{\mathrm{up}}u_{\mathrm{low}}
--n_{\mathrm{low}}u_{\mathrm{up}}=1,\\
-n_{\mathrm{up}}-u_{\mathrm{up}}\lambda_3>0,
-\qquad
-n_{\mathrm{low}}-u_{\mathrm{low}}\lambda_3<0,
-\end{gathered}
-```
-
-with the child in the positive coprime legal-row context and integer
-admissibility imposed whenever integral states are asserted.
-
 For the displayed first-surviving strict upper-record row,
 
 ```math
@@ -1422,7 +1402,7 @@ bound. For $u<4.9099\times10^{21}$ it places $\varepsilon_{n,u}$ in $(0,1)$,
 so $n=\lceil u\lambda_3\rceil$. The separate $z=u-1$ exclusion is
 unconditional but lies outside this verified-basin corridor.
 
-### 5.2 Correct actual-filter collision
+### 5.2 Full-$D$ neutral-filter collision and block coordinates
 
 Let a nonempty proper full-$D$ neutral upper filter $F$ of the legal parent
 ideal $I(L)$ have
@@ -1446,8 +1426,15 @@ t_{\mathrm{last}}(F)
 \tag{IA-SP13-5.2c}
 ```
 
-Thus the affected phases are exactly those where the actual cap exceeds the
-parent complement profile. Also put
+Thus the affected phases are exactly those where the filter cap exceeds the
+parent complement profile, and the legal child bridge is
+
+```math
+L'_t:=\min\bigl(L_t,U_t-\operatorname{cap}_F(t)\bigr).
+\tag{IA-SP13-5.3b}
+```
+
+For the collision coordinates, put
 
 ```math
 q_i:=
@@ -1482,7 +1469,7 @@ r&:=u-1-q_k,
 \tag{IA-SP13-5.2a}
 ```
 
-Using the actual cap $\operatorname{cap}_F(t)$ gives the exact positive
+Using the filter cap $\operatorname{cap}_F(t)$ gives the exact positive
 collision for a truncated filter. If $S_+(F)=mD$, remove the top dyadic and bottom ternary edge
 divisor by setting
 
@@ -1514,13 +1501,6 @@ integers, with
 \qquad
 u>\operatorname{tail}_1>\cdots>\operatorname{tail}_k=0.
 \tag{IA-SP13-5.3a}
-```
-
-The legal child bridge obtained by deleting $F$ is
-
-```math
-L'_t:=\min\bigl(L_t,U_t-\operatorname{cap}_F(t)\bigr).
-\tag{IA-SP13-5.3b}
 ```
 
 When the parent and child are decoded positive full-zero profiles, write
@@ -1600,7 +1580,7 @@ k(F)\ge4.}
 
 This is the current state-free displayed-row filter theorem.
 
-### 5.5 Mechanical entrance and rank amplification
+### 5.5 Mechanical envelope and entrance localization
 
 Put
 
@@ -1697,8 +1677,28 @@ a_1<\frac{t_1z}{u},
 
 which is compatible with (IA-SP13-5.12).
 
-$[\mathrm P]$ The decoded child independently satisfies the strict-record
-scaled-state window
+### 5.6 Rank amplification
+
+$[\mathrm P]$ For a **determinant-one Farey child**, assume positive
+coordinates satisfying
+
+```math
+\begin{gathered}
+(n,u)
+=(n_{\mathrm{up}}+n_{\mathrm{low}},
+u_{\mathrm{up}}+u_{\mathrm{low}}),
+\qquad
+n_{\mathrm{up}}u_{\mathrm{low}}
+-n_{\mathrm{low}}u_{\mathrm{up}}=1,\\
+n_{\mathrm{up}}-u_{\mathrm{up}}\lambda_3>0,
+\qquad
+n_{\mathrm{low}}-u_{\mathrm{low}}\lambda_3<0,
+\end{gathered}
+```
+
+with the child in the positive coprime legal-row context and integer
+admissibility imposed whenever integral states are asserted. The decoded
+child then satisfies the strict-record scaled-state window
 
 ```math
 2^{L'_t}y_{\min}\le y_t<2^{L'_t+1}y_{\min},
@@ -2106,6 +2106,31 @@ Neither implication is presently forced. An exchange-lobe upper bound that
 contradicts (IA-SP13-6.7) or (IA-SP13-6.8) would close the final step for a
 supplied zero pair.
 
+$[\mathrm P]$ When the decoded positive full-zero class is nonempty, define
+
+```math
+X_\star
+:=\max\{x\in\mathbb Z_{>0}:x\equiv3\pmod4,\ Dx<\rho_{\mathrm{mech}}\},
+\qquad
+G_0:=\frac{\rho_{\mathrm{mech}}-DX_\star}{4}\in(0,D).
+```
+
+A decoded full-zero ideal $I_j$ lies on **rung $j\ge0$** exactly when
+
+```math
+S_+(I_j)=G_0+jD.
+\tag{IA-SP13-O3a}
+```
+
+Every rung contains at most one rooted parity word. If
+$I_{j-r}\subsetneq I_j$ is a decoded full-zero ideal, then
+
+```math
+S_+(I_j\setminus I_{j-r})=rD,
+\qquad 1\le r\le j.
+\tag{IA-SP13-O3b}
+```
+
 $[\mathrm C]$ A compact equivalent closure architecture remains valid. Call
 a decoded full-zero ideal **no-wrap** when every proper upper filter has mass
 below $D$, and **exposed** otherwise. Assume
@@ -2135,40 +2160,282 @@ transferred across either firewall without a new theorem.
 
 ## 8. Closed, Superseded, And Insufficient Routes
 
-$[\mathrm N]$ **Fixed-row additive proliferation.** Every additive modular
-invariant vanishing on the transfer image factors through the single cyclic
-cokernel class.
+### 8.1 Reconstruction and fixed-row reparameterizations
 
-$[\mathrm N]$ **Canonical reconstruction.** Masks, tower residuals, local
-adic lifts, proper windows, and parent gauges reconstruct or re-express the
-same obstruction and do not supply an independent coercive condition. More
-precisely: the nearest-integer residual section represents every cokernel
-class; multiplication by $2^h$ preserves additive order because $D$ is odd;
-all proper windows at one root reduce one global holonomy; the proposed
-collision carry has even entrance parity where a genuine parent amplitude is
-odd; one-level parent integrality is equivalent to the original repayment;
-and the parent system has compatible $2$-adic and $3$-adic solutions to every
-finite depth.
+$[\mathrm N]$ **Fixed-row additive proliferation.** Let
+$\pi_G:\mathbb Z^u\to G=\operatorname{coker}\mathsf A$ be the quotient map.
+For every abelian group $\mathcal H$ and homomorphism
+$\varphi:\mathbb Z^u\to\mathcal H$,
 
-$[\mathrm N]$ **Legacy cap-tower first-return program.** Exact cap deletion,
-top-peel signs, digit walls, class rotation, rerooting, exchange holonomy,
-prefix decoders, standard-run gates, coarea slack, and sparse-defect
-recurrences remain valid local or subclass restrictions. Their developed
-closure roles stop for four separate reasons: reconstruction supplies no new
-cokernel coordinate; raw cap-class collision need not be a neutral
-containment; the strongest run/window consequences retain cycle-, state-, or
-branch-dependent hypotheses; and proper-quotient minimal atoms are unbounded.
-The relaxed terminal-crossing countermodel also shows that free-concatenation
-arc data are noncoercive, while its companion clumped-tile exclusion applies
-only to that declared relaxed family. These facts do not invalidate the live
-legal-lattice theorem or the corrected actual-filter theory.
+```math
+\operatorname{im}\mathsf A\subseteq\ker\varphi
+\Longrightarrow
+\exists!\,\bar\varphi:G\to\mathcal H
+\text{ such that }\varphi=\bar\varphi\circ\pi_G.
+```
 
-$[\mathrm N]$ **Developed Fourier and charging architectures.** Sparse legal
-support forces total-variation distance at least
-$1-|\operatorname{Legal}(a)|/D$ from uniform and forces aggregate nontrivial
-Fourier energy; it does not control the target character. Canonical Boolean
-cubes have exact local product-cosine cancellation but exponentially large
-mean overlap in the complete cover. Finally, the exact coarea identity gives
+Since $G\cong\mathbb Z/D\mathbb Z$ by (IA-SP13-2.8), no second additive
+fixed-row obstruction arises from a statistic vanishing on the transfer
+image. This does not constrain nonlinear or order-sensitive observables.
+
+$[\mathrm N]$ **Canonical reconstruction and local lifts.** Define
+
+```math
+\mathcal Q^{\mathrm{snap}}
+:=\mathsf A((-1/2,1/2)^u)\cap\mathbb Z^u,
+\qquad
+\sigma([\mathbf v])
+:=\mathsf A\operatorname{nint}(\mathsf A^{-1}\mathbf v)-\mathbf v.
+```
+
+Nearest-integer rounding gives a bijection
+$\sigma:G\xrightarrow{\sim}\mathcal Q^{\mathrm{snap}}$; hence every
+cokernel class, not only the zero class, has one bounded canonical residual.
+Moreover,
+
+```math
+\operatorname{ord}(2^jg)=\operatorname{ord}(g)
+\quad(g\in G,\ j\ge0),
+\qquad
+\mathsf A\mathbf m\equiv\mathbf b\pmod{2^B3^C}
+```
+
+has a unique solution modulo $2^B3^C$ for every
+$\mathbf b\in\mathbb Z^u$ and $B,C\ge1$. Every proper two-sided window at a
+fixed contracted-circuit root and integer root amplitude $x$ has the form
+
+```math
+Dx-Q_i\equiv0\pmod{M_i},
+```
+
+where $Q_i$ is the rooted full source and $M_i$ is that window's
+dyadic--ternary modulus; all such conditions reduce the same scalar
+holonomy $Dx-Q_i$.
+
+The proposed collision connector also has the wrong parity. If
+$K_t:=\min(L_t,H-1)$, $e_t:=\mathbf1_{\{L_t=H\}}$, $\mathbf q$ is the
+canonical residual of $K$, and
+
+```math
+\mathbf s^{\mathrm{col}}
+:=\mathsf A^{-1}(\mathbf e+2\mathbf q),
+```
+
+then at a clipped top entrance
+$K_{t_i}=H-2$, $K_{t_i+1}=H-1$,
+
+```math
+s_{t_i}^{\mathrm{col}}\in2\mathbb Z_{\ge0},
+\qquad
+\text{genuine parent entrance amplitude}\in2\mathbb Z_{>0}+1.
+```
+
+Thus canonical residuals, tower cuts, proper-window congruences, the
+parity-tested collision connector, and finite $2$-/$3$-adic lifts give
+representation completeness but no implication
+
+```math
+\text{all displayed local data are compatible}
+\not\Longrightarrow
+\mathbf q^{[H]}\ne\mathbf0.
+```
+
+$[\mathrm N]$ **Cap-tower local closure.** Exact deletion of an upper filter
+built from a superlevel component, cyclic rerooting, and contracted affine
+first-return equations give valid necessary conditions on a supplied legal
+bridge. They do not supply
+
+```math
+\exists\,F\subsetneq I(L):
+\quad
+F\ne\varnothing,
+\quad F\text{ upper},
+\quad S_+(F)\in D\mathbb Z,
+\quad I(L)\setminus F\text{ decoded full-zero}.
+```
+
+In particular, equality of projected cap-obstruction classes is not the
+full-$D$ neutral containment used in §§5--7.
+
+$[\mathrm N]$ **Relaxed terminal-crossing countermodel.** Encode an affine
+arc with $A,B\in\mathbb Z_{>0}$ and $q\in\mathbb Z$ by
+
+```math
+\mathcal T_{A,B,q}(x):=\frac{Bx+q}{A},
+\qquad
+\mathsf E:=(32,27,7),
+\qquad
+\mathsf S:=(8,9,5).
+```
+
+The affine multiplier of $(A,B,q)$ is $B/A$.
+
+On rows $(n,u)$ given by sufficiently large upper continued-fraction
+convergents to $\lambda_3$, put
+
+```math
+r_{\mathrm{arc}}:=2n-3u>0,
+\qquad
+s_{\mathrm{arc}}:=5u-3n>0,
+```
+
+so that
+
+```math
+5r_{\mathrm{arc}}+3s_{\mathrm{arc}}=n,
+\qquad
+3r_{\mathrm{arc}}+2s_{\mathrm{arc}}=u.
+```
+
+For the relaxed cyclic word
+$\mathsf S^{s_{\mathrm{arc}}}\mathsf E^{r_{\mathrm{arc}}}$ and
+$y=5x-7$, the arc maps and full-lap fixed state are
+
+```math
+\mathsf S:y\mapsto\frac98y+4,
+\qquad
+\mathsf E:y\mapsto\frac{27}{32}y,
+```
+
+```math
+y_0
+=\frac{32\cdot27^{r_{\mathrm{arc}}}
+(9^{s_{\mathrm{arc}}}-8^{s_{\mathrm{arc}}})}{D}.
+```
+
+Along these rows, $y_0\notin\mathbb Z$, although every finite proper
+$\mathsf E/\mathsf S$
+path has arbitrarily large positive integral realizations and every fixed
+window across the junction has a common integral strict minimum. Calling a
+forward window **supercritical** when its affine multiplier exceeds $1$,
+these facts show that local integral realizability, cyclic arc order, and
+minimum/product geometry force neither an integral full lap nor a proper
+forward-supercritical window. This is a free-concatenation countermodel, not
+a legal bridge or a full-$D$ zero.
+
+$[\mathrm N]$ **Unbounded proper-divisor atoms.** For $m\ge1$, put
+
+```math
+(u,z,n)=(20m+3,12m+2,32m+5),
+\qquad
+D=2^n-3^u,
+\qquad
+5\mid D,
+\qquad
+5<D.
+```
+
+For $1\le p<u$, let $L^{(p)}$ be the area-one profile
+
+```math
+L_t^{(p)}:=\mathbf1_{\{t=p\}}.
+```
+
+The legal profiles among this family whose endpoint obstruction vanishes
+modulo $5$ are exactly
+
+```math
+p\in P_m
+:=\{20j+4,20j+7,20j+10:0\le j<m\}.
+```
+
+All $3m$ are inclusion-minimal in the projected zero fiber and
+**cap-primitive**, meaning that no proper nonempty cap subset has zero
+obstruction modulo $5$. Their ranks are
+
+```math
+\delta(L^{(20j+4)})=12m+1,
+\qquad
+\delta(L^{(20j+7)})
+=\delta(L^{(20j+10)})=12m+2.
+```
+
+Thus projected minimal-atom rank is unbounded. This rules out bounded-rank
+reduction after passage to a proper divisor; it asserts no full-$D$ zero,
+positive integral state, or legal neutral containment.
+
+### 8.2 Unanchored statistical and analytic routes
+
+$[\mathrm N]$ **Sparse-support Fourier barrier.** Let
+$\chi:\operatorname{Legal}(a)\to\mathbb Z/D\mathbb Z$, put
+
+```math
+N_{u,z}:=|\operatorname{Legal}(a)|,
+\qquad
+\mu_\chi(r)
+:=\frac1{N_{u,z}}\#\{L:\chi(L)=r\},
+```
+
+and let $U_D$ be uniform measure on $\mathbb Z/D\mathbb Z$. Then
+
+```math
+\widehat\mu_\chi(k)
+:=\sum_{r\bmod D}\mu_\chi(r)e^{2\pi i kr/D},
+```
+
+and
+
+```math
+\boxed{
+\|\mu_\chi-U_D\|_{\mathrm{TV}}
+\ge1-\frac{|\operatorname{supp}\mu_\chi|}{D}
+\ge1-\frac{N_{u,z}}D,}
+```
+
+```math
+\boxed{
+\sum_{k=1}^{D-1}|\widehat\mu_\chi(k)|^2
+\ge\frac D{|\operatorname{supp}\mu_\chi|}-1
+\ge\frac D{N_{u,z}}-1.}
+```
+
+Thus ordinary uniform mixing and aggregate Fourier decay are unavailable;
+neither inequality locates the forced energy at a character controlling the
+zero target.
+
+$[\mathrm N]$ **Complete canonical-cube aggregation.** For an additive legal
+cube
+
+```math
+I_\sigma=I_0\cup\{c_j:\sigma_j=1\},
+\qquad
+\sigma\in\{0,1\}^m,
+\qquad
+\chi(I_\sigma)
+=\chi(I_0)+\sum_{j=1}^m\sigma_jw_j\pmod D,
+```
+
+the Fourier sum factors exactly:
+
+```math
+Z_{\mathrm{cube}}(k)
+=e^{2\pi i k\chi(I_0)/D}
+\prod_{j=1}^m(1+e^{2\pi i kw_j/D}),
+```
+
+```math
+|Z_{\mathrm{cube}}(k)|
+=2^m\prod_{j=1}^m
+\left|\cos\left(\pi\frac{kw_j}D\right)\right|.
+```
+
+Every legal bridge $L$ has a canonical additive cube $C(L)$ of dimension
+$\delta(L)-1$. Along coprime positive rows with
+$u/n\to\theta_*:=1/\lambda_3$, its complete-cover mean multiplicity is
+
+```math
+\frac{\sum_L|C(L)|}{N_{u,z}}
+=2^{\kappa_{\mathrm{cube}}n+o(n)},
+\qquad
+\kappa_{\mathrm{cube}}=0.2512270195\ldots.
+```
+
+Hence local product-cosine cancellation does not globalize by absolute
+summation over the complete canonical cover. Sparse selected covers, signed
+resolutions, and nonabsolute arguments are not excluded.
+
+$[\mathrm N]$ **One-event-per-level charging.** For any activity set $X$
+with at most one event per occupied height, exact coarea gives
 
 ```math
 B(L):=\sum_{h=1}^{H}|\partial_zJ_h|,
@@ -2183,108 +2450,448 @@ B(L)=2\operatorname{rise}(L)\ge2H,
 \tag{IA-SP13-N1}
 ```
 
-for any activity set with at most one event per height. Uniform mixing,
-absolute aggregation over the complete cube cover, and one-event-per-level
-charging are therefore closed only at these displayed scopes.
+Therefore activity counted at most once per height cannot overload the
+ordinary unit-capacity superlevel boundary. This does not exclude charges
+with multiplicity or nonunit weights at one height.
 
-$[\mathrm N]$ **Unanchored endpoint statistics.** Collision moments,
-entropy, Fourier magnitudes, support size, and unit-gauge orbits do not label
-the distinguished zero fiber.
-
-$[\mathrm N]$ **Target-blind replica moments.** A zero necklace forces at
-least $(n)_q$ ordered distinct $q$-tuples in one endpoint fiber, and the
-random-code benchmark becomes subcritical at high order. Neither fact bounds
-the actual collision count. Formal aliases and repeated cyclic information
-can dominate such a moment, so a fiber-global list-two or high-moment bound
-must first be anchored to the zero target and control those degeneracies.
-
-$[\mathrm N]$ **Ambient Pascal and inversion-rectangle realization.** The
-Pascal kernel has an exact confluent ambient normal form, and rooted word
-pairs and triples give exact rectangle circuits. Ambient expansions may use
-boundary, reflected, or nonlegal cells. No legal Frobenius current,
-coordinate-correct rectification, second zero, or neutral containment follows
-without a new transfer theorem.
-
-$[\mathrm N]$ **Endpoint elimination algebra.** Irreducibility of the
-endpoint polynomial does not imply nonvanishing at the distinguished root.
-The proposed norm lower bound is defeated by maximal legal ideals; the
-natural interval-kernel generators need not be legal; and Apéry/resultant
-relations admit off-diagonal cancellations without producing a diagonal
-target zero or a comparable legal ideal. These statements close those exact
-elimination shortcuts, not all arrangement-sensitive algebraic methods.
-
-$[\mathrm N]$ **Small-modulus extrapolation.** Small divisors are saturated;
-their target fibers contain both Boolean sublattices and meet/join failures.
-Fixed-$M$ equidistribution has no proved uniform extension to $M=D$.
-
-$[\mathrm N]$ **Positive-mass refinement.** Exact connected refinements can
-preserve total positive mass while changing support and component count.
-Neither statistic is a canonical endpoint coordinate without the actual
-component geometry.
-
-$[\mathrm N]$ **Fixed-core cross-row transport.** A fixed legal core has an
-exact rational evaluation along a fixed Bézout ray, but bounded fixed cores
-have insufficient capacity and moving cores escape the estimate. Cross-row
-transport therefore does not by itself give the required pointwise
-full-$D$ bound.
-
-$[\mathrm N]$ **Ambient principal filters.** The ambient staircase or
-principal-rectangle mass cannot replace the actual truncated filter relative
-to a legal ideal. This invalidates the original multiscale neutral-filter
-identity.
-
-$[\mathrm N]$ **Local root-word screens.** Backward-block injectivity,
-low-height run/coarea floors, and first-surviving-row estimates are valid
-local restrictions but do not control the conditioned global primitive legal
-language. They cannot substitute for the actual-cap or canonical-containment
-interfaces.
-
-$[\mathrm N]$ **Exposure, envelope flux, and pseudo-orbit drift.** A minimal
-first-crossing filter with $b\ge2$ bottom generators has
-$S_+(F)=D+e$ with $0<e<D/(b-1)$; this does not force $e=0$. Likewise a
-response-selected envelope descends only conditionally on an unproved
-divisibility of its crossing flux. If deletion removes mass $mD+e$ with
-$0\le e<D$, let $M$ denote the formal child bridge. It satisfies exactly
+$[\mathrm N]$ **Translation-blind endpoint statistics.** For any finite
+$A$, map $f:A\to\mathbb Z/M\mathbb Z$, and translation
+$f_c(a):=f(a)+c$, define
 
 ```math
-\rho(w(M))=D(x+4m)+4e,
+N_f(r):=\#f^{-1}(r),
 \qquad
-T_{w(M)}(x+4m)=x+4m+\frac{4e}{2^n}.
+\operatorname{Col}_q(f):=\sum_{r\bmod M}N_f(r)^q.
+```
+
+Then
+
+```math
+\left(\operatorname{Col}_q(f_c)\right)_{q\ge2}
+=\left(\operatorname{Col}_q(f)\right)_{q\ge2},
+```
+
+and translation also preserves entropy, support size, Fourier magnitudes,
+and the multiset $\{N_f(r):r\bmod M\}$. Even all collision moments therefore
+determine only the multiset of fiber sizes, not which fiber is labeled zero.
+For the distinct unit-gauge operation, let
+$\chi:A\to\mathbb Z/D\mathbb Z$ and
+$v:A\to(\mathbb Z/D\mathbb Z)^\times$, and put
+
+```math
+\chi_v(a):=v(a)\chi(a),
+\qquad
+v(a)\in(\mathbb Z/D\mathbb Z)^\times,
+```
+
+one instead has the exact invariants
+
+```math
+\chi_v(a)=0\iff\chi(a)=0,
+\qquad
+\gcd(D,\chi_v(a))=\gcd(D,\chi(a)).
+```
+
+Thus unit gauges preserve the zero set and gcd orbit but can relabel nonzero
+fibers; they are not evidence that the zero label itself is unobservable.
+The target-blind factorial moment in §4.7 remains only a necessary lower
+bound for a hypothetical zero necklace.
+
+$[\mathrm N]$ **Endpoint elimination shortcuts.** For a finite poset $P$,
+define its multivariate order-ideal enumerator
+
+```math
+\mathscr H_P(\mathbf T)
+:=\sum_{I\in J(P)}\prod_{g\in I}T_g.
+```
+
+The undirected Hasse graph of $P_{u,z}$ is connected, so
+$\mathscr H_{P_{u,z}}$ is irreducible over $\mathbb Z$. This whole-language
+irreducibility does not imply that its row-specific group-algebra
+specialization has zero coefficient at the identity.
+
+For a legal bridge, put
+
+```math
+H:=\max_rL_r^{\mathrm K},
+\qquad
+W_L(X):=X^{u-1}\sum_{r=0}^{u-1}2^{H-L_r^{\mathrm K}}X^{-r},
+```
+
+```math
+\mathfrak N_u(W_L)
+:=|\operatorname{Res}(X^u-2,W_L)|.
+```
+
+At the maximal legal ideal $L_{\max}$, defined by
+$I(L_{\max})=P_{u,z}$,
+
+```math
+\mathfrak N_u(W_{L_{\max}})
+=2^{z-1}(2^z-1)^{u-1}>D,
+```
+
+so the proposed universal separator
+$0<\mathfrak N_u(W_L)<D$ is false. Also, if
+$r_\alpha:=\operatorname{ord}_{(\mathbb Z/D\mathbb Z)^\times}(\alpha)$ and
+$k\in\mathbb Z_{>0}$ satisfies $a:=kr_\alpha-n>0$, then
+
+```math
+C_a^{\mathrm{int}}(Y):=1-Y^a+Y^{a+z}
+=1+(Y-1)\sum_{j=a}^{a+z-1}Y^j,
+\qquad
+C_a^{\mathrm{int}}(\alpha)\equiv0\pmod D,
+```
+
+but the interval $[a,a+z-1]$ violates the necessary legal predecessor rule
+
+```math
+g\in I,\quad g-z\ge0
+\Longrightarrow
+g-z\in I,
+```
+
+and is not legal. For the legal Apéry polynomial
+
+```math
+A_L^{\mathrm{Ap}}(Y)
+:=\sum_{r=0}^{u-1}Y^{r+uL_r^{\mathrm K}},
+```
+
+put
+
+```math
+R_2(L):=|\operatorname{Res}(2Y^u-1,A_L^{\mathrm{Ap}})|,
+\qquad
+R_3(L):=|\operatorname{Res}(3Y^z-2,A_L^{\mathrm{Ap}})|.
+```
+
+There are nonzero primitive legal profiles and primes $p\parallel D$ for
+which
+
+```math
+p\mid\gcd(R_2(L),R_3(L)),
+\qquad
+A_L^{\mathrm{Ap}}(\alpha)\not\equiv0\pmod p.
+```
+
+Thus common resultant divisibility can arise through different algebraic
+roots and does not force the distinguished root or a comparable legal ideal.
+These counterstatements close the displayed elimination shortcuts, not all
+arrangement-sensitive algebra.
+
+$[\mathrm N]$ **Small-modulus extrapolation.** Let $M>1$ divide $D$, let
+$C(L)$ be the canonical cube of a legal bridge of rank $\delta(L)$, and put
+$E_M(C(L)):=\{E_M(I):I\in C(L)\}$. Then
+
+```math
+|E_M(C(L))|\ge\min(M,\delta(L)),
+\qquad
+\delta(L)\ge M
+\Longrightarrow
+E_M(C(L))=\mathbb Z/M\mathbb Z.
+```
+
+For
+
+```math
+Z_M:=\{I\in J(P_{u,z}):E_M(I)=0\},
+\qquad
+r_M:=\left\lfloor\frac{z-M}{M}\right\rfloor,
+```
+
+the target fiber contains a Boolean sublattice of dimension at least $r_M$
+when $1<M\le z$. Moreover,
+
+```math
+z\ge3M
+\Longrightarrow
+Z_M\text{ contains a Boolean square},
+```
+
+whereas
+
+```math
+z\ge3M-2
+\Longrightarrow
+\exists I,J\in Z_M:
+I\cap J\notin Z_M,
+\quad I\cup J\notin Z_M.
+```
+
+Thus saturation and lattice behavior at fixed small divisors do not
+characterize the full-$D$ target. The fixed-$M$ equidistribution theorem in
+§4.5 has no proved uniform extension to $M=D$.
+
+$[\mathrm N]$ **Fixed-core cross-row transport.** Equation
+(IA-SP13-4.7) excludes every fixed-span core, and more generally every
+moving core of degree $o(u)$, along a fixed positive Bézout ray. Its bound
+does not cover row-scale moving cores and therefore supplies no pointwise
+full-$D$ exclusion.
+
+### 8.3 Ambient-to-legal transfer failures
+
+$[\mathrm N]$ **Ambient Pascal and inversion rectangles.** The ambient
+Pascal kernel and normal form are exactly (IA-SP13-4.32), while the rooted
+word rectangle identity is (IA-SP13-4.33). Pair differences and primitive
+state syzygies therefore give exact signed configurations on the ambient
+cell lattice. Their supports may contain boundary, reflected, or nonlegal
+cells, so they do not imply the existence of a mass-equivalent signed
+configuration supported on the canonical legal Frobenius cells. Consequently
+no legal rectification, second canonical zero, or neutral containment follows
+without a support-preserving transfer theorem.
+
+$[\mathrm N]$ **Positive-mass refinement.** For
+
+```math
+s_{a,b}:=\frac{2^{u+a-b}3^b}{24},
+```
+
+if $(a,b)\in\mathcal T_{u,z}$, $a\ge2$, and $1\le k\le b-1$, then every
+cell below lies in $\mathcal T_{u,z}$ and
+
+```math
+\boxed{
+s_{a,b}
+=s_{a,b-k}+\sum_{i=1}^ks_{a-1,b-i}.}
+```
+
+The support on the right is connected in the undirected Hasse graph. Thus a
+singleton cell and a larger connected staircase can have exactly the same
+positive mass. Support size and connected-component size are therefore not
+canonical endpoint coordinates. The identity does not assert that both sides
+occur as skew components inside every legal interval.
+
+$[\mathrm N]$ **Ambient principal rectangles.** For a gap
+$x=\Phi(a,b)$, define
+
+```math
+F_{a,b}^{\mathrm{amb}}
+:=\{\Phi(c,d):1\le c\le a,\ 1\le d\le b\}.
+```
+
+If $F_{a,b}^{\mathrm{amb}}\subseteq I$, it is the principal upper filter of
+$x$ in $I$ and
+
+```math
+\boxed{
+S_+(F_{a,b}^{\mathrm{amb}})
+=2^{u-b-2}(2^a-1)(3^b-2^b).}
+```
+
+For a general legal ideal, however, the principal filter is the truncated
+set
+
+```math
+U_I(x)=I\cap F_{a,b}^{\mathrm{amb}},
+```
+
+whose mass need not equal the displayed product. Substituting the ambient
+rectangle for $U_I(x)$ therefore invalidates the original multiscale
+neutral-filter identity; §5.2 uses the exact truncated cap instead.
+
+$[\mathrm N]$ **Local screens do not globalize.** The coarea bound
+(IA-SP13-3.4), suffix-capacity and prefix-depth bounds
+(IA-SP13-4.21)--(IA-SP13-4.22), and run/contact barriers
+(IA-SP13-5.5)--(IA-SP13-5.6) are exact necessary conditions on individual
+legal objects. None supplies any of
+
+```math
+H_D^{\mathrm{crit}}(\vartheta)\le2,
+\qquad
+\{L\ne0:L\text{ legal},\ w(L)\text{ primitive},\ D\mid\rho(w(L))\}
+=\varnothing,
+\qquad
+\exists F\subsetneq I(L):S_+(F)\in D\mathbb Z.
+```
+
+Thus these local screens cannot replace target-specific critical matching,
+the full-$D$ zero-fiber estimate, or canonical-containment production.
+
+### 8.4 Descent, state, and finite-scope boundaries
+
+$[\mathrm N]$ **Exposure gives size, not divisibility.** Let $I$ be an
+exposed cycle-facing decoded full-zero ideal, let $F\subsetneq I$ be
+inclusion-minimal among proper upper filters with $S_+(F)\ge D$, let
+$\operatorname{Min}(F)$ denote the minimal cells of $F$, and put
+
+```math
+b:=|\operatorname{Min}(F)|.
+```
+
+For $b\ge2$,
+
+```math
+\boxed{
+S_+(F)=D+e,
+\qquad
+e\in\mathbb Z_{>0},
+\qquad
+8\nmid e,
+\qquad
+0<e<\frac D{b-1}.}
+```
+
+Hence
+
+```math
+I\text{ exposed}
+\not\Longrightarrow
+\exists F\subsetneq I:
+F\text{ upper and }S_+(F)\in D\mathbb Z.
+```
+
+$[\mathrm N]$ **Conditional envelope flux.** For two decoded positive
+same-row bridges $L,M$, define their common-clock states and differences by
+
+```math
+X_t^{\mathrm{clk}}(L):=2^{\mathfrak p_t(L)}x_t(L),
+\qquad
+\Delta_t:=X_t^{\mathrm{clk}}(M)-X_t^{\mathrm{clk}}(L),
+```
+
+```math
+f_t^{\mathrm{cr}}
+:=2|\Delta_{t+1}|\mathbf1_{\{\Delta_t\Delta_{t+1}<0\}},
+\qquad
+\Phi_{\mathrm{cr}}(M,L)
+:=\sum_{t=0}^{u-1}2^t3^{u-1-t}f_t^{\mathrm{cr}}.
+```
+
+The response-selected upper envelope $\widehat L$ is legal and satisfies
+
+```math
+D\max\{x_0(L),x_0(M)\}
+=\rho(w(\widehat L))+\Phi_{\mathrm{cr}}(M,L),
+\qquad
+\Phi_{\mathrm{cr}}(M,L)\in4\mathbb Z_{\ge0}.
+```
+
+If crossings occur and $D\mid\Phi_{\mathrm{cr}}$, then
+
+```math
+\Phi_{\mathrm{cr}}=4rD,
+\qquad
+x_0(\widehat L)
+=\max\{x_0(L),x_0(M)\}-4r
+\quad(r>0).
+```
+
+No theorem supplies $D\mid\Phi_{\mathrm{cr}}$, makes $\widehat L$ an
+order-ideal child, or turns the conditional descent into MCC.
+
+$[\mathrm N]$ **Pseudo-orbit drift.** If a parent cycle has fixed state $x$
+and deletion removes mass $mD+e$, $0\le e<D$, put
+$x^\dagger:=x+4m$ and let $M$ be the resulting formal child bridge. Then
+
+```math
+\rho(w(M))=Dx^\dagger+4e,
+\qquad
+T_{w(M)}(x^\dagger)=x^\dagger+\frac{4e}{2^n}.
 \tag{IA-SP13-N2}
 ```
 
-Thus $e=0$ is exactly periodic; a small positive defect is not a descent or
-an iteration theorem. Multiplication by the endpoint unit permutes the
-nonzero defect residues rather than concentrating them at zero.
+Hence $e=0$ is exactly periodic, while $e>0$ gives neither descent nor an
+iteration theorem; it does not show that the defect later vanishes or that
+the formal child itinerary remains valid.
 
-$[\mathrm N]$ **Verified-basin dependence.** The earlier principal and
-two-generator restrictions derived from the verified basin and
-$x\lesssim2^{75}$ are superseded in the decoded full-zero scope. The
-$k\ge4$ floor (IA-SP13-5.7) is state-free; the stronger $k\ge23$ floor uses
-the universal decoded-child window and mechanical envelope, not the verified
-basin.
+$[\mathrm N]$ **Verified-basin dependence.** Earlier $k=1$ and $k=2$
+filter restrictions using the verified basin and $x<2^{75}$ are
+superseded in the decoded full-zero scope. The $k\ge4$ floor
+(IA-SP13-5.7) is state-free, and $k\ge23$ uses the universal decoded-child
+window and mechanical envelope.
 
-$[\mathrm P]/[\mathrm{CAP}]$ The exact $r=22$ and $r=21$ two-generator
-certificates remain valid in their stated broader neutral-filter domains but
-are not needed by the live decoded full-zero $k\le2$ closure. Their schedules,
-tuple tables, and edge-by-edge campaign are omitted.
+$[\mathrm P]/[\mathrm{CAP}]$ **Broader two-generator certificates.** On the
+displayed row, every nonempty proper full-$D$ neutral upper filter with
+$k(F)=2$ in the positive coprime legal-parent domain of §5.2 satisfies
 
-$[\mathrm P]/[\mathrm{CAP}]$ The coprime ground-rung bounds and the stronger
-noncoprime ground-rung/two-sheet bounds remain valid subclass restrictions.
-They do not apply to an arbitrary cycle without ER/MCC or another legal
-descent/completion theorem, and their numerical state-bound consequences are
-omitted from the live spine.
+```math
+r\ne22,
+\qquad
+r\le21,
+\qquad
+r\ne21,
+\qquad
+\boxed{r\le20},
+```
 
-$[\mathrm N]$ **Rotation multiplicity.** The $n$ rooted zeros arising from
-one primitive zero necklace canonicalize to one legal zero ideal. Multiplicity
-does not force a second zero or containment.
+where $r=u-1-q_k$ is the ternary edge coordinate from §5.2. These exact
+certificates use no verified-basin or state-size bound. They remain valid in
+their broader domain but are unnecessary for the live decoded full-zero
+$k\le2$ exclusion in §5.4.
 
-$[\mathrm N]$ **Relaxed low-rank arithmetic.** Positive odd quotients,
-valuation, product, strict-record order, corridor widths, scalar contacts, and
-run-cap-compatible geometry remain jointly feasible when the exact primitive
-block polynomials and child-state dynamics are freed. `RWZ-R30` excludes the
-actual decoded low-rank branch, but the relaxed models still show that scalar
-wrap-chain inequalities alone cannot close the surviving high-rank system.
+$[\mathrm P]/[\mathrm{CAP}]$ **Coprime ground rung.** A hypothetical
+positive coprime cycle on rung $0$ as defined by (IA-SP13-O3a) satisfies
+
+```math
+\boxed{
+\Lambda>\frac{1915}{48},
+\qquad
+\varepsilon>\log_2\!\left(\frac{1915}{48}\right).}
+```
+
+With the verified basin $x_{\min}\ge2^{71}$, this implies
+
+```math
+u>2.6111890\times10^{22},
+\qquad
+n>4.1386366\times10^{22}.
+```
+
+This is a ground-rung subclass bound, not an arbitrary-cycle theorem without
+ER/MCC or another legal descent/completion theorem.
+
+$[\mathrm P]/[\mathrm{CAP}]$ **Noncoprime full-sheet subclasses.** Let
+$d:=\gcd(n,u)>1$, $n=dn_0$, and consider a least-period decoded profile
+satisfying faithful closure on the full-$D$ torsion sheet. Let $j\ge0$ be
+its full-sheet loss level, with successive unnormalized loss levels separated
+by $24D$. Then
+
+```math
+(j+1)(2^{\varepsilon_{n,u}}-1)>\frac{55}{384}.
+```
+
+On its ground level $j=0$,
+
+```math
+\varepsilon_{n,u}>\log_2\!\left(\frac{439}{384}\right),
+\qquad
+u>9.48\times10^{20}.
+```
+
+On the two-sheet branch $d=2$ this strengthens to
+
+```math
+\varepsilon_{n,u}>\log_2\!\left(\frac{19}{16}\right),
+\qquad
+u>1.217\times10^{21}.
+```
+
+Conditional on the same verified basin, every **fully glued** noncoprime
+positive-cycle candidate—one whose $d$ reduced sheets join across every
+sheet interface—also satisfies
+
+```math
+n_0\ge114{,}208{,}327{,}604,
+\qquad
+n\ge228{,}416{,}655{,}208.
+```
+
+These are full-sheet subclass bounds, not a general noncoprime closure.
+
+$[\mathrm N]$ **Rotation multiplicity.** Let
+$\operatorname{rot}_j(w)$ be the $j$th rooted rotation and
+$\operatorname{can}(v)$ its maximum-rooted legal representative. For one
+primitive zero necklace,
+
+```math
+\#\{\operatorname{rot}_j(w):0\le j<n\}=n,
+\qquad
+\#\{I_{\operatorname{can}(\operatorname{rot}_j(w))}:0\le j<n\}=1.
+```
+
+Thus rotation multiplicity forces neither a second canonical zero nor
+containment.
 
 ## 9. Promoted Finite Retention
 
@@ -2333,10 +2940,8 @@ k\ge23,\\
 \tag{IA-SP13-10.2}
 ```
 
-The packet neither forces such a proper neutral containment nor excludes its
-surviving $k\ge23$ cases.
-Canonical containment is therefore a late, one-sided terminal chart, not the
-primary description of a hypothetical zero orbit. Cyclic replica
-classification, anchored full-$D$ compression, legal rectification, the
-positive row, high-rank containment, the full-$D$ zero fiber, signed all-rank
-closure, and noncoprime full-sheet closure remain open.
+The packet neither supplies such a containment nor excludes its surviving
+$k\ge23$ cases. Canonical containment is therefore a late one-sided terminal
+chart, not the primary description of a hypothetical zero orbit. The exact
+positive-row interfaces are (IA-SP13-O2)--(IA-SP13-O4); signed all-rank and
+noncoprime full-sheet closure remain open as stated in Section 7.6.
