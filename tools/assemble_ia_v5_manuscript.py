@@ -40,7 +40,7 @@ CANONICAL_HEADINGS = (
     "## 3. Residue order and boundary compression",
     "## 4. Exact factorization and orbit recovery",
     "## 5. Boundary gaps and plateau complexity",
-    "## 6. Mechanical and singleton bridge exclusions",
+    "## 6. Mechanical and one-swap exclusions",
     "## 7. Discussion and outlook",
     "## Appendix A. Explicit logarithmic estimates",
 )
