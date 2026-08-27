@@ -12,7 +12,8 @@ index crosswalk. The broader Langlands/Hall architecture is not a result.
 
 Theory-return provenance:
 [`BHC return audit`](./BHC-return-audit.md) and
-[`post-returns theory audit`](../IA-post-returns-theory-audit.md).
+[`post-returns theory audit`](../IA-post-returns-theory-audit.md), and
+[`final-push return audit`](./BHC-final-return-audit.md).
 
 External sources and attribution boundaries:
 [`sources.md`](./sources.md).
@@ -858,12 +859,318 @@ $\square$
 extension-membership test. It does not prove that the global zero obstruction
 is exhausted by the boundary blocks or that those blocks fail to glue.
 
+## BHC-R11. Denominator-Cleared Phase Carry And Split Rerooting
+
+**Status: Proved for every rooted word in the common result context, over the
+field $k$ of `BHC-R1`. The filtration statement retains absolute cyclic
+channel labels, equivalently the root-relative phase filtration transported
+by the root shift.**
+
+Let $w^{(t)}$ be the rotation beginning at $t$, with indices read modulo $n$,
+and let $x_t,c_t^{\mathrm{orb}}$ be the cyclic states and positive orbit
+coefficients of `EIS-R28`. Put
+
+```math
+c:=\operatorname{Cof}_D(w),
+\qquad
+\operatorname{CarRank}_t(w):=c\,c_t^{\mathrm{orb}}
+=c\frac{x_t+w_t}{2}\in\mathbb Z_{>0},
+\tag{BHC-R11.1}
+```
+
+and choose multiplicity spaces $E_t^{\mathrm{car}}$ with
+$\dim E_t^{\mathrm{car}}=\operatorname{CarRank}_t(w)$. Define
+
+```math
+\mathsf P(j,r):=\operatorname{PasRep}_{j-u+r,r}
+=L^{\otimes j}\otimes V^{\otimes r},
+\tag{BHC-R11.2}
+```
+
+and the denominator-cleared phase presentation
+
+```math
+\operatorname{PhCar}^{\mathrm{clr}}_t(w)
+:=\bigoplus_{j=0}^{n-1}
+\mathsf P\!\left(j,r_j(w^{(t)})\right)
+\otimes E_{t+j}^{\mathrm{car}}.
+\tag{BHC-R11.3}
+```
+
+Label the $V$ factors by their future one-occurrences and each summand by its
+absolute channel $t+j$. Then (BHC-R11.3) carries the corresponding standard
+tensor multifiltration, and
+
+```math
+\boxed{
+\operatorname{ch}\operatorname{PhCar}^{\mathrm{clr}}_t(w)
+=c\operatorname{Car}^{\mathbb Q}_{w^{(t)}}.}
+\tag{BHC-R11.4}
+```
+
+In particular,
+
+```math
+c=1
+\iff D\mid\rho(w),
+\qquad
+\operatorname{PhCar}^{\mathrm{clr}}_t(w)
+\cong\operatorname{CarObj}_{w^{(t)}}\quad(c=1).
+\tag{BHC-R11.5}
+```
+
+### BHC-R11a. Canonical Split Rerooting
+
+For $1\le j<n$,
+
+```math
+r_{j-1}(w^{(t+1)})=r_j(w^{(t)})+w_t,
+\tag{BHC-R11a.1}
+```
+
+so symmetric reordering of the labeled tensor factors gives
+
+```math
+L\otimes\mathsf P\!\left(j-1,r_{j-1}(w^{(t+1)})\right)
+\cong
+V^{\otimes w_t}\otimes
+\mathsf P\!\left(j,r_j(w^{(t)})\right).
+\tag{BHC-R11a.2}
+```
+
+Together with
+
+```math
+V^{\otimes w_t}\otimes\mathsf P(0,u-w_t)=\mathsf P(0,u),
+\qquad
+L\otimes\mathsf P(n-1,0)=\mathsf P(n,0),
+\tag{BHC-R11a.3}
+```
+
+this yields the canonical stable isomorphism
+
+```math
+\boxed{
+L\otimes\operatorname{PhCar}^{\mathrm{clr}}_{t+1}(w)
+\oplus\mathsf P(0,u)\otimes E_t^{\mathrm{car}}
+\cong
+V^{\otimes w_t}\otimes\operatorname{PhCar}^{\mathrm{clr}}_t(w)
+\oplus\mathsf P(n,0)\otimes E_t^{\mathrm{car}}.}
+\tag{BHC-R11a.4}
+```
+
+It preserves the tensor multifiltration and absolute cyclic channel labels.
+Equivalently, it preserves the root-relative phase filtration after transport
+by the root shift; it is not strict for two unshifted linear phase flags.
+Taking characters gives exactly the denominator-cleared form of
+`EIS-R28b.1`:
+
+```math
+XcC_{t+1}+\operatorname{CarRank}_t(w)(X+1)^u
+=(X+1)^{w_t}cC_t+\operatorname{CarRank}_t(w)X^n,
+\qquad C_t:=\operatorname{Car}^{\mathbb Q}_{w^{(t)}}.
+\tag{BHC-R11a.5}
+```
+
+### BHC-R11b. Labeled Full Return
+
+The isomorphism (BHC-R11a.4) is blockwise reindexing and does not use any
+relation among the dimensions of the $E_t^{\mathrm{car}}$. Iterating it
+through $n$ root shifts returns every absolute channel and every labeled
+tensor factor to itself. The same matching lifts under the blockwise Rees
+construction for the stated tensor multifiltration.
+
+**Proof.** Integrality and (BHC-R11.4) are `EIS-R28a` and `EIS-R28c.4`
+multiplied by $c$. Equations (BHC-R11a.1)--(BHC-R11a.3) match every interior
+block and the two endpoint blocks, proving (BHC-R11a.4). The matching retains
+the absolute labels, so one circuit gives the asserted return. $\square$
+
+**Discussion.** This is a coherent split phase presentation for every word
+after denominator clearing. It does not construct a legal incidence map, a
+non-split gluing class, or a universal Hall, derived, or torsion no-go
+theorem.
+
+## BHC-R12. Cyclic Carry-Rank Reconstruction
+
+**Status: Proved for every rooted word in the common result context.**
+
+Write $R_t:=\operatorname{CarRank}_t(w)$ and
+$c:=\operatorname{Cof}_D(w)$. Since only the $j=0$ block of
+(BHC-R11.3) has weight zero and
+$\dim(V^{\otimes r})_{\mathrm{wt}=0}=1$,
+
+```math
+\boxed{
+R_t
+=\dim\left(\operatorname{PhCar}^{\mathrm{clr}}_t(w)\right)_{\mathrm{wt}=0}.}
+\tag{BHC-R12.0}
+```
+
+These ranks satisfy
+
+```math
+\boxed{
+2R_{t+1}=(1+2w_t)R_t+c(w_{t+1}-w_t),}
+\tag{BHC-R12.1}
+```
+
+or, branchwise,
+
+```math
+\begin{array}{c|c}
+(w_t,w_{t+1})&\text{rank identity}\\ \hline
+(0,0)&R_t=2R_{t+1},\\
+(0,1)&2R_{t+1}-R_t=c,\\
+(1,0)&3R_t-2R_{t+1}=c,\\
+(1,1)&3R_t=2R_{t+1}.
+\end{array}
+\tag{BHC-R12.2}
+```
+
+Since $c$ is odd,
+
+```math
+\boxed{R_t\equiv w_t\oplus w_{t+1}\pmod2.}
+\tag{BHC-R12.3}
+```
+
+### BHC-R12a. Exact Reconstruction And Zero Defect
+
+The cyclic vector $(R_t)_{t\in\mathbb Z/n\mathbb Z}$ uniquely determines
+$w$, $c$, and every $x_t$. Explicitly, its parity pattern gives the change
+edges; the two compatible cyclic words are complements, and their weights
+$u>z$ select $w$. At any transition,
+
+```math
+c=
+\begin{cases}
+2R_{t+1}-R_t,&(w_t,w_{t+1})=(0,1),\\
+3R_t-2R_{t+1},&(w_t,w_{t+1})=(1,0),
+\end{cases}
+\qquad
+x_t=\frac{2R_t-cw_t}{c}.
+\tag{BHC-R12a.1}
+```
+
+Consequently,
+
+```math
+\boxed{
+D\mid\rho(w)
+\iff c=1
+\iff
+\begin{cases}
+2R_{t+1}-R_t=1&\text{at every }0\to1,\\
+3R_t-2R_{t+1}=1&\text{at every }1\to0.
+\end{cases}}
+\tag{BHC-R12a.2}
+```
+
+The rank vector also recovers every root displacement:
+
+```math
+\boxed{
+c(x_t-x_0)=2(R_t-R_0)-c(w_t-w_0).}
+\tag{BHC-R12a.3}
+```
+
+### BHC-R12b. Legal-Language Information Bound
+
+**Bound Result.** The map $w\mapsto(R_t)_t$ is injective on all weight-$u$
+words and hence on the canonical words $w(L)$ associated to
+$L\in\mathcal L_{u,z}$. Therefore
+
+```math
+\left|\{(R_t(w(L)))_t:L\in\mathcal L_{u,z}\}\right|
+=\frac1n\binom nu,
+\tag{BHC-R12b.1}
+```
+
+and every lossless encoding of the complete cyclic rank family requires at
+least
+
+```math
+\boxed{
+\log_2\!\left(\frac1n\binom nu\right)
+=nH_2(u/n)-O(\log n)}
+\tag{BHC-R12b.2}
+```
+
+bits in the cardinality sense. If $u/n\to1/\lambda_3$ with
+$\lambda_3:=\log_2 3$, then the leading coefficient is
+
+```math
+H_2(p):=-p\log_2p-(1-p)\log_2(1-p),
+\qquad
+H_2(1/\lambda_3)=0.9499555271\ldots.
+\tag{BHC-R12b.3}
+```
+
+**Proof.** Equation (BHC-R12.1) follows by substituting
+$cx_t=2R_t-cw_t$ into the branch recurrence `EIS-R28.1`; reduction modulo
+two proves (BHC-R12.3). Because $0<z<u$, the word is nonconstant, so both
+transition types occur and (BHC-R12a.1) completes the reconstruction.
+The exact legal count in (BHC-R12b.1) and Stirling's formula give
+(BHC-R12b.2)--(BHC-R12b.3). $\square$
+
+**Discussion.** Equations (BHC-R12a.2)--(BHC-R12a.3) re-express the known
+cofactor and seam data; they are not a new zero obstruction. The entropy
+statement is a cardinality lower bound, not a time or space lower bound for
+an arbitrary proof.
+
+## BHC-R13. Multiplicity-Symmetry Firewall For A Second Quiver
+
+**Status: Proved for constructions natural under independent full
+automorphism groups of adjacent multiplicity spaces.**
+
+Let $E,F$ be finite-dimensional $k$-vector spaces and $p,q>0$. Every linear
+map
+
+```math
+f:E^{\oplus p}\longrightarrow F^{\oplus q}
+```
+
+natural under $\operatorname{GL}(E)\times\operatorname{GL}(F)$ is zero.
+Likewise, no nonzero proper subspace, quotient, line, or hyperplane of $E$ is
+natural under $\operatorname{GL}(E)$.
+
+**Proof.** Naturality under the scalar $\lambda I_F$, $\lambda\ne1$, gives
+$\lambda f=f$, hence $f=0$. A subspace invariant under every element of
+$\operatorname{GL}(E)$ is $0$ or $E$; the quotient statements are dual.
+$\square$
+
+For (BHC-R11.3), the tensor filtration lies on the $\mathsf P(j,r)$ factor
+and leaves
+$\operatorname{id}_{\mathsf P(j,r)}\otimes\operatorname{GL}(E_t^{\mathrm{car}})$
+acting independently on each channel. Thus the numerical identities
+(BHC-R12.2) alone canonically provide none of the adjacent-channel maps,
+kernels, cokernels, lines, or hyperplanes required for a second quiver.
+
+Hence the standard phasewise layer has the exact firewall
+
+```math
+\boxed{
+\begin{array}{l}
+\text{forget cyclic channels}\Longrightarrow
+\text{underlying Pascal/interval data},\\
+\text{retain cyclic channel ranks}\Longrightarrow
+\text{the complete word, cofactor, and orbit by BHC-R12},\\
+\text{rank laws alone}\not\Longrightarrow
+\text{canonical adjacent-channel incidence maps}.
+\end{array}}
+\tag{BHC-R13.1}
+```
+
+**Discussion.** This does not classify arbitrary Hall, derived, geometric,
+or incidence-enriched constructions. An independently supplied canonical
+legal incidence correspondence escapes the symmetry hypothesis.
+
 ## Exact Open Boundary
 
 The results above do not establish:
 
-1. a filtered enhancement retaining the legal Pascal presentations erased by
-   the interval, Serre, and ordinary derived closures of `BHC-R8`--`BHC-R9`;
+1. a non-split or incidence-enriched filtered enhancement beyond the standard
+   phase presentation and split rerooting of `BHC-R11`;
 2. a relative categorical quotient whose vanishing is equivalent to legal
    rectification of a transformed source; the raw carry is already excluded
    by `BHC-R7`;
@@ -882,4 +1189,6 @@ The results above do not establish:
 - [EIS results](../endpoint-image-tractability/endpoint-image-results.md)
 - [SDP results](../signed-descent-polygon/signed-descent-polygon-results.md)
 - [BHC return audit](./BHC-return-audit.md)
+- [BHC final-push return audit](./BHC-final-return-audit.md)
+- [BHC final-push return snapshot](./snapshots/BHC-final-return-20260824.txt)
 - [Post-returns theory audit](../IA-post-returns-theory-audit.md)

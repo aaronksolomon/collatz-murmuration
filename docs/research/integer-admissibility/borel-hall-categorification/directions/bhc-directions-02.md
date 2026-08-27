@@ -2,7 +2,7 @@
 
 Date: 2026-08-24
 
-Status: active theory-only BHC epoch under IA Direction 13; compute idle
+Status: frozen standard phasewise BHC epoch; workspace on hold; compute idle
 
 Governing IA epoch:
 [`IA Direction 13`](../../directions/ia-directions-13.md)
@@ -11,7 +11,7 @@ Predecessor:
 [`BHC Direction 01`](./bhc-directions-01.md)
 
 Verified theorem layer:
-[`BHC-R1`--`BHC-R10`](../borel-hall-results.md)
+[`BHC-R1`--`BHC-R13`](../borel-hall-results.md)
 
 Work ledger:
 [`borel-hall-work.md`](../borel-hall-work.md)
@@ -64,60 +64,62 @@ The raw carry object is outside the legal support band, while its blocks from
 $k_{\mathrm{leg}}+2$ through $n-2$ lie in the Hall wedge. Thus neither raw
 membership nor ordinary quotient data supplies the desired obstruction.
 
-## 2. Epoch Question
+## 2. Epoch Outcome And Hold Boundary
 
-Can one define a filtered cyclic boundary structure that retains exactly the
-data erased by interval splitting and ordinary derived closure?
+`BHC-R11` constructs the canonical denominator-cleared phase presentation for
+every word and lifts rerooting to a split labeled stable isomorphism. Its full
+cyclic return is the identity. `BHC-R12` then proves that the simultaneous
+weight-zero channel ranks reconstruct the word, cofactor, rational orbit, and
+root displacements. `BHC-R13` proves that these ranks do not canonically
+supply adjacent-channel maps under the independent multiplicity symmetries.
 
-An eligible object must distinguish at least:
+Thus the standard phasewise layer has the exact dichotomy
 
 ```math
 \boxed{
-\text{underlying affine-quiver representation},
-\quad
-\text{distinguished legal-Pascal filtration},
-\quad
-\text{cyclic boundary and rerooting data}.}
+\begin{array}{l}
+\text{forget phase channels}\Longrightarrow
+\text{underlying Pascal/interval data},\\
+\text{retain cyclic ranks}\Longrightarrow
+\text{the complete original word and orbit},\\
+\text{standard multiplicity symmetry}\Longrightarrow
+\text{no canonical second-quiver incidence map}.
+\end{array}}
 \tag{BHC-D02.3}
 ```
 
-No notation for a new category is adopted until its objects, morphisms, exact
-sequences, and forgetful functors are defined.
+This closes the epoch's standard phasewise construction without proving a
+general categorical no-go theorem. The workspace is on hold. Re-entry
+requires independently defined integral legal incidence or geometric
+correspondence data; it cannot be triggered by ranks, chosen multiplicity
+bases, or another character-level reformulation.
 
-## 3. Theory Gates
+## 3. Frozen Gate Disposition
 
-### Gate A — Filtered exact structure
+### Gate A — Standard filtered phase object: discharged and nonselective
 
-Define the filtered objects and filtration-preserving morphisms. Prove that
-the proposed admissible short exact sequences form an exact category and
-that forgetting the filtration recovers a precisely stated subcategory of
-$\operatorname{Rep}_{\ge0}(B^{\mathrm{aff}})$.
+`BHC-R11` gives the tensor-multifiltered phase object and its blockwise Rees
+lift for every word after denominator clearing. The unshifted root-relative
+phase flag is not literally preserved; absolute cyclic labels, or the
+transported relative flag, are required. Existence is not zero-specific.
 
-**Stop:** if every natural exact structure is equivalent to the unfiltered
-Hall wedge or its character, the filtered categorical route closes.
+### Gate B — Legal boundary source: open and required for re-entry
 
-### Gate B — Boundary source
+The raw $\operatorname{CarObj}_w$ remains ineligible by `BHC-R7`. No
+separately proved integral legal incidence source has been constructed. A
+source defined only by subtracting an unwanted character, or by choosing
+bases in multiplicity spaces, is not admissible.
 
-The raw $\operatorname{CarObj}_w$ is ineligible by `BHC-R7`. Construct a
-separately proved relative or boundary source whose forgotten interior agrees
-with `BHC-R10` and whose boundary retains the omitted initial/terminal data.
-State integrality and positivity independently.
+### Gate C — Standard rerooting: discharged and split
 
-**Stop:** a source defined only by subtracting its unwanted character, without
-an object-level filtration or legal meaning, is not admissible.
+`BHC-R11a` lifts one-step rerooting by exact block matching, and `BHC-R11b`
+proves identity full return under the canonical labels. This transport does
+not produce a non-split boundary class.
 
-### Gate C — Functorial rerooting
+### Gate D — Relative obstruction: not reached
 
-Lift `EIS-R28` rerooting and arc concatenation to filtration-preserving maps,
-extensions, or triangles. The full cyclic composite must retain the exact
-boundary return rather than only equality in $K_0$.
-
-**Stop:** incoherent root dependence or factorization through character
-closes the proposed lift.
-
-### Gate D — Relative obstruction
-
-Only after Gates A--C, define a relative class. Prove the sound implication
+Only an independently defined source escaping `BHC-R13` could support a
+relative class with the sound implication
 
 ```math
 \text{nonzero filtered relative class}
@@ -126,37 +128,38 @@ Only after Gates A--C, define a relative class. Prove the sound implication
 \tag{BHC-D02.4}
 ```
 
-Compare it explicitly with `EIS-R33` and (BHC-D02.2). Equality with either
-closed invariant is a negative result, not new categorical information.
+No such class is defined. Equality with `EIS-R33`, (BHC-D02.2), the cofactor,
+or the cyclic rank recurrence is not new categorical information.
 
-### Gate E — Geometry And Hall Amplification
+### Gate E — Geometry And Hall Amplification: inactive
 
-Only after Gates A--D may Piontkowski incidence, Hall products, or Hecke
-correspondences enter. Shared semimodule labels do not supply morphisms,
-closure order, endpoint classes, or split-point propagation.
+Shared semimodule labels still do not supply morphisms, closure order,
+endpoint classes, or split-point propagation. A sourced primitive incidence
+correspondence would be new input and would trigger a new direction epoch,
+not a continuation of this frozen one.
 
 ## 4. Debts
 
-| ID | Exact debt | Discharge condition |
+| ID | Frozen disposition | Re-entry condition |
 |---|---|---|
-| BHC-02/D1 | Filtered category | Complete definition and exact-category proof with forgetful interfaces. |
-| BHC-02/D2 | Boundary source | Object-level construction replacing the raw carry and recovering the `BHC-R10` interior/boundary split. |
-| BHC-02/D3 | Rerooting | Functorial full-cycle transport recovering `EIS-R28` under character. |
-| BHC-02/D4 | Relative class | Sound beyond-character obstruction compared with `EIS-R33` and `BHC-R9a`. |
-| BHC-02/D5 | Positive/legal layer | Proof that the filtered object retains or controls positivity and legal incidence. |
-| BHC-02/D6 | Geometry/Hall | Sourced correspondence preserving every prior type; inactive until D1--D5. |
+| BHC-02/D1 | Standard tensor-multifiltered phase object constructed by `BHC-R11`; no general filtered exact-category classification claimed. | A non-split or incidence-enriched object not determined by the standard blocks. |
+| BHC-02/D2 | No legal boundary source. | Integral object-level source replacing the raw carry and retaining canonical legal incidence. |
+| BHC-02/D3 | Standard full-cycle transport discharged as split by `BHC-R11`. | Rerooting for the new D2 source. |
+| BHC-02/D4 | No relative class. | Sound beyond-character and beyond-rank obstruction compared with `EIS-R33` and `BHC-R9a`. |
+| BHC-02/D5 | Positivity of the cleared object holds; legal incidence remains absent. | Canonical positive/legal incidence layer escaping `BHC-R13`. |
+| BHC-02/D6 | Geometry/Hall inactive. | Sourced correspondence preserving every prior type. |
 
 ## 5. Computation Boundary
 
-There is no active BHC compute direction. `BHC01-CDIR-01` is frozen because
-its Phase 01 and ordinary relative-closure gates are analytically superseded,
-while its later phases lack the filtered objects required by this epoch.
-
-A BHC compute successor may be created only after D1 and D2 provide a finite,
-exact, witness-preserving presentation and a concrete falsification predicate.
+There is no active BHC compute direction. `BHC01-CDIR-01` is frozen, and
+`BHC-R11`--`BHC-R13` give no new finite zero-selective predicate. A successor
+may be created only after D2 or D6 supplies a finite exact witness-preserving
+presentation and a concrete falsification predicate.
 
 ## 6. Scope Boundary
 
-This direction proposes no Langlands correspondence, Selmer interpretation,
-geometric endpoint map, Hall/Hecke action, or cycle exclusion. “Filtered
-Hall” names a proof obligation, not an established object.
+This frozen direction proves no Langlands correspondence, Selmer
+interpretation, geometric endpoint map, Hall/Hecke action, or cycle
+exclusion. It also proves no universal impossibility theorem for enriched
+categorical methods. The exact closure applies only to the standard
+phasewise construction and its multiplicity-symmetry class.

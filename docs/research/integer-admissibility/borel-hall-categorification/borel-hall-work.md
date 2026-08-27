@@ -205,3 +205,61 @@ No BHC compute successor exists. One becomes eligible only after the filtered
 category and boundary source admit a finite exact witness-preserving
 presentation and a concrete falsification predicate. State Packet 13.4 was
 not edited.
+
+---
+
+## Entry 6 — Standard Phasewise BHC Closed And Put On Hold
+
+**Date:** 2026-08-24
+
+**Status:** completed final theory-return integration; `BHC-R11`--`BHC-R13`
+promoted; BHC workspace on hold; no computation authorized
+
+The received final push is preserved byte-exactly at
+[`BHC-final-return-20260824.txt`](./snapshots/BHC-final-return-20260824.txt)
+and reconciled in
+[`BHC-final-return-audit.md`](./BHC-final-return-audit.md).
+
+For every rooted word, denominator clearing by
+$c=\operatorname{Cof}_D(w)$ produces integral positive cyclic channel ranks
+
+```math
+\operatorname{CarRank}_t(w)=c\,c_t^{\mathrm{orb}}
+=c\frac{x_t+w_t}{2}.
+```
+
+The associated phase-presented Pascal object has a canonical tensor
+multifiltration and a stable one-step rerooting isomorphism obtained by
+matching identical labeled blocks. The correct filtration statement retains
+absolute cyclic labels, or transports the root-relative phase flag; two
+unshifted relative phase flags are not literally preserved. The labeled full
+return is the identity, and the construction exists for every word after
+denominator clearing, not only on the zero fiber.
+
+The cyclic rank vector satisfies
+
+```math
+2R_{t+1}=(1+2w_t)R_t+c(w_{t+1}-w_t),
+\qquad
+R_t\equiv w_t\oplus w_{t+1}\pmod2,
+```
+
+and reconstructs the complete word, cofactor, rational orbit, and root
+displacements. On canonical legal words it is injective and therefore carries
+$\log_2(n^{-1}\binom nu)=nH_2(u/n)-O(\log n)$ bits in the cardinality sense.
+This is not a general analytic-complexity lower bound.
+
+Under independent full automorphism groups of adjacent multiplicity spaces,
+the rank laws canonically supply no nonzero adjacent-channel map, proper
+subspace, quotient, or boundary line. This proves a standard phasewise
+firewall only. The return's stronger claims about all Hall, Yoneda, derived,
+$K$-theoretic, mapping-cone, Rees, or torsion operations were not promoted;
+they require a broader formal classification not supplied by the block
+calculation.
+
+BHC Direction 02 is frozen and the workspace is on hold. Re-entry requires
+independently defined integral legal incidence or geometric correspondence
+data escaping the multiplicity-symmetry hypothesis. The proposed multiseam
+state-complexity reorientation is recorded for the later explicit IA
+strategy reconciliation. IA Direction 13 and State Packet 13.4 were not
+edited in this integration.

@@ -7,8 +7,11 @@ authorization to run.
 
 ## Active Companion
 
-None. `BHC Direction 02` requires a theorem-level filtered exact category and
-boundary source before a finite coordinate type can be preregistered.
+None. The BHC thread is on hold after `BHC-R11`--`BHC-R13`: the standard
+phasewise lift is split and rank-complete, while no canonical legal incidence
+source or adjacent-channel map has been defined. No successor is eligible
+without such independently supplied structure and a finite falsification
+predicate.
 
 ## Frozen Sequence
 
