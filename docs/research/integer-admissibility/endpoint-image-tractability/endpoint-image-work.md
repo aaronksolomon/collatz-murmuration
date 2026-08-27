@@ -1684,3 +1684,29 @@ modulus ladder remains frozen, and no new profile or held-out row is open.
 The reconciliation also activates theory-only BHC Direction 02 and retains
 RWZ as a terminal theorem branch. It changes strategy and navigation, not
 theorem status. State Packet 13.4 was not edited or promoted.
+
+---
+
+## Entry 41 — Arc-Conditioned Stored Residual Completed
+
+**Date:** 2026-08-24
+
+**Status:** completed `IA13-CDIR-04/BD-1`; deterministic finite supporting
+evidence; no result promotion
+
+The authorized probe reused the $24000$ RT-1 profiles, first eight stored
+labels, and three inherited radii. It computed profilewise exact control-minus-
+zero differences of `SelfRes` and `PairRes`; the complete root-neighborhood
+and arc-kernel baselines cancel identically before aggregation.
+
+Of the $18$ row/panel cells, $11$ made zero a unique extreme in at least one
+coordinate and $7$ absorbed it in both. Twelve complete arc-census witnesses
+were reconstructed, all with a nonzero wrapped equation. No fixed
+panel/coordinate/direction outcome repeated on three consecutive rows.
+
+The factual return is
+[`EIS Arc-Conditioned Residual 01`](./compute-returns/2026-08-24-EIS-arcres-01.md),
+with durable manifest and raw artifacts under
+`working_data/endpoint-image-tractability/EIS-arcres-01*`. No held-out row,
+new radius, empirical/theoretical-result promotion, BD-2 comparison, or State
+Packet 13.4 edit followed.

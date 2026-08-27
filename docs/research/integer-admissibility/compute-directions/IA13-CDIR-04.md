@@ -2,11 +2,16 @@
 
 Date: 2026-08-24
 
-Status: active compute-program companion under IA Direction 13; no phase
-authorized or preregistered
+Status: frozen completed compute-program companion; BD-0 and BD-1 completed
+on their stored populations; BD-2 did not open and is not transferred to IA
+Direction 14; no phase authorized
 
 Governing strategy:
 [`IA Direction 13`](../directions/ia-directions-13.md)
+
+Successor strategy:
+[`IA Direction 14`](../directions/ia-directions-14.md), with no active compute
+companion pending its exact continuation-state theory gate
 
 Accepted reset:
 [`IA exact boundary-transport reconciliation`](../snapshots/ia-boundary-transport-2026-08-24.md)
@@ -82,6 +87,9 @@ $3^vx-2^\ell y=mD$ and the corresponding arc/root pair.
 
 Owner: Cross-Row Structure.
 
+Outcome status: completed exact finite stored-panel probe; all $73$ traces
+were empty or singleton. No general singleton theorem follows.
+
 Reuse the existing exact temporal panels. Since the forward trace is empty or
 singleton, test candidate descriptions only for
 $\operatorname{BackTrace}_h(x)$: singleton, bounded multiplicity, bounded
@@ -96,6 +104,11 @@ Preserve that witness and do not scale until a revised exact class is stated.
 ### BD-1 — Arc-conditioned stored-profile residual
 
 Owner: Endpoint Image Tractability.
+
+Outcome status: completed deterministic stored-profile probe; $11/18$ cells
+were unique extremes in at least one centered coordinate, $7/18$ absorbed,
+and no same-panel/coordinate/direction survivor repeated for three consecutive
+rows. No held-out gate was opened.
 
 Reuse the completed RT-1 profiles only. Subtract the exact arc kernel
 profilewise, condition comparisons on the complete cyclic arc census, and
@@ -122,13 +135,16 @@ does not open this phase.
 **Stop:** failure to define a lossless common object leaves the two outcomes
 separate and closes computational comparison.
 
+Current status: gated. The finite BD-0 singleton outcome and nonabsorbed BD-1
+cells do not define a common lossless object or implication.
+
 ## 4. BHC Boundary
 
-`BHC-R8`--`BHC-R10` analytically supersede ordinary closure tables.
-`BHC01-CDIR-01` is frozen. No BHC phase exists in this companion: filtered
-objects, morphisms, exact sequences, rerooting maps, and a relative
-falsification predicate must be proved before a BHC compute successor can be
-created.
+`BHC-R8`--`BHC-R10` analytically supersede ordinary closure tables, while
+`BHC-R11`--`BHC-R13` close the standard phasewise lift as an autonomous
+working edge. `BHC01-CDIR-01` is frozen. No BHC phase exists in this
+companion. Re-entry requires independently defined integral legal incidence
+or geometric correspondence data and a finite exact falsification predicate.
 
 ## 5. Controls And Witnesses
 
@@ -148,7 +164,7 @@ Every concrete phase must preserve:
 
 | Outcome | Route |
 |---|---|
-| Backward trace obeys a lossless small class | `IA-13/D1`, then multiseam theory `D2` |
+| Stored backward trace obeys a small class | Finite low-height support only; `XRS-R21` falsifies universal height-independent bounded multiplicity |
 | First false backward displacement | Close that class; retain exact trace or propose a new theorem |
 | Arc-conditioned zero residual absorbed | Close `IA-13/D6` and the small-ball branch |
 | Arc-conditioned residual survives | Preserve wrapped witness; require analytic explanation before new rows |

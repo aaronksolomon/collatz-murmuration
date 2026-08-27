@@ -28,12 +28,23 @@ index.
 
 ## Active Companion
 
-- [`IA13-CDIR-04.md`](./IA13-CDIR-04.md) — active exact boundary diagnostic:
-  stored backward traces first, then stored arc-conditioned residuals;
-  comparison is theory-gated and no phase is authorized by the companion.
+None. IA Direction 14.2 has no active compute companion. A future
+`IA14.2-CDIR-06.md` may be proposed only after `IA-14.2/D6` supplies one exact
+carrier, paired closure and intractability falsification targets, preserved
+witnesses for both outcomes, and a nonnumerical stop rule. It still requires
+separate user authorization; this index does not authorize it. Numerical
+bounding work is prohibited.
 
 ## Frozen Sequence
 
+- [`IA14-CDIR-05.md`](./IA14-CDIR-05.md) — HC-0 completed the exact finite
+  prefix--suffix oracle audit; `XRS-R22`--`XRS-R24` then analytically resolved
+  or closed the immediate cut-typing, exact-state, scalar-recutting, and
+  phase-blind premises, so later phases did not transfer to Direction 14.1 or
+  14.2.
+- [`IA13-CDIR-04.md`](./IA13-CDIR-04.md) — completed exact boundary
+  diagnostics; `BD-0` and `BD-1` completed, while `BD-2` did not open and was
+  not transferred into Direction 14.
 - [`IA12-CDIR-03.md`](./IA12-CDIR-03.md) — completed row-scale transition
   diagnostics; its held-out trigger did not fire and RT-2 remained gated.
 - [`IA12-CDIR-02.md`](./IA12-CDIR-02.md) — completed structural-coupling

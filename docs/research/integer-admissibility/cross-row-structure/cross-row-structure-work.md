@@ -649,3 +649,375 @@ No hull is restored, no genuinely two-dimensional Farey seam is inferred,
 and no scaling run is opened. A cross-interface comparison with EIS is gated
 on nontrivial outcomes from both stored-data phases and a separately proved
 lossless common map. State Packet 13.4 was not edited.
+
+## Entry 12: Exact Backward-Trace Stored Panel Completed
+
+**Status: completed 2026-08-24 `IA13-CDIR-04/BD-0`; exact finite supporting
+evidence; no result promotion.**
+
+The authorized probe reused all nine completed temporal cuts on $(5,3)$,
+$(7,4)$, and $(8,5)$. Across $73$ exact height/target records,
+
+```math
+|\operatorname{BackTrace}_h(x)|\le1,
+\qquad
+r_{\mathrm{AP}}(\operatorname{BackTrace}_h(x))\le1.
+```
+
+There were $56$ empty and $17$ singleton backward traces; no preregistered
+cardinality or affine-run cap failed. Every forward trace was empty or
+singleton, and exact trace intersection reproduced closure in every record.
+No exact intersection occurred on this zero-free stored panel.
+
+The factual return is
+[`XRS Backward Trace 01`](./compute-returns/2026-08-24-XRS-backtrace-01.md),
+with durable manifest and raw artifacts under
+`working_data/cross-row-structure/XRS-backtrace-01*`. This finite outcome is
+not a singleton theorem beyond the stored domain. No new row, BD-2 comparison,
+or State Packet 13.4 edit followed.
+
+## Entry 13: Local Backward-Trace Gate Refuted Analytically
+
+**Status: completed 2026-08-24; `XRS-R21` promoted; no computation run.**
+
+The attempted local proof of singleton backward traces instead produced an
+exact two-phase alias family. For a suffix block with increments
+$a_s,a_{s+1}\in\{0,1\}$ and endpoint heights $(h,0)$, every
+$0\le q\le\lfloor(h+a_s)/6\rfloor$ gives the legal interior height
+$L_{s+1}=6q$ and
+
+```math
+\rho(V_q)=3+2^{1+a_s+h-6q}
+\equiv3+2^{1+a_s+h}\pmod9.
+```
+
+For the matching target class modulo $9$, these distinct numerators yield
+
+```math
+|\operatorname{BackTrace}_h(x)|
+\ge\left\lfloor\frac{h+a_s}{6}\right\rfloor+1.
+```
+
+The positive coprime family $(n,u,z)=(2H+5,H+3,H+2)$ embeds attainable
+seams with $h=H$, so the multiplicity is unbounded on full legal bridges.
+At the smallest multiple member $(15,8,7)$, the suffix numerators are $131$
+and $5$, and at $x=4$
+
+```math
+\{209,223\}\subseteq\operatorname{BackTrace}_5(4).
+```
+
+Thus the singleton behavior on the stored BD-0 panel was a low-height
+phenomenon, and no larger scan is needed to falsify either singleton or a
+height-independent multiplicity cap. The surviving debts are narrower:
+whether cycle-activated target states avoid these local alias classes, and
+whether simultaneous cyclic seams eliminate them. No IA direction, compute
+companion, TODO, navigation file, or State Packet 13.4 was reconciled.
+
+## Entry 14: IA-14 HC-0 Exact Reference Audit Completed
+
+**Status: completed 2026-08-25 `IA14-CDIR-05/HC-0`; exact finite supporting
+evidence; no result promotion.**
+
+The authorized probe exhausted all $16$ positive-$D$ coprime rows through
+$n=20$, comprising $23{,}091$ maximum-rooted legal words and $410{,}770$
+legal prefix--suffix cut incidences. Every legal population and word-
+injectivity check passed. The defining numerator sum, affine word recurrence,
+and rooted-bridge numerator agreed on all $23{,}091$ words, and all
+$410{,}770$ affine concatenation identities passed. The $203$ projected cut
+records had no empty prefix row or suffix column; the failure stream was
+empty.
+
+The factual return is
+[`XRS HC-0 Exact Reference 01`](./compute-returns/2026-08-25-XRS-hc0-01.md),
+with the durable operational manifest and streamed artifacts under
+`working_data/cross-row-structure/IA14-hc0-01*`. HC-1 minimization, local
+state compression, multiseam compatibility, and higher rows were not run.
+
+## Entry 15: IA-14 Local Cut And Target-State Theory Round
+
+**Status: completed 2026-08-25; `XRS-R22`--`XRS-R23` promoted; no computation
+run and no strategy reconciliation performed.**
+
+The local pass tested the three reviewed IA-14 gates directly. Canonical
+legality at a physical cut has an exact product form. If a prefix of length
+$j$ has weight $r$, its already-verified one-position inequalities are
+independent of the suffix inequalities
+
+```math
+j+q_s\le\left\lfloor\frac{(r+s)n}{u}\right\rfloor.
+```
+
+Consequently the canonical cut type is simply
+$\tau_j(P)=|P|_1$, every typed legal-incidence row is identical, and the
+canonical word set is a disjoint union of prefix--suffix Cartesian products.
+The full endpoint remains in the separately updated prefix anchor
+
+```math
+\alpha_{j+1,r}(P0)=\alpha_{j,r}(P),
+\qquad
+\alpha_{j+1,r+1}(P1)
+=[\alpha_{j,r}(P)+2^j3^{u-r-1}]_D.
+```
+
+This gives the exact target convolution
+
+```math
+N_{\mathrm{can},D}(\zeta)
+=\sum_{r,a}A_{j,r}(a)B_{j,r}([\zeta-a]_D),
+```
+
+so $\operatorname{LangComp}=0$ and
+$\operatorname{AnchorAmb}=\operatorname{JointComp}$. The cut-typing debt is
+therefore analytically resolved, but the distinguished-zero problem is only
+rerouted to a full-$D$ anchor-correlation or support-disjointness theorem.
+
+The target-activated displacement state also has an exact firewall. For a
+block of length $m$ and weight $k$ carrying $y$ to $y'$,
+
+```math
+\rho(B)=2^my'-3^ky,
+```
+
+and fixed-length, fixed-weight numerator injectivity determines at most one
+block. For a full integral zero, the exact state field determines every bit
+by parity and the ordinary branch recurrence. Thus the exact multiseam field
+is information-complete and is not a smaller obstruction. Any continuation
+must extract a coercive inequality or use a genuinely lossy summary with a
+proved closure bridge.
+
+No affine-positive-girth exclusion followed. The strongest local D1 output
+is the exact anchor convolution: proving that its zero correlation vanishes
+on an infinite cycle-facing family would close the projector, while legal-
+language complexity cannot do so. IA Direction 14, `IA14-CDIR-05`, TODOs,
+priorities, and State Packet 13.4 remain unchanged pending explicit review.
+
+## Entry 16: D1 Tautology And Emptiness Boundary
+
+**Status: completed 2026-08-25; `XRS-R24` promoted; no computation run and no
+strategy reconciliation performed.**
+
+The direct-projector route was tested for the two expected worst cases. For
+every physical cut, its exact anchor correlation is not a new constraint but
+the same endpoint-count function:
+
+```math
+\operatorname{CutCorr}_j(\zeta)
+=\sum_{r,a}A_{j,r}(a)B_{j,r}([\zeta-a]_D)
+=N_{\mathrm{can},D}(\zeta)=\operatorname{CutCorr}_k(\zeta).
+```
+
+Thus scalar multicut comparison is a coordinate identity. Since
+$N_{\rho,D}^{\mathrm{root}}(0)=nN_{\mathrm{can},D}(0)$, the D1 inequality
+$N_{\rho,D}^{\mathrm{root}}(0)<n$ is itself equivalent to zero-fiber
+emptiness. On every known zero-free row all zero-target continuation rows are
+empty, so $\operatorname{TgtComp}_0=0$ there is vacuous rather than an
+additional obstruction.
+
+The stronger ambient boundary is also exact. Translating one factor of a
+cyclic convolution moves the labeled correlation while preserving separate
+translation-blind data. Support sizes decide only the pigeonhole regime:
+their sum greater than $D$ forces a hit, while sizes summing to at most $D$
+permit either alignment or separation. Fourier inversion leaves a positive
+principal term $|\operatorname{CanWord}_{u,z}|/D$; exact zero is the full
+phase-sensitive cancellation of that term by the nonprincipal characters.
+
+Accordingly, a non-tautological D1 theorem must control the absolute phases
+of the actual canonical prefix and suffix arrays—for example by typewise
+support separation, a strict integer correlation bound, or a descent from
+any matched pair. Cross-cut internal structure is not ruled out, but merely
+rereading $\operatorname{CutCorr}_j(0)$ at several cuts is. IA Direction 14,
+`IA14-CDIR-05`, TODOs, priorities, and State Packet 13.4 remain unchanged
+pending explicit review.
+
+## Entry 17: IA-14.1 Absolute-Phase Return Integrated
+
+**Status: completed 2026-08-26; `RWZ-R31`, `XRS-R25`, and `SZA-R23`
+promoted after claim-level and symbol audit; no computation or strategy
+reconciliation.**
+
+The verbatim theory return is preserved as
+[`IA14.1-return-20260826.txt`](../snapshots/IA14.1-return-20260826.txt),
+SHA-256
+`cf01cc5c568f607d6da23bc21fcf6a5b9acfc23f7ae06554328b5fcd9043dc6f`.
+The full verification and disposition record is
+[`IA14.1-return-audit.md`](../IA14.1-return-audit.md). The return's missing
+conversation attachment was recovered from the byte-unchanged repository
+copy of State Packet 13.4.
+
+The strongest promoted advance is mechanical edit-span dispersion. The
+rational mechanical word has exact physical cyclic factor complexity
+
+```math
+p_{w_{\mathrm{mech}}}^{\mathrm{cyc}}(\ell)=\ell+1
+\qquad(1\le\ell<n).
+```
+
+If all edits of a word from $w_{\mathrm{mech}}$ fit in one cyclic interval
+of size $s$, then
+$p_W^{\mathrm{cyc}}(\ell)\le s+2\ell$. The zero-edit case was separated
+explicitly during audit; the received proof had invoked a nonempty interval
+there. Combining the repaired bound with `RWZ-R20.4` gives, for every
+displayed-row affine identity,
+
+```math
+\operatorname{EditSpan}_{\mathrm{mech}}(W)
+\ge n-2(z+24)
+=57{,}079{,}295{,}959.
+```
+
+`XRS-R22.13` transfers this directly to every aligned canonical
+prefix--suffix pair. Thus an arbitrarily complicated repair contained in a
+shorter cut-crossing interval cannot align the actual prefix anchor and
+suffix phase. For legal bridges, $p_t=m_t-L_t$ turns the same theorem into a
+proper-loss family exclusion: every displayed-row canonical zero has
+$\operatorname{DispBand}_{\mathrm{mech}}(L)$ at least the displayed bound,
+while all $z-1$ legal singleton bridges have displacement band two.
+
+The second promoted family specializes the received cell-cube claim to the
+already proved `SZA-R7` canonical cube, avoiding an implicit legality
+assumption. Each coordinate has unit endpoint decrement
+
+```math
+c_t(L)=2^{t+U_t-L_t-1}3^{u-t-1},
+```
+
+so cube-edge zeros are isolated and every nonprincipal endpoint character
+has full multilinear degree with all coefficients nonzero. Any correct
+distinguished-zero decider in the declared coordinate-observation class must
+cover all $\delta(L)-1$ cube coordinates at a zero input, hence at least $40$
+for a hypothetical nontrivial cycle. At the mechanical base, the cube is the
+$z-1$ disjoint adjacent-swap family and forces $z-1$ physical-position
+coverage for exact residue recovery or target decision uniform in a supplied
+label. That stronger physical bound is not a distinguished-zero bound.
+
+Notation was reconciled before promotion. The received
+$M=M_{n,u}:=w(0)$ was replaced by the established
+$w_{\mathrm{mech}}:=w(0)$ because $M$ already denotes moduli and the
+`RWZ-R20` row denominator. The persistent new statistics are
+$\operatorname{Edit}_{\mathrm{mech}}$,
+$\operatorname{EditSpan}_{\mathrm{mech}}$, and
+$\operatorname{DispBand}_{\mathrm{mech}}$. The received mechanical cube is
+the existing $\mathcal A(0)$, and its increments are the existing $c_t(L)$.
+
+The surviving edge is now exact: aligned words in the displayed-row
+localized family are excluded, while the globally dispersed population is
+uncontrolled. The same counting architecture is already vacuous for two
+edit bands at length $z+24$. Full multilinear degree is also not generic
+hardness because the character has a succinct unary-factor product. No
+theorem controls the total Fourier cancellation, supplies a large-span
+contradiction, forces descent, or handles endpoint/genealogy oracles.
+
+Possible next theory tasks, not adopted as strategy in this entry, are:
+
+1. derive an ordered multi-band factor theorem strong enough to remain below
+   $n$ on the displayed row, using legal-bridge interaction rather than only
+   total edit size;
+2. prove a structural bridge from support, height, plateaux, or genealogy to
+   a bounded number and arrangement of physical edit bands;
+3. strengthen the cube method class to charge target-sensitive global
+   algebraic observations or integral genealogy; or
+4. prove the family-uniform maximal-factor premise in `RWZ-R31.11`, together
+   with an independent small-span bound on a genuine cycle-facing family.
+
+No current predicate on the dispersed population has an independent closure
+or falsification consequence, so no compute companion or probe is opened.
+Direction 14.1, the post-13.4 theory register, TODOs, priorities, navigation,
+and State Packet 13.4 remain unchanged pending an explicit strategy/document-
+stack reconciliation.
+
+## Entry 18: IA-14.1 Mechanical Phase Graph Integrated
+
+**Status: completed 2026-08-26; `RWZ-R32`, `RWZ-R33`, and `XRS-R26`
+promoted after claim-level, arithmetic, and symbol audit; no probe or strategy
+reconciliation.**
+
+The verbatim return is preserved as
+[`IA14.1-phase-graph-20260826.txt`](../snapshots/IA14.1-phase-graph-20260826.txt),
+SHA-256
+`ce8a12a5801a72ff372842b79794f9aeab6be26dc93fa96ab74859e0e6047d3d`.
+The disposition and correction record is
+[`IA14.1-phase-graph-audit.md`](../IA14.1-phase-graph-audit.md).
+
+Let
+$d=\operatorname{Shift}_{\mathrm{mech}}(n,u)=[u^{-1}]_n$. Shifting the
+mechanical word by $d$ changes only its rooted boundary bits $0$ and $n-1$.
+For length $\ell$, deleting the $\ell+1$ affected $d$-edges produces a
+rooted graph $\mathcal G_\ell^{\mathrm{mech}}$ whose path components are
+exactly the fibers of
+$s\mapsto\operatorname{Cyc}_\ell(w_{\mathrm{mech}};s)$. This is the
+independently derived absolute-phase structure requested after Entry 17.
+
+Any word with $p_W^{\mathrm{cyc}}(\ell)=n$ can have at most one clean start
+in each path. Hence every displayed-row aligned canonical pair must have its
+edit shadow cover all but at most one vertex of every component. At
+$\ell_0=z+24$, exact Euclidean arithmetic gives component sizes $2$, $7$,
+and $9$ with counts
+
+```math
+70{,}008{,}888{,}739,
+\qquad
+7{,}999{,}864{,}090,
+\qquad
+2{,}439{,}996{,}501.
+```
+
+Thus aligned edit shadows require respective path occupancies $1$, $6$, and
+$8$ and aggregate size at least
+$u-25=137{,}528{,}045{,}287$.
+
+For legal bridges, each temporal support component $[a_i,b_i]$ has a
+disjoint transport band
+$\mathcal J_i^{\mathrm{tr}}(L)=[m_{a_i}-1,m_{b_i}]$ containing its edits,
+with both endpoints genuine and
+
+```math
+s_i+1\le|\mathcal J_i^{\mathrm{tr}}(L)|\le2s_i.
+```
+
+The support-derived transport shadow retains these rooted endpoints while
+discarding interior heights, exact edits, cancellations, and orbit state. A
+positive $\operatorname{CentBandDef}_{\ell_0}(L)$ is therefore a properly
+lossy zero-free certificate. Every aligned bridge necessarily satisfies
+
+```math
+2\sigma(L)+c(z+23)\ge u-25,
+```
+
+and a one-component aligned bridge would require
+$\sigma(L)\ge28{,}539{,}647{,}980$. The scalar bound is noncoercive for two
+or more components, while the anchored pathwise cover remains exact.
+
+The return's unproved assertion of height-one examples with any prescribed
+fixed total support was not promoted. Strict extension beyond `XRS-R25` is
+instead certified by the exact legal bridge
+
+```math
+L=e_{61{,}407{,}470{,}770}+e_{130{,}171{,}493{,}426},
+```
+
+whose two edit bands are excluded by the phase graph while
+
+```math
+\operatorname{EditSpan}_{\mathrm{mech}}(w(L))
+=108{,}988{,}397{,}310
+>57{,}079{,}295{,}959.
+```
+
+The received $\iota_{n,u}$ was replaced by
+$\operatorname{Shift}_{\mathrm{mech}}(n,u)$ to avoid existing $\iota$
+collisions. The global surviving debt is not closed: no established theorem
+forces every cycle-facing legal bridge to violate the complete phase cover,
+controls the target correlation on surviving covers, rules out the
+nonprincipal Fourier cancellation, or produces positive descent. Direction
+14.1, its compute companion, state packets, TODOs, priorities, and navigation
+remain unchanged pending an explicit strategy reconciliation.
+
+The return's proposed next routes are preserved but not adopted as strategy:
+a temporal restriction on support-component endpoints; a Knight-plateau to
+physical-phase theorem; an integral-genealogy restriction on the paths a
+transport band can cover; incompatibility between full path coverage and
+canonical legality; or positive legal deletion forced by an over-covered path
+configuration. The contiguous perfect transversal
+$\mathcal B_\ell^{\mathrm{mech}}$ shows that factor cardinality alone cannot
+supply any of these connectors.
