@@ -2,15 +2,19 @@
 
 Date: 2026-08-24
 
-Status: active IA strategy epoch; no computation authorized by this file
+Status: frozen; superseded by IA Direction 14; BHC arm frozen; no computation
+authorized by this file
 
 Accepted reset:
 [`IA exact boundary-transport reconciliation`](../snapshots/ia-boundary-transport-2026-08-24.md)
 
+Successor:
+[`IA Direction 14`](./ia-directions-14.md)
+
 Predecessor:
 [`IA Direction 12`](./ia-directions-12.md)
 
-Active compute companion:
+Frozen final compute companion:
 [`IA13-CDIR-04`](../compute-directions/IA13-CDIR-04.md)
 
 Primary theorem layers:
@@ -18,10 +22,10 @@ Primary theorem layers:
 [`XRS results`](../cross-row-structure/cross-row-structure-results.md), and
 [`BHC results`](../borel-hall-categorification/borel-hall-results.md)
 
-Local active directions:
-[`EIS Direction 02`](../endpoint-image-tractability/directions/eis-directions-02.md)
-and
+Local active direction:
+[`EIS Direction 02`](../endpoint-image-tractability/directions/eis-directions-02.md).
 [`BHC Direction 02`](../borel-hall-categorification/directions/bhc-directions-02.md)
+is frozen and the BHC workspace is on hold.
 
 ## 1. Epoch Change
 
@@ -50,10 +54,11 @@ k_{\mathrm{leg}}+2\le j\le n-2
 ```
 
 Thus additive/Serre/ordinary derived closure is no longer an open
-categorification gate. It erases the distinguished legal-Pascal filtration
-or reduces the relative data to bounded initial weights. A viable categorical
-continuation must define a filtered, positive, cyclic boundary object before
-any Hall or geometric calculation.
+categorification gate. The later `BHC-R11`--`BHC-R13` standard phasewise lift
+exists after denominator clearing for every word, has split labeled
+rerooting, and has cyclic ranks that reconstruct the complete word and orbit
+without canonically supplying legal incidence maps. BHC is therefore no
+longer a working edge.
 
 ### 1.2 Temporal seam matching
 
@@ -115,6 +120,11 @@ The zero fiber remains one obstruction viewed through several exact
 presentations. A new boundary record is useful only if it is lossless for a
 stated interface and survives rerooting, integrality, and legal compatibility.
 
+The completed backward-trace and BHC rounds warn that the "smallest"
+lossless cyclic boundary may still have growing or nearly full state
+complexity. The accepted successor
+[`IA Direction 14`](./ia-directions-14.md) governs that hard-edge reset.
+
 ## 2. Closed, Frozen, Or Demoted Branches
 
 | Branch | Exact disposition |
@@ -124,6 +134,7 @@ stated interface and survives rerooting, integrality, and legal compatibility.
 | Raw cyclic carry as a legal categorical object | Excluded by `BHC-R7`; only a separately proved boundary or relative source may continue. |
 | Legal additive, Serre, extension, or ordinary thick closure tables | Analytically determined by `BHC-R6`, `BHC-R8`, and `BHC-R9`; no scale enlargement. |
 | Ordinary BHC relative derived quotient | Too coarse by `BHC-R9a`; retains only bounded initial weights near criticality. |
+| Standard phasewise filtered BHC lift | Closed as an autonomous working edge by `BHC-R11`--`BHC-R13`: it exists for every word after denominator clearing, is split under labeled rerooting, and supplies no canonical legal incidence map. |
 | Fixed-target rooted-ball overlap and adjacent-offset excess | Explained/demoted by covariant transport and `EIS-R34`; only centered arc-conditioned residuals remain eligible. |
 | `IA12-CDIR-03` modulus-to-row ladder | Blocked because the RT-1 discovery gate failed; no transfer to RT-2. |
 | Generic nonzero replicas, target-blind moments, and raw zero absence | Retained only as controls, never as zero-specific evidence. |
@@ -164,19 +175,13 @@ two or more cuts and by rerooting. The target is a proved inverse alternative:
 This is open. Each branch requires an exact definition and proof of
 exhaustiveness before it becomes a theorem or computation target.
 
-### C. Filtered Legal Boundary Lift — P0, Theory-Gated
+### C. BHC Re-Entry Boundary — Frozen
 
-Follow `BHC Direction 02`. Define an exact category or equivalent structure
-that retains:
-
-- the distinguished legal-Pascal filtration before interval splitting;
-- the bounded initial and terminal carry boundary from `BHC-R10`;
-- positivity or a precisely separated positive-lift layer;
-- functorial cyclic rerooting and arc concatenation; and
-- a relative invariant not determined by character or the ordinary quotient.
-
-No geometric, Hall/Hecke, or Langlands amplification is active before these
-objects and morphisms exist.
+BHC is on hold. It reopens only if independently defined integral legal
+incidence or geometric correspondence data escape the multiplicity symmetry
+of `BHC-R13`. Rank identities, chosen multiplicity bases, another filtered
+phase presentation, or another character/closure reformulation do not reopen
+it.
 
 ### D. Positive Legal Realization — P1, Layered
 
@@ -199,13 +204,12 @@ No implication may skip a layer. A filtered BHC construction is relevant
 only if it supplies one of these missing implications or proves it
 impossible.
 
-### E. Arc-Conditioned Self-Incidence — P1, Diagnostic
+### E. Arc-Conditioned Self-Incidence — Completed Finite Diagnostic
 
-Use only the exact centered residuals of `EIS-R34d`, conditioned on the
-complete cyclic arc census. For any wrapped contribution, preserve the first
-equation $3^vx-2^\ell y=mD$, $m\ne0$; otherwise certify the applicable
-no-wrap inequalities. Absorption closes the small-ball branch; it does not
-weaken the exact seam or filtered-boundary programs.
+The stored `BD-1` calculation found $11/18$ zero-extreme cells and $7/18$
+absorbed cells, but no fixed panel/coordinate/direction survived on three
+consecutive rows. Every reconstructed witness wrapped. No held-out or scaling
+gate opened, and no lossless interface to the seam trace is known.
 
 ### F. Growing-Row And Modulus Questions — P1, Subordinate
 
@@ -220,10 +224,10 @@ row census or reopen the blocked modulus ladder.
 |---|---|---|---|
 | IA-13/D1 | P0 | Backward ternary trace | Prove a lossless structural classification of $\operatorname{BackTrace}_h(x)$, or exhibit a family closing the proposed compression class. |
 | IA-13/D2 | P0 | Multiseam cyclic coherence | Derive an exhaustive two-or-more-cut compatibility theorem for $\operatorname{Disp}_j(w;x)$ with legal heights and rerooting retained. |
-| IA-13/D3 | P0 guarded | Filtered legal category | Define the filtered legal-Pascal objects, morphisms, exact structure, boundary objects, and forgetful maps; prove closure and the relationship to `BHC-R8`--`BHC-R10`. |
-| IA-13/D4 | P0 guarded | Filtered rerooting and relative obstruction | Lift `EIS-R28` rerooting/arc transport beyond character and define a sound relative class not factoring through `EIS-R33` or `BHC-R9a`. |
+| IA-13/D3 | Frozen | Standard filtered legal category | Standard phasewise object and split rerooting discharged by `BHC-R11`; re-entry requires new canonical legal incidence data. |
+| IA-13/D4 | Frozen | BHC relative obstruction | No autonomous relative class survives `BHC-R11`--`BHC-R13`; a new source must first escape their symmetry and rank-completeness boundary. |
 | IA-13/D5 | P1 layered | Positive legal realization | Establish or obstruct each implication in (IA-13.6), including containment and decoding. |
-| IA-13/D6 | P1 diagnostic | Arc-conditioned self-incidence | Decide on stored profiles whether zero remains exceptional under `SelfRes`/`PairRes` after exact arc conditioning; any theorem requires an analytic upgrade. |
+| IA-13/D6 | Finite phase complete; analytic gate closed | Arc-conditioned self-incidence | `BD-1` is complete with no stable rowwise direction and no seam interface; reopen only from a new analytic implication, not more rows. |
 | IA-13/D7 | Synthesis | Boundary-to-zero exclusion | Prove that every hypothetical zero violates at least one exact boundary return condition on a stated infinite cycle-facing row class. |
 | IA-13/D8 | Separate | Signed and noncoprime domains | Transfer a boundary theorem only through an explicit sign- or sheet-correct interface. |
 | IA-13/D9 | P1 metatheory | Transition/incompleteness boundary | Characterize which bounded-depth, target-blind, or interior-saturated summaries necessarily factor through the closed interfaces above. |
@@ -239,19 +243,18 @@ row census or reopen the blocked modulus ladder.
 | D8 full-$D$ exclusion | Becomes D7. |
 | D9 signed/noncoprime | Becomes D8. |
 | D10 lossy-method incompleteness | Becomes D9 with the new exact factorization examples. |
-| D11 categorical lift | Ordinary closure portion discharged negatively; filtered continuation becomes D3--D4. |
+| D11 categorical lift | Ordinary and standard phasewise portions discharged; D3--D4 frozen pending genuinely new incidence data. |
 
 ## 6. Theory Sequence
 
-1. Classify the exact backward trace at one seam.
-2. Derive two-seam and cyclic compatibility for
-   $\operatorname{Disp}_j(w;x)$.
-3. Define the filtered BHC boundary object without invoking geometry.
-4. Prove or falsify functorial rerooting and a beyond-character relative
-   class.
-5. Enter positive legal realization layer by layer.
-6. Use row scale, modulus scale, or geometry only after a surviving exact
-   boundary invariant demands it.
+1. Retain `XRS-R21` as the closure of universal bounded backward-trace models.
+2. Derive multiseam cyclic compatibility for $\operatorname{Disp}_j(w;x)$
+   without presuming a bounded state space.
+3. Enter positive legal realization layer by layer only from a
+   coordinate-correct producer.
+4. Use row scale or modulus scale only after a surviving exact boundary
+   invariant demands it.
+5. Transfer the surviving exact interfaces to Direction 14.
 
 ## 7. Computation Gate
 
@@ -262,16 +265,16 @@ immediately typable stored-data phases:
 1. exact backward-trace structure on the existing XRS temporal panels;
 2. exact arc-conditioned centered residuals on the existing EIS profiles.
 
-Neither phase is authorized here. Each requires a workspace-local
-preregistration and the standard streamed artifacts. A new BHC computation is
-ineligible until `IA-13/D3` supplies the exact filtered category and
-falsification predicate.
+Both stored-data phases are complete; `BD-2` remains gated because no lossless
+common object is defined. No further phase is authorized here. A new BHC
+computation is ineligible unless independently defined legal incidence data
+first provide a finite exact falsification predicate.
 
 ## 8. Exact Open Boundary
 
-Direction 13 does not prove that boundary complexity is bounded, that the
-backward trace is small, that a filtered Hall category exists, that its
-relative class detects zero, that centered small-ball residuals persist, or
-that the zero fiber is empty. Its contribution is a narrower program in which
-every active object is tied to an exact closure interface and a stated loss
-boundary.
+Direction 13 does not prove that boundary complexity is bounded, that
+multiseam coherence compresses, that centered small-ball residuals persist,
+or that the zero fiber is empty. Its completed BHC arm proves only the
+standard phasewise firewall, not a universal categorical no-go theorem. Its
+contribution is the narrower exact-interface boundary inherited by the
+hard-edge reset in Direction 14.

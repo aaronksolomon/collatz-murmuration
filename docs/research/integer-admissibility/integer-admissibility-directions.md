@@ -1,30 +1,47 @@
 # Integer Admissibility — Current Directions
 
-Date: 2026-08-24
+Date: 2026-08-26
 
-Administrative updates: through 2026-08-24
+Administrative updates: through 2026-08-26
 
 Status: stable pointer; not a theorem statement
 
 The active IA strategy is
-[`directions/ia-directions-13.md`](./directions/ia-directions-13.md).
+[`directions/ia-directions-14.2.md`](./directions/ia-directions-14.2.md).
 
-Direction 13 organizes the distinguished full-$D$ target as an exact cyclic
-boundary-transport problem. Its active edges are the exact backward trace,
-covariant arc-conditioned residuals, a filtered Borel--Hall lift, and the
-positive legal lift to the zero fiber. Growing-modulus statistics remain
-subordinate diagnostics; hulls, ordinary ambient Borel--Hall structure,
-signed calibration, raw overlap, and untyped temporal composition are not
-parallel closure routes. The accepted reset is preserved in
-[`the boundary-transport snapshot`](./snapshots/ia-boundary-transport-2026-08-24.md).
-The chronological workspace is
-[`endpoint-image-tractability/`](./endpoint-image-tractability/), with local
-detail in
-[`EIS Direction 02`](./endpoint-image-tractability/directions/eis-directions-02.md).
-The finer cross-workspace computational rationale and phase architecture are
-maintained separately in
-[`IA13 Compute Direction 04`](./compute-directions/IA13-CDIR-04.md); it does
-not authorize a run or replace a workspace preregistration.
+Direction 14.2 is the paired closure--intractability hard-edge epoch. Every
+theory round must attack one shared carrier from both sides: push the current
+hard survivor toward exact full-row exclusion or proper legal descent, and
+simultaneously test whether that carrier can analytically determine the
+distinguished target. Numerical bounding work is prohibited. Existing bounds
+may point toward an exact structural question but are not active inputs,
+objectives, progress measures, or discharge conditions. The accepted policy
+is preserved in the
+[`14.2 reset`](./snapshots/ia14.2-paired-reset-2026-08-26.md). The original
+reset and its immediate review are preserved in the
+[`hard-edge snapshot`](./snapshots/ia-hard-edge-reset-2026-08-25.md) and
+[`target-activation review`](./snapshots/ia14-review-2026-08-25.md).
+
+There is no active compute companion. Frozen
+[`IA14-CDIR-05`](./compute-directions/IA14-CDIR-05.md) completed HC-0; its
+later cut-typing, exact-state, recutting, and phase-blind premises were
+analytically resolved or closed by `XRS-R22`--`XRS-R24`. A successor
+`IA14.2-CDIR-06` may be proposed only from a paired theory round with exact
+closure and intractability falsification targets and a nonnumerical stop rule;
+it still requires separate user authorization.
+
+The frozen immediate predecessor is
+[`directions/ia-directions-14.1.md`](./directions/ia-directions-14.1.md).
+
+The preceding frozen hard-edge epoch is
+[`directions/ia-directions-14.md`](./directions/ia-directions-14.md).
+
+The completed
+[`IA13 Compute Direction 04`](./compute-directions/IA13-CDIR-04.md) is frozen;
+its `BD-2` phase did not open and does not transfer automatically.
+
+The completed exact boundary-transport epoch is frozen in
+[`directions/ia-directions-13.md`](./directions/ia-directions-13.md).
 
 The completed modulus-scale epoch is frozen in
 [`directions/ia-directions-12.md`](./directions/ia-directions-12.md).
@@ -82,9 +99,14 @@ requires a successor number. Packet 12.2 remains frozen at its recorded
 handoff identity, and Packet 12.1 remains the frozen pre-Direction-03
 predecessor.
 
-[`State Packet 13.4`](./state-packets/ia-state-packet-13.4.md) is the current
-live working task-neutral packet through the carry-torsor and exact ternary
-delta; it is not yet frozen, promoted for use, or used as a handoff. Frozen
+[`State Packet 13.4`](./state-packets/ia-state-packet-13.4.md) remains the
+byte-unchanged live working task-neutral packet through the carry-torsor and
+exact ternary delta; it is not yet frozen, promoted for use, or used as a
+handoff. Its post-packet theorem changes are recorded separately in the draft
+[`13.4 theory register`](./state-packets/ia-state-delta-13.4.md), with
+navigation and validation in its
+[`provenance companion`](./state-packets/ia-state-delta-13.4-provenance.md).
+Frozen
 [`Packet 13.3`](./state-packets/ia-state-packet-13.3.md) is the exact
 mathematical baseline of the 2026-08-22 unification theory return. Neither is
 the home of the active strategy or its compute program.
@@ -94,7 +116,7 @@ The retained `AOP-R1`--`AOP-R43` layer is governed by the
 Its final Direction-10 local strategy is frozen in
 [`AOP Direction 05`](./actual-orbit-packing/directions/AOP-DIR-05.md),
 which refined Direction 10 Route C and debt `IA-10/D3`. It is not an active
-parallel strategy under Direction 13; its fixed/sublinear-core boundary is
+parallel strategy under Direction 14.2; its fixed/sublinear-core boundary is
 retained only as terminal containment input.
 
 Governing results files and the
@@ -102,10 +124,13 @@ Governing results files and the
 Only one sequential direction epoch is active at a time; superseded epochs
 remain frozen in `directions/`.
 
-The guarded
+The on-hold
 [`Borel–Hall Categorification`](./borel-hall-categorification/) workspace
 is governed by
 [`BHC Direction 02`](./borel-hall-categorification/directions/bhc-directions-02.md)
-under Direction 13 without altering Packet 13.4. Its proved ordinary layer is
-`BHC-R1`--`BHC-R10`; the filtered cyclic boundary category, relative class,
-and any Hall/Hecke or Langlands interpretation remain open.
+without altering Packet 13.4. Its proved layer is `BHC-R1`--`BHC-R13`:
+standard denominator-cleared phase transport is split, cyclic ranks are
+information-complete, and the standard multiplicity symmetries supply no
+canonical incidence maps. It is not a working edge and has no active compute
+companion; re-entry requires independently defined integral legal incidence
+or geometric correspondence data.

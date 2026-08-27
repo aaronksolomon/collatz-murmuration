@@ -2,7 +2,7 @@
 
 Date opened: 2026-08-22
 
-Last updated: 2026-08-23
+Last updated: 2026-08-25
 
 Status: mutable audit companion for the live working
 [`ia-state-packet-13.4.md`](./ia-state-packet-13.4.md); the packet is not
@@ -87,8 +87,8 @@ No phase is preregistered, authorized, active, or implied by Packet 13.4.
 - [Theory result index](../../theory-result-index.md)
 - [Unification-return audit](../IA-SP13.3-unification-audit.md)
 - [Hard-edge return audit](../IA-SP13.3-hard-edge-audit.md)
-- [IA Direction 12](../directions/ia-directions-12.md)
-- [Active `IA12-CDIR-02`](../compute-directions/IA12-CDIR-02.md)
+- [IA Direction 12 at the packet checkpoint](../directions/ia-directions-12.md)
+- [`IA12-CDIR-02` at the packet checkpoint](../compute-directions/IA12-CDIR-02.md)
 
 ## 5. Working Validation Policy
 
@@ -103,3 +103,15 @@ Every substantive Packet-13.4 edit must refresh the working checkpoint:
 
 A stable SHA-256 and immutable validation count will be assigned only when the
 user promotes and freezes Packet 13.4.
+
+## 6. Post-Packet Comparative Boundary
+
+On 2026-08-25, IA Direction 14 became active while Packet 13.4 remained
+byte-unchanged at the checkpoint recorded above. The later
+`EIS-R31`--`EIS-R34`, `XRS-R20`--`XRS-R21`, and `BHC-R1`--`BHC-R13`
+theorem layers are recorded separately in
+[`ia-state-delta-13.4.md`](./ia-state-delta-13.4.md), with sources, exclusions,
+notation decisions, and validation in its
+[`provenance companion`](./ia-state-delta-13.4-provenance.md). The draft
+register contains no strategy or computation report, is not part of Packet
+13.4, does not promote it, and is not an external handoff.

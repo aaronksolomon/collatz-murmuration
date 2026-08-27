@@ -38,6 +38,13 @@ high-rank containment, and the endpoint zero fiber open. Its mutable audit
 record is
 [`ia-state-provenance-13.4.md`](./ia-state-provenance-13.4.md). Packet 13.3
 remains immutable at its recorded theory-round identity.
+The draft
+[`post-13.4 delta`](./ia-state-delta-13.4.md) records the later
+`EIS-R31`--`EIS-R34`, `XRS-R20`--`XRS-R24`, and `BHC-R1`--`BHC-R13`
+theorem boundary only. Its
+[`provenance companion`](./ia-state-delta-13.4-provenance.md) records sources,
+exclusions, notation decisions, and validation. Neither artifact is part of
+Packet 13.4 or an external handoff.
 The packet line compresses
 the exact theorem state
 through `SZA-R22` and `SSR-R5`, retains the reviewed `SZA-E1` and `SSR-E1`
@@ -217,7 +224,9 @@ a compact task prompt without editing the reusable packet body.
 | File | Role |
 |---|---|
 | [`ia-state-packet-13.4.md`](./ia-state-packet-13.4.md) | Current live WIP task-neutral successor; not yet frozen or promoted for use. |
-| [`ia-state-provenance-13.4.md`](./ia-state-provenance-13.4.md) | Mutable Packet-13.4 delta, lifecycle, sources, strategy boundary, and working validation record. |
+| [`ia-state-provenance-13.4.md`](./ia-state-provenance-13.4.md) | Mutable Packet-13.4 revision, lifecycle, sources, strategy boundary, and working validation record. |
+| [`ia-state-delta-13.4.md`](./ia-state-delta-13.4.md) | Draft theory-only register of new proved results after Packet 13.4; separate from the unchanged packet body. |
+| [`ia-state-delta-13.4-provenance.md`](./ia-state-delta-13.4-provenance.md) | Sources, exclusions, symbol reconciliation, and validation for the post-13.4 theory register. |
 | [`ia-state-packet-13.3.md`](./ia-state-packet-13.3.md) | Frozen task-neutral mathematical baseline used for the 2026-08-22 unification theory return. |
 | [`ia-state-provenance-13.3.md`](./ia-state-provenance-13.3.md) | Frozen Packet 13.3 identity, paired theory-round artifacts, and successor boundary. |
 | [`ia-state-packet-13.3-v2.md`](./ia-state-packet-13.3-v2.md) | Comparative construction source carrying post-return repairs incorporated into the live Packet 13.4 WIP; not a separate handoff. |
