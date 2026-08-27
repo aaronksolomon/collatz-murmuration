@@ -2,12 +2,9 @@
 
 Archived: 2026-07-14
 
-This file preserves the former project TODO verbatim as a historical ledger.
-Checked items are completed.  Unchecked items were deferred during the
-2026-07-14 cleanup and are not active unless they were explicitly promoted
-into `TODO.md`.  Do not add new work here.
-
-Active modernization plan for the Collatz project. Keep this file simple, reorderable, and focused on concrete next work.
+This file preserves former global checklists as a historical ledger. Checked
+items are completed. Unchecked items are inactive unless explicitly
+reactivated in a task-local plan. Do not add new work here.
 
 ## Priority: P0 Workspace Safety
 
@@ -769,6 +766,18 @@ and `working_data/INDEX_DATA.md`.
 - [ ] Choose whether optional math dependencies such as `gmpy2`, `sympy`, `scipy`, and `z3` should be installed by default or in extras.
 - [ ] Choose whether this repo should contain only Collatz work or also adjacent utilities like GPT conversion.
 
+## Completed/Superseded — IA Direction 13 Boundary Transport
+
+Archived: 2026-08-25
+
+The 2026-08-24 Direction-13 queue activated the exact cyclic-boundary epoch,
+EIS Direction 02, BHC Direction 02, and `IA13-CDIR-04`. Its `BD-0` and `BD-1`
+computations completed. `XRS-R21` superseded the proposed universal backward-
+trace cap, while `BHC-R11`--`BHC-R13` completed and froze the standard
+phasewise categorical route. The unresolved multiseam, pointwise zero, and
+positive-realization obligations were retyped rather than discarded in
+active IA Direction 14. `BD-2` did not open and was not transferred.
+
 ## Later Archived Queue — IA Directions Through 10
 
 Archived: 2026-08-16
@@ -783,3 +792,17 @@ The mathematical and chronological content remains preserved in the frozen
 sequential IA directions, dated reset snapshots, module work ledgers, and the
 2026-08-15 theory-return intake/audits. None of the unchecked predecessor
 items is active unless Direction 11 explicitly reintroduces it.
+
+## Completed/Superseded — IA Direction 14.1 Single-Track Queue
+
+Archived: 2026-08-26
+
+Direction 14.1 separately queued absolute-phase separation, affine positive
+girth, lossy closure, aggregate-resource method-class bounds, conditioned
+support/scale work, and terminal positive realization. Direction 14.2
+supersedes that sequencing. Closure, affine identity, and lossy descent now
+remain active only when paired in the same theory round with an exact
+intractability attack on the shared carrier. Aggregate-resource and all other
+numerical bounding work are removed from the program; support, height, scale,
+span, rank, and component arithmetic may only point toward a qualitative
+structural question.

@@ -6,7 +6,7 @@ Project guidance for code agents working in this repository.
 
 ## Orientation
 
-- Read `TODO.md` before modernization work.
+- `TODO.md` is obsolete and must not be used as a queue.
 - Treat the dirty worktree as user work unless proven otherwise.
 
 ---
@@ -130,10 +130,10 @@ uv run pytest tests/test_probe_<name>.py -v
 - Put exact panels, sample sizes, seeds, commands, resource ceilings,
   streaming intervals, schemas, and launch sessions in the concrete
   preregistration or operational manifest, not in the compute direction.
-- Link the active compute companion from the governing direction and the
-  owning workspace navigation. Route mixed phases through one primary owner
-  and cross-link artifacts rather than duplicating raw output or ledger
-  entries.
+- Link the active compute companion from the governing program direction and
+  program-level navigation only. Do not propagate that link into constituent
+  workspace navigation. Route mixed phases through one primary owner and
+  cross-link artifacts rather than duplicating raw output or ledger entries.
 
 **Probe outputs**
 
@@ -291,10 +291,9 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   Between explicit reconciliation points, record theory work in the designated
   work ledger, results file, and any directly required proof or result-index
   entry only.  Do not ripple ordinary theory pushes into canonical directions,
-  debt matrices, priorities, root TODOs, state packets, READMEs/navigation, or
-  other high-level summaries.  Those documents may intentionally remain stale
-  while a research thread develops.  A request to record or promote results
-  does not itself authorize a strategy/document-stack reconciliation.
+  state packets, READMEs/navigation, or other high-level summaries. A request
+  to record or promote results does not itself authorize a strategy/document-
+  stack reconciliation.
 - After a theory return, check notation, hypotheses, dependencies, and overlap
   with existing results before promotion. Put established analytic or symbolic
   mathematics in the relevant results file, proof derivations in proof files,
@@ -306,12 +305,12 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   program-shaping computational findings in the workspace empirical-results
   file and `docs/research/empirical-result-index.md`; keep supporting
   computations only in `working_data/` and the active work ledger. Update
-  strategy, debt, TODO, state, and navigation documents only during an
-  explicit reconciliation pass.
+  program strategy and program-level navigation only during an explicit
+  reconciliation pass.
 - For a major program reset, first preserve a compact dated snapshot of the
-  received synthesis and claim statuses.  Then update current directions,
-  debts, navigation, and TODOs without rewriting earlier append-only work
-  entries or archived strategy documents.
+  received synthesis and claim statuses. Then update the program direction
+  and its stable program-level pointer without rewriting earlier append-only
+  work entries, archived strategy documents, or constituent workspaces.
 
 **Git**
 
@@ -321,7 +320,11 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 
 ## Documentation
 
-- Track migration work in `TODO.md`; keep root docs concise and actionable.
+- Do not maintain a global TODO or global research queue. Track a concrete
+  implementation task locally only when the user requests a persistent plan.
+- Keep `docs/research/priorities.md` as the single-line pointer to the IA
+  directions folder while IA remains the active research program; do not add
+  epochs, debts, summaries, or queues to it.
 - `docs/` for notes, references, and archived design material.
 - When a research workspace uses external literature, create a folder-local `sources.md` following `docs/research/references/README.md`.
 - Do not retroactively edit ADR original decisions — append addendums only.
@@ -408,6 +411,26 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   stable pointer to sequential files under `integer-admissibility/directions/`.
   Maintain one active epoch with its debts embedded; freeze superseded epochs,
   and reconcile broader research summaries only at an explicit checkpoint.
+  Use an integer epoch `N` for a new strategic architecture and a decimal
+  successor `N.k` for a theorem-driven replacement that preserves the same
+  architecture while materially changing its active debts, order, or compute
+  boundary.  Each decimal successor receives its own directions file and
+  freezes its predecessor; compute companions inherit the governing epoch
+  label but retain their independent sequential `CDIR-NN` number.
+- IA governance is one-way. Program-level IA directions may select and cite
+  theorem or work artifacts from constituent research workspaces. Constituent
+  workspace READMEs, local directions, work ledgers, results, proofs, and state
+  packets must not point back to, mirror, or track the active IA epoch, IA debt
+  identifiers, IA priorities, or IA compute gate. An IA epoch change therefore
+  updates the IA direction stack and program-level pointers, not workspace
+  files. Workspace conclusions flow upward during explicit reconciliation;
+  the IA program controls which workspaces are active, not vice versa. Frozen
+  historical documents may retain IA links that identify their original
+  governing provenance; do not rewrite them just to apply this rule
+  retroactively.
+- Do not recreate `integer-admissibility/ia-current-debt-matrix.md` or another
+  compatibility debt register. Current debts live only in the active IA
+  direction; retired debt documents remain frozen under `archive/`.
 
 ---
 

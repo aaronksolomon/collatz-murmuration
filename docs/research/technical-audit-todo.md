@@ -4,8 +4,7 @@ Date opened: 2026-07-19
 Status: active mathematics, provenance, and notation audit
 
 This is the local progress register for the stringent review of recent
-theory.  It is deliberately separate from the repository-wide `TODO.md` and
-from research-direction and proof-debt documents.  Completing an item here
+theory. It is deliberately local; the repository has no global TODO. Completing an item here
 means that the stated result and its immediate dependencies have been checked;
 it does not promote a new research direction.
 

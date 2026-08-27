@@ -4,7 +4,7 @@ Research code and notebooks for exploring Collatz and generalized Collatz dynami
 
 This repository is being modernized from a notebook-heavy experimental workspace into a simple
 `uv` managed Python project with reusable modules, focused tests, and cleaner notebooks. The
-current migration plan lives in `TODO.md`.
+repository no longer maintains a global TODO; concrete implementation plans are task-local.
 
 ## Current Layout
 
@@ -73,7 +73,7 @@ The current reviewed summary is committed at `docs/notebook-inventory.md`.
 `docs/research/README.md` is the indexed source of truth for all cycle-related
 research notes. `docs/research/thread-map.md` gives the high-level map of
 active and parked threads with current status summaries. `docs/research/priorities.md`
-tracks the active mathematical experiment queue.
+is the epoch-independent pointer to the IA directions folder.
 
 For the current integer-admissibility route, start with
 `docs/research/integer-admissibility/README.md`.  The canonical current
