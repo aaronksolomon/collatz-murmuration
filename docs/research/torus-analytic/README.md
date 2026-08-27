@@ -24,6 +24,6 @@ context for finite cyclic constraints.
 
 ## Status
 
-Torus work has been promoted to an active analytic thread (priority 4 in
-`priorities.md`).  The analytic residue bridge is parked pending a concrete
-structured-word / prime-factor target.
+Torus work is retained as an analytic source thread. The analytic residue
+bridge is parked pending a concrete structured-word / prime-factor target;
+program-level activation is governed outside this workspace.

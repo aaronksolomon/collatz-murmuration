@@ -17,9 +17,9 @@ future general proof must resolve.
 Under the accepted IA framework, the SP-coded results form a frozen theorem
 library rather than a standalone current program.  Their immediate possible
 use, if the low-complexity reduction lands in this population, is through an
-exact six-part connector from WU-R17; historical zero-hit
-panels cannot be reused without candidate-population coverage.  See the
-[`current IA directions`](../integer-admissibility-directions.md).
+exact six-part connector from WU-R17; historical zero-hit panels cannot be
+reused without candidate-population coverage. Program-level strategy is
+governed outside this workspace.
 
 ---
 

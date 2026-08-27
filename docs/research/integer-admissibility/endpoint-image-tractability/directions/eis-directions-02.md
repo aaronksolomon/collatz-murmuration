@@ -2,11 +2,14 @@
 
 Date: 2026-08-24
 
-Status: active local EIS direction under IA Direction 13; no computation
-authorized by this file
+Status: frozen final local EIS direction under IA Direction 13; superseded at
+IA level by Direction 14; no computation authorized by this file
 
-Governing IA epoch:
+Frozen governing IA epoch:
 [`IA Direction 13`](../../directions/ia-directions-13.md)
+
+IA successor:
+[`IA Direction 14`](../../directions/ia-directions-14.md)
 
 Predecessor:
 [`EIS Direction 01`](./eis-directions-01.md)
@@ -14,7 +17,7 @@ Predecessor:
 Verified theorem layer:
 [`EIS-R1`--`EIS-R34`](../endpoint-image-results.md)
 
-Active compute companion:
+Frozen compute companion:
 [`IA13-CDIR-04`](../../compute-directions/IA13-CDIR-04.md)
 
 ## 1. Local Epoch Change

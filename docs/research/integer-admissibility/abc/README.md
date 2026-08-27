@@ -17,10 +17,9 @@ Formal proofs and proof sequences live in
 | [abc-program-directions.md](./abc-program-directions.md) | Historical/module-specific ABC directions; not the governing IA architecture |
 | [abc-resonant-extension-handoff-2026-07-18.md](./abc-resonant-extension-handoff-2026-07-18.md) | Dated candidate-successor snapshot preserved as provenance |
 
-The accepted governing directions are
-[`../integer-admissibility-directions.md`](../integer-admissibility-directions.md).
 ABC remains a reusable Archimedean clearance and local carry/selector module
-only under an exact current-family connector.
+only under an exact program-selected connector. Program-level strategy is
+governed outside this workspace.
 
 ---
 

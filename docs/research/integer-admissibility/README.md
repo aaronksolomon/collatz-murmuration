@@ -12,25 +12,30 @@ excluded legal channel.
 
 - [Current directions](./integer-admissibility-directions.md) — stable pointer
   to the one active sequential direction epoch.
-- [Current debt pointer](./ia-current-debt-matrix.md) — compatibility path to
-  the debts embedded in the active direction.
-- [Current compute direction](./compute-directions/IA13-CDIR-04.md) — exact
-  stored-data boundary diagnostics for backward traces and arc-conditioned
-  centered residuals; no phase is authorized by the companion.
+- [Structural principles and heuristics](./ia-structural-heuristics.md) —
+  maintained direction-neutral register for the one-obstruction view,
+  inverse-Occam hard-corner principle, empty-or-tautological diagnostic,
+  constraint-severity/target-identifiability tension, adversarial survivors,
+  and row-scale transition hypothesis. It is explicitly non-theorem and does
+  not replace the active direction.
+- [Compute directions](./compute-directions/) — program-level companion index;
+  no active companion.
 - [Endpoint Image Tractability](./endpoint-image-tractability/) —
-  active Direction 13 chronological workspace and EIS theorem layer; its
+  recent chronological workspace and EIS theorem layer; its
   local program now isolates covariant boundary residuals and positive legal
   lifting, with growing modulus retained only as a conditioned diagnostic.
-- [Borel–Hall Categorification](./borel-hall-categorification/) — Direction-13
-  theory workspace for a filtered cyclic boundary lift. The ordinary exact
-  Hall wedge and derived collapse are proved; the filtered category remains
-  theory-gated and has no active compute companion.
+- [Borel–Hall Categorification](./borel-hall-categorification/) — on-hold
+  theory workspace. The ordinary Hall/derived closures and the
+  standard phasewise lift are exact; the latter is denominator-cleared,
+  split under rerooting, and rank-complete but supplies no canonical legal
+  incidence map. No BHC direction or compute companion is active.
 - [Root-Word Zero Exclusion](./root-word-zero-exclusion/) — retained
   theory-return workspace proving the adjacent-rotation zero projector,
   backward-block ternary separation, low-height run-complexity bounds, and
   first-surviving-row defect/support/rung floors, plus the truncation-aware
-  principal-filter exclusion and two-generator restrictions; its local
-  direction supplies a terminal theorem branch under IA Direction 13.
+  principal-filter exclusion and generator-rank restrictions. Its exact zero
+  projector and guarded supplied-containment interface remain available to
+  the program.
 - [Workspace disposition review](./ia-workspace-disposition-review-2026-08-10.md)
   — frozen post-Direction-10 predecessor review.
 - [Fixed-row noncompression](./fixed-row-noncompression/) — frozen Direction
@@ -53,9 +58,13 @@ excluded legal channel.
   its remaining split signatures arithmetically.
 - [Cross-row structure](./cross-row-structure/) — verified Group B--D theorem
   source for determinant/order arithmetic, legal-core transport,
-  resultant/recurrence constraints, Farey-coupled defects, and the exact
-  one-seam displacement trace. Direction 13 makes its exact backward-trace
-  and multiseam-coherence interfaces P0.
+  resultant/recurrence constraints, Farey-coupled defects, exact seam traces,
+  canonical physical-cut factorization, and the target-state reconstruction
+  and target-phase firewalls. Its anchor convolution isolates the remaining
+  full-$D$ target correlation, while scalar recutting, exact-state
+  compression, and phase-blind factor summaries are now closed under
+  Direction 14.2. `RWZ-R32`--`RWZ-R33` and `XRS-R26` provide the current
+  exact phase-cover survivor, whose numerical projections are not active work.
 - [Actual-orbit packing](./actual-orbit-packing/) — audited first theory return
   and cokernel-corrected follow-up from frozen Packet 12, containing the
   local-minimum floor, mod-$3$/valuation packing bounds, nested first-hit
@@ -63,7 +72,7 @@ excluded legal channel.
   identities, and affine trace identity. Its final Direction-10 local strategy
   is frozen in
   [AOP Direction 05](./actual-orbit-packing/directions/AOP-DIR-05.md); it is
-  not a parallel active strategy under Direction 13.
+  not a parallel active strategy under Direction 14.2.
 - [Space--scale rigidity](./space-scale-rigidity/) — completed Direction 09
   source for the global legal mask-chain zero fiber, canonical tower
   reconstruction, capacity barrier, and exact small-row activity census.
@@ -71,12 +80,16 @@ excluded legal channel.
   program recording the failed developed Fourier, connector, window,
   one-level parent, and valuation-reset routes.
 - [State Packet 13.4](./state-packets/ia-state-packet-13.4.md) — current live
-  WIP task-neutral successor, not yet frozen or promoted for use. It includes
+  WIP task-neutral successor, kept byte-unchanged during Direction-14/14.1/14.2
+  activation and not yet frozen or promoted for use. It includes
   the compact `RE-R2` monodromy dictionary and the audited rational carry-
   torsor, cyclic carry-section, exact ternary-genealogy, temporal-channel,
   and signed-rectification delta. Its
   [provenance companion](./state-packets/ia-state-provenance-13.4.md) records
   the mutable revision boundary.
+  Its post-packet theorem changes are recorded in the separate draft
+  [13.4 theory register](./state-packets/ia-state-delta-13.4.md), with
+  [companion provenance](./state-packets/ia-state-delta-13.4-provenance.md).
   Frozen [Packet 13.3](./state-packets/ia-state-packet-13.3.md) remains the
   mathematical baseline used for the unification theory return.
 - [Packet-13.3 unification audit](./IA-SP13.3-unification-audit.md) — audited
@@ -91,6 +104,10 @@ excluded legal channel.
 - [Borel–Hall return audit](./borel-hall-categorification/BHC-return-audit.md)
   — repaired intake of the Langlands-inspired architecture, including the
   coefficient-ring and geometric-scope firewalls.
+- [Borel–Hall final-push audit](./borel-hall-categorification/BHC-final-return-audit.md)
+  — promotes the denominator-cleared phase lift, cyclic rank reconstruction,
+  and multiplicity-symmetry firewall while narrowing the proposed broad
+  categorical no-go claim.
 - [Post-returns theory audit](./IA-post-returns-theory-audit.md) — claim-level
   integration of the exact Hall wedge/derived collapse, signed projection,
   carry interior, seam trace, and covariant arc kernel; its boundary-gluing
@@ -146,16 +163,10 @@ excluded legal channel.
 - [Resonant transfer](./resonant-transfer/) — active exact transfer, interval,
   cylinder, pin, and noncoprime-sheet module.
 
-Unproved interfaces and current priorities are maintained in
-[Direction 13](./directions/ia-directions-13.md). Direction 12 preserves the
-completed modulus-scale strategy, Direction 11 preserves the
-completed endpoint-coverage/collision epoch, Direction 10 preserves the
-completed post-compression strategy, Direction 09 preserves the
-completed space--scale strategy, Direction 08 preserves the completed SZA
-strategy, Direction 07 preserves the earlier OAC-led strategy,
-and older epochs retain the prior
-loss-ladder and legacy conjecture provenance; no separate
-canonical-conjecture registry is maintained.
+Unproved interfaces and current priorities are maintained through the
+[stable directions pointer](./integer-admissibility-directions.md). The
+sequential directions folder preserves all predecessor epochs; no separate
+debt or canonical-conjecture registry is maintained.
 
 ## 2. Canonical Mathematics
 
@@ -191,10 +202,10 @@ Each retained workspace states its current role in its own README.
 | [Wall unification](./wall-unification/) | Retained lift, carry, first-loss, and closure-gap source library. |
 | [Word-floor exclusion](./word-floor-exclusion/) | Frozen Archimedean classification module; its standalone terminal route is closed. |
 | [Order-Apéry carry](./order-apery-carry/) | Retained all-row positive theorem source; ER and MCC are secondary open interfaces rather than current IA P0. |
-| [Endpoint Image Tractability](./endpoint-image-tractability/) | Active Direction 13 and local EIS Direction 02 strategy, `EIS-R1`--`EIS-R34`, audits, snapshots, and append-only ledger. |
+| [Endpoint Image Tractability](./endpoint-image-tractability/) | Recent theorem/compute source under frozen Direction 13, with local EIS Direction 02, `EIS-R1`--`EIS-R34`, audits, snapshots, and append-only ledger. |
 | [Root-Word Zero Exclusion](./root-word-zero-exclusion/) | Verified zero-specific and terminal theorem source for `RWZ-R1`--`RWZ-R30`, including the rank-$\ge23$ displayed-row containment boundary. |
 | [Fixed-row noncompression](./fixed-row-noncompression/) | Frozen Direction 10 synthesis and novelty-gate source after closure of the developed fixed-row compression program. |
-| [Cross-row structure](./cross-row-structure/) | Verified theorem source for cross-row arithmetic, legal-core transport, coupled Farey defects, and exact one-seam displacement traces; backward-trace and multiseam input to Direction 13. |
+| [Cross-row structure](./cross-row-structure/) | Verified theorem source through `XRS-R24`: cross-row arithmetic, legal-core transport, coupled Farey defects, exact seam traces, canonical cut factorization, anchor convolution, target-state reconstruction, and the target-phase firewall. |
 | [Actual-orbit packing](./actual-orbit-packing/) | Retained theorem source for actual-cycle state spacing, mod-$3$/valuation packing, first-hit lifts, exact orbit cylinders, capacity criteria, excursion rows, and the whole-language affine trace. |
 | [Space--scale rigidity](./space-scale-rigidity/) | Completed global mask-chain zero-fiber, space--scale capacity, and adversarial-census source workspace. |
 | [Sparse zero-avoidance](./sparse-zero-avoidance/) | Locally dormant source for exact failed-route boundaries and surviving SZA theorems. |
@@ -230,8 +241,8 @@ The public explainer has a separate
 
 - [`archive/`](./archive/) — superseded IA plans, completed process records,
   early proof programs, and frozen high-level research artifacts.
-- [`directions/`](./directions/) — active Direction 13 plus frozen sequential
-  predecessors.
+- [`directions/`](./directions/) — sequential IA direction epochs; the stable
+  program pointer selects the sole active one.
 - [`state-packets/archive/`](./state-packets/archive/) — predecessor packets
   and completed Packet 06 construction audits.
 - [`canonical-results-consolidation/archive/`](./canonical-results-consolidation/archive/)

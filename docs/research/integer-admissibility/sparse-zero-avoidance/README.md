@@ -45,8 +45,5 @@ their source theorems or finite data.
 - [Spikes G--I compute return](./prompts/sza-compute-return-02-2026-08-09.md)
 - [Theory snapshots](./snapshots/README.md)
 
-The active repository-wide strategy is
-[`IA Direction 11`](../directions/ia-directions-11.md), with current work in
-[`endpoint-image-tractability/`](../endpoint-image-tractability/). SZA is a
-retained theorem and failed-route source; no positive-cycle exclusion is
-claimed.
+SZA is a retained theorem and failed-route source; no positive-cycle exclusion
+is claimed. Program-level strategy is governed outside this workspace.

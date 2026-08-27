@@ -2,9 +2,9 @@
 
 Opened: 2026-08-15
 
-Status: verified theorem-source workspace; Groups B--D and the fixed-ray
-Direction 11 refinement audited and promoted, with no positive-cycle
-exclusion claimed
+Status: verified theorem-source workspace through the IA-14 target-cut
+factorization, reconstruction firewall, and target-phase boundary, with no
+positive-cycle exclusion claimed
 
 This workspace holds theory that compares distinct primitive positive rows.
 The opening intake contains two architectures:
@@ -23,10 +23,10 @@ old modulus survives.
 
 - [Work ledger](./cross-row-structure-work.md) — append-only received theory,
   claim groups, verification history, overlaps, and proof debts.
-- [Results](./cross-row-structure-results.md) — proved `XRS-R1`--`XRS-R20`
+- [Results](./cross-row-structure-results.md) — proved `XRS-R1`--`XRS-R24`
   arithmetic, legal-core transport, fixed-ray capacity, Farey-defect, and
-  exact temporal-block attainable-channel and one-seam displacement-trace
-  statements.
+  exact temporal-block, canonical physical-cut, anchor-convolution, and
+  target-state reconstruction and target-phase firewall statements.
 - [Post-returns theory audit](../IA-post-returns-theory-audit.md) — exact
   seam-trace promotion, notation reconciliation, and strategy boundary.
 - [Hard-edge return audit](../IA-SP13.3-hard-edge-audit.md) — primary intake
@@ -41,6 +41,12 @@ old modulus survives.
 - [Arithmetic-progression-hull compute return](./compute-returns/2026-08-24-XRS-aphull-01.md)
   — gate survival and two exact missing-defect certificates at the earlier
   $(8,5)$ temporal cut.
+- [IA-14 HC-0 preregistration](./preregistrations/2026-08-25-XRS-hc0-01.md)
+  — exact finite prefix--suffix incidence and affine-response audit through
+  $n=20$.
+- [IA-14 HC-0 compute return](./compute-returns/2026-08-25-XRS-hc0-01.md)
+  — completed $23{,}091$-word, $410{,}770$-incidence reference audit with an
+  empty failure stream; no HC-1 analysis.
 - [Group B arithmetic audit](./XRS-arithmetic-audit.md) — determinant/order,
   unit transport, LTE, and torsion verification.
 - [Group C legal-core audit](./XRS-core-transport-audit.md) — fixed-core,
@@ -70,13 +76,20 @@ old modulus survives.
 The verified results do not prove parent-residue mismatch, legal repair of the
 parity-illegal seam completion, a uniform closure-driven Farey bound,
 row-scale moving-core exclusion, transport from one cycle to another, or
-positive-cycle exclusion. Under
-[IA Direction 11](../directions/ia-directions-11.md), `XRS-R18` closes the
-fixed-ray fixed/sublinear-core branch; degree-$\Omega(n)$ fresh-cofactor
-absorption remains active. The remaining cross-row layer is calibration
-unless an anchored endpoint law supplies a parent-matching invariant.
+positive-cycle exclusion. `XRS-R18` closes the fixed-ray
+fixed/sublinear-core branch; degree-$\Omega(n)$ fresh-cofactor absorption
+remains open. The remaining cross-row layer is calibration unless an anchored
+endpoint law supplies a parent-matching invariant.
 `XRS-R19` types only audited temporal decompositions; a genuinely
 two-dimensional Farey seam may require additional state. `XRS-R20` replaces
-the failed hulls by the coarsest exact one-seam displacement trace, while the
-backward-trace structure and multiseam compression remain open under
-[IA Direction 13](../directions/ia-directions-13.md).
+the failed hulls by the coarsest exact one-seam displacement trace, and
+`XRS-R21` disproves a universal height-independent backward-trace cap without
+excluding succinct growing descriptions. `XRS-R22` proves that fixed-cut
+legal incidence factors solely through prefix weight and moves the exact
+target to an anchor convolution; `XRS-R23` proves that exact displacement
+states are already information-complete. `XRS-R24` proves that scalar
+recutting is invariant, zero-target complexity is vacuous on zero-free rows,
+and translation-blind or support-cardinality summaries cannot supply the
+missing absolute target phase. The remaining local theorem boundary is exact
+target exclusion or an exact analytic-unavailability theorem for the same
+carrier. IA-wide strategy is governed outside this workspace.

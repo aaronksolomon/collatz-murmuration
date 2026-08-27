@@ -17,10 +17,9 @@ Related files:
 > **Scope note (2026-07-14).**  After the 2026-07-09 selection/coverage
 > correction, this file records directions for the AB-derived ABC obstruction
 > channel and possible extensions of it.  It is not a universal import from an
-> arbitrary hypothetical cycle word.  The broader active directions are in
-> [`../integer-admissibility-directions.md`](../integer-admissibility-directions.md),
-> and [`../../priorities.md`](../../priorities.md) is the authoritative current
-> queue.  The older general IAP directions are preserved in
+> arbitrary hypothetical cycle word. Program-level strategy is governed
+> outside this workspace and is not mirrored here. The older general IAP
+> directions are preserved in
 > [`../archive/integer-admissability-program-directions.md`](../archive/integer-admissability-program-directions.md).
 >
 > **Notation repair (2026-07-17).** The selector harmful-middle interval is
@@ -31,8 +30,8 @@ Related files:
 > localization/arithmetic/Archimedean framework as the governing IA
 > architecture.  This file remains current provenance for the ABC module's
 > proved and proposed local mechanisms, but its serial layer order and priority
-> rankings are historical.  See
-> [`../integer-admissibility-directions.md`](../integer-admissibility-directions.md).
+> rankings are historical. Program-level strategy is governed outside this
+> workspace.
 
 ---
 

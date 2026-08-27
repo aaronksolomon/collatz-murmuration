@@ -2,14 +2,14 @@
 
 Opened: 2026-08-16
 
-Status: active IA Direction 13 strategy and theorem workspace; no positive
-cycle exclusion claimed
+Status: retained theorem and chronological workspace; local directions frozen;
+no positive cycle exclusion claimed
 
 This workspace studies the injective positive-mass endpoint code, exact mass
 refinements, fixed- and growing-modulus affine return, macroscopic neutral
 shape capacity, target-anchored polynomials, and full-$D$ exclusion. It is the
-chronological home for IA Directions 11--13 and contains the promoted
-endpoint theorem layer.
+chronological home for the promoted endpoint theorem layer and its local
+development history.
 
 ## Current Files
 
@@ -22,13 +22,7 @@ endpoint theorem layer.
   exact ternary genealogy, signed legal-Pascal rectification and projection,
   and the covariant rooted-ball arc kernel.
 - [Local directions](./endpoint-image-directions.md) — stable pointer to the
-  active EIS covariant-boundary strategy epoch.
-- [IA13 compute companion](../compute-directions/IA13-CDIR-04.md) — active
-  stored-data boundary diagnostic design; no phase is authorized. The
-  completed row-scale, structural-coupling, and atlas epochs are frozen in
-  [CDIR-03](../compute-directions/IA12-CDIR-03.md),
-  [CDIR-02](../compute-directions/IA12-CDIR-02.md) and
-  [CDIR-01](../compute-directions/IA12-CDIR-01.md).
+  frozen final EIS covariant-boundary strategy epoch.
 - [Cyclic atlas preregistration](./preregistrations/2026-08-21-EIS-atlas-01.md)
   — exact Phase-01 domain, coordinates, gates, and artifact contract.
 - [Cyclic atlas compute return](./compute-returns/2026-08-21-EIS-atlas-01.md)
@@ -147,8 +141,6 @@ endpoint theorem layer.
   minimally compact post-theory-return statistics from the Direction-12,
   high-row, and witness-signature rounds.
 - [Snapshots](./snapshots/) — immutable theory-return provenance.
-- [IA Direction 13](../directions/ia-directions-13.md) — governing active
-  strategy and computation gate.
 - [Boundary-transport reset](../snapshots/ia-boundary-transport-2026-08-24.md)
   — accepted Direction-13 reconciliation boundary.
 - [Mass/CRT reset snapshot](../snapshots/ia-mass-crt-reset-2026-08-18.md) —

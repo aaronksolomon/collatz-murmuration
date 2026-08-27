@@ -46,8 +46,8 @@ of a nontrivial positive integer Collatz cycle with row $(n,u)$.
 
 **Scope.**  The proof covers $A(n,u)$ and its rooted rotations.  Cyclic words
 other than $A(n,u)$ in the same row are not covered.  The bridge from an
-arbitrary integer-cycle word to the obstruction atlas is an open problem; see
-the current [`IA debt matrix`](../ia-current-debt-matrix.md).
+arbitrary integer-cycle word to the obstruction atlas remains open at program
+level.
 
 ---
 

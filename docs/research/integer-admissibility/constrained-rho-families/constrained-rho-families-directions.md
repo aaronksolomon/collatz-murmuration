@@ -14,11 +14,10 @@ The governing results and notation are in
 new work belongs in
 [`constrained-rho-families-work-03.md`](./constrained-rho-families-work-03.md).
 
-The repository-wide governing architecture is
-[`../integer-admissibility-directions.md`](../integer-admissibility-directions.md).
-This module supplies its exact arithmetic arm.  Structural localization comes
-from wall unification; Green and basin bounds are supporting Archimedean
-coordinates rather than a required serial stage.
+This module supplies an exact arithmetic source for program-level selection.
+Structural localization comes from wall unification; Green and basin bounds
+are supporting Archimedean coordinates rather than a required serial stage.
+Program-level strategy is governed outside this workspace.
 
 ## 1. Primary Objective
 

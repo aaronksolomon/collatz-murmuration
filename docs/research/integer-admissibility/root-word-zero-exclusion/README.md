@@ -2,29 +2,23 @@
 
 Opened: 2026-08-19
 
-Status: active theorem, work, and retained local-direction workspace; RWZ
-Direction 01 retained under IA Direction 13 on 2026-08-24
+Status: active theorem/work source; no active local direction or numerical
+bounding program
 
 This workspace contains the zero-specific cyclic-root projector and the
 actual-orbit backward-block separation program produced by the post-EIS
-theory return. It proves strong conditional restrictions on a hypothetical
-cycle, including the first-surviving-row run, support, coarea, rung, and state
-bounds. The actual-filter chain and mechanical cap-run amplification exclude
-supplied decoded neutral deletions with fewer than $23$ irredundant
-generators on that row. It does not exclude rank at least $23$, the row, or
-the endpoint zero fiber. Under the current IA direction it is a terminal
-legal branch, not the primary symmetry-preserving inverse chart.
+theory return. Its historical conditional bounds remain proved provenance but
+are not active work. The exact projector, canonical alignment condition,
+mechanical phase-cover survivor, and supplied positive-containment interface
+are retained as theorem sources for program-level selection.
 
 ## Current Files
 
 - [Results](./root-word-zero-exclusion-results.md) — verified
-  `RWZ-R1`--`RWZ-R30`.
-- [Active RWZ Direction 01](./directions/rwz-directions-01.md) — local
+  `RWZ-R1`--`RWZ-R33`.
+- [Frozen RWZ Direction 01](./directions/rwz-directions-01.md) — historical
   affine-positive-girth, conditioned-root-language, and repaired-filter
-  program retained as a terminal branch under IA Direction 13.
-- [IA13 compute companion](../compute-directions/IA13-CDIR-04.md) — active
-  boundary-diagnostic design; it contains no present RWZ phase and authorizes
-  no run.
+  program; none of its numerical work items remains active.
 - [Formal proof](./root-word-zero-exclusion-proof.md) — numbered derivation and
   explicit imports.
 - [Work ledger](./root-word-zero-exclusion-work.md) — append-only intake,
@@ -64,5 +58,5 @@ The current actual-filter, primitive-block, affine, wrap-chain, and
 exchange-component results apply only under their displayed hypotheses. A
 supplied decoded containment has generator rank at least $23$, satisfies the
 `RWZ-R29` entrance bounds, and obeys the `RWZ-R30` contact-state/slack system;
-neither containment nor a second zero is forced. Current IA and EIS
-directions place this as a guarded terminal branch.
+neither containment nor a second zero is forced. Program-level strategy is
+governed outside this workspace and is not mirrored here.

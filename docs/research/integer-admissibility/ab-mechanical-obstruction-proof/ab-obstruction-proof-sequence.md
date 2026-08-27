@@ -52,7 +52,7 @@ Assume A(n,u) is a cycle parity word.
 
 **What this does not prove.**  Non-AB cyclic words in the same row $(n,u)$ are
 not covered.  The bridge from "arbitrary integer-cycle word → obstructed channel"
-is the open problem recorded in `../ia-current-debt-matrix.md`.
+remains open at program level.
 
 ---
 
@@ -439,4 +439,4 @@ transported source-mass, and drift-spike.
 | [d1-d3-work/](../abc/layer2/d1-d3-work/) | D1/D3 branch proofs |
 | [lemma5-work/](../selector-phase/lemma5-work/) | Lemma 5 working notes |
 
-Bridge problem: [`../ia-current-debt-matrix.md`](../ia-current-debt-matrix.md).
+Bridge problem: open at program level.

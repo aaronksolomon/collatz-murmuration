@@ -44,11 +44,9 @@ in this append-only workspace.
   superseded claim, synchronization, theorem, and probe register.
 - [`prompts/`](./prompts/) — preserved theory packets.
 
-The user accepted the cross-program synthesis on 2026-07-18.  The canonical
-direction now lives in
-[`../integer-admissibility-directions.md`](../integer-admissibility-directions.md),
-so this workspace does not need a competing standalone directions file.  The
-accepted handoff is recorded in Entry 18 of the work ledger and in the dated
+The user accepted the cross-program synthesis on 2026-07-18. This workspace
+does not maintain a competing program-level direction. The accepted handoff
+is recorded in Entry 18 of the work ledger and in the dated
 resonant-extension reset snapshot.
 
 ## Governing Inputs
@@ -61,9 +59,6 @@ resonant-extension reset snapshot.
   carry-alphabet, and closure-gap recurrence.
 - [`../constrained-rho-families/constrained-rho-families-results.md`](../constrained-rho-families/constrained-rho-families-results.md)
   — canonical bridge loss, explicit low entry, and Knight-polynomial results.
-- [`../integer-admissibility-directions.md`](../integer-admissibility-directions.md)
-  and [`../ia-current-debt-matrix.md`](../ia-current-debt-matrix.md) — current
-  accepted strategy and live closure debts.
 - [`../../symbol-glossary.md`](../../symbol-glossary.md) — reserved notation.
 
 ## Scope Discipline

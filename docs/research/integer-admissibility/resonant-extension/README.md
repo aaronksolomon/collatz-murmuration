@@ -1,8 +1,8 @@
 # IA Resonant Extension And Integral Splitting
 
 Status: retained source workspace and accepted organizing framework;
-class-level master theorem proved; current closure work is governed by the
-stable [`IA directions pointer`](../integer-admissibility-directions.md)
+class-level master theorem proved; program-level strategy is governed outside
+this workspace
 Opened: 2026-07-18
 
 This workspace studies the proposal that bridge/Green, Knight arithmetic, and
@@ -53,9 +53,6 @@ $2^{-L}$, not a second independent class.
 
 ## Documents
 
-- [`../integer-admissibility-directions.md`](../integer-admissibility-directions.md)
-  and [`../ia-current-debt-matrix.md`](../ia-current-debt-matrix.md) —
-  governing accepted strategy and live audit/closure debts.
 - [`resonant-extension-results.md`](./resonant-extension-results.md) —
   canonical RE-R1--RE-R6 master-module theorems and remaining interfaces.
 - [`resonant-extension-work.md`](./resonant-extension-work.md) — active

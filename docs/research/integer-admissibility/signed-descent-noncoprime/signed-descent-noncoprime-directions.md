@@ -2,9 +2,8 @@
 
 Date: 2026-08-03
 
-Status: retained sheet source direction; repository-wide priority is now
-governed by [Direction 07](../directions/ia-directions-07.md) and the
-[`order-apery-carry` direction](../order-apery-carry/directions/order-apery-carry-directions-01.md)
+Status: frozen local sheet-source direction; no program-level priority or
+compute authorization is maintained here
 
 Governing results:
 [`signed-descent-noncoprime-results.md`](./signed-descent-noncoprime-results.md)
@@ -265,8 +264,8 @@ and any contained lower rung. It must state the exact finite domain and full
 character used, stream durable artifacts, and preserve failure witnesses.
 Frequency data cannot choose between proof routes.
 
-The active repository-wide strategy is Direction 07. This file remains the
-sheet-specific source direction beneath the common OAC ER/MCC split. Packet
-09 is the pre-ladder state packet; a later task-neutral handoff must import
+This file remains sheet-specific historical strategy and theorem provenance.
+Program-level strategy is governed outside this workspace and is not mirrored
+here. Packet 09 is the pre-ladder state packet; a later task-neutral handoff must import
 SDN-R3b--SDN-R3c and SDN-R7c--SDN-R7i explicitly, including the CC-R11 scope
 of SDN-R7f.12--SDN-R7f.13.

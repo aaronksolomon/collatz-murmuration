@@ -45,10 +45,9 @@ mixed seam--interior coupling are typed constraints inside ER and MCC. Pure
 seam-only neutrality and high no-wrap rungs are already closed. The separate
 all-rank negative-determinant classification is unchanged.
 
-**Current directions and debt register:**
+**Current program orientation:**
 
 - `integer-admissibility/integer-admissibility-directions.md`
-- `integer-admissibility/ia-current-debt-matrix.md`
 - `integer-admissibility/order-apery-carry/`
 - `integer-admissibility/signed-descent-polygon/`
 - `integer-admissibility/signed-descent-noncoprime/`
@@ -496,7 +495,6 @@ two-interval Mahler size are not governing routes.
 Current written sources:
 
 - `integer-admissibility/integer-admissibility-directions.md`
-- `integer-admissibility/ia-current-debt-matrix.md`
 - `integer-admissibility/constrained-rho-families/constrained-rho-families-results.md`
 - `integer-admissibility/constrained-rho-families/constrained-rho-families-directions.md`
 - `integer-admissibility/resonant-extension/resonant-extension-results.md`

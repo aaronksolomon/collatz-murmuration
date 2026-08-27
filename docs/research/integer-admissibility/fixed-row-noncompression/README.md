@@ -15,7 +15,6 @@ local arithmetic layers have not supplied a coercive mechanism.
 - [Work ledger](./fixed-row-noncompression-work.md)
 - [Theory snapshots](./snapshots/README.md)
 - [IA Direction 10](../directions/ia-directions-10.md)
-- [Active successor, IA Direction 11](../directions/ia-directions-11.md)
 - [Source SSR results](../space-scale-rigidity/space-scale-rigidity-results.md)
 - [Source SSR empirical results](../space-scale-rigidity/space-scale-rigidity-emp-results.md)
 - [Source SZA empirical results](../sparse-zero-avoidance/sparse-zero-avoidance-emp-results.md)

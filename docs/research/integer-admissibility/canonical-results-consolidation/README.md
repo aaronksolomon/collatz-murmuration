@@ -293,8 +293,8 @@ recoverable through the crosswalk and provenance companion.
   frozen-baseline completion boundary.
 - [Direction 05 conjecture dispositions](../directions/ia-directions-05.md#8-active-and-discarded-conjecture-dispositions) —
   frozen non-result routing for legacy conjectures and discarded unproved
-  claims excluded from the canonical theorem spine; current strategy uses
-  the stable [IA directions pointer](../integer-admissibility-directions.md).
+  claims excluded from the canonical theorem spine. Current program strategy
+  is governed outside this workspace.
 
 The pilot, frozen-baseline theoretical disposition survey, named low-rank
 delta audit, final family clustering, symbol review, live numbering, and

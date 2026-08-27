@@ -28,8 +28,7 @@ The return also proposes a prefix-weighted strengthening of noncoprime sheet
 energy. That claim is audited here as a secondary interface to `IA-R3`; the
 workspace remains centered on cap towers and first-return contraction.
 
-Current program strategy is selected by the stable
-[`IA directions pointer`](../integer-admissibility-directions.md). `CTF-CF41`
+Program-level strategy is governed outside this workspace. `CTF-CF41`
 remains a sufficient cap-flux specialization of exact carry completion,
 while universal cap descent and sharp atomic classification remain stronger
 open statements.

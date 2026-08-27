@@ -35,8 +35,7 @@ contains exact modular interfaces for the hardest known near-AB bridge
 families. Further word-class expansion is deferred unless a new modular or
 return-loss mechanism can consume it.
 
-Repository-wide priority and module roles are governed by the
-[`current IA directions`](../integer-admissibility-directions.md).
+Program-level priority and module roles are governed outside this workspace.
 
 ## Scope discipline
 

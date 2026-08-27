@@ -184,7 +184,3 @@ as universal trajectory survivors.
   first ledger volume through the IA reorientation.
 - [`archive/prefix-no-drop-ceiling-program-2026-07-07.md`](../archive/prefix-no-drop-ceiling-program-2026-07-07.md)
   — archived initial GPT assessment, probe plan, and first probe reports.
-- [`../integer-admissibility/integer-admissibility-directions.md`](../../integer-admissibility/integer-admissibility-directions.md)
-  — current IA cycle-program orientation.
-- [`../integer-admissibility/ia-current-debt-matrix.md`](../../integer-admissibility/ia-current-debt-matrix.md)
-  — current cycle-interface and closure debts.

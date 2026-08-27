@@ -50,11 +50,9 @@ the extremal floor-maximizing arrangement.  The proof does not cover:
 - a generic integer-cycle candidate word, which may be non-AB;
 - the Collatz cycle subproblem in general.
 
-The missing bridge — showing that a hypothetical integer cycle word falls inside
-an obstructed channel — is an open problem.  See
-[`../integer-admissibility-directions.md`](../integer-admissibility-directions.md)
-for the current framing
-and planned research directions.
+The missing bridge — showing that a hypothetical integer cycle word falls
+inside an obstructed channel — is an open program-level problem. This
+workspace does not maintain its current framing or planned directions.
 
 ---
 
@@ -184,7 +182,5 @@ The path from here to a full cycle exclusion requires the bridge theorem:
 ```
 
 This proof supplies one cell of a potential atlas — the AB-derived
-parent-anchor channel.  The bridge analysis and open research directions live
-in [`../integer-admissibility-directions.md`](../integer-admissibility-directions.md),
-with live interface status in
-[`../ia-current-debt-matrix.md`](../ia-current-debt-matrix.md).
+parent-anchor channel. The bridge from arbitrary integer-cycle words remains
+open at program level; this workspace records only its own theorem boundary.

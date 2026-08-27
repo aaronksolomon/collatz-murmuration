@@ -36,9 +36,8 @@ the full $\rho$ local-ladder conjecture is not required for this program.
   — preserved compact packet for independent generalization beyond singleton
   bridges; use the repository-wide IA state template for a new theory pass.
 
-The governing repository-wide program is
-[`../integer-admissibility-directions.md`](../integer-admissibility-directions.md).
-Prime-local development of E1 now lives in
+Program-level strategy is governed outside this workspace. Prime-local
+development of E1 now lives in
 [`../prime-local-coordination/`](../prime-local-coordination/); this workspace
 retains the canonical CRF-R47--CRF-R54 theorem stack and E1 empirical source.
 
