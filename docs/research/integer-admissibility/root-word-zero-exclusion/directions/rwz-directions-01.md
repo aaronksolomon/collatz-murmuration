@@ -2,21 +2,16 @@
 
 Date: 2026-08-19
 
-Last reconciled: 2026-08-24 — retained terminal placement under IA Direction
-13
+Last reconciled: 2026-08-26 — frozen historical local plan
 
-Status: retained terminal local direction under IA Direction 13; accepted
-2026-08-19; not a proof claim and not a new IA epoch
-
-Governing IA epoch:
-[`IA Direction 13`](../../directions/ia-directions-13.md)
+Status: frozen local direction; its theorem sources remain active, but none of
+the work items below authorizes new work
 
 Verified theorem layer:
-[`RWZ-R1`--`RWZ-R30`](../root-word-zero-exclusion-results.md)
+[`RWZ-R1`--`RWZ-R33`](../root-word-zero-exclusion-results.md)
 
-Active compute companion:
-none; any new terminal test must enter through
-[`IA13-CDIR-04`](../../compute-directions/IA13-CDIR-04.md)
+Compute status: no active local companion. No local computation is authorized
+by this file.
 
 Intake and correction boundary:
 [`RWZ return audit`](../RWZ-return-audit.md)
@@ -29,10 +24,8 @@ direction files. It has no separate pointer file.
 
 ## 1. Strategic Placement
 
-RWZ does not yet create a new IA epoch. The parent objective remains the
-Direction-12 exclusion of the distinguished full-$D$ zero. What changes is
-the strongest local attack: generic endpoint collision geometry is replaced
-by two exact zero-facing objects,
+RWZ is theorem and work provenance rather than a program-level strategy
+source. The frozen local plan used two exact objects,
 
 ```math
 \boxed{
@@ -56,19 +49,18 @@ proved legal, loss, coarea, and state-window constraints can already realize
 the RWZ-required local language. A surviving adversarial construction is a
 diagnosis of the missing theorem, not a positive result.
 
-### 1.1 Current IA-12 Placement
+### 1.1 Historical Placement
 
-The parent strategy now begins before canonical rooting with the complete
-cyclic rotation orbit and its multiscale arithmetic, decoder, and anchored
-projections. RWZ supplies the exact zero projector and, only after a
-coordinate-correct legal containment is actually constructed, the terminal
-wrap/contact system. `RWZ-R30` excludes every supplied displayed-row
-containment with fewer than $23$ irredundant generators and forces growing
-rank on the stated families satisfying its `RWZ-R30d` hypotheses; it does
-not supply containment.
-Consequently collision-to-containment and conditioned language remain
-possible local inverse interfaces, but low-rank descent is no longer the
-central IA-12 architecture.
+The parent strategy begins with the exact zero projector and
+affine-positive-girth problem. `RWZ-R20` supplies target-activated
+long-factor rigidity only on its displayed row and does not exclude the
+identity word. Only after coordinate-correct legal containment is actually
+constructed does the terminal wrap/contact system enter. `RWZ-R30` excludes
+every supplied displayed-row containment with fewer than $23$ irredundant
+generators and forces growing rank on the stated families satisfying its
+`RWZ-R30d` hypotheses; it does not supply containment. Conditioned language
+and collision-to-containment remain secondary interfaces, each requiring an
+explicit bridge back to the distinguished zero.
 
 ## 2. Direct Affine Positive-Girth Target
 
@@ -400,6 +392,7 @@ only if at least one of the following occurs:
 4. a validated collision-to-containment theorem makes RWZ the common source
    of direct exclusion and MCC descent.
 
-IA Direction 13 is now the governing full-$D$ target epoch. EIS Direction 02
-owns the covariant-boundary and positive-lift interfaces, while RWZ Direction
-01 remains the zero-specific projector and guarded terminal legal branch.
+This gate is frozen historical strategy. No conditioned-language capacity,
+rank, support, span, or other bounding work in this file remains active. A
+successor local direction requires explicit activation. Program-level strategy
+is governed outside this workspace and is not mirrored here.

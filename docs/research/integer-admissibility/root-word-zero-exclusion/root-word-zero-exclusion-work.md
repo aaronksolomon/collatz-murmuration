@@ -1619,3 +1619,47 @@ proposals only. `RWZ-R30` does not force a second zero, force containment,
 exclude high-rank containment, empty the zero fiber, or prove MCC. State
 Packet 13.3 imports the new theorem boundary; IA Direction 12 and RWZ
 Direction 01 are unchanged pending a separate strategy decision.
+
+---
+
+## Entry 36: IA-14 Review Promotes The Zero Projector Spine
+
+**Date:** 2026-08-25
+**Status:** accepted strategy reconciliation; no new theorem and no new
+computation
+
+The comprehensive review of the short-lived initial IA Direction 14 was
+checked against `RWZ-R1`, `RWZ-R20`, `RWZ-R24`, `RWZ-R29`--`RWZ-R30`,
+`XRS-R20`--`XRS-R21`, and `SDP-R18l`. Its scope corrections were accepted and
+recorded in the
+[`IA-14 target-activation review`](../snapshots/ia14-review-2026-08-25.md).
+Per the strategy decision, Direction 14 was rewritten in place rather than
+preserved as a superseded epoch.
+
+The primary zero-facing identity is now explicit:
+
+```math
+N_{\rho,D}^{\mathrm{root}}(0)
+=n|\operatorname{CanZero}_{u,z}(D)|
+=n\operatorname{Hit}_{u,z}(D).
+```
+
+Thus $N_{\rho,D}^{\mathrm{root}}(0)<n$ is exact row exclusion, and direct
+affine positive girth is P0. `RWZ-R20` remains displayed-row,
+target-activated long-factor rigidity without exclusion. `RWZ-R29`--`RWZ-R30`
+remain terminal: they apply only after a nonempty proper full-$D$ neutral
+deletion and decoded positive containment are supplied.
+
+The reviewed direction separately names legal-language complexity, anchor
+ambiguity, joint incidence--anchor complexity, and target-parametric response.
+Language-only growth is diagnostic unless joined to an incompatible upper
+bound, factorization consequence, pointwise target implication, descent, or
+delimited method-class theorem. `XRS-R21` excludes only a uniform
+height-independent bound on backward-trace multiplicity; it does not exclude
+succinct growing descriptions. `SDP-R18l` supplies the exact support floor
+$\sigma(L)\ge1867$, not a general $\Omega(n)$ support theorem.
+
+`IA14-CDIR-05/HC-0` remains a completed factual finite-oracle audit. No later
+phase was run or authorized. HC-1 now requires canonical cut typing, and HC-3
+requires an exact target-activated multiseam state. State Packet 13.4 and its
+theory-only delta were not changed by this strategy reconciliation.

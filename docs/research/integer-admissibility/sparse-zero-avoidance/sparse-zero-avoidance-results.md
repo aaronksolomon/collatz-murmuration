@@ -1,6 +1,6 @@
 # Sparse Zero-Avoidance Results
 
-Date: 2026-08-09
+Date: 2026-08-09; updated 2026-08-26
 
 Status: active theorem-facing layer for the IA sparse zero-avoidance program
 
@@ -2554,6 +2554,230 @@ and ternary digits to arbitrary depth. Its only nontrivial datum is one odd
 $D$-torsion phase. Therefore no one-level dyadic valuation-reset argument can
 separate terminal from nonterminal legal paths.
 
+## SZA-R23. Canonical-Cube Unit Phase And Coverage
+
+**Status: Proved on every `SZA-R7` canonical legal cube in the common result
+context. The distinguished-zero coverage bound is conditional only on the
+supplied input vertex being a zero. The mechanical-base physical bound is for
+exact endpoint recovery or decision uniform in a supplied target label, not
+for the distinguished zero alone.**
+
+Retain $\mathcal A(L)$ and $c_t(L)$ from `SZA-R7`. Thus
+
+```math
+L_t^\sigma:=L_t+\sigma_t,
+\qquad
+\sigma\in\{0,1\}^{\mathcal A(L)},
+\qquad
+|\mathcal A(L)|=\delta(L)-1.
+```
+
+Put
+
+```math
+U_t:=\left\lfloor\frac{tz}{u}\right\rfloor,
+\qquad
+m_t:=t+U_t=\left\lfloor\frac{tn}{u}\right\rfloor.
+```
+
+The word $w(L)$ has one-positions $m_t-L_t$, so
+
+```math
+\rho(w(L))
+=\sum_{t=0}^{u-1}2^{m_t-L_t}3^{u-t-1}.
+```
+
+The existing cube increment is therefore
+
+```math
+c_t(L)
+=2^{t+U_t-L_t-1}3^{u-t-1}
+\qquad(t\in\mathcal A(L)).
+\tag{SZA-R23.1}
+```
+
+Every $c_t(L)$ is a unit modulo $D$.
+
+### SZA-R23a. Exact Endpoint Phase And Edgewise Zero Isolation
+
+For every cube vertex,
+
+```math
+\boxed{
+\rho(w(L^\sigma))
+=\rho(w(L))
+-\sum_{t\in\mathcal A(L)}\sigma_tc_t(L).}
+\tag{SZA-R23.2}
+```
+
+Consequently,
+
+```math
+\boxed{
+D\mid\rho(w(L^\sigma))
+\Longrightarrow
+D\nmid\rho(w(L^{\sigma\oplus e_t}))
+\quad(t\in\mathcal A(L)).}
+\tag{SZA-R23.3}
+```
+
+Thus the distinguished zero set is an independent set in every canonical
+cube graph.
+
+**Proof.** Raising $L_t$ by one shifts the $t$th one-position from
+$m_t-L_t$ to $m_t-L_t-1$. Its endpoint contribution decreases by
+
+```math
+2^{m_t-L_t-1}3^{u-t-1}=c_t(L).
+```
+
+The `SZA-R7` coordinates are simultaneously legal and additive, proving
+(SZA-R23.2). Since $D$ is coprime to $6$, each increment is a unit modulo
+$D$, so adjacent vertices cannot both have residue zero. $\square$
+
+### SZA-R23b. Full Nonprincipal Multilinear Phase Degree
+
+Put $\zeta_D:=e^{2\pi i/D}$. For every $k\not\equiv0\pmod D$,
+
+**Bound Result.**
+
+```math
+\boxed{
+\zeta_D^{k\rho(w(L^\sigma))}
+=
+\zeta_D^{k\rho(w(L))}
+\prod_{t\in\mathcal A(L)}
+\left(
+1+
+(\zeta_D^{-kc_t(L)}-1)\sigma_t
+\right).}
+\tag{SZA-R23.4}
+```
+
+The unique multilinear polynomial representing this character on the cube
+has degree exactly $\delta(L)-1$, and every multilinear coefficient is
+nonzero.
+
+**Proof.** Exponentiate (SZA-R23.2). Multiplication by the unit $c_t(L)$
+preserves nonzero residues modulo $D$, so
+$\zeta_D^{-kc_t(L)}-1\ne0$ for every coordinate. Each multilinear
+coefficient is the nonzero leading phase times a product of a subset of these
+nonzero factors. $\square$
+
+### SZA-R23c. Composition-Stable Cube-Coordinate Coverage
+
+Consider an adaptive transcript on the declared cube. At round $i$ it may
+choose a coordinate set $R_i\subseteq\mathcal A(L)$ from the previous
+transcript and observe an arbitrary function
+$\phi_i(\sigma|_{R_i})$. The method may use arbitrarily many rounds,
+nonlinear functions, relation processing, and output bits, and may know
+$(n,u,z,D)$, the canonical root, and the target $0$. It receives no endpoint-
+residue, exact integral-state, or state-genealogy oracle.
+
+**Bound Result.** If the method correctly decides distinguished-zero
+membership at every cube vertex and $\sigma^\star$ is a zero vertex, then
+
+```math
+\boxed{
+\left|
+\bigcup_iR_i(\sigma^\star)
+\right|
+\ge|\mathcal A(L)|
+=\delta(L)-1.}
+\tag{SZA-R23.5}
+```
+
+For a hypothetical nontrivial positive cycle in least parity period, take its
+canonical bridge $L$ as the cube base and $\sigma^\star=0$ as the zero input.
+Then
+
+```math
+\boxed{
+\left|
+\bigcup_iR_i(0)
+\right|
+\ge\delta(L)-1\ge40.}
+\tag{SZA-R23.6}
+```
+
+**Proof.** If the union in (SZA-R23.5) omits $t$, the inputs
+$\sigma^\star$ and $\sigma^\star\oplus e_t$ give the same first
+observation. Inductively they give the same adaptive choices and complete
+transcript. Equation (SZA-R23.3) gives opposite zero labels, a contradiction.
+The cycle-facing floor $\delta(L)\ge41$ gives (SZA-R23.6). $\square$
+
+### SZA-R23d. Mechanical Base Cube And Physical Coverage
+
+At the zero bridge,
+
+```math
+\boxed{
+\mathcal A(0)
+=\{p\in\{1,\ldots,u-1\}:a_{p-1}=1\},
+\qquad
+|\mathcal A(0)|=z-1.}
+\tag{SZA-R23.7}
+```
+
+For $S\subseteq\mathcal A(0)$, put $L^S:=\mathbf1_S$. Then $L^S$ is legal,
+and $w(L^S)$ is obtained from $w_{\mathrm{mech}}:=w(0)$ by the independent
+swaps
+
+```math
+01\longmapsto10
+\qquad\text{on}\qquad
+I_p:=\{m_p-1,m_p\},
+\quad p\in S.
+\tag{SZA-R23.8}
+```
+
+The pairs $I_p$ are disjoint, and
+
+```math
+\boxed{
+\rho(w(L^S))
+=\rho(w_{\mathrm{mech}})
+-\sum_{p\in S}2^{m_p-1}3^{u-p-1}.}
+\tag{SZA-R23.9}
+```
+
+**Bound Result.** Consider an adaptive exact-bit or window method whose
+charged physical coverage is the union of all physical positions on which
+its observations depend; every position in a queried window is charged. Any
+method that either recovers $[\rho(W)]_D$ on this cube or correctly decides
+$[\rho(W)]_D=\zeta$ for every supplied target label $\zeta$ has worst-case
+coverage
+
+```math
+\boxed{
+\left|\bigcup_iR_i^{\mathrm{phys}}\right|
+\ge z-1.}
+\tag{SZA-R23.10}
+```
+
+On the displayed row, this is
+$z-1=80{,}448{,}749{,}304$ physical positions.
+
+**Proof.** A $0\to1$ transition of $\mathbf1_S$ at $p$ can occur only when
+$p\in\mathcal A(0)$, so `SZA-R7.3` gives legality. The $p$th mechanical one
+moves from $m_p$ to $m_p-1$, proving (SZA-R23.8)--(SZA-R23.9). If
+$p<q$ lie in $\mathcal A(0)$, then $a_{q-1}=1$ gives
+$m_q-m_p\ge2$, so the swap pairs are disjoint.
+
+On input $w_{\mathrm{mech}}$, coverage below $z-1$ leaves one of the
+$z-1$ disjoint pairs untouched. The adaptive transcript is identical on
+$w_{\mathrm{mech}}$ and $w(L^{\{p\}})$, while (SZA-R23.9) changes the
+residue by a unit. This contradicts exact recovery. For uniformly labeled-
+target decision, use the common supplied label
+$\zeta=[\rho(w_{\mathrm{mech}})]_D$. $\square$
+
+**Discussion.** Full multilinear degree does not imply general circuit
+hardness: (SZA-R23.4) is itself a product of unary factors. The coordinate
+lower bound charges complete aggregate coordinate coverage but deliberately
+excludes global endpoint and genealogy oracles. The stronger mechanical
+physical bound uses a nonzero supplied label and is not a distinguished-zero
+lower bound.
+
 ## Consequences And Open Boundary
 
 SZA-R7 supplies a canonical cube of dimension $\delta(L)-1$ at every legal
@@ -2583,14 +2807,18 @@ valuation gate. SZA-R21 identifies the bounded snap residuals with a
 canonical section of all $D$ cokernel classes and reduces parent collision to
 the original terminal obstruction. SZA-R22 proves automatic compatibility at
 the binary and ternary primes, one synchronized odd denominator at every
-phase, and homogeneous one-phase fractional transport.
+phase, and homogeneous one-phase fractional transport. SZA-R23 gives exact
+unit endpoint phase on every canonical cube, isolates zeros along cube edges,
+and proves complete coordinate coverage for the declared target-sensitive
+observation class.
 
 No result here proves a bounded-overlap aggregation of canonical cubes,
 target-specific Fourier cancellation, a full-coefficient major-arc inverse
 theorem, nonintegrality of the uniquely pinned ordinary amplitude,
 vanishing-holonomy exclusion, an old-top coarse connector, a valuation-reset
 obstruction, cross-level nearest-rounding transversality, bounded-rank parent
-exclusion, an $S$-unit grammar, or positive-cycle exclusion.
+exclusion, an $S$-unit grammar, a lower bound against endpoint or genealogy
+oracles, or positive-cycle exclusion.
 
 ## Source Map
 
@@ -2618,3 +2846,4 @@ exclusion, an $S$-unit grammar, or positive-cycle exclusion.
 | `SZA-R20` | parent gauge-collapse return and verification audit | `APS-R2`, `APS-R18`, `APS-R23`, cyclic Smith form |
 | `SZA-R21` | parent gauge-collapse return and verification audit | `APS-R1`, `APS-R18`, cyclic Smith form |
 | `SZA-R22` | parent gauge-collapse return and verification audit | `APS-R2`, `SZA-R20`, cyclic transfer recurrence and character |
+| `SZA-R23` | 2026-08-26 IA-14.1 absolute-phase return and verification audit | `SZA-R7`, canonical word positions, endpoint-loss identity, and the cycle-facing $\delta(L)\ge41$ floor |

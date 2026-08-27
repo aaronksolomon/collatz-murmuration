@@ -7,8 +7,8 @@ Interpretation note: [`ab-layer0-work.md`](./ab-layer0-work.md)
 > **Scope note (2026-07-09).**  Layer 0 provides genuine cycle-facing row
 > restrictions: survivor rows, excess bounds, and near-critical window entry.
 > It does not depend on a specific parity word for a given row.  These results
-> are unaffected by the Layer 1/2 scope correction described in
-> [`integer-admissibility-directions.md`](../../integer-admissibility-directions.md).
+> are unaffected by the Layer 1/2 scope correction. Program-level strategy is
+> governed outside this workspace.
 
 This document records the current Layer 0 status for the ABC program.
 Layer 0 is the off-critical / cold-row exclusion stage. Its role is to remove

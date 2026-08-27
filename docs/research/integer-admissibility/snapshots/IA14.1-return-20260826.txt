@@ -1,0 +1,901 @@
+# IA 14.1 Absolute-Phase Theory Return
+
+## 1. Verdict
+
+**The strongest advance is through `IA-14.1/D3`, with restricted `D1` and proper-loss consequences.**
+
+On the displayed first-surviving row, an aligned canonical prefix–suffix pair cannot differ from the canonical mechanical word only inside a short physical interval. More precisely, every aligned word must have its disagreements with the mechanical word spread across a cyclic interval of at least
+
+$$
+u-z-48=57{,}079{,}295{,}959
+$$
+
+physical positions.
+
+Thus all affine-identity returns obtained by an arbitrarily complicated but **physically localized repair** of the mechanical word are excluded. This is an exactly delimited cycle-facing family, uses the actual canonical arrays, retains absolute phase, and relies on combinatorial factor structure independent of re-expanding \(\rho(W)=xD\).
+
+A second advance through `D4` gives an exact, composition-stable lower bound for canonical-cube coordinate methods. Any such method deciding the distinguished zero at a hypothetical zero vertex must inspect every independent cube coordinate; for a nontrivial cycle this gives at least \(\delta(L)-1\ge40\) coordinates. An explicit mechanical cube gives a stronger \(z-1\) lower bound for exact endpoint identification or uniformly labeled-target decision.
+
+No theorem below proves full row exclusion, global typewise support separation, impossibility of the total Fourier cancellation, or positive descent.
+
+The first current-conversation attachment is the frozen Direction 14 document, not State Packet 13.4; it explicitly identifies Direction 14.1 as its active successor. I used the library copy of State Packet 13.4 as the theorem baseline. 
+
+---
+
+## 2. New notation
+
+The established mechanical positions are
+
+$$
+m_t=\left\lfloor\frac{tn}{u}\right\rfloor
+\qquad(0\le t<u).
+$$
+
+Let
+
+$$
+M=M_{n,u}:=w(0)
+$$
+
+be the canonical mechanical word, whose one-positions are \(m_0,\ldots,m_{u-1}\).
+
+For any length-\(n\) word \(W\), introduce
+
+$$
+\operatorname{Edit}_M(W)
+:=
+\{i\in\mathbb Z/n\mathbb Z:W_i\ne M_i\},
+$$
+
+and the genuinely lossy statistic
+
+$$
+\operatorname{edspan}_M(W)
+:=
+\min\bigl\{|J|:
+J\subseteq\mathbb Z/n\mathbb Z
+\text{ is a cyclic interval and }
+\operatorname{Edit}_M(W)\subseteq J
+\bigr\},
+$$
+
+with \(\operatorname{edspan}_M(M)=0\).
+
+No established symbol is replaced.
+
+The canonical prefix/suffix product, the arrays \(A_{j,r},B_{j,r}\), and the exact endpoint convolution are those of `XRS-R22`; `XRS-R24` gives the exact aligned-pair equivalence used below.  
+
+---
+
+# 3. Proved theorems
+
+## Theorem A — Exact mechanical cyclic factor complexity
+
+**Status: \([\mathrm P]\).**
+
+### Domain and statement
+
+Assume
+
+$$
+1\le u<n,\qquad \gcd(n,u)=1.
+$$
+
+For every \(1\le\ell<n\),
+
+$$
+\boxed{
+p_M^{\mathrm{cyc}}(\ell)=\ell+1.
+}
+\tag{A1}
+$$
+
+### Proof
+
+The periodic mechanical word can equivalently be written
+
+$$
+M_i
+=
+\left\lceil\frac{(i+1)u}{n}\right\rceil
+-
+\left\lceil\frac{iu}{n}\right\rceil ,
+\qquad i\in\mathbb Z.
+$$
+
+Indeed, the number of mechanical one-positions in \([0,i)\) is
+
+$$
+\#\left\{t:
+\left\lfloor\frac{tn}{u}\right\rfloor<i
+\right\}
+=
+\left\lceil\frac{iu}{n}\right\rceil.
+$$
+
+For a cyclic factor beginning at \(s\), let
+
+$$
+C_s(h):=\sum_{q=0}^{h-1}M_{s+q},
+\qquad 0\le h\le\ell.
+$$
+
+Put
+
+$$
+k_s:=[su-1]_n\in\{0,\ldots,n-1\}.
+$$
+
+Since \(\gcd(n,u)=1\), the values \(k_s\), \(s\in\mathbb Z/n\mathbb Z\), run through all residues modulo \(n\). A direct ceiling calculation gives
+
+$$
+C_s(h)
+=
+\left\lfloor\frac{k_s+hu}{n}\right\rfloor .
+\tag{A2}
+$$
+
+For \(1\le h\le\ell<n\), write
+
+$$
+hu=q_hn+r_h,\qquad 1\le r_h<n.
+$$
+
+Then, as a function of \(k\in\{0,\ldots,n-1\}\),
+
+$$
+\left\lfloor\frac{k+hu}{n}\right\rfloor
+=
+q_h+\mathbf1_{\{k\ge n-r_h\}}.
+$$
+
+The thresholds \(n-r_h\) are distinct for \(1\le h\le\ell\), again by coprimality. They divide the \(n\) possible values of \(k\) into exactly \(\ell+1\) nonempty intervals. The complete factor is determined by the successive differences
+
+$$
+M_{s+h}=C_s(h+1)-C_s(h),
+$$
+
+and the cumulative vector changes at every threshold. Hence exactly \(\ell+1\) factors occur. ∎
+
+---
+
+## Theorem B — Localized-edit factor bound
+
+**Status: \([\mathrm P]\).**
+
+### Domain and statement
+
+Let \(W\in\{0,1\}^n\), and suppose
+
+$$
+\operatorname{Edit}_M(W)\subseteq J
+$$
+
+for a nonempty cyclic interval \(J\) of cardinality \(s\). For every \(1\le\ell<n\) satisfying \(s+\ell-1\le n\),
+
+$$
+\boxed{
+p_W^{\mathrm{cyc}}(\ell)\le s+2\ell.
+}
+\tag{B1}
+$$
+
+Consequently,
+
+$$
+\boxed{
+s+2\ell<n
+\Longrightarrow
+p_W^{\mathrm{cyc}}(\ell)<n.
+}
+\tag{B2}
+$$
+
+### Proof
+
+An \(\ell\)-factor of \(W\) can differ from the factor of \(M\) at the same starting phase only if its cyclic window meets \(J\). The set of such starting phases is
+
+$$
+J-\{0,\ldots,\ell-1\},
+$$
+
+a cyclic interval of cardinality at most \(s+\ell-1\).
+
+Every other factor is a factor of \(M\), of which Theorem A gives exactly \(\ell+1\). Therefore
+
+$$
+p_W^{\mathrm{cyc}}(\ell)
+\le
+(\ell+1)+(s+\ell-1)
+=
+s+2\ell.
+$$
+
+This proves both claims. ∎
+
+---
+
+## Theorem C — Absolute-phase mechanical dispersion
+
+**Status: \([\mathrm P]\) on the displayed row.**
+
+### Domain
+
+Take the displayed first-surviving strict upper-record row
+
+$$
+(n,u,z)
+=
+(217{,}976{,}794{,}617,\,
+137{,}528{,}045{,}312,\,
+80{,}448{,}749{,}305).
+\tag{C1}
+$$
+
+These are the exact State Packet values. 
+
+Set
+
+$$
+\ell_0:=z+24=80{,}448{,}749{,}329
+$$
+
+and
+
+$$
+S_0:=n-2\ell_0
+=u-z-48
+=57{,}079{,}295{,}959.
+\tag{C2}
+$$
+
+### Statement
+
+For every physical cut \(1\le j<n\), every canonical type \(r\), and every
+
+$$
+P\in\mathcal P_{j,r}^{\mathrm{can}},
+\qquad
+V\in\mathcal S_{j,r}^{\mathrm{can}},
+$$
+
+one has
+
+$$
+\boxed{
+[\alpha_{j,r}(P)+\beta_j(V)]_D=0
+\Longrightarrow
+\operatorname{edspan}_M(PV)\ge S_0.
+}
+\tag{C3}
+$$
+
+Equivalently,
+
+$$
+\boxed{
+\operatorname{edspan}_M(PV)<57{,}079{,}295{,}959
+\Longrightarrow
+[\alpha_{j,r}(P)+\beta_j(V)]_D\ne0.
+}
+\tag{C4}
+$$
+
+Thus every aligned canonical pair is macroscopically dispersed in **absolute physical phase**.
+
+### Proof
+
+Let \(W=PV\). By affine concatenation,
+
+$$
+[\rho(W)]_D
+=
+[\alpha_{j,r}(P)+\beta_j(V)]_D.
+$$
+
+Hence alignment implies \(D\mid\rho(W)\). Since
+
+$$
+2^n\equiv3^u\pmod D,
+$$
+
+the affine multiplier of \(T_W\) is one modulo \(D\), while its translation is zero. Thus \(W\) is an affine-identity word modulo \(D\).
+
+On the displayed row, `RWZ-R20` proves that every affine-identity word has maximal cyclic factor complexity at every length
+
+$$
+z+24\le\ell\le n.
+$$
+
+In particular,
+
+$$
+p_W^{\mathrm{cyc}}(\ell_0)=n.
+$$
+
+This is an established target-activated theorem, not an expansion of the endpoint identity. 
+
+Put \(s=\operatorname{edspan}_M(W)\). If \(s<S_0=n-2\ell_0\), then Theorem B gives
+
+$$
+p_W^{\mathrm{cyc}}(\ell_0)
+\le s+2\ell_0<n,
+$$
+
+contradicting maximal factor complexity. Therefore \(s\ge S_0\). ∎
+
+### Direct `D1` array form: no localized seam repair
+
+Fix a cut \(j\). Suppose \(P\) differs from \(M[0:j]\) only among the last \(a\) prefix positions, and \(V\) differs from \(M[j:n]\) only among the first \(b\) suffix positions. Then all edits of \(PV\) lie in one cut-crossing interval of cardinality at most \(a+b\). Therefore
+
+$$
+\boxed{
+a+b<S_0
+\Longrightarrow
+[\alpha_{j,r}(P)+\beta_j(V)]_D\ne0.
+}
+\tag{C5}
+$$
+
+This is a genuine statement about the actual canonical factors: no amount of internal complexity inside a window shorter than \(S_0\) can correct the mechanical absolute phase to zero.
+
+It does **not** prove separation for prefix and suffix edits distributed around the whole cycle.
+
+---
+
+## Corollary C1 — Bridge-coordinate localized-family exclusion
+
+**Status: \([\mathrm P]\).**
+
+For a legal bridge \(L\), the one-positions of \(w(L)\) are
+
+$$
+\boxed{
+p_t=m_t-L_t.
+}
+\tag{C6}
+$$
+
+Indeed, using the established
+
+$$
+g_t=a_t+L_t-L_{t+1},
+$$
+
+one obtains
+
+$$
+p_t
+=
+\sum_{q<t}(1+g_q)
+=
+t+\sum_{q<t}a_q-L_t
+=
+m_t-L_t.
+$$
+
+The bridge and word definitions are those of Packet 13.4. 
+
+For nonzero \(L\), define the new scalar
+
+$$
+\operatorname{Band}_M(L)
+:=
+\max_{L_t>0}m_t
+-
+\min_{L_t>0}(m_t-L_t)
++1.
+\tag{C7}
+$$
+
+Every changed one-position and every mechanical position it replaces lies in the interval occurring in (C7). Hence
+
+$$
+\operatorname{edspan}_M(w(L))
+\le
+\operatorname{Band}_M(L).
+$$
+
+Consequently, on the displayed row,
+
+$$
+\boxed{
+D\mid\rho(w(L))
+\Longrightarrow
+\operatorname{Band}_M(L)
+\ge57{,}079{,}295{,}959.
+}
+\tag{C8}
+$$
+
+Thus the following exactly delimited family is excluded:
+
+$$
+\boxed{
+\left\{
+L\in\mathcal L_{u,z}\setminus\{0\}:
+\operatorname{Band}_M(L)
+<
+57{,}079{,}295{,}959
+\right\}.
+}
+\tag{C9}
+$$
+
+This includes bridges of arbitrary height, support, and internal arrangement, provided their entire physical displacement is confined to the stated band.
+
+The quotient \(L\mapsto\operatorname{Band}_M(L)\) is genuinely noninjective. For example, every admissible singleton displacement has band \(2\), although the singleton bridges are distinct. Its information loss is harmless on the excluded range because the proof of (C8) uses no information beyond the containing interval.
+
+This is a proper-loss **family theorem**, not the global `D2` implication: no theorem forces every hypothetical zero into the small-band range.
+
+---
+
+# 4. Canonical-cube absolute phase and a `D4` method-class theorem
+
+## Theorem D — Unit-edge phase isolation on every legal cube
+
+**Status: \([\mathrm P]\).**
+
+### Domain
+
+Let
+
+$$
+I_\sigma
+=
+I_0\cup\{c_h:\sigma_h=1\},
+\qquad
+\sigma\in\{0,1\}^m,
+$$
+
+be an additive legal cube, where
+
+$$
+c_h=\Phi(a_h,b_h)
+$$
+
+are individual canonical Frobenius cells. Let \(W_\sigma\) be the corresponding canonical word.
+
+### Statement
+
+Put
+
+$$
+q_h
+:=
+4s_+(c_h)
+=
+2^{u+a_h-b_h-1}3^{b_h-1}.
+\tag{D1}
+$$
+
+Then
+
+$$
+\boxed{
+\rho(W_\sigma)
+=
+\rho(W_0)-\sum_{h=1}^m\sigma_hq_h.
+}
+\tag{D2}
+$$
+
+Every \(q_h\) is a unit modulo \(D\). Consequently:
+
+1. **Zero isolation**
+
+   $$
+   \boxed{
+   D\mid\rho(W_\sigma)
+   \Longrightarrow
+   D\nmid\rho(W_{\sigma\oplus e_h})
+   \quad(1\le h\le m).
+   }
+   \tag{D3}
+   $$
+
+   Thus the full-\(D\) zero set is an independent set in every legal cube graph.
+
+2. **Full nonprincipal phase degree**
+
+   With \(\omega=e^{2\pi i/D}\), for every \(k\not\equiv0\pmod D\),
+
+   $$
+   \boxed{
+   \omega^{k\rho(W_\sigma)}
+   =
+   \omega^{k\rho(W_0)}
+   \prod_{h=1}^m
+   \left(
+   1+
+   \bigl(\omega^{-kq_h}-1\bigr)\sigma_h
+   \right).
+   }
+   \tag{D4}
+   $$
+
+   The unique multilinear polynomial representing this character on
+   \(\{0,1\}^m\) has degree exactly \(m\), and every multilinear coefficient is nonzero.
+
+The established cell masses and the relation
+\(\rho_{\mathrm{mech}}-\rho(w(L))=4S_+(I(L))\) supply (D1)–(D2). 
+
+### Proof
+
+Additivity of \(S_+\) gives
+
+$$
+S_+(I_\sigma)
+=
+S_+(I_0)+\sum_h\sigma_hs_+(c_h).
+$$
+
+The endpoint identity therefore gives (D2).
+
+Because \(D=2^n-3^u\) is coprime to \(6\), every power product \(q_h\) in (D1) is invertible modulo \(D\). Flipping one coordinate changes the endpoint by \(\pm q_h\), proving (D3).
+
+Exponentiating (D2) gives (D4). Since multiplication by a unit sends nonzero \(k\bmod D\) to a nonzero residue,
+
+$$
+\omega^{-kq_h}\ne1.
+$$
+
+Every factor in the top multilinear coefficient
+
+$$
+\omega^{k\rho(W_0)}
+\prod_{h=1}^m(\omega^{-kq_h}-1)
+$$
+
+is therefore nonzero. The same holds for every lower multilinear coefficient. ∎
+
+---
+
+## Corollary D1 — Composition-stable cube-coordinate lower bound
+
+**Status: \([\mathrm P]\), method class exactly delimited.**
+
+Consider an adaptive proof or algorithm on a declared legal cube. It may:
+
+* know \(n,u,z,D\), the canonical root, and the distinguished target \(0\);
+* make arbitrarily many adaptive observations
+  \(\phi_i(\sigma|_{R_i})\);
+* use arbitrary nonlinear composition, output length, relation processing, and adaptive rounds.
+
+The only charged resource is the aggregate set of cube coordinates on which any observation depends:
+
+$$
+c_{\mathrm{cov}}
+:=
+\left|\bigcup_iR_i\right|.
+\tag{D5}
+$$
+
+No endpoint, integral-orbit, or state-genealogy oracle is permitted.
+
+If \(\sigma^\star\) is a zero vertex, then every correct distinguished-zero decider satisfies
+
+$$
+\boxed{
+c_{\mathrm{cov}}\ge m.
+}
+\tag{D6}
+$$
+
+### Proof
+
+If \(c_{\mathrm{cov}}<m\), choose an unobserved coordinate \(h\). The inputs
+
+$$
+\sigma^\star,
+\qquad
+\sigma^\star\oplus e_h
+$$
+
+give identical values to every possible observation. By induction over the adaptive rounds, the entire transcripts and every nonlinear composed output agree. But Theorem D says exactly one of these two vertices can be zero. Contradiction. ∎
+
+Every legal bridge \(L\) has an established canonical legal cube of dimension
+
+$$
+m=\delta(L)-1.
+$$
+
+Therefore any hypothetical nontrivial positive cycle in least parity period, for which \(\delta(L)\ge41\), requires
+
+$$
+\boxed{
+c_{\mathrm{cov}}\ge\delta(L)-1\ge40.
+}
+\tag{D7}
+$$
+
+The canonical-cube theorem and its dimension are established in Packet 13.4.  The cycle-facing rank floor is likewise established. 
+
+This is a full aggregate-resource and composition theorem for the stated class. It is not a lower bound for methods that directly observe endpoint residues, exact orbit states, or integral genealogy.
+
+---
+
+## Corollary D2 — Explicit \(z-1\)-dimensional mechanical phase cube
+
+**Status: \([\mathrm P]\).**
+
+Define
+
+$$
+\mathcal C_{u,z}
+:=
+\{p\in\{1,\ldots,u-1\}:a_{p-1}=1\}.
+\tag{D8}
+$$
+
+Since
+
+$$
+\sum_{t=0}^{u-1}a_t=z,
+\qquad
+a_{u-1}=1,
+$$
+
+one has
+
+$$
+|\mathcal C_{u,z}|=z-1.
+\tag{D9}
+$$
+
+For \(S\subseteq\mathcal C_{u,z}\), put
+
+$$
+L_t^S:=\mathbf1_{\{t\in S\}}.
+$$
+
+Then \(L^S\) is legal. A \(0\to1\) transition at \(p\) occurs only when \(a_{p-1}=1\), exactly the defining condition in (D8).
+
+Moreover, \(W^S:=w(L^S)\) is obtained from \(M\) by independent adjacent swaps
+
+$$
+01\longmapsto10
+$$
+
+on the disjoint pairs
+
+$$
+I_p:=\{m_p-1,m_p\},
+\qquad p\in S.
+\tag{D10}
+$$
+
+The pairs are disjoint: if \(p<q\) are in \(\mathcal C_{u,z}\), then \(m_q-m_p\ge2\). Finally,
+
+$$
+\boxed{
+\rho(W^S)
+=
+\rho(M)
+-
+\sum_{p\in S}
+2^{m_p-1}3^{u-p-1}.
+}
+\tag{D11}
+$$
+
+Every summand in (D11) is a unit modulo \(D\).
+
+Consequently, any adaptive exact-bit or window method which recovers \([\rho(W)]_D\) on this cube—or decides membership for every supplied target label \(\zeta\)—must, in the worst case, inspect at least
+
+$$
+\boxed{z-1}
+\tag{D12}
+$$
+
+distinct physical positions. Indeed, on input \(M\), fewer than \(z-1\) inspected positions leave one of the disjoint pairs \(I_p\) untouched; \(M\) and \(W^{\{p\}}\) then have identical transcripts but different residues.
+
+On the displayed row this gives
+
+$$
+z-1=80{,}448{,}749{,}304.
+\tag{D13}
+$$
+
+For uniformly labeled-target decision, choose
+
+$$
+\zeta=[\rho(M)]_D.
+$$
+
+This physical lower bound is not, by itself, a distinguished-zero lower bound: \(M\) is not zero, and every legal singleton bridge is already excluded on every positive row.  The zero-specific statement is Corollary D1, conditional on the input actually being a zero vertex.
+
+---
+
+# 5. Exact no-go boundaries
+
+## 5.1 Two or more separated edit clusters remain uncontrolled
+
+**Status: \([\mathrm N]\) for this counting architecture.**
+
+If \(\operatorname{Edit}_M(W)\) is covered by \(c\) cyclic intervals of total cardinality \(s\), the same counting proof gives only
+
+$$
+p_W^{\mathrm{cyc}}(\ell)
+\le
+\ell+1+s+c(\ell-1).
+\tag{N1}
+$$
+
+For \(c=2\), \(s\ge2\), and \(\ell=\ell_0=z+24\), the right side is at least
+
+$$
+3\ell_0+1>n.
+$$
+
+It is therefore vacuous. Equivalently, the Hamming-only estimate
+
+$$
+p_W^{\mathrm{cyc}}(\ell)
+\le
+\ell+1+\ell|\operatorname{Edit}_M(W)|
+\tag{N2}
+$$
+
+already becomes vacuous at the smallest possible nonzero equal-weight edit count \(2\).
+
+Thus Theorem C is genuinely a **single-band localization theorem**. A sharper treatment of two or more dispersed bands would need information about their ordered interaction, not merely their total size.
+
+## 5.2 Full multilinear degree is not general computational hardness
+
+**Status: \([\mathrm N]\) as a broader claim.**
+
+Although every nonprincipal endpoint character has full degree on a legal cube, equation (D4) is itself a succinct product of \(m\) unary factors. Hence Theorem D excludes bounded final interaction degree and incomplete coordinate coverage, but does not exclude:
+
+* a linear-size product generator;
+* a bounded-description recurrence with \(m\) parameters;
+* arithmetic circuits whose degree budget is allowed to grow;
+* global algebraic observations outside the cube-coordinate oracle.
+
+This matches the existing warning that failure of bounded-state multiplicity does not exclude succinct growing descriptions. 
+
+## 5.3 No total-array Fourier exclusion
+
+**Status: \([\mathrm O]\).**
+
+The cube theorem gives exact local absolute phase, but it supplies no sign or alignment law for
+
+$$
+\sum_{r=1}^u\sum_{k=1}^{D-1}
+\widehat A_{j,r}(k)\widehat B_{j,r}(k).
+$$
+
+The exact cancellation
+
+$$
+-|\operatorname{CanWord}_{u,z}|
+$$
+
+is therefore not ruled out. Separate magnitudes and translated supports remain inadmissible, exactly as `XRS-R24` proves. 
+
+## 5.4 No global lossy closure or descent
+
+**Status: \([\mathrm O]\).**
+
+The scalar \(\operatorname{edspan}_M\) is properly lossy and closes the small-band family, but a hypothetical zero is forced into the complementary **large-span** region rather than into a contradictory quotient class. No theorem produces:
+
+$$
+\text{large edit span}
+\Longrightarrow
+\text{contradiction or proper positive legal descent}.
+$$
+
+Likewise, cube isolation supplies nonzero legal neighbors, not a second zero or a positive decoded child.
+
+## 5.5 Integral genealogy remains outside the `D4` lower bound
+
+**Status: exact scope boundary.**
+
+Corollary D1 compares a zero legal vertex with a legal nonzero cube neighbor. The neighbor need not carry a positive integral orbit. Therefore the result proves incompleteness only for the declared coordinate-observation class; it does not constrain a method allowed to query full integral genealogy.
+
+This distinction is required by the hard-corner firewall: exact state is reconstructive, whereas removing target or genealogy information can destroy identifiability. 
+
+---
+
+# 6. Conditional transfer theorem
+
+## Conditional Theorem E — Family-level dispersion transfer
+
+**Status: \([\mathrm C]\).**
+
+Let \(\mathscr R\) be any family of positive coprime rows. Suppose that for each row there is a length
+
+$$
+1\le\ell_\star<n/2
+$$
+
+such that
+
+$$
+\boxed{
+D\mid\rho(W)
+\Longrightarrow
+p_W^{\mathrm{cyc}}(\ell_\star)=n
+}
+\tag{E1}
+$$
+
+for every length-\(n\), weight-\(u\) word \(W\).
+
+Then every canonical aligned pair satisfies
+
+$$
+\boxed{
+\operatorname{edspan}_M(W)
+\ge n-2\ell_\star.
+}
+\tag{E2}
+$$
+
+Hence every subfamily admitting an independent upper bound
+
+$$
+\operatorname{edspan}_M(W)\le B<n-2\ell_\star
+\tag{E3}
+$$
+
+is zero-free.
+
+### Proof
+
+Equation (E1) and Theorem B give
+
+$$
+n=p_W^{\mathrm{cyc}}(\ell_\star)
+\le
+\operatorname{edspan}_M(W)+2\ell_\star.
+$$
+
+This is (E2), and (E3) contradicts it. ∎
+
+### Minimal unresolved premise
+
+For an infinite-family extension, the only new affine-girth premise is (E1): a family-uniform version of the displayed-row maximal-factor-complexity theorem. No endpoint-state reconstruction or cut recorrelation is needed.
+
+Even if (E1) were proved, it would close localized subfamilies only. The globally dispersed remainder would remain.
+
+---
+
+# 7. Reconciled surviving debts
+
+The Direction 14.1 debt list remains authoritative.  After the present round, the non-superseded boundary is:
+
+| Gate                                    | Reconciled debt                                                                                                                                                                                                                            |
+| --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **`D1` absolute canonical correlation** | Prove separation or rule out the full Fourier cancellation on the **globally dispersed** aligned population. Theorem C removes only localized seam repairs.                                                                                |
+| **`D3` affine positive girth**          | Extend maximal-factor rigidity to an infinite row family, or classify/exclude affine-identity words whose mechanical edits span at least \(n-2(z+24)\). This dispersed population is now the exact surviving D3 edge on the displayed row. |
+| **`D2` proper lossy closure**           | Find a quotient into which every hypothetical zero is forced and from which contradiction or positive legal descent follows. `edspan` is proper but sends zeros into its large, unresolved region.                                         |
+| **`D4` method class**                   | Extend the cube-coordinate theorem to a class allowing target-sensitive global algebraic observations or integral genealogy, with all aggregate resources and compositions charged.                                                        |
+| **`D5` support/height conditioning**    | Establish a theorem connecting \(\sigma(L)\), height, plateaux, or state genealogy to the number and arrangement of physical edit bands. Existing support floors do not imply localization.                                                |
+| **`D6` positive realization**           | Unchanged: produce a coordinate-correct positive \(0/1\) legal deletion and decoded child before applying the RWZ rank/contact terminal system.                                                                                            |
+| **`D7` signed/noncoprime transfer**     | Unchanged and separate.                                                                                                                                                                                                                    |
+| **`D8` compute gate**                   | No active predicate yet addresses the dispersed remainder with an independent closure implication.                                                                                                                                         |
+
+Scalar recutting, exact seam-state compression, zero-target complexity on known zero-free rows, and separate phase-blind summaries remain closed rather than surviving debts. The post-13.4 register states this exact boundary. 
+
+---
+
+## 8. Computation disposition
+
+**No computation is warranted from this round.**
+
+Both new objects are analytically resolved on their stated domains:
+
+$$
+\operatorname{edspan}_M
+\quad\text{and}\quad
+\text{canonical-cube coordinate coverage}.
+$$
+
+A census of either quantity on known zero-free rows would not test the missing implication. In particular:
+
+* large edit span is a necessary condition, not a candidate contradiction;
+* cube phase degree and coordinate coverage are exact for every legal cube;
+* measuring them at higher rows cannot convert them into full-array cancellation control or descent.
+
+A future computation should open only after an independent theorem proposes an exact predicate on the **dispersed aligned population** whose failure either falsifies that theorem or closes a named row family.

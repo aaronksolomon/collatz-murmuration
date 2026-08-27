@@ -1,8 +1,8 @@
 # Root-Word Zero-Exclusion Results
 
-Date opened: 2026-08-19
+Date opened: 2026-08-19; updated 2026-08-26
 
-Status: active source-results file; `RWZ-R1`--`RWZ-R30` verified at their
+Status: active source-results file; `RWZ-R1`--`RWZ-R33` verified at their
 displayed scopes. On the displayed row, every supplied nonempty proper
 full-$D$ neutral upper-filter deletion between decoded positive zero ideals
 has at least $23$ irredundant generators. High-rank containment, the endpoint
@@ -5872,6 +5872,515 @@ contact-state system and, along the stated growing families, into a
 scale-growing-rank system. It does not prove incompatibility of the weighted
 slack in (RWZ-R30f.4) with the terminal equation.
 
+## RWZ-R31. Mechanical Edit-Span Dispersion
+
+**Status: Proved for every positive coprime row through the localized-factor
+bound; the absolute dispersion and bridge-family exclusions are proved on the
+displayed row. The family transfer is proved conditional on its stated
+maximal-factor premise. No full-row exclusion is claimed.**
+
+Put
+
+```math
+m_t:=\left\lfloor\frac{tn}{u}\right\rfloor
+\qquad(0\le t<u),
+```
+
+and let $w_{\mathrm{mech}}:=w(0)$ be the mechanical word whose one-positions
+are $m_0,\ldots,m_{u-1}$. For $W\in\{0,1\}^n$, define
+
+```math
+\operatorname{Edit}_{\mathrm{mech}}(W)
+:=
+\{i\in\mathbb Z/n\mathbb Z:
+W_i\ne(w_{\mathrm{mech}})_i\},
+```
+
+```math
+\operatorname{EditSpan}_{\mathrm{mech}}(W)
+:=
+\min\left\{
+|J|:
+J\subseteq\mathbb Z/n\mathbb Z\text{ is a cyclic interval},
+\operatorname{Edit}_{\mathrm{mech}}(W)\subseteq J
+\right\},
+\qquad
+\operatorname{EditSpan}_{\mathrm{mech}}(w_{\mathrm{mech}}):=0.
+\tag{RWZ-R31.1}
+```
+
+### RWZ-R31a. Exact Mechanical Cyclic Factor Complexity
+
+**Bound Result.** For every $1\le\ell<n$,
+
+```math
+\boxed{
+p_{w_{\mathrm{mech}}}^{\mathrm{cyc}}(\ell)=\ell+1.}
+\tag{RWZ-R31.2}
+```
+
+**Proof.** The number of mechanical one-positions in $[0,i)$ is
+$\lceil iu/n\rceil$, so
+
+```math
+(w_{\mathrm{mech}})_i
+=
+\left\lceil\frac{(i+1)u}{n}\right\rceil
+-
+\left\lceil\frac{iu}{n}\right\rceil.
+```
+
+For a cyclic factor starting at $s$, set
+$C_s(h):=\sum_{q=0}^{h-1}(w_{\mathrm{mech}})_{s+q}$ and
+$k_s:=[su-1]_n$. Then
+
+```math
+C_s(h)=\left\lfloor\frac{k_s+hu}{n}\right\rfloor
+\qquad(0\le h\le\ell).
+```
+
+The $k_s$ run through every residue modulo $n$. For $1\le h\le\ell<n$,
+write $hu=q_hn+r_h$ with $1\le r_h<n$. As a function of
+$k\in\{0,\ldots,n-1\}$,
+
+```math
+\left\lfloor\frac{k+hu}{n}\right\rfloor
+=q_h+\mathbf1_{\{k\ge n-r_h\}}.
+```
+
+Coprimality makes the $\ell$ thresholds $n-r_h$ distinct. They divide the
+$n$ values of $k$ into exactly $\ell+1$ nonempty classes, and successive
+differences of $(C_s(h))_{h=0}^{\ell}$ recover the complete factor. Hence
+exactly $\ell+1$ factors occur. $\square$
+
+### RWZ-R31b. Localized-Edit Factor Bound
+
+**Bound Result.** Let
+$s:=\operatorname{EditSpan}_{\mathrm{mech}}(W)$ and $1\le\ell<n$.
+Then
+
+```math
+\boxed{
+\begin{aligned}
+s=0
+&\Longrightarrow
+p_W^{\mathrm{cyc}}(\ell)=\ell+1,\\
+s\ge1,\quad s+\ell-1\le n
+&\Longrightarrow
+p_W^{\mathrm{cyc}}(\ell)\le s+2\ell.
+\end{aligned}}
+\tag{RWZ-R31.3}
+```
+
+In particular, in the second branch,
+$s+2\ell<n$ implies $p_W^{\mathrm{cyc}}(\ell)<n$.
+
+**Proof.** The first branch is (RWZ-R31.2). In the second, choose a cyclic
+interval $J$ of size $s$ containing every edit. An $\ell$-window can differ
+from the mechanical window at the same start only when it meets $J$. Those
+starts lie in $J-\{0,\ldots,\ell-1\}$, a cyclic interval of size at most
+$s+\ell-1$. Every other factor is among the $\ell+1$ mechanical factors.
+Adding the two bounds proves (RWZ-R31.3). $\square$
+
+### RWZ-R31c. Displayed-Row Absolute Dispersion
+
+**Bound Result.** On the displayed row, put
+
+```math
+\begin{gathered}
+(n,u,z)
+=(217{,}976{,}794{,}617,
+137{,}528{,}045{,}312,
+80{,}448{,}749{,}305),\\
+\ell_0:=z+24=80{,}448{,}749{,}329,
+\qquad
+s_{\mathrm{abs}}
+:=n-2\ell_0
+=u-z-48
+=57{,}079{,}295{,}959.
+\end{gathered}
+\tag{RWZ-R31.4}
+```
+
+Then every length-$n$, weight-$u$ affine-identity word satisfies
+
+```math
+\boxed{
+\begin{gathered}
+W\in\{0,1\}^n,
+\qquad |W|_1=u,
+\qquad T_W=\operatorname{id}\pmod D
+\\[1mm]
+\Longrightarrow
+\qquad
+\operatorname{EditSpan}_{\mathrm{mech}}(W)
+\ge s_{\mathrm{abs}}
+=57{,}079{,}295{,}959.
+\end{gathered}}
+\tag{RWZ-R31.5}
+```
+
+**Proof.** `RWZ-R20.4` gives
+$p_W^{\mathrm{cyc}}(\ell_0)=n$. If the edit span is zero, (RWZ-R31.2)
+instead gives $p_W^{\mathrm{cyc}}(\ell_0)=\ell_0+1<n$. If
+$1\le s<s_{\mathrm{abs}}$, then $s+\ell_0-1<n$ and (RWZ-R31.3) gives
+
+```math
+p_W^{\mathrm{cyc}}(\ell_0)
+\le s+2\ell_0<n.
+```
+
+Both cases contradict `RWZ-R20.4`; hence (RWZ-R31.5) follows. $\square$
+
+### RWZ-R31d. Proper-Loss Bridge-Band Exclusion
+
+For a nonzero legal bridge $L$, define
+
+```math
+\operatorname{DispBand}_{\mathrm{mech}}(L)
+:=
+\max_{L_t>0}m_t
+-
+\min_{L_t>0}(m_t-L_t)
++1.
+\tag{RWZ-R31.6}
+```
+
+**Bound Result.** Every legal bridge has one-positions
+
+```math
+\boxed{
+p_t
+=t+\sum_{q<t}(a_q+L_q-L_{q+1})
+=m_t-L_t,}
+\tag{RWZ-R31.7}
+```
+
+and therefore
+
+```math
+\boxed{
+\operatorname{EditSpan}_{\mathrm{mech}}(w(L))
+\le\operatorname{DispBand}_{\mathrm{mech}}(L).}
+\tag{RWZ-R31.8}
+```
+
+On the displayed row,
+
+```math
+\boxed{
+\begin{gathered}
+L\in\mathcal L_{u,z}\setminus\{0\},
+\qquad D\mid\rho(w(L))
+\\[1mm]
+\Longrightarrow
+\qquad
+\operatorname{DispBand}_{\mathrm{mech}}(L)
+\ge57{,}079{,}295{,}959.
+\end{gathered}}
+\tag{RWZ-R31.9}
+```
+
+The statistic is genuinely noninjective on this row. For every
+$p\in\{1,\ldots,u-1\}$ with $a_{p-1}=1$, the singleton bridge $e_p$ is
+legal and
+
+```math
+\boxed{
+\operatorname{DispBand}_{\mathrm{mech}}(e_p)=2.}
+\tag{RWZ-R31.10}
+```
+
+There are $z-1>1$ such singleton bridges.
+
+**Proof.** Since $L_0=0$, telescoping the gap definition proves
+(RWZ-R31.7). Every changed bit belongs to the ordinary physical interval
+from the least displaced position $m_t-L_t$ to the greatest replaced
+mechanical position $m_t$, proving (RWZ-R31.8). On the fixed length/weight
+signature, $D\mid\rho(w(L))$ makes $T_{w(L)}$ an affine identity; combine
+(RWZ-R31.5) and (RWZ-R31.8) to obtain (RWZ-R31.9). If $L=e_p$ and
+$a_{p-1}=1$, legality is immediate and the only moved mechanical one shifts
+from $m_p$ to $m_p-1$, proving (RWZ-R31.10). Finally,
+$\sum_{t=0}^{u-1}a_t=z$ and $a_{u-1}=1$, so $z-1$ indices occur. $\square$
+
+### RWZ-R31e. Conditional Family Transfer
+
+**Status: Proved conditional.** Let $\mathscr R$ be a family of positive
+coprime rows. Suppose every row admits $1\le\ell_\star<n/2$ such that every
+length-$n$, weight-$u$ word obeys
+
+```math
+D\mid\rho(W)
+\Longrightarrow
+p_W^{\mathrm{cyc}}(\ell_\star)=n.
+\tag{RWZ-R31.11}
+```
+
+**Bound Result.** Then
+
+```math
+\boxed{
+D\mid\rho(W)
+\Longrightarrow
+\operatorname{EditSpan}_{\mathrm{mech}}(W)
+\ge n-2\ell_\star.}
+\tag{RWZ-R31.12}
+```
+
+Consequently, every subfamily with an independently proved upper bound
+$\operatorname{EditSpan}_{\mathrm{mech}}(W)<n-2\ell_\star$ is zero-free.
+
+**Proof.** Apply the two cases of (RWZ-R31.3) exactly as in the proof of
+(RWZ-R31.5), replacing $\ell_0$ by $\ell_\star$. $\square$
+
+**Discussion.** This is a single-band localization theorem. If the edit set
+is covered by $c$ cyclic intervals of total size $s$, the same union bound
+gives only
+
+```math
+p_W^{\mathrm{cyc}}(\ell)
+\le\ell+1+s+c(\ell-1).
+```
+
+For $c=2$, $s\ge2$, and $\ell=\ell_0$, the right side already exceeds $n$.
+Neither (RWZ-R31.5) nor (RWZ-R31.9) controls the globally dispersed
+population or excludes the displayed row.
+
+## RWZ-R32. Mechanical Absolute-Phase Path Classification
+
+**Status: Proved on every positive coprime row. The theorem classifies the
+mechanical factor fibers in rooted physical phase; it does not classify the
+factors of an arbitrary edited word.**
+
+For $1\le\ell<n$, put
+
+```math
+\operatorname{Shift}_{\mathrm{mech}}(n,u)
+:=[u^{-1}]_n\in\{1,\ldots,n-1\},
+\tag{RWZ-R32.1}
+```
+
+```math
+\mathcal B_\ell^{\mathrm{mech}}
+:=\{n-\ell,n-\ell+1,\ldots,n-1,0\}
+\subseteq\mathbb Z/n\mathbb Z,
+\qquad
+|\mathcal B_\ell^{\mathrm{mech}}|=\ell+1.
+\tag{RWZ-R32.2}
+```
+
+Let $\mathcal G_\ell^{\mathrm{mech}}$ be the undirected graph on
+$\mathbb Z/n\mathbb Z$ having the edge
+
+```math
+\left\{s,
+s+\operatorname{Shift}_{\mathrm{mech}}(n,u)\right\}
+```
+
+exactly when $s\notin\mathcal B_\ell^{\mathrm{mech}}$.
+
+### RWZ-R32a. Boundary-Swap Law
+
+Put $d:=\operatorname{Shift}_{\mathrm{mech}}(n,u)$. Then
+
+```math
+\boxed{
+(w_{\mathrm{mech}})_{i+d}
+=(w_{\mathrm{mech}})_i
+\iff
+i\notin\{0,n-1\},}
+\tag{RWZ-R32.3}
+```
+
+while
+
+```math
+(w_{\mathrm{mech}})_0=1,
+\quad
+(w_{\mathrm{mech}})_d=0,
+\quad
+(w_{\mathrm{mech}})_{n-1}=0,
+\quad
+(w_{\mathrm{mech}})_{n-1+d}=1.
+\tag{RWZ-R32.4}
+```
+
+Consequently, for every $s\in\mathbb Z/n\mathbb Z$,
+
+```math
+\boxed{
+\operatorname{Cyc}_\ell(w_{\mathrm{mech}};s)
+=
+\operatorname{Cyc}_\ell
+\left(w_{\mathrm{mech}};
+s+\operatorname{Shift}_{\mathrm{mech}}(n,u)\right)
+\iff
+s\notin\mathcal B_\ell^{\mathrm{mech}}.}
+\tag{RWZ-R32.5}
+```
+
+### RWZ-R32b. Exact Factor Fibers
+
+**Bound Result.**
+
+The graph $\mathcal G_\ell^{\mathrm{mech}}$ has exactly $\ell+1$ path
+components, and
+
+```math
+\boxed{
+\operatorname{Cyc}_\ell(w_{\mathrm{mech}};s)
+=\operatorname{Cyc}_\ell(w_{\mathrm{mech}};t)
+\iff
+s,t\text{ belong to the same component of }
+\mathcal G_\ell^{\mathrm{mech}}.}
+\tag{RWZ-R32.6}
+```
+
+**Proof.** For $r_i:=[iu]_n$, the ceiling formula in `RWZ-R31a` gives
+
+```math
+(w_{\mathrm{mech}})_i=1
+\iff
+r_i=0\ \text{or}\ r_i>z.
+```
+
+Since $du\equiv1\pmod n$, $r_{i+d}=[r_i+1]_n$. The displayed indicator
+changes only at $r_i=0$ and $r_i=z$, which coprimality identifies with
+$i=0$ and $i=n-1$. This proves (RWZ-R32.3)--(RWZ-R32.4). Comparing the two
+length-$\ell$ factors coordinatewise now shows that they differ exactly when
+the first window meets $\{0,n-1\}$; its possible starts are precisely
+$\mathcal B_\ell^{\mathrm{mech}}$, proving (RWZ-R32.5).
+
+The full $d$-edge graph is one $n$-cycle. Deleting the $\ell+1$ edges with
+origins in $\mathcal B_\ell^{\mathrm{mech}}$ leaves $\ell+1$ paths, and
+(RWZ-R32.5) makes the factor map constant on each path. `RWZ-R31.2` gives
+exactly $\ell+1$ factor values, so distinct paths carry distinct values.
+This proves (RWZ-R32.6). $\square$
+
+### RWZ-R32c. Cardinal Sharpness Boundary
+
+**Status: Proved negative for phase-blind factor-cardinality strengthening.**
+
+**Bound Result.** Every component of
+$\mathcal G_\ell^{\mathrm{mech}}$ contains exactly one vertex of
+$\mathcal B_\ell^{\mathrm{mech}}$. Hence
+
+```math
+\boxed{
+\mathcal B_\ell^{\mathrm{mech}}
+\text{ is a contiguous transversal of all }\ell+1
+\text{ mechanical factor fibers}.}
+\tag{RWZ-R32.7}
+```
+
+In particular, the bound $|\operatorname{Clean}_\ell(W)|\le\ell+1$ is
+sharp at the abstract start-set level, and a clean interval of length
+$\ell+1$ need not create a mechanical factor collision.
+
+**Proof.** In the full inverse-shift cycle, a component created by deleting
+the outgoing edges at $\mathcal B_\ell^{\mathrm{mech}}$ ends at exactly one
+deleted-edge origin. Thus each component contains exactly one member of that
+set, proving (RWZ-R32.7). $\square$
+
+**Discussion.** The deleted-edge interval is anchored at the canonical
+physical root. Translating an edit pattern generally changes the graph
+components it shadows; (RWZ-R32.6) is therefore an absolute-phase theorem,
+not a support-size or translation-invariant statistic. `RWZ-R32c` also shows
+that factor-cardinality counting alone cannot strengthen the pathwise theorem;
+absolute placement or an additional legal or genealogical restriction is
+essential. It does not assert that every abstract partial transversal is
+realized by a legal bridge.
+
+## RWZ-R33. Displayed-Row Mechanical Path Spectrum
+
+**Status: Proved by exact Euclidean arithmetic on the displayed
+first-surviving strict upper-record row.**
+
+On that row, retain $\ell_0$ from (RWZ-R31.4) and put
+
+```math
+d:=\operatorname{Shift}_{\mathrm{mech}}(n,u)
+=114{,}208{,}327{,}604,
+\qquad
+L_0:=\ell_0+1=80{,}448{,}749{,}330.
+\tag{RWZ-R33.1}
+```
+
+The inverse is certified by
+
+```math
+137{,}528{,}045{,}312d
+-217{,}976{,}794{,}617\cdot72{,}057{,}431{,}991
+=1.
+\tag{RWZ-R33.2}
+```
+
+**Bound Result.** The components of
+$\mathcal G_{\ell_0}^{\mathrm{mech}}$ have only the following sizes and
+counts:
+
+```math
+\boxed{
+\begin{array}{c|r}
+\text{component size}&\text{number of components}\\ \hline
+2&70{,}008{,}888{,}739\\
+7& 7{,}999{,}864{,}090\\
+9& 2{,}439{,}996{,}501.
+\end{array}}
+\tag{RWZ-R33.3}
+```
+
+Thus any subset of physical starts meeting all but at most one vertex of
+every component has respective minimum occupancies $1$, $6$, and $8$ and
+total cardinality at least
+
+```math
+\boxed{
+70{,}008{,}888{,}739
++6\cdot7{,}999{,}864{,}090
++8\cdot2{,}439{,}996{,}501
+=u-25
+=137{,}528{,}045{,}287.}
+\tag{RWZ-R33.4}
+```
+
+**Proof.** Translate $\mathcal B_{\ell_0}^{\mathrm{mech}}$ to
+$B=\{0,\ldots,L_0-1\}$ and let $\tau(x)$ be its first return time under
+addition by $d$. Put
+
+```math
+q:=2d-n=10{,}439{,}860{,}591,
+\qquad
+A:=n-d-3q=72{,}448{,}885{,}240.
+\tag{RWZ-R33.5}
+```
+
+Direct reduction of $x+rd$ modulo $n$ gives
+
+```math
+\tau(x)=
+\begin{cases}
+2,&0\le x<L_0-q,\\
+9,&L_0-q\le x<A,\\
+7,&A\le x<L_0.
+\end{cases}
+\tag{RWZ-R33.6}
+```
+
+Indeed $2d=n+q$; on the last $q$ points, steps $3$ through $6$ remain
+outside $B$, step $7$ returns exactly for $x\ge A$, step $8$ remains
+outside for the residual interval, and step $9$ returns there. The three
+interval cardinalities give (RWZ-R33.3). Writing those counts as
+$c_2,c_7,c_9$, they satisfy
+
+```math
+c_2+c_7+c_9=L_0,
+\qquad
+2c_2+7c_7+9c_9=n,
+```
+
+and the minimum occupancies give (RWZ-R33.4). $\square$
+
 ## Open Boundary
 
 These results do not exclude the displayed row's endpoint zero fiber or
@@ -5921,6 +6430,13 @@ order from cumulative span slopes, while the state realization and cap-run
 amplification exclude ranks through $22$. Their absolute sizes and correlated
 weighted slack remain uncontrolled at the surviving high ranks.
 
+`RWZ-R31` excludes affine-identity words whose edits from the mechanical word
+fit inside one physical band shorter than $57{,}079{,}295{,}959$ on the
+displayed row. `RWZ-R32`--`RWZ-R33` now identify the exact rooted mechanical
+factor fibers and their displayed-row $2$--$7$--$9$ path spectrum. The
+resulting pathwise cover controls arbitrarily many separated edit bands, but
+no theorem forces every cycle-facing legal bridge to violate that cover.
+
 No IA or EIS direction is selected here. Strategy reconciliation is deferred
 to the separately requested post-integration pass.
 
@@ -5936,6 +6452,12 @@ to the separately requested post-integration pass.
   [RWZ-results-audit-02.md](./RWZ-results-audit-02.md).
 - Mechanical rank-amplification return audit:
   [RWZ-rank-return-audit.md](./RWZ-rank-return-audit.md).
+- IA 14.1 absolute-phase return and audit:
+  [IA14.1-return-20260826.txt](../snapshots/IA14.1-return-20260826.txt) and
+  [IA14.1-return-audit.md](../IA14.1-return-audit.md).
+- IA 14.1 phase-graph return and audit:
+  [IA14.1-phase-graph-20260826.txt](../snapshots/IA14.1-phase-graph-20260826.txt)
+  and [IA14.1-phase-graph-audit.md](../IA14.1-phase-graph-audit.md).
 - Formal derivation:
   [root-word-zero-exclusion-proof.md](./root-word-zero-exclusion-proof.md).
 - Chronology and unpromoted proposals:

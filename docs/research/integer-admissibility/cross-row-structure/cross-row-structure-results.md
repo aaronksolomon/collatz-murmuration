@@ -1,9 +1,10 @@
 # Cross-Row Structure Results
 
-Date: 2026-08-24
+Date: 2026-08-26
 
-Status: active standalone arithmetic, legal-core transport, and coupled Farey
-defect results layer; no positive-cycle exclusion claimed
+Status: active standalone arithmetic, legal-core transport, coupled Farey
+defect, target-cut, and target-phase results layer; no positive-cycle
+exclusion claimed
 
 This file follows the
 [`Research Results File Standard`](../../results-file-standard.md), including
@@ -1906,7 +1907,7 @@ requires an exact identification with such temporal blocks.**
 On the row (XRS-C.1), let
 
 ```math
-a_j:=left\lfloor\frac{(j+1)z}{u}\right\rfloor
+a_j:=\left\lfloor\frac{(j+1)z}{u}\right\rfloor
 -\left\lfloor\frac{jz}{u}\right\rfloor
 \qquad(0\le j<u)
 \tag{XRS-R19.1}
@@ -2276,6 +2277,1093 @@ states and is not an independent obstruction. The theorem does not bound the
 backward trace, compress multiple seams, or identify a general Farey seam
 with a temporal cut.
 
+## XRS-R21. Unbounded Two-Phase Backward-Trace Multiplicity
+
+**Status: Proved for every two-phase temporal suffix channel in the domain of
+`XRS-R19`; the displayed row is an embedded positive coprime witness. No
+zero-fiber activation or multiseam compatibility is claimed.**
+
+Let $B=[s,s+2)$ have lower-mechanical increments
+$a_s,a_{s+1}\in\{0,1\}$ and endpoint heights $(h,0)$. Put
+
+```math
+Q:=\left\lfloor\frac{h+a_s}{6}\right\rfloor,
+\qquad
+N:=2+a_s+a_{s+1}+h.
+\tag{XRS-R21.1}
+```
+
+For $0\le q\le Q$, the interior height $L_{s+1}=6q$ gives the legal gaps
+
+```math
+g_s=a_s+h-6q,
+\qquad
+g_{s+1}=a_{s+1}+6q,
+\tag{XRS-R21.2}
+```
+
+and hence the fixed-length, weight-two word and numerator
+
+```math
+V_q=1\,0^{g_s}\,1\,0^{g_{s+1}},
+\qquad
+\rho(V_q)=3+2^{1+a_s+h-6q}.
+\tag{XRS-R21.3}
+```
+
+Because $2^6\equiv1\pmod 9$,
+
+```math
+\boxed{
+\rho(V_q)\equiv3+2^{1+a_s+h}\pmod9
+\qquad(0\le q\le Q),}
+\tag{XRS-R21.4}
+```
+
+while the integers $\rho(V_q)$ are pairwise distinct.
+
+**Bound Result.** For every integer target $x$ satisfying
+
+```math
+x2^N\equiv3+2^{1+a_s+h}\pmod9,
+\tag{XRS-R21.5}
+```
+
+one has
+
+```math
+\boxed{
+\left|\operatorname{BackTrace}_h(x)\right|
+\ge Q+1
+=\left\lfloor\frac{h+a_s}{6}\right\rfloor+1.}
+\tag{XRS-R21.6}
+```
+
+Thus no constant independent of the seam height can bound all exact backward
+traces, and singleton behavior already fails when $h+a_s\ge6$.
+
+**Proof.** Every height and gap in (XRS-R21.2) is nonnegative, and the sum of
+the two gaps is $a_s+a_{s+1}+h$, proving legality and the common length $N$.
+The affine numerator formula gives (XRS-R21.3); the exponents are positive
+and distinct. Since the right block has weight two, its determinant is
+$D_B=2^N-9$. Equations (XRS-R21.4)--(XRS-R21.5) therefore give
+
+```math
+9\mid \rho(V_q)-xD_B
+\qquad(0\le q\le Q).
+```
+
+Each $V_q$ contributes
+$-(\rho(V_q)-xD_B)/9$ to $\operatorname{BackTrace}_h(x)$, and these
+contributions are pairwise distinct. This proves (XRS-R21.6). $\square$
+
+**Embedded unbounded family.** For every $H\ge0$, the row
+
+```math
+(n,u,z)=(2H+5,H+3,H+2)
+\tag{XRS-R21.7}
+```
+
+is positive and coprime, has $D>1$, and has $a_j=1$ for every $j\ge1$.
+At $s=u-2=H+1$, the preceding increments sum to $H$; taking no prefix gaps
+therefore makes $h=H$ attainable. Concatenating the prefix with every suffix
+in (XRS-R21.3) embeds the full family in legal bridges. Hence the lower bound
+in (XRS-R21.6) is unbounded even on globally attainable seams.
+
+The smallest member of this family with multiplicity at least two is
+$(n,u,z)=(15,8,7)$, where $h=5$, $a_6=a_7=1$, and the two legal suffixes
+
+```math
+V_0=1\,0^6\,1\,0,
+\qquad
+V_1=1\,1\,0^7
+```
+
+have $N=9$, numerators $131$ and $5$, and common block determinant
+$D_B=503$. At $x=4$,
+
+```math
+-\frac{131-4(503)}9=209,
+\qquad
+-\frac{5-4(503)}9=223,
+```
+
+so
+
+```math
+\boxed{\{209,223\}\subseteq\operatorname{BackTrace}_5(4).}
+\tag{XRS-R21.8}
+```
+
+**Discussion.** This theorem analytically supersedes any conjecture of
+universal singleton or uniformly bounded backward traces. It does not show
+that the congruence class (XRS-R21.5) is reached by a hypothetical integral
+cycle at the seam, or that aliases can satisfy the simultaneous cyclic
+constraints at several seams.
+
+## XRS-R22. Canonical Physical-Cut Product Factorization
+
+**Status: Proved for every positive coprime row in the common legal-core
+context and every physical cut $1\le j<n$. No endpoint-zero exclusion is
+claimed.**
+
+Put
+
+```math
+m_t:=\left\lfloor\frac{tn}{u}\right\rfloor
+=t+\left\lfloor\frac{tz}{u}\right\rfloor
+\qquad(0\le t<u).
+\tag{XRS-R22.1}
+```
+
+A canonical legal word $W$ has one-positions
+$0=p_0<\cdots<p_{u-1}<n$ satisfying $p_t\le m_t$. For a cut $j$ and a
+prefix weight $r$, define
+
+```math
+\begin{aligned}
+\mathcal P_{j,r}^{\mathrm{can}}
+&:=\left\{
+P\in\{0,1\}^j:
+|P|_1=r,\ P\text{ has one-positions }
+0=p_0<\cdots<p_{r-1},\ p_t\le m_t
+\right\},\\
+\mathcal S_{j,r}^{\mathrm{can}}
+&:=\left\{
+V\in\{0,1\}^{n-j}:
+|V|_1=u-r,\ V\text{ has relative one-positions }
+q_0<\cdots<q_{u-r-1},\
+j+q_s\le m_{r+s}
+\right\}.
+\end{aligned}
+\tag{XRS-R22.2}
+```
+
+An empty one-position list makes the corresponding inequalities vacuous;
+$\mathcal P_{j,0}^{\mathrm{can}}:=\varnothing$. Then the canonical legal
+word set factors exactly as
+
+```math
+\boxed{
+\operatorname{CanWord}_{u,z}
+=
+\bigsqcup_{r=1}^{u}
+\mathcal P_{j,r}^{\mathrm{can}}
+\mathcal S_{j,r}^{\mathrm{can}}.}
+\tag{XRS-R22.3}
+```
+
+Here juxtaposition of word sets denotes all concatenations $PV$.
+
+Thus, at fixed $j$, the canonical cut type
+
+```math
+\boxed{\tau_j(P):=|P|_1}
+\tag{XRS-R22.4}
+```
+
+is lossless for legal continuation. Within one nonempty type, every prefix
+has the same continuation row, namely the indicator of
+$\mathcal S_{j,r}^{\mathrm{can}}$.
+
+For $P\in\mathcal P_{j,r}^{\mathrm{can}}$ and
+$V\in\mathcal S_{j,r}^{\mathrm{can}}$, define
+
+```math
+\alpha_{j,r}(P):=[3^{u-r}\rho(P)]_D,
+\qquad
+\beta_j(V):=[2^j\rho(V)]_D.
+\tag{XRS-R22.5}
+```
+
+The prefix anchor has the non-enumerative local recurrence
+
+```math
+\boxed{
+\begin{aligned}
+\alpha_{j+1,r}(P0)
+&=\alpha_{j,r}(P),\\
+\alpha_{j+1,r+1}(P1)
+&=[\alpha_{j,r}(P)+2^j3^{u-r-1}]_D.
+\end{aligned}}
+\tag{XRS-R22.6}
+```
+
+Let
+
+```math
+\begin{aligned}
+A_{j,r}(a)
+&:=\#\{P\in\mathcal P_{j,r}^{\mathrm{can}}:
+\alpha_{j,r}(P)=a\},\\
+B_{j,r}(b)
+&:=\#\{V\in\mathcal S_{j,r}^{\mathrm{can}}:
+\beta_j(V)=b\},\\
+N_{\mathrm{can},D}(\zeta)
+&:=\#\{W\in\operatorname{CanWord}_{u,z}:
+[\rho(W)]_D=\zeta\}.
+\end{aligned}
+\tag{XRS-R22.7}
+```
+
+**Bound Result.** The distinguished endpoint count has the exact cut
+convolution
+
+```math
+\boxed{
+N_{\mathrm{can},D}(\zeta)
+=
+\sum_{r=1}^{u}
+\sum_{a=0}^{D-1}
+A_{j,r}(a)B_{j,r}([\zeta-a]_D).}
+\tag{XRS-R22.8}
+```
+
+In particular,
+
+```math
+\boxed{
+\operatorname{Hit}_{u,z}(D)
+=N_{\mathrm{can},D}(0),
+\qquad
+N_{\rho,D}^{\mathrm{root}}(0)
+=nN_{\mathrm{can},D}(0).}
+\tag{XRS-R22.9}
+```
+
+For the canonical IA-14 complexity objects, put
+
+```math
+\mathcal A_{j,r}:=\{a:A_{j,r}(a)>0\},
+\qquad
+\mathcal B_{j,r}:=\{b:B_{j,r}(b)>0\}.
+\tag{XRS-R22.10}
+```
+
+Over nonempty types one has
+
+```math
+\boxed{
+\operatorname{LangComp}(n,u)=0,
+\qquad
+\operatorname{AnchorAmb}(n,u)
+=\operatorname{JointComp}(n,u)
+=\max_{j,r}\log_2|\mathcal A_{j,r}|.}
+\tag{XRS-R22.11}
+```
+
+For a target representative $\zeta$, the number of distinct target-relation
+rows at $(j,r)$ is exactly
+
+```math
+\boxed{
+|\mathcal A_{j,r}\cap(\zeta-\mathcal B_{j,r})|
++
+\mathbf1_{\{\mathcal A_{j,r}\not\subseteq
+\zeta-\mathcal B_{j,r}\}},}
+\tag{XRS-R22.12}
+```
+
+where
+$\zeta-\mathcal B_{j,r}:=\{[\zeta-b]_D:b\in\mathcal B_{j,r}\}$.
+
+**Proof.** `IA-R2.10` and `IA-R2.18` identify a canonical legal word by its
+one-positions and give
+
+```math
+p_t=t+\sum_{i<t}g_i
+\le t+\left\lfloor\frac{tz}{u}\right\rfloor
+=m_t.
+```
+
+Conversely, these inequalities reconstruct a nonnegative maximum-rooted gap
+word. If $W=PV$ and $|P|_1=r$, the one-positions before the cut are those of
+$P$, while every later position is $j+q_s$ with global one-index $r+s$.
+The two independent families of inequalities in (XRS-R22.2) are therefore
+necessary and sufficient for $PV$ to be canonical legal. This proves the
+Cartesian factorization (XRS-R22.3), including the continuation statement.
+
+The affine concatenation identity gives
+
+```math
+[\rho(PV)]_D
+=[\alpha_{j,r}(P)+\beta_j(V)]_D.
+\tag{XRS-R22.13}
+```
+
+Appending zero leaves $\rho(P)$ unchanged, while appending one replaces it
+by $3\rho(P)+2^j$; multiplication by the appropriate remaining power of
+three proves (XRS-R22.6). Counting (XRS-R22.13) over the disjoint products
+proves (XRS-R22.8), and `RWZ-R24` gives (XRS-R22.9).
+
+Within a type the legal-incidence row is constant, so the translation-
+reduced language complexity is zero and the joint classes are exactly the
+anchor classes. At fixed $\zeta$, the target row attached to anchor $a$ is
+$\beta_j^{-1}([\zeta-a]_D)$. Distinct nonempty fibers are disjoint, while
+all missing fibers give the same empty row. This proves
+(XRS-R22.11)--(XRS-R22.12). $\square$
+
+## XRS-R23. Exact Target-State Reconstruction Firewall
+
+**Status: Proved for arbitrary binary blocks and integer endpoint states.
+The cyclic statement applies to positive integral full-$D$ zeros in the
+positive coprime common context. No nonexistence claim is made.**
+
+Let $B$ have length $m$, weight $k$, and affine endpoint states
+$T_B(y)=y'$. Then
+
+```math
+\boxed{\rho(B)=2^my'-3^ky.}
+\tag{XRS-R23.1}
+```
+
+**Bound Result.** For fixed $(m,k,y,y')$, at most one binary block $B$
+satisfies $T_B(y)=y'$.
+
+For a full word $W$, integer target $x$, prefix $P_j$, prefix weight $r_j$,
+and displacement $d_j:=T_{P_j}(x)-x$, one has
+
+```math
+\boxed{
+\rho(P_j)
+=2^j(x+d_j)-3^{r_j}x
+=2^jd_j+x(2^j-3^{r_j}).}
+\tag{XRS-R23.2}
+```
+
+Consequently, on fixed $(x,j,r_j)$ the displacement $d_j$ determines the
+entire prefix $P_j$. More generally, exact endpoint states and the
+length/weight signature determine every block between two seams.
+
+For a positive integral zero put $y_j:=x+d_j$. Its complete displacement
+field is equivalently characterized by
+
+```math
+\boxed{
+\begin{gathered}
+y_0=y_n=x>0,
+\qquad b_j:=[y_j]_2\in\{0,1\},\\
+2y_{j+1}=3^{b_j}y_j+b_j
+\quad(0\le j<n),
+\qquad
+\sum_{j=0}^{n-1}b_j=u.
+\end{gathered}}
+\tag{XRS-R23.3}
+```
+
+The word is $W=b_0\cdots b_{n-1}$. It is the canonical legal root exactly
+when its one-positions satisfy (XRS-R22.1).
+
+**Proof.** The definition
+$T_B(y)=(3^ky+\rho(B))/2^m$ proves (XRS-R23.1). The fixed-length,
+fixed-weight numerator map is injective by `XRS-R20d`; hence its value in
+(XRS-R23.1) determines at most one block. Equation (XRS-R23.2) is the same
+identity for a prefix endpoint $x+d_j$.
+
+For an integral branch step, $T_0(y_j)$ is integral exactly when $y_j$ is
+even, whereas $T_1(y_j)$ is integral exactly when $y_j$ is odd. Thus the
+state fixes $b_j=[y_j]_2$, and the displayed recurrence is necessary.
+Conversely, (XRS-R23.3) constructs a positive integral closed orbit with
+the displayed word and weight. Composing the steps gives
+
+```math
+2^nx=3^ux+\rho(W),
+```
+
+so $\rho(W)=xD$. The final canonical-root assertion is `XRS-R22.1`.
+$\square$
+
+**Discussion.** Exact displacements or exact seam endpoint states are
+information-complete once signatures are retained. They are not a smaller
+multiseam obstruction. A nontrivial continuation must derive a coercive
+inequality or rigidity theorem from this field, or define a genuinely lossy
+summary together with a closure bridge.
+
+## XRS-R24. Cut-Correlation Invariance And Target-Phase Firewall
+
+**Status: Proved in the positive coprime common context for every physical
+cut. The translation clause below is an ambient cyclic-array theorem; it does
+not assert that translated suffix arrays are canonically realizable.**
+
+For $1\le j<n$, define the exact cut correlation
+
+```math
+\operatorname{CutCorr}_j(\zeta)
+:=\sum_{r=1}^{u}\sum_{a=0}^{D-1}
+A_{j,r}(a)B_{j,r}([\zeta-a]_D)
+\qquad(\zeta\in\mathbb Z/D\mathbb Z).
+\tag{XRS-R24.1}
+```
+
+**Bound Result.** Every cut gives the same complete endpoint-count function:
+
+```math
+\boxed{
+\operatorname{CutCorr}_j(\zeta)=N_{\mathrm{can},D}(\zeta),
+\qquad
+\operatorname{CutCorr}_j=\operatorname{CutCorr}_k
+\quad(1\le j,k<n).}
+\tag{XRS-R24.2}
+```
+
+At the distinguished target,
+
+```math
+\boxed{
+N_{\rho,D}^{\mathrm{root}}(0)<n
+\iff N_{\rho,D}^{\mathrm{root}}(0)=0
+\iff \operatorname{Hit}_{u,z}(D)=0
+\iff \operatorname{CutCorr}_j(0)=0
+\iff
+\forall 1\le r\le u,\quad
+\forall P\in\mathcal P_{j,r}^{\mathrm{can}},\quad
+\forall V\in\mathcal S_{j,r}^{\mathrm{can}},\quad
+[\alpha_{j,r}(P)+\beta_j(V)]_D\ne0,}
+\tag{XRS-R24.3}
+```
+
+The equivalence holds at any one cut and hence at every cut. In the canonical
+type $\tau_j(P)=r$, define
+
+```math
+\operatorname{TgtComp}_{\zeta}(n,u)
+:=\max_{\substack{1\le j<n,\ 1\le r\le u\\
+\mathcal P_{j,r}^{\mathrm{can}}\ne\varnothing}}
+\log_2\left|
+\left\{
+\left\{V\in\mathcal S_{j,r}^{\mathrm{can}}:
+[\alpha_{j,r}(P)+\beta_j(V)]_D=\zeta\right\}:
+P\in\mathcal P_{j,r}^{\mathrm{can}}
+\right\}
+\right|.
+\tag{XRS-R24.3a}
+```
+
+On every zero-free row all $\zeta=0$ target-relation rows are empty and
+
+```math
+\boxed{
+\operatorname{Hit}_{u,z}(D)=0
+\Longrightarrow
+\operatorname{TgtComp}_{0}(n,u)=0.}
+\tag{XRS-R24.4}
+```
+
+The converse in (XRS-R24.4) is not asserted; complexity counts distinct
+rows, whereas (XRS-R24.3) tests whether any row is nonempty.
+
+The following gives the exact loss from forgetting absolute target phase.
+Let $G_D:=\mathbb Z/D\mathbb Z$, let
+$f,g:G_D\to\mathbb R_{\ge0}$ be nonzero, and put
+
+```math
+(f*g)(\zeta):=\sum_{a\in G_D}f(a)g(\zeta-a),
+\qquad
+g_\ell(b):=g(b-\ell)
+\quad(\ell\in G_D).
+\tag{XRS-R24.4a}
+```
+
+Then
+
+```math
+\boxed{
+(f*g_\ell)(0)=(f*g)(-\ell),
+\qquad
+\sum_{\zeta\in G_D}(f*g)(\zeta)
+=\left(\sum_{a}f(a)\right)\left(\sum_{b}g(b)\right)>0.}
+\tag{XRS-R24.5}
+```
+
+Consequently,
+
+```math
+(f*g)(0)=0
+\Longrightarrow
+\exists \ell\in G_D:\ (f*g_\ell)(0)>0,
+\tag{XRS-R24.6}
+```
+
+although $g$ and $g_\ell$ have identical support size, value multiset, power
+sums, normalized Shannon entropy, and Fourier magnitudes. For integer count
+arrays, the value multiset is the fiber-size multiset of `EIS-R3`. Thus
+separate translation-invariant summaries of the two factors cannot certify a
+labeled zero correlation over the ambient translation orbit.
+
+For nonzero $f,g$ put
+$-\operatorname{supp}g:=\{-b:b\in\operatorname{supp}g\}$. Then
+
+```math
+\boxed{
+(f*g)(0)>0
+\iff
+\operatorname{supp}f\cap(-\operatorname{supp}g)\ne\varnothing.}
+\tag{XRS-R24.7}
+```
+
+Hence
+
+```math
+|\operatorname{supp}f|+|\operatorname{supp}g|>D
+\Longrightarrow
+(f*g)(0)>0,
+\tag{XRS-R24.8}
+```
+
+while for every pair of positive cardinalities whose sum is at most $D$,
+ambient supports of those same cardinalities can be chosen either to meet or
+to avoid at zero. Support cardinalities alone can therefore force a hit, but
+cannot force exclusion.
+
+Finally, put $\omega:=e^{2\pi i/D}$ and
+$\widehat f(k):=\sum_{a\in G_D}f(a)\omega^{-ka}$. Fourier inversion gives
+
+```math
+\boxed{
+\operatorname{CutCorr}_j(0)
+=\frac1D\sum_{r=1}^{u}\sum_{k=0}^{D-1}
+\widehat A_{j,r}(k)\widehat B_{j,r}(k),}
+\tag{XRS-R24.9}
+```
+
+whose principal-character contribution is
+
+```math
+\frac1D\sum_{r=1}^{u}
+|\mathcal P_{j,r}^{\mathrm{can}}|
+|\mathcal S_{j,r}^{\mathrm{can}}|
+=\frac{|\operatorname{CanWord}_{u,z}|}{D}>0.
+\tag{XRS-R24.10}
+```
+
+Therefore exact zero requires the phase-sensitive cancellation
+
+```math
+\boxed{
+\sum_{r=1}^{u}\sum_{k=1}^{D-1}
+\widehat A_{j,r}(k)\widehat B_{j,r}(k)
+=-|\operatorname{CanWord}_{u,z}|.}
+\tag{XRS-R24.11}
+```
+
+**Proof.** Equation (XRS-R24.2) is (XRS-R22.8) at each cut. A summand in
+(XRS-R24.1) is positive exactly when some canonical concatenation $PV$ has
+endpoint residue $\zeta$, proving (XRS-R24.3)--(XRS-R24.4).
+
+Substitution of $g_\ell$ proves the first identity in (XRS-R24.5); summing the
+convolution proves the second. If its value at zero vanishes, its positive
+total supplies a nonzero value at some target, and an appropriate shift
+moves that value to zero. Translation preserves the listed summaries by
+`EIS-R3`, proving (XRS-R24.6).
+
+Nonnegativity proves (XRS-R24.7), and the pigeonhole principle proves
+(XRS-R24.8). When the two support sizes sum to at most $D$, place one support
+and the negative of the other either disjointly or with one common element;
+this proves the cardinality boundary. Standard Fourier inversion for cyclic
+convolution gives (XRS-R24.9). At $k=0$ the two Fourier coefficients are the
+corresponding set cardinalities, and (XRS-R22.3) gives (XRS-R24.10).
+Subtracting the principal term from $\operatorname{CutCorr}_j(0)=0$ proves
+(XRS-R24.11).
+$\square$
+
+**Discussion.** Because the rooted count is an integer multiple of $n$, the
+D1 projector inequality $N_{\rho,D}^{\mathrm{root}}(0)<n$ is exactly the
+desired emptiness statement, not a weaker quantitative regime. Recutting,
+evaluating the same scalar at several cuts, or measuring
+$\operatorname{TgtComp}_0$ only on known zero-free rows can return only an
+exact reformulation or an empty relation. The surviving D1 content is an
+independently derived absolute-phase theorem for the actual canonical arrays:
+for example, typewise support separation, a strict integer correlation bound
+$\operatorname{CutCorr}_j(0)<1$, or a contradiction/descent from any aligned
+anchor--suffix pair. Cross-cut structure can still matter only if it controls
+those internal absolute phases rather than rereading the invariant scalars
+$\operatorname{CutCorr}_j(0)$.
+
+## XRS-R25. Localized Canonical Alignment Exclusion
+
+**Status: Proved on the displayed first-surviving strict upper-record row for
+every physical cut and canonical cut type. This excludes one exactly
+delimited localized family; it does not prove full typewise support
+separation or row exclusion.**
+
+Use the mechanical word $w_{\mathrm{mech}}$, physical edit set, and edit span
+from `RWZ-R31`. On the displayed row put
+
+```math
+\begin{gathered}
+(n,u,z)
+=(217{,}976{,}794{,}617,
+137{,}528{,}045{,}312,
+80{,}448{,}749{,}305),\\
+s_{\mathrm{abs}}
+:=n-2(z+24)
+=u-z-48
+=57{,}079{,}295{,}959.
+\end{gathered}
+\tag{XRS-R25.1}
+```
+
+**Bound Result.** For every physical cut $1\le j<n$, every canonical type
+$1\le r\le u$, and every
+$P\in\mathcal P_{j,r}^{\mathrm{can}}$,
+$V\in\mathcal S_{j,r}^{\mathrm{can}}$,
+
+```math
+\boxed{
+[\alpha_{j,r}(P)+\beta_j(V)]_D=0
+\Longrightarrow
+\operatorname{EditSpan}_{\mathrm{mech}}(PV)
+\ge s_{\mathrm{abs}}.}
+\tag{XRS-R25.2}
+```
+
+Equivalently,
+
+```math
+\boxed{
+\operatorname{EditSpan}_{\mathrm{mech}}(PV)
+<57{,}079{,}295{,}959
+\Longrightarrow
+[\alpha_{j,r}(P)+\beta_j(V)]_D\ne0.}
+\tag{XRS-R25.3}
+```
+
+**Proof.** `XRS-R22.13` gives
+
+```math
+[\rho(PV)]_D
+=[\alpha_{j,r}(P)+\beta_j(V)]_D.
+```
+
+Every such concatenation has length $n$ and weight $u$. Alignment therefore
+makes $T_{PV}=\operatorname{id}\pmod D$, because
+$2^n\equiv3^u\pmod D$ and both are units modulo $D$. Now apply
+`RWZ-R31.5`. $\square$
+
+### XRS-R25a. No Short Cut-Local Seam Repair
+
+Fix $a,b\in\mathbb Z_{\ge0}$ with $a\le j$ and $b\le n-j$. Suppose $P$
+agrees with $w_{\mathrm{mech}}[0:j]$ outside its last $a$ positions and $V$
+agrees with $w_{\mathrm{mech}}[j:n]$ outside its first $b$ positions. Then
+
+```math
+\operatorname{Edit}_{\mathrm{mech}}(PV)
+\subseteq\{j-a,\ldots,j+b-1\}
+\pmod n,
+```
+
+**Bound Result.** Under these hypotheses, (XRS-R25.3) gives
+
+```math
+\boxed{
+a+b<57{,}079{,}295{,}959
+\Longrightarrow
+[\alpha_{j,r}(P)+\beta_j(V)]_D\ne0.}
+\tag{XRS-R25.4}
+```
+
+**Discussion.** The repair inside the cut-crossing interval may be
+arbitrarily complicated. The theorem charges only its physical span and
+retains the labeled target phase. Prefix and suffix edits distributed through
+two or more separated bands remain uncontrolled; `RWZ-R31` shows why the
+same factor-counting argument is already vacuous for two bands at length
+$z+24$.
+
+## XRS-R26. Absolute-Phase Path Transversal And Transport Cover
+
+**Status: Proved for arbitrary maximal-factor words on every positive
+coprime row; the aligned-pair, transport-cover, and numerical consequences
+are proved on the displayed first-surviving strict upper-record row. The
+phase cover is necessary, not sufficient, for target alignment.**
+
+For $E\subseteq\mathbb Z/n\mathbb Z$ and $1\le\ell<n$, define
+
+```math
+\operatorname{Sh}_\ell(E)
+:=
+\left\{s:
+\{s,s+1,\ldots,s+\ell-1\}\cap E\ne\varnothing
+\right\},
+\tag{XRS-R26.1}
+```
+
+and, for $W\in\{0,1\}^n$,
+
+```math
+\operatorname{Clean}_\ell(W)
+:=
+\mathbb Z/n\mathbb Z
+\setminus
+\operatorname{Sh}_\ell
+\left(\operatorname{Edit}_{\mathrm{mech}}(W)\right).
+\tag{XRS-R26.2}
+```
+
+All intervals in this result are cyclic unless explicitly called ordinary.
+
+### XRS-R26a. Pathwise Partial Transversal
+
+**Bound Result.**
+
+Let $W\in\{0,1\}^n$ satisfy
+$p_W^{\mathrm{cyc}}(\ell)=n$. Then
+
+```math
+\boxed{
+|\mathcal C\cap\operatorname{Clean}_\ell(W)|\le1
+\qquad
+\left(
+\mathcal C\in\pi_0(\mathcal G_\ell^{\mathrm{mech}})
+\right).}
+\tag{XRS-R26.3}
+```
+
+Equivalently,
+
+```math
+\boxed{
+\left|
+\mathcal C\cap
+\operatorname{Sh}_\ell
+\left(\operatorname{Edit}_{\mathrm{mech}}(W)\right)
+\right|
+\ge|\mathcal C|-1.}
+\tag{XRS-R26.4}
+```
+
+On the displayed row, put $\ell_0=z+24$. For every physical cut
+$1\le j<n$, every canonical type $1\le r\le u$, and every
+$P\in\mathcal P_{j,r}^{\mathrm{can}}$,
+$V\in\mathcal S_{j,r}^{\mathrm{can}}$,
+
+```math
+\boxed{
+[\alpha_{j,r}(P)+\beta_j(V)]_D=0
+\Longrightarrow
+|\mathcal C\cap\operatorname{Clean}_{\ell_0}(PV)|\le1
+\quad
+\left(
+\mathcal C\in\pi_0
+(\mathcal G_{\ell_0}^{\mathrm{mech}})
+\right).}
+\tag{XRS-R26.5}
+```
+
+**Proof.** At a clean start, the factor of $W$ equals the mechanical factor
+at the same start. Two clean starts in one component therefore give equal
+factors by `RWZ-R32.6`, contradicting
+$p_W^{\mathrm{cyc}}(\ell)=n$. This proves (XRS-R26.3)--(XRS-R26.4).
+For (XRS-R26.5), `XRS-R22.13` turns the displayed alignment into an affine
+identity and `RWZ-R20.4` gives
+$p_{PV}^{\mathrm{cyc}}(\ell_0)=n$. $\square$
+
+### XRS-R26b. Multi-Band Cardinal Projection
+
+Suppose the edit set is nonempty and its complementary clean gaps have
+cyclic cardinalities $g_1,\ldots,g_b$. Then
+
+```math
+|\operatorname{Clean}_\ell(W)|
+=\sum_{i=1}^b(g_i-\ell+1)_+.
+\tag{XRS-R26.6}
+```
+
+Indeed a clean gap of $g_i$ consecutive unchanged bits contains exactly
+$(g_i-\ell+1)_+$ starts of length-$\ell$ windows lying wholly inside that
+gap.
+
+**Bound Result.** Every displayed-row aligned canonical pair satisfies
+
+```math
+\boxed{
+\sum_{i=1}^b(g_i-\ell_0+1)_+
+\le\ell_0+1.}
+\tag{XRS-R26.7}
+```
+
+The pathwise statement (XRS-R26.5) is strictly stronger: the clean starts
+must form a partial transversal of the anchored components, not merely have
+cardinality at most $\ell_0+1$. The zero-edit case is separate and cannot be
+aligned because `RWZ-R31.2` gives only $\ell_0+1<n$ factors.
+
+### XRS-R26c. Legal Transport Bands
+
+**Bound Result.**
+
+Let $L\ne0$ be a legal bridge and write its temporal support as maximal
+ordinary intervals
+
+```math
+\{t:L_t>0\}
+=[a_1,b_1]\sqcup\cdots\sqcup[a_c,b_c].
+\tag{XRS-R26.8}
+```
+
+For $s_i:=b_i-a_i+1$, define the ordinary physical interval
+
+```math
+\mathcal J_i^{\mathrm{tr}}(L)
+:=[m_{a_i}-1,m_{b_i}].
+\tag{XRS-R26.9}
+```
+
+Then
+
+```math
+\boxed{
+L_{a_i}=a_{a_i-1}=1,
+\qquad
+p_t=m_t-L_t,}
+\tag{XRS-R26.10}
+```
+
+```math
+\boxed{
+\operatorname{Edit}_{\mathrm{mech}}(w(L))
+\subseteq
+\bigsqcup_{i=1}^c\mathcal J_i^{\mathrm{tr}}(L),}
+\tag{XRS-R26.11}
+```
+
+and both endpoints of every $\mathcal J_i^{\mathrm{tr}}(L)$ are genuine
+edits. The transport bands are pairwise disjoint and consecutive bands have
+at least one unchanged physical position between them. Moreover,
+
+```math
+\boxed{
+|\mathcal J_i^{\mathrm{tr}}(L)|
+=m_{b_i}-m_{a_i}+2
+=s_i+1+U_{b_i}-U_{a_i},}
+\tag{XRS-R26.12}
+```
+
+so
+
+```math
+s_i+1\le|\mathcal J_i^{\mathrm{tr}}(L)|\le2s_i,
+\qquad
+\sum_{i=1}^c|\mathcal J_i^{\mathrm{tr}}(L)|\le2\sigma(L).
+\tag{XRS-R26.13}
+```
+
+**Proof.** At a support entrance,
+$0=L_{a_i-1}<L_{a_i}\le a_{a_i-1}\le1$, proving the first identity in
+(XRS-R26.10); the second is `RWZ-R31.7`. Both actual and mechanical
+one-position arrays are strictly increasing. Hence every moved original and
+new one-position from the $i$th component lies between $m_{a_i}-1$ and
+$m_{b_i}$, while positions indexed outside the support agree.
+
+The entrance position $m_{a_i}-1=p_{a_i}$ is mechanically zero because
+$a_{a_i-1}=1$. No actual one occupies the mechanical one-position $m_{b_i}$,
+so both endpoints are genuine edits. For consecutive support components,
+$a_{i+1}\ge b_i+2$ and $a_{a_{i+1}-1}=1$, giving
+$(m_{a_{i+1}}-1)-m_{b_i}\ge2$. Finally, $m_t=t+U_t$ proves
+(XRS-R26.12), and $0\le U_{b_i}-U_{a_i}\le s_i-1$ proves
+(XRS-R26.13). $\square$
+
+### XRS-R26d. Proper-Loss Central Band Defect
+
+Define
+
+```math
+\mathcal A_\ell^{\mathrm{tr}}(L)
+:=
+\bigcup_{i=1}^c
+\operatorname{Sh}_\ell(\mathcal J_i^{\mathrm{tr}}(L))
+=
+\bigcup_{i=1}^c
+\left\{
+[s]_n:m_{a_i}-\ell\le s\le m_{b_i}
+\right\},
+\tag{XRS-R26.14}
+```
+
+and
+
+```math
+\operatorname{CentBandDef}_\ell(L)
+:=
+\sum_{\mathcal C\in\pi_0(\mathcal G_\ell^{\mathrm{mech}})}
+\left(
+|\mathcal C\setminus\mathcal A_\ell^{\mathrm{tr}}(L)|-1
+\right)_+.
+\tag{XRS-R26.15}
+```
+
+The statistic retains the rooted physical phases of the support-component
+endpoints but discards the interior heights, exact edits, internal
+cancellations, and all orbit states.
+
+**Bound Result.**
+
+On the displayed row,
+
+```math
+\boxed{
+\operatorname{CentBandDef}_{\ell_0}(L)>0
+\Longrightarrow
+D\nmid\rho(w(L)).}
+\tag{XRS-R26.16}
+```
+
+Equivalently, every aligned legal bridge satisfies
+
+```math
+\boxed{
+|\mathcal C\setminus\mathcal A_{\ell_0}^{\mathrm{tr}}(L)|\le1
+\qquad
+\left(
+\mathcal C\in\pi_0
+(\mathcal G_{\ell_0}^{\mathrm{mech}})
+\right).}
+\tag{XRS-R26.17}
+```
+
+**Proof.** By (XRS-R26.11), every start outside
+$\mathcal A_\ell^{\mathrm{tr}}(L)$ is clean. A positive summand in
+(XRS-R26.15) therefore gives two clean starts in one mechanical path, so
+(XRS-R26.3) excludes maximal factor complexity. On the displayed row,
+$D\mid\rho(w(L))$ would give an affine identity and hence maximal complexity
+by `RWZ-R20.4`, proving (XRS-R26.16)--(XRS-R26.17). $\square$
+
+**Bound Result.** Using `RWZ-R33.4` and the union bound in
+(XRS-R26.14), every displayed-row aligned legal bridge satisfies
+
+```math
+\boxed{
+|\mathcal A_{\ell_0}^{\mathrm{tr}}(L)|
+\ge u-25,}
+\tag{XRS-R26.18}
+```
+
+```math
+\boxed{
+2\sigma(L)+c(z+23)\ge u-25.}
+\tag{XRS-R26.19}
+```
+
+In particular,
+
+```math
+\boxed{
+c=1
+\Longrightarrow
+\sigma(L)\ge28{,}539{,}647{,}980.}
+\tag{XRS-R26.20}
+```
+
+Also
+
+```math
+\operatorname{rise}(L)
+\ge\operatorname{ht}(L)+c-1,
+\qquad
+c\le\operatorname{rise}(L)-\operatorname{ht}(L)+1.
+\tag{XRS-R26.21}
+```
+
+Consequently, the support--height family
+
+```math
+\boxed{
+2\sigma(L)
++\left(
+\operatorname{rise}(L)-\operatorname{ht}(L)+1
+\right)(z+23)
+<u-25
+\Longrightarrow
+D\nmid\rho(w(L))}
+\tag{XRS-R26.22}
+```
+
+is zero-free on the displayed row.
+
+**Proof.** Equation (XRS-R26.17) leaves at most one uncovered vertex in each
+of the $\ell_0+1$ paths, proving (XRS-R26.18). Each band shadow has size at
+most $|\mathcal J_i^{\mathrm{tr}}(L)|+\ell_0-1$; apply
+(XRS-R26.13) and $\ell_0-1=z+23$ to obtain (XRS-R26.19). Equation
+(XRS-R26.20) is its integral specialization at $c=1$. Each support component
+must rise from zero to its positive maximum, so the sum of those maxima is at
+most $\operatorname{rise}(L)$ and at least
+$\operatorname{ht}(L)+c-1$. This proves (XRS-R26.21), and substitution into
+the contrapositive of (XRS-R26.19) proves (XRS-R26.22). $\square$
+
+### XRS-R26e. Exact Two-Band Strictness Witness
+
+**Bound Result.**
+
+On the displayed row put
+
+```math
+p:=61{,}407{,}470{,}770,
+\qquad
+q:=130{,}171{,}493{,}426,
+\qquad
+L:=e_p+e_q.
+\tag{XRS-R26.23}
+```
+
+Then $a_{p-1}=a_{q-1}=1$, so $L$ is legal, and
+
+```math
+\operatorname{Edit}_{\mathrm{mech}}(w(L))
+=
+\{97{,}328{,}538{,}433,97{,}328{,}538{,}434,
+206{,}316{,}935{,}742,206{,}316{,}935{,}743\}.
+\tag{XRS-R26.24}
+```
+
+The factors rooted at $1$ and
+$1+\operatorname{Shift}_{\mathrm{mech}}(n,u)$ are clean and equal, whence
+
+```math
+\boxed{D\nmid\rho(w(L)).}
+\tag{XRS-R26.25}
+```
+
+At the same time,
+
+```math
+\boxed{
+\operatorname{EditSpan}_{\mathrm{mech}}(w(L))
+=108{,}988{,}397{,}310
+>\ell_0
+>57{,}079{,}295{,}959.}
+\tag{XRS-R26.26}
+```
+
+Thus `XRS-R26` excludes a legal two-band word outside the edit-span family of
+`XRS-R25`.
+
+**Proof.** Exact floor arithmetic gives
+
+```math
+\begin{array}{c|ccc|c}
+t&U_{t-1}&U_t&a_{t-1}&m_t\\ \hline
+p&35{,}921{,}067{,}663&35{,}921{,}067{,}664&1
+&97{,}328{,}538{,}434\\
+q&76{,}145{,}442{,}316&76{,}145{,}442{,}317&1
+&206{,}316{,}935{,}743.
+\end{array}
+```
+
+Thus the two singleton components are legal, and `RWZ-R31.7` gives exactly
+the adjacent edit pairs in (XRS-R26.24). They avoid both length-$\ell_0$
+windows rooted at $1$ and
+$1+\operatorname{Shift}_{\mathrm{mech}}(n,u)$. Since
+$1\notin\mathcal B_{\ell_0}^{\mathrm{mech}}$, `RWZ-R32.5` makes the two
+clean factors equal. Hence $p_{w(L)}^{\mathrm{cyc}}(\ell_0)<n$, which is
+incompatible with $D\mid\rho(w(L))$ by `RWZ-R20.4`. The shorter of the two
+cyclic intervals containing the four displayed edit positions has cardinality
+$108{,}988{,}397{,}310$, proving (XRS-R26.26). $\square$
+
+**Discussion.** The full path cover remains only a necessary condition.
+Support size, height, rise, and the Knight-ordered plateau count do not
+currently determine the physical transport endpoints. No theorem here forces
+every cycle-facing bridge to violate (XRS-R26.17), estimates the surviving
+target correlation, rules out its nonprincipal Fourier cancellation, or
+produces a legal child or positive descent.
+
 
 ## Consequences And Exact Open Boundary
 
@@ -2315,10 +3403,16 @@ This file does **not** prove:
 3. a closure-driven uniform bound on Farey seam height or state contraction;
 4. a primitive-divisor, order-growth, or recurrence-gcd mechanism for the
    eventual cofactor failure;
-5. an exact compressed structure theorem for the backward traces of
-   `XRS-R20b`;
-6. that one cycle transports to any second cycle; or
-7. positive-cycle exclusion.
+5. full displayed-row exclusion, a strict total-correlation bound, or descent
+   for the canonical arrays of `XRS-R22`; `XRS-R26` gives an exact anchored
+   path-cover condition for arbitrarily many edit bands, but does not prove
+   that every cycle-facing legal bridge violates that condition, while
+   `XRS-R24` shows that recutting and translation-blind summaries cannot
+   supply the missing global step;
+6. a coercive consequence or closure-sufficient lossy quotient of the
+   information-complete displacement state in `XRS-R23`;
+7. that one cycle transports to any second cycle; or
+8. positive-cycle exclusion.
 
 ## Source Map
 
@@ -2330,7 +3424,6 @@ This file does **not** prove:
 | XRS-R3 | `FR-3`; established affine word/$\rho$ concatenation convention used by `CRF-R28`; free-monoid induction |
 | XRS-R4 | `FR-4`; additive monoid classification, `SDP-R18f` cell weights, and unique factorization |
 | XRS-R5 | `FS-12`; binary and ternary LTE with the displayed small-exponent boundary |
-| XRS-R6 | `FS-4`; intrinsic stabilizer/cofiniteness and the determinant-one primitive transport construction |
 | XRS-R7 | `FS-5`; XRS-R1--XRS-R2, XRS-R6, and fixed-polynomial evaluation |
 | XRS-R8 | `FS-7`; semimodule Apéry coordinates, `AOP-R7.2`, and unit-free `IA-R8.0` |
 | XRS-R9 | `FS-6`, `FS-8`; XRS-R7--XRS-R8 and exact integer cofactor divisibility |
@@ -2345,5 +3438,11 @@ This file does **not** prove:
 | XRS-R18 | 2026-08-17 Direction-11 theory return; fixed-ray Knight evaluation, rational-root span bound, and flat-core coverage identity |
 | XRS-R19 | 2026-08-23 hard-edge return; local bridge legality, affine numerator concatenation, and exact boundary-height channel composition |
 | XRS-R20 | 2026-08-24 post-returns theory synthesis; affine defect concatenation, coprime seam divisibility, parity reconstruction, and `XRS-R19` |
+| XRS-R21 | 2026-08-24 local proof attempt; `XRS-R19` two-phase legality, $2^6\equiv1\pmod9$, and exact `XRS-R20b` backward traces |
+| XRS-R22 | 2026-08-25 IA-14 local theory round; `IA-R2.10`, `IA-R2.18`, affine numerator concatenation, and `RWZ-R24` |
+| XRS-R23 | 2026-08-25 IA-14 local theory round; affine block evaluation, `XRS-R20d`, and `XRS-R22` canonical-root criterion |
+| XRS-R24 | 2026-08-25 D1 theoretical boundary round; `XRS-R22`, `EIS-R3`, cyclic convolution, support intersection, and finite Fourier inversion |
+| XRS-R25 | 2026-08-26 IA-14.1 absolute-phase return and verification audit; `XRS-R22` affine concatenation and `RWZ-R31` mechanical edit-span dispersion |
+| XRS-R26 | [2026-08-26 IA-14.1 phase-graph return audit](../IA14.1-phase-graph-audit.md); `RWZ-R20`, `RWZ-R32`--`RWZ-R33`, `XRS-R22`, and legal-bridge displacement coordinates |
 
-No external literature is newly imported by XRS-R1--XRS-R19.
+No external literature is newly imported by XRS-R1--XRS-R26.

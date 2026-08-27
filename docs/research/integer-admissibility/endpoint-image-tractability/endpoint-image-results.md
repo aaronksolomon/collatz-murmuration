@@ -8,9 +8,9 @@ endpoint image; no positive-cycle exclusion claimed
 This file follows the
 [`Research Results File Standard`](../../results-file-standard.md), including
 its stable-label, status, scope, derivation, and reusable-named-subresult
-rules. Chronology and strategy remain in the
-[`work ledger`](./endpoint-image-work.md) and
-[`IA Direction 13`](../directions/ia-directions-13.md). The claim-level intake
+rules. Chronology remains in the
+[`work ledger`](./endpoint-image-work.md); program-level strategy is governed
+outside this workspace. The claim-level intake
 records are the [`Direction 11 return audit`](./IA11-return-audit.md) and the
 [`mass/target return audit`](./EIS-mass-return-audit.md), followed by the
 [`Direction-12 return audit`](./EIS-D12-return-audit.md) and the

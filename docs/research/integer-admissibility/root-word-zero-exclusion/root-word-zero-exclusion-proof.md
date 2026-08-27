@@ -2,7 +2,7 @@
 
 Date: 2026-08-19
 
-Status: formal derivation of `RWZ-R1`--`RWZ-R30`; every supplied nonempty
+Status: formal derivation of `RWZ-R1`--`RWZ-R31`; every supplied nonempty
 proper full-$D$ neutral upper-filter deletion between decoded positive zero
 ideals on the displayed row has at least $23$ irredundant generators. Ranks
 one through three are excluded state-free; ranks four through $22$ are
@@ -2438,6 +2438,161 @@ The governing statements and common hypotheses are in
    $u=t_k+\operatorname{len}_k+r$ for the terminal equation. Iteration of
    the internal affine equation proves `RWZ-R30f.4`.
 
+## Proof Of RWZ-R31
+
+1. The mechanical one-positions are
+   $m_t=\lfloor tn/u\rfloor$. Counting those positions below $i$ gives
+
+   ```math
+   \#\{t:m_t<i\}=\left\lceil\frac{iu}{n}\right\rceil,
+   ```
+
+   so the mechanical bit at $i$ is the difference of the consecutive
+   ceilings in `RWZ-R31a`.
+2. For a cyclic start $s$, telescope the ceilings and put
+   $k_s=[su-1]_n$. This gives
+
+   ```math
+   C_s(h)=\left\lfloor\frac{k_s+hu}{n}\right\rfloor.
+   ```
+
+   Coprimality makes the $k_s$ exhaustive and the thresholds
+   $n-[hu]_n$, $1\le h\le\ell<n$, distinct. Their $\ell+1$ cells give
+   exactly the $\ell+1$ cumulative vectors and hence factors in
+   `RWZ-R31.2`.
+3. If an edit interval $J$ has size $s\ge1$, an $\ell$-window changes only
+   when its start lies in $J-\{0,\ldots,\ell-1\}$, whose size is at most
+   $s+\ell-1$. Add the $\ell+1$ mechanical factors. When $s=0$, use
+   `RWZ-R31.2` directly. This proves `RWZ-R31.3` without invoking a
+   nonempty interval in the zero-edit case.
+4. On the displayed row, exact arithmetic gives
+
+   ```math
+   \ell_0=z+24=80{,}448{,}749{,}329,
+   \qquad
+   n-2\ell_0=57{,}079{,}295{,}959>0.
+   ```
+
+   `RWZ-R20.4` gives $p_W^{\mathrm{cyc}}(\ell_0)=n$ for every target
+   affine identity. An edit span below $n-2\ell_0$ gives either
+   $p_W^{\mathrm{cyc}}(\ell_0)=\ell_0+1<n$ or, by Step 3,
+   $p_W^{\mathrm{cyc}}(\ell_0)<n$. This proves `RWZ-R31.5`.
+5. For a legal bridge, telescope
+
+   ```math
+   p_t
+   =t+\sum_{q<t}(a_q+L_q-L_{q+1})
+   =t+U_t-L_t
+   =m_t-L_t,
+   ```
+
+   using $L_0=0$. Every bit change lies in the ordinary physical interval
+   spanning the $m_t-L_t$ and $m_t$ with $L_t>0$, which proves
+   `RWZ-R31.8`. Divisibility by $D$ on the fixed signature makes the affine
+   map an identity, so Step 4 proves `RWZ-R31.9`.
+6. If $L=e_p$ with $a_{p-1}=1$, its only $0\to1$ bridge transition is
+   legal and its moved one travels from $m_p$ to $m_p-1$. Thus its
+   displacement band is two. Since $\sum_ta_t=z$ and $a_{u-1}=1$, there
+   are $z-1$ such rooted singleton bridges, proving the proper-loss claim.
+7. Under `RWZ-R31.11`, repeat Step 4 with $\ell_\star$ in place of
+   $\ell_0$. This proves the conditional family transfer `RWZ-R31.12`.
+
+## Proof Of RWZ-R32
+
+1. Put $d:=\operatorname{Shift}_{\mathrm{mech}}(n,u)=[u^{-1}]_n$ and
+   $r_i:=[iu]_n$. The ceiling description proved in `RWZ-R31` gives
+
+   ```math
+   (w_{\mathrm{mech}})_i=1
+   \iff
+   r_i=0\ \text{or}\ r_i>z.
+   ```
+
+   Since $du\equiv1\pmod n$,
+   $r_{i+d}=[r_i+1]_n$.
+2. The indicator of $\{0,z+1,\ldots,n-1\}$ changes under addition by one
+   only at residues $0$ and $z$. Coprimality gives
+   $r_i=0\iff i=0$ and
+   $r_i=z=-u\pmod n\iff i=n-1$. Therefore the $d$-shift fixes all
+   mechanical bits except the bits at $0$ and $n-1$, which it exchanges.
+   This proves `RWZ-R32.3`--`RWZ-R32.4`.
+3. Compare the length-$\ell$ factors at starts $s$ and $s+d$ in the same
+   coordinate order. They differ exactly when the first factor window meets
+   $0$ or $n-1$. The union of the two start sets is
+
+   ```math
+   \{n-\ell,\ldots,n-1,0\}
+   =\mathcal B_\ell^{\mathrm{mech}},
+   ```
+
+   proving `RWZ-R32.5`.
+4. Because $\gcd(d,n)=1$, all edges $\{s,s+d\}$ form one cyclic ordering
+   of the $n$ vertices. Removing the $\ell+1$ edges whose origins lie in
+   $\mathcal B_\ell^{\mathrm{mech}}$ leaves exactly $\ell+1$ path
+   components. Step 3 makes the mechanical factor map constant on every
+   component.
+5. `RWZ-R31.2` proves that the factor map has exactly $\ell+1$ values.
+   Since the graph has the same number of components, no two components can
+   carry the same value. This proves `RWZ-R32.6`.
+6. Each path terminates at the origin of one deleted edge and contains no
+   second deleted-edge origin. Therefore
+   $\mathcal B_\ell^{\mathrm{mech}}$ meets every path exactly once. This
+   proves `RWZ-R32.7` and the abstract sharpness of the clean-start
+   cardinality bound.
+
+## Proof Of RWZ-R33
+
+1. Exact Euclidean arithmetic gives
+
+   ```math
+   d=114{,}208{,}327{,}604,
+   \qquad
+   ud-n\cdot72{,}057{,}431{,}991=1.
+   ```
+
+   Thus this $d$ is the least positive inverse shift. Translate the deleted
+   interval to $B=\{0,\ldots,L_0-1\}$, where
+   $L_0=80{,}448{,}749{,}330$.
+2. A path component begins immediately after one deleted $d$-edge and ends
+   at the next deleted edge. Its vertex count is therefore
+
+   ```math
+   \tau(x):=\min\{r\ge1:x+rd\in B\pmod n\}
+   \qquad(x\in B).
+   ```
+3. Put
+
+   ```math
+   q:=2d-n=10{,}439{,}860{,}591,
+   \qquad
+   A:=n-d-3q=72{,}448{,}885{,}240.
+   ```
+
+   Since $d>L_0$ and $d+L_0<n$, no point returns in one step. The identity
+   $2d=n+q$ gives $\tau(x)=2$ for $0\le x<L_0-q$.
+4. On $L_0-q\le x<L_0$, the reduced displacements at steps $3$ through
+   $6$ are respectively $d+q$, $2q$, $d+2q$, and $3q$; their ranges avoid
+   $B$. At step $7$, displacement $d+3q$ wraps into $B$ exactly when
+   $x\ge A$. Thus $\tau(x)=7$ on $[A,L_0)$.
+5. On the residual interval $[L_0-q,A)$, displacement $4q$ at step $8$
+   remains outside $B$, while displacement $d+4q$ at step $9$ wraps into
+   $B$. Hence $\tau(x)=9$ there.
+6. The three interval lengths are
+
+   ```math
+   \begin{aligned}
+   c_2&=L_0-q=70{,}008{,}888{,}739,\\
+   c_7&=L_0-A=7{,}999{,}864{,}090,\\
+   c_9&=A-(L_0-q)=2{,}439{,}996{,}501.
+   \end{aligned}
+   ```
+
+   The identities
+   $c_2+c_7+c_9=L_0$ and
+   $2c_2+7c_7+9c_9=n$ check the component and vertex totals. Requiring all
+   but at most one vertex of each path gives occupancy
+   $c_2+6c_7+8c_9=u-25$, proving `RWZ-R33.3`--`RWZ-R33.4`.
+
 ## Remaining Proof Debt
 
 No upper bound is proved for the conditioned collection of past blocks at low
@@ -2466,6 +2621,11 @@ from the cumulative dyadic/ternary span slopes. The mechanical cap-run
 amplification and child state window exclude every supplied displayed-row
 containment through rank $22$. At the surviving high ranks, the exact
 contact-state carries and weighted structural slack remain uncontrolled.
+Mechanical edit-span dispersion removes the single-band neighborhood of the
+mechanical word. The absolute-phase path classification now gives the exact
+factor fibers for arbitrarily many edit bands and the displayed-row
+$2$--$7$--$9$ path spectrum. No theorem yet forces every cycle-facing legal
+bridge to fail the required path cover.
 Closure still requires incompatibility with the terminal cap equation, a
 contradictory right-hand no-wrap cut, an empty odd carry corridor, or a lower
 gain sum reaching $\Lambda_{n,u}-1$.

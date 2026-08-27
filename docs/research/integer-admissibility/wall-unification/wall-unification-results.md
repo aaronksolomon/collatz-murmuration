@@ -1484,8 +1484,8 @@ least full parity-cylinder representative at every cyclic root.
 
 ## 11. Open Interfaces
 
-The verified results leave four principal workspace interfaces; their
-repository-wide priority is governed by the current IA directions:
+The verified results leave four historical workspace interfaces. Their
+program-level priority is governed outside this workspace:
 
 1. use WU-R13--WU-R20 to prove an exact complexity reduction from every
    admissible nonzero bridge to a bounded-rank cap or local Laurent circuit;

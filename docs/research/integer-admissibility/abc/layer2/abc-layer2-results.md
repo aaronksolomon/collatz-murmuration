@@ -26,10 +26,8 @@ earlier Layer 1/2 results and ledgers use $h_t$.
 > not been proved for non-AB words in the same row and is therefore not a
 > cycle exclusion for arbitrary integer-cycle candidates.  The missing
 > cycle-import bridge — showing that a hypothetical cycle word falls inside an
-> obstructed channel — is an open problem.  See
-> [`integer-admissibility-directions.md`](../../integer-admissibility-directions.md)
-> for the corrected framing
-> and planned research directions.
+> obstructed channel — remains open at program level. This workspace does not
+> maintain current framing or planned research directions.
 
 > **Canonical-proof reconciliation (2026-07-15).**  This results sequence and
 > the later proof-sequence extraction present Lemma N and Lemma P as proved.

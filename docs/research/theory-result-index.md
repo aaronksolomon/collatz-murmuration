@@ -2872,6 +2872,29 @@ Source:
   valuation-reset argument distinguishes terminal from nonterminal legal
   paths.
 
+- **Canonical-cube unit phase and aggregate coverage (`SZA-R23`).** —
+  *Proved on every `SZA-R7` canonical legal cube.* Each cube coordinate has
+  unit endpoint decrement
+
+  ```math
+  c_t(L)=2^{t+U_t-L_t-1}3^{u-t-1},
+  \qquad
+  \rho(w(L^\sigma))
+  =\rho(w(L))-\sum_t\sigma_tc_t(L).
+  ```
+
+  Hence adjacent cube vertices cannot both be full-$D$ zeros, every
+  nonprincipal endpoint character has full multilinear degree and all
+  coefficients nonzero, and a correct distinguished-zero decider in the
+  declared coordinate-observation class must cover all $\delta(L)-1$
+  coordinates at a zero input. A hypothetical nontrivial cycle therefore
+  requires at least $40$ covered cube coordinates. At the mechanical base,
+  the $z-1$ coordinates are disjoint adjacent swaps, giving a worst-case
+  $z-1$ physical-position lower bound for exact endpoint recovery or decision
+  uniform in a supplied target label. Endpoint, integral-state, and genealogy
+  oracles lie outside the proved method class; the physical bound is not a
+  distinguished-zero bound.
+
 - **Weighted mask expansion and cokernel walk (`SSR-R1`).** — *Proved for
   every nonzero legal bridge on a coprime positive row.* The canonical tower
   obeys
@@ -4334,7 +4357,7 @@ Source:
 
   ```math
   \frac{\operatorname{Def}_x(U)}{2^{|U|}}
-  =-rac{\operatorname{Def}_x(V)}{3^{|V|_1}}
+  =-\frac{\operatorname{Def}_x(V)}{3^{|V|_1}}
   =\operatorname{Disp}_x(U)\in\mathbb Z.
   ```
 
@@ -4345,6 +4368,160 @@ Source:
   empty or singleton. A hypothetical integer zero has the exact cyclic
   prefix/suffix displacement field of `XRS-R20e`; this is derived from the
   same orbit states, not a second obstruction.
+
+- **Unbounded two-phase backward-trace multiplicity (`XRS-R21`).** — *Proved
+  for every two-phase temporal suffix channel of `XRS-R19`, with an embedded
+  positive coprime-row witness.* For increments $a_s,a_{s+1}\in\{0,1\}$ and
+  endpoint heights $(h,0)$, the legal interior heights $L_{s+1}=6q$ give
+
+  ```math
+  \rho(V_q)=3+2^{1+a_s+h-6q}
+  \equiv3+2^{1+a_s+h}\pmod9.
+  ```
+
+  Hence, for the corresponding target congruence class,
+
+  ```math
+  |\operatorname{BackTrace}_h(x)|
+  \ge\left\lfloor\frac{h+a_s}{6}\right\rfloor+1.
+  ```
+
+  Universal singleton and height-independent bounded-multiplicity models are
+  therefore false. The positive coprime family
+  $(n,u,z)=(2H+5,H+3,H+2)$ embeds attainable seams with $h=H$; at
+  $(15,8,7)$, $\{209,223\}\subseteq\operatorname{BackTrace}_5(4)$.
+  Cycle activation and simultaneous multiseam compatibility remain open.
+
+- **Canonical physical-cut product factorization (`XRS-R22`).** — *Proved
+  for every positive coprime legal row and physical cut $1\le j<n$.* If a
+  cut prefix has weight $r$, canonical legality factors independently across
+  the cut:
+
+  ```math
+  \operatorname{CanWord}_{u,z}
+  =\bigsqcup_r
+  \mathcal P_{j,r}^{\mathrm{can}}
+  \mathcal S_{j,r}^{\mathrm{can}}.
+  ```
+
+  Hence the exact legal-continuation type is $\tau_j(P)=|P|_1$, all incidence
+  rows within a type agree, and
+
+  ```math
+  \operatorname{LangComp}(n,u)=0,
+  \qquad
+  \operatorname{AnchorAmb}(n,u)=\operatorname{JointComp}(n,u).
+  ```
+
+  The full-$D$ anchor has an exact local recurrence, and every canonical
+  endpoint count is the prefix-anchor/suffix-residue convolution
+
+  ```math
+  N_{\mathrm{can},D}(\zeta)
+  =\sum_{r,a}A_{j,r}(a)B_{j,r}([\zeta-a]_D).
+  ```
+
+  In particular,
+  $N_{\rho,D}^{\mathrm{root}}(0)=nN_{\mathrm{can},D}(0)$. Thus the remaining
+  cut obstruction is target-anchor correlation, not legal-language
+  complexity.
+
+- **Exact target-state reconstruction firewall (`XRS-R23`).** — *Proved for
+  arbitrary binary blocks with integer endpoint states; the cyclic
+  specialization applies to positive integral full-$D$ zeros.* If a block
+  $B$ has length $m$, weight $k$, and $T_B(y)=y'$, then
+
+  ```math
+  \rho(B)=2^my'-3^ky,
+  ```
+
+  so fixed $(m,k,y,y')$ determine at most one block. For a zero with
+  $y_j=x+\operatorname{Disp}_j(w;x)$, parity and the exact recurrence
+
+  ```math
+  b_j=[y_j]_2,
+  \qquad
+  2y_{j+1}=3^{b_j}y_j+b_j
+  ```
+
+  reconstruct the complete word. Exact displacement or seam-endpoint state
+  is therefore information-complete, not a smaller multiseam obstruction.
+
+- **Cut-correlation invariance and target-phase firewall (`XRS-R24`).** —
+  *Proved for every physical cut in the positive coprime legal-row context;
+  the translation clause is ambient and does not assert canonical
+  realizability of shifts.* The exact anchor correlation
+
+  ```math
+  \operatorname{CutCorr}_j(\zeta)
+  :=\sum_{r,a}A_{j,r}(a)B_{j,r}([\zeta-a]_D)
+  ```
+
+  satisfies
+
+  ```math
+  \operatorname{CutCorr}_j(\zeta)
+  =N_{\mathrm{can},D}(\zeta)
+  =\operatorname{CutCorr}_k(\zeta)
+  ```
+
+  at all cuts. Since
+  $N_{\rho,D}^{\mathrm{root}}(0)=nN_{\mathrm{can},D}(0)$, the D1 inequality
+  $N_{\rho,D}^{\mathrm{root}}(0)<n$ is exactly zero-fiber emptiness. Scalar
+  recutting repeats the endpoint count, and on a zero-free row every
+  zero-target relation is empty, forcing $\operatorname{TgtComp}_0=0$. For
+  arbitrary nonzero nonnegative cyclic arrays, translating one factor
+  preserves its support size, collision data, entropy, and Fourier magnitudes
+  while moving the labeled correlation. Support cardinalities can force a hit
+  when their sum exceeds $D$, but cannot force exclusion. The actual D1
+  residue is therefore an independently derived absolute-phase theorem for
+  the canonical factors.
+
+- **Localized canonical alignment exclusion (`XRS-R25`).** — *Proved on the
+  displayed first-surviving strict upper-record row for every physical cut
+  and canonical cut type.* If a canonical prefix--suffix pair is aligned at
+  the distinguished full-$D$ target, then
+
+  ```math
+  \operatorname{EditSpan}_{\mathrm{mech}}(PV)
+  \ge57{,}079{,}295{,}959.
+  ```
+
+  Hence no cut-local repair of the mechanical word supported in a
+  cut-crossing interval shorter than this bound can align the actual anchor
+  and suffix phases. The repair may be arbitrarily complicated inside the
+  interval. Edits distributed among two or more separated bands remain
+  uncontrolled, so the theorem does not prove typewise support separation,
+  total-correlation vanishing, or row exclusion.
+
+- **Absolute-phase path transversal and transport cover (`XRS-R26`).** —
+  *Proved for arbitrary maximal-factor words on positive coprime rows; the
+  alignment and transport consequences are displayed-row.* Clean starts of a
+  maximal-factor word form a partial transversal of the rooted mechanical
+  path components:
+
+  ```math
+  |\mathcal C\cap\operatorname{Clean}_\ell(W)|\le1
+  \qquad
+  (\mathcal C\in\pi_0(\mathcal G_\ell^{\mathrm{mech}})).
+  ```
+
+  For a legal bridge with $c$ temporal support components, each
+  $[a_i,b_i]$ has a
+  disjoint physical transport cover
+  $\mathcal J_i^{\mathrm{tr}}(L)=[m_{a_i}-1,m_{b_i}]$. On the displayed row,
+  a positive central band defect excludes $D\mid\rho(w(L))$, and every
+  aligned bridge must obey
+
+  ```math
+  2\sigma(L)+c(z+23)\ge u-25.
+  ```
+
+  The exact legal two-singleton witness in `XRS-R26e` has edit span
+  $108{,}988{,}397{,}310$, so this is a strict extension beyond `XRS-R25`.
+  The theorem does not force every cycle-facing bridge to fail the phase
+  cover or exclude the displayed row. Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
 
 ### 1.2q Endpoint coverage and synchronization
 
@@ -5067,6 +5244,49 @@ Source:
   bounded initial boundary and the terminal block; it does not identify the
   global zero obstruction with boundary gluing.
 
+- **Denominator-cleared phase carry and split rerooting (`BHC-R11`).** —
+  *Proved for every rooted word on a positive coprime row.* If
+  $c=\operatorname{Cof}_D(w)$ and
+  $\operatorname{CarRank}_t(w)=c\,c_t^{\mathrm{orb}}$, the phase-presented
+  object
+
+  ```math
+  \operatorname{PhCar}^{\mathrm{clr}}_t(w)
+  =\bigoplus_{j=0}^{n-1}
+  \left(L^{\otimes j}\otimes V^{\otimes r_j(w^{(t)})}\right)
+  \otimes E_{t+j}^{\mathrm{car}},
+  \qquad
+  \dim E_s^{\mathrm{car}}=\operatorname{CarRank}_s(w),
+  ```
+
+  exists integrally for every word and has character
+  $c\operatorname{Car}^{\mathbb Q}_{w^{(t)}}$. Absolute cyclic labels and
+  tensor multifiltrations give a canonical split stable rerooting; its full
+  labeled return is the identity. The unshifted root-relative phase flag is
+  not literally preserved.
+
+- **Cyclic carry-rank reconstruction (`BHC-R12`).** — *Proved for every
+  rooted word on a positive coprime row.* The cyclic ranks satisfy
+
+  ```math
+  2R_{t+1}=(1+2w_t)R_t+c(w_{t+1}-w_t),
+  \qquad
+  R_t\equiv w_t\oplus w_{t+1}\pmod2,
+  ```
+
+  and reconstruct the full word, cofactor, rational orbit, and root
+  displacements. On the canonical legal language the rank map is injective,
+  so its image has cardinality $n^{-1}\binom nu$ and information size
+  $nH_2(u/n)-O(\log n)$. This is a cardinality statement, not an arbitrary
+  proof-complexity lower bound.
+
+- **Multiplicity-symmetry firewall for a second quiver (`BHC-R13`).** —
+  *Proved under independent full automorphism groups of adjacent multiplicity
+  spaces.* A natural map $E^{\oplus p}\to F^{\oplus q}$ is zero, and no
+  proper line, subspace, or quotient is canonical. Thus the rank recurrence
+  alone supplies no adjacent-channel incidence maps. This does not rule out
+  independently defined legal incidence or geometric correspondences.
+
 ### 1.2s Root-word zero exclusion
 
 Source:
@@ -5712,6 +5932,69 @@ Source:
   positive correlated structural slack. The theorem does not force a second
   zero or containment, exclude rank at least $23$, empty the endpoint zero
   fiber, or prove MCC. Source:
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+
+- **Mechanical edit-span dispersion (`RWZ-R31`).** — *Proved on every
+  positive coprime row through the localized-factor bound; the absolute
+  dispersion and bridge-family exclusions are displayed-row.* The mechanical
+  word has exact cyclic factor complexity
+
+  ```math
+  p_{w_{\mathrm{mech}}}^{\mathrm{cyc}}(\ell)=\ell+1
+  \qquad(1\le\ell<n).
+  ```
+
+  If all edits of $W$ from $w_{\mathrm{mech}}$ fit in one cyclic interval
+  of size $s$, then
+  $p_W^{\mathrm{cyc}}(\ell)\le s+2\ell$. Combining this with `RWZ-R20`
+  gives, for every displayed-row affine identity,
+
+  ```math
+  \operatorname{EditSpan}_{\mathrm{mech}}(W)
+  \ge57{,}079{,}295{,}959.
+  ```
+
+  Since a legal bridge has one-positions $m_t-L_t$, every canonical zero on
+  that row has mechanical displacement band at least the same value. The
+  band statistic is genuinely noninjective: all $z-1$ legal singleton
+  bridges have band two. The theorem excludes the small-band family but does
+  not control two or more separated edit bands or empty the globally
+  dispersed zero population. Source:
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+
+- **Mechanical absolute-phase path classification (`RWZ-R32`).** — *Proved
+  on every positive coprime row.* The inverse-$u$ physical shift changes only
+  the two rooted boundary bits. Deleting the $\ell+1$ affected shift edges
+  gives a graph with $\ell+1$ paths, and
+
+  ```math
+  \operatorname{Cyc}_\ell(w_{\mathrm{mech}};s)
+  =\operatorname{Cyc}_\ell(w_{\mathrm{mech}};t)
+  \iff
+  s,t\text{ lie in one component of }
+  \mathcal G_\ell^{\mathrm{mech}}.
+  ```
+
+  The components are exact mechanical factor fibers in anchored physical
+  phase, not a translation-invariant support summary. The rooted interval
+  $\mathcal B_\ell^{\mathrm{mech}}$ is itself a contiguous perfect
+  transversal, so the aggregate clean-start bound is sharp and only absolute
+  placement or additional legal structure can strengthen it. Source:
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+
+- **Displayed-row mechanical path spectrum (`RWZ-R33`).** — *Proved by exact
+  Euclidean arithmetic on the displayed row.* At $\ell_0=z+24$, the
+  mechanical phase graph has component sizes and counts
+
+  ```math
+  (2,70{,}008{,}888{,}739),\quad
+  (7,7{,}999{,}864{,}090),\quad
+  (9,2{,}439{,}996{,}501).
+  ```
+
+  Covering all but at most one vertex per component requires at least
+  $u-25=137{,}528{,}045{,}287$ start phases, with the stronger individually
+  anchored occupancies $1$, $6$, and $8$. Source:
   [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
 
 
