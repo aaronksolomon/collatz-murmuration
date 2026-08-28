@@ -264,23 +264,32 @@ def production_source(source: str) -> tuple[str, dict[str, str]]:
             output.append(f"## {heading}")
             continue
 
-        appendix_match = re.match(r"^## Appendix A\. (.+)$", line)
+        appendix_match = re.match(r"^## Appendix ([A-Z])\. (.+)$", line)
         if appendix_match:
-            section = "A"
+            appendix_letter, appendix_heading = appendix_match.groups()
+            if appendix_letter == "A":
+                output.extend(["\\appendix", ""])
+            elif len(section) != 1 or ord(appendix_letter) != ord(section) + 1:
+                raise ValueError(
+                    f"line {index}: Appendix {appendix_letter} should follow "
+                    f"Appendix {section}"
+                )
+            section = appendix_letter
             counters.setdefault(section, 0)
             subsection_expected[section] = 1
-            output.extend(["\\appendix", "", f"# {appendix_match.group(1)}"])
+            output.append(f"# {appendix_heading}")
             continue
 
-        appendix_subsection_match = re.match(r"^### A\.(\d+)\. (.+)$", line)
+        appendix_subsection_match = re.match(r"^### ([A-Z])\.(\d+)\. (.+)$", line)
         if appendix_subsection_match:
-            number, heading = appendix_subsection_match.groups()
-            expected = subsection_expected.get("A", 1)
-            if section != "A" or int(number) != expected:
+            appendix_letter, number, heading = appendix_subsection_match.groups()
+            expected = subsection_expected.get(appendix_letter, 1)
+            if section != appendix_letter or int(number) != expected:
                 raise ValueError(
-                    f"line {index}: Appendix subsection A.{number} should be A.{expected}"
+                    f"line {index}: Appendix subsection {appendix_letter}.{number} "
+                    f"should be {appendix_letter}.{expected}"
                 )
-            subsection_expected["A"] = expected + 1
+            subsection_expected[appendix_letter] = expected + 1
             output.append(f"## {heading}")
             continue
 
