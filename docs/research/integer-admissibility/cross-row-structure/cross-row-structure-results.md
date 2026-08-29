@@ -1,6 +1,6 @@
 # Cross-Row Structure Results
 
-Date: 2026-08-26
+Date: 2026-08-27
 
 Status: active standalone arithmetic, legal-core transport, coupled Farey
 defect, target-cut, and target-phase results layer; no positive-cycle
@@ -3365,6 +3365,1073 @@ target correlation, rules out its nonprincipal Fourier cancellation, or
 produces a legal child or positive descent.
 
 
+## XRS-R27. Fixed-Support Phase Fibers And Rigidity Boundary
+
+**Status: Proved on every positive coprime legal row. The zero-facing
+reduction is conditional on factorization through the declared carrier.**
+
+For $1\le\ell<n$, define the rooted phase carrier and its support enrichment
+by
+
+```math
+\operatorname{PhaseCov}_\ell(L)
+:=
+\left(
+\mathcal A_\ell^{\mathrm{tr}}(L)\cap\mathcal C
+\right)_{\mathcal C\in\pi_0(\mathcal G_\ell^{\mathrm{mech}})},
+\qquad
+\operatorname{SuppPhaseCov}_\ell(L)
+:=
+\left(\operatorname{PhaseCov}_\ell(L),\operatorname{supp}(L)\right),
+\tag{XRS-R27.1}
+```
+
+and put
+
+```math
+\operatorname{EndRes}_D(L):=[\rho(w(L))]_D,
+\qquad
+\operatorname{Zero}_D(L):=
+\mathbf1_{\{\operatorname{EndRes}_D(L)=0\}}.
+\tag{XRS-R27.2}
+```
+
+For $S\subseteq\{1,\ldots,u-1\}$ let
+
+```math
+\mathcal F_{\mathrm{supp}}(S)
+:=
+\{L\in\mathcal L_{u,z}:\operatorname{supp}(L)=S\},
+\qquad
+S=\bigsqcup_{i=1}^c[a_i,b_i].
+\tag{XRS-R27.3}
+```
+
+### XRS-R27a. Exact Fiber Extremes And Connectivity
+
+**Bound Result.**
+
+If $\mathcal F_{\mathrm{supp}}(S)\ne\varnothing$, then its coordinatewise
+minimum and maximum are
+
+```math
+\boxed{
+L_S^{\min}=\mathbf1_S,
+\qquad
+L_{S,t}^{\max}
+=
+\begin{cases}
+1+U_t-U_{a_i},&a_i\le t\le b_i,\\
+0,&t\notin S.
+\end{cases}}
+\tag{XRS-R27.4}
+```
+
+Every $L\ne L_S^{\min}$ admits a support-preserving legal move
+$L\mapsto L-e_t$. Consequently the graph of legal single-cell moves on
+$\mathcal F_{\mathrm{supp}}(S)$ is connected. Both carriers in
+(XRS-R27.1) are constant on this fiber, while every edge $L\leftrightarrow K$
+satisfies
+
+```math
+\boxed{
+\operatorname{EndRes}_D(L)-\operatorname{EndRes}_D(K)
+\in(\mathbb Z/D\mathbb Z)^\times.}
+\tag{XRS-R27.5}
+```
+
+**Proof.** At a component entrance,
+$0<L_{a_i}\le L_{a_i-1}+a_{a_i-1}\le1$, so
+$L_{a_i}=a_{a_i-1}=1$. The all-one profile is legal, while
+$L_{t+1}\le L_t+a_t$ gives
+$L_t\le1+\sum_{q=a_i}^{t-1}a_q=1+U_t-U_{a_i}$; equality throughout gives
+the legal maximum. If $L\ne\mathbf1_S$, lower the last coordinate exceeding
+one in one component. Its incoming inequality loosens, every later positive
+coordinate is one, and the support is unchanged. Iteration proves
+connectivity.
+
+By `XRS-R26.9`, the transport bands depend only on the support endpoints,
+so (XRS-R27.1) is fiber-constant. A cell move changes
+$\rho(w(L))$ by $\pm4s_+(c)$. Every positive cell weight has only $2$ and
+$3$ as prime factors, while $\gcd(D,6)=1$, proving (XRS-R27.5). $\square$
+
+### XRS-R27b. Singleton Monomer--Dimer Classification
+
+**Bound Result.**
+
+The fiber is a singleton exactly when
+
+```math
+\boxed{
+U_t=U_{a_i}
+\quad(a_i\le t\le b_i),
+\quad\text{equivalently}\quad
+a_t=0
+\quad(a_i\le t<b_i).}
+\tag{XRS-R27.6}
+```
+
+Because $D>0$ implies $z/u>\log_2(3)-1>1/2$,
+
+```math
+a_t+a_{t+1}=U_{t+2}-U_t\ge1
+\qquad(0\le t\le u-2).
+\tag{XRS-R27.7}
+```
+
+Thus the increment word has no consecutive zeros, and
+
+```math
+\boxed{
+|\mathcal F_{\mathrm{supp}}(S)|=1
+\Longrightarrow
+L=\mathbf1_S,
+\qquad
+b_i-a_i+1\in\{1,2\}.}
+\tag{XRS-R27.8}
+```
+
+A dimer $[a,a+1]$ is legal precisely when
+$a_{a-1}=1$ and $a_a=0$.
+
+### XRS-R27c. Alias Or Reconstruction
+
+On any domain defined solely by a condition on
+$\operatorname{PhaseCov}_\ell$, every nonempty fixed-support fiber obeys
+
+```math
+\boxed{
+\begin{cases}
+|\mathcal F_{\mathrm{supp}}(S)|>1
+&\Longrightarrow
+\operatorname{SuppPhaseCov}_\ell
+\text{ is endpoint-aliased on the fiber},\\
+|\mathcal F_{\mathrm{supp}}(S)|=1
+&\Longrightarrow
+\operatorname{SuppPhaseCov}_\ell
+\text{ reconstructs }L=\mathbf1_S.
+\end{cases}}
+\tag{XRS-R27.9}
+```
+
+Here endpoint-aliased means that two inputs have the same carrier and
+different $\operatorname{EndRes}_D$ values. In particular, if on that domain
+
+```math
+\operatorname{Zero}_D=F\circ\operatorname{SuppPhaseCov}_\ell
+\tag{XRS-R27.10}
+```
+
+for some set map $F$, then
+
+```math
+\boxed{
+D\mid\rho(w(L))
+\Longrightarrow
+L=\mathbf1_S
+\text{ with every component of }S\text{ a monomer or dimer}.}
+\tag{XRS-R27.11}
+```
+
+**Proof.** The carrier condition and support are constant on the entire
+fiber. If the fiber is non-singleton, its connected graph has an edge and
+(XRS-R27.5) gives an alias. If (XRS-R27.10) holds, the zero predicate is
+constant on that fiber; it cannot equal one because adjacent residues differ
+by a unit. Hence every zero fiber is singleton, and (XRS-R27.8) applies.
+$\square$
+
+For the conditional branch (XRS-R27.11), the endpoint equation becomes
+
+```math
+\boxed{
+\sum_{t\in S}2^{m_t-1}3^{u-t-1}
+\equiv\rho_{\mathrm{mech}}\pmod D,
+\qquad
+\frac{2^{m_{t+1}-1}3^{u-t-2}}
+{2^{m_t-1}3^{u-t-1}}
+=\frac{2^{1+a_t}}3
+\in\left\{\frac23,\frac43\right\}.}
+\tag{XRS-R27.12}
+```
+
+This anchored monomer--dimer congruence is a conditional target language,
+not an exclusion theorem.
+
+## XRS-R28. Complete-Cover Legal Aliases
+
+**Status: Proved on the displayed first-surviving strict upper-record row at
+$\ell_0=z+24$. The constructions are not asserted to contain a zero.**
+
+Here
+
+```math
+(n,u,z)
+=(217{,}976{,}794{,}617,
+137{,}528{,}045{,}312,
+80{,}448{,}749{,}305),
+\qquad
+\ell_0=80{,}448{,}749{,}329.
+\tag{XRS-R28.0}
+```
+
+### XRS-R28a. Fixed-Support Legal Cube
+
+Put
+
+```math
+S_\star=[2,u-1],
+\qquad
+L^{(0)}=\mathbf1_{S_\star},
+\qquad
+R_\star=\{t\in\{3,\ldots,u-1\}:a_{t-1}=1\}.
+\tag{XRS-R28.1}
+```
+
+Then $L^{(0)}$ is legal,
+
+```math
+\mathcal J_\star^{\mathrm{tr}}=[2,n-2],
+\qquad
+\mathcal A_{\ell_0}^{\mathrm{tr}}(L^{(0)})
+=\mathbb Z/n\mathbb Z,
+\qquad
+|R_\star|=z-2.
+\tag{XRS-R28.2}
+```
+
+**Bound Result.** For every $\sigma\in\{0,1\}^{R_\star}$,
+
+```math
+L^\sigma
+:=L^{(0)}+\sum_{t\in R_\star}\sigma_t e_t
+\in\mathcal L_{u,z},
+\qquad
+\operatorname{supp}(L^\sigma)=S_\star,
+\tag{XRS-R28.3}
+```
+
+and
+
+```math
+\boxed{
+\rho(w(L^\sigma))
+=\rho(w(L^{(0)}))
+-\sum_{t\in R_\star}
+\sigma_t2^{m_t-2}3^{u-t-1}.}
+\tag{XRS-R28.4}
+```
+
+Thus the complete carrier contains a legal cube of dimension
+$z-2=80{,}448{,}749{,}303$ on which both carriers in (XRS-R27.1) are
+constant and every cube edge changes $\operatorname{EndRes}_D$ by a unit.
+
+**Proof.** Positivity gives $U_1=0$, $U_2=1$, and $a_1=1$, proving legality
+of $L^{(0)}$. Equation `XRS-R26.9` gives the band in (XRS-R28.2); its
+three-position complement has full length-$\ell_0$ start shadow because
+$\ell_0>3$. Also
+$|R_\star|=\sum_{q=2}^{u-2}a_q=z-2$. If $t\in R_\star$, raising $L_t$ to
+two is legal because $a_{t-1}=1$, and it only loosens the outgoing
+inequality. The added height-two cell contributes
+$4s_+(c_t)=2^{m_t-2}3^{u-t-1}$, proving (XRS-R28.4). $\square$
+
+### XRS-R28b. Rigid Monomer Aliases
+
+**Bound Result.**
+
+There are pairwise nonadjacent legal entrance times $t_1,t_2,t_3,p$ such
+that, for
+
+```math
+S=\{t_1,t_2,t_3\},
+\qquad
+S'=S\cup\{p\},
+\qquad
+L=\mathbf1_S,
+\qquad
+L'=\mathbf1_{S'},
+\tag{XRS-R28.5}
+```
+
+```math
+\boxed{
+\begin{aligned}
+&\mathcal F_{\mathrm{supp}}(S)=\{L\},
+\qquad
+\mathcal F_{\mathrm{supp}}(S')=\{L'\},\\
+&\operatorname{PhaseCov}_{\ell_0}(L)
+=\operatorname{PhaseCov}_{\ell_0}(L')
+=\left(\mathcal C\right)_{\mathcal C\in
+\pi_0(\mathcal G_{\ell_0}^{\mathrm{mech}})},\\
+&\operatorname{EndRes}_D(L')-\operatorname{EndRes}_D(L)
+=-2^{m_p-1}3^{u-p-1}
+\in(\mathbb Z/D\mathbb Z)^\times.
+\end{aligned}}
+\tag{XRS-R28.6}
+```
+
+**Proof.** By (XRS-R27.7), consecutive legal entrance times differ by at
+most two. Their internal physical-center gaps are at most three. The first
+entrance has $(t,m_t)=(2,3)$; the last is $t=u-1$ or $u-2$, with center
+$n-2$ or $n-3$. Hence the rooted center gap is at most six. Choose centers
+immediately clockwise from
+$0,n/3,2n/3$. Their three cyclic gaps are at most
+$\lceil n/3\rceil+6<\ell_0+1$, so the three monomer shadows, each of length
+$\ell_0+1$, cover the circle. The displayed row makes these entrances
+pairwise nonadjacent. Moreover,
+$\sum_{q=0}^{u-2}a_q=U_{u-1}=z-1$, so a fourth entrance remains
+nonadjacent to all three. Adding it preserves the complete shadow.
+Equation (XRS-R27.8) gives singleton fibers, and its height-one cell changes
+the endpoint by the unit in (XRS-R28.6). $\square$
+
+### XRS-R28c. Exact Factorization Boundary
+
+The witnesses above imply
+
+```math
+\boxed{
+\operatorname{EndRes}_D
+\ne F\circ\operatorname{PhaseCov}_{\ell_0},
+\qquad
+\operatorname{EndRes}_D
+\ne F\circ\operatorname{SuppPhaseCov}_{\ell_0}}
+\tag{XRS-R28.7}
+```
+
+for every set map $F$. The complete target-indicator vector likewise does
+not factor through either carrier. Therefore
+
+```math
+\boxed{
+\mathcal A_{\ell_0}^{\mathrm{tr}}(L)=\mathbb Z/n\mathbb Z
+\quad\text{and}\quad
+L\in\mathcal L_{u,z}
+\not\Longrightarrow\bot.}
+\tag{XRS-R28.8}
+```
+
+This does not prove nonfactorization of the separately fixed zero predicate,
+the cofactor, or the rational carry denominator. It also does not exclude a
+distinguished-alignment theorem or target-conditioned positive descent.
+Ordered transport bands recover the support; on non-singleton support fibers
+they retain endpoint aliases, while on singleton fibers they reconstruct the
+bridge. Exact displacement state is reconstructive by `XRS-R23`, the full
+cyclic carry-rank vector is reconstructive by `BHC-R12`, and adjoining
+$\operatorname{Cof}_D$ decides the zero predicate tautologically. No
+classification of every intermediate enrichment is asserted.
+
+## XRS-R29. Distinguished-Zero Support-Factorization Criterion
+
+**Status: Proved on every positive coprime legal row for every
+$1\le\ell<n$.**
+
+The exact fibers of the support-enriched phase carrier are
+
+```math
+\boxed{
+\operatorname{SuppPhaseCov}_\ell^{-1}
+\left(\operatorname{SuppPhaseCov}_\ell(L)\right)
+=\mathcal F_{\mathrm{supp}}(\operatorname{supp}(L)).}
+\tag{XRS-R29.1}
+```
+
+Consequently,
+
+```math
+\boxed{
+\exists F:\operatorname{Zero}_D
+=F\circ\operatorname{SuppPhaseCov}_\ell
+\iff
+\left[
+\operatorname{Zero}_D(L)=1
+\Longrightarrow
+|\mathcal F_{\mathrm{supp}}(\operatorname{supp}(L))|=1
+\right].}
+\tag{XRS-R29.2}
+```
+
+By `XRS-R27b`, this is equivalently
+
+```math
+\boxed{
+\operatorname{Zero}_D
+\text{ factors through }\operatorname{SuppPhaseCov}_\ell
+\iff
+\text{every zero is a rigid height-one monomer--dimer bridge}.}
+\tag{XRS-R29.3}
+```
+
+**Proof.** Equal support-enriched observations have equal supports, while
+`XRS-R27a` makes the phase carrier constant on every fixed-support fiber;
+this proves (XRS-R29.1). If the zero predicate factors and a non-singleton
+fiber contains a zero, it is identically one on that fiber. A legal cell edge
+exists by connectivity, but `XRS-R27.5` prevents both endpoints from having
+zero residue. Conversely, if zeros occur only on singleton fibers, define
+$F=0$ on every non-singleton carrier fiber and use the unique bridge's zero
+status on each singleton fiber. Distinct supports remain distinct in the
+carrier, so $F$ is well defined. $\square$
+
+Thus the exact fork is
+
+```math
+\boxed{
+\begin{array}{ll}
+\text{factorization:}&
+\text{every zero is a rigid monomer--dimer bridge},\\
+\text{nonfactorization:}&
+\text{a zero lies in a deformable support fiber and has a}\\
+&\text{same-carrier nonzero legal alias}.
+\end{array}}
+\tag{XRS-R29.4}
+```
+
+The first branch requires exclusion of zeros on every member of every
+non-singleton support fiber, including its height-one minimum; it is not
+equivalent merely to excluding bridges whose own height exceeds one.
+
+## XRS-R30. Boundary-Jet State Gate And Terminal Overflow
+
+**Status: The congruence gate is proved on every positive coprime legal row.
+The terminal-overflow family and bounded-tail specialization are proved on
+the displayed first-surviving strict upper-record row; the latter is
+conditional on `XRS-R29` factorization.**
+
+For a length-$n$, weight-$u$ word $W$, let
+
+```math
+P_b(W):=W[0:b],
+\qquad
+r_b(W):=|P_b(W)|_1
+\qquad(1\le b\le n).
+\tag{XRS-R30.1}
+```
+
+For $1\le c\le u$, let $j_c(W)$ be the position of the first one in the
+suffix containing exactly the final $c$ one-bits, and put
+
+```math
+V_c(W):=W[j_c(W):n],
+\qquad
+N_c(W):=|V_c(W)|=n-j_c(W).
+\tag{XRS-R30.2}
+```
+
+The boundary-jet enrichment is
+
+```math
+\operatorname{BoundaryJet}_{\ell;b,c}(L)
+:=
+\left(
+\operatorname{SuppPhaseCov}_\ell(L),
+P_b(w(L)),
+V_c(w(L))
+\right).
+\tag{XRS-R30.3}
+```
+
+Define
+
+```math
+\operatorname{PrefState}_b(P)
+:=[-3^{-|P|_1}\rho(P)]_{2^b},
+\qquad
+\operatorname{SufState}_c(V)
+:=[2^{-|V|}\rho(V)]_{3^c},
+\tag{XRS-R30.4}
+```
+
+and let $\operatorname{JetState}_{b,c}(P,V)\in[0,2^b3^c)$ be the unique
+CRT representative satisfying
+
+```math
+x\equiv\operatorname{PrefState}_b(P)\pmod{2^b},
+\qquad
+x\equiv\operatorname{SufState}_c(V)\pmod{3^c}.
+\tag{XRS-R30.5}
+```
+
+### XRS-R30a. Overflow Or Quotient Pinning
+
+**Bound Result.** If $L\in\mathcal L_{u,z}$ and
+$D\mid\rho(w(L))$, put $x_L:=\rho(w(L))/D$. Then
+
+```math
+\boxed{
+x_L\equiv
+\operatorname{PrefState}_b(P_b(w(L)))\pmod{2^b},
+\qquad
+x_L\equiv
+\operatorname{SufState}_c(V_c(w(L)))\pmod{3^c},}
+\tag{XRS-R30.6}
+```
+
+and
+
+```math
+\boxed{1\le x_L\le X_{\mathrm{mech}}:=\rho_{\mathrm{mech}}/D.}
+\tag{XRS-R30.7}
+```
+
+If $2^b3^c>X_{\mathrm{mech}}$, write
+$x_\star:=\operatorname{JetState}_{b,c}(P_b,V_c)$. Then
+
+```math
+\boxed{
+x_\star=0\text{ or }x_\star>X_{\mathrm{mech}}
+\Longrightarrow
+\text{no legal zero has those jets},}
+\tag{XRS-R30.8}
+```
+
+whereas
+
+```math
+\boxed{
+1\le x_\star\le X_{\mathrm{mech}}
+\Longrightarrow
+x_L=x_\star
+\text{ for every legal zero with those jets}.}
+\tag{XRS-R30.9}
+```
+
+On the decoded positive zero domain, the pinned root state determines the
+parity word by the branch recursion. This is target-conditioned
+reconstruction, not injectivity of (XRS-R30.3) on the full legal language.
+
+**Proof.** Write $W=P_bR$. Affine concatenation and
+$\rho(W)=x_L(2^n-3^u)$ give modulo $2^b$
+
+```math
+-x_L3^u\equiv3^{u-r_b(W)}\rho(P_b)\pmod{2^b},
+```
+
+which is the first congruence in (XRS-R30.6). Write $W=UV_c$, with
+$j=n-N_c$. Reduction modulo $3^c$ gives
+
+```math
+x_L2^n\equiv2^j\rho(V_c)\pmod{3^c},
+```
+
+which is the second. The positive-mass identity gives
+$\rho(w(L))\le\rho_{\mathrm{mech}}$, proving (XRS-R30.7). If the CRT
+modulus exceeds that interval, its least residue is its only possible
+representative there; residue zero would next occur at the modulus itself.
+This proves (XRS-R30.8)--(XRS-R30.9). $\square$
+
+### XRS-R30b. Displayed Complete-Cover Terminal Overflow
+
+On the displayed row (XRS-R28.0), `RWZ-R29d` gives
+
+```math
+\log_2X_{\mathrm{mech}}<74.963,
+\qquad
+X_{\mathrm{mech}}<2^{75}.
+\tag{XRS-R30.10}
+```
+
+In the `XRS-R28a` cube, impose
+
+```math
+\sigma_t=0
+\qquad(u-48\le t<u).
+\tag{XRS-R30.11}
+```
+
+Exact floor arithmetic gives
+
+```math
+|R_\star\cap[u-48,u-1]|
+=U_{u-1}-U_{u-49}=28.
+\tag{XRS-R30.12}
+```
+
+**Bound Result.** The remaining complete-cover legal subcube has dimension
+
+```math
+\boxed{(z-2)-28=z-30=80{,}448{,}749{,}275.}
+\tag{XRS-R30.13}
+```
+
+Every member has the same suffix $V_\star$ containing its final 48 one-bits.
+It begins at
+
+```math
+j_\star=m_{u-48}-1=n-78,
+\qquad
+|V_\star|=78,
+\qquad
+|V_\star|_1=48,
+\tag{XRS-R30.14}
+```
+
+and has relative one-positions
+$m_{u-48+h}-m_{u-48}$ for $0\le h<48$. Hence
+
+```math
+\rho(V_\star)
+=1{,}741{,}702{,}884{,}006{,}865{,}774{,}006{,}175,
+\tag{XRS-R30.15}
+```
+
+```math
+x_\star
+:=\operatorname{SufState}_{48}(V_\star)
+=59{,}958{,}649{,}911{,}026{,}739{,}466{,}949,
+\tag{XRS-R30.16}
+```
+
+with exact certificate
+
+```math
+\boxed{
+2^{78}x_\star-\rho(V_\star)
+=227{,}180{,}620{,}040{,}995{,}296{,}207{,}521\cdot3^{48},}
+\tag{XRS-R30.17}
+```
+
+and
+
+```math
+\boxed{2^{75}<x_\star<3^{48}.}
+\tag{XRS-R30.18}
+```
+
+Therefore every bridge in the subcube is zero-free:
+
+```math
+\boxed{D\nmid\rho(w(L^\sigma)).}
+\tag{XRS-R30.19}
+```
+
+**Proof.** Conditions (XRS-R30.11) fix the final 48 actual one-positions at
+$m_t-1$, giving (XRS-R30.14)--(XRS-R30.15). Any zero quotient must be
+congruent to $x_\star$ modulo $3^{48}$. Equations (XRS-R30.10) and
+(XRS-R30.18) leave no positive representative in the mechanical state
+interval. $\square$
+
+Define on this subcube
+
+```math
+\operatorname{TailJet}_{48}(L)
+:=
+\left(
+\operatorname{SuppPhaseCov}_{\ell_0}(L),
+V_{48}(w(L))
+\right).
+\tag{XRS-R30.20}
+```
+
+This observation is constant, while every free cube edge changes
+$\operatorname{EndRes}_D$ by the unit in (XRS-R28.4). Thus the endpoint
+residue does not factor through $\operatorname{TailJet}_{48}$. The zero
+predicate is instead identically zero on this particular carrier fiber and
+therefore factors there trivially.
+
+### XRS-R30c. Conditional Bounded-Tail Reduction
+
+**Status: Conditional on
+$\operatorname{Zero}_D=F\circ
+\operatorname{SuppPhaseCov}_{\ell_0}$.**
+
+**Bound Result.**
+
+Let $\mathcal V_{48}^{\mathrm{MD}}$ be the terminal words with 48 one-bits
+that occur for displayed-row rigid height-one monomer--dimer bridges. Then
+
+```math
+\boxed{
+V\in\mathcal V_{48}^{\mathrm{MD}}
+\Longrightarrow
+|V|\le144.}
+\tag{XRS-R30.21}
+```
+
+Every zero satisfies
+
+```math
+\boxed{
+V_{48}(w(L))\in\mathcal V_{48}^{\mathrm{MD}},
+\qquad
+1\le\operatorname{SufState}_{48}(V_{48}(w(L)))
+\le X_{\mathrm{mech}},}
+\tag{XRS-R30.22}
+```
+
+and
+
+```math
+\boxed{
+\frac{\rho(w(L))}{D}
+=\operatorname{SufState}_{48}(V_{48}(w(L))).}
+\tag{XRS-R30.23}
+```
+
+**Proof.** `XRS-R29` and `XRS-R27b` make every zero a height-one
+monomer--dimer bridge. Then
+$g_t=a_t+L_t-L_{t+1}\in\{0,1,2\}$, so 48 one-bits together with their
+terminal zero gaps occupy at most $48(1+2)=144$ positions. Since
+$3^{48}>2^{75}>X_{\mathrm{mech}}$, the suffix congruence in (XRS-R30.6)
+pins the only possible quotient, proving (XRS-R30.22)--(XRS-R30.23).
+$\square$
+
+This is a finite target-language reduction, not an exclusion of every
+terminal word and not an unconditional reduction of the zero problem.
+
+## XRS-R31. Boundary-Completion Lattices And Unit-Fiber Firewall
+
+**Status: Proved for the full positive coprime legal language and for every
+subdomain whose membership is determined by the declared support/phase
+carrier, including the displayed phase-cover survivor class.**
+
+Let $\mathcal D$ be such a domain, fix $b,c>0$, and for
+$q\in\operatorname{BoundaryJet}_{\ell;b,c}(\mathcal D)$ put
+
+```math
+\operatorname{CompFib}_{b,c}(q)
+:=
+\{L\in\mathcal D:
+\operatorname{BoundaryJet}_{\ell;b,c}(L)=q\}.
+\tag{XRS-R31.1}
+```
+
+Write the one-positions of $w(L)$ as
+
+```math
+0=p_0<p_1<\cdots<p_{u-1}<n.
+\tag{XRS-R31.2}
+```
+
+By `XRS-R22`, canonical legality is equivalent to
+$p_t\le m_t$, and $L_t=m_t-p_t$.
+
+### XRS-R31a. Finite Distributive Completion Fiber
+
+Suppose the fixed prefix has $r$ one-bits and the fixed final-$c$-one suffix
+begins at physical position $j$. The only potentially variable coordinates
+are $p_r,\ldots,p_{u-c-1}$ in $[b,j)$. Within the fiber,
+
+```math
+\begin{cases}
+p_t\text{ is fixed by the prefix or suffix},&t<r\text{ or }t\ge u-c,\\
+p_t=m_t,&t\notin\operatorname{supp}(L),\\
+b\le p_t<j,\quad p_t\le m_t-1,
+&t\in\operatorname{supp}(L)\text{ and }r\le t<u-c,\\
+p_{t-1}<p_t<p_{t+1}.&
+\end{cases}
+\tag{XRS-R31.3}
+```
+
+Coordinatewise minimum and maximum preserve these conditions. Hence every
+nonempty $\operatorname{CompFib}_{b,c}(q)$ is a finite distributive lattice.
+It is connected by moves
+
+```math
+p_t\longmapsto p_t-1,
+\qquad\text{equivalently}\qquad
+L_t\longmapsto L_t+1,
+\tag{XRS-R31.4}
+```
+
+that preserve the carrier and support.
+
+**Proof.** For two strictly increasing vectors $p,p'$,
+
+```math
+\min(p_{t+1},p'_{t+1})
+\ge\min(p_t,p'_t)+1,
+```
+
+and the same inequality holds for coordinatewise maximum. Fixed coordinates,
+intervals, and coordinatewise upper bounds are also preserved; coordinatewise
+min and max distribute. The finite fiber therefore has extremal vectors
+$p^-$ and $p^+$. For $p\ne p^-$, take the least variable $t$ with
+$p_t>p_t^-$. Every earlier coordinate agrees with $p^-$. If
+$p_t=p_{t-1}+1$, then
+$p_t=p_{t-1}^-+1\le p_t^-$, a contradiction. Lowering $p_t$ preserves the
+left inequality, loosens the right inequality, and preserves every other
+constraint. Iteration reaches $p^-$. $\square$
+
+### XRS-R31b. Unit Endpoint Edges
+
+**Bound Result.**
+
+For the move (XRS-R31.4), with $L'$ denoting the new bridge,
+
+```math
+\boxed{
+\rho(w(L'))-\rho(w(L))
+=-2^{p_t-1}3^{u-1-t},}
+\tag{XRS-R31.5}
+```
+
+so
+
+```math
+\boxed{
+\operatorname{EndRes}_D(L')-
+\operatorname{EndRes}_D(L)
+\in(\mathbb Z/D\mathbb Z)^\times.}
+\tag{XRS-R31.6}
+```
+
+**Proof.** In
+$\rho(w(L))=\sum_t2^{p_t}3^{u-1-t}$ only the $t$th term changes. Equation
+(XRS-R31.5) follows, and $\gcd(D,6)=1$ proves (XRS-R31.6). $\square$
+
+### XRS-R31c. Connected-Unit-Fiber Criterion
+
+Let $Q$ be any observation on a legal domain whose nonempty fibers are
+connected by unit endpoint edges. Then
+
+```math
+\boxed{
+\operatorname{Zero}_D=F\circ Q\text{ for some }F
+\iff
+\operatorname{Zero}_D(L)=1
+\Longrightarrow
+|Q^{-1}(Q(L))|=1.}
+\tag{XRS-R31.7}
+```
+
+In particular,
+
+```math
+\boxed{
+\begin{aligned}
+\operatorname{Zero}_D
+\text{ factors through }\operatorname{BoundaryJet}_{\ell;b,c}
+&\iff
+\text{every zero has a unique legal completion from its}\\
+&\qquad\text{support, prefix, and suffix}.
+\end{aligned}}
+\tag{XRS-R31.8}
+```
+
+At a zero-containing carrier value, factorization is therefore
+reconstructive; this does not make the observation injective elsewhere.
+
+**Proof.** If factorization holds and a non-singleton fiber contains a zero,
+the predicate is one throughout that fiber. Connectivity supplies an edge,
+whose two residues cannot both be zero by the unit hypothesis. Conversely,
+if zeros occur only in singleton fibers, label exactly their observation
+values by one. $\square$
+
+For any temporal set $J$, the partial-height observation
+
+```math
+\operatorname{HeightJet}_{\ell;J}(L)
+:=
+\left(
+\operatorname{SuppPhaseCov}_\ell(L),
+(L_t)_{t\in J}
+\right)
+\tag{XRS-R31.9}
+```
+
+has the same connected-lattice fibers: in one-position coordinates it merely
+fixes the corresponding $p_t$. Thus (XRS-R31.7) also gives
+
+```math
+\boxed{
+\operatorname{Zero}_D
+\text{ factors through }\operatorname{HeightJet}_{\ell;J}
+\iff
+\text{every zero is reconstructed by its support and observed heights}.}
+\tag{XRS-R31.10}
+```
+
+These statements classify the declared connected-unit carrier classes, not
+all nonlinear or integral-genealogical enrichments.
+
+## XRS-R32. Saturated Boundary Decoder And Completion Envelope
+
+**Status: Proved when $2^b3^c>X_{\mathrm{mech}}$ on the full legal language
+or a carrier-saturated domain containing every possible zero, including the
+displayed phase-cover survivor class. The decoder is an exact endpoint
+reformulation, not an exclusion theorem.**
+
+For a carrier value $q$, let
+
+```math
+x(q):=\operatorname{JetState}_{b,c}(q)
+\in[0,2^b3^c).
+\tag{XRS-R32.1}
+```
+
+The established fixed-length, fixed-weight injectivity used in `XRS-R23`
+implies that $x(q)D$ determines at most one length-$n$, weight-$u$ word.
+Write
+
+```math
+\operatorname{NumDec}_{n,u,D}(x)=W_x
+\tag{XRS-R32.2}
+```
+
+when that word exists. Explicitly, starting with $(N_0,k_0)=(xD,u)$, set
+
+```math
+w_i=[N_i]_2,
+\qquad
+(N_{i+1},k_{i+1})
+=
+\begin{cases}
+(N_i/2,k_i),&w_i=0,\\
+((N_i-3^{k_i-1})/2,k_i-1),&w_i=1,
+\end{cases}
+\tag{XRS-R32.3}
+```
+
+rejecting negative or nonintegral values, an unavailable one, or a terminal
+pair other than $(N_n,k_n)=(0,0)$.
+
+### XRS-R32a. Exact Zero Content And Reconstruction Scope
+
+**Bound Result.** Every boundary-completion fiber satisfies
+
+```math
+\boxed{
+\operatorname{CompFib}_{b,c}(q)\cap\{L:\operatorname{Zero}_D(L)=1\}
+=
+\begin{cases}
+\{L_x\},&
+\begin{array}{l}
+1\le x(q)\le X_{\mathrm{mech}},\\
+W_{x(q)}\text{ exists and is canonical legal},\\
+\operatorname{BoundaryJet}_{\ell;b,c}(L_x)=q,
+\end{array}\\[4mm]
+\varnothing,&\text{otherwise}.
+\end{cases}}
+\tag{XRS-R32.4}
+```
+
+In particular,
+
+```math
+\boxed{
+\left|
+\operatorname{CompFib}_{b,c}(q)\cap
+\{L:\operatorname{Zero}_D(L)=1\}
+\right|\le1.}
+\tag{XRS-R32.5}
+```
+
+Exact quotient pinning therefore reconstructs the aligned binary word
+without a decoded-orbit hypothesis. Such a hypothesis is needed only to
+interpret the reconstructed word as an actual Collatz orbit.
+
+**Proof.** `XRS-R30.6`--`XRS-R30.9` pin every zero quotient in the fiber to
+$x(q)$. Its numerator is $x(q)D$, which determines at most one word by the
+fixed-composition endpoint injection. The displayed conditions are exactly
+membership of that word in the carrier fiber. $\square$
+
+### XRS-R32b. Partial Retraction And Exact Trichotomy
+
+When $x(q)$ is in range and $W_{x(q)}$ exists and is canonical legal, define
+
+```math
+\operatorname{JetRetr}_{b,c}(q)
+:=
+\operatorname{BoundaryJet}_{\ell;b,c}(L_{x(q)}).
+\tag{XRS-R32.6}
+```
+
+On a zero-complete carrier-saturated domain,
+
+```math
+\boxed{
+\operatorname{JetRetr}_{b,c}^2
+=\operatorname{JetRetr}_{b,c},
+\qquad
+\operatorname{im}\operatorname{JetRetr}_{b,c}
+=\operatorname{Fix}\operatorname{JetRetr}_{b,c}
+=\operatorname{BoundaryJet}_{\ell;b,c}
+(\{L:\operatorname{Zero}_D(L)=1\}).}
+\tag{XRS-R32.7}
+```
+
+Therefore the row is zero-free exactly when
+$\operatorname{JetRetr}_{b,c}$ has empty domain. This is endpoint tautology:
+a defined decoder already constructs a legal zero, and the map retracts to
+its carrier value in one step.
+
+Exactly one of the following holds:
+
+```math
+\boxed{
+\begin{array}{ll}
+\mathrm I.&
+\operatorname{dom}\operatorname{JetRetr}_{b,c}=\varnothing
+\quad\text{(row exclusion)},\\
+\mathrm{II}.&
+\text{some zero carrier fiber is non-singleton}
+\quad\text{(zero-predicate nonfactorization)},\\
+\mathrm{III}.&
+\text{every zero carrier fiber is singleton}
+\quad\text{(factorization at reconstructive zero values)}.
+\end{array}}
+\tag{XRS-R32.8}
+```
+
+**Proof.** If the decoder is defined at $q$, its word has numerator
+$x(q)D$ and is a zero. At its carrier value $q'$, state saturation returns
+the same $x(q)$ and the same word, proving idempotence. Every zero supplies a
+fixed carrier value, proving (XRS-R32.7). If the domain is nonempty, either
+some zero fiber is non-singleton or all are singleton; `XRS-R31c` gives the
+two factorization dispositions. $\square$
+
+### XRS-R32c. Completion-Envelope Exclusion
+
+Let $p^-(q)$ and $p^+(q)$ be the coordinatewise extremal one-position
+vectors from `XRS-R31a`, and put
+
+```math
+\rho^\pm(q)
+:=
+\sum_{t=0}^{u-1}2^{p_t^\pm(q)}3^{u-1-t}.
+\tag{XRS-R32.9}
+```
+
+**Bound Result.** For every $L\in\operatorname{CompFib}_{b,c}(q)$,
+
+```math
+\boxed{
+\rho^-(q)\le\rho(w(L))\le\rho^+(q).}
+\tag{XRS-R32.10}
+```
+
+Consequently,
+
+```math
+\boxed{
+x(q)D\notin[\rho^-(q),\rho^+(q)]
+\Longrightarrow
+\operatorname{CompFib}_{b,c}(q)
+\cap\{L:\operatorname{Zero}_D(L)=1\}=\varnothing.}
+\tag{XRS-R32.11}
+```
+
+**Proof.** The endpoint numerator is strictly increasing in every
+one-position coordinate, so the lattice extrema minimize and maximize it. A
+zero in the saturated fiber would have numerator $x(q)D$. $\square$
+
+The interval is only an envelope; no assertion says that every interior
+integer is attained. No theorem currently proves (XRS-R32.11) for every hard
+carrier value.
+
+### XRS-R32d. Same-Carrier Descent Boundary
+
+There are no distinct $L',L\in\operatorname{CompFib}_{b,c}(q)$ with
+
+```math
+L'\subsetneq L,
+\qquad
+\operatorname{Zero}_D(L')=\operatorname{Zero}_D(L)=1.
+\tag{XRS-R32.12}
+```
+
+Indeed (XRS-R32.5) permits at most one zero in the fiber. Any proper neutral
+legal descent must therefore change the boundary carrier and independently
+preserve positivity, legality, neutrality, and decoding.
+
 ## Consequences And Exact Open Boundary
 
 The verified cross-row spine is
@@ -3405,10 +4472,11 @@ This file does **not** prove:
    eventual cofactor failure;
 5. full displayed-row exclusion, a strict total-correlation bound, or descent
    for the canonical arrays of `XRS-R22`; `XRS-R26` gives an exact anchored
-   path-cover condition for arbitrarily many edit bands, but does not prove
-   that every cycle-facing legal bridge violates that condition, while
-   `XRS-R24` shows that recutting and translation-blind summaries cannot
-   supply the missing global step;
+   path-cover condition for arbitrarily many edit bands, while `XRS-R28`
+   proves complete cover plus legality consistent and endpoint-aliased, and
+   `XRS-R30` excludes one exact complete-cover subcube by terminal-state
+   overflow, while `XRS-R31`--`XRS-R32` classify boundary-completion fibers
+   and their decoder but do not exclude an isolated target in every fiber;
 6. a coercive consequence or closure-sufficient lossy quotient of the
    information-complete displacement state in `XRS-R23`;
 7. that one cycle transports to any second cycle; or
@@ -3444,5 +4512,11 @@ This file does **not** prove:
 | XRS-R24 | 2026-08-25 D1 theoretical boundary round; `XRS-R22`, `EIS-R3`, cyclic convolution, support intersection, and finite Fourier inversion |
 | XRS-R25 | 2026-08-26 IA-14.1 absolute-phase return and verification audit; `XRS-R22` affine concatenation and `RWZ-R31` mechanical edit-span dispersion |
 | XRS-R26 | [2026-08-26 IA-14.1 phase-graph return audit](../IA14.1-phase-graph-audit.md); `RWZ-R20`, `RWZ-R32`--`RWZ-R33`, `XRS-R22`, and legal-bridge displacement coordinates |
+| XRS-R27 | [2026-08-27 IA-14.2 phase-carrier alias audit](../IA14.2-phase-alias-audit.md); `XRS-R26`, the legal-profile recurrence, the positive cell-mass identity, and $\gcd(D,6)=1$ |
+| XRS-R28 | [2026-08-27 IA-14.2 phase-carrier alias audit](../IA14.2-phase-alias-audit.md); `XRS-R26`--`XRS-R27`, exact displayed-row arithmetic, and legal monomer/cell weights |
+| XRS-R29 | [2026-08-27 IA-14.2 boundary-jet audit](../IA14.2-boundary-jet-audit.md); `XRS-R27` exact fixed-support carrier fibers and unit-edge connectivity |
+| XRS-R30 | [2026-08-27 IA-14.2 boundary-jet audit](../IA14.2-boundary-jet-audit.md); affine prefix/suffix evaluation, `RWZ-R29` mechanical state envelope, `XRS-R28` complete-cover cube, and independently reproduced exact integer certificate |
+| XRS-R31 | [2026-08-27 IA-14.2 completion-lattice audit](../IA14.2-completion-lattice-audit.md); `XRS-R22` canonical one-position legality, `XRS-R27` unit-cell mechanism, and coordinatewise lattice operations |
+| XRS-R32 | [2026-08-27 IA-14.2 completion-lattice audit](../IA14.2-completion-lattice-audit.md); `XRS-R20d`/`XRS-R23` fixed-composition endpoint injection, `XRS-R30` state saturation, and `XRS-R31` completion fibers |
 
-No external literature is newly imported by XRS-R1--XRS-R26.
+No external literature is newly imported by XRS-R1--XRS-R32.

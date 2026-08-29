@@ -1021,3 +1021,206 @@ canonical legality; or positive legal deletion forced by an over-covered path
 configuration. The contiguous perfect transversal
 $\mathcal B_\ell^{\mathrm{mech}}$ shows that factor cardinality alone cannot
 supply any of these connectors.
+
+## Entry 19: IA-14.2 Phase-Carrier Alias Boundary Integrated
+
+**Status: completed 2026-08-27; `XRS-R27`--`XRS-R28` promoted after
+claim-level, dependency, and symbol audit; no computation and no strategy
+reconciliation.**
+
+The return text is preserved, with only its terminal newline normalized, as
+[`IA14.2-phase-alias-20260827.txt`](../snapshots/IA14.2-phase-alias-20260827.txt),
+with attachment SHA-256
+`d10bf76f8e345571d2048edc9ed1353ad4693b8cd801368046aeb4863b53a0c4`
+and repository-copy SHA-256
+`5dd5288ca8f6ef179119f5c980110dc9eb569dc0af56dd9da755140cf737a2de`.
+The disposition and correction record is
+[`IA14.2-phase-alias-audit.md`](../IA14.2-phase-alias-audit.md).
+
+For an exact temporal support $S$, the legal fixed-support fiber has the
+all-one profile as coordinatewise minimum, an explicit maximum
+$1+U_t-U_a$ on each component, and a connected graph of legal
+support-preserving cell moves. The rooted transport-shadow carrier is
+constant on that fiber, but each graph edge changes the endpoint residue by
+a unit modulo $D$. Every fiber is therefore endpoint-aliased unless it is a
+singleton. Positivity makes the singleton fibers exactly height-one
+monomer--dimer supports, which are reconstructed by their support.
+
+Consequently, if the distinguished zero predicate factors through the
+support-enriched carrier, every zero is forced into the anchored
+monomer--dimer congruence of `XRS-R27.12`. This is conditional: no theorem
+currently proves that factorization, and the zero-facing domain is not
+unconditionally reduced to monomers and dimers.
+
+On the displayed row, complete rooted cover is legally realized by a
+$(z-2)$-dimensional fixed-support cube. It is also realized by distinct rigid
+height-one monomer supports. In both constructions the carrier is unchanged
+while endpoint residues differ by a unit. Thus the full endpoint-residue map
+and complete target-indicator vector do not factor through the phase carrier
+or its support enrichment, and complete cover plus legality alone cannot be
+contradictory.
+
+The received $\chi_D$, $Q_{\mathrm{ph}}$, and $Q_{\mathrm{supp}}$ were
+replaced by $\operatorname{EndRes}_D$,
+$\operatorname{PhaseCov}_\ell$, and
+$\operatorname{SuppPhaseCov}_\ell$. The broader small-row monomer criterion
+was not promoted. Endpoint-residue separation was not extended to the
+cofactor or carry denominator, and it does not establish nonfactorization of
+every separately fixed target predicate. The legality-only witnesses also do
+not rule out distinguished-alignment exclusion or target-conditioned
+positive descent.
+
+The return advances the IA-14.2 carrier-unavailability front and blocks one
+closure mechanism without closing the row. Its theory routes remain:
+
+1. derive a genuinely target-sensitive or genealogy-sensitive obstruction
+   inside complete-cover fixed-support fibers, including interior-height
+   aliases; or
+2. independently prove zero-predicate factorization through the support-
+   enriched carrier, then attack the anchored monomer--dimer endpoint
+   congruence without importing the endpoint, cofactor, or reconstructive
+   exact state.
+
+No computation is proposed. Direction 14.2, state packets, TODOs,
+priorities, and wider navigation remain unchanged in this ordinary
+post-return integration pass.
+
+## Entry 20: IA-14.2 Boundary-Jet Gate Integrated
+
+**Status: completed 2026-08-27; `XRS-R29`--`XRS-R30` promoted after
+claim-level, dependency, symbol, and exact-arithmetic audit; no probe and no
+strategy reconciliation.**
+
+The return text is preserved, with only its terminal newline normalized, as
+[`IA14.2-boundary-jet-20260827.txt`](../snapshots/IA14.2-boundary-jet-20260827.txt),
+with attachment SHA-256
+`5d170348e392cbd0dc68d97754fa807f9dabddfaeb238efe84d81003b9dac5de`
+and repository-copy SHA-256
+`f49b77c63466e233a9f10dfe59d7260b38f3ca554e0fbc418563c6b2200b2c82`.
+The disposition record is
+[`IA14.2-boundary-jet-audit.md`](../IA14.2-boundary-jet-audit.md).
+
+The exact fibers of $\operatorname{SuppPhaseCov}_\ell$ are the legal bridges
+with one fixed temporal support. Hence $\operatorname{Zero}_D$ factors
+through that carrier if and only if every zero lies in a singleton support
+fiber, equivalently is a rigid height-one monomer--dimer bridge. This sharpens
+Entry 19's one-way implication to an equivalence. Its complement is also
+exact: a zero in any deformable support fiber gives a same-carrier nonzero
+alias. The criterion concerns every member of a deformable fiber, including
+its height-one minimum, rather than only profiles whose own height exceeds
+one.
+
+The new boundary-jet gate uses affine prefix and suffix evaluation. A physical
+prefix of length $b$ fixes a zero quotient modulo $2^b$; the suffix containing
+the final $c$ one-bits fixes it modulo $3^c$. If the combined modulus exceeds
+$X_{\mathrm{mech}}$, the jets either exclude a zero by state overflow or pin
+its only possible quotient. Pinning reconstructs the word only on the decoded
+target-conditioned domain; the carrier remains noninjective on the full legal
+language.
+
+On the displayed row, fixing the final 48 temporal coordinates at height one
+in the `XRS-R28` cube removes exactly 28 toggles and leaves a complete-cover
+cube of dimension $z-30$. Its common final-48-one suffix has length 78 and
+forces
+
+```math
+x_\star=59{,}958{,}649{,}911{,}026{,}739{,}466{,}949
+>2^{75}>X_{\mathrm{mech}},
+```
+
+modulo $3^{48}$. The suffix numerator, residue, multiplier certificate, and
+all floor counts were independently reproduced exactly. The entire subcube
+is therefore zero-free. Its tail/support-phase observation is nevertheless
+constant while endpoint residues change by units on free edges: the endpoint
+map does not factor, whereas the distinguished zero predicate is trivially
+constant zero on this particular fiber.
+
+Conditional on zero factorization, each remaining zero has a final-48-one
+monomer--dimer suffix of length at most 144, and its suffix residue pins the
+only possible quotient. This is a finite target-language reduction, not an
+unconditional survivor reduction or an exclusion of every terminal word.
+
+The return's broader assertion that the phase carrier has reached its natural
+stop point is retained as a proposal rather than adopted strategy. The
+subcube theorem does not exclude the other terminal assignments, all
+complete-cover support fibers, or the displayed row, and it produces no
+neutral deletion. The next theoretical options proposed by the return are:
+
+1. exclude zeros or force neutral descent throughout every deformable
+   fixed-support fiber; or
+2. conditional on factorization, exclude or globally invalidate every
+   in-range bounded monomer--dimer terminal state.
+
+No computation is proposed. Direction 14.2, state packets, TODOs,
+priorities, and wider navigation remain unchanged pending an explicit
+strategy reconciliation.
+
+## Entry 21: IA-14.2 Completion-Lattice Method Boundary Integrated
+
+**Status: completed 2026-08-27; `XRS-R31`--`XRS-R32` promoted after
+claim-level, dependency, symbol, and scope audit; no probe and no strategy
+reconciliation.**
+
+The return text is preserved, with only its terminal newline normalized, as
+[`IA14.2-completion-lattice-20260827.txt`](../snapshots/IA14.2-completion-lattice-20260827.txt),
+with attachment SHA-256
+`60401a7868c00a53eea55d47896564fe87713f4e7588164704f55a75e7bb3a28`
+and repository-copy SHA-256
+`990249176a60e0dfeff2256ab8f0fb20f01ae8b68c48aead57c099e24e8d732a`.
+The disposition record is
+[`IA14.2-completion-lattice-audit.md`](../IA14.2-completion-lattice-audit.md).
+
+Fixing a support-enriched boundary jet fixes the prefix and suffix
+one-positions and leaves a finite distributive lattice of legal middle
+completions. The fiber is connected by one-position unit moves, and every
+edge changes the endpoint residue by a unit modulo $D$. The same structure
+survives after fixing any declared subset of bridge heights.
+
+This gives a general method-class firewall. On any such connected-unit
+carrier, $\operatorname{Zero}_D$ factors exactly when every zero lies in a
+singleton carrier fiber. A zero in a non-singleton fiber has a same-carrier
+nonzero alias; a singleton zero fiber reconstructs that word. The
+factorization conclusion is reconstructive at zero values only and does not
+make the carrier injective on the rest of the legal language.
+
+When $2^b3^c>X_{\mathrm{mech}}$, each boundary fiber contains at most one
+zero. The pinned quotient $x$ reconstructs the aligned word directly from
+$\rho(W)=xD$ by the established fixed-composition endpoint injection; no
+decoded-orbit hypothesis is needed for word reconstruction. The resulting
+numerator decoder is an idempotent partial retraction onto zero carrier
+values. This is exact but tautological for closure: a defined decoder already
+constructs a legal zero, so checking its domain restates endpoint membership
+unless an independent theorem rejects the candidate.
+
+Coordinatewise extremal completions provide the exact necessary envelope
+
+```math
+\rho^-(q)\le\rho(w(L))\le\rho^+(q).
+```
+
+A pinned target outside it excludes the entire carrier fiber. No theorem
+currently forces this mismatch for every hard value, and interval membership
+does not imply attainability. State saturation also proves that two distinct
+same-carrier zeros cannot exist, so any proper neutral legal descent must
+change carrier and independently preserve legality, positivity, neutrality,
+and decoding.
+
+The received completion-lattice successor is recorded as a plausible minor
+direction change, not adopted here. Its advantage is generality: it places
+the exact target inside the actual legal degrees of freedom rather than
+expanding a finite terminal program. Its unresolved obligations are still
+full-scale:
+
+1. independently exclude an isolated target vertex in every deformable hard
+   completion lattice, or force a carrier-changing comparable zero and
+   neutral descent; and
+2. exclude the rigid anchored monomer--dimer target, where the completion
+   lattice is already singleton.
+
+The claimed fixed-composition injectivity was not promoted as new; it is the
+existing `XRS-R20d` import used by `XRS-R23`. The literal $b=c=0$
+specialization was also removed because the integrated boundary-jet notation
+uses positive jet sizes; the support-only case remains `XRS-R29`.
+
+Direction 14.2, state packets, TODOs, priorities, and wider navigation remain
+unchanged pending the user's separate strategy reconciliation.

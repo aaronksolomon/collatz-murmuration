@@ -4523,6 +4523,91 @@ Source:
   cover or exclude the displayed row. Source:
   [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
 
+- **Fixed-support phase fibers and rigidity boundary (`XRS-R27`).** —
+  *Proved on every positive coprime legal row; the zero reduction is
+  conditional.* For each exact temporal support $S$, the legal fiber has
+  coordinatewise minimum $\mathbf1_S$, explicit componentwise maximum
+  $1+U_t-U_a$, and a connected graph of support-preserving single-cell
+  moves. The rooted phase carrier and its support enrichment are constant on
+  the fiber, while every fiber edge changes
+  $\operatorname{EndRes}_D=[\rho(w(L))]_D$ by a unit. A fiber is singleton
+  exactly when its components cross no internal $a_t=1$; positivity then
+  makes it a height-one monomer--dimer bridge. Hence the support-enriched
+  carrier is endpoint-aliased on every non-singleton fiber and reconstructive
+  on every singleton fiber. If the distinguished zero predicate factors
+  through that carrier, all zeros must lie in the monomer--dimer branch.
+  Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
+- **Complete-cover legal aliases (`XRS-R28`).** — *Proved on the displayed
+  first-surviving strict upper-record row at $\ell_0=z+24$.* The support
+  $[2,u-1]$ carries a $(z-2)$-dimensional legal cube whose transport shadow
+  is the complete physical circle and whose endpoint residue changes by a
+  unit on every cube edge. Complete cover also occurs in two distinct rigid
+  height-one monomer supports with unit-separated endpoint residues.
+  Therefore neither the endpoint-residue map nor the complete target-
+  indicator vector factors through the rooted phase carrier or its support
+  enrichment. This proves complete cover plus legality consistent; it does
+  not decide the distinguished zero predicate, cofactor, aligned-fiber
+  exclusion, or target-conditioned descent. Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
+- **Distinguished-zero support-factorization criterion (`XRS-R29`).** —
+  *Proved on every positive coprime legal row.* The exact fibers of
+  $\operatorname{SuppPhaseCov}_\ell$ are the legal fixed-support fibers.
+  Therefore the distinguished zero predicate factors through this carrier if
+  and only if every zero lies in a singleton fiber, equivalently is a rigid
+  height-one monomer--dimer bridge. Nonfactorization is equivalently witnessed
+  by a zero in a deformable support fiber together with a same-carrier
+  nonzero alias. The criterion includes height-one minima of deformable
+  fibers; it is not merely an exclusion of bridges whose own height exceeds
+  one. Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
+- **Boundary-jet state gate and terminal overflow (`XRS-R30`).** — *The
+  prefix/suffix congruence gate is proved on every positive coprime legal
+  row; the exact family exclusion is displayed-row.* A prefix of length $b$
+  and a suffix containing the final $c$ one-bits fix any zero quotient modulo
+  $2^b$ and $3^c$. When $2^b3^c>X_{\mathrm{mech}}$, their CRT state either
+  overflows the positive mechanical interval or uniquely pins the quotient;
+  the latter is reconstructive only on the decoded target-conditioned
+  domain. Freezing the final 48 temporal coordinates at height one in the
+  `XRS-R28` cube leaves a complete-cover cube of dimension $z-30$ whose
+  common terminal residue exceeds $2^{75}>X_{\mathrm{mech}}$, excluding the
+  entire subcube. The same tail carrier retains unit endpoint aliases while
+  its zero predicate is trivially constant zero. Conditional on `XRS-R29`
+  factorization, every zero reduces to a final-48-one monomer--dimer word of
+  length at most 144 with a uniquely pinned quotient. Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
+- **Boundary-completion lattices and unit-fiber firewall (`XRS-R31`).** —
+  *Proved on the full positive legal language and carrier-saturated
+  subdomains such as the displayed phase-cover survivor class.* Fixing a
+  support-enriched boundary jet leaves a finite distributive lattice of
+  middle one-position completions, connected by single-cell moves whose
+  endpoint changes are units modulo $D$. Hence the zero predicate factors
+  through the boundary jet exactly when every zero lies in a singleton
+  completion fiber; a non-singleton zero fiber gives a same-carrier nonzero
+  alias, whereas a singleton reconstructs the word at that zero value. The
+  same criterion holds after observing any declared subset of exact bridge
+  heights. This classifies these connected-unit carriers, not every possible
+  genealogical enrichment. Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
+- **Saturated boundary decoder and completion envelope (`XRS-R32`).** —
+  *Proved when $2^b3^c>X_{\mathrm{mech}}$ on a zero-complete,
+  carrier-saturated legal domain.* State saturation and fixed-composition
+  endpoint injectivity give at most one zero per boundary-completion fiber and
+  reconstruct its aligned binary word without an orbit-decoding hypothesis.
+  The induced numerator decoder is an idempotent partial retraction onto zero
+  carrier values, yielding the exact exclusion/nonfactorization/reconstructive
+  trichotomy; this is an endpoint-membership reformulation, not an independent
+  closure theorem. Coordinatewise extremal completions give a general
+  numerator-envelope exclusion gate, but no theorem makes it fail for every
+  hard carrier value. Since a saturated fiber contains at most one zero, any
+  proper neutral legal descent must change carrier. Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
 ### 1.2q Endpoint coverage and synchronization
 
 Source:
