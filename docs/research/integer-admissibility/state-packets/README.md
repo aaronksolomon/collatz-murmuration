@@ -26,7 +26,7 @@ $au-bz$ with the unreflected positive-mass weight, invalidating its
 Packet 13.2 is the coordinate-correct predecessor in the current packet line.
 Packet 13.3 is the frozen audited promotion of the comparative v2
 mathematical body supplied for the 2026-08-22 unification and direction-
-discernment return. Packet 13.4 is the current live working minor successor;
+discernment return. Packet 13.4 is the current live working minor predecessor;
 it is not frozen, promoted for use, or used in an external handoff. It
 restores the inherited `RE-R2` triangular-monodromy splitting theorem and now
 imports the audited `EIS-R26`--`EIS-R30` rational carry-torsor, cyclic carry-
@@ -45,12 +45,20 @@ theorem boundary only. Its
 [`provenance companion`](./ia-state-delta-13.4-provenance.md) records sources,
 exclusions, notation decisions, and validation. Neither artifact is part of
 Packet 13.4 or an external handoff.
-The packet line compresses
-the exact theorem state
-through `SZA-R22` and `SSR-R5`, retains the reviewed `SZA-E1` and `SSR-E1`
-finite boundaries, and presents the current Direction 12 theorem interfaces
-request-neutrally. Strategy, priorities, and work order stay outside the
-packet. The goal is not
+Packet 14 is under construction as the next direction-agnostic major state
+capture. Its live rebuild body is
+[`ia-state-packet-14.md`](./ia-state-packet-14.md), built in copy-first order:
+Packet 13.4, then the post-13.4 delta, then the later proved layers through
+`RWZ-R33`, `SZA-R23`, and `XRS-R32`. Its scope map is
+[`ia-state-packet-14-scope-map.md`](./ia-state-packet-14-scope-map.md).
+Packet 14 is not yet current, frozen, or approved for external handoff. The
+earlier compact first draft is frozen separately as
+[`ia-state-packet-14-draft-01.md`](./ia-state-packet-14-draft-01.md).
+
+The packet line compresses the exact theorem state, retains reviewed finite
+boundaries only at the stated threshold, and presents theorem interfaces
+without importing any research direction. Strategy, priorities, and work
+order stay outside the packet. The goal is not
 maximal compactness or exhaustive repository coverage. The goal is an
 accurate, clear, self-contained account of the full current theorem spine, the
 important open interfaces, and the historical routes whose failure still
@@ -75,6 +83,14 @@ A current state packet is:
 - **request-neutral and agnostic:** contain no work order, preferred next
   theorem, computational program, or instruction to preserve the current
   research architecture;
+- **direction-independent:** contain no direction epoch, active debt list,
+  priority, workstream state, compute phase, or preferred route. Directions
+  may cite a packet as theory context; a packet must not cite a directions
+  file or depend on one for meaning;
+- **boundary-complete:** state every materially distinct unresolved theorem
+  interface and classify explored routes as open, conditionally available,
+  insufficient, false, closed, or analytically unavailable at an exact
+  declared scope, without converting that classification into a work plan;
 - **status-disciplined:** distinguish proved, imported proved,
   computer-assisted proved, conditional, empirical, open, and negative
   statements; and
@@ -85,38 +101,61 @@ A current state packet is:
 Result codes provide provenance and stable addresses. They never substitute
 for a result's mathematical content.
 
-## Packet Structure
+## Modular Packet Workflow
 
-Use the smallest set of sections that presents the dependency spine
-coherently. Packet 09's organization is the default model:
+Packet 14 establishes the preferred modular construction workflow for major
+IA state packets. The drafter starts from the previous accepted packet state,
+adds the explicit delta layer, then adds later reviewed result layers. Only
+after every retained result has a home should the drafter trim, merge, or
+compact material.
 
-1. **Fast orientation.** State the problem, the principal equivalences or
-   layers, the sign/domain split, and the current mathematical endpoint. When
-   systematic misreading is likely, end the orientation with a compact
-   reading-boundary subsection instead of repeating those qualifications at
-   the end of the packet.
-2. **Exact setting and dictionary.** Define the common domain, canonical
-   notation, operators, normalizations, and recurring predicates once.
-3. **Theorem spine.** Present common established results in dependency order. Preserve
-   important inherited layers rather than showing only the newest workspace.
-4. **Current research layers.** Give each coherent downstream workspace
-   layer its own modular subsection, with its domain, imports, established
-   exports, exact limitations, and exported open-interface address. Add new
-   workspace layers here rather than embedding their results inside an open
-   interface.
-5. **Unresolved theoretical interfaces.** State exact open implications or
-   missing relations. Do not turn them into priorities or work assignments.
-   Reference established layer statements instead of repeating them here.
-6. **Closed, false, or insufficient routes.** Give compact exact
-   counterfamilies, nonimplications, or scope boundaries. Prefer formulas and
-   one decisive witness over historical narrative.
-7. **Promoted finite retention.** Keep empirical findings only after promotion
-   to a workspace empirical-results file, with exact domain, predicate,
-   result, and non-extrapolation boundary. Keep theorem-level exact finite
-   certificates separately labeled $[\mathrm{CAP}]$. Probe outcomes and
-   supporting evidence remain in workspace records.
-The numbering and section names may vary when the mathematics requires it.
-The dependency structure matters more than matching a rigid template.
+The durable body should be built in a working file until the user adopts it
+as the live packet. The packet body is theory-facing only. Source inventories,
+construction boundaries, review identities, repository navigation, hashes,
+and validation records belong in the same-number provenance companion.
+
+Each workspace represented in the packet gets one natural subsection in the
+core workspace section. New workspaces are added as new subsections there.
+Inactive, paused, superseded, or discontinued workspaces are retained only as
+compact mathematical dispositions, not as source-history paragraphs.
+
+Use the [canonical concept map](../ia-canonical-concept-map.md) together with
+the [canonical symbol glossary](../ia-canonical-symbol-glossary.md). The
+symbol glossary answers "what does this notation denote?" The concept map
+answers "what compact mathematical statement does this named mechanism
+license, and what inference does it not license?" A packet may cite a concept
+only after the relevant symbols are defined in the packet setup or locally in
+the workspace subsection.
+
+Independent review initiated by the human user is a promotion requirement for
+major or structurally rebuilt packets. The drafter should expect independent
+review to find context-loss, symbol, and relevance issues that are hard to
+catch from inside the drafting context. Review findings should be repaired in
+the working packet or recorded as unresolved promotion blockers.
+
+## Fixed Section Numbering
+
+Major modular packets should keep these section numbers stable:
+
+1. **General Setup.** Define the row/domain, legal surface, rooted/canonical
+   conversion, endpoint residue, zero predicate, positive-mass normalization,
+   sign and gcd branches, recurring carrier vocabulary, and other symbols
+   used across multiple workspace modules.
+2. **Workspace Modules.** Present the current theorem state by mathematical
+   workspace. Each subsection states the workspace domain, active imports,
+   compact formulas, exact nonclaims, and exported interface. New workspaces
+   become new subsections of Section 2.
+3. **Compact Inactive And Failed-Route Register.** Record obsolete,
+   insufficient, false, paused, or superseded routes only at their exact
+   mathematical stopping boundary, preferably as $A\not\Longrightarrow B$,
+   $A\Longleftrightarrow B$, or a finite certified exception.
+4. **Current Open Interfaces.** State the surviving open mathematical
+   interfaces as exact implications, missing relations, or target predicates.
+   Do not include priorities, work order, or strategy recommendations.
+
+Minor packet descendants may retain an older structure when rewriting would
+create more risk than value. A major rebuilt packet should use the fixed
+numbering unless the user explicitly approves a different architecture.
 
 ## Statement Test
 
@@ -166,9 +205,41 @@ merely to shorten the document.
   the result and make its dependencies or scope intelligible; canonical proofs
   remain in results and proof files.
 - Do not include computation plans, probe designs, artifact inventories,
-  reproduction commands, research priorities, or agent instructions.
+  reproduction commands, research priorities, direction epochs, active
+  debts, workstream status, route recommendations, or agent instructions.
 - Do not optimize for the shortest possible packet. Accuracy, mathematical
   continuity, and clarity take precedence over marginal token savings.
+
+### Long-Prose Compression Pass
+
+After the workspace rebuild and symbol/concept pass, run a prose-efficiency
+audit over paragraph blocks outside math fences. Packet 14 used four or more
+visual lines as the first-pass threshold; descendants may adjust the threshold
+only if the document's wrapping width changes materially.
+
+Classify each long prose block before editing:
+
+| Class | Repair |
+|---|---|
+| **Symbol-redundant** | Move the exact content into a displayed formula, equivalence, implication, nonimplication, or definition and leave only a short scope phrase. |
+| **Concept-dense** | Keep prose if it carries multiple conceptual links more compactly than notation, but trim repetition against adjacent displays. |
+| **Definition-heavy** | Prefer a local definition formula or a one-sentence typed definition immediately before first use. |
+| **Provenance/process** | Move to the provenance companion or process README; remove from the theory-facing packet body. |
+| **Grouping candidate** | Leave for the second reduction pass, where several related retained results may be merged under one descriptive symbolic statement. |
+
+The pass is not a word-count exercise. Its invariant is:
+
+```math
+\text{retained prose}
+\Longrightarrow
+\text{scope, typing, conceptual relation, or nonclaim not already carried by a formula}.
+\tag{SPPROC.1}
+```
+
+If a paragraph says in words exactly what the following display states, delete
+the prose redundancy. If a paragraph contains an undefined route phrase, either
+define it through the concept map or replace it by the compact mathematical
+claim that the route actually licenses.
 
 ## Packet And Provenance Companion
 
@@ -185,7 +256,10 @@ Decimal suffixes are part of the packet number, so Packet 12.1 uses
 The packet contains the mathematical state. The companion contains canonical
 source links, repository navigation, construction or revision boundaries,
 audit links, and validation records. A canonical-sources section belongs in
-the companion, not the packet body.
+the companion, not the packet body. A provenance companion may identify the
+historical theory return that supplied a claim, but it must not import a
+directions file as a mathematical source or make the packet depend on current
+strategy.
 
 The companion is not required to understand or use the packet. It exists so a
 repository maintainer can audit, update, or trace the compact statements.
@@ -223,7 +297,15 @@ a compact task prompt without editing the reusable packet body.
 
 | File | Role |
 |---|---|
-| [`ia-state-packet-13.4.md`](./ia-state-packet-13.4.md) | Current live WIP task-neutral successor; not yet frozen or promoted for use. |
+| [`ia-state-packet-14.md`](./ia-state-packet-14.md) | Live rebuilt Packet 14 draft using copy-first lineage from Packet 13.4, with delta and later layers appended before reduction. |
+| [`ia-sp14-modular-work.md`](./ia-sp14-modular-work.md) | Adopted modular Packet 14 working surface: fixed-section experiment organized by setup, workspace modules, compact inactive routes, and current open interfaces. |
+| [`ia-sp14-context-audit.md`](./ia-sp14-context-audit.md) | Context-loss, symbol-well-definedness, concept-map, and human-review repair audit for the modular Packet 14 workflow. |
+| [`ia-state-packet-14-draft-01.md`](./ia-state-packet-14-draft-01.md) | Frozen compact first SP14 draft; preserved as draft provenance, not governing the rebuilt packet. |
+| [`ia-state-packet-14-scope-map.md`](./ia-state-packet-14-scope-map.md) | Active theorem-intake, route-disposition, and open-interface map for the direction-agnostic Packet 14 build. |
+| [`ia-sp14-13.4-audit.md`](./ia-sp14-13.4-audit.md) | Earlier Packet-13.4 section/tag-range disposition audit; retained as construction provenance, not sufficient for final reduction. |
+| [`ia-sp14-final-disp-audit.md`](./ia-sp14-final-disp-audit.md) | Earlier post-13.4 source-disposition audit for the compact first draft; retained as construction provenance, not sufficient for final reduction. |
+| [`ia-state-provenance-14.md`](./ia-state-provenance-14.md) | Packet 14 construction provenance, source identities, audit sources, and validation record. |
+| [`ia-state-packet-13.4.md`](./ia-state-packet-13.4.md) | Live WIP predecessor to Packet 14; not frozen or promoted for use. |
 | [`ia-state-provenance-13.4.md`](./ia-state-provenance-13.4.md) | Mutable Packet-13.4 revision, lifecycle, sources, strategy boundary, and working validation record. |
 | [`ia-state-delta-13.4.md`](./ia-state-delta-13.4.md) | Draft theory-only register of new proved results after Packet 13.4; separate from the unchanged packet body. |
 | [`ia-state-delta-13.4-provenance.md`](./ia-state-delta-13.4-provenance.md) | Sources, exclusions, symbol reconciliation, and validation for the post-13.4 theory register. |
