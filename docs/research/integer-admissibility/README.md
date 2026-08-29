@@ -19,7 +19,8 @@ excluded legal channel.
   and row-scale transition hypothesis. It is explicitly non-theorem and does
   not replace the active direction.
 - [Compute directions](./compute-directions/) — program-level companion index;
-  no active companion.
+  [IA14.2-CDIR-06](./compute-directions/IA14.2-CDIR-06.md) is the active
+  absolute-phase rejection-frontier program; it authorizes no computation.
 - [Endpoint Image Tractability](./endpoint-image-tractability/) —
   recent chronological workspace and EIS theorem layer; its
   local program now isolates covariant boundary residuals and positive legal
@@ -79,9 +80,18 @@ excluded legal channel.
 - [Sparse zero-avoidance](./sparse-zero-avoidance/) — locally dormant completed
   program recording the failed developed Fourier, connector, window,
   one-level parent, and valuation-reset routes.
-- [State Packet 13.4](./state-packets/ia-state-packet-13.4.md) — current live
-  WIP task-neutral successor, kept byte-unchanged during Direction-14/14.1/14.2
-  activation and not yet frozen or promoted for use. It includes
+- [State Packet 14 draft](./state-packets/ia-state-packet-14.md) — live
+  rebuilt major packet body under construction; not current, frozen, or
+  approved for handoff. It now follows copy-first order from Packet 13.4, then
+  the post-13.4 delta, then later proved layers through `RWZ-R33`, `SZA-R23`,
+  and `XRS-R32`, before any reduction pass. Its
+  [scope map](./state-packets/ia-state-packet-14-scope-map.md) and
+  [construction provenance](./state-packets/ia-state-provenance-14.md) record
+  the build boundary and source identities. The earlier compact first draft is
+  frozen as
+  [SP14 draft 01](./state-packets/ia-state-packet-14-draft-01.md).
+- [State Packet 13.4](./state-packets/ia-state-packet-13.4.md) — live WIP
+  predecessor to Packet 14, not frozen or promoted for use. It includes
   the compact `RE-R2` monodromy dictionary and the audited rational carry-
   torsor, cyclic carry-section, exact ternary-genealogy, temporal-channel,
   and signed-rectification delta. Its
@@ -176,6 +186,7 @@ debt or canonical-conjecture registry is maintained.
 | [Historical and negative canonical results](./ia-canonical-historical-results.md) | Direction-shaping falsified claims, closed mechanisms, and reusable historical interfaces under their stable source codes. |
 | [Canonical provenance](./ia-canonical-results-provenance.md) | Construction history, imports, retained companions, source maps, and exact integration boundary. |
 | [Canonical symbol glossary](./ia-canonical-symbol-glossary.md) | Sole maintained registry for current results: persistent notation, types, coordinate conventions, historical aliases, and explicit no-symbol decisions. |
+| [Canonical concept map](./ia-canonical-concept-map.md) | Active draft registry for named IA mechanisms, with packet-compact mathematical statements, fuller explanations, and explicit nonclaim boundaries. |
 | [Canonical consolidation workspace](./canonical-results-consolidation/) | Current topology, classification, translation, provenance, and deterministic family build inputs; completed process waves are archived within it. |
 | [Theory result index](../theory-result-index.md) | Repository-wide index of named proved results and hypotheses. |
 

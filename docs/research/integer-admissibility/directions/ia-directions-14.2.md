@@ -2,7 +2,7 @@
 
 Date: 2026-08-26
 
-Status: active theorem-delta IA strategy; no numerical bounding work; no
+Status: active theorem-delta IA strategy; structurally directed bounds only;
 active compute companion; no computation authorized by this file
 
 Frozen predecessor:
@@ -22,19 +22,24 @@ and
 Maintained heuristic boundary:
 [`IA structural principles and heuristics`](../ia-structural-heuristics.md)
 
+Active compute companion:
+[`IA14.2-CDIR-06`](../compute-directions/IA14.2-CDIR-06.md); structural
+program only, with no phase authorized
+
 ## 1. Reconciliation Decision
 
 Direction 14.2 preserves Direction 14.1's full-determinant,
 distinguished-target, cyclic-legality, absolute-phase, and integral-genealogy
 architecture. It replaces the work policy.
 
-The program is not a numerical-bounds program. Existing numerical bounds are
-retained as proved historical results, but they are no longer active inputs,
-debts, objectives, progress measures, or success criteria. They may point to
-a structural phenomenon worth explaining; no future round may improve,
-combine, extrapolate, optimize, or extend them as an end in itself.
+The program is not a bound-led program. A bound is admissible when it is a
+direct component of an exact closure argument—for example, incompatible upper
+and lower rank inequalities forcing contradiction—or when a finite or
+quantitative exploration names the general principle, mechanism, or extension
+it is intended to expose. Range extension, constant improvement, or numerical
+optimization without that explicit theoretical target is not progress.
 
-Every theory round must work both ends of one proposed mechanism:
+Every theory round must consider both ends of one proposed mechanism:
 
 ```math
 \boxed{
@@ -47,10 +52,12 @@ Every theory round must work both ends of one proposed mechanism:
 \tag{IA-14.2.1}
 ```
 
-The two tracks are not competing programs. A closure theorem narrows the
-survivor that the intractability track must preserve; an exact insufficiency
-theorem prevents the closure track from spending further effort on a carrier
-that cannot determine the distinguished target.
+The two tracks are not competing programs and need not advance equally in
+every return. A closure theorem narrows the survivor that the intractability
+track must preserve; an exact insufficiency theorem prevents the closure track
+from spending further effort on a carrier that cannot determine the
+distinguished target. A discovery may also motivate a new theoretical route,
+provided its relation to both fronts and the exact row target is made explicit.
 
 ## 2. Exact Target And Current Hard Survivor
 
@@ -117,47 +124,47 @@ must satisfy
 ```
 
 This exact path-cover condition is necessary, not sufficient. Direction 14.2
-does not seek sharper sizes, counts, spans, support thresholds, component
-censuses, or related numerical consequences. It asks only whether the
-surviving path-cover class is structurally incompatible with closure, or
-whether the phase carrier is analytically incapable of proving that
-incompatibility.
+asks whether the surviving path-cover class is structurally incompatible with
+closure, whether the phase carrier is analytically incapable of proving that
+incompatibility, or whether a targeted finite or quantitative analysis exposes
+a general mechanism capable of extending beyond the displayed calculation.
 
-## 3. No-Bounds Firewall
+## 3. Structural Relevance Gate
 
-The following work is inadmissible under Direction 14.2:
+Quantitative or finite work is admissible in either of two roles:
 
-1. improving, extending, combining, or optimizing a numerical bound;
-2. deriving new support, height, span, rank, component-count, growth-rate,
-   asymptotic, resource, or finite-range estimates;
-3. treating a larger constant, stronger exponent, longer range, or sharper
-   census as progress toward exclusion or intractability;
-4. opening a computation whose purpose is to discover, test, or sharpen such
-   a bound;
-5. using existing numerical results as the main engine or discharge condition
-   of a new theory route; or
-6. presenting a row-specific arithmetic refinement without an independently
-   stated exact structural implication.
+1. **Closure squeeze.** The bound is an explicit premise in a route to exact
+   contradiction, row exclusion, or proper positive legal descent, including
+   incompatible inequalities such as $\operatorname{rank}>c$ and
+   $\operatorname{rank}<c$ on the same survivor.
+2. **Mechanism discovery.** The finite result or bound has an explicit general
+   principle, structural mechanism, conjectural extension, or theorem target,
+   together with a statement of how the finite work informs or tests it.
 
-Existing bounds may be cited only as pointers to a structural object,
-failure mode, alias, survivor, or conjectural exact mechanism. A new theorem
-is admissible only when its principal conclusion is qualitative and exact:
-nonexistence, incompatibility, descent, realizability, non-factorization,
-indistinguishability, reconstructiveness, or tautology.
+The following remain inadmissible: range extension, constant improvement,
+optimization, census enlargement, or empirical pattern collection as ends in
+themselves; treating a sharper number as progress without a closure or general
+mechanism target; and presenting row-specific arithmetic without explaining
+its proposed structural extension.
+
+Existing bounds may therefore serve as evidence, premises, or discovery tools
+when their exact theoretical role is stated. They do not independently prove
+exclusion or intractability.
 
 The exact emptiness statements (IA-14.2.O1)--(IA-14.2.O2) are not a bounding
 program. They are the Boolean row-exclusion target. Future prompts and
 returns must state them as emptiness or nonexistence, not disguise them as
 numerical inequalities.
 
-## 4. Mandatory Tandem-Round Protocol
+## 4. Paired-Consideration Protocol
 
 Every theory handoff must choose one exact carrier $Q$ attached to the current
 hard survivor. Examples include the rooted phase cover, a legal endpoint
 arrangement, a target-sensitive correlation structure, an affine-semigroup
 identity, an integral-genealogy relation, or a proposed lossy quotient.
 
-The same round must perform both tasks.
+The same round must address both questions, but it may make substantive
+progress on only one of them.
 
 ### 4.1 Closure task
 
@@ -195,25 +202,19 @@ indistinguishability, realizability, or equivalence theorem. Heuristic
 difficulty, lack of a proof, failed examples, and complexity estimates do not
 establish intractability.
 
-### 4.3 Required round return
+### 4.3 Round synthesis
 
-Every return must contain:
-
-1. the shared carrier $Q$ and exact survivor domain;
-2. the strongest proved closure implication, if any;
-3. the strongest proved exact insufficiency or realizability theorem, if any;
-4. the interaction between the two conclusions;
-5. the surviving premise after both attacks; and
-6. a route verdict: continue, narrow, bifurcate, or close the carrier.
-
-A one-sided return is incomplete. A closure attempt without an exact
-availability audit may not set the next route. An intractability claim without
-a simultaneous closure attempt may not close the route.
+Each return should identify the carrier and survivor domain, distinguish proved
+from conditional or heuristic claims, and explain what considering each front
+revealed. Equal progress or a theorem on both fronts is not required. The
+return may follow the strongest discovery, propose a new theoretical
+direction, or leave one front open, but it must state how that choice affects
+the other front and the exact row target.
 
 ## 5. Paired Front A — Mechanical Phase Survivor
 
-Use the abstract path-cover condition (IA-14.2.S1), not its numerical
-projections.
+Begin from the abstract path-cover condition (IA-14.2.S1). Its numerical
+projections enter only through the structural relevance gate in Section 3.
 
 ### Closure side
 
@@ -240,8 +241,10 @@ In the same round, seek an exact theorem showing one of:
 - the phase-cover statement is equivalent only to a necessary consequence
   and cannot factor the target predicate.
 
-This front receives one connector-or-unavailability round before its verdict
-is reconsidered. No refinement of its component arithmetic is admissible.
+This front receives a focused connector-or-unavailability round before its
+status is reconsidered. Component arithmetic may be developed only when it
+serves an explicit closure squeeze or a stated general mechanism and extension
+target.
 
 ## 6. Paired Front B — Target Alignment And Affine Identity
 
@@ -266,8 +269,9 @@ blind data, scalar recutting, and exact block state are already closed by
 rename their inputs.
 
 Fourier work is admitted only when it concerns exact labeled phase or an
-exact non-factorization of the cancellation predicate. Magnitude estimates
-and coefficient bounds are prohibited.
+exact non-factorization of the cancellation predicate. Magnitude estimates or
+coefficient bounds require an explicit contradiction target or a named general
+mechanism they are intended to expose.
 
 ## 7. Paired Front C — Lossy Quotient And Descent
 
@@ -306,26 +310,28 @@ route.
 | `IA-14.2/D2I` | Alignment-method unavailability | Prove that the target predicate does not factor through the proposed invariant or analytic language under its declared compositions. |
 | `IA-14.2/D3E` | Lossy closure or descent | Prove the full implication (IA-14.2.4E) with positivity and legality. |
 | `IA-14.2/D3I` | Quotient unavailability | Prove collision, non-factorization, reconstructiveness, or endpoint tautology for the same quotient. |
-| `IA-14.2/D4` | Tandem-round integrity | Supply both sides, their interaction, the surviving premise, and a route verdict in every theory return. |
+| `IA-14.2/D4` | Tandem-round consideration | Consider both fronts and explain their interaction; balanced progress or a theorem on each front is not required. |
 | `IA-14.2/D5` | Exact method-class intractability | For one fully specified observation algebra, prove composition-stable target nonidentifiability or exact equivalence to the original target predicate. |
-| `IA-14.2/D6` | Compute gate | Admit only a separately authorized exact structural falsification or realizability task serving both sides of a paired theorem; numerical bounding work is forbidden. |
+| `IA-14.2/D6` | Compute gate | Admit only a separately authorized task with an explicit closure or general-principle target, exact witnesses, and a stated extension or falsification role. |
 
 Work order:
 
-1. run Front A once as a connector-or-unavailability round;
-2. route its exact survivor into Front B rather than refining phase-graph
-   arithmetic;
+1. run Front A as a connector-or-unavailability round while allowing
+   structurally targeted quantitative discoveries;
+2. route its exact survivor or newly exposed general mechanism into Front B
+   rather than refining phase-graph arithmetic without a theorem target;
 3. introduce Front C only for a demonstrably proper quotient with both paired
    tasks stated;
 4. develop `D5` from exact observation algebras, never from resource or
    numerical lower bounds; and
-5. reject any handoff that does not satisfy `D4`.
+5. require every handoff to consider both fronts under `D4`, without forcing a
+   balanced or predetermined return structure.
 
 ## 9. Route Verdicts And Stop Rules
 
-A carrier continues only if the paired round proves either a stronger exact
-closure implication or an exact unavailability theorem that materially
-narrows the admissible closure mechanism.
+A carrier continues when the round proves a stronger exact closure implication,
+an exact unavailability theorem, or a finite or quantitative result that
+materially exposes a stated general mechanism or extension target.
 
 A carrier closes when:
 
@@ -333,9 +339,10 @@ A carrier closes when:
 - its target-sensitive completion reconstructs the word or restates the
   endpoint identity;
 - legal realizability defeats the proposed contradiction;
-- it supplies neither an exact closure advance nor an exact analytic-
-  availability boundary in the paired round; or
-- further work would consist of numerical refinement.
+- it supplies neither an exact advance nor a credible explicit general
+  mechanism target after both fronts are considered; or
+- further work would consist only of numerical refinement without a closure
+  squeeze or structural-extension purpose.
 
 Full-row exclusion is claimed only after (IA-14.2.O1) or (IA-14.2.O2) is
 proved, directly or through a valid proper descent. Full-row intractability is
@@ -345,21 +352,19 @@ undecidability or generic computational hardness.
 
 ## 10. Computation Boundary
 
-There is no active compute companion. Frozen `IA14-CDIR-05` remains the exact
-finite reference audit; no unrun phase transfers.
+The active
+[`IA14.2-CDIR-06`](../compute-directions/IA14.2-CDIR-06.md) uses the exact
+boundary-jet and completion-lattice carrier of `XRS-R27`--`XRS-R32`. It tests
+whether the full-$D$ target can be rejected by an exact absolute-boundary
+certificate before the carrier becomes reconstruction-complete, with the
+opposite outcome routed as a finite model of the reconstructive wall.
 
-A future `IA14.2-CDIR-06` may be proposed only after a paired theory round
-defines:
-
-1. one exact carrier and survivor domain;
-2. the closure statement the task could falsify;
-3. the intractability or realizability statement it could falsify;
-4. exact witnesses preserved for both outcomes; and
-5. a nonnumerical stop rule.
-
-Any such companion still requires explicit user authorization. It may seek an
-exact counterexample, alias, realizability certificate, or symbolic identity.
-It may not estimate, optimize, extend, or search for numerical bounds.
+The companion supplies the `IA-14.2/D6` carrier, paired falsification targets,
+preserved witnesses, phase dependencies, covariant planted-target controls,
+and structural stop rules. It is not a preregistration or authorization. Every
+concrete phase requires a workspace-local preregistration and separate
+explicit user authorization. Frozen `IA14-CDIR-05` remains the exact finite
+reference audit; no unrun phase transfers.
 
 ## 11. Frozen And Removed Direction-14.1 Work
 
@@ -367,14 +372,16 @@ Direction 14.1 is frozen with its exact theorem boundary intact. Its
 absolute-phase, affine-identity, and proper-loss closure routes survive only
 through the paired fronts above.
 
-The following are removed from the active program:
+The following are removed from the active program as standalone goals:
 
-- numerical refinement of `RWZ-R31`--`RWZ-R33` or `XRS-R25`--`XRS-R26`;
-- support, height, span, rank, plateau, scale, and component-count bounding;
-- magnitude-only Fourier work;
-- aggregate resource-budget lower bounds;
-- broader finite or higher-row searches intended to suggest a bound; and
-- any theory round addressing only closure or only intractability.
+- numerical refinement of `RWZ-R31`--`RWZ-R33` or `XRS-R25`--`XRS-R26`
+  without an explicit contradiction or general-mechanism target;
+- support, height, span, rank, plateau, scale, component-count, Fourier, or
+  resource bounding pursued only for a sharper number;
+- broader finite or higher-row searches without a named structural principle,
+  falsification purpose, and intended extension; and
+- theory rounds that ignore rather than merely fail to advance one of the two
+  fronts.
 
 State Packet 13.4 remains byte-unchanged. The post-13.4 theorem register
 remains mathematical provenance and does not govern this strategy.

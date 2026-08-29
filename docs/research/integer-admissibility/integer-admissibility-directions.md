@@ -10,25 +10,28 @@ The active IA strategy is
 [`directions/ia-directions-14.2.md`](./directions/ia-directions-14.2.md).
 
 Direction 14.2 is the paired closure--intractability hard-edge epoch. Every
-theory round must attack one shared carrier from both sides: push the current
+theory round must consider one shared carrier from both sides: push the current
 hard survivor toward exact full-row exclusion or proper legal descent, and
-simultaneously test whether that carrier can analytically determine the
-distinguished target. Numerical bounding work is prohibited. Existing bounds
-may point toward an exact structural question but are not active inputs,
-objectives, progress measures, or discharge conditions. The accepted policy
-is preserved in the
+test whether that carrier can analytically determine the distinguished target.
+The fronts need not advance equally. Quantitative or finite work is admitted
+when it serves an explicit closure squeeze or names the general principle,
+mechanism, or extension it is intended to expose; numerical refinement alone
+is not progress. The accepted policy is preserved in the
 [`14.2 reset`](./snapshots/ia14.2-paired-reset-2026-08-26.md). The original
 reset and its immediate review are preserved in the
 [`hard-edge snapshot`](./snapshots/ia-hard-edge-reset-2026-08-25.md) and
 [`target-activation review`](./snapshots/ia14-review-2026-08-25.md).
 
-There is no active compute companion. Frozen
+The active compute companion is
+[`IA14.2-CDIR-06`](./compute-directions/IA14.2-CDIR-06.md). It tests whether
+exact absolute prefix--suffix information rejects every full-$D$ target before
+the boundary-completion carrier becomes reconstruction-complete, and routes
+the opposite outcome as a finite model of the reconstructive wall. It defines
+a structural program only: every phase still requires a workspace-local
+preregistration and separate explicit user authorization. Frozen
 [`IA14-CDIR-05`](./compute-directions/IA14-CDIR-05.md) completed HC-0; its
 later cut-typing, exact-state, recutting, and phase-blind premises were
-analytically resolved or closed by `XRS-R22`--`XRS-R24`. A successor
-`IA14.2-CDIR-06` may be proposed only from a paired theory round with exact
-closure and intractability falsification targets and a nonnumerical stop rule;
-it still requires separate user authorization.
+analytically resolved or closed by `XRS-R22`--`XRS-R24`.
 
 The frozen immediate predecessor is
 [`directions/ia-directions-14.1.md`](./directions/ia-directions-14.1.md).
