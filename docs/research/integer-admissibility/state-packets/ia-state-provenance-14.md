@@ -1,21 +1,21 @@
 # IA State Packet 14 — Construction Provenance
 
-Date: 2026-08-27
+Date: 2026-08-29
 
-Status: active provenance companion for Packet 14 construction; no Packet 14
-handoff artifact has yet been declared current
+Status: active provenance companion for current canonical Packet 14; the
+packet was promoted on 2026-08-29 but has not been sent or frozen
 
 ## 1. Construction Boundary
 
 Packet 14 is a major standalone refresh, not a decimal continuation of the
-Packet-13 compression architecture. It will consolidate the verified theory
-state now split between Packet 13.4, its post-packet delta, and the later
+Packet-13 compression architecture. Its canonical body consolidates the
+verified theory state from Packet 13.4, its post-packet delta, and the later
 absolute-phase, canonical-cube, carrier-fiber, and boundary-completion
 theorems.
 
-The governing construction map is
+The completed construction map is
 [`ia-state-packet-14-scope-map.md`](./ia-state-packet-14-scope-map.md).
-The packet body will be direction-agnostic. No directions file, active debt
+The packet body is direction-agnostic. No directions file, active debt
 list, priority statement, compute phase, or work-ledger recommendation is a
 mathematical source for the build.
 
@@ -23,11 +23,16 @@ mathematical source for the build.
 
 | Artifact | SHA-256 | Role |
 |---|---|---|
-| [`ia-state-packet-14.md`](./ia-state-packet-14.md) | `9a68f07e832faa8bf31deb16bd35b0aa86235035335a627a38b9c25115d9016a` | Rebuilt draft body using copy-first lineage: Packet 13.4 body, then post-13.4 delta layer, then later non-delta layers; 4,531 lines and 11,949 words; not current or handoff-approved. |
+| [`ia-state-packet-14.md`](./ia-state-packet-14.md) | `5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5` | Current canonical Packet 14; 3,659 lines, 7,733 words, 279 unique display tags, and 558 balanced fences; promoted on 2026-08-29, but not sent or frozen. |
+| [`ia-sp14-modular-work.md`](./ia-sp14-modular-work.md) | `44d3806894f5815af82c31a8fd331c7cb7f540434a79f56883411ec7994a2cd3` | Preserved reviewed modular construction surface; 3,659 lines, 7,735 words, 279 unique display tags, and 558 balanced fences. Its mathematical body is byte-identical to the canonical packet after the title and two-line status statement. |
+| [`archive/ia-sp14-additive-build.md`](./archive/ia-sp14-additive-build.md) | `9a68f07e832faa8bf31deb16bd35b0aa86235035335a627a38b9c25115d9016a` | Superseded additive rebuild preserved byte-identically: Packet 13.4 body, then post-13.4 delta layer, then later non-delta layers; 4,531 lines and 11,949 words. |
 | [`ia-state-packet-14-draft-01.md`](./ia-state-packet-14-draft-01.md) | `acd9165b3e094d30a834f52632561d986784dd71e78828f9b5810e8b4fc3a6e0` | Frozen compact first SP14 draft; preserved as draft provenance, not governing the rebuilt packet body. |
-| [`ia-state-packet-14-scope-map.md`](./ia-state-packet-14-scope-map.md) | `284f5b9cdb58bc15bcc9257ee8972b9d929c75cbadae1bc8ef2d15e43d07adf8` | Active construction and theorem-disposition map; 256 lines and 1,724 words. |
+| [`ia-state-packet-14-scope-map.md`](./ia-state-packet-14-scope-map.md) | `d409fedc66f0a57badbf6358111d09cae5a67954d941b39a19ac1e2b721e81e4` | Completed construction and theorem-disposition record; 257 lines and 1,725 words. |
 | [`ia-sp14-13.4-audit.md`](./ia-sp14-13.4-audit.md) | `5216f6c2145b12d01b2aa4a771c6fab2abb90c2edc7ee737afa48c3814dacf3e` | Superseded Packet-13.4 section/tag-range audit for the compact first SP14 draft; 156 lines and 1,741 words. |
 | [`ia-sp14-final-disp-audit.md`](./ia-sp14-final-disp-audit.md) | `93aabfd1c49ecd130e3b0833715d9e68bc3a7a08faf0964ffdefd52c49388abe` | Superseded post-13.4 source-disposition audit for the compact first SP14 draft; 92 lines and 940 words. |
+| [`ia-sp14-context-audit.md`](./ia-sp14-context-audit.md) | `d1eff00435b61cb585ce24946e475a27808fc4aaa0f4b1f44c8684dc42188205` | Context-loss, symbol, and well-definedness audit with the final compression supersession; 422 lines and 1,661 words. |
+| [`ia-sp14-formula-audit.md`](./ia-sp14-formula-audit.md) | `0db9f031c1766e1bb496f99300d459d7d57113be02d94e5d1ee35ceaa2924e2f` | Complete 279-formula source, domain, hypothesis, quantifier, and status crosswalk; 192 lines and 2,433 words. |
+| [`ia-sp14-compression-audit.md`](./ia-sp14-compression-audit.md) | `ef31280bfad13a3a2f92d9a811a785768c935d6e5356aa89f2f3200f715a511a` | Complete 102-block, two-line-threshold compression disposition; 105 lines and 1,122 words. |
 | [`ia-state-packet-13.4.md`](./ia-state-packet-13.4.md) | `dee14ce05ff9621cc8148d39ff7913b135e77b2f7837bc886dbf7ecb86bf1b40` | Standalone inherited theorem spine; 3,424 lines and 9,257 words. |
 | [`ia-state-delta-13.4.md`](./ia-state-delta-13.4.md) | `bf7444806b44f9388617b04ffcd47a1f6a24be1f6079659238bc00b51f6b0290` | Verified post-13.4 compact intake through `EIS-R34`, `XRS-R24`, and `BHC-R13`; 942 lines and 2,178 words. |
 
@@ -35,9 +40,11 @@ Packet 13.4 and the delta remain unchanged construction sources. The compact
 first SP14 draft has been frozen at
 [`ia-state-packet-14-draft-01.md`](./ia-state-packet-14-draft-01.md) because
 it removed too much predecessor material before a result-by-result reduction
-audit. The live Packet 14 body has been restarted in the safer order: copy
-Packet 13.4, append the post-13.4 delta, append later non-delta result
-layers, and only then begin trimming.
+audit. The additive rebuild was reduced result by result into the modular
+construction surface without changing the predecessor or delta sources. On
+2026-08-29 the user authorized official promotion: that reviewed mathematical
+body was copied to the canonical path, its four-line identity/status front
+matter was changed, and the additive rebuild was archived unchanged.
 
 ## 3. Canonical Theorem Sources At Intake
 
@@ -102,46 +109,32 @@ commentary, if any, is excluded from Packet 14.
 
 ## 6. Validation Record
 
-The construction checkpoint has completed the following:
+The current canonical packet has completed the following:
 
-- state-packet contract revised to make direction independence and the
-  one-way directions-to-packet reference rule explicit;
-- complete new-result intake ceiling identified;
-- comprehensive open-interface and explored-route map drafted;
-- initial draft Packet 14 body created with `EIS-R34` retained as a rooted-ball
-  endpoint-neighborhood layer;
-- Packet-13.4 section/tag-range audit completed and linked, with missing
-  inherited-spine formulas repaired in Packet 14;
-- final post-13.4 source-disposition audit completed and linked, with the
-  physical-cut defect factorization and target-correlation equivalence
-  repaired in Packet 14;
-- packet-body provenance/process language removed or converted to
-  theory-facing scope statements;
-- compact first SP14 draft frozen as `ia-state-packet-14-draft-01.md`;
-- live SP14 body restarted from a Packet-13.4 copy and expanded in additive
-  order with the post-13.4 delta followed by later non-delta result layers;
-- modular Packet-14 rebuild workflow adopted on the working surface
-  `ia-sp14-modular-work.md`, with fixed sections for setup, workspace
-  modules, compact inactive/failed routes, and current open interfaces;
-- `ia-sp14-context-audit.md` opened as the context-loss, concept-map, and
-  independent-review repair record for the modular workflow;
-- baseline, draft-body, and canonical-source identities recorded;
-- after additive rebuild, duplicate equation-tag check returned no duplicate
-  tags in the rebuilt draft body;
-- Markdown fence counts are even: rebuilt draft packet $734$ fences, frozen
-  compact draft $138$ fences, scope map $14$ fences, and the audits and
-  provenance have no fenced blocks;
-- local-link validation over the packet, scope map, Packet-13.4 audit,
-  final disposition audit, provenance, packet-directory README, and IA README
-  returned all local links resolved;
-- `git diff --check` over the edited SP14 construction files returned no
-  whitespace errors; and
-- no predecessor packet, delta, result file, direction, or compute artifact
-  modified by this SP14 scope/provenance checkpoint; pre-existing local edits
-  in those files are outside this checkpoint's construction boundary.
+- result-by-result disposition over Packet 13.4, the post-13.4 delta, and the
+  later theorem layer;
+- a source-identity-pinned crosswalk of every retained formula, including
+  hypotheses, domains, quantifiers, status, and exact scope;
+- a second BHC claim pass and the complete standalone-symbol inventory;
+- numerical retention under the symbolic-bound/strongest-consequence rule;
+- an exhaustive compression audit of all 102 baseline prose blocks exceeding
+  two physical lines, leaving 30 individually justified concept-dense blocks;
+- 279 unique `MW14.*` display tags with no duplicates and complete formula-
+  audit coverage;
+- 558 balanced Markdown fences and 31 matched mathematical environment pairs;
+- the research-math repair check over the canonical packet, modular
+  construction surface, and active audit files;
+- local source-identity, reference, and Markdown-link checks;
+- `git diff --check` with no whitespace errors;
+- canonical and construction-artifact identities, counts, and audit identities
+  in Section 2 above; and
+- exact body comparison confirming that the promoted packet and reviewed
+  modular surface differ only in the title and two-line status statement.
 
-Before promotion, run a result-by-result reduction audit over every
-`IA-SP13-*` label and every appended delta/later theorem label, then rerun and
-record current Packet 14 hash, line and word counts, equation-tag uniqueness,
-balanced fences, local-reference resolution, local-link validation,
-research-math repair result, and diff-whitespace result.
+The old additive build remains byte-identical at
+[`archive/ia-sp14-additive-build.md`](./archive/ia-sp14-additive-build.md), and
+the reviewed modular surface remains available at
+[`ia-sp14-modular-work.md`](./ia-sp14-modular-work.md). Canonical Packet 14 is
+current but not sent or frozen. Per the packet-line rule, byte freezing occurs
+only after the user initiates sending the exact completed file; promotion and
+validation do not authorize a freeze.

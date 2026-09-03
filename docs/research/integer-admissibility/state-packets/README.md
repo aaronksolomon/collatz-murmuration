@@ -26,8 +26,8 @@ $au-bz$ with the unreflected positive-mass weight, invalidating its
 Packet 13.2 is the coordinate-correct predecessor in the current packet line.
 Packet 13.3 is the frozen audited promotion of the comparative v2
 mathematical body supplied for the 2026-08-22 unification and direction-
-discernment return. Packet 13.4 is the current live working minor predecessor;
-it is not frozen, promoted for use, or used in an external handoff. It
+discernment return. Packet 13.4 is the live working minor predecessor to
+Packet 14; it is not frozen, promoted for use, or used in an external handoff. It
 restores the inherited `RE-R2` triangular-monodromy splitting theorem and now
 imports the audited `EIS-R26`--`EIS-R30` rational carry-torsor, cyclic carry-
 section, exact ternary-genealogy, and signed-rectification layer together with
@@ -45,15 +45,21 @@ theorem boundary only. Its
 [`provenance companion`](./ia-state-delta-13.4-provenance.md) records sources,
 exclusions, notation decisions, and validation. Neither artifact is part of
 Packet 13.4 or an external handoff.
-Packet 14 is under construction as the next direction-agnostic major state
-capture. Its live rebuild body is
-[`ia-state-packet-14.md`](./ia-state-packet-14.md), built in copy-first order:
-Packet 13.4, then the post-13.4 delta, then the later proved layers through
-`RWZ-R33`, `SZA-R23`, and `XRS-R32`. Its scope map is
-[`ia-state-packet-14-scope-map.md`](./ia-state-packet-14-scope-map.md).
-Packet 14 is not yet current, frozen, or approved for external handoff. The
-earlier compact first draft is frozen separately as
+Packet 14 is the current direction-agnostic major state capture. Its canonical
+body is [`ia-state-packet-14.md`](./ia-state-packet-14.md), promoted from the
+reviewed [`modular construction surface`](./ia-sp14-modular-work.md) on
+2026-08-29 after completion of the formula and compression audits listed
+below. It has not been sent or frozen. The superseded additive build is
+preserved unchanged as
+[`archive/ia-sp14-additive-build.md`](./archive/ia-sp14-additive-build.md),
+and the earlier compact first draft remains frozen separately as
 [`ia-state-packet-14-draft-01.md`](./ia-state-packet-14-draft-01.md).
+The compact
+[`theory delta through IA 14.5`](./ia-state-delta-14.5.md) supplements Packet
+14 with `EIS-R35`--`EIS-R36`, `RWZ-R34`, and the `XRS-R33`--`XRS-R34`
+boundary-lift and normalized-slack laws promoted through `SG-0P`. It contains
+no strategy, probe outcome, or work order and is not a standalone packet or
+external handoff.
 
 The packet line compresses the exact theorem state, retains reviewed finite
 boundaries only at the stated threshold, and presents theorem interfaces
@@ -113,6 +119,10 @@ The durable body should be built in a working file until the user adopts it
 as the live packet. The packet body is theory-facing only. Source inventories,
 construction boundaries, review identities, repository navigation, hashes,
 and validation records belong in the same-number provenance companion.
+
+Validation and adoption do not by themselves authorize byte freezing. Freeze
+a promoted packet only after the user initiates sending that exact file; the
+sent bytes then determine the frozen identity.
 
 Each workspace represented in the packet gets one natural subsection in the
 core workspace section. New workspaces are added as new subsections there.
@@ -217,6 +227,10 @@ audit over paragraph blocks outside math fences. Packet 14 used four or more
 visual lines as the first-pass threshold; descendants may adjust the threshold
 only if the document's wrapping width changes materially.
 
+The final modular Packet-14 promotion pass uses the stricter threshold of
+more than two visual lines and records every disposition in its compression
+audit.
+
 Classify each long prose block before editing:
 
 | Class | Repair |
@@ -297,11 +311,17 @@ a compact task prompt without editing the reusable packet body.
 
 | File | Role |
 |---|---|
-| [`ia-state-packet-14.md`](./ia-state-packet-14.md) | Live rebuilt Packet 14 draft using copy-first lineage from Packet 13.4, with delta and later layers appended before reduction. |
-| [`ia-sp14-modular-work.md`](./ia-sp14-modular-work.md) | Adopted modular Packet 14 working surface: fixed-section experiment organized by setup, workspace modules, compact inactive routes, and current open interfaces. |
+| [`ia-state-packet-14.md`](./ia-state-packet-14.md) | Current canonical Packet 14, promoted from the reviewed modular body on 2026-08-29; not sent or frozen. |
+| [`ia-state-delta-14.5.md`](./ia-state-delta-14.5.md) | Compact theory-only supplement to Packet 14 through `XRS-R34`, promoted through the `SG-0P` audit. |
+| [`ia-state-delta-14.5-provenance.md`](./ia-state-delta-14.5-provenance.md) | Source identities, intake boundary, compression dispositions, and validation for the theory delta through IA 14.5. |
+| [`ia-sp14-modular-work.md`](./ia-sp14-modular-work.md) | Preserved reviewed modular construction surface whose mathematical body was promoted to canonical Packet 14. |
+| [`archive/ia-sp14-additive-build.md`](./archive/ia-sp14-additive-build.md) | Superseded additive Packet-14 rebuild preserved byte-identically as construction provenance. |
 | [`ia-sp14-context-audit.md`](./ia-sp14-context-audit.md) | Context-loss, symbol-well-definedness, concept-map, and human-review repair audit for the modular Packet 14 workflow. |
+| [`ia-sp14-formula-audit.md`](./ia-sp14-formula-audit.md) | Complete retained-formula source, hypothesis, quantifier, domain, and status crosswalk for the modular Packet 14 candidate. |
+| [`ia-sp14-compression-audit.md`](./ia-sp14-compression-audit.md) | Complete two-line-threshold block disposition for the modular Packet 14 candidate. |
+| [`ia-sp14-repair-todo.md`](./ia-sp14-repair-todo.md) | User-requested local repair and promotion checklist; not a general research queue. |
 | [`ia-state-packet-14-draft-01.md`](./ia-state-packet-14-draft-01.md) | Frozen compact first SP14 draft; preserved as draft provenance, not governing the rebuilt packet. |
-| [`ia-state-packet-14-scope-map.md`](./ia-state-packet-14-scope-map.md) | Active theorem-intake, route-disposition, and open-interface map for the direction-agnostic Packet 14 build. |
+| [`ia-state-packet-14-scope-map.md`](./ia-state-packet-14-scope-map.md) | Completed theorem-intake, route-disposition, and open-interface construction record for canonical Packet 14. |
 | [`ia-sp14-13.4-audit.md`](./ia-sp14-13.4-audit.md) | Earlier Packet-13.4 section/tag-range disposition audit; retained as construction provenance, not sufficient for final reduction. |
 | [`ia-sp14-final-disp-audit.md`](./ia-sp14-final-disp-audit.md) | Earlier post-13.4 source-disposition audit for the compact first draft; retained as construction provenance, not sufficient for final reduction. |
 | [`ia-state-provenance-14.md`](./ia-state-provenance-14.md) | Packet 14 construction provenance, source identities, audit sources, and validation record. |

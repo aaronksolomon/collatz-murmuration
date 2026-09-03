@@ -3,19 +3,10 @@
 Status: adopted modular Packet-14 working surface; not the canonical Packet
 14 body, not current, not frozen, and not approved for handoff.
 
-This working draft reorganizes Packet 13.4, the post-13.4 delta, and later
-reviewed result layers by theory workspace before final trimming.
-
-Reader-facing rule:
-
-```math
-\text{compact disposition}
-\Longrightarrow
-(\text{domain},\text{ typed objects},\text{ exact claim},\text{ nonclaim}).
-\tag{MW14.0}
-```
-
 ## 1. General Setup
+
+**Status.** Assignments are definitions; every other assertion is imported
+proved at its displayed domain, except the open statement (MW14.O0).
 
 ### 1.1 Row, determinant, and cycle target
 
@@ -51,8 +42,7 @@ Equivalently, in the affine odd-state recurrence,
 \tag{MW14.4}
 ```
 
-The packet state is therefore organized around exact models of the same
-zero fiber, not around independent target problems.
+All models below represent the same zero fiber.
 
 ### 1.2 Common legal surface and canonical zero set
 
@@ -88,15 +78,15 @@ Let
 \qquad
 P_{u,z}:=\mathbb Z_{\ge0}\setminus\Gamma_{u,z},
 \qquad
+ x\preceq_\Gamma y\Longleftrightarrow y-x\in\Gamma_{u,z},
+\qquad
+J(P):=\{I\subseteq P:y\in I,\ x\preceq_\Gamma y\Rightarrow x\in I\},
+\qquad
 \mathcal J_{u,z}:=J(P_{u,z}),
 \tag{MW14.6a}
 ```
 
-where $x\preceq_\Gamma y$ means $y-x\in\Gamma_{u,z}$ and $J(P_{u,z})$
-is the order-ideal lattice. A normalized $\Gamma_{u,z}$-semimodule is a set
-$\Delta\subseteq\mathbb Z_{\ge0}$ with $0\in\Delta$ and
-$\Delta+\Gamma_{u,z}\subseteq\Delta$. The imported legal-language theorem
-is the three-way bijection
+The imported legal-language theorem is the three-way bijection
 
 ```math
 \mathcal L_{u,z}
@@ -140,7 +130,11 @@ The bridge determines the zero-gap word and its rooted binary word by
 ```math
 g_t(L):=a_t+L_t-L_{t+1},
 \qquad
+\mathbf g(L):=(g_t(L))_{t\in\mathbb Z/u\mathbb Z},
+\qquad
 \delta(L):=\#\{t:g_t(L)>0\},
+\qquad
+r_{\mathrm{def}}(L):=\delta(L),
 \qquad
 w(L):=(1\,0^{g_0(L)})\cdots(1\,0^{g_{u-1}(L)}).
 \tag{MW14.7}
@@ -153,9 +147,8 @@ The common-clock zero-prefix coordinate is
 \tag{MW14.7a}
 ```
 
-A positive coprime row has a canonical legal section
-$\mathcal L_{u,z}$ of rooted necklaces. The canonical endpoint residue and
-zero predicate are
+The canonical legal section $\mathcal L_{u,z}$ has endpoint residue and zero
+predicate
 
 ```math
 \operatorname{EndRes}_D(L):=[\rho(w(L))]_D,
@@ -206,32 +199,22 @@ exchange components and their nonempty subset-mass spectrum by
 \operatorname{Hasse}_{\mathrm{und}}(I_W\setminus I_V)
 \right),\\
 \operatorname{ExSubMass}_D(W\mid V)
-&:=\left\{
+&:=\left\{\!\!\left\{
 \left[\sum_{C\in\mathscr F}S_+(C)\right]_D:
 \varnothing\ne\mathscr F
 \subseteq\operatorname{ExComp}(W\mid V)
-\right\},
+\right\}\!\!\right\},
 \qquad
 W,V\in\operatorname{CanZero}_{u,z}(D),\quad W\ne V.
 \end{aligned}
 \tag{MW14.9b}
 ```
 
-Here $\operatorname{Hasse}_{\mathrm{und}}$ is the underlying undirected
-Hasse graph and $\pi_0$ is its set of connected components. The subset-mass
-spectrum is indexed by component subfamilies, so repeated residue values are
-retained.
+Here $\operatorname{Hasse}_{\mathrm{und}}$ is the undirected Hasse graph,
+$\pi_0$ its components, and the double braces retain repeated residues.
 
-The central open positive statement is
-
-```math
-\boxed{\mathcal Z_{u,z}=\varnothing.}
-\tag{MW14.10}
-```
-
-Rooted zero multiplicity and canonical zero multiplicity are distinct:
-rotation preserves $\operatorname{EndRes}_D=0$, while canonicalization
-collapses one primitive necklace to one legal ideal.
+Rotation preserves $\operatorname{EndRes}_D=0$, whereas canonicalization
+identifies all roots of one primitive necklace with one legal ideal.
 
 ### 1.3 Common endpoint models
 
@@ -288,6 +271,8 @@ For ideal and mass coordinates, the positive endpoint difference is
 w_{\mathrm{mech}}:=w(0),
 \qquad
 \rho_{\mathrm{mech}}:=\rho(w_{\mathrm{mech}}),
+\qquad
+m_{\mathrm{mech}}(n,u):=\frac{\rho_{\mathrm{mech}}}{D},
 \tag{MW14.11a}
 ```
 
@@ -301,12 +286,16 @@ and
 For an ordinary finite cell set $A\subseteq P_{u,z}$, define its
 unnormalized positive mass by $W_+(A):=24S_+(A)$.
 
-**Imported proved (`SDN-R3a`).** Separately, on a positive noncoprime row let
-$d:=\gcd(n,u)>1$, $n=dn_0$, $u=du_0$, and $z=dz_0$. For a sheet cell
-$(t,h)$, where $0\le t<u$ and $1\le h\le L_t$, define its weight below;
-for a finite sheet-cell set $F$, define the two additive masses by
+**Imported proved (`SDN-R3a`).** On a positive noncoprime row, define
 
 ```math
+d:=\gcd(n,u)>1,
+\qquad
+(n,u,z)=d(n_0,u_0,z_0),
+\qquad
+F\subseteq_{\mathrm{fin}}
+\{(t,h):0\le t<u,\ 1\le h\le L_t\},
+\qquad
 \operatorname{wt}_{+}^{\mathrm{sh}}(t,h)
 :=2^{t+U_t-h+1}3^{u-t},
 \qquad
@@ -340,15 +329,13 @@ d_2(D):=n-\log_2D,
 \tag{MW14.13b}
 ```
 
-and, for a length-$k$, weight-$A$ prefix $p$, define
-$\operatorname{pdepth}(p):=k+A$. For a rooted word $w$, let $p_*(w)$ be
-its first prefix with
-$\operatorname{pdepth}(p_*(w))\ge\operatorname{CritDepth}(D)$ and set
-
 ```math
-\sigma_*(w):=\operatorname{pdepth}(p_*(w)),
+k_*(w):=\min\left\{k\in\{0,\ldots,n\}:
+k+|w[0:k]|_1\ge\operatorname{CritDepth}(D)\right\},
 \qquad
-k_*(w):=|p_*(w)|,
+p_*(w):=w[0:k_*(w)],
+\qquad
+\sigma_*(w):=k_*(w)+|p_*(w)|_1,
 \qquad
 \operatorname{ctype}_D(w):=(\sigma_*(w),k_*(w)).
 \tag{MW14.13c}
@@ -365,23 +352,33 @@ U:=u-A.
 \tag{MW14.13d}
 ```
 
-If $w=ps$ is a target word with
-$\operatorname{ctype}_D(w)=\vartheta$, $|p|=k$, $|p|_1=A$, $|s|=N$,
-$|s|_1=U$, and $x:=\rho(w)/D\in\mathbb Z_{>0}$, then
-
 ```math
+\left.
+\begin{gathered}
+w=ps,\quad \operatorname{ctype}_D(w)=\vartheta,\quad
+(|p|,|p|_1,|s|,|s|_1)=(k,A,N,U),\\
+x:=\rho(w)/D\in\mathbb Z_{>0}
+\end{gathered}
+\right\}
+\Longrightarrow
 x\equiv-3^{-A}\rho(p)\pmod{2^k},
 \qquad
 x\equiv2^{k-n}\rho(s)\pmod{3^U},
 \tag{MW14.14}
 ```
 
-Separately, boundary jets use exact prefix and suffix coordinates. For
-$1\le b\le n$, let $P_b(W):=W[0:b]$. For $1\le c\le u$, let
-$j_c(W)$ be the position of the first one in the suffix containing exactly
-the final $c$ one-bits and put $V_c(W):=W[j_c(W):n]$. Define
+Boundary jets use exact prefix and suffix coordinates:
 
 ```math
+W\in\{0,1\}^n,\qquad |W|_1=u,\qquad
+1\le b\le n,\quad 1\le c\le u,
+\qquad
+P_b(W):=W[0:b],
+\qquad
+j_c(W):=\min\{j:W_j=1,\ |W[j:n]|_1=c\},
+\qquad
+V_c(W):=W[j_c(W):n],
+\qquad
 \operatorname{PrefState}_b(P)
 :=[-3^{-|P|_1}\rho(P)]_{2^b},
 \qquad
@@ -532,17 +529,19 @@ result to the signed or noncoprime sheet.
 
 ### 2.1 Canonical and inherited core module
 
-This module carries theorem material used across later workspaces and not
-naturally owned by one of the recent packet-14 sources.
+This module collects shared canonical theorems.
 
-**Imported proved (`IA-R1.0`).** Let $m\ge1$, let
-$A_i\in2^{\mathbb Z_{\ge0}}$ and $B_i\in3^{\mathbb Z_{\ge0}}$, and let the
-cyclic integer matrix $C$ act by
+**Status convention.** Every nondefinitional assertion in this module is
+imported proved at its displayed domain.
+
+**Imported proved (`IA-R1.0`).** Define the cyclic integer matrix $C$ by
 
 ```math
-(C\mathbf x)_i=A_ix_{i+1}-B_ix_i,
+m\ge1,\qquad i\in\mathbb Z/m\mathbb Z,\qquad
+A_i\in2^{\mathbb Z_{\ge0}},\qquad
+B_i\in3^{\mathbb Z_{\ge0}},
 \qquad
-A_i,B_i\text{ indexed by }i\in\mathbb Z/m\mathbb Z,
+(C\mathbf x)_i=A_ix_{i+1}-B_ix_i,
 \qquad
 A:=\prod_iA_i\ne B:=\prod_iB_i.
 \tag{MW14.15a}
@@ -578,20 +577,20 @@ additive fixed-row obstruction.
 \qquad
 N_\delta(u,z)
 :=\#\{L\in\mathcal L_{u,z}:\delta(L)=\delta\}
-=\frac1\delta
+=\begin{cases}
+\displaystyle\frac1\delta
 \binom{u-1}{\delta-1}
-\binom{z-1}{\delta-1}.
+\binom{z-1}{\delta-1},&1\le\delta\le\min(u,z),\\[2mm]
+0,&\text{otherwise}.
+\end{cases}
 \tag{MW14.15c}
 ```
 
-Here $1\le\delta\le\min(u,z)$; outside that range
-$N_\delta(u,z)=0$. These formulas identify the exact finite legal object;
-they are algebraic structure, not a search prescription.
-
-**Imported proved coarea structure.** Let $t(r)$ be the unique phase with
-$[t(r)z]_u=r$ and put
+**Imported proved coarea structure (`CBR-R3`).** Put
 
 ```math
+t(r):=[z^{-1}r]_u,
+\qquad
 L_r^{\mathrm K}:=L_{t(r)},
 \qquad
 H:=\max_tL_t,
@@ -620,8 +619,8 @@ H\le\operatorname{rise}(L)\le z.
 \tag{MW14.15f}
 ```
 
-For hypothetical coprime positive cycles with $u\to\infty$, the retained
-structural complexity bound is
+**Imported proved asymptotic plateau floor (`CBR-R5`).** For hypothetical
+coprime positive cycles with $u\to\infty$,
 
 ```math
 \operatorname{plat}_{\mathrm K}(L)
@@ -632,8 +631,8 @@ structural complexity bound is
 \tag{MW14.15g}
 ```
 
-In the coprime bridge domain, a hypothetical nontrivial positive cycle also
-obeys the support floors
+**Imported proved cycle-support floors (`SDP-R18l`).** In the coprime bridge
+domain, a hypothetical nontrivial positive cycle obeys
 
 ```math
 \sigma(L)\ge1867,
@@ -643,8 +642,10 @@ b_{\min}(I(L)):=|\operatorname{Min}_{\Gamma}(I(L))|\ge934.
 ```
 
 The larger historical row-size decimals are certificate-level context and
-are not repeated here. The singleton exclusion remains as the exact
-all-positive-row finite-family theorem: if $e_p$ is the unit bridge vector,
+are not repeated here.
+
+**Computer-assisted proved complete singleton exclusion (`CRF-R45`).** If
+$e_p$ is the unit bridge vector, then on every positive row
 
 ```math
 L=e_p\in\mathcal L_{u,z}
@@ -656,9 +657,8 @@ D\nmid\rho(w(L)).
 This excludes only legal singleton bridges, not arbitrary low-support or
 low-height profiles.
 
-The common zero-fiber theorem says that legal, mass, endpoint, carry,
-residual, and canonical-necklace presentations all address the same
-distinguished fiber:
+The legal, mass, endpoint, carry, residual, and necklace models share the
+zero fiber
 
 ```math
 L\in\mathcal Z_{u,z}
@@ -669,30 +669,19 @@ D\mid\rho(w(L))
 \tag{MW14.16}
 ```
 
-The inherited actual-orbit backbone remains active:
-
-```math
-\text{actual cycle}
-\Longrightarrow
-\text{legal zero }L\in\mathcal Z_{u,z}
-\text{ satisfying the inherited orbit-spacing and first-hit constraints.}
-\tag{MW14.17}
-```
-
-Finite singleton all-positive row exclusions and exact low-rank exclusions
-remain active only at their certified scope.
-
 ### 2.2 Endpoint Image Tractability module (`EIS`)
 
-**Active role.** `EIS` supplies endpoint, legal-Pascal, carry, rooted-ball,
-and target-statistic structure; target-blind and fixed-modulus statements
-are retained only as limitations.
+**Role.** `EIS` supplies endpoint, legal-Pascal, carry, rooted-ball, and
+target-statistic structure; target-blind data appear only as limitations.
 
-**Imported proved (`EIS-R1`).** For a rooted length-$n$, weight-$u$ word
-$w$, let $w^{(j)}$ be the rotation after its length-$j$ prefix and put
-$k_j:=|w[0:j]|_1$. Define
+**Imported proved (`EIS-R1`).** For a rooted word $w\in\{0,1\}^n$ with
+$|w|_1=u$, define
 
 ```math
+w^{(j)}:=w_j\cdots w_{n-1}w_0\cdots w_{j-1},
+\qquad
+k_j:=|w[0:j]|_1,
+\qquad
 N_{\rho,D}^{\mathrm{root}}(r)
 :=\#\{w\in\{0,1\}^n:|w|_1=u,\ \rho(w)\equiv r\pmod D\}.
 \tag{MW14.18a}
@@ -740,8 +729,7 @@ E_M(I)
 \tag{MW14.19}
 ```
 
-It is a distinct presentation of the full-$D$ zero fiber, not a declaration
-that $E_M(I(L))$ equals the raw rooted residue
+It presents the same full-$D$ zero fiber but is not the raw rooted residue
 $\operatorname{EndRes}_M(L)$:
 
 ```math
@@ -828,11 +816,13 @@ These satisfy
 \tag{MW14.22b}
 ```
 
-For $F\in\mathbb Q[X]$, let
-$\operatorname{den}(F):=\min\{c\in\mathbb Z_{>0}:cF\in\mathbb Z[X]\}$.
 The rational carry torsor is exact:
 
 ```math
+F\in\mathbb Q[X],
+\qquad
+\operatorname{den}(F):=\min\{c\in\mathbb Z_{>0}:cF\in\mathbb Z[X]\},
+\qquad
 \operatorname{Car}^{\mathbb Q}_w
 =\operatorname{NumDD}_w
 +\frac{\rho(w)}D\operatorname{CarKer}_{n,u}
@@ -843,12 +833,14 @@ The rational carry torsor is exact:
 \tag{MW14.22}
 ```
 
-**Imported proved (`EIS-R27a`).** Fix distinct rooted words $w^+,w^-$ in
-one full-$D$ residue fiber and orient them so that
-$q:=(\rho(w^+)-\rho(w^-))/D\in\mathbb Z_{>0}$. Then
+**Imported proved (`EIS-R27a`).** For an oriented distinct pair in one
+full-$D$ residue fiber,
 
 ```math
 \begin{aligned}
+w^+&\ne w^-,\qquad
+[\rho(w^+)]_D=[\rho(w^-)]_D,\qquad
+q:=\frac{\rho(w^+)-\rho(w^-)}D\in\mathbb Z_{>0},\\
 C_\Delta
 &:=\operatorname{Car}^{\mathbb Q}_{w^+}
 -\operatorname{Car}^{\mathbb Q}_{w^-}
@@ -887,9 +879,7 @@ F\in\operatorname{Span}^{\mathrm{leg}}_{u,z}
 \tag{MW14.24a}
 ```
 
-The span is saturated and has the integral direct-sum complement displayed
-below. Its rank and free-quotient presentation remain available in
-`EIS-R31`, but are not needed separately in this packet.
+Its exact saturated direct-sum complement is (MW14.24f).
 
 The denominator-cleared raw carry is a universal signed obstruction:
 
@@ -940,12 +930,15 @@ These signed results do not produce nonnegative coefficients, $0/1$
 incidence, an ideal or filter, containment, neutrality, decoding, or a
 rerooting-compatible positive legal object.
 
-**Imported proved (`EIS-R34`--`EIS-R34d`).** Fix any rooted binary word $w$
-of length $n$ and weight $u$. For $R\in\mathbb Z_{\ge0}$ with
-$R\le(D-1)/2$, let $\operatorname{cent}_D(y)$ be the unique representative
-of $y\in\mathbb Z/D\mathbb Z$ in $(-D/2,D/2]$ and put
+**Imported proved (`EIS-R34`--`EIS-R34d`).** Put
 
 ```math
+w\in\{0,1\}^n,\qquad |w|_1=u,\qquad
+R\in\mathbb Z_{\ge0},\qquad R\le\frac{D-1}{2},
+\qquad
+\operatorname{cent}_D(y):=
+\text{the unique }r\in(-D/2,D/2]\text{ with }r\equiv y\pmod D,
+\qquad
 \operatorname{Ball}_D(R)
 :=\{y\in\mathbb Z/D\mathbb Z:
 |\operatorname{cent}_D(y)|\le R\}.
@@ -1061,44 +1054,40 @@ $\zeta=0$ has a nonzero residual or is excluded. Pointwise behavior may still
 depend on wrapped equations
 $3^vx-2^\ell y=mD$ with $m\in\mathbb Z\setminus\{0\}$.
 
-**Inactive or compacted EIS boundaries.**
-
-```math
-\{\text{target-blind statistics},\text{ fixed-}M\text{ mixing},
-\text{ pair carries},\text{ signed membership},\text{ raw arc averages}\}
-\not\Longrightarrow
-\mathcal Z_{u,z}=\varnothing.
-\tag{MW14.EIS0}
-```
-
 ### 2.3 Cross-Row Structure module (`XRS`)
 
-**Active role.** `XRS` supplies cross-row arithmetic, temporal channels,
-physical cuts, target-state reconstruction, support carriers, and boundary
-completion.
+**Role.** `XRS` supplies cross-row arithmetic, temporal channels, physical
+cuts, target-state reconstruction, support carriers, and boundary completion.
 
-For rows sharing $M>1$, $\operatorname{pow}_{12}$ is the reduced-row
-change-of-Knight-coordinate exponent:
+**Status.** Nondefinitional assertions are imported proved at their displayed
+domains unless marked conditional or negative.
+
+**Imported proved (`XRS-R19`).** For a temporal block $B=[t_0,t_1)$ and a
+bridge segment $(L_t)_{t_0\le t\le t_1}$, put
 
 ```math
-\gamma_{2,M}=\gamma_{1,M}^{\operatorname{pow}_{12}},
+u(B):=t_1-t_0,
 \qquad
-\gcd(\operatorname{pow}_{12},
-\operatorname{ord}_M(\gamma_{1,M}))=1.
+A_B:=\sum_{t=t_0}^{t_1-1}a_t,
+\qquad
+n(B;h_-,h_+):=u(B)+A_B+h_--h_+,
+\qquad
+g_t^B(L):=a_t+L_t-L_{t+1},
+\qquad
+W_B(L):=\prod_{t=t_0}^{t_1-1}(1\,0^{g_t^B(L)}),
+\\
+\operatorname{AttNum}_B(h_-,h_+)
+:=\left\{\rho(W_B(L)):
+L_{t_0}=h_-,\ L_{t_1}=h_+,\
+g_t^B(L)\in\mathbb Z_{\ge0}\right\}.
 \tag{MW14.26}
 ```
 
-A fixed legal core may transport local zeros across infinitely many rows,
-but full admissibility of that fixed core eventually fails; local inherited
-zeros are not cycles.
-
-For a temporal block $B$ with entrance and exit heights $(h_-,h_+)$,
-$\operatorname{AttNum}_B(h_-,h_+)$ is the attainable numerator set for that
-typed channel. Temporal channels compose by endpoint heights:
+Temporal channels compose exactly by endpoint height:
 
 ```math
 \operatorname{AttNum}_{B_1B_2}(h_0,h_2)
-=\bigcup_{h_1}
+=\bigcup_{h_1\in\mathbb Z_{\ge0}}
 \left(
 3^{u(B_2)}\operatorname{AttNum}_{B_1}(h_0,h_1)
 +2^{n(B_1;h_0,h_1)}\operatorname{AttNum}_{B_2}(h_1,h_2)
@@ -1118,8 +1107,8 @@ T_B(x):=\frac{3^{|B|_1}x+\rho(B)}{2^{|B|}},
 \tag{MW14.27a}
 ```
 
-For a binary cut $W=UV$ and $x\in\mathbb Z$, zero full-word defect is
-equivalent to
+**Imported proved (`XRS-R20`).** For a binary cut $W=UV$ and
+$x\in\mathbb Z$, zero full-word defect is equivalent to
 
 ```math
 \operatorname{Def}_x(UV)=0
@@ -1130,14 +1119,26 @@ equivalent to
 \tag{MW14.28}
 ```
 
-**Imported proved negative boundary (`XRS-R21`).** Backward two-phase traces
-can have unbounded multiplicity on every two-phase temporal suffix channel
-in the domain of `XRS-R19`. For lower-mechanical increments
-$a_s,a_{s+1}\in\{0,1\}$, endpoint heights $(h,0)$, and
-$N:=2+a_s+a_{s+1}+h$, every integer target $x$ satisfying
+**Imported proved negative boundary (`XRS-R21`).** Two-phase temporal suffix
+channels can have unbounded backward multiplicity. Define
 
 ```math
-x2^N\equiv3+2^{1+a_s+h}\pmod9,
+a_{t_0},a_{t_0+1}\in\{0,1\},\qquad h\in\mathbb Z_{\ge0},\qquad
+N:=2+a_{t_0}+a_{t_0+1}+h,
+\qquad
+\operatorname{BackTrace}_h(x)
+:=\left\{
+-\frac{y-x(2^N-9)}9:
+y\in\operatorname{AttNum}_{[t_0,t_0+2)}(h,0),\quad
+9\mid y-x(2^N-9)
+\right\},
+\tag{MW14.28a0}
+```
+
+Every $x\in\mathbb Z$ satisfying
+
+```math
+x\,2^N\equiv3+2^{1+a_{t_0}+h}\pmod9,
 \tag{MW14.28a}
 ```
 
@@ -1145,60 +1146,48 @@ has an exact backward trace obeying
 
 ```math
 |\operatorname{BackTrace}_h(x)|
-\ge\left\lfloor\frac{h+a_s}{6}\right\rfloor+1.
+\ge\left\lfloor\frac{h+a_{t_0}}{6}\right\rfloor+1.
 \tag{MW14.28b}
 ```
 
-This retains the quantified obstruction without the source-level witness
-enumeration. The failed seam simplification is
+Unbounded one-seam multiplicity neither activates the zero fiber nor gives
+simultaneous compatibility across seams.
 
-```math
-\text{fixed boundary heights and target state}
-\not\Longrightarrow
-|\operatorname{BackTrace}_h(x)|\le C
-\text{ with }C\text{ independent of }h.
-\tag{MW14.X2}
-```
-
-This does not activate the zero fiber or establish simultaneous compatibility
-across multiple seams.
-
-**Imported proved (`XRS-R22` and `XRS-R24`).** Put
-$m_t:=t+U_t=\lfloor tn/u\rfloor$ for $0\le t<u$ and
-$\operatorname{CanWord}_{u,z}:=\{w(L):L\in\mathcal L_{u,z}\}$. For a
-physical cut $1\le j<n$ and prefix weight $1\le r\le u$, define
+**Imported proved (`XRS-R22` and `XRS-R24`).** Define
 
 ```math
 \begin{aligned}
-\mathcal P_{j,r}^{\mathrm{can}}
+m_t&:=t+U_t=\lfloor tn/u\rfloor\quad(0\le t<u),\\
+\operatorname{CanWord}_{u,z}&:=\{w(L):L\in\mathcal L_{u,z}\},\\
+&1\le j<n,\qquad 1\le k\le u,\\
+\mathcal P_{j,k}^{\mathrm{can}}
 &:=\left\{P\in\{0,1\}^j:
-|P|_1=r,\ P\text{ has one-positions }
-0=p_0<\cdots<p_{r-1},\ p_t\le m_t\right\},\\
-\mathcal S_{j,r}^{\mathrm{can}}
+|P|_1=k,\ P\text{ has one-positions }
+0=p_0<\cdots<p_{k-1},\ p_t\le m_t\right\},\\
+\mathcal S_{j,k}^{\mathrm{can}}
 &:=\left\{V\in\{0,1\}^{n-j}:
-|V|_1=u-r,\ V\text{ has relative one-positions }
-q_0<\cdots<q_{u-r-1},\ j+q_s\le m_{r+s}\right\}.
+|V|_1=u-k,\ V\text{ has relative one-positions }
+q_0<\cdots<q_{u-k-1},\ j+q_s\le m_{k+s}\right\}.
 \end{aligned}
 \tag{MW14.29a}
 ```
 
-Empty one-position lists make their inequalities vacuous, and
-$\mathcal P_{j,0}^{\mathrm{can}}:=\varnothing$. Canonical physical cuts
-factor the legal language exactly:
+Empty one-position conditions are vacuous. Canonical physical cuts factor
+the legal language exactly:
 
 ```math
 \operatorname{CanWord}_{u,z}
-=\bigsqcup_{r=1}^u
-\mathcal P_{j,r}^{\mathrm{can}}
-\mathcal S_{j,r}^{\mathrm{can}}.
+=\bigsqcup_{k=1}^u
+\mathcal P_{j,k}^{\mathrm{can}}
+\mathcal S_{j,k}^{\mathrm{can}}.
 \tag{MW14.29}
 ```
 
-For $P\in\mathcal P_{j,r}^{\mathrm{can}}$ and
-$V\in\mathcal S_{j,r}^{\mathrm{can}}$, define the anchored residues by
+For $P\in\mathcal P_{j,k}^{\mathrm{can}}$ and
+$V\in\mathcal S_{j,k}^{\mathrm{can}}$, define the anchored residues by
 
 ```math
-\alpha_{j,r}(P):=[3^{u-r}\rho(P)]_D,
+\alpha_{j,k}(P):=[3^{u-k}\rho(P)]_D,
 \qquad
 \beta_j(V):=[2^j\rho(V)]_D.
 \tag{MW14.29b}
@@ -1207,7 +1196,7 @@ $V\in\mathcal S_{j,r}^{\mathrm{can}}$, define the anchored residues by
 The affine concatenation identity gives
 
 ```math
-[\rho(PV)]_D=[\alpha_{j,r}(P)+\beta_j(V)]_D,
+[\rho(PV)]_D=[\alpha_{j,k}(P)+\beta_j(V)]_D,
 \tag{MW14.29c}
 ```
 
@@ -1218,11 +1207,11 @@ Define the canonical endpoint count and the cut correlation directly by
 N_{\mathrm{can},D}(\zeta)
 &:=\#\{W\in\operatorname{CanWord}_{u,z}:[\rho(W)]_D=\zeta\},\\
 \operatorname{CutCorr}_j(\zeta)
-&:=\#\left\{(r,P,V):
+&:=\#\left\{(k,P,V):
 \begin{array}{l}
-1\le r\le u,\ P\in\mathcal P_{j,r}^{\mathrm{can}},\
-V\in\mathcal S_{j,r}^{\mathrm{can}},\\
-[\alpha_{j,r}(P)+\beta_j(V)]_D=\zeta
+1\le k\le u,\ P\in\mathcal P_{j,k}^{\mathrm{can}},\
+V\in\mathcal S_{j,k}^{\mathrm{can}},\\
+[\alpha_{j,k}(P)+\beta_j(V)]_D=\zeta
 \end{array}
 \right\}.
 \end{aligned}
@@ -1240,9 +1229,8 @@ of `XRS-R22`. All cut correlations compute the same target count:
 \tag{MW14.31}
 ```
 
-Thus scalar recutting repeats the endpoint count. A genuine cut theorem must
-add a target-labelled predicate $P_j(a,b,0)$ on anchor data $(a,b)$; changing
-the cut alone gives only
+All scalar cuts reproduce the endpoint count; a genuine cut theorem needs an
+additional target-labelled anchor predicate. Recutting alone gives only
 
 ```math
 \operatorname{CutCorr}_j(0)=0
@@ -1253,24 +1241,38 @@ N_{\mathrm{can},D}(0)=0,
 
 which is equivalent to the original zero-fiber question.
 
-Exact target state reconstructs the word:
+**Imported proved but reconstructive (`XRS-R23`).** Exact target state
+reconstructs the word:
 
 ```math
-\rho(B)=2^my'-3^ky,
-\qquad
-b_j=[y_j]_2,\qquad
-2y_{j+1}=3^{b_j}y_j+b_j.
+\begin{gathered}
+\left.
+\begin{array}{c}
+B\in\{0,1\}^m,\quad |B|_1=k,\quad y,y'\in\mathbb Z,\\
+T_B(y)=y'
+\end{array}
+\right\}
+\Longrightarrow
+\rho(B)=2^my'-3^ky,\\[1mm]
+y_0=y_n>0,\quad
+b_j:=[y_j]_2,\quad
+2y_{j+1}=3^{b_j}y_j+b_j\ (0\le j<n),\quad
+\sum_{j=0}^{n-1}b_j=u
+\Longrightarrow
+(y_j)_{j=0}^n\text{ determines }W=b_0\cdots b_{n-1}.
+\end{gathered}
 \tag{MW14.32}
 ```
 
-Thus complete displacement, cyclic carry-rank, and seam endpoint states are
-zero-reconstructive carriers in the sense of (MW14.C3)--(MW14.C4), not
-exclusions.
+Complete displacement, carry rank, and seam states are zero-reconstructive,
+not rejecting, carriers in the sense of (MW14.C3)--(MW14.C4).
 
 For $0\le t<u$, the actual physical one-positions and temporal support are
 
 ```math
 p_t(L):=m_t-L_t,
+\qquad
+\mathbf p(L):=(p_t(L))_{0\le t<u},
 \qquad
 \operatorname{supp}(L):=\{t\in\{1,\ldots,u-1\}:L_t>0\},
 \qquad
@@ -1319,31 +1321,35 @@ s\notin\mathcal B_\ell^{\mathrm{mech}}.
 \tag{MW14.32d}
 ```
 
-For $W\in\{0,1\}^n$, let
-$\operatorname{Cyc}_\ell(W;s):=(W_s,\ldots,W_{s+\ell-1})$ with cyclic
-indices and define
+For cyclic indices, define
 
 ```math
+W\in\{0,1\}^n,
+\qquad
+\operatorname{Cyc}_\ell(W;s):=(W_s,\ldots,W_{s+\ell-1}),
+\qquad
 p_W^{\mathrm{cyc}}(\ell)
-:=\#\{\operatorname{Cyc}_\ell(W;s):s\in\mathbb Z/n\mathbb Z\}.
-\tag{MW14.32h}
+:=\#\left\{
+\operatorname{Cyc}_\ell(W;s):s\in\mathbb Z/n\mathbb Z
+\right\}.
+\tag{MW14.32d0}
 ```
 
-The graph has exactly $\ell+1$ path components, and its components are the
-exact rooted physical-phase fibers of the mechanical factor map:
+Its components are the exact mechanical rooted-factor fibers:
 
 ```math
+|\pi_0(\mathcal G_\ell^{\mathrm{mech}})|=\ell+1,
+\qquad
 \operatorname{Cyc}_\ell(w_{\mathrm{mech}};s)
 =\operatorname{Cyc}_\ell(w_{\mathrm{mech}};t)
 \iff
 s,t\text{ lie in the same component of }
-\mathcal G_\ell^{\mathrm{mech}}.
+\mathcal G_\ell^{\mathrm{mech}},
+\qquad
+|\mathcal B_\ell^{\mathrm{mech}}\cap\mathcal C|=1
+\quad(\mathcal C\in\pi_0(\mathcal G_\ell^{\mathrm{mech}})).
 \tag{MW14.32i}
 ```
-
-Moreover, $\mathcal B_\ell^{\mathrm{mech}}$ contains exactly one vertex of
-each component and is a sharp contiguous transversal of the mechanical
-factor fibers.
 
 For $E\subseteq\mathbb Z/n\mathbb Z$, define its length-$\ell$ shadow and
 the clean-start set of $W$ by
@@ -1403,8 +1409,7 @@ support enrichment, and fixed-support fibers are
 \tag{MW14.33a}
 ```
 
-The first-surviving strict upper-record row used by the displayed-row
-statements below is
+The strict upper-record row used by the displayed-row statements below is
 
 ```math
 \begin{gathered}
@@ -1420,27 +1425,30 @@ s_{\mathrm{abs}}:=n-2\ell_0
 \tag{MW14.XRS25.0}
 ```
 
-**Imported proved (`XRS-R25`).** On this displayed row, for every physical
-cut $1\le j<n$, every canonical type $1\le r\le u$, and all
-$P\in\mathcal P_{j,r}^{\mathrm{can}}$ and
-$V\in\mathcal S_{j,r}^{\mathrm{can}}$,
+**Imported proved (`XRS-R25`).** On the displayed row,
 
 ```math
-[\alpha_{j,r}(P)+\beta_j(V)]_D=0
+1\le j<n,\quad1\le k\le u,\quad
+P\in\mathcal P_{j,k}^{\mathrm{can}},\quad
+V\in\mathcal S_{j,k}^{\mathrm{can}},
+\qquad
+[\alpha_{j,k}(P)+\beta_j(V)]_D=0
 \Longrightarrow
 \operatorname{EditSpan}_{\mathrm{mech}}(PV)
 \ge s_{\mathrm{abs}}.
 \tag{MW14.XRS25.1}
 ```
 
-If additionally $P$ agrees with $w_{\mathrm{mech}}[0:j]$ outside its last
-$a$ positions and $V$ agrees with $w_{\mathrm{mech}}[j:n]$ outside its
-first $b$ positions, where $0\le a\le j$ and $0\le b\le n-j$, then
+The localized form is
 
 ```math
+0\le a\le j,\quad0\le b\le n-j,\quad
+P[0:j-a]=w_{\mathrm{mech}}[0:j-a],\quad
+V[b:n-j]=w_{\mathrm{mech}}[j+b:n],
+\qquad
 a+b<s_{\mathrm{abs}}
 \Longrightarrow
-[\alpha_{j,r}(P)+\beta_j(V)]_D\ne0.
+[\alpha_{j,k}(P)+\beta_j(V)]_D\ne0.
 \tag{MW14.XRS25.2}
 ```
 
@@ -1449,10 +1457,9 @@ typewise support separation, control edits in two or more separated bands,
 or exclude the row.
 
 **Imported proved (`XRS-R26a`--`XRS-R26b`).** On every positive coprime row,
-every length-$n$ word with maximal length-$\ell$ cyclic factor complexity
-satisfies the pathwise partial-transversal bound
 
 ```math
+W\in\{0,1\}^n,\quad1\le\ell<n,\quad
 p_W^{\mathrm{cyc}}(\ell)=n
 \Longrightarrow
 |\mathcal C\cap\operatorname{Clean}_\ell(W)|\le1
@@ -1462,7 +1469,7 @@ p_W^{\mathrm{cyc}}(\ell)=n
 ```
 
 If the nonempty edit set has complementary cyclic clean gaps of cardinalities
-$g_1,\ldots,g_B$, and $(r)_+:=\max(r,0)$, then
+$g_1,\ldots,g_B$, and $(x)_+:=\max(x,0)$, then
 
 ```math
 |\operatorname{Clean}_\ell(W)|
@@ -1474,7 +1481,7 @@ On the displayed row, target alignment of a canonical cut pair implies
 maximal complexity at $\ell_0$ and hence
 
 ```math
-[\alpha_{j,r}(P)+\beta_j(V)]_D=0
+[\alpha_{j,k}(P)+\beta_j(V)]_D=0
 \Longrightarrow
 \begin{cases}
 |\mathcal C\cap\operatorname{Clean}_{\ell_0}(PV)|\le1
@@ -1486,11 +1493,14 @@ maximal complexity at $\ell_0$ and hence
 \tag{MW14.XRS26.3}
 ```
 
-**Imported proved (`XRS-R26c`--`XRS-R26d`).** For every nonzero legal bridge
-on any positive coprime row, the transport bands are pairwise disjoint, both
-endpoints of each band are genuine edits, and
+**Imported proved (`XRS-R26c`--`XRS-R26d`).** On every positive coprime row,
 
 ```math
+L\in\mathcal L_{u,z}\setminus\{0\}
+\Longrightarrow
+\{m_{a_i}-1,m_{b_i}\}
+\subseteq\operatorname{Edit}_{\mathrm{mech}}(w(L)),
+\qquad
 \operatorname{Edit}_{\mathrm{mech}}(w(L))
 \subseteq\bigsqcup_{i=1}^c\mathcal J_i^{\mathrm{tr}}(L),
 \qquad
@@ -1529,10 +1539,8 @@ and consequently
 \tag{MW14.XRS26.7}
 ```
 
-The cover is necessary, not sufficient, for target alignment. Its pathwise
-content is strictly stronger than the one-band edit-span theorem. More
-precisely, `XRS-R26e` supplies a legal two-component bridge on the displayed
-row and a mechanical path $\mathcal C$ such that
+The cover is necessary, not sufficient, and is strictly stronger than the
+one-band edit-span theorem: a legal displayed-row counterexample satisfies
 
 ```math
 |\mathcal C\cap
@@ -1543,18 +1551,15 @@ row and a mechanical path $\mathcal C$ such that
 \tag{MW14.XRS26.8}
 ```
 
-The first inequality contradicts the necessary pathwise condition
-(MW14.XRS26.1), certifying nonalignment even though the one-band edit-span
+The first inequality violates (MW14.XRS26.1), although the one-band edit-span
 bound does not apply.
-The exact witness coordinates and edit-span arithmetic remain in the source
-result and its claim audit.
 
-**Imported proved (`XRS-R27`).** Let
-$S=\bigsqcup_{i=1}^c[a_i,b_i]$ and assume
-$\mathcal F_{\mathrm{supp}}(S)\ne\varnothing$. Its coordinatewise extrema
-are
+**Imported proved (`XRS-R27`).** The fixed-support extrema are
 
 ```math
+S=\bigsqcup_{i=1}^c[a_i,b_i],\qquad
+\mathcal F_{\mathrm{supp}}(S)\ne\varnothing,
+\qquad
 L_S^{\min}=\mathbf1_S,
 \qquad
 L_{S,t}^{\max}
@@ -1565,12 +1570,18 @@ L_{S,t}^{\max}
 \tag{MW14.XRS27.1}
 ```
 
-The fixed-support fiber is connected by support-preserving legal single-cell
-moves, both $\operatorname{PhaseCov}_\ell$ and
-$\operatorname{SuppPhaseCov}_\ell$ are constant on it, and every edge has
-unit endpoint difference:
+The remaining fixed-support structure is
 
 ```math
+\mathcal F_{\mathrm{supp}}(S)
+\text{ is connected by legal support-preserving unit moves},
+\\
+L,K\in\mathcal F_{\mathrm{supp}}(S)
+\Longrightarrow
+\operatorname{PhaseCov}_\ell(L)=\operatorname{PhaseCov}_\ell(K),
+\quad
+\operatorname{SuppPhaseCov}_\ell(L)=\operatorname{SuppPhaseCov}_\ell(K),
+\\
 L,K\text{ adjacent in }\mathcal F_{\mathrm{supp}}(S)
 \Longrightarrow
 \operatorname{EndRes}_D(L)-\operatorname{EndRes}_D(K)
@@ -1578,17 +1589,25 @@ L,K\text{ adjacent in }\mathcal F_{\mathrm{supp}}(S)
 \tag{MW14.XRS27.2}
 ```
 
-The fiber is a singleton exactly when
+The singleton fibers are characterized exactly by
 
 ```math
+|\mathcal F_{\mathrm{supp}}(S)|=1
+\Longleftrightarrow
 U_t=U_{a_i}
 \quad(a_i\le t\le b_i),
+\\
+|\mathcal F_{\mathrm{supp}}(S)|=1
+\Longrightarrow
+\mathcal F_{\mathrm{supp}}(S)=\{\mathbf1_S\},
+\quad
+b_i-a_i+1\in\{1,2\},
+\qquad
+[a,a+1]\text{ legal}\Longleftrightarrow(a_{a-1},a_a)=(1,0).
 \tag{MW14.XRS27.3}
 ```
 
-in which case $L=\mathbf1_S$ and every support component has length one or
-two. Such singleton profiles are the rigid height-one monomer--dimer
-bridges. A dimer $[a,a+1]$ is legal exactly when $a_{a-1}=1$ and $a_a=0$.
+These are the rigid height-one monomer--dimer bridges.
 
 **Imported proved (`XRS-R28`).** On the displayed row there is a legal
 fixed-support cube
@@ -1600,14 +1619,23 @@ fixed-support cube
 \mathcal C_\star\cong\{0,1\}^{z-2},
 \qquad
 \mathcal A_{\ell_0}^{\mathrm{tr}}(L)=\mathbb Z/n\mathbb Z
-\quad(L\in\mathcal C_\star).
+\quad(L\in\mathcal C_\star),
+\\
+\operatorname{PhaseCov}_{\ell_0}(L)
+=\operatorname{PhaseCov}_{\ell_0}(K),
+\qquad
+\operatorname{SuppPhaseCov}_{\ell_0}(L)
+=\operatorname{SuppPhaseCov}_{\ell_0}(K)
+\quad(L,K\in\mathcal C_\star),
+\\
+L,K\text{ cube-adjacent in }\mathcal C_\star
+\Longrightarrow
+\operatorname{EndRes}_D(L)-\operatorname{EndRes}_D(K)
+\in(\mathbb Z/D\mathbb Z)^\times.
 \tag{MW14.XRS28.1}
 ```
 
-Both phase carriers are constant on $\mathcal C_\star$, and every cube edge
-changes the endpoint residue by a unit. The explicit cube coordinates and
-endpoint-increment expansion remain in `XRS-R28a`. There also exist distinct
-rigid singleton-support bridges $L,L'$ with
+There also exist distinct rigid singleton-support bridges $L,L'$ with
 
 ```math
 \operatorname{PhaseCov}_{\ell_0}(L)
@@ -1693,11 +1721,15 @@ V_c(w(L))
 \tag{MW14.C5a}
 ```
 
-Its authorized domain $\Omega_{b,c}\subseteq\mathcal L_{u,z}$ is either the
-full legal language or a zero-complete
-$\operatorname{SuppPhaseCov}_\ell$-saturated subdomain. Put
+Its authorized domains and fibers are
 
 ```math
+\Omega_{b,c}=\mathcal L_{u,z}
+\quad\text{or}\quad
+\mathcal Z_{u,z}\subseteq\Omega_{b,c}
+=\operatorname{SuppPhaseCov}_\ell^{-1}
+(\operatorname{SuppPhaseCov}_\ell(\Omega_{b,c})),
+\qquad
 K_{b,c}
 :=\operatorname{BoundaryJet}_{\ell;b,c}|_{\Omega_{b,c}},
 \qquad
@@ -1713,27 +1745,27 @@ x(q):=\operatorname{JetState}_{b,c}(P,V).
 \tag{MW14.C5c}
 ```
 
-Put $X_{\mathrm{mech}}:=\rho_{\mathrm{mech}}/D$. If
-$L\in\operatorname{CompFib}_{b,c}(q)\cap\mathcal Z_{u,z}$ and
-$x_L:=\rho(w(L))/D$, then
-
 ```math
+L\in\operatorname{CompFib}_{b,c}(q)\cap\mathcal Z_{u,z},
+\qquad
+x_L:=\frac{\rho(w(L))}{D}
+\Longrightarrow
 x_L\equiv\operatorname{PrefState}_b(P)\pmod{2^b},
 \qquad
 x_L\equiv\operatorname{SufState}_c(V)\pmod{3^c},
 \qquad
-1\le x_L\le X_{\mathrm{mech}}.
+1\le x_L\le m_{\mathrm{mech}}(n,u).
 \tag{MW14.XRS30.1}
 ```
 
-Hence, when $2^b3^c>X_{\mathrm{mech}}$,
+Hence, when $2^b3^c>m_{\mathrm{mech}}(n,u)$,
 
 ```math
 \begin{aligned}
-x(q)=0\text{ or }x(q)>X_{\mathrm{mech}}
+x(q)=0\text{ or }x(q)>m_{\mathrm{mech}}(n,u)
 &\Longrightarrow
 \operatorname{CompFib}_{b,c}(q)\cap\mathcal Z_{u,z}=\varnothing,\\
-1\le x(q)\le X_{\mathrm{mech}}
+1\le x(q)\le m_{\mathrm{mech}}(n,u)
 &\Longrightarrow
 \frac{\rho(w(L))}{D}=x(q)
 \quad
@@ -1745,24 +1777,26 @@ x(q)=0\text{ or }x(q)>X_{\mathrm{mech}}
 This is quotient pinning on the zero fiber, not injectivity of the boundary
 jet on the full legal language.
 
-On the displayed row (MW14.XRS25.0), write $\sigma_t$ for the labeled
-coordinates of the complete-cover cube $\mathcal C_\star$ in
-(MW14.XRS28.1), and let $\mathcal C_{\mathrm{tail}}$ be the subcube obtained
-by imposing $\sigma_t=0$ for $u-48\le t<u$. It has a common final-48-one
-suffix $V_\star$ and
+On the displayed row, let $(\sigma_t)$ label the cube in (MW14.XRS28.1).
+Then
 
 ```math
+\mathcal C_{\mathrm{tail}}
+:=\{L\in\mathcal C_\star:
+\sigma_t(L)=0\ (u-48\le t<u)\},
+\qquad
+V_{48}(w(L))=V_\star\quad(L\in\mathcal C_{\mathrm{tail}}),
+\qquad
 \dim\mathcal C_{\mathrm{tail}}=z-30,
 \qquad
-X_{\mathrm{mech}}<2^{75}
+m_{\mathrm{mech}}(n,u)<2^{75}
 <\operatorname{SufState}_{48}(V_\star)<3^{48},
 \qquad
 \mathcal C_{\mathrm{tail}}\cap\mathcal Z_{u,z}=\varnothing.
 \tag{MW14.XRS30.3}
 ```
 
-The exact suffix and certificate arithmetic remain in `XRS-R30b`. On the
-same row, the alternative reduction is conditional rather than an exclusion:
+On the same row, the alternative reduction is conditional:
 
 ```math
 \operatorname{Zero}_D
@@ -1775,19 +1809,20 @@ L\in\mathcal Z_{u,z}
 \quad
 \frac{\rho(w(L))}{D}
 =\operatorname{SufState}_{48}(V_{48}(w(L)))
-\le X_{\mathrm{mech}}
+\le m_{\mathrm{mech}}(n,u)
 \right].
 \tag{MW14.XRS30.4}
 ```
 
 It leaves a finite terminal language and does not exclude that language.
 
-**Imported proved (`XRS-R31`).** Every nonempty completion fiber is a finite
-distributive lattice of its variable middle one-position coordinates under
-coordinatewise minimum and maximum. It is connected by carrier-preserving
-moves
+**Imported proved (`XRS-R31`).** Every nonempty completion fiber satisfies
 
 ```math
+\operatorname{CompFib}_{b,c}(q)
+\text{ is a finite distributive lattice under coordinatewise }(\min,\max),
+\qquad
+\text{with connected cover moves}\qquad
 p_t\longmapsto p_t-1,
 \qquad
 L_t\longmapsto L_t+1,
@@ -1813,19 +1848,22 @@ Factorization at zero-containing carrier values is thus reconstructive; it
 does not make the carrier injective elsewhere.
 
 **Imported proved but non-closing (`XRS-R32`).** Assume
-$2^b3^c>X_{\mathrm{mech}}$. Let
-$\operatorname{NumDec}_{n,u,D}(x)$ denote the unique length-$n$, weight-$u$
-word $W_x$ satisfying $\rho(W_x)=xD$, when it exists, and let $L_x$ be its
-canonical legal bridge when one exists. Fixed-composition endpoint
-injectivity and (MW14.XRS30.2) give the exact fiber content
+$2^b3^c>m_{\mathrm{mech}}(n,u)$. Fixed-composition injectivity gives
 
 ```math
+\operatorname{NumDec}_{n,u,D}(x):=
+\text{the unique }W_x\in\{0,1\}^n
+\text{ with }|W_x|_1=u,\ \rho(W_x)=xD,
+\qquad
+(\text{when it exists}),\qquad
+L_x:=\text{its canonical legal bridge when one exists},
+\\
 \operatorname{CompFib}_{b,c}(q)\cap\mathcal Z_{u,z}
 =
 \begin{cases}
 \{L_{x(q)}\},&
 \begin{array}{l}
-1\le x(q)\le X_{\mathrm{mech}},\\
+1\le x(q)\le m_{\mathrm{mech}}(n,u),\\
 \operatorname{NumDec}_{n,u,D}(x(q))\text{ exists},\\
 L_{x(q)}\text{ is canonical legal and }K_{b,c}(L_{x(q)})=q,
 \end{array}\\[3mm]
@@ -1834,11 +1872,12 @@ L_{x(q)}\text{ is canonical legal and }K_{b,c}(L_{x(q)})=q,
 \tag{MW14.XRS32.1}
 ```
 
-In particular, $K_{b,c}$ is zero-reconstructive. The induced partial map
-$\operatorname{JetRetr}_{b,c}(q):=K_{b,c}(L_{x(q)})$ on the accepted decoder
-domain is idempotent, and
+In particular, $K_{b,c}$ is zero-reconstructive. On the accepted decoder
+domain, the following partial map is idempotent:
 
 ```math
+\operatorname{JetRetr}_{b,c}(q):=K_{b,c}(L_{x(q)}),
+\qquad
 \operatorname{im}\operatorname{JetRetr}_{b,c}
 =\operatorname{Fix}\operatorname{JetRetr}_{b,c}
 =K_{b,c}(\mathcal Z_{u,z}),
@@ -1848,9 +1887,8 @@ domain is idempotent, and
 \tag{MW14.XRS32.2}
 ```
 
-Thus the decoder either restates row exclusion, exhibits a non-singleton
-zero fiber and hence nonfactorization, or reconstructs zeros at singleton
-fibers. Its stepwise arithmetic and expanded trichotomy remain source-level.
+The decoder therefore restates row exclusion, exhibits nonfactorization, or
+reconstructs a singleton zero fiber.
 
 Let $p^-(q)$ and $p^+(q)$ be the coordinatewise extremal one-position
 vectors of the completion lattice and define
@@ -1889,78 +1927,43 @@ L',L\in\mathcal Z_{u,z},\quad L'\ne L
 \tag{MW14.XRS32.5}
 ```
 
-Consequently any proper neutral legal descent between zeros must change this
-carrier and independently preserve positivity, legality, neutrality, and
-decoding. No such carrier-changing descent theorem is supplied here.
-
-**Inactive or compacted XRS boundaries.** Fixed-core transport, local shared
-modulus arithmetic, scalar recutting, target-state compression, and complete
-carrier state are exact but do not independently exclude the zero fiber.
+Thus neutral descent must change $K_{b,c}$ while preserving positivity,
+legality, neutrality, and decoding; the contract (MW14.O1) is open.
 
 ### 2.4 Root-Word Zero Exclusion module (`RWZ`)
 
-**Active role.** `RWZ` supplies zero-specific rotation, displayed-row
-containment, neutral-filter, mechanical-factor, edit-dispersion, and
-absolute-phase constraints.
+**Role.** `RWZ` supplies zero-specific rotation, containment, mechanical
+factor, edit-dispersion, and absolute-phase constraints.
 
-Adjacent rotations detect rooted zeros:
+**Status.** Nondefinitional assertions are imported proved at their displayed
+domains unless marked conditional or open.
+
+**Imported proved (`RWZ-R1`--`RWZ-R3`).** Adjacent rotations detect zeros:
 
 ```math
+\operatorname{rot}(w_0\cdots w_{n-1})
+:=w_1\cdots w_{n-1}w_0,
+\qquad
 \rho(\operatorname{rot}(w))\equiv\rho(w)\pmod D
 \iff
 \rho(w)\equiv0\pmod D.
 \tag{MW14.38}
 ```
 
-In actual integral orbits, backward blocks separate ternary pasts:
+For an actual integral orbit,
 
 ```math
-\text{equal past zero-gap blocks of length }s
+(x_t)_{t\in\mathbb Z/u\mathbb Z},
+\qquad
+\operatorname{Past}_s(\mathbf g;t):=(g_{t-s},\ldots,g_{t-1}),
+\qquad
+\operatorname{Past}_s(\mathbf g;t)=\operatorname{Past}_s(\mathbf g;t')
 \Longrightarrow
 3^s\mid x_t-x_{t'}.
 \tag{MW14.39}
 ```
 
-Under the common displayed-row cycle-facing imports, low-height run
-complexity bounds force large defect rank, rise, support, and coarea floors.
-On the first-surviving strict upper-record row (MW14.XRS25.0), every
-hypothetical cycle satisfies the inherited displayed-row lower bounds
-on $r_{\mathrm{def}}(L)$, $\sigma(L)$, $\operatorname{rise}(L)$, and
-support complexity.
-
-Here the positive-gap defect rank is the common descent rank:
-
-```math
-r_{\mathrm{def}}(L):=\delta(L).
-\tag{MW14.RWZ0}
-```
-
-Neutral filters have exact edge budgets and multiplier normal forms. A
-two-cap or multi-cap neutral upper filter gives
-
-```math
-\mu D
-=\sum_{i=1}^k
-2^{\operatorname{disp}_i}3^{\operatorname{tail}_i}\mathcal P_i,
-\tag{MW14.41}
-```
-
-where each $\mathcal P_i$ is a positive odd primitive block subject to the
-declared dyadic/ternary residual constraints. The displayed-row exclusions
-have only branch-conditional force:
-
-```math
-\left(
-\text{principal/two-/three-generator supplied-containment branch excluded}
-\right)
-\not\Longrightarrow
-\left(\exists\,V\ne W\in\mathcal Z_{u,z}:I_V\subsetneq I_W\right)
-\text{ or }
-\mathcal Z_{u,z}=\varnothing .
-\tag{MW14.RWZ1a}
-```
-
-Canonical-root containment is exact:
+**Imported proved (`RWZ-R27`).** Canonical-root containment is exactly
 
 ```math
 \exists\,W,V\in\operatorname{CanZero}_{u,z}(D):
@@ -1971,20 +1974,37 @@ I_V\subsetneq I_W
 \tag{MW14.42}
 ```
 
-Skew-component masses are dissociated over $\mathbb Z$, giving exponential
-integer floors for exchange lobes. This does not force a second zero or an
-exchange zero-sum.
-
-For supplied decoded positive full-$D$ containments in the displayed
-strict-record domain, the mechanical rank-amplification recurrences give the
-packet-facing consequence
+**Imported proved (`RWZ-R28`).** Exchange-component masses satisfy
 
 ```math
+\begin{gathered}
+W,V\in\operatorname{CanZero}_{u,z}(D),\quad W\ne V,\quad
+\mathscr F,\mathscr G\subseteq\operatorname{ExComp}(W\mid V),\\
+\sum_{C\in\mathscr F}S_+(C)=\sum_{C\in\mathscr G}S_+(C)
+\Longleftrightarrow\mathscr F=\mathscr G,
+\qquad
+\sum_{C\in\mathscr F}S_+(C)\ge2^{|\mathscr F|}-1.
+\end{gathered}
+\tag{MW14.43}
+```
+
+This forces neither a second zero nor an exchange zero-sum.
+
+**Imported proved (`RWZ-R30`).** On the displayed strict-record row, a
+supplied decoded positive full-$D$ containment satisfies
+
+```math
+W,V\in\operatorname{CanZero}_{u,z}(D),\quad
+I_V\subsetneq I_W,\quad
+F:=I_W\setminus I_V,\quad
+k:=|\operatorname{Min}_{\Gamma}(F)|
+\Longrightarrow
 k\ge23.
 \tag{MW14.44}
 ```
 
-The mechanical word has exact cyclic factor complexity
+**Imported proved (`RWZ-R31`).** The mechanical word has exact cyclic factor
+complexity
 
 ```math
 p_{w_{\mathrm{mech}}}^{\mathrm{cyc}}(\ell)=\ell+1
@@ -1992,10 +2012,11 @@ p_{w_{\mathrm{mech}}}^{\mathrm{cyc}}(\ell)=\ell+1
 \tag{MW14.45}
 ```
 
-If all edits from $w_{\mathrm{mech}}$ lie in one cyclic interval of size $s$,
-then
-
 ```math
+1\le\ell<n,\qquad
+s:=\operatorname{EditSpan}_{\mathrm{mech}}(W)\ge1,\qquad
+s+\ell-1\le n
+\Longrightarrow
 p_W^{\mathrm{cyc}}(\ell)\le s+2\ell.
 \tag{MW14.46}
 ```
@@ -2008,9 +2029,8 @@ On the displayed row, every affine identity word has
 \tag{MW14.47}
 ```
 
-The mechanical absolute-phase graph has components equal to anchored
-mechanical factor fibers. At $\ell_0=z+24$ on the displayed row, component
-sizes are exactly
+**Imported proved (`RWZ-R33`).** At $\ell_0=z+24$ on the displayed row, the
+mechanical absolute-phase graph has anchored factor fibers of sizes
 
 ```math
 |\mathcal C|\in\{2,7,9\}
@@ -2019,71 +2039,21 @@ sizes are exactly
 \tag{MW14.48}
 ```
 
-The exact component multiplicities remain in `RWZ-R33`; their aggregate
-coverage consequence is already retained in (MW14.XRS26.7).
-
-**Inactive or compacted RWZ boundaries.** The neutral-filter branch is
-active only after a supplied second canonical zero and containment:
-
-```math
-W,V\in\mathcal Z_{u,z},\quad I_V\subsetneq I_W
-\Longrightarrow
-\exists F\subsetneq I_W:\ S_+(F)\in D\mathbb Z.
-\tag{MW14.RWZ1}
-```
-
-The displayed-row exclusions prove only branch restrictions such as
-
-```math
-I_V\subsetneq I_W
-\Longrightarrow
-\operatorname{gen}(F)\ge4
-\quad(\operatorname{gen}(F):=\#\operatorname{Min}(F)).
-\tag{MW14.RWZ2}
-```
-
-The stricter supplied-containment state instead has the stronger rank floor
-(MW14.44).
-
-They do not prove
-
-```math
-\mathcal Z_{u,z}\ne\varnothing
-\Longrightarrow
-\exists\,W\ne V\in\mathcal Z_{u,z}: I_V\subsetneq I_W.
-\tag{MW14.RWZ3}
-```
-
-Mechanical edit span excludes one-band repairs:
-
-```math
-\operatorname{EditSpan}_{\mathrm{mech}}(W)
-<s_{\mathrm{abs}}
-\Longrightarrow
-D\nmid\rho(W)
-\tag{MW14.RWZ4}
-```
-
-on the displayed row, but gives no exclusion for two or more separated edit
-bands.
-
 ### 2.5 Sparse Zero-Avoidance module (`SZA`)
 
-**Imported proved but non-closing (`SZA-R23`).** The retained SZA layer gives
-canonical-cube unit increments and exact information-coverage lower bounds;
-its developed mechanisms are insufficient as standalone zero exclusion.
+**Imported proved but non-closing (`SZA-R23`).** Canonical-cube increments
+and information lower bounds do not independently exclude zero.
 
-For a canonical legal cube based at $L$, let $\mathcal A(L)$ be its active
-coordinate set. The established cube identity is
-$|\mathcal A(L)|=\delta(L)-1$. Extend each cube coordinate vector by
-$\sigma_t:=0$ for $t\notin\mathcal A(L)$. Then
+For a canonical legal cube based at $L$, define
 
 ```math
-L_t^\sigma=L_t+\sigma_t,
+|\mathcal A(L)|=\delta(L)-1,
 \qquad
 \sigma\in\{0,1\}^{\mathcal A(L)},
 \qquad
-|\mathcal A(L)|=\delta(L)-1,
+\sigma_t:=0\quad(t\notin\mathcal A(L)),
+\qquad
+L_t^\sigma=L_t+\sigma_t,
 \qquad
 c_t(L):=2^{t+\mathfrak p_t(L)-1}3^{u-t-1}
 \quad(t\in\mathcal A(L)).
@@ -2099,9 +2069,8 @@ The endpoint phase is
 \tag{MW14.50}
 ```
 
-Every cube increment is a unit modulo $D$, so the zero set is independent on
-every canonical cube graph. More precisely, for
-$k\not\equiv0\pmod D$, the cube character
+Cube increments are units modulo $D$, so zeros form an independent set on
+each cube graph. For $k\not\equiv0\pmod D$, define
 
 ```math
 \chi_k(\sigma):=
@@ -2182,13 +2151,15 @@ L^{\sigma^\star}\notin\mathcal Z_{u,z}.
 ### 2.6 Borel-Hall Categorification module (`BHC`)
 
 **Imported proved but non-closing (`BHC-R1`--`BHC-R13`).** Work over an
-algebraically closed field $k$ of characteristic zero. Let
-$\operatorname{Shift}_{\mathrm{wt}}$ and
-$\operatorname{Tensor}_{\mathrm{std}}$ denote the weight-one shift and
-tensoring by the standard affine-Borel representation. For $b\ge0$ and
-$u+a-b\ge0$, define
+algebraically closed field $k$ of characteristic zero. For the affine Borel
+$B^{\mathrm{aff}}:=\mathbb G_a\rtimes\mathbb G_m$, let
+$\operatorname{Shift}_{\mathrm{wt}}$ be the weight-one shift and
+$\operatorname{Tensor}_{\mathrm{std}}$ tensor by its standard representation.
+Define
 
 ```math
+(a,b)\in\mathbb Z\times\mathbb Z_{\ge0},\qquad u+a-b\ge0,
+\qquad
 \operatorname{PasRep}_{a,b}
 :=\operatorname{Shift}_{\mathrm{wt}}^{u+a-b}
 \left(\operatorname{Tensor}_{\mathrm{std}}^b(\mathbf1)\right).
@@ -2206,6 +2177,9 @@ K_0(\operatorname{Rep}_{\ge0}(B^{\mathrm{aff}}))\cong\mathbb Z[X].
 \tag{MW14.54}
 ```
 
+Let $\operatorname{ch}:K_0(\operatorname{Rep}_{\ge0}(B^{\mathrm{aff}}))
+\overset{\sim}{\longrightarrow}\mathbb Z[X]$ be the weight character.
+
 The coefficient firewall is exact. With $A:=\mathbb Z[1/6]$,
 
 ```math
@@ -2217,13 +2191,14 @@ A/DA\cong\mathbb Z/D\mathbb Z,
 \tag{MW14.55}
 ```
 
-On a rooted full-$D$ zero word, `BHC-R4` supplies a positive object
-$\operatorname{CarObj}_w\in\operatorname{Rep}_{\ge0}(B^{\mathrm{aff}})$
-with
+`BHC-R4` supplies the positive zero-word object
 
 ```math
 D\mid\rho(w)
 \Longrightarrow
+\operatorname{CarObj}_w\in
+\operatorname{Rep}_{\ge0}(B^{\mathrm{aff}}),
+\qquad
 \operatorname{ch}(\operatorname{CarObj}_w)
 =\operatorname{Car}^{\mathbb Q}_w.
 \tag{MW14.BHC0}
@@ -2264,11 +2239,13 @@ The legal Serre closure is the full terminal weight band:
 \tag{MW14.BHC2a}
 ```
 
-Let $\operatorname{ExtKar}^{\mathrm{leg}}_{u,z}$ be the closure of these
-generators under extensions, finite direct sums, and direct summands. Its
-indecomposable Hall wedge is exactly
+The extension-additive Karoubi closure has indecomposable Hall wedge
 
 ```math
+\operatorname{ExtKar}^{\mathrm{leg}}_{u,z}
+:=\left\langle\operatorname{Gen}^{\mathrm{leg}}_{u,z}\right\rangle_{
+\mathrm{ext},\oplus,\mathrm{summands}},
+\qquad
 \operatorname{Int}[\ell_-,\ell_+]\in
 \operatorname{ExtKar}^{\mathrm{leg}}_{u,z}
 \iff
@@ -2318,12 +2295,14 @@ The exceptional row is explicit:
 \tag{MW14.BHC5}
 ```
 
-For a rooted zero word, let $\operatorname{CarBlk}_w(j)$ denote the physical
-phase-$j$ summand of $\operatorname{CarObj}_w$ and put
-$\operatorname{ones}_{\le j}(w):=\#\{0\le i\le j:w_i=1\}$. For
-$j\le n-2$, the exact Hall-interior criterion is
+For a rooted zero word and $j\le n-2$, the Hall-interior criterion is
 
 ```math
+\operatorname{CarBlk}_w(j):=
+\text{the physical phase-}j\text{ summand of }\operatorname{CarObj}_w,
+\qquad
+\operatorname{ones}_{\le j}(w):=\#\{0\le i\le j:w_i=1\},
+\qquad
 \operatorname{CarBlk}_w(j)
 \in\operatorname{ExtKar}^{\mathrm{leg}}_{u,z}
 \iff
@@ -2350,16 +2329,14 @@ denominator-cleared phase objects satisfying
 \tag{MW14.57}
 ```
 
-Their canonical rerooting is split, preserves absolute channel labels and
-the transported tensor multifiltration, and returns every labeled channel
-after one full circuit. The detailed stable-isomorphism presentation remains
-in `BHC-R11a`--`BHC-R11b`.
+Their split canonical rerooting preserves absolute channel labels and the
+transported tensor multifiltration, returning every label after one circuit.
 
-Let
-$R_t:=\dim(\operatorname{PhCar}^{\mathrm{clr}}_t(w))_{\mathrm{wt}=0}$.
 The cyclic carry ranks obey
 
 ```math
+R_t:=\dim(\operatorname{PhCar}^{\mathrm{clr}}_t(w))_{\mathrm{wt}=0},
+\qquad
 2R_{t+1}=(1+2w_t)R_t+c(w_{t+1}-w_t),
 \qquad
 R_t\equiv w_t\oplus w_{t+1}\pmod2.
@@ -2426,21 +2403,19 @@ rerooting therefore cannot by itself exclude the zero fiber.
 
 ### 2.7 Space-scale and actual-orbit supporting modules (`SSR`, `AOP`)
 
-**Active role.** These workspaces supply retained support theorems rather
-than the newest packet architecture. Their concepts are included here by
-formula, not only by route name.
-
-**Space-scale rigidity (`SSR`).** For a legal bridge $L$ of height
-$H=\operatorname{ht}(L)$, let
+**Imported proved but non-closing (`SSR-R1`--`SSR-R5`).** For
+$L\in\mathcal L_{u,z}\setminus\{0\}$, put
 
 ```math
+H:=\operatorname{ht}(L):=\max_tL_t\in\{1,\ldots,z\},
+\qquad
 (\mathsf A\mathbf x)_t:=2^{a_t+1}x_{t+1}-3x_t,
 \qquad
 G:=\operatorname{coker}\mathsf A\cong\mathbb Z/D\mathbb Z.
 \tag{MW14.SSR0}
 ```
 
-Define the superlevel mask chain
+Its superlevel masks are
 
 ```math
 e_t^{[h]}:=\mathbf1_{\{L_t\ge h\}},
@@ -2449,19 +2424,22 @@ e_t^{[h]}:=\mathbf1_{\{L_t\ge h\}},
 \tag{MW14.SSR1}
 ```
 
-The legal mask-chain conditions are vertical nesting and horizontal
-interlacing:
+They satisfy exactly
 
 ```math
 \mathbf e^{[h+1]}\le\mathbf e^{[h]},
 \qquad
 e_{t+1}^{[h+a_t]}\le e_t^{[h]}
 \quad(h\ge1),
+\qquad
+e_0^{[h]}=0,
+\qquad
+\mathbf e^{[H]}\ne0,
 \tag{MW14.SSR2}
 ```
 
 with $e_t^{[j]}:=0$ for $j>H$. These conditions are equivalent to the
-legal bridge:
+nonzero legal bridge:
 
 ```math
 L_t\longmapsto e_t^{[h]}=\mathbf1_{\{L_t\ge h\}},
@@ -2470,7 +2448,39 @@ L_t\longmapsto e_t^{[h]}=\mathbf1_{\{L_t\ge h\}},
 \tag{MW14.SSR3}
 ```
 
-The mask-chain obstruction is
+Define the class walk and the canonical snap section by
+
+```math
+g^{[0]}:=-[\mathbf1],
+\qquad
+g^{[h]}:=[\mathbf e^{[h]}]+2g^{[h-1]}\in G.
+\tag{MW14.SSR4}
+```
+
+```math
+\sigma_{\mathrm{snap}}:
+G\longrightarrow
+\mathsf A((-1/2,1/2)^u)\cap\mathbb Z^u,
+\qquad
+[\sigma_{\mathrm{snap}}(g)]=g.
+\tag{MW14.SSR4a}
+```
+
+The masks determine the residual and vertical-carry vectors uniquely:
+
+```math
+\mathbf q^{[h]}:=\sigma_{\mathrm{snap}}(g^{[h]}),
+\quad(0\le h\le H),
+\qquad
+\mathbf s^{[h]}
+:=\mathsf A^{-1}
+(\mathbf e^{[h]}+2\mathbf q^{[h-1]}-\mathbf q^{[h]})
+\in\mathbb Z^u
+\quad(1\le h\le H).
+\tag{MW14.SSR4b}
+```
+
+The mask obstruction is the terminal class
 
 ```math
 \operatorname{Obs}_{\mathrm{mask}}(\mathbf e^\bullet)
@@ -2478,232 +2488,273 @@ The mask-chain obstruction is
 \left[
 2^H\mathbf1
 -\sum_{h=1}^H2^{H-h}\mathbf e^{[h]}
-\right]\in G.
-\tag{MW14.SSR4}
+\right]
+=-g^{[H]}\in G.
+\tag{MW14.SSR5}
 ```
 
-It is the same zero fiber, not a second target:
+Hence
 
 ```math
 \operatorname{Obs}_{\mathrm{mask}}(\mathbf e^\bullet)=0
 \Longleftrightarrow
 \mathbf q^{[H]}=0
 \Longleftrightarrow
-L\text{ is positive integer-admissible}.
-\tag{MW14.SSR5}
+L\in\mathcal Z_{u,z}.
+\tag{MW14.SSR5a}
 ```
 
-The mask chain reconstructs the tower data. If $\sigma$ is the canonical
-snap-residual representative of a cokernel class, then
+For $0\le k<H$, terminal vanishing gives
 
 ```math
-\mathbf q^{[h]}=\sigma([\mathbf q^{[h]}]),
+L\in\mathcal Z_{u,z}
+\Longrightarrow
+\sum_{h=k+1}^H2^{H-h}[\mathbf e^{[h]}]
+=-2^{H-k}g^{[k]},
 \qquad
-\mathbf s^{[h]}
-=\mathsf A^{-1}
-(\mathbf e^{[h]}+2\mathbf q^{[h-1]}-\mathbf q^{[h]})
-\in\mathbb Z^u.
+\operatorname{ord}_G(2^jg)=\operatorname{ord}_G(g)
+\quad(g\in G,\ j\ge0).
 \tag{MW14.SSR6}
 ```
 
-For $J_h:=\{r:L_r^{\mathrm K}\ge h\}$, the capacity barrier is only a
-barrier to one-event-per-level charging:
+Thus a height cut transports obstruction without decreasing its order.
+Using $J_h$ and $\partial_z$ from (MW14.15d)--(MW14.15e),
 
 ```math
 B(L):=\sum_{h=1}^H|\partial_zJ_h|
-=2\operatorname{rise}(L)\ge2H,
+=2\operatorname{rise}(L),
 \qquad
-X\subseteq\{1,\ldots,H\}
-\Longrightarrow
-|X|-B(L)<0.
+2H\le B(L)\le2z.
 \tag{MW14.SSR7}
 ```
 
-Thus:
+Every one-event-per-level set therefore satisfies
 
 ```math
-\text{mask-chain reconstruction or unit-capacity failure}
+X\subseteq\{1,\ldots,H\}
+\Longrightarrow
+|X|-B(L)\le-H<0.
+\tag{MW14.SSR7a}
+```
+
+Consequently
+
+```math
+\left[
+\mathbf e^\bullet\mapsto
+\left(
+(g^{[h]},\mathbf q^{[h]})_{h=0}^H,
+(\mathbf s^{[h]})_{h=1}^H
+\right)
+\text{ uniquely}
+\right]
+\ \lor\
+\left[|X|<B(L)\right]
 \not\Longrightarrow
 \mathcal Z_{u,z}=\varnothing.
 \tag{MW14.SSR8}
 ```
 
-**Actual-orbit packing (`AOP`).** In a least-period nontrivial positive
-cycle, local minima are odd states immediately following nonempty even runs.
-Their count equals the positive-gap rank:
+**Imported proved but non-closing (`AOP-R1`, `AOP-R2`, `AOP-R8`,
+`AOP-R21`, `AOP-R28`, `AOP-R29`).** Let
 
 ```math
-r_{\mathrm{def}}=m\ge92.
+T_0(x):=\frac x2,
+\qquad
+T_1(x):=\frac{3x+1}{2},
+\qquad
+T_v(x):=\frac{3^{|v|_1}x+\rho(v)}{2^{|v|}}
+\quad(v\in\{0,1\}^r,\ r\ge1),
+\qquad
+\lambda_3:=\log_2 3,
+\qquad
+\varepsilon_{n,u}:=n-u\lambda_3,
+\qquad
+\Lambda_{n,u}:=2^{\varepsilon_{n,u}}=\frac{2^n}{3^u}.
 \tag{MW14.AOP1}
 ```
 
-For the actual odd-state set $\mathcal O$,
+For a nontrivial least-period positive cycle, put
+
+```math
+\mathcal C:=(x_j)_{j\in\mathbb Z/n\mathbb Z},\qquad
+x_0=x_{\min},\qquad x_{j+1}=T_{w_j}(x_j),\qquad
+L:=\text{the canonical legal bridge of the necklace of }w,
+\qquad
+\mathcal O:=\{x_j:w_j=1\},
+\qquad
+x_{\min}:=\min_jx_j>1,
+\qquad
+r_{\mathrm{def}}(L)
+=\#\{t:g_t(L)>0\}\ge92.
+\tag{MW14.AOP2}
+```
+
+The strongest retained elementary odd-state spacing and product bounds are
+
+```math
+3\nmid x\quad(x\in\mathcal C),
+\qquad
+\mathcal O=\{x_{(0)}<\cdots<x_{(u-1)}\},
+\qquad
+x_{(q)}\ge x_{\min}+3q-1
+\quad(0\le q<u),
+\tag{MW14.AOP3}
+```
 
 ```math
 \Lambda_{n,u}
 =\prod_{x\in\mathcal O}\left(1+\frac1{3x}\right),
 \qquad
-\Lambda_{n,u}^{6}
-<1+\frac{2u}{x_{\min}-1}.
-\tag{MW14.AOP2}
+\Lambda_{n,u}^{9}
+<1+\frac{3u}{x_{\min}-5/2}.
+\tag{MW14.AOP3a}
 ```
 
-Write $x_i^{\mathrm{loc}}$ for consecutive local minima,
-$K_i^{\mathrm{odd}}$ for the odd steps in the $i$th excursion, and
-$n_i^{\mathrm{exc}}$ for its total length. Factoring over excursions gives
+For its coefficient first hit, define
 
 ```math
-\Lambda_{n,u}
-=
-\prod_{i=1}^{r_{\mathrm{def}}}
-\left(
-1+
-\frac{1-(2/3)^{K_i^{\mathrm{odd}}}}{x_i^{\mathrm{loc}}}
-\right),
+K(j):=|P_j(w)|_1,
 \qquad
-\Lambda_{n,u}^{2}
-<1+\frac{2r_{\mathrm{def}}}{x_{\min}-1}.
-\tag{MW14.AOP3}
-```
-
-Each excursion row satisfies the exact affine relation
-
-```math
-2^{n_i^{\mathrm{exc}}}x_{i+1}^{\mathrm{loc}}
-=
-3^{K_i^{\mathrm{odd}}}x_i^{\mathrm{loc}}
-+3^{K_i^{\mathrm{odd}}}-2^{K_i^{\mathrm{odd}}},
-\tag{MW14.AOP4}
-```
-
-and
-
-```math
-\varepsilon_i^{\mathrm{exc}}
-:=n_i^{\mathrm{exc}}-K_i^{\mathrm{odd}}\lambda_3,
+N:=\min\{j\ge1:j-K(j)\lambda_3>0\},
 \qquad
-\operatorname{sgn}\varepsilon_i^{\mathrm{exc}}
-=\operatorname{sgn}(x_i^{\mathrm{loc}}-x_{i+1}^{\mathrm{loc}}).
-\tag{MW14.AOP4a}
-```
-
-For a coefficient first hit, let $N=\lceil K\lambda_3\rceil$,
-$D_K=2^N-3^K$, and let $\operatorname{Lift}_K(w)$ be the least positive
-representative of $3^{-K}\rho(w)$ modulo $D_K$. Put
-
-```math
-x_{\max}^{\mathrm{FH}}(w)
-:=
-\frac{\rho(w)-2^N\operatorname{Lift}_K(w)}{D_K}.
+K:=K(N),
+\qquad
+p_{\mathrm{FH}}:=P_N(w).
 \tag{MW14.AOP5}
 ```
 
-Every positive solution of $T_w(x)=x+e$ is uniquely
+Then
 
 ```math
-e_q=\operatorname{Lift}_K(w)+qD_K,
+N=\lceil K\lambda_3\rceil,
 \qquad
-x_q=x_{\max}^{\mathrm{FH}}(w)-q2^N.
+\varepsilon_{N,K}:=N-K\lambda_3\in(0,1),
+\qquad
+D_K:=2^N-3^K.
+\tag{MW14.AOP5a}
+```
+
+Define
+
+```math
+\operatorname{Lift}_K(p_{\mathrm{FH}})
+:=\min\left\{r\in\{1,\ldots,D_K\}:
+r\equiv3^{-K}\rho(p_{\mathrm{FH}})\pmod{D_K}\right\},
+\qquad
+x_{\max}^{\mathrm{FH}}(p_{\mathrm{FH}})
+:=
+\frac{
+\rho(p_{\mathrm{FH}})
+-2^N\operatorname{Lift}_K(p_{\mathrm{FH}})
+}{D_K}\in\mathbb Z.
 \tag{MW14.AOP6}
 ```
 
-Hence $x_{\max}^{\mathrm{FH}}(w)\le0$ excludes that first-hit cylinder. On
-the proper completed first-hit branch, with
+Every $(x,e)\in\mathbb Z_{>0}^2$ satisfying
+$T_{p_{\mathrm{FH}}}(x)=x+e$ is uniquely
+
+```math
+e_q=\operatorname{Lift}_K(p_{\mathrm{FH}})+qD_K,
+\qquad
+x_q=x_{\max}^{\mathrm{FH}}(p_{\mathrm{FH}})-q2^N,
+\qquad
+0\le q\le
+\left\lfloor
+\frac{x_{\max}^{\mathrm{FH}}(p_{\mathrm{FH}})-1}{2^N}
+\right\rfloor.
+\tag{MW14.AOP6a}
+```
+
+In particular,
+
+```math
+x_{\max}^{\mathrm{FH}}(p_{\mathrm{FH}})\le0
+\Longrightarrow
+\nexists(x,e)\in\mathbb Z_{>0}^2:
+T_{p_{\mathrm{FH}}}(x)=x+e.
+\tag{MW14.AOP6b}
+```
+
+Assume now that $N<n$ and that this prefix is completed by the cycle, so
+$T_{p_{\mathrm{FH}}}(x_{\min})=x_{\min}+e_{\mathrm{FH}}$. Define
 
 ```math
 \mathcal M_K
 :=\frac13\sum_{t=0}^{K-1}2^{-\{t\lambda_3\}},
 \qquad
-\Delta_K^{\mathrm{mech}}(w)
-:=\mathcal M_K-\frac{\rho(w)}{3^K},
+\Delta_K^{\mathrm{mech}}(p_{\mathrm{FH}})
+:=\mathcal M_K-\frac{\rho(p_{\mathrm{FH}})}{3^K}.
 \tag{MW14.AOP7}
 ```
 
-the exact budget is
-
 ```math
-\Delta_K^{\mathrm{mech}}(w)
-+(2^{\varepsilon_{N,K}}-1)x
-+2^{\varepsilon_{N,K}}e
-=\mathcal M_K,
-\tag{MW14.AOP8}
+\mathcal B_{K;n,u}
+:=\mathcal M_K
+\frac{2^{\varepsilon_{n,u}-\varepsilon_{N,K}}-1}
+{2^{\varepsilon_{n,u}}-1}.
+\tag{MW14.AOP7a}
 ```
 
-with
+The exact completed first-hit conditions are
 
 ```math
 0<\varepsilon_{N,K}<\varepsilon_{n,u},
 \qquad
-\operatorname{Lift}_K(w)\le e\le
-\mathcal M_K
-\frac{2^{\varepsilon_{n,u}-\varepsilon_{N,K}}-1}
-{2^{\varepsilon_{n,u}}-1}.
+\operatorname{Lift}_K(p_{\mathrm{FH}})
+\le e_{\mathrm{FH}}\le\mathcal B_{K;n,u},
+\tag{MW14.AOP8}
+```
+
+and
+
+```math
+\Delta_K^{\mathrm{mech}}(p_{\mathrm{FH}})
++(2^{\varepsilon_{N,K}}-1)x_{\min}
++2^{\varepsilon_{N,K}}e_{\mathrm{FH}}
+=\mathcal M_K.
 \tag{MW14.AOP9}
 ```
 
-Under the verified lower basin, every proper first hit obeys
+The upper bound in (MW14.AOP8) is strict when $K<u$. The verified-basin
+import used for the remaining numerical consequence is exactly
+
+```math
+x_{\min}\ge2^{71}.
+\tag{MW14.AOP9a}
+```
+
+Under (MW14.AOP9a), every proper first hit satisfies
 
 ```math
 0<\frac NK-\lambda_3
-<1.604202733164594\times10^{-22},
+<\frac{319}{1215\log 2}\frac1{2^{71}+1},
 \qquad
 K\ge72{,}057{,}431{,}991.
 \tag{MW14.AOP10}
 ```
 
-The branch-permutation trace matrix is
-
 ```math
-\mathsf M(\zeta)
-:=\operatorname{Perm}(T_0)+\zeta\operatorname{Perm}(T_1)
-\quad\text{on }\mathbb Z/D\mathbb Z,
-\tag{MW14.AOP10a}
-```
-
-and the whole-language affine trace is exact zero-fiber encoding:
-
-```math
-[\zeta^u]\operatorname{Tr}\mathsf M(\zeta)^n
-=
-D\cdot
-\#\{w\in\{0,1\}^n:|w|_1=u,\ D\mid\rho(w)\}.
-\tag{MW14.AOP11}
-```
-
-Therefore:
-
-```math
-\text{actual integer orbit}
-\Longrightarrow
-\text{first-hit, packing, and trace constraints}
+\left[
+\text{(MW14.AOP2)--(MW14.AOP3a) and
+(MW14.AOP5)--(MW14.AOP10)}
+\right]
 \not\Longrightarrow
 \mathcal Z_{u,z}=\varnothing.
 \tag{MW14.AOP12}
 ```
 
-Neither module is superseded by later endpoint/cut/carrier state; both
-remain lower-level constraints on any supplied cycle.
+SSR and AOP are necessary or reconstructive constraints on a supplied
+cycle, not independent zero-fiber exclusions.
 
 ### 2.8 Retained older and cross-program modules
 
-This module records retained workspaces without full Section-2 modules:
+Each entry below retains only an exact packet-facing theorem or an exact
+method boundary. Its status is stated locally.
 
-```math
-\text{retained compact module}
-\Longrightarrow
-\left(\text{import formula}\right)
-\text{ or }
-\left(\text{inactive-route boundary}\right).
-\tag{MW14.RM0}
-```
-
-Entry statuses are theory dispositions: foundational equivalent presentation,
-non-closing constraint, conditional/open interface, calibration/contrast, or
-complete subdomain exclusion.
-
-**Resonant extension (`RE`) and resonant transfer (`RT`).** Status:
-foundational equivalent presentation; noncoprime transfer is non-closing
-without legal positivity and sheet decoding.
+**Resonant extension (`RE`) and resonant transfer (`RT`).** Status: imported
+proved equivalent presentation (`RE-R1`, `RE-R2`, `RT-R6`); noncoprime
+transfer remains non-closing without legal positivity and sheet decoding.
 
 ```math
 \mathbf w:=(w_0,\ldots,w_{n-1})^{\mathsf T},
@@ -2727,6 +2778,8 @@ class in $\operatorname{coker}\mathsf A_w^{\mathrm{ph}}$:
 ```
 
 ```math
+\mathfrak o(w)=-2^n\mathfrak c(w),
+\qquad
 \mathfrak o(w)=0
 \Longleftrightarrow
 \mathfrak c(w)=0
@@ -2735,584 +2788,872 @@ D\mid\rho(w).
 \tag{MW14.RE1}
 ```
 
-Let $C_L(Y)$ be the declared flat semimodule/Knight-character representative
-for $L$.
-
-For $Q\mid D$ and declared $\gamma$ with
-$\gamma^u\equiv2$, $\gamma^n\equiv3\pmod Q$:
-
-```math
-C_L(\gamma^{-1})=0\pmod Q
-\Longleftrightarrow
-\text{the chosen cyclic obstruction representative vanishes modulo }Q.
-\tag{MW14.RE1a}
-```
-
-Green-source language is rational inverse language, not a separate
-obstruction:
-
-```math
-\mathbf y=\mathsf G_a^{\mathrm{br}}\mathbf v,
-\qquad
-\mathsf G_a^{\mathrm{br}}
-=(\mathsf A_a^{\mathrm{br}}\otimes\mathbb Q)^{-1}.
-\tag{MW14.RE1b}
-```
-
-The triangular monodromy
+For
 
 ```math
 M_w=
-\begin{pmatrix}3^u&\rho(w)\\0&2^n\end{pmatrix}
+\begin{pmatrix}3^u&\rho(w)\\0&2^n\end{pmatrix},
+\qquad
+U_x:=\begin{pmatrix}1&x\\0&1\end{pmatrix},
 \tag{MW14.RE2}
 ```
 
-splits integrally over its original lattice exactly when
-$D\mid\rho(w)$. In the noncoprime sheeted transfer system,
+the integral splitting theorem is
 
 ```math
-\mathscr K_d/h\mathscr K_d\cong\mathbb Z/D\mathbb Z,
+D\mid\rho(w)
+\Longleftrightarrow
+\exists x\in\mathbb Z:
+U_x^{-1}M_wU_x
+=\begin{pmatrix}3^u&0\\0&2^n\end{pmatrix},
 \qquad
-0\to\mathbb Z/D_{\mathrm{cof}}
-\to\mathbb Z/D
-\to\mathbb Z/D_{\mathrm{red}}\to0.
+x=\frac{\rho(w)}D.
+\tag{MW14.RE2a}
+```
+
+Thus the class, carry, monodromy, flat-core, and Green presentations are not
+independent obstructions.
+
+For $d:=\gcd(n,u)>1$, the full/reduced/cofactor relation in (MW14.C9) gives
+the exact sequence
+
+```math
+0\longrightarrow\mathbb Z/D_{\mathrm{cof}}\mathbb Z
+\xrightarrow{\ [q]\mapsto[D_{\mathrm{red}}q]\ }
+\mathbb Z/D\mathbb Z
+\xrightarrow{\ [r]\mapsto[r]_{D_{\mathrm{red}}}\ }
+\mathbb Z/D_{\mathrm{red}}\mathbb Z
+\longrightarrow0.
 \tag{MW14.RT1}
 ```
 
-Cofactor closure is equivalent to an integral periodic mixed-radix carry.
-Unrestricted lifts of a fixed reduced class realize every cofactor class, so
-legal positivity and sheet decoding are essential:
+Its packet-facing boundary remains exactly (MW14.C10): reduced closure does
+not imply full-$D$ closure on the legal lifted language.
+
+**Cap-tower first return (`CTF`) and order-Apéry carry (`OAC`).** Status:
+imported proved descent plus conditional closure (`OAC-R1`, `OAC-R2`,
+`OAC-R4`, `OAC-R6`). Restrict this block to the active coprime positive
+domain
 
 ```math
-D_{\mathrm{red}}\text{-closure of a reduced class}
-\not\Longrightarrow
-D\text{-closure of a legal lifted profile}.
-\tag{MW14.RT2}
-```
-
-**Cap-tower first return (`CTF`).** Status: non-closing legal-descent source.
-A cap is a declared upper-filter piece $F\subseteq I(L)$. Cap deletion gives
-exact descent only under zero obstruction/full-$D$ neutral mass:
-
-```math
-F\subseteq I(L)\text{ upper},\quad
-\operatorname{Obs}(F)=0
-\quad(\text{equivalently in scope }D\mid S_+(F))
-\Longrightarrow
-\text{legal lower-height integral repayment}.
-\tag{MW14.CTF1}
-```
-
-The first-return and digit-wall calculus supplies pins, return circuits,
-coarea slack, and exact cap flux, but cap exposure alone does not supply
-divisibility:
-
-```math
-S_+(F)\ge D
-\not\Longrightarrow
-S_+(F)\in D\mathbb Z.
-\tag{MW14.CTF2}
-```
-
-Thus `CTF` remains a legal-descent and cap-flux source, not a standalone
-zero-fiber exclusion.
-
-**Order-Apery carry (`OAC`).** Status: conditional/open interface. On every
-positive loss-ladder row, removable upper filters use the common normalized
-positive mass
-
-```math
-S_+(F)=\sum_{x\in F}s_+(x),
+0<z<u,
 \qquad
-D\mid S_+(F)
-\Longleftrightarrow
-F\text{ is full-}D\text{ neutral}.
+\gcd(n,u)=1,
+\qquad
+D=2^n-3^u>1.
+\tag{MW14.OAC0}
+```
+
+For $F\subseteq I\in\mathcal J_{u,z}$, define
+
+```math
+\operatorname{Up}_I(F)
+:\Longleftrightarrow
+\forall x\in F\ \forall y\in I,
+\quad
+x\preceq_\Gamma y\Longrightarrow y\in F.
+\tag{MW14.OAC0a}
+```
+
+Let $\langle c\rangle_D$ denote the unique element of
+$\{0,\ldots,D-1\}$ congruent to $c\pmod D$, and put
+
+```math
+G:=\left\langle4^{-1}\rho_{\mathrm{mech}}\right\rangle_D
+\in\{1,\ldots,D-1\},
+\qquad
+\mathfrak C^+_{u,z}:=\{I(L):L\in\mathcal Z_{u,z}\}.
 \tag{MW14.OAC1}
 ```
 
-Decoded ideals lie on the exact rung ladder
+Every $I\in\mathfrak C^+_{u,z}$ has the unique rung coordinate
 
 ```math
-S_+(I_j)=G_0+jD.
+j(I):=\frac{S_+(I)-G}{D}\in\mathbb Z_{\ge0},
+\qquad
+S_+(I)=G+j(I)D.
 \tag{MW14.OAC2}
 ```
 
-A proper child is full zero exactly when the removed upper filter has mass
-$rD$, $1\le r\le j$. The ER/MCC interface is:
+If $\varnothing\ne F\subsetneq I$, $\operatorname{Up}_I(F)$, and
+$J:=I\setminus F\ne\varnothing$, then
 
 ```math
-\mathrm{ER}:
-\text{ no decoded no-wrap legal ideal represents a nontrivial positive cycle},
+I\in\mathfrak C^+_{u,z}
+\Longrightarrow
+\left[
+J\in\mathfrak C^+_{u,z}
+\Longleftrightarrow
+S_+(F)=rD\text{ for some }r\in\{1,\ldots,j(I)\}
+\right].
+\tag{MW14.CTF1}
+```
+
+This is exact neutral descent; the hypothesis does not assert that such an
+$F$ exists. Define the exposure mass
+
+```math
+E(I):=
+\max\{S_+(F):F\subsetneq I,\ \operatorname{Up}_I(F)\},
+\qquad
+\operatorname{NoWrap}(I):\Longleftrightarrow E(I)<D,
+\qquad
+\operatorname{Exposed}(I):\Longleftrightarrow E(I)\ge D.
 \tag{MW14.OAC3}
 ```
 
+The following compact sufficient hypotheses are open:
+
 ```math
-\mathrm{MCC}:
-I_j\text{ exposed cycle ideal}
-\Longrightarrow
-\left[
-I_j\text{ directly excluded}
-\ \text{or}
-\exists F\subsetneq I_j:\ F\text{ upper},\ S_+(F)=rD,\ 1\le r\le j
-\right].
+\mathrm{ER}
+:\Longleftrightarrow
+\forall I\in\mathfrak C^+_{u,z},\quad E(I)\ge D,
 \tag{MW14.OAC4}
 ```
 
-The conditional closure theorem is therefore not an established exclusion:
+```math
+\mathrm{MCC}
+:\Longleftrightarrow
+\forall I\in\mathfrak C^+_{u,z},\quad
+E(I)\ge D
+\Longrightarrow
+\exists\,\varnothing\ne F\subsetneq I\ \exists r\in\{1,\ldots,j(I)\}:\quad
+\operatorname{Up}_I(F),\quad S_+(F)=rD.
+\tag{MW14.OAC4a}
+```
+
+Their exact conditional conclusion is
 
 ```math
-\mathrm{ER}\wedge\mathrm{MCC}\Longrightarrow\mathcal Z_{u,z}=\varnothing,
+\mathrm{ER}\wedge\mathrm{MCC}
+\Longrightarrow
+\mathfrak C^+_{u,z}=\varnothing,
 \qquad
-\mathrm{ER}\text{ and }\mathrm{MCC}\text{ remain open hypotheses.}
+\mathfrak C^+_{u,z}=\varnothing
+\Longleftrightarrow\mathcal Z_{u,z}=\varnothing.
 \tag{MW14.OAC5}
 ```
 
-**Signed descent polygon (`SDP`) and signed descent noncoprime (`SDN`).**
-Status: non-closing signed obstruction and sheet-neutrality constraints.
+ER and MCC remain open; (MW14.AOP2) subsumes the signed-descent defect floor,
+while (MW14.C10)--(MW14.C11) govern full-sheet neutrality.
 
-These entries use the common descent rank $\delta(L)$. In the coprime signed
-domain, the descent boundary, Brox source, bridge character, and Knight
-boundary evaluation are one obstruction:
+**Negative determinant cycles (`NDC`).** Status: imported proved signed
+contrast (`NDC-R2`, `NDC-R10b`). Assume
 
 ```math
-\operatorname{Bd}_{\mathrm{desc}}(L;Y)
-=(Y^z-1)\mathcal P_L(Y),
+1\le u<n,
 \qquad
-\operatorname{Bd}_{\mathrm{desc}}(L;\gamma^{-1})=0
-\Longleftrightarrow
-\text{signed closure class vanishes}.
-\tag{MW14.SDP1}
-```
-
-Positive cap-free cycles require at least $41$ positive-gap sites under the
-imported cycle-scale hypotheses:
-
-```math
-\text{nontrivial positive cycle}
-\Longrightarrow
-\delta(L)\ge41.
-\tag{MW14.SDP2}
-```
-
-In the noncoprime sheet, write $\operatorname{ShChar}_D$ for the signed sheet
-character evaluation, distinct from $\operatorname{Zero}_D$. Full positive
-neutrality is
-
-```math
-\operatorname{ShChar}_D(\mathcal G_F^{\mathrm{sh}})\equiv0\pmod D
-\Longleftrightarrow
-D\mid S_+^{\mathrm{sh}}(F).
-\tag{MW14.SDN1}
-```
-
-Reduced scalar cores are necessary but not sufficient:
-
-```math
-D\mid S_+^{\mathrm{sh}}(F)
-\Longrightarrow
-D_{\mathrm{red}}\mid S_+^{\mathrm{red}}(F),
+z:=n-u,
 \qquad
-D_{\mathrm{red}}\mid S_+^{\mathrm{red}}(F)
-\not\Longrightarrow
-D\mid S_+^{\mathrm{sh}}(F).
-\tag{MW14.SDN2}
+D:=2^n-3^u<0,
+\qquad
+\mathcal Z^-_{u,z}
+:=\{L\in\mathcal L_{u,z}:|D|\mid\rho(w(L))\}.
+\tag{MW14.NDC0}
 ```
 
-**Negative determinant cycles (`NDC`).** Status: calibration/contrast, with a
-complete low-descent $D<0$ classification. For $D<0$, integer admissibility
-is an integral positive magnitude response:
+For $L\in\mathcal L_{u,z}$, put
 
 ```math
-\mathsf A_a^{\mathrm{br}}\mu=-v,
+H:=\operatorname{ht}(L),
 \qquad
-\nu_2(\mu_t)=H-L_t.
+v_t:=2^{H-L_t},
+\qquad
+(\mathsf A\xi)_t:=2^{a_t+1}\xi_{t+1}-3\xi_t,
+\qquad
+\mu:=-\mathsf A^{-1}v.
 \tag{MW14.NDC1}
 ```
 
-Proper cap descent preserves negative integral repayment exactly when the
-cap character vanishes modulo $|D|$. The known low-descent negative cycles
-are exhausted:
+The exact negative response criterion is
 
 ```math
-\delta(L)\in\{0,1,2\}
-\Longrightarrow
-\text{cycle is }-1,-5,\text{ or }-17.
+L\in\mathcal Z^-_{u,z}
+\Longleftrightarrow
+\left[
+\mu\in\mathbb Z_{>0}^u,
+\quad
+\mathsf A\mu=-v,
+\quad
+\nu_2(\mu_t)=H-L_t\ (t\in\mathbb Z/u\mathbb Z)
+\right].
+\tag{MW14.NDC1a}
+```
+
+Define the signed accelerated map and orbit by
+
+```math
+T(x):=
+\begin{cases}
+x/2,&x\equiv0\pmod2,\\
+(3x+1)/2,&x\equiv1\pmod2,
+\end{cases}
+\qquad
+\operatorname{Orb}_T(c):=\{T^j(c):j\in\mathbb Z_{\ge0}\}.
 \tag{MW14.NDC2}
 ```
 
-This is a signed contrast and calibration module; positive-mass inequalities
-do not transfer to $D<0$.
-
-**Wall unification (`WU`), reciprocal band/norm (`RBN`), and central bridge
-(`CBR`).** Status: non-closing necessary bridge/cylinder constraints.
-
-These workspaces retain cylinder, carry, reciprocal-cut, repayment, and
-low-height source constraints:
+For $L\in\mathcal Z^-_{u,z}$ with primitive $w(L)$, put
 
 ```math
-\forall w\in\{0,1\}^n,\quad
-\exists!R(w)\in[0,2^n):
-x\equiv R(w)\pmod{2^n}
+\mathcal C^-(L)
+:=\operatorname{Orb}_T\!\left(-\frac{\rho(w(L))}{|D|}\right).
+\tag{MW14.NDC2a}
+```
+
+The complete low-descent classification is
+
+```math
+\delta(L)\le2
 \Longrightarrow
-\text{first }n\text{ parities are }w.
+(\delta(L),\mathcal C^-(L))
+\in
+\left\{
+(0,\operatorname{Orb}_T(-1)),
+(1,\operatorname{Orb}_T(-5)),
+(2,\operatorname{Orb}_T(-17))
+\right\}.
+\tag{MW14.NDC2b}
+```
+
+Hence every other negative least-period cycle satisfies
+
+```math
+\mathcal C^-(L)
+\notin
+\{\operatorname{Orb}_T(-1),\operatorname{Orb}_T(-5),
+\operatorname{Orb}_T(-17)\}
+\Longrightarrow
+\delta(L)\ge3.
+\tag{MW14.NDC2c}
+```
+
+The response orientation in (MW14.NDC1a) is a sign firewall: positive-$D$
+mass inequalities are not imported into this domain.
+
+**Wall unification (`WU`), reciprocal band/norm (`RBN`), and central bridge
+(`CBR`).** Status: imported proved but non-closing (`WU-R19`, `WU-R20`,
+`RBN-R9`, `CBR-R8`). For $v\in\{0,1\}^r$, put
+
+```math
+\mathscr C(v)
+:=
+\left\{
+x\in\mathbb Z_{\ge0}:
+T_{P_j(v)}(x)\in\mathbb Z_{\ge0}
+\ (1\le j\le r)
+\right\}.
 \tag{MW14.WU1}
 ```
 
-For hypothetical positive cycles with $n\ge505$, global phasewise lift-zero
-gives
+The parity-cylinder theorem is exactly
 
 ```math
+\forall r\ge1\ \forall v\in\{0,1\}^r\ \exists!R(v)\in\{0,\ldots,2^r-1\}:
+\qquad
+\mathscr C(v)=R(v)+2^r\mathbb Z_{\ge0}.
+\tag{MW14.WU1a}
+```
+
+For the cyclic rotations $w^{(j)}$ of a hypothetical positive cycle, define
+
+```math
+X_j:=x_j,
+\qquad
+R_j:=R(w^{(j)}),
+\qquad
+\upsilon_j:=\frac{X_j-R_j}{2^n},
+\qquad
+\kappa_j
+:=\frac{R_{j+1}-T_{w_j}(R_j)}{2^{n-1}}.
+\tag{MW14.WU1b}
+```
+
+Then the exact retained large-row reduction is
+
+```math
+n\ge505
+\Longrightarrow
+\forall j\in\mathbb Z/n\mathbb Z,
+\qquad
 0<X_j=R_j<2^n,
 \qquad
-\upsilon_j=\kappa_j=0
+\upsilon_j=\kappa_j=0.
 \tag{MW14.WU2}
 ```
 
-at every cyclic phase, but this does not force the canonical bridge to be
-zero. Reciprocal cuts satisfy exact two-sided closure equations
+Moreover, with $B:=\lceil n/4\rceil$, some cyclic root $j_*$ satisfies,
+for
 
 ```math
+U:=P_B(w^{(j_*)}),
+\qquad
+V:=P_{n-B}(w^{(j_*+B)}),
+\qquad
+x:=X_{j_*},
+\qquad
+y:=X_{j_*+B},
+\qquad
+k:=|U|_1,
+\tag{MW14.RBN0}
+```
+
+the reciprocal-cylinder identities and range conditions
+
+```math
+0<x<2^B,
+\qquad
+0<y<2^{n-B},
+\qquad
 2^By=3^kx+\rho(U),
 \qquad
-2^{n-B}x=3^{u-k}y+\rho(V),
+2^{n-B}x=3^{u-k}y+\rho(V).
 \tag{MW14.RBN1}
 ```
 
-and central-bridge repayment converts admissibility into exact quotient and
-packing constraints such as
+Finally, for every sequence $(n_i,u_i,L_i)_{i\ge1}$ of least-period
+integer-admissible legal bridges satisfying
 
 ```math
-\operatorname{plat}_{\mathrm K}(L)
-\bigl(\operatorname{ht}(L)+\log u\bigr)
-=\Omega(u)
+\gcd(n_i,u_i)=1,
+\qquad
+0<z_i:=n_i-u_i<u_i,
+\qquad
+D_i:=2^{n_i}-3^{u_i}>0,
+\qquad
+u_i\longrightarrow\infty,
+\tag{MW14.CBR0}
+```
+
+the unit-free central-bridge bound is
+
+```math
+K_i:=\operatorname{plat}_{\mathrm K}(L_i),
+\qquad
+H_i:=\operatorname{ht}(L_i),
+\qquad
+K_i(H_i+\log u_i)=\Omega(u_i).
 \tag{MW14.CBR1}
 ```
 
-for least-period positive admissible bridges in the proved scope. These are
-necessary bridge-complexity and repayment conditions, not a completed
-all-row zero exclusion.
-
-**Tractability boundary (`TB`) and Catalan cofactor avoidance (`CCA`).**
-Status: `TB` is a non-closing necessary gate; `CCA` is a complete subdomain
-exclusion. The legal flat-core enumerator is an order-ideal specialization:
+Thus
 
 ```math
+H_i=1
+\Longrightarrow
+K_i=\Omega\!\left(\frac{u_i}{\log u_i}\right).
+\tag{MW14.CBR1a}
+```
+
+Equations (MW14.WU2), (MW14.RBN1), and (MW14.CBR1) are necessary
+cycle/bridge constraints; none is an all-row zero-fiber exclusion.
+
+**Tractability boundary (`TB`) and Catalan cofactor avoidance (`CCA`).**
+Status: `TB-R1` is an exact non-closing enumerator; `CCA-R1` is a complete
+subdomain exclusion.
+
+```math
+\mathscr H_P(\mathbf T)
+:=\sum_{I\in J(P)}\prod_{g\in I}T_g.
+\tag{MW14.TB0}
+```
+
+In the group algebra $\mathbb Z[\mathbb Z/D\mathbb Z]$, with basis
+$\{\mathbf Z^c:c\in\mathbb Z/D\mathbb Z\}$, the flat-core enumerator is
+
+```math
+\begin{aligned}
 \mathcal E^{\mathrm{flat}}_{u,z}(\mathbf Z)
-=\mathbf Z^1\mathscr H_{P_{u,z}}
-\left(T_g=\mathbf Z^{(\alpha_D-1)\alpha_D^g}\right),
+&:=\sum_{I\in J(P_{u,z})}
+\mathbf Z^{\,1+(\alpha_D-1)\sum_{g\in I}\alpha_D^g}\\
+&=\mathbf Z^1\mathscr H_{P_{u,z}}
+\left(T_g=\mathbf Z^{(\alpha_D-1)\alpha_D^g}\right).
+\end{aligned}
 \tag{MW14.TB1}
 ```
 
-and the full-Apery complementary-resultant gate is necessary. The symbols
-$R_2^{\mathrm{Ap}}$ and $R_3^{\mathrm{Ap}}$ denote the two complementary
-resultants attached to the full-Apery flat-core gate:
-
 ```math
-D\mid R_2^{\mathrm{Ap}},
+[\mathbf Z^0]\mathcal E^{\mathrm{flat}}_{u,z}
+=|\mathcal Z_{u,z}|,
 \qquad
-D\mid R_3^{\mathrm{Ap}}.
-\tag{MW14.TB2}
+\mathcal Z_{u,z}=\varnothing
+\Longleftrightarrow
+[\mathbf Z^0]\mathcal E^{\mathrm{flat}}_{u,z}=0.
+\tag{MW14.TB1a}
 ```
 
-Legal split-root saturation witnesses show that local resultant factors can
-be supplied off the distinguished endpoint, so this is not a local separator:
+Thus `TB-R1` is an exact reformulation of the target coefficient, not an
+independent nonvanishing theorem.
+
+The retained CCA conclusion is exactly
 
 ```math
-p^{v_p(D)}\mid
-\gcd(R_2^{\mathrm{Ap}},R_3^{\mathrm{Ap}})
-\not\Longrightarrow
-\operatorname{EndRes}_D(L)=0.
-\tag{MW14.TB3}
-```
-
-The Catalan cofactor module gives one complete infinite-row exclusion:
-
-```math
-(n,u,z)=(2u-1,u,u-1),\quad u\ge3
+u\ge3,
+\qquad
+(n,z)=(2u-1,u-1)
 \Longrightarrow
-\forall L\in\mathcal L_{u,u-1},\quad D\nmid\rho(w(L)).
+\mathcal Z_{u,u-1}=\varnothing.
 \tag{MW14.CCA1}
 ```
 
-It also supplies strict-record state and low-height bounds on the displayed
-first surviving row, but those bounds are necessary cycle-facing constraints
-unless paired with an independent exclusion theorem.
+## 3. Exact Failed-Route And Scope Register
 
-## 3. Compact Inactive And Failed-Route Register
+Every entry here is either a proved counterexample at the declared
+information level or the exact boundary of a one-sided theorem. No open
+converse is rendered as a proved non-implication.
 
-This section records routes that should not be reopened as if undecided.
-Each entry is retained at its exact mathematical stopping boundary.
+### 3.1 Target-blind, fixed-modulus, pair-carry, and recut data
 
-### 3.1 Target-blind endpoint statistics
-
-Endpoint-label translation preserves unanchored statistics while moving
-zero:
+**Status: Proved negative or non-closing at the displayed information
+level.** Small-modulus saturation is exact but has the wrong modulus:
 
 ```math
-\text{unanchored statistics}
-\not\Longrightarrow
-0\notin \operatorname{EndRes}_D(\mathcal L_{u,z}).
-\tag{MW14.62}
+M\mid D,\quad1<M\le z
+\Longrightarrow
+\{E_M(I):I\in\mathcal J_{u,z}\}=\mathbb Z/M\mathbb Z.
+\tag{MW14.F1}
 ```
 
-### 3.2 Fixed-modulus saturation and mixing
-
-For fixed or small $M\mid D$, legal endpoint images are saturated or
-asymptotically mixed at their proved scope. This does not scale to the
-growing full determinant:
+For a same-residue pair, the integral difference carrier is
 
 ```math
-\{E_M(I):I\in\mathcal J_{u,z}\}=\mathbb Z/M\mathbb Z
-\quad(M\mid D,\ 1<M\le z)
-\not\Longrightarrow \mathcal Z_{u,z}=\varnothing.
-\tag{MW14.63}
+C_\Delta
+=\operatorname{Car}^{\mathbb Q}_{w^+}
+-\operatorname{Car}^{\mathbb Q}_{w^-}\in\mathbb Z[X],
+\qquad
+\operatorname{den}(\operatorname{Car}^{\mathbb Q}_{w})
+=\operatorname{Cof}_D(w).
+\tag{MW14.F2}
 ```
 
-### 3.3 Pair-carry and centered-core routes
-
-Pair differences preserve only a difference inside an affine torsor and
-erase the absolute carry denominator:
+$C_\Delta$ cancels the common affine carry offset, so the absolute values
+$\operatorname{Cof}_D(w^\pm)$ are not coordinates of the pair-difference
+carrier. Scalar recutting is exactly target-count invariant:
 
 ```math
-\operatorname{Car}^{\mathbb Q}_{w^+}
--\operatorname{Car}^{\mathbb Q}_{w^-}
-\quad\text{does not determine}\quad
-\operatorname{Cof}_D(w^\pm).
-\tag{MW14.64}
+\forall j\in\{1,\ldots,n-1\},\qquad
+\operatorname{CutCorr}_j(0)=N_{\mathrm{can},D}(0),
+\qquad
+\operatorname{CutCorr}_j(0)=0
+\Longleftrightarrow\mathcal Z_{u,z}=\varnothing.
+\tag{MW14.F3}
 ```
 
-### 3.4 Scalar recutting and phase-blind summaries
+Thus neither a smaller modulus, a pair difference, nor a changed cut supplies
+an additional full-$D$ target condition.
 
-Physical recutting preserves the canonical endpoint count and phase-blind
-factor summaries can be translated without preserving the target label:
+### 3.2 Edit span, factor cardinality, and transport cover
+
+**Status: Proved negative beyond the retained one-band theorem.** On the
+displayed row,
 
 ```math
-\operatorname{CutCorr}_j(0)=N_{\mathrm{can},D}(0)
-\quad\text{for all cuts }j.
-\tag{MW14.65}
+W\in\{0,1\}^n,\quad |W|_1=u,\quad
+\operatorname{EditSpan}_{\mathrm{mech}}(W)<s_{\mathrm{abs}}
+\Longrightarrow D\nmid\rho(W),
+\tag{MW14.F4}
 ```
 
-Thus recutting is not a new obstruction.
-
-### 3.5 Carrier-complete reconstruction
-
-Complete displacement state, cyclic carry-rank state, and saturated boundary
-decoder state reconstruct the word or reject a carrier value. Without an
-independent rejection theorem, they restate endpoint membership:
+whereas (MW14.XRS26.8) gives a legal $L$ with
 
 ```math
-\forall q,\quad |\operatorname{Fib}_K(q)\cap\mathcal Z_{u,z}|\le1
-\qquad\text{but}\qquad
-\exists q:\ |\operatorname{Fib}_K(q)\cap\mathcal Z_{u,z}|=1
-\text{ is not excluded.}
-\tag{MW14.66}
+\operatorname{EditSpan}_{\mathrm{mech}}(w(L))>s_{\mathrm{abs}},
+\qquad
+\exists\mathcal C\in\pi_0(\mathcal G_{\ell_0}^{\mathrm{mech}}):
+|\mathcal C\cap\operatorname{Clean}_{\ell_0}(w(L))|\ge2.
+\tag{MW14.F4a}
 ```
 
-The distributive completion lattice and its unit endpoint edges prove that a
-zero in a non-singleton fiber has a nonzero same-carrier neighbor. They do
-not exclude an isolated zero vertex or produce a carrier-changing zero.
-
-### 3.6 Standard affine-Borel closure
-
-The standard affine-Borel and Hall closures classify legal weight bands and
-rank data but do not define a canonical legal incidence map capable of
-excluding the zero fiber:
+Hence the edit-span threshold does not imply the stronger pathwise alignment
+condition. For $1\le\ell<n$, put
 
 ```math
-\text{standard }K_0,\ \operatorname{Ext},\ D^b\text{ data}
-\not\Longrightarrow
-\mathcal Z_{u,z}=\varnothing.
-\tag{MW14.67}
+\mathcal B_\ell^{\mathrm{mech}}
+:=\{n-\ell,n-\ell+1,\ldots,n-1,0\}
+\subseteq\mathbb Z/n\mathbb Z.
+\tag{MW14.F5}
 ```
 
-### 3.7 Displayed-row branch exclusions
-
-Displayed-row neutral-filter exclusions are exact inside supplied
-containment/decoded-child hypotheses. The retained packet-facing bounds are
-(MW14.RWZ2) and, in the stricter state, (MW14.44).
-
-They do not force a second zero, force containment, or exclude the displayed
-row.
-
-### 3.8 SZA standalone-exclusion boundary
-
-The Fourier, connector, window, one-level parent, and valuation-reset routes
-remain insufficient as standalone exclusion mechanisms because their proved
-outputs have one of the following packet-level forms:
+The exact phase-blind cardinality boundary is
 
 ```math
-\text{unit edge increment},\qquad
-\text{full cube-coordinate information demand},\qquad
-\text{necessary congruence or residual state}.
-\tag{MW14.SZA3}
+|\mathcal B_\ell^{\mathrm{mech}}|=\ell+1,
+\qquad
+\forall\mathcal C\in\pi_0(\mathcal G_\ell^{\mathrm{mech}}),\quad
+|\mathcal C\cap\mathcal B_\ell^{\mathrm{mech}}|=1.
+\tag{MW14.F5a}
 ```
 
-None has the required exclusion form
+Thus the abstract $\ell+1$ clean-start bound is sharp without absolute
+placement. Legality plus complete transport cover is also consistent:
 
 ```math
-\forall L\in\mathcal L_{u,z},\qquad \operatorname{EndRes}_D(L)\ne0.
-\tag{MW14.SZA4}
+\varnothing\ne\mathcal C_\star\subseteq\mathcal L_{u,z},
+\qquad
+\dim\mathcal C_\star=z-2,
+\qquad
+\forall L\in\mathcal C_\star,\quad
+\mathcal A_{\ell_0}^{\mathrm{tr}}(L)=\mathbb Z/n\mathbb Z.
+\tag{MW14.F6}
 ```
+
+The support-enriched factorization statement is conditional, not established:
+
+```math
+\operatorname{Zero}_D=F\circ\operatorname{SuppPhaseCov}_\ell
+\Longleftrightarrow
+\forall L\in\mathcal Z_{u,z},\quad
+|\mathcal F_{\mathrm{supp}}(\operatorname{supp}(L))|=1.
+\tag{MW14.F7}
+```
+
+### 3.3 Reconstruction, completion, and same-carrier descent
+
+**Status: Imported proved but reconstructive.** On an authorized saturated
+boundary domain,
+
+```math
+2^b3^c>m_{\mathrm{mech}}(n,u)
+\Longrightarrow
+\left[
+\forall q\in K_{b,c}(\Omega_{b,c}),\quad
+|\operatorname{CompFib}_{b,c}(q)\cap\mathcal Z_{u,z}|\le1
+\right].
+\tag{MW14.F8}
+```
+
+The bound permits one isolated zero. Define completion adjacency by
+
+```math
+L'\sim_{b,c}L
+\Longleftrightarrow
+\left[
+K_{b,c}(L')=K_{b,c}(L),\quad
+\mathbf p(L')-\mathbf p(L)\text{ is one legal unit move}
+\right],
+\qquad
+L\in\mathcal Z_{u,z},\quad
+L'\sim_{b,c}L
+\Longrightarrow
+L'\notin\mathcal Z_{u,z}.
+\tag{MW14.F9}
+```
+
+Same-carrier neutral descent between distinct zeros is impossible:
+
+```math
+L,L'\in\mathcal Z_{u,z},\quad L'\ne L
+\Longrightarrow
+K_{b,c}(L')\ne K_{b,c}(L).
+\tag{MW14.F10}
+```
+
+Complete orbit state is likewise reconstructive:
+
+```math
+b_j=[y_j]_2,
+\qquad
+2y_{j+1}=3^{b_j}y_j+b_j
+\quad(0\le j<n),
+\qquad y_n=y_0
+\Longrightarrow
+(y_j)_{j=0}^n\text{ determines }(b_j)_{j=0}^{n-1}.
+\tag{MW14.F11}
+```
+
+### 3.4 Multiplicity, signed realization, rooted averages, and finite scope
+
+**Status: Proved scope boundaries.** Rotation multiplicity is
+
+```math
+N_{\rho,D}^{\mathrm{root}}(0)=n|\mathcal Z_{u,z}|;
+\qquad
+|\mathcal Z_{u,z}|=1
+\Longrightarrow
+N_{\rho,D}^{\mathrm{root}}(0)=n,
+\tag{MW14.F12}
+```
+
+so $n$ rooted zeros may still be one canonical zero. The signed projection
+in (MW14.24e)--(MW14.24f) has integral coefficients, but its theorem does not
+assert membership in the one-sided legal-filter set
+
+```math
+\mathfrak F^+(I)
+:=\left\{
+\sum_{g\in F}X^g:
+F\subseteq I,\ \operatorname{Up}_I(F)
+\right\}\subseteq\mathbb Z_{\ge0}[X].
+\tag{MW14.F13}
+```
+
+The rooted-ball centering identities determine target average only:
+
+```math
+\sum_{\zeta\bmod D}\operatorname{SelfRes}_{w,\zeta}(R)=0,
+\qquad
+\sum_{\zeta\bmod D}\operatorname{PairRes}_{w,\zeta}(R)=0;
+\tag{MW14.F14}
+```
+
+they impose no pointwise sign or nonvanishing condition at $\zeta=0$.
+Finally, if an exact exclusion is proved only on a declared row set
+$\mathscr R_0$, its scope is exactly
+
+```math
+\mathsf T_{\mathscr R_0}:
+\qquad
+\forall(u,z)\in\mathscr R_0,\quad\mathcal Z_{u,z}=\varnothing.
+\tag{MW14.F15}
+```
+
+Thus $\mathsf T_{\mathscr R_0}$ says nothing outside $\mathscr R_0$, including
+for displayed-row, finite-certificate, and CCA exclusions.
 
 ## 4. Current Open Interfaces
 
+Every implication in this section is explicitly open.
+
 ### 4.1 Positive coprime zero exclusion
 
-The main open interface remains
+**Status: Open.** The main statement is
 
 ```math
 \boxed{
 \forall(u,z)\text{ satisfying }(MW14.1),\quad
 \mathcal Z_{u,z}=\varnothing.
 }
-\tag{MW14.69}
+\tag{MW14.O0}
 ```
 
-### 4.2 Positive signed projection to one-sided legal realization
+### 4.2 Carrier-changing neutral descent
 
-The signed legal span and projection are exact. Open is a theorem that
-couples them to nonnegative one-sided legal structure:
-
-```math
-F\in\operatorname{Span}^{\mathrm{leg}}_{u,z}
-\quad\not\Longrightarrow_{\text{known}}\quad
-F\text{ is a positive }0/1\text{ legal filter or decoded child.}
-\tag{MW14.70}
-```
-
-### 4.3 Absolute target phase
-
-Cut convolution and scalar recutting reduce every cut to the same endpoint
-count. In the present notation, scalar recutting provides only
+**Status: Open.** On an authorized saturated boundary carrier, the required
+descent statement, under (MW14.OAC0) and
+$2^b3^c>m_{\mathrm{mech}}(n,u)$, is
 
 ```math
-\operatorname{CutCorr}_j(0)=N_{\mathrm{can},D}(0),
-\tag{MW14.71}
-```
-
-so the missing implication has to use more than this equality:
-
-```math
-\text{legal support, absolute placement, or cyclic genealogy}
+\forall L\in\mathcal Z_{u,z}\cap\Omega_{b,c},\quad
+j(I(L))>0
 \Longrightarrow
-N_{\mathrm{can},D}(0)=0.
+\exists L'\in\mathcal Z_{u,z}\cap\Omega_{b,c}:\quad
+I(L')\subsetneq I(L),\quad
+j(I(L'))<j(I(L)),\quad
+K_{b,c}(L')\ne K_{b,c}(L).
 \tag{MW14.O1}
 ```
 
-### 4.4 Mechanical transport cover
+The carrier inequality is forced by (MW14.F10); existence of $L'$ is not.
 
-Mechanical path transversals and transport covers are exact. Open is a
-row-uniform theorem converting legal placement or cyclic genealogy into
-failure of the required phase cover:
+### 4.3 Absolute carry to positive legal rectification
 
-```math
-|\mathcal C\cap\operatorname{Clean}_\ell(W)|\le1
-\quad\text{plus legality}
-\quad\not\Longrightarrow_{\text{known}}\quad
-D\nmid\rho(W).
-\tag{MW14.72}
-```
-
-### 4.5 Distinguished-zero carrier fork
-
-The current exact fork is
+**Status: Imported proved for (MW14.O2); open for (MW14.O2b).** The absolute
+carry detects full-$D$ closure:
 
 ```math
-\begin{array}{ll}
-\text{factorization:}&\text{all zeros are rigid monomer-dimers},\\
-\text{nonfactorization:}&\text{some zero has a same-carrier nonzero alias}.
-\end{array}
-\tag{MW14.73}
-```
-
-Neither branch is excluded in general.
-
-### 4.6 Boundary-completion rejection
-
-The saturated boundary decoder gives at most one zero per completion fiber.
-Call a carrier value unresolved when it is not rejected by the known
-envelope:
-
-```math
-\operatorname{Hard}_{b,c}(q)
-\iff
-x(q)D\in[\rho^-(q),\rho^+(q)].
-\tag{MW14.74}
-```
-
-Open is a structural theorem excluding every unresolved value in a
-zero-complete saturated domain:
-
-```math
-\forall q,\quad
-\operatorname{Hard}_{b,c}(q)
-\Longrightarrow
-\operatorname{CompFib}_{b,c}(q)\cap\mathcal Z_{u,z}=\varnothing.
+D\mid\rho(w)
+\Longleftrightarrow
+\operatorname{Cof}_D(w)=1
+\Longleftrightarrow
+\operatorname{Car}^{\mathbb Q}_w\in\mathbb Z_{>0}[X].
 \tag{MW14.O2}
 ```
 
-No current theorem supplies this implication.
-
-Separately, (MW14.XRS32.5) rules out same-carrier descent between zeros. A
-descent-based closure would therefore have to construct, for every zero to
-which descent is applied, a proper legal zero below it with a different
-$K_{b,c}$ value while preserving positivity, full-$D$ neutrality, and
-decoding. No such carrier-changing construction is known.
-
-### 4.7 Second zero, containment, and exchange mass
-
-The surviving containment route requires a second canonical zero and a
-one-sided exchange-component zero-sum:
+For $I\in\mathfrak C^+_{u,z}$, put
 
 ```math
-\text{second canonical zero}
-\Longrightarrow
-\text{canonical ballot containment}
-\Longrightarrow
-0\in\operatorname{ExSubMass}_D(W\mid V).
-\tag{MW14.75}
+\operatorname{NeuFilt}(I)
+:=\left\{
+F:\varnothing\ne F\subsetneq I,\ \operatorname{Up}_I(F),\
+D\mid S_+(F),\ I\setminus F\in\mathfrak C^+_{u,z}
+\right\}.
+\tag{MW14.O2a}
 ```
 
-Neither implication is forced by rotation multiplicity.
-
-### 4.8 Signed and noncoprime closure
-
-The signed and noncoprime branches remain separate:
+A carry-based rectification theorem would supply a canonical map
 
 ```math
-D<0
-\quad\Longrightarrow\quad
-\text{positive-mass order and neutral-filter inequalities are unavailable.}
-\tag{MW14.76}
+\operatorname{Rect}_{u,z}
+\left(\operatorname{Car}^{\mathbb Q}_{w(L)}\right)
+\in\operatorname{NeuFilt}(I(L))
+\qquad
+(L\in\mathcal Z_{u,z},\ j(I(L))>0).
+\tag{MW14.O2b}
 ```
 
-For the noncoprime branch, with the notation of (MW14.C9),
+No such positive $0/1$ legal rectification is proved.
+
+### 4.4 Critical cyclic matching and absolute phase
+
+**Status: Imported proved critical coordinates (`EIS-R22`--`EIS-R24`);
+open displayed-row closure.** Define
 
 ```math
-D_{\mathrm{red}}\mid\rho(w)
-\quad\text{is necessary, but a least-period survivor requires}\quad
-D_{\mathrm{red}}D_{\mathrm{cof}}\mid\rho(w).
+L\in\mathcal L_{u,z},\qquad w:=w(L),\qquad
+p_j:=p_*(w^{(j)}),\qquad w^{(j)}=p_js_j,
+\qquad
+k_j:=|p_j|,
+\qquad
+A_j:=|p_j|_1,
+\qquad
+U_j:=u-A_j.
 \tag{MW14.O3}
 ```
 
-In sheeted mass coordinates this is the faithful full condition
+Define the exact cyclic matching state set
 
 ```math
-D\mid S_+^{\mathrm{sh}}(F),
-\qquad
-D_{\mathrm{red}}\mid S_+^{\mathrm{red}}(F)\text{ alone is insufficient.}
+\mathscr X_{\mathrm{crit}}(L)
+:=\left\{
+(x_j)_{j\bmod n}\in\mathbb Z_{>0}^n:
+\begin{array}{l}
+2x_{j+1}=3^{w_j}x_j+w_j,\\
+x_j\equiv-3^{-A_j}\rho(p_j)\pmod{2^{k_j}},\\
+x_j\equiv2^{k_j-n}\rho(s_j)\pmod{3^{U_j}}
+\end{array}
+\ (j\bmod n)
+\right\}.
+\tag{MW14.O3a}
+```
+
+Since every displayed-row zero satisfies the transport cover
+(MW14.XRS26.6), a target-specific matching closure would prove
+
+```math
+\text{on the row (MW14.XRS25.0)},\quad
+\forall L\in\mathcal L_{u,z},\quad
+\left[
+\forall\mathcal C\in\pi_0(\mathcal G_{\ell_0}^{\mathrm{mech}}),\
+|\mathcal C\setminus\mathcal A_{\ell_0}^{\mathrm{tr}}(L)|\le1
+\right]
+\Longrightarrow
+\mathscr X_{\mathrm{crit}}(L)=\varnothing.
+\tag{MW14.O3b}
+```
+
+### 4.5 Saturated boundary rejection
+
+**Status: Open.** The exact unresolved carrier predicate is already
+(MW14.C5e). The missing rejection theorem is
+
+```math
+2^b3^c>m_{\mathrm{mech}}(n,u),\quad
+\forall q\in K_{b,c}(\Omega_{b,c}),\quad
+\operatorname{Hard}_{b,c}(q)
+\Longrightarrow
+\operatorname{CompFib}_{b,c}(q)\cap\mathcal Z_{u,z}=\varnothing.
 \tag{MW14.O4}
 ```
 
-Positive primitive zero exclusion does not automatically prove either the
-signed all-rank statement or the noncoprime full-determinant sheet statement.
+### 4.6 Second zero, containment, and exchange mass
 
-### 4.9 Enriched categorical incidence
+**Status: Open for the first two implications.** The route requires
 
-The standard affine-Borel and Hall objects in Section 2.6 are exact but
-reconstructive. Open is either a canonical relation
+```math
+\begin{aligned}
+\mathrm{SZ}:\quad
+|\mathcal Z_{u,z}|\ge1
+&\Longrightarrow |\mathcal Z_{u,z}|\ge2,
+\\
+\mathrm{BC}:\quad
+|\mathcal Z_{u,z}|\ge2
+&\Longrightarrow
+\exists W\ne V\in\operatorname{CanZero}_{u,z}(D):
+I_V\subsetneq I_W.
+\end{aligned}
+\tag{MW14.O5}
+```
+
+For a supplied contained zero pair, the final exchange condition is proved:
+
+```math
+W,V\in\operatorname{CanZero}_{u,z}(D),\quad
+W\ne V,\quad I_V\subsetneq I_W
+\Longrightarrow
+0\in\operatorname{ExSubMass}_D(W\mid V).
+\tag{MW14.O5a}
+```
+
+Rotation multiplicity (MW14.F12) proves neither $\mathrm{SZ}$ nor
+$\mathrm{BC}$.
+
+### 4.7 Signed and noncoprime closure
+
+**Status: Open beyond the exact firewalls and low-rank classification.** The
+signed all-rank classification would assert
+
+```math
+\forall L\in\mathcal Z^-_{u,z},\quad
+w(L)\text{ primitive}
+\Longrightarrow
+\mathcal C^-(L)
+\in\{\operatorname{Orb}_T(-1),\operatorname{Orb}_T(-5),
+\operatorname{Orb}_T(-17)\}.
+\tag{MW14.O6}
+```
+
+The positive noncoprime exclusion is the separate open statement
+
+```math
+\forall n,u\in\mathbb Z_{>0},\quad
+u<n,\quad D:=2^n-3^u>1,\quad\gcd(n,u)>1
+\Longrightarrow
+\nexists w\in\{0,1\}^n:\quad
+|w|_1=u,\quad w\text{ primitive},\quad D\mid\rho(w).
+\tag{MW14.O6a}
+```
+
+Reduced divisibility (MW14.C10) is insufficient for (MW14.O6a); faithful
+closure remains the full-$D$ sheet condition (MW14.C11).
+
+### 4.8 Enriched categorical incidence
+
+**Status: Open.** A sufficient incidence contract would be a relation
 $\mathcal I\subseteq\mathcal L_{u,z}\times\mathcal L_{u,z}$ satisfying
-(MW14.BHC9) on a zero-complete legal domain, or a direct categorical rejection
-predicate satisfying (MW14.C5). Existence of an incidence relation, or even of
-a related pair with zero and nonzero endpoint residues, is not by itself an
-exclusion theorem.
+
+```math
+\forall L\in\mathcal L_{u,z}\ \exists K\in\mathcal L_{u,z}:\quad
+(L,K)\in\mathcal I,\quad
+\operatorname{EndRes}_D(K)\ne0,
+\quad
+\left[
+\operatorname{EndRes}_D(L)=0
+\Longleftrightarrow
+\operatorname{EndRes}_D(K)=0
+\right].
+\tag{MW14.O7}
+```
+
+Equivalently, an enriched carrier may satisfy the direct rejection contract
+(MW14.C5). Standard `BHC-R1`--`BHC-R13` objects supply neither contract.
+
+### 4.9 Rooted-ball pointwise residual control
+
+**Status: Open.** Put
+
+```math
+\overline P_{w,R}
+:=\frac1D\sum_{0\le j<k<n}
+\operatorname{ArcOv}_{\ell_{jk},v_{jk}}(R),
+\qquad
+L\in\mathcal Z_{u,z}
+\Longrightarrow
+\operatorname{HitKer}_{w(L),R}(\rho(w(L)))=n,
+\quad
+\operatorname{PairRes}_{w(L),0}(R)
+=\binom n2-\overline P_{w(L),R}.
+\tag{MW14.O8}
+```
+
+A pointwise theorem strong enough to exclude the distinguished target would
+be
+
+```math
+\exists R\in\mathbb Z_{\ge0},\quad R\le\frac{D-1}{2},\quad
+\forall L\in\mathcal L_{u,z}:\qquad
+\operatorname{PairRes}_{w(L),0}(R)
+<\binom n2-\overline P_{w(L),R}.
+\tag{MW14.O8a}
+```
+
+The target-average identities (MW14.F14) do not prove (MW14.O8a).

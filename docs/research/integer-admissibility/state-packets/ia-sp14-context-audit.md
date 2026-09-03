@@ -51,13 +51,12 @@ The required standard is:
 
 ## 3. Automated Scan Results
 
-The following mechanical checks were run on
-`ia-sp14-modular-work.md` after the compact retained-module notes were added:
+The following checks describe the current repaired modular body:
 
 - research-math repair check: passed;
 - duplicate displayed equation tags: none;
-- Markdown fences after the independent-review repair pass:
-  `ia-sp14-modular-work.md` has $322$ fences, this audit has $40$, the
+- Markdown fences are balanced:
+  `ia-sp14-modular-work.md` has $558$ fences, this audit has $48$, the
   concept map has $72$, and all are even;
 - operator-name scan identified the main concept families needing reader
   definitions before any promotion.
@@ -377,7 +376,7 @@ role text, target-blind endpoint statistics, reduced Knight-coordinate
 change, and one-seam displacement definitions now use shorter local prose or
 displayed symbolic statements.
 
-After this first pass, the mechanical long-block scan finds no remaining
+At that checkpoint, the mechanical long-block scan found no remaining
 outside-fence prose blocks of length at least four visual lines in the modular
 draft. This is not a final compactness proof; it only clears the first
 prose-efficiency gate. The next reduction round should test whether adjacent
@@ -411,3 +410,13 @@ semimodule/Knight-character representative, replaces the signed sheet
 character collision $\chi_D$ by $\operatorname{ShChar}_D$, and replaces
 source-local $K(L),M(L)$ in the CBR import by
 $\operatorname{plat}_{\mathrm K}(L)$ and $\operatorname{ht}(L)$.
+
+## 9. Final Compression Supersession
+
+The final promotion pass supersedes the four-line first-pass threshold with
+an exhaustive threshold of more than two physical lines. The separate
+`ia-sp14-compression-audit.md` disposes all 102 baseline blocks: 46 were
+symbolized, 20 trimmed, 6 process/provenance blocks removed, and 30 retained
+as concept-dense scope or semantic context. The repaired body has 279 unique
+display tags, 558 balanced fences, and 30 remaining over-threshold prose
+blocks, all individually justified there.
