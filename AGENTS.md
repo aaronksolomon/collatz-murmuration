@@ -111,6 +111,44 @@ uv run pytest tests/test_probe_<name>.py -v
   required `working_data/` manifest and work-ledger entry, store it under the
   workspace's `compute-returns/` folder. Create either folder as needed.
 
+**Branch-complete research strategy**
+
+- Treat research directions and compute companions as compact outcome trees,
+  not as linear statements of the favored route. At every genuine decision
+  node, include the favored or closure outcome and the expected adversarial or
+  worst-complexity outcome. Include a null, non-firing, underpowered, or
+  model-invalid outcome when it is materially distinct.
+- For every recorded branch, state the exact discriminator, the durable payload
+  preserved from that outcome, and its named successor node or explicit
+  terminal conclusion. Useful payloads include a minimal counterexample,
+  counterfamily, surviving free mode, capacity or entropy lower bound,
+  unsatisfied core, or exact theorem debt.
+- A pause, stop condition, or theory gate is not by itself a productive
+  successor. It is complete only when the branch either establishes a stated
+  terminal conclusion about the problem or method class, or exports a precise
+  theory question and enough preserved structure to begin the next node without
+  inventing a new strategy after seeing the outcome. “A new idea is needed” is
+  not a branch disposition.
+- Design the expected worst case first whenever maintained heuristics predict
+  survival, high complexity, or immediate failure of the hoped-for condition.
+  In that setting, fast failure is a successful branch discrimination only if
+  its witness has a predeclared route into the next analytic or computational
+  question.
+- Before activating a new direction or compute companion, perform a compact
+  branch-completeness audit: What happens if the first probe fails maximally?
+  What happens if its statistic is vacuous, reconstructive, or non-firing?
+  What happens if the adversary realizes the nominal threshold immediately?
+  For each reasonably expected outcome, what can be proved or computed next
+  without post hoc strategy design?
+- Keep the tree selective rather than exhaustive. Branch only where an outcome
+  changes the mathematical claim, preserved evidence, or next action; use
+  stable node identifiers and conditional gates so that the active route is
+  auditable.
+- Do not launch a probe whose reasonably expected terminal dispositions lack
+  branches in its governing strategy. If a genuinely unforeseen outcome
+  occurs, preserve it, pause downstream phases, and reconcile the strategy
+  before further compute rather than silently extending a linear plan.
+
 **Compute directions**
 
 - A program-level research workspace may use a `compute-directions/` folder
@@ -122,6 +160,10 @@ uv run pytest tests/test_probe_<name>.py -v
   requirements, stop conditions, theory routing, and expected owner of each
   concrete phase. It is finer than a directions file and broader than a
   probe preregistration.
+- Each concrete phase must map its terminal dispositions to the governing
+  outcome tree: discriminator, preserved witness or certificate, and next node.
+  A later phase may be conditional, but the expected adversarial disposition
+  must not terminate the program merely because the favored condition failed.
 - A compute direction is not authorization to run, a preregistration,
   implementation design, run manifest, compute return, or result. Every
   concrete run still requires explicit user authorization and a workspace-
@@ -396,10 +438,13 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 - **Directions files** are the current forward-looking synthesis for a research
   program, layer, or domain.  Keep them standalone enough to orient new work;
   distinguish imported proved results from conjectural routes, state interfaces
-  and priorities, and link the governing work/results/proof files.  Date and
-  label their status, and archive superseded directions rather than leaving
-  multiple files marked current.  A workspace without sequential direction
-  epochs may update its current file in place for minor clarifications only.
+  and priorities, include the active outcome tree and its worst-complexity
+  branches, and link the governing work/results/proof files. A linear work
+  order is sufficient only where each predecessor leaves a single justified
+  continuation. Date and label the file's status, and archive superseded
+  directions rather than leaving multiple files marked current. A workspace
+  without sequential direction epochs may update its current file in place for
+  minor clarifications only.
 - For a fast-moving local research workspace, keep its established directions
   filename as a stable pointer and place sequential active epochs such as
   `directions/<workspace>-directions-01.md` under a local `directions/`
