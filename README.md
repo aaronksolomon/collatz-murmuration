@@ -20,6 +20,9 @@ references, generated artifacts, and archived material are separated.
 See `docs/module-boundaries.md` for the current package-boundary map and split
 targets.
 
+The outward manuscript, Zenodo, Lean, Palomar, and outreach sequence is
+coordinated from `docs/release/README.md`.
+
 ## Setup
 
 Install dependencies with `uv`:

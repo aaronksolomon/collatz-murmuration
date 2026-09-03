@@ -46,12 +46,13 @@ MAIN_RESULT_PATTERN = re.compile(
 )
 
 
-def manuscript_release() -> tuple[str, str]:
-    """Return the canonical manuscript version and display date."""
+def manuscript_release() -> tuple[str, str, str]:
+    """Return the canonical manuscript version, display date, and DOI."""
     metadata = json.loads(RELEASE_METADATA.read_text(encoding="utf-8"))
     version = metadata.get("version")
     release_date = metadata.get("date")
     display_date = metadata.get("date_display")
+    doi = metadata.get("doi")
     if not isinstance(version, str) or not re.fullmatch(r"\d+\.\d+\.\d+", version):
         raise ValueError("release.json has an invalid manuscript version")
     if not isinstance(release_date, str) or not re.fullmatch(
@@ -60,7 +61,11 @@ def manuscript_release() -> tuple[str, str]:
         raise ValueError("release.json has an invalid ISO release date")
     if not isinstance(display_date, str) or not display_date.strip():
         raise ValueError("release.json has an invalid display date")
-    return version, display_date
+    if not isinstance(doi, str) or not re.fullmatch(
+        r"10\.\d{4,9}/[-._;()/:A-Z0-9]+", doi, re.IGNORECASE
+    ):
+        raise ValueError("release.json has an invalid DOI")
+    return version, display_date, doi
 
 
 def slugify(text: str) -> str:
@@ -172,7 +177,7 @@ def production_source(source: str) -> tuple[str, dict[str, str]]:
     if contact_text != contact_address:
         raise ValueError("displayed and linked contact addresses differ")
 
-    version, display_date = manuscript_release()
+    version, display_date, doi = manuscript_release()
 
     output = [
         "---",
@@ -180,7 +185,7 @@ def production_source(source: str) -> tuple[str, dict[str, str]]:
         "author: |",
         f"  {author}",
         f"  \\href{{mailto:{contact_address}}}{{\\texttt{{{contact_address}}}}}",
-        f"date: 'Version {version} · {display_date}'",
+        f"date: 'Version {version} · {display_date} · DOI: {doi}'",
         "---",
         "",
     ]

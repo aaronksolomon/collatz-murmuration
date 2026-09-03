@@ -10,6 +10,8 @@ bridge, profile, and boundary coordinates can be tested without a renderer.
 
 from __future__ import annotations
 
+import hashlib
+import json
 from dataclasses import dataclass
 from math import floor
 from pathlib import Path
@@ -19,6 +21,9 @@ ROOT = Path(__file__).parent.parent
 OUTPUT_DIR = ROOT / "docs" / "research" / "integer-admissibility" / "manuscript-v5" / "new-introduction-v2"
 BRIDGE_OUTPUT = OUTPUT_DIR / "fig01_canonical_bridge.png"
 BOUNDARY_OUTPUT = OUTPUT_DIR / "fig02_profile_boundary.png"
+ZENODO_OUTPUT_DIR = ROOT / "output" / "zenodo"
+ZENODO_BOUNDARY_OUTPUT = ZENODO_OUTPUT_DIR / "profile-boundary-1000.png"
+RELEASE_METADATA = ROOT / "docs" / "research" / "integer-admissibility" / "manuscript-v5" / "release.json"
 
 N = 8
 U = 5
@@ -490,22 +495,50 @@ def _make_driver() -> Any:
     return webdriver.Chrome(service=Service(), options=options)
 
 
-def _export_png(figure: Any, path: Path) -> None:
+def _export_png(figure: Any, path: Path, *, scale_factor: float = 2.0) -> None:
     """Export one figure using its own Chrome session."""
     from bokeh.io import export_png
 
     path.parent.mkdir(parents=True, exist_ok=True)
     driver = _make_driver()
     try:
-        export_png(figure, filename=path, webdriver=driver, scale_factor=2)
+        export_png(
+            figure,
+            filename=path,
+            webdriver=driver,
+            scale_factor=scale_factor,
+        )
     finally:
         driver.quit()
     print(path, flush=True)
 
 
+def update_sha256_manifest(path: Path, manifest: Path) -> None:
+    """Add or replace one file's entry in a flat SHA-256 manifest."""
+    digest = hashlib.sha256(path.read_bytes()).hexdigest()
+    new_entry = f"{digest}  {path.name}"
+    lines = manifest.read_text(encoding="utf-8").splitlines() if manifest.exists() else []
+    retained = [line for line in lines if not line.endswith(f"  {path.name}")]
+    manifest.write_text("\n".join([*retained, new_entry]) + "\n", encoding="utf-8")
+    print(manifest, flush=True)
+
+
+def build_zenodo_boundary_artifact() -> None:
+    """Build the 1000-pixel Zenodo description derivative of Figure 2."""
+    _export_png(
+        build_profile_boundary_figure(),
+        ZENODO_BOUNDARY_OUTPUT,
+        scale_factor=5 / 6,
+    )
+    release = json.loads(RELEASE_METADATA.read_text(encoding="utf-8"))
+    manifest = ZENODO_OUTPUT_DIR / f"collatz-boundary-v{release['version']}.sha256"
+    update_sha256_manifest(ZENODO_BOUNDARY_OUTPUT, manifest)
+
+
 def main() -> None:
     _export_png(build_bridge_figure(), BRIDGE_OUTPUT)
     _export_png(build_profile_boundary_figure(), BOUNDARY_OUTPUT)
+    build_zenodo_boundary_artifact()
 
 
 if __name__ == "__main__":
