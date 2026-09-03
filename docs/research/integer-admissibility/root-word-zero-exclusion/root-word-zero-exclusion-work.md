@@ -1663,3 +1663,393 @@ $\sigma(L)\ge1867$, not a general $\Omega(n)$ support theorem.
 phase was run or authorized. HC-1 now requires canonical cut typing, and HC-3
 requires an exact target-activated multiseam state. State Packet 13.4 and its
 theory-only delta were not changed by this strategy reconciliation.
+
+---
+
+## Entry 37: ND-0 Worst-First Comparable-Collision Spike Completed
+
+**Date:** 2026-08-29
+**Status:** completed exact sixteen-row probe outcome; supporting evidence
+only; later CDIR-07 phases remain gated
+
+The authorized
+[`ND-0 preregistration`](./preregistrations/2026-08-29-RWZ-nd0-01.md)
+was implemented in `tools/probe_ia142_nd0.py`, checked by three focused
+tests, and launched detached as `ia142_nd0_01`. It exhausted all $23{,}091$
+hash-pinned canonical profiles on the sixteen positive-$D$ HC-0 rows through
+$n=20$. The factual return is
+[`2026-08-29-RWZ-nd0-01.md`](./compute-returns/2026-08-29-RWZ-nd0-01.md).
+
+Every profile occupied a distinct full-$D$ endpoint residue. Thus all
+$23{,}091$ target fibers were singletons: there were no repeated targets, no
+comparable same-target pairs, no positive neutral upper filters, and no
+target-preserving legal descents. All $22{,}996$ profiles that admitted a
+nonempty proper legal child were descent sinks. The zero fiber and failure
+stream were empty.
+
+The broad target-neutral predicate first failed at $(n,u,z)=(7,4,3)$ on
+profile $4$, of ideal area $2$ and target residue $26$. The largest stored
+eligible sink was profile $8{,}398$ on $(20,11,9)$, with ideal area $40$,
+height $8$, support size $9$, and target residue $175{,}099$. Since no
+repeated target survived, the preregistered carrier-change, filter-rank,
+carry, phase, and genealogy constraint stack had no pair-level antecedent.
+The durable operational artifacts use the prefix
+`working_data/root-word-zero-exclusion/IA14.2-nd0-01`.
+
+---
+
+## Entry 38: Endpoint-Difference Avoidance Reframed At The Exact Onset Gap
+
+**Date:** 2026-08-30
+**Status:** strategy synthesis from existing proved and exact finite inputs;
+`IA14.2-CDIR-08` activated; ED-1 preregistered but not authorized
+
+The requested continuation was sharpened after reconciling ND-0 with the
+existing EIS and CTF records. Universal full-$D$ endpoint-difference
+avoidance is false: `CTF-E22` independently reconstructs $1{,}301$ genuine
+neutral upper filters on $(n,u,z)=(27,17,10)$. Their common endpoint classes
+are nonzero, so they do not supply canonical zero descent.
+
+The exact onset ladder is already highly localized. The complete EIS census
+of all $216{,}245$ canonical ideals on every coprime positive row through
+$n=23$ has exactly two off-diagonal flat collisions. Both occur at
+$(21,13,8)$, both are incomparable, and each is a two-component signed
+cancellation rather than a coherent positive wrap. The first certified
+comparable pairs occur at $n=27$. The only unaudited earlier lengths are
+$n=24,25,26$, whose four coprime positive rows contain exactly $787{,}474$
+canonical ideals.
+
+This separates three properties that cannot be conflated:
+
+```math
+\text{endpoint multiplicity},\qquad
+\text{comparable equal-endpoint ideals},\qquad
+\text{neutral descent in the distinguished zero fiber}.
+```
+
+The $n=21$ circuits show that multiplicity does not force comparability. The
+nonzero $n=27$ filters show that comparability does not force zero descent.
+For a comparable pair $J\subsetneq I$, the exact positive condition remains
+
+```math
+E_D(I)=E_D(J)
+\iff
+F:=I\setminus J\text{ is an upper filter with }S_+(F)=mD,
+\qquad m\in\mathbb Z_{>0}.
+```
+
+Comparability does not require one connected skew component. In the EIS-R2
+assignment, its defining feature is coherent side assignment: every skew
+component has the same sign. The two first collisions instead have signs
+$(+,-)$.
+
+The analytic intractability target is now a delimited method theorem. If a
+carrier $\mathcal T$ is invariant under endpoint translation
+$f\mapsto f+c$, and one fiber of $f$ contains a comparable pair while another
+does not, then $\mathcal T$ cannot determine whether the zero fiber has a
+neutral descent across all translates. Translating the first fiber to zero
+makes the answer true; translating the second makes it false; the carrier is
+unchanged. This applies composition-stably to unanchored endpoint
+differences, collision moments, fiber-size data, signed component circuits,
+and their containment-decorated combinations. It is not an undecidability or
+runtime lower bound. It states exactly why this entire carrier class loses the
+absolute zero phase.
+
+`CTF-E22` makes the theorem nonvacuous on a legal IA endpoint map because its
+row has both nonzero descent fibers and singleton fibers. The remaining
+closure debt is therefore target-anchored: either prove all-fiber avoidance on
+a valid scale/domain, or retain the canonical zero anchor and prove that its
+fiber alone avoids coherent positive wraps without reconstructing the words.
+
+The active successor
+[`IA14.2-CDIR-08`](../compute-directions/IA14.2-CDIR-08.md) records this paired
+program. Its ED-1 transition audit is preregistered at
+[`2026-08-30-RWZ-ed1-01.md`](./preregistrations/2026-08-30-RWZ-ed1-01.md).
+No implementation or run is authorized in this entry.
+
+---
+
+## Entry 39: Translation-Blind Neutral-Descent Firewall Promoted
+
+**Date:** 2026-08-30
+**Status:** analytic theorem promoted as `EIS-R35`; ED-1 remains
+preregistered and unauthorized
+
+The analytic ED-0 core from Entry 38 was checked against `EIS-R2`, `EIS-R3`,
+`EIS-R6`, the canonical positive mass, and the exact `CTF-E15`--`CTF-E22`
+scope. It is promoted in the endpoint-image result layer as
+[`EIS-R35`](../endpoint-image-tractability/endpoint-image-results.md) and
+indexed in the theory result index.
+
+`EIS-R35a` proves the exact all-fiber antichain criterion: a comparable pair
+$J\subsetneq I$ has the same full-$D$ endpoint exactly when the coherent
+positive filter $I\setminus J$ has mass $mD$, $m>0$. `EIS-R35b` proves the
+composition-stable method boundary for every finite poset endpoint map. If a
+translation-blind carrier sees one map with fibers of differing neutral-
+descent status, it cannot determine zero-target descent across all endpoint
+translates. The proof permits the carrier to retain the complete
+containment-decorated difference geometry; only the absolute target anchor is
+excluded.
+
+The result neither proves computational hardness nor constrains a carrier
+after the canonical zero anchor is restored. Its exact consequence for the
+active goal is that an unrestricted endpoint-difference avoidance theorem is
+false and an unanchored difference-based zero-descent theorem is impossible
+within the declared method class. The live closure debt is a target-anchored
+avoidance theorem or direct zero-fiber exclusion. The finite ED-1 onset audit
+remains the next separately authorized computation.
+
+For the finite nonvacuity check, the promoted result uses the robust
+descent-free control $N_{17,10}=312{,}455<D=5{,}077{,}565$, which forces an
+empty endpoint fiber on the same row. It therefore does not depend on
+identifying a particular CTF singleton class with a separately normalized
+flat-endpoint singleton.
+
+---
+
+## Entry 40: Absolute Endpoint Phase Identified As The Exact Difference Gauge
+
+**Date:** 2026-08-30
+**Status:** analytic sharpness extension promoted as `EIS-R35c`; no new
+computation
+
+The translation-blind firewall has an exact converse at the level of the
+complete labeled difference field. For a map from the vertices of any
+connected graph into an abelian group, the oriented edge differences
+determine the map up to one additive constant. The legal-ideal Hasse graph is
+connected by successive maximal-cell deletion, and the canonical flat
+endpoint has the known anchor
+
+```math
+E_D(\varnothing)=1.
+```
+
+Therefore the complete labeled cover-difference field plus this one anchor
+reconstructs $E_D(I)$ for every legal ideal by path summation. This is
+promoted as `EIS-R35c` and added to the theory result index.
+
+The combined boundary is now exact. Unanchored differences cannot determine
+zero-target descent when fiber descent status varies. Adding the absolute
+empty-ideal phase removes that ambiguity, but the complete anchored carrier
+then recovers the original endpoint map on the full labeled legal domain. No
+theorem yet excludes a strictly smaller anchored carrier, so the claim is
+sharp gauge nonidentifiability and reconstruction equivalence—not an
+unconditional state-size or runtime lower bound.
+
+---
+
+## Entry 41: ED-1 Transition Engine Implemented And Validated
+
+**Date:** 2026-08-30
+**Status:** implementation complete; four focused tests and Ruff pass; ED-1
+research run not authorized or launched
+
+The preregistered four-row onset audit now has the streaming engine
+`tools/probe_ia142_ed1.py` and focused test
+`tests/test_probe_ia142_ed1.py`. The engine generates canonical legal bridges
+directly, reconstructs every ideal, verifies bridge area, checks every rooted
+word against its exact numerator, evaluates the flat full-$D$ endpoint, and
+streams each accepted profile before continuing.
+
+Endpoint buckets are row-local. Only repeated fibers enter the signed
+skew-component audit. Every pair preserves meet, join, components, signs, and
+integer component masses; every comparable pair independently verifies its
+upper filter, positive mass $mD$, generator count, component count, and
+numerator difference. Partial checkpoints retain current-row distinct-target,
+collision-fiber, maximum-multiplicity, profile, and global pair counters.
+
+The hard controls reconstruct one certified $(21,13,8)$ balanced collision
+with signs $(+,-)$ and one certified $(27,17,10)$ coherent filter with
+multiplier $m=7$, six generators, and nonzero target. Tiny exact rows test
+target isolation, streamed artifacts, terminal disposition, and overwrite
+refusal. The focused command
+
+```text
+uv run pytest tests/test_probe_ia142_ed1.py -v
+```
+
+passes all four tests; focused Ruff check and formatting also pass. The
+engine caches only exact row invariants and modular cell powers; it retains no
+sampled or floating arithmetic. No process, wrapper, log, or ED-1 output was
+created because the separately required run authorization has not been given.
+
+---
+
+## Entry 42: Generic Pre-Onset Obstruction Window Proved
+
+**Date:** 2026-08-30
+**Status:** analytic theorem promoted as `RWZ-R34`; ED-1 strengthened but not
+authorized or launched
+
+The four-row comparability gap now has a generic theorem before enumeration.
+For every full-$D$ neutral upper filter on
+
+```math
+(24,13,11),\ (25,13,12),\ (25,14,11),\ (26,15,11),
+```
+
+`RWZ-R7.1` and the antichain bound on irredundant Frobenius generators force
+rank at least four and multiplier $m\le3$. Exact row arithmetic gives the
+complete rank-dependent multiplier table in `RWZ-R34.3`. The `RWZ-R6` edge
+divisors reduce the temporal boundary types to $(2,0)$, $(3,0)$, and, for
+$m=3$ only, $(2,1)$.
+
+The same theorem classifies the low-binary seam. Since every missing row has
+$2/5<z/n<1/2$, its first three binary layers contain the four-cell poset
+$\{c_0,c_1,c_2,d_2\}$. The six possible ideal restrictions and exact masses
+modulo $8$ leave only five nested parent-child transitions across
+$m=1,2,3$. This is an analytic necessary condition, not an observed finite
+pattern.
+
+Consequently a pre-$27$ comparable collision, if one exists, is already a
+high-rank, low-multiplier, edge-spanning filter with pinned seam geometry.
+The remaining finite question is whether one of those types is globally
+realized and, separately, what absolute endpoint it occupies. The ED-1
+preregistration and engine now treat the theorem window as an independent
+hard consistency gate. No ED-1 research output or launch artifact exists.
+
+---
+
+## Entry 43: Residual Subgroup Phase Ambiguity Closed
+
+**Date:** 2026-08-30
+**Status:** universal analytic theorem promoted as `EIS-R35d`; certified
+$n=27$ catalog audited read-only; no new probe launched
+
+For a finite-group endpoint map, let $d_f(r)$ indicate whether endpoint
+fiber $r$ contains a comparable pair. The translation periods of this
+indicator form a subgroup $\operatorname{Per}(d_f)$. If a carrier is
+invariant under translations from a subgroup $H$ but determines zero-target
+descent on every translate, then necessarily
+
+```math
+H\le\operatorname{Per}(d_f).
+```
+
+Conversely the quotient by $\operatorname{Per}(d_f)$ is sufficient, making
+it the exact largest subgroup phase ambiguity that can be discarded. This is
+promoted as `EIS-R35d`.
+
+A read-only audit of the complete `CTF-E15` pair catalog, SHA-256
+`ae96a171ae9d8433b125ddebf8daee0077985284cfad7edb86d6d880f34ecb9e`,
+finds that its $1{,}301$ comparable $(27,17,10)$ pairs occupy exactly
+$1{,}298$ endpoint residues. Since
+
+```math
+\gcd(1{,}298,5{,}077{,}565)=1,
+```
+
+the canonical descent-residue set has trivial translation-period subgroup.
+Every proper-modulus or partial-CRT homomorphic phase quotient therefore
+fails on the translation orbit. Within group-quotient phase carriers, a
+sufficient label must be injective and retain all $D$ classes, requiring at
+least $23$ binary bits.
+
+This is a sharp method-class boundary, not a general information lower bound.
+A nonhomomorphic carrier could directly encode the descent bit, so a useful
+smaller anchored carrier must now be constrained by a non-tautological
+property such as locality, structural computability, or functoriality. The
+canonical zero fiber and the ED-1 first-comparability onset remain open.
+
+---
+
+## Entry 44: ED-1 Fixes The First Comparability Onset At Length 27
+
+**Date:** 2026-08-30
+**Status:** exact four-row probe completed and independently replayed;
+`EIS-R36` promoted
+
+With explicit user authorization, the preregistered `ED-1` audit ran
+detached as `ia142_ed1_01` and completed normally in $23.35$ seconds. It
+exhausted exactly
+
+```math
+104{,}006+208{,}012+178{,}296+297{,}160=787{,}474
+```
+
+canonical ideals on $(24,13,11)$, $(25,13,12)$, $(25,14,11)$, and
+$(26,15,11)$. Every row was endpoint-injective: $787{,}474$ distinct
+row-typed endpoints, zero repeated fibers, zero collision pairs, zero
+comparable pairs, and zero zero hits. Both hard controls passed, the failure
+stream is empty, and a separate full replay reconstructed every bridge,
+ideal, numerator, flat endpoint, zero type, row population, and uniqueness
+count.
+
+The operational manifest is
+`working_data/root-word-zero-exclusion/IA14.2-ed1-01-summary.md`; the compact
+factual return is
+[`2026-08-30-RWZ-ed1-01.md`](./compute-returns/2026-08-30-RWZ-ed1-01.md).
+The profile and row-table SHA-256 values are respectively
+`f4fb4c07c942b15baa08246d3bdc698b82755096d8011b84c3a53bee9d0c0b14`
+and
+`40d791135e6b6dcef1250bdd47c318aab4125cff248b04067153d7d9b81cd3af`.
+
+Together with the complete $n\le23$ census and certified comparable
+$(27,17,10)$ controls, this proves `EIS-R36`: the first endpoint multiplicity
+occurs at $n=21$, the two first collisions are incomparable, every full-$D$
+endpoint fiber is an antichain through $n=26$, and the first comparability
+length is exactly $n=27$. The known length-$27$ comparable fibers remain
+nonzero, so this exact onset theorem does not decide target-preserving
+neutral descent in the canonical zero fiber.
+
+---
+
+## Entry 45: Direction 14.3 Structural-Severity Junction Adopted
+
+**Date:** 2026-09-01
+**Status:** user-accepted strategy reconciliation; Direction 14.3 and CDIR-11
+opened; no probe outcome in this entry
+
+The completed absolute-phase carrier sequence leaves two peer closure
+programs. `SJ-S` seeks an endpoint-independent zero-necessary structural
+class whose rooted capacity is below one complete zero orbit, or whose
+canonical class is empty. `SJ-R` assumes an inclusion-minimal canonical zero
+and seeks a typed internal recurrence forcing a proper neutral legal child,
+preferably through a filter of generator rank at most $22$.
+
+The programs have equal scientific standing and a conditional execution
+order. The common inclusion and rooting gate is stated first. The `SJ-S`
+adversarial lower-capacity attack then runs before any upper count. A
+threshold-sized legal survivor cube closes that declared severity stack and
+routes its free coordinates into `SJ-R`; a genuine capacity collapse instead
+keeps `SJ-S` active for exact counting. No `SJ-R` computation opens until
+equality of a declared return state is proved to produce a proper legal
+neutral filter.
+
+`XRS-R28` is the mandatory lower-capacity baseline: complete transport cover,
+legality, and fixed support already coexist on a displayed-row cube of
+dimension $z-2$. The first compute companion therefore begins above that
+theorem with maximal target-scale cyclic factor complexity. Direction 14.3 is
+the active strategy, `IA14.3-CDIR-11` is the active companion, and
+`IA14.2-CDIR-10` is completed and frozen.
+
+---
+
+## Entry 46: SC-1a Maximal-Complexity Capacity Stack Fast-Failed
+
+**Date:** 2026-09-01
+**Status:** exact finite probe completed and independently replayed; supporting
+evidence only; current CDIR-11 stack closed
+
+The preregistered detached run `ia143_sc1a_01` completed normally on
+$(89,56,33)$, $(233,147,86)$, and $(997,629,368)$. In the fixed-support
+`XRS-R28` cube model at $\ell=z+24$, the ascending greedy audit accepted every
+tested coordinate and produced cube dimensions $7$, $8$, and $10$, hence
+$128$, $256$, and $1024$ exact vertices. Every final bridge was legal, had
+support $[2,u-1]$ and complete transport shadow, and satisfied
+$p_W^{\mathrm{cyc}}(\ell)=n$.
+
+The all-zero coordinate controls had factor counts $87$, $197$, and $776$,
+so maximal complexity was not constant on the ambient cube. The run evaluated
+$1411$ distinct vertices, accepted $25$ coordinate decisions, rejected none,
+and retained $1408$ final vertices. The failure stream is empty. An independent
+replay reconstructed and verified every final mask, bridge, word, shadow, and
+factor count. The compact factual return is
+[`2026-09-01-RWZ-sc1a-01.md`](./compute-returns/2026-09-01-RWZ-sc1a-01.md).
+
+This closes complete cover plus fixed support plus target-scale maximal cyclic
+factor complexity as a severity-only capacity stack on the three finite
+modeled rows. Because `RWZ-R20.4` is zero-necessary only on the displayed row,
+the outcome is not a zero witness, displayed-row theorem, or asymptotic lower
+bound. SC-1b did not open; CDIR-11 is paused pending a new independently
+justified structural condition or recurrence-state theory.

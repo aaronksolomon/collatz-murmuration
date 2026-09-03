@@ -2,8 +2,11 @@
 
 Date: 2026-08-26
 
-Status: active theorem-delta IA strategy; structurally directed bounds only;
-active compute companion; no computation authorized by this file
+Status: frozen predecessor to IA Direction 14.3; no computation authorized by
+this file
+
+Active successor:
+[`IA Direction 14.3`](./ia-directions-14.3.md)
 
 Frozen predecessor:
 [`IA Direction 14.1`](./ia-directions-14.1.md)
@@ -14,7 +17,7 @@ Accepted reconciliation:
 Theorem basis:
 [`RWZ-R1`, `RWZ-R20`, `RWZ-R24`, and `RWZ-R29`--`RWZ-R33`](../root-word-zero-exclusion/root-word-zero-exclusion-results.md),
 [`XRS-R20`--`XRS-R26`](../cross-row-structure/cross-row-structure-results.md),
-[`EIS-R26`--`EIS-R34`](../endpoint-image-tractability/endpoint-image-results.md),
+[`EIS-R26`--`EIS-R35f`](../endpoint-image-tractability/endpoint-image-results.md),
 [`SDP-R18l`](../signed-descent-polygon/signed-descent-polygon-results.md),
 and
 [`BHC-R11`--`BHC-R13`](../borel-hall-categorification/borel-hall-results.md).
@@ -23,8 +26,23 @@ Maintained heuristic boundary:
 [`IA structural principles and heuristics`](../ia-structural-heuristics.md)
 
 Active compute companion:
-[`IA14.2-CDIR-06`](../compute-directions/IA14.2-CDIR-06.md); structural
-program only, with no phase authorized
+[`IA14.2-CDIR-10`](../compute-directions/IA14.2-CDIR-10.md); theorem-first
+absolute-phase legality frontier separating zero occupancy, zero-target
+descent, and the zero-to-descent bridge; AP-1 proves the exact occupancy-period
+firewall and AP-2 carrier-class specification is active; no computation
+authorized
+
+Latest completed compute companion:
+[`IA14.2-CDIR-09`](../compute-directions/IA14.2-CDIR-09.md); full-state
+deletion frontier through the FS-3c recurrent-defect and sampling-power stop
+
+Frozen compute companion:
+[`IA14.2-CDIR-07`](../compute-directions/IA14.2-CDIR-07.md); completed ND-0
+target-isolation provenance, with no later phase opened
+
+Paused compute companion:
+[`IA14.2-CDIR-06`](../compute-directions/IA14.2-CDIR-06.md); completed
+boundary calibration and early AR-1 provenance, with no active continuation
 
 ## 1. Reconciliation Decision
 
@@ -353,18 +371,60 @@ undecidability or generic computational hardness.
 ## 10. Computation Boundary
 
 The active
-[`IA14.2-CDIR-06`](../compute-directions/IA14.2-CDIR-06.md) uses the exact
-boundary-jet and completion-lattice carrier of `XRS-R27`--`XRS-R32`. It tests
-whether the full-$D$ target can be rejected by an exact absolute-boundary
-certificate before the carrier becomes reconstruction-complete, with the
-opposite outcome routed as a finite model of the reconstructive wall.
+[`IA14.2-CDIR-10`](../compute-directions/IA14.2-CDIR-10.md) begins from the
+proved zero-control interface `EIS-R35e`. It treats zero occupancy
+$\operatorname{Occ}_{E_D}(0)$ and zero-target descent $d_{E_D}(0)$ as
+distinct predicates. A
+descent-mediated closure must independently prove
 
-The companion supplies the `IA-14.2/D6` carrier, paired falsification targets,
-preserved witnesses, phase dependencies, covariant planted-target controls,
-and structural stop rules. It is not a preregistration or authorization. Every
-concrete phase requires a workspace-local preregistration and separate
-explicit user authorization. Frozen `IA14-CDIR-05` remains the exact finite
-reference audit; no unrun phase transfers.
+```math
+\operatorname{Occ}_{E_D}(0)=1\Longrightarrow d_{E_D}(0)=1;
+```
+
+otherwise an isolated zero remains possible. The companion first seeks an
+occupancy-phase firewall and then admits only structurally defined,
+non-tautological nonhomomorphic carriers strictly below full endpoint
+reconstruction. `EIS-R35f` completes AP-1: on the certified $(27,17)$
+translation orbit the occupancy-period subgroup is trivial, so every
+sufficient homomorphic phase label retains all $D$ classes. AP-2
+carrier-class specification is active; no concrete phase is authorized.
+
+The completed
+[`IA14.2-CDIR-09`](../compute-directions/IA14.2-CDIR-09.md) began from the
+complete first-onset descent indicator and deleted target-anchored coordinates
+adversarially. FS-1 gave exact opposite-label aliases after every one-bit
+deletion in three declared phase charts and after every proper-CRT quotient.
+FS-2's ten-block lattice left `AR`, `AS`, and `V` as minimal noninjective
+finite separators on the reused first-onset row. FS-3a and FS-3b found no
+independently complete mixed-label universe; FS-3c showed that the terminal
+three-cell seam atom is recurrent but target-blind and that uniform collision
+sampling has low power. The companion closed without a zero-fiber bridge.
+
+The completed
+[`IA14.2-CDIR-08`](../compute-directions/IA14.2-CDIR-08.md) proves that the
+first endpoint multiplicity occurs at $n=21$ and the first comparable
+equal-endpoint pair at $n=27$. It pairs this exact finite onset with the
+composition-stable translation-blindness theorem, the trivial subgroup-phase
+stabilizer on the certified $n=27$ orbit, and exact anchored-gauge
+reconstruction.
+
+Frozen
+[`IA14.2-CDIR-07`](../compute-directions/IA14.2-CDIR-07.md) preserves the
+completed ND-0 full-state target-isolation spike and its maximal constraint
+stack. Its later phases did not open on the declared panel.
+
+The paused
+[`IA14.2-CDIR-06`](../compute-directions/IA14.2-CDIR-06.md) retains its exact
+boundary-jet and completion-lattice calibration, covariant controls, and the
+completed early AR-1 transition audits. Its simpler successive quotient-
+ladder and bounded boundary-grammar continuation is inactive rather than
+discarded.
+
+Every future companion remains distinct from a preregistration or
+authorization: each concrete phase requires a workspace-local
+preregistration and separate explicit user authorization. Frozen
+`IA14-CDIR-05` remains the exact finite reference audit; no unrun phase
+transfers.
 
 ## 11. Frozen And Removed Direction-14.1 Work
 

@@ -28,14 +28,59 @@ index.
 
 ## Active Companion
 
-None. IA Direction 14.2 has no active compute companion. A future
-`IA14.2-CDIR-06.md` may be proposed only after `IA-14.2/D6` supplies one exact
-carrier, paired closure and intractability falsification targets, preserved
-witnesses for both outcomes, and a nonnumerical stop rule. It still requires
-separate user authorization; this index does not authorize it. Numerical
-bounding work is prohibited.
+- [`IA14.5-CDIR-13.md`](./IA14.5-CDIR-13.md) — active coupled-slack survivor
+  game. It converts the exact boundary-lift and normalized two-budget
+  recurrences into a full boundary-grid minimax problem, retaining both an
+  optimal forced-loss policy and the existential worst survivor. The
+  authorized `SG-1` phase completed on the pinned $(27,17,10)$ row with the
+  mixed `SG-1M` disposition; conditional `SG-2` remains theory-first.
+
+## Completed Sequence
+
+- [`IA14.4-CDIR-12.md`](./IA14.4-CDIR-12.md) — completed hard-quotient
+  envelope frontier. `HQ-1a` retained $2{,}752$ zero false-hard carriers at
+  $M=12$; `HQ-2H` then resolved zero before reconstruction on all three
+  declared paths with step margins $3$, $3$, and $7$, routing to the `HQ-3T`
+  symbolic interface.
+
+- [`IA14.2-CDIR-10.md`](./IA14.2-CDIR-10.md) — completed absolute-phase
+  legality frontier. AP-2a closed the declared standard chart projections;
+  AP-2b produced $236{,}943$ anchored-affine isolated-zero controls; and
+  AP-2c produced an isolated-zero control after every one-cell-family deletion
+  from the full exact anchored Hasse field. No proper carrier survived and
+  AP-3 did not open.
+
+- [`IA14.2-CDIR-09.md`](./IA14.2-CDIR-09.md) — completed full-state deletion
+  frontier. FS-1 closed the declared proper phase projections, FS-2 left
+  `AR`, `AS`, and `V` as single-row finite descent separators, FS-3a and FS-3b
+  found no independent mixed-label universe, and FS-3c identified a recurrent
+  but target-blind terminal seam defect. Uniform large-row collision sampling
+  was paused at its exact low-power boundary.
+
+- [`IA14.2-CDIR-08.md`](./IA14.2-CDIR-08.md) — completed endpoint-difference
+  avoidance and neutral-descent boundary program. `EIS-R36` fixes the first
+  endpoint multiplicity at $n=21$ and first comparability at $n=27$;
+  `EIS-R35` gives the exact translation, subgroup-phase, and anchored-gauge
+  boundaries. ED-3 did not open because no smaller non-tautological anchored
+  carrier emerged.
 
 ## Frozen Sequence
+
+- [`IA14.3-CDIR-11.md`](./IA14.3-CDIR-11.md) — SC-1a found threshold cubes on
+  all three declared modeled rows, closing the tested complete-cover plus
+  maximal-complexity severity stack. SC-1b did not open, and free cube modes
+  did not supply the typed neutral connector required for recurrence.
+
+- [`IA14.2-CDIR-07.md`](./IA14.2-CDIR-07.md) — completed ND-0 with target
+  isolation on all sixteen declared rows. Its broader worst-first constraint
+  stack remains preserved, while the successor corrects the universal
+  avoidance premise using the existing nonzero comparable controls at
+  $n=27$.
+
+- [`IA14.2-CDIR-06.md`](./IA14.2-CDIR-06.md) — paused after its completed
+  AR-0 and early AR-1 sequence calibrated boundary completion, target
+  controls, and the fixed-prefix transition. Successive quotient-ladder and
+  bounded boundary-grammar exploration remain preserved but inactive.
 
 - [`IA14-CDIR-05.md`](./IA14-CDIR-05.md) — HC-0 completed the exact finite
   prefix--suffix oracle audit; `XRS-R22`--`XRS-R24` then analytically resolved

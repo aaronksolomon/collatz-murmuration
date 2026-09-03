@@ -1224,3 +1224,982 @@ uses positive jet sizes; the support-only case remains `XRS-R29`.
 
 Direction 14.2, state packets, TODOs, priorities, and wider navigation remain
 unchanged pending the user's separate strategy reconciliation.
+
+## Entry 22: AR-0a Boundary-Lattice Spike Completed
+
+**Status: completed 2026-08-28; exact five-row fast-fail probe outcome;
+supporting evidence only; no AR-1 phase opened.**
+
+The authorized
+[`AR-0a preregistration`](./preregistrations/2026-08-28-XRS-ar0a-01.md)
+was implemented in `tools/probe_ia142_ar0a.py`, checked by the five focused
+tests in `tests/test_probe_ia142_ar0a.py`, and launched detached as
+`ia142_ar0a_01`. The factual return is
+[`2026-08-28-XRS-ar0a-01.md`](./compute-returns/2026-08-28-XRS-ar0a-01.md).
+
+The exhaustive domain contained $70$ legal profiles on
+$(5,3,2)$, $(7,4,3)$, $(8,5,3)$, $(9,5,4)$, and $(11,6,5)$, with all $194$
+boundary pairs $1\le b\le n$, $1\le c\le u$. All $3{,}737$ independently
+regenerated completion fibers agreed with the enumerated fibers. The run
+completed $4{,}202$ meet/join checks and $115$ canonical unit-edge checks with
+an empty failure stream and no exact pinned-target hit.
+
+Among $190$ saturated pairs, ten had empty envelope-hard sets while retaining
+a non-singleton completion fiber: three on $(9,5,4)$ and seven on $(11,6,5)$.
+The sole envelope-hard fiber occurred on $(11,6,5)$ at $(b,c)=(1,1)$, with
+$D=1319$, support $\{2,3,4\}$, prefix $1$, suffix $10$, five completions,
+attained numerators
+$\{1145,1193,1265,1289,1361\}$, and pinned target $1319$. Its exact target
+gap was $30$, and the fixed-composition decoder returned no word.
+
+The durable operational manifest is
+`working_data/cross-row-structure/IA14.2-ar0a-01-summary.md`; all raw ledgers,
+checkpoint, wrapper, and log share that prefix. The probe imports the
+`XRS-R29` support-fiber identity but does not independently recompute phase-
+cover labels, apply covariant target controls, test higher rows, or establish
+a scale transition. AR-0 remains incomplete beyond this support-completion
+spike, and no later phase is authorized by this entry.
+
+For the unique hard $(b,c)=(1,1)$ carrier, increasing only the suffix jet to
+$c=2$ split its five completions into fibers of sizes $1$, $2$, and $2$. The
+singleton and one two-point fiber had CRT state $13$ above the mechanical
+range; the other two-point fiber retained state $1$ but had exact envelope
+$[1193,1265]$, excluding the target $1319$. This is the smallest stored
+finite exclusion-before-reconstruction certificate in the spike and remains
+within the same five-row supporting-evidence boundary.
+
+## Entry 23: AR-0b Last-Hard Control Spike Completed
+
+**Status: completed 2026-08-28; exact twelve-row control and frontier probe
+outcome; supporting evidence only; AR-1 remains unopened.**
+
+The authorized
+[`AR-0b preregistration`](./preregistrations/2026-08-28-XRS-ar0b-01.md)
+was implemented in `tools/probe_ia142_ar0b.py`, checked by the five focused
+tests in `tests/test_probe_ia142_ar0b.py`, and launched detached as
+`ia142_ar0b_01`. The factual return is
+[`2026-08-28-XRS-ar0b-01.md`](./compute-returns/2026-08-28-XRS-ar0b-01.md).
+
+The run reused the hash-pinned HC-0 census and exhausted $4{,}085$ canonical
+profiles on the twelve positive-$D$ rows through $n=17$. Across canonical,
+middle-root, and final-root charts it completed $12{,}720$ target/boundary-
+pair records and $432$ preregistered suffix, prefix, and balanced frontiers
+for zero plus three legal planted targets. All covariant rotation identities,
+exact target hits, CRT states, and envelope checks passed; the zero-hit and
+failure streams were empty.
+
+Canonical zero resolution preceded reconstruction on $27/36$ frontiers,
+beginning on $(9,5)$, but all three planted controls had the identical
+$(9,5)$ windows $(1,3,2)$. Across all canonical row/path cells, zero lay
+inside the planted-window range in $28/36$, below every plant in $8/36$, and
+above every plant in none. The corresponding rooted-control counts were
+$57/72$, $13/72$, and $2/72$. Thus neither preregistered global fast-fail
+condition fired on the declared panel.
+
+The suffix ledger preserved one repeated exact carrier chain on
+$(n,u)=(11+2k,6+k)$ for $0\le k\le3$. Its support stayed
+$\{2,3,4\}$, its nearest word was
+`11110010010` followed by $k$ copies of `10`, every last false-hard fiber had
+five completions and state $x=1$, and its gaps were
+$30,90,270,810$. Prefix pair $(2,1)$ resolved these four rows while the
+rowwise maximum completion fiber at that pair grew through
+$5,14,42,132$. The durable operational manifest and all raw ledgers use the
+prefix `working_data/cross-row-structure/IA14.2-ar0b-01`.
+
+## Entry 24: AR-1a Narrow Genealogy Replay Completed
+
+**Status: completed 2026-08-29; exact held-out replay and matched controls;
+supporting evidence only; no broader AR-1 search or scale claim opened.**
+
+The authorized
+[`AR-1a preregistration`](./preregistrations/2026-08-29-XRS-ar1a-01.md)
+reused the tested AR-0b engine and hash-pinned HC-0 census. The detached
+session `ia142_ar1a_01` exhausted $17{,}238$ canonical profiles on
+$(n,u,z)=(19,10,9),(19,11,8),(20,11,9)$, completing $7{,}428$
+target/boundary-pair records and $108$ suffix, prefix, and balanced frontiers
+across the canonical and two rooted control charts. The failure stream was
+empty. The factual return is
+[`2026-08-29-XRS-ar1a-01.md`](./compute-returns/2026-08-29-XRS-ar1a-01.md).
+
+All five preregistered predictions on the held-out $(19,10)$ genealogy row
+agreed exactly. Its last suffix false-hard carrier was $(b,c)=(1,5)$ with
+support $\{2,3,4\}$, CRT state $x=1$, five completions, and nearest word
+`1111001001010101010`; the exact gap was
+$2{,}430=30\cdot3^4$. Suffix resolution/reconstruction was
+$(1,6)\to(1,7)$, prefix resolution/reconstruction was
+$(2,1)\to(14,1)$, and the maximum fiber at prefix resolution was $429$.
+The stored exact chain therefore extends through $k=4$.
+
+The unrelated $(19,11)$ and $(20,11)$ controls also resolved the canonical
+zero target at prefix pair $(2,1)$ and suffix pair $(1,6)$, while their
+reconstruction pairs and fiber sizes differed. Across the nine canonical
+row/path cells, zero lay within the three planted-window range in seven and
+below every plant in two; it lay above every plant in none. These are finite
+panel observations only. The durable operational manifest and all raw
+artifacts use the prefix
+`working_data/cross-row-structure/IA14.2-ar1a-01`.
+
+## Entry 25: AR-1b Target-Selectivity Spectrum Completed
+
+**Status: completed 2026-08-29; exact complete legal-target spectrum on the
+three AR-1a rows; supporting evidence only; no later phase authorized.**
+
+The authorized
+[`AR-1b preregistration`](./preregistrations/2026-08-29-XRS-ar1b-01.md)
+was implemented in `tools/probe_ia142_ar1b.py`, checked by four focused tests,
+and run detached as `ia142_ar1b_01`. It evaluated zero and every one of the
+$17{,}238$ distinct legal endpoint residues at
+$(b,c)=(1,1),(2,1),(1,5),(1,6)$ on the canonical rows $(19,10)$,
+$(19,11)$, and $(20,11)$. The run completed $68{,}964$ target/pair records
+and stored $46{,}067$ adversarial false-hard witnesses in $75.18$ seconds
+with an empty failure stream. The factual return is
+[`2026-08-29-XRS-ar1b-01.md`](./compute-returns/2026-08-29-XRS-ar1b-01.md).
+
+The zero signatures were exactly $(2,0,1,0)$, $(10,0,1,0)$, and
+$(43,0,1,0)$. No legal target shared its row's zero signature. Exactly
+$30$, $32$, and $34$ legal targets were componentwise no harder than zero;
+all had signature $(0,0,0,0)$, giving both-pair resolution fractions
+$0.6170\%$, $0.8044\%$, and $0.4049\%$. Thus the preregistered $10\%$
+all-row genericity fast-fail did not fire, while the strongly-selective
+criterion also failed because suffix resolution at $(1,6)$ was common. The
+formal panel disposition was mixed on all rows.
+
+At the prefix transition, every legal target retained exactly the same
+false-hard count from $(1,1)$ to $(2,1)$, whereas zero changed through
+$2\to0$, $10\to0$, and $43\to0$. At the suffix transition, zero's
+$1\to0$ change lay inside a broad legal-target effect: respectively
+$96.6475\%$, $84.6154\%$, and $75.0893\%$ of legal targets were resolved at
+$(1,6)$. These are exact finite target-spectrum observations, not an all-row
+or scale claim. The durable operational manifest and raw artifacts use the
+prefix `working_data/cross-row-structure/IA14.2-ar1b-01`.
+
+## Entry 26: AR-1c Prefix-Transition Audit Completed
+
+**Status: completed 2026-08-29; exact carrierwise transition audit on the
+three AR-1b rows; supporting evidence only; no later phase authorized.**
+
+The authorized
+[`AR-1c preregistration`](./preregistrations/2026-08-29-XRS-ar1c-01.md)
+was implemented in `tools/probe_ia142_ar1c.py`, checked by three focused
+tests, and run detached as `ia142_ar1c_01`. It paired the $(1,1)$ and $(2,1)$
+carrier partitions by exact legal-profile membership and completed
+$8{,}236{,}257$ transition checks for zero and all $17{,}238$ legal endpoint
+targets. The run stored $1{,}355$ paired fibers and $344{,}488$ complete hard-
+incidence records in $57.53$ seconds with an empty failure stream. The
+factual return is
+[`2026-08-29-XRS-ar1c-01.md`](./compute-returns/2026-08-29-XRS-ar1c-01.md).
+
+The two carrier partitions were identical on all three rows: every paired
+fiber retained its support, suffix, exact membership, and extrema, while the
+prefix changed from fixed `1` to fixed `11`. Every legal target was
+carrierwise identical, with zero drops and zero entries; all $327{,}195$
+planted false-hard incidences and all $17{,}238$ target-bearing incidences
+had state lift zero and stayed on the same carrier. Thus AR-1b's targetwise
+count equality was not cancellation.
+
+Zero instead had state lift one on every carrier. Its states changed through
+$(1,7)$ or $(5,11)$, and its $55$ formerly hard carriers were exactly
+$(1,7)$ drops, moving the candidate numerator from $D$ to $7D$. The rowwise
+false-hard transitions were $2\to0$, $10\to0$, and $43\to0$, with no stays
+or entries. The exact finite panel disposition was carrierwise identity, not
+balanced exchange. The durable operational manifest and raw artifacts use
+the prefix `working_data/cross-row-structure/IA14.2-ar1c-01`.
+
+## Entry 27: Candidate Two-Bit Prefix Overflow Lemma
+
+**Status: derived 2026-08-29 from proved `XRS-R22` and `XRS-R30`; candidate
+theoretical lemma pending independent audit and promotion.**
+
+Assume the positive coprime common legal-core context, with
+
+```math
+D=2^n-3^u>0,
+\qquad
+n=u+z,
+\qquad
+0<z<u,
+\qquad
+\gcd(n,u)=1.
+```
+
+Let $W=w(L)$ be a canonical legal word, and let $g_{u-1}$ be the number of
+zeros following its final one. If $D\mid\rho(W)$, put
+$x_L:=\rho(W)/D$. Then
+
+```math
+\boxed{
+x_L\equiv
+\begin{cases}
+7\pmod{12},&g_{u-1}\equiv1\pmod2,\\
+11\pmod{12},&g_{u-1}\equiv0\pmod2.
+\end{cases}}
+\tag{XRS-W27.1}
+```
+
+In particular,
+
+```math
+\boxed{x_L\ge7.}
+\tag{XRS-W27.2}
+```
+
+Consequently, the row inequality
+
+```math
+\boxed{
+X_{\mathrm{mech}}=\frac{\rho_{\mathrm{mech}}}{D}<7
+\quad\Longleftrightarrow\quad
+\rho_{\mathrm{mech}}<7D}
+\tag{XRS-W27.3}
+```
+
+excludes every canonical legal zero on that row.
+
+**Derivation.** By `XRS-R22`, the one-positions satisfy
+$0=p_0<p_1$ and
+
+```math
+p_1\le m_1
+=\left\lfloor\frac{n}{u}\right\rfloor
+=\left\lfloor1+\frac zu\right\rfloor
+=1.
+```
+
+Thus $p_1=1$ and every canonical legal word has the fixed prefix
+$P_2(W)={\tt 11}$. Its final-one suffix is
+$V_1(W)={\tt 1}{\tt 0}^{g_{u-1}}$. Since
+$\rho({\tt 11})=5$ and
+$\rho({\tt 1}{\tt 0}^{g_{u-1}})=1$, `XRS-R30.4` gives
+
+```math
+\operatorname{PrefState}_2({\tt 11})
+=[-3^{-2}5]_4=3,
+```
+
+and
+
+```math
+\operatorname{SufState}_1
+({\tt 1}{\tt 0}^{g_{u-1}})
+=[2^{-(g_{u-1}+1)}]_3
+=
+\begin{cases}
+1,&g_{u-1}\equiv1\pmod2,\\
+2,&g_{u-1}\equiv0\pmod2.
+\end{cases}
+```
+
+The CRT congruences `XRS-R30.6` therefore give (XRS-W27.1). The least
+positive representatives are $7$ and $11$, proving (XRS-W27.2).
+Combining this with $x_L\le X_{\mathrm{mech}}$ from `XRS-R30.7` proves
+(XRS-W27.3).
+
+The same calculation at one prefix bit has
+
+```math
+\operatorname{JetState}_{1,1}
+=
+\begin{cases}
+1,&g_{u-1}\equiv1\pmod2,\\
+5,&g_{u-1}\equiv0\pmod2,
+\end{cases}
+\qquad
+\operatorname{JetState}_{2,1}
+=\operatorname{JetState}_{1,1}+6.
+\tag{XRS-W27.4}
+```
+
+Moreover, $P_1(W)={\tt 1}$ and $P_2(W)={\tt 11}$ are fixed on the full
+canonical legal language. Hence enriching
+$\operatorname{BoundaryJet}_{\ell;1,1}$ to
+$\operatorname{BoundaryJet}_{\ell;2,1}$ does not refine its carrier
+partition; it only applies the zero-state lift (XRS-W27.4). This proves the
+structural partition identity and zero lift observed in AR-1c on every row
+under the displayed hypotheses. On the three audited rows,
+$X_{\mathrm{mech}}$ is respectively approximately $1.085$, $2.381$, and
+$1.421$, so (XRS-W27.3) analytically accounts for their zero exclusion at
+$(b,c)=(2,1)$.
+
+This candidate does not prove the AR-1c carrierwise invariance for arbitrary
+planted legal targets: their boundary-state formula is target-parametric, and
+the observed zero lift for all legal hard incidences remains finite-panel
+supporting evidence. Nor does it establish that $X_{\mathrm{mech}}<7$ on all
+positive rows. The remaining global issue is therefore the mechanical-ratio
+regime at and above the first admissible quotient $7$, not the two-bit CRT
+calculation itself.
+
+## Entry 28: HQ-1a Unsaturated Prefix Audit Completed
+
+**Status: completed 2026-09-01; exact finite hard-survivor outcome;
+supporting evidence only; conditional HQ-2H not authorized.**
+
+The authorized
+[`HQ-1a preregistration`](./preregistrations/2026-09-01-XRS-hq1a-01.md)
+tested the complete canonical $(27,17,10)$ legal language at the unsaturated
+$M=6\to12$ fixed-prefix transition. Attempt 01 stopped before accepting any
+profile because the loader incorrectly identified AP-2a's `flat_endpoint`
+chart coordinate with $\rho\bmod D$. Corrected attempt 02 retained the pinned
+input hash and every mathematical invariant, passed its focused tests, and
+completed normally. The factual return is
+[`2026-09-01-XRS-hq1a-01.md`](./compute-returns/2026-09-01-XRS-hq1a-01.md).
+
+The run paired $7{,}375$ exact completion fibers over $312{,}455$ legal
+profiles and completed $29{,}500$ target/fiber checks for zero plus three
+deterministic planted controls. Zero's false-hard count was
+$4{,}212\to2{,}752$, and its total candidate quotient count was
+$5{,}878\to2{,}938$. The $M=12$ survivors comprised $1{,}521$ state-$7$ and
+$1{,}231$ state-$11$ carriers; $2{,}569$ carried one candidate, $180$ carried
+two, and $3$ carried three. Its ranked witness had $20{,}423$ legal profiles,
+$12$ variable coordinates, and quotient window
+$\{31,43,55\}$ after refinement.
+
+All three planted controls also retained false-hard carriers, with counts
+$2{,}761$, $2{,}750$, and $2{,}746$ at $M=12$. Thus `HQ-1S` fired: the first
+hard-quotient transition is strongly non-resolving on this exact row, while
+the complete surviving-carrier payload opens the already declared `HQ-2H`
+worst-survivor frontier. No scale, all-row, target-selectivity, zero-exclusion,
+or complexity theorem is inferred. The durable attempt-02 artifacts use
+prefix `working_data/cross-row-structure/IA14.4-hq1a-02`.
+
+## Entry 29: HQ-2H Hard-Survivor Frontier Completed
+
+**Status: completed 2026-09-01; exact finite `HQ-2S` outcome; supporting
+evidence only; theory routes to `HQ-3T`.**
+
+The authorized
+[`HQ-2H preregistration`](./preregistrations/2026-09-01-XRS-hq2h-01.md)
+followed prefix, suffix, and balanced divisibility-nested boundary-coordinate
+paths on the complete canonical $(27,17,10)$ legal language. It audited zero
+and the three fixed HQ-1a planted controls through each path's first
+reconstructive pair. The focused implementation checks passed, and the
+detached run `ia144_hq2h_01` completed with an empty failure stream. The
+factual return is
+[`2026-09-01-XRS-hq2h-01.md`](./compute-returns/2026-09-01-XRS-hq2h-01.md).
+
+Zero's first-resolution/reconstruction steps were $17/20$ on the prefix path,
+$9/12$ on the suffix path, and $10/17$ on the balanced path. Its step margins
+were therefore $3$, $3$, and $7$, with corresponding boundary-budget margins
+$3$, approximately $4.755$, and approximately $8.755$ bits. All three zero
+paths fired `HQ-2S` rather than the preregistered exact-worst `HQ-2W` or
+near-worst `HQ-2N` classes.
+
+The low/middle/high planted-control step margins were $(4,4,5)$ on the prefix
+path, $(4,2,3)$ on the suffix path, and $(8,3,8)$ on the balanced path. Zero
+fell outside the control range only on the prefix path, so the preregistered
+panel relation was `zero_separated`; the suffix and balanced paths did not
+separate zero from the control range individually.
+
+At zero resolution the maximum completion-fiber sizes were $6$, $7$, and
+$103$ on the prefix, suffix, and balanced paths. At the immediately preceding
+pairs, zero retained respectively one, one, and two false-hard carriers. The
+run accepted all $312{,}455$ profiles, completed $52$ coordinate pairs and
+$208$ target audits, and stored $62{,}976$ hard-incidence records plus $142$
+ranked witness records. The durable artifacts use prefix
+`working_data/cross-row-structure/IA14.4-hq2h-01`.
+
+Because zero resolved strictly before reconstruction on every declared path,
+the governing outcome tree routes to `HQ-3T`, the all-row theorem-extraction
+interface. This finite row does not itself establish a proper quotient-loss
+law, zero selectivity, an all-row margin, a scale onset, or a complexity lower
+bound. No further computation is authorized by this entry.
+
+## Entry 30: HQ-3T First Symbolic Boundary-Lift Decomposition
+
+**Status: first symbolic pass completed 2026-09-02. The one-step state laws
+below are derived exactly from affine concatenation and `XRS-R30`; their
+finite HQ-2H instantiations are exact audits. All-row exhaustion and zero
+selectivity remain open. No result promotion is made in this entry.**
+
+Fix a target residue $a\in[0,D)$, a length-$b$ prefix $P$ with $r$ one-bits,
+and a suffix $V$ of length $N$ containing $c$ one-bits. For this derivation
+only, extend the existing descriptive state operators by a target argument:
+
+```math
+\operatorname{PrefState}_b(P;a)
+:=
+\left[3^{-u}a-3^{-r}\rho(P)\right]_{2^b},
+\qquad
+\operatorname{SufState}_c(V;a)
+:=
+\left[-2^{-n}a+2^{-N}\rho(V)\right]_{3^c}.
+\tag{XRS-W30.1}
+```
+
+These are theorem-local names for the two congruences defining the exact CRT
+state $s_{2^b3^c}(C,a)$; when $a=0$ they reduce to the prefix and suffix
+states in `XRS-R30.4`--`XRS-R30.6`.
+
+### Binary lift completeness
+
+Let $P\epsilon$ append $\epsilon\in\{0,1\}$ to $P$, and define the
+theorem-local parent lift
+
+```math
+\operatorname{PrefLift}_{b+1}(P;a)
+:=
+\left[3^{-u}a-3^{-r}\rho(P)\right]_{2^{b+1}}.
+```
+
+Affine concatenation gives
+
+```math
+\rho(P\epsilon)=3^\epsilon\rho(P)+\epsilon2^b.
+```
+
+Consequently,
+
+```math
+\boxed{
+\operatorname{PrefState}_{b+1}(P\epsilon;a)
+\equiv
+\operatorname{PrefLift}_{b+1}(P;a)+\epsilon2^b
+\pmod{2^{b+1}}.}
+\tag{XRS-W30.2}
+```
+
+Indeed the additional term before reduction is
+$-\epsilon3^{-(r+\epsilon)}2^b$, and every negative odd multiple of $2^b$
+is congruent to $2^b$ modulo $2^{b+1}$. The two next parity bits therefore
+realize both binary lifts of the parent state. A prefix refinement has no
+missing binary digit: a parent candidate quotient $x$ selects exactly one
+next-bit class, if that class is legally nonempty.
+
+### Ternary missing-lift law
+
+Every suffix containing the final $c+1$ one-bits has the form
+
+```math
+V'=1\,0^gV,
+\qquad g\ge0.
+```
+
+Define the theorem-local parent lift
+
+```math
+\operatorname{SufLift}_{c+1}(V;a)
+:=
+\left[-2^{-n}a+2^{-N}\rho(V)\right]_{3^{c+1}}.
+```
+
+Affine concatenation and $|V'|=N+g+1$ give
+
+```math
+\rho(V')=3^c+2^{g+1}\rho(V)
+```
+
+and hence
+
+```math
+\boxed{
+\operatorname{SufState}_{c+1}(V';a)
+\equiv
+\operatorname{SufLift}_{c+1}(V;a)
++3^c2^{-(N+g+1)}
+\pmod{3^{c+1}},}
+\tag{XRS-W30.3}
+```
+
+Modulo $3$, the added coefficient is $1$ or $2$ according to the parity of
+$N+g+1$ and is never zero. Thus all legal suffix children together can
+realize at most the two nonzero ternary lifts of the lifted parent state; the
+lift
+
+```math
+\boxed{\operatorname{SufLift}_{c+1}(V;a)}
+\tag{XRS-W30.4}
+```
+
+is absent for every possible next-one gap. This is a target-covariant
+two-versus-three arity defect, independent of any envelope inequality.
+
+### Exact one-step survival dichotomy
+
+Let $C$ be a boundary-completion carrier at $(b,c)$, and let $x$ be one of
+its candidate quotients, so that
+
+```math
+x\equiv s_{2^b3^c}(C,a)\pmod{2^b3^c},
+\qquad
+\rho^-(C)\le a+xD\le\rho^+(C).
+\tag{XRS-W30.5}
+```
+
+At a prefix refinement, (XRS-W30.2) assigns $x$ to one next-bit class. The
+candidate survives exactly when that child is nonempty and its exact
+completion envelope contains $a+xD$. Hence prefix loss is either a legal-
+language absence or a state--envelope crossing; it cannot be caused by a
+missing binary lift.
+
+At a suffix refinement, (XRS-W30.3) first permits a missing-ternary-lift
+loss. If $x$ occupies a realized lift, its next ternary digit fixes the parity
+of $g$, and survival then additionally requires some child of that parity
+whose completion envelope contains $a+xD$. These alternatives exhaust the
+one-step loss mechanisms in the declared carrier model.
+
+### Exact HQ-2H terminal classification
+
+For the prefix transition $(18,1)\to(19,1)$, the final hard carrier had the
+unique candidate $x=47$ and $xD=238{,}645{,}555$. Its two children had three
+profiles each. The quotient-compatible `0` child had state $47$ but
+
+```math
+\rho^-=241{,}791{,}283
+=xD+2(1{,}572{,}864)>xD,
+\tag{XRS-W30.6}
+```
+
+where $1{,}572{,}864=2^{19}3$. The `1` child had the incompatible state
+$47+786{,}432$ while its envelope contained $xD$. This is an exact
+state--envelope crossing on two nonempty, non-singleton children.
+
+For the suffix transition $(2,9)\to(2,10)$, the final hard carrier had the
+unique candidate $x=31$. Its two children, arising from $g=1$ and $g=0$, had
+states
+
+```math
+31+78{,}732,
+\qquad
+31+2(78{,}732),
+\tag{XRS-W30.7}
+```
+
+with $78{,}732=2^2 3^9$. The lift $31$ was absent. The child sizes were one
+and four, so this was exactly the missing-ternary-lift branch.
+
+For the balanced transition $(7,5)\to(8,5)$, both final hard carriers had
+the unique candidate $x=31$, with $xD=157{,}404{,}515$. In the ranked
+$27$-profile parent, the compatible `0` child retained six profiles but
+
+```math
+\rho^-=177{,}062{,}243
+=xD+316(62{,}208)>xD.
+\tag{XRS-W30.8}
+```
+
+The incompatible `1` child had state $31+31{,}104$ and contained $xD$ in its
+envelope. In the other seven-profile parent, the compatible `0` child was a
+singleton with
+
+```math
+\rho^-=173{,}080{,}931
+=xD+252(62{,}208)>xD,
+\tag{XRS-W30.9}
+```
+
+while the incompatible six-profile `1` child again contained $xD$. Thus both
+balanced terminal losses were state--envelope crossings; one occurred on a
+non-singleton compatible child and one on a singleton compatible child while
+the global carrier partition remained nonreconstructive.
+
+### First HQ-3T assessment and branch-complete continuation
+
+The suffix identity is proper and pre-reconstructive, but it is intrinsically
+target-covariant. By itself it explains why candidate thinning can resemble
+the planted controls and supplies no zero-selective theorem. The prefix
+identity is also target-covariant; zero-specific content can enter only
+through the allowed quotient set, such as the candidate `XRS-W27` restriction
+$x\equiv7$ or $11\pmod{12}$, and through a legal lower or upper completion
+bound that forces the quotient-compatible child away from $a+xD$.
+
+The exact all-row crux can therefore be stated without another exploratory
+search: does every zero-eligible quotient path meet, before reconstruction,
+either a missing suffix lift or a quotient-compatible prefix child whose
+legal envelope excludes $xD$? The continuation has four declared outcomes.
+
+1. **Uniform proper loss.** Prove such a hit from a bounded amount of boundary
+   data and an independently controlled legal envelope. Preserve the bound
+   and its zero-specific input; this would supply the proper local law needed
+   for all-row severity work.
+2. **Late or reconstructive loss.** Show that the first forced hit can occur
+   only after all but a bounded number of word coordinates are fixed. Preserve
+   the surviving state/envelope chain and the exact remaining dimension; this
+   establishes a strong method boundary rather than an exclusion theorem.
+3. **Infinite symbolic survivor.** Construct a scalable family whose quotient
+   repeatedly occupies realized suffix lifts and whose compatible prefix
+   child continues to meet its legal envelope. Preserve the recurrence or
+   automaton generating the family; this closes the boundary-envelope route
+   even if none of those survivors is an actual zero.
+4. **Target-generic closure.** If every proposed forcing argument uses only
+   (XRS-W30.2)--(XRS-W30.3) and target-covariant envelopes, preserve the
+   corresponding planted-target construction. That would prove that the
+   mechanism cannot become zero-selective without an additional arithmetic
+   input.
+
+The immediate symbolic object is therefore the coupled lift/envelope survivor
+chain, not either marginal count alone. Its difficult component is an
+adversarial compatibility statement: the ternary side deletes one lift per
+suffix step, while the binary side always leaves one state-compatible child,
+and legality may coordinate the surviving suffix parity and prefix envelope.
+Proving that this coordination must fail early—or constructing a scalable
+coordinated survivor—is the present theorem debt.
+
+## Entry 31: HQ-3T Normalized Two-Budget Recurrence
+
+**Status: exact symbolic derivation completed 2026-09-02 from `XRS-R31a`,
+`XRS-R32c`, and Entry 30's boundary-lift identities. The recurrence is proved
+for the stated carrier refinements; an all-row forced-loss theorem and
+zero-selective bound remain open. No result promotion is made here.**
+
+Fix a target residue $a$, candidate quotient $x$, and a hard completion
+carrier $C$ at modulus $M=2^b3^c$. Put
+
+```math
+T:=a+xD,
+```
+
+and define the theorem-local normalized envelope budgets
+
+```math
+\operatorname{LowSlack}_M(C;x,a)
+:=
+\frac{T-\rho^-(C)}{M},
+\qquad
+\operatorname{HighSlack}_M(C;x,a)
+:=
+\frac{\rho^+(C)-T}{M}.
+\tag{XRS-W31.1}
+```
+
+Every word in $C$ has numerator congruent to $T$ modulo $M$: its fixed
+prefix and suffix give the two congruences defining the carrier state, and
+$x\equiv s_M(C,a)\pmod M$. Therefore both quantities in (XRS-W31.1) are
+integers. The candidate is envelope-hard exactly when
+
+```math
+\boxed{
+\operatorname{LowSlack}_M(C;x,a)\ge0,
+\qquad
+\operatorname{HighSlack}_M(C;x,a)\ge0.}
+\tag{XRS-W31.2}
+```
+
+Their sum is the normalized envelope width:
+
+```math
+\operatorname{LowSlack}_M(C;x,a)
++\operatorname{HighSlack}_M(C;x,a)
+=
+\frac{\rho^+(C)-\rho^-(C)}{M}.
+\tag{XRS-W31.3}
+```
+
+### Prefix split and exact debit
+
+Let $P$ be the fixed length-$b$ prefix, $r=|P|_1$, and suppose both next-bit
+children are nonempty:
+
+```math
+C_1:=\{L\in C:p_r(L)=b\},
+\qquad
+C_0:=\{L\in C:p_r(L)\ge b+1\}.
+\tag{XRS-W31.4}
+```
+
+The coordinatewise minimum $p^-(C)$ lies in $C_1$, while the coordinatewise
+maximum $p^+(C)$ lies in $C_0$. Hence
+
+```math
+\rho^-(C_1)=\rho^-(C),
+\qquad
+\rho^+(C_0)=\rho^+(C).
+\tag{XRS-W31.5}
+```
+
+Define the two nonnegative prefix costs
+
+```math
+\operatorname{Cost}^{\mathrm{pref}}_0(C)
+:=
+\frac{\rho^-(C_0)-\rho^-(C)}{M},
+\qquad
+\operatorname{Cost}^{\mathrm{pref}}_1(C)
+:=
+\frac{\rho^+(C)-\rho^+(C_1)}{M}.
+\tag{XRS-W31.6}
+```
+
+They are positive integers when both children are nonempty. Divisibility by
+$M$ follows because every variable middle coordinate has $p_t\ge b$ and
+$t\le u-c-1$, so each endpoint change is divisible by $2^b3^c$.
+
+Entry 30's binary lift completeness selects a unique compatible bit
+$\epsilon\in\{0,1\}$. If $\epsilon=0$, the child modulus is $2M$ and
+
+```math
+\boxed{
+\begin{aligned}
+\operatorname{LowSlack}_{2M}(C_0;x,a)
+&=
+\frac{
+\operatorname{LowSlack}_M(C;x,a)
+-\operatorname{Cost}^{\mathrm{pref}}_0(C)}{2},\\
+\operatorname{HighSlack}_{2M}(C_0;x,a)
+&=
+\frac{\operatorname{HighSlack}_M(C;x,a)}{2}.
+\end{aligned}}
+\tag{XRS-W31.7}
+```
+
+If $\epsilon=1$, then
+
+```math
+\boxed{
+\begin{aligned}
+\operatorname{LowSlack}_{2M}(C_1;x,a)
+&=
+\frac{\operatorname{LowSlack}_M(C;x,a)}{2},\\
+\operatorname{HighSlack}_{2M}(C_1;x,a)
+&=
+\frac{
+\operatorname{HighSlack}_M(C;x,a)
+-\operatorname{Cost}^{\mathrm{pref}}_1(C)}{2}.
+\end{aligned}}
+\tag{XRS-W31.8}
+```
+
+The displayed halves are integers because the selected child has the refined
+CRT state. A candidate survives precisely when both updated budgets are
+nonnegative. Thus each prefix digit debits exactly one side of the envelope
+and then halves both normalized budgets.
+
+### Tight-run form of the prefix costs
+
+Assume $C_0$ is nonempty. Starting from $p_r^-(C)=b$, let
+$J_0(C)=\{r,\ldots,q\}$ be the maximal forward run satisfying
+
+```math
+p_{t+1}^-(C)=p_t^-(C)+1
+\qquad(r\le t<q).
+\tag{XRS-W31.9}
+```
+
+Forcing the next bit to zero moves exactly these coordinates one place to the
+right; a fixed coordinate encountered before a slack gap would instead make
+$C_0$ empty. Therefore
+
+```math
+\boxed{
+\operatorname{Cost}^{\mathrm{pref}}_0(C)
+=
+\sum_{t\in J_0(C)}
+2^{p_t^-(C)-b}3^{u-1-t-c}.}
+\tag{XRS-W31.10}
+```
+
+Forcing the next bit to one changes only $p_r$ in the coordinatewise maximum,
+so
+
+```math
+\boxed{
+\operatorname{Cost}^{\mathrm{pref}}_1(C)
+=
+\left(2^{p_r^+(C)-b}-1\right)3^{u-1-r-c}.}
+\tag{XRS-W31.11}
+```
+
+These costs use the carrier's two legal extremal vectors and the local tight
+run. They do not require enumeration of every completion. Iterating them
+through all remaining prefix bits would nevertheless approach the usual
+target-conditioned decoder, so an all-row argument must force a budget
+failure while a nontrivial middle fiber remains.
+
+### Compatible suffix update
+
+At a suffix refinement, Entry 30 first supplies the missing-lift termination.
+For any state-compatible child $C'\subseteq C$ at modulus $3M$, define
+
+```math
+\operatorname{Cost}^{\mathrm{suf}}_-(C,C')
+:=
+\frac{\rho^-(C')-\rho^-(C)}{M},
+\qquad
+\operatorname{Cost}^{\mathrm{suf}}_+(C,C')
+:=
+\frac{\rho^+(C)-\rho^+(C')}{M}.
+\tag{XRS-W31.12}
+```
+
+Then
+
+```math
+\boxed{
+\begin{aligned}
+\operatorname{LowSlack}_{3M}(C';x,a)
+&=
+\frac{
+\operatorname{LowSlack}_M(C;x,a)
+-\operatorname{Cost}^{\mathrm{suf}}_-(C,C')}{3},\\
+\operatorname{HighSlack}_{3M}(C';x,a)
+&=
+\frac{
+\operatorname{HighSlack}_M(C;x,a)
+-\operatorname{Cost}^{\mathrm{suf}}_+(C,C')}{3}.
+\end{aligned}}
+\tag{XRS-W31.13}
+```
+
+Again the updated budgets are integral. Multiple suffix children can share
+the required gap parity, so a worst-complexity survivor chooses among all
+state-compatible children with nonnegative updated budgets.
+
+### Width contraction and its limit
+
+Let
+
+```math
+\operatorname{Width}_M(C)
+:=
+\frac{\rho^+(C)-\rho^-(C)}{M}.
+```
+
+For a compatible prefix child,
+
+```math
+\boxed{
+\operatorname{Width}_{2M}(C_\epsilon)
+=
+\frac{
+\operatorname{Width}_M(C)
+-\operatorname{Cost}^{\mathrm{pref}}_\epsilon(C)}{2}
+\le
+\frac{\operatorname{Width}_M(C)-1}{2}.}
+\tag{XRS-W31.14}
+```
+
+For a compatible suffix child,
+
+```math
+\boxed{
+\operatorname{Width}_{3M}(C')
+=
+\frac{
+\operatorname{Width}_M(C)
+-\operatorname{Cost}^{\mathrm{suf}}_-(C,C')
+-\operatorname{Cost}^{\mathrm{suf}}_+(C,C')}{3}
+\le
+\frac{\operatorname{Width}_M(C)}{3}.}
+\tag{XRS-W31.15}
+```
+
+Thus the normalized interval contracts automatically. This alone does not
+exclude a zero: a genuine zero follows compatible digits to a singleton of
+width zero. The missing ingredient is a forced *side imbalance*—the digit-
+selected debit must exceed the corresponding low or high budget before the
+fiber reconstructs.
+
+### HQ-2H checksum
+
+At the terminal prefix parent, $M=786{,}432$, $x=47$, and
+
+```math
+(\operatorname{LowSlack}_M,\operatorname{HighSlack}_M)=(1,14),
+\qquad
+\epsilon=0,
+\qquad
+\operatorname{Cost}^{\mathrm{pref}}_0=5.
+\tag{XRS-W31.16}
+```
+
+The tight run is $t=14,15$, and (XRS-W31.10) gives $3+2=5$. Equation
+(XRS-W31.7) gives the new lower budget $(1-5)/2=-2$, exactly the observed
+crossing.
+
+At each terminal balanced parent, $M=31{,}104$, $x=31$, and the same prefix
+tight run $t=6,\ldots,11$ gives
+
+```math
+\operatorname{Cost}^{\mathrm{pref}}_0
+=3^5+2\cdot3^4+2^2\cdot3^3+2^3\cdot3^2+2^4\cdot3+2^5
+=665.
+\tag{XRS-W31.17}
+```
+
+The two lower budgets were $33$ and $161$, so (XRS-W31.7) gives $-316$ and
+$-252$, matching the two exact HQ-2H child gaps. The suffix terminal parent
+is killed before (XRS-W31.13) by Entry 30's missing ternary lift.
+
+### Symbolic disposition
+
+The coupled survivor is now an exact two-budget digit process:
+
+- the quotient-selected binary bit debits one oriented envelope budget;
+- a suffix step either encounters the absent ternary lift or selects a gap-
+  parity class and debits both budgets;
+- both budgets contract by the newly exposed radix; and
+- legal tight runs determine the prefix debit exactly.
+
+The recurrence is proper at any transition whose compatible child remains
+non-singleton. Its automatic width contraction, however, is not an exclusion
+mechanism: without a theorem forcing side imbalance, the process can remain
+compatible until target-conditioned reconstruction. The next exact question
+is therefore minimax rather than average-case: over choices of prefix or
+suffix refinement, and adversarial choices among state-compatible suffix
+children, how much nonreconstructive dimension can be guaranteed when the
+first budget fails?
+
+## Entry 32: IA 14.5 `SG-0` Independent Symbolic Audit
+
+**Status: completed 2026-09-02; exact `SG-0P` disposition; `IA-14.5/S0`
+discharged with one scope clarification; no computation used.**
+
+The formula-level
+[`IA 14.5 coupled-slack audit`](../IA14.5-slack-audit.md) independently
+derived Entries 30--31 from affine concatenation and the `XRS-R31a`
+completion lattice. It verifies the target-parametrized prefix and suffix CRT
+states, both binary lifts, the absent zero ternary lift, integer normalized
+budgets, prefix tight-run costs, suffix endpoint costs, and the radix-two and
+radix-three updates.
+
+The audit found one scope clarification. A prefix debit is a positive integer
+only when both legal bit-children are nonempty. If the carrier has one legal
+child, the selected child can inherit the relevant parent extremum and have
+zero debit; selection of the absent child terminates before a budget update.
+The strict width bound in `XRS-W31.14` has the same both-child hypothesis.
+Suffix costs are nonnegative and may vanish. Entry 31's local two-child
+hypothesis supports its derivation, and Direction 14.5 now carries that scope
+explicitly.
+
+Thus `SG-0P`, rather than `SG-0A`, fires. The user authorized the pinned
+`SG-1` computation in the same request. Before implementation, its
+preregistration fixed the previously implicit lexicographic terminal-freedom
+order and the exact seven-coordinate occupied-control envelope; neither
+clarification used outcome data.
+
+## Entry 33: SG-1 Exact Coupled-Slack Game Completed
+
+**Status: completed 2026-09-02; exact finite `SG-1M` probe outcome; raw
+all-incidence `SG-1Z`; supporting evidence only.**
+
+The authorized
+[`SG-1 preregistration`](./preregistrations/2026-09-02-XRS-sg1-01.md)
+ran on the hash-pinned complete $(27,17,10)$ legal language. The detached run
+`ia145_sg1_01` completed normally with an empty failure stream after building
+$42{,}695$ reachable hard nodes, $125{,}421$ legal-child edges, $45{,}659$
+terminal actions, and every dynamic-programming value. The factual return is
+[`2026-09-02-XRS-sg1-01.md`](./compute-returns/2026-09-02-XRS-sg1-01.md).
+
+The zero panel is mixed: $2{,}311$ of its $2{,}938$ baseline candidate
+incidences admit a controller guarantee of at least three terminal variable
+coordinates, while $627$ guarantee only one or two. The existential traversal
+has $715$ near-reconstructive incidences, including two singleton terminal
+chains; its longest zero chain has $17$ refinements and terminates at two
+variables and fiber size $3$. Quotient classes overlap substantially between
+the two forced regimes. Among $2{,}267$ zero support classes, $1{,}647$ are
+proper-only, $609$ near-only, and $11$ mixed, so support alone is also not a
+complete classifier.
+
+The preregistered seven-coordinate comparison records raw `SG-1Z`. Its
+separating coordinates are exactly the minimum forced variable count, minimum
+forced fiber size, maximum existential length, and forced loss-type count.
+Validation shows that these differences are supplied by each occupied
+control's single exact target-bearing incidence: it reaches the exhausted
+singleton boundary in $41$ refinements. After removing only those three
+explicit target-bearing incidences, zero and all three false-hard control
+panels share the first four extrema $(1,2,12,20423)$, zero's maximum length
+$17$ lies in the control range $[16,17]$, and all four share the same forced
+terminal types. Thus the raw separation is reconstructive and does not
+supply `IA-14.5/S1`'s missing zero-specific arithmetic input.
+
+The preserved mixed frontier opens the already declared `SG-2` type-
+extraction question, but no larger-row computation or strategy reconciliation
+is authorized by this entry.

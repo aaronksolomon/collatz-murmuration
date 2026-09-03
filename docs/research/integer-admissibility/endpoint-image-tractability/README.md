@@ -21,6 +21,36 @@ development history.
   mixing, anchored polynomial, rational carry torsors, cyclic carry sections,
   exact ternary genealogy, signed legal-Pascal rectification and projection,
   and the covariant rooted-ball arc kernel.
+- [FS-1 preregistration](./preregistrations/2026-08-30-EIS-fs1-01.md) — pinned
+  first-onset translation orbit, binary/Gray/centered-zigzag phase charts,
+  proper-CRT controls, alias criteria, and stop rules.
+- [FS-1 compute return](./compute-returns/2026-08-30-EIS-fs1-01.md) — exact
+  deletion-minimality totals, independent full-phase replay, hashes, and
+  finite carrier-class boundary.
+- [FS-2 registration](./preregistrations/2026-08-30-EIS-fs2-01.md) — frozen
+  ten-block target-fiber lattice, provenance boundary, classifications,
+  controls, and exact cell-preservation contract.
+- [FS-2 compute return](./compute-returns/2026-08-30-EIS-fs2-01.md) — complete
+  lattice classifications, minimal finite separators, independent replay,
+  hashes, and single-row boundary.
+- [AP-2a preregistration](./preregistrations/2026-08-31-EIS-ap2a-01.md) —
+  complete $(27,17,10)$ zero-occupancy image, standard phase-chart coordinate
+  deletions, exact gates, and witness-preservation contract.
+- [AP-2a compute return](./compute-returns/2026-08-31-EIS-ap2a-01.md) — all
+  $69$ one-bit deletions aliased, closing every proper coordinate
+  subprojection of the three declared charts on the frozen translation orbit.
+- [AP-2b preregistration](./preregistrations/2026-08-31-EIS-ap2b-01.md) —
+  canonical-anchor-preserving affine unit action, isolated-zero criterion,
+  complete singleton domain, and exact stop rules.
+- [AP-2b compute return](./compute-returns/2026-08-31-EIS-ap2b-01.md) — exact
+  shifted-gcd spectrum and $236{,}943$ anchored affine isolated-zero controls
+  on the complete $(27,17,10)$ endpoint image.
+- [AP-2c preregistration](./preregistrations/2026-08-31-EIS-ap2c-01.md) —
+  one-cell-family deletions from the exact anchored Hasse-difference field,
+  component shifts, and isolated-zero witness contract.
+- [AP-2c compute return](./compute-returns/2026-08-31-EIS-ap2c-01.md) — all
+  $72$ deletions aliased, including deletion of one terminal Hasse edge from
+  the otherwise complete $1{,}730{,}520$-edge reconstruction field.
 - [Local directions](./endpoint-image-directions.md) — stable pointer to the
   frozen final EIS covariant-boundary strategy epoch.
 - [Cyclic atlas preregistration](./preregistrations/2026-08-21-EIS-atlas-01.md)

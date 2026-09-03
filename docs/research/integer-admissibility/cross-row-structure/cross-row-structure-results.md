@@ -1,6 +1,6 @@
 # Cross-Row Structure Results
 
-Date: 2026-08-27
+Date: 2026-08-27; maintained through 2026-09-02
 
 Status: active standalone arithmetic, legal-core transport, coupled Farey
 defect, target-cut, and target-phase results layer; no positive-cycle
@@ -4432,6 +4432,235 @@ Indeed (XRS-R32.5) permits at most one zero in the fiber. Any proper neutral
 legal descent must therefore change the boundary carrier and independently
 preserve positivity, legality, neutrality, and decoding.
 
+## XRS-R33. Target-Covariant Boundary-Lift Law
+
+**Status: Proved on every positive coprime legal row for every target residue
+and every nonempty boundary-completion carrier.**
+
+Fix $a\in[0,D)$, a length-$b$ prefix $P$ with $r=|P|_1$, and a suffix $V$
+of length $N$ containing exactly the final $c$ one-bits. Define
+
+```math
+\operatorname{PrefState}_b(P;a)
+:=\left[3^{-u}a-3^{-r}\rho(P)\right]_{2^b},
+\qquad
+\operatorname{SufState}_c(V;a)
+:=\left[-2^{-n}a+2^{-N}\rho(V)\right]_{3^c}.
+\tag{XRS-R33.1}
+```
+
+If $\rho(W)=a+xD$ for a word with boundary data $(P,V)$, then
+
+```math
+\boxed{
+x\equiv\operatorname{PrefState}_b(P;a)\pmod{2^b},
+\qquad
+x\equiv\operatorname{SufState}_c(V;a)\pmod{3^c}.}
+\tag{XRS-R33.2}
+```
+
+For $\epsilon\in\{0,1\}$, let
+
+```math
+\operatorname{PrefLift}_{b+1}(P;a)
+:=\left[3^{-u}a-3^{-r}\rho(P)\right]_{2^{b+1}}.
+```
+
+Then
+
+```math
+\boxed{
+\operatorname{PrefState}_{b+1}(P\epsilon;a)
+\equiv
+\operatorname{PrefLift}_{b+1}(P;a)+\epsilon2^b
+\pmod{2^{b+1}}.}
+\tag{XRS-R33.3}
+```
+
+Thus the two next bits realize both binary lifts.
+
+Every suffix child containing exactly the final $c+1$ one-bits has the form
+$V'=1\,0^gV$, $g\ge0$. With
+
+```math
+\operatorname{SufLift}_{c+1}(V;a)
+:=\left[-2^{-n}a+2^{-N}\rho(V)\right]_{3^{c+1}},
+```
+
+one has
+
+```math
+\boxed{
+\operatorname{SufState}_{c+1}(V';a)
+\equiv
+\operatorname{SufLift}_{c+1}(V;a)
++3^c2^{-(N+g+1)}
+\pmod{3^{c+1}}.}
+\tag{XRS-R33.4}
+```
+
+Consequently the zero ternary lift
+
+```math
+\boxed{\operatorname{SufLift}_{c+1}(V;a)}
+\tag{XRS-R33.5}
+```
+
+is absent for every legal next-one gap; the two possible nonzero lift digits
+are determined by the parity of $N+g+1$.
+
+**Proof.** Affine concatenation gives
+
+```math
+\rho(PR)=3^{u-r}\rho(P)+2^b\rho(R),
+\qquad
+\rho(UV)=3^c\rho(U)+2^{n-N}\rho(V).
+```
+
+Reduction of $a+x(2^n-3^u)=\rho(W)$ modulo $2^b$ and $3^c$ proves
+(XRS-R33.2). Since
+$\rho(P\epsilon)=3^\epsilon\rho(P)+\epsilon2^b$, substitution into
+(XRS-R33.1) gives an additional term
+$-\epsilon3^{-(r+\epsilon)}2^b$, congruent to $\epsilon2^b$ modulo
+$2^{b+1}$, proving (XRS-R33.3). Finally,
+$\rho(1\,0^gV)=3^c+2^{g+1}\rho(V)$; substitution proves
+(XRS-R33.4). The coefficient $2^{-(N+g+1)}$ is $1$ or $2$ modulo $3$
+and never zero, proving (XRS-R33.5). $\square$
+
+**Discussion.** Changing $a$ translates parent and child states by the same
+carrier-independent residues, so the relative lift digits are target
+covariant. This does not make envelope survival target independent: the
+candidate set and $a+xD$ remain target dependent.
+
+## XRS-R34. Normalized Coupled-Slack Recurrence
+
+**Status: Proved on every positive coprime legal row for every hard
+boundary-completion carrier and compatible legal child.**
+
+Let $C$ be a nonempty carrier at modulus $M=2^b3^c$. Fix
+$a\in[0,D)$ and $x\in\mathbb Z_{\ge0}$ with
+$x\equiv s_M(C,a)\pmod M$, and put $T=a+xD$. Define
+
+```math
+L_M(C;x,a):=\frac{T-\rho^-(C)}M,
+\qquad
+H_M(C;x,a):=\frac{\rho^+(C)-T}M.
+\tag{XRS-R34.1}
+```
+
+Then $L_M,H_M\in\mathbb Z$, and
+
+```math
+\boxed{
+T\in[\rho^-(C),\rho^+(C)]
+\iff
+L_M(C;x,a)\ge0\ \text{ and }\ H_M(C;x,a)\ge0.}
+\tag{XRS-R34.2}
+```
+
+Suppose both next-bit children
+
+```math
+C_1:=\{p\in C:p_r=b\},
+\qquad
+C_0:=\{p\in C:p_r\ge b+1\}
+\tag{XRS-R34.3}
+```
+
+are nonempty. Put
+
+```math
+d_0:=\frac{\rho^-(C_0)-\rho^-(C)}M,
+\qquad
+d_1:=\frac{\rho^+(C)-\rho^+(C_1)}M.
+\tag{XRS-R34.4}
+```
+
+Then $d_0,d_1\in\mathbb Z_{>0}$. If $J_0(C)=\{r,\ldots,q\}$ is the
+maximal forward run in $p^-(C)$ satisfying
+$p_{t+1}^-(C)=p_t^-(C)+1$, then
+
+```math
+\boxed{
+d_0
+=\sum_{t\in J_0(C)}2^{p_t^-(C)-b}3^{u-1-t-c},
+\qquad
+d_1
+=\left(2^{p_r^+(C)-b}-1\right)3^{u-1-r-c}.}
+\tag{XRS-R34.5}
+```
+
+For the state-compatible bit $\epsilon$ from `XRS-R33`,
+
+```math
+\boxed{
+\begin{aligned}
+(L_{2M},H_{2M})(C_0;x,a)
+&=\left(\frac{L_M-d_0}{2},\frac{H_M}{2}\right),\\
+(L_{2M},H_{2M})(C_1;x,a)
+&=\left(\frac{L_M}{2},\frac{H_M-d_1}{2}\right).
+\end{aligned}}
+\tag{XRS-R34.6}
+```
+
+If only one bit-child is nonempty, the same formula holds for the compatible
+child with the corresponding endpoint debits defined by direct extremal
+differences; those debits can be zero. Selection of the absent child is a
+terminal legal-language loss, not a budget update.
+
+For any state-compatible suffix child $C'\subseteq C$ at modulus $3M$, put
+
+```math
+e_-:=\frac{\rho^-(C')-\rho^-(C)}M,
+\qquad
+e_+:=\frac{\rho^+(C)-\rho^+(C')}M.
+\tag{XRS-R34.7}
+```
+
+Then $e_-,e_+\in\mathbb Z_{\ge0}$ and
+
+```math
+\boxed{
+(L_{3M},H_{3M})(C';x,a)
+=\left(\frac{L_M-e_-}{3},\frac{H_M-e_+}{3}\right).}
+\tag{XRS-R34.8}
+```
+
+Under the two-child prefix hypothesis,
+
+```math
+\boxed{
+\operatorname{Width}_{2M}(C_\epsilon)
+=\frac{\operatorname{Width}_M(C)-d_\epsilon}{2}
+\le\frac{\operatorname{Width}_M(C)-1}{2}.}
+\tag{XRS-R34.9}
+```
+
+For a suffix child,
+
+```math
+\boxed{
+\operatorname{Width}_{3M}(C')
+=\frac{\operatorname{Width}_M(C)-e_--e_+}{3}
+\le\frac{\operatorname{Width}_M(C)}3.}
+\tag{XRS-R34.10}
+```
+
+**Proof.** Every numerator in $C$ is congruent to $T$ modulo $M$ by
+(XRS-R33.2), including its two lattice extrema; this proves integrality and
+(XRS-R34.2). Under the two-child hypothesis, the coordinatewise minimum lies
+in $C_1$ and the maximum lies in $C_0$. Raising the lower bound on $p_r$
+propagates through exactly the tight run $J_0(C)$, while imposing $p_r=b$ on
+the maximum changes only $p_r$. The endpoint numerator
+$\sum_t2^{p_t}3^{u-1-t}$ then gives (XRS-R34.5). Direct subtraction in
+(XRS-R34.1) proves (XRS-R34.6) and (XRS-R34.8); refined state compatibility
+proves divisibility by the new radix. Summing the paired budgets proves
+(XRS-R34.9)--(XRS-R34.10). $\square$
+
+**Discussion.** Width contraction alone is not an exclusion: a compatible
+target can follow the recurrence to a singleton. A proper application must
+force an oriented budget negative before reconstruction.
+
 ## Consequences And Exact Open Boundary
 
 The verified cross-row spine is
@@ -4518,5 +4747,7 @@ This file does **not** prove:
 | XRS-R30 | [2026-08-27 IA-14.2 boundary-jet audit](../IA14.2-boundary-jet-audit.md); affine prefix/suffix evaluation, `RWZ-R29` mechanical state envelope, `XRS-R28` complete-cover cube, and independently reproduced exact integer certificate |
 | XRS-R31 | [2026-08-27 IA-14.2 completion-lattice audit](../IA14.2-completion-lattice-audit.md); `XRS-R22` canonical one-position legality, `XRS-R27` unit-cell mechanism, and coordinatewise lattice operations |
 | XRS-R32 | [2026-08-27 IA-14.2 completion-lattice audit](../IA14.2-completion-lattice-audit.md); `XRS-R20d`/`XRS-R23` fixed-composition endpoint injection, `XRS-R30` state saturation, and `XRS-R31` completion fibers |
+| XRS-R33 | [2026-09-02 IA-14.5 coupled-slack audit](../IA14.5-slack-audit.md); affine concatenation and `XRS-R30` target states |
+| XRS-R34 | [2026-09-02 IA-14.5 coupled-slack audit](../IA14.5-slack-audit.md); `XRS-R31a` lattice extrema and `XRS-R33` lift compatibility |
 
-No external literature is newly imported by XRS-R1--XRS-R32.
+No external literature is newly imported by XRS-R1--XRS-R34.

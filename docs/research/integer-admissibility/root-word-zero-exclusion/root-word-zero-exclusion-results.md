@@ -1,8 +1,8 @@
 # Root-Word Zero-Exclusion Results
 
-Date opened: 2026-08-19; updated 2026-08-26
+Date opened: 2026-08-19; updated 2026-08-30
 
-Status: active source-results file; `RWZ-R1`--`RWZ-R33` verified at their
+Status: active source-results file; `RWZ-R1`--`RWZ-R34` verified at their
 displayed scopes. On the displayed row, every supplied nonempty proper
 full-$D$ neutral upper-filter deletion between decoded positive zero ideals
 has at least $23$ irredundant generators. High-rank containment, the endpoint
@@ -6379,7 +6379,184 @@ c_2+c_7+c_9=L_0,
 2c_2+7c_7+9c_9=n,
 ```
 
-and the minimum occupancies give (RWZ-R33.4). $\square$
+ and the minimum occupancies give (RWZ-R33.4). $\square$
+
+## RWZ-R34. Exact Pre-Onset Rank, Multiplier, And Binary-Seam Window
+
+**Status: Proved for every nonempty full-$D$ neutral upper filter in a
+coprime legal ideal on the four displayed rows below. No cycle-facing,
+decoded-child, state-size, or endpoint-enumeration hypothesis is used.**
+
+Let $J\subsetneq I$ be legal ideals, put $F:=I\setminus J$, and assume
+
+```math
+S_+(F)=mD,
+\qquad m\in\mathbb Z_{>0}.
+\tag{RWZ-R34.1}
+```
+
+Let $k$ be the number of irredundant minimal generators of $F$, and retain
+$\operatorname{edge}_2(F)$ and $\operatorname{edge}_3(F)$ from `RWZ-R6`.
+On the four rows
+
+```math
+(n,u,z)\in
+\{(24,13,11),(25,13,12),(25,14,11),(26,15,11)\},
+\tag{RWZ-R34.2}
+```
+
+the exact rank and multiplier possibilities are
+
+```math
+\boxed{
+\begin{array}{c|c|c|c}
+(n,u,z)&\max k&\text{rank range}&\text{possible }m\\ \hline
+(24,13,11)&10&4\le k\le7&1\\
+&&8\le k\le10&1,2\\ \hline
+(25,13,12)&11&4\le k\le7&1\\
+&&8\le k\le11&1,2\\ \hline
+(25,14,11)&10&4\le k\le6&1\\
+&&7\le k\le10&1,2\\ \hline
+(26,15,11)&10&4\le k\le6&1\\
+&&7\le k\le9&1,2\\
+&&k=10&1,2,3
+\end{array}}
+\tag{RWZ-R34.3}
+```
+
+In particular, every such filter has at least four generators and $m\le3$.
+Its edge signature is forced by
+
+```math
+\boxed{
+\begin{array}{c|c}
+m&(\operatorname{edge}_2(F),\operatorname{edge}_3(F))\\ \hline
+1&(2,0)\\
+2&(3,0)\\
+3&(2,0)\text{ or }(2,1).
+\end{array}}
+\tag{RWZ-R34.4}
+```
+
+Thus every possible pre-$27$ coherent wrap reaches the bottom one or two
+ternary rows; it is not a shallow local filter.
+
+For the exact binary-seam refinement, put
+
+```math
+A_2(a,b):=u+a-b-3,
+\qquad
+\mathcal B_3^{(2)}:=\{(a,b):A_2(a,b)<3\}.
+\tag{RWZ-R34.5}
+```
+
+Every row in (RWZ-R34.2) satisfies $2/5<z/n<1/2$, and hence
+
+```math
+\mathcal B_3^{(2)}=\{c_0,c_1,c_2,d_2\},
+\tag{RWZ-R34.6}
+```
+
+where
+
+```math
+c_0=(1,u-2),\quad
+c_1=(1,u-3),\quad
+c_2=(1,u-4),\quad
+d_2=(2,u-3),
+\tag{RWZ-R34.7}
+```
+
+with $c_0\prec c_1\prec c_2$, $d_2\prec c_1$, and $c_0,d_2$
+incomparable. Write $I_3:=I\cap\mathcal B_3^{(2)}$ and
+$J_3:=J\cap\mathcal B_3^{(2)}$. Then the multiplier fixes the seam
+transition to the following complete list:
+
+```math
+\boxed{
+\begin{array}{c|c}
+m&J_3\longrightarrow I_3\\ \hline
+1&\varnothing\longrightarrow\{c_0,d_2\}\\
+2&\{c_0\}\longrightarrow\{c_0,d_2,c_1\}\\
+ &\{c_0,d_2\}\longrightarrow\{c_0,d_2,c_1,c_2\}\\
+3&\varnothing\longrightarrow\{c_0,d_2,c_1,c_2\}\\
+ &\{d_2\}\longrightarrow\{c_0,d_2,c_1\}.
+\end{array}}
+\tag{RWZ-R34.8}
+```
+
+**Proof.** The generator coordinates have strictly increasing $a_i$ and
+strictly decreasing $b_i$, with $1\le a_i<z$ and $1\le b_i<u$. Therefore
+
+```math
+k\le K_{u,z}:=\min(u-1,z-1).
+\tag{RWZ-R34.9}
+```
+
+By `RWZ-R7.1`,
+
+```math
+m<\frac{k\,2^{n-2}}{D}.
+\tag{RWZ-R34.10}
+```
+
+Since $m\ge1$, (RWZ-R34.10) gives $k>4D/2^n$. Exact integer evaluation on
+(RWZ-R34.2) places $4D/2^n$ strictly between $3$ and $4$, proving $k\ge4$.
+For each $4\le k\le K_{u,z}$, the largest allowed integer is
+
+```math
+M_{n,u}(k)
+:=
+\left\lceil\frac{k2^{n-2}}D\right\rceil-1.
+\tag{RWZ-R34.11}
+```
+
+Evaluation of (RWZ-R34.11) gives exactly (RWZ-R34.3). By definition,
+$\operatorname{edge}_2(F)=2+\nu_2(m)$, while `RWZ-R6.4` gives
+$3^{\operatorname{edge}_3(F)}\mid m$; (RWZ-R34.4) follows.
+
+At fixed $A_2=A$, the triangle contains exactly
+$\lfloor(A+3)z/n\rfloor$ cells. The strip $2/5<z/n<1/2$ therefore has one,
+one, and two cells on binary layers $A=0,1,2$, giving
+(RWZ-R34.6)--(RWZ-R34.7). The induced poset has exactly the six ideals
+
+```math
+\varnothing,
+\{c_0\},
+\{d_2\},
+\{c_0,d_2\},
+\{c_0,d_2,c_1\},
+\{c_0,d_2,c_1,c_2\}.
+\tag{RWZ-R34.12}
+```
+
+Modulo $8$, the four cell weights are respectively
+
+```math
+(1,6,4,4)\quad(u\text{ odd}),
+\qquad
+(3,2,4,4)\quad(u\text{ even}),
+\tag{RWZ-R34.13}
+```
+
+while $D\equiv5\pmod8$ for odd $u$ and $D\equiv7\pmod8$ for even $u$.
+All other cells have $A_2\ge3$ and vanish modulo $8$. Checking the nested
+pairs in (RWZ-R34.12) against
+$S_+(I_3\setminus J_3)\equiv mD\pmod8$ gives the same five transitions in
+both parities, namely (RWZ-R34.8). $\square$
+
+**Discussion.** This theorem does not decide whether any listed transition
+extends to a full legal pair. It proves that a first comparable collision
+before length $27$, if one exists, is already a high-rank, low-multiplier,
+edge-spanning obstruction with a pinned low-binary seam. Its absolute common
+endpoint remains unconstrained.
+
+**Compute Support.** The exact `ED-1` audit exhausts all $787{,}474$
+canonical ideals on the four rows (RWZ-R34.2) and finds every full-$D$
+endpoint distinct. Thus none of the necessary types (RWZ-R34.3)--
+(RWZ-R34.8) is globally realized on those rows. The independently replayed
+certificate and hashes are recorded in
+[`2026-08-30-RWZ-ed1-01.md`](./compute-returns/2026-08-30-RWZ-ed1-01.md).
 
 ## Open Boundary
 
@@ -6436,6 +6613,15 @@ displayed row. `RWZ-R32`--`RWZ-R33` now identify the exact rooted mechanical
 factor fibers and their displayed-row $2$--$7$--$9$ path spectrum. The
 resulting pathwise cover controls arbitrarily many separated edit bands, but
 no theorem forces every cycle-facing legal bridge to violate that cover.
+
+`RWZ-R34` separately gives the exact generic pre-$27$ comparability window:
+any neutral upper filter on the four transition rows has rank at least four,
+multiplier at most three, one of the edge signatures in (RWZ-R34.4), and one
+of the five four-cell seam transitions in (RWZ-R34.8). The exact `ED-1`
+certificate now excludes realization of every such type on those four rows,
+fixing the first comparability length at $27$ via `EIS-R36`. This finite
+exclusion does not extend the local seam classification asymptotically or
+identify the canonical zero target.
 
 No IA or EIS direction is selected here. Strategy reconciliation is deferred
 to the separately requested post-integration pass.

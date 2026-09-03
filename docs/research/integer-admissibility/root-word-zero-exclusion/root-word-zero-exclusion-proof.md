@@ -2593,6 +2593,47 @@ The governing statements and common hypotheses are in
    but at most one vertex of each path gives occupancy
    $c_2+6c_7+8c_9=u-25$, proving `RWZ-R33.3`--`RWZ-R33.4`.
 
+## Proof Of RWZ-R34
+
+1. The irredundant generators have strictly increasing $a$-coordinates and
+   strictly decreasing $b$-coordinates in
+   $1\le a<z$, $1\le b<u$. Hence
+   $k\le\min(z-1,u-1)$.
+2. `RWZ-R7.1` gives
+
+   ```math
+   m<\frac{k2^{n-2}}D.
+   ```
+
+   Since $m\ge1$, every survivor has $k>4D/2^n$. On each of the four rows
+   in `RWZ-R34.2`, exact cross-multiplication places this last ratio strictly
+   between $3$ and $4$, so $k\ge4$.
+3. For each remaining integer $k$, strictness makes the largest possible
+   multiplier
+
+   ```math
+   \left\lceil\frac{k2^{n-2}}D\right\rceil-1.
+   ```
+
+   Evaluating this integer expression through
+   $k=10,11,10,10$, respectively, gives the complete table
+   `RWZ-R34.3` and in particular $m\le3$.
+4. The definition
+   $\operatorname{edge}_2(F)=2+\nu_2(m)$ and divisor
+   $3^{\operatorname{edge}_3(F)}\mid m$ from `RWZ-R6.4` give exactly the
+   signatures in `RWZ-R34.4`.
+5. At binary valuation $A$, substitution
+   $b=u+a-A-3$ into the strict Frobenius triangle gives
+   $1\le a\le\lfloor(A+3)z/n\rfloor$. Since
+   $2/5<z/n<1/2$, the layer counts at $A=0,1,2$ are $1,1,2$, producing the
+   four cells and order relations in `RWZ-R34.6`--`RWZ-R34.7`.
+6. Restriction of a legal ideal to the induced four-cell poset is an ideal.
+   Direct downward closure gives exactly the six states in `RWZ-R34.12`.
+   Reducing their nested differences modulo $8$, with the weights and
+   determinant residues in `RWZ-R34.13`, leaves precisely the five
+   transitions in `RWZ-R34.8`. The lists agree for odd and even $u$, which
+   covers all four rows.
+
 ## Remaining Proof Debt
 
 No upper bound is proved for the conditioned collection of past blocks at low
@@ -2626,6 +2667,11 @@ mechanical word. The absolute-phase path classification now gives the exact
 factor fibers for arbitrarily many edit bands and the displayed-row
 $2$--$7$--$9$ path spectrum. No theorem yet forces every cycle-facing legal
 bridge to fail the required path cover.
+The generic pre-onset theorem `RWZ-R34` reduces every comparable collision
+on the four unaudited rows to a high-rank, low-multiplier, edge-spanning
+filter and five low-binary seam transitions. It does not determine whether
+those local transitions extend to a global legal parent-child pair or which
+absolute endpoint fiber contains such a pair.
 Closure still requires incompatibility with the terminal cap equation, a
 contradictory right-hand no-wrap cut, an empty odd carry corridor, or a lower
 gain sum reaching $\Lambda_{n,u}-1$.

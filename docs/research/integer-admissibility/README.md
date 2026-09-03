@@ -19,8 +19,12 @@ excluded legal channel.
   and row-scale transition hypothesis. It is explicitly non-theorem and does
   not replace the active direction.
 - [Compute directions](./compute-directions/) — program-level companion index;
-  [IA14.2-CDIR-06](./compute-directions/IA14.2-CDIR-06.md) is the active
-  absolute-phase rejection-frontier program; it authorizes no computation.
+  [IA14.5-CDIR-13](./compute-directions/IA14.5-CDIR-13.md) is the active
+  coupled-slack survivor game. It retains normalized low/high envelope budgets,
+  exact digit-selected costs, an optimal forced-loss policy, and the
+  existential worst survivor on the boundary grid. The authorized `SG-1`
+  phase completed with the mixed `SG-1M` disposition; conditional `SG-2`
+  extraction and neutral recurrence remain theory-gated.
 - [Endpoint Image Tractability](./endpoint-image-tractability/) —
   recent chronological workspace and EIS theorem layer; its
   local program now isolates covariant boundary residuals and positive legal
@@ -64,8 +68,9 @@ excluded legal channel.
   and target-phase firewalls. Its anchor convolution isolates the remaining
   full-$D$ target correlation, while scalar recutting, exact-state
   compression, and phase-blind factor summaries are now closed under
-  Direction 14.2. `RWZ-R32`--`RWZ-R33` and `XRS-R26` provide the current
-  exact phase-cover survivor, whose numerical projections are not active work.
+  Direction 14.2. It owns the active coupled-slack symbolic and finite game
+  under Direction 14.5; `RWZ-R32`--`RWZ-R33` and `XRS-R26` remain exact phase-cover
+  inputs rather than zero-exclusion theorems.
 - [Actual-orbit packing](./actual-orbit-packing/) — audited first theory return
   and cokernel-corrected follow-up from frozen Packet 12, containing the
   local-minimum floor, mod-$3$/valuation packing bounds, nested first-hit
@@ -80,14 +85,16 @@ excluded legal channel.
 - [Sparse zero-avoidance](./sparse-zero-avoidance/) — locally dormant completed
   program recording the failed developed Fourier, connector, window,
   one-level parent, and valuation-reset routes.
-- [State Packet 14 draft](./state-packets/ia-state-packet-14.md) — live
-  rebuilt major packet body under construction; not current, frozen, or
-  approved for handoff. It now follows copy-first order from Packet 13.4, then
-  the post-13.4 delta, then later proved layers through `RWZ-R33`, `SZA-R23`,
-  and `XRS-R32`, before any reduction pass. Its
+- [State Packet 14](./state-packets/ia-state-packet-14.md) — current canonical
+  direction-agnostic state capture, promoted from the reviewed
+  [modular construction surface](./state-packets/ia-sp14-modular-work.md) on
+  2026-08-29; not sent or frozen. Its
   [scope map](./state-packets/ia-state-packet-14-scope-map.md) and
   [construction provenance](./state-packets/ia-state-provenance-14.md) record
-  the build boundary and source identities. The earlier compact first draft is
+  the build boundary, audits, source identities, promotion, and validation.
+  The superseded
+  [additive build](./state-packets/archive/ia-sp14-additive-build.md) remains
+  byte-identical construction provenance; the earlier compact first draft is
   frozen as
   [SP14 draft 01](./state-packets/ia-state-packet-14-draft-01.md).
 - [State Packet 13.4](./state-packets/ia-state-packet-13.4.md) — live WIP

@@ -1,6 +1,6 @@
 # Endpoint Coverage And Synchronization Results
 
-Date: 2026-08-24
+Date: 2026-08-31
 
 Status: active standalone theorem layer for the positive coprime legal
 endpoint image; no positive-cycle exclusion claimed
@@ -4086,6 +4086,659 @@ $3^vx-2^\ell y=mD$ with $m\in\mathbb Z\setminus\{0\}$. The theorem does
 not assert that zero has a nonzero residual or that arc conditioning excludes
 it.
 
+## EIS-R35. Coherent-Wrap Criterion And Translation-Blind Descent Firewall
+
+### EIS-R35a. Comparable Endpoint-Difference Avoidance
+
+**Status: Proved in the common result context.**
+
+For $J\subsetneq I$ in $\mathcal J_{u,z}$, put $F:=I\setminus J$. Then $F$
+is a nonempty upper filter of $I$, and
+
+```math
+\boxed{
+E_D(I)=E_D(J)
+\iff
+D\mid S_+(F)
+\iff
+S_+(F)=mD
+\text{ for a unique }m\in\mathbb Z_{>0}.}
+\tag{EIS-R35a.1}
+```
+
+Consequently every full-$D$ endpoint fiber is an antichain exactly when
+
+```math
+\boxed{
+\forall J,I\in\mathcal J_{u,z},\quad
+J\subsetneq I
+\Longrightarrow
+D\nmid S_+(I\setminus J).}
+\tag{EIS-R35a.2}
+```
+
+If the child is required to be nonempty, the same equivalence restricts
+(EIS-R35a.2) to nonempty proper upper filters $F\subsetneq I$ whose
+complements remain legal ideals.
+
+**Proof.** Ideality makes $I\setminus J$ an upper filter of $I$. By
+`EIS-R6.4`, endpoint equality is equivalent to
+$S_+(I)\equiv S_+(J)\pmod D$, hence to $D\mid S_+(F)$. Every cell mass is a
+positive integer by `EIS-R6.1`, so $S_+(F)>0$ and the quotient $m$ is a
+positive integer. It is unique. Quantifying over all comparable distinct
+pairs proves (EIS-R35a.2), and the complement correspondence gives the final
+restriction. $\square$
+
+**Discussion.** In the `EIS-R2` component assignment, comparability means
+that every connected skew component lies on the same side; it does not mean
+that the skew difference is connected. Thus the relevant distinction is a
+coherent positive component sum, not a one-component circuit.
+
+### EIS-R35b. Translation-Blind Neutral-Descent Nonidentifiability
+
+**Status: Proved for every finite poset, every integer $M>1$, and every map
+into $\mathbb Z/M\mathbb Z$; this subresult overrides the common positive-row
+context.**
+
+Let $P$ be a finite poset, let
+$f:\mathcal J(P)\to\mathbb Z/M\mathbb Z$, and define
+
+```math
+\operatorname{NDesc}_f(r)
+:=
+\mathbf1_{\{\exists\,\varnothing\ne J\subsetneq I: f(J)=f(I)=r\}}
+\in\{0,1\}.
+\tag{EIS-R35b.1}
+```
+
+For $c\in\mathbb Z/M\mathbb Z$, put $f_c(I):=f(I)+c$. Then
+
+```math
+\boxed{
+\operatorname{NDesc}_{f_c}(r)
+=
+\operatorname{NDesc}_f(r-c).}
+\tag{EIS-R35b.2}
+```
+
+Let $\mathcal T$ be any carrier on such endpoint maps satisfying
+
+```math
+\mathcal T(f_c)=\mathcal T(f)
+\qquad
+(c\in\mathbb Z/M\mathbb Z).
+\tag{EIS-R35b.3}
+```
+
+If
+
+```math
+\exists r,s\in\mathbb Z/M\mathbb Z:
+\operatorname{NDesc}_f(r)\ne\operatorname{NDesc}_f(s),
+\tag{EIS-R35b.4}
+```
+
+then no function $\Phi$ of $\mathcal T$ determines zero-target neutral
+descent on every translate:
+
+```math
+\boxed{
+\nexists\Phi:\quad
+\operatorname{NDesc}_{f_c}(0)
+=
+\Phi\!\left(\mathcal T(f_c)\right)
+\quad
+\text{for every }c\in\mathbb Z/M\mathbb Z.}
+\tag{EIS-R35b.5}
+```
+
+**Proof.** The equalities $f_c(I)=f_c(J)=r$ are equivalent to
+$f(I)=f(J)=r-c$, proving (EIS-R35b.2). Choose $r,s$ as in
+(EIS-R35b.4). Translation by $-r$ and by $-s$ gives
+
+```math
+\operatorname{NDesc}_{f_{-r}}(0)
+=\operatorname{NDesc}_f(r)
+\ne
+\operatorname{NDesc}_f(s)
+=\operatorname{NDesc}_{f_{-s}}(0),
+```
+
+whereas (EIS-R35b.3) gives
+$\mathcal T(f_{-r})=\mathcal T(f)=\mathcal T(f_{-s})$. A function of the
+carrier cannot take two values on the same input, proving (EIS-R35b.5).
+$\square$
+
+**Discussion.** The theorem applies to the full endpoint-difference
+enumerator, all collision moments, unanchored fiber sizes, signed
+skew-component circuits, and any containment-decorated composition of these,
+as long as the construction remains invariant under $f\mapsto f+c$. It does
+not apply after an absolute target anchor has been restored. It is a
+nonidentifiability theorem for a specified analytic method class, not a
+runtime lower bound, undecidability statement, or proof that an anchored
+carrier must be large.
+
+**Compute Support.** `CTF-E15`--`CTF-E22` certify on $(n,u,z)=(27,17,10)$
+nonzero endpoint fibers containing nonempty proper comparable pairs. On this
+row $N_{u,z}=312{,}455<D=5{,}077{,}565$, so the same full-$D$ endpoint map
+also has empty, hence descent-free, fibers. Thus (EIS-R35b.4) is nonvacuous
+on a canonical legal IA endpoint map. The certified finite domain and
+artifacts are recorded in
+[`cap-tower-first-return-emp-results.md`](../cap-tower-first-return/cap-tower-first-return-emp-results.md)
+and its linked operational summaries.
+
+### EIS-R35c. Gauge Completeness Of Labeled Cover Differences
+
+**Status: Proved for every connected finite graph and every map into an
+abelian group; the endpoint specialization is proved in the common result
+context.**
+
+Let $G=(A,\mathcal E)$ be a nonempty connected finite graph, choose an
+orientation of each edge, and let $f:A\to H$ for an abelian group $H$. Put
+
+```math
+\operatorname{EdgeDiff}_G(f)
+:=
+\bigl(f(v)-f(u)\bigr)_{(u,v)\in\mathcal E}.
+\tag{EIS-R35c.1}
+```
+
+For $f,g:A\to H$,
+
+```math
+\boxed{
+\operatorname{EdgeDiff}_G(f)=\operatorname{EdgeDiff}_G(g)
+\iff
+\exists!c\in H:\ g(a)=f(a)+c
+\quad(a\in A).}
+\tag{EIS-R35c.2}
+```
+
+Consequently, for any base vertex $a_0$, the data
+
+```math
+\boxed{
+\left(f(a_0),\operatorname{EdgeDiff}_G(f)\right)
+\text{ determine }f\text{ uniquely}.}
+\tag{EIS-R35c.3}
+```
+
+The undirected Hasse graph of $\mathcal J_{u,z}$ is connected. Since
+$E_D(\varnothing)=1$, the full labeled cover-difference field has the exact
+anchored reconstruction
+
+```math
+\boxed{
+E_D(I)
+=
+1+
+\sum_{e\in\pi_{\varnothing,I}}
+\operatorname{EdgeDiff}_{\operatorname{Hasse}(\mathcal J_{u,z})}(E_D)_e
+\quad\text{in }\mathbb Z/D\mathbb Z,}
+\tag{EIS-R35c.4}
+```
+
+where every edge of a path $\pi_{\varnothing,I}$ is read with its traversal
+sign. The value is independent of the chosen path.
+
+**Proof.** If $g=f+c$, all edge differences agree. Conversely put
+$h:=g-f$. Equality of the edge fields gives $h(v)=h(u)$ on every edge.
+Connectedness makes $h$ constant on $A$, and its value at any vertex is the
+unique $c$, proving (EIS-R35c.2). Summing oriented edge differences along a
+path from $a_0$ proves (EIS-R35c.3).
+
+For any nonempty ideal, repeated deletion of a maximal element gives a Hasse
+path to the empty ideal, so the ideal-lattice Hasse graph is connected.
+Equation (EIS-C.5) gives $E_D(\varnothing)=1$; applying (EIS-R35c.3) proves
+(EIS-R35c.4), including path independence. $\square$
+
+**Discussion.** Results `EIS-R35b`--`EIS-R35c` make the boundary sharp. The
+complete unanchored labeled difference field loses exactly one global
+additive phase; the canonical empty-ideal anchor restores it. But the
+restored field then reproduces the entire endpoint map on the labeled legal
+domain. This proves neither that a smaller anchored carrier is impossible nor
+that endpoint reconstruction is computationally hard. It identifies the
+remaining question exactly: whether a target-sensitive carrier strictly
+weaker than the full anchored endpoint map can exclude the zero fiber or its
+coherent wraps.
+
+### EIS-R35d. Exact Translation-Period Firewall
+
+**Status: Proved for every finite abelian target group and every finite-poset
+endpoint map; the full-$D$ specialization is proved in the common result
+context.**
+
+Let $G$ be a finite abelian group, let $P$ be a finite poset, let
+$f:\mathcal J(P)\to G$, and define
+
+```math
+d_f(r)
+:=
+\mathbf1_{\{\exists\,\varnothing\ne J\subsetneq I:f(J)=f(I)=r\}},
+\qquad
+\Delta_f:=\{r\in G:d_f(r)=1\}.
+\tag{EIS-R35d.1}
+```
+
+The translation-period set
+
+```math
+\boxed{
+\operatorname{Per}(d_f)
+:=
+\{h\in G:d_f(r+h)=d_f(r)\text{ for every }r\in G\}}
+\tag{EIS-R35d.2}
+```
+
+is a subgroup of $G$. Let $H\le G$, and suppose a carrier $\mathcal T$ on
+the translation orbit $f_c:=f+c$ satisfies
+
+```math
+\mathcal T(f_{c+h})=\mathcal T(f_c)
+\qquad(c\in G,\ h\in H).
+\tag{EIS-R35d.3}
+```
+
+If zero-target neutral descent is determined by that carrier on every
+translate, then
+
+```math
+\boxed{
+\left[
+\exists\Phi:\ d_{f_c}(0)=\Phi(\mathcal T(f_c))
+\text{ for every }c\in G
+\right]
+\Longrightarrow
+H\le\operatorname{Per}(d_f).}
+\tag{EIS-R35d.4}
+```
+
+Conversely, $c+\operatorname{Per}(d_f)$ determines $d_{f_c}(0)$. Hence
+$G/\operatorname{Per}(d_f)$ is the coarsest group-quotient phase label that
+can determine zero descent throughout the translation orbit.
+
+**Bound Result.** Since $\Delta_f$ is a union of
+$\operatorname{Per}(d_f)$-cosets,
+
+```math
+\boxed{
+\gcd(|\Delta_f|,|G|)=1
+\Longrightarrow
+\operatorname{Per}(d_f)=\{0\}.}
+\tag{EIS-R35d.5}
+```
+
+Under (EIS-R35d.5), every homomorphic phase carrier
+$q:G\to Q$ that determines zero descent on all translates is injective:
+
+```math
+\boxed{
+d_{f_c}(0)=\Psi(q(c))\ \forall c
+\Longrightarrow
+\ker q=\{0\},
+\qquad |Q|\ge|G|.}
+\tag{EIS-R35d.6}
+```
+
+**Proof.** The identity element lies in $\operatorname{Per}(d_f)$;
+periods are closed under addition and inverses, so (EIS-R35d.2) is a
+subgroup. By `EIS-R35b.2`,
+
+```math
+d_{f_c}(0)=d_f(-c).
+\tag{EIS-R35d.7}
+```
+
+For $h\in H$, (EIS-R35d.3) and the assumed decoder give
+$d_f(-c-h)=d_f(-c)$ for every $c$, hence $h\in\operatorname{Per}(d_f)$.
+This proves (EIS-R35d.4). Conversely, if $c-c'$ is a period, then
+$d_f(-c)=d_f(-c')$, so the quotient label is sufficient.
+
+Translation by $\operatorname{Per}(d_f)$ preserves $\Delta_f$, making it a
+disjoint union of cosets. Thus $|\operatorname{Per}(d_f)|$ divides both
+$|\Delta_f|$ and $|G|$; coprimality proves (EIS-R35d.5). Finally apply
+(EIS-R35d.4) to $H=\ker q$. A trivial kernel makes $q$ injective and proves
+(EIS-R35d.6). $\square$
+
+**Compute Support.** In the complete `CTF-E15` pair catalog on
+$(n,u,z)=(27,17,10)$, the $1{,}301$ comparable pairs occupy exactly
+$1{,}298$ distinct full-$D$ endpoint residues. The catalog has SHA-256
+`ae96a171ae9d8433b125ddebf8daee0077985284cfad7edb86d6d880f34ecb9e`:
+[`ctf_closure_atoms_e1_v2_20260730_pairs.csv`](../../../../working_data/cap_tower_first_return/ctf_closure_atoms_e1_v2_20260730_pairs.csv).
+Since
+
+```math
+D=5{,}077{,}565,
+\qquad
+\gcd(1{,}298,D)=1,
+\tag{EIS-R35d.8}
+```
+
+the certified descent indicator on this canonical legal endpoint map has
+trivial translation-period subgroup. Consequently every proper-modulus or
+partial-CRT homomorphic phase quotient fails on its translation orbit; a
+sufficient group-quotient phase label needs at least $D$ labels, hence at
+least $23$ binary bits. This finite support does not assert that a translated
+map is itself the canonical endpoint normalization.
+
+**Discussion.** The result closes every residual *subgroup* phase ambiguity,
+not arbitrary compression. A nonhomomorphic carrier could partition
+translations by the descent bit itself, so no unconditional state-size,
+runtime, or information lower bound follows. The remaining anchored-carrier
+question must therefore impose structural computability, locality,
+functoriality, or another non-tautological carrier class.
+
+### EIS-R35e. Zero-Control Interface For Neutral Descent
+
+**Status: Proved for every finite poset and every endpoint map into a finite
+set with a distinguished zero; the full-$D$ specialization is proved in the
+common result context.**
+
+Let $P$ be a finite poset, let $f:\mathcal J(P)\to G$ with $0\in G$, and put
+
+```math
+\operatorname{Hit}_f(0)
+:=\#\{I\in\mathcal J(P):f(I)=0\},
+\qquad
+\operatorname{NDesc}_f(0)
+:=\mathbf1_{\{\exists\,\varnothing\ne J\subsetneq I:
+f(J)=f(I)=0\}}.
+\tag{EIS-R35e.1}
+```
+
+Neutral descent always requires at least two zero ideals:
+
+```math
+\boxed{
+\operatorname{NDesc}_f(0)=1
+\Longrightarrow
+\operatorname{Hit}_f(0)\ge2.}
+\tag{EIS-R35e.2}
+```
+
+Define the zero-to-descent bridge
+
+```math
+\operatorname{ZDB}(f)
+:\Longleftrightarrow
+\left[
+\operatorname{Hit}_f(0)>0
+\Longrightarrow
+\operatorname{NDesc}_f(0)=1
+\right].
+\tag{EIS-R35e.3}
+```
+
+Then a neutral-descent exclusion controls the zero fiber exactly through this
+additional bridge:
+
+```math
+\boxed{
+\operatorname{ZDB}(f)
+\ \wedge\
+\operatorname{NDesc}_f(0)=0
+\Longrightarrow
+\operatorname{Hit}_f(0)=0.}
+\tag{EIS-R35e.4}
+```
+
+The stronger well-founded descent condition is equivalent to zero-fiber
+emptiness:
+
+```math
+\boxed{
+\operatorname{Hit}_f(0)=0
+\iff
+\forall I\in\mathcal J(P),\quad
+f(I)=0
+\Longrightarrow
+\exists J\subsetneq I:\ f(J)=0.}
+\tag{EIS-R35e.5}
+```
+
+For the canonical full-$D$ endpoint, $E_D(\varnothing)=1$, so every $J$ in
+(EIS-R35e.5) is automatically nonempty. Moreover
+
+```math
+\operatorname{Hit}_f(0)=\operatorname{Hit}_{u,z}(D),
+\qquad
+\operatorname{NDesc}_f(0)=d_{E_D}(0).
+\tag{EIS-R35e.6}
+```
+
+**Proof.** A witness to $\operatorname{NDesc}_f(0)=1$ consists of distinct
+zero ideals $J\subsetneq I$, proving (EIS-R35e.2). Statement (EIS-R35e.4) is
+the contrapositive of (EIS-R35e.3) after imposing
+$\operatorname{NDesc}_f(0)=0$.
+
+If the zero fiber is empty, the right side of (EIS-R35e.5) is vacuous.
+Conversely, if the zero fiber is nonempty, finiteness supplies an
+inclusion-minimal zero ideal $I_0$. It has no proper zero subideal, so the
+right side fails. This proves (EIS-R35e.5). Equation (EIS-C.5) gives
+$E_D(\varnothing)=1$, and the definitions give (EIS-R35e.6). $\square$
+
+**Discussion.** Collision, component, defect, and coherent-wrap
+classifications constrain $\operatorname{NDesc}_f(0)$ only after the
+absolute zero label is known. They do not prove $\operatorname{ZDB}(f)$.
+In the canonical cycle setting, `RWZ-R24` proves that one zero necklace and
+all its rotations give only one canonical legal zero ideal; a second
+independently rooted and comparable zero ideal is not forced. Thus an isolated
+zero remains compatible with every established neutral-descent theorem.
+
+### EIS-R35f. Exact Occupancy-Period Firewall
+
+**Status: Proved for every finite abelian target group and every finite-domain
+endpoint map; the full-$D$ specialization is proved in the common result
+context.**
+
+Let $A$ be a finite nonempty set, let $G$ be a finite abelian group, and let
+$f:A\to G$. Define
+
+```math
+\operatorname{Occ}_f(r)
+:=\mathbf1_{\{\exists a\in A:f(a)=r\}},
+\qquad
+\operatorname{Per}(\operatorname{Occ}_f)
+:=\{h\in G:\operatorname{Occ}_f(r+h)=\operatorname{Occ}_f(r)
+\ \forall r\in G\}.
+\tag{EIS-R35f.1}
+```
+
+Then $\operatorname{Per}(\operatorname{Occ}_f)\le G$. Let $H\le G$, put
+$f_c:=f+c$, and suppose a carrier $\mathcal T$ satisfies
+
+```math
+\mathcal T(f_{c+h})=\mathcal T(f_c)
+\qquad(c\in G,\ h\in H).
+\tag{EIS-R35f.2}
+```
+
+If zero occupancy is determined by $\mathcal T$ on every translate, then
+
+```math
+\boxed{
+\left[
+\exists\Phi:\ \operatorname{Occ}_{f_c}(0)
+=\Phi(\mathcal T(f_c))\ \forall c\in G
+\right]
+\Longrightarrow
+H\le\operatorname{Per}(\operatorname{Occ}_f).}
+\tag{EIS-R35f.3}
+```
+
+Conversely, $c+\operatorname{Per}(\operatorname{Occ}_f)$ determines
+$\operatorname{Occ}_{f_c}(0)$. Hence
+$G/\operatorname{Per}(\operatorname{Occ}_f)$ is the coarsest group-quotient
+phase label that determines zero occupancy throughout the translation orbit.
+
+**Bound Result.** Since $f(A)$ is a union of
+$\operatorname{Per}(\operatorname{Occ}_f)$-cosets,
+
+```math
+\boxed{
+\gcd(|f(A)|,|G|)=1
+\Longrightarrow
+\operatorname{Per}(\operatorname{Occ}_f)=\{0\}.}
+\tag{EIS-R35f.4}
+```
+
+Under (EIS-R35f.4), every homomorphic phase carrier $q:G\to Q$ that
+determines zero occupancy on every translate is injective:
+
+```math
+\boxed{
+\operatorname{Occ}_{f_c}(0)=\Psi(q(c))\ \forall c
+\Longrightarrow
+\ker q=\{0\},
+\qquad |Q|\ge|G|.}
+\tag{EIS-R35f.5}
+```
+
+**Proof.** Translation gives
+$\operatorname{Occ}_{f_c}(0)=\operatorname{Occ}_f(-c)$. If $h\in H$,
+(EIS-R35f.2) and the assumed decoder imply
+$\operatorname{Occ}_f(-c-h)=\operatorname{Occ}_f(-c)$ for every $c$, hence
+$h\in\operatorname{Per}(\operatorname{Occ}_f)$ and (EIS-R35f.3) follows.
+The converse is immediate from the definition of the period subgroup.
+
+Translation by the period subgroup preserves $f(A)$, so $f(A)$ is a disjoint
+union of its cosets. Therefore
+$|\operatorname{Per}(\operatorname{Occ}_f)|$ divides both $|f(A)|$ and
+$|G|$, proving (EIS-R35f.4). Apply (EIS-R35f.3) with $H=\ker q$ to prove
+(EIS-R35f.5). $\square$
+
+**Compute Support.** On the complete $(n,u,z)=(27,17,10)$ canonical legal
+map, $N_{u,z}=312{,}455$. The pinned complete pair catalog has $5{,}067$
+fibers of size two and $25$ of size three, hence collision excess $5{,}117$
+and
+
+```math
+|E_D(\mathcal J_{17,10})|
+=312{,}455-5{,}117
+=307{,}338,
+\qquad
+\gcd(307{,}338,5{,}077{,}565)=1.
+\tag{EIS-R35f.6}
+```
+
+The catalog SHA-256 is
+`ae96a171ae9d8433b125ddebf8daee0077985284cfad7edb86d6d880f34ecb9e`:
+[`ctf_closure_atoms_e1_v2_20260730_pairs.csv`](../../../../working_data/cap_tower_first_return/ctf_closure_atoms_e1_v2_20260730_pairs.csv).
+Thus the occupancy-period subgroup is trivial on this translation orbit, and
+every sufficient group-quotient occupancy phase label needs all $D$ classes,
+hence at least $23$ binary bits. This is an identifiability control; a
+translated map is not thereby a canonical Collatz endpoint normalization.
+
+**Discussion.** This closes proper subgroup, proper-modulus, and partial-CRT
+phase carriers for zero occupancy on the certified orbit. It does not exclude
+the canonical zero fiber or bound arbitrary nonhomomorphic carriers. In
+particular, the one-bit carrier that directly stores occupancy is sufficient
+but tautological; a broader intractability theorem must impose an independent
+structural carrier class.
+
+## EIS-R36. Exact Low-Length Multiplicity And Comparability Onsets
+
+**Status: Proved by exhaustive exact certificates on every canonical legal
+ideal of every coprime positive row through length $26$, together with
+explicit certified witnesses at lengths $21$ and $27$. No asymptotic claim is
+made.**
+
+For a length $n$, define
+
+```math
+\operatorname{Mult}(n)
+:\Longleftrightarrow
+\exists\,(u,z),\ \exists I\ne J\in\mathcal J_{u,z}:
+\begin{cases}
+n=u+z,\
+\gcd(u,z)=1,\ 0<z<u,\ 2^n-3^u>1,\
+E_D(I)=E_D(J),
+\end{cases}
+\tag{EIS-R36.1}
+```
+
+and
+
+```math
+\operatorname{Comp}(n)
+:\Longleftrightarrow
+\exists\,(u,z),\ \exists J\subsetneq I\in\mathcal J_{u,z}:
+\begin{cases}
+n=u+z,\
+\gcd(u,z)=1,\ 0<z<u,\ 2^n-3^u>1,\
+E_D(I)=E_D(J).
+\end{cases}
+\tag{EIS-R36.2}
+```
+
+Then the first multiplicity and comparability lengths are exactly
+
+```math
+\boxed{
+\min\{n:\operatorname{Mult}(n)\}=21,
+\qquad
+\min\{n:\operatorname{Comp}(n)\}=27.}
+\tag{EIS-R36.3}
+```
+
+More precisely, the complete endpoint census through length $26$ has only
+two off-diagonal collisions. Both occur on $(n,u,z)=(21,13,8)$ and both are
+incomparable. Consequently
+
+```math
+\boxed{
+\forall n\le26,\ \forall(u,z),\ \forall J\subsetneq I
+\text{ in the domain of (EIS-R36.2)},
+\qquad E_D(J)\ne E_D(I).}
+\tag{EIS-R36.4}
+```
+
+At $(n,u,z)=(27,17,10)$ there are certified comparable equal-endpoint pairs,
+so (EIS-R36.4) is sharp.
+
+**Proof.** The complete $22$-row census through $n\le23$ contains
+$216{,}245$ canonical ideals. It has no collision for $n<21$ and exactly two
+off-diagonal collisions through $n=23$, both on $(21,13,8)$ and both
+incomparable. The exact `ED-1` audit exhausts the only four coprime positive
+rows at lengths $24$, $25$, and $26$:
+
+```math
+\begin{array}{c|r|r}
+(n,u,z)&\#\mathcal J_{u,z}&\#E_D(\mathcal J_{u,z})\\ \hline
+(24,13,11)&104{,}006&104{,}006\\
+(25,13,12)&208{,}012&208{,}012\\
+(25,14,11)&178{,}296&178{,}296\\
+(26,15,11)&297{,}160&297{,}160.
+\end{array}
+\tag{EIS-R36.5}
+```
+
+Thus those four endpoint maps are injective. Together the two censuses cover
+all $1{,}003{,}719$ canonical ideals on every coprime positive row through
+length $26$. The $(21,13,8)$ controls prove
+$\operatorname{Mult}(21)$, while the certified $(27,17,10)$ coherent filter
+proves $\operatorname{Comp}(27)$. The exclusions below those lengths and the
+definitions (EIS-R36.1)--(EIS-R36.2) prove (EIS-R36.3)--(EIS-R36.4).
+$\square$
+
+**Compute Support.** The $n\le23$ census and its two collision records are
+indexed by
+[`2026-08-18-EIS-D12-compute.md`](./compute-returns/2026-08-18-EIS-D12-compute.md).
+The exact four-row transition certificate, independent full replay, hashes,
+and empty failure stream are recorded in
+[`2026-08-30-RWZ-ed1-01.md`](../root-word-zero-exclusion/compute-returns/2026-08-30-RWZ-ed1-01.md)
+and
+`working_data/root-word-zero-exclusion/IA14.2-ed1-01-summary.md`.
+The length-$27$ comparable witnesses and complete pair census are certified
+by `CTF-E15`--`CTF-E22`; the ED-1 hard control independently reconstructs one
+such pair with nonzero endpoint, multiplier $m=7$, and six generators.
+
+**Discussion.** Endpoint multiplicity begins six lengths before comparable
+multiplicity. Thus the first failure of endpoint injectivity is a balanced
+signed-component phenomenon, while the first coherent positive wrap is a
+strictly later event. This exact finite separation does not constrain the
+canonical zero fiber at length $27$ or beyond.
+
 ## Exact Open Boundary
 
 The results above do not prove zero avoidance. They leave open:
@@ -4113,6 +4766,17 @@ The results above do not prove zero avoidance. They leave open:
 10. a proved zero-specific nonvanishing or rank statement for the centered
     rooted-ball residuals of `EIS-R34d` after conditioning on the complete
     cyclic arc census.
+11. a target-anchored exclusion of the coherent positive wraps in
+   `EIS-R35a`; `EIS-R35b` closes translation-blind carriers,
+   `EIS-R35d` closes every nontrivial subgroup/CRT phase quotient on the
+   certified $n=27$ descent translation orbit, `EIS-R35f` proves the same
+   subgroup-phase boundary for occupancy on that orbit, and `EIS-R35c` shows
+   that the complete anchored cover-difference field simply recovers the full
+   endpoint map. Arbitrary nonhomomorphic target-sensitive compression and
+   the canonical zero fiber remain open.
+12. the zero-to-descent bridge `EIS-R35e.3`, or a direct target-occupancy
+    theorem that bypasses neutral descent; endpoint multiplicity, coherent
+    wraps, and defect classification do not supply this bridge.
 
 ## Source Map
 

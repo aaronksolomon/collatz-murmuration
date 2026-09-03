@@ -1710,3 +1710,507 @@ with durable manifest and raw artifacts under
 `working_data/endpoint-image-tractability/EIS-arcres-01*`. No held-out row,
 new radius, empirical/theoretical-result promotion, BD-2 comparison, or State
 Packet 13.4 edit followed.
+
+---
+
+## Entry 42 — First-Onset Phase Charts Are Deletion-Minimal
+
+**Date:** 2026-08-30
+
+**Status:** completed `IA14.2-CDIR-09/FS-1`; exact finite probe outcome;
+supporting evidence only; FS-2 not authorized
+
+The user accepted the full-state deletion program in
+[`IA14.2-CDIR-09`](../compute-directions/IA14.2-CDIR-09.md) and separately
+authorized its first phase. The preregistered detached probe
+[`EIS FS-1 01`](./preregistrations/2026-08-30-EIS-fs1-01.md) reconstructed the
+pinned `CTF-E15` pair catalog exactly. On $(27,17,10)$ it recovered $1{,}301$
+comparable pairs on $1{,}298$ endpoint residues and therefore $1{,}298$
+positive phases for the translated zero-descent predicate. The $(21,13,8)$
+and $(29,18,11)$ repeated-fiber rows contained no comparable pair and were
+retained as constant-negative controls.
+
+For every one of the $23$ bits in each of the ordinary binary, reflected
+Gray, and centered-zigzag phase charts, the run preserved an opposite-label
+pair differing in exactly that bit. All $69$ one-bit deletion carriers
+therefore fail, and by factor monotonicity so does every proper coordinate
+projection of each declared chart. The six nontrivial proper-divisor carriers
+also had exact aliases, independently reproducing the subgroup-phase
+firewall. No chart deletion or CRT carrier survived.
+
+The run completed in $0.194717$ seconds with zero survivor and failure
+records. An independent audit replayed all $5{,}077{,}565$ phases in all three
+charts and checked every alias. The factual return and hashes are in
+[`2026-08-30-EIS-fs1-01.md`](./compute-returns/2026-08-30-EIS-fs1-01.md); the
+durable manifest is
+`working_data/endpoint-image-tractability/IA14.2-fs1-01-summary.md`.
+
+This closes only the declared finite coordinate-projection families on the
+pinned translation orbit. It is not an unconditional state-size or runtime
+lower bound and does not exclude arbitrary nonhomomorphic phase codes. FS-2
+now requires a separately preregistered theorem-defined structural block
+algebra and explicit authorization; no additional run followed.
+
+---
+
+## Entry 43 — Structural Lattice Leaves Three Finite Separators
+
+**Date:** 2026-08-30
+
+**Status:** completed `IA14.2-CDIR-09/FS-2`; registered exact reproduction
+after outcome-exposing preflight; supporting evidence only; FS-3 not opened
+
+The user authorized continuation after FS-1. During implementation design, a
+read-only aggregation exposed likely dispositions, so the ten-block lattice
+was frozen and registered explicitly as a reproduction rather than blinded
+discovery. The detached
+[`EIS FS-2 01`](./preregistrations/2026-08-30-EIS-fs2-01.md) run independently
+reconstructed the complete $5{,}092$ repeated fibers at $(27,17,10)$, their
+$1{,}298$ comparable and $3{,}794$ incomparable labels, and all bridge-
+containment flags.
+
+All $1{,}024$ coordinate subsets completed. Eighty had an opposite-label
+alias, $512$ retained the exact phase, $256$ retained complete member bridges
+without phase, and $176$ were noninjective finite factorizations. The complete
+inclusion-minimal sufficient frontier was
+
+```math
+P,\qquad B,\qquad AR,\qquad AS,\qquad V.
+```
+
+The typed controls $P$ and $B$ were respectively target-identifying and
+member-reconstructive. `AR` used member-shape profiles plus pair-rank spectra,
+`AS` replaced rank by response scalars, and `V` retained the complete integral-
+response-vector multiset. Their exact cell counts were $4{,}982$, $5{,}076$,
+and $3{,}806$. They compressed respectively $110$, $16$, and $1{,}286$ fiber
+identities without mixing the descent labels. `V` was the least fingerprint-
+like survivor: $468$ positive fibers lay in $161$ nonsingleton cells, with
+positive cell size at most eight. `AS` grouped only two positive fibers.
+
+The run completed in $7.083937$ seconds with zero failures. An independent
+replay rebuilt all carrier partitions and verified complete coverage of the
+$13{,}864$ stored cells for the three minimal proper factors. The factual
+return and hashes are in
+[`2026-08-30-EIS-fs2-01.md`](./compute-returns/2026-08-30-EIS-fs2-01.md); the
+durable manifest is
+`working_data/endpoint-image-tractability/IA14.2-fs2-01-summary.md`.
+
+These are finite separators on a reused single positive-descent row, not
+validated carriers or exclusion mechanisms. FS-3 requires an independently
+complete positive-descent universe; neither constant-negative control row can
+discharge that gate. No later phase or result promotion followed.
+
+---
+
+## Entry 44 — Held-Out $n=27$ Rows Are Endpoint-Injective
+
+**Date:** 2026-08-30
+
+**Status:** completed `IA14.2-CDIR-09/FS-3a`; exact finite probe outcome;
+supporting evidence only; frozen-carrier replay did not fire
+
+The user authorized a cost-ordered search for an independent complete
+positive-descent endpoint universe, followed conditionally by replay of the
+frozen FS-2 carriers $AR$, $AS$, and $V$. The preregistered detached
+[`EIS FS-3a 01`](./preregistrations/2026-08-30-EIS-fs3a-01.md) run first
+reproduced the pinned $(27,17,10)$ calibration: $5{,}092$ repeated fibers,
+$1{,}298$ positive labels, and the exact prior cell statistics for all three
+carriers.
+
+The complete held-out endpoint map was injective on all $482{,}885$ legal
+bridges at $(27,16,11)$ and all $742{,}900$ legal bridges at $(27,14,13)$.
+Both rows therefore had zero repeated fibers, collision pairs, comparable
+pairs, and positive or negative repeated-fiber labels. The registered stop
+returned `no_held_out_positive_row`; no carrier partition was evaluated and
+the empty replay supplies no evidence for or against $AR$, $AS$, or $V$.
+
+The run completed in $34.308516$ seconds with zero failure or zero-hit
+records. A separate audit reconstructed the fixed-height character for every
+one of the $1{,}225{,}785$ streamed profiles and reproduced both rowwise
+injectivity counts. The factual return and hashes are in
+[`2026-08-30-EIS-fs3a-01.md`](./compute-returns/2026-08-30-EIS-fs3a-01.md);
+the durable manifest is
+`working_data/endpoint-image-tractability/IA14.2-fs3a-01-summary.md`.
+
+No empirical/theoretical-result promotion or automatic extension to another
+row followed. An independent mixed-label endpoint universe remains necessary
+before the FS-2 carriers can receive a held-out disposition.
+
+---
+
+## Entry 45 — Resonance-Ranked Search Finds A Fixed Three-Cell Defect
+
+**Date:** 2026-08-30
+
+**Status:** completed `IA14.2-CDIR-09/FS-3b`; exact finite probe outcome and
+post-audit; supporting evidence only; frozen-carrier replay did not fire
+
+The user authorized continued search for an independent mixed-label endpoint
+universe and accepted a theorem-ranked panel. By the necessary edge-budget
+inequality $k>4D/2^n$, $(31,19,12)$ was the next manageable untested row
+after the known $(29,18,11)$ control with minimum possible generator rank
+two. The two $n=28$ rows were frozen as adjacent-length controls.
+
+The detached
+[`EIS FS-3b 01`](./preregistrations/2026-08-30-EIS-fs3b-01.md) run exhausted
+$6{,}656{,}430$ legal bridges. Both $n=28$ endpoint maps were injective. At
+$(31,19,12)$, $4{,}552{,}275$ profiles occupied $4{,}552{,}265$ endpoints:
+there were exactly ten repeated fibers, all size two and all incomparable.
+The terminal disposition was `no_held_out_positive_row`, and no $AR$, $AS$,
+or $V$ partition was evaluated.
+
+Exact skew reconstruction exposed a common anatomy in all ten collisions.
+Every signed wrap was $-D$. Every pair contained the same positive component
+on Frobenius cells $(1,15),(1,16),(1,17)$, with mass
+$19\cdot3^{14}=90{,}876{,}411$. Nine pairs had one opposing component of
+mass $D+19\cdot3^{14}=1{,}076{,}098{,}592$; the tenth split that same mass
+between two opposing components. Thus every new collision is a finite exact
+near-coherent configuration closed by one fixed opposite-sign three-cell
+component, not a coherent upper filter.
+
+A bounded-memory independent audit reconstructed all fixed-height characters
+and reproduced collision excesses $10,0,0$ in panel order. The factual return,
+hashes, and scope are in
+[`2026-08-30-EIS-fs3b-01.md`](./compute-returns/2026-08-30-EIS-fs3b-01.md);
+the operational manifest is
+`working_data/endpoint-image-tractability/IA14.2-fs3b-01-summary.md`.
+
+This supplies no carrier evidence and was not promoted as an empirical or
+theoretical result. It sharpens the next interface to classification of when
+a full-$D$ kernel vector requires an opposite-sign boundary compensator and
+when, as on the certified $(27,17,10)$ comparable fibers, coherent mass
+$mD$ occurs without one.
+
+---
+
+## Entry 46 — Recurrent Seam Atom And The Large-Row Injectivity Distinction
+
+**Date:** 2026-08-31
+
+**Status:** completed `IA14.2-CDIR-09/FS-3c`; exact finite probe outcome plus
+asymptotic heuristic assessment; supporting evidence only
+
+The user accepted a counter-lobe audit and proposed that endpoint injectivity
+might become more likely at larger $n$. Preflight separated two statements.
+Along the near-critical families of `EIS-R10`, the legal image load obeys
+
+```math
+\frac{N_{u,z}}D=2^{-c_*n+o(n)},
+```
+
+so injectivity remains cardinality-compatible and the image becomes sparse.
+But the random-code pair benchmark is
+
+```math
+\frac{N_{u,z}^2}{2D}
+=2^{(1-2c_*)n+o(n)},
+```
+
+which grows exponentially because $1-2c_*=0.899911\ldots$. Thus larger-$n$
+injectivity is not predicted by an ordinary random-map model; it would require
+increasing structural repulsion among legal endpoint values.
+
+The finite rows show exactly such repulsion, but not monotonically. The random
+pair baselines versus exact collision pairs are approximately
+
+```math
+\begin{array}{c|r|r}
+(n,u)&N(N-1)/(2D)&\text{exact collision pairs}\\ \hline
+(27,17)&9{,}613.6&5{,}142\\
+(27,16)&1{,}278.8&0\\
+(27,14)&2{,}132.0&0\\
+(28,17)&2{,}111.3&0\\
+(28,15)&3{,}518.8&0\\
+(29,18)&4{,}761.7&117\\
+(31,19)&10{,}517.0&10.
+\end{array}
+```
+
+These selected rows support strong row-dependent anti-random structure, not
+an eventual-injectivity law in $n$.
+
+The detached corrected
+[`EIS FS-3c 01`](./preregistrations/2026-08-31-EIS-fs3c-01.md) audit then
+reconstructed all $5{,}271$ collision pairs in the complete $(21,13)$,
+$(27,17)$, $(29,18)$, and $(31,19)$ catalogs. It oriented each signed skew by
+its full-$D$ wrap and measured the opposite-sign defect. The terminal seam
+triple
+
+```math
+T_{u,z}=\{(1,u-4),(1,u-3),(1,u-2)\},
+\qquad S_+(T_{u,z})=19\cdot3^{u-5},
+```
+
+occurred in $2$, $65$, $84$, and $10$ pairs in row order. It is therefore a
+recurrent legal seam atom, not a new $n=31$ shape. The sharp $n=31$ feature is
+selection: all ten rare collisions use precisely this defect, while only
+$65/3841$ incomparable $n=27$ collisions do; the latter row also contains all
+$1{,}301$ coherent controls and a broad $512$-mass positive defect spectrum.
+
+Blind sampling was rejected on exact power grounds. For the ten disjoint
+$(31,19)$ pairs, a uniform sample of $100{,}000$ profiles has only
+$0.4815\%$ detection probability; $50\%$ and $95\%$ power require respectively
+$1{,}178{,}037$ and $2{,}316{,}144$ profiles. The factual return and hashes are
+in
+[`2026-08-31-EIS-fs3c-01.md`](./compute-returns/2026-08-31-EIS-fs3c-01.md);
+the durable manifest is
+`working_data/endpoint-image-tractability/IA14.2-fs3c-01r1-summary.md`.
+
+The current theoretical boundary is `EIS-R12`: bounded or submacroscopic
+non-alias shapes cannot remain full-$D$ neutral indefinitely, and a connected
+neutral $0/1$ support must have logarithmically growing, hence row-scale,
+capacity. This does not control the macroscopic legal differences that remain.
+An eventual-injectivity theorem would need a uniform full-$D$ dissociation or
+nonvanishing bound over every nonzero legal ideal difference. The narrower
+neutral-descent target needs a theorem explaining when the recurrent terminal
+seam atom is forced as a counter-lobe and when the legal main side can instead
+hit coherent mass $mD$. No new-row sampling or further run was authorized.
+
+---
+
+## Entry 47 — Zero-Control Interface And Absolute-Phase Legality Reset
+
+**Date:** 2026-08-31
+
+**Status:** analytic interfaces promoted as `EIS-R35e`--`EIS-R35f`; FS-3c
+closed as supporting evidence; no computation launched
+
+The user accepted the assessment that the FS-3c defect spectrum is a useful
+but target-blind side boundary and required the exact condition under which
+neutral descent would control the zero fiber to be preserved before moving to
+the next intractability estimate.
+
+For a finite legal ideal lattice and endpoint map $f$, write
+
+```math
+\operatorname{Occ}_f(0):=\mathbf1_{\{\exists I:f(I)=0\}},
+\qquad
+d_f(0):=\mathbf1_{\{\exists\,\varnothing\ne J\subsetneq I:
+f(J)=f(I)=0\}}.
+```
+
+The missing closure interface is now named
+
+```math
+\operatorname{ZDB}(f):
+\operatorname{Occ}_f(0)=1\Longrightarrow d_f(0)=1.
+```
+
+`EIS-R35e` proves that `ZDB` together with $d_f(0)=0$ implies
+$\operatorname{Occ}_f(0)=0$.
+It also records the stronger finite-poset equivalence: every zero ideal having
+a proper zero subideal is equivalent to zero-fiber emptiness, by choosing an
+inclusion-minimal zero ideal. A neutral-descent witness requires at least two
+zero ideals. By `RWZ-R24`, one zero necklace and all its rotations yield only
+one canonical legal zero ideal, so rotations do not supply `ZDB` and an
+isolated zero remains compatible with every established collision, defect,
+and coherent-wrap theorem.
+
+Direct storage of the occupancy/descent bit, residue identifiers, and the
+complete anchored cover-difference field are typed controls, not mechanisms.
+The $(27,17,10)$ map supplies the mandatory three-state calibration: empty
+fibers have $(\operatorname{Occ},d)=(0,0)$, singleton occupied fibers have
+$(1,0)$, and comparable occupied fibers have $(1,1)$. Thus descent status
+alone cannot identify zero occupancy even before canonical-zero transfer is
+considered.
+
+The occupancy analogue of the exact translation-period firewall was then
+proved as `EIS-R35f`. The period subgroup of
+$\operatorname{Occ}_f$ is the largest subgroup phase ambiguity a sufficient
+occupancy carrier may forget. The complete $(27,17,10)$ map has $5{,}067$
+fibers of size two and $25$ of size three, so its $312{,}455$ legal ideals
+occupy
+
+```math
+312{,}455-(5{,}067+2\cdot25)=307{,}338
+```
+
+residues. Since
+
+```math
+\gcd(307{,}338,5{,}077{,}565)=1,
+```
+
+the occupancy-period subgroup is trivial. Every homomorphic phase carrier
+that identifies zero occupancy throughout this translation orbit must retain
+all $D$ phase classes, hence at least $23$ bits. This is the actual occupancy
+predicate rather than descent, but it remains a translation-orbit method
+boundary: it neither identifies the canonical zero nor constrains arbitrary
+nonhomomorphic carriers. The next theorem-facing question is therefore a
+structurally defined nonhomomorphic anchored-carrier class. No computation or
+theory-agent handoff was launched.
+
+---
+
+## Entry 48 — Standard-Chart Occupancy Deletion Audit
+
+**Date:** 2026-08-31
+
+**Status:** completed exact finite probe outcome; supporting evidence only;
+no empirical- or theoretical-result promotion
+
+The user authorized the first concrete absolute-phase occupancy audit after
+the `EIS-R35f` homomorphic firewall. The class was fixed independently of the
+target labels: every proper coordinate subprojection of the binary,
+reflected-Gray, and centered-zigzag bijective charts on the complete
+$(27,17,10)$ translation orbit.
+
+The detached
+[`EIS AP-2a 01`](./preregistrations/2026-08-31-EIS-ap2a-01.md) probe streamed
+all $312{,}455$ legal bridges and exactly recovered $307{,}338$ occupied
+endpoint residues, collision excess $5{,}117$, coprimality with
+$D=5{,}077{,}565$, and zero zero-hits. Every one of the $23$ one-bit
+deletions in every chart had an occupied/empty alias:
+
+```math
+(23,23,0)_{\mathrm{binary}},\qquad
+(23,23,0)_{\mathrm{Gray}},\qquad
+(23,23,0)_{\mathrm{zigzag}},
+```
+
+where each triple records tested deletions, aliases, and survivors. Since a
+one-bit witness remains identified after any further coordinate deletion,
+all $2^{23}-1$ proper coordinate subprojections in each declared chart fail
+to determine zero occupancy.
+
+The only non-immediate deletion was reflected-Gray bit $22$: its first alias
+appeared after $200{,}432$ occupied phases, between occupied endpoint residue
+$1{,}766{,}505$ and empty endpoint residue $18$. This is still a clean alias,
+not a survivor. A post-run full replay reconstructed every streamed endpoint
+and rechecked all $69$ witnesses. The factual return and hashes are in
+[`2026-08-31-EIS-ap2a-01.md`](./compute-returns/2026-08-31-EIS-ap2a-01.md);
+the operational manifest is
+`working_data/endpoint-image-tractability/IA14.2-ap2a-01-summary.md`.
+
+The outcome closes these three finite coordinate-generated phase classes. It
+does not constrain arbitrary nonhomomorphic partitions or mixed carriers that
+retain labeled legal-domain genealogy, and it supplies no canonical-zero
+exclusion.
+
+---
+
+## Entry 49 — Anchored Affine Geometry Admits Isolated Zeros
+
+**Date:** 2026-08-31
+
+**Status:** completed exact finite AP-2b probe outcome; supporting evidence
+only; no empirical- or theoretical-result promotion
+
+The user accepted an adversarial isolated-zero countermodel program aimed
+directly at the gap left by neutral descent and `ZDB`. Its first class was
+chosen at the strongest exact fast-fail boundary already closed under
+composition. For every unit $a\bmod D$, define
+
+```math
+A_a(r)=1+a(r-1)\pmod D.
+```
+
+This action fixes the canonical empty-ideal endpoint $1$, composes by unit
+multiplication, preserves the complete endpoint-fiber partition, and scales
+every endpoint difference by one global unit. It therefore preserves the
+legal domain, containment, comparability and collision geometry, and all
+additive endpoint-difference relations up to absolute unit calibration.
+
+The detached
+[`EIS AP-2b 01`](./preregistrations/2026-08-31-EIS-ap2b-01.md) census replayed
+all $312{,}455$ profiles and all $307{,}338$ occupied fibers. There were
+$302{,}246$ singleton fibers. Exactly $240{,}916$ occupied residues obeyed
+$\gcd(r-1,D)=1$, including $236{,}943$ singleton residues. For each such
+singleton, the unique unit
+
+```math
+a=-(r-1)^{-1}\pmod D
+```
+
+gives an exact transformed model with
+
+```math
+A_a(E_D(\varnothing))=1,
+\qquad
+(\operatorname{Hit}_{A_a\circ E_D}(0),
+\operatorname{NDesc}_{A_a\circ E_D}(0))=(1,0).
+```
+
+Thus $78.394\%$ of all singleton fibers become canonical-anchor-preserving
+isolated zeros under this declared affine action. The least occupied example
+is residue $10$, mapped to zero by $a=4{,}513{,}391$.
+
+This is stronger than a pure translation control: the distinguished empty
+anchor remains fixed. It cleanly closes every zero-exclusion method invariant
+under global unit rescaling about that anchor, even if the method retains the
+entire fiber/comparability geometry. It also realizes the precise adversary
+that neutral descent cannot remove. The canonical endpoint map itself remains
+zero-free on this row; the affine controls are not canonical Collatz endpoint
+normalizations.
+
+The surviving information is now sharply typed. A stronger method must fix
+the absolute unit scale through the actual positive cell masses, integral
+genealogy, or an equivalent canonical endpoint normalization. The next
+adversarial class must test whether any proper mixed phase--genealogy carrier
+retains that scale without reconstructing the endpoint map. No such carrier
+or further compute was authorized automatically.
+
+The complete shifted-gcd spectrum, exact examples, hashes, and replay audit
+are in
+[`2026-08-31-EIS-ap2b-01.md`](./compute-returns/2026-08-31-EIS-ap2b-01.md);
+the operational manifest is
+`working_data/endpoint-image-tractability/IA14.2-ap2b-01-summary.md`.
+
+---
+
+## Entry 50 — Exact Hasse Scale Is Cell-Family Deletion-Minimal
+
+**Date:** 2026-08-31
+
+**Status:** completed exact finite AP-2c probe outcome; supporting evidence
+only; no empirical- or theoretical-result promotion
+
+The user accepted a worst-first absolute-scale synchronization audit. Rather
+than weaken another phase encoding, the declared carrier retained the
+canonical empty anchor and the exact endpoint difference on every labeled
+Hasse edge except all edges adding one selected gap cell. The full field is
+the reconstructive control of `EIS-R35c`; each of the $72$ tested carriers is
+one structurally typed block below it.
+
+Deleting the edge family of a cell $x$ separates the ideal lattice into the
+connected components $x\notin I$ and $x\in I$. The anchor fixes the first
+component, while the second retains one free additive phase. Any endpoint
+residue occurring once in the second component can therefore be shifted to
+zero without changing a retained edge increment, producing one zero ideal
+and no neutral descent.
+
+The detached
+[`EIS AP-2c 01`](./preregistrations/2026-08-31-EIS-ap2c-01.md) audit
+reconstructed all $312{,}455$ legal ideals, all $72$ gap cells, and all
+$1{,}730{,}520$ Hasse edges. Every one of the $72$ positive components had a
+singleton endpoint residue. The exact disposition was therefore
+
+```math
+72\text{ deletions},qquad
+72\text{ isolated-zero witnesses},qquad
+0\text{ proper survivors}.
+```
+
+The boundary is sharpest at the Frobenius gap $143$. Its edge family contains
+one edge, and the positive component contains only the full ideal. Removing
+that edge while retaining the other $1{,}730{,}519$ exact numerical
+increments permits a component shift placing the full ideal alone at zero.
+Thus, inside this carrier lattice, exclusion is lost after deleting one
+actual transition from the complete anchored reconstruction field.
+
+This is the strongest finite realization yet of the full-endpoint or
+"case 5" boundary: every declared proper cell-family carrier aliases, while
+the undeleted carrier reconstructs the entire endpoint map. It does not prove
+that every possible nonreconstructive analytic language fails. In
+particular, a global inequality or another composition-stable algebra need
+not factor through Hasse-edge deletion. The component-shift witnesses are not
+canonical Collatz endpoint maps and do not show that canonical `ZDB` is false.
+
+No AP-2c carrier survived with an occupancy decoder or exclusion inequality,
+so AP-3 does not open. A further phase would need a genuinely different
+absolute-scale algebra rather than more resolution inside this deletion
+lattice. The factual return, hashes, and independent $72$-bit ideal replay
+are in
+[`2026-08-31-EIS-ap2c-01.md`](./compute-returns/2026-08-31-EIS-ap2c-01.md);
+the operational manifest is
+`working_data/endpoint-image-tractability/IA14.2-ap2c-01-summary.md`.

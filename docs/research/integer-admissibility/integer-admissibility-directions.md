@@ -1,40 +1,36 @@
 # Integer Admissibility — Current Directions
 
-Date: 2026-08-26
+Date: 2026-09-02
 
-Administrative updates: through 2026-08-26
+Administrative updates: through 2026-09-02
 
 Status: stable pointer; not a theorem statement
 
 The active IA strategy is
-[`directions/ia-directions-14.2.md`](./directions/ia-directions-14.2.md).
+[`directions/ia-directions-14.5.md`](./directions/ia-directions-14.5.md).
 
-Direction 14.2 is the paired closure--intractability hard-edge epoch. Every
-theory round must consider one shared carrier from both sides: push the current
-hard survivor toward exact full-row exclusion or proper legal descent, and
-test whether that carrier can analytically determine the distinguished target.
-The fronts need not advance equally. Quantitative or finite work is admitted
-when it serves an explicit closure squeeze or names the general principle,
-mechanism, or extension it is intended to expose; numerical refinement alone
-is not progress. The accepted policy is preserved in the
-[`14.2 reset`](./snapshots/ia14.2-paired-reset-2026-08-26.md). The original
-reset and its immediate review are preserved in the
-[`hard-edge snapshot`](./snapshots/ia-hard-edge-reset-2026-08-25.md) and
-[`target-activation review`](./snapshots/ia14-review-2026-08-25.md).
+Direction 14.5 turns the completed hard-quotient frontier into an exact
+coupled-slack survivor game. Prefix refinements debit one of two normalized
+integer envelope budgets, suffix refinements either encounter a missing
+ternary lift or debit both budgets, and the active question is minimax: forced
+proper loss versus an adversarial near-reconstructive chain. The neutral
+recurrence lane remains theory-gated.
 
 The active compute companion is
-[`IA14.2-CDIR-06`](./compute-directions/IA14.2-CDIR-06.md). It tests whether
-exact absolute prefix--suffix information rejects every full-$D$ target before
-the boundary-completion carrier becomes reconstruction-complete, and routes
-the opposite outcome as a finite model of the reconstructive wall. It defines
-a structural program only: every phase still requires a workspace-local
-preregistration and separate explicit user authorization. Frozen
-[`IA14-CDIR-05`](./compute-directions/IA14-CDIR-05.md) completed HC-0; its
-later cut-typing, exact-state, recutting, and phase-blind premises were
-analytically resolved or closed by `XRS-R22`--`XRS-R24`.
+[`IA14.5-CDIR-13`](./compute-directions/IA14.5-CDIR-13.md). It specifies both
+the controller's optimal forced-loss policy and the existential longest
+survivor on the complete boundary grid. The authorized `SG-1` phase completed
+with the mixed `SG-1M` disposition; conditional `SG-2` remains theory-first
+and is not authorized. Every concrete phase still requires separate explicit
+user authorization.
 
-The frozen immediate predecessor is
-[`directions/ia-directions-14.1.md`](./directions/ia-directions-14.1.md).
+The frozen immediate compute predecessor is
+[`IA14.3-CDIR-11`](./compute-directions/IA14.3-CDIR-11.md). SC-1a met its
+threshold on all three declared modeled rows, closing the tested structural
+stack without opening SC-1b or supplying a neutral recurrence connector.
+
+The frozen immediate strategy predecessor is
+[`directions/ia-directions-14.4.md`](./directions/ia-directions-14.4.md).
 
 The preceding frozen hard-edge epoch is
 [`directions/ia-directions-14.md`](./directions/ia-directions-14.md).

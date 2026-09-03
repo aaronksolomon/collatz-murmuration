@@ -4608,6 +4608,25 @@ Source:
   proper neutral legal descent must change carrier. Source:
   [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
 
+- **Target-covariant boundary-lift law (`XRS-R33`).** — *Proved on every
+  positive coprime legal row for every target residue and nonempty boundary
+  carrier.* The two next bits realize both binary lifts of the target-adjusted
+  prefix state. A suffix refinement realizes only the two nonzero ternary
+  lifts; the zero lift is structurally absent, and the realized lift fixes the
+  next-gap parity. Target translation preserves the relative lift digits but
+  not the target-dependent envelope outcome. Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
+- **Normalized coupled-slack recurrence (`XRS-R34`).** — *Proved on every
+  positive coprime legal row for every hard carrier and compatible child.*
+  The integer low/high envelope budgets update by an oriented prefix debit and
+  radix-two division or by two nonnegative suffix debits and radix-three
+  division. Prefix debits have exact tight-run formulas and are strictly
+  positive when both legal bit-children exist; a one-child debit may vanish.
+  Normalized width contracts, but this alone does not force pre-reconstructive
+  loss. Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
 ### 1.2q Endpoint coverage and synchronization
 
 Source:
@@ -5221,6 +5240,82 @@ Source:
   $(3^v+2^\ell)R<D$. Target-average pair multiplicity is determined by the
   complete cyclic arc census. The centered self-incidence and pair residuals
   have target mean zero; their zero-specific behavior remains open.
+
+- **Coherent-wrap criterion and translation-blind descent firewall
+  (`EIS-R35`).** — *The comparable-wrap criterion is proved on every positive
+  coprime row; the nonidentifiability statement is proved for every finite
+  poset endpoint map into a finite cyclic group.* Comparable equal endpoints
+  are exactly nonempty legal upper-filter deletions whose positive mass is a
+  positive multiple of $D$. For
+
+  ```math
+  \operatorname{NDesc}_f(r)
+  :=\mathbf1_{\{\exists\,\varnothing\ne J\subsetneq I:
+  f(J)=f(I)=r\}},
+  ```
+
+  translation gives
+  $\operatorname{NDesc}_{f+c}(r)=\operatorname{NDesc}_f(r-c)$. Therefore any
+  carrier invariant under $f\mapsto f+c$ cannot determine zero-target neutral
+  descent across all translates when two fibers have different descent
+  status. The theorem covers containment-decorated endpoint differences and
+  collision circuits, but not an absolutely anchored target carrier; it is a
+  method-class nonidentifiability result, not a runtime or undecidability
+  claim. On any connected labeled graph, the complete edge-difference field
+  determines the endpoint map up to one additive constant. The legal-ideal
+  Hasse graph is connected and $E_D(\varnothing)=1$, so adding the canonical
+  empty-ideal anchor reconstructs the entire endpoint map exactly. This makes
+  the absolute-phase boundary sharp but proves no lower bound against a
+  smaller arbitrary anchored carrier. The translation-period subgroup of the
+  descent indicator is the largest subgroup phase ambiguity that a
+  sufficient carrier may forget. The complete $(27,17)$ catalog has $1,298$
+  descent residues and $\gcd(1,298,5,077,565)=1$, so that subgroup is trivial:
+  every proper-modulus or partial-CRT homomorphic phase quotient fails on the
+  translation orbit, and a sufficient group-quotient label needs all $D$
+  classes. This is not a lower bound against nonhomomorphic or tautological
+  compression. Finally, zero-fiber control through neutral descent requires
+  the explicit bridge
+
+  ```math
+  \operatorname{Hit}_{u,z}(D)>0
+  \Longrightarrow
+  d_{E_D}(0)=1.
+  ```
+
+  With that bridge, exclusion of zero-target descent excludes the zero fiber;
+  without it, an isolated zero remains possible. Equivalently, on any finite
+  ideal lattice, universal proper zero descent is possible exactly when the
+  zero fiber is empty. Named subresults are the coherent-wrap criterion
+  (`EIS-R35a`), translation-blind nonidentifiability (`EIS-R35b`), gauge
+  completeness of labeled cover differences (`EIS-R35c`), and the exact
+  translation-period firewall (`EIS-R35d`), the zero-control interface
+  (`EIS-R35e`), and the exact occupancy-period firewall (`EIS-R35f`). The
+  occupancy indicator has the same exact period-group boundary: if the image
+  size is coprime to $D$, every sufficient homomorphic phase label is
+  injective. On the complete $(27,17)$ map,
+
+  ```math
+  |E_D(\mathcal J_{17,10})|=307{,}338,
+  \qquad
+  \gcd(307{,}338,5{,}077{,}565)=1,
+  ```
+
+  so every proper group quotient also fails to identify zero occupancy on its
+  translation orbit. This remains a method-class boundary, not zero
+  exclusion or a lower bound against arbitrary nonhomomorphic carriers.
+
+- **Exact low-length multiplicity and comparability onsets (`EIS-R36`).** —
+  *Proved by exhaustive exact certificates on every canonical legal ideal of
+  every coprime positive row through length $26$, with explicit certified
+  witnesses at lengths $21$ and $27$.* Across $1{,}003{,}719$ ideals through
+  length $26$, the only off-diagonal endpoint collisions are the two
+  incomparable $(21,13,8)$ pairs. The four previously missing rows at
+  lengths $24$--$26$ contain $787{,}474$ ideals and are endpoint-injective.
+  Hence the first endpoint-multiplicity length is exactly $21$, every
+  endpoint fiber is an antichain through length $26$, and the first
+  comparable equal-endpoint pair occurs exactly at length $27$ on
+  $(27,17,10)$. The length-$27$ witnesses are nonzero and do not settle the
+  canonical zero fiber.
 
 ### 1.2r Borel–Hall categorification
 
@@ -6080,6 +6175,19 @@ Source:
   Covering all but at most one vertex per component requires at least
   $u-25=137{,}528{,}045{,}287$ start phases, with the stronger individually
   anchored occupancies $1$, $6$, and $8$. Source:
+  [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
+
+- **Exact pre-onset rank, multiplier, and binary-seam window (`RWZ-R34`).** —
+  *Proved for every full-$D$ neutral upper filter in a coprime legal ideal on
+  $(24,13,11)$, $(25,13,12)$, $(25,14,11)$, and $(26,15,11)$, without
+  cycle-facing or decoded-child hypotheses.* Every possible comparable
+  endpoint collision on these four rows has at least four irredundant filter
+  generators and multiplier $m\le3$. The exact rank-dependent multiplier
+  table leaves only edge signatures $(2,0)$, $(3,0)$, and, solely for
+  $m=3$, $(2,1)$. Modulo $8$, the four-cell low-binary seam then restricts
+  the parent-child pair to five explicit nested seam transitions. The result
+  does not prove that any transition extends to a full legal pair and does
+  not constrain the common absolute endpoint. Source:
   [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
 
 
