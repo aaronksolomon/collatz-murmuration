@@ -28,14 +28,17 @@ index.
 
 ## Active Companion
 
-- [`IA14.5-CDIR-13.md`](./IA14.5-CDIR-13.md) — active coupled-slack survivor
-  game. It converts the exact boundary-lift and normalized two-budget
-  recurrences into a full boundary-grid minimax problem, retaining both an
-  optimal forced-loss policy and the existential worst survivor. The
-  authorized `SG-1` phase completed on the pinned $(27,17,10)$ row with the
-  mixed `SG-1M` disposition; conditional `SG-2` remains theory-first.
+None. IA Direction 16 begins with an agnostic theory survey. A new companion
+opens only after its `IR-C` theorem-defined compute gate is satisfied.
 
 ## Completed Sequence
+
+- [`IA14.5-CDIR-13.md`](./IA14.5-CDIR-13.md) — completed coupled-slack
+  survivor game. `SG-0P` verified the normalized recurrence and `SG-1`
+  completed on the pinned $(27,17,10)$ row with the mixed `SG-1M`
+  disposition. Its exact address and phase consequences are promoted through
+  `XRS-R35`--`XRS-R43`; the unreconciled generic `SG-2` continuation is
+  replaced by the determinant-carry successor.
 
 - [`IA14.4-CDIR-12.md`](./IA14.4-CDIR-12.md) — completed hard-quotient
   envelope frontier. `HQ-1a` retained $2{,}752$ zero false-hard carriers at
@@ -65,6 +68,17 @@ index.
   carrier emerged.
 
 ## Frozen Sequence
+
+- [`IA15-CDIR-15.md`](./IA15-CDIR-15.md) — completed the 48-row conditional
+  prime scout and the exact local `PL-1` absolute-phase neighborhood audit.
+  Zero lay inside the complete nonzero control envelope on the locally
+  endpoint-injective $(116,73,43)$ balls. Full-scale compressed-state and
+  arithmetic-screen phases did not open.
+
+- [`IA14.6-CDIR-14.md`](./IA14.6-CDIR-14.md) — completed the exact `CG-0`
+  full-$D$/all-marginal oracle ceiling and preserved the local `CG-1`
+  observation-fiber audit. Its proper-factor carry continuation is frozen
+  under the prime-window reset.
 
 - [`IA14.3-CDIR-11.md`](./IA14.3-CDIR-11.md) — SC-1a found threshold cubes on
   all three declared modeled rows, closing the tested complete-cover plus

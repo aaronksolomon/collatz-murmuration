@@ -1,6 +1,6 @@
 # Empirical Result Index
 
-Date: 2026-08-10
+Date: 2026-09-04
 Status: active index of reviewed computational evidence
 
 This index complements `theory-result-index.md`.  It contains empirical
@@ -1239,6 +1239,21 @@ No terminal hit occurs in the census.
   (`SSR-E1`)
 - boundary: exactly the stated finite rows; no asymptotic near-injectivity,
   terminal exclusion, random-hash law, or universal carry theorem.
+
+## ER18 — IA integrated finite obstruction and decision boundary
+
+**Class: four exact finite findings on their separately stated domains.**
+
+The consolidated report records `XRS-E1`--`XRS-E2` and `TFT-E1`--`TFT-E2`:
+the full-$D$/proper-marginal gap, prime-typed local phase-gap overlap,
+root/residual excluded-family census, and matched missing-target decision
+frontier.
+
+- canonical empirical report:
+  [`IA16-finite-report.md`](./integer-admissibility/compute-returns/IA16-finite-report.md)
+- boundary: exactly the four stated finite domains; no zero uniqueness,
+  asymptotic row law, prime supply, actual-cycle obstruction, or generic
+  Collatz exclusion.
 
 ## Other tracked research assets
 

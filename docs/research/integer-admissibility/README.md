@@ -19,16 +19,22 @@ excluded legal channel.
   and row-scale transition hypothesis. It is explicitly non-theorem and does
   not replace the active direction.
 - [Compute directions](./compute-directions/) — program-level companion index;
-  [IA14.5-CDIR-13](./compute-directions/IA14.5-CDIR-13.md) is the active
-  coupled-slack survivor game. It retains normalized low/high envelope budgets,
-  exact digit-selected costs, an optimal forced-loss policy, and the
-  existential worst survivor on the boundary grid. The authorized `SG-1`
-  phase completed with the mixed `SG-1M` disposition; conditional `SG-2`
-  extraction and neutral recurrence remain theory-gated.
+  no companion is active under Direction 16. The frozen
+  [IA15-CDIR-15](./compute-directions/IA15-CDIR-15.md) retains the 48-row
+  conditional prime scout and the local absolute-phase target-control overlap.
+  A successor opens only from the theorem-defined `IR-C` gate.
+- [Finite compute report](./compute-returns/IA16-finite-report.md) — compact
+  consolidated `XRS-E1`--`XRS-E2` and `TFT-E1`--`TFT-E2` theory-handoff data;
+  operational history is isolated in its
+  [provenance companion](./compute-returns/IA16-finite-provenance.md).
 - [Endpoint Image Tractability](./endpoint-image-tractability/) —
   recent chronological workspace and EIS theorem layer; its
   local program now isolates covariant boundary residuals and positive legal
   lifting, with growing modulus retained only as a conditioned diagnostic.
+- [Target-Fiber Testing](./target-fiber-testing/) — active small-row
+  experimental workspace comparing zero with generic missing and occupied
+  targets through complete target atlases, analytic certificate spectra, and
+  transcript-level decision--reconstruction frontiers.
 - [Borel–Hall Categorification](./borel-hall-categorification/) — on-hold
   theory workspace. The ordinary Hall/derived closures and the
   standard phasewise lift are exact; the latter is denominator-cleared,
@@ -67,10 +73,12 @@ excluded legal channel.
   canonical physical-cut factorization, and the target-state reconstruction
   and target-phase firewalls. Its anchor convolution isolates the remaining
   full-$D$ target correlation, while scalar recutting, exact-state
-  compression, and phase-blind factor summaries are now closed under
-  Direction 14.2. It owns the active coupled-slack symbolic and finite game
-  under Direction 14.5; `RWZ-R32`--`RWZ-R33` and `XRS-R26` remain exact phase-cover
-  inputs rather than zero-exclusion theorems.
+  compression, and phase-blind factor summaries are closed by
+  `XRS-R23`--`XRS-R24`. It owns the theorem and finite-data inputs selected by the
+  frozen determinant-carry and prime-window programs and by the integrated
+  Direction-16 frontier;
+  `RWZ-R32`--`RWZ-R33` and `XRS-R26` remain exact phase-cover inputs rather
+  than zero-exclusion theorems.
 - [Actual-orbit packing](./actual-orbit-packing/) — audited first theory return
   and cokernel-corrected follow-up from frozen Packet 12, containing the
   local-minimum floor, mod-$3$/valuation packing bounds, nested first-hit
@@ -78,7 +86,7 @@ excluded legal channel.
   identities, and affine trace identity. Its final Direction-10 local strategy
   is frozen in
   [AOP Direction 05](./actual-orbit-packing/directions/AOP-DIR-05.md); it is
-  not a parallel active strategy under Direction 14.2.
+  not a parallel active strategy under the current IA epoch.
 - [Space--scale rigidity](./space-scale-rigidity/) — completed Direction 09
   source for the global legal mask-chain zero fiber, canonical tower
   reconstruction, capacity barrier, and exact small-row activity census.
@@ -97,6 +105,9 @@ excluded legal channel.
   byte-identical construction provenance; the earlier compact first draft is
   frozen as
   [SP14 draft 01](./state-packets/ia-state-packet-14-draft-01.md).
+  Its current post-packet theorem supplement is the cumulative
+  [Packet-14 Theory Delta 02](./state-packets/ia-state-delta-14-02.md), whose
+  sequence number is packet-local and independent of IA direction epochs.
 - [State Packet 13.4](./state-packets/ia-state-packet-13.4.md) — live WIP
   predecessor to Packet 14, not frozen or promoted for use. It includes
   the compact `RE-R2` monodromy dictionary and the audited rational carry-

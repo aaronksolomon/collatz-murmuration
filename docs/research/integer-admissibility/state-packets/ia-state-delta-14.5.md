@@ -9,12 +9,13 @@ Baseline: [`IA State Packet 14`](./ia-state-packet-14.md), retained unchanged
 
 ## 1. Exact Intake Boundary
 
-This delta contains exactly the theorem layer established after Packet 14:
+This delta selectively retains the reusable theorem layer established after
+Packet 14:
 
 ```math
 \boxed{
-\mathrm{EIS\!-\!R35}\text{--}\mathrm{EIS\!-\!R36},\qquad
-\mathrm{RWZ\!-\!R34},\qquad
+\mathrm{EIS\!-\!R35},\qquad
+\left.\mathrm{EIS\!-\!R36}\right|_{\mathrm{nonimplication}},\qquad
 \mathrm{XRS\!-\!R33}\text{--}\mathrm{XRS\!-\!R34}.}
 \tag{D14.5.1}
 ```
@@ -111,20 +112,6 @@ labeled cover-difference field plus this anchor reconstructs $E_D$ exactly.
 Thus unanchored differences lose precisely the global additive phase; the
 complete anchored field is reconstructive.
 
-On the complete canonical $(n,u,z)=(27,17,10)$ endpoint map,
-
-```math
-D=5{,}077{,}565,\qquad
-|\Delta_{E_D}|=1{,}298,\qquad
-\gcd(1{,}298,D)=1.
-\tag{D14.5.9}
-```
-
-Therefore its descent-period subgroup is trivial and no proper-modulus or
-partial-CRT homomorphic phase quotient determines zero descent throughout
-the translation orbit. This is an exact group-quotient nonidentifiability
-statement, not a lower bound against arbitrary nonhomomorphic carriers.
-
 ### 2.3 Zero control and occupancy (`EIS-R35e`--`EIS-R35f`)
 
 For a finite ideal lattice, put
@@ -185,107 +172,27 @@ The analogues of (D14.5.5)--(D14.5.7) hold for occupancy. In particular,
 ```
 
 and every homomorphic phase carrier sufficient for zero occupancy on all
-translates is injective. On the complete $(27,17,10)$ map,
+translates is injective.
 
-```math
-|E_D(\mathcal J_{17,10})|=307{,}338,
-\qquad
-\gcd(307{,}338,5{,}077{,}565)=1,
-\tag{D14.5.16}
-```
+### 2.4 Multiplicity Does Not Force Comparability (`EIS-R36`)
 
-so the occupancy-period subgroup is trivial.
-
-### 2.4 Exact low-length onsets (`EIS-R36`)
-
-Over every canonical legal ideal on every positive coprime row,
+The exact finite certificate is retained only for the structural
+nonimplication it proves:
 
 ```math
 \boxed{
-\min\{n:\exists I\ne J,\ E_D(I)=E_D(J)\}=21,
-\qquad
-\min\{n:\exists J\subsetneq I,\ E_D(J)=E_D(I)\}=27.}
+\exists\text{ a positive coprime row}:\quad
+\left[\exists A\ne B:\ E_D(A)=E_D(B)\right]
+\ \land\
+\left[\forall J\subsetneq I:\ E_D(J)\ne E_D(I)\right].}
 \tag{D14.5.17}
 ```
 
-The only off-diagonal collisions through $n\le26$ are two incomparable
-pairs on $(21,13,8)$. Hence every endpoint fiber is an antichain through
-length $26$; certified comparable equal-endpoint pairs first occur on
-$(27,17,10)$. These onset witnesses have nonzero endpoint and do not decide
-the zero fiber.
+Thus endpoint multiplicity alone does not supply coherent positive mass,
+neutral descent, or a comparable zero pair. The finite onset values and row
+census are not retained.
 
-## 3. Pre-Onset Coherent-Wrap Window (`RWZ-R34`)
-
-Let $J\subsetneq I$, $F:=I\setminus J$, and
-$S_+(F)=mD$ with $m\in\mathbb Z_{>0}$. Let $k$ be the number of irredundant
-minimal generators of $F$. On
-
-```math
-(n,u,z)\in
-\{(24,13,11),(25,13,12),(25,14,11),(26,15,11)\},
-\tag{D14.5.18}
-```
-
-the exact possibilities are
-
-```math
-\boxed{
-\begin{array}{c|c|c}
-(n,u,z)&k&\text{possible }m\\ \hline
-(24,13,11)&4\le k\le7&1\\
-           &8\le k\le10&1,2\\
-(25,13,12)&4\le k\le7&1\\
-           &8\le k\le11&1,2\\
-(25,14,11)&4\le k\le6&1\\
-           &7\le k\le10&1,2\\
-(26,15,11)&4\le k\le6&1\\
-           &7\le k\le9&1,2\\
-           &k=10&1,2,3
-\end{array}}
-\tag{D14.5.19}
-```
-
-Thus $k\ge4$ and $m\le3$. The binary/ternary edge signature is
-
-```math
-\boxed{
-m=1\Rightarrow(\operatorname{edge}_2,\operatorname{edge}_3)=(2,0),
-\quad
-m=2\Rightarrow(3,0),
-\quad
-m=3\Rightarrow(2,0)\text{ or }(2,1).}
-\tag{D14.5.20}
-```
-
-Let
-
-```math
-c_0=(1,u-2),\quad c_1=(1,u-3),\quad c_2=(1,u-4),
-\quad d_2=(2,u-3),
-\tag{D14.5.21}
-```
-
-with $c_0\prec c_1\prec c_2$, $d_2\prec c_1$, and $c_0,d_2$
-incomparable. If $I_3,J_3$ are the restrictions of $I,J$ to these four
-low-binary cells, the complete allowed transition list is
-
-```math
-\boxed{
-\begin{array}{c|c}
-m&J_3\longrightarrow I_3\\ \hline
-1&\varnothing\longrightarrow\{c_0,d_2\}\\
-2&\{c_0\}\longrightarrow\{c_0,d_2,c_1\}\\
- &\{c_0,d_2\}\longrightarrow\{c_0,d_2,c_1,c_2\}\\
-3&\varnothing\longrightarrow\{c_0,d_2,c_1,c_2\}\\
- &\{d_2\}\longrightarrow\{c_0,d_2,c_1\}.
-\end{array}}
-\tag{D14.5.22}
-```
-
-Together with `EIS-R36`, the exact four-row certificate proves that none of
-these necessary types is realized before the length-$27$ comparability onset.
-
-## 4. Boundary-Lift And Slack Laws (`XRS-R33`--`XRS-R34`)
+## 3. Boundary-Lift And Slack Laws (`XRS-R33`--`XRS-R34`)
 
 The `SG-0P`-audited identities are promoted as the following two results.
 

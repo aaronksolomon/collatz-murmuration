@@ -54,21 +54,27 @@ preserved unchanged as
 [`archive/ia-sp14-additive-build.md`](./archive/ia-sp14-additive-build.md),
 and the earlier compact first draft remains frozen separately as
 [`ia-state-packet-14-draft-01.md`](./ia-state-packet-14-draft-01.md).
-The compact
-[`theory delta through IA 14.5`](./ia-state-delta-14.5.md) supplements Packet
-14 with `EIS-R35`--`EIS-R36`, `RWZ-R34`, and the `XRS-R33`--`XRS-R34`
-boundary-lift and normalized-slack laws promoted through `SG-0P`. It contains
-no strategy, probe outcome, or work order and is not a standalone packet or
-external handoff.
+The current cumulative
+[`Packet-14 Theory Delta 02`](./ia-state-delta-14-02.md) supplements Packet 14
+with `EIS-R35`, the structural nonimplication distilled from `EIS-R36`,
+`XRS-R33`--`XRS-R43`, and `TFT-R1`--`TFT-R13`. It contains no row census,
+strategy, probe outcome, or work order and is not standalone. Future theory
+handoffs use Packet 14 plus this delta. The `02` sequence is packet-local and
+independent of IA direction numbering. Its
+[`provenance companion`](./ia-state-delta-14-02-provenance.md) records the
+intake and validation boundary.
 
-The packet line compresses the exact theorem state, retains reviewed finite
-boundaries only at the stated threshold, and presents theorem interfaces
-without importing any research direction. Strategy, priorities, and work
-order stay outside the packet. The goal is not
-maximal compactness or exhaustive repository coverage. The goal is an
-accurate, clear, self-contained account of the full current theorem spine, the
-important open interfaces, and the historical routes whose failure still
-shapes the problem.
+The earlier
+[`theory delta through IA 14.5`](./ia-state-delta-14.5.md) is retained as
+historical chronology. It ends at `XRS-R34` and is superseded by the cumulative
+Delta 02 for future handoffs; its bytes and provenance remain independent.
+
+The packet line compresses the exact theorem state. Open interfaces, broad
+interpretation, strategy, priorities, and work order belong in the active IA
+directions, not in packets or deltas. Empirical findings belong in a compact
+compute report. The goal is an accurate, clear, self-contained account of the
+reusable theorem spine and exact mathematical scope boundaries, not exhaustive
+repository coverage. This policy is prospective: Packet 14 remains unchanged.
 
 ## Current Target
 
@@ -76,16 +82,15 @@ A current state packet is:
 
 - **self-contained:** every retained nonstandard symbol, hypothesis, domain,
   and conclusion is defined in the packet;
-- **theory-first:** proved and conditional theoretical structure receives the
-  fullest treatment; empirical material is retained only where it materially
-  changes the theoretical state;
+- **theory-only:** retain proved and conditional theoretical structure and
+  exact mathematical countertheorems; exclude empirical observations;
 - **formula-first:** use compact mathematical statements whenever they express
   the result more clearly and economically than prose;
 - **spine-complete:** retain the whole live theorem spine, including inherited
   results still used by the current layer; do not mistake historical age for
   mathematical obsolescence;
-- **historically guarded:** retain false, closed, or insufficient routes at
-  the weakest exact boundary needed to prevent their accidental reuse;
+- **historically guarded:** retain a false or closed route only as an exact
+  mathematical nonimplication, counterexample, or theorem boundary;
 - **request-neutral and agnostic:** contain no work order, preferred next
   theorem, computational program, or instruction to preserve the current
   research architecture;
@@ -93,12 +98,11 @@ A current state packet is:
   priority, workstream state, compute phase, or preferred route. Directions
   may cite a packet as theory context; a packet must not cite a directions
   file or depend on one for meaning;
-- **boundary-complete:** state every materially distinct unresolved theorem
-  interface and classify explored routes as open, conditionally available,
-  insufficient, false, closed, or analytically unavailable at an exact
-  declared scope, without converting that classification into a work plan;
+- **scope-complete:** state the hypotheses, conclusion, and exact
+  nonimplication boundary of every retained theorem without listing open
+  interfaces or research routes;
 - **status-disciplined:** distinguish proved, imported proved,
-  computer-assisted proved, conditional, empirical, open, and negative
+  computer-assisted proved, conditional, falsified, and negative mathematical
   statements; and
 - **internally consumable:** a theory agent need not inspect the repository,
   an earlier packet, a prior conversation, or the provenance companion to
@@ -153,15 +157,15 @@ Major modular packets should keep these section numbers stable:
    used across multiple workspace modules.
 2. **Workspace Modules.** Present the current theorem state by mathematical
    workspace. Each subsection states the workspace domain, active imports,
-   compact formulas, exact nonclaims, and exported interface. New workspaces
+   compact formulas, exact nonclaims, and reusable conclusions. New workspaces
    become new subsections of Section 2.
 3. **Compact Inactive And Failed-Route Register.** Record obsolete,
    insufficient, false, paused, or superseded routes only at their exact
    mathematical stopping boundary, preferably as $A\not\Longrightarrow B$,
    $A\Longleftrightarrow B$, or a finite certified exception.
-4. **Current Open Interfaces.** State the surviving open mathematical
-   interfaces as exact implications, missing relations, or target predicates.
-   Do not include priorities, work order, or strategy recommendations.
+4. **Theory Scope Boundary.** State only exact nonimplications, conditional
+   hypotheses, and theorem-scope exclusions needed to prevent misuse. Current
+   open interfaces and higher-level perspective belong in IA directions.
 
 Minor packet descendants may retain an older structure when rewriting would
 create more risk than value. A major rebuilt packet should use the fixed
@@ -177,8 +181,8 @@ it. Ask:
 3. Does the statement give an equation, inequality, cardinality, quantified
    existence or nonexistence claim, equivalence, or exact scope boundary?
 4. Is its result code only provenance, rather than missing context?
-5. Is it important to the current theorem spine, an open interface, or a
-   route that must remain closed?
+5. Is it a reusable theorem statement or an exact mathematical boundary that
+   must remain closed?
 
 Use these dispositions:
 
@@ -208,9 +212,8 @@ merely to shorten the document.
   content.
 - Compress negative history aggressively, but retain the actual failed
   implication, counterfamily or witness, and the boundary not refuted.
-- Do not retain a census merely because it was performed. Retain it only if
-  its exact outcome constrains interpretation of a live theorem or prevents a
-  false inference.
+- Do not retain a census or other empirical observation. Supply it separately
+  in the compact theory-handoff compute report.
 - Do not copy proofs systematically. Include only the algebra needed to state
   the result and make its dependencies or scope intelligible; canonical proofs
   remain in results and proof files.

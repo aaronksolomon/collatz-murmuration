@@ -1,36 +1,47 @@
 # Integer Admissibility — Current Directions
 
-Date: 2026-09-02
+Date: 2026-09-04
 
-Administrative updates: through 2026-09-02
+Administrative updates: through 2026-09-04
 
 Status: stable pointer; not a theorem statement
 
 The active IA strategy is
-[`directions/ia-directions-14.5.md`](./directions/ia-directions-14.5.md).
+[`directions/ia-directions-16.md`](./directions/ia-directions-16.md).
 
-Direction 14.5 turns the completed hard-quotient frontier into an exact
-coupled-slack survivor game. Prefix refinements debit one of two normalized
-integer envelope budgets, suffix refinements either encounter a missing
-ternary lift or debit both budgets, and the active question is minimax: forced
-proper loss versus an adversarial near-reconstructive chain. The neutral
-recurrence lane remains theory-gated.
+Direction 16 reintegrates the broad Direction-14 row-closure landscape. Its
+peer fronts are zero-selective absolute-phase geometry, structural severity,
+typed neutral recurrence, and decision--reconstruction complexity. The prime
+full-$D$ actual-window corner from Direction 15 is retained as a mandatory
+transfer gate for generic cycle closure, not as the sole discovery program.
 
-The active compute companion is
-[`IA14.5-CDIR-13`](./compute-directions/IA14.5-CDIR-13.md). It specifies both
-the controller's optimal forced-loss policy and the existential longest
-survivor on the complete boundary grid. The authorized `SG-1` phase completed
-with the mixed `SG-1M` disposition; conditional `SG-2` remains theory-first
-and is not authorized. Every concrete phase still requires separate explicit
-user authorization.
-
-The frozen immediate compute predecessor is
-[`IA14.3-CDIR-11`](./compute-directions/IA14.3-CDIR-11.md). SC-1a met its
-threshold on all three declared modeled rows, closing the tested structural
-stack without opening SC-1b or supplying a neutral recurrence connector.
+There is no active compute companion. The next node is an agnostic theory
+survey using Packet 14, its cumulative Theory Delta 02, and the consolidated
+finite compute report. A new compute direction opens only after the
+theorem-defined `IR-C` gate is satisfied.
 
 The frozen immediate strategy predecessor is
-[`directions/ia-directions-14.4.md`](./directions/ia-directions-14.4.md).
+[`directions/ia-directions-15.md`](./directions/ia-directions-15.md). Its
+two-scale discipline and prime-window boundary survive as the `IR-T` transfer
+gate.
+
+The frozen immediate compute predecessor is
+[`IA15-CDIR-15`](./compute-directions/IA15-CDIR-15.md). It completed the local
+prime scout and absolute-phase neighborhood audit; no full-scale phase opened.
+
+The preceding frozen determinant-carry strategy is
+[`directions/ia-directions-14.6.md`](./directions/ia-directions-14.6.md), with
+its frozen companion
+[`IA14.6-CDIR-14`](./compute-directions/IA14.6-CDIR-14.md).
+
+The preceding completed compute companion is
+[`IA14.5-CDIR-13`](./compute-directions/IA14.5-CDIR-13.md). Its exact
+coupled-slack game completed with `SG-1M`; the subsequent theorem layer proves
+the complete-traversal membership boundary and supplies determinant-phase,
+factor-lift, critical-edge, phase-compression, and two-root method limits.
+
+The preceding frozen strategy is
+[`directions/ia-directions-14.5.md`](./directions/ia-directions-14.5.md).
 
 The preceding frozen hard-edge epoch is
 [`directions/ia-directions-14.md`](./directions/ia-directions-14.md).
@@ -115,7 +126,7 @@ The retained `AOP-R1`--`AOP-R43` layer is governed by the
 Its final Direction-10 local strategy is frozen in
 [`AOP Direction 05`](./actual-orbit-packing/directions/AOP-DIR-05.md),
 which refined Direction 10 Route C and debt `IA-10/D3`. It is not an active
-parallel strategy under Direction 14.2; its fixed/sublinear-core boundary is
+parallel strategy under Direction 16; its fixed/sublinear-core boundary is
 retained only as terminal containment input.
 
 Governing results files and the

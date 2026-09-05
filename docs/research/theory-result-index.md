@@ -4627,6 +4627,99 @@ Source:
   loss. Source:
   [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
 
+- **Mixed-radix path envelopes and endpoint addresses (`XRS-R35`).** —
+  *Proved on every positive coprime legal row for every nonempty boundary
+  carrier and finite legal refinement tree.* Accumulated endpoint debits give
+  the exact pullback of every descendant envelope as one integer arithmetic
+  progression. Exact endpoint addresses obey a disjoint binary/ternary radix
+  recursion, and every carrier-dependent SG payoff factors through the
+  normalized query $q$. A complete traversal decides
+  $q\in\operatorname{Addr}_M(C)$ and therefore becomes exact endpoint
+  membership; proper content requires an earlier path-envelope miss. Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
+- **Envelope no-middle and exact-state anti-recurrence (`XRS-R36`).** —
+  *Proved on every positive coprime legal row in the coupled-slack carrier
+  domain.* Target queries form one step-$D$ progression inside the normalized
+  envelope. Width $W\ge D-1$ makes every target present, while $W<D$ permits
+  at most one query per target; hence interval size cannot omit one target
+  while another retains multiple queries. A nonempty path of total radix
+  greater than one cannot repeat a positive-width exact slack pair. The
+  projective ratio obeys
+  $\theta'=(\theta-\alpha)/(1-\alpha-\beta)$ on positive-width children,
+  without asserting an invariant projective type. Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
+- **Determinant-phase shrinking targets and leaf certificates (`XRS-R37`).**
+  — *Proved on every positive coprime legal row for finite legal refinement
+  trees; the actual-cycle window is proved conditional on the imported
+  verified basin.* The target phase modulo every $Q\mid D$ follows an exact
+  child-affine recurrence. A root target is absent if every leaf has width
+  below a possibly leaf-dependent divisor $Q_h\mid D$ and its least target
+  phase exceeds that width. For a quotient window $B\le x\le U$, the sharp
+  carrier pinning condition is $M>U-B$; the theorem constructs no uniform
+  rejecting policy. Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
+- **Critical internal-edge phase firewall (`XRS-R38`).** — *Proved for every
+  internal completion-lattice cover edge in a positive coprime boundary
+  carrier.* An edge of size
+  $\Delta_t=2^{p_t-1}3^{u-1-t}\ge MD$ forces normalized carrier width at
+  least $D$, so the envelope remains target-universal. Every internal edge in
+  a target-selective carrier satisfies the resulting exact boundary-depth/
+  bridge-height inequality. The theorem does not force such edges to exist or
+  prove a global freezing contradiction. Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
+- **Two-root determinant and slack coupling (`XRS-R39`).** — *Proved for
+  every binary split and synchronized pair of target-zero boundary carriers.*
+  For $W=PV$, $|P|=j$, and $|P|_1=k$,
+  $2^j\rho(VP)-3^k\rho(PV)=D\rho(P)$. A common zero therefore obeys an exact
+  two-root quotient equation, an explicit necessary quotient interval, and
+  coupled low/high slack equations. The $j=1$ specialization recovers the
+  existing adjacent-rotation detector; no root-selection or strict coupled
+  contraction theorem is claimed. Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
+- **Determinant-factor lift capacity and refinement (`XRS-R40`).** — *Proved
+  on positive coprime boundary carriers for coprime factor pairs $Q,R>1$ with
+  $QR\mid D$.* Allowing the leaf factor to equal $D$ makes factor-adaptive
+  rejection exactly equivalent to full-$D$ leaf rejection. Proper composite
+  factors can nevertheless reject an interval when every prime marginal
+  hits. The joint CRT lift digit has an exact interval-capacity test and an
+  affine boundary-refinement cocycle. Exact factor lift reconstructs the
+  composite phase; no one-sided bound or uniform policy is claimed. Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
+- **Critical-edge structural limits and rank width (`XRS-R41`).** — *Proved
+  for positive coprime boundary-completion carriers.* An explicit infinite
+  fixed-support family has normalized width below $D$, unbounded variable
+  count, and no supercritical realized edge, disproving the bare structural
+  near-reconstruction implication. Its hard quotient is $x=1$, so the
+  actual-cycle-window strengthening remains open. Generally, variable count
+  is bounded by lattice rank diameter and normalized width, with a further
+  exact critical-depth coordinate bound. Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
+- **Exponential legal-cube phase-quotient lower bound (`XRS-R42`).** —
+  *Proved on $(n,u,z)=(2u-1,u,u-1)$ for $u\ge7$, across every translated
+  endpoint target.* A legal cube has $2^{u-4}$ distinct endpoint residues and
+  trivial occupancy-period subgroup. Any homomorphic phase quotient deciding
+  exact occupancy throughout the translation orbit is therefore injective
+  and has at least $D$ states. This is an all-target method bound, not a
+  fixed-zero lower bound. Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
+- **Two-root projection contraction and aligned no-gain family (`XRS-R43`).**
+  — *Proved for arbitrary binary blocks and finite marginal integer state
+  sets.* Exact contraction is measured against the relevant marginal
+  projection, not the larger marginal. Canonical parity-cylinder progressions
+  give scalable pairs on which the affine block map is bijective and the
+  two-root identity yields no contraction. This is a block-arithmetic method
+  limit, not a synchronized legal-carrier or actual-window counterfamily.
+  Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
 ### 1.2q Endpoint coverage and synchronization
 
 Source:
@@ -5316,6 +5409,141 @@ Source:
   comparable equal-endpoint pair occurs exactly at length $27$ on
   $(27,17,10)$. The length-$27$ witnesses are nonzero and do not settle the
   canonical zero fiber.
+
+### 1.2q.1 Target-fiber positive-mass connector
+
+Source:
+[`target-fiber-testing-results.md`](integer-admissibility/target-fiber-testing/target-fiber-testing-results.md).
+
+- **Exact cell-transcript interval (`TFT-R1`).** — *Proved on every positive
+  coprime row.* Cell-membership observations define forced ideals
+  $A_\tau\subseteq B_\tau$, and their compatible legal bridges are exactly
+  the ideal-lattice interval
+  $[A_\tau,B_\tau]\cong J(B_\tau\setminus A_\tau)$. Positivity gives exact
+  mass extrema $S_+(A_\tau)$ and $S_+(B_\tau)$; bridge reconstruction occurs
+  exactly when their mass width is zero.
+
+- **Absolute-phase mass-interval certificate (`TFT-R2`).** — *Proved on
+  every positive coprime row.* For
+  $t_D(a)=[\kappa_D^{-1}(a-1)]_D$ and
+  $W_\tau=S_+(B_\tau)-S_+(A_\tau)$,
+
+  ```math
+  [t_D(a)-S_+(A_\tau)]_D>W_\tau
+  \Longrightarrow a\notin E_D(\mathcal B_\tau).
+  ```
+
+  The certificate is decision-independent and occupancy-blind. A transcript
+  admits exactly $\min(D,W_\tau+1)$ target phases and
+  $|\mathcal B_\tau|\le W_\tau+1$.
+
+- **Reconstruction completion boundary (`TFT-R3`).** — *Proved on every
+  positive coprime row.* Unrestricted full cell-query trees reject exactly
+  the absent endpoint targets, but may do so by reconstructing every bridge.
+  A proper leaf must retain a nonempty free-cell poset and positive mass
+  width. On an endpoint-injective row, endpoint and bridge reconstruction
+  coincide at every transcript.
+
+- **Exact decision--reconstruction game (`TFT-R4`).** — *Proved on every
+  positive coprime row.* Cell queries give two strict ideal-interval children,
+  mass misses terminate with their retained bridge count, and nonrejecting
+  singletons have value zero. The exact maximin recurrence has root value
+  zero for occupied targets, value one exactly when every complete rejecting
+  tree has a reconstructive leaf, and value at least two exactly when a
+  complete bridge-nonreconstructive mass-miss tree exists.
+
+- **Incident-edge properness criterion (`TFT-R5`).** — *Proved on every
+  positive coprime row.* A legal ideal has a proper mass-miss interval
+  neighborhood exactly when it is incident to a rejecting Hasse edge. Hence
+  one vertex with no rejecting incident edge forces every complete rejecting
+  tree for an absent target to have a reconstructive leaf. Rejecting-edge
+  coverage of every vertex is necessary, but not sufficient, for a proper
+  decision-tree partition.
+
+- **Root-excluded target family (`TFT-R6`).** — *Proved on every positive
+  coprime row.* The full legal mass width has the exact row formula
+
+  ```math
+  S_+(P)=\frac{\rho_{\mathrm{mech}}-(3^u-2^u)}4.
+  ```
+
+  The targets rejected before any cell query are exactly
+  $\{1+\kappa_Dt\bmod D:S_+(P)<t<D\}$, with cardinality
+  $D-\min(D,S_+(P)+1)$. Every such target has empty fiber and maximum
+  decision--reconstruction game value, so it cannot supply a neutral descent
+  or a second canonical zero ideal, even after translating its label to zero.
+
+- **Single-cell incomparability gap (`TFT-R7`).** — *Proved on every positive
+  coprime row with $S_+(P)<D$.* Querying a cell $g$ leaves the two absolute
+  mass hulls $[0,S_+(P)-S_+(P_{\ge g})]$ and
+  $[S_+(P_{\le g}),S_+(P)]$. Their internal target gap has exact size
+
+  ```math
+  \max\{0,s_+(g)-S_+(P_{\parallel g})-1\}.
+  ```
+
+  Every target in that gap has a complete one-query mass-miss certificate;
+  its decision--reconstruction value is at least the smaller of the two
+  query-leaf populations. Thus cell dominance over the total incomparable
+  mass gives an absolute-phase residual-hole family strictly before full
+  endpoint reconstruction.
+
+- **Frobenius-top reconstructive gap (`TFT-R8`).** — *Proved on every
+  subcritical-width positive coprime row with nonempty gap poset.* The
+  Frobenius number $F_{u,z}=uz-u-z=\Phi(1,1)$ is the unique maximal cell,
+  has mass $2^{u-3}$, and gives the universal one-cell phase gap
+
+  ```math
+  \{S_+(P)-2^{u-3}+1,\ldots,S_+(P)-1\}.
+  ```
+
+  Its positive query leaf is the singleton full ideal, so this family is
+  necessarily reconstructive.
+
+- **Bounded-depth family recurrence (`TFT-R9`).** — *Proved for every
+  positive coprime row, retained bridge floor $q\ge1$, and depth $h\ge0$.*
+  The set of targets admitting a depth-$h$ complete mass-miss tree is the
+  union of the current mass-miss family with, over every next cell query, the
+  intersection of the two child families. Membership is equivalent to a
+  rejecting tree whose leaves all retain at least $q$ bridges, and the union
+  over finite depths is exactly the threshold $V_a(A,B)\ge q$ in `TFT-R4`.
+
+- **Root hole--upper-filter duality (`TFT-R10`).** — *Proved on every
+  subcritical-width positive coprime row.* For each root-allowed target,
+  $r_D(a):=S_+(P)-t_D(a)$ is attained by an upper filter exactly when $a$ is
+  attained by a canonical legal ideal. Hence residual endpoint holes are
+  exactly the missing upper-filter masses under affine reversal. This
+  reframes zero exclusion as avoidance of one prescribed absolute mass but
+  gives no zero-specificity or bounded-complexity certificate.
+
+- **Complemented deficit-game conjugacy (`TFT-R11`).** — *Proved on every
+  subcritical-width positive coprime row.* The ideal interval $[A,B]$ is
+  carried by complementation to the upper-filter interval
+  $[P\setminus B,P\setminus A]$; its mass hull is reflected around
+  $S_+(P)$, cell-query replies are interchanged, and compatible populations
+  are preserved. Hence the entire bounded-depth family recurrence is exactly
+  conjugate to upper-filter mass avoidance in the deficit coordinate. No
+  query-depth growth bound follows from the conjugacy alone.
+
+- **Two-slack separator and exact adversary recurrence (`TFT-R12`).** —
+  *Proved on every subcritical-width positive coprime row.* At an
+  upper-filter interval $C\subseteq G$, a free-cell query rejects a target
+  mass on both replies exactly when its forced lower increment and forced
+  upper decrement exceed the target's two current hull slacks. The De Morgan
+  dual recurrence selects a surviving reply for every controller query and
+  is equivalent to nonmembership in the depth-$h$, $q=1$ target family. It
+  gives exact finite-depth lower-bound certificates but no uniform depth
+  estimate.
+
+- **Fixed-pivot boundary criterion (`TFT-R13`).** — *Proved on every
+  subcritical-width positive coprime row.* A single legal ideal $J$ supplies
+  an adversary against every transcript of depth at most $h$ exactly when
+  the largest down-set mass generated by at most $h$ maximal cells of $J$
+  stays below the target phase and the largest up-set mass generated by at
+  most $h$ minimal cells of its complement stays below the complementary
+  deficit. At depths covering both boundary antichains this is possible only
+  for an occupied target. Failure at smaller depth proves adaptivity is
+  essential but does not end the full adversary game.
 
 ### 1.2r Borel–Hall categorification
 
