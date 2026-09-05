@@ -22,7 +22,8 @@ append-only work and formal proof files:
 - **Supporting evidence:** a probe outcome that has not crossed either result
   promotion threshold; it remains in `working_data/` and the work ledger.
 - **Empirical result:** a reviewed computational finding promoted to a
-  workspace `*-emp-results.md` file and the empirical result index.
+  workspace empirical-results file or consolidated program-level compute
+  report and the empirical result index.
 - **Theoretical result:** an analytic/symbolic theorem, or an exceptional
   closure-critical or landmark exact certificate, promoted to a standard
   results file and the theory result index.
@@ -172,7 +173,7 @@ Use this promotion test:
 | Destination | Required threshold |
 |---|---|
 | `working_data/` + work ledger | Default for every probe, census, sample, diagnostic, and supporting certificate. |
-| `*-emp-results.md` + empirical index | A reviewed structural finding that future theory agents are expected to need over the long term, but that is not itself an exceptional theorem-level certificate. |
+| Empirical-results layer + empirical index | A reviewed structural finding that future theory agents are expected to need over the long term, but that is not itself an exceptional theorem-level certificate. Use a workspace file or consolidated program-level compute report. |
 | Standard results file + theory index | An exact certificate that is closure-critical or landmark: it directly discharges a named necessary closure-proof obligation, or proves a novel major bound/exhaustive exclusion. |
 
 Choose the highest threshold actually justified, and do not duplicate one
@@ -185,10 +186,13 @@ finding across the empirical and theoretical result stacks.
   closure-critical or landmark threshold.
 - **Empirical-results file:** `<workspace-folder-name>-emp-results.md`, reserved
   for reviewed computational findings that future theory agents are expected
-  to need as durable structural constraints, with exact domains, methods, raw
-  artifacts, and reproducibility paths. Routine probes remain in work and
-  `working_data/` summaries. Exceptional theorem-level certificates instead
-  belong in the standard results file.
+  to need as durable structural constraints. Its mathematical body contains
+  exact domains, predicates, values, essential statistics, and only minimal
+  critical interpretation; a separate provenance companion carries methods,
+  raw artifacts, hashes, and reproducibility paths. A program-level handoff may
+  consolidate promoted findings from several owning workspaces into one report.
+  Routine probes remain in work and `working_data/` summaries. Exceptional
+  theorem-level certificates instead belong in the standard results file.
 - **Proof file:** numbered formal assembly, explicit imports, and live proof
   debts.
 - **Directions file:** current priorities and conjectural routes.
@@ -221,7 +225,7 @@ file, not here. Everything below both thresholds remains only in
 `working_data/` and the active work ledger and receives no stable result label
 or index entry.
 
-Every entry uses this order:
+Every entry or consolidated program section uses this order:
 
 1. **Status:** `Empirical — exhaustive on the stated finite domain` or
    `Empirical — sampled`.
@@ -233,15 +237,20 @@ Every entry uses this order:
    population and sampling frame, $n$, estimate, uncertainty interval or
    standard error, confidence/credible level and method, and material
    exclusions. Include counterexamples in the statement when they invalidate
-   a reusable inference. This block is the state-packet import interface; it
+   a reusable inference. This block is the theory-handoff import interface; it
    must not depend on later procedural prose.
-3. **Question and definitions:** the exact predicate and quantities measured.
-4. **Domain:** complete parameter bounds, exclusions, sample construction, and
-   random seed where applicable.
-5. **Method:** exact versus floating arithmetic, algorithm, tool, and command.
-6. **Artifacts:** durable raw CSV/JSONL, log, plot, and summary paths.
-7. **Interpretation:** only the durable research significance and any fuller
-   scope boundary needed beyond the compact statement.
+3. Any indispensable definition not already present in the statement.
+4. At most two or three material cases, only when they expose structure not
+   visible in the aggregate values.
+5. **Critical note:** only a non-obvious interpretation or non-extrapolation
+   boundary needed to prevent misuse; omit it when the formulas suffice.
+
+Do not include method narrative, arithmetic-model detail, tools, commands,
+raw paths, hashes, logs, or audit history in the mathematical report. Put them
+in a separately named provenance companion. For a theory handoff or program
+checkpoint, prefer one compact consolidated report over separate mathematical
+reports whose only distinction is workspace or run provenance. Raw artifacts
+and operational manifests remain with their owning workspaces.
 
 Do not duplicate ordinary work-ledger probe summaries. Promote only after a
 multi-run or completed computation round has been reviewed for definitions,

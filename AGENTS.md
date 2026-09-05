@@ -194,10 +194,11 @@ uv run pytest tests/test_probe_<name>.py -v
   manifest and add one compact factual work-ledger entry. If a separate
   intermediate return is needed, put it in the workspace `compute-returns/`
   folder and follow the established APS format: compact mathematical compute
-  statement, exact statistics, selected interesting cases if any, and
-  artifacts/scope boundary. Include no interpretation, proof-route choice, or
-  strategic recommendation. Create a file under `prompts/` only when the user
-  explicitly requests an external-agent handoff.
+  statement, exact statistics, selected interesting cases if any, and scope
+  boundary. Keep operational provenance in the manifest or a separate
+  provenance companion. Include no proof-route choice or strategic
+  recommendation. Create a file under `prompts/` only when the user explicitly
+  requests an external-agent handoff.
 - For plots: save PNGs under `working_data/`; link from the relevant research note.
 
 **Research terminology**
@@ -208,7 +209,8 @@ uv run pytest tests/test_probe_<name>.py -v
 - An unpromoted outcome is **supporting evidence** and remains in
   `working_data/` plus the active work ledger.
 - **Empirical result** is reserved for a computational finding promoted to a
-  workspace `*-emp-results.md` file and the empirical result index.
+  workspace empirical-results file or consolidated program-level compute
+  report and the empirical result index.
 - **Theoretical result** is reserved for an analytic/symbolic theorem or an
   exceptional closure-critical or landmark exact certificate promoted to a
   standard results file and the theory result index.
@@ -265,8 +267,10 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   an explicitly named current state packet. The complete material supplied to
   GPT Pro must define the current symbols and problem, exact proved imports
   with hypotheses, open claims, known false routes, finite-data scope, and
-  relevant artifact references. It must not assume repository access, prior
-  chat, or local shorthand.
+  any relevant compact theory-handoff compute report. Do not attach operational
+  provenance or raw-artifact inventories unless the task is a reproduction or
+  audit. The handoff must not assume repository access, prior chat, or local
+  shorthand.
 - Prefer a compact task prompt plus the current canonical state packet when
   that packet already supplies the needed context. Do not copy or edit the
   canonical packet merely to package a handoff.
@@ -304,9 +308,11 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 - The complete theory-agent handoff—prompt alone or prompt plus its explicitly
   named state packet—must be self-contained. Include current symbols and
   problem definition, exact proved imports with hypotheses, open claims, known
-  false routes, finite-data scope, and links or embedded summaries for the
-  relevant raw artifacts. Do not assume the theory agent can inspect the
-  repository or reconstruct prior conversation.
+  false routes, finite-data scope, and the relevant compact theory-handoff
+  compute report. Raw paths, commands, hashes, logs, implementation details,
+  and audit history belong in a separate provenance companion and are omitted
+  unless the theory task concerns reproducibility. Do not assume the theory
+  agent can inspect the repository or reconstruct prior conversation.
 - Keep computation agnostic.  A probe answers a stated structural question and
   reports exact definitions, domain, outputs, and counterexamples; its report
   must not choose the next proof route or infer program architecture.  Codex
@@ -344,11 +350,11 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   certificates in the theoretical results stack only when they discharge a
   named necessary obligation in an active closure proof or establish a novel,
   major standalone bound or exhaustive exclusion. Put other durable,
-  program-shaping computational findings in the workspace empirical-results
-  file and `docs/research/empirical-result-index.md`; keep supporting
-  computations only in `working_data/` and the active work ledger. Update
-  program strategy and program-level navigation only during an explicit
-  reconciliation pass.
+  program-shaping computational findings in a workspace empirical-results file
+  or one consolidated program-level compute report and in
+  `docs/research/empirical-result-index.md`; keep supporting computations only
+  in `working_data/` and the active work ledger. Update program strategy and
+  program-level navigation only during an explicit reconciliation pass.
 - For a major program reset, first preserve a compact dated snapshot of the
   received synthesis and claim statuses. Then update the program direction
   and its stable program-level pointer without rewriting earlier append-only
@@ -373,6 +379,16 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 
 **Research document types**
 
+- **State packets and theory deltas** are pure-theory handoff layers. They
+  contain only exact definitions, hypotheses, and proved, conditional, or
+  materially falsified mathematical statements needed for theorem use. They
+  do not contain open interfaces, research debts, priorities, routes, broad
+  landscape interpretation, or empirical observations. Those belong in the
+  active directions file. State-packet and delta numbering is independent of
+  direction epochs. Write formula-first and omit discussion unless a minimal
+  truth-critical scope or nonimplication note is not evident from the formulas.
+  Apply this boundary prospectively; do not rewrite frozen or explicitly
+  preserved packets merely to conform.
 - **Work files** are collaborative, append-only ledgers.  Begin with a seed
   context/intro section, then add sequentially numbered entries at EOF; do not
   rewrite earlier entries to reconcile later work.  When a ledger becomes too
@@ -414,20 +430,26 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
   `docs/research/results-file-standard.md`.  State at the top of every new
   results file that it follows that standard, including its stable-label,
   status, scope, derivation, and reusable-named-subresult rules.
-- **Empirical-results files** are named
-  `<workspace-folder-name>-emp-results.md` and contain only reviewed
-  computational findings that future theory agents are expected to need as
-  durable structural constraints. Immediately after its status, each entry
-  begins with a literal `**Result Statement.**` block giving the exact finite
-  or sampled domain, measured predicate or statistic, numerical conclusion
-  (with uncertainty for samples), and non-extrapolation boundary in maximally
-  compact mathematical/statistical form. Definitions, method, arithmetic
-  model, raw artifacts, and reproduction details follow. Routine probes,
-  exploratory panels, per-run observations, generic no-counterexample
-  searches, and computations that merely motivated the next step remain in
-  `working_data/` summaries and the active work ledger. Do not create one
-  empirical-results entry per run. Exceptional theorem-level exact
-  certificates belong in the standard results file instead; all other
+- **Theory-handoff compute reports** contain only the exact computed domain and
+  predicate, exact values in mathematical notation, relevant statistics, at
+  most two or three material cases, and the minimum non-obvious interpretation
+  or non-extrapolation boundary. They omit commands, paths, hashes, logs,
+  implementation narrative, audit history, and strategy. Put that material in
+  a separate provenance companion. Prefer one consolidated report for a
+  handoff or program checkpoint even when the raw runs have different
+  workspace owners; do not split the mathematical report merely to mirror run
+  provenance.
+- **Empirical-results files** contain reviewed computational findings that
+  future theory agents are expected to need as durable structural constraints.
+  Use the theory-handoff compute-report body standard: exact domain, predicate,
+  values, essential statistics, up to three material cases, and only critical
+  non-obvious interpretation. Keep method, arithmetic model, tools, commands,
+  raw artifacts, hashes, and reproduction details in a separate provenance
+  companion. Routine probes, exploratory panels, per-run observations,
+  generic no-counterexample searches, and computations that merely motivated
+  the next step remain in `working_data/` summaries and the active work ledger.
+  Do not create one empirical-results entry per run. Exceptional theorem-level
+  exact certificates belong in the standard results file instead; all other
   computations below the durable empirical threshold receive no result or
   index entry.
 - **Proof files** formalize established results with numbered proof steps and
@@ -438,13 +460,15 @@ Keep prompts naive and open-ended by default. Do not preload a subagent with the
 - **Directions files** are the current forward-looking synthesis for a research
   program, layer, or domain.  Keep them standalone enough to orient new work;
   distinguish imported proved results from conjectural routes, state interfaces
-  and priorities, include the active outcome tree and its worst-complexity
-  branches, and link the governing work/results/proof files. A linear work
-  order is sufficient only where each predecessor leaves a single justified
-  continuation. Date and label the file's status, and archive superseded
-  directions rather than leaving multiple files marked current. A workspace
-  without sequential direction epochs may update its current file in place for
-  minor clarifications only.
+  and priorities, preserve the higher-level landscape interpretation, include
+  the active outcome tree and its worst-complexity branches, and link the
+  governing work/results/proof files. Directions are the authoritative home of
+  open interfaces and program perspective; state packets do not mirror them. A
+  linear work order is sufficient only where each predecessor leaves a single
+  justified continuation. Date and label the file's status, and archive
+  superseded directions rather than leaving multiple files marked current. A
+  workspace without sequential direction epochs may update its current file in
+  place for minor clarifications only.
 - For a fast-moving local research workspace, keep its established directions
   filename as a stable pointer and place sequential active epochs such as
   `directions/<workspace>-directions-01.md` under a local `directions/`
