@@ -2,18 +2,21 @@
 
 Date: 2026-09-02
 
-Status: active theorem-delta IA strategy; `SG-0P` symbolic audit and the
-authorized `SG-1` compute completed; `SG-1M` outcome recorded pending an
-explicit strategy reconciliation; neutral recurrence remains theory-gated
+Status: frozen 2026-09-03 after the post-SG theorem and carry-game
+reconciliation
+
+Successor:
+[`IA Direction 14.6`](./ia-directions-14.6.md)
 
 Frozen predecessor:
 [`IA Direction 14.4`](./ia-directions-14.4.md)
 
-Active compute companion:
+Completed compute companion:
 [`IA14.5-CDIR-13`](../compute-directions/IA14.5-CDIR-13.md)
 
-Recorded branch: `SG-1`, now completed with a mixed finite outcome pending
-reconciliation. The target-covariant binary-lift completeness, suffix
+Recorded branch: `SG-1` completed with a mixed finite outcome; its post-SG
+theorem handoff is reconciled by Direction 14.6. The target-covariant
+binary-lift completeness, suffix
 missing-lift law, and normalized two-budget envelope recurrence in Entries
 30--31 of the
 [XRS work ledger](../cross-row-structure/cross-row-structure-work.md) passed the

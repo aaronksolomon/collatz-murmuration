@@ -286,6 +286,14 @@ survive the largest number of exact, nonredundant necessary conditions. An
 average-case trend is secondary unless a theorem transfers it to that
 survivor class.
 
+The adversarial domain is the intersection of the strongest simultaneously
+applicable conditions, not a list of separate stress panels. In particular,
+if determinant factorization removes a proposed state, then a factor-poor or
+prime determinant must be tested together with the exact Archimedean,
+legality, cyclic, and target-window restrictions. Naming that case as a side
+branch does not satisfy worst-case-first design when it is expected to be the
+hard survivor.
+
 An adversarial pass should ask:
 
 1. Can two legal objects share the proposed summary but differ at the full-$D$

@@ -2203,3 +2203,358 @@ supply `IA-14.5/S1`'s missing zero-specific arithmetic input.
 The preserved mixed frontier opens the already declared `SG-2` type-
 extraction question, but no larger-row computation or strategy reconciliation
 is authorized by this entry.
+
+## Entry 34: Post-`SG-1` Theory Return Audited And Partially Promoted
+
+**Status: completed 2026-09-03; five proved theorem groups promoted as
+`XRS-R35`--`XRS-R39`; one scale formula corrected; strategy proposals retained
+without reconciliation.**
+
+The user supplied a substantial GPT theory return based on State Packet 14,
+the 14.5 delta, the structural heuristics, IA Direction 14.5, and the latest
+slack-game compute round. The byte-exact source is
+[`sg-theory-return-20260903.txt`](./snapshots/sg-theory-return-20260903.txt),
+and the claim-level review is
+[`IA14.5-theory-audit.md`](../IA14.5-theory-audit.md).
+
+The received $(27,17,10)$ calibration was reproduced exactly:
+
+```math
+w_{\mathrm{mech}}=110110110101101101011011010,
+\qquad
+D=5{,}077{,}565,
+\qquad
+\rho_{\mathrm{mech}}=548{,}440{,}271,
+\qquad
+\lfloor m_{\mathrm{mech}}\rfloor=108.
+```
+
+Conditional on the imported $2^{71}$ basin, the row's exact zero fiber is
+empty. This is not a new exclusion theorem because `IA-R7.3` already contains
+the needed mechanical-floor bound. It does calibrate `SG-1`: the $2{,}752$
+false-hard zero carriers contain $2{,}938$ zero-target candidate incidences,
+all of which are false-hard at incidence level. The raw preregistered
+comparison remains `SG-1Z`, but its separation is supplied by the three
+occupied target-bearing singleton chains. The matched false-hard comparison
+is `SG-1G`, while the mixed proper/near classifier remains `SG-1M`.
+
+The following analytic content passed the independent audit and now appears
+in the XRS results layer and theory result index:
+
+1. `XRS-R35`: accumulated radix debits, exact path-envelope pullback,
+   endpoint-address recursion, target factorization of the SG values, and the
+   exact endpoint-membership boundary of a complete traversal;
+2. `XRS-R36`: the envelope no-middle threshold, impossibility of positive-
+   width exact slack recurrence, and the exact positive-width projective
+   update;
+3. `XRS-R37`: full-$D$ affine phase dynamics, full-determinant and factor-
+   adaptive leaf rejection, and the conditional actual-cycle query window;
+4. `XRS-R38`: the critical internal-edge phase firewall and its exact
+   depth/height inequality; and
+5. `XRS-R39`: the synchronized two-root determinant identity, quotient-
+   interval test, and coupled low/high slack equations.
+
+Two normalization repairs were required. The received path-cylinder operator
+was renamed `PathEnv` because `Cyl` is reserved for canonical binary cylinder
+pairs, and its endpoint-address polynomial was omitted because the bare
+indeterminate $Y$ is reserved for the reduced Knight coordinate and the set
+recursion already preserves the exact support. More substantively, the
+received uniqueness condition $M>(U-B)D$ was stronger than necessary and was
+incorrectly called equivalent in query space. The promoted sharp condition is
+
+```math
+M>U-B\Longrightarrow
+\text{at most one quotient }x\in[B,U]
+\text{ lies in the carrier CRT class}.
+```
+
+The return's strategic proposals remain unproved: a finite invariant
+projective slack type, a row-uniform factor-adaptive cylinder policy, a
+critical-edge-freezing contradiction from coarea/support geometry, and a
+controller-selected two-root quotient contraction. The minimum-state-root
+suggestion additionally requires an observable selection rule; the unknown
+cycle itself cannot choose the controller's root. These proposals are
+preserved here as the return's recommended parallel method-limit and closure
+lanes, but no IA Direction 14.6, larger-row compute, state-packet refresh, or
+strategy/document-stack reconciliation is authorized by this entry.
+
+## Entry 35: IA 14.5 Theory Spikes Audited And Selectively Promoted
+
+**Status: completed 2026-09-03; four theorem groups promoted as
+`XRS-R40`--`XRS-R43`; stronger actual-cycle and strategy claims remain open.**
+
+The theory-agent return to the five post-`SG` spike requests is preserved
+byte-exactly as
+[`sg-spikes-return-20260903.txt`](./snapshots/sg-spikes-return-20260903.txt),
+with claim-level review in
+[`IA14.5-spike-audit.md`](../IA14.5-spike-audit.md). The return's initial
+request-for-prompt paragraph was extraneous; the subsequent headed response
+contained the mathematical return.
+
+The following content passed independent algebra, scope, overlap, and notation
+audit:
+
+1. `XRS-R40` proves that unrestricted leaf-factor rejection is exactly
+   full-$D$ leaf rejection when $Q_h=D$ is allowed; it also gives a proper-
+   composite arithmetic separation from prime marginals, the exact CRT lift-
+   capacity test, and its boundary-refinement cocycle.
+2. `XRS-R41` gives an explicit infinite fixed-support family with
+   $\operatorname{Width}_6(C_m)<D$, unbounded variable count, and no
+   supercritical realized edge, together with general rank-width and
+   critical-depth freedom bounds.
+3. `XRS-R42` gives an exponential legal-cube family whose endpoint occupancy
+   has trivial translation period, forcing every all-target homomorphic phase
+   quotient that decides occupancy to retain at least $D$ states.
+4. `XRS-R43` replaces the received larger-marginal cardinality test by exact
+   projection contraction and gives scalable parity-cylinder progressions on
+   which the two-root affine map has no arithmetic contraction.
+
+The received $\kappa_{Q,R}$, $K_Q$, $\ell_Q$, $v(C)$, $R(C)$, and
+$\chi_t$ were not retained because they collide with existing physical-carry,
+selector, length, bridge-vector, parity-residue, and character families. The
+promoted names are respectively $\operatorname{PhaseLift}_{Q,R}$,
+$\operatorname{LiftCap}_Q$, $\operatorname{PhaseWrap}_Q$,
+$\operatorname{Var}(C)$, $\operatorname{RankDiam}(C)$, and
+$\operatorname{CritDepth}_t$.
+
+Two received negative claims required strict scope boundaries. The critical-
+edge counterfamily has hard quotient $x=1$ and therefore does not disprove an
+actual-cycle-window incidence theorem retaining $x\ge2^{71}$. The aligned
+two-root family is exact block arithmetic, not a pair of synchronized legal
+boundary carriers and not an actual-window family. The received projective
+balance identity is an immediate corollary of `XRS-R36c`; opposite one-sided
+motions do not prove that every augmented projective Lyapunov function is
+impossible.
+
+The return proposes a boundary-refinement/factor-carry game and a smallest
+carry-overflow-or-alias obligation. These remain unproved strategy proposals.
+Also open are a fixed-zero actual-window carrier alias or proper cylinder
+policy, a strengthened actual-window critical-edge incidence theorem, a
+finite projective bisimulation or noncompression theorem, and an observable
+two-root selector-compression lemma. No new computation, IA direction, debt
+change, state-packet update, navigation reconciliation, or manuscript change
+is authorized by this entry.
+
+## Entry 36: Exact Full-Phase And All-Marginal Oracle Audit
+
+**Status: completed 2026-09-03; exact finite `CG-0M` probe outcome with
+independent `CG-0C` and matched-control `CG-0G`; promoted as empirical
+`XRS-E1`.**
+
+The preregistered determinant-carry oracle audit is recorded in
+[2026-09-03-XRS-cg0-01](./preregistrations/2026-09-03-XRS-cg0-01.md), with
+the factual return in
+[2026-09-03-XRS-cg0-01](./compute-returns/2026-09-03-XRS-cg0-01.md). Focused
+tests first exhausted the admissible composite row $(12,7,5)$ with
+$D=1909=23\cdot83$; all three tests passed. The main run then used the pinned
+$312{,}455$-profile $(27,17,10)$ input and completed in the detached session
+`ia146_cg0_01`.
+
+Candidate incidences aggregated to $11{,}012$ distinct physical
+carrier--target roots, including $11{,}009$ false-hard roots. The exact
+marginal-survivor graph contained $96{,}521$ nodes and $301{,}029$ physical
+child edges. Both the full-$D$ and independently constrained all-marginal
+dynamic programs closed on every node. They matched $41{,}952$ physical SG
+nodes and $122{,}443$ physical SG edges, and the failure stream is empty.
+
+Among the $2{,}752$ zero roots, $2{,}119$ have full-$D$ retained-variable
+value at least three and $633$ do not, giving the mixed disposition. The
+all-marginal value is at least three on $2{,}113$ zero roots. Exactly six zero
+roots therefore have
+
+```math
+V_D{}_v\ge3>V_{\mathrm{marg}}{}_v.
+```
+
+There are $36$ such finite carry-essential gaps across zero and the three
+occupied controls. Every preserved gap witness has no marginal miss and exact
+lift overflow for each of the six ordered proper unitary splits. The declared
+zero value vector $(1,4,12,1,4,10,5)$ lies inside the false-hard occupied-
+control envelope. The all-root separation is caused only by the planted
+target-bearing control roots and is not retained as zero-selective evidence.
+
+The reviewed finite structural finding is promoted as
+[XRS-E1](./cross-row-structure-emp-results.md). Raw nodes, edges, policies,
+roots, witnesses, events, failures, checkpoint, operational manifest, and log
+are preserved under
+`working_data/cross-row-structure/IA14.6-cg0-01-*`. No proper abstract carry,
+actual-cycle window, scale transfer, all-row policy, or positive-cycle
+exclusion is established, and no conditional abstract-policy compute was
+opened.
+
+## Entry 37: CG-1 Local Observation-Fiber Audit
+
+**Status: completed 2026-09-03; exact abstract reductions recorded; no
+computation used; no theorem promotion or strategy reconciliation.**
+
+The local
+[`CG-1 theory audit`](../IA14.6-CG1-local-audit.md) found that transcript
+nonreconstruction does not by itself define a non-oracular abstract-carry
+class. For any target decision predicate, exposing the predicate's answer bit
+decides it without necessarily reconstructing full phase. Observation-
+conditioned soundness does not close this loophole because the same answer bit
+can be exposed at each child. A decision-independent primitive observation
+basis, with every admissible state factoring through its accumulated
+transcript, is therefore a necessary precondition for a class-wide method
+theorem.
+
+For any fixed declared transcript fiber on which $Q,R,W,\phi_Q$ are public,
+the audit gives the exact carry classification. If $\mathcal K_t$ is its set
+of compatible exact lift digits and
+$K=\operatorname{LiftCap}_Q(W,\phi_Q)$, then sound carry rejection is
+semantically possible exactly when
+
+```math
+\mathcal K_t\cap[0,K]_{\mathbb Z}=\varnothing.
+```
+
+Among fibers retaining at least two full-$D$ phases, the three exact cases are
+homogeneous rejection, homogeneous non-firing, and a capacity-straddling
+alias. Thus homogeneous rejection is a fourth possibility omitted by an
+unqualified alias/non-firing/reconstruction trilemma. A negative carry-method
+theorem must use legal structure to prove that the controller cannot force
+such a fiber before the properness threshold.
+
+The exact lift cocycle alone preserves belief-set cardinality because every
+update is an affine permutation modulo $R$. A full initial carry set therefore
+remains full and never rejects after a marginal hit. Any genuine carry gain
+must enter through the initial primitive observation or through correlation
+between an observed child and hidden carry. For adaptive exact marginal-phase
+queries $Q_1,\ldots,Q_m\mid D$, the arithmetic full-phase candidate count is
+exactly
+
+```math
+\frac{D}{\operatorname{lcm}(Q_1,\ldots,Q_m)}.
+```
+
+Thus a factor transcript whose least common multiple is $D$ is immediately
+full-phase reconstructive; legal restrictions may make reconstruction occur
+even earlier.
+
+The audit records one narrow fixed-split local-cocycle observation basis and
+the corresponding powerset belief-game computation that would become
+well-posed if that class is adopted. It is not yet a factor-adaptive or
+actual-window class. No run was launched; the prepared adversarial external
+handoff remains held pending this local theory disposition.
+
+## Entry 38: Prime-Window Two-Scale Reconciliation
+
+**Status: accepted 2026-09-03; IA Direction 15 activated; no computation or
+new cycle-exclusion theorem.**
+
+The factor-poor side branch of Direction 14.6 has been promoted to the lead
+conditional adversarial domain. The generic hard class now requires prime
+$D=2^{u+z}-3^u$, coprime positive row coordinates, the exact Layer-0 survivor
+strip, canonical legality, the fixed zero target, and a nonempty actual-cycle
+quotient interval simultaneously. Prime $D$ deletes every proper determinant
+split, so the `CG-1` carry abstraction does not transfer.
+
+The reconciliation checks the two current scalable complexity families.
+Both `XRS-R41`, with $(n,u)=(4m,2m+1)$, and `XRS-R42`, with
+$(n,u)=(2u-1,u)$, violate the Layer-0 survivor inequality throughout their
+proved ranges. They remain ambient method limits but are not cycle-window
+counterfamilies.
+
+The adopted program is deliberately two-scale. Exact prime-$D$ rows around
+$n\sim10^2$--$10^3$ remain the local laboratory for discovering the onset and
+form of a target-anchored legal obstruction. The existing survivor-row census,
+whose first handoff row is $(114208327604,72057431991)$, fixes the separate
+full-scale transfer boundary. A local mechanism becomes cycle-facing only
+after it is proved or computed in the prime plus exact-window intersection.
+
+Infinitely many prime values of $2^{u+z}-3^u$ in this strip are not proved and
+are recorded as a separate existence debt needed only for an unconditional
+asymptotic prime-row family, not for a rowwise conditional exclusion theorem.
+
+## Entry 39: `PL-0` Local Prime-Row Scout
+
+**Status: completed 2026-09-03 with `PL-0P`; supporting panel selection only.**
+
+The detached session `ia15_pl0_01` enumerated the first three closest
+positive-$D$ coprime rows at every length $100\le n\le1000$. All `2703` exact
+row records streamed successfully. GMP's 50-round three-valued primality test
+classified `2655` determinants as composite and `48` as probable prime; every
+composite has a recorded strong Miller--Rabin witness. No determinant received
+GMP's definite-prime status, so all retained prime rows are explicitly
+conditional. An independent SymPy audit agreed on all `2703` classifications.
+
+The 48 retained rows occupy 46 lengths and split by distance from the positive
+edge as `13`, `21`, and `14` at ranks zero, one, and two. The first is
+$(n,u,z)=(103,63,40)$; the smallest retained defect is
+$\varepsilon=0.2977374473555987538\ldots$ at $(116,73,43)$; and the largest
+retained length is $994$. As required by the two-scale design, zero rows meet
+the exact Layer-0 survivor gate.
+
+The operational manifest and raw streams are under
+`working_data/cross-row-structure/IA15-pl0-01-*`. This outcome establishes a
+nonempty local conditional-prime theory laboratory. It does not test a legal
+zero mechanism, the actual quotient window, prime density, infinite prime
+supply, or scale transfer. `PL-1` remains gated on a declared target-anchored
+state and matched controls.
+
+## Entry 40: Prime Divisor-Pressure Collapse And `PL-1` Interface
+
+**Status: exact local audit completed 2026-09-03; `PL-1` proposed but not
+authorized.**
+
+The [prime-local audit](../IA15-prime-local-audit.md) records the elementary
+but decisive collapse
+
+```math
+D\text{ prime}
+\quad\Longrightarrow\quad
+\frac{D}{\gcd(D,E)}\in\{1,D\}.
+```
+
+Hence the CBR/RBN divisor deficit, cyclic endpoint cofactor, and every
+proper-factor carry coordinate provide no graded pressure among nonzero
+prime-row endpoints. This closes those coordinates as guides on the active
+conditional branch while leaving their independent legality and response-sign
+inequalities intact.
+
+The audit also identifies a non-post-hoc local contact: retained `PL-0` row
+$(116,73,43)$ is the same row as CBR-E2's closest positive-response
+height-two record to the CBR-R5 boundary. The proposed `PL-1` state is its
+absolute full-$D$ phase over a bounded legal Hasse neighborhood, with exact
+edit increments, CBR slacks/signs, reconstruction audit, and matched occupied
+and empty target controls. Its predeclared branches separate a genuine
+zero-specific phase gap, target/control overlap, reconstruction, non-firing,
+and model failure. No run is opened by this entry.
+
+## Entry 41: `PL-1` Absolute-Phase Legal Neighborhood
+
+**Status: completed 2026-09-03 with `PL-1X`; supporting exact finite probe
+outcome.**
+
+The detached session `ia15_pl1_01` exhaustively enumerated the legal
+one-cell Hasse balls of radii zero through three around the preserved
+$(116,73,43)$ height-two seed. Their cumulative sizes are
+$1,42,900,13105$. All `13105` canonical flat endpoint phases are distinct;
+none is zero.
+
+The comparison used every nonzero target translation under the identical
+phase set, with an occupied target's entire phase fiber deleted before its
+gap was measured. Zero was not strictly separated at any radius. At radius
+three its circular phase gap is
+$74721641708439704425322731463$, while the maximum control gap is
+$7416004045222398797385126293118$ and
+`13650469182010357566236919471762008` of the $D-1$ controls have gap at
+least as large as zero's. An exact empty-target equality witness and an exact
+occupied-target maximum witness are preserved in the
+[`compute return`](./compute-returns/2026-09-03-XRS-pl1-01.md).
+
+The raw full-phase map is locally injective at every radius, while the scalar
+zero gap overlaps the complete translation-control envelope. Thus `PL-1X`
+closes this declared absolute-phase neighborhood gap as a zero-selective
+separator on the tested local state. The durable payload is the complete
+overlap distribution together with the still-missing correlation between the
+distinguished zero target and legal structure. This does not close other
+target-anchored statistics, establish a noncompression theorem, prove the
+row prime, meet the exact Layer-0 window, or transfer to unbounded scale.
+
+The same neighborhood also preserves a secondary boundary transition:
+CBR-R5 survivor counts are $1,26,508,6473$, and CBR-R7-positive counts among
+height-$\le2$ states are $1/1,41/42,858/900,12139/13103$. The first loss of
+response positivity is a single legal radius-one edit at phase 17. These
+counts are retained as probe payload and are not promoted as a separate
+research result.

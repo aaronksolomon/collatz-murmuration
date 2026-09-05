@@ -1,0 +1,1587 @@
+The follow-up prompt itself did not come through; only the two files attached to the preceding theory request are visible.  
+
+Please paste or attach the code-agent handoff. I’ll return a submission-ready revision that preserves its mathematical intent while tightening:
+
+* the parallel **method-boundary / row-closure** workstreams;
+* theorem priorities and logical dependencies;
+* exact deliverables versus exploratory work;
+* admissible small computations;
+* audit requirements and stop conditions;
+* protection against reconstruction, target covariance, calibration emptiness, or merely repackaging the zero predicate.
+
+
+# IA 14.5 Post-SG Theory Spikes — Return
+
+The five spikes separate sharply. `TS-1` admits an exact reduction and exposes a new CRT-carry coordinate. The structural form of `TS-2.1` is false by an explicit infinite family. `TS-3`–`TS-5` remain coherent, but the requested fixed-zero, actual-window conclusions require new lemmas not contained in `XRS-R35`–`XRS-R39`.
+
+The strongest new direction is a **boundary-refinement × determinant-factor carry game**. It isolates the exact joint datum that marginal prime-state split covers discard, while making clear when that datum becomes full-\(D\) reconstruction.
+
+---
+
+## `TS-1` — Does Factor Adaptation Escape Split Cover?
+
+**PROVED.**
+
+### Theorem 1 — Unrestricted factor adaptation is exactly full-\(D\) leaf rejection
+
+Let \(\mathcal T\) be any finite legal refinement tree. For each leaf \(h\), let
+
+$$
+W_h\in\mathbb Z_{\ge0}
+$$
+
+be its normalized width and, for every divisor \(Q\mid D\), let
+
+$$
+r_{Q,h}\in\{0,\ldots,Q-1\}
+$$
+
+be its determinant phase reduced modulo \(Q\). Thus
+
+$$
+r_{Q,h}=[r_{D,h}]_Q.
+$$
+
+Define
+
+$$
+\operatorname{Miss}_Q(h)
+:\Longleftrightarrow
+W_h<Q
+\quad\text{and}\quad
+r_{Q,h}>W_h.
+$$
+
+Then
+
+$$
+\boxed{
+\forall h\ \exists Q_h\mid D,\ Q_h>1:
+\operatorname{Miss}_{Q_h}(h)
+\iff
+\forall h:
+W_h<D,\ r_{D,h}>W_h.
+}
+\tag{TS1.1}
+$$
+
+The right-hand side is precisely the `XRS-R37b` full-\(D\) leaf-miss condition.
+
+### Proof
+
+Suppose \(\operatorname{Miss}_{Q_h}(h)\) holds. Then
+
+$$
+W_h<Q_h\le D,
+$$
+
+so \(W_h<D\). If \(r_{D,h}\le W_h\), then \(r_{D,h}<Q_h\), and consequently
+
+$$
+r_{Q_h,h}=r_{D,h}\le W_h,
+$$
+
+contradicting the \(Q_h\)-miss. Hence \(r_{D,h}>W_h\).
+
+Conversely, if \(W_h<D\) and \(r_{D,h}>W_h\), choose \(Q_h=D\). Then
+
+$$
+\operatorname{Miss}_D(h)
+$$
+
+holds. ∎
+
+### Disposition
+
+As currently quantified, leaf-dependent factor adaptation does **not** escape the full-determinant cylinder problem. It is a witness decomposition of `XRS-R37b`, not an independently weaker route.
+
+No reduction from this equivalence to the older static prime-state split-cover condition follows. The exact reduction is to the already-open full-\(D\) finite-tree rejection theorem. This accords with the established firewall that fixed smaller moduli can be saturated while still failing to decide the distinguished full-\(D\) target. 
+
+---
+
+### Proper-factor adaptation is different, but its new datum is joint CRT carry
+
+If one strengthens the requirement to
+
+$$
+1<Q_h<D,
+$$
+
+then the converse in (TS1.1) fails. Full-\(D\) rejection need not be visible at any proper divisor; for example, it cannot be when \(D\) is prime.
+
+There is nevertheless a genuine arithmetic separation between **marginal prime states** and **proper composite states**. Let \(D\) be squarefree with at least three prime factors and put
+
+$$
+r_D=D-1,
+\qquad
+W=\max_{p\mid D}(p-1).
+$$
+
+Then every prime marginal hits:
+
+$$
+r_p=p-1\le W
+\qquad(p\mid D).
+$$
+
+But, taking for example the largest proper divisor
+
+$$
+Q=\frac{D}{p_{\min}},
+$$
+
+one has
+
+$$
+r_Q=Q-1>W
+$$
+
+once \(D\) has at least three nontrivial factors. Thus a proper composite divisor can reject although every marginal prime state survives.
+
+This is an exact scalable arithmetic separation. It is **not yet a legal-tree separation theorem**, because the present theory does not force such a phase pattern on an infinite class of legal leaves.
+
+---
+
+### Theorem 2 — CRT lift capacity
+
+Let
+
+$$
+Q,R>1,
+\qquad
+\gcd(Q,R)=1,
+\qquad
+QR\mid D.
+$$
+
+At a fixed leaf suppress \(h\) from the notation. Let \(r_Q,r_R,r_{QR}\) be the compatible least nonnegative phases. Define the CRT lift digit
+
+$$
+\kappa_{Q,R}
+:=
+\left[Q^{-1}(r_R-r_Q)\right]_R
+\in\{0,\ldots,R-1\}.
+\tag{TS1.2}
+$$
+
+Then
+
+$$
+\boxed{
+r_{QR}=r_Q+Q\kappa_{Q,R}.
+}
+\tag{TS1.3}
+$$
+
+If \(W<QR\), put
+
+$$
+K_Q(W,r_Q)
+:=
+\begin{cases}
+\left\lfloor\dfrac{W-r_Q}{Q}\right\rfloor,
+& r_Q\le W,\\[2mm]
+-1,&r_Q>W.
+\end{cases}
+\tag{TS1.4}
+$$
+
+Then
+
+$$
+\boxed{
+[0,W]\cap(r_{QR}+QR\mathbb Z)\ne\varnothing
+\iff
+r_Q\le W
+\ \land\
+\kappa_{Q,R}\le K_Q(W,r_Q).
+}
+\tag{TS1.5}
+$$
+
+Because \(W<QR\),
+
+$$
+K_Q(W,r_Q)<R.
+$$
+
+Thus a \(Q\)-candidate interval contains at most one admissible lift digit modulo \(R\). Composite rejection after a marginal \(Q\)-hit is exactly the overflow condition
+
+$$
+\boxed{
+\kappa_{Q,R}>K_Q(W,r_Q).
+}
+\tag{TS1.6}
+$$
+
+### Proof
+
+Every integer in \([0,W]\) congruent to \(r_Q\pmod Q\) has the unique form
+
+$$
+r_Q+Qt,
+\qquad
+0\le t\le K_Q(W,r_Q).
+$$
+
+It is congruent to \(r_{QR}\pmod{QR}\) exactly when
+
+$$
+t\equiv\kappa_{Q,R}\pmod R.
+$$
+
+Since \(K_Q<R\), this happens exactly when \(t=\kappa_{Q,R}\) lies in the displayed range. ∎
+
+This identifies the missing coordination datum between leaves and between prime factors:
+
+$$
+\boxed{\text{the joint CRT lift digit }\kappa_{Q,R},\text{ not the marginal residues}.}
+$$
+
+---
+
+### Theorem 3 — CRT carry cocycle under boundary refinement
+
+Suppose a boundary refinement has radix
+
+$$
+s\in\{2,3\}
+$$
+
+and normalized lower-endpoint debit \(e_-\). Then
+
+$$
+r_Q'
+=
+\left[s^{-1}(r_Q-e_-)\right]_Q.
+\tag{TS1.7}
+$$
+
+Define the integer local wrap
+
+$$
+\ell_Q
+:=
+\frac{s r_Q'+e_- -r_Q}{Q}.
+\tag{TS1.8}
+$$
+
+The corresponding CRT lift digit evolves by
+
+$$
+\boxed{
+\kappa_{Q,R}'
+=
+\left[
+s^{-1}\bigl(\kappa_{Q,R}-\ell_Q\bigr)
+\right]_R.
+}
+\tag{TS1.9}
+$$
+
+### Proof
+
+Modulo \(QR\),
+
+$$
+s(r_Q'+Q\kappa')+e_-
+\equiv
+r_Q+Q\kappa.
+$$
+
+Using
+
+$$
+s r_Q'+e_-=r_Q+Q\ell_Q
+$$
+
+and dividing by \(Q\) gives
+
+$$
+\ell_Q+s\kappa'\equiv\kappa\pmod R.
+$$
+
+Since \(s\) is a unit modulo every divisor of \(D\), (TS1.9) follows. ∎
+
+This cocycle is the strongest replacement for the proposed “factor adaptation” lane. Exact \((r_Q,\kappa_{Q,R})\) reconstructs \(r_{QR}\), but a **one-sided bound** on \(\kappa_{Q,R}\) capable of proving (TS1.6) would be proper and nonreconstructive.
+
+---
+
+## `TS-2` — Sharp Critical-Edge Incidence Bridge
+
+**DISPROVED.**
+
+There is a simple logical warning before the counterexample. `XRS-R38` already gives
+
+$$
+\Delta_t\ge MD
+\Longrightarrow
+W_M(C)\ge D.
+$$
+
+Hence (TS-2.1) would imply
+
+$$
+W_M(C)<D
+\Longrightarrow
+v(C)\le2.
+$$
+
+It is therefore not really an incidence lemma; it is a proposed near-reconstruction theorem.
+
+Completion fibers are finite distributive lattices whose covers change one physical one-position and whose endpoint increment is exactly
+
+$$
+\Delta_t=2^{p_t-1}3^{u-1-t}.
+$$
+
+The min/max interval is only an envelope and need not consist of attained endpoint values.  
+
+### Counterfamily
+
+For every integer \(m\ge7\), set
+
+$$
+(n,u,z)=(4m,\,2m+1,\,2m-1),
+\tag{TS2.2}
+$$
+
+so
+
+$$
+D=2^{4m}-3^{2m+1}
+=16^m-3\cdot9^m>0,
+\qquad
+\gcd(u,z)=1.
+\tag{TS2.3}
+$$
+
+Let
+
+$$
+S_m:=\{2,3,\ldots,m\}.
+$$
+
+Consider the fixed-support boundary completion fiber
+
+$$
+C_m=\mathcal F_{\mathrm{supp}}(S_m),
+$$
+
+with \(b=c=1\). Every word in this support fiber has
+
+$$
+P_1=1,
+\qquad
+V_1=10,
+$$
+
+so \(M=2\cdot3=6\). Since support-enriched phase fibers are exactly fixed-support fibers, this is an authorized completion fiber. 
+
+For \(1\le t\le m\),
+
+$$
+U_t=t-1.
+$$
+
+The coordinatewise extremal bridges on \(S_m\) are
+
+$$
+L_t^{\min}=1,
+\qquad
+L_t^{\max}=t-1
+\qquad(2\le t\le m),
+\tag{TS2.4}
+$$
+
+with zero values outside \(S_m\). Thus the variable coordinates are
+
+$$
+t=3,\ldots,m,
+\qquad
+v(C_m)=m-2\longrightarrow\infty.
+\tag{TS2.5}
+$$
+
+A geometric-sum calculation gives
+
+$$
+\rho^+(C_m)
+=
+16^m+3^{2m-1},
+\tag{TS2.6}
+$$
+
+and
+
+$$
+\rho^-(C_m)
+=
+16^m-12^m+3\cdot9^m-2\cdot6^m.
+\tag{TS2.7}
+$$
+
+The zero-target quotient \(x=1\) is hard. Indeed,
+
+$$
+\rho^+(C_m)-D
+=
+10\cdot3^{2m-1}>0,
+\tag{TS2.8}
+$$
+
+whereas
+
+$$
+D-\rho^-(C_m)
+=
+12^m+2\cdot6^m-6\cdot9^m.
+\tag{TS2.9}
+$$
+
+The latter is positive for \(m\ge7\). Dividing by \(6^m\), positivity is equivalent to
+
+$$
+\left(\frac43\right)^m
++
+2\left(\frac23\right)^m
+>6.
+$$
+
+The left-hand side is increasing for \(m\ge2\), and at \(m=7\) it equals
+
+$$
+\frac{16640}{2187}>6.
+$$
+
+Moreover,
+
+$$
+D\equiv\rho^-(C_m)\equiv\rho^+(C_m)\equiv1\pmod6,
+$$
+
+so the normalized slacks are integers:
+
+$$
+L_6
+=
+\frac{D-\rho^-}{6}
+=
+2\cdot12^{m-1}
++2\cdot6^{m-1}
+-9^m>0,
+\tag{TS2.10}
+$$
+
+$$
+H_6
+=
+\frac{\rho^+-D}{6}
+=
+5\cdot9^{m-1}>0.
+\tag{TS2.11}
+$$
+
+The normalized width is
+
+$$
+W_6(C_m)
+=
+2\cdot12^{m-1}
++2\cdot6^{m-1}
+-4\cdot9^{m-1}.
+\tag{TS2.12}
+$$
+
+For \(m\ge7\),
+
+$$
+W_6(C_m)
+<
+4\cdot12^{m-1},
+$$
+
+while
+
+$$
+D>\frac{15}{16}\,16^m.
+$$
+
+Since
+
+$$
+\frac{4\cdot12^{m-1}}{16^m}
+=
+\frac14\left(\frac34\right)^{m-1}
+<
+\frac{15}{16},
+$$
+
+we obtain
+
+$$
+\boxed{
+W_6(C_m)<D,
+\qquad
+v(C_m)=m-2\to\infty.
+}
+\tag{TS2.13}
+$$
+
+Every realized edge lies on a saturated extremal chain, and the sum of its positive normalized edge costs is \(W_6(C_m)\). Hence every individual edge satisfies
+
+$$
+\frac{\Delta_t}{M}\le W_6(C_m)<D,
+$$
+
+so
+
+$$
+\boxed{
+\Delta_t<MD
+\quad\text{for every realized internal edge}.
+}
+\tag{TS2.14}
+$$
+
+This contradicts (TS-2.1).
+
+The first member is already
+
+$$
+(n,u,z)=(28,15,13),
+$$
+
+with
+
+$$
+D=254{,}086{,}549,
+\qquad
+\rho^-=246{,}392{,}683,
+\qquad
+\rho^+=270{,}029{,}779,
+$$
+
+$$
+W_6=3{,}939{,}516,
+\qquad
+v=5.
+$$
+
+---
+
+### Scope of the disproof
+
+The family has hard quotient \(x=1\). It therefore disproves (TS-2.1) as a theorem derived from the declared boundary-carrier, width, edge-incidence, and legal-freedom hypotheses.
+
+It does **not** disprove the strengthened statement obtained by explicitly adding
+
+$$
+x\ge2^{71}
+$$
+
+and the remaining actual-cycle imports. The verified-basin conclusion is a genuinely additional arithmetic hypothesis, not a consequence of completion-lattice geometry. 
+
+Thus the phrase “cycle-facing legal word” must be replaced by a formal predicate if it is intended to include the actual quotient window. Under that stronger interpretation, the remaining claim is open.
+
+---
+
+### Strongest unconditional replacement: rank-width bound
+
+For an arbitrary completion fiber \(C\), define its lattice rank diameter
+
+$$
+R(C)
+:=
+\sum_{t=0}^{u-1}
+\left(
+p_t^{\max}(C)-p_t^{\min}(C)
+\right),
+\tag{TS2.15}
+$$
+
+and its variable-coordinate count
+
+$$
+v(C)
+:=
+\#\{t:p_t^{\max}(C)>p_t^{\min}(C)\}.
+$$
+
+Any saturated chain between the coordinatewise extrema has exactly \(R(C)\) edges. Each normalized edge increment is a positive integer, and telescoping gives
+
+$$
+W_M(C)
+=
+\sum_{e\in\gamma}\frac{\Delta_e}{M}.
+$$
+
+Therefore
+
+$$
+\boxed{
+v(C)\le R(C)\le W_M(C).
+}
+\tag{TS2.16}
+$$
+
+This is the sharp general conclusion available from retained legal freedom and realized-edge incidence. In particular,
+
+$$
+W_M(C)<D
+\Longrightarrow
+v(C)<D,
+$$
+
+but no constant or near-reconstructive bound follows.
+
+---
+
+### Critical-depth refinement
+
+Write the `XRS-R38.6` edge expression as
+
+$$
+\log_2\frac{\Delta_t}{MD}
+=
+\chi_t(b,c;D)-L_t,
+\tag{TS2.17}
+$$
+
+where
+
+$$
+\chi_t(b,c;D)
+:=
+d_2-\varepsilon-1-b-(c+1)\lambda_3
++(m_t-t\lambda_3).
+\tag{TS2.18}
+$$
+
+If \(W_M(C)<D\), then every realized edge has \(\Delta_t<MD\). Hence a realized edge at coordinate \(t\) must satisfy
+
+$$
+L_t>\chi_t(b,c;D).
+$$
+
+Every variable coordinate supports some realized edge, while every legal bridge satisfies \(L_t\le H\le z\). Consequently,
+
+$$
+\boxed{
+v(C)
+\le
+\min\left\{
+W_M(C),\
+\#\left\{
+t:\chi_t(b,c;D)<z
+\right\}
+\right\}.
+}
+\tag{TS2.19}
+$$
+
+This is the strongest current replacement combining the critical-edge formula with the bridge height bound.
+
+The coarea theorem controls total superlevel boundary and rise,
+
+$$
+\sum_h|\partial_zJ_h|
+=2\operatorname{rise}(L)\le2z,
+\qquad
+H\le z,
+$$
+
+but does not control the cardinality of a long superlevel plateau. A single interval can contain arbitrarily many variable coordinates while contributing only two boundary incidences. The cycle-facing support and minimum-generator floors are similarly lower bounds on a supplied cycle word, not incidence bounds on carrier edges. 
+
+If a cycle-facing word in \(C\) has fixed support \(S\), the support floor yields only
+
+$$
+|S\setminus V(C)|
+\ge
+1867-v(C).
+\tag{TS2.20}
+$$
+
+There is currently no proved map from:
+
+$$
+\text{variable carrier coordinates}
+$$
+
+to either
+
+$$
+\text{distinct coarea boundary events}
+$$
+
+or
+
+$$
+\text{distinct }\Gamma\text{-minimal generators}.
+$$
+
+That incidence map is the precise missing lemma required to bring the support or \(b_{\min}\) floors into a freedom bound. Without it, adding those floors to `XRS-R38.6` is only juxtaposition.
+
+---
+
+## `TS-3` — Proper Cylinder Policy or Reconstruction Lower Bound
+
+**DIFFICULT.**
+
+The positive alternative would be a constructive form of the open saturated-boundary rejection theorem:
+
+$$
+\operatorname{Hard}_{b,c}(q)
+\Longrightarrow
+\operatorname{CompFib}_{b,c}(q)\cap\mathcal Z_{u,z}
+=\varnothing.
+$$
+
+That statement is explicitly open in the current packet. 
+
+The negative alternative requires more than a generic phase alias. It requires an alias that simultaneously preserves:
+
+$$
+a=0,
+\qquad
+x\in[B,U],
+\qquad
+\text{the declared policy state},
+\qquad
+v\ge3,
+$$
+
+while producing either divergent legal successor sets or divergent endpoint-address membership.
+
+No present theorem supplies such a **fixed-zero, actual-window-preserving alias**.
+
+### Exact missing lemma
+
+For a proposed policy-state map \(\mathsf S\), one needs a scalable family of pairs
+
+$$
+(C_k,q_k),
+\qquad
+(C_k',q_k')
+$$
+
+such that
+
+$$
+\mathsf S(C_k,q_k)=\mathsf S(C_k',q_k'),
+\tag{TS3.1}
+$$
+
+$$
+q_k,q_k'
+\text{ are zero-target queries with }
+x_k,x_k'\in[B_k,U_k],
+\tag{TS3.2}
+$$
+
+$$
+v(C_k),v(C_k')\ge3,
+\tag{TS3.3}
+$$
+
+and either
+
+$$
+\operatorname{HardChild}_\alpha(C_k,q_k)
+\not\cong
+\operatorname{HardChild}_\alpha(C_k',q_k')
+\tag{TS3.4}
+$$
+
+for some policy action \(\alpha\), or
+
+$$
+q_k\in\operatorname{Addr}(C_k),
+\qquad
+q_k'\notin\operatorname{Addr}(C_k').
+\tag{TS3.5}
+$$
+
+A pair satisfying (TS3.5) would be a true endpoint-membership indistinguishability theorem. A pair satisfying only (TS3.4) would already refute transition completeness for the declared state class.
+
+Current phase-translation firewalls do not give (TS3.1)–(TS3.5), because translation moves the distinguished target and generally changes the quotient window.
+
+---
+
+### Strongest proved weakening: bounded covariant phase policies fail
+
+There is an exact scalable obstruction once correctness is required uniformly over translated target labels.
+
+Call a policy **\(K\)-bounded homomorphic-phase covariant** if, for each target-free carrier \(C\), its target-dependent state factors as
+
+$$
+\mathsf S(C,a)
+=
+\bigl(
+\tau(C),\,
+\pi_C(\zeta_D(C;a))
+\bigr),
+\tag{TS3.6}
+$$
+
+where
+
+$$
+\pi_C:\mathbb Z/D\mathbb Z\to H_C
+$$
+
+is a group homomorphism with
+
+$$
+|H_C|\le K,
+$$
+
+and the policy must decide endpoint occupancy correctly for every translated target \(a\).
+
+Consider the rows
+
+$$
+(n,u,z)=(2u-1,u,u-1),
+\qquad
+u\ge7,
+$$
+
+and the fixed-support legal cube
+
+$$
+L_2=1,
+\qquad
+L_t=1+\sigma_t
+\quad(3\le t\le u-2),
+\qquad
+L_t=0\text{ otherwise},
+\tag{TS3.7}
+$$
+
+where
+
+$$
+\sigma\in\{0,1\}^{u-4}.
+$$
+
+Its endpoint spread is
+
+$$
+S_u
+=
+\sum_{t=3}^{u-2}
+2^{2t-3}3^{u-1-t}
+=
+24\cdot4^{u-4}
+-
+8\cdot3^{u-3}.
+\tag{TS3.8}
+$$
+
+For
+
+$$
+D_u=2^{2u-1}-3^u,
+$$
+
+one has
+
+$$
+D_u-S_u
+=
+104\cdot4^{u-4}
+-
+19\cdot3^{u-3}>0.
+\tag{TS3.9}
+$$
+
+Distinct cube vertices have distinct integer endpoints, and their differences have absolute value \(<D_u\). Therefore their endpoint residues modulo \(D_u\) are distinct:
+
+$$
+|\operatorname{EndRes}_{D_u}(\mathcal Q_u)|
+=
+2^{u-4}.
+$$
+
+Since \(D_u\) is odd,
+
+$$
+\gcd(2^{u-4},D_u)=1.
+$$
+
+By the occupancy-period theorem `EIS-R35f`,
+
+$$
+\operatorname{Per}(\operatorname{Occ}_{\mathcal Q_u})
+=\{0\}.
+$$
+
+If occupancy factored through \(\pi_C\), then
+
+$$
+\ker\pi_C
+\le
+\operatorname{Per}(\operatorname{Occ}_{\mathcal Q_u})
+=\{0\},
+$$
+
+so \(\pi_C\) would be injective. Hence
+
+$$
+|H_C|\ge D_u.
+$$
+
+Because \(D_u\to\infty\), no uniform \(K\) exists.
+
+Thus:
+
+$$
+\boxed{
+\text{No uniformly bounded homomorphic phase quotient
+supports target-covariant exact occupancy decisions.}
+}
+\tag{TS3.10}
+$$
+
+This is a valid delimited method boundary. It does not settle the requested zero-only class. The packet already emphasizes that target-uniform cube lower bounds are not fixed-label-\(0\) lower bounds. 
+
+### Status relative to reconstruction
+
+A positive cylinder policy need not be reconstructive: a finite-depth miss could be independently forced while substantial freedom remains.
+
+A negative theorem for all policies would not be equivalent to row exclusion, but it requires the fixed-zero alias (TS3.1)–(TS3.5). The all-target phase-period argument is insufficient because a bespoke zero policy can break target covariance.
+
+---
+
+## `TS-4` — Finite Target-Bearing Projective Type
+
+**DIFFICULT.**
+
+There are two distinct meanings of “finite type”:
+
+1. a genuinely finite total state space; or
+2. a uniformly finite **structural control type** augmented by unbounded exact numerical registers such as
+
+   $$
+   D,\ M,\ W,\ \zeta_D,\ [B,U].
+   $$
+
+The first interpretation is immediately impossible if exact determinant phase is retained, because the phase register alone has \(D\) possible values and \(D\) is unbounded. The second interpretation is mathematically substantive and is the one worth retaining.
+
+### Projective dynamics alone has no oriented drift
+
+For positive child width,
+
+$$
+\theta'
+=
+\frac{\theta-\alpha}{1-\alpha-\beta},
+$$
+
+and therefore
+
+$$
+\boxed{
+\theta'-\theta
+=
+\frac{\theta\beta-(1-\theta)\alpha}
+{1-\alpha-\beta}.
+}
+\tag{TS4.1}
+$$
+
+Consequently:
+
+* for a lower-only debit,
+
+  $$
+  \beta=0,\ \alpha>0
+  \Longrightarrow
+  \theta'<\theta;
+  $$
+* for an upper-only debit,
+
+  $$
+  \alpha=0,\ \beta>0
+  \Longrightarrow
+  \theta'>\theta;
+  $$
+* for a zero-debit transition,
+
+  $$
+  \alpha=\beta=0
+  \Longrightarrow
+  \theta'=\theta.
+  $$
+
+Suffix transitions can have both \(\alpha,\beta>0\), and the sign is determined by the balance
+
+$$
+\theta\beta
+\quad\text{versus}\quad
+(1-\theta)\alpha.
+$$
+
+Thus the projective recurrence itself supplies neither a strict Lyapunov direction nor a zero-compatible invariant component. The positive-width exact-slack anti-recurrence does not change this: it forbids repetition of the complete \((L,H)\) state, not repetition or neutral motion of \(\theta\).
+
+---
+
+### The exact missing finite-type lemma
+
+A meaningful parameterized finite type would be a map
+
+$$
+\tau(C)\in\mathcal T,
+\qquad
+|\mathcal T|\le K,
+\tag{TS4.2}
+$$
+
+together with numerical registers
+
+$$
+\mathcal N(C)
+=
+(D,M,W,\zeta_D,[B,U]),
+\tag{TS4.3}
+$$
+
+such that, for every allowed controller action, the complete multiset of successor data
+
+$$
+\left\{
+\bigl(
+\tau(C'),
+\mathcal N(C'),
+e_-(C'),e_+(C')
+\bigr)
+\right\}_{C'}
+\tag{TS4.4}
+$$
+
+is determined by \((\tau(C),\mathcal N(C))\).
+
+The coarsest such relation is the bisimulation or Myhill–Nerode equivalence of the typed legal-refinement trees.
+
+To prove a positive finite-type theorem, one needs:
+
+$$
+\boxed{
+\text{a uniformly finite-index carrier bisimulation.}
+}
+\tag{TS4.5}
+$$
+
+To prove noncompression, one needs a scalable family
+
+$$
+C_1,C_2,\ldots
+$$
+
+with the same numerical registers and pairwise different future legal-transition languages:
+
+$$
+C_i\not\sim_{\mathrm{bis}}C_j
+\qquad(i\ne j).
+\tag{TS4.6}
+$$
+
+Neither result follows from the current theorem stack.
+
+The prefix debit depends on an arbitrarily long maximal tight run, while suffix successor existence depends on full legal feasibility and next-gap parity. These facts explain why a finite Markov type is nontrivial, but they do not by themselves prove infinite bisimulation index.
+
+### Reconstruction boundary
+
+Retaining all exact accumulated debits and child data to terminal depth reconstructs the endpoint-address tree and is disallowed by the spike. A finite structural type could in principle prove a drift inequality before that point, so the positive problem is not equivalent to endpoint reconstruction.
+
+Conversely, an infinite-index theorem could be proved entirely on false-hard or translated-control carriers and would not require solving the zero-fiber problem.
+
+The fixed-zero, actual-window indistinguishability lemma missing from `TS-3` would also provide the most direct route to the negative branch of `TS-4`.
+
+---
+
+## `TS-5` — Observable Two-Root Strict Contraction
+
+**DIFFICULT.**
+
+The proposed cardinality criterion must first be sharpened.
+
+Let
+
+$$
+\mathcal X_0,\qquad \mathcal X_j
+$$
+
+be the marginal quotient sets. For a known length-\(j\), weight-\(k\) prefix \(P\), put
+
+$$
+\Phi_P(x)
+:=
+\frac{3^k x+\rho(P)}{2^j}.
+\tag{TS5.2}
+$$
+
+The cross-compatible pair set is
+
+$$
+\Gamma_{0,j}(P)
+:=
+\left\{
+(x,y)\in\mathcal X_0\times\mathcal X_j:
+y=\Phi_P(x)
+\right\}.
+\tag{TS5.3}
+$$
+
+Because \(\Phi_P\) is injective, strict contraction at root \(0\) means
+
+$$
+\boxed{
+|\pi_0\Gamma_{0,j}(P)|
+\le
+|\mathcal X_0|-1.
+}
+\tag{TS5.4}
+$$
+
+Strict contraction at both roots means
+
+$$
+\boxed{
+|\Gamma_{0,j}(P)|
+<
+\min\{|\mathcal X_0|,|\mathcal X_j|\}.
+}
+\tag{TS5.5}
+$$
+
+The proposed inequality
+
+$$
+|\mathcal X_{0,j}^{\mathrm{cross}}|
+\le
+\max\{|\mathcal X_0|,|\mathcal X_j|\}-1
+$$
+
+does not necessarily contract either marginal. For example, if
+
+$$
+|\mathcal X_0|=2,
+\qquad
+|\mathcal X_j|=3,
+$$
+
+then a cross set containing both elements of \(\mathcal X_0\) has size \(2\), satisfies the displayed inequality, but produces no contraction at root \(0\).
+
+---
+
+### Exact scalable aligned family
+
+The two-root identity alone cannot force strict contraction.
+
+Fix any legal block \(P\) of length \(j>1\) and weight \(k\). The parity-cylinder theorem supplies a unique residue
+
+$$
+R(P)\pmod{2^j}
+$$
+
+such that all admissible starting states are
+
+$$
+R(P)+2^j\mathbb Z_{\ge0}.
+$$
+
+For any \(q_0\ge0\) and \(m\ge2\), define
+
+$$
+\mathcal X_0^{(m)}
+:=
+\left\{
+R(P)+2^j(q_0+s):
+0\le s<m
+\right\}.
+\tag{TS5.6}
+$$
+
+Because \(T_P(R(P))\) is integral, put
+
+$$
+\mathcal X_j^{(m)}
+:=
+\left\{
+T_P(R(P))+3^k(q_0+s):
+0\le s<m
+\right\}.
+\tag{TS5.7}
+$$
+
+Then for every \(s\),
+
+$$
+2^j
+\left(
+T_P(R(P))+3^k(q_0+s)
+\right)
+=
+3^k
+\left(
+R(P)+2^j(q_0+s)
+\right)
++\rho(P).
+$$
+
+Hence \(\Phi_P\) is a bijection
+
+$$
+\mathcal X_0^{(m)}
+\longrightarrow
+\mathcal X_j^{(m)},
+$$
+
+and
+
+$$
+|\Gamma_{0,j}(P)|
+=
+|\mathcal X_0^{(m)}|
+=
+|\mathcal X_j^{(m)}|
+=m.
+\tag{TS5.8}
+$$
+
+This is a scalable synchronized no-contraction family at the exact block-arithmetic level. The parity-cylinder and reciprocal two-block identities are already proved, but remain necessary rather than closing conditions. 
+
+The family does not establish that such perfectly aligned marginals arise as complete synchronized boundary-carrier quotient sets satisfying all actual-cycle constraints. It proves the narrower but important obstruction:
+
+$$
+\boxed{
+\text{`XRS-R39` plus marginal congruence and range data
+cannot force strict contraction.}
+}
+\tag{TS5.9}
+$$
+
+---
+
+### Precise missing selector lemma
+
+When the carrier admits several possible prefixes, let
+
+$$
+\mathcal P_j(C_0,C_j)
+$$
+
+be the legally synchronized prefix set. Root-\(0\) contraction is equivalent to the existence of an \(x\in\mathcal X_0\) such that
+
+$$
+\boxed{
+\forall P\in\mathcal P_j(C_0,C_j),
+\qquad
+\Phi_P(x)\notin\mathcal X_j.
+}
+\tag{TS5.10}
+$$
+
+A uniform selector theorem therefore needs a carrier-observable \(j>1\) and a nonreconstructive description of the prefix-image family
+
+$$
+\left\{
+\Phi_P(\mathcal X_0):
+P\in\mathcal P_j(C_0,C_j)
+\right\}
+\tag{TS5.11}
+$$
+
+strong enough to prove (TS5.10).
+
+Exact \(\rho(P)\) at fixed \((j,k)\) reconstructs \(P\), but this does not show that every successful contraction argument must retain exact \(\rho(P)\). A sufficiently narrow interval, congruence class, or one-sided bound for \(\rho(P)\) could prove image separation without exact prefix decoding.
+
+Thus the missing result is a **selector-compression lemma**, not merely another two-root identity.
+
+The current packet’s critical cyclic matching interface retains all correlated orbit states and remains open; the available existence of a favorable cyclic root does not give an observable carrier-level selector. 
+
+---
+
+# Closing synthesis
+
+## 1. Dependency order
+
+The surviving dependencies are:
+
+$$
+\boxed{
+\text{CRT leaf equivalence}
+\longrightarrow
+\text{CRT lift capacity/cocycle}
+\longrightarrow
+\text{one-sided carry bound or carry alias}.
+}
+$$
+
+Independently,
+
+$$
+\boxed{
+\text{TS-2 counterfamily}
+\longrightarrow
+\text{rank-width bound}
+\longrightarrow
+\text{need for an actual-window incidence lemma}.
+}
+$$
+
+The policy/type questions then depend on a common missing result:
+
+$$
+\boxed{
+\text{fixed-zero, actual-window-preserving carrier alias}
+}
+$$
+
+or its positive dual,
+
+$$
+\boxed{
+\text{observable one-sided cylinder/carry rejection inequality}.
+}
+$$
+
+`TS-5` is downstream of a separate synchronized-prefix compression lemma and should not be the immediate priority.
+
+---
+
+## 2. Results ready for theorem promotion
+
+The following are ready for independent audit and promotion:
+
+1. **Unrestricted factor/full-\(D\) equivalence**, equation (TS1.1).
+
+2. **CRT lift-capacity theorem**, equations (TS1.2)–(TS1.6).
+
+3. **CRT carry cocycle under boundary refinement**, equations (TS1.7)–(TS1.9).
+
+4. **Scalable critical-edge incidence counterfamily**, equations (TS2.2)–(TS2.14), with the explicit qualification that its hard quotient is \(x=1\).
+
+5. **Rank-width theorem**
+
+   $$
+   v(C)\le R(C)\le W_M(C).
+   $$
+
+6. **Critical-depth freedom bound**, equation (TS2.19).
+
+7. **Correct two-root contraction criterion**, equations (TS5.4)–(TS5.5).
+
+8. **Aligned two-root no-contraction family**, equations (TS5.6)–(TS5.9), in the exact block-arithmetic domain.
+
+The target-covariant bounded-phase obstruction in (TS3.10) is also promotable as a delimited all-target method theorem, but it must retain the explicit statement that it does not decide the one fixed target \(0\).
+
+---
+
+## 3. Proposals now formally closed or reduced
+
+The following lanes should be closed in their present forms:
+
+$$
+\boxed{
+\text{Unrestricted leaf-dependent }Q_h\mid D
+\text{ as an escape from full-}D\text{ rejection}.
+}
+$$
+
+Allowing \(Q_h=D\) makes it exactly `XRS-R37b`.
+
+$$
+\boxed{
+W_M(C)<D
+\Longrightarrow
+v(C)\le2
+}
+$$
+
+is false at the declared structural carrier level.
+
+A strict Lyapunov theorem derived from \(\theta\) alone is unsupported: lower and upper debits move \(\theta\) in opposite directions, and zero debits can leave it fixed.
+
+The proposed `TS-5.1` maximum-cardinality criterion is not a genuine contraction criterion and should be replaced by projection contraction or (TS5.5).
+
+---
+
+## 4. Single smallest next theory obligation
+
+The smallest common next obligation is a **nonreconstructive CRT carry-overflow-or-alias lemma**.
+
+Choose a unitary factor split
+
+$$
+D=QR,
+\qquad
+\gcd(Q,R)=1,
+$$
+
+from row and declared carrier data. At each positive-width node define
+
+$$
+r_Q,
+\qquad
+\kappa_{Q,R},
+\qquad
+K_Q(W,r_Q)
+=
+\left\lfloor\frac{W-r_Q}{Q}\right\rfloor.
+$$
+
+One should prove exactly one of the following.
+
+### Closure form
+
+Construct a carrier-observable lower bound
+
+$$
+\underline\kappa(C)
+\le
+\kappa_{Q,R}(C)
+$$
+
+which does not determine the exact full-\(D\) phase, and a controller policy forcing
+
+$$
+r_Q>W
+\quad\text{or}\quad
+\underline\kappa(C)>K_Q(W,r_Q)
+\tag{NEXT.1}
+$$
+
+at a child retaining at least three variable coordinates, for every actual-cycle-compatible zero query.
+
+### Method-limit form
+
+Construct scalable actual-window nodes \(C,C'\) with identical declared state and identical factor selection such that
+
+$$
+\underline{\mathsf S}(C)
+=
+\underline{\mathsf S}(C'),
+$$
+
+but
+
+$$
+\kappa_{Q,R}(C)
+\le K_Q(W,r_Q),
+\qquad
+\kappa_{Q,R}(C')
+>K_Q(W,r_Q).
+\tag{NEXT.2}
+$$
+
+This would prove that the proposed state cannot determine carry overflow.
+
+This obligation is strictly smaller than full endpoint-address reconstruction: it asks only for the sign of the overflow margin
+
+$$
+\mu_{Q,R}
+:=
+\kappa_{Q,R}-K_Q(W,r_Q).
+$$
+
+It is also genuinely target-bearing and preserves the complete determinant through its factor coupling.
+
+---
+
+## 5. New strong direction: the boundary–factor carry game
+
+The most natural next object is a two-axis game.
+
+A node carries
+
+$$
+\boxed{
+\left(
+C,\,
+M,\,
+W,\,
+Q,\,
+r_Q,\,
+\mathcal K_{Q,R},\,
+[B,U]
+\right),
+}
+$$
+
+where \(\mathcal K_{Q,R}\) is a proper interval or one-sided bound for the CRT lift digit, not necessarily its exact value.
+
+There are two moves:
+
+### Boundary move
+
+A prefix or suffix refinement changes
+
+$$
+M,\quad W,\quad r_Q
+$$
+
+and transports the carry by
+
+$$
+\kappa'
+=
+\left[
+s^{-1}(\kappa-\ell_Q)
+\right]_R.
+$$
+
+### Factor move
+
+A determinant refinement
+
+$$
+Q\longmapsto QR
+$$
+
+tests the lift digit against the exact capacity
+
+$$
+K_Q(W,r_Q).
+$$
+
+Because \(K_Q<R\) whenever \(W<QR\), each factor move has an exact no-middle outcome:
+
+$$
+\boxed{
+\text{one compatible CRT lift or immediate death}.
+}
+$$
+
+This produces a clean parallel fork:
+
+$$
+\begin{array}{ll}
+\textbf{carry overflow before reconstruction}
+&\Longrightarrow\text{ proper zero rejection},\\[1mm]
+\textbf{carry bounds require exact }\kappa
+&\Longrightarrow\text{ full-phase reconstruction boundary},\\[1mm]
+\textbf{same coarse state supports both signs of }\mu
+&\Longrightarrow\text{ formal noncompression theorem}.
+\end{array}
+$$
+
+It also naturally separates determinant factorizations:
+
+* factor-rich or smooth \(D\): attempt proper-factor carry overflow;
+* prime \(D\) or a dominant prime cofactor: the factor lane collapses to full-\(D\), leaving the critical-edge/full-cylinder branch.
+
+This preserves the program’s hard corner—full determinant, distinguished target, legal support, and correlated state—while replacing an unrestricted collection of prime-state signatures by one exact scalar obstruction:
+
+$$
+\boxed{
+\mu_{Q,R}
+=
+\kappa_{Q,R}
+-
+\left\lfloor\frac{W-r_Q}{Q}\right\rfloor.
+}
+$$
+
+Accordingly, the efficient next epoch is to merge `TS-3` and `TS-4` into the carry-overflow-or-alias obligation above, retain the strengthened actual-window version of `TS-2` as a parallel rigidity problem, and defer `TS-5` until a nonreconstructive synchronized-prefix image bound is available. This follows the existing requirement that a new summary either preserve the hard corner, prove harmless information loss, or establish a closed method limitation.  

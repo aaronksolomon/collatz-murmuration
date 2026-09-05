@@ -2,9 +2,9 @@
 
 Opened: 2026-08-15
 
-Status: verified theorem-source workspace through the IA-14 target-cut
-factorization, reconstruction firewall, and target-phase boundary, with no
-positive-cycle exclusion claimed
+Status: verified theorem-source workspace through target-cut factorization,
+boundary slack and phase refinement, determinant lifts, and scoped method
+limits, with no positive-cycle exclusion claimed
 
 This workspace holds theory that compares distinct primitive positive rows.
 The opening intake contains two architectures:
@@ -23,10 +23,12 @@ old modulus survives.
 
 - [Work ledger](./cross-row-structure-work.md) — append-only received theory,
   claim groups, verification history, overlaps, and proof debts.
-- [Results](./cross-row-structure-results.md) — proved `XRS-R1`--`XRS-R24`
+- [Results](./cross-row-structure-results.md) — proved `XRS-R1`--`XRS-R43`
   arithmetic, legal-core transport, fixed-ray capacity, Farey-defect, and
   exact temporal-block, canonical physical-cut, anchor-convolution, and
-  target-state reconstruction and target-phase firewall statements.
+  target-state reconstruction and target-phase firewall statements, followed
+  by exact slack, path-envelope, actual-window, factor-lift, critical-edge,
+  phase-quotient, and two-root method boundaries.
 - [Post-returns theory audit](../IA-post-returns-theory-audit.md) — exact
   seam-trace promotion, notation reconciliation, and strategy boundary.
 - [Hard-edge return audit](../IA-SP13.3-hard-edge-audit.md) — primary intake

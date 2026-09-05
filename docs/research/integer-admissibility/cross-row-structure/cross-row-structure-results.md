@@ -1,10 +1,10 @@
 # Cross-Row Structure Results
 
-Date: 2026-08-27; maintained through 2026-09-02
+Date: 2026-08-27; maintained through 2026-09-03
 
 Status: active standalone arithmetic, legal-core transport, coupled Farey
-defect, target-cut, and target-phase results layer; no positive-cycle
-exclusion claimed
+defect, target-cut, target-phase, determinant-factor lift, mixed-radix
+endpoint, and carrier-width results layer; no positive-cycle exclusion claimed
 
 This file follows the
 [`Research Results File Standard`](../../results-file-standard.md), including
@@ -20,7 +20,9 @@ notation repairs are in the
 claim and notation audit is
 [`IA11-return-audit.md`](../endpoint-image-tractability/IA11-return-audit.md),
 and the one-seam trace audit is
-[`IA-post-returns-theory-audit.md`](../IA-post-returns-theory-audit.md).
+[`IA-post-returns-theory-audit.md`](../IA-post-returns-theory-audit.md). The
+post-`SG` theorem additions are checked in the
+[`IA 14.5 theory-spike audit`](../IA14.5-spike-audit.md).
 
 ## Common Result Context
 
@@ -4661,6 +4663,1274 @@ proves divisibility by the new radix. Summing the paired budgets proves
 target can follow the recurrence to a singleton. A proper application must
 force an oriented budget negative before reconstruction.
 
+## XRS-R35. Mixed-Radix Path Envelopes And Endpoint Addresses
+
+**Status: Proved on every positive coprime legal row for every nonempty
+boundary-completion carrier and every finite legal refinement tree generated
+by `XRS-R33`--`XRS-R34`.**
+
+Let
+
+```math
+C_0\supset C_1\supset\cdots\supset C_k,
+\qquad
+M_i=r_iM_{i-1},
+\qquad
+r_i\in\{2,3\},
+\qquad
+\operatorname{Rad}_i:=\frac{M_i}{M_0}.
+\tag{XRS-R35.1}
+```
+
+For $1\le i\le k$, put
+
+```math
+e_i^-:=\frac{\rho^-(C_i)-\rho^-(C_{i-1})}{M_{i-1}},
+\qquad
+e_i^+:=\frac{\rho^+(C_{i-1})-\rho^+(C_i)}{M_{i-1}},
+\tag{XRS-R35.2}
+```
+
+and define the accumulated endpoint debits
+
+```math
+\operatorname{LowDeb}_i
+:=\sum_{\nu=1}^i\operatorname{Rad}_{\nu-1}e_\nu^-,
+\qquad
+\operatorname{HighDeb}_i
+:=\sum_{\nu=1}^i\operatorname{Rad}_{\nu-1}e_\nu^+.
+\tag{XRS-R35.3}
+```
+
+### XRS-R35a. Accumulated-Debit Normal Form
+
+For every $i$,
+
+```math
+\boxed{
+\rho^-(C_i)=\rho^-(C_0)+M_0\operatorname{LowDeb}_i,
+\qquad
+\rho^+(C_i)=\rho^+(C_0)-M_0\operatorname{HighDeb}_i.}
+\tag{XRS-R35a.1}
+```
+
+If $T=a+xD$ is compatible along the path, write
+
+```math
+L_i:=\frac{T-\rho^-(C_i)}{M_i},
+\qquad
+H_i:=\frac{\rho^+(C_i)-T}{M_i},
+\qquad
+W_i:=L_i+H_i.
+```
+
+Then
+
+```math
+\boxed{
+\begin{aligned}
+\operatorname{Rad}_iL_i&=L_0-\operatorname{LowDeb}_i,\\
+\operatorname{Rad}_iH_i&=H_0-\operatorname{HighDeb}_i,\\
+\operatorname{Rad}_iW_i&=W_0-\operatorname{LowDeb}_i-
+\operatorname{HighDeb}_i.
+\end{aligned}}
+\tag{XRS-R35a.2}
+```
+
+For the root query $q:=L_0$, the pullback of the terminal integer envelope is
+
+```math
+\boxed{
+\operatorname{PathEnv}(C_0\supset\cdots\supset C_k)
+=\operatorname{LowDeb}_k
++\operatorname{Rad}_k[0,W_k]_{\mathbb Z}.}
+\tag{XRS-R35a.3}
+```
+
+Equivalently, the path remains envelope-compatible exactly when
+
+```math
+\boxed{
+\operatorname{LowDeb}_k\le q\le
+W_0-\operatorname{HighDeb}_k,
+\qquad
+q\equiv\operatorname{LowDeb}_k
+\pmod{\operatorname{Rad}_k}.}
+\tag{XRS-R35a.4}
+```
+
+**Proof.** Equation (XRS-R35a.1) telescopes after
+$M_{\nu-1}=M_0\operatorname{Rad}_{\nu-1}$. Substitution into the three
+normalized budgets gives (XRS-R35a.2). A terminal query $q_k\in[0,W_k]$
+pulls back as
+$q=\operatorname{LowDeb}_k+\operatorname{Rad}_kq_k$, which is equivalent
+to (XRS-R35a.3)--(XRS-R35a.4). $\square$
+
+### XRS-R35b. Exact Endpoint-Address Recursion
+
+For a nonempty carrier $C$ at modulus $M$, define
+
+```math
+\operatorname{Addr}_M(C)
+:=
+\left\{
+\frac{\rho(w)-\rho^-(C)}M:w\in C
+\right\}
+\subseteq[0,\operatorname{Width}_M(C)]_{\mathbb Z}.
+\tag{XRS-R35b.1}
+```
+
+If one legal action partitions $C$ into nonempty children $C'$ at common
+child modulus $rM$, then
+
+```math
+\boxed{
+\operatorname{Addr}_M(C)
+=\bigsqcup_{C'}
+\left(
+e_-(C')+r\operatorname{Addr}_{rM}(C')
+\right),}
+\tag{XRS-R35b.2}
+```
+
+where
+$e_-(C')=(\rho^-(C')-\rho^-(C))/M$.
+
+**Proof.** For $w\in C'$,
+
+```math
+\frac{\rho(w)-\rho^-(C)}M
+=e_-(C')
++r\frac{\rho(w)-\rho^-(C')}{rM}.
+```
+
+The children partition $C$. Fixed-composition endpoint injectivity makes the
+resulting endpoint-address sets disjoint. $\square$
+
+### XRS-R35c. Target Factorization And Exact Membership Boundary
+
+For a hard incidence define
+
+```math
+q(C;a,x)
+:=\frac{a+xD-\rho^-(C)}M.
+\tag{XRS-R35c.1}
+```
+
+For every terminal payoff determined by the carrier, rejected child, fiber
+size, and remaining free coordinates, the coupled-slack game values factor as
+
+```math
+\boxed{
+F(C;a,x)=\widehat F_{C,M}(q(C;a,x)),
+\qquad
+E(C;a,x)=\widehat E_{C,M}(q(C;a,x)).}
+\tag{XRS-R35c.2}
+```
+
+A complete legal refinement traversal decides exactly
+
+```math
+\boxed{q\in\operatorname{Addr}_M(C).}
+\tag{XRS-R35c.3}
+```
+
+If membership holds, the attained address identifies a unique endpoint word;
+if it fails, complete prefix refinement reaches an absent compatible child.
+
+**Proof.** Given $(C,M,q)$, the radix digit of $q$ selects the compatible
+prefix lift or suffix lift type, and `XRS-R34` computes every child budget
+from $q$ and the carrier debits. Induction therefore proves
+(XRS-R35c.2). If $q$ is attained, the unique endpoint word lies in one child
+of every legal partition and supplies a full adversarial traversal. If it is
+not attained, refining every remaining prefix bit partitions $C$ into its
+endpoint words, so the selected address eventually has no child. $\square$
+
+**Discussion.** The target changes which integer addresses are queried, not
+the carrier decision tree. Full use of the tree is an exact endpoint-
+membership oracle. Proper nonreconstructive content requires a finite-depth
+path-envelope miss while the rejecting child still has nontrivial freedom.
+
+## XRS-R36. Envelope No-Middle And Exact-State Anti-Recurrence
+
+**Status: Proved on every positive coprime legal row in the carrier domain of
+`XRS-R34`.**
+
+For $a\in[0,D)$ define
+
+```math
+\operatorname{TgtPhase}_D(C,M;a)
+:=\left[M^{-1}(a-\rho^-(C))\right]_D.
+\tag{XRS-R36.1}
+```
+
+Put $W:=\operatorname{Width}_M(C)$.
+
+### XRS-R36a. Envelope No-Middle Theorem
+
+**Bound Result.** The envelope-hard root queries for target $a$ are
+
+```math
+q=\operatorname{TgtPhase}_D(C,M;a)+kD,
+\qquad
+q\in[0,W]_{\mathbb Z},
+\tag{XRS-R36a.1}
+```
+
+and their number is
+
+```math
+\boxed{
+N_{\mathrm{env}}(\phi;W)
+=
+\begin{cases}
+0,&W<\phi,\\[1mm]
+1+\left\lfloor\dfrac{W-\phi}{D}\right\rfloor,&W\ge\phi.
+\end{cases}}
+\tag{XRS-R36a.2}
+```
+
+As $a$ varies, $\operatorname{TgtPhase}_D(C,M;a)$ permutes
+$\mathbb Z/D\mathbb Z$. Consequently,
+
+```math
+\boxed{
+W\ge D-1
+\iff
+\text{every target residue has an envelope query},}
+\tag{XRS-R36a.3}
+```
+
+and
+
+```math
+\boxed{
+W<D
+\Longrightarrow
+N_{\mathrm{env}}(\phi;W)\le1
+\quad\text{for every target residue}.}
+\tag{XRS-R36a.4}
+```
+
+There is therefore no envelope width at which one target residue is absent
+while another has multiple queries.
+
+**Proof.** Since $M=2^b3^c$ and $\gcd(D,6)=1$, $M$ is invertible modulo
+$D$. Reducing $q=(a+xD-\rho^-(C))/M$ modulo $D$ gives
+(XRS-R36a.1), and counting the progression in $[0,W]$ gives
+(XRS-R36a.2). The remaining statements follow from the complete residue
+range $0\le\phi<D$. $\square$
+
+### XRS-R36b. Exact-Slack Anti-Recurrence
+
+**Bound Result.** Let a nonempty compatible path have total radix
+$\operatorname{Rad}_k>1$. If
+
+```math
+(L_k,H_k)=(L_0,H_0),
+```
+
+then
+
+```math
+\boxed{
+L_0=H_0=
+\operatorname{LowDeb}_k=
+\operatorname{HighDeb}_k=0.}
+\tag{XRS-R36b.1}
+```
+
+In particular, a positive-width exact slack pair cannot recur.
+
+**Proof.** Equation (XRS-R35a.2) gives
+
+```math
+(\operatorname{Rad}_k-1)L_0=-\operatorname{LowDeb}_k,
+\qquad
+(\operatorname{Rad}_k-1)H_0=-\operatorname{HighDeb}_k.
+```
+
+Every displayed quantity is nonnegative, so all vanish. $\square$
+
+### XRS-R36c. Projective Slack Update
+
+If $W>0$, the chosen child has positive width, and
+
+```math
+\theta:=\frac LW,
+\qquad
+\alpha:=\frac{e_-}W,
+\qquad
+\beta:=\frac{e_+}W,
+```
+
+then
+
+```math
+\boxed{
+\theta'
+=\frac{\theta-\alpha}{1-\alpha-\beta}.}
+\tag{XRS-R36c.1}
+```
+
+**Proof.** Divide
+$L'=(L-e_-)/r$ by
+$W'=(W-e_--e_+)/r>0$. $\square$
+
+**Discussion.** Equation (XRS-R36c.1) removes the explicit radix, but no
+finite invariant projective interval or scale-stable type is asserted.
+
+## XRS-R37. Determinant-Phase Shrinking Targets And Leaf Certificates
+
+**Status: Proved on every positive coprime legal row for every finite legal
+refinement tree; the actual-cycle window is conditional on the imported
+verified-basin conclusion.**
+
+For $Q\mid D$, $Q>1$, define
+
+```math
+\operatorname{TgtPhase}_Q(C,M;a)
+:=\left[M^{-1}(a-\rho^-(C))\right]_Q.
+\tag{XRS-R37.1}
+```
+
+### XRS-R37a. Affine Phase Recurrence
+
+For a child $C'$ at modulus $rM$ with lower debit $e_-$,
+
+```math
+\boxed{
+\operatorname{TgtPhase}_Q(C',rM;a)
+=\left[
+r^{-1}
+\left(
+\operatorname{TgtPhase}_Q(C,M;a)-e_-
+\right)
+\right]_Q.}
+\tag{XRS-R37a.1}
+```
+
+Along the path of `XRS-R35`,
+
+```math
+\boxed{
+\operatorname{TgtPhase}_Q(C_k,M_k;a)
+=\left[
+\operatorname{Rad}_k^{-1}
+\left(
+\operatorname{TgtPhase}_Q(C_0,M_0;a)
+-\operatorname{LowDeb}_k
+\right)
+\right]_Q.}
+\tag{XRS-R37a.2}
+```
+
+**Proof.** Substitute
+$\rho^-(C')=\rho^-(C)+Me_-$ into (XRS-R37.1) and reduce modulo $Q$.
+Iteration and (XRS-R35a.1) give (XRS-R37a.2). Inverses exist because
+$Q\mid D$ and $\gcd(D,6)=1$. $\square$
+
+### XRS-R37b. Full-Determinant Leaf Rejection
+
+**Bound Result.** Let $h$ range over the leaves of a finite legal partition
+tree and put $W_h:=\operatorname{Width}_{M_h}(C_h)$. If every leaf satisfies
+
+```math
+\boxed{
+W_h<D,
+\qquad
+\operatorname{TgtPhase}_D(C_h,M_h;a)>W_h,}
+\tag{XRS-R37b.1}
+```
+
+then the root carrier contains no endpoint with residue $a$ modulo $D$.
+
+**Proof.** Every target-bearing leaf query is congruent to its target phase
+modulo $D$ and lies in $[0,W_h]_{\mathbb Z}$. Under $W_h<D$, the least
+residue in (XRS-R37b.1) is the only possible query in that interval, and it
+lies outside. The leaves partition the root carrier. $\square$
+
+### XRS-R37c. Factor-Adaptive Leaf Cover
+
+For every leaf $h$, suppose there is a possibly leaf-dependent divisor
+$Q_h\mid D$, $Q_h>1$, such that
+
+```math
+\boxed{
+W_h<Q_h,
+\qquad
+\operatorname{TgtPhase}_{Q_h}(C_h,M_h;a)>W_h.}
+\tag{XRS-R37c.1}
+```
+
+Then the root carrier contains no endpoint with residue $a$ modulo $D$.
+
+**Proof.** A full-$D$ target endpoint satisfies the corresponding congruence
+modulo every divisor $Q_h$. Equation (XRS-R37c.1) excludes it from leaf $h$
+by the same one-residue argument as `XRS-R37b`; all leaves are excluded.
+$\square$
+
+### XRS-R37d. Actual-Cycle Query Window
+
+**Status: Proved conditional on the imported verified-basin conclusion.**
+
+**Bound Result.**
+
+Let
+
+```math
+B:=2^{71},
+\qquad
+U:=\left\lfloor m_{\mathrm{mech}}(n,u)\right\rfloor.
+```
+
+Use $[A,B]_{\mathbb Z}:=\varnothing$ when $A>B$.
+
+At a target-zero carrier, every query compatible with a hypothetical
+nontrivial positive cycle belongs to
+
+```math
+\boxed{
+\begin{aligned}
+\mathcal Q_{\mathrm{cyc}}(C)
+:={}&
+\left[
+\left\lceil\frac{BD-\rho^-(C)}M\right\rceil,
+\left\lfloor\frac{UD-\rho^-(C)}M\right\rfloor
+\right]_{\mathbb Z}\\
+&\cap[0,\operatorname{Width}_M(C)]_{\mathbb Z}
+\cap
+\left(
+\operatorname{TgtPhase}_D(C,M;0)+D\mathbb Z
+\right).
+\end{aligned}}
+\tag{XRS-R37d.1}
+```
+
+For a general quotient window $B\le x\le U$,
+
+```math
+\boxed{M>U-B\Longrightarrow|\mathcal Q_{\mathrm{cyc}}(C)|\le1.}
+\tag{XRS-R37d.2}
+```
+
+**Proof.** A zero query satisfies
+$q=(xD-\rho^-(C))/M$, giving the interval and phase intersection in
+(XRS-R37d.1). Admissible quotient values lie in one class modulo $M$, so
+two distinct values differ by at least $M$; equivalently their queries differ
+by at least $D$. Thus $M>U-B$ permits at most one. $\square$
+
+**Discussion.** These are exact finite-tree certificate theorems. They do not
+construct a row-uniform controller policy or bound the freedom remaining when
+the last leaf is rejected.
+
+## XRS-R38. Critical Internal-Edge Phase Firewall
+
+**Status: Proved for every internal `XRS-R31b` completion-lattice cover edge
+inside a positive coprime boundary carrier.**
+
+Let $M=2^b3^c$. An internal cover move at one-position coordinate $t$ has
+absolute endpoint increment
+
+```math
+\Delta_t:=2^{p_t-1}3^{u-1-t}.
+\tag{XRS-R38.1}
+```
+
+**Bound Result.** If
+
+```math
+\boxed{\Delta_t\ge MD,}
+\tag{XRS-R38.2}
+```
+
+then
+
+```math
+\boxed{\operatorname{Width}_M(C)\ge D.}
+\tag{XRS-R38.3}
+```
+
+Consequently, a necessary condition for the unique-query regime
+$\operatorname{Width}_M(C)<D$, and hence for envelope target selectivity, is
+
+```math
+\boxed{
+2^{p_t-1}3^{u-1-t}<MD
+\quad
+\text{for every internal cover edge in }C.}
+\tag{XRS-R38.4}
+```
+
+Write
+
+```math
+m_t:=\left\lfloor\frac{tn}{u}\right\rfloor,
+\qquad
+p_t=m_t-L_t,
+\qquad
+d_2(D):=n-\log_2D.
+```
+
+Then exactly
+
+```math
+\boxed{
+\log_2\frac{\Delta_t}{MD}
+=d_2(D)-\varepsilon_{n,u}-1-b-(c+1)\lambda_3
++(m_t-t\lambda_3)-L_t.}
+\tag{XRS-R38.5}
+```
+
+Thus every internal edge in a carrier with
+$\operatorname{Width}_M(C)<D$ satisfies
+
+```math
+\boxed{
+L_t>
+d_2(D)-\varepsilon_{n,u}-1-b-(c+1)\lambda_3
++(m_t-t\lambda_3).}
+\tag{XRS-R38.6}
+```
+
+**Proof.** The two edge endpoints lie in $C$, so
+$\rho^+(C)-\rho^-(C)\ge\Delta_t$. Division by $M$ proves
+(XRS-R38.2)--(XRS-R38.4). Expanding
+$\log_2(\Delta_t/(MD))$ and substituting
+$n=u\lambda_3+\varepsilon_{n,u}$ and $p_t=m_t-L_t$ gives
+(XRS-R38.5); strict negativity gives (XRS-R38.6). $\square$
+
+**Discussion.** This theorem applies to cover edges actually realized in the
+carrier. It does not prove that every unfixed coordinate supplies such an edge
+or that freezing all supercritical edges contradicts legal bridge geometry.
+
+## XRS-R39. Two-Root Determinant And Slack Coupling
+
+**Status: Proved for every binary word split on a positive coprime row and for
+every pair of compatible target-zero boundary carriers at the two
+synchronized roots.**
+
+Let $W=PV$, where $|W|=n$, $|W|_1=u$, $|P|=j$, and $|P|_1=k$. Then
+
+```math
+\boxed{
+2^j\rho(VP)-3^k\rho(PV)=D\rho(P).}
+\tag{XRS-R39.1}
+```
+
+If $D\mid\rho(PV)$ and
+
+```math
+x_0:=\frac{\rho(PV)}D,
+\qquad
+x_j:=\frac{\rho(VP)}D,
+```
+
+then
+
+```math
+\boxed{2^jx_j-3^kx_0=\rho(P).}
+\tag{XRS-R39.2}
+```
+
+**Bound Result.** If synchronized root carriers give quotient intervals
+
+```math
+x_0\in[\underline x_0,\overline x_0]_{\mathbb Z},
+\qquad
+x_j\in[\underline x_j,\overline x_j]_{\mathbb Z},
+```
+
+then a necessary condition for a common zero word is
+
+```math
+\boxed{
+\rho(P)\in
+\left[
+2^j\underline x_j-3^k\overline x_0,
+2^j\overline x_j-3^k\underline x_0
+\right]_{\mathbb Z}.}
+\tag{XRS-R39.3}
+```
+
+Let the two carriers have moduli $M_0,M_j$, extrema
+$\rho_0^\pm,\rho_j^\pm$, and target-zero slacks $L_0,H_0,L_j,H_j$.
+Every common zero word satisfies
+
+```math
+\boxed{
+2^jM_jL_j-3^kM_0L_0
+=D\rho(P)-2^j\rho_j^-+3^k\rho_0^-,}
+\tag{XRS-R39.4}
+```
+
+and
+
+```math
+\boxed{
+2^jM_jH_j-3^kM_0H_0
+=2^j\rho_j^+-3^k\rho_0^+-D\rho(P).}
+\tag{XRS-R39.5}
+```
+
+**Proof.** Affine concatenation gives
+
+```math
+\rho(PV)=3^{u-k}\rho(P)+2^j\rho(V),
+\qquad
+\rho(VP)=3^k\rho(V)+2^{n-j}\rho(P).
+```
+
+The $\rho(V)$ terms cancel in
+$2^j\rho(VP)-3^k\rho(PV)$, proving (XRS-R39.1). Division by $D$ proves
+(XRS-R39.2), whose interval image is (XRS-R39.3). Substitution of
+$M_iL_i=Dx_i-\rho_i^-$ and
+$M_iH_i=\rho_i^+-Dx_i$ proves (XRS-R39.4)--(XRS-R39.5). $\square$
+
+**Discussion.** At $j=1$, (XRS-R39.1) recovers the established adjacent-
+rotation zero detector. The two-root equations are stronger than independent
+marginal envelope tests, but no theorem here chooses $j$, forces strict
+quotient contraction, or avoids eventual reconstruction.
+
+## XRS-R40. Determinant-Factor Lift Capacity And Refinement
+
+**Status: Proved on every positive coprime legal row for every boundary
+carrier, target residue, and coprime factor pair $Q,R>1$ with $QR\mid D$.
+The proper-factor separation subresult is arithmetic and asserts no legal
+realization of its phase pattern.**
+
+For a carrier $C$ at modulus $M=2^b3^c$, target $a$, and $S\mid D$, put
+
+```math
+\phi_S:=\operatorname{TgtPhase}_S(C,M;a).
+\tag{XRS-R40.1}
+```
+
+Then $\phi_S=[\phi_D]_S$.
+
+### XRS-R40a. Unrestricted Factor And Full-Determinant Equivalence
+
+**Bound Result.** For every leaf $h$ of a finite legal refinement tree,
+
+```math
+\boxed{
+\begin{aligned}
+&\exists Q_h\mid D,\quad Q_h>1:\quad
+W_h<Q_h,
+\quad
+\operatorname{TgtPhase}_{Q_h}(C_h,M_h;a)>W_h
+\\[1mm]
+&\hspace{20mm}\Longleftrightarrow\quad
+W_h<D,
+\quad
+\operatorname{TgtPhase}_D(C_h,M_h;a)>W_h.
+\end{aligned}}
+\tag{XRS-R40a.1}
+```
+
+Consequently the leafwise `XRS-R37c` hypothesis, when $Q_h=D$ is allowed,
+is equivalent to the `XRS-R37b` full-determinant hypothesis.
+
+**Proof.** Suppose the left side holds and abbreviate the two phases by
+$\phi_{Q_h}$ and $\phi_D$. Then $W_h<Q_h\le D$, so $W_h<D$. If
+$\phi_D\le W_h$, then $\phi_D<Q_h$ and
+$\phi_{Q_h}=[\phi_D]_{Q_h}=\phi_D\le W_h$, a contradiction. Conversely,
+choose $Q_h=D$. $\square$
+
+### XRS-R40b. Proper Composite Separation From Prime Marginals
+
+**Bound Result.** Suppose $D$ is squarefree with at least three prime
+factors. Put
+
+```math
+\phi_D:=D-1,
+\qquad
+W:=\max_{p\mid D}(p-1),
+\qquad
+Q:=\frac{D}{p_{\min}}.
+\tag{XRS-R40b.1}
+```
+
+Then
+
+```math
+\boxed{
+\phi_p=p-1\le W
+\quad(p\mid D),
+\qquad
+W<Q,
+\qquad
+\phi_Q=Q-1>W.}
+\tag{XRS-R40b.2}
+```
+
+Thus every prime marginal meets $[0,W]_{\mathbb Z}$ while one proper
+composite factor rejects it.
+
+**Proof.** Reduction of $D-1$ modulo every divisor $S\mid D$ is $S-1$.
+The proper divisor $Q$ contains at least two prime factors and therefore
+exceeds the largest prime factor of $D$, while $W$ is that largest prime
+minus one. $\square$
+
+**Discussion.** This is a scalable arithmetic distinction between marginal
+prime phases and a joint composite phase. It does not produce a legal leaf
+with this phase pattern and therefore is not a legal-tree separation theorem.
+
+### XRS-R40c. CRT Lift Capacity
+
+Define the determinant-factor lift digit
+
+```math
+\operatorname{PhaseLift}_{Q,R}(C,M;a)
+:=
+\left[
+Q^{-1}(\phi_R-\phi_Q)
+\right]_R
+\in\{0,\ldots,R-1\}
+\tag{XRS-R40c.1}
+```
+
+and, for $W\in\mathbb Z_{\ge0}$ and $0\le\phi<Q$, define
+
+```math
+\operatorname{LiftCap}_Q(W,\phi)
+:=
+\begin{cases}
+\left\lfloor\dfrac{W-\phi}{Q}\right\rfloor,&\phi\le W,\\[2mm]
+-1,&\phi>W.
+\end{cases}
+\tag{XRS-R40c.2}
+```
+
+Then
+
+```math
+\boxed{
+\phi_{QR}
+=\phi_Q
++Q\operatorname{PhaseLift}_{Q,R}(C,M;a).}
+\tag{XRS-R40c.3}
+```
+
+**Bound Result.** If $W<QR$, then
+
+```math
+\boxed{
+[0,W]_{\mathbb Z}\cap(\phi_{QR}+QR\mathbb Z)\ne\varnothing
+\Longleftrightarrow
+\phi_Q\le W
+\ \land\
+\operatorname{PhaseLift}_{Q,R}(C,M;a)
+\le\operatorname{LiftCap}_Q(W,\phi_Q).}
+\tag{XRS-R40c.4}
+```
+
+Moreover,
+
+```math
+\boxed{
+\operatorname{LiftCap}_Q(W,\phi_Q)<R,}
+\tag{XRS-R40c.5}
+```
+
+so after a $Q$-hit at most one lift digit modulo $R$ fits in the interval.
+
+**Proof.** The integer on the right side of (XRS-R40c.3) belongs to
+$[0,QR)$, reduces to $\phi_Q$ modulo $Q$, and reduces to $\phi_R$ modulo
+$R$. CRT uniqueness proves (XRS-R40c.3). Integers in $[0,W]$ congruent to
+$\phi_Q$ modulo $Q$ are exactly
+
+```math
+\phi_Q+Qt,
+\qquad
+0\le t\le\operatorname{LiftCap}_Q(W,\phi_Q).
+```
+
+Such an integer has phase $\phi_{QR}$ exactly when
+$t\equiv\operatorname{PhaseLift}_{Q,R}\pmod R$. Since $W<QR$ gives
+$\operatorname{LiftCap}_Q<R$, at most the least lift digit occurs, proving
+(XRS-R40c.4)--(XRS-R40c.5). $\square$
+
+### XRS-R40d. Boundary-Refinement Lift Cocycle
+
+Let $C'$ be a child of $C$ with radix $s\in\{2,3\}$, child modulus $sM$,
+and normalized lower debit $e_-$. Put
+
+```math
+\phi_Q'
+:=\operatorname{TgtPhase}_Q(C',sM;a),
+\qquad
+\operatorname{PhaseWrap}_Q(C,C')
+:=\frac{s\phi_Q'+e_--\phi_Q}{Q}
+\in\mathbb Z.
+\tag{XRS-R40d.1}
+```
+
+Then
+
+```math
+\boxed{
+\operatorname{PhaseLift}_{Q,R}(C',sM;a)
+=
+\left[
+s^{-1}
+\left(
+\operatorname{PhaseLift}_{Q,R}(C,M;a)
+-\operatorname{PhaseWrap}_Q(C,C')
+\right)
+\right]_R.}
+\tag{XRS-R40d.2}
+```
+
+**Proof.** `XRS-R37a` gives
+$s\phi_Q'+e_-\equiv\phi_Q\pmod Q$, so the phase wrap is integral. Write
+the phases modulo $QR$ using (XRS-R40c.3). The same recurrence modulo $QR$
+gives
+
+```math
+s\left(\phi_Q'+Q\operatorname{PhaseLift}_{Q,R}'\right)+e_-
+\equiv
+\phi_Q+Q\operatorname{PhaseLift}_{Q,R}
+\pmod{QR}.
+```
+
+Substitute (XRS-R40d.1), divide by $Q$, and reduce modulo $R$ to obtain
+(XRS-R40d.2). $\square$
+
+**Discussion.** Exact $(\phi_Q,\operatorname{PhaseLift}_{Q,R})$ recovers
+the phase modulo $QR$. No one-sided bound on the lift digit, proper zero
+rejection, or nonreconstructive carry policy is proved here.
+
+## XRS-R41. Critical-Edge Structural Limits And Rank Width
+
+**Status: Proved for positive coprime boundary-completion carriers. The
+counterfamily is an envelope-hard structural family with quotient $x=1$ and
+does not satisfy the imported actual-cycle quotient floor.**
+
+For a nonempty completion carrier $C$, define
+
+```math
+\operatorname{Var}(C)
+:=
+\#\{t:p_t^{\max}(C)>p_t^{\min}(C)\},
+\qquad
+\operatorname{RankDiam}(C)
+:=
+\sum_t\left(p_t^{\max}(C)-p_t^{\min}(C)\right).
+\tag{XRS-R41.1}
+```
+
+### XRS-R41a. Unbounded-Freedom Subdeterminant-Width Counterfamily
+
+For every $m\ge7$, put
+
+```math
+(n,u,z)=(4m,2m+1,2m-1),
+\qquad
+D=16^m-3\cdot9^m,
+\qquad
+S_m=\{2,3,\ldots,m\}.
+\tag{XRS-R41a.1}
+```
+
+The fixed-support fiber
+
+```math
+C_m:=\mathcal F_{\mathrm{supp}}(S_m)
+\tag{XRS-R41a.2}
+```
+
+is a boundary-completion fiber at $b=c=1$ and $M=6$. Its extrema satisfy
+
+```math
+L_t^{\min}=1,
+\qquad
+L_t^{\max}=t-1
+\quad(2\le t\le m),
+\tag{XRS-R41a.3}
+```
+
+with zero coordinates outside $S_m$, and
+
+```math
+\boxed{
+\begin{aligned}
+\rho^+(C_m)&=16^m+3^{2m-1},\\
+\rho^-(C_m)&=16^m-12^m+3\cdot9^m-2\cdot6^m,\\
+\operatorname{Width}_6(C_m)
+&=2\cdot12^{m-1}+2\cdot6^{m-1}-4\cdot9^{m-1}.
+\end{aligned}}
+\tag{XRS-R41a.4}
+```
+
+The zero-target query with quotient $x=1$ is envelope-hard. Its slacks are
+
+```math
+\boxed{
+L_6=2\cdot12^{m-1}+2\cdot6^{m-1}-9^m>0,
+\qquad
+H_6=5\cdot9^{m-1}>0.}
+\tag{XRS-R41a.5}
+```
+
+**Bound Result.** The family obeys
+
+```math
+\boxed{
+\operatorname{Width}_6(C_m)<D,
+\qquad
+\operatorname{Var}(C_m)=m-2\longrightarrow\infty,
+\qquad
+\Delta_e<6D
+\quad(e\text{ every realized internal edge of }C_m).}
+\tag{XRS-R41a.6}
+```
+
+Hence normalized width below $D$ does not force at most two variable
+coordinates or a supercritical realized edge in the structural carrier
+class.
+
+**Proof.** Here
+
+```math
+U_t=\left\lfloor\frac{t(2m-1)}{2m+1}\right\rfloor=t-1
+\qquad(1\le t\le m).
+```
+
+The entrance condition at $t=2$ and `XRS-R27a` give (XRS-R41a.3). The
+support and phase data are fixed throughout the fiber, every word begins in
+$1$, and its last one is followed by one zero; hence the full fixed-support
+fiber has the same $b=c=1$ boundary jet. Substitution in the endpoint sum and
+geometric summation give (XRS-R41a.4).
+
+All three of $D,\rho^-(C_m),\rho^+(C_m)$ are $1$ modulo $6$. Also
+
+```math
+D-\rho^-(C_m)
+=12^m+2\cdot6^m-6\cdot9^m>0
+\tag{XRS-R41a.7}
+```
+
+because $(4/3)^m+2(2/3)^m>6$ for $m\ge7$, while
+$\rho^+(C_m)-D=10\cdot3^{2m-1}>0$. Division by $6$ proves
+(XRS-R41a.5).
+
+For $m\ge7$,
+
+```math
+\operatorname{Width}_6(C_m)<4\cdot12^{m-1},
+\qquad
+D>\frac{15}{16}16^m,
+\qquad
+\frac{4\cdot12^{m-1}}{16^m}
+=\frac14\left(\frac34\right)^{m-1}<\frac{15}{16},
+```
+
+so the width is below $D$. Exactly $t=3,\ldots,m$ vary. Every realized edge
+extends to a saturated chain between the extrema, and the positive normalized
+edge increments on that chain sum to $\operatorname{Width}_6(C_m)$. Each is
+therefore below $D$, proving (XRS-R41a.6). $\square$
+
+**Discussion.** The hard quotient is $x=1<2^{71}$. This counterfamily does
+not refute a theorem that explicitly retains the imported actual-cycle
+quotient window.
+
+### XRS-R41b. Lattice Rank-Diameter Bound
+
+**Bound Result.** Every nonempty completion carrier at modulus $M$ satisfies
+
+```math
+\boxed{
+\operatorname{Var}(C)
+\le
+\operatorname{RankDiam}(C)
+\le
+\operatorname{Width}_M(C).}
+\tag{XRS-R41b.1}
+```
+
+**Proof.** A saturated chain between the coordinatewise extrema changes
+coordinate $t$ exactly $p_t^{\max}-p_t^{\min}$ times, so it contains
+$\operatorname{RankDiam}(C)$ edges. Every variable coordinate contributes at
+least one. Each edge endpoint belongs to the same $M$-carrier, so its
+normalized endpoint increment is a positive integer. The increments telescope
+to $(\rho^+(C)-\rho^-(C))/M=\operatorname{Width}_M(C)$. $\square$
+
+### XRS-R41c. Critical-Depth Variable Bound
+
+Define
+
+```math
+\operatorname{CritDepth}_t(b,c;D)
+:=
+d_2(D)-\varepsilon_{n,u}-1-b-(c+1)\lambda_3
++(m_t-t\lambda_3).
+\tag{XRS-R41c.1}
+```
+
+**Bound Result.** If $\operatorname{Width}_M(C)<D$, then
+
+```math
+\boxed{
+\operatorname{Var}(C)
+\le
+\min\left\{
+\operatorname{Width}_M(C),
+\#\left\{0\le t<u:\operatorname{CritDepth}_t(b,c;D)<z\right\}
+\right\}.}
+\tag{XRS-R41c.2}
+```
+
+**Proof.** The first bound is `XRS-R41b`. Every variable coordinate occurs
+on some saturated-chain edge. At an edge in coordinate $t$, `XRS-R38.5`
+gives
+
+```math
+\log_2\frac{\Delta_t}{MD}
+=\operatorname{CritDepth}_t(b,c;D)-L_t.
+```
+
+The width hypothesis and `XRS-R38` force $\Delta_t<MD$, whereas legal bridge
+height gives $L_t\le z$. Therefore
+$\operatorname{CritDepth}_t(b,c;D)<L_t\le z$. Counting the eligible
+coordinates proves (XRS-R41c.2). $\square$
+
+**Discussion.** Coarea controls total superlevel boundary, not the length of
+a superlevel plateau. Existing support and minimum-generator floors do not
+map variable carrier coordinates to distinct coarea events or generators.
+No constant freedom bound follows from (XRS-R41c.2).
+
+## XRS-R42. Exponential Legal-Cube Phase-Quotient Lower Bound
+
+**Status: Proved on the row family below for exact endpoint occupancy across
+all target translates. It is not a fixed-target-zero lower bound.**
+
+For $u\ge7$, put
+
+```math
+(n,u,z)=(2u-1,u,u-1),
+\qquad
+D_u:=2^{2u-1}-3^u>1,
+\tag{XRS-R42.1}
+```
+
+and define the legal cube
+
+```math
+\mathcal C_u^{\mathrm{cube}}
+:=
+\left\{
+L:
+L_2=1,
+\quad
+L_t=1+\epsilon_t\ (3\le t\le u-2),
+\quad
+\epsilon_t\in\{0,1\},
+\quad
+L_t=0\text{ otherwise}
+\right\}.
+\tag{XRS-R42.2}
+```
+
+Let
+
+```math
+f_u:\mathcal C_u^{\mathrm{cube}}\longrightarrow\mathbb Z/D_u\mathbb Z,
+\qquad
+f_u(L):=\operatorname{EndRes}_{D_u}(L).
+\tag{XRS-R42.3}
+```
+
+Put
+
+```math
+\operatorname{Spread}_\rho(\mathcal C_u^{\mathrm{cube}})
+:=
+\max_{L\in\mathcal C_u^{\mathrm{cube}}}\rho(w(L))
+-\min_{L\in\mathcal C_u^{\mathrm{cube}}}\rho(w(L)).
+\tag{XRS-R42.3a}
+```
+
+**Bound Result.** The endpoint spread and image size are
+
+```math
+\boxed{
+\operatorname{Spread}_\rho(\mathcal C_u^{\mathrm{cube}})
+=24\cdot4^{u-4}-8\cdot3^{u-3}<D_u,
+\qquad
+|f_u(\mathcal C_u^{\mathrm{cube}})|=2^{u-4}.}
+\tag{XRS-R42.4}
+```
+
+Consequently
+
+```math
+\boxed{
+\operatorname{Per}(\operatorname{Occ}_{f_u})=\{0\}.}
+\tag{XRS-R42.5}
+```
+
+For every group homomorphism
+$\pi:\mathbb Z/D_u\mathbb Z\to H$, if a function $G$ determines occupancy
+on every target translate by
+
+```math
+\operatorname{Occ}_{f_u+c}(0)=G(\pi(c))
+\qquad(c\in\mathbb Z/D_u\mathbb Z),
+\tag{XRS-R42.6}
+```
+
+then
+
+```math
+\boxed{
+\ker\pi=\{0\},
+\qquad
+|H|\ge D_u.}
+\tag{XRS-R42.7}
+```
+
+In particular, no uniformly bounded homomorphic phase quotient decides exact
+occupancy throughout these translation orbits.
+
+**Proof.** On this row $U_t=t-1$ for $1\le t<u$, so every profile in
+(XRS-R42.2) is legal. Changing $\epsilon_t$ from zero to one changes the
+endpoint in absolute value by
+
+```math
+2^{2t-3}3^{u-1-t}.
+\tag{XRS-R42.8}
+```
+
+At the least coordinate where two cube vertices differ, this summand has
+strictly smaller $2$-adic valuation than every later summand. Hence all
+$2^{u-4}$ integer endpoints are distinct. Their total spread is the geometric
+sum
+
+```math
+\sum_{t=3}^{u-2}2^{2t-3}3^{u-1-t}
+=24\cdot4^{u-4}-8\cdot3^{u-3}.
+```
+
+Moreover,
+
+```math
+D_u-\operatorname{Spread}_\rho(\mathcal C_u^{\mathrm{cube}})
+=104\cdot4^{u-4}-19\cdot3^{u-3}>0
+\qquad(u\ge7),
+```
+
+where the inequality holds at $u=7$ and the ratio of its two positive terms
+grows by $4/3$ thereafter. Thus reduction modulo $D_u$ preserves distinctness
+and proves (XRS-R42.4).
+The determinant is odd, hence
+$\gcd(2^{u-4},D_u)=1$. Apply `EIS-R35f.4` to obtain (XRS-R42.5), then
+`EIS-R35f.5` to obtain (XRS-R42.7). $\square$
+
+**Discussion.** The theorem is target-covariant and all-target. It does not
+bound a nonhomomorphic carrier or a policy designed only for the canonical
+target zero.
+
+## XRS-R43. Two-Root Projection Contraction And Aligned No-Gain Family
+
+**Status: Proved for arbitrary binary blocks and finite marginal integer
+state sets. The aligned family is block-arithmetic and is not asserted to be
+a synchronized pair of legal boundary carriers or to satisfy the actual-cycle
+window.**
+
+Let $P$ be a binary block of length $j>1$ and weight $k$, and let
+$\mathcal X_0,\mathcal X_j\subseteq\mathbb Z$ be finite and nonempty. Define
+
+```math
+\operatorname{Cross}_P(\mathcal X_0,\mathcal X_j)
+:=
+\left\{
+(x,T_P(x)):
+x\in\mathcal X_0,
+\quad
+T_P(x)\in\mathcal X_j
+\right\}.
+\tag{XRS-R43.1}
+```
+
+Call the pair set strictly contracting at root $i\in\{0,j\}$ when its
+$i$th projection is a proper subset of $\mathcal X_i$.
+
+### XRS-R43a. Exact Projection Criterion
+
+**Bound Result.** Since $T_P$ is injective,
+
+```math
+\boxed{
+\begin{aligned}
+\text{strict root-$0$ contraction}
+&\Longleftrightarrow
+|\operatorname{Cross}_P(\mathcal X_0,\mathcal X_j)|
+\le|\mathcal X_0|-1,\\
+\text{strict contraction at both roots}
+&\Longleftrightarrow
+|\operatorname{Cross}_P(\mathcal X_0,\mathcal X_j)|
+<\min\{|\mathcal X_0|,|\mathcal X_j|\}.
+\end{aligned}}
+\tag{XRS-R43a.1}
+```
+
+**Proof.** Projection from the graph of the injective map $T_P$ to either
+coordinate is injective. Its two projected cardinalities therefore both equal
+the graph cardinality. $\square$
+
+### XRS-R43b. Scalable Aligned No-Contraction Family
+
+Let $\operatorname{Cyl}(P)=(\operatorname{ent}(P),\operatorname{end}(P))$
+be the canonical parity-cylinder pair. For $q_0\ge1$ and $m\ge2$, put
+
+```math
+\begin{aligned}
+\mathcal X_0^{(m)}
+&:=
+\left\{
+\operatorname{ent}(P)+2^j(q_0+s):0\le s<m
+\right\},\\
+\mathcal X_j^{(m)}
+&:=
+\left\{
+\operatorname{end}(P)+3^k(q_0+s):0\le s<m
+\right\}.
+\end{aligned}
+\tag{XRS-R43b.1}
+```
+
+**Bound Result.**
+
+Then
+
+```math
+\boxed{
+T_P:\mathcal X_0^{(m)}\overset{\sim}{\longrightarrow}
+\mathcal X_j^{(m)},
+\qquad
+|\operatorname{Cross}_P(\mathcal X_0^{(m)},\mathcal X_j^{(m)})|
+=m.}
+\tag{XRS-R43b.2}
+```
+
+**Proof.** The affine block map gives
+
+```math
+T_P\!\left(\operatorname{ent}(P)+2^j(q_0+s)\right)
+=\operatorname{end}(P)+3^k(q_0+s).
+```
+
+These values are distinct as $s$ varies, proving the bijection and
+(XRS-R43b.2). $\square$
+
+**Discussion.** `XRS-R39` plus arbitrary marginal congruence and range sets
+cannot force strict two-root contraction. A contraction theorem for
+synchronized legal carriers still requires a nonreconstructive prefix-image
+or selector lemma. A bound by
+$\max\{|\mathcal X_0|,|\mathcal X_j|\}-1$ is not a contraction criterion for
+the smaller marginal.
+
 ## Consequences And Exact Open Boundary
 
 The verified cross-row spine is
@@ -4706,10 +5976,17 @@ This file does **not** prove:
    `XRS-R30` excludes one exact complete-cover subcube by terminal-state
    overflow, while `XRS-R31`--`XRS-R32` classify boundary-completion fibers
    and their decoder but do not exclude an isolated target in every fiber;
+   `XRS-R35`--`XRS-R42` identify exact mixed-radix address, envelope-phase,
+   determinant-factor lift, recurrence, leaf-certificate, critical-edge,
+   rank-width, and all-target phase-quotient boundaries but do not construct
+   a uniform finite-depth fixed-zero rejection policy;
 6. a coercive consequence or closure-sufficient lossy quotient of the
    information-complete displacement state in `XRS-R23`;
-7. that one cycle transports to any second cycle; or
-8. positive-cycle exclusion.
+7. that the two-root identities of `XRS-R39`, after the block-arithmetic
+   limitation in `XRS-R43`, force a strict coupled quotient contraction on
+   synchronized legal carriers or identify an observable root selector;
+8. that one cycle transports to any second cycle; or
+9. positive-cycle exclusion.
 
 ## Source Map
 
@@ -4749,5 +6026,16 @@ This file does **not** prove:
 | XRS-R32 | [2026-08-27 IA-14.2 completion-lattice audit](../IA14.2-completion-lattice-audit.md); `XRS-R20d`/`XRS-R23` fixed-composition endpoint injection, `XRS-R30` state saturation, and `XRS-R31` completion fibers |
 | XRS-R33 | [2026-09-02 IA-14.5 coupled-slack audit](../IA14.5-slack-audit.md); affine concatenation and `XRS-R30` target states |
 | XRS-R34 | [2026-09-02 IA-14.5 coupled-slack audit](../IA14.5-slack-audit.md); `XRS-R31a` lattice extrema and `XRS-R33` lift compatibility |
+| XRS-R35 | [2026-09-03 post-SG theory-return audit](../IA14.5-theory-audit.md); `XRS-R20d`, `XRS-R31a`, and `XRS-R34` |
+| XRS-R36 | [2026-09-03 post-SG theory-return audit](../IA14.5-theory-audit.md); `XRS-R35` and $\gcd(D,6)=1$ |
+| XRS-R37 | [2026-09-03 post-SG theory-return audit](../IA14.5-theory-audit.md); `XRS-R30.7`, `XRS-R35`--`XRS-R36`, and the conditional imported verified basin |
+| XRS-R38 | [2026-09-03 post-SG theory-return audit](../IA14.5-theory-audit.md); `XRS-R31b`, `XRS-R36a`, and exact row arithmetic |
+| XRS-R39 | [2026-09-03 post-SG theory-return audit](../IA14.5-theory-audit.md); affine concatenation and the established adjacent-rotation overlap |
+| XRS-R40 | [2026-09-03 theory-spike audit](../IA14.5-spike-audit.md); `XRS-R37`, CRT, and exact boundary phase recurrence |
+| XRS-R41 | [2026-09-03 theory-spike audit](../IA14.5-spike-audit.md); `XRS-R27`, `XRS-R31`, `XRS-R38`, and exact geometric sums |
+| XRS-R42 | [2026-09-03 theory-spike audit](../IA14.5-spike-audit.md); explicit legal cube, $2$-adic separation, and `EIS-R35f` |
+| XRS-R43 | [2026-09-03 theory-spike audit](../IA14.5-spike-audit.md); affine block evaluation and the canonical parity-cylinder pair |
 
-No external literature is newly imported by XRS-R1--XRS-R34.
+No external literature is newly imported by XRS-R1--XRS-R43. `XRS-R37d`
+uses the same explicitly conditional verified-basin import already present in
+the canonical IA results.

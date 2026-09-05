@@ -1,0 +1,1274 @@
+# The main theoretical step
+
+The strongest advance I see is to split the coupled-slack game into two exact objects:
+
+$$
+\boxed{\text{target-free mixed-radix endpoint geometry}}
+\qquad+\qquad
+\boxed{\text{a full-}D\text{ arithmetic progression selecting the target}.}
+$$
+
+That separation yields both sides of the program:
+
+1. **An exact method boundary:** the slack game itself is a target-covariant membership decision tree. Its numerical budgets contain no zero-specific information until the full-\(D\) phase is supplied, and a complete successful traversal reconstructs an endpoint.
+
+2. **A sharper closure interface:** zero exclusion becomes avoidance of a recursively generated union of mixed-radix cylinders by one determinant-phase progression. This supports factor-adaptive certificates, critical-edge rigidity, and a genuinely coupled two-root game.
+
+The deductions below appear algebraically complete from `XRS-R33`–`XRS-R34`, but I would still put them through the usual independent audit before promotion.
+
+---
+
+## 1. First reconcile the SG-1 row
+
+There is an important calibration fact not used in the compact report.
+
+For \((n,u,z)=(27,17,10)\), the mechanical increments give
+
+$$
+w_{\mathrm{mech}}
+=
+110110110101101101011011010,
+$$
+
+and direct evaluation gives
+
+$$
+\rho_{\mathrm{mech}}=548{,}440{,}271,
+\qquad
+D=5{,}077{,}565,
+$$
+
+hence
+
+$$
+m_{\mathrm{mech}}
+=
+\frac{\rho_{\mathrm{mech}}}{D}
+=
+108.012456\ldots ,
+\qquad
+\left\lfloor m_{\mathrm{mech}}\right\rfloor=108.
+$$
+
+The packet bounds every zero quotient by \(x\le m_{\mathrm{mech}}\), while the actual-cycle import gives \(x\ge x_{\min}\ge2^{71}\). Therefore
+
+$$
+\boxed{\mathcal Z_{17,10}=\varnothing}
+$$
+
+already follows without exhaustive row computation. The definitions of \(m_{\mathrm{mech}}\) and the mechanical endpoint are in the packet, as is the boundary-jet quotient bound; the verified-basin lower bound is \(x_{\min}\ge2^{71}\).   
+
+Consequently:
+
+* Every one of the \(2938\) “zero” SG incidences was necessarily **false-hard**.
+* The occupied controls had an exact target-bearing word, so their exceptional chains to \(v=0,f=1\) were forced by occupancy, not by a special nonzero-target geometry.
+* The raw `SG-1Z` comparison is factually correct but occupancy-confounded.
+* The false-hard comparison gives the strategically relevant disposition: zero lies inside the matched-control envelope.
+
+I would therefore record the result as
+
+$$
+\boxed{\texttt{SG-1M}}
+$$
+
+for mixed false-hard certificate geometry, together with the two separate annotations
+
+$$
+\boxed{\texttt{SG-1Z}_{\mathrm{raw}}}
+\qquad\text{and}\qquad
+\boxed{\texttt{SG-1G}_{\mathrm{false\text{-}hard}}}.
+$$
+
+That is not merely relabeling. It identifies what SG-1 actually measured: **the adaptive certificate complexity of holes in the endpoint set**, not a zero-specific invariant. This is precisely the kind of calibration/occupancy distinction anticipated in the heuristics register. 
+
+---
+
+# 2. Accumulated slack gives an exact radix-cylinder normal form
+
+Consider any fixed legal refinement path
+
+$$
+C_0\supset C_1\supset\cdots\supset C_k,
+$$
+
+with
+
+$$
+M_i=r_iM_{i-1},
+\qquad
+r_i\in\{2,3\},
+\qquad
+R_i:=\frac{M_i}{M_0}=\prod_{\nu=1}^ir_\nu.
+$$
+
+For each transition define its lower and upper endpoint debits by
+
+$$
+e_i^-:=
+\frac{\rho^-(C_i)-\rho^-(C_{i-1})}{M_{i-1}},
+\qquad
+e_i^+:=
+\frac{\rho^+(C_{i-1})-\rho^+(C_i)}{M_{i-1}}.
+$$
+
+These specialize to \(d_0,0\), \(0,d_1\), or \(e_-,e_+\) in the audited prefix and suffix laws. Put
+
+$$
+A_i:=\sum_{\nu=1}^iR_{\nu-1}e_\nu^-,
+\qquad
+B_i:=\sum_{\nu=1}^iR_{\nu-1}e_\nu^+.
+$$
+
+Let \(T=a+xD\), and write \(L_i,H_i,W_i=L_i+H_i\) for the normalized budgets at \(C_i\).
+
+## Proposition 1: accumulated-debit formula
+
+For every \(i\),
+
+$$
+\boxed{
+\rho^-(C_i)=\rho^-(C_0)+M_0A_i,
+\qquad
+\rho^+(C_i)=\rho^+(C_0)-M_0B_i,
+}
+$$
+
+and
+
+$$
+\boxed{
+R_iL_i=L_0-A_i,
+\qquad
+R_iH_i=H_0-B_i,
+\qquad
+R_iW_i=W_0-A_i-B_i.
+}
+\tag{2.1}
+$$
+
+This is immediate by telescoping the endpoint changes.
+
+More importantly, the complete pullback of the terminal envelope is
+
+$$
+\boxed{
+\operatorname{Cyl}(\pi)
+=
+A_k+R_k\{0,1,\ldots,W_k\}.
+}
+\tag{2.2}
+$$
+
+Thus a normalized root query \(q=L_0\) survives the particular path \(\pi\) exactly when
+
+$$
+\boxed{
+A_k\le q\le W_0-B_k,
+\qquad
+q\equiv A_k\pmod{R_k}.
+}
+\tag{2.3}
+$$
+
+So every refinement path defines an **integer mixed-radix cylinder**, not merely a contracted interval.
+
+This is the right object to preserve from SG-1. The budgets \((L,H)\) are just a convenient coordinate system for membership in these cylinders.
+
+---
+
+# 3. The completion lattice has an exact endpoint-address grammar
+
+For a carrier \(C\) at modulus \(M\), define its normalized endpoint-address set
+
+$$
+\operatorname{Addr}_M(C)
+:=
+\left\{
+\frac{\rho(w)-\rho^-(C)}{M}:w\in C
+\right\}
+\subseteq\{0,\ldots,W_M(C)\}.
+\tag{3.1}
+$$
+
+Because the fixed-composition endpoint numerator is injective, this set has exactly \(|C|\) elements. The packet already distinguishes this exact endpoint reconstruction from a rejection theorem. 
+
+Suppose one legal action partitions \(C\) into children \(C'\), all with child modulus \(rM\). Then every \(w\in C'\) satisfies
+
+$$
+\frac{\rho(w)-\rho^-(C)}M
+=
+e_-(C')+
+r\frac{\rho(w)-\rho^-(C')}{rM}.
+$$
+
+Hence:
+
+## Proposition 2: radix endpoint recursion
+
+$$
+\boxed{
+\operatorname{Addr}_M(C)
+=
+\bigsqcup_{C'}
+\left(
+e_-(C')+
+r\,\operatorname{Addr}_{rM}(C')
+\right).
+}
+\tag{3.2}
+$$
+
+The union is disjoint as a set of endpoint integers.
+
+Equivalently, define the endpoint-address polynomial
+
+$$
+\mathscr P_{C,M}(Y)
+:=
+\sum_{q\in\operatorname{Addr}_M(C)}Y^q.
+$$
+
+Then
+
+$$
+\boxed{
+\mathscr P_{C,M}(Y)
+=
+\sum_{C'}
+Y^{e_-(C')}\,
+\mathscr P_{C',rM}(Y^r).
+}
+\tag{3.3}
+$$
+
+This is a useful new object. It retains:
+
+* the exact omitted-cylinder structure responsible for false-hard deaths;
+* the mixed binary/ternary scaling;
+* the absolute endpoint location through \(\rho^-(C)\);
+* and, after reduction modulo \(Y^D-1\), the full determinant phase.
+
+It is substantially stronger than normalized width while still admitting recursive outer approximations.
+
+---
+
+## 3.1 SG is a target-covariant membership tree
+
+Set
+
+$$
+q(C;a,x)
+:=
+L_M(C;x,a)
+=
+\frac{a+xD-\rho^-(C)}M.
+$$
+
+Under the audited transition rules, every child decision and every updated budget is determined by
+
+$$
+(C,q),
+$$
+
+not by \(a\), \(x\), or \(D\) separately.
+
+Therefore:
+
+## Proposition 3: target factorization of SG values
+
+For any carrier-dependent terminal payoff, there are functions
+
+$$
+\widehat F_{C,M},
+\qquad
+\widehat E_{C,M}
+$$
+
+such that every hard incidence satisfies
+
+$$
+\boxed{
+F(C;a,x)=\widehat F_{C,M}(q(C;a,x)),
+\qquad
+E(C;a,x)=\widehat E_{C,M}(q(C;a,x)).
+}
+\tag{3.4}
+$$
+
+Thus the target does not alter the decision tree. It only determines **which integer addresses \(q\)** are queried.
+
+This resolves debt `IA-14.5/S1` negatively for the unaugmented recurrence:
+
+$$
+\boxed{
+\text{the signed-slack recurrence itself contains no zero-specific input.}
+}
+$$
+
+A zero-specific theorem must therefore prove something arithmetic about the location of the zero-target address progression inside the fixed endpoint-address tree.
+
+---
+
+## 3.2 The exact reconstructive boundary
+
+If \(q\in\operatorname{Addr}_M(C)\), there is a unique endpoint word bearing that address. Whatever action the controller selects, the adversary can follow the child containing that word.
+
+Conversely, if \(q\notin\operatorname{Addr}_M(C)\), repeated complete prefix refinement eventually reaches a stage at which the selected address has no child.
+
+Therefore a full traversal decides
+
+$$
+\boxed{
+q\in\operatorname{Addr}_M(C).
+}
+\tag{3.5}
+$$
+
+This precisely locates `IA-14.5/I0`:
+
+$$
+\boxed{
+\text{the complete SG policy DAG is an exact endpoint-membership oracle.}
+}
+$$
+
+The nonreconstructive content is only the existence of a **finite-depth cylinder miss while substantial freedom remains**. This agrees with the packet’s distinction between zero-reconstructive and rejecting carriers. 
+
+It also explains the SG-1 controls:
+
+* An occupied control belongs to \(\operatorname{Addr}_M(C)\), so it necessarily has a full target-bearing chain.
+* A false-hard zero query lies in the hull \([0,W]\) but outside \(\operatorname{Addr}_M(C)\), so SG measures how early its missing address is certified.
+
+---
+
+# 4. A sharp no-middle theorem for envelope slack
+
+The determinant enters through an extremely simple progression.
+
+Because \(\gcd(M,D)=1\), define the target phase
+
+$$
+\zeta_D(C,M;a)
+:=
+\left[
+M^{-1}(a-\rho^-(C))
+\right]_D
+\in\{0,\ldots,D-1\}.
+\tag{4.1}
+$$
+
+Every envelope-hard normalized query for target \(a\) has the form
+
+$$
+q=\zeta_D+kD,
+\qquad
+0\le q\le W.
+$$
+
+Hence its number of envelope candidates is exactly
+
+$$
+\boxed{
+N_{\mathrm{env}}(\zeta;W)
+=
+\begin{cases}
+0,&W<\zeta,\\[1mm]
+1+\left\lfloor\dfrac{W-\zeta}{D}\right\rfloor,&W\ge\zeta.
+\end{cases}
+}
+\tag{4.2}
+$$
+
+Since \(a\mapsto\zeta_D(C,M;a)\) is a permutation of \(\mathbb Z/D\mathbb Z\), this gives:
+
+## Proposition 4: envelope no-middle theorem
+
+$$
+\boxed{
+W\ge D-1
+\iff
+\text{every target label has an envelope candidate}.
+}
+\tag{4.3}
+$$
+
+Also,
+
+$$
+\boxed{
+W<D
+\Longrightarrow
+\text{every target label has at most one envelope candidate}.
+}
+\tag{4.4}
+$$
+
+In particular, there is no width \(W\) for which
+
+* some target label is absent, while
+* some other target label has multiple envelope candidates.
+
+Indeed, target absence requires \(W\le D-2\), already inside the unique-candidate regime.
+
+This is an exact instance of the heuristic empty-or-reconstructive boundary:
+
+$$
+\boxed{
+\begin{array}{c}
+\text{wide envelope}\\
+W\ge D-1
+\end{array}
+\Longrightarrow
+\text{target-universal},
+\qquad
+\boxed{
+\begin{array}{c}
+\text{target-selective envelope}\\
+W\le D-2
+\end{array}
+\Longrightarrow
+\text{unique address}.
+}
+\tag{4.5}
+$$
+
+The heuristics anticipated precisely this tension between target loss and reconstruction, but here it becomes a theorem for the min/max slack-envelope method class. 
+
+### Consequence
+
+Any exclusion occurring while \(W\ge D-1\) cannot come from width or slack magnitude alone. It must come from the **holes between the mixed-radix cylinders**, equivalently from the support of \(\mathscr P_{C,M}\).
+
+That sharply separates the two possible closure mechanisms:
+
+$$
+\boxed{
+\text{early closure}
+=
+\text{cylinder-support arithmetic},
+}
+$$
+
+whereas
+
+$$
+\boxed{
+\text{late closure}
+=
+\text{unique-address digit mismatch approaching reconstruction}.
+}
+$$
+
+This is a real intractability-limit result, not merely another failed numerical statistic.
+
+---
+
+# 5. Literal slack recurrence cannot scale by exact repetition
+
+The SG-2 specification asks for a repeated local type or recurrence. The exact budgets themselves cannot provide one.
+
+Suppose a nonempty path with total radix \(R>1\) returns the same normalized slack pair:
+
+$$
+(L_k,H_k)=(L_0,H_0).
+$$
+
+By (2.1),
+
+$$
+RL_0=L_0-A_k,
+\qquad
+RH_0=H_0-B_k.
+$$
+
+Therefore
+
+$$
+(R-1)L_0=-A_k,
+\qquad
+(R-1)H_0=-B_k.
+$$
+
+All four quantities are nonnegative, so
+
+$$
+\boxed{
+L_0=H_0=A_k=B_k=0.
+}
+\tag{5.1}
+$$
+
+Thus:
+
+## Proposition 5: exact-state anti-recurrence
+
+$$
+\boxed{
+\text{a positive-width exact slack state cannot recur.}
+}
+\tag{5.2}
+$$
+
+The only exact recurrence is the zero-width, zero-debit, endpoint-singleton state.
+
+This closes the literal version of `IA-14.5/R0`. Equality of full exact slack states cannot produce a proper positive neutral child.
+
+A scalable survivor must therefore use a **projective or asymptotic type**.
+
+For \(W>0\), put
+
+$$
+\theta:=\frac LW,
+\qquad
+\alpha:=\frac{e_-}{W},
+\qquad
+\beta:=\frac{e_+}{W}.
+$$
+
+Then
+
+$$
+W'=\frac{W-e_--e_+}{r},
+$$
+
+but the oriented slack ratio satisfies
+
+$$
+\boxed{
+\theta'
+=
+\frac{\theta-\alpha}{1-\alpha-\beta}.
+}
+\tag{5.3}
+$$
+
+The radix \(r\) cancels.
+
+This identifies the correct SG-2 survivor object:
+
+* not repeated \((L,H)\);
+* not repeated absolute width;
+* but an invariant interval or cone for \(\theta\), together with a finite type for the normalized costs \((\alpha,\beta)\) and the binary/ternary phase digit.
+
+A scalable adversarial survivor theorem would take the form:
+
+$$
+\exists J\subset(0,1)
+\quad
+\forall\text{ controller actions }\alpha_0
+\quad
+\exists\text{ legal child }C'
+$$
+
+such that
+
+$$
+J\cap[\alpha(C'),1-\beta(C')]\ne\varnothing,
+\qquad
+\frac{J-\alpha(C')}{1-\alpha(C')-\beta(C')}
+\cap J\ne\varnothing.
+\tag{5.4}
+$$
+
+A closure policy would prove the dual statement: some controller action has no child whose projective pullback meets the surviving determinant phase.
+
+---
+
+# 6. The zero problem is a modular shrinking-target problem
+
+The determinant phase has its own exact recurrence.
+
+For a child \(C'\) with radix \(r\) and lower debit \(e_-\),
+
+$$
+\boxed{
+\zeta_D(C',rM;a)
+=
+\left[
+r^{-1}\bigl(\zeta_D(C,M;a)-e_-\bigr)
+\right]_D.
+}
+\tag{6.1}
+$$
+
+Along a path \(\pi\),
+
+$$
+\boxed{
+\zeta_{D,k}
+=
+\left[
+R_k^{-1}\bigl(\zeta_{D,0}-A_k\bigr)
+\right]_D.
+}
+\tag{6.2}
+$$
+
+The path can carry a target candidate exactly when
+
+$$
+\boxed{
+\bigl(\zeta_{D,k}+D\mathbb Z\bigr)
+\cap
+\{0,\ldots,W_k\}
+\ne\varnothing.
+}
+\tag{6.3}
+$$
+
+So the full zero-facing system is:
+
+$$
+\boxed{
+\begin{array}{c}
+\text{affine phase dynamics in }\mathbb Z/D\mathbb Z,\\
+\text{tested against a shrinking integer interval},\\
+\text{with legal child-dependent affine digits }e_-.
+\end{array}
+}
+\tag{6.4}
+$$
+
+That is a substantially cleaner formulation than incidence-by-incidence SG. It realizes the “complex state controlled by a simple theorem” objective in the heuristics: the full determinant, target, legal support, and genealogy remain present, but they are organized into a modular shrinking-target system rather than an untyped coordinate stack. 
+
+---
+
+## 6.1 Exact finite-depth cylinder criterion
+
+For any finite legal partition tree \(\mathcal T\), let \(h\) range over its leaves. Each leaf has path data
+
+$$
+(R_h,A_h,B_h,W_h).
+$$
+
+Then the zero-target root progression survives the tree exactly when at least one leaf satisfies
+
+$$
+\left[
+R_h^{-1}(\zeta_{D,0}-A_h)
+\right]_D
++kD
+\in[0,W_h]
+$$
+
+for some \(k\ge0\).
+
+Therefore:
+
+## Proposition 6: determinant-cylinder rejection certificate
+
+If every leaf \(h\) satisfies
+
+$$
+\boxed{
+\left[
+R_h^{-1}(\zeta_{D,0}-A_h)
+\right]_D>W_h,
+\qquad
+W_h<D,
+}
+\tag{6.5}
+$$
+
+then the root carrier contains no zero.
+
+This is proper whenever the leaves retain multiple words or variable coordinates. It does not require singleton reconstruction.
+
+It gives a more exact formulation of debt `S2`:
+
+$$
+\boxed{
+\text{prove that the zero progression misses every policy cylinder
+before terminal freedom becomes small.}
+}
+$$
+
+The object to compress is not the collection of individual SG queries. It is the family of affine cylinders
+
+$$
+A_h+R_h[0,W_h]_{\mathbb Z}.
+$$
+
+---
+
+## 6.2 Factor-adaptive certificates
+
+The same construction works modulo any divisor \(Q\mid D\). Define
+
+$$
+\zeta_Q(C,M;a)
+:=
+[M^{-1}(a-\rho^-(C))]_Q.
+$$
+
+If a full-\(D\) zero exists, its normalized query must satisfy the corresponding congruence modulo every \(Q\mid D\).
+
+Hence:
+
+## Proposition 7: factor-adaptive leaf cover
+
+Let \(\mathcal T\) be a legal partition tree. Suppose that for every leaf \(h\) one can choose a divisor \(Q_h\mid D\), \(Q_h>1\), such that
+
+$$
+\boxed{
+W_h<Q_h,
+\qquad
+\left[
+R_h^{-1}(\zeta_{Q_h,0}-A_h)
+\right]_{Q_h}>W_h.
+}
+\tag{6.6}
+$$
+
+Then the root carrier contains no full-\(D\) zero.
+
+Different leaves may use different prime powers or composite divisors.
+
+This is a promising resurrection of the split-cover program in a stronger coordinate:
+
+* earlier prime-state signatures asked whether a target was detected by several factor projections;
+* here factors certify the absence of the target from an explicit legal mixed-radix cylinder;
+* and the factor may vary branch by branch.
+
+It is still a certificate theorem rather than a uniform policy theorem, but it is target-bearing, nonreconstructive, and compatible with the SG recurrence.
+
+---
+
+# 7. Add the actual-cycle quotient window
+
+The zero phase should not be tested against every algebraically possible \(x\). For a genuine positive cycle,
+
+$$
+2^{71}\le x\le\left\lfloor m_{\mathrm{mech}}(n,u)\right\rfloor.
+$$
+
+At a zero-target carrier,
+
+$$
+x=\frac{\rho^-(C)+Mq}{D}.
+$$
+
+Thus the allowed normalized queries are exactly
+
+$$
+q\in
+\left[
+\left\lceil
+\frac{2^{71}D-\rho^-(C)}M
+\right\rceil,
+\left\lfloor
+\frac{\lfloor m_{\mathrm{mech}}\rfloor D-\rho^-(C)}M
+\right\rfloor
+\right]
+\cap[0,W]
+\cap
+\bigl(\zeta_D+D\mathbb Z\bigr).
+\tag{7.1}
+$$
+
+This supplies the zero-specific arithmetic missing from the current SG state.
+
+Two immediate consequences are:
+
+$$
+\boxed{
+\lfloor m_{\mathrm{mech}}\rfloor<2^{71}
+\Longrightarrow
+\mathcal Z_{u,z}=\varnothing,
+}
+\tag{7.2}
+$$
+
+and, for any interval \(B\le x\le U\),
+
+$$
+\boxed{
+M>(U-B)D
+\Longrightarrow
+\text{at most one normalized query }q
+\text{ lies in the quotient window.}
+}
+\tag{7.3}
+$$
+
+Usually one would state the pinning condition directly in \(x\)-space as \(M>U-B\) after using the quotient CRT state \(x\bmod M\); (7.3) is the equivalent \(q\)-space version.
+
+For future SG work, every node should therefore carry
+
+$$
+\boxed{
+(C,M,W,\zeta_D,\;[q_{\min},q_{\max}])
+}
+\tag{7.4}
+$$
+
+rather than a single preregistered candidate incidence. This simultaneously tracks **all actual-cycle-compatible zero quotients**.
+
+---
+
+# 8. A critical-edge firewall
+
+There is also an exact geometric threshold telling us when envelope phase can become informative.
+
+An internal completion-lattice cover move at coordinate \(t\) changes the endpoint numerator by
+
+$$
+\Delta_t
+=
+2^{p_t-1}3^{u-1-t}.
+$$
+
+This is the unit edge law already proved for completion fibers. 
+
+Since both endpoints lie in the same \(M\)-carrier, \(\Delta_t/M\) is an integer, and
+
+$$
+W_M(C)\ge\frac{\Delta_t}{M}.
+\tag{8.1}
+$$
+
+Therefore:
+
+## Proposition 8: critical free-edge firewall
+
+If a carrier contains an internal cover edge satisfying
+
+$$
+\boxed{
+\Delta_t\ge MD,
+}
+\tag{8.2}
+$$
+
+then
+
+$$
+W_M(C)\ge D,
+$$
+
+so every target label is envelope-hard and at least one target label has two candidates.
+
+Thus a necessary condition for entering the target-selective regime \(W<D\) is
+
+$$
+\boxed{
+2^{p_t-1}3^{u-1-t}<MD
+\quad
+\text{for every remaining internal cover edge.}
+}
+\tag{8.3}
+$$
+
+This can be put into the packet’s critical-depth variables. Write
+
+$$
+\varepsilon=n-u\lambda_3,
+\qquad
+d_2=n-\log_2D,
+\qquad
+m_t=\left\lfloor\frac{tn}{u}\right\rfloor,
+\qquad
+p_t=m_t-L_t.
+$$
+
+Then exactly
+
+$$
+\boxed{
+\log_2\frac{\Delta_t}{MD}
+=
+d_2-\varepsilon-1-b-(c+1)\lambda_3
++
+(m_t-t\lambda_3)-L_t.
+}
+\tag{8.4}
+$$
+
+Consequently, every free edge in a phase-sensitive carrier must obey
+
+$$
+\boxed{
+L_t>
+d_2-\varepsilon-1-b-(c+1)\lambda_3
++
+(m_t-t\lambda_3).
+}
+\tag{8.5}
+$$
+
+This gives a new **boundary-depth/bridge-height uncertainty principle**:
+
+$$
+\boxed{
+\text{to make full-}D\text{ phase visible, one must pay either}
+\quad
+b+c\lambda_3
+\quad\text{or}\quad
+L_t.
+}
+$$
+
+Before that combined depth is reached, any remaining low-height free edge keeps the envelope target-universal.
+
+### Why this matters in both directions
+
+For intractability, it proves that shallow boundary data plus low bridge height cannot make min/max slack target-selective.
+
+For closure, it gives a new rigidity target:
+
+> Prove that fixing every supercritical edge forces either excessive bridge height/rise, excessive boundary reconstruction, or a support pattern incompatible with the cycle-facing floors.
+
+The packet already gives strong coarea, support, and minimum-generator floors for hypothetical zeros, but they have not yet been combined with this edge-critical diagonal. 
+
+I would treat this combination as the most promising analytic subproblem arising from SG-1:
+
+$$
+\boxed{
+\text{critical-edge freezing}
++
+\text{coarea/support floors}
+\Longrightarrow
+\text{contradiction or reconstruction}.
+}
+$$
+
+---
+
+# 9. Minimal correlated genealogy: a two-root slack theorem
+
+The determinant-phase game remains one-rooted. The least amount of additional genealogy that is not merely another view of the same scalar is a synchronized pair of cyclic roots.
+
+Let
+
+$$
+W=PV,
+\qquad
+|P|=j,
+\qquad
+|P|_1=k.
+$$
+
+The concatenation formulas give
+
+$$
+\rho(PV)=3^{u-k}\rho(P)+2^j\rho(V),
+$$
+
+$$
+\rho(VP)=3^k\rho(V)+2^{n-j}\rho(P).
+$$
+
+Eliminating \(\rho(V)\) yields:
+
+## Proposition 9: two-root determinant identity
+
+$$
+\boxed{
+2^j\rho(VP)-3^k\rho(PV)=D\,\rho(P).
+}
+\tag{9.1}
+$$
+
+For a zero word, write
+
+$$
+x_0=\frac{\rho(PV)}D,
+\qquad
+x_j=\frac{\rho(VP)}D.
+$$
+
+Then
+
+$$
+\boxed{
+2^jx_j-3^kx_0=\rho(P).
+}
+\tag{9.2}
+$$
+
+For \(j=1\), with first bit \(\epsilon\),
+
+$$
+2\rho(\operatorname{rot}W)-3^\epsilon\rho(W)=D\epsilon,
+$$
+
+which immediately recovers adjacent-rotation zero detection: if the two residues are equal, that common residue must be zero.
+
+But (9.2) is more useful for partial carriers. Suppose root \(0\) and root \(j\) have quotient intervals
+
+$$
+x_0\in[\underline x_0,\overline x_0],
+\qquad
+x_j\in[\underline x_j,\overline x_j].
+$$
+
+A necessary condition for a zero is
+
+$$
+\boxed{
+\rho(P)\in
+\left[
+2^j\underline x_j-3^k\overline x_0,\,
+2^j\overline x_j-3^k\underline x_0
+\right].
+}
+\tag{9.3}
+$$
+
+The exact low-slack form is
+
+$$
+\boxed{
+2^jM_jL_j-3^kM_0L_0
+=
+D\rho(P)-2^j\rho_j^-+3^k\rho_0^-.
+}
+\tag{9.4}
+$$
+
+There is an analogous high-slack equation:
+
+$$
+\boxed{
+2^jM_jH_j-3^kM_0H_0
+=
+2^j\rho_j^+-3^k\rho_0^+-D\rho(P).
+}
+\tag{9.5}
+$$
+
+These give a new coupled-hard predicate:
+
+$$
+\operatorname{CrossHard}_{0,j}
+$$
+
+holds only when the two marginal hard sets contain a pair satisfying the linear Diophantine equation (9.4), the corresponding high equation, and their residue conditions.
+
+This is strictly stronger than checking the two roots independently, but it retains only two orbit states rather than the full reconstructive cyclic state. It is therefore the natural first attack on the packet’s critical cyclic matching interface rather than jumping directly to all \(n\) roots. The current open matching formulation retains the entire correlated orbit state; the two-root equation isolates the first proper nontrivial marginal of that system. 
+
+The strongest version would select \(j\) to be a minimum-state root:
+
+* canonical root \(0\) retains the legal bridge lattice;
+* root \(j\) gains \(x_j=x_{\min}\ge2^{71}\) and the first-hit constraints;
+* equation (9.2) transfers those arithmetic restrictions back to the canonical boundary carrier.
+
+That is a concrete way to join IA and AOP without merely stacking equivalent endpoint presentations.
+
+---
+
+# 10. What this does to the active debts
+
+## `IA-14.5/S1` — zero-specific input
+
+Resolved negatively for the present recurrence:
+
+$$
+\boxed{
+F,E\text{ factor through the normalized query }q;
+\text{ zero specificity enters only through }
+q\equiv\zeta_D\pmod D
+}
+$$
+
+and through the actual-cycle quotient window.
+
+The required augmentation is therefore explicit:
+
+$$
+(C,M,L,H)
+\quad\rightsquigarrow\quad
+(C,M,W,\zeta_D,[q_{\min},q_{\max}]).
+$$
+
+## `IA-14.5/S2` — forced proper loss
+
+Not discharged, but now precisely reformulated:
+
+$$
+\boxed{
+\text{construct a finite policy tree whose every leaf cylinder
+misses the zero progression while freedom remains nontrivial.}
+}
+$$
+
+The factor-adaptive certificate (6.6) is a valid sufficient theorem.
+
+## `IA-14.5/S3` — adversarial survivor
+
+The finite survivor is not yet scalable. Exact budget repetition is impossible except at a singleton. A scalable survivor must instead produce:
+
+$$
+\boxed{
+\text{an invariant projective interval for }\theta=L/W,
+\text{ coupled to a finite modular lift type.}
+}
+$$
+
+## `IA-14.5/S4` — scale transfer
+
+The correct candidate scale state is
+
+$$
+\boxed{
+\left(
+\theta,\,
+\alpha=\frac{e_-}{W},\,
+\beta=\frac{e_+}{W},\,
+r,\,
+\frac{\zeta_D}{D},\,
+\frac WD
+\right),
+}
+$$
+
+or a rigorously finite coarsening of it.
+
+A repeated exact \((L,H)\)-type should no longer be requested.
+
+## `IA-14.5/I0` — reconstructive boundary
+
+Located exactly:
+
+$$
+\boxed{
+\text{the full SG tree computes membership in }
+\operatorname{Addr}_M(C);
+\text{ full survival identifies an endpoint word.}
+}
+$$
+
+The only proper SG theorem is finite-depth progression avoidance.
+
+## `IA-14.5/R0` — neutral recurrence connector
+
+The literal exact-state version is closed negatively by Proposition 5.
+
+A projective typed-state connector remains open, but it must also preserve determinant phase; otherwise it returns to the target-covariant firewall.
+
+---
+
+# 11. Recommended IA 14.6 structure
+
+I would not open a larger-row SG computation. The next epoch can be entirely theory-first and explicitly parallel.
+
+## Lane A: method limits
+
+Promote or audit the following stack:
+
+1. **Radix-cylinder normal form** — equations (2.1)–(2.3).
+2. **Endpoint-address recursion** — equations (3.2)–(3.3).
+3. **Target factorization of SG values** — equation (3.4).
+4. **Envelope no-middle theorem** — equations (4.3)–(4.5).
+5. **Exact-state anti-recurrence** — equation (5.2).
+6. **Critical free-edge firewall** — equations (8.3)–(8.5).
+
+Together these support a fairly strong delimited statement:
+
+$$
+\boxed{
+\begin{minipage}{0.86\linewidth}
+Within the coupled min/max slack-envelope method, target selectivity cannot
+arise from envelope size while multiple target candidates remain. Before the
+unique-address regime, any zero-facing information must come from the omitted
+mixed-radix cylinder structure. Complete use of that structure is exact
+endpoint membership, and exact positive-width slack states admit no recurrence.
+\end{minipage}
+}
+$$
+
+That is not a proof-complexity lower bound, but it is a genuine method-class boundary of the kind required by the heuristics. The program’s adversarial-survivor rule explicitly recommends preserving such formal boundaries rather than burying them under larger averages. 
+
+## Lane B: row closure
+
+Pursue three interfaces in this order:
+
+### 1. Determinant-cylinder policy
+
+Prove a row-uniform or support-class-uniform form of
+
+$$
+\forall h,\qquad
+(\zeta_{D,h}+D\mathbb Z)\cap[0,W_h]=\varnothing
+$$
+
+before \(v\le2\), preferably by the factor-adaptive criterion.
+
+This is the closest continuation of SG-1 that is not occupancy-confounded.
+
+### 2. Critical-edge freezing versus bridge geometry
+
+Use (8.5) to convert phase sensitivity into a height floor on every remaining free edge. Then combine that with:
+
+* the bridge coarea/rise bound;
+* the support and minimum-generator floors;
+* fixed-support extrema;
+* and the large-row transport-cover requirements.
+
+The sought theorem is a dichotomy:
+
+$$
+\boxed{
+\begin{array}{ll}
+\text{a supercritical free edge remains}
+&\Longrightarrow \text{phase still hidden in a wide carrier},\\[1mm]
+\text{all supercritical edges are frozen}
+&\Longrightarrow \text{height/support rigidity contradicts legality}\\
+&\hspace{19mm}\text{or leaves a reconstructive carrier.}
+\end{array}
+}
+$$
+
+### 3. Two-root cross-hardness
+
+Add one rotated root and impose (9.4)–(9.5). The first target should be a theorem of the form
+
+$$
+\operatorname{Hard}_0
+\land
+\operatorname{Hard}_j
+\land
+\operatorname{CrossHard}_{0,j}
+\Longrightarrow
+\text{strictly smaller coupled quotient window},
+$$
+
+followed by a controller choice of \(j\) that empties that window before either marginal carrier becomes singleton.
+
+This is the least enlargement of state that genuinely restores correlated state genealogy, one of the elements the current hard-corner analysis says cannot safely be discarded. The packet’s present saturated boundary rejection problem remains open precisely because marginal envelope-hardness does not imply endpoint attainment. 
+
+---
+
+# Bottom line
+
+The SG-1 result does not support a zero-specific slack statistic. It supports something stronger and cleaner:
+
+$$
+\boxed{
+\text{SG is an adaptive hole-certificate system for an exact
+mixed-radix endpoint-address set.}
+}
+$$
+
+From that, we obtain an exact intractability boundary:
+
+$$
+\boxed{
+\text{width is target-universal before unique addressing;
+full support traversal is reconstructive;
+exact slack recurrence cannot repeat.}
+}
+$$
+
+And we obtain three proper closure avenues:
+
+$$
+\boxed{
+\begin{aligned}
+&\text{determinant progression versus finite-depth radix cylinders},\\
+&\text{critical-edge freezing versus bridge height/support geometry},\\
+&\text{two-root Diophantine coupling of marginal slack carriers}.
+\end{aligned}
+}
+$$
+
+Of these, the **determinant-cylinder/factor-adaptive policy** is the most immediate next theorem target; the **critical-edge firewall** is the strongest new analytic bridge; and the **two-root cross-hard game** is the most credible route beyond the present one-root intractability boundary.
