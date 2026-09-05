@@ -21,11 +21,10 @@ $A\subseteq\mathcal L_{u,z}$, use the bridge-image shorthand
 E_D(A):=\{E_D(I(L)):L\in A\}.
 ```
 
-Write
-`SPRP16` for the strong probable-prime test at bases
+Write `SPRP16` for the conjunction of the strong probable-prime tests at all
+bases in
 
 ```math
-\mathfrak B_{16}:=
 \{2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53\}.
 ```
 
@@ -51,7 +50,7 @@ the occupied low-, middle-, and high-numerator controls have endpoint residues
 Put
 
 ```math
-\mathcal T_{\mathrm{XRS1}}
+\operatorname{TargetPanel}_{\mathrm{XRS1}}
 :=\{0,a_{\mathrm{low}},a_{\mathrm{middle}},a_{\mathrm{high}}\}.
 ```
 
@@ -59,7 +58,7 @@ At the boundary cut $(b,c)=(2,1)$, use retained-variable threshold $3$ and
 the proper unitary splits
 
 ```math
-\mathcal Q
+\operatorname{UnitDiv}(D)
 :=\{Q\in\mathbb Z:1<Q<D,\ Q\mid D,\ \gcd(Q,D/Q)=1\}
 =\{5,71,355,14{,}303,71{,}515,1{,}015{,}513\}.
 \tag{XRS-E1.2}
@@ -93,10 +92,10 @@ Set $M(C):=2^{b(C)}3^{c(C)}$ and
 ```math
 W(C):=\frac{\rho^+(C)-\rho^-(C)}{M(C)},\qquad
 \phi_K(C;a):=[M(C)^{-1}(a-\rho^-(C))]_K
-\qquad(K\in\{D\}\cup\mathcal Q).
+\qquad(K\in\{D\}\cup\operatorname{UnitDiv}(D)).
 ```
 
-For $a\in\mathcal T_{\mathrm{XRS1}}$, the false-hard roots are
+For $a\in\operatorname{TargetPanel}_{\mathrm{XRS1}}$, the false-hard roots are
 
 ```math
 \mathcal R_a:=
@@ -104,7 +103,8 @@ For $a\in\mathcal T_{\mathrm{XRS1}}$, the false-hard roots are
 N_{\mathrm{env}}(\phi_D(C;a);W(C))>0,\ a\notin E_D(C)\}.
 ```
 
-For $C\in\mathscr T_{2,1}$, $a\in\mathcal T_{\mathrm{XRS1}}$, and
+For $C\in\mathscr T_{2,1}$,
+$a\in\operatorname{TargetPanel}_{\mathrm{XRS1}}$, and
 $\mu\in\{D,\mathrm{marg}\}$, the terminal predicates are
 
 ```math
@@ -112,12 +112,13 @@ $\mu\in\{D,\mathrm{marg}\}$, the terminal predicates are
 \operatorname{Miss}_D(C;a)
 &:\iff W(C)<D\ \land\ \phi_D(C;a)>W(C),\\
 \operatorname{Miss}_{\mathrm{marg}}(C;a)
-&:\iff\exists Q\in\mathcal Q:\
+&:\iff\exists Q\in\operatorname{UnitDiv}(D):\
 W(C)<Q\ \land\ \phi_Q(C;a)>W(C).
 \end{aligned}
 ```
 
-For $C\in\mathscr T_{2,1}$, $a\in\mathcal T_{\mathrm{XRS1}}$, and
+For $C\in\mathscr T_{2,1}$,
+$a\in\operatorname{TargetPanel}_{\mathrm{XRS1}}$, and
 $\mu\in\{D,\mathrm{marg}\}$, define lexicographically
 
 ```math
@@ -150,13 +151,14 @@ a_{\mathrm{high}}&2746&2098&2091&7
 \tag{XRS-E1.3}
 ```
 
-Across $a\in\mathcal T_{\mathrm{XRS1}}$, all $36$ roots satisfying
+Across $a\in\operatorname{TargetPanel}_{\mathrm{XRS1}}$, all $36$ roots satisfying
 $\nu_D(C;a)\ge3>\nu_{\mathrm{marg}}(C;a)$ contain an optimal full-$D$ leaf
-with no proper marginal miss. For $a\in\mathcal T_{\mathrm{XRS1}}$, with
-$\operatorname{med}$ denoting the lower median, define the root-value vector
+with no proper marginal miss. For
+$a\in\operatorname{TargetPanel}_{\mathrm{XRS1}}$, with
+$\operatorname{med}$ denoting the lower median, define
 
 ```math
-\mathbf v(a):=
+\operatorname{GameSummary}_{\mathrm{XRS1}}(a):=
 \left(
 \min_{C\in\mathcal R_a}\nu_D(C;a),
 \operatorname{med}_{C\in\mathcal R_a}\nu_D(C;a),
@@ -171,12 +173,14 @@ $\operatorname{med}$ denoting the lower median, define the root-value vector
 The computed vectors satisfy
 
 ```math
-\mathbf v(0)=(1,4,12,1,4,10,5)=\mathbf v(a_{\mathrm{low}})
+\operatorname{GameSummary}_{\mathrm{XRS1}}(0)
+=(1,4,12,1,4,10,5)
+=\operatorname{GameSummary}_{\mathrm{XRS1}}(a_{\mathrm{low}})
 \tag{XRS-E1.4}
 ```
 
-Thus the zero vector is attained by an occupied control; $633$ zero roots
-remain below threshold even for the full-$D$ oracle.
+Thus the zero-target summary is attained by an occupied control; $633$ zero
+roots remain below threshold even for the full-$D$ oracle.
 
 **Critical note.** Exact determinant carry changes this finite properness
 class but is not zero-selective on the audited row.
@@ -192,7 +196,9 @@ class but is not zero-selective on the audited row.
 D=15491551101739718820967497643203613,
 ```
 
-let $L_*=(L_i)_{i=0}^{73}$ be the legal seed given by
+let $L_*=(L_i)_{i\in\mathbb Z/73\mathbb Z}$ be the legal seed. Display it as
+the endpoint-marked path $(L_0,\ldots,L_{73})$ with $L_{73}=L_0=0$ and
+nonzero coordinates
 
 ```math
 \{(i,L_i):L_i\ne0\}
@@ -267,22 +273,26 @@ the inherited family $\mathcal H_{\mathrm{root}}(u,z)$ is nonempty on
 \tag{TFT-E1.1}
 ```
 
-Let $\mathscr S_{16}$ be the rows in this census with $100\le n\le1000$
-whose $D$ passes `SPRP16`, ordered lexicographically by $(n,u)$, and put
-$\chi(u,z):=\mathbf1_{\{0\in\mathcal H_{\mathrm{root}}(u,z)\}}$, with
-$\chi_j$ its value on the $j$th ordered row. Then
+Let $\mathscr S_{16}=\{(n_\ell,u_\ell,z_\ell):
+1\le\ell\le|\mathscr S_{16}|\}$ be the rows in this census with
+$100\le n\le1000$ whose $D$ passes `SPRP16`, ordered lexicographically by
+$(n,u)$. Define
+$\operatorname{RootZeroFlag}(u,z)
+:=\mathbf1_{\{0\in\mathcal H_{\mathrm{root}}(u,z)\}}$. Then
 
 ```math
 |\mathscr S_{16}|=392,\qquad
-\sum_{(n,u,z)\in\mathscr S_{16}}\chi(u,z)=275,\qquad
-\sum_{(n,u,z)\in\mathscr S_{16}}(1-\chi(u,z))=117,\qquad
-|\{2\le j\le392:\chi_j\ne\chi_{j-1}\}|=164.
+\sum_{(n,u,z)\in\mathscr S_{16}}\operatorname{RootZeroFlag}(u,z)=275,\qquad
+\sum_{(n,u,z)\in\mathscr S_{16}}(1-\operatorname{RootZeroFlag}(u,z))=117,\\
+|\{2\le\ell\le392:
+\operatorname{RootZeroFlag}(u_\ell,z_\ell)
+\ne\operatorname{RootZeroFlag}(u_{\ell-1},z_{\ell-1})\}|=164.
 \tag{TFT-E1.2}
 ```
 
-Both values of $\chi$ occur in every bin
+Both values of $\operatorname{RootZeroFlag}$ occur in every bin
 $100k\le n<100(k+1)$, $1\le k\le9$. The first rows in $\mathscr S_{16}$
-with $\chi=1$ and $\chi=0$ are
+with flag $1$ and flag $0$ are
 
 ```math
 (101,53,48),\qquad(103,63,40).
@@ -403,7 +413,7 @@ For $a\in\{0,D-228\}$ and $h\in\mathbb Z_{\ge0}$, define the fixed-pivot
 survivor set using the inherited boundary-antichain maxima $M_h^\pm$:
 
 ```math
-\Pi_h(a):=
+\operatorname{PivotSurvivors}_h(a):=
 \{J\in J(P):M_h^+(J)\le t_D(a),\
 M_h^-(J)\le W_{u,z}-t_D(a)\}.
 ```
@@ -422,9 +432,9 @@ D-228&22610&17836&7603&3364&1249&310&36
 Thus
 
 ```math
-|\Pi_7(D-228)|=0,\qquad
-|\Pi_7(0)|\le3,\qquad
-|\Pi_8(0)|=0.
+|\operatorname{PivotSurvivors}_7(D-228)|=0,\qquad
+|\operatorname{PivotSurvivors}_7(0)|\le3,\qquad
+|\operatorname{PivotSurvivors}_8(0)|=0.
 ```
 
 **Critical note.** The declared certificate class treats zero and a nonzero
