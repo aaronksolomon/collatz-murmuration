@@ -14,7 +14,7 @@ It is cumulative from Packet 14, so a future theory handoff needs Packet 14
 and Delta 02, not the earlier Delta 14.5.
 
 Body SHA-256:
-`67d72929fca8e5d610150c3888d60c111c325b4be08714122cb2e745aff3a419`.
+`de3d1d01c26d08a0fb5f61d66c9b75270da137436ba1b281a58e374ab7536be6`.
 
 | Source | SHA-256 | Intake |
 |---|---|---|
@@ -50,8 +50,8 @@ probe outcome, row census, or work-ledger interpretation enters the delta.
 
 ## Validation
 
-- 53 distinct display tags; no duplicates.
-- 132 balanced math-fence lines.
+- 61 distinct display tags; no duplicates.
+- 170 balanced math-fence lines.
 - Formula-repair check passed on the theory body.
 - Markdown whitespace and repository-link checks passed at the recorded
   reconciliation.

@@ -118,7 +118,7 @@ Finally,
 \iff
 \forall I\in J(Q),\
 f(I)=0\Longrightarrow
-\exists J\subsetneq I:\ f(J)=0.}
+\exists J\in J(Q):\ J\subsetneq I,\ f(J)=0.}
 \tag{SP14D2.9}
 ```
 
@@ -126,9 +126,10 @@ There exists a positive coprime canonical row satisfying
 
 ```math
 \boxed{
-\exists A\ne B:\ E_D(A)=E_D(B),
+\exists A\ne B\in J(P):\ E_D(A)=E_D(B),
 \qquad
-\forall J\subsetneq I:\ E_D(J)\ne E_D(I).}
+\forall I,J\in J(P):\
+J\subsetneq I\Longrightarrow E_D(J)\ne E_D(I).}
 \tag{SP14D2.10}
 ```
 
@@ -137,7 +138,8 @@ Thus endpoint multiplicity does not imply a comparable collision.
 ## 3. Boundary, Phase, And Complexity
 
 For a rooted word $w$ of weight $u$, let $p_t(w)$ be the position of its
-$(t+1)$st one, $0\le t<u$. For every nonempty boundary carrier $C$, define
+$(t+1)$st one, $0\le t<u$. For every nonempty boundary carrier $C$ at
+modulus $M=2^b3^c$, define
 
 ```math
 \begin{aligned}
@@ -148,9 +150,19 @@ p_t^+(C)&:=\max_{L\in C}p_t(w(L)),\\
 \operatorname{Var}(C)
 &:=|\{t:p_t^-(C)<p_t^+(C)\}|,&
 \operatorname{RankDiam}(C)
-&:=\sum_{t=0}^{u-1}(p_t^+(C)-p_t^-(C)).
+&:=\sum_{t=0}^{u-1}(p_t^+(C)-p_t^-(C)),\\
+\operatorname{Width}_M(C)
+&:=\frac{\rho^+(C)-\rho^-(C)}M.
 \end{aligned}
 \tag{SP14D2.10a}
+```
+
+For $K\mid D$, $K>1$, and $a\in\mathbb Z/K\mathbb Z$, define
+
+```math
+\operatorname{TgtPhase}_K(C,M;a)
+:=[M^{-1}(a-\rho^-(C))]_K.
+\tag{SP14D2.10b}
 ```
 
 ### 3.1 Target-covariant boundary states (XRS-R33)
@@ -166,6 +178,18 @@ $V_c$ of length $N$ containing the final $c$ one-bits, define
 &:=[-2^{-n}a+2^{-N}\rho(V_c)]_{3^c}.
 \end{aligned}
 \tag{SP14D2.11}
+```
+
+Define the one-level lifts
+
+```math
+\begin{aligned}
+\operatorname{PrefLift}_{b+1}(P_b;a)
+&:=[3^{-u}a-3^{-r}\rho(P_b)]_{2^{b+1}},\\
+\operatorname{SufLift}_{c+1}(V_c;a)
+&:=[-2^{-n}a+2^{-N}\rho(V_c)]_{3^{c+1}}.
+\end{aligned}
+\tag{SP14D2.11a}
 ```
 
 If $\rho(W)=a+xD$ has boundary data $(P_b,V_c)$, then
@@ -205,8 +229,8 @@ so the zero ternary lift digit is absent.
 
 ### 3.2 Slack and path envelopes (XRS-R34--R36)
 
-Let $C$ be a compatible nonempty carrier at $M=2^b3^c$,
-$T=a+xD$, and
+Let $C$ be a compatible nonempty carrier at $M=2^b3^c$, with
+$a\in\mathbb Z/D\mathbb Z$, $x\in\mathbb Z_{\ge0}$, and $T:=a+xD$. Put
 
 ```math
 L:=\frac{T-\rho^-(C)}M,\qquad
@@ -219,7 +243,15 @@ For a compatible child $C'$ at $rM$, $r\in\{2,3\}$, put
 
 ```math
 e_-:=\frac{\rho^-(C')-\rho^-(C)}M,\qquad
-e_+:=\frac{\rho^+(C)-\rho^+(C')}M.
+e_+:=\frac{\rho^+(C)-\rho^+(C')}M
+```
+
+and
+
+```math
+L':=\frac{T-\rho^-(C')}{rM},\qquad
+H':=\frac{\rho^+(C')-T}{rM},\qquad
+W':=L'+H'.
 ```
 
 Then $e_\pm\ge0$ and
@@ -230,7 +262,20 @@ Then $e_\pm\ge0$ and
 ```
 
 Along $C_0\supset\cdots\supset C_k$, with
-$M_i=r_iM_{i-1}$ and $\operatorname{Rad}_i=M_i/M_0$, define
+$M_i=r_iM_{i-1}$, $r_i\in\{2,3\}$, define
+
+```math
+\begin{aligned}
+\operatorname{Rad}_i&:=\frac{M_i}{M_0},&
+e_i^-&:=\frac{\rho^-(C_i)-\rho^-(C_{i-1})}{M_{i-1}},&
+e_i^+&:=\frac{\rho^+(C_{i-1})-\rho^+(C_i)}{M_{i-1}},\\
+L_i&:=\frac{T-\rho^-(C_i)}{M_i},&
+H_i&:=\frac{\rho^+(C_i)-T}{M_i},&
+W_i&:=L_i+H_i.
+\end{aligned}
+```
+
+Define
 
 ```math
 \operatorname{LowDeb}_i
@@ -262,10 +307,12 @@ The exact address set
 
 ```math
 \operatorname{Addr}_M(C)
-:=\left\{\frac{\rho(w)-\rho^-(C)}M:w\in C\right\}
+:=\left\{\frac{\rho(w(L))-\rho^-(C)}M:L\in C\right\}.
 ```
 
-obeys
+If one legal action partitions $C$ into nonempty children $C'$ at common
+modulus $rM$, set
+$e_-(C'):=(\rho^-(C')-\rho^-(C))/M$. Then
 
 ```math
 \boxed{
@@ -298,20 +345,28 @@ L_0=H_0=\operatorname{LowDeb}_k=\operatorname{HighDeb}_k=0.}
 \tag{SP14D2.21}
 ```
 
-For $W,W'>0$,
+If $W,W'>0$, put
+
+```math
+\theta:=\frac LW,\quad \theta':=\frac{L'}{W'},\quad
+\alpha:=\frac{e_-}W,\quad
+\beta:=\frac{e_+}W.
+```
+
+Then
 
 ```math
 \boxed{
-\theta'=\frac{\theta-\alpha}{1-\alpha-\beta},\qquad
-\theta:=\frac LW,\quad
-\alpha:=\frac{e_-}W,\quad
-\beta:=\frac{e_+}W.}
+\theta'=\frac{\theta-\alpha}{1-\alpha-\beta}.}
 \tag{SP14D2.22}
 ```
 
 ### 3.3 Full phase, cycle window, and internal edges (XRS-R37--R38)
 
-For $Q\mid D$, $Q>1$,
+For a carrier $C$ at modulus $M$, put
+$W:=\operatorname{Width}_M(C)$. For a compatible child $C'$ at modulus
+$rM$, $r\in\{2,3\}$, set
+$e_-:=(\rho^-(C')-\rho^-(C))/M$. For $Q\mid D$, $Q>1$,
 
 ```math
 \boxed{
@@ -322,7 +377,9 @@ For $Q\mid D$, $Q>1$,
 \tag{SP14D2.23}
 ```
 
-For every leaf $h$ of a finite legal partition tree,
+For target $a\in\mathbb Z/D\mathbb Z$ and every leaf carrier $C_h$ at
+modulus $M_h$ of a finite legal partition tree with root $C_0$, put
+$W_h:=\operatorname{Width}_{M_h}(C_h)$. Then
 
 ```math
 \boxed{
@@ -331,7 +388,7 @@ For every leaf $h$ of a finite legal partition tree,
 \operatorname{TgtPhase}_D(C_h,M_h;a)>W_h
 \right]
 \Longrightarrow
-a\notin E_D(C_0).}
+a\notin\{E_D(I(L)):L\in C_0\}.}
 \tag{SP14D2.24}
 ```
 
@@ -377,27 +434,47 @@ $\Delta_t=2^{p_t-1}3^{u-1-t}$ and
 
 ### 3.4 Two roots, determinant lifts, and exact method bounds
 
-For $W=PV$, $|P|=j$, and $|P|_1=k$,
+For a rooted binary word $w=P_{\mathrm{blk}}V_{\mathrm{blk}}$ with
+$|w|=n$, $|w|_1=u$, $|P_{\mathrm{blk}}|=j$, and
+$|P_{\mathrm{blk}}|_1=k$,
 
 ```math
-\boxed{2^j\rho(VP)-3^k\rho(PV)=D\rho(P).}
+\boxed{
+2^j\rho(V_{\mathrm{blk}}P_{\mathrm{blk}})
+-3^k\rho(P_{\mathrm{blk}}V_{\mathrm{blk}})
+=D\rho(P_{\mathrm{blk}}).}
 \tag{SP14D2.28}
 ```
 
-If $x_0=\rho(PV)/D$ and $x_j=\rho(VP)/D$, then
+If $D$ divides both displayed full-word numerators, put
 
 ```math
-\boxed{2^jx_j-3^kx_0=\rho(P).}
+x_0:=\frac{\rho(P_{\mathrm{blk}}V_{\mathrm{blk}})}D,\qquad
+x_j:=\frac{\rho(V_{\mathrm{blk}}P_{\mathrm{blk}})}D.
+```
+
+Then
+
+```math
+\boxed{2^jx_j-3^kx_0=\rho(P_{\mathrm{blk}}).}
 \tag{SP14D2.29}
 ```
 
-For coprime $Q,R>1$ with $QR\mid D$, define
+For a boundary carrier $C$ at modulus $M$, target
+$a\in\mathbb Z/D\mathbb Z$, and coprime $Q,R>1$ with $QR\mid D$, put
+$W:=\operatorname{Width}_M(C)$ and
+$\phi_S:=\operatorname{TgtPhase}_S(C,M;a)$ for
+$S\in\{Q,R,QR\}$ and define
 
 ```math
 \operatorname{PhaseLift}_{Q,R}
 :=[Q^{-1}(\phi_R-\phi_Q)]_R,\qquad
 \operatorname{LiftCap}_Q(W,\phi_Q)
-:=\left\lfloor\frac{W-\phi_Q}{Q}\right\rfloor.
+:=
+\begin{cases}
+\left\lfloor\dfrac{W-\phi_Q}{Q}\right\rfloor,&\phi_Q\le W,\\
+-1,&\phi_Q>W.
+\end{cases}
 ```
 
 When $\phi_Q\le W<QR$,
@@ -421,40 +498,154 @@ and
 
 Exact marginal phase plus exact lift is therefore the exact joint phase.
 
-Every nonempty boundary carrier satisfies
+Every nonempty boundary carrier $C$ at modulus $M$ satisfies
 
 ```math
 \boxed{
 \operatorname{Var}(C)
 \le\operatorname{RankDiam}(C)
-\le W.}
+\le\operatorname{Width}_M(C).}
 \tag{SP14D2.32}
 ```
 
-There is an explicit infinite legal family $C_m$ with
+For every $m\in\mathbb Z_{\ge7}$, specialize to
+
+```math
+(n,u,z)=(4m,2m+1,2m-1),\qquad
+D=16^m-3\cdot9^m.
+```
+
+and put
+
+```math
+S_m:=\{2,\ldots,m\},\qquad
+C_m:=\mathcal F_{\mathrm{supp}}(S_m).
+\tag{SP14D2.32a}
+```
+
+For a realized internal edge $e=\{L,L'\}$ of $C_m$, set
+$\Delta_e:=|\rho(w(L'))-\rho(w(L))|$. Then
 
 ```math
 \boxed{
 \operatorname{Width}_6(C_m)<D,\qquad
 \operatorname{Var}(C_m)=m-2\to\infty,\qquad
-\Delta_e<6D\ \text{for every internal edge}.}
+\Delta_e<6D\ \text{for every realized internal edge}.}
 \tag{SP14D2.33}
 ```
 
-Its quotient is $x=1$.
+The zero-target quotient on this family is $x=1$.
 
-There is also an explicit legal cube of size $2^{u-4}$ with trivial endpoint-
-occupancy translation period. Any homomorphic phase quotient deciding all
-translated occupancy queries satisfies
+For $u\in\mathbb Z_{\ge7}$, specialize instead to
 
 ```math
-\boxed{|H|\ge D.}
+(n,u,z)=(2u-1,u,u-1),\qquad D_u:=2^{2u-1}-3^u.
+```
+
+and define
+
+```math
+\begin{aligned}
+\mathcal C_u^{\mathrm{cube}}
+&:=\{L:L_2=1,\ L_t=1+\epsilon_t\ (3\le t\le u-2),\
+\epsilon_t\in\{0,1\},\ L_t=0\ \text{otherwise}\},\\
+f_u&:\mathcal C_u^{\mathrm{cube}}\longrightarrow\mathbb Z/D_u\mathbb Z,
+&f_u(L)&:=\operatorname{EndRes}_{D_u}(L),\\
+(f_u+c)(L)&:=f_u(L)+c,&
+\operatorname{Occ}_{f_u}(a)&:=\mathbf1_{\{a\in f_u(\mathcal C_u^{\mathrm{cube}})\}}.
+\end{aligned}
+\tag{SP14D2.33a}
+```
+
+Then
+
+```math
+\boxed{
+|f_u(\mathcal C_u^{\mathrm{cube}})|=2^{u-4},\qquad
+\operatorname{Per}(\operatorname{Occ}_{f_u})=\{0\}.}
+\tag{SP14D2.33b}
+```
+
+For every finite abelian group $H$, homomorphism
+$\pi:\mathbb Z/D_u\mathbb Z\to H$, and decoder
+$G:H\to\{0,1\}$,
+
+```math
+\boxed{
+\left[
+\operatorname{Occ}_{f_u+c}(0)=G(\pi(c))
+\quad(c\in\mathbb Z/D_u\mathbb Z)
+\right]
+\Longrightarrow
+\ker\pi=\{0\},\qquad |H|\ge D_u.}
 \tag{SP14D2.34}
 ```
 
-Finally, the two-root affine block map is injective and has arbitrarily large
-aligned arithmetic progressions on which neither marginal projection
-contracts.
+For a binary block $P_{\mathrm{blk}}$ of length $j>1$ and weight $k$, define
+
+```math
+\begin{aligned}
+T_{P_{\mathrm{blk}}}(x)
+&:=\frac{3^kx+\rho(P_{\mathrm{blk}})}{2^j},\\
+\operatorname{Cross}_{P_{\mathrm{blk}}}(\mathcal X_0,\mathcal X_j)
+&:=\{(x,T_{P_{\mathrm{blk}}}(x)):
+x\in\mathcal X_0,\ T_{P_{\mathrm{blk}}}(x)\in\mathcal X_j\}.
+\end{aligned}
+\tag{SP14D2.34a}
+```
+
+For finite nonempty $\mathcal X_0,\mathcal X_j\subseteq\mathbb Z$, suppress
+the arguments $(\mathcal X_0,\mathcal X_j)$ of
+$\operatorname{Cross}_{P_{\mathrm{blk}}}$ in the next display. Then
+
+```math
+\boxed{
+\begin{aligned}
+\operatorname{pr}_0(\operatorname{Cross}_{P_{\mathrm{blk}}})
+&\subsetneq\mathcal X_0
+\iff |\operatorname{Cross}_{P_{\mathrm{blk}}}|<|\mathcal X_0|,\\
+\operatorname{pr}_0(\operatorname{Cross}_{P_{\mathrm{blk}}})
+&\subsetneq\mathcal X_0\ \land\
+\operatorname{pr}_j(\operatorname{Cross}_{P_{\mathrm{blk}}})
+\subsetneq\mathcal X_j\\
+&\iff |\operatorname{Cross}_{P_{\mathrm{blk}}}|
+<\min\{|\mathcal X_0|,|\mathcal X_j|\}.
+\end{aligned}}
+\tag{SP14D2.34b}
+```
+
+Put
+
+```math
+\operatorname{ent}(P_{\mathrm{blk}})
+:=[-3^{-k}\rho(P_{\mathrm{blk}})]_{2^j},\qquad
+\operatorname{end}(P_{\mathrm{blk}})
+:=T_{P_{\mathrm{blk}}}(\operatorname{ent}(P_{\mathrm{blk}})).
+```
+
+For $q_0\in\mathbb Z_{\ge1}$ and $m\in\mathbb Z_{\ge2}$, define
+
+```math
+\begin{aligned}
+\mathcal X_0^{(m)}
+&:=\{\operatorname{ent}(P_{\mathrm{blk}})+2^j(q_0+s):
+s\in\mathbb Z,\ 0\le s<m\},\\
+\mathcal X_j^{(m)}
+&:=\{\operatorname{end}(P_{\mathrm{blk}})+3^k(q_0+s):
+s\in\mathbb Z,\ 0\le s<m\}.
+\end{aligned}
+```
+
+Then
+
+```math
+\boxed{
+T_{P_{\mathrm{blk}}}:\mathcal X_0^{(m)}\overset{\sim}{\longrightarrow}
+\mathcal X_j^{(m)},\qquad
+|\operatorname{Cross}_{P_{\mathrm{blk}}}
+(\mathcal X_0^{(m)},\mathcal X_j^{(m)})|=m.}
+\tag{SP14D2.34c}
+```
 
 ## 4. Target-Fiber Certificate Theory
 
@@ -472,7 +663,9 @@ If $A_\tau\subseteq B_\tau$, then
 
 ```math
 \boxed{
-\mathcal B_\tau=[A_\tau,B_\tau]\cong J(F_\tau),\qquad
+\mathcal B_\tau=[A_\tau,B_\tau]
+:=\{I\in J(P):A_\tau\subseteq I\subseteq B_\tau\}
+\cong J(F_\tau),\qquad
 S_+(A_\tau)\le S_+(I)\le S_+(B_\tau)
 \quad(I\in\mathcal B_\tau).}
 \tag{SP14D2.35}
@@ -488,13 +681,24 @@ The endpoints are attained and
 \tag{SP14D2.36}
 ```
 
-For
+For $a\in\mathbb Z/D\mathbb Z$ and
+$A,B\in J(P)$ with $A\subseteq B$, define
 
 ```math
+\mathcal B(A,B):=\{I\in J(P):A\subseteq I\subseteq B\},\qquad
 t_D(a):=[\kappa_D^{-1}(a-1)]_D,
 ```
 
-one has
+and
+
+```math
+\operatorname{MassMiss}_{(A,B)}(a)
+:=\mathbf1_{\{
+[S_+(A),S_+(B)]\cap(t_D(a)+D\mathbb Z)=\varnothing
+\}}.
+```
+
+Then
 
 ```math
 \boxed{
@@ -504,14 +708,14 @@ one has
 \tag{SP14D2.37}
 ```
 
-Define
+For the same $a,A,B$, define
 
 ```math
 \boxed{
 V_a(A,B)=
 \begin{cases}
-|[A,B]|,&\operatorname{MassMiss}_{(A,B)}(a)=1,\\
-0,&A=B\ \text{and the state is not a miss},\\
+|\mathcal B(A,B)|,&\operatorname{MassMiss}_{(A,B)}(a)=1,\\
+0,&A=B\ \text{and }\operatorname{MassMiss}_{(A,B)}(a)=0,\\
 \displaystyle
 \max_{g\in B\setminus A}
 \min\!\left\{
@@ -522,7 +726,7 @@ V_a(A,B\setminus\uparrow g)
 \tag{SP14D2.38}
 ```
 
-At the root,
+At the root, write $V_a:=V_a(\varnothing,P)$. Then
 
 ```math
 \boxed{
@@ -584,7 +788,19 @@ Assume $W_{u,z}<D$. For $g\in P$, define
 ```math
 d_g:=S_+(P_{\le g}),\qquad
 u_g:=S_+(P_{\ge g}),\qquad
-i_g:=S_+(P_{\parallel g}).
+i_g:=S_+(P_{\parallel g}),
+```
+
+and
+
+```math
+\begin{aligned}
+\mathcal G_g&:=\{t\in\mathbb Z:W_{u,z}-u_g<t<d_g\},\\
+q_g&:=\min\bigl(
+|\{I\in J(P):g\in I\}|,
+|\{I\in J(P):g\notin I\}|
+\bigr).
+\end{aligned}
 ```
 
 One query gives hulls $[0,W_{u,z}-u_g]$ and $[d_g,W_{u,z}]$; its internal
@@ -597,7 +813,8 @@ gap has size
 \tag{SP14D2.43}
 ```
 
-For the unique Frobenius-top cell,
+The Frobenius-top cell
+$F_{u,z}:=uz-u-z=\Phi(1,1)$ is the unique maximal element of $P$, and
 
 ```math
 \boxed{
@@ -611,11 +828,15 @@ Thus this universal one-cell family has a singleton leaf.
 
 ### 4.3 Bounded-depth families and deficit duality (TFT-R9--R11)
 
-Let $\mathcal M_q(A,B)$ be the mass-miss targets whose state retains at
-least $q$ legal ideals. Define
+For $q\in\mathbb Z_{\ge1}$ and a consistent state
+$A,B\in J(P)$ with $A\subseteq B$, define
 
 ```math
 \begin{aligned}
+\mathcal M_q(A,B)
+&:=\{a\in\mathbb Z/D\mathbb Z:
+\operatorname{MassMiss}_{(A,B)}(a)=1,
+|\mathcal B(A,B)|\ge q\},\\
 \mathcal C_q^{(0)}(A,B)&:=\mathcal M_q(A,B),\\
 \mathcal C_q^{(h)}(A,B)
 &:=\mathcal M_q(A,B)\cup
@@ -628,6 +849,8 @@ least $q$ legal ideals. Define
 \end{aligned}
 \tag{SP14D2.45}
 ```
+
+Here the recursive line has $h\in\mathbb Z_{\ge1}$.
 
 Then
 
@@ -642,7 +865,9 @@ a\in\mathcal C_q^{(h)}(A,B)
 \tag{SP14D2.46}
 ```
 
-For a root-allowed target, put
+Assume additionally $W_{u,z}<D$, and let $\mathcal U(P)$ be the set of upper
+filters of $P$, including $\varnothing$ and $P$. For a root-allowed target
+$a$, meaning $t_D(a)\le W_{u,z}$, put
 
 ```math
 r_D(a):=W_{u,z}-t_D(a).
@@ -662,7 +887,7 @@ and preserving compatible populations.
 
 ### 4.4 Exact adversary and fixed pivots (TFT-R12--R13)
 
-For an upper-filter state $C\subseteq G$ and retained mass
+For an upper-filter state $C,G\in\mathcal U(P)$ with $C\subseteq G$ and retained mass
 $r\in[S_+(C),S_+(G)]$, put
 
 ```math
@@ -684,7 +909,7 @@ The query rejects $r$ on both replies iff
 \tag{SP14D2.48}
 ```
 
-The exact survival recurrence is
+For $h\in\mathbb Z_{\ge1}$, the exact survival recurrence is
 
 ```math
 \boxed{
@@ -702,7 +927,7 @@ The exact survival recurrence is
 \tag{SP14D2.49}
 ```
 
-For a fixed legal pivot $J$, define
+For $J\in J(P)$ and $h\in\mathbb Z_{\ge0}$, define
 
 ```math
 \begin{aligned}
@@ -715,8 +940,8 @@ S_+(\uparrow Y).
 \end{aligned}
 ```
 
-It retains target phase $t$ through every transcript of length at most $h$
-iff
+For $t\in[0,W_{u,z}]_{\mathbb Z}$, the pivot $J$ retains target phase $t$
+through every transcript of length at most $h$ iff
 
 ```math
 \boxed{
@@ -729,7 +954,8 @@ If $h$ covers both boundary antichains, this is equivalent to $S_+(J)=t$.
 
 ## 5. Prime-Window Scope Note
 
-For prime $D$,
+For prime $D$, $E\in\mathbb Z$, every abelian group $H$, and every
+$q\in\operatorname{Hom}(\mathbb Z/D\mathbb Z,H)$,
 
 ```math
 \boxed{
@@ -740,20 +966,28 @@ For prime $D$,
 D,&E\not\equiv0\pmod D,
 \end{cases}
 \qquad
-q\in\operatorname{Hom}(\mathbb Z/D\mathbb Z,H)
-\Longrightarrow
 q=0\ \text{or}\ \ker q=\{0\}.}
 \tag{SP14D2.51}
 ```
 
 Hence there are no proper determinant-factor carries or nontrivial
-homomorphic phase quotients. If $\mathscr F_{41}$ and $\mathscr F_{42}$ are
-the scalable families of XRS-R41 and XRS-R42, then, within their proved
-parameter ranges,
+homomorphic phase quotients. Define the two scalable row sets
+
+```math
+\begin{aligned}
+\operatorname{Rows}_{41}
+&:=\{(u,z)=(2m+1,2m-1):m\in\mathbb Z_{\ge7}\},\\
+\operatorname{Rows}_{42}
+&:=\{(u,z)=(v,v-1):v\in\mathbb Z_{\ge7}\},
+\end{aligned}
+\qquad n:=u+z.
+```
+
+Then
 
 ```math
 \boxed{
-(\mathscr F_{41}\cup\mathscr F_{42})
+(\operatorname{Rows}_{41}\cup\operatorname{Rows}_{42})
 \cap
 \left\{(u,z):
 0<n-u\log_2 3\le z/2^{71}\right\}
