@@ -63,7 +63,7 @@ sufficiently informative to be computationally close to reconstruction.
 On the positive primitive core, assume
 
 ```math
-n=u+z,qquad 0<z<u,qquad \gcd(u,z)=1,qquad
+n=u+z,\qquad 0<z<u,\qquad \gcd(u,z)=1,\qquad
 D:=2^n-3^u>1.
 \tag{IA-16.2}
 ```
@@ -95,7 +95,7 @@ The program distinguishes three domain layers.
    and the nonempty actual quotient interval
 
    ```math
-   2^{71}\le x\le\lfloor m_{\mathrm{mech}}(u,z)\rfloor.
+   2^{71}\le x\le\lfloor m_{\mathrm{mech}}(n,u)\rfloor.
    \tag{IA-16.5}
    ```
 
