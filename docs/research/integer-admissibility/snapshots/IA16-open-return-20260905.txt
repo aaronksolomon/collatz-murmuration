@@ -1,0 +1,951 @@
+# IA 16 — Independent Structural Return
+
+## 1. Structural synthesis
+
+**Status — proved from the packet, with one new change of variables.**
+
+The strongest structure now visible is a **one-dimensional quotient ladder intersecting a highly structured upper-filter mass spectrum**. It simultaneously retains:
+
+$$
+\text{full }D,\qquad
+\text{the distinguished zero target},\qquad
+\text{canonical legality},\qquad
+\text{the actual-cycle quotient window}.
+$$
+
+Put
+
+$$
+\lambda:=\log_2(3/2),\qquad
+\varepsilon:=n-u\log_2 3=z-\lambda u>0,
+$$
+
+and
+
+$$
+N:=3^u-2^u,\qquad
+W:=S_+(P),\qquad
+\rho_{\mathrm{mech}}=N+4W,\qquad
+m_{\mathrm{mech}}=\frac{\rho_{\mathrm{mech}}}{D}.
+$$
+
+For \(I\in J(P)\), let \(F:=P\setminus I\), an upper filter. The packet gives
+
+$$
+\rho_{\mathrm{mech}}-\rho(w(I))=4S_+(I)
+$$
+
+and the delta gives \(4W=\rho_{\mathrm{mech}}-N\). Therefore
+
+$$
+\boxed{\rho(w(I))=N+4S_+(F).}
+\tag{1}
+$$
+
+This is the useful complement form of the zero equation. The underlying identities and integer-mass injectivity are established in the packet and delta.   
+
+Consequently, for \(x\in\mathbb Z_{>0}\),
+
+$$
+\rho(w(I))=xD
+\iff
+S_+(F)=R_x,
+\qquad
+R_x:=\frac{xD-N}{4}.
+\tag{2}
+$$
+
+Since
+
+$$
+D\equiv-3^u\pmod4,\qquad N\equiv3^u\pmod4,
+$$
+
+every zero quotient satisfies
+
+$$
+\boxed{x\equiv3\pmod4.}
+\tag{3}
+$$
+
+Conversely, this congruence makes \(R_x\) integral.
+
+### Quotient–filter spectrum theorem
+
+**Status — conditional only on the imported verified-basin lower bound \(B=2^{71}\); otherwise proved.**
+
+Let
+
+$$
+U:=\lfloor m_{\mathrm{mech}}\rfloor
+$$
+
+and define the cycle-facing quotient set
+
+$$
+\mathscr X_{\mathrm{cyc}}
+:=
+\left\{
+x\in\mathbb Z_{>0}:
+\begin{array}{l}
+B\le x\le U,\\
+xD\ge N,\\
+x\equiv3\pmod4,\\
+3\nmid x
+\end{array}
+\right\}.
+\tag{4}
+$$
+
+Then
+
+$$
+\boxed{
+\mathcal Z_{u,z}
+\longleftrightarrow
+\left\{
+x\in\mathscr X_{\mathrm{cyc}}:
+R_x\in S_+(\mathcal U(P))
+\right\},
+}
+\tag{5}
+$$
+
+where \(\mathcal U(P)\) is the family of upper filters of \(P\). For each \(x\), at most one upper filter occurs.
+
+The forward direction uses the verified-basin lower bound and the proved fact that no state of a positive cycle is divisible by \(3\). The converse follows because the complement of an upper filter is a legal ideal, and \(N+4R_x=xD>0\). In the coprime domain, a length-\(n\), weight-\(u\) word is automatically primitive: a proper period \(d\mid n\) would imply \(n/d\mid u\), contradicting \(\gcd(n,u)=1\). The cycle-state and basin facts are imported here.  
+
+In particular,
+
+$$
+\boxed{x\equiv7\text{ or }11\pmod{12}.}
+\tag{6}
+$$
+
+Because \(2^{71}\equiv8\pmod{12}\), every hypothetical cycle in this domain satisfies the slightly sharper bound
+
+$$
+\boxed{x\ge 2^{71}+3.}
+\tag{7}
+$$
+
+This is small numerically but useful inside exact window inequalities.
+
+### Rung normal form
+
+Let \(G\in\{1,\ldots,D-1\}\) be the OAC target residue and define
+
+$$
+x_+:=\frac{\rho_{\mathrm{mech}}-4G}{D}.
+\tag{8}
+$$
+
+Then \(x_+\) is the largest integer \(x\le m_{\mathrm{mech}}\) satisfying \(x\equiv3\pmod4\). Every zero ideal has
+
+$$
+\boxed{
+S_+(I)=G+j(I)D,\qquad
+x(I)=x_+-4j(I).
+}
+\tag{9}
+$$
+
+For comparable zeros \(J\subsetneq I\),
+
+$$
+\boxed{
+S_+(I\setminus J)=rD,\quad
+j(I)-j(J)=r,\quad
+x(J)-x(I)=4r.
+}
+\tag{10}
+$$
+
+Thus neutral descent is exactly **rung descent \(j\downarrow\)** and simultaneously **quotient ascent \(x\uparrow\)**. This is the correct well-founded order for the ND front. It sharpens the interpretation of the existing OAC rung and neutral-filter theorem. 
+
+### Zero-selectivity audit
+
+**Status — proved limitation.**
+
+Equation (1) itself is target-covariant. For a general raw target \(a\in[0,D)\),
+
+$$
+\rho(w(I))=a+xD
+\iff
+S_+(F)=\frac{a+xD-N}{4}.
+\tag{11}
+$$
+
+Therefore the quotient/filter presentation alone is not a zero-specific obstruction. The genuinely zero-specific additions are:
+
+$$
+x\text{ is an actual orbit state},\qquad
+x\ge2^{71},\qquad
+3\nmid x,
+$$
+
+together with the cycle support floors and cyclic genealogy. This is precisely where the hard-corner information enters.
+
+---
+
+## 2. Minimal-generator severity and exposure
+
+This is the strongest new theorem I see.
+
+### Minimal-gap spectrum
+
+**Status — proved.**
+
+The global minimal elements of \(P_{u,z}\) are exactly
+
+$$
+\boxed{\operatorname{Min}_\Gamma(P)=\{1,\ldots,z-1\}.}
+\tag{12}
+$$
+
+Indeed, all positive integers below \(z\) are gaps. If a gap \(g\ge z\), then \(g-z\ge0\); and \(g-z\in\Gamma\) would imply \(g\in\Gamma\), so \(g-z\in P\) and \(g\) is not minimal. Hence
+
+$$
+\operatorname{Min}_\Gamma(I)\subseteq\{1,\ldots,z-1\}
+\tag{13}
+$$
+
+for every nonempty ideal \(I\).
+
+For \(1\le g<z\), let \((a_g,b_g)\) be its canonical Frobenius coordinates:
+
+$$
+g=uz-a_gu-b_gz.
+$$
+
+Equivalently,
+
+$$
+a_g\equiv-u^{-1}g\pmod z,\qquad
+1\le a_g<z,\qquad
+b_g=u-\frac{a_gu+g}{z}.
+\tag{14}
+$$
+
+Then the cell mass has the exact Archimedean form
+
+$$
+\boxed{
+24s_+(g)
+=
+3^u\,
+2^{(a_g\varepsilon-\lambda g)/z}.
+}
+\tag{15}
+$$
+
+**Proof.** From the definition of \(s_+\),
+
+$$
+\log_2(24s_+(g))
+=u+a_g-b_g+b_g\log_2 3
+=u+a_g+\lambda b_g.
+$$
+
+Substitute \(b_g=u-(a_gu+g)/z\) and use
+\(\varepsilon=z-\lambda u\). This gives
+
+$$
+u+a_g+\lambda b_g
+=u\log_2 3+\frac{a_g\varepsilon-\lambda g}{z}.
+$$
+
+Exponentiation gives (15). The cell coordinates and masses are defined in the packet. 
+
+Since \(a_g\varepsilon>0\) and \(0<g<z\),
+
+$$
+\boxed{
+\frac{3^u}{36}<s_+(g)<\frac{2^n}{24}
+\qquad(1\le g<z).
+}
+\tag{16}
+$$
+
+Thus every minimal generator of a legal ideal is a **macroscopic atom**, of size comparable to \(3^u\). More precisely, if \(\mu_k(u,z)\) denotes the sum of the \(k\) smallest masses among
+\(\{s_+(g):1\le g<z\}\), then
+
+$$
+\boxed{
+\mu_k(u,z)
+>
+\frac{3^u}{36}
+\sum_{r=1}^{k}2^{\lambda r/z}
+>
+\frac{k\,3^u}{36}.
+}
+\tag{17}
+$$
+
+The first inequality follows by dropping the positive \(a_g\varepsilon\) term and observing that the smallest possible sum of \(k\) distinct values of \(2^{-\lambda g/z}\) uses \(g=z-k,\ldots,z-1\).
+
+### Exact exposure formula
+
+**Status — proved.**
+
+For a nonempty ideal \(I\), put
+
+$$
+M(I):=\operatorname{Min}_\Gamma(I),\qquad
+\mu(I):=\min_{g\in M(I)}s_+(g).
+$$
+
+Then
+
+$$
+\boxed{E(I)=S_+(I)-\mu(I).}
+\tag{18}
+$$
+
+**Proof.** The complement in \(I\) of a proper upper filter is a nonempty subideal \(J\subseteq I\). Every such \(J\) contains an element of \(M(I)\), so
+
+$$
+S_+(J)\ge\mu(I).
+$$
+
+Conversely, \(\{g\}\) is a subideal for every \(g\in M(I)\), and
+\(I\setminus\{g\}\) is an upper filter. Therefore the smallest removable complement mass is \(\mu(I)\), proving (18).
+
+If \(b:=|M(I)|\ge2\), then
+
+$$
+E(I)\ge \mu_{b-1}(u,z)
+>
+\frac{(b-1)3^u}{36}.
+\tag{19}
+$$
+
+The packet proves that every hypothetical nontrivial positive cycle has
+
+$$
+|M(I)|\ge934.
+\tag{20}
+$$
+
+
+
+Hence every zero ideal satisfies
+
+$$
+\boxed{
+S_+(I)\ge\mu_{934}(u,z),\qquad
+E(I)\ge\mu_{933}(u,z).
+}
+\tag{21}
+$$
+
+### Consequence 1: exact ER criterion
+
+**Status — proved relative to the packet’s 934-generator theorem.**
+
+On any row,
+
+$$
+\boxed{
+\mu_{933}(u,z)\ge D
+\quad\Longrightarrow\quad
+\mathrm{ER}.
+}
+\tag{22}
+$$
+
+The coarse analytic form is
+
+$$
+2^\varepsilon-1\le\frac{933}{36}
+\quad\Longrightarrow\quad
+\mathrm{ER},
+\tag{23}
+$$
+
+or
+
+$$
+\boxed{
+\varepsilon
+\le
+\log_2\!\left(1+\frac{933}{36}\right)
+=
+4.750427853\ldots
+\quad\Longrightarrow\quad
+\mathrm{ER}.
+}
+\tag{24}
+$$
+
+Thus the exposure half of OAC closure is no longer open on this entire near-critical subdomain. Only MCC remains there.
+
+This is stronger than first forcing \(j\ge2\): it proves exposure directly, including the possible \(j=1\) case.
+
+### Consequence 2: generator–window exclusion
+
+**Status — conditional only on the verified-basin bound.**
+
+Let \(x_0\) be the least integer satisfying
+
+$$
+x_0D\ge N,\qquad
+x_0\ge2^{71},\qquad
+x_0\equiv3\pmod4,\qquad
+3\nmid x_0.
+\tag{25}
+$$
+
+Every cycle must satisfy
+
+$$
+\boxed{
+\rho_{\mathrm{mech}}-x_0D
+\ge4\mu_{934}(u,z).
+}
+\tag{26}
+$$
+
+Therefore
+
+$$
+\boxed{
+\rho_{\mathrm{mech}}-x_0D
+<
+4\mu_{934}(u,z)
+\quad\Longrightarrow\quad
+\mathcal Z_{u,z}=\varnothing.
+}
+\tag{27}
+$$
+
+A simpler, completely explicit sufficient criterion is
+
+$$
+\boxed{
+9\bigl(\rho_{\mathrm{mech}}-(2^{71}+3)D\bigr)
+\le934\,3^u
+\quad\Longrightarrow\quad
+\mathcal Z_{u,z}=\varnothing.
+}
+\tag{28}
+$$
+
+Indeed, a cycle would have \(x\ge2^{71}+3\) and
+
+$$
+\rho_{\mathrm{mech}}-(2^{71}+3)D
+\ge4S_+(I)
+>
+\frac{934\,3^u}{9}.
+$$
+
+Equation (27) is an actual row-exclusion theorem involving no enumeration of the legal lattice, no determinant factorization, and no primality assumption. It passes the full-\(D\), prime, canonical-legality, positivity, and actual-window audits.
+
+---
+
+## 3. The remaining neutral-descent obstruction
+
+### Boundary-minimal descent criterion
+
+**Status — proved equivalence for this restricted descent class.**
+
+Let \(I\) be a zero ideal of rung \(j\), and let \(M=M(I)\). Every \(X\subseteq M\) is itself an ideal, and \(I\setminus X\) is an upper filter in \(I\). Such an \(X\) is a proper zero descendant precisely when
+
+$$
+\boxed{
+S_+(X)=G+kD
+\quad\text{for some }0\le k<j.
+}
+\tag{29}
+$$
+
+Equivalently, the removed upper filter has mass
+
+$$
+S_+(I\setminus X)=(j-k)D.
+\tag{30}
+$$
+
+This isolates a particularly sharp form of MCC:
+
+$$
+\boxed{
+\begin{array}{l}
+I\in\mathfrak C^+_{u,z},\quad
+E(I)\ge D,\quad j(I)>0\\[1mm]
+\Longrightarrow
+\exists X\subseteq\operatorname{Min}_\Gamma(I),\
+\exists\,0\le k<j(I):\
+S_+(X)=G+kD.
+\end{array}}
+\tag{BMC}
+$$
+
+**Status — conjectural.**
+
+`BMC` is stronger than the packet’s MCC, because it demands that the descendant live entirely in the minimal layer. It is nevertheless the cleanest hard theorem to attack first:
+
+* its weights have the exact formula (15);
+* modulo \(D\), they form the Knight-unit orbit
+
+  $$
+  \kappa_Ds_+(g)=(\alpha_D-1)\alpha_D^g;
+  $$
+* the target is the single fixed residue \(G\);
+* a proof gives an immediate proper neutral descendant;
+* a counterexample exposes the surviving legal free mode exactly.
+
+### Generic exposure-to-descent is false
+
+**Status — proved countertheorem for abstract weighted distributive lattices.**
+
+Exposure, many generators, distinct weights, and unit edge increments do **not** imply neutral descent.
+
+For \(b\ge3\), take an antichain with weights
+
+$$
+2,4,\ldots,2^b
+$$
+
+and put
+
+$$
+D:=2^{b+1}-5,\qquad G:=3.
+$$
+
+The full ideal has
+
+$$
+S=2^{b+1}-2=D+3=G+D,
+$$
+
+and
+
+$$
+E=S-2=D+1\ge D.
+$$
+
+All weights are distinct units modulo the odd integer \(D\). But every proper filter mass is even and at most \(D+1<2D\); it therefore cannot equal the only possible positive multiple \(D\), which is odd.
+
+Thus
+
+$$
+\boxed{
+\text{exposure}
++\text{arbitrarily many distinct unit atoms}
+\not\Longrightarrow
+\text{neutral filter}.
+}
+\tag{31}
+$$
+
+For \(b=3\), this already gives the prime example
+
+$$
+D=11,\qquad\{2,4,8\}.
+$$
+
+This does not refute `BMC` for Collatz ideals. It proves that any successful MCC argument must use the specific semigroup legality and the correlated \(2\)-\(3\) mass spectrum—not only cardinality, positivity, or units.
+
+---
+
+## 4. A new full-\(D\), zero-specific excluded-family theorem
+
+### Sparse resultant–Parseval theorem
+
+**Status — proved.**
+
+Let
+
+$$
+X\subseteq\{1,\ldots,z-1\}
+$$
+
+be a nonempty minimal-layer ideal. Write it as a union of \(c\) maximal ordinary integer intervals,
+
+$$
+X=[a_1,b_1]\sqcup\cdots\sqcup[a_c,b_c],
+$$
+
+and define
+
+$$
+Q_X(Y)
+:=
+1+(Y-1)\sum_{g\in X}Y^g
+=
+1+\sum_{i=1}^{c}\bigl(Y^{b_i+1}-Y^{a_i}\bigr).
+\tag{32}
+$$
+
+Put
+
+$$
+d:=\deg Q_X=1+\max X\le z<u
+$$
+
+and
+
+$$
+\mathcal B_u(X)
+:=
+1+\sum_{i=1}^{c}
+\left(
+2^{-2a_i/u}+2^{-2(b_i+1)/u}
+\right).
+\tag{33}
+$$
+
+If \(X\) is a zero ideal, then
+
+$$
+\boxed{
+D
+\le
+2^d\mathcal B_u(X)^{u/2}
+<
+2^d(2c+1)^{u/2}.
+}
+\tag{34}
+$$
+
+**Proof.** The flat endpoint formula gives
+
+$$
+E_D(X)=Q_X(\alpha_D).
+$$
+
+Thus \(E_D(X)=0\) implies that \(\alpha_D\) is a common root modulo \(D\) of
+
+$$
+2Y^u-1
+\quad\text{and}\quad
+Q_X(Y),
+$$
+
+because \(\alpha_D^u=2^{-1}\). These identities are part of the exact endpoint model. 
+
+Hence
+
+$$
+D\mid
+\operatorname{Res}(2Y^u-1,Q_X).
+$$
+
+The resultant is nonzero: \(2Y^u-1\) is irreducible over \(\mathbb Q\), while \(\deg Q_X<u\).
+
+Let
+
+$$
+r:=2^{-1/u},\qquad \omega:=e^{2\pi i/u}.
+$$
+
+The roots of \(2Y^u-1\) are \(r\omega^k\), and therefore
+
+$$
+\left|
+\operatorname{Res}(2Y^u-1,Q_X)
+\right|
+=
+2^d\prod_{k=0}^{u-1}|Q_X(r\omega^k)|.
+$$
+
+By geometric–quadratic mean and discrete Parseval,
+
+$$
+\prod_{k=0}^{u-1}|Q_X(r\omega^k)|
+\le
+\left(
+\frac1u\sum_{k=0}^{u-1}|Q_X(r\omega^k)|^2
+\right)^{u/2}
+=
+\mathcal B_u(X)^{u/2}.
+$$
+
+The final strict inequality in (34) follows because \(Q_X\) has exactly \(2c+1\) coefficients in \(\{\pm1\}\), and every nonconstant weighted square is strictly below \(1\).
+
+A useful coarse corollary is:
+
+$$
+\boxed{
+D\ge2^z(2C+1)^{u/2}
+\Longrightarrow
+\text{no zero minimal-layer ideal having at most }C\text{ runs}.
+}
+\tag{35}
+$$
+
+In particular,
+
+$$
+\boxed{
+D\ge2^z3^{u/2}
+\Longrightarrow
+\text{no one-run minimal-layer zero}.
+}
+\tag{36}
+$$
+
+This is a genuine zero-selective, full-determinant excluded-family law. It uses neither a proper divisor of \(D\) nor a target average. Its limitation is exact: it controls low-gap, low-boundary-complexity descendants, not arbitrary ideals.
+
+A promising conditional closure is now visible:
+
+$$
+\mathrm{ER}
++\mathrm{BMC\ with\ a\ proved\ run\ cap}\ C
++(35)
+\Longrightarrow
+\mathcal Z_{u,z}=\varnothing.
+\tag{37}
+$$
+
+The missing connector is the run cap or another upper-capacity theorem for the boundary descendant.
+
+---
+
+## 5. Decision and reconstruction boundaries
+
+### Static quotient-state odometer
+
+**Status — proved method boundary.**
+
+For the rung ladder \(x_j=x_+-4j\), let
+
+$$
+M=2^b3^c,\qquad b\ge2.
+$$
+
+Then
+
+$$
+\boxed{
+x_j\equiv x_k\pmod M
+\iff
+j\equiv k\pmod{2^{b-2}3^c}.
+}
+\tag{38}
+$$
+
+The target-aware prefix/suffix states in the delta are exactly congruences for \(x\) modulo \(2^b\) and \(3^c\). 
+
+Therefore, on any consecutive interval of \(N\) candidate rungs:
+
+$$
+\begin{array}{ll}
+N>2^{b-2}3^c
+&\Longrightarrow\text{exact quotient-state aliases},\\[1mm]
+N\le2^{b-2}3^c
+&\Longrightarrow\text{the quotient state pins }j\text{ and }x.
+\end{array}
+\tag{39}
+$$
+
+This is the exact arithmetic behind the delta’s condition
+\(2^b3^c>U-B\) for at most one cycle-window query. 
+
+It proves a restricted no-middle theorem:
+
+$$
+\boxed{
+\text{pure static CRT quotient information}
+\Longrightarrow
+\text{alias or exact quotient pinning}.
+}
+\tag{40}
+$$
+
+It does not rule out legal-envelope rejection before either pole; TFT already proves that such proper lossy rejection exists.
+
+### Explicit quotient decoder
+
+**Status — proved; reconstructive, not excluding.**
+
+Once \(x\) is known, let
+
+$$
+R_0:=xD.
+$$
+
+Recursively put
+
+$$
+p_t:=\nu_2(R_t),\qquad
+R_{t+1}:=R_t-2^{p_t}3^{u-1-t},
+\qquad 0\le t<u.
+\tag{41}
+$$
+
+A length-\(n\), weight-\(u\) numerator representation exists exactly when:
+
+$$
+0=p_0<p_1<\cdots<p_{u-1}<n,\qquad
+R_u=0,
+\tag{42}
+$$
+
+and canonical legality additionally requires
+
+$$
+p_t\le \left\lfloor\frac{tn}{u}\right\rfloor.
+\tag{43}
+$$
+
+The proof is inductive: in any fixed-weight numerator, the term with the smallest \(2\)-exponent is unique, so its exponent is \(\nu_2(R_t)\). This is an explicit form of the packet’s fixed-composition numerator decoder. 
+
+Thus exact quotient pinning is already reconstruction-complete. It is not a lossy closing invariant.
+
+### Adaptive homomorphic phase impossibility at prime \(D\)
+
+**Status — proved countertheorem.**
+
+Consider an adaptive policy which, at each round, chooses a homomorphism
+
+$$
+q_t:\mathbb Z/D\mathbb Z\longrightarrow H_t
+$$
+
+based on the previous transcript and observes \(q_t(r)\).
+
+If \(D\) is prime, every \(q_t\) is either zero or injective. Consequently:
+
+$$
+\boxed{
+\begin{array}{l}
+\text{an adaptive homomorphic phase policy that decides any}\\
+\text{nonconstant predicate either learns nothing or reconstructs }r
+\end{array}}
+\tag{44}
+$$
+
+at its first informative query.
+
+Adaptivity creates no proper homomorphic middle on prime \(D\). This extends the delta’s single-homomorphism prime firewall to the full adaptive homomorphic-query class. 
+
+This closes a substantial DC route:
+
+$$
+\boxed{
+\text{proper-factor phase}
++\text{adaptive homomorphic refinement}
+\quad\text{cannot be the generic prime-}D\text{ solution}.
+}
+\tag{45}
+$$
+
+Nonlinear, legality-dependent, target-specialized transcripts remain open.
+
+---
+
+## 6. Relation to the finite phenomenology
+
+### Root-excluded flags
+
+**Status — proved interpretation of empirical data.**
+
+Let
+
+$$
+\mathscr X_{\mathrm{amb}}
+:=
+\{x>0:N\le xD\le\rho_{\mathrm{mech}},\ x\equiv3\pmod4\}.
+$$
+
+Then
+
+$$
+\boxed{
+0\in\mathcal H_{\mathrm{root}}
+\iff
+G>W
+\iff
+\mathscr X_{\mathrm{amb}}=\varnothing.
+}
+\tag{46}
+$$
+
+When \(W<D\), the interval has width below one step of the \(4\)-spaced quotient ladder, so there is at most one ambient candidate. Root exclusion therefore tests only whether this candidate exists; it does not test legal upper-filter realizability.
+
+This explains why the finite root flag alternates heavily and takes both values throughout every century bin: it is fundamentally an Archimedean rounding condition, not yet a zero-specific legality law. The report records \(275\) root exclusions and \(117\) root-allowed cases among \(392\) prime-typed rows, with \(164\) flag changes. 
+
+The zero-specific refinement is:
+
+$$
+\mathscr X_{\mathrm{amb}}
+\supset
+\mathscr X_{\mathrm{cyc}}
+\supset
+\{\text{upper-filter mass hits}\}.
+\tag{47}
+$$
+
+Thus a root-allowed row can still be excluded because its candidate lies below \(2^{71}\), is divisible by \(3\), or misses the legal upper-filter mass spectrum.
+
+### Full \(D\) versus proper marginals
+
+**Status — empirical, structurally explained.**
+
+The finite report finds only a small advantage for the full-\(D\) oracle over all proper unitary marginals, and the zero summary is matched by an occupied control. 
+
+This is consistent with the exact theory:
+
+* proper marginals omit the joint CRT lift;
+* restoring that lift restores the full target phase;
+* but full phase alone is not zero-selective;
+* on prime \(D\), the entire marginal route disappears.
+
+### Zero versus a matched nonzero hole
+
+**Status — empirical.**
+
+On \((22,13,9)\), zero and \(D-228\) both defeat every declared mass-miss tree through depth \(6\), although their fixed-pivot deaths differ only later. 
+
+The quotient/filter formulation clarifies this: the mass-miss game is trying to prove that one prescribed integer is absent from a legal mass spectrum. Until the observations use the orbit-state restrictions, the 934-generator severity, or another zero-specific connector, zero and a generic residual hole may look identical.
+
+---
+
+## 7. Decisive computation discriminators
+
+No enlarged untargeted census is justified. Three exact tests would be mathematically productive.
+
+| Test                       | Exact predicate                                                                                                                                                                                  | Favored outcome                                                                                                | Adversarial outcome and preserved witness                                                                                                                                            |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **MG-window**              | Compute \(x_0\) from (25), the \(934\) lightest minimal-gap masses, and test \(\rho_{\mathrm{mech}}-x_0D<4\mu_{934}\).                                                                           | The row is rigorously excluded by (27).                                                                        | Preserve the lightest \(934\) gaps and the exact slack \(\rho_{\mathrm{mech}}-x_0D-4\mu_{934}\); this measures the severity gap still available.                                     |
+| **Exact ER**               | Test \(\mu_{933}\ge D\).                                                                                                                                                                         | ER is proved on that row; the closure debt becomes MCC alone.                                                  | Preserve the \(933\) lightest gaps and \(D-\mu_{933}\); this falsifies generator-count-only exposure on that row, while leaving actual ideals potentially more exposed.              |
+| **Boundary-MCC adversary** | For each exposed ideal \(I\) in the smallest complete row domain, test whether some \(X\subseteq\operatorname{Min}_\Gamma(I)\) satisfies \(0<S_+(X)<S_+(I)\) and \(S_+(X)\equiv S_+(I)\pmod D\). | Survival throughout the complete domain supports `BMC` as a specifically legal phenomenon, without proving it. | Preserve the first row, ideal, minimal-mass list, target residue, and proof of subset-sum failure. This refutes every target-covariant exposure-to-boundary-descent theorem at once. |
+
+The third test should begin with the smallest complete row containing an exposed ideal with at least three minimal generators. Expansion to the report’s \(23\)-row complete-image domain is warranted only if no earlier counterexample occurs; that domain already contains \(528{,}700\) legal ideals. 
+
+The resultant theorem requires no exploratory computation. For any proposed low-gap descendant \(X\), inequality (34) is already a deterministic certificate.
+
+---
+
+## 8. Revised open-versus-closed map
+
+| Front    | Newly closed or sharpened                                                                                                                                                                                                                                  | Exact remaining hard edge                                                                                                                                                           |
+| -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **ZF**   | Root-family membership is identified as ambient quotient-ladder nonexistence, not a generic zero law. The cycle sieve \(x\equiv7,11\pmod{12}\) creates a genuine zero-specific second layer. Low-run minimal-layer zeros satisfy the resultant bound (34). | Prove that every surviving cycle quotient misses the upper-filter mass spectrum, or transport every zero to a resultant-forbidden subfamily.                                        |
+| **SV**   | Minimal generators are among \(1,\ldots,z-1\), each has mass \(>3^u/36\), and exact severity is measured by \(\mu_k\). The generator-window exclusion (27) is cycle-facing.                                                                                | Obtain a scalable lower bound on \(b_{\min}(I)\) or on the exact minimal-generator mass sum strong enough to cover the part of the survivor strip with \(\varepsilon>4.7504\).      |
+| **ND**   | The correct order is the exact rung \(j\); a neutral descendant has \(j\downarrow\) and \(x\uparrow\) by (10). ER is proved whenever \(\mu_{933}\ge D\), in particular under (24).                                                                         | MCC remains the central debt. Its strongest clean test is the prescribed legal subset-sum statement `BMC`. Abstract exposure, units, and large antichains are insufficient by (31). |
+| **DC**   | Pure static quotient CRT information has exact period \(2^{b-2}3^c\), hence alias or quotient pinning. Exact quotient pinning reconstructs the word. Adaptive homomorphic phase has no proper middle when \(D\) is prime.                                  | Nonlinear, legality-sensitive, target-specialized policies such as the TFT interval game. A valid lower bound must name this richer observation algebra.                            |
+| **IR-T** | The quotient spectrum, generator bounds, window exclusion, and resultant theorem all retain full \(D\) and remain meaningful for prime \(D\). The generator-window theorem already imports the actual quotient window.                                     | Global coverage of the entire Layer-0 strip; no new theorem here supplies prime-value infinitude. Signed and noncoprime transport remain separate.                                  |
+
+## Overall disposition
+
+**Proved advance:** the exposure side of OAC closure is settled on a substantial near-critical domain, and an exact generator-window row-exclusion criterion is available.
+
+**Proved excluded-family advance:** minimal-layer zero ideals with insufficient ordinary boundary complexity are ruled out by the full-\(D\) resultant–Parseval inequality.
+
+**Proved intractability advance:** neither abstract exposure plus many unit atoms, static quotient congruences, nor adaptive homomorphic phase queries can provide the missing generic middle.
+
+**Central open theorem:** the hard object is now
+
+$$
+\boxed{
+\text{prescribed same-}D\text{-class subset sums inside the legal }
+\{s_+(g):g\in\operatorname{Min}_\Gamma(I)\}
+\text{ spectrum}.
+}
+$$
+
+That is the next edge to push adversarially. A proof of `BMC`, or even a weaker MCC using the exact spectrum (15), would combine immediately with the new exposure theorem. A counterexample would be equally durable: it would identify the precise legal free mode surviving full determinant, macroscopic support, fixed target, and positive genealogy.

@@ -1,6 +1,6 @@
 # IA Tractability Boundary Results
 
-Date: 2026-08-14
+Date: 2026-08-14; maintained through 2026-09-05
 
 Status: active standalone results layer; no positive-cycle exclusion claimed
 
@@ -11,7 +11,9 @@ rules. It contains the independent mathematics surviving the
 [Direction 10 theory-return audit](./D10-theory-return-audit.md) and its
 [resultant clarification audit](./D10-resultant-clarification-audit.md).
 Chronology and source provenance are in the
-[work ledger](./tractability-boundary-work.md).
+[work ledger](./tractability-boundary-work.md). The sparse minimal-layer
+addition is checked in the
+[`IA 16 open-return audit`](../IA16-open-return-audit.md).
 
 ## Common Result Context
 
@@ -999,6 +1001,152 @@ $D\nmid G_{\cap}^{\mathrm{Ap}}(L)$ globally: each fills only one prime
 component of its row modulus. They do prove that no prime-by-prime legal
 noncontamination theorem can establish that global target.
 
+## TB-R8. Minimal-Layer Sparse Resultant--Parseval Bound
+
+**Status: Proved in the common result context for every nonempty ideal
+supported on the ambient minimal layer.**
+
+The minimal elements of $P_{u,z}$ are $\{1,\ldots,z-1\}$. Let
+
+```math
+\varnothing\ne X\subseteq\{1,\ldots,z-1\}
+```
+
+and write $X$ as the disjoint union of its $c\ge1$ maximal ordinary integer
+intervals,
+
+```math
+X=[\ell_1,r_1]_{\mathbb Z}\sqcup\cdots\sqcup
+[\ell_c,r_c]_{\mathbb Z}.
+```
+
+Every such $X$ is an order ideal. Its flat core is
+
+```math
+C_X(Y)
+:=1+(Y-1)\sum_{g\in X}Y^g
+=1+\sum_{i=1}^{c}
+\left(Y^{r_i+1}-Y^{\ell_i}\right).
+\tag{TB-R8.1}
+```
+
+Put
+
+```math
+d_X:=\deg C_X=1+\max X\le z<u,
+```
+
+```math
+\operatorname{SqAv}_u(X)
+:=1+\sum_{i=1}^{c}
+\left(2^{-2\ell_i/u}+2^{-2(r_i+1)/u}\right).
+\tag{TB-R8.2}
+```
+
+**Bound Result.** If $X$ lies in the distinguished zero fiber, then
+
+```math
+\boxed{
+D
+\le
+2^{d_X}\operatorname{SqAv}_u(X)^{u/2}
+<
+2^{d_X}(2c+1)^{u/2}.}
+\tag{TB-R8.3}
+```
+
+Consequently, for $C\in\mathbb Z_{\ge1}$,
+
+```math
+\boxed{
+D\ge2^z(2C+1)^{u/2}
+\Longrightarrow
+\text{no zero minimal-layer ideal has at most $C$ ordinary runs}.}
+\tag{TB-R8.4}
+```
+
+The coarse criterion can be nonvacuous only for $C=1$, where it reads
+
+```math
+\boxed{
+D\ge2^z3^{u/2}
+\Longrightarrow
+\text{no one-run minimal-layer zero ideal}.}
+\tag{TB-R8.5}
+```
+
+For $C\ge2$,
+
+```math
+2^z(2C+1)^{u/2}
+\ge2^z5^{u/2}
+>2^{u+z}
+>D,
+\tag{TB-R8.6}
+```
+
+so (TB-R8.4) is then formally correct but vacuous. The sharper
+object-dependent bound (TB-R8.3) remains available for every $c$.
+
+### Proof
+
+Let $\alpha\in\mathbb Z/D\mathbb Z$ be the inverse Knight unit of the common
+context. By (TB-C.3) and (TB-C.4), a zero ideal $X$ satisfies
+
+```math
+2\alpha^u-1=0,
+\qquad
+C_X(\alpha)=0
+\pmod D.
+```
+
+The integral resultant Bezout identity therefore gives
+
+```math
+D\mid\operatorname{Res}(2Y^u-1,C_X(Y)).
+\tag{TB-R8.7}
+```
+
+The resultant is nonzero: $2Y^u-1$ is the reciprocal of the Eisenstein
+polynomial $Y^u-2$ and is irreducible over $\mathbb Q$, while
+$0<d_X<u$. Put $r:=2^{-1/u}$ and $\omega:=e^{2\pi i/u}$. The roots of
+$2Y^u-1$ are $r\omega^k$, so
+
+```math
+\left|\operatorname{Res}(2Y^u-1,C_X)\right|
+=2^{d_X}\prod_{k=0}^{u-1}|C_X(r\omega^k)|.
+\tag{TB-R8.8}
+```
+
+Because $d_X<u$, discrete Parseval has no exponent aliasing. The
+$2c+1$ nonzero coefficients in (TB-R8.1) have distinct exponents and lie in
+$\{1,-1\}$, hence
+
+```math
+\frac1u\sum_{k=0}^{u-1}|C_X(r\omega^k)|^2
+=\operatorname{SqAv}_u(X).
+\tag{TB-R8.9}
+```
+
+Geometric mean bounded by quadratic mean gives
+
+```math
+\prod_{k=0}^{u-1}|C_X(r\omega^k)|
+\le\operatorname{SqAv}_u(X)^{u/2}.
+```
+
+Every nonconstant square weight in (TB-R8.2) is strictly below one, so
+$\operatorname{SqAv}_u(X)<2c+1$. Combine this with the nonzero divisibility
+in (TB-R8.7) and (TB-R8.8) to prove (TB-R8.3). The inequalities
+$d_X\le z$ and $c\le C$ prove (TB-R8.4), and (TB-R8.5)--(TB-R8.6) are its
+explicit scope split. $\square$
+
+**Discussion.** The theorem is full-$D$ and distinguished-target specific;
+it uses neither a proper determinant factor nor an average over target
+translates. It excludes sparse ordinary boundaries only inside the ambient
+minimal layer and does not transport an arbitrary zero ideal into that
+layer.
+
 ## Open Boundary
 
 The following remain unproved:
@@ -1026,10 +1174,12 @@ d_p^{\mathrm{Ap}}(L)+s_p^{\mathrm{off}}(L)<e.
 \tag{TB-O.1}
 ```
 
-`TB-R7` rules out proving this separately at every prime. No factorization
+`TB-R7` rules out proving this separately at every prime. `TB-R8` supplies
+a distinguished-root size obstruction for sparse minimal-layer boundaries,
+but no theorem here places a zero ideal in that family. No factorization
 after arithmetic specialization, alternate norm separator, legal interval
 kernel, global split-cover theorem, or positive-cycle exclusion follows from
-`TB-R1`--`TB-R7` alone.
+`TB-R1`--`TB-R8` alone.
 
 ## Source Map
 
@@ -1042,3 +1192,4 @@ kernel, global split-cover theorem, or positive-cycle exclusion follows from
 | `TB-R5` | Apéry identity `SDP-R18.4`--`SDP-R18.9`; reciprocal Eisenstein irreducibility; resultant Bézout identities |
 | `TB-R6` | `RE-R4`; `RBN-R3`, `RBN-R5`, and `RBN-R7`; reciprocal binomial quotient; local resultant lengths |
 | `TB-R7` | `IA-R2.10`; `AOP-R7.2`; exact modular polynomial identities (TB-R7.3)--(TB-R7.8) |
+| `TB-R8` | [IA 16 open-return audit](../IA16-open-return-audit.md); `OAC-R19.7`; flat-core identity (TB-C.4); reciprocal Eisenstein irreducibility; resultant Bézout identity; discrete Parseval and GM--QM |

@@ -1,6 +1,6 @@
 # Order-Apéry Carry Results
 
-Date: 2026-08-04; maintained through 2026-08-15
+Date: 2026-08-04; maintained through 2026-09-05
 
 Status: active standalone results layer; no complete positive-cycle
 exclusion claimed
@@ -13,7 +13,8 @@ the coprime SDP and noncoprime SDN theorem libraries. Chronology and rejected
 overstatements are recorded in the
 [`work ledger`](./order-apery-carry-work.md) and
 the proof audits, most recently the
-[`coprime-boundary audit`](./OAC-coprime-boundary-audit.md).
+[`coprime-boundary audit`](./OAC-coprime-boundary-audit.md), and the
+[`IA 16 open-return audit`](../IA16-open-return-audit.md).
 
 ## 1. Setting And Notation
 
@@ -1612,6 +1613,574 @@ the parent bit to be one and the child bit to be zero, proving
 their containment are supplied. It does not produce a comparable lower rung,
 prove `MCC`, or treat incomparable rung pairs.
 
+## OAC-R19. Coprime Quotient--Filter Spectrum And Bottom-Mass Exclusion
+
+**Status: The complement and bottom-spectrum statements are proved on every
+positive coprime row. The cycle quotient sieve and row-exclusion consequences
+are proved under the complete cycle-facing hypotheses of `AOP-R8` and
+`SDP-R18l`, including the imported Hercher--Bařina chain and the verified
+basin below $2^{71}$.**
+
+Assume $d=1$. Let $\mathcal L_{u,z}$ be the normalized legal-profile set,
+let $w(L)$ be the associated rooted word, and put
+
+```math
+\mathcal Z_{u,z}
+:=\{L\in\mathcal L_{u,z}:D\mid\rho(w(L))\}.
+```
+
+Also put
+
+```math
+P:=P_{u,z}=\mathbb Z_{\ge0}\setminus\langle u,z\rangle,
+\qquad
+W_{u,z}:=S_+(P),
+```
+
+and let $\mathcal U(P)$ be the family of upper filters of $P$, including
+$\varnothing$ and $P$. Put
+$S_+(\mathcal U(P)):=\{S_+(F):F\in\mathcal U(P)\}$. For
+$L\in\mathcal L_{u,z}$ put $F_L:=P\setminus I(L)$. Then `TFT-R6.2` and the
+positive endpoint-difference identity give
+
+```math
+\boxed{
+\rho(w(L))=3^u-2^u+4S_+(F_L).}
+\tag{OAC-R19.1}
+```
+
+For $x\in\mathbb Z_{>0}$ define the theorem-local filter target
+
+```math
+\operatorname{FiltMass}_{u,z}(x)
+:=\frac{xD-(3^u-2^u)}4.
+\tag{OAC-R19.2}
+```
+
+If $D\mid\rho(w(L))$ and $x=\rho(w(L))/D$, then
+
+```math
+\boxed{x\equiv3\pmod4,}
+\tag{OAC-R19.3}
+```
+
+so $\operatorname{FiltMass}_{u,z}(x)\in\mathbb Z$. Conditional on the
+cycle-facing imports, put
+
+```math
+B:=2^{71},
+\qquad
+U:=\left\lfloor\frac{\rho_{\mathrm{mech}}(n,u)}D\right\rfloor,
+```
+
+```math
+\mathscr X_{u,z}^{\mathrm{cyc}}
+:=
+\left\{
+x\in\mathbb Z_{>0}:
+B\le x\le U,
+\ xD\ge3^u-2^u,
+\ x\equiv3\pmod4,
+\ 3\nmid x
+\right\}.
+\tag{OAC-R19.4}
+```
+
+The map $L\mapsto\rho(w(L))/D$ restricts to a bijection
+
+```math
+\boxed{
+\mathcal Z_{u,z}
+\longleftrightarrow
+\left\{
+x\in\mathscr X_{u,z}^{\mathrm{cyc}}:
+\operatorname{FiltMass}_{u,z}(x)
+\in S_+(\mathcal U(P))
+\right\}.}
+\tag{OAC-R19.5}
+```
+
+For each $x$ on the right, integer-mass injectivity gives at most one upper
+filter. Moreover,
+
+```math
+\boxed{x\equiv7\text{ or }11\pmod{12},
+\qquad x\ge B+3.}
+\tag{OAC-R19.6}
+```
+
+The ambient minimal elements of the gap poset are
+
+```math
+\boxed{\operatorname{Min}_{\Gamma}(P)=\{1,\ldots,z-1\}.}
+\tag{OAC-R19.7}
+```
+
+For $1\le g<z$, let $(a_g,b_g)$ be the canonical Frobenius coordinates,
+
+```math
+g=uz-a_gu-b_gz,
+\qquad
+a_g\equiv-u^{-1}g\pmod z,
+\qquad
+1\le a_g<z,
+```
+
+```math
+b_g=u-\frac{a_gu+g}{z}.
+\tag{OAC-R19.8}
+```
+
+**Bound Result.** With $\varepsilon_{n,u}=n-u\log_2 3$,
+
+```math
+\boxed{
+24s_+(g)
+=3^u\,2^{
+\left(a_g\varepsilon_{n,u}-g\log_2(3/2)\right)/z},
+\qquad
+\frac{3^u}{36}<s_+(g)<\frac{2^n}{24}.}
+\tag{OAC-R19.9}
+```
+
+For $1\le k\le z-1$, the exact bottom-spectrum minimum
+$\widetilde{\mathcal E}_k^{\mathrm S}$ of `OAC-R7` satisfies
+
+```math
+\boxed{
+\widetilde{\mathcal E}_k^{\mathrm S}(n,u)
+>
+\frac{3^u}{36}
+\sum_{r=1}^{k}2^{r\log_2(3/2)/z}
+>
+\frac{k3^u}{36}.}
+\tag{OAC-R19.10}
+```
+
+Every cycle-facing ideal therefore satisfies
+
+```math
+\boxed{
+S_+(I)\ge\widetilde{\mathcal E}_{934}^{\mathrm S}(n,u),
+\qquad
+E(I)\ge\widetilde{\mathcal E}_{933}^{\mathrm S}(n,u).}
+\tag{OAC-R19.11}
+```
+
+In particular,
+
+```math
+\boxed{
+\begin{aligned}
+\widetilde{\mathcal E}_{933}^{\mathrm S}(n,u)\ge D
+&\Longrightarrow\mathrm{ER}\text{ on row }(n,u),\\
+\varepsilon_{n,u}
+\le
+\log_2\!\left(1+\frac{933}{36}\right)
+=4.750427853\ldots
+&\Longrightarrow\mathrm{ER}\text{ on row }(n,u).
+\end{aligned}}
+\tag{OAC-R19.12}
+```
+
+Define
+
+```math
+X_{u,z}^{\mathrm{cyc,lo}}
+:=
+\min\left\{
+x\in\mathbb Z_{>0}:
+xD\ge3^u-2^u,
+\ x\ge B,
+\ x\equiv3\pmod4,
+\ 3\nmid x
+\right\}.
+\tag{OAC-R19.13}
+```
+
+**Bound Result.** The row-exclusion criteria are
+
+```math
+\boxed{
+\rho_{\mathrm{mech}}-X_{u,z}^{\mathrm{cyc,lo}}D
+<4\widetilde{\mathcal E}_{934}^{\mathrm S}(n,u)
+\Longrightarrow
+\text{no cycle-facing full-zero legal profile exists},}
+\tag{OAC-R19.14}
+```
+
+and the coarser explicit sufficient condition
+
+```math
+\boxed{
+9\left(\rho_{\mathrm{mech}}-(2^{71}+3)D\right)
+\le934\,3^u
+\Longrightarrow
+\text{no cycle-facing full-zero legal profile exists}.}
+\tag{OAC-R19.15}
+```
+
+**Proof.** Equation (OAC-R19.1) follows by writing
+$\rho_{\mathrm{mech}}=(3^u-2^u)+4W_{u,z}$ and using
+$P=I(L)\sqcup F_L$. Reduction modulo $4$ gives
+$D\equiv-3^u$ and $3^u-2^u\equiv3^u$, so
+$xD\equiv3^u\pmod4$ is equivalent to (OAC-R19.3). The verified basin gives
+$x\ge B$, `AOP-R8` gives $3\nmid x$, and the mechanical ceiling gives
+$x\le U$. Conversely, an upper-filter mass in (OAC-R19.5) has legal ideal
+complement and (OAC-R19.1) gives its positive zero numerator $xD$.
+Coprimality makes every length-$n$, weight-$u$ word primitive. This proves
+the bijection. Combining (OAC-R19.3) with $3\nmid x$ gives the two residue
+classes modulo $12$; since $B\equiv8\pmod{12}$, it also gives
+$x\ge B+3$.
+
+Every $1\le g<z$ has no positive $u$- or $z$-predecessor and is minimal.
+If $g\ge z$ is a gap, then $g-z$ is a nonnegative gap and is a predecessor,
+which proves (OAC-R19.7). From (OAC-R19.8),
+
+```math
+\log_2(24s_+(g))
+=u+a_g+b_g\log_2(3/2)
+=u\log_2 3
++\frac{a_g\varepsilon_{n,u}-g\log_2(3/2)}z.
+```
+
+This proves the identity in (OAC-R19.9). Its bounds use
+$a_g\varepsilon_{n,u}>0$, $0<g<z$, and $a_g<z$. Dropping the positive
+$a_g\varepsilon_{n,u}$ term shows that the smallest possible sum of $k$
+distinct lower bounds occurs at $g=z-k,\ldots,z-1$, proving
+(OAC-R19.10).
+
+The `SDP-R18l` floor gives at least $934$ ambient bottom cells in every
+cycle-facing ideal. Their mass and `OAC-R4.1` prove (OAC-R19.11).
+Since $D=3^u(2^{\varepsilon_{n,u}}-1)$, (OAC-R19.10) proves
+(OAC-R19.12). Finally, a cycle quotient $x\ge X_{u,z}^{\mathrm{cyc,lo}}$
+would give
+
+```math
+\rho_{\mathrm{mech}}-X_{u,z}^{\mathrm{cyc,lo}}D
+\ge\rho_{\mathrm{mech}}-xD
+=4S_+(I)
+\ge4\widetilde{\mathcal E}_{934}^{\mathrm S}(n,u),
+```
+
+contradicting (OAC-R19.14). The strict lower bound
+$S_+(I)>934\,3^u/36$ and $x\ge2^{71}+3$ prove the coarser condition.
+$\square$
+
+**Discussion.** The complement identity is target-covariant. Its
+zero-specific content enters only through the actual-state restrictions and
+the cycle-facing bottom-count floor. The theorem does not prove `MCC` or
+exclude rows outside its displayed inequalities.
+
+## OAC-R20. Abstract Exposure Does Not Force Neutral Descent
+
+**Status: Proved for finite weighted distributive lattices; this is a method
+countertheorem, not a counterexample to `MCC` on the Collatz legal lattice.**
+
+For each $b\ge3$, take an antichain with weights
+$2,4,\ldots,2^b$ and put
+
+```math
+D_b:=2^{b+1}-5,
+\qquad
+G_b:=3.
+\tag{OAC-R20.1}
+```
+
+Its full ideal has mass $D_b+G_b$ and exposure $D_b+1\ge D_b$. Every atom
+is a distinct unit modulo the odd integer $D_b$, but no nonempty proper upper
+filter has mass divisible by $D_b$. Consequently,
+
+```math
+\boxed{
+\text{exposure}
++\text{arbitrarily many distinct unit atoms}
+\not\Longrightarrow
+\text{neutral descent}.}
+\tag{OAC-R20.2}
+```
+
+For $b=3$, the same witness has prime modulus $D_b=11$ and weights
+$\{2,4,8\}$.
+
+**Proof.** The full mass is $2^{b+1}-2=D_b+3$, and deleting the least atom
+leaves $D_b+1$. Every proper filter mass is even and at most
+$D_b+1<2D_b$. The only possible positive multiple of $D_b$ in that interval
+is the odd number $D_b$, so none occurs. $\square$
+
+## OAC-R21. Legal Exposure Alone Does Not Force Bottom-Minimal Descent
+
+**Status: Proved by an explicit positive coprime Collatz-legal ideal. This is
+an ambient legal-geometry counterexample; the ideal is neither asserted
+cycle-facing nor full zero, so it does not refute `BMC` or `MCC`.**
+
+On the row
+
+```math
+(n,u,z)=(13,8,5),
+\qquad
+D=2^{13}-3^8=1631,
+```
+
+the legal bridge
+
+```math
+L=(0,0,1,1,2,2,2,3,0)
+```
+
+has gap composition $(0,0,0,0,1,0,0,4)$ and ideal
+
+```math
+I=\{1,2,3,4,6,7,9,11,12,14,19\}.
+```
+
+Its normalized positive cell masses, in the displayed ideal order, are
+
+```math
+(288,243,256,216,192,162,144,128,108,96,64),
+```
+
+and hence
+
+```math
+S_+(I)=1897,
+\qquad
+\operatorname{Min}(I)=\{1,2,3,4\},
+\qquad
+E(I)=1897-216=1681>D.
+\tag{OAC-R21.1}
+```
+
+Nevertheless,
+
+```math
+\boxed{
+\nexists X\subseteq\operatorname{Min}(I):
+0<S_+(X)<S_+(I),
+\quad
+S_+(X)\equiv S_+(I)\pmod D.}
+\tag{OAC-R21.2}
+```
+
+**Proof.** Here $S_+(I)\equiv266\pmod{1631}$, while the total bottom mass
+is $1003<1631$. Thus any qualifying $X$ would have $S_+(X)=266$. No
+singleton bottom mass is $266$, and every subset of size at least two has
+mass at least $216+243=459$. Hence no such subset exists. $\square$
+
+**Compute Support.** The exact bridge, ideal, mass, minima, and all $15$
+nonempty bottom subsets were independently replayed in
+[`oac-bs-c1-20260905-counterexample.json`](../../../../working_data/oac-bs-c1-20260905-counterexample.json);
+the complete finite operational record is
+[`oac-bs-c1-20260905-manifest.md`](../../../../working_data/oac-bs-c1-20260905-manifest.md).
+
+## OAC-R22. First Basin-Surviving Row Is Exposed But Generator-Unexcluded
+
+**Status: Proved for the displayed first basin-surviving strict upper-record
+row. The row is not asserted to have prime determinant.**
+
+**Bound Result.** On the `CCA-R11` row
+
+```math
+(n,u,z)=(217976794617,137528045312,80448749305),
+```
+
+let $delta:=2^{\varepsilon_{n,u}}-1=D/3^u$ and
+$X_{\mathrm{lo}}:=2^{71}+3$. Then
+
+```math
+X_{\mathrm{lo}}\delta>2.1218888209\times10^9>1,
+\qquad
+m_{\mathrm{mech}}-X_{\mathrm{lo}}
+>34436597417287077393149,
+\tag{OAC-R22.1}
+```
+
+so $X_{\mathrm{lo}}=X_{u,z}^{\mathrm{cyc,lo}}$ and the actual quotient
+window is nonempty. Moreover,
+
+```math
+\varepsilon_{n,u}<1.296484925664\times10^{-12}
+<\log_2\!\left(1+\frac{933}{36}\right),
+\tag{OAC-R22.2}
+```
+
+hence ER holds, while
+
+```math
+\boxed{
+\frac{\rho_{\mathrm{mech}}-X_{\mathrm{lo}}D-4
+\widetilde{\mathcal E}^{\mathrm S}_{934}}D
+>34436597244065219131305.58>0.}
+\tag{OAC-R22.3}
+```
+
+Thus the exact generator-window exclusion `OAC-R19.14` does not fire on this
+row.
+
+**Proof.** Directed evaluation of the continued-fraction row gives
+
+```math
+8.9865487086219626068977559542\times10^{-13}
+<\delta
+<8.9865487086219626068977559543\times10^{-13}.
+```
+
+Since $X_{\mathrm{lo}}\equiv11\pmod{12}$ and
+$X_{\mathrm{lo}}D>3^u>3^u-2^u$, it is the least admissible cycle quotient.
+The established strict bound
+$m_{\mathrm{mech}}>3.67977806587219\times10^{22}$ gives (OAC-R22.1).
+Equation (OAC-R22.2) and `OAC-R19.12` give ER. Finally, `OAC-R19.9` yields
+
+```math
+\frac{4\widetilde{\mathcal E}^{\mathrm S}_{934}}D
+<\frac{934}{6}\frac{2^{\varepsilon_{n,u}}}
+{2^{\varepsilon_{n,u}}-1}
+<173221858261843.414.
+```
+
+Subtracting this from the first margin in (OAC-R22.1) proves
+(OAC-R22.3). $\square$
+
+**Compute Support.** The $512$-bit outward-rounded certificate and all
+endpoints are
+[`oac-hg1-20260905-certificate.json`](../../../../working_data/oac-hg1-20260905-certificate.json);
+the operational scope is
+[`oac-hg1-20260905-manifest.md`](../../../../working_data/oac-hg1-20260905-manifest.md).
+
+## OAC-R23. Exact Two-Run Resultant Frontier
+
+**Status: Proved on every positive coprime row satisfying the displayed
+threshold hypothesis, with an exhaustive directed specialization on the
+first basin-surviving strict upper-record row.**
+
+For
+
+```math
+X_\ell:=\{1\}\cup[\ell,z-1]_{\mathbb Z},
+\qquad
+3\le\ell\le z-1,
+```
+
+put
+
+```math
+\begin{aligned}
+B_{u,z}&:=1+2^{-2/u}+2^{-4/u}+2^{-2z/u},\\
+T_{n,u}&:=\left(\frac D{2^z}\right)^{2/u},\\
+A_{n,u}&:=T_{n,u}-B_{u,z}.
+\end{aligned}
+```
+
+**Bound Result.** If $0<A_{n,u}<1$, then the exact real transition is
+
+```math
+\theta_{n,u}:=-\frac u2\log_2 A_{n,u},
+```
+
+and
+
+```math
+\boxed{
+2^z\operatorname{SqAv}_u(X_\ell)^{u/2}\ge D
+\iff
+\ell\le\theta_{n,u}.}
+\tag{OAC-R23.1}
+```
+
+On
+
+```math
+(n,u,z)=(217976794617,137528045312,80448749305),
+```
+
+the complete integer frontier is
+
+```math
+\boxed{
+\begin{aligned}
+2^z\operatorname{SqAv}_u(X_\ell)^{u/2}&\ge D,
+&&3\le\ell\le58311678777,\\
+2^z\operatorname{SqAv}_u(X_\ell)^{u/2}&<D,
+&&58311678778\le\ell\le z-1.
+\end{aligned}}
+\tag{OAC-R23.2}
+```
+
+More generally, let $(n_k,u_k,z_k,D_k)$ be positive coprime rows such that
+
+```math
+u_k\longrightarrow\infty,
+\qquad
+\frac{z_k}{u_k}\longrightarrow
+\alpha:=\log_2\!\left(\frac32\right),
+\qquad
+D_k^{1/u_k}\longrightarrow3.
+```
+
+If $\ell_k/z_k\to s\in(0,1)$, then
+
+```math
+\lim_{k\to\infty}\frac1{u_k}
+\log_2\!\left(
+\frac{2^{z_k}\operatorname{SqAv}_{u_k}(X_{\ell_k})^{u_k/2}}
+{D_k}
+\right)
+=\frac12\log_2\!\left(3+2^{-2\alpha s}+\frac49\right)-1.
+\tag{OAC-R23.3}
+```
+
+Its unique zero is
+
+```math
+s_*
+=\frac{\log_2(9/5)}{2\log_2(3/2)}
+=0.724830143393\ldots.
+\tag{OAC-R23.4}
+```
+
+Thus the `TB-R8` bound is asymptotically non-firing for $s<s_*$ and strictly
+excludes a zero of this two-run form for $s>s_*$. No conclusion is asserted
+at $s=s_*$.
+
+**Proof.** Here
+
+```math
+\operatorname{SqAv}_u(X_\ell)=B_{u,z}+2^{-2\ell/u}.
+```
+
+Taking the positive power $2/u$ shows that the left side of (OAC-R23.1) is
+at least $D$ exactly when $2^{-2\ell/u}\ge A_{n,u}$, proving the threshold
+formula and monotonicity. On the displayed row, $512$-bit outward rounding
+gives
+
+```math
+\log_2\!\left(
+\frac{2^z\operatorname{SqAv}_u(X_{58311678777})^{u/2}}D
+\right)>0.03986725839755499807,
+```
+
+and
+
+```math
+\log_2\!\left(
+\frac{2^z\operatorname{SqAv}_u(X_{58311678778})^{u/2}}D
+\right)<-0.09902163015128415224.
+```
+
+Monotonicity proves (OAC-R23.2). Under the asymptotic hypotheses,
+$T_{n_k,u_k}\to4$, $B_{u_k,z_k}\to31/9$, and hence
+$A_{n_k,u_k}\to5/9$. Direct division by $u_k$ gives (OAC-R23.3); solving
+its zero gives (OAC-R23.4). $\square$
+
+**Compute Support.** The complete directed certificate is
+[`oac-rf1-20260905-certificate.json`](../../../../working_data/oac-rf1-20260905-certificate.json),
+and the exact run scope is
+[`oac-rf1-20260905-manifest.md`](../../../../working_data/oac-rf1-20260905-manifest.md).
+
+**Discussion.** The non-firing side of the frontier consists of ambient
+minimal-layer ideals, not proved zeros. It is a sharp method-capacity
+boundary for `TB-R8`, not evidence that such zero ideals exist.
+
 ## 3. Consequences And Exact Remaining Boundary
 
 The proved common spine is
@@ -1709,6 +2278,11 @@ The repository-result dependency map is:
 | OAC-R16 | OAC-R5 at the shifted threshold and OAC-R13 unit-carry obstruction |
 | OAC-R17 | OAC-R3 normalized column expansion, OAC-R2 rung ladder, SDP-R18l support floor, OAC-R4.3 no-wrap bound, and CCA-R11.1 record row |
 | OAC-R18 | SDP-R18g.10 root ladder, OAC column containment, physical prefix counts, and the finite parity-cylinder theorem R1 |
+| OAC-R19 | [IA 16 open-return audit](../IA16-open-return-audit.md); TFT-R6.2, the positive endpoint-difference identity, OAC-R4/OAC-R7, AOP-R8, and the complete SDP-R18l cycle-facing imports |
+| OAC-R20 | [IA 16 open-return audit](../IA16-open-return-audit.md); direct finite-antichain construction and parity |
+| OAC-R21 | Exact legal bridge/ideal/mass construction and exhaustive bottom-subset certificate |
+| OAC-R22 | CCA-R11.1, OAC-R19.9/OAC-R19.12--OAC-R19.14, and directed MPFR arithmetic |
+| OAC-R23 | TB-R8.2--TB-R8.3, direct monotonic threshold algebra, and directed MPFR arithmetic |
 
 The cycle-facing coprime clause of OAC-R4 transitively uses Brox's descent
 bound, the Rhin/Simons--de Weger determinant estimate, Hercher's odd-member

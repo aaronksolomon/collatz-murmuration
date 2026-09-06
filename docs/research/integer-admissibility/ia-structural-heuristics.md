@@ -1,23 +1,18 @@
 # IA Structural Principles And Heuristics
 
-Date: 2026-08-26
+Date: 2026-09-04
 
 Status: maintained high-level heuristic register; not a theorem, direction
 epoch, computation authorization, proof-complexity lower bound, or state-packet
 revision
 
-This document preserves recurring program-level principles across direction
-epochs. It separates exact supporting boundaries from extrapolative research
-heuristics and operational safeguards. Exact claims remain authoritative only
-in their source results files and the
-[`theory result index`](../theory-result-index.md). This register is
-non-governing and does not mirror the active IA epoch or work order.
-
-The closest predecessors are the
-[`Packet-13.3 unification return`](./snapshots/IA-SP13.3-unification-return-20260822.txt),
-the [`row-scale transiation synthesis`](./snapshots/ia-row-transition-2026-08-24.md),
-and the [`hard-edge reset`](./snapshots/ia-hard-edge-reset-2026-08-25.md).
-Those dated artifacts remain unchanged.
+This non-governing register separates persistent exact boundaries, heuristics,
+and method rules across IA epochs. Exact claims remain authoritative only in
+their source results and the
+[`theory result index`](../theory-result-index.md). Its frozen predecessors
+are the [unification](./snapshots/IA-SP13.3-unification-return-20260822.txt),
+[row-transition](./snapshots/ia-row-transition-2026-08-24.md), and
+[hard-edge](./snapshots/ia-hard-edge-reset-2026-08-25.md) syntheses.
 
 ## 1. Status And Zero-Fiber Context
 
@@ -41,24 +36,16 @@ D=2^n-3^u>1,\qquad
 \tag{IA-SH.1}
 ```
 
-Global proof that $\mathcal Z_{u,z}=\varnothing$ on every cycle-facing row is
-the desired conclusion. The methodological warning below concerns an empty
-finite calibration population or an empty diagnostic relation being mistaken
-for an independent mechanism. It does not treat global zero-fiber emptiness
-as vacuous.
-
-Similarly, an exact equivalence or reconstruction theorem can be valuable
-infrastructure. It becomes tautological for exclusion only when the proposed
-argument does nothing beyond decode the original endpoint condition in new
-coordinates.
+The target is $\mathcal Z_{u,z}=\varnothing$ on every cycle-facing row.
+Calling an empty finite calibration relation vacuous does not call that global
+claim vacuous. Likewise, an exact coordinate theorem is useful infrastructure;
+it becomes tautological only when exclusion merely decodes the endpoint again.
 
 ## 2. One Obstruction, Several Exact Presentations
 
-**Working heuristic, with exact instances.** Many apparently different IA
-walls are presentations or projections of one zero-fiber condition rather
-than independent constraints. Exact examples include affine splitting,
-endpoint divisibility, cut convolution, displacement closure, and carry or
-rank reconstruction in their separately proved scopes.
+**Working heuristic, with exact instances.** Affine splitting, endpoint
+divisibility, cut convolution, displacement closure, phase lift, and carry or
+rank reconstruction often present or project one zero-fiber condition.
 
 The safe inference is
 
@@ -69,26 +56,19 @@ The safe inference is
 \tag{IA-SH.2}
 ```
 
-Before combining two constraints, one must identify an independence theorem,
-a noninvertible information loss with a quantified closure bridge, or a new
-inequality not obtained by substitution through the existing equivalence.
-
-**Exact anchors.** `XRS-R22` gives the exact physical-cut endpoint
-convolution; `XRS-R23` reconstructs a fixed-signature block from its exact
-endpoint states; `XRS-R24` proves that all scalar cut correlations are the
-same endpoint-count function. `BHC-R12` reconstructs the word, cofactor, and
-orbit from the complete cyclic carry-rank vector.
+Combining views requires an independence theorem, quantified harmless
+information loss, or a genuinely new inequality. Exact anchors are
+`XRS-R22`--`XRS-R24` (cut equivalence and reconstruction), `XRS-R35`
+(complete address traversal), `XRS-R40` (full-$D$ rejection and exact phase
+lift), and `BHC-R12` (complete cyclic-rank reconstruction).
 
 ## 3. Inverse Occam And Hard-Corner Preservation
 
-**Working heuristic, delimited by proved closures.** This is not the claim
-that a conceptually simple closing theorem is impossible. It is the observed
-failure of simplicity as a default model for the *state retained by an
-intermediate reduction*. Within the developed method classes, fixed or
-sublinear span, bounded rank, bounded backward-state multiplicity, fixed
-modulus, bounded-depth local data, and target-blind aggregate statistics have
-each discarded a necessary part of the distinguished coupling or failed to
-close it.
+**Working heuristic, delimited by proved method bounds.** A simple closing
+theorem remains possible; simple *intermediate state* repeatedly fails.
+Fixed/sublinear span, bounded rank or backward multiplicity, proper factors,
+bounded-depth local data, and target-blind aggregates lose necessary coupling
+or fail to close it.
 
 The surviving interface is the hard corner
 
@@ -106,8 +86,7 @@ The surviving interface is the hard corner
 \tag{IA-SH.3}
 ```
 
-**Method rule.** A simple summary is admissible only if it does at least one
-of the following:
+**Method rule.** A simple summary must do at least one of the following:
 
 1. preserves (IA-SH.3);
 2. quantifies exactly what it loses and proves that the loss is harmless for
@@ -117,21 +96,19 @@ of the following:
 4. proves a delimited impossibility theorem for a formally closed method
    class.
 
-The principle recommends a *simple theorem controlling a complex state*, not
-the accumulation of untyped coordinates.
+The aim is a simple theorem controlling a complex state, not more untyped
+coordinates. `XRS-R18`, `XRS-R21`, and `EIS-R3` close earlier bounded or
+target-blind reductions. `XRS-R41` permits unbounded freedom below full-$D$
+width without a supercritical edge; `XRS-R42` forces injectivity for its
+all-target homomorphic occupancy quotients; `XRS-R43` supplies aligned
+two-root no-contraction. Prime $D$ removes proper-factor carry. These are
+scoped method bounds: the scalable families miss the cycle window, and none
+is a fixed-zero proof-complexity theorem.
 
-**Exact anchors.** `XRS-R18` excludes fixed and sublinear fixed-ray cores in
-its stated families; `XRS-R21` disproves a height-independent bound on exact
-backward-trace multiplicity; `EIS-R3` proves target-blindness of unanchored
-fiber summaries; and `BHC-R12` proves linear cardinality information for the
-complete cyclic rank family. `RWZ-R30` supplies a separate conditional
-terminal rank-amplification law, not a general proof-complexity bound.
+## 4. Decision Frontier: Failure Poles And Exact Middle
 
-## 4. Empty-Or-Tautological Hard-Corner Failure
-
-**Working heuristic, with an exact current model.** A proposed distinguishing
-metric aimed directly at the hardest target commonly approaches one of two
-uninformative limits:
+**Working heuristic, now with an exact middle.** A proposed metric often
+approaches one of two uninformative limits:
 
 ```math
 \begin{array}{rcl}
@@ -145,14 +122,20 @@ uninformative limits:
 \tag{IA-SH.4}
 ```
 
-This is not asserted as an exhaustive dichotomy for every possible summary.
-The desired object lies between the two limits: it is genuinely lossy but
-retains a proved zero-facing consequence strong enough for closure.
+These are failure poles, not a dichotomy. A sound summary or adaptive
+transcript now has four principal dispositions:
 
-For a candidate summary $Q:\mathcal A\to\mathcal Q$, distinguish three
-failure modes.
+```math
+\boxed{
+\text{proper rejection},\quad
+\text{target alias},\quad
+\text{sound non-firing},\quad
+\text{reconstruction}.}
+\tag{IA-SH.4a}
+```
 
-### 4.1 Calibration emptiness
+Proper rejection is genuinely lossy, but advances zero exclusion only when
+zero is proved to enter the rejected class on every relevant row.
 
 If the finite calibration domain contains no zero,
 
@@ -161,12 +144,9 @@ If the finite calibration domain contains no zero,
 \tag{IA-SH.5}
 ```
 
-then a property evaluated only on zero-activated records has no positive
-calibration witness. Its empty relation may check implementation consistency,
-but it cannot reveal a zero-fiber scale law. Target-parametric or translated-
-label controls are required before interpreting the metric.
-
-### 4.2 Exact restatement or reconstruction
+then a zero-activated statistic lacks positive calibration; use matched
+targets or translated labels. If $Q$ is invariant under a target-moving
+symmetry, it cannot distinguish zero (`EIS-R3`, `XRS-R24`).
 
 If the endpoint predicate factors exactly through $Q$,
 
@@ -175,64 +155,89 @@ If the endpoint predicate factors exactly through $Q$,
 \tag{IA-SH.6}
 ```
 
-then $Q$ is a valid coordinate system. Exclusion advances only if an
-independent theorem restricts the attainable $Q$-values so that $F(Q)=0$;
-reevaluating $F$ is a restatement. The risk is strongest when $Q$ reconstructs
-$L$ or the complete orbit state.
+then exclusion needs an independent restriction forcing $F(Q)=0$; evaluating
+$F$ again is a restatement. Properness is transcript-level: individually
+lossy observations may jointly reconstruct $L$, phase, or orbit.
 
-### 4.3 Target-phase loss
+`TFT-R1`--`TFT-R13` exhibit the missing middle exactly. Cell transcripts have
+ideal-interval fibers and sound mass-envelope rejection. Root and bounded-
+depth families exclude targets without reconstructing every bridge; decision
+value, deficit duality, exact adversary, and fixed pivots delimit success.
 
-If $Q$ is invariant under a symmetry that moves the labeled endpoint residue,
-then $Q$ alone cannot distinguish zero. `EIS-R3` proves this for unanchored
-fiber multiplicities, collision moments, entropy, support size, and Fourier
-magnitudes. `XRS-R24` proves the corresponding ambient phase firewall for the
-two factors of the exact cut convolution.
+This resolves one old uncertainty: useful lossy target exclusion exists. The
+remaining obstruction is zero-selectivity. On the complete prime row
+$(22,13,9)$, zero and a matched nonzero hole both defeat every mass-miss tree
+through depth six. Lossy target exclusion therefore does not imply uniform
+zero-selective exclusion.
 
-### 4.4 Exact current instance
-
-For every physical cut $j$, `XRS-R24` proves
+The complementary exact controls remain:
 
 ```math
-\operatorname{CutCorr}_j(\zeta)
-=N_{\mathrm{can},D}(\zeta)
-=\operatorname{CutCorr}_k(\zeta),
+\operatorname{CutCorr}_j(\zeta)=N_{\mathrm{can},D}(\zeta)
+=\operatorname{CutCorr}_k(\zeta).
 \tag{IA-SH.7}
 ```
 
-and
-
 ```math
 N_{\rho,D}^{\mathrm{root}}(0)<n
-\iff
-N_{\rho,D}^{\mathrm{root}}(0)=0
-\iff
-\mathcal Z_{u,z}=\varnothing.
+\iff N_{\rho,D}^{\mathrm{root}}(0)=0
+\iff\mathcal Z_{u,z}=\varnothing.
 \tag{IA-SH.8}
 ```
 
-Thus the D1 inequality would be a complete exclusion if proved
-independently, but recutting it is only a change of coordinates. On a
-zero-free row, $\operatorname{TgtComp}_0=0$ because every zero-target
-continuation row is empty. `XRS-R23` and `BHC-R12` give the complementary
-reconstruction limit: exact seam states and complete cyclic ranks already
-contain the word.
+`XRS-R24` identifies every scalar cut correlation with the same endpoint-count
+function and makes $N_{\rho,D}^{\mathrm{root}}(0)<n$ equivalent to zero-fiber
+emptiness. An independent proof of that inequality would close exclusion;
+recutting it does not. Exact seam states, the anchored Hasse-difference field,
+and complete cyclic ranks recover the endpoint map or word (`XRS-R23`,
+`EIS-R35c`, `BHC-R12`).
 
-## 5. Constraint Severity And Target Identifiability
+## 5. Target-Fiber Stratification, Severity, And Complexity
 
-**Working heuristic, not a proof-difficulty theorem.** The research repeatedly
-shows a tension between the apparent severity of necessary conditions and the
-ability of a tractable statistic to identify the distinguished zero. Let
+### 5.1 Two exact hole layers
+
+Put $W_{u,z}:=S_+(P)$ and
+$S_+(J(P)):=\{S_+(I):I\in J(P)\}$. Under $W_{u,z}<D$, `TFT-R6` and
+`TFT-R10` give the exact decomposition
+
+```math
+\begin{aligned}
+(\mathbb Z/D\mathbb Z)\setminus E_D(J(P))
+={}&\mathcal H_{\mathrm{root}}(u,z)\sqcup\mathcal H_{\mathrm{res}}(u,z),\\
+\mathcal H_{\mathrm{root}}(u,z)
+:={}&\{1+\kappa_Dt\pmod D:W_{u,z}<t<D\},\\
+\mathcal H_{\mathrm{res}}(u,z)
+:={}&\{1+\kappa_Dt\pmod D:
+0\le t\le W_{u,z},\ t\notin S_+(J(P))\}.
+\end{aligned}
+\tag{IA-SH.8a}
+```
+
+The first layer is a root-hull miss; the second consists of legality holes
+inside that hull. In the prime-typed $100\le n\le1000$ panel, zero lies in the
+first layer on $275$ of $392$ rows, with both outcomes in every century bin.
+Proper depth-two/three certificates expose thin residual layers, while zero
+and a matched hole survive every tested depth-six tree. This is finite
+structure, not a scale law.
+
+An excluded target has no ideal and cannot supply neutral descent. That route
+still needs a target-preserving legal map or a theorem forcing every zero ideal
+to have a proper zero subideal; multiplicity, translation, and generic holes
+do not provide it.
+
+### 5.2 Severity versus identifiability
+
+For successively stronger proved necessary conditions, write
 
 ```math
 \mathcal L_{u,z}=\mathcal S_0
 \supseteq\mathcal S_1
 \supseteq\cdots\supseteq\mathcal S_m
-\supseteq\mathcal Z_{u,z},
+\supseteq\mathcal Z_{u,z}.
 \tag{IA-SH.9}
 ```
 
-where each $\mathcal S_i$ imposes an additional proved necessary condition
-for a hypothetical zero. Then even extreme attrition gives only
+Even extreme attrition gives only
 
 ```math
 \frac{|\mathcal S_m|}{|\mathcal L_{u,z}|}\ll1
@@ -241,81 +246,66 @@ for a hypothetical zero. Then even extreme attrition gives only
 \tag{IA-SH.10}
 ```
 
-Indeed, if a zero exists, the necessary conditions force it into the most
-exceptional surviving population. Constraint severity can therefore improve
-generic separation while making the remaining population more adversarial,
-more strongly correlated, and harder to study by averages.
-
-Three mechanisms make this tension precise enough to guide work:
-
-1. **Target sparsity.** `EIS-R10` proves
-   $N_{u,z}/D=2^{-c_*n+o(n)}$ on its near-critical families, but only a
-   target-specific gain exceeding the entropy-loss threshold empties the
-   integer hit count. Generic sparsity does not label zero.
-2. **Information concentration.** The complete retained target/cyclic state
-   can carry linearly growing cardinality information or give exact
-   reconstruction (`BHC-R12`, `XRS-R23`), while removing the absolute phase
-   destroys identifiability (`EIS-R3`, `XRS-R24`).
-3. **Calibration attrition.** As necessary conditions accumulate, finite
-   antecedent populations often become empty. This may be consistent with a
-   real obstruction, but it weakens empirical access to the conditional
-   geometry and does not prove an infinite-row law.
-
-The calibrated heuristic is therefore
+If a zero exists, these conditions force it into the exceptional survivor.
+`EIS-R10` makes generic sparsity exponential on its near-critical families,
+but only a target-specific gain beyond the entropy loss empties the hit count.
+Exact state concentrates information (`XRS-R23`, `BHC-R12`); deleting phase
+destroys identifiability (`EIS-R3`, `XRS-R24`); excessive conditioning may
+empty the calibration population.
 
 ```math
-\text{greater observed severity}
+\text{severity}\uparrow
 \Longrightarrow
-\begin{cases}
-\text{stronger elimination of generic objects},\\
-\text{greater need for target-specific, correlated information},
-\end{cases}
+(\text{generic attrition}\uparrow,\ \text{target-correlation need}\uparrow).
 \tag{IA-SH.11}
 ```
 
-not “greater severity automatically implies a shorter proof.” No monotone
-lower bound on proof length, time, or state complexity is claimed.
-Here “difficulty” means loss of discriminating power in the presently
-developed proof interfaces and the resulting need for more correlated,
-target-specific information—not an intrinsic complexity measure for proofs.
+This does not imply a shorter proof.
+
+### 5.3 Informational complexity
+
+`TFT-R13` supplies the fixed-pivot criterion; on the tested $(22,13,9)$ row it
+compresses the million-state depth-six adversaries into small pivot families.
+Large runtime or state count therefore does not prove intrinsic complexity.
+The live boundary begins where every fixed pivot fails and adaptive survival,
+target separation, or reconstruction must take over. “Difficulty” here means
+proved information loss or forced target/legal correlation inside a declared
+method class—not a lower bound on proof length, runtime, or unrestricted state
+complexity.
 
 ## 6. Adversarial Survivor Principle
 
-**Method rule.** Test a proposed theorem or summary first on the objects that
-survive the largest number of exact, nonredundant necessary conditions. An
-average-case trend is secondary unless a theorem transfers it to that
-survivor class.
+**Method rule.** Test first on objects surviving the strongest simultaneous,
+nonredundant conditions. Average trends are secondary without a transfer
+theorem.
 
-The adversarial domain is the intersection of the strongest simultaneously
-applicable conditions, not a list of separate stress panels. In particular,
-if determinant factorization removes a proposed state, then a factor-poor or
-prime determinant must be tested together with the exact Archimedean,
-legality, cyclic, and target-window restrictions. Naming that case as a side
-branch does not satisfy worst-case-first design when it is expected to be the
-hard survivor.
+For generic cycle exclusion the hard intersection contains prime $D$,
+full-$D$ phase, canonical/cyclic legality, correlated integral genealogy, and
+the exact Archimedean quotient window. Proper-factor carry is therefore a
+composite-row mechanism, not a generic escape.
 
-An adversarial pass should ask:
+Exact rows near $n\sim10^2$--$10^3$ are the local laboratory. A separate
+transport theorem must place any local mechanism in the prime/full-$D$/window
+intersection. Infinite prime supply is needed for an unconditional asymptotic
+prime-family claim, not a rowwise theorem conditional on prime $D$.
 
-1. Can two legal objects share the proposed summary but differ at the full-$D$
-   target?
-2. Does a symmetry preserve the summary while moving the zero label?
-3. Does the summary become constant, empty, or reconstructive after all
-   cycle-facing conditions are imposed?
-4. Can the first surviving counterexample be promoted into an exact method
-   boundary rather than hidden by a larger average?
-
-This principle explains why falsifying bounded or overly simple reductions is
-positive progress: it identifies which information the hard survivor still
-requires. It does not imply that every adversarial survivor approximates an
-actual integer cycle.
+The pass must test full-$D$ aliases and target-moving symmetries; distinguish
+proper rejection, non-firing, and transcript reconstruction; and preserve the
+first prime/window transport failure or counterexample as an exact method
+boundary. Falsifying a reduction identifies missing information; it does not
+make its survivor an integer cycle.
 
 ## 7. Row-Scale Transition Hypothesis
 
-**Open hypothesis.** Some exact target-preserving coordinate may undergo a
-large-row transition in codimension, rigidity, or state complexity. The
-transition need not be monotone in $n$ or occur at one universal threshold;
-row density, determinant size and factorization, continued-fraction family,
-and cyclic genealogy may dominate raw row size.
+**Open hypothesis.** An exact target-preserving coordinate may undergo a
+row-scale transition in codimension, rigidity, or state complexity. It need
+not be monotone in $n$; density, factorization, continued-fraction family, and
+cyclic genealogy may dominate size.
+
+Finite evidence rules out the simplest detector: root-family zero membership
+alternates throughout $100\le n\le1000$, and local full-phase gap size does
+not distinguish zero from controls. A richer legal/phase transition remains
+open; raw $n$, root membership, or one scalar gap is not its current law.
 
 The exact statement still sought is not merely declining average occupancy,
 but a target-facing implication such as
@@ -327,34 +317,36 @@ N_{\rho,D}^{\mathrm{root}}(0)<n,
 \tag{IA-SH.12}
 ```
 
-or a strict descent from any hypothetical zero. The
-[`row-scale transition synthesis`](./snapshots/ia-row-transition-2026-08-24.md)
-records the scale normalization and family controls needed to state this
-carefully.
+or strict descent from a hypothetical zero. The
+[row-transition synthesis](./snapshots/ia-row-transition-2026-08-24.md)
+records the required scale and family controls.
 
 ## 8. Preflight For New Metrics And Computations
 
-| Question | Failure exposed | Required disposition |
-|---|---|---|
-| Is the target-activated calibration population nonempty? | Vacuous zero-facing statistic | Use target-parametric controls or return to theory. |
-| Does the metric reconstruct the word, orbit, or endpoint predicate? | Exact restatement risk | Name the independent inequality, rigidity theorem, or descent. |
-| Is it invariant under a transformation moving the zero label? | Target-phase loss | Add an absolute anchor or stop the zero-specific claim. |
-| Do several cuts or views return the same exact scalar? | Redundant coordinates | Study their internal coupling only if it yields a new bound. |
-| Is a claimed simplification closed under every permitted composition? | Local failure does not imply method-class failure | Define the aggregate method class and prove closure. |
-| Would higher rows change the logical status of the metric? | Scaling an empty or tautological observable | Do not run until a nonvacuous, nonredundant theory gate is stated. |
+| Check | Required disposition |
+|---|---|
+| Nonempty calibration; matched missing and occupied targets | Separate vacuity, generic holes, and zero-selectivity. |
+| Accumulated transcript fiber | Record earliest bridge, phase, or endpoint reconstruction. |
+| Target-moving symmetry | Add an absolute anchor or stop the zero-specific claim. |
+| Proper rejection | Prove zero membership or state the missing transport theorem. |
+| Sound non-firing | Preserve the adversary and name the stronger primitive. |
+| Adaptive composition | Define the observation algebra before claiming a class limit. |
+| Prime/full-$D$/window transfer | Preserve the first failed map; do not extrapolate by census. |
+| Worst, null, reconstructive, and invalid outcomes | Preregister witnesses and productive successors. |
 
 ## 9. Scope Boundary
 
 This register does not prove that:
 
-- every closing theorem must be complex;
-- every target-facing metric is empty, target-blind, or reconstructive;
-- proof difficulty increases monotonically with any numerical severity
-  statistic;
-- a large-row transition exists;
-- an adversarial legal survivor is an integer cycle; or
+- every closing theorem is complex or the four outcomes exhaust all methods;
+- a lossy certificate selects zero uniformly;
+- fixed-zero or cycle decision requires endpoint reconstruction;
+- proof difficulty follows severity, runtime, or state count;
+- a row-scale transition exists or is monotone in $n$;
+- an adversarial legal survivor is a cycle; or
 - the positive-cycle zero fiber is empty.
 
 Its purpose is narrower: preserve the recurring epistemic boundaries so that
 new routes must explain why they escape them, rather than rediscovering the
-same empty, target-blind, redundant, or reconstruction-complete endpoint.
+same empty, target-blind, non-firing, redundant, or reconstruction-complete
+endpoint.

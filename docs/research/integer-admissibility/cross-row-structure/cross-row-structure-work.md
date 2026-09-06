@@ -2558,3 +2558,53 @@ height-$\le2$ states are $1/1,41/42,858/900,12139/13103$. The first loss of
 response positivity is a single legal radius-one edit at phase 17. These
 counts are retained as probe payload and are not promoted as a separate
 research result.
+
+## Entry 42: IA 16 Open Theory Return Audited And Selectively Promoted
+
+**Status: completed 2026-09-05; five theorem groups promoted, one coarse
+scope overstatement repaired, and no computation or strategy reconciliation
+performed.**
+
+The independent return to the 2026-09-04 IA 16 survey is preserved
+byte-exactly at
+[`IA16-open-return-20260905.txt`](../snapshots/IA16-open-return-20260905.txt),
+SHA-256
+`c375507e1aaf6bfb883b9654a494c6eb4b3fc09f69c6cf9fdbbe0dc5fd4123f7`.
+The complete claim and notation review is
+[`IA16-open-return-audit.md`](../IA16-open-return-audit.md).
+
+The accepted new theorem content is:
+
+1. `OAC-R19`, the complement quotient--filter spectrum, exact bottom-mass
+   lower bound, cycle quotient sieve, exposure criterion, and
+   generator-window row exclusion;
+2. `OAC-R20`, an abstract antichain countertheorem showing that exposure and
+   arbitrarily many distinct unit atoms do not force a neutral filter;
+3. `TB-R8`, the full-$D$ sparse resultant--Parseval bound for minimal-layer
+   ideals;
+4. `XRS-R44`, the exact static quotient odometer and prime adaptive
+   homomorphic-query firewall; and
+5. `TFT-R14`, the equivalence between the root-zero flag and nonexistence of
+   an ambient quotient rung.
+
+The received rung normal form is `OAC-R2`/`OAC-R18`, its exposure identity is
+`OAC-R4.1`, and its fixed-quotient decoder is `XRS-R32`; those statements were
+verified but not duplicated under new codes. The boundary-minimal descendant
+criterion is `OAC-R2.3` restricted to bottom-only children. Its universal
+`BMC` assertion remains conjectural and is preserved here without promotion.
+
+The resultant--Parseval proof is correct after canonicalizing the flat-core
+polynomial to $C_X(Y)$ and the square average to the theorem-local
+$\operatorname{SqAv}_u(X)$. Its coarse $C$-run corollary is nonvacuous only
+at $C=1$: for $C\ge2$, its threshold is already greater than
+$2^{u+z}>D$. The exact object-dependent bound remains valid at every run
+count and is the promoted statement.
+
+The return's computation proposals and revised front map are not computation
+authorization and do not amend IA Direction 16. `BMC`, a legal transport into
+the minimal layer, a nonvacuous multi-run resultant connector, and nonlinear
+prime-$D$ target policies remain open. Packet 14 and the submitted Delta 02
+are frozen at their handoff identities; the verified additions remain in the
+results/index layer pending a separately authorized document-stack
+reconciliation. No probe, base Packet-14 rewrite, IA epoch change, or
+manuscript change was made in this entry.

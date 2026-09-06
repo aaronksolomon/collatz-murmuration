@@ -548,3 +548,121 @@ cannot imply a small least residue. `CP-6` and `CP-7` remain unpromoted
 synthesis and proposals. No probe was launched, and no direction, debt,
 state, TODO, or navigation document was reconciled in this verification
 round.
+
+## Entry 17: Ambient Bottom-Connector Counterexample
+
+**Status: completed 2026-09-05; exact finite probe and explicit theorem-level
+counterexample promoted as `OAC-R21`.**
+
+The preregistered bottom-connector run completed its representation preflight
+on all $13$ positive coprime rows with $3\le u\le10$. It then searched rows
+and ideals in the fixed smallest-first order. After $8$ rows and $353$
+nonzero ideals, the first eligible ideal occurred at $(n,u,z)=(13,8,5)$ and
+gave the `BC1-X` disposition:
+
+```math
+D=1631,
+\quad
+S_+(I)=1897,
+\quad
+\operatorname{Min}(I)=\{1,2,3,4\},
+\quad
+S_+(\operatorname{Min}(I))=1003,
+\quad
+E(I)=1681.
+```
+
+No nonempty bottom subset has mass congruent to $1897$ modulo $1631$.
+The exact certificate and complete operational record are
+[`oac-bs-c1-20260905-counterexample.json`](../../../../working_data/oac-bs-c1-20260905-counterexample.json)
+and
+[`oac-bs-c1-20260905-manifest.md`](../../../../working_data/oac-bs-c1-20260905-manifest.md).
+The witness refutes the ambient legal exposure-to-bottom-descent implication;
+it is not cycle-facing or full zero and therefore does not refute `BMC` or
+`MCC`.
+
+## Entry 18: First Support-Scale Severity Map
+
+**Status: completed 2026-09-05; exact finite row probe; no theorem
+promotion.**
+
+The support-scale run analyzed $387$ rows: a $384$-row core with
+$935\le z\le950$ and closest coprime ranks $0$ through $23$, plus three GMP
+probable-prime rows retained from $1713$ scout candidates. Every row had an
+empty actual quotient window. The maximum mechanical quotient ceiling was
+$13827$, whereas every exact quotient lower endpoint was
+$2^{71}+3=2361183241434822606851$.
+
+Independently of that terminal window disposition, the exact bottom spectra
+gave
+
+```math
+\#\{\mu_{933}-D\ge0\}=373,
+\qquad
+\#\{\mu_{933}-D<0\}=14.
+```
+
+The compact factual return is
+[`OAC-SM1.md`](./compute-returns/OAC-SM1.md); the operational manifest is
+[`oac-sm1-20260905-manifest.md`](../../../../working_data/oac-sm1-20260905-manifest.md).
+The computation makes no claim outside the declared finite rows.
+
+## Entry 19: First Surviving High-Row Severity Gate
+
+**Status: completed 2026-09-05; directed interval certificate promoted as
+`OAC-R22`.**
+
+On the established first basin-surviving strict upper-record row
+
+```math
+(n,u,z)=(217976794617,137528045312,80448749305),
+```
+
+the $512$-bit outward-rounded audit certified a nonempty actual quotient
+window, ER, and strict non-firing of the generator-window exclusion. The
+certified normalized non-firing margin is greater than
+$34436597244065219131305.58$.
+
+The compact factual return is
+[`OAC-HG1.md`](./compute-returns/OAC-HG1.md); the full interval certificate is
+[`oac-hg1-20260905-certificate.json`](../../../../working_data/oac-hg1-20260905-certificate.json).
+
+## Entry 20: Two-Run Resultant Frontier
+
+**Status: completed 2026-09-05; directed interval probe and symbolic
+frontier promoted as `OAC-R23`.**
+
+On the same basin-surviving row, the two-run minimal-layer family
+
+```math
+X_\ell=\{1\}\cup[\ell,z-1]_{\mathbb Z}
+```
+
+gave the `RF1-X` disposition. At $\ell=\lfloor z/2\rfloor$, the certified
+base-two logarithmic resultant margin exceeds
+$2718129369.85320392015211776088$. Directed bisection certified the complete
+adjacent transition
+
+```math
+\ell=58311678777:quad \log_2(\mathcal R_u(X_\ell)/D)>0.03986725839755,
+```
+
+```math
+\ell=58311678778:quad \log_2(\mathcal R_u(X_\ell)/D)<-0.09902163015128.
+```
+
+The symbolic monotonicity calculation gives the exact real transition
+$\theta_{n,u}=-(u/2)\log_2 A_{n,u}$ of `OAC-R23.1`. On near-critical rows
+with $D^{1/u}\to3$, its normalized limit is
+
+```math
+\frac{\theta_{n,u}}z\longrightarrow
+\frac{\log_2(9/5)}{2\log_2(3/2)}
+=0.724830143393\ldots.
+```
+
+The compact factual return is
+[`OAC-RF1.md`](./compute-returns/OAC-RF1.md); the full certificate is
+[`oac-rf1-20260905-certificate.json`](../../../../working_data/oac-rf1-20260905-certificate.json).
+The nonnegative side records non-firing of the `TB-R8` upper bound and does
+not assert a zero ideal.

@@ -1,6 +1,6 @@
 # Cross-Row Structure Results
 
-Date: 2026-08-27; maintained through 2026-09-03
+Date: 2026-08-27; maintained through 2026-09-05
 
 Status: active standalone arithmetic, legal-core transport, coupled Farey
 defect, target-cut, target-phase, determinant-factor lift, mixed-radix
@@ -22,7 +22,9 @@ claim and notation audit is
 and the one-seam trace audit is
 [`IA-post-returns-theory-audit.md`](../IA-post-returns-theory-audit.md). The
 post-`SG` theorem additions are checked in the
-[`IA 14.5 theory-spike audit`](../IA14.5-spike-audit.md).
+[`IA 14.5 theory-spike audit`](../IA14.5-spike-audit.md). The quotient-state
+and prime adaptive-homomorphism additions are checked in the
+[`IA 16 open-return audit`](../IA16-open-return-audit.md).
 
 ## Common Result Context
 
@@ -5931,6 +5933,93 @@ or selector lemma. A bound by
 $\max\{|\mathcal X_0|,|\mathcal X_j|\}-1$ is not a contraction criterion for
 the smaller marginal.
 
+## XRS-R44. Quotient Odometer And Prime Adaptive Homomorphism Firewall
+
+**Status: Proved. The odometer statement applies to the coprime positive
+loss ladder whenever its arithmetic candidate class is nonempty. The adaptive
+statement applies to arbitrary predicates on a prime cyclic phase group.**
+
+### XRS-R44a. Exact Static Quotient Odometer
+
+For the canonical rung quotient
+
+```math
+x_j:=X_\star(n,u)-4j,
+\qquad j\in\mathbb Z_{\ge0},
+```
+
+let $M:=2^b3^c$ with $b\ge2$ and $c\ge0$.
+
+**Bound Result.** For all rung indices $j,k$,
+
+```math
+\boxed{
+x_j\equiv x_k\pmod M
+\iff
+j\equiv k\pmod{2^{b-2}3^c}.}
+\tag{XRS-R44a.1}
+```
+
+Thus on an interval of $N$ consecutive candidate rungs,
+
+```math
+\boxed{
+\begin{aligned}
+N>2^{b-2}3^c
+&\Longrightarrow\text{the static quotient state has aliases},\\
+N\le2^{b-2}3^c
+&\Longrightarrow\text{the static quotient state pins $j$ and $x_j$}.
+\end{aligned}}
+\tag{XRS-R44a.2}
+```
+
+Exact quotient pinning is reconstruction-complete by `XRS-R32`; it is not a
+lossy zero-exclusion invariant.
+
+**Proof.** Since $x_j-x_k=-4(j-k)$,
+
+```math
+2^b3^c\mid x_j-x_k
+\iff
+2^{b-2}3^c\mid j-k,
+```
+
+which proves both statements. $\square$
+
+### XRS-R44b. Adaptive Homomorphic Phase At Prime Determinant
+
+Let $D$ be prime and let $\mathcal P$ be an adaptive policy on
+$\mathbb Z/D\mathbb Z$. After each accumulated transcript it may select a
+finite abelian group $H_t$ and a homomorphism
+
+```math
+q_t:\mathbb Z/D\mathbb Z\longrightarrow H_t
+```
+
+and observe $q_t(r)$ for the hidden phase $r$. If $\mathcal P$ decides a
+nonconstant predicate of $r$ on every input, then its first nonzero query is
+injective and reconstructs $r$. Equivalently,
+
+```math
+\boxed{
+\text{adaptive homomorphic prime-$D$ phase information}
+\Longrightarrow
+\text{no information or exact phase reconstruction}.}
+\tag{XRS-R44b.1}
+```
+
+**Proof.** Every $q_t$ has kernel either the whole group or $\{0\}$ because
+$\mathbb Z/D\mathbb Z$ has prime order. Until a nonzero query occurs, every
+reply is the identity of its target group, so the transcript and the policy's
+next query are independent of $r$. A policy that halted on this common
+transcript would return the same value for every $r$ and could not decide a
+nonconstant predicate. Its first nonzero query must therefore occur and is
+injective. $\square$
+
+**Discussion.** The result closes only static quotient congruences and
+adaptive homomorphic phase queries. Nonlinear, legality-dependent,
+target-specialized observations remain outside its method class.
+
 ## Consequences And Exact Open Boundary
 
 The verified cross-row spine is
@@ -5976,7 +6065,7 @@ This file does **not** prove:
    `XRS-R30` excludes one exact complete-cover subcube by terminal-state
    overflow, while `XRS-R31`--`XRS-R32` classify boundary-completion fibers
    and their decoder but do not exclude an isolated target in every fiber;
-   `XRS-R35`--`XRS-R42` identify exact mixed-radix address, envelope-phase,
+   `XRS-R35`--`XRS-R42` and `XRS-R44` identify exact mixed-radix address, envelope-phase,
    determinant-factor lift, recurrence, leaf-certificate, critical-edge,
    rank-width, and all-target phase-quotient boundaries but do not construct
    a uniform finite-depth fixed-zero rejection policy;
@@ -6035,6 +6124,7 @@ This file does **not** prove:
 | XRS-R41 | [2026-09-03 theory-spike audit](../IA14.5-spike-audit.md); `XRS-R27`, `XRS-R31`, `XRS-R38`, and exact geometric sums |
 | XRS-R42 | [2026-09-03 theory-spike audit](../IA14.5-spike-audit.md); explicit legal cube, $2$-adic separation, and `EIS-R35f` |
 | XRS-R43 | [2026-09-03 theory-spike audit](../IA14.5-spike-audit.md); affine block evaluation and the canonical parity-cylinder pair |
+| XRS-R44 | [IA 16 open-return audit](../IA16-open-return-audit.md); OAC quotient ladder, `XRS-R32`, and the prime cyclic-group kernel dichotomy |
 
 No external literature is newly imported by XRS-R1--XRS-R43. `XRS-R37d`
 uses the same explicitly conditional verified-basin import already present in
