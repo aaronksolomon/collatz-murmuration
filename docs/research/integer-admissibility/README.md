@@ -19,10 +19,11 @@ excluded legal channel.
   and row-scale transition hypothesis. It is explicitly non-theorem and does
   not replace the active direction.
 - [Compute directions](./compute-directions/) — program-level companion index;
-  no companion is active under Direction 16. The frozen
-  [IA15-CDIR-15](./compute-directions/IA15-CDIR-15.md) retains the 48-row
-  conditional prime scout and the local absolute-phase target-control overlap.
-  A successor opens only from the theorem-defined `IR-C` gate.
+  the active design-only
+  [IA16.2-CDIR-17](./compute-directions/IA16.2-CDIR-17.md) tests exact target
+  aliases, statistical equivalence, held-out zero prediction, reconstruction
+  localization, and conditional OAC structure under a frozen negative
+  research-settlement standard. It authorizes no run.
 - [Finite compute report](./compute-returns/IA16-finite-report.md) — compact
   consolidated `XRS-E1`--`XRS-E2` and `TFT-E1`--`TFT-E2` theory-handoff data;
   operational history is isolated in its
@@ -96,7 +97,7 @@ excluded legal channel.
 - [State Packet 14](./state-packets/ia-state-packet-14.md) — current canonical
   direction-agnostic state capture, promoted from the reviewed
   [modular construction surface](./state-packets/ia-sp14-modular-work.md) on
-  2026-08-29; not sent or frozen. Its
+  2026-08-29 and frozen at its 2026-09-04 submission identity. Its
   [scope map](./state-packets/ia-state-packet-14-scope-map.md) and
   [construction provenance](./state-packets/ia-state-provenance-14.md) record
   the build boundary, audits, source identities, promotion, and validation.
@@ -105,9 +106,10 @@ excluded legal channel.
   byte-identical construction provenance; the earlier compact first draft is
   frozen as
   [SP14 draft 01](./state-packets/ia-state-packet-14-draft-01.md).
-  Its current post-packet theorem supplement is the cumulative
-  [Packet-14 Theory Delta 02](./state-packets/ia-state-delta-14-02.md), whose
-  sequence number is packet-local and independent of IA direction epochs.
+  Its submitted post-packet theorem supplement is the cumulative
+  [Packet-14 Theory Delta 02](./state-packets/ia-state-delta-14-02.md), frozen
+  at its 2026-09-04 handoff identity; its sequence number is packet-local and
+  independent of IA direction epochs.
 - [State Packet 13.4](./state-packets/ia-state-packet-13.4.md) — live WIP
   predecessor to Packet 14, not frozen or promoted for use. It includes
   the compact `RE-R2` monodromy dictionary and the audited rational carry-

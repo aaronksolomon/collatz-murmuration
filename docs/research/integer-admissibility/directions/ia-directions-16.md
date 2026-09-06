@@ -2,8 +2,12 @@
 
 Date: 2026-09-04
 
-Status: active IA strategy; broad Direction-14 scope reintegrated; theory
-survey active; no compute companion or computation authorized
+Status: frozen 2026-09-05; broad Direction-14 scope retained by Direction
+16.1; `IR-0` theory survey completed and audited; no Direction-16 compute
+companion was activated
+
+Successor:
+[IA Direction 16.1](./ia-directions-16.1.md)
 
 Frozen predecessor:
 [IA Direction 15](./ia-directions-15.md)

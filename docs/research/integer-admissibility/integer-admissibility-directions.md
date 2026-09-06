@@ -1,31 +1,50 @@
 # Integer Admissibility — Current Directions
 
-Date: 2026-09-04
+Date: 2026-09-05
 
-Administrative updates: through 2026-09-04
+Administrative updates: through 2026-09-05
 
 Status: stable pointer; not a theorem statement
 
 The active IA strategy is
-[`directions/ia-directions-16.md`](./directions/ia-directions-16.md).
+[`directions/ia-directions-16.2.md`](./directions/ia-directions-16.2.md).
 
-Direction 16 reintegrates the broad Direction-14 row-closure landscape. Its
-peer fronts are zero-selective absolute-phase geometry, structural severity,
-typed neutral recurrence, and decision--reconstruction complexity. The prime
-full-$D$ actual-window corner from Direction 15 is retained as a mandatory
-transfer gate for generic cycle closure, not as the sole discovery program.
+Direction 16.2 retains the Direction-16 architecture but changes the active
+question from unguided connector search to a preregistered zero-signature
+audit. It asks whether any declared legality-sensitive feature separates zero
+from matched missing targets before target or endpoint reconstruction. Its
+expected negative branch has explicit alias, equivalence, held-out,
+sensitivity, ensemble, and power requirements.
 
-There is no active compute companion. The next node is an agnostic theory
-survey using Packet 14, its cumulative Theory Delta 02, and the consolidated
-finite compute report. A new compute direction opens only after the
-theorem-defined `IR-C` gate is satisfied.
+The active design-only compute companion is
+[`IA16.2-CDIR-17`](./compute-directions/IA16.2-CDIR-17.md). It begins with a
+population, reuse, leakage, and prospective-power preflight; then runs exact
+target ecology, locked equivalence, reconstruction localization, conditional
+OAC pivot geometry, and one frozen final replication. No computation is
+authorized by either document.
 
 The frozen immediate strategy predecessor is
-[`directions/ia-directions-15.md`](./directions/ia-directions-15.md). Its
-two-scale discipline and prime-window boundary survive as the `IR-T` transfer
-gate.
+[`directions/ia-directions-16.1.md`](./directions/ia-directions-16.1.md). Its
+completed bottom-spectrum series established `OAC-R21`--`OAC-R23` and ended
+at the theory-gated cycle-specific state.
 
 The frozen immediate compute predecessor is
+[`IA16.1-CDIR-16`](./compute-directions/IA16.1-CDIR-16.md). It completed the
+ambient descent falsification, support-scale severity map, first surviving-row
+gate, and exact two-run resultant frontier; its cycle-specific phase did not
+open.
+
+The preceding frozen strategy is
+[`directions/ia-directions-16.md`](./directions/ia-directions-16.md). It
+restored the broad Direction-14 landscape and opened the completed agnostic
+theory survey.
+
+The preceding prime-hard-corner strategy is
+[`directions/ia-directions-15.md`](./directions/ia-directions-15.md). Its
+two-scale discipline and prime/full-$D$ window remain mandatory transfer
+controls rather than the sole discovery program.
+
+The preceding frozen compute companion is
 [`IA15-CDIR-15`](./compute-directions/IA15-CDIR-15.md). It completed the local
 prime scout and absolute-phase neighborhood audit; no full-scale phase opened.
 
@@ -126,7 +145,7 @@ The retained `AOP-R1`--`AOP-R43` layer is governed by the
 Its final Direction-10 local strategy is frozen in
 [`AOP Direction 05`](./actual-orbit-packing/directions/AOP-DIR-05.md),
 which refined Direction 10 Route C and debt `IA-10/D3`. It is not an active
-parallel strategy under Direction 16; its fixed/sublinear-core boundary is
+parallel strategy under the current IA epoch; its fixed/sublinear-core boundary is
 retained only as terminal containment input.
 
 Governing results files and the

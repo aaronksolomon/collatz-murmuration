@@ -1,9 +1,9 @@
 # IA State Packet 14 — Construction Provenance
 
-Date: 2026-08-29
+Date: 2026-08-29; maintained through 2026-09-05
 
-Status: active provenance companion for current canonical Packet 14; the
-packet was promoted on 2026-08-29 but has not been sent or frozen
+Status: active provenance companion for the frozen current canonical Packet
+14; the packet was promoted on 2026-08-29 and submitted on 2026-09-04
 
 ## 1. Construction Boundary
 
@@ -23,7 +23,7 @@ mathematical source for the build.
 
 | Artifact | SHA-256 | Role |
 |---|---|---|
-| [`ia-state-packet-14.md`](./ia-state-packet-14.md) | `5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5` | Current canonical Packet 14; 3,659 lines, 7,733 words, 279 unique display tags, and 558 balanced fences; promoted on 2026-08-29, but not sent or frozen. |
+| [`ia-state-packet-14.md`](./ia-state-packet-14.md) | `5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5` | Current canonical Packet 14; 3,659 lines, 7,733 words, 279 unique display tags, and 558 balanced fences; promoted on 2026-08-29 and frozen at its 2026-09-04 submission identity. |
 | [`ia-sp14-modular-work.md`](./ia-sp14-modular-work.md) | `44d3806894f5815af82c31a8fd331c7cb7f540434a79f56883411ec7994a2cd3` | Preserved reviewed modular construction surface; 3,659 lines, 7,735 words, 279 unique display tags, and 558 balanced fences. Its mathematical body is byte-identical to the canonical packet after the title and two-line status statement. |
 | [`archive/ia-sp14-additive-build.md`](./archive/ia-sp14-additive-build.md) | `9a68f07e832faa8bf31deb16bd35b0aa86235035335a627a38b9c25115d9016a` | Superseded additive rebuild preserved byte-identically: Packet 13.4 body, then post-13.4 delta layer, then later non-delta layers; 4,531 lines and 11,949 words. |
 | [`ia-state-packet-14-draft-01.md`](./ia-state-packet-14-draft-01.md) | `acd9165b3e094d30a834f52632561d986784dd71e78828f9b5810e8b4fc3a6e0` | Frozen compact first SP14 draft; preserved as draft provenance, not governing the rebuilt packet body. |
@@ -35,6 +35,17 @@ mathematical source for the build.
 | [`ia-sp14-compression-audit.md`](./ia-sp14-compression-audit.md) | `ef31280bfad13a3a2f92d9a811a785768c935d6e5356aa89f2f3200f715a511a` | Complete 102-block, two-line-threshold compression disposition; 105 lines and 1,122 words. |
 | [`ia-state-packet-13.4.md`](./ia-state-packet-13.4.md) | `dee14ce05ff9621cc8148d39ff7913b135e77b2f7837bc886dbf7ecb86bf1b40` | Standalone inherited theorem spine; 3,424 lines and 9,257 words. |
 | [`ia-state-delta-13.4.md`](./ia-state-delta-13.4.md) | `bf7444806b44f9388617b04ffcd47a1f6a24be1f6079659238bc00b51f6b0290` | Verified post-13.4 compact intake through `EIS-R34`, `XRS-R24`, and `BHC-R13`; 942 lines and 2,178 words. |
+
+### Submission And Freeze Identity
+
+The user submitted these exact Packet-14 bytes on 2026-09-04 with the
+[`IA 16 open survey`](../prompts/2026-09-04-IA16-open-survey.md) and
+the then-current cumulative Delta 02. The
+[`IA 16 open-return audit`](../IA16-open-return-audit.md) records the complete
+submitted bundle and the byte-exact received return. The packet body's own
+pre-submission status line is retained because changing it would alter the
+frozen handoff identity. Post-submission theorem additions belong in a
+successor cumulative delta or a separately authorized packet successor.
 
 Packet 13.4 and the delta remain unchanged construction sources. The compact
 first SP14 draft has been frozen at
@@ -135,6 +146,6 @@ The old additive build remains byte-identical at
 [`archive/ia-sp14-additive-build.md`](./archive/ia-sp14-additive-build.md), and
 the reviewed modular surface remains available at
 [`ia-sp14-modular-work.md`](./ia-sp14-modular-work.md). Canonical Packet 14 is
-current but not sent or frozen. Per the packet-line rule, byte freezing occurs
-only after the user initiates sending the exact completed file; promotion and
-validation do not authorize a freeze.
+current and frozen at the 2026-09-04 submitted identity. The user-initiated
+handoff supplied the freeze event required by the packet-line rule; promotion
+and validation alone had not done so.

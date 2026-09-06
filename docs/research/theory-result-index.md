@@ -1957,6 +1957,69 @@ Source:
   filter then has mass $mD$, the exact common-prefix length is
   $2+\nu_2(m)$, and the first differing bits are parent $1$, child $0$.
 
+- **Coprime quotient--filter spectrum and bottom-mass exclusion
+  (`OAC-R19`).** — *The complement and bottom-spectrum identities are proved
+  on every positive coprime row; the cycle sieve and exclusion criteria use
+  the complete cycle-facing `AOP-R8`/`SDP-R18l` imports.* Complementing a
+  legal ideal gives
+
+  ```math
+  \rho(w(L))=3^u-2^u+4S_+(P\setminus I(L)).
+  ```
+
+  A cycle quotient lies in the classes $7,11\pmod{12}$ and is at least
+  $2^{71}+3$. Every ambient bottom cell has mass above $3^u/36$, giving
+  $S_+(I)\ge\widetilde{\mathcal E}_{934}^{\mathrm S}$ and
+  $E(I)\ge\widetilde{\mathcal E}_{933}^{\mathrm S}$. Thus
+
+  ```math
+  \varepsilon_{n,u}
+  \le\log_2\!\left(1+\frac{933}{36}\right)
+  \Longrightarrow\mathrm{ER}\text{ on row }(n,u),
+  ```
+
+  together with the exact generator-window row-exclusion criterion
+  (OAC-R19.14). These statements do not prove `MCC`.
+
+- **Abstract exposure does not force neutral descent (`OAC-R20`).** —
+  *Proved for finite weighted distributive lattices.* An antichain with
+  weights $2,4,\ldots,2^b$ and odd modulus $D_b=2^{b+1}-5$ is exposed and
+  has arbitrarily many distinct unit atoms, but no proper filter mass is
+  divisible by $D_b$. The $b=3$ witness has prime modulus $11$. This is a
+  method countertheorem, not a Collatz-legal counterexample to `MCC`.
+
+- **Legal exposure alone does not force bottom-minimal descent
+  (`OAC-R21`).** — *Proved by an explicit positive coprime legal ideal.* On
+  $(n,u,z)=(13,8,5)$, a legal ideal has $D=1631$, four bottom cells,
+  $S_+(I)=1897$, and $E(I)=1681>D$, but no bottom subset has mass congruent
+  to $S_+(I)$ modulo $D$. The ideal is not asserted cycle-facing or full
+  zero, so the result closes only the ambient legal implication.
+
+- **First basin-surviving row is exposed but generator-unexcluded
+  (`OAC-R22`).** — *Proved on the displayed strict upper-record row.* On
+  $(n,u)=(217976794617,137528045312)$, the actual cycle-quotient window is
+  nonempty and `OAC-R19.12` proves ER, but a directed full-$D$ comparison
+  gives
+  $\rho_{\mathrm{mech}}-X_{\mathrm{lo}}D
+  -4\widetilde{\mathcal E}^{\mathrm S}_{934}>0$.
+  Thus the generator-window exclusion does not fire there.
+
+- **Exact two-run resultant frontier (`OAC-R23`).** — *Proved symbolically
+  on its threshold domain and exhaustively certified on the first
+  basin-surviving strict upper-record row.* For
+  $X_\ell=\{1\}\cup[\ell,z-1]_{\mathbb Z}$, the object-dependent `TB-R8`
+  bound has one exact monotone transition. On the displayed row its last
+  non-firing index is $58311678777$ and its first excluding index is
+  $58311678778$. Along near-critical rows with $D^{1/u}\to3$, the normalized
+  transition tends to
+
+  ```math
+  \frac{\log_2(9/5)}{2\log_2(3/2)}
+  =0.724830143393\ldots.
+  ```
+
+  The non-firing region is a method boundary, not a zero-fiber witness.
+
 ### 1.2i Green envelope and integer shadowing
 
 Source:
@@ -3827,6 +3890,22 @@ Source:
   the local resultant separator on the legal primitive domain but does not
   falsify the global $D\nmid G_{\cap}^{\mathrm{Ap}}$ target.
 
+- **Minimal-layer sparse resultant--Parseval bound (`TB-R8`).** — *Proved on
+  every positive coprime row for nonempty ideals supported on
+  $\{1,\ldots,z-1\}$.* If such an ideal has $c$ ordinary runs, flat-core
+  degree $d_X$, and weighted square average $\operatorname{SqAv}_u(X)$,
+  then a zero forces
+
+  ```math
+  D\le2^{d_X}\operatorname{SqAv}_u(X)^{u/2}
+  <2^{d_X}(2c+1)^{u/2}.
+  ```
+
+  Hence $D\ge2^z3^{u/2}$ excludes a one-run minimal-layer zero. The coarse
+  $C$-run form is vacuous for every $C\ge2$ because its threshold exceeds
+  $2^n>D$; the sharper object-dependent inequality remains valid for all
+  $c$. No theorem transports an arbitrary zero ideal into this family.
+
 ### 1.2o Catalan cofactor avoidance
 
 Source:
@@ -4720,6 +4799,16 @@ Source:
   Source:
   [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
 
+- **Quotient odometer and prime adaptive homomorphism firewall (`XRS-R44`).**
+  — *Proved.* On the canonical rung ladder $x_j=X_\star-4j$, reduction
+  modulo $2^b3^c$ has exact rung period $2^{b-2}3^c$ for $b\ge2$; a static
+  interval longer than that aliases, while a shorter interval pins the
+  quotient and is reconstruction-complete by `XRS-R32`. If $D$ is prime,
+  every adaptive homomorphic phase policy deciding a nonconstant predicate
+  reconstructs the full phase at its first informative query. Nonlinear,
+  legality-dependent target policies remain outside the theorem. Source:
+  [`cross-row-structure-results.md`](integer-admissibility/cross-row-structure/cross-row-structure-results.md).
+
 ### 1.2q Endpoint coverage and synchronization
 
 Source:
@@ -5544,6 +5633,156 @@ Source:
   deficit. At depths covering both boundary antichains this is possible only
   for an occupied target. Failure at smaller depth proves adaptivity is
   essential but does not end the full adversary game.
+
+- **Root-zero flag as ambient quotient nonexistence (`TFT-R14`).** — *Proved
+  on every subcritical-width positive coprime row.* For the ambient quotient
+  class
+
+  ```math
+  \mathscr X_{u,z}^{\mathrm{amb}}
+  =\{x>0:3^u-2^u\le xD\le\rho_{\mathrm{mech}},\ x\equiv3\pmod4\},
+  ```
+
+  one has
+  $0\in\mathcal H_{\mathrm{root}}(u,z)$ exactly when
+  $\mathscr X_{u,z}^{\mathrm{amb}}=\varnothing$, and the latter set has at
+  most one member. Thus the root flag is an Archimedean rounding condition,
+  not a legal-mass or cycle-state test.
+
+- **Threshold-decision normal form and phase-gap quotient (`TFT-R15`).** —
+  *Proved for every root-allowed missing phase on a subcritical-width
+  positive coprime row.* The $q=1$ mass-miss game is exactly deterministic
+  cell-query evaluation of
+  $\chi_t(I)=\mathbf1_{\{S_+(I)>t\}}$. Two missing phases lie in the same
+  attained-mass gap exactly when their MassMiss labels agree at every legal
+  interval; consequently their tree sets, values, and bounded-depth families
+  agree at every retained floor. Thus this game can exclude a whole gap but
+  cannot distinguish zero from an alias inside that gap.
+
+- **Local-cover, partition, and laminar-tree hierarchy (`TFT-R16`).** —
+  *Proved for every retained floor on the `TFT-R15` domain.* Local transcript
+  certificates, disjoint monochromatic interval partitions, and cell-query
+  trees obey
+
+  ```math
+  \mathfrak C_{t,q}\le\mathfrak P_{t,q}\le\mathfrak D_{t,q}.
+  ```
+
+  At $q=1$, fixed pivots are exactly point certificates; their maximum
+  complexity is the largest maximal-low or minimal-high boundary rank and is
+  at most $\operatorname{width}(P)=z-1$. At $q=2$, local proper coverage is
+  equivalent to the two scalar inequalities
+  $m_{\min}<t<W_{u,z}-s_+(F_{u,z})$. Neither condition supplies a global
+  partition or a laminar tree.
+
+- **Relevant Boolean-face evasiveness (`TFT-R17`).** — *Proved for every
+  Boolean interval in the weighted legal ideal lattice.* A positive weighted
+  threshold function has decision depth equal to its number of relevant
+  coordinates; hence every relevant Boolean face gives a state-DAG-free
+  lower bound. An abstract four-cell positive injective example has
+  $\mathfrak C_{t,1}=3<d_t=4$ and a monochromatic edge partition but no
+  nonsingleton-leaf tree, proving independently that fixed certificates and
+  nonlaminar proper partitions need not solve the adaptive game.
+
+- **Frobenius-staircase reconstruction bound (`TFT-R18`).** — **Bound
+  Result.** *Proved for every positive coprime row with $u,z>1$.* The
+  reverse-product Ferrers boundary can be learned in at most
+  $n-3$ cell queries. Therefore every missing phase satisfies
+  $d_t\le n-3$ and enters the $q=1$ family by that depth. Exponential exact
+  policy-state growth is not a query-depth lower bound.
+
+- **Bottom-singleton spectrum and exact gap closure (`TFT-R19`).** —
+  **Bound Result.** *The ordinary-mass classification is proved generally
+  below $5m_{\min}/3$; endpoint exclusion and the game disposition are proved
+  on $(n,u,z)=(22,13,9)$.* Below that threshold the only legal ordinary
+  masses are zero and bottom-cell singleton masses. On the displayed
+  algebraic calibration row this proves
+
+  ```math
+  [93{,}313,98{,}303]\cap S_+(J(P))=\varnothing,
+  \qquad t_D(0)=96{,}274,
+  ```
+
+  so the zero fiber is empty analytically. Every phase in the $4{,}991$-term
+  gap has, at $q=1$ and $q=2$ respectively,
+
+  ```math
+  \mathfrak C_{t,1}=8<d_t=9,
+  \qquad
+  \mathfrak C_{t,2}<\infty,
+  \qquad
+  \mathfrak P_{t,2}=\mathfrak D_{t,2}=\infty,
+  \qquad
+  V_{a_t}(\varnothing,P)=1.
+  ```
+
+  The sole $q=1$ moving-pivot level is depth eight, and every complete
+  rejection tree has a reconstructive leaf. This is a one-row target-family
+  exclusion and an exact boundary for mass-interval cell-query policies, not
+  an infinite-row cycle theorem; `AOP-R1` already places the row outside the
+  surviving cycle domain.
+
+- **Low-star competing-pivot theorem (`TFT-R20`).** — **Bound Result.**
+  *Proved for every missing positive weighted threshold whose low sublevel is
+  the empty ideal plus at least two singleton atoms.* If
+  $k=|\operatorname{Min}(P)|$ and
+  $\operatorname{priv}_{(1)}\ge\operatorname{priv}_{(2)}$ are the two
+  largest private-boundary counts of the low atoms, then
+
+  ```math
+  \mathfrak C_{t,1}
+  =\max\{2,k-1+\operatorname{priv}_{(1)}\},
+  \qquad
+  k+\operatorname{priv}_{(2)}
+  \le d_t\le
+  k+\operatorname{priv}_{(1)}.
+  ```
+
+  In the canonical Frobenius poset every private count is zero or one and
+  $d_t=k+1$ exactly when at least two low atoms have a private boundary;
+  otherwise $d_t=k$. Every rejecting tree has at least one fewer singleton
+  leaf than there are low atoms, no proper $q=2$ interval partition or tree
+  exists, and $V_{a_t}=1$. On the calibration row this gives $d_t=9$ and at
+  least four distinct reconstructive low leaves, isolating the moving-pivot
+  cost from state-space growth.
+
+- **Wrapped cut-index game and two-sided certificates (`TFT-R21`).** —
+  **Bound Result.** *The cut-index normal form is proved for every endpoint
+  target on every positive coprime row; the certificate formula assumes the
+  target is missing. No $W_{u,z}<D$ hypothesis is used.* The monotone cut
+  index labels target lifts evenly and intervening open strips oddly:
+
+  ```math
+  \operatorname{cut}_{a,D}(I)
+  =2\left\lfloor\frac{S_+(I)-t_D(a)}D\right\rfloor
+  +\mathbf1_{\{S_+(I)\notin t_D(a)+D\mathbb Z\}}.
+  ```
+
+  A legal interval rejects $a$ exactly when both endpoint labels coincide and
+  are odd. For a missing target, the least fixed-ideal certificate is the sum
+  of independent lower-boundary and upper-boundary antichain costs, and its
+  row maximum is at most $2\operatorname{width}(P)=2(z-1)$. The binary
+  threshold game is the $W_{u,z}<D$ two-color specialization; the theorem
+  does not construct a global laminar tree.
+
+- **Cycle-facing subcritical-width separation (`TFT-R22`).** — **Bound
+  Result.** *The row-width implication is proved on every positive coprime
+  row; the hypothetical-cycle corollary imports the cycle-facing support floor
+  of `OAC-R19.11`.* If
+
+  ```math
+  z-1\ge934,
+  \qquad
+  \varepsilon_{n,u}
+  \le\log_2\!\left(1+\frac{934}{36}\right),
+  ```
+
+  then $W_{u,z}>D$. The imported cycle-facing floor forces $z-1\ge934$, so
+  every closest row supporting such a hypothetical profile is disjoint from
+  `TFT-R15`'s binary-width domain. Any direct mass-interval exclusion must
+  retain the wrapped cuts and equality states of `TFT-R21`. This is a
+  method-interface theorem, not cycle exclusion. The cycle-facing corollary
+  imports `SDP-R18l` through `OAC-R19.11`.
 
 ### 1.2r Borel–Hall categorification
 

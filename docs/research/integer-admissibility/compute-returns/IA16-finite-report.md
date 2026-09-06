@@ -66,8 +66,9 @@ the proper unitary splits
 
 Let $\mathscr B_{2,1}$ be the nonempty physical partition of
 $\mathcal L_{17,10}$ by length-$2$ prefix and final-$1$ suffix; its carrier
-modulus is $12$. Let $\mathscr T_{2,1}$ be the carriers reached from this
-partition by prefix or suffix refinement. For $C\in\mathscr T_{2,1}$, let
+modulus is $12$. Let $\mathscr T_{2,1}$ contain $\mathscr B_{2,1}$ and every
+carrier reached from it by prefix or suffix refinement. For
+$C\in\mathscr T_{2,1}$, let
 $b(C)$ and $c(C)$ be its prefix and suffix depths, and define
 
 ```math
@@ -273,10 +274,10 @@ the inherited family $\mathcal H_{\mathrm{root}}(u,z)$ is nonempty on
 \tag{TFT-E1.1}
 ```
 
-Let $\mathscr S_{16}=\{(n_\ell,u_\ell,z_\ell):
-1\le\ell\le|\mathscr S_{16}|\}$ be the rows in this census with
-$100\le n\le1000$ whose $D$ passes `SPRP16`, ordered lexicographically by
-$(n,u)$. Define
+Let $\mathscr S_{16}$ be the rows in this census with $100\le n\le1000$
+whose $D$ passes `SPRP16`, ordered lexicographically by $(n,u)$, and write
+its enumeration as
+$((n_\ell,u_\ell,z_\ell))_{1\le\ell\le|\mathscr S_{16}|}$. Define
 $\operatorname{RootZeroFlag}(u,z)
 :=\mathbf1_{\{0\in\mathcal H_{\mathrm{root}}(u,z)\}}$. Then
 
@@ -371,7 +372,7 @@ D-228&1{,}246{,}898&402{,}829
 ```
 
 ```math
-\forall a\in\{0,D-228\},\ \forall h\in\{0,\ldots,6\}:qquad
+\forall a\in\{0,D-228\},\ \forall h\in\{0,\ldots,6\}:\qquad
 a\notin\mathcal C_1^{(h)}(\varnothing,P).
 \tag{TFT-E2.2}
 ```

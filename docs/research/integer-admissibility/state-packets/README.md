@@ -49,25 +49,30 @@ Packet 14 is the current direction-agnostic major state capture. Its canonical
 body is [`ia-state-packet-14.md`](./ia-state-packet-14.md), promoted from the
 reviewed [`modular construction surface`](./ia-sp14-modular-work.md) on
 2026-08-29 after completion of the formula and compression audits listed
-below. It has not been sent or frozen. The superseded additive build is
-preserved unchanged as
+below. It was submitted in the 2026-09-04 IA 16 open-theory handoff and is
+frozen at SHA-256
+`5c6e1ce15f79d1d754df620bb82a39552ec46955ce2e3e32bd09c568b89735d5`;
+its internal pre-submission status line remains part of those immutable bytes.
+The superseded additive build is preserved unchanged as
 [`archive/ia-sp14-additive-build.md`](./archive/ia-sp14-additive-build.md),
 and the earlier compact first draft remains frozen separately as
 [`ia-state-packet-14-draft-01.md`](./ia-state-packet-14-draft-01.md).
-The current cumulative
+The submitted cumulative
 [`Packet-14 Theory Delta 02`](./ia-state-delta-14-02.md) supplements Packet 14
 with `EIS-R35`, the structural nonimplication distilled from `EIS-R36`,
 `XRS-R33`--`XRS-R43`, and `TFT-R1`--`TFT-R13`. It contains no row census,
-strategy, probe outcome, or work order and is not standalone. Future theory
-handoffs use Packet 14 plus this delta. The `02` sequence is packet-local and
-independent of IA direction numbering. Its
+strategy, probe outcome, or work order and is not standalone. It is frozen at
+the exact identity used in the 2026-09-04 IA 16 open-theory handoff. The `02`
+sequence is packet-local and independent of IA direction numbering. Its
 [`provenance companion`](./ia-state-delta-14-02-provenance.md) records the
-intake and validation boundary.
+exact submitted identity and return linkage. The IA 16 return's later
+promotions remain in their results files and result index until a separately
+authorized state-packet reconciliation.
 
 The earlier
 [`theory delta through IA 14.5`](./ia-state-delta-14.5.md) is retained as
 historical chronology. It ends at `XRS-R34` and is superseded by the cumulative
-Delta 02 for future handoffs; its bytes and provenance remain independent.
+Delta 02; its bytes and provenance remain independent.
 
 The packet line compresses the exact theorem state. Open interfaces, broad
 interpretation, strategy, priorities, and work order belong in the active IA
@@ -314,7 +319,7 @@ a compact task prompt without editing the reusable packet body.
 
 | File | Role |
 |---|---|
-| [`ia-state-packet-14.md`](./ia-state-packet-14.md) | Current canonical Packet 14, promoted from the reviewed modular body on 2026-08-29; not sent or frozen. |
+| [`ia-state-packet-14.md`](./ia-state-packet-14.md) | Current canonical Packet 14, promoted from the reviewed modular body on 2026-08-29 and frozen at its 2026-09-04 submission identity. |
 | [`ia-state-delta-14.5.md`](./ia-state-delta-14.5.md) | Compact theory-only supplement to Packet 14 through `XRS-R34`, promoted through the `SG-0P` audit. |
 | [`ia-state-delta-14.5-provenance.md`](./ia-state-delta-14.5-provenance.md) | Source identities, intake boundary, compression dispositions, and validation for the theory delta through IA 14.5. |
 | [`ia-sp14-modular-work.md`](./ia-sp14-modular-work.md) | Preserved reviewed modular construction surface whose mathematical body was promoted to canonical Packet 14. |

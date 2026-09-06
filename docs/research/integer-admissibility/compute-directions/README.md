@@ -28,10 +28,20 @@ index.
 
 ## Active Companion
 
-None. IA Direction 16 begins with an agnostic theory survey. A new companion
-opens only after its `IR-C` theorem-defined compute gate is satisfied.
+- [`IA16.2-CDIR-17.md`](./IA16.2-CDIR-17.md) — active design-only
+  zero-signature negative audit. It preregisters exact target aliases,
+  equivalence and held-out prediction, reconstruction localization,
+  conditional OAC pivot structure, and a frozen final disposition. A negative
+  outcome retires only the declared feature class and domains. No run is
+  authorized.
 
 ## Completed Sequence
+
+- [`IA16.1-CDIR-16.md`](./IA16.1-CDIR-16.md) — completed bottom-spectrum
+  connector series. Ambient descent failed exactly, the first support panel
+  had empty actual windows, the first basin-surviving row was exposed but
+  generator-unexcluded, and the two-run resultant had a sharp non-firing
+  frontier. Its cycle-specific phase did not open.
 
 - [`IA14.5-CDIR-13.md`](./IA14.5-CDIR-13.md) — completed coupled-slack
   survivor game. `SG-0P` verified the normalized recurrence and `SG-1`

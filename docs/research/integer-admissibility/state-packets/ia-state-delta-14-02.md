@@ -55,7 +55,7 @@ E_D(I)=E_D(J)
 ```
 
 Let $Q$ be a finite poset, $G$ a finite abelian group, and
-$f:J(Q)\to G$. Define
+$f:J(Q)\to G$. For $c\in G$, define $(f+c)(I):=f(I)+c$ and
 
 ```math
 \begin{aligned}
@@ -230,7 +230,7 @@ so the zero ternary lift digit is absent.
 ### 3.2 Slack and path envelopes (XRS-R34--R36)
 
 Let $C$ be a compatible nonempty carrier at $M=2^b3^c$, with
-$a\in\mathbb Z/D\mathbb Z$, $x\in\mathbb Z_{\ge0}$, and $T:=a+xD$. Put
+$a\in[0,D)_{\mathbb Z}$, $x\in\mathbb Z_{\ge0}$, and $T:=a+xD$. Put
 
 ```math
 L:=\frac{T-\rho^-(C)}M,\qquad
@@ -395,14 +395,14 @@ a\notin\{E_D(I(L)):L\in C_0\}.}
 Allowing arbitrary leafwise $Q_h\mid D$, including $Q_h=D$, is equivalent
 to this full-$D$ test.
 
-Conditional on the imported verified-basin bound, a hypothetical nontrivial
-positive cycle has
+Conditional on the imported verified-basin bound, put
 
 ```math
-B:=2^{71}\le x\le U:=\lfloor m_{\mathrm{mech}}(n,u)\rfloor,
+B:=2^{71},\qquad U:=\lfloor m_{\mathrm{mech}}(n,u)\rfloor.
 ```
 
-and its target-zero queries are exactly
+A hypothetical nontrivial positive cycle has $B\le x\le U$, and its
+target-zero queries are exactly
 
 ```math
 \boxed{
@@ -519,7 +519,8 @@ and put
 
 ```math
 S_m:=\{2,\ldots,m\},\qquad
-C_m:=\mathcal F_{\mathrm{supp}}(S_m).
+C_m:=\mathcal F_{\mathrm{supp}}(S_m)
+=\{L\in\mathcal L_{2m+1,2m-1}:\operatorname{supp}(L)=S_m\}.
 \tag{SP14D2.32a}
 ```
 
@@ -542,17 +543,19 @@ For $u\in\mathbb Z_{\ge7}$, specialize instead to
 (n,u,z)=(2u-1,u,u-1),\qquad D_u:=2^{2u-1}-3^u.
 ```
 
-and define
+and define the following objects, with
+$a,c\in\mathbb Z/D_u\mathbb Z$:
 
 ```math
 \begin{aligned}
 \mathcal C_u^{\mathrm{cube}}
-&:=\{L:L_2=1,\ L_t=1+\epsilon_t\ (3\le t\le u-2),\
+&:=\{L\in\mathcal L_{u,u-1}:L_2=1,\
+L_t=1+\epsilon_t\ (3\le t\le u-2),\
 \epsilon_t\in\{0,1\},\ L_t=0\ \text{otherwise}\},\\
 f_u&:\mathcal C_u^{\mathrm{cube}}\longrightarrow\mathbb Z/D_u\mathbb Z,
-&f_u(L)&:=\operatorname{EndRes}_{D_u}(L),\\
-(f_u+c)(L)&:=f_u(L)+c,&
-\operatorname{Occ}_{f_u}(a)&:=\mathbf1_{\{a\in f_u(\mathcal C_u^{\mathrm{cube}})\}}.
+\qquad f_u(L):=\operatorname{EndRes}_{D_u}(L),\\
+(f_u+c)(L)&:=f_u(L)+c,\qquad
+\operatorname{Occ}_{f_u}(a):=\mathbf1_{\{a\in f_u(\mathcal C_u^{\mathrm{cube}})\}}.
 \end{aligned}
 \tag{SP14D2.33a}
 ```
@@ -786,9 +789,14 @@ E_D^{-1}(a)=\varnothing
 Assume $W_{u,z}<D$. For $g\in P$, define
 
 ```math
-d_g:=S_+(P_{\le g}),\qquad
-u_g:=S_+(P_{\ge g}),\qquad
-i_g:=S_+(P_{\parallel g}),
+\begin{aligned}
+P_{\le g}&:=\{h\in P:h\preceq_\Gamma g\},&
+P_{\ge g}&:=\{h\in P:g\preceq_\Gamma h\},\\
+P_{\parallel g}&:=P\setminus(P_{\le g}\cup P_{\ge g}),\\
+d_g&:=S_+(P_{\le g}),&
+u_g&:=S_+(P_{\ge g}),\\
+i_g&:=S_+(P_{\parallel g}).
+\end{aligned}
 ```
 
 and
@@ -828,7 +836,7 @@ Thus this universal one-cell family has a singleton leaf.
 
 ### 4.3 Bounded-depth families and deficit duality (TFT-R9--R11)
 
-For $q\in\mathbb Z_{\ge1}$ and a consistent state
+For $q\in\mathbb Z_{\ge1}$, $h\in\mathbb Z_{\ge0}$, and a consistent state
 $A,B\in J(P)$ with $A\subseteq B$, define
 
 ```math
@@ -845,12 +853,11 @@ $A,B\in J(P)$ with $A\subseteq B$, define
 \mathcal C_q^{(h-1)}(A\cup\downarrow g,B)
 \cap
 \mathcal C_q^{(h-1)}(A,B\setminus\uparrow g)
-\right).
+\right)
+\qquad(h\ge1).
 \end{aligned}
 \tag{SP14D2.45}
 ```
-
-Here the recursive line has $h\in\mathbb Z_{\ge1}$.
 
 Then
 
@@ -887,8 +894,8 @@ and preserving compatible populations.
 
 ### 4.4 Exact adversary and fixed pivots (TFT-R12--R13)
 
-For an upper-filter state $C,G\in\mathcal U(P)$ with $C\subseteq G$ and retained mass
-$r\in[S_+(C),S_+(G)]$, put
+For an upper-filter state $C,G\in\mathcal U(P)$ with $C\subseteq G$ and
+retained mass $r\in[S_+(C),S_+(G)]$, put
 
 ```math
 \ell_r:=r-S_+(C),\qquad
