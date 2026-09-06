@@ -1,15 +1,19 @@
 # Target-Fiber Testing Results
 
-Date: 2026-09-03
+Date: 2026-09-03; maintained through 2026-09-05
 
 Status: active standalone theorem layer for decision-independent canonical
-target certificates; no zero-fiber or positive-cycle exclusion claimed
+target certificates; one exact calibration-row zero-fiber exclusion and an
+arbitrary-width cut-index normal form proved; no uniform row-family or
+infinite-row cycle exclusion claimed
 
 This file follows the
 [`Research Results File Standard`](../../results-file-standard.md), including
 its stable-label, status, scope, derivation, and reusable-named-subresult
 rules. Chronology and program interpretation remain in the
-[`work ledger`](./target-fiber-testing-work.md).
+[`work ledger`](./target-fiber-testing-work.md). The ambient quotient
+interpretation of the root-zero flag is checked in the
+[`IA 16 open-return audit`](../IA16-open-return-audit.md).
 
 ## Common Result Context
 
@@ -1094,26 +1098,1082 @@ an adversary DAG: a single legal ideal supplies every response. Failure does
 not refute `TFT-R12` survival; it proves that any surviving strategy at that
 depth must change its effective pivot with the query history.
 
+## TFT-R14. Root-Zero Flag As Ambient Quotient Nonexistence
+
+**Status: Proved in the common result context under the additional
+subcritical-width hypothesis $W_{u,z}<D$.**
+
+Put
+
+```math
+\mathscr X_{u,z}^{\mathrm{amb}}
+:=
+\left\{
+x\in\mathbb Z_{>0}:
+3^u-2^u\le xD\le\rho_{\mathrm{mech}},
+\quad x\equiv3\pmod4
+\right\}.
+\tag{TFT-R14.1}
+```
+
+Then
+
+```math
+\boxed{
+0\in\mathcal H_{\mathrm{root}}(u,z)
+\iff
+t_D(0)>W_{u,z}
+\iff
+\mathscr X_{u,z}^{\mathrm{amb}}=\varnothing.}
+\tag{TFT-R14.2}
+```
+
+Moreover,
+
+```math
+\boxed{|\mathscr X_{u,z}^{\mathrm{amb}}|\le1.}
+\tag{TFT-R14.3}
+```
+
+**Proof.** For $x\equiv3\pmod4$, put
+
+```math
+t_x:=\frac{\rho_{\mathrm{mech}}-xD}{4}.
+```
+
+The congruence $x\equiv3\pmod4$ makes $t_x$ integral, and
+$t_x\equiv4^{-1}\rho_{\mathrm{mech}}=t_D(0)\pmod D$. The two endpoint
+inequalities in (TFT-R14.1) are equivalent, by `TFT-R6.2`, to
+$0\le t_x\le W_{u,z}$. Since $W_{u,z}<D$, such a representative exists
+exactly when $t_D(0)\le W_{u,z}$. Apply `TFT-R6.4` to prove
+(TFT-R14.2). The interval of possible $x$ has length
+$4W_{u,z}/D<4$, so it contains at most one member of a fixed class modulo
+$4$, proving (TFT-R14.3). $\square$
+
+**Discussion.** The root-zero flag is exactly an Archimedean rounding test
+for existence of an ambient quotient rung. It does not test whether the
+candidate is an actual cycle state or whether its complementary mass is
+attained by a legal upper filter.
+
+## TFT-R15. Threshold-Decision Normal Form And Phase-Gap Quotient
+
+**Status: Proved in the common result context under $W_{u,z}<D$ for every
+root-allowed missing phase.**
+
+Put
+
+```math
+\mathscr M:=S_+(J(P))
+```
+
+and fix
+
+```math
+t\in[0,W_{u,z}]\cap\mathbb Z\setminus\mathscr M,
+\qquad
+a_t:=1+\kappa_Dt\pmod D.
+\tag{TFT-R15.1}
+```
+
+Define the monotone threshold coloring
+
+```math
+\chi_t:J(P)\longrightarrow\{0,1\},
+\qquad
+\chi_t(I):=\mathbf1_{\{S_+(I)>t\}}.
+\tag{TFT-R15.2}
+```
+
+For every legal interval $[A,B]\subseteq J(P)$,
+
+```math
+\boxed{
+\operatorname{MassMiss}_{(A,B)}(a_t)=1
+\iff
+\chi_t\big|_{[A,B]}\text{ is constant}.}
+\tag{TFT-R15.3}
+```
+
+Hence, if $d_t$ is the deterministic cell-membership decision-tree depth of
+$\chi_t$ on $J(P)$, then
+
+```math
+\boxed{
+d_t=\min\{h:a_t\in\mathcal C_1^{(h)}(\varnothing,P)\}.}
+\tag{TFT-R15.4}
+```
+
+For $q\ge2$, `TFT-R9` is exactly the same decision problem with the
+additional requirement that every monochromatic leaf contain at least $q$
+legal ideals.
+
+For two missing phases $t,t'\in[0,W_{u,z}]$, define
+
+```math
+t\sim_{\mathscr M}t'
+\iff
+\{m\in\mathscr M:m<t\}
+=\{m\in\mathscr M:m<t'\}.
+\tag{TFT-R15.5}
+```
+
+Then
+
+```math
+\boxed{
+t\sim_{\mathscr M}t'
+\iff
+\operatorname{MassMiss}_{(A,B)}(a_t)
+=\operatorname{MassMiss}_{(A,B)}(a_{t'})
+\quad\text{for every }A,B\in J(P),\ A\subseteq B.}
+\tag{TFT-R15.6}
+```
+
+In this case the complete tree sets, values, and target families agree at
+every state, retained floor, and depth:
+
+```math
+\boxed{
+V_{a_t}(A,B)=V_{a_{t'}}(A,B),
+\qquad
+a_t\in\mathcal C_q^{(h)}(A,B)
+\iff
+a_{t'}\in\mathcal C_q^{(h)}(A,B).}
+\tag{TFT-R15.7}
+```
+
+Thus the exact all-depth classes of root-allowed missing targets in the
+mass-interval game are the integer gaps between consecutive attained masses,
+not individual phases.
+
+**Proof.** Since $0\le S_+(A)\le S_+(B)\le W_{u,z}<D$, the only possible
+representative of $t+D\mathbb Z$ in the state hull is $t$. Positivity and
+the missing-phase hypothesis give
+
+```math
+t\notin[S_+(A),S_+(B)]
+\iff
+S_+(B)<t\text{ or }S_+(A)>t,
+```
+
+which is exactly constancy of the monotone coloring on $[A,B]$. This proves
+(TFT-R15.3); `TFT-R9` then proves (TFT-R15.4) and its $q\ge2$ form.
+
+If (TFT-R15.5) holds, $\chi_t=\chi_{t'}$, so (TFT-R15.3), the recurrences
+`TFT-R4` and `TFT-R9`, and induction on depth prove (TFT-R15.6)--
+(TFT-R15.7). Conversely, if the lower mass sets differ, assume after
+interchanging the phases that $t<m<t'$ for some $m=S_+(J)\in\mathscr M$.
+The state $[\varnothing,J]$ contains $t$ in its mass hull and misses $t'$,
+so (TFT-R15.6) fails. $\square$
+
+**Discussion.** The mass-interval game with adaptive cell-membership queries
+sees the Dedekind cut of the target in the attained mass spectrum. It cannot
+distinguish zero from any other root-allowed missing phase in the same mass
+gap, even with unbounded depth or reconstruction. It may still exclude that
+entire gap.
+
+## TFT-R16. Local-Cover, Partition, And Laminar-Tree Hierarchy
+
+**Status: Proved in the `TFT-R15` context for every retained floor
+$q\ge1$.**
+
+**Bound Result.**
+
+The minimum number of cell observations realizing an interval $[A,B]$ is
+
+```math
+\lambda(A,B)
+:=|\operatorname{Max}(A)|
++|\operatorname{Min}(P\setminus B)|.
+\tag{TFT-R16.1}
+```
+
+Let
+
+```math
+\mathscr K_{t,q}
+:=\left\{
+[A,B]:
+t\notin[S_+(A),S_+(B)],\quad |[A,B]|\ge q
+\right\}.
+\tag{TFT-R16.2}
+```
+
+For $J\in J(P)$, put
+
+```math
+c_{t,q}(J)
+:=\min_{\substack{[A,B]\in\mathscr K_{t,q}\\J\in[A,B]}}
+\lambda(A,B),
+\tag{TFT-R16.3}
+```
+
+with minimum $+\infty$ when no such interval exists. Define
+$\mathfrak C_{t,q}$ as the maximum of (TFT-R16.3),
+$\mathfrak P_{t,q}$ as the least maximum $\lambda$ in a disjoint
+$\mathscr K_{t,q}$-interval partition of $J(P)$, and
+$\mathfrak D_{t,q}$ as the least depth of a cell-query tree whose leaves
+belong to $\mathscr K_{t,q}$. Then
+
+```math
+\boxed{
+\mathfrak C_{t,q}
+\le\mathfrak P_{t,q}
+\le\mathfrak D_{t,q},}
+\tag{TFT-R16.4}
+```
+
+where any of the three quantities may be infinite. The first inequality is
+the local-cover-to-partition gate; the second is the
+partition-to-laminar-tree gate.
+
+At $q=1$, write $c_t(J):=c_{t,1}(J)$. Its exact point-certificate formula is
+
+```math
+\boxed{
+c_t(J)=
+\begin{cases}
+\displaystyle
+\min_{\substack{X\subseteq\operatorname{Max}(J)\\
+S_+(\mathord\downarrow X)>t}}|X|,
+&S_+(J)>t,\\[4mm]
+\displaystyle
+\min_{\substack{Y\subseteq\operatorname{Min}(P\setminus J)\\
+S_+(\mathord\uparrow Y)>W_{u,z}-t}}|Y|,
+&S_+(J)<t.
+\end{cases}}
+\tag{TFT-R16.5}
+```
+
+The fixed-pivot adversary associated with $J$ survives every transcript of
+depth at most $h$ exactly when
+
+```math
+\boxed{c_t(J)>h.}
+\tag{TFT-R16.6}
+```
+
+Let $\mathscr L_t^{\max}$ be the inclusion-maximal ideals below $t$ and
+$\mathscr H_t^{\min}$ the inclusion-minimal ideals above $t$. For $z\ge2$,
+
+```math
+\boxed{
+\mathfrak C_{t,1}
+=\max\left\{
+\max_{L\in\mathscr L_t^{\max}}
+|\operatorname{Min}(P\setminus L)|,
+\max_{H\in\mathscr H_t^{\min}}
+|\operatorname{Max}(H)|
+\right\}
+\le\operatorname{width}(P)=z-1.}
+\tag{TFT-R16.7}
+```
+
+Thus every fixed pivot for a missing phase fails by depth $z-1$; adaptive
+survival after that depth is a genuinely moving-pivot phenomenon.
+
+Assume $z\ge2$. Let $F_{u,z}$ be the unique maximal gap and put
+
+```math
+m_{\min}:=\min_{1\le g<z}s_+(g).
+```
+
+At the proper floor $q=2$, the local-cover gate has the scalar form
+
+```math
+\boxed{
+\mathfrak C_{t,2}<\infty
+\iff
+m_{\min}<t<W_{u,z}-s_+(F_{u,z}).}
+\tag{TFT-R16.8}
+```
+
+**Proof.** An interval lower endpoint is generated minimally by its maximal
+cells; its excluded upper filter is generated minimally by its minimal
+cells. This proves (TFT-R16.1). A partition covers every point by one local
+certificate, while the leaves of a decision tree form such a partition and
+have $\lambda$ no larger than their path lengths, proving (TFT-R16.4).
+
+If $J$ lies above the cut, a negative observation cannot make its state
+monochromatic; positive observations do so exactly when their down-closure
+mass exceeds $t$. The dual statement holds below the cut. Replacing a
+positive query by a maximal cell of $J$ above it, or a negative query by a
+minimal complementary cell below it, can only enlarge the corresponding
+forced closure. This proves (TFT-R16.5), and comparison with `TFT-R13.2`
+proves (TFT-R16.6).
+
+Every ideal above the cut contains a minimal-high ideal, and every ideal
+below it is contained in a maximal-low ideal. At a minimal-high ideal every
+maximal cell is necessary in a positive certificate; dually, every minimal
+complementary cell is necessary at a maximal-low ideal. This proves the
+equality in (TFT-R16.7). In the reverse-product Frobenius coordinates an
+antichain has at most one cell at each of the $z-1$ possible first
+coordinates, while $\{1,\ldots,z-1\}=\operatorname{Min}(P)$ is an
+antichain of that size. Hence $\operatorname{width}(P)=z-1$.
+
+For $q=2$, `TFT-R5` makes finiteness of $\mathfrak C_{t,2}$ equivalent to
+rejecting-edge coverage of every ideal. Every nonempty ideal below the cut
+has a rejecting downward edge, and every nonfull ideal above it has a
+rejecting upward edge. The empty ideal is covered exactly when some minimal
+singleton mass is below $t$. The full ideal is covered exactly when its
+unique lower cover, of mass $W_{u,z}-s_+(F_{u,z})$, remains above $t$.
+This proves (TFT-R16.8). $\square$
+
+**Discussion.** Full incident-edge coverage settles only
+$\mathfrak C_{t,2}<\infty$. It does not construct a disjoint interval
+partition, and a partition need not be compatible with a hierarchical query
+tree. These are two independent global obstructions, not implementation
+details of the recurrence.
+
+## TFT-R17. Relevant Boolean-Face Evasiveness
+
+**Status: Proved in the `TFT-R15` context; the separation example is an
+abstract positive injective weighted antichain.**
+
+**Bound Result.**
+
+Suppose $L,L\cup H\in J(P)$, $H\cap L=\varnothing$, and $H$ is an
+antichain. Then $H=(L\cup H)\setminus L$, the interval $[L,L\cup H]$ is
+Boolean, and
+
+```math
+\chi_t(L\cup X)
+=\mathbf1_{\{S_+(L)+S_+(X)>t\}}
+\qquad(X\subseteq H).
+\tag{TFT-R17.1}
+```
+
+A cell $g\in H$ is relevant on this face when some
+$X\subseteq H\setminus\{g\}$ satisfies
+
+```math
+S_+(L)+S_+(X)<t
+<S_+(L)+S_+(X)+s_+(g).
+\tag{TFT-R17.2}
+```
+
+Let $e_t(L,H)$ be the number of relevant cells and put
+
+```math
+\beta_t:=\max_{[L,L\cup H]}e_t(L,H),
+\tag{TFT-R17.3}
+```
+
+where the maximum runs over Boolean ideal intervals. Then
+
+```math
+\boxed{
+\text{the restricted decision depth on }[L,L\cup H]
+=e_t(L,H),
+\qquad
+d_t\ge\beta_t.}
+\tag{TFT-R17.4}
+```
+
+In particular, one pivotal witness (TFT-R17.2) for a minimum-mass cell of
+$H$ makes every cell relevant and proves $d_t\ge|H|$.
+
+The fixed-pivot bound can be strict even with positive weights and injective
+subset sums. On a four-cell antichain with weights
+
+```math
+(10,4,5,7),\qquad t=13,
+\tag{TFT-R17.5}
+```
+
+all $16$ masses are distinct and
+
+```math
+\boxed{
+\mathfrak C_{t,1}=3<d_t=4.}
+\tag{TFT-R17.6}
+```
+
+Moreover, the cube has a partition into monochromatic edges, each realizable
+with three queries, but no query tree all of whose leaves are nonsingleton:
+
+```math
+\boxed{
+\mathfrak P_{t,2}=3,
+\qquad
+\mathfrak D_{t,2}=+\infty.}
+\tag{TFT-R17.7}
+```
+
+**Proof.** On a positive weighted Boolean cube, if $s_+(g)\ge s_+(h)$ and
+$h$ is relevant, then $g$ is relevant. Indeed, a pivotal low set for $h$
+either omits $g$ and directly witnesses $g$, or contains $g$; replacing
+$g$ by $h$ then gives a low set that becomes high when $g$ is restored.
+Relevant variables therefore form a heaviest-weight prefix.
+
+Induct on the number of relevant variables. After any first query, the
+relevant sets in the two restrictions are prefixes in the same weight
+ordering. Their union contains every remaining globally relevant variable,
+so one restriction retains all of them. The adversary chooses that branch
+and induction forces every relevant query. Irrelevant variables may be
+discarded, proving (TFT-R17.4).
+
+For (TFT-R17.5), the three smaller weights have subset masses
+$\{0,4,5,7,9,11,12,16\}$, disjoint from their translate by $10$; hence all
+subset masses are distinct. With the weight-$10$ cell absent, only the set
+of all three smaller cells is high; with it present, every nonempty smaller
+set is high. All four coordinates are relevant, so (TFT-R17.4) gives depth
+four, while direct certificates give maximum size three.
+
+The two vertical edges at smaller-coordinate strings $000$ and $111$ are
+monochromatic. The remaining six vertices in each three-cube layer form a
+six-cycle and admit a perfect matching, giving the edge partition in
+(TFT-R17.7); the reverse inequality follows from
+$\mathfrak C_{t,2}\ge\mathfrak C_{t,1}=3$. A nonsingleton leaf in a
+four-cube leaves some coordinate
+unqueried, so such a tree would compute the coloring in depth at most three,
+contradicting (TFT-R17.4). $\square$
+
+**Discussion.** A relevant Boolean face is a state-DAG-free adaptive lower
+bound. It proves $q=1$ query depth, not retained population $q\ge2$ in the
+ambient lattice. The example proves that local certificates and even a
+proper exact partition do not settle laminarizability.
+
+## TFT-R18. Frobenius-Staircase Reconstruction Bound
+
+**Status: Proved in the common result context for $u,z>1$; the depth
+notation is that of `TFT-R15` for root-allowed missing phases.**
+
+**Bound Result.** Every legal ideal can be reconstructed by one
+target-independent adaptive cell-query tree of depth at most
+
+```math
+\boxed{(u-1)+(z-1)-1=n-3.}
+\tag{TFT-R18.1}
+```
+
+Consequently,
+
+```math
+\boxed{
+a\notin E_D(J(P))
+\Longrightarrow
+a\in\mathcal C_1^{(n-3)}(\varnothing,P),
+\qquad
+d_t\le n-3.}
+\tag{TFT-R18.2}
+```
+
+**Proof.** In the reverse-product Frobenius coordinates, $P$ is a Ferrers
+downshape of the rectangle
+$R=[z-1]\times[u-1]$, and every legal ideal is an ordinary-coordinate upper
+set in that shape. Extend $I\in J(P)$ to
+
+```math
+\widehat I:=I\cup(R\setminus P).
+```
+
+Then $\widehat I$ is an upper set of $R$, and membership at every cell of
+$R\setminus P$ is predetermined positive. Run the standard rectangular
+staircase policy: querying the current boundary cell advances one coordinate
+after either reply, so at most $(z-1)+(u-1)-1=n-3$ cells are queried. Contract
+every predetermined query in $R\setminus P$. The resulting target-independent
+adaptive policy queries only cells of $P$, reconstructs $I$, and has no
+greater depth. This proves (TFT-R18.1). Apply `TFT-R3.1` to a missing target
+to obtain (TFT-R18.2). $\square$
+
+**Discussion.** The exponential memoized state count of an exact game
+solver is not a query-depth lower bound. The depth is at most linear in the
+row length, although a proper $q\ge2$ tree may not exist at any depth.
+
+## TFT-R19. Bottom-Singleton Spectrum And Exact Gap Closure
+
+**Status: Proved for every positive coprime row with $z\ge2$ in the general
+statement, and exactly on the displayed row in the closure statement.**
+
+**Bound Result.**
+
+Retain the notation $\mathscr M:=S_+(J(P))$; its definition does not require
+$W_{u,z}<D$. Order the bottom-cell masses
+
+```math
+\{s_+(g):1\le g<z\}
+```
+
+and put $m_{\min}$ for their minimum. Then
+
+```math
+\boxed{
+\mathscr M\cap
+\left[0,\frac53m_{\min}\right)
+=\{0\}
+\cup
+\left\{
+s_+(g):1\le g<z,\quad
+s_+(g)<\frac53m_{\min}
+\right\}.}
+\tag{TFT-R19.1}
+```
+
+Thus every integer strictly between consecutive displayed singleton masses
+below $5m_{\min}/3$ is absent from the ordinary ideal-mass spectrum. When
+$W_{u,z}<D$, each such integer in $[0,W_{u,z}]$ is also an excluded endpoint
+phase.
+
+On $(n,u,z)=(22,13,9)$,
+
+```math
+D=2{,}599{,}981,
+\qquad
+W_{13,9}=1{,}649{,}727<D,
+\qquad
+\kappa_D=954{,}367,
+\tag{TFT-R19.2}
+```
+
+and
+
+```math
+954{,}367\cdot96{,}274\equiv-1\pmod{2{,}599{,}981},
+\qquad
+t_D(0)=96{,}274.
+\tag{TFT-R19.3}
+```
+
+The labeled bottom-cell masses and their increasing rearrangement are
+
+```math
+\begin{aligned}
+(s_+(1),\ldots,s_+(8))
+&=(78{,}732,93{,}312,110{,}592,131{,}072,\\
+&\qquad 59{,}049,69{,}984,82{,}944,98{,}304),\\
+\operatorname{sort}\{s_+(1),\ldots,s_+(8)\}
+&=(59{,}049,69{,}984,78{,}732,82{,}944,\\
+&\qquad 93{,}312,98{,}304,110{,}592,131{,}072).
+\end{aligned}
+\tag{TFT-R19.4}
+```
+
+Since $5\cdot59{,}049/3=98{,}415$, (TFT-R19.1) gives
+
+```math
+\boxed{
+[93{,}313,98{,}303]\cap\mathscr M=\varnothing,
+\qquad
+E_D^{-1}(0)=\varnothing.}
+\tag{TFT-R19.5}
+```
+
+For every phase $t$ in that interval, the ideals below the threshold are
+exactly
+
+```math
+\boxed{
+\mathscr L_t
+=\{\varnothing,\{1\},\{2\},\{5\},\{6\},\{7\}\}.}
+\tag{TFT-R19.6}
+```
+
+The complete adaptive and reconstruction dispositions are
+
+```math
+\boxed{
+\mathfrak C_{t,1}=8<d_t=9,
+\qquad
+a_t\in
+\mathcal C_1^{(9)}(\varnothing,P)
+\setminus\mathcal C_1^{(8)}(\varnothing,P),
+\qquad
+V_{a_t}(\varnothing,P)=1.}
+\tag{TFT-R19.7}
+```
+
+At the proper floor,
+
+```math
+\boxed{
+\mathfrak C_{t,2}<\infty,
+\qquad
+\mathfrak P_{t,2}=\mathfrak D_{t,2}=\infty.}
+\tag{TFT-R19.8}
+```
+
+Thus the $4{,}991$ phases in (TFT-R19.5), including zero's phase, form one
+all-depth alias class: each is absent, its least ordinary mass-miss decision
+depth is nine, every fixed pivot fails at depth eight, and every complete
+rejecting tree has a reconstructive leaf.
+
+**Proof.** Every nonempty ideal contains a bottom cell because
+$\operatorname{Min}(P)=\{1,\ldots,z-1\}$. If an ideal contains two bottom
+cells, its mass is at least $2m_{\min}>5m_{\min}/3$. Otherwise, write any
+second cell $g\ge z$ uniquely as $g=r+kz$ with $1\le r<z$ and $k\ge1$.
+If some $r+jz$, $0\le j\le k$, belonged to $\Gamma_{u,z}$, then so would
+$g$; hence every term is a gap. Successive differences equal
+$z\in\Gamma_{u,z}$, so ideal closure contains the chain
+
+```math
+r,\ r+z,\ldots,g,
+\qquad 1\le r<z,
+```
+
+contained in the ideal. Formula `EIS-R6.1` gives
+$s_+(r+z)=2s_+(r)/3$, so the first two chain cells already have mass at
+least $5m_{\min}/3$. This proves (TFT-R19.1).
+
+Equations (TFT-R19.2)--(TFT-R19.4) follow directly from `TFT-R6.2`,
+`EIS-R6.1`--`EIS-R6.2`, and the eight coordinates in `OAC-R19.8`.
+Equations (TFT-R19.1)--(TFT-R19.4), together with (TFT-C.4) and
+$W_{13,9}<D$, then prove (TFT-R19.5)--(TFT-R19.6).
+
+For example,
+$10-1=11-2=9\in\Gamma_{13,9}$. If $x=1+9k\in P$ with $k\ge2$, then
+$x-6=13+9(k-2)\in\Gamma_{13,9}$; for $x=2+9k$ the analogous identity is
+$x-7=13+9(k-2)$. For $g\in\{5,6,7\}$ and $k\ge1$, the respective
+differences from bottom cells $1,2,3$ to $g+9k$ equal
+$13+9(k-1)$. These identities and the other residue classes give
+
+```math
+\begin{aligned}
+\operatorname{Min}(P\setminus\{1\})
+&=\{2,3,4,5,6,7,8,10\},\\
+\operatorname{Min}(P\setminus\{2\})
+&=\{1,3,4,5,6,7,8,11\},\\
+\operatorname{Min}(P\setminus\{g\})
+&=\{1,\ldots,8\}\setminus\{g\}
+\qquad(g\in\{5,6,7\}).
+\end{aligned}
+\tag{TFT-R19.9}
+```
+
+The singleton ideals $\{1\}$ and $\{2\}$ are maximal below every cut in
+(TFT-R19.5), so `TFT-R16.5` gives
+$c_t(\{1\})=c_t(\{2\})=8$. Equation (TFT-R16.7) gives
+$\mathfrak C_{t,1}=8$.
+
+For an upper bound on $d_t$, query the eight bottom cells. A positive reply
+at $3,4,$ or $8$, or two positive replies among $1,2,5,6,7$, certifies the
+high side. No positive reply gives the empty ideal. A unique positive reply
+at $5,6,$ or $7$ gives that singleton ideal. A unique positive reply at
+$1$ or $2$ requires only the additional query at $10$ or $11$,
+respectively. Equation (TFT-R19.9) proves that a negative reply leaves the
+singleton, while a positive reply gives the high side. Hence $d_t\le9$.
+
+For the reverse inequality, answer every query outside $\{1,2\}$
+negatively until one of $1,2$ is first queried; the empty ideal and
+$\{1,2\}$ keep opposite colors until that event. Answer that first query
+positively and all later queries according to its singleton ideal. Any
+monochromatic leaf on this path must then query negatively all eight minimal
+complementary cells in the corresponding set (TFT-R19.9), by the minimal
+transcript formula (TFT-R16.1), equivalently the low certificate formula
+(TFT-R16.5). Together with the positive query this forces depth nine. Thus
+$d_t=9$.
+
+Finally, every nonsingleton interval contained in the six-element low set
+(TFT-R19.6) and containing a low singleton is the edge
+$[\varnothing,\{g\}]$. Two such edges intersect at $\varnothing$, so no
+disjoint partition by nonsingleton monochromatic intervals can cover the
+five low singletons. Equations (TFT-R16.4) and `TFT-R4.3` give
+$\mathfrak P_{t,2}=\mathfrak D_{t,2}=+\infty$ and
+$V_{a_t}(\varnothing,P)=1$. Here
+$s_+(F_{13,9})=2^{10}=1{,}024$ and
+$W_{13,9}-s_+(F_{13,9})=1{,}648{,}703$, so throughout the displayed gap
+
+```math
+59{,}049=m_{\min}<t<1{,}648{,}703.
+```
+
+Equation (TFT-R16.8) therefore gives
+$\mathfrak C_{t,2}<\infty$, proving (TFT-R19.8). The all-depth alias
+statement follows from `TFT-R15.5`--`TFT-R15.7`. $\square$
+
+**Discussion.** This is an exact zero-fiber and $4{,}991$-target phase-family
+exclusion on one algebraic calibration row. On that gap it also sharply
+separates local certificates, disjoint proper mass-miss interval partitions,
+and proper mass-interval cell-query trees. It does not constrain other
+observations or cycle-conditioned policies. The row is independently outside
+the surviving cycle domain by `AOP-R1`, and the proof cannot by itself reach
+zero phases lying above $5m_{\min}/3$.
+
+## TFT-R20. Low-Star Competing-Pivot Theorem
+
+**Status: Proved in the `TFT-R15` context under the displayed low-sublevel
+hypothesis.**
+
+**Bound Result.** Assume $W_{u,z}<D$ and fix
+$t\in[0,W_{u,z}]\cap\mathbb Z\setminus\mathscr M$ as in (TFT-R15.1). Put
+
+```math
+P_{\min}:=\operatorname{Min}(P),
+\qquad k:=|P_{\min}|\ge2,
+```
+
+and suppose the ideals below the missing threshold $t$ are exactly
+
+```math
+\mathscr L_t
+:=\{I\in J(P):S_+(I)<t\}
+=\{\varnothing\}
+\cup\{\{g\}:g\in\operatorname{LowAtom}_t\},
+\qquad
+\operatorname{LowAtom}_t\subseteq P_{\min},
+\quad |\operatorname{LowAtom}_t|\ge2.
+\tag{TFT-R20.1}
+```
+
+For $g\in\operatorname{LowAtom}_t$, define
+
+```math
+\begin{aligned}
+\operatorname{Priv}(g)
+&:=\operatorname{Min}(P\setminus\{g\})
+\setminus(P_{\min}\setminus\{g\}),\\
+\operatorname{priv}(g)
+&:=|\operatorname{Priv}(g)|
+=|\operatorname{Min}(P\setminus\{g\})|-(k-1).
+\end{aligned}
+\tag{TFT-R20.2}
+```
+
+Here $P_{\min}\setminus\{g\}\subseteq
+\operatorname{Min}(P\setminus\{g\})$, so the count is nonnegative. Let
+$\operatorname{priv}_{(1)}\ge\operatorname{priv}_{(2)}$ be the two largest
+private counts among the low atoms. Then
+
+```math
+\boxed{
+\mathfrak C_{t,1}
+=\max\{2,k-1+\operatorname{priv}_{(1)}\},
+\qquad
+k+\operatorname{priv}_{(2)}
+\le d_t
+\le k+\operatorname{priv}_{(1)}.}
+\tag{TFT-R20.3}
+```
+
+If $\operatorname{priv}_{(1)}=\operatorname{priv}_{(2)}$, the decision
+depth is exact:
+
+```math
+\boxed{d_t=k+\operatorname{priv}_{(1)}.}
+\tag{TFT-R20.4}
+```
+
+Every complete $q=1$ rejecting tree has at least
+$|\operatorname{LowAtom}_t|-1$ singleton leaves, and no proper tree exists:
+
+```math
+\boxed{
+\min_{\mathcal T\text{ rejecting }a_t}
+\#\{\ell\in\operatorname{Leaf}(\mathcal T):|[A_\ell,B_\ell]|=1\}
+\ge |\operatorname{LowAtom}_t|-1,
+\qquad
+\mathfrak P_{t,2}=\mathfrak D_{t,2}=+\infty,
+\qquad
+V_{a_t}(\varnothing,P)=1.}
+\tag{TFT-R20.5}
+```
+
+For the canonical two-generator Frobenius gap poset, this sharpens to
+
+```math
+\boxed{
+\operatorname{priv}(g)\in\{0,1\},
+\qquad
+d_t
+=k+
+\mathbf1_{\{
+\#\{g\in\operatorname{LowAtom}_t:\operatorname{priv}(g)=1\}
+\ge2\}},
+\qquad
+0\le d_t-\mathfrak C_{t,1}\le1.}
+\tag{TFT-R20.6}
+```
+
+**Proof.** The maximal-low ideals are the singletons $\{g\}$ with
+$g\in\operatorname{LowAtom}_t$, and their complementary minimal-boundary
+sizes are $k-1+\operatorname{priv}(g)$. Any pair of low atoms is minimal
+high and has two maximal cells. If $H$ is any minimal-high ideal and
+$x\in\operatorname{Max}(H)$, then $H\setminus\{x\}$ is a proper ideal below
+$H$ and hence has at most one cell by (TFT-R20.1). Thus $H$ cannot have three
+maximal cells. Equation (TFT-R16.7) proves the first equality in
+(TFT-R20.3).
+
+For the upper depth bound, query all $k$ minimal cells. Zero positive replies
+force $\varnothing$; at least two force the high side; and a unique positive
+reply at a cell outside $\operatorname{LowAtom}_t$ also forces the high side.
+After a unique positive reply at $g\in\operatorname{LowAtom}_t$, the only
+unqueried minimal generators of $P\setminus\{g\}$ are the
+$\operatorname{priv}(g)$ cells in $\operatorname{Priv}(g)$. Query them all.
+A positive reply forces the high side, while all negative replies force
+$\{g\}$. Hence $d_t\le k+\operatorname{priv}_{(1)}$.
+
+Choose $g,h\in\operatorname{LowAtom}_t$ with the two largest private counts.
+Until one of them is queried, answer every other query negatively; the low
+ideal $\varnothing$ and high ideal $\{g,h\}$ remain compatible. Answer the
+first query in $\{g,h\}$ positively and continue according to that singleton
+ideal. The positive reply forces the lower endpoint to contain this atom, so
+a monochromatic low leaf cannot be $[\varnothing,\{g\}]$ or
+$[\varnothing,\{h\}]$; it must reconstruct the selected singleton. By
+(TFT-R16.1), the path therefore has length at least
+$1+(k-1)+\operatorname{priv}_{(2)}$, proving the lower bound and
+(TFT-R20.4).
+
+No monochromatic low interval can contain two distinct singleton ideals:
+its lower endpoint would be $\varnothing$ and its upper endpoint would
+contain their high union. Only one leaf can contain $\varnothing$, and it can
+contain at most one low singleton. At least
+$|\operatorname{LowAtom}_t|-1$ low singletons must therefore be singleton
+leaves. The same argument forbids a disjoint cover by nonsingleton low
+intervals, proving
+$\mathfrak P_{t,2}=\mathfrak D_{t,2}=+\infty$. Reconstruction supplies a
+$q=1$ tree, so $V_{a_t}(\varnothing,P)=1$.
+
+In the Frobenius poset, (TFT-R16.7) gives
+$\operatorname{width}(P)=k$. Since
+$\operatorname{Min}(P\setminus\{g\})$ is an antichain containing the other
+$k-1$ bottom cells, every private count is zero or one. Formula
+(TFT-R20.4) settles the cases with either zero or at least two private low
+atoms. If exactly one low atom $g$ has a private cell, first query another
+low atom $h$. On a positive reply, query the other $k-1$ bottom cells. On a
+negative reply, query the remaining $k-2$ bottom cells other than $g,h$.
+At least two positive bottom replies, or one outside
+$\operatorname{LowAtom}_t$, force the high side. A sole low positive reply
+is settled by querying $g$, while no positive reply is settled by querying
+the private cell of $g$. Every branch has depth at most $k$, and the lower
+bound in (TFT-R20.3) is $k$. This proves (TFT-R20.6). $\square$
+
+**Discussion.** `TFT-R19` has $k=8$, low atoms
+$\{1,2,5,6,7\}$, and private counts one at $1,2$ and zero at $5,6,7$.
+Hence `TFT-R20` recovers $d_t=9$ and shows that every complete rejecting
+tree on its target gap has at least four distinct reconstructive low leaves.
+The extra adaptive level is caused by competing maximal-low pivots, not by a
+large state graph.
+
+## TFT-R21. Wrapped Cut-Index Game And Two-Sided Certificates
+
+**Status: The wrapped normal form is proved in the common result context for
+every endpoint target; the certificate formula and bound assume the target is
+missing. No subcritical-width hypothesis is imposed.**
+
+**Bound Result.** Fix
+
+```math
+a\in\mathbb Z/D\mathbb Z,
+\qquad t:=t_D(a)=[\kappa_D^{-1}(a-1)]_D,
+\tag{TFT-R21.1}
+```
+
+and define the monotone integer-valued cut index
+
+```math
+\operatorname{cut}_{a,D}(I)
+:=2\left\lfloor\frac{S_+(I)-t}{D}\right\rfloor
++\mathbf1_{\{S_+(I)\notin t+D\mathbb Z\}}
+\qquad(I\in J(P)).
+\tag{TFT-R21.2}
+```
+
+For every legal interval $[A,B]\subseteq J(P)$,
+
+```math
+\boxed{
+\operatorname{MassMiss}_{(A,B)}(a)=1
+\iff
+\operatorname{cut}_{a,D}(A)=\operatorname{cut}_{a,D}(B)
+\in2\mathbb Z+1.}
+\tag{TFT-R21.3}
+```
+
+Thus an unrestricted-width $q=1$ mass-miss tree is exactly a deterministic
+cell-query tree whose leaves are odd monochromatic intervals for
+(TFT-R21.2). At retained floor $q\ge2$, every such leaf must additionally
+contain at least $q$ legal ideals. An even cut index marks an attained target
+lift and cannot belong to a rejecting leaf.
+
+Now assume $a\notin E_D(J(P))$. Then every cut index is odd, and the monotone
+gap index
+
+```math
+\operatorname{gap}_{a,D}(I)
+:=\left\lfloor\frac{S_+(I)-t}{D}\right\rfloor
+=\frac{\operatorname{cut}_{a,D}(I)-1}{2}
+\tag{TFT-R21.4}
+```
+
+is constant on a legal interval exactly when that interval rejects $a$.
+
+For a fixed $J\in J(P)$, put
+
+```math
+\begin{aligned}
+b^-_{a,D}(J)
+&:=t+D\operatorname{gap}_{a,D}(J),\\
+b^+_{a,D}(J)&:=b^-_{a,D}(J)+D,
+\end{aligned}
+\qquad
+b^-_{a,D}(J)<S_+(J)<b^+_{a,D}(J).
+\tag{TFT-R21.5}
+```
+
+The least transcript cost of a rejecting interval containing $J$ is
+
+```math
+\boxed{
+\begin{aligned}
+c^{\mathrm{wrap}}_a(J)
+={}&
+\min_{\substack{X\subseteq\operatorname{Max}(J)\\
+S_+(\mathord\downarrow X)>b^-_{a,D}(J)}}|X|\\
+&+
+\min_{\substack{Y\subseteq\operatorname{Min}(P\setminus J)\\
+S_+(\mathord\uparrow Y)>W_{u,z}-b^+_{a,D}(J)}}|Y|.
+\end{aligned}}
+\tag{TFT-R21.6}
+```
+
+Both minima are finite, with the empty set allowed. Consequently,
+
+```math
+\boxed{
+\max_{J\in J(P)}c^{\mathrm{wrap}}_a(J)
+\le2\operatorname{width}(P)=2(z-1).}
+\tag{TFT-R21.7}
+```
+
+The fixed-pivot adversary associated with $J$ survives every transcript of
+depth at most $h$ exactly when
+
+```math
+\boxed{c^{\mathrm{wrap}}_a(J)>h.}
+\tag{TFT-R21.8}
+```
+
+**Proof.** The cut index labels each lift in $t+D\mathbb Z$ by an even
+integer and each open strip between consecutive lifts by the intervening odd
+integer. It is monotone in $S_+$. Therefore
+$[S_+(A),S_+(B)]$ avoids $t+D\mathbb Z$ exactly when its endpoint masses
+have one common odd label. This proves (TFT-R21.3) and the decision-tree
+statement. Under missingness, (TFT-C.4) removes every even label and gives
+(TFT-R21.4).
+
+An interval $[A,B]$ containing $J$ rejects $a$ exactly when
+
+```math
+S_+(A)>b^-_{a,D}(J),
+\qquad
+S_+(B)<b^+_{a,D}(J).
+```
+
+Its lower endpoint is generated minimally by positive observations at
+$\operatorname{Max}(A)$, and its excluded upper filter by negative
+observations at $\operatorname{Min}(P\setminus B)$. As in (TFT-R16.5), each
+side may be moved to the corresponding boundary antichain of $J$ without
+weakening its inequality. The two choices are independent because
+$A\subseteq J\subseteq B$, proving (TFT-R21.6). Taking all maximal cells of
+$J$ and all minimal cells of its complement is feasible by (TFT-R21.5).
+Each is an antichain of size at most $\operatorname{width}(P)=z-1$, proving
+(TFT-R21.7). Comparing the minimum transcript cost with depth gives
+(TFT-R21.8), exactly as in (TFT-R16.6). $\square$
+
+**Discussion.** When $W_{u,z}<D$ and $0\le t\le W_{u,z}$, the gap index has
+only the two values $-1,0$. One term in (TFT-R21.6) vanishes on each side of
+the cut, recovering `TFT-R15`--`TFT-R16`. For $W_{u,z}>D$, the exact game is
+instead a multi-cut problem. For a missing target, the two-sided bound
+controls every fixed pivot; it does not build a compatible global tree or
+prevent moving-pivot survival.
+
+## TFT-R22. Cycle-Facing Subcritical-Width Separation
+
+**Status: The row-width implication is proved in the common result context;
+its hypothetical-cycle corollary imports the cycle-facing bottom-support
+floor of `OAC-R19.11`.**
+
+**Bound Result.** If
+
+```math
+z-1\ge934,
+\qquad
+\varepsilon_{n,u}
+\le\log_2\!\left(1+\frac{934}{36}\right).
+\tag{TFT-R22.1}
+```
+
+Then
+
+```math
+\boxed{W_{u,z}>D.}
+\tag{TFT-R22.2}
+```
+
+Under the complete cycle-facing imports of `SDP-R18l` and `OAC-R19.11`, every
+coprime row supporting a hypothetical positive-cycle profile has
+$z-1\ge934$. Hence any
+such profile in the closest-row regime $0<\varepsilon_{n,u}<1$ lies on a row
+with $W_{u,z}>D$. The binary threshold normal form `TFT-R15` and its low-star
+specialization `TFT-R20` therefore cannot directly contain that profile; any
+mass-interval exclusion must retain the wrapped cuts and equality states of
+`TFT-R21`.
+
+**Proof.** Since $P$ has the $z-1$ bottom cells in (OAC-R19.7), the first
+$934$ of them exist. Equation (OAC-R19.10) gives
+
+```math
+W_{u,z}
+\ge\widetilde{\mathcal E}^{\mathrm S}_{934}(n,u)
+>\frac{934}{36}3^u.
+```
+
+On the other hand,
+
+```math
+D=3^u(2^{\varepsilon_{n,u}}-1)
+\le\frac{934}{36}3^u
+```
+
+by (TFT-R22.1), proving (TFT-R22.2). The cycle-facing bottom-support floor in
+`OAC-R19.11` forces at least $934$ distinct bottom cells and hence
+$z-1\ge934$; also $1<\log_2(1+934/36)$. This proves the corollary. $\square$
+
+**Discussion.** This is a paradigm boundary, not a cycle exclusion. Small
+$W<D$ rows remain exact discovery and calibration domains, but direct
+cycle-facing transport must retain all lifts $t+D\mathbb Z$ and the actual
+cycle restrictions. Increasing the binary-game depth cannot cross this
+width transition.
+
 ## Open Boundary
 
-The results do not prove that zero has a proper mass-interval cover, that it
-lacks one, or that its optimal cover differs from a nonzero missing target.
-They do not bound decision-tree size or depth uniformly in $(u,z)$ and do not
-import finite target-atlas behavior into an infinite-row claim. `TFT-R6`
+The results do not give a cycle-facing proper zero cover or an intractability
+theorem. `TFT-R19`--`TFT-R20` close the binary low-star game on one complete
+calibration row, but `TFT-R22` proves that any closest row supporting the
+imported cycle-facing bottom floor has $W_{u,z}>D$. Thus that closure does not
+transport to the infinite prime-row cycle window.
+
+`TFT-R21` gives the exact surviving wrapped game. Every missing-target fixed
+pivot then fails by depth $2(z-1)$, but no global laminar-tree bound, proper
+$q\ge2$ partition theorem, or lower bound for a moving-pivot adversary is
+proved. `TFT-R18` supplies the target-independent reconstruction cap $n-3$,
+not a runtime or complexity lower bound. Nor is there a theorem correlating
+the absolute zero cut with the cycle-restricted legal domain before
+reconstruction. `TFT-R15` only rules out zero uniqueness inside one
+subcritical attained-mass gap; it gives no analogous wrapped target quotient.
+`TFT-R6`
 does not prove that zero belongs to the root-excluded family on every prime
-row or characterize the rows on which that membership holds. `TFT-R7` does
+row; `TFT-R14` characterizes each flag exactly but gives no uniform row law.
+`TFT-R7` does
 not prove that zero lies in a one-cell gap, that bounded-depth gap families
 exhaust the residual holes, or that a finite-row cell-dominance pattern
 persists on prime rows in the Archimedean window.
-`TFT-R10` does not bound the depth, rank, or generator complexity required
-to distinguish a missing upper-filter mass, and it does not prove that zero
-is special among them. `TFT-R11`--`TFT-R13` do not bound the deficit
-frontier or adaptive adversarial survival depth as functions of the row
-parameters.
+`TFT-R10` does not bound the generator complexity required to distinguish a
+missing upper-filter mass, and it does not prove that zero is special among
+them. `TFT-R11`--`TFT-R22` do not give an infinite-row deficit-frontier law,
+a wrapped moving-pivot bound, or a proper $q\ge2$ survival theorem in the
+cycle-facing domain.
 
 ## Source Map
 
 - canonical endpoint and injective positive mass: `EIS-R6`;
 - legal ideal model: `SDP-R18.5`--`SDP-R18.9`;
+- Frobenius reverse-product coordinates: `SDP-R18e`;
+- bottom cells and their exact masses: `OAC-R19.7`--`OAC-R19.9` and
+  `EIS-R6.1`;
+- cycle-facing bottom-support floor and width transition: `SDP-R18l`,
+  `OAC-R19.10`--`OAC-R19.11`, and `TFT-R22`;
+- ambient quotient interpretation: [IA 16 open-return audit](../IA16-open-return-audit.md),
+  `TFT-R6.2`--`TFT-R6.4`, and direct four-adic arithmetic (`TFT-R14`);
 - adopted local strategy and reconstruction semantics:
   [`TFT Directions 02`](./directions/tft-directions-02.md).

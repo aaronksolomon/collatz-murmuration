@@ -597,3 +597,202 @@ The factual
 [`compute return`](./compute-returns/2026-09-04-TFT-hl1p-01.md) and
 [`operational manifest`](../../../../working_data/target-fiber-testing/TFT-hl1p-01-summary.md)
 preserve every pivot, boundary witness, depth count, audit stream, and hash.
+
+## Entry 14: Zero-Signature Population Is Underpowered Before Features
+
+**Status: completed probe outcome `TFT-ZS0U` 2026-09-05; supporting evidence
+only.**
+
+The exact replay classified the $23$ complete atlas rows as
+
+```math
+16\ \text{root-excluded zeros}
+\quad\sqcup\quad
+7\ \text{root-allowed missing zeros}.
+```
+
+All $528{,}700$ endpoint records replayed with zero multiplicity $0$ and with
+the recorded rowwise profile and image cardinalities. Three of the seven
+primary rows have certified-prime $D$.
+
+The cost-only scan of all $39{,}826$ root-phase rows with $5\le n\le1000$
+found only $10$ root-allowed rows with
+$|J(P_{u,z})|\le2{,}000{,}000$. This is an upper bound on the usable primary
+population because three of the ten have unresolved occupancy. Only three of
+the ten are prime-typed.
+
+For one bounded row statistic, $\alpha=0.05$, and the permissive equivalence
+margin $\Delta=1/3$, the distribution-free confirmatory floor is $17$ rows.
+With four discovery and four validation rows, the necessary total is $25$;
+the feasible upper-bound deficit is therefore $15$. The $25$th least-cost
+root-allowed row already has
+
+```math
+|J(P)|=24{,}512{,}635{,}642,
+\qquad
+\sum_{i=1}^{25}|J(P_i)|=66{,}548{,}078{,}611.
+```
+
+No target feature, classifier, new endpoint image, or deeper query computation
+was run. The declared three-panel equivalence program terminates at its
+population gate.
+
+The
+[`preregistration`](./preregistrations/2026-09-05-TFT-zs0-01.md) and
+[`operational manifest`](../../../../working_data/target-fiber-testing/TFT-zs0-01-summary.md)
+preserve the source hashes, exact row registry, feasibility panel, cost
+frontier, power calculation, event stream, and empty failure log.
+
+## Entry 15: The Adaptive Game Closes Exactly On The Primary Row
+
+**Status: theorems `TFT-R15`--`TFT-R19` proved 2026-09-05; no new probe
+run.**
+
+The mass-miss game for a missing subcritical phase $t$ is exactly the
+cell-membership decision tree for
+
+```math
+\chi_t(I)=\mathbf1_{\{S_+(I)>t\}}.
+```
+
+Its all-depth target quotient is the gap of $t$ in the attained mass
+spectrum. Pointwise certificates, disjoint monochromatic interval
+partitions, and laminar query trees form the exact hierarchy
+
+```math
+\mathfrak C_{t,q}\le\mathfrak P_{t,q}\le\mathfrak D_{t,q}.
+```
+
+At $q=1$, `TFT-R16` identifies `TFT-R13` fixed pivots with ordinary point
+certificates and bounds their complexity by the Frobenius-poset width
+$z-1$. `TFT-R17` proves that every positive weighted Boolean face is evasive
+on its relevant coordinates and supplies a positive injective example with
+$\mathfrak C_{t,1}<d_t$. `TFT-R18` gives the complementary universal
+staircase cap $d_t\le n-3$. Thus memoized-state growth and query depth are
+now cleanly separated.
+
+The bottom-singleton theorem `TFT-R19` turns the primary row from an
+enumerated hole into an analytic closure. Every nonsingleton legal ideal has
+mass at least $98{,}415$, while
+
+```math
+t_D(0)=96{,}274,
+\qquad
+93{,}312<t_D(0)<98{,}304.
+```
+
+Therefore the complete interval
+
+```math
+[93{,}313,98{,}303]
+```
+
+is absent from the legal mass spectrum. Its $4{,}991$ phases share the same
+game, so zero is not unique within the excluded family. Their exact low
+side is
+
+```math
+\{\varnothing,\{1\},\{2\},\{5\},\{6\},\{7\}\}.
+```
+
+This finite geometry gives the sharp disposition
+
+```math
+\mathfrak C_{t,1}=8<d_t=9,
+\qquad
+V_{a_t}(\varnothing,P)=1.
+```
+
+Hence a fixed pivot survives through depth seven, every fixed pivot fails at
+depth eight, an adaptive adversary survives depth eight, and a depth-nine
+tree rejects only with an unavoidable reconstructive leaf. Proper rejecting
+edges cover every ideal, but their overlapping low-star geometry cannot
+form even a disjoint proper interval partition. This is an exact local
+cover-to-partition obstruction, not state-search exhaustion.
+
+No infinite-row transport follows. The general theorem sees only phases
+below $5m_{\min}/3$, whereas a cycle-facing zero phase need not remain at
+that scale. The durable successor question is therefore a symbolic landing
+law into a controlled mass-spectrum band, or a certificate class that uses
+cycle restrictions beyond the unrestricted ideal lattice.
+
+## Entry 16: Low-Star Mechanism And Wrapped Paradigm Boundary
+
+**Status: theorems `TFT-R20`--`TFT-R22` proved and independently audited
+2026-09-05; no new probe run and no IA strategy reconciliation performed.**
+
+The scope audit narrows Entry 15: `TFT-R19` is an exact algebraic calibration-
+row exclusion and a boundary for mass-interval cell-query policies on its
+displayed target gap. The row is not cycle-facing, and the conclusion does
+not constrain arbitrary adaptive legality policies.
+
+`TFT-R20` isolates the reusable low-star mechanism. If the low sublevel is
+the empty ideal plus at least two singleton bottom atoms and
+$k=|\operatorname{Min}(P)|$, then private boundary counts determine the
+fixed-certificate rank and adaptive depth. In a two-generator Frobenius gap
+poset every private count is zero or one and
+
+```math
+d_t
+=k+
+\mathbf1_{\{
+\#\{g\in\operatorname{LowAtom}_t:\operatorname{priv}(g)=1\}\ge2\}},
+\qquad
+0\le d_t-\mathfrak C_{t,1}\le1.
+```
+
+Every rejecting tree has at least
+$|\operatorname{LowAtom}_t|-1$ singleton leaves, and no proper $q=2$ tree
+exists. On $(22,13,9)$ this gives $d_t=9$ and at least four distinct
+reconstructive low leaves. Thus the observed near-worst case is exact:
+competing pivots cost at most one level beyond the worst fixed certificate.
+
+`TFT-R21` extends the game beyond $W_{u,z}<D$. For every target, the monotone
+cut index
+
+```math
+\operatorname{cut}_{a,D}(I)
+=2\left\lfloor\frac{S_+(I)-t_D(a)}D\right\rfloor
++\mathbf1_{\{S_+(I)\notin t_D(a)+D\mathbb Z\}}
+```
+
+labels exact target lifts evenly and open strips oddly. A transcript rejects
+the target exactly when its endpoint labels coincide and are odd. For a
+missing target, the exact two-sided fixed-pivot cost is the sum of lower and
+upper boundary-antichain costs and is at most $2(z-1)$.
+
+`TFT-R22` locates the paradigm transition:
+
+```math
+z-1\ge934,
+\qquad
+\varepsilon_{n,u}
+\le\log_2\!\left(1+\frac{934}{36}\right)
+\Longrightarrow
+W_{u,z}>D.
+```
+
+The imported cycle-facing bottom floor supplies $z-1\ge934$. Hence every
+closest row capable of supporting the hypothetical cycle profile lies in the
+wrapped, multi-cut regime. More binary-game depth cannot reach that domain.
+
+The next in-paradigm computation, if authorized, is therefore a small exact
+prime-row wrapped-cut audit: compute the cut-index colors, the two-sided
+certificate distribution, and zero/control alias classes on complete
+$W>D$ rows. Its adversarial outcome is immediate scalar-gap saturation,
+which would close further mass-only elaboration rather than trigger blind
+depth growth.
+
+The outward audit ranks three non-mass successors above target-blind fiber
+energy:
+
+1. same-necklace three-root integral-state synchronization using
+   `EIS-R22`--`EIS-R24`, `EIS-R29`, and `XRS-R39`;
+2. a scoped nonlinear observation-complexity theorem on the canonical cubes
+   of `SZA-R23c`;
+3. capped-bridge/tail realizability with the independently decoded least
+   state from `CCA-R13`--`CCA-R14`.
+
+The first is the most zero-specific row-closure route; the second is the most
+tractable route to a genuine method lower bound. Each requires a separate
+branch-complete direction before computation.
