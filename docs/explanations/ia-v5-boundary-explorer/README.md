@@ -1,6 +1,18 @@
 # Manuscript V5 Boundary Explorer
 
-Status: v5-only manuscript companion; walking skeleton available for evaluation
+Status: v5-only, cell-driven exploration notebook
+
+## Current Workflow
+
+Edit `WORD` in the notebook's section 1 and execute that cell and all following
+cells in order; run the imports once per kernel, or use **Run All**. The row is
+inferred from the word. Exact tables replace the linked interactive plot stack.
+Rejected inputs clear derived state and display a scope message in subsequent
+cells. The selected `1110101100` has $(n,u,z)=(10,6,4)$ and is rejected by the
+coprime scope; `11101100` is a supported example.
+
+The sections below preserve the original companion design; their linked-view
+and preset plans are not the current notebook interface.
 
 This folder governs a focused interactive companion to manuscript v5. The v5
 manuscript is its sole mathematical context and authority. It is an explainer
