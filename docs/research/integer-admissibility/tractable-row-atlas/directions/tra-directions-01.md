@@ -2,8 +2,10 @@
 
 Date: 2026-09-06
 
-Status: active local exploratory direction; branch-complete design; no probe
-authorized; not an IA program epoch
+Status: frozen; superseded by [TRA-02](./tra-directions-02.md). Initial static
+census and small wrapped games completed; not an IA program epoch. Finite outcomes,
+symbolic consequences and the next connector are recorded in
+[work entries 2--5](../tractable-row-atlas-work.md#entry-2-static-census-and-acceptance-replay).
 
 Canonical notation:
 [IA symbol glossary](../../ia-canonical-symbol-glossary.md).

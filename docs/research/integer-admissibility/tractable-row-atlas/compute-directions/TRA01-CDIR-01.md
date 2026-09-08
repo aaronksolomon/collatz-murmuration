@@ -2,8 +2,9 @@
 
 Date: 2026-09-06
 
-Status: active local compute companion; design only; no implementation or run
-authorized
+Status: frozen; superseded by [TRA02-CDIR-02](./TRA02-CDIR-02.md). Initial `TRA-C0/C1` census and small
+`TRA-C3` family games completed. Scope, outcomes and remaining gates are
+recorded in [work entries 2--5](../tractable-row-atlas-work.md#entry-2-static-census-and-acceptance-replay).
 
 Governing local direction:
 [`TRA-01`](../directions/tra-directions-01.md).
@@ -210,7 +211,12 @@ target identity is excluded from $\mathcal F$.
 | `TRA-C1V` | mass-to-endpoint fibers fail independent replay | minimal failed target and ideal | invalid computation; stop |
 
 Multiple nonexclusive structural branches may fire; the return reports all of
-them.
+them. For a pure deterministic target-feature census, `TRA-C1Z` is only a
+descriptive candidate: a singleton full target class decodes phase, while
+uniqueness conditional on already knowing missingness is not an exclusion
+certificate. Independent certificate force is required before a proper
+connector claim. `TRA-C0E` (static replay) and `TRA-C0D` (missing upper
+layers) are orthogonal flags and may both hold.
 
 ## 6. Gate `TRA-T4` — Three-Root Symbolic Preflight
 

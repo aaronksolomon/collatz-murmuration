@@ -1,0 +1,615 @@
+# Incoming-order structure and ancestral rejection
+
+I obtain a **whole-carrier structural reduction**, but not yet an unconditional incoming-state separation theorem.
+
+The new point is that fixing the common terminal state changes the order theory: **moving the odd positions later lowers every state of the actual incoming history**, not merely its entrance. This gives an exact reduction of downward-closed state tests to a maximal-word frontier.
+
+There is also a target-specific consequence of the shared terminal state: **a certified dynamical obstruction in one incoming alias can reject the entire carrier**. This is stronger than rejecting that alias as the closing word. However, synchronized mergers supply a precise surviving mode, so neither additional state windows nor additional incoming histories automatically produce separation.
+
+## 1. Fixed carrier and incoming histories
+
+Retain one compatible, proper physical carrier with one decoded component \(Q\). Write
+
+$$
+q=|Q|,\qquad B=|Q|_1,\qquad
+N=n-q,\qquad U=u-B.
+$$
+
+If the earliest critical prefix has weight \(A\), put
+
+$$
+v:=B-A,\qquad U_0=U+v.
+$$
+
+Assume the accumulated observed-prefix constraints pin the unique necessary integer \(x_*\), and set
+
+$$
+y_*:=T_Q(x_*).
+$$
+
+The physical hidden language remains
+
+$$
+\mathscr H=
+\left\{
+H:
+\begin{array}{l}
+|H|=N,\quad |H|_1=U,\quad QH\in\Omega,\\
+\rho(H)\equiv
+2^{-q}\bigl(Dc-3^U\rho(Q)\bigr)
+\pmod{3^{U_0}}
+\end{array}
+\right\},
+\tag{1}
+$$
+
+where \(\Omega\) retains the original physical and canonical restrictions. No new conditioning on a selected hidden word is being imposed. Properness and uniqueness of the necessary integer remain distinct, as required by the update. 
+
+For \(H\in\mathscr H\), define its entire incoming history by
+
+$$
+Z_j(H):=
+\frac{
+2^{N-j}x_*-\rho(H[j:N))
+}{
+3^{|H[j:N)|_1}
+},
+\qquad 0\le j\le N.
+\tag{2}
+$$
+
+Thus
+
+$$
+Z_0(H)=\eta_H,\qquad Z_N(H)=x_*.
+$$
+
+The previous return establishes that these are positive integer states and that \(H\) is their actual parity itinerary. Also,
+
+$$
+\eta_H\equiv y_*\pmod{3^v},
+\tag{3}
+$$
+
+and
+
+$$
+\rho(QH)-Dx_*
+=
+2^q3^U(y_*-\eta_H).
+\tag{4}
+$$
+
+Consequently, the target remains exactly
+
+$$
+\boxed{
+\mathcal C\cap\mathcal Z_{u,z}=\varnothing
+\iff
+y_*\notin\{\eta_H:H\in\mathscr H\}.
+}
+\tag{5}
+$$
+
+The results below do not replace this equality test by another name.
+
+---
+
+## 2. Terminal-order theorem
+
+For length-\(N\), weight-\(U\) words, let
+
+$$
+\pi_0(H)<\cdots<\pi_{U-1}(H)
+$$
+
+be their relative one-positions. Define
+
+$$
+H\preceq K
+\iff
+\pi_i(H)\le\pi_i(K)\quad(0\le i<U).
+\tag{6}
+$$
+
+Thus \(K\) is obtained from \(H\) by moving ones to the right. This is a comparison of hidden words at the **same physical cut**, not a comparison after independently canonicalizing their necklaces.
+
+### Theorem 1 — Pointwise antitonicity of common-terminal histories
+
+**Status: proved.**
+
+Let \(H,K\) have the same length and weight and admit positive integer histories ending at the same positive integer \(x_*\). Then
+
+$$
+\boxed{
+H\preceq K
+\quad\Longrightarrow\quad
+Z_j(H)\ge Z_j(K)
+\quad(0\le j\le N).
+}
+\tag{7}
+$$
+
+If \(H\ne K\), put
+
+$$
+r:=1+\max\{i:H_i\ne K_i\}.
+$$
+
+Then the stronger conclusion is
+
+$$
+\boxed{
+Z_j(H)>Z_j(K)\quad(0\le j<r),
+\qquad
+Z_j(H)=Z_j(K)\quad(r\le j\le N).
+}
+\tag{8}
+$$
+
+The two paths have no state-order crossing. They merge exactly after the final differing bit.
+
+### Proof
+
+First consider one adjacent move
+
+$$
+10\longmapsto01.
+$$
+
+Let \(s>0\) be the common state immediately after this two-bit block. The backward states are
+
+$$
+\begin{array}{c|ccc}
+&\text{before block}&\text{middle}&\text{after block}\\ \hline
+10&(4s-1)/3&2s&s\\
+01&(4s-2)/3&(2s-1)/3&s .
+\end{array}
+\tag{9}
+$$
+
+The \(10\) history is strictly larger before and inside the block. Before the block, the two histories are obtained by applying the same inverse affine prefix maps, all of which have positive slope. Hence the inequality propagates backward to every earlier position.
+
+Every comparison \(H\preceq K\) can be realized by a sequence of adjacent \(10\to01\) moves. For completeness, the intermediate comparison words need not belong to the modular carrier. Their rational entrances remain positive: their numerators lie between \(\rho(H)\) and \(\rho(K)\), so their entrances lie between the two positive endpoint entrances. All their subsequent affine states are positive. Applying (9) successively proves (7).
+
+The suffixes beginning at \(r\) agree, so backward uniqueness gives equality at every \(j\ge r\). If equality occurred at some \(j<r\), determinism of the integer Collatz map would make the entire remaining parity suffixes agree, contradicting the definition of \(r\). This proves (8). ∎
+
+**This differs from the cyclic relative-response situation.** No dyadic rescaling of the states is needed here. Fixing the right endpoint produces order of the raw integer states themselves.
+
+---
+
+## 3. The maximal incoming frontier controls all downward state tests
+
+Let
+
+$$
+\mathscr M:=\operatorname{Max}_{\preceq}(\mathscr H).
+\tag{10}
+$$
+
+These are maximal words **inside the exact residue-compatible physical language**, not maximal words in the unrestricted binary language. The congruence and retained prior are part of their definition.
+
+### Corollary 1 — Exact maximal-frontier reduction
+
+**Status: proved.**
+
+Let \(\mathcal A\subseteq\mathbb R^{N+1}\) be coordinatewise downward closed:
+
+$$
+z\in\mathcal A,\quad z'\le z
+\quad\Longrightarrow\quad
+z'\in\mathcal A.
+$$
+
+Then
+
+$$
+\boxed{
+\exists H\in\mathscr H:\ Z(H)\in\mathcal A
+\iff
+\exists M\in\mathscr M:\ Z(M)\in\mathcal A.
+}
+\tag{11}
+$$
+
+### Proof
+
+Every \(H\in\mathscr H\) has a maximal extension \(M\in\mathscr M\) with \(H\preceq M\), because \(\mathscr H\) is finite. Theorem 1 gives \(Z(M)\le Z(H)\). Downward closure proves the nontrivial implication. ∎
+
+For the supplied universal upper state window \(V\), this gives the **joint**, rather than coordinatewise, feasibility reduction
+
+$$
+\boxed{
+\exists H\in\mathscr H\ \forall j:\ Z_j(H)\le V
+\iff
+\exists M\in\mathscr M\ \forall j:\ Z_j(M)\le V.
+}
+\tag{12}
+$$
+
+Thus
+
+$$
+\boxed{
+\forall M\in\mathscr M\ \exists j:\ Z_j(M)>V
+\quad\Longrightarrow\quad
+\mathcal C\cap\mathcal Z_{u,z}=\varnothing.
+}
+\tag{13}
+$$
+
+The same statement holds for position-dependent upper windows. It uses the existing window; it does not improve its numerical value. The window itself is licensed for actual cycle states by the update. 
+
+There is a complementary exact statement for two-sided windows.
+
+### Corollary 2 — Order-convexity of complete state-window survival
+
+**Status: proved.**
+
+Suppose
+
+$$
+H^-\preceq H\preceq H^+.
+$$
+
+If
+
+$$
+a_j\le Z_j(H^+)
+\quad\text{and}\quad
+Z_j(H^-)\le b_j
+\qquad(0\le j\le N),
+$$
+
+then
+
+$$
+\boxed{
+a_j\le Z_j(H)\le b_j
+\qquad(0\le j\le N).
+}
+\tag{14}
+$$
+
+In particular, if both endpoint histories satisfy the same complete state windows, every residue-compatible physical word between them satisfies those windows.
+
+This identifies a specific near-worst-case survivor:
+
+$$
+\boxed{
+\text{an ordered region of the exact incoming fiber whose two
+extremal histories already satisfy every state window}.
+}
+\tag{15}
+$$
+
+Inside such a region, checking more individual incoming states cannot supply another window rejection. All those inequalities are already forced by the two extremal histories.
+
+**Limitation.** Neither (11) nor (12) preserves the target equality \(\eta_H=y_*\). Equality to a distinguished entrance is not a downward-closed predicate. It would be invalid to replace \(\mathscr H\) by \(\mathscr M\) when testing (5).
+
+---
+
+## 4. A genuine whole-carrier rejection from one alias
+
+The common-terminal construction supplies more than necessary states. Every history in (2) is an actual integer history. This permits a rejection witness to come from a word that is **not** the closing word.
+
+### Theorem 2 — Ancestral certificate lifting
+
+**Status: proved, with the stated certificate hypothesis.**
+
+Let \(\mathcal B\subseteq\mathbb Z_{>0}\) be a certified set such that no point of \(\mathcal B\) can eventually enter a cycle of least period \(n\).
+
+If
+
+$$
+\boxed{
+\exists H\in\mathscr H\ \exists j:\ Z_j(H)\in\mathcal B,
+}
+\tag{16}
+$$
+
+then
+
+$$
+\boxed{
+\mathcal C\cap\mathcal Z_{u,z}=\varnothing.
+}
+\tag{17}
+$$
+
+### Proof
+
+The certified node satisfies
+
+$$
+T^{N-j}(Z_j(H))=x_*.
+$$
+
+Therefore \(x_*\) cannot lie on a least-period-\(n\) cycle.
+
+If a zero word existed in the carrier, its necessary root state would be \(x_*\). Its period would be exactly \(n\): a shorter period \(p\mid n\) would repeat its parity word \(n/p\) times, forcing \(n/p\mid u\), contrary to \(\gcd(n,u)=1\). Thus a zero word is impossible. ∎
+
+The coprime period argument uses only the packet’s length, weight, and integer-cycle domain; it does not use minimum-root locking. 
+
+This changes the quantifier:
+
+$$
+\begin{array}{ll}
+\text{ordinary cycle-window test:}&
+\text{a violation usually eliminates the tested closing word};\\[1mm]
+\text{ancestral certificate:}&
+\text{one certified alias eliminates every closing word in the carrier}.
+\end{array}
+\tag{18}
+$$
+
+### An exact hypothesis distinction
+
+A theorem saying merely
+
+$$
+x_{\min}\ge B
+\quad\text{for every nontrivial cycle}
+$$
+
+does **not**, by itself, license \(\{1,\ldots,B-1\}\subseteq\mathcal B\). A transient integer below \(B\) could, consistently with that statement alone, enter a cycle whose states are all above \(B\).
+
+For that application one needs the stronger, explicit basin certificate: every integer in the specified initial interval eventually reaches an excluded cycle. The packet displays the imported cycle-minimum consequence; I am not silently strengthening it here. 
+
+Under a separately licensed basin-interval hypothesis, Theorem 1 gives
+
+$$
+\boxed{
+\exists H\in\mathscr H,\ j:\ Z_j(H)<B
+\iff
+\exists M\in\mathscr M,\ j:\ Z_j(M)<B.
+}
+\tag{19}
+$$
+
+Therefore maximal incoming words suffice both for searching for such an ancestral rejection and for testing whether any history survives all upper windows.
+
+### A non-numerical ancestral certificate: a wrong-clock meeting
+
+Suppose two incoming histories satisfy
+
+$$
+Z_j(H)=Z_k(K),\qquad j<k.
+$$
+
+Their remaining times to \(x_*\) are \(N-j\) and \(N-k\). Determinism gives
+
+$$
+\boxed{
+T^{k-j}(x_*)=x_*.
+}
+\tag{20}
+$$
+
+Since \(0<k-j<n\), this rejects the entire carrier.
+
+Similarly, if an incoming node equals an observed state,
+
+$$
+Z_j(H)=Y_t(x_*),\qquad 0\le t\le q,
+$$
+
+then
+
+$$
+\boxed{
+T^{\,t+N-j}(x_*)=x_*.
+}
+\tag{21}
+$$
+
+Every return time strictly between \(0\) and \(n\) rejects. The return time \(n\) occurs precisely at
+
+$$
+j=0,\qquad t=q,\qquad \eta_H=y_*,
+$$
+
+which is the desired closing seam itself.
+
+These comparisons legitimately combine different physical aliases: they combine **proved integer paths to the same absolute state**, not unsupported possible states belonging to incompatible zero witnesses.
+
+---
+
+## 5. A sharp synchronized free mode
+
+The preceding rejection rules do not imply that different incoming histories must meet at different clocks. They can merge at exactly the same clock while retaining the same composition.
+
+Here is a complete classification of the nearest ordered case.
+
+### Lemma 3 — Ordered unit-gap coalescences
+
+**Status: proved.**
+
+Let \(H\preceq K\) be distinct words of length \(N\) and weight \(U\), with incoming histories ending at the same \(x_*\). Then
+
+$$
+\boxed{
+\eta_H-\eta_K=1
+}
+\tag{22}
+$$
+
+holds if and only if, for some \(r\ge1\) and common suffix \(R\),
+
+$$
+\boxed{
+H=1^r00R,
+\qquad
+K=0\,1^{r-1}01R.
+}
+\tag{23}
+$$
+
+The histories merge after position \(r+2\), and
+
+$$
+Z_j(H)>Z_j(K)\quad(0\le j<r+2).
+\tag{24}
+$$
+
+### Proof
+
+Write the one-positions as \(a_i\le b_i\). Equation (22) is
+
+$$
+1=
+\sum_{i=0}^{U-1}
+\frac{2^{b_i}-2^{a_i}}{3^{i+1}}.
+\tag{25}
+$$
+
+Every summand is nonnegative.
+
+Reduction in \(\mathbb Z[1/3]\) modulo \(2\) shows that the first differing position must be \(0\). Thus \(a_0=0<b_0\). The first summand is at most \(1\), so
+
+$$
+\frac{2^{b_0}-1}{3}\le1,
+$$
+
+and \(b_0\in\{1,2\}\).
+
+If \(b_0=2\), that summand equals \(1\), so all remaining one-positions agree. This is \(100R\) versus \(001R\).
+
+If \(b_0=1\), the remaining sum is \(2/3\). Dividing it by \(2/3\), deleting the first one-position, and subtracting \(1\) from the remaining positions gives another equation of exactly the form (25). Repeat. The process must eventually end in the \(b_0=2\) case. This yields precisely (23).
+
+Conversely, direct concatenation gives
+
+$$
+\rho(0\,1^{r-1}01R)-\rho(1^r00R)=3^U,
+$$
+
+which proves (22). Theorem 1 proves (24). ∎
+
+### Consequence inside a proper hard carrier
+
+For a single critical observation, \(v=0\). Hence the replacement (23) preserves the exact hidden congruence modulo \(3^U\).
+
+Whenever both words obey the retained physical prior,
+
+$$
+\boxed{
+H\in\mathscr H
+\quad\Longrightarrow\quad
+K\in\mathscr H,\qquad
+\eta_K=\eta_H-1.
+}
+\tag{26}
+$$
+
+Moreover, if the \(H\)-history satisfies all upper state windows, the \(K\)-history does too. Positivity and integrality are retained, and the terminal state is unchanged.
+
+If \(QH\) were a zero word, then
+
+$$
+\rho(QK)-\rho(QH)=2^q3^U.
+\tag{27}
+$$
+
+This is a unit modulo \(D\). Therefore \(QK\) would be nonzero. Zero is rotation-invariant, so these would be different necklaces with different canonical endpoint phases. The carrier would genuinely remain proper, not merely contain two roots of one necklace. Rotation/canonicalization have exactly this distinction in the packet. 
+
+Thus:
+
+$$
+\boxed{
+\begin{array}{c}
+\text{a hypothetical zero admitting the legal switch (23)}\\
+\text{has a same-carrier nonzero alias whose entire incoming history}\\
+\text{is positive, integral, synchronized, and no larger at any position}.
+\end{array}}
+\tag{28}
+$$
+
+This is a **conditional structural implication**, not a counterexample to zero exclusion. In particular, I have not proved that every hypothetical zero admits the switch.
+
+It does rule out an automatic inference from “all incoming states are legitimate and satisfy the upper window” to “the physical carrier has become rigid.”
+
+### The higher-precision restriction is real
+
+When \(v>0\), the unit-gap pair cannot lie in one carrier because all entrances are congruent modulo \(3^v\).
+
+There are nevertheless exact synchronized switches at every surplus depth. For
+
+$$
+H=0^a1\,0^hR,\qquad
+K=0^{a+h}1R,
+$$
+
+one has
+
+$$
+\rho(K)-\rho(H)
+=
+2^a(2^h-1)3^{U-1}.
+$$
+
+Therefore
+
+$$
+\boxed{
+H,K\text{ have the same hidden residue modulo }3^{U+v}
+\iff
+2\cdot3^v\mid h.
+}
+\tag{29}
+$$
+
+The equivalence follows from
+\(\operatorname{ord}_{3^{v+1}}(2)=2\cdot3^v\).
+Their entrance difference is
+
+$$
+\boxed{
+\eta_H-\eta_K
+=
+\frac{2^a(2^h-1)}3,
+}
+\tag{30}
+$$
+
+and Theorem 1 again gives pointwise lowering and synchronized merger.
+
+The hard exception is explicit: the hidden word may lack the required block, or the delayed one may violate the retained canonical or physical prior. Absence of this switch does not establish rigidity; it only removes this particular free mode.
+
+---
+
+## 6. What remains after these lemmas
+
+The maximal incoming frontier is useful for **monotone state tests**, but it is not a target-preserving replacement for the carrier. A zero completion could be below a maximal incoming word, with the latter supplying a smaller, nonclosing entrance.
+
+The new whole-carrier rejection opportunity is instead
+
+$$
+\boxed{
+\text{find one genuine incoming alias with a certified ancestral obstruction}.
+}
+\tag{31}
+$$
+
+A wrong-clock return is one such obstruction. A certified forbidden-basin ancestor is another. Neither requires the alias to be the actual closing word.
+
+There is a precise non-firing branch for the collision method.
+
+**Status: proved.** If \(x_*\) is nonperiodic, then two genuine incoming histories cannot meet at unequal remaining times: equation (20) would make \(x_*\) periodic. Nor can an incoming history meet a positive-time observed state in a way producing a positive return in (21). If the observed prefix itself has no repeated state, supplying additional genuine prehistories can therefore produce only same-clock mergers.
+
+So a rejection policy whose sole rule is a wrong-clock collision is non-firing on that branch, regardless of how adaptively it selects incoming histories. This is not an impossibility theorem for other analytic tests, and it does not assert that every hard carrier lies in that branch.
+
+The remaining target is consequently sharper than “inspect more incoming states”:
+
+$$
+\boxed{
+\begin{array}{c}
+\text{a residue-compatible incoming forest, with retained physical ambiguity,}\\
+\text{synchronized mergers, surviving state windows,}\\
+\text{and no certified ancestral obstruction.}
+\end{array}}
+\tag{32}
+$$
+
+**The next substantive obligation is to control that synchronized frontier:** either force a certified ancestral obstruction from its legal residue structure, or prove a target-sensitive restriction excluding \(y_*\) from its entrance spectrum. The order theorem does not supply that final restriction.
+
+The gain in this round is the exact separation of three mechanisms: **state windows are governed by incoming order; ancestral obstructions lift across the whole carrier; synchronized coalescences preserve a genuine hard exception.**

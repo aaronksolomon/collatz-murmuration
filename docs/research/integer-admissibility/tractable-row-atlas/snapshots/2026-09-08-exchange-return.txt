@@ -1,0 +1,791 @@
+# Synchronization requires compensated ternary exchanges
+
+The synchronized frontier has a restrictive composition law:
+
+> **A coalescence that is valid by itself need not remain an integral incoming history when inserted after an observed or fixed past. Each preceding odd step increases the ternary divisibility required of the exchange.**
+
+This prevents the disjoint unit-gap coalescences from the preceding return from accumulating independently. But the exception is substantial: exchanges at matching effective ternary depths can compensate, and **the number of simultaneously required changes is unbounded even at fixed observation surplus**.
+
+The positive result and its counterfamily concern the same object: **carrier-preserving exchanges between common-terminal histories**. They do not yet separate the distinguished incoming state. The counterfamily below is not claimed to satisfy the actual-cycle window; that remaining coupling becomes a precise next test.
+
+## 1. Retain the absolute anchor and the physical carrier
+
+Use the one-component setup of the preceding returns. The decoded component is \(Q\), with
+
+$$
+q=|Q|,\qquad B=|Q|_1,\qquad
+N=n-q,\qquad U=u-B.
+$$
+
+Let \(v\ge0\) be its surplus ternary precision. The necessary state is pinned to \(x_*\), and
+
+$$
+y_*:=T_Q(x_*).
+$$
+
+The exact hidden language is
+
+$$
+\mathscr H
+=
+\left\{
+H:
+\begin{array}{l}
+|H|=N,\quad |H|_1=U,\quad QH\in\Omega,\\
+\rho(H)\equiv \sigma\pmod{3^{U+v}}
+\end{array}
+\right\},
+\tag{1}
+$$
+
+where the retained prior \(\Omega\) includes every applicable physical and canonical restriction, and
+
+$$
+\sigma\equiv
+2^Nx_*-3^Uy_*
+\pmod{3^{U+v}}.
+\tag{2}
+$$
+
+For \(H\in\mathscr H\), its entrance is
+
+$$
+\eta_H:=\frac{2^Nx_*-\rho(H)}{3^U}.
+\tag{3}
+$$
+
+These are genuine positive integer prehistories of the common terminal state \(x_*\). The underlying finite parity-cylinder and inverse-affine identities are standard; the new issue here is their compatibility with the carrier’s additional ternary precision. ([arXiv][1])
+
+The distinguished target remains
+
+$$
+\boxed{
+\eta_H=y_*,
+}
+\tag{4}
+$$
+
+not merely the congruence \(\eta_H\equiv y_*\pmod{3^v}\). In particular,
+
+$$
+\boxed{
+\rho(QH)-Dx_*
+=
+2^q3^U(y_*-\eta_H).
+}
+\tag{5}
+$$
+
+Thus full-\(D\) closure has not been replaced by a smaller-modulus problem. The smaller modulus describes which physical aliases remain in the same carrier; equation (5) still decides which, if any, closes.
+
+This distinction between physical ambiguity, necessary-state pinning, and actual closure is part of the supplied carrier contract. 
+
+---
+
+## 2. The context cost of a synchronized splice
+
+Consider a physical block decomposition
+
+$$
+H=PBR.
+$$
+
+Write
+
+$$
+a:=|P|,\qquad b:=|P|_1,\qquad
+\ell:=|B|,\qquad r:=|B|_1.
+$$
+
+Replace \(B\) by another word \(C\) with the **same length and weight**. Define its normalized local exchange by
+
+$$
+\gamma(B,C):=
+\frac{\rho(C)-\rho(B)}{3^r}.
+\tag{6}
+$$
+
+When \(\gamma(B,C)\in\mathbb Z\), \(B\) and \(C\) have the same terminal-integrality congruence. This is the arithmetic condition behind a local equal-composition coalescence.
+
+### Theorem 1 — Exact context amplification
+
+**Status: proved.**
+
+For \(H'=PCR\),
+
+$$
+\boxed{
+\eta_{H'}-\eta_H
+=
+-\frac{2^a}{3^b}\gamma(B,C).
+}
+\tag{7}
+$$
+
+Assuming \(QH'\in\Omega\), the splice remains in the same physical carrier exactly when
+
+$$
+\boxed{
+H'\in\mathscr H
+\iff
+\gamma(B,C)\in3^{b+v}\mathbb Z.
+}
+\tag{8}
+$$
+
+Consequently, a local integer coalescence with
+
+$$
+\nu_3\gamma(B,C)=h
+$$
+
+can be used as an isolated same-carrier splice precisely when
+
+$$
+\boxed{h\ge b+v.}
+\tag{9}
+$$
+
+### Proof
+
+Let \(c=|R|_1\), so \(U=b+r+c\). Concatenation gives
+
+$$
+\rho(PCR)-\rho(PBR)
+=
+2^a3^c\bigl(\rho(C)-\rho(B)\bigr).
+$$
+
+Dividing by \(3^U\) proves (7).
+
+Because \(H\in\mathscr H\), the new word satisfies the same residue modulo \(3^{U+v}\) exactly when its entrance differs from \(\eta_H\) by an element of \(3^v\mathbb Z\). Since \(2^a\) is a unit at \(3\), this is exactly (8). ∎
+
+### Consequence for the previously found unit-gap switches
+
+The ordered local coalescences
+
+$$
+1^r00
+\longleftrightarrow
+0\,1^{r-1}01
+$$
+
+have \(\gamma=1\). Therefore:
+
+$$
+\boxed{
+\text{A unit-gap coalescence is an isolated same-carrier splice
+only when }b=v=0.
+}
+\tag{10}
+$$
+
+The earlier leading-block free mode is valid. It cannot simply be moved into the interior of the hidden history.
+
+This is an integrality obstruction, not a state-window estimate. A local block can have two valid incoming branches at its own terminal state, while only one branch extends through the prescribed past.
+
+---
+
+## 3. Disjoint exchanges: exact independence and exact compensation
+
+Now fix disjoint physical blocks. In block \(i\), allow two alternatives \(B_i^0,B_i^1\) of equal length and weight. All intervening words are fixed.
+
+Let \(a_i,b_i\) be the length and odd count before block \(i\). These do not depend on the selected alternatives. Put
+
+$$
+\gamma_i
+:=
+\frac{\rho(B_i^1)-\rho(B_i^0)}
+{3^{|B_i^0|_1}},
+\qquad
+c_i:=\frac{2^{a_i}}{3^{b_i}}\gamma_i,
+\qquad
+\lambda_i:=\nu_3(c_i)=\nu_3(\gamma_i)-b_i.
+\tag{11}
+$$
+
+Discard trivial alternatives, so \(c_i\ne0\).
+
+For a subset \(J\) of changed blocks, let \(H_J\) denote the corresponding splice of the baseline word \(H_\varnothing\in\mathscr H\).
+
+### Theorem 2 — Compensated-splice law
+
+**Status: proved.**
+
+$$
+\boxed{
+\eta_{H_J}
+=
+\eta_{H_\varnothing}-\sum_{i\in J}c_i.
+}
+\tag{12}
+$$
+
+Subject to retained physical admissibility,
+
+$$
+\boxed{
+H_J\in\mathscr H
+\iff
+\sum_{i\in J}c_i\in3^v\mathbb Z.
+}
+\tag{13}
+$$
+
+The target condition inside this chart is the stronger exact equality
+
+$$
+\boxed{
+\sum_{i\in J}c_i
+=
+\eta_{H_\varnothing}-y_*.
+}
+\tag{14}
+$$
+
+### Proof
+
+Because every alternative preserves its block length and weight, the prefix factors \(2^{a_i}3^{-b_i}\) are unchanged by all other choices. The concatenation identity therefore adds the individual changes without cross terms. Equations (12)–(14) follow. ∎
+
+This supplies the distinction needed when combining histories:
+
+$$
+\boxed{
+\text{physical splicing}
+\quad\ne\quad
+\text{carrier-preserving splicing}.
+}
+$$
+
+Some physical splices have nonintegral entrances. Others have integral entrances but fail the additional \(3^v\) condition. Neither may be silently substituted for a member of the original carrier.
+
+### Corollary 2.1 — Distinct valuation depths disclose the choices
+
+**Status: proved.**
+
+Call block \(i\) **individually invisible to the carrier residue** when \(\lambda_i\ge v\). Suppose all remaining values \(\lambda_i<v\) are pairwise distinct.
+
+Then the carrier residue determines every choice at a block with \(\lambda_i<v\). On the full binary block chart, each nonempty arithmetic fiber consists exactly of the free choices at the individually invisible blocks.
+
+In particular,
+
+$$
+\boxed{
+\#\{\text{words in one arithmetic fiber}\}
+=
+2^{\,\#\{i:\lambda_i\ge v\}}
+}
+\tag{15}
+$$
+
+before any further physical restrictions are imposed.
+
+**Proof.** Compare two choices. If they differ at any block with \(\lambda_i<v\), the sum of their differences has a unique term of smallest \(3\)-adic valuation. That valuation cannot cancel, so the difference is not in \(3^v\mathbb Z\). Conversely, changing only blocks with \(\lambda_i\ge v\) preserves the residue. ∎
+
+### Corollary 2.2 — Disjoint unit coalescences do not accumulate
+
+**Status: proved.**
+
+Suppose every block is a local coalescence with
+
+$$
+\nu_3(\gamma_i)=0.
+$$
+
+Each nontrivial block contains at least one odd step, so the preceding odd counts \(b_i\) strictly increase. Thus
+
+$$
+\lambda_i=-b_i
+$$
+
+are pairwise distinct.
+
+It follows that
+
+$$
+\boxed{
+\begin{array}{ll}
+v\ge1:
+&\text{the ternary carrier residue reconstructs every block choice};\\[1mm]
+v=0:
+&\text{at most the first block, and only if }b_1=0,\text{ can remain free}.
+\end{array}}
+\tag{16}
+$$
+
+Thus a full carrier contained in such a chart has at most one word when \(v\ge1\), and at most two when \(v=0\).
+
+This is a precise failure of the simplest attempt to build a large synchronization frontier from independent copies of the earlier unit-gap example. It is not an impossibility theorem for overlapping exchanges or for other physical charts.
+
+### Corollary 2.3 — Where compensation must occur
+
+**Status: proved.**
+
+For any nontrivial carrier-preserving comparison of two choices, let
+
+$$
+m:=\min\{\lambda_i:\text{choice }i\text{ changes}\}.
+$$
+
+If \(m<v\), then at least two changed blocks attain \(m\), and their leading ternary contributions satisfy
+
+$$
+\boxed{
+\sum_{\lambda_i=m}
+\epsilon_i\,3^{-m}c_i
+\equiv0\pmod3,
+\qquad \epsilon_i\in\{-1,1\}.
+}
+\tag{17}
+$$
+
+The lowest effective depth must cancel before any higher-depth information matters.
+
+**The remaining ambiguity is therefore not arbitrary independence. It is compensation between exchanges whose local precision matches their different past contexts.**
+
+---
+
+## 4. Balanced excursions give a legal decomposition
+
+The preceding block chart need not be guessed.
+
+For two hidden words \(H,K\) of equal composition, define
+
+$$
+\Delta_j
+:=
+|H[0:j)|_1-|K[0:j)|_1,
+\qquad 0\le j\le N.
+$$
+
+The maximal intervals on whose interior \(\Delta_j\ne0\), with \(\Delta=0\) at both endpoints, are their **balanced excursions**. Within each excursion, the two alternatives have equal length and weight. Between excursions, the two words agree.
+
+Every pair therefore supplies a canonical disjoint-excursion chart.
+
+A physical qualification is essential. On the full rooted word prior, arbitrary excursion splicing is admissible. It is also admissible for a canonical cut \(QH\) taken at its canonical root, without additional nonlocal restrictions: prefix odd counts agree at every excursion boundary, and each selected one-position retains the same global ordinal and the same canonical ceiling. This is compatible with the packet’s exact canonical physical-cut factorization. 
+
+For an arbitrary retained prior \(\Omega\), splice closure must instead be checked explicitly. No minimum-state interpretation of the canonical root is used. 
+
+### Theorem 3 — Factorization into compensated excursion circuits
+
+**Status: proved under excursion-splice closure of the retained prior.**
+
+Let \(H,K\in\mathscr H\), and form their balanced-excursion coefficients \(c_i\).
+
+A **synchronization circuit** is a nonempty set \(J\) of excursions such that
+
+$$
+\sum_{i\in J}c_i\in3^v\mathbb Z,
+\tag{18}
+$$
+
+but no proper nonempty subset has this property.
+
+Then the excursions on which \(H,K\) differ can be partitioned into synchronization circuits. Applying these circuits one at a time gives a path
+
+$$
+\boxed{
+H=H^{(0)},H^{(1)},\ldots,H^{(t)}=K
+}
+\tag{19}
+$$
+
+entirely inside the same physical carrier, with a genuine positive integer history to \(x_*\) at every step.
+
+If \(H\preceq K\) in the one-position order, the path can be chosen so that
+
+$$
+H^{(0)}\preceq H^{(1)}\preceq\cdots\preceq H^{(t)}.
+\tag{20}
+$$
+
+Hence its actual incoming state vectors decrease pointwise.
+
+### Proof
+
+The full excursion set satisfies (18), since both endpoint words lie in the carrier. Choose an inclusion-minimal nonempty subset satisfying (18), remove it, and repeat. The remaining set still has sum in \(3^v\mathbb Z\).
+
+Splice closure gives physical admissibility, and Theorem 2 gives carrier membership at every stage. The preceding return’s terminal-order theorem gives pointwise state order when \(H\preceq K\). ∎
+
+This is not a full-\(D\) neutral descent. The circuits preserve the common terminal state and the physical carrier; they generally change the entrance and the full-word endpoint phase.
+
+### Window consequence
+
+If the ordered endpoint histories satisfy the same two-sided state windows, every intermediate history in (19) satisfies them as well.
+
+Therefore a failure to split an ordered carrier-preserving exchange is **not** explained by intermediate state-window failures inside the endpoint interval. It is explained by the absence of smaller residue-preserving circuits—or by a separately retained nonlocal physical restriction.
+
+---
+
+## 5. A two-excursion compensation that cannot be separated
+
+The first useful exception can be written explicitly.
+
+Use the two block pairs
+
+$$
+100\longleftrightarrow001,
+\qquad
+1000000\longleftrightarrow0000001.
+$$
+
+Their local normalized gaps are
+
+$$
+\gamma_1=1,\qquad \gamma_2=21.
+$$
+
+The second block follows three bits containing one odd step. Therefore the contextual coefficients are
+
+$$
+c_1=1,\qquad c_2=\frac{2^3}{3}\,21=56.
+$$
+
+At surplus \(v=1\),
+
+$$
+1\notin3\mathbb Z,\qquad
+56\notin3\mathbb Z,\qquad
+1+56=57\in3\mathbb Z.
+$$
+
+The four length-\(10\), weight-\(2\) words have numerators
+
+$$
+\begin{array}{c|c|c}
+\text{choices}&\rho(H)&\rho(H)\bmod27\\ \hline
+00&11&11\\
+10&20&20\\
+01&515&2\\
+11&524&11
+\end{array}
+\tag{21}
+$$
+
+Thus the diagonal pair occupies one residue class modulo \(3^{U+v}=27\), but neither individual block change remains in that class.
+
+**Status: proved counterexample to independent blockwise admissibility.**
+
+Both effective valuation depths are zero:
+
+$$
+\nu_3(\gamma_1)-b_1=0,
+\qquad
+\nu_3(\gamma_2)-b_2=1-1=0.
+$$
+
+Their leading contributions cancel modulo \(3\). This is exactly the exceptional mechanism identified by (17).
+
+Whenever this chart is admitted by an actual retained carrier, the diagonal pair is ordered and has entrance difference \(57\). If the earlier-one history satisfies the supplied upper state window, the later-one history does too.
+
+The example does not assert that this particular chart occurs in a cycle-facing hard carrier. It shows that the context cost is not an absolute obstruction: **two correctly matched contexts can pay it jointly**.
+
+---
+
+## 6. Circuit size: an exact bound and a sharp counterfamily
+
+There is a natural effective depth for a block chart:
+
+$$
+s:=\max\left(0,-\min_i\lambda_i\right).
+\tag{22}
+$$
+
+This is the number of powers of \(3\) needed to clear all exchange denominators. Put
+
+$$
+C_i:=3^sc_i\in\mathbb Z,
+\qquad
+M:=3^{s+v}.
+$$
+
+Then
+
+$$
+\boxed{
+\sum_{i\in J}c_i\in3^v\mathbb Z
+\iff
+\sum_{i\in J}C_i\equiv0\pmod M.
+}
+\tag{23}
+$$
+
+The effective depth is therefore \(s+v\), not \(v\) alone. It includes the ternary precision consumed by the past.
+
+### Theorem 4 — Circuit arity bound
+
+**Status: proved.**
+
+Every synchronization circuit in the declared chart contains at most
+
+$$
+\boxed{3^{s+v}}
+\tag{24}
+$$
+
+excursions.
+
+**Proof.** For a circuit of size \(k\), order its normalized coefficients arbitrarily. Its first \(k\) partial sums, including the empty sum and excluding the final zero sum, are distinct modulo \(M\). A repetition would produce a nonempty proper zero-sum subset. Hence \(k\le M\). ∎
+
+This is a structural finite-group bound, not a numerical row-exclusion estimate. More importantly, the context depth cannot be discarded.
+
+### Theorem 5 — Unbounded irreducible synchronization at fixed surplus
+
+**Status: proved for explicit binary block charts and their common-terminal integer histories.**
+
+Fix any \(v\ge0\). For every \(s\ge1\), there is a binary block chart with
+
+$$
+m=3^{s+v}
+$$
+
+balanced excursions such that:
+
+$$
+\boxed{
+\text{the baseline and the all-changed word lie in one carrier residue,
+but no other chart word does.}
+}
+\tag{25}
+$$
+
+The full \(m\)-excursion change is one irreducible synchronization circuit. Its effective context depth is exactly \(s\).
+
+For \(v=0\), this says more: after choosing a positive terminal state compatible with the baseline, **every proper nonempty partial splice has a nonintegral entrance**. Only the two endpoint words in the chart are genuine integer prehistories of that terminal state.
+
+#### Construction
+
+Start with the common prefix \(1^s\). In block \(i\), use
+
+$$
+B_i^0=1\,0^{h_i},
+\qquad
+B_i^1=0^{h_i}1.
+$$
+
+Before block \(i\), the odd count is
+
+$$
+b_i=s+i-1.
+$$
+
+Let \(a_i\) be its physical starting position. Choose \(h_i\) so that
+
+$$
+\boxed{
+C_i
+:=
+3^sc_i
+=
+2^{a_i}\frac{2^{h_i}-1}{3^i}
+\equiv1\pmod{3^{s+v+1}}.
+}
+\tag{26}
+$$
+
+Such a choice always exists. To see this, define
+
+$$
+F_r(t):=
+\frac{4^{3^rt}-1}{3^{r+1}}.
+$$
+
+The elementary valuation identity
+
+$$
+\nu_3(4^k-1)=1+\nu_3(k)
+$$
+
+gives
+
+$$
+\boxed{
+\nu_3\bigl(F_r(t)-F_r(t')\bigr)
+=
+\nu_3(t-t').
+}
+\tag{27}
+$$
+
+Thus \(F_r\) induces a permutation modulo every power of \(3\). Choose a positive \(t_i\), necessarily prime to \(3\), satisfying
+
+$$
+F_{i-1}(t_i)\equiv
+2^{-a_i}\pmod{3^{s+v+1}},
+$$
+
+and set
+
+$$
+h_i=2\cdot3^{i-1}t_i.
+$$
+
+This proves (26). It also gives
+
+$$
+\nu_3(\gamma_i)=i-1,
+\qquad
+\lambda_i=(i-1)-(s+i-1)=-s.
+$$
+
+All exchanges have exactly the same effective depth.
+
+For any subset \(J\),
+
+$$
+\sum_{i\in J}C_i\equiv |J|\pmod{3^{s+v}}.
+$$
+
+Since \(m=3^{s+v}\), only \(J=\varnothing\) and the full set satisfy (23). Moreover,
+
+$$
+\nu_3\left(\sum_{i=1}^{m}c_i\right)=v,
+$$
+
+because the stronger congruence in (26) makes the normalized total congruent to \(m\), but not zero, modulo \(3m\).
+
+Choose any positive terminal state satisfying the baseline terminal-integrality congruence. The all-changed word has an integer entrance because its difference from the baseline is in \(3^v\mathbb Z\). Backward parity recursion makes both histories positive. ∎
+
+### What this countertheorem does—and does not—close
+
+It disproves a bounded-arity principle **inside these declared charts**:
+
+$$
+\boxed{
+\text{fixed observation surplus does not bound the number of
+simultaneously necessary excursion changes}.
+}
+\tag{28}
+$$
+
+It does not prove that the same two words cannot be connected through other words outside the chart. Nor does it establish a family passing the supplied critical-prefix windows, canonical restrictions, and cycle-facing row conditions simultaneously.
+
+Those qualifications matter. The counterfamily identifies a precise obstruction that a hard-window splitting theorem would have to overcome; it is not a general intractability theorem.
+
+---
+
+## 7. The synchronization frontier is now more specifically located
+
+The preceding round left a forest of genuine incoming histories, with synchronized mergers and potentially surviving state windows.
+
+This round distinguishes two mechanisms within that forest.
+
+**Separated effective depths.** The ternary residue fixes the exchange choices. Disjoint unit-gap coalescences belong here; they cannot supply unrestricted independent freedom.
+
+**Matched effective depths.** Several exchanges can compensate. After denominators are cleared, their admissibility is a zero-sum condition in
+
+$$
+\mathbb Z/3^{s+v}\mathbb Z.
+$$
+
+Minimal compensation can involve arbitrarily many excursions as the past-context depth grows.
+
+This does not introduce a second cycle obstruction. The modular group in (23) describes the already licensed physical carrier. The exact target still requires
+
+$$
+\sum_{i\in J}c_i=\eta_{H_\varnothing}-y_*,
+$$
+
+not merely modular admissibility.
+
+It also explains why a circuit decomposition alone cannot prove incoming separation. Starting from a closing word, a nonzero circuit generally produces a **different entrance into the same cycle**, not another closing word. That new entrance can inherit the entire upper state window by incoming order.
+
+The unresolved useful question is therefore:
+
+$$
+\boxed{
+\begin{array}{c}
+\text{Do the actual critical-prefix windows and retained legal geometry}\\
+\text{force a large compensated trade to split through other}\\
+\text{carrier-compatible, window-compatible histories?}
+\end{array}}
+\tag{29}
+$$
+
+A positive answer would reduce the maximal incoming frontier to controlled local motion. A negative answer should preserve a window-surviving circuit that cannot be bypassed—not merely an isolated block chart.
+
+The arithmetic results above remain valid on prime \(D\). Their missing transfer is not determinant factorization; it is this joint legality/window coupling.
+
+---
+
+## 8. One decisive computation to hand off
+
+### Two-excursion monotone sufficiency
+
+**Status: open hypothesis for the hard-carrier class.**
+
+Use the already audited \(23\) proper single-root carriers that survive the necessary prefix windows. Their finite provenance and distinction from proper-query policy success are recorded in the update. 
+
+For each original physical carrier, retain its pinned \(x_*\) and form
+
+$$
+\mathscr H^V
+:=
+\left\{
+H\in\mathscr H:
+Z_j(H)\le V\quad(0\le j\le N)
+\right\}.
+\tag{30}
+$$
+
+Keep the original physical carrier separately; do not identify it with this analytically filtered set.
+
+Test the exact predicate
+
+$$
+\boxed{
+\begin{aligned}
+H\in\mathscr H^V,\quad
+H\text{ is not maximal in }\mathscr H^V
+\ \Longrightarrow\
+&\exists K\in\mathscr H^V:\ H\prec K,\\
+&\#\operatorname{Exc}(H,K)\le2.
+\end{aligned}}
+\tag{SC2}
+$$
+
+Here \(\operatorname{Exc}(H,K)\) is the balanced-excursion decomposition, not an arbitrary partition into large blocks.
+
+**If the predicate passes**, preserve an outgoing witness \(K\) for every nonmaximal \(H\), together with the complete maximal frontier. This proves finite monotone reachability of the frontier using one- or two-excursion moves. It would motivate a window-compatible circuit-splitting theorem, but not establish one generally.
+
+**If it fails**, preserve a word \(H\) that is a local maximum under all one- and two-excursion moves, a strictly larger compatible \(K\), and
+
+$$
+\min_{\substack{K'\in\mathscr H^V\\H\prec K'}}
+\#\operatorname{Exc}(H,K').
+\tag{31}
+$$
+
+The failure must be certified against the **whole retained carrier**, not just a selected product chart. That would identify a genuine hard-window compensated obstruction to the local-frontier approach.
+
+An empty \(\mathscr H^V\) is a valid whole-carrier rejection. A singleton or an antichain gives no nontrivial test of \((SC2)\); report that branch separately rather than as evidence for splitting.
+
+---
+
+## Net result
+
+The useful advance is the exact context-sensitive composition law
+
+$$
+\boxed{
+c_i
+=
+2^{a_i}3^{-b_i}
+\frac{\rho(B_i^1)-\rho(B_i^0)}{3^{|B_i^0|_1}}.
+}
+$$
+
+It shows why local synchronization is neither freely composable nor uniformly rigid:
+
+$$
+\boxed{
+\begin{array}{c}
+\text{distinct effective ternary depths force disclosure};\\
+\text{matched depths permit compensated exchanges};\\
+\text{past-context depth permits large irreducible circuits}.
+\end{array}}
+$$
+
+The next step should not be another state-window bound. It should be a **splitting theorem or a bypass-resistant counterexample for compensated circuits inside the actual window-surviving carrier**.
+
+[1]: https://arxiv.org/html/1805.00133v6 "Parity sequences of the 3x+1 map on the 2-adic integers and Euclidean embedding"
