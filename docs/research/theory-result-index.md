@@ -5784,6 +5784,213 @@ Source:
   method-interface theorem, not cycle exclusion. The cycle-facing corollary
   imports `SDP-R18l` through `OAC-R19.11`.
 
+### 1.2q.2 Tractable-row cut games and root carriers
+
+Source: [`tra-results.md`](integer-admissibility/tractable-row-atlas/tra-results.md).
+
+- **Complete-cut equivalence (`TRA-R1`).** — *Proved for a finite positively
+  integer-weighted ideal lattice and every positive integer modulus.* Two
+  distinct target phases have the same state-indexed wrapped cut function
+  exactly when their closed intervening interval contains no attained mass
+  residue. Classes are attained-phase singletons and maximal linear missing
+  runs; no unwrapped-width assumption is needed.
+- **Interval-rejection game transfer (`TRA-R2`).** — *Proved in the same
+  context.* Equal cut functions give identical rejecting legal intervals,
+  cell-query trees at every retained population, fixed-pivot certificates and
+  interval partitions. Target-independent optimization costs therefore agree.
+  A shared family can still be excluded; the theorem does not restrict extra
+  target-dependent observables or synchronized-state constraints.
+- **Five-ideal fork obstruction (`TRA-R3`).** — **Bound Result.** *Proved
+  on the stated fork interval.* If its bottom two ideals share one odd cut
+  label and its upper three share another, every ideal has a rejecting
+  incident edge, but no nonsingleton rejecting interval partition exists.
+  Its maximum retained population is one and optimal query depth is two.
+  The obstruction does not automatically propagate to a larger initial
+  interval.
+
+- **Extremal Hall deficits and root adversary (`TRA-R4`).** — **Bound
+  Result.** *Proved on every initial legal ideal interval.* Deficient
+  same-cut neighborhoods of minimal or maximal ideals force singleton
+  parts in every rejecting interval partition. The corrected additive
+  bound subtracts overlap at isolated ideals. A signed neighborhood
+  potential gives an adversary-closed family containing the root.
+- **Fractional partition alternative (`TRA-R5`).** — *Proved on every
+  initial interval.* Either the complete proper rejecting-interval
+  incidence system has a rational fractional partition, or an integer
+  signed certificate has nonpositive weight on every proper interval and
+  positive root weight. The latter forces a singleton on an adaptive
+  path and gives a quantitative singleton count. Fractional feasibility
+  does not imply a partition or a tree; none of these claims proves
+  target absence.
+
+Source: [`tra-sync-results.md`](integer-admissibility/tractable-row-atlas/tra-sync-results.md).
+
+- **One hidden interval and reconstruction gate (`TRA-S1`).** — **Bound
+  Result.** *Proved for the exact common-critical-type, two-arc observation
+  model.* The carrier is a fixed known word followed by one fixed-weight
+  hidden word with prescribed numerator modulo $3^U$. Its exact diameter
+  supplies a decoder gate. Properness requires an omitted arc longer than
+  $k+U\ge u$, so at most one spanning tree remains proper. Rooted phase
+  is injective on the surviving carrier; canonical phase need not be.
+- **Two-edge state progression (`TRA-S2`).** — **Bound Result.** *Proved
+  for observations with a nonempty real-word carrier and declared integer
+  state windows.* The three-state system is exactly one CRT progression
+  modulo $2^{n-\ell+k}3^U$, restricted by pulled-back windows and at most
+  three equality points. The licensed genealogy constraints follow from
+  its congruences. Emptiness excludes that carrier/window, not all rows;
+  survival does not satisfy the omitted edge.
+- **Canonical phase multiplicity (`TRA-S3`).** — **Bound Result.** *Proved
+  in the positive coprime row context.* A canonical phase contains at most
+  $n\lceil\rho_{\mathrm{mech}}/D\rceil$ distinct rooted words, with
+  $\rho_{\mathrm{mech}}/D\le(2^{n/u}-3)^{-1}$. The bound uses mechanical
+  prefix positions, not an unlicensed minimum-state rooting.
+- **Proper long-arc carrier family (`TRA-S4`).** — **Bound Result.**
+  *Proved for the displayed row and word family.* Exact observations can
+  retain exponentially many rooted words and multiple canonical phases,
+  even under forced-triple gates. This is observation capacity only:
+  the asymptotic family is already root-excluded and supplies neither a
+  hard-regime state survivor nor a prime-determinant family.
+- **Decoded-prefix window strengthening (`TRA-S5`).** — **Bound Result.**
+  *Proved on every nondecoded carrier of the stated observation model.*
+  Every position of the already-known prefix is an integral affine state
+  on the existing CRT progression. Their necessary windows give exact
+  additional interval pullbacks and a sound carrier exclusion. The
+  universal bound is the maximal rooted numerator divided by $D$.
+  This adds neither the hidden suffix nor the closing edge and preserves
+  physical-carrier properness, even if the zero-hypothesis state is pinned.
+- **Single-root projection (`TRA-S6`).** — *Proved on positive coprime
+  rows, without a common-triple assumption.* A critical root's two residue
+  observations determine its prefix and exact suffix-residue carrier.
+  Necessary windows along that prefix yield conditional zero-family
+  exclusion. Projecting a proper three-root carrier preserves properness;
+  every G2 miss transfers to a proper single-root certificate. Longer-prefix
+  and coupled-edge rejection need not transfer. No root selector or uniform
+  coverage follows.
+- **Pinned-prefix policy recursion (`TRA-S7`).** — *Proved conditional on
+  at most one integer candidate per attainable single-root answer.* Prefix
+  assignments at a common physical position must agree; distinct positions
+  cannot share an integer state on a positive coprime cycle. These give a
+  sound joined rejection model without unobserved edges. Exact carrier and
+  assignment refinement yields a finite proper-policy recursion. Its failure
+  limits the declared query model after the specified initial transcript,
+  not every root selector or analytic exclusion method.
+- **Constant-answer and first-query barriers (`TRA-S8`).** — *Proved.*
+  In the pinned-prefix game, constant admissible queries with a jointly
+  nonrejecting assignment certify policy failure; the criterion extends
+  through a first proper split having a closed-core child for every choice.
+  On the full rooted row language, the extreme word $0^z1^u$ supplies a
+  singleton answer to every possible first atomic critical-root query after
+  rotation. This is a scoped overdisclosure obstruction, not hardness on
+  every filtered cycle-facing prior or a prohibition of existential covers.
+
+- **Critical-root absorption (`TRA-S9`).** — *Proved on positive coprime
+  rows for arbitrary compatible atomic critical-root transcripts with an
+  unobserved bit.* On one decoded component, its earliest ternary residue
+  and known word determine every later atomic answer by the full-$D$
+  rational rotation identity. Any query with its critical prefix already
+  contained in the observed union is constant on the complete retained
+  physical carrier. Common critical type and zero membership are not assumed.
+- **Four-observation basis (`TRA-S10`).** — **Bound Result.** *Proved on
+  the same row domain for every proper carrier and fixed prior.* Its decoded
+  union has at most two components, and at most four original observations
+  preserve exactly that union and the physical carrier. The statement is
+  branchwise and existential, not a four-query policy or computation bound.
+- **Observed-component state system (`TRA-S11`).** — *Proved.* A decoded
+  component's binary prefix congruence, earliest ternary residue and common
+  state windows parametrize exactly the joined observed-prefix arithmetic.
+  The four-observation basis preserves this subsystem and certificates
+  derived from the observations. Hidden edges, closure and independent
+  information are not supplied by the compression.
+- **Pinned-component integer prehistories (`TRA-S12`).** — *Proved
+  conditional on one observed component and a singleton necessary entrance
+  set $\{x_*\}$.* Every prior-compatible hidden word $H$ is a positive
+  integer prehistory ending at $x_*$. Its entrance is
+  $(2^{|H|}x_*-\rho(H))/3^{|H|_1}$ in one prescribed ternary progression.
+  A zero exists in the carrier exactly when an entrance equals the observed
+  forward exit. No exclusion of that equality is asserted.
+
+- **Exact backward carrier generation (`TRA-S13`).** — *Proved in the
+  singleton one-component context.* The positive integer inverse branches,
+  with fixed length and odd count, generate all hidden prehistories.
+  Intersecting their entrances with the prescribed ternary progression and
+  retaining the original prior gives exactly the physical hidden carrier;
+  the entrance-to-word map is bijective. Applying the universal window
+  throughout yields a necessary subfamily whose emptiness excludes zero.
+  This supplies a complete local enumerator, not polynomial complexity,
+  physical reconstruction from a singleton state, or uniform separation.
+
+- **Forward-conditioned hidden envelope (`TRA-S14`).** — **Bound Result.**
+  *Proved in the singleton one-component context.* After a hypothetical
+  forward prefix of the hidden connection, the remaining required numerator
+  must lie between the exact fixed-weight extrema. This supplies a sound
+  nonenumerative rejection test at each depth; at full depth it is closure.
+  No early-horizon theorem or proper-observation policy is implied.
+
+- **Common-terminal incoming order (`TRA-S15`).** — **Bound Result.**
+  *Proved for equal-length, equal-weight positive integer prehistories with
+  one terminal.* Delaying one-positions lowers every raw history state;
+  distinct comparable histories are strictly ordered until the end of their
+  final differing bit, then merge. No canonical rerooting or rescaling is used.
+- **Maximal incoming frontier (`TRA-S16`).** — *Proved in the exact
+  singleton-component hidden language.* Every downward-closed state-vector
+  test has a surviving history exactly when it has a surviving maximal word.
+  Complete two-sided window survival is order-convex. This neither bounds
+  frontier size nor preserves equality to the distinguished closing entrance.
+- **Ancestral certificate lifting (`TRA-S17`).** — *Proved conditional
+  on a certified no-eventual-entry set for least-period-$n$ cycles.* One
+  genuine incoming alias meeting that set excludes every zero word in the
+  pinned carrier. A certified basin interval qualifies; a cycle-minimum bound
+  alone does not. Small-ancestor search reduces to the maximal frontier.
+- **Wrong-clock return obstruction (`TRA-S18`).** — *Proved in the
+  singleton-component context.* An equal node at unequal incoming offsets
+  forces a return of the common terminal in fewer than $n$ steps. Meeting an
+  observed forward state yields the corresponding exact return time; the
+  length-$n$ seam is closure rather than rejection. Nonperiodic terminals
+  admit only synchronized incoming mergers, so this collision rule is
+  non-firing there.
+- **Ordered unit-entrance switches (`TRA-S19`).** — *Proved for ordered
+  actual prehistories with one terminal.* Entrance difference one is
+  equivalent to prefixes $1^m00$ and $0\,1^{m-1}01$ followed by the same
+  suffix. At zero surplus precision a prior-permitted switch preserves the
+  hidden carrier and lowers its states. If the original word is zero, the
+  switch supplies a distinct nonzero necklace; neither existence nor universal
+  switch availability is asserted.
+- **Surplus-precision delayed switches (`TRA-S20`).** — *Proved.* Moving
+  the sole one of $0^k1\,0^\ell$ to its last position preserves the full
+  hidden ternary residue exactly when $2\cdot3^{B_Q-A}\mid\ell$.
+  A prior-permitted switch gives synchronized positive integer histories
+  with entrance difference $2^k(2^\ell-1)/3$. Available length, block
+  structure and prior membership remain hypotheses.
+
+- **Context-sensitive splicing (`TRA-S21`).** — *Proved.* Equal-composition
+  disjoint block changes add as contextual entrance exchanges. Same-carrier
+  membership requires the full prior and a total exchange divisible by the
+  surplus power of three; closure retains an exact target equality.
+- **Valuation disclosure and compensation (`TRA-S22`).** — *Proved.*
+  Distinct effective depths below surplus fix the block choices in each
+  arithmetic fiber. Disjoint unit local gaps leave at most two chart words
+  at zero surplus and one at positive surplus. Any lower-depth cancellation
+  requires repeated minimal depth and cancellation of its leading units.
+- **Excursion circuit factorization (`TRA-S23`).** — *Proved conditional
+  on excursion-splice closure of the prior.* Endpoint differences partition
+  into minimal residue-preserving circuits. Ordered endpoints admit a
+  monotone carrier path preserving their common state windows. Full rooted
+  priors and fixed canonical-root priors on coprime rows satisfy splice closure
+  (`TRA-S23a`).
+- **Two-excursion compensated trade (`TRA-S24`).** — *Proved in the
+  declared binary chart.* Contextual exchanges 1 and 56 jointly preserve
+  the surplus-one residue while neither does individually. Transfer to an
+  actual retained carrier remains conditional.
+- **Denominator-depth circuit bound (`TRA-S25`).** — *Proved.* Clearing
+  exchange denominators gives a cyclic zero-sum problem of order
+  $3^{\operatorname{DenDepth}+\operatorname{Surp}}$, bounding each
+  inclusion-minimal circuit's arity by that order.
+- **Fixed-surplus chart counterfamily (`TRA-S26`).** — *Proved for
+  unrestricted binary charts and common-terminal integer histories.* The
+  circuit bound is attained at every positive denominator depth. Fixed surplus
+  alone cannot bound circuit arity within these charts; outside-chart bypasses
+  and simultaneous hard-carrier legality/window constraints remain unaddressed.
+
 ### 1.2r Borel–Hall categorification
 
 Source:
@@ -6657,6 +6864,89 @@ Source:
   not constrain the common absolute endpoint. Source:
   [`root-word-zero-exclusion-results.md`](integer-admissibility/root-word-zero-exclusion/root-word-zero-exclusion-results.md).
 
+
+### Relative-Response Theory
+
+Source: [`relative-response-results.md`](integer-admissibility/relative-response/relative-response-results.md).
+Common domain: $n=u+z$, $0<z<u$, $\gcd(u,z)=1$, $D=2^n-3^u>1$;
+legal bridges use the unique maximum-walk root. Relative profiles are
+integer $\mathbf k=L-K$ with $K\le L$ legal. Minimum-state rooting is
+not assumed.
+
+- **RR-R1 — Odd-Transfer Functional And Cyclic Obstruction.** — *Proved.*
+  The canonical odd transfer has determinant $(-1)^{u-1}D$, cyclic
+  cokernel of order $D$, and explicit quotient functional
+  $\operatorname{Lin}_L(\mathbf f)=\sum_t2^{j_t(L)}3^{u-1-t}f_t$.
+  Weighted telescoping and a positive cyclic inverse formula give its exact
+  source-to-response presentation.
+- **RR-R2 — Legal Dyadic Sources And Exact Denominator.** — *Proved.*
+  The response to $2^{\mathbf k}-\mathbf1$ is integral exactly when $K$
+  and $L$ have the same endpoint residue. For $K<L$ it is strictly
+  positive rational, with denominator
+  $D/\gcd(D,\rho(w(K))-\rho(w(L)))$; for a zero parent this is
+  $\operatorname{Cof}_D(w(K))$.
+- **RR-R3 — Zero Genealogy And Response Parametrization.** — *Proved for
+  a supplied zero parent.* Integral response is equivalent to a zero child;
+  its coordinate is $2^{k_t}X_t^{\mathrm{odd}}(K)-X_t^{\mathrm{odd}}(L)$.
+  Parent state plus response has valuation $k_t$, and the root response is
+  four times the rung drop. Positive integer responses with legal dyadic
+  source parametrize exactly the proper zero children.
+- **RR-R4 — Composition And Removal Of Constant Gauge.** — *Proved.*
+  Responses compose by addition with the diagonal dyadic gauge through
+  legal intermediate zeros. Root responses add. Only constant height
+  differences preserve the raw state profile; canonical normalization
+  removes all nonzero constant gauges.
+- **RR-R5 — Full-Support Stochastic Kernel.** — *Proved.* The normalized
+  response is an explicit strictly positive weighted average of $2^{k_t}$.
+  Its stochastic multiplier is $3^u/2^n<1$. The formula extends `GES-R2`
+  to real source profiles without claiming they encode words.
+- **RR-R6 — Strict State Reversal And Monotone-Arc Hysteresis.** — *Proved.*
+  For a nonzero canonical relative profile the normalized response lies
+  strictly between $1$ and $2^{\max k_t}$. Raw descendant-minus-parent
+  states are positive at height minima and negative at maxima; monotone
+  height arcs have at most one sign transition of the permitted orientation.
+  These properties also hold for nonintegral responses.
+- **RR-R7 — Laminar Proper-Block Factorization.** — *Proved.* The numerator
+  polynomial difference divided by $X-1$ is a coefficient-positive sum
+  of proper block numerators over relative-height superlevel components.
+  At two it is a dyadically weighted chord sum; for a zero pair this is
+  $4D$ times rung drop. Individual block neutrality is not implied.
+- **RR-R8 — Canonical Synchronization And Reversed Descendant Order.** —
+  *Proved.* The cumulative gap difference equals $L_t-K_t$ and detects
+  containment by nonnegativity. Integral legal source profiles correspond
+  order-reversingly to zero descendants. A proper zero child exists exactly
+  when a nonzero legal dyadic source meets the parent transfer lattice.
+  Common rerooting does not supply canonical legality; a minimum-state
+  interpretation additionally requires root locking.
+
+- **RR-R9 — Modular Solvability And Exact Dyadic Information.** — **Bound
+  Result.** *Proved for every legal parent.* Solvability modulo $m$ is
+  exactly divisibility of the rooted numerator difference by $\gcd(D,m)$.
+  Response residues modulo $2^b$ encode exactly the truncated relative
+  heights. Their fibers are legal ideal intervals; the sharp full-domain
+  reconstruction threshold is $b=\operatorname{ht}(L)$. Rational responses
+  obey the same displayed parity and valuation identities as integral ones.
+- **RR-R10 — Exact Response Boxes And Unique-Candidate Test.** — **Bound
+  Result.** *Proved for legal child intervals.* The positive transfer inverse
+  gives attained coordinate extrema. A missing integer in any common-residue
+  coordinate box excludes relative neutrality throughout the interval.
+  When every coordinate has one candidate, an exact dyadic-source and
+  legality test decides existence. Candidate uniqueness is not hidden-child
+  reconstruction; absolute-zero use requires a supplied zero parent.
+- **RR-R11 — Positive Cell Response Masses.** — *Proved for each legal
+  parent.* Every response numerator is a positive integer-weighted mass
+  of removed cells. Coordinate zero is exactly $4S_+$; prefix transport
+  identifies every coordinate's full-$D$ divisibility condition. Common-
+  residue response boxes are precisely interval/progression misses for
+  these weights. Different real bounds are not independent modular
+  obstructions, and no query-cost equivalence is asserted.
+- **RR-R12 — Coarse Root-Box Dominance Counterexample.** — *Proved by
+  explicit legal two-child calculation.* On the displayed $(13,8,5)$
+  precision-one class, the root response box contains $2$, while coordinate
+  one has no even integer candidate. This refutes coarse root-box dominance
+  without reconstructing the child. A finer scalar root-mass lattice already
+  rejects the same class, so no superiority over arbitrary scalar congruence
+  tests follows.
 
 ### 1.3 AB minimax
 

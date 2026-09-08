@@ -1,34 +1,36 @@
 # Integer Admissibility — Current Directions
 
-Date: 2026-09-05
+Date: 2026-09-07
 
-Administrative updates: through 2026-09-05
+Administrative updates: through 2026-09-07
 
 Status: stable pointer; not a theorem statement
 
 The active IA strategy is
-[`directions/ia-directions-16.2.md`](./directions/ia-directions-16.2.md).
+[`directions/ia-directions-16.3.md`](./directions/ia-directions-16.3.md).
 
-Direction 16.2 retains the Direction-16 architecture but changes the active
-question from unguided connector search to a preregistered zero-signature
-audit. It asks whether any declared legality-sensitive feature separates zero
-from matched missing targets before target or endpoint reconstruction. Its
-expected negative branch has explicit alias, equivalence, held-out,
-sensitivity, ensemble, and power requirements.
+Direction 16.3 retains the broad Direction-16 architecture and selects hidden
+connection geometry, proper-certificate availability and scaling after the
+observation-absorption theorem. Its pre-run near-worst-case forecast separates
+hard survival from genuine pruning; either prediction can fail.
 
-The active design-only compute companion is
-[`IA16.2-CDIR-17`](./compute-directions/IA16.2-CDIR-17.md). It begins with a
-population, reuse, leakage, and prospective-power preflight; then runs exact
-target ecology, locked equivalence, reconstruction localization, conditional
-OAC pivot geometry, and one frozen final replication. No computation is
-authorized by either document.
+The selected design-only local companion is
+[`TRA04-CDIR-04`](./tractable-row-atlas/compute-directions/TRA04-CDIR-04.md):
+exact replay, hidden-window fast failure, then conditional scaling feasibility.
+No duplicate program companion or run authorization is created.
 
 The frozen immediate strategy predecessor is
+[`directions/ia-directions-16.2.md`](./directions/ia-directions-16.2.md), with
+[`IA16.2-CDIR-17`](./compute-directions/IA16.2-CDIR-17.md). Its population
+preflight terminated underpowered (`TFT-ZS0U`), before features or classifiers;
+the intended negative settlement was not established.
+
+The preceding frozen strategy is
 [`directions/ia-directions-16.1.md`](./directions/ia-directions-16.1.md). Its
 completed bottom-spectrum series established `OAC-R21`--`OAC-R23` and ended
 at the theory-gated cycle-specific state.
 
-The frozen immediate compute predecessor is
+The preceding frozen compute companion is
 [`IA16.1-CDIR-16`](./compute-directions/IA16.1-CDIR-16.md). It completed the
 ambient descent falsification, support-scale severity map, first surviving-row
 gate, and exact two-run resultant frontier; its cycle-specific phase did not

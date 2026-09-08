@@ -1,6 +1,6 @@
 # IA Structural Principles And Heuristics
 
-Date: 2026-09-04
+Date: 2026-09-06
 
 Status: maintained high-level heuristic register; not a theorem, direction
 epoch, computation authorization, proof-complexity lower bound, or state-packet
@@ -104,6 +104,51 @@ all-target homomorphic occupancy quotients; `XRS-R43` supplies aligned
 two-root no-contraction. Prime $D$ removes proper-factor carry. These are
 scoped method bounds: the scalable families miss the cycle window, and none
 is a fixed-zero proof-complexity theorem.
+
+### 3.1 Near-worst-case structural resistance
+
+**Working heuristic.** Expect genuine, hypothesis-sensitive local constraints,
+but surviving exceptions that prevent their immediate extension to uniform
+exclusion or broad method-impossibility claims. Seek the smallest
+nonredundant improvement and characterize its hardest surviving exceptions.
+The principal difficulty may lie in making local constraints unavoidable and
+combining them without reconstruction: locally constraining, not yet
+uniformly closing. This applies to both exclusion and intractability work;
+neither an easy closing theorem nor an easy universal no-go theorem is assured.
+
+Three distinct calibrations ground “near”; they are not one quantitative law:
+
+| Calibration | Leverage and remaining boundary |
+|---|---|
+| Proper absolute-state exclusion | All 8,057 proper carriers in the consecutive-triple panel on $(n,u,z)=(21,13,8),(22,13,9)$ reject after necessary prefix windows, without physical-carrier reconstruction. Their necklace coverage is only $2069/9690$ and $9175/22610$. Conditional exclusion is real; unavoidable coverage is open. |
+| Additional response coordinates | `RR-R12` defeats coarse root-box dominance, but a stronger scalar root-mass lattice already rejects its witness. A gain over one baseline need not survive the strongest licensed baseline. |
+| Adaptive certificate implementation | On the audited $(13,8,5)$ row, 407 missing phases admit proper rejecting partitions but no proper tree in the declared cell-query game. Partition feasibility does not settle implementability; tree failure does not prohibit every analytic certificate. |
+
+The finite counts are supporting probe outcomes, not uniform claims; see the
+[atlas report](./tractable-row-atlas/compute-returns/TRA-finite-01.md).
+Exact mechanisms and scope are in
+[TRA-S1--S5](./tractable-row-atlas/tra-sync-results.md),
+[TRA-R4--R5](./tractable-row-atlas/tra-results.md), and
+[RR-R9--R12](./relative-response/relative-response-results.md).
+Proper here means multiple necklaces and multiple canonical endpoint phases;
+pinning a hypothetical zero-state candidate is a different notion.
+
+**Method rule.** Near-worst case is a discovery expectation; worst case remains
+a proof obligation. Specify the domain, observation class, comparison
+baseline, and measured gain: ambiguity retained, arithmetic candidates
+removed, certificate coverage, or policy cost. Do not equate runtime with
+information cost. Retain strong-success, maximal-failure, non-firing and
+invalid-model branches; “near” must not explain every possible outcome.
+Worst-case behavior under a test does not imply randomness, and this heuristic
+asserts no universal reconstruction requirement or scale law.
+
+For composition, preserve one accumulated legal transcript and compatible
+state constraints, not unrelated witnesses for successive tests. Distinguish
+existence of a rejecting configuration from its selection by a permitted
+policy. The sharp open intersection is remaining physical ambiguity,
+survival of necessary absolute-state constraints, and coverage across root
+choices. No separator unique to zero among all holes is required if a family
+of sound certificates is proved to cover every hypothetical zero.
 
 ## 4. Decision Frontier: Failure Poles And Exact Middle
 

@@ -19,11 +19,11 @@ excluded legal channel.
   and row-scale transition hypothesis. It is explicitly non-theorem and does
   not replace the active direction.
 - [Compute directions](./compute-directions/) — program-level companion index;
-  the active design-only
-  [IA16.2-CDIR-17](./compute-directions/IA16.2-CDIR-17.md) tests exact target
-  aliases, statistical equivalence, held-out zero prediction, reconstruction
-  localization, and conditional OAC structure under a frozen negative
-  research-settlement standard. It authorizes no run.
+  Direction 16.3 selects the local design-only
+  [TRA04-CDIR-04](./tractable-row-atlas/compute-directions/TRA04-CDIR-04.md)
+  for hidden-window fast failure and conditional scaling. The preceding
+  zero-signature preflight was underpowered, not negatively settled.
+  No run is authorized by these documents.
 - [Finite compute report](./compute-returns/IA16-finite-report.md) — compact
   consolidated `XRS-E1`--`XRS-E2` and `TFT-E1`--`TFT-E2` theory-handoff data;
   operational history is isolated in its

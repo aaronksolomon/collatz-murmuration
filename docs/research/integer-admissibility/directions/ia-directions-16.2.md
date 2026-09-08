@@ -2,14 +2,14 @@
 
 Date: 2026-09-05
 
-Status: active IA strategy; Direction-16 architecture retained; the completed
-bottom-spectrum series is reconciled into a preregistered negative-settlement
-test; compute companion active as design only; no computation authorized
+Status: frozen 2026-09-07; superseded by [16.3](./ia-directions-16.3.md).
+The population preflight terminated at `TFT-ZS0U` (underpowered); no feature
+audit ran and no negative settlement was established. Original design follows.
 
 Frozen predecessor:
 [IA Direction 16.1](./ia-directions-16.1.md)
 
-Active compute companion:
+Frozen compute companion:
 [IA16.2-CDIR-17](../compute-directions/IA16.2-CDIR-17.md)
 
 Theory baseline:

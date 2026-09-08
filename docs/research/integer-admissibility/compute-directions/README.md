@@ -26,14 +26,14 @@ compute program creates the next sequence number. The governing strategy
 epoch decides whether a compute companion is active; this README is the stable
 index.
 
-## Active Companion
+## Current Selection
 
-- [`IA16.2-CDIR-17.md`](./IA16.2-CDIR-17.md) — active design-only
-  zero-signature negative audit. It preregisters exact target aliases,
-  equivalence and held-out prediction, reconstruction localization,
-  conditional OAC pivot structure, and a frozen final disposition. A negative
-  outcome retires only the declared feature class and domains. No run is
-  authorized.
+- [IA 16.3](../directions/ia-directions-16.3.md) selects the existing local
+  [TRA04-CDIR-04](../tractable-row-atlas/compute-directions/TRA04-CDIR-04.md):
+  replay, hidden-window fast failure and conditional scaling feasibility,
+  with a prospective two-sided forecast. No duplicate cross-workspace
+  companion is active; the sequential program history below is preserved.
+  These are design documents, not run authorization.
 
 ## Completed Sequence
 
@@ -78,6 +78,10 @@ index.
   carrier emerged.
 
 ## Frozen Sequence
+
+- [`IA16.2-CDIR-17.md`](./IA16.2-CDIR-17.md) — population preflight completed
+  at `TFT-ZS0U` (underpowered); target features, classifiers and later phases
+  did not run. The declared negative-settlement standard was not met.
 
 - [`IA15-CDIR-15.md`](./IA15-CDIR-15.md) — completed the 48-row conditional
   prime scout and the exact local `PL-1` absolute-phase neighborhood audit.
