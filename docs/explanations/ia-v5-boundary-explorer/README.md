@@ -6,10 +6,21 @@ Status: v5-only, cell-driven exploration notebook
 
 Edit `WORD` in the notebook's section 1 and execute that cell and all following
 cells in order; run the imports once per kernel, or use **Run All**. The row is
-inferred from the word. Exact tables replace the linked interactive plot stack.
+inferred from the word. The notebook shows only the canonical root, the
+mechanical reference word and a single cumulative-path bridge plot, symbolic
+numerator terms aligned by residue with their heights, dyadic weights, and
+profile monomials, the profile polynomial, the
+modular unit and exact evaluation residues, and the construction of the boundary
+polynomial, and a concluding profile/boundary figure. The modular unit is introduced before the residue columns in section 3.
+Those columns track each power of 2 and 3 into one exponent, separate its
+residue and bridge contributions, and apply a common scaling to obtain the
+evaluated profile monomial. Section 4 evaluates the summed profile. There are no linked selections or long data tables.
+
 Rejected inputs clear derived state and display a scope message in subsequent
-cells. The selected `1110101100` has $(n,u,z)=(10,6,4)$ and is rejected by the
-coprime scope; `11101100` is a supported example.
+cells. `11101100` is a supported example; noncoprime rows remain outside scope.
+Canonical rooting is determined by the mechanical-path inequality, not by
+maximizing the binary integer. Evaluation of the defining polynomial at the
+modular unit is always zero; profile and boundary evaluations need not be.
 
 The sections below preserve the original companion design; their linked-view
 and preset plans are not the current notebook interface.
@@ -143,9 +154,9 @@ outside the plot area.
 The companion derives definitions, hypotheses, notation, and proved
 restrictions from one source:
 
-- [manuscript v5](../../research/integer-admissibility/manuscript-v5/manuscript-review.md);
+- [manuscript v5](../../research/integer-admissibility/manuscript-v5/source/manuscript-review.md);
 
-The [canonical IA symbol glossary](../../research/integer-admissibility/ia-canonical-symbol-glossary.md)
+The [canonical IA symbol glossary](../../research/integer-admissibility/reference/ia-canonical-symbol-glossary.md)
 may be consulted only to prepare the final notation-difference endnote. No
 result, hypothesis, construction, or interpretation is imported from the
 larger IA stack. Existing code may be reused only after confirming that it

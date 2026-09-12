@@ -202,3 +202,121 @@ def build_v5_coordinate_stack(state: V5BoundaryState):
     boundary_plot.add_tools(HoverTool(tooltips=[("e_t", "@e_t"), ("q_t", "@q_t"), ("t", "@t"), ("r_t", "@r_t")]))
 
     return column(word_plot, temporal_plot, residue_plot, boundary_plot, sizing_mode="scale_width")
+
+
+def build_v5_bridge_plot(state: V5BoundaryState):
+    """Plot the manuscript's cumulative paths with bridge-height segments."""
+    from bokeh.models import FixedTicker, Legend, LegendItem
+
+    plot = figure(
+        title=f"Mechanical reference and canonical bridge: (n,u,z)=({state.n},{state.u},{state.z})",
+        width=900,
+        height=360,
+        tools="",
+        toolbar_location=None,
+        x_axis_label="odd-phase index t",
+        y_axis_label="cumulative zero count",
+    )
+    _style(plot)
+    time = list(range(state.u + 1))
+    mechanical = plot.step(time, state.A, mode="after", color=MUTED, line_dash="dashed", line_width=2)
+    plot.scatter(time, state.A, marker="circle", color=MUTED, size=7)
+    cumulative = plot.step(time, state.P, mode="after", color=WORD_COLOR, line_width=2)
+    plot.scatter(time, state.P, marker="square", color=WORD_COLOR, size=7)
+    bridge = plot.segment(time, state.P, time, state.A, color=BRIDGE_COLOR, line_width=3)
+    plot.text(
+        time,
+        [(a + p) / 2 for a, p in zip(state.A, state.P)],
+        text=[f" L={height}" if height else "" for height in state.L],
+        text_color=FOREGROUND,
+        text_font_size="10px",
+        x_offset=5,
+    )
+    plot.xaxis.ticker = FixedTicker(ticks=time)
+    plot.yaxis.ticker = FixedTicker(ticks=list(range(state.z + 1)))
+    legend = Legend(
+        items=[
+            LegendItem(label="A(t): mechanical", renderers=[mechanical]),
+            LegendItem(label="P(t): selected word", renderers=[cumulative]),
+            LegendItem(label="L_t = A(t) − P(t)", renderers=[bridge]),
+        ],
+        orientation="horizontal",
+    )
+    legend.label_text_color = FOREGROUND
+    legend.background_fill_color = BACKGROUND
+    plot.add_layout(legend, "below")
+    return plot
+
+
+def build_v5_profile_boundary_plot(state: V5BoundaryState):
+    """Return a noninteractive profile and boundary pair like manuscript Figure 2."""
+    from bokeh.layouts import row
+    from bokeh.models import FixedTicker
+
+    indices = list(range(state.u))
+    panel_width = max(500, 65 * state.u)
+    profile = figure(
+        title=f"Residue-ordered dyadic profile: {state.K} plateaux",
+        width=panel_width,
+        height=370,
+        tools="",
+        toolbar_location=None,
+        x_range=Range1d(-0.6, state.u - 0.4),
+        y_range=Range1d(-0.25 * max(state.d), 1.4 * max(state.d)),
+        x_axis_label="residue r (original phase t)",
+        y_axis_label="dᵣ = 2^(M − Hᵣ)",
+    )
+    _style(profile)
+    edges = [r - 0.5 for r in range(state.u + 1)]
+    profile.step(edges, [*state.d, state.d[-1]], mode="after", color=WORD_COLOR, line_width=3)
+    profile.scatter(indices, state.d, color=WORD_COLOR, marker="circle", size=8)
+    profile.text(
+        indices,
+        state.d,
+        text=[f"d={d}, H={h}" for d, h in zip(state.d, state.H)],
+        y_offset=10,
+        text_align="center",
+        text_color=FOREGROUND,
+        text_font_size="10px",
+    )
+    starts = [0, *(r for r in range(1, state.u) if state.H[r] != state.H[r - 1])]
+    ends = [*starts[1:], state.u]
+    profile.segment(
+        [s - 0.35 for s in starts],
+        [-0.10 * max(state.d)] * len(starts),
+        [e - 0.65 for e in ends],
+        [-0.10 * max(state.d)] * len(starts),
+        color=MUTED,
+        line_width=3,
+    )
+    profile.xaxis.ticker = FixedTicker(ticks=indices)
+    profile.xaxis.major_label_overrides = {r: f"{r} (t={state.t_of_r[r]})" for r in indices}
+
+    low, high = min(0, *state.Q_L), max(state.Q_L)
+    margin = max(1, high - low) * 0.25
+    boundary = figure(
+        title="Boundary coefficients: Q_L = [(X − 1)V_L] at Xᵘ = 2",
+        width=panel_width,
+        height=370,
+        tools="",
+        toolbar_location=None,
+        x_range=Range1d(-0.6, state.u - 0.4),
+        y_range=Range1d(low - margin, high + margin),
+        x_axis_label="polynomial degree e",
+        y_axis_label="[Xᵉ]Q_L",
+    )
+    _style(boundary)
+    boundary.vbar(indices, width=0.6, top=state.Q_L, color=WORD_COLOR, fill_alpha=0.45)
+    boundary.scatter(indices, state.Q_L, marker="diamond", size=7, color=BOUNDARY_COLOR)
+    boundary.text(
+        indices,
+        state.Q_L,
+        text=[str(q) for q in state.Q_L],
+        y_offset=9,
+        text_align="center",
+        text_color=FOREGROUND,
+        text_font_size="11px",
+    )
+    boundary.line([-0.5, state.u - 0.5], [0, 0], color=MUTED, line_dash="dotted")
+    boundary.xaxis.ticker = FixedTicker(ticks=indices)
+    return row(profile, boundary)
